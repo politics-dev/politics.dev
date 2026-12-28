@@ -1,0 +1,675 @@
+{
+ "us-mn-little-falls/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 230,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, name and boundaries, powers, general provisions",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "2",
+    "file": "02-form-of-government.md",
+    "label": "Chapter 2. Form of government",
+    "name": "Form of government",
+    "about": "Council and mayor, boards, vacancies, investigations, employee pay, city administrator",
+    "first": 6,
+    "last": 16,
+    "sections": 11
+   },
+   {
+    "key": "4",
+    "file": "04-city-elections.md",
+    "label": "Chapter 4. City elections",
+    "name": "City elections",
+    "about": "Regular and special elections, nominations, election procedure, withdrawals, canvass",
+    "first": 18,
+    "last": 23,
+    "sections": 6
+   },
+   {
+    "key": "5",
+    "file": "05-petitions-and-charter-powers.md",
+    "label": "Chapter 5. Petitions and charter powers",
+    "name": "Petitions and charter powers",
+    "about": "Initiative, referendum, administration, taxation and finances, eminent domain, franchises, utilities",
+    "first": 25,
+    "last": 43,
+    "sections": 19
+   },
+   {
+    "key": "1",
+    "file": "01-general-penalties-and-definitions.md",
+    "label": "Chapter 1. General penalties and definitions",
+    "name": "General penalties and definitions",
+    "about": "Misdemeanor penalties, severability, fine payments, citation, definitions, state law references",
+    "first": 44,
+    "last": 53,
+    "sections": 9
+   },
+   {
+    "key": "b2",
+    "file": "b02-boards-departments-and-trusts.md",
+    "label": "Chapter 2 (second numbering). Boards, departments and trusts",
+    "name": "Boards, departments and trusts",
+    "about": "Boards and commissions, departments, franchises, park trust funds, museum trust",
+    "first": 54,
+    "last": 59,
+    "sections": 6
+   },
+   {
+    "key": "b3",
+    "file": "b03-liquor-licenses.md",
+    "label": "Chapter 3 (second numbering). Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Liquor license kinds, hours of sale, minors, social host rules, public consumption",
+    "first": 61,
+    "last": 95,
+    "sections": 28
+   },
+   {
+    "key": "b4",
+    "file": "b04-utilities-and-stormwater-1.md",
+    "label": "Chapter 4 (second numbering). Utilities and stormwater (part 1 of 2)",
+    "name": "Utilities and stormwater",
+    "about": "Utility rates, billing, service shutoffs, stormwater utility, illicit discharges, sewer use",
+    "part": 1,
+    "parts": 2,
+    "first": 96,
+    "last": 115,
+    "sections": 20
+   },
+   {
+    "key": "b4",
+    "file": "b04-utilities-and-stormwater-2.md",
+    "label": "Chapter 4 (second numbering). Utilities and stormwater (part 2 of 2)",
+    "name": "Utilities and stormwater",
+    "about": "Recycling separation, solid waste collection, scavenging, collection fees, telecommunications, violations",
+    "part": 2,
+    "parts": 2,
+    "first": 116,
+    "last": 126,
+    "sections": 11
+   },
+   {
+    "key": "b5",
+    "file": "b05-historic-housing-and-sign-rules.md",
+    "label": "Chapter 5 (second numbering). Historic, housing and sign rules",
+    "name": "Historic, housing and sign rules",
+    "about": "Historic demolition limits, housing code, sign regulations",
+    "first": 128,
+    "last": 133,
+    "sections": 4
+   },
+   {
+    "key": "b6",
+    "file": "b06-business-licenses.md",
+    "label": "Chapter 6 (second numbering). Business licenses",
+    "name": "Business licenses",
+    "about": "Dances, haulers, merchants, solicitors, fireworks, mobile food, lodging tax",
+    "first": 134,
+    "last": 164,
+    "sections": 27
+   },
+   {
+    "key": "b7",
+    "file": "b07-streets-and-right-of-way.md",
+    "label": "Chapter 7 (second numbering). Streets and right-of-way",
+    "name": "Streets and right-of-way",
+    "about": "Trees in streets and boulevards, roadway construction, maintenance, right-of-way rules",
+    "first": 165,
+    "last": 174,
+    "sections": 6
+   },
+   {
+    "key": "b10",
+    "file": "b10-public-conduct-and-animals-1.md",
+    "label": "Chapter 10 (second numbering). Public conduct and animals (part 1 of 4)",
+    "name": "Public conduct and animals",
+    "about": "Animals, nuisances, curfew, burning ban, fire code, jake braking, citations",
+    "part": 1,
+    "parts": 4,
+    "first": 175,
+    "last": 207,
+    "sections": 31
+   },
+   {
+    "key": "b10",
+    "file": "b10-public-conduct-and-animals-2.md",
+    "label": "Chapter 10 (second numbering). Public conduct and animals (part 2 of 4)",
+    "name": "Public conduct and animals",
+    "about": "Synthetic cannabinoid possession and sales, definitions, purpose",
+    "part": 2,
+    "parts": 4,
+    "first": 208,
+    "last": 208,
+    "sections": 1
+   },
+   {
+    "key": "b10",
+    "file": "b10-public-conduct-and-animals-3.md",
+    "label": "Chapter 10 (second numbering). Public conduct and animals (part 3 of 4)",
+    "name": "Public conduct and animals",
+    "about": "Rental housing maintenance standards, scope, premises requirements, minimum standards",
+    "part": 3,
+    "parts": 4,
+    "first": 210,
+    "last": 210,
+    "sections": 1
+   },
+   {
+    "key": "b10",
+    "file": "b10-public-conduct-and-animals-4.md",
+    "label": "Chapter 10 (second numbering). Public conduct and animals (part 4 of 4)",
+    "name": "Public conduct and animals",
+    "about": "Tree inspector, Dutch elm disease, oak wilt, emerald ash borer, inspections, violations",
+    "part": 4,
+    "parts": 4,
+    "first": 211,
+    "last": 218,
+    "sections": 7
+   },
+   {
+    "key": "b11",
+    "file": "b11-zoning-rules-1.md",
+    "label": "Chapter 11 (second numbering). Zoning rules (part 1 of 6)",
+    "name": "Zoning rules",
+    "about": "Zoning administration and enforcement, residential districts, zoning map, boundaries",
+    "part": 1,
+    "parts": 6,
+    "first": 219,
+    "last": 228,
+    "sections": 6
+   },
+   {
+    "key": "b11",
+    "file": "b11-zoning-rules-2.md",
+    "label": "Chapter 11 (second numbering). Zoning rules (part 2 of 6)",
+    "name": "Zoning rules",
+    "about": "Permitted uses in one and two family residential districts",
+    "part": 2,
+    "parts": 6,
+    "first": 229,
+    "last": 229,
+    "sections": 1
+   },
+   {
+    "key": "b11",
+    "file": "b11-zoning-rules-3.md",
+    "label": "Chapter 11 (second numbering). Zoning rules (part 3 of 6)",
+    "name": "Zoning rules",
+    "about": "Temporary family health care dwellings, off-street parking and loading spaces",
+    "part": 3,
+    "parts": 6,
+    "first": 230,
+    "last": 231,
+    "sections": 2
+   },
+   {
+    "key": "b11",
+    "file": "b11-zoning-rules-4.md",
+    "label": "Chapter 11 (second numbering). Zoning rules (part 4 of 6)",
+    "name": "Zoning rules",
+    "about": "Purposes and intent of adult use regulations",
+    "part": 4,
+    "parts": 6,
+    "first": 233,
+    "last": 233,
+    "sections": 1
+   },
+   {
+    "key": "b11",
+    "file": "b11-zoning-rules-5.md",
+    "label": "Chapter 11 (second numbering). Zoning rules (part 5 of 6)",
+    "name": "Zoning rules",
+    "about": "Findings for adult use regulations",
+    "part": 5,
+    "parts": 6,
+    "first": 234,
+    "last": 234,
+    "sections": 1
+   },
+   {
+    "key": "b11",
+    "file": "b11-zoning-rules-6.md",
+    "label": "Chapter 11 (second numbering). Zoning rules (part 6 of 6)",
+    "name": "Zoning rules",
+    "about": "Solar energy systems, zoning standards",
+    "part": 6,
+    "parts": 6,
+    "first": 235,
+    "last": 236,
+    "sections": 2
+   },
+   {
+    "key": "b12",
+    "file": "b12-subdivision-plats.md",
+    "label": "Chapter 12 (second numbering). Subdivision plats",
+    "name": "Subdivision plats",
+    "about": "Preliminary and final plat data, approval rules, variances, modifications",
+    "first": 237,
+    "last": 240,
+    "sections": 4
+   },
+   {
+    "key": "b13",
+    "file": "b13-cannabis-businesses-and-airport-zoning.md",
+    "label": "Chapter 13 (second numbering). Cannabis businesses and airport zoning",
+    "name": "Cannabis businesses and airport zoning",
+    "about": "Cannabis retail registration, hemp edibles, temporary events, airport zoning, penalties",
+    "first": 246,
+    "last": 269,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use city bags or containers, set behind the curb no earlier than 6 p.m. the day before pickup, and remove by 6 p.m. on pickup day.",
+    "sections": [
+     117
+    ],
+    "cites": [
+     {
+      "n": 117,
+      "name": "§ 4.71",
+      "file": "b04-utilities-and-stormwater-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be on streets or public places from midnight to 5 a.m. unless accompanied by an adult; school, church, and approved events are exempt.",
+    "sections": [
+     193
+    ],
+    "cites": [
+     {
+      "n": 193,
+      "name": "§ 10.15",
+      "file": "b10-public-conduct-and-animals-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Dogs over six months need a city license that lapses without current rabies proof. Animals may not run at large: off the owner's property and not under control.",
+    "sections": [
+     189,
+     181
+    ],
+    "cites": [
+     {
+      "n": 189,
+      "name": "K. Immobilization Of Animals",
+      "file": "b10-public-conduct-and-animals-1.md"
+     },
+     {
+      "n": 181,
+      "name": "C. Running At Large",
+      "file": "b10-public-conduct-and-animals-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, fences are 6 feet tall in front, side and rear yards, and 8 feet within the buildable area. Fences over 30 inches need a zoning permit.",
+    "sections": [
+     219
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 11.03",
+      "file": "b11-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages may not be taller than the house or 18 feet, whichever is higher. Residential lots up to 12,000 sq ft cap detached buildings at 1,400 sq ft.",
+    "sections": [
+     219
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 11.03",
+      "file": "b11-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a home occupation permit in R-1 districts. Residents only, using up to 10% or one room of the home, with no outside evidence beyond permitted signs.",
+    "sections": [
+     229,
+     218
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "§ 1",
+      "file": "b11-zoning-rules-2.md"
+     },
+     {
+      "n": 218,
+      "name": "Chapter 11",
+      "file": "b10-public-conduct-and-animals-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles kept outdoors count as abandoned, unless they stay only for repairs of up to 30 days. Unlicensed or junked cars are a nuisance. Garaged vehicles are exempt.",
+    "sections": [
+     210,
+     230
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 10.40",
+      "file": "b10-public-conduct-and-animals-3.md"
+     },
+     {
+      "n": 230,
+      "name": "§ 11.07",
+      "file": "b11-zoning-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not grow taller than six inches, and noxious weeds are banned. An approved natural landscape plan can exempt land outside platted streets and alleys.",
+    "sections": [
+     210,
+     199
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 10.40",
+      "file": "b10-public-conduct-and-animals-3.md"
+     },
+     {
+      "n": 199,
+      "name": "§ 10.22",
+      "file": "b10-public-conduct-and-animals-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or tenant of the abutting property must not let ice or snow stay on the public sidewalk more than 24 hours after it stops falling.",
+    "sections": [
+     168,
+     210
+    ],
+    "cites": [
+     {
+      "n": 168,
+      "name": "§ 7.06",
+      "file": "b07-streets-and-right-of-way.md"
+     },
+     {
+      "n": 210,
+      "name": "§ 10.40",
+      "file": "b10-public-conduct-and-animals-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unnecessary noise disturbing others is unlawful. Noisy gatherings from 10 p.m. to 7 a.m. that disturb others are banned. Barking over five continuous minutes, heard off-property, is unlawful.",
+    "sections": [
+     199,
+     188
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "§ 10.22",
+      "file": "b10-public-conduct-and-animals-1.md"
+     },
+     {
+      "n": 188,
+      "name": "J. Nuisances",
+      "file": "b10-public-conduct-and-animals-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Any open burning needs a permit from the fire chief. Burning tires, plastics, treated or painted wood, and other smoky materials is banned outright.",
+    "sections": [
+     194
+    ],
+    "cites": [
+     {
+      "n": 194,
+      "name": "§ 10.16",
+      "file": "b10-public-conduct-and-animals-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that without provocation inflicts substantial bodily harm is dangerous; owners must register it with animal control. Officers may impound it for 10 days.",
+    "sections": [
+     189,
+     179
+    ],
+    "cites": [
+     {
+      "n": 189,
+      "name": "K. Immobilization Of Animals",
+      "file": "b10-public-conduct-and-animals-1.md"
+     },
+     {
+      "n": 179,
+      "name": "A. Definitions",
+      "file": "b10-public-conduct-and-animals-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "City license needed for business solicitation. Banned before 9 a.m., after 6 p.m. or half an hour before sunset, and on Sundays and holidays. Homes posting 'Solicitors Prohibited' are off-limits.",
+    "sections": [
+     158
+    ],
+    "cites": [
+     {
+      "n": 158,
+      "name": "§ 6.34",
+      "file": "b06-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp in city parks or live in an RV?",
+    "a": "City parks bar tents, shelters and overnight camping, and leaving campers or trailers after closing unless posted. Recreational vehicles may not be used as an occupied dwelling.",
+    "sections": [
+     197,
+     219
+    ],
+    "cites": [
+     {
+      "n": 197,
+      "name": "§ 10.20",
+      "file": "b10-public-conduct-and-animals-1.md"
+     },
+     {
+      "n": 219,
+      "name": "§ 11.03",
+      "file": "b11-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Where can I park an RV or trailer at home?",
+    "a": "In residential districts, RVs may be parked in off-street spaces serving the home. Commercially licensed trailers may not be parked or stored there except while loading or servicing.",
+    "sections": [
+     230
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 11.07",
+      "file": "b11-zoning-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Fences over 30 inches need a zoning permit, and street driveway or sidewalk work needs a building official's permit.",
+    "sections": [
+     219,
+     168
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 11.03",
+      "file": "b11-zoning-rules-1.md"
+     },
+     {
+      "n": 168,
+      "name": "§ 7.06",
+      "file": "b07-streets-and-right-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Who can sell fireworks, and where?",
+    "a": "Selling fireworks needs a one-year city license. Sales are limited to commercial or industrial zones, not to minors, and not within 150 feet of a school, church or home.",
+    "sections": [
+     162
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "§ 6.38",
+      "file": "b06-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant buildings must be kept clean, safe, secure and sanitary. Unsafe structures are condemned, and vacant unfit ones may be posted and closed by the code official.",
+    "sections": [
+     210
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 10.40",
+      "file": "b10-public-conduct-and-animals-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating chapter 10 rules, such as noise, curfew or property upkeep, is a misdemeanor. Airport zoning violations can draw up to $1,000 or 90 days.",
+    "sections": [
+     217,
+     269
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "Article iv. violation",
+      "file": "b10-public-conduct-and-animals-4.md"
+     },
+     {
+      "n": 269,
+      "name": "Section xv: penalties",
+      "file": "b13-cannabis-businesses-and-airport-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Cannabis retailers with an on-site consumption endorsement may not allow smoking or vaping of cannabis, hemp or tobacco on premises.",
+    "sections": [
+     256
+    ],
+    "cites": [
+     {
+      "n": 256,
+      "name": "§ 13.42",
+      "file": "b13-cannabis-businesses-and-airport-zoning.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The 1988 Minnesota uniform fire code, as amended by Minnesota rules 7510.3100 through 7510.3280, applies (§ 10.21).",
+   "The uniform housing code published by the International Conference of Building Officials, as amended, applies (§ 5.20)."
+  ],
+  "topics": {
+   "pets-and-animals": 12,
+   "yards-and-weeds": 7,
+   "noise": 3,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 3,
+   "traffic": 2,
+   "streets-and-sidewalks": 20,
+   "building-and-permits": 6,
+   "zoning": 31,
+   "housing-and-rentals": 4,
+   "nuisances": 4,
+   "home-business": 1,
+   "business-licenses": 44,
+   "alcohol-and-tobacco": 43,
+   "fire-and-fireworks": 6,
+   "signs": 1,
+   "utilities": 30,
+   "taxes-and-fees": 9,
+   "parks-and-public-property": 6,
+   "public-offenses": 19,
+   "health": 6,
+   "emergencies": 2,
+   "enforcement": 22,
+   "government": 51
+  }
+ }
+}

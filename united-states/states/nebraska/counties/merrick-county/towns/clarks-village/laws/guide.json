@@ -1,0 +1,681 @@
+{
+ "us-ne-clarks-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 541,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinances 750 and 755 revising general ordinances and repealing prior ones",
+    "first": 2,
+    "last": 3,
+    "sections": 2
+   },
+   {
+    "key": "10",
+    "file": "10-code-rules-and-interpretation.md",
+    "label": "Chapter 10. Code rules and interpretation",
+    "name": "Code rules and interpretation",
+    "about": "Title, definitions, rules of interpretation, severability, repealed ordinances, general penalty",
+    "first": 6,
+    "last": 24,
+    "sections": 19
+   },
+   {
+    "key": "11",
+    "file": "11-corporate-seal.md",
+    "label": "Chapter 11. Corporate seal",
+    "name": "Corporate seal",
+    "about": "Official village seal kept by clerk, impressions on warrants, licenses, permits",
+    "first": 26,
+    "last": 26,
+    "sections": 1
+   },
+   {
+    "key": "30",
+    "file": "30-village-board-and-ordinances.md",
+    "label": "Chapter 30. Village board and ordinances",
+    "name": "Village board and ordinances",
+    "about": "Board election, terms, chairperson, committees, vacancies, ordinance passage, publication, effective date",
+    "first": 30,
+    "last": 45,
+    "sections": 16
+   },
+   {
+    "key": "31",
+    "file": "31-village-officers-and-staff.md",
+    "label": "Chapter 31. Village officers and staff",
+    "name": "Village officers and staff",
+    "about": "Appointments, terms, removal, clerk, treasurer, attorney, police chief, fire chief, engineer",
+    "first": 47,
+    "last": 60,
+    "sections": 14
+   },
+   {
+    "key": "32",
+    "file": "32-village-boards-and-departments.md",
+    "label": "Chapter 32. Village boards and departments",
+    "name": "Village boards and departments",
+    "about": "Health, planning, park, cemetery, library, housing boards; fire and police departments",
+    "first": 62,
+    "last": 83,
+    "sections": 22
+   },
+   {
+    "key": "33",
+    "file": "33-open-meetings-and-procedure.md",
+    "label": "Chapter 33. Open meetings and procedure",
+    "name": "Open meetings and procedure",
+    "about": "Public notice, meeting rules, closed sessions, public participation, minutes, bonds, compensation, conflicts",
+    "first": 86,
+    "last": 108,
+    "sections": 22
+   },
+   {
+    "key": "34",
+    "file": "34-village-finances-and-budget.md",
+    "label": "Chapter 34. Village finances and budget",
+    "name": "Village finances and budget",
+    "about": "Audits, bidding, warrants, investments, bonds, budgets, property tax levy, special assessments",
+    "first": 113,
+    "last": 145,
+    "sections": 33
+   },
+   {
+    "key": "35",
+    "file": "35-village-elections.md",
+    "label": "Chapter 35. Village elections",
+    "name": "Village elections",
+    "about": "Risk management, officer elections, filing fee, special elections, ballots, recall, voter qualifications",
+    "first": 149,
+    "last": 162,
+    "sections": 14
+   },
+   {
+    "key": "50",
+    "file": "50-utility-service-rules.md",
+    "label": "Chapter 50. Utility service rules",
+    "name": "Utility service rules",
+    "about": "Service discontinuance notices, meter tampering, unauthorized reconnection, denial of service, civil action",
+    "first": 165,
+    "last": 168,
+    "sections": 4
+   },
+   {
+    "key": "51",
+    "file": "51-water-system.md",
+    "label": "Chapter 51. Water system",
+    "name": "Water system",
+    "about": "Water rates, bills, liens, connections, drought plan, backflow devices, wells, geothermal",
+    "first": 170,
+    "last": 197,
+    "sections": 28
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-system.md",
+    "label": "Chapter 52. Sewer system",
+    "name": "Sewer system",
+    "about": "Sewer rates, connections, permits, special assessments, cesspools, septic tanks, pretreatment, grease traps",
+    "first": 199,
+    "last": 247,
+    "sections": 46
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-rules.md",
+    "label": "Chapter 70. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Traffic control devices, vehicle prohibitions, emergency vehicles, traffic officers, infraction penalties",
+    "first": 250,
+    "last": 261,
+    "sections": 12
+   },
+   {
+    "key": "71",
+    "file": "71-traffic-signs-and-speed-limits.md",
+    "label": "Chapter 71. Traffic signs and speed limits",
+    "name": "Traffic signs and speed limits",
+    "about": "Stop and yield signs, travel direction, tires, maximum limits, school zones, fines",
+    "first": 264,
+    "last": 274,
+    "sections": 11
+   },
+   {
+    "key": "72",
+    "file": "72-parking-rules.md",
+    "label": "Chapter 72. Parking rules",
+    "name": "Parking rules",
+    "about": "Parking limits, truck parking, unattended vehicles, snow emergencies, illegally parked vehicle removal",
+    "first": 278,
+    "last": 295,
+    "sections": 17
+   },
+   {
+    "key": "73",
+    "file": "73-minibikes-and-small-vehicles.md",
+    "label": "Chapter 73. Minibikes and small vehicles",
+    "name": "Minibikes and small vehicles",
+    "about": "Minibikes, snowmobiles, bicycles, mopeds, helmets, lights, utility vehicles, enforcement, penalty",
+    "first": 299,
+    "last": 315,
+    "sections": 16
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Animal shelter, impoundment, stray cats, licenses, vaccinations, dangerous animals, cruelty",
+    "first": 327,
+    "last": 394,
+    "sections": 64
+   },
+   {
+    "key": "91",
+    "file": "91-nuisance-cleanup-and-liens.md",
+    "label": "Chapter 91. Nuisance cleanup and liens",
+    "name": "Nuisance cleanup and liens",
+    "about": "Nuisance abatement, notice and removal, liens, hazardous items, expenses, penalty",
+    "first": 400,
+    "last": 416,
+    "sections": 15
+   },
+   {
+    "key": "92",
+    "file": "92-sidewalks-and-street-work.md",
+    "label": "Chapter 92. Sidewalks and street work",
+    "name": "Sidewalks and street work",
+    "about": "Sidewalk repair, curbs, gutters, driveway approaches, excavation, special assessments, vacating ways",
+    "first": 420,
+    "last": 444,
+    "sections": 24
+   },
+   {
+    "key": "93",
+    "file": "93-fire-prevention-and-safety.md",
+    "label": "Chapter 93. Fire prevention and safety",
+    "name": "Fire prevention and safety",
+    "about": "Fire equipment, false alarms, fire limits, open burning, fireworks, explosives, blasting, penalty",
+    "first": 448,
+    "last": 468,
+    "sections": 20
+   },
+   {
+    "key": "94",
+    "file": "94-public-library.md",
+    "label": "Chapter 94. Public library",
+    "name": "Public library",
+    "about": "Library board, book rules, damaged books, book removal, annual report",
+    "first": 472,
+    "last": 483,
+    "sections": 12
+   },
+   {
+    "key": "95",
+    "file": "95-cemetery-rules.md",
+    "label": "Chapter 95. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Sexton, lot conveyance and forfeiture, burial permits, indigent burials, monuments, grave depth",
+    "first": 485,
+    "last": 496,
+    "sections": 12
+   },
+   {
+    "key": "110",
+    "file": "110-solicitor-licenses.md",
+    "label": "Chapter 110. Solicitor licenses",
+    "name": "Solicitor licenses",
+    "about": "Solicitor license application, standards, revocation, identification, posted notices, prohibited solicitation, fees",
+    "first": 501,
+    "last": 515,
+    "sections": 14
+   },
+   {
+    "key": "111",
+    "file": "111-fire-insurance-company-tax.md",
+    "label": "Chapter 111. Fire insurance company tax",
+    "name": "Fire insurance company tax",
+    "about": "Tax amounts, collection date, certificates, late payment, use of proceeds, tax term",
+    "first": 517,
+    "last": 526,
+    "sections": 10
+   },
+   {
+    "key": "112",
+    "file": "112-liquor-licenses-and-sales.md",
+    "label": "Chapter 112. Liquor licenses and sales",
+    "name": "Liquor licenses and sales",
+    "about": "Minors, public drinking, licensee duties, catering, hours, credit sales, kegs",
+    "first": 530,
+    "last": 552,
+    "sections": 23
+   },
+   {
+    "key": "130",
+    "file": "130-public-order-offenses.md",
+    "label": "Chapter 130. Public order offenses",
+    "name": "Public order offenses",
+    "about": "Larceny, forgery, firearms, curfew, loitering, public nudity, sexual predator limits, nuisances",
+    "first": 558,
+    "last": 588,
+    "sections": 30
+   },
+   {
+    "key": "150",
+    "file": "150-buildings-and-nuisance-abatement.md",
+    "label": "Chapter 150. Buildings and nuisance abatement",
+    "name": "Buildings and nuisance abatement",
+    "about": "Regulation, deposits, determination notices, hearings and appeals, emergencies, lead pipe ban",
+    "first": 591,
+    "last": 604,
+    "sections": 14
+   },
+   {
+    "key": "151",
+    "file": "151-housing-and-rental-standards.md",
+    "label": "Chapter 151. Housing and rental standards",
+    "name": "Housing and rental standards",
+    "about": "Minimum housing code, manufactured home standards, rental housing standards",
+    "first": 606,
+    "last": 608,
+    "sections": 3
+   },
+   {
+    "key": "152",
+    "file": "152-floodplain-management.md",
+    "label": "Chapter 152. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Flood hazard permits, variances, subdivisions, watercourses, nonconforming uses, appeals",
+    "first": 610,
+    "last": 626,
+    "sections": 17
+   },
+   {
+    "key": "153",
+    "file": "153-subdivisions-and-zoning.md",
+    "label": "Chapter 153. Subdivisions and zoning",
+    "name": "Subdivisions and zoning",
+    "about": "Survey and plat, additions, comprehensive plan, zoning and subdivision regulations, penalty",
+    "first": 630,
+    "last": 635,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens, ducks, geese, turkeys and similar fowl may not be kept within village limits unless another section permits it.",
+    "sections": [
+     391
+    ],
+    "cites": [
+     {
+      "n": 391,
+      "name": "§ 90.61",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog and cat needs its own village license, with proof of sterilization and rabies vaccination. Blind and service-dog owners pay no fee. Dogs may not run at large.",
+    "sections": [
+     364,
+     367,
+     349
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 90.36",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 367,
+      "name": "§ 90.39",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 349,
+      "name": "§ 90.22",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog can be declared potentially dangerous by written notice to its owner. Owners may appeal within ten days, with a $100 fee.",
+    "sections": [
+     389
+    ],
+    "cites": [
+     {
+      "n": 389,
+      "name": "§ 90.60",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners must keep lots and adjoining streets and alleys free of weeds, grass or worthless vegetation 12 inches or taller.",
+    "sections": [
+     576
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 130.48",
+      "file": "130-public-order-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Animal noise only: owners may not let an animal habitually bark or howl so loudly it breaks the peace. Gatherings meant to disturb the peace are a misdemeanor.",
+    "sections": [
+     354,
+     572
+    ],
+    "cites": [
+     {
+      "n": 354,
+      "name": "§ 90.27",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 572,
+      "name": "§ 130.44",
+      "file": "130-public-order-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning, including trash fires, needs a written Fire Chief permit (up to $10). Garbage can never be burned. Leaf or brush fires must be attended and 20 feet from buildings.",
+    "sections": [
+     461,
+     460
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 93.25",
+      "file": "93-fire-prevention-and-safety.md"
+     },
+     {
+      "n": 460,
+      "name": "§ 93.24",
+      "file": "93-fire-prevention-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Most fireworks are banned. Sparklers, fountains, torches, color cones and small lady fingers are allowed. Authorized public displays and farm fireworks the State Fire Marshal approves are exempt.",
+    "sections": [
+     467
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 93.44",
+      "file": "93-fire-prevention-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks over 20 feet can't park on business-district streets except to load. Vehicles on roads outside business or residential areas can't stay over 24 hours.",
+    "sections": [
+     284,
+     279
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "§ 72.07",
+      "file": "72-parking-rules.md"
+     },
+     {
+      "n": 279,
+      "name": "§ 72.02",
+      "file": "72-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and UTVs: village streets only from 30 minutes after sunrise to 30 minutes before sunset, with a Class O license or farm permit. Golf carts aren't UTVs under this code.",
+    "sections": [
+     308,
+     307
+    ],
+    "cites": [
+     {
+      "n": 308,
+      "name": "§ 73.21",
+      "file": "73-minibikes-and-small-vehicles.md"
+     },
+     {
+      "n": 307,
+      "name": "Utility-type vehicle (utv)",
+      "file": "73-minibikes-and-small-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable, wrecked or junked vehicles can't stay on a property over 30 days. Unlicensed vehicles can't stay at all, unless inside a closed building or used for a lawful business.",
+    "sections": [
+     579
+    ],
+    "cites": [
+     {
+      "n": 579,
+      "name": "§ 130.50",
+      "file": "130-public-order-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The occupant of a lot, or the owner of a vacant lot, must clear snow and ice from sidewalks. Business-district walks within five hours after a storm; residential walks within 24 hours.",
+    "sections": [
+     421
+    ],
+    "cites": [
+     {
+      "n": 421,
+      "name": "§ 92.02",
+      "file": "92-sidewalks-and-street-work.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In the fire limits, new, moved or enlarged buildings need a permit application, as do repairs under half the building; minor patching does not. Floodplain work needs its own permit.",
+    "sections": [
+     456,
+     457,
+     614
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 93.20",
+      "file": "93-fire-prevention-and-safety.md"
+     },
+     {
+      "n": 457,
+      "name": "§ 93.21",
+      "file": "93-fire-prevention-and-safety.md"
+     },
+     {
+      "n": 614,
+      "name": "§ 152.05",
+      "file": "152-floodplain-management.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Only if the Board declares a stage-two water warning, refilling swimming pools is limited to one day a week, after sunset.",
+    "sections": [
+     185
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "(2) Stage two: water warning",
+      "file": "51-water-system.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and itinerant merchants need a village license first. Licenses expire 90 days after issue, can't be transferred, and must be carried.",
+    "sections": [
+     502,
+     508
+    ],
+    "cites": [
+     {
+      "n": 502,
+      "name": "§ 110.02",
+      "file": "110-solicitor-licenses.md"
+     },
+     {
+      "n": 508,
+      "name": "§ 110.08",
+      "file": "110-solicitor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not ride or loiter in public places 11 p.m. to 6 a.m.; under 13, from 10 p.m. Exceptions: accompanying adult, lawful work or emergency errand.",
+    "sections": [
+     580
+    ],
+    "cites": [
+     {
+      "n": 580,
+      "name": "§ 130.51",
+      "file": "130-public-order-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "If the board finds a building unsafe, the owner gets notice and 60 days to repair, alter, demolish or make it safe. Appeals are due within ten days.",
+    "sections": [
+     595
+    ],
+    "cites": [
+     {
+      "n": 595,
+      "name": "§ 150.17",
+      "file": "150-buildings-and-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Litter may not be left on any lot; leaves and grass may be composted. The village can order owners to remove garbage or refuse that is a public nuisance.",
+    "sections": [
+     576,
+     404
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 130.48",
+      "file": "130-public-order-offenses.md"
+     },
+     {
+      "n": 404,
+      "name": "§ 91.15",
+      "file": "91-nuisance-cleanup-and-liens.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation of the village code can bring a fine up to $500. Each 24 hours of noncompliance counts as a new violation. The village can also sue to abate nuisances.",
+    "sections": [
+     24
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "§ 10.99",
+      "file": "10-code-rules-and-interpretation.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Minimum Housing Code, the standards for houses, adopted by reference in § 151.01.",
+   "Rental Housing Standards Code, HUD Section 8 Existing Housing Program rules, adopted by reference in § 151.03."
+  ],
+  "topics": {
+   "pets-and-animals": 64,
+   "yards-and-weeds": 4,
+   "noise": 2,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 20,
+   "traffic": 43,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 19,
+   "zoning": 13,
+   "housing-and-rentals": 9,
+   "nuisances": 24,
+   "business-licenses": 17,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 33,
+   "utilities": 86,
+   "taxes-and-fees": 72,
+   "parks-and-public-property": 27,
+   "public-offenses": 53,
+   "health": 16,
+   "emergencies": 23,
+   "enforcement": 54,
+   "government": 124
+  }
+ }
+}

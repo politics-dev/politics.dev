@@ -1,0 +1,361 @@
+{
+ "us-mt-missoula/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1073,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "20",
+    "file": "20-zoning-code-1.md",
+    "label": "Title 20. Zoning code (part 1 of 10)",
+    "name": "Zoning code",
+    "about": "Zoning districts, boundaries, use tables, cluster development, lot standards, signs, buffering",
+    "part": 1,
+    "parts": 10,
+    "first": 44,
+    "last": 158,
+    "sections": 101
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-code-2.md",
+    "label": "Title 20. Zoning code (part 2 of 10)",
+    "name": "Zoning code",
+    "about": "Open space district rules, driveways, design standards, lighting, grading, design review",
+    "part": 2,
+    "parts": 10,
+    "first": 159,
+    "last": 284,
+    "sections": 113
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-code-3.md",
+    "label": "Title 20. Zoning code (part 3 of 10)",
+    "name": "Zoning code",
+    "about": "Sidewalks, transparency, entrances, historic preservation, design guidelines, commercial uses",
+    "part": 3,
+    "parts": 10,
+    "first": 285,
+    "last": 409,
+    "sections": 112
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-code-4.md",
+    "label": "Title 20. Zoning code (part 4 of 10)",
+    "name": "Zoning code",
+    "about": "Temporary uses, portable storage, accessory dwelling units, parking and access, setbacks",
+    "part": 4,
+    "parts": 10,
+    "first": 410,
+    "last": 496,
+    "sections": 85
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-code-5.md",
+    "label": "Title 20. Zoning code (part 5 of 10)",
+    "name": "Zoning code",
+    "about": "Satellite dishes, riparian protection, open space, off-street parking, bicycle parking, noise",
+    "part": 5,
+    "parts": 10,
+    "first": 497,
+    "last": 620,
+    "sections": 112
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-code-6.md",
+    "label": "Title 20. Zoning code (part 6 of 10)",
+    "name": "Zoning code",
+    "about": "Buffers, landscape plans, sign tables, dynamic sign brightness, dangerous signs",
+    "part": 6,
+    "parts": 10,
+    "first": 621,
+    "last": 753,
+    "sections": 128
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-code-7.md",
+    "label": "Title 20. Zoning code (part 7 of 10)",
+    "name": "Zoning code",
+    "about": "Notice and hearing rules, protest petitions, approval conditions, variances, appeals",
+    "part": 7,
+    "parts": 10,
+    "first": 754,
+    "last": 839,
+    "sections": 83
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-code-8.md",
+    "label": "Title 20. Zoning code (part 8 of 10)",
+    "name": "Zoning code",
+    "about": "Public forum rules, appeals, violations, abatement, building definitions, cannabis, easements",
+    "part": 8,
+    "parts": 10,
+    "first": 840,
+    "last": 997,
+    "sections": 150
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-code-9.md",
+    "label": "Title 20. Zoning code (part 9 of 10)",
+    "name": "Zoning code",
+    "about": "Definitions for property lines, rooftop solar, signs, townhomes, yards, shelters, retail",
+    "part": 9,
+    "parts": 10,
+    "first": 998,
+    "last": 1150,
+    "sections": 151
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-code-10.md",
+    "label": "Title 20. Zoning code (part 10 of 10)",
+    "name": "Zoning code",
+    "about": "Use groups, wireless facilities, parcel sizes, setbacks, floodplain structures, sensitive lands",
+    "part": 10,
+    "parts": 10,
+    "first": 1151,
+    "last": 1192,
+    "sections": 38
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six female chickens are allowed under Municipal Code Chapter 6.12, exempt from livestock setbacks. Other livestock and fowl: 100 feet from neighbor dwellings, 50 feet from property lines.",
+    "sections": [
+     479,
+     1152
+    ],
+    "cites": [
+     {
+      "n": 479,
+      "name": "§ 20.45.040",
+      "file": "20-zoning-code-4.md"
+     },
+     {
+      "n": 1152,
+      "name": "§ 20.105.060",
+      "file": "20-zoning-code-10.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Yes, after annual registration, in a legal existing dwelling. One per parcel in the R215 to R3 zones. Three violations in 12 months revoke registration for a year.",
+    "sections": [
+     419,
+     417
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "C. Registration Requirement",
+      "file": "20-zoning-code-4.md"
+     },
+     {
+      "n": 417,
+      "name": "§ 20.40.135",
+      "file": "20-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Side and rear setbacks: 3 to 5 feet in R districts, 50 feet in R215 and OP2. Unzoned lots: 5 feet, 22-foot height limit. Some small sheds are exempt.",
+    "sections": [
+     474,
+     644
+    ],
+    "cites": [
+     {
+      "n": 474,
+      "name": "Table 20.45-1 Minimum Side and Rear Setbacks…",
+      "file": "20-zoning-code-4.md"
+     },
+     {
+      "n": 644,
+      "name": "Table 20.70-1 Unzoned Areas, New Construction…",
+      "file": "20-zoning-code-6.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Where this zoning section applies: no front-yard fences; five feet maximum, eight for security or screening fences. Over seven feet needs a building permit. A fence permit is required.",
+    "sections": [
+     254
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "K. Outdoor Storage",
+      "file": "20-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed if it stays secondary to the home: the owner lives there, up to three non-resident people are on site. Auto repair, restaurants and rental businesses are banned.",
+    "sections": [
+     976,
+     481
+    ],
+    "cites": [
+     {
+      "n": 976,
+      "name": "Home Occupation",
+      "file": "20-zoning-code-8.md"
+     },
+     {
+      "n": 481,
+      "name": "B. Purpose",
+      "file": "20-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Fences over seven feet need a building permit. Alterations to historic resources need a Historic Preservation Permit first; ordinary repair and painting don't.",
+    "sections": [
+     254,
+     807
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "K. Outdoor Storage",
+      "file": "20-zoning-code-2.md"
+     },
+     {
+      "n": 807,
+      "name": "C. Historic Preservation Permit",
+      "file": "20-zoning-code-7.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the zoning ordinance is a misdemeanor, fined $25 to $500 per offense. Each day a violation exists is a separate offense.",
+    "sections": [
+     902
+    ],
+    "cites": [
+     {
+      "n": 902,
+      "name": "§ 20.95.060",
+      "file": "20-zoning-code-8.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Truck stops near residential districts (within 1,320 feet) must keep noise under 60 dB(A) at the boundary, 10 p.m. to 7 a.m.",
+    "sections": [
+     434
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "F. Noise",
+      "file": "20-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Where these screening rules apply, trash receptacles facing public streets (not alleys) need a solid wall or fence and can't sit in front or street-side setbacks.",
+    "sections": [
+     626
+    ],
+    "cites": [
+     {
+      "n": 626,
+      "name": "B. Features to be Screened",
+      "file": "20-zoning-code-6.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "For historic resources, owners must keep the building from falling into disrepair, including broken windows, failing roofs and unsafe conditions.",
+    "sections": [
+     827
+    ],
+    "cites": [
+     {
+      "n": 827,
+      "name": "K. Demolition by Neglect",
+      "file": "20-zoning-code-7.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The adopted City Fire Code, which TED projects must follow (§ 20.40.180).",
+   "The City of Missoula Standards and Specifications Manual, for infrastructure and access (§ 20.40.180)."
+  ],
+  "topics": {
+   "pets-and-animals": 8,
+   "yards-and-weeds": 29,
+   "fences": 9,
+   "noise": 3,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 61,
+   "traffic": 28,
+   "streets-and-sidewalks": 37,
+   "building-and-permits": 71,
+   "zoning": 890,
+   "housing-and-rentals": 107,
+   "nuisances": 7,
+   "home-business": 7,
+   "business-licenses": 27,
+   "alcohol-and-tobacco": 22,
+   "signs": 139,
+   "utilities": 45,
+   "taxes-and-fees": 1,
+   "parks-and-public-property": 15,
+   "public-offenses": 2,
+   "health": 6,
+   "emergencies": 13,
+   "enforcement": 37,
+   "government": 31
+  }
+ }
+}

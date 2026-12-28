@@ -1,0 +1,599 @@
+{
+ "us-mi-silver-creek-township/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 459,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance enacting the township code of ordinances",
+    "first": 3,
+    "last": 3,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-code-general-provisions.md",
+    "label": "Chapter 10. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, amendments, supplementation, appearance tickets, separability, general penalty",
+    "first": 5,
+    "last": 16,
+    "sections": 12
+   },
+   {
+    "key": "30",
+    "file": "30-ordinance-enforcement.md",
+    "label": "Chapter 30. Ordinance enforcement",
+    "name": "Ordinance enforcement",
+    "about": "Enforcement office, violation notices, civil fine schedule, enforcement options, records",
+    "first": 19,
+    "last": 26,
+    "sections": 8
+   },
+   {
+    "key": "31",
+    "file": "31-planning-commission.md",
+    "label": "Chapter 31. Planning commission",
+    "name": "Planning commission",
+    "about": "Appointments, removal, bylaws, annual report, master plan, zoning powers, capital improvements",
+    "first": 28,
+    "last": 40,
+    "sections": 13
+   },
+   {
+    "key": "32",
+    "file": "32-enforcement-officer.md",
+    "label": "Chapter 32. Enforcement officer",
+    "name": "Enforcement officer",
+    "about": "Office established, appointment, authority, duties",
+    "first": 42,
+    "last": 45,
+    "sections": 4
+   },
+   {
+    "key": "33",
+    "file": "33-fire-and-emergency-fees.md",
+    "label": "Chapter 33. Fire and emergency fees",
+    "name": "Fire and emergency fees",
+    "about": "Fire and emergency service fees, billing, exemptions, violation sanctions",
+    "first": 47,
+    "last": 61,
+    "sections": 15
+   },
+   {
+    "key": "50",
+    "file": "50-sewer-connections-and-service.md",
+    "label": "Chapter 50. Sewer connections and service",
+    "name": "Sewer connections and service",
+    "about": "Sewer connections, extensions, inspections, unpaid rates, rental deposits, appeals",
+    "first": 68,
+    "last": 140,
+    "sections": 72
+   },
+   {
+    "key": "51",
+    "file": "51-sewer-rates-and-charges.md",
+    "label": "Chapter 51. Sewer rates and charges",
+    "name": "Sewer rates and charges",
+    "about": "Sewer use charges, connection charges, billing, hardship, drainage violation fees",
+    "first": 142,
+    "last": 161,
+    "sections": 20
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-use-rules.md",
+    "label": "Chapter 52. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Purpose and policy for sewers served by the Dowagiac treatment plant",
+    "first": 166,
+    "last": 167,
+    "sections": 2
+   },
+   {
+    "key": "53",
+    "file": "53-sewer-use-administration.md",
+    "label": "Chapter 53. Sewer use administration",
+    "name": "Sewer use administration",
+    "about": "Scope, administrative procedures, abbreviations, definitions, city permit authority",
+    "first": 168,
+    "last": 170,
+    "sections": 3
+   },
+   {
+    "key": "b52",
+    "file": "b52-industrial-pretreatment.md",
+    "label": "Chapter 52 (second numbering). Industrial pretreatment",
+    "name": "Industrial pretreatment",
+    "about": "Discharge standards, wastewater permits, reporting, compliance monitoring, enforcement remedies, rates",
+    "first": 171,
+    "last": 189,
+    "sections": 16
+   },
+   {
+    "key": "b70",
+    "file": "b70-traffic-code.md",
+    "label": "Chapter 70 (second numbering). Traffic code",
+    "name": "Traffic code",
+    "about": "Vehicle code adoption, state traffic laws, penalties",
+    "first": 192,
+    "last": 196,
+    "sections": 4
+   },
+   {
+    "key": "b90",
+    "file": "b90-docks-and-lake-use.md",
+    "label": "Chapter 90 (second numbering). Docks and lake use",
+    "name": "Docks and lake use",
+    "about": "Rafts, swim platforms, docks, moorage, ice control, speed limits, parks",
+    "first": 199,
+    "last": 212,
+    "sections": 14
+   },
+   {
+    "key": "b91",
+    "file": "b91-nuisances-and-trash.md",
+    "label": "Chapter 91 (second numbering). Nuisances and trash",
+    "name": "Nuisances and trash",
+    "about": "Burning, trash in streets, yard waste, garbage removal, public nuisance, noise",
+    "first": 218,
+    "last": 242,
+    "sections": 24
+   },
+   {
+    "key": "b110",
+    "file": "b110-marijuana-businesses.md",
+    "label": "Chapter 110 (second numbering). Marijuana businesses",
+    "name": "Marijuana businesses",
+    "about": "Ban on marijuana establishments, definitions, penalty",
+    "first": 245,
+    "last": 248,
+    "sections": 4
+   },
+   {
+    "key": "b111",
+    "file": "b111-short-term-rentals.md",
+    "label": "Chapter 111 (second numbering). Short-term rentals",
+    "name": "Short-term rentals",
+    "about": "Registration, short-term rental rules, registration revocation, violations, penalties",
+    "first": 250,
+    "last": 257,
+    "sections": 8
+   },
+   {
+    "key": "b150",
+    "file": "b150-mobile-home-parks.md",
+    "label": "Chapter 150 (second numbering). Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Site area, lot sizes, setbacks, buffers, roads, parking, utilities, anchoring, skirting",
+    "first": 261,
+    "last": 285,
+    "sections": 24
+   },
+   {
+    "key": "b151",
+    "file": "b151.md",
+    "label": "Chapter 151 (second numbering)",
+    "name": "",
+    "about": "Prior approval requirement, application, review procedure, approval standards, noncompliance",
+    "first": 287,
+    "last": 295,
+    "sections": 9
+   },
+   {
+    "key": "b152",
+    "file": "b152-unsafe-buildings.md",
+    "label": "Chapter 152 (second numbering). Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Condemnation notices, hearings, demolition of unsafe buildings, building codes, inspections",
+    "first": 298,
+    "last": 326,
+    "sections": 29
+   },
+   {
+    "key": "b153",
+    "file": "b153-signs.md",
+    "label": "Chapter 153 (second numbering). Signs",
+    "name": "Signs",
+    "about": "Sign definitions, exempted signs, nonconforming signs, sign area, district sign rules",
+    "first": 328,
+    "last": 335,
+    "sections": 8
+   },
+   {
+    "key": "b154",
+    "file": "b154-communication-towers.md",
+    "label": "Chapter 154 (second numbering). Communication towers",
+    "name": "Communication towers",
+    "about": "Tower height, construction, collocation, airport setbacks, discontinuance, bonds",
+    "first": 337,
+    "last": 344,
+    "sections": 8
+   },
+   {
+    "key": "b155",
+    "file": "b155-zoning-1.md",
+    "label": "Chapter 155 (second numbering). Zoning (part 1 of 3)",
+    "name": "Zoning",
+    "about": "Setbacks, lot rules, accessory uses, home businesses, nonconforming uses, lighting, floor areas",
+    "part": 1,
+    "parts": 3,
+    "first": 350,
+    "last": 390,
+    "sections": 41
+   },
+   {
+    "key": "b155",
+    "file": "b155-zoning-2.md",
+    "label": "Chapter 155 (second numbering). Zoning (part 2 of 3)",
+    "name": "Zoning",
+    "about": "Zoning map, district rules, parking, special exceptions, campgrounds, junkyards, marinas",
+    "part": 2,
+    "parts": 3,
+    "first": 392,
+    "last": 450,
+    "sections": 59
+   },
+   {
+    "key": "b155",
+    "file": "b155-zoning-3.md",
+    "label": "Chapter 155 (second numbering). Zoning (part 3 of 3)",
+    "name": "Zoning",
+    "about": "Bed and breakfasts, livestock, wind and solar energy, zoning board appeals, fees",
+    "part": 3,
+    "parts": 3,
+    "first": 451,
+    "last": 512,
+    "sections": 61
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences can reach 6 feet. Front-yard fences are limited to 4 feet of chain link or 3 feet of other types. No barbed wire or electric fences in residential areas.",
+    "sections": [
+     370
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 155.031",
+      "file": "b155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 18 inches must be cut. Exempt: food crops, A-R districts, shoreline restoration, and undeveloped R-1 lots over one acre.",
+    "sections": [
+     224
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "§ 91.30",
+      "file": "b91-nuisances-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning compliance permit from the Zoning Administrator is needed before building, moving, enlarging or altering a structure. It must be issued before any building permit.",
+    "sections": [
+     502
+    ],
+    "cites": [
+     {
+      "n": 502,
+      "name": "§ 155.272",
+      "file": "b155-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Residential lots allow up to two detached accessory buildings, none in the front yard, 10 feet from the house, and only with a permit for the home.",
+    "sections": [
+     369
+    ],
+    "cites": [
+     {
+      "n": 369,
+      "name": "§ 155.030",
+      "file": "b155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools need a permit, 10 feet from side and rear lines, and a 4-foot fence with self-latching gates. Pools under 24 inches deep or 250 square feet are exempt unless permanently equipped.",
+    "sections": [
+     371
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "§ 155.032",
+      "file": "b155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Single-family short-term rentals need annual registration; 500 per year, first come, first served. Occupancy is the lesser of 10 or two per bedroom plus one per finished story.",
+    "sections": [
+     253,
+     254
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 111.04",
+      "file": "b111-short-term-rentals.md"
+     },
+     {
+      "n": 254,
+      "name": "§ 111.05",
+      "file": "b111-short-term-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Residential districts ban fowl except pets. Elsewhere, on lots of half an acre or more, fowl may be kept for pets or personal food. Half-acre lots are limited to three per family.",
+    "sections": [
+     383
+    ],
+    "cites": [
+     {
+      "n": 383,
+      "name": "§ 155.054",
+      "file": "b155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "How many dogs or cats can I keep?",
+    "a": "Up to three adult dogs or cats combined per dwelling unit in any residential district.",
+    "sections": [
+     383
+    ],
+    "cites": [
+     {
+      "n": 383,
+      "name": "§ 155.054",
+      "file": "b155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A non-running vehicle must be stored in a fully enclosed building, with limited exceptions such as a 45-day special permit or a temporary breakdown of up to 14 days a year.",
+    "sections": [
+     236,
+     385
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 91.53",
+      "file": "b91-nuisances-and-trash.md"
+     },
+     {
+      "n": 385,
+      "name": "§ 155.056",
+      "file": "b155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park or store a boat, RV or trailer outside?",
+    "a": "On private premises, boats, trailers and RVs must be stored inside a building unless an exception applies, such as a 45-day special permit granted in hardship cases.",
+    "sections": [
+     236,
+     235
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 91.53",
+      "file": "b91-nuisances-and-trash.md"
+     },
+     {
+      "n": 235,
+      "name": "§ 91.52",
+      "file": "b91-nuisances-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise that disturbs neighbors is banned. Construction and loud machinery are limited to 7 a.m. until sundown. The rules do not apply in AR zones.",
+    "sections": [
+     240
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 91.66",
+      "file": "b91-nuisances-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash on township roads is banned. An unpermitted grass, brush or debris fire brings a fire response fee.",
+    "sections": [
+     220,
+     56
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "§ 91.03",
+      "file": "b91-nuisances-and-trash.md"
+     },
+     {
+      "n": 56,
+      "name": "§ 33.18",
+      "file": "33-fire-and-emergency-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners and occupants must remove their own garbage and rubbish. If they don't after notice, the township can sue and assess cleanup costs against the property.",
+    "sections": [
+     223
+    ],
+    "cites": [
+     {
+      "n": 223,
+      "name": "§ 91.20",
+      "file": "b91-nuisances-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed in residential districts except WD and R-1. Work space is capped at 20% of the home's floor area, with no outside display and no commodity sold on site.",
+    "sections": [
+     372,
+     373
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "§ 155.033",
+      "file": "b155-zoning-1.md"
+     },
+     {
+      "n": 373,
+      "name": "§ 155.034",
+      "file": "b155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sale signs?",
+    "a": "One garage sale sign per property, up to six square feet, posted no more than ten days before the sale and removed within one day after it ends.",
+    "sections": [
+     334
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "§ 153.07",
+      "file": "b153-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Damaged, decayed or structurally unsafe buildings are declared a public nuisance. The township enforces the International Property Maintenance Code, which allows condemnation and demolition.",
+    "sections": [
+     300,
+     324
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 152.03",
+      "file": "b152-unsafe-buildings.md"
+     },
+     {
+      "n": 324,
+      "name": "§ 152.36",
+      "file": "b152-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations: fine up to $500, up to 90 days in jail, or both. Each day counts as a separate offense. Some violations carry civil fines of $300 to $500.",
+    "sections": [
+     16,
+     212
+    ],
+    "cites": [
+     {
+      "n": 16,
+      "name": "§ 10.99",
+      "file": "10-code-general-provisions.md"
+     },
+     {
+      "n": 212,
+      "name": "§ 90.99",
+      "file": "b90-docks-and-lake-use.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The State Construction Code, which covers building, electrical and plumbing work and is enforced by the township: adopted by § 152.36(B).",
+   "The Uniform Traffic Code for cities, townships and villages, which governs street and traffic rules: adopted by § 70.02.",
+   "The Township Zoning Map, which sets the zoning districts and their boundaries: adopted by § 155.076."
+  ],
+  "topics": {
+   "pets-and-animals": 4,
+   "yards-and-weeds": 8,
+   "fences": 2,
+   "noise": 5,
+   "trash-and-burning": 9,
+   "parking-and-vehicles": 16,
+   "traffic": 7,
+   "streets-and-sidewalks": 9,
+   "building-and-permits": 30,
+   "zoning": 184,
+   "housing-and-rentals": 31,
+   "nuisances": 34,
+   "home-business": 5,
+   "business-licenses": 16,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 10,
+   "signs": 9,
+   "utilities": 125,
+   "taxes-and-fees": 35,
+   "parks-and-public-property": 22,
+   "public-offenses": 3,
+   "health": 15,
+   "emergencies": 5,
+   "enforcement": 77,
+   "government": 67
+  }
+ }
+}

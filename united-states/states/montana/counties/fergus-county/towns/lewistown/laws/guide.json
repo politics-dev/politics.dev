@@ -1,0 +1,588 @@
+{
+ "us-mt-lewistown/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 589,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, adopting ordinance, municipal code",
+    "first": 2,
+    "last": 10,
+    "sections": 8
+   },
+   {
+    "key": "1",
+    "file": "01-general-government-and-courts.md",
+    "label": "Title 1. General government and courts",
+    "name": "General government and courts",
+    "about": "Commission procedure, resolutions, city court, bail, capital improvements, appropriations, expenditures",
+    "first": 11,
+    "last": 51,
+    "sections": 37
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-public-library.md",
+    "label": "Title 2. Boards and public library",
+    "name": "Boards and public library",
+    "about": "Board vacancies, meetings, budgets, electrical board exams, public library trustees",
+    "first": 52,
+    "last": 81,
+    "sections": 27
+   },
+   {
+    "key": "3",
+    "file": "03-police-utilities-and-ambulance.md",
+    "label": "Title 3. Police, utilities and ambulance",
+    "name": "Police, utilities and ambulance",
+    "about": "Police officer rules, arrest authority, service agreements, metering, water rates, ambulance director",
+    "first": 82,
+    "last": 111,
+    "sections": 27
+   },
+   {
+    "key": "4",
+    "file": "04-building-and-sewer-rules.md",
+    "label": "Title 4. Building and sewer rules",
+    "name": "Building and sewer rules",
+    "about": "Building code and permit fees, gas fitter licenses, sewer connections, wastewater billing",
+    "first": 112,
+    "last": 150,
+    "sections": 35
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-signs-1.md",
+    "label": "Title 5. Business licenses and signs (part 1 of 2)",
+    "name": "Business licenses and signs",
+    "about": "License granting, appeals, suspensions, secondhand and junk dealers, auctioneers, unlawful posting",
+    "part": 1,
+    "parts": 2,
+    "first": 153,
+    "last": 210,
+    "sections": 50
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-signs-2.md",
+    "label": "Title 5. Business licenses and signs (part 2 of 2)",
+    "name": "Business licenses and signs",
+    "about": "Sign permits, maintenance, billboard names, nonconforming signs, carryout food structures, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 211,
+    "last": 251,
+    "sections": 38
+   },
+   {
+    "key": "6",
+    "file": "06-animals-firearms-and-alarms.md",
+    "label": "Title 6. Animals, firearms and alarms",
+    "name": "Animals, firearms and alarms",
+    "about": "Dog registration, vicious animals, quarantine, impound fees, cruelty, firearm discharge, alarm permits",
+    "first": 252,
+    "last": 312,
+    "sections": 54
+   },
+   {
+    "key": "7",
+    "file": "07-fire-alarms-and-burning.md",
+    "label": "Title 7. Fire alarms and burning",
+    "name": "Fire alarms and burning",
+    "about": "Fire alarms, open burning, recreational fires, bonfires",
+    "first": 314,
+    "last": 318,
+    "sections": 5
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-community-decay.md",
+    "label": "Title 8. Health and community decay",
+    "name": "Health and community decay",
+    "about": "Health board authority, container limits, inspections, community decay, shielding standards",
+    "first": 319,
+    "last": 334,
+    "sections": 13
+   },
+   {
+    "key": "9",
+    "file": "09-streets-trees-and-fences-1.md",
+    "label": "Title 9. Streets, trees and fences (part 1 of 2)",
+    "name": "Streets, trees and fences",
+    "about": "Street tree planting and removal, topping, street work permits, barricades, bonds",
+    "part": 1,
+    "parts": 2,
+    "first": 335,
+    "last": 397,
+    "sections": 59
+   },
+   {
+    "key": "9",
+    "file": "09-streets-trees-and-fences-2.md",
+    "label": "Title 9. Streets, trees and fences (part 2 of 2)",
+    "name": "Streets, trees and fences",
+    "about": "Lighting districts, right-of-way encroachments, fence permits, amusement and group activity rules, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 398,
+    "last": 427,
+    "sections": 29
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-1.md",
+    "label": "Title 10. Traffic and parking (part 1 of 2)",
+    "name": "Traffic and parking",
+    "about": "Parking near schools, loading zones, bicycle rules, railroad crossings, vehicle lights and signals",
+    "part": 1,
+    "parts": 2,
+    "first": 428,
+    "last": 513,
+    "sections": 84
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-2.md",
+    "label": "Title 10. Traffic and parking (part 2 of 2)",
+    "name": "Traffic and parking",
+    "about": "Driving rules, passing and turning, intersections, drug use, license tests, summons, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 514,
+    "last": 544,
+    "sections": 29
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-land-use-1.md",
+    "label": "Title 11. Zoning and land use (part 1 of 3)",
+    "name": "Zoning and land use",
+    "about": "Yard and height limits, fences, conditional use permits, parking spaces, abandoned vehicles",
+    "part": 1,
+    "parts": 3,
+    "first": 546,
+    "last": 604,
+    "sections": 57
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-land-use-2.md",
+    "label": "Title 11. Zoning and land use (part 2 of 3)",
+    "name": "Zoning and land use",
+    "about": "Permitted uses, floodplain district rules, floodproofing, zone A standards, variances, appeals",
+    "part": 2,
+    "parts": 3,
+    "first": 606,
+    "last": 626,
+    "sections": 21
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-land-use-3.md",
+    "label": "Title 11. Zoning and land use (part 3 of 3)",
+    "name": "Zoning and land use",
+    "about": "Zoning enforcement and penalties, zoning fees, historic resources commission, airport affected area",
+    "part": 3,
+    "parts": 3,
+    "first": 627,
+    "last": 643,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Register and license each dog within 30 days of turning six months, with proof of rabies vaccination. Renewal is due January 1. At city reservoirs, dogs must be leashed.",
+    "sections": [
+     254,
+     255,
+     385
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 6-2-6",
+      "file": "06-animals-firearms-and-alarms.md"
+     },
+     {
+      "n": 255,
+      "name": "§ 6-2-7",
+      "file": "06-animals-firearms-and-alarms.md"
+     },
+     {
+      "n": 385,
+      "name": "Chapter 6",
+      "file": "09-streets-trees-and-fences-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Section 6-3-21 bars keeping chickens, ducks or turkeys within city limits, with listed exceptions such as animals brought in for marketing or exhibition.",
+    "sections": [
+     281
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 6-3-9",
+      "file": "06-animals-firearms-and-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use watertight cans with tight covers, set on a rack or base at least 12 inches off the ground, secured against tipping. Garbage may not accumulate over 10 days.",
+    "sections": [
+     324
+    ],
+    "cites": [
+     {
+      "n": 324,
+      "name": "§ 8-4-2",
+      "file": "08-health-and-community-decay.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or tenant of the property abutting the sidewalk must clear snow and ice before 9 a.m. after overnight accumulation. Businesses may not dump lot snow into streets.",
+    "sections": [
+     306
+    ],
+    "cites": [
+     {
+      "n": 306,
+      "name": "Chapter 10",
+      "file": "06-animals-firearms-and-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Growth over 12 inches that isn't landscaping or food is a nuisance weed. Owners must remove it within 10 days of written notice, including half the abutting street.",
+    "sections": [
+     328
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "Chapter 8",
+      "file": "08-health-and-community-decay.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Street-side solid fences and hedges: 3 feet max. See-through fences: 4 feet with building official approval. Side and rear: 6 feet. Corner sight triangles: 3 feet.",
+    "sections": [
+     552
+    ],
+    "cites": [
+     {
+      "n": 552,
+      "name": "§ 11-4-3",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "No burning trash or garbage in city limits. Leaves, grass and garden cuttings need a fire chief permit. Other open burning is banned except approved grills, fireplaces and recreational fires.",
+    "sections": [
+     315,
+     324
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 7-4-2",
+      "file": "07-fire-alarms-and-burning.md"
+     },
+     {
+      "n": 324,
+      "name": "§ 8-4-2",
+      "file": "08-health-and-community-decay.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes. Under 12: no unsupervised time in public 9 p.m. to 6 a.m. (10 p.m. Fri-Sat). Ages 12 to under 18: 10:30 p.m. to 6 a.m. (12:30 to 5 a.m. Fri-Sat). Accompanied minors excepted.",
+    "sections": [
+     282
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "Chapter 4",
+      "file": "06-animals-firearms-and-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Inside city limits, discharging or selling display fireworks is banned, except public shows the fire chief or marshal permits.",
+    "sections": [
+     312
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "Chapter 3",
+      "file": "06-animals-firearms-and-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, with a home occupation permit. Only resident family members may work in it, using up to 25% of the home's floor area, with no outside change. Renews yearly.",
+    "sections": [
+     589,
+     593
+    ],
+    "cites": [
+     {
+      "n": 589,
+      "name": "Chapter 7",
+      "file": "11-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 593,
+      "name": "§ 11-7-8",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools (not baby pools or hot tubs) need a fence or wall at least 3 feet tall, openings of 4 inches or less, self-latching gates. Inspector may allow hardship changes.",
+    "sections": [
+     553
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 11-4-4",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In residential zones, a detached shed sits 3 feet from side and rear lines, 0 from an alley, 10 from a side street.",
+    "sections": [
+     550
+    ],
+    "cites": [
+     {
+      "n": 550,
+      "name": "(D) Yards And Setbacks For Accessory Buildings…",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "In residential districts, an inoperable vehicle stored in the open for over five days without moving is not permitted.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 11-4-15",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks and trailers can't park on residential streets beyond loading, construction or service work. Boats and RVs up to 8 by 27 feet may be stored in rear yards.",
+    "sections": [
+     435,
+     564
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "§ 10-4-9",
+      "file": "10-traffic-and-parking-1.md"
+     },
+     {
+      "n": 564,
+      "name": "§ 11-4-15",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required for demolition, repair or improvement of streets, sidewalks, curbs and gutters. Sewer connections and moving buildings near street trees also need permits.",
+    "sections": [
+     367,
+     134,
+     358
+    ],
+    "cites": [
+     {
+      "n": 367,
+      "name": "§ 9-3-1",
+      "file": "09-streets-trees-and-fences-1.md"
+     },
+     {
+      "n": 134,
+      "name": "§ 4-6-4",
+      "file": "04-building-and-sewer-rules.md"
+     },
+     {
+      "n": 358,
+      "name": "§ 9-2-17",
+      "file": "09-streets-trees-and-fences-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An animal that bites and injures a non-owner who is lawfully engaged is vicious. Injuring more than one person means it is ordered destroyed or removed.",
+    "sections": [
+     258
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 6-2-10",
+      "file": "06-animals-firearms-and-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Can I go door to door to sell things?",
+    "a": "Going onto private property uninvited to sell or solicit orders is a nuisance, fined $5 to $100. Growers selling their own produce are exempt but still need any license.",
+    "sections": [
+     194,
+     196
+    ],
+    "cites": [
+     {
+      "n": 194,
+      "name": "§ 5-14-1",
+      "file": "05-business-licenses-and-signs-1.md"
+     },
+     {
+      "n": 196,
+      "name": "§ 5-14-3",
+      "file": "05-business-licenses-and-signs-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "If the fire chief finds a dilapidated building dangerous to traffic or pedestrians, the city commission may set a safety zone with signs barring walking and parking nearby.",
+    "sections": [
+     427
+    ],
+    "cites": [
+     {
+      "n": 427,
+      "name": "Chapter 3",
+      "file": "09-streets-trees-and-fences-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Without a specific penalty, a violation is a misdemeanor: up to $500 fine, six months in jail, or both. Each day a continuing violation lasts is a separate offense.",
+    "sections": [
+     7
+    ],
+    "cites": [
+     {
+      "n": 7,
+      "name": "Chapter 3",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Campers, camping trailers and mobile homes may not be occupied for living or sleeping, even in a rear yard.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 11-4-15",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "noise",
+   "golf-carts",
+   "garage-sales",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "The city's fire code, adopted under § 7-2-1; its text is not in these sections.",
+   "FAA rules in 14 CFR part 77, used for airport height definitions (§ 11-16-2)."
+  ],
+  "topics": {
+   "pets-and-animals": 31,
+   "yards-and-weeds": 28,
+   "fences": 7,
+   "noise": 4,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 33,
+   "traffic": 102,
+   "streets-and-sidewalks": 69,
+   "building-and-permits": 48,
+   "zoning": 98,
+   "housing-and-rentals": 16,
+   "nuisances": 15,
+   "home-business": 7,
+   "business-licenses": 72,
+   "alcohol-and-tobacco": 15,
+   "fire-and-fireworks": 9,
+   "signs": 24,
+   "utilities": 45,
+   "taxes-and-fees": 47,
+   "parks-and-public-property": 20,
+   "public-offenses": 39,
+   "health": 29,
+   "emergencies": 23,
+   "enforcement": 58,
+   "government": 98
+  }
+ }
+}

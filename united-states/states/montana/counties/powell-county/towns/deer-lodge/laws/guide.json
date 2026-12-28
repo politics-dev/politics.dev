@@ -1,0 +1,680 @@
+{
+ "us-mt-deer-lodge/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1057,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, ordinance indexes, copies on file, construction rules, wards, general penalty",
+    "first": 6,
+    "last": 23,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-city-officers-and-departments.md",
+    "label": "Title 2. City officers and departments",
+    "name": "City officers and departments",
+    "about": "Officer terms and duties, fire chief, parks, recreation director, police appointments, complaints",
+    "first": 27,
+    "last": 158,
+    "sections": 103
+   },
+   {
+    "key": "3",
+    "file": "03-street-maintenance-district.md",
+    "label": "Title 3. Street maintenance district",
+    "name": "Street maintenance district",
+    "about": "District boundaries, improvements, square-footage assessments, district fund, sanitary drainage",
+    "first": 163,
+    "last": 179,
+    "sections": 14
+   },
+   {
+    "key": "4",
+    "file": "04-sewer-and-water-service.md",
+    "label": "Title 4. Sewer and water service",
+    "name": "Sewer and water service",
+    "about": "Sewer permits, private disposal ban, wastewater fund, service interruptions, watering schedules",
+    "first": 180,
+    "last": 305,
+    "sections": 95
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-occupation-licenses.md",
+    "label": "Title 5. Business and occupation licenses",
+    "name": "Business and occupation licenses",
+    "about": "Licenses for businesses and amusements, dealer records, alcohol sales areas, parade permits",
+    "first": 308,
+    "last": 394,
+    "sections": 69
+   },
+   {
+    "key": "7",
+    "file": "07-garbage-nuisances-and-fireworks.md",
+    "label": "Title 7. Garbage, nuisances and fireworks",
+    "name": "Garbage, nuisances and fireworks",
+    "about": "Garbage pickup, dumping and burning bans, debris, fireworks sales",
+    "first": 399,
+    "last": 435,
+    "sections": 32
+   },
+   {
+    "key": "8",
+    "file": "08-animals-and-dog-control.md",
+    "label": "Title 8. Animals and dog control",
+    "name": "Animals and dog control",
+    "about": "Animal licensing, rabies control, barking dogs, vicious dogs, impoundment, wild animals",
+    "first": 439,
+    "last": 482,
+    "sections": 42
+   },
+   {
+    "key": "9",
+    "file": "09-noise-and-weapons.md",
+    "label": "Title 9. Noise and weapons",
+    "name": "Noise and weapons",
+    "about": "Noise limits, firearm and bow limits, electric fences, civil defense",
+    "first": 486,
+    "last": 533,
+    "sections": 33
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-rules.md",
+    "label": "Title 10. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Driving rules, speed limits, parking zones, abandoned vehicles, load limits",
+    "first": 537,
+    "last": 638,
+    "sections": 84
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-subdivisions-and-floodplains-1.md",
+    "label": "Title 11. Zoning, subdivisions and floodplains (part 1 of 7)",
+    "name": "Zoning, subdivisions and floodplains",
+    "about": "Definitions, fences, clear vision, nonconforming uses, conditional uses, planned developments, signs",
+    "part": 1,
+    "parts": 7,
+    "first": 641,
+    "last": 730,
+    "sections": 86
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-subdivisions-and-floodplains-2.md",
+    "label": "Title 11. Zoning, subdivisions and floodplains (part 2 of 7)",
+    "name": "Zoning, subdivisions and floodplains",
+    "about": "Lot sizes, setbacks, parking and loading, manufactured homes, downtown district",
+    "part": 2,
+    "parts": 7,
+    "first": 731,
+    "last": 873,
+    "sections": 132
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-subdivisions-and-floodplains-3.md",
+    "label": "Title 11. Zoning, subdivisions and floodplains (part 3 of 7)",
+    "name": "Zoning, subdivisions and floodplains",
+    "about": "Zoning appeals and variances, commission, rezoning hearings, enforcement, plat submittal and review",
+    "part": 3,
+    "parts": 7,
+    "first": 874,
+    "last": 932,
+    "sections": 57
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-subdivisions-and-floodplains-4.md",
+    "label": "Title 11. Zoning, subdivisions and floodplains (part 4 of 7)",
+    "name": "Zoning, subdivisions and floodplains",
+    "about": "Subdivision approval criteria, lot and street design, drainage, utilities, water rights, exemptions",
+    "part": 4,
+    "parts": 7,
+    "first": 933,
+    "last": 980,
+    "sections": 46
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-subdivisions-and-floodplains-5.md",
+    "label": "Title 11. Zoning, subdivisions and floodplains (part 5 of 7)",
+    "name": "Zoning, subdivisions and floodplains",
+    "about": "Annexation, growth policy land use, planning board, planning fees, public works standards",
+    "part": 5,
+    "parts": 7,
+    "first": 982,
+    "last": 1055,
+    "sections": 57
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-subdivisions-and-floodplains-6.md",
+    "label": "Title 11. Zoning, subdivisions and floodplains (part 6 of 7)",
+    "name": "Zoning, subdivisions and floodplains",
+    "about": "Stormwater pollution plans, construction quality control, floodplain administrator, flood hazard areas, floodway",
+    "part": 6,
+    "parts": 7,
+    "first": 1056,
+    "last": 1091,
+    "sections": 33
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-subdivisions-and-floodplains-7.md",
+    "label": "Title 11. Zoning, subdivisions and floodplains (part 7 of 7)",
+    "name": "Zoning, subdivisions and floodplains",
+    "about": "Floodplain permit rules, variances, judicial review, corrective action orders, misdemeanor penalty",
+    "part": 7,
+    "parts": 7,
+    "first": 1092,
+    "last": 1140,
+    "sections": 46
+   },
+   {
+    "key": "12",
+    "file": "12-excavations-and-sidewalks.md",
+    "label": "Title 12. Excavations and sidewalks",
+    "name": "Excavations and sidewalks",
+    "about": "Excavation permits, bonds, barricades, backfilling, sidewalk repair, tree obstructions, skateboarding bans",
+    "first": 1144,
+    "last": 1167,
+    "sections": 18
+   },
+   {
+    "key": "13",
+    "file": "13-gas-utility-franchise.md",
+    "label": "Title 13. Gas utility franchise",
+    "name": "Gas utility franchise",
+    "about": "Gas franchise terms, street use, service, insurance, revocation, franchise fee",
+    "first": 1171,
+    "last": 1198,
+    "sections": 26
+   },
+   {
+    "key": "14",
+    "file": "14-library-cemetery-and-trees.md",
+    "label": "Title 14. Library, cemetery and trees",
+    "name": "Library, cemetery and trees",
+    "about": "Library, cemetery lots and fees, street abandonments, tree trimming and arborist licenses",
+    "first": 1202,
+    "last": 1277,
+    "sections": 62
+   },
+   {
+    "key": "15",
+    "file": "15-building-codes-and-permits.md",
+    "label": "Title 15. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Adopted building codes, building permit fees, inspections, board of appeals, fire code",
+    "first": 1281,
+    "last": 1294,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry needs a city permit, up to six birds, no roosters. Enclosures must be 50 feet from property lines and 100 feet from occupied buildings other than the owner's home.",
+    "sections": [
+     400,
+     742
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 7.01.020",
+      "file": "07-garbage-nuisances-and-fireworks.md"
+     },
+     {
+      "n": 742,
+      "name": "§ 11.01.140.080",
+      "file": "11-zoning-subdivisions-and-floodplains-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months need a yearly city license, issued from January 1 with proof of rabies vaccine. Off your property, a dog must be leashed or otherwise controlled.",
+    "sections": [
+     442,
+     468,
+     439
+    ],
+    "cites": [
+     {
+      "n": 442,
+      "name": "§ 8.02.030",
+      "file": "08-animals-and-dog-control.md"
+     },
+     {
+      "n": 468,
+      "name": "§ 8.04.010",
+      "file": "08-animals-and-dog-control.md"
+     },
+     {
+      "n": 439,
+      "name": "§ 8.02.010",
+      "file": "08-animals-and-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Unlicensed, inoperable vehicles are junk. After notice, you have ten days (excluding weekends and holidays) to make it operable, store it in a garage, or remove it.",
+    "sections": [
+     588,
+     584
+    ],
+    "cites": [
+     {
+      "n": 588,
+      "name": "§ 10.08.070",
+      "file": "10-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 584,
+      "name": "§ 10.08.030",
+      "file": "10-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and plants over eight inches are prohibited, except cultivated gardens. Owners get notice and 14 days to fix it, or face a citation and city cleanup charged to them.",
+    "sections": [
+     403
+    ],
+    "cites": [
+     {
+      "n": 403,
+      "name": "§ 7.01.050",
+      "file": "07-garbage-nuisances-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to six feet may sit on lot lines, but four feet in a front yard. Electric fences are banned citywide, though one section exempts AS districts.",
+    "sections": [
+     663,
+     519
+    ],
+    "cites": [
+     {
+      "n": 663,
+      "name": "§ 11.01.040.110",
+      "file": "11-zoning-subdivisions-and-floodplains-1.md"
+     },
+     {
+      "n": 519,
+      "name": "§ 9.24.010",
+      "file": "09-noise-and-weapons.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor or open burning is banned, including garbage and refuse. Enclosed fire pits are allowed, but wood fire pits are barred during Stage 2 or higher county fire restrictions.",
+    "sections": [
+     422,
+     423
+    ],
+    "cites": [
+     {
+      "n": 422,
+      "name": "§ 7.03.010",
+      "file": "07-garbage-nuisances-and-fireworks.md"
+     },
+     {
+      "n": 423,
+      "name": "§ 7.03.020",
+      "file": "07-garbage-nuisances-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be used June 30 to July 5 and December 31 to January 1, not after 10 p.m., or 1 a.m. on July 5 and January 1.",
+    "sections": [
+     430,
+     429
+    ],
+    "cites": [
+     {
+      "n": 430,
+      "name": "§ 7.04.020",
+      "file": "07-garbage-nuisances-and-fireworks.md"
+     },
+     {
+      "n": 429,
+      "name": "§ 7.04.010",
+      "file": "07-garbage-nuisances-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that unreasonably disturbs others is barred, including yelling and residential engine noise. Music or car stereos plainly audible over 50 feet away also violate the rule.",
+    "sections": [
+     489
+    ],
+    "cites": [
+     {
+      "n": 489,
+      "name": "§ 9.02.040",
+      "file": "09-noise-and-weapons.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The city provides refuse containers for residential collection. Only owners or authorized collectors may disturb them. Dumping waste in public ways, creeks or rivers is banned.",
+    "sections": [
+     486,
+     481,
+     402
+    ],
+    "cites": [
+     {
+      "n": 486,
+      "name": "§ 9.02.010",
+      "file": "09-noise-and-weapons.md"
+     },
+     {
+      "n": 481,
+      "name": "§ 8.04.110",
+      "file": "08-animals-and-dog-control.md"
+     },
+     {
+      "n": 402,
+      "name": "§ 7.01.040",
+      "file": "07-garbage-nuisances-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "An RV or trailer may not be lived in on a city street for over a week. Oversized trucks and RVs face residential-zone limits, with exceptions.",
+    "sections": [
+     563,
+     556
+    ],
+    "cites": [
+     {
+      "n": 563,
+      "name": "§ 10.04.090",
+      "file": "10-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 556,
+      "name": "§ 10.04.020",
+      "file": "10-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Erecting, moving, adding to or structurally altering any building needs a city permit under the International Building Code. Permits lapse if work does not start within 90 days.",
+    "sections": [
+     861,
+     863
+    ],
+    "cites": [
+     {
+      "n": 861,
+      "name": "§ 11.01.270.020",
+      "file": "11-zoning-subdivisions-and-floodplains-2.md"
+     },
+     {
+      "n": 863,
+      "name": "§ 11.01.270.040",
+      "file": "11-zoning-subdivisions-and-floodplains-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious animals bite or try to bite a person without provocation, or were trained for fighting. Such dogs must be confined indoors or in a secure enclosure, muzzled when out.",
+    "sections": [
+     467,
+     449
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 8.04.006",
+      "file": "08-animals-and-dog-control.md"
+     },
+     {
+      "n": 449,
+      "name": "§ 8.02.100",
+      "file": "08-animals-and-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-16s may not loiter, or operate or ride in vehicles, on city streets or alleys from 10 p.m. to 5 a.m. without an errand. Exceptions: parent-directed errands, emergencies, school, work.",
+    "sections": [
+     511
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 9.18.010",
+      "file": "09-noise-and-weapons.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools may not sit in a required front yard. A pool no more than six feet high may go in a required side or rear yard.",
+    "sections": [
+     665
+    ],
+    "cites": [
+     {
+      "n": 665,
+      "name": "§ 11.01.040.130",
+      "file": "11-zoning-subdivisions-and-floodplains-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a City Council conditional use permit. Major ones, with regular client visits or non-resident staff, need public hearings and cap signs at 12 square feet.",
+    "sections": [
+     712,
+     711,
+     310
+    ],
+    "cites": [
+     {
+      "n": 712,
+      "name": "§ 11.01.120.080",
+      "file": "11-zoning-subdivisions-and-floodplains-1.md"
+     },
+     {
+      "n": 711,
+      "name": "§ 11.01.120.070",
+      "file": "11-zoning-subdivisions-and-floodplains-1.md"
+     },
+     {
+      "n": 310,
+      "name": "§ 5.02.030",
+      "file": "05-business-and-occupation-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers count as itinerant vendors. Anyone doing business in city limits must get a city business license before starting; operating without one is a misdemeanor.",
+    "sections": [
+     310,
+     311,
+     314
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "§ 5.02.030",
+      "file": "05-business-and-occupation-licenses.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 5.02.040",
+      "file": "05-business-and-occupation-licenses.md"
+     },
+     {
+      "n": 314,
+      "name": "§ 5.02.070",
+      "file": "05-business-and-occupation-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A bed and breakfast inn is an owner-occupied facility with up to five rooms, with stays under 30 days. Where it may operate is set by zoning.",
+    "sections": [
+     644
+    ],
+    "cites": [
+     {
+      "n": 644,
+      "name": "§ 11.01.010.040",
+      "file": "11-zoning-subdivisions-and-floodplains-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After a fire, the City Council can by resolution order a dangerous standing portion of a building removed. Unsafe residential work can be halted by written stop-work order.",
+    "sections": [
+     116,
+     1291
+    ],
+    "cites": [
+     {
+      "n": 116,
+      "name": "§ 2.20.090",
+      "file": "02-city-officers-and-departments.md"
+     },
+     {
+      "n": 1291,
+      "name": "§ 15.02.110",
+      "file": "15-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who is responsible for the sidewalk in front of my home?",
+    "a": "Owners of property along a street must keep the abutting public sidewalks, curbs and gutters in good repair and reasonably safe, and are liable for damages from neglect.",
+    "sections": [
+     1161,
+     1162
+    ],
+    "cites": [
+     {
+      "n": 1161,
+      "name": "§ 12.06.010",
+      "file": "12-excavations-and-sidewalks.md"
+     },
+     {
+      "n": 1162,
+      "name": "§ 12.06.020",
+      "file": "12-excavations-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless another penalty applies, a violation is a misdemeanor: up to $500 fine, six months jail, or both, and each day is a separate offense. Parking fines run $1 to $50.",
+    "sections": [
+     22,
+     568
+    ],
+    "cites": [
+     {
+      "n": 22,
+      "name": "§ 1.08.010",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 568,
+      "name": "§ 10.04.140",
+      "file": "10-traffic-and-parking-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "sheds",
+   "garage-sales",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The zoning rules, including the official zoning map and district uses and setbacks: adopted by reference in § 11.01.020.010.",
+   "The building codes, including the International Building Code and others: adopted by reference in § 15.02.010."
+  ],
+  "topics": {
+   "pets-and-animals": 47,
+   "yards-and-weeds": 29,
+   "fences": 7,
+   "noise": 13,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 47,
+   "traffic": 64,
+   "streets-and-sidewalks": 106,
+   "building-and-permits": 73,
+   "zoning": 296,
+   "housing-and-rentals": 44,
+   "nuisances": 33,
+   "home-business": 6,
+   "business-licenses": 79,
+   "alcohol-and-tobacco": 36,
+   "fire-and-fireworks": 31,
+   "signs": 12,
+   "utilities": 146,
+   "taxes-and-fees": 53,
+   "parks-and-public-property": 47,
+   "public-offenses": 44,
+   "health": 44,
+   "emergencies": 79,
+   "enforcement": 127,
+   "government": 199
+  }
+ }
+}

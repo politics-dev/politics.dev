@@ -1,0 +1,576 @@
+{
+ "us-nv-fallon/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 549,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How titles and sections are organized and cited",
+    "first": 19,
+    "last": 43,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Title 2. City government",
+    "name": "City government",
+    "about": "Council and mayor pay, elections, wards, employee discipline",
+    "first": 46,
+    "last": 142,
+    "sections": 79
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-taxes-1.md",
+    "label": "Title 5. Business licenses and taxes (part 1 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Business license fees, lodging tax, cabaret licenses, junk storage, tourism authority",
+    "part": 1,
+    "parts": 2,
+    "first": 147,
+    "last": 207,
+    "sections": 43
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-taxes-2.md",
+    "label": "Title 5. Business licenses and taxes (part 2 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Gaming licenses, shopping cart rules, license suspension and revocation",
+    "part": 2,
+    "parts": 2,
+    "first": 209,
+    "last": 240,
+    "sections": 29
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, impoundment, dangerous dogs, noisy dogs, exotic animals, rabies",
+    "first": 243,
+    "last": 266,
+    "sections": 21
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-nuisances.md",
+    "label": "Title 8. Health and nuisances",
+    "name": "Health and nuisances",
+    "about": "Health district, unsafe buildings, nuisance abatement, trash pickup rates, burning",
+    "first": 270,
+    "last": 335,
+    "sections": 47
+   },
+   {
+    "key": "9",
+    "file": "09-public-offenses.md",
+    "label": "Title 9. Public offenses",
+    "name": "Public offenses",
+    "about": "Disorderly conduct, battery, prostitution, billposting, obscene materials, fireworks",
+    "first": 346,
+    "last": 394,
+    "sections": 24
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Stop signs, parking limits, parking meters, reckless driving, bicycles, crosswalks",
+    "first": 398,
+    "last": 468,
+    "sections": 53
+   },
+   {
+    "key": "11",
+    "file": "11.md",
+    "label": "Title 11",
+    "name": "",
+    "about": "Violation penalties, additional remedies, meetings",
+    "first": 472,
+    "last": 475,
+    "sections": 3
+   },
+   {
+    "key": "13",
+    "file": "13-sidewalks-and-curbs.md",
+    "label": "Title 13. Sidewalks and curbs",
+    "name": "Sidewalks and curbs",
+    "about": "Sidewalk and curb construction, application hearings, procedures",
+    "first": 479,
+    "last": 491,
+    "sections": 9
+   },
+   {
+    "key": "14",
+    "file": "14-water-utility.md",
+    "label": "Title 14. Water utility",
+    "name": "Water utility",
+    "about": "Water connections, grease interceptors, water rights dedication, facilities standards",
+    "first": 493,
+    "last": 515,
+    "sections": 12
+   },
+   {
+    "key": "16",
+    "file": "16-fire-code.md",
+    "label": "Title 16. Fire code",
+    "name": "Fire code",
+    "about": "Fire codes, gasoline dispensing, underground tanks, fire lanes",
+    "first": 519,
+    "last": 532,
+    "sections": 12
+   },
+   {
+    "key": "17",
+    "file": "17-building-and-construction.md",
+    "label": "Title 17. Building and construction",
+    "name": "Building and construction",
+    "about": "Building codes, street cuts, dust control, flood hazard areas, variances",
+    "first": 535,
+    "last": 582,
+    "sections": 36
+   },
+   {
+    "key": "18",
+    "file": "18-site-plans-and-development.md",
+    "label": "Title 18. Site plans and development",
+    "name": "Site plans and development",
+    "about": "Site plan contents, streets, parking, water and sewer, signs, fences, pools",
+    "first": 583,
+    "last": 610,
+    "sections": 25
+   },
+   {
+    "key": "20",
+    "file": "20-subdivisions.md",
+    "label": "Title 20. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision maps, street dedications, inspections, development agreements, reimbursements",
+    "first": 614,
+    "last": 654,
+    "sections": 36
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-and-land-use.md",
+    "label": "Title 21. Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Permitted uses, lot sizes, parking, junkyards, noise control, historic district",
+    "first": 657,
+    "last": 808,
+    "sections": 115
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dog licenses run July 1 to June 30: $2.50 for males and spayed females, $5 for unspayed. Dogs off their owner's land need a leash of five feet or less.",
+    "sections": [
+     249,
+     250
+    ],
+    "cites": [
+     {
+      "n": 249,
+      "name": "§ 6.08.050",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 250,
+      "name": "§ 6.08.070",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residence districts, front yards and corner clear-vision zones allow fences up to 3 feet, or 4 feet if open like chain link. Other required yards allow up to 6 feet.",
+    "sections": [
+     696
+    ],
+    "cites": [
+     {
+      "n": 696,
+      "name": "Residence districts generally",
+      "file": "21-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "The shown sections set no height limit. Owners must dig up or destroy weeds before they bloom, and keep weeds and dry grass off the abutting sidewalk and alley.",
+    "sections": [
+     294,
+     312
+    ],
+    "cites": [
+     {
+      "n": 294,
+      "name": "§ 8.12.050",
+      "file": "08-health-and-nuisances.md"
+     },
+     {
+      "n": 312,
+      "name": "§ 8.16.130",
+      "file": "08-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk or unregistered vehicles can't be kept in the city, except up to two hidden by a fence or in a garage on private land. Dealers, farms and repair shops are exempt.",
+    "sections": [
+     295
+    ],
+    "cites": [
+     {
+      "n": 295,
+      "name": "§ 8.12.080",
+      "file": "08-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting owners and occupants must clear snow and ice from the sidewalk within 24 hours after a storm. If they don't, the city may clear it and charge the cost.",
+    "sections": [
+     484
+    ],
+    "cites": [
+     {
+      "n": 484,
+      "name": "Sidewalks",
+      "file": "13-sidewalks-and-curbs.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Garbage burning is banned. Leaves and dry weeds may be burned in daylight on fire-marshal-approved days. Bonfires and outdoor yard-waste burning need fire chief or marshal permission.",
+    "sections": [
+     312,
+     394
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 8.16.130",
+      "file": "08-health-and-nuisances.md"
+     },
+     {
+      "n": 394,
+      "name": "§ 9.64.010",
+      "file": "09-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Within city limits, selling, giving away or setting off fireworks is unlawful. Only public displays with written city council permission are allowed.",
+    "sections": [
+     394
+    ],
+    "cites": [
+     {
+      "n": 394,
+      "name": "§ 9.64.010",
+      "file": "09-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Vehicle exhaust that is loud and annoying is banned. Unnecessary horns, sirens or noise are banned within two hundred feet of a hospital. Loud noise that disturbs the peace is defined in 9.28.010.",
+    "sections": [
+     408,
+     451,
+     365
+    ],
+    "cites": [
+     {
+      "n": 408,
+      "name": "§ 10.16.080",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 451,
+      "name": "Sections",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 365,
+      "name": "§ 9.28.010",
+      "file": "09-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. A city engineer permit is needed before building, altering or erecting any building, fence, sign or other structure, including plumbing, mechanical and electrical work.",
+    "sections": [
+     542
+    ],
+    "cites": [
+     {
+      "n": 542,
+      "name": "§ 17.08.110",
+      "file": "17-building-and-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory uses in R-2 and R-C districts must sit at least 10 feet from the main building. Any structure needs a city engineer permit first.",
+    "sections": [
+     727,
+     733,
+     542
+    ],
+    "cites": [
+     {
+      "n": 727,
+      "name": "§ 21.36.010",
+      "file": "21-zoning-and-land-use.md"
+     },
+     {
+      "n": 733,
+      "name": "§ 21.40.010",
+      "file": "21-zoning-and-land-use.md"
+     },
+     {
+      "n": 542,
+      "name": "§ 17.08.110",
+      "file": "17-building-and-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Living in an RV or mobile home outside a park is banned. In residential areas, RVs may park in carports or enclosed structures, and in side or rear yards under conditions.",
+    "sections": [
+     605
+    ],
+    "cites": [
+     {
+      "n": 605,
+      "name": "Vehicles outside parks",
+      "file": "18-site-plans-and-development.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Three or more garage or yard sales in one calendar year count as a business. Religious, charitable and nonprofit fundraising is excluded.",
+    "sections": [
+     148
+    ],
+    "cites": [
+     {
+      "n": 148,
+      "name": "§ 5.01.020",
+      "file": "05-business-licenses-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In R-C transition districts, owner-run service businesses may use up to one-third of the ground floor, with no employees, special equipment, or sign over two square feet.",
+    "sections": [
+     733
+    ],
+    "cites": [
+     {
+      "n": 733,
+      "name": "§ 21.40.010",
+      "file": "21-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and canvassers need a city license first. Charitable, religious and fraternal fundraisers are exempt. Licenses expire at the end of the year issued.",
+    "sections": [
+     175
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "§ 5.16.100",
+      "file": "05-business-licenses-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Licensed lodging operators must add the transient lodging tax to guests' charges and show it separately on receipts. The shown text does not say when a home may be rented short term.",
+    "sections": [
+     197
+    ],
+    "cites": [
+     {
+      "n": 197,
+      "name": "§ 5.48.050",
+      "file": "05-business-licenses-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In mobile home and RV parks, pools must meet state health rules and be protected against unauthorized access. The shown text covers only pools in those parks.",
+    "sections": [
+     604
+    ],
+    "cites": [
+     {
+      "n": 604,
+      "name": "§ 18.28.120",
+      "file": "18-site-plans-and-development.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Fierce, dangerous or vicious dogs must be kept penned, and loose ones can be impounded. A dog whose license is revoked as dangerous may be destroyed. The sections do not define dangerous dogs or name breeds.",
+    "sections": [
+     254,
+     255
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 6.08.130",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 255,
+      "name": "§ 6.08.140",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners, tenants and occupants may not let a building become unsafe or dangerous, and cellar openings must stay closed except when in use.",
+    "sections": [
+     294
+    ],
+    "cites": [
+     {
+      "n": 294,
+      "name": "§ 8.12.050",
+      "file": "08-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "In mobile home and RV parks, refuse must go in watertight, rodent-proof containers within 150 feet of each site. The shown text covers only those parks.",
+    "sections": [
+     588,
+     597
+    ],
+    "cites": [
+     {
+      "n": 588,
+      "name": "§ 18.20.220",
+      "file": "18-site-plans-and-development.md"
+     },
+     {
+      "n": 597,
+      "name": "§ 18.24.130",
+      "file": "18-site-plans-and-development.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation of the animal-control enforcement chapter is a misdemeanor, fined up to one thousand dollars, up to six months in jail, or both. Other chapters set their own fines.",
+    "sections": [
+     266,
+     181
+    ],
+    "cites": [
+     {
+      "n": 266,
+      "name": "Enforcement procedures--penalty for violations",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 181,
+      "name": "§ 5.40.100",
+      "file": "05-business-licenses-and-taxes-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The fire code: the 2018 International Fire Code is adopted by reference (§ 16.04.020), so its fire rules are not shown here.",
+   "The building code: the 2012 International Building Code is adopted by reference (§ 17.04.020), so its construction rules are not shown here."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 8,
+   "fences": 3,
+   "noise": 6,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 41,
+   "traffic": 52,
+   "streets-and-sidewalks": 41,
+   "building-and-permits": 18,
+   "zoning": 155,
+   "housing-and-rentals": 44,
+   "nuisances": 27,
+   "home-business": 1,
+   "business-licenses": 51,
+   "alcohol-and-tobacco": 21,
+   "fire-and-fireworks": 22,
+   "signs": 2,
+   "utilities": 27,
+   "taxes-and-fees": 32,
+   "parks-and-public-property": 11,
+   "public-offenses": 44,
+   "health": 25,
+   "emergencies": 16,
+   "enforcement": 62,
+   "government": 115
+  }
+ }
+}

@@ -1,0 +1,682 @@
+{
+ "us-nh-conway-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 505,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town meetings, elections, vacancies, town manager, clerk, trustees, budget committee, commissions",
+    "first": 5,
+    "last": 29,
+    "sections": 24
+   },
+   {
+    "key": "12",
+    "file": "012.md",
+    "label": "Chapter 12",
+    "name": "",
+    "about": "Public consumption prohibited, enforcement, violations and penalties",
+    "first": 33,
+    "last": 35,
+    "sections": 3
+   },
+   {
+    "key": "16",
+    "file": "016-carnival-ride-safety.md",
+    "label": "Chapter 16. Carnival ride safety",
+    "name": "Carnival ride safety",
+    "about": "Carnival and amusement ride safety inspections, daily checklist",
+    "first": 39,
+    "last": 40,
+    "sections": 2
+   },
+   {
+    "key": "23",
+    "file": "023-building-permits-and-energy-systems.md",
+    "label": "Chapter 23. Building permits and energy systems",
+    "name": "Building permits and energy systems",
+    "about": "Wood heating, solar and wind systems, building permits, contractor registration, permit fees",
+    "first": 44,
+    "last": 70,
+    "sections": 24
+   },
+   {
+    "key": "26",
+    "file": "026-community-revitalization-tax-relief.md",
+    "label": "Chapter 26. Community revitalization tax relief",
+    "name": "Community revitalization tax relief",
+    "about": "Tax relief incentives, tax relief duration, public benefit covenants, tax liability resumption",
+    "first": 72,
+    "last": 82,
+    "sections": 11
+   },
+   {
+    "key": "35",
+    "file": "035.md",
+    "label": "Chapter 35",
+    "name": "",
+    "about": "Statutory restrictions, definitions, prohibited conduct, enforcement, violations and penalties",
+    "first": 86,
+    "last": 90,
+    "sections": 5
+   },
+   {
+    "key": "41",
+    "file": "041-surface-water-connections.md",
+    "label": "Chapter 41. Surface water connections",
+    "name": "Surface water connections",
+    "about": "Connection restrictions, surface water disposal permits, existing connections, penalties",
+    "first": 93,
+    "last": 96,
+    "sections": 4
+   },
+   {
+    "key": "47",
+    "file": "047-excavation-and-reclamation-permits.md",
+    "label": "Chapter 47. Excavation and reclamation permits",
+    "name": "Excavation and reclamation permits",
+    "about": "Permit terms, financial securities, reclamation agreements and standards, operational standards, waivers",
+    "first": 98,
+    "last": 112,
+    "sections": 15
+   },
+   {
+    "key": "53",
+    "file": "053-fireworks-sales-ban.md",
+    "label": "Chapter 53. Fireworks sales ban",
+    "name": "Fireworks sales ban",
+    "about": "Display and sale of consumer fireworks banned, definitions, violations and penalties",
+    "first": 114,
+    "last": 116,
+    "sections": 3
+   },
+   {
+    "key": "62",
+    "file": "062-sales-and-soliciting-limits.md",
+    "label": "Chapter 62. Sales and soliciting limits",
+    "name": "Sales and soliciting limits",
+    "about": "Sales and soliciting restrictions, deliveries permitted, violations and penalties",
+    "first": 120,
+    "last": 125,
+    "sections": 5
+   },
+   {
+    "key": "67",
+    "file": "067-private-dumps-and-storage-sites.md",
+    "label": "Chapter 67. Private dumps and storage sites",
+    "name": "Private dumps and storage sites",
+    "about": "Privately owned dumps and storage facilities barred without voter approval, definitions",
+    "first": 129,
+    "last": 130,
+    "sections": 2
+   },
+   {
+    "key": "72",
+    "file": "072-rental-housing-standards.md",
+    "label": "Chapter 72. Rental housing standards",
+    "name": "Rental housing standards",
+    "about": "Housing standards, rental property permits, compliance duties, enforcement, definitions",
+    "first": 132,
+    "last": 142,
+    "sections": 11
+   },
+   {
+    "key": "90",
+    "file": "090-town-parks-and-fields.md",
+    "label": "Chapter 90. Town parks and fields",
+    "name": "Town parks and fields",
+    "about": "Field and park use, baseball limits, smoking ban, Meeting House use, hours",
+    "first": 146,
+    "last": 176,
+    "sections": 23
+   },
+   {
+    "key": "95",
+    "file": "095-public-drinking-and-loitering.md",
+    "label": "Chapter 95. Public drinking and loitering",
+    "name": "Public drinking and loitering",
+    "about": "Public alcohol consumption, loitering on sidewalks and near doors, trespassing, penalties",
+    "first": 180,
+    "last": 188,
+    "sections": 8
+   },
+   {
+    "key": "97",
+    "file": "097-noise-rules.md",
+    "label": "Chapter 97. Noise rules",
+    "name": "Noise rules",
+    "about": "Vehicle noise, other noise, exemptions, violations and penalties, when effective",
+    "first": 190,
+    "last": 199,
+    "sections": 10
+   },
+   {
+    "key": "98",
+    "file": "098.md",
+    "label": "Chapter 98",
+    "name": "",
+    "about": "Purpose, applicability, definitions, plan submittal and approval, design standards",
+    "first": 201,
+    "last": 205,
+    "sections": 5
+   },
+   {
+    "key": "99",
+    "file": "099.md",
+    "label": "Chapter 99",
+    "name": "",
+    "about": "Prohibited conduct, public health rules, notice of removal, town abatement, removal costs",
+    "first": 207,
+    "last": 216,
+    "sections": 10
+   },
+   {
+    "key": "105",
+    "file": "105-sewers-and-setbacks.md",
+    "label": "Chapter 105. Sewers and setbacks",
+    "name": "Sewers and setbacks",
+    "about": "Wetland and surface water setbacks, system testing, new systems, fees, enforcement, sewers",
+    "first": 220,
+    "last": 238,
+    "sections": 18
+   },
+   {
+    "key": "110",
+    "file": "110-site-plan-review.md",
+    "label": "Chapter 110. Site plan review",
+    "name": "Site plan review",
+    "about": "Parking, loading, storm drainage, landscaping, floodplain construction, outdoor display, as-built plans",
+    "first": 241,
+    "last": 293,
+    "sections": 51
+   },
+   {
+    "key": "115",
+    "file": "115-solid-waste-and-recycling.md",
+    "label": "Chapter 115. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Mandatory recycling, hazardous waste, tipping fees, vehicle stickers, scavenging, unlawful dumping",
+    "first": 296,
+    "last": 318,
+    "sections": 23
+   },
+   {
+    "key": "120",
+    "file": "120.md",
+    "label": "Chapter 120",
+    "name": "",
+    "about": "Permit application, permit conditions, revocation, fees and deposits, removal responsibility, appeals",
+    "first": 321,
+    "last": 332,
+    "sections": 12
+   },
+   {
+    "key": "125",
+    "file": "125-street-and-sidewalk-work.md",
+    "label": "Chapter 125. Street and sidewalk work",
+    "name": "Street and sidewalk work",
+    "about": "Work in streets, drainage, trees, grading, winter operations, replacement materials, violation penalties",
+    "first": 336,
+    "last": 360,
+    "sections": 21
+   },
+   {
+    "key": "130",
+    "file": "130-subdivision-of-land.md",
+    "label": "Chapter 130. Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Plat filing, design review, reserve strips, topsoil, bridges, open space, performance inspections",
+    "first": 363,
+    "last": 429,
+    "sections": 66
+   },
+   {
+    "key": "135",
+    "file": "135.md",
+    "label": "Chapter 135",
+    "name": "",
+    "about": "Payment acceptance, billing periods, amounts, exemptions, qualifications, credit eligibility, applications",
+    "first": 433,
+    "last": 452,
+    "sections": 13
+   },
+   {
+    "key": "140",
+    "file": "140-taxicab-licenses.md",
+    "label": "Chapter 140. Taxicab licenses",
+    "name": "Taxicab licenses",
+    "about": "Taxi licenses, operator licenses, insurance, cruising, curb pickups, markings, revocation",
+    "first": 454,
+    "last": 468,
+    "sections": 15
+   },
+   {
+    "key": "144",
+    "file": "144-development-rights-transfers.md",
+    "label": "Chapter 144. Development rights transfers",
+    "name": "Development rights transfers",
+    "about": "Development rights transfers, transfer areas, transfer standards, conditional use permits, transfer fees",
+    "first": 470,
+    "last": 480,
+    "sections": 11
+   },
+   {
+    "key": "148",
+    "file": "148-trails-and-noise-curfew.md",
+    "label": "Chapter 148. Trails and noise curfew",
+    "name": "Trails and noise curfew",
+    "about": "Use restrictions in certain areas, trail designations, noise curfew, violations and penalties",
+    "first": 483,
+    "last": 487,
+    "sections": 5
+   },
+   {
+    "key": "152",
+    "file": "152-parking-and-traffic-rules.md",
+    "label": "Chapter 152. Parking and traffic rules",
+    "name": "Parking and traffic rules",
+    "about": "Parking limits, handicapped spaces, stop intersections, traffic signals, one-way streets, abandoned cars",
+    "first": 491,
+    "last": 521,
+    "sections": 29
+   },
+   {
+    "key": "156",
+    "file": "156.md",
+    "label": "Chapter 156",
+    "name": "",
+    "about": "Licenses, fees and expiration, insurance, parking and routes, equipment, operating restrictions, penalties",
+    "first": 523,
+    "last": 530,
+    "sections": 8
+   },
+   {
+    "key": "160",
+    "file": "160.md",
+    "label": "Chapter 160",
+    "name": "",
+    "about": "Prohibited acts and exceptions, permit issuance, special conditions, violations and penalties",
+    "first": 533,
+    "last": 536,
+    "sections": 3
+   },
+   {
+    "key": "164",
+    "file": "164-former-prisoner-of-war-fee-waiver.md",
+    "label": "Chapter 164. Former prisoner of war fee waiver",
+    "name": "Former prisoner of war fee waiver",
+    "about": "Waiver of motor vehicle registration fee for former prisoners of war",
+    "first": 538,
+    "last": 538,
+    "sections": 1
+   },
+   {
+    "key": "170",
+    "file": "170.md",
+    "label": "Chapter 170",
+    "name": "",
+    "about": "Purpose, definitions, locations, density limits, authorization duration, signage, state approval, permits",
+    "first": 540,
+    "last": 548,
+    "sections": 9
+   },
+   {
+    "key": "179",
+    "file": "179.md",
+    "label": "Chapter 179",
+    "name": "",
+    "about": "Authority, definitions, review procedure, standards, abandonment, violations, penalties",
+    "first": 550,
+    "last": 556,
+    "sections": 7
+   },
+   {
+    "key": "190",
+    "file": "190-zoning-rules-1.md",
+    "label": "Chapter 190. Zoning rules (part 1 of 6)",
+    "name": "Zoning rules",
+    "about": "Zoning title and purpose, board of adjustment, helicopters, utilities, residential and agricultural districts",
+    "part": 1,
+    "parts": 6,
+    "first": 559,
+    "last": 574,
+    "sections": 16
+   },
+   {
+    "key": "190",
+    "file": "190-zoning-rules-2.md",
+    "label": "Chapter 190. Zoning rules (part 2 of 6)",
+    "name": "Zoning rules",
+    "about": "North Conway village residential and Center Conway village commercial districts",
+    "part": 2,
+    "parts": 6,
+    "first": 575,
+    "last": 576,
+    "sections": 2
+   },
+   {
+    "key": "190",
+    "file": "190-zoning-rules-3.md",
+    "label": "Chapter 190. Zoning rules (part 3 of 6)",
+    "name": "Zoning rules",
+    "about": "Conway Village Commercial district, permitted uses, density",
+    "part": 3,
+    "parts": 6,
+    "first": 577,
+    "last": 577,
+    "sections": 1
+   },
+   {
+    "key": "190",
+    "file": "190-zoning-rules-4.md",
+    "label": "Chapter 190. Zoning rules (part 4 of 6)",
+    "name": "Zoning rules",
+    "about": "North Conway Village Commercial district, permitted uses, density",
+    "part": 4,
+    "parts": 6,
+    "first": 578,
+    "last": 578,
+    "sections": 1
+   },
+   {
+    "key": "190",
+    "file": "190-zoning-rules-5.md",
+    "label": "Chapter 190. Zoning rules (part 5 of 6)",
+    "name": "Zoning rules",
+    "about": "Regional commercial, recreational resort and mountain conservation overlay districts",
+    "part": 5,
+    "parts": 6,
+    "first": 579,
+    "last": 587,
+    "sections": 9
+   },
+   {
+    "key": "190",
+    "file": "190-zoning-rules-6.md",
+    "label": "Chapter 190. Zoning rules (part 6 of 6)",
+    "name": "Zoning rules",
+    "about": "Floodplain, shoreline, wetland, groundwater and parkway overlay districts, nonconforming uses",
+    "part": 6,
+    "parts": 6,
+    "first": 588,
+    "last": 601,
+    "sections": 14
+   },
+   {
+    "key": "195",
+    "file": "195-inclusionary-housing.md",
+    "label": "Chapter 195. Inclusionary housing",
+    "name": "Inclusionary housing",
+    "about": "Purpose, authority, applicability, inclusionary housing developments, meeting rules",
+    "first": 603,
+    "last": 607,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes for structural changes, footprint expansions, moving a building, and residential improvements over $1,500 per structure per year. Commercial work of any value needs one too.",
+    "sections": [
+     59
+    ],
+    "cites": [
+     {
+      "n": 59,
+      "name": "§ 23-13",
+      "file": "023-building-permits-and-energy-systems.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "No housing unit may be rented without a rental property permit, valid three years unless the property is found noncompliant.",
+    "sections": [
+     138
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "§ 72-3",
+      "file": "072-rental-housing-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessarily loud noise that annoys others is unlawful within town limits. Construction vehicles, power tools and lawn mowers may not be used 10 p.m. to 7 a.m.",
+    "sections": [
+     195
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 97-6",
+      "file": "097-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes to the transfer station, which needs a vehicle sticker for residents and taxpayers. Temporary permit: $5 per bag up to 40 gallons.",
+    "sections": [
+     310
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "§ 115-15",
+      "file": "115-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large unless accompanied by their owner or custodian, except when hunting, guarding, herding livestock, competing or training.",
+    "sections": [
+     88
+    ],
+    "cites": [
+     {
+      "n": 88,
+      "name": "§ 35-3",
+      "file": "035.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Displaying or selling consumer fireworks is not allowed within town limits. Fireworks displays at special events need a state permit.",
+    "sections": [
+     115,
+     325
+    ],
+    "cites": [
+     {
+      "n": 115,
+      "name": "§ 53-2",
+      "file": "053-fireworks-sales-ban.md"
+     },
+     {
+      "n": 325,
+      "name": "§ 120-5",
+      "file": "120.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking tobacco is banned at the town recreation sites listed in § 90-20, including Schouler Park, Davis Park and Conway Lake Beach. Vaping is not named.",
+    "sections": [
+     157,
+     172
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 90-9",
+      "file": "090-town-parks-and-fields.md"
+     },
+     {
+      "n": 172,
+      "name": "§ 90-20",
+      "file": "090-town-parks-and-fields.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Police may tow away abandoned vehicles, or vehicles parked as a traffic hazard, and return them after paying towing and storage fees. The section does not define abandoned.",
+    "sections": [
+     515
+    ],
+    "cites": [
+     {
+      "n": 515,
+      "name": "§ 152-24",
+      "file": "152-parking-and-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "A campsite may be used only for seasonal recreational camping, never residential use, for no more than 180 days a year.",
+    "sections": [
+     210,
+     215
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 99-3",
+      "file": "099.md"
+     },
+     {
+      "n": 215,
+      "name": "§ 99-8",
+      "file": "099.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Center Conway Village Commercial district: yard sales allowed, but no household may hold them on more than six days a year.",
+    "sections": [
+     576
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 190-17",
+      "file": "190-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A storage shed is 125 square feet or less, 15 feet or less in height, with no plumbing or heating (definition).",
+    "sections": [
+     601
+    ],
+    "cites": [
+     {
+      "n": 601,
+      "name": "Window & Signage Measurements Explained",
+      "file": "190-zoning-rules-6.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Zoning violations can bring a civil penalty by land use citation or a cease-and-desist order. Some other violations, such as alcohol and life-safety rules, carry fines the Selectmen set.",
+    "sections": [
+     564,
+     35,
+     49
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 190-6",
+      "file": "190-zoning-rules-1.md"
+     },
+     {
+      "n": 35,
+      "name": "§ 12-3",
+      "file": "012.md"
+     },
+     {
+      "n": 49,
+      "name": "§ 23-5",
+      "file": "023-building-permits-and-energy-systems.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "home-business",
+   "door-to-door",
+   "curfew",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Fire and life safety: the National Life Safety Code, adopted by § 23-5.",
+   "Sprinklers: NFPA 13D for one- and two-family homes, adopted by § 23-8.",
+   "Zoning uses: the Permitted Use Table attachment, which lists allowed uses by district, is referred to in § 190-13."
+  ],
+  "topics": {
+   "pets-and-animals": 7,
+   "yards-and-weeds": 7,
+   "noise": 10,
+   "trash-and-burning": 27,
+   "parking-and-vehicles": 28,
+   "traffic": 36,
+   "streets-and-sidewalks": 46,
+   "building-and-permits": 39,
+   "zoning": 177,
+   "housing-and-rentals": 27,
+   "nuisances": 8,
+   "home-business": 1,
+   "business-licenses": 44,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 11,
+   "signs": 20,
+   "utilities": 41,
+   "taxes-and-fees": 39,
+   "parks-and-public-property": 40,
+   "public-offenses": 13,
+   "health": 24,
+   "emergencies": 6,
+   "enforcement": 48,
+   "government": 70
+  }
+ }
+}

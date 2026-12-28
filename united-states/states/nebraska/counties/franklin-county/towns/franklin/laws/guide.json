@@ -1,0 +1,519 @@
+{
+ "us-ne-franklin/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 595,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance 908 revising all city ordinances, repealing prior ones, parallel references",
+    "first": 5,
+    "last": 17,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-and-finances-1.md",
+    "label": "Chapter 1. City government and finances (part 1 of 2)",
+    "name": "City government and finances",
+    "about": "Mayor, council, appointed officials, meetings, ordinance passage, elections, voter rules, recall",
+    "part": 1,
+    "parts": 2,
+    "first": 20,
+    "last": 86,
+    "sections": 61
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-and-finances-2.md",
+    "label": "Chapter 1. City government and finances (part 2 of 2)",
+    "name": "City government and finances",
+    "about": "Budgets, taxes, contracts, claims, initiative and referendum, compensation, conflicts of interest",
+    "part": 2,
+    "parts": 2,
+    "first": 88,
+    "last": 141,
+    "sections": 52
+   },
+   {
+    "key": "2",
+    "file": "02-city-boards-and-commissions.md",
+    "label": "Chapter 2. City boards and commissions",
+    "name": "City boards and commissions",
+    "about": "Library, planning, adjustment, health, cemetery, housing, ballpark and development boards",
+    "first": 144,
+    "last": 158,
+    "sections": 13
+   },
+   {
+    "key": "3",
+    "file": "03-utilities-and-city-services-1.md",
+    "label": "Chapter 3. Utilities and city services (part 1 of 2)",
+    "name": "Utilities and city services",
+    "about": "Water and sewer departments, fees, rates, hook-ups, wells, drought plan, reserve police",
+    "part": 1,
+    "parts": 2,
+    "first": 161,
+    "last": 218,
+    "sections": 52
+   },
+   {
+    "key": "3",
+    "file": "03-utilities-and-city-services-2.md",
+    "label": "Chapter 3. Utilities and city services (part 2 of 2)",
+    "name": "Utilities and city services",
+    "about": "Parks, library, cemetery, electric system, cogeneration rates, service discontinuance, meter tampering",
+    "part": 2,
+    "parts": 2,
+    "first": 220,
+    "last": 266,
+    "sections": 41
+   },
+   {
+    "key": "4",
+    "file": "04-health-and-garbage-collection.md",
+    "label": "Chapter 4. Health and garbage collection",
+    "name": "Health and garbage collection",
+    "about": "Disease, nuisances, weeds, junk yards, solid waste collection, licenses, hazardous waste, liens",
+    "first": 271,
+    "last": 307,
+    "sections": 27
+   },
+   {
+    "key": "5",
+    "file": "05-traffic-rules.md",
+    "label": "Chapter 5. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Speed limits, school zones, trailers, vehicle size, engine braking, truck parking, tickets",
+    "first": 311,
+    "last": 372,
+    "sections": 59
+   },
+   {
+    "key": "6",
+    "file": "06-dog-and-cat-rules.md",
+    "label": "Chapter 6. Dog and cat rules",
+    "name": "Dog and cat rules",
+    "about": "Dog licenses, vicious dogs, barking, impounding, killing animals, misdemeanor offenses, penalties",
+    "first": 375,
+    "last": 451,
+    "sections": 74
+   },
+   {
+    "key": "7",
+    "file": "07-fire-prevention-and-safety.md",
+    "label": "Chapter 7. Fire prevention and safety",
+    "name": "Fire prevention and safety",
+    "about": "Fire code enforcement, fire limits, open burning, fireworks, gasoline storage, false alarms",
+    "first": 454,
+    "last": 484,
+    "sections": 27
+   },
+   {
+    "key": "8",
+    "file": "08-streets-and-municipal-property.md",
+    "label": "Chapter 8. Streets and municipal property",
+    "name": "Streets and municipal property",
+    "about": "Obstructions, signs, sidewalks, street naming, improvement districts, assessments, driveways, curb cutting",
+    "first": 487,
+    "last": 532,
+    "sections": 40
+   },
+   {
+    "key": "9",
+    "file": "09-building-codes-and-fences.md",
+    "label": "Chapter 9. Building codes and fences",
+    "name": "Building codes and fences",
+    "about": "Building, residential, plumbing and electrical codes, fence permits, lead pipe ban",
+    "first": 535,
+    "last": 546,
+    "sections": 9
+   },
+   {
+    "key": "10",
+    "file": "10-business-licenses-and-regulations-1.md",
+    "label": "Chapter 10. Business licenses and regulations (part 1 of 2)",
+    "name": "Business licenses and regulations",
+    "about": "Liquor rules, peddlers, public dances, bingo, plumber and electrician licenses, tobacco sales",
+    "part": 1,
+    "parts": 2,
+    "first": 551,
+    "last": 641,
+    "sections": 78
+   },
+   {
+    "key": "10",
+    "file": "10-business-licenses-and-regulations-2.md",
+    "label": "Chapter 10. Business licenses and regulations (part 2 of 2)",
+    "name": "Business licenses and regulations",
+    "about": "Sexually oriented business licenses, locations, hours, penalties, 1% sales tax",
+    "part": 2,
+    "parts": 2,
+    "first": 643,
+    "last": 670,
+    "sections": 27
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-subdivision-rules.md",
+    "label": "Chapter 11. Zoning and subdivision rules",
+    "name": "Zoning and subdivision rules",
+    "about": "Comprehensive plan, zoning, manufactured homes, signs, subdivisions, group homes, flood plain rules",
+    "first": 675,
+    "last": 712,
+    "sections": 33
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Keep lots and adjoining streets and alleys free of weeds, grass or growth 12 inches or taller, in the city and its extraterritorial zoning area. Such growth is a nuisance.",
+    "sections": [
+     286
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 4-309",
+      "file": "04-health-and-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants and owners of vacant lots must clear snow and ice from adjoining sidewalks: within five hours after a storm in business districts, within 24 hours in residential areas.",
+    "sections": [
+     504
+    ],
+    "cites": [
+     {
+      "n": 504,
+      "name": "§ 8-203",
+      "file": "08-streets-and-municipal-property.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months need a license within 14 days of acquisition: $10, renewed yearly by January 31, with a rabies certificate. Off your property, keep dogs leashed (10 feet max).",
+    "sections": [
+     375,
+     381
+    ],
+    "cites": [
+     {
+      "n": 375,
+      "name": "§ 6-101",
+      "file": "06-dog-and-cat-rules.md"
+     },
+     {
+      "n": 381,
+      "name": "§ 6-106",
+      "file": "06-dog-and-cat-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious breeds: bull terrier, Staffordshire bull terrier, American pit bull, American Staffordshire, and look-alike mixes; kept only under confinement rules. Dangerous: has killed or injured a person.",
+    "sections": [
+     384,
+     389
+    ],
+    "cites": [
+     {
+      "n": 384,
+      "name": "§ 6-109",
+      "file": "06-dog-and-cat-rules.md"
+     },
+     {
+      "n": 389,
+      "name": "§ 6-114",
+      "file": "06-dog-and-cat-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In front yards, fences along the sides or front edge stay at three and one-half feet or less. In residential districts, six feet maximum. In commercial and industrial districts, eight feet.",
+    "sections": [
+     538,
+     436
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "§ 9-104",
+      "file": "09-building-codes-and-fences.md"
+     },
+     {
+      "n": 436,
+      "name": "§ 6-321",
+      "file": "06-dog-and-cat-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making clamor or noise that disturbs the peace and good order of the city is unlawful in streets or other public places.",
+    "sections": [
+     421
+    ],
+    "cites": [
+     {
+      "n": 421,
+      "name": "§ 6-306",
+      "file": "06-dog-and-cat-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Rubbish fires are banned. Leaves or brush need a written permit from the Fire Chief. In residential areas, fires need a permit or a Mayor's proclamation. Burning garbage is unlawful.",
+    "sections": [
+     478,
+     477,
+     475
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "§ 7-214",
+      "file": "07-fire-prevention-and-safety.md"
+     },
+     {
+      "n": 477,
+      "name": "§ 7-213",
+      "file": "07-fire-prevention-and-safety.md"
+     },
+     {
+      "n": 475,
+      "name": "§ 7-211",
+      "file": "07-fire-prevention-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "No fireworks from 10 p.m. to 8 a.m. June 24 through July 2, or midnight to 8 a.m. July 3 through July 5. Retail sales June 24 to July 5.",
+    "sections": [
+     479,
+     611
+    ],
+    "cites": [
+     {
+      "n": 479,
+      "name": "§ 7-215",
+      "file": "07-fire-prevention-and-safety.md"
+     },
+     {
+      "n": 611,
+      "name": "§ 10-423",
+      "file": "10-business-licenses-and-regulations-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Residential streets: recreational trailers, motor homes, campers and boat trailers may not park over 24 hours, except while loading or unloading. Semi-trucks over 35 feet: 30 minutes on any street.",
+    "sections": [
+     364
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 5-310",
+      "file": "05-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf cars, ATVs and UTVs may use city streets from sunrise to sunset on streets posted 35 mph or less, with a city permit by January 30 and a whip flag.",
+    "sections": [
+     352,
+     311
+    ],
+    "cites": [
+     {
+      "n": 352,
+      "name": "§ 5-221",
+      "file": "05-traffic-rules.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 5-101",
+      "file": "05-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable, wrecked or junked vehicles may not stay on property over 30 days. Unlicensed vehicles may not stay, except in an enclosed building or with a valid In Transit sticker.",
+    "sections": [
+     442
+    ],
+    "cites": [
+     {
+      "n": 442,
+      "name": "§ 6-327",
+      "file": "06-dog-and-cat-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Fire-limit construction or alteration needs a city application. Moving a building needs a permit unless 10 feet wide, 20 feet long and 15 feet high or less.",
+    "sections": [
+     471,
+     609
+    ],
+    "cites": [
+     {
+      "n": 471,
+      "name": "§ 7-207",
+      "file": "07-fire-prevention-and-safety.md"
+     },
+     {
+      "n": 609,
+      "name": "§ 10-421",
+      "file": "10-business-licenses-and-regulations-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and hawkers must get a permit from the Municipal Clerk before doing business in the city, and it can be revoked for cause.",
+    "sections": [
+     576
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 10-201",
+      "file": "10-business-licenses-and-regulations-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places from 11 p.m. to 6 a.m. Exceptions: with a parent, lawful work, emergencies, and direct trips to sanctioned school or religious events.",
+    "sections": [
+     446
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 6-331",
+      "file": "06-dog-and-cat-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Places so unsightly they depreciate nearby property, or that interfere with neighbors' comfortable enjoyment, are nuisances. The city may sue to abate and remove them.",
+    "sections": [
+     278,
+     141
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "§ 4-301",
+      "file": "04-health-and-garbage-collection.md"
+     },
+     {
+      "n": 141,
+      "name": "§ 1-1201",
+      "file": "01-city-government-and-finances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Dog and cat violations: $50 first offense, $100 second, $150 or up to three months for a third. Other chapters may carry fines up to $500.",
+    "sections": [
+     400,
+     141
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 6-125",
+      "file": "06-dog-and-cat-rules.md"
+     },
+     {
+      "n": 141,
+      "name": "§ 1-1201",
+      "file": "01-city-government-and-finances-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "The building code, International Building Code 2003, is adopted by reference (§ 9-101).",
+   "The residential code, International Residential Code 2003, is adopted by reference (§ 9-201).",
+   "The state fire prevention rules and the Life Safety Code are adopted by reference (§ 7-201, § 7-202)."
+  ],
+  "topics": {
+   "pets-and-animals": 40,
+   "yards-and-weeds": 4,
+   "fences": 3,
+   "noise": 8,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 34,
+   "traffic": 55,
+   "streets-and-sidewalks": 53,
+   "building-and-permits": 36,
+   "zoning": 27,
+   "housing-and-rentals": 19,
+   "nuisances": 23,
+   "home-business": 1,
+   "business-licenses": 53,
+   "alcohol-and-tobacco": 37,
+   "fire-and-fireworks": 28,
+   "signs": 7,
+   "utilities": 90,
+   "taxes-and-fees": 68,
+   "parks-and-public-property": 27,
+   "public-offenses": 89,
+   "health": 25,
+   "emergencies": 28,
+   "enforcement": 67,
+   "government": 151
+  }
+ }
+}

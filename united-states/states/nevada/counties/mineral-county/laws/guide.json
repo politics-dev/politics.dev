@@ -1,0 +1,608 @@
+{
+ "us-nv-mineral-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 818,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, early chapters, zoning board of adjustment, planning commission",
+    "first": 2,
+    "last": 11,
+    "sections": 8
+   },
+   {
+    "key": "2",
+    "file": "02-county-services-and-boards-1.md",
+    "label": "Title 2. County services and boards (part 1 of 2)",
+    "name": "County services and boards",
+    "about": "Cemetery burials and markers, emergency powers, town advisory board, indigent medical services",
+    "part": 1,
+    "parts": 2,
+    "first": 12,
+    "last": 72,
+    "sections": 55
+   },
+   {
+    "key": "2",
+    "file": "02-county-services-and-boards-2.md",
+    "label": "Title 2. County services and boards (part 2 of 2)",
+    "name": "County services and boards",
+    "about": "County board of health, health officer, parking, water use during fires, board finances",
+    "part": 2,
+    "parts": 2,
+    "first": 75,
+    "last": 124,
+    "sections": 46
+   },
+   {
+    "key": "3",
+    "file": "03-sales-and-use-tax-1.md",
+    "label": "Title 3. Sales and use tax (part 1 of 2)",
+    "name": "Sales and use tax",
+    "about": "Sales tax display, permits, resale certificates, returns, tax determinations, refunds",
+    "part": 1,
+    "parts": 2,
+    "first": 127,
+    "last": 243,
+    "sections": 116
+   },
+   {
+    "key": "3",
+    "file": "03-sales-and-use-tax-2.md",
+    "label": "Title 3. Sales and use tax (part 2 of 2)",
+    "name": "Sales and use tax",
+    "about": "Use tax refunds, commission rules, flammable liquid tax, landfill assessment rates",
+    "part": 2,
+    "parts": 2,
+    "first": 244,
+    "last": 349,
+    "sections": 100
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-1.md",
+    "label": "Title 5. Business licenses (part 1 of 2)",
+    "name": "Business licenses",
+    "about": "Fingerprinting of licensees, alcohol establishment licenses, hours, bonds, license tax, audits",
+    "part": 1,
+    "parts": 2,
+    "first": 350,
+    "last": 409,
+    "sections": 59
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-2.md",
+    "label": "Title 5. Business licenses (part 2 of 2)",
+    "name": "Business licenses",
+    "about": "Cannabis establishment licenses, license fees, display, inspections, suspension, criminal penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 410,
+    "last": 454,
+    "sections": 41
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Number of animals, rabies vaccination, tags, impounding, dangerous animals, burros and horses",
+    "first": 457,
+    "last": 497,
+    "sections": 36
+   },
+   {
+    "key": "7",
+    "file": "07-business-licenses.md",
+    "label": "Title 7. Business licenses",
+    "name": "Business licenses",
+    "about": "Sheriff duties, license applications, license fees, suspension, revocation, inspections",
+    "first": 498,
+    "last": 532,
+    "sections": 33
+   },
+   {
+    "key": "8",
+    "file": "08-nuisance-and-safety-rules-1.md",
+    "label": "Title 8. Nuisance and safety rules (part 1 of 2)",
+    "name": "Nuisance and safety rules",
+    "about": "Trailer, mobile home parks, flammable storage, fire extinguishers, graffiti, unsafe buildings, nuisances",
+    "part": 1,
+    "parts": 2,
+    "first": 533,
+    "last": 583,
+    "sections": 46
+   },
+   {
+    "key": "8",
+    "file": "08-nuisance-and-safety-rules-2.md",
+    "label": "Title 8. Nuisance and safety rules (part 2 of 2)",
+    "name": "Nuisance and safety rules",
+    "about": "Chronic nuisance notices, county abatement and assessments, appeals, board of health, housing discrimination",
+    "part": 2,
+    "parts": 2,
+    "first": 584,
+    "last": 610,
+    "sections": 24
+   },
+   {
+    "key": "9",
+    "file": "09-public-offenses.md",
+    "label": "Title 9. Public offenses",
+    "name": "Public offenses",
+    "about": "Unlawful acts, disturbing the peace, counterfeit coins, posted signs, restricted activities",
+    "first": 611,
+    "last": 675,
+    "sections": 42
+   },
+   {
+    "key": "11",
+    "file": "11-appraisers-and-public-land-sales.md",
+    "label": "Title 11. Appraisers and public land sales",
+    "name": "Appraisers and public land sales",
+    "about": "Appraiser qualifications, appraisal selection, appraisal requirements, public land sale or lease",
+    "first": 678,
+    "last": 691,
+    "sections": 14
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-service-1.md",
+    "label": "Title 13. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "New service charges, service units, security deposits, bill payment, discontinuance, sewer use",
+    "part": 1,
+    "parts": 2,
+    "first": 692,
+    "last": 731,
+    "sections": 40
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-service-2.md",
+    "label": "Title 13. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Passive and active sewer systems, high risk facilities, grit generators, inspections",
+    "part": 2,
+    "parts": 2,
+    "first": 732,
+    "last": 738,
+    "sections": 7
+   },
+   {
+    "key": "14",
+    "file": "14-floodplain-management.md",
+    "label": "Title 14. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Development permits, administrator duties, variance conditions, alluvial fans, flood insurance exemption",
+    "first": 739,
+    "last": 752,
+    "sections": 13
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-land-division.md",
+    "label": "Title 16. Subdivisions and land division",
+    "name": "Subdivisions and land division",
+    "about": "Resubdivision, street and plat vacations, planning commission review, reversion to acreage",
+    "first": 753,
+    "last": 790,
+    "sections": 33
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-1.md",
+    "label": "Title 17. Zoning code (part 1 of 2)",
+    "name": "Zoning code",
+    "about": "Zoning classifications, lot divisions, abandoned rights-of-way, yards, permitted uses, density, height",
+    "part": 1,
+    "parts": 2,
+    "first": 791,
+    "last": 845,
+    "sections": 51
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-2.md",
+    "label": "Title 17. Zoning code (part 2 of 2)",
+    "name": "Zoning code",
+    "about": "Marijuana establishment special use permits, distance requirements, appeals, public nuisance structures",
+    "part": 2,
+    "parts": 2,
+    "first": 847,
+    "last": 893,
+    "sections": 40
+   },
+   {
+    "key": "18",
+    "file": "18-utility-franchise.md",
+    "label": "Title 18. Utility franchise",
+    "name": "Utility franchise",
+    "about": "Franchise grant, term, franchise fee, permits, relocation, undergrounding, default, disputes",
+    "first": 894,
+    "last": 907,
+    "sections": 14
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to six feet may stand on lot lines, not in the front yard. Up to four feet is allowed anywhere. Corner lots have extra view limits.",
+    "sections": [
+     807
+    ],
+    "cites": [
+     {
+      "n": 807,
+      "name": "§ 17.08.050",
+      "file": "17-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk, abandoned or unregistered vehicles may not be kept on any property, except up to two fenced from view or inside a garage. Dealers, farms and repair shops are exempt.",
+    "sections": [
+     575
+    ],
+    "cites": [
+     {
+      "n": 575,
+      "name": "§ 8.40.080",
+      "file": "08-nuisance-and-safety-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats may not run at large. In populated areas a leash of six feet or less must hold them, unless they stay within the owner's property line.",
+    "sections": [
+     467,
+     457
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 6.04.110",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 457,
+      "name": "§ 6.04.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in public places 10 p.m. to 6 a.m. Sunday to Thursday during school, or midnight to 6 a.m. Fridays, Saturdays and school breaks, unless accompanied.",
+    "sections": [
+     615
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "Chapter 9.20",
+      "file": "09-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash or garbage is banned countywide, except clippings, weeds and leaves in fire-chief-set spring and fall periods. Hawthorne bars open fires.",
+    "sections": [
+     545,
+     88
+    ],
+    "cites": [
+     {
+      "n": 545,
+      "name": "Chapter 8.24",
+      "file": "08-nuisance-and-safety-rules-1.md"
+     },
+     {
+      "n": 88,
+      "name": "§ 2.56.070",
+      "file": "02-county-services-and-boards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unusual noise that disturbs neighbors is unlawful in Hawthorne. Under 9.48.010, maliciously and willfully disturbing a neighborhood with loud noise is a misdemeanor.",
+    "sections": [
+     637,
+     635
+    ],
+    "cites": [
+     {
+      "n": 637,
+      "name": "Chapter 9.52",
+      "file": "09-public-offenses.md"
+     },
+     {
+      "n": 635,
+      "name": "§ 9.48.010",
+      "file": "09-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Outside Hawthorne, buying, selling or setting off fireworks is unlawful unless a civic group sets them off with county commission approval. Hawthorne bans selling, keeping and firing them.",
+    "sections": [
+     664,
+     663
+    ],
+    "cites": [
+     {
+      "n": 664,
+      "name": "§ 9.80.020",
+      "file": "09-public-offenses.md"
+     },
+     {
+      "n": 663,
+      "name": "§ 9.80.010",
+      "file": "09-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In the RR Rural Ranchette district, raising poultry for personal use is a permitted use.",
+    "sections": [
+     834
+    ],
+    "cites": [
+     {
+      "n": 834,
+      "name": "Chapter 17.19",
+      "file": "17-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Residential and farm districts need a main building first. A detached shed or garage may be up to 15 feet tall, 5 feet from rear and side lines.",
+    "sections": [
+     806
+    ],
+    "cites": [
+     {
+      "n": 806,
+      "name": "Chapter 17.08",
+      "file": "17-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits issue only for work that meets the zoning title, unless a variance or special use permit allows it. Flood hazard areas need a development permit.",
+    "sections": [
+     853,
+     742
+    ],
+    "cites": [
+     {
+      "n": 853,
+      "name": "Permits",
+      "file": "17-zoning-code-2.md"
+     },
+     {
+      "n": 742,
+      "name": "§ 14.04.110",
+      "file": "14-floodplain-management.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A county business license is needed unless exempt. Home businesses earning up to 66 2/3% of the average annual wage are exempt. Chapter 17.38 sets home business permits.",
+    "sections": [
+     405,
+     878
+    ],
+    "cites": [
+     {
+      "n": 405,
+      "name": "A. Business License Required; Exceptions",
+      "file": "05-business-licenses-1.md"
+     },
+     {
+      "n": 878,
+      "name": "Chapter 17.38",
+      "file": "17-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage, yard and basement sales at a home may run no more than four times a year, each lasting no more than 72 consecutive hours.",
+    "sections": [
+     878
+    ],
+    "cites": [
+     {
+      "n": 878,
+      "name": "Chapter 17.38",
+      "file": "17-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The owner of a fierce, dangerous or vicious animal found at large is fined $200 to $300, rising with each offense.",
+    "sections": [
+     471
+    ],
+    "cites": [
+     {
+      "n": 471,
+      "name": "§ 6.04.150",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by chapter. A fireworks violation is a misdemeanor fined $5 to $300. An owner's dangerous animal at large is fined $200 to $300.",
+    "sections": [
+     664,
+     471
+    ],
+    "cites": [
+     {
+      "n": 664,
+      "name": "§ 9.80.020",
+      "file": "09-public-offenses.md"
+     },
+     {
+      "n": 471,
+      "name": "§ 6.04.150",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is barred where tattoos or body piercings are done (chapter 5.30), and within 25 feet of certain hazardous-material vehicles.",
+    "sections": [
+     416,
+     544
+    ],
+    "cites": [
+     {
+      "n": 416,
+      "name": "§ 5.30.010",
+      "file": "05-business-licenses-2.md"
+     },
+     {
+      "n": 544,
+      "name": "§ 8.08.050",
+      "file": "08-nuisance-and-safety-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Dead animals may not be put out for collection or left on property; dispose of them through the poundmaster or Hawthorne landfill.",
+    "sections": [
+     545
+    ],
+    "cites": [
+     {
+      "n": 545,
+      "name": "Chapter 8.24",
+      "file": "08-nuisance-and-safety-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners, lessees and occupants may not let a building become unsafe or dangerous, and sidewalk cellar openings must stay closed unless in use.",
+    "sections": [
+     572
+    ],
+    "cites": [
+     {
+      "n": 572,
+      "name": "§ 8.40.050",
+      "file": "08-nuisance-and-safety-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Soliciting business in the county needs a business license unless exempt (chapter 5.20). Solicitor and peddler license applicants are covered by chapter 5.01's fingerprint rules.",
+    "sections": [
+     405,
+     348,
+     404
+    ],
+    "cites": [
+     {
+      "n": 405,
+      "name": "A. Business License Required; Exceptions",
+      "file": "05-business-licenses-1.md"
+     },
+     {
+      "n": 348,
+      "name": "Chapter 5.01",
+      "file": "03-sales-and-use-tax-2.md"
+     },
+     {
+      "n": 404,
+      "name": "§ 5.16.130",
+      "file": "05-business-licenses-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Building code: sets construction and permit standards, adopted by reference in 15.04.010 (§ 15.04.010).",
+   "Fire code: the Uniform Fire Code, adopted by reference in § 15.04.010."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 4,
+   "fences": 2,
+   "noise": 5,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 13,
+   "traffic": 50,
+   "streets-and-sidewalks": 19,
+   "building-and-permits": 11,
+   "zoning": 138,
+   "housing-and-rentals": 23,
+   "nuisances": 33,
+   "home-business": 4,
+   "business-licenses": 94,
+   "alcohol-and-tobacco": 47,
+   "fire-and-fireworks": 32,
+   "signs": 9,
+   "utilities": 85,
+   "taxes-and-fees": 219,
+   "parks-and-public-property": 34,
+   "public-offenses": 57,
+   "health": 65,
+   "emergencies": 25,
+   "enforcement": 117,
+   "government": 122
+  }
+ }
+}

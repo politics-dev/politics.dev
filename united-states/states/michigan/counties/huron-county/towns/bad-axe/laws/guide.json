@@ -1,0 +1,630 @@
+{
+ "us-mi-bad-axe/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 835,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "Charter, election procedures, petitions, council organization, clerk, planning, vacancies, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 5,
+    "last": 133,
+    "sections": 98
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Tax collection, special assessments, utility franchises, municipal borrowing, charter effective date",
+    "part": 2,
+    "parts": 2,
+    "first": 134,
+    "last": 184,
+    "sections": 51
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code designation, definitions, certain ordinances, general penalty, supplementation, severability",
+    "first": 187,
+    "last": 195,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration.md",
+    "label": "Chapter 2. City administration",
+    "name": "City administration",
+    "about": "Administrative services, directors, downtown development authority, master plan, purchasing, bids",
+    "first": 204,
+    "last": 246,
+    "sections": 40
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control.md",
+    "label": "Chapter 3. Animal control",
+    "name": "Animal control",
+    "about": "Cruelty, poisoning, running at large, dangerous and non-domestic animals, noises, strays",
+    "first": 251,
+    "last": 276,
+    "sections": 23
+   },
+   {
+    "key": "4",
+    "file": "04-property-maintenance-code.md",
+    "label": "Chapter 4. Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Adoption of property maintenance code, repeal of conflicting ordinances, saving clause",
+    "first": 277,
+    "last": 279,
+    "sections": 3
+   },
+   {
+    "key": "5",
+    "file": "05-peddler-and-solicitor-permits.md",
+    "label": "Chapter 5. Peddler and solicitor permits",
+    "name": "Peddler and solicitor permits",
+    "about": "Peddler licenses and fees, solicitor permits, fixed stands, sales hours, revocations",
+    "first": 284,
+    "last": 315,
+    "sections": 31
+   },
+   {
+    "key": "6",
+    "file": "06-dangerous-buildings.md",
+    "label": "Chapter 6. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Dangerous building standards, demolition, owner absence, vegetation height, nuisance abatement liens",
+    "first": 323,
+    "last": 363,
+    "sections": 40
+   },
+   {
+    "key": "7",
+    "file": "07-parks-and-public-trees.md",
+    "label": "Chapter 7. Parks and public trees",
+    "name": "Parks and public trees",
+    "about": "Park rules, tree cutting, planting, corner bushes, tree removal deposits",
+    "first": 367,
+    "last": 387,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-public-order-and-minors.md",
+    "label": "Chapter 8. Public order and minors",
+    "name": "Public order and minors",
+    "about": "Noise, alcohol to minors, assault, theft, fireworks, explosives, fortune telling",
+    "first": 407,
+    "last": 495,
+    "sections": 76
+   },
+   {
+    "key": "9",
+    "file": "09-sidewalks-and-street-work.md",
+    "label": "Chapter 9. Sidewalks and street work",
+    "name": "Sidewalks and street work",
+    "about": "Littering, street openings, sidewalk construction, driveway approaches, street closings, solicitors",
+    "first": 508,
+    "last": 565,
+    "sections": 38
+   },
+   {
+    "key": "10",
+    "file": "10-subdivision-rules.md",
+    "label": "Chapter 10. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Plats, streets, easements, flood plains, drainage, fees, hardship variances",
+    "first": 569,
+    "last": 629,
+    "sections": 54
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking-tickets.md",
+    "label": "Chapter 11. Traffic and parking tickets",
+    "name": "Traffic and parking tickets",
+    "about": "Traffic ticket bureau, vehicle removal, commercial parking, safety belts, impoundment, penalties",
+    "first": 645,
+    "last": 760,
+    "sections": 110
+   },
+   {
+    "key": "12",
+    "file": "12-water-and-sewer-service-1.md",
+    "label": "Chapter 12. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water pipes, meters, billing, sewer use, grease interceptors, shutoffs",
+    "part": 1,
+    "parts": 2,
+    "first": 772,
+    "last": 883,
+    "sections": 111
+   },
+   {
+    "key": "12",
+    "file": "12-water-and-sewer-service-2.md",
+    "label": "Chapter 12. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Special assessments, liens, cost recovery, utility pole permits, maintenance fees",
+    "part": 2,
+    "parts": 2,
+    "first": 884,
+    "last": 942,
+    "sections": 58
+   },
+   {
+    "key": "13",
+    "file": "13-public-improvement-fund.md",
+    "label": "Chapter 13. Public improvement fund",
+    "name": "Public improvement fund",
+    "about": "Fund creation, revenue sources, appropriations, investments, spending for public improvements",
+    "first": 947,
+    "last": 953,
+    "sections": 7
+   },
+   {
+    "key": "14",
+    "file": "14-franchise-agreements.md",
+    "label": "Chapter 14. Franchise agreements",
+    "name": "Franchise agreements",
+    "about": "Franchise fees, operating standards, customer service, bonds, insurance, revocation",
+    "first": 956,
+    "last": 981,
+    "sections": 26
+   },
+   {
+    "key": "15",
+    "file": "15-franchise-agreements.md",
+    "label": "Chapter 15. Franchise agreements",
+    "name": "Franchise agreements",
+    "about": "Franchise term, consideration, conditions, rates, revocation, Public Service Commission jurisdiction",
+    "first": 983,
+    "last": 992,
+    "sections": 10
+   },
+   {
+    "key": "16",
+    "file": "16-downtown-development-district.md",
+    "label": "Chapter 16. Downtown development district",
+    "name": "Downtown development district",
+    "about": "Development plan, district boundaries, tax increments, project fund, housing tax exemptions",
+    "first": 997,
+    "last": 1016,
+    "sections": 20
+   },
+   {
+    "key": "17",
+    "file": "17-electric-utility-franchise.md",
+    "label": "Chapter 17. Electric utility franchise",
+    "name": "Electric utility franchise",
+    "about": "Electric franchise grant, rights-of-way, indemnity, service standards, rates",
+    "first": 1018,
+    "last": 1027,
+    "sections": 10
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry may not be kept within 300 feet of any other home in the city, and live pigs and swine are banned citywide. Poultry may not run at large.",
+    "sections": [
+     264,
+     261
+    ],
+    "cites": [
+     {
+      "n": 264,
+      "name": "§ 3-36",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 261,
+      "name": "§ 3-33",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large, but may be walked under restraint or the owner's direct control. This does not cover registration.",
+    "sections": [
+     254
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 3-16",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous or vicious animals may not run at large in the city. The sections found do not define a dangerous dog or list banned breeds.",
+    "sections": [
+     259
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 3-31",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds, other than trees, bushes, flowers and vegetables, may not grow over 10 inches. Owners get 7 days' notice to cut them.",
+    "sections": [
+     337,
+     338
+    ],
+    "cites": [
+     {
+      "n": 337,
+      "name": "§ 6-26",
+      "file": "06-dangerous-buildings.md"
+     },
+     {
+      "n": 338,
+      "name": "§ 6-27",
+      "file": "06-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise that disturbs neighbors is banned, including loud music, shouting on streets 10 p.m. to 7 a.m., and repeated dog barking. Decibel limits also apply.",
+    "sections": [
+     419,
+     420
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "§ 8-3",
+      "file": "08-public-order-and-minors.md"
+     },
+     {
+      "n": 420,
+      "name": "§ 8-4",
+      "file": "08-public-order-and-minors.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "City-approved contractors or city staff collect garbage and rubbish on schedules and rules set by the Sanitation Officer. Garbage must be in a suitable container.",
+    "sections": [
+     864,
+     867
+    ],
+    "cites": [
+     {
+      "n": 864,
+      "name": "§ 12-141",
+      "file": "12-water-and-sewer-service-1.md"
+     },
+     {
+      "n": 867,
+      "name": "§ 12-144",
+      "file": "12-water-and-sewer-service-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves, rubbish and waste may not be burned anywhere in the city. Garbage may not be buried, burned, or dumped on public ways or other people's property.",
+    "sections": [
+     867
+    ],
+    "cites": [
+     {
+      "n": 867,
+      "name": "§ 12-144",
+      "file": "12-water-and-sewer-service-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks allowed 11 a.m. to 11:45 p.m. June 29 to July 4, July 5 if Friday or Saturday, and the weekends before Memorial and Labor Day. Dec. 31 until 1 a.m..",
+    "sections": [
+     489
+    ],
+    "cites": [
+     {
+      "n": 489,
+      "name": "§ 8-203",
+      "file": "08-public-order-and-minors.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, boats and trailers may not park on city streets from 11 p.m. to 7 a.m. Commercial trucks may not park on streets from 2 to 6 a.m..",
+    "sections": [
+     666,
+     662
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 11-60",
+      "file": "11-traffic-and-parking-tickets.md"
+     },
+     {
+      "n": 662,
+      "name": "§ 11-56",
+      "file": "11-traffic-and-parking-tickets.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Golf carts may use city streets if the driver is 16 or older and licensed, and the cart has a free police registration sticker. Not on M-53 or M-142.",
+    "sections": [
+     758
+    ],
+    "cites": [
+     {
+      "n": 758,
+      "name": "§ 11-850",
+      "file": "11-traffic-and-parking-tickets.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperative or dismantled cars must be in a closed garage or fenced enclosure, with limited one-week exceptions. Abandoning cars on any property is banned.",
+    "sections": [
+     346,
+     344,
+     343
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 6-44",
+      "file": "06-dangerous-buildings.md"
+     },
+     {
+      "n": 344,
+      "name": "§ 6-42",
+      "file": "06-dangerous-buildings.md"
+     },
+     {
+      "n": 343,
+      "name": "§ 6-41",
+      "file": "06-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners or occupants of commercial and industrial lots must clear snow and ice from the sidewalks in front of their property.",
+    "sections": [
+     540
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "§ 9-81",
+      "file": "09-sidewalks-and-street-work.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "City permits are needed to move buildings over 14 feet wide or to occupy a street for construction.",
+    "sections": [
+     536,
+     531
+    ],
+    "cites": [
+     {
+      "n": 536,
+      "name": "§ 9-66",
+      "file": "09-sidewalks-and-street-work.md"
+     },
+     {
+      "n": 531,
+      "name": "§ 9-46",
+      "file": "09-sidewalks-and-street-work.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales may not run 8 p.m. to 8 a.m. or longer than three consecutive days. Sales offering fewer than five items are not garage sales.",
+    "sections": [
+     303,
+     299
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 5-64",
+      "file": "05-peddler-and-solicitor-permits.md"
+     },
+     {
+      "n": 299,
+      "name": "§ 5-60",
+      "file": "05-peddler-and-solicitor-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and peddlers pay a license fee of $150 a year, $90 a month, $45 a week, or $15 a day (Sec. 5-47; peddlers, Sec. 5-38).",
+    "sections": [
+     297,
+     288
+    ],
+    "cites": [
+     {
+      "n": 297,
+      "name": "§ 5-47",
+      "file": "05-peddler-and-solicitor-permits.md"
+     },
+     {
+      "n": 288,
+      "name": "§ 5-38",
+      "file": "05-peddler-and-solicitor-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 16 may not loiter on streets, alleys or parks 11 p.m. to 6 a.m.; under 17, 12 p.m. (printed, likely midnight) to 6 a.m. Parent-accompanied exceptions apply.",
+    "sections": [
+     428,
+     429
+    ],
+    "cites": [
+     {
+      "n": 428,
+      "name": "§ 8-20",
+      "file": "08-public-order-and-minors.md"
+     },
+     {
+      "n": 429,
+      "name": "§ 8-21",
+      "file": "08-public-order-and-minors.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco use is banned on school property, except outdoor areas on weekends and after 6 p.m. on school days. Under-18s may not smoke or possess tobacco in public.",
+    "sections": [
+     449,
+     450
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 8-53",
+      "file": "08-public-order-and-minors.md"
+     },
+     {
+      "n": 450,
+      "name": "§ 8-54",
+      "file": "08-public-order-and-minors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building inspector investigates complaints and orders dangerous buildings repaired, vacated or demolished within up to 90 days. Definitions are in Sec. 6-1.",
+    "sections": [
+     326,
+     323
+    ],
+    "cites": [
+     {
+      "n": 326,
+      "name": "§ 6-4",
+      "file": "06-dangerous-buildings.md"
+     },
+     {
+      "n": 323,
+      "name": "§ 6-1",
+      "file": "06-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations carry a fine up to $500, up to 90 days in jail, or both. Each day a violation continues is a separate offense, unless a specific penalty applies.",
+    "sections": [
+     193,
+     363
+    ],
+    "cites": [
+     {
+      "n": 193,
+      "name": "§ 1-6",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 363,
+      "name": "§ 6-81",
+      "file": "06-dangerous-buildings.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "sheds",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Michigan Vehicle Code, the state traffic law the city adopts for driving, parking and vehicle rules: adopted by § 11-90.",
+   "Michigan Department of Health water supply cross-connection rules, adopted by § 12-169."
+  ],
+  "topics": {
+   "pets-and-animals": 22,
+   "yards-and-weeds": 23,
+   "fences": 1,
+   "noise": 7,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 37,
+   "traffic": 74,
+   "streets-and-sidewalks": 102,
+   "building-and-permits": 45,
+   "zoning": 50,
+   "housing-and-rentals": 14,
+   "nuisances": 31,
+   "home-business": 17,
+   "business-licenses": 54,
+   "alcohol-and-tobacco": 33,
+   "fire-and-fireworks": 21,
+   "signs": 2,
+   "utilities": 176,
+   "taxes-and-fees": 115,
+   "parks-and-public-property": 8,
+   "public-offenses": 51,
+   "health": 25,
+   "emergencies": 10,
+   "enforcement": 100,
+   "government": 241
+  }
+ }
+}

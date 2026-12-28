@@ -1,0 +1,621 @@
+{
+ "us-mt-whitehall-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 607,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system used in this Code",
+    "first": 5,
+    "last": 5,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code designation, definitions, amendments, supplementation, general penalty, severability, prior offenses",
+    "first": 19,
+    "last": 30,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-town-officers-and-boards.md",
+    "label": "Chapter 2. Town officers and boards",
+    "name": "Town officers and boards",
+    "about": "Compensation, officer bonds, clerk-treasurer, appointments, terms, vacancies, annexation fees",
+    "first": 45,
+    "last": 93,
+    "sections": 41
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-livestock.md",
+    "label": "Chapter 4. Animals and livestock",
+    "name": "Animals and livestock",
+    "about": "Livestock confinement, dog licenses and tags, running at large, impounding, vicious dogs",
+    "first": 99,
+    "last": 124,
+    "sections": 24
+   },
+   {
+    "key": "6",
+    "file": "06-plumbing-code.md",
+    "label": "Chapter 6. Plumbing code",
+    "name": "Plumbing code",
+    "about": "Uniform Plumbing Code adoption, administrative authority, penalties",
+    "first": 129,
+    "last": 131,
+    "sections": 3
+   },
+   {
+    "key": "8",
+    "file": "08-town-cemetery.md",
+    "label": "Chapter 8. Town cemetery",
+    "name": "Town cemetery",
+    "about": "Perpetual care fund, cemetery fees, hours, dog rules in cemetery",
+    "first": 136,
+    "last": 138,
+    "sections": 3
+   },
+   {
+    "key": "10",
+    "file": "10-city-judge.md",
+    "label": "Chapter 10. City judge",
+    "name": "City judge",
+    "about": "Judge appointment, qualifications, duties, training expenses",
+    "first": 142,
+    "last": 145,
+    "sections": 4
+   },
+   {
+    "key": "12",
+    "file": "12-urban-renewal-and-tax-increment.md",
+    "label": "Chapter 12. Urban renewal and tax increment",
+    "name": "Urban renewal and tax increment",
+    "about": "Urban renewal district, base year, tax increment provisions, costs paid from increments, term",
+    "first": 150,
+    "last": 158,
+    "sections": 9
+   },
+   {
+    "key": "14",
+    "file": "14-voting-wards-and-polling.md",
+    "label": "Chapter 14. Voting wards and polling",
+    "name": "Voting wards and polling",
+    "about": "Polling place, three town wards, ward boundaries",
+    "first": 162,
+    "last": 167,
+    "sections": 5
+   },
+   {
+    "key": "16",
+    "file": "16-volunteer-ambulance-department.md",
+    "label": "Chapter 16. Volunteer ambulance department",
+    "name": "Volunteer ambulance department",
+    "about": "Mutual aid agreements, ambulance director, medical director, volunteer qualifications, suspensions",
+    "first": 171,
+    "last": 187,
+    "sections": 16
+   },
+   {
+    "key": "18",
+    "file": "18-trees-and-tree-board.md",
+    "label": "Chapter 18. Trees and tree board",
+    "name": "Trees and tree board",
+    "about": "Tree spacing, topping, pruning, dead tree removal, arborist licenses, tree board",
+    "first": 193,
+    "last": 211,
+    "sections": 19
+   },
+   {
+    "key": "20",
+    "file": "20-volunteer-fire-department.md",
+    "label": "Chapter 20. Volunteer fire department",
+    "name": "Volunteer fire department",
+    "about": "Fire chief, firefighter qualifications, rules, discipline, suspensions, mutual aid agreements",
+    "first": 215,
+    "last": 230,
+    "sections": 15
+   },
+   {
+    "key": "22",
+    "file": "22-floodplain-management.md",
+    "label": "Chapter 22. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Flood hazard areas, floodplain administrator, permits, appeals and variances, subdivision standards, fees",
+    "first": 242,
+    "last": 301,
+    "sections": 55
+   },
+   {
+    "key": "24",
+    "file": "24-dealer-licenses-and-records.md",
+    "label": "Chapter 24. Dealer licenses and records",
+    "name": "Dealer licenses and records",
+    "about": "License required, fees, term, revocation, inspections, register examination, minors' articles, penalties",
+    "first": 318,
+    "last": 399,
+    "sections": 69
+   },
+   {
+    "key": "26",
+    "file": "26-public-nuisances.md",
+    "label": "Chapter 26. Public nuisances",
+    "name": "Public nuisances",
+    "about": "Nuisance declarations, definitions, violations, private actions, abatement, costs, notice",
+    "first": 401,
+    "last": 423,
+    "sections": 22
+   },
+   {
+    "key": "28",
+    "file": "28-public-offenses-and-curfew.md",
+    "label": "Chapter 28. Public offenses and curfew",
+    "name": "Public offenses and curfew",
+    "about": "Offenses against public property, handbills, open containers, loitering, urination, curfew",
+    "first": 426,
+    "last": 433,
+    "sections": 8
+   },
+   {
+    "key": "30",
+    "file": "30-camping-and-skate-park.md",
+    "label": "Chapter 30. Camping and skate park",
+    "name": "Camping and skate park",
+    "about": "Overnight camping limits, camping vehicle rules, skate park conduct",
+    "first": 439,
+    "last": 440,
+    "sections": 2
+   },
+   {
+    "key": "32",
+    "file": "32-solid-waste-and-garbage.md",
+    "label": "Chapter 32. Solid waste and garbage",
+    "name": "Solid waste and garbage",
+    "about": "Waste accumulation ban, pickup schedule, service charges, containers, compost service, burning ban",
+    "first": 445,
+    "last": 454,
+    "sections": 10
+   },
+   {
+    "key": "34",
+    "file": "34-sidewalks-obstructions-and-ditches.md",
+    "label": "Chapter 34. Sidewalks, obstructions and ditches",
+    "name": "Sidewalks, obstructions and ditches",
+    "about": "Blocking public grounds, sidewalk cleaning, ditches and sewers, gutters, sprinklers, street permits, penalties",
+    "first": 459,
+    "last": 474,
+    "sections": 15
+   },
+   {
+    "key": "36",
+    "file": "36-subdivisions.md",
+    "label": "Chapter 36. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision authority, amendments, council plat approval, submission rules, design, improvements, park land",
+    "first": 486,
+    "last": 530,
+    "sections": 44
+   },
+   {
+    "key": "38",
+    "file": "38-traffic-and-parking.md",
+    "label": "Chapter 38. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic laws, speed limits, school zones, stop signs, parking, vehicle removal",
+    "first": 536,
+    "last": 561,
+    "sections": 25
+   },
+   {
+    "key": "40",
+    "file": "40-water-and-sewer-service.md",
+    "label": "Chapter 40. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water connection fees, meters, shutoffs, wellhead rules, sewer connections, wastewater charges",
+    "first": 573,
+    "last": 651,
+    "sections": 74
+   },
+   {
+    "key": "42",
+    "file": "42-zoning-1.md",
+    "label": "Chapter 42. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Zoning map, conditional uses, sketch plans, fences, drive-through facilities, temporary uses",
+    "part": 1,
+    "parts": 2,
+    "first": 673,
+    "last": 759,
+    "sections": 79
+   },
+   {
+    "key": "42",
+    "file": "42-zoning-2.md",
+    "label": "Chapter 42. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Marijuana facilities, nonconforming uses and structures, hearings, appeals, enforcement, amendments",
+    "part": 2,
+    "parts": 2,
+    "first": 760,
+    "last": 812,
+    "sections": 52
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes, for dogs over five months: register each year by January 1, with rabies vaccination proof (within 36 months). Dogs may not run at large; fines start at $25.",
+    "sections": [
+     115,
+     117
+    ],
+    "cites": [
+     {
+      "n": 115,
+      "name": "§ 4-92",
+      "file": "04-animals-and-livestock.md"
+     },
+     {
+      "n": 117,
+      "name": "§ 4-94",
+      "file": "04-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to three animals or poultry per parcel, chickens included. On one acre or less, their combined live weight may not exceed 100 pounds. Keep them on your own premises.",
+    "sections": [
+     99,
+     104
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "§ 4-1",
+      "file": "04-animals-and-livestock.md"
+     },
+     {
+      "n": 104,
+      "name": "§ 4-24",
+      "file": "04-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not loiter in public places 10:30 p.m. to 5 a.m. Sunday through Thursday, and midnight to 5 a.m. Friday and Saturday. Parents may not allow it.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 28-8",
+      "file": "28-public-offenses-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The occupant, owner or agent of each premises must promptly clear snow, ice and slush from the sidewalks in front of and beside it. Violators are fined $1 to $50.",
+    "sections": [
+     461
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 34-3",
+      "file": "34-sidewalks-obstructions-and-ditches.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash must go in town-approved containers, bagged in plastic or tear-resistant material (heavy waste in dumpsters excepted). The collector picks the spot and may refuse improperly placed waste.",
+    "sections": [
+     451
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 32-25",
+      "file": "32-solid-waste-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or long grass may not collect on your lot, including to the curb. Weeds over eight inches count only around a junk vehicle.",
+    "sections": [
+     398,
+     411
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "(a) Waste material regulations",
+      "file": "24-dealer-licenses-and-records.md"
+     },
+     {
+      "n": 411,
+      "name": "§ 26-58",
+      "file": "26-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Up to six feet in rear and side yards, four feet in the front setback ahead of the house. Stock and safety fences are exempt, but not barbed wire.",
+    "sections": [
+     734
+    ],
+    "cites": [
+     {
+      "n": 734,
+      "name": "§ 42-126",
+      "file": "42-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages can't sit in the front yard setback or a utility easement without the holder's written approval. An accessory building may not exceed 1.5 times the principal building's footprint.",
+    "sections": [
+     724
+    ],
+    "cites": [
+     {
+      "n": 724,
+      "name": "§ 42-105",
+      "file": "42-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk vehicles lack current plates or have broken or missing parts, and sit on public property or illegally on private land. Owners get at least 30 days' notice to remove.",
+    "sections": [
+     411,
+     423
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "§ 26-58",
+      "file": "26-public-nuisances.md"
+     },
+     {
+      "n": 423,
+      "name": "Nuisances",
+      "file": "26-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Up to two unoccupied RVs may be parked in any district outside sight-vision triangles. Occupying one outside an approved park needs a temporary use permit.",
+    "sections": [
+     722
+    ],
+    "cites": [
+     {
+      "n": 722,
+      "name": "§ 42-103",
+      "file": "42-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning or burying solid waste is banned. Bonfires within 100 feet of a building or combustibles are unlawful. Enclosed stove or fireplace burning of wood, pellets or paper is exempt.",
+    "sections": [
+     453,
+     428
+    ],
+    "cites": [
+     {
+      "n": 453,
+      "name": "§ 32-27",
+      "file": "32-solid-waste-and-garbage.md"
+     },
+     {
+      "n": 428,
+      "name": "§ 28-3",
+      "file": "28-public-offenses-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Explosives and incendiary devices may not be set off in town limits, but consumer fireworks are excluded from that definition. Fireworks stands need special temporary use approval.",
+    "sections": [
+     427,
+     753
+    ],
+    "cites": [
+     {
+      "n": 427,
+      "name": "(a) Definitions",
+      "file": "28-public-offenses-and-curfew.md"
+     },
+     {
+      "n": 753,
+      "name": "§ 42-150",
+      "file": "42-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog is defined by behavior, not breed: one that bites someone, or chases or injures a non-trespasser. The marshal may then impound or restrain it.",
+    "sections": [
+     113,
+     124
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "Animals",
+      "file": "04-animals-and-livestock.md"
+     },
+     {
+      "n": 124,
+      "name": "§ 4-100",
+      "file": "04-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, as an accessory use in residential districts, if neighbors would not notice it apart from permitted signs. Some uses are barred. Sign the business license acknowledgment.",
+    "sections": [
+     745
+    ],
+    "cites": [
+     {
+      "n": 745,
+      "name": "§ 42-145",
+      "file": "42-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals of single-family homes are a conditional use in the district that lists them, needing council approval after planning board review.",
+    "sections": [
+     690,
+     716
+    ],
+    "cites": [
+     {
+      "n": 690,
+      "name": "(b) Conditional uses",
+      "file": "42-zoning-1.md"
+     },
+     {
+      "n": 716,
+      "name": "§ 42-84",
+      "file": "42-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations carry a fine up to $500, jail up to six months, or both, unless a chapter sets its own penalty. Each day of a continuing violation counts separately.",
+    "sections": [
+     26,
+     538
+    ],
+    "cites": [
+     {
+      "n": 26,
+      "name": "§ 1-7",
+      "file": "01-code-general-provisions.md"
+     },
+     {
+      "n": 538,
+      "name": "§ 38-3",
+      "file": "38-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "These sections don't name door-to-door sellers. Business licenses run January 1 to December 31, renewals are due February 1, and a new business after June 30 pays half.",
+    "sections": [
+     326
+    ],
+    "cites": [
+     {
+      "n": 326,
+      "name": "§ 24-29",
+      "file": "24-dealer-licenses-and-records.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "At the town skate park, using tobacco, alcohol or unlawful drugs is banned. Fines run $25 to $100.",
+    "sections": [
+     440
+    ],
+    "cites": [
+     {
+      "n": 440,
+      "name": "§ 30-20",
+      "file": "30-camping-and-skate-park.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "noise",
+   "golf-carts",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Uniform Plumbing Code, the town's plumbing rules, adopted by reference in § 6-19."
+  ],
+  "topics": {
+   "pets-and-animals": 25,
+   "yards-and-weeds": 20,
+   "fences": 3,
+   "noise": 2,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 38,
+   "traffic": 12,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 48,
+   "zoning": 179,
+   "housing-and-rentals": 18,
+   "nuisances": 24,
+   "home-business": 4,
+   "business-licenses": 68,
+   "alcohol-and-tobacco": 21,
+   "fire-and-fireworks": 11,
+   "signs": 5,
+   "utilities": 98,
+   "taxes-and-fees": 36,
+   "parks-and-public-property": 10,
+   "public-offenses": 18,
+   "health": 23,
+   "emergencies": 79,
+   "enforcement": 68,
+   "government": 148
+  }
+ }
+}

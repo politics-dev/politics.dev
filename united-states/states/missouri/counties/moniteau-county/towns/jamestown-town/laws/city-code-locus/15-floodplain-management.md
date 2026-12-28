@@ -1,0 +1,704 @@
+---
+code: us-mo-jamestown-town/code
+place: us-mo-jamestown-town
+chapter: "Chapter 15. Floodplain management"
+sections: "320-347"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_c2185724e24b120f4681858a"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 15. Floodplain management
+
+[United States](../../../../../../../../README.md) › [Missouri](../../../../../../README.md) › [Moniteau County, MO](../../../../README.md) › [Jamestown Town, MO](../../README.md) › [All chapters](README.md) › **Chapter 15. Floodplain management**
+
+Floodplain permits, flood standards, variances, manufactured homes, recreational vehicles, appeals
+
+28 sections. The law starts [below the list](#320): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 15.010 Statutory authorization](#320) | City adopts floodplain rules under state law Section 79.110, RSMo, to protect health, safety and welfare. |
+| [§ 15.020 Findings of fact](#321) | Floods in special flood hazard areas cause loss of life, property damage and tax base losses, worsened by floodplain development. |
+| [§ 15.030 Statement of purpose](#322) | Purpose is to promote health and safety, restrict dangerous floodplain uses, and protect buyers from unsuitable flood land. |
+| [§ 15.040 Lands to which ordinance applies](#323) | Floodplain rules cover unnumbered A zones on the Moniteau County flood map; no development without a permit. |
+| [§ 15.060 Compliance](#324) | Development in special flood hazard areas must fully comply with the floodplain chapter and other applicable rules. |
+| [§ 15.070 Abrogation and greater restrictions](#325) | Where the floodplain chapter is stricter than other rules, it prevails; easements and deed restrictions are not repealed. |
+| [§ 15.080 Interpretation](#326) | Floodplain rules are minimum requirements, liberally construed for the governing body, and do not limit other state powers. |
+| [§ 15.090 Warning and disclaimer of liability](#327) | The city is not liable for flood damage from relying on the floodplain rules, since larger floods can still happen. |
+| [§ 15.100 Severability](#328) | If a court strikes any part of the floodplain chapter, the rest remains in effect. |
+| [§ 15.110 Floodplain development permit](#329) | Each structure or development in a flood zone needs its own floodplain permit before work starts. |
+| [§ 15.120 Designation of floodplain administrator](#330) | The mayor is appointed to administer and enforce the floodplain chapter. |
+| [§ 15.130 Duties and responsibilities of floodplain administrator](#331) | The mayor reviews floodplain permit applications to confirm sites are reasonably safe and that all other required approvals exist. |
+| [§ 15.140 Application for floodplain development permit](#332) | Floodplain permit applications must be written, describe the land and work, state the use, and give assessed and market values. |
+| [§ 15.150 General standards](#333) | Storing buoyant, flammable or explosive materials in flood areas is banned, and permits need certain conditions met. |
+| [§ 15.160 Specific standards](#334) | Residential construction in flood areas must elevate the lowest floor, including basement, one foot above flood level. |
+| [§ 15.170 Manufactured homes](#335) | Manufactured homes in flood areas must be anchored to resist flotation, collapse or lateral movement, and elevated on reinforced piers. |
+| [§ 15.180 Recreational vehicles](#336) | Recreational vehicles in flood zones must stay on site under 180 consecutive days, be road-ready, or meet home rules. |
+| [§ 15.190 Establishment of appeal board](#337) | The board of aldermen hears appeals and variance requests from the floodplain rules. |
+| [§ 15.200 Responsibility of appeal board](#338) | If the mayor denies a flood permit or variance, the applicant may appeal to the board of aldermen. |
+| [§ 15.210 Further appeals](#339) | Flood decisions by the aldermen may be appealed to Moniteau County Circuit Court under Section 89.110, RSMo. |
+| [§ 15.220 Floodplain management variance criteria](#340) | Variances are weighed on flood danger, debris risk to others, facility importance, and waterfront need. |
+| [§ 15.230 Conditions for approving floodplain management variances](#341) | Flood variances are generally for lots of one-half acre or less and never allowed where floodway levels would rise. |
+| [§ 15.240 Conditions for approving variances for agricultural structures](#342) | Flood variances for farm buildings are decided case by case, with conditions to reduce 100-year flood damage. |
+| [§ 15.250 Conditions for approving variances for accessory structures](#343) | Flood variances for accessory structures are decided case by case, with conditions to limit 100-year flood damage. |
+| [§ 15.260 Violation-Penalties](#344) | Violating floodplain rules, including variance conditions, is a misdemeanor fined up to $500.00; each day counts separately. |
+| [§ 15.270 Amendments](#345) | Floodplain changes need a public hearing, with newspaper notice at least 20 days ahead, and copies go to FEMA. |
+| [§ 15.280 Definitions](#346) | Defines floodplain terms including 100-year flood, accessory structure, repetitive loss, principally above ground and start of construction. |
+| [§ 15.290 Certificate of adoption](#347) | Certifies the floodplain management ordinance as adopted for the City of Jamestown, Missouri. |
+
+<!-- section us-mo-jamestown-town/code/320 -->
+<a name="320"></a>
+
+## Sec. 15.010. Statutory authorization.
+
+<sub>[us-mo-jamestown-town/code/320](#320)</sub>
+
+The Legislature of the State of Missouri has in Section 79.110, RSMo, delegated the responsibility to local governmental units to adopt floodplain management regulations designed to protect the health, safety, and general welfare. Therefore, the Board of Aldermen of the City of Jamestown, Missouri ordains as follows:
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/321 -->
+<a name="321"></a>
+
+## Sec. 15.020. Findings of fact.
+
+<sub>[us-mo-jamestown-town/code/321](#321)</sub>
+
+1. **Flood losses resulting from periodic inundation.** The special flood hazard areas of the City of Jamestown, Missouri are subject to inundation which results in loss of life and property, health and safety hazards, disruption of commerce and governmental services, extraordinary public expenditures for flood protection and relief, and impairment of the tax base; all of which adversely affect the public health, safety and general welfare.
+
+2. **General causes of the flood losses.** These flood losses are caused by (1) the cumulative effect of development in any delineated floodplain causing increases in flood heights and velocities; and (2) the occupancy of flood hazard areas by uses vulnerable to floods, hazardous to others, inadequately elevated, or otherwise unprotected from flood damages.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/322 -->
+<a name="322"></a>
+
+## Sec. 15.030. Statement of purpose.
+
+<sub>[us-mo-jamestown-town/code/322](#322)</sub>
+
+It is the purpose of this chapter to promote the public health, safety, and general welfare; to minimize those losses described in article I, section 15.020.1.; to establish or maintain the community’s eligibility for participation in the National Flood Insurance Program (NFIP) as defined in 44 Code of Federal Regulations (CFR) 59.22(a)(3); and to meet the requirements of 44 CFR 60.3(b) by applying the provisions of this chapter to:
+
+1. restrict or prohibit uses that are dangerous to health, safety, or property in times of flooding or cause undue increases in flood heights or velocities;
+
+2. require uses vulnerable to floods, including public facilities that serve such uses, be provided with flood protection at the time of initial construction; and
+
+3. protect individuals from buying lands that are unsuited for the intended development purposes due to the flood hazard.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/323 -->
+<a name="323"></a>
+
+## Sec. 15.040. Lands to which ordinance applies.
+
+<sub>[us-mo-jamestown-town/code/323](#323)</sub>
+
+This chapter shall apply to all lands within the jurisdiction of the City of Jamestown, Missouri identified as unnumbered A zones, on the Flood Insurance Rate Map (FIRM) Moniteau County maps dated March 3, 2011 on map panel 29135C0090C as amended, and any future revisions thereto. In all areas covered by this chapter, no development shall be permitted except through the issuance of a floodplain development permit, granted by the board of aldermen or its duly designated representative under such safeguards and restrictions as the board of aldermen or the designated representative may reasonably impose for the promotion and maintenance of the general welfare, health of the inhabitants of the community, and as specifically noted in article IV.
+
+(Ord. No. 10.025, 11-1-2010)
+
+Sec 15.050. Floodplain administrator.
+
+The mayor is hereby designated as the floodplain administrator under this chapter.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/324 -->
+<a name="324"></a>
+
+## Sec. 15.060. Compliance.
+
+<sub>[us-mo-jamestown-town/code/324](#324)</sub>
+
+No development located within the special flood hazard areas of this community shall be located, extended, converted, or structurally altered without full compliance with the terms of this chapter and other applicable regulations.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/325 -->
+<a name="325"></a>
+
+## Sec. 15.070. Abrogation and greater restrictions.
+
+<sub>[us-mo-jamestown-town/code/325](#325)</sub>
+
+It is not intended by this chapter to repeal, abrogate, or impair any existing easements, covenants, or deed restrictions. However, where this chapter imposes greater restrictions, the provisions of this chapter shall prevail. All other ordinances inconsistent with this chapter are hereby repealed to the extent of the inconsistency only.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/326 -->
+<a name="326"></a>
+
+## Sec. 15.080. Interpretation.
+
+<sub>[us-mo-jamestown-town/code/326](#326)</sub>
+
+In their interpretation and application, the provisions of this chapter shall be held to be minimum requirements, shall be liberally construed in favor of the governing body, and shall not be deemed a limitation or repeal of any other powers granted by state statutes.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/327 -->
+<a name="327"></a>
+
+## Sec. 15.090. Warning and disclaimer of liability.
+
+<sub>[us-mo-jamestown-town/code/327](#327)</sub>
+
+The degree of flood protection required by this chapter is considered reasonable for regulatory purposes and is based on engineering and scientific methods of study. Larger floods may occur on rare occasions or the flood heights may be increased by man-made or natural causes, such as ice jams and bridge openings restricted by debris. This chapter does not imply that areas outside unnumbered A zones or land uses permitted within such areas will be free from flooding or flood damage. This chapter shall not create a liability on the part of the City of Jamestown, any officer or employee thereof, for any flood damages that may result from reliance on this chapter or any administrative decision lawfully made thereunder.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/328 -->
+<a name="328"></a>
+
+## Sec. 15.100. Severability.
+
+<sub>[us-mo-jamestown-town/code/328](#328)</sub>
+
+If any section, clause, provision, or portion of this chapter is adjudged unconstitutional or invalid by a court of appropriate jurisdiction, the remainder of this chapter shall not be affected thereby.
+
+(Ord. No. 10.025, 11-1-2010)
+
+---
+
+<!-- section us-mo-jamestown-town/code/329 -->
+<a name="329"></a>
+
+## Sec. 15.110. Floodplain development permit.
+
+<sub>[us-mo-jamestown-town/code/329](#329)</sub>
+
+A floodplain development permit shall be required for all proposed construction or other development, including the placement of manufactured homes, in the areas described in article II, section 15.040. No person, firm, corporation, or unit of government shall initiate any development or substantial-improvement or cause the same to be done without first obtaining a separate floodplain development permit for each structure or other development.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/330 -->
+<a name="330"></a>
+
+## Sec. 15.120. Designation of floodplain administrator.
+
+<sub>[us-mo-jamestown-town/code/330](#330)</sub>
+
+The mayor is hereby appointed to administer and implement the provisions of this chapter.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/331 -->
+<a name="331"></a>
+
+## Sec. 15.130. Duties and responsibilities of floodplain administrator.
+
+<sub>[us-mo-jamestown-town/code/331](#331)</sub>
+
+Duties of the mayor shall include, but not be limited to:
+
+1. review of all applications for floodplain development permits to assure that sites are reasonably safe from flooding and that the floodplain development permit requirements of this chapter have been satisfied;
+2. review of all applications for floodplain development permits for proposed development to assure that all necessary permits have been obtained from federal, state, or local governmental agencies from which prior approval is required by federal, state, or local law;
+
+3. review all subdivision proposals and other proposed new development, including manufactured home parks or subdivisions, to determine whether such proposals will be reasonably safe from flooding;
+
+4. issue floodplain development permits for all approved applications;
+
+5. notify adjacent communities and the Missouri State Emergency Management Agency (MO SEMA) prior to any alteration or relocation of a watercourse, and submit evidence of such notification to the Federal Emergency Management Agency (FEMA);
+
+6. assure that the flood carrying capacity is not diminished and shall be maintained within the altered or relocated portion of any watercourse.
+
+7. where base flood elevation from other sources is utilized within unnumbered A zones:
+
+a. verify and maintain a record of the actual elevation (in relation to mean sea level) of the lowest floor (including basement) of all new or substantially improved structures;
+
+b. verify and maintain a record of the actual elevation (in relation to mean sea level) that the new or substantially improved non-residential structures have been floodproofed;
+
+c. when floodproofing techniques are utilized for a particular non-residential structure, the mayor shall require certification from a registered professional engineer or architect.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/332 -->
+<a name="332"></a>
+
+## Sec. 15.140. Application for floodplain development permit.
+
+<sub>[us-mo-jamestown-town/code/332](#332)</sub>
+
+To obtain a floodplain development permit, the applicant shall first file an application in writing on a form furnished for that purpose. Every floodplain development permit application shall:
+
+1. describe the land on which the proposed work is to be done by lot, block and tract, house and street address, or similar description that will readily identify and specifically locate the proposed building or work;
+
+2. identify and describe the work to be covered by the floodplain development permit;
+
+3. indicate the use or occupancy for which the proposed work is intended;
+4. indicate the assessed value of the structure and the fair market value of the improvement;
+
+5. identify the existing base flood elevation and the elevation of the proposed development;
+
+6. give such other information as reasonably may be required by the Mayor;
+
+7. be accompanied by plans and specifications for proposed construction; and
+
+8. be signed by the permittee or his authorized agent who may be required to submit evidence to indicate such authority.
+
+(Ord. No. 10.025, 11-1-2010)
+
+---
+
+<!-- section us-mo-jamestown-town/code/333 -->
+<a name="333"></a>
+
+## Sec. 15.150. General standards.
+
+<sub>[us-mo-jamestown-town/code/333](#333)</sub>
+
+1. No permit for floodplain development shall be granted for new construction, substantial-improvements, and other improvements, including the placement of manufactured homes, within any unnumbered A zone unless the conditions of this section are satisfied.
+
+2. All areas identified as unnumbered A zones on the FIRM are subject to inundation of the 100-year flood; however, the base flood elevation is not provided. Development within unnumbered A zones is subject to all provisions of this chapter. If flood insurance study data is not available, the community shall obtain, review, and reasonably utilize any base flood elevation or floodway data currently available from federal, state, or other sources.
+
+3. All new construction, subdivision proposals, substantial-improvements, pre-fabricated buildings, placement of manufactured homes, and other developments shall require:
+
+a. design or adequate anchorage to prevent flotation, collapse, or lateral movement of the structure resulting from hydrodynamic and hydrostatic loads, including the effects of buoyancy;
+
+b. construction with materials resistant to flood damage;
+
+c. utilization of methods and practices that minimize flood damages;
+
+d. all electrical, heating, ventilation, plumbing, air-conditioning equipment, and other service facilities be designed and/or located so as to prevent water from entering or accumulating within the components during conditions of flooding;
+
+e. new or replacement water supply systems and/or sanitary sewage systems be designed to minimize or eliminate infiltration of flood waters into the systems and discharges from the systems into flood waters, and on-site waste disposal systems be located so as to avoid impairment or contamination; and
+f. subdivision proposals and other proposed new development, including manufactured home parks or subdivisions, located within special flood hazard areas are required to assure that:
+
+(1) all such proposals are consistent with the need to minimize flood damage;
+
+(2) all public utilities and facilities, such as sewer, gas, electrical, and water systems are located and constructed to minimize or eliminate flood damage;
+
+(3) adequate drainage is provided so as to reduce exposure to flood hazards; and
+
+(4) all proposals for development, including proposals for manufactured home parks and subdivisions, of five acres or 50 lots, whichever is lesser, include within such proposals base flood elevation data.
+
+4. Agricultural structures. Structures used solely for agricultural purposes in connection with the production, harvesting, storage, drying, or raising of agricultural commodities, including the raising of livestock, may be constructed at-grade and wet-floodproofed provided there is no human habitation or occupancy of the structure; the structure is of single-wall design; there is no permanent retail, wholesale, or manufacturing use included in the structure; a variance has been granted from the floodplain management requirements of this chapter; and a floodplain development permit has been issued.
+
+5. Storage, material, and equipment.
+
+a. The storage or processing of materials within the special flood hazard area that are, in time of flooding, buoyant, flammable, explosive, or could be injurious to human, animal, or plant life is prohibited.
+
+b. Storage of other material or equipment may be allowed if not subject to major damage by floods, if firmly anchored to prevent flotation, or if readily removable from the area within the time available after a flood warning.
+
+6. Accessory structures. Structures used solely for parking and limited storage purposes, not attached to any other structure on the site, of limited investment value, and not larger than 400 square feet, may be constructed at-grade and wet-floodproofed provided there is no human habitation or occupancy of the structure; the structure is of single-wall design; a variance has been granted from the standard floodplain management requirements of this chapter; and a floodplain development permit has been issued.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/334 -->
+<a name="334"></a>
+
+## Sec. 15.160. Specific standards.
+
+<sub>[us-mo-jamestown-town/code/334](#334)</sub>
+
+1. In all areas of special flood hazard, once base flood elevation data is obtained, as set forth in article IV, section 15.150.2., the following provisions are required:
+
+a. Residential construction. New construction or substantial-improvement of any residential structure, including manufactured homes, shall have the lowest floor, including basement, elevated to one foot above base flood level.
+
+[*The FEMA, Region VII office recommends elevating to one foot above the base flood elevation to accommodate floodway conditions when the floodplain is fully developed.*]
+
+b. Non-Residential construction. New construction or substantial-improvement of any commercial, industrial, or other non-residential structure, including manufactured homes, shall have the lowest floor, including basement, elevated to one foot above the base flood level or, together with attendant utility and sanitary facilities, be floodproofed so that below the base flood level the structure is watertight with walls substantially impermeable to the passage of water and with structural components having the capability of resisting hydrostatic and hydrodynamic loads and effects of buoyancy. A registered professional engineer or architect shall certify that the standards of this subsection are satisfied. Such certification shall be provided to the floodplain administrator as set forth in article III, section 15.130.7.c.
+
+[*The FEMA, Region VII office recommends elevating to one foot above the base flood elevation to qualify for flood insurance rates based upon floodproofing.*]
+
+c. Require, for all new construction and substantial-improvements, that fully enclosed areas below lowest floor used solely for parking of vehicles, building access, or storage in an area other than a basement and that are subject to flooding shall be designed to automatically equalize hydrostatic flood forces on exterior walls by allowing for the entry and exit of floodwaters. Designs for meeting this requirement must either be certified by a registered professional engineer or architect or meet or exceed the following minimum criteria:
+
+(1) A minimum of two openings having a total net area of not less than one square inch for every square foot of enclosed area subject to flooding shall be provided; and
+
+(2) the bottom of all opening shall be no higher than one foot above grade. Openings may be equipped with screens, louvers, valves, or other coverings or devices provided that they permit the automatic entry and exit of floodwaters.
+
+2. In all areas of special flood hazard, once floodway data is obtained, as set forth in article IV, section 15.150.2., the following provisions are required:
+
+a. The designated floodway shall be based on the standard that the area chosen for the floodway must be designed to carry the waters of the base flood, without increasing the water surface elevation more than one foot at any point; and
+b. the community shall prohibit any encroachments, including fill, new construction, substantial-improvements, and other development within the designated regulatory floodway unless it has been demonstrated through hydrologic and hydraulic analyses performed in accordance with standard engineering practice that the proposed encroachment would not result in any increase in flood levels within the community during the occurrence of the base flood discharge.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/335 -->
+<a name="335"></a>
+
+## Sec. 15.170. Manufactured homes.
+
+<sub>[us-mo-jamestown-town/code/335](#335)</sub>
+
+1. All manufactured homes to be placed within special flood hazard areas shall be required to be installed using methods and practices that minimize flood damage. For the purposes of this requirement, manufactured homes must be elevated and anchored to resist flotation, collapse, or lateral movement. Methods of anchoring may include, but are not limited to, use of over-the-top or frame ties to ground anchors.
+
+2. Require manufactured homes that are placed or substantially improved within unnumbered A zones on the community’s FIRM on sites:
+
+a. outside of manufactured home park or subdivision;
+
+b. in a new manufactured home park or subdivision;
+
+c. in an expansion to and existing manufactured home park or subdivision; or
+
+d. in an existing manufactured home park or subdivision on which a manufactured home has incurred "substantial-damage" as the result of a flood, be elevated on a permanent foundation such that the lowest floor of the manufactured home is elevated to one foot above the base flood level and be securely attached to an adequately anchored foundation system to resist flotation, collapse, and lateral movement.
+
+3. Require that manufactured homes to be placed or substantially improved on sites in an existing manufactured home park or subdivision within unnumbered A zones on the community’s FIRM, that are not subject to the provisions of article IV, section 15.170.2. of this chapter, be elevated so that either:
+
+a. the lowest floor of the manufactured home is at one foot above the base flood level; or
+b. the manufactured home chassis is supported by reinforced piers or other foundation elements of at least equivalent strength that are no less than 36 inches in height above grade and be securely attached to an adequately anchored foundation system to resist flotation, collapse, and lateral movement.
+
+[*The FEMA, Region VII office recommends elevating to one foot above the base flood elevation to accommodate floodway conditions when the floodplain is fully developed.*]
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/336 -->
+<a name="336"></a>
+
+## Sec. 15.180. Recreational vehicles.
+
+<sub>[us-mo-jamestown-town/code/336](#336)</sub>
+
+1. Require that recreational vehicles placed on sites within unnumbered A zones on the community’s FHBM or FIRM either:
+
+a. be on the site for fewer than 180 consecutive days, or
+
+b. be fully licensed and ready for highway use*; or
+
+c. meet the permitting, elevation, and the anchoring requirements for manufactured homes of this chapter.
+
+* A recreational vehicle is ready for highway use if it is on its wheels or jacking system, is attached to the site only by quick-disconnect type utilities and security devices, and has no permanently attached additions.
+
+(Ord. No. 10.025, 11-1-2010)
+
+---
+
+<!-- section us-mo-jamestown-town/code/337 -->
+<a name="337"></a>
+
+## Sec. 15.190. Establishment of appeal board.
+
+<sub>[us-mo-jamestown-town/code/337](#337)</sub>
+
+The board of aldermen as established by the City of Jamestown shall hear and decide appeals and requests for variances from the floodplain management requirements of this chapter.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/338 -->
+<a name="338"></a>
+
+## Sec. 15.200. Responsibility of appeal board.
+
+<sub>[us-mo-jamestown-town/code/338](#338)</sub>
+
+Where an application for a floodplain development permit or request for a variance from the floodplain management regulations is denied by the mayor, the applicant may apply for such floodplain development permit or variance directly to the appeal board, as defined in article V, section 15.190.
+The board of aldermen shall hear and decide appeals when it is alleged that there is an error in any requirement, decision, or determination made by the mayor in the enforcement or administration of this chapter.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/339 -->
+<a name="339"></a>
+
+## Sec. 15.210. Further appeals.
+
+<sub>[us-mo-jamestown-town/code/339](#339)</sub>
+
+Any person aggrieved by the decision of the board of aldermen or any taxpayer may appeal such decision to the Moniteau County Circuit Court as provided in Section 89.110, RSMo.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/340 -->
+<a name="340"></a>
+
+## Sec. 15.220. Floodplain management variance criteria.
+
+<sub>[us-mo-jamestown-town/code/340](#340)</sub>
+
+In passing upon such applications for variances, the board of aldermen shall consider all technical data and evaluations, all relevant factors, standards specified in other sections of this chapter, and the following criteria:
+
+1. the danger to life and property due to flood damage;
+
+2. the danger that materials may be swept onto other lands to the injury of others;
+
+3. the susceptibility of the proposed facility and its contents to flood damage and the effect of such damage on the individual owner;
+
+4. the importance of the services provided by the proposed facility to the community;
+
+5. the necessity to the facility of a waterfront location, where applicable;
+
+6. the availability of alternative locations, not subject to flood damage, for the proposed use;
+
+7. the compatibility of the proposed use with existing and anticipated development;
+
+8. the relationship of the proposed use to the comprehensive plan and floodplain management program for that area;
+
+9. the safety of access to the property in times of flood for ordinary and emergency vehicles;
+
+10. the expected heights, velocity, duration, rate of rise and sediment transport of the flood waters, if applicable, expected at the site; and,
+
+11. the costs of providing governmental services during and after flood conditions including maintenance and repair of public utilities and facilities such as sewer, gas, electrical, and water systems; streets; and bridges.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/341 -->
+<a name="341"></a>
+
+## Sec. 15.230. Conditions for approving floodplain management variances.
+
+<sub>[us-mo-jamestown-town/code/341](#341)</sub>
+
+1. Generally, variances may be issued for new construction and substantial-improvements to be erected on a lot of one-half acre or less in size contiguous to and surrounded by lots with existing structures constructed below the base flood level, providing items 2 through 6 below have been fully considered. As the lot size increases beyond the one-half acre, the technical justification required for issuing the variance increases.
+
+2. Variances may be issued for the reconstruction, rehabilitation, or restoration of structures listed on the National Register of Historic Places, the State Inventory of Historic Places, or local inventory of historic places upon determination provided the proposed activity will not preclude the structure’s continued historic designation.
+
+3. Variances shall not be issued within any designated floodway if any increase in flood levels during the base flood discharge would result.
+
+4. Variances shall only be issued upon a determination that the variance is the minimum necessary, considering the flood hazard, to afford relief.
+
+5. Variances shall only be issued upon (a) a showing of good and sufficient cause, (b) a determination that failure to grant the variance would result in exceptional hardship to the applicant, and (c) a determination that the granting of a variance will not result in increased flood heights, additional threats to public safety, extraordinary public expense, create nuisances, cause fraud on or victimization of the public, or conflict with existing local laws or ordinances.
+
+6. A community shall notify the applicant in writing over the signature of a community official that (1) the issuance of a variance to construct a structure below base flood level will result in increased premium rates for flood insurance up to amounts as high as $25.00 for $100.00 of insurance coverage and (2) such construction below the base flood level increases risks to life and property. Such notification shall be maintained with the record of all variance actions as required by this chapter.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/342 -->
+<a name="342"></a>
+
+## Sec. 15.240. Conditions for approving variances for agricultural structures.
+
+<sub>[us-mo-jamestown-town/code/342](#342)</sub>
+
+Any variance granted for an agricultural structure shall be decided individually based on a case by case analysis of the building’s unique circumstances. Variances granted shall meet the following conditions as well as those criteria and conditions set forth in article V, sections 15.220 and 15.230 of this chapter.
+
+In order to minimize flood damages during the 100-year flood and the threat to public health and safety, the following conditions shall be included for any variance issued for agricultural structures that are constructed at-grade and wet-floodproofed.
+
+1. All agricultural structures considered for a variance from the floodplain management regulations of this chapter shall demonstrate that the varied structure is
+located in wide, expansive floodplain areas and no other alternate location outside of the special flood hazard area exists for the agricultural structure. Residential structures, such as farm houses, cannot be considered agricultural structures.
+
+2. Use of the varied structures must be limited to agricultural purposes in zone A only as identified on the community’s flood insurance rate map (FIRM).
+
+3. For any new or substantially damaged agricultural structures, the exterior and interior building components and elements (i.e., foundation, wall framing, exterior and interior finishes, flooring, etc.) below the base flood elevation, must be built with flood-resistant materials in accordance with article IV, section 15.150.3.b. of this chapter.
+
+4. The agricultural structures must be adequately anchored to prevent flotation, collapse, or lateral movement of the structures in accordance with article IV, section 15.150.3.a. of this chapter. All of the building’s structural components must be capable of resisting specific flood-related forces including hydrostatic, buoyancy, and hydrodynamic and debris impact forces.
+
+5. Any mechanical, electrical, or other utility equipment must be located above the base flood elevation or floodproofed so that they are contained within a watertight, floodproofed enclosure that is capable of resisting damage during flood conditions in accordance with article IV, section 15.150.3.d. of this chapter.
+
+6. The agricultural structures must meet all National Flood Insurance Program (NFIP) opening requirements. The NFIP requires that enclosure or foundation walls, subject to the 100-year flood, contain openings that will permit the automatic entry and exit of floodwaters in accordance with article IV, section 15.160.1.c. of this chapter.
+
+7. The agricultural structures must comply with the floodplain management floodway encroachment provisions of article IV, section 15.150.2.b. of this chapter. No variances may be issued for agricultural structures within any designated floodway, if any increase in flood levels would result during the 100-year flood.
+
+8. Major equipment, machinery, or other contents must be protected from any flood damage.
+
+9. No disaster relief assistance under any program administered by any Federal agency shall be paid for any repair or restoration costs of the agricultural structures.
+
+10. A community shall notify the applicant in writing over the signature of a community official that (1) the issuance of a variance to construct a structure below base flood level will result in increased premium rates for flood insurance up to amounts as
+high as $25.00 for $100.00 of insurance coverage and (2) such construction below the base flood level increases risks to life and property. Such notification shall be maintained with the record of all variance actions as required by this chapter.
+
+11. Wet-floodproofing construction techniques must be reviewed and approved by the community and a registered professional engineer or architect prior to the issuance of any floodplain development permit for construction.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/343 -->
+<a name="343"></a>
+
+## Sec. 15.250. Conditions for approving variances for accessory structures.
+
+<sub>[us-mo-jamestown-town/code/343](#343)</sub>
+
+Any variance granted for an accessory structure shall be decided individually based on a case by case analysis of the building’s unique circumstances. Variances granted shall meet the following conditions as well as those criteria and conditions set forth in article V, sections 15.220 and 15.230 of this chapter.
+
+In order to minimize flood damages during the 100-year flood and the threat to public health and safety, the following conditions shall be included for any variance issued for accessory structures that are constructed at-grade and wet-floodproofed.
+
+1. Use of the accessory structures must be solely for parking and limited storage purposes in zone A only as identified on the community’s flood insurance rate map (FIRM).
+
+2. For any new or substantially damaged accessory structures, the exterior and interior building components and elements (i.e., foundation, wall framing, exterior and interior finishes, flooring, etc.) below the base flood elevation, must be built with flood-resistant materials in accordance with article V, section 15.190.3.b. of this chapter.
+
+3. The accessory structures must be adequately anchored to prevent flotation, collapse, or lateral movement of the structure in accordance with article IV, section 15.150.3.a. of this chapter. All of the building’s structural components must be capable of resisting specific flood-related forces including hydrostatic, buoyancy, and hydrodynamic and debris impact forces.
+
+4. Any mechanical, electrical, or other utility equipment must be located above the base flood elevation or floodproofed so that they are contained within a watertight, floodproofed enclosure that is capable of resisting damage during flood conditions in accordance with article IV, section 15.150.3.d. of this chapter.
+
+5. The accessory structures must meet all National Flood Insurance Program (NFIP) opening requirements. The NFIP requires that enclosure or foundation walls,
+subject to the 100-year flood, contain openings that will permit the automatic entry and exit of floodwaters in accordance with article IV, section 15.160.1.c. of this chapter.
+
+6. The accessory structures must comply with the floodplain management floodway encroachment provisions of article IV, section 15.160.2.b. of this chapter. No variances may be issued for accessory structures within any designated floodway, if any increase in flood levels would result during the 100-year flood.
+
+7. Equipment, machinery, or other contents must be protected from any flood damage.
+
+8. No disaster relief assistance under any program administered by any Federal agency shall be paid for any repair or restoration costs of the accessory structures.
+
+9. A community shall notify the applicant in writing over the signature of a community official that (1) the issuance of a variance to construct a structure below base flood level will result in increased premium rates for flood insurance up to amounts as high as $25.00 for $100.00 of insurance coverage and (2) such construction below the base flood level increases risks to life and property. Such notification shall be maintained with the record of all variance actions as required by this chapter.
+
+10. Wet-floodproofing construction techniques must be reviewed and approved by the community and registered professional engineer or architect prior to the issuance of any floodplain development permit for construction.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/344 -->
+<a name="344"></a>
+
+## Sec. 15.260. Violation—Penalties.
+
+<sub>[us-mo-jamestown-town/code/344](#344)</sub>
+
+Violation of the provisions of this chapter or failure to comply with any of its requirements (including violations of conditions and safeguards established in connection with granting of variances) shall constitute a misdemeanor. Any person who violates this chapter or fails to comply with any of its requirements shall, upon conviction thereof, be fined not more than $500.00, and in addition, shall pay all costs and expenses involved in the case. Each day such violation continues shall be considered a separate offense.
+
+Nothing herein contained shall prevent the City of Jamestown or other appropriate authority from taking such other lawful action as is necessary to prevent or remedy any violation.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/345 -->
+<a name="345"></a>
+
+## Sec. 15.270. Amendments.
+
+<sub>[us-mo-jamestown-town/code/345](#345)</sub>
+
+The regulations, restrictions, and boundaries set forth in this chapter may from time to time be amended, supplemented, changed, or appealed to reflect any and all changes in the National Flood Disaster Protection Act of 1973, provided, however, that no such action may be taken until after a public hearing in relation thereto, at which parties of interest and citizens shall have an opportunity to be heard. Notice of the time and place of such hearing shall be published in a newspaper of general circulation in the City of Jamestown. At least 20 days shall elapse between the date of this publication and the public hearing. A copy of such amendments will be provided to the Region VII office of the Federal Emergency Management Agency (FEMA). The regulations of this chapter are in compliance with the National Flood Insurance Program (NFIP) regulations.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/346 -->
+<a name="346"></a>
+
+## Sec. 15.280. Definitions.
+
+<sub>[us-mo-jamestown-town/code/346](#346)</sub>
+
+Unless specifically defined below, words or phrases used in this chapter shall be interpreted so as to give them the same meaning they have in common usage and to give this chapter its most reasonable application.
+
+- **100-year flood.** See "base flood."
+
+- **Accessory structure** means the same as "appurtenant structure."
+
+- **Actuarial rates.** See "risk premium rates."
+
+- **Administrator** means the Federal Insurance Administrator.
+
+- **Agency** means the Federal Emergency Management Agency (FEMA).
+
+- **Agricultural commodities** means agricultural products and livestock.
+
+- **Agricultural structure** means any structure used exclusively in connection with the production, harvesting, storage, drying, or raising of agricultural commodities.
+
+- **Appeal** means a request for review of the Floodplain Administrator's interpretation of any provision of this chapter or a request for a variance.
+
+- **Appurtenant structure** means a structure that is on the same parcel of property as the principle structure to be insured and the use of which is incidental to the use of the principal structure.
+*Area of special flood hazard* is the land in the floodplain within a community subject to a one percent or greater chance of flooding in any given year.
+
+*Base flood* means the flood having a one percent chance of being equaled or exceeded in any given year.
+
+*Basement* means any area of the building having its floor subgrade (below ground level) on all sides.
+
+*Building*. See "structure."
+
+*Chief executive officer or chief elected official* means the official of the community who is charged with the authority to implement and administer laws, ordinances, and regulations for that community.
+
+*Community* means any state or area or political subdivision thereof, which has authority to adopt and enforce floodplain management regulations for the areas within its jurisdiction.
+
+*Development* means any man-made change to improved or unimproved real estate, including but not limited to buildings or other structures, levees, levee systems, mining, dredging, filling, grading, paving, excavation or drilling operations, or storage of equipment or materials.
+
+*Elevated building* means for insurance purposes, a non-basement building which has its lowest elevated floor raised above ground level by foundation walls, shear walls, posts, piers, pilings, or columns.
+
+*Eligible community or participating community* means a community for which the administrator has authorized the sale of flood insurance under the National Flood Insurance Program (NFIP).
+
+*Existing construction* means for the purposes of determining rates, structures for which the "start of construction" commenced before the effective date of the FIRM or before January 1, 1975, for FIRMs effective before that date, "existing construction" may also be referred to as "existing structures."
+
+*Existing manufactured home park or subdivision* means a manufactured home park or subdivision for which the construction of facilities for servicing the lots on which the manufactured homes are to be affixed (including, at a minimum, the installation of utilities, the construction of streets, and either final site grading or the pouring of concrete pads) is completed before the effective date of the floodplain management regulations adopted by a community.
+
+*Expansion to an existing manufactured home park or subdivision* means the preparation of additional sites by the construction of facilities for servicing the lots on which the manufactured homes are to be affixed (including the installation of utilities, the construction of streets, and either final site grading or the pouring of concrete pads).
+Flood or flooding means a general and temporary condition of partial or complete inundation of normally dry land areas from (1) the overflow of inland and/or (2) the unusual and rapid accumulation or runoff of surface waters from any source.
+
+Flood hazard boundary map (FHBM) means an official map of a community, issued by the administrator, where the boundaries of the flood areas having special flood hazards have been designated as (unnumbered or numbered) A zones.
+
+Flood insurance rate map (FIRM) means an official map of a community, on which the administrator has delineated both the special flood hazard areas and the risk premium zones applicable to the community.
+
+Floodplain or flood-prone area means any land area susceptible to being inundated by water from any source (See "flooding").
+
+Floodplain management means the operation of an overall program of corrective and preventive measures for reducing flood damage, including but not limited to emergency preparedness plans, flood control works, and floodplain management regulations.
+
+Floodplain management regulations means zoning ordinances, subdivision regulations, building codes, health regulations, special purpose ordinances (such as floodplain and grading ordinances) and other applications of police power. The term describes such state or local regulations, in any combination thereof, that provide standards for the purpose of flood damage prevention and reduction.
+
+Floodproofing means any combination of structural and nonstructural additions, changes, or adjustments to structures that reduce or eliminate flood damage to real estate or improved real property, water and sanitary facilities, or structures and their contents.
+
+Functionally dependent use means a use that cannot perform its intended purpose unless it is located or carried out in close proximity to water. This term includes only docking facilities and facilities that are necessary for the loading and unloading of cargo or passengers, but does not include long-term storage or related manufacturing facilities.
+
+Historic structure means any structure that is (a) listed individually in the National Register of Historic Places (a listing maintained by the Department of Interior) or preliminarily determined by the Secretary of the Interior as meeting the requirements for individual listing on the National Register; (b) certified or preliminarily determined by the Secretary of the Interior as contributing to the historical significance of a registered historic district or a district preliminarily determined by the Secretary to qualify as a registered historic district; (c) individually listed on a state inventory of historic places in states with historic preservation programs which have been approved by the Secretary of the Interior; or (d) individually listed on a local inventory of historic places in communities with historic preservation
+programs that have been certified either (1) by an approved state program as determined by the Secretary of the Interior or (2) directly by the Secretary of the Interior in states without approved programs.
+
+*Lowest floor* means the lowest floor of the lowest enclosed area (including basement). An unfinished or flood-resistant enclosure, usable solely for parking of vehicles, building access, or storage, in an area other than a basement area, is not considered a building’s lowest floor, provided that such enclosure is not built so as to render the structure in violation of the applicable floodproofing design requirements of this chapter.
+
+*Manufactured home* means a structure, transportable in one or more sections, that is built on a permanent chassis and is designed for use with or without a permanent foundation when attached to the required utilities. The term "manufactured home" does not include a "recreational vehicle."
+
+*Manufactured home park or subdivision* means a parcel (or contiguous parcels) of land divided into two or more manufactured home lots for rent or sale.
+
+*Map* means the flood hazard boundary map (FHBM) or the flood insurance rate map (firm) for a community issued by the Federal Emergency Management Agency (FEMA).
+
+*Market value or fair market value* means an estimate of what is fair, economic, just and equitable value under normal local market conditions.
+
+*Mean sea level* means, for purposes of the National Flood Insurance Program (NFIP), the National Geodetic Vertical Datum (NGVD) of 1929 or other datum, to which base flood elevations shown on a community’s flood insurance rate map (FIRM) are referenced.
+
+*New construction* means, for the purposes of determining insurance rates, structures for which the "start of construction" commenced on or after the effective date of an initial FIRM or after December 31, 1974, whichever is later, and includes any subsequent improvements to such structures. For floodplain management purposes, "new construction" means structures for which the "start of construction" commenced on or after the effective date of the floodplain management regulations adopted by a community and includes any subsequent improvements to such structures.
+
+*New manufactured home park or subdivision* means a manufactured home park or subdivision for which the construction of facilities for servicing the lot on which the manufactured homes are to be affixed (including at a minimum, the installation of utilities, the construction of streets, and either final site grading or the pouring of concrete pads) is completed on or after the effective date of floodplain management regulations adopted by the community.
+
+*NFIP* means the National Flood Insurance Program (NFIP).
+*Participating community* also known as an "eligible community," means a community in which the administrator has authorized the sale of flood insurance.
+
+*Person* includes any individual or group of individuals, corporation, partnership, association, or any other entity, including federal, state, and local governments and agencies.
+
+*Principally above ground* means that at least 51 percent of the actual cash value of the structure, less land value, is above ground.
+
+*Recreational vehicle* means a vehicle which is (a) built on a single chassis; (b) 400 square feet or less when measured at the largest horizontal projections; (c) designed to be self-propelled or permanently towable by a light-duty truck; and (d) designed primarily not for use as a permanent dwelling but as temporary living quarters for recreational, camping, travel, or seasonal use.
+
+*Remedy a violation* means to bring the structure or other development into compliance with federal, state, or local floodplain management regulations; or, if this is not possible, to reduce the impacts of its noncompliance.
+
+*Repetitive loss* means flood-related damages sustained by a structure on two separate occasions during a ten-year period for which the cost of repairs at the time of each such flood event, equals or exceeds 25 percent of the market value of the structure before the damage occurred.
+
+*Risk premium rates* means those rates established by the administrator pursuant to individual community studies and investigations which are undertaken to provide flood insurance in accordance with Section 1307 of the National Flood Disaster Protection Act of 1973 and the accepted actuarial principles. "Risk premium rates" include provisions for operating costs and allowances.
+
+*Special flood hazard area.* See "area of special flood hazard."
+
+*Special hazard area* means an area having special flood hazards and shown on an FHBM or FIRM as zones (unnumbered or numbered) A, AO, AE, or AH.
+
+*Start of construction* includes substantial-improvements, and means the date the building permit was issued, provided the actual start of construction, repair, reconstruction, rehabilitation, addition placement, or other improvements were within 180 days of the permit date. The actual start means either the first placement of permanent construction of a structure on a site, such as the pouring of slabs or footings, the installation of piles, the construction of columns, any work beyond the stage of excavation, or the placement of a manufactured home on a foundation. Permanent construction does not include land preparation, such as clearing, grading and filling, the installation of streets and/or walkways, excavation for a basement, footings, piers, foundations, the erection of temporary forms, nor installation on the property of accessory buildings, such as garages or sheds not
+occupied as dwelling units or not part of the main structure. For a substantial-improvement, the actual start of construction means the first alteration of any wall, ceiling, floor, or other structural part of a building, whether or not that alteration affects the external dimensions of the building.
+
+*State coordinating agency* means that agency of the state government, or other office designated by the governor of the state or by state statute at the request of the administrator to assist in the implementation of the National Flood Insurance Program (NFIP) in that state.
+
+*Structure* means, for floodplain management purposes, a walled and roofed building, including a gas or liquid storage tank, that is principally above ground, as well as a manufactured home. "Structure" for insurance purposes, means a walled and roofed building, other than a gas or liquid storage tank, that is principally above ground and affixed to a permanent site, as well as a manufactured home on a permanent foundation. For the latter purpose, the term includes a building while in the course of construction, alteration or repair, but does not include building materials or supplies intended for use in such construction, alteration or repair, unless such materials or supplies are within an enclosed building on the premises.
+
+*Substantial damage* means damage of any origin sustained by a structure whereby the cost of restoring the structure to its before damaged condition would equal or exceed 50 percent of the market value of the structure before the damage occurred. The term includes repetitive loss buildings (see definition).
+
+For the purposes of this definition, "repair" is considered to occur when the first repair or reconstruction of any wall, ceiling, floor, or other structural part of the building commences.
+
+The term does not apply to:
+
+a. Any project for improvement of a building required to comply with existing health, sanitary, or safety code specifications which have been identified by the code enforcement official and which are solely necessary to assure safe living conditions, or
+
+b. Any alteration of a "historic structure" provided that the alteration will not preclude the structure's continued designation as a "historic structure", or
+
+c. Any improvement to a building.
+
+*Substantial improvement* means any combination of reconstruction, alteration, or improvement to a building, taking place during the life of the building, in which the cumulative percentage of improvement equals or exceeds 50 percent of the current market value of the building. For the purposes of this definition, an improvement occurs when the first alteration of any wall, ceiling, floor, or other structural part of the building commences, whether or not
+that alteration affects the external dimensions of the building. This term includes structures, which have incurred "repetitive loss" or "substantial damage", regardless of the actual repair work done.
+
+The term does not apply to:
+
+a. any project for improvement of a building required to comply with existing health, sanitary, or safety code specifications which have been identified by the code enforcement official and which are solely necessary to assure safe living conditions, or
+
+b. Any alteration of a "historic structure" provided that the alteration will not preclude the structure's continued designation as a "historic structure," or,
+
+c. Any building that has been damaged from any source or is categorized as repetitive loss.
+
+*Substantially improved existing manufactured home parks or subdivisions* is where the repair, reconstruction, rehabilitation or improvement of the streets, utilities and pads equals or exceeds 50 percent of the value of the streets, utilities and pads before the repair, reconstruction or improvement commenced.
+
+*Variance* means a grant of relief by the community from the terms of a floodplain management regulation. Flood insurance requirements remain in place for any varied use or structure and cannot be varied by the community.
+
+*Violation* means the failure of a structure or other development to be fully compliant with the community's floodplain management regulations. A structure or other development without the elevation certificate, other certifications, or other evidence of compliance required by this chapter is presumed to be in violation until such time as that documentation is provided.
+
+(Ord. No. 10.025, 11-1-2010)
+
+<!-- section us-mo-jamestown-town/code/347 -->
+<a name="347"></a>
+
+## Sec. 15.290. Certificate of adoption.
+
+<sub>[us-mo-jamestown-town/code/347](#347)</sub>
+
+This floodplain management ordinance for the community of the City of Jamestown, Missouri.
+
+(Ord. No. 10.025, 11-1-2010)

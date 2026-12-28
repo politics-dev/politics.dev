@@ -1,0 +1,782 @@
+{
+ "us-mo-osage-beach/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 394,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City limits, city seal, code general provisions",
+    "first": 3,
+    "last": 20,
+    "sections": 11
+   },
+   {
+    "key": "110",
+    "file": "110-meeting-order-and-rules.md",
+    "label": "Chapter 110. Meeting order and rules",
+    "name": "Meeting order and rules",
+    "about": "Order of business, public comments, staff comments, rules of order",
+    "first": 21,
+    "last": 27,
+    "sections": 7
+   },
+   {
+    "key": "112",
+    "file": "112.md",
+    "label": "Chapter 112",
+    "name": "",
+    "about": "Purpose, members, appointed members, vacancies",
+    "first": 29,
+    "last": 46,
+    "sections": 16
+   },
+   {
+    "key": "117",
+    "file": "117-1.md",
+    "label": "Chapter 117 (part 1 of 3)",
+    "name": "",
+    "about": "Open meetings, closed meetings, records requests, police records, 911 reports",
+    "part": 1,
+    "parts": 3,
+    "first": 51,
+    "last": 64,
+    "sections": 13
+   },
+   {
+    "key": "117",
+    "file": "117-2.md",
+    "label": "Chapter 117 (part 2 of 3)",
+    "name": "",
+    "about": "Conflicts of interest, disclosure reports, filing of reports",
+    "part": 2,
+    "parts": 3,
+    "first": 65,
+    "last": 66,
+    "sections": 2
+   },
+   {
+    "key": "117",
+    "file": "117-3.md",
+    "label": "Chapter 117 (part 3 of 3)",
+    "name": "",
+    "about": "Municipal court jurisdiction, general provisions",
+    "part": 3,
+    "parts": 3,
+    "first": 68,
+    "last": 70,
+    "sections": 3
+   },
+   {
+    "key": "130",
+    "file": "130-municipal-court.md",
+    "label": "Chapter 130. Municipal court",
+    "name": "Municipal court",
+    "about": "Failure to appear, jurisdiction over city violations",
+    "first": 71,
+    "last": 92,
+    "sections": 12
+   },
+   {
+    "key": "205",
+    "file": "205-animal-control.md",
+    "label": "Chapter 205. Animal control",
+    "name": "Animal control",
+    "about": "Cat control, trapping, harassing birds, animal fights",
+    "first": 93,
+    "last": 101,
+    "sections": 9
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-code-1.md",
+    "label": "Chapter 210. Criminal code (part 1 of 2)",
+    "name": "Criminal code",
+    "about": "Warrants, witness tampering, false reports, littering, trespass, firearms",
+    "part": 1,
+    "parts": 2,
+    "first": 111,
+    "last": 146,
+    "sections": 34
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-code-2.md",
+    "label": "Chapter 210. Criminal code (part 2 of 2)",
+    "name": "Criminal code",
+    "about": "Stealing, fraud, financial exploitation, negligent burning, false advertising, prostitution, obscenity",
+    "part": 2,
+    "parts": 2,
+    "first": 147,
+    "last": 180,
+    "sections": 26
+   },
+   {
+    "key": "217",
+    "file": "217-abandoned-property.md",
+    "label": "Chapter 217. Abandoned property",
+    "name": "Abandoned property",
+    "about": "Abandoned property removal, towing and storage charges, crime inspection reports",
+    "first": 181,
+    "last": 182,
+    "sections": 2
+   },
+   {
+    "key": "225",
+    "file": "225-emergency-management.md",
+    "label": "Chapter 225. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management office, director, functions, mutual-aid agreements",
+    "first": 186,
+    "last": 197,
+    "sections": 11
+   },
+   {
+    "key": "230",
+    "file": "230-fair-housing-rules.md",
+    "label": "Chapter 230. Fair housing rules",
+    "name": "Fair housing rules",
+    "about": "Discrimination in housing sales and rentals, public accommodations, real estate agencies, exemptions",
+    "first": 198,
+    "last": 203,
+    "sections": 5
+   },
+   {
+    "key": "235",
+    "file": "235-parks-and-recreation.md",
+    "label": "Chapter 235. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Pavilion rental, sports fields, youth leagues, vendors, violations and inspections",
+    "first": 204,
+    "last": 229,
+    "sections": 21
+   },
+   {
+    "key": "310",
+    "file": "310-traffic-and-vehicles.md",
+    "label": "Chapter 310. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Roller skate limits, emergency vehicle lights, accident reports, unable to report",
+    "first": 230,
+    "last": 237,
+    "sections": 8
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-and-vehicles.md",
+    "label": "Chapter 315. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Traffic signals, pedestrian signals, crosswalks, play streets, lane controls, unauthorized signs",
+    "first": 238,
+    "last": 249,
+    "sections": 12
+   },
+   {
+    "key": "320",
+    "file": "320-traffic-and-vehicles.md",
+    "label": "Chapter 320. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "State speed laws, general speed limit, special speed limits, slow-speed rules",
+    "first": 251,
+    "last": 256,
+    "sections": 6
+   },
+   {
+    "key": "330",
+    "file": "330-traffic-and-vehicles.md",
+    "label": "Chapter 330. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "One-way streets and alleys, direction limits on certain streets",
+    "first": 258,
+    "last": 261,
+    "sections": 4
+   },
+   {
+    "key": "335",
+    "file": "335-traffic-and-vehicles.md",
+    "label": "Chapter 335. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Stop and yield intersections, alley exits, train signals, traffic obstruction",
+    "first": 262,
+    "last": 266,
+    "sections": 5
+   },
+   {
+    "key": "340",
+    "file": "340-traffic-and-vehicles.md",
+    "label": "Chapter 340. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Backing limits, motorcycle passengers, sidewalk bicycles, all-terrain vehicles, school buses",
+    "first": 267,
+    "last": 274,
+    "sections": 8
+   },
+   {
+    "key": "342",
+    "file": "342-impaired-driving.md",
+    "label": "Chapter 342. Impaired driving",
+    "name": "Impaired driving",
+    "about": "Chemical alcohol tests, drinking in moving vehicles, commercial driver rules, arrests",
+    "first": 275,
+    "last": 282,
+    "sections": 8
+   },
+   {
+    "key": "355",
+    "file": "355-parking.md",
+    "label": "Chapter 355. Parking",
+    "name": "Parking",
+    "about": "Narrow street parking, private lot parking, one-way streets, disabled parking, no-stopping zones",
+    "first": 283,
+    "last": 293,
+    "sections": 9
+   },
+   {
+    "key": "370",
+    "file": "370-vehicle-lights-and-equipment.md",
+    "label": "Chapter 370. Vehicle lights and equipment",
+    "name": "Vehicle lights and equipment",
+    "about": "Dimming lights, taillamps, auxiliary lamps, red light limits, seat belts, studded tires",
+    "first": 294,
+    "last": 310,
+    "sections": 17
+   },
+   {
+    "key": "375",
+    "file": "375-bicycle-rules.md",
+    "label": "Chapter 375. Bicycle rules",
+    "name": "Bicycle rules",
+    "about": "Riding to the right, shoulder riding, hand signals, motorized bicycle licenses, equipment",
+    "first": 311,
+    "last": 319,
+    "sections": 8
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-titles-and-plates.md",
+    "label": "Chapter 380. Vehicle titles and plates",
+    "name": "Vehicle titles and plates",
+    "about": "Certificate of ownership, title transfers, plate removal, dealer sales, financial responsibility",
+    "first": 320,
+    "last": 330,
+    "sections": 10
+   },
+   {
+    "key": "385",
+    "file": "385-abandoned-property.md",
+    "label": "Chapter 385. Abandoned property",
+    "name": "Abandoned property",
+    "about": "Maximum towing charges, city sale of abandoned property",
+    "first": 331,
+    "last": 364,
+    "sections": 14
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-1.md",
+    "label": "Chapter 405. Zoning (part 1 of 3)",
+    "name": "Zoning",
+    "about": "District compliance, concrete plant locations, sound level limits",
+    "part": 1,
+    "parts": 3,
+    "first": 365,
+    "last": 370,
+    "sections": 5
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-2.md",
+    "label": "Chapter 405. Zoning (part 2 of 3)",
+    "name": "Zoning",
+    "about": "Wireless tower special use permits, public hearings, insurance, indemnification, periodic review",
+    "part": 2,
+    "parts": 3,
+    "first": 372,
+    "last": 386,
+    "sections": 15
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-3.md",
+    "label": "Chapter 405. Zoning (part 3 of 3)",
+    "name": "Zoning",
+    "about": "Off-street parking and loading requirements, zoning district articles",
+    "part": 3,
+    "parts": 3,
+    "first": 387,
+    "last": 405,
+    "sections": 12
+   },
+   {
+    "key": "410",
+    "file": "410.md",
+    "label": "Chapter 410",
+    "name": "",
+    "about": "Interpretations, conflicts, severability, violations, penalties",
+    "first": 406,
+    "last": 415,
+    "sections": 9
+   },
+   {
+    "key": "415",
+    "file": "415-floodplain-management-1.md",
+    "label": "Chapter 415. Floodplain management (part 1 of 2)",
+    "name": "Floodplain management",
+    "about": "Floodplain variances and accessory structure variances",
+    "part": 1,
+    "parts": 2,
+    "first": 416,
+    "last": 432,
+    "sections": 14
+   },
+   {
+    "key": "415",
+    "file": "415-floodplain-management-2.md",
+    "label": "Chapter 415. Floodplain management (part 2 of 2)",
+    "name": "Floodplain management",
+    "about": "Floodplain articles, explosives and blasting definitions",
+    "part": 2,
+    "parts": 2,
+    "first": 434,
+    "last": 443,
+    "sections": 9
+   },
+   {
+    "key": "515",
+    "file": "515-insurance-proceeds.md",
+    "label": "Chapter 515. Insurance proceeds",
+    "name": "Insurance proceeds",
+    "about": "How insurance proceeds are handled, plus three articles",
+    "first": 444,
+    "last": 450,
+    "sections": 4
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-sales.md",
+    "label": "Chapter 600. Liquor sales",
+    "name": "Liquor sales",
+    "about": "Sales near churches and schools, liquor license fees, character requirements, warning signs",
+    "first": 451,
+    "last": 467,
+    "sections": 11
+   },
+   {
+    "key": "615",
+    "file": "615-1.md",
+    "label": "Chapter 615 (part 1 of 4)",
+    "name": "",
+    "about": "Pawnshop record requirements, chapter 620, articles i and ii",
+    "part": 1,
+    "parts": 4,
+    "first": 468,
+    "last": 472,
+    "sections": 4
+   },
+   {
+    "key": "615",
+    "file": "615-2.md",
+    "label": "Chapter 615 (part 2 of 4)",
+    "name": "",
+    "about": "Massage therapist permits, required licenses, article iii",
+    "part": 2,
+    "parts": 4,
+    "first": 473,
+    "last": 473,
+    "sections": 1
+   },
+   {
+    "key": "615",
+    "file": "615-3.md",
+    "label": "Chapter 615 (part 3 of 4)",
+    "name": "",
+    "about": "Cable television franchise, consumer protection, rate regulation, franchise fees",
+    "part": 3,
+    "parts": 4,
+    "first": 474,
+    "last": 474,
+    "sections": 1
+   },
+   {
+    "key": "615",
+    "file": "615-4.md",
+    "label": "Chapter 615 (part 4 of 4)",
+    "name": "",
+    "about": "Utility tax enacted, investigation by city officials, sworn statement of gross receipts",
+    "part": 4,
+    "parts": 4,
+    "first": 475,
+    "last": 476,
+    "sections": 2
+   },
+   {
+    "key": "640",
+    "file": "640-taxi-permits.md",
+    "label": "Chapter 640. Taxi permits",
+    "name": "Taxi permits",
+    "about": "Taxi permit denial, issuance, duration, insurance, fare schedules, signage, prohibited conduct",
+    "first": 477,
+    "last": 495,
+    "sections": 13
+   },
+   {
+    "key": "705",
+    "file": "705-1.md",
+    "label": "Chapter 705 (part 1 of 4)",
+    "name": "",
+    "about": "Infrastructure enlargement reimbursement, design standards, system operation, articles i to iii",
+    "part": 1,
+    "parts": 4,
+    "first": 496,
+    "last": 510,
+    "sections": 10
+   },
+   {
+    "key": "705",
+    "file": "705-2.md",
+    "label": "Chapter 705 (part 2 of 4)",
+    "name": "",
+    "about": "Plant capacity fees, one-time fee amounts, article vi",
+    "part": 2,
+    "parts": 4,
+    "first": 511,
+    "last": 511,
+    "sections": 1
+   },
+   {
+    "key": "705",
+    "file": "705-3.md",
+    "label": "Chapter 705 (part 3 of 4)",
+    "name": "",
+    "about": "User charge system, intent and purpose, article vii",
+    "part": 3,
+    "parts": 4,
+    "first": 512,
+    "last": 512,
+    "sections": 1
+   },
+   {
+    "key": "705",
+    "file": "705-4.md",
+    "label": "Chapter 705 (part 4 of 4)",
+    "name": "",
+    "about": "Water franchise, customer service, discrimination, rights-of-way, franchise fee",
+    "part": 4,
+    "parts": 4,
+    "first": 513,
+    "last": 513,
+    "sections": 1
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs six months or older need a rabies shot before licensing. Fees: $6 unaltered, $3 spayed or neutered. Licenses run June 1 to May 31. Unlicensed animals may be impounded.",
+    "sections": [
+     97,
+     92
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "Article ii",
+      "file": "205-animal-control.md"
+     },
+     {
+      "n": 92,
+      "name": "Article i",
+      "file": "130-municipal-court.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts on City streets need a valid driver's license, financial responsibility coverage, lights after dark, and a 20 mph limit. Not allowed on roads posted above 30 mph.",
+    "sections": [
+     333
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "Chapter 390",
+      "file": "385-abandoned-property.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that bites without provocation, then bites again, may be seized and destroyed after 10 business days. A dog that first seriously injures or kills someone is treated the same.",
+    "sections": [
+     100
+    ],
+    "cites": [
+     {
+      "n": 100,
+      "name": "Article v",
+      "file": "205-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches on land a mower or brush hog can cover is a nuisance. After notice, owners get five days to cut, or the City cuts and bills them.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "Article iii",
+      "file": "210-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In R-1a, R-1b, R-2 and R-3 districts, solid rear-yard fences up to six feet are allowed, not within ten feet of an adjoining dwelling. Applies only to those districts.",
+    "sections": [
+     372
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "Division 1",
+      "file": "405-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise over 80 decibels at 50 feet is unlawful 7:01 a.m. to 10 p.m., and over 70 decibels from 10:01 p.m. to 7 a.m. Emergency vehicles and safety signals are exempt.",
+    "sections": [
+     182
+    ],
+    "cites": [
+     {
+      "n": 182,
+      "name": "Chapter 220",
+      "file": "217-abandoned-property.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning household trash, garbage, rubbish or treated wood is banned without exception. Recreational and cooking fires are allowed, but never garbage. State or EPA burn permits must be followed.",
+    "sections": [
+     437
+    ],
+    "cites": [
+     {
+      "n": 437,
+      "name": "Article iv",
+      "file": "415-floodplain-management-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks displays need a City permit, issued for 6 to 10 p.m. or the New Year window (Dec. 31 11:50 p.m. to Jan. 1 12:10 a.m.). Manufacturing and indoor displays are banned.",
+    "sections": [
+     172,
+     430
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "Article xiv",
+      "file": "210-criminal-code-2.md"
+     },
+     {
+      "n": 430,
+      "name": "Article vii",
+      "file": "415-floodplain-management-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On City streets, a motor vehicle or trailer must display a valid Missouri plate or temporary permit. Non-residents may use a current plate from their home state.",
+    "sections": [
+     322
+    ],
+    "cites": [
+     {
+      "n": 322,
+      "name": "Article ii",
+      "file": "380-vehicle-titles-and-plates.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing inoperable or unlicensed vehicles or boats in the open is prohibited, unless locked inside a building or locked fenced area out of neighbors' view. Abandoning one on another's land is banned.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "Chapter 217",
+      "file": "210-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a City identification card, and canvassers may obtain one. Posted no soliciting signs or door stickers bar entry. Exemptions are in Section 610.020.",
+    "sections": [
+     461
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "Chapter 610",
+      "file": "600-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Building Official may declare a building dangerous and a nuisance, then order repair, vacation or demolition within a set time. Owners may appeal under Section 515.100.",
+    "sections": [
+     443
+    ],
+    "cites": [
+     {
+      "n": 443,
+      "name": "Chapter 515",
+      "file": "415-floodplain-management-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The City sets rules for wrapping garbage, container types and weights, storage, and collection points.",
+    "sections": [
+     203
+    ],
+    "cites": [
+     {
+      "n": 203,
+      "name": "Article i",
+      "file": "230-fair-housing-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations: fine up to $500, up to 90 days in jail, or both, with each day a separate offense. Zoning: $10 to $100 a day, or $100 to $500 if willful.",
+    "sections": [
+     5,
+     391
+    ],
+    "cites": [
+     {
+      "n": 5,
+      "name": "Article iii",
+      "file": "000-front-matter.md"
+     },
+     {
+      "n": 391,
+      "name": "Article xii",
+      "file": "405-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking or burning marijuana is banned on City property and parks, on streets and sidewalks unless the Board allows it, and in courtrooms and City offices. Covers marijuana only.",
+    "sections": [
+     169
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "Article xi",
+      "file": "210-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only after the Mayor proclaims a civil emergency such as a riot or disaster. It then covers all persons in the areas and hours the Mayor sets.",
+    "sections": [
+     195
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "Article ii",
+      "file": "225-emergency-management.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "The International Mechanical Code, adopted by § 500.110.",
+   "The 2018 International Fire Code, adopted by § 500.180.",
+   "The 2018 International Fuel Gas Code, adopted by § 500.240.",
+   "The City of Osage Beach Design Guidelines, Section 5, adopted by § 410.190."
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 1,
+   "fences": 1,
+   "noise": 4,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 26,
+   "traffic": 102,
+   "streets-and-sidewalks": 21,
+   "building-and-permits": 19,
+   "zoning": 40,
+   "housing-and-rentals": 8,
+   "nuisances": 10,
+   "home-business": 1,
+   "business-licenses": 36,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 9,
+   "signs": 3,
+   "utilities": 33,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 15,
+   "public-offenses": 70,
+   "health": 11,
+   "emergencies": 21,
+   "enforcement": 26,
+   "government": 68
+  }
+ }
+}

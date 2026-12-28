@@ -1,0 +1,626 @@
+{
+ "us-ne-wakefield/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 697,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, codification, repeal of conflicting ordinances, exceptions",
+    "first": 7,
+    "last": 10,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-1.md",
+    "label": "Chapter 1. City government (part 1 of 2)",
+    "name": "City government",
+    "about": "Mayor and council duties, appointed officers, meetings, decorum, bonds",
+    "part": 1,
+    "parts": 2,
+    "first": 23,
+    "last": 80,
+    "sections": 58
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-2.md",
+    "label": "Chapter 1. City government (part 2 of 2)",
+    "name": "City government",
+    "about": "Ordinance passage, elections, budget, property tax levies, claims, sales tax",
+    "part": 2,
+    "parts": 2,
+    "first": 81,
+    "last": 132,
+    "sections": 51
+   },
+   {
+    "key": "2",
+    "file": "02-city-boards-and-commissions.md",
+    "label": "Chapter 2. City boards and commissions",
+    "name": "City boards and commissions",
+    "about": "Library, health, hospital, park, cemetery, housing, planning, civic and depot boards",
+    "first": 136,
+    "last": 156,
+    "sections": 21
+   },
+   {
+    "key": "3",
+    "file": "03-utilities-and-public-safety.md",
+    "label": "Chapter 3. Utilities and public safety",
+    "name": "Utilities and public safety",
+    "about": "Water service and rates, sewer, electric contracts, fire department, police contracts",
+    "first": 165,
+    "last": 259,
+    "sections": 92
+   },
+   {
+    "key": "4",
+    "file": "04-trash-and-nuisances.md",
+    "label": "Chapter 4. Trash and nuisances",
+    "name": "Trash and nuisances",
+    "about": "Garbage hauling, dumpsters, nuisance abatement, mosquito breeding, dead animals",
+    "first": 264,
+    "last": 286,
+    "sections": 22
+   },
+   {
+    "key": "5",
+    "file": "05-traffic-and-parking.md",
+    "label": "Chapter 5. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "One-way streets, crosswalks, parking limits, towing, snowmobiles, all-terrain vehicles",
+    "first": 292,
+    "last": 343,
+    "sections": 52
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-misdemeanors-1.md",
+    "label": "Chapter 6. Animals and misdemeanors (part 1 of 2)",
+    "name": "Animals and misdemeanors",
+    "about": "Dog rabies shots, dangerous dogs, cat limits, wild animals, impounding",
+    "part": 1,
+    "parts": 2,
+    "first": 350,
+    "last": 420,
+    "sections": 71
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-misdemeanors-2.md",
+    "label": "Chapter 6. Animals and misdemeanors (part 2 of 2)",
+    "name": "Animals and misdemeanors",
+    "about": "Trespass, impersonation, disorderly conduct, littering, weeds, abandoned cars",
+    "part": 2,
+    "parts": 2,
+    "first": 421,
+    "last": 490,
+    "sections": 70
+   },
+   {
+    "key": "7",
+    "file": "07-fire-prevention-and-fireworks.md",
+    "label": "Chapter 7. Fire prevention and fireworks",
+    "name": "Fire prevention and fireworks",
+    "about": "Fire code enforcement, fire limits, burning bans, fireworks rules, gas storage",
+    "first": 495,
+    "last": 521,
+    "sections": 26
+   },
+   {
+    "key": "8",
+    "file": "08-streets-sidewalks-and-trees.md",
+    "label": "Chapter 8. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Sidewalk repairs, street improvements, awnings and signs, tree pruning, removal permits",
+    "first": 526,
+    "last": 594,
+    "sections": 63
+   },
+   {
+    "key": "9",
+    "file": "09-building-and-housing-codes.md",
+    "label": "Chapter 9. Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "Building permits, unsafe buildings, housing standards, rental registration, occupancy certificates",
+    "first": 599,
+    "last": 656,
+    "sections": 58
+   },
+   {
+    "key": "10",
+    "file": "10-alcohol-vendors-and-taxes.md",
+    "label": "Chapter 10. Alcohol, vendors and taxes",
+    "name": "Alcohol, vendors and taxes",
+    "about": "Liquor licenses, peddler permits, junk yards, occupation and bottle club taxes",
+    "first": 660,
+    "last": 722,
+    "sections": 61
+   },
+   {
+    "key": "11",
+    "file": "11-subdivisions-and-mobile-homes.md",
+    "label": "Chapter 11. Subdivisions and mobile homes",
+    "name": "Subdivisions and mobile homes",
+    "about": "Plats, mobile home parks, flood plain rules, water wells, subdivisions",
+    "first": 730,
+    "last": 769,
+    "sections": 40
+   },
+   {
+    "key": "12",
+    "file": "12-fair-housing.md",
+    "label": "Chapter 12. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, disability access, real estate listings, religious exemptions",
+    "first": 772,
+    "last": 779,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No chickens or other poultry within city limits. Fowl found there may be killed as a nuisance. Animals kept under a grandfather clause must stay 50 feet from any dwelling.",
+    "sections": [
+     395,
+     392
+    ],
+    "cites": [
+     {
+      "n": 395,
+      "name": "§ 6-205",
+      "file": "06-animals-and-misdemeanors-1.md"
+     },
+     {
+      "n": 392,
+      "name": "§ 6-202",
+      "file": "06-animals-and-misdemeanors-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be leashed or under control off their owner's property. Dangerous and potentially dangerous dogs must be registered with the Animal Control Officer, with a $100 fee.",
+    "sections": [
+     360,
+     369,
+     370
+    ],
+    "cites": [
+     {
+      "n": 360,
+      "name": "§ 6-111",
+      "file": "06-animals-and-misdemeanors-1.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 6-119",
+      "file": "06-animals-and-misdemeanors-1.md"
+     },
+     {
+      "n": 370,
+      "name": "§ 6-120",
+      "file": "06-animals-and-misdemeanors-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit bulls, Dobermans, Rottweilers, Chows, Sharpeis and their mixes are prohibited breeds. A dangerous dog has killed or severely injured a person, or killed a pet off its owner's land.",
+    "sections": [
+     378,
+     366
+    ],
+    "cites": [
+     {
+      "n": 378,
+      "name": "§ 6-124",
+      "file": "06-animals-and-misdemeanors-1.md"
+     },
+     {
+      "n": 366,
+      "name": "§ 6-117",
+      "file": "06-animals-and-misdemeanors-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The occupant of a lot, or owner of a vacant lot, must clear snow, sleet, ice or mud from the adjoining sidewalk within 24 hours after the storm ends.",
+    "sections": [
+     536,
+     537
+    ],
+    "cites": [
+     {
+      "n": 536,
+      "name": "§ 8-201",
+      "file": "08-streets-sidewalks-and-trees.md"
+     },
+     {
+      "n": 537,
+      "name": "§ 8-202",
+      "file": "08-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds must be cut to no more than 8 inches, including half of the abutting streets and alleys. Growth of 12 inches or more is a nuisance.",
+    "sections": [
+     449,
+     448
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 6-344",
+      "file": "06-animals-and-misdemeanors-2.md"
+     },
+     {
+      "n": 448,
+      "name": "§ 6-343",
+      "file": "06-animals-and-misdemeanors-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Households on city utility billing pay the contracted hauler. Dumpsters are barred in R-1, R-2 and R-3 zones except enclosed ones for 3+ unit apartments and trailer courts.",
+    "sections": [
+     274,
+     275
+    ],
+    "cites": [
+     {
+      "n": 274,
+      "name": "§ 4-207",
+      "file": "04-trash-and-nuisances.md"
+     },
+     {
+      "n": 275,
+      "name": "§ 4-208",
+      "file": "04-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, rubbish or trash is banned in open fires, containers or incinerators. The Mayor may allow leaf burning by proclamation. Outdoor cook stoves are allowed.",
+    "sections": [
+     514
+    ],
+    "cites": [
+     {
+      "n": 514,
+      "name": "§ 7-210",
+      "file": "07-fire-prevention-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Intentionally disturbing anyone's peace and quiet is unlawful. Dogs that bark repeatedly over ten minutes, or habitually chase pedestrians, violate the rules. Semi jake brakes are banned.",
+    "sections": [
+     444,
+     363,
+     305
+    ],
+    "cites": [
+     {
+      "n": 444,
+      "name": "§ 6-339",
+      "file": "06-animals-and-misdemeanors-2.md"
+     },
+     {
+      "n": 363,
+      "name": "§ 6-114",
+      "file": "06-animals-and-misdemeanors-1.md"
+     },
+     {
+      "n": 305,
+      "name": "§ 5-114",
+      "file": "05-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Non-novelty fireworks: June 25 to July 3, 8 a.m. to 10:30 p.m.; July 4 and 5, 8 a.m. to midnight. Never in the downtown Central Commercial District.",
+    "sections": [
+     518
+    ],
+    "cites": [
+     {
+      "n": 518,
+      "name": "§ 7-214",
+      "file": "07-fire-prevention-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Sewer connections need a written City Clerk permit: $5 residential, $15 industrial. Plumbing and one- and two-family dwelling work fall under adopted codes that provide permits. Terrace awnings need one.",
+    "sections": [
+     216,
+     614,
+     531
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 3-203",
+      "file": "03-utilities-and-public-safety.md"
+     },
+     {
+      "n": 614,
+      "name": "§ 9-501",
+      "file": "09-building-and-housing-codes.md"
+     },
+     {
+      "n": 531,
+      "name": "§ 8-106",
+      "file": "08-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds are allowed on residential property. Shipping containers, trailers, RVs and similar items can't be used for storage there, except a moving container for up to 30 days a year.",
+    "sections": [
+     650,
+     651
+    ],
+    "cites": [
+     {
+      "n": 650,
+      "name": "§ 9-801",
+      "file": "09-building-and-housing-codes.md"
+     },
+     {
+      "n": 651,
+      "name": "§ 9-802",
+      "file": "09-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, boats and trailers may not park on streets or terraces 10 p.m. to 6 a.m. without a temporary permit. Front yards are off limits unless improved for parking.",
+    "sections": [
+     315,
+     326
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 5-402.02",
+      "file": "05-traffic-and-parking.md"
+     },
+     {
+      "n": 326,
+      "name": "§ 5-411.01",
+      "file": "05-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing wrecked, junked, inoperable or unlicensed cars on private property, outside junk yards or other appropriate areas, is a nuisance. Towing is at the owner's expense.",
+    "sections": [
+     445,
+     482
+    ],
+    "cites": [
+     {
+      "n": 445,
+      "name": "§ 6-340",
+      "file": "06-animals-and-misdemeanors-2.md"
+     },
+     {
+      "n": 482,
+      "name": "§ 6-377",
+      "file": "06-animals-and-misdemeanors-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 18: no driving, riding or loitering in public 10 p.m. to 6 a.m. Sunday through Thursday, or midnight to 6 a.m. Friday and Saturday, unless with an adult or working.",
+    "sections": [
+     467
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 6-362",
+      "file": "06-animals-and-misdemeanors-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "No smoking in public places or at public meetings, except designated areas and private functions in a whole room the sponsor controls. Vaping is not named. Under-18s may not use tobacco.",
+    "sections": [
+     473,
+     469
+    ],
+    "cites": [
+     {
+      "n": 473,
+      "name": "§ 6-368",
+      "file": "06-animals-and-misdemeanors-2.md"
+     },
+     {
+      "n": 469,
+      "name": "§ 6-364",
+      "file": "06-animals-and-misdemeanors-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building declared unsafe must be repaired or demolished within 60 days of notice. Owners may appeal to the Governing Body within 10 days. Unsafe buildings are nuisances.",
+    "sections": [
+     610,
+     608
+    ],
+    "cites": [
+     {
+      "n": 610,
+      "name": "§ 9-403",
+      "file": "09-building-and-housing-codes.md"
+     },
+     {
+      "n": 608,
+      "name": "§ 9-401",
+      "file": "09-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a city permit, which they must carry, and a police criminal-history consent form. Calls: 8 a.m. to 8 p.m. Monday to Saturday, 1 to 8 p.m. Sunday.",
+    "sections": [
+     688,
+     689
+    ],
+    "cites": [
+     {
+      "n": 688,
+      "name": "§ 10-207",
+      "file": "10-alcohol-vendors-and-taxes.md"
+     },
+     {
+      "n": 689,
+      "name": "§ 10-208",
+      "file": "10-alcohol-vendors-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Occupying a travel trailer, camper, mobile home or converted bus outside a licensed park is barred, except temporary parking up to seven consecutive days on private property.",
+    "sections": [
+     756
+    ],
+    "cites": [
+     {
+      "n": 756,
+      "name": "§ 11-315",
+      "file": "11-subdivisions-and-mobile-homes.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and utility vehicles may use streets 6 a.m. to 10 p.m., max 20 mph, if the operator is 18 or older with a Class O license, city permit and insurance.",
+    "sections": [
+     338,
+     337
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "§ 5-508",
+      "file": "05-traffic-and-parking.md"
+     },
+     {
+      "n": 337,
+      "name": "§ 5-507",
+      "file": "05-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty are misdemeanors fined up to $100 under the code's blanket penalty. Peddling violations cost up to $500 each.",
+    "sections": [
+     10,
+     693
+    ],
+    "cites": [
+     {
+      "n": 10,
+      "name": "§ 3",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 693,
+      "name": "§ 10-212",
+      "file": "10-alcohol-vendors-and-taxes.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "Uniform Plumbing Code (2000 edition) and IAPMO installation standards: § 9-501.",
+   "CABO One and Two Family Dwelling Code (1989 edition), covering one- and two-family homes and their accessory structures: § 9-504.",
+   "Nebraska State Fire Marshal fire prevention rules: § 7-201.",
+   "Nebraska Department of Health public health rules: § 4-103.",
+   "Nebraska Rules of the Road, traffic regulations: § 5-101."
+  ],
+  "topics": {
+   "pets-and-animals": 59,
+   "yards-and-weeds": 39,
+   "fences": 3,
+   "noise": 7,
+   "trash-and-burning": 17,
+   "parking-and-vehicles": 30,
+   "traffic": 51,
+   "streets-and-sidewalks": 59,
+   "building-and-permits": 48,
+   "zoning": 32,
+   "housing-and-rentals": 46,
+   "nuisances": 44,
+   "business-licenses": 39,
+   "alcohol-and-tobacco": 41,
+   "fire-and-fireworks": 52,
+   "signs": 4,
+   "utilities": 115,
+   "taxes-and-fees": 68,
+   "parks-and-public-property": 14,
+   "public-offenses": 80,
+   "health": 47,
+   "emergencies": 17,
+   "enforcement": 67,
+   "government": 138
+  }
+ }
+}

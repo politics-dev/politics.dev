@@ -1,0 +1,715 @@
+{
+ "us-mo-monett/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 380,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code citation, definitions, rules of construction, repeal effects",
+    "first": 1,
+    "last": 1,
+    "sections": 1
+   },
+   {
+    "key": "100",
+    "file": "100-general-code-provisions.md",
+    "label": "Chapter 100. General code provisions",
+    "name": "General code provisions",
+    "about": "Repeal effects, general penalty, continuing violations, one recovery per offense",
+    "first": 2,
+    "last": 18,
+    "sections": 11
+   },
+   {
+    "key": "112",
+    "file": "112-1.md",
+    "label": "Chapter 112 (part 1 of 2)",
+    "name": "",
+    "about": "Meeting notices, closed meetings, records requests, copying fees, 911 reports",
+    "part": 1,
+    "parts": 2,
+    "first": 23,
+    "last": 60,
+    "sections": 34
+   },
+   {
+    "key": "112",
+    "file": "112-2.md",
+    "label": "Chapter 112 (part 2 of 2)",
+    "name": "",
+    "about": "Labor and equipment expenses, controlled substance testing, search warrants",
+    "part": 2,
+    "parts": 2,
+    "first": 61,
+    "last": 74,
+    "sections": 13
+   },
+   {
+    "key": "140",
+    "file": "140-use-tax.md",
+    "label": "Chapter 140. Use tax",
+    "name": "Use tax",
+    "about": "Use tax, article headings only, no section titles shown",
+    "first": 75,
+    "last": 95,
+    "sections": 15
+   },
+   {
+    "key": "215",
+    "file": "215-criminal-offenses-1.md",
+    "label": "Chapter 215. Criminal offenses (part 1 of 3)",
+    "name": "Criminal offenses",
+    "about": "False affidavits, witness tampering, resisting arrest, littering, rioting, trespass",
+    "part": 1,
+    "parts": 3,
+    "first": 104,
+    "last": 142,
+    "sections": 34
+   },
+   {
+    "key": "215",
+    "file": "215-criminal-offenses-2.md",
+    "label": "Chapter 215. Criminal offenses (part 2 of 3)",
+    "name": "Criminal offenses",
+    "about": "Stealing, fraud, sidewalk snow duties, pornography, cigarette sales, public drinking",
+    "part": 2,
+    "parts": 3,
+    "first": 143,
+    "last": 185,
+    "sections": 38
+   },
+   {
+    "key": "215",
+    "file": "215-criminal-offenses-3.md",
+    "label": "Chapter 215. Criminal offenses (part 3 of 3)",
+    "name": "Criminal offenses",
+    "about": "Housing for older persons, chapters 225, 227 and 240",
+    "part": 3,
+    "parts": 3,
+    "first": 186,
+    "last": 208,
+    "sections": 16
+   },
+   {
+    "key": "250",
+    "file": "250-fair-housing-and-discrimination.md",
+    "label": "Chapter 250. Fair housing and discrimination",
+    "name": "Fair housing and discrimination",
+    "about": "Housing and public accommodation discrimination, complaints, airport regulations",
+    "first": 209,
+    "last": 219,
+    "sections": 10
+   },
+   {
+    "key": "305",
+    "file": "305-traffic-rules.md",
+    "label": "Chapter 305. Traffic rules",
+    "name": "Traffic rules",
+    "about": "City traffic engineer, emergency and experimental traffic regulations",
+    "first": 220,
+    "last": 222,
+    "sections": 3
+   },
+   {
+    "key": "310",
+    "file": "310-traffic-rules.md",
+    "label": "Chapter 310. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Emergency siren use, accident notices and reports, driver unable to report",
+    "first": 223,
+    "last": 227,
+    "sections": 5
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-rules.md",
+    "label": "Chapter 315. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Traffic signal legends, pedestrian signals, flashing signals, traffic lanes",
+    "first": 228,
+    "last": 232,
+    "sections": 5
+   },
+   {
+    "key": "320",
+    "file": "320-traffic-rules.md",
+    "label": "Chapter 320. Traffic rules",
+    "name": "Traffic rules",
+    "about": "State speed laws, speed limits, slow speed rules, special speed limits",
+    "first": 234,
+    "last": 239,
+    "sections": 6
+   },
+   {
+    "key": "330",
+    "file": "330-traffic-rules.md",
+    "label": "Chapter 330. Traffic rules",
+    "name": "Traffic rules",
+    "about": "One-way streets and alleys, limits on street direction of movement",
+    "first": 241,
+    "last": 244,
+    "sections": 4
+   },
+   {
+    "key": "335",
+    "file": "335-traffic-rules.md",
+    "label": "Chapter 335. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Stop and yield intersections, alley exits, blocked traffic, train signals",
+    "first": 245,
+    "last": 250,
+    "sections": 6
+   },
+   {
+    "key": "340",
+    "file": "340-traffic-rules.md",
+    "label": "Chapter 340. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Crossing fire hoses, bicycle towing, controlled access, passing, school buses",
+    "first": 251,
+    "last": 263,
+    "sections": 13
+   },
+   {
+    "key": "342",
+    "file": "342-traffic-rules.md",
+    "label": "Chapter 342. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Alcohol testing consent, pedestrian rules, curbside standing",
+    "first": 264,
+    "last": 268,
+    "sections": 5
+   },
+   {
+    "key": "355",
+    "file": "355-parking-rules.md",
+    "label": "Chapter 355. Parking rules",
+    "name": "Parking rules",
+    "about": "Narrow street parking, one-way parking, no-parking zones, disabled parking",
+    "first": 269,
+    "last": 274,
+    "sections": 6
+   },
+   {
+    "key": "360",
+    "file": "360-parking-rules.md",
+    "label": "Chapter 360. Parking rules",
+    "name": "Parking rules",
+    "about": "Bus and taxi stopping, stand restrictions, chapter 365 references",
+    "first": 275,
+    "last": 279,
+    "sections": 4
+   },
+   {
+    "key": "370",
+    "file": "370-vehicle-equipment.md",
+    "label": "Chapter 370. Vehicle equipment",
+    "name": "Vehicle equipment",
+    "about": "Dimming lights, taillamps, animal-drawn vehicles, loads, seat belts, child restraints",
+    "first": 280,
+    "last": 289,
+    "sections": 10
+   },
+   {
+    "key": "375",
+    "file": "375-bicycles-and-motorized-bikes.md",
+    "label": "Chapter 375. Bicycles and motorized bikes",
+    "name": "Bicycles and motorized bikes",
+    "about": "Bicycle rights and duties, hand signals, motorized bicycle licenses and equipment",
+    "first": 290,
+    "last": 298,
+    "sections": 8
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-licensing.md",
+    "label": "Chapter 380. Vehicle licensing",
+    "name": "Vehicle licensing",
+    "about": "Vehicle licenses, ownership certificates, dealer sales, false insurance evidence, stop signs",
+    "first": 299,
+    "last": 337,
+    "sections": 31
+   },
+   {
+    "key": "400",
+    "file": "400-land-use-and-subdivisions-1.md",
+    "label": "Chapter 400. Land use and subdivisions (part 1 of 2)",
+    "name": "Land use and subdivisions",
+    "about": "Nonconforming uses, plats of new additions, certificates of occupancy, mobile food trucks",
+    "part": 1,
+    "parts": 2,
+    "first": 338,
+    "last": 356,
+    "sections": 16
+   },
+   {
+    "key": "400",
+    "file": "400-land-use-and-subdivisions-2.md",
+    "label": "Chapter 400. Land use and subdivisions (part 2 of 2)",
+    "name": "Land use and subdivisions",
+    "about": "Article headings and chapter 410 references only, few titles shown",
+    "part": 2,
+    "parts": 2,
+    "first": 357,
+    "last": 381,
+    "sections": 20
+   },
+   {
+    "key": "500",
+    "file": "500-buildings-landscaping-and-drainage-1.md",
+    "label": "Chapter 500. Buildings, landscaping and drainage (part 1 of 2)",
+    "name": "Buildings, landscaping and drainage",
+    "about": "Existing building code adoption, permits, landscape plans, required plantings",
+    "part": 1,
+    "parts": 2,
+    "first": 383,
+    "last": 402,
+    "sections": 13
+   },
+   {
+    "key": "500",
+    "file": "500-buildings-landscaping-and-drainage-2.md",
+    "label": "Chapter 500. Buildings, landscaping and drainage (part 2 of 2)",
+    "name": "Buildings, landscaping and drainage",
+    "about": "Runoff coefficients, chapters 515 and 520, article headings",
+    "part": 2,
+    "parts": 2,
+    "first": 403,
+    "last": 415,
+    "sections": 10
+   },
+   {
+    "key": "525",
+    "file": "525-stormwater-detention.md",
+    "label": "Chapter 525. Stormwater detention",
+    "name": "Stormwater detention",
+    "about": "Detention volume and method for stormwater runoff",
+    "first": 416,
+    "last": 418,
+    "sections": 3
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-licenses.md",
+    "label": "Chapter 600. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Drink sales, license classes, hours, minors, offenses, gas companies",
+    "first": 419,
+    "last": 437,
+    "sections": 18
+   },
+   {
+    "key": "640",
+    "file": "640-1.md",
+    "label": "Chapter 640 (part 1 of 3)",
+    "name": "",
+    "about": "Exterior appearance, signage, notices, injunctions, penalties for sexually oriented businesses",
+    "part": 1,
+    "parts": 3,
+    "first": 438,
+    "last": 460,
+    "sections": 13
+   },
+   {
+    "key": "640",
+    "file": "640-2.md",
+    "label": "Chapter 640 (part 2 of 3)",
+    "name": "",
+    "about": "Sewer discharges to the sewerage system, stormwater discharge methods, articles",
+    "part": 2,
+    "parts": 3,
+    "first": 461,
+    "last": 472,
+    "sections": 7
+   },
+   {
+    "key": "640",
+    "file": "640-3.md",
+    "label": "Chapter 640 (part 3 of 3)",
+    "name": "",
+    "about": "Sewer rates and charges, sewer connections made by the city, article headings",
+    "part": 3,
+    "parts": 3,
+    "first": 473,
+    "last": 474,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl may not run at large off the owner's premises. Keeping more than four domestic animals on property needs a confinement license from the City Clerk.",
+    "sections": [
+     93,
+     95
+    ],
+    "cites": [
+     {
+      "n": 93,
+      "name": "Article i",
+      "file": "140-use-tax.md"
+     },
+     {
+      "n": 95,
+      "name": "Article iii",
+      "file": "140-use-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog is at large when off its owner's property and not restrained by a competent person. More than four domestic animals on property needs a confinement license.",
+    "sections": [
+     95
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "Article iii",
+      "file": "140-use-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unusually loud noise that disturbs others is barred. Outdoor sound systems are barred if plainly audible 30 feet away or inside a home or another business.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "Article xiv",
+      "file": "215-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-17s may not be in public 11 p.m. to 6 a.m. Sunday through Thursday, or midnight to 6 a.m. Friday and Saturday. Exempt: parent, work or school trips.",
+    "sections": [
+     173
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "Article xii",
+      "file": "215-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks only July 2 and 3, noon to 10 p.m., and July 4, 10 a.m. to midnight. Not within 100 feet of a hospital or nursing home, or during a fire chief's burn ban.",
+    "sections": [
+     184
+    ],
+    "cites": [
+     {
+      "n": 184,
+      "name": "Chapter 220",
+      "file": "215-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, including leaves and grass, is barred in city limits except 6 to 10 a.m., May through September. Burning is also barred within the fire limits.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "Chapter 240",
+      "file": "215-criminal-offenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners, occupants and agents of buildings or vacant lots must clear snow and ice from the adjoining sidewalk within 12 hours after it accumulates.",
+    "sections": [
+     157
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 215.1290",
+      "file": "215-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Waste may not accumulate so as to cause offensive odor or a health or safety hazard. Containers may not be tampered with or overturned.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "Chapter 240",
+      "file": "215-criminal-offenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Leaving a vehicle on a city street in one block for over 48 hours is unlawful, and it may be removed at the owner's cost. Abandoning one on a public road right-of-way is barred.",
+    "sections": [
+     310
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "Chapter 385",
+      "file": "380-vehicle-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, trailers, RVs and commercial vehicles may not be parked on streets in residential districts, except as the section allows.",
+    "sections": [
+     273
+    ],
+    "cites": [
+     {
+      "n": 273,
+      "name": "§ 355.100",
+      "file": "355-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences within 15 feet of a city street right-of-way may be no taller than 48 inches. Barbed wire and electric fences are barred except in District AG.",
+    "sections": [
+     326
+    ],
+    "cites": [
+     {
+      "n": 326,
+      "name": "Article i",
+      "file": "380-vehicle-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings 25 by 25 feet or less and one story need 3 feet from an interior side lot line and 10 feet from the rear. Corner lots differ.",
+    "sections": [
+     326
+    ],
+    "cites": [
+     {
+      "n": 326,
+      "name": "Article i",
+      "file": "380-vehicle-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit application must include stormwater runoff plans. Sites that need a landscaping plan get no permit until that plan is approved.",
+    "sections": [
+     411,
+     388
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "Article i",
+      "file": "500-buildings-landscaping-and-drainage-2.md"
+     },
+     {
+      "n": 388,
+      "name": "§ 500.190",
+      "file": "500-buildings-landscaping-and-drainage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Sales may last no more than three days, between 7 a.m. and 7 p.m.. Signs may not go on public property or utility poles, and go up no more than two days before.",
+    "sections": [
+     435
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "Chapter 630",
+      "file": "600-liquor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In District B, customary home offices such as doctors, barbers or artists are allowed. No outside employee except a receptionist or secretary, and signs no larger than one square foot.",
+    "sections": [
+     328
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "Article iii",
+      "file": "380-vehicle-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are barred in enclosed public places, workplaces and residential facilities (Secs. 221.040 to 221.060). North Park is smoke-free except at designated spots.",
+    "sections": [
+     185,
+     193
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "Chapter 221",
+      "file": "215-criminal-offenses-2.md"
+     },
+     {
+      "n": 193,
+      "name": "Article ii",
+      "file": "215-criminal-offenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Stormwater and swimming pool drainage may not go into the sanitary sewer unless the Superintendent authorizes it.",
+    "sections": [
+     461
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "Article iv",
+      "file": "640-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Utility vehicles may not be driven on city or state highways, except listed cases such as government use and daytime farm or industrial work. Golf carts are not named there.",
+    "sections": [
+     253,
+     218
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "B. Driving Rules",
+      "file": "340-traffic-rules.md"
+     },
+     {
+      "n": 218,
+      "name": "Chapter 300",
+      "file": "250-fair-housing-and-discrimination.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dangerous buildings are handled under Chapter 505, with a Building Board that must certify repair permits. Salvaging a building ordered demolished without authorization is unlawful.",
+    "sections": [
+     393
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "Chapter 505",
+      "file": "500-buildings-landscaping-and-drainage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Zoning violations carry $10 to $250 per day, or $100 to $500 per day for repeat offenses. Other violations follow the general penalty.",
+    "sections": [
+     345,
+     4
+    ],
+    "cites": [
+     {
+      "n": 345,
+      "name": "§ 400.300",
+      "file": "400-land-use-and-subdivisions-1.md"
+     },
+     {
+      "n": 4,
+      "name": "§ 100.080",
+      "file": "100-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "grass-height",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "The International Property Maintenance Code, which the code says stays enforceable alongside its nuisance chapter (Sec. 400.073)."
+  ],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 7,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 27,
+   "traffic": 79,
+   "streets-and-sidewalks": 32,
+   "building-and-permits": 19,
+   "zoning": 39,
+   "housing-and-rentals": 12,
+   "nuisances": 9,
+   "home-business": 1,
+   "business-licenses": 25,
+   "alcohol-and-tobacco": 21,
+   "fire-and-fireworks": 7,
+   "signs": 5,
+   "utilities": 33,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 9,
+   "public-offenses": 71,
+   "health": 7,
+   "emergencies": 16,
+   "enforcement": 22,
+   "government": 70
+  }
+ }
+}

@@ -1,0 +1,552 @@
+{
+ "us-mn-crosslake/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1032,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Looseleaf supplements, code updates, ordinance 306 adoption",
+    "first": 15,
+    "last": 18,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Citation, rules of construction, amendments, supplements, general penalties, severability",
+    "first": 30,
+    "last": 52,
+    "sections": 23
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration.md",
+    "label": "Chapter 2. City administration",
+    "name": "City administration",
+    "about": "Council meetings, vacancies, salaries, commissions, property disposal, identity theft program",
+    "first": 66,
+    "last": 117,
+    "sections": 44
+   },
+   {
+    "key": "4",
+    "file": "04-liquor-licenses.md",
+    "label": "Chapter 4. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Liquor license limits, eligibility, hours and days of sale, insurance, conduct rules",
+    "first": 131,
+    "last": 244,
+    "sections": 101
+   },
+   {
+    "key": "5",
+    "file": "05-cannabis-flower-prohibition.md",
+    "label": "Chapter 5. Cannabis flower prohibition",
+    "name": "Cannabis flower prohibition",
+    "about": "Cannabis flower definitions, prohibited activity, penalty, effective date",
+    "first": 246,
+    "last": 249,
+    "sections": 4
+   },
+   {
+    "key": "6",
+    "file": "06-dance-hall-licenses.md",
+    "label": "Chapter 6. Dance hall licenses",
+    "name": "Dance hall licenses",
+    "about": "License required, fees, police investigation, ventilation, obscenity ban, minors, dancing hours, inspections",
+    "first": 262,
+    "last": 319,
+    "sections": 54
+   },
+   {
+    "key": "10",
+    "file": "10-temporary-family-health-care-dwellings.md",
+    "label": "Chapter 10. Temporary family health care dwellings",
+    "name": "Temporary family health care dwellings",
+    "about": "State family health care dwelling law opt-out, 2016 ordinance",
+    "first": 324,
+    "last": 324,
+    "sections": 1
+   },
+   {
+    "key": "12",
+    "file": "12.md",
+    "label": "Chapter 12",
+    "name": "",
+    "about": "Licenses, fees, reportable transactions, digitized photographs, redemption period, police holds, hours",
+    "first": 339,
+    "last": 411,
+    "sections": 69
+   },
+   {
+    "key": "14",
+    "file": "14-absentee-voting-and-registration.md",
+    "label": "Chapter 14. Absentee voting and registration",
+    "name": "Absentee voting and registration",
+    "about": "Absentee ballot precinct, voter registration system",
+    "first": 417,
+    "last": 418,
+    "sections": 2
+   },
+   {
+    "key": "16",
+    "file": "16-emergency-council-succession.md",
+    "label": "Chapter 16. Emergency council succession",
+    "name": "Emergency council succession",
+    "about": "Interim emergency succession procedure, duties of interim emergency council",
+    "first": 422,
+    "last": 423,
+    "sections": 2
+   },
+   {
+    "key": "20",
+    "file": "20-fire-department.md",
+    "label": "Chapter 20. Fire department",
+    "name": "Fire department",
+    "about": "Officer election, fire chief duties, annual reports, assistant chief duties",
+    "first": 431,
+    "last": 435,
+    "sections": 5
+   },
+   {
+    "key": "23",
+    "file": "23-rental-licenses.md",
+    "label": "Chapter 23. Rental licenses",
+    "name": "Rental licenses",
+    "about": "License required, insurance, life safety, inspections, septic and waste, advertising, taxes, complaints",
+    "first": 442,
+    "last": 454,
+    "sections": 13
+   },
+   {
+    "key": "28",
+    "file": "28-police-department.md",
+    "label": "Chapter 28. Police department",
+    "name": "Police department",
+    "about": "Police department members, chief duties, reports, assignments, equipment, compensation",
+    "first": 463,
+    "last": 473,
+    "sections": 11
+   },
+   {
+    "key": "30",
+    "file": "30-nuisances-and-false-alarms.md",
+    "label": "Chapter 30. Nuisances and false alarms",
+    "name": "Nuisances and false alarms",
+    "about": "Litter, obstructions, snow and ice, fireworks, noise, abandoned vehicles, false alarm fees",
+    "first": 484,
+    "last": 523,
+    "sections": 35
+   },
+   {
+    "key": "32",
+    "file": "32-parks-and-recreation.md",
+    "label": "Chapter 32. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, fees, weapons, alcohol, camping, fires, domestic animals, hunting, permits, closing",
+    "first": 527,
+    "last": 553,
+    "sections": 27
+   },
+   {
+    "key": "34",
+    "file": "34-business-licenses.md",
+    "label": "Chapter 34. Business licenses",
+    "name": "Business licenses",
+    "about": "License types, applications, fees, hearings, appeals, food licenses, signs, parking",
+    "first": 560,
+    "last": 587,
+    "sections": 27
+   },
+   {
+    "key": "36",
+    "file": "36-development-cost-payments.md",
+    "label": "Chapter 36. Development cost payments",
+    "name": "Development cost payments",
+    "about": "Area covered, development cost determination, developer notice, estimated cost payments",
+    "first": 592,
+    "last": 597,
+    "sections": 6
+   },
+   {
+    "key": "40",
+    "file": "40-garbage-and-recycling.md",
+    "label": "Chapter 40. Garbage and recycling",
+    "name": "Garbage and recycling",
+    "about": "Mandatory garbage collection, hauler licenses, recycling, waste transport, storage, enforcement",
+    "first": 604,
+    "last": 619,
+    "sections": 15
+   },
+   {
+    "key": "42",
+    "file": "42-streets-and-special-assessments.md",
+    "label": "Chapter 42. Streets and special assessments",
+    "name": "Streets and special assessments",
+    "about": "Obstructions, snow removal, street widths, setbacks, special assessments, private roads, vacations",
+    "first": 635,
+    "last": 696,
+    "sections": 59
+   },
+   {
+    "key": "44",
+    "file": "44-subdivision-regulations-1.md",
+    "label": "Chapter 44. Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Plat submission, review, stage development, street standards, easements, intersections, drainage, erosion control",
+    "part": 1,
+    "parts": 2,
+    "first": 726,
+    "last": 828,
+    "sections": 96
+   },
+   {
+    "key": "44",
+    "file": "44-subdivision-regulations-2.md",
+    "label": "Chapter 44. Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Park dedication, parkland requirements, waivers, plat approval, rural and urban roadway standards",
+    "part": 2,
+    "parts": 2,
+    "first": 829,
+    "last": 873,
+    "sections": 43
+   },
+   {
+    "key": "46",
+    "file": "46-local-tax-administration.md",
+    "label": "Chapter 46. Local tax administration",
+    "name": "Local tax administration",
+    "about": "Tax imposition, exemptions, returns, refunds, failure to file, appeals, use of proceeds",
+    "first": 878,
+    "last": 898,
+    "sections": 21
+   },
+   {
+    "key": "48",
+    "file": "48-traffic-and-parking.md",
+    "label": "Chapter 48. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking prohibitions, impounding, street vehicle repair, traffic devices, vehicle sales, reclaiming",
+    "first": 908,
+    "last": 953,
+    "sections": 43
+   },
+   {
+    "key": "50",
+    "file": "50-sewer-system-1.md",
+    "label": "Chapter 50. Sewer system (part 1 of 2)",
+    "name": "Sewer system",
+    "about": "Sewer permits, discharge conditions, penalties, separate sewers, runoff bans, on-site system bans",
+    "part": 1,
+    "parts": 2,
+    "first": 985,
+    "last": 1084,
+    "sections": 97
+   },
+   {
+    "key": "50",
+    "file": "50-sewer-system-2.md",
+    "label": "Chapter 50. Sewer system (part 2 of 2)",
+    "name": "Sewer system",
+    "about": "Sludge disposal, industrial surcharges, pretreatment, sampling, inspections, sewer user rates, excavation fees",
+    "part": 2,
+    "parts": 2,
+    "first": 1085,
+    "last": 1175,
+    "sections": 88
+   },
+   {
+    "key": "100",
+    "file": "100-municipal-telephone-utility.md",
+    "label": "Chapter 100. Municipal telephone utility",
+    "name": "Municipal telephone utility",
+    "about": "Telephone service, payments, purchasing, audits, union contracts, employee performance reviews",
+    "first": 1186,
+    "last": 1211,
+    "sections": 23
+   },
+   {
+    "key": "104",
+    "file": "104-finance-and-purchasing.md",
+    "label": "Chapter 104. Finance and purchasing",
+    "name": "Finance and purchasing",
+    "about": "Bill payments, vendor discounts, capital expenditures, petty cash, purchases, sewer fund",
+    "first": 1216,
+    "last": 1225,
+    "sections": 10
+   },
+   {
+    "key": "108",
+    "file": "108-personnel-policies.md",
+    "label": "Chapter 108. Personnel policies",
+    "name": "Personnel policies",
+    "about": "Work schedules, pay, military leave, benefits, grievances, testing, misconduct",
+    "first": 1250,
+    "last": 1661,
+    "sections": 111
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Homes and businesses must use a licensed hauler or approved alternative. Tires, oil, batteries, appliances, yard waste and hazardous waste can't go in household trash containers.",
+    "sections": [
+     609
+    ],
+    "cites": [
+     {
+      "n": 609,
+      "name": "§ 40-24",
+      "file": "40-garbage-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise, and dogs barking for long periods, are nuisances. Power mowers, chain saws, drills and construction equipment may run only 7 a.m. to 10 p.m..",
+    "sections": [
+     505
+    ],
+    "cites": [
+     {
+      "n": 505,
+      "name": "§ 30-107",
+      "file": "30-nuisances-and-false-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs may not run loose in town. Off the owner's property they must be on a leash or within 30 feet and obey commands.",
+    "sections": [
+     506
+    ],
+    "cites": [
+     {
+      "n": 506,
+      "name": "§ 30-108",
+      "file": "30-nuisances-and-false-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A yearly city license is required, valid January 1 to December 31. Overnight occupancy is limited to three per bedroom plus one.",
+    "sections": [
+     445,
+     447
+    ],
+    "cites": [
+     {
+      "n": 445,
+      "name": "§ 23-3",
+      "file": "23-rental-licenses.md"
+     },
+     {
+      "n": 447,
+      "name": "§ 23-5",
+      "file": "23-rental-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle kept outside can be declared abandoned, unless it's in a garage or storage building. Accumulating inoperable vehicles on property is barred.",
+    "sections": [
+     945,
+     503
+    ],
+    "cites": [
+     {
+      "n": 945,
+      "name": "§ 48-262",
+      "file": "48-traffic-and-parking.md"
+     },
+     {
+      "n": 503,
+      "name": "§ 30-105",
+      "file": "30-nuisances-and-false-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "No building or zoning permit is issued for a property with a delinquent sewer account. These sections don't say when a permit is required.",
+    "sections": [
+     1169
+    ],
+    "cites": [
+     {
+      "n": 1169,
+      "name": "§ 50-625",
+      "file": "50-sewer-system-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Shed and garage permits are priced by ground cover: $25 for up to 100 sq. ft. and $500 for 2,001 sq. ft. and up (Planning and Zoning fee schedule).",
+    "sections": [
+     1366
+    ],
+    "cites": [
+     {
+      "n": 1366,
+      "name": "Planning and Zoning-Fee Schedule",
+      "file": "108-personnel-policies.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage, rummage and estate sales are exempt from peddler and solicitor rules, up to three sales a year, each up to three days. Other laws still apply.",
+    "sections": [
+     561
+    ],
+    "cites": [
+     {
+      "n": 561,
+      "name": "§ 34-2",
+      "file": "34-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors must show proof of license when asked, and may not solicit door to door before 8 a.m. or after 8 p.m..",
+    "sections": [
+     586
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 34-119",
+      "file": "34-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping is prohibited on park and trail property. These sections don't cover camping on other land or sleeping in a car.",
+    "sections": [
+     542
+    ],
+    "cites": [
+     {
+      "n": 542,
+      "name": "§ 32-37",
+      "file": "32-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, refuse, tires or litter inside a park or trail is prohibited. These sections don't cover burning on private land.",
+    "sections": [
+     537
+    ],
+    "cites": [
+     {
+      "n": 537,
+      "name": "§ 32-32",
+      "file": "32-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using fireworks or explosives in a park or trail requires city approval. Outside parks, these sections don't set when fireworks may be used.",
+    "sections": [
+     532
+    ],
+    "cites": [
+     {
+      "n": 532,
+      "name": "§ 32-27",
+      "file": "32-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are misdemeanors unless a section sets its own penalty: fines up to $1,000, up to 90 days in jail, or both. Each day counts separately.",
+    "sections": [
+     50
+    ],
+    "cites": [
+     {
+      "n": 50,
+      "name": "§ 1-20",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "home-business",
+   "curfew",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "State traffic rules (M.S.A. ch. 169, Highway Traffic Regulation Act), which cover vehicles and parking, adopted in § 48-58.",
+   "Minnesota noise rules (Minn. Admin. Rules ch. 7030), incorporated into the noise section, § 30-107."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 2,
+   "noise": 4,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 26,
+   "traffic": 30,
+   "streets-and-sidewalks": 113,
+   "building-and-permits": 16,
+   "zoning": 127,
+   "housing-and-rentals": 22,
+   "nuisances": 10,
+   "business-licenses": 188,
+   "alcohol-and-tobacco": 122,
+   "fire-and-fireworks": 4,
+   "signs": 8,
+   "utilities": 193,
+   "taxes-and-fees": 138,
+   "parks-and-public-property": 69,
+   "public-offenses": 76,
+   "health": 14,
+   "emergencies": 13,
+   "enforcement": 91,
+   "government": 258
+  }
+ }
+}

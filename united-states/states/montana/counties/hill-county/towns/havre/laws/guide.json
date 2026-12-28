@@ -1,0 +1,455 @@
+{
+ "us-mt-havre/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 334,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, adopting ordinance, code updates through ordinance 940",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-rules.md",
+    "label": "Title 1. City government rules",
+    "name": "City government rules",
+    "about": "Code interpretation, council meetings and motions, ordinance passage, city officers, bids, emergencies",
+    "first": 7,
+    "last": 60,
+    "sections": 48
+   },
+   {
+    "key": "2",
+    "file": "02-library-board.md",
+    "label": "Title 2. Library board",
+    "name": "Library board",
+    "about": "Joint city and county library, board creation, powers, trustees",
+    "first": 62,
+    "last": 70,
+    "sections": 7
+   },
+   {
+    "key": "3",
+    "file": "03-police-fire-and-water.md",
+    "label": "Title 3. Police, fire and water",
+    "name": "Police, fire and water",
+    "about": "Police and fire departments, officer discipline, water rates, annexation",
+    "first": 73,
+    "last": 120,
+    "sections": 44
+   },
+   {
+    "key": "4",
+    "file": "04-building-and-sign-rules.md",
+    "label": "Title 4. Building and sign rules",
+    "name": "Building and sign rules",
+    "about": "Building and energy codes, dangerous buildings, permit fees, excavations, plumber licenses, signs",
+    "first": 123,
+    "last": 187,
+    "sections": 54
+   },
+   {
+    "key": "5",
+    "file": "05-alcohol-licenses.md",
+    "label": "Title 5. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Liquor license required, fees, hours of sale, location limits, business registration",
+    "first": 188,
+    "last": 206,
+    "sections": 10
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-abandoned-vehicles.md",
+    "label": "Title 6. Animals and abandoned vehicles",
+    "name": "Animals and abandoned vehicles",
+    "about": "Pet registration, vaccination, animals at large, impounds, abandoned vehicles",
+    "first": 208,
+    "last": 226,
+    "sections": 17
+   },
+   {
+    "key": "7",
+    "file": "07-fireworks-rules.md",
+    "label": "Title 7. Fireworks rules",
+    "name": "Fireworks rules",
+    "about": "Fireworks sales, use dates and times, possession, littering, public displays",
+    "first": 230,
+    "last": 239,
+    "sections": 9
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-and-sewer-service.md",
+    "label": "Title 8. Garbage and sewer service",
+    "name": "Garbage and sewer service",
+    "about": "Garbage collection and rates, sewer use and charges, prohibited discharges, nuisances",
+    "first": 244,
+    "last": 291,
+    "sections": 47
+   },
+   {
+    "key": "9",
+    "file": "09-sidewalks-and-utility-franchise.md",
+    "label": "Title 9. Sidewalks and utility franchise",
+    "name": "Sidewalks and utility franchise",
+    "about": "Sidewalk construction permits, barricades, contractor certificates, utility franchise terms, rates, indemnity",
+    "first": 292,
+    "last": 341,
+    "sections": 49
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signals, parking limits, bus stops, vehicle weights, impaired driving",
+    "first": 343,
+    "last": 375,
+    "sections": 28
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-mobile-homes.md",
+    "label": "Title 11. Zoning and mobile homes",
+    "name": "Zoning and mobile homes",
+    "about": "Zoning districts, parking and loading, nonconforming uses, mobile home parks, conditional uses",
+    "first": 376,
+    "last": 395,
+    "sections": 19
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes, both. Dogs need rabies shots and city registration by March 1 each year; new dogs within 90 days. Off your property, dogs must be leashed or under physical control.",
+    "sections": [
+     209,
+     212
+    ],
+    "cites": [
+     {
+      "n": 209,
+      "name": "§ 6-2-2",
+      "file": "06-animals-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 212,
+      "name": "§ 6-2-5",
+      "file": "06-animals-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Allowed July 2 to 4, 8 a.m. to midnight, and Dec. 31 10 p.m. to 12:30 a.m. Not in parks, streets, sidewalks or alleys. Fireworks stands need a city permit.",
+    "sections": [
+     230,
+     236
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 7-2-1",
+      "file": "07-fireworks-rules.md"
+     },
+     {
+      "n": 236,
+      "name": "§ 7-2-7",
+      "file": "07-fireworks-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, grass or other vegetation over 8 inches tall on city property, or on adjoining boulevards and half-streets, is a public nuisance and a misdemeanor.",
+    "sections": [
+     318
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "Chapter 6",
+      "file": "09-sidewalks-and-utility-franchise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential containers go to the curb before 6 p.m. the day before pickup and come in by 6 p.m. on collection day. The city provides refuse containers.",
+    "sections": [
+     249,
+     246
+    ],
+    "cites": [
+     {
+      "n": 249,
+      "name": "§ 8-3-6",
+      "file": "08-garbage-and-sewer-service.md"
+     },
+     {
+      "n": 246,
+      "name": "§ 8-3-3",
+      "file": "08-garbage-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A nonoperable vehicle may not sit outside a garage or other structure. After city notice, it must be removed within 60 days or you may be guilty of a misdemeanor.",
+    "sections": [
+     218
+    ],
+    "cites": [
+     {
+      "n": 218,
+      "name": "Nonoperable automobiles",
+      "file": "06-animals-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and tenants must clear snow, ice and slush from the sidewalk in front of their property within 24 hours. In the business district, don't push it into the street within 2 feet of the curb.",
+    "sections": [
+     312,
+     311
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 9-1-26",
+      "file": "09-sidewalks-and-utility-franchise.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 9-1-25",
+      "file": "09-sidewalks-and-utility-franchise.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, trailers, campers and RVs must be parked in the rear yard. If that is inaccessible, the front or side yard may be used on asphalt, concrete, gravel or pavers. Keep 5 feet from doors and windows.",
+    "sections": [
+     364
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 10-6-12-1",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 13 may not be out 9 p.m. to 5 a.m. Sunday through Thursday, or 10:30 p.m. to 5 a.m. Friday, Saturday or before a legal holiday.",
+    "sections": [
+     217
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "Minors",
+      "file": "06-animals-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction without the needed building or plumbing permits is a public nuisance, and so is work not finished within the permit's time. Signs need a permit from the building official.",
+    "sections": [
+     284,
+     163
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "§ 8-5-13",
+      "file": "08-garbage-and-sewer-service.md"
+     },
+     {
+      "n": 163,
+      "name": "§ 4-6-7",
+      "file": "04-building-and-sign-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no penalty is set, the fine is up to $500, up to six months in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     22
+    ],
+    "cites": [
+     {
+      "n": 22,
+      "name": "General penalty",
+      "file": "01-city-government-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An abandoned building may be boarded for up to 180 days, then needs secure windows and doors. Owners get 10 days' written notice of dangerous conditions before the city acts and bills them.",
+    "sections": [
+     141,
+     287
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "§ 4-1-19",
+      "file": "04-building-and-sign-rules.md"
+     },
+     {
+      "n": 287,
+      "name": "§ 8-5-16",
+      "file": "08-garbage-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Vehicle horns may be used only as a reasonable warning; unnecessary or unreasonably loud horn sounds are banned. Conditions offensive to the senses that disturb a neighborhood are a public nuisance.",
+    "sections": [
+     367,
+     285
+    ],
+    "cites": [
+     {
+      "n": 367,
+      "name": "Vehicle equipment",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 285,
+      "name": "§ 8-5-14",
+      "file": "08-garbage-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An aggressive animal destroys property, bites or attempts to bite, injures, or chases people not trespassing on the owner's property. The definition covers any animal, dogs included.",
+    "sections": [
+     208
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "§ 6-2-1",
+      "file": "06-animals-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning refuse or garbage in any container, or setting fire to a container, is unlawful. This rule covers only burning inside containers.",
+    "sections": [
+     254
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 8-3-11",
+      "file": "08-garbage-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "On mobile home court lots only, each lot must have a storage shed at least 48 square feet and six feet tall.",
+    "sections": [
+     384
+    ],
+    "cites": [
+     {
+      "n": 384,
+      "name": "§ 11-3-1",
+      "file": "11-zoning-and-mobile-homes.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "On mobile home court lots only: fences on the front and side perimeter may be 4 feet tall in the back 20 feet and 7 feet tall elsewhere.",
+    "sections": [
+     384
+    ],
+    "cites": [
+     {
+      "n": 384,
+      "name": "§ 11-3-1",
+      "file": "11-zoning-and-mobile-homes.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The state building code, adopted by reference from Montana's Department of Labor and Industry: § 4-1-1.",
+   "The uniform code for abatement of dangerous buildings, adopted by reference: § 4-1-12."
+  ],
+  "topics": {
+   "pets-and-animals": 8,
+   "yards-and-weeds": 4,
+   "trash-and-burning": 17,
+   "parking-and-vehicles": 22,
+   "traffic": 23,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 35,
+   "zoning": 30,
+   "housing-and-rentals": 8,
+   "nuisances": 24,
+   "business-licenses": 36,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 17,
+   "signs": 28,
+   "utilities": 44,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 6,
+   "public-offenses": 12,
+   "health": 10,
+   "emergencies": 4,
+   "enforcement": 25,
+   "government": 105
+  }
+ }
+}

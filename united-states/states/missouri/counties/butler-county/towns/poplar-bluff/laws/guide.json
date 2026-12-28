@@ -1,0 +1,832 @@
+{
+ "us-mo-poplar-bluff/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 409,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code title, citation rules, ordinances saved from repeal",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "100",
+    "file": "100-general-code-provisions.md",
+    "label": "Chapter 100. General code provisions",
+    "name": "General code provisions",
+    "about": "Catchlines, altering the code, code interpretation, articles i to vii",
+    "first": 3,
+    "last": 27,
+    "sections": 18
+   },
+   {
+    "key": "120",
+    "file": "120-personnel-rules.md",
+    "label": "Chapter 120. Personnel rules",
+    "name": "Personnel rules",
+    "about": "Discipline, demotion, dismissal, resignation, layoffs, temporary employment, personnel records",
+    "first": 28,
+    "last": 45,
+    "sections": 15
+   },
+   {
+    "key": "130",
+    "file": "130-courts-and-probation-1.md",
+    "label": "Chapter 130. Courts and probation (part 1 of 2)",
+    "name": "Courts and probation",
+    "about": "Parole and probation, appeals from jury verdicts, breach of recognizance, articles i to iii",
+    "part": 1,
+    "parts": 2,
+    "first": 46,
+    "last": 75,
+    "sections": 19
+   },
+   {
+    "key": "130",
+    "file": "130-courts-and-probation-2.md",
+    "label": "Chapter 130. Courts and probation (part 2 of 2)",
+    "name": "Courts and probation",
+    "about": "Article and division headings only, articles i to vi",
+    "part": 2,
+    "parts": 2,
+    "first": 76,
+    "last": 97,
+    "sections": 12
+   },
+   {
+    "key": "205",
+    "file": "205-animal-control.md",
+    "label": "Chapter 205. Animal control",
+    "name": "Animal control",
+    "about": "Assault on police animals, animal ownership ban after violations",
+    "first": 98,
+    "last": 99,
+    "sections": 2
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-code-1.md",
+    "label": "Chapter 210. Criminal code (part 1 of 2)",
+    "name": "Criminal code",
+    "about": "Tampering with evidence, false impersonation, escape, littering, weapons",
+    "part": 1,
+    "parts": 2,
+    "first": 112,
+    "last": 150,
+    "sections": 34
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-code-2.md",
+    "label": "Chapter 210. Criminal code (part 2 of 2)",
+    "name": "Criminal code",
+    "about": "Prostitution houses declared public nuisances, Chapter 215 articles",
+    "part": 2,
+    "parts": 2,
+    "first": 151,
+    "last": 164,
+    "sections": 11
+   },
+   {
+    "key": "220",
+    "file": "220-discrimination-rules.md",
+    "label": "Chapter 220. Discrimination rules",
+    "name": "Discrimination rules",
+    "about": "Housing and real estate loan discrimination, public accommodations, exemptions",
+    "first": 165,
+    "last": 175,
+    "sections": 10
+   },
+   {
+    "key": "240",
+    "file": "240-property-maintenance.md",
+    "label": "Chapter 240. Property maintenance",
+    "name": "Property maintenance",
+    "about": "Safe and sanitary maintenance of structures and premises, materials and methods",
+    "first": 176,
+    "last": 180,
+    "sections": 5
+   },
+   {
+    "key": "310",
+    "file": "310-accidents-and-emergency-vehicles.md",
+    "label": "Chapter 310. Accidents and emergency vehicles",
+    "name": "Accidents and emergency vehicles",
+    "about": "Emergency vehicle sirens, accident reports, leaving scenes, damaged vehicles",
+    "first": 181,
+    "last": 187,
+    "sections": 7
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-signs-and-signals.md",
+    "label": "Chapter 315. Traffic signs and signals",
+    "name": "Traffic signs and signals",
+    "about": "Traffic control devices, right turns on red, pedestrian and flashing signals",
+    "first": 188,
+    "last": 193,
+    "sections": 6
+   },
+   {
+    "key": "330",
+    "file": "330-one-way-streets.md",
+    "label": "Chapter 330. One-way streets",
+    "name": "One-way streets",
+    "about": "One-way streets and alleys, signs, limits on direction of movement",
+    "first": 195,
+    "last": 198,
+    "sections": 4
+   },
+   {
+    "key": "335",
+    "file": "335-right-of-way-and-stop-rules.md",
+    "label": "Chapter 335. Right-of-way and stop rules",
+    "name": "Right-of-way and stop rules",
+    "about": "Stop and yield intersections, emerging from driveways, blocked traffic, train signals",
+    "first": 199,
+    "last": 204,
+    "sections": 6
+   },
+   {
+    "key": "340",
+    "file": "340-driving-rules.md",
+    "label": "Chapter 340. Driving rules",
+    "name": "Driving rules",
+    "about": "Backing, passing, bicycles and ATVs on sidewalks, utility vehicles, school buses",
+    "first": 205,
+    "last": 216,
+    "sections": 12
+   },
+   {
+    "key": "342",
+    "file": "342-alcohol-testing-for-drivers.md",
+    "label": "Chapter 342. Alcohol testing for drivers",
+    "name": "Alcohol testing for drivers",
+    "about": "Chemical alcohol tests, implied consent, administration of tests",
+    "first": 217,
+    "last": 218,
+    "sections": 2
+   },
+   {
+    "key": "345",
+    "file": "345-pedestrian-and-bicycle-rules.md",
+    "label": "Chapter 345. Pedestrian and bicycle rules",
+    "name": "Pedestrian and bicycle rules",
+    "about": "Pedestrian crossings, railroad signals, driver care, bicycle passing distance, soliciting rides",
+    "first": 219,
+    "last": 225,
+    "sections": 7
+   },
+   {
+    "key": "350",
+    "file": "350-parking-rules.md",
+    "label": "Chapter 350. Parking rules",
+    "name": "Parking rules",
+    "about": "Lamps on parked vehicles, vehicle size limits, prohibited parking of certain vehicles",
+    "first": 226,
+    "last": 230,
+    "sections": 5
+   },
+   {
+    "key": "360",
+    "file": "360-buses-and-taxicabs.md",
+    "label": "Chapter 360. Buses and taxicabs",
+    "name": "Buses and taxicabs",
+    "about": "Stopping and parking of buses and taxicabs, bus and taxi stand use",
+    "first": 231,
+    "last": 236,
+    "sections": 4
+   },
+   {
+    "key": "370",
+    "file": "370-vehicle-lights-and-safety.md",
+    "label": "Chapter 370. Vehicle lights and safety",
+    "name": "Vehicle lights and safety",
+    "about": "Vehicle lamps, seat belts, child restraints, helmets, studded tires, truck passengers, loads",
+    "first": 237,
+    "last": 249,
+    "sections": 13
+   },
+   {
+    "key": "375",
+    "file": "375-bicycle-rules.md",
+    "label": "Chapter 375. Bicycle rules",
+    "name": "Bicycle rules",
+    "about": "Bicycle and motorized bicycle riders, riding to the right, shoulder use, licenses, equipment",
+    "first": 250,
+    "last": 258,
+    "sections": 8
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-licenses-and-titles-1.md",
+    "label": "Chapter 380. Vehicle licenses and titles (part 1 of 2)",
+    "name": "Vehicle licenses and titles",
+    "about": "Prohibited license uses, ownership certificates, dealer sales, plates, insurance cards",
+    "part": 1,
+    "parts": 2,
+    "first": 259,
+    "last": 285,
+    "sections": 17
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-licenses-and-titles-2.md",
+    "label": "Chapter 380. Vehicle licenses and titles (part 2 of 2)",
+    "name": "Vehicle licenses and titles",
+    "about": "Vehicle license articles ii and iii, titles not listed",
+    "part": 2,
+    "parts": 2,
+    "first": 286,
+    "last": 287,
+    "sections": 2
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-rules-1.md",
+    "label": "Chapter 405. Zoning rules (part 1 of 3)",
+    "name": "Zoning rules",
+    "about": "Height and yard regulations, zoning divisions and articles",
+    "part": 1,
+    "parts": 3,
+    "first": 288,
+    "last": 295,
+    "sections": 7
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-rules-2.md",
+    "label": "Chapter 405. Zoning rules (part 2 of 3)",
+    "name": "Zoning rules",
+    "about": "Chapter 410 and zoning articles i through viii",
+    "part": 2,
+    "parts": 3,
+    "first": 296,
+    "last": 311,
+    "sections": 10
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-rules-3.md",
+    "label": "Chapter 405. Zoning rules (part 3 of 3)",
+    "name": "Zoning rules",
+    "about": "Zoning articles ii through v and Chapter 425",
+    "part": 3,
+    "parts": 3,
+    "first": 312,
+    "last": 316,
+    "sections": 5
+   },
+   {
+    "key": "425",
+    "file": "425-stormwater-and-drainage.md",
+    "label": "Chapter 425. Stormwater and drainage",
+    "name": "Stormwater and drainage",
+    "about": "Plan adherence, illegal storm sewer discharges, chapters 430 to 436",
+    "first": 317,
+    "last": 326,
+    "sections": 6
+   },
+   {
+    "key": "500",
+    "file": "500-violations-and-penalties.md",
+    "label": "Chapter 500. Violations and penalties",
+    "name": "Violations and penalties",
+    "about": "Violation and penalty provisions, articles i through x",
+    "first": 327,
+    "last": 342,
+    "sections": 12
+   },
+   {
+    "key": "505",
+    "file": "505-forfeited-property.md",
+    "label": "Chapter 505. Forfeited property",
+    "name": "Forfeited property",
+    "about": "Forfeited property, enforcing tax bills, insurance proceeds, articles ii and iii",
+    "first": 343,
+    "last": 346,
+    "sections": 4
+   },
+   {
+    "key": "510",
+    "file": "510-streets-and-excavation-permits.md",
+    "label": "Chapter 510. Streets and excavation permits",
+    "name": "Streets and excavation permits",
+    "about": "Excavation permits, bonds, street numbering, snow removal, signs over highways",
+    "first": 355,
+    "last": 394,
+    "sections": 29
+   },
+   {
+    "key": "515",
+    "file": "515-vacant-buildings.md",
+    "label": "Chapter 515. Vacant buildings",
+    "name": "Vacant buildings",
+    "about": "Vacant residential structure registration, definitions, accessory structures, purpose and scope",
+    "first": 395,
+    "last": 431,
+    "sections": 28
+   },
+   {
+    "key": "530",
+    "file": "530.md",
+    "label": "Chapter 530",
+    "name": "",
+    "about": "Permits, types A through C, inspections, fees, suspension and revocation",
+    "first": 433,
+    "last": 454,
+    "sections": 21
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-licenses.md",
+    "label": "Chapter 600. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Liquor by the drink, license classes, applications, sales to minors",
+    "first": 455,
+    "last": 474,
+    "sections": 14
+   },
+   {
+    "key": "610",
+    "file": "610-license-issuance-and-appeals.md",
+    "label": "Chapter 610. License issuance and appeals",
+    "name": "License issuance and appeals",
+    "about": "License issuance, investigations, denials, revocations, appeal hearings",
+    "first": 475,
+    "last": 488,
+    "sections": 11
+   },
+   {
+    "key": "625",
+    "file": "625-pawnshop-licenses-1.md",
+    "label": "Chapter 625. Pawnshop licenses (part 1 of 2)",
+    "name": "Pawnshop licenses",
+    "about": "New pawnshop license applications, license transfers, investigations, issuance standards",
+    "part": 1,
+    "parts": 2,
+    "first": 489,
+    "last": 496,
+    "sections": 8
+   },
+   {
+    "key": "625",
+    "file": "625-pawnshop-licenses-2.md",
+    "label": "Chapter 625. Pawnshop licenses (part 2 of 2)",
+    "name": "Pawnshop licenses",
+    "about": "Chapters 645 and 650, articles i to iv, titles not listed",
+    "part": 2,
+    "parts": 2,
+    "first": 497,
+    "last": 515,
+    "sections": 11
+   },
+   {
+    "key": "710",
+    "file": "710-sewer-use-rules-1.md",
+    "label": "Chapter 710. Sewer use rules (part 1 of 2)",
+    "name": "Sewer use rules",
+    "about": "Sewer connections, excavation guards, discharge limits, grease interceptors, industrial discharge permits",
+    "part": 1,
+    "parts": 2,
+    "first": 516,
+    "last": 531,
+    "sections": 16
+   },
+   {
+    "key": "710",
+    "file": "710-sewer-use-rules-2.md",
+    "label": "Chapter 710. Sewer use rules (part 2 of 2)",
+    "name": "Sewer use rules",
+    "about": "Industrial discharge permit applications, conditions, fees, violation notices",
+    "part": 2,
+    "parts": 2,
+    "first": 532,
+    "last": 538,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or tenant of each parcel must remove snow from the adjoining sidewalk within 14 hours after it falls.",
+    "sections": [
+     357
+    ],
+    "cites": [
+     {
+      "n": 357,
+      "name": "§ 510.030",
+      "file": "510-streets-and-excavation-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to 10 chickens per acre, in a pen of at least 144 square feet, 50 feet or more from a neighbor's home or business. Fowl can't run loose.",
+    "sections": [
+     91,
+     89
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "Article iii",
+      "file": "130-courts-and-probation-2.md"
+     },
+     {
+      "n": 89,
+      "name": "Article i",
+      "file": "130-courts-and-probation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to license my dog or cat?",
+    "a": "Dogs and cats over six months need a yearly city license: $10 if spayed or neutered, $20 if not. Tags are issued, and a tag can't move to another pet.",
+    "sections": [
+     95
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "Division 2",
+      "file": "130-courts-and-probation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Near intersections (30 feet), fences max 3 feet and 30% solid. Under 4 feet anywhere; under 6 feet only as far back as the main building.",
+    "sections": [
+     287
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "Article iii",
+      "file": "380-vehicle-licenses-and-titles-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Overgrown vegetation and noxious weeds 12 inches or taller are a nuisance. Grass and weeds dense enough to harbor mosquitoes are also barred.",
+    "sections": [
+     162,
+     175
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "Chapter 215",
+      "file": "210-criminal-code-2.md"
+     },
+     {
+      "n": 175,
+      "name": "Chapter 240",
+      "file": "220-discrimination-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous animals are those with a bite record or known attack tendency. Pit Bulls, American Staffordshire and Bull Terriers, and their mixes, are named. The shown text has no breed ban.",
+    "sections": [
+     94
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "Division 1",
+      "file": "130-courts-and-probation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise disturbances are barred: outdoor power tools in residential areas 11 p.m. to 6 a.m., and yelling on streets or long horn blasts.",
+    "sections": [
+     160
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "Article xvi",
+      "file": "210-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open bonfires on private land need a city burn permit and must sit 50 feet or more from structures. No fires in public streets. The fire chief can ban fires.",
+    "sections": [
+     79
+    ],
+    "cites": [
+     {
+      "n": 79,
+      "name": "Article ii",
+      "file": "130-courts-and-probation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be discharged in the city except by civic groups the council approves, after fire marshal and fire department inspection, under fire and police supervision.",
+    "sections": [
+     80
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "Article iii",
+      "file": "130-courts-and-probation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On residential streets, RVs, buses, and trailers may not park over two hours (trucks one and one-half tons or more). Boat trailers, campers and travel trailers may not park there at all.",
+    "sections": [
+     228
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 350.070",
+      "file": "350-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Utility vehicles may use city streets posted 45 mph or less, by licensed drivers 21+. ATVs may not use city streets. Golf carts are not named in the shown text.",
+    "sections": [
+     214,
+     209
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 340.281",
+      "file": "340-driving-rules.md"
+     },
+     {
+      "n": 209,
+      "name": "§ 340.110",
+      "file": "340-driving-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A non-operating or damaged car is a derelict vehicle, and abandoning one is prohibited. Missing current registration alone doesn't make it derelict. Disabled vehicles are declared a nuisance.",
+    "sections": [
+     271
+    ],
+    "cites": [
+     {
+      "n": 271,
+      "name": "Chapter 385",
+      "file": "380-vehicle-licenses-and-titles-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Some work does: HVAC work needs a city permit issued to a licensee, and private pools need plumbing and building permits. Occupying a new or altered building needs a certificate of occupancy.",
+    "sections": [
+     440,
+     335,
+     295
+    ],
+    "cites": [
+     {
+      "n": 440,
+      "name": "§ 530.280",
+      "file": "530.md"
+     },
+     {
+      "n": 335,
+      "name": "Article viii",
+      "file": "500-violations-and-penalties.md"
+     },
+     {
+      "n": 295,
+      "name": "Article vi",
+      "file": "405-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings: up to 30% of the rear yard. Over 10 feet from the house, 2 feet from side or rear lines if 60 feet from the front street line. Setbacks vary by district.",
+    "sections": [
+     289,
+     394
+    ],
+    "cites": [
+     {
+      "n": 289,
+      "name": "§ 405.080",
+      "file": "405-zoning-rules-1.md"
+     },
+     {
+      "n": 394,
+      "name": "Article i",
+      "file": "510-streets-and-excavation-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private pools need plumbing and building inspector permits and a fence at least four feet high completely around the pool. Wastewater goes to a storm sewer or approved means.",
+    "sections": [
+     335
+    ],
+    "cites": [
+     {
+      "n": 335,
+      "name": "Article viii",
+      "file": "500-violations-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A yard or garage sale can run up to 72 consecutive hours, and only one 72-hour sale per 90 days. Goods must be removed from public view after the sale.",
+    "sections": [
+     159
+    ],
+    "cites": [
+     {
+      "n": 159,
+      "name": "Article xv",
+      "file": "210-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and mobile food vendors need a city license, shown on their person or vehicle; it lasts six months. Canvassers need no license, though they may request one.",
+    "sections": [
+     474,
+     479
+    ],
+    "cites": [
+     {
+      "n": 474,
+      "name": "Chapter 610",
+      "file": "600-liquor-licenses.md"
+     },
+     {
+      "n": 479,
+      "name": "§ 610.110",
+      "file": "610-license-issuance-and-appeals.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Those 16 or younger may not be on streets 11 p.m. to 6 a.m. (midnight Fri./Sat.) or in weekday school hours, unless with a parent, working, or on emergency.",
+    "sections": [
+     156
+    ],
+    "cites": [
+     {
+      "n": 156,
+      "name": "Article xii",
+      "file": "210-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on streets, alleys, rights-of-way or public property is an ordinance violation, as is camping on private land without owner consent and city permission. The shown text doesn't address sleeping in cars.",
+    "sections": [
+     161
+    ],
+    "cites": [
+     {
+      "n": 161,
+      "name": "Article xvii",
+      "file": "210-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating building, plumbing or mechanical codes: fine up to $500, up to 90 days, or both; each day after notice counts separately.",
+    "sections": [
+     338,
+     327,
+     8
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "§ 500.405",
+      "file": "500-violations-and-penalties.md"
+     },
+     {
+      "n": 327,
+      "name": "§ 500.035",
+      "file": "500-violations-and-penalties.md"
+     },
+     {
+      "n": 8,
+      "name": "Article iv",
+      "file": "100-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant residential buildings with code violations can be registered, with a semi-annual fee; owners have 30 days to cure. Vacant commercial buildings, vacant six months or more, must register too.",
+    "sections": [
+     412,
+     413
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 515.760",
+      "file": "515-vacant-buildings.md"
+     },
+     {
+      "n": 413,
+      "name": "Chapter 516",
+      "file": "515-vacant-buildings.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "home-business",
+   "short-term-rentals",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "International Plumbing Code 2018, the plumbing standards, adopted by reference in § 500.060; its text is not in these sections.",
+   "International Mechanical Code 2018, the heating and ventilation standards, adopted by reference in § 500.070; its text is not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 2,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 20,
+   "traffic": 79,
+   "streets-and-sidewalks": 39,
+   "building-and-permits": 44,
+   "zoning": 23,
+   "housing-and-rentals": 27,
+   "nuisances": 15,
+   "home-business": 1,
+   "business-licenses": 49,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 7,
+   "signs": 4,
+   "utilities": 46,
+   "taxes-and-fees": 23,
+   "parks-and-public-property": 13,
+   "public-offenses": 48,
+   "health": 12,
+   "emergencies": 10,
+   "enforcement": 28,
+   "government": 60
+  }
+ }
+}

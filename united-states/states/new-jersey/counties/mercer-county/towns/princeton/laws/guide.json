@@ -1,0 +1,688 @@
+{
+ "us-nj-princeton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 436,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 27)",
+    "name": "Front matter",
+    "about": "Borough adopting ordinance, municipal tax assessor, Rental Housing Board, Youth Advisory Committee",
+    "part": 1,
+    "parts": 27,
+    "first": 1,
+    "last": 36,
+    "sections": 25
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 27)",
+    "name": "Front matter",
+    "about": "Cat and dog rules, bicycles on sidewalks, discrimination, fire code registration",
+    "part": 2,
+    "parts": 27,
+    "first": 37,
+    "last": 57,
+    "sections": 20
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-3.md",
+    "label": "Front matter (part 3 of 27)",
+    "name": "Front matter",
+    "about": "Flood hazard areas, floodplain permits, fire code certificates, building foundations, temporary structures",
+    "part": 3,
+    "parts": 27,
+    "first": 58,
+    "last": 132,
+    "sections": 70
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-4.md",
+    "label": "Front matter (part 4 of 27)",
+    "name": "Front matter",
+    "about": "Recycling carts, collection schedule, diversion, debris recovery, public officer orders, liens",
+    "part": 4,
+    "parts": 27,
+    "first": 137,
+    "last": 166,
+    "sections": 21
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-5.md",
+    "label": "Front matter (part 5 of 27)",
+    "name": "Front matter",
+    "about": "Lead paint inspections, short-term rental permits, occupancy tax, revocation, enforcement",
+    "part": 5,
+    "parts": 27,
+    "first": 168,
+    "last": 222,
+    "sections": 23
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-6.md",
+    "label": "Front matter (part 6 of 27)",
+    "name": "Front matter",
+    "about": "Zoning purpose, definitions, district boundaries, protests, conditional uses",
+    "part": 6,
+    "parts": 27,
+    "first": 223,
+    "last": 225,
+    "sections": 3
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-7.md",
+    "label": "Front matter (part 7 of 27)",
+    "name": "Front matter",
+    "about": "Zoning floor area limits, conditional uses, divisions and districts",
+    "part": 7,
+    "parts": 27,
+    "first": 226,
+    "last": 228,
+    "sections": 3
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-8.md",
+    "label": "Front matter (part 8 of 27)",
+    "name": "Front matter",
+    "about": "Mixed residential, retail and office zoning district, use regulations",
+    "part": 8,
+    "parts": 27,
+    "first": 229,
+    "last": 233,
+    "sections": 5
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-9.md",
+    "label": "Front matter (part 9 of 27)",
+    "name": "Front matter",
+    "about": "Division 10 and articles i through ix",
+    "part": 9,
+    "parts": 27,
+    "first": 234,
+    "last": 247,
+    "sections": 12
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-10.md",
+    "label": "Front matter (part 10 of 27)",
+    "name": "Front matter",
+    "about": "Parking time limits, stopping and standing rules, articles x through xii",
+    "part": 10,
+    "parts": 27,
+    "first": 248,
+    "last": 250,
+    "sections": 3
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-11.md",
+    "label": "Front matter (part 11 of 27)",
+    "name": "Front matter",
+    "about": "Streets and sidewalks rules, Chapter B20, articles xiii and i through vi",
+    "part": 11,
+    "parts": 27,
+    "first": 251,
+    "last": 261,
+    "sections": 8
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-12.md",
+    "label": "Front matter (part 12 of 27)",
+    "name": "Front matter",
+    "about": "Valet parking operators, trailer and camp car rules, license insurance, complaints",
+    "part": 12,
+    "parts": 27,
+    "first": 262,
+    "last": 300,
+    "sections": 30
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-13.md",
+    "label": "Front matter (part 13 of 27)",
+    "name": "Front matter",
+    "about": "Housing authority, Board of Health, records fees, cable television service rules",
+    "part": 13,
+    "parts": 27,
+    "first": 301,
+    "last": 366,
+    "sections": 29
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-14.md",
+    "label": "Front matter (part 14 of 27)",
+    "name": "Front matter",
+    "about": "Member discipline and officers, planning board powers, zoning appeals, zoning divisions",
+    "part": 14,
+    "parts": 27,
+    "first": 367,
+    "last": 451,
+    "sections": 23
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-15.md",
+    "label": "Front matter (part 15 of 27)",
+    "name": "Front matter",
+    "about": "Zoning divisions, building permits, lots abutting streets, zoning appeals",
+    "part": 15,
+    "parts": 27,
+    "first": 452,
+    "last": 477,
+    "sections": 22
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-16.md",
+    "label": "Front matter (part 16 of 27)",
+    "name": "Front matter",
+    "about": "Subdivision street design, reverse curves, dead ends, street names, lighting, access",
+    "part": 16,
+    "parts": 27,
+    "first": 478,
+    "last": 491,
+    "sections": 12
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-17.md",
+    "label": "Front matter (part 17 of 27)",
+    "name": "Front matter",
+    "about": "Divisions two through six, including division 5.1",
+    "part": 17,
+    "parts": 27,
+    "first": 492,
+    "last": 497,
+    "sections": 6
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-18.md",
+    "label": "Front matter (part 18 of 27)",
+    "name": "Front matter",
+    "about": "Basin safety ledge drawings, divisions seven through nine, article xb",
+    "part": 18,
+    "parts": 27,
+    "first": 498,
+    "last": 503,
+    "sections": 5
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-19.md",
+    "label": "Front matter (part 19 of 27)",
+    "name": "Front matter",
+    "about": "Divisions one and two, permitted uses",
+    "part": 19,
+    "parts": 27,
+    "first": 505,
+    "last": 507,
+    "sections": 3
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-20.md",
+    "label": "Front matter (part 20 of 27)",
+    "name": "Front matter",
+    "about": "Prohibited uses, bulk and parking rules, wireless facility conditions and design",
+    "part": 20,
+    "parts": 27,
+    "first": 508,
+    "last": 514,
+    "sections": 7
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-21.md",
+    "label": "Front matter (part 21 of 27)",
+    "name": "Front matter",
+    "about": "Nonconforming wireless facilities, site plan submittals, residential clusters, division three",
+    "part": 21,
+    "parts": 27,
+    "first": 515,
+    "last": 518,
+    "sections": 4
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-22.md",
+    "label": "Front matter (part 22 of 27)",
+    "name": "Front matter",
+    "about": "Space computations, area surfacing, screening, radiation limits, divisions four through seven",
+    "part": 22,
+    "parts": 27,
+    "first": 519,
+    "last": 531,
+    "sections": 12
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-23.md",
+    "label": "Front matter (part 23 of 27)",
+    "name": "Front matter",
+    "about": "Buyer income limits, debt limits, capital improvements for ownership units, divisions",
+    "part": 23,
+    "parts": 27,
+    "first": 532,
+    "last": 546,
+    "sections": 13
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-24.md",
+    "label": "Front matter (part 24 of 27)",
+    "name": "Front matter",
+    "about": "Parking restrictions, residential permit parking, park parking yards, snow emergencies, idling",
+    "part": 24,
+    "parts": 27,
+    "first": 547,
+    "last": 576,
+    "sections": 25
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-25.md",
+    "label": "Front matter (part 25 of 27)",
+    "name": "Front matter",
+    "about": "Purposes and definitions, license investigations, solicitors and peddlers, transient merchants",
+    "part": 25,
+    "parts": 27,
+    "first": 577,
+    "last": 608,
+    "sections": 26
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-26.md",
+    "label": "Front matter (part 26 of 27)",
+    "name": "Front matter",
+    "about": "District boundary changes, map on file, newspaper vending machines, articles",
+    "part": 26,
+    "parts": 27,
+    "first": 609,
+    "last": 631,
+    "sections": 19
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-27.md",
+    "label": "Front matter (part 27 of 27)",
+    "name": "Front matter",
+    "about": "Articles i through vii only, no section titles shown",
+    "part": 27,
+    "parts": 27,
+    "first": 635,
+    "last": 641,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Eligible homes must put all trash in the municipal cart assigned to their address, 200 pounds at most, lid lifted no more than 3 inches. Residents separate recyclables for curbside pickup.",
+    "sections": [
+     143,
+     145
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "§ B15-3.5. Use of Municipally-Issued Carts.…",
+      "file": "00-front-matter-4.md"
+     },
+     {
+      "n": 145,
+      "name": "Article iv",
+      "file": "00-front-matter-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs seven months or older, or with permanent teeth, need a license and tag, renewed each February, worn on a collar. In parks, off-leash running is allowed only in designated dog parks.",
+    "sections": [
+     36,
+     608
+    ],
+    "cites": [
+     {
+      "n": 36,
+      "name": "Article i",
+      "file": "00-front-matter-1.md"
+     },
+     {
+      "n": 608,
+      "name": "Article ii",
+      "file": "00-front-matter-25.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Allowed where the unit is the owner's or long-term lessee's principal residence; two-family and multiple buildings may rent up to two units. Signs marking a short-term rental are banned.",
+    "sections": [
+     178,
+     181
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "§ B16-80. Properties Eligible for Short-Term…",
+      "file": "00-front-matter-5.md"
+     },
+     {
+      "n": 181,
+      "name": "§ B16-85. General Regulations for Operation of…",
+      "file": "00-front-matter-5.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings of 100 square feet or less, one story and ten feet tall, need a three-foot setback from side and rear lines. Up to one-and-a-half stories and 20 feet tall: five feet.",
+    "sections": [
+     230
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "Division 6",
+      "file": "00-front-matter-8.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools over 250 square feet or 18 inches deep need a 15-foot side and rear setback, measured to decking. Above-ground pools are banned in floodways; all pools follow the construction code.",
+    "sections": [
+     230,
+     122
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "Division 6",
+      "file": "00-front-matter-8.md"
+     },
+     {
+      "n": 122,
+      "name": "§ B14A-15.6. Swimming Pools. [Added 9-11-2023…",
+      "file": "00-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences over six feet, six inches from grade count as structures under the zoning code; farm fences only above eight feet. Fences over six feet need footings built to the Uniform Construction Code.",
+    "sections": [
+     505,
+     120
+    ],
+    "cites": [
+     {
+      "n": 505,
+      "name": "Division 1",
+      "file": "00-front-matter-19.md"
+     },
+     {
+      "n": 120,
+      "name": "§ B14A-15.4. Fences. [Added 9-11-2023 by Ord.…",
+      "file": "00-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable, unregistered or uninspected vehicle may sit on private property no more than 30 days, unless kept in an enclosed garage or building. Township farm vehicles are exempt.",
+    "sections": [
+     247,
+     570
+    ],
+    "cites": [
+     {
+      "n": 247,
+      "name": "Article ix",
+      "file": "00-front-matter-9.md"
+     },
+     {
+      "n": 570,
+      "name": "Article iii",
+      "file": "00-front-matter-24.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants clear snow and ice from abutting sidewalks, at least 4 feet wide in residential zones. If the town clears it, the cost can become a lien on the property.",
+    "sections": [
+     630
+    ],
+    "cites": [
+     {
+      "n": 630,
+      "name": "Article ix",
+      "file": "00-front-matter-26.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, continuous or excessive noise, or noise that disturbs others' peace, is unlawful in Princeton. Sounding a vehicle horn is listed as a violation unless used as a danger warning.",
+    "sections": [
+     252
+    ],
+    "cites": [
+     {
+      "n": 252,
+      "name": "Chapter B20",
+      "file": "00-front-matter-11.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Examples: housing violations draw fines up to $1,250 and up to 90 days jail or community service, each day separate. Township idling over 3 minutes: $100 to $1,000.",
+    "sections": [
+     183,
+     573
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "§ B16-87. Enforcement; Violations and Penalties",
+      "file": "00-front-matter-5.md"
+     },
+     {
+      "n": 573,
+      "name": "§ T11-31.10. Penalty. [Ord. No. 2004-9, § 3]",
+      "file": "00-front-matter-24.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "A $20 yearly license is required. Hens only, no roosters or egg sales. Lot size sets the limit: 2 hens on 5,000 square feet, 8 on 60,000. Coops go in the rear yard.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "Article viia",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Development in a flood hazard area needs a Floodplain Development Permit first, and the administrator may require more approvals.",
+    "sections": [
+     74
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "§ B14A-4.1. Floodplain Development Permits…",
+      "file": "00-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Covers only sidewalk strips: owners must cut grass up to the sidewalk edge and remove weeds and brush on both sides.",
+    "sections": [
+     630
+    ],
+    "cites": [
+     {
+      "n": 630,
+      "name": "Article ix",
+      "file": "00-front-matter-26.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The court declares a dog potentially dangerous on clear and convincing evidence of an unprovoked injuring attack, severe harm to another pet, or training to attack. Provoked bites don't count.",
+    "sections": [
+     43,
+     44
+    ],
+    "cites": [
+     {
+      "n": 43,
+      "name": "Article vi",
+      "file": "00-front-matter-2.md"
+     },
+     {
+      "n": 44,
+      "name": "§ B6-24. Finding to Declare Dog Potentially…",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Any vehicle may not park between curb and sidewalk, or on a municipal street to display for sale, repair or advertise. From 2 to 6 a.m., no parking over one hour.",
+    "sections": [
+     249
+    ],
+    "cites": [
+     {
+      "n": 249,
+      "name": "Article xi",
+      "file": "00-front-matter-10.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and transient merchants must get a license before selling in Princeton, carry or display it, and show it to anyone who asks.",
+    "sections": [
+     599,
+     601
+    ],
+    "cites": [
+     {
+      "n": 599,
+      "name": "§ T14-4. Effect of license. [Ord. No. 2014-12]",
+      "file": "00-front-matter-25.md"
+     },
+     {
+      "n": 601,
+      "name": "(a) For solicitors and peddlers",
+      "file": "00-front-matter-25.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The public officer may order unsafe buildings repaired, boarded up or demolished. If owners do not comply, the town may repair or close the building, and order utilities cut.",
+    "sections": [
+     161
+    ],
+    "cites": [
+     {
+      "n": 161,
+      "name": "Article ii",
+      "file": "00-front-matter-4.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "garage-sales",
+   "home-business",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "New Jersey Uniform Construction Code, the state building code: adopted by reference in § B14A-15.6, so building permits and construction standards are not set out here.",
+   "New Jersey Uniform Fire Code: adopted by reference in § B14-16, so fire safety standards are not set out here."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 10,
+   "fences": 3,
+   "noise": 2,
+   "trash-and-burning": 19,
+   "parking-and-vehicles": 56,
+   "traffic": 30,
+   "streets-and-sidewalks": 45,
+   "building-and-permits": 49,
+   "zoning": 109,
+   "housing-and-rentals": 49,
+   "nuisances": 9,
+   "home-business": 1,
+   "business-licenses": 45,
+   "alcohol-and-tobacco": 4,
+   "fire-and-fireworks": 19,
+   "signs": 2,
+   "utilities": 34,
+   "taxes-and-fees": 20,
+   "parks-and-public-property": 15,
+   "public-offenses": 12,
+   "health": 10,
+   "emergencies": 71,
+   "enforcement": 37,
+   "government": 81
+  }
+ }
+}

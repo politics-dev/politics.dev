@@ -1,0 +1,469 @@
+{
+ "us-mt-conrad/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 259,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City charter, council composition, qualifications, terms, elections, vacancies, removal",
+    "first": 2,
+    "last": 23,
+    "sections": 21
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Definitions, meetings, officer duties, fines and fees, salaries, elections",
+    "first": 24,
+    "last": 55,
+    "sections": 27
+   },
+   {
+    "key": "2",
+    "file": "02-planning-and-zoning-boards.md",
+    "label": "Title 2. Planning and zoning boards",
+    "name": "Planning and zoning boards",
+    "about": "Planning board, zoning commission, board of adjustment, their duties",
+    "first": 58,
+    "last": 62,
+    "sections": 5
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses.md",
+    "label": "Title 3. Business licenses",
+    "name": "Business licenses",
+    "about": "License fees, revocation, expiration, posting, minors loitering, retailer limits, inspections",
+    "first": 63,
+    "last": 118,
+    "sections": 50
+   },
+   {
+    "key": "4",
+    "file": "04-building-permits-and-inspections.md",
+    "label": "Title 4. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building permits, inspections, permit fees, billboards, wind generators, fencing, removal rules",
+    "first": 119,
+    "last": 137,
+    "sections": 19
+   },
+   {
+    "key": "5",
+    "file": "05-nuisances-and-fire-safety.md",
+    "label": "Title 5. Nuisances and fire safety",
+    "name": "Nuisances and fire safety",
+    "about": "Unsafe property, dumping, dead animals, open burning, fire hazards, flammable storage",
+    "first": 140,
+    "last": 169,
+    "sections": 27
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-dangerous-dogs.md",
+    "label": "Title 6. Animals and dangerous dogs",
+    "name": "Animals and dangerous dogs",
+    "about": "Animals allowed or prohibited, dangerous dogs, unclaimed animals, loud noises",
+    "first": 170,
+    "last": 224,
+    "sections": 49
+   },
+   {
+    "key": "7",
+    "file": "07-utilities-garbage-and-sewers.md",
+    "label": "Title 7. Utilities, garbage and sewers",
+    "name": "Utilities, garbage and sewers",
+    "about": "Water rates, billing, garbage collection, solid waste fees, building sewers",
+    "first": 227,
+    "last": 250,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-streets-and-sidewalks.md",
+    "label": "Title 8. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street closures, excavations, snow removal, sidewalk obstructions, sidewalk building, littering",
+    "first": 251,
+    "last": 271,
+    "sections": 19
+   },
+   {
+    "key": "9",
+    "file": "09-vehicles-and-parking.md",
+    "label": "Title 9. Vehicles and parking",
+    "name": "Vehicles and parking",
+    "about": "Vehicle weight limits, unattended vehicles, parking time limits, truck parking, impaired driving",
+    "first": 272,
+    "last": 284,
+    "sections": 12
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-ordinance.md",
+    "label": "Title 10. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Zoning ordinance incorporated by reference, amendments, copy on file",
+    "first": 287,
+    "last": 287,
+    "sections": 1
+   },
+   {
+    "key": "11",
+    "file": "11-floodplain-development-rules.md",
+    "label": "Title 11. Floodplain development rules",
+    "name": "Floodplain development rules",
+    "about": "Flood hazard findings, permit procedure, definitions, flood reduction provisions, disclaimer",
+    "first": 290,
+    "last": 298,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to ten hens are allowed with a yearly Chicken Permit ($25, due by February 15 or 30 days after hens arrive). Roosters, geese and ducks are banned.",
+    "sections": [
+     170,
+     171
+    ],
+    "cites": [
+     {
+      "n": 170,
+      "name": "§ 6-2-2",
+      "file": "06-animals-and-dangerous-dogs.md"
+     },
+     {
+      "n": 171,
+      "name": "§ 6-2-3",
+      "file": "06-animals-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "City residents must license dogs over five months old by February 15, or within 30 days of bringing one in, after a rabies vaccination. Licenses expire December 31.",
+    "sections": [
+     172
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "§ 6-2-4",
+      "file": "06-animals-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential garbage goes in city containers in the alley, or in a roll-out container at the curb on collection day where there is no alley. Private haulers are barred.",
+    "sections": [
+     236,
+     238
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 7-2-3",
+      "file": "07-utilities-garbage-and-sewers.md"
+     },
+     {
+      "n": 238,
+      "name": "§ 7-2-5",
+      "file": "07-utilities-garbage-and-sewers.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over eight inches tall violate the code. After inspection, the city may cut them and bill the owner a fee set by council resolution, due in 30 days.",
+    "sections": [
+     212,
+     214
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 6-5-1",
+      "file": "06-animals-and-dangerous-dogs.md"
+     },
+     {
+      "n": 214,
+      "name": "§ 6-5-3",
+      "file": "06-animals-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and tenants must clear snow and ice from abutting sidewalks by 9:00 a.m. after it falls. If they don't, the city may clear it and bill the property.",
+    "sections": [
+     255
+    ],
+    "cites": [
+     {
+      "n": 255,
+      "name": "§ 8-1-8",
+      "file": "08-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Non-running or junked vehicles can't stay on private land over seven days, or on a street over two, unless kept in an enclosed building or yard out of public view.",
+    "sections": [
+     204,
+     206
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 6-4-1",
+      "file": "06-animals-and-dangerous-dogs.md"
+     },
+     {
+      "n": 206,
+      "name": "§ 6-4-3",
+      "file": "06-animals-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Quiet time runs 10 p.m. to 6 a.m.: loud noise that disturbs a reasonable person is banned. Anytime: repeated horns (except warnings), disturbing amplified sound, repeated shouting.",
+    "sections": [
+     219,
+     220
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 6-6-2",
+      "file": "06-animals-and-dangerous-dogs.md"
+     },
+     {
+      "n": 220,
+      "name": "§ 6-6-3",
+      "file": "06-animals-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 14 to 17 face public-place curfews: 10:30 p.m. to 6 a.m. Sunday to Thursday in the school year, 11:30 p.m. in summer. Fridays and Saturdays run later. Exceptions apply.",
+    "sections": [
+     198,
+     200
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 6-3-1",
+      "file": "06-animals-and-dangerous-dogs.md"
+     },
+     {
+      "n": 200,
+      "name": "§ 6-3-3",
+      "file": "06-animals-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Within city limits, rubbish, yard, garden, weed or other waste may not be burned in the open or in any container, unless the code says otherwise.",
+    "sections": [
+     152,
+     241
+    ],
+    "cites": [
+     {
+      "n": 152,
+      "name": "§ 5-2-5",
+      "file": "05-nuisances-and-fire-safety.md"
+     },
+     {
+      "n": 241,
+      "name": "§ 7-2-8",
+      "file": "07-utilities-garbage-and-sewers.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned within city limits except listed exceptions, such as July 1 through July 5 each year. Skyrockets, roman candles and bottle rockets are always prohibited.",
+    "sections": [
+     166
+    ],
+    "cites": [
+     {
+      "n": 166,
+      "name": "Chapter 4",
+      "file": "05-nuisances-and-fire-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks (larger than one-ton pickups), trailers, motor homes and pickup campers may not park on city streets, except to load or unload for up to four hours.",
+    "sections": [
+     281
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 9-2-13",
+      "file": "09-vehicles-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Apply to the building inspector with the land description, present use of any structures, and plans. The inspector may waive requirements for insubstantial work.",
+    "sections": [
+     119
+    ],
+    "cites": [
+     {
+      "n": 119,
+      "name": "§ 4-1-2",
+      "file": "04-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must keep property reasonably safe. When an unsafe condition is found, the council may order barriers or fences by resolution. Ignoring the deadline is a violation, each day separate.",
+    "sections": [
+     141
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "§ 5-1-2",
+      "file": "05-nuisances-and-fire-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs stay on the owner's premises behind a chief-approved barrier. Outside, they need a muzzle and a leash of 10 feet or less.",
+    "sections": [
+     181,
+     185
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "G. Confinement Of Dangerous Dogs",
+      "file": "06-animals-and-dangerous-dogs.md"
+     },
+     {
+      "n": 185,
+      "name": "K. Removal Of Designation Of Potentially…",
+      "file": "06-animals-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the building chapter is a misdemeanor: fine up to $300, up to 90 days jail, or both. Each day is a separate offense.",
+    "sections": [
+     128
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "§ 4-1-11",
+      "file": "04-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A pool kept foul, offensive or injurious to health is unlawful. Unsafe property conditions can require barriers or fences to restrict entry.",
+    "sections": [
+     142,
+     141
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "§ 5-1-3",
+      "file": "05-nuisances-and-fire-safety.md"
+     },
+     {
+      "n": 141,
+      "name": "§ 5-1-2",
+      "file": "05-nuisances-and-fire-safety.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Building codes: the 2021 International Building, Residential, Energy Conservation and Existing Building codes, adopted by § 4-1-1.",
+   "Zoning: the Conrad Zoning Ordinance, adopted by § 10-1-1, which covers districts and setbacks."
+  ],
+  "topics": {
+   "pets-and-animals": 28,
+   "yards-and-weeds": 6,
+   "fences": 2,
+   "noise": 7,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 14,
+   "traffic": 9,
+   "streets-and-sidewalks": 21,
+   "building-and-permits": 18,
+   "zoning": 10,
+   "housing-and-rentals": 3,
+   "nuisances": 19,
+   "business-licenses": 41,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 17,
+   "signs": 3,
+   "utilities": 23,
+   "taxes-and-fees": 15,
+   "parks-and-public-property": 3,
+   "public-offenses": 18,
+   "health": 5,
+   "emergencies": 9,
+   "enforcement": 41,
+   "government": 59
+  }
+ }
+}

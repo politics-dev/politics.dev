@@ -1,0 +1,724 @@
+{
+ "us-mo-bolivar/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 443,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "100",
+    "file": "100-general-city-provisions.md",
+    "label": "Chapter 100. General city provisions",
+    "name": "General city provisions",
+    "about": "City seal, code citation, rules of construction, general penalty, government responsibilities",
+    "first": 6,
+    "last": 25,
+    "sections": 18
+   },
+   {
+    "key": "105",
+    "file": "105-city-elections.md",
+    "label": "Chapter 105. City elections",
+    "name": "City elections",
+    "about": "Election timing, candidate declarations, ward boundaries, compliance with election law",
+    "first": 28,
+    "last": 33,
+    "sections": 6
+   },
+   {
+    "key": "110",
+    "file": "110-mayor-and-board-powers.md",
+    "label": "Chapter 110. Mayor and board powers",
+    "name": "Mayor and board powers",
+    "about": "Aldermen and mayor qualifications, board meetings, ordinance procedure, bill signing, veto, committees",
+    "first": 36,
+    "last": 56,
+    "sections": 21
+   },
+   {
+    "key": "115",
+    "file": "115-city-officers-and-employees.md",
+    "label": "Chapter 115. City officers and employees",
+    "name": "City officers and employees",
+    "about": "Officer terms, bonds, vacancies, city clerk, city attorney, police and fire chiefs",
+    "first": 59,
+    "last": 83,
+    "sections": 25
+   },
+   {
+    "key": "120",
+    "file": "120-open-meetings-and-records.md",
+    "label": "Chapter 120. Open meetings and records",
+    "name": "Open meetings and records",
+    "about": "Meeting notices, closed meetings, records access, police records, 911 reports",
+    "first": 86,
+    "last": 100,
+    "sections": 14
+   },
+   {
+    "key": "125",
+    "file": "125-municipal-court.md",
+    "label": "Chapter 125. Municipal court",
+    "name": "Municipal court",
+    "about": "Judge term and powers, warrants, arrests, prosecutor, installment fines, court costs",
+    "first": 106,
+    "last": 140,
+    "sections": 34
+   },
+   {
+    "key": "130",
+    "file": "130-budget-and-taxes.md",
+    "label": "Chapter 130. Budget and taxes",
+    "name": "Budget and taxes",
+    "about": "Budget rules, property tax rates, sales tax rate, depository for funds, bidding procedures",
+    "first": 142,
+    "last": 158,
+    "sections": 17
+   },
+   {
+    "key": "145",
+    "file": "145-purchasing-and-bidding.md",
+    "label": "Chapter 145. Purchasing and bidding",
+    "name": "Purchasing and bidding",
+    "about": "Bid procedure exceptions, payment of recurring expenses",
+    "first": 159,
+    "last": 160,
+    "sections": 2
+   },
+   {
+    "key": "150",
+    "file": "150.md",
+    "label": "Chapter 150",
+    "name": "",
+    "about": "Investment pooling and standards, mutual aid, emergency management, animal regulations",
+    "first": 163,
+    "last": 171,
+    "sections": 9
+   },
+   {
+    "key": "215",
+    "file": "215-animal-control.md",
+    "label": "Chapter 215. Animal control",
+    "name": "Animal control",
+    "about": "Dogfighting penalties, impoundment and violation notices, abused animals, minors' animals, electronic collars",
+    "first": 172,
+    "last": 178,
+    "sections": 7
+   },
+   {
+    "key": "225",
+    "file": "225-criminal-offenses-1.md",
+    "label": "Chapter 225. Criminal offenses (part 1 of 3)",
+    "name": "Criminal offenses",
+    "about": "Assault, domestic assault, false reports, failure to appear, peace disturbance, littering",
+    "part": 1,
+    "parts": 3,
+    "first": 193,
+    "last": 212,
+    "sections": 19
+   },
+   {
+    "key": "225",
+    "file": "225-criminal-offenses-2.md",
+    "label": "Chapter 225. Criminal offenses (part 2 of 3)",
+    "name": "Criminal offenses",
+    "about": "Prostitution, sexual misconduct, indecent exposure, property damage, pornography to minors, drug offenses",
+    "part": 2,
+    "parts": 3,
+    "first": 213,
+    "last": 231,
+    "sections": 19
+   },
+   {
+    "key": "225",
+    "file": "225-criminal-offenses-3.md",
+    "label": "Chapter 225. Criminal offenses (part 3 of 3)",
+    "name": "Criminal offenses",
+    "about": "Solvent fumes, tobacco sales to minors, Halloween eggs, parks, nuisances, abandoned property",
+    "part": 3,
+    "parts": 3,
+    "first": 232,
+    "last": 242,
+    "sections": 11
+   },
+   {
+    "key": "240",
+    "file": "240-inoperable-vehicles-and-towing.md",
+    "label": "Chapter 240. Inoperable vehicles and towing",
+    "name": "Inoperable vehicles and towing",
+    "about": "Open storage of inoperable vehicles, towing abandoned property on private land",
+    "first": 243,
+    "last": 244,
+    "sections": 2
+   },
+   {
+    "key": "245",
+    "file": "245.md",
+    "label": "Chapter 245",
+    "name": "",
+    "about": "Unlawful housing practices, Greenwood cemetery, parades and motorcades",
+    "first": 246,
+    "last": 248,
+    "sections": 3
+   },
+   {
+    "key": "270",
+    "file": "270.md",
+    "label": "Chapter 270",
+    "name": "",
+    "about": "Managed deer hunt, field cleaning, legal marijuana cultivation, code enforcement authority",
+    "first": 251,
+    "last": 256,
+    "sections": 6
+   },
+   {
+    "key": "300",
+    "file": "300-traffic-and-vehicle-definitions.md",
+    "label": "Chapter 300. Traffic and vehicle definitions",
+    "name": "Traffic and vehicle definitions",
+    "about": "Definitions for abandoned property, all-terrain vehicles, and other vehicle terms",
+    "first": 258,
+    "last": 258,
+    "sections": 1
+   },
+   {
+    "key": "305",
+    "file": "305-traffic-accident-reports.md",
+    "label": "Chapter 305. Traffic accident reports",
+    "name": "Traffic accident reports",
+    "about": "Traffic violation records, accident investigations and reports, annual safety report",
+    "first": 260,
+    "last": 266,
+    "sections": 7
+   },
+   {
+    "key": "310",
+    "file": "310-traffic-accidents-and-emergency-vehicles.md",
+    "label": "Chapter 310. Traffic accidents and emergency vehicles",
+    "name": "Traffic accidents and emergency vehicles",
+    "about": "Obeying officials, emergency vehicles, accident reports, leaving the scene, tow stops",
+    "first": 268,
+    "last": 279,
+    "sections": 12
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-signals-and-signs.md",
+    "label": "Chapter 315. Traffic signals and signs",
+    "name": "Traffic signals and signs",
+    "about": "Pedestrian signals, flashing signals, lane signals, unauthorized signs, speed regulations",
+    "first": 280,
+    "last": 285,
+    "sections": 6
+   },
+   {
+    "key": "325",
+    "file": "325-turns-and-one-way-streets.md",
+    "label": "Chapter 325. Turns and one-way streets",
+    "name": "Turns and one-way streets",
+    "about": "Turning position at intersections, turn markers, restricted turn signs, one-way street signs",
+    "first": 287,
+    "last": 290,
+    "sections": 4
+   },
+   {
+    "key": "335",
+    "file": "335-stop-and-yield-rules.md",
+    "label": "Chapter 335. Stop and yield rules",
+    "name": "Stop and yield rules",
+    "about": "Through streets, stop and yield signs, stop-intersection entry, miscellaneous driving rules",
+    "first": 293,
+    "last": 299,
+    "sections": 6
+   },
+   {
+    "key": "340",
+    "file": "340-school-bus-stopping-rules.md",
+    "label": "Chapter 340. School bus stopping rules",
+    "name": "School bus stopping rules",
+    "about": "School bus stopping duties, definitions, endangering emergency responders",
+    "first": 300,
+    "last": 302,
+    "sections": 3
+   },
+   {
+    "key": "342",
+    "file": "342-drunk-driving-rules.md",
+    "label": "Chapter 342. Drunk driving rules",
+    "name": "Drunk driving rules",
+    "about": "Driving while intoxicated, blood alcohol limits, implied consent chemical tests, pedestrian rights",
+    "first": 304,
+    "last": 308,
+    "sections": 5
+   },
+   {
+    "key": "345",
+    "file": "345-pedestrian-rules.md",
+    "label": "Chapter 345. Pedestrian rules",
+    "name": "Pedestrian rules",
+    "about": "Prohibited crossings, roadway walking, soliciting rides, bicycle passing distance, arterial intersections",
+    "first": 309,
+    "last": 318,
+    "sections": 9
+   },
+   {
+    "key": "355",
+    "file": "355-parking-rules.md",
+    "label": "Chapter 355. Parking rules",
+    "name": "Parking rules",
+    "about": "Obstructing traffic, alleys, schools, narrow streets, loading zones, controlled parking areas",
+    "first": 319,
+    "last": 328,
+    "sections": 10
+   },
+   {
+    "key": "370",
+    "file": "370-vehicle-lighting-and-equipment.md",
+    "label": "Chapter 370. Vehicle lighting and equipment",
+    "name": "Vehicle lighting and equipment",
+    "about": "Headlamps, dimming, loads, seat belts, child restraints, windshield material, truck passengers",
+    "first": 331,
+    "last": 350,
+    "sections": 20
+   },
+   {
+    "key": "375",
+    "file": "375-bicycle-and-motorized-bike-rules.md",
+    "label": "Chapter 375. Bicycle and motorized bike rules",
+    "name": "Bicycle and motorized bike rules",
+    "about": "Bicycle definitions, brakes, lights and reflectors, rider rights and duties",
+    "first": 353,
+    "last": 356,
+    "sections": 4
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-licenses-and-titles.md",
+    "label": "Chapter 380. Vehicle licenses and titles",
+    "name": "Vehicle licenses and titles",
+    "about": "Suspended licenses, license plates, financial responsibility, abandoned vehicles, dealer sales",
+    "first": 360,
+    "last": 384,
+    "sections": 23
+   },
+   {
+    "key": "405",
+    "file": "405-city-planning-commission.md",
+    "label": "Chapter 405. City planning commission",
+    "name": "City planning commission",
+    "about": "Chair and secretary, city plan, surveys and plans, plan adoption",
+    "first": 385,
+    "last": 394,
+    "sections": 5
+   },
+   {
+    "key": "410",
+    "file": "410-zoning-and-land-use-1.md",
+    "label": "Chapter 410. Zoning and land use (part 1 of 5)",
+    "name": "Zoning and land use",
+    "about": "Zoning rules and definitions",
+    "part": 1,
+    "parts": 5,
+    "first": 395,
+    "last": 396,
+    "sections": 2
+   },
+   {
+    "key": "410",
+    "file": "410-zoning-and-land-use-2.md",
+    "label": "Chapter 410. Zoning and land use (part 2 of 5)",
+    "name": "Zoning and land use",
+    "about": "Classification of specific city streets",
+    "part": 2,
+    "parts": 5,
+    "first": 397,
+    "last": 397,
+    "sections": 1
+   },
+   {
+    "key": "410",
+    "file": "410-zoning-and-land-use-3.md",
+    "label": "Chapter 410. Zoning and land use (part 3 of 5)",
+    "name": "Zoning and land use",
+    "about": "Zoning district classifications for the city",
+    "part": 3,
+    "parts": 5,
+    "first": 398,
+    "last": 398,
+    "sections": 1
+   },
+   {
+    "key": "410",
+    "file": "410-zoning-and-land-use-4.md",
+    "label": "Chapter 410. Zoning and land use (part 4 of 5)",
+    "name": "Zoning and land use",
+    "about": "Marijuana dispensary distances, signs, nonconforming lots and structures, use regulations",
+    "part": 4,
+    "parts": 5,
+    "first": 400,
+    "last": 411,
+    "sections": 12
+   },
+   {
+    "key": "410",
+    "file": "410-zoning-and-land-use-5.md",
+    "label": "Chapter 410. Zoning and land use (part 5 of 5)",
+    "name": "Zoning and land use",
+    "about": "Zoning board powers, hearings, enforcement, building permits, penalties, floodplain management",
+    "part": 5,
+    "parts": 5,
+    "first": 412,
+    "last": 422,
+    "sections": 10
+   },
+   {
+    "key": "420",
+    "file": "420-zoning-and-land-use.md",
+    "label": "Chapter 420. Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Manufactured homes, development regulations, zoning text amendments, district changes, violations",
+    "first": 423,
+    "last": 430,
+    "sections": 8
+   },
+   {
+    "key": "425",
+    "file": "425-subdivision-regulations.md",
+    "label": "Chapter 425. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision plat approval, variances, special use permits, appeals, interpretations",
+    "first": 431,
+    "last": 445,
+    "sections": 13
+   },
+   {
+    "key": "500",
+    "file": "500-building-codes.md",
+    "label": "Chapter 500. Building codes",
+    "name": "Building codes",
+    "about": "Building, residential, mechanical, fuel gas, fire, and property maintenance codes adopted",
+    "first": 449,
+    "last": 481,
+    "sections": 28
+   },
+   {
+    "key": "505",
+    "file": "505-dangerous-buildings.md",
+    "label": "Chapter 505. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Standards for repair or demolition, building inspector duties, notices",
+    "first": 482,
+    "last": 484,
+    "sections": 3
+   },
+   {
+    "key": "510",
+    "file": "510-sidewalk-construction-and-upkeep.md",
+    "label": "Chapter 510. Sidewalk construction and upkeep",
+    "name": "Sidewalk construction and upkeep",
+    "about": "Who builds sidewalks, notices to owners, minimum construction standards, streets and alleys",
+    "first": 488,
+    "last": 494,
+    "sections": 7
+   },
+   {
+    "key": "515",
+    "file": "515-excavations-and-rights-of-way.md",
+    "label": "Chapter 515. Excavations and rights-of-way",
+    "name": "Excavations and rights-of-way",
+    "about": "Excavation permits, facilities maintenance permits, public right-of-way regulations",
+    "first": 497,
+    "last": 501,
+    "sections": 5
+   },
+   {
+    "key": "520",
+    "file": "520-small-wireless-facilities.md",
+    "label": "Chapter 520. Small wireless facilities",
+    "name": "Small wireless facilities",
+    "about": "Permit denial and revocation, insurance, indemnification, small wireless deployment",
+    "first": 502,
+    "last": 506,
+    "sections": 5
+   },
+   {
+    "key": "525",
+    "file": "525-small-wireless-facilities.md",
+    "label": "Chapter 525. Small wireless facilities",
+    "name": "Small wireless facilities",
+    "about": "Relocation standards, wireless permit applications, removal of facilities",
+    "first": 507,
+    "last": 511,
+    "sections": 4
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-licenses.md",
+    "label": "Chapter 600. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Grounds for suspension or revocation, notice, hearings on denial or suspension",
+    "first": 512,
+    "last": 513,
+    "sections": 2
+   },
+   {
+    "key": "605",
+    "file": "605-garage-sales-and-licenses.md",
+    "label": "Chapter 605. Garage sales and licenses",
+    "name": "Garage sales and licenses",
+    "about": "License definitions, license per location, acquiring a license, garage sales",
+    "first": 516,
+    "last": 523,
+    "sections": 6
+   },
+   {
+    "key": "700",
+    "file": "700-water-and-sewer-systems.md",
+    "label": "Chapter 700. Water and sewer systems",
+    "name": "Water and sewer systems",
+    "about": "Construction standards, violations, public and private sewers, wastewater treatment, cross-connection control",
+    "first": 524,
+    "last": 533,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds 12 inches or more are a public nuisance on residential or commercial lots under two acres. Larger vacant lots have a 50-foot strip rule.",
+    "sections": [
+     241
+    ],
+    "cites": [
+     {
+      "n": 241,
+      "name": "Nuisances",
+      "file": "225-criminal-offenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Before erecting or externally altering any structure, including agricultural structures, apply for a building permit with the Zoning Administrator. Permits last 180 days unless construction has begun.",
+    "sections": [
+     416
+    ],
+    "cites": [
+     {
+      "n": 416,
+      "name": "§ 410.600",
+      "file": "410-zoning-and-land-use-5.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals need a business license from City Hall and a special use permit from the Board of Adjustment. Non-owner-occupied rentals are allowed only in zoning districts that permit them.",
+    "sections": [
+     401
+    ],
+    "cites": [
+     {
+      "n": 401,
+      "name": "B. Zoning Districts For Marijuana Dispensary…",
+      "file": "410-zoning-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "No set penalty: fine up to $500, up to 90 days jail, or both. Zoning violations: $10 to $250 a day, $100 to $500 a day for repeats.",
+    "sections": [
+     21,
+     417
+    ],
+    "cites": [
+     {
+      "n": 21,
+      "name": "§ 100.220",
+      "file": "100-general-city-provisions.md"
+     },
+     {
+      "n": 417,
+      "name": "§ 410.610",
+      "file": "410-zoning-and-land-use-5.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors' curfew: 11 p.m. Sunday through Thursday, and 12:01 a.m. Saturday or Sunday, until 5:30 a.m. Emergencies and other exemptions apply.",
+    "sections": [
+     234
+    ],
+    "cites": [
+     {
+      "n": 234,
+      "name": "Offenses Concerning Minors",
+      "file": "225-criminal-offenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Open storage of inoperable or unlicensed vehicles is banned. Cars fully hidden in a locked building or locked fenced area, and licensed salvage or towing yards, are exempt.",
+    "sections": [
+     243
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 240.030",
+      "file": "240-inoperable-vehicles-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is barred on paved streets, sidewalks and parking lots, and on no-burn days the Fire Chief sets. Land-clearing burns need a City permit and must follow state rules.",
+    "sections": [
+     208
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "§ 225.530",
+      "file": "225-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Lot owners build and maintain sidewalks in front of their property. The City has no duty to clear snow or ice from sidewalks it builds after June 1, 2003.",
+    "sections": [
+     488
+    ],
+    "cites": [
+     {
+      "n": 488,
+      "name": "§ 510.010",
+      "file": "510-sidewalk-construction-and-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings that endanger health, safety or welfare, such as leaning walls, are dangerous buildings. After a complaint, the Building Inspector can inspect and order repair, vacation or demolition.",
+    "sections": [
+     481,
+     484
+    ],
+    "cites": [
+     {
+      "n": 481,
+      "name": "Dangerous buildings",
+      "file": "500-building-codes.md"
+     },
+     {
+      "n": 484,
+      "name": "§ 505.060",
+      "file": "505-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Amplified sound must not be plainly audible when it unreasonably disturbs people in homes, businesses or outdoor cafes, or interferes with a permitted event.",
+    "sections": [
+     212
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 225.690",
+      "file": "225-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Permits, sale limits and police notice were repealed in 2012. Goods may not be displayed on a street or right-of-way. Sale signs must be removed by 6:00 p.m. on the last day.",
+    "sections": [
+     522
+    ],
+    "cites": [
+     {
+      "n": 522,
+      "name": "Garage sales",
+      "file": "605-garage-sales-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Unrestrained dogs may be impounded and held at least five working days. Keepers must maintain fences so animals cannot escape. This covers impounding and fences only, not registration.",
+    "sections": [
+     174
+    ],
+    "cites": [
+     {
+      "n": 174,
+      "name": "§ 215.035",
+      "file": "215-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "sheds",
+   "pools",
+   "home-business",
+   "door-to-door",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 10,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 3,
+   "parking-and-vehicles": 32,
+   "traffic": 100,
+   "streets-and-sidewalks": 33,
+   "building-and-permits": 29,
+   "zoning": 42,
+   "housing-and-rentals": 4,
+   "nuisances": 14,
+   "home-business": 1,
+   "business-licenses": 10,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 5,
+   "signs": 4,
+   "utilities": 25,
+   "taxes-and-fees": 12,
+   "parks-and-public-property": 6,
+   "public-offenses": 63,
+   "health": 5,
+   "emergencies": 8,
+   "enforcement": 63,
+   "government": 122
+  }
+ }
+}

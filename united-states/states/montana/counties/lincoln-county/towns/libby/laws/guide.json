@@ -1,0 +1,628 @@
+{
+ "us-mt-libby/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 888,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Title 1. General code rules",
+    "name": "General code rules",
+    "about": "Code adoption, definitions, corporate limits, right of entry, general penalties, parking violations",
+    "first": 20,
+    "last": 50,
+    "sections": 22
+   },
+   {
+    "key": "2",
+    "file": "02-city-officers-and-elections.md",
+    "label": "Title 2. City officers and elections",
+    "name": "City officers and elections",
+    "about": "City officer duties and pay, voter registration, election precincts, ballots, employee conduct",
+    "first": 53,
+    "last": 126,
+    "sections": 54
+   },
+   {
+    "key": "3",
+    "file": "03-city-funds-and-warrants.md",
+    "label": "Title 3. City funds and warrants",
+    "name": "City funds and warrants",
+    "about": "City funds, sidewalk assessments, special improvement districts, tax increment financing, warrants",
+    "first": 129,
+    "last": 160,
+    "sections": 26
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "License applications, denials, renewals, fees, bonds, event catering, alcohol licenses, safety rules",
+    "first": 164,
+    "last": 231,
+    "sections": 60
+   },
+   {
+    "key": "7",
+    "file": "07-animals-and-chickens.md",
+    "label": "Title 7. Animals and chickens",
+    "name": "Animals and chickens",
+    "about": "Backyard chickens, dog licenses, animals at large, impounds, vicious dogs, barking",
+    "first": 235,
+    "last": 287,
+    "sections": 39
+   },
+   {
+    "key": "8",
+    "file": "08-trash-and-air-pollution.md",
+    "label": "Title 8. Trash and air pollution",
+    "name": "Trash and air pollution",
+    "about": "Dumping, trash and junk, outdoor burning, air pollution alerts, street sweeping",
+    "first": 290,
+    "last": 343,
+    "sections": 46
+   },
+   {
+    "key": "9",
+    "file": "09-public-safety-and-conduct.md",
+    "label": "Title 9. Public safety and conduct",
+    "name": "Public safety and conduct",
+    "about": "Obstructing officers, firearm discharge, camping, gasoline containers, obscenity, property damage, concealed weapons",
+    "first": 353,
+    "last": 463,
+    "sections": 86
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking time limits, RV rules, skateboard ban, truck routes, sidewalk riding",
+    "first": 466,
+    "last": 571,
+    "sections": 93
+   },
+   {
+    "key": "12",
+    "file": "12-sidewalks-and-public-trees.md",
+    "label": "Title 12. Sidewalks and public trees",
+    "name": "Sidewalks and public trees",
+    "about": "Concrete work, sidewalk snow removal, poles and wires, excavations, public tree permits",
+    "first": 575,
+    "last": 701,
+    "sections": 113
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-and-wastewater-rules.md",
+    "label": "Title 13. Sewer and wastewater rules",
+    "name": "Sewer and wastewater rules",
+    "about": "Sewer connections and permits, discharge limits, private disposal, wastewater rates, surcharges",
+    "first": 705,
+    "last": 828,
+    "sections": 101
+   },
+   {
+    "key": "14",
+    "file": "14-building-and-fire-codes.md",
+    "label": "Title 14. Building and fire codes",
+    "name": "Building and fire codes",
+    "about": "Building codes, fire code, factory-built buildings, trailer parks, electrical work, gas heaters",
+    "first": 831,
+    "last": 903,
+    "sections": 65
+   },
+   {
+    "key": "15",
+    "file": "15-urban-renewal-plan.md",
+    "label": "Title 15. Urban renewal plan",
+    "name": "Urban renewal plan",
+    "about": "Urban renewal plan adopted and kept on file with city clerk",
+    "first": 907,
+    "last": 907,
+    "sections": 1
+   },
+   {
+    "key": "16",
+    "file": "16-subdivision-regulations.md",
+    "label": "Title 16. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Adoption of subdivision regulations, copy filing, amendments",
+    "first": 910,
+    "last": 911,
+    "sections": 2
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-rules-1.md",
+    "label": "Title 17. Zoning rules (part 1 of 2)",
+    "name": "Zoning rules",
+    "about": "Definitions, height, setbacks, lot area, nonconforming uses, outdoor storage, yard animal enclosures",
+    "part": 1,
+    "parts": 2,
+    "first": 915,
+    "last": 1054,
+    "sections": 128
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-rules-2.md",
+    "label": "Title 17. Zoning rules (part 2 of 2)",
+    "name": "Zoning rules",
+    "about": "Nonconforming rights, parking, accessory dwelling units, fences, board of adjustment, bonds",
+    "part": 2,
+    "parts": 2,
+    "first": 1056,
+    "last": 1274,
+    "sections": 52
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds on any lot, vacant or occupied, may not exceed 10 inches. Weed rules apply from the fifteenth of April to the thirtieth of September.",
+    "sections": [
+     294,
+     295
+    ],
+    "cites": [
+     {
+      "n": 294,
+      "name": "§ 8.08.010",
+      "file": "08-trash-and-air-pollution.md"
+     },
+     {
+      "n": 295,
+      "name": "§ 8.08.020",
+      "file": "08-trash-and-air-pollution.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to five chickens, with at least 10 sq ft of outdoor run and 3 sq ft of coop each. No roosters over three months.",
+    "sections": [
+     240
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 7.05.030",
+      "file": "07-animals-and-chickens.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Licenses need a rabies certificate and fee, plus a spay or neuter certificate if applicable. Tags go on a collar or harness. Dogs may not run at large.",
+    "sections": [
+     251,
+     257
+    ],
+    "cites": [
+     {
+      "n": 251,
+      "name": "§ 7.12.020",
+      "file": "07-animals-and-chickens.md"
+     },
+     {
+      "n": 257,
+      "name": "§ 7.16.010",
+      "file": "07-animals-and-chickens.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants, or owners of vacant property, must clear snow and ice from the sidewalk out front promptly. Residential snow must go on your own property, not in the street.",
+    "sections": [
+     638,
+     634
+    ],
+    "cites": [
+     {
+      "n": 638,
+      "name": "§ 12.24.100",
+      "file": "12-sidewalks-and-public-trees.md"
+     },
+     {
+      "n": 634,
+      "name": "§ 12.24.060",
+      "file": "12-sidewalks-and-public-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that annoys or disturbs a reasonable person is unlawful. Yelling or shouting 11 p.m. to 7 a.m., and noisy loading 11 p.m. to 6 a.m., are banned.",
+    "sections": [
+     434,
+     435
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "§ 9.60.010",
+      "file": "09-public-safety-and-conduct.md"
+     },
+     {
+      "n": 435,
+      "name": "§ 9.60.020",
+      "file": "09-public-safety-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Hauling garbage on any street or alley is unlawful unless it is in a substantial, covered, securely fastened container.",
+    "sections": [
+     291
+    ],
+    "cites": [
+     {
+      "n": 291,
+      "name": "§ 8.04.020",
+      "file": "08-trash-and-air-pollution.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences and walls may be up to six feet tall. Corner visibility triangles allow six-foot wire mesh or four-foot open rail.",
+    "sections": [
+     1081,
+     680
+    ],
+    "cites": [
+     {
+      "n": 1081,
+      "name": "§ 17.32.030",
+      "file": "17-zoning-rules-2.md"
+     },
+     {
+      "n": 680,
+      "name": "§ 12.40.060",
+      "file": "12-sidewalks-and-public-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are unlawful in Libby except from 5 p.m. Dec. 31 to 1 a.m. Jan. 1. Public displays need a city permit filed 15 days ahead.",
+    "sections": [
+     372,
+     373
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "§ 9.32.030",
+      "file": "09-public-safety-and-conduct.md"
+     },
+     {
+      "n": 373,
+      "name": "§ 9.32.040",
+      "file": "09-public-safety-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junk vehicle is one that is unlicensed and either inoperable or can't be driven. Letting junk vehicles pile up on your lot or the adjoining right-of-way is unlawful.",
+    "sections": [
+     294
+    ],
+    "cites": [
+     {
+      "n": 294,
+      "name": "§ 8.08.010",
+      "file": "08-trash-and-air-pollution.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking a vehicle, boat, trailer or RV on a sidewalk, in front of a driveway, within 15 feet of a hydrant, or on any city right-of-way is unlawful.",
+    "sections": [
+     477
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 10.24.030",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Rear-yard sheds can be up to 15 feet tall, cover up to 25% of it, and sit 3 feet or more from lot lines. Freight containers are barred.",
+    "sections": [
+     992
+    ],
+    "cites": [
+     {
+      "n": 992,
+      "name": "§ 17.16.070",
+      "file": "17-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales in residential districts are allowed if fewer than four a year, up to three days. Four or more a year at one address are prohibited retail use.",
+    "sections": [
+     955
+    ],
+    "cites": [
+     {
+      "n": 955,
+      "name": "§ 17.04.160",
+      "file": "17-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In residence districts, home occupations may not invite customers or traffic, use over half a story's floor, or employ anyone but immediate family. Electronic signs are banned.",
+    "sections": [
+     974,
+     987
+    ],
+    "cites": [
+     {
+      "n": 974,
+      "name": "§ 17.12.020",
+      "file": "17-zoning-rules-1.md"
+     },
+     {
+      "n": 987,
+      "name": "Accessory Uses",
+      "file": "17-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers pay a $30 yearly license and register with police, unless selling only their own farm products or goods made in Lincoln County. Licenses expire December 31.",
+    "sections": [
+     214,
+     215
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 5.24.010",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 215,
+      "name": "§ 5.24.020",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping, and sleeping in a parked vehicle, is unlawful on public property. On private property it needs owner consent and must cause no nuisance.",
+    "sections": [
+     407,
+     409
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 9.46.020",
+      "file": "09-public-safety-and-conduct.md"
+     },
+     {
+      "n": 409,
+      "name": "§ 9.46.040",
+      "file": "09-public-safety-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors are exempt with a parent, on an errand with a parent's signed note, or at work or an activity ending after curfew. Curfew hours aren't in this excerpt.",
+    "sections": [
+     451
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 9.76.020",
+      "file": "09-public-safety-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Within Impact Zone L and the county air district, residential yard-waste burns are proposed for April 1 to 30 only, with a permit. State rules generally bar winter open burning.",
+    "sections": [
+     340,
+     342
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "Major Open Burning and Management Burning",
+      "file": "08-trash-and-air-pollution.md"
+     },
+     {
+      "n": 342,
+      "name": "Minor Open Burning or Residential Open Burning",
+      "file": "08-trash-and-air-pollution.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The code bans keeping a vicious dog in Libby. Any dog bite must be reported immediately to animal control. This excerpt doesn't define vicious dog or name breeds.",
+    "sections": [
+     266,
+     268
+    ],
+    "cites": [
+     {
+      "n": 266,
+      "name": "§ 7.24.010",
+      "file": "07-animals-and-chickens.md"
+     },
+     {
+      "n": 268,
+      "name": "§ 7.24.030",
+      "file": "07-animals-and-chickens.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts generally may not be driven on public streets. Only physically disabled persons may drive them.",
+    "sections": [
+     513,
+     514
+    ],
+    "cites": [
+     {
+      "n": 513,
+      "name": "§ 10.37.020",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 514,
+      "name": "§ 10.37.030",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking marijuana in a public place is fined up to $50, unless the city licenses that area.",
+    "sections": [
+     429
+    ],
+    "cites": [
+     {
+      "n": 429,
+      "name": "§ 9.57.050",
+      "file": "09-public-safety-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by chapter. Animal-code violations are misdemeanors up to $500 and six months in jail. Chicken rule violations carry no jail time.",
+    "sections": [
+     282,
+     245
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 7.40.010",
+      "file": "07-animals-and-chickens.md"
+     },
+     {
+      "n": 245,
+      "name": "§ 7.05.080",
+      "file": "07-animals-and-chickens.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Sewer, drain and sewer-connection work needs a sewer permit from the building inspector before it starts. The excerpt doesn't show a general building permit rule.",
+    "sections": [
+     770
+    ],
+    "cites": [
+     {
+      "n": 770,
+      "name": "§ 13.20.010",
+      "file": "13-sewer-and-wastewater-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools and spas must follow the International Swimming Pool and Spa Code, in the edition the state adopts. Pool fencing and setbacks aren't in this excerpt.",
+    "sections": [
+     831
+    ],
+    "cites": [
+     {
+      "n": 831,
+      "name": "§ 14.02.010",
+      "file": "14-building-and-fire-codes.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "short-term-rentals",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Building, residential and pool codes, the state-adopted International editions the city adopts by resolution (§ 14.02.010).",
+   "Fire rules for propane storage and handling, NFPA 58 (§ 9.28.070).",
+   "Lincoln County air pollution control rules, which cover burning (§ 8.12.320).",
+   "Floodplain Hazard Management Regulations for building in flood areas (§ 14.32.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 42,
+   "yards-and-weeds": 35,
+   "fences": 6,
+   "noise": 6,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 49,
+   "traffic": 63,
+   "streets-and-sidewalks": 112,
+   "building-and-permits": 78,
+   "zoning": 191,
+   "housing-and-rentals": 49,
+   "nuisances": 25,
+   "home-business": 3,
+   "business-licenses": 73,
+   "alcohol-and-tobacco": 25,
+   "fire-and-fireworks": 40,
+   "signs": 10,
+   "utilities": 129,
+   "taxes-and-fees": 74,
+   "parks-and-public-property": 34,
+   "public-offenses": 55,
+   "health": 63,
+   "emergencies": 4,
+   "enforcement": 105,
+   "government": 109
+  }
+ }
+}

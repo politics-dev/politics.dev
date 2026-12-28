@@ -1,0 +1,713 @@
+{
+ "us-mo-jefferson-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 569,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "County charter: corporate name, boundaries, powers, defined terms",
+    "first": 4,
+    "last": 4,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "001-charter-definitions.md",
+    "label": "Chapter 1. Charter definitions",
+    "name": "Charter definitions",
+    "about": "Charter powers, defined terms, county executive, registered voters, municipalities",
+    "first": 6,
+    "last": 15,
+    "sections": 7
+   },
+   {
+    "key": "3",
+    "file": "003-county-council.md",
+    "label": "Chapter 3. County council",
+    "name": "County council",
+    "about": "Council general powers, member qualifications, legislative procedures",
+    "first": 17,
+    "last": 26,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "004-county-executive.md",
+    "label": "Chapter 4. County executive",
+    "name": "County executive",
+    "about": "Executive election, executive qualifications, powers and duties",
+    "first": 28,
+    "last": 31,
+    "sections": 4
+   },
+   {
+    "key": "5",
+    "file": "005-county-departments-and-officers.md",
+    "label": "Chapter 5. County departments and officers",
+    "name": "County departments and officers",
+    "about": "Sheriff, assessor, auditor, recorder, prosecutor, medical examiner, public works, parks, code enforcement",
+    "first": 34,
+    "last": 56,
+    "sections": 23
+   },
+   {
+    "key": "6",
+    "file": "006-county-boards-and-commissions.md",
+    "label": "Chapter 6. County boards and commissions",
+    "name": "County boards and commissions",
+    "about": "Public safety commission, code commission, other boards, membership limits",
+    "first": 57,
+    "last": 60,
+    "sections": 4
+   },
+   {
+    "key": "7",
+    "file": "007-county-budget-and-audits.md",
+    "label": "Chapter 7. County budget and audits",
+    "name": "County budget and audits",
+    "about": "Fiscal year, annual budget, capital program, external audits, public records, warrants",
+    "first": 62,
+    "last": 75,
+    "sections": 13
+   },
+   {
+    "key": "8",
+    "file": "008-merit-system.md",
+    "label": "Chapter 8. Merit system",
+    "name": "Merit system",
+    "about": "Merit system principles, exemptions, director duties, merit commissions",
+    "first": 77,
+    "last": 82,
+    "sections": 6
+   },
+   {
+    "key": "9",
+    "file": "009-conflicts-of-interest.md",
+    "label": "Chapter 9. Conflicts of interest",
+    "name": "Conflicts of interest",
+    "about": "Conflict of interest, lobbying rules, executive forfeiture of office",
+    "first": 83,
+    "last": 90,
+    "sections": 7
+   },
+   {
+    "key": "11",
+    "file": "011-charter-amendments.md",
+    "label": "Chapter 11. Charter amendments",
+    "name": "Charter amendments",
+    "about": "Ways to amend or repeal the charter",
+    "first": 92,
+    "last": 96,
+    "sections": 5
+   },
+   {
+    "key": "12",
+    "file": "012-county-elections.md",
+    "label": "Chapter 12. County elections",
+    "name": "County elections",
+    "about": "County clerk as election authority, filing fees, candidate qualifications, vacancies",
+    "first": 98,
+    "last": 104,
+    "sections": 6
+   },
+   {
+    "key": "14",
+    "file": "014-redistricting-commission.md",
+    "label": "Chapter 14. Redistricting commission",
+    "name": "Redistricting commission",
+    "about": "Redistricting commission after each census, council member appointments",
+    "first": 106,
+    "last": 106,
+    "sections": 1
+   },
+   {
+    "key": "15",
+    "file": "015-charter-transition.md",
+    "label": "Chapter 15. Charter transition",
+    "name": "Charter transition",
+    "about": "Transition period, legislative and executive powers, vacancies, employees, ordinance continuity",
+    "first": 108,
+    "last": 113,
+    "sections": 6
+   },
+   {
+    "key": "100",
+    "file": "100-county-employee-policies-1.md",
+    "label": "Chapter 100. County employee policies (part 1 of 3)",
+    "name": "County employee policies",
+    "about": "General county code provisions, severability, general penalty",
+    "part": 1,
+    "parts": 3,
+    "first": 115,
+    "last": 134,
+    "sections": 12
+   },
+   {
+    "key": "100",
+    "file": "100-county-employee-policies-2.md",
+    "label": "Chapter 100. County employee policies (part 2 of 3)",
+    "name": "County employee policies",
+    "about": "Paid holidays and time-off benefit policies",
+    "part": 2,
+    "parts": 3,
+    "first": 135,
+    "last": 137,
+    "sections": 3
+   },
+   {
+    "key": "100",
+    "file": "100-county-employee-policies-3.md",
+    "label": "Chapter 100. County employee policies (part 3 of 3)",
+    "name": "County employee policies",
+    "about": "Workplace violence policy and procedure",
+    "part": 3,
+    "parts": 3,
+    "first": 138,
+    "last": 140,
+    "sections": 3
+   },
+   {
+    "key": "120",
+    "file": "120-pay-plan-and-purchasing.md",
+    "label": "Chapter 120. Pay plan and purchasing",
+    "name": "Pay plan and purchasing",
+    "about": "Pay plan definitions, pay grades, pay ranges, procurement policy and procedures",
+    "first": 141,
+    "last": 147,
+    "sections": 5
+   },
+   {
+    "key": "132",
+    "file": "132-construction-contracts.md",
+    "label": "Chapter 132. Construction contracts",
+    "name": "Construction contracts",
+    "about": "Construction manager-at-risk projects, four articles",
+    "first": 148,
+    "last": 153,
+    "sections": 5
+   },
+   {
+    "key": "140",
+    "file": "140-county-council-subpoenas.md",
+    "label": "Chapter 140. County council subpoenas",
+    "name": "County council subpoenas",
+    "about": "Council investigations, subpoena authority, service, witness testimony",
+    "first": 154,
+    "last": 156,
+    "sections": 3
+   },
+   {
+    "key": "205",
+    "file": "205-trespassing-and-animal-control.md",
+    "label": "Chapter 205. Trespassing and animal control",
+    "name": "Trespassing and animal control",
+    "about": "Trespassing, possession of stolen property, emergency operations plan, animal control",
+    "first": 157,
+    "last": 160,
+    "sections": 4
+   },
+   {
+    "key": "220",
+    "file": "220-fair-housing.md",
+    "label": "Chapter 220. Fair housing",
+    "name": "Fair housing",
+    "about": "Fair housing officer appointment and fair housing resolution",
+    "first": 161,
+    "last": 162,
+    "sections": 2
+   },
+   {
+    "key": "230",
+    "file": "230-county-permits.md",
+    "label": "Chapter 230. County permits",
+    "name": "County permits",
+    "about": "Permit applications, insurance requirements, denials, cost reimbursement, violation penalties",
+    "first": 163,
+    "last": 182,
+    "sections": 17
+   },
+   {
+    "key": "250",
+    "file": "250-solid-waste-disposal.md",
+    "label": "Chapter 250. Solid waste disposal",
+    "name": "Solid waste disposal",
+    "about": "Permit exemptions, disposal area closure, excavation, director powers",
+    "first": 183,
+    "last": 191,
+    "sections": 6
+   },
+   {
+    "key": "300",
+    "file": "300-traffic-rules-and-enforcement.md",
+    "label": "Chapter 300. Traffic rules and enforcement",
+    "name": "Traffic rules and enforcement",
+    "about": "Obeying officers, emergency vehicles, arrests, traffic signs, violations bureau",
+    "first": 192,
+    "last": 204,
+    "sections": 13
+   },
+   {
+    "key": "315",
+    "file": "315-speeding-and-driving-rules.md",
+    "label": "Chapter 315. Speeding and driving rules",
+    "name": "Speeding and driving rules",
+    "about": "Speed limits, school zones, passing, turning, one-way roads, work zones",
+    "first": 205,
+    "last": 217,
+    "sections": 13
+   },
+   {
+    "key": "325",
+    "file": "325-impaired-driving.md",
+    "label": "Chapter 325. Impaired driving",
+    "name": "Impaired driving",
+    "about": "Driving while intoxicated, blood alcohol limits",
+    "first": 220,
+    "last": 222,
+    "sections": 3
+   },
+   {
+    "key": "330",
+    "file": "330-bicycles-scooters-and-skateboards.md",
+    "label": "Chapter 330. Bicycles, scooters and skateboards",
+    "name": "Bicycles, scooters and skateboards",
+    "about": "Riding rules, speed, parking, bicycle lights and equipment",
+    "first": 223,
+    "last": 229,
+    "sections": 7
+   },
+   {
+    "key": "335",
+    "file": "335-pedestrian-rules.md",
+    "label": "Chapter 335. Pedestrian rules",
+    "name": "Pedestrian rules",
+    "about": "Traffic signals, crosswalks, right-of-way, crossing at right angles",
+    "first": 232,
+    "last": 237,
+    "sections": 6
+   },
+   {
+    "key": "340",
+    "file": "340-vehicle-equipment-and-towing.md",
+    "label": "Chapter 340. Vehicle equipment and towing",
+    "name": "Vehicle equipment and towing",
+    "about": "Abandoned vehicles, towing charges, muffler and studded tire rules, child passengers",
+    "first": 238,
+    "last": 252,
+    "sections": 15
+   },
+   {
+    "key": "345",
+    "file": "345-1.md",
+    "label": "Chapter 345 (part 1 of 2)",
+    "name": "",
+    "about": "Passenger limits, littering, funeral processions, unauthorized signs, Festus road district, subdivision names",
+    "part": 1,
+    "parts": 2,
+    "first": 253,
+    "last": 284,
+    "sections": 31
+   },
+   {
+    "key": "345",
+    "file": "345-2.md",
+    "label": "Chapter 345 (part 2 of 2)",
+    "name": "",
+    "about": "Subdivision and development names, such as Honeystone, Ivy Trails, Liberty Ridge",
+    "part": 2,
+    "parts": 2,
+    "first": 285,
+    "last": 336,
+    "sections": 41
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-1.md",
+    "label": "Chapter 400. Zoning (part 1 of 9)",
+    "name": "Zoning",
+    "about": "Zoning definitions, prohibitions, fees, prior regulations, severability",
+    "part": 1,
+    "parts": 9,
+    "first": 337,
+    "last": 366,
+    "sections": 27
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-2.md",
+    "label": "Chapter 400. Zoning (part 2 of 9)",
+    "name": "Zoning",
+    "about": "Conditional use permits, master plan conformance, RA-5 rural district, performance standards",
+    "part": 2,
+    "parts": 9,
+    "first": 367,
+    "last": 407,
+    "sections": 31
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-3.md",
+    "label": "Chapter 400. Zoning (part 3 of 9)",
+    "name": "Zoning",
+    "about": "Height and area rules, division lists, authority and jurisdiction",
+    "part": 3,
+    "parts": 9,
+    "first": 409,
+    "last": 413,
+    "sections": 5
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-4.md",
+    "label": "Chapter 400. Zoning (part 4 of 9)",
+    "name": "Zoning",
+    "about": "Signs, sexually oriented business exteriors, zoning permits, historic landmark nominations",
+    "part": 4,
+    "parts": 9,
+    "first": 414,
+    "last": 422,
+    "sections": 8
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-5.md",
+    "label": "Chapter 400. Zoning (part 5 of 9)",
+    "name": "Zoning",
+    "about": "Design guidelines, street design, parking standards, lighting, driveways, pavement",
+    "part": 5,
+    "parts": 9,
+    "first": 423,
+    "last": 451,
+    "sections": 27
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-6.md",
+    "label": "Chapter 400. Zoning (part 6 of 9)",
+    "name": "Zoning",
+    "about": "Bed and breakfasts, special events, restrooms, parking and accessible spaces",
+    "part": 6,
+    "parts": 9,
+    "first": 453,
+    "last": 471,
+    "sections": 17
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-7.md",
+    "label": "Chapter 400. Zoning (part 7 of 9)",
+    "name": "Zoning",
+    "about": "Restricted vehicles, sign exemptions, variances, nonconforming uses, appeals, vested rights",
+    "part": 7,
+    "parts": 9,
+    "first": 472,
+    "last": 494,
+    "sections": 20
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-8.md",
+    "label": "Chapter 400. Zoning (part 8 of 9)",
+    "name": "Zoning",
+    "about": "Lot lines, plats, condominium plats, addresses, site development plans",
+    "part": 8,
+    "parts": 9,
+    "first": 495,
+    "last": 509,
+    "sections": 14
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-9.md",
+    "label": "Chapter 400. Zoning (part 9 of 9)",
+    "name": "Zoning",
+    "about": "Subdivision access requirements and division lists",
+    "part": 9,
+    "parts": 9,
+    "first": 511,
+    "last": 519,
+    "sections": 7
+   },
+   {
+    "key": "405",
+    "file": "405.md",
+    "label": "Chapter 405",
+    "name": "",
+    "about": "Statement of purpose, general provisions, definitions, 2025 ordinance",
+    "first": 520,
+    "last": 530,
+    "sections": 4
+   },
+   {
+    "key": "500",
+    "file": "500-building-and-electrical-codes-1.md",
+    "label": "Chapter 500. Building and electrical codes (part 1 of 3)",
+    "name": "Building and electrical codes",
+    "about": "Fee refunds, service utilities, article headings",
+    "part": 1,
+    "parts": 3,
+    "first": 531,
+    "last": 532,
+    "sections": 2
+   },
+   {
+    "key": "500",
+    "file": "500-building-and-electrical-codes-2.md",
+    "label": "Chapter 500. Building and electrical codes (part 2 of 3)",
+    "name": "Building and electrical codes",
+    "about": "International Building Code 2015 amendments, additions, deletions and changes",
+    "part": 2,
+    "parts": 3,
+    "first": 533,
+    "last": 534,
+    "sections": 2
+   },
+   {
+    "key": "500",
+    "file": "500-building-and-electrical-codes-3.md",
+    "label": "Chapter 500. Building and electrical codes (part 3 of 3)",
+    "name": "Building and electrical codes",
+    "about": "Electrical code permits, repairs, defective wiring, inspections, vacating structures",
+    "part": 3,
+    "parts": 3,
+    "first": 535,
+    "last": 571,
+    "sections": 32
+   },
+   {
+    "key": "505",
+    "file": "505-stormwater-and-erosion-control-1.md",
+    "label": "Chapter 505. Stormwater and erosion control (part 1 of 2)",
+    "name": "Stormwater and erosion control",
+    "about": "County inspections, violations, ownership transfer, design criteria, design storms",
+    "part": 1,
+    "parts": 2,
+    "first": 572,
+    "last": 583,
+    "sections": 11
+   },
+   {
+    "key": "505",
+    "file": "505-stormwater-and-erosion-control-2.md",
+    "label": "Chapter 505. Stormwater and erosion control (part 2 of 2)",
+    "name": "Stormwater and erosion control",
+    "about": "Seeding, sodding, silt fences, sediment basins, check dams, culverts, washdown stations",
+    "part": 2,
+    "parts": 2,
+    "first": 585,
+    "last": 631,
+    "sections": 40
+   },
+   {
+    "key": "515",
+    "file": "515.md",
+    "label": "Chapter 515",
+    "name": "",
+    "about": "Design standards, regulations, inspections, six articles, 2024 ordinance",
+    "first": 632,
+    "last": 647,
+    "sections": 10
+   },
+   {
+    "key": "705",
+    "file": "705-on-site-sewage-systems-1.md",
+    "label": "Chapter 705. On-site sewage systems (part 1 of 3)",
+    "name": "On-site sewage systems",
+    "about": "General rules, code official duties, variances, definitions, soil borings, slope",
+    "part": 1,
+    "parts": 3,
+    "first": 657,
+    "last": 668,
+    "sections": 12
+   },
+   {
+    "key": "705",
+    "file": "705-on-site-sewage-systems-2.md",
+    "label": "Chapter 705. On-site sewage systems (part 2 of 3)",
+    "name": "On-site sewage systems",
+    "about": "Sewage tanks, absorption systems, setbacks, identification, performance requirements",
+    "part": 2,
+    "parts": 3,
+    "first": 669,
+    "last": 675,
+    "sections": 7
+   },
+   {
+    "key": "705",
+    "file": "705-on-site-sewage-systems-3.md",
+    "label": "Chapter 705. On-site sewage systems (part 3 of 3)",
+    "name": "On-site sewage systems",
+    "about": "Absorption trenches, site evaluation, experimental systems, permit applications",
+    "part": 3,
+    "parts": 3,
+    "first": 676,
+    "last": 686,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front yards: 4 feet max in R-40, R-20, R-10 and R-7 zones; 8 feet in RA-5 and LR-2 if two-thirds open. Rear and side fences may reach 8 feet.",
+    "sections": [
+     451
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "Division 3",
+      "file": "400-zoning-5.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Barking dog: violation if audible past the property line over 15 minutes at night, 30 by day, or 6+ times in 10 days. Needs complaints from two properties.",
+    "sections": [
+     156
+    ],
+    "cites": [
+     {
+      "n": 156,
+      "name": "Chapter 205",
+      "file": "140-county-council-subpoenas.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An animal that bites, attacks or injures a person or pet, or shows high aggression seen by an Animal Control Officer, may be declared potentially dangerous or dangerous.",
+    "sections": [
+     160
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "Animal control",
+      "file": "205-trespassing-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "In NC-1 zones, a bed and breakfast homestay may have up to three guest rooms, and no guest may stay over 14 consecutive days. Each is reviewed for fit with the neighborhood.",
+    "sections": [
+     456
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 400.3490",
+      "file": "400-zoning-6.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Code Official may declare a building unsafe; no one may keep occupying it afterward. If not fixed, it may get a violation notice or a dangerous-building declaration.",
+    "sections": [
+     532
+    ],
+    "cites": [
+     {
+      "n": 532,
+      "name": "§ 500.270",
+      "file": "500-building-and-electrical-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $1,000, up to one year in County Jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     117
+    ],
+    "cites": [
+     {
+      "n": 117,
+      "name": "§ 100.030",
+      "file": "100-county-employee-policies-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In county parks, camping is only allowed at designated camping facilities and authorized areas, with a permit and fee.",
+    "sections": [
+     169
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "Article iii",
+      "file": "230-county-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "grass-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "door-to-door",
+   "curfew",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "Building code: the International Building Code 2015, with county changes, is adopted by reference (§ 500.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 5,
+   "yards-and-weeds": 11,
+   "fences": 2,
+   "noise": 3,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 21,
+   "traffic": 127,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 63,
+   "zoning": 154,
+   "housing-and-rentals": 5,
+   "nuisances": 11,
+   "home-business": 2,
+   "business-licenses": 9,
+   "alcohol-and-tobacco": 4,
+   "fire-and-fireworks": 1,
+   "signs": 9,
+   "utilities": 97,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 14,
+   "public-offenses": 7,
+   "health": 13,
+   "emergencies": 10,
+   "enforcement": 36,
+   "government": 141
+  }
+ }
+}

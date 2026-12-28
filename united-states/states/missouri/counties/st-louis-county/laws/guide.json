@@ -1,0 +1,2079 @@
+{
+ "us-mo-st-louis-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 709,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "Charter preamble, county council, executive, departments, planning",
+    "part": 1,
+    "parts": 2,
+    "first": 137,
+    "last": 148,
+    "sections": 10
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Police, revenue, counselor, prosecutor, budget, merit system, recall, campaign finance",
+    "part": 2,
+    "parts": 2,
+    "first": 149,
+    "last": 168,
+    "sections": 19
+   },
+   {
+    "key": "101",
+    "file": "101-county-records.md",
+    "label": "Chapter 101. County records",
+    "name": "County records",
+    "about": "Records definitions, records management committee, photostatic reproduction",
+    "first": 172,
+    "last": 175,
+    "sections": 4
+   },
+   {
+    "key": "102",
+    "file": "102-county-council.md",
+    "label": "Chapter 102. County council",
+    "name": "County council",
+    "about": "Council meetings, committees, election and council districts, offices",
+    "first": 177,
+    "last": 181,
+    "sections": 5
+   },
+   {
+    "key": "104",
+    "file": "104.md",
+    "label": "Chapter 104",
+    "name": "",
+    "about": "Repealed sections formerly on vacancies in office",
+    "first": 182,
+    "last": 182,
+    "sections": 1
+   },
+   {
+    "key": "105",
+    "file": "105-county-municipal-court.md",
+    "label": "Chapter 105. County municipal court",
+    "name": "County municipal court",
+    "about": "Court establishment, administrator, organization, judges, compensation",
+    "first": 184,
+    "last": 187,
+    "sections": 4
+   },
+   {
+    "key": "106",
+    "file": "106-initiative-and-recall.md",
+    "label": "Chapter 106. Initiative and recall",
+    "name": "Initiative and recall",
+    "about": "Initiative and referendum petitions, recall petitions, ballots, election procedures",
+    "first": 189,
+    "last": 202,
+    "sections": 14
+   },
+   {
+    "key": "107",
+    "file": "107-county-purchasing.md",
+    "label": "Chapter 107. County purchasing",
+    "name": "County purchasing",
+    "about": "Vendor disqualification, sealed bidding, cooperative purchasing, procurement rules",
+    "first": 205,
+    "last": 212,
+    "sections": 8
+   },
+   {
+    "key": "108",
+    "file": "108-business-development-office.md",
+    "label": "Chapter 108. Business development office",
+    "name": "Business development office",
+    "about": "Business and industrial development division, director qualifications, duties",
+    "first": 215,
+    "last": 217,
+    "sections": 3
+   },
+   {
+    "key": "109",
+    "file": "109-information-technology-department.md",
+    "label": "Chapter 109. Information technology department",
+    "name": "Information technology department",
+    "about": "IT department duties, DAS technology agreements, 311 call redirection, law division",
+    "first": 219,
+    "last": 223,
+    "sections": 5
+   },
+   {
+    "key": "111",
+    "file": "111-judicial-administration.md",
+    "label": "Chapter 111. Judicial administration",
+    "name": "Judicial administration",
+    "about": "Judicial administration director, juror pay, family services and justice fund",
+    "first": 225,
+    "last": 229,
+    "sections": 5
+   },
+   {
+    "key": "112",
+    "file": "112-security-department.md",
+    "label": "Chapter 112. Security department",
+    "name": "Security department",
+    "about": "Security department creation, functions, director powers and duties",
+    "first": 231,
+    "last": 234,
+    "sections": 4
+   },
+   {
+    "key": "113",
+    "file": "113.md",
+    "label": "Chapter 113",
+    "name": "",
+    "about": "Definitions of terms used in this chapter",
+    "first": 236,
+    "last": 236,
+    "sections": 1
+   },
+   {
+    "key": "114",
+    "file": "114-open-meetings-and-records.md",
+    "label": "Chapter 114. Open meetings and records",
+    "name": "Open meetings and records",
+    "about": "Sunshine law policy, open public meetings, records and votes, exceptions",
+    "first": 238,
+    "last": 239,
+    "sections": 2
+   },
+   {
+    "key": "115",
+    "file": "115-land-bank.md",
+    "label": "Chapter 115. Land bank",
+    "name": "Land bank",
+    "about": "Land bank creation, purpose, governing board, Land Bank Act",
+    "first": 241,
+    "last": 243,
+    "sections": 3
+   },
+   {
+    "key": "116",
+    "file": "116-personnel-and-program-codes.md",
+    "label": "Chapter 116. Personnel and program codes",
+    "name": "Personnel and program codes",
+    "about": "Program and project codes, reporting, personnel classes, conflicts of interest",
+    "first": 245,
+    "last": 257,
+    "sections": 8
+   },
+   {
+    "key": "204",
+    "file": "204-county-retirement-plan-1.md",
+    "label": "Chapter 204. County retirement plan (part 1 of 2)",
+    "name": "County retirement plan",
+    "about": "Retirement plans, definitions, post-retirement increases, early retirement benefits",
+    "part": 1,
+    "parts": 2,
+    "first": 259,
+    "last": 262,
+    "sections": 4
+   },
+   {
+    "key": "204",
+    "file": "204-county-retirement-plan-2.md",
+    "label": "Chapter 204. County retirement plan (part 2 of 2)",
+    "name": "County retirement plan",
+    "about": "Benefit options for married participants, general provisions",
+    "part": 2,
+    "parts": 2,
+    "first": 263,
+    "last": 264,
+    "sections": 2
+   },
+   {
+    "key": "302",
+    "file": "302-emergency-and-health-funds.md",
+    "label": "Chapter 302. Emergency and health funds",
+    "name": "Emergency and health funds",
+    "about": "Emergency fund transfers, mental health grants, public health research fund",
+    "first": 266,
+    "last": 268,
+    "sections": 3
+   },
+   {
+    "key": "303",
+    "file": "303-county-money-handling.md",
+    "label": "Chapter 303. County money handling",
+    "name": "County money handling",
+    "about": "Receipts, deposits, disbursement procedure, dormant fund transfers",
+    "first": 270,
+    "last": 272,
+    "sections": 3
+   },
+   {
+    "key": "304",
+    "file": "304-tax-anticipation-borrowing.md",
+    "label": "Chapter 304. Tax anticipation borrowing",
+    "name": "Tax anticipation borrowing",
+    "about": "Tax anticipation warrants, interest rates, interfund borrowing, ad valorem taxes",
+    "first": 274,
+    "last": 288,
+    "sections": 15
+   },
+   {
+    "key": "501",
+    "file": "501-real-estate-sales-and-taxes.md",
+    "label": "Chapter 501. Real estate sales and taxes",
+    "name": "Real estate sales and taxes",
+    "about": "Officer duties, property sale value certificates, levy and collection of taxes",
+    "first": 289,
+    "last": 294,
+    "sections": 6
+   },
+   {
+    "key": "502",
+    "file": "502-hotel-and-motel-tax.md",
+    "label": "Chapter 502. Hotel and motel tax",
+    "name": "Hotel and motel tax",
+    "about": "Liens for unpaid tax, penalties, quarterly installments, credit card payments",
+    "first": 295,
+    "last": 298,
+    "sections": 4
+   },
+   {
+    "key": "503",
+    "file": "503-boards-of-equalization.md",
+    "label": "Chapter 503. Boards of equalization",
+    "name": "Boards of equalization",
+    "about": "Equalization board meetings, staffing, duties, member appointments",
+    "first": 300,
+    "last": 304,
+    "sections": 5
+   },
+   {
+    "key": "505",
+    "file": "505-revenue-department.md",
+    "label": "Chapter 505. Revenue department",
+    "name": "Revenue department",
+    "about": "Revenue department divisions, abandoned property claims, assessor duties, hospitals",
+    "first": 306,
+    "last": 311,
+    "sections": 6
+   },
+   {
+    "key": "602",
+    "file": "602-health-department.md",
+    "label": "Chapter 602. Health department",
+    "name": "Health department",
+    "about": "Health department divisions, director's authority, powers and duties",
+    "first": 313,
+    "last": 314,
+    "sections": 2
+   },
+   {
+    "key": "603",
+    "file": "603-health-department-contracts.md",
+    "label": "Chapter 603. Health department contracts",
+    "name": "Health department contracts",
+    "about": "Contracting authority, definitions, annual contract reports",
+    "first": 316,
+    "last": 318,
+    "sections": 3
+   },
+   {
+    "key": "604",
+    "file": "604-indoor-clean-air.md",
+    "label": "Chapter 604. Indoor clean air",
+    "name": "Indoor clean air",
+    "about": "Indoor clean air code, contracting authority, public welfare department, definitions",
+    "first": 320,
+    "last": 325,
+    "sections": 5
+   },
+   {
+    "key": "607",
+    "file": "607-solid-waste-collection-1.md",
+    "label": "Chapter 607. Solid waste collection (part 1 of 4)",
+    "name": "Solid waste collection",
+    "about": "Waste container placement, bulky waste, demolition and construction waste",
+    "part": 1,
+    "parts": 4,
+    "first": 326,
+    "last": 327,
+    "sections": 2
+   },
+   {
+    "key": "607",
+    "file": "607-solid-waste-collection-2.md",
+    "label": "Chapter 607. Solid waste collection (part 2 of 4)",
+    "name": "Solid waste collection",
+    "about": "Required collection agreements, licensed haulers, waste to be collected",
+    "part": 2,
+    "parts": 4,
+    "first": 329,
+    "last": 329,
+    "sections": 1
+   },
+   {
+    "key": "607",
+    "file": "607-solid-waste-collection-3.md",
+    "label": "Chapter 607. Solid waste collection (part 3 of 4)",
+    "name": "Solid waste collection",
+    "about": "Trash pickup frequency, weekly residential and commercial collection",
+    "part": 3,
+    "parts": 4,
+    "first": 330,
+    "last": 330,
+    "sections": 1
+   },
+   {
+    "key": "607",
+    "file": "607-solid-waste-collection-4.md",
+    "label": "Chapter 607. Solid waste collection (part 4 of 4)",
+    "name": "Solid waste collection",
+    "about": "Nonsewered sanitation systems, construction, servicing, special event permits, waste removal",
+    "part": 4,
+    "parts": 4,
+    "first": 332,
+    "last": 333,
+    "sections": 2
+   },
+   {
+    "key": "609",
+    "file": "609-nonsewered-sanitation-licenses.md",
+    "label": "Chapter 609. Nonsewered sanitation licenses",
+    "name": "Nonsewered sanitation licenses",
+    "about": "Waste removal, provider licenses, permit revocation, penalties",
+    "first": 334,
+    "last": 340,
+    "sections": 7
+   },
+   {
+    "key": "610",
+    "file": "610-sewer-connections.md",
+    "label": "Chapter 610. Sewer connections",
+    "name": "Sewer connections",
+    "about": "Sewer connection requirement, sewage treatment plant permits, nuisance disposal, penalties",
+    "first": 341,
+    "last": 347,
+    "sections": 7
+   },
+   {
+    "key": "613",
+    "file": "613.md",
+    "label": "Chapter 613",
+    "name": "",
+    "about": "Kratom regulation, labeling and signage, housing standards, milk regulations",
+    "first": 349,
+    "last": 355,
+    "sections": 7
+   },
+   {
+    "key": "614",
+    "file": "614-milk-and-dairy-rules.md",
+    "label": "Chapter 614. Milk and dairy rules",
+    "name": "Milk and dairy rules",
+    "about": "Milk examination, sales, delivery containers, dairy farms, personnel health",
+    "first": 356,
+    "last": 362,
+    "sections": 7
+   },
+   {
+    "key": "615",
+    "file": "615.md",
+    "label": "Chapter 615",
+    "name": "",
+    "about": "Water quality and supply, treatment standards, weed control, burial plans",
+    "first": 364,
+    "last": 372,
+    "sections": 8
+   },
+   {
+    "key": "621",
+    "file": "621.md",
+    "label": "Chapter 621",
+    "name": "",
+    "about": "Tattoo and body piercing establishments, frozen dessert code, permits, premises, equipment",
+    "first": 374,
+    "last": 380,
+    "sections": 7
+   },
+   {
+    "key": "622",
+    "file": "622-frozen-dessert-plants.md",
+    "label": "Chapter 622. Frozen dessert plants",
+    "name": "Frozen dessert plants",
+    "about": "Plant inspections, sampling, testing, sanitation, permit suspension, plan review",
+    "first": 381,
+    "last": 391,
+    "sections": 11
+   },
+   {
+    "key": "623",
+    "file": "623-pesticide-restrictions.md",
+    "label": "Chapter 623. Pesticide restrictions",
+    "name": "Pesticide restrictions",
+    "about": "Pesticide sales, possession and use bans, variances, experimental farms, penalties",
+    "first": 393,
+    "last": 401,
+    "sections": 9
+   },
+   {
+    "key": "625",
+    "file": "625-noise-control.md",
+    "label": "Chapter 625. Noise control",
+    "name": "Noise control",
+    "about": "Permissible noise levels, vibration standards, variances, violation notices",
+    "first": 402,
+    "last": 410,
+    "sections": 8
+   },
+   {
+    "key": "626",
+    "file": "626-massage-establishments.md",
+    "label": "Chapter 626. Massage establishments",
+    "name": "Massage establishments",
+    "about": "Alcohol and sexual conduct bans, inspections, permit transfers, hours, penalties",
+    "first": 411,
+    "last": 419,
+    "sections": 8
+   },
+   {
+    "key": "628",
+    "file": "628-lead-poisoning-screening.md",
+    "label": "Chapter 628. Lead poisoning screening",
+    "name": "Lead poisoning screening",
+    "about": "Screening children for lead poisoning, reporting, inspections",
+    "first": 420,
+    "last": 424,
+    "sections": 5
+   },
+   {
+    "key": "629",
+    "file": "629-nondomestic-animal-licenses.md",
+    "label": "Chapter 629. Nondomestic animal licenses",
+    "name": "Nondomestic animal licenses",
+    "about": "Exemptions, license revocation, license transfers, nondomestic animals at large",
+    "first": 425,
+    "last": 428,
+    "sections": 4
+   },
+   {
+    "key": "630",
+    "file": "630-police-department.md",
+    "label": "Chapter 630. Police department",
+    "name": "Police department",
+    "about": "Department creation, director, discrimination ban, minimum police standards",
+    "first": 430,
+    "last": 435,
+    "sections": 6
+   },
+   {
+    "key": "702",
+    "file": "702-emergency-management.md",
+    "label": "Chapter 702. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management office, supervisor qualifications and duties",
+    "first": 437,
+    "last": 440,
+    "sections": 4
+   },
+   {
+    "key": "704",
+    "file": "704.md",
+    "label": "Chapter 704",
+    "name": "",
+    "about": "Commission establishment, powers and duties, personnel and expenses",
+    "first": 442,
+    "last": 445,
+    "sections": 4
+   },
+   {
+    "key": "705",
+    "file": "705-juvenile-curfew.md",
+    "label": "Chapter 705. Juvenile curfew",
+    "name": "Juvenile curfew",
+    "about": "Minor curfew hours, parent duties, police duties, penalties",
+    "first": 447,
+    "last": 450,
+    "sections": 4
+   },
+   {
+    "key": "707",
+    "file": "707.md",
+    "label": "Chapter 707",
+    "name": "",
+    "about": "Prohibitions where accessible to children, penalties",
+    "first": 452,
+    "last": 454,
+    "sections": 3
+   },
+   {
+    "key": "709",
+    "file": "709-plastic-bags.md",
+    "label": "Chapter 709. Plastic bags",
+    "name": "Plastic bags",
+    "about": "Plastic bag definition, printed warnings on bags, penalties",
+    "first": 456,
+    "last": 458,
+    "sections": 3
+   },
+   {
+    "key": "710",
+    "file": "710-posting-notices-on-sidewalks.md",
+    "label": "Chapter 710. Posting notices on sidewalks",
+    "name": "Posting notices on sidewalks",
+    "about": "Bans on affixing notices, bills, posters to sidewalks, curbs, penalties",
+    "first": 460,
+    "last": 463,
+    "sections": 4
+   },
+   {
+    "key": "711",
+    "file": "711-explosives-transportation.md",
+    "label": "Chapter 711. Explosives transportation",
+    "name": "Explosives transportation",
+    "about": "Transport vehicle requirements, explosives storage distance table",
+    "first": 464,
+    "last": 467,
+    "sections": 4
+   },
+   {
+    "key": "714",
+    "file": "714-human-relations-commission.md",
+    "label": "Chapter 714. Human relations commission",
+    "name": "Human relations commission",
+    "about": "Commission establishment, meetings, procedures, functions and duties",
+    "first": 469,
+    "last": 471,
+    "sections": 3
+   },
+   {
+    "key": "715",
+    "file": "715-sidewalk-districts.md",
+    "label": "Chapter 715. Sidewalk districts",
+    "name": "Sidewalk districts",
+    "about": "Sidewalk district organization, purpose, location, petition or resolution",
+    "first": 473,
+    "last": 476,
+    "sections": 4
+   },
+   {
+    "key": "717",
+    "file": "717-human-relations-code.md",
+    "label": "Chapter 717. Human relations code",
+    "name": "Human relations code",
+    "about": "Definitions for commission, chair and dwelling terms",
+    "first": 478,
+    "last": 478,
+    "sections": 1
+   },
+   {
+    "key": "718",
+    "file": "718-human-relations-code.md",
+    "label": "Chapter 718. Human relations code",
+    "name": "Human relations code",
+    "about": "Discriminatory practices ban, definitions, subchapter a general provisions",
+    "first": 480,
+    "last": 487,
+    "sections": 7
+   },
+   {
+    "key": "724",
+    "file": "724-county-contracts-and-leases.md",
+    "label": "Chapter 724. County contracts and leases",
+    "name": "County contracts and leases",
+    "about": "Professional services contracts, leases, emergency communications commission",
+    "first": 489,
+    "last": 491,
+    "sections": 3
+   },
+   {
+    "key": "726",
+    "file": "726.md",
+    "label": "Chapter 726",
+    "name": "",
+    "about": "Citation, scope, construction and definitions",
+    "first": 493,
+    "last": 494,
+    "sections": 2
+   },
+   {
+    "key": "727",
+    "file": "727-mortgage-foreclosure.md",
+    "label": "Chapter 727. Mortgage foreclosure",
+    "name": "Mortgage foreclosure",
+    "about": "Mortgage foreclosure intervention code, scope, definitions",
+    "first": 496,
+    "last": 497,
+    "sections": 2
+   },
+   {
+    "key": "801",
+    "file": "801-alcoholic-beverages.md",
+    "label": "Chapter 801. Alcoholic beverages",
+    "name": "Alcoholic beverages",
+    "about": "Alcoholic beverage code citation, scope, definitions",
+    "first": 499,
+    "last": 502,
+    "sections": 4
+   },
+   {
+    "key": "803",
+    "file": "803-amusement-license-tax.md",
+    "label": "Chapter 803. Amusement license tax",
+    "name": "Amusement license tax",
+    "about": "License taxes on theaters, shows, performances, amusement devices",
+    "first": 504,
+    "last": 504,
+    "sections": 1
+   },
+   {
+    "key": "804",
+    "file": "804-solicitation-rules.md",
+    "label": "Chapter 804. Solicitation rules",
+    "name": "Solicitation rules",
+    "about": "Solicitation hours, manner, definitions, scope",
+    "first": 506,
+    "last": 509,
+    "sections": 4
+   },
+   {
+    "key": "805",
+    "file": "805-trailer-camps.md",
+    "label": "Chapter 805. Trailer camps",
+    "name": "Trailer camps",
+    "about": "Trailer camp locations, occupant registers, inspections, licenses, penalties",
+    "first": 511,
+    "last": 520,
+    "sections": 10
+   },
+   {
+    "key": "806",
+    "file": "806-taxicabs.md",
+    "label": "Chapter 806. Taxicabs",
+    "name": "Taxicabs",
+    "about": "Taxicab definitions, commission code, penalties",
+    "first": 522,
+    "last": 525,
+    "sections": 4
+   },
+   {
+    "key": "807",
+    "file": "807-food-safety-rules.md",
+    "label": "Chapter 807. Food safety rules",
+    "name": "Food safety rules",
+    "about": "Food protection, preparation and storage, sanitizing, plan review, inspection reports",
+    "first": 526,
+    "last": 532,
+    "sections": 7
+   },
+   {
+    "key": "808",
+    "file": "808-public-water-recreation.md",
+    "label": "Chapter 808. Public water recreation",
+    "name": "Public water recreation",
+    "about": "Public water recreation facilities code, scope, definitions",
+    "first": 534,
+    "last": 535,
+    "sections": 2
+   },
+   {
+    "key": "809",
+    "file": "809-drilling-permits.md",
+    "label": "Chapter 809. Drilling permits",
+    "name": "Drilling permits",
+    "about": "Drilling permit requirements, applications, definitions",
+    "first": 537,
+    "last": 540,
+    "sections": 4
+   },
+   {
+    "key": "811",
+    "file": "811-park-concessions-and-vendors.md",
+    "label": "Chapter 811. Park concessions and vendors",
+    "name": "Park concessions and vendors",
+    "about": "Park concessions, recreational services, street vendors",
+    "first": 542,
+    "last": 544,
+    "sections": 3
+   },
+   {
+    "key": "813",
+    "file": "813-1.md",
+    "label": "Chapter 813 (part 1 of 3)",
+    "name": "",
+    "about": "Statement required, exemptions, insurance requirements, miscellaneous regulations",
+    "part": 1,
+    "parts": 3,
+    "first": 545,
+    "last": 549,
+    "sections": 5
+   },
+   {
+    "key": "813",
+    "file": "813-2.md",
+    "label": "Chapter 813 (part 2 of 3)",
+    "name": "",
+    "about": "Port authority creation, district boundaries, commissioner qualifications, conflicts",
+    "part": 2,
+    "parts": 3,
+    "first": 550,
+    "last": 550,
+    "sections": 1
+   },
+   {
+    "key": "813",
+    "file": "813-3.md",
+    "label": "Chapter 813 (part 3 of 3)",
+    "name": "",
+    "about": "Cable television franchise code, short title, scope, definitions",
+    "part": 3,
+    "parts": 3,
+    "first": 551,
+    "last": 553,
+    "sections": 2
+   },
+   {
+    "key": "820",
+    "file": "820-gambling-boats.md",
+    "label": "Chapter 820. Gambling boats",
+    "name": "Gambling boats",
+    "about": "Excursion gambling boat approval, port authority review, definitions",
+    "first": 556,
+    "last": 559,
+    "sections": 4
+   },
+   {
+    "key": "821",
+    "file": "821-stretcher-van-licenses.md",
+    "label": "Chapter 821. Stretcher van licenses",
+    "name": "Stretcher van licenses",
+    "about": "Prohibited acts, license applications, definitions, stretcher vans",
+    "first": 561,
+    "last": 565,
+    "sections": 5
+   },
+   {
+    "key": "823",
+    "file": "823.md",
+    "label": "Chapter 823",
+    "name": "",
+    "about": "License requirement, applications, council recommendation, suspension, revocation, appeals",
+    "first": 567,
+    "last": 575,
+    "sections": 9
+   },
+   {
+    "key": "824",
+    "file": "824.md",
+    "label": "Chapter 824",
+    "name": "",
+    "about": "Hours of operation, database requirements, definitions, short title",
+    "first": 577,
+    "last": 580,
+    "sections": 4
+   },
+   {
+    "key": "825",
+    "file": "825-rental-property-licenses.md",
+    "label": "Chapter 825. Rental property licenses",
+    "name": "Rental property licenses",
+    "about": "Residential rental licenses, applications, exemptions, penalties, property maintenance",
+    "first": 582,
+    "last": 594,
+    "sections": 6
+   },
+   {
+    "key": "1002",
+    "file": "1002-1.md",
+    "label": "Chapter 1002 (part 1 of 6)",
+    "name": "",
+    "about": "Highway bond issue projects, consulting engineer duties",
+    "part": 1,
+    "parts": 6,
+    "first": 596,
+    "last": 597,
+    "sections": 2
+   },
+   {
+    "key": "1002",
+    "file": "1002-2.md",
+    "label": "Chapter 1002 (part 2 of 6)",
+    "name": "",
+    "about": "Right-of-way engineer consultant duties for highway bond projects",
+    "part": 2,
+    "parts": 6,
+    "first": 598,
+    "last": 598,
+    "sections": 1
+   },
+   {
+    "key": "1002",
+    "file": "1002-3.md",
+    "label": "Chapter 1002 (part 3 of 6)",
+    "name": "",
+    "about": "Zoning miscellaneous rules, business permits, group homes, density development, signs",
+    "part": 3,
+    "parts": 6,
+    "first": 600,
+    "last": 600,
+    "sections": 1
+   },
+   {
+    "key": "1002",
+    "file": "1002-4.md",
+    "label": "Chapter 1002 (part 4 of 6)",
+    "name": "",
+    "about": "C-6 office and research district regulations, scope",
+    "part": 4,
+    "parts": 6,
+    "first": 601,
+    "last": 601,
+    "sections": 1
+   },
+   {
+    "key": "1002",
+    "file": "1002-5.md",
+    "label": "Chapter 1002 (part 5 of 6)",
+    "name": "",
+    "about": "Permitted land uses in the C-6 office district",
+    "part": 5,
+    "parts": 6,
+    "first": 602,
+    "last": 602,
+    "sections": 1
+   },
+   {
+    "key": "1002",
+    "file": "1002-6.md",
+    "label": "Chapter 1002 (part 6 of 6)",
+    "name": "",
+    "about": "Conditional use permits issued by the commission",
+    "part": 6,
+    "parts": 6,
+    "first": 603,
+    "last": 603,
+    "sections": 1
+   },
+   {
+    "key": "1003",
+    "file": "1003-sign-regulations-1.md",
+    "label": "Chapter 1003. Sign regulations (part 1 of 3)",
+    "name": "Sign regulations",
+    "about": "Group home area rules, general sign rules, freestanding signs",
+    "part": 1,
+    "parts": 3,
+    "first": 604,
+    "last": 607,
+    "sections": 4
+   },
+   {
+    "key": "1003",
+    "file": "1003-sign-regulations-2.md",
+    "label": "Chapter 1003. Sign regulations (part 2 of 3)",
+    "name": "Sign regulations",
+    "about": "Advertising sign rules and permitted districts",
+    "part": 2,
+    "parts": 3,
+    "first": 608,
+    "last": 608,
+    "sections": 1
+   },
+   {
+    "key": "1003",
+    "file": "1003-sign-regulations-3.md",
+    "label": "Chapter 1003. Sign regulations (part 3 of 3)",
+    "name": "Sign regulations",
+    "about": "Supplementary sign rules, cross-references to general sign rules",
+    "part": 3,
+    "parts": 3,
+    "first": 609,
+    "last": 609,
+    "sections": 1
+   },
+   {
+    "key": "1004",
+    "file": "1004-subdivisions-and-planning-1.md",
+    "label": "Chapter 1004. Subdivisions and planning (part 1 of 3)",
+    "name": "Subdivisions and planning",
+    "about": "Commission members, terms, procedure, subpoenas, minutes, jurisdiction",
+    "part": 1,
+    "parts": 3,
+    "first": 611,
+    "last": 617,
+    "sections": 7
+   },
+   {
+    "key": "1004",
+    "file": "1004-subdivisions-and-planning-2.md",
+    "label": "Chapter 1004. Subdivisions and planning (part 2 of 3)",
+    "name": "Subdivisions and planning",
+    "about": "Subdivision plats, street names, easements, test borings, grading, improvements",
+    "part": 2,
+    "parts": 3,
+    "first": 618,
+    "last": 618,
+    "sections": 1
+   },
+   {
+    "key": "1004",
+    "file": "1004-subdivisions-and-planning-3.md",
+    "label": "Chapter 1004. Subdivisions and planning (part 3 of 3)",
+    "name": "Subdivisions and planning",
+    "about": "Nonresidential street design, sand and gravel extraction, historic buildings",
+    "part": 3,
+    "parts": 3,
+    "first": 619,
+    "last": 621,
+    "sections": 3
+   },
+   {
+    "key": "1008",
+    "file": "1008-code-enforcement-fees.md",
+    "label": "Chapter 1008. Code enforcement fees",
+    "name": "Code enforcement fees",
+    "about": "Findings of fact, statement of purpose, code enforcement fee schedules",
+    "first": 623,
+    "last": 626,
+    "sections": 4
+   },
+   {
+    "key": "1100",
+    "file": "1100-electrical-code.md",
+    "label": "Chapter 1100. Electrical code",
+    "name": "Electrical code",
+    "about": "Electrical inspections, plumbing permit fees, violations, appeals, licenses",
+    "first": 627,
+    "last": 654,
+    "sections": 27
+   },
+   {
+    "key": "1102",
+    "file": "1102-plumbing-code-1.md",
+    "label": "Chapter 1102. Plumbing code (part 1 of 4)",
+    "name": "Plumbing code",
+    "about": "Cable television installation rules, article 100 definitions",
+    "part": 1,
+    "parts": 4,
+    "first": 655,
+    "last": 656,
+    "sections": 2
+   },
+   {
+    "key": "1102",
+    "file": "1102-plumbing-code-2.md",
+    "label": "Chapter 1102. Plumbing code (part 2 of 4)",
+    "name": "Plumbing code",
+    "about": "Uniform plumbing code amendments, chapters 2, 3, 12 and fuel piping",
+    "part": 2,
+    "parts": 4,
+    "first": 658,
+    "last": 658,
+    "sections": 1
+   },
+   {
+    "key": "1102",
+    "file": "1102-plumbing-code-3.md",
+    "label": "Chapter 1102. Plumbing code (part 3 of 4)",
+    "name": "Plumbing code",
+    "about": "Suspension or revocation of licenses, registrations and certificates",
+    "part": 3,
+    "parts": 4,
+    "first": 659,
+    "last": 659,
+    "sections": 1
+   },
+   {
+    "key": "1102",
+    "file": "1102-plumbing-code-4.md",
+    "label": "Chapter 1102. Plumbing code (part 4 of 4)",
+    "name": "Plumbing code",
+    "about": "Uniform plumbing code chapter 3 general regulation amendments",
+    "part": 4,
+    "parts": 4,
+    "first": 660,
+    "last": 660,
+    "sections": 1
+   },
+   {
+    "key": "301",
+    "file": "301-plumbing-code.md",
+    "label": "Chapter 301. Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted provision, existing building plumbing alterations and deviations",
+    "first": 661,
+    "last": 661,
+    "sections": 1
+   },
+   {
+    "key": "313",
+    "file": "313-plumbing-code.md",
+    "label": "Chapter 313. Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted chapter, thermoplastic pipe welding, gas service lines and mains",
+    "first": 662,
+    "last": 662,
+    "sections": 1
+   },
+   {
+    "key": "316",
+    "file": "316-plumbing-code.md",
+    "label": "Chapter 316. Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted chapter, plumbing fixtures, parking garage drainage",
+    "first": 663,
+    "last": 664,
+    "sections": 2
+   },
+   {
+    "key": "402",
+    "file": "402-plumbing-code.md",
+    "label": "Chapter 402. Plumbing code",
+    "name": "Plumbing code",
+    "about": "Nonwater urinals, special fixtures, backflow protection for ornamental ponds",
+    "first": 665,
+    "last": 665,
+    "sections": 1
+   },
+   {
+    "key": "411",
+    "file": "411-plumbing-code.md",
+    "label": "Chapter 411. Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted chapter, water heaters, water supply and distribution",
+    "first": 666,
+    "last": 673,
+    "sections": 4
+   },
+   {
+    "key": "601",
+    "file": "601-plumbing-code.md",
+    "label": "Chapter 601. Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted chapter, heated water temperature maintenance in long piping runs",
+    "first": 674,
+    "last": 674,
+    "sections": 1
+   },
+   {
+    "key": "b603",
+    "file": "b603-backflow-prevention.md",
+    "label": "Chapter 603 (second numbering). Backflow prevention",
+    "name": "Backflow prevention",
+    "about": "Backflow preventer access and clearance, deleted sections",
+    "first": 675,
+    "last": 677,
+    "sections": 3
+   },
+   {
+    "key": "b609",
+    "file": "b609-plumbing-code.md",
+    "label": "Chapter 609 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted sections, sanitary drainage, backflow mechanical devices",
+    "first": 679,
+    "last": 680,
+    "sections": 2
+   },
+   {
+    "key": "b703",
+    "file": "b703-plumbing-code.md",
+    "label": "Chapter 703 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Building drain sizes, water closet clean-outs, exceptions",
+    "first": 681,
+    "last": 681,
+    "sections": 1
+   },
+   {
+    "key": "b705",
+    "file": "b705-plumbing-code.md",
+    "label": "Chapter 705 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted chapter, PVC solvent cement joints",
+    "first": 682,
+    "last": 682,
+    "sections": 1
+   },
+   {
+    "key": "b707",
+    "file": "b707-plumbing-code.md",
+    "label": "Chapter 707 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted sections, backflow protection for low fixtures, sewer manholes",
+    "first": 683,
+    "last": 683,
+    "sections": 1
+   },
+   {
+    "key": "b710",
+    "file": "b710-plumbing-code.md",
+    "label": "Chapter 710 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Backwater valves, accessibility for inspection and repair",
+    "first": 685,
+    "last": 685,
+    "sections": 1
+   },
+   {
+    "key": "b711",
+    "file": "b711-plumbing-code.md",
+    "label": "Chapter 711 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted tables, drain system air testing",
+    "first": 686,
+    "last": 686,
+    "sections": 1
+   },
+   {
+    "key": "b713",
+    "file": "b713-plumbing-code.md",
+    "label": "Chapter 713 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "House traps, indirect waste, vents",
+    "first": 687,
+    "last": 689,
+    "sections": 3
+   },
+   {
+    "key": "b908",
+    "file": "b908-plumbing-code.md",
+    "label": "Chapter 908 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Traps and interceptors, horizontal trap arm distances, appendix M",
+    "first": 690,
+    "last": 692,
+    "sections": 3
+   },
+   {
+    "key": "b1014",
+    "file": "b1014-plumbing-code.md",
+    "label": "Chapter 1014 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Grease interceptors, food waste disposal, sizing criteria, components",
+    "first": 693,
+    "last": 696,
+    "sections": 4
+   },
+   {
+    "key": "b1016",
+    "file": "b1016-plumbing-code.md",
+    "label": "Chapter 1016 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Storm drainage discharge, construction and size, authority having jurisdiction",
+    "first": 697,
+    "last": 700,
+    "sections": 4
+   },
+   {
+    "key": "b1101",
+    "file": "b1101-plumbing-code.md",
+    "label": "Chapter 1101 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted section, secondary roof drainage where parapets trap water",
+    "first": 701,
+    "last": 701,
+    "sections": 1
+   },
+   {
+    "key": "b1109",
+    "file": "b1109-plumbing-code.md",
+    "label": "Chapter 1109 (second numbering). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Deleted section, potable water supply systems, water test exceptions",
+    "first": 702,
+    "last": 703,
+    "sections": 2
+   },
+   {
+    "key": "b18",
+    "file": "b018-wells-and-potable-water.md",
+    "label": "Chapter 18 (second numbering). Wells and potable water",
+    "name": "Wells and potable water",
+    "about": "Well permits, Missouri DNR permits, potability water testing",
+    "first": 704,
+    "last": 705,
+    "sections": 2
+   },
+   {
+    "key": "b22",
+    "file": "b022-1.md",
+    "label": "Chapter 22 (second numbering) (part 1 of 2)",
+    "name": "",
+    "about": "Sewage treatment plant standards, percolation tests, absorption trenches, sand filters",
+    "part": 1,
+    "parts": 2,
+    "first": 706,
+    "last": 723,
+    "sections": 17
+   },
+   {
+    "key": "b22",
+    "file": "b022-2.md",
+    "label": "Chapter 22 (second numbering) (part 2 of 2)",
+    "name": "",
+    "about": "Antennae and towers, transportation and public works department",
+    "part": 2,
+    "parts": 2,
+    "first": 724,
+    "last": 725,
+    "sections": 2
+   },
+   {
+    "key": "b1106",
+    "file": "b1106-right-of-way-and-excavation.md",
+    "label": "Chapter 1106 (second numbering). Right-of-way and excavation",
+    "name": "Right-of-way and excavation",
+    "about": "Pole collocations in right-of-way, rates and fees, excavation code",
+    "first": 727,
+    "last": 731,
+    "sections": 5
+   },
+   {
+    "key": "b1107",
+    "file": "b1107-trench-safety.md",
+    "label": "Chapter 1107 (second numbering). Trench safety",
+    "name": "Trench safety",
+    "about": "Trench timbering and slope angle minimums",
+    "first": 732,
+    "last": 733,
+    "sections": 2
+   },
+   {
+    "key": "b101B",
+    "file": "b101b-registration-revocation.md",
+    "label": "Chapter 101B (second numbering). Registration revocation",
+    "name": "Registration revocation",
+    "about": "Board suspension or revocation of registrations, fraud, misrepresentation, code violations",
+    "first": 734,
+    "last": 734,
+    "sections": 1
+   },
+   {
+    "key": "b103",
+    "file": "b103.md",
+    "label": "Chapter 103 (second numbering)",
+    "name": "",
+    "about": "Code official role, transportation director, enforcement powers",
+    "first": 735,
+    "last": 735,
+    "sections": 1
+   },
+   {
+    "key": "b106",
+    "file": "b106-mechanical-code.md",
+    "label": "Chapter 106 (second numbering). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Deleted annual permit records, mechanical permit extensions",
+    "first": 736,
+    "last": 737,
+    "sections": 2
+   },
+   {
+    "key": "b109",
+    "file": "b109-mechanical-code.md",
+    "label": "Chapter 109 (second numbering). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Board hearing procedure, decision notifications, deleted board sections",
+    "first": 738,
+    "last": 743,
+    "sections": 5
+   },
+   {
+    "key": "b312",
+    "file": "b312-mechanical-code.md",
+    "label": "Chapter 312 (second numbering). Mechanical code",
+    "name": "Mechanical code",
+    "about": "HVAC equipment sizing, design conditions",
+    "first": 744,
+    "last": 744,
+    "sections": 1
+   },
+   {
+    "key": "b1108",
+    "file": "b1108-mechanical-code.md",
+    "label": "Chapter 1108 (second numbering). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Mechanical code chapter 4 amendment, ventilation",
+    "first": 745,
+    "last": 745,
+    "sections": 1
+   },
+   {
+    "key": "b401",
+    "file": "b401-mechanical-code.md",
+    "label": "Chapter 401 (second numbering). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Ventilation requirements, general rules, residential occupancy groups R1 to R3",
+    "first": 746,
+    "last": 750,
+    "sections": 5
+   },
+   {
+    "key": "b1205",
+    "file": "b1205-mechanical-code.md",
+    "label": "Chapter 1205 (second numbering). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Deleted expansion tanks, hydronic piping, pipe supports",
+    "first": 751,
+    "last": 751,
+    "sections": 1
+   },
+   {
+    "key": "b1210",
+    "file": "b1210-mechanical-code.md",
+    "label": "Chapter 1210 (second numbering). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Deleted PEX tubing, expansion tank rules, chapters 13 and 22",
+    "first": 753,
+    "last": 759,
+    "sections": 4
+   },
+   {
+    "key": "b2201",
+    "file": "b2201-amusement-ride-permits.md",
+    "label": "Chapter 2201 (second numbering). Amusement ride permits",
+    "name": "Amusement ride permits",
+    "about": "Temporary ride permits, operators, ASTM testing, assembly and disassembly",
+    "first": 760,
+    "last": 765,
+    "sections": 6
+   },
+   {
+    "key": "b2217",
+    "file": "b2217-flammable-liquids-and-gases.md",
+    "label": "Chapter 2217 (second numbering). Flammable liquids and gases",
+    "name": "Flammable liquids and gases",
+    "about": "Storage and use of flammable liquids and gases",
+    "first": 766,
+    "last": 766,
+    "sections": 1
+   },
+   {
+    "key": "c1109",
+    "file": "c1109-wastewater-control.md",
+    "label": "Chapter 1109 (third numbering). Wastewater control",
+    "name": "Wastewater control",
+    "about": "Wastewater control division, definitions, effect, wastewater code",
+    "first": 768,
+    "last": 772,
+    "sections": 5
+   },
+   {
+    "key": "c111",
+    "file": "c111.md",
+    "label": "Chapter 111 (third numbering)",
+    "name": "",
+    "about": "Deleted sections on alternate members, compensation, procedures, administration",
+    "first": 773,
+    "last": 777,
+    "sections": 4
+   },
+   {
+    "key": "c1110",
+    "file": "c1110-property-maintenance-code.md",
+    "label": "Chapter 1110 (third numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Stair tolerances, penalty payments, enforcement, sewer and water line repair programs",
+    "first": 778,
+    "last": 789,
+    "sections": 11
+   },
+   {
+    "key": "c101",
+    "file": "c101-land-disturbance-code.md",
+    "label": "Chapter 101 (third numbering). Land disturbance code",
+    "name": "Land disturbance code",
+    "about": "Erosion and sediment control on construction and land disturbance sites",
+    "first": 791,
+    "last": 791,
+    "sections": 1
+   },
+   {
+    "key": "c201",
+    "file": "c201-land-disturbance-code.md",
+    "label": "Chapter 201 (third numbering). Land disturbance code",
+    "name": "Land disturbance code",
+    "about": "General erosion and sediment control design requirements",
+    "first": 792,
+    "last": 793,
+    "sections": 2
+   },
+   {
+    "key": "c105",
+    "file": "c105-roofing-permits.md",
+    "label": "Chapter 105 (third numbering). Roofing permits",
+    "name": "Roofing permits",
+    "about": "Permits for recovering or replacing roofs, reroofing",
+    "first": 794,
+    "last": 794,
+    "sections": 1
+   },
+   {
+    "key": "c109",
+    "file": "c109-permit-fees.md",
+    "label": "Chapter 109 (third numbering). Permit fees",
+    "name": "Permit fees",
+    "about": "Partial permit fees, parking lot permit fees",
+    "first": 795,
+    "last": 796,
+    "sections": 2
+   },
+   {
+    "key": "c110",
+    "file": "c110-special-and-final-inspections.md",
+    "label": "Chapter 110 (third numbering). Special and final inspections",
+    "name": "Special and final inspections",
+    "about": "Special inspections, final inspection, completion of permitted work",
+    "first": 797,
+    "last": 798,
+    "sections": 2
+   },
+   {
+    "key": "d111",
+    "file": "d111-certificates-of-occupancy.md",
+    "label": "Chapter 111 (numbering 4). Certificates of occupancy",
+    "name": "Certificates of occupancy",
+    "about": "Change of use, tenant changes, occupancy certificate requests, issuance",
+    "first": 799,
+    "last": 803,
+    "sections": 5
+   },
+   {
+    "key": "d114",
+    "file": "d114-violations-and-penalties.md",
+    "label": "Chapter 114 (numbering 4). Violations and penalties",
+    "name": "Violations and penalties",
+    "about": "Notices of violation, penalties, no-permit and no-inspection penalties",
+    "first": 804,
+    "last": 806,
+    "sections": 3
+   },
+   {
+    "key": "d118",
+    "file": "d118-hearing-officer-appeals.md",
+    "label": "Chapter 118 (numbering 4). Hearing officer appeals",
+    "name": "Hearing officer appeals",
+    "about": "Appeals from hearing officer orders, petitions for review",
+    "first": 807,
+    "last": 807,
+    "sections": 1
+   },
+   {
+    "key": "d119",
+    "file": "d119-fill-and-open-burning.md",
+    "label": "Chapter 119 (numbering 4). Fill and open burning",
+    "name": "Fill and open burning",
+    "about": "Improper fill requirements, building official permission, open burning rules",
+    "first": 808,
+    "last": 809,
+    "sections": 2
+   },
+   {
+    "key": "d1301",
+    "file": "d1301.md",
+    "label": "Chapter 1301 (numbering 4)",
+    "name": "",
+    "about": "Building design criteria, construction standards",
+    "first": 810,
+    "last": 810,
+    "sections": 1
+   },
+   {
+    "key": "d1807",
+    "file": "d1807-guards-and-railings.md",
+    "label": "Chapter 1807 (numbering 4). Guards and railings",
+    "name": "Guards and railings",
+    "about": "Guard requirements, reference to section 1015.2",
+    "first": 811,
+    "last": 811,
+    "sections": 1
+   },
+   {
+    "key": "d2902",
+    "file": "d2902-fixture-calculations.md",
+    "label": "Chapter 2902 (numbering 4). Fixture calculations",
+    "name": "Fixture calculations",
+    "about": "Fixture calculations, accordance with referenced code provisions",
+    "first": 812,
+    "last": 812,
+    "sections": 1
+   },
+   {
+    "key": "d3103",
+    "file": "d3103.md",
+    "label": "Chapter 3103 (numbering 4)",
+    "name": "",
+    "about": "Permits, fees, extensions, bonds, construction documents, location, street setbacks",
+    "first": 813,
+    "last": 825,
+    "sections": 13
+   },
+   {
+    "key": "d1116",
+    "file": "d1116-residential-code-1.md",
+    "label": "Chapter 1116 (numbering 4). Residential code (part 1 of 2)",
+    "name": "Residential code",
+    "about": "Residential code administration, demolitions, foundations, portal walls",
+    "part": 1,
+    "parts": 2,
+    "first": 830,
+    "last": 850,
+    "sections": 19
+   },
+   {
+    "key": "d1116",
+    "file": "d1116-residential-code-2.md",
+    "label": "Chapter 1116 (numbering 4). Residential code (part 2 of 2)",
+    "name": "Residential code",
+    "about": "Air barrier and insulation table, mechanical duct and outdoor discharge amendments",
+    "part": 2,
+    "parts": 2,
+    "first": 851,
+    "last": 866,
+    "sections": 16
+   },
+   {
+    "key": "d1117",
+    "file": "d1117-existing-building-code.md",
+    "label": "Chapter 1117 (numbering 4). Existing building code",
+    "name": "Existing building code",
+    "about": "Amendments to the international existing building code, 2015 edition",
+    "first": 867,
+    "last": 867,
+    "sections": 1
+   },
+   {
+    "key": "d608",
+    "file": "d608-mechanical-draft-systems.md",
+    "label": "Chapter 608 (numbering 4). Mechanical draft systems",
+    "name": "Mechanical draft systems",
+    "about": "Mechanical draft for manually fired appliances and fireplaces",
+    "first": 868,
+    "last": 876,
+    "sections": 8
+   },
+   {
+    "key": "d305",
+    "file": "d305-swimming-pool-barriers.md",
+    "label": "Chapter 305 (numbering 4). Swimming pool barriers",
+    "name": "Swimming pool barriers",
+    "about": "Pool barrier heights, clearances, poolside setbacks",
+    "first": 877,
+    "last": 878,
+    "sections": 2
+   },
+   {
+    "key": "d311",
+    "file": "d311-swimming-pool-fittings.md",
+    "label": "Chapter 311 (numbering 4). Swimming pool fittings",
+    "name": "Swimming pool fittings",
+    "about": "Circulation system fittings, suction outlet fitting assemblies",
+    "first": 879,
+    "last": 880,
+    "sections": 2
+   },
+   {
+    "key": "d609",
+    "file": "d609-swimming-pool-showers.md",
+    "label": "Chapter 609 (numbering 4). Swimming pool showers",
+    "name": "Swimming pool showers",
+    "about": "Rinse shower locations, entrance and deck requirements",
+    "first": 881,
+    "last": 881,
+    "sections": 1
+   },
+   {
+    "key": "d1119",
+    "file": "d1119-electric-vehicle-charging.md",
+    "label": "Chapter 1119 (numbering 4). Electric vehicle charging",
+    "name": "Electric vehicle charging",
+    "about": "Charging station requirements, definitions, intent",
+    "first": 884,
+    "last": 886,
+    "sections": 3
+   },
+   {
+    "key": "d1120",
+    "file": "d1120-public-nuisances.md",
+    "label": "Chapter 1120 (numbering 4). Public nuisances",
+    "name": "Public nuisances",
+    "about": "Nuisance declarations, notices of violation, scope and authority",
+    "first": 888,
+    "last": 891,
+    "sections": 4
+   },
+   {
+    "key": "d1202",
+    "file": "d1202-traffic-code-definitions.md",
+    "label": "Chapter 1202 (numbering 4). Traffic code definitions",
+    "name": "Traffic code definitions",
+    "about": "Definitions of words and phrases used in traffic code",
+    "first": 893,
+    "last": 893,
+    "sections": 1
+   },
+   {
+    "key": "d1203",
+    "file": "d1203-traffic-signals.md",
+    "label": "Chapter 1203 (numbering 4). Traffic signals",
+    "name": "Traffic signals",
+    "about": "Authority to install signals, signal indications",
+    "first": 895,
+    "last": 896,
+    "sections": 2
+   },
+   {
+    "key": "d1204",
+    "file": "d1204-speed-limits.md",
+    "label": "Chapter 1204 (numbering 4). Speed limits",
+    "name": "Speed limits",
+    "about": "Posted speed limits, highway limits, interstate minimums, parking lot speeds",
+    "first": 898,
+    "last": 903,
+    "sections": 6
+   },
+   {
+    "key": "d1205",
+    "file": "d1205-turning-at-intersections.md",
+    "label": "Chapter 1205 (numbering 4). Turning at intersections",
+    "name": "Turning at intersections",
+    "about": "Required position and method of turning, single-lane right turns",
+    "first": 905,
+    "last": 905,
+    "sections": 1
+   },
+   {
+    "key": "d1206",
+    "file": "d1206-stop-and-yield-signs.md",
+    "label": "Chapter 1206 (numbering 4). Stop and yield signs",
+    "name": "Stop and yield signs",
+    "about": "Through roadways, stop and yield intersections, right-of-way rules",
+    "first": 907,
+    "last": 913,
+    "sections": 7
+   },
+   {
+    "key": "d1207",
+    "file": "d1207-parking-rules.md",
+    "label": "Chapter 1207 (numbering 4). Parking rules",
+    "name": "Parking rules",
+    "about": "Parking direction, obstructing traffic, angle parking, prohibited places",
+    "first": 915,
+    "last": 918,
+    "sections": 4
+   },
+   {
+    "key": "d1208",
+    "file": "d1208-one-way-streets.md",
+    "label": "Chapter 1208 (numbering 4). One-way streets",
+    "name": "One-way streets",
+    "about": "One-way designations, highway, roadway and alley signs",
+    "first": 920,
+    "last": 921,
+    "sections": 2
+   },
+   {
+    "key": "d1209",
+    "file": "d1209-pedestrian-rules.md",
+    "label": "Chapter 1209 (numbering 4). Pedestrian rules",
+    "name": "Pedestrian rules",
+    "about": "Pedestrian signals, crosswalks, right-of-way, crossing rules, railroad signals",
+    "first": 923,
+    "last": 929,
+    "sections": 7
+   },
+   {
+    "key": "d1210",
+    "file": "d1210-obeying-traffic-devices.md",
+    "label": "Chapter 1210 (numbering 4). Obeying traffic devices",
+    "name": "Obeying traffic devices",
+    "about": "Scope of traffic regulations, obedience to traffic control devices",
+    "first": 931,
+    "last": 933,
+    "sections": 3
+   },
+   {
+    "key": "d1211",
+    "file": "d1211-passing-and-no-passing-zones.md",
+    "label": "Chapter 1211 (numbering 4). Passing and no-passing zones",
+    "name": "Passing and no-passing zones",
+    "about": "No-passing zones, passing vehicles in the same direction",
+    "first": 935,
+    "last": 936,
+    "sections": 2
+   },
+   {
+    "key": "d1212",
+    "file": "d1212-drunk-driving-and-emergencies.md",
+    "label": "Chapter 1212 (numbering 4). Drunk driving and emergencies",
+    "name": "Drunk driving and emergencies",
+    "about": "Driving while intoxicated, blood alcohol limits, emergency vehicles, school buses, bicyclists",
+    "first": 938,
+    "last": 948,
+    "sections": 11
+   },
+   {
+    "key": "d1213",
+    "file": "d1213-vehicle-and-driver-licenses.md",
+    "label": "Chapter 1213 (numbering 4). Vehicle and driver licenses",
+    "name": "Vehicle and driver licenses",
+    "about": "Vehicle licenses, inspection certificates, suspended driving privileges, driver licenses",
+    "first": 950,
+    "last": 953,
+    "sections": 4
+   },
+   {
+    "key": "d1215",
+    "file": "d1215-traffic-tickets-and-penalties.md",
+    "label": "Chapter 1215 (numbering 4). Traffic tickets and penalties",
+    "name": "Traffic tickets and penalties",
+    "about": "Traffic penalties, arrest forms, arrest procedure, illegally parked vehicle notices",
+    "first": 956,
+    "last": 960,
+    "sections": 5
+   },
+   {
+    "key": "d1216",
+    "file": "d1216-vehicle-towing.md",
+    "label": "Chapter 1216 (numbering 4). Vehicle towing",
+    "name": "Vehicle towing",
+    "about": "Citation, scope, authority to remove vehicles, emergency tows",
+    "first": 962,
+    "last": 964,
+    "sections": 3
+   },
+   {
+    "key": "d1217",
+    "file": "d1217-vehicle-equipment-rules.md",
+    "label": "Chapter 1217 (numbering 4). Vehicle equipment rules",
+    "name": "Vehicle equipment rules",
+    "about": "Muffler noise, required lights, mudflaps, bumper height, child restraints",
+    "first": 966,
+    "last": 970,
+    "sections": 5
+   },
+   {
+    "key": "d1218",
+    "file": "d1218-leaving-accident-scenes.md",
+    "label": "Chapter 1218 (numbering 4). Leaving accident scenes",
+    "name": "Leaving accident scenes",
+    "about": "Leaving accident scenes prohibited, cruising prohibited",
+    "first": 972,
+    "last": 1116,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Store containers at least 3 feet behind the house front. Set them out no earlier than dusk the day before pickup; return them on pickup day. Four-plus unit buildings differ.",
+    "sections": [
+     326
+    ],
+    "cites": [
+     {
+      "n": 326,
+      "name": "§ 607.120",
+      "file": "607-solid-waste-collection-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "No one under 17 may loiter or play in public places 11 p.m. to 6 a.m., or midnight to 6 a.m. Fridays and Saturdays. Exceptions: with an adult, or on an errand.",
+    "sections": [
+     447,
+     448
+    ],
+    "cites": [
+     {
+      "n": 447,
+      "name": "§ 705.010",
+      "file": "705-juvenile-curfew.md"
+     },
+     {
+      "n": 448,
+      "name": "§ 705.020",
+      "file": "705-juvenile-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked vehicles may not sit on private property over 72 hours. Exceptions: one kept up to 30 days for minor repairs, cars fully inside a building, lawful junkyards, historic vehicles.",
+    "sections": [
+     964
+    ],
+    "cites": [
+     {
+      "n": 964,
+      "name": "§ 1216.030",
+      "file": "d1216-vehicle-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "The weed code calls growth over eight inches from lack of mowing unmanaged vegetation. Turf lawns are meant to stay at eight inches or less.",
+    "sections": [
+     371
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "Weed control",
+      "file": "615.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Residential pool barriers must be at least 48 inches tall. Gaps may not exceed 2 inches over grass or gravel, or 4 inches over solid surfaces. Other pools need 72 inches.",
+    "sections": [
+     877,
+     870
+    ],
+    "cites": [
+     {
+      "n": 877,
+      "name": "§ 305.2.1",
+      "file": "d305-swimming-pool-barriers.md"
+     },
+     {
+      "n": 870,
+      "name": "Swimming pool and spa code",
+      "file": "d608-mechanical-draft-systems.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Reroofing needs a permit for low slopes and for any change in roof covering system; temporary structures need one too. Request a final inspection before occupancy.",
+    "sections": [
+     794,
+     798
+    ],
+    "cites": [
+     {
+      "n": 794,
+      "name": "§ 105.1.2",
+      "file": "c105-roofing-permits.md"
+     },
+     {
+      "n": 798,
+      "name": "§ 110.3.14",
+      "file": "c110-special-and-final-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed workplaces and public places such as public building elevators and restrooms, libraries, educational facilities, and health care facilities.",
+    "sections": [
+     322
+    ],
+    "cites": [
+     {
+      "n": 322,
+      "name": "Indoor clean air code",
+      "file": "604-indoor-clean-air.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs, cats, puppies and kittens must be vaccinated and registered with the county. Dog park entry needs a county permit, and you must carry proof.",
+    "sections": [
+     346,
+     368
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "The animal control code",
+      "file": "610-sewer-connections.md"
+     },
+     {
+      "n": 368,
+      "name": "County parks, parkways and recreational areas",
+      "file": "615.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks sale, possession and use are prohibited in unincorporated St. Louis County and in cities under 75,000 without their own health department. Display permits are issued.",
+    "sections": [
+     540
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "Fireworks",
+      "file": "809-drilling-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No parking on sidewalks, in front of driveways, or within 15 feet of a hydrant. Commercial vehicles over 12,000 pounds can't park on residential roads midnight to 11 a.m.",
+    "sections": [
+     918
+    ],
+    "cites": [
+     {
+      "n": 918,
+      "name": "§ 1207.040",
+      "file": "d1207-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors must leave private property when asked. A conspicuous no-solicitation sign can bar them from entering, and posted hours can limit visits.",
+    "sections": [
+     509
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 804.040",
+      "file": "804-solicitation-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official can order an unsafe building vacated and post a notice. Only those securing or repairing it may enter. Work without a permit can draw a stop-work order.",
+    "sections": [
+     806,
+     846
+    ],
+    "cites": [
+     {
+      "n": 806,
+      "name": "§ 114.4.1",
+      "file": "d114-violations-and-penalties.md"
+     },
+     {
+      "n": 846,
+      "name": "Definitions",
+      "file": "d1116-residential-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is barred unless the fire jurisdiction permits it. The air pollution code also restricts open burning in section 612.345.",
+    "sections": [
+     809,
+     347
+    ],
+    "cites": [
+     {
+      "n": 809,
+      "name": "§ 119.2.6",
+      "file": "d119-fill-and-open-burning.md"
+     },
+     {
+      "n": 347,
+      "name": "Air pollution control",
+      "file": "610-sewer-connections.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Citation fines for violating sections 1110.1050 or 1110.1070 are $100 for a first violation, $500 for a second, and $1,000 for later ones.",
+    "sections": [
+     785
+    ],
+    "cites": [
+     {
+      "n": 785,
+      "name": "§ 1110.1090",
+      "file": "c1110-property-maintenance-code.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Playing music or making noise that disturbs a family or household member is unlawful, except to summon emergency help.",
+    "sections": [
+     494
+    ],
+    "cites": [
+     {
+      "n": 494,
+      "name": "§ 726.102",
+      "file": "726.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "The building code: the International Building Code, 2015 edition, as amended, is adopted in § 1115.102.",
+   "The food code: the Food Code, 2005 edition, is adopted in § 807.020."
+  ],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 4,
+   "fences": 3,
+   "noise": 10,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 20,
+   "traffic": 63,
+   "streets-and-sidewalks": 18,
+   "building-and-permits": 196,
+   "zoning": 34,
+   "housing-and-rentals": 33,
+   "nuisances": 29,
+   "business-licenses": 76,
+   "alcohol-and-tobacco": 11,
+   "fire-and-fireworks": 15,
+   "signs": 9,
+   "utilities": 70,
+   "taxes-and-fees": 60,
+   "parks-and-public-property": 14,
+   "public-offenses": 32,
+   "health": 114,
+   "emergencies": 14,
+   "enforcement": 68,
+   "government": 183
+  }
+ }
+}

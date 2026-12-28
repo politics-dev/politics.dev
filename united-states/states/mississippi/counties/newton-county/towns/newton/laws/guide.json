@@ -1,0 +1,608 @@
+{
+ "us-ms-newton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 522,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, ordinance a-152",
+    "first": 6,
+    "last": 12,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-citation-and-rules.md",
+    "label": "Chapter 1. Code citation and rules",
+    "name": "Code citation and rules",
+    "about": "Code citation, definitions, catchlines, severability, amendments, supplementation, general penalty",
+    "first": 21,
+    "last": 35,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Chapter 2. City government",
+    "name": "City government",
+    "about": "Board meetings, officer appointments and terms, historic preservation commission, certificates, penalties",
+    "first": 47,
+    "last": 88,
+    "sections": 39
+   },
+   {
+    "key": "6",
+    "file": "06-alcoholic-beverage-sales.md",
+    "label": "Chapter 6. Alcoholic beverage sales",
+    "name": "Alcoholic beverage sales",
+    "about": "Alcohol sales, park drinking, container disposal, licenses, wholesalers, penalties",
+    "first": 95,
+    "last": 115,
+    "sections": 21
+   },
+   {
+    "key": "10",
+    "file": "10-slot-and-vending-machines.md",
+    "label": "Chapter 10. Slot and vending machines",
+    "name": "Slot and vending machines",
+    "about": "Slot machine licenses, fees, certain games banned, police patrols, revocation, appeals",
+    "first": 117,
+    "last": 137,
+    "sections": 15
+   },
+   {
+    "key": "14",
+    "file": "14-animals-and-dogs.md",
+    "label": "Chapter 14. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Dogs at large, vaccinations, vicious dogs, impounding, wild animals, tethering, cruelty",
+    "first": 142,
+    "last": 159,
+    "sections": 18
+   },
+   {
+    "key": "18",
+    "file": "18-unsafe-property-rules.md",
+    "label": "Chapter 18. Unsafe property rules",
+    "name": "Unsafe property rules",
+    "about": "Public works director, property maintenance failures, hearings, orders, owner duties, cost assessments, appeals",
+    "first": 164,
+    "last": 187,
+    "sections": 23
+   },
+   {
+    "key": "22",
+    "file": "22.md",
+    "label": "Chapter 22",
+    "name": "",
+    "about": "Permits, fees, sale hours, residential zone sales, state agricultural products",
+    "first": 193,
+    "last": 198,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-house-numbers.md",
+    "label": "Chapter 26. House numbers",
+    "name": "House numbers",
+    "about": "Posting designated house numbers, compliance failures, structures and mobile homes",
+    "first": 204,
+    "last": 206,
+    "sections": 3
+   },
+   {
+    "key": "30",
+    "file": "30-abandoned-vehicles-and-nuisances.md",
+    "label": "Chapter 30. Abandoned vehicles and nuisances",
+    "name": "Abandoned vehicles and nuisances",
+    "about": "Abandoned vehicles, impounding, weeds, nuisance noise, horns, loudspeakers, exhausts, peddlers",
+    "first": 213,
+    "last": 258,
+    "sections": 45
+   },
+   {
+    "key": "34",
+    "file": "34-flood-damage-prevention.md",
+    "label": "Chapter 34. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain statutory basis, flood hazard areas, permits, riverine zones, repetitive loss, variances, penalties",
+    "first": 266,
+    "last": 302,
+    "sections": 36
+   },
+   {
+    "key": "38",
+    "file": "38-health-certificates.md",
+    "label": "Chapter 38. Health certificates",
+    "name": "Health certificates",
+    "about": "Health definitions, health certificate prerequisite for privilege licenses, compliance with health laws",
+    "first": 308,
+    "last": 310,
+    "sections": 3
+   },
+   {
+    "key": "42",
+    "file": "42-police-department.md",
+    "label": "Chapter 42. Police department",
+    "name": "Police department",
+    "about": "Police chief, rank, traffic division, special police, rewards, lost property, witness service",
+    "first": 316,
+    "last": 329,
+    "sections": 14
+   },
+   {
+    "key": "46",
+    "file": "46-misdemeanors-and-smoking.md",
+    "label": "Chapter 46. Misdemeanors and smoking",
+    "name": "Misdemeanors and smoking",
+    "about": "Misdemeanors, disorderly conduct, trash, public signs, smoking bans, enforcement",
+    "first": 337,
+    "last": 386,
+    "sections": 49
+   },
+   {
+    "key": "50",
+    "file": "50-street-obstructions-and-trains.md",
+    "label": "Chapter 50. Street obstructions and trains",
+    "name": "Street obstructions and trains",
+    "about": "Trains blocking streets over five minutes, crossing maintenance, street obstruction rules",
+    "first": 389,
+    "last": 390,
+    "sections": 2
+   },
+   {
+    "key": "54",
+    "file": "54-garbage-and-refuse-collection.md",
+    "label": "Chapter 54. Garbage and refuse collection",
+    "name": "Garbage and refuse collection",
+    "about": "Refuse accumulation, garbage containers, rubbish disposal, collection schedules, rates, billing, yard rubbish",
+    "first": 393,
+    "last": 403,
+    "sections": 11
+   },
+   {
+    "key": "58",
+    "file": "58-sidewalk-and-street-obstructions.md",
+    "label": "Chapter 58. Sidewalk and street obstructions",
+    "name": "Sidewalk and street obstructions",
+    "about": "Goods on sidewalks, obstruction permits, fees, insurance, filling and surfacing, permit revocation, exemptions",
+    "first": 407,
+    "last": 428,
+    "sections": 21
+   },
+   {
+    "key": "60",
+    "file": "60-subdivision-regulations.md",
+    "label": "Chapter 60. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat approval, improvements, custody, taxes, connection fees, enforcement, penalties",
+    "first": 431,
+    "last": 441,
+    "sections": 11
+   },
+   {
+    "key": "62",
+    "file": "62-privilege-tax.md",
+    "label": "Chapter 62. Privilege tax",
+    "name": "Privilege tax",
+    "about": "Annual privilege tax on businesses, levy, collection, failure to pay penalties",
+    "first": 449,
+    "last": 451,
+    "sections": 3
+   },
+   {
+    "key": "66",
+    "file": "66-traffic-and-parking-rules.md",
+    "label": "Chapter 66. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Parking, speed limits, golf carts, truck routes, bicycles, loads, signs",
+    "first": 457,
+    "last": 485,
+    "sections": 27
+   },
+   {
+    "key": "70",
+    "file": "70-trees-and-tree-board.md",
+    "label": "Chapter 70. Trees and tree board",
+    "name": "Trees and tree board",
+    "about": "Tree director, damaging trees, removal permits, planting, private trees, tree board, appeals",
+    "first": 489,
+    "last": 501,
+    "sections": 13
+   },
+   {
+    "key": "74",
+    "file": "74-utilities-and-zoning-1.md",
+    "label": "Chapter 74. Utilities and zoning (part 1 of 2)",
+    "name": "Utilities and zoning",
+    "about": "Water charges, deposits, backflow, sewage disposal, zoning districts, bed and breakfasts",
+    "part": 1,
+    "parts": 2,
+    "first": 518,
+    "last": 607,
+    "sections": 82
+   },
+   {
+    "key": "74",
+    "file": "74-utilities-and-zoning-2.md",
+    "label": "Chapter 74. Utilities and zoning (part 2 of 2)",
+    "name": "Utilities and zoning",
+    "about": "Yard and lot requirements, special exceptions, mobile home yards, signs, zoning amendments, notices, enforcement",
+    "part": 2,
+    "parts": 2,
+    "first": 608,
+    "last": 679,
+    "sections": 63
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Only vicious dogs must be registered yearly: $25 fee, secure enclosure, rabies shot and $100,000 insurance or bond. Owners may not let any animal run at large in city limits.",
+    "sections": [
+     153,
+     144,
+     149
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 14-42",
+      "file": "14-animals-and-dogs.md"
+     },
+     {
+      "n": 144,
+      "name": "§ 14-33",
+      "file": "14-animals-and-dogs.md"
+     },
+     {
+      "n": 149,
+      "name": "§ 14-38",
+      "file": "14-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches are unlawful on any city lot if left a week after written city notice. This applies whether or not the lot is occupied.",
+    "sections": [
+     232
+    ],
+    "cites": [
+     {
+      "n": 232,
+      "name": "§ 30-101",
+      "file": "30-abandoned-vehicles-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary or annoying loud noise is unlawful. A sound device plainly audible 50 feet away, 9 p.m. to 7 a.m., is prima facie a violation.",
+    "sections": [
+     240,
+     243
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 30-142",
+      "file": "30-abandoned-vehicles-and-nuisances.md"
+     },
+     {
+      "n": 243,
+      "name": "§ 30-145",
+      "file": "30-abandoned-vehicles-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and low-speed vehicles may use roads posted 20 mph or less. Each needs yearly city registration by Sept. 30, $50, and a visible decal (Sec. 66-40(c)).",
+    "sections": [
+     468,
+     469
+    ],
+    "cites": [
+     {
+      "n": 468,
+      "name": "§ 66-40",
+      "file": "66-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 469,
+      "name": "(c) Registration of golf cart or low-speed…",
+      "file": "66-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Place containers at the street curb only on collection day, never past the curb into the street. Residential pickup is Monday and Thursday; garbage bags must hold at least 20 gallons.",
+    "sections": [
+     397,
+     395,
+     398
+    ],
+    "cites": [
+     {
+      "n": 397,
+      "name": "§ 54-5",
+      "file": "54-garbage-and-refuse-collection.md"
+     },
+     {
+      "n": 395,
+      "name": "§ 54-3",
+      "file": "54-garbage-and-refuse-collection.md"
+     },
+     {
+      "n": 398,
+      "name": "§ 54-6",
+      "file": "54-garbage-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Once city officials identify a non-running, wrecked or junked vehicle, owners must remove it within 30 days, or 15 days after a notice letter.",
+    "sections": [
+     216,
+     217
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 30-34",
+      "file": "30-abandoned-vehicles-and-nuisances.md"
+     },
+     {
+      "n": 217,
+      "name": "§ 30-35",
+      "file": "30-abandoned-vehicles-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty carry a fine up to $1,000 and up to 90 days in jail or work. Each day a violation continues counts as a separate offense.",
+    "sections": [
+     33
+    ],
+    "cites": [
+     {
+      "n": 33,
+      "name": "§ 1-12",
+      "file": "01-code-citation-and-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places or establishments 10 p.m. to 6 a.m., except midnight to 6 a.m. on Saturday night and Sunday morning. Parents and business operators can be cited.",
+    "sections": [
+     378,
+     379
+    ],
+    "cites": [
+     {
+      "n": 378,
+      "name": "§ 46-125",
+      "file": "46-misdemeanors-and-smoking.md"
+     },
+     {
+      "n": 379,
+      "name": "§ 46-126",
+      "file": "46-misdemeanors-and-smoking.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned indoors in restaurants, bars, shops and other enclosed public places, and outdoors within 20 feet of their entrances and playgrounds.",
+    "sections": [
+     358,
+     362
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "§ 46-85",
+      "file": "46-misdemeanors-and-smoking.md"
+     },
+     {
+      "n": 362,
+      "name": "§ 46-89",
+      "file": "46-misdemeanors-and-smoking.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Sales in residential zones are exempt from this article if they last one calendar day and happen at one location no more than once a month.",
+    "sections": [
+     197
+    ],
+    "cites": [
+     {
+      "n": 197,
+      "name": "§ 22-35",
+      "file": "22.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit from the building inspector is needed before any building or structure is erected, moved, added to or structurally altered.",
+    "sections": [
+     658
+    ],
+    "cites": [
+     {
+      "n": 658,
+      "name": "§ 501",
+      "file": "74-utilities-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Five or more residents can petition the public officer to inspect a structure that appears unsafe, dangerous or unfit for habitation. The officer then reports findings to the mayor and board.",
+    "sections": [
+     179,
+     178
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "§ 18-75",
+      "file": "18-unsafe-property-rules.md"
+     },
+     {
+      "n": 178,
+      "name": "§ 18-74",
+      "file": "18-unsafe-property-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious dogs need yearly registration: $25, secure enclosure, $100,000 insurance or bond. Loose dangerous or vicious dogs that can't be safely caught may be killed by police.",
+    "sections": [
+     153,
+     151
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 14-42",
+      "file": "14-animals-and-dogs.md"
+     },
+     {
+      "n": 151,
+      "name": "§ 14-40",
+      "file": "14-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting up to five units overnight with breakfast as a bed and breakfast needs a special exception, and only for historic or landmark properties.",
+    "sections": [
+     599,
+     573
+    ],
+    "cites": [
+     {
+      "n": 599,
+      "name": "§ 404.71",
+      "file": "74-utilities-and-zoning-1.md"
+     },
+     {
+      "n": 573,
+      "name": "§ 201",
+      "file": "74-utilities-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are a permitted use in the residential zone covered by Sec. 406.41, as the code defines them.",
+    "sections": [
+     620
+    ],
+    "cites": [
+     {
+      "n": 620,
+      "name": "§ 406.41",
+      "file": "74-utilities-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings are a permitted use with single-family and two-family homes. Any building or structure needs a building permit first.",
+    "sections": [
+     620,
+     658
+    ],
+    "cites": [
+     {
+      "n": 620,
+      "name": "§ 406.41",
+      "file": "74-utilities-and-zoning-2.md"
+     },
+     {
+      "n": 658,
+      "name": "§ 501",
+      "file": "74-utilities-and-zoning-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "pools",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "The building code: the International Building Code and International Residential Code, 2018 Mississippi editions, are adopted by reference (Sec. 18-36).",
+   "FEMA flood insurance rate maps, which set the flood zones, are adopted by reference (Sec. 34-38)."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "yards-and-weeds": 18,
+   "fences": 1,
+   "noise": 22,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 13,
+   "traffic": 33,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 29,
+   "zoning": 142,
+   "housing-and-rentals": 20,
+   "nuisances": 42,
+   "home-business": 8,
+   "business-licenses": 27,
+   "alcohol-and-tobacco": 47,
+   "fire-and-fireworks": 1,
+   "signs": 10,
+   "utilities": 44,
+   "taxes-and-fees": 27,
+   "parks-and-public-property": 10,
+   "public-offenses": 34,
+   "health": 18,
+   "emergencies": 35,
+   "enforcement": 54,
+   "government": 94
+  }
+ }
+}

@@ -1,0 +1,771 @@
+{
+ "us-mo-platte-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 402,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City seal, city limits, code introduction",
+    "first": 2,
+    "last": 10,
+    "sections": 7
+   },
+   {
+    "key": "105",
+    "file": "105-city-elections.md",
+    "label": "Chapter 105. City elections",
+    "name": "City elections",
+    "about": "Election notices, board of election commissioners, articles i and ii",
+    "first": 11,
+    "last": 15,
+    "sections": 3
+   },
+   {
+    "key": "110",
+    "file": "110-board-meetings-and-ordinances.md",
+    "label": "Chapter 110. Board meetings and ordinances",
+    "name": "Board meetings and ordinances",
+    "about": "Compensation, presiding officer, ordinance passage, veto override, addressing the board",
+    "first": 16,
+    "last": 31,
+    "sections": 9
+   },
+   {
+    "key": "115",
+    "file": "115-city-clerk.md",
+    "label": "Chapter 115. City clerk",
+    "name": "City clerk",
+    "about": "City clerk election duties, compensation, articles iv to vii",
+    "first": 33,
+    "last": 40,
+    "sections": 7
+   },
+   {
+    "key": "120",
+    "file": "120-meetings-and-agendas.md",
+    "label": "Chapter 120. Meetings and agendas",
+    "name": "Meetings and agendas",
+    "about": "How closed meetings are held, meeting agendas, article i",
+    "first": 41,
+    "last": 45,
+    "sections": 3
+   },
+   {
+    "key": "125",
+    "file": "125-jail-sentences-and-prisoners.md",
+    "label": "Chapter 125. Jail sentences and prisoners",
+    "name": "Jail sentences and prisoners",
+    "about": "Jail sentences, prisoner public work, fine payments, prisoner discharge, court duties",
+    "first": 46,
+    "last": 61,
+    "sections": 13
+   },
+   {
+    "key": "135",
+    "file": "135-blight-and-redevelopment.md",
+    "label": "Chapter 135. Blight and redevelopment",
+    "name": "Blight and redevelopment",
+    "about": "Blight definitions, supporting evidence, development plan hearings, findings",
+    "first": 62,
+    "last": 75,
+    "sections": 9
+   },
+   {
+    "key": "205",
+    "file": "205-animal-control.md",
+    "label": "Chapter 205. Animal control",
+    "name": "Animal control",
+    "about": "Vicious animals, animal fights, neglect and abuse, feral cat colonies, permit revocation",
+    "first": 76,
+    "last": 84,
+    "sections": 9
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-code-1.md",
+    "label": "Chapter 210. Criminal code (part 1 of 2)",
+    "name": "Criminal code",
+    "about": "Resisting arrest, escape, aiding violations, weapons, theft, property damage, trespass, financial exploitation",
+    "part": 1,
+    "parts": 2,
+    "first": 100,
+    "last": 124,
+    "sections": 24
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-code-2.md",
+    "label": "Chapter 210. Criminal code (part 2 of 2)",
+    "name": "Criminal code",
+    "about": "Prostitution, sexual misconduct, obscenity, drug paraphernalia, solvent fumes, tobacco sales to minors",
+    "part": 2,
+    "parts": 2,
+    "first": 126,
+    "last": 150,
+    "sections": 22
+   },
+   {
+    "key": "215",
+    "file": "215-beekeeping.md",
+    "label": "Chapter 215. Beekeeping",
+    "name": "Beekeeping",
+    "about": "Beekeeping rules, nuisance duration, penalties, code enforcement officer notices",
+    "first": 151,
+    "last": 155,
+    "sections": 5
+   },
+   {
+    "key": "217",
+    "file": "217-abandoned-vehicles.md",
+    "label": "Chapter 217. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Abandoned vehicle ban, public nuisance, police towing, property owner towing",
+    "first": 156,
+    "last": 161,
+    "sections": 6
+   },
+   {
+    "key": "220",
+    "file": "220.md",
+    "label": "Chapter 220",
+    "name": "",
+    "about": "Sale prohibited except at certain times, license required",
+    "first": 162,
+    "last": 168,
+    "sections": 6
+   },
+   {
+    "key": "240",
+    "file": "240-street-trees.md",
+    "label": "Chapter 240. Street trees",
+    "name": "Street trees",
+    "about": "Street tree species, spacing, distance from curb, utilities, tree care, tree topping, stump removal",
+    "first": 169,
+    "last": 184,
+    "sections": 16
+   },
+   {
+    "key": "310",
+    "file": "310-traffic-and-vehicles.md",
+    "label": "Chapter 310. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Emergency sirens and lights, accident notices, accident reports, unable to report",
+    "first": 185,
+    "last": 189,
+    "sections": 5
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-and-vehicles.md",
+    "label": "Chapter 315. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Traffic signals, right turns on red, play streets, lane control, unauthorized signs",
+    "first": 190,
+    "last": 202,
+    "sections": 13
+   },
+   {
+    "key": "330",
+    "file": "330-traffic-and-vehicles.md",
+    "label": "Chapter 330. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "One-way streets and alleys, direction limits during certain times",
+    "first": 204,
+    "last": 207,
+    "sections": 4
+   },
+   {
+    "key": "335",
+    "file": "335-traffic-and-vehicles.md",
+    "label": "Chapter 335. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Stop and yield intersections, alley and driveway exits, traffic obstruction",
+    "first": 208,
+    "last": 214,
+    "sections": 7
+   },
+   {
+    "key": "340",
+    "file": "340-traffic-and-vehicles.md",
+    "label": "Chapter 340. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Backing, motorcycle passengers, sidewalk bicycles, skateboards, all-terrain vehicles, careful driving, passing",
+    "first": 215,
+    "last": 226,
+    "sections": 12
+   },
+   {
+    "key": "342",
+    "file": "342-impaired-driving.md",
+    "label": "Chapter 342. Impaired driving",
+    "name": "Impaired driving",
+    "about": "Chemical alcohol tests, arrests without warrants, impaired driving procedures",
+    "first": 227,
+    "last": 228,
+    "sections": 2
+   },
+   {
+    "key": "350",
+    "file": "350-parking.md",
+    "label": "Chapter 350. Parking",
+    "name": "Parking",
+    "about": "Curb parking, angle parking signs, loading at an angle, lamps on parked vehicles",
+    "first": 231,
+    "last": 237,
+    "sections": 6
+   },
+   {
+    "key": "355",
+    "file": "355-parking.md",
+    "label": "Chapter 355. Parking",
+    "name": "Parking",
+    "about": "Parking in alleys, near schools, narrow streets, disabled parking, objects in streets",
+    "first": 238,
+    "last": 252,
+    "sections": 15
+   },
+   {
+    "key": "360",
+    "file": "360-bus-and-taxi-stands.md",
+    "label": "Chapter 360. Bus and taxi stands",
+    "name": "Bus and taxi stands",
+    "about": "Stopping and parking of buses and taxicabs, restricted bus and taxi stands",
+    "first": 253,
+    "last": 255,
+    "sections": 3
+   },
+   {
+    "key": "370",
+    "file": "370-traffic-violations-bureau.md",
+    "label": "Chapter 370. Traffic violations bureau",
+    "name": "Traffic violations bureau",
+    "about": "Election to appear at bureau, bureau duties, bureau records, additional bureau duties",
+    "first": 257,
+    "last": 262,
+    "sections": 5
+   },
+   {
+    "key": "375",
+    "file": "375-vehicle-lights-and-equipment.md",
+    "label": "Chapter 375. Vehicle lights and equipment",
+    "name": "Vehicle lights and equipment",
+    "about": "Dimming lights, taillamps, auxiliary lamps, seat belts, child restraints, studded tires",
+    "first": 263,
+    "last": 282,
+    "sections": 20
+   },
+   {
+    "key": "380",
+    "file": "380-bicycle-rules.md",
+    "label": "Chapter 380. Bicycle rules",
+    "name": "Bicycle rules",
+    "about": "Riding to the right, shoulder riding, hand signals, motorized bicycle licenses, equipment",
+    "first": 283,
+    "last": 293,
+    "sections": 8
+   },
+   {
+    "key": "385",
+    "file": "385-vehicle-titles-and-plates.md",
+    "label": "Chapter 385. Vehicle titles and plates",
+    "name": "Vehicle titles and plates",
+    "about": "Prohibited license uses, ownership certificates, plate removal, dealer sales, financial responsibility",
+    "first": 294,
+    "last": 315,
+    "sections": 20
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-board.md",
+    "label": "Chapter 400. Zoning board",
+    "name": "Zoning board",
+    "about": "Board terms, compensation, vacancy, removal, lot coverage, garage height",
+    "first": 317,
+    "last": 360,
+    "sections": 13
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-1.md",
+    "label": "Chapter 405. Zoning (part 1 of 8)",
+    "name": "Zoning",
+    "about": "Permitted uses, accessory uses, height and area rules, district purposes",
+    "part": 1,
+    "parts": 8,
+    "first": 361,
+    "last": 373,
+    "sections": 13
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-2.md",
+    "label": "Chapter 405. Zoning (part 2 of 8)",
+    "name": "Zoning",
+    "about": "Zoning district purposes and definitions, articles xii to xiii",
+    "part": 2,
+    "parts": 8,
+    "first": 374,
+    "last": 378,
+    "sections": 5
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-3.md",
+    "label": "Chapter 405. Zoning (part 3 of 8)",
+    "name": "Zoning",
+    "about": "Light industrial district permitted uses, articles xv to xix",
+    "part": 3,
+    "parts": 8,
+    "first": 379,
+    "last": 383,
+    "sections": 5
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-4.md",
+    "label": "Chapter 405. Zoning (part 4 of 8)",
+    "name": "Zoning",
+    "about": "Maintenance rules, plan approval, articles xx to xxii",
+    "part": 4,
+    "parts": 8,
+    "first": 384,
+    "last": 392,
+    "sections": 8
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-5.md",
+    "label": "Chapter 405. Zoning (part 5 of 8)",
+    "name": "Zoning",
+    "about": "Accessory public utility uses and facilities in all districts",
+    "part": 5,
+    "parts": 8,
+    "first": 393,
+    "last": 394,
+    "sections": 2
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-6.md",
+    "label": "Chapter 405. Zoning (part 6 of 8)",
+    "name": "Zoning",
+    "about": "Nonconforming uses and structures, board of adjustment appeals, circuit court appeals",
+    "part": 6,
+    "parts": 8,
+    "first": 395,
+    "last": 410,
+    "sections": 12
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-7.md",
+    "label": "Chapter 405. Zoning (part 7 of 8)",
+    "name": "Zoning",
+    "about": "Lot line adjustments, lot consolidations, application procedure, articles ii to iv",
+    "part": 7,
+    "parts": 8,
+    "first": 411,
+    "last": 416,
+    "sections": 6
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-8.md",
+    "label": "Chapter 405. Zoning (part 8 of 8)",
+    "name": "Zoning",
+    "about": "Electrical, gas, mechanical and plumbing rules, articles i to xiii",
+    "part": 8,
+    "parts": 8,
+    "first": 425,
+    "last": 442,
+    "sections": 17
+   },
+   {
+    "key": "505",
+    "file": "505.md",
+    "label": "Chapter 505",
+    "name": "",
+    "about": "Notices of compliance and hearings, time extensions, insurance proceeds, franchise agreements",
+    "first": 443,
+    "last": 459,
+    "sections": 12
+   },
+   {
+    "key": "520",
+    "file": "520-blasting-permits.md",
+    "label": "Chapter 520. Blasting permits",
+    "name": "Blasting permits",
+    "about": "Blasting permit requirement, permit application, term and bond",
+    "first": 461,
+    "last": 466,
+    "sections": 6
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-sales.md",
+    "label": "Chapter 600. Liquor sales",
+    "name": "Liquor sales",
+    "about": "Licensed retail purchases, container labeling, liquor and drugs, unlabeled liquor, sealed containers",
+    "first": 467,
+    "last": 476,
+    "sections": 7
+   },
+   {
+    "key": "605",
+    "file": "605-business-licenses.md",
+    "label": "Chapter 605. Business licenses",
+    "name": "Business licenses",
+    "about": "License exemptions, non-transferability, clerk records, license display, penalties",
+    "first": 477,
+    "last": 484,
+    "sections": 8
+   },
+   {
+    "key": "615",
+    "file": "615-adult-oriented-businesses.md",
+    "label": "Chapter 615. Adult-oriented businesses",
+    "name": "Adult-oriented businesses",
+    "about": "Physical layout rules, operator responsibilities, processing cost recovery, liability insurance, annual reports",
+    "first": 485,
+    "last": 499,
+    "sections": 10
+   },
+   {
+    "key": "620",
+    "file": "620-cable-television-franchise.md",
+    "label": "Chapter 620. Cable television franchise",
+    "name": "Cable television franchise",
+    "about": "Cable system purchase, franchise transfer, facilities, removal and relocation, franchise costs",
+    "first": 500,
+    "last": 519,
+    "sections": 13
+   },
+   {
+    "key": "700",
+    "file": "700-clean-water-fee.md",
+    "label": "Chapter 700. Clean water fee",
+    "name": "Clean water fee",
+    "about": "Missouri clean water law fee, articles iv to vi",
+    "first": 520,
+    "last": 525,
+    "sections": 5
+   },
+   {
+    "key": "705",
+    "file": "705.md",
+    "label": "Chapter 705",
+    "name": "",
+    "about": "Chapter definitions, air-gap separation",
+    "first": 526,
+    "last": 526,
+    "sections": 1
+   }
+  ],
+  "answers": [
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 17 and under may not be in public without an adult, midnight to 6 a.m. Sunday to Thursday, 1 to 6 a.m. Friday and Saturday. Accompanied minors exempt.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "Article xii",
+      "file": "210-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit bulls, including mixed pit bulls, may not be kept, except dogs registered by Dec. 22, 1986. Vicious animals bite non-trespassers without provocation, causing serious injury.",
+    "sections": [
+     81,
+     75
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "Article iii",
+      "file": "205-animal-control.md"
+     },
+     {
+      "n": 75,
+      "name": "Article i",
+      "file": "135-blight-and-redevelopment.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks may be set off June 20 to July 3, 10 a.m. to 10 p.m., and July 4, 10 a.m. to midnight, not in parks or other public property.",
+    "sections": [
+     163,
+     161
+    ],
+    "cites": [
+     {
+      "n": 163,
+      "name": "§ 220.040",
+      "file": "220.md"
+     },
+     {
+      "n": 161,
+      "name": "Chapter 220",
+      "file": "217-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise is a disturbance if it exceeds 60 dB(A) at a residential property line 7 a.m. to 10 p.m., 55 dB(A) overnight, or is plainly audible 50 feet away.",
+    "sections": [
+     181
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "Chapter 250",
+      "file": "240-street-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not reach 12 inches or more, and dead brush may not pile up. The 12-inch weed limit also covers right-of-way areas.",
+    "sections": [
+     150,
+     433
+    ],
+    "cites": [
+     {
+      "n": 150,
+      "name": "Article i",
+      "file": "210-criminal-code-2.md"
+     },
+     {
+      "n": 433,
+      "name": "Article v",
+      "file": "405-zoning-8.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Curbside customers must put trash in the City bin and keep clean. Brush and small limbs go in bundles no larger than 48 inches long and 18 inches in diameter.",
+    "sections": [
+     165
+    ],
+    "cites": [
+     {
+      "n": 165,
+      "name": "Chapter 230",
+      "file": "220.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty may bring a fine up to $500, up to 90 days in jail, or both. Zoning violations: $10 to $100 per day.",
+    "sections": [
+     4,
+     404
+    ],
+    "cites": [
+     {
+      "n": 4,
+      "name": "Article iii",
+      "file": "000-front-matter.md"
+     },
+     {
+      "n": 404,
+      "name": "Article xxx",
+      "file": "405-zoning-6.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In district R1-40, side and rear lot-line fences may be at most 6 feet tall. No fence may stand between the front of the house and the pavement. Other districts differ.",
+    "sections": [
+     359,
+     356
+    ],
+    "cites": [
+     {
+      "n": 359,
+      "name": "Garage height",
+      "file": "400-zoning-board.md"
+     },
+     {
+      "n": 356,
+      "name": "Article iv",
+      "file": "400-zoning-board.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "R1-40: garages and sheds max 15 feet tall, 10 feet from the house. Corrugated metal sheds banned. Metal buildings over 120 sq ft need Planning Commission approval.",
+    "sections": [
+     356,
+     359
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "Article iv",
+      "file": "400-zoning-board.md"
+     },
+     {
+      "n": 359,
+      "name": "Garage height",
+      "file": "400-zoning-board.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "In residential districts, boats, trailers and campers may be stored only inside, in a side or rear yard, or in a driveway. Street parking is not addressed.",
+    "sections": [
+     359
+    ],
+    "cites": [
+     {
+      "n": 359,
+      "name": "Garage height",
+      "file": "400-zoning-board.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Selling in the Central Business, General Business or Light Industrial districts needs a $50, 24-hour permit from the City Clerk, and sales run 8 a.m. to 9 p.m. at most.",
+    "sections": [
+     483
+    ],
+    "cites": [
+     {
+      "n": 483,
+      "name": "Chapter 610",
+      "file": "605-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building the Building Inspector finds dangerous is a public nuisance to be repaired, rehabilitated, demolished or removed. Nuisance notices give up to 30 days to abate.",
+    "sections": [
+     442,
+     154
+    ],
+    "cites": [
+     {
+      "n": 442,
+      "name": "Chapter 505",
+      "file": "405-zoning-8.md"
+     },
+     {
+      "n": 154,
+      "name": "§ 215.150",
+      "file": "215-beekeeping.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs may not run on City streets or highways, except government vehicles and agricultural or on-premises industrial use between sunrise and sunset. Golf carts are not addressed.",
+    "sections": [
+     220
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "§ 340.110",
+      "file": "340-traffic-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Small plumbing fixes are exempt from permits under the residential code: clearing stoppages and fixing leaks, but not replacing concealed pipe or moving valves, pipes or fixtures.",
+    "sections": [
+     432
+    ],
+    "cites": [
+     {
+      "n": 432,
+      "name": "Article iv",
+      "file": "405-zoning-8.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "burning",
+   "junk-cars",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "International Residential Code, 2018 edition (building and plumbing permits), adopted by § 500.160.",
+   "International Property Maintenance Code, 2018 edition (yards, weeds and upkeep), adopted by § 500.210.",
+   "International Swimming Pool and Spa Code, 2018 edition (pools and spas), adopted by § 500.600.",
+   "One-way and through street tables (traffic), incorporated by § 330.010 and § 335.010."
+  ],
+  "topics": {
+   "pets-and-animals": 12,
+   "yards-and-weeds": 16,
+   "fences": 6,
+   "noise": 3,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 47,
+   "traffic": 92,
+   "streets-and-sidewalks": 34,
+   "building-and-permits": 25,
+   "zoning": 70,
+   "housing-and-rentals": 2,
+   "nuisances": 21,
+   "business-licenses": 22,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 7,
+   "signs": 4,
+   "utilities": 42,
+   "taxes-and-fees": 17,
+   "parks-and-public-property": 4,
+   "public-offenses": 51,
+   "health": 3,
+   "emergencies": 3,
+   "enforcement": 30,
+   "government": 58
+  }
+ }
+}

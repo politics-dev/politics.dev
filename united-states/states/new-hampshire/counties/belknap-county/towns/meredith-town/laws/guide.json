@@ -1,0 +1,489 @@
+{
+ "us-nh-meredith-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 656,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system explained",
+    "first": 7,
+    "last": 7,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, amendments, severability, general penalties, citation appeals",
+    "first": 20,
+    "last": 39,
+    "sections": 20
+   },
+   {
+    "key": "2",
+    "file": "02-town-taxes-and-ordinances.md",
+    "label": "Chapter 2. Town taxes and ordinances",
+    "name": "Town taxes and ordinances",
+    "about": "Resident tax, real estate tax liens, semiannual billing, employee indemnification, ordinance publication",
+    "first": 47,
+    "last": 54,
+    "sections": 8
+   },
+   {
+    "key": "5",
+    "file": "05-running-at-large.md",
+    "label": "Chapter 5. Running at large",
+    "name": "Running at large",
+    "about": "Definitions, impoundment, violation notices, penalties, summons to court",
+    "first": 60,
+    "last": 63,
+    "sections": 4
+   },
+   {
+    "key": "8",
+    "file": "08-street-numbering.md",
+    "label": "Chapter 8. Street numbering",
+    "name": "Street numbering",
+    "about": "Numbering system for buildings, new buildings and subdivisions, procedures, appeals",
+    "first": 68,
+    "last": 74,
+    "sections": 7
+   },
+   {
+    "key": "11",
+    "file": "11-sunday-business-licenses.md",
+    "label": "Chapter 11. Sunday business licenses",
+    "name": "Sunday business licenses",
+    "about": "Sunday business licenses, license fees, closing hours, applications, penalties",
+    "first": 78,
+    "last": 93,
+    "sections": 15
+   },
+   {
+    "key": "14",
+    "file": "14-cemeteries-and-burials.md",
+    "label": "Chapter 14. Cemeteries and burials",
+    "name": "Cemeteries and burials",
+    "about": "Cemetery landscaping, interments, disinterments, sexton supervision, cremains, lot maintenance",
+    "first": 95,
+    "last": 101,
+    "sections": 7
+   },
+   {
+    "key": "17",
+    "file": "17-unlawful-noise.md",
+    "label": "Chapter 17. Unlawful noise",
+    "name": "Unlawful noise",
+    "about": "Noise findings, unlawful noises, penalties",
+    "first": 107,
+    "last": 109,
+    "sections": 3
+   },
+   {
+    "key": "20",
+    "file": "20-disorderly-conduct.md",
+    "label": "Chapter 20. Disorderly conduct",
+    "name": "Disorderly conduct",
+    "about": "Breach of peace, litter, public drinking, exempt noises, special permits, penalties",
+    "first": 115,
+    "last": 122,
+    "sections": 8
+   },
+   {
+    "key": "23",
+    "file": "23-solid-waste-and-recycling.md",
+    "label": "Chapter 23. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Transfer station permits, hauler vehicles, recycling rules, hazardous waste day, fees",
+    "first": 127,
+    "last": 148,
+    "sections": 22
+   },
+   {
+    "key": "26",
+    "file": "26.md",
+    "label": "Chapter 26",
+    "name": "",
+    "about": "Public drinking, skateboards, wildlife feeding, beaches, swimming, watercraft, subdivision streets",
+    "first": 158,
+    "last": 205,
+    "sections": 45
+   },
+   {
+    "key": "29",
+    "file": "29-parking-and-traffic.md",
+    "label": "Chapter 29. Parking and traffic",
+    "name": "Parking and traffic",
+    "about": "Parking limits, towing, snow removal, accessible and motorcycle parking, truck load limits",
+    "first": 209,
+    "last": 239,
+    "sections": 30
+   },
+   {
+    "key": "32",
+    "file": "32-sewer-and-water-service-1.md",
+    "label": "Chapter 32. Sewer and water service (part 1 of 2)",
+    "name": "Sewer and water service",
+    "about": "Sewer connections, unlawful deposits, industrial waste, cleanouts, sewer rates, abatement",
+    "part": 1,
+    "parts": 2,
+    "first": 265,
+    "last": 388,
+    "sections": 109
+   },
+   {
+    "key": "32",
+    "file": "32-sewer-and-water-service-2.md",
+    "label": "Chapter 32. Sewer and water service (part 2 of 2)",
+    "name": "Sewer and water service",
+    "about": "Water service connections, meters, waterworks charges, late payments, shutoffs, liens",
+    "part": 2,
+    "parts": 2,
+    "first": 389,
+    "last": 509,
+    "sections": 119
+   },
+   {
+    "key": "35",
+    "file": "35-zoning-and-land-use-1.md",
+    "label": "Chapter 35. Zoning and land use (part 1 of 4)",
+    "name": "Zoning and land use",
+    "about": "Zoning definitions, district dimensions, permitted uses, special exceptions, mobile homes, condominiums",
+    "part": 1,
+    "parts": 4,
+    "first": 513,
+    "last": 614,
+    "sections": 83
+   },
+   {
+    "key": "35",
+    "file": "35-zoning-and-land-use-2.md",
+    "label": "Chapter 35. Zoning and land use (part 2 of 4)",
+    "name": "Zoning and land use",
+    "about": "Short-term rentals, duplexes, excavation plans, manufactured housing parks, penalties",
+    "part": 2,
+    "parts": 4,
+    "first": 615,
+    "last": 662,
+    "sections": 48
+   },
+   {
+    "key": "35",
+    "file": "35-zoning-and-land-use-3.md",
+    "label": "Chapter 35. Zoning and land use (part 3 of 4)",
+    "name": "Zoning and land use",
+    "about": "Impact fees, open space, design review, performance bonds, fee schedule, appeals",
+    "part": 3,
+    "parts": 4,
+    "first": 663,
+    "last": 729,
+    "sections": 62
+   },
+   {
+    "key": "35",
+    "file": "35-zoning-and-land-use-4.md",
+    "label": "Chapter 35. Zoning and land use (part 4 of 4)",
+    "name": "Zoning and land use",
+    "about": "Off-street parking, stormwater, subdivision rules, street names, site inspections, final plans",
+    "part": 4,
+    "parts": 4,
+    "first": 730,
+    "last": 797,
+    "sections": 65
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Can my dog run loose?",
+    "a": "No dog may run at large unless its owner or custodian is with it and can see or hear it. Hunting, herding and training dogs are exempt when accompanied.",
+    "sections": [
+     60,
+     61
+    ],
+    "cites": [
+     {
+      "n": 60,
+      "name": "§ 5-19",
+      "file": "05-running-at-large.md"
+     },
+     {
+      "n": 61,
+      "name": "§ 5-20",
+      "file": "05-running-at-large.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences within a setback may be up to six feet, unless the Zoning Board grants a special exception. Fences in town rights-of-way are banned. A building permit is required.",
+    "sections": [
+     561
+    ],
+    "cites": [
+     {
+      "n": 561,
+      "name": "S. Fences. (11 Mar 03)",
+      "file": "35-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A below-ground pool needs a barrier fence at least four feet tall. The town may restrict water use for pools when supply must be conserved.",
+    "sections": [
+     561,
+     437
+    ],
+    "cites": [
+     {
+      "n": 561,
+      "name": "S. Fences. (11 Mar 03)",
+      "file": "35-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 437,
+      "name": "§ 32-449",
+      "file": "32-sewer-and-water-service-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Allowed where single-family homes are allowed, if the home is your primary residence. Under 30 days each, up to 120 days a year. Not in accessory apartments.",
+    "sections": [
+     615
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 2",
+      "file": "35-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed where zoning permits, with site plan review: up to four employees including resident operator, indoors, in at most 25% of floor area, one sign up to six sq. ft.",
+    "sections": [
+     552
+    ],
+    "cites": [
+     {
+      "n": 552,
+      "name": "F. Home Occupations",
+      "file": "35-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Unoccupied storage sheds up to 120 sq ft and 10 ft tall may use half the side and rear setbacks on lots of 3 acres or less.",
+    "sections": [
+     566
+    ],
+    "cites": [
+     {
+      "n": 566,
+      "name": "D. District Objectives and Land Use Controls",
+      "file": "35-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction in a flood-prone area, including docks, needs a building permit, as do new structures and changes to plumbing, heating, electrical, structural beams or exits. Permits expire after one year.",
+    "sections": [
+     609
+    ],
+    "cites": [
+     {
+      "n": 609,
+      "name": "B. Building Permits",
+      "file": "35-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for taking out trash and recycling?",
+    "a": "Residents use the town transfer station and must sort recyclables. Gas, oil, paints, pesticides and motor vehicles may not be disposed of there. Disposal is allowed only in posted hours.",
+    "sections": [
+     131,
+     137,
+     138
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 23-23",
+      "file": "23-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 137,
+      "name": "§ 23-29",
+      "file": "23-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 138,
+      "name": "§ 23-30",
+      "file": "23-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No camping day or night on town-owned or town-maintained property without a written exception from the town manager. Fines run $30 to $300. This covers town property only.",
+    "sections": [
+     189
+    ],
+    "cites": [
+     {
+      "n": 189,
+      "name": "§ 26-123",
+      "file": "26.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unnecessary noise that disturbs others is unlawful in town, except duly licensed loudspeakers. Peeling rubber, squealing tires, gunning engines and non-emergency horns are also banned.",
+    "sections": [
+     108,
+     209
+    ],
+    "cites": [
+     {
+      "n": 108,
+      "name": "§ 17-20",
+      "file": "17-unlawful-noise.md"
+     },
+     {
+      "n": 209,
+      "name": "§ 29-1",
+      "file": "29-parking-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Do I need a permit for fireworks?",
+    "a": "Consumer fireworks may be set off in town only with a permit from the fire chief and police chief. Doing so without one is disorderly conduct.",
+    "sections": [
+     115
+    ],
+    "cites": [
+     {
+      "n": 115,
+      "name": "§ 20-19",
+      "file": "20-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Up to two cars without current plates may be parked or stored outside an enclosed building or approved junk yard. Extra cars need plates and inspection stickers.",
+    "sections": [
+     555
+    ],
+    "cites": [
+     {
+      "n": 555,
+      "name": "M. Parking and Storage of Unlicensed Vehicles.…",
+      "file": "35-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What happens if a building is damaged and left unrepaired?",
+    "a": "A structure damaged by accident must be rebuilt, repaired or removed within one year of the damage.",
+    "sections": [
+     609
+    ],
+    "cites": [
+     {
+      "n": 609,
+      "name": "B. Building Permits",
+      "file": "35-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty applies, a violation of the town code is fined up to $1,000, and each day it continues is a separate offense. Some sections set their own fines.",
+    "sections": [
+     34
+    ],
+    "cites": [
+     {
+      "n": 34,
+      "name": "§ 1-15",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "The State Building Code (RSA 155-A), enforced under § A. Adoption by Reference (3/10/20)."
+  ],
+  "topics": {
+   "pets-and-animals": 7,
+   "yards-and-weeds": 10,
+   "fences": 1,
+   "noise": 7,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 32,
+   "traffic": 12,
+   "streets-and-sidewalks": 56,
+   "building-and-permits": 50,
+   "zoning": 190,
+   "housing-and-rentals": 40,
+   "nuisances": 5,
+   "home-business": 2,
+   "business-licenses": 25,
+   "alcohol-and-tobacco": 4,
+   "fire-and-fireworks": 1,
+   "signs": 1,
+   "utilities": 244,
+   "taxes-and-fees": 64,
+   "parks-and-public-property": 33,
+   "public-offenses": 13,
+   "health": 22,
+   "emergencies": 14,
+   "enforcement": 61,
+   "government": 64
+  }
+ }
+}

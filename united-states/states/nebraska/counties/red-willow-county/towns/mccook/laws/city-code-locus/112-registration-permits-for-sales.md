@@ -1,0 +1,296 @@
+---
+code: us-ne-mccook/code
+place: us-ne-mccook
+chapter: "Chapter 112. Registration permits for sales"
+sections: "656-673"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_32e6a72ea2b98b6bd5b97432"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 112. Registration permits for sales
+
+[United States](../../../../../../../../README.md) › [Nebraska](../../../../../../README.md) › [Red Willow County, NE](../../../../README.md) › [McCook, NE](../../README.md) › [All chapters](README.md) › **Chapter 112. Registration permits for sales**
+
+Registration permits, application fees, sales restrictions, permit revocation, appeals, police enforcement
+
+18 sections. The law starts [below the list](#656): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 112.01 Purpose](#656) | States the purpose of rules for peddlers and solicitors: preventing fraud and unwanted privacy invasions. |
+| [§ 112.02 Definitions](#657) | Defines itinerant merchants: temporary or traveling sellers using tents, vehicles or rented rooms. |
+| [§ 112.03 Registration permit required](#658) | Itinerant merchants, peddlers and solicitors need a city registration permit, and food sellers also need a state food permit. |
+| [§ 112.04 Exemptions from chapter](#659) | Farmers selling their own newspapers, firewood, Christmas trees, vegetables or fruit, and dairies on subscribed routes, are exempt. |
+| [§ 112.05 Application](#660) | Applicants must show ID and file a sworn application listing address, business locations, vehicle, and merchandise. |
+| [§ 112.06 Investigation and issuance](#661) | Police investigate a permit applicant within three work days; unlawful or threatening business can be denied. |
+| [§ 112.07 Fees](#662) | Peddler and solicitor permits carry daily or annual fees from the city fee schedule; annual fees are not prorated. |
+| [§ 112.08 Sales; restrictions](#663) | Door-to-door sales are allowed only from 8:00 a.m. to 8:00 p.m., and solicitors may not touch people without permission. |
+| [§ 112.09 Registration permit; contents](#664) | Peddler permits must list the holder, goods, places, dates and police signature, and repeat the nighttime limit. |
+| [§ 112.10 Registration permit; to be carried and exhibited](#665) | Peddlers must carry their permit while selling and show it to officers or buyers on request. |
+| [§ 112.11 Registration permit; to be posted](#666) | Vehicle and building sellers must post permits in view; others carry and show them on request. |
+| [§ 112.12 Registration permit; not transferable](#667) | Each peddler, solicitor or itinerant merchant needs a personal permit that cannot be used by anyone else. |
+| [§ 112.13 Permittee; further requirements](#668) | Merchants advertising smoke-damaged, bankruptcy or closeout sales must first swear to the reasons before the police chief. |
+| [§ 112.14 Registration permit; revocation](#669) | The City Manager may revoke a peddler permit after sending notice with reasons by registered mail. |
+| [§ 112.15 Registration permit; appeal of denial, revocation](#670) | Someone denied or stripped of a peddler permit may appeal in writing to City Council within 14 days. |
+| [§ 112.16 Registration permit; interstate commerce effect of chapter](#671) | The peddler chapter may not be enforced in a way that conflicts with interstate commerce. |
+| [§ 112.17 Sales; police enforcement](#672) | Police must inspect peddler and solicitor businesses and enforce this chapter against violators. |
+| [§ 112.99 Penalty](#673) | Violating the peddler rules is a misdemeanor, and each separate act counts as its own offense. |
+
+<!-- section us-ne-mccook/code/656 -->
+<a name="656"></a>
+
+## § 112.01 PURPOSE.
+
+<sub>[us-ne-mccook/code/656](#656)</sub>
+
+The purpose of this chapter is to prevent fraud and other crimes, to protect citizens of the city from undue invasions of privacy, from undue annoyance and harassment, and to maintain the health, safety, and welfare of residents of the city, by means of regulation of itinerant and transient merchants, peddlers, and solicitors.
+
+<!-- section us-ne-mccook/code/657 -->
+<a name="657"></a>
+
+## § 112.02 DEFINITIONS.
+
+<sub>[us-ne-mccook/code/657](#657)</sub>
+
+For the purpose of this chapter, the following definitions shall apply unless the context clearly indicates or requires a different meaning.
+
+**ITINERANT MERCHANT.** Includes the terms "transient merchant," "transient vendor," and "itinerant vendor" and means any person, firm or corporation who or which shall engage in, do or transact any temporary or transient business in the city, either in one locality or location or in traveling from place to place in the sale of goods, wares or merchandise, and who, for the purpose of carrying on such business, shall hire, lease, use or occupy any building or structure, motor vehicle, tent, car, boat or public room or any part thereof, including rooms in hotels, lodging houses, or houses of private entertainment, or any private or vacant lot or property for a period of less than one year, for the exhibition or sale of such goods, wares or merchandise. This definition shall include principals and their agents and employees, and persons forming partnerships. No person shall be exempt from the provisions of this chapter by reason of associating temporarily with any local dealer, trader or merchant, or by reason of conducting such temporary or transient business in connection with or as part of the business in the name of any local dealer, trader, merchant or auctioneer, unless the transient merchant is engaging in sales on property owned by and adjacent to a local merchant under the terms of an agreement whereby the local merchant is compensated for the use of his property according to a percentage of sales by the itinerant merchant.
+
+**PEDDLER.** Any person who shall carry from place to place any goods, wares or merchandise and offer to sell or barter the same, or actually sell or barter the same. All such persons who do not keep a regular place of business, whether it be a house or a vacant lot or elsewhere, open at all times in regular business hours and at the same place, who shall offer for sale goods, wares and merchandise, shall be deemed peddlers under this chapter. All persons who keep a regular place of business, open at all times in regular business hours and at the same place, who shall, elsewhere than at such regular place of business, personally or through their agents, offer for sale or sell and, at the time of such offering for sale, deliver goods, wares and merchandise, shall also be deemed peddlers as above, but this Section shall not apply to those who sell or offer for sale in person, any item set forth in § 112.04. This chapter shall not include any peddler who sells to permitted dealers or retailers only, but shall apply to any person who solicits orders and, as a separate transaction, makes deliveries to purchasers as part of a scheme or design to evade the provisions of this chapter.
+
+**SOLICITOR.** Any person, whether a resident of the city or not, traveling by foot, wagon, motor vehicle or any other type of conveyance from house to house or from street to street, or operating from a fixed location on or near a street or house not
+owned by that person, taking or attempting to take orders for the sale of goods, wares or merchandise, subscriptions or personal property of any nature whatsoever for future delivery, or for services to be furnished or performed in the future, whether or not such individual has, carries or exposes for sale a sample of such sale or whether he or she is collecting advance payments on such sale or not; or soliciting money or anything of value on behalf of himself or herself, or another, whether or not in exchange for goods, wares or merchandise.
+
+<!-- section us-ne-mccook/code/658 -->
+<a name="658"></a>
+
+## § 112.03 REGISTRATION PERMIT REQUIRED.
+
+<sub>[us-ne-mccook/code/658](#658)</sub>
+
+(A) It is unlawful for any itinerant merchant, peddler, or solicitor, other than a solicitor doing business by appointment, to engage in any such business within the city without first obtaining and possessing a valid registration permit therefore in compliance with the provisions of this chapter. In addition to the permit required under this section, any person who shall sell edible products must also obtain the applicable food license or health permit under the provisions of state law. No permit shall be issued by the city without such proof being presented at the time application is made to the City Clerk for an itinerant merchant, peddler or solicitor permit.
+
+(B) A permit issued under this chapter shall not be used or represented in any manner as an endorsement by the city or by any department, officer or employee thereof.
+
+Penalty, see § 112.99
+
+<!-- section us-ne-mccook/code/659 -->
+<a name="659"></a>
+
+## § 112.04 EXEMPTIONS FROM CHAPTER.
+
+<sub>[us-ne-mccook/code/659](#659)</sub>
+
+The provisions of this chapter shall not apply to, nor shall the terms peddler, solicitor, or itinerant merchant be construed to include, the following:
+
+(A) Persons, including farmers or farmers’ cooperative associations, selling, offering for sale or soliciting orders for the following items grown or produced by them and not purchased by them for sale: newspapers, firewood, Christmas trees, vegetables, or fruits; provided, that a dairy who uses on the streets of the city one or more delivery trucks or vehicles, may sell and deliver from its trucks, or vehicles, milk, butter, cream and eggs, dairy products, and frozen food products on customer subscribed routes.
+
+(B) Persons soliciting on behalf of a candidate for public office or on behalf of a political party.
+
+(C) Salesman or agents for wholesale houses or firms who solicit orders from, or sell to, retail dealers in the county for resale or other commercial purposes or to manufacturers for manufacturing or other commercial purposes.
+
+(D) Sales to wholesale or retail merchants, by sample, for future delivery made by representatives of established wholesalers or manufacturers.
+
+(E) A manufacturer taxable on intangible property by the state who peddles the goods, wares or merchandise manufactured by him at the plant, the intangible property of which is taxed by the state and who peddles no other goods, wares or merchandise.
+
+(F) Yard sales conducted on residentially zoned property.
+
+(G) The distribution of goods for which there is no charge.
+
+(H) Persons giving, selling or offering for sale goods, wares or merchandise, or soliciting orders for sale of same who qualify as bona fide nonprofit organizations under Section 501(c) of the Internal Revenue Code or which are organized and operated exclusively for nonprofit, religious, charitable, educational or civic purposes or where persons selling or offering for sale goods, wares or merchandise, or soliciting orders for sale of the same do so in an event held exclusively for nonprofit, religious, charitable, educational or civic purposes.
+
+<!-- section us-ne-mccook/code/660 -->
+<a name="660"></a>
+
+## § 112.05 APPLICATION.
+
+<sub>[us-ne-mccook/code/660](#660)</sub>
+
+At the time of application, applicants for a registration permit shall present a valid driver’s permit or other acceptable form of identification and file with the City Clerk a written sworn application signed by the applicant showing the following:
+
+(A) The local and permanent address and phone number of the applicant.
+
+(B) The place or places in the city where it is proposed to carry on the applicant’s business and the length of time which it is proposed such business shall be conducted.
+
+(C) The identification of any automotive vehicle being used.
+
+(D) A statement of the nature of the merchandise to be sold or offered for sale by the applicant.
+
+(E) The name, address, and phone number of the individual, partnership, firm, or corporation for whose account the business will be carried on, if any.
+
+(F) A disclaimer of city liability relating to any action caused or charged against the applicant.
+
+(G) Such other relevant information as may be required for the investigation of the applicant.
+
+(H) The applicant’s state sales tax permit number and Federal tax identification number.
+
+<!-- section us-ne-mccook/code/661 -->
+<a name="661"></a>
+
+## § 112.06 INVESTIGATION AND ISSUANCE.
+
+<sub>[us-ne-mccook/code/661](#661)</sub>
+
+(A) Upon receipt of such application, a copy shall be referred to the Chief of Police, who shall cause within three work days after the receipt thereof such an investigation of the applicant to the extent permitted by law and facilities, and, if applicable, the individual, partnership, firm or corporation who the applicant is representing, to be made as he or she deems necessary for the protection of the public good. If, as a result of such investigation, the applicant’s character or business responsibility is found to be unsatisfactory, the Chief of Police shall endorse on such application his or her disapproval and his or her reasons for the same, and return the said application to the City Clerk, who shall notify the applicant that his or her application is disapproved and that no permit will be issued. Similarly, if the business responsibility of the individual, partnership, firm or corporation who the applicant is representing is found to be unsatisfactory, the Chief of Police shall endorse on such application his disapproval and his reasons for the same, and return the said application to the City Clerk, who shall notify the applicant that his/her application is disapproved and that no permit will be issued.
+
+(B) No permit shall be issued to any person:
+
+(1) Who has been convicted of or who is currently under indictment for a felony, or a crime involving moral turpitude within ten years preceding the date of the filing of such application with the City Clerk.
+
+(2) Who is under the age of 16.
+
+(3) Whose permit has previously been revoked for one of the following:
+
+(a) Any fraud, misrepresentation, or false statement contained in the application for a permit.
+
+(b) Any fraud, misrepresentation, or false statement made in connection with the selling of goods, wares, or merchandise.
+
+(c) Any violation of this chapter and its stipulations contained within.
+
+(d) Conviction of the permittee of any felony or of a misdemeanor involving moral turpitude.
+
+(e) Conducting the business permitted under this chapter in an unlawful manner or in such a manner as to threaten the health, safety, or general welfare of the public.
+
+(C) If, as a result of the investigation, the character and business responsibility of the applicant and, if applicable, the individual, partnership, firm or corporation the applicant is representing, are found to be satisfactory, the Chief of Police shall endorse on the application the approval and return the application to the City Clerk, who shall notify the applicant that his/her application has been approved.
+
+Penalty, see § 112.99
+
+<!-- section us-ne-mccook/code/662 -->
+<a name="662"></a>
+
+## § 112.07 FEES.
+
+<sub>[us-ne-mccook/code/662](#662)</sub>
+
+The daily and/or annual registration permit fee for each itinerant merchant, peddler, or solicitor shall be as set forth in the city comprehensive fee schedule per day per person, and/or annually per person, for the calendar year beginning January 1 and ending December 31; the annual fee shall not be pro-rated.
+
+<!-- section us-ne-mccook/code/663 -->
+<a name="663"></a>
+
+## § 112.08 SALES; RESTRICTIONS.
+
+<sub>[us-ne-mccook/code/663](#663)</sub>
+
+All solicitations to private residences, including but not limited to homes, residences, rooming houses, duplexes, and apartments shall occur only between the hours of 8:00 a.m. and 8:00 p.m., unless otherwise posted and prohibited by the private property owner or by someone with apparent authority to act for the owner. This regulation does not apply where the solicitor is on the property by the express, prior invitation of the person residing on the premises. A person engaged in solicitation shall not:
+
+(A) Make physical contact with the person being solicited unless that person’s permission is obtained.
+
+(B) Misrepresent the purpose of the solicitation.
+
+(C) Misrepresent the affiliation of those engaged in the solicitation.
+
+(D) Continue efforts to solicit from an individual once that individual informs the solicitor that he or she does not wish to give anything to or buy anything from that solicitor.
+
+(E) Represent the issuance of any permit or registration under this chapter as an endorsement or recommendation of the solicitation.
+
+(F) Enter upon any private premises when the same is posted with a sign stating: "No Peddlers Allowed" or "No Solicitation" or other words to that effect.
+
+(G) Block, obstruct, or unduly hinder passage on public sidewalks or passageways. For the purposes of this chapter, the judgment of a police officer, exercised in good faith, shall be deemed conclusive as to whether an area is blocked, obstructed, passage is hindered, or the public is impeded or inconvenienced.
+
+Penalty, see § 112.99
+
+<!-- section us-ne-mccook/code/664 -->
+<a name="664"></a>
+
+## § 112.09 REGISTRATION PERMIT; CONTENTS.
+
+<sub>[us-ne-mccook/code/664](#664)</sub>
+
+A permit issued under this chapter shall contain a permit number, the name of the permit holder, the kind of goods to be
+sold thereunder, the name of the employer, if any, the date of issuance, the date of expiration, a listing of the places which the applicant has identified as the place or places at which he or she intends to do business, and the signature of the Chief of Police or his or her authorized agent. Every permit shall set out the prohibition of nighttime solicitation set forth in § 112.08.
+
+<!-- section us-ne-mccook/code/665 -->
+<a name="665"></a>
+
+## § 112.10 REGISTRATION PERMIT; TO BE CARRIED AND EXHIBITED.
+
+<sub>[us-ne-mccook/code/665](#665)</sub>
+
+Every peddler and solicitor or itinerant merchant shall carry the permit issued to him or her under this chapter on his or her person at all times while engaged in selling, peddling or soliciting in the city. It shall also be the duty of every peddler and solicitor to exhibit such permit when requested so to do by any law enforcement officer or other department personnel designated by the Chief of Police, or any person with whom the peddler, solicitor or itinerant merchant attempts to do business.
+
+<!-- section us-ne-mccook/code/666 -->
+<a name="666"></a>
+
+## § 112.11 REGISTRATION PERMIT; TO BE POSTED.
+
+<sub>[us-ne-mccook/code/666](#666)</sub>
+
+(A) The permit to the permittee hereunder by the City Clerk shall be posted in a conspicuous place if the permittee is using a vehicle or a building in his/her business and otherwise must be kept by the person and exhibited at any time upon request.
+
+(B) Any person who shall exercise the vocation of an itinerant merchant, peddler or solicitor shall display the permit, and permit expiration date issued by the City Clerk. Transient merchants shall post conspicuously in their place of business the permit issued hereunder, which permit shall be shown at the request of any citizen or law enforcement officer.
+
+<!-- section us-ne-mccook/code/667 -->
+<a name="667"></a>
+
+## § 112.12 REGISTRATION PERMIT; NOT TRANSFERABLE.
+
+<sub>[us-ne-mccook/code/667](#667)</sub>
+
+Each peddler, solicitor, or itinerant merchant must secure a personal permit. No permit shall be used at any time by any person other than the person to whom it is issued.
+
+Penalty, see § 112.99
+
+<!-- section us-ne-mccook/code/668 -->
+<a name="668"></a>
+
+## § 112.13 PERMITTEE; FURTHER REQUIREMENTS.
+
+<sub>[us-ne-mccook/code/668](#668)</sub>
+
+(A) No itinerant merchant shall advertise, represent or hold any sale as an insurer, bankrupt, insolvent, assignee, trustee, estate, executor, administrator, receiver, wholesaler or manufacturer’s closing out sale, or as a sale of any goods damaged by smoke, fire, wreck, water, or otherwise, or in any similar form, unless he or she shall have first so stated under oath before the Chief of Police or his or her designee, either in the application form required hereunder, or in a supplementary application subsequently filed and copied on the permit, all the facts relating to the reasons and character of such sale so advertised or represented; including a statement of the names of the persons from whom the goods, wares or merchandise were obtained, the date of delivery to the person applying for the permit, and the place from which such goods, wares, and merchandise were last taken, and all details necessary to locate exactly and fully identify all goods, wares and merchandise to be so sold.
+
+(B) Any false statement in an application, either original or supplementary, under this section, and any failure on the part of the permittee to comply with all requirements of this section, shall subject such itinerant merchant, peddler or solicitor to the same penalty as if he or she had no permit.
+
+(C) No itinerant merchant, peddler, or solicitor shall conduct business or sales upon or from any public property, including but not limited to, public streets including right-of-way, sidewalks, alleys, drives, parking lots, parks, unless authorized by the City Council in accordance with the terms of Neb. RS 19-4301.
+
+Penalty, see § 112.99
+
+<!-- section us-ne-mccook/code/669 -->
+<a name="669"></a>
+
+## § 112.14 REGISTRATION PERMIT; REVOCATION.
+
+<sub>[us-ne-mccook/code/669](#669)</sub>
+
+Permits issued pursuant to this chapter may be revoked by the City Manager, after notice has been issued. The notice shall include the City Manager’s reasoning for such revocation. Notice shall be sent by registered mail, postage prepaid, to the permittee at his or her last known permanent address.
+
+<!-- section us-ne-mccook/code/670 -->
+<a name="670"></a>
+
+## § 112.15 REGISTRATION PERMIT; APPEAL OF DENIAL, REVOCATION.
+
+<sub>[us-ne-mccook/code/670](#670)</sub>
+
+Any person aggrieved by the decision of the City Manager in regard to the denial of an application for a permit under this chapter or in connection with the revocation of a permit shall have the right to appeal to the City Council. Such appeal shall be taken by filing with the Council, within 14 days after notice of the decision has been mailed to such person’s last known permanent address, a written statement setting forth the grounds for appeal. The Council shall set the time and place for a hearing on such appeal and notice of such hearing shall be sent by registered mail, postage prepaid, to the permittee at his or her last known permanent address. The order of the Council on such appeal shall be final.
+
+<!-- section us-ne-mccook/code/671 -->
+<a name="671"></a>
+
+## § 112.16 REGISTRATION PERMIT; INTERSTATE COMMERCE EFFECT OF CHAPTER.
+
+<sub>[us-ne-mccook/code/671](#671)</sub>
+
+Nothing in this chapter shall be construed or enforced so as to be in derogation of interstate commerce.
+
+<!-- section us-ne-mccook/code/672 -->
+<a name="672"></a>
+
+## § 112.17 SALES; POLICE ENFORCEMENT.
+
+<sub>[us-ne-mccook/code/672](#672)</sub>
+
+It shall be the duty of the city police to examine all places of business and persons subject to the provisions of this chapter
+and to enforce the provisions herein against any person found to be violating the same.
+
+<!-- section us-ne-mccook/code/673 -->
+<a name="673"></a>
+
+## § 112.99 PENALTY.
+
+<sub>[us-ne-mccook/code/673](#673)</sub>
+
+Any person, partnership, firm or corporation violating any of the provisions of this chapter shall be deemed guilty of a misdemeanor and, upon conviction, shall be punished in accordance with § 10.99. Each distinct act or violation of the terms of this chapter shall constitute a separate offense.

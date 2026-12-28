@@ -1,0 +1,1056 @@
+{
+ "us-nv-douglas-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 2024,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How chapters and sections are numbered and cited",
+    "first": 12,
+    "last": 12,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "001-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Code adoption, citation, severability, general penalties, civil infractions",
+    "first": 30,
+    "last": 49,
+    "sections": 18
+   },
+   {
+    "key": "2",
+    "file": "002-county-administration-1.md",
+    "label": "Title 2. County administration (part 1 of 2)",
+    "name": "County administration",
+    "about": "Employee pay plans, probation, evaluations, layoffs, leave, hearings",
+    "part": 1,
+    "parts": 2,
+    "first": 71,
+    "last": 140,
+    "sections": 70
+   },
+   {
+    "key": "2",
+    "file": "002-county-administration-2.md",
+    "label": "Title 2. County administration (part 2 of 2)",
+    "name": "County administration",
+    "about": "Public guardian office, emergency management, advisory boards, appraisers",
+    "part": 2,
+    "parts": 2,
+    "first": 141,
+    "last": 247,
+    "sections": 105
+   },
+   {
+    "key": "3",
+    "file": "003-taxes-and-fees-1.md",
+    "label": "Title 3. Taxes and fees (part 1 of 3)",
+    "name": "Taxes and fees",
+    "about": "Sales tax permits, returns, resale certificates, penalties, collection, liens",
+    "part": 1,
+    "parts": 3,
+    "first": 255,
+    "last": 381,
+    "sections": 127
+   },
+   {
+    "key": "3",
+    "file": "003-taxes-and-fees-2.md",
+    "label": "Title 3. Taxes and fees (part 2 of 3)",
+    "name": "Taxes and fees",
+    "about": "Use tax, motor fuel tax reports, tax refunds, penalties, tax proceeds",
+    "part": 2,
+    "parts": 3,
+    "first": 382,
+    "last": 502,
+    "sections": 121
+   },
+   {
+    "key": "3",
+    "file": "003-taxes-and-fees-3.md",
+    "label": "Title 3. Taxes and fees (part 3 of 3)",
+    "name": "Taxes and fees",
+    "about": "Park taxes, court filing fees, court security fund, utility license fee",
+    "part": 3,
+    "parts": 3,
+    "first": 503,
+    "last": 616,
+    "sections": 113
+   },
+   {
+    "key": "5",
+    "file": "005-business-and-liquor-licenses-1.md",
+    "label": "Title 5. Business and liquor licenses (part 1 of 3)",
+    "name": "Business and liquor licenses",
+    "about": "Liquor licenses, applications, transfers, revocations, license duration, penalties",
+    "part": 1,
+    "parts": 3,
+    "first": 626,
+    "last": 720,
+    "sections": 95
+   },
+   {
+    "key": "5",
+    "file": "005-business-and-liquor-licenses-2.md",
+    "label": "Title 5. Business and liquor licenses (part 2 of 3)",
+    "name": "Business and liquor licenses",
+    "about": "Escort bureaus, solicitation permits, franchise fees, adult business licenses",
+    "part": 2,
+    "parts": 3,
+    "first": 721,
+    "last": 786,
+    "sections": 66
+   },
+   {
+    "key": "5",
+    "file": "005-business-and-liquor-licenses-3.md",
+    "label": "Title 5. Business and liquor licenses (part 3 of 3)",
+    "name": "Business and liquor licenses",
+    "about": "Adult arcades, bookstores, revues, nonconforming businesses, injunctions",
+    "part": 3,
+    "parts": 3,
+    "first": 787,
+    "last": 791,
+    "sections": 5
+   },
+   {
+    "key": "6",
+    "file": "006-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, rabies vaccines, barking, vicious dogs, dogs at large, impoundment",
+    "first": 796,
+    "last": 847,
+    "sections": 49
+   },
+   {
+    "key": "8",
+    "file": "008-health-and-safety.md",
+    "label": "Title 8. Health and safety",
+    "name": "Health and safety",
+    "about": "Air pollution permits, open burning rules, fireworks permits, coroner duties",
+    "first": 857,
+    "last": 926,
+    "sections": 69
+   },
+   {
+    "key": "9",
+    "file": "009-public-offenses-1.md",
+    "label": "Title 9. Public offenses (part 1 of 2)",
+    "name": "Public offenses",
+    "about": "Trespass, battery, petit larceny, vagrancy, prostitution, intoxication, convict registration",
+    "part": 1,
+    "parts": 2,
+    "first": 943,
+    "last": 1048,
+    "sections": 104
+   },
+   {
+    "key": "9",
+    "file": "009-public-offenses-2.md",
+    "label": "Title 9. Public offenses (part 2 of 2)",
+    "name": "Public offenses",
+    "about": "Tobacco tax, cemetery damage, fire rules, water waste, assumed names",
+    "part": 2,
+    "parts": 2,
+    "first": 1049,
+    "last": 1115,
+    "sections": 67
+   },
+   {
+    "key": "10",
+    "file": "010-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signs, parking rules, speed limits, parking fees, moped and motorcycle limits",
+    "first": 1124,
+    "last": 1175,
+    "sections": 49
+   },
+   {
+    "key": "12",
+    "file": "012-roads-and-right-of-way.md",
+    "label": "Title 12. Roads and right-of-way",
+    "name": "Roads and right-of-way",
+    "about": "Right-of-way permits, utility work, road obstructions, snow dumping",
+    "first": 1179,
+    "last": 1198,
+    "sections": 20
+   },
+   {
+    "key": "13",
+    "file": "013-parks-and-recreation.md",
+    "label": "Title 13. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park permits, dogs, camping, fires, swimming, glass, handbills",
+    "first": 1200,
+    "last": 1238,
+    "sections": 38
+   },
+   {
+    "key": "14",
+    "file": "014-airport-rules.md",
+    "label": "Title 14. Airport rules",
+    "name": "Airport rules",
+    "about": "Airport definitions, airport manager, aircraft regulations, penalties",
+    "first": 1240,
+    "last": 1243,
+    "sections": 4
+   },
+   {
+    "key": "18",
+    "file": "018-unincorporated-towns-1.md",
+    "label": "Title 18. Unincorporated towns (part 1 of 2)",
+    "name": "Unincorporated towns",
+    "about": "Town boundaries, water service, sidewalks, town advisory board, project review",
+    "part": 1,
+    "parts": 2,
+    "first": 1248,
+    "last": 1302,
+    "sections": 55
+   },
+   {
+    "key": "18",
+    "file": "018-unincorporated-towns-2.md",
+    "label": "Title 18. Unincorporated towns (part 2 of 2)",
+    "name": "Unincorporated towns",
+    "about": "Fire protection districts, ambulance service levels and fees, town boundaries, dog restrictions",
+    "part": 2,
+    "parts": 2,
+    "first": 1303,
+    "last": 1334,
+    "sections": 30
+   },
+   {
+    "key": "19",
+    "file": "019-airport-and-trash-pickup.md",
+    "label": "Title 19. Airport and trash pickup",
+    "name": "Airport and trash pickup",
+    "about": "Airport runway length and loads, mandatory garbage pickup",
+    "first": 1343,
+    "last": 1344,
+    "sections": 2
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-1.md",
+    "label": "Title 20. Zoning and development (part 1 of 13)",
+    "name": "Zoning and development",
+    "about": "Development permits, design criteria, public hearings, floodplain administrator, fees",
+    "part": 1,
+    "parts": 13,
+    "first": 1394,
+    "last": 1479,
+    "sections": 85
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-2.md",
+    "label": "Title 20. Zoning and development (part 2 of 13)",
+    "name": "Zoning and development",
+    "about": "Flood hazard areas, alluvial fans, drainage, road networks, reserve strips",
+    "part": 2,
+    "parts": 13,
+    "first": 1480,
+    "last": 1554,
+    "sections": 74
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-3.md",
+    "label": "Title 20. Zoning and development (part 3 of 13)",
+    "name": "Zoning and development",
+    "about": "Assessments, county liens, mowing and clean-up, master plan and variance procedures",
+    "part": 3,
+    "parts": 13,
+    "first": 1555,
+    "last": 1642,
+    "sections": 83
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-4.md",
+    "label": "Title 20. Zoning and development (part 4 of 13)",
+    "name": "Zoning and development",
+    "about": "Design review, sign permits, temporary banners, balloons, temporary use permits",
+    "part": 4,
+    "parts": 13,
+    "first": 1644,
+    "last": 1682,
+    "sections": 38
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-5.md",
+    "label": "Title 20. Zoning and development (part 5 of 13)",
+    "name": "Zoning and development",
+    "about": "Non-residential use tables, commercial, industrial, mining and lodging uses",
+    "part": 5,
+    "parts": 13,
+    "first": 1683,
+    "last": 1702,
+    "sections": 20
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-6.md",
+    "label": "Title 20. Zoning and development (part 6 of 13)",
+    "name": "Zoning and development",
+    "about": "Accessory dwellings, bed and breakfasts, density bonus, manufactured homes, RVs",
+    "part": 6,
+    "parts": 13,
+    "first": 1704,
+    "last": 1758,
+    "sections": 50
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-7.md",
+    "label": "Title 20. Zoning and development (part 7 of 13)",
+    "name": "Zoning and development",
+    "about": "Mini-storage, service station conversions, telecom sites, heliports, planned developments, gaming districts",
+    "part": 7,
+    "parts": 13,
+    "first": 1759,
+    "last": 1847,
+    "sections": 84
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-8.md",
+    "label": "Title 20. Zoning and development (part 8 of 13)",
+    "name": "Zoning and development",
+    "about": "Solid waste, junk, noxious weeds, public nuisances, parking lot standards",
+    "part": 8,
+    "parts": 13,
+    "first": 1849,
+    "last": 1899,
+    "sections": 51
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-9.md",
+    "label": "Title 20. Zoning and development (part 9 of 13)",
+    "name": "Zoning and development",
+    "about": "Excess parking, landscape plans, signs, nonconforming uses, amortization",
+    "part": 9,
+    "parts": 13,
+    "first": 1900,
+    "last": 1978,
+    "sections": 78
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-10.md",
+    "label": "Title 20. Zoning and development (part 10 of 13)",
+    "name": "Zoning and development",
+    "about": "Plan area statements, setbacks, heights, South Shore area plan",
+    "part": 10,
+    "parts": 13,
+    "first": 1979,
+    "last": 2013,
+    "sections": 31
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-11.md",
+    "label": "Title 20. Zoning and development (part 11 of 13)",
+    "name": "Zoning and development",
+    "about": "Signs, Tahoe regional agency code, shorezone, subdivision and parcel maps",
+    "part": 11,
+    "parts": 13,
+    "first": 2014,
+    "last": 2069,
+    "sections": 56
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-12.md",
+    "label": "Title 20. Zoning and development (part 12 of 13)",
+    "name": "Zoning and development",
+    "about": "Land division maps, ranch heritage parcels, security, model home permits",
+    "part": 12,
+    "parts": 13,
+    "first": 2070,
+    "last": 2145,
+    "sections": 74
+   },
+   {
+    "key": "20",
+    "file": "020-zoning-and-development-13.md",
+    "label": "Title 20. Zoning and development (part 13 of 13)",
+    "name": "Zoning and development",
+    "about": "Road naming, address numbering, address signs, road name notices, address appeals",
+    "part": 13,
+    "parts": 13,
+    "first": 2147,
+    "last": 2166,
+    "sections": 19
+   },
+   {
+    "key": "105",
+    "file": "105-building-permits.md",
+    "label": "Title 105. Building permits",
+    "name": "Building permits",
+    "about": "Permit requirements, exemptions, applications, expiration, comprehensive permits",
+    "first": 2168,
+    "last": 2175,
+    "sections": 8
+   },
+   {
+    "key": "107",
+    "file": "107-building-plans-and-records.md",
+    "label": "Title 107. Building plans and records",
+    "name": "Building plans and records",
+    "about": "General construction document rules, retaining plans",
+    "first": 2176,
+    "last": 2177,
+    "sections": 2
+   },
+   {
+    "key": "109",
+    "file": "109-building-permit-fees.md",
+    "label": "Title 109. Building permit fees",
+    "name": "Building permit fees",
+    "about": "Permit fee schedule, building permit valuations",
+    "first": 2178,
+    "last": 2179,
+    "sections": 2
+   },
+   {
+    "key": "110",
+    "file": "110-building-inspections.md",
+    "label": "Title 110. Building inspections",
+    "name": "Building inspections",
+    "about": "Framing inspection timing, rough electrical and plumbing approvals",
+    "first": 2180,
+    "last": 2180,
+    "sections": 1
+   },
+   {
+    "key": "112",
+    "file": "112-new-multi-unit-buildings.md",
+    "label": "Title 112. New multi-unit buildings",
+    "name": "New multi-unit buildings",
+    "about": "Newly constructed multiple-unit residential and commercial buildings",
+    "first": 2181,
+    "last": 2181,
+    "sections": 1
+   },
+   {
+    "key": "308",
+    "file": "308-building-occupancy-classes.md",
+    "label": "Title 308. Building occupancy classes",
+    "name": "Building occupancy classes",
+    "about": "Institutional and day care classes, care for three or fewer people",
+    "first": 2182,
+    "last": 2186,
+    "sections": 5
+   },
+   {
+    "key": "310",
+    "file": "310-building-occupancy-classes.md",
+    "label": "Title 310. Building occupancy classes",
+    "name": "Building occupancy classes",
+    "about": "Residential group R-3 and R-4 classes, transitional living facilities",
+    "first": 2187,
+    "last": 2189,
+    "sections": 3
+   },
+   {
+    "key": "403",
+    "file": "403-stairways-and-exits.md",
+    "label": "Title 403. Stairways and exits",
+    "name": "Stairways and exits",
+    "about": "Stairway door locking rules, smokeproof enclosures",
+    "first": 2190,
+    "last": 2191,
+    "sections": 2
+   },
+   {
+    "key": "903",
+    "file": "903-fire-sprinkler-systems.md",
+    "label": "Title 903. Fire sprinkler systems",
+    "name": "Fire sprinkler systems",
+    "about": "Automatic sprinkler requirements for new larger buildings",
+    "first": 2192,
+    "last": 2192,
+    "sections": 1
+   },
+   {
+    "key": "907",
+    "file": "907-fire-alarm-systems.md",
+    "label": "Title 907. Fire alarm systems",
+    "name": "Fire alarm systems",
+    "about": "Fire alarm sound levels, visible alarms",
+    "first": 2193,
+    "last": 2194,
+    "sections": 2
+   },
+   {
+    "key": "1010",
+    "file": "1010-stairways-and-exits.md",
+    "label": "Title 1010. Stairways and exits",
+    "name": "Stairways and exits",
+    "about": "Interior stairway door operation, exceptions",
+    "first": 2195,
+    "last": 2196,
+    "sections": 2
+   },
+   {
+    "key": "1023",
+    "file": "1023-stairways-and-exits.md",
+    "label": "Title 1023. Stairways and exits",
+    "name": "Stairways and exits",
+    "about": "Stairway identification sign size and lettering",
+    "first": 2197,
+    "last": 2197,
+    "sections": 1
+   },
+   {
+    "key": "1503",
+    "file": "1503-snow-loads.md",
+    "label": "Title 1503. Snow loads",
+    "name": "Snow loads",
+    "about": "Ground snow load tables, Northern Nevada locations, general rules",
+    "first": 2198,
+    "last": 2199,
+    "sections": 2
+   },
+   {
+    "key": "1609",
+    "file": "1609-residential-building-code.md",
+    "label": "Title 1609. Residential building code",
+    "name": "Residential building code",
+    "about": "Wind exposure, residential permits, footings, pipe sizing, permit fees",
+    "first": 2200,
+    "last": 2217,
+    "sections": 17
+   },
+   {
+    "key": "104",
+    "file": "104-plumbing-and-water.md",
+    "label": "Title 104. Plumbing and water",
+    "name": "Plumbing and water",
+    "about": "Plumbing permit requirements and fees, separate permits",
+    "first": 2218,
+    "last": 2219,
+    "sections": 2
+   },
+   {
+    "key": "603",
+    "file": "603-plumbing-and-water.md",
+    "label": "Title 603. Plumbing and water",
+    "name": "Plumbing and water",
+    "about": "Backflow prevention devices, testing by certified testers, installation",
+    "first": 2220,
+    "last": 2220,
+    "sections": 1
+   },
+   {
+    "key": "604",
+    "file": "604-plumbing-and-water.md",
+    "label": "Title 604. Plumbing and water",
+    "name": "Plumbing and water",
+    "about": "Galvanized iron water fittings, pipe clearance above grade",
+    "first": 2221,
+    "last": 2221,
+    "sections": 1
+   },
+   {
+    "key": "608",
+    "file": "608-plumbing-and-water.md",
+    "label": "Title 608. Plumbing and water",
+    "name": "Plumbing and water",
+    "about": "Water pressure limits, pressure regulators",
+    "first": 2222,
+    "last": 2222,
+    "sections": 1
+   },
+   {
+    "key": "610",
+    "file": "610-plumbing-and-water.md",
+    "label": "Title 610. Plumbing and water",
+    "name": "Plumbing and water",
+    "about": "Water meter and supply pipe sizing by total demand",
+    "first": 2223,
+    "last": 2223,
+    "sections": 1
+   },
+   {
+    "key": "90",
+    "file": "090-electrical-code.md",
+    "label": "Title 90. Electrical code",
+    "name": "Electrical code",
+    "about": "Electrical code scope, definitions, special occupancies, permit exemptions",
+    "first": 2224,
+    "last": 2226,
+    "sections": 3
+   },
+   {
+    "key": "230",
+    "file": "230-electrical-code.md",
+    "label": "Title 230. Electrical code",
+    "name": "Electrical code",
+    "about": "Electrical service grouping and identification",
+    "first": 2227,
+    "last": 2228,
+    "sections": 2
+   },
+   {
+    "key": "680",
+    "file": "680-electrical-code.md",
+    "label": "Title 680. Electrical code",
+    "name": "Electrical code",
+    "about": "Electrical access for hydromassage bathtubs",
+    "first": 2229,
+    "last": 2229,
+    "sections": 1
+   },
+   {
+    "key": "80",
+    "file": "080-energy-and-fire-codes.md",
+    "label": "Title 80. Energy and fire codes",
+    "name": "Energy and fire codes",
+    "about": "Building energy rules, duct testing, fuel gas and fire code revisions",
+    "first": 2230,
+    "last": 2242,
+    "sections": 12
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Apply for a county dog license with the fee and a vet's rabies vaccination certificate. Working and service dogs are exempt from the fee. Dogs may not run at large.",
+    "sections": [
+     799,
+     800,
+     822
+    ],
+    "cites": [
+     {
+      "n": 799,
+      "name": "§ 6.08.020",
+      "file": "006-animal-control.md"
+     },
+     {
+      "n": 800,
+      "name": "§ 6.08.030",
+      "file": "006-animal-control.md"
+     },
+     {
+      "n": 822,
+      "name": "§ 6.20.010",
+      "file": "006-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over ten inches tall count as noxious vegetation under the code. Agricultural crops are excluded from that definition.",
+    "sections": [
+     1853
+    ],
+    "cites": [
+     {
+      "n": 1853,
+      "name": "§ 20.691.020",
+      "file": "020-zoning-and-development-8.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In the GH district, fences max six feet, no chain link, plywood or barbed wire, and need a Certificate of Appropriateness. Elsewhere, street-facing fences: five feet if natural materials.",
+    "sections": [
+     1833,
+     1851
+    ],
+    "cites": [
+     {
+      "n": 1833,
+      "name": "§ 20.680.130",
+      "file": "020-zoning-and-development-7.md"
+     },
+     {
+      "n": 1851,
+      "name": "§ 20.690.030",
+      "file": "020-zoning-and-development-8.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making loud or unusual noise that disturbs the peace of a neighborhood, person or family is unlawful. The disturbing-the-peace rule requires that it be malicious and willful.",
+    "sections": [
+     963,
+     965
+    ],
+    "cites": [
+     {
+      "n": 963,
+      "name": "§ 9.24.010",
+      "file": "009-public-offenses-1.md"
+     },
+     {
+      "n": 965,
+      "name": "§ 9.24.030",
+      "file": "009-public-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "In the Town of Minden, town trash collection is mandatory for residential areas, and the recorded owner pays. Commercial garbage collection is mandatory too, except tire stores and medical-care providers.",
+    "sections": [
+     1263,
+     845
+    ],
+    "cites": [
+     {
+      "n": 1263,
+      "name": "A. Residential",
+      "file": "018-unincorporated-towns-1.md"
+     },
+     {
+      "n": 845,
+      "name": "§ 6.32.030",
+      "file": "006-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning rubbish, garbage, treated wood, construction debris or paint is prohibited. Leaves aren't named; the fire district decides what counts. Leaving a fire unextinguished is a misdemeanor.",
+    "sections": [
+     868,
+     1092
+    ],
+    "cites": [
+     {
+      "n": 868,
+      "name": "§ 8.12.022",
+      "file": "008-health-and-safety.md"
+     },
+     {
+      "n": 1092,
+      "name": "§ 9.475.020",
+      "file": "009-public-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Unhitched trailers may not park on public streets. Vehicles over 8,000 unloaded pounds or 24 feet long may not park on public streets except to load. RVs follow another rule.",
+    "sections": [
+     1147,
+     1894
+    ],
+    "cites": [
+     {
+      "n": 1147,
+      "name": "§ 10.12.030",
+      "file": "010-traffic-and-parking.md"
+     },
+     {
+      "n": 1894,
+      "name": "§ 20.692.080",
+      "file": "020-zoning-and-development-8.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "No more than four garage sales per calendar year in the county, each lasting no longer than three days. Sales by qualifying nonprofit organizations are exempt.",
+    "sections": [
+     1872
+    ],
+    "cites": [
+     {
+      "n": 1872,
+      "name": "§ 20.691.210",
+      "file": "020-zoning-and-development-8.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed as an accessory use in all districts. Limited to 25% of the home's floor area, with no outside storage, no hazardous material storage, and no neighborhood-degrading traffic.",
+    "sections": [
+     1712,
+     1751
+    ],
+    "cites": [
+     {
+      "n": 1712,
+      "name": "§ 20.664.085",
+      "file": "020-zoning-and-development-6.md"
+     },
+     {
+      "n": 1751,
+      "name": "§ 20.668.065",
+      "file": "020-zoning-and-development-6.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a home or bedroom for 28 days or less needs a county Vacation Home Rental permit. Permits are discretionary, issued only to owners, and capped in Tahoe Township.",
+    "sections": [
+     1670,
+     1671
+    ],
+    "cites": [
+     {
+      "n": 1670,
+      "name": "§ 20.622.030",
+      "file": "020-zoning-and-development-4.md"
+     },
+     {
+      "n": 1671,
+      "name": "A. Management of units",
+      "file": "020-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not loiter in public places from 10 p.m. to 6 a.m. before school days, or midnight to 6 a.m. on other days. Parent-accompanied minors are exempt.",
+    "sections": [
+     999
+    ],
+    "cites": [
+     {
+      "n": 999,
+      "name": "§ 9.64.010",
+      "file": "009-public-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling fireworks in the county is banned. Possessing or discharging them needs a state commercial display license and a fire district permit, plus at least $1,000,000 in insurance.",
+    "sections": [
+     887,
+     888
+    ],
+    "cites": [
+     {
+      "n": 887,
+      "name": "§ 8.16.030",
+      "file": "008-health-and-safety.md"
+     },
+     {
+      "n": 888,
+      "name": "§ 8.16.040",
+      "file": "008-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping in a trailer or RV in unincorporated areas is limited to home construction (12 months at most), licensed campgrounds, and guests (seven consecutive days, 14 a year).",
+    "sections": [
+     1719
+    ],
+    "cites": [
+     {
+      "n": 1719,
+      "name": "§ 20.664.140",
+      "file": "020-zoning-and-development-6.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "In Minden town parks and open spaces, tobacco, e-cigarettes and marijuana are banned. Alcohol is banned unless the town board approves a special event.",
+    "sections": [
+     1307
+    ],
+    "cites": [
+     {
+      "n": 1307,
+      "name": "§ 18.06.130",
+      "file": "018-unincorporated-towns-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "In the Town of Minden, abutting owners must clear snow and ice from sidewalks, and commercial owners must do so within 12 hours after each snowfall.",
+    "sections": [
+     1281,
+     1297
+    ],
+    "cites": [
+     {
+      "n": 1281,
+      "name": "§ 18.04.160",
+      "file": "018-unincorporated-towns-1.md"
+     },
+     {
+      "n": 1297,
+      "name": "§ 18.06.070",
+      "file": "018-unincorporated-towns-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations are misdemeanors with a fine up to $1,000, jail up to six months, or both. Each day of a violation is a separate offense. Civil infractions: $500 maximum.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "§ 1.08.010",
+      "file": "001-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages must be incidental to the main use on the same parcel. In Tahoe plan areas, 15-foot-plus accessory buildings must meet setbacks (20 feet in front, single-family).",
+    "sections": [
+     1699,
+     1981
+    ],
+    "cites": [
+     {
+      "n": 1699,
+      "name": "§ 20.660.150",
+      "file": "020-zoning-and-development-5.md"
+     },
+     {
+      "n": 1981,
+      "name": "§ 20.702.070",
+      "file": "020-zoning-and-development-10.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Charity door-to-door solicitation may only be made 9 a.m. to 7 p.m. in residential zones, skipping homes posted 'No Solicitors', and never on New Year's, Easter, Thanksgiving or Christmas.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 5.28.100",
+      "file": "005-business-and-liquor-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed list appears here. A dog may be declared dangerous or vicious for conduct, such as an off-property bite. Vicious dogs must be sterilized and microchipped within 90 days.",
+    "sections": [
+     825,
+     827
+    ],
+    "cites": [
+     {
+      "n": 825,
+      "name": "§ 6.20.040",
+      "file": "006-animal-control.md"
+     },
+     {
+      "n": 827,
+      "name": "§ 6.20.050",
+      "file": "006-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Water permits need a building permit application for the same parcel. Work must start within 180 days of issuance or the permit expires.",
+    "sections": [
+     1277,
+     2206
+    ],
+    "cites": [
+     {
+      "n": 1277,
+      "name": "I. Application for building permit required…",
+      "file": "018-unincorporated-towns-1.md"
+     },
+     {
+      "n": 2206,
+      "name": "R105.5 Expiration of permits",
+      "file": "1609-residential-building-code.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "junk-cars",
+   "pools",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Zoning districts, the zoning map and use tables: adopted by reference in § 20.650.020.",
+   "Nevada traffic laws (NRS chs. 484A-484E and 486): adopted by reference in § 10.04.030."
+  ],
+  "topics": {
+   "pets-and-animals": 55,
+   "yards-and-weeds": 25,
+   "fences": 7,
+   "noise": 9,
+   "trash-and-burning": 39,
+   "parking-and-vehicles": 48,
+   "traffic": 48,
+   "streets-and-sidewalks": 88,
+   "building-and-permits": 123,
+   "zoning": 510,
+   "housing-and-rentals": 38,
+   "nuisances": 44,
+   "home-business": 4,
+   "business-licenses": 164,
+   "alcohol-and-tobacco": 46,
+   "fire-and-fireworks": 41,
+   "signs": 62,
+   "utilities": 105,
+   "taxes-and-fees": 281,
+   "parks-and-public-property": 86,
+   "public-offenses": 131,
+   "health": 63,
+   "emergencies": 61,
+   "enforcement": 190,
+   "government": 327
+  }
+ }
+}

@@ -1,0 +1,814 @@
+{
+ "us-mo-warsaw/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 411,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "100",
+    "file": "100-incorporation-and-notices.md",
+    "label": "Chapter 100. Incorporation and notices",
+    "name": "Incorporation and notices",
+    "about": "Municipal incorporation, city seal, notice rules, time computation, joint authority",
+    "first": 3,
+    "last": 14,
+    "sections": 11
+   },
+   {
+    "key": "105",
+    "file": "105-election-notices.md",
+    "label": "Chapter 105. Election notices",
+    "name": "Election notices",
+    "about": "County notice before city elections, election calls, notice content",
+    "first": 15,
+    "last": 19,
+    "sections": 3
+   },
+   {
+    "key": "110",
+    "file": "110-mayor-and-board.md",
+    "label": "Chapter 110. Mayor and board",
+    "name": "Mayor and board",
+    "about": "Mayor appointments, ordinances, veto, board journal, semi-annual statements",
+    "first": 20,
+    "last": 33,
+    "sections": 13
+   },
+   {
+    "key": "115",
+    "file": "115-officer-pay-and-duties.md",
+    "label": "Chapter 115. Officer pay and duties",
+    "name": "Officer pay and duties",
+    "about": "Officer salaries, vacancies, duties by ordinance, conflicts of interest",
+    "first": 34,
+    "last": 44,
+    "sections": 10
+   },
+   {
+    "key": "120",
+    "file": "120-open-records-and-meetings.md",
+    "label": "Chapter 120. Open records and meetings",
+    "name": "Open records and meetings",
+    "about": "Public records requests, copying fees, meeting notices, closed meetings, police records",
+    "first": 49,
+    "last": 64,
+    "sections": 14
+   },
+   {
+    "key": "130",
+    "file": "130-budget-and-taxes.md",
+    "label": "Chapter 130. Budget and taxes",
+    "name": "Budget and taxes",
+    "about": "Budget officer, budget revisions, spending limits, tax books, delinquent taxes",
+    "first": 65,
+    "last": 76,
+    "sections": 11
+   },
+   {
+    "key": "135",
+    "file": "135-bidding-and-purchasing.md",
+    "label": "Chapter 135. Bidding and purchasing",
+    "name": "Bidding and purchasing",
+    "about": "Bid protests, lowest reasonable bidder, tie bids, emergency purchases",
+    "first": 77,
+    "last": 87,
+    "sections": 9
+   },
+   {
+    "key": "140",
+    "file": "140-city-employment.md",
+    "label": "Chapter 140. City employment",
+    "name": "City employment",
+    "about": "Reference checks, employing relatives, health insurance, call-in pay, performance reviews",
+    "first": 88,
+    "last": 94,
+    "sections": 7
+   },
+   {
+    "key": "145",
+    "file": "145-board-of-appeals.md",
+    "label": "Chapter 145. Board of appeals",
+    "name": "Board of appeals",
+    "about": "Board of appeals, articles i through iv, titles not shown",
+    "first": 95,
+    "last": 110,
+    "sections": 8
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-offenses-1.md",
+    "label": "Chapter 210. Criminal offenses (part 1 of 2)",
+    "name": "Criminal offenses",
+    "about": "Assault, harassment, false reports, public urination, weapons, theft, shoplifting, indecent exposure",
+    "part": 1,
+    "parts": 2,
+    "first": 111,
+    "last": 151,
+    "sections": 40
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-offenses-2.md",
+    "label": "Chapter 210. Criminal offenses (part 2 of 2)",
+    "name": "Criminal offenses",
+    "about": "Solvent and synthetic drug sales, tobacco to minors, bonfires, nuisances",
+    "part": 2,
+    "parts": 2,
+    "first": 152,
+    "last": 164,
+    "sections": 11
+   },
+   {
+    "key": "220",
+    "file": "220-discrimination-rules.md",
+    "label": "Chapter 220. Discrimination rules",
+    "name": "Discrimination rules",
+    "about": "Real estate sales and rentals, public accommodations, exemptions, emergency preparedness",
+    "first": 165,
+    "last": 169,
+    "sections": 5
+   },
+   {
+    "key": "225",
+    "file": "225-water-emergencies.md",
+    "label": "Chapter 225. Water emergencies",
+    "name": "Water emergencies",
+    "about": "Water use emergencies, mayor's powers, emergency purchases, prohibited water uses",
+    "first": 170,
+    "last": 177,
+    "sections": 8
+   },
+   {
+    "key": "230",
+    "file": "230-garbage-and-trash.md",
+    "label": "Chapter 230. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Waste storage, collection, disposal, service charges, appliance pickup, bonds",
+    "first": 180,
+    "last": 196,
+    "sections": 16
+   },
+   {
+    "key": "250",
+    "file": "250-airport-standards.md",
+    "label": "Chapter 250. Airport standards",
+    "name": "Airport standards",
+    "about": "Airport minimum standards, commercial aviation activities, aeronautical services, search warrants",
+    "first": 197,
+    "last": 201,
+    "sections": 5
+   },
+   {
+    "key": "255",
+    "file": "255.md",
+    "label": "Chapter 255",
+    "name": "",
+    "about": "Requirements and application, 2018 ordinance",
+    "first": 202,
+    "last": 203,
+    "sections": 2
+   },
+   {
+    "key": "300",
+    "file": "300-traffic-definitions.md",
+    "label": "Chapter 300. Traffic definitions",
+    "name": "Traffic definitions",
+    "about": "Traffic definitions, intersections, alleys, all-terrain vehicles, traffic administration",
+    "first": 205,
+    "last": 207,
+    "sections": 3
+   },
+   {
+    "key": "305",
+    "file": "305-traffic-accidents.md",
+    "label": "Chapter 305. Traffic accidents",
+    "name": "Traffic accidents",
+    "about": "Accident reports, driver files, annual safety report, city traffic engineer, emergency regulations",
+    "first": 208,
+    "last": 213,
+    "sections": 6
+   },
+   {
+    "key": "310",
+    "file": "310-emergency-vehicles.md",
+    "label": "Chapter 310. Emergency vehicles",
+    "name": "Emergency vehicles",
+    "about": "Emergency vehicle rights, sirens and lights, accident reports, leaving accident scene",
+    "first": 214,
+    "last": 220,
+    "sections": 7
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-signs-and-signals.md",
+    "label": "Chapter 315. Traffic signs and signals",
+    "name": "Traffic signs and signals",
+    "about": "Traffic control devices, signal meanings, play streets, crosswalks, speed regulations",
+    "first": 221,
+    "last": 232,
+    "sections": 12
+   },
+   {
+    "key": "320",
+    "file": "320-speed-and-turning.md",
+    "label": "Chapter 320. Speed and turning",
+    "name": "Speed and turning",
+    "about": "Speed near traffic signals, slow speed rules, turning movements",
+    "first": 233,
+    "last": 235,
+    "sections": 3
+   },
+   {
+    "key": "325",
+    "file": "325-one-way-streets-and-turns.md",
+    "label": "Chapter 325. One-way streets and turns",
+    "name": "One-way streets and turns",
+    "about": "Turning markers, restricted turn signs, one-way streets and alleys",
+    "first": 236,
+    "last": 238,
+    "sections": 3
+   },
+   {
+    "key": "330",
+    "file": "330-street-direction-limits.md",
+    "label": "Chapter 330. Street direction limits",
+    "name": "Street direction limits",
+    "about": "Limits on street direction during certain times",
+    "first": 239,
+    "last": 239,
+    "sections": 1
+   },
+   {
+    "key": "335",
+    "file": "335-stop-and-yield-rules.md",
+    "label": "Chapter 335. Stop and yield rules",
+    "name": "Stop and yield rules",
+    "about": "Stop and yield signs, intersections, alley and driveway exits, driving rules",
+    "first": 241,
+    "last": 249,
+    "sections": 9
+   },
+   {
+    "key": "340",
+    "file": "340-driving-rules.md",
+    "label": "Chapter 340. Driving rules",
+    "name": "Driving rules",
+    "about": "Parade permits, motorcycles, bicycles on sidewalks, all-terrain vehicles, passing, school buses",
+    "first": 250,
+    "last": 260,
+    "sections": 11
+   },
+   {
+    "key": "342",
+    "file": "342-drunk-driving.md",
+    "label": "Chapter 342. Drunk driving",
+    "name": "Drunk driving",
+    "about": "Driving while intoxicated, blood alcohol limits, chemical tests, pedestrian rights",
+    "first": 262,
+    "last": 266,
+    "sections": 5
+   },
+   {
+    "key": "345",
+    "file": "345-pedestrian-rules.md",
+    "label": "Chapter 345. Pedestrian rules",
+    "name": "Pedestrian rules",
+    "about": "Crosswalk right-of-way, pedestrian yielding, prohibited crossings, roadway walking",
+    "first": 267,
+    "last": 271,
+    "sections": 5
+   },
+   {
+    "key": "350",
+    "file": "350-parking-rules.md",
+    "label": "Chapter 350. Parking rules",
+    "name": "Parking rules",
+    "about": "Angle parking, angle loading permits, parked vehicle lamps, no-parking places",
+    "first": 272,
+    "last": 275,
+    "sections": 4
+   },
+   {
+    "key": "355",
+    "file": "355-parking-rules.md",
+    "label": "Chapter 355. Parking rules",
+    "name": "Parking rules",
+    "about": "Residential parking limits, school parking, narrow streets, disabled parking spaces",
+    "first": 276,
+    "last": 280,
+    "sections": 5
+   },
+   {
+    "key": "360",
+    "file": "360-parking-rules.md",
+    "label": "Chapter 360. Parking rules",
+    "name": "Parking rules",
+    "about": "Curb loading zone permits, bus and taxi stops, restricted streets, violations bureau",
+    "first": 281,
+    "last": 284,
+    "sections": 4
+   },
+   {
+    "key": "370",
+    "file": "370-traffic-violations-bureau.md",
+    "label": "Chapter 370. Traffic violations bureau",
+    "name": "Traffic violations bureau",
+    "about": "Violations bureau duties and records",
+    "first": 285,
+    "last": 286,
+    "sections": 2
+   },
+   {
+    "key": "375",
+    "file": "375-traffic-tickets.md",
+    "label": "Chapter 375. Traffic tickets",
+    "name": "Traffic tickets",
+    "about": "Citation and arrest forms, records, police procedure",
+    "first": 289,
+    "last": 292,
+    "sections": 3
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-lights-and-equipment.md",
+    "label": "Chapter 380. Vehicle lights and equipment",
+    "name": "Vehicle lights and equipment",
+    "about": "Headlight dimming, lamp colors, seat belts, child restraints, raised vehicles",
+    "first": 293,
+    "last": 306,
+    "sections": 14
+   },
+   {
+    "key": "385",
+    "file": "385-bicycles.md",
+    "label": "Chapter 385. Bicycles",
+    "name": "Bicycles",
+    "about": "Bicycle and motorized bicycle lights, rider duties, penalties",
+    "first": 309,
+    "last": 316,
+    "sections": 5
+   },
+   {
+    "key": "390",
+    "file": "390-vehicle-licenses-and-registration.md",
+    "label": "Chapter 390. Vehicle licenses and registration",
+    "name": "Vehicle licenses and registration",
+    "about": "License exemptions, ownership certificates, dealer sales, insurance evidence, speed limits, stop signs",
+    "first": 317,
+    "last": 338,
+    "sections": 19
+   },
+   {
+    "key": "400",
+    "file": "400-planning-and-zoning.md",
+    "label": "Chapter 400. Planning and zoning",
+    "name": "Planning and zoning",
+    "about": "Planning powers, subdivision rules, major street plan, setback lines, complete streets",
+    "first": 339,
+    "last": 351,
+    "sections": 13
+   },
+   {
+    "key": "405",
+    "file": "405-development-code-1.md",
+    "label": "Chapter 405. Development code (part 1 of 5)",
+    "name": "Development code",
+    "about": "Common development review procedures",
+    "part": 1,
+    "parts": 5,
+    "first": 352,
+    "last": 352,
+    "sections": 1
+   },
+   {
+    "key": "405",
+    "file": "405-development-code-2.md",
+    "label": "Chapter 405. Development code (part 2 of 5)",
+    "name": "Development code",
+    "about": "Specific development review procedures",
+    "part": 2,
+    "parts": 5,
+    "first": 353,
+    "last": 353,
+    "sections": 1
+   },
+   {
+    "key": "405",
+    "file": "405-development-code-3.md",
+    "label": "Chapter 405. Development code (part 3 of 5)",
+    "name": "Development code",
+    "about": "Zoning districts, allowed uses and use standards",
+    "part": 3,
+    "parts": 5,
+    "first": 354,
+    "last": 355,
+    "sections": 2
+   },
+   {
+    "key": "405",
+    "file": "405-development-code-4.md",
+    "label": "Chapter 405. Development code (part 4 of 5)",
+    "name": "Development code",
+    "about": "Stormwater, mobility, commercial and multifamily design, parking and loading",
+    "part": 4,
+    "parts": 5,
+    "first": 356,
+    "last": 361,
+    "sections": 6
+   },
+   {
+    "key": "405",
+    "file": "405-development-code-5.md",
+    "label": "Chapter 405. Development code (part 5 of 5)",
+    "name": "Development code",
+    "about": "Landscaping, subdivision design, penalties, planning commission, board of adjustment, marijuana rules",
+    "part": 5,
+    "parts": 5,
+    "first": 362,
+    "last": 373,
+    "sections": 11
+   },
+   {
+    "key": "407",
+    "file": "407-signs.md",
+    "label": "Chapter 407. Signs",
+    "name": "Signs",
+    "about": "Prohibited signs, abandoned signs, sign removal",
+    "first": 374,
+    "last": 388,
+    "sections": 13
+   },
+   {
+    "key": "420",
+    "file": "420-rv-parks-and-campgrounds.md",
+    "label": "Chapter 420. RV parks and campgrounds",
+    "name": "RV parks and campgrounds",
+    "about": "RV park approvals, duration of stay, water and sewage, refuse disposal, buffers",
+    "first": 389,
+    "last": 408,
+    "sections": 17
+   },
+   {
+    "key": "505",
+    "file": "505-dangerous-buildings.md",
+    "label": "Chapter 505. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Public nuisance buildings, inspector duties, repair or demolition orders, tax bills",
+    "first": 409,
+    "last": 419,
+    "sections": 10
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-licenses.md",
+    "label": "Chapter 600. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "License classes and fees, minors, suspension and revocation, special events",
+    "first": 421,
+    "last": 442,
+    "sections": 19
+   },
+   {
+    "key": "605",
+    "file": "605-license-revocation.md",
+    "label": "Chapter 605. License revocation",
+    "name": "License revocation",
+    "about": "Grounds for revoking a license, revocation procedure",
+    "first": 443,
+    "last": 445,
+    "sections": 3
+   },
+   {
+    "key": "610",
+    "file": "610-peddlers.md",
+    "label": "Chapter 610. Peddlers",
+    "name": "Peddlers",
+    "about": "Peddler permits, investigations, license revocation, appeals",
+    "first": 447,
+    "last": 473,
+    "sections": 21
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over five months need an annual city license: $1 if neutered, $5 if not, with proof of rabies vaccination. Pets in city parks must be on a leash or other restraint.",
+    "sections": [
+     101,
+     100
+    ],
+    "cites": [
+     {
+      "n": 101,
+      "name": "Article ii",
+      "file": "145-board-of-appeals.md"
+     },
+     {
+      "n": 100,
+      "name": "Article i",
+      "file": "145-board-of-appeals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or plant growth over seven inches tall is a public nuisance. Trees and decorative shrubs are not counted as weeds.",
+    "sections": [
+     162
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "Nuisances",
+      "file": "210-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that unreasonably disturbs others is an offense. Musical instruments heard outside a building may not play 10 p.m. to 7 a.m. on weekdays, or at all on Sundays. Excessive engine-brake noise is banned except in emergencies.",
+    "sections": [
+     127,
+     128
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "Article v",
+      "file": "210-criminal-offenses-1.md"
+     },
+     {
+      "n": 128,
+      "name": "§ 210.239",
+      "file": "210-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning litter in any street, gutter or other public place is banned.",
+    "sections": [
+     123
+    ],
+    "cites": [
+     {
+      "n": 123,
+      "name": "Article iv",
+      "file": "210-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On lots next to residential areas, boats, trailers and RVs may park behind the front setback if movable. An RV may park on the street 24 hours, with no one living in it.",
+    "sections": [
+     276
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 355.015",
+      "file": "355-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may not use city streets except approved civic events. ATVs may not use streets, except for government use and farm or on-premises industrial use from sunrise to sunset.",
+    "sections": [
+     254
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 340.110",
+      "file": "340-driving-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle unlicensed over 30 days and not kept out of sight in a garage, carport or accessory building is a public nuisance. Inoperable vehicles may be kept inside a building.",
+    "sections": [
+     162,
+     276
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "Nuisances",
+      "file": "210-criminal-offenses-2.md"
+     },
+     {
+      "n": 276,
+      "name": "§ 355.015",
+      "file": "355-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Snow and ice left on a sidewalk or walkway for more than 24 hours is a public nuisance.",
+    "sections": [
+     162
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "Nuisances",
+      "file": "210-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Onground residential pools need a barrier at least 48 inches above grade, where the conditions of the adopted 2015 pool code are met.",
+    "sections": [
+     162
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "Nuisances",
+      "file": "210-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers count as peddlers and need a city permit. Annual permits expire July 31. Sellers at the Farmers' Market are excluded.",
+    "sections": [
+     447,
+     451
+    ],
+    "cites": [
+     {
+      "n": 447,
+      "name": "§ 610.020",
+      "file": "610-peddlers.md"
+     },
+     {
+      "n": 451,
+      "name": "§ 610.120",
+      "file": "610-peddlers.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Anyone under 17 may not be in public places from 12:01 to 6 a.m., unless with a parent, working, or going to school or religious events. Lay Park has an 11 p.m. curfew for everyone.",
+    "sections": [
+     154,
+     192
+    ],
+    "cites": [
+     {
+      "n": 154,
+      "name": "Article xi",
+      "file": "210-criminal-offenses-2.md"
+     },
+     {
+      "n": 192,
+      "name": "Article i",
+      "file": "230-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings with leaning walls, 33% damaged supports, or vacant openings open to entry are public nuisances. The city can order repair or demolition.",
+    "sections": [
+     409,
+     408
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 505.010",
+      "file": "505-dangerous-buildings.md"
+     },
+     {
+      "n": 408,
+      "name": "Dangerous buildings or structures",
+      "file": "420-rv-parks-and-campgrounds.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put residential containers at the curb after 6 p.m. the day before pickup, and remove them by 8 p.m. on pickup day. Alley service needs Board of Aldermen approval.",
+    "sections": [
+     182
+    ],
+    "cites": [
+     {
+      "n": 182,
+      "name": "§ 230.030",
+      "file": "230-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Land-use violations are misdemeanors fined $10 to $100 per day. Willful violations draw $100 to $250 per day, or ten days in jail for each day.",
+    "sections": [
+     365
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "§ 405.150",
+      "file": "405-development-code-5.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping in city parks, the harbor, sports complex or industrial park needs Board of Aldermen consent. Camping includes sleeping in a parked vehicle there.",
+    "sections": [
+     192
+    ],
+    "cites": [
+     {
+      "n": 192,
+      "name": "Article i",
+      "file": "230-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks may be set off in Warsaw only from 8 a.m. to midnight, from two days before July 4 through two days after. Fireworks sales run June 25 to July 10.",
+    "sections": [
+     158
+    ],
+    "cites": [
+     {
+      "n": 158,
+      "name": "Article xiii",
+      "file": "210-criminal-offenses-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "building-permit",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Pool barrier standards: the 2015 International Swimming Pool and Spa Code, adopted in the nuisance rules (§ 215.040)."
+  ],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 3,
+   "noise": 4,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 26,
+   "traffic": 111,
+   "streets-and-sidewalks": 19,
+   "building-and-permits": 18,
+   "zoning": 39,
+   "housing-and-rentals": 10,
+   "nuisances": 14,
+   "home-business": 1,
+   "business-licenses": 25,
+   "alcohol-and-tobacco": 27,
+   "fire-and-fireworks": 3,
+   "signs": 7,
+   "utilities": 30,
+   "taxes-and-fees": 20,
+   "parks-and-public-property": 27,
+   "public-offenses": 58,
+   "health": 11,
+   "emergencies": 17,
+   "enforcement": 41,
+   "government": 90
+  }
+ }
+}

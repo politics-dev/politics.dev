@@ -1,0 +1,618 @@
+{
+ "us-mo-richmond/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 334,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "City seal, articles i through v",
+    "part": 1,
+    "parts": 2,
+    "first": 4,
+    "last": 31,
+    "sections": 16
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Chapter 120 and articles vi and vii",
+    "part": 2,
+    "parts": 2,
+    "first": 32,
+    "last": 48,
+    "sections": 11
+   },
+   {
+    "key": "140",
+    "file": "140-cemeteries.md",
+    "label": "Chapter 140. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Cemetery director duties, burial fees, sale certificates, perpetual care fund",
+    "first": 49,
+    "last": 73,
+    "sections": 17
+   },
+   {
+    "key": "205",
+    "file": "205-penalties-and-liability.md",
+    "label": "Chapter 205. Penalties and liability",
+    "name": "Penalties and liability",
+    "about": "Penalties, liability for violations, articles i to iii",
+    "first": 74,
+    "last": 80,
+    "sections": 5
+   },
+   {
+    "key": "210",
+    "file": "210-animal-control.md",
+    "label": "Chapter 210. Animal control",
+    "name": "Animal control",
+    "about": "Animal limits, abandonment, wild and dangerous animals, registration, special events",
+    "first": 81,
+    "last": 102,
+    "sections": 12
+   },
+   {
+    "key": "215",
+    "file": "215-offenses-and-public-order-1.md",
+    "label": "Chapter 215. Offenses and public order (part 1 of 2)",
+    "name": "Offenses and public order",
+    "about": "Harassment, stalking, littering, weapons, trespass, stealing, fuel theft, card fraud",
+    "part": 1,
+    "parts": 2,
+    "first": 103,
+    "last": 144,
+    "sections": 39
+   },
+   {
+    "key": "215",
+    "file": "215-offenses-and-public-order-2.md",
+    "label": "Chapter 215. Offenses and public order (part 2 of 2)",
+    "name": "Offenses and public order",
+    "about": "Copper theft, Halloween rules, urination, pornography, solvents, cigarette sales",
+    "part": 2,
+    "parts": 2,
+    "first": 145,
+    "last": 174,
+    "sections": 24
+   },
+   {
+    "key": "225",
+    "file": "225-discrimination-rules.md",
+    "label": "Chapter 225. Discrimination rules",
+    "name": "Discrimination rules",
+    "about": "Housing and public accommodations discrimination, exemptions, unlawful practices",
+    "first": 175,
+    "last": 194,
+    "sections": 15
+   },
+   {
+    "key": "310",
+    "file": "310-traffic-conduct-rules.md",
+    "label": "Chapter 310. Traffic conduct rules",
+    "name": "Traffic conduct rules",
+    "about": "Skateboards, coasters, emergency vehicle lights and sirens",
+    "first": 195,
+    "last": 198,
+    "sections": 4
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-signs-and-signals.md",
+    "label": "Chapter 315. Traffic signs and signals",
+    "name": "Traffic signs and signals",
+    "about": "Traffic control devices, lane signals, play streets, crosswalks, traffic lanes",
+    "first": 199,
+    "last": 209,
+    "sections": 11
+   },
+   {
+    "key": "320",
+    "file": "320-speed-limits.md",
+    "label": "Chapter 320. Speed limits",
+    "name": "Speed limits",
+    "about": "General and special speed limits, slow speed, state speed laws",
+    "first": 211,
+    "last": 216,
+    "sections": 6
+   },
+   {
+    "key": "330",
+    "file": "330-one-way-streets.md",
+    "label": "Chapter 330. One-way streets",
+    "name": "One-way streets",
+    "about": "One-way streets and alleys, signs, restricted direction of movement",
+    "first": 218,
+    "last": 224,
+    "sections": 5
+   },
+   {
+    "key": "340",
+    "file": "340-driving-rules.md",
+    "label": "Chapter 340. Driving rules",
+    "name": "Driving rules",
+    "about": "Passing rules, electronic device use while driving, endangering responders",
+    "first": 225,
+    "last": 229,
+    "sections": 5
+   },
+   {
+    "key": "342",
+    "file": "342-alcohol-testing-for-drivers.md",
+    "label": "Chapter 342. Alcohol testing for drivers",
+    "name": "Alcohol testing for drivers",
+    "about": "Chemical alcohol tests, implied consent, chapters 345 to 365",
+    "first": 230,
+    "last": 237,
+    "sections": 7
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-lights-and-safety.md",
+    "label": "Chapter 380. Vehicle lights and safety",
+    "name": "Vehicle lights and safety",
+    "about": "Vehicle lamps, seat belts, child restraints, truck passengers, loads, lifted vehicles",
+    "first": 238,
+    "last": 255,
+    "sections": 17
+   },
+   {
+    "key": "390",
+    "file": "390-vehicle-licenses-and-titles.md",
+    "label": "Chapter 390. Vehicle licenses and titles",
+    "name": "Vehicle licenses and titles",
+    "about": "License revocation, ownership certificates, plate removal, dealer sales, traffic signals",
+    "first": 256,
+    "last": 277,
+    "sections": 15
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-rules-1.md",
+    "label": "Chapter 400. Zoning rules (part 1 of 3)",
+    "name": "Zoning rules",
+    "about": "Certificates of occupancy, zoning amendments, articles i, iv and v",
+    "part": 1,
+    "parts": 3,
+    "first": 278,
+    "last": 284,
+    "sections": 5
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-rules-2.md",
+    "label": "Chapter 400. Zoning rules (part 2 of 3)",
+    "name": "Zoning rules",
+    "about": "Zoning district establishment and purpose, articles ii to iv",
+    "part": 2,
+    "parts": 3,
+    "first": 288,
+    "last": 290,
+    "sections": 3
+   },
+   {
+    "key": "400",
+    "file": "400-zoning-rules-3.md",
+    "label": "Chapter 400. Zoning rules (part 3 of 3)",
+    "name": "Zoning rules",
+    "about": "Height, area, bulk and dimensional requirements, articles v to viii",
+    "part": 3,
+    "parts": 3,
+    "first": 291,
+    "last": 300,
+    "sections": 7
+   },
+   {
+    "key": "410",
+    "file": "410-hillside-development.md",
+    "label": "Chapter 410. Hillside development",
+    "name": "Hillside development",
+    "about": "Hillside lot size, streets, grading plans, contour lines",
+    "first": 301,
+    "last": 306,
+    "sections": 5
+   },
+   {
+    "key": "412",
+    "file": "412-stormwater-management-1.md",
+    "label": "Chapter 412. Stormwater management (part 1 of 2)",
+    "name": "Stormwater management",
+    "about": "Stormwater permits, design guide, fees, maintenance agreements, water quality criteria",
+    "part": 1,
+    "parts": 2,
+    "first": 307,
+    "last": 314,
+    "sections": 8
+   },
+   {
+    "key": "412",
+    "file": "412-stormwater-management-2.md",
+    "label": "Chapter 412. Stormwater management (part 2 of 2)",
+    "name": "Stormwater management",
+    "about": "Flood damage rules, floodplain variances, penalties, chapter 420",
+    "part": 2,
+    "parts": 2,
+    "first": 315,
+    "last": 316,
+    "sections": 2
+   },
+   {
+    "key": "420",
+    "file": "420-adult-businesses.md",
+    "label": "Chapter 420. Adult businesses",
+    "name": "Adult businesses",
+    "about": "Nude model studios, public nudity, minors in adult businesses, hours, exemptions",
+    "first": 317,
+    "last": 352,
+    "sections": 28
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-licenses.md",
+    "label": "Chapter 600. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Festival liquor permits, draft beer, minors, false IDs, warning signs, licensing qualifications",
+    "first": 353,
+    "last": 369,
+    "sections": 15
+   },
+   {
+    "key": "605",
+    "file": "605-license-revocation.md",
+    "label": "Chapter 605. License revocation",
+    "name": "License revocation",
+    "about": "License denial and revocation, violation notices, hearings, reinstatement, license signatures",
+    "first": 370,
+    "last": 382,
+    "sections": 11
+   },
+   {
+    "key": "610",
+    "file": "610-license-issuance-and-appeals.md",
+    "label": "Chapter 610. License issuance and appeals",
+    "name": "License issuance and appeals",
+    "about": "License issuance, hearings after denial or revocation, articles i to vi",
+    "first": 383,
+    "last": 399,
+    "sections": 12
+   },
+   {
+    "key": "630",
+    "file": "630-festival-and-event-permits.md",
+    "label": "Chapter 630. Festival and event permits",
+    "name": "Festival and event permits",
+    "about": "Application requirements, festival locations, hours, site restoration, traffic circulation",
+    "first": 400,
+    "last": 433,
+    "sections": 22
+   },
+   {
+    "key": "710",
+    "file": "710-sewer-use-rules.md",
+    "label": "Chapter 710. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Wastewater testing standards, industrial agreements, inflow and infiltration sources",
+    "first": 434,
+    "last": 441,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In R-A zones, lots of at least 30,000 square feet allow 10 fowl; add 20,000 square feet per extra 10. Shelters: no front yards, 100 feet from lot lines.",
+    "sections": [
+     290
+    ],
+    "cites": [
+     {
+      "n": 290,
+      "name": "Article iv",
+      "file": "400-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "No dog may run loose in city limits, licensed or not. Police may demand to see a dog's license.",
+    "sections": [
+     87,
+     80
+    ],
+    "cites": [
+     {
+      "n": 87,
+      "name": "Article iii",
+      "file": "210-animal-control.md"
+     },
+     {
+      "n": 80,
+      "name": "Article ii",
+      "file": "205-penalties-and-liability.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places 12:01 to 6:00 a.m. unless with a parent or guardian, on a parent's errand, working, or going to religious or school activities.",
+    "sections": [
+     160
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "Article xii",
+      "file": "215-offenses-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Residential garage sales need a city permit. Limit: four sales a year per household, two a month, seven days apart. Hours 7 a.m. to 6 p.m., up to three days.",
+    "sections": [
+     397
+    ],
+    "cites": [
+     {
+      "n": 397,
+      "name": "Article iv",
+      "file": "610-license-issuance-and-appeals.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a city permit. Peddlers for licensed merchants pay no fee; other peddlers pay $5 a day. Entering homes posted No Peddlers or No Solicitors is unlawful.",
+    "sections": [
+     382,
+     381
+    ],
+    "cites": [
+     {
+      "n": 382,
+      "name": "Article ii",
+      "file": "605-license-revocation.md"
+     },
+     {
+      "n": 381,
+      "name": "Article i",
+      "file": "605-license-revocation.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves or trash on public streets or places needs city consent. Open burning must be approved under the fire code, and burning waste materials is prohibited.",
+    "sections": [
+     328,
+     145
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "Article v",
+      "file": "420-adult-businesses.md"
+     },
+     {
+      "n": 145,
+      "name": "§ 215.1210",
+      "file": "215-offenses-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Open storage of inoperable or unlicensed vehicles is banned unless they sit in a locked building or locked fenced area out of view. Licensed salvage and junk businesses are exempt.",
+    "sections": [
+     166
+    ],
+    "cites": [
+     {
+      "n": 166,
+      "name": "Chapter 217",
+      "file": "215-offenses-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners must cut weeds and high grass once they reach the set lawn-grass height. After notice and a hearing, the city can order cutting within five days.",
+    "sections": [
+     170
+    ],
+    "cites": [
+     {
+      "n": 170,
+      "name": "Article iii",
+      "file": "215-offenses-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Residential code exemptions: fences up to six feet and small accessory buildings of 200 square feet or less, not used for sleeping, need no permit. Sidewalks and driveways need one.",
+    "sections": [
+     330
+    ],
+    "cites": [
+     {
+      "n": 330,
+      "name": "Article vii",
+      "file": "420-adult-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Bed-and-breakfasts only: the owner must live there, employ only family, and provide two off-street parking spaces plus one per guest room.",
+    "sections": [
+     289
+    ],
+    "cites": [
+     {
+      "n": 289,
+      "name": "Article iii",
+      "file": "400-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Building Commissioner can declare a building dangerous and order it repaired, vacated or demolished after notice, with up to 30 days to start work.",
+    "sections": [
+     338
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "Chapter 505",
+      "file": "420-adult-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking marijuana is banned in public places like streets, sidewalks, parks and open businesses, and in city buildings, with a civil fine up to $100.",
+    "sections": [
+     157
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "Article xi",
+      "file": "215-offenses-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles over 8,100 pounds gross weight may not park on city streets 7 p.m. to 7 a.m., or block traffic 6 a.m. to 7 p.m.",
+    "sections": [
+     235
+    ],
+    "cites": [
+     {
+      "n": 235,
+      "name": "Chapter 365",
+      "file": "342-alcohol-testing-for-drivers.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and utility vehicles can't use city streets unless government-owned, used for farm or industrial work by day, or under a city special permit.",
+    "sections": [
+     224
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "Article i",
+      "file": "330-one-way-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Brush and tree limbs taken to the compost site must be 6 inches or less in diameter and 4 feet or less long.",
+    "sections": [
+     183
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "Article i",
+      "file": "225-discrimination-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a city code is an ordinance violation, punishable by a fine and/or imprisonment. Unless a rule says otherwise, each day a building-code condition continues is a separate offense.",
+    "sections": [
+     6,
+     74
+    ],
+    "cites": [
+     {
+      "n": 6,
+      "name": "Article iii",
+      "file": "000-front-matter-1.md"
+     },
+     {
+      "n": 74,
+      "name": "§ 205.080",
+      "file": "205-penalties-and-liability.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "noise",
+   "fireworks",
+   "snow",
+   "sheds",
+   "pools",
+   "home-business",
+   "camping"
+  ],
+  "missing": [
+   "The International Fire Code, 2021 edition, adopted by reference (§ 500.070).",
+   "The International Residential Code, 2021 edition, adopted by reference (§ 500.120)."
+  ],
+  "topics": {
+   "pets-and-animals": 13,
+   "yards-and-weeds": 4,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 15,
+   "traffic": 65,
+   "streets-and-sidewalks": 14,
+   "building-and-permits": 22,
+   "zoning": 24,
+   "housing-and-rentals": 6,
+   "nuisances": 12,
+   "home-business": 3,
+   "business-licenses": 53,
+   "alcohol-and-tobacco": 29,
+   "fire-and-fireworks": 10,
+   "signs": 4,
+   "utilities": 34,
+   "taxes-and-fees": 16,
+   "parks-and-public-property": 17,
+   "public-offenses": 74,
+   "health": 13,
+   "emergencies": 3,
+   "enforcement": 27,
+   "government": 44
+  }
+ }
+}

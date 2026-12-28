@@ -1,0 +1,637 @@
+{
+ "us-mo-theodosia-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 280,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "100",
+    "file": "100-general-provisions.md",
+    "label": "Chapter 100. General provisions",
+    "name": "General provisions",
+    "about": "Incorporation, village seal, notice rules, computation of time, joint authority, fees",
+    "first": 5,
+    "last": 16,
+    "sections": 12
+   },
+   {
+    "key": "105",
+    "file": "105-election-candidacy.md",
+    "label": "Chapter 105. Election candidacy",
+    "name": "Election candidacy",
+    "about": "Declaration of candidacy form, notice of elections to public",
+    "first": 17,
+    "last": 23,
+    "sections": 5
+   },
+   {
+    "key": "110",
+    "file": "110-board-of-trustees.md",
+    "label": "Chapter 110. Board of trustees",
+    "name": "Board of trustees",
+    "about": "Trustee committees, procedure, ordinances, vacancies, appointments, salaries",
+    "first": 24,
+    "last": 33,
+    "sections": 10
+   },
+   {
+    "key": "115",
+    "file": "115-village-offices.md",
+    "label": "Chapter 115. Village offices",
+    "name": "Village offices",
+    "about": "Offices, terms, compensation, expense reimbursement, clerk, attorney",
+    "first": 35,
+    "last": 39,
+    "sections": 5
+   },
+   {
+    "key": "120",
+    "file": "120-public-records-and-meetings.md",
+    "label": "Chapter 120. Public records and meetings",
+    "name": "Public records and meetings",
+    "about": "Open and closed meetings, records requests, copying fees, police records",
+    "first": 44,
+    "last": 66,
+    "sections": 19
+   },
+   {
+    "key": "130",
+    "file": "130-property-taxes.md",
+    "label": "Chapter 130. Property taxes",
+    "name": "Property taxes",
+    "about": "Trustee taxing power, property tax rates, assessment, delinquent taxes",
+    "first": 67,
+    "last": 71,
+    "sections": 5
+   },
+   {
+    "key": "135",
+    "file": "135-purchasing-rules.md",
+    "label": "Chapter 135. Purchasing rules",
+    "name": "Purchasing rules",
+    "about": "Purchasing agency duties, conflict of interest, gifts and rebates",
+    "first": 74,
+    "last": 77,
+    "sections": 4
+   },
+   {
+    "key": "200",
+    "file": "200-police-department.md",
+    "label": "Chapter 200. Police department",
+    "name": "Police department",
+    "about": "Police chief appointment, force size and powers, agreements, training",
+    "first": 79,
+    "last": 83,
+    "sections": 5
+   },
+   {
+    "key": "205",
+    "file": "205-animal-control.md",
+    "label": "Chapter 205. Animal control",
+    "name": "Animal control",
+    "about": "Owner liability for minors' dogs, vicious dogs, impoundment, animal neglect",
+    "first": 84,
+    "last": 87,
+    "sections": 4
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-offenses-1.md",
+    "label": "Chapter 210. Criminal offenses (part 1 of 2)",
+    "name": "Criminal offenses",
+    "about": "Attempt and conspiracy, child endangerment, evidence tampering, peace disturbance, theft",
+    "part": 1,
+    "parts": 2,
+    "first": 99,
+    "last": 134,
+    "sections": 33
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-offenses-2.md",
+    "label": "Chapter 210. Criminal offenses (part 2 of 2)",
+    "name": "Criminal offenses",
+    "about": "Shoplifting, copper wire dealers, Halloween rules, tobacco sales to minors",
+    "part": 2,
+    "parts": 2,
+    "first": 135,
+    "last": 161,
+    "sections": 21
+   },
+   {
+    "key": "220",
+    "file": "220-discrimination-rules.md",
+    "label": "Chapter 220. Discrimination rules",
+    "name": "Discrimination rules",
+    "about": "Housing and public accommodation discrimination, complaints, exemptions, time limits",
+    "first": 162,
+    "last": 172,
+    "sections": 10
+   },
+   {
+    "key": "305",
+    "file": "305-traffic-engineering.md",
+    "label": "Chapter 305. Traffic engineering",
+    "name": "Traffic engineering",
+    "about": "Village traffic engineer, emergency and experimental traffic regulations",
+    "first": 173,
+    "last": 175,
+    "sections": 3
+   },
+   {
+    "key": "310",
+    "file": "310-emergency-vehicles-and-accidents.md",
+    "label": "Chapter 310. Emergency vehicles and accidents",
+    "name": "Emergency vehicles and accidents",
+    "about": "Roller skate limits, emergency vehicle lights and sirens, accident reports",
+    "first": 176,
+    "last": 183,
+    "sections": 8
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-signals.md",
+    "label": "Chapter 315. Traffic signals",
+    "name": "Traffic signals",
+    "about": "Traffic devices, signal legend, right turn on red, pedestrian signals",
+    "first": 184,
+    "last": 188,
+    "sections": 5
+   },
+   {
+    "key": "320",
+    "file": "320-speed-limits.md",
+    "label": "Chapter 320. Speed limits",
+    "name": "Speed limits",
+    "about": "State speed laws, speed limits, signal speed rules, slow speed",
+    "first": 190,
+    "last": 194,
+    "sections": 5
+   },
+   {
+    "key": "330",
+    "file": "330-one-way-streets.md",
+    "label": "Chapter 330. One-way streets",
+    "name": "One-way streets",
+    "about": "One-way street and alley signs, direction restrictions during certain times",
+    "first": 196,
+    "last": 199,
+    "sections": 4
+   },
+   {
+    "key": "335",
+    "file": "335-stop-and-yield-rules.md",
+    "label": "Chapter 335. Stop and yield rules",
+    "name": "Stop and yield rules",
+    "about": "Stop and yield at intersections, leaving alleys and driveways, obstructed traffic",
+    "first": 200,
+    "last": 204,
+    "sections": 5
+   },
+   {
+    "key": "340",
+    "file": "340-driving-rules.md",
+    "label": "Chapter 340. Driving rules",
+    "name": "Driving rules",
+    "about": "Parade permits, sidewalk driving, backing, motorcycle passengers, ATVs, school buses",
+    "first": 205,
+    "last": 227,
+    "sections": 22
+   },
+   {
+    "key": "370",
+    "file": "370-vehicle-equipment-rules.md",
+    "label": "Chapter 370. Vehicle equipment rules",
+    "name": "Vehicle equipment rules",
+    "about": "Lights, seat belts, child restraints, motorcycle headgear, studded tires, load securing",
+    "first": 228,
+    "last": 241,
+    "sections": 14
+   },
+   {
+    "key": "375",
+    "file": "375-bicycle-rules.md",
+    "label": "Chapter 375. Bicycle rules",
+    "name": "Bicycle rules",
+    "about": "Bicycle rider duties, right-side riding, hand signals, motorized bicycle licenses",
+    "first": 242,
+    "last": 250,
+    "sections": 8
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-ownership-and-insurance.md",
+    "label": "Chapter 380. Vehicle ownership and insurance",
+    "name": "Vehicle ownership and insurance",
+    "about": "Certificates of ownership, title transfers, dealer sales, false insurance evidence",
+    "first": 251,
+    "last": 262,
+    "sections": 12
+   },
+   {
+    "key": "385",
+    "file": "385-abandoned-property-sales.md",
+    "label": "Chapter 385. Abandoned property sales",
+    "name": "Abandoned property sales",
+    "about": "Maximum charges, village sales of abandoned property",
+    "first": 263,
+    "last": 265,
+    "sections": 3
+   },
+   {
+    "key": "400",
+    "file": "400-planning-and-zoning.md",
+    "label": "Chapter 400. Planning and zoning",
+    "name": "Planning and zoning",
+    "about": "Planning commission, village plan, subdivision plats, street plan",
+    "first": 266,
+    "last": 279,
+    "sections": 13
+   },
+   {
+    "key": "405",
+    "file": "405-zoning.md",
+    "label": "Chapter 405. Zoning",
+    "name": "Zoning",
+    "about": "Special uses, zoning changes, general regulations",
+    "first": 280,
+    "last": 288,
+    "sections": 8
+   },
+   {
+    "key": "415",
+    "file": "415-floodplain-development.md",
+    "label": "Chapter 415. Floodplain development",
+    "name": "Floodplain development",
+    "about": "Floodplain permit application, manufactured homes, recreational vehicles, variances",
+    "first": 289,
+    "last": 301,
+    "sections": 12
+   },
+   {
+    "key": "505",
+    "file": "505-dangerous-buildings.md",
+    "label": "Chapter 505. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Nuisance declaration, repair or demolition standards, building inspector, insurance proceeds",
+    "first": 302,
+    "last": 310,
+    "sections": 8
+   },
+   {
+    "key": "605",
+    "file": "605-peddlers-and-solicitors.md",
+    "label": "Chapter 605. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddler permits, canvasser fees, application, appeals, revocation, handbills",
+    "first": 311,
+    "last": 320,
+    "sections": 10
+   },
+   {
+    "key": "610",
+    "file": "610-garage-sales.md",
+    "label": "Chapter 610. Garage sales",
+    "name": "Garage sales",
+    "about": "Garage sale regulations, 2018 ordinance",
+    "first": 322,
+    "last": 323,
+    "sections": 2
+   },
+   {
+    "key": "700",
+    "file": "700-protection-from-damage.md",
+    "label": "Chapter 700. Protection from damage",
+    "name": "Protection from damage",
+    "about": "Protection from damage, inspector powers, penalties",
+    "first": 324,
+    "last": 327,
+    "sections": 4
+   },
+   {
+    "key": "705",
+    "file": "705-water-charges.md",
+    "label": "Chapter 705. Water charges",
+    "name": "Water charges",
+    "about": "User charges based on water usage",
+    "first": 328,
+    "last": 328,
+    "sections": 1
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping animals or fowl where land isn't zoned for agriculture is a nuisance, except pet cats and dogs. District A bars poultry except two dogs, two cats or household pets.",
+    "sections": [
+     278,
+     155
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "Article ii",
+      "file": "400-planning-and-zoning.md"
+     },
+     {
+      "n": 155,
+      "name": "Article i",
+      "file": "210-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, overgrown vegetation and debris seven inches or taller are a public nuisance. Owners get written notice and seven days to remove them.",
+    "sections": [
+     156
+    ],
+    "cites": [
+     {
+      "n": 156,
+      "name": "Article ii",
+      "file": "210-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dog and cat licensing is in one section whose terms aren't in these excerpts. Vicious dogs must be leashed to four feet or less and muzzled outside their pen.",
+    "sections": [
+     83,
+     85
+    ],
+    "cites": [
+     {
+      "n": 83,
+      "name": "Chapter 205",
+      "file": "200-police-department.md"
+     },
+     {
+      "n": 85,
+      "name": "§ 205.040",
+      "file": "205-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious dogs are defined by conduct, such as unprovoked serious bites or attacks; no breed is named in these excerpts. Owners must confine them and leash and muzzle them outside.",
+    "sections": [
+     83,
+     85
+    ],
+    "cites": [
+     {
+      "n": 83,
+      "name": "Chapter 205",
+      "file": "200-police-department.md"
+     },
+     {
+      "n": 85,
+      "name": "§ 205.040",
+      "file": "205-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that knowingly and unreasonably disturbs or alarms others is peace disturbance. Fighting, noxious odors and obstructing traffic are covered too.",
+    "sections": [
+     117
+    ],
+    "cites": [
+     {
+      "n": 117,
+      "name": "§ 210.660",
+      "file": "210-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Open storage of inoperable vehicles is prohibited. Vehicles may not be abandoned on a public road right-of-way.",
+    "sections": [
+     157,
+     262
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "Chapter 217",
+      "file": "210-criminal-offenses-2.md"
+     },
+     {
+      "n": 262,
+      "name": "Chapter 385",
+      "file": "380-vehicle-ownership-and-insurance.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parked vehicles on a curbed street must have right-hand wheels parallel to and within 18 inches of the curb. Abandoning a vehicle or trailer on a public right-of-way is banned.",
+    "sections": [
+     222,
+     262
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "Chapter 350",
+      "file": "340-driving-rules.md"
+     },
+     {
+      "n": 262,
+      "name": "Chapter 385",
+      "file": "380-vehicle-ownership-and-insurance.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts used for non-golf travel need a valid Missouri operator's license and may not use roads posted over 30 mph. ATVs may not use village streets, with narrow exceptions.",
+    "sections": [
+     153,
+     212
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "Article xiii",
+      "file": "210-criminal-offenses-2.md"
+     },
+     {
+      "n": 212,
+      "name": "§ 340.110",
+      "file": "340-driving-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales last four consecutive days at most, up to twice a year at one site, with a free Village permit obtained that week.",
+    "sections": [
+     322
+    ],
+    "cites": [
+     {
+      "n": 322,
+      "name": "§ 610.010",
+      "file": "610-garage-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a Village permit before working here. Canvassers don't need one, though they can get one on request.",
+    "sections": [
+     311
+    ],
+    "cites": [
+     {
+      "n": 311,
+      "name": "§ 605.030",
+      "file": "605-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Customary home occupations are a permitted use in Agricultural District A. The shown text doesn't define the term or cover other districts.",
+    "sections": [
+     278
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "Article ii",
+      "file": "400-planning-and-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings are permitted in Agricultural District A. In flood Zone A, variances for at-grade, wet-floodproofed accessory structures limit use to parking and limited storage.",
+    "sections": [
+     278,
+     295
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "Article ii",
+      "file": "400-planning-and-zoning.md"
+     },
+     {
+      "n": 295,
+      "name": "§ 415.240",
+      "file": "415-floodplain-development.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Work in the floodplain needs a written floodplain development permit with plans, showing use and value. Other building permits aren't in these excerpts.",
+    "sections": [
+     289
+    ],
+    "cites": [
+     {
+      "n": 289,
+      "name": "§ 415.140",
+      "file": "415-floodplain-development.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings that endanger occupants or the public are dangerous buildings and public nuisances, to be repaired, vacated or demolished.",
+    "sections": [
+     301,
+     302
+    ],
+    "cites": [
+     {
+      "n": 301,
+      "name": "Chapter 505",
+      "file": "415-floodplain-development.md"
+     },
+     {
+      "n": 302,
+      "name": "§ 505.030",
+      "file": "505-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty is set: fine up to $500, up to 90 days in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     14
+    ],
+    "cites": [
+     {
+      "n": 14,
+      "name": "Article iii",
+      "file": "100-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "fireworks",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "parking-and-vehicles": 21,
+   "traffic": 75,
+   "streets-and-sidewalks": 15,
+   "building-and-permits": 4,
+   "zoning": 23,
+   "housing-and-rentals": 12,
+   "nuisances": 14,
+   "home-business": 1,
+   "business-licenses": 16,
+   "alcohol-and-tobacco": 6,
+   "signs": 2,
+   "utilities": 7,
+   "taxes-and-fees": 15,
+   "public-offenses": 52,
+   "health": 2,
+   "emergencies": 15,
+   "enforcement": 20,
+   "government": 69
+  }
+ }
+}

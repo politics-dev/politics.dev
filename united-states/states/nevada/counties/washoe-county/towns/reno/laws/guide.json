@@ -1,0 +1,844 @@
+{
+ "us-nv-reno/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 2557,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system, acknowledgments, section numbering",
+    "first": 85,
+    "last": 87,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-charter-and-officers.md",
+    "label": "Title 1. City charter and officers",
+    "name": "City charter and officers",
+    "about": "Charter definitions, wards, annexations, vacancies, appointive officers, charter committee",
+    "first": 104,
+    "last": 142,
+    "sections": 38
+   },
+   {
+    "key": "2",
+    "file": "02-city-council-and-ordinances.md",
+    "label": "Title 2. City council and ordinances",
+    "name": "City council and ordinances",
+    "about": "Mayor and council terms, meetings, ordinance procedure, codification, telecommunication franchises",
+    "first": 143,
+    "last": 162,
+    "sections": 19
+   },
+   {
+    "key": "3",
+    "file": "03-city-officers-and-manager.md",
+    "label": "Title 3. City officers and manager",
+    "name": "City officers and manager",
+    "about": "Mayor duties, city manager, city clerk, city attorney, city treasurer, officer removal",
+    "first": 163,
+    "last": 179,
+    "sections": 16
+   },
+   {
+    "key": "4",
+    "file": "04-municipal-court.md",
+    "label": "Title 4. Municipal court",
+    "name": "Municipal court",
+    "about": "Municipal judge qualifications, salary, disposition of fines, additional judges",
+    "first": 180,
+    "last": 183,
+    "sections": 4
+   },
+   {
+    "key": "5",
+    "file": "05-city-elections.md",
+    "label": "Title 5. City elections",
+    "name": "City elections",
+    "about": "General and primary elections, voter registration, ballots, voting machines, contests, contribution reports",
+    "first": 184,
+    "last": 201,
+    "sections": 16
+   },
+   {
+    "key": "6",
+    "file": "06-local-improvement-assessments.md",
+    "label": "Title 6. Local improvement assessments",
+    "name": "Local improvement assessments",
+    "about": "Local improvement law, collateral powers, assessments on public property",
+    "first": 202,
+    "last": 204,
+    "sections": 3
+   },
+   {
+    "key": "7",
+    "file": "07-city-debt-and-utilities.md",
+    "label": "Title 7. City debt and utilities",
+    "name": "City debt and utilities",
+    "about": "Debt limit, municipal utilities, borrowing money, investment of funds, refunding bonds",
+    "first": 205,
+    "last": 211,
+    "sections": 7
+   },
+   {
+    "key": "7A",
+    "file": "07a-tax-increment-financing.md",
+    "label": "Title 7A. Tax increment financing",
+    "name": "Tax increment financing",
+    "about": "Tax increment areas, provisional and final orders, appeals, tax allocation, municipal securities",
+    "first": 212,
+    "last": 243,
+    "sections": 30
+   },
+   {
+    "key": "8",
+    "file": "08-city-taxes.md",
+    "label": "Title 8. City taxes",
+    "name": "City taxes",
+    "about": "Municipal taxes, civil service exempt positions, revenue ordinances",
+    "first": 244,
+    "last": 246,
+    "sections": 3
+   },
+   {
+    "key": "9",
+    "file": "09-city-civil-service.md",
+    "label": "Title 9. City civil service",
+    "name": "City civil service",
+    "about": "Civil Service Commission, examinations, layoffs, leaves, classification plan, discipline, appeals",
+    "first": 247,
+    "last": 274,
+    "sections": 26
+   },
+   {
+    "key": "10",
+    "file": "10-charter-severability.md",
+    "label": "Title 10. Charter severability",
+    "name": "Charter severability",
+    "about": "Severability of charter provisions, effect of enactment of charter",
+    "first": 275,
+    "last": 276,
+    "sections": 2
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-enforcement.md",
+    "label": "Title 1 (second numbering). Code enforcement",
+    "name": "Code enforcement",
+    "about": "Administrative citations, summary abatement, enforcement liens, hearings, violation notices, moratoriums",
+    "first": 294,
+    "last": 412,
+    "sections": 95
+   },
+   {
+    "key": "b2",
+    "file": "b02-city-administration-and-ethics-1.md",
+    "label": "Title 2 (second numbering). City administration and ethics (part 1 of 2)",
+    "name": "City administration and ethics",
+    "about": "Departments, police chief, city ledgers, budget, guest lodging tax, tax revenue uses",
+    "part": 1,
+    "parts": 2,
+    "first": 425,
+    "last": 543,
+    "sections": 70
+   },
+   {
+    "key": "b2",
+    "file": "b02-city-administration-and-ethics-2.md",
+    "label": "Title 2 (second numbering). City administration and ethics (part 2 of 2)",
+    "name": "City administration and ethics",
+    "about": "Court employees, jury trials, code of ethics, campaign disclosures, lobbying policy",
+    "part": 2,
+    "parts": 2,
+    "first": 544,
+    "last": 654,
+    "sections": 87
+   },
+   {
+    "key": "b4",
+    "file": "b04-business-licenses.md",
+    "label": "Title 4 (second numbering). Business licenses",
+    "name": "Business licenses",
+    "about": "Business license requirement, denials, revocations, licensee duties, adult business licenses, inspections",
+    "first": 657,
+    "last": 758,
+    "sections": 89
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-franchises-1.md",
+    "label": "Title 5 (second numbering). Business licenses and franchises (part 1 of 6)",
+    "name": "Business licenses and franchises",
+    "about": "Adult cabaret work cards and licenses, nuisances, signage, state liquor license approvals",
+    "part": 1,
+    "parts": 6,
+    "first": 761,
+    "last": 853,
+    "sections": 80
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-franchises-2.md",
+    "label": "Title 5 (second numbering). Business licenses and franchises (part 2 of 6)",
+    "name": "Business licenses and franchises",
+    "about": "Package liquor limits, nonprofit and dining licenses, records, penalties, place rules",
+    "part": 2,
+    "parts": 6,
+    "first": 854,
+    "last": 960,
+    "sections": 95
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-franchises-3.md",
+    "label": "Title 5 (second numbering). Business licenses and franchises (part 3 of 6)",
+    "name": "Business licenses and franchises",
+    "about": "Special event permits, event alcohol permits, insurance, cost recovery, horse-drawn vehicles, pedicabs",
+    "part": 3,
+    "parts": 6,
+    "first": 961,
+    "last": 1064,
+    "sections": 82
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-franchises-4.md",
+    "label": "Title 5 (second numbering). Business licenses and franchises (part 4 of 6)",
+    "name": "Business licenses and franchises",
+    "about": "Massage business licenses, advertising, massage establishment operations, renewals, confidential information",
+    "part": 4,
+    "parts": 6,
+    "first": 1065,
+    "last": 1145,
+    "sections": 59
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-franchises-5.md",
+    "label": "Title 5 (second numbering). Business licenses and franchises (part 5 of 6)",
+    "name": "Business licenses and franchises",
+    "about": "Cable franchise agreements, residential and commercial rates, franchise fee, performance security",
+    "part": 5,
+    "parts": 6,
+    "first": 1146,
+    "last": 1241,
+    "sections": 86
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-franchises-6.md",
+    "label": "Title 5 (second numbering). Business licenses and franchises (part 6 of 6)",
+    "name": "Business licenses and franchises",
+    "about": "Cable construction notice, repair tracking, customer privacy, consumer protection, insurance, franchise fee",
+    "part": 6,
+    "parts": 6,
+    "first": 1245,
+    "last": 1343,
+    "sections": 94
+   },
+   {
+    "key": "b6",
+    "file": "b06-traffic-and-parking-1.md",
+    "label": "Title 6 (second numbering). Traffic and parking (part 1 of 4)",
+    "name": "Traffic and parking",
+    "about": "Traffic definitions, crosswalks, one-way streets, parking in alleys, towing and repossession notices",
+    "part": 1,
+    "parts": 4,
+    "first": 1349,
+    "last": 1514,
+    "sections": 141
+   },
+   {
+    "key": "b6",
+    "file": "b06-traffic-and-parking-2.md",
+    "label": "Title 6 (second numbering). Traffic and parking (part 2 of 4)",
+    "name": "Traffic and parking",
+    "about": "Intersection right-of-way, speed racing, reckless driving, mufflers, parking time limits, funeral processions",
+    "part": 2,
+    "parts": 4,
+    "first": 1515,
+    "last": 1629,
+    "sections": 104
+   },
+   {
+    "key": "b6",
+    "file": "b06-traffic-and-parking-3.md",
+    "label": "Title 6 (second numbering). Traffic and parking (part 3 of 4)",
+    "name": "Traffic and parking",
+    "about": "Commercial parking lots, towing and booting, bills, oversize vehicle permits, truck routes",
+    "part": 3,
+    "parts": 4,
+    "first": 1631,
+    "last": 1755,
+    "sections": 110
+   },
+   {
+    "key": "b6",
+    "file": "b06-traffic-and-parking-4.md",
+    "label": "Title 6 (second numbering). Traffic and parking (part 4 of 4)",
+    "name": "Traffic and parking",
+    "about": "Parking in alleys, handicapped parking, parking meters, lights on parked vehicles, cruising warnings",
+    "part": 4,
+    "parts": 4,
+    "first": 1756,
+    "last": 1896,
+    "sections": 127
+   },
+   {
+    "key": "b8",
+    "file": "b08-public-peace-and-safety-1.md",
+    "label": "Title 8 (second numbering). Public peace and safety (part 1 of 4)",
+    "name": "Public peace and safety",
+    "about": "Noise to attract attention, alarm permits, assault, stalking, trespassing, property damage",
+    "part": 1,
+    "parts": 4,
+    "first": 1900,
+    "last": 1993,
+    "sections": 80
+   },
+   {
+    "key": "b8",
+    "file": "b08-public-peace-and-safety-2.md",
+    "label": "Title 8 (second numbering). Public peace and safety (part 2 of 4)",
+    "name": "Public peace and safety",
+    "about": "Disorderly conduct, public urination, meeting disruptions, open containers at events, false identification",
+    "part": 2,
+    "parts": 4,
+    "first": 1998,
+    "last": 2135,
+    "sections": 100
+   },
+   {
+    "key": "b8",
+    "file": "b08-public-peace-and-safety-3.md",
+    "label": "Title 8 (second numbering). Public peace and safety (part 3 of 4)",
+    "name": "Public peace and safety",
+    "about": "Graffiti, animal keeping, chronic nuisance, fire department costs, park permits, boats, fishing",
+    "part": 3,
+    "parts": 4,
+    "first": 2136,
+    "last": 2283,
+    "sections": 106
+   },
+   {
+    "key": "b8",
+    "file": "b08-public-peace-and-safety-4.md",
+    "label": "Title 8 (second numbering). Public peace and safety (part 4 of 4)",
+    "name": "Public peace and safety",
+    "about": "Door-to-door distribution, aggressive solicitation, tree and plant permits, elm disease, odor nuisances",
+    "part": 4,
+    "parts": 4,
+    "first": 2285,
+    "last": 2376,
+    "sections": 77
+   },
+   {
+    "key": "b10",
+    "file": "b10-health-nuisance-and-waste.md",
+    "label": "Title 10 (second numbering). Health, nuisance and waste",
+    "name": "Health, nuisance and waste",
+    "about": "Nuisances, health officer duties, exclusive garbage collection, dumpsters, unlawful dumping, air pollution",
+    "first": 2380,
+    "last": 2429,
+    "sections": 43
+   },
+   {
+    "key": "b12",
+    "file": "b12-sewers-and-storm-water-1.md",
+    "label": "Title 12 (second numbering). Sewers and storm water (part 1 of 5)",
+    "name": "Sewers and storm water",
+    "about": "Service pipe rules, waste of water, sewer charges, connection fees, delinquent charges",
+    "part": 1,
+    "parts": 5,
+    "first": 2434,
+    "last": 2578,
+    "sections": 101
+   },
+   {
+    "key": "b12",
+    "file": "b12-sewers-and-storm-water-2.md",
+    "label": "Title 12 (second numbering). Sewers and storm water (part 2 of 5)",
+    "name": "Sewers and storm water",
+    "about": "Industrial sewer connection fees, sewer main extensions, wastewater discharge permits, fat and grease rules",
+    "part": 2,
+    "parts": 5,
+    "first": 2579,
+    "last": 2688,
+    "sections": 87
+   },
+   {
+    "key": "b12",
+    "file": "b12-sewers-and-storm-water-3.md",
+    "label": "Title 12 (second numbering). Sewers and storm water (part 3 of 5)",
+    "name": "Sewers and storm water",
+    "about": "Industrial reporting, compliance schedules, enforcement, administrative citations, soil tracking",
+    "part": 3,
+    "parts": 5,
+    "first": 2689,
+    "last": 2774,
+    "sections": 78
+   },
+   {
+    "key": "b12",
+    "file": "b12-sewers-and-storm-water-4.md",
+    "label": "Title 12 (second numbering). Sewers and storm water (part 4 of 5)",
+    "name": "Sewers and storm water",
+    "about": "Storm water permits, civil penalties, sidewalk and curb maintenance, reclaimed water",
+    "part": 4,
+    "parts": 5,
+    "first": 2775,
+    "last": 2928,
+    "sections": 131
+   },
+   {
+    "key": "b12",
+    "file": "b12-sewers-and-storm-water-5.md",
+    "label": "Title 12 (second numbering). Sewers and storm water (part 5 of 5)",
+    "name": "Sewers and storm water",
+    "about": "Maintenance district assessments, city liens, public benefit, district expansions",
+    "part": 5,
+    "parts": 5,
+    "first": 2929,
+    "last": 3002,
+    "sections": 66
+   },
+   {
+    "key": "b14",
+    "file": "b14-buildings-and-street-numbers-1.md",
+    "label": "Title 14 (second numbering). Buildings and street numbers (part 1 of 2)",
+    "name": "Buildings and street numbers",
+    "about": "Building codes, fuel gas code, plumbing and electrical certificates, signs, garbage disposal",
+    "part": 1,
+    "parts": 2,
+    "first": 3004,
+    "last": 3136,
+    "sections": 92
+   },
+   {
+    "key": "b14",
+    "file": "b14-buildings-and-street-numbers-2.md",
+    "label": "Title 14 (second numbering). Buildings and street numbers (part 2 of 2)",
+    "name": "Buildings and street numbers",
+    "about": "Street numbering rules, numbering permits, building energy benchmarking and reporting, records",
+    "part": 2,
+    "parts": 2,
+    "first": 3139,
+    "last": 3184,
+    "sections": 43
+   },
+   {
+    "key": "b15",
+    "file": "b15-city-property-sales-and-leases.md",
+    "label": "Title 15 (second numbering). City property sales and leases",
+    "name": "City property sales and leases",
+    "about": "Appraisers for property sales, public land sales and leases, rehabilitation agreements",
+    "first": 3188,
+    "last": 3232,
+    "sections": 35
+   },
+   {
+    "key": "b16",
+    "file": "b16-fireworks.md",
+    "label": "Title 16 (second numbering). Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks and pyrotechnics possession ban, seizure, forfeiture, penalties",
+    "first": 3238,
+    "last": 3245,
+    "sections": 7
+   },
+   {
+    "key": "b20",
+    "file": "b20-redevelopment-plan.md",
+    "label": "Title 20 (second numbering). Redevelopment plan",
+    "name": "Redevelopment plan",
+    "about": "Redevelopment findings, project area boundaries, tentative plan, building department duties",
+    "first": 3252,
+    "last": 3262,
+    "sections": 10
+   },
+   {
+    "key": "b22",
+    "file": "b22-public-art-program.md",
+    "label": "Title 22 (second numbering). Public art program",
+    "name": "Public art program",
+    "about": "Public art fund, art program management, placement of artworks, exclusions",
+    "first": 3265,
+    "last": 3280,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping or camping in public places is banned, as is vehicle camping unless designated. Camping on public land within 350 feet of the Truckee River needs a permit.",
+    "sections": [
+     2000,
+     2031
+    ],
+    "cites": [
+     {
+      "n": 2000,
+      "name": "§ 8.12.011",
+      "file": "b08-public-peace-and-safety-2.md"
+     },
+     {
+      "n": 2031,
+      "name": "(b)",
+      "file": "b08-public-peace-and-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 face a city curfew. Exceptions for being with a parent, errands or work, and school or religious events, if made without detours.",
+    "sections": [
+     2070,
+     2065
+    ],
+    "cites": [
+     {
+      "n": 2070,
+      "name": "(D) exceptions",
+      "file": "b08-public-peace-and-safety-2.md"
+     },
+     {
+      "n": 2065,
+      "name": "(A) preamble",
+      "file": "b08-public-peace-and-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are unlawful to have, sell or use in Reno unless a Fire Code permit covers it. Toy caps and model rockets are exempt.",
+    "sections": [
+     3242,
+     3243
+    ],
+    "cites": [
+     {
+      "n": 3242,
+      "name": "§ 16.02.030",
+      "file": "b16-fireworks.md"
+     },
+     {
+      "n": 3243,
+      "name": "§ 16.02.030",
+      "file": "b16-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning refuse is unlawful when smoke, ashes, sparks or cinders reach streets or neighbors' property in harmful amounts. Incinerators burning large amounts are banned in residential districts.",
+    "sections": [
+     2422
+    ],
+    "cites": [
+     {
+      "n": 2422,
+      "name": "§ 10.10.020",
+      "file": "b10-health-nuisance-and-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that unreasonably disturbs people of ordinary sensibilities is a nuisance. Loud, annoying vehicle exhaust is banned. Within 200 feet of a hospital, horns, sirens and unnecessary noise are banned.",
+    "sections": [
+     2135,
+     1585,
+     1497
+    ],
+    "cites": [
+     {
+      "n": 2135,
+      "name": "Title 8: Public Peace, Safety and Morals",
+      "file": "b08-public-peace-and-safety-2.md"
+     },
+     {
+      "n": 1585,
+      "name": "§ 6.06.790",
+      "file": "b06-traffic-and-parking-2.md"
+     },
+     {
+      "n": 1497,
+      "name": "§ 6.06.280",
+      "file": "b06-traffic-and-parking-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking a vehicle or trailer on a street mainly to store it for over 72 hours is banned. Visitors can get a seven-day city permit, which Reno-registered vehicles can't get.",
+    "sections": [
+     1846,
+     1820
+    ],
+    "cites": [
+     {
+      "n": 1846,
+      "name": "§ 6.30.330",
+      "file": "b06-traffic-and-parking-4.md"
+     },
+     {
+      "n": 1820,
+      "name": "§ 6.30.135",
+      "file": "b06-traffic-and-parking-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junk, inoperative or unregistered vehicle must be removed after the city's notice, or the city may tow it at the owner's cost. Abandoning vehicles is banned.",
+    "sections": [
+     2149
+    ],
+    "cites": [
+     {
+      "n": 2149,
+      "name": "§ 8.22.080",
+      "file": "b08-public-peace-and-safety-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners must remove weeds and dry grass from their property and abutting sidewalk and street. Weeds left over ten days are a listed nuisance. The sections shown set no height.",
+    "sections": [
+     2139,
+     2134
+    ],
+    "cites": [
+     {
+      "n": 2139,
+      "name": "§ 8.22.060",
+      "file": "b08-public-peace-and-safety-3.md"
+     },
+     {
+      "n": 2134,
+      "name": "Title 8: Public Peace, Safety and Morals",
+      "file": "b08-public-peace-and-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "At intersections, no fence or hedge two and one-half to eight feet high may stand in the clear view area, 110 feet along each street centerline.",
+    "sections": [
+     1465
+    ],
+    "cites": [
+     {
+      "n": 1465,
+      "name": "§ 6.06.070",
+      "file": "b06-traffic-and-parking-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner of property along a sidewalk, curb, gutter or trail must remove snow, ice and weeds from the abutting public sidewalk, and keep it in good repair.",
+    "sections": [
+     2805
+    ],
+    "cites": [
+     {
+      "n": 2805,
+      "name": "§ 12.20.005",
+      "file": "b12-sewers-and-storm-water-4.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners and occupants must remove garbage, scrap material, debris and litter from their property and the sidewalk and street.",
+    "sections": [
+     2139
+    ],
+    "cites": [
+     {
+      "n": 2139,
+      "name": "§ 8.22.060",
+      "file": "b08-public-peace-and-safety-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In-ground pools and ponds at least 18 inches deep and 8 feet across fall under the city pond ordinance. Swimming in park water needs a permit, except the Truckee River.",
+    "sections": [
+     2134,
+     2254
+    ],
+    "cites": [
+     {
+      "n": 2134,
+      "name": "Title 8: Public Peace, Safety and Morals",
+      "file": "b08-public-peace-and-safety-2.md"
+     },
+     {
+      "n": 2254,
+      "name": "§ 8.23.095",
+      "file": "b08-public-peace-and-safety-3.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Digging into a street, sidewalk or curb needs a city engineer permit, and sewer connections need a permit and inspection.",
+    "sections": [
+     1687,
+     2609
+    ],
+    "cites": [
+     {
+      "n": 1687,
+      "name": "§ 6.11.070",
+      "file": "b06-traffic-and-parking-3.md"
+     },
+     {
+      "n": 2609,
+      "name": "§ 12.16.490",
+      "file": "b12-sewers-and-storm-water-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Golf carts may be driven on city streets only where the council designates them by resolution, in daylight, by a licensed driver. Elsewhere on city streets, operating one is unlawful.",
+    "sections": [
+     1747,
+     1750
+    ],
+    "cites": [
+     {
+      "n": 1747,
+      "name": "§ 6.17.030",
+      "file": "b06-traffic-and-parking-3.md"
+     },
+     {
+      "n": 1750,
+      "name": "§ 6.17.050",
+      "file": "b06-traffic-and-parking-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "For-profit peddlers, solicitors and temporary merchants must get a city license. Nonprofit peddlers and solicitors only register with the city.",
+    "sections": [
+     928
+    ],
+    "cites": [
+     {
+      "n": 928,
+      "name": "§ 5.12.030",
+      "file": "b05-business-licenses-and-franchises-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings must not become unsafe, and open cellar entrances need a guardrail. Property vacant 12 months with two or more nuisance activities in a year is an abandoned nuisance.",
+    "sections": [
+     2137,
+     2154
+    ],
+    "cites": [
+     {
+      "n": 2137,
+      "name": "§ 8.22.050",
+      "file": "b08-public-peace-and-safety-3.md"
+     },
+     {
+      "n": 2154,
+      "name": "§ 8.22.110",
+      "file": "b08-public-peace-and-safety-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a section with no set penalty can bring a fine of $1.00 to $1,000.00, up to six months in jail, or both. Each day counts as a separate offense.",
+    "sections": [
+     309
+    ],
+    "cites": [
+     {
+      "n": 309,
+      "name": "§ 1.04.010",
+      "file": "b01-code-enforcement.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "The International Building Code, 2024 edition with Northern Nevada amendments, adopted by reference (§ 14.04.050).",
+   "The International Residential Code, 2024 edition with Northern Nevada amendments, adopted by reference (§ 14.04.100).",
+   "The Manual on Uniform Traffic Control Devices, 2003 edition, for street signs and markings (§ 6.06.060).",
+   "The Air Pollution Control Regulations, 1975 edition, for burning and emissions (§ 10.10.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 57,
+   "fences": 10,
+   "noise": 16,
+   "trash-and-burning": 67,
+   "parking-and-vehicles": 201,
+   "traffic": 328,
+   "streets-and-sidewalks": 161,
+   "building-and-permits": 130,
+   "zoning": 55,
+   "housing-and-rentals": 60,
+   "nuisances": 91,
+   "home-business": 3,
+   "business-licenses": 498,
+   "alcohol-and-tobacco": 138,
+   "fire-and-fireworks": 15,
+   "signs": 26,
+   "utilities": 453,
+   "taxes-and-fees": 260,
+   "parks-and-public-property": 144,
+   "public-offenses": 237,
+   "health": 58,
+   "emergencies": 20,
+   "enforcement": 411,
+   "government": 544
+  }
+ }
+}

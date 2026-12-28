@@ -1,0 +1,593 @@
+{
+ "us-ms-kosciusko/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 522,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, ordinance 381, adoption certificate",
+    "first": 21,
+    "last": 26,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, amendments, severability, repeal effects, rules of construction, city limits",
+    "first": 35,
+    "last": 44,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-offices.md",
+    "label": "Chapter 2. City government and offices",
+    "name": "City government and offices",
+    "about": "Board meetings, city clerk, city marshal, planning commission, public records access",
+    "first": 47,
+    "last": 59,
+    "sections": 13
+   },
+   {
+    "key": "3",
+    "file": "03-joint-airport-zoning-board.md",
+    "label": "Chapter 3. Joint airport zoning board",
+    "name": "Joint airport zoning board",
+    "about": "Board composition, member terms, powers and duties",
+    "first": 60,
+    "last": 62,
+    "sections": 3
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-and-possession.md",
+    "label": "Chapter 4. Alcohol sales and possession",
+    "name": "Alcohol sales and possession",
+    "about": "Sales hours, minors, open containers, zoning limits, advertising, lewd entertainment, penalties",
+    "first": 66,
+    "last": 86,
+    "sections": 20
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control-and-dangerous-dogs.md",
+    "label": "Chapter 5. Animal control and dangerous dogs",
+    "name": "Animal control and dangerous dogs",
+    "about": "Livestock at large, dog registration, dangerous dogs, cruelty, tethering, wild animals",
+    "first": 90,
+    "last": 122,
+    "sections": 33
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-trade-codes.md",
+    "label": "Chapter 6. Building and trade codes",
+    "name": "Building and trade codes",
+    "about": "Technical codes, plumbing fees, master and journeyman licenses, flood permits, variances",
+    "first": 133,
+    "last": 207,
+    "sections": 68
+   },
+   {
+    "key": "7",
+    "file": "07-motor-vehicles-in-cemeteries.md",
+    "label": "Chapter 7. Motor vehicles in cemeteries",
+    "name": "Motor vehicles in cemeteries",
+    "about": "Driving in public cemeteries, removing flowers without authority",
+    "first": 209,
+    "last": 210,
+    "sections": 2
+   },
+   {
+    "key": "8",
+    "file": "08-municipal-court.md",
+    "label": "Chapter 8. Municipal court",
+    "name": "Municipal court",
+    "about": "Municipal judge, prosecutor, misdemeanors, fines, court costs, community service",
+    "first": 213,
+    "last": 223,
+    "sections": 11
+   },
+   {
+    "key": "9",
+    "file": "09-voter-registration-and-elections.md",
+    "label": "Chapter 9. Voter registration and elections",
+    "name": "Voter registration and elections",
+    "about": "Ward boundaries, voter registration, elections, voting in ward of residence",
+    "first": 224,
+    "last": 231,
+    "sections": 8
+   },
+   {
+    "key": "10",
+    "file": "10-emergency-management.md",
+    "label": "Chapter 10. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management director, emergency plan, ambulance services, liability, grants and loans",
+    "first": 235,
+    "last": 256,
+    "sections": 20
+   },
+   {
+    "key": "11",
+    "file": "11-tax-sales.md",
+    "label": "Chapter 11. Tax sales",
+    "name": "Tax sales",
+    "about": "Property acquired for delinquent taxes, method of sale, sales tax",
+    "first": 257,
+    "last": 259,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-fire-prevention.md",
+    "label": "Chapter 12. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire code, fireworks, interference with fire apparatus, riding on fire trucks",
+    "first": 263,
+    "last": 267,
+    "sections": 5
+   },
+   {
+    "key": "13",
+    "file": "13-property-cleanup.md",
+    "label": "Chapter 13. Property cleanup",
+    "name": "Property cleanup",
+    "about": "Abandoned vehicles, littering, fencing, toilet facilities, privilege licenses",
+    "first": 269,
+    "last": 298,
+    "sections": 25
+   },
+   {
+    "key": "14",
+    "file": "14-water-and-sewer-service.md",
+    "label": "Chapter 14. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water meters, tap charges, sewer connections, trash collection, wastewater",
+    "first": 301,
+    "last": 381,
+    "sections": 77
+   },
+   {
+    "key": "15",
+    "file": "15-business-licenses-and-vending.md",
+    "label": "Chapter 15. Business licenses and vending",
+    "name": "Business licenses and vending",
+    "about": "Dance halls, skating rinks, mobile food vending, sidewalk sales, signs",
+    "first": 393,
+    "last": 456,
+    "sections": 60
+   },
+   {
+    "key": "16",
+    "file": "16-noise-and-public-conduct.md",
+    "label": "Chapter 16. Noise and public conduct",
+    "name": "Noise and public conduct",
+    "about": "Noise, firearms, weapons, smoking limits, tobacco in parks, festival permits",
+    "first": 466,
+    "last": 526,
+    "sections": 58
+   },
+   {
+    "key": "17",
+    "file": "17-workers-compensation.md",
+    "label": "Chapter 17. Workers' compensation",
+    "name": "Workers' compensation",
+    "about": "Police training, workers compensation coverage, employer contributions, records",
+    "first": 528,
+    "last": 536,
+    "sections": 9
+   },
+   {
+    "key": "18",
+    "file": "18-street-permits-and-pipelines.md",
+    "label": "Chapter 18. Street permits and pipelines",
+    "name": "Street permits and pipelines",
+    "about": "Quadrant directional system, driveway permits, signs over streets, pipeline permits, sidewalk sales",
+    "first": 539,
+    "last": 556,
+    "sections": 17
+   },
+   {
+    "key": "19",
+    "file": "19-traffic-and-parking.md",
+    "label": "Chapter 19. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "State license tags, parking limits, parades, bicycles, speed limits, stop signs, loading zones",
+    "first": 563,
+    "last": 630,
+    "sections": 67
+   },
+   {
+    "key": "20",
+    "file": "20-vehicles-for-hire.md",
+    "label": "Chapter 20. Vehicles for hire",
+    "name": "Vehicles for hire",
+    "about": "Vehicles for hire permits, insurance, chauffeur license, vehicle lettering, revocation",
+    "first": 634,
+    "last": 643,
+    "sections": 10
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. It is unlawful to keep any fowl or livestock in the city. The one listed exception is a potbellied pig under 50 pounds.",
+    "sections": [
+     99
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "§ 5-23",
+      "file": "05-animal-control-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Only dangerous dogs must be registered and kept on a leash of four feet or less. Vicious dogs are unlawful. Police may impound an unrestrained dog.",
+    "sections": [
+     115,
+     104,
+     111
+    ],
+    "cites": [
+     {
+      "n": 115,
+      "name": "§ 5-39",
+      "file": "05-animal-control-and-dangerous-dogs.md"
+     },
+     {
+      "n": 104,
+      "name": "§ 5-28",
+      "file": "05-animal-control-and-dangerous-dogs.md"
+     },
+     {
+      "n": 111,
+      "name": "§ 5-35",
+      "file": "05-animal-control-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed ban is shown. A dog that caused a bite injury is dangerous. Pit bulls, Rottweilers, Dobermans and similar breeds are presumed dangerous. Vicious dogs are unlawful.",
+    "sections": [
+     95,
+     115
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "§ 5-20",
+      "file": "05-animal-control-and-dangerous-dogs.md"
+     },
+     {
+      "n": 115,
+      "name": "§ 5-39",
+      "file": "05-animal-control-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No height limit is shown. Residential owners must clear weeds, dead trees and rubbish when the mayor gives notice. Grass and weeds count as trash under the solid waste rules.",
+    "sections": [
+     276,
+     363
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 13-20",
+      "file": "13-property-cleanup.md"
+     },
+     {
+      "n": 363,
+      "name": "§ 14-100",
+      "file": "14-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "No maximum fence height is shown. Fences, trees and shrubs may not block a driver's view approaching an intersection. Dog enclosures must be at least six feet tall.",
+    "sections": [
+     476,
+     95
+    ],
+    "cites": [
+     {
+      "n": 476,
+      "name": "§ 16-13",
+      "file": "16-noise-and-public-conduct.md"
+     },
+     {
+      "n": 95,
+      "name": "§ 5-20",
+      "file": "05-animal-control-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary loud noise that annoys others is unlawful. Near hospitals, schools in session or churches at worship (within 150 feet), loud noise is banned. Outdoor amplified sound needs a city permit.",
+    "sections": [
+     466,
+     100
+    ],
+    "cites": [
+     {
+      "n": 466,
+      "name": "§ 16-1",
+      "file": "16-noise-and-public-conduct.md"
+     },
+     {
+      "n": 100,
+      "name": "§ 5-24",
+      "file": "05-animal-control-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks over 1 ton or 10,000 pounds, motor homes and trailers may not park on residential-zone streets, except to load or unload. Parking there from midnight to 5 a.m. is barred.",
+    "sections": [
+     579
+    ],
+    "cites": [
+     {
+      "n": 579,
+      "name": "§ 19-28",
+      "file": "19-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A wrecked or inoperable vehicle, or one lacking current plates or inspection, may not stay on property over seven days. Enclosed buildings, lawful businesses and approved storage are exempt.",
+    "sections": [
+     280
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 13-33",
+      "file": "13-property-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are allowed June 15 to July 5 and December 5 to January 2, 10 a.m. to 10 p.m. New Year's Eve runs to 1 a.m. Not allowed in city parks.",
+    "sections": [
+     264
+    ],
+    "cites": [
+     {
+      "n": 264,
+      "name": "§ 12-2",
+      "file": "12-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits are needed before new construction, sewer line replacement, combustible heating equipment installs, or electrical, plumbing or HVAC work over $500. Starting early can double the fee.",
+    "sections": [
+     146
+    ],
+    "cites": [
+     {
+      "n": 146,
+      "name": "§ 6-11",
+      "file": "06-building-and-trade-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage, carport and rummage sales need a free city clerk permit, valid up to a week. Yard sale permits last three days. These sales are barred on festival days.",
+    "sections": [
+     404,
+     408,
+     482
+    ],
+    "cites": [
+     {
+      "n": 404,
+      "name": "§ 15-22",
+      "file": "15-business-licenses-and-vending.md"
+     },
+     {
+      "n": 408,
+      "name": "(a)",
+      "file": "15-business-licenses-and-vending.md"
+     },
+     {
+      "n": 482,
+      "name": "§ 16-28",
+      "file": "16-noise-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes, if you take money in advance for goods or services delivered later. You need a city license from the mayor and a $200 bond.",
+    "sections": [
+     399
+    ],
+    "cites": [
+     {
+      "n": 399,
+      "name": "§ 15-7",
+      "file": "15-business-licenses-and-vending.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be out 11 p.m. to 6 a.m. Sunday to Thursday nights unless with an adult. Weekend hours print as 12:30 p.m., likely a typo.",
+    "sections": [
+     477
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 16-14",
+      "file": "16-noise-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed public places such as restaurants, bars, retail stores and public transit. Private homes are exempt. Tobacco use is banned in city parks.",
+    "sections": [
+     506,
+     509,
+     494
+    ],
+    "cites": [
+     {
+      "n": 506,
+      "name": "§ 16-65",
+      "file": "16-noise-and-public-conduct.md"
+     },
+     {
+      "n": 509,
+      "name": "§ 16-68",
+      "file": "16-noise-and-public-conduct.md"
+     },
+     {
+      "n": 494,
+      "name": "§ 16-40",
+      "file": "16-noise-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Inspectors may enter unsafe buildings and issue stop-work orders. Residential owners must remove abandoned vehicles and junk when the mayor gives notice.",
+    "sections": [
+     167,
+     276
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "(1) Right of entry",
+      "file": "06-building-and-trade-codes.md"
+     },
+     {
+      "n": 276,
+      "name": "§ 13-20",
+      "file": "13-property-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must be in a lidded can of 30 gallons or less, set within five feet of the street before 7 a.m. on pickup days, and removed by 9 p.m.",
+    "sections": [
+     368,
+     367
+    ],
+    "cites": [
+     {
+      "n": 368,
+      "name": "§ 14-105",
+      "file": "14-water-and-sewer-service.md"
+     },
+     {
+      "n": 367,
+      "name": "§ 14-104",
+      "file": "14-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are punishable by a fine up to $1,000, up to 90 days in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     220
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "§ 8-8",
+      "file": "08-municipal-court.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Zoning ordinance (districts, setbacks, home occupations): referenced in § 15-20 and § 19-28.",
+   "Mississippi state traffic, vehicle tag and motorcycle statutes: adopted by reference in § 19-1 and § 19-8.",
+   "FEMA Flood Insurance Study for Attala County, which sets flood zones: adopted in § 6-27."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 3,
+   "fences": 3,
+   "noise": 3,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 31,
+   "traffic": 48,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 35,
+   "zoning": 27,
+   "housing-and-rentals": 2,
+   "nuisances": 18,
+   "home-business": 15,
+   "business-licenses": 103,
+   "alcohol-and-tobacco": 31,
+   "fire-and-fireworks": 5,
+   "signs": 7,
+   "utilities": 70,
+   "taxes-and-fees": 34,
+   "parks-and-public-property": 13,
+   "public-offenses": 32,
+   "health": 43,
+   "emergencies": 50,
+   "enforcement": 65,
+   "government": 103
+  }
+ }
+}

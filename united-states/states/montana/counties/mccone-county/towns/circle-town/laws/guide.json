@@ -1,0 +1,734 @@
+{
+ "us-mt-circle-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 481,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town charter preamble and adoption",
+    "first": 10,
+    "last": 10,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-town-powers.md",
+    "label": "Chapter 1. Town powers",
+    "name": "Town powers",
+    "about": "Town powers, interpreting powers, charter supremacy, intergovernmental agreements, oath of office",
+    "first": 11,
+    "last": 15,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-town-commission.md",
+    "label": "Chapter 2. Town commission",
+    "name": "Town commission",
+    "about": "Commission composition, terms, elections, qualifications, removal, meetings, public participation",
+    "first": 16,
+    "last": 19,
+    "sections": 4
+   },
+   {
+    "key": "3",
+    "file": "03-town-executive.md",
+    "label": "Chapter 3. Town executive",
+    "name": "Town executive",
+    "about": "Executive election, term, vacancy, removal, acting executive, executive powers",
+    "first": 20,
+    "last": 21,
+    "sections": 2
+   },
+   {
+    "key": "4",
+    "file": "04-town-departments.md",
+    "label": "Chapter 4. Town departments",
+    "name": "Town departments",
+    "about": "Departments and offices under the executive, ordinance-created agencies",
+    "first": 22,
+    "last": 22,
+    "sections": 1
+   },
+   {
+    "key": "5",
+    "file": "05-elected-town-officials.md",
+    "label": "Chapter 5. Elected town officials",
+    "name": "Elected town officials",
+    "about": "Nonpartisan nomination and election of elected town offices",
+    "first": 23,
+    "last": 23,
+    "sections": 1
+   },
+   {
+    "key": "6",
+    "file": "06-charter-amendments.md",
+    "label": "Chapter 6. Charter amendments",
+    "name": "Charter amendments",
+    "about": "Charter amendment process, effective date, separability",
+    "first": 24,
+    "last": 26,
+    "sections": 3
+   },
+   {
+    "key": "7",
+    "file": "07-charter-transition.md",
+    "label": "Chapter 7. Charter transition",
+    "name": "Charter transition",
+    "about": "Transition to charter government, transition by ordinance",
+    "first": 27,
+    "last": 27,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, interpretation, form of ordinances, penalties, public records, limitation periods",
+    "first": 30,
+    "last": 48,
+    "sections": 19
+   },
+   {
+    "key": "11",
+    "file": "11-corporate-seal.md",
+    "label": "Chapter 11. Corporate seal",
+    "name": "Corporate seal",
+    "about": "Town corporate seal design, official newspaper",
+    "first": 50,
+    "last": 51,
+    "sections": 2
+   },
+   {
+    "key": "30",
+    "file": "30-town-council.md",
+    "label": "Chapter 30. Town council",
+    "name": "Town council",
+    "about": "Council terms, meetings, vacancies, council president, council powers, procedures",
+    "first": 54,
+    "last": 59,
+    "sections": 6
+   },
+   {
+    "key": "31",
+    "file": "31-town-officers-and-pay.md",
+    "label": "Chapter 31. Town officers and pay",
+    "name": "Town officers and pay",
+    "about": "Officer salaries, bonds, election terms, vacancies, duties, town attorney",
+    "first": 65,
+    "last": 77,
+    "sections": 13
+   },
+   {
+    "key": "32",
+    "file": "32-streets-water-and-sewer.md",
+    "label": "Chapter 32. Streets, water and sewer",
+    "name": "Streets, water and sewer",
+    "about": "Department creation, powers, superintendent of street, water and sewer",
+    "first": 82,
+    "last": 89,
+    "sections": 7
+   },
+   {
+    "key": "33",
+    "file": "33-police-and-fire-departments.md",
+    "label": "Chapter 33. Police and fire departments",
+    "name": "Police and fire departments",
+    "about": "Police chief duties, officer appointments, fire chief, volunteer firefighters, fire alarms",
+    "first": 91,
+    "last": 112,
+    "sections": 22
+   },
+   {
+    "key": "34",
+    "file": "34-employee-travel-and-leave.md",
+    "label": "Chapter 34. Employee travel and leave",
+    "name": "Employee travel and leave",
+    "about": "Mileage, lodging, travel expenses, vacation, sick leave, leave of absence",
+    "first": 114,
+    "last": 140,
+    "sections": 27
+   },
+   {
+    "key": "35",
+    "file": "35-municipal-court.md",
+    "label": "Chapter 35. Municipal court",
+    "name": "Municipal court",
+    "about": "Court hours, judge appointment, qualifications, term, duties, fees",
+    "first": 142,
+    "last": 149,
+    "sections": 8
+   },
+   {
+    "key": "36",
+    "file": "36-town-finances-and-fees.md",
+    "label": "Chapter 36. Town finances and fees",
+    "name": "Town finances and fees",
+    "about": "Improvement funds, tax collection, returned check fees, uncollectible accounts",
+    "first": 151,
+    "last": 159,
+    "sections": 9
+   },
+   {
+    "key": "37",
+    "file": "37-records-elections-and-housing.md",
+    "label": "Chapter 37. Records, elections and housing",
+    "name": "Records, elections and housing",
+    "about": "Public records policy, town boundaries, polling places, fair housing law",
+    "first": 161,
+    "last": 164,
+    "sections": 4
+   },
+   {
+    "key": "50",
+    "file": "50-garbage-and-solid-waste.md",
+    "label": "Chapter 50. Garbage and solid waste",
+    "name": "Garbage and solid waste",
+    "about": "Waste disposal, garbage collection, burning and burying rules, littering, waste fees",
+    "first": 167,
+    "last": 188,
+    "sections": 22
+   },
+   {
+    "key": "51",
+    "file": "51-water-and-sewer-service.md",
+    "label": "Chapter 51. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Connections, meters, sprinkling limits, rates, sewer discharges, billing",
+    "first": 190,
+    "last": 208,
+    "sections": 19
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-signs-and-u-turns.md",
+    "label": "Chapter 70. Traffic signs and U-turns",
+    "name": "Traffic signs and U-turns",
+    "about": "U-turn ban, stop and yield signs, traffic sign installation, penalty",
+    "first": 211,
+    "last": 213,
+    "sections": 3
+   },
+   {
+    "key": "71",
+    "file": "71-traffic-and-parking-rules.md",
+    "label": "Chapter 71. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Vehicle registration, speed limits, stop intersections, right-of-way, parking schedules",
+    "first": 216,
+    "last": 233,
+    "sections": 16
+   },
+   {
+    "key": "90",
+    "file": "90-public-nuisances-and-noise.md",
+    "label": "Chapter 90. Public nuisances and noise",
+    "name": "Public nuisances and noise",
+    "about": "Fireworks, firearms discharge, noise, debris, barbed wire fences, nuisance abatement",
+    "first": 235,
+    "last": 254,
+    "sections": 20
+   },
+   {
+    "key": "91",
+    "file": "91-animals-and-pets.md",
+    "label": "Chapter 91. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog licenses, vaccination, at-large rules, impoundment, dangerous animals, chickens",
+    "first": 259,
+    "last": 282,
+    "sections": 24
+   },
+   {
+    "key": "110",
+    "file": "110-liquor-licenses-and-sales.md",
+    "label": "Chapter 110. Liquor licenses and sales",
+    "name": "Liquor licenses and sales",
+    "about": "Liquor license fees, renewals, transfers, sales hours, suspensions, state liquor store",
+    "first": 285,
+    "last": 301,
+    "sections": 17
+   },
+   {
+    "key": "111",
+    "file": "111-street-use-licenses.md",
+    "label": "Chapter 111. Street use licenses",
+    "name": "Street use licenses",
+    "about": "Twenty-year fee, street use conditions, construction, insurance, rate review",
+    "first": 303,
+    "last": 318,
+    "sections": 16
+   },
+   {
+    "key": "130",
+    "file": "130-assault-and-disorderly-conduct.md",
+    "label": "Chapter 130. Assault and disorderly conduct",
+    "name": "Assault and disorderly conduct",
+    "about": "Assault, fighting, disturbing peace, false alarms, weapons, impersonating officers",
+    "first": 321,
+    "last": 328,
+    "sections": 8
+   },
+   {
+    "key": "131",
+    "file": "131-indecency-and-obscenity.md",
+    "label": "Chapter 131. Indecency and obscenity",
+    "name": "Indecency and obscenity",
+    "about": "Prostitution, indecent exposure, obscene material, abusive language, public intoxication",
+    "first": 330,
+    "last": 339,
+    "sections": 8
+   },
+   {
+    "key": "132",
+    "file": "132-offenses-by-minors.md",
+    "label": "Chapter 132. Offenses by minors",
+    "name": "Offenses by minors",
+    "about": "Minors' violations, parental responsibility, unlawful assistance, penalties",
+    "first": 341,
+    "last": 346,
+    "sections": 6
+   },
+   {
+    "key": "133",
+    "file": "133-property-damage-and-theft.md",
+    "label": "Chapter 133. Property damage and theft",
+    "name": "Property damage and theft",
+    "about": "Vandalism, library property, littering trash, defacing notices, shoplifting, stolen property",
+    "first": 348,
+    "last": 355,
+    "sections": 8
+   },
+   {
+    "key": "150",
+    "file": "150-zoning-commission-and-variances.md",
+    "label": "Chapter 150. Zoning commission and variances",
+    "name": "Zoning commission and variances",
+    "about": "Zoning commission creation, land use intent, variance procedure, requirements",
+    "first": 357,
+    "last": 361,
+    "sections": 5
+   },
+   {
+    "key": "151",
+    "file": "151-building-codes-and-permits.md",
+    "label": "Chapter 151. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building, plumbing, electric and fire codes, permit fees, property numbering, street naming",
+    "first": 364,
+    "last": 379,
+    "sections": 16
+   },
+   {
+    "key": "152",
+    "file": "152-streets-and-sidewalks.md",
+    "label": "Chapter 152. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street obstructions, driveway and curb permits, sidewalk excavation, right-of-way, assessments",
+    "first": 386,
+    "last": 416,
+    "sections": 30
+   },
+   {
+    "key": "153",
+    "file": "153-floodplain-development-rules.md",
+    "label": "Chapter 153. Floodplain development rules",
+    "name": "Floodplain development rules",
+    "about": "Floodplain permits, regulated areas, flood disaster recovery, variances, stream bank work",
+    "first": 419,
+    "last": 492,
+    "sections": 66
+   },
+   {
+    "key": "154",
+    "file": "154-subdivision-of-land-1.md",
+    "label": "Chapter 154. Subdivision of land (part 1 of 2)",
+    "name": "Subdivision of land",
+    "about": "Preliminary and final plats, design standards, monumentation, mobile home spaces",
+    "part": 1,
+    "parts": 2,
+    "first": 495,
+    "last": 504,
+    "sections": 10
+   },
+   {
+    "key": "154",
+    "file": "154-subdivision-of-land-2.md",
+    "label": "Chapter 154. Subdivision of land (part 2 of 2)",
+    "name": "Subdivision of land",
+    "about": "Variances, amendments, plat hearings, exempt land divisions, planned developments, agricultural exemptions",
+    "part": 2,
+    "parts": 2,
+    "first": 505,
+    "last": 536,
+    "sections": 31
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-districts-and-land-use.md",
+    "label": "Chapter 155. Zoning districts and land use",
+    "name": "Zoning districts and land use",
+    "about": "Zoning map, district uses, nonconforming uses, vacant buildings, livestock, accessory structures",
+    "first": 541,
+    "last": 561,
+    "sections": 21
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six hens on single-family lots with an annual permit; no roosters. Coops stay 10 feet from neighbor lines and roads. Livestock rules bar poultry houses in classified areas.",
+    "sections": [
+     279,
+     547
+    ],
+    "cites": [
+     {
+      "n": 279,
+      "name": "§ 91.40",
+      "file": "91-animals-and-pets.md"
+     },
+     {
+      "n": 547,
+      "name": "§ 155.07",
+      "file": "155-zoning-districts-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months must be licensed yearly, applied for January 1 to April 15, tag on collar. Off the owner's premises, dogs must be leashed beside a competent person.",
+    "sections": [
+     268,
+     270
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 91.21",
+      "file": "91-animals-and-pets.md"
+     },
+     {
+      "n": 270,
+      "name": "§ 91.23",
+      "file": "91-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 18s may not loiter or play in public from 10 p.m. to 5 a.m. Sunday through Thursday, or 12:01 to 5 a.m. Friday and Saturday, unless with an adult.",
+    "sections": [
+     343
+    ],
+    "cites": [
+     {
+      "n": 343,
+      "name": "§ 132.03",
+      "file": "132-offenses-by-minors.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over eight inches are a nuisance when they pose a health, safety or fire hazard. Trees and shrubs are exempt. The town notifies owners to cut them.",
+    "sections": [
+     247
+    ],
+    "cites": [
+     {
+      "n": 247,
+      "name": "§ 90.27",
+      "file": "90-public-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In A and B residence districts, fences and hedges max four feet, or six feet on interior side and rear yards (four feet within ten feet of an alley).",
+    "sections": [
+     550
+    ],
+    "cites": [
+     {
+      "n": 550,
+      "name": "§ 155.10",
+      "file": "155-zoning-districts-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "A dog that unprovokedly bites or attacks people or animals is a public nuisance, and its owner is liable. Dangerous or vicious animals may not run at large.",
+    "sections": [
+     260,
+     274
+    ],
+    "cites": [
+     {
+      "n": 260,
+      "name": "§ 91.02",
+      "file": "91-animals-and-pets.md"
+     },
+     {
+      "n": 274,
+      "name": "§ 91.27",
+      "file": "91-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unusual noise that annoys, disturbs or endangers others is unlawful. Examples include radios disturbing neighbors, yelling and horns used other than as a danger warning.",
+    "sections": [
+     242
+    ],
+    "cites": [
+     {
+      "n": 242,
+      "name": "§ 90.08",
+      "file": "90-public-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Town Council zoning permit needed before erecting, changing or using a building or land, and before demolishing or moving one. Permits expire if work is not started within one year.",
+    "sections": [
+     554
+    ],
+    "cites": [
+     {
+      "n": 554,
+      "name": "§ 155.13",
+      "file": "155-zoning-districts-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages in residential districts max 25 feet tall. Those 10 feet or less may sit 5 feet from a side line. Must be anchored and colored; shipping containers barred.",
+    "sections": [
+     552
+    ],
+    "cites": [
+     {
+      "n": 552,
+      "name": "§ 155.14",
+      "file": "155-zoning-districts-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning waste is banned inside town limits. Approved incinerators may burn dry materials. Leaves, grass and lawn trimmings may be burned only with the Fire Chief's permission.",
+    "sections": [
+     183
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "§ 50.08",
+      "file": "50-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using, exploding or making fireworks is unlawful in town. Retail stands may sell them only with yearly approval from the Fire Department, Council or law enforcement.",
+    "sections": [
+     240
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 90.06",
+      "file": "90-public-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Property owners must clear snow and ice from the sidewalks beside their property within 12 hours after snow stops falling, or sooner if ordered.",
+    "sections": [
+     386
+    ],
+    "cites": [
+     {
+      "n": 386,
+      "name": "§ 152.001",
+      "file": "152-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No vehicle may park on a town street over 48 consecutive hours. Before snow removal, campers, trailers, boats and vehicles not used regularly must leave the streets.",
+    "sections": [
+     550
+    ],
+    "cites": [
+     {
+      "n": 550,
+      "name": "§ 155.10",
+      "file": "155-zoning-districts-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable or dismantled vehicles on land in town must be kept in a fully enclosed garage or structure, except in licensed business zones. Registered owners may keep one 48 hours.",
+    "sections": [
+     250,
+     252,
+     253
+    ],
+    "cites": [
+     {
+      "n": 250,
+      "name": "§ 90.40",
+      "file": "90-public-nuisances-and-noise.md"
+     },
+     {
+      "n": 252,
+      "name": "§ 90.42",
+      "file": "90-public-nuisances-and-noise.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 90.43",
+      "file": "90-public-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In Class A residence districts, accessory uses on a lot may not involve conducting a business.",
+    "sections": [
+     556
+    ],
+    "cites": [
+     {
+      "n": 556,
+      "name": "§ 155.26",
+      "file": "155-zoning-districts-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Throwing or scattering trash on sidewalks, streets, public property or another's land is prohibited. Foul waste left to prejudice others is a nuisance.",
+    "sections": [
+     350,
+     247
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 133.03",
+      "file": "133-property-damage-and-theft.md"
+     },
+     {
+      "n": 247,
+      "name": "§ 90.27",
+      "file": "90-public-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings vacant over a year and deteriorated can be ordered repaired or removed. If the owner can't be found or refuses, Council may declare a nuisance and remove it.",
+    "sections": [
+     546
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 155.06",
+      "file": "155-zoning-districts-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code is a misdemeanor, with a fine set by Council resolution, up to six months in jail, or both. Each day of a continuing violation counts separately.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Building code: the Uniform Building Code, adopted by § 151.01.",
+   "Fire code: the Uniform Fire Code, adopted by § 151.07.",
+   "Plumbing code: adopted by § 151.05."
+  ],
+  "topics": {
+   "pets-and-animals": 25,
+   "yards-and-weeds": 2,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 10,
+   "traffic": 19,
+   "streets-and-sidewalks": 49,
+   "building-and-permits": 32,
+   "zoning": 85,
+   "housing-and-rentals": 9,
+   "nuisances": 14,
+   "business-licenses": 19,
+   "alcohol-and-tobacco": 19,
+   "fire-and-fireworks": 5,
+   "signs": 3,
+   "utilities": 34,
+   "taxes-and-fees": 22,
+   "parks-and-public-property": 2,
+   "public-offenses": 49,
+   "health": 14,
+   "emergencies": 61,
+   "enforcement": 43,
+   "government": 145
+  }
+ }
+}

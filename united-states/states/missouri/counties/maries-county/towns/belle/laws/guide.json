@@ -1,0 +1,704 @@
+{
+ "us-mo-belle/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 413,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "100",
+    "file": "100-general-city-provisions.md",
+    "label": "Chapter 100. General city provisions",
+    "name": "General city provisions",
+    "about": "Incorporation, city seal, severability, notice rules, computation of time, general penalty, fees",
+    "first": 3,
+    "last": 16,
+    "sections": 11
+   },
+   {
+    "key": "105",
+    "file": "105-city-elections.md",
+    "label": "Chapter 105. City elections",
+    "name": "City elections",
+    "about": "Declaration of candidacy, public election notices",
+    "first": 17,
+    "last": 23,
+    "sections": 4
+   },
+   {
+    "key": "110",
+    "file": "110-mayor-and-board-powers.md",
+    "label": "Chapter 110. Mayor and board powers",
+    "name": "Mayor and board powers",
+    "about": "Bill signing, mayor's veto, board journal, semiannual statements, witness attendance, pardons",
+    "first": 24,
+    "last": 39,
+    "sections": 14
+   },
+   {
+    "key": "113",
+    "file": "113-employee-leave-and-personnel.md",
+    "label": "Chapter 113. Employee leave and personnel",
+    "name": "Employee leave and personnel",
+    "about": "Sick leave, personal days, health insurance, medical marijuana, testing, discipline, probation",
+    "first": 40,
+    "last": 68,
+    "sections": 25
+   },
+   {
+    "key": "115",
+    "file": "115-officers-and-salaries.md",
+    "label": "Chapter 115. Officers and salaries",
+    "name": "Officers and salaries",
+    "about": "Salaries by ordinance, vacancy filling, officer duties",
+    "first": 69,
+    "last": 76,
+    "sections": 8
+   },
+   {
+    "key": "120",
+    "file": "120-open-meetings-and-records.md",
+    "label": "Chapter 120. Open meetings and records",
+    "name": "Open meetings and records",
+    "about": "Meeting notices, closed meetings, public records requests, copying fees, police records",
+    "first": 81,
+    "last": 101,
+    "sections": 15
+   },
+   {
+    "key": "125",
+    "file": "125-municipal-court.md",
+    "label": "Chapter 125. Municipal court",
+    "name": "Municipal court",
+    "about": "Judge duties, warrants, arrests, prosecutor duties, jailing, appeals, failure to appear",
+    "first": 102,
+    "last": 145,
+    "sections": 38
+   },
+   {
+    "key": "205",
+    "file": "205-animal-abuse-and-control.md",
+    "label": "Chapter 205. Animal abuse and control",
+    "name": "Animal abuse and control",
+    "about": "Animal abuse, releasing animals, dog catcher duties",
+    "first": 146,
+    "last": 148,
+    "sections": 3
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-offenses-1.md",
+    "label": "Chapter 210. Criminal offenses (part 1 of 2)",
+    "name": "Criminal offenses",
+    "about": "Resisting arrest, rioting, weapons, trespass, stealing, theft of fuel, card fraud",
+    "part": 1,
+    "parts": 2,
+    "first": 154,
+    "last": 194,
+    "sections": 37
+   },
+   {
+    "key": "210",
+    "file": "210-criminal-offenses-2.md",
+    "label": "Chapter 210. Criminal offenses (part 2 of 2)",
+    "name": "Criminal offenses",
+    "about": "Prostitution, Halloween conduct rules, pornography to minors, solvents, ephedrine, controlled substances",
+    "part": 2,
+    "parts": 2,
+    "first": 196,
+    "last": 222,
+    "sections": 22
+   },
+   {
+    "key": "217",
+    "file": "217-inoperable-vehicles-and-towing.md",
+    "label": "Chapter 217. Inoperable vehicles and towing",
+    "name": "Inoperable vehicles and towing",
+    "about": "Open storage of inoperable vehicles, public safety hazards, towing abandoned property",
+    "first": 223,
+    "last": 228,
+    "sections": 5
+   },
+   {
+    "key": "220",
+    "file": "220-fair-housing-and-civil-rights.md",
+    "label": "Chapter 220. Fair housing and civil rights",
+    "name": "Fair housing and civil rights",
+    "about": "Discrimination in selling or renting by real estate agencies, public accommodations, exemptions",
+    "first": 229,
+    "last": 235,
+    "sections": 7
+   },
+   {
+    "key": "230",
+    "file": "230.md",
+    "label": "Chapter 230",
+    "name": "",
+    "about": "Rules and regulations, prohibited practices, articles i and ii",
+    "first": 236,
+    "last": 242,
+    "sections": 6
+   },
+   {
+    "key": "305",
+    "file": "305-traffic-administration.md",
+    "label": "Chapter 305. Traffic administration",
+    "name": "Traffic administration",
+    "about": "City traffic engineer, emergency and experimental traffic regulations",
+    "first": 243,
+    "last": 245,
+    "sections": 3
+   },
+   {
+    "key": "310",
+    "file": "310-accidents-and-emergency-vehicles.md",
+    "label": "Chapter 310. Accidents and emergency vehicles",
+    "name": "Accidents and emergency vehicles",
+    "about": "Emergency vehicle lights and sirens, accident notice, written reports, leaving the scene",
+    "first": 246,
+    "last": 251,
+    "sections": 6
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-signals-and-signs.md",
+    "label": "Chapter 315. Traffic signals and signs",
+    "name": "Traffic signals and signs",
+    "about": "Traffic control devices, signal legend, right turn on red, pedestrian signals, flashing signals",
+    "first": 252,
+    "last": 259,
+    "sections": 8
+   },
+   {
+    "key": "320",
+    "file": "320-speed-limits.md",
+    "label": "Chapter 320. Speed limits",
+    "name": "Speed limits",
+    "about": "State speed laws, signal speed rules, general limit, slow speed, special limits",
+    "first": 261,
+    "last": 268,
+    "sections": 8
+   },
+   {
+    "key": "335",
+    "file": "335-stop-and-yield-rules.md",
+    "label": "Chapter 335. Stop and yield rules",
+    "name": "Stop and yield rules",
+    "about": "Vehicles entering stop or yield intersections, alley and driveway exits, traffic obstructions",
+    "first": 269,
+    "last": 274,
+    "sections": 5
+   },
+   {
+    "key": "340",
+    "file": "340-passing-and-school-bus-rules.md",
+    "label": "Chapter 340. Passing and school bus rules",
+    "name": "Passing and school bus rules",
+    "about": "Passing regulations, hand signals, school bus stops, following distance, ATV permits",
+    "first": 275,
+    "last": 283,
+    "sections": 9
+   },
+   {
+    "key": "355",
+    "file": "355-parking-rules.md",
+    "label": "Chapter 355. Parking rules",
+    "name": "Parking rules",
+    "about": "One-way parking, hazardous or congested places, disabled parking, narrow streets",
+    "first": 284,
+    "last": 293,
+    "sections": 8
+   },
+   {
+    "key": "370",
+    "file": "370-vehicle-lighting-and-equipment.md",
+    "label": "Chapter 370. Vehicle lighting and equipment",
+    "name": "Vehicle lighting and equipment",
+    "about": "Dimming lights, taillamps, studded tires, seat belts, child restraints, truck passengers",
+    "first": 294,
+    "last": 313,
+    "sections": 20
+   },
+   {
+    "key": "375",
+    "file": "375-bicycle-and-motorized-bike-rules.md",
+    "label": "Chapter 375. Bicycle and motorized bike rules",
+    "name": "Bicycle and motorized bike rules",
+    "about": "Riding to the right, shoulder riding, hand signals, motorized bicycle licenses, equipment",
+    "first": 314,
+    "last": 322,
+    "sections": 8
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-licenses-and-titles.md",
+    "label": "Chapter 380. Vehicle licenses and titles",
+    "name": "Vehicle licenses and titles",
+    "about": "License plates, ownership certificates, title transfers, dealer sales, false insurance cards",
+    "first": 323,
+    "last": 335,
+    "sections": 13
+   },
+   {
+    "key": "385",
+    "file": "385.md",
+    "label": "Chapter 385",
+    "name": "",
+    "about": "Maximum charges, sale of abandoned property by city, speed limits, location",
+    "first": 336,
+    "last": 347,
+    "sections": 10
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-and-land-use.md",
+    "label": "Chapter 405. Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Zoning map, manufactured homes, accessory buildings, swimming pools, yard adjustments, board appointments",
+    "first": 354,
+    "last": 402,
+    "sections": 43
+   },
+   {
+    "key": "410",
+    "file": "410-streets-and-easements.md",
+    "label": "Chapter 410. Streets and easements",
+    "name": "Streets and easements",
+    "about": "Street grades, intersections, street names, character of development, utility easements",
+    "first": 403,
+    "last": 412,
+    "sections": 10
+   },
+   {
+    "key": "500",
+    "file": "500-building-codes.md",
+    "label": "Chapter 500. Building codes",
+    "name": "Building codes",
+    "about": "International Building Code, plumbing, electrical, mechanical, fire codes, penalties",
+    "first": 415,
+    "last": 427,
+    "sections": 9
+   },
+   {
+    "key": "505",
+    "file": "505-dangerous-buildings.md",
+    "label": "Chapter 505. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Dangerous building nuisances, repair or demolition standards, inspector duties, insurance proceeds",
+    "first": 428,
+    "last": 441,
+    "sections": 10
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-licenses.md",
+    "label": "Chapter 600. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Sale by the drink, license classes, applications and renewals, minors, miscellaneous offenses",
+    "first": 442,
+    "last": 449,
+    "sections": 7
+   },
+   {
+    "key": "605",
+    "file": "605-business-licenses.md",
+    "label": "Chapter 605. Business licenses",
+    "name": "Business licenses",
+    "about": "License applications, license term, tax collection, non-transferable licenses, owner applications",
+    "first": 451,
+    "last": 456,
+    "sections": 6
+   },
+   {
+    "key": "610",
+    "file": "610-peddlers-and-solicitors.md",
+    "label": "Chapter 610. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddler and solicitor permits, fees, investigations, denials, revocations, handbill distribution",
+    "first": 457,
+    "last": 472,
+    "sections": 15
+   },
+   {
+    "key": "620",
+    "file": "620-utility-lines-and-franchises.md",
+    "label": "Chapter 620. Utility lines and franchises",
+    "name": "Utility lines and franchises",
+    "about": "Erecting lines, wires and cables, permission to be obtained, franchises",
+    "first": 473,
+    "last": 485,
+    "sections": 10
+   },
+   {
+    "key": "710",
+    "file": "710-sewer-discharge-rules.md",
+    "label": "Chapter 710. Sewer discharge rules",
+    "name": "Sewer discharge rules",
+    "about": "Grease traps, industrial waste, measurement and testing, tampering, access to premises",
+    "first": 486,
+    "last": 492,
+    "sections": 7
+   },
+   {
+    "key": "715",
+    "file": "715-sewer-rates-and-billing.md",
+    "label": "Chapter 715. Sewer rates and billing",
+    "name": "Sewer rates and billing",
+    "about": "User charge rates, surcharges, billing, wastewater service charges",
+    "first": 493,
+    "last": 495,
+    "sections": 3
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over six months must be registered each year for $7.50, with rabies proof. Off the owner's property, dogs must be leashed or restrained or may be impounded.",
+    "sections": [
+     138,
+     137,
+     143
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "Division 2",
+      "file": "125-municipal-court.md"
+     },
+     {
+      "n": 137,
+      "name": "Division 1",
+      "file": "125-municipal-court.md"
+     },
+     {
+      "n": 143,
+      "name": "Article iii",
+      "file": "125-municipal-court.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry raising is allowed in the AG-1 agricultural district. Animal pens must be kept clean, with no offensive smell.",
+    "sections": [
+     365,
+     219
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "Unclassified Industries and Uses",
+      "file": "405-zoning-and-land-use.md"
+     },
+     {
+      "n": 219,
+      "name": "Article i",
+      "file": "210-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or other vegetation reaching 12 inches is a public nuisance. Owners must keep it cut. After ten days' notice, the marshal may order it cut within five days.",
+    "sections": [
+     220
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "Article ii",
+      "file": "210-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and accessory buildings may cover up to 30% of the rear yard, at least 2 feet from side and rear lines. No shed until house construction starts.",
+    "sections": [
+     376
+    ],
+    "cites": [
+     {
+      "n": 376,
+      "name": "§ 405.400",
+      "file": "405-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "One private pool per dwelling needs a permit. Keep it 10 feet from alley, side and rear lines. In-ground pools need a 4-foot fence with a self-latching gate.",
+    "sections": [
+     381
+    ],
+    "cites": [
+     {
+      "n": 381,
+      "name": "§ 405.530",
+      "file": "405-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales need a free city permit. Limit: four a year per home, 72 hours each. Signs may go up 24 hours before and must come down 24 hours after.",
+    "sections": [
+     478
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "Chapter 630",
+      "file": "620-utility-lines-and-franchises.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Anyone under 17 may not be in public places or ways from 11 p.m. to 6 a.m. Exceptions: with a parent or guardian, lawful work, or school or religious activities.",
+    "sections": [
+     214
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "Article xii",
+      "file": "210-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be set off on private property only on the July 4 weekend days the code sets, from 11 a.m. to 10 p.m. Other dates need a city permit.",
+    "sections": [
+     164
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 210.560",
+      "file": "210-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Open storage of inoperable or unlicensed vehicles is prohibited. Exempt: vehicles completely enclosed in a locked building or fenced area, and those at licensed salvage, junk, tow or storage businesses.",
+    "sections": [
+     223
+    ],
+    "cites": [
+     {
+      "n": 223,
+      "name": "§ 217.030",
+      "file": "217-inoperable-vehicles-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that unreasonably and knowingly disturbs or alarms others is a peace disturbance. Noise that disrupts a house of worship is a separate offense.",
+    "sections": [
+     166,
+     170
+    ],
+    "cites": [
+     {
+      "n": 166,
+      "name": "Article v",
+      "file": "210-criminal-offenses-1.md"
+     },
+     {
+      "n": 170,
+      "name": "§ 210.730",
+      "file": "210-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious dogs, including unprovoked biters and dog-fight dogs, may not be kept in city limits. Pit bulls are barred too, except those already here in 2008 under strict rules.",
+    "sections": [
+     141,
+     142
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "Division 1",
+      "file": "125-municipal-court.md"
+     },
+     {
+      "n": 142,
+      "name": "Division 2",
+      "file": "125-municipal-court.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles or trailers over 24 feet long or 7 feet wide, and trucks over 24,000 pounds, may not park on streets, except while loading or servicing at a local business.",
+    "sections": [
+     291
+    ],
+    "cites": [
+     {
+      "n": 291,
+      "name": "Article ii",
+      "file": "355-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and other motorized vehicles not licensed by the state need a city permit for city streets. Operators must be 18, licensed and insured. Golf carts aren't named.",
+    "sections": [
+     279,
+     241
+    ],
+    "cites": [
+     {
+      "n": 279,
+      "name": "§ 340.220",
+      "file": "340-passing-and-school-bus-rules.md"
+     },
+     {
+      "n": 241,
+      "name": "Chapter 300",
+      "file": "230.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a city permit. Canvassers may get a free permit, which is optional. Peddlers for a merchant with no local license pay $5 a day.",
+    "sections": [
+     457,
+     458
+    ],
+    "cites": [
+     {
+      "n": 457,
+      "name": "§ 610.030",
+      "file": "610-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 458,
+      "name": "§ 610.040",
+      "file": "610-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dangerous buildings must be repaired, vacated or demolished. Visible broken windows or roof damage can be a nuisance if they hurt safety, health, nearby property values.",
+    "sections": [
+     427,
+     428,
+     347
+    ],
+    "cites": [
+     {
+      "n": 427,
+      "name": "Chapter 505",
+      "file": "500-building-codes.md"
+     },
+     {
+      "n": 428,
+      "name": "§ 505.030",
+      "file": "505-dangerous-buildings.md"
+     },
+     {
+      "n": 347,
+      "name": "Article vi",
+      "file": "385.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations with no set penalty: fine up to $500, up to 90 days in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     12
+    ],
+    "cites": [
+     {
+      "n": 12,
+      "name": "§ 100.220",
+      "file": "100-general-city-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The board sets trash rules on how garbage is wrapped, container size and weight limits, storage, and collection schedules and routes.",
+    "sections": [
+     236
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 230.070",
+      "file": "230.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "snow",
+   "building-permit",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 13,
+   "yards-and-weeds": 2,
+   "fences": 1,
+   "noise": 3,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 32,
+   "traffic": 76,
+   "streets-and-sidewalks": 18,
+   "building-and-permits": 15,
+   "zoning": 52,
+   "housing-and-rentals": 16,
+   "nuisances": 18,
+   "home-business": 1,
+   "business-licenses": 27,
+   "alcohol-and-tobacco": 18,
+   "fire-and-fireworks": 7,
+   "utilities": 22,
+   "taxes-and-fees": 18,
+   "parks-and-public-property": 2,
+   "public-offenses": 66,
+   "health": 5,
+   "emergencies": 7,
+   "enforcement": 46,
+   "government": 105
+  }
+ }
+}

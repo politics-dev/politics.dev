@@ -1,0 +1,587 @@
+{
+ "us-mt-baker/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 403,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the code, code title, sections list",
+    "first": 34,
+    "last": 57,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-elections-and-city-seal.md",
+    "label": "Title 1. Elections and city seal",
+    "name": "Elections and city seal",
+    "about": "Voter registration agents, city seal, oath of elector, city limits boundaries",
+    "first": 60,
+    "last": 63,
+    "sections": 3
+   },
+   {
+    "key": "2",
+    "file": "02-council-meetings-and-police.md",
+    "label": "Title 2. Council meetings and police",
+    "name": "Council meetings and police",
+    "about": "Council meeting rules, committees, police court, public nuisances, property abatement, police retirement",
+    "first": 67,
+    "last": 116,
+    "sections": 32
+   },
+   {
+    "key": "3",
+    "file": "03-city-warrants-and-bonds.md",
+    "label": "Title 3. City warrants and bonds",
+    "name": "City warrants and bonds",
+    "about": "Warrant payments, unpaid warrant registration, improvement district and sewer warrants, interest coupons",
+    "first": 117,
+    "last": 121,
+    "sections": 4
+   },
+   {
+    "key": "5",
+    "file": "05-solicitation-and-permits.md",
+    "label": "Title 5. Solicitation and permits",
+    "name": "Solicitation and permits",
+    "about": "Door-to-door solicitation, liquor licenses, license fees, security, utility work permits, plan approval",
+    "first": 124,
+    "last": 141,
+    "sections": 15
+   },
+   {
+    "key": "6",
+    "file": "06-garbage-and-refuse.md",
+    "label": "Title 6. Garbage and refuse",
+    "name": "Garbage and refuse",
+    "about": "Garbage collection schedule, billing, burning bans, prohibited dumping, refuse preparation, special permits",
+    "first": 142,
+    "last": 167,
+    "sections": 20
+   },
+   {
+    "key": "7",
+    "file": "07-animals-and-pets.md",
+    "label": "Title 7. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Animal licenses, animals at large, impoundment, rabies quarantine, nuisance and vicious animals",
+    "first": 171,
+    "last": 200,
+    "sections": 26
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-and-safety.md",
+    "label": "Title 9. Public conduct and safety",
+    "name": "Public conduct and safety",
+    "about": "Assault, weapons, alcohol, curfew, gambling devices, vagrancy, marijuana display",
+    "first": 203,
+    "last": 270,
+    "sections": 51
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-1.md",
+    "label": "Title 10. Traffic and parking (part 1 of 2)",
+    "name": "Traffic and parking",
+    "about": "Right-of-way, stop signs, impaired driving, pedestrians, parking rules",
+    "part": 1,
+    "parts": 2,
+    "first": 273,
+    "last": 327,
+    "sections": 41
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-2.md",
+    "label": "Title 10. Traffic and parking (part 2 of 2)",
+    "name": "Traffic and parking",
+    "about": "Passing rules, vehicle lights, horns, warning devices, overloads, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 328,
+    "last": 342,
+    "sections": 11
+   },
+   {
+    "key": "12",
+    "file": "12-curbs-and-street-grades.md",
+    "label": "Title 12. Curbs and street grades",
+    "name": "Curbs and street grades",
+    "about": "Datum plane, grade numbers, curb breaking or replacement, city specifications",
+    "first": 345,
+    "last": 353,
+    "sections": 8
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer.md",
+    "label": "Title 13. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Sewer use, water rates, water shutoffs, impact fees, connections, backflow preventers",
+    "first": 362,
+    "last": 404,
+    "sections": 37
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-addresses-and-mobile-homes.md",
+    "label": "Title 15. Buildings, addresses and mobile homes",
+    "name": "Buildings, addresses and mobile homes",
+    "about": "Plumbing permits, building numbers, street signs, mobile home parking, gas wells",
+    "first": 407,
+    "last": 435,
+    "sections": 18
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-1.md",
+    "label": "Title 17. Zoning and land use (part 1 of 2)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, district boundaries, conditional uses, land uses, dimensional standards",
+    "part": 1,
+    "parts": 2,
+    "first": 440,
+    "last": 552,
+    "sections": 92
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-2.md",
+    "label": "Title 17. Zoning and land use (part 2 of 2)",
+    "name": "Zoning and land use",
+    "about": "Hillside development, landscaping, stormwater, signs, nonconforming uses, enforcement, procedures",
+    "part": 2,
+    "parts": 2,
+    "first": 553,
+    "last": 598,
+    "sections": 41
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping chickens is unlawful in city limits unless animal control or the city council authorizes it. A separate zoning clause bars raising fowl for show, breeding or other purposes.",
+    "sections": [
+     174,
+     558
+    ],
+    "cites": [
+     {
+      "n": 174,
+      "name": "§ 7.04.080",
+      "file": "07-animals-and-pets.md"
+     },
+     {
+      "n": 558,
+      "name": "§ 17.0.197",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months must be licensed with proof of rabies vaccination. Fee: $10 if unneutered, $5 if spayed or neutered. Off the owner's premises, dogs must be under restraint.",
+    "sections": [
+     171,
+     172,
+     174
+    ],
+    "cites": [
+     {
+      "n": 171,
+      "name": "§ 7.04.010",
+      "file": "07-animals-and-pets.md"
+     },
+     {
+      "n": 172,
+      "name": "§ 7.04.060",
+      "file": "07-animals-and-pets.md"
+     },
+     {
+      "n": 174,
+      "name": "§ 7.04.080",
+      "file": "07-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds and lawns over 12 inches must be cut to 4 inches or less, including half the abutting street. Undeveloped land within one hundred fifty feet of developed lots counts.",
+    "sections": [
+     156,
+     163
+    ],
+    "cites": [
+     {
+      "n": 156,
+      "name": "Sections",
+      "file": "06-garbage-and-refuse.md"
+     },
+     {
+      "n": 163,
+      "name": "§ 6.18.140",
+      "file": "06-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage goes in covered metal containers of 25 gallons or less, set at the council's collection point. Hot ashes aren't collected, and combustible rubbish must be securely wrapped or contained.",
+    "sections": [
+     145,
+     159
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 6.04.050",
+      "file": "06-garbage-and-refuse.md"
+     },
+     {
+      "n": 159,
+      "name": "§ 6.18.050",
+      "file": "06-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage or refuse is unlawful in residential areas, except in approved incinerators at certain businesses. Spring and fall cleanups get extra pickups for leaves and limbs.",
+    "sections": [
+     145
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 6.04.050",
+      "file": "06-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Zone noise caps (with exceptions): 65 dBA in R-1 and R-2, down to 55 dBA 10 p.m. to 6 a.m. Car stereos heard beyond 50 feet are disorderly conduct.",
+    "sections": [
+     560,
+     209
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 17.0.199",
+      "file": "17-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 209,
+      "name": "§ 9.16.010",
+      "file": "09-public-conduct-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential zones, fences may not exceed six feet above natural grade, and barbed wire, electric and single-strand smooth wire fences are barred. The rule sits in the hillside section.",
+    "sections": [
+     553
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 17.0.192",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "An occupied RV or trailer may park only in an authorized trailer court. Vehicles may not stay over 24 hours on named paved streets, such as Main Street, without moving.",
+    "sections": [
+     434,
+     316
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "§ 15.28.010",
+      "file": "15-buildings-addresses-and-mobile-homes.md"
+     },
+     {
+      "n": 316,
+      "name": "§ 10.44.050",
+      "file": "10-traffic-and-parking-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable, unregistered or wrecked cars count as junk vehicles. Letting junk vehicles pile up on property is a public nuisance called community decay.",
+    "sections": [
+     100
+    ],
+    "cites": [
+     {
+      "n": 100,
+      "name": "§ 2.10.010",
+      "file": "02-council-meetings-and-police.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Wolf/dog hybrids are banned in city limits. A vicious animal bites or aggressively approaches someone. First-offense fine: one hundred fifty to five hundred dollars.",
+    "sections": [
+     181,
+     182
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "§ 7.04.150",
+      "file": "07-animals-and-pets.md"
+     },
+     {
+      "n": 182,
+      "name": "§ 7.04.155",
+      "file": "07-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using fireworks is banned inside city limits, except on one unplatted railroad tract by the reservoir. Sales are allowed only June 24 to July 4.",
+    "sections": [
+     258
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "Sections",
+      "file": "09-public-conduct-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Juveniles may not be on streets or public places 10 p.m. to 6 a.m. on school nights, or midnight to 6 a.m. otherwise. Exceptions: with a parent, emergencies, school activities.",
+    "sections": [
+     254
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "Curfew for juveniles",
+      "file": "09-public-conduct-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits are needed for water connections and plumbing work other than repairs, and for work on public sewers. A building permit won't issue until impact fees are paid.",
+    "sections": [
+     409,
+     365,
+     393
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 15.08.010",
+      "file": "15-buildings-addresses-and-mobile-homes.md"
+     },
+     {
+      "n": 365,
+      "name": "Article iv. sanitary sewers, building sewers…",
+      "file": "13-water-and-sewer.md"
+     },
+     {
+      "n": 393,
+      "name": "§ 13.10.060",
+      "file": "13-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In C-3 commercial zones, accessory structures must match the main building's outside materials and style, and can't be built before it. Garages, tents and shacks can't be used as residences.",
+    "sections": [
+     511
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 17.0.127",
+      "file": "17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe nonconforming buildings, once the building official declares them unsafe from neglect, must be removed or fixed to code. The city may abate nuisances at the owner's expense.",
+    "sections": [
+     576,
+     206
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 17.0.214",
+      "file": "17-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 206,
+      "name": "Sections",
+      "file": "09-public-conduct-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A bed-and-breakfast, a home occupied by its owner or manager, may rent up to five rooms to paying overnight guests. This covers bed-and-breakfasts only, not whole-home rentals.",
+    "sections": [
+     550
+    ],
+    "cites": [
+     {
+      "n": 550,
+      "name": "§ 17.0.182",
+      "file": "17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a city ordinance is a misdemeanor: fine up to five hundred dollars, up to six months in jail, or both. Each day of violation counts separately.",
+    "sections": [
+     56
+    ],
+    "cites": [
+     {
+      "n": 56,
+      "name": "Sections",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Tents, shacks and garages can't be used as residences on C-3 lots. Cars and other motor vehicles can't be driven into city parks, except RV park areas.",
+    "sections": [
+     511,
+     341
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 17.0.127",
+      "file": "17-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 341,
+      "name": "§ 10.84.030",
+      "file": "10-traffic-and-parking-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Medical marijuana users may not smoke, consume or openly display it on city ways open to the public. It is an absolute liability offense. This covers marijuana only.",
+    "sections": [
+     238
+    ],
+    "cites": [
+     {
+      "n": 238,
+      "name": "§ 9.30.030",
+      "file": "09-public-conduct-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Can I ask for donations door to door?",
+    "a": "Door-to-door donation requests in residential areas are unlawful except for mail and local charity solicitations. Charity drives run through the Baker Community Fund committee.",
+    "sections": [
+     124,
+     125
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "§ 5.04.010",
+      "file": "05-solicitation-and-permits.md"
+     },
+     {
+      "n": 125,
+      "name": "§ 5.04.020",
+      "file": "05-solicitation-and-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business"
+  ],
+  "missing": [
+   "Building code: the 1964 Uniform Building Code and its amendments, adopted by reference in § 15.04.010."
+  ],
+  "topics": {
+   "pets-and-animals": 25,
+   "yards-and-weeds": 6,
+   "fences": 12,
+   "noise": 2,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 20,
+   "traffic": 46,
+   "streets-and-sidewalks": 33,
+   "building-and-permits": 19,
+   "zoning": 116,
+   "housing-and-rentals": 21,
+   "nuisances": 18,
+   "home-business": 5,
+   "business-licenses": 14,
+   "alcohol-and-tobacco": 31,
+   "fire-and-fireworks": 3,
+   "signs": 12,
+   "utilities": 44,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 18,
+   "public-offenses": 33,
+   "health": 8,
+   "emergencies": 5,
+   "enforcement": 41,
+   "government": 58
+  }
+ }
+}

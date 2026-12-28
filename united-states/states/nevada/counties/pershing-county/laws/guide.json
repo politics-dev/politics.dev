@@ -1,0 +1,579 @@
+{
+ "us-nv-pershing-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 606,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, code adoption, ordinances up to 354, chapter 1.04",
+    "first": 2,
+    "last": 6,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Construction rules, grammar, acts by agents, computing time, repeal effects",
+    "first": 7,
+    "last": 17,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-county-boards-and-emergencies-1.md",
+    "label": "Title 2. County boards and emergencies (part 1 of 2)",
+    "name": "County boards and emergencies",
+    "about": "Emergency management, town advisory boards, town boundaries, town ordinances, compensation",
+    "part": 1,
+    "parts": 2,
+    "first": 19,
+    "last": 95,
+    "sections": 68
+   },
+   {
+    "key": "2",
+    "file": "02-county-boards-and-emergencies-2.md",
+    "label": "Title 2. County boards and emergencies (part 2 of 2)",
+    "name": "County boards and emergencies",
+    "about": "Emergency declarations, debris removal, fees, board organization, board terms",
+    "part": 2,
+    "parts": 2,
+    "first": 97,
+    "last": 138,
+    "sections": 33
+   },
+   {
+    "key": "3",
+    "file": "03-sales-and-use-tax-1.md",
+    "label": "Title 3. Sales and use tax (part 1 of 2)",
+    "name": "Sales and use tax",
+    "about": "Tax contracts, resale certificates, tax registration, occasional sales, deficiency notices, liens",
+    "part": 1,
+    "parts": 2,
+    "first": 148,
+    "last": 272,
+    "sections": 125
+   },
+   {
+    "key": "3",
+    "file": "03-sales-and-use-tax-2.md",
+    "label": "Title 3. Sales and use tax (part 2 of 2)",
+    "name": "Sales and use tax",
+    "about": "Tax audits, exempt sales reports, dealer bonds, refunds to farmers and ranchers, diesel fuel tax",
+    "part": 2,
+    "parts": 2,
+    "first": 273,
+    "last": 350,
+    "sections": 74
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "Business license department, applications, suspension, revocation, festival plans, junkyards, fees",
+    "first": 354,
+    "last": 425,
+    "sections": 66
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dogs at large, barking, vicious animals, impoundment, livestock fencing, fireworks",
+    "first": 426,
+    "last": 448,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-public-health.md",
+    "label": "Title 8. Nuisances and public health",
+    "name": "Nuisances and public health",
+    "about": "Nuisance declarations, abatement hearings, closure notices, district board of health, medical services",
+    "first": 450,
+    "last": 495,
+    "sections": 41
+   },
+   {
+    "key": "9",
+    "file": "09-minors-tobacco-and-graffiti.md",
+    "label": "Title 9. Minors, tobacco and graffiti",
+    "name": "Minors, tobacco and graffiti",
+    "about": "Minors curfew, parental responsibility, tobacco possession, graffiti removal and reward fund",
+    "first": 496,
+    "last": 511,
+    "sections": 15
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Road parking, penalties, Imlay parking, weight limits, speed limits, road damage liability",
+    "first": 512,
+    "last": 537,
+    "sections": 21
+   },
+   {
+    "key": "11",
+    "file": "11-natural-resources-planning.md",
+    "label": "Title 11. Natural resources planning",
+    "name": "Natural resources planning",
+    "about": "Natural resources committee, land use plan, cooperative lands management, mining roads",
+    "first": 540,
+    "last": 571,
+    "sections": 29
+   },
+   {
+    "key": "13",
+    "file": "13-solid-waste-and-landfill.md",
+    "label": "Title 13. Solid waste and landfill",
+    "name": "Solid waste and landfill",
+    "about": "Dumping violations, hazardous waste, scavenging, outside waste, landfill fees, special user fees",
+    "first": 572,
+    "last": 610,
+    "sections": 37
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-renewable-energy-1.md",
+    "label": "Title 15. Buildings and renewable energy (part 1 of 2)",
+    "name": "Buildings and renewable energy",
+    "about": "International building code, inspections, energy code, floodplain management, variances",
+    "part": 1,
+    "parts": 2,
+    "first": 614,
+    "last": 659,
+    "sections": 46
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-renewable-energy-2.md",
+    "label": "Title 15. Buildings and renewable energy (part 2 of 2)",
+    "name": "Buildings and renewable energy",
+    "about": "Renewable energy special use permits, application fee, appeals, conflicts with federal law",
+    "part": 2,
+    "parts": 2,
+    "first": 660,
+    "last": 677,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to keep my dog leashed or under control?",
+    "a": "A dog may not run at large on public streets, parks or unfenced land that isn't the owner's, unless under the owner's immediate control. First impound costs $40.",
+    "sections": [
+     431
+    ],
+    "cites": [
+     {
+      "n": 431,
+      "name": "A. Dogs At Large Generally",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens and other fowl need a pen, enclosure or fence to deter predators, and may roam only on your own property if contained. Trespassing or running at large is unlawful.",
+    "sections": [
+     436
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "F. Cats",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in public places 10 p.m. to 5 a.m. Sunday to Thursday (11 p.m. in summer), or midnight to 5 a.m. Friday and Saturday. Accompanied minors are exempt.",
+    "sections": [
+     497
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 9.12.090",
+      "file": "09-minors-tobacco-and-graffiti.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Temporary garbage deposits on private property in approved containers fall outside the landfill chapter if they do not violate nuisance laws or harm neighbors.",
+    "sections": [
+     571
+    ],
+    "cites": [
+     {
+      "n": 571,
+      "name": "Chapter 13.04",
+      "file": "11-natural-resources-planning.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unusual noise that disturbs a neighborhood or person is unlawful, a misdemeanor. Animals that continually bark or howl are a public nuisance and may be impounded.",
+    "sections": [
+     493,
+     433
+    ],
+    "cites": [
+     {
+      "n": 493,
+      "name": "Chapter 9.10",
+      "file": "08-nuisances-and-public-health.md"
+     },
+     {
+      "n": 433,
+      "name": "C. Barking Or Howling Animal",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of trash, grass, brush, wood or any other substance is unlawful. Exceptions include approved closed incinerators, private barbecues, and Rye Patch campground fireplaces. Fines: $250 to $1,000.",
+    "sections": [
+     464,
+     465,
+     466
+    ],
+    "cites": [
+     {
+      "n": 464,
+      "name": "§ 8.12.050",
+      "file": "08-nuisances-and-public-health.md"
+     },
+     {
+      "n": 465,
+      "name": "§ 8.12.060",
+      "file": "08-nuisances-and-public-health.md"
+     },
+     {
+      "n": 466,
+      "name": "§ 8.12.070",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off fireworks is unlawful in the county. Public displays need a county permit, and only a holder of a state fire marshal license may apply for one.",
+    "sections": [
+     448
+    ],
+    "cites": [
+     {
+      "n": 448,
+      "name": "Fireworks",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles or trailers over 8,000 unloaded pounds or 24 feet long may not park on residential or commercial streets except to load. Unattached trailers may not park on public roads.",
+    "sections": [
+     512
+    ],
+    "cites": [
+     {
+      "n": 512,
+      "name": "§ 10.06.030",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permit fees cover dwellings, garages, decks, sheds and more; decks cost $6.50 per square foot. Starting work before getting a permit can double the fee.",
+    "sections": [
+     615
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 15.04.020",
+      "file": "15-buildings-and-renewable-energy-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Storage sheds pay permit fees of $15 per square foot with a floor, or $13.50 without. Plan review for accessory buildings is 45% of the permit fee.",
+    "sections": [
+     615
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 15.04.020",
+      "file": "15-buildings-and-renewable-energy-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Any business run for profit pays a $10 quarterly license fee, listed or not.",
+    "sections": [
+     358
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "§ 5.04.050",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rentals under 182 days carry a 12% room tax the operator collects from guests and posts notice of. Applies to lodging with three or more units.",
+    "sections": [
+     317,
+     318,
+     312
+    ],
+    "cites": [
+     {
+      "n": 317,
+      "name": "§ 3.12.050",
+      "file": "03-sales-and-use-tax-2.md"
+     },
+     {
+      "n": 318,
+      "name": "§ 3.12.060",
+      "file": "03-sales-and-use-tax-2.md"
+     },
+     {
+      "n": 312,
+      "name": "Chapter 3.12",
+      "file": "03-sales-and-use-tax-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "The county bars accumulating unregistered and inoperable vehicles. Inoperable cars visible to the public count as debris the owner may be ordered to clear.",
+    "sections": [
+     526,
+     450,
+     451
+    ],
+    "cites": [
+     {
+      "n": 526,
+      "name": "§ 10.16.020",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 450,
+      "name": "§ 8.06.010",
+      "file": "08-nuisances-and-public-health.md"
+     },
+     {
+      "n": 451,
+      "name": "§ 8.06.020",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The county may order owners to repair, safeguard or eliminate dangerous structures, clear debris and clear weeds.",
+    "sections": [
+     451,
+     450
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 8.06.020",
+      "file": "08-nuisances-and-public-health.md"
+     },
+     {
+      "n": 450,
+      "name": "§ 8.06.010",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No height is set here. The county may order owners to clear weeds and noxious plant growth, meaning overgrown grass or brush that is offensive or injurious.",
+    "sections": [
+     451,
+     450
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 8.06.020",
+      "file": "08-nuisances-and-public-health.md"
+     },
+     {
+      "n": 450,
+      "name": "§ 8.06.010",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive an ATV on the street?",
+    "a": "ATVs may use unpaved county roads posted 35 mph or less and designated state highways. Riders on public roads must be 16 or older, licensed and insured.",
+    "sections": [
+     537
+    ],
+    "cites": [
+     {
+      "n": 537,
+      "name": "Chapter 10.32",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Hawkers and peddlers must pay a $10 quarterly business license fee under the county fee schedule.",
+    "sections": [
+     358
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "§ 5.04.050",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Residents selling their own personal property on their own land are exempt from the business license fee, unless the sales are an ongoing business. The wording covers auctions.",
+    "sections": [
+     358
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "§ 5.04.050",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Are there rules on smoking or tobacco for minors?",
+    "a": "Anyone under 18 may not possess, buy or use tobacco products in the county. Adults who give tobacco to minors commit a misdemeanor.",
+    "sections": [
+     499,
+     501
+    ],
+    "cites": [
+     {
+      "n": 499,
+      "name": "§ 9.12.200",
+      "file": "09-minors-tobacco-and-graffiti.md"
+     },
+     {
+      "n": 501,
+      "name": "§ 9.12.220",
+      "file": "09-minors-tobacco-and-graffiti.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a county ordinance is a misdemeanor, punishable by a fine up to $1,000, up to six months in jail, or both, unless another penalty applies.",
+    "sections": [
+     15,
+     466
+    ],
+    "cites": [
+     {
+      "n": 15,
+      "name": "Chapter 1.08",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 466,
+      "name": "§ 8.12.070",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "snow",
+   "pools",
+   "camping"
+  ],
+  "missing": [
+   "Traffic and vehicle rules: Nevada Revised Statutes chapters 484 and 486 are adopted by reference (§ 10.02.030).",
+   "Fire code: the 2018 International Fire Code is adopted by reference (§ 15.04.030).",
+   "Building code: the 2018 International Residential Code is adopted by reference (§ 15.04.040)."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "fences": 2,
+   "noise": 1,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 13,
+   "traffic": 20,
+   "streets-and-sidewalks": 8,
+   "building-and-permits": 17,
+   "zoning": 45,
+   "housing-and-rentals": 8,
+   "nuisances": 17,
+   "home-business": 1,
+   "business-licenses": 43,
+   "alcohol-and-tobacco": 34,
+   "fire-and-fireworks": 11,
+   "utilities": 23,
+   "taxes-and-fees": 194,
+   "parks-and-public-property": 33,
+   "public-offenses": 30,
+   "health": 20,
+   "emergencies": 49,
+   "enforcement": 118,
+   "government": 164
+  }
+ }
+}

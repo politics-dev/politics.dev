@@ -1,0 +1,556 @@
+{
+ "us-mn-deer-river/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 269,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Title, amendments, numbering, definitions, statutory rules, petty offenses, misdemeanors, annexation",
+    "first": 22,
+    "last": 39,
+    "sections": 18
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Chapter 2. City government",
+    "name": "City government",
+    "about": "Council meetings, minutes, agendas, administrator, attorney, police, animal control, forester, planning commission",
+    "first": 47,
+    "last": 78,
+    "sections": 32
+   },
+   {
+    "key": "3",
+    "file": "03-water-systems-and-sidewalks.md",
+    "label": "Chapter 3. Water systems and sidewalks",
+    "name": "Water systems and sidewalks",
+    "about": "Water system permits, applicant agreements, sidewalks, tree line",
+    "first": 82,
+    "last": 90,
+    "sections": 5
+   },
+   {
+    "key": "4",
+    "file": "04-water-and-sewer-service.md",
+    "label": "Chapter 4. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Plumbers, service pipes, meters, water rates, delinquent accounts, sewer use, sewer charges, penalties",
+    "first": 91,
+    "last": 116,
+    "sections": 26
+   },
+   {
+    "key": "5",
+    "file": "05-zoning-and-platting.md",
+    "label": "Chapter 5. Zoning and platting",
+    "name": "Zoning and platting",
+    "about": "Plats, zoning districts, nonconforming signs, junk yards, sewage, wells, building code",
+    "first": 122,
+    "last": 161,
+    "sections": 40
+   },
+   {
+    "key": "6",
+    "file": "06-liquor-licenses.md",
+    "label": "Chapter 6. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "On-sale and off-sale licenses, temporary permits, ineligible persons, places, conditions",
+    "first": 164,
+    "last": 173,
+    "sections": 10
+   },
+   {
+    "key": "7",
+    "file": "07-miscellaneous-licenses.md",
+    "label": "Chapter 7. Miscellaneous licenses",
+    "name": "Miscellaneous licenses",
+    "about": "Cigarette and dance hall licenses, junk yards, electric franchise fee, pet licenses",
+    "first": 180,
+    "last": 216,
+    "sections": 37
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-offenses.md",
+    "label": "Chapter 8. Nuisances and offenses",
+    "name": "Nuisances and offenses",
+    "about": "Nuisance abatement, blight, weeds, dumping, parking, speed limits, burning, wood burners",
+    "first": 222,
+    "last": 251,
+    "sections": 30
+   },
+   {
+    "key": "9",
+    "file": "09-park-rules.md",
+    "label": "Chapter 9. Park rules",
+    "name": "Park rules",
+    "about": "Park use restrictions, smoke-free park, closing time, alcohol ban",
+    "first": 255,
+    "last": 256,
+    "sections": 2
+   },
+   {
+    "key": "10",
+    "file": "10.md",
+    "label": "Chapter 10",
+    "name": "",
+    "about": "Purpose, application, location, hours, operation, licenses, suspension, revocation",
+    "first": 258,
+    "last": 267,
+    "sections": 10
+   },
+   {
+    "key": "11",
+    "file": "11-administrative-offenses.md",
+    "label": "Chapter 11. Administrative offenses",
+    "name": "Administrative offenses",
+    "about": "Administrative offense notices, payments, referrals to district court, failure to pay, penalties",
+    "first": 270,
+    "last": 278,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-fees-and-sign-rules.md",
+    "label": "Chapter 12. Fees and sign rules",
+    "name": "Fees and sign rules",
+    "about": "Fee schedule for permits, licenses and services, sign ordinance purpose and effect",
+    "first": 281,
+    "last": 293,
+    "sections": 7
+   },
+   {
+    "key": "13",
+    "file": "13-sign-rules.md",
+    "label": "Chapter 13. Sign rules",
+    "name": "Sign rules",
+    "about": "Sign permits, exemptions, fees, repairs, removal, area, height, illumination, district rules",
+    "first": 294,
+    "last": 313,
+    "sections": 20
+   },
+   {
+    "key": "14",
+    "file": "14-criminal-background-checks.md",
+    "label": "Chapter 14. Criminal background checks",
+    "name": "Criminal background checks",
+    "about": "Criminal history background checks for license and permit applicants, purpose, authority",
+    "first": 315,
+    "last": 320,
+    "sections": 5
+   },
+   {
+    "key": "16",
+    "file": "16.md",
+    "label": "Chapter 16",
+    "name": "",
+    "about": "Title, intent, authority, jurisdiction, license required, application, suspension, revocation, appeals, prohibited acts",
+    "first": 322,
+    "last": 333,
+    "sections": 12
+   },
+   {
+    "key": "17",
+    "file": "17.md",
+    "label": "Chapter 17",
+    "name": "",
+    "about": "Purpose, definitions, operation, hours, minimum equipment, nudity",
+    "first": 335,
+    "last": 392,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Dogs and cats over three months need a yearly license, expiring December 31, with a rabies certificate. Fee: $10. Dogs must be leashed or confined off their owner's property.",
+    "sections": [
+     194,
+     282,
+     195
+    ],
+    "cites": [
+     {
+      "n": 194,
+      "name": "§ 7.201",
+      "file": "07-miscellaneous-licenses.md"
+     },
+     {
+      "n": 282,
+      "name": "Licenses",
+      "file": "12-fees-and-sign-rules.md"
+     },
+     {
+      "n": 195,
+      "name": "§ 7.202",
+      "file": "07-miscellaneous-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Farm animals, including chickens, turkeys, ducks and bees, may not be kept in the city. Violation is a misdemeanor. Zoos, vet clinics, research labs and licensed shows are exempt.",
+    "sections": [
+     202
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 7.211",
+      "file": "07-miscellaneous-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must be in fly- and water-tight containers kept near the back door. Only the city's franchise hauler may collect residential garbage for hire. You may haul your own.",
+    "sections": [
+     203
+    ],
+    "cites": [
+     {
+      "n": 203,
+      "name": "Part 3. solid waste disposal",
+      "file": "07-miscellaneous-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants, or owners of unoccupied property, must clear snow and ice from the sidewalk in front. Failing to clear it within 24 hours of notice is a petty offense.",
+    "sections": [
+     84
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "Part 2. sidewalks",
+      "file": "03-water-systems-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or grass over eight inches on residential or commercial lots are a nuisance. After notice, owners get two days to cut or the city does it at their cost.",
+    "sections": [
+     225
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 8.104",
+      "file": "08-nuisances-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences in R-1 zones: six feet max on side and rear lot lines, four feet on the front. Building permit first. Commercial and industrial fences: eight feet max.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "(c)",
+      "file": "05-zoning-and-platting.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools need an enclosed fence at least five feet tall with a self-locking gate. The fence needs a building permit first.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "(c)",
+      "file": "05-zoning-and-platting.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached sheds and garages: one story, 12 feet high maximum, at most 30 percent of a side or rear yard, two and one-half feet minimum from side or rear lot lines.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "(c)",
+      "file": "05-zoning-and-platting.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A city building permit is required before constructing, erecting, altering, wrecking or moving any building or structure. Nonstructural interior changes to a residential building don't need one. Some exceptions apply.",
+    "sections": [
+     144
+    ],
+    "cites": [
+     {
+      "n": 144,
+      "name": "§ 5.213",
+      "file": "05-zoning-and-platting.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses in residence districts must stay inside the dwelling, use no more than one-third of the main floor, and employ only residents.",
+    "sections": [
+     128,
+     127
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "§ 5.204",
+      "file": "05-zoning-and-platting.md"
+     },
+     {
+      "n": 127,
+      "name": "Deer River city code",
+      "file": "05-zoning-and-platting.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors who go house to house need a city license, as do transient merchants. Fees: $50 for seven days, $150 annually.",
+    "sections": [
+     183,
+     282
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "§ 7.111",
+      "file": "07-miscellaneous-licenses.md"
+     },
+     {
+      "n": 282,
+      "name": "Licenses",
+      "file": "12-fees-and-sign-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Unlicensed cars stored outdoors on residential land are blight if inoperable or damaged. Three or more inoperable or unlicensed vehicles kept over three months are a banned junkyard.",
+    "sections": [
+     224,
+     184
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "§ 8.103",
+      "file": "08-nuisances-and-offenses.md"
+     },
+     {
+      "n": 184,
+      "name": "§ 7.140",
+      "file": "07-miscellaneous-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning vegetation or other combustible material in a street, alley or vacant lot needs a fire chief's permit. Combustible waste may not accumulate on roofs, in yards or vacant lots.",
+    "sections": [
+     246,
+     248
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "§ 8.501",
+      "file": "08-nuisances-and-offenses.md"
+     },
+     {
+      "n": 248,
+      "name": "§ 8.503",
+      "file": "08-nuisances-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles not registered as passenger vehicles can't park on city streets overnight. Semi-tractors, semi-trailers and trucks over 10,000 pounds can't park in residential areas unless in an enclosed garage.",
+    "sections": [
+     239
+    ],
+    "cites": [
+     {
+      "n": 239,
+      "name": "§ 8.312",
+      "file": "08-nuisances-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts fall outside the recreational vehicle rules. ATVs may not run on exclusive city streets or park property; they may cross a road at a right angle after stopping.",
+    "sections": [
+     336,
+     337
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 17.102",
+      "file": "17.md"
+     },
+     {
+      "n": 337,
+      "name": "§ 17.103",
+      "file": "17.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that substantially annoys or endangers the public's comfort or repose is a public nuisance. Recreational motor vehicles may not be run to make loud, unnecessary noise.",
+    "sections": [
+     222,
+     337
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 8.101",
+      "file": "08-nuisances-and-offenses.md"
+     },
+     {
+      "n": 337,
+      "name": "§ 17.103",
+      "file": "17.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Breed is not part of the definition. A dog is dangerous if, unprovoked, it causes substantial bodily harm or kills a pet off its owner's property. Police judge each case.",
+    "sections": [
+     199,
+     200
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "(1) Definitions. As used in this section",
+      "file": "07-miscellaneous-licenses.md"
+     },
+     {
+      "n": 200,
+      "name": "(2) Determination. The police department shall,…",
+      "file": "07-miscellaneous-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Conditions that endanger or annoy the public are public nuisances. Blight rules bar storing junk and trash on residential and commercial land. Junk cars on residential land count too.",
+    "sections": [
+     222,
+     224
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 8.101",
+      "file": "08-nuisances-and-offenses.md"
+     },
+     {
+      "n": 224,
+      "name": "§ 8.103",
+      "file": "08-nuisances-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code is a misdemeanor, with a fine up to $500, up to 90 days in jail, or both, plus costs, unless another penalty applies.",
+    "sections": [
+     30
+    ],
+    "cites": [
+     {
+      "n": 30,
+      "name": "§ 1.302",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fireworks",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Minnesota State Building Code (construction rules): adopted in § 5.501.",
+   "Minnesota traffic and vehicle laws, Minn. Stat. chs. 168, 169 and 170: adopted in § 8.301."
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 3,
+   "noise": 2,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 12,
+   "traffic": 18,
+   "streets-and-sidewalks": 11,
+   "building-and-permits": 13,
+   "zoning": 45,
+   "housing-and-rentals": 5,
+   "nuisances": 13,
+   "business-licenses": 34,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 14,
+   "signs": 27,
+   "utilities": 39,
+   "taxes-and-fees": 18,
+   "parks-and-public-property": 5,
+   "public-offenses": 22,
+   "health": 8,
+   "emergencies": 1,
+   "enforcement": 31,
+   "government": 53
+  }
+ }
+}

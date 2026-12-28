@@ -1,0 +1,634 @@
+{
+ "us-mo-ellsinore/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 296,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "100",
+    "file": "100-general-provisions.md",
+    "label": "Chapter 100. General provisions",
+    "name": "General provisions",
+    "about": "City seal, notice rules, time computation, general penalty",
+    "first": 4,
+    "last": 16,
+    "sections": 12
+   },
+   {
+    "key": "105",
+    "file": "105-elections-and-candidates.md",
+    "label": "Chapter 105. Elections and candidates",
+    "name": "Elections and candidates",
+    "about": "Candidate filing dates, disqualification, candidacy notices, election notices",
+    "first": 17,
+    "last": 23,
+    "sections": 5
+   },
+   {
+    "key": "110",
+    "file": "110-board-and-mayor-duties.md",
+    "label": "Chapter 110. Board and mayor duties",
+    "name": "Board and mayor duties",
+    "about": "Mayor's veto, board journal, semiannual statements, compelling witnesses, pardons",
+    "first": 24,
+    "last": 35,
+    "sections": 11
+   },
+   {
+    "key": "115",
+    "file": "115-city-officers.md",
+    "label": "Chapter 115. City officers",
+    "name": "City officers",
+    "about": "Officer residency, oaths and bonds, salaries, filling vacancies",
+    "first": 36,
+    "last": 45,
+    "sections": 10
+   },
+   {
+    "key": "120",
+    "file": "120-open-records-and-meetings.md",
+    "label": "Chapter 120. Open records and meetings",
+    "name": "Open records and meetings",
+    "about": "Meeting notices, closed meetings, records fees, police records, 911 reports",
+    "first": 50,
+    "last": 71,
+    "sections": 20
+   },
+   {
+    "key": "130",
+    "file": "130-delinquent-taxes.md",
+    "label": "Chapter 130. Delinquent taxes",
+    "name": "Delinquent taxes",
+    "about": "When city taxes become delinquent, back tax penalties, tax liens",
+    "first": 72,
+    "last": 76,
+    "sections": 2
+   },
+   {
+    "key": "135",
+    "file": "135-officers-and-committees.md",
+    "label": "Chapter 135. Officers and committees",
+    "name": "Officers and committees",
+    "about": "Officer duties, standing committees, financial duties and responsibilities",
+    "first": 77,
+    "last": 80,
+    "sections": 4
+   },
+   {
+    "key": "200",
+    "file": "200-police-department.md",
+    "label": "Chapter 200. Police department",
+    "name": "Police department",
+    "about": "Police chief appointment and qualifications, force size, powers, agreements",
+    "first": 81,
+    "last": 83,
+    "sections": 3
+   },
+   {
+    "key": "205",
+    "file": "205-animal-control.md",
+    "label": "Chapter 205. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, vicious dogs, impoundment, neglect, abuse, dangerous wild animals, quarantine",
+    "first": 86,
+    "last": 115,
+    "sections": 18
+   },
+   {
+    "key": "210",
+    "file": "210-crimes-and-offenses-1.md",
+    "label": "Chapter 210. Crimes and offenses (part 1 of 2)",
+    "name": "Crimes and offenses",
+    "about": "Harassment, stalking, kidnapping, rioting, theft, fraud, scrap metal rules",
+    "part": 1,
+    "parts": 2,
+    "first": 116,
+    "last": 139,
+    "sections": 23
+   },
+   {
+    "key": "210",
+    "file": "210-crimes-and-offenses-2.md",
+    "label": "Chapter 210. Crimes and offenses (part 2 of 2)",
+    "name": "Crimes and offenses",
+    "about": "Scrap metal, criminal mischief, pornography and minors, solvent fumes, tobacco sales",
+    "part": 2,
+    "parts": 2,
+    "first": 140,
+    "last": 157,
+    "sections": 17
+   },
+   {
+    "key": "215",
+    "file": "215-nuisances-and-weeds.md",
+    "label": "Chapter 215. Nuisances and weeds",
+    "name": "Nuisances and weeds",
+    "about": "Health nuisances, weeds and high grass, debris removal, penalties",
+    "first": 160,
+    "last": 169,
+    "sections": 8
+   },
+   {
+    "key": "220",
+    "file": "220-fair-housing-rules.md",
+    "label": "Chapter 220. Fair housing rules",
+    "name": "Fair housing rules",
+    "about": "Housing and real estate discrimination, public accommodations, exemptions",
+    "first": 170,
+    "last": 174,
+    "sections": 5
+   },
+   {
+    "key": "225",
+    "file": "225.md",
+    "label": "Chapter 225",
+    "name": "",
+    "about": "Scope, mutual aid agreements, accepted services, oath, office space, arrest powers",
+    "first": 175,
+    "last": 180,
+    "sections": 6
+   },
+   {
+    "key": "230",
+    "file": "230.md",
+    "label": "Chapter 230",
+    "name": "",
+    "about": "Definitions, ordinance 93 from 2003",
+    "first": 183,
+    "last": 186,
+    "sections": 4
+   },
+   {
+    "key": "310",
+    "file": "310-traffic-rules.md",
+    "label": "Chapter 310. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Skates and coasters, emergency vehicles, accident reports, leaving accident scenes",
+    "first": 187,
+    "last": 192,
+    "sections": 6
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-rules.md",
+    "label": "Chapter 315. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Traffic signs and signals, right turns on red lights",
+    "first": 193,
+    "last": 194,
+    "sections": 2
+   },
+   {
+    "key": "320",
+    "file": "320-traffic-rules.md",
+    "label": "Chapter 320. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Speed limits, slow speed rules, speed by signals, special speed limits",
+    "first": 196,
+    "last": 201,
+    "sections": 6
+   },
+   {
+    "key": "330",
+    "file": "330-traffic-rules.md",
+    "label": "Chapter 330. Traffic rules",
+    "name": "Traffic rules",
+    "about": "One-way streets and alleys, restricting direction of street movement",
+    "first": 203,
+    "last": 206,
+    "sections": 4
+   },
+   {
+    "key": "335",
+    "file": "335-traffic-rules.md",
+    "label": "Chapter 335. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Stop and yield intersections, alley and driveway exits, blocked traffic",
+    "first": 207,
+    "last": 211,
+    "sections": 5
+   },
+   {
+    "key": "340",
+    "file": "340-driving-rules.md",
+    "label": "Chapter 340. Driving rules",
+    "name": "Driving rules",
+    "about": "Parades, sidewalk driving, backing, motorcycles, ATVs, passing, school buses, electronic device use",
+    "first": 212,
+    "last": 237,
+    "sections": 25
+   },
+   {
+    "key": "350",
+    "file": "350-parking-rules.md",
+    "label": "Chapter 350. Parking rules",
+    "name": "Parking rules",
+    "about": "Parking at the curb, angle parking, loading permits, lights on parked vehicles",
+    "first": 240,
+    "last": 249,
+    "sections": 9
+   },
+   {
+    "key": "370",
+    "file": "370-vehicle-equipment-rules.md",
+    "label": "Chapter 370. Vehicle equipment rules",
+    "name": "Vehicle equipment rules",
+    "about": "Vehicle lamps, secured loads, seat belts, child restraints, truck passengers",
+    "first": 250,
+    "last": 259,
+    "sections": 10
+   },
+   {
+    "key": "375",
+    "file": "375-bicycle-rules.md",
+    "label": "Chapter 375. Bicycle rules",
+    "name": "Bicycle rules",
+    "about": "Bicycle riding position, shoulder riding, hand signals, electric bicycles",
+    "first": 260,
+    "last": 266,
+    "sections": 6
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-licenses-and-titles.md",
+    "label": "Chapter 380. Vehicle licenses and titles",
+    "name": "Vehicle licenses and titles",
+    "about": "License revocation, prohibited license uses, exemptions, ownership certificates, title transfers, dealer sales",
+    "first": 267,
+    "last": 276,
+    "sections": 10
+   },
+   {
+    "key": "385",
+    "file": "385.md",
+    "label": "Chapter 385",
+    "name": "",
+    "about": "Maximum charges, sale of abandoned property, speed limits, parking, one-way streets",
+    "first": 277,
+    "last": 288,
+    "sections": 9
+   },
+   {
+    "key": "415",
+    "file": "415-manufactured-homes-and-rvs.md",
+    "label": "Chapter 415. Manufactured homes and RVs",
+    "name": "Manufactured homes and RVs",
+    "about": "Manufactured homes, recreational vehicles, variances, accessory structures",
+    "first": 289,
+    "last": 299,
+    "sections": 11
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-licenses.md",
+    "label": "Chapter 600. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "License fees, sales near schools and churches, festival permits, draft beer, suspensions",
+    "first": 300,
+    "last": 310,
+    "sections": 11
+   },
+   {
+    "key": "605",
+    "file": "605-license-revocation.md",
+    "label": "Chapter 605. License revocation",
+    "name": "License revocation",
+    "about": "Grounds for revoking licenses, revocation procedure, delinquency penalties",
+    "first": 311,
+    "last": 314,
+    "sections": 4
+   },
+   {
+    "key": "610",
+    "file": "610-peddler-and-solicitor-permits.md",
+    "label": "Chapter 610. Peddler and solicitor permits",
+    "name": "Peddler and solicitor permits",
+    "about": "Peddler permits, applications, fees, revocation, handbill distribution",
+    "first": 315,
+    "last": 326,
+    "sections": 12
+   },
+   {
+    "key": "700",
+    "file": "700-water-service-rules.md",
+    "label": "Chapter 700. Water service rules",
+    "name": "Water service rules",
+    "about": "Water shortages, sewer line easements, identity theft prevention program",
+    "first": 328,
+    "last": 337,
+    "sections": 6
+   },
+   {
+    "key": "705",
+    "file": "705-water-inspections.md",
+    "label": "Chapter 705. Water inspections",
+    "name": "Water inspections",
+    "about": "Water system inspections, right of entry, protective features for certain users",
+    "first": 338,
+    "last": 342,
+    "sections": 5
+   },
+   {
+    "key": "710",
+    "file": "710-sewer-use-rules.md",
+    "label": "Chapter 710. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Private sewage disposal, public sewer use, inspector powers, penalties",
+    "first": 345,
+    "last": 351,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be leashed (10 feet max) or confined so they cannot stray. Yearly license for residents' dogs four months or older: $2 male or spayed, $4 unspayed female.",
+    "sections": [
+     99
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "Article ii",
+      "file": "205-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to ten fowl or rabbits per 21,780 sq ft, or five per 6,250 sq ft. Keeping animals outside agricultural zones is a nuisance, except pet cats and dogs.",
+    "sections": [
+     100,
+     160
+    ],
+    "cites": [
+     {
+      "n": 100,
+      "name": "Article iii",
+      "file": "205-animal-control.md"
+     },
+     {
+      "n": 160,
+      "name": "§ 215.010",
+      "file": "215-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds must be cut before reaching seven inches. If the owner doesn't cut them after ten days' notice and five days, the city cuts and bills the owner.",
+    "sections": [
+     162,
+     163
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "§ 215.020",
+      "file": "215-nuisances-and-weeds.md"
+     },
+     {
+      "n": 163,
+      "name": "§ 215.030",
+      "file": "215-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Occupants must keep solid waste in adequate containers, kept clean. Garbage cans must be flytight, and accumulated garbage or rubbish is a nuisance.",
+    "sections": [
+     183,
+     160
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "§ 230.010",
+      "file": "230.md"
+     },
+     {
+      "n": 160,
+      "name": "§ 215.010",
+      "file": "215-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that unreasonably and knowingly disturbs others is a peace disturbance. Mufflers must quiet vehicle exhaust, and horns are for warning only.",
+    "sections": [
+     122,
+     253
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "Article v",
+      "file": "210-crimes-and-offenses-1.md"
+     },
+     {
+      "n": 253,
+      "name": "Article ii",
+      "file": "370-vehicle-equipment-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 17s may not be in public from 10 p.m. Sunday-Thursday or 11 p.m. Friday-Saturday until 6 a.m., unless with an adult or heading home from school, church or work.",
+    "sections": [
+     153
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "Article xii",
+      "file": "210-crimes-and-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts on city streets must be registered, insured, and driven by someone 18+ with a license, helmet and seat belt, under 20 mph. ATVs are barred with few exceptions.",
+    "sections": [
+     222
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 340.110",
+      "file": "340-driving-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No vehicle may park on a sidewalk, crosswalk, in an intersection, or where signs ban it. Table III-A lists more no-parking spots. RVs, boats and trailers are not named.",
+    "sections": [
+     245,
+     280
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "Chapter 355",
+      "file": "350-parking-rules.md"
+     },
+     {
+      "n": 280,
+      "name": "Parking restrictions",
+      "file": "385.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Open storage of inoperable or unlicensed vehicles is banned unless locked in a building or locked fenced area out of view. A stored car is exempt from the insurance rule.",
+    "sections": [
+     164,
+     275
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "Chapter 217",
+      "file": "215-nuisances-and-weeds.md"
+     },
+     {
+      "n": 275,
+      "name": "Article iii",
+      "file": "380-vehicle-licenses-and-titles.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a City permit first; canvassers do not. Solicitors may not enter others' property outside 9 a.m. to 8 p.m. unless invited.",
+    "sections": [
+     315,
+     326
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 610.030",
+      "file": "610-peddler-and-solicitor-permits.md"
+     },
+     {
+      "n": 326,
+      "name": "§ 610.140",
+      "file": "610-peddler-and-solicitor-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Businesses need a City Clerk license: $10 a year, July 1 to June 30, renewed by June 1. Defined as selling at a store, stand or occupied place.",
+    "sections": [
+     310
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "Chapter 605",
+      "file": "600-liquor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no breeds. A vicious dog is one that unprovoked seriously injures or threatens a non-trespasser; it must be leashed under 4 feet, muzzled, and confined.",
+    "sections": [
+     86,
+     90
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "§ 205.010",
+      "file": "205-animal-control.md"
+     },
+     {
+      "n": 90,
+      "name": "§ 205.040",
+      "file": "205-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: a fine up to $500, up to 90 days in jail, or both, unless state law sets the penalty.",
+    "sections": [
+     15
+    ],
+    "cites": [
+     {
+      "n": 15,
+      "name": "§ 100.220",
+      "file": "100-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "fireworks",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Traffic rules: the Model Traffic Ordinance (Chapter 300, RSMo.) and its later state amendments are adopted as the city traffic code (§ 300.005).",
+   "Health rules for private sewage systems: the Missouri Department of Health and Senior Services and Department of Natural Resources rules (§ 710.030)."
+  ],
+  "topics": {
+   "pets-and-animals": 16,
+   "yards-and-weeds": 2,
+   "noise": 1,
+   "trash-and-burning": 3,
+   "parking-and-vehicles": 23,
+   "traffic": 80,
+   "streets-and-sidewalks": 14,
+   "building-and-permits": 4,
+   "zoning": 8,
+   "housing-and-rentals": 8,
+   "nuisances": 4,
+   "business-licenses": 30,
+   "alcohol-and-tobacco": 19,
+   "fire-and-fireworks": 2,
+   "signs": 1,
+   "utilities": 18,
+   "taxes-and-fees": 12,
+   "parks-and-public-property": 5,
+   "public-offenses": 57,
+   "health": 10,
+   "emergencies": 20,
+   "enforcement": 20,
+   "government": 74
+  }
+ }
+}

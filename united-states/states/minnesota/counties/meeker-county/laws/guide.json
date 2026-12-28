@@ -1,0 +1,957 @@
+{
+ "us-mn-meeker-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 821,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-floodplain-management.md",
+    "label": "Chapter 1. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Statutory authority, purpose, and disclaimer of liability for floodplain rules",
+    "first": 22,
+    "last": 24,
+    "sections": 3
+   },
+   {
+    "key": "2",
+    "file": "02-floodplain-management.md",
+    "label": "Chapter 2. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Flood insurance map, covered lands, definitions, accessory structures, basements",
+    "first": 25,
+    "last": 31,
+    "sections": 7
+   },
+   {
+    "key": "3",
+    "file": "03-floodplain-management.md",
+    "label": "Chapter 3. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Conflicts with other rules and general compliance",
+    "first": 32,
+    "last": 32,
+    "sections": 1
+   },
+   {
+    "key": "4",
+    "file": "04-floodplain-management.md",
+    "label": "Chapter 4. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Permitted uses in the floodplain, storage of materials and equipment",
+    "first": 33,
+    "last": 39,
+    "sections": 7
+   },
+   {
+    "key": "5",
+    "file": "05-floodplain-management.md",
+    "label": "Chapter 5. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Utilities, railroads, roads and bridges in the floodplain",
+    "first": 40,
+    "last": 40,
+    "sections": 1
+   },
+   {
+    "key": "6",
+    "file": "06-floodplain-management.md",
+    "label": "Chapter 6. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Subdivisions in floodplains, suitability for flooding, drainage, water supply, sewage treatment",
+    "first": 41,
+    "last": 41,
+    "sections": 1
+   },
+   {
+    "key": "7",
+    "file": "07-floodplain-management.md",
+    "label": "Chapter 7. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain permits, administration, lowest floor elevation certification",
+    "first": 42,
+    "last": 43,
+    "sections": 2
+   },
+   {
+    "key": "8",
+    "file": "08-floodplain-management.md",
+    "label": "Chapter 8. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain variances, appeals, flood insurance notices and records",
+    "first": 44,
+    "last": 49,
+    "sections": 6
+   },
+   {
+    "key": "9",
+    "file": "09-floodplain-management.md",
+    "label": "Chapter 9. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Nonconforming structures and uses in the floodplain, continuation conditions",
+    "first": 50,
+    "last": 54,
+    "sections": 5
+   },
+   {
+    "key": "10",
+    "file": "10-floodplain-management.md",
+    "label": "Chapter 10. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Penalties for floodplain violations, misdemeanor",
+    "first": 55,
+    "last": 56,
+    "sections": 2
+   },
+   {
+    "key": "11",
+    "file": "11-floodplain-management.md",
+    "label": "Chapter 11. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain ordinance amendments, map changes, state approval",
+    "first": 57,
+    "last": 57,
+    "sections": 1
+   },
+   {
+    "key": "12",
+    "file": "12-floodplain-management.md",
+    "label": "Chapter 12. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Travel trailers and travel vehicles, exempt areas, new campgrounds and parks",
+    "first": 58,
+    "last": 77,
+    "sections": 4
+   },
+   {
+    "key": "b1",
+    "file": "b01-subdivision-of-land.md",
+    "label": "Chapter 1 (second numbering). Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Subdivision ordinance title, intent and purpose",
+    "first": 78,
+    "last": 79,
+    "sections": 2
+   },
+   {
+    "key": "b2",
+    "file": "b02-subdivision-of-land.md",
+    "label": "Chapter 2 (second numbering). Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Jurisdiction, compliance, separability, land suitability, delayed approval, inconsistent plats",
+    "first": 80,
+    "last": 88,
+    "sections": 9
+   },
+   {
+    "key": "b3",
+    "file": "b03-subdivision-of-land.md",
+    "label": "Chapter 3 (second numbering). Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Platting procedure, sketch plans, preliminary plats, decisions, approval, amendments, final plats",
+    "first": 89,
+    "last": 96,
+    "sections": 8
+   },
+   {
+    "key": "b4",
+    "file": "b04-subdivision-of-land.md",
+    "label": "Chapter 4 (second numbering). Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Design standards for blocks, lots, streets, easements, open spaces, environmental considerations",
+    "first": 97,
+    "last": 103,
+    "sections": 7
+   },
+   {
+    "key": "b5",
+    "file": "b05-subdivision-of-land.md",
+    "label": "Chapter 5 (second numbering). Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Required improvements, monuments, streets, water supply, sanitary sewer, public utilities",
+    "first": 104,
+    "last": 109,
+    "sections": 6
+   },
+   {
+    "key": "b6",
+    "file": "b06-subdivision-of-land.md",
+    "label": "Chapter 6 (second numbering). Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Improvement plans, payment, installation contracts, financial guarantees, inspections, modifications",
+    "first": 110,
+    "last": 117,
+    "sections": 8
+   },
+   {
+    "key": "b7",
+    "file": "b07-subdivision-of-land.md",
+    "label": "Chapter 7 (second numbering). Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Certificates of survey, exemptions, Torrens and registered land titles",
+    "first": 118,
+    "last": 121,
+    "sections": 4
+   },
+   {
+    "key": "b8",
+    "file": "b08.md",
+    "label": "Chapter 8 (second numbering)",
+    "name": "",
+    "about": "Zoning administrator, planning commission, board of adjustment, variances, appeals, fees",
+    "first": 122,
+    "last": 130,
+    "sections": 8
+   },
+   {
+    "key": "b9",
+    "file": "b09-land-use-districts.md",
+    "label": "Chapter 9 (second numbering). Land use districts",
+    "name": "Land use districts",
+    "about": "Enforcement, policy and authorization, district provisions, permitted uses within land use districts",
+    "first": 131,
+    "last": 162,
+    "sections": 8
+   },
+   {
+    "key": "b701",
+    "file": "b701-sewage-treatment-systems.md",
+    "label": "Chapter 701 (second numbering). Sewage treatment systems",
+    "name": "Sewage treatment systems",
+    "about": "Sewage treatment required for occupied premises, public collection where available, on-site systems",
+    "first": 163,
+    "last": 165,
+    "sections": 3
+   },
+   {
+    "key": "b801",
+    "file": "b801-setback-areas.md",
+    "label": "Chapter 801 (second numbering). Setback areas",
+    "name": "Setback areas",
+    "about": "General provisions in designated setback areas, subdivisions, administration",
+    "first": 166,
+    "last": 169,
+    "sections": 4
+   },
+   {
+    "key": "b1003",
+    "file": "b1003-variances.md",
+    "label": "Chapter 1003 (second numbering). Variances",
+    "name": "Variances",
+    "about": "Conditions required for granting a variance, certification of variances, reserved section",
+    "first": 170,
+    "last": 172,
+    "sections": 3
+   },
+   {
+    "key": "b1009",
+    "file": "b1009-zoning-districts.md",
+    "label": "Chapter 1009 (second numbering). Zoning districts",
+    "name": "Zoning districts",
+    "about": "Effectuation, agricultural, rural residential, commercial, industrial and urban expansion district rules",
+    "first": 173,
+    "last": 211,
+    "sections": 9
+   },
+   {
+    "key": "c1",
+    "file": "c01-zoning-ordinance.md",
+    "label": "Chapter 1 (third numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Zoning ordinance title, intent and purpose",
+    "first": 226,
+    "last": 227,
+    "sections": 2
+   },
+   {
+    "key": "c2",
+    "file": "c02-zoning-districts-and-maps.md",
+    "label": "Chapter 2 (third numbering). Zoning districts and maps",
+    "name": "Zoning districts and maps",
+    "about": "Zoning maps, district boundaries, overlay districts, shoreland boundaries, road vacations",
+    "first": 228,
+    "last": 239,
+    "sections": 12
+   },
+   {
+    "key": "c3",
+    "file": "c03-zoning-rules-and-penalties.md",
+    "label": "Chapter 3 (third numbering). Zoning rules and penalties",
+    "name": "Zoning rules and penalties",
+    "about": "Use, height, yard and lot rules, violations, penalties, public hearings, highway easements",
+    "first": 240,
+    "last": 256,
+    "sections": 16
+   },
+   {
+    "key": "c4",
+    "file": "c04-nonconforming-uses-and-structures.md",
+    "label": "Chapter 4 (third numbering). Nonconforming uses and structures",
+    "name": "Nonconforming uses and structures",
+    "about": "Nonconforming lots, uses, structures, signs, junkyards, sewage systems, repairs, time limits",
+    "first": 257,
+    "last": 268,
+    "sections": 12
+   },
+   {
+    "key": "c5",
+    "file": "c05-zoning-administration.md",
+    "label": "Chapter 5 (third numbering). Zoning administration",
+    "name": "Zoning administration",
+    "about": "Zoning administrator, planning commission, board of adjustment, county board, permits, fees, studies",
+    "first": 269,
+    "last": 280,
+    "sections": 12
+   },
+   {
+    "key": "c6A",
+    "file": "c06a-conditional-use-permits.md",
+    "label": "Chapter 6A (third numbering). Conditional use permits",
+    "name": "Conditional use permits",
+    "about": "Conditional use procedure, conditions, denials, permit duration, review, expiration, fees",
+    "first": 281,
+    "last": 292,
+    "sections": 12
+   },
+   {
+    "key": "c6B",
+    "file": "c06b-interim-use-permits.md",
+    "label": "Chapter 6B (third numbering). Interim use permits",
+    "name": "Interim use permits",
+    "about": "Interim use procedure, public hearings, time limits, denials, permit duration, review, fees",
+    "first": 293,
+    "last": 304,
+    "sections": 12
+   },
+   {
+    "key": "c7",
+    "file": "c07-zoning-variances.md",
+    "label": "Chapter 7 (third numbering). Zoning variances",
+    "name": "Zoning variances",
+    "about": "Variance applications, processing, decisions, no use variances, expiration, compliance, fees",
+    "first": 305,
+    "last": 312,
+    "sections": 8
+   },
+   {
+    "key": "c8",
+    "file": "c08-zoning-appeals.md",
+    "label": "Chapter 8 (third numbering). Zoning appeals",
+    "name": "Zoning appeals",
+    "about": "Appeals procedure, public hearings, findings, time limits, stays of proceedings, fees",
+    "first": 313,
+    "last": 321,
+    "sections": 9
+   },
+   {
+    "key": "c9A",
+    "file": "c09a-rezoning-requests.md",
+    "label": "Chapter 9A (third numbering). Rezoning requests",
+    "name": "Rezoning requests",
+    "about": "Rezoning procedure, public hearings, time limits, recommendations, approval, denials, fees",
+    "first": 322,
+    "last": 329,
+    "sections": 8
+   },
+   {
+    "key": "c9B",
+    "file": "c09b-zoning-amendments.md",
+    "label": "Chapter 9B (third numbering). Zoning amendments",
+    "name": "Zoning amendments",
+    "about": "Amendment applications, public hearings, findings, approvals, denials, annual review, fees",
+    "first": 330,
+    "last": 338,
+    "sections": 9
+   },
+   {
+    "key": "c10",
+    "file": "c10-site-plans.md",
+    "label": "Chapter 10 (third numbering). Site plans",
+    "name": "Site plans",
+    "about": "Site plan requirements, procedure, conditional and interim use site plans, bonds",
+    "first": 339,
+    "last": 345,
+    "sections": 7
+   },
+   {
+    "key": "c11",
+    "file": "c11-zoning-district-rules.md",
+    "label": "Chapter 11 (third numbering). Zoning district rules",
+    "name": "Zoning district rules",
+    "about": "Residential density, permitted uses, feedlot and mining setbacks, animal units, landfill district",
+    "first": 346,
+    "last": 359,
+    "sections": 14
+   },
+   {
+    "key": "c11A",
+    "file": "c11a.md",
+    "label": "Chapter 11A (third numbering)",
+    "name": "",
+    "about": "Permitted, conditional and prohibited uses, height, land alterations, amendments, statutory authority",
+    "first": 360,
+    "last": 369,
+    "sections": 10
+   },
+   {
+    "key": "c12A",
+    "file": "c12a-transfer-of-development-rights.md",
+    "label": "Chapter 12A (third numbering). Transfer of development rights",
+    "name": "Transfer of development rights",
+    "about": "Sending property owners, terminating or transferring development rights, conservation easements, public acquisition",
+    "first": 370,
+    "last": 376,
+    "sections": 7
+   },
+   {
+    "key": "c12B",
+    "file": "c12b-road-access-permits.md",
+    "label": "Chapter 12B (third numbering). Road access permits",
+    "name": "Road access permits",
+    "about": "Access permits, bonds, road geometric design, turn and bypass lanes, enforcement",
+    "first": 377,
+    "last": 384,
+    "sections": 8
+   },
+   {
+    "key": "c13",
+    "file": "c13-residential-zoning-districts.md",
+    "label": "Chapter 13 (third numbering). Residential zoning districts",
+    "name": "Residential zoning districts",
+    "about": "Suburban and rural residential uses, accessory buildings, height, and yard setbacks",
+    "first": 385,
+    "last": 395,
+    "sections": 11
+   },
+   {
+    "key": "c14",
+    "file": "c14-residential-zoning-districts.md",
+    "label": "Chapter 14 (third numbering). Residential zoning districts",
+    "name": "Residential zoning districts",
+    "about": "Rural residential permitted, conditional and interim uses, accessory uses, site regulations",
+    "first": 396,
+    "last": 403,
+    "sections": 8
+   },
+   {
+    "key": "c15",
+    "file": "c15-commercial-zoning-districts.md",
+    "label": "Chapter 15 (third numbering). Commercial zoning districts",
+    "name": "Commercial zoning districts",
+    "about": "Commercial district permitted and conditional uses, accessory uses, site regulations",
+    "first": 404,
+    "last": 408,
+    "sections": 5
+   },
+   {
+    "key": "c16",
+    "file": "c16-commercial-zoning-districts.md",
+    "label": "Chapter 16 (third numbering). Commercial zoning districts",
+    "name": "Commercial zoning districts",
+    "about": "Neighborhood commercial permitted and conditional uses, accessory uses, site regulations",
+    "first": 409,
+    "last": 413,
+    "sections": 5
+   },
+   {
+    "key": "c17",
+    "file": "c17-industrial-zoning-districts.md",
+    "label": "Chapter 17 (third numbering). Industrial zoning districts",
+    "name": "Industrial zoning districts",
+    "about": "General industry permitted and conditional uses, accessory uses, height and yard rules",
+    "first": 414,
+    "last": 421,
+    "sections": 8
+   },
+   {
+    "key": "c18",
+    "file": "c18-overlay-zoning-districts.md",
+    "label": "Chapter 18 (third numbering). Overlay zoning districts",
+    "name": "Overlay zoning districts",
+    "about": "District boundaries, additional rules, shoreland management overlay definitions",
+    "first": 422,
+    "last": 425,
+    "sections": 4
+   },
+   {
+    "key": "c19A",
+    "file": "c19a-shoreland-zoning.md",
+    "label": "Chapter 19A (third numbering). Shoreland zoning",
+    "name": "Shoreland zoning",
+    "about": "Shoreland classification, nonconformities, stormwater, forest and extractive uses, water supply, sewage, platting",
+    "first": 426,
+    "last": 449,
+    "sections": 24
+   },
+   {
+    "key": "c19B",
+    "file": "c19b-conservation-subdivisions.md",
+    "label": "Chapter 19B (third numbering). Conservation subdivisions",
+    "name": "Conservation subdivisions",
+    "about": "Permitted uses, setbacks, lot area, impervious coverage, density, open space, associations",
+    "first": 450,
+    "last": 474,
+    "sections": 24
+   },
+   {
+    "key": "c20",
+    "file": "c20-recreation-river-district.md",
+    "label": "Chapter 20 (third numbering). Recreation river district",
+    "name": "Recreation river district",
+    "about": "River designation, permitted uses, slopes, structure elevation, road crossings, grading",
+    "first": 475,
+    "last": 490,
+    "sections": 14
+   },
+   {
+    "key": "c21",
+    "file": "c21-watershed-district-rules.md",
+    "label": "Chapter 21 (third numbering). Watershed district rules",
+    "name": "Watershed district rules",
+    "about": "District boundaries, permitted and conditional uses, site regulations, watershed district board permits",
+    "first": 491,
+    "last": 499,
+    "sections": 9
+   },
+   {
+    "key": "c22",
+    "file": "c22-general-zoning-standards-1.md",
+    "label": "Chapter 22 (third numbering). General zoning standards (part 1 of 3)",
+    "name": "General zoning standards",
+    "about": "Accessory buildings, airports, feedlots, drive-in businesses, fences, home occupations, essential services, closures",
+    "part": 1,
+    "parts": 3,
+    "first": 500,
+    "last": 534,
+    "sections": 34
+   },
+   {
+    "key": "c22",
+    "file": "c22-general-zoning-standards-2.md",
+    "label": "Chapter 22 (third numbering). General zoning standards (part 2 of 3)",
+    "name": "General zoning standards",
+    "about": "Septic systems, land spreading, grading, mining, manufactured home parks, paintball ranges",
+    "part": 2,
+    "parts": 3,
+    "first": 535,
+    "last": 565,
+    "sections": 31
+   },
+   {
+    "key": "c22",
+    "file": "c22-general-zoning-standards-3.md",
+    "label": "Chapter 22 (third numbering). General zoning standards (part 3 of 3)",
+    "name": "General zoning standards",
+    "about": "Camper storage, signs, solar and wind energy, personal towers, recycling facilities",
+    "part": 3,
+    "parts": 3,
+    "first": 566,
+    "last": 619,
+    "sections": 54
+   },
+   {
+    "key": "c23",
+    "file": "c23-zoning-definitions-1.md",
+    "label": "Chapter 23 (third numbering). Zoning definitions (part 1 of 2)",
+    "name": "Zoning definitions",
+    "about": "Definitions for terms like accessory use, bluff, feedlot, structure, and yard",
+    "part": 1,
+    "parts": 2,
+    "first": 620,
+    "last": 776,
+    "sections": 150
+   },
+   {
+    "key": "c23",
+    "file": "c23-zoning-definitions-2.md",
+    "label": "Chapter 23 (third numbering). Zoning definitions (part 2 of 2)",
+    "name": "Zoning definitions",
+    "about": "Definitions for manure storage, motels, nuisances, shoreland, steep slopes, towers",
+    "part": 2,
+    "parts": 2,
+    "first": 777,
+    "last": 903,
+    "sections": 127
+   },
+   {
+    "key": "c24",
+    "file": "c24-effective-date-and-repealer.md",
+    "label": "Chapter 24 (third numbering). Effective date and repealer",
+    "name": "Effective date and repealer",
+    "about": "Effective date, repealer, previously zoned A-2 land, summary",
+    "first": 904,
+    "last": 908,
+    "sections": 4
+   },
+   {
+    "key": "d1",
+    "file": "d01-water-buffer-requirements.md",
+    "label": "Chapter 1 (numbering 4). Water buffer requirements",
+    "name": "Water buffer requirements",
+    "about": "Buffer law authority, statement of purpose, penalty orders",
+    "first": 1045,
+    "last": 1046,
+    "sections": 2
+   },
+   {
+    "key": "d2",
+    "file": "d02-water-buffer-requirements.md",
+    "label": "Chapter 2 (numbering 4). Water buffer requirements",
+    "name": "Water buffer requirements",
+    "about": "Definitions of buffer, buffer protection map, cultivation farming, drainage authority, landowner, parcel",
+    "first": 1047,
+    "last": 1057,
+    "sections": 11
+   },
+   {
+    "key": "d3",
+    "file": "d03-water-buffer-requirements.md",
+    "label": "Chapter 3 (numbering 4). Water buffer requirements",
+    "name": "Water buffer requirements",
+    "about": "Which waters and drainage systems the buffer ordinance covers, county jurisdiction",
+    "first": 1058,
+    "last": 1058,
+    "sections": 1
+   },
+   {
+    "key": "d4",
+    "file": "d04-water-buffer-requirements.md",
+    "label": "Chapter 4 (numbering 4). Water buffer requirements",
+    "name": "Water buffer requirements",
+    "about": "Buffer width, measurement, use of buffer areas, exemptions, alternative practices",
+    "first": 1059,
+    "last": 1064,
+    "sections": 6
+   },
+   {
+    "key": "d5",
+    "file": "d05-water-buffer-requirements.md",
+    "label": "Chapter 5 (numbering 4). Water buffer requirements",
+    "name": "Water buffer requirements",
+    "about": "Buffer noncompliance investigations, notices, compliance determinations, corrective action notices",
+    "first": 1065,
+    "last": 1068,
+    "sections": 4
+   },
+   {
+    "key": "d6",
+    "file": "d06-water-buffer-requirements.md",
+    "label": "Chapter 6 (numbering 4). Water buffer requirements",
+    "name": "Water buffer requirements",
+    "about": "Administrative penalty orders, appeals, penalty collection, referral, reporting",
+    "first": 1069,
+    "last": 1076,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "On residential sites under ten acres, up to 20 poultry in total are allowed. Feedlot permits start at 10 animal units in shoreland areas and 50 elsewhere.",
+    "sections": [
+     358,
+     524
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "P. Animal units",
+      "file": "c11-zoning-district-rules.md"
+     },
+     {
+      "n": 524,
+      "name": "§ 6",
+      "file": "c22-general-zoning-standards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences: six feet at most in side and rear yards, 42 inches in front yards. Commercial and industrial: six feet, or eight for security fences. Agricultural districts are excluded.",
+    "sections": [
+     529
+    ],
+    "cites": [
+     {
+      "n": 529,
+      "name": "§ 22.11",
+      "file": "c22-general-zoning-standards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Non-agricultural construction needs a building permit, and agricultural structures need a land use permit. Permanent signs also need a building permit. Work started first adds an investigation fee.",
+    "sections": [
+     276,
+     572
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 5.05",
+      "file": "c05-zoning-administration.md"
+     },
+     {
+      "n": 572,
+      "name": "§ 22.23",
+      "file": "c22-general-zoning-standards-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings can't sit in front or side yards, or within five feet of the house. One storage building up to 200 square feet and ten feet tall needs no permit.",
+    "sections": [
+     502,
+     399
+    ],
+    "cites": [
+     {
+      "n": 502,
+      "name": "§ 22.03",
+      "file": "c22-general-zoning-standards-1.md"
+     },
+     {
+      "n": 399,
+      "name": "§ 14.03",
+      "file": "c14-residential-zoning-districts.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Level 1 home businesses fit in farm and residential districts inside the home, up to 25 percent of floor space, with no auto repair. Level 2 needs an interim use permit.",
+    "sections": [
+     531
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "A. Level 1 home occupation",
+      "file": "c22-general-zoning-standards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that is objectionable from its intermittence, beat, shrillness or intensity is a nuisance. Noise with an objectionable effect on neighboring property is not allowed in any district.",
+    "sections": [
+     560
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 22.17",
+      "file": "c22-general-zoning-standards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Unlicensed or inoperative vehicles may not sit outside an enclosed building, except two in agricultural districts. Residential lots may keep one inside a building.",
+    "sections": [
+     560
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 22.17",
+      "file": "c22-general-zoning-standards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and debris must stay in an enclosed building or a closed container, in all districts. Garbage must go to county-designated disposal facilities.",
+    "sections": [
+     560
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 22.17",
+      "file": "c22-general-zoning-standards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park or store an RV on my property?",
+    "a": "Recreational camping vehicles may be parked only in camping areas or stored on a lot with building eligibility, up to 30 days unless permitted.",
+    "sections": [
+     566
+    ],
+    "cites": [
+     {
+      "n": 566,
+      "name": "§ 22.21.1",
+      "file": "c22-general-zoning-standards-3.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Recreational camping vehicles may camp only in established camping areas, or be stored on a lot with building eligibility for up to 30 days unless permitted.",
+    "sections": [
+     566,
+     565
+    ],
+    "cites": [
+     {
+      "n": 566,
+      "name": "§ 22.21.1",
+      "file": "c22-general-zoning-standards-3.md"
+     },
+     {
+      "n": 565,
+      "name": "§ 22.21",
+      "file": "c22-general-zoning-standards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The county can order the owner to fix a violation, then after a hearing abate it. Abatement can secure or demolish abandoned or dangerous buildings, with costs charged to the property.",
+    "sections": [
+     246
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "A. Cease and/or abate",
+      "file": "c03-zoning-rules-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation is a misdemeanor, with a fine up to $1,000 or up to 90 days in jail, each day a separate offense. The county may abate and charge the property.",
+    "sections": [
+     246
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "A. Cease and/or abate",
+      "file": "c03-zoning-rules-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private swimming pools are listed as permitted accessory uses in the A-1 and R-2 districts.",
+    "sections": [
+     350,
+     399,
+     455
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 11.05",
+      "file": "c11-zoning-district-rules.md"
+     },
+     {
+      "n": 399,
+      "name": "§ 14.03",
+      "file": "c14-residential-zoning-districts.md"
+     },
+     {
+      "n": 455,
+      "name": "§ 19B.06",
+      "file": "c19b-conservation-subdivisions.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Uncontrolled or excessive growth of noxious weeds is a nuisance, and owners must control it, including land next to the home.",
+    "sections": [
+     560
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 22.17",
+      "file": "c22-general-zoning-standards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Garbage must go to county-designated facilities, and other solid waste disposal needs county board approval. Harmful smoke is a nuisance.",
+    "sections": [
+     560
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 22.17",
+      "file": "c22-general-zoning-standards-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "dangerous-dogs",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Official zoning maps and the district boundary directory, adopted as part of the ordinance (§ 2.02).",
+   "Minnesota septic system rules (Minn. Rules ch. 7080 to 7081), adopted for sewage systems (§ 22.13).",
+   "FEMA flood insurance rate map dated April 3, 2012, adopted as the floodplain map (§ 2.1)."
+  ],
+  "topics": {
+   "pets-and-animals": 41,
+   "yards-and-weeds": 25,
+   "fences": 6,
+   "noise": 1,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 17,
+   "traffic": 4,
+   "streets-and-sidewalks": 29,
+   "building-and-permits": 52,
+   "zoning": 583,
+   "housing-and-rentals": 27,
+   "nuisances": 24,
+   "home-business": 12,
+   "business-licenses": 16,
+   "signs": 7,
+   "utilities": 169,
+   "taxes-and-fees": 11,
+   "parks-and-public-property": 29,
+   "public-offenses": 17,
+   "health": 40,
+   "emergencies": 43,
+   "enforcement": 62,
+   "government": 81
+  }
+ }
+}

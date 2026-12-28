@@ -1,0 +1,704 @@
+---
+code: us-mn-aitkin/code
+place: us-mn-aitkin
+chapter: "Chapter 91. Right-of-way permits"
+sections: "163-191"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_9986eafd533806fd15d11132"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 91. Right-of-way permits
+
+[United States](../../../../../../../../README.md) › [Minnesota](../../../../../../README.md) › [Aitkin County, MN](../../../../README.md) › [Aitkin, MN](../../README.md) › [All chapters](README.md) › **Chapter 91. Right-of-way permits**
+
+Utility permits, street work, patching, fees, inspections, appeals, indemnity
+
+29 sections. The law starts [below the list](#163): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 91.01 Findings, purpose and intent](#163) | The city keeps rights-of-way in good repair and sets rules for facilities and equipment placed in them. |
+| [§ 91.02 Election to manage the public right-of-way](#164) | The city opts in under state law to manage rights-of-way within its jurisdiction. |
+| [§ 91.03 Definitions](#165) | Defines terms for the right-of-way chapter, including abandoned facility, applicant and the City of Aitkin. |
+| [§ 91.04 Administration](#166) | The Director administers rights-of-way and right-of-way permits and may delegate those duties. |
+| [(A) General](#167) | Anyone who occupies or works in a right-of-way must register with the city before doing any work there. |
+| [(B) Registration information](#168) | Registrants must give the city contact, insurance and local representative details, and report changes within 15 days. |
+| [(A) Operations](#169) | Each registrant must file a construction and major maintenance plan for underground facilities by December 1 each year. |
+| [(A) Permit requirement](#170) | No one may obstruct or dig in a right-of-way without first getting the right permit from the city. |
+| [(B) Permit applications](#171) | Right-of-way permit applications are complete only after registration, a full form, scaled drawings and payment of fees owed. |
+| [(C) Issuance of permit; conditions](#172) | The city must issue a right-of-way permit once the applicant meets the chapter requirements, and may add reasonable conditions. |
+| [(D) Permit fees](#173) | Excavation and obstruction permit fees must be paid before a permit issues and cover city management costs. |
+| [§ 91.08 Patching and restoration](#174) | Permittees must patch their own work, and pay the city within 30 days if the city does the restoration. |
+| [§ 91.09 Joint applications](#175) | Registrants may apply jointly for same-time digging permits, and those joining a city project must still apply. |
+| [§ 91.10 Supplementary applications](#176) | A right-of-way permit covers only its listed area and dates, and expanding the area needs a new or extended permit. |
+| [§ 91.11 Other obligations](#177) | Digging is barred from October 1 to May 1 except in an emergency with Director approval. |
+| [§ 91.12 Permit denial](#178) | The city may deny a permit for failing its requirements or to protect public safety and the right-of-way. |
+| [§ 91.13 Installation requirements](#179) | Work in the right-of-way must follow state rules, and any connection to main sewers must be fully encased in concrete. |
+| [§ 91.14 Inspection](#180) | Permittees must file a completion certificate and open work sites to city inspection at all reasonable times. |
+| [§ 91.15 Work done without permit](#181) | Registrants may act at once in an emergency, but must apply for permits and pay fees within two business days. |
+| [§ 91.16 Supplementary notification](#182) | Permittees must tell the city as soon as work starts later or ends earlier than permit dates. |
+| [§ 91.17 Revocation of permit](#183) | The city may revoke a permit without refund for a substantial breach and require a cure plan within 24 hours. |
+| [§ 91.18 Mapping data](#184) | Permittees must give the city as-built maps within 90 days after work, and notify departments 48 hours before excavation. |
+| [§ 91.19 Location, relocation of facilities](#185) | Facilities less than 20 inches below concrete or asphalt require the owner to work with excavators on exact location. |
+| [§ 91.20 Damage to other facilities](#186) | The city bills registrants for moving their facilities, and each registrant pays for repairs to facilities it damages. |
+| [§ 91.21 Right-of-way vacation](#187) | When the city vacates a right-of-way with a registrant's facilities, the registrant's rights are set by state rules. |
+| [§ 91.22 Indemnification and liability](#188) | Registrants and permittees agree to defend and indemnify the city under state rules by registering or accepting a permit. |
+| [§ 91.23 Abandoned and unusable facilities](#189) | Registrants that quit operating must show another registrant took over their facilities, and remove abandoned facilities when required. |
+| [§ 91.24 Appeal](#190) | Right-of-way users can ask the City Council to review denials, revocations or fee disputes. |
+| [§ 91.25 Reservation of regulatory and police powers](#191) | Right-of-way permits remain subject to the city's general health, safety and welfare ordinances. |
+
+<!-- section us-mn-aitkin/code/163 -->
+<a name="163"></a>
+
+## § 91.01 FINDINGS, PURPOSE AND INTENT.
+
+<sub>[us-mn-aitkin/code/163](#163)</sub>
+
+(A) To provide for the health, safety and welfare of its citizens and to ensure the integrity of its streets and the appropriate use of the rights-of-way, the city strives to keep its rights-of-way in a state of good repair and free from unnecessary encumbrances.
+
+(B) Accordingly, the city hereby enacts this chapter relating to right-of-way permits and administration. This chapter imposes reasonable regulation on the placement and maintenance of facilities and equipment currently within its rights-of-way or to be placed therein at some future time. It is intended to complement the regulatory roles of state and federal agencies. Under this chapter, persons excavating and obstructing the rights-of-way will bear financial responsibility for their work. Finally, this chapter provides for recovery of out-of-pocket and projected costs from persons using the public rights-of-way.
+
+(C) This chapter shall be interpreted consistently with 1997 Session Laws, Ch. 123, substantially codified in M.S. §§ 237.16, 237.162, 237.163, 237.79, 237.81 and 238.086 (the “Act”), as they may be amended from time to time, and the other laws governing applicable rights of the city and users of the right-of-way. This chapter shall also be interpreted consistent with Minn. Rules parts 7819.0050 through 7819.9950, where possible. To the extent any provision of this chapter cannot be interpreted consistently with the Minnesota Rules, that interpretation most consistent with the Act and other applicable statutory and case law is intended. This chapter shall not be interpreted to limit the regulatory and police powers of the city to adopt and enforce general ordinances necessary to protect the health, safety and welfare of the public.
+
+(Ord. 321, passed 11-6-2006)
+
+---
+
+<!-- section us-mn-aitkin/code/164 -->
+<a name="164"></a>
+
+## § 91.02 ELECTION TO MANAGE THE PUBLIC RIGHT-OF-WAY.
+
+<sub>[us-mn-aitkin/code/164](#164)</sub>
+
+Pursuant to the authority granted to the city under state and federal statutory, administrative and common law, the city hereby elects pursuant M.S. § 237.163, subd. 2(b), as it may be amended from time to time, to manage rights-of-way within its jurisdiction.
+
+(Ord. 321, passed 11-6-2006)
+
+---
+
+<!-- section us-mn-aitkin/code/165 -->
+<a name="165"></a>
+
+## § 91.03 DEFINITIONS.
+
+<sub>[us-mn-aitkin/code/165](#165)</sub>
+
+For the purpose of this chapter, the following definitions apply unless the context clearly indicates or requires a different meaning. References hereafter to “sections” are unless otherwise specified references to sections in this chapter. Defined terms remain defined terms whether or not capitalized.
+**ABANDONED FACILITY.** A facility no longer in service or physically disconnected from a portion of the operating facility, or from any other facility, that is in use or still carries service. A facility is not abandoned unless declared so by the right-of-way user.
+
+**APPLICANT.** Any person requesting permission to excavate or obstruct a right-of-way.
+
+**CITY.** The City of Aitkin, Minnesota. (For purposes of §91.22 of this chapter, CITY means its elected officials, officers, employees and agents.)
+
+**COMMISSION.** The state’s Public Utilities Commission.
+
+**CONGESTED RIGHT-OF-WAY.** A crowded condition in the subsurface of the public right-of-way that occurs when the maximum lateral spacing between existing underground facilities does not allow for construction of new underground facilities without using hand digging to expose the existing lateral facilities in conformance with M.S. § 216D.04, subd. 3, as it may be amended from time to time, over a continuous length in excess of 500 feet.
+
+**CONSTRUCTION PERFORMANCE BOND.** Any of the following forms of security provided at the permittee’s option:
+
+(1) Individual project bond;
+
+(2) Cash deposit;
+
+(3) Security of a form listed or approved under M.S. § 15.73, subd. 3, as it may be amended from time to time;
+
+(4) Letter of credit, in a form acceptable to the city;
+
+(5) Self-insurance, in a form acceptable to the city; and
+
+(6) A blanket bond for projects within the city, or other form of construction bond, for a time specified and in a form acceptable to the city.
+
+**DEGRADATION.** A decrease in the useful life of the right-of-way caused by excavation in or disturbance of the right-of-way, resulting in the need to reconstruct the right-of-way earlier than would be required if the excavation or disturbance did not occur.
+
+**DEGRADATION COST.** Subject to Minn. Rules part 7819.1100, the cost to achieve a level of restoration, as determined by the city at the time the permit is issued, not to exceed the maximum restoration shown in Plates 1 to 13, set forth in Minn. Rules parts 7819.9900 to 7819.9950.
+
+**DEGRADATION FEE.** The estimated fee established at the time of permitting by the city to recover costs associated with the decrease in the useful life of the right-of-way caused by the excavation, and which equals the degradation cost.
+
+**DELAY PENALTY.** The penalty imposed as a result of unreasonable delays in right-of-way excavation, obstruction, patching or restoration as established by permit.
+
+**DEPARTMENT.** The Street Department and the Public Utilities Commission of the city.
+
+**DEPARTMENT INSPECTOR.** Any person authorized by the Director to carry out inspections related to the provisions of this chapter.
+
+**DIRECTOR.** The Street Commissioner or the Public Utilities Manager, or their designee.
+
+**EMERGENCY.** A condition that:
+
+(1) Poses a danger to life or health, or of a significant loss of property; or
+
+(2) Requires immediate repair or replacement of facilities in order to restore service to a customer.
+
+**EQUIPMENT.** Any tangible asset used to install, repair or maintain facilities in any right-of-way.
+
+**EXCAVATE.** To dig into or in any way remove or physically disturb or penetrate any part of a right-of-way.
+
+**EXCAVATION PERMIT.** The permit which, pursuant to this chapter, must be obtained before a person may excavate in a right-of-way. An EXCAVATION PERMIT allows the holder to excavate that part of the right-of-way described in the permit.
+
+**EXCAVATION PERMIT FEE.** Money paid to the city by an applicant to cover the costs as provided in §1.07(D) of this chapter.
+
+**FACILITY or FACILITIES.** Any tangible asset in the right-of-way required to provide utility service.
+
+**FIVE-YEAR PROJECT PLAN.** Shows projects adopted by the city for construction within the next five years.
+
+**HIGH DENSITY CORRIDOR.** A designated portion of the public right-of-way within which telecommunications right-of-way users having multiple and competing facilities may be required to build and install facilities in a common conduit system or other common structure.
+
+**HOLE.** An excavation in the pavement, with the excavation having a length less than the width of the pavement.
+
+**LOCAL REPRESENTATIVE.** A local person or persons, or designee of the person or persons, authorized by a registrant to accept service and to make decisions for that registrant regarding all matters within the scope of this chapter.
+
+**MANAGEMENT COSTS.** The actual costs the city incurs in managing its rights-of-way, including such costs, if incurred, as those associated with registering applicants; issuing, processing and verifying right-of-way permit applications; inspecting job sites and restoration projects; maintaining, supporting, protecting or moving user facilities during right-of-way work; determining the adequacy of right-of-way restoration; restoring work inadequately performed after providing notice and the opportunity to correct the work; and revoking right-of-way permits. MANAGEMENT COSTS do not include payment by a telecommunications right-of-way user for the use of the right-of-way, the fees and cost of litigation relating to the interpretation of Minn. Session Laws 1997, Ch. 123; M.S. §§ 237.162 or 237.163, as they may be amended from time to time; or any ordinance enacted under those sections, or the city fees and costs related to appeals taken pursuant to § 91.24 of this chapter.
+
+**OBSTRUCT.** To place any tangible object in a right-of-way so as to hinder free and open passage over that or any part of the right-of-way.
+**OBSTRUCTION PERMIT.** The permit which, pursuant to this chapter, must be obtained before a person may obstruct a right-of-way, allowing the holder to hinder free and open passage over the specified portion of that right-of-way, for the duration specified therein.
+
+**OBSTRUCTION PERMIT FEE.** Money paid to the city by a permittee to cover the costs as provided in §1.07(D) of this chapter.
+
+**PATCH or PATCHING.**
+
+(1) A method of pavement replacement that is temporary in nature. A PATCH consists of:
+
+ (a) The compaction of the subbase and aggregate base; and
+
+ (b) The replacement, in kind, of the existing pavement for a minimum of two feet beyond the edges of the excavation in all directions.
+
+(2) A PATCH is considered full restoration only when the pavement is included in the city’s five-year project plan.
+
+**PAVEMENT.** Any type of improved surface that is within the public right-of-way and that is paved or otherwise constructed with bituminous, concrete, aggregate or gravel.
+
+**PERMIT.** The meaning given “right-of-way permit” in M.S. § 237.162, as it may be amended from time to time.
+
+**PERMITTEE.** Any person to whom a permit to excavate or obstruct a right-of-way has been granted by the city under this chapter.
+
+**PERSON.** An individual or entity subject to the laws and rules of the state, however organized, whether public or private, whether domestic or foreign, whether for profit or non-profit, and whether natural, corporate or political.
+
+**PROBATION.** The status of a person that has not complied with the conditions of this chapter.
+
+**PROBATIONARY PERIOD.** One year from the date that a person has been notified in writing that they have been put on probation.
+
+**PUBLIC RIGHT-OF-WAY.** The area on, below or above a public roadway, highway, street, cartway, bicycle lane and public sidewalk in which the city has an interest, including other dedicated rights-of-way for travel purposes and utility easements of the city. A RIGHT-OF-WAY does not include the airwaves above a right-of-way with regard to cellular or other non-wire telecommunications or broadcast service.
+
+**REGISTRANT.** Any person who:
+
+ (1) Has or seeks to have its equipment or facilities located in any right-of-way; or
+
+ (2) In any way occupies or uses, or seeks to occupy or use, the right-of-way or place its facilities or equipment in the right-of-way.
+
+**RESTORATION COST.** The amount of money paid to the city by a permittee to achieve the level of restoration according to Plates 1 to 13 of the state’s Public Utilities Commission Rules.
+
+**RESTORE or RESTORATION.** The process by which an excavated right-of-way and surrounding area, including pavement and foundation, is returned to the same condition and life expectancy that existed before excavation.
+
+**RIGHT-OF-WAY PERMIT.** Either the excavation permit or the obstruction permit, or both, depending on the context, required by this chapter.
+
+**RIGHT-OF-WAY USER.**
+
+(1) A telecommunications right-of-way user, as defined by M.S. § 237.162, subd. 4, as it may be amended from time to time; or
+
+(2) A person owning or controlling a facility in the right-of-way that is used or intended to be used for providing utility service, and who has a right under law, franchise or ordinance to use the public right-of-way.
+
+**SERVICE or UTILITY SERVICE.** Includes:
+
+ (1) Those services provided by a public utility, as defined in M.S. § 216B.02, subds. 4 and 6, as they may be amended from time to time;
+
+ (2) Services of a telecommunications right-of-way user, including transporting of voice or data information;
+
+ (3) Services of a cable communications system, as defined in M.S. Ch. 238, as it may be amended from time to time;
+
+ (4) Natural gas or electric energy or telecommunications services provided by the city;
+
+ (5) Services provided by a cooperative electric association organized under M.S. Ch. 308A, as it may be amended from time to time; and
+
+ (6) Water and sewer, including service laterals, steam, cooling or heating services.
+
+**SERVICE LATERAL.** An underground facility that is used to transmit, distribute or furnish gas, electricity, communications or water from a common source to an end-use customer. A SERVICE LATERAL is also an underground facility that is used in the removal of wastewater from a customer’s premises.
+
+**SUPPLEMENTARY APPLICATION.** An application made to excavate or obstruct more of the right-of-way than allowed in, or to extend, a permit that had already been issued.
+
+**TELECOMMUNICATION RIGHT-OF-WAY USER.** A person owning or controlling a facility in the right-of-way, or seeking to own or control a facility in the right-of-way, that is used or is intended to be used for transporting telecommunication or other voice or data information. For purposes of this chapter, a cable communication system defined and regulated under M.S. Ch. 238, as it may be amended from time to time, and telecommunication activities related to providing natural gas or electric energy services whether provided by a public utility, as defined in M.S. § 216B.02, as it may be amended from time to time, a municipality, a municipal gas or power agency organized under M.S. Ch. 453 and 453A, as they may be amended from time to time, or a cooperative electric association organized under M.S. Ch. 308A, as it may be amended from time to time, are not TELECOMMUNICATIONS RIGHT-OF-WAY USERS.
+**TEMPORARY SURFACE.** The compaction of subbase and aggregate base and replacement, in kind, of the existing pavement only to the edges of the excavation. It is temporary in nature, except when the replacement is of pavement included in the city’s two-year plan, in which case it is considered full restoration.
+
+**TRENCH.** An excavation in the pavement, with the excavation having a length equal to or greater than the width of the pavement.
+
+**TWO-YEAR PROJECT PLAN.** Shows projects adopted by the city for construction within the next two years.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/166 -->
+<a name="166"></a>
+
+## § 91.04 ADMINISTRATION.
+
+<sub>[us-mn-aitkin/code/166](#166)</sub>
+
+The Director is the principal city official responsible for the administration of the rights-of-way, right-of-way permits and the ordinances related thereto. The Director may delegate any or all of the duties hereunder.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/167 -->
+<a name="167"></a>
+
+## (A) General.
+
+<sub>[us-mn-aitkin/code/167](#167)</sub>
+
+(1) **Registration.** Each person who occupies, uses or seeks to occupy or use, the right-of-way, or place any equipment or facilities in or on the right-of-way, including persons with installation and maintenance responsibilities by lease, sublease or assignment, must register with the city. Registration will consist of providing application information.
+
+(2) **Registration prior to work.** No person may construct, install, repair, remove, relocate or perform any other work on, or use any facilities or any part thereof, in any right-of-way without first being registered with the city.
+
+(3) **Exceptions.** Nothing herein relieves a person from complying with the provisions of the M.S. Ch. 216D, Gopher One Call Law, as it may be amended from time to time.
+
+<!-- section us-mn-aitkin/code/168 -->
+<a name="168"></a>
+
+## (B) Registration information.
+
+<sub>[us-mn-aitkin/code/168](#168)</sub>
+
+(1) **Information required.** The information provided to the city at the time of registration shall include, but not be limited to:
+
+(a) Each registrant’s name, Gopher One Call registration certificate number, address and e-mail address if applicable, and telephone and facsimile numbers;
+
+(b) The name, address and e-mail address, if applicable, and telephone and facsimile numbers of a local representative. The local representative or designee shall be available at all times. Current information regarding how to contact the local representative in an emergency shall be provided at the time of registration and kept up to date;
+
+(c) A certificate of insurance or self-insurance:
+
+1. Verifying that an insurance policy has been issued to the registrant by an insurance company licensed to do business in the state or a form of self-insurance acceptable to the city;
+
+2. Verifying that the registrant is insured against claims for personal injury, including death, as well as claims for property damage arising out of the:
+
+a. Use and occupancy of the right-of-way by the registrant, its officers, agents, employees and permittees; and
+
+b. Placement and use of facilities and equipment in the right-of-way by the registrant, its officers, agents, employees and permittees, including, but not limited to, protection against liability arising from completed operations, damage of underground facilities and collapse of property.
+
+3. Naming the city as an additional insured as to whom the coverages required herein are in force and applicable and for whom defense will be provided as to all coverages;
+
+4. Requiring that the city be notified 30 days in advance of cancellation of the policy or material modification of a coverage term; and
+
+5. Indicating comprehensive liability coverage, automobile liability coverage, worker’s compensation and umbrella coverage established by the city in amounts sufficient to protect the city and the public and to carry out the purposes and policies of this chapter.
+
+(d) The city may require a copy of the actual insurance policies;
+
+(e) If the person is a corporation, a copy of the certificate required to be filed under M.S. § 300.06, as it may be amended from time to time, as recorded and certified to by the Secretary of State; and
+
+(f) A copy of the person’s order granting a certificate of authority from the state’s Public Utilities Commission or other applicable state or federal agency, where the person is lawfully required to have the certificate from the Commission or other state or federal agency.
+
+(2) **Notice of changes.** The registrant shall keep all of the information listed above current at all times by providing to the city information as to changes within 15 days following the date on which the registrant has knowledge of any change.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/169 -->
+<a name="169"></a>
+
+## (A) Operations.
+
+<sub>[us-mn-aitkin/code/169](#169)</sub>
+
+(1) Each registrant shall, at the time of registration and by December 1 of each year, file a construction and major maintenance plan for underground facilities with the city. The plan shall be submitted using a format designated by the city and shall contain the information determined by the city to be necessary to facilitate the coordination and reduction in the frequency of excavations and obstructions of rights-of-way.
+(2) The plan shall include, but not be limited to, the following information:
+
+(a) The locations and the estimated beginning and ending dates of all projects to be commenced during the next calendar year (in this section, a “next-year project”); and
+
+(b) To the extent known, the tentative locations and estimated beginning and ending dates for all projects contemplated for the five years following the next calendar year (in this section, a “five-year project”).
+
+(3) The term “project” in this section shall include both next-year projects and five-year projects.
+
+(4) By January 1 of each year, the city will have available for inspection in the city’s office a composite list of all projects of which the city has been informed of the annual plans. All registrants are responsible for keeping themselves informed of the current status of this list.
+
+(5) Thereafter, by February 1, each registrant may change any project in its list of next-year projects, and must notify the city and all other registrants of all changes in the list. Notwithstanding the foregoing, a registrant may at any time join in a next-year project of another registrant listed by the other registrant.
+
+(B) Additional next-year projects. Notwithstanding the foregoing, the city will not deny an application for a right-of-way permit for failure to include a project in a plan submitted to the city if the registrant has used commercially reasonable efforts to anticipate and plan for the project.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/170 -->
+<a name="170"></a>
+
+## (A) Permit requirement.
+
+<sub>[us-mn-aitkin/code/170](#170)</sub>
+
+(1) Permit required. Except as otherwise provided in this chapter, no person may obstruct or excavate any right-of-way without first having obtained the appropriate right-of-way permit from the city to do so.
+
+(a) Excavation permit. An excavation permit is required by a registrant to excavate that part of the right-of-way described in the permit and to hinder free and open passage over the specified portion of the right-of-way by placing facilities described therein, to the extent and for the duration specified therein.
+
+(b) Obstruction permit. An obstruction permit is required by a registrant to hinder free and open passage over the specified portion of right-of-way by placing equipment described therein on the right-of-way, to the extent and for the duration specified therein. An obstruction permit is not required if a person already possesses a valid excavation permit for the same project.
+
+(2) Permit extensions. No person may excavate or obstruct the right-of-way beyond the date or dates specified in the permit unless:
+
+(a) The person makes a supplementary application for another right-of-way permit before the expiration of the initial permit; and
+
+(b) A new permit or permit extension is granted.
+
+(3) Delay penalty. In accordance with Minn. Rules part 7819.1000 subpart 3, and notwithstanding division (A)(2) above, the city shall establish and impose a delay penalty for unreasonable delays in right-of-way excavation, obstruction, patching or restoration. The delay penalty shall be established from time to time by City Council resolution.
+
+(4) Permit display. Permits issued under this chapter shall be conspicuously displayed or otherwise available at all times at the indicated work site and shall be available for inspection by the city.
+
+<!-- section us-mn-aitkin/code/171 -->
+<a name="171"></a>
+
+## (B) Permit applications.
+
+<sub>[us-mn-aitkin/code/171](#171)</sub>
+
+Application for a permit is made to the city. Right-of-way permit applications shall contain, and will be considered complete only upon compliance with the requirements of the following provisions:
+
+(1) Registration with the city pursuant to this chapter;
+
+(2) Submission of a completed permit application form, including all required attachments, and scaled drawings showing the location and area of the proposed project and the location of all known existing and proposed facilities;
+
+(3) Payment of money due the city for:
+
+(a) Permit fees, estimated restoration costs and other management costs;
+
+(b) Prior obstructions or excavations;
+
+(c) Any undisputed loss, damage or expense suffered by the city because of applicant’s prior excavations or obstructions of the rights-of-way or any emergency actions taken by the city; and
+
+(d) Franchise fees or other charges, if applicable.
+
+(4) Payment of disputed amounts due the city by posting security or depositing in an escrow account an amount equal to at least 110% of the amount owing; and
+
+(5) Posting an additional or larger construction performance bond for additional facilities when applicant requests an excavation permit to install additional facilities and the city deems the existing construction performance bond inadequate under applicable standards.
+
+<!-- section us-mn-aitkin/code/172 -->
+<a name="172"></a>
+
+## (C) Issuance of permit; conditions.
+
+<sub>[us-mn-aitkin/code/172](#172)</sub>
+
+(1) Permit issuance. If the applicant has satisfied the requirements of this chapter, the city shall issue a permit.
+
+(2) Conditions. The city may impose reasonable conditions upon the issuance of the permit and the performance of the applicant thereunder to protect the health, safety and welfare or when necessary to protect the right-of-way and its current use.
+
+<!-- section us-mn-aitkin/code/173 -->
+<a name="173"></a>
+
+## (D) Permit fees.
+
+<sub>[us-mn-aitkin/code/173](#173)</sub>
+
+(1) Excavation permit fee. The city shall establish an excavation permit fee in an amount sufficient to recover the following costs:
+(a) The city’s management costs; and
+
+(b) Degradation costs, if applicable.
+
+(2) Obstruction permit fee. The city shall establish the obstruction permit fee which shall be in an amount sufficient to recover the city management costs.
+
+(3) Payment of permit fees.
+
+(a) No excavation permit or obstruction permit shall be issued without payment of excavation or obstruction permit fees.
+
+(b) The city may allow applicant to pay the fees within 30 days of billing.
+
+(4) Non-refundable. Permit fees that were paid for a permit that the city has revoked for a breach as stated in §91.17 of this chapter are not refundable.
+
+(5) Application to franchises. Unless otherwise agreed to in a franchise, management costs may be charged separately from and in addition to the franchise fees imposed on a right-of-way user in the franchise.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/174 -->
+<a name="174"></a>
+
+## § 91.08 PATCHING AND RESTORATION.
+
+<sub>[us-mn-aitkin/code/174](#174)</sub>
+
+(A) Timing. The work to be done under the excavation permit, and the patching and restoration of the right-of-way as required herein, must be completed within the dates specified in the permit.
+
+(B) Patch and restoration. The permittee shall patch his, her or its own work. The city may choose either to have the permittee restore the right-of-way or to restore the right-of-way itself.
+
+(1) City restoration. If the city restores the right-of-way, the permittee shall pay the costs thereof within 30 days of billing. If, within one year following the restoration, the pavement settles due to the permittee’s improper backfilling, the permittee shall pay to the city, within 30 days of billing, all costs associated with correcting the defective work.
+
+(2) Permittee restoration. If the permittee restores the right-of-way itself, he, she or it shall at the time of application for an excavation permit post a construction performance bond in accordance with the provisions of Minn. Rules part 7819.3000.
+
+(C) Standards. The permittee shall perform excavation, backfilling, patching and restoration according to the standards and with the materials specified by the city and shall comply with Minn. Rules part 7819.1100.
+
+(D) Duty to correct defects. The permittee shall correct defects in patching or restoration performed by the permittee or his, her or its agents. The permittee, upon notification from the city, shall correct all restoration work to the extent necessary, using the method required by the city. The work shall be completed within five calendar days of the receipt of the notice from the city.
+
+(E) Failure to restore. If the permittee fails to restore the right-of-way in the manner and to the condition required by the city, or fails to satisfactorily and timely complete all restoration required by the city, the city, at its option, may do the work. In that event, the permittee shall pay to the city, within 30 days of billing, the cost of restoring the right-of-way. If the permittee fails to pay as required, the city may exercise its rights under the construction performance bond.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/175 -->
+<a name="175"></a>
+
+## § 91.09 JOINT APPLICATIONS.
+
+<sub>[us-mn-aitkin/code/175](#175)</sub>
+
+(A) Registrants may jointly apply for permits to excavate or obstruct the right-of-way at the same place and time.
+
+(B) Registrants who join in a scheduled obstruction or excavation performed by the city, whether or not it is a joint application by two or more registrants or a single application, are required to apply for a permit.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/176 -->
+<a name="176"></a>
+
+## § 91.10 SUPPLEMENTARY APPLICATIONS.
+
+<sub>[us-mn-aitkin/code/176](#176)</sub>
+
+(A) Limitation on area. A right-of-way permit is valid only for the area of the right-of-way specified in the permit. No permittee may do any work outside the area specified in the permit, except as provided herein. Any permittee which determines that an area greater than that specified in the permit must be obstructed or excavated must before working in that greater area:
+
+(1) Make application for a permit extension and pay any additional fees required thereby; and
+
+(2) Be granted a new permit or permit extension.
+
+(B) Limitation on dates. A right-of-way permit is valid only for the dates specified in the permit. No permittee may begin its work before the permit start date or, except as provided herein, continue working after the end date. If a permittee does not finish the work by the permit end date, it must apply for a new permit for the additional time it needs, and receive the new permit or an extension of the old permit before working after the end date of the previous permit. This supplementary application must be submitted before the permit end date.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/177 -->
+<a name="177"></a>
+
+## § 91.11 OTHER OBLIGATIONS.
+
+<sub>[us-mn-aitkin/code/177](#177)</sub>
+
+(A) Compliance with other laws. Obtaining a right-of-way permit does not relieve the permittee of its duty to obtain all other necessary permits, licenses and authority and to pay all fees required by the city or other applicable rule, law or regulation. A permittee shall comply with all requirements of local, state and federal laws, including, but not limited to, M.S. §§ 216D.01 through 216D.09 (Gopher One Call Excavation Notice System), as they may be amended from time to time, and Minn. Rules Ch. 7560. A permittee shall perform all work in conformance with all applicable codes and established rules and regulations, and is responsible for all work done in the right-of-way pursuant to its permit, regardless of who does the work.
+(B) Prohibited work. Except in an emergency, and only with the approval of the Director, no right-of-way obstruction or excavation may be done when seasonally prohibited or when conditions are unreasonable for the work or between the period of October 1 to May 1 each year.
+
+(C) Interference with right-of-way.
+
+(1) A permittee shall not so obstruct a right-of-way that the natural free and clear passage of water through the gutters or other waterways shall be interfered with. Private vehicles of those doing work in the right-of-way may not be parked within or next to a permit area, unless parked in conformance with city parking regulations.
+
+(2) The loading or unloading of trucks must be done solely within the defined permit area unless specifically authorized by the permit.
+
+(D) Trenchless excavation. As a condition of all applicable permits, permittees employing trenchless excavation methods, including, but not limited to, horizontal directional drilling, shall follow all requirements set forth in M.S. Ch. 216D, as it may be amended from time to time, and Minn. Rules Ch. 7560, and shall require potholing or open cutting over existing underground utilities before excavating, as determined by the Director.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/178 -->
+<a name="178"></a>
+
+## § 91.12 PERMIT DENIAL.
+
+<sub>[us-mn-aitkin/code/178](#178)</sub>
+
+The city may deny a permit for failure to meet the requirements and conditions of this chapter or if the city determines that the denial is necessary to protect the health, safety and welfare or when necessary to protect the right-of-way and its current use.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/179 -->
+<a name="179"></a>
+
+## § 91.13 INSTALLATION REQUIREMENTS.
+
+<sub>[us-mn-aitkin/code/179](#179)</sub>
+
+The excavation, backfilling, patching and restoration, and all other work performed in the right-of-way shall be done in conformance with Minn. Rules parts 7819.1100 and 7819.5000 and other applicable local requirements, in so far as they are not inconsistent with the M.S. §§ 237.162 and 237.163, as they may be amended from time to time. Installation of service laterals shall be performed in accordance with Minn. Rules Ch. 7560 and these ordinances. Service lateral installation is further subject to those requirements and conditions set forth by the city in the applicable permits and/or agreements referenced in § 91.18 of this chapter. Any ferncos and any connection to main sewers must be completely encased with concrete.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/180 -->
+<a name="180"></a>
+
+## § 91.14 INSPECTION.
+
+<sub>[us-mn-aitkin/code/180](#180)</sub>
+
+(A) Notice of completion. When the work under any permit hereunder is completed, the permittee shall furnish a completion certificate in accordance with Minn. Rules part 7819.1300.
+
+(B) Site inspection. The permittee shall make the work-site available to the city and to all others as authorized by law for inspection at all reasonable times during the execution of and upon completion of the work.
+
+(C) Authority of Director.
+
+(1) At the time of inspection, the Director may order the immediate cessation of any work which poses a serious threat to the life, health, safety or well-being of the public.
+
+(2) The Director may issue an order to the permittee for any work which does not conform to the terms of the permit or other applicable standards, conditions or codes. The order shall state that failure to correct the violation will be cause for revocation of the permit. Within ten days after issuance of the order, the permittee shall present proof to the Director that the violation has been corrected. If the proof has not been presented within the required time, the Director may revoke the permit pursuant to § 91.17 of this chapter.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/181 -->
+<a name="181"></a>
+
+## § 91.15 WORK DONE WITHOUT PERMIT.
+
+<sub>[us-mn-aitkin/code/181](#181)</sub>
+
+(A) Emergency situations.
+
+(1) Each registrant shall immediately notify the Director of any event regarding its facilities which it considers to be an emergency. The registrant may proceed to take whatever actions are necessary to respond to the emergency. Excavators’ notification to Gopher State One Call regarding an emergency situation does not fulfill this requirement. Within two business days after the occurrence of the emergency, the registrant shall apply for the necessary permits, pay the fees associated therewith, and fulfill the rest of the requirements necessary to bring itself into compliance with this chapter for the actions it took in response to the emergency.
+
+(2) If the city becomes aware of an emergency regarding a registrant’s facilities, the city will attempt to contact the local representative of each registrant affected, or potentially affected, by the emergency. In any event, the city may take whatever action it deems necessary to respond to the emergency, the cost of which shall be borne by the registrant whose facilities occasioned the emergency.
+
+(B) Non-emergency situations. Except in an emergency, any person who, without first having obtained the necessary permit, obstructs or excavates a right-of-way must subsequently obtain a permit, and as a penalty pay double the normal fee for the permit, pay double all the other fees required by the city, deposit with the city the fees necessary to correct any damage to the right-of-way and comply with all of the requirements of this chapter.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/182 -->
+<a name="182"></a>
+
+## § 91.16 SUPPLEMENTARY NOTIFICATION.
+
+<sub>[us-mn-aitkin/code/182](#182)</sub>
+
+If the obstruction or excavation of the right-of-way begins later or ends sooner than the date given on the permit, the permittee shall notify the city of the accurate information as soon as this information is known.
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/183 -->
+<a name="183"></a>
+
+## § 91.17 REVOCATION OF PERMIT.
+
+<sub>[us-mn-aitkin/code/183](#183)</sub>
+
+(A) *Substantial breach.* The city reserves its right, as provided herein, to revoke any right-of-way permit, without a fee refund, if there is a substantial breach of the terms and conditions of any statute, ordinance, rule or regulation, or any material condition of the permit. A substantial breach by permittee shall include, but shall not be limited to, the following:
+
+(1) The violation of any material provision of the right-of-way permit;
+
+(2) An evasion or attempt to evade any material provision of the right-of-way permit, or the perpetration or attempt to perpetrate any fraud or deceit upon the city or its citizens;
+
+(3) Any material misrepresentation of fact in the application for a right-of-way permit;
+
+(4) The failure to complete the work in the permitted time; or
+
+(5) The failure to correct, in a timely manner, work that does not conform to a condition indicated on an order issued pursuant to § 91.14 of this chapter.
+
+(B) *Written notice of breach.* If the city determines that the permittee has committed a substantial breach of a term or condition of any statute, ordinance, rule, regulation or any condition of the permit, the city shall make a written demand upon the permittee to remedy the violation. The demand shall state that continued violations may be cause for revocation of the permit. A substantial breach, as stated above, will allow the city, at its discretion, to place additional or revised conditions on the permit to mitigate and remedy the breach.
+
+(C) *Response to notice of breach.* Within 24 hours of receiving notification of the breach, the permittee shall provide the city with a plan, acceptable to the city, that will cure the breach. The permittee’s failure to so contact the city, or permittee’s failure to timely submit an acceptable plan, or the permittee’s failure to reasonably implement the approved plan, shall be cause for immediate revocation of the permit. Further, the permittee’s failure to so contact the city, or the permittee’s failure to submit an acceptable plan, or the permittee’s failure to reasonably implement the approved plan, shall automatically place the permittee on probation for one full year.
+
+(D) *Cause for probation.* From time to time, the city may establish a list of conditions of the permit, which if breached will automatically place the permittee on probation for one full year, such as, but not limited to, working out of the allotted time period or working on right-of-way grossly outside of the permit authorization.
+
+(E) *Automatic revocation.* If a permittee, while on probation, commits a breach as outlined above, the permittee’s permit will automatically be revoked and the permittee will not be allowed further permits for one full year, except for emergency repairs.
+
+(F) *Reimbursement of city costs.* If a permit is revoked, the permittee shall also reimburse the city for the city’s reasonable costs, including restoration costs and the costs of collection and reasonable attorneys’ fees incurred in connection with the revocation.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/184 -->
+<a name="184"></a>
+
+## § 91.18 MAPPING DATA.
+
+<sub>[us-mn-aitkin/code/184](#184)</sub>
+
+(A) *Information required.* Each registrant and permittee shall provide mapping information required by the city in accordance with Minn. Rules parts 7819.4000 and 7819.4100. Within 90 days following completion of any work pursuant to a permit, the permittee shall provide the Director accurate maps and drawings certifying the “as-built” location of all equipment installed, owned and maintained by the permittee. The maps and drawings shall include the horizontal and vertical location of all facilities and equipment and shall be provided consistent with the city’s electronic mapping system, when practical or as a condition imposed by the Director. Failure to provide maps and drawings pursuant to this division (A) shall be grounds for revoking the permit holder’s registration.
+
+(B) *Service laterals.*
+
+(1) (a) All permits issued for the installation or repair of service laterals, other than minor repairs as defined in Minn. Rules part 7560.0150, subpart 2, shall require the permittee’s use of appropriate means of establishing the horizontal locations of installed service laterals, and the service lateral vertical locations in those cases where the Director reasonably requires it. Permittees or their subcontractors shall submit to the Director evidence satisfactory to the Director of the installed service lateral locations. Compliance with this division (B) and with applicable Gopher State One Call Law and Minnesota Rules governing service laterals installed after 12-31-2005, shall be a condition of any city approval necessary for:
+
+1. Payments to contractors working on a public improvement project including those under M.S. Ch. 429, as it may be amended from time to time; and
+
+2. City approval of performance under development agreements or other subdivision or site plan approval under M.S. Ch. 462, as it may be amended from time to time.
+
+(b) The Director shall reasonably determine the appropriate method of providing the information to the city. Failure to provide prompt and accurate information on the service laterals installed may result in the revocation of the permit issued for the work or for future permits to the offending permittee or its subcontractors.
+
+(2) Mapping and installation of locating wire on any service for sewer, storm sewer, water or electric shall also be done by the city department responsible for the utility. Service must be kept uncovered until the city has completed this and approved backfilling to proceed. Any service covered without approval shall be uncovered at the permittee’s expense. Appropriate city department must be notified a minimum of 48 hours before any excavation begins, not counting weekends or holidays. For any inspections or mapping needed during non-business hours, the permittee shall pay the city applicable overtime rates.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/185 -->
+<a name="185"></a>
+
+## § 91.19 LOCATION, RELOCATION OF FACILITIES.
+
+<sub>[us-mn-aitkin/code/185](#185)</sub>
+
+(A) (1) *General.* Placement, location and relocation of facilities must comply with the Act, with other applicable law, and with Minn. Rules parts 7819.3100, 7819.5000 and 7819.5100, to the extent the rules do not limit authority otherwise available to cities.
+(2) Corridors.
+
+(a) The city may assign specific area within the right-of-way, or any particular segment thereof as may be necessary, for each type of facilities that is or, pursuant to current technology, the city expects will someday be located within the right-of-way. All excavation, obstruction or other permits issued by the city involving the installation or replacement of facilities shall designate the proper corridor for the facilities at issue.
+
+(b) Any registrant who has facilities in the right-of-way in a position at variance with the corridors established by the city shall, no later than at the time of the next reconstruction or excavation of the area where the facilities are located, move the facilities to the assigned position within the right-of-way, unless this requirement is waived by the city for good cause shown, upon consideration of such factors as the remaining economic life of the facilities, public safety, customer service needs and hardship to the registrant.
+
+(3) Nuisance. One year after the passage of this chapter, any facilities found in a right-of-way that have not been registered shall be deemed to be a nuisance. The city may exercise any remedies or rights it has at law or in equity, including, but not limited to, abating the nuisance or taking possession of the facilities and restoring the right-of-way to a useable condition.
+
+(4) Limitation of space. To protect health, safety and welfare or when necessary to protect the right-of-way and its current use, the city shall have the power to prohibit or limit the placement of new or additional facilities within the right-of-way. In making the decisions, the city shall strive to the extent possible to accommodate all existing and potential users of the right-of-way, but shall be guided primarily by considerations of the public interest, the public’s needs for the particular utility service, the condition of the right-of-way, the time of year with respect to essential utilities, the protection of existing facilities in the right-of-way and future city plans for public improvements and development projects which have been determined to be in the public interest.
+
+(B) All registrants, permittees, property owners, contractors or others performing work in the city’s right-of-way areas will comply with the requirements of M.S. §§ 216D.01 through 216D.09, as they may be amended from time to time (One Call Excavation Notice System). Any registrant whose facilities are less than 20 inches below a concrete or asphalt surface shall notify and work closely with the excavation contractor to establish the exact location of its facilities and the best procedure for excavation.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/186 -->
+<a name="186"></a>
+
+## § 91.20 DAMAGE TO OTHER FACILITIES.
+
+<sub>[us-mn-aitkin/code/186](#186)</sub>
+
+(A) When the city does work in the right-of-way and finds it necessary to maintain, support or move a registrant’s facilities to protect it, the city shall notify the local representative as early as is reasonably possible. The costs associated therewith will be billed to that registrant and must be paid within 30 days from the date of billing.
+
+(B) (1) Each registrant shall be responsible for the cost of repairing any facilities in the right-of-way which it or its facilities damage.
+
+(2) Each registrant shall be responsible for the cost of repairing any damage to the facilities of another registrant caused during the city’s response to an emergency occasioned by that registrant’s facilities.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/187 -->
+<a name="187"></a>
+
+## § 91.21 RIGHT-OF-WAY VACATION.
+
+<sub>[us-mn-aitkin/code/187](#187)</sub>
+
+If the city vacates a right-of-way which contains the facilities of a registrant, the registrant’s rights in the vacated right-of-way are governed by Minn. Rules part 7819.3200.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/188 -->
+<a name="188"></a>
+
+## § 91.22 INDEMNIFICATION AND LIABILITY.
+
+<sub>[us-mn-aitkin/code/188](#188)</sub>
+
+By registering with the city, or by accepting a permit under this chapter, a registrant or permittee agrees to defend and indemnify the city in accordance with the provisions of Minn. Rules part 7819.1250.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/189 -->
+<a name="189"></a>
+
+## § 91.23 ABANDONED AND UNUSABLE FACILITIES.
+
+<sub>[us-mn-aitkin/code/189](#189)</sub>
+
+(A) Discontinued operations. A registrant who has determined to discontinue all or a portion of its operations in the city must provide information satisfactory to the city that the registrant’s obligations for its facilities in the right-of-way under this chapter have been lawfully assumed by another registrant.
+
+(B) Removal. Any registrant who has abandoned facilities in any right-of-way shall remove it from that right-of-way if required in conjunction with other right-of-way repair, excavation or construction, unless this requirement is waived by the city.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/190 -->
+<a name="190"></a>
+
+## § 91.24 APPEAL.
+
+<sub>[us-mn-aitkin/code/190](#190)</sub>
+
+(A) A right-of-way user, as follows, may have the denial, revocation, fee imposition, or decision reviewed, upon written request, by the City Council:
+
+(1) Has been denied registration;
+
+(2) Has been denied a permit;
+
+(3) Has had a permit revoked;
+
+(4) Believes that the fees imposed are not in conformity with M.S. § 237.163, subd. 6, as it may be amended from time to time; or
+
+(5) Disputes a determination of the Director regarding §91.18 of this chapter.
+
+(B) The City Council shall act on a timely written request at its next regularly scheduled meeting. A decision by the City Council affirming the denial, revocation, fee imposition or decision will be in writing and supported by written findings establishing the
+reasonableness of the decision.
+
+(Ord. 321, passed 11-6-2006)
+
+<!-- section us-mn-aitkin/code/191 -->
+<a name="191"></a>
+
+## § 91.25 RESERVATION OF REGULATORY AND POLICE POWERS.
+
+<sub>[us-mn-aitkin/code/191](#191)</sub>
+
+A permittee’s rights are subject to the regulatory and police powers of the city to adopt and enforce general ordinances necessary to protect the health, safety and welfare of the public.
+
+(Ord. 321, passed 11-6-2006)

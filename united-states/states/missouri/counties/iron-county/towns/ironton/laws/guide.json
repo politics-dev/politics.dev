@@ -1,0 +1,843 @@
+{
+ "us-mo-ironton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 398,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "100",
+    "file": "100-general-provisions.md",
+    "label": "Chapter 100. General provisions",
+    "name": "General provisions",
+    "about": "Incorporation, city seal, notice rules, computation of time, general penalty, alternative sentencing",
+    "first": 4,
+    "last": 19,
+    "sections": 13
+   },
+   {
+    "key": "105",
+    "file": "105-elections.md",
+    "label": "Chapter 105. Elections",
+    "name": "Elections",
+    "about": "Declaration of candidacy and notices of elections",
+    "first": 20,
+    "last": 26,
+    "sections": 4
+   },
+   {
+    "key": "110",
+    "file": "110-mayor-and-board-powers.md",
+    "label": "Chapter 110. Mayor and board powers",
+    "name": "Mayor and board powers",
+    "about": "Mayor's powers, witness subpoenas, enforcing laws, remitting fines, pardons, communications",
+    "first": 27,
+    "last": 35,
+    "sections": 8
+   },
+   {
+    "key": "115",
+    "file": "115-city-officers.md",
+    "label": "Chapter 115. City officers",
+    "name": "City officers",
+    "about": "Officer oaths, bonds, salaries, fees, vacancies, duties",
+    "first": 36,
+    "last": 43,
+    "sections": 8
+   },
+   {
+    "key": "120",
+    "file": "120-open-meetings-and-records.md",
+    "label": "Chapter 120. Open meetings and records",
+    "name": "Open meetings and records",
+    "about": "Public meeting notices, closed meetings, public records requests, police records, fees",
+    "first": 47,
+    "last": 71,
+    "sections": 22
+   },
+   {
+    "key": "130",
+    "file": "130-tax-incentives-and-bidding.md",
+    "label": "Chapter 130. Tax incentives and bidding",
+    "name": "Tax incentives and bidding",
+    "about": "Sales tax holiday, use tax, TIF commission, bid proposals, project screening",
+    "first": 72,
+    "last": 85,
+    "sections": 13
+   },
+   {
+    "key": "150",
+    "file": "150-consultant-fees.md",
+    "label": "Chapter 150. Consultant fees",
+    "name": "Consultant fees",
+    "about": "Compensation, contingent fee ban, waivers",
+    "first": 86,
+    "last": 98,
+    "sections": 8
+   },
+   {
+    "key": "205",
+    "file": "205-dangerous-wild-animals.md",
+    "label": "Chapter 205. Dangerous wild animals",
+    "name": "Dangerous wild animals",
+    "about": "Ban on keeping lions, tigers, bears, wolves, poisonous reptiles, non-human primates",
+    "first": 99,
+    "last": 101,
+    "sections": 3
+   },
+   {
+    "key": "210",
+    "file": "210-public-offenses-1.md",
+    "label": "Chapter 210. Public offenses (part 1 of 2)",
+    "name": "Public offenses",
+    "about": "Harassment, stalking, kidnapping, resisting arrest, rioting, weapons transfers, trespassing",
+    "part": 1,
+    "parts": 2,
+    "first": 114,
+    "last": 146,
+    "sections": 31
+   },
+   {
+    "key": "210",
+    "file": "210-public-offenses-2.md",
+    "label": "Chapter 210. Public offenses (part 2 of 2)",
+    "name": "Public offenses",
+    "about": "Theft, fraud, Halloween rules, public urination, tobacco sales to minors, solvent misuse",
+    "part": 2,
+    "parts": 2,
+    "first": 147,
+    "last": 180,
+    "sections": 28
+   },
+   {
+    "key": "215",
+    "file": "215-general-penalties.md",
+    "label": "Chapter 215. General penalties",
+    "name": "General penalties",
+    "about": "General penalties for code violations, fines, jail, daily violations",
+    "first": 181,
+    "last": 183,
+    "sections": 3
+   },
+   {
+    "key": "217",
+    "file": "217-abandoned-vehicles-and-towing.md",
+    "label": "Chapter 217. Abandoned vehicles and towing",
+    "name": "Abandoned vehicles and towing",
+    "about": "Inoperable vehicle storage, public safety hazards, towing abandoned property on private land",
+    "first": 184,
+    "last": 188,
+    "sections": 4
+   },
+   {
+    "key": "220",
+    "file": "220-discrimination-rules.md",
+    "label": "Chapter 220. Discrimination rules",
+    "name": "Discrimination rules",
+    "about": "Housing and lending discrimination, public accommodations, complaints, investigations, time limits",
+    "first": 189,
+    "last": 197,
+    "sections": 8
+   },
+   {
+    "key": "225",
+    "file": "225.md",
+    "label": "Chapter 225",
+    "name": "",
+    "about": "Department establishment, organization, functions, director, scope, mutual aid agreements",
+    "first": 201,
+    "last": 208,
+    "sections": 8
+   },
+   {
+    "key": "230",
+    "file": "230.md",
+    "label": "Chapter 230",
+    "name": "",
+    "about": "Rules and regulations, prohibited practices, trees and shrubs",
+    "first": 209,
+    "last": 216,
+    "sections": 8
+   },
+   {
+    "key": "310",
+    "file": "310-traffic-rules.md",
+    "label": "Chapter 310. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Coasters and skates, emergency vehicle sirens, accident reports, driver duties",
+    "first": 217,
+    "last": 224,
+    "sections": 8
+   },
+   {
+    "key": "315",
+    "file": "315-traffic-rules.md",
+    "label": "Chapter 315. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Traffic signal legends, crosswalks, traffic lanes, play streets, unauthorized signs",
+    "first": 225,
+    "last": 236,
+    "sections": 12
+   },
+   {
+    "key": "320",
+    "file": "320-traffic-rules.md",
+    "label": "Chapter 320. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Speed limits, slow speed rules, speed signals, special roadway speeds",
+    "first": 238,
+    "last": 243,
+    "sections": 6
+   },
+   {
+    "key": "330",
+    "file": "330-traffic-rules.md",
+    "label": "Chapter 330. Traffic rules",
+    "name": "Traffic rules",
+    "about": "One-way streets and alleys, restricted movement on streets",
+    "first": 245,
+    "last": 248,
+    "sections": 4
+   },
+   {
+    "key": "335",
+    "file": "335-traffic-rules.md",
+    "label": "Chapter 335. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Stop and yield intersections, alley exits, railroad signals, stopping when traffic is blocked",
+    "first": 249,
+    "last": 254,
+    "sections": 6
+   },
+   {
+    "key": "340",
+    "file": "340-traffic-rules.md",
+    "label": "Chapter 340. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Driving rules, school bus stops, texting ban, fire hoses, alcohol tests",
+    "first": 255,
+    "last": 268,
+    "sections": 13
+   },
+   {
+    "key": "350",
+    "file": "350-parking-rules.md",
+    "label": "Chapter 350. Parking rules",
+    "name": "Parking rules",
+    "about": "Curb parking, angle parking signs, loading at curb, lamps on parked vehicles",
+    "first": 271,
+    "last": 276,
+    "sections": 6
+   },
+   {
+    "key": "355",
+    "file": "355-parking-rules.md",
+    "label": "Chapter 355. Parking rules",
+    "name": "Parking rules",
+    "about": "Parking near schools, alleys, narrow streets, obstructing traffic, banned purposes",
+    "first": 277,
+    "last": 282,
+    "sections": 6
+   },
+   {
+    "key": "360",
+    "file": "360-parking-rules.md",
+    "label": "Chapter 360. Parking rules",
+    "name": "Parking rules",
+    "about": "Bus and taxi stopping, parking and stand rules",
+    "first": 283,
+    "last": 285,
+    "sections": 3
+   },
+   {
+    "key": "365",
+    "file": "365-parking-rules.md",
+    "label": "Chapter 365. Parking rules",
+    "name": "Parking rules",
+    "about": "Parking signs, commercial vehicles on certain streets, commercial vehicle rules",
+    "first": 286,
+    "last": 290,
+    "sections": 4
+   },
+   {
+    "key": "370",
+    "file": "370-vehicle-equipment-and-lights.md",
+    "label": "Chapter 370. Vehicle equipment and lights",
+    "name": "Vehicle equipment and lights",
+    "about": "Headlamps, lamp limits, seat belts, child restraints, helmets, studded tires, loads",
+    "first": 291,
+    "last": 309,
+    "sections": 19
+   },
+   {
+    "key": "375",
+    "file": "375-bicycles-and-motorized-bicycles.md",
+    "label": "Chapter 375. Bicycles and motorized bicycles",
+    "name": "Bicycles and motorized bicycles",
+    "about": "Riding to the right, shoulder riding, hand signals, motorized bicycle licenses, equipment",
+    "first": 310,
+    "last": 321,
+    "sections": 8
+   },
+   {
+    "key": "380",
+    "file": "380-vehicle-licenses-and-titles.md",
+    "label": "Chapter 380. Vehicle licenses and titles",
+    "name": "Vehicle licenses and titles",
+    "about": "Certificates of ownership, title transfers, plate removal, dealer sales, license exemptions",
+    "first": 322,
+    "last": 331,
+    "sections": 10
+   },
+   {
+    "key": "385",
+    "file": "385-traffic-rules.md",
+    "label": "Chapter 385. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Speed limits, U-turns, one-way streets, abandoned property sales, maximum charges",
+    "first": 332,
+    "last": 340,
+    "sections": 9
+   },
+   {
+    "key": "402",
+    "file": "402.md",
+    "label": "Chapter 402",
+    "name": "",
+    "about": "Violations and penalties, residential density, notes",
+    "first": 341,
+    "last": 354,
+    "sections": 7
+   },
+   {
+    "key": "405",
+    "file": "405-public-utilities-and-street-lighting.md",
+    "label": "Chapter 405. Public utilities and street lighting",
+    "name": "Public utilities and street lighting",
+    "about": "Public utility service provisions and street lighting",
+    "first": 355,
+    "last": 374,
+    "sections": 18
+   },
+   {
+    "key": "415",
+    "file": "415.md",
+    "label": "Chapter 415",
+    "name": "",
+    "about": "Laundry facilities, service buildings, relocation policy, water heater replacement, dishwashers",
+    "first": 375,
+    "last": 381,
+    "sections": 6
+   },
+   {
+    "key": "500",
+    "file": "500-building-permits.md",
+    "label": "Chapter 500. Building permits",
+    "name": "Building permits",
+    "about": "Building permit requirements, penalties, construction articles",
+    "first": 382,
+    "last": 391,
+    "sections": 10
+   },
+   {
+    "key": "505",
+    "file": "505-dangerous-buildings.md",
+    "label": "Chapter 505. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Nuisance declaration, repair or demolition standards, inspector duties, insurance proceeds",
+    "first": 392,
+    "last": 404,
+    "sections": 11
+   },
+   {
+    "key": "510",
+    "file": "510-flammable-liquids-and-tanks.md",
+    "label": "Chapter 510. Flammable liquids and tanks",
+    "name": "Flammable liquids and tanks",
+    "about": "Piping, valves and fittings, flammable liquid tanks inside buildings",
+    "first": 405,
+    "last": 420,
+    "sections": 12
+   },
+   {
+    "key": "520",
+    "file": "520-owner-and-occupant-duties.md",
+    "label": "Chapter 520. Owner and occupant duties",
+    "name": "Owner and occupant duties",
+    "about": "Owner and occupant responsibilities, quarrying and blasting rules",
+    "first": 421,
+    "last": 424,
+    "sections": 4
+   },
+   {
+    "key": "600",
+    "file": "600-liquor-licenses.md",
+    "label": "Chapter 600. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Sale-by-the-drink rules, license classes, package sales, temporary permits, sale hours, minors",
+    "first": 425,
+    "last": 436,
+    "sections": 10
+   },
+   {
+    "key": "610",
+    "file": "610-peddlers-and-solicitors.md",
+    "label": "Chapter 610. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddler and solicitor permits, canvassers, fees, denials, appeals, handbills",
+    "first": 440,
+    "last": 458,
+    "sections": 19
+   },
+   {
+    "key": "625",
+    "file": "625.md",
+    "label": "Chapter 625",
+    "name": "",
+    "about": "License required, annual fee, certificate requirements",
+    "first": 459,
+    "last": 463,
+    "sections": 4
+   },
+   {
+    "key": "640",
+    "file": "640-horse-drawn-taxis.md",
+    "label": "Chapter 640. Horse-drawn taxis",
+    "name": "Horse-drawn taxis",
+    "about": "Horse-drawn taxi business licenses within the city",
+    "first": 464,
+    "last": 466,
+    "sections": 2
+   },
+   {
+    "key": "700",
+    "file": "700-inspection-and-maintenance.md",
+    "label": "Chapter 700. Inspection and maintenance",
+    "name": "Inspection and maintenance",
+    "about": "Inspection and maintenance, booster pumps, articles two and three",
+    "first": 467,
+    "last": 471,
+    "sections": 5
+   },
+   {
+    "key": "705",
+    "file": "705-sewer-connections.md",
+    "label": "Chapter 705. Sewer connections",
+    "name": "Sewer connections",
+    "about": "Sewer connection permits, separate sewers, use of old sewers, excavation placement",
+    "first": 472,
+    "last": 479,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to ten hens and one rooster per tract of land, however many homes sit on it. Hens must stay in an enclosure and in a henhouse at night. No commercial breeding.",
+    "sections": [
+     101
+    ],
+    "cites": [
+     {
+      "n": 101,
+      "name": "Article iv",
+      "file": "205-dangerous-wild-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats may not run at large: on streets and public places they need a leash held by someone, and on private property a leash or fence. Parks limit leashes to 10 feet.",
+    "sections": [
+     97,
+     212
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "Article i",
+      "file": "150-consultant-fees.md"
+     },
+     {
+      "n": 212,
+      "name": "Chapter 240",
+      "file": "230.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is banned: the pit bull ban was repealed in 2018. A vicious dog is one that, unprovoked, approaches people in public in an apparent attitude of attack. Owners must post warning signs.",
+    "sections": [
+     97
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "Article i",
+      "file": "150-consultant-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is banned citywide. Loud radios or instruments, especially 10 p.m. to 7 a.m., count if heard more than 100 feet away. Vehicle horns are also listed.",
+    "sections": [
+     136
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "§ 210.730",
+      "file": "210-public-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, grass or debris 7 inches or more tall are a public nuisance, with a 7-day removal notice. The health nuisance section sets the mark at 12 inches.",
+    "sections": [
+     182,
+     180
+    ],
+    "cites": [
+     {
+      "n": 182,
+      "name": "Article ii",
+      "file": "215-general-penalties.md"
+     },
+     {
+      "n": 180,
+      "name": "Article i",
+      "file": "210-public-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, lumber or leaves is barred where the Fire Chief deems it a hazard. Open burning must follow the Fire Code. Hot ashes must stay 10 feet from combustibles.",
+    "sections": [
+     410,
+     382
+    ],
+    "cites": [
+     {
+      "n": 410,
+      "name": "Article x",
+      "file": "510-flammable-liquids-and-tanks.md"
+     },
+     {
+      "n": 382,
+      "name": "§ 500.120",
+      "file": "500-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be set off only July 3 and 4 until 11 p.m., or under a Mayor's permit. Retail sales run June 20 to July 10 and Dec. 20 to Jan. 2, with a $100 yearly license.",
+    "sections": [
+     177
+    ],
+    "cites": [
+     {
+      "n": 177,
+      "name": "Article xiv",
+      "file": "210-public-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers and mobile homes may not park on streets or outside a park unless zoning allows. Camping trailers may be kept at an occupied home, but not lived in.",
+    "sections": [
+     374
+    ],
+    "cites": [
+     {
+      "n": 374,
+      "name": "Article ii",
+      "file": "405-public-utilities-and-street-lighting.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and similar motorized alternative vehicles may use City roads under traffic rules, at 30 mph or less. Motorized play vehicles may not use streets, sidewalks or parks.",
+    "sections": [
+     263
+    ],
+    "cites": [
+     {
+      "n": 263,
+      "name": "§ 340.230",
+      "file": "340-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing inoperable or unlicensed vehicles in the open is banned, as are vehicles the City deems hazards. Vehicles in a locked building or locked fenced area, out of view, are exempt.",
+    "sections": [
+     184,
+     185
+    ],
+    "cites": [
+     {
+      "n": 184,
+      "name": "§ 217.030",
+      "file": "217-abandoned-vehicles-and-towing.md"
+     },
+     {
+      "n": 185,
+      "name": "§ 217.040",
+      "file": "217-abandoned-vehicles-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. Building, enlarging, altering, repairing, moving, demolishing or changing a building's use requires a permit first, as do electrical, plumbing and mechanical jobs. Some small repairs are exempt.",
+    "sections": [
+     382,
+     399
+    ],
+    "cites": [
+     {
+      "n": 382,
+      "name": "§ 500.120",
+      "file": "500-building-permits.md"
+     },
+     {
+      "n": 399,
+      "name": "Article i",
+      "file": "505-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Outside fire limits, sheds and one-car garages costing $200 or less need no permit. Inside fire limits, outbuildings up to 150 square feet and 8 feet tall, 5 feet from a lot line, skip masonry walls.",
+    "sections": [
+     399,
+     400
+    ],
+    "cites": [
+     {
+      "n": 399,
+      "name": "Article i",
+      "file": "505-dangerous-buildings.md"
+     },
+     {
+      "n": 400,
+      "name": "Article ii",
+      "file": "505-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Each yard or garage sale needs a free police permit, up to three per household a year. Sales run daylight hours, up to two consecutive days. Goods may not be displayed in streets or rights-of-way.",
+    "sections": [
+     456
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "Chapter 615",
+      "file": "610-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, no-impact home businesses are allowed in all residential districts. No outdoor storage, no new accessory building for them, and one compliant sign. Other businesses may not run from a home.",
+    "sections": [
+     436
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "Article ii",
+      "file": "600-liquor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s must be off streets, public parks and thoroughfares from 11 p.m. to 6 a.m. Sunday through Thursday, and 12:01 to 6 a.m. Saturday through Sunday, unless with a parent or responsible adult.",
+    "sections": [
+     173
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "Article xii",
+      "file": "210-public-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping is banned at Jaycee Park and Shepherd Mountain Lake unless the Board issues a permit. Travel trailers stored at an occupied home may be slept in only periodically.",
+    "sections": [
+     212,
+     374
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "Chapter 240",
+      "file": "230.md"
+     },
+     {
+      "n": 374,
+      "name": "Article ii",
+      "file": "405-public-utilities-and-street-lighting.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned inside City-owned buildings, vehicles and facilities, with NO SMOKING signs. Selling tobacco, vapor or nicotine products to anyone under 18 is prohibited.",
+    "sections": [
+     176
+    ],
+    "cites": [
+     {
+      "n": 176,
+      "name": "§ 210.2105",
+      "file": "210-public-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings that endanger life, health, safety or welfare are dangerous buildings and a nuisance. The Building Commissioner can order repair, vacating or demolition. Example: 33% or more damage to supporting members.",
+    "sections": [
+     391
+    ],
+    "cites": [
+     {
+      "n": 391,
+      "name": "Chapter 505",
+      "file": "500-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Commercial waste must be in covered, leakproof containers. Tree limbs under 4 inches and brush must be tied in bundles up to 36 inches long, 18 inches across and 60 pounds.",
+    "sections": [
+     208
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "Chapter 230",
+      "file": "225.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations are fined up to $500, up to 90 days in jail, or both, and each day is a separate offense. Zoning violations: $10 to $250 a day, or $100 to $500 for repeats.",
+    "sections": [
+     14,
+     341
+    ],
+    "cites": [
+     {
+      "n": 14,
+      "name": "§ 100.220",
+      "file": "100-general-provisions.md"
+     },
+     {
+      "n": 341,
+      "name": "§ 402.210",
+      "file": "402.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a City permit, free of charge, unless they are local charities. Canvassers need no permit but may get a free one on request.",
+    "sections": [
+     442,
+     443
+    ],
+    "cites": [
+     {
+      "n": 442,
+      "name": "§ 610.030",
+      "file": "610-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 443,
+      "name": "§ 610.040",
+      "file": "610-peddlers-and-solicitors.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "snow",
+   "pools",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The Building Code and Fire Code: the code adopts them by reference (§ 500.120), so their rules are not shown here.",
+   "The Building and Plumbing Code for sewer work: the code adopts it by reference (§ 705.120)."
+  ],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 3,
+   "noise": 2,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 35,
+   "traffic": 99,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 25,
+   "zoning": 20,
+   "housing-and-rentals": 20,
+   "nuisances": 20,
+   "home-business": 2,
+   "business-licenses": 36,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 15,
+   "signs": 3,
+   "utilities": 24,
+   "taxes-and-fees": 18,
+   "parks-and-public-property": 2,
+   "public-offenses": 59,
+   "health": 6,
+   "emergencies": 16,
+   "enforcement": 31,
+   "government": 76
+  }
+ }
+}

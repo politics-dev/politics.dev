@@ -1,0 +1,657 @@
+{
+ "us-nv-humboldt-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1614,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-penalties.md",
+    "label": "Title 1. Code adoption and penalties",
+    "name": "Code adoption and penalties",
+    "about": "Code adoption and citation, penalties, misdemeanors, community work, abolition of constable",
+    "first": 3,
+    "last": 19,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-boards-and-offices-1.md",
+    "label": "Title 2. County boards and offices (part 1 of 2)",
+    "name": "County boards and offices",
+    "about": "Meetings, medical examiner, jurors, sanitary inspectors, advisory boards, legal assistance",
+    "part": 1,
+    "parts": 2,
+    "first": 23,
+    "last": 134,
+    "sections": 96
+   },
+   {
+    "key": "2",
+    "file": "02-county-boards-and-offices-2.md",
+    "label": "Title 2. County boards and offices (part 2 of 2)",
+    "name": "County boards and offices",
+    "about": "Appraisers, public defender, county fee structure, public hearing notices",
+    "part": 2,
+    "parts": 2,
+    "first": 137,
+    "last": 164,
+    "sections": 25
+   },
+   {
+    "key": "3",
+    "file": "03-sales-and-use-tax-1.md",
+    "label": "Title 3. Sales and use tax (part 1 of 2)",
+    "name": "Sales and use tax",
+    "about": "Sales tax permits, returns, resale certificates, penalties, interest, liens",
+    "part": 1,
+    "parts": 2,
+    "first": 168,
+    "last": 316,
+    "sections": 142
+   },
+   {
+    "key": "3",
+    "file": "03-sales-and-use-tax-2.md",
+    "label": "Title 3. Sales and use tax (part 2 of 2)",
+    "name": "Sales and use tax",
+    "about": "Use tax, aviation fuel tax, refunds, penalties, records, administrative assessments",
+    "part": 2,
+    "parts": 2,
+    "first": 317,
+    "last": 467,
+    "sections": 138
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-1.md",
+    "label": "Title 5. Business licenses and permits (part 1 of 2)",
+    "name": "Business licenses and permits",
+    "about": "Liquor and gambling licenses, license fees, suspension, revocation, denial",
+    "part": 1,
+    "parts": 2,
+    "first": 470,
+    "last": 601,
+    "sections": 113
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-2.md",
+    "label": "Title 5. Business licenses and permits (part 2 of 2)",
+    "name": "Business licenses and permits",
+    "about": "Locksmith permits, fictitious business names, permit fees, revocation, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 604,
+    "last": 622,
+    "sections": 16
+   },
+   {
+    "key": "6",
+    "file": "06-dog-licenses-and-control.md",
+    "label": "Title 6. Dog licenses and control",
+    "name": "Dog licenses and control",
+    "about": "Dog licenses, running at large, rabies, dangerous dogs, dog control districts",
+    "first": 626,
+    "last": 663,
+    "sections": 36
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-abatement.md",
+    "label": "Title 8. Nuisances and abatement",
+    "name": "Nuisances and abatement",
+    "about": "Nuisance definitions, violation notices, abatement, closures, recreational vehicle shelters",
+    "first": 666,
+    "last": 794,
+    "sections": 107
+   },
+   {
+    "key": "9",
+    "file": "09-public-offenses.md",
+    "label": "Title 9. Public offenses",
+    "name": "Public offenses",
+    "about": "Curfew, graffiti devices, liquor possession, stun devices, disturbing the peace",
+    "first": 798,
+    "last": 816,
+    "sections": 11
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-speed-limits.md",
+    "label": "Title 10. Traffic and speed limits",
+    "name": "Traffic and speed limits",
+    "about": "Police obedience, reckless driving, speed limits, minimum speed, motorcycle operation",
+    "first": 819,
+    "last": 829,
+    "sections": 11
+   },
+   {
+    "key": "12",
+    "file": "12-street-addresses-and-driveways.md",
+    "label": "Title 12. Street addresses and driveways",
+    "name": "Street addresses and driveways",
+    "about": "Street numbers, addressing grids, driveway approach standards, utility permits",
+    "first": 834,
+    "last": 864,
+    "sections": 28
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-trash-1.md",
+    "label": "Title 13. Water, sewer and trash (part 1 of 2)",
+    "name": "Water, sewer and trash",
+    "about": "District boundaries, waste accumulation, garbage carts, sewer inspection, meters",
+    "part": 1,
+    "parts": 2,
+    "first": 868,
+    "last": 997,
+    "sections": 111
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-trash-2.md",
+    "label": "Title 13. Water, sewer and trash (part 2 of 2)",
+    "name": "Water, sewer and trash",
+    "about": "Service termination, water billing, rates, main extensions, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 998,
+    "last": 1019,
+    "sections": 18
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-flood-codes.md",
+    "label": "Title 15. Building and flood codes",
+    "name": "Building and flood codes",
+    "about": "Adopted building codes, floodplain permits, flood damage reduction, appeals",
+    "first": 1022,
+    "last": 1091,
+    "sections": 66
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-land-division-1.md",
+    "label": "Title 16. Subdivisions and land division (part 1 of 2)",
+    "name": "Subdivisions and land division",
+    "about": "Division of land, approval jurisdiction, map filing, road standards, parcel maps",
+    "part": 1,
+    "parts": 2,
+    "first": 1095,
+    "last": 1228,
+    "sections": 125
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-land-division-2.md",
+    "label": "Title 16. Subdivisions and land division (part 2 of 2)",
+    "name": "Subdivisions and land division",
+    "about": "Map filing, planning review, improvement bonds, dedications, road design, fees",
+    "part": 2,
+    "parts": 2,
+    "first": 1231,
+    "last": 1295,
+    "sections": 56
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-1.md",
+    "label": "Title 17. Zoning code (part 1 of 4)",
+    "name": "Zoning code",
+    "about": "Zoning purposes, maps, accessory buildings, pets, open storage, fire hazards",
+    "part": 1,
+    "parts": 4,
+    "first": 1299,
+    "last": 1466,
+    "sections": 157
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-2.md",
+    "label": "Title 17. Zoning code (part 2 of 4)",
+    "name": "Zoning code",
+    "about": "Nonconforming uses, mobile home spaces, RV parks, permitted and conditional uses, site plan review",
+    "part": 2,
+    "parts": 4,
+    "first": 1467,
+    "last": 1660,
+    "sections": 174
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-3.md",
+    "label": "Title 17. Zoning code (part 3 of 4)",
+    "name": "Zoning code",
+    "about": "Conditional uses, subdivisions, access and parking, appeals, airport height limits, accessory uses",
+    "part": 3,
+    "parts": 4,
+    "first": 1662,
+    "last": 1774,
+    "sections": 99
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-4.md",
+    "label": "Title 17. Zoning code (part 4 of 4)",
+    "name": "Zoning code",
+    "about": "Nonconforming use replacement, variance revocation, conditional use permits, home-based business permits, enforcement",
+    "part": 4,
+    "parts": 4,
+    "first": 1777,
+    "last": 1872,
+    "sections": 73
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners, tenants and occupants must keep watertight, tight-lidded cans of 10 to 37 gallons, or rollaway carts up to 100 gallons, on the lot, sized for a week's trash.",
+    "sections": [
+     891
+    ],
+    "cites": [
+     {
+      "n": 891,
+      "name": "§ 13.12.100",
+      "file": "13-water-sewer-and-trash-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months in a dog control district need a yearly license: $4 if spayed or neutered, $10 if not. Off its owner's property, a dog must be leashed or under oral command.",
+    "sections": [
+     627,
+     633
+    ],
+    "cites": [
+     {
+      "n": 627,
+      "name": "§ 6.04.020",
+      "file": "06-dog-licenses-and-control.md"
+     },
+     {
+      "n": 633,
+      "name": "§ 6.04.080",
+      "file": "06-dog-licenses-and-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Up to seven feet on lot lines, but front yards are limited to four feet. Within 20 feet of a street corner, nothing over four feet above curb level.",
+    "sections": [
+     1326,
+     1430
+    ],
+    "cites": [
+     {
+      "n": 1326,
+      "name": "§ 17.10.050",
+      "file": "17-zoning-code-1.md"
+     },
+     {
+      "n": 1430,
+      "name": "§ 17.16.410",
+      "file": "17-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages need a main house first. Detached buildings up to 15 feet tall sit at least 5 feet from rear and side lines, and never in the front yard.",
+    "sections": [
+     1322,
+     1334
+    ],
+    "cites": [
+     {
+      "n": 1322,
+      "name": "§ 17.10.010",
+      "file": "17-zoning-code-1.md"
+     },
+     {
+      "n": 1334,
+      "name": "§ 17.12.010",
+      "file": "17-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl may be kept in residential districts if it isn't a commercial enterprise. In AG districts, poultry must be 40 feet from homes and 100 feet from neighbors' houses.",
+    "sections": [
+     1337,
+     1547
+    ],
+    "cites": [
+     {
+      "n": 1337,
+      "name": "§ 17.12.040",
+      "file": "17-zoning-code-1.md"
+     },
+     {
+      "n": 1547,
+      "name": "§ 17.20.080",
+      "file": "17-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of trash, grass, weeds, brush or wood is unlawful, even in barrels or pits. Allowed: approved incinerators, private gas or charcoal barbecues, and agricultural burns the fire chief approves.",
+    "sections": [
+     695,
+     696
+    ],
+    "cites": [
+     {
+      "n": 695,
+      "name": "§ 8.12.050",
+      "file": "08-nuisances-and-abatement.md"
+     },
+     {
+      "n": 696,
+      "name": "§ 8.12.060",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Possessing, selling, giving or setting off fireworks in the county is unlawful. The county commissioners may permit a pyrotechnic display run by a trained person.",
+    "sections": [
+     701
+    ],
+    "cites": [
+     {
+      "n": 701,
+      "name": "§ 8.16.020",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unusual noise that disturbs a neighborhood, family or person is unlawful. Section 9.18.010 separately covers willful, malicious disturbance.",
+    "sections": [
+     814,
+     815
+    ],
+    "cites": [
+     {
+      "n": 814,
+      "name": "§ 9.18.010",
+      "file": "09-public-offenses.md"
+     },
+     {
+      "n": 815,
+      "name": "§ 9.18.020",
+      "file": "09-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in county public places from midnight to 5 a.m., and parents may not allow it. Exceptions include graduates and minors with an adult.",
+    "sections": [
+     802
+    ],
+    "cites": [
+     {
+      "n": 802,
+      "name": "§ 9.08.020",
+      "file": "09-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners who know their dog qualifies must take it to the pound for 14 days. A repeat biter must be kept in a pen the special officer approves.",
+    "sections": [
+     644
+    ],
+    "cites": [
+     {
+      "n": 644,
+      "name": "§ 6.04.190",
+      "file": "06-dog-licenses-and-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A floodplain development permit from the building official is required before any development in a mapped special flood hazard area.",
+    "sections": [
+     1065
+    ],
+    "cites": [
+     {
+      "n": 1065,
+      "name": "§ 15.16.110",
+      "file": "15-building-and-flood-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools must meet the International Swimming Pool, Spa and Hot Tub Code. Very large water draws, such as pool filling, need county arrangements first.",
+    "sections": [
+     1030,
+     972
+    ],
+    "cites": [
+     {
+      "n": 1030,
+      "name": "§ 15.04.090",
+      "file": "15-building-and-flood-codes.md"
+     },
+     {
+      "n": 972,
+      "name": "§ 13.36.190",
+      "file": "13-water-sewer-and-trash-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Listed home businesses, such as tutoring or sewing, get staff approval if the owner lives on site. Others need a planning commission hearing.",
+    "sections": [
+     1852,
+     1853
+    ],
+    "cites": [
+     {
+      "n": 1852,
+      "name": "§ 17.76.020",
+      "file": "17-zoning-code-4.md"
+     },
+     {
+      "n": 1853,
+      "name": "§ 17.76.030",
+      "file": "17-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage, yard and basement sales may run no more than four times a year, and each may last no more than 72 consecutive hours.",
+    "sections": [
+     1851
+    ],
+    "cites": [
+     {
+      "n": 1851,
+      "name": "§ 17.76.010",
+      "file": "17-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A rental with three or more units for transient stays is a rental business that must collect accommodations tax from guests.",
+    "sections": [
+     354,
+     361
+    ],
+    "cites": [
+     {
+      "n": 354,
+      "name": "§ 3.16.011",
+      "file": "03-sales-and-use-tax-2.md"
+     },
+     {
+      "n": 361,
+      "name": "§ 3.16.081",
+      "file": "03-sales-and-use-tax-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Charity solicitors in unincorporated areas need a county permit. Peddlers, canvassers and traveling merchants need a license with an FBI fingerprint check.",
+    "sections": [
+     506,
+     780
+    ],
+    "cites": [
+     {
+      "n": 506,
+      "name": "§ 5.20.020",
+      "file": "05-business-licenses-and-permits-1.md"
+     },
+     {
+      "n": 780,
+      "name": "§ 8.40.020",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing two or more unlicensed vehicles outdoors is a nuisance unless fully screened and enclosed.",
+    "sections": [
+     666
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 8.04.010",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Insecure or unsafe buildings, walls, partly burned structures and debris from fires or demolition are nuisances under 8.04.010.",
+    "sections": [
+     666
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 8.04.010",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Lying or sleeping on county sidewalks, streets or alleys is unlawful. Open campfires are allowed only at named recreation areas.",
+    "sections": [
+     815,
+     696
+    ],
+    "cites": [
+     {
+      "n": 815,
+      "name": "§ 9.18.020",
+      "file": "09-public-offenses.md"
+     },
+     {
+      "n": 696,
+      "name": "§ 8.12.060",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties are set in each chapter. Example: a negligent cigarette or ash fire is a misdemeanor, fined fifteen to five hundred dollars or jailed up to six months.",
+    "sections": [
+     689
+    ],
+    "cites": [
+     {
+      "n": 689,
+      "name": "§ 8.08.090",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "smoking"
+  ],
+  "missing": [
+   "Zoning rules (districts, setbacks and uses), adopted by reference in § 17.04.050.",
+   "Nevada traffic laws (NRS Chapter 484), adopted by reference in § 10.04.040.",
+   "International Swimming Pool, Spa and Hot Tub Code, adopted in § 15.04.090; its text is not shown."
+  ],
+  "topics": {
+   "pets-and-animals": 53,
+   "yards-and-weeds": 1,
+   "fences": 10,
+   "noise": 6,
+   "trash-and-burning": 28,
+   "parking-and-vehicles": 23,
+   "traffic": 29,
+   "streets-and-sidewalks": 90,
+   "building-and-permits": 51,
+   "zoning": 576,
+   "housing-and-rentals": 57,
+   "nuisances": 30,
+   "home-business": 10,
+   "business-licenses": 112,
+   "alcohol-and-tobacco": 29,
+   "fire-and-fireworks": 26,
+   "signs": 12,
+   "utilities": 130,
+   "taxes-and-fees": 273,
+   "parks-and-public-property": 25,
+   "public-offenses": 57,
+   "health": 55,
+   "emergencies": 67,
+   "enforcement": 183,
+   "government": 233
+  }
+ }
+}
