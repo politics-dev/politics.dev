@@ -1,0 +1,773 @@
+# 40 C.F.R. Part 180. Tolerances and Exemptions for Pesticide Chemical Residues in Food
+
+[Title 40. Protection of Environment](../README.md). Code id: `us/cfr/40`. 755 sections, 261,708 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 180. Tolerances and Exemptions for Pesticide Chemical Residues in Food, Subpart A. Definitions and Interpretative Regulations
+
+- [40 C.F.R. § 180.1. Definitions and interpretations](180.1.md) · 3,963 words
+- [40 C.F.R. § 180.3. Tolerances for related pesticide chemicals](180.3.md) · 1,929 words
+- [40 C.F.R. § 180.4. Exceptions](180.4.md) · 85 words
+- [40 C.F.R. § 180.5. Zero tolerances](180.5.md) · 171 words
+- [40 C.F.R. § 180.6. Pesticide tolerances regarding milk, eggs, meat, and/or poultry; statement of policy](180.6.md) · 546 words
+
+## Part 180. Tolerances and Exemptions for Pesticide Chemical Residues in Food, Subpart B. Procedural Regulations
+
+- [40 C.F.R. § 180.7. Petitions proposing tolerances or exemptions for pesticide residues in or on raw agricultural commodities or processed foods](180.7.md) · 1,182 words
+- [40 C.F.R. § 180.8. Withdrawal of petitions without prejudice](180.8.md) · 90 words
+- [40 C.F.R. § 180.9. Substantive amendments to petitions](180.9.md) · 30 words
+- [40 C.F.R. § 180.29. Establishment, modification, and revocation of tolerance on initiative of Administrator](180.29.md) · 192 words
+- [40 C.F.R. § 180.30. Judicial review](180.30.md) · 349 words
+- [40 C.F.R. § 180.31. Temporary tolerances](180.31.md) · 440 words
+- [40 C.F.R. § 180.32. Procedure for modifying and revoking tolerances or exemptions from tolerances](180.32.md) · 263 words
+- [40 C.F.R. § 180.33. Fees](180.33.md) · 1,042 words
+- [40 C.F.R. § 180.34. Tests on the amount of residue remaining](180.34.md) · 462 words
+- [40 C.F.R. § 180.35. Tests for potentiation](180.35.md) · 105 words
+- [40 C.F.R. § 180.40. Tolerances for crop groups](180.40.md) · 1,477 words
+- [40 C.F.R. § 180.41. Crop group tables](180.41.md) · 23,981 words
+
+## Part 180. Tolerances and Exemptions for Pesticide Chemical Residues in Food, Subpart C. Specific Tolerances
+
+- [40 C.F.R. § 180.101. Specific tolerances; general provisions](180.101.md) · 152 words
+- [40 C.F.R. § 180.103. Captan; tolerances for residues](180.103.md) · 453 words
+- [40 C.F.R. § 180.106. Diuron; tolerances for residues](180.106.md) · 555 words
+- [40 C.F.R. § 180.107. Triflumezopyrim; tolerance for residues](180.107.md) · 109 words
+- [40 C.F.R. § 180.108. Acephate; tolerances for residues](180.108.md) · 714 words
+- [40 C.F.R. § 180.109. Fenpicoxamid; Tolerances for residues](180.109.md) · 104 words
+- [40 C.F.R. § 180.111. Malathion; tolerances for residues](180.111.md) · 1,330 words
+- [40 C.F.R. § 180.114. Ferbam; tolerances for residues](180.114.md) · 320 words
+- [40 C.F.R. § 180.116. Ziram; tolerances for residues](180.116.md) · 237 words
+- [40 C.F.R. § 180.117. ](180.117.md) · 318 words
+- [40 C.F.R. § 180.123. Inorganic bromide residues resulting from fumigation with methyl bromide; tolerances for residues](180.123.md) · 1,208 words
+- [40 C.F.R. § 180.123a. Inorganic bromide residues in peanut hay and peanut hulls; statement of policy](180.123a.md) · 176 words
+- [40 C.F.R. § 180.124. Methyl bromide; tolerances for residues](180.124.md) · 492 words
+- [40 C.F.R. § 180.127. Piperonyl butoxide; tolerances for residues](180.127.md) · 1,260 words
+- [40 C.F.R. § 180.128. Pyrethrins; tolerances for residues](180.128.md) · 620 words
+- [40 C.F.R. § 180.129. o-Phenylphenol and its sodium salt; tolerances for residues](180.129.md) · 154 words
+- [40 C.F.R. § 180.130. Hydrogen Cyanide; tolerances for residues](180.130.md) · 97 words
+- [40 C.F.R. § 180.132. Thiram; tolerances for residues](180.132.md) · 200 words
+- [40 C.F.R. § 180.142. 2,4-D; tolerances for residues](180.142.md) · 880 words
+- [40 C.F.R. § 180.145. Fluorine compounds; tolerances for residues](180.145.md) · 663 words
+- [40 C.F.R. § 180.151. Ethylene oxide; tolerances for residues](180.151.md) · 199 words
+- [40 C.F.R. § 180.153. Diazinon; tolerances for residues](180.153.md) · 438 words
+- [40 C.F.R. § 180.155. 1-Naphthaleneacetic acid; tolerances for residues](180.155.md) · 166 words
+- [40 C.F.R. § 180.163. Dicofol; tolerances for residues](180.163.md) · 656 words
+- [40 C.F.R. § 180.169. Carbaryl; tolerances for residues](180.169.md) · 1,005 words
+- [40 C.F.R. § 180.172. Dodine; tolerances for residues](180.172.md) · 131 words
+- [40 C.F.R. § 180.176. Mancozeb; tolerances for residues](180.176.md) · 726 words
+- [40 C.F.R. § 180.178. Ethoxyquin; tolerances for residues](180.178.md) · 60 words
+- [40 C.F.R. § 180.181. Chlorpropham; tolerances for residues](180.181.md) · 250 words
+- [40 C.F.R. § 180.184. Linuron; tolerances for residues](180.184.md) · 682 words
+- [40 C.F.R. § 180.185. DCPA; tolerances for residues](180.185.md) · 503 words
+- [40 C.F.R. § 180.189. Coumaphos; tolerances for residues](180.189.md) · 173 words
+- [40 C.F.R. § 180.190. Diphenylamine; tolerances for residues](180.190.md) · 102 words
+- [40 C.F.R. § 180.191. Folpet; tolerances for residues](180.191.md) · 160 words
+- [40 C.F.R. § 180.198. Trichlorfon; tolerances for residues](180.198.md) · 87 words
+- [40 C.F.R. § 180.200. Dicloran; tolerances for residues](180.200.md) · 219 words
+- [40 C.F.R. § 180.202. ](180.202.md) · 97 words
+- [40 C.F.R. § 180.204. Dimethoate; tolerances for residues](180.204.md) · 457 words
+- [40 C.F.R. § 180.205. Paraquat; tolerances for residues](180.205.md) · 1,023 words
+- [40 C.F.R. § 180.206. Phorate; tolerances for residues](180.206.md) · 233 words
+- [40 C.F.R. § 180.207. Trifluralin; tolerances for residues](180.207.md) · 409 words
+- [40 C.F.R. § 180.208. Benfluralin; tolerances for residues](180.208.md) · 90 words
+- [40 C.F.R. § 180.209. Terbacil; tolerances for residues](180.209.md) · 179 words
+- [40 C.F.R. § 180.210. Bromacil; tolerances for residues](180.210.md) · 101 words
+- [40 C.F.R. § 180.211. Propachlor; tolerances for residues](180.211.md) · 273 words
+- [40 C.F.R. § 180.212. ](180.212.md) · 82 words
+- [40 C.F.R. § 180.213. Simazine; tolerances for residues](180.213.md) · 387 words
+- [40 C.F.R. § 180.215. Naled; tolerances for residues](180.215.md) · 333 words
+- [40 C.F.R. § 180.217. Metiram; tolerances for residues](180.217.md) · 158 words
+- [40 C.F.R. § 180.220. Atrazine; tolerances for residues](180.220.md) · 349 words
+- [40 C.F.R. § 180.222. Prometryn; tolerances for residues](180.222.md) · 369 words
+- [40 C.F.R. § 180.225. Phosphine; tolerances for residues](180.225.md) · 580 words
+- [40 C.F.R. § 180.226. Diquat; tolerances for residues](180.226.md) · 676 words
+- [40 C.F.R. § 180.227. Dicamba; tolerances for residues](180.227.md) · 693 words
+- [40 C.F.R. § 180.229. Fluometuron; tolerances for residues](180.229.md) · 309 words
+- [40 C.F.R. § 180.231. Dichlobenil; tolerances for residues](180.231.md) · 166 words
+- [40 C.F.R. § 180.235. Dichlorvos; tolerances for residues](180.235.md) · 335 words
+- [40 C.F.R. § 180.236. Triphenyltin hydroxide; tolerances for residues](180.236.md) · 214 words
+- [40 C.F.R. § 180.241. Bensulide; tolerances for residues](180.241.md) · 154 words
+- [40 C.F.R. § 180.242. Thiabendazole; tolerances for residues](180.242.md) · 836 words
+- [40 C.F.R. § 180.243. Propazine; tolerances for residues](180.243.md) · 118 words
+- [40 C.F.R. § 180.245. Streptomycin; tolerances for residues](180.245.md) · 268 words
+- [40 C.F.R. § 180.249. Alachlor; tolerances for residues](180.249.md) · 479 words
+- [40 C.F.R. § 180.252. Tetrachlorvinphos; tolerances for residues](180.252.md) · 322 words
+- [40 C.F.R. § 180.253. Methomyl; tolerances for residues](180.253.md) · 877 words
+- [40 C.F.R. § 180.254. Carbofuran; tolerances for residues](180.254.md) · 134 words
+- [40 C.F.R. § 180.258. Ametryn; tolerances for residues](180.258.md) · 155 words
+- [40 C.F.R. § 180.259. Propargite; tolerances for residues](180.259.md) · 387 words
+- [40 C.F.R. § 180.261. Phosmet; tolerances for residues](180.261.md) · 428 words
+- [40 C.F.R. § 180.262. Ethoprop; tolerances for residues](180.262.md) · 324 words
+- [40 C.F.R. § 180.269. Aldicarb; tolerances for residues](180.269.md) · 170 words
+- [40 C.F.R. § 180.272. Tribuphos; tolerances for residues](180.272.md) · 164 words
+- [40 C.F.R. § 180.274. Propanil; tolerances for residues](180.274.md) · 208 words
+- [40 C.F.R. § 180.275. Chlorothalonil; tolerances for residues](180.275.md) · 576 words
+- [40 C.F.R. § 180.276. Formetanate hydrochloride; tolerances for residues](180.276.md) · 167 words
+- [40 C.F.R. § 180.278. Phenmedipham; tolerances for residues](180.278.md) · 99 words
+- [40 C.F.R. § 180.284. Zinc phosphide; tolerances for residues](180.284.md) · 240 words
+- [40 C.F.R. § 180.287. Amitraz; tolerances for residues](180.287.md) · 159 words
+- [40 C.F.R. § 180.288. 2-(Thiocyanomethylthio)benzothiazole; tolerances for residues](180.288.md) · 203 words
+- [40 C.F.R. § 180.289. Methanearsonic acid; tolerances for residues](180.289.md) · 129 words
+- [40 C.F.R. § 180.291. Pentachloronitrobenzene; tolerance for residues](180.291.md) · 185 words
+- [40 C.F.R. § 180.292. Picloram; tolerances for residues](180.292.md) · 324 words
+- [40 C.F.R. § 180.293. Endothall; tolerances for residues](180.293.md) · 823 words
+- [40 C.F.R. § 180.297. ](180.297.md) · 77 words
+- [40 C.F.R. § 180.299. Dicrotophos; tolerances for residues](180.299.md) · 66 words
+- [40 C.F.R. § 180.300. Ethephon; tolerances for residues](180.300.md) · 447 words
+- [40 C.F.R. § 180.301. Carboxin; tolerances for residues](180.301.md) · 449 words
+- [40 C.F.R. § 180.303. Oxamyl; tolerances for residues](180.303.md) · 218 words
+- [40 C.F.R. § 180.304. Oryzalin; tolerances for residues](180.304.md) · 185 words
+- [40 C.F.R. § 180.314. Triallate; tolerances for residues](180.314.md) · 195 words
+- [40 C.F.R. § 180.316. Pyrazon; tolerances for residues](180.316.md) · 346 words
+- [40 C.F.R. § 180.317. Propyzamide; tolerances for residues](180.317.md) · 720 words
+- [40 C.F.R. § 180.318. 4-(2-Methyl-4-chlorophenoxy) butyric acid; tolerance for residues](180.318.md) · 109 words
+- [40 C.F.R. § 180.319. Interim tolerances](180.319.md) · 113 words
+- [40 C.F.R. § 180.324. Bromoxynil; tolerances for residues](180.324.md) · 500 words
+- [40 C.F.R. § 180.328. Napropamide; tolerances for residues](180.328.md) · 223 words
+- [40 C.F.R. § 180.330. S-(2-(Ethylsulfinyl)ethyl) O,O-dimethyl phosphorothioate; tolerances for residues](180.330.md) · 508 words
+- [40 C.F.R. § 180.331. 4-(2,4-Dichlorophenoxy) butyric acid; tolerances for residues](180.331.md) · 165 words
+- [40 C.F.R. § 180.332. Metribuzin; tolerances for residues](180.332.md) · 437 words
+- [40 C.F.R. § 180.337. Oxytetracycline; tolerances for residues](180.337.md) · 209 words
+- [40 C.F.R. § 180.339. MCPA; tolerances for residues](180.339.md) · 404 words
+- [40 C.F.R. § 180.341. 2,4-Dinitro-6-octylphenyl crotonate and 2,6-dinitro-4-octylphenyl crotonate; tolerances for residues](180.341.md) · 89 words
+- [40 C.F.R. § 180.342. Chlorpyrifos; tolerances for residues](180.342.md) · 1,083 words
+- [40 C.F.R. § 180.345. Ethofumesate; tolerances for residues](180.345.md) · 477 words
+- [40 C.F.R. § 180.349. Fenamiphos; tolerances for residues](180.349.md) · 141 words
+- [40 C.F.R. § 180.350. Nitrapyrin; tolerances for residues](180.350.md) · 370 words
+- [40 C.F.R. § 180.352. Terbufos; tolerances for residues](180.352.md) · 215 words
+- [40 C.F.R. § 180.353. Desmedipham; tolerances for residues](180.353.md) · 89 words
+- [40 C.F.R. § 180.355. Bentazon; tolerances for residues](180.355.md) · 493 words
+- [40 C.F.R. § 180.356. Norflurazon; tolerances for residues](180.356.md) · 439 words
+- [40 C.F.R. § 180.360. Asulam; tolerance for residues](180.360.md) · 167 words
+- [40 C.F.R. § 180.361. Pendimethalin; tolerances for residues](180.361.md) · 781 words
+- [40 C.F.R. § 180.362. Fenbutatin-oxide; tolerances for residues](180.362.md) · 487 words
+- [40 C.F.R. § 180.364. Glyphosate; tolerances for residues](180.364.md) · 1,254 words
+- [40 C.F.R. § 180.367. ](180.367.md) · 123 words
+- [40 C.F.R. § 180.368. Metolachlor and](180.368.md) · 1,767 words
+- [40 C.F.R. § 180.370. 5-Ethoxy-3-(trichloromethyl)-1,2,4-thiadiazole; tolerances for residues](180.370.md) · 131 words
+- [40 C.F.R. § 180.371. Thiophanate-methyl; tolerances for residues](180.371.md) · 366 words
+- [40 C.F.R. § 180.372. 2,6-Dimethyl-4-tridecylmorpholine; tolerances for residues](180.372.md) · 61 words
+- [40 C.F.R. § 180.377. Diflubenzuron; tolerances for residues](180.377.md) · 609 words
+- [40 C.F.R. § 180.378. Permethrin; tolerances for residues](180.378.md) · 680 words
+- [40 C.F.R. § 180.380. Vinclozolin; tolerances for residues](180.380.md) · 359 words
+- [40 C.F.R. § 180.381. Oxyfluorfen; tolerances for residues](180.381.md) · 456 words
+- [40 C.F.R. § 180.383. Sodium salt of acifluorfen; tolerances for residues](180.383.md) · 159 words
+- [40 C.F.R. § 180.384. Mepiquat (N,N-dimethylpiperidinium); tolerances for residues](180.384.md) · 142 words
+- [40 C.F.R. § 180.385. Diclofop-methyl; tolerances for residues](180.385.md) · 85 words
+- [40 C.F.R. § 180.390. Tebuthiuron; tolerances for residues](180.390.md) · 237 words
+- [40 C.F.R. § 180.395. Hydramethylnon; tolerances for residues](180.395.md) · 66 words
+- [40 C.F.R. § 180.396. Hexazinone; tolerances for residues](180.396.md) · 450 words
+- [40 C.F.R. § 180.399. Iprodione; tolerances for residues](180.399.md) · 605 words
+- [40 C.F.R. § 180.401. Thiobencarb; tolerances for residues](180.401.md) · 269 words
+- [40 C.F.R. § 180.403. Thidiazuron; tolerances for residues](180.403.md) · 170 words
+- [40 C.F.R. § 180.404. Profenofos; tolerances for residues](180.404.md) · 145 words
+- [40 C.F.R. § 180.405. Chlorsulfuron; tolerances for residues](180.405.md) · 247 words
+- [40 C.F.R. § 180.407. Thiodicarb; tolerances for residues](180.407.md) · 168 words
+- [40 C.F.R. § 180.408. Metalaxyl; tolerances for residues](180.408.md) · 1,092 words
+- [40 C.F.R. § 180.409. Pirimiphos-methyl; tolerances for residues](180.409.md) · 151 words
+- [40 C.F.R. § 180.410. Triadimefon; tolerances for residues](180.410.md) · 69 words
+- [40 C.F.R. § 180.411. Fluazifop-P-butyl; tolerances for residues](180.411.md) · 719 words
+- [40 C.F.R. § 180.412. Sethoxydim; tolerances for residues](180.412.md) · 994 words
+- [40 C.F.R. § 180.413. Imazalil; tolerances for residues](180.413.md) · 244 words
+- [40 C.F.R. § 180.414. Cyromazine; tolerances for residues](180.414.md) · 992 words
+- [40 C.F.R. § 180.415. Aluminum tris (](180.415.md) · 351 words
+- [40 C.F.R. § 180.416. Ethalfluralin; tolerances for residues](180.416.md) · 192 words
+- [40 C.F.R. § 180.417. Triclopyr; tolerances for residues](180.417.md) · 604 words
+- [40 C.F.R. § 180.418. Cypermethrin and isomers alpha-cypermethrin and zeta-cypermethrin; tolerances for residues](180.418.md) · 2,973 words
+- [40 C.F.R. § 180.419. Chlorpyrifos-methyl; tolerances for residues](180.419.md) · 331 words
+- [40 C.F.R. § 180.420. Fluridone; tolerances for residues](180.420.md) · 715 words
+- [40 C.F.R. § 180.421. Fenarimol; tolerances for residues](180.421.md) · 336 words
+- [40 C.F.R. § 180.425. Clomazone; tolerances for residues](180.425.md) · 465 words
+- [40 C.F.R. § 180.426. 2-[4,5-Dihydro-4-methyl-4-(1-methylethyl)-5-oxo-1](180.426.md) · 25 words
+- [40 C.F.R. § 180.427. Tau-Fluvalinate; tolerances for residues](180.427.md) · 99 words
+- [40 C.F.R. § 180.428. Metsulfuron methyl; tolerances for residues](180.428.md) · 318 words
+- [40 C.F.R. § 180.429. Chlorimuron ethyl; tolerances for residues](180.429.md) · 145 words
+- [40 C.F.R. § 180.430. Fenoxaprop-ethyl; tolerances for residues](180.430.md) · 370 words
+- [40 C.F.R. § 180.431. Clopyralid; tolerances for residues](180.431.md) · 740 words
+- [40 C.F.R. § 180.432. Lactofen; tolerances for residues](180.432.md) · 197 words
+- [40 C.F.R. § 180.433. Fomesafen; tolerances for residues](180.433.md) · 150 words
+- [40 C.F.R. § 180.434. Propiconazole; tolerances for residues](180.434.md) · 1,125 words
+- [40 C.F.R. § 180.435. Deltamethrin; tolerances for residues](180.435.md) · 647 words
+- [40 C.F.R. § 180.436. Cyfluthrin and the isomer beta-cyfluthrin; tolerances for residues](180.436.md) · 1,567 words
+- [40 C.F.R. § 180.437. Imazamethabenz-methyl; tolerances for residues](180.437.md) · 138 words
+- [40 C.F.R. § 180.438. Lambda-cyhalothrin and an isomer gamma-cyhalothrin; tolerances for residues](180.438.md) · 1,298 words
+- [40 C.F.R. § 180.439. Thifensulfuron methyl; tolerances for residues](180.439.md) · 300 words
+- [40 C.F.R. § 180.440. Tefluthrin; tolerances for residues](180.440.md) · 120 words
+- [40 C.F.R. § 180.441. Quizalofop ethyl; tolerances for residues](180.441.md) · 781 words
+- [40 C.F.R. § 180.442. Bifenthrin; tolerances for residues](180.442.md) · 1,080 words
+- [40 C.F.R. § 180.443. Myclobutanil; tolerances for residues](180.443.md) · 668 words
+- [40 C.F.R. § 180.444. Sulfur dioxide; tolerances for residues](180.444.md) · 69 words
+- [40 C.F.R. § 180.445. Bensulfuron methyl; tolerances for residues](180.445.md) · 68 words
+- [40 C.F.R. § 180.446. Clofentezine; tolerances for residues](180.446.md) · 392 words
+- [40 C.F.R. § 180.447. Imazethapyr; tolerances for residues](180.447.md) · 401 words
+- [40 C.F.R. § 180.448. Hexythiazox; tolerance for residues](180.448.md) · 716 words
+- [40 C.F.R. § 180.449. Avermectin B](180.449.md) · 781 words
+- [40 C.F.R. § 180.450. Beta-(4-Chlorophenoxy)-alpha-(1,1-dimethylethyl)-1H-1,2,4-triazole-1-ethanol; tolerances for residues](180.450.md) · 259 words
+- [40 C.F.R. § 180.451. Tribenuron methyl; tolerances for residues](180.451.md) · 2,026 words
+- [40 C.F.R. § 180.452. Primisulfuron-methyl; tolerances for residues](180.452.md) · 208 words
+- [40 C.F.R. § 180.454. Nicosulfuron; tolerances for residues](180.454.md) · 249 words
+- [40 C.F.R. § 180.455. Procymidone; tolerances for residues](180.455.md) · 39 words
+- [40 C.F.R. § 180.457. Bitertanol; tolerances for residues](180.457.md) · 69 words
+- [40 C.F.R. § 180.458. Clethodim; tolerances for residues](180.458.md) · 624 words
+- [40 C.F.R. § 180.459. Triasulfuron; tolerances for residues](180.459.md) · 230 words
+- [40 C.F.R. § 180.460. Benoxacor; tolerances for residues](180.460.md) · 194 words
+- [40 C.F.R. § 180.461. Cadusafos; tolerances for residues](180.461.md) · 53 words
+- [40 C.F.R. § 180.462. Pyridate; tolerances for residues](180.462.md) · 236 words
+- [40 C.F.R. § 180.463. Quinclorac; tolerances for residues](180.463.md) · 459 words
+- [40 C.F.R. § 180.464. Dimethenamid; tolerances for residues](180.464.md) · 401 words
+- [40 C.F.R. § 180.465. 4-(Dichloroacetyl)-1-oxa-4-azaspiro[4.5]decane](180.465.md) · 107 words
+- [40 C.F.R. § 180.466. Fenpropathrin; tolerances for residues](180.466.md) · 649 words
+- [40 C.F.R. § 180.467. Carbon disulfide; tolerances for residues](180.467.md) · 88 words
+- [40 C.F.R. § 180.468. Flumetsulam; tolerances for residues](180.468.md) · 114 words
+- [40 C.F.R. § 180.469. Dichlormid; tolerances for residues](180.469.md) · 202 words
+- [40 C.F.R. § 180.470. Acetochlor; tolerances for residues](180.470.md) · 710 words
+- [40 C.F.R. § 180.471. Furilazole; tolerances for residues](180.471.md) · 172 words
+- [40 C.F.R. § 180.472. Imidacloprid; tolerances for residues](180.472.md) · 1,229 words
+- [40 C.F.R. § 180.473. Glufosinate; tolerances for residues](180.473.md) · 1,344 words
+- [40 C.F.R. § 180.474. Tebuconazole; tolerances for residues](180.474.md) · 745 words
+- [40 C.F.R. § 180.475. Difenoconazole; tolerances for residues](180.475.md) · 817 words
+- [40 C.F.R. § 180.476. Triflumizole; tolerances for residues](180.476.md) · 392 words
+- [40 C.F.R. § 180.477. Flumiclorac pentyl; tolerances for residues](180.477.md) · 129 words
+- [40 C.F.R. § 180.478. Rimsulfuron; tolerances for residues](180.478.md) · 357 words
+- [40 C.F.R. § 180.479. Halosulfuron-methyl; tolerances for residues](180.479.md) · 610 words
+- [40 C.F.R. § 180.480. Fenbuconazole; tolerances for residues](180.480.md) · 344 words
+- [40 C.F.R. § 180.481. Prosulfuron; tolerances for residues](180.481.md) · 134 words
+- [40 C.F.R. § 180.482. Tebufenozide; tolerances for residues](180.482.md) · 671 words
+- [40 C.F.R. § 180.484. Flutolanil; tolerances for residues](180.484.md) · 470 words
+- [40 C.F.R. § 180.485. Cyproconazole; tolerances for residues](180.485.md) · 473 words
+- [40 C.F.R. § 180.486. Chlorethoxyfos; tolerances for residues](180.486.md) · 143 words
+- [40 C.F.R. § 180.487. Pyrithiobac sodium; tolerances for residues](180.487.md) · 72 words
+- [40 C.F.R. § 180.490. Imazapic; tolerances for residues](180.490.md) · 393 words
+- [40 C.F.R. § 180.491. Propylene oxide; tolerances for residues](180.491.md) · 199 words
+- [40 C.F.R. § 180.492. Triflusulfuron-methyl; tolerances for residues](180.492.md) · 111 words
+- [40 C.F.R. § 180.493. Dimethomorph; tolerances for residues](180.493.md) · 393 words
+- [40 C.F.R. § 180.494. Pyridaben; tolerance for residues](180.494.md) · 420 words
+- [40 C.F.R. § 180.495. Spinosad; tolerances for residues](180.495.md) · 1,035 words
+- [40 C.F.R. § 180.498. Sulfentrazone; tolerances for residues](180.498.md) · 781 words
+- [40 C.F.R. § 180.499. Propamocarb; tolerances for residues](180.499.md) · 262 words
+- [40 C.F.R. § 180.500. Imazapyr; tolerances for residues](180.500.md) · 300 words
+- [40 C.F.R. § 180.501. Hydroprene; tolerances for residues](180.501.md) · 202 words
+- [40 C.F.R. § 180.502. Aminoethoxyvinylglycine hydrochloride (aviglycine HCl); tolerances for residues](180.502.md) · 69 words
+- [40 C.F.R. § 180.503. Cymoxanil, tolerance for residues](180.503.md) · 186 words
+- [40 C.F.R. § 180.505. Emamectin; tolerances for residues](180.505.md) · 532 words
+- [40 C.F.R. § 180.506. Cyclanilide; tolerances for residues](180.506.md) · 216 words
+- [40 C.F.R. § 180.507. Azoxystrobin; tolerances for residues](180.507.md) · 1,248 words
+- [40 C.F.R. § 180.509. Mefenpyr-diethyl; tolerance for residues](180.509.md) · 334 words
+- [40 C.F.R. § 180.510. Pyriproxyfen; tolerances for residues](180.510.md) · 917 words
+- [40 C.F.R. § 180.511. Buprofezin; tolerances for residues](180.511.md) · 899 words
+- [40 C.F.R. § 180.513. Chlorfenapyr; tolerances for residues](180.513.md) · 327 words
+- [40 C.F.R. § 180.514. Cloransulam-methyl; tolerances for residues](180.514.md) · 76 words
+- [40 C.F.R. § 180.515. Carfentrazone-ethyl; tolerances for residues](180.515.md) · 928 words
+- [40 C.F.R. § 180.516. Fludioxonil; tolerances for residues](180.516.md) · 1,085 words
+- [40 C.F.R. § 180.517. Fipronil; tolerances for residues](180.517.md) · 453 words
+- [40 C.F.R. § 180.518. Pyrimethanil; tolerances for residues](180.518.md) · 472 words
+- [40 C.F.R. § 180.519. Bromide ion and residual bromine; tolerances for residues](180.519.md) · 153 words
+- [40 C.F.R. § 180.521. Fumigants for grain-mill machinery; tolerances for residues](180.521.md) · 101 words
+- [40 C.F.R. § 180.522. Fumigants for processed grains used in production of fermented malt beverage; tolerances for residues](180.522.md) · 186 words
+- [40 C.F.R. § 180.523. Metaldehyde; tolerances for residues](180.523.md) · 426 words
+- [40 C.F.R. § 180.525. Resmethrin; tolerances for residues](180.525.md) · 152 words
+- [40 C.F.R. § 180.526. Synthetic isoparaffinic petroleum hydrocarbons; tolerances for residues](180.526.md) · 107 words
+- [40 C.F.R. § 180.527. Flufenacet, N-(4-fluorophenyl)-N-(1-methylethyl)-2-[[5-(trifluoromethyl)-1, 3, 4-thiadiazol-2-yl] oxy]acetamide and its metabolites containing the 4-fluoro-N-methylethyl benzenamine tolerances for residues](180.527.md) · 345 words
+- [40 C.F.R. § 180.532. Cyprodinil; tolerances for residues](180.532.md) · 643 words
+- [40 C.F.R. § 180.533. Esfenvalerate; tolerances for residues](180.533.md) · 700 words
+- [40 C.F.R. § 180.535. Fluroxypyr 1-methylheptyl ester; tolerances for residues](180.535.md) · 500 words
+- [40 C.F.R. § 180.537. Isoxaflutole; tolerances for residues](180.537.md) · 134 words
+- [40 C.F.R. § 180.540. Fenitrothion; tolerances for residues](180.540.md) · 81 words
+- [40 C.F.R. § 180.543. Diclosulam; tolerances for residues](180.543.md) · 64 words
+- [40 C.F.R. § 180.544. Methoxyfenozide; tolerances for residues](180.544.md) · 1,716 words
+- [40 C.F.R. § 180.545. Prallethrin; tolerances for residues](180.545.md) · 90 words
+- [40 C.F.R. § 180.546. Mefenoxam; tolerances for residues](180.546.md) · 409 words
+- [40 C.F.R. § 180.547. Prohexadione calcium; tolerances for residues](180.547.md) · 339 words
+- [40 C.F.R. § 180.549. Diflufenzopyr; tolerances for residues](180.549.md) · 135 words
+- [40 C.F.R. § 180.551. Fluthiacet-methyl; tolerances for residues](180.551.md) · 181 words
+- [40 C.F.R. § 180.552. Sulfosulfuron; tolerances for residues](180.552.md) · 208 words
+- [40 C.F.R. § 180.553. Fenhexamid; tolerances for residues](180.553.md) · 249 words
+- [40 C.F.R. § 180.554. Kresoxim-methyl; tolerances for residues](180.554.md) · 175 words
+- [40 C.F.R. § 180.555. Trifloxystrobin; tolerances for residues](180.555.md) · 1,037 words
+- [40 C.F.R. § 180.556. Pymetrozine; tolerances for residues](180.556.md) · 173 words
+- [40 C.F.R. § 180.557. Tetraconazole; tolerances for residues](180.557.md) · 440 words
+- [40 C.F.R. § 180.559. Clodinafop-propargyl; tolerances for residues](180.559.md) · 104 words
+- [40 C.F.R. § 180.560. Cloquintocet-mexyl; tolerances for residues](180.560.md) · 196 words
+- [40 C.F.R. § 180.561. Acibenzolar-](180.561.md) · 294 words
+- [40 C.F.R. § 180.562. Flucarbazone-sodium; tolerances for residues](180.562.md) · 203 words
+- [40 C.F.R. § 180.563. Ethametsulfuron-methyl; tolerances for residues](180.563.md) · 77 words
+- [40 C.F.R. § 180.564. Indoxacarb; tolerances for residues](180.564.md) · 819 words
+- [40 C.F.R. § 180.565. Thiamethoxam; tolerances for residues](180.565.md) · 992 words
+- [40 C.F.R. § 180.566. Fenpyroximate; tolerances for residues](180.566.md) · 771 words
+- [40 C.F.R. § 180.567. Zoxamide; tolerances for residues](180.567.md) · 242 words
+- [40 C.F.R. § 180.568. Flumioxazin; tolerances for residues](180.568.md) · 468 words
+- [40 C.F.R. § 180.569. Forchlorfenuron; tolerances for residues](180.569.md) · 242 words
+- [40 C.F.R. § 180.570. Isoxadifen-ethyl; tolerances for residues](180.570.md) · 195 words
+- [40 C.F.R. § 180.571. Mesotrione; tolerances for residues](180.571.md) · 328 words
+- [40 C.F.R. § 180.572. Bifenazate; tolerance for residues](180.572.md) · 747 words
+- [40 C.F.R. § 180.573. Tepraloxydim; tolerances for residues](180.573.md) · 590 words
+- [40 C.F.R. § 180.574. Fluazinam; tolerances for residues](180.574.md) · 1,388 words
+- [40 C.F.R. § 180.575. Sulfuryl fluoride; tolerances for residues](180.575.md) · 424 words
+- [40 C.F.R. § 180.576. Cyhalofop-butyl; tolerances for residues](180.576.md) · 97 words
+- [40 C.F.R. § 180.577. Bispyribac-sodium; tolerances for residues](180.577.md) · 92 words
+- [40 C.F.R. § 180.578. Acetamiprid; tolerances for residues](180.578.md) · 1,113 words
+- [40 C.F.R. § 180.579. Fenamidone; tolerances for residues](180.579.md) · 583 words
+- [40 C.F.R. § 180.580. Iodosulfuron-Methyl-Sodium; tolerances for residues](180.580.md) · 97 words
+- [40 C.F.R. § 180.581. Iprovalicarb; tolerances for residues](180.581.md) · 73 words
+- [40 C.F.R. § 180.582. Pyraclostrobin; tolerances for residues](180.582.md) · 1,032 words
+- [40 C.F.R. § 180.583. Triticonazole; tolerances for residues](180.583.md) · 82 words
+- [40 C.F.R. § 180.584. Tolylfluanid; tolerances for residues](180.584.md) · 81 words
+- [40 C.F.R. § 180.585. Pyraflufen-ethyl; tolerances for residues](180.585.md) · 474 words
+- [40 C.F.R. § 180.586. Clothianidin; tolerances for residues](180.586.md) · 638 words
+- [40 C.F.R. § 180.587. Famoxadone; tolerance for residues](180.587.md) · 352 words
+- [40 C.F.R. § 180.588. Quinoxyfen; tolerances for residues](180.588.md) · 161 words
+- [40 C.F.R. § 180.589. Boscalid; tolerances for residues](180.589.md) · 1,015 words
+- [40 C.F.R. § 180.590. 2, 6-Diisopropylnaphthalene (2, 6-DIPN); tolerances for residues](180.590.md) · 183 words
+- [40 C.F.R. § 180.591. Trifloxysulfuron; tolerances for residues](180.591.md) · 93 words
+- [40 C.F.R. § 180.592. Butafenacil; tolerances for residues](180.592.md) · 166 words
+- [40 C.F.R. § 180.593. Etoxazole; tolerances for residues](180.593.md) · 462 words
+- [40 C.F.R. § 180.594. Thiacloprid; tolerances for residues](180.594.md) · 311 words
+- [40 C.F.R. § 180.595. Flufenpyr-ethyl; tolerances for residues](180.595.md) · 169 words
+- [40 C.F.R. § 180.596. Fosthiazate; tolerances for residues](180.596.md) · 102 words
+- [40 C.F.R. § 180.597. Mesosulfuron-methyl; tolerances for residues](180.597.md) · 119 words
+- [40 C.F.R. § 180.598. Novaluron; tolerances for residues](180.598.md) · 1,592 words
+- [40 C.F.R. § 180.599. Acequinocyl; tolerances for residues](180.599.md) · 359 words
+- [40 C.F.R. § 180.600. Propoxycarbazone; tolerances for residues](180.600.md) · 179 words
+- [40 C.F.R. § 180.601. Cyazofamid; tolerances for residues](180.601.md) · 322 words
+- [40 C.F.R. § 180.602. Spiroxamine; tolerances for residues](180.602.md) · 125 words
+- [40 C.F.R. § 180.603. Dinotefuran; tolerances for residues](180.603.md) · 689 words
+- [40 C.F.R. § 180.604. Mepanipyrim; tolerances for residues](180.604.md) · 92 words
+- [40 C.F.R. § 180.605. Penoxsulam; tolerances for residues](180.605.md) · 161 words
+- [40 C.F.R. § 180.607. Spiromesifen; tolerances for residues](180.607.md) · 705 words
+- [40 C.F.R. § 180.608. Spirodiclofen; tolerances for residues](180.608.md) · 338 words
+- [40 C.F.R. § 180.609. Fluoxastrobin; tolerances for residues](180.609.md) · 660 words
+- [40 C.F.R. § 180.610. Aminopyralid; tolerances for residues](180.610.md) · 322 words
+- [40 C.F.R. § 180.611. Pinoxaden; tolerances for residues](180.611.md) · 383 words
+- [40 C.F.R. § 180.612. Topramezone; tolerances for residues](180.612.md) · 206 words
+- [40 C.F.R. § 180.613. Flonicamid; tolerances for residues](180.613.md) · 843 words
+- [40 C.F.R. § 180.614. Kasugamycin; tolerances for residues](180.614.md) · 241 words
+- [40 C.F.R. § 180.615. Amicarbazone; tolerances for residues](180.615.md) · 422 words
+- [40 C.F.R. § 180.616. Fenpropimorph; tolerances for residues](180.616.md) · 60 words
+- [40 C.F.R. § 180.617. Metconazole; tolerances for residues](180.617.md) · 417 words
+- [40 C.F.R. § 180.618. Benthiavalicarb-isopropyl; tolerance for residues](180.618.md) · 82 words
+- [40 C.F.R. § 180.619. Epoxiconazole; tolerances for residues](180.619.md) · 70 words
+- [40 C.F.R. § 180.620. Etofenprox; tolerances for residues](180.620.md) · 229 words
+- [40 C.F.R. § 180.621. Dithianon; tolerances for residues](180.621.md) · 109 words
+- [40 C.F.R. § 180.622. Ethaboxam; tolerances for residues](180.622.md) · 163 words
+- [40 C.F.R. § 180.623. Flufenoxuron; tolerances for residues](180.623.md) · 197 words
+- [40 C.F.R. § 180.624. Metrafenone; tolerances for residues](180.624.md) · 156 words
+- [40 C.F.R. § 180.625. Orthosulfamuron; tolerances for residues](180.625.md) · 117 words
+- [40 C.F.R. § 180.626. Prothioconazole; tolerances for residues](180.626.md) · 499 words
+- [40 C.F.R. § 180.627. Fluopicolide; tolerances for residues](180.627.md) · 446 words
+- [40 C.F.R. § 180.628. Chlorantraniliprole; tolerances for residues](180.628.md) · 1,118 words
+- [40 C.F.R. § 180.629. Flutriafol; tolerances for residues](180.629.md) · 801 words
+- [40 C.F.R. § 180.631. Pyrasulfotole; tolerances for residues](180.631.md) · 379 words
+- [40 C.F.R. § 180.632. Fenazaquin; Tolerances for residues](180.632.md) · 268 words
+- [40 C.F.R. § 180.633. Florasulam; tolerances for residues](180.633.md) · 271 words
+- [40 C.F.R. § 180.634. Tembotrione; tolerances for residues](180.634.md) · 294 words
+- [40 C.F.R. § 180.635. Spinetoram; tolerances for residues](180.635.md) · 1,015 words
+- [40 C.F.R. § 180.636. 1,3-dichloropropene; tolerances for residues](180.636.md) · 68 words
+- [40 C.F.R. § 180.637. Mandipropamid; tolerances for residues](180.637.md) · 505 words
+- [40 C.F.R. § 180.638. Pyroxsulam; tolerances for residues](180.638.md) · 125 words
+- [40 C.F.R. § 180.639. Flubendiamide; tolerances for residues](180.639.md) · 892 words
+- [40 C.F.R. § 180.640. Pyridalyl; tolerances for residues](180.640.md) · 88 words
+- [40 C.F.R. § 180.641. Spirotetramat; tolerances for residues](180.641.md) · 790 words
+- [40 C.F.R. § 180.643. Uniconazole; tolerances for residues](180.643.md) · 65 words
+- [40 C.F.R. § 180.644. Cyprosulfamide; tolerances for residues](180.644.md) · 182 words
+- [40 C.F.R. § 180.645. Thiencarbazone-methyl; tolerances for residues](180.645.md) · 384 words
+- [40 C.F.R. § 180.646. Ipconazole; tolerances for residues](180.646.md) · 132 words
+- [40 C.F.R. § 180.647. d-Phenothrin; tolerances for residues](180.647.md) · 65 words
+- [40 C.F.R. § 180.648. Meptyldinocap; tolerances for residues](180.648.md) · 62 words
+- [40 C.F.R. § 180.649. Saflufenacil; tolerances for residues](180.649.md) · 719 words
+- [40 C.F.R. § 180.650. Isoxaben; tolerances for residues](180.650.md) · 130 words
+- [40 C.F.R. § 180.651. Imazosulfuron; tolerances for residues](180.651.md) · 117 words
+- [40 C.F.R. § 180.652. Ethiprole; tolerances for residues](180.652.md) · 116 words
+- [40 C.F.R. § 180.653. Indaziflam; tolerances for residues](180.653.md) · 390 words
+- [40 C.F.R. § 180.654. Isopyrazam; tolerances for residues](180.654.md) · 147 words
+- [40 C.F.R. § 180.655. Flazasulfuron; tolerances for residues](180.655.md) · 116 words
+- [40 C.F.R. § 180.656. Amisulbrom; tolerances for residues](180.656.md) · 108 words
+- [40 C.F.R. § 180.657. Metaflumizone; tolerances for residues](180.657.md) · 365 words
+- [40 C.F.R. § 180.658. Penthiopyrad; tolerances for residues](180.658.md) · 795 words
+- [40 C.F.R. § 180.659. Pyroxasulfone; tolerances for residues](180.659.md) · 790 words
+- [40 C.F.R. § 180.660. Pyriofenone; tolerances for residues](180.660.md) · 192 words
+- [40 C.F.R. § 180.661. Fluopyram; tolerances for residues](180.661.md) · 942 words
+- [40 C.F.R. § 180.662. Trinexapac-ethyl; tolerances for residues](180.662.md) · 516 words
+- [40 C.F.R. § 180.663. Ametoctradin; tolerances for residues](180.663.md) · 170 words
+- [40 C.F.R. § 180.664. Penflufen; tolerances for residues](180.664.md) · 179 words
+- [40 C.F.R. § 180.665. Sedaxane; tolerances for residues](180.665.md) · 222 words
+- [40 C.F.R. § 180.666. Fluxapyroxad; tolerances for residues](180.666.md) · 784 words
+- [40 C.F.R. § 180.667. Cyflufenamid, tolerance for residues](180.667.md) · 158 words
+- [40 C.F.R. § 180.668. Sulfoxaflor; tolerances for residues](180.668.md) · 841 words
+- [40 C.F.R. § 180.669. Picoxystrobin; tolerances for residues](180.669.md) · 625 words
+- [40 C.F.R. § 180.671. Fenpyrazamine; tolerances for residues](180.671.md) · 148 words
+- [40 C.F.R. § 180.672. Cyantraniliprole; tolerances for residues](180.672.md) · 793 words
+- [40 C.F.R. § 180.673. Triforine; tolerances for residues](180.673.md) · 91 words
+- [40 C.F.R. § 180.674. Proquinazid; tolerances for residues](180.674.md) · 100 words
+- [40 C.F.R. § 180.675. Tolfenpyrad; tolerances for residues](180.675.md) · 507 words
+- [40 C.F.R. § 180.676. Fenpropidin; tolerances for residues](180.676.md) · 86 words
+- [40 C.F.R. § 180.677. Cyflumetofen; tolerances for residues](180.677.md) · 233 words
+- [40 C.F.R. § 180.678. Tricyclazole; tolerances for residues](180.678.md) · 93 words
+- [40 C.F.R. § 180.679. Flupyradifurone; tolerances for residues](180.679.md) · 861 words
+- [40 C.F.R. § 180.680. Fluensulfone; tolerances for residues](180.680.md) · 557 words
+- [40 C.F.R. § 180.681. Isofetamid; tolerances for residues](180.681.md) · 1,191 words
+- [40 C.F.R. § 180.682. Bicyclopyrone; tolerances for residues](180.682.md) · 371 words
+- [40 C.F.R. § 180.684. Benalaxyl-M; tolerances for residues](180.684.md) · 105 words
+- [40 C.F.R. § 180.685. Oxathiapiprolin; tolerances for residues](180.685.md) · 532 words
+- [40 C.F.R. § 180.686. Benzovindiflupyr; tolerances for residues](180.686.md) · 655 words
+- [40 C.F.R. § 180.687. Teflubenzuron; tolerances for residues](180.687.md) · 203 words
+- [40 C.F.R. § 180.688. Diethofencarb; tolerance for residue](180.688.md) · 95 words
+- [40 C.F.R. § 180.689. Aminocyclopyrachlor; tolerances for residues](180.689.md) · 193 words
+- [40 C.F.R. § 180.690. Mandestrobin; tolerances for residues](180.690.md) · 135 words
+- [40 C.F.R. § 180.691. Halauxifen-methyl; tolerances for residues](180.691.md) · 115 words
+- [40 C.F.R. § 180.692. Tioxazafen; tolerances for residues](180.692.md) · 141 words
+- [40 C.F.R. § 180.693. Benzobicyclon; tolerances for residues](180.693.md) · 74 words
+- [40 C.F.R. § 180.694. Cyclaniliprole; tolerances for residues](180.694.md) · 363 words
+- [40 C.F.R. § 180.696. Tolpyralate; tolerances for residues](180.696.md) · 287 words
+- [40 C.F.R. § 180.697. Flutianil; tolerances for residues](180.697.md) · 151 words
+- [40 C.F.R. § 180.698. Chlormequat chloride; tolerances for residues](180.698.md) · 269 words
+- [40 C.F.R. § 180.699. Pydiflumetofen; tolerances for residues](180.699.md) · 833 words
+- [40 C.F.R. § 180.700. Afidopyropen; tolerances for residues](180.700.md) · 493 words
+- [40 C.F.R. § 180.701. Pyrifluquinazon; tolerances for residues](180.701.md) · 354 words
+- [40 C.F.R. § 180.702. Bixafen; tolerances for residues](180.702.md) · 327 words
+- [40 C.F.R. § 180.703. 6-benzyladenine; tolerances for residues](180.703.md) · 105 words
+- [40 C.F.R. § 180.704. Sulfometuron-methyl; tolerances for residues](180.704.md) · 101 words
+- [40 C.F.R. § 180.705. Mefentrifluconazole; tolerances for residues](180.705.md) · 711 words
+- [40 C.F.R. § 180.706. Valifenalate; tolerances for residues](180.706.md) · 214 words
+- [40 C.F.R. § 180.708. Isotianil; tolerances for residues](180.708.md) · 83 words
+- [40 C.F.R. § 180.709. Tetraniliprole; tolerances for residues](180.709.md) · 515 words
+- [40 C.F.R. § 180.710. Pethoxamid; tolerances for residues](180.710.md) · 278 words
+- [40 C.F.R. § 180.711. 1-Aminocyclopropane-1-carboxylic acid (1-ACC); exemption from the requirement of a tolerance](180.711.md) · 29 words
+- [40 C.F.R. § 180.712. Inpyrfluxam; tolerances for residues](180.712.md) · 427 words
+- [40 C.F.R. § 180.713. Tiafenacil; tolerances for residues](180.713.md) · 554 words
+- [40 C.F.R. § 180.714. Broflanilide; tolerances for residues](180.714.md) · 426 words
+- [40 C.F.R. § 180.715. Fluxametamide; tolerances for residues](180.715.md) · 83 words
+- [40 C.F.R. § 180.716. Fluindapyr; tolerances for residues](180.716.md) · 414 words
+- [40 C.F.R. § 180.717. Trifludimoxazin; tolerances for residues](180.717.md) · 152 words
+- [40 C.F.R. § 180.718. Picarbutrazox; tolerances for residues](180.718.md) · 232 words
+- [40 C.F.R. § 180.719. Ipflufenoquin; tolerances for residues](180.719.md) · 88 words
+- [40 C.F.R. § 180.720. Fluazaindolizine; tolerances for residues](180.720.md) · 543 words
+- [40 C.F.R. § 180.721. Isoprothiolane; tolerances for residues](180.721.md) · 116 words
+- [40 C.F.R. § 180.722. Pyflubumide; tolerances for residues](180.722.md) · 86 words
+- [40 C.F.R. § 180.723. Spiropidion; tolerances for residues](180.723.md) · 319 words
+- [40 C.F.R. § 180.724. Benzpyrimoxan; tolerances for residues](180.724.md) · 107 words
+- [40 C.F.R. § 180.725. Pyraclonil; tolerances for residues](180.725.md) · 80 words
+- [40 C.F.R. § 180.726. Metamitron; tolerances for residues](180.726.md) · 93 words
+- [40 C.F.R. § 180.727. Florylpicoxamid; tolerances for residues](180.727.md) · 374 words
+- [40 C.F.R. § 180.728. Diflufenican; tolerances for residues](180.728.md) · 114 words
+- [40 C.F.R. § 180.729. Cyclobutrifluram; tolerances for residues](180.729.md) · 110 words
+- [40 C.F.R. § 180.730. Isocycloseram; tolerances for residues](180.730.md) · 968 words
+- [40 C.F.R. § 180.731. Epyrifenacil; tolerances for residues](180.731.md) · 134 words
+- [40 C.F.R. § 180.732. Fluoxapiprolin; tolerances for residues](180.732.md) · 172 words
+
+## Part 180. Tolerances and Exemptions for Pesticide Chemical Residues in Food, Subpart D. Exemptions From Tolerances
+
+- [40 C.F.R. § 180.900. Exemptions from the requirement of a tolerance](180.900.md) · 47 words
+- [40 C.F.R. § 180.905. Pesticide chemicals; exemptions from the requirement of a tolerance](180.905.md) · 107 words
+- [40 C.F.R. § 180.910. Inert ingredients used pre- and post-harvest; exemptions from the requirement of a tolerance](180.910.md) · 7,666 words
+- [40 C.F.R. § 180.920. Inert ingredients used pre-harvest; exemptions from the requirement of a tolerance](180.920.md) · 4,565 words
+- [40 C.F.R. § 180.930. Inert ingredients applied to animals; exemptions from the requirement of a tolerance](180.930.md) · 5,105 words
+- [40 C.F.R. § 180.940. Tolerance exemptions for active and inert ingredients for use in antimicrobial formulations (Food-contact surface sanitizing solutions)](180.940.md) · 17,138 words
+- [40 C.F.R. § 180.950. Tolerance exemptions for minimal risk active and inert ingredients](180.950.md) · 1,161 words
+- [40 C.F.R. § 180.960. Polymers; exemptions from the requirement of a tolerance](180.960.md) · 6,330 words
+- [40 C.F.R. § 180.1011. Viable spores of the microorganism](180.1011.md) · 295 words
+- [40 C.F.R. § 180.1016. Ethylene; exemption from the requirement of a tolerance](180.1016.md) · 100 words
+- [40 C.F.R. § 180.1017. Diatomaceous earth; exemption from the requirement of a tolerance](180.1017.md) · 150 words
+- [40 C.F.R. § 180.1019. Sulfuric acid; exemption from the requirement of a tolerance](180.1019.md) · 135 words
+- [40 C.F.R. § 180.1020. Sodium chlorate; exemption from the requirement of a tolerance](180.1020.md) · 96 words
+- [40 C.F.R. § 180.1021. Copper; exemption from the requirement of a tolerance](180.1021.md) · 364 words
+- [40 C.F.R. § 180.1022. Iodine-detergent complex; exemption from the requirement of a tolerance](180.1022.md) · 81 words
+- [40 C.F.R. § 180.1023. Propanoic acid; exemptions from the requirement of a tolerance](180.1023.md) · 255 words
+- [40 C.F.R. § 180.1025. Xylene; exemption from the requirement of a tolerance](180.1025.md) · 152 words
+- [40 C.F.R. § 180.1027. Nuclear polyhedrosis virus of Heliothis zea; exemption from the requirement of a tolerance](180.1027.md) · 172 words
+- [40 C.F.R. § 180.1033. Methoprene; exemption from the requirement of a tolerance](180.1033.md) · 21 words
+- [40 C.F.R. § 180.1037. Polybutenes; exemption from the requirement of a tolerance](180.1037.md) · 91 words
+- [40 C.F.R. § 180.1040. Ethylene glycol; exemption from the requirement of a tolerance](180.1040.md) · 24 words
+- [40 C.F.R. § 180.1041. Nosema locustae; exemption from the requirement of a tolerance](180.1041.md) · 21 words
+- [40 C.F.R. § 180.1043. Gossyplure; exemption from the requirement of a tolerance](180.1043.md) · 36 words
+- [40 C.F.R. § 180.1049. Carbon dioxide; exemption from the requirement of a tolerance](180.1049.md) · 26 words
+- [40 C.F.R. § 180.1050. Nitrogen; exemption from the requirements of a tolerance](180.1050.md) · 27 words
+- [40 C.F.R. § 180.1052. 2,2,5-trimethyl-3-dichloroacetyl-1,3-oxazolidine; exemption from the requirement of a tolerance](180.1052.md) · 51 words
+- [40 C.F.R. § 180.1054. Calcium hypochlorite; exemptions from the requirement of a tolerance](180.1054.md) · 51 words
+- [40 C.F.R. § 180.1056. Boiled linseed oil; exemption from requirement of tolerance](180.1056.md) · 63 words
+- [40 C.F.R. § 180.1057. Phytophthora palmivora; exemption from requirement of tolerance](180.1057.md) · 19 words
+- [40 C.F.R. § 180.1058. Sodium diacetate; exemption from the requirement of a tolerance](180.1058.md) · 50 words
+- [40 C.F.R. § 180.1064. Tomato pinworm insect pheromone; exemption from the requirement of a tolerance](180.1064.md) · 77 words
+- [40 C.F.R. § 180.1065. 2-Amino-4,5-dihydro-6-methyl-4-propyl-s-triazolo(1,5-alpha)pyrimidin-5-one; exemption from the requirement of a tolerance](180.1065.md) · 63 words
+- [40 C.F.R. § 180.1067. Methyl eugenol and malathion combination; exemption from the requirement of a tolerance](180.1067.md) · 125 words
+- [40 C.F.R. § 180.1068. C](180.1068.md) · 33 words
+- [40 C.F.R. § 180.1069. (](180.1069.md) · 33 words
+- [40 C.F.R. § 180.1070. Sodium chlorite; exemption from the requirement of a tolerance](180.1070.md) · 43 words
+- [40 C.F.R. § 180.1071. Peanuts, Tree Nuts, Milk, Soybeans, Eggs, Fish, Crustacea, and Wheat; exemption from the requirement of a tolerance](180.1071.md) · 387 words
+- [40 C.F.R. § 180.1072. Poly-](180.1072.md) · 68 words
+- [40 C.F.R. § 180.1073. Isomate-M; exemption from the requirement of a tolerance](180.1073.md) · 50 words
+- [40 C.F.R. § 180.1074. F.D.&C. Blue No. 1; exemption from the requirement of a tolerance](180.1074.md) · 20 words
+- [40 C.F.R. § 180.1075. ](180.1075.md) · 40 words
+- [40 C.F.R. § 180.1076. Viable spores of the microorganism](180.1076.md) · 198 words
+- [40 C.F.R. § 180.1080. Plant volatiles and pheromone; exemptions from the requirement of a tolerance](180.1080.md) · 40 words
+- [40 C.F.R. § 180.1083. Dimethyl sulfoxide; exemption from the requirement of a tolerance](180.1083.md) · 63 words
+- [40 C.F.R. § 180.1084. Monocarbamide dihydrogen sulfate; exemption from the requirement of a tolerance](180.1084.md) · 25 words
+- [40 C.F.R. § 180.1086. 3,7,11-Trimethyl-1,6,10-dodecatriene-1-ol and 3,7,11-trimethyl-2,6,10-dodecatriene-3-ol; exemption from the requirement of a tolerance](180.1086.md) · 25 words
+- [40 C.F.R. § 180.1087. Sesame stalks; exemption from the requirement of a tolerance](180.1087.md) · 89 words
+- [40 C.F.R. § 180.1089. Poly-](180.1089.md) · 23 words
+- [40 C.F.R. § 180.1090. Lactic acid, including l-lactic acid; exemption from the requirement of a tolerance](180.1090.md) · 90 words
+- [40 C.F.R. § 180.1091. Aluminum isopropoxide and aluminum secondary butoxide; exemption from the requirement of a tolerance](180.1091.md) · 45 words
+- [40 C.F.R. § 180.1092. Menthol; exemption from the requirement of a tolerance](180.1092.md) · 35 words
+- [40 C.F.R. § 180.1095. Chlorine gas; exemptions from the requirement of a tolerance](180.1095.md) · 22 words
+- [40 C.F.R. § 180.1097. GBM-ROPE; exemption from the requirement of a tolerance](180.1097.md) · 44 words
+- [40 C.F.R. § 180.1098. Gibberellins [Gibberellic Acids (GA3 and GA4 + GA7), and Sodium or Potassium Gibberellate]; exemption from the requirement of a tolerance](180.1098.md) · 55 words
+- [40 C.F.R. § 180.1100. ](180.1100.md) · 52 words
+- [40 C.F.R. § 180.1101. Parasitic (parasitoid) and predatory insects; exemption from the requirement of a tolerance](180.1101.md) · 122 words
+- [40 C.F.R. § 180.1102. ](180.1102.md) · 32 words
+- [40 C.F.R. § 180.1103. Isomate-C; exemption from the requirement of a tolerance](180.1103.md) · 42 words
+- [40 C.F.R. § 180.1110. 3-Carbamyl-2,4,5-trichlorobenzoic acid; exemption from the requirement of a tolerance](180.1110.md) · 74 words
+- [40 C.F.R. § 180.1111. ](180.1111.md) · 28 words
+- [40 C.F.R. § 180.1114. ](180.1114.md) · 49 words
+- [40 C.F.R. § 180.1118. ](180.1118.md) · 33 words
+- [40 C.F.R. § 180.1119. Azadirachtin; exemption from the requirement of a tolerance](180.1119.md) · 43 words
+- [40 C.F.R. § 180.1120. ](180.1120.md) · 34 words
+- [40 C.F.R. § 180.1121. Boric acid and its salts, borax (sodium borate decahydrate), disodium octaborate tetrahydrate, boric oxide (boric anhydride), sodium borate and sodium metaborate; exemptions from the requirement of a tolerance](180.1121.md) · 63 words
+- [40 C.F.R. § 180.1122. Inert ingredients of semiochemical dispensers; exemptions from the requirement of a tolerance](180.1122.md) · 216 words
+- [40 C.F.R. § 180.1124. Arthropod pheromones; exemption from the requirement of a tolerance](180.1124.md) · 55 words
+- [40 C.F.R. § 180.1126. Codlure, (E,E)-8,10-Dodecadien-1-ol; exemption from the requirement of a tolerance](180.1126.md) · 210 words
+- [40 C.F.R. § 180.1127. Biochemical pesticide plant floral volatile attractant compounds: cinnamaldehyde, cinnamyl alcohol, 4-methoxy cinnamaldehyde, 3-phenyl propanol, 4-methoxy phenethyl alcohol, indole, and 1,2,4-trimethoxybenzene; exemptions from the requirement of a tolerance](180.1127.md) · 210 words
+- [40 C.F.R. § 180.1128. ](180.1128.md) · 41 words
+- [40 C.F.R. § 180.1130. N-(n-octyl)-2-pyrrolidone and N-(n-dodecyl)-2-pyrrolidone; exemptions from the requirement of a tolerance](180.1130.md) · 91 words
+- [40 C.F.R. § 180.1135. ](180.1135.md) · 38 words
+- [40 C.F.R. § 180.1139. Sodium 5-nitroguaiacolate; exemption from the requirement of a tolerance](180.1139.md) · 52 words
+- [40 C.F.R. § 180.1140. Sodium](180.1140.md) · 52 words
+- [40 C.F.R. § 180.1141. Sodium](180.1141.md) · 52 words
+- [40 C.F.R. § 180.1142. 1,4-Dimethylnaphthalene; exemption from the requirement of a tolerance](180.1142.md) · 37 words
+- [40 C.F.R. § 180.1143. Methyl anthranilate; exemption from the requirement of a tolerance](180.1143.md) · 29 words
+- [40 C.F.R. § 180.1145. ](180.1145.md) · 23 words
+- [40 C.F.R. § 180.1146. ](180.1146.md) · 29 words
+- [40 C.F.R. § 180.1148. Occlusion Bodies of the Granulosis Virus of](180.1148.md) · 36 words
+- [40 C.F.R. § 180.1149. Inclusion bodies of the multi-nuclear polyhedrosis virus of](180.1149.md) · 38 words
+- [40 C.F.R. § 180.1150. 6-Benzyladenine; exemption from the requirement of a tolerance](180.1150.md) · 55 words
+- [40 C.F.R. § 180.1153. Lepidopteran pheromones; exemption from the requirement of a tolerance](180.1153.md) · 125 words
+- [40 C.F.R. § 180.1156. Cinnamaldehyde; exemption from the requirement of a tolerance](180.1156.md) · 30 words
+- [40 C.F.R. § 180.1157. Cytokinins; exemption from the requirement of a tolerance](180.1157.md) · 51 words
+- [40 C.F.R. § 180.1158. Auxins; exemption from the requirement of a tolerance](180.1158.md) · 49 words
+- [40 C.F.R. § 180.1159. Pelargonic (nonanoic) acid; exemption from the requirement of tolerances](180.1159.md) · 196 words
+- [40 C.F.R. § 180.1160. Jojoba oil; exemption from the requirement of a tolerance](180.1160.md) · 60 words
+- [40 C.F.R. § 180.1161. Clarified hydrophobic extract of neem oil; exemption from the requirement of a tolerance](180.1161.md) · 24 words
+- [40 C.F.R. § 180.1162. Acrylate polymers and copolymers; exemption from the requirement of a tolerance](180.1162.md) · 226 words
+- [40 C.F.R. § 180.1163. Killed](180.1163.md) · 56 words
+- [40 C.F.R. § 180.1165. Capsaicin; exemption from the requirement of a tolerance](180.1165.md) · 27 words
+- [40 C.F.R. § 180.1167. Allyl isothiocyanate as a component of food grade oil of mustard; exemption from the requirement of a tolerance](180.1167.md) · 40 words
+- [40 C.F.R. § 180.1176. Sodium bicarbonate; exemption from the requirement of a tolerance](180.1176.md) · 34 words
+- [40 C.F.R. § 180.1177. Potassium bicarbonate; exemption from the requirement of a tolerance](180.1177.md) · 34 words
+- [40 C.F.R. § 180.1178. Formic acid; exemption from the requirement of a tolerance](180.1178.md) · 39 words
+- [40 C.F.R. § 180.1179. Plant extract derived from](180.1179.md) · 43 words
+- [40 C.F.R. § 180.1180. Kaolin; exemption from the requirement of a tolerance](180.1180.md) · 30 words
+- [40 C.F.R. § 180.1181. ](180.1181.md) · 30 words
+- [40 C.F.R. § 180.1187. L-glutamic acid; exemption from the requirement of a tolerance](180.1187.md) · 22 words
+- [40 C.F.R. § 180.1188. Gamma aminobutyric acid; exemption from the requirement of a tolerance](180.1188.md) · 23 words
+- [40 C.F.R. § 180.1189. Methyl salicylate; exemption from the requirement of a tolerance](180.1189.md) · 53 words
+- [40 C.F.R. § 180.1191. Ferric phosphate; exemption from the requirement of a tolerance](180.1191.md) · 28 words
+- [40 C.F.R. § 180.1193. Potassium dihydrogen phosphate; exemption from the requirement of a tolerance](180.1193.md) · 28 words
+- [40 C.F.R. § 180.1195. Titanium dioxide](180.1195.md) · 158 words
+- [40 C.F.R. § 180.1196. Peroxyacetic acid; exemption from the requirement of a tolerance](180.1196.md) · 191 words
+- [40 C.F.R. § 180.1197. Hydrogen peroxide; exemption from the requirement of a tolerance](180.1197.md) · 35 words
+- [40 C.F.R. § 180.1198. ](180.1198.md) · 28 words
+- [40 C.F.R. § 180.1199. Lysophosphatidylethanolamine (LPE); exemption from the requirement of a tolerance](180.1199.md) · 23 words
+- [40 C.F.R. § 180.1202. ](180.1202.md) · 26 words
+- [40 C.F.R. § 180.1204. Harpin protein; exemption from the requirement of a tolerance](180.1204.md) · 205 words
+- [40 C.F.R. § 180.1205. ](180.1205.md) · 41 words
+- [40 C.F.R. § 180.1206. ](180.1206.md) · 51 words
+- [40 C.F.R. § 180.1207. N-acyl sarcosines and sodium N-acyl sarcosinates; exemption from the requirement of a tolerance](180.1207.md) · 120 words
+- [40 C.F.R. § 180.1209. ](180.1209.md) · 35 words
+- [40 C.F.R. § 180.1210. Phosphorous acid; exemption from the requirement of a tolerance](180.1210.md) · 96 words
+- [40 C.F.R. § 180.1212. ](180.1212.md) · 26 words
+- [40 C.F.R. § 180.1213. ](180.1213.md) · 28 words
+- [40 C.F.R. § 180.1218. Indian Meal Moth Granulosis Virus; exemption from the requirement of a tolerance](180.1218.md) · 29 words
+- [40 C.F.R. § 180.1219. Foramsulfuron; exemption from the requirement of a tolerance](180.1219.md) · 51 words
+- [40 C.F.R. § 180.1220. 1-Methylcyclopropene; exemption from the requirement of a tolerance](180.1220.md) · 49 words
+- [40 C.F.R. § 180.1222. Sucrose octanoate esters; exemption from the requirement of a tolerance](180.1222.md) · 38 words
+- [40 C.F.R. § 180.1223. Imazamox; exemption from the requirement of a tolerance](180.1223.md) · 30 words
+- [40 C.F.R. § 180.1224. ](180.1224.md) · 45 words
+- [40 C.F.R. § 180.1225. Capric (decanoic) acid; exemption from the requirement of a tolerance](180.1225.md) · 82 words
+- [40 C.F.R. § 180.1226. ](180.1226.md) · 36 words
+- [40 C.F.R. § 180.1228. Diallyl sulfides; exemption from the requirement of a tolerance](180.1228.md) · 23 words
+- [40 C.F.R. § 180.1230. Ferrous sulfate; exemption from the requirement of a tolerance](180.1230.md) · 15 words
+- [40 C.F.R. § 180.1231. Lime; exemption from the requirement of a tolerance](180.1231.md) · 14 words
+- [40 C.F.R. § 180.1232. Lime-sulfur; exemption from the requirement of a tolerance](180.1232.md) · 14 words
+- [40 C.F.R. § 180.1233. Potassium sorbate; exemption from the requirement of a tolerance](180.1233.md) · 15 words
+- [40 C.F.R. § 180.1234. Sodium carbonate; exemption from the requirement of a tolerance](180.1234.md) · 15 words
+- [40 C.F.R. § 180.1235. Sodium hypochlorite; exemption from the requirement of a tolerance](180.1235.md) · 15 words
+- [40 C.F.R. § 180.1236. Sulfur; exemption from the requirement of a tolerance](180.1236.md) · 14 words
+- [40 C.F.R. § 180.1237. Sodium metasilicate; exemption from the requirement of a tolerance](180.1237.md) · 107 words
+- [40 C.F.R. § 180.1240. Thymol; exemption from the requirement of a tolerance](180.1240.md) · 67 words
+- [40 C.F.R. § 180.1243. ](180.1243.md) · 31 words
+- [40 C.F.R. § 180.1244. Ammonium bicarbonate; exemption from the requirement of a tolerance](180.1244.md) · 29 words
+- [40 C.F.R. § 180.1245. Rhamnolipid biosurfactant; exemption from the requirement of a tolerance](180.1245.md) · 32 words
+- [40 C.F.R. § 180.1246. Yeast Extract Hydrolysate from](180.1246.md) · 35 words
+- [40 C.F.R. § 180.1248. Exemption of citronellol from the requirement of a tolerance](180.1248.md) · 23 words
+- [40 C.F.R. § 180.1250. C8, C10, and C12 fatty acid monoesters of glycerol and propylene glycol; exemption from the requirement of a tolerance](180.1250.md) · 57 words
+- [40 C.F.R. § 180.1251. Geraniol; exemption from the requirement of a tolerance](180.1251.md) · 23 words
+- [40 C.F.R. § 180.1253. ](180.1253.md) · 35 words
+- [40 C.F.R. § 180.1254. ](180.1254.md) · 44 words
+- [40 C.F.R. § 180.1255. ](180.1255.md) · 36 words
+- [40 C.F.R. § 180.1257. Purpureocillium lilacinum strain 251; exemption from the requirement of a tolerance](180.1257.md) · 34 words
+- [40 C.F.R. § 180.1258. Acetic acid; exemption from the requirement of a tolerance](180.1258.md) · 125 words
+- [40 C.F.R. § 180.1259. ](180.1259.md) · 29 words
+- [40 C.F.R. § 180.1260. ](180.1260.md) · 44 words
+- [40 C.F.R. § 180.1261. ](180.1261.md) · 30 words
+- [40 C.F.R. § 180.1262. Sorbitol octanoate; exemption from the requirement of a tolerance](180.1262.md) · 28 words
+- [40 C.F.R. § 180.1263. Tetrahydrofurfuryl alcohol; exemption from the requirement of a tolerance](180.1263.md) · 137 words
+- [40 C.F.R. § 180.1267. ](180.1267.md) · 23 words
+- [40 C.F.R. § 180.1268. Potassium silicate; exemption from the requirement of a tolerance](180.1268.md) · 43 words
+- [40 C.F.R. § 180.1269. ](180.1269.md) · 34 words
+- [40 C.F.R. § 180.1270. Isophorone; exemption from the requirement of a tolerance](180.1270.md) · 33 words
+- [40 C.F.R. § 180.1271. Eucalyptus oil; exemption from the requirement of a tolerance](180.1271.md) · 42 words
+- [40 C.F.R. § 180.1272. ](180.1272.md) · 23 words
+- [40 C.F.R. § 180.1273. Beauveria bassiana HF23; exemption from the requirement of a tolerance](180.1273.md) · 38 words
+- [40 C.F.R. § 180.1274. Tris (2-ethylhexyl) phosphate; exemption from the requirement of a tolerance](180.1274.md) · 102 words
+- [40 C.F.R. § 180.1275. Pythium oligandrum DV 74; exemption from the requirement of a tolerance](180.1275.md) · 29 words
+- [40 C.F.R. § 180.1276. Tobacco mild green mosaic tobamovirus strain U2; exemption from the requirement of a tolerance](180.1276.md) · 48 words
+- [40 C.F.R. § 180.1277. Dibasic esters; exemption from the requirement of a tolerance](180.1277.md) · 39 words
+- [40 C.F.R. § 180.1278. ](180.1278.md) · 23 words
+- [40 C.F.R. § 180.1280. Poly(hexamethylenebiguanide) hydrochloride (PHMB); exemption from the requirement of a tolerance](180.1280.md) · 49 words
+- [40 C.F.R. § 180.1281. S-Abscisic Acid, (S)-5-(1-hydroxy-2,6,6-trimethyl-4-oxo-1-cyclohex-2-enyl)-3-methyl-penta-(2Z,4E)-dienoic Acid; exemption from the requirement of a tolerance](180.1281.md) · 30 words
+- [40 C.F.R. § 180.1282. Bacillus firmus I-1582; exemption from the requirement of a tolerance](180.1282.md) · 29 words
+- [40 C.F.R. § 180.1283. (Z)-7,8-epoxy-2-methyloctadecane (Disparlure); exemption from the requirement of a tolerance](180.1283.md) · 58 words
+- [40 C.F.R. § 180.1284. Ammonium salts of higher fatty acids (C](180.1284.md) · 35 words
+- [40 C.F.R. § 180.1285. Polyoxin D zinc salt; exemption from the requirement of a tolerance](180.1285.md) · 37 words
+- [40 C.F.R. § 180.1287. Extract of](180.1287.md) · 29 words
+- [40 C.F.R. § 180.1288. Tristyrylphenol ethoxylates; exemption from the requirement of a tolerance](180.1288.md) · 72 words
+- [40 C.F.R. § 180.1289. ](180.1289.md) · 31 words
+- [40 C.F.R. § 180.1290. ](180.1290.md) · 35 words
+- [40 C.F.R. § 180.1291. Cold pressed neem oil; exemption from the requirement of a tolerance](180.1291.md) · 23 words
+- [40 C.F.R. § 180.1292. Ulocladium oudemansii (U3 Strain); exemption from the requirement of a tolerance](180.1292.md) · 44 words
+- [40 C.F.R. § 180.1293. Trichoderma gamsii strain ICC 080; exemption from the requirement of a tolerance](180.1293.md) · 32 words
+- [40 C.F.R. § 180.1294. Trichoderma asperellum strain ICC 012; exemption from the requirement of a tolerance](180.1294.md) · 32 words
+- [40 C.F.R. § 180.1295. Laminarin; exemption from the requirement of a tolerance](180.1295.md) · 25 words
+- [40 C.F.R. § 180.1296. Terpene Constituents α-terpinene, d-limonene and p-cymene, of the Extract of Chenopodium](180.1296.md) · 45 words
+- [40 C.F.R. § 180.1297. Homobrassinolide; exemption from the requirement of a tolerance](180.1297.md) · 34 words
+- [40 C.F.R. § 180.1298. Trichoderma hamatum isolate 382; exemption from the requirement of a tolerance](180.1298.md) · 36 words
+- [40 C.F.R. § 180.1299. Prohydrojasmon; exemption from the requirement of a tolerance](180.1299.md) · 42 words
+- [40 C.F.R. § 180.1300. Potassium hypochlorite; exemption from the requirement of a tolerance](180.1300.md) · 20 words
+- [40 C.F.R. § 180.1301. ](180.1301.md) · 67 words
+- [40 C.F.R. § 180.1302. Sodium Ferric Ethylenediaminetetraacetate (EDTA); exemption from the requirement of a tolerance](180.1302.md) · 35 words
+- [40 C.F.R. § 180.1303. Metarhizium anisopliae strain F52; exemption from the requirement of a tolerance](180.1303.md) · 39 words
+- [40 C.F.R. § 180.1304. Pseudomonas fluorescens strain CL145A; exemption from the requirement of a tolerance](180.1304.md) · 28 words
+- [40 C.F.R. § 180.1305. Chromobacterium subtsugae strain PRAA4-1](180.1305.md) · 39 words
+- [40 C.F.R. § 180.1306. Isaria fumosorosea (formerly Paecilomyces fumosoroseus) Apopka strain 97; exemption from the requirement of a tolerance](180.1306.md) · 42 words
+- [40 C.F.R. § 180.1307. Bacteriophage of Clavibacter michiganensis subspecies michiganensis; exemption from the requirement of a tolerance](180.1307.md) · 41 words
+- [40 C.F.R. § 180.1308. Bacillus amyloliquefaciens strain D747; exemption from the requirement of a tolerance](180.1308.md) · 34 words
+- [40 C.F.R. § 180.1309. Bacillus subtilis strain CX-9060; exemption from the requirement of a tolerance](180.1309.md) · 36 words
+- [40 C.F.R. § 180.1310. Trichoderma virens strain G-41; exemption from the requirement of a tolerance](180.1310.md) · 36 words
+- [40 C.F.R. § 180.1311. ](180.1311.md) · 34 words
+- [40 C.F.R. § 180.1312. ](180.1312.md) · 38 words
+- [40 C.F.R. § 180.1313. ](180.1313.md) · 32 words
+- [40 C.F.R. § 180.1314. Killed, nonviable](180.1314.md) · 42 words
+- [40 C.F.R. § 180.1315. Natamycin; exemption from the requirement of a tolerance](180.1315.md) · 42 words
+- [40 C.F.R. § 180.1316. Pasteuria spp. (Rotylenchulus reniformis nematode)—Pr3; exemption from the requirement of a tolerance](180.1316.md) · 40 words
+- [40 C.F.R. § 180.1317. Pesticide chemicals; exemption from the requirements of a tolerance](180.1317.md) · 46 words
+- [40 C.F.R. § 180.1318. 3-decen-2-one; exemption from the requirement of a tolerance](180.1318.md) · 39 words
+- [40 C.F.R. § 180.1319. Banda de](180.1319.md) · 60 words
+- [40 C.F.R. § 180.1320. Methyl jasmonate; exemption from the requirement of a tolerance](180.1320.md) · 27 words
+- [40 C.F.R. § 180.1321. Complex Polymeric Polyhydroxy Acids (CPPA); exemption from the requirement of a tolerance](180.1321.md) · 37 words
+- [40 C.F.R. § 180.1322. ](180.1322.md) · 44 words
+- [40 C.F.R. § 180.1323. Ethyl-2E,4Z-decadienoate (Pear Ester); exemption from the requirement of a tolerance](180.1323.md) · 36 words
+- [40 C.F.R. § 180.1324. GS-omega/kappa-Hxtx-Hv1a; exemption from the requirement of a tolerance](180.1324.md) · 35 words
+- [40 C.F.R. § 180.1325. Heat-killed](180.1325.md) · 49 words
+- [40 C.F.R. § 180.1326. ](180.1326.md) · 34 words
+- [40 C.F.R. § 180.1327. Tetraacetylethylenediamine (TAED) and its metabolite Diacetylethylenediamine (DAED); Exemption from the Requirement of a Tolerance](180.1327.md) · 44 words
+- [40 C.F.R. § 180.1328. Beauveria bassiana strain ANT-03; exemption from the requirement of a tolerance](180.1328.md) · 40 words
+- [40 C.F.R. § 180.1329. Bacillus subtilis strain IAB/BS03, exemption from the requirement of a tolerance](180.1329.md) · 34 words
+- [40 C.F.R. § 180.1330. 1-Octanol; exemption from the requirement of a tolerance](180.1330.md) · 37 words
+- [40 C.F.R. § 180.1331. Trichoderma asperelloides strain JM41R; exemption from the requirement of a tolerance](180.1331.md) · 34 words
+- [40 C.F.R. § 180.1332. Lavandulyl senecioate; exemption from the requirement of a tolerance](180.1332.md) · 49 words
+- [40 C.F.R. § 180.1333. Potassium Salts of Hops Beta acids; exemption from the requirement of a tolerance](180.1333.md) · 44 words
+- [40 C.F.R. § 180.1334. Choline Chloride; Exemption from the Requirement of a Tolerance](180.1334.md) · 38 words
+- [40 C.F.R. § 180.1335. Isaria fumosorosea strain FE 9901; exemption from the requirement of a tolerance](180.1335.md) · 35 words
+- [40 C.F.R. § 180.1336. Bacillus amyloliquefaciens strain PTA-4838; exemption from the requirement of a tolerance](180.1336.md) · 23 words
+- [40 C.F.R. § 180.1337. Citrus tristeza virus (CTV) strain T36 expressing Spinach Defensin Proteins SoD2, SoD2-1, and SoD2*; exemption from the requirement of a tolerance](180.1337.md) · 49 words
+- [40 C.F.R. § 180.1338. ](180.1338.md) · 47 words
+- [40 C.F.R. § 180.1339. ](180.1339.md) · 36 words
+- [40 C.F.R. § 180.1340. Muscodor albus strain SA-13 and the volatiles produced on rehydration; exemption from the requirement of a tolerance](180.1340.md) · 40 words
+- [40 C.F.R. § 180.1341. ](180.1341.md) · 34 words
+- [40 C.F.R. § 180.1342. ](180.1342.md) · 64 words
+- [40 C.F.R. § 180.1343. Tartrazine; exemption from the requirement of a tolerance](180.1343.md) · 38 words
+- [40 C.F.R. § 180.1344. Cyclaniliprole; exemption from the requirement of a tolerance](180.1344.md) · 66 words
+- [40 C.F.R. § 180.1345. 1-Triacontanol; exemption from the requirement of a tolerance](180.1345.md) · 20 words
+- [40 C.F.R. § 180.1346. 1,3-Dibromo-5,5-Dimethylhydantoin; exemption from the requirement of a tolerance](180.1346.md) · 33 words
+- [40 C.F.R. § 180.1347. ](180.1347.md) · 34 words
+- [40 C.F.R. § 180.1348. ](180.1348.md) · 34 words
+- [40 C.F.R. § 180.1349. Maleic hydrazide; exemption from the requirement of a tolerance](180.1349.md) · 31 words
+- [40 C.F.R. § 180.1350. ](180.1350.md) · 34 words
+- [40 C.F.R. § 180.1351. ](180.1351.md) · 34 words
+- [40 C.F.R. § 180.1352. Methyl-alpha-D-mannopyranoside (Alpha methyl mannoside); exemption from the requirement of a tolerance](180.1352.md) · 24 words
+- [40 C.F.R. § 180.1353. Lipochitooligosaccharide (LCO) SP104; exemption from the requirement of a tolerance](180.1353.md) · 35 words
+- [40 C.F.R. § 180.1354. Flutianil; exemption from the requirement of a tolerance](180.1354.md) · 62 words
+- [40 C.F.R. § 180.1355. Duddingtonia flagrans strain IAH 1297; exemption from the requirement of a tolerance](180.1355.md) · 35 words
+- [40 C.F.R. § 180.1356. Extract of](180.1356.md) · 35 words
+- [40 C.F.R. § 180.1357. Cerevisane (cell walls of](180.1357.md) · 38 words
+- [40 C.F.R. § 180.1358. ](180.1358.md) · 64 words
+- [40 C.F.R. § 180.1359. Bacteriophage active against](180.1359.md) · 42 words
+- [40 C.F.R. § 180.1360. Bacteriophage active against Xanthomonas citri subsp. citri; exemption from the requirement of a tolerance](180.1360.md) · 54 words
+- [40 C.F.R. § 180.1361. ](180.1361.md) · 36 words
+- [40 C.F.R. § 180.1362. ](180.1362.md) · 36 words
+- [40 C.F.R. § 180.1363. ](180.1363.md) · 34 words
+- [40 C.F.R. § 180.1364. Chlorate; exemption from the requirement of a tolerance](180.1364.md) · 118 words
+- [40 C.F.R. § 180.1365. Bacteriophage active against](180.1365.md) · 51 words
+- [40 C.F.R. § 180.1366. 24-Epibrassinolide; exemption from the requirement of a tolerance](180.1366.md) · 32 words
+- [40 C.F.R. § 180.1367. ](180.1367.md) · 36 words
+- [40 C.F.R. § 180.1368. ](180.1368.md) · 34 words
+- [40 C.F.R. § 180.1369. ](180.1369.md) · 36 words
+- [40 C.F.R. § 180.1370. Lipochitoolgiosaccharide (LCO) MOR116; exemption from the requirement of a tolerance](180.1370.md) · 34 words
+- [40 C.F.R. § 180.1371. Florpyrauxifen-benzyl; exemption from the requirement of a tolerance](180.1371.md) · 40 words
+- [40 C.F.R. § 180.1372. Sodium lauryl sulfate; exemption from the requirement of a tolerance](180.1372.md) · 37 words
+- [40 C.F.R. § 180.1373. ](180.1373.md) · 32 words
+- [40 C.F.R. § 180.1374. ](180.1374.md) · 33 words
+- [40 C.F.R. § 180.1375. Methyl mercaptan; exemption from the requirement of a tolerance](180.1375.md) · 39 words
+- [40 C.F.R. § 180.1376. Ea peptide 91398; exemption from the requirement of a tolerance](180.1376.md) · 33 words
+- [40 C.F.R. § 180.1378. ](180.1378.md) · 31 words
+- [40 C.F.R. § 180.1379. ](180.1379.md) · 34 words
+- [40 C.F.R. § 180.1380. Pseudomonas fluorescens strain ACK55; exemption from the requirement of a tolerance](180.1380.md) · 31 words
+- [40 C.F.R. § 180.1381. Oxalic Acid; exemption from the requirement of a tolerance](180.1381.md) · 29 words
+- [40 C.F.R. § 180.1382. ](180.1382.md) · 34 words
+- [40 C.F.R. § 180.1383. ](180.1383.md) · 34 words
+- [40 C.F.R. § 180.1384. ](180.1384.md) · 34 words
+- [40 C.F.R. § 180.1385. ](180.1385.md) · 34 words
+- [40 C.F.R. § 180.1386. Bacillus subtilis strain AFS032321; exemption from the requirement of a tolerance](180.1386.md) · 34 words
+- [40 C.F.R. § 180.1387. Kosakonia cowanii strain SYM00028; exemption from the requirement of a tolerance](180.1387.md) · 34 words
+- [40 C.F.R. § 180.1388. ](180.1388.md) · 34 words
+- [40 C.F.R. § 180.1389. ](180.1389.md) · 34 words
+- [40 C.F.R. § 180.1390. Trichoderma harzianum strain T-78; exemption from the requirement of a tolerance](180.1390.md) · 34 words
+- [40 C.F.R. § 180.1391. Saccharomyces cerevisiae strain LAS02; exemption from the requirement of a tolerance](180.1391.md) · 34 words
+- [40 C.F.R. § 180.1392. Streptomyces sp. strain SYM00257; exemption from the requirement of a tolerance](180.1392.md) · 34 words
+- [40 C.F.R. § 180.1393. Methylorubrum extorquens strain NLS0042; exemption from the requirement of a tolerance](180.1393.md) · 34 words
+- [40 C.F.R. § 180.1394. Lysate of Willaertia magna C2c Maky; exemption from the requirement of a tolerance](180.1394.md) · 34 words
+- [40 C.F.R. § 180.1395. Eugenol; exemption from the requirement of a tolerance](180.1395.md) · 27 words
+- [40 C.F.R. § 180.1396. Extract of](180.1396.md) · 29 words
+- [40 C.F.R. § 180.1397. Trichoderma atroviride strain K5 NRRL B-50520; exemption from the requirement of a tolerance](180.1397.md) · 36 words
+- [40 C.F.R. § 180.1398. Peptide Derived from Harpin Protein (PDHP) 25279; exemption from the requirement of a tolerance](180.1398.md) · 37 words
+- [40 C.F.R. § 180.1399. Bacteriophage active against](180.1399.md) · 37 words
+- [40 C.F.R. § 180.1400. Bacteriophage active against](180.1400.md) · 37 words
+- [40 C.F.R. § 180.1401. Bacteriophage active against](180.1401.md) · 37 words
+- [40 C.F.R. § 180.1402. Bacteriophage active against](180.1402.md) · 37 words
+- [40 C.F.R. § 180.1403. Ledprona double-stranded RNA (CAS# 2433753-68-3); exemption from the requirement of a tolerance](180.1403.md) · 43 words
+- [40 C.F.R. § 180.1404. (2S)-5-Oxopyrrolidine-2-carboxylic Acid (L-PCA); exemption from the requirement of a tolerance](180.1404.md) · 40 words
+- [40 C.F.R. § 180.1405. Flg22-Bt Peptide; exemption from the requirement of a tolerance](180.1405.md) · 43 words
+- [40 C.F.R. § 180.1406. U1-AGTX-Ta1b-QA protein; exemption from the requirement of a tolerance](180.1406.md) · 32 words
+- [40 C.F.R. § 180.1407. Gluconobacter cerinus strain BC18B and Hanseniaspora uvarum strain BC18Y; exemptions from the requirement of a tolerance](180.1407.md) · 37 words
+- [40 C.F.R. § 180.1408. Bacillus velezensis strain 11604; exemption from the requirement of a tolerance](180.1408.md) · 36 words
+- [40 C.F.R. § 180.1409. ](180.1409.md) · 34 words
+- [40 C.F.R. § 180.1410. Bacillus paralicheniformis strain CH0273; exemption from the requirement of a tolerance](180.1410.md) · 34 words
+- [40 C.F.R. § 180.1411. Bacillus subtilis strain CH4000; exemption from the requirement of a tolerance](180.1411.md) · 34 words
+- [40 C.F.R. § 180.1412. ](180.1412.md) · 34 words
+- [40 C.F.R. § 180.1413. Potassium Carbonate; exemption from the requirement of a tolerance](180.1413.md) · 43 words
+- [40 C.F.R. § 180.1414. ](180.1414.md) · 34 words
+- [40 C.F.R. § 180.1415. Inactivated](180.1415.md) · 40 words
+- [40 C.F.R. § 180.1416. ](180.1416.md) · 34 words
+- [40 C.F.R. § 180.1417. Vadescana double-stranded RNA (CAS Reg. No. 2643947-26-4); exemption from the requirement of a tolerance](180.1417.md) · 32 words
+- [40 C.F.R. § 180.1418. Pepino mosaic virus; exemptions from the requirement of a tolerance](180.1418.md) · 90 words
+- [40 C.F.R. § 180.1419. Ethyl formate; Exemption from the Requirement of a Tolerance](180.1419.md) · 46 words
+- [40 C.F.R. § 180.1420. ](180.1420.md) · 34 words
+- [40 C.F.R. § 180.1421. ASFBIOF01-02 polypeptide; exemption from the requirement of a tolerance](180.1421.md) · 32 words
+- [40 C.F.R. § 180.1422. PDHP 68949; exemption from the requirement of a tolerance](180.1422.md) · 32 words
+- [40 C.F.R. § 180.1423. Calcium carbonate; exemption from the requirement of a tolerance](180.1423.md) · 33 words
+- [40 C.F.R. § 180.1425. ](180.1425.md) · 34 words
+- [40 C.F.R. § 180.1426. Bacteriophage active against](180.1426.md) · 39 words
+- [40 C.F.R. § 180.1427. Bacteriophage active against](180.1427.md) · 39 words
+
+## Part 180. Tolerances and Exemptions for Pesticide Chemical Residues in Food, Subpart E. Pesticide Chemicals Not Requiring a Tolerance or an Exemption From a Tolerance
+
+- [40 C.F.R. § 180.2000. Scope](180.2000.md) · 30 words
+- [40 C.F.R. § 180.2003. Definitions](180.2003.md) · 49 words
+- [40 C.F.R. § 180.2020. Non-food determinations](180.2020.md) · 125 words

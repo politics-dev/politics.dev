@@ -1,0 +1,357 @@
+# 48 C.F.R. Part 252. Solicitation Provisions and Contract Clauses
+
+[Title 48. Federal Acquisition Regulations System](../README.md). Code id: `us/cfr/48`. 348 sections, 226,624 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 252. Solicitation Provisions and Contract Clauses, Subpart 252.1. Instructions for Using Provisions and Clauses
+
+- [48 C.F.R. § 252.101. Using part 252](252.101.md) · 45 words
+- [48 C.F.R. § 252.103. Identification of provisions and clauses](252.103.md) · 13 words
+
+## Part 252. Solicitation Provisions and Contract Clauses, Subpart 252.2. Text of Provisions and Clauses
+
+- [48 C.F.R. § 252.201-7000. Contracting officer's representative](252.201-7000.md) · 117 words
+- [48 C.F.R. § 252.203-7000. Requirements Relating to Compensation of Former DoD Officials](252.203-7000.md) · 298 words
+- [48 C.F.R. § 252.203-7001. Prohibition on Persons Convicted of Fraud or Other Defense-Contract-Related Felonies](252.203-7001.md) · 503 words
+- [48 C.F.R. § 252.203-7002. Requirement to Inform Employees of Whistleblower Rights](252.203-7002.md) · 77 words
+- [48 C.F.R. § 252.203-7003. Agency Office of the Inspector General](252.203-7003.md) · 81 words
+- [48 C.F.R. § 252.203-7004. Display of Hotline Posters](252.203-7004.md) · 367 words
+- [48 C.F.R. § 252.203-7005. Representation Relating to Compensation of Former DoD Officials](252.203-7005.md) · 131 words
+- [48 C.F.R. § 252.204-7000. Disclosure of information](252.204-7000.md) · 290 words
+- [48 C.F.R. § 252.204-7002. Payment for Contract Line or Subline Items Not Separately Priced](252.204-7002.md) · 125 words
+- [48 C.F.R. § 252.204-7003. Control of government personnel work product](252.204-7003.md) · 56 words
+- [48 C.F.R. § 252.204-7004. Antiterrorism Awareness Training for Contractors](252.204-7004.md) · 230 words
+- [48 C.F.R. § 252.204-7006. Billing Instructions—Cost Vouchers](252.204-7006.md) · 62 words
+- [48 C.F.R. § 252.204-7007. Alternate A, Annual Representations and Certifications](252.204-7007.md) · 683 words
+- [48 C.F.R. § 252.204-7008. Compliance with safeguarding covered defense information controls](252.204-7008.md) · 307 words
+- [48 C.F.R. § 252.204-7009. Limitations on the Use or Disclosure of Third-Party Contractor Reported Cyber Incident Information](252.204-7009.md) · 708 words
+- [48 C.F.R. § 252.204-7010. Requirement for Contractor To Notify DoD if the Contractor's Activities are Subject to Reporting Under the U.S.-International Atomic Energy Agency Additional Protocol](252.204-7010.md) · 622 words
+- [48 C.F.R. § 252.204-7012. Safeguarding Covered Defense Information and Cyber Incident Reporting](252.204-7012.md) · 2,229 words
+- [48 C.F.R. § 252.204-7014. Limitations on the Use or Disclosure of Information by Litigation Support Contractors](252.204-7014.md) · 595 words
+- [48 C.F.R. § 252.204-7015. Notice of Authorized Disclosure of Information for Litigation Support](252.204-7015.md) · 292 words
+- [48 C.F.R. § 252.204-7016. Covered Defense Telecommunications Equipment or Services—Representation](252.204-7016.md) · 128 words
+- [48 C.F.R. § 252.204-7017. Prohibition on the Acquisition of Covered Defense Telecommunications Equipment or Services—Representation](252.204-7017.md) · 546 words
+- [48 C.F.R. § 252.204-7018. Prohibition on the Acquisition of Covered Defense Telecommunications Equipment or Services](252.204-7018.md) · 779 words
+- [48 C.F.R. § 252.204-7019. Notice of NIST SP 800-171 DoD Assessment Requirements](252.204-7019.md) · 840 words
+- [48 C.F.R. § 252.204-7020. NIST SP 800-171 DoD Assessment Requirements](252.204-7020.md) · 1,217 words
+- [48 C.F.R. § 252.204-7021. Contractor Compliance With the Cybersecurity Maturity Model Certification Level Requirements](252.204-7021.md) · 1,248 words
+- [48 C.F.R. § 252.204-7022. Expediting Contract Closeout](252.204-7022.md) · 142 words
+- [48 C.F.R. § 252.204-7023. Reporting Requirements for Contracted Services](252.204-7023.md) · 579 words
+- [48 C.F.R. § 252.204-7024. Notice on the Use of the Supplier Performance Risk System](252.204-7024.md) · 355 words
+- [48 C.F.R. § 252.204-7025. Notice of Cybersecurity Maturity Model Certification Level Requirements](252.204-7025.md) · 381 words
+- [48 C.F.R. § 252.205-7000. Provision of Information to Cooperative Agreement Holders](252.205-7000.md) · 182 words
+- [48 C.F.R. § 252.206-7000. Domestic Source Restriction](252.206-7000.md) · 40 words
+- [48 C.F.R. § 252.208-7000. Intent to furnish precious metals as Government-furnished material](252.208-7000.md) · 263 words
+- [48 C.F.R. § 252.209-7002. Disclosure of Ownership or Control by a Foreign Government](252.209-7002.md) · 444 words
+- [48 C.F.R. § 252.209-7004. Subcontracting with Firms that are Owned or Controlled by the Government of a Country that is a State Sponsor of Terrorism](252.209-7004.md) · 215 words
+- [48 C.F.R. § 252.209-7006. Limitations on Contractors Acting as Lead System Integrators](252.209-7006.md) · 322 words
+- [48 C.F.R. § 252.209-7007. Prohibited Financial Interests for Lead System Integrators](252.209-7007.md) · 444 words
+- [48 C.F.R. § 252.209-7008. Notice of Prohibition Relating to Organizational Conflict of Interest—Major Defense Acquisition Program](252.209-7008.md) · 267 words
+- [48 C.F.R. § 252.209-7009. Organizational Conflict of Interest—Major Defense Acquisition Program](252.209-7009.md) · 305 words
+- [48 C.F.R. § 252.209-7010. Critical Safety Items](252.209-7010.md) · 317 words
+- [48 C.F.R. § 252.209-7011. Representation for Restriction on the Use of Certain Institutions of Higher Education](252.209-7011.md) · 248 words
+- [48 C.F.R. § 252.209-7012. Prohibition Relating to Conflicts of Interest in Consulting Services—Certification](252.209-7012.md) · 860 words
+- [48 C.F.R. § 252.211-7002. Availability for examination of specifications, standards, plans, drawings, data item descriptions, and other pertinent documents](252.211-7002.md) · 60 words
+- [48 C.F.R. § 252.211-7003. Item Unique Identification and Valuation](252.211-7003.md) · 2,189 words
+- [48 C.F.R. § 252.211-7008. Use of Government-assigned Serial Numbers](252.211-7008.md) · 334 words
+- [48 C.F.R. § 252.215-7002. Cost Estimating System Requirements](252.215-7002.md) · 1,078 words
+- [48 C.F.R. § 252.215-7003. Requirement for Submission of Data Other Than Certified Cost or Pricing Data—Canadian Commercial Corporation](252.215-7003.md) · 189 words
+- [48 C.F.R. § 252.215-7004. Requirement for Submission of Data Other Than Certified Cost or Pricing Data—Modifications-Canadian Commercial Corporation](252.215-7004.md) · 162 words
+- [48 C.F.R. § 252.215-7006. Use of Employees or Individual Subcontractors Who Are Members of the Selected Reserve](252.215-7006.md) · 160 words
+- [48 C.F.R. § 252.215-7007. Notice of Intent to Resolicit](252.215-7007.md) · 65 words
+- [48 C.F.R. § 252.215-7008. Only One Offer](252.215-7008.md) · 400 words
+- [48 C.F.R. § 252.215-7009. Proposal Adequacy Checklist](252.215-7009.md) · 2,014 words
+- [48 C.F.R. § 252.215-7010. Requirements for Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data](252.215-7010.md) · 3,099 words
+- [48 C.F.R. § 252.215-7011. Requirements for Submission of Proposals to the Administrative Contracting Officer and Contract Auditor](252.215-7011.md) · 50 words
+- [48 C.F.R. § 252.215-7012. Requirements for Submission of Proposals via Electronic Media](252.215-7012.md) · 46 words
+- [48 C.F.R. § 252.215-7013. Supplies and Services Provided by Nontraditional Defense Contractors](252.215-7013.md) · 93 words
+- [48 C.F.R. § 252.215-7014. Exception from Certified Cost or Pricing Data Requirements for Foreign Military Sales Indirect Offsets](252.215-7014.md) · 395 words
+- [48 C.F.R. § 252.215-7015. Program Should-Cost Review](252.215-7015.md) · 167 words
+- [48 C.F.R. § 252.215-7016. Notification to Offerors—Postaward Debriefings](252.215-7016.md) · 459 words
+- [48 C.F.R. § 252.216-7000. Economic Price Adjustment—Basic Steel, Aluminum, Brass, Bronze, or Copper Mill Products](252.216-7000.md) · 663 words
+- [48 C.F.R. § 252.216-7001. Economic Price Adjustment-Nonstandard Steel Items](252.216-7001.md) · 1,285 words
+- [48 C.F.R. § 252.216-7002. Alternate A, Time-and-Materials/Labor-Hour Proposal Requirements—Other Than Commercial Acquisition with Adequate Price Competition](252.216-7002.md) · 87 words
+- [48 C.F.R. § 252.216-7003. Economic price adjustment—wage rates or material prices controlled by a foreign government](252.216-7003.md) · 368 words
+- [48 C.F.R. § 252.216-7004. Award Fee Reduction or Denial for Jeopardizing the Health or Safety of Government Personnel](252.216-7004.md) · 401 words
+- [48 C.F.R. § 252.216-7007. Economic price adjustment—basic steel, aluminum, brass, bronze, or copper mill products-representation](252.216-7007.md) · 141 words
+- [48 C.F.R. § 252.216-7008. Economic price adjustment—wage rates or material prices controlled by a foreign government—representation](252.216-7008.md) · 84 words
+- [48 C.F.R. § 252.216-7009. Allowability of Legal Costs Incurred in Connection with a Whistleblower Proceeding](252.216-7009.md) · 121 words
+- [48 C.F.R. § 252.216-7010. Postaward Debriefings for Task Orders and Delivery Orders](252.216-7010.md) · 331 words
+- [48 C.F.R. § 252.217-7000. Exercise of option to fulfill foreign military sales commitments](252.217-7000.md) · 160 words
+- [48 C.F.R. § 252.217-7001. Surge option](252.217-7001.md) · 456 words
+- [48 C.F.R. § 252.217-7002. Offering property for exchange](252.217-7002.md) · 64 words
+- [48 C.F.R. § 252.217-7003. Changes](252.217-7003.md) · 309 words
+- [48 C.F.R. § 252.217-7004. Job orders and compensation](252.217-7004.md) · 380 words
+- [48 C.F.R. § 252.217-7005. Inspection and manner of doing work](252.217-7005.md) · 919 words
+- [48 C.F.R. § 252.217-7006. Title](252.217-7006.md) · 128 words
+- [48 C.F.R. § 252.217-7007. Payments](252.217-7007.md) · 463 words
+- [48 C.F.R. § 252.217-7008. Bonds](252.217-7008.md) · 217 words
+- [48 C.F.R. § 252.217-7009. Default](252.217-7009.md) · 924 words
+- [48 C.F.R. § 252.217-7010. Performance](252.217-7010.md) · 402 words
+- [48 C.F.R. § 252.217-7011. Access to vessel](252.217-7011.md) · 95 words
+- [48 C.F.R. § 252.217-7012. Liability and insurance](252.217-7012.md) · 1,285 words
+- [48 C.F.R. § 252.217-7013. Guarantees](252.217-7013.md) · 305 words
+- [48 C.F.R. § 252.217-7014. Discharge of liens](252.217-7014.md) · 93 words
+- [48 C.F.R. § 252.217-7015. Safety and health](252.217-7015.md) · 80 words
+- [48 C.F.R. § 252.217-7016. Plant protection](252.217-7016.md) · 203 words
+- [48 C.F.R. § 252.217-7026. Identification of Sources of Supply](252.217-7026.md) · 238 words
+- [48 C.F.R. § 252.217-7027. Contract Definitization](252.217-7027.md) · 451 words
+- [48 C.F.R. § 252.217-7028. Over and above work](252.217-7028.md) · 378 words
+- [48 C.F.R. § 252.219-7000. Advancing Small Business Growth](252.219-7000.md) · 149 words
+- [48 C.F.R. § 252.219-7003. Small Business Subcontracting Plan (DoD Contracts)](252.219-7003.md) · 1,450 words
+- [48 C.F.R. § 252.219-7004. Small Business Subcontracting Plan (Test Program)](252.219-7004.md) · 1,323 words
+- [48 C.F.R. § 252.219-7009. Section 8(a) direct award](252.219-7009.md) · 285 words
+- [48 C.F.R. § 252.219-7010. Notification of Competition Limited to Eligible 8(a) Participants—Partnership Agreement](252.219-7010.md) · 435 words
+- [48 C.F.R. § 252.219-7011. Notification to delay performance](252.219-7011.md) · 102 words
+- [48 C.F.R. § 252.219-7012. Competition for Religious-Related Services](252.219-7012.md) · 145 words
+- [48 C.F.R. § 252.222-7000. Restrictions on employment of personnel](252.222-7000.md) · 87 words
+- [48 C.F.R. § 252.222-7002. Compliance with local labor laws (overseas)](252.222-7002.md) · 186 words
+- [48 C.F.R. § 252.222-7003. Permit from Italian Inspectorate of Labor](252.222-7003.md) · 119 words
+- [48 C.F.R. § 252.222-7004. Compliance with Spanish social security laws and regulations](252.222-7004.md) · 220 words
+- [48 C.F.R. § 252.222-7005. Prohibition on use of nonimmigrant aliens—Guam](252.222-7005.md) · 90 words
+- [48 C.F.R. § 252.222-7006. Restrictions on the Use of Mandatory Arbitration Agreements](252.222-7006.md) · 360 words
+- [48 C.F.R. § 252.223-7001. Hazard warning labels](252.223-7001.md) · 303 words
+- [48 C.F.R. § 252.223-7002. Safety Precautions for Ammunition and Explosives](252.223-7002.md) · 993 words
+- [48 C.F.R. § 252.223-7003. Change in place of performance—ammunition and explosives](252.223-7003.md) · 176 words
+- [48 C.F.R. § 252.223-7006. Prohibition on Storage, Treatment, and Disposal of Toxic or Hazardous Materials](252.223-7006.md) · 703 words
+- [48 C.F.R. § 252.223-7007. Safeguarding Sensitive Conventional Arms, Ammunition, and Explosives](252.223-7007.md) · 305 words
+- [48 C.F.R. § 252.223-7008. Prohibition of Hexavalent Chromium](252.223-7008.md) · 240 words
+- [48 C.F.R. § 252.223-7009. Prohibition of Procurement of Fluorinated Fire-Fighting Agent for Use on Military Installations](252.223-7009.md) · 119 words
+- [48 C.F.R. § 252.225-7000. Buy American—Balance of Payments Program Certificate](252.225-7000.md) · 987 words
+- [48 C.F.R. § 252.225-7001. Buy American and Balance of Payments Program](252.225-7001.md) · 5,611 words
+- [48 C.F.R. § 252.225-7002. Qualifying Country Sources as Subcontractors](252.225-7002.md) · 172 words
+- [48 C.F.R. § 252.225-7003. Report of Intended Performance Outside the United States and Canada—Submission with Offer](252.225-7003.md) · 195 words
+- [48 C.F.R. § 252.225-7004. Report of Intended Performance Outside the United States and Canada—Submission after Award](252.225-7004.md) · 256 words
+- [48 C.F.R. § 252.225-7005. Identification of Expenditures in the United States](252.225-7005.md) · 276 words
+- [48 C.F.R. § 252.225-7006. Acquisition of the American flag](252.225-7006.md) · 114 words
+- [48 C.F.R. § 252.225-7007. Prohibition on Acquisition of Certain Items from Communist Chinese Military Companies](252.225-7007.md) · 287 words
+- [48 C.F.R. § 252.225-7008. Restriction on Acquisition of Specialty Metals](252.225-7008.md) · 277 words
+- [48 C.F.R. § 252.225-7009. Restriction on Acquisition of Certain Articles Containing Specialty Metals](252.225-7009.md) · 1,840 words
+- [48 C.F.R. § 252.225-7010. Commercial Derivative Military Article—Specialty Metals Compliance Certificate](252.225-7010.md) · 379 words
+- [48 C.F.R. § 252.225-7011. Restriction on acquisition of supercomputers](252.225-7011.md) · 34 words
+- [48 C.F.R. § 252.225-7012. Preference for Certain Domestic Commodities](252.225-7012.md) · 872 words
+- [48 C.F.R. § 252.225-7013. Duty-Free Entry](252.225-7013.md) · 1,475 words
+- [48 C.F.R. § 252.225-7015. Restriction on acquisition of hand or measuring tools](252.225-7015.md) · 40 words
+- [48 C.F.R. § 252.225-7016. Restriction on Acquisition of Ball and Roller Bearings](252.225-7016.md) · 301 words
+- [48 C.F.R. § 252.225-7017. Photovoltaic Devices](252.225-7017.md) · 1,761 words
+- [48 C.F.R. § 252.225-7018. Photovoltaic Devices—Certificate](252.225-7018.md) · 1,056 words
+- [48 C.F.R. § 252.225-7019. Restriction on Acquisition of Anchor and Mooring Chain](252.225-7019.md) · 163 words
+- [48 C.F.R. § 252.225-7020. Trade Agreements Certificate](252.225-7020.md) · 467 words
+- [48 C.F.R. § 252.225-7021. Trade Agreements](252.225-7021.md) · 7,159 words
+- [48 C.F.R. § 252.225-7023. Preference for Products or Services from Afghanistan](252.225-7023.md) · 165 words
+- [48 C.F.R. § 252.225-7024. Requirement for Products or Services from Afghanistan](252.225-7024.md) · 103 words
+- [48 C.F.R. § 252.225-7025. Restriction on acquisition of forgings](252.225-7025.md) · 216 words
+- [48 C.F.R. § 252.225-7026. Acquisition Restricted to Products or Services from Afghanistan](252.225-7026.md) · 82 words
+- [48 C.F.R. § 252.225-7027. Restriction on contingent fees for foreign military sales](252.225-7027.md) · 152 words
+- [48 C.F.R. § 252.225-7028. Exclusionary policies and practices of foreign governments](252.225-7028.md) · 82 words
+- [48 C.F.R. § 252.225-7029. Acquisition of Uniform Components for Afghan Military or Afghan National Police](252.225-7029.md) · 141 words
+- [48 C.F.R. § 252.225-7030. Restriction on Acquisition of Carbon, Alloy, and Armor Steel Plate](252.225-7030.md) · 200 words
+- [48 C.F.R. § 252.225-7031. Secondary Arab boycott of Israel](252.225-7031.md) · 213 words
+- [48 C.F.R. § 252.225-7032. Waiver of United Kingdom Levies—Evaluation of offers](252.225-7032.md) · 243 words
+- [48 C.F.R. § 252.225-7033. Waiver of United Kingdom levies](252.225-7033.md) · 234 words
+- [48 C.F.R. § 252.225-7035. Buy American—Free Trade Agreements—Balance of Payments Program Certificate](252.225-7035.md) · 3,220 words
+- [48 C.F.R. § 252.225-7036. Buy American—Free Trade Agreements—Balance of Payments Program](252.225-7036.md) · 25,458 words
+- [48 C.F.R. § 252.225-7039. Defense Contractors Performing Private Security Functions Outside the United States](252.225-7039.md) · 1,100 words
+- [48 C.F.R. § 252.225-7040. Contractor Personnel Supporting U.S. Armed Forces Deployed Outside the United States](252.225-7040.md) · 3,665 words
+- [48 C.F.R. § 252.225-7041. Correspondence in English](252.225-7041.md) · 41 words
+- [48 C.F.R. § 252.225-7042. Authorization to perform](252.225-7042.md) · 44 words
+- [48 C.F.R. § 252.225-7043. Antiterrorism/force protection policy for defense contractors outside the United States](252.225-7043.md) · 254 words
+- [48 C.F.R. § 252.225-7044. Balance of Payments Program—Construction Material](252.225-7044.md) · 4,228 words
+- [48 C.F.R. § 252.225-7045. Balance of Payments Program—Construction Material Under Trade Agreements](252.225-7045.md) · 13,707 words
+- [48 C.F.R. § 252.225-7046. Exports by Approved Community Members in Response to the Solicitation](252.225-7046.md) · 721 words
+- [48 C.F.R. § 252.225-7047. Exports by Approved Community Members in Performance of the Contract](252.225-7047.md) · 1,003 words
+- [48 C.F.R. § 252.225-7048. Export-Controlled Items](252.225-7048.md) · 320 words
+- [48 C.F.R. § 252.225-7049. Prohibition on Acquisition of Certain Foreign Commercial Satellite Services—Representations](252.225-7049.md) · 1,127 words
+- [48 C.F.R. § 252.225-7050. Disclosure of Ownership or Control by the Government of a Country that is a State Sponsor of Terrorism](252.225-7050.md) · 487 words
+- [48 C.F.R. § 252.225-7051. Prohibition on Acquisition of Certain Foreign Commercial Satellite Services](252.225-7051.md) · 508 words
+- [48 C.F.R. § 252.225-7052. Restriction on the Acquisition of Certain Magnets, Tantalum, and Tungsten](252.225-7052.md) · 1,214 words
+- [48 C.F.R. § 252.225-7053. Representation Regarding Prohibition on Use of Certain Energy Sourced from Inside the Russian Federation](252.225-7053.md) · 252 words
+- [48 C.F.R. § 252.225-7054. Prohibition on Use of Certain Energy Sourced from Inside the Russian Federation](252.225-7054.md) · 232 words
+- [48 C.F.R. § 252.225-7055. Representation Regarding Business Operations with the Maduro Regime](252.225-7055.md) · 225 words
+- [48 C.F.R. § 252.225-7056. Prohibition Regarding Business Operations with the Maduro Regime](252.225-7056.md) · 380 words
+- [48 C.F.R. § 252.225-7057. Preaward Disclosure of Employment of Individuals Who Work in the People's Republic of China](252.225-7057.md) · 244 words
+- [48 C.F.R. § 252.225-7058. Postaward Disclosure of Employment of Individuals Who Work in the People's Republic of China](252.225-7058.md) · 327 words
+- [48 C.F.R. § 252.225-7059. Prohibition on Certain Procurements from the Xinjiang Uyghur Autonomous Region-Representation](252.225-7059.md) · 159 words
+- [48 C.F.R. § 252.225-7060. Prohibition on Certain Procurements from the Xinjiang Uyghur Autonomous Region](252.225-7060.md) · 198 words
+- [48 C.F.R. § 252.225-7061. Restriction on the Acquisition of Personal Protective Equipment and Certain Other Items from Non-Allied Foreign Nations](252.225-7061.md) · 241 words
+- [48 C.F.R. § 252.225-7062. Restriction on Acquisition of Large Medium-Speed Diesel Engines](252.225-7062.md) · 131 words
+- [48 C.F.R. § 252.225-7063. Restriction on Acquisition of Components of T-AO 205 and T-ARC Class Vessels](252.225-7063.md) · 175 words
+- [48 C.F.R. § 252.225-7064. Restriction on Acquisition of Certain Satellite Components](252.225-7064.md) · 150 words
+- [48 C.F.R. § 252.225-7065. Restriction on Acquisition of Fuel for Overseas Contingency Operations](252.225-7065.md) · 355 words
+- [48 C.F.R. § 252.226-7001. Utilization of Indian Organizations, Indian-Owned Economic Enterprises, and Native Hawaiian Small Business Concerns](252.226-7001.md) · 763 words
+- [48 C.F.R. § 252.226-7002. Representation for Demonstration Project for Contractors Employing Persons with Disabilities](252.226-7002.md) · 237 words
+- [48 C.F.R. § 252.226-7003. Drug-Free Work Force](252.226-7003.md) · 621 words
+- [48 C.F.R. § 252.227-7000. Non-estoppel](252.227-7000.md) · 56 words
+- [48 C.F.R. § 252.227-7001. Release of past infringement](252.227-7001.md) · 124 words
+- [48 C.F.R. § 252.227-7002. Readjustment of payments](252.227-7002.md) · 222 words
+- [48 C.F.R. § 252.227-7003. Termination](252.227-7003.md) · 93 words
+- [48 C.F.R. § 252.227-7004. License grant](252.227-7004.md) · 219 words
+- [48 C.F.R. § 252.227-7005. License term](252.227-7005.md) · 137 words
+- [48 C.F.R. § 252.227-7006. License grant—running royalty](252.227-7006.md) · 226 words
+- [48 C.F.R. § 252.227-7007. License term—running royalty](252.227-7007.md) · 74 words
+- [48 C.F.R. § 252.227-7008. Computation of royalties](252.227-7008.md) · 163 words
+- [48 C.F.R. § 252.227-7009. Reporting and payment of royalties](252.227-7009.md) · 248 words
+- [48 C.F.R. § 252.227-7010. License to other Government agencies](252.227-7010.md) · 144 words
+- [48 C.F.R. § 252.227-7011. Assignments](252.227-7011.md) · 155 words
+- [48 C.F.R. § 252.227-7012. Patent License and Release Contract](252.227-7012.md) · 414 words
+- [48 C.F.R. § 252.227-7013. Rights in Technical Data—Other Than Commercial Products and Commercial Services](252.227-7013.md) · 5,120 words
+- [48 C.F.R. § 252.227-7014. Rights in Other Than Commercial Computer Software and Other Than Commercial Computer Software Documentation](252.227-7014.md) · 5,268 words
+- [48 C.F.R. § 252.227-7015. Technical Data—Commercial Products and Commercial Services](252.227-7015.md) · 1,455 words
+- [48 C.F.R. § 252.227-7016. Rights in Bid or Proposal Information](252.227-7016.md) · 620 words
+- [48 C.F.R. § 252.227-7017. Identification and Assertion of Use, Release, or Disclosure Restrictions](252.227-7017.md) · 794 words
+- [48 C.F.R. § 252.227-7018. Rights in Other Than Commercial Technical Data and Computer Software—Small Business Innovation Research Program and Small Business Technology Transfer Program](252.227-7018.md) · 6,757 words
+- [48 C.F.R. § 252.227-7019. Validation of Asserted Restrictions—Computer Software](252.227-7019.md) · 1,822 words
+- [48 C.F.R. § 252.227-7020. Rights in special works](252.227-7020.md) · 646 words
+- [48 C.F.R. § 252.227-7021. Rights in data—existing works](252.227-7021.md) · 188 words
+- [48 C.F.R. § 252.227-7022. Government rights (unlimited)](252.227-7022.md) · 121 words
+- [48 C.F.R. § 252.227-7023. Drawings and other data to become property of Government](252.227-7023.md) · 162 words
+- [48 C.F.R. § 252.227-7024. Notice and approval of restricted designs](252.227-7024.md) · 139 words
+- [48 C.F.R. § 252.227-7025. Limitations on the Use or Disclosure of Government-Furnished Information Marked with Restrictive Legends](252.227-7025.md) · 1,254 words
+- [48 C.F.R. § 252.227-7026. Deferred delivery of technical data or computer software](252.227-7026.md) · 135 words
+- [48 C.F.R. § 252.227-7027. Deferred ordering of technical data or computer software](252.227-7027.md) · 196 words
+- [48 C.F.R. § 252.227-7028. Technical data or computer software previously delivered to the government](252.227-7028.md) · 162 words
+- [48 C.F.R. § 252.227-7030. Technical data—withholding of payment](252.227-7030.md) · 176 words
+- [48 C.F.R. § 252.227-7032. Rights in technical data and computer software (foreign)](252.227-7032.md) · 83 words
+- [48 C.F.R. § 252.227-7033. Rights in shop drawings](252.227-7033.md) · 105 words
+- [48 C.F.R. § 252.227-7037. Validation of Asserted Restrictions on Technical Data](252.227-7037.md) · 2,350 words
+- [48 C.F.R. § 252.227-7038. Patent Rights—Ownership by the Contractor (Large Business)](252.227-7038.md) · 3,329 words
+- [48 C.F.R. § 252.227-7039. Patents—reporting of subject inventions](252.227-7039.md) · 154 words
+- [48 C.F.R. § 252.227-7040. Additional preaward requirements for Small Business Technology Transfer Program](252.227-7040.md) · 330 words
+- [48 C.F.R. § 252.227-7041. Additional postaward requirements for Small Business Technology Transfer Program](252.227-7041.md) · 544 words
+- [48 C.F.R. § 252.228-7000. Reimbursement for War-Hazard Losses](252.228-7000.md) · 270 words
+- [48 C.F.R. § 252.228-7001. Ground and Flight Risk](252.228-7001.md) · 2,151 words
+- [48 C.F.R. § 252.228-7003. Capture and Detention](252.228-7003.md) · 476 words
+- [48 C.F.R. § 252.228-7005. Mishap Reporting and Investigation Involving Aircraft, Missiles, and Space Launch Vehicles](252.228-7005.md) · 106 words
+- [48 C.F.R. § 252.228-7006. Compliance with Spanish Laws and Insurance](252.228-7006.md) · 478 words
+- [48 C.F.R. § 252.228-7007. Public Aircraft and State Aircraft Operations—Liability](252.228-7007.md) · 773 words
+- [48 C.F.R. § 252.229-7001. Tax Relief](252.229-7001.md) · 552 words
+- [48 C.F.R. § 252.229-7002. Customs exemptions (Germany)](252.229-7002.md) · 71 words
+- [48 C.F.R. § 252.229-7003. Tax Exemptions (Italy)](252.229-7003.md) · 394 words
+- [48 C.F.R. § 252.229-7004. Status of contractors as a direct contractor (Spain)](252.229-7004.md) · 606 words
+- [48 C.F.R. § 252.229-7005. Tax exemptions (Spain)](252.229-7005.md) · 244 words
+- [48 C.F.R. § 252.229-7006. Value Added Tax Exclusion (United Kingdom)](252.229-7006.md) · 99 words
+- [48 C.F.R. § 252.229-7007. Verification of United States receipt of goods](252.229-7007.md) · 58 words
+- [48 C.F.R. § 252.229-7008. Relief from Import Duty (United Kingdom)](252.229-7008.md) · 115 words
+- [48 C.F.R. § 252.229-7009. Relief from customs duty and value added tax on fuel (passenger vehicles) (United Kingdom)](252.229-7009.md) · 224 words
+- [48 C.F.R. § 252.229-7010. Relief from customs duty on fuel (United Kingdom)](252.229-7010.md) · 284 words
+- [48 C.F.R. § 252.229-7011. Reporting of Foreign Taxes—U.S. Assistance Programs](252.229-7011.md) · 163 words
+- [48 C.F.R. § 252.229-7012. Tax exemptions (Italy)—representation](252.229-7012.md) · 117 words
+- [48 C.F.R. § 252.229-7013. Tax exemptions (Spain)—representation](252.229-7013.md) · 117 words
+- [48 C.F.R. § 252.229-7014. Full Exemption from Two-Percent Excise Tax on Certain Foreign Procurements](252.229-7014.md) · 132 words
+- [48 C.F.R. § 252.231-7000. Supplemental cost principles](252.231-7000.md) · 60 words
+- [48 C.F.R. § 252.232-7000. Advance payment pool](252.232-7000.md) · 142 words
+- [48 C.F.R. § 252.232-7002. Progress Payments for Foreign Military Sales Acquisitions](252.232-7002.md) · 127 words
+- [48 C.F.R. § 252.232-7003. Electronic Submission of Payment Requests and Receiving Reports](252.232-7003.md) · 647 words
+- [48 C.F.R. § 252.232-7004. DoD Progress Payment Rates](252.232-7004.md) · 57 words
+- [48 C.F.R. § 252.232-7005. Reimbursement of Subcontractor Advance Payments—DoD Mentor-Protégé Program](252.232-7005.md) · 251 words
+- [48 C.F.R. § 252.232-7006. Wide Area WorkFlow Payment Instructions](252.232-7006.md) · 762 words
+- [48 C.F.R. § 252.232-7007. Limitation of Government's obligation](252.232-7007.md) · 834 words
+- [48 C.F.R. § 252.232-7008. Assignment of claims (overseas)](252.232-7008.md) · 273 words
+- [48 C.F.R. § 252.232-7009. Mandatory payment by Governmentwide commercial purchase card](252.232-7009.md) · 61 words
+- [48 C.F.R. § 252.232-7010. Levies on Contract Payments](252.232-7010.md) · 281 words
+- [48 C.F.R. § 252.232-7011. Payments in Support of Emergencies and Contingency Operations](252.232-7011.md) · 690 words
+- [48 C.F.R. § 252.232-7012. Performance-Based Payments—Whole-Contract Basis](252.232-7012.md) · 543 words
+- [48 C.F.R. § 252.232-7013. Performance-Based Payments—Deliverable-Item Basis](252.232-7013.md) · 556 words
+- [48 C.F.R. § 252.232-7015. Performance-Based Payments—Representation](252.232-7015.md) · 63 words
+- [48 C.F.R. § 252.232-7016. Notice of Progress Payments or Performance-Based Payments](252.232-7016.md) · 266 words
+- [48 C.F.R. § 252.232-7018. Progress Payments—Multiple Lots](252.232-7018.md) · 249 words
+- [48 C.F.R. § 252.233-7001. Choice of law (overseas)](252.233-7001.md) · 107 words
+- [48 C.F.R. § 252.234-7001. Notice of Earned Value Management System](252.234-7001.md) · 489 words
+- [48 C.F.R. § 252.234-7002. Earned Value Management System](252.234-7002.md) · 1,194 words
+- [48 C.F.R. § 252.234-7003. Notice of Cost and Software Data Reporting System](252.234-7003.md) · 470 words
+- [48 C.F.R. § 252.234-7004. Cost and Software Data Reporting System](252.234-7004.md) · 339 words
+- [48 C.F.R. § 252.235-7000. Indemnification Under 10 U.S.C. 3861—Fixed Price](252.235-7000.md) · 772 words
+- [48 C.F.R. § 252.235-7001. Indemnification Under 10 U.S.C. 3861—Cost Reimbursement](252.235-7001.md) · 751 words
+- [48 C.F.R. § 252.235-7002. Animal welfare](252.235-7002.md) · 447 words
+- [48 C.F.R. § 252.235-7003. Frequency Authorization](252.235-7003.md) · 269 words
+- [48 C.F.R. § 252.235-7004. Protection of Human Subjects](252.235-7004.md) · 815 words
+- [48 C.F.R. § 252.235-7010. Acknowledgment of support and disclaimer](252.235-7010.md) · 124 words
+- [48 C.F.R. § 252.235-7011. Final scientific or technical report](252.235-7011.md) · 123 words
+- [48 C.F.R. § 252.236-7000. Modification proposals—price breakdown](252.236-7000.md) · 120 words
+- [48 C.F.R. § 252.236-7001. Contract drawings and specifications](252.236-7001.md) · 232 words
+- [48 C.F.R. § 252.236-7002. Obstruction of navigable waterways](252.236-7002.md) · 191 words
+- [48 C.F.R. § 252.236-7003. Payment for mobilization and preparatory work](252.236-7003.md) · 534 words
+- [48 C.F.R. § 252.236-7004. Payment for mobilization and demobilization](252.236-7004.md) · 199 words
+- [48 C.F.R. § 252.236-7005. Airfield safety precautions](252.236-7005.md) · 1,137 words
+- [48 C.F.R. § 252.236-7006. Cost limitation](252.236-7006.md) · 122 words
+- [48 C.F.R. § 252.236-7007. Additive or deductive items](252.236-7007.md) · 370 words
+- [48 C.F.R. § 252.236-7008. Contract prices—bidding schedules](252.236-7008.md) · 94 words
+- [48 C.F.R. § 252.236-7010. Overseas military construction—Preference for United States firms](252.236-7010.md) · 147 words
+- [48 C.F.R. § 252.236-7011. Overseas architect-engineer services—Restriction to United States firms](252.236-7011.md) · 170 words
+- [48 C.F.R. § 252.236-7012. Military construction on Kwajalein Atoll—evaluation preference](252.236-7012.md) · 280 words
+- [48 C.F.R. § 252.236-7013. Requirement for Competition Opportunity for American Steel Producers, Fabricators, and Manufacturers](252.236-7013.md) · 120 words
+- [48 C.F.R. § 252.237-7000. Notice of special standards of responsibility](252.237-7000.md) · 131 words
+- [48 C.F.R. § 252.237-7001. Compliance with audit standards](252.237-7001.md) · 43 words
+- [48 C.F.R. § 252.237-7003. Requirements](252.237-7003.md) · 182 words
+- [48 C.F.R. § 252.237-7004. Area of performance](252.237-7004.md) · 240 words
+- [48 C.F.R. § 252.237-7005. Performance and delivery](252.237-7005.md) · 97 words
+- [48 C.F.R. § 252.237-7006. Subcontracting](252.237-7006.md) · 47 words
+- [48 C.F.R. § 252.237-7007. Termination for default](252.237-7007.md) · 227 words
+- [48 C.F.R. § 252.237-7008. Group interment](252.237-7008.md) · 56 words
+- [48 C.F.R. § 252.237-7009. Permits](252.237-7009.md) · 62 words
+- [48 C.F.R. § 252.237-7010. Prohibition on Interrogation of Detainees by Contractor Personnel](252.237-7010.md) · 155 words
+- [48 C.F.R. § 252.237-7011. Preparation history](252.237-7011.md) · 49 words
+- [48 C.F.R. § 252.237-7012. Instruction to offerors (count-of-articles)](252.237-7012.md) · 133 words
+- [48 C.F.R. § 252.237-7013. Instruction to offerors (bulk weight)](252.237-7013.md) · 119 words
+- [48 C.F.R. § 252.237-7014. Loss or damage (count-of-articles)](252.237-7014.md) · 249 words
+- [48 C.F.R. § 252.237-7015. Loss or damage (weight of articles)](252.237-7015.md) · 213 words
+- [48 C.F.R. § 252.237-7016. Delivery tickets](252.237-7016.md) · 443 words
+- [48 C.F.R. § 252.237-7017. Individual laundry](252.237-7017.md) · 253 words
+- [48 C.F.R. § 252.237-7018. Special definitions of Government property](252.237-7018.md) · 61 words
+- [48 C.F.R. § 252.237-7019. Training for Contractor Personnel Interacting with Detainees](252.237-7019.md) · 385 words
+- [48 C.F.R. § 252.237-7022. Services at installations being closed](252.237-7022.md) · 49 words
+- [48 C.F.R. § 252.237-7023. Continuation of Essential Contractor Services](252.237-7023.md) · 572 words
+- [48 C.F.R. § 252.237-7024. Notice of Continuation of Essential Contractor Services](252.237-7024.md) · 224 words
+- [48 C.F.R. § 252.237-7025. Preaward Transparency Requirements for Firms Offering to Support Department of Defense Audits—Representation and Disclosure](252.237-7025.md) · 267 words
+- [48 C.F.R. § 252.237-7026. Postaward Transparency Requirements for Firms that Support Department of Defense Audits](252.237-7026.md) · 237 words
+- [48 C.F.R. § 252.237-7027. Transfer and Adoption of Military Animals](252.237-7027.md) · 173 words
+- [48 C.F.R. § 252.239-7000. Protection against compromising emanations](252.239-7000.md) · 256 words
+- [48 C.F.R. § 252.239-7001. Information Assurance Contractor Training and Certification](252.239-7001.md) · 150 words
+- [48 C.F.R. § 252.239-7002. Access](252.239-7002.md) · 148 words
+- [48 C.F.R. § 252.239-7004. Orders for Facilities and Services](252.239-7004.md) · 472 words
+- [48 C.F.R. § 252.239-7007. Cancellation or Termination of Orders](252.239-7007.md) · 1,168 words
+- [48 C.F.R. § 252.239-7009. Representation of use of cloud computing](252.239-7009.md) · 175 words
+- [48 C.F.R. § 252.239-7010. Cloud Computing Services](252.239-7010.md) · 1,246 words
+- [48 C.F.R. § 252.239-7011. Special construction and equipment charges](252.239-7011.md) · 377 words
+- [48 C.F.R. § 252.239-7012. Title to telecommunication facilities and equipment](252.239-7012.md) · 84 words
+- [48 C.F.R. § 252.239-7013. Term of Agreement and Continuation of Services](252.239-7013.md) · 339 words
+- [48 C.F.R. § 252.239-7016. Telecommunications security equipment, devices, techniques, and services](252.239-7016.md) · 380 words
+- [48 C.F.R. § 252.239-7017. Notice of Supply Chain Risk](252.239-7017.md) · 165 words
+- [48 C.F.R. § 252.239-7018. Supply Chain Risk](252.239-7018.md) · 354 words
+- [48 C.F.R. § 252.241-7000. Superseding contract](252.241-7000.md) · 118 words
+- [48 C.F.R. § 252.241-7001. Government access](252.241-7001.md) · 36 words
+- [48 C.F.R. § 252.242-7004. Material Management and Accounting System](252.242-7004.md) · 1,265 words
+- [48 C.F.R. § 252.242-7005. Contractor business systems](252.242-7005.md) · 1,511 words
+- [48 C.F.R. § 252.242-7006. Accounting System Administration](252.242-7006.md) · 811 words
+- [48 C.F.R. § 252.243-7001. Pricing of contract modifications](252.243-7001.md) · 52 words
+- [48 C.F.R. § 252.243-7002. Requests for Equitable Adjustment](252.243-7002.md) · 293 words
+- [48 C.F.R. § 252.244-7000. Subcontracts for Commercial Products or Commercial Services](252.244-7000.md) · 259 words
+- [48 C.F.R. § 252.244-7001. Contractor Purchasing System Administration](252.244-7001.md) · 1,856 words
+- [48 C.F.R. § 252.245-7000. Government-furnished mapping, charting, and geodesy property](252.245-7000.md) · 124 words
+- [48 C.F.R. § 252.245-7003. Contractor Property Management System Administration](252.245-7003.md) · 426 words
+- [48 C.F.R. § 252.245-7005. Management and Reporting of Government Property](252.245-7005.md) · 2,610 words
+- [48 C.F.R. § 252.246-7001. Warranty of data](252.246-7001.md) · 1,828 words
+- [48 C.F.R. § 252.246-7002. Warranty of construction (Germany)](252.246-7002.md) · 479 words
+- [48 C.F.R. § 252.246-7003. Notification of Potential Safety Issues](252.246-7003.md) · 516 words
+- [48 C.F.R. § 252.246-7004. Safety of Facilities, Infrastructure, and Equipment for Military Operations](252.246-7004.md) · 162 words
+- [48 C.F.R. § 252.246-7005. Notice of Warranty Tracking of Serialized Items](252.246-7005.md) · 237 words
+- [48 C.F.R. § 252.246-7006. Warranty Tracking of Serialized Items](252.246-7006.md) · 695 words
+- [48 C.F.R. § 252.246-7007. Contractor Counterfeit Electronic Part Detection and Avoidance System](252.246-7007.md) · 1,078 words
+- [48 C.F.R. § 252.246-7008. Sources of Electronic Parts](252.246-7008.md) · 1,070 words
+- [48 C.F.R. § 252.247-7000. Hardship conditions](252.247-7000.md) · 180 words
+- [48 C.F.R. § 252.247-7002. Revision of prices](252.247-7002.md) · 907 words
+- [48 C.F.R. § 252.247-7003. Pass-Through of Motor Carrier Fuel Surcharge Adjustment To The Cost Bearer](252.247-7003.md) · 116 words
+- [48 C.F.R. § 252.247-7007. Liability and insurance](252.247-7007.md) · 791 words
+- [48 C.F.R. § 252.247-7014. Demurrage](252.247-7014.md) · 55 words
+- [48 C.F.R. § 252.247-7016. Contractor liability for loss or damage](252.247-7016.md) · 350 words
+- [48 C.F.R. § 252.247-7023. Transportation of Supplies by Sea](252.247-7023.md) · 3,549 words
+- [48 C.F.R. § 252.247-7025. Reflagging or Repair Work](252.247-7025.md) · 191 words
+- [48 C.F.R. § 252.247-7026. Evaluation Preference for Use of Domestic Shipyards—Applicable to Acquisition of Carriage by Vessel for DoD Cargo in the Coastwise or Noncontiguous Trade](252.247-7026.md) · 375 words
+- [48 C.F.R. § 252.247-7027. Riding Gang Member Requirements](252.247-7027.md) · 400 words
+- [48 C.F.R. § 252.247-7028. Application for U.S. Government Shipping Documentation/Instructions](252.247-7028.md) · 121 words
+- [48 C.F.R. § 252.249-7000. Special termination costs](252.249-7000.md) · 272 words
+- [48 C.F.R. § 252.249-7002. Notification of Anticipated Contract Termination or Reduction](252.249-7002.md) · 418 words
+- [48 C.F.R. § 252.251-7000. Ordering from Government supply sources](252.251-7000.md) · 633 words
+- [48 C.F.R. § 252.251-7001. Use of Interagency Fleet Management System (IFMS) vehicles and related services](252.251-7001.md) · 257 words
+- [48 C.F.R. § 252.270-7000. Pilot Program to Incentivize Contracting with Employee-Owned Businesses—Representation](252.270-7000.md) · 65 words
+- [48 C.F.R. § 252.270-7001. Pilot Program to Incentivize Contracting with Employee-Owned Businesses—Subcontracting Certification](252.270-7001.md) · 119 words
+- [48 C.F.R. § 252.270-7002. Pilot Program to Incentivize Contracting with Employee-Owned Businesses](252.270-7002.md) · 251 words

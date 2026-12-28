@@ -1,0 +1,360 @@
+# 49 C.F.R. Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances
+
+[Title 49. Transportation](../README.md). Code id: `us/cfr/49`. 327 sections, 42,574 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances
+
+- [49 C.F.R. § 236.0. Applicability, minimum requirements, and penalties](236.0.md) · 922 words
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances, Subpart A. Rules and Instructions: All Systems
+
+- [49 C.F.R. § 236.1. Plans, where kept](236.1.md) · 22 words
+- [49 C.F.R. § 236.2. Grounds](236.2.md) · 119 words
+- [49 C.F.R. § 236.3. Locking of signal apparatus housings](236.3.md) · 9 words
+- [49 C.F.R. § 236.4. Interference with normal functioning of device](236.4.md) · 34 words
+- [49 C.F.R. § 236.5. Design of control circuits on closed circuit principle](236.5.md) · 31 words
+- [49 C.F.R. § 236.6. Hand-operated switch equipped with switch circuit controller](236.6.md) · 100 words
+- [49 C.F.R. § 236.7. Circuit controller operated by switch-and-lock movement](236.7.md) · 29 words
+- [49 C.F.R. § 236.8. Operating characteristics of electromagnetic, electronic, or electrical apparatus](236.8.md) · 28 words
+- [49 C.F.R. § 236.9. Selection of circuits through indicating or annunciating instruments](236.9.md) · 45 words
+- [49 C.F.R. § 236.10. Electric locks, force drop type; where required](236.10.md) · 20 words
+- [49 C.F.R. § 236.11. Adjustment, repair, or replacement of component](236.11.md) · 52 words
+- [49 C.F.R. § 236.12. Spring switch signal protection; where required](236.12.md) · 96 words
+- [49 C.F.R. § 236.13. Spring switch; selection of signal control circuits through circuit controller](236.13.md) · 103 words
+- [49 C.F.R. § 236.14. Spring switch signal protection; requirements](236.14.md) · 335 words
+- [49 C.F.R. § 236.15. Timetable instructions](236.15.md) · 21 words
+- [49 C.F.R. § 236.16. Electric lock, main track releasing circuit](236.16.md) · 92 words
+- [49 C.F.R. § 236.17. Pipe for operating connections, requirements](236.17.md) · 139 words
+- [49 C.F.R. § 236.18. Software management control plan](236.18.md) · 143 words
+- [49 C.F.R. § 236.21. Location of roadway signals](236.21.md) · 21 words
+- [49 C.F.R. § 236.22. Semaphore signal arm; clearance to other objects](236.22.md) · 21 words
+- [49 C.F.R. § 236.23. Aspects and indications](236.23.md) · 377 words
+- [49 C.F.R. § 236.24. Spacing of roadway signals](236.24.md) · 86 words
+- [49 C.F.R. § 236.26. Buffing device, maintenance](236.26.md) · 20 words
+- [49 C.F.R. § 236.51. Track circuit requirements](236.51.md) · 296 words
+- [49 C.F.R. § 236.52. Relayed cut-section](236.52.md) · 41 words
+- [49 C.F.R. § 236.53. Track circuit feed at grade crossing](236.53.md) · 27 words
+- [49 C.F.R. § 236.54. Minimum length of track circuit](236.54.md) · 39 words
+- [49 C.F.R. § 236.55. Dead section; maximum length](236.55.md) · 53 words
+- [49 C.F.R. § 236.56. Shunting sensitivity](236.56.md) · 61 words
+- [49 C.F.R. § 236.57. Shunt and fouling wires](236.57.md) · 89 words
+- [49 C.F.R. § 236.58. Turnout, fouling section](236.58.md) · 44 words
+- [49 C.F.R. § 236.59. Insulated rail joints](236.59.md) · 32 words
+- [49 C.F.R. § 236.60. Switch shunting circuit; use restricted](236.60.md) · 20 words
+- [49 C.F.R. § 236.71. Signal wires on pole line and aerial cable](236.71.md) · 47 words
+- [49 C.F.R. § 236.73. Open-wire transmission line; clearance to other circuits](236.73.md) · 28 words
+- [49 C.F.R. § 236.74. Protection of insulated wire; splice in underground wire](236.74.md) · 32 words
+- [49 C.F.R. § 236.76. Tagging of wires and interference of wires or tags with signal apparatus](236.76.md) · 44 words
+- [49 C.F.R. § 236.101. Purpose of inspection and tests; removal from service of relay or device failing to meet test requirements](236.101.md) · 85 words
+- [49 C.F.R. § 236.102. Semaphore or searchlight signal mechanism](236.102.md) · 72 words
+- [49 C.F.R. § 236.103. Switch circuit controller or point detector](236.103.md) · 30 words
+- [49 C.F.R. § 236.104. Shunt fouling circuit](236.104.md) · 14 words
+- [49 C.F.R. § 236.105. Electric lock](236.105.md) · 14 words
+- [49 C.F.R. § 236.106. Relays](236.106.md) · 75 words
+- [49 C.F.R. § 236.107. Ground tests](236.107.md) · 87 words
+- [49 C.F.R. § 236.108. Insulation resistance tests, wires in trunking and cables](236.108.md) · 144 words
+- [49 C.F.R. § 236.109. Time releases, timing relays and timing devices](236.109.md) · 50 words
+- [49 C.F.R. § 236.110. Results of tests](236.110.md) · 390 words
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances, Subpart B. Automatic Block Signal Systems
+
+- [49 C.F.R. § 236.201. Track-circuit control of signals](236.201.md) · 28 words
+- [49 C.F.R. § 236.202. Signal governing movements over hand-operated switch](236.202.md) · 81 words
+- [49 C.F.R. § 236.203. Hand operated crossover between main tracks; protection](236.203.md) · 171 words
+- [49 C.F.R. § 236.204. Track signaled for movements in both directions, requirements](236.204.md) · 202 words
+- [49 C.F.R. § 236.205. Signal control circuits; requirements](236.205.md) · 100 words
+- [49 C.F.R. § 236.206. Battery or power supply with respect to relay; location](236.206.md) · 35 words
+- [49 C.F.R. § 236.207. Electric lock on hand-operated switch; control](236.207.md) · 34 words
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances, Subpart C. Interlocking
+
+- [49 C.F.R. § 236.301. Where signals shall be provided](236.301.md) · 93 words
+- [49 C.F.R. § 236.302. Track circuits and route locking](236.302.md) · 59 words
+- [49 C.F.R. § 236.303. Control circuits for signals, selection through circuit controller operated by switch points or by switch locking mechanism](236.303.md) · 99 words
+- [49 C.F.R. § 236.304. Mechanical locking or same protection effected by circuits](236.304.md) · 14 words
+- [49 C.F.R. § 236.305. Approach or time locking](236.305.md) · 22 words
+- [49 C.F.R. § 236.306. Facing point lock or switch-and-lock movement](236.306.md) · 18 words
+- [49 C.F.R. § 236.307. Indication locking](236.307.md) · 63 words
+- [49 C.F.R. § 236.308. Mechanical or electric locking or electric circuits; requisites](236.308.md) · 174 words
+- [49 C.F.R. § 236.309. Loss of shunt protection; where required](236.309.md) · 49 words
+- [49 C.F.R. § 236.310. Signal governing approach to home signal](236.310.md) · 88 words
+- [49 C.F.R. § 236.311. Signal control circuits, selection through track relays or devices functioning as track relays and through signal mechanism contacts and time releases at automatic interlocking](236.311.md) · 131 words
+- [49 C.F.R. § 236.312. Movable bridge, interlocking of signal appliances with bridge devices](236.312.md) · 90 words
+- [49 C.F.R. § 236.314. Electric lock for hand-operated switch or derail](236.314.md) · 65 words
+- [49 C.F.R. § 236.326. Mechanical locking removed or disarranged; requirement for permitting train movements through interlocking](236.326.md) · 138 words
+- [49 C.F.R. § 236.327. Switch, movable-point frog or split-point derail](236.327.md) · 29 words
+- [49 C.F.R. § 236.328. Plunger of facing-point lock](236.328.md) · 34 words
+- [49 C.F.R. § 236.329. Bolt lock](236.329.md) · 45 words
+- [49 C.F.R. § 236.330. Locking dog of switch-and-lock movement](236.330.md) · 20 words
+- [49 C.F.R. § 236.334. Point detector](236.334.md) · 82 words
+- [49 C.F.R. § 236.335. Dogs, stops and trunnions of mechanical locking](236.335.md) · 29 words
+- [49 C.F.R. § 236.336. Locking bed](236.336.md) · 28 words
+- [49 C.F.R. § 236.337. Locking faces of mechanical locking; fit](236.337.md) · 22 words
+- [49 C.F.R. § 236.338. Mechanical locking required in accordance with locking sheet and dog chart](236.338.md) · 15 words
+- [49 C.F.R. § 236.339. Mechanical locking, maintenance requirements](236.339.md) · 153 words
+- [49 C.F.R. § 236.340. Electromechanical interlocking machine; locking between electrical and mechanical levers](236.340.md) · 26 words
+- [49 C.F.R. § 236.341. Latch shoes, rocker links, and quadrants](236.341.md) · 42 words
+- [49 C.F.R. § 236.342. Switch circuit controller](236.342.md) · 39 words
+- [49 C.F.R. § 236.376. Mechanical locking](236.376.md) · 37 words
+- [49 C.F.R. § 236.377. Approach locking](236.377.md) · 25 words
+- [49 C.F.R. § 236.378. Time locking](236.378.md) · 25 words
+- [49 C.F.R. § 236.379. Route locking](236.379.md) · 31 words
+- [49 C.F.R. § 236.380. Indication locking](236.380.md) · 25 words
+- [49 C.F.R. § 236.381. Traffic locking](236.381.md) · 25 words
+- [49 C.F.R. § 236.382. Switch obstruction test](236.382.md) · 40 words
+- [49 C.F.R. § 236.383. Valve locks, valves, and valve magnets](236.383.md) · 30 words
+- [49 C.F.R. § 236.384. Cross protection](236.384.md) · 11 words
+- [49 C.F.R. § 236.386. Restoring feature on power switches](236.386.md) · 14 words
+- [49 C.F.R. § 236.387. Movable bridge locking](236.387.md) · 11 words
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances, Subpart D. Traffic Control Systems
+
+- [49 C.F.R. § 236.401. Automatic block signal system and interlocking standards applicable to traffic control systems](236.401.md) · 25 words
+- [49 C.F.R. § 236.402. Signals controlled by track circuits and control operator](236.402.md) · 54 words
+- [49 C.F.R. § 236.403. Signals at controlled point](236.403.md) · 50 words
+- [49 C.F.R. § 236.404. Signals at adjacent control points](236.404.md) · 30 words
+- [49 C.F.R. § 236.405. Track signaled for movements in both directions, change of direction of traffic](236.405.md) · 82 words
+- [49 C.F.R. § 236.407. Approach or time locking; where required](236.407.md) · 20 words
+- [49 C.F.R. § 236.408. Route locking](236.408.md) · 61 words
+- [49 C.F.R. § 236.410. Locking, hand-operated switch; requirements](236.410.md) · 279 words
+- [49 C.F.R. § 236.426. Interlocking rules and instructions applicable to traffic control systems](236.426.md) · 25 words
+- [49 C.F.R. § 236.476. Interlocking inspections and tests applicable to traffic control systems](236.476.md) · 23 words
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances, Subpart E. Automatic Train Stop, Train Control and Cab Signal Systems
+
+- [49 C.F.R. § 236.501. Forestalling device and speed control](236.501.md) · 218 words
+- [49 C.F.R. § 236.502. Automatic brake application, initiation by restrictive block conditions stopping distance in advance](236.502.md) · 43 words
+- [49 C.F.R. § 236.503. Automatic brake application; initiation when predetermined rate of speed exceeded](236.503.md) · 33 words
+- [49 C.F.R. § 236.504. Operation interconnected with automatic block-signal system](236.504.md) · 110 words
+- [49 C.F.R. § 236.505. Proper operative relation between parts along roadway and parts on locomotive](236.505.md) · 27 words
+- [49 C.F.R. § 236.506. Release of brakes after automatic application](236.506.md) · 96 words
+- [49 C.F.R. § 236.507. Brake application; full service](236.507.md) · 19 words
+- [49 C.F.R. § 236.508. Interference with application of brakes by means of brake valve](236.508.md) · 40 words
+- [49 C.F.R. § 236.509. Two or more locomotives coupled](236.509.md) · 45 words
+- [49 C.F.R. § 236.511. Cab signals controlled in accordance with block conditions stopping distance in advance](236.511.md) · 32 words
+- [49 C.F.R. § 236.512. Cab signal indication when locomotive enters block where restrictive conditions obtain](236.512.md) · 36 words
+- [49 C.F.R. § 236.513. Audible indicator](236.513.md) · 70 words
+- [49 C.F.R. § 236.514. Interconnection of cab signal system with roadway signal system](236.514.md) · 66 words
+- [49 C.F.R. § 236.515. Visibility of cab signals](236.515.md) · 21 words
+- [49 C.F.R. § 236.516. Power supply](236.516.md) · 20 words
+- [49 C.F.R. § 236.526. Roadway element not functioning properly](236.526.md) · 49 words
+- [49 C.F.R. § 236.527. Roadway element insulation resistance](236.527.md) · 16 words
+- [49 C.F.R. § 236.528. Restrictive condition resulting from open hand-operated switch; requirement](236.528.md) · 83 words
+- [49 C.F.R. § 236.529. Roadway element inductor; height and distance from rail](236.529.md) · 52 words
+- [49 C.F.R. § 236.531. Trip arm; height and distance from rail](236.531.md) · 51 words
+- [49 C.F.R. § 236.532. Strap iron inductor; use restricted](236.532.md) · 28 words
+- [49 C.F.R. § 236.534. Entrance to equipped territory; requirements](236.534.md) · 64 words
+- [49 C.F.R. § 236.551. Power supply voltage; requirement](236.551.md) · 14 words
+- [49 C.F.R. § 236.552. Insulation resistance; requirement](236.552.md) · 94 words
+- [49 C.F.R. § 236.553. Seal, where required](236.553.md) · 34 words
+- [49 C.F.R. § 236.554. Rate of pressure reduction; equalizing reservoir or brake pipe](236.554.md) · 28 words
+- [49 C.F.R. § 236.555. Repaired or rewound receiver coil](236.555.md) · 25 words
+- [49 C.F.R. § 236.556. Adjustment of relay](236.556.md) · 52 words
+- [49 C.F.R. § 236.557. Receiver; location with respect to rail](236.557.md) · 125 words
+- [49 C.F.R. § 236.560. Contact element, mechanical trip type; location with respect to rail](236.560.md) · 46 words
+- [49 C.F.R. § 236.562. Minimum rail current required](236.562.md) · 44 words
+- [49 C.F.R. § 236.563. Delay time](236.563.md) · 34 words
+- [49 C.F.R. § 236.564. Acknowledging time](236.564.md) · 14 words
+- [49 C.F.R. § 236.565. Provision made for preventing operation of pneumatic brake-applying apparatus by double-heading cock; requirement](236.565.md) · 65 words
+- [49 C.F.R. § 236.566. Locomotive of each train operating in train stop, train control or cab signal territory; equipped](236.566.md) · 49 words
+- [49 C.F.R. § 236.567. Restrictions imposed when device fails and/or is cut out en route](236.567.md) · 260 words
+- [49 C.F.R. § 236.568. Difference between speeds authorized by roadway signal and cab signal; action required](236.568.md) · 36 words
+- [49 C.F.R. § 236.576. Roadway element](236.576.md) · 27 words
+- [49 C.F.R. § 236.577. Test, acknowledgement, and cut-in circuits](236.577.md) · 14 words
+- [49 C.F.R. § 236.586. Daily or after trip test](236.586.md) · 131 words
+- [49 C.F.R. § 236.587. Departure test](236.587.md) · 260 words
+- [49 C.F.R. § 236.588. Periodic test](236.588.md) · 43 words
+- [49 C.F.R. § 236.589. Relays](236.589.md) · 92 words
+- [49 C.F.R. § 236.590. Pneumatic apparatus](236.590.md) · 73 words
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances, Subpart F. Dragging Equipment and Slide Detectors and Other Similar Protective Devices
+
+- [49 C.F.R. § 236.601. Signals controlled by devices; location](236.601.md) · 46 words
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances, Subpart G. Definitions
+
+- [49 C.F.R. § 236.700. Definitions](236.700.md) · 14 words
+- [49 C.F.R. § 236.701. Application, brake; full service](236.701.md) · 70 words
+- [49 C.F.R. § 236.702. Arm, semaphore](236.702.md) · 18 words
+- [49 C.F.R. § 236.703. Aspect](236.703.md) · 35 words
+- [49 C.F.R. § 236.705. Bar, locking](236.705.md) · 13 words
+- [49 C.F.R. § 236.706. Bed, locking](236.706.md) · 24 words
+- [49 C.F.R. § 236.707. Blade, semaphore](236.707.md) · 14 words
+- [49 C.F.R. § 236.708. Block](236.708.md) · 22 words
+- [49 C.F.R. § 236.709. Block, absolute](236.709.md) · 17 words
+- [49 C.F.R. § 236.710. Block, latch](236.710.md) · 24 words
+- [49 C.F.R. § 236.711. Bond, rail joint](236.711.md) · 11 words
+- [49 C.F.R. § 236.712. Brake pipe](236.712.md) · 42 words
+- [49 C.F.R. § 236.713. Bridge, movable](236.713.md) · 24 words
+- [49 C.F.R. § 236.714. Cab](236.714.md) · 19 words
+- [49 C.F.R. § 236.717. Characteristics, operating](236.717.md) · 22 words
+- [49 C.F.R. § 236.718. Chart, dog](236.718.md) · 24 words
+- [49 C.F.R. § 236.719. Circuit, acknowledgment](236.719.md) · 56 words
+- [49 C.F.R. § 236.720. Circuit, common return](236.720.md) · 17 words
+- [49 C.F.R. § 236.721. Circuit, control](236.721.md) · 15 words
+- [49 C.F.R. § 236.722. Circuit, cut-in](236.722.md) · 36 words
+- [49 C.F.R. § 236.723. Circuit, double wire; line](236.723.md) · 16 words
+- [49 C.F.R. § 236.724. Circuit, shunt fouling](236.724.md) · 21 words
+- [49 C.F.R. § 236.725. Circuit, switch shunting](236.725.md) · 13 words
+- [49 C.F.R. § 236.726. Circuit, track](236.726.md) · 13 words
+- [49 C.F.R. § 236.727. Circuit, track; coded](236.727.md) · 12 words
+- [49 C.F.R. § 236.728. Circuit, trap](236.728.md) · 26 words
+- [49 C.F.R. § 236.729. Cock, double heading](236.729.md) · 19 words
+- [49 C.F.R. § 236.730. Coil, receiver](236.730.md) · 26 words
+- [49 C.F.R. § 236.731. Controller, circuit](236.731.md) · 8 words
+- [49 C.F.R. § 236.732. Controller, circuit; switch](236.732.md) · 20 words
+- [49 C.F.R. § 236.733. Current, foreign](236.733.md) · 22 words
+- [49 C.F.R. § 236.734. Current of traffic](236.734.md) · 12 words
+- [49 C.F.R. § 236.735. Current, leakage](236.735.md) · 25 words
+- [49 C.F.R. § 236.736. Cut-section](236.736.md) · 16 words
+- [49 C.F.R. § 236.737. Cut-section, relayed](236.737.md) · 29 words
+- [49 C.F.R. § 236.738. Detector, point](236.738.md) · 39 words
+- [49 C.F.R. § 236.739. Device, acknowledging](236.739.md) · 56 words
+- [49 C.F.R. § 236.740. Device, reset](236.740.md) · 15 words
+- [49 C.F.R. § 236.741. Distance, stopping](236.741.md) · 51 words
+- [49 C.F.R. § 236.742. Dog, locking](236.742.md) · 23 words
+- [49 C.F.R. § 236.743. Dog, swing](236.743.md) · 32 words
+- [49 C.F.R. § 236.744. Element, roadway](236.744.md) · 35 words
+- [49 C.F.R. § 236.745. Face, locking](236.745.md) · 15 words
+- [49 C.F.R. § 236.746. Feature, restoring](236.746.md) · 44 words
+- [49 C.F.R. § 236.747. Forestall](236.747.md) · 33 words
+- [49 C.F.R. § 236.749. Indication](236.749.md) · 15 words
+- [49 C.F.R. § 236.750. Interlocking, automatic](236.750.md) · 57 words
+- [49 C.F.R. § 236.751. Interlocking, manual](236.751.md) · 42 words
+- [49 C.F.R. § 236.752. Joint, rail, insulated](236.752.md) · 11 words
+- [49 C.F.R. § 236.753. Limits, interlocking](236.753.md) · 10 words
+- [49 C.F.R. § 236.754. Line, open wire](236.754.md) · 13 words
+- [49 C.F.R. § 236.755. Link, rocker](236.755.md) · 16 words
+- [49 C.F.R. § 236.756. Lock, bolt](236.756.md) · 55 words
+- [49 C.F.R. § 236.757. Lock, electric](236.757.md) · 34 words
+- [49 C.F.R. § 236.758. Lock, electric, forced drop](236.758.md) · 16 words
+- [49 C.F.R. § 236.759. Lock, facing point](236.759.md) · 32 words
+- [49 C.F.R. § 236.760. Locking, approach](236.760.md) · 77 words
+- [49 C.F.R. § 236.761. Locking, electric](236.761.md) · 39 words
+- [49 C.F.R. § 236.762. Locking, indication](236.762.md) · 66 words
+- [49 C.F.R. § 236.763. Locking, latch operated](236.763.md) · 16 words
+- [49 C.F.R. § 236.764. Locking, lever operated](236.764.md) · 15 words
+- [49 C.F.R. § 236.765. Locking, mechanical](236.765.md) · 40 words
+- [49 C.F.R. § 236.766. Locking, movable bridge](236.766.md) · 21 words
+- [49 C.F.R. § 236.767. Locking, route](236.767.md) · 59 words
+- [49 C.F.R. § 236.768. Locking, time](236.768.md) · 77 words
+- [49 C.F.R. § 236.769. Locking, traffic](236.769.md) · 42 words
+- [49 C.F.R. § 236.770. Locomotive](236.770.md) · 12 words
+- [49 C.F.R. § 236.771. Machine, control](236.771.md) · 24 words
+- [49 C.F.R. § 236.772. Machine, interlocking](236.772.md) · 25 words
+- [49 C.F.R. § 236.773. Movements, conflicting](236.773.md) · 4 words
+- [49 C.F.R. § 236.774. Movement, facing](236.774.md) · 25 words
+- [49 C.F.R. § 236.775. Movement, switch-and-lock](236.775.md) · 22 words
+- [49 C.F.R. § 236.776. Movement, trailing](236.776.md) · 22 words
+- [49 C.F.R. § 236.777. Operator, control](236.777.md) · 13 words
+- [49 C.F.R. § 236.778. Piece, driving](236.778.md) · 20 words
+- [49 C.F.R. § 236.779. Plate, top](236.779.md) · 20 words
+- [49 C.F.R. § 236.780. Plunger, facing point lock](236.780.md) · 21 words
+- [49 C.F.R. § 236.782. Point, controlled](236.782.md) · 18 words
+- [49 C.F.R. § 236.783. Point, stop-indication](236.783.md) · 31 words
+- [49 C.F.R. § 236.784. Position, deenergized](236.784.md) · 20 words
+- [49 C.F.R. § 236.785. Position, false restrictive](236.785.md) · 14 words
+- [49 C.F.R. § 236.786. Principle, closed circuit](236.786.md) · 28 words
+- [49 C.F.R. § 236.787. Protection, cross](236.787.md) · 30 words
+- [49 C.F.R. § 236.787a. Railroad](236.787a.md) · 99 words
+- [49 C.F.R. § 236.788. Receiver](236.788.md) · 30 words
+- [49 C.F.R. § 236.789. Relay, timing](236.789.md) · 30 words
+- [49 C.F.R. § 236.790. Release, time](236.790.md) · 26 words
+- [49 C.F.R. § 236.791. Release, value](236.791.md) · 18 words
+- [49 C.F.R. § 236.792. Reservoir, equalizing](236.792.md) · 44 words
+- [49 C.F.R. § 236.793. Rod, lock](236.793.md) · 36 words
+- [49 C.F.R. § 236.794. Rod, up-and-down](236.794.md) · 15 words
+- [49 C.F.R. § 236.795. Route](236.795.md) · 11 words
+- [49 C.F.R. § 236.796. Routes, conflicting](236.796.md) · 19 words
+- [49 C.F.R. § 236.797. Route, interlocked](236.797.md) · 5 words
+- [49 C.F.R. § 236.798. Section, dead](236.798.md) · 25 words
+- [49 C.F.R. § 236.799. Section, fouling](236.799.md) · 15 words
+- [49 C.F.R. § 236.800. Sheet, locking](236.800.md) · 13 words
+- [49 C.F.R. § 236.801. Shoe, latch](236.801.md) · 23 words
+- [49 C.F.R. § 236.802. Shunt](236.802.md) · 6 words
+- [49 C.F.R. § 236.802a. Siding](236.802a.md) · 8 words
+- [49 C.F.R. § 236.803. Signal, approach](236.803.md) · 29 words
+- [49 C.F.R. § 236.804. Signal, block](236.804.md) · 14 words
+- [49 C.F.R. § 236.805. Signal, cab](236.805.md) · 34 words
+- [49 C.F.R. § 236.806. Signal, home](236.806.md) · 22 words
+- [49 C.F.R. § 236.807. Signal, interlocking](236.807.md) · 11 words
+- [49 C.F.R. § 236.808. Signals, opposing](236.808.md) · 12 words
+- [49 C.F.R. § 236.809. Signal, slotted mechanical](236.809.md) · 26 words
+- [49 C.F.R. § 236.810. Spectacle, semaphore arm](236.810.md) · 17 words
+- [49 C.F.R. § 236.811. Speed, medium](236.811.md) · 8 words
+- [49 C.F.R. § 236.812. Speed, restricted](236.812.md) · 19 words
+- [49 C.F.R. § 236.813. Speed, slow](236.813.md) · 8 words
+- [49 C.F.R. § 236.813a. State, most restrictive](236.813a.md) · 19 words
+- [49 C.F.R. § 236.814. Station, control](236.814.md) · 13 words
+- [49 C.F.R. § 236.815. Stop](236.815.md) · 16 words
+- [49 C.F.R. § 236.816. Superiority of trains](236.816.md) · 24 words
+- [49 C.F.R. § 236.817. Switch, electro-pneumatic](236.817.md) · 8 words
+- [49 C.F.R. § 236.818. Switch, facing point](236.818.md) · 18 words
+- [49 C.F.R. § 236.819. Switch, hand operated](236.819.md) · 9 words
+- [49 C.F.R. § 236.820. Switch, interlocked](236.820.md) · 18 words
+- [49 C.F.R. § 236.820a. Switch, power-operated](236.820a.md) · 12 words
+- [49 C.F.R. § 236.821. Switch, sectionalizing](236.821.md) · 15 words
+- [49 C.F.R. § 236.822. Switch, spring](236.822.md) · 25 words
+- [49 C.F.R. § 236.823. Switch, trailing point](236.823.md) · 20 words
+- [49 C.F.R. § 236.824. System, automatic block signal](236.824.md) · 21 words
+- [49 C.F.R. § 236.825. System, automatic train control](236.825.md) · 81 words
+- [49 C.F.R. § 236.826. System, automatic train stop](236.826.md) · 25 words
+- [49 C.F.R. § 236.827. System, block signal](236.827.md) · 21 words
+- [49 C.F.R. § 236.828. System, traffic control](236.828.md) · 30 words
+- [49 C.F.R. § 236.829. Terminal, initial](236.829.md) · 9 words
+- [49 C.F.R. § 236.830. Time, acknowledging](236.830.md) · 27 words
+- [49 C.F.R. § 236.831. Time, delay](236.831.md) · 30 words
+- [49 C.F.R. § 236.831a. Track, main](236.831a.md) · 34 words
+- [49 C.F.R. § 236.832. Train](236.832.md) · 12 words
+- [49 C.F.R. § 236.833. Train, opposing](236.833.md) · 20 words
+- [49 C.F.R. § 236.834. Trip](236.834.md) · 37 words
+- [49 C.F.R. § 236.835. Trunking](236.835.md) · 7 words
+- [49 C.F.R. § 236.836. Trunnion](236.836.md) · 7 words
+- [49 C.F.R. § 236.837. Valve, electro-pneumatic](236.837.md) · 14 words
+- [49 C.F.R. § 236.838. Wire, shunt](236.838.md) · 8 words
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances, Subpart H. Standards for Processor-Based Signal and Train Control Systems
+
+- [49 C.F.R. § 236.901. Purpose and scope](236.901.md) · 324 words
+- [49 C.F.R. § 236.903. Definitions](236.903.md) · 960 words
+- [49 C.F.R. § 236.905. Railroad Safety Program Plan (RSPP)](236.905.md) · 511 words
+- [49 C.F.R. § 236.907. Product Safety Plan (PSP)](236.907.md) · 1,067 words
+- [49 C.F.R. § 236.909. Minimum performance standard](236.909.md) · 1,781 words
+- [49 C.F.R. § 236.911. Exclusions](236.911.md) · 304 words
+- [49 C.F.R. § 236.913. Filing and approval of PSPs](236.913.md) · 2,197 words
+- [49 C.F.R. § 236.915. Implementation and operation](236.915.md) · 343 words
+- [49 C.F.R. § 236.917. Retention of records](236.917.md) · 296 words
+- [49 C.F.R. § 236.919. Operations and Maintenance Manual](236.919.md) · 163 words
+- [49 C.F.R. § 236.921. Training and qualification program, general](236.921.md) · 242 words
+- [49 C.F.R. § 236.923. Task analysis and basic requirements](236.923.md) · 356 words
+- [49 C.F.R. § 236.925. Training specific to control office personnel](236.925.md) · 141 words
+- [49 C.F.R. § 236.927. Training specific to locomotive engineers and other operating personnel](236.927.md) · 499 words
+- [49 C.F.R. § 236.929. Training specific to roadway workers](236.929.md) · 198 words
+
+## Part 236. Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances, Subpart I. Positive Train Control Systems
+
+- [49 C.F.R. § 236.1001. Purpose and scope](236.1001.md) · 163 words
+- [49 C.F.R. § 236.1003. Definitions](236.1003.md) · 913 words
+- [49 C.F.R. § 236.1005. Requirements for Positive Train Control systems](236.1005.md) · 3,813 words
+- [49 C.F.R. § 236.1006. Equipping locomotives operating in PTC territory](236.1006.md) · 1,068 words
+- [49 C.F.R. § 236.1007. Additional requirements for high-speed service](236.1007.md) · 367 words
+- [49 C.F.R. § 236.1009. Procedural requirements](236.1009.md) · 1,810 words
+- [49 C.F.R. § 236.1011. PTC Implementation Plan content requirements](236.1011.md) · 946 words
+- [49 C.F.R. § 236.1013. PTC Development Plan and Notice of Product Intent content requirements and Type Approval](236.1013.md) · 621 words
+- [49 C.F.R. § 236.1015. PTC Safety Plan content requirements and PTC System Certification](236.1015.md) · 1,713 words
+- [49 C.F.R. § 236.1017. Independent third party Verification and Validation](236.1017.md) · 334 words
+- [49 C.F.R. § 236.1019. Main line track exceptions](236.1019.md) · 823 words
+- [49 C.F.R. § 236.1021. Discontinuances, material modifications, and amendments](236.1021.md) · 1,491 words
+- [49 C.F.R. § 236.1023. Errors and malfunctions](236.1023.md) · 944 words
+- [49 C.F.R. § 236.1027. PTC system exclusions](236.1027.md) · 204 words
+- [49 C.F.R. § 236.1029. PTC system use and failures](236.1029.md) · 853 words
+- [49 C.F.R. § 236.1031. Previously approved PTC systems](236.1031.md) · 456 words
+- [49 C.F.R. § 236.1033. Communications and security requirements](236.1033.md) · 312 words
+- [49 C.F.R. § 236.1035. Field testing requirements](236.1035.md) · 189 words
+- [49 C.F.R. § 236.1037. Records retention](236.1037.md) · 317 words
+- [49 C.F.R. § 236.1039. Operations and Maintenance Manual](236.1039.md) · 200 words
+- [49 C.F.R. § 236.1041. Training and qualification program, general](236.1041.md) · 239 words
+- [49 C.F.R. § 236.1043. Task analysis and basic requirements](236.1043.md) · 359 words
+- [49 C.F.R. § 236.1045. Training specific to office control personnel](236.1045.md) · 145 words
+- [49 C.F.R. § 236.1047. Training specific to locomotive engineers and other operating personnel](236.1047.md) · 529 words
+- [49 C.F.R. § 236.1049. Training specific to roadway workers](236.1049.md) · 195 words

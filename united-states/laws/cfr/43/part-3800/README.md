@@ -1,0 +1,133 @@
+# 43 C.F.R. Part 3800. Mining Claims under the General Mining Laws
+
+[Title 43. Public Lands: Interior](../README.md). Code id: `us/cfr/43`. 121 sections, 21,475 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 3800. Mining Claims under the General Mining Laws, Subpart 3800. General
+
+- [43 C.F.R. § 3800.5. Fees](3800.5.md) · 166 words
+- [43 C.F.R. § 3800.6. Am I required to pay any fees to use the surface of public lands for mining purposes?](3800.6.md) · 49 words
+
+## Part 3800. Mining Claims under the General Mining Laws, Subpart 3802. Exploration and Mining, Wilderness Review Program
+
+- [43 C.F.R. § 3802.0-1. Purpose](3802.0-1.md) · 52 words
+- [43 C.F.R. § 3802.0-2. Objectives](3802.0-2.md) · 69 words
+- [43 C.F.R. § 3802.0-3. Authority](3802.0-3.md) · 28 words
+- [43 C.F.R. § 3802.0-5. Definitions](3802.0-5.md) · 739 words
+- [43 C.F.R. § 3802.0-6. Policy](3802.0-6.md) · 125 words
+- [43 C.F.R. § 3802.0-7. Scope](3802.0-7.md) · 51 words
+- [43 C.F.R. § 3802.1. Plan of operations](3802.1.md) · 41 words
+- [43 C.F.R. § 3802.1-1. When required](3802.1-1.md) · 175 words
+- [43 C.F.R. § 3802.1-2. When not required](3802.1-2.md) · 123 words
+- [43 C.F.R. § 3802.1-3. Operations existing on October 21, 1976](3802.1-3.md) · 107 words
+- [43 C.F.R. § 3802.1-4. Contents of plan of operations](3802.1-4.md) · 226 words
+- [43 C.F.R. § 3802.1-5. Plan approval](3802.1-5.md) · 907 words
+- [43 C.F.R. § 3802.1-6. Modification of plan](3802.1-6.md) · 371 words
+- [43 C.F.R. § 3802.1-7. Existing operations](3802.1-7.md) · 119 words
+- [43 C.F.R. § 3802.2. Bond requirements](3802.2.md) · 442 words
+- [43 C.F.R. § 3802.3-1. Environmental assessment](3802.3-1.md) · 190 words
+- [43 C.F.R. § 3802.3-2. Requirements for environmental protection](3802.3-2.md) · 648 words
+- [43 C.F.R. § 3802.4-1. Noncompliance](3802.4-1.md) · 213 words
+- [43 C.F.R. § 3802.4-2. Access](3802.4-2.md) · 162 words
+- [43 C.F.R. § 3802.4-3. Multiple-use conflicts](3802.4-3.md) · 50 words
+- [43 C.F.R. § 3802.4-4. Fire prevention and control](3802.4-4.md) · 31 words
+- [43 C.F.R. § 3802.4-5. Maintenance and public safety](3802.4-5.md) · 49 words
+- [43 C.F.R. § 3802.4-6. Inspection](3802.4-6.md) · 36 words
+- [43 C.F.R. § 3802.4-7. Notice of suspension of operations](3802.4-7.md) · 97 words
+- [43 C.F.R. § 3802.4-8. Cessation of operations](3802.4-8.md) · 52 words
+- [43 C.F.R. § 3802.5. Appeals](3802.5.md) · 121 words
+- [43 C.F.R. § 3802.6. Public availability of information](3802.6.md) · 134 words
+
+## Part 3800. Mining Claims under the General Mining Laws, Subpart 3809. Surface Management
+
+- [43 C.F.R. § 3809.1. What are the purposes of this subpart?](3809.1.md) · 89 words
+- [43 C.F.R. § 3809.2. What is the scope of this subpart?](3809.2.md) · 336 words
+- [43 C.F.R. § 3809.3. What rules must I follow if State law conflicts with this subpart?](3809.3.md) · 45 words
+- [43 C.F.R. § 3809.5. How does BLM define certain terms used in this subpart?](3809.5.md) · 1,074 words
+- [43 C.F.R. § 3809.10. How does BLM classify operations?](3809.10.md) · 88 words
+- [43 C.F.R. § 3809.11. When do I have to submit a plan of operations?](3809.11.md) · 219 words
+- [43 C.F.R. § 3809.21. When do I have to submit a notice?](3809.21.md) · 83 words
+- [43 C.F.R. § 3809.31. Are there any special situations that affect what submittals I must make before I conduct operations?](3809.31.md) · 439 words
+- [43 C.F.R. § 3809.100. What special provisions apply to operations on segregated or withdrawn lands?](3809.100.md) · 335 words
+- [43 C.F.R. § 3809.101. What special provisions apply to minerals that may be common variety minerals, such as sand, gravel, and building stone?](3809.101.md) · 306 words
+- [43 C.F.R. § 3809.111. Will BLM disclose to the public the information I submit under this subpart?](3809.111.md) · 104 words
+- [43 C.F.R. § 3809.115. Can BLM collect information under this subpart?](3809.115.md) · 44 words
+- [43 C.F.R. § 3809.116. As a mining claimant or operator, what are my responsibilities under this subpart for my project area?](3809.116.md) · 161 words
+- [43 C.F.R. § 3809.200. What kinds of agreements may BLM and a State make under this subpart?](3809.200.md) · 71 words
+- [43 C.F.R. § 3809.201. What should these agreements address?](3809.201.md) · 195 words
+- [43 C.F.R. § 3809.202. Under what conditions will BLM defer to State regulation of operations?](3809.202.md) · 398 words
+- [43 C.F.R. § 3809.203. What are the limitations on BLM deferral to State regulation of operations?](3809.203.md) · 325 words
+- [43 C.F.R. § 3809.204. Does this subpart cancel an existing agreement between BLM and a State?](3809.204.md) · 204 words
+- [43 C.F.R. § 3809.300. Does this subpart apply to my existing notice-level operations?](3809.300.md) · 74 words
+- [43 C.F.R. § 3809.301. Where do I file my notice and what information must I include in it?](3809.301.md) · 304 words
+- [43 C.F.R. § 3809.311. What action does BLM take when it receives my notice?](3809.311.md) · 98 words
+- [43 C.F.R. § 3809.312. When may I begin operations after filing a complete notice?](3809.312.md) · 161 words
+- [43 C.F.R. § 3809.313. Under what circumstances may I not begin operations 15 calendar days after filing my notice?](3809.313.md) · 233 words
+- [43 C.F.R. § 3809.320. Which performance standards apply to my notice-level operations?](3809.320.md) · 12 words
+- [43 C.F.R. § 3809.330. May I modify my notice?](3809.330.md) · 36 words
+- [43 C.F.R. § 3809.331. Under what conditions must I modify my notice?](3809.331.md) · 129 words
+- [43 C.F.R. § 3809.332. How long does my notice remain in effect?](3809.332.md) · 63 words
+- [43 C.F.R. § 3809.333. May I extend my notice, and, if so, how?](3809.333.md) · 47 words
+- [43 C.F.R. § 3809.334. What if I temporarily stop conducting operations under a notice?](3809.334.md) · 107 words
+- [43 C.F.R. § 3809.335. What happens when my notice expires?](3809.335.md) · 39 words
+- [43 C.F.R. § 3809.336. What if I abandon my notice-level operations?](3809.336.md) · 119 words
+- [43 C.F.R. § 3809.400. Does this subpart apply to my existing or pending plan of operations?](3809.400.md) · 55 words
+- [43 C.F.R. § 3809.401. Where do I file my plan of operations and what information must I include with it?](3809.401.md) · 877 words
+- [43 C.F.R. § 3809.411. What action will BLM take when it receives my plan of operations?](3809.411.md) · 532 words
+- [43 C.F.R. § 3809.412. When may I operate under a plan of operations?](3809.412.md) · 22 words
+- [43 C.F.R. § 3809.415. How do I prevent unnecessary or undue degradation while conducting operations on public lands?](3809.415.md) · 113 words
+- [43 C.F.R. § 3809.420. What performance standards apply to my notice or plan of operations?](3809.420.md) · 1,472 words
+- [43 C.F.R. § 3809.421. Enforcement of performance standards](3809.421.md) · 41 words
+- [43 C.F.R. § 3809.423. How long does my plan of operations remain in effect?](3809.423.md) · 30 words
+- [43 C.F.R. § 3809.424. What are my obligations if I stop conducting operations?](3809.424.md) · 274 words
+- [43 C.F.R. § 3809.430. May I modify my plan of operations?](3809.430.md) · 20 words
+- [43 C.F.R. § 3809.431. When must I modify my plan of operations?](3809.431.md) · 122 words
+- [43 C.F.R. § 3809.432. What process will BLM follow in reviewing a modification of my plan of operations?](3809.432.md) · 68 words
+- [43 C.F.R. § 3809.433. Does this subpart apply to a new modification of my plan of operations?](3809.433.md) · 251 words
+- [43 C.F.R. § 3809.434. How does this subpart apply to pending modifications for new or existing facilities?](3809.434.md) · 181 words
+- [43 C.F.R. § 3809.500. In general, what are BLM's financial guarantee requirements?](3809.500.md) · 86 words
+- [43 C.F.R. § 3809.503. When must I provide a financial guarantee for my notice-level operations?](3809.503.md) · 149 words
+- [43 C.F.R. § 3809.505. How do the financial guarantee requirements of this subpart apply to my existing plan of operations?](3809.505.md) · 114 words
+- [43 C.F.R. § 3809.551. What are my choices for providing BLM with a financial guarantee?](3809.551.md) · 165 words
+- [43 C.F.R. § 3809.552. What must my individual financial guarantee cover?](3809.552.md) · 217 words
+- [43 C.F.R. § 3809.553. May I post a financial guarantee for a part of my operations?](3809.553.md) · 71 words
+- [43 C.F.R. § 3809.554. How do I estimate the cost to reclaim my operations?](3809.554.md) · 65 words
+- [43 C.F.R. § 3809.555. What forms of individual financial guarantee are acceptable to BLM?](3809.555.md) · 281 words
+- [43 C.F.R. § 3809.556. What special requirements apply to financial guarantees described in § 3809.555(e)?](3809.556.md) · 325 words
+- [43 C.F.R. § 3809.560. Under what circumstances may I provide a blanket financial guarantee?](3809.560.md) · 58 words
+- [43 C.F.R. § 3809.570. Under what circumstances may I provide a State-approved financial guarantee?](3809.570.md) · 86 words
+- [43 C.F.R. § 3809.571. What forms of State-approved financial guarantee are acceptable to BLM?](3809.571.md) · 109 words
+- [43 C.F.R. § 3809.572. What happens if BLM rejects a financial instrument in my State-approved financial guarantee?](3809.572.md) · 69 words
+- [43 C.F.R. § 3809.573. What happens if the State makes a demand against my financial guarantee?](3809.573.md) · 53 words
+- [43 C.F.R. § 3809.574. What happens if I have an existing corporate guarantee?](3809.574.md) · 135 words
+- [43 C.F.R. § 3809.580. What happens if I modify my notice or approved plan of operations?](3809.580.md) · 89 words
+- [43 C.F.R. § 3809.581. Will BLM accept a replacement financial instrument?](3809.581.md) · 102 words
+- [43 C.F.R. § 3809.582. How long must I maintain my financial guarantee?](3809.582.md) · 73 words
+- [43 C.F.R. § 3809.590. When will BLM release or reduce the financial guarantee for my notice or plan of operations?](3809.590.md) · 136 words
+- [43 C.F.R. § 3809.591. What are the limitations on the amount by which BLM may reduce my financial guarantee?](3809.591.md) · 202 words
+- [43 C.F.R. § 3809.592. Does release of my financial guarantee relieve me of all responsibility for my project area?](3809.592.md) · 87 words
+- [43 C.F.R. § 3809.593. What happens to my financial guarantee if I transfer my operations?](3809.593.md) · 80 words
+- [43 C.F.R. § 3809.594. What happens to my financial guarantee when my mining claim or millsite is patented?](3809.594.md) · 83 words
+- [43 C.F.R. § 3809.595. When may BLM initiate forfeiture of my financial guarantee?](3809.595.md) · 90 words
+- [43 C.F.R. § 3809.596. How does BLM initiate forfeiture of my financial guarantee?](3809.596.md) · 223 words
+- [43 C.F.R. § 3809.597. What if I do not comply with BLM's forfeiture decision?](3809.597.md) · 107 words
+- [43 C.F.R. § 3809.598. What if the amount forfeited will not cover the cost of reclamation?](3809.598.md) · 63 words
+- [43 C.F.R. § 3809.599. What if the amount forfeited exceeds the cost of reclamation?](3809.599.md) · 36 words
+- [43 C.F.R. § 3809.600. With what frequency will BLM inspect my operations?](3809.600.md) · 82 words
+- [43 C.F.R. § 3809.601. What types of enforcement action may BLM take if I do not meet the requirements of this subpart?](3809.601.md) · 344 words
+- [43 C.F.R. § 3809.602. Can BLM revoke my plan of operations or nullify my notice?](3809.602.md) · 131 words
+- [43 C.F.R. § 3809.603. How does BLM serve me with an enforcement action?](3809.603.md) · 279 words
+- [43 C.F.R. § 3809.604. What happens if I do not comply with a BLM order?](3809.604.md) · 127 words
+- [43 C.F.R. § 3809.605. What are prohibited acts under this subpart?](3809.605.md) · 165 words
+- [43 C.F.R. § 3809.700. What criminal penalties apply to violations of this subpart?](3809.700.md) · 134 words
+- [43 C.F.R. § 3809.701. What happens if I make false statements to BLM?](3809.701.md) · 116 words
+- [43 C.F.R. § 3809.800. Who may appeal BLM decisions under this subpart?](3809.800.md) · 62 words
+- [43 C.F.R. § 3809.801. When may I file an appeal of the BLM decision with OHA?](3809.801.md) · 236 words
+- [43 C.F.R. § 3809.802. What must I include in my appeal to OHA?](3809.802.md) · 79 words
+- [43 C.F.R. § 3809.803. Will the BLM decision go into effect during an appeal to OHA?](3809.803.md) · 30 words
+- [43 C.F.R. § 3809.804. When may I ask the BLM State Director to review a BLM decision?](3809.804.md) · 32 words
+- [43 C.F.R. § 3809.805. What must I send BLM to request State Director review?](3809.805.md) · 94 words
+- [43 C.F.R. § 3809.806. Will the State Director review the original BLM decision if I request State Director review?](3809.806.md) · 200 words
+- [43 C.F.R. § 3809.807. What happens once the State Director agrees to my request for a review of a decision?](3809.807.md) · 119 words
+- [43 C.F.R. § 3809.808. How will decisions go into effect when I request State Director review?](3809.808.md) · 57 words
+- [43 C.F.R. § 3809.809. May I appeal a decision made by the State Director?](3809.809.md) · 79 words
+- [43 C.F.R. § 3809.900. Will BLM allow the public to visit mines on public lands?](3809.900.md) · 186 words

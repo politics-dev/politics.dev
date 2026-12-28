@@ -1,0 +1,255 @@
+# 24 C.F.R. Part 203. Single Family Mortgage Insurance
+
+[Title 24. Housing and Urban Development](../README.md). Code id: `us/cfr/24`. 243 sections, 65,537 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 203. Single Family Mortgage Insurance, Subpart A. Eligibility Requirements and Underwriting Procedures
+
+- [24 C.F.R. § 203.1. Underwriting procedures](203.1.md) · 117 words
+- [24 C.F.R. § 203.3. Approval of mortgagees for Direct Endorsement](203.3.md) · 878 words
+- [24 C.F.R. § 203.4. Approval of mortgagees for Lender Insurance](203.4.md) · 770 words
+- [24 C.F.R. § 203.5. Direct Endorsement process](203.5.md) · 563 words
+- [24 C.F.R. § 203.6. Lender Insurance process](203.6.md) · 29 words
+- [24 C.F.R. § 203.7. Commitment process](203.7.md) · 127 words
+- [24 C.F.R. § 203.8. Approval of mortgagees for Direct Endorsement Lender Review and Approval Process (DELRAP)](203.8.md) · 665 words
+- [24 C.F.R. § 203.9. Disclosure regarding interest due upon mortgage prepayment](203.9.md) · 84 words
+- [24 C.F.R. § 203.10. Informed consumer choice for prospective FHA mortgagors](203.10.md) · 629 words
+- [24 C.F.R. § 203.12. Mortgage insurance on proposed or new construction](203.12.md) · 330 words
+- [24 C.F.R. § 203.14. Builders' warranty](203.14.md) · 193 words
+- [24 C.F.R. § 203.15. Certification of appraisal amount](203.15.md) · 81 words
+- [24 C.F.R. § 203.16. Certificate and contract regarding use of dwelling for transient or hotel purposes](203.16.md) · 174 words
+- [24 C.F.R. § 203.16a. Mortgagor and mortgagee requirement for maintaining flood insurance coverage](203.16a.md) · 992 words
+- [24 C.F.R. § 203.17. Mortgage provisions](203.17.md) · 319 words
+- [24 C.F.R. § 203.18. Maximum mortgage amounts](203.18.md) · 1,769 words
+- [24 C.F.R. § 203.18a. Solar energy system](203.18a.md) · 134 words
+- [24 C.F.R. § 203.18b. Increased mortgage amount](203.18b.md) · 476 words
+- [24 C.F.R. § 203.18c. One-time or up-front mortgage insurance premium excluded from limitations on maximum mortgage amounts](203.18c.md) · 43 words
+- [24 C.F.R. § 203.18d. Minimum principal loan amount](203.18d.md) · 35 words
+- [24 C.F.R. § 203.19. Qualified mortgage](203.19.md) · 835 words
+- [24 C.F.R. § 203.20. Agreed interest rate](203.20.md) · 40 words
+- [24 C.F.R. § 203.21. Amortization provisions](203.21.md) · 47 words
+- [24 C.F.R. § 203.22. Payment of insurance premiums or charges; prepayment privilege](203.22.md) · 134 words
+- [24 C.F.R. § 203.23. Mortgagor's payments to include other charges](203.23.md) · 373 words
+- [24 C.F.R. § 203.24. Application of payments](203.24.md) · 168 words
+- [24 C.F.R. § 203.25. Late charge](203.25.md) · 54 words
+- [24 C.F.R. § 203.26. Mortgagor's payments when mortgage is executed](203.26.md) · 172 words
+- [24 C.F.R. § 203.27. Charges, fees or discounts](203.27.md) · 334 words
+- [24 C.F.R. § 203.28. Economic soundness of projects](203.28.md) · 135 words
+- [24 C.F.R. § 203.29. Eligible mortgages in Alaska, Guam, Hawaii, or the Virgin Islands](203.29.md) · 489 words
+- [24 C.F.R. § 203.30. Certificate of nondiscrimination by the mortgagor](203.30.md) · 174 words
+- [24 C.F.R. § 203.31. Mortgagor of a principal residence in military service cases](203.31.md) · 266 words
+- [24 C.F.R. § 203.32. Mortgage lien](203.32.md) · 701 words
+- [24 C.F.R. § 203.33. Relationship of income to mortgage payments](203.33.md) · 94 words
+- [24 C.F.R. § 203.34. Credit standing](203.34.md) · 12 words
+- [24 C.F.R. § 203.35. Disclosure and verification of Social Security and Employer Identification Numbers](203.35.md) · 52 words
+- [24 C.F.R. § 203.37. Nature of title to realty](203.37.md) · 53 words
+- [24 C.F.R. § 203.37a. Sale of property](203.37a.md) · 982 words
+- [24 C.F.R. § 203.38. Location of dwelling](203.38.md) · 30 words
+- [24 C.F.R. § 203.39. Standards for buildings](203.39.md) · 15 words
+- [24 C.F.R. § 203.40. Location of property](203.40.md) · 51 words
+- [24 C.F.R. § 203.41. Free assumability; exceptions](203.41.md) · 1,366 words
+- [24 C.F.R. § 203.42. Rental properties](203.42.md) · 247 words
+- [24 C.F.R. § 203.43. Eligibility of miscellaneous type mortgages](203.43.md) · 1,249 words
+- [24 C.F.R. § 203.43a. Eligibility of mortgages covering housing in certain neighborhoods](203.43a.md) · 191 words
+- [24 C.F.R. § 203.43b. Eligibility of mortgages on single-family condominium units](203.43b.md) · 1,867 words
+- [24 C.F.R. § 203.43c. Eligibility of mortgages involving a dwelling unit in a cooperative housing development](203.43c.md) · 1,530 words
+- [24 C.F.R. § 203.43d. Eligibility of mortgages in certain communities](203.43d.md) · 408 words
+- [24 C.F.R. § 203.43f. Eligibility of mortgages covering manufactured homes](203.43f.md) · 929 words
+- [24 C.F.R. § 203.43g. Eligibility of mortgages in certain communities](203.43g.md) · 210 words
+- [24 C.F.R. § 203.43h. Eligibility of mortgages on Indian land insured pursuant to section 248 of the National Housing Act](203.43h.md) · 961 words
+- [24 C.F.R. § 203.43i. Eligibility of mortgages on Hawaiian Home Lands insured pursuant to section 247 of the National Housing Act](203.43i.md) · 934 words
+- [24 C.F.R. § 203.43j. Eligibility of mortgages on Allegany Reservation of Seneca Nation of Indians](203.43j.md) · 683 words
+- [24 C.F.R. § 203.44. Eligibility of advances](203.44.md) · 26 words
+- [24 C.F.R. § 203.45. Eligibility of graduated payment mortgages](203.45.md) · 426 words
+- [24 C.F.R. § 203.47. Eligibility of growing equity mortgages](203.47.md) · 286 words
+- [24 C.F.R. § 203.49. Eligibility of adjustable rate mortgages](203.49.md) · 1,218 words
+- [24 C.F.R. § 203.50. Eligibility of rehabilitation loans](203.50.md) · 1,356 words
+- [24 C.F.R. § 203.51. Applicability](203.51.md) · 119 words
+- [24 C.F.R. § 203.52. Acceptance of individual residential water purification equipment](203.52.md) · 1,481 words
+- [24 C.F.R. § 203.249. Effect of amendments](203.249.md) · 149 words
+
+## Part 203. Single Family Mortgage Insurance, Subpart B. Contract Rights and Obligations
+
+- [24 C.F.R. § 203.251. Definitions](203.251.md) · 455 words
+- [24 C.F.R. § 203.255. Insurance of mortgage](203.255.md) · 2,100 words
+- [24 C.F.R. § 203.256. Insurance of open-end advance](203.256.md) · 32 words
+- [24 C.F.R. § 203.257. Creation of the contract](203.257.md) · 95 words
+- [24 C.F.R. § 203.258. Substitute mortgagors](203.258.md) · 747 words
+- [24 C.F.R. § 203.259. Method of payment of MIP](203.259.md) · 27 words
+- [24 C.F.R. § 203.259a. Scope](203.259a.md) · 248 words
+- [24 C.F.R. § 203.260. Amount of mortgage insurance premium (periodic MIP)](203.260.md) · 78 words
+- [24 C.F.R. § 203.261. Calculation of periodic MIP](203.261.md) · 36 words
+- [24 C.F.R. § 203.262. Due date of periodic MIP](203.262.md) · 26 words
+- [24 C.F.R. § 203.264. Payment of periodic MIP](203.264.md) · 61 words
+- [24 C.F.R. § 203.265. Mortgagee's late charge and interest](203.265.md) · 89 words
+- [24 C.F.R. § 203.266. Period covered by periodic MIP](203.266.md) · 43 words
+- [24 C.F.R. § 203.267. Duration of periodic MIP](203.267.md) · 26 words
+- [24 C.F.R. § 203.268. Pro rata payment of periodic MIP](203.268.md) · 174 words
+- [24 C.F.R. § 203.269. Method of payment of periodic MIP](203.269.md) · 26 words
+- [24 C.F.R. § 203.270. Open-end insurance charges](203.270.md) · 274 words
+- [24 C.F.R. § 203.280. One-time or Up-front MIP](203.280.md) · 104 words
+- [24 C.F.R. § 203.281. Calculation of one-time MIP](203.281.md) · 163 words
+- [24 C.F.R. § 203.282. Mortgagee's late charge and interest](203.282.md) · 120 words
+- [24 C.F.R. § 203.283. Refund of one-time MIP](203.283.md) · 168 words
+- [24 C.F.R. § 203.284. Calculation of up-front and annual MIP on or after July 1, 1991](203.284.md) · 611 words
+- [24 C.F.R. § 203.285. Fifteen-year mortgages: Calculation of up-front and annual MIP on or after December 26, 1992](203.285.md) · 415 words
+- [24 C.F.R. § 203.288. Discontinuance of adjusted premium charge](203.288.md) · 32 words
+- [24 C.F.R. § 203.295. Voluntary termination](203.295.md) · 97 words
+- [24 C.F.R. § 203.315. Termination by conveyance to other than Commissioner](203.315.md) · 214 words
+- [24 C.F.R. § 203.316. Termination by prepayment of mortgage](203.316.md) · 18 words
+- [24 C.F.R. § 203.317. Termination by voluntary agreement](203.317.md) · 15 words
+- [24 C.F.R. § 203.318. Notice of termination by mortgagee](203.318.md) · 38 words
+- [24 C.F.R. § 203.319. Pro rata payment of premiums and charges](203.319.md) · 34 words
+- [24 C.F.R. § 203.320. Notice and date of termination by Commissioner](203.320.md) · 177 words
+- [24 C.F.R. § 203.321. Effect of termination](203.321.md) · 39 words
+- [24 C.F.R. § 203.330. Definition of delinquency and requirement for notice of delinquency to HUD](203.330.md) · 67 words
+- [24 C.F.R. § 203.331. Definition of default, date of default, and requirement of notice of default to HUD](203.331.md) · 184 words
+- [24 C.F.R. § 203.333. Reinstatement of defaulted mortgage](203.333.md) · 59 words
+- [24 C.F.R. § 203.340. Special forbearance](203.340.md) · 80 words
+- [24 C.F.R. § 203.341. Partial claim](203.341.md) · 33 words
+- [24 C.F.R. § 203.342. Mortgage modification](203.342.md) · 37 words
+- [24 C.F.R. § 203.343. Partial release, addition or substitution of security](203.343.md) · 229 words
+- [24 C.F.R. § 203.345. Postponement of principal payments—mortgagors in military service](203.345.md) · 128 words
+- [24 C.F.R. § 203.346. Postponement of foreclosure—mortgagors in military service](203.346.md) · 114 words
+- [24 C.F.R. § 203.350. Assignment of mortgage](203.350.md) · 599 words
+- [24 C.F.R. § 203.351. Application for insurance benefits and fiscal data](203.351.md) · 381 words
+- [24 C.F.R. § 203.353. Certification by mortgagee](203.353.md) · 106 words
+- [24 C.F.R. § 203.355. Acquisition of property](203.355.md) · 939 words
+- [24 C.F.R. § 203.356. Notice of foreclosure and pre-foreclosure sale; reasonable diligence requirements](203.356.md) · 111 words
+- [24 C.F.R. § 203.357. Deed in lieu of foreclosure](203.357.md) · 253 words
+- [24 C.F.R. § 203.358. Direct conveyance of property](203.358.md) · 59 words
+- [24 C.F.R. § 203.359. Time of conveyance to the Secretary](203.359.md) · 236 words
+- [24 C.F.R. § 203.360. Notice of property transfer or pre-foreclosure sale and application for insurance benefits](203.360.md) · 112 words
+- [24 C.F.R. § 203.361. Acceptance of property by Commissioner](203.361.md) · 42 words
+- [24 C.F.R. § 203.362. Conditions for withdrawal of application for insurance benefits](203.362.md) · 83 words
+- [24 C.F.R. § 203.363. Effect of noncompliance with regulations](203.363.md) · 346 words
+- [24 C.F.R. § 203.364. Mortgagee's liability for property expenditures](203.364.md) · 169 words
+- [24 C.F.R. § 203.365. Documents and information to be furnished the Secretary; claims review](203.365.md) · 426 words
+- [24 C.F.R. § 203.366. Conveyance of marketable title](203.366.md) · 301 words
+- [24 C.F.R. § 203.367. Contents of deed and supporting documents](203.367.md) · 200 words
+- [24 C.F.R. § 203.368. Claims without conveyance procedure](203.368.md) · 1,235 words
+- [24 C.F.R. § 203.369. Deficiency judgments](203.369.md) · 407 words
+- [24 C.F.R. § 203.370. Pre-foreclosure sales](203.370.md) · 249 words
+- [24 C.F.R. § 203.371. Partial claim](203.371.md) · 343 words
+- [24 C.F.R. § 203.377. Inspection and preservation of properties](203.377.md) · 151 words
+- [24 C.F.R. § 203.378. Property condition](203.378.md) · 260 words
+- [24 C.F.R. § 203.379. Adjustment for damage or neglect](203.379.md) · 835 words
+- [24 C.F.R. § 203.380. Certificate of property condition](203.380.md) · 186 words
+- [24 C.F.R. § 203.381. Occupancy of property](203.381.md) · 39 words
+- [24 C.F.R. § 203.382. Cancellation of hazard insurance](203.382.md) · 163 words
+- [24 C.F.R. § 203.385. Types of satisfactory title evidence](203.385.md) · 300 words
+- [24 C.F.R. § 203.386. Coverage of title evidence](203.386.md) · 54 words
+- [24 C.F.R. § 203.387. Acceptability of customary title evidence](203.387.md) · 59 words
+- [24 C.F.R. § 203.389. Waived title objections](203.389.md) · 811 words
+- [24 C.F.R. § 203.390. Waiver of title—mortgages or property formerly held by the Secretary](203.390.md) · 360 words
+- [24 C.F.R. § 203.391. Title objection waiver with reduced insurance benefits](203.391.md) · 109 words
+- [24 C.F.R. § 203.400. Method of payment](203.400.md) · 72 words
+- [24 C.F.R. § 203.401. Amount of payment—conveyed and non-conveyed properties](203.401.md) · 887 words
+- [24 C.F.R. § 203.402. Items included in payment—conveyed and non-conveyed properties](203.402.md) · 2,222 words
+- [24 C.F.R. § 203.402a. Reimbursement for uncollected interest](203.402a.md) · 231 words
+- [24 C.F.R. § 203.403. Items deducted from payment—conveyed and non-conveyed properties](203.403.md) · 145 words
+- [24 C.F.R. § 203.404. Amount of payment—assigned mortgages](203.404.md) · 373 words
+- [24 C.F.R. § 203.405. Debenture interest rate](203.405.md) · 168 words
+- [24 C.F.R. § 203.406. Maturity of debentures](203.406.md) · 10 words
+- [24 C.F.R. § 203.407. Registration of debentures](203.407.md) · 9 words
+- [24 C.F.R. § 203.408. Form and amounts of debentures](203.408.md) · 67 words
+- [24 C.F.R. § 203.409. Redemption of debentures](203.409.md) · 131 words
+- [24 C.F.R. § 203.410. Issue date of debentures](203.410.md) · 255 words
+- [24 C.F.R. § 203.411. Cash adjustment](203.411.md) · 42 words
+- [24 C.F.R. § 203.412. Payment for foreclosure alternative actions](203.412.md) · 77 words
+- [24 C.F.R. § 203.413. Amount of payment—Single Family Sale assignments](203.413.md) · 391 words
+- [24 C.F.R. § 203.414. Amount of payment—partial claims](203.414.md) · 71 words
+- [24 C.F.R. § 203.415. Delivery of certificate of claim](203.415.md) · 107 words
+- [24 C.F.R. § 203.416. Amount and items of certificate of claim](203.416.md) · 90 words
+- [24 C.F.R. § 203.417. Rate of interest of certificate of claim](203.417.md) · 33 words
+- [24 C.F.R. § 203.420. Nature of Mutual Mortgage Insurance Fund](203.420.md) · 17 words
+- [24 C.F.R. § 203.421. Allocation of Mutual Mortgage Insurance Fund income or loss](203.421.md) · 102 words
+- [24 C.F.R. § 203.422. Right and liability under Mutual Mortgage Insurance Fund](203.422.md) · 44 words
+- [24 C.F.R. § 203.423. Distribution of distributive shares](203.423.md) · 227 words
+- [24 C.F.R. § 203.424. Maximum amount of distributive shares](203.424.md) · 29 words
+- [24 C.F.R. § 203.425. Finality of determination](203.425.md) · 26 words
+- [24 C.F.R. § 203.426. Inapplicability to housing in older declining urban areas](203.426.md) · 24 words
+- [24 C.F.R. § 203.427. Statute of limitations on payment of distributive shares](203.427.md) · 88 words
+- [24 C.F.R. § 203.430. Sale of interests in insured mortgages](203.430.md) · 38 words
+- [24 C.F.R. § 203.431. Sale of insured mortgage to approved mortgagee](203.431.md) · 33 words
+- [24 C.F.R. § 203.432. Effect of sale of insured mortgage](203.432.md) · 73 words
+- [24 C.F.R. § 203.433. Assignments, pledges and transfers by approved mortgagee](203.433.md) · 301 words
+- [24 C.F.R. § 203.434. Declaration of trust](203.434.md) · 58 words
+- [24 C.F.R. § 203.435. Transfers of partial interests](203.435.md) · 250 words
+- [24 C.F.R. § 203.436. Claim procedure—graduated payment mortgages](203.436.md) · 97 words
+- [24 C.F.R. § 203.437. Mortgages involving a dwelling unit in a cooperative housing development](203.437.md) · 319 words
+- [24 C.F.R. § 203.438. Mortgages on Indian land insured pursuant to section 248 of the National Housing Act](203.438.md) · 151 words
+- [24 C.F.R. § 203.439. Mortgages on Hawaiian home lands insured pursuant to section 247 of the National Housing Act](203.439.md) · 152 words
+- [24 C.F.R. § 203.439a. Mortgages on property in Allegany Reservation of Seneca Nation of Indians authorized by section 203(q) of the National Housing Act](203.439a.md) · 204 words
+- [24 C.F.R. § 203.440. Definitions](203.440.md) · 211 words
+- [24 C.F.R. § 203.441. Insurance of loan](203.441.md) · 53 words
+- [24 C.F.R. § 203.442. Contract created by Insurance Certificate or by endorsement](203.442.md) · 66 words
+- [24 C.F.R. § 203.443. Insurance premium](203.443.md) · 21 words
+- [24 C.F.R. § 203.457. Voluntary termination of contract](203.457.md) · 44 words
+- [24 C.F.R. § 203.458. Termination by prepayment of loan](203.458.md) · 18 words
+- [24 C.F.R. § 203.459. Notice of termination by lender](203.459.md) · 38 words
+- [24 C.F.R. § 203.462. Pro rata payment of premium before termination](203.462.md) · 25 words
+- [24 C.F.R. § 203.463. Notice and date of termination by Commissioner](203.463.md) · 62 words
+- [24 C.F.R. § 203.464. Effect of termination](203.464.md) · 28 words
+- [24 C.F.R. § 203.466. Definition of delinquency and requirement for notice of delinquency to HUD](203.466.md) · 67 words
+- [24 C.F.R. § 203.467. Definition of default, date of default, and requirement of notice of default to HUD](203.467.md) · 184 words
+- [24 C.F.R. § 203.469. Reinstatement of defaulted loan](203.469.md) · 51 words
+- [24 C.F.R. § 203.471. Special forbearance](203.471.md) · 39 words
+- [24 C.F.R. § 203.472. Relief for borrower in military service](203.472.md) · 107 words
+- [24 C.F.R. § 203.473. Claim procedure](203.473.md) · 96 words
+- [24 C.F.R. § 203.474. Maximum claim period](203.474.md) · 40 words
+- [24 C.F.R. § 203.476. Claim application and items to be filed](203.476.md) · 274 words
+- [24 C.F.R. § 203.477. Certificate by lender when loan assigned](203.477.md) · 113 words
+- [24 C.F.R. § 203.478. Payment of insurance benefits](203.478.md) · 413 words
+- [24 C.F.R. § 203.479. Debenture interest rate](203.479.md) · 132 words
+- [24 C.F.R. § 203.481. Maturity of debentures](203.481.md) · 10 words
+- [24 C.F.R. § 203.482. Registration of debentures](203.482.md) · 9 words
+- [24 C.F.R. § 203.483. Forms and amounts of debentures](203.483.md) · 67 words
+- [24 C.F.R. § 203.484. Redemption of debentures](203.484.md) · 131 words
+- [24 C.F.R. § 203.486. Issue date of debentures](203.486.md) · 26 words
+- [24 C.F.R. § 203.487. Cash adjustment](203.487.md) · 42 words
+- [24 C.F.R. § 203.488. Sale of interests in insured loans](203.488.md) · 38 words
+- [24 C.F.R. § 203.489. Sale of insured loan to approved lender](203.489.md) · 33 words
+- [24 C.F.R. § 203.491. Effect of sale of insured loan](203.491.md) · 72 words
+- [24 C.F.R. § 203.492. Assignments, pledges and transfers by approved lender](203.492.md) · 302 words
+- [24 C.F.R. § 203.493. Declaration of trust](203.493.md) · 58 words
+- [24 C.F.R. § 203.495. Transfers of partial interests](203.495.md) · 250 words
+- [24 C.F.R. § 203.496. Actions to be taken by mortgagee or lender](203.496.md) · 26 words
+- [24 C.F.R. § 203.499. Effect of amendments](203.499.md) · 149 words
+
+## Part 203. Single Family Mortgage Insurance, Subpart C. Servicing Responsibilities
+
+- [24 C.F.R. § 203.500. Mortgage servicing generally](203.500.md) · 89 words
+- [24 C.F.R. § 203.501. Loss mitigation](203.501.md) · 113 words
+- [24 C.F.R. § 203.502. Responsibility for servicing](203.502.md) · 211 words
+- [24 C.F.R. § 203.508. Providing information](203.508.md) · 338 words
+- [24 C.F.R. § 203.510. Release of personal liability](203.510.md) · 368 words
+- [24 C.F.R. § 203.512. Free assumability; exceptions](203.512.md) · 319 words
+- [24 C.F.R. § 203.550. Escrow accounts](203.550.md) · 304 words
+- [24 C.F.R. § 203.552. Fees and charges after endorsement](203.552.md) · 566 words
+- [24 C.F.R. § 203.554. Enforcement of late charges](203.554.md) · 258 words
+- [24 C.F.R. § 203.556. Return of partial payments](203.556.md) · 318 words
+- [24 C.F.R. § 203.558. Handling prepayments](203.558.md) · 511 words
+- [24 C.F.R. § 203.600. Mortgage collection action](203.600.md) · 50 words
+- [24 C.F.R. § 203.602. Delinquency notice to mortgagor](203.602.md) · 108 words
+- [24 C.F.R. § 203.604. Contact with the mortgagor](203.604.md) · 553 words
+- [24 C.F.R. § 203.605. Loss mitigation performance](203.605.md) · 448 words
+- [24 C.F.R. § 203.606. Pre-foreclosure review](203.606.md) · 228 words
+- [24 C.F.R. § 203.608. Reinstatement](203.608.md) · 92 words
+- [24 C.F.R. § 203.610. Relief for mortgagor in military service](203.610.md) · 46 words
+- [24 C.F.R. § 203.614. Special forbearance](203.614.md) · 37 words
+- [24 C.F.R. § 203.616. Mortgage modification](203.616.md) · 52 words
+- [24 C.F.R. § 203.664. Processing defaulted mortgages on property located on Indian land](203.664.md) · 42 words
+- [24 C.F.R. § 203.665. Processing defaulted mortgages on property located on Hawaiian home lands](203.665.md) · 42 words
+- [24 C.F.R. § 203.666. Processing defaulted mortgages on property in Allegany Reservation of Seneca Nation of Indians](203.666.md) · 94 words
+- [24 C.F.R. § 203.670. Conveyance of occupied property](203.670.md) · 236 words
+- [24 C.F.R. § 203.671. Criteria for determining the Secretary's interest](203.671.md) · 99 words
+- [24 C.F.R. § 203.672. Residential areas](203.672.md) · 129 words
+- [24 C.F.R. § 203.673. Habitability](203.673.md) · 291 words
+- [24 C.F.R. § 203.674. Eligibility for continued occupancy](203.674.md) · 597 words
+- [24 C.F.R. § 203.675. Notice to occupants of pending acquisition](203.675.md) · 324 words
+- [24 C.F.R. § 203.676. Request for continued occupancy](203.676.md) · 98 words
+- [24 C.F.R. § 203.677. Decision to approve or deny a request](203.677.md) · 418 words
+- [24 C.F.R. § 203.678. Conveyance of vacant property](203.678.md) · 96 words
+- [24 C.F.R. § 203.679. Continued occupancy after conveyance](203.679.md) · 141 words
+- [24 C.F.R. § 203.680. Approval of occupancy after conveyance](203.680.md) · 81 words
+- [24 C.F.R. § 203.681. Authority of HUD Field Office Managers](203.681.md) · 39 words

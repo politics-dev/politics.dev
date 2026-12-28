@@ -1,0 +1,125 @@
+# 7 C.F.R. Part 800. General Regulations
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 119 sections, 49,838 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 800. General Regulations
+
+- [7 C.F.R. § 800.0. Meaning of terms](800.0.md) · 3,756 words
+- [7 C.F.R. § 800.1. Mission](800.1.md) · 66 words
+- [7 C.F.R. § 800.2. Administrator](800.2.md) · 205 words
+- [7 C.F.R. § 800.3. Nondiscrimination—policy and provisions](800.3.md) · 41 words
+- [7 C.F.R. § 800.4. Procedures for establishing regulations, official standards, and official criteria](800.4.md) · 121 words
+- [7 C.F.R. § 800.5. Complaints and reports of alleged violations](800.5.md) · 201 words
+- [7 C.F.R. § 800.6. Provisions for hearings](800.6.md) · 51 words
+- [7 C.F.R. § 800.7. Information about the Service, Act, and regulations](800.7.md) · 63 words
+- [7 C.F.R. § 800.8. Public information](800.8.md) · 332 words
+- [7 C.F.R. § 800.15. Services](800.15.md) · 331 words
+- [7 C.F.R. § 800.16. Certification requirements for export grain](800.16.md) · 120 words
+- [7 C.F.R. § 800.17. Special inspection and weighing requirements for sacked export grain](800.17.md) · 279 words
+- [7 C.F.R. § 800.18. Waivers of the official inspection and Class X weighing requirements](800.18.md) · 641 words
+- [7 C.F.R. § 800.25. Required elevator and merchandising records](800.25.md) · 184 words
+- [7 C.F.R. § 800.26. Access to records and facilities](800.26.md) · 250 words
+- [7 C.F.R. § 800.30. Foreign commerce grain business](800.30.md) · 141 words
+- [7 C.F.R. § 800.31. Who must register](800.31.md) · 96 words
+- [7 C.F.R. § 800.32. When to register](800.32.md) · 51 words
+- [7 C.F.R. § 800.33. How to register](800.33.md) · 99 words
+- [7 C.F.R. § 800.34. Registration fee](800.34.md) · 54 words
+- [7 C.F.R. § 800.35. Review of applications](800.35.md) · 100 words
+- [7 C.F.R. § 800.36. Certificates of registration](800.36.md) · 76 words
+- [7 C.F.R. § 800.37. Notice of change in information](800.37.md) · 46 words
+- [7 C.F.R. § 800.38. Termination and renewal of registration](800.38.md) · 76 words
+- [7 C.F.R. § 800.39. Suspension or revocation of registration for cause](800.39.md) · 153 words
+- [7 C.F.R. § 800.45. Availability of official services](800.45.md) · 119 words
+- [7 C.F.R. § 800.46. Requirements for obtaining official services](800.46.md) · 1,394 words
+- [7 C.F.R. § 800.47. Withdrawal of request for official services](800.47.md) · 30 words
+- [7 C.F.R. § 800.48. Dismissal of request for official services](800.48.md) · 334 words
+- [7 C.F.R. § 800.49. Conditional withholding of official services](800.49.md) · 113 words
+- [7 C.F.R. § 800.50. Refusal of official services and civil penalties](800.50.md) · 566 words
+- [7 C.F.R. § 800.51. Expenses of agency, field office, or Board of Appeals and Review](800.51.md) · 30 words
+- [7 C.F.R. § 800.52. Official services not to be denied](800.52.md) · 60 words
+- [7 C.F.R. § 800.55. Descriptions by grade](800.55.md) · 296 words
+- [7 C.F.R. § 800.56. Requirements on descriptions](800.56.md) · 202 words
+- [7 C.F.R. § 800.60. Deceptive actions and practices](800.60.md) · 161 words
+- [7 C.F.R. § 800.61. Prohibited grain handling practices](800.61.md) · 581 words
+- [7 C.F.R. § 800.70. Fees for official services performed by agencies](800.70.md) · 631 words
+- [7 C.F.R. § 800.71. Fees assessed by the Service](800.71.md) · 1,432 words
+- [7 C.F.R. § 800.72. Explanation of additional service fees for services performed in the United States only](800.72.md) · 175 words
+- [7 C.F.R. § 800.73. Computation and payment of service fees; general fee information](800.73.md) · 352 words
+- [7 C.F.R. § 800.75. Kinds of official inspection and weighing services](800.75.md) · 686 words
+- [7 C.F.R. § 800.76. Prohibited services; restricted services](800.76.md) · 143 words
+- [7 C.F.R. § 800.80. Methods and order of performing official inspection services](800.80.md) · 318 words
+- [7 C.F.R. § 800.81. Sample requirements; general](800.81.md) · 489 words
+- [7 C.F.R. § 800.82. Sampling provisions by level of service](800.82.md) · 500 words
+- [7 C.F.R. § 800.83. Sampling provisions by kind of movement](800.83.md) · 293 words
+- [7 C.F.R. § 800.84. Inspection of grain in land carriers, containers, and barges in single lots](800.84.md) · 1,387 words
+- [7 C.F.R. § 800.85. Inspection of grain in combined lots](800.85.md) · 1,419 words
+- [7 C.F.R. § 800.86. Inspection of shiplot, unit train, and lash barge grain in single lots](800.86.md) · 5,539 words
+- [7 C.F.R. § 800.87. New inspections](800.87.md) · 96 words
+- [7 C.F.R. § 800.88. Loss of identity](800.88.md) · 309 words
+- [7 C.F.R. § 800.95. Methods and order of performing weighing services](800.95.md) · 94 words
+- [7 C.F.R. § 800.96. Weighing procedures](800.96.md) · 719 words
+- [7 C.F.R. § 800.97. Weighing grain in containers, land carriers, barges, and shiplots](800.97.md) · 494 words
+- [7 C.F.R. § 800.98. Weighing grain in combined lots](800.98.md) · 724 words
+- [7 C.F.R. § 800.99. Checkweighing sacked grain](800.99.md) · 489 words
+- [7 C.F.R. § 800.115. Who may request original services](800.115.md) · 158 words
+- [7 C.F.R. § 800.116. How to request original services](800.116.md) · 304 words
+- [7 C.F.R. § 800.117. Who shall perform original services](800.117.md) · 2,552 words
+- [7 C.F.R. § 800.118. Certification](800.118.md) · 108 words
+- [7 C.F.R. § 800.125. Who may request reinspection services or review of weighing services](800.125.md) · 241 words
+- [7 C.F.R. § 800.126. How to request reinspection or review of weighing services](800.126.md) · 393 words
+- [7 C.F.R. § 800.127. Who shall perform reinspection or review of weighing services](800.127.md) · 20 words
+- [7 C.F.R. § 800.128. Conflicts of interest](800.128.md) · 49 words
+- [7 C.F.R. § 800.129. Certificating reinspection and review of weighing results](800.129.md) · 447 words
+- [7 C.F.R. § 800.135. Who may request appeal inspection services](800.135.md) · 296 words
+- [7 C.F.R. § 800.136. How to request appeal inspection services](800.136.md) · 388 words
+- [7 C.F.R. § 800.137. Who shall perform appeal inspection services](800.137.md) · 65 words
+- [7 C.F.R. § 800.138. Conflict of interest](800.138.md) · 55 words
+- [7 C.F.R. § 800.139. Certificating appeal inspections](800.139.md) · 444 words
+- [7 C.F.R. § 800.145. Maintenance and retention of records—general requirements](800.145.md) · 141 words
+- [7 C.F.R. § 800.146. Maintenance and retention of records issued by the Service under the Act](800.146.md) · 50 words
+- [7 C.F.R. § 800.147. Maintenance and retention of records on delegations, designations, contracts, and approval of scale testing organizations](800.147.md) · 74 words
+- [7 C.F.R. § 800.148. Maintenance and retention of records on organization, staffing, and budget](800.148.md) · 284 words
+- [7 C.F.R. § 800.149. Maintenance and retention of records on licenses and approvals](800.149.md) · 132 words
+- [7 C.F.R. § 800.150. Maintenance and retention of records on fee schedules](800.150.md) · 75 words
+- [7 C.F.R. § 800.151. Maintenance and retention of records on space and equipment](800.151.md) · 153 words
+- [7 C.F.R. § 800.152. Maintenance and retention of file samples](800.152.md) · 234 words
+- [7 C.F.R. § 800.153. Maintenance and retention of records on official inspection, Class X or Class Y weighing, and equipment testing service](800.153.md) · 38 words
+- [7 C.F.R. § 800.154. Availability of official records](800.154.md) · 233 words
+- [7 C.F.R. § 800.155. Detailed work records—general requirements](800.155.md) · 263 words
+- [7 C.F.R. § 800.156. Official inspection records](800.156.md) · 487 words
+- [7 C.F.R. § 800.157. Official weighing records](800.157.md) · 113 words
+- [7 C.F.R. § 800.158. Equipment testing work records](800.158.md) · 144 words
+- [7 C.F.R. § 800.159. Related official records](800.159.md) · 143 words
+- [7 C.F.R. § 800.160. Official certificates; issuance and distribution](800.160.md) · 776 words
+- [7 C.F.R. § 800.161. Official certificate requirements](800.161.md) · 660 words
+- [7 C.F.R. § 800.162. Certification of grade; special requirements](800.162.md) · 298 words
+- [7 C.F.R. § 800.163. Divided-lot certificates](800.163.md) · 369 words
+- [7 C.F.R. § 800.164. Duplicate certificates](800.164.md) · 153 words
+- [7 C.F.R. § 800.165. Corrected certificates](800.165.md) · 424 words
+- [7 C.F.R. § 800.166. Reproducing certificates](800.166.md) · 21 words
+- [7 C.F.R. § 800.170. When a license or authorization or approval is required](800.170.md) · 360 words
+- [7 C.F.R. § 800.171. Who may be licensed or authorized](800.171.md) · 427 words
+- [7 C.F.R. § 800.172. Applications for licenses](800.172.md) · 339 words
+- [7 C.F.R. § 800.173. Examinations and reexaminations](800.173.md) · 317 words
+- [7 C.F.R. § 800.174. Issuance and possession of licenses and authorizations](800.174.md) · 513 words
+- [7 C.F.R. § 800.175. Termination of licenses](800.175.md) · 429 words
+- [7 C.F.R. § 800.176. Voluntary cancellation or suspension of licenses](800.176.md) · 72 words
+- [7 C.F.R. § 800.177. Automatic suspension of license by change in employment](800.177.md) · 74 words
+- [7 C.F.R. § 800.178. Summary revocation of licenses](800.178.md) · 45 words
+- [7 C.F.R. § 800.179. Refusal of renewal, suspension, or revocation of licenses for cause](800.179.md) · 260 words
+- [7 C.F.R. § 800.180. Summary cancellation of licenses](800.180.md) · 67 words
+- [7 C.F.R. § 800.185. Duties of official personnel and warehouse samplers](800.185.md) · 521 words
+- [7 C.F.R. § 800.186. Standards of conduct](800.186.md) · 539 words
+- [7 C.F.R. § 800.187. Conflicts of interest](800.187.md) · 879 words
+- [7 C.F.R. § 800.188. Crop year, variety, and origin statements](800.188.md) · 46 words
+- [7 C.F.R. § 800.189. Corrective actions for violations](800.189.md) · 85 words
+- [7 C.F.R. § 800.195. Delegations](800.195.md) · 1,387 words
+- [7 C.F.R. § 800.196. Designations](800.196.md) · 2,210 words
+- [7 C.F.R. § 800.197. Approval as a scale testing and certification organization](800.197.md) · 517 words
+- [7 C.F.R. § 800.198. Contracts](800.198.md) · 396 words
+- [7 C.F.R. § 800.199. Conflict-of-interest provisions](800.199.md) · 863 words
+- [7 C.F.R. § 800.215. Activities that shall be supervised](800.215.md) · 329 words
+- [7 C.F.R. § 800.216. Activities that shall be monitored](800.216.md) · 284 words
+- [7 C.F.R. § 800.217. Equipment that shall be tested](800.217.md) · 241 words
+- [7 C.F.R. § 800.218. Review of rejection or disapproval of equipment](800.218.md) · 44 words
+- [7 C.F.R. § 800.219. Conditional approval on use of equipment](800.219.md) · 101 words

@@ -1,0 +1,221 @@
+# 33 U.S.C. Chapter 36. Water Resources Development
+
+[Title 33. Navigation and Navigable Waters](../README.md). Code id: `us/usc/33`. 200 sections in force, 83,124 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 36. Water Resources Development
+
+- [33 U.S.C. § 2201. “Secretary” defined](2201.md) · 14 words
+- [33 U.S.C. § 2202. Non-Federal engagement and review](2202.md) · 422 words
+- [33 U.S.C. § 2203. Review of contracting policies](2203.md) · 213 words
+
+## Chapter 36. Water Resources Development, Subchapter I. Cost Sharing
+
+- [33 U.S.C. § 2211. Harbors](2211.md) · 1,017 words
+- [33 U.S.C. § 2211a. Preserving United States harbors](2211a.md) · 220 words
+- [33 U.S.C. § 2212. Inland waterway transportation](2212.md) · 325 words
+- [33 U.S.C. § 2213. Flood control and other purposes](2213.md) · 3,271 words
+- [33 U.S.C. § 2213a. Treatment of certain benefits and costs](2213a.md) · 91 words
+- [33 U.S.C. § 2214. General credit for flood control](2214.md) · 619 words
+- [33 U.S.C. § 2215. Feasibility studies; planning, engineering, and design](2215.md) · 725 words
+- [33 U.S.C. § 2216. Rate of interest](2216.md) · 123 words
+- [33 U.S.C. § 2217. Limitation on applicability of certain provisions in reports](2217.md) · 52 words
+- [33 U.S.C. § 2218. General applicability of cost sharing](2218.md) · 54 words
+- [33 U.S.C. § 2219. Definitions](2219.md) · 17 words
+- [33 U.S.C. § 2220. Rivers and harbors and other waterways projects for benefit of navigation, flood control, hurricane protection, beach erosion control, and other purposes](2220.md) · 217 words
+- [33 U.S.C. § 2221. Cost limitations on projects](2221.md) · 105 words
+- [33 U.S.C. § 2222. Use of other Federal funds](2222.md) · 139 words
+- [33 U.S.C. § 2223. Transfer of excess credit](2223.md) · 647 words
+- [33 U.S.C. § 2224. Crediting authority for federally authorized navigation projects](2224.md) · 113 words
+- [33 U.S.C. § 2225. Credit or reimbursement](2225.md) · 209 words
+- [33 U.S.C. § 2226. Water resources projects on Federal land](2226.md) · 106 words
+- [33 U.S.C. § 2227. Clarification of impacts to other Federal facilities](2227.md) · 51 words
+
+## Chapter 36. Water Resources Development, Subchapter II. Harbor Development
+
+- [33 U.S.C. § 2231. Study of water resources development projects by non-Federal interests](2231.md) · 1,258 words
+- [33 U.S.C. § 2232. Construction of water resources development projects by non-Federal interests](2232.md) · 1,753 words
+- [33 U.S.C. § 2233. Coordination and scheduling of Federal, State, and local actions](2233.md) · 716 words
+- [33 U.S.C. § 2234. Nonapplicability to Saint Lawrence Seaway](2234.md) · 36 words
+- [33 U.S.C. § 2235. Construction in usable increments](2235.md) · 33 words
+- [33 U.S.C. § 2236. Port or harbor dues](2236.md) · 1,575 words
+- [33 U.S.C. § 2237. Information for national security](2237.md) · 40 words
+- [33 U.S.C. § 2238. Authorization of appropriations](2238.md) · 2,188 words
+- [33 U.S.C. § 2238a. Estimate of harbor maintenance needs](2238a.md) · 108 words
+- [33 U.S.C. § 2238b. Funding for harbor maintenance programs](2238b.md) · 626 words
+- [33 U.S.C. § 2238b–1. Budgetary treatment expansion and adjustment for the Harbor Maintenance Trust Fund](2238b-1.md) · 259 words
+- [33 U.S.C. § 2238c. Additional measures at donor ports and energy transfer ports](2238c.md) · 1,028 words
+- [33 U.S.C. § 2238d. Maintenance of harbors of refuge](2238d.md) · 21 words
+- [33 U.S.C. § 2238e. Additional projects for underserved community harbors](2238e.md) · 608 words
+- [33 U.S.C. § 2240. Emergency response services](2240.md) · 113 words
+- [33 U.S.C. § 2241. Definitions](2241.md) · 604 words
+- [33 U.S.C. § 2242. Remote and subsistence harbors](2242.md) · 451 words
+- [33 U.S.C. § 2243. Arctic deep draft port development partnerships](2243.md) · 322 words
+
+## Chapter 36. Water Resources Development, Subchapter III. Inland Waterway Transportation System
+
+- [33 U.S.C. § 2251. Inland Waterways Users Board](2251.md) · 906 words
+- [33 U.S.C. § 2252. Project delivery process reforms](2252.md) · 444 words
+- [33 U.S.C. § 2253. Annual financial review](2253.md) · 81 words
+- [33 U.S.C. § 2254. Assessment of operation and maintenance needs of the Atlantic Intracoastal Waterway and the Gulf Intracoastal Waterway](2254.md) · 283 words
+- [33 U.S.C. § 2255. Inland waterways riverbank stabilization](2255.md) · 264 words
+- [33 U.S.C. § 2255a. High water-low water preparedness](2255a.md) · 301 words
+
+## Chapter 36. Water Resources Development, Subchapter IV. Water Resources Studies
+
+- [33 U.S.C. § 2261. Territories development study](2261.md) · 207 words
+- [33 U.S.C. § 2262. Survey of potential for use of certain facilities as hydroelectric facilities](2262.md) · 125 words
+- [33 U.S.C. § 2263. Study of Corps capability to conserve fish and wildlife](2263.md) · 721 words
+- [33 U.S.C. § 2263a. Aquatic invasive species research](2263a.md) · 161 words
+- [33 U.S.C. § 2265. Columbia River/Arkansas River Basin transfers](2265.md) · 150 words
+- [33 U.S.C. § 2266. Canadian tidal power study](2266.md) · 260 words
+- [33 U.S.C. § 2267. New York Bight study](2267.md) · 234 words
+- [33 U.S.C. § 2267a. Watershed and river basin assessments](2267a.md) · 570 words
+- [33 U.S.C. § 2267b. Post-disaster watershed assessments](2267b.md) · 496 words
+- [33 U.S.C. § 2268. Marine technology review](2268.md) · 105 words
+- [33 U.S.C. § 2269. Tribal partnership program](2269.md) · 1,495 words
+- [33 U.S.C. § 2270. Subsurface drain systems research and development](2270.md) · 56 words
+
+## Chapter 36. Water Resources Development, Subchapter V. General Provisions
+
+- [33 U.S.C. § 2280. Maximum cost of projects](2280.md) · 294 words
+- [33 U.S.C. § 2281. Matters to be addressed in planning](2281.md) · 169 words
+- [33 U.S.C. § 2281a. Tribal Liaison](2281a.md) · 364 words
+- [33 U.S.C. § 2281b. Corps of Engineers support for underserved communities; outreach](2281b.md) · 535 words
+- [33 U.S.C. § 2281c. Continuing authority programs](2281c.md) · 425 words
+- [33 U.S.C. § 2281d. Declaration of policy](2281d.md) · 298 words
+- [33 U.S.C. § 2282. Feasibility reports](2282.md) · 1,502 words
+- [33 U.S.C. § 2282a. Planning](2282a.md) · 858 words
+- [33 U.S.C. § 2282b. Submission of reports to Congress](2282b.md) · 48 words
+- [33 U.S.C. § 2282c. Vertical integration and acceleration of studies](2282c.md) · 767 words
+- [33 U.S.C. § 2282d. Annual report to Congress](2282d.md) · 1,918 words
+- [33 U.S.C. § 2282d–1. Report to Congress on authorized studies and projects](2282d-1.md) · 780 words
+- [33 U.S.C. § 2282e. Post-authorization change reports](2282e.md) · 226 words
+- [33 U.S.C. § 2282f. Review of resiliency assessments](2282f.md) · 296 words
+- [33 U.S.C. § 2282g. Scope of feasibility studies](2282g.md) · 318 words
+- [33 U.S.C. § 2282h. Economic, hydraulic, and hydrologic modeling](2282h.md) · 566 words
+- [33 U.S.C. § 2283. Fish and wildlife mitigation](2283.md) · 2,860 words
+- [33 U.S.C. § 2283a. Status report](2283a.md) · 235 words
+- [33 U.S.C. § 2283b. Clarification of mitigation authority](2283b.md) · 149 words
+- [33 U.S.C. § 2283c. Technical assistance](2283c.md) · 104 words
+- [33 U.S.C. § 2284. Benefits and costs attributable to environmental measures](2284.md) · 54 words
+- [33 U.S.C. § 2284a. Benefits to navigation](2284a.md) · 33 words
+- [33 U.S.C. § 2284b. Scenic and aesthetic considerations](2284b.md) · 27 words
+- [33 U.S.C. § 2285. Environmental Protection and Mitigation Fund](2285.md) · 120 words
+- [33 U.S.C. § 2286. Acceptance of certain funds for mitigation](2286.md) · 77 words
+- [33 U.S.C. § 2287. Continued planning and investigations](2287.md) · 191 words
+- [33 U.S.C. § 2289. Urban and rural flood control frequency](2289.md) · 68 words
+- [33 U.S.C. § 2289a. Consideration of measures](2289a.md) · 253 words
+- [33 U.S.C. § 2289b. Stormwater management projects](2289b.md) · 377 words
+- [33 U.S.C. § 2290. Flood control in Trust Territory of the Pacific Islands](2290.md) · 112 words
+- [33 U.S.C. § 2291. Federal Project Repayment District](2291.md) · 198 words
+- [33 U.S.C. § 2292. Surveying and mapping](2292.md) · 45 words
+- [33 U.S.C. § 2292a. National coastal mapping program](2292a.md) · 414 words
+- [33 U.S.C. § 2293. Reprogramming during national emergencies](2293.md) · 196 words
+- [33 U.S.C. § 2293a. Reprogramming of funds for projects by Corps of Engineers](2293a.md) · 122 words
+- [33 U.S.C. § 2294. Office of Environmental Policy](2294.md) · 121 words
+- [33 U.S.C. § 2295. Compilation of laws; annual reports](2295.md) · 281 words
+- [33 U.S.C. § 2295a. Policy and technical standards](2295a.md) · 56 words
+- [33 U.S.C. § 2296. Acquisition of recreation lands](2296.md) · 119 words
+- [33 U.S.C. § 2297. Operation and maintenance on recreation lands](2297.md) · 62 words
+- [33 U.S.C. § 2298. Impact of proposed projects on existing recreation facilities](2298.md) · 99 words
+- [33 U.S.C. § 2298a. Databases of Corps recreational sites](2298a.md) · 46 words
+- [33 U.S.C. § 2299. Acquisition of beach fill](2299.md) · 68 words
+- [33 U.S.C. § 2300. Study of Corps capabilities](2300.md) · 151 words
+- [33 U.S.C. § 2303. Historical properties](2303.md) · 41 words
+- [33 U.S.C. § 2304. Separability](2304.md) · 44 words
+- [33 U.S.C. § 2305. Use of FMHA funds](2305.md) · 39 words
+- [33 U.S.C. § 2306. Reports](2306.md) · 82 words
+- [33 U.S.C. § 2307. Control of ice](2307.md) · 586 words
+- [33 U.S.C. § 2308. Campgrounds for senior citizens](2308.md) · 545 words
+- [33 U.S.C. § 2309. Great Lakes Commodities Marketing Board](2309.md) · 1,775 words
+- [33 U.S.C. § 2309a. Project modifications for improvement of environment or drought resiliency](2309a.md) · 559 words
+- [33 U.S.C. § 2310. Cost sharing for Territories and Indian tribes](2310.md) · 163 words
+- [33 U.S.C. § 2311. Report to Congress covering proposals for water impoundment facilities](2311.md) · 80 words
+- [33 U.S.C. § 2312. Comments on certain changes in operations of reservoirs](2312.md) · 44 words
+- [33 U.S.C. § 2313. Research and development](2313.md) · 1,298 words
+- [33 U.S.C. § 2313a. Engineering and environmental innovations of national significance](2313a.md) · 99 words
+- [33 U.S.C. § 2313b. Support of Army civil works program](2313b.md) · 97 words
+- [33 U.S.C. § 2314. Innovative technology](2314.md) · 354 words
+- [33 U.S.C. § 2314a. Technical assistance program](2314a.md) · 407 words
+- [33 U.S.C. § 2314b. Advanced modeling technologies](2314b.md) · 137 words
+- [33 U.S.C. § 2315. Periodic statements](2315.md) · 82 words
+- [33 U.S.C. § 2315a. Transparency in accounting and administrative expenses](2315a.md) · 28 words
+- [33 U.S.C. § 2315b. Transparency and accountability in cost sharing for water resources development projects](2315b.md) · 161 words
+- [33 U.S.C. § 2316. Environmental protection mission](2316.md) · 81 words
+- [33 U.S.C. § 2317. Wetlands](2317.md) · 954 words
+- [33 U.S.C. § 2317a. Cooperative agreements](2317a.md) · 110 words
+- [33 U.S.C. § 2317b. Mitigation banks and in-lieu fee arrangements](2317b.md) · 220 words
+- [33 U.S.C. § 2318. Flood plain management](2318.md) · 514 words
+- [33 U.S.C. § 2319. Reservoir management](2319.md) · 89 words
+- [33 U.S.C. § 2320. Protection of recreational and commercial uses](2320.md) · 334 words
+- [33 U.S.C. § 2321. Operation and maintenance of navigation and hydroelectric facilities](2321.md) · 126 words
+- [33 U.S.C. § 2321a. Hydroelectric power project uprating](2321a.md) · 299 words
+- [33 U.S.C. § 2321b. Expediting hydropower at Corps of Engineers facilities](2321b.md) · 847 words
+- [33 U.S.C. § 2322. Single entities](2322.md) · 85 words
+- [33 U.S.C. § 2323. Technical assistance to private entities](2323.md) · 197 words
+- [33 U.S.C. § 2323a. Interagency and international support authority](2323a.md) · 151 words
+- [33 U.S.C. § 2324. Reduced pricing for certain water supply storage](2324.md) · 374 words
+- [33 U.S.C. § 2325. Voluntary contributions for environmental and recreation projects](2325.md) · 97 words
+- [33 U.S.C. § 2325a. Authority to accept and use materials and services](2325a.md) · 293 words
+- [33 U.S.C. § 2325b. Materials, services, and funds for repair, restoration, or rehabilitation of projects](2325b.md) · 444 words
+- [33 U.S.C. § 2326. Regional sediment management](2326.md) · 1,058 words
+- [33 U.S.C. § 2326a. Dredged material disposal facility partnerships](2326a.md) · 1,983 words
+- [33 U.S.C. § 2326b. Sediment management](2326b.md) · 544 words
+- [33 U.S.C. § 2326c. Reservoir sediment](2326c.md) · 413 words
+- [33 U.S.C. § 2326d. Alternative projects to maintenance dredging](2326d.md) · 61 words
+- [33 U.S.C. § 2326e. Non-Federal interest dredging authority](2326e.md) · 432 words
+- [33 U.S.C. § 2326f. Maintenance dredging data](2326f.md) · 128 words
+- [33 U.S.C. § 2326g. Beneficial use of dredged material; dredged material management plans](2326g.md) · 343 words
+- [33 U.S.C. § 2326h. Five-year regional dredged material management plans](2326h.md) · 455 words
+- [33 U.S.C. § 2326i. Beneficial use of dredged material](2326i.md) · 676 words
+- [33 U.S.C. § 2326j. Transfer of suitable dredged material](2326j.md) · 85 words
+- [33 U.S.C. § 2327. Definition of rehabilitation for inland waterway projects](2327.md) · 213 words
+- [33 U.S.C. § 2327a. Rehabilitation of Corps of Engineers constructed pump stations](2327a.md) · 462 words
+- [33 U.S.C. § 2328. Challenge cost-sharing program for management of recreation facilities](2328.md) · 677 words
+- [33 U.S.C. § 2328a. Special use permits](2328a.md) · 543 words
+- [33 U.S.C. § 2329. International outreach program](2329.md) · 197 words
+- [33 U.S.C. § 2330. Aquatic ecosystem restoration](2330.md) · 512 words
+- [33 U.S.C. § 2330a. Monitoring ecosystem restoration](2330a.md) · 331 words
+- [33 U.S.C. § 2330b. Fish hatcheries](2330b.md) · 114 words
+- [33 U.S.C. § 2330c. Aquatic ecosystem restoration](2330c.md) · 866 words
+- [33 U.S.C. § 2330d. Public recreational amenities in ecosystem restoration projects](2330d.md) · 62 words
+- [33 U.S.C. § 2331. Use of continuing contracts for construction of certain projects](2331.md) · 111 words
+- [33 U.S.C. § 2331a. Initiating work on separable elements](2331a.md) · 51 words
+- [33 U.S.C. § 2332. Shoreline and riverine protection and restoration](2332.md) · 1,117 words
+- [33 U.S.C. § 2333. Irrigation diversion protection and fisheries enhancement assistance](2333.md) · 242 words
+- [33 U.S.C. § 2334. Innovative technologies for watershed restoration](2334.md) · 29 words
+- [33 U.S.C. § 2335. Coastal aquatic habitat management](2335.md) · 174 words
+- [33 U.S.C. § 2336. Abandoned and inactive noncoal mine restoration](2336.md) · 296 words
+- [33 U.S.C. § 2337. Property protection program](2337.md) · 90 words
+- [33 U.S.C. § 2338. Reburial and conveyance authority](2338.md) · 210 words
+- [33 U.S.C. § 2339. Assistance programs](2339.md) · 173 words
+- [33 U.S.C. § 2339a. Cooperative agreements with Indian tribes](2339a.md) · 39 words
+- [33 U.S.C. § 2340. Revision of project partnership agreement; cost sharing](2340.md) · 164 words
+- [33 U.S.C. § 2341. Expedited actions for emergency flood damage reduction](2341.md) · 73 words
+- [33 U.S.C. § 2341a. Prioritization](2341a.md) · 446 words
+- [33 U.S.C. § 2341b. Prioritization of certain projects](2341b.md) · 79 words
+- [33 U.S.C. § 2341c. Criteria for funding environmental infrastructure projects](2341c.md) · 342 words
+- [33 U.S.C. § 2342. Access to water resource data](2342.md) · 161 words
+- [33 U.S.C. § 2343. Independent peer review](2343.md) · 2,429 words
+- [33 U.S.C. § 2344. Safety assurance review](2344.md) · 479 words
+- [33 U.S.C. § 2345. Electronic submission and tracking of permit applications](2345.md) · 692 words
+- [33 U.S.C. § 2346. Project administration](2346.md) · 113 words
+- [33 U.S.C. § 2346a. Real estate administrative fees](2346a.md) · 203 words
+- [33 U.S.C. § 2347. Coordination and scheduling of Federal, State, and local actions](2347.md) · 314 words
+- [33 U.S.C. § 2347a. Determination of project completion](2347a.md) · 173 words
+- [33 U.S.C. § 2347b. Purpose and need](2347b.md) · 201 words
+- [33 U.S.C. § 2347c. Small water storage projects](2347c.md) · 501 words
+- [33 U.S.C. § 2348. Project acceleration](2348.md) · 5,007 words
+- [33 U.S.C. § 2348a. NEPA reporting](2348a.md) · 457 words
+- [33 U.S.C. § 2349. Categorical exclusions in emergencies](2349.md) · 149 words
+- [33 U.S.C. § 2350. Corrosion prevention](2350.md) · 372 words
+- [33 U.S.C. § 2351. Durability, sustainability, and resilience](2351.md) · 98 words
+- [33 U.S.C. § 2351a. Operation and maintenance of existing infrastructure](2351a.md) · 27 words
+- [33 U.S.C. § 2351b. Federal breakwaters and jetties](2351b.md) · 259 words
+- [33 U.S.C. § 2352. Funding to process permits](2352.md) · 827 words
+- [33 U.S.C. § 2353. Structural health monitoring](2353.md) · 116 words
+- [33 U.S.C. § 2353a. Aging infrastructure](2353a.md) · 266 words
+- [33 U.S.C. § 2354. Easements for electric, telephone, or broadband service facilities](2354.md) · 125 words
+- [33 U.S.C. § 2355. Prior project authorization](2355.md) · 59 words
+- [33 U.S.C. § 2356. Project consultation](2356.md) · 428 words
+- [33 U.S.C. § 2357. Managed aquifer recharge study and working group](2357.md) · 691 words

@@ -1,0 +1,787 @@
+# 7 C.F.R. Part 29. Tobacco Inspection
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 769 sections, 53,866 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 29. Tobacco Inspection, Subpart A. Policy Statement and Provisions Governing the Extension of Tobacco Inspection Services
+
+- [7 C.F.R. § 29.1. Definitions](29.1.md) · 448 words
+- [7 C.F.R. § 29.2. Policy statement](29.2.md) · 627 words
+- [7 C.F.R. § 29.3. Procedures for filing, hearing, and determination of applications](29.3.md) · 809 words
+
+## Part 29. Tobacco Inspection, Subpart B. Requirements
+
+- [7 C.F.R. § 29.12. Terms defined](29.12.md) · 36 words
+- [7 C.F.R. § 29.13. The act](29.13.md) · 13 words
+- [7 C.F.R. § 29.14. Secretary](29.14.md) · 38 words
+- [7 C.F.R. § 29.15. Department](29.15.md) · 5 words
+- [7 C.F.R. § 29.16. Division](29.16.md) · 9 words
+- [7 C.F.R. § 29.17. Director](29.17.md) · 13 words
+- [7 C.F.R. § 29.18. Person](29.18.md) · 5 words
+- [7 C.F.R. § 29.19. Inspector](29.19.md) · 21 words
+- [7 C.F.R. § 29.20. Sampler](29.20.md) · 17 words
+- [7 C.F.R. § 29.21. Weigher](29.21.md) · 16 words
+- [7 C.F.R. § 29.22. Appeal inspector](29.22.md) · 23 words
+- [7 C.F.R. § 29.23. Tobacco](29.23.md) · 41 words
+- [7 C.F.R. § 29.24. Official standards](29.24.md) · 10 words
+- [7 C.F.R. § 29.25. Tentative standards](29.25.md) · 21 words
+- [7 C.F.R. § 29.26. Office of inspection](29.26.md) · 11 words
+- [7 C.F.R. § 29.27. Certificate](29.27.md) · 12 words
+- [7 C.F.R. § 29.28. Interested party](29.28.md) · 67 words
+- [7 C.F.R. § 29.29. Regulations](29.29.md) · 9 words
+- [7 C.F.R. § 29.30. Package](29.30.md) · 12 words
+- [7 C.F.R. § 29.31. Lot](29.31.md) · 9 words
+- [7 C.F.R. § 29.32. Identification number](29.32.md) · 51 words
+- [7 C.F.R. § 29.33. Official sample](29.33.md) · 14 words
+- [7 C.F.R. § 29.34. Sample seal](29.34.md) · 10 words
+- [7 C.F.R. § 29.35. Lot seal](29.35.md) · 15 words
+- [7 C.F.R. § 29.36. Auction market](29.36.md) · 24 words
+- [7 C.F.R. § 29.37. Designated market](29.37.md) · 13 words
+- [7 C.F.R. § 29.38. Public notice](29.38.md) · 71 words
+- [7 C.F.R. § 29.39. Permissive inspection](29.39.md) · 8 words
+- [7 C.F.R. § 29.40. Mandatory inspection](29.40.md) · 17 words
+- [7 C.F.R. § 29.41. The Appropriations Act](29.41.md) · 18 words
+- [7 C.F.R. § 29.42. Receiving station](29.42.md) · 33 words
+- [7 C.F.R. § 29.51. Administration](29.51.md) · 47 words
+- [7 C.F.R. § 29.56. Permissive inspection](29.56.md) · 87 words
+- [7 C.F.R. § 29.57. Where inspection is offered](29.57.md) · 158 words
+- [7 C.F.R. § 29.58. Who may obtain inspection](29.58.md) · 31 words
+- [7 C.F.R. § 29.59. How to make application](29.59.md) · 64 words
+- [7 C.F.R. § 29.60. Form of application](29.60.md) · 172 words
+- [7 C.F.R. § 29.61. When application deemed filed](29.61.md) · 50 words
+- [7 C.F.R. § 29.62. When application may be rejected](29.62.md) · 59 words
+- [7 C.F.R. § 29.63. When application may be withdrawn](29.63.md) · 27 words
+- [7 C.F.R. § 29.64. Authority of agent](29.64.md) · 23 words
+- [7 C.F.R. § 29.65. Accessibility of tobacco](29.65.md) · 67 words
+- [7 C.F.R. § 29.66. Certificates](29.66.md) · 494 words
+- [7 C.F.R. § 29.67. Disposition of certificates](29.67.md) · 73 words
+- [7 C.F.R. § 29.68. Advance information](29.68.md) · 98 words
+- [7 C.F.R. § 29.69. Weighing apparatus](29.69.md) · 55 words
+- [7 C.F.R. § 29.71. Mandatory inspection](29.71.md) · 45 words
+- [7 C.F.R. § 29.72. Where mandatory inspection is required](29.72.md) · 150 words
+- [7 C.F.R. § 29.73. Designation of markets; termination of designation](29.73.md) · 220 words
+- [7 C.F.R. § 29.74. Growers' referendum](29.74.md) · 669 words
+- [7 C.F.R. § 29.74a. Producer referenda on mandatory grading](29.74a.md) · 629 words
+- [7 C.F.R. § 29.75. Accessibility of tobacco](29.75.md) · 362 words
+- [7 C.F.R. § 29.75a. Display of burley tobacco on auction warehouse floors in designated markets](29.75a.md) · 610 words
+- [7 C.F.R. § 29.75b. Display of baled flue-cured tobacco on auction warehouse floors in designated markets](29.75b.md) · 56 words
+- [7 C.F.R. § 29.75c. Display of tobacco at receiving stations](29.75c.md) · 106 words
+- [7 C.F.R. § 29.76. Mandatory inspection ticket](29.76.md) · 28 words
+- [7 C.F.R. § 29.77. Warehousemen to provide tickets](29.77.md) · 38 words
+- [7 C.F.R. § 29.78. Changes or alterations](29.78.md) · 57 words
+- [7 C.F.R. § 29.79. Disposition of ticket](29.79.md) · 95 words
+- [7 C.F.R. § 29.80. Announcing grades](29.80.md) · 63 words
+- [7 C.F.R. § 29.81. Interference with inspectors](29.81.md) · 346 words
+- [7 C.F.R. § 29.90. When appeal may be taken](29.90.md) · 96 words
+- [7 C.F.R. § 29.91. How to obtain an appeal](29.91.md) · 137 words
+- [7 C.F.R. § 29.92. Record of filing time](29.92.md) · 19 words
+- [7 C.F.R. § 29.93. When appeal may be refused](29.93.md) · 121 words
+- [7 C.F.R. § 29.94. When appeal may be withdrawn](29.94.md) · 40 words
+- [7 C.F.R. § 29.95. Review or second inspection not an appeal](29.95.md) · 52 words
+- [7 C.F.R. § 29.96. Order in which made](29.96.md) · 19 words
+- [7 C.F.R. § 29.97. Who shall pass upon appeals](29.97.md) · 70 words
+- [7 C.F.R. § 29.98. Appeal findings](29.98.md) · 139 words
+- [7 C.F.R. § 29.99. Superseded certificate or sample](29.99.md) · 79 words
+- [7 C.F.R. § 29.106. Who may be employed, licensed, or authorized](29.106.md) · 81 words
+- [7 C.F.R. § 29.107. Order of providing service](29.107.md) · 72 words
+- [7 C.F.R. § 29.108. Certificate issuance](29.108.md) · 97 words
+- [7 C.F.R. § 29.109. Inspection determinations](29.109.md) · 59 words
+- [7 C.F.R. § 29.110. Method of sampling](29.110.md) · 129 words
+- [7 C.F.R. § 29.111. Weight determinations](29.111.md) · 45 words
+- [7 C.F.R. § 29.112. Proper light](29.112.md) · 70 words
+- [7 C.F.R. § 29.113. Suspension and termination](29.113.md) · 127 words
+- [7 C.F.R. § 29.123. Fees and charges](29.123.md) · 749 words
+- [7 C.F.R. § 29.124. When application rejected or withdrawn](29.124.md) · 57 words
+- [7 C.F.R. § 29.125. Charge for appeals](29.125.md) · 84 words
+- [7 C.F.R. § 29.126. When appeal refused or withdrawn](29.126.md) · 51 words
+- [7 C.F.R. § 29.127. Demonstrations and courses of instruction](29.127.md) · 31 words
+- [7 C.F.R. § 29.128. For certificates](29.128.md) · 38 words
+- [7 C.F.R. § 29.129. National Advisory Committee for Inspection Services](29.129.md) · 164 words
+- [7 C.F.R. § 29.132. Division investigations](29.132.md) · 189 words
+- [7 C.F.R. § 29.133. Identification number](29.133.md) · 57 words
+- [7 C.F.R. § 29.400. Inspection, certification, and testing of imported tobacco](29.400.md) · 24 words
+- [7 C.F.R. § 29.401. Definitions](29.401.md) · 614 words
+- [7 C.F.R. § 29.402. Advance notice](29.402.md) · 51 words
+- [7 C.F.R. § 29.403. Accessibility of tobacco](29.403.md) · 45 words
+- [7 C.F.R. § 29.404. Inspection](29.404.md) · 31 words
+- [7 C.F.R. § 29.405. Inspection by submitted samples](29.405.md) · 116 words
+- [7 C.F.R. § 29.426. Collection of pesticide test samples](29.426.md) · 35 words
+- [7 C.F.R. § 29.427. Pesticide residue standards](29.427.md) · 140 words
+- [7 C.F.R. § 29.428. Identification of sample for testing](29.428.md) · 74 words
+- [7 C.F.R. § 29.430. Appeals](29.430.md) · 86 words
+- [7 C.F.R. § 29.500. Fees and charges for inspection and acceptance of imported tobacco](29.500.md) · 22 words
+
+## Part 29. Tobacco Inspection, Subpart C. Standards
+
+- [7 C.F.R. § 29.1001. Definitions](29.1001.md) · 18 words
+- [7 C.F.R. § 29.1002. Body](29.1002.md) · 19 words
+- [7 C.F.R. § 29.1003. Class](29.1003.md) · 13 words
+- [7 C.F.R. § 29.1004. Clean](29.1004.md) · 41 words
+- [7 C.F.R. § 29.1005. Color](29.1005.md) · 21 words
+- [7 C.F.R. § 29.1006. Color intensity](29.1006.md) · 29 words
+- [7 C.F.R. § 29.1007. Color symbols](29.1007.md) · 43 words
+- [7 C.F.R. § 29.1008. Combination symbols](29.1008.md) · 62 words
+- [7 C.F.R. § 29.1009. Condition](29.1009.md) · 33 words
+- [7 C.F.R. § 29.1010. Crude](29.1010.md) · 51 words
+- [7 C.F.R. § 29.1011. Cured](29.1011.md) · 11 words
+- [7 C.F.R. § 29.1012. Damage](29.1012.md) · 36 words
+- [7 C.F.R. § 29.1013. Dirty](29.1013.md) · 29 words
+- [7 C.F.R. § 29.1014. Elasticity](29.1014.md) · 21 words
+- [7 C.F.R. § 29.1015. Elements of quality](29.1015.md) · 40 words
+- [7 C.F.R. § 29.1016. Excessively scorched](29.1016.md) · 29 words
+- [7 C.F.R. § 29.1017. Finish](29.1017.md) · 19 words
+- [7 C.F.R. § 29.1018. Fire-killed](29.1018.md) · 42 words
+- [7 C.F.R. § 29.1019. Flue-cured](29.1019.md) · 42 words
+- [7 C.F.R. § 29.1020. Foreign matter](29.1020.md) · 24 words
+- [7 C.F.R. § 29.1021. Form](29.1021.md) · 11 words
+- [7 C.F.R. § 29.1022. Grade](29.1022.md) · 11 words
+- [7 C.F.R. § 29.1023. Grademark](29.1023.md) · 42 words
+- [7 C.F.R. § 29.1024. Green (G)](29.1024.md) · 32 words
+- [7 C.F.R. § 29.1025. Greenish (V)](29.1025.md) · 35 words
+- [7 C.F.R. § 29.1026. Group](29.1026.md) · 56 words
+- [7 C.F.R. § 29.1027. Injury](29.1027.md) · 40 words
+- [7 C.F.R. § 29.1028. Leaf](29.1028.md) · 20 words
+- [7 C.F.R. § 29.1029. Leaf scrap](29.1029.md) · 7 words
+- [7 C.F.R. § 29.1030. Leaf structure](29.1030.md) · 16 words
+- [7 C.F.R. § 29.1031. Lemon (L)](29.1031.md) · 1 words
+- [7 C.F.R. § 29.1032. Length](29.1032.md) · 31 words
+- [7 C.F.R. § 29.1033. Lot](29.1033.md) · 18 words
+- [7 C.F.R. § 29.1034. Maturity](29.1034.md) · 9 words
+- [7 C.F.R. § 29.1035. Mixed color (KM)](29.1035.md) · 11 words
+- [7 C.F.R. § 29.1036. Mixed Group (M)](29.1036.md) · 22 words
+- [7 C.F.R. § 29.1037. Nested](29.1037.md) · 109 words
+- [7 C.F.R. § 29.1038. No-G](29.1038.md) · 29 words
+- [7 C.F.R. § 29.1039. No-G-F](29.1039.md) · 18 words
+- [7 C.F.R. § 29.1040. No-G-Nested](29.1040.md) · 18 words
+- [7 C.F.R. § 29.1041. Oil](29.1041.md) · 11 words
+- [7 C.F.R. § 29.1042. Offtype](29.1042.md) · 21 words
+- [7 C.F.R. § 29.1043. Orange (F)](29.1043.md) · 3 words
+- [7 C.F.R. § 29.1044. Orange Red (FR)](29.1044.md) · 3 words
+- [7 C.F.R. § 29.1045. Order (case)](29.1045.md) · 10 words
+- [7 C.F.R. § 29.1046. Oxidized (O)](29.1046.md) · 54 words
+- [7 C.F.R. § 29.1047. Package](29.1047.md) · 12 words
+- [7 C.F.R. § 29.1048. Packing](29.1048.md) · 40 words
+- [7 C.F.R. § 29.1049. Papery](29.1049.md) · 13 words
+- [7 C.F.R. § 29.1050. Prematurity](29.1050.md) · 45 words
+- [7 C.F.R. § 29.1051. Quality](29.1051.md) · 24 words
+- [7 C.F.R. § 29.1052. Raw](29.1052.md) · 16 words
+- [7 C.F.R. § 29.1053. Red (R)](29.1053.md) · 3 words
+- [7 C.F.R. § 29.1054. Semicured](29.1054.md) · 43 words
+- [7 C.F.R. § 29.1055. Side](29.1055.md) · 25 words
+- [7 C.F.R. § 29.1056. Slick](29.1056.md) · 41 words
+- [7 C.F.R. § 29.1057. Smoked](29.1057.md) · 14 words
+- [7 C.F.R. § 29.1058. Sound](29.1058.md) · 3 words
+- [7 C.F.R. § 29.1059. Special factor](29.1059.md) · 48 words
+- [7 C.F.R. § 29.1060. Steam-dried](29.1060.md) · 20 words
+- [7 C.F.R. § 29.1061. Stem](29.1061.md) · 10 words
+- [7 C.F.R. § 29.1062. Stemmed](29.1062.md) · 18 words
+- [7 C.F.R. § 29.1063. Strips](29.1063.md) · 21 words
+- [7 C.F.R. § 29.1064. Sweated](29.1064.md) · 29 words
+- [7 C.F.R. § 29.1065. Sweating](29.1065.md) · 9 words
+- [7 C.F.R. § 29.1066. Symbol (S)](29.1066.md) · 44 words
+- [7 C.F.R. § 29.1067. Tobacco](29.1067.md) · 56 words
+- [7 C.F.R. § 29.1068. Tobacco products](29.1068.md) · 11 words
+- [7 C.F.R. § 29.1069. Type](29.1069.md) · 51 words
+- [7 C.F.R. § 29.1070. Type 11](29.1070.md) · 122 words
+- [7 C.F.R. § 29.1071. Type 12](29.1071.md) · 29 words
+- [7 C.F.R. § 29.1072. Type 13](29.1072.md) · 36 words
+- [7 C.F.R. § 29.1073. Type 14](29.1073.md) · 27 words
+- [7 C.F.R. § 29.1074. Type 92](29.1074.md) · 18 words
+- [7 C.F.R. § 29.1075. Undried](29.1075.md) · 12 words
+- [7 C.F.R. § 29.1076. Uniformity](29.1076.md) · 31 words
+- [7 C.F.R. § 29.1077. Unsound (U)](29.1077.md) · 4 words
+- [7 C.F.R. § 29.1078. Unstemmed](29.1078.md) · 20 words
+- [7 C.F.R. § 29.1079. Variegated (K)](29.1079.md) · 35 words
+- [7 C.F.R. § 29.1080. Variegated dark red (KD)](29.1080.md) · 45 words
+- [7 C.F.R. § 29.1081. Variegated red or scorched (KR)](29.1081.md) · 42 words
+- [7 C.F.R. § 29.1082. Waste](29.1082.md) · 68 words
+- [7 C.F.R. § 29.1083. Wet (W)](29.1083.md) · 41 words
+- [7 C.F.R. § 29.1084. Whitish-lemon (LL)](29.1084.md) · 42 words
+- [7 C.F.R. § 29.1085. Width](29.1085.md) · 207 words
+- [7 C.F.R. § 29.1101. Elements of quality and degrees of each element](29.1101.md) · 68 words
+- [7 C.F.R. § 29.1106. Rules](29.1106.md) · 15 words
+- [7 C.F.R. § 29.1107. Rule 1](29.1107.md) · 27 words
+- [7 C.F.R. § 29.1108. Rule 2](29.1108.md) · 25 words
+- [7 C.F.R. § 29.1109. Rule 3](29.1109.md) · 131 words
+- [7 C.F.R. § 29.1110. Rule 4](29.1110.md) · 13 words
+- [7 C.F.R. § 29.1111. Rule 5](29.1111.md) · 55 words
+- [7 C.F.R. § 29.1112. Rule 6](29.1112.md) · 32 words
+- [7 C.F.R. § 29.1113. Rule 7](29.1113.md) · 36 words
+- [7 C.F.R. § 29.1114. Rule 8](29.1114.md) · 30 words
+- [7 C.F.R. § 29.1115. Rule 9](29.1115.md) · 34 words
+- [7 C.F.R. § 29.1116. Rule 10](29.1116.md) · 33 words
+- [7 C.F.R. § 29.1117. Rule 11](29.1117.md) · 32 words
+- [7 C.F.R. § 29.1118. Rule 12](29.1118.md) · 32 words
+- [7 C.F.R. § 29.1119. Rule 13](29.1119.md) · 58 words
+- [7 C.F.R. § 29.1120. Rule 14](29.1120.md) · 55 words
+- [7 C.F.R. § 29.1121. Rule 15](29.1121.md) · 35 words
+- [7 C.F.R. § 29.1122. Rule 16](29.1122.md) · 123 words
+- [7 C.F.R. § 29.1123. Rule 17](29.1123.md) · 29 words
+- [7 C.F.R. § 29.1124. Rule 18](29.1124.md) · 46 words
+- [7 C.F.R. § 29.1125. Rule 19](29.1125.md) · 48 words
+- [7 C.F.R. § 29.1126. Rule 20](29.1126.md) · 46 words
+- [7 C.F.R. § 29.1127. Rule 21](29.1127.md) · 27 words
+- [7 C.F.R. § 29.1128. Rule 22](29.1128.md) · 35 words
+- [7 C.F.R. § 29.1129. Rule 23](29.1129.md) · 46 words
+- [7 C.F.R. § 29.1130. Rule 24](29.1130.md) · 32 words
+- [7 C.F.R. § 29.1131. Rule 25](29.1131.md) · 44 words
+- [7 C.F.R. § 29.1132. Rule 26](29.1132.md) · 43 words
+- [7 C.F.R. § 29.1133. Rule 27](29.1133.md) · 15 words
+- [7 C.F.R. § 29.1134. Rule 28](29.1134.md) · 29 words
+- [7 C.F.R. § 29.1135. Rule 29](29.1135.md) · 38 words
+- [7 C.F.R. § 29.1136. Rule 30](29.1136.md) · 27 words
+- [7 C.F.R. § 29.1162. Leaf (B Group)](29.1162.md) · 1,834 words
+- [7 C.F.R. § 29.1163. Smoking Leaf (H Group)](29.1163.md) · 397 words
+- [7 C.F.R. § 29.1164. Cutters (C Group)](29.1164.md) · 869 words
+- [7 C.F.R. § 29.1165. Lugs (X Group)](29.1165.md) · 672 words
+- [7 C.F.R. § 29.1166. Primings (P Group)](29.1166.md) · 307 words
+- [7 C.F.R. § 29.1167. Mixed (M Group)](29.1167.md) · 202 words
+- [7 C.F.R. § 29.1168. Nondescript (N Group)](29.1168.md) · 243 words
+- [7 C.F.R. § 29.1169. Scrap (S Group)](29.1169.md) · 47 words
+- [7 C.F.R. § 29.1181. Summary of standard grades](29.1181.md) · 700 words
+- [7 C.F.R. § 29.1225. Key to standard grademarks](29.1225.md) · 81 words
+- [7 C.F.R. § 29.2251. Definitions](29.2251.md) · 18 words
+- [7 C.F.R. § 29.2252. Air-dried](29.2252.md) · 14 words
+- [7 C.F.R. § 29.2253. Body](29.2253.md) · 18 words
+- [7 C.F.R. § 29.2254. Brown colors](29.2254.md) · 47 words
+- [7 C.F.R. § 29.2255. Class](29.2255.md) · 13 words
+- [7 C.F.R. § 29.2256. Clean](29.2256.md) · 43 words
+- [7 C.F.R. § 29.2257. Color](29.2257.md) · 21 words
+- [7 C.F.R. § 29.2258. Color intensity](29.2258.md) · 34 words
+- [7 C.F.R. § 29.2259. Color symbols](29.2259.md) · 23 words
+- [7 C.F.R. § 29.2260. Condition](29.2260.md) · 33 words
+- [7 C.F.R. § 29.2261. Crude](29.2261.md) · 53 words
+- [7 C.F.R. § 29.2262. Cured](29.2262.md) · 11 words
+- [7 C.F.R. § 29.2263. Damage](29.2263.md) · 38 words
+- [7 C.F.R. § 29.2264. Dirty](29.2264.md) · 30 words
+- [7 C.F.R. § 29.2265. Elasticity](29.2265.md) · 25 words
+- [7 C.F.R. § 29.2266. Elements of quality](29.2266.md) · 25 words
+- [7 C.F.R. § 29.2267. Fiber](29.2267.md) · 35 words
+- [7 C.F.R. § 29.2268. Finish](29.2268.md) · 23 words
+- [7 C.F.R. § 29.2269. Fire-cured](29.2269.md) · 27 words
+- [7 C.F.R. § 29.2270. Foreign matter](29.2270.md) · 25 words
+- [7 C.F.R. § 29.2271. Form](29.2271.md) · 11 words
+- [7 C.F.R. § 29.2272. Grade](29.2272.md) · 11 words
+- [7 C.F.R. § 29.2273. Grademark](29.2273.md) · 44 words
+- [7 C.F.R. § 29.2274. Green (G)](29.2274.md) · 31 words
+- [7 C.F.R. § 29.2275. Group](29.2275.md) · 48 words
+- [7 C.F.R. § 29.2276. Injury](29.2276.md) · 24 words
+- [7 C.F.R. § 29.2277. Leaf scrap](29.2277.md) · 20 words
+- [7 C.F.R. § 29.2278. Leaf structure](29.2278.md) · 15 words
+- [7 C.F.R. § 29.2279. Length](29.2279.md) · 17 words
+- [7 C.F.R. § 29.2280. Lot](29.2280.md) · 18 words
+- [7 C.F.R. § 29.2281. Maturity](29.2281.md) · 8 words
+- [7 C.F.R. § 29.2282. Mixed color or variegated (M)](29.2282.md) · 45 words
+- [7 C.F.R. § 29.2283. Nested](29.2283.md) · 26 words
+- [7 C.F.R. § 29.2284. No grade](29.2284.md) · 47 words
+- [7 C.F.R. § 29.2285. Offtype](29.2285.md) · 19 words
+- [7 C.F.R. § 29.2286. Oil](29.2286.md) · 10 words
+- [7 C.F.R. § 29.2287. Order (case)](29.2287.md) · 10 words
+- [7 C.F.R. § 29.2288. Package](29.2288.md) · 12 words
+- [7 C.F.R. § 29.2289. Packing](29.2289.md) · 40 words
+- [7 C.F.R. § 29.2290. Premature primings](29.2290.md) · 20 words
+- [7 C.F.R. § 29.2291. Quality](29.2291.md) · 24 words
+- [7 C.F.R. § 29.2292. Resweated](29.2292.md) · 45 words
+- [7 C.F.R. § 29.2293. Rework](29.2293.md) · 100 words
+- [7 C.F.R. § 29.2294. Semicured](29.2294.md) · 43 words
+- [7 C.F.R. § 29.2295. Semifired (SF)](29.2295.md) · 21 words
+- [7 C.F.R. § 29.2296. Side](29.2296.md) · 25 words
+- [7 C.F.R. § 29.2297. Size](29.2297.md) · 9 words
+- [7 C.F.R. § 29.2298. Sound](29.2298.md) · 3 words
+- [7 C.F.R. § 29.2299. Special factor](29.2299.md) · 42 words
+- [7 C.F.R. § 29.2300. Steam-dried](29.2300.md) · 20 words
+- [7 C.F.R. § 29.2301. Stem](29.2301.md) · 10 words
+- [7 C.F.R. § 29.2302. Stemmed](29.2302.md) · 18 words
+- [7 C.F.R. § 29.2303. Strength](29.2303.md) · 13 words
+- [7 C.F.R. § 29.2304. Strips](29.2304.md) · 21 words
+- [7 C.F.R. § 29.2305. Subgrade](29.2305.md) · 8 words
+- [7 C.F.R. § 29.2306. Sweated](29.2306.md) · 29 words
+- [7 C.F.R. § 29.2307. Sweating](29.2307.md) · 9 words
+- [7 C.F.R. § 29.2308. Tobacco](29.2308.md) · 62 words
+- [7 C.F.R. § 29.2309. Tobacco products](29.2309.md) · 11 words
+- [7 C.F.R. § 29.2310. Type](29.2310.md) · 51 words
+- [7 C.F.R. § 29.2311. Type 21](29.2311.md) · 21 words
+- [7 C.F.R. § 29.2312. Undried](29.2312.md) · 12 words
+- [7 C.F.R. § 29.2313. Uniformity](29.2313.md) · 33 words
+- [7 C.F.R. § 29.2314. Unsound (U)](29.2314.md) · 9 words
+- [7 C.F.R. § 29.2315. Unstemmed](29.2315.md) · 20 words
+- [7 C.F.R. § 29.2316. Wet (W)](29.2316.md) · 54 words
+- [7 C.F.R. § 29.2317. Width](29.2317.md) · 17 words
+- [7 C.F.R. § 29.2351. Elements of quality and degrees of each element](29.2351.md) · 163 words
+- [7 C.F.R. § 29.2371. Standard sizes](29.2371.md) · 42 words
+- [7 C.F.R. § 29.2391. Rules](29.2391.md) · 15 words
+- [7 C.F.R. § 29.2392. Rule 1](29.2392.md) · 27 words
+- [7 C.F.R. § 29.2393. Rule 2](29.2393.md) · 25 words
+- [7 C.F.R. § 29.2394. Rule 3](29.2394.md) · 89 words
+- [7 C.F.R. § 29.2395. Rule 4](29.2395.md) · 6 words
+- [7 C.F.R. § 29.2396. Rule 5](29.2396.md) · 55 words
+- [7 C.F.R. § 29.2397. Rule 6](29.2397.md) · 32 words
+- [7 C.F.R. § 29.2398. Rule 7](29.2398.md) · 36 words
+- [7 C.F.R. § 29.2399. Rule 8](29.2399.md) · 30 words
+- [7 C.F.R. § 29.2400. Rule 9](29.2400.md) · 32 words
+- [7 C.F.R. § 29.2401. Rule 10](29.2401.md) · 37 words
+- [7 C.F.R. § 29.2402. Rule 11](29.2402.md) · 33 words
+- [7 C.F.R. § 29.2403. Rule 12](29.2403.md) · 34 words
+- [7 C.F.R. § 29.2404. Rule 13](29.2404.md) · 35 words
+- [7 C.F.R. § 29.2405. Rule 14](29.2405.md) · 28 words
+- [7 C.F.R. § 29.2406. Rule 15](29.2406.md) · 56 words
+- [7 C.F.R. § 29.2407. Rule 16](29.2407.md) · 40 words
+- [7 C.F.R. § 29.2408. Rule 17](29.2408.md) · 44 words
+- [7 C.F.R. § 29.2409. Rule 18](29.2409.md) · 41 words
+- [7 C.F.R. § 29.2410. Rule 19](29.2410.md) · 33 words
+- [7 C.F.R. § 29.2411. Rule 20](29.2411.md) · 39 words
+- [7 C.F.R. § 29.2412. Rule 21](29.2412.md) · 43 words
+- [7 C.F.R. § 29.2413. Rule 22](29.2413.md) · 47 words
+- [7 C.F.R. § 29.2414. Rule 23](29.2414.md) · 37 words
+- [7 C.F.R. § 29.2436. Wrappers (A Group)](29.2436.md) · 188 words
+- [7 C.F.R. § 29.2437. Heavy Leaf (B Group)](29.2437.md) · 590 words
+- [7 C.F.R. § 29.2438. Thin Leaf (C Group)](29.2438.md) · 780 words
+- [7 C.F.R. § 29.2439. Lugs (X Group)](29.2439.md) · 719 words
+- [7 C.F.R. § 29.2440. (N Group)](29.2440.md) · 140 words
+- [7 C.F.R. § 29.2441. Scrap (S Group)](29.2441.md) · 60 words
+- [7 C.F.R. § 29.2461. Summary of standard grades](29.2461.md) · 348 words
+- [7 C.F.R. § 29.2481. Key to standard grademarks](29.2481.md) · 30 words
+- [7 C.F.R. § 29.2501. Definitions](29.2501.md) · 18 words
+- [7 C.F.R. § 29.2502. Air-dried](29.2502.md) · 14 words
+- [7 C.F.R. § 29.2503. Body](29.2503.md) · 18 words
+- [7 C.F.R. § 29.2504. Brown colors](29.2504.md) · 47 words
+- [7 C.F.R. § 29.2505. Class](29.2505.md) · 13 words
+- [7 C.F.R. § 29.2506. Clean](29.2506.md) · 43 words
+- [7 C.F.R. § 29.2507. Color](29.2507.md) · 21 words
+- [7 C.F.R. § 29.2508. Color intensity](29.2508.md) · 34 words
+- [7 C.F.R. § 29.2509. Color symbols](29.2509.md) · 22 words
+- [7 C.F.R. § 29.2510. Condition](29.2510.md) · 33 words
+- [7 C.F.R. § 29.2511. Crude](29.2511.md) · 53 words
+- [7 C.F.R. § 29.2512. Cured](29.2512.md) · 11 words
+- [7 C.F.R. § 29.2513. Damage](29.2513.md) · 38 words
+- [7 C.F.R. § 29.2514. Dirty](29.2514.md) · 30 words
+- [7 C.F.R. § 29.2515. Elasticity](29.2515.md) · 25 words
+- [7 C.F.R. § 29.2516. Elements of quality](29.2516.md) · 25 words
+- [7 C.F.R. § 29.2517. Fiber](29.2517.md) · 35 words
+- [7 C.F.R. § 29.2518. Finish](29.2518.md) · 23 words
+- [7 C.F.R. § 29.2519. Fire-cured](29.2519.md) · 27 words
+- [7 C.F.R. § 29.2520. Foreign matter](29.2520.md) · 25 words
+- [7 C.F.R. § 29.2521. Form](29.2521.md) · 11 words
+- [7 C.F.R. § 29.2522. Grade](29.2522.md) · 11 words
+- [7 C.F.R. § 29.2523. Grademark](29.2523.md) · 44 words
+- [7 C.F.R. § 29.2524. Green (G)](29.2524.md) · 31 words
+- [7 C.F.R. § 29.2525. Greenish](29.2525.md) · 36 words
+- [7 C.F.R. § 29.2526. Group](29.2526.md) · 48 words
+- [7 C.F.R. § 29.2527. Injury](29.2527.md) · 24 words
+- [7 C.F.R. § 29.2528. Leaf](29.2528.md) · 20 words
+- [7 C.F.R. § 29.2529. Leaf scrap](29.2529.md) · 22 words
+- [7 C.F.R. § 29.2530. Leaf structure](29.2530.md) · 15 words
+- [7 C.F.R. § 29.2531. Length](29.2531.md) · 17 words
+- [7 C.F.R. § 29.2532. Lot](29.2532.md) · 18 words
+- [7 C.F.R. § 29.2533. Maturity](29.2533.md) · 8 words
+- [7 C.F.R. § 29.2534. Mixed color or variegated (M)](29.2534.md) · 45 words
+- [7 C.F.R. § 29.2535. Nested](29.2535.md) · 32 words
+- [7 C.F.R. § 29.2536. No grade](29.2536.md) · 45 words
+- [7 C.F.R. § 29.2537. Offtype](29.2537.md) · 24 words
+- [7 C.F.R. § 29.2538. Oil](29.2538.md) · 10 words
+- [7 C.F.R. § 29.2539. Order (case)](29.2539.md) · 10 words
+- [7 C.F.R. § 29.2540. Package](29.2540.md) · 12 words
+- [7 C.F.R. § 29.2541. Packing](29.2541.md) · 40 words
+- [7 C.F.R. § 29.2542. Quality](29.2542.md) · 24 words
+- [7 C.F.R. § 29.2543. Raw](29.2543.md) · 20 words
+- [7 C.F.R. § 29.2544. Resweated](29.2544.md) · 45 words
+- [7 C.F.R. § 29.2545. Rework](29.2545.md) · 104 words
+- [7 C.F.R. § 29.2546. Semicured](29.2546.md) · 20 words
+- [7 C.F.R. § 29.2547. Semifired (SF)](29.2547.md) · 21 words
+- [7 C.F.R. § 29.2548. Side](29.2548.md) · 25 words
+- [7 C.F.R. § 29.2549. Size](29.2549.md) · 18 words
+- [7 C.F.R. § 29.2550. Sound](29.2550.md) · 3 words
+- [7 C.F.R. § 29.2551. Special factor](29.2551.md) · 42 words
+- [7 C.F.R. § 29.2552. Steam-dried](29.2552.md) · 20 words
+- [7 C.F.R. § 29.2553. Stem](29.2553.md) · 10 words
+- [7 C.F.R. § 29.2554. Stemmed](29.2554.md) · 18 words
+- [7 C.F.R. § 29.2555. Strength](29.2555.md) · 13 words
+- [7 C.F.R. § 29.2556. Strips](29.2556.md) · 21 words
+- [7 C.F.R. § 29.2557. Subgrade](29.2557.md) · 8 words
+- [7 C.F.R. § 29.2558. Sweated](29.2558.md) · 29 words
+- [7 C.F.R. § 29.2559. Sweating](29.2559.md) · 9 words
+- [7 C.F.R. § 29.2560. Tobacco](29.2560.md) · 63 words
+- [7 C.F.R. § 29.2561. Tobacco products](29.2561.md) · 11 words
+- [7 C.F.R. § 29.2562. Type](29.2562.md) · 51 words
+- [7 C.F.R. § 29.2563. Type 22](29.2563.md) · 26 words
+- [7 C.F.R. § 29.2564. Type 23](29.2564.md) · 28 words
+- [7 C.F.R. § 29.2565. Type 96](29.2565.md) · 17 words
+- [7 C.F.R. § 29.2566. Undried](29.2566.md) · 12 words
+- [7 C.F.R. § 29.2567. Uniformity](29.2567.md) · 33 words
+- [7 C.F.R. § 29.2568. Unsound (U)](29.2568.md) · 9 words
+- [7 C.F.R. § 29.2569. Unstemmed](29.2569.md) · 20 words
+- [7 C.F.R. § 29.2570. Wet (W)](29.2570.md) · 54 words
+- [7 C.F.R. § 29.2571. Width](29.2571.md) · 31 words
+- [7 C.F.R. § 29.2601. Elements of quality and degrees of each element](29.2601.md) · 170 words
+- [7 C.F.R. § 29.2606. Standard sizes](29.2606.md) · 42 words
+- [7 C.F.R. § 29.2616. Rules](29.2616.md) · 16 words
+- [7 C.F.R. § 29.2617. Rule 1](29.2617.md) · 27 words
+- [7 C.F.R. § 29.2618. Rule 2](29.2618.md) · 25 words
+- [7 C.F.R. § 29.2619. Rule 3](29.2619.md) · 89 words
+- [7 C.F.R. § 29.2620. Rule 4](29.2620.md) · 6 words
+- [7 C.F.R. § 29.2621. Rule 5](29.2621.md) · 55 words
+- [7 C.F.R. § 29.2622. Rule 6](29.2622.md) · 32 words
+- [7 C.F.R. § 29.2623. Rule 7](29.2623.md) · 36 words
+- [7 C.F.R. § 29.2624. Rule 8](29.2624.md) · 30 words
+- [7 C.F.R. § 29.2625. Rule 9](29.2625.md) · 32 words
+- [7 C.F.R. § 29.2626. Rule 10](29.2626.md) · 33 words
+- [7 C.F.R. § 29.2627. Rule 11](29.2627.md) · 33 words
+- [7 C.F.R. § 29.2628. Rule 12](29.2628.md) · 34 words
+- [7 C.F.R. § 29.2629. Rule 13](29.2629.md) · 38 words
+- [7 C.F.R. § 29.2630. Rule 14](29.2630.md) · 56 words
+- [7 C.F.R. § 29.2631. Rule 15](29.2631.md) · 40 words
+- [7 C.F.R. § 29.2632. Rule 16](29.2632.md) · 44 words
+- [7 C.F.R. § 29.2633. Rule 17](29.2633.md) · 33 words
+- [7 C.F.R. § 29.2634. Rule 18](29.2634.md) · 38 words
+- [7 C.F.R. § 29.2635. Rule 19](29.2635.md) · 36 words
+- [7 C.F.R. § 29.2636. Rule 20](29.2636.md) · 39 words
+- [7 C.F.R. § 29.2637. Rule 21](29.2637.md) · 43 words
+- [7 C.F.R. § 29.2638. Rule 22](29.2638.md) · 43 words
+- [7 C.F.R. § 29.2639. Rule 23](29.2639.md) · 27 words
+- [7 C.F.R. § 29.2640. Rule 24](29.2640.md) · 37 words
+- [7 C.F.R. § 29.2661. Wrappers (A Group)](29.2661.md) · 288 words
+- [7 C.F.R. § 29.2662. Heavy Leaf (B Group)](29.2662.md) · 675 words
+- [7 C.F.R. § 29.2663. Thin Leaf (C Group)](29.2663.md) · 800 words
+- [7 C.F.R. § 29.2664. Lugs (X Group)](29.2664.md) · 782 words
+- [7 C.F.R. § 29.2665. Nondescript (N Group)](29.2665.md) · 145 words
+- [7 C.F.R. § 29.2666. Scrap (S Group)](29.2666.md) · 62 words
+- [7 C.F.R. § 29.2686. Summary of standard grades](29.2686.md) · 325 words
+- [7 C.F.R. § 29.2696. Key to standard grademarks](29.2696.md) · 29 words
+- [7 C.F.R. § 29.3001. Definitions](29.3001.md) · 18 words
+- [7 C.F.R. § 29.3002. Air-cured](29.3002.md) · 45 words
+- [7 C.F.R. § 29.3003. Air-dried](29.3003.md) · 14 words
+- [7 C.F.R. § 29.3004. Body](29.3004.md) · 18 words
+- [7 C.F.R. § 29.3005. Burley, Type 31](29.3005.md) · 23 words
+- [7 C.F.R. § 29.3006. Burley, Type 93](29.3006.md) · 18 words
+- [7 C.F.R. § 29.3007. Buff color (L)](29.3007.md) · 7 words
+- [7 C.F.R. § 29.3008. Class](29.3008.md) · 13 words
+- [7 C.F.R. § 29.3009. Clean](29.3009.md) · 41 words
+- [7 C.F.R. § 29.3010. Color](29.3010.md) · 21 words
+- [7 C.F.R. § 29.3011. Color intensity](29.3011.md) · 57 words
+- [7 C.F.R. § 29.3012. Color symbols](29.3012.md) · 21 words
+- [7 C.F.R. § 29.3013. Combination color symbols](29.3013.md) · 28 words
+- [7 C.F.R. § 29.3014. Condition](29.3014.md) · 44 words
+- [7 C.F.R. § 29.3015. Crude](29.3015.md) · 49 words
+- [7 C.F.R. § 29.3016. Cured](29.3016.md) · 11 words
+- [7 C.F.R. § 29.3017. Damage](29.3017.md) · 36 words
+- [7 C.F.R. § 29.3018. Dark red color (D)](29.3018.md) · 4 words
+- [7 C.F.R. § 29.3019. Dirty](29.3019.md) · 28 words
+- [7 C.F.R. § 29.3020. Elements of quality](29.3020.md) · 68 words
+- [7 C.F.R. § 29.3021. Fiber](29.3021.md) · 77 words
+- [7 C.F.R. § 29.3022. Finish](29.3022.md) · 30 words
+- [7 C.F.R. § 29.3023. Foreign matter](29.3023.md) · 27 words
+- [7 C.F.R. § 29.3024. Form](29.3024.md) · 11 words
+- [7 C.F.R. § 29.3025. General color](29.3025.md) · 41 words
+- [7 C.F.R. § 29.3026. General quality](29.3026.md) · 28 words
+- [7 C.F.R. § 29.3027. Grade](29.3027.md) · 11 words
+- [7 C.F.R. § 29.3028. Grademark](29.3028.md) · 43 words
+- [7 C.F.R. § 29.3029. Green (G)](29.3029.md) · 33 words
+- [7 C.F.R. § 29.3030. Greenish (V)](29.3030.md) · 35 words
+- [7 C.F.R. § 29.3031. Group](29.3031.md) · 53 words
+- [7 C.F.R. § 29.3032. Injury](29.3032.md) · 100 words
+- [7 C.F.R. § 29.3033. Leaf](29.3033.md) · 20 words
+- [7 C.F.R. § 29.3034. Leaf scrap](29.3034.md) · 22 words
+- [7 C.F.R. § 29.3035. Leaf structure](29.3035.md) · 17 words
+- [7 C.F.R. § 29.3036. Leaf surface](29.3036.md) · 34 words
+- [7 C.F.R. § 29.3037. Length](29.3037.md) · 35 words
+- [7 C.F.R. § 29.3038. Lot](29.3038.md) · 17 words
+- [7 C.F.R. § 29.3039. Maturity](29.3039.md) · 27 words
+- [7 C.F.R. § 29.3040. Mixed color (M)](29.3040.md) · 11 words
+- [7 C.F.R. § 29.3041. Nested](29.3041.md) · 120 words
+- [7 C.F.R. § 29.3042. No grade](29.3042.md) · 33 words
+- [7 C.F.R. § 29.3043. No-G-Nested](29.3043.md) · 15 words
+- [7 C.F.R. § 29.3044. Offtype](29.3044.md) · 18 words
+- [7 C.F.R. § 29.3045. Order (case)](29.3045.md) · 10 words
+- [7 C.F.R. § 29.3046. Oriented](29.3046.md) · 85 words
+- [7 C.F.R. § 29.3047. Package](29.3047.md) · 12 words
+- [7 C.F.R. § 29.3048. Packing](29.3048.md) · 40 words
+- [7 C.F.R. § 29.3049. Pink or pinkish](29.3049.md) · 35 words
+- [7 C.F.R. § 29.3050. Quality](29.3050.md) · 26 words
+- [7 C.F.R. § 29.3051. Raw](29.3051.md) · 20 words
+- [7 C.F.R. § 29.3052. Red color (R)](29.3052.md) · 3 words
+- [7 C.F.R. § 29.3053. Rework](29.3053.md) · 86 words
+- [7 C.F.R. § 29.3054. Semicured](29.3054.md) · 48 words
+- [7 C.F.R. § 29.3055. Side](29.3055.md) · 25 words
+- [7 C.F.R. § 29.3056. Sound](29.3056.md) · 3 words
+- [7 C.F.R. § 29.3057. Special factor](29.3057.md) · 40 words
+- [7 C.F.R. § 29.3058. Steam-dried](29.3058.md) · 20 words
+- [7 C.F.R. § 29.3059. Stem](29.3059.md) · 10 words
+- [7 C.F.R. § 29.3060. Stemmed](29.3060.md) · 18 words
+- [7 C.F.R. § 29.3061. Strength (tensile)](29.3061.md) · 21 words
+- [7 C.F.R. § 29.3062. Strips](29.3062.md) · 21 words
+- [7 C.F.R. § 29.3063. Subgrade](29.3063.md) · 8 words
+- [7 C.F.R. § 29.3064. Sweated](29.3064.md) · 29 words
+- [7 C.F.R. § 29.3065. Sweating](29.3065.md) · 9 words
+- [7 C.F.R. § 29.3066. Tan color](29.3066.md) · 3 words
+- [7 C.F.R. § 29.3067. Tannish-buff (FL)](29.3067.md) · 6 words
+- [7 C.F.R. § 29.3068. Tannish-red color (FR)](29.3068.md) · 6 words
+- [7 C.F.R. § 29.3069. Tobacco](29.3069.md) · 64 words
+- [7 C.F.R. § 29.3070. Tobacco products](29.3070.md) · 18 words
+- [7 C.F.R. § 29.3071. Type](29.3071.md) · 51 words
+- [7 C.F.R. § 29.3072. Undried](29.3072.md) · 12 words
+- [7 C.F.R. § 29.3073. Uniformity](29.3073.md) · 40 words
+- [7 C.F.R. § 29.3074. Unsound (U)](29.3074.md) · 7 words
+- [7 C.F.R. § 29.3075. Unstemmed](29.3075.md) · 20 words
+- [7 C.F.R. § 29.3076. Variegated (K)](29.3076.md) · 54 words
+- [7 C.F.R. § 29.3077. Wet (W)](29.3077.md) · 42 words
+- [7 C.F.R. § 29.3078. Width](29.3078.md) · 31 words
+- [7 C.F.R. § 29.3101. Elements of quality and degrees of each element](29.3101.md) · 288 words
+- [7 C.F.R. § 29.3103. Rules](29.3103.md) · 15 words
+- [7 C.F.R. § 29.3104. Rule 1](29.3104.md) · 27 words
+- [7 C.F.R. § 29.3105. Rule 2](29.3105.md) · 25 words
+- [7 C.F.R. § 29.3106. Rule 3](29.3106.md) · 144 words
+- [7 C.F.R. § 29.3107. Rule 4](29.3107.md) · 55 words
+- [7 C.F.R. § 29.3108. Rule 5](29.3108.md) · 32 words
+- [7 C.F.R. § 29.3109. Rule 6](29.3109.md) · 36 words
+- [7 C.F.R. § 29.3110. Rule 7](29.3110.md) · 30 words
+- [7 C.F.R. § 29.3111. Rule 8](29.3111.md) · 32 words
+- [7 C.F.R. § 29.3112. Rule 9](29.3112.md) · 36 words
+- [7 C.F.R. § 29.3113. Rule 10](29.3113.md) · 31 words
+- [7 C.F.R. § 29.3114. Rule 11](29.3114.md) · 34 words
+- [7 C.F.R. § 29.3115. Rule 12](29.3115.md) · 32 words
+- [7 C.F.R. § 29.3116. Rule 13](29.3116.md) · 58 words
+- [7 C.F.R. § 29.3117. Rule 14](29.3117.md) · 56 words
+- [7 C.F.R. § 29.3118. Rule 15](29.3118.md) · 23 words
+- [7 C.F.R. § 29.3119. Rule 16](29.3119.md) · 48 words
+- [7 C.F.R. § 29.3120. Rule 17](29.3120.md) · 51 words
+- [7 C.F.R. § 29.3121. Rule 18](29.3121.md) · 59 words
+- [7 C.F.R. § 29.3122. Rule 19](29.3122.md) · 34 words
+- [7 C.F.R. § 29.3123. Rule 20](29.3123.md) · 6 words
+- [7 C.F.R. § 29.3124. Rule 21](29.3124.md) · 40 words
+- [7 C.F.R. § 29.3125. Rule 22](29.3125.md) · 44 words
+- [7 C.F.R. § 29.3126. Rule 23](29.3126.md) · 37 words
+- [7 C.F.R. § 29.3127. Rule 24](29.3127.md) · 15 words
+- [7 C.F.R. § 29.3128. Rule 25](29.3128.md) · 27 words
+- [7 C.F.R. § 29.3151. Flyings (X Group)](29.3151.md) · 518 words
+- [7 C.F.R. § 29.3152. Lugs or Cutters (C Group)](29.3152.md) · 792 words
+- [7 C.F.R. § 29.3153. Leaf (B Group)](29.3153.md) · 1,505 words
+- [7 C.F.R. § 29.3154. Tips (T Group)](29.3154.md) · 780 words
+- [7 C.F.R. § 29.3155. Mixed (M Group)](29.3155.md) · 337 words
+- [7 C.F.R. § 29.3156. Nondescript (N Group)](29.3156.md) · 186 words
+- [7 C.F.R. § 29.3157. Scrap (S Group)](29.3157.md) · 62 words
+- [7 C.F.R. § 29.3181. Summary of standard grades](29.3181.md) · 385 words
+- [7 C.F.R. § 29.3182. Key to standard grademarks](29.3182.md) · 38 words
+- [7 C.F.R. § 29.3501. Definitions](29.3501.md) · 20 words
+- [7 C.F.R. § 29.3502. Air-cured](29.3502.md) · 21 words
+- [7 C.F.R. § 29.3503. Air-dried](29.3503.md) · 14 words
+- [7 C.F.R. § 29.3504. Body](29.3504.md) · 20 words
+- [7 C.F.R. § 29.3505. Brown colors](29.3505.md) · 51 words
+- [7 C.F.R. § 29.3506. Class](29.3506.md) · 13 words
+- [7 C.F.R. § 29.3507. Clean](29.3507.md) · 43 words
+- [7 C.F.R. § 29.3508. Color](29.3508.md) · 21 words
+- [7 C.F.R. § 29.3509. Color intensity](29.3509.md) · 38 words
+- [7 C.F.R. § 29.3510. Color symbols](29.3510.md) · 20 words
+- [7 C.F.R. § 29.3511. Condition](29.3511.md) · 33 words
+- [7 C.F.R. § 29.3512. Crude](29.3512.md) · 54 words
+- [7 C.F.R. § 29.3513. Cured](29.3513.md) · 11 words
+- [7 C.F.R. § 29.3514. Damage](29.3514.md) · 38 words
+- [7 C.F.R. § 29.3515. Dirty](29.3515.md) · 30 words
+- [7 C.F.R. § 29.3516. Elasticity](29.3516.md) · 27 words
+- [7 C.F.R. § 29.3517. Finish](29.3517.md) · 25 words
+- [7 C.F.R. § 29.3518. Foreign matter](29.3518.md) · 28 words
+- [7 C.F.R. § 29.3519. Form](29.3519.md) · 11 words
+- [7 C.F.R. § 29.3520. Grade](29.3520.md) · 11 words
+- [7 C.F.R. § 29.3521. Grademark](29.3521.md) · 44 words
+- [7 C.F.R. § 29.3522. Green (G)](29.3522.md) · 35 words
+- [7 C.F.R. § 29.3523. Group](29.3523.md) · 48 words
+- [7 C.F.R. § 29.3524. Injury](29.3524.md) · 98 words
+- [7 C.F.R. § 29.3525. Leaf](29.3525.md) · 20 words
+- [7 C.F.R. § 29.3526. Leaf scrap](29.3526.md) · 22 words
+- [7 C.F.R. § 29.3527. Leaf structure](29.3527.md) · 17 words
+- [7 C.F.R. § 29.3528. Leaf surface](29.3528.md) · 36 words
+- [7 C.F.R. § 29.3529. Length](29.3529.md) · 23 words
+- [7 C.F.R. § 29.3530. Lot](29.3530.md) · 18 words
+- [7 C.F.R. § 29.3531. Maturity](29.3531.md) · 15 words
+- [7 C.F.R. § 29.3532. Mixed (M)](29.3532.md) · 18 words
+- [7 C.F.R. § 29.3533. Nested](29.3533.md) · 203 words
+- [7 C.F.R. § 29.3534. No grade](29.3534.md) · 45 words
+- [7 C.F.R. § 29.3535. Offtype](29.3535.md) · 26 words
+- [7 C.F.R. § 29.3536. Order (case)](29.3536.md) · 10 words
+- [7 C.F.R. § 29.3537. Package](29.3537.md) · 12 words
+- [7 C.F.R. § 29.3538. Packing](29.3538.md) · 40 words
+- [7 C.F.R. § 29.3539. Quality](29.3539.md) · 26 words
+- [7 C.F.R. § 29.3540. Raw](29.3540.md) · 20 words
+- [7 C.F.R. § 29.3541. Resweated](29.3541.md) · 45 words
+- [7 C.F.R. § 29.3542. Rework](29.3542.md) · 122 words
+- [7 C.F.R. § 29.3543. Semicured](29.3543.md) · 50 words
+- [7 C.F.R. § 29.3544. Side](29.3544.md) · 25 words
+- [7 C.F.R. § 29.3545. Size](29.3545.md) · 20 words
+- [7 C.F.R. § 29.3546. Sound](29.3546.md) · 3 words
+- [7 C.F.R. § 29.3547. Special factor](29.3547.md) · 29 words
+- [7 C.F.R. § 29.3548. Steam-dried](29.3548.md) · 20 words
+- [7 C.F.R. § 29.3549. Stem](29.3549.md) · 10 words
+- [7 C.F.R. § 29.3550. Stemmed](29.3550.md) · 18 words
+- [7 C.F.R. § 29.3551. Strips](29.3551.md) · 21 words
+- [7 C.F.R. § 29.3552. Subgrade](29.3552.md) · 8 words
+- [7 C.F.R. § 29.3553. Sweated](29.3553.md) · 29 words
+- [7 C.F.R. § 29.3554. Sweating](29.3554.md) · 9 words
+- [7 C.F.R. § 29.3555. Tobacco](29.3555.md) · 63 words
+- [7 C.F.R. § 29.3556. Tobacco products](29.3556.md) · 18 words
+- [7 C.F.R. § 29.3557. Type](29.3557.md) · 51 words
+- [7 C.F.R. § 29.3558. Type 35](29.3558.md) · 38 words
+- [7 C.F.R. § 29.3559. Type 36](29.3559.md) · 32 words
+- [7 C.F.R. § 29.3560. Type 37](29.3560.md) · 35 words
+- [7 C.F.R. § 29.3561. Type 95](29.3561.md) · 19 words
+- [7 C.F.R. § 29.3562. Undried](29.3562.md) · 12 words
+- [7 C.F.R. § 29.3563. Uniformity](29.3563.md) · 42 words
+- [7 C.F.R. § 29.3564. Unsound (U)](29.3564.md) · 9 words
+- [7 C.F.R. § 29.3565. Unstemmed](29.3565.md) · 20 words
+- [7 C.F.R. § 29.3566. Variegated](29.3566.md) · 38 words
+- [7 C.F.R. § 29.3567. Wet (W)](29.3567.md) · 54 words
+- [7 C.F.R. § 29.3568. Width](29.3568.md) · 33 words
+- [7 C.F.R. § 29.3586. Elements of quality and degrees of each element](29.3586.md) · 215 words
+- [7 C.F.R. § 29.3591. Standard tobacco sizes](29.3591.md) · 42 words
+- [7 C.F.R. § 29.3601. Rules](29.3601.md) · 27 words
+- [7 C.F.R. § 29.3602. Rule 1](29.3602.md) · 27 words
+- [7 C.F.R. § 29.3603. Rule 2](29.3603.md) · 25 words
+- [7 C.F.R. § 29.3604. Rule 3](29.3604.md) · 118 words
+- [7 C.F.R. § 29.3605. Rule 4](29.3605.md) · 6 words
+- [7 C.F.R. § 29.3606. Rule 5](29.3606.md) · 55 words
+- [7 C.F.R. § 29.3607. Rule 6](29.3607.md) · 32 words
+- [7 C.F.R. § 29.3608. Rule 7](29.3608.md) · 36 words
+- [7 C.F.R. § 29.3609. Rule 8](29.3609.md) · 30 words
+- [7 C.F.R. § 29.3610. Rule 9](29.3610.md) · 32 words
+- [7 C.F.R. § 29.3611. Rule 10](29.3611.md) · 33 words
+- [7 C.F.R. § 29.3612. Rule 11](29.3612.md) · 34 words
+- [7 C.F.R. § 29.3613. Rule 12](29.3613.md) · 34 words
+- [7 C.F.R. § 29.3614. Rule 13](29.3614.md) · 46 words
+- [7 C.F.R. § 29.3615. Rule 14](29.3615.md) · 58 words
+- [7 C.F.R. § 29.3616. Rule 15](29.3616.md) · 56 words
+- [7 C.F.R. § 29.3617. Rule 16](29.3617.md) · 24 words
+- [7 C.F.R. § 29.3618. Rule 17](29.3618.md) · 59 words
+- [7 C.F.R. § 29.3619. Rule 18](29.3619.md) · 62 words
+- [7 C.F.R. § 29.3620. Rule 19](29.3620.md) · 38 words
+- [7 C.F.R. § 29.3621. Rule 20](29.3621.md) · 43 words
+- [7 C.F.R. § 29.3622. Rule 21](29.3622.md) · 39 words
+- [7 C.F.R. § 29.3623. Rule 22](29.3623.md) · 43 words
+- [7 C.F.R. § 29.3624. Rule 23](29.3624.md) · 38 words
+- [7 C.F.R. § 29.3625. Rule 24](29.3625.md) · 45 words
+- [7 C.F.R. § 29.3626. Rule 25](29.3626.md) · 27 words
+- [7 C.F.R. § 29.3646. Wrappers (A Group)](29.3646.md) · 287 words
+- [7 C.F.R. § 29.3647. Heavy Leaf (B Group)](29.3647.md) · 786 words
+- [7 C.F.R. § 29.3648. Thin Leaf (C Group)](29.3648.md) · 773 words
+- [7 C.F.R. § 29.3650. Lugs (X Group)](29.3650.md) · 882 words
+- [7 C.F.R. § 29.3651. Nondescript (N Group)](29.3651.md) · 161 words
+- [7 C.F.R. § 29.3652. Scrap (S Group)](29.3652.md) · 63 words
+- [7 C.F.R. § 29.3676. Summary of standard grades](29.3676.md) · 354 words
+- [7 C.F.R. § 29.3681. Applicable standard sizes](29.3681.md) · 44 words
+- [7 C.F.R. § 29.3686. Key to standard grademarks](29.3686.md) · 74 words
+- [7 C.F.R. § 29.6001. Definitions](29.6001.md) · 18 words
+- [7 C.F.R. § 29.6002. Air-cured](29.6002.md) · 46 words
+- [7 C.F.R. § 29.6003. Body](29.6003.md) · 16 words
+- [7 C.F.R. § 29.6004. Burn](29.6004.md) · 20 words
+- [7 C.F.R. § 29.6005. Case (order)](29.6005.md) · 10 words
+- [7 C.F.R. § 29.6006. Class](29.6006.md) · 13 words
+- [7 C.F.R. § 29.6007. Clean](29.6007.md) · 41 words
+- [7 C.F.R. § 29.6008. Condition](29.6008.md) · 33 words
+- [7 C.F.R. § 29.6009. Crude](29.6009.md) · 7 words
+- [7 C.F.R. § 29.6010. Cured](29.6010.md) · 11 words
+- [7 C.F.R. § 29.6011. Damage](29.6011.md) · 36 words
+- [7 C.F.R. § 29.6012. Dirty](29.6012.md) · 28 words
+- [7 C.F.R. § 29.6013. Elasticity](29.6013.md) · 23 words
+- [7 C.F.R. § 29.6014. Elements of quality](29.6014.md) · 25 words
+- [7 C.F.R. § 29.6015. Foreign matter](29.6015.md) · 17 words
+- [7 C.F.R. § 29.6016. Form](29.6016.md) · 11 words
+- [7 C.F.R. § 29.6017. General quality](29.6017.md) · 28 words
+- [7 C.F.R. § 29.6018. Grade](29.6018.md) · 24 words
+- [7 C.F.R. § 29.6019. Grademark](29.6019.md) · 26 words
+- [7 C.F.R. § 29.6020. Group](29.6020.md) · 36 words
+- [7 C.F.R. § 29.6021. Injury](29.6021.md) · 98 words
+- [7 C.F.R. § 29.6022. Leaf scrap](29.6022.md) · 22 words
+- [7 C.F.R. § 29.6023. Leaf structure](29.6023.md) · 24 words
+- [7 C.F.R. § 29.6024. Length](29.6024.md) · 17 words
+- [7 C.F.R. § 29.6025. Lot](29.6025.md) · 9 words
+- [7 C.F.R. § 29.6026. Maturity](29.6026.md) · 6 words
+- [7 C.F.R. § 29.6027. Nested](29.6027.md) · 61 words
+- [7 C.F.R. § 29.6028. No Grade](29.6028.md) · 38 words
+- [7 C.F.R. § 29.6029. Offtype](29.6029.md) · 18 words
+- [7 C.F.R. § 29.6030. Package](29.6030.md) · 12 words
+- [7 C.F.R. § 29.6031. Packing](29.6031.md) · 40 words
+- [7 C.F.R. § 29.6032. Quality](29.6032.md) · 24 words
+- [7 C.F.R. § 29.6033. Raw](29.6033.md) · 16 words
+- [7 C.F.R. § 29.6034. Semicured](29.6034.md) · 51 words
+- [7 C.F.R. § 29.6035. Side](29.6035.md) · 19 words
+- [7 C.F.R. § 29.6036. Sound](29.6036.md) · 6 words
+- [7 C.F.R. § 29.6037. Stem](29.6037.md) · 10 words
+- [7 C.F.R. § 29.6038. Stemmed](29.6038.md) · 18 words
+- [7 C.F.R. § 29.6039. Stem rot](29.6039.md) · 39 words
+- [7 C.F.R. § 29.6040. Strength (tensile)](29.6040.md) · 11 words
+- [7 C.F.R. § 29.6041. Strips](29.6041.md) · 21 words
+- [7 C.F.R. § 29.6042. Sweated](29.6042.md) · 29 words
+- [7 C.F.R. § 29.6043. Tobacco](29.6043.md) · 41 words
+- [7 C.F.R. § 29.6044. Tobacco products](29.6044.md) · 18 words
+- [7 C.F.R. § 29.6045. Type](29.6045.md) · 51 words
+- [7 C.F.R. § 29.6046. Type 53](29.6046.md) · 34 words
+- [7 C.F.R. § 29.6047. Type 54](29.6047.md) · 24 words
+- [7 C.F.R. § 29.6048. Type 55](29.6048.md) · 28 words
+- [7 C.F.R. § 29.6049. Undried](29.6049.md) · 12 words
+- [7 C.F.R. § 29.6050. Uniformity](29.6050.md) · 23 words
+- [7 C.F.R. § 29.6051. Unstemmed](29.6051.md) · 20 words
+- [7 C.F.R. § 29.6052. Unsweated](29.6052.md) · 10 words
+- [7 C.F.R. § 29.6053. Wet (high-case)](29.6053.md) · 41 words
+- [7 C.F.R. § 29.6054. Width](29.6054.md) · 15 words
+- [7 C.F.R. § 29.6081. Elements of quality and degrees of each element](29.6081.md) · 186 words
+- [7 C.F.R. § 29.6086. Rules](29.6086.md) · 15 words
+- [7 C.F.R. § 29.6087. Rule 1](29.6087.md) · 27 words
+- [7 C.F.R. § 29.6088. Rule 2](29.6088.md) · 20 words
+- [7 C.F.R. § 29.6089. Rule 3](29.6089.md) · 89 words
+- [7 C.F.R. § 29.6090. Rule 4](29.6090.md) · 11 words
+- [7 C.F.R. § 29.6091. Rule 5](29.6091.md) · 82 words
+- [7 C.F.R. § 29.6092. Rule 6](29.6092.md) · 55 words
+- [7 C.F.R. § 29.6093. Rule 7](29.6093.md) · 36 words
+- [7 C.F.R. § 29.6094. Rule 8](29.6094.md) · 30 words
+- [7 C.F.R. § 29.6095. Rule 9](29.6095.md) · 32 words
+- [7 C.F.R. § 29.6096. Rule 10](29.6096.md) · 38 words
+- [7 C.F.R. § 29.6097. Rule 11](29.6097.md) · 34 words
+- [7 C.F.R. § 29.6098. Rule 12](29.6098.md) · 53 words
+- [7 C.F.R. § 29.6099. Rule 13](29.6099.md) · 42 words
+- [7 C.F.R. § 29.6100. Rule 14](29.6100.md) · 15 words
+- [7 C.F.R. § 29.6101. Rule 15](29.6101.md) · 17 words
+- [7 C.F.R. § 29.6102. Rule 16](29.6102.md) · 26 words
+- [7 C.F.R. § 29.6103. Rule 17](29.6103.md) · 33 words
+- [7 C.F.R. § 29.6104. Rule 18](29.6104.md) · 105 words
+- [7 C.F.R. § 29.6126. Binder (B Group)](29.6126.md) · 119 words
+- [7 C.F.R. § 29.6127. Stripper (C Group)](29.6127.md) · 134 words
+- [7 C.F.R. § 29.6128. Straight Stripped (X Group)](29.6128.md) · 124 words
+- [7 C.F.R. § 29.6129. Farm Filler (Y Group)](29.6129.md) · 129 words
+- [7 C.F.R. § 29.6130. Nondescript (N Group)](29.6130.md) · 74 words
+- [7 C.F.R. § 29.6131. Scrap (S Group)](29.6131.md) · 60 words
+- [7 C.F.R. § 29.6155. Summary of standard grades](29.6155.md) · 99 words
+- [7 C.F.R. § 29.6161. Key to standard grademarks](29.6161.md) · 39 words
+
+## Part 29. Tobacco Inspection, Subpart F. Policy Statement and Provisions Governing the Identification and Certification of Tobacco
+
+- [7 C.F.R. § 29.9201. Terms defined](29.9201.md) · 28 words
+- [7 C.F.R. § 29.9202. Approved receiving station](29.9202.md) · 31 words
+- [7 C.F.R. § 29.9203. Certification](29.9203.md) · 16 words
+- [7 C.F.R. § 29.9204. Crop-lot](29.9204.md) · 21 words
+- [7 C.F.R. § 29.9205. Identification number (farm serial number)](29.9205.md) · 19 words
+- [7 C.F.R. § 29.9206. Inspection](29.9206.md) · 19 words
+- [7 C.F.R. § 29.9208. Permissive inspection](29.9208.md) · 15 words
+- [7 C.F.R. § 29.9209. Lot](29.9209.md) · 9 words
+- [7 C.F.R. § 29.9210. Office of inspection](29.9210.md) · 11 words
+- [7 C.F.R. § 29.9231. Administration](29.9231.md) · 76 words
+- [7 C.F.R. § 29.9232. Where certification is available](29.9232.md) · 34 words
+- [7 C.F.R. § 29.9233. When certification will be made](29.9233.md) · 25 words
+- [7 C.F.R. § 29.9234. Who may obtain certification](29.9234.md) · 22 words
+- [7 C.F.R. § 29.9235. How to make application](29.9235.md) · 40 words
+- [7 C.F.R. § 29.9236. Form of application](29.9236.md) · 99 words
+- [7 C.F.R. § 29.9237. When application deemed filed](29.9237.md) · 32 words
+- [7 C.F.R. § 29.9238. When application may be rejected](29.9238.md) · 65 words
+- [7 C.F.R. § 29.9239. When application may be withdrawn](29.9239.md) · 38 words
+- [7 C.F.R. § 29.9241. Accessibility of tobacco](29.9241.md) · 105 words
+- [7 C.F.R. § 29.9251. Fees and charges](29.9251.md) · 82 words
+- [7 C.F.R. § 29.9263. Tobacco classification certificate](29.9263.md) · 92 words
+- [7 C.F.R. § 29.9264. Forms](29.9264.md) · 99 words
+- [7 C.F.R. § 29.9265. Disposition of certificate](29.9265.md) · 54 words
+- [7 C.F.R. § 29.9266. Changes or alterations](29.9266.md) · 53 words
+- [7 C.F.R. § 29.9281. Preclusion](29.9281.md) · 28 words
+
+## Part 29. Tobacco Inspection, Subpart G. Policy Statement and Provisions Governing the Availability of Tobacco Inspection Services to Flue-Cured Tobacco
+
+- [7 C.F.R. § 29.9401. Definitions](29.9401.md) · 178 words
+- [7 C.F.R. § 29.9402. Policy statement](29.9402.md) · 235 words
+- [7 C.F.R. § 29.9403. Flue-Cured Tobacco Advisory Committee](29.9403.md) · 66 words
+- [7 C.F.R. § 29.9404. Marketing area opening dates and marketing schedules](29.9404.md) · 404 words
+- [7 C.F.R. § 29.9405. Issuance of marketing area opening date and selling schedules by the Secretary](29.9405.md) · 126 words
+- [7 C.F.R. § 29.9406. Failure of warehouse to comply with opening and selling schedule](29.9406.md) · 518 words
+- [7 C.F.R. § 29.9407. Records and reports](29.9407.md) · 137 words

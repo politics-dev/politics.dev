@@ -1,0 +1,366 @@
+# 7 C.F.R. Part 58. Grading and Inspection, General Specifications for Approved Plants and Standards for Grades of Dairy Products
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 354 sections, 40,077 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 58. Grading and Inspection, General Specifications for Approved Plants and Standards for Grades of Dairy Products, Subpart A. Provisions Governing the Inspection and Grading Services of Manufactured or Processed Dairy Products
+
+- [7 C.F.R. § 58.1. Meaning of words](58.1.md) · 907 words
+- [7 C.F.R. § 58.2. Designation of official certificates, memoranda, marks, identifications, and devices for purpose of the Agricultural Marketing Act](58.2.md) · 352 words
+- [7 C.F.R. § 58.3. Authority](58.3.md) · 24 words
+- [7 C.F.R. § 58.4. Basis of service](58.4.md) · 63 words
+- [7 C.F.R. § 58.5. Where service is offered](58.5.md) · 36 words
+- [7 C.F.R. § 58.6. Supervision of service](58.6.md) · 80 words
+- [7 C.F.R. § 58.7. Who may obtain service](58.7.md) · 36 words
+- [7 C.F.R. § 58.8. How to make application](58.8.md) · 89 words
+- [7 C.F.R. § 58.9. Form of application](58.9.md) · 41 words
+- [7 C.F.R. § 58.10. Filing of application](58.10.md) · 19 words
+- [7 C.F.R. § 58.11. Approval of application](58.11.md) · 61 words
+- [7 C.F.R. § 58.12. When application may be rejected](58.12.md) · 245 words
+- [7 C.F.R. § 58.13. When application may be withdrawn](58.13.md) · 37 words
+- [7 C.F.R. § 58.14. Authority of applicant](58.14.md) · 23 words
+- [7 C.F.R. § 58.15. Accessibility and condition of product](58.15.md) · 102 words
+- [7 C.F.R. § 58.16. Disposition of samples](58.16.md) · 77 words
+- [7 C.F.R. § 58.17. Order of service](58.17.md) · 43 words
+- [7 C.F.R. § 58.18. Inspection or grading certificates, memoranda, or reports](58.18.md) · 22 words
+- [7 C.F.R. § 58.19. Issuance of inspection or grading certificates](58.19.md) · 142 words
+- [7 C.F.R. § 58.20. Disposition of inspection or grading certificates or reports](58.20.md) · 93 words
+- [7 C.F.R. § 58.21. Advance information](58.21.md) · 40 words
+- [7 C.F.R. § 58.22. When appeal inspection or grading may be requested](58.22.md) · 158 words
+- [7 C.F.R. § 58.23. How to obtain appeal inspection or grading](58.23.md) · 123 words
+- [7 C.F.R. § 58.24. Record of filing time](58.24.md) · 29 words
+- [7 C.F.R. § 58.25. When an application for appeal inspection or grading may be refused](58.25.md) · 99 words
+- [7 C.F.R. § 58.26. When an application for an appeal inspection or grading may be withdrawn](58.26.md) · 40 words
+- [7 C.F.R. § 58.27. Order in which appeal inspections or gradings are performed](58.27.md) · 31 words
+- [7 C.F.R. § 58.28. Who shall make appeal inspections or gradings](58.28.md) · 54 words
+- [7 C.F.R. § 58.29. Appeal inspection or grading certificate or report](58.29.md) · 106 words
+- [7 C.F.R. § 58.30. Application for reinspection or regrading](58.30.md) · 59 words
+- [7 C.F.R. § 58.31. Reinspection or regrading certificate or report](58.31.md) · 107 words
+- [7 C.F.R. § 58.32. Superseded certificates or reports](58.32.md) · 100 words
+- [7 C.F.R. § 58.33. Who may be licensed](58.33.md) · 46 words
+- [7 C.F.R. § 58.34. Suspension or revocation of license](58.34.md) · 141 words
+- [7 C.F.R. § 58.35. Surrender of license](58.35.md) · 37 words
+- [7 C.F.R. § 58.36. Identification](58.36.md) · 32 words
+- [7 C.F.R. § 58.37. Financial interest of licensees](58.37.md) · 14 words
+- [7 C.F.R. § 58.38. Payment of fees and charges](58.38.md) · 166 words
+- [7 C.F.R. § 58.39. Fees for holiday or other nonworktime](58.39.md) · 45 words
+- [7 C.F.R. § 58.40. Fees for appeal inspection or grading](58.40.md) · 89 words
+- [7 C.F.R. § 58.41. Fees for additional copies of certificates](58.41.md) · 47 words
+- [7 C.F.R. § 58.42. Travel expenses and other charges](58.42.md) · 27 words
+- [7 C.F.R. § 58.43. Fees for inspection, grading, sampling, and certification](58.43.md) · 438 words
+- [7 C.F.R. § 58.45. Fees for continuous resident services](58.45.md) · 21 words
+- [7 C.F.R. § 58.46. Fees for service performed under cooperative agreement](58.46.md) · 22 words
+- [7 C.F.R. § 58.49. Authority to use official identification](58.49.md) · 70 words
+- [7 C.F.R. § 58.50. Approval and form of official identification](58.50.md) · 394 words
+- [7 C.F.R. § 58.51. Information required on official identification](58.51.md) · 97 words
+- [7 C.F.R. § 58.52. Time limit for packaging inspected or graded products with official identification](58.52.md) · 90 words
+- [7 C.F.R. § 58.53. Supervisor of packaging required](58.53.md) · 84 words
+- [7 C.F.R. § 58.54. Packing and packaging room and equipment](58.54.md) · 35 words
+- [7 C.F.R. § 58.55. Facilities for keeping quality samples](58.55.md) · 26 words
+- [7 C.F.R. § 58.56. Incubation of product samples](58.56.md) · 93 words
+- [7 C.F.R. § 58.57. Product not eligible for packaging with official identification](58.57.md) · 74 words
+- [7 C.F.R. § 58.58. Debarment of service](58.58.md) · 442 words
+- [7 C.F.R. § 58.61. Political activity](58.61.md) · 106 words
+- [7 C.F.R. § 58.62. Report of violations](58.62.md) · 37 words
+- [7 C.F.R. § 58.63. Other applicable regulations](58.63.md) · 26 words
+- [7 C.F.R. § 58.64. OMB control numbers assigned pursuant to the Paperwork Reduction Act](58.64.md) · 106 words
+
+## Part 58. Grading and Inspection, General Specifications for Approved Plants and Standards for Grades of Dairy Products, Subpart B. General Specifications for Dairy Plants Approved for USDA Inspection and Grading Service
+
+- [7 C.F.R. § 58.100. OMB control numbers assigned pursuant to the Paperwork Reduction Act](58.100.md) · 71 words
+- [7 C.F.R. § 58.101. Meaning of words](58.101.md) · 1,547 words
+- [7 C.F.R. § 58.122. Approved plants under USDA inspection and grading service](58.122.md) · 148 words
+- [7 C.F.R. § 58.123. Survey and approval](58.123.md) · 104 words
+- [7 C.F.R. § 58.124. Denial or suspension of plant approval](58.124.md) · 134 words
+- [7 C.F.R. § 58.125. Premises](58.125.md) · 129 words
+- [7 C.F.R. § 58.126. Buildings](58.126.md) · 1,538 words
+- [7 C.F.R. § 58.127. Facilities](58.127.md) · 662 words
+- [7 C.F.R. § 58.128. Equipment and utensils](58.128.md) · 2,125 words
+- [7 C.F.R. § 58.129. Cleanliness](58.129.md) · 114 words
+- [7 C.F.R. § 58.130. Health](58.130.md) · 134 words
+- [7 C.F.R. § 58.131. Equipment and facilities](58.131.md) · 701 words
+- [7 C.F.R. § 58.132. Basis for classification](58.132.md) · 84 words
+- [7 C.F.R. § 58.133. Methods for quality and wholesomeness determination](58.133.md) · 936 words
+- [7 C.F.R. § 58.134. Sediment content for milk in cans](58.134.md) · 482 words
+- [7 C.F.R. § 58.135. Bacterial estimate](58.135.md) · 273 words
+- [7 C.F.R. § 58.136. Rejected milk](58.136.md) · 44 words
+- [7 C.F.R. § 58.137. Excluded milk](58.137.md) · 111 words
+- [7 C.F.R. § 58.138. Quality testing of milk from new producers](58.138.md) · 93 words
+- [7 C.F.R. § 58.139. Record of tests](58.139.md) · 58 words
+- [7 C.F.R. § 58.140. Field service](58.140.md) · 96 words
+- [7 C.F.R. § 58.141. Alternate quality control program](58.141.md) · 55 words
+- [7 C.F.R. § 58.142. Product quality and stability](58.142.md) · 74 words
+- [7 C.F.R. § 58.143. Raw product storage](58.143.md) · 108 words
+- [7 C.F.R. § 58.144. Pasteurization or ultra-pasteurization](58.144.md) · 77 words
+- [7 C.F.R. § 58.145. Composition and wholesomeness](58.145.md) · 69 words
+- [7 C.F.R. § 58.146. Cleaning and sanitizing treatment](58.146.md) · 759 words
+- [7 C.F.R. § 58.147. Insect and rodent control program](58.147.md) · 57 words
+- [7 C.F.R. § 58.148. Plant records](58.148.md) · 227 words
+- [7 C.F.R. § 58.149. Alternate quality control programs for dairy products](58.149.md) · 124 words
+- [7 C.F.R. § 58.150. Containers](58.150.md) · 117 words
+- [7 C.F.R. § 58.151. Packaging and repackaging](58.151.md) · 152 words
+- [7 C.F.R. § 58.152. General identification](58.152.md) · 30 words
+- [7 C.F.R. § 58.153. Dry storage](58.153.md) · 112 words
+- [7 C.F.R. § 58.154. Refrigerated storage](58.154.md) · 60 words
+- [7 C.F.R. § 58.155. Grading](58.155.md) · 46 words
+- [7 C.F.R. § 58.156. Inspection](58.156.md) · 65 words
+- [7 C.F.R. § 58.157. Inspection or grading certificates](58.157.md) · 37 words
+- [7 C.F.R. § 58.158. Official identification](58.158.md) · 74 words
+- [7 C.F.R. § 58.159. Terms](58.159.md) · 173 words
+- [7 C.F.R. § 58.205. Meaning of words](58.205.md) · 542 words
+- [7 C.F.R. § 58.210. Dry storage of product](58.210.md) · 54 words
+- [7 C.F.R. § 58.211. Packaging room for bulk products](58.211.md) · 170 words
+- [7 C.F.R. § 58.212. Hopper or dump room](58.212.md) · 76 words
+- [7 C.F.R. § 58.213. Repackaging room](58.213.md) · 27 words
+- [7 C.F.R. § 58.214. General construction, repair and installation](58.214.md) · 49 words
+- [7 C.F.R. § 58.215. Pre-heaters](58.215.md) · 26 words
+- [7 C.F.R. § 58.216. Hotwells](58.216.md) · 40 words
+- [7 C.F.R. § 58.217. Evaporators and/or vacuum pans](58.217.md) · 125 words
+- [7 C.F.R. § 58.218. Surge tanks](58.218.md) · 63 words
+- [7 C.F.R. § 58.219. High pressure pumps and lines](58.219.md) · 46 words
+- [7 C.F.R. § 58.220. Drying systems](58.220.md) · 457 words
+- [7 C.F.R. § 58.221. Collectors and conveyors](58.221.md) · 68 words
+- [7 C.F.R. § 58.222. Dry dairy product cooling equipment](58.222.md) · 43 words
+- [7 C.F.R. § 58.223. Special treatment equipment](58.223.md) · 50 words
+- [7 C.F.R. § 58.224. Sifters](58.224.md) · 79 words
+- [7 C.F.R. § 58.225. Clothing and shoe covers](58.225.md) · 32 words
+- [7 C.F.R. § 58.226. Portable and stationary bulk bins](58.226.md) · 74 words
+- [7 C.F.R. § 58.227. Sampling device](58.227.md) · 45 words
+- [7 C.F.R. § 58.228. Dump hoppers, screens, mixers and conveyors](58.228.md) · 75 words
+- [7 C.F.R. § 58.229. Filler and packaging equipment](58.229.md) · 42 words
+- [7 C.F.R. § 58.230. Heavy duty vacuum cleaners](58.230.md) · 55 words
+- [7 C.F.R. § 58.231. General](58.231.md) · 14 words
+- [7 C.F.R. § 58.232. Milk](58.232.md) · 39 words
+- [7 C.F.R. § 58.233. Skim milk](58.233.md) · 48 words
+- [7 C.F.R. § 58.234. Buttermilk](58.234.md) · 56 words
+- [7 C.F.R. § 58.235. Modified dry milk products](58.235.md) · 46 words
+- [7 C.F.R. § 58.236. Pasteurization and heat treatment](58.236.md) · 274 words
+- [7 C.F.R. § 58.237. Condensed surge supply](58.237.md) · 68 words
+- [7 C.F.R. § 58.238. Condensed storage tanks](58.238.md) · 61 words
+- [7 C.F.R. § 58.239. Drying](58.239.md) · 33 words
+- [7 C.F.R. § 58.240. Cooling dry products](58.240.md) · 53 words
+- [7 C.F.R. § 58.241. Packaging, repackaging and storage](58.241.md) · 609 words
+- [7 C.F.R. § 58.242. Product adulteration](58.242.md) · 71 words
+- [7 C.F.R. § 58.243. Checking quality](58.243.md) · 74 words
+- [7 C.F.R. § 58.244. Number of samples](58.244.md) · 44 words
+- [7 C.F.R. § 58.245. Method of sample analysis](58.245.md) · 48 words
+- [7 C.F.R. § 58.246. Cleaning of dryers, collectors, conveyors, ducts, sifters and storage bins](58.246.md) · 45 words
+- [7 C.F.R. § 58.247. Insect and rodent control program](58.247.md) · 49 words
+- [7 C.F.R. § 58.248. Nonfat dry milk](58.248.md) · 64 words
+- [7 C.F.R. § 58.249. Instant nonfat dry milk](58.249.md) · 73 words
+- [7 C.F.R. § 58.250. Dry whole milk](58.250.md) · 56 words
+- [7 C.F.R. § 58.251. Dry buttermilk and dry buttermilk product](58.251.md) · 31 words
+- [7 C.F.R. § 58.305. Meaning of words](58.305.md) · 419 words
+- [7 C.F.R. § 58.311. Coolers and freezers](58.311.md) · 93 words
+- [7 C.F.R. § 58.312. Churn rooms](58.312.md) · 41 words
+- [7 C.F.R. § 58.313. Print and bulk packaging rooms](58.313.md) · 55 words
+- [7 C.F.R. § 58.314. General construction, repair and installation](58.314.md) · 36 words
+- [7 C.F.R. § 58.315. Continuous churns](58.315.md) · 60 words
+- [7 C.F.R. § 58.316. Conventional churns](58.316.md) · 38 words
+- [7 C.F.R. § 58.317. Bulk butter trucks, boats, texturizers, and packers](58.317.md) · 50 words
+- [7 C.F.R. § 58.318. Butter, frozen or plastic cream melting machines](58.318.md) · 35 words
+- [7 C.F.R. § 58.319. Printing equipment](58.319.md) · 68 words
+- [7 C.F.R. § 58.320. Brine tanks](58.320.md) · 44 words
+- [7 C.F.R. § 58.321. Cream storage tanks](58.321.md) · 26 words
+- [7 C.F.R. § 58.322. Cream](58.322.md) · 33 words
+- [7 C.F.R. § 58.324. Butteroil](58.324.md) · 36 words
+- [7 C.F.R. § 58.325. Anhydrous milkfat](58.325.md) · 138 words
+- [7 C.F.R. § 58.326. Plastic cream](58.326.md) · 33 words
+- [7 C.F.R. § 58.327. Frozen cream](58.327.md) · 33 words
+- [7 C.F.R. § 58.328. Salt](58.328.md) · 19 words
+- [7 C.F.R. § 58.329. Color](58.329.md) · 19 words
+- [7 C.F.R. § 58.330. Butter starter cultures](58.330.md) · 36 words
+- [7 C.F.R. § 58.331. Starter distillate](58.331.md) · 31 words
+- [7 C.F.R. § 58.332. Segregation of raw material](58.332.md) · 55 words
+- [7 C.F.R. § 58.334. Pasteurization](58.334.md) · 287 words
+- [7 C.F.R. § 58.335. Quality control tests](58.335.md) · 69 words
+- [7 C.F.R. § 58.336. Frequency of sampling for quality control of cream, butter and related products](58.336.md) · 263 words
+- [7 C.F.R. § 58.337. Official test methods](58.337.md) · 95 words
+- [7 C.F.R. § 58.338. Composition and wholesomeness](58.338.md) · 70 words
+- [7 C.F.R. § 58.339. Containers](58.339.md) · 337 words
+- [7 C.F.R. § 58.340. Printing and packaging](58.340.md) · 60 words
+- [7 C.F.R. § 58.341. Repackaging](58.341.md) · 56 words
+- [7 C.F.R. § 58.342. General identification](58.342.md) · 57 words
+- [7 C.F.R. § 58.343. Storage of finished product in coolers](58.343.md) · 52 words
+- [7 C.F.R. § 58.344. Storage of finished product in freezer](58.344.md) · 167 words
+- [7 C.F.R. § 58.345. Butter](58.345.md) · 106 words
+- [7 C.F.R. § 58.346. Whipped butter](58.346.md) · 117 words
+- [7 C.F.R. § 58.347. Butteroil or anhydrous milkfat](58.347.md) · 240 words
+- [7 C.F.R. § 58.348. Plastic cream](58.348.md) · 114 words
+- [7 C.F.R. § 58.349. Frozen cream](58.349.md) · 124 words
+- [7 C.F.R. § 58.405. Meaning of words](58.405.md) · 110 words
+- [7 C.F.R. § 58.406. Starter facility](58.406.md) · 82 words
+- [7 C.F.R. § 58.407. Make room](58.407.md) · 57 words
+- [7 C.F.R. § 58.408. Brine room](58.408.md) · 33 words
+- [7 C.F.R. § 58.409. Drying room](58.409.md) · 54 words
+- [7 C.F.R. § 58.410. Paraffining room](58.410.md) · 46 words
+- [7 C.F.R. § 58.411. Rindless cheese wrapping area](58.411.md) · 45 words
+- [7 C.F.R. § 58.412. Coolers or curing rooms](58.412.md) · 72 words
+- [7 C.F.R. § 58.413. Cutting and packaging rooms](58.413.md) · 77 words
+- [7 C.F.R. § 58.414. General construction, repair and installation](58.414.md) · 36 words
+- [7 C.F.R. § 58.415. Starter vats](58.415.md) · 62 words
+- [7 C.F.R. § 58.416. Cheese vats, tanks and drain tables](58.416.md) · 162 words
+- [7 C.F.R. § 58.417. Mechanical agitators](58.417.md) · 82 words
+- [7 C.F.R. § 58.418. Automatic cheese making equipment](58.418.md) · 321 words
+- [7 C.F.R. § 58.419. Curd mill and miscellaneous equipment](58.419.md) · 87 words
+- [7 C.F.R. § 58.420. Hoops, forms and followers](58.420.md) · 56 words
+- [7 C.F.R. § 58.421. Press](58.421.md) · 51 words
+- [7 C.F.R. § 58.422. Brine tank](58.422.md) · 49 words
+- [7 C.F.R. § 58.423. Cheese vacuumizing chamber](58.423.md) · 35 words
+- [7 C.F.R. § 58.424. Monorail](58.424.md) · 19 words
+- [7 C.F.R. § 58.425. Conveyor for moving and draining block or barrel cheese](58.425.md) · 32 words
+- [7 C.F.R. § 58.426. Rindless cheese wrapping equipment](58.426.md) · 78 words
+- [7 C.F.R. § 58.427. Paraffin tanks](58.427.md) · 32 words
+- [7 C.F.R. § 58.428. Speciality equipment](58.428.md) · 36 words
+- [7 C.F.R. § 58.429. Washing machine](58.429.md) · 36 words
+- [7 C.F.R. § 58.430. Milk](58.430.md) · 91 words
+- [7 C.F.R. § 58.431. Hydrogen peroxide](58.431.md) · 50 words
+- [7 C.F.R. § 58.432. Catalase](58.432.md) · 53 words
+- [7 C.F.R. § 58.433. Cheese cultures](58.433.md) · 41 words
+- [7 C.F.R. § 58.434. Calcium chloride](58.434.md) · 13 words
+- [7 C.F.R. § 58.435. Color](58.435.md) · 22 words
+- [7 C.F.R. § 58.436. Rennet, pepsin, other milk clotting enzymes and flavor enzymes](58.436.md) · 13 words
+- [7 C.F.R. § 58.437. Salt](58.437.md) · 19 words
+- [7 C.F.R. § 58.438. Cheese from pasteurized milk](58.438.md) · 90 words
+- [7 C.F.R. § 58.439. Cheese from unpasteurized milk](58.439.md) · 78 words
+- [7 C.F.R. § 58.440. Make schedule](58.440.md) · 34 words
+- [7 C.F.R. § 58.441. Records](58.441.md) · 25 words
+- [7 C.F.R. § 58.442. Laboratory and quality control tests](58.442.md) · 104 words
+- [7 C.F.R. § 58.443. Whey handling](58.443.md) · 77 words
+- [7 C.F.R. § 58.444. Packaging and repackaging](58.444.md) · 110 words
+- [7 C.F.R. § 58.445. General identification](58.445.md) · 53 words
+- [7 C.F.R. § 58.446. Quality requirements](58.446.md) · 131 words
+- [7 C.F.R. § 58.505. Meaning of words](58.505.md) · 416 words
+- [7 C.F.R. § 58.510. Rooms and compartments](58.510.md) · 311 words
+- [7 C.F.R. § 58.511. General construction, repair and installation](58.511.md) · 32 words
+- [7 C.F.R. § 58.512. Cheese vats or tanks](58.512.md) · 82 words
+- [7 C.F.R. § 58.513. Agitators](58.513.md) · 9 words
+- [7 C.F.R. § 58.514. Container fillers](58.514.md) · 16 words
+- [7 C.F.R. § 58.515. Mixers](58.515.md) · 75 words
+- [7 C.F.R. § 58.516. Starter vats](58.516.md) · 10 words
+- [7 C.F.R. § 58.517. General](58.517.md) · 13 words
+- [7 C.F.R. § 58.518. Milk](58.518.md) · 17 words
+- [7 C.F.R. § 58.519. Dairy products](58.519.md) · 285 words
+- [7 C.F.R. § 58.520. Nondairy ingredients](58.520.md) · 180 words
+- [7 C.F.R. § 58.521. Pasteurization and product flow](58.521.md) · 251 words
+- [7 C.F.R. § 58.522. Reconstituting nonfat dry milk](58.522.md) · 10 words
+- [7 C.F.R. § 58.523. Laboratory and quality control tests](58.523.md) · 230 words
+- [7 C.F.R. § 58.524. Packaging and general identification](58.524.md) · 217 words
+- [7 C.F.R. § 58.525. Storage of finished product](58.525.md) · 78 words
+- [7 C.F.R. § 58.526. Official identification](58.526.md) · 212 words
+- [7 C.F.R. § 58.527. Physical requirements](58.527.md) · 206 words
+- [7 C.F.R. § 58.528. Microbiological requirements](58.528.md) · 43 words
+- [7 C.F.R. § 58.529. Chemical requirements](58.529.md) · 30 words
+- [7 C.F.R. § 58.530. Keeping quality requirements](58.530.md) · 62 words
+- [7 C.F.R. § 58.605. Meaning of words](58.605.md) · 275 words
+- [7 C.F.R. § 58.619. Mix processing room](58.619.md) · 45 words
+- [7 C.F.R. § 58.620. Freezing and packaging rooms](58.620.md) · 42 words
+- [7 C.F.R. § 58.621. Freezing tunnels](58.621.md) · 25 words
+- [7 C.F.R. § 58.622. Hardening and storage rooms](58.622.md) · 93 words
+- [7 C.F.R. § 58.623. Homogenizer](58.623.md) · 7 words
+- [7 C.F.R. § 58.624. Freezers](58.624.md) · 54 words
+- [7 C.F.R. § 58.625. Fruit or syrup feeders](58.625.md) · 52 words
+- [7 C.F.R. § 58.626. Packaging equipment](58.626.md) · 82 words
+- [7 C.F.R. § 58.627. Milk and dairy products](58.627.md) · 41 words
+- [7 C.F.R. § 58.628. Sweetening agents](58.628.md) · 21 words
+- [7 C.F.R. § 58.629. Flavoring agents](58.629.md) · 37 words
+- [7 C.F.R. § 58.630. Stabilizers](58.630.md) · 18 words
+- [7 C.F.R. § 58.631. Emulsifiers](58.631.md) · 18 words
+- [7 C.F.R. § 58.632. Acid](58.632.md) · 24 words
+- [7 C.F.R. § 58.633. Color](58.633.md) · 24 words
+- [7 C.F.R. § 58.634. Assembling and combining mix ingredients](58.634.md) · 70 words
+- [7 C.F.R. § 58.635. Pasteurization of the mix](58.635.md) · 51 words
+- [7 C.F.R. § 58.636. Homogenization](58.636.md) · 24 words
+- [7 C.F.R. § 58.637. Cooling the mix](58.637.md) · 23 words
+- [7 C.F.R. § 58.638. Freezing the mix](58.638.md) · 49 words
+- [7 C.F.R. § 58.639. Addition of flavor](58.639.md) · 51 words
+- [7 C.F.R. § 58.640. Packaging](58.640.md) · 65 words
+- [7 C.F.R. § 58.641. Hardening and storage](58.641.md) · 42 words
+- [7 C.F.R. § 58.642. Quality control tests](58.642.md) · 64 words
+- [7 C.F.R. § 58.643. Frequency of sampling](58.643.md) · 96 words
+- [7 C.F.R. § 58.644. Test methods](58.644.md) · 68 words
+- [7 C.F.R. § 58.645. General identification](58.645.md) · 23 words
+- [7 C.F.R. § 58.646. Official identification](58.646.md) · 132 words
+- [7 C.F.R. § 58.647. Composition requirements for ice cream](58.647.md) · 3 words
+- [7 C.F.R. § 58.648. Microbiological requirements for ice cream](58.648.md) · 53 words
+- [7 C.F.R. § 58.649. Physical requirements for ice cream](58.649.md) · 78 words
+- [7 C.F.R. § 58.650. Requirements for frozen custard](58.650.md) · 37 words
+- [7 C.F.R. § 58.652. Composition requirements for sherbet](58.652.md) · 3 words
+- [7 C.F.R. § 58.653. Microbiological requirements for sherbet](58.653.md) · 36 words
+- [7 C.F.R. § 58.654. Physical requirements for sherbet](58.654.md) · 84 words
+- [7 C.F.R. § 58.705. Meaning of words](58.705.md) · 105 words
+- [7 C.F.R. § 58.706. General construction, repair and installation](58.706.md) · 35 words
+- [7 C.F.R. § 58.707. Conveyors](58.707.md) · 26 words
+- [7 C.F.R. § 58.708. Grinders or shredders](58.708.md) · 42 words
+- [7 C.F.R. § 58.709. Cookers](58.709.md) · 147 words
+- [7 C.F.R. § 58.710. Fillers](58.710.md) · 69 words
+- [7 C.F.R. § 58.711. Cheddar, colby, washed or soaked curd, granular or stirred curd cheese](58.711.md) · 106 words
+- [7 C.F.R. § 58.712. Swiss](58.712.md) · 40 words
+- [7 C.F.R. § 58.713. Gruyere](58.713.md) · 35 words
+- [7 C.F.R. § 58.714. Cream cheese, Neufchatel cheese](58.714.md) · 21 words
+- [7 C.F.R. § 58.715. Cream, plastic cream and anhydrous milkfat](58.715.md) · 41 words
+- [7 C.F.R. § 58.716. Nonfat dry milk](58.716.md) · 32 words
+- [7 C.F.R. § 58.717. Whey](58.717.md) · 25 words
+- [7 C.F.R. § 58.718. Flavor ingredients](58.718.md) · 83 words
+- [7 C.F.R. § 58.719. Coloring](58.719.md) · 20 words
+- [7 C.F.R. § 58.720. Acidifying agents](58.720.md) · 21 words
+- [7 C.F.R. § 58.721. Salt](58.721.md) · 19 words
+- [7 C.F.R. § 58.722. Emulsifying agents](58.722.md) · 26 words
+- [7 C.F.R. § 58.723. Basis for selecting cheese for processing](58.723.md) · 135 words
+- [7 C.F.R. § 58.724. Blending](58.724.md) · 84 words
+- [7 C.F.R. § 58.725. Trimming and cleaning](58.725.md) · 35 words
+- [7 C.F.R. § 58.726. Cutting and grinding](58.726.md) · 47 words
+- [7 C.F.R. § 58.727. Adding optional ingredients](58.727.md) · 48 words
+- [7 C.F.R. § 58.728. Cooking the batch](58.728.md) · 98 words
+- [7 C.F.R. § 58.729. Forming containers](58.729.md) · 66 words
+- [7 C.F.R. § 58.730. Filling containers](58.730.md) · 98 words
+- [7 C.F.R. § 58.731. Closing and sealing containers](58.731.md) · 61 words
+- [7 C.F.R. § 58.732. Cooling the packaged cheese](58.732.md) · 77 words
+- [7 C.F.R. § 58.733. Quality control tests](58.733.md) · 309 words
+- [7 C.F.R. § 58.734. Official identification](58.734.md) · 52 words
+- [7 C.F.R. § 58.735. Quality specifications for raw materials](58.735.md) · 450 words
+- [7 C.F.R. § 58.736. Pasteurized process cheese](58.736.md) · 289 words
+- [7 C.F.R. § 58.737. Pasteurized process cheese food](58.737.md) · 294 words
+- [7 C.F.R. § 58.738. Pasteurized process cheese spread and related products](58.738.md) · 288 words
+- [7 C.F.R. § 58.805. Meaning of words](58.805.md) · 270 words
+- [7 C.F.R. § 58.806. General](58.806.md) · 25 words
+- [7 C.F.R. § 58.807. General construction, repair and installation](58.807.md) · 168 words
+- [7 C.F.R. § 58.808. Whey](58.808.md) · 78 words
+- [7 C.F.R. § 58.809. Pasteurization](58.809.md) · 160 words
+- [7 C.F.R. § 58.810. Temperature requirements](58.810.md) · 104 words
+- [7 C.F.R. § 58.811. General](58.811.md) · 22 words
+- [7 C.F.R. § 58.812. Methods of sample analysis](58.812.md) · 50 words
+- [7 C.F.R. § 58.813. Dry whey](58.813.md) · 17 words
+- [7 C.F.R. § 58.905. Meaning of words](58.905.md) · 287 words
+- [7 C.F.R. § 58.912. General construction, repair and installation](58.912.md) · 35 words
+- [7 C.F.R. § 58.913. Evaporators and vacuum pans](58.913.md) · 39 words
+- [7 C.F.R. § 58.914. Fillers](58.914.md) · 92 words
+- [7 C.F.R. § 58.915. Batch or continuous in-container thermal processing equipment](58.915.md) · 57 words
+- [7 C.F.R. § 58.916. Homogenizer](58.916.md) · 31 words
+- [7 C.F.R. § 58.917. General](58.917.md) · 35 words
+- [7 C.F.R. § 58.918. Standardization](58.918.md) · 48 words
+- [7 C.F.R. § 58.919. Pre-heat, pasteurization](58.919.md) · 52 words
+- [7 C.F.R. § 58.920. Homogenization](58.920.md) · 47 words
+- [7 C.F.R. § 58.921. Concentration](58.921.md) · 34 words
+- [7 C.F.R. § 58.922. Thermal processing](58.922.md) · 84 words
+- [7 C.F.R. § 58.923. Filling containers](58.923.md) · 79 words
+- [7 C.F.R. § 58.924. Aseptic filling](58.924.md) · 50 words
+- [7 C.F.R. § 58.925. Sweetened condensed](58.925.md) · 34 words
+- [7 C.F.R. § 58.926. Heat stability](58.926.md) · 47 words
+- [7 C.F.R. § 58.927. Storage](58.927.md) · 29 words
+- [7 C.F.R. § 58.928. Quality control tests](58.928.md) · 81 words
+- [7 C.F.R. § 58.929. Frequency of sampling for quality control](58.929.md) · 173 words
+- [7 C.F.R. § 58.930. Official test methods](58.930.md) · 70 words
+- [7 C.F.R. § 58.931. General identification](58.931.md) · 45 words
+- [7 C.F.R. § 58.932. Milk](58.932.md) · 39 words
+- [7 C.F.R. § 58.933. Stabilizers](58.933.md) · 44 words
+- [7 C.F.R. § 58.934. Sugars](58.934.md) · 21 words
+- [7 C.F.R. § 58.935. Chocolate and cocoa](58.935.md) · 24 words
+- [7 C.F.R. § 58.936. Milk](58.936.md) · 63 words
+- [7 C.F.R. § 58.937. Physical requirements for evaporated milk](58.937.md) · 131 words
+- [7 C.F.R. § 58.938. Physical requirements and microbiological limits for sweetened condensed milk](58.938.md) · 237 words
+
+## Part 58. Grading and Inspection, General Specifications for Approved Plants and Standards for Grades of Dairy Products, Subpart W. United States Department of Agriculture Standard for Ice Cream
+
+- [7 C.F.R. § 58.2825. United States Standard for ice cream](58.2825.md) · 354 words
+- [7 C.F.R. § 58.2826. General identification](58.2826.md) · 16 words
+- [7 C.F.R. § 58.2827. Official identification](58.2827.md) · 83 words

@@ -1,0 +1,71 @@
+# 38 C.F.R. Part 14. Legal Services, General Counsel, and Miscellaneous Claims
+
+[Title 38. Pensions, Bonuses, and Veterans' Relief](../README.md). Code id: `us/cfr/38`. 65 sections, 30,762 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 14. Legal Services, General Counsel, and Miscellaneous Claims
+
+- [38 C.F.R. § 14.500. Functions and responsibilities of General Counsel](14.500.md) · 188 words
+- [38 C.F.R. § 14.501. Functions and responsibilities of Regional Counsels](14.501.md) · 713 words
+- [38 C.F.R. § 14.502. Requests for legal opinions from Central Office](14.502.md) · 53 words
+- [38 C.F.R. § 14.503. Requests for legal advice and assistance in other than domestic relations matters](14.503.md) · 342 words
+- [38 C.F.R. § 14.504. Domestic relations questions, authority and exceptions](14.504.md) · 219 words
+- [38 C.F.R. § 14.505. Submissions](14.505.md) · 50 words
+- [38 C.F.R. § 14.507. Opinions](14.507.md) · 449 words
+- [38 C.F.R. § 14.514. Suits by or against United States or Department of Veterans Affairs officials; indemnification of Department of Veterans Affairs employees](14.514.md) · 979 words
+- [38 C.F.R. § 14.515. Suits involving loan guaranty matters](14.515.md) · 978 words
+- [38 C.F.R. § 14.516. Escheat and post fund cases](14.516.md) · 150 words
+- [38 C.F.R. § 14.517. Cases affecting the Department of Veterans Affairs generally](14.517.md) · 50 words
+- [38 C.F.R. § 14.518. Litigation involving beneficiaries in custody of Department of Veterans Affairs employees acting in official capacity](14.518.md) · 299 words
+- [38 C.F.R. § 14.560. Procedure where violation of penal statutes is involved including those offenses coming within the purview of the Assimilative Crime Act (18 U.S.C. 13)](14.560.md) · 127 words
+- [38 C.F.R. § 14.561. Administrative action prior to submission](14.561.md) · 110 words
+- [38 C.F.R. § 14.562. Collections or adjustments](14.562.md) · 95 words
+- [38 C.F.R. § 14.600. Federal Tort Claims Act—general](14.600.md) · 703 words
+- [38 C.F.R. § 14.601. Investigation and development](14.601.md) · 633 words
+- [38 C.F.R. § 14.602. Requests for medical information](14.602.md) · 51 words
+- [38 C.F.R. § 14.603. Disposition of claims](14.603.md) · 98 words
+- [38 C.F.R. § 14.604. Filing a claim](14.604.md) · 347 words
+- [38 C.F.R. § 14.605. Suits against Department of Veterans Affairs employees arising out of a wrongful act or omission or based upon medical care and treatment furnished in or for the Veterans Health Administration](14.605.md) · 1,163 words
+- [38 C.F.R. § 14.615. General](14.615.md) · 230 words
+- [38 C.F.R. § 14.616. Form and place of filing claim](14.616.md) · 773 words
+- [38 C.F.R. § 14.617. Disposition of claims](14.617.md) · 186 words
+- [38 C.F.R. § 14.618. Collection action](14.618.md) · 465 words
+- [38 C.F.R. § 14.619. Collection action](14.619.md) · 323 words
+- [38 C.F.R. § 14.626. Purpose](14.626.md) · 39 words
+- [38 C.F.R. § 14.627. Definitions](14.627.md) · 636 words
+- [38 C.F.R. § 14.628. Recognition of organizations](14.628.md) · 1,311 words
+- [38 C.F.R. § 14.629. Requirements for accreditation of service organization representatives; agents; and attorneys](14.629.md) · 2,024 words
+- [38 C.F.R. § 14.630. Authorization for a particular claim](14.630.md) · 318 words
+- [38 C.F.R. § 14.631. Powers of attorney; disclosure of claimant information](14.631.md) · 1,015 words
+- [38 C.F.R. § 14.632. Standards of conduct for persons providing representation before the Department](14.632.md) · 404 words
+- [38 C.F.R. § 14.633. Termination of accreditation or authority to provide representation under § 14.630](14.633.md) · 1,965 words
+- [38 C.F.R. § 14.634. Banks or trust companies acting as guardians](14.634.md) · 44 words
+- [38 C.F.R. § 14.635. Office space and facilities](14.635.md) · 293 words
+- [38 C.F.R. § 14.636. Payment of fees for representation by agents and attorneys in proceedings before Agencies of Original Jurisdiction and before the Board of Veterans' Appeals](14.636.md) · 3,753 words
+- [38 C.F.R. § 14.637. Payment of the expenses of agents and attorneys in proceedings before Agencies of Original Jurisdiction and before the Board of Veterans' Appeals](14.637.md) · 1,269 words
+- [38 C.F.R. § 14.664. Scope of authority and effective date](14.664.md) · 117 words
+- [38 C.F.R. § 14.665. Claims](14.665.md) · 576 words
+- [38 C.F.R. § 14.666. Regional Counsel responsibility](14.666.md) · 163 words
+- [38 C.F.R. § 14.667. Claims payable](14.667.md) · 275 words
+- [38 C.F.R. § 14.668. Disposition of claims](14.668.md) · 143 words
+- [38 C.F.R. § 14.669. Fees of agents or attorneys; penalty](14.669.md) · 113 words
+- [38 C.F.R. § 14.700. Court cost and expenses; commitment, restoration, fiduciary appointments](14.700.md) · 113 words
+- [38 C.F.R. § 14.701. Commitment and restoration proceedings](14.701.md) · 441 words
+- [38 C.F.R. § 14.702. Medical testimony in commitment or restoration proceedings](14.702.md) · 250 words
+- [38 C.F.R. § 14.703. Costs in commitment or restoration proceedings](14.703.md) · 92 words
+- [38 C.F.R. § 14.704. Authorization of transportation necessary for commitment of a veteran beneficiary](14.704.md) · 124 words
+- [38 C.F.R. § 14.705. Authority to file petitions for appointment of fiduciaries in State courts](14.705.md) · 628 words
+- [38 C.F.R. § 14.706. Legal services in behalf of beneficiaries](14.706.md) · 155 words
+- [38 C.F.R. § 14.707. Authorization of transportation of a veteran beneficiary for appointment of a fiduciary](14.707.md) · 125 words
+- [38 C.F.R. § 14.708. Costs and other expenses incident to appointment of fiduciary](14.708.md) · 158 words
+- [38 C.F.R. § 14.709. Surety bonds; court-appointed fiduciary](14.709.md) · 369 words
+- [38 C.F.R. § 14.800. Purpose](14.800.md) · 78 words
+- [38 C.F.R. § 14.801. Applicability](14.801.md) · 562 words
+- [38 C.F.R. § 14.802. Definitions](14.802.md) · 396 words
+- [38 C.F.R. § 14.803. Policy](14.803.md) · 136 words
+- [38 C.F.R. § 14.804. Factors to consider](14.804.md) · 465 words
+- [38 C.F.R. § 14.805. Contents of a demand or request](14.805.md) · 113 words
+- [38 C.F.R. § 14.806. Scope of testimony or production](14.806.md) · 73 words
+- [38 C.F.R. § 14.807. Procedure when demand or request is made](14.807.md) · 956 words
+- [38 C.F.R. § 14.808. Expert or opinion testimony](14.808.md) · 528 words
+- [38 C.F.R. § 14.809. Demands or requests in legal proceedings for records protected by confidentiality statutes](14.809.md) · 122 words
+- [38 C.F.R. § 14.810. Fees](14.810.md) · 646 words

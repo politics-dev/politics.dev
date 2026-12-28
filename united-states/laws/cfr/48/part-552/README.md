@@ -1,0 +1,189 @@
+# 48 C.F.R. Part 552. Solicitation Provisions and Contract Clauses
+
+[Title 48. Federal Acquisition Regulations System](../README.md). Code id: `us/cfr/48`. 177 sections, 57,146 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 552. Solicitation Provisions and Contract Clauses
+
+- [48 C.F.R. § 552.000. Scope of part](552.000.md) · 18 words
+
+## Part 552. Solicitation Provisions and Contract Clauses, Subpart 552.1. Instructions for Using Provisions and Clauses
+
+- [48 C.F.R. § 552.101-70. Using part 552](552.101-70.md) · 266 words
+- [48 C.F.R. § 552.102. Incorporating provisions and clauses](552.102.md) · 126 words
+- [48 C.F.R. § 552.103. Identification of provisions and clauses](552.103.md) · 247 words
+- [48 C.F.R. § 552.104. Procedures for modifying and completing provisions and clauses](552.104.md) · 93 words
+- [48 C.F.R. § 552.105. Procedures for using alternates](552.105.md) · 10 words
+- [48 C.F.R. § 552.107-70. Solicitation provision and contract clause](552.107-70.md) · 94 words
+
+## Part 552. Solicitation Provisions and Contract Clauses, Subpart 552.2. Text of Provisions and Clauses
+
+- [48 C.F.R. § 552.200. Scope of subpart](552.200.md) · 29 words
+- [48 C.F.R. § 552.203-71. Restriction on Advertising](552.203-71.md) · 122 words
+- [48 C.F.R. § 552.204-9. Personal Identity Verification Requirements](552.204-9.md) · 101 words
+- [48 C.F.R. § 552.211-10. Commencement, Prosecution, and Completion of Work](552.211-10.md) · 131 words
+- [48 C.F.R. § 552.211-12. Liquidated Damages-Construction](552.211-12.md) · 194 words
+- [48 C.F.R. § 552.211-13. Time Extensions](552.211-13.md) · 228 words
+- [48 C.F.R. § 552.211-70. Substantial Completion](552.211-70.md) · 462 words
+- [48 C.F.R. § 552.211-72. Reference to Specifications in Drawings](552.211-72.md) · 91 words
+- [48 C.F.R. § 552.211-73. Marking](552.211-73.md) · 193 words
+- [48 C.F.R. § 552.211-75. Preservation, Packaging, and Packing](552.211-75.md) · 184 words
+- [48 C.F.R. § 552.211-76. Charges for Packaging, Packing, and Marking](552.211-76.md) · 125 words
+- [48 C.F.R. § 552.211-77. Packing List](552.211-77.md) · 192 words
+- [48 C.F.R. § 552.211-79. Acceptable Age of Supplies](552.211-79.md) · 164 words
+- [48 C.F.R. § 552.211-80. Age on Delivery](552.211-80.md) · 100 words
+- [48 C.F.R. § 552.211-81. Time of Shipment](552.211-81.md) · 121 words
+- [48 C.F.R. § 552.211-83. Availability for Inspection, Testing, and Shipment/Delivery](552.211-83.md) · 231 words
+- [48 C.F.R. § 552.211-85. Consistent Pack and Package Requirements](552.211-85.md) · 158 words
+- [48 C.F.R. § 552.211-86. Maximum Weight per Shipping Container](552.211-86.md) · 75 words
+- [48 C.F.R. § 552.211-87. Export Packing](552.211-87.md) · 134 words
+- [48 C.F.R. § 552.211-88. Vehicle Export Preparation](552.211-88.md) · 76 words
+- [48 C.F.R. § 552.211-89. Non-manufactured Wood Packaging Material for Export](552.211-89.md) · 391 words
+- [48 C.F.R. § 552.211-90. Small Parts](552.211-90.md) · 62 words
+- [48 C.F.R. § 552.211-91. Vehicle Decals, Stickers, and Data Plates](552.211-91.md) · 92 words
+- [48 C.F.R. § 552.211-92. Radio Frequency Identification (RFID) Using Passive Tags](552.211-92.md) · 79 words
+- [48 C.F.R. § 552.211-94. Time of Delivery](552.211-94.md) · 180 words
+- [48 C.F.R. § 552.212-4. Contract Terms and Conditions—Commercial Products and Commercial Services (FAR DEVIATION)](552.212-4.md) · 1,448 words
+- [48 C.F.R. § 552.212-71. Contract Terms and Conditions Applicable to GSA Acquisition of Commercial Products and Commercial Services](552.212-71.md) · 165 words
+- [48 C.F.R. § 552.212-72. Contract Terms and Conditions Required To Implement Statutes or Executive Orders Applicable to GSA Acquisition of Commercial Products and Commercial Services](552.212-72.md) · 187 words
+- [48 C.F.R. § 552.214-70. “All or None” Bids](552.214-70.md) · 122 words
+- [48 C.F.R. § 552.214-72. Bid Sample Requirements](552.214-72.md) · 212 words
+- [48 C.F.R. § 552.215-70. Examination of Records by GSA](552.215-70.md) · 232 words
+- [48 C.F.R. § 552.215-73. Notice](552.215-73.md) · 100 words
+- [48 C.F.R. § 552.216-71. Economic Price Adjustment—Special Order Program Contracts](552.216-71.md) · 827 words
+- [48 C.F.R. § 552.216-72. Placement of Orders](552.216-72.md) · 562 words
+- [48 C.F.R. § 552.216-73. Ordering Information](552.216-73.md) · 239 words
+- [48 C.F.R. § 552.216-75. Transactional Data Reporting](552.216-75.md) · 745 words
+- [48 C.F.R. § 552.217-70. Evaluation of Options](552.217-70.md) · 159 words
+- [48 C.F.R. § 552.217-71. Notice Regarding Option(s)](552.217-71.md) · 136 words
+- [48 C.F.R. § 552.219-18. Notification of Competition Limited to Eligible 8(a) Participants (DEVIATION FAR 52.219-18)](552.219-18.md) · 321 words
+- [48 C.F.R. § 552.219-70. Allocation of Orders—Partially Set-Aside Items](552.219-70.md) · 119 words
+- [48 C.F.R. § 552.219-74. Section 8(a) Direct Award](552.219-74.md) · 259 words
+- [48 C.F.R. § 552.223-70. Hazardous Substances](552.223-70.md) · 163 words
+- [48 C.F.R. § 552.223-71. Nonconforming Hazardous Materials](552.223-71.md) · 227 words
+- [48 C.F.R. § 552.223-72. Hazardous Material Information](552.223-72.md) · 85 words
+- [48 C.F.R. § 552.223-73. Preservation, Packaging, Packing, Marking and Labeling of Hazardous Materials (HAZMAT) For Shipments](552.223-73.md) · 343 words
+- [48 C.F.R. § 552.227-70. Government Rights (Unlimited)](552.227-70.md) · 123 words
+- [48 C.F.R. § 552.227-71. Drawings and Other Data To Become Property of Government](552.227-71.md) · 168 words
+- [48 C.F.R. § 552.228-5. Government as Additional Insured](552.228-5.md) · 83 words
+- [48 C.F.R. § 552.229-70. Federal, State, and Local Taxes](552.229-70.md) · 88 words
+- [48 C.F.R. § 552.229-71. Federal Excise Tax—DC Government](552.229-71.md) · 63 words
+- [48 C.F.R. § 552.232-5. Payments under Fixed-Price Construction Contracts](552.232-5.md) · 286 words
+- [48 C.F.R. § 552.232-23. Assignment of Claims](552.232-23.md) · 228 words
+- [48 C.F.R. § 552.232-25. Prompt Payment](552.232-25.md) · 2,748 words
+- [48 C.F.R. § 552.232-39. Unenforceability of Unauthorized Obligations](552.232-39.md) · 234 words
+- [48 C.F.R. § 552.232-72. Final Payment Under Building Services Contracts](552.232-72.md) · 101 words
+- [48 C.F.R. § 552.232-78. Commercial Supplier Agreements—Unenforceable Clauses](552.232-78.md) · 997 words
+- [48 C.F.R. § 552.236-6. Superintendence by the Contractor](552.236-6.md) · 261 words
+- [48 C.F.R. § 552.236-11. Use and Possession Prior to Completion](552.236-11.md) · 45 words
+- [48 C.F.R. § 552.236-15. Schedules for Construction Contracts](552.236-15.md) · 1,824 words
+- [48 C.F.R. § 552.236-21. Specifications and Drawings for Construction](552.236-21.md) · 388 words
+- [48 C.F.R. § 552.236-70. Authorities and Limitations](552.236-70.md) · 401 words
+- [48 C.F.R. § 552.236-71. Contractor Responsibilities](552.236-71.md) · 1,262 words
+- [48 C.F.R. § 552.236-72. Submittals](552.236-72.md) · 372 words
+- [48 C.F.R. § 552.236-73. Subcontracts](552.236-73.md) · 121 words
+- [48 C.F.R. § 552.236-74. Evaluation of Options](552.236-74.md) · 58 words
+- [48 C.F.R. § 552.236-75. Evaluation Exclusive of Options](552.236-75.md) · 51 words
+- [48 C.F.R. § 552.236-76. Basis of Award—Sealed Bidding Construction](552.236-76.md) · 134 words
+- [48 C.F.R. § 552.236-77. Government's Right to Exercise Options](552.236-77.md) · 90 words
+- [48 C.F.R. § 552.236-79. Construction-Manager-As-Constructor](552.236-79.md) · 1,904 words
+- [48 C.F.R. § 552.236-80. Accounting Records and Progress Payments](552.236-80.md) · 602 words
+- [48 C.F.R. § 552.237-71. Qualifications of Employees](552.237-71.md) · 168 words
+- [48 C.F.R. § 552.237-72. Prohibition Regarding “Quasi-Military Armed Forces.”](552.237-72.md) · 55 words
+- [48 C.F.R. § 552.237-73. Restriction on Disclosure of Information](552.237-73.md) · 205 words
+- [48 C.F.R. § 552.238-70. Cover Page for Worldwide Federal Supply Schedules](552.238-70.md) · 147 words
+- [48 C.F.R. § 552.238-71. Notice of Total Small Business Set-Aside](552.238-71.md) · 48 words
+- [48 C.F.R. § 552.238-72. Information Collection Requirements](552.238-72.md) · 50 words
+- [48 C.F.R. § 552.238-73. Identification of Electronic Office Equipment Providing Accessibility for Individuals with Disabilities](552.238-73.md) · 173 words
+- [48 C.F.R. § 552.238-74. Introduction of New Supplies and Services Special Item Number (SIN)](552.238-74.md) · 247 words
+- [48 C.F.R. § 552.238-75. Evaluation—Commercial Products and Commercial Services (Federal Supply Schedule)](552.238-75.md) · 229 words
+- [48 C.F.R. § 552.238-76. Use of Non-Government Employees to Review Offers](552.238-76.md) · 167 words
+- [48 C.F.R. § 552.238-77. Submission and Distribution of Authorized Federal Supply Schedule Price Lists](552.238-77.md) · 73 words
+- [48 C.F.R. § 552.238-78. Identification of Products That Have Environmental Attributes](552.238-78.md) · 730 words
+- [48 C.F.R. § 552.238-79. Cancellation](552.238-79.md) · 62 words
+- [48 C.F.R. § 552.238-80. Industrial Funding Fee and Sales Reporting](552.238-80.md) · 1,694 words
+- [48 C.F.R. § 552.238-81. Price Reductions](552.238-81.md) · 532 words
+- [48 C.F.R. § 552.238-82. Modifications (Federal Supply Schedules)](552.238-82.md) · 811 words
+- [48 C.F.R. § 552.238-83. Examination of Records by GSA (Federal Supply Schedules)](552.238-83.md) · 102 words
+- [48 C.F.R. § 552.238-84. Discounts for Prompt Payment](552.238-84.md) · 314 words
+- [48 C.F.R. § 552.238-85. Contractor's Billing Responsibilities](552.238-85.md) · 244 words
+- [48 C.F.R. § 552.238-86. Delivery Schedule](552.238-86.md) · 402 words
+- [48 C.F.R. § 552.238-87. Delivery Prices](552.238-87.md) · 392 words
+- [48 C.F.R. § 552.238-88. GSA Advantage!®](552.238-88.md) · 137 words
+- [48 C.F.R. § 552.238-89. Deliveries to the U.S. Postal Service](552.238-89.md) · 169 words
+- [48 C.F.R. § 552.238-90. Characteristics of Electric Current](552.238-90.md) · 50 words
+- [48 C.F.R. § 552.238-91. Marking and Documentation Requirements for Shipping](552.238-91.md) · 172 words
+- [48 C.F.R. § 552.238-92. Vendor Managed Inventory (VMI) Program](552.238-92.md) · 86 words
+- [48 C.F.R. § 552.238-93. Order Acknowledgement](552.238-93.md) · 61 words
+- [48 C.F.R. § 552.238-94. Accelerated Delivery Requirements](552.238-94.md) · 125 words
+- [48 C.F.R. § 552.238-95. Separate Charge for Performance Oriented Packaging (POP)](552.238-95.md) · 160 words
+- [48 C.F.R. § 552.238-96. Separate Charge for Delivery Within Consignee's Premises](552.238-96.md) · 386 words
+- [48 C.F.R. § 552.238-97. Parts and Service](552.238-97.md) · 204 words
+- [48 C.F.R. § 552.238-98. Clauses for Overseas Coverage](552.238-98.md) · 94 words
+- [48 C.F.R. § 552.238-99. Delivery Prices Overseas](552.238-99.md) · 110 words
+- [48 C.F.R. § 552.238-100. Transshipments](552.238-100.md) · 264 words
+- [48 C.F.R. § 552.238-101. Foreign Taxes and Duties](552.238-101.md) · 86 words
+- [48 C.F.R. § 552.238-102. English Language and U.S. Dollar Requirements](552.238-102.md) · 97 words
+- [48 C.F.R. § 552.238-103. Electronic Commerce](552.238-103.md) · 421 words
+- [48 C.F.R. § 552.238-104. Dissemination of Information by Contractor](552.238-104.md) · 69 words
+- [48 C.F.R. § 552.238-105. Deliveries Beyond the Contractual Period—Placing of Orders](552.238-105.md) · 126 words
+- [48 C.F.R. § 552.238-106. Interpretation of Contract Requirements](552.238-106.md) · 49 words
+- [48 C.F.R. § 552.238-107. Export Traffic Release (Supplies)](552.238-107.md) · 133 words
+- [48 C.F.R. § 552.238-108. Spare Parts Kit](552.238-108.md) · 166 words
+- [48 C.F.R. § 552.238-109. Authentication Supplies and Services](552.238-109.md) · 891 words
+- [48 C.F.R. § 552.238-110. Commercial Satellite Communication (COMSATCOM) Services](552.238-110.md) · 1,161 words
+- [48 C.F.R. § 552.238-111. Environmental Protection Agency Registration Requirement](552.238-111.md) · 251 words
+- [48 C.F.R. § 552.238-112. Definitions—Federal Supply Schedule Contracts](552.238-112.md) · 84 words
+- [48 C.F.R. § 552.238-113. Authorities Supporting Use of Federal Supply Schedule Contracts](552.238-113.md) · 783 words
+- [48 C.F.R. § 552.238-114. Use of Federal Supply Schedule Contracts by Eligible Non-Federal Entities](552.238-114.md) · 702 words
+- [48 C.F.R. § 552.238-115. Special Ordering Procedures for the Acquisition of Order-Level Materials](552.238-115.md) · 704 words
+- [48 C.F.R. § 552.238-116. Option to Extend the Term of the FSS Contract](552.238-116.md) · 68 words
+- [48 C.F.R. § 552.238-117. Price Adjustment—Failure to Provide Accurate Information](552.238-117.md) · 308 words
+- [48 C.F.R. § 552.238-118. Single-use Plastic (SUP) Free Packaging Identification](552.238-118.md) · 417 words
+- [48 C.F.R. § 552.238-119. Single-use Plastic (SUP) Free Packaging Availability](552.238-119.md) · 669 words
+- [48 C.F.R. § 552.238-120. Economic Price Adjustment—Federal Supply Schedule Contracts](552.238-120.md) · 540 words
+- [48 C.F.R. § 552.241-70. Availability of Funds for the Next Fiscal Year or Quarter](552.241-70.md) · 114 words
+- [48 C.F.R. § 552.241-71. Disputes (Utility Contracts)](552.241-71.md) · 62 words
+- [48 C.F.R. § 552.242-70. Status Report of Orders and Shipments](552.242-70.md) · 167 words
+- [48 C.F.R. § 552.243-71. Equitable Adjustments](552.243-71.md) · 1,767 words
+- [48 C.F.R. § 552.246-70. Source Inspection by Quality Approved Manufacturer](552.246-70.md) · 1,656 words
+- [48 C.F.R. § 552.246-71. Source Inspection by Government](552.246-71.md) · 1,021 words
+- [48 C.F.R. § 552.246-72. Final Inspection and Tests](552.246-72.md) · 84 words
+- [48 C.F.R. § 552.246-77. Additional Contract Warranty Provisions for Supplies of a Noncomplex Nature](552.246-77.md) · 133 words
+- [48 C.F.R. § 552.246-78. Inspection at Destination](552.246-78.md) · 33 words
+- [48 C.F.R. § 552.252-5. Authorized Deviations in Provisions](552.252-5.md) · 155 words
+- [48 C.F.R. § 552.252-6. Authorized Deviations in Clauses](552.252-6.md) · 159 words
+- [48 C.F.R. § 552.270-1. Instructions to Offerors—Acquisition of Leasehold Interests in Real Property](552.270-1.md) · 2,133 words
+- [48 C.F.R. § 552.270-2. Historic Preference](552.270-2.md) · 785 words
+- [48 C.F.R. § 552.270-3. Parties To Execute Lease](552.270-3.md) · 272 words
+- [48 C.F.R. § 552.270-4. Definitions](552.270-4.md) · 507 words
+- [48 C.F.R. § 552.270-5. Subletting and Assignment](552.270-5.md) · 97 words
+- [48 C.F.R. § 552.270-6. Maintenance of Building and Premises—Right of Entry](552.270-6.md) · 141 words
+- [48 C.F.R. § 552.270-7. Fire and Casualty Damage](552.270-7.md) · 149 words
+- [48 C.F.R. § 552.270-8. Compliance with Applicable Law](552.270-8.md) · 122 words
+- [48 C.F.R. § 552.270-9. Inspection—Right of Entry](552.270-9.md) · 293 words
+- [48 C.F.R. § 552.270-10. Failure in Performance](552.270-10.md) · 211 words
+- [48 C.F.R. § 552.270-11. Successors Bound](552.270-11.md) · 36 words
+- [48 C.F.R. § 552.270-12. Alterations](552.270-12.md) · 147 words
+- [48 C.F.R. § 552.270-13. Proposals for Adjustment](552.270-13.md) · 255 words
+- [48 C.F.R. § 552.270-14. Changes](552.270-14.md) · 258 words
+- [48 C.F.R. § 552.270-15. Liquidated Damages](552.270-15.md) · 110 words
+- [48 C.F.R. § 552.270-16. Adjustment for Vacant Premises](552.270-16.md) · 193 words
+- [48 C.F.R. § 552.270-17. Delivery and Condition](552.270-17.md) · 90 words
+- [48 C.F.R. § 552.270-18. Default in Delivery—Time Extensions](552.270-18.md) · 404 words
+- [48 C.F.R. § 552.270-19. Progressive Occupancy](552.270-19.md) · 195 words
+- [48 C.F.R. § 552.270-20. Payment](552.270-20.md) · 175 words
+- [48 C.F.R. § 552.270-21. Effect of Acceptance and Occupancy](552.270-21.md) · 64 words
+- [48 C.F.R. § 552.270-22. Default by Lessor During the Term](552.270-22.md) · 167 words
+- [48 C.F.R. § 552.270-23. Subordination, Nondisturbance and Attornment](552.270-23.md) · 562 words
+- [48 C.F.R. § 552.270-24. Statement of Lease](552.270-24.md) · 238 words
+- [48 C.F.R. § 552.270-25. Substitution of Tenant Agency](552.270-25.md) · 46 words
+- [48 C.F.R. § 552.270-26. No Waiver](552.270-26.md) · 76 words
+- [48 C.F.R. § 552.270-27. Integrated Agreement](552.270-27.md) · 46 words
+- [48 C.F.R. § 552.270-28. Mutuality of Obligation](552.270-28.md) · 104 words
+- [48 C.F.R. § 552.270-29. Acceptance of Space](552.270-29.md) · 92 words
+- [48 C.F.R. § 552.270-30. Price Adjustment for Illegal or Improper Activity](552.270-30.md) · 289 words
+- [48 C.F.R. § 552.270-31. Prompt Payment](552.270-31.md) · 899 words
+- [48 C.F.R. § 552.270-32. Covenant Against Contingent Fees](552.270-32.md) · 294 words
+- [48 C.F.R. § 552.270-33. Foreign Ownership and Financing Representation for High-Security Leased Space](552.270-33.md) · 967 words
+- [48 C.F.R. § 552.270-34. Access Limitations for High-Security Leased Space](552.270-34.md) · 134 words
+- [48 C.F.R. § 552.270-35. System for Award Management—Leasing](552.270-35.md) · 604 words

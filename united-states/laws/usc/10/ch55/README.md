@@ -1,0 +1,101 @@
+# 10 U.S.C. Chapter 55. Medical and Dental Care
+
+[Title 10. Armed Forces](../README.md). Code id: `us/usc/10`. 95 sections in force, 55,300 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Part II. Personnel, Chapter 55. Medical and Dental Care
+
+- [10 U.S.C. § 1071. Purpose of this chapter](1071.md) · 41 words
+- [10 U.S.C. § 1072. Definitions](1072.md) · 1,222 words
+- [10 U.S.C. § 1073. Administration of this chapter](1073.md) · 223 words
+- [10 U.S.C. § 1073a. Contracts for health care: best value contracting](1073a.md) · 119 words
+- [10 U.S.C. § 1073b. Recurring reports and publication of certain data](1073b.md) · 292 words
+- [10 U.S.C. § 1073c. Administration of Defense Health Agency and military medical treatment facilities](1073c.md) · 1,715 words
+- [10 U.S.C. § 1073d. Military medical treatment facilities](1073d.md) · 1,585 words
+- [10 U.S.C. § 1073e. Protection of armed forces from infectious diseases](1073e.md) · 256 words
+- [10 U.S.C. § 1073f. Health care fraud and abuse prevention program](1073f.md) · 342 words
+- [10 U.S.C. § 1074. Medical and dental care for members and certain former members](1074.md) · 1,036 words
+- [10 U.S.C. § 1074a. Medical and dental care: members on duty other than active duty for a period of more than 30 days](1074a.md) · 934 words
+- [10 U.S.C. § 1074b. Medical and dental care: Academy cadets and midshipmen; members of, and designated applicants for membership in, Senior ROTC](1074b.md) · 324 words
+- [10 U.S.C. § 1074c. Medical care: authority to provide a wig](1074c.md) · 41 words
+- [10 U.S.C. § 1074d. Certain primary and preventive health care services](1074d.md) · 240 words
+- [10 U.S.C. § 1074e. Medical care: certain Reserves who served in Southwest Asia during the Persian Gulf Conflict](1074e.md) · 291 words
+- [10 U.S.C. § 1074f. Medical tracking system for members deployed overseas](1074f.md) · 1,136 words
+- [10 U.S.C. § 1074g. Pharmacy benefits program](1074g.md) · 2,768 words
+- [10 U.S.C. § 1074h. Medical and dental care: medal of honor recipients; dependents](1074h.md) · 183 words
+- [10 U.S.C. § 1074i. Reimbursement for certain travel expenses](1074i.md) · 350 words
+- [10 U.S.C. § 1074j. Sub-acute care program](1074j.md) · 329 words
+- [10 U.S.C. § 1074k. Long-term care insurance](1074k.md) · 27 words
+- [10 U.S.C. § 1074l. Notification to Congress of hospitalization of combat wounded members](1074l.md) · 153 words
+- [10 U.S.C. § 1074m. Mental health assessments for members of the armed forces deployed in support of a contingency operation](1074m.md) · 991 words
+- [10 U.S.C. § 1074n. Annual mental health assessments for members of the armed forces](1074n.md) · 301 words
+- [10 U.S.C. § 1074o. Provision of hyperbaric oxygen therapy for certain members](1074o.md) · 72 words
+- [10 U.S.C. § 1075. TRICARE Select](1075.md) · 1,834 words
+- [10 U.S.C. § 1075a. TRICARE Prime: cost sharing](1075a.md) · 788 words
+- [10 U.S.C. § 1076. Medical and dental care for dependents: general rule](1076.md) · 1,091 words
+- [10 U.S.C. § 1076a. TRICARE dental program](1076a.md) · 2,027 words
+- [10 U.S.C. § 1076c. Dental insurance plan: certain retirees and their surviving spouses and other dependents](1076c.md) · 1,061 words
+- [10 U.S.C. § 1076d. TRICARE program: TRICARE Reserve Select coverage for members of the Selected Reserve](1076d.md) · 694 words
+- [10 U.S.C. § 1076e. TRICARE program: TRICARE Retired Reserve coverage for certain members of the Retired Reserve who are qualified for a non-regular retirement but are not yet age 60](1076e.md) · 585 words
+- [10 U.S.C. § 1076f. TRICARE program: extension of coverage for certain members of the National Guard and dependents during certain disaster response duty](1076f.md) · 338 words
+- [10 U.S.C. § 1077. Medical care for dependents: authorized care in facilities of uniformed services](1077.md) · 1,618 words
+- [10 U.S.C. § 1077a. Access to military medical treatment facilities and other facilities](1077a.md) · 403 words
+- [10 U.S.C. § 1078. Medical and dental care for dependents: charges](1078.md) · 140 words
+- [10 U.S.C. § 1078a. Continued health benefits coverage](1078a.md) · 2,038 words
+- [10 U.S.C. § 1078b. Provision of food to certain members and dependents not receiving inpatient care in military medical treatment facilities](1078b.md) · 217 words
+- [10 U.S.C. § 1079. Contracts for medical care for spouses and children: plans](1079.md) · 5,201 words
+- [10 U.S.C. § 1079a. TRICARE program: treatment of refunds and other amounts collected](1079a.md) · 35 words
+- [10 U.S.C. § 1079b. Procedures for charging fees for care provided to civilians; retention and use of fees collected](1079b.md) · 449 words
+- [10 U.S.C. § 1079c. Provisional coverage for emerging services and supplies](1079c.md) · 366 words
+- [10 U.S.C. § 1080. Contracts for medical care for spouses and children: election of facilities](1080.md) · 311 words
+- [10 U.S.C. § 1081. Contracts for medical care for spouses and children: review and adjustment of payments](1081.md) · 41 words
+- [10 U.S.C. § 1082. Contracts for health care: advisory committees](1082.md) · 107 words
+- [10 U.S.C. § 1083. Contracts for medical care for spouses and children: additional hospitalization](1083.md) · 79 words
+- [10 U.S.C. § 1084. Determinations of dependency](1084.md) · 53 words
+- [10 U.S.C. § 1085. Medical and dental care from another executive department: reimbursement](1085.md) · 72 words
+- [10 U.S.C. § 1086. Contracts for health benefits for certain members, former members, and their dependents](1086.md) · 1,532 words
+- [10 U.S.C. § 1086a. Certain former spouses: extension of period of eligibility for health benefits](1086a.md) · 529 words
+- [10 U.S.C. § 1086b. Prohibition against requiring retired members to receive health care solely through the Department of Defense](1086b.md) · 51 words
+- [10 U.S.C. § 1087. Programing facilities for certain members, former members, and their dependents in construction projects of the uniformed services](1087.md) · 301 words
+- [10 U.S.C. § 1088. Air evacuation patients: furnished subsistence](1088.md) · 46 words
+- [10 U.S.C. § 1089. Defense of certain suits arising out of medical malpractice](1089.md) · 889 words
+- [10 U.S.C. § 1090. Identifying and treating drug and alcohol dependence](1090.md) · 59 words
+- [10 U.S.C. § 1090a. Identifying and treating eating disorders](1090a.md) · 153 words
+- [10 U.S.C. § 1090b. Commanding officer and supervisor referrals of members for mental health evaluations](1090b.md) · 1,045 words
+- [10 U.S.C. § 1091. Personal services contracts](1091.md) · 437 words
+- [10 U.S.C. § 1091a. Identification in patient medical records of affiliation of certain non-Department of Defense health care providers](1091a.md) · 125 words
+- [10 U.S.C. § 1092. Studies and demonstration projects relating to delivery of health and medical care](1092.md) · 707 words
+- [10 U.S.C. § 1092a. Persons entering the armed forces: baseline health data](1092a.md) · 93 words
+- [10 U.S.C. § 1093. Performance of abortions: restrictions](1093.md) · 113 words
+- [10 U.S.C. § 1094. Licensure requirement for health-care professionals](1094.md) · 884 words
+- [10 U.S.C. § 1094a. Continuing medical education requirements: system for monitoring physician compliance](1094a.md) · 43 words
+- [10 U.S.C. § 1095. Health care services incurred on behalf of covered beneficiaries: collection from third-party payers](1095.md) · 1,078 words
+- [10 U.S.C. § 1095a. Medical care: members held as captives and their dependents](1095a.md) · 159 words
+- [10 U.S.C. § 1095b. TRICARE program: contractor payment of certain claims](1095b.md) · 174 words
+- [10 U.S.C. § 1095c. TRICARE program: facilitation of processing of claims](1095c.md) · 563 words
+- [10 U.S.C. § 1095d. TRICARE program: waiver of certain deductibles](1095d.md) · 110 words
+- [10 U.S.C. § 1095e. TRICARE program: beneficiary counseling and assistance coordinators](1095e.md) · 168 words
+- [10 U.S.C. § 1095f. TRICARE program: referrals and preauthorizations under TRICARE Prime](1095f.md) · 278 words
+- [10 U.S.C. § 1095g. TRICARE program: waiver of recoupment of erroneous payments caused by administrative error](1095g.md) · 209 words
+- [10 U.S.C. § 1096. Military-civilian health services partnership program; medical surge program](1096.md) · 1,087 words
+- [10 U.S.C. § 1097. Contracts for medical care for retirees, dependents, and survivors: alternative delivery of health care](1097.md) · 625 words
+- [10 U.S.C. § 1097a. TRICARE Prime: automatic enrollments](1097a.md) · 435 words
+- [10 U.S.C. § 1097b. TRICARE program: financial management](1097b.md) · 451 words
+- [10 U.S.C. § 1097c. TRICARE program: relationship with employer-sponsored group health plans](1097c.md) · 605 words
+- [10 U.S.C. § 1097d. TRICARE program: notice of change to benefits](1097d.md) · 210 words
+- [10 U.S.C. § 1098. Incentives for participation in cost-effective health care plans](1098.md) · 258 words
+- [10 U.S.C. § 1099. Health care enrollment system and payment options](1099.md) · 327 words
+- [10 U.S.C. § 1100. Defense Health Program Account](1100.md) · 166 words
+- [10 U.S.C. § 1101. Resource allocation methods: capitation or diagnosis-related groups](1101.md) · 207 words
+- [10 U.S.C. § 1102. Confidentiality of medical quality assurance records: qualified immunity for participants](1102.md) · 1,227 words
+- [10 U.S.C. § 1103. Contracts for medical and dental care: State and local preemption](1103.md) · 227 words
+- [10 U.S.C. § 1104. Sharing of health-care resources with the Department of Veterans Affairs](1104.md) · 207 words
+- [10 U.S.C. § 1104a. Shared medical facilities with Department of Veterans Affairs](1104a.md) · 571 words
+- [10 U.S.C. § 1105. Specialized treatment facility program](1105.md) · 502 words
+- [10 U.S.C. § 1106. Submittal of claims: standard form; time limits](1106.md) · 112 words
+- [10 U.S.C. § 1107. Notice of use of an investigational new drug or a drug unapproved for its applied use](1107.md) · 774 words
+- [10 U.S.C. § 1107a. Emergency use products](1107a.md) · 416 words
+- [10 U.S.C. § 1108. Health care coverage through Federal Employees Health Benefits program: demonstration project](1108.md) · 1,245 words
+- [10 U.S.C. § 1109. Organ and tissue donor program](1109.md) · 244 words
+- [10 U.S.C. § 1110. System for tracking and recording vaccine information; anthrax vaccine immunization program](1110.md) · 634 words
+- [10 U.S.C. § 1110a. Notification of certain individuals regarding options for enrollment under Medicare part B](1110a.md) · 181 words
+- [10 U.S.C. § 1110b. TRICARE program: extension of dependent coverage](1110b.md) · 324 words

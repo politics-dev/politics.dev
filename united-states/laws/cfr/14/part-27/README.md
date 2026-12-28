@@ -1,0 +1,276 @@
+# 14 C.F.R. Part 27. Airworthiness Standards: Normal Category Rotorcraft
+
+[Title 14. Aeronautics and Space](../README.md). Code id: `us/cfr/14`. 252 sections, 41,865 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 27. Airworthiness Standards: Normal Category Rotorcraft, Subpart A. General
+
+- [14 C.F.R. § 27.1. Applicability](27.1.md) · 81 words
+- [14 C.F.R. § 27.2. Special retroactive requirements](27.2.md) · 325 words
+
+## Part 27. Airworthiness Standards: Normal Category Rotorcraft, Subpart B. Flight
+
+- [14 C.F.R. § 27.21. Proof of compliance](27.21.md) · 85 words
+- [14 C.F.R. § 27.25. Weight limits](27.25.md) · 488 words
+- [14 C.F.R. § 27.27. Center of gravity limits](27.27.md) · 64 words
+- [14 C.F.R. § 27.29. Empty weight and corresponding center of gravity](27.29.md) · 97 words
+- [14 C.F.R. § 27.31. Removable ballast](27.31.md) · 15 words
+- [14 C.F.R. § 27.33. Main rotor speed and pitch limits](27.33.md) · 457 words
+- [14 C.F.R. § 27.45. General](27.45.md) · 210 words
+- [14 C.F.R. § 27.49. Performance at minimum operating speed](27.49.md) · 169 words
+- [14 C.F.R. § 27.51. Takeoff](27.51.md) · 125 words
+- [14 C.F.R. § 27.65. Climb: all engines operating](27.65.md) · 216 words
+- [14 C.F.R. § 27.67. Climb: one engine inoperative](27.67.md) · 81 words
+- [14 C.F.R. § 27.71. Autorotation performance](27.71.md) · 50 words
+- [14 C.F.R. § 27.75. Landing](27.75.md) · 113 words
+- [14 C.F.R. § 27.87. Height-velocity envelope](27.87.md) · 212 words
+- [14 C.F.R. § 27.141. General](27.141.md) · 227 words
+- [14 C.F.R. § 27.143. Controllability and maneuverability](27.143.md) · 462 words
+- [14 C.F.R. § 27.151. Flight controls](27.151.md) · 35 words
+- [14 C.F.R. § 27.161. Trim control](27.161.md) · 35 words
+- [14 C.F.R. § 27.171. Stability: general](27.171.md) · 43 words
+- [14 C.F.R. § 27.173. Static longitudinal stability](27.173.md) · 142 words
+- [14 C.F.R. § 27.175. Demonstration of static longitudinal stability](27.175.md) · 286 words
+- [14 C.F.R. § 27.177. Static directional stability](27.177.md) · 199 words
+- [14 C.F.R. § 27.231. General](27.231.md) · 21 words
+- [14 C.F.R. § 27.235. Taxiing condition](27.235.md) · 29 words
+- [14 C.F.R. § 27.239. Spray characteristics](27.239.md) · 33 words
+- [14 C.F.R. § 27.241. Ground resonance](27.241.md) · 16 words
+- [14 C.F.R. § 27.251. Vibration](27.251.md) · 18 words
+
+## Part 27. Airworthiness Standards: Normal Category Rotorcraft, Subpart C. Strength Requirements
+
+- [14 C.F.R. § 27.301. Loads](27.301.md) · 99 words
+- [14 C.F.R. § 27.303. Factor of safety](27.303.md) · 31 words
+- [14 C.F.R. § 27.305. Strength and deformation](27.305.md) · 71 words
+- [14 C.F.R. § 27.307. Proof of structure](27.307.md) · 132 words
+- [14 C.F.R. § 27.309. Design limitations](27.309.md) · 104 words
+- [14 C.F.R. § 27.321. General](27.321.md) · 84 words
+- [14 C.F.R. § 27.337. Limit maneuvering load factor](27.337.md) · 87 words
+- [14 C.F.R. § 27.339. Resultant limit maneuvering loads](27.339.md) · 165 words
+- [14 C.F.R. § 27.341. Gust loads](27.341.md) · 25 words
+- [14 C.F.R. § 27.351. Yawing conditions](27.351.md) · 233 words
+- [14 C.F.R. § 27.361. Engine torque](27.361.md) · 104 words
+- [14 C.F.R. § 27.391. General](27.391.md) · 30 words
+- [14 C.F.R. § 27.395. Control system](27.395.md) · 275 words
+- [14 C.F.R. § 27.397. Limit pilot forces and torques](27.397.md) · 110 words
+- [14 C.F.R. § 27.399. Dual control system](27.399.md) · 37 words
+- [14 C.F.R. § 27.411. Ground clearance: tail rotor guard](27.411.md) · 60 words
+- [14 C.F.R. § 27.427. Unsymmetrical loads](27.427.md) · 194 words
+- [14 C.F.R. § 27.471. General](27.471.md) · 104 words
+- [14 C.F.R. § 27.473. Ground loading conditions and assumptions](27.473.md) · 80 words
+- [14 C.F.R. § 27.475. Tires and shock absorbers](27.475.md) · 30 words
+- [14 C.F.R. § 27.477. Landing gear arrangement](27.477.md) · 26 words
+- [14 C.F.R. § 27.479. Level landing conditions](27.479.md) · 192 words
+- [14 C.F.R. § 27.481. Tail-down landing conditions](27.481.md) · 35 words
+- [14 C.F.R. § 27.483. One-wheel landing conditions](27.483.md) · 56 words
+- [14 C.F.R. § 27.485. Lateral drift landing conditions](27.485.md) · 172 words
+- [14 C.F.R. § 27.493. Braked roll conditions](27.493.md) · 95 words
+- [14 C.F.R. § 27.497. Ground loading conditions: landing gear with tail wheels](27.497.md) · 717 words
+- [14 C.F.R. § 27.501. Ground loading conditions: landing gear with skids](27.501.md) · 624 words
+- [14 C.F.R. § 27.505. Ski landing conditions](27.505.md) · 146 words
+- [14 C.F.R. § 27.521. Float landing conditions](27.521.md) · 169 words
+- [14 C.F.R. § 27.547. Main rotor structure](27.547.md) · 199 words
+- [14 C.F.R. § 27.549. Fuselage, landing gear, and rotor pylon structures](27.549.md) · 125 words
+- [14 C.F.R. § 27.561. General](27.561.md) · 261 words
+- [14 C.F.R. § 27.562. Emergency landing dynamic conditions](27.562.md) · 655 words
+- [14 C.F.R. § 27.563. Structural ditching provisions](27.563.md) · 406 words
+- [14 C.F.R. § 27.571. Fatigue evaluation of flight structure](27.571.md) · 436 words
+- [14 C.F.R. § 27.573. Damage Tolerance and Fatigue Evaluation of Composite Rotorcraft Structures](27.573.md) · 924 words
+
+## Part 27. Airworthiness Standards: Normal Category Rotorcraft, Subpart D. Design and Construction
+
+- [14 C.F.R. § 27.601. Design](27.601.md) · 34 words
+- [14 C.F.R. § 27.602. Critical parts](27.602.md) · 95 words
+- [14 C.F.R. § 27.603. Materials](27.603.md) · 64 words
+- [14 C.F.R. § 27.605. Fabrication methods](27.605.md) · 53 words
+- [14 C.F.R. § 27.607. Fasteners](27.607.md) · 74 words
+- [14 C.F.R. § 27.609. Protection of structure](27.609.md) · 50 words
+- [14 C.F.R. § 27.610. Lightning and static electricity protection](27.610.md) · 169 words
+- [14 C.F.R. § 27.611. Inspection provisions](27.611.md) · 27 words
+- [14 C.F.R. § 27.613. Material strength properties and design values](27.613.md) · 270 words
+- [14 C.F.R. § 27.619. Special factors](27.619.md) · 120 words
+- [14 C.F.R. § 27.621. Casting factors](27.621.md) · 470 words
+- [14 C.F.R. § 27.623. Bearing factors](27.623.md) · 59 words
+- [14 C.F.R. § 27.625. Fitting factors](27.625.md) · 192 words
+- [14 C.F.R. § 27.629. Flutter](27.629.md) · 18 words
+- [14 C.F.R. § 27.653. Pressure venting and drainage of rotor blades](27.653.md) · 67 words
+- [14 C.F.R. § 27.659. Mass balance](27.659.md) · 41 words
+- [14 C.F.R. § 27.661. Rotor blade clearance](27.661.md) · 30 words
+- [14 C.F.R. § 27.663. Ground resonance prevention means](27.663.md) · 74 words
+- [14 C.F.R. § 27.671. General](27.671.md) · 51 words
+- [14 C.F.R. § 27.672. Stability augmentation, automatic, and power-operated systems](27.672.md) · 246 words
+- [14 C.F.R. § 27.673. Primary flight control](27.673.md) · 22 words
+- [14 C.F.R. § 27.674. Interconnected controls](27.674.md) · 26 words
+- [14 C.F.R. § 27.675. Stops](27.675.md) · 120 words
+- [14 C.F.R. § 27.679. Control system locks](27.679.md) · 44 words
+- [14 C.F.R. § 27.681. Limit load static tests](27.681.md) · 75 words
+- [14 C.F.R. § 27.683. Operation tests](27.683.md) · 44 words
+- [14 C.F.R. § 27.685. Control system details](27.685.md) · 431 words
+- [14 C.F.R. § 27.687. Spring devices](27.687.md) · 34 words
+- [14 C.F.R. § 27.691. Autorotation control mechanism](27.691.md) · 16 words
+- [14 C.F.R. § 27.695. Power boost and power-operated control system](27.695.md) · 108 words
+- [14 C.F.R. § 27.723. Shock absorption tests](27.723.md) · 51 words
+- [14 C.F.R. § 27.725. Limit drop test](27.725.md) · 428 words
+- [14 C.F.R. § 27.727. Reserve energy absorption drop test](27.727.md) · 103 words
+- [14 C.F.R. § 27.729. Retracting mechanism](27.729.md) · 278 words
+- [14 C.F.R. § 27.731. Wheels](27.731.md) · 65 words
+- [14 C.F.R. § 27.733. Tires](27.733.md) · 109 words
+- [14 C.F.R. § 27.735. Brakes](27.735.md) · 55 words
+- [14 C.F.R. § 27.737. Skis](27.737.md) · 26 words
+- [14 C.F.R. § 27.751. Main float buoyancy](27.751.md) · 71 words
+- [14 C.F.R. § 27.753. Main float design](27.753.md) · 86 words
+- [14 C.F.R. § 27.755. Hulls](27.755.md) · 67 words
+- [14 C.F.R. § 27.771. Pilot compartment](27.771.md) · 60 words
+- [14 C.F.R. § 27.773. Pilot compartment view](27.773.md) · 315 words
+- [14 C.F.R. § 27.775. Windshields and windows](27.775.md) · 15 words
+- [14 C.F.R. § 27.777. Cockpit controls](27.777.md) · 59 words
+- [14 C.F.R. § 27.779. Motion and effect of cockpit controls](27.779.md) · 106 words
+- [14 C.F.R. § 27.783. Doors](27.783.md) · 62 words
+- [14 C.F.R. § 27.785. Seats, berths, litters, safety belts, and harnesses](27.785.md) · 812 words
+- [14 C.F.R. § 27.787. Cargo and baggage compartments](27.787.md) · 189 words
+- [14 C.F.R. § 27.801. Ditching](27.801.md) · 267 words
+- [14 C.F.R. § 27.805. Flight crew emergency exits](27.805.md) · 99 words
+- [14 C.F.R. § 27.807. Emergency exits](27.807.md) · 249 words
+- [14 C.F.R. § 27.831. Ventilation](27.831.md) · 65 words
+- [14 C.F.R. § 27.833. Heaters](27.833.md) · 6 words
+- [14 C.F.R. § 27.853. Compartment interiors](27.853.md) · 126 words
+- [14 C.F.R. § 27.855. Cargo and baggage compartments](27.855.md) · 97 words
+- [14 C.F.R. § 27.859. Heating systems](27.859.md) · 827 words
+- [14 C.F.R. § 27.861. Fire protection of structure, controls, and other parts](27.861.md) · 46 words
+- [14 C.F.R. § 27.863. Flammable fluid fire protection](27.863.md) · 201 words
+- [14 C.F.R. § 27.865. External loads](27.865.md) · 821 words
+- [14 C.F.R. § 27.871. Leveling marks](27.871.md) · 12 words
+- [14 C.F.R. § 27.873. Ballast provisions](27.873.md) · 15 words
+
+## Part 27. Airworthiness Standards: Normal Category Rotorcraft, Subpart E. Powerplant
+
+- [14 C.F.R. § 27.901. Installation](27.901.md) · 212 words
+- [14 C.F.R. § 27.903. Engines](27.903.md) · 302 words
+- [14 C.F.R. § 27.907. Engine vibration](27.907.md) · 70 words
+- [14 C.F.R. § 27.917. Design](27.917.md) · 154 words
+- [14 C.F.R. § 27.921. Rotor brake](27.921.md) · 42 words
+- [14 C.F.R. § 27.923. Rotor drive system and control mechanism tests](27.923.md) · 993 words
+- [14 C.F.R. § 27.927. Additional tests](27.927.md) · 297 words
+- [14 C.F.R. § 27.931. Shafting critical speed](27.931.md) · 114 words
+- [14 C.F.R. § 27.935. Shafting joints](27.935.md) · 20 words
+- [14 C.F.R. § 27.939. Turbine engine operating characteristics](27.939.md) · 100 words
+- [14 C.F.R. § 27.951. General](27.951.md) · 127 words
+- [14 C.F.R. § 27.952. Fuel system crash resistance](27.952.md) · 955 words
+- [14 C.F.R. § 27.953. Fuel system independence](27.953.md) · 175 words
+- [14 C.F.R. § 27.954. Fuel system lightning protection](27.954.md) · 53 words
+- [14 C.F.R. § 27.955. Fuel flow](27.955.md) · 386 words
+- [14 C.F.R. § 27.959. Unusable fuel supply](27.959.md) · 42 words
+- [14 C.F.R. § 27.961. Fuel system hot weather operation](27.961.md) · 53 words
+- [14 C.F.R. § 27.963. Fuel tanks: general](27.963.md) · 342 words
+- [14 C.F.R. § 27.965. Fuel tank tests](27.965.md) · 564 words
+- [14 C.F.R. § 27.967. Fuel tank installation](27.967.md) · 241 words
+- [14 C.F.R. § 27.969. Fuel tank expansion space](27.969.md) · 48 words
+- [14 C.F.R. § 27.971. Fuel tank sump](27.971.md) · 124 words
+- [14 C.F.R. § 27.973. Fuel tank filler connection](27.973.md) · 123 words
+- [14 C.F.R. § 27.975. Fuel tank vents](27.975.md) · 70 words
+- [14 C.F.R. § 27.977. Fuel tank outlet](27.977.md) · 106 words
+- [14 C.F.R. § 27.991. Fuel pumps](27.991.md) · 48 words
+- [14 C.F.R. § 27.993. Fuel system lines and fittings](27.993.md) · 100 words
+- [14 C.F.R. § 27.995. Fuel valves](27.995.md) · 64 words
+- [14 C.F.R. § 27.997. Fuel strainer or filter](27.997.md) · 179 words
+- [14 C.F.R. § 27.999. Fuel system drains](27.999.md) · 109 words
+- [14 C.F.R. § 27.1011. Engines: General](27.1011.md) · 136 words
+- [14 C.F.R. § 27.1013. Oil tanks](27.1013.md) · 121 words
+- [14 C.F.R. § 27.1015. Oil tank tests](27.1015.md) · 58 words
+- [14 C.F.R. § 27.1017. Oil lines and fittings](27.1017.md) · 67 words
+- [14 C.F.R. § 27.1019. Oil strainer or filter](27.1019.md) · 274 words
+- [14 C.F.R. § 27.1021. Oil system drains](27.1021.md) · 35 words
+- [14 C.F.R. § 27.1027. Transmissions and gearboxes: General](27.1027.md) · 284 words
+- [14 C.F.R. § 27.1041. General](27.1041.md) · 92 words
+- [14 C.F.R. § 27.1043. Cooling tests](27.1043.md) · 331 words
+- [14 C.F.R. § 27.1045. Cooling test procedures](27.1045.md) · 227 words
+- [14 C.F.R. § 27.1091. Air induction](27.1091.md) · 137 words
+- [14 C.F.R. § 27.1093. Induction system icing protection](27.1093.md) · 450 words
+- [14 C.F.R. § 27.1121. General](27.1121.md) · 172 words
+- [14 C.F.R. § 27.1123. Exhaust piping](27.1123.md) · 60 words
+- [14 C.F.R. § 27.1141. Powerplant controls: general](27.1141.md) · 151 words
+- [14 C.F.R. § 27.1143. Engine controls](27.1143.md) · 155 words
+- [14 C.F.R. § 27.1145. Ignition switches](27.1145.md) · 55 words
+- [14 C.F.R. § 27.1147. Mixture controls](27.1147.md) · 33 words
+- [14 C.F.R. § 27.1151. Rotor brake controls](27.1151.md) · 33 words
+- [14 C.F.R. § 27.1163. Powerplant accessories](27.1163.md) · 80 words
+- [14 C.F.R. § 27.1183. Lines, fittings, and components](27.1183.md) · 175 words
+- [14 C.F.R. § 27.1185. Flammable fluids](27.1185.md) · 157 words
+- [14 C.F.R. § 27.1187. Ventilation and drainage](27.1187.md) · 49 words
+- [14 C.F.R. § 27.1189. Shutoff means](27.1189.md) · 135 words
+- [14 C.F.R. § 27.1191. Firewalls](27.1191.md) · 174 words
+- [14 C.F.R. § 27.1193. Cowling and engine compartment covering](27.1193.md) · 162 words
+- [14 C.F.R. § 27.1194. Other surfaces](27.1194.md) · 30 words
+- [14 C.F.R. § 27.1195. Fire detector systems](27.1195.md) · 37 words
+
+## Part 27. Airworthiness Standards: Normal Category Rotorcraft, Subpart F. Equipment
+
+- [14 C.F.R. § 27.1301. Function and installation](27.1301.md) · 52 words
+- [14 C.F.R. § 27.1303. Flight and navigation instruments](27.1303.md) · 21 words
+- [14 C.F.R. § 27.1305. Powerplant instruments](27.1305.md) · 629 words
+- [14 C.F.R. § 27.1307. Miscellaneous equipment](27.1307.md) · 48 words
+- [14 C.F.R. § 27.1309. Equipment, systems, and installations](27.1309.md) · 304 words
+- [14 C.F.R. § 27.1316. Electrical and electronic system lightning protection](27.1316.md) · 135 words
+- [14 C.F.R. § 27.1317. High-intensity Radiated Fields (HIRF) Protection](27.1317.md) · 405 words
+- [14 C.F.R. § 27.1321. Arrangement and visibility](27.1321.md) · 80 words
+- [14 C.F.R. § 27.1322. Warning, caution, and advisory lights](27.1322.md) · 95 words
+- [14 C.F.R. § 27.1323. Airspeed indicating system](27.1323.md) · 103 words
+- [14 C.F.R. § 27.1325. Static pressure systems](27.1325.md) · 240 words
+- [14 C.F.R. § 27.1327. Magnetic direction indicator](27.1327.md) · 128 words
+- [14 C.F.R. § 27.1329. Automatic pilot and flight guidance system](27.1329.md) · 289 words
+- [14 C.F.R. § 27.1337. Powerplant instruments](27.1337.md) · 357 words
+- [14 C.F.R. § 27.1351. General](27.1351.md) · 431 words
+- [14 C.F.R. § 27.1353. Energy storage systems](27.1353.md) · 164 words
+- [14 C.F.R. § 27.1357. Circuit protective devices](27.1357.md) · 181 words
+- [14 C.F.R. § 27.1361. Master switch](27.1361.md) · 95 words
+- [14 C.F.R. § 27.1365. Electric cables](27.1365.md) · 68 words
+- [14 C.F.R. § 27.1367. Switches](27.1367.md) · 26 words
+- [14 C.F.R. § 27.1381. Instrument lights](27.1381.md) · 45 words
+- [14 C.F.R. § 27.1383. Landing lights](27.1383.md) · 81 words
+- [14 C.F.R. § 27.1385. Position light system installation](27.1385.md) · 167 words
+- [14 C.F.R. § 27.1387. Position light system dihedral angles](27.1387.md) · 247 words
+- [14 C.F.R. § 27.1389. Position light distribution and intensities](27.1389.md) · 338 words
+- [14 C.F.R. § 27.1391. Minimum intensities in the horizontal plane of forward and rear position lights](27.1391.md) · 78 words
+- [14 C.F.R. § 27.1393. Minimum intensities in any vertical plane of forward and rear position lights](27.1393.md) · 86 words
+- [14 C.F.R. § 27.1395. Maximum intensities in overlapping beams of forward and rear position lights](27.1395.md) · 174 words
+- [14 C.F.R. § 27.1397. Color specifications](27.1397.md) · 107 words
+- [14 C.F.R. § 27.1399. Riding light](27.1399.md) · 53 words
+- [14 C.F.R. § 27.1401. Anticollision light system](27.1401.md) · 407 words
+- [14 C.F.R. § 27.1411. General](27.1411.md) · 71 words
+- [14 C.F.R. § 27.1413. Safety belts](27.1413.md) · 13 words
+- [14 C.F.R. § 27.1415. Ditching equipment](27.1415.md) · 129 words
+- [14 C.F.R. § 27.1419. Ice protection](27.1419.md) · 287 words
+- [14 C.F.R. § 27.1435. Hydraulic systems](27.1435.md) · 94 words
+- [14 C.F.R. § 27.1457. Cockpit voice recorders](27.1457.md) · 828 words
+- [14 C.F.R. § 27.1459. Flight data recorders](27.1459.md) · 436 words
+- [14 C.F.R. § 27.1461. Equipment containing high energy rotors](27.1461.md) · 145 words
+
+## Part 27. Airworthiness Standards: Normal Category Rotorcraft, Subpart G. Operating Limitations and Information
+
+- [14 C.F.R. § 27.1501. General](27.1501.md) · 47 words
+- [14 C.F.R. § 27.1503. Airspeed limitations: general](27.1503.md) · 39 words
+- [14 C.F.R. § 27.1505. Never-exceed speed](27.1505.md) · 254 words
+- [14 C.F.R. § 27.1509. Rotor speed](27.1509.md) · 136 words
+- [14 C.F.R. § 27.1519. Weight and center of gravity](27.1519.md) · 20 words
+- [14 C.F.R. § 27.1521. Powerplant limitations](27.1521.md) · 998 words
+- [14 C.F.R. § 27.1523. Minimum flight crew](27.1523.md) · 46 words
+- [14 C.F.R. § 27.1525. Kinds of operations](27.1525.md) · 33 words
+- [14 C.F.R. § 27.1527. Maximum operating altitude](27.1527.md) · 22 words
+- [14 C.F.R. § 27.1529. Instructions for Continued Airworthiness](27.1529.md) · 56 words
+- [14 C.F.R. § 27.1541. General](27.1541.md) · 69 words
+- [14 C.F.R. § 27.1543. Instrument markings: general](27.1543.md) · 52 words
+- [14 C.F.R. § 27.1545. Airspeed indicator](27.1545.md) · 106 words
+- [14 C.F.R. § 27.1547. Magnetic direction indicator](27.1547.md) · 116 words
+- [14 C.F.R. § 27.1549. Powerplant instruments](27.1549.md) · 121 words
+- [14 C.F.R. § 27.1551. Oil quantity indicator](27.1551.md) · 19 words
+- [14 C.F.R. § 27.1553. Fuel quantity indicator](27.1553.md) · 44 words
+- [14 C.F.R. § 27.1555. Control markings](27.1555.md) · 274 words
+- [14 C.F.R. § 27.1557. Miscellaneous markings and placards](27.1557.md) · 188 words
+- [14 C.F.R. § 27.1559. Limitations placard](27.1559.md) · 31 words
+- [14 C.F.R. § 27.1561. Safety equipment](27.1561.md) · 54 words
+- [14 C.F.R. § 27.1565. Tail rotor](27.1565.md) · 17 words
+- [14 C.F.R. § 27.1581. General](27.1581.md) · 111 words
+- [14 C.F.R. § 27.1583. Operating limitations](27.1583.md) · 183 words
+- [14 C.F.R. § 27.1585. Operating procedures](27.1585.md) · 273 words
+- [14 C.F.R. § 27.1587. Performance information](27.1587.md) · 257 words
+- [14 C.F.R. § 27.1589. Loading information](27.1589.md) · 40 words

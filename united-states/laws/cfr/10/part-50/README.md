@@ -1,0 +1,95 @@
+# 10 C.F.R. Part 50. Domestic Licensing of Production and Utilization Facilities
+
+[Title 10. Energy](../README.md). Code id: `us/cfr/10`. 89 sections, 106,259 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 50. Domestic Licensing of Production and Utilization Facilities
+
+- [10 C.F.R. § 50.1. Basis, purpose, and procedures applicable](50.1.md) · 101 words
+- [10 C.F.R. § 50.2. Definitions](50.2.md) · 4,338 words
+- [10 C.F.R. § 50.3. Interpretations](50.3.md) · 120 words
+- [10 C.F.R. § 50.4. Written communications](50.4.md) · 1,337 words
+- [10 C.F.R. § 50.5. Deliberate misconduct](50.5.md) · 255 words
+- [10 C.F.R. § 50.7. Employee protection](50.7.md) · 782 words
+- [10 C.F.R. § 50.8. Information collection requirements: OMB approval](50.8.md) · 239 words
+- [10 C.F.R. § 50.9. Completeness and accuracy of information](50.9.md) · 169 words
+- [10 C.F.R. § 50.10. License required; limited work authorization](50.10.md) · 1,390 words
+- [10 C.F.R. § 50.11. Exceptions and exemptions from licensing requirements](50.11.md) · 477 words
+- [10 C.F.R. § 50.12. Specific exemptions](50.12.md) · 476 words
+- [10 C.F.R. § 50.13. Attacks and destructive acts by enemies of the United States; and defense activities](50.13.md) · 79 words
+- [10 C.F.R. § 50.20. Two classes of licenses](50.20.md) · 21 words
+- [10 C.F.R. § 50.21. Class 104 licenses; for medical therapy and research and development facilities](50.21.md) · 164 words
+- [10 C.F.R. § 50.22. Class 103 licenses; for commercial and industrial facilities](50.22.md) · 275 words
+- [10 C.F.R. § 50.23. Construction permits](50.23.md) · 117 words
+- [10 C.F.R. § 50.30. Filing of application; oath or affirmation](50.30.md) · 597 words
+- [10 C.F.R. § 50.31. Combining applications](50.31.md) · 20 words
+- [10 C.F.R. § 50.32. Elimination of repetition](50.32.md) · 29 words
+- [10 C.F.R. § 50.33. Contents of applications; general information](50.33.md) · 1,510 words
+- [10 C.F.R. § 50.34. Contents of applications; technical information](50.34.md) · 6,696 words
+- [10 C.F.R. § 50.34a. Design objectives for equipment to control releases of radioactive material in effluents—nuclear power reactors](50.34a.md) · 531 words
+- [10 C.F.R. § 50.35. Issuance of construction permits](50.35.md) · 488 words
+- [10 C.F.R. § 50.36. Technical specifications](50.36.md) · 1,922 words
+- [10 C.F.R. § 50.36a. Technical specifications on effluents from nuclear power reactors](50.36a.md) · 506 words
+- [10 C.F.R. § 50.36b. Environmental conditions](50.36b.md) · 311 words
+- [10 C.F.R. § 50.37. Agreement limiting access to Classified Information](50.37.md) · 119 words
+- [10 C.F.R. § 50.38. Ineligibility of certain applicants](50.38.md) · 227 words
+- [10 C.F.R. § 50.39. Public inspection of applications](50.39.md) · 33 words
+- [10 C.F.R. § 50.40. Common standards](50.40.md) · 252 words
+- [10 C.F.R. § 50.41. Additional standards for class 104 licenses](50.41.md) · 73 words
+- [10 C.F.R. § 50.42. Additional standard for class 103 licenses](50.42.md) · 51 words
+- [10 C.F.R. § 50.43. Additional standards and provisions affecting class 103 licenses and certifications for commercial power](50.43.md) · 642 words
+- [10 C.F.R. § 50.44. Combustible gas control for nuclear power reactors](50.44.md) · 1,314 words
+- [10 C.F.R. § 50.45. Standards for construction permits, operating licenses, and combined licenses](50.45.md) · 132 words
+- [10 C.F.R. § 50.46. Acceptance criteria for emergency core cooling systems for light-water nuclear power reactors](50.46.md) · 1,431 words
+- [10 C.F.R. § 50.46a. Acceptance criteria for reactor coolant system venting systems](50.46a.md) · 135 words
+- [10 C.F.R. § 50.47. Emergency plans](50.47.md) · 2,213 words
+- [10 C.F.R. § 50.48. Fire protection](50.48.md) · 1,590 words
+- [10 C.F.R. § 50.49. Environmental qualification of electric equipment important to safety for nuclear power plants](50.49.md) · 1,637 words
+- [10 C.F.R. § 50.50. Issuance of licenses and construction permits](50.50.md) · 62 words
+- [10 C.F.R. § 50.51. Continuation of license](50.51.md) · 301 words
+- [10 C.F.R. § 50.52. Combining licenses](50.52.md) · 19 words
+- [10 C.F.R. § 50.53. Jurisdictional limitations](50.53.md) · 26 words
+- [10 C.F.R. § 50.54. Conditions of licenses](50.54.md) · 6,887 words
+- [10 C.F.R. § 50.55. Conditions of construction permits, early site permits, combined licenses, and manufacturing licenses](50.55.md) · 3,160 words
+- [10 C.F.R. § 50.55a. Codes and standards](50.55a.md) · 21,576 words
+- [10 C.F.R. § 50.56. Conversion of construction permit to license; or amendment of license](50.56.md) · 73 words
+- [10 C.F.R. § 50.57. Issuance of operating license](50.57.md) · 497 words
+- [10 C.F.R. § 50.58. Hearings and report of the Advisory Committee on Reactor Safeguards](50.58.md) · 501 words
+- [10 C.F.R. § 50.59. Changes, tests, and experiments](50.59.md) · 1,072 words
+- [10 C.F.R. § 50.60. Acceptance criteria for fracture prevention measures for lightwater nuclear power reactors for normal operation](50.60.md) · 88 words
+- [10 C.F.R. § 50.61. Fracture toughness requirements for protection against pressurized thermal shock events](50.61.md) · 3,887 words
+- [10 C.F.R. § 50.61a. Alternate fracture toughness requirements for protection against pressurized thermal shock events](50.61a.md) · 5,689 words
+- [10 C.F.R. § 50.62. Requirements for reduction of risk from anticipated transients without scram (ATWS) events for light-water-cooled nuclear power plants](50.62.md) · 675 words
+- [10 C.F.R. § 50.63. Loss of all alternating current power](50.63.md) · 677 words
+- [10 C.F.R. § 50.64. Limitations on the use of highly enriched uranium (HEU) in domestic non-power reactors](50.64.md) · 599 words
+- [10 C.F.R. § 50.65. Requirements for monitoring the effectiveness of maintenance at nuclear power plants](50.65.md) · 603 words
+- [10 C.F.R. § 50.66. Requirements for thermal annealing of the reactor pressure vessel](50.66.md) · 2,464 words
+- [10 C.F.R. § 50.67. Accident source term](50.67.md) · 269 words
+- [10 C.F.R. § 50.68. Criticality accident requirements](50.68.md) · 567 words
+- [10 C.F.R. § 50.69. Risk-informed categorization and treatment of structures, systems and components for nuclear power reactors](50.69.md) · 1,665 words
+- [10 C.F.R. § 50.70. Inspections](50.70.md) · 419 words
+- [10 C.F.R. § 50.71. Maintenance of records, making of reports](50.71.md) · 1,556 words
+- [10 C.F.R. § 50.72. Immediate notification requirements for operating nuclear power reactors](50.72.md) · 1,161 words
+- [10 C.F.R. § 50.73. Licensee event report system](50.73.md) · 1,857 words
+- [10 C.F.R. § 50.74. Notification of change in operator or senior operator status](50.74.md) · 79 words
+- [10 C.F.R. § 50.75. Reporting and recordkeeping for decommissioning planning](50.75.md) · 4,982 words
+- [10 C.F.R. § 50.76. Licensee's change of status; financial qualifications](50.76.md) · 90 words
+- [10 C.F.R. § 50.78. Facility information and verification](50.78.md) · 114 words
+- [10 C.F.R. § 50.80. Transfer of licenses](50.80.md) · 546 words
+- [10 C.F.R. § 50.81. Creditor regulations](50.81.md) · 392 words
+- [10 C.F.R. § 50.82. Termination of license](50.82.md) · 2,332 words
+- [10 C.F.R. § 50.83. Release of part of a power reactor facility or site for unrestricted use](50.83.md) · 682 words
+- [10 C.F.R. § 50.90. Application for amendment of license, construction permit, or early site permit](50.90.md) · 78 words
+- [10 C.F.R. § 50.91. Notice for public comment; State consultation](50.91.md) · 1,523 words
+- [10 C.F.R. § 50.92. Issuance of amendment](50.92.md) · 309 words
+- [10 C.F.R. § 50.100. Revocation, suspension, modification of licenses, permits, and approvals for cause](50.100.md) · 190 words
+- [10 C.F.R. § 50.101. Retaking possession of special nuclear material](50.101.md) · 23 words
+- [10 C.F.R. § 50.102. Commission order for operation after revocation](50.102.md) · 114 words
+- [10 C.F.R. § 50.103. Suspension and operation in war or national emergency](50.103.md) · 96 words
+- [10 C.F.R. § 50.109. Backfitting](50.109.md) · 1,155 words
+- [10 C.F.R. § 50.110. Violations](50.110.md) · 171 words
+- [10 C.F.R. § 50.111. Criminal penalties](50.111.md) · 146 words
+- [10 C.F.R. § 50.120. Training and qualification of nuclear power plant personnel](50.120.md) · 330 words
+- [10 C.F.R. § 50.135. Renewal of non-power production or utilization facility licenses issued under § 50.22 and testing facility licenses](50.135.md) · 314 words
+- [10 C.F.R. § 50.150. Aircraft impact assessment](50.150.md) · 1,077 words
+- [10 C.F.R. § 50.155. Mitigation of beyond-design-basis events](50.155.md) · 1,186 words
+- [10 C.F.R. § 50.160. Emergency preparedness for small modular reactors, non-light-water reactors, and non-power production or utilization facilities](50.160.md) · 1,181 words

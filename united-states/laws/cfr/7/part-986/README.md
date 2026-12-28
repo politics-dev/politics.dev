@@ -1,0 +1,105 @@
+# 7 C.F.R. Part 986. Pecans Grown in the States of Alabama, Arkansas, Arizona, California, Florida, Georgia, Kansas, Louisiana, Missouri, Mississippi, North Carolina, New Mexico, Oklahoma, South Carolina, and Texas
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 96 sections, 10,382 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 986. Pecans Grown in the States of Alabama, Arkansas, Arizona, California, Florida, Georgia, Kansas, Louisiana, Missouri, Mississippi, North Carolina, New Mexico, Oklahoma, South Carolina, and Texas, Subpart A. Order Regulating Handling of Pecans
+
+- [7 C.F.R. § 986.1. Accumulator](986.1.md) · 18 words
+- [7 C.F.R. § 986.2. Act](986.2.md) · 30 words
+- [7 C.F.R. § 986.3. Affiliation](986.3.md) · 152 words
+- [7 C.F.R. § 986.4. Blowouts](986.4.md) · 17 words
+- [7 C.F.R. § 986.5. To certify](986.5.md) · 16 words
+- [7 C.F.R. § 986.6. Confidential data or information](986.6.md) · 35 words
+- [7 C.F.R. § 986.7. Container](986.7.md) · 25 words
+- [7 C.F.R. § 986.8. Council](986.8.md) · 14 words
+- [7 C.F.R. § 986.9. Crack](986.9.md) · 26 words
+- [7 C.F.R. § 986.10. Cracks](986.10.md) · 18 words
+- [7 C.F.R. § 986.11. Custom harvester](986.11.md) · 12 words
+- [7 C.F.R. § 986.12. Department or USDA](986.12.md) · 10 words
+- [7 C.F.R. § 986.13. Disappearance](986.13.md) · 37 words
+- [7 C.F.R. § 986.14. Farm Service Agency](986.14.md) · 14 words
+- [7 C.F.R. § 986.15. Fiscal year](986.15.md) · 29 words
+- [7 C.F.R. § 986.16. Grade and size](986.16.md) · 58 words
+- [7 C.F.R. § 986.17. Grower](986.17.md) · 160 words
+- [7 C.F.R. § 986.18. Grower-cleaned production](986.18.md) · 31 words
+- [7 C.F.R. § 986.19. Handler](986.19.md) · 17 words
+- [7 C.F.R. § 986.20. To handle](986.20.md) · 119 words
+- [7 C.F.R. § 986.21. Handler inventory](986.21.md) · 27 words
+- [7 C.F.R. § 986.22. Handler-cleaned production](986.22.md) · 46 words
+- [7 C.F.R. § 986.23. Hican](986.23.md) · 30 words
+- [7 C.F.R. § 986.24. Inshell pecans](986.24.md) · 11 words
+- [7 C.F.R. § 986.25. Inspection Service](986.25.md) · 16 words
+- [7 C.F.R. § 986.26. Inter-handler transfer](986.26.md) · 44 words
+- [7 C.F.R. § 986.27. Merchantable pecans](986.27.md) · 50 words
+- [7 C.F.R. § 986.28. Pack](986.28.md) · 16 words
+- [7 C.F.R. § 986.29. Pecans](986.29.md) · 180 words
+- [7 C.F.R. § 986.30. Person](986.30.md) · 12 words
+- [7 C.F.R. § 986.31. Production area](986.31.md) · 31 words
+- [7 C.F.R. § 986.32. Proprietary capacity](986.32.md) · 69 words
+- [7 C.F.R. § 986.33. Regions](986.33.md) · 68 words
+- [7 C.F.R. § 986.34. Representative period](986.34.md) · 30 words
+- [7 C.F.R. § 986.35. Secretary](986.35.md) · 43 words
+- [7 C.F.R. § 986.36. Sheller](986.36.md) · 72 words
+- [7 C.F.R. § 986.37. Shelled pecans](986.37.md) · 25 words
+- [7 C.F.R. § 986.38. Stick-tights](986.38.md) · 19 words
+- [7 C.F.R. § 986.39. Trade supply](986.39.md) · 53 words
+- [7 C.F.R. § 986.40. Unassessed inventory](986.40.md) · 20 words
+- [7 C.F.R. § 986.41. Varieties](986.41.md) · 11 words
+- [7 C.F.R. § 986.42. Warehousing](986.42.md) · 8 words
+- [7 C.F.R. § 986.43. Weight](986.43.md) · 31 words
+- [7 C.F.R. § 986.45. American Pecan Council](986.45.md) · 306 words
+- [7 C.F.R. § 986.46. Council nominations and voting](986.46.md) · 1,549 words
+- [7 C.F.R. § 986.47. Alternate members](986.47.md) · 121 words
+- [7 C.F.R. § 986.48. Eligibility](986.48.md) · 194 words
+- [7 C.F.R. § 986.49. Acceptance](986.49.md) · 47 words
+- [7 C.F.R. § 986.50. Term of office](986.50.md) · 391 words
+- [7 C.F.R. § 986.51. Vacancy](986.51.md) · 122 words
+- [7 C.F.R. § 986.52. Council expenses](986.52.md) · 34 words
+- [7 C.F.R. § 986.53. Powers](986.53.md) · 62 words
+- [7 C.F.R. § 986.54. Duties](986.54.md) · 204 words
+- [7 C.F.R. § 986.55. Procedure](986.55.md) · 318 words
+- [7 C.F.R. § 986.56. Right of the Secretary](986.56.md) · 86 words
+- [7 C.F.R. § 986.57. Funds and other property](986.57.md) · 135 words
+- [7 C.F.R. § 986.58. Reapportionment and reestablishment of regions](986.58.md) · 94 words
+- [7 C.F.R. § 986.60. Budget](986.60.md) · 79 words
+- [7 C.F.R. § 986.61. Assessments](986.61.md) · 708 words
+- [7 C.F.R. § 986.62. Inter-handler transfers](986.62.md) · 127 words
+- [7 C.F.R. § 986.63. Contributions](986.63.md) · 48 words
+- [7 C.F.R. § 986.64. Accounting](986.64.md) · 424 words
+- [7 C.F.R. § 986.65. Marketing policy](986.65.md) · 163 words
+- [7 C.F.R. § 986.67. Recommendations for regulations](986.67.md) · 32 words
+- [7 C.F.R. § 986.68. Authority for research and promotion activities](986.68.md) · 69 words
+- [7 C.F.R. § 986.69. Authorities regulating handling](986.69.md) · 255 words
+- [7 C.F.R. § 986.70. Handling for special purposes](986.70.md) · 45 words
+- [7 C.F.R. § 986.71. Safeguards](986.71.md) · 39 words
+- [7 C.F.R. § 986.72. Notification of regulation](986.72.md) · 28 words
+- [7 C.F.R. § 986.75. Reports of handler inventory](986.75.md) · 28 words
+- [7 C.F.R. § 986.76. Reports of merchantable pecans handled](986.76.md) · 47 words
+- [7 C.F.R. § 986.77. Reports of pecans received by handlers](986.77.md) · 35 words
+- [7 C.F.R. § 986.78. Other handler reports](986.78.md) · 39 words
+- [7 C.F.R. § 986.79. Verification of reports](986.79.md) · 181 words
+- [7 C.F.R. § 986.80. Certification of reports](986.80.md) · 31 words
+- [7 C.F.R. § 986.81. Confidential information](986.81.md) · 57 words
+- [7 C.F.R. § 986.82. Books and other records](986.82.md) · 65 words
+- [7 C.F.R. § 986.86. Exemptions](986.86.md) · 112 words
+- [7 C.F.R. § 986.87. Compliance](986.87.md) · 34 words
+- [7 C.F.R. § 986.88. Duration of immunities](986.88.md) · 30 words
+- [7 C.F.R. § 986.89. Separability](986.89.md) · 44 words
+- [7 C.F.R. § 986.90. Derogation](986.90.md) · 56 words
+- [7 C.F.R. § 986.91. Liability](986.91.md) · 80 words
+- [7 C.F.R. § 986.92. Agents](986.92.md) · 39 words
+- [7 C.F.R. § 986.93. Effective time](986.93.md) · 37 words
+- [7 C.F.R. § 986.94. Termination](986.94.md) · 287 words
+- [7 C.F.R. § 986.95. Proceedings after termination](986.95.md) · 269 words
+- [7 C.F.R. § 986.96. Amendments](986.96.md) · 18 words
+- [7 C.F.R. § 986.97. Counterparts](986.97.md) · 93 words
+- [7 C.F.R. § 986.98. Additional parties](986.98.md) · 28 words
+- [7 C.F.R. § 986.99. Order with marketing agreement](986.99.md) · 32 words
+
+## Part 986. Pecans Grown in the States of Alabama, Arkansas, Arizona, California, Florida, Georgia, Kansas, Louisiana, Missouri, Mississippi, North Carolina, New Mexico, Oklahoma, South Carolina, and Texas, Subpart B. Administrative Provisions
+
+- [7 C.F.R. § 986.161. Assessment rate](986.161.md) · 39 words
+- [7 C.F.R. § 986.162. Inter-handler transfers](986.162.md) · 116 words
+- [7 C.F.R. § 986.175. Handler inventory](986.175.md) · 268 words
+- [7 C.F.R. § 986.177. Reports of pecans received by handlers](986.177.md) · 441 words
+- [7 C.F.R. § 986.178. Other reports](986.178.md) · 446 words

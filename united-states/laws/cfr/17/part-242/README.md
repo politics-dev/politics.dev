@@ -1,0 +1,106 @@
+# 17 C.F.R. Part 242. Regulations M, Sho, Ats, Ac, Nms, Se, and Sbsr, and Customer Margin Requirements for Security Futures
+
+[Title 17. Commodity and Securities Exchanges](../README.md). Code id: `us/cfr/17`. 97 sections, 96,249 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 242. Regulations M, Sho, Ats, Ac, Nms, Se, and Sbsr, and Customer Margin Requirements for Security Futures
+
+- [17 C.F.R. § 242.100. Preliminary note; definitions](242.100.md) · 2,014 words
+- [17 C.F.R. § 242.101. Activities by distribution participants](242.101.md) · 897 words
+- [17 C.F.R. § 242.102. Activities by issuers and selling security holders during a distribution](242.102.md) · 933 words
+- [17 C.F.R. § 242.103. Nasdaq passive market making](242.103.md) · 627 words
+- [17 C.F.R. § 242.104. Stabilizing and other activities in connection with an offering](242.104.md) · 1,733 words
+- [17 C.F.R. § 242.105. Short selling in connection with a public offering](242.105.md) · 514 words
+- [17 C.F.R. § 242.200. Definition of “short sale” and marking requirements](242.200.md) · 778 words
+- [17 C.F.R. § 242.201. Circuit breaker](242.201.md) · 1,637 words
+- [17 C.F.R. § 242.203. Borrowing and delivery requirements](242.203.md) · 1,701 words
+- [17 C.F.R. § 242.204. Close-out requirement](242.204.md) · 1,196 words
+- [17 C.F.R. § 242.300. Definitions](242.300.md) · 605 words
+- [17 C.F.R. § 242.301. Requirements for alternative trading systems](242.301.md) · 2,286 words
+- [17 C.F.R. § 242.302. Recordkeeping requirements for alternative trading systems](242.302.md) · 379 words
+- [17 C.F.R. § 242.303. Record preservation requirements for alternative trading systems](242.303.md) · 791 words
+- [17 C.F.R. § 242.304. NMS Stock ATSs](242.304.md) · 1,800 words
+- [17 C.F.R. § 242.400. Customer margin requirements for security futures—authority, purpose, interpretation, and scope](242.400.md) · 766 words
+- [17 C.F.R. § 242.401. Definitions](242.401.md) · 1,787 words
+- [17 C.F.R. § 242.402. General provisions](242.402.md) · 625 words
+- [17 C.F.R. § 242.403. Required margin](242.403.md) · 239 words
+- [17 C.F.R. § 242.404. Type, form and use of margin](242.404.md) · 1,085 words
+- [17 C.F.R. § 242.405. Withdrawal of margin](242.405.md) · 234 words
+- [17 C.F.R. § 242.406. Undermargined accounts](242.406.md) · 138 words
+- [17 C.F.R. § 242.500. Definitions](242.500.md) · 526 words
+- [17 C.F.R. § 242.501. Certifications in connection with research reports](242.501.md) · 341 words
+- [17 C.F.R. § 242.502. Certifications in connection with public appearances](242.502.md) · 367 words
+- [17 C.F.R. § 242.503. Certain foreign research reports](242.503.md) · 57 words
+- [17 C.F.R. § 242.504. Notification to associated persons](242.504.md) · 123 words
+- [17 C.F.R. § 242.505. Exclusion for news media](242.505.md) · 54 words
+- [17 C.F.R. § 242.600. NMS security designation and definitions](242.600.md) · 7,557 words
+- [17 C.F.R. § 242.601. Dissemination of transaction reports and last sale data with respect to transactions in NMS stocks](242.601.md) · 774 words
+- [17 C.F.R. § 242.602. Dissemination of quotations in NMS securities](242.602.md) · 2,788 words
+- [17 C.F.R. § 242.603. Distribution, consolidation, dissemination, and display of information with respect to quotations for and transactions in NMS stocks](242.603.md) · 631 words
+- [17 C.F.R. § 242.604. Display of customer limit orders](242.604.md) · 511 words
+- [17 C.F.R. § 242.605. Disclosure of order execution information](242.605.md) · 2,658 words
+- [17 C.F.R. § 242.606. Disclosure of order routing information](242.606.md) · 1,768 words
+- [17 C.F.R. § 242.607. Customer account statements](242.607.md) · 281 words
+- [17 C.F.R. § 242.608. Filing and amendment of national market system plans](242.608.md) · 3,199 words
+- [17 C.F.R. § 242.609. Registration of securities information processors: form of application and amendments](242.609.md) · 151 words
+- [17 C.F.R. § 242.610. Access to quotations](242.610.md) · 578 words
+- [17 C.F.R. § 242.611. Order protection rule](242.611.md) · 587 words
+- [17 C.F.R. § 242.612. Minimum pricing increment](242.612.md) · 498 words
+- [17 C.F.R. § 242.613. Consolidated audit trail](242.613.md) · 5,117 words
+- [17 C.F.R. § 242.614. Registration and responsibilities of competing consolidators](242.614.md) · 2,408 words
+- [17 C.F.R. § 242.800. Scope](242.800.md) · 39 words
+- [17 C.F.R. § 242.801. Applicable provisions](242.801.md) · 29 words
+- [17 C.F.R. § 242.802. Definitions](242.802.md) · 1,916 words
+- [17 C.F.R. § 242.803. Requirements and procedures for registration](242.803.md) · 1,417 words
+- [17 C.F.R. § 242.804. Listing products for trading by certification](242.804.md) · 615 words
+- [17 C.F.R. § 242.805. Voluntary submission of new products for Commission review and approval](242.805.md) · 830 words
+- [17 C.F.R. § 242.806. Voluntary submission of rules for Commission review and approval](242.806.md) · 1,055 words
+- [17 C.F.R. § 242.807. Self-certification of rules](242.807.md) · 1,538 words
+- [17 C.F.R. § 242.808. Availability of public information](242.808.md) · 183 words
+- [17 C.F.R. § 242.809. Staying of certification and tolling of review period pending jurisdictional determination](242.809.md) · 138 words
+- [17 C.F.R. § 242.810. Product filings by security-based swap execution facilities that are not yet registered and by dormant security-based swap execution facilities](242.810.md) · 170 words
+- [17 C.F.R. § 242.811. Information relating to security-based swap execution facility compliance](242.811.md) · 693 words
+- [17 C.F.R. § 242.812. Enforceability](242.812.md) · 119 words
+- [17 C.F.R. § 242.813. Prohibited use of data collected for regulatory purposes](242.813.md) · 156 words
+- [17 C.F.R. § 242.814. Entity operating both a national securities exchange and security-based swap execution facility](242.814.md) · 102 words
+- [17 C.F.R. § 242.815. Methods of execution for Required and Permitted Transactions](242.815.md) · 1,508 words
+- [17 C.F.R. § 242.816. Trade execution requirement and exemptions therefrom](242.816.md) · 640 words
+- [17 C.F.R. § 242.817. Trade execution compliance schedule](242.817.md) · 142 words
+- [17 C.F.R. § 242.818. Core Principle 1—Compliance with core principles](242.818.md) · 98 words
+- [17 C.F.R. § 242.819. Core Principle 2—Compliance with rules](242.819.md) · 7,681 words
+- [17 C.F.R. § 242.820. Core Principle 3—Security-based swaps not readily susceptible to manipulation](242.820.md) · 19 words
+- [17 C.F.R. § 242.821. Core Principle 4—Monitoring of trading and trade processing](242.821.md) · 1,039 words
+- [17 C.F.R. § 242.822. Core Principle 5—Ability to obtain information](242.822.md) · 275 words
+- [17 C.F.R. § 242.823. Core Principle 6—Financial integrity of transactions](242.823.md) · 248 words
+- [17 C.F.R. § 242.824. Core Principle 7—Emergency authority](242.824.md) · 464 words
+- [17 C.F.R. § 242.825. Core Principle 8—Timely publication of trading information](242.825.md) · 618 words
+- [17 C.F.R. § 242.826. Core Principle 9—Recordkeeping and reporting](242.826.md) · 635 words
+- [17 C.F.R. § 242.827. Core Principle 10—Antitrust considerations](242.827.md) · 45 words
+- [17 C.F.R. § 242.828. Core Principle 11—Conflicts of interest](242.828.md) · 46 words
+- [17 C.F.R. § 242.829. Core Principle 12—Financial resources](242.829.md) · 1,703 words
+- [17 C.F.R. § 242.830. Core Principle 13—System safeguards](242.830.md) · 2,893 words
+- [17 C.F.R. § 242.831. Core Principle 14—Designation of chief compliance officer](242.831.md) · 1,517 words
+- [17 C.F.R. § 242.832. Application of the trade execution requirement to cross-border security-based swap transactions](242.832.md) · 126 words
+- [17 C.F.R. § 242.833. Cross-border exemptions](242.833.md) · 395 words
+- [17 C.F.R. § 242.834. Mitigation of conflicts of interest of security-based swap execution facilities and certain exchanges](242.834.md) · 1,975 words
+- [17 C.F.R. § 242.835. Notice to Commission by security-based swap execution facility of final disciplinary action or denial or limitation of access](242.835.md) · 491 words
+- [17 C.F.R. § 242.900. Definitions](242.900.md) · 1,418 words
+- [17 C.F.R. § 242.901. Reporting obligations](242.901.md) · 2,294 words
+- [17 C.F.R. § 242.902. Public dissemination of transaction reports](242.902.md) · 332 words
+- [17 C.F.R. § 242.903. Coded information](242.903.md) · 311 words
+- [17 C.F.R. § 242.904. Operating hours of registered security-based swap data repositories](242.904.md) · 343 words
+- [17 C.F.R. § 242.905. Correction of errors in security-based swap information](242.905.md) · 319 words
+- [17 C.F.R. § 242.906. Other duties of participants](242.906.md) · 403 words
+- [17 C.F.R. § 242.907. Policies and procedures of registered security-based swap data repositories](242.907.md) · 501 words
+- [17 C.F.R. § 242.908. Cross-border matters](242.908.md) · 939 words
+- [17 C.F.R. § 242.909. Registration of security-based swap data repository as a securities information processor](242.909.md) · 25 words
+
+## Part 242. Regulations M, Sho, Ats, Ac, Nms, Se, and Sbsr, and Customer Margin Requirements for Security Futures, Regulation SCI—Systems Compliance and Integrity
+
+- [17 C.F.R. § 242.1000. Definitions](242.1000.md) · 1,014 words
+- [17 C.F.R. § 242.1001. Obligations related to policies and procedures of SCI entities](242.1001.md) · 757 words
+- [17 C.F.R. § 242.1002. Obligations related to SCI events](242.1002.md) · 1,254 words
+- [17 C.F.R. § 242.1003. Obligations related to systems changes; SCI review](242.1003.md) · 310 words
+- [17 C.F.R. § 242.1004. SCI entity business continuity and disaster recovery plans testing requirements for members or participants](242.1004.md) · 140 words
+- [17 C.F.R. § 242.1005. Recordkeeping requirements related to compliance with Regulation SCI](242.1005.md) · 231 words
+- [17 C.F.R. § 242.1006. Electronic filing and submission](242.1006.md) · 142 words
+- [17 C.F.R. § 242.1007. Requirements for service bureaus](242.1007.md) · 219 words

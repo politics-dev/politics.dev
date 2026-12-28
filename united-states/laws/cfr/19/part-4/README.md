@@ -1,0 +1,94 @@
+# 19 C.F.R. Part 4. Vessels in Foreign and Domestic Trades
+
+[Title 19. Customs Duties](../README.md). Code id: `us/cfr/19`. 88 sections, 43,661 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 4. Vessels in Foreign and Domestic Trades
+
+- [19 C.F.R. § 4.0. General definitions](4.0.md) · 445 words
+- [19 C.F.R. § 4.1. Boarding of vessels](4.1.md) · 434 words
+- [19 C.F.R. § 4.2. Reports of arrival of vessels](4.2.md) · 383 words
+- [19 C.F.R. § 4.3. Vessels required to enter; place of entry](4.3.md) · 452 words
+- [19 C.F.R. § 4.3a. Penalties for violation of vessel reporting and entry requirements](4.3a.md) · 165 words
+- [19 C.F.R. § 4.4. Panama Canal; report of arrival required](4.4.md) · 35 words
+- [19 C.F.R. § 4.5. Government vessels](4.5.md) · 364 words
+- [19 C.F.R. § 4.6. Departure or unlading before report or entry](4.6.md) · 151 words
+- [19 C.F.R. § 4.7. Inward foreign manifest; production on demand; contents and form; advance filing of cargo declaration](4.7.md) · 1,991 words
+- [19 C.F.R. § 4.7a. Inward manifest; information required; alternative forms](4.7a.md) · 2,207 words
+- [19 C.F.R. § 4.7b. Electronic passenger and crew arrival manifests](4.7b.md) · 1,172 words
+- [19 C.F.R. § 4.7c. Vessel stow plan](4.7c.md) · 329 words
+- [19 C.F.R. § 4.7d. Container status messages](4.7d.md) · 762 words
+- [19 C.F.R. § 4.8. Preliminary entry](4.8.md) · 319 words
+- [19 C.F.R. § 4.9. Formal entry](4.9.md) · 495 words
+- [19 C.F.R. § 4.10. Request for overtime services](4.10.md) · 196 words
+- [19 C.F.R. § 4.11. Sealing of stores](4.11.md) · 124 words
+- [19 C.F.R. § 4.12. Explanation of manifest discrepancy](4.12.md) · 570 words
+- [19 C.F.R. § 4.14. Equipment purchases for, and repairs to, American vessels](4.14.md) · 3,165 words
+- [19 C.F.R. § 4.15. Fishing vessels touching and trading at foreign places](4.15.md) · 296 words
+- [19 C.F.R. § 4.17. Vessels from discriminating countries](4.17.md) · 89 words
+- [19 C.F.R. § 4.20. Tonnage taxes](4.20.md) · 1,572 words
+- [19 C.F.R. § 4.21. Exemptions from tonnage taxes](4.21.md) · 520 words
+- [19 C.F.R. § 4.22. Exemptions from special tonnage taxes](4.22.md) · 277 words
+- [19 C.F.R. § 4.23. Receipt of payment](4.23.md) · 69 words
+- [19 C.F.R. § 4.24. Application for refund of tonnage tax](4.24.md) · 505 words
+- [19 C.F.R. § 4.30. Permits and special licenses for unlading and lading](4.30.md) · 1,820 words
+- [19 C.F.R. § 4.31. Unlading or transshipment due to casualty](4.31.md) · 252 words
+- [19 C.F.R. § 4.32. Vessels in distress; landing of cargo](4.32.md) · 155 words
+- [19 C.F.R. § 4.33. Diversion of cargo](4.33.md) · 565 words
+- [19 C.F.R. § 4.34. Prematurely discharged, overcarried, and undelivered cargo](4.34.md) · 935 words
+- [19 C.F.R. § 4.35. Unlading outside port of entry](4.35.md) · 94 words
+- [19 C.F.R. § 4.36. Delayed discharge of cargo](4.36.md) · 174 words
+- [19 C.F.R. § 4.37. General order](4.37.md) · 1,128 words
+- [19 C.F.R. § 4.38. Release of cargo](4.38.md) · 879 words
+- [19 C.F.R. § 4.39. Stores and equipment of vessels and crews' effects; unlading or lading and retention on board](4.39.md) · 421 words
+- [19 C.F.R. § 4.40. Equipment, etc., from wrecked or dismantled vessels](4.40.md) · 145 words
+- [19 C.F.R. § 4.41. Cargo of wrecked vessel](4.41.md) · 292 words
+- [19 C.F.R. § 4.50. Passenger lists](4.50.md) · 199 words
+- [19 C.F.R. § 4.51. Reporting requirements for individuals arriving by vessel](4.51.md) · 147 words
+- [19 C.F.R. § 4.52. Penalties applicable to individuals](4.52.md) · 91 words
+- [19 C.F.R. § 4.60. Vessels required to clear](4.60.md) · 408 words
+- [19 C.F.R. § 4.61. Requirements for clearance](4.61.md) · 816 words
+- [19 C.F.R. § 4.62. Accounting for inward cargo](4.62.md) · 44 words
+- [19 C.F.R. § 4.63. Outward cargo declaration; Electronic Export Information (EEI)](4.63.md) · 578 words
+- [19 C.F.R. § 4.64. Electronic passenger and crew member departure manifests](4.64.md) · 660 words
+- [19 C.F.R. § 4.65. Verification of nationality and tonnage](4.65.md) · 41 words
+- [19 C.F.R. § 4.65a. Load lines](4.65a.md) · 104 words
+- [19 C.F.R. § 4.66. Verification of inspection](4.66.md) · 203 words
+- [19 C.F.R. § 4.66a. Illegal discharge of oil and hazardous substances](4.66a.md) · 95 words
+- [19 C.F.R. § 4.66b. Pollution of coastal and navigable waters](4.66b.md) · 165 words
+- [19 C.F.R. § 4.66c. Oil pollution by oceangoing vessels](4.66c.md) · 424 words
+- [19 C.F.R. § 4.67. Closed ports or places](4.67.md) · 41 words
+- [19 C.F.R. § 4.68. Federal Maritime Commission certificates for certain passenger vessels](4.68.md) · 50 words
+- [19 C.F.R. § 4.69. Shipping articles](4.69.md) · 89 words
+- [19 C.F.R. § 4.70. Public Health Service requirements](4.70.md) · 19 words
+- [19 C.F.R. § 4.71. Inspection of livestock](4.71.md) · 41 words
+- [19 C.F.R. § 4.72. Inspection of meat, meat-food products, and inedible fats](4.72.md) · 239 words
+- [19 C.F.R. § 4.73. Neutrality; exportation of arms and munitions](4.73.md) · 310 words
+- [19 C.F.R. § 4.74. Transportation orders](4.74.md) · 50 words
+- [19 C.F.R. § 4.75. Incomplete manifest; incomplete or missing Electronic Export Information (EEI); bond](4.75.md) · 417 words
+- [19 C.F.R. § 4.76. Procedures and responsibilities of carriers filing outbound vessel manifest information via the AES](4.76.md) · 625 words
+- [19 C.F.R. § 4.80. Vessels entitled to engage in coastwise trade](4.80.md) · 1,383 words
+- [19 C.F.R. § 4.80a. Coastwise transportation of passengers](4.80a.md) · 507 words
+- [19 C.F.R. § 4.80b. Coastwise transportation of merchandise](4.80b.md) · 206 words
+- [19 C.F.R. § 4.81. Reports of arrivals and departures in coastwise trade](4.81.md) · 1,366 words
+- [19 C.F.R. § 4.81a. Certain barges carrying merchandise transferred from another barge](4.81a.md) · 176 words
+- [19 C.F.R. § 4.82. Touching at foreign port while in coastwise trade](4.82.md) · 328 words
+- [19 C.F.R. § 4.83. Trade between United States ports on the Great Lakes and other ports of the United States](4.83.md) · 126 words
+- [19 C.F.R. § 4.84. Trade with noncontiguous territory](4.84.md) · 880 words
+- [19 C.F.R. § 4.85. Vessels with residue cargo for domestic ports](4.85.md) · 890 words
+- [19 C.F.R. § 4.86. Intercoastal residue—cargo procedure; optional ports](4.86.md) · 273 words
+- [19 C.F.R. § 4.87. Vessels proceeding foreign via domestic ports](4.87.md) · 481 words
+- [19 C.F.R. § 4.88. Vessels with residue cargo for foreign ports](4.88.md) · 251 words
+- [19 C.F.R. § 4.89. Vessels in foreign trade proceeding via domestic ports and touching at intermediate foreign ports](4.89.md) · 255 words
+- [19 C.F.R. § 4.90. Simultaneous vessel transactions](4.90.md) · 302 words
+- [19 C.F.R. § 4.91. Diversion of vessel; transshipment of cargo](4.91.md) · 590 words
+- [19 C.F.R. § 4.92. Towing](4.92.md) · 166 words
+- [19 C.F.R. § 4.93. Coastwise transportation by certain vessels of empty vans, tanks, and barges, equipment for use with vans and tanks; empty instruments of international traffic; stevedoring equipment and material; procedures](4.93.md) · 786 words
+- [19 C.F.R. § 4.94. Yacht privileges and obligations](4.94.md) · 1,056 words
+- [19 C.F.R. § 4.94a. Large yachts imported for sale](4.94a.md) · 716 words
+- [19 C.F.R. § 4.95. Records of entry and clearance of vessels](4.95.md) · 62 words
+- [19 C.F.R. § 4.96. Fisheries](4.96.md) · 1,331 words
+- [19 C.F.R. § 4.97. Salvage vessels](4.97.md) · 320 words
+- [19 C.F.R. § 4.98. Navigation fees](4.98.md) · 793 words
+- [19 C.F.R. § 4.99. Forms; substitution](4.99.md) · 247 words
+- [19 C.F.R. § 4.100. Licensing of vessels of less than 30 net tons](4.100.md) · 299 words
+- [19 C.F.R. § 4.101. Prohibitions against Customs officers and employees](4.101.md) · 68 words

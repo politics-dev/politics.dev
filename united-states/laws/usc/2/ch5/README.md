@@ -1,0 +1,114 @@
+# 2 U.S.C. Chapter 5. Library of Congress
+
+[Title 2. The Congress](../README.md). Code id: `us/usc/2`. 108 sections in force, 22,378 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 5. Library of Congress
+
+- [2 U.S.C. § 131. Collections composing Library; location](131.md) · 62 words
+- [2 U.S.C. § 132. Departments of Library](132.md) · 17 words
+- [2 U.S.C. § 132a. Appropriations for increase of general library](132a.md) · 45 words
+- [2 U.S.C. § 132a–1. Obligations for reimbursable and revolving fund activities; limitation](132a-1.md) · 57 words
+- [2 U.S.C. § 132a–2. Furniture, furnishings, and office and library equipment; transfer of funds](132a-2.md) · 124 words
+- [2 U.S.C. § 132a–3. Authority to transfer amounts between categories of appropriations](132a-3.md) · 98 words
+- [2 U.S.C. § 132b. Joint Committee on the Library](132b.md) · 49 words
+- [2 U.S.C. § 133. Joint Committee during recess of Congress](133.md) · 47 words
+- [2 U.S.C. § 134. Incidental expenses of law library](134.md) · 19 words
+- [2 U.S.C. § 135. Purchase of books for law library](135.md) · 31 words
+- [2 U.S.C. § 135a. National library service for the blind and print disabled](135a.md) · 474 words
+- [2 U.S.C. § 135b. Local and regional centers; preference to blind and other physically handicapped veterans; rules and regulations; authorization of appropriations](135b.md) · 147 words
+- [2 U.S.C. § 136. Librarian of Congress; rules and regulations](136.md) · 15 words
+- [2 U.S.C. § 136–1. Appointment and term of service of Librarian of Congress](136-1.md) · 87 words
+- [2 U.S.C. § 136a–2. Librarian of Congress and Deputy Librarian of Congress; compensation](136a-2.md) · 110 words
+- [2 U.S.C. § 136c. Authorized additional expenses and services for which Library of Congress salary appropriations are available](136c.md) · 56 words
+- [2 U.S.C. § 137. Use and regulation of law library](137.md) · 81 words
+- [2 U.S.C. § 137c. Withdrawal of books from Library of Congress](137c.md) · 68 words
+- [2 U.S.C. § 138. Law library; hours kept open](138.md) · 19 words
+- [2 U.S.C. § 140. Employees; fitness](140.md) · 26 words
+- [2 U.S.C. § 141. Allocation of responsibilities for Library buildings and grounds](141.md) · 219 words
+- [2 U.S.C. § 141a. Design, installation, and maintenance of security systems; transfer of responsibility](141a.md) · 124 words
+- [2 U.S.C. § 141b. Collections, physical security, control, and preservation of order and decorum within the library](141b.md) · 321 words
+- [2 U.S.C. § 142a. Office of administrative assistant and disbursing officer in Library of Congress abolished; transfer of duties to appointee of Librarian](142a.md) · 65 words
+- [2 U.S.C. § 142b. Certifying officers of the Library of Congress; accountability; relief by Comptroller General](142b.md) · 321 words
+- [2 U.S.C. § 142c. Enforcement of liability of certifying officers of Library of Congress](142c.md) · 72 words
+- [2 U.S.C. § 142d. Disbursing officer of the Library of Congress; disbursements in accordance with voucher; examination of vouchers; liability](142d.md) · 133 words
+- [2 U.S.C. § 142e. Disbursing Officer of the Library of Congress; disbursements for Congressional Budget Office, accountability; financial management support to Congressional Budget Office under agreement of Librarian of Congress and Director of Congressional Budget Office; Congressional Budget Office certifying officers: voucher certifications, accountability, relief by Comptroller General](142e.md) · 501 words
+- [2 U.S.C. § 142f. Office of Technology Assessment; disbursement of funds, computation and disbursement of basic pay, and provision of financial management support by Library of Congress](142f.md) · 487 words
+- [2 U.S.C. § 142g. Copyright Royalty Tribunal; computation and disbursement of pay of Tribunal personnel by Library of Congress](142g.md) · 36 words
+- [2 U.S.C. § 142h. Biomedical Ethics Board; disbursement of funds, computation and disbursement of basic pay, and provision of financial management services and support by Library of Congress](142h.md) · 76 words
+- [2 U.S.C. § 142i. United States Capitol Preservation Commission; provision of financial management services and support by Library of Congress](142i.md) · 45 words
+- [2 U.S.C. § 142j. John C. Stennis Center for Public Service Training and Development; disbursement of funds, computation and disbursement of basic pay, and provision of financial management services and support by Library of Congress; payment for services](142j.md) · 137 words
+- [2 U.S.C. § 142k. Library of Congress disbursing office; payroll processing functions](142k.md) · 44 words
+- [2 U.S.C. § 142l. Disbursing Officer of Library of Congress; disbursements for Office of Congressional Workplace Rights; voucher certifications, accountability and relief by Comptroller General](142l.md) · 481 words
+- [2 U.S.C. § 143. Appropriations for Library Building and Grounds](143.md) · 33 words
+- [2 U.S.C. § 143a. Disbursement of funds](143a.md) · 196 words
+- [2 U.S.C. § 143b. Payments in advance for subscriptions or other charges](143b.md) · 56 words
+- [2 U.S.C. § 143c. Use of other library funds to make payments](143c.md) · 70 words
+- [2 U.S.C. § 143d. Funds available for workers compensation payments](143d.md) · 56 words
+- [2 U.S.C. § 144. Copies of Statutes at Large](144.md) · 47 words
+- [2 U.S.C. § 145. Copies of journals and documents](145.md) · 33 words
+- [2 U.S.C. § 145a. Periodical binding of printed hearings of committee testimony](145a.md) · 38 words
+- [2 U.S.C. § 146. Deposit of Journals of Senate and House](146.md) · 76 words
+- [2 U.S.C. § 149. Transfer of books to other libraries](149.md) · 94 words
+- [2 U.S.C. § 149a. Permitting use of proceeds from disposition of surplus or obsolete personal property](149a.md) · 113 words
+- [2 U.S.C. § 150. Sale of copies of card indexes and other publications](150.md) · 93 words
+- [2 U.S.C. § 151. Smithsonian Library](151.md) · 58 words
+- [2 U.S.C. § 152. Care and use of Smithsonian Library](152.md) · 107 words
+- [2 U.S.C. § 153. Control of library of House of Representatives](153.md) · 79 words
+- [2 U.S.C. § 154. Library of Congress Trust Fund Board; members; quorum; seal; rules and regulations](154.md) · 262 words
+- [2 U.S.C. § 155. Compensation and expenses of Library of Congress Trust Fund Board](155.md) · 107 words
+- [2 U.S.C. § 156. Gifts, etc., to Library of Congress Trust Fund Board](156.md) · 47 words
+- [2 U.S.C. § 157. Funds of Library of Congress Trust Fund Board; management of](157.md) · 193 words
+- [2 U.S.C. § 158. Deposits by Library of Congress Trust Fund Board with Treasurer of United States](158.md) · 151 words
+- [2 U.S.C. § 158a. Temporary possession of gifts of money or securities to Library of Congress; investment](158a.md) · 170 words
+- [2 U.S.C. § 159. Perpetual succession and suits by or against Library of Congress Trust Fund Board](159.md) · 87 words
+- [2 U.S.C. § 160. Disbursement of gifts, etc., to Library](160.md) · 249 words
+- [2 U.S.C. § 161. Tax exemption of gifts, etc., to Library of Congress](161.md) · 40 words
+- [2 U.S.C. § 162. Compensation of Library of Congress employees](162.md) · 67 words
+- [2 U.S.C. § 162a. Gross salary of Library of Congress employees](162a.md) · 60 words
+- [2 U.S.C. § 162b. Little Scholars Child Development Center; employee compensation and personnel matters](162b.md) · 886 words
+- [2 U.S.C. § 164. Index and digest of State legislation; preparation](164.md) · 40 words
+- [2 U.S.C. § 164a. Official distribution of State legislation index and digest](164a.md) · 26 words
+- [2 U.S.C. § 165. Authorization for appropriation for biennial index](165.md) · 27 words
+- [2 U.S.C. § 166. Congressional Research Service](166.md) · 1,949 words
+- [2 U.S.C. § 166a. Equal access to Congressional Research Service Reports](166a.md) · 1,591 words
+- [2 U.S.C. § 167i. Suspension of prohibitions against use of Library buildings and grounds](167i.md) · 95 words
+- [2 U.S.C. § 167j. Area comprising Library of Congress grounds; “buildings and grounds” defined](167j.md) · 545 words
+- [2 U.S.C. § 168. Constitution of the United States; preparation and publication of revised edition; annotations; supplements; decennial editions and supplements](168.md) · 270 words
+- [2 U.S.C. § 168a. Printing of Constitution Annotated as Senate documents](168a.md) · 15 words
+- [2 U.S.C. § 168b. Printing and distribution of additional copies of Constitution Annotated](168b.md) · 211 words
+- [2 U.S.C. § 168c. Printing and distribution of decennial editions and supplements to Constitution Annotated](168c.md) · 34 words
+- [2 U.S.C. § 168d. Authorization of appropriations for Constitution Annotated](168d.md) · 30 words
+- [2 U.S.C. § 169. Positions in Library of Congress exempt from citizenship requirement](169.md) · 92 words
+- [2 U.S.C. § 170. American Television and Radio Archives](170.md) · 557 words
+- [2 U.S.C. § 171. Congressional declaration of findings and purpose as to Center for the Book](171.md) · 294 words
+- [2 U.S.C. § 172. Definitions](172.md) · 29 words
+- [2 U.S.C. § 173. Establishment of Center for the Book](173.md) · 26 words
+- [2 U.S.C. § 174. Function of Center for the Book](174.md) · 40 words
+- [2 U.S.C. § 175. Administrative provisions](175.md) · 91 words
+- [2 U.S.C. § 176. Mass Book Deacidification Facility; operation by Librarian of Congress](176.md) · 24 words
+- [2 U.S.C. § 177. Poet Laureate Consultant in Poetry](177.md) · 330 words
+- [2 U.S.C. § 179l. National Film Registry of Library of Congress](179l.md) · 76 words
+- [2 U.S.C. § 179m. Duties of Librarian of Congress](179m.md) · 749 words
+- [2 U.S.C. § 179n. National Film Preservation Board](179n.md) · 648 words
+- [2 U.S.C. § 179o. Responsibilities and powers of Board](179o.md) · 212 words
+- [2 U.S.C. § 179p. National Film Registry Collection of Library of Congress](179p.md) · 330 words
+- [2 U.S.C. § 179q. Seal of National Film Registry](179q.md) · 174 words
+- [2 U.S.C. § 179r. Remedies](179r.md) · 108 words
+- [2 U.S.C. § 179s. Limitations of remedies](179s.md) · 42 words
+- [2 U.S.C. § 179t. Staff of Board; experts and consultants](179t.md) · 101 words
+- [2 U.S.C. § 179u. Definitions](179u.md) · 141 words
+- [2 U.S.C. § 179v. Authorization of appropriations](179v.md) · 59 words
+- [2 U.S.C. § 179w. Effective date](179w.md) · 76 words
+- [2 U.S.C. § 180. Legislative information retrieval system](180.md) · 321 words
+- [2 U.S.C. § 181. Program for exchange of information among legislative branch agencies](181.md) · 249 words
+- [2 U.S.C. § 182. Cooperative Acquisitions Program Revolving Fund](182.md) · 376 words
+- [2 U.S.C. § 182a. Revolving fund for duplication services associated with audiovisual conservation center](182a.md) · 296 words
+- [2 U.S.C. § 182b. Revolving fund for sales shop and other services](182b.md) · 420 words
+- [2 U.S.C. § 182c. Revolving fund for FEDLINK program and Federal Research program](182c.md) · 522 words
+- [2 U.S.C. § 182d. Audits by Comptroller General](182d.md) · 28 words
+- [2 U.S.C. § 182e. Library of Congress National Collection Stewardship Fund](182e.md) · 345 words
+- [2 U.S.C. § 183. Written history of the House of Representatives](183.md) · 376 words
+- [2 U.S.C. § 183a. Oral history of the House of Representatives](183a.md) · 144 words
+- [2 U.S.C. § 184. Incorporation of digital collections into educational curricula](184.md) · 116 words
+- [2 U.S.C. § 185. Inspector General of the Library of Congress](185.md) · 1,813 words
+- [2 U.S.C. § 186. Library of Congress orders under task and delivery order contracts](186.md) · 178 words

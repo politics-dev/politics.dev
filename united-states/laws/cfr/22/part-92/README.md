@@ -1,0 +1,95 @@
+# 22 C.F.R. Part 92. Notarial and Related Services
+
+[Title 22. Foreign Relations](../README.md). Code id: `us/cfr/22`. 89 sections, 17,087 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 92. Notarial and Related Services
+
+- [22 C.F.R. § 92.1. Definitions](92.1.md) · 362 words
+- [22 C.F.R. § 92.2. Description of overseas notarial functions of the Department of State, record of acts](92.2.md) · 65 words
+- [22 C.F.R. § 92.3. Consular districts](92.3.md) · 44 words
+- [22 C.F.R. § 92.4. Authority of notarizing officers of the Department of State under Federal law](92.4.md) · 513 words
+- [22 C.F.R. § 92.5. Acceptability of notarial acts under State or territorial law](92.5.md) · 35 words
+- [22 C.F.R. § 92.6. Authority of notarizing officers under international practice](92.6.md) · 219 words
+- [22 C.F.R. § 92.7. Responsibility of notarizing officers of the Department of State](92.7.md) · 194 words
+- [22 C.F.R. § 92.8. Compliance with request for notarial services](92.8.md) · 78 words
+- [22 C.F.R. § 92.9. Refusals of requests for notarial services](92.9.md) · 152 words
+- [22 C.F.R. § 92.10. Specific waiver in notarial certificate](92.10.md) · 186 words
+- [22 C.F.R. § 92.11. Preparation of legal documents](92.11.md) · 222 words
+- [22 C.F.R. § 92.12. Necessity for certification of notarial acts](92.12.md) · 80 words
+- [22 C.F.R. § 92.13. Form of notarial certificate](92.13.md) · 44 words
+- [22 C.F.R. § 92.14. Venue on notarial certificates](92.14.md) · 192 words
+- [22 C.F.R. § 92.15. Signing notarial certificate](92.15.md) · 74 words
+- [22 C.F.R. § 92.16. Sealing the notarial certificate](92.16.md) · 67 words
+- [22 C.F.R. § 92.17. Fastening of pages](92.17.md) · 48 words
+- [22 C.F.R. § 92.18. Oaths and affirmations defined](92.18.md) · 137 words
+- [22 C.F.R. § 92.19. Administering an oath](92.19.md) · 67 words
+- [22 C.F.R. § 92.20. Administering an affirmation](92.20.md) · 54 words
+- [22 C.F.R. § 92.21. Notarial certificate to oath or affirmation](92.21.md) · 39 words
+- [22 C.F.R. § 92.22. “Affidavit” defined](92.22.md) · 95 words
+- [22 C.F.R. § 92.23. Taking an affidavit](92.23.md) · 73 words
+- [22 C.F.R. § 92.24. Usual form of affidavit](92.24.md) · 86 words
+- [22 C.F.R. § 92.25. Title of affidavit](92.25.md) · 75 words
+- [22 C.F.R. § 92.26. Venue on affidavit](92.26.md) · 23 words
+- [22 C.F.R. § 92.27. Affiant's allegations in affidavit](92.27.md) · 346 words
+- [22 C.F.R. § 92.28. Signature of affiant on affidavit](92.28.md) · 21 words
+- [22 C.F.R. § 92.29. Oath or affirmation to affidavit](92.29.md) · 14 words
+- [22 C.F.R. § 92.30. Acknowledgment defined](92.30.md) · 122 words
+- [22 C.F.R. § 92.31. Taking an acknowledgment](92.31.md) · 520 words
+- [22 C.F.R. § 92.32. Notarial certificate to acknowledgment](92.32.md) · 226 words
+- [22 C.F.R. § 92.33. Execution of certificate of acknowledgment](92.33.md) · 224 words
+- [22 C.F.R. § 92.34. Fastening certificate to instrument](92.34.md) · 77 words
+- [22 C.F.R. § 92.35. Errors in certificate of acknowledgment](92.35.md) · 77 words
+- [22 C.F.R. § 92.36. Authentication defined](92.36.md) · 81 words
+- [22 C.F.R. § 92.37. Authentication procedure](92.37.md) · 246 words
+- [22 C.F.R. § 92.38. Forms of certificate of authentication](92.38.md) · 210 words
+- [22 C.F.R. § 92.39. Authenticating foreign public documents (Federal procedures)](92.39.md) · 209 words
+- [22 C.F.R. § 92.40. Authentication of foreign extradition papers](92.40.md) · 9 words
+- [22 C.F.R. § 92.41. Limitations to be observed in authenticating documents](92.41.md) · 470 words
+- [22 C.F.R. § 92.42. Certification of copies of foreign records relating to land titles](92.42.md) · 45 words
+- [22 C.F.R. § 92.43. Fees for notarial services and authentications](92.43.md) · 147 words
+- [22 C.F.R. § 92.49. “Deposition” defined](92.49.md) · 42 words
+- [22 C.F.R. § 92.50. Use of depositions in court actions](92.50.md) · 85 words
+- [22 C.F.R. § 92.51. Methods of taking depositions in foreign countries](92.51.md) · 137 words
+- [22 C.F.R. § 92.52. “Deposition on notice” defined](92.52.md) · 79 words
+- [22 C.F.R. § 92.53. “Commission to take depositions” defined](92.53.md) · 123 words
+- [22 C.F.R. § 92.54. “Letters rogatory” defined](92.54.md) · 162 words
+- [22 C.F.R. § 92.55. Consular authority and responsibility for taking depositions](92.55.md) · 419 words
+- [22 C.F.R. § 92.56. Summary of procedure for taking depositions](92.56.md) · 298 words
+- [22 C.F.R. § 92.57. Oral examination of witnesses](92.57.md) · 179 words
+- [22 C.F.R. § 92.58. Examination on basis of written interrogatories](92.58.md) · 269 words
+- [22 C.F.R. § 92.59. Recording of objections](92.59.md) · 78 words
+- [22 C.F.R. § 92.60. Examination procedures](92.60.md) · 239 words
+- [22 C.F.R. § 92.61. Transcription and signing of record of examination](92.61.md) · 283 words
+- [22 C.F.R. § 92.62. Captioning and certifying depositions](92.62.md) · 73 words
+- [22 C.F.R. § 92.63. Arrangement of papers](92.63.md) · 108 words
+- [22 C.F.R. § 92.64. Filing depositions](92.64.md) · 179 words
+- [22 C.F.R. § 92.65. Depositions to prove genuineness of foreign documents](92.65.md) · 933 words
+- [22 C.F.R. § 92.66. Depositions taken before foreign officials or other persons in a foreign country](92.66.md) · 738 words
+- [22 C.F.R. § 92.67. Taking of depositions in United States pursuant to foreign letters rogatory](92.67.md) · 901 words
+- [22 C.F.R. § 92.68. Foreign Service fees and incidental costs in the taking of evidence](92.68.md) · 169 words
+- [22 C.F.R. § 92.69. Charges payable to foreign officials, witnesses, foreign counsel, and interpreters](92.69.md) · 343 words
+- [22 C.F.R. § 92.70. Special fees for depositions in connection with foreign documents](92.70.md) · 731 words
+- [22 C.F.R. § 92.71. Fees for letters rogatory executed by officials in the United States](92.71.md) · 68 words
+- [22 C.F.R. § 92.72. Services in connection with patents and patent applications](92.72.md) · 851 words
+- [22 C.F.R. § 92.73. Services in connection with trademark registrations](92.73.md) · 177 words
+- [22 C.F.R. § 92.74. Services in connection with United States securities or interests therein](92.74.md) · 182 words
+- [22 C.F.R. § 92.75. Services in connection with income tax returns](92.75.md) · 106 words
+- [22 C.F.R. § 92.76. Copying documents](92.76.md) · 113 words
+- [22 C.F.R. § 92.77. Recording documents](92.77.md) · 438 words
+- [22 C.F.R. § 92.78. Translating documents](92.78.md) · 117 words
+- [22 C.F.R. § 92.79. Procuring copies of foreign public documents](92.79.md) · 396 words
+- [22 C.F.R. § 92.80. Obtaining American vital statistics records](92.80.md) · 107 words
+- [22 C.F.R. § 92.81. Performance of legal services](92.81.md) · 415 words
+- [22 C.F.R. § 92.82. Recommending attorneys or notaries](92.82.md) · 203 words
+- [22 C.F.R. § 92.84. Legal process defined](92.84.md) · 23 words
+- [22 C.F.R. § 92.85. Service of legal process usually prohibited](92.85.md) · 41 words
+- [22 C.F.R. § 92.86. Consular responsibility for serving subpoenas](92.86.md) · 51 words
+- [22 C.F.R. § 92.87. Consular responsibility for serving orders to show cause](92.87.md) · 49 words
+- [22 C.F.R. § 92.88. Consular procedure](92.88.md) · 171 words
+- [22 C.F.R. § 92.89. Fees for service of legal process](92.89.md) · 87 words
+- [22 C.F.R. § 92.90. Delivering documents pertaining to the revocation of naturalization](92.90.md) · 72 words
+- [22 C.F.R. § 92.91. Service of documents at request of Congressional committees](92.91.md) · 41 words
+- [22 C.F.R. § 92.92. Service of legal process under provisions of State law](92.92.md) · 112 words
+- [22 C.F.R. § 92.93. Notarial services or authentications connected with service of process by other persons](92.93.md) · 133 words
+- [22 C.F.R. § 92.94. Replying to inquiries regarding service of process or other documents](92.94.md) · 221 words
+- [22 C.F.R. § 92.95. Transportation of witnesses to the United States](92.95.md) · 77 words

@@ -1,0 +1,338 @@
+# 25 C.F.R. Part 162. Leases and Permits
+
+[Title 25. Indians](../README.md). Code id: `us/cfr/25`. 314 sections, 50,681 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 162. Leases and Permits, Subpart A. General Provisions
+
+- [25 C.F.R. § 162.001. What is the purpose of this part?](162.001.md) · 112 words
+- [25 C.F.R. § 162.002. How is this part subdivided?](162.002.md) · 186 words
+- [25 C.F.R. § 162.003. What key terms do I need to know?](162.003.md) · 1,769 words
+- [25 C.F.R. § 162.004. To what land does this part apply?](162.004.md) · 561 words
+- [25 C.F.R. § 162.005. When do I need a lease to authorize possession of Indian land?](162.005.md) · 348 words
+- [25 C.F.R. § 162.006. To what types of land use agreements does this part apply?](162.006.md) · 274 words
+- [25 C.F.R. § 162.007. To what permits does this part apply?](162.007.md) · 226 words
+- [25 C.F.R. § 162.008. Does this part apply to lease documents I submitted for approval before January 4, 2013?](162.008.md) · 145 words
+- [25 C.F.R. § 162.009. Do I need BIA approval of a subleasehold mortgage?](162.009.md) · 44 words
+- [25 C.F.R. § 162.010. How do I obtain a lease?](162.010.md) · 165 words
+- [25 C.F.R. § 162.011. How does a prospective lessee identify and contact individual Indian landowners to negotiate a lease?](162.011.md) · 99 words
+- [25 C.F.R. § 162.012. What are the consent requirements for a lease?](162.012.md) · 315 words
+- [25 C.F.R. § 162.013. Who is authorized to consent to a lease?](162.013.md) · 390 words
+- [25 C.F.R. § 162.014. What laws will apply to leases approved under this part?](162.014.md) · 342 words
+- [25 C.F.R. § 162.015. May a lease contain a preference consistent with tribal law for employment of tribal members?](162.015.md) · 32 words
+- [25 C.F.R. § 162.016. Will BIA comply with tribal laws in making lease decisions?](162.016.md) · 45 words
+- [25 C.F.R. § 162.017. What taxes apply to leases approved under this part?](162.017.md) · 163 words
+- [25 C.F.R. § 162.018. May tribes administer this part on BIA's behalf?](162.018.md) · 69 words
+- [25 C.F.R. § 162.019. May a lease address access to the leased premises by roads or other infrastructure?](162.019.md) · 60 words
+- [25 C.F.R. § 162.020. May a lease combine tracts with different Indian landowners?](162.020.md) · 107 words
+- [25 C.F.R. § 162.021. What are BIA's responsibilities in approving leases?](162.021.md) · 104 words
+- [25 C.F.R. § 162.022. What are BIA's responsibilities in administering and enforcing leases?](162.022.md) · 116 words
+- [25 C.F.R. § 162.023. What if an individual or entity takes possession of or uses Indian land without an approved lease or other proper authorization?](162.023.md) · 63 words
+- [25 C.F.R. § 162.024. May BIA take emergency action if Indian land is threatened?](162.024.md) · 109 words
+- [25 C.F.R. § 162.025. May decisions under this part be appealed?](162.025.md) · 90 words
+- [25 C.F.R. § 162.026. Who can answer questions about leasing?](162.026.md) · 38 words
+- [25 C.F.R. § 162.027. What documentation may BIA require in approving, administering, and enforcing leases?](162.027.md) · 182 words
+- [25 C.F.R. § 162.028. How may an Indian tribe obtain information about leases on its land?](162.028.md) · 29 words
+- [25 C.F.R. § 162.029. How does BIA provide notice to the parties to a lease?](162.029.md) · 178 words
+
+## Part 162. Leases and Permits, Subpart B. Agricultural Leases
+
+- [25 C.F.R. § 162.101. What key terms do I need to know for this subpart?](162.101.md) · 1,084 words
+- [25 C.F.R. § 162.105. Can tracts with different Indian landowners be unitized for agricultural leasing purposes?](162.105.md) · 117 words
+- [25 C.F.R. § 162.106. What will BIA do if possession is taken without an approved agricultural lease or other proper authorization?](162.106.md) · 105 words
+- [25 C.F.R. § 162.107. What are BIA's objectives in granting or approving agricultural leases?](162.107.md) · 197 words
+- [25 C.F.R. § 162.108. What are BIA's responsibilities in administering and enforcing agricultural leases?](162.108.md) · 140 words
+- [25 C.F.R. § 162.109. What laws, other than these regulations, will apply to agricultural leases granted or approved under this part?](162.109.md) · 196 words
+- [25 C.F.R. § 162.110. Can these regulations be administered by tribes, on the Secretary's or on BIA's behalf?](162.110.md) · 70 words
+- [25 C.F.R. § 162.111. Who owns the records associated with this subpart?](162.111.md) · 118 words
+- [25 C.F.R. § 162.112. How must records associated with this part be preserved?](162.112.md) · 170 words
+- [25 C.F.R. § 162.113. May decisions under this subpart be appealed?](162.113.md) · 26 words
+- [25 C.F.R. § 162.200. What types of leases are covered by this subpart?](162.200.md) · 30 words
+- [25 C.F.R. § 162.201. Must agricultural land be managed in accordance with a tribe's agricultural resource management plan?](162.201.md) · 206 words
+- [25 C.F.R. § 162.202. How will tribal laws be enforced on agricultural land?](162.202.md) · 214 words
+- [25 C.F.R. § 162.203. When can the regulations in this subpart be superseded or modified by tribal laws and leasing policies?](162.203.md) · 291 words
+- [25 C.F.R. § 162.204. Must notice of applicable tribal laws and leasing policies be provided?](162.204.md) · 276 words
+- [25 C.F.R. § 162.205. Can individual Indian landowners exempt their agricultural land from certain tribal leasing policies?](162.205.md) · 143 words
+- [25 C.F.R. § 162.206. Can the terms of an agricultural lease be negotiated with the Indian landowners?](162.206.md) · 39 words
+- [25 C.F.R. § 162.207. When can the Indian landowners grant an agricultural lease?](162.207.md) · 218 words
+- [25 C.F.R. § 162.208. Who can represent the Indian landowners in negotiating or granting an agricultural lease?](162.208.md) · 101 words
+- [25 C.F.R. § 162.209. When can BIA grant an agricultural lease on behalf of an Indian landowner?](162.209.md) · 187 words
+- [25 C.F.R. § 162.210. When can BIA grant a permit covering agricultural land?](162.210.md) · 115 words
+- [25 C.F.R. § 162.211. What type of valuation or evaluation methods will be applied in estimating the fair annual rental of Indian land?](162.211.md) · 110 words
+- [25 C.F.R. § 162.212. When will the BIA advertise Indian land for agricultural leases?](162.212.md) · 156 words
+- [25 C.F.R. § 162.213. What supporting documents must be provided prior to BIA's grant or approval of an agricultural lease?](162.213.md) · 98 words
+- [25 C.F.R. § 162.214. How and when will BIA decide whether to approve an agricultural lease?](162.214.md) · 295 words
+- [25 C.F.R. § 162.215. When will an agricultural lease be effective?](162.215.md) · 62 words
+- [25 C.F.R. § 162.216. When will a BIA decision to approve an agricultural lease be effective?](162.216.md) · 24 words
+- [25 C.F.R. § 162.217. Must an agricultural lease or permit be recorded?](162.217.md) · 71 words
+- [25 C.F.R. § 162.218. Is there a standard agricultural lease form?](162.218.md) · 46 words
+- [25 C.F.R. § 162.219. Are there any provisions that must be included in an agricultural lease?](162.219.md) · 167 words
+- [25 C.F.R. § 162.220. Are there any formal requirements that must be satisfied in the execution of an agricultural lease?](162.220.md) · 125 words
+- [25 C.F.R. § 162.221. How should the land be described in an agricultural lease?](162.221.md) · 74 words
+- [25 C.F.R. § 162.222. How much rent must be paid under an agricultural lease?](162.222.md) · 218 words
+- [25 C.F.R. § 162.223. Must the rent be adjusted under an agricultural lease?](162.223.md) · 158 words
+- [25 C.F.R. § 162.224. When are rent payments due under an agricultural lease?](162.224.md) · 66 words
+- [25 C.F.R. § 162.225. Will untimely rent payments made under an agricultural lease be subject to interest charges or late payment penalties?](162.225.md) · 104 words
+- [25 C.F.R. § 162.226. To whom can rent payments be made under an agricultural lease?](162.226.md) · 227 words
+- [25 C.F.R. § 162.227. What form of rent payment can be accepted under an agricultural lease?](162.227.md) · 75 words
+- [25 C.F.R. § 162.228. What other types of payments are required under an agricultural lease?](162.228.md) · 114 words
+- [25 C.F.R. § 162.229. How long can the term of an agricultural lease run?](162.229.md) · 158 words
+- [25 C.F.R. § 162.230. Can an agricultural lease be amended, assigned, sublet, or mortgaged?](162.230.md) · 205 words
+- [25 C.F.R. § 162.231. How can the land be used under an agricultural lease?](162.231.md) · 110 words
+- [25 C.F.R. § 162.232. Can improvements be made under an agricultural lease?](162.232.md) · 46 words
+- [25 C.F.R. § 162.233. Who will own the improvements made under an agricultural lease?](162.233.md) · 167 words
+- [25 C.F.R. § 162.234. Must a tenant provide a bond under an agricultural lease?](162.234.md) · 100 words
+- [25 C.F.R. § 162.235. What form of bond can be accepted under an agricultural lease?](162.235.md) · 316 words
+- [25 C.F.R. § 162.236. How will a cash bond be administered?](162.236.md) · 62 words
+- [25 C.F.R. § 162.237. What insurance is required under an agricultural lease?](162.237.md) · 60 words
+- [25 C.F.R. § 162.238. What indemnities are required under an agricultural lease?](162.238.md) · 136 words
+- [25 C.F.R. § 162.239. How will payment rights and obligations relating to agricultural land be allocated between the Indian landowners and the tenant?](162.239.md) · 109 words
+- [25 C.F.R. § 162.240. Can an agricultural lease provide for negotiated remedies in the event of a violation?](162.240.md) · 191 words
+- [25 C.F.R. § 162.241. Will administrative fees be charged for actions relating to agricultural leases?](162.241.md) · 154 words
+- [25 C.F.R. § 162.242. How will BIA decide whether to approve an amendment to an agricultural lease?](162.242.md) · 54 words
+- [25 C.F.R. § 162.243. How will BIA decide whether to approve an assignment or sublease under an agricultural lease?](162.243.md) · 209 words
+- [25 C.F.R. § 162.244. How will BIA decide whether to approve a leasehold mortgage under an agricultural lease?](162.244.md) · 211 words
+- [25 C.F.R. § 162.245. When will a BIA decision to approve an amendment, assignment, sublease, or mortgage under an agricultural lease be effective?](162.245.md) · 52 words
+- [25 C.F.R. § 162.246. Must an amendment, assignment, sublease, or mortgage approved under an agricultural lease be recorded?](162.246.md) · 40 words
+- [25 C.F.R. § 162.247. Will BIA notify a tenant when a rent payment is due under an agricultural lease?](162.247.md) · 50 words
+- [25 C.F.R. § 162.248. What will BIA do if rent payments are not made in the time and manner required by an agricultural lease?](162.248.md) · 389 words
+- [25 C.F.R. § 162.249. Will any special fees be assessed on delinquent rent payments due under an agricultural lease?](162.249.md) · 126 words
+- [25 C.F.R. § 162.250. How will BIA determine whether the activities of a tenant under an agricultural lease are in compliance with the terms of the lease?](162.250.md) · 70 words
+- [25 C.F.R. § 162.251. What will BIA do in the event of a violation under an agricultural lease?](162.251.md) · 101 words
+- [25 C.F.R. § 162.252. What will BIA do if a violation of an agricultural lease is not cured within the requisite time period?](162.252.md) · 305 words
+- [25 C.F.R. § 162.253. Will BIA's regulations concerning appeal bonds apply to cancellation decisions involving agricultural leases?](162.253.md) · 129 words
+- [25 C.F.R. § 162.254. When will a cancellation of an agricultural lease be effective?](162.254.md) · 118 words
+- [25 C.F.R. § 162.255. Can BIA take emergency action if the leased premises are threatened with immediate and significant harm?](162.255.md) · 81 words
+- [25 C.F.R. § 162.256. What will BIA do if a tenant holds over after the expiration or cancellation of an agricultural lease?](162.256.md) · 84 words
+
+## Part 162. Leases and Permits, Subpart C. Residential Leases
+
+- [25 C.F.R. § 162.301. What types of leases does this subpart cover?](162.301.md) · 91 words
+- [25 C.F.R. § 162.302. Is there a model residential lease form?](162.302.md) · 111 words
+- [25 C.F.R. § 162.303. Who needs a lease for housing for public purposes?](162.303.md) · 79 words
+- [25 C.F.R. § 162.311. How long may the term of a residential lease run?](162.311.md) · 227 words
+- [25 C.F.R. § 162.312. What must the lease include if it contains an option to renew?](162.312.md) · 135 words
+- [25 C.F.R. § 162.313. Are there mandatory provisions that a residential lease must contain?](162.313.md) · 462 words
+- [25 C.F.R. § 162.314. May permanent improvements be made under a residential lease?](162.314.md) · 60 words
+- [25 C.F.R. § 162.315. How must a residential lease address ownership of permanent improvements?](162.315.md) · 150 words
+- [25 C.F.R. § 162.316. How will BIA enforce removal requirements in a residential lease?](162.316.md) · 54 words
+- [25 C.F.R. § 162.317. How must a residential lease describe the land?](162.317.md) · 84 words
+- [25 C.F.R. § 162.320. How much rent must be paid under a residential lease of tribal land?](162.320.md) · 151 words
+- [25 C.F.R. § 162.321. How much rent must be paid under a residential lease of individually owned Indian land?](162.321.md) · 256 words
+- [25 C.F.R. § 162.322. How will BIA determine fair market rental for a residential lease?](162.322.md) · 129 words
+- [25 C.F.R. § 162.323. When are rental payments due under a residential lease?](162.323.md) · 64 words
+- [25 C.F.R. § 162.324. Must a residential lease specify who receives rental payments?](162.324.md) · 267 words
+- [25 C.F.R. § 162.325. What form of payment is acceptable under a residential lease?](162.325.md) · 76 words
+- [25 C.F.R. § 162.326. May a residential lease provide for non-monetary or varying types of compensation?](162.326.md) · 148 words
+- [25 C.F.R. § 162.327. Will BIA notify a lessee when a payment is due under a residential lease?](162.327.md) · 50 words
+- [25 C.F.R. § 162.328. Must a residential lease provide for rental reviews or adjustments?](162.328.md) · 292 words
+- [25 C.F.R. § 162.329. What other types of payments are required under a residential lease?](162.329.md) · 114 words
+- [25 C.F.R. § 162.334. Is a performance bond required for a residential lease document?](162.334.md) · 23 words
+- [25 C.F.R. § 162.335. Is insurance required for a residential lease document?](162.335.md) · 16 words
+- [25 C.F.R. § 162.338. What documents are required for BIA approval of a residential lease?](162.338.md) · 274 words
+- [25 C.F.R. § 162.339. Will BIA review a proposed residential lease before or during preparation of the NEPA review documentation?](162.339.md) · 74 words
+- [25 C.F.R. § 162.340. What is the approval process for a residential lease?](162.340.md) · 363 words
+- [25 C.F.R. § 162.341. How will BIA decide whether to approve a residential lease?](162.341.md) · 87 words
+- [25 C.F.R. § 162.342. When will a residential lease be effective?](162.342.md) · 63 words
+- [25 C.F.R. § 162.343. Must a residential lease document be recorded?](162.343.md) · 133 words
+- [25 C.F.R. § 162.344. Will BIA require an appeal bond for an appeal of a decision on a residential lease document?](162.344.md) · 18 words
+- [25 C.F.R. § 162.345. May the parties amend a residential lease?](162.345.md) · 36 words
+- [25 C.F.R. § 162.346. What are the consent requirements for an amendment of a residential lease?](162.346.md) · 265 words
+- [25 C.F.R. § 162.347. What is the approval process for an amendment of a residential lease?](162.347.md) · 127 words
+- [25 C.F.R. § 162.348. How will BIA decide whether to approve an amendment of a residential lease?](162.348.md) · 110 words
+- [25 C.F.R. § 162.349. May a lessee assign a residential lease?](162.349.md) · 122 words
+- [25 C.F.R. § 162.350. What are the consent requirements for an assignment of a residential lease?](162.350.md) · 231 words
+- [25 C.F.R. § 162.351. What is the approval process for an assignment of a residential lease?](162.351.md) · 96 words
+- [25 C.F.R. § 162.352. How will BIA decide whether to approve an assignment of a residential lease?](162.352.md) · 161 words
+- [25 C.F.R. § 162.353. May a lessee sublease a residential lease?](162.353.md) · 82 words
+- [25 C.F.R. § 162.354. What are the consent requirements for a sublease of a residential lease?](162.354.md) · 202 words
+- [25 C.F.R. § 162.355. What is the approval process for a sublease of a residential lease?](162.355.md) · 110 words
+- [25 C.F.R. § 162.356. How will BIA decide whether to approve a sublease of a residential lease?](162.356.md) · 156 words
+- [25 C.F.R. § 162.357. May a lessee mortgage a residential lease?](162.357.md) · 54 words
+- [25 C.F.R. § 162.358. What are the consent requirements for a leasehold mortgage of a residential lease?](162.358.md) · 229 words
+- [25 C.F.R. § 162.359. What is the approval process for a leasehold mortgage of a residential lease?](162.359.md) · 91 words
+- [25 C.F.R. § 162.360. How will BIA decide whether to approve a leasehold mortgage of a residential lease?](162.360.md) · 140 words
+- [25 C.F.R. § 162.361. When will an amendment, assignment, sublease, or leasehold mortgage of a residential lease be effective?](162.361.md) · 153 words
+- [25 C.F.R. § 162.362. What happens if BIA disapproves an amendment, assignment, sublease, or leasehold mortgage?](162.362.md) · 37 words
+- [25 C.F.R. § 162.363. What happens if BIA does not meet a deadline for issuing a decision on a lease document?](162.363.md) · 300 words
+- [25 C.F.R. § 162.364. May BIA investigate compliance with a residential lease?](162.364.md) · 71 words
+- [25 C.F.R. § 162.365. May a residential lease provide for negotiated remedies if there is a violation?](162.365.md) · 327 words
+- [25 C.F.R. § 162.366. What will BIA do about a violation of a residential lease?](162.366.md) · 380 words
+- [25 C.F.R. § 162.367. What will BIA do if the lessee does not cure a violation of a residential lease on time?](162.367.md) · 410 words
+- [25 C.F.R. § 162.368. Will late payment charges or special fees apply to delinquent payments due under a residential lease?](162.368.md) · 132 words
+- [25 C.F.R. § 162.369. How will payment rights relating to a residential lease be allocated?](162.369.md) · 51 words
+- [25 C.F.R. § 162.370. When will a cancellation of a residential lease be effective?](162.370.md) · 84 words
+- [25 C.F.R. § 162.371. What will BIA do if a lessee remains in possession after a residential lease expires or is terminated or cancelled?](162.371.md) · 99 words
+- [25 C.F.R. § 162.372. Will BIA appeal bond regulations apply to cancellation decisions involving residential leases?](162.372.md) · 69 words
+- [25 C.F.R. § 162.373. When will BIA issue a decision on an appeal from a residential leasing decision?](162.373.md) · 20 words
+- [25 C.F.R. § 162.374. What happens if the lessee abandons the leased premises?](162.374.md) · 35 words
+
+## Part 162. Leases and Permits, Subpart D. Business Leases
+
+- [25 C.F.R. § 162.401. What types of leases does this subpart cover?](162.401.md) · 111 words
+- [25 C.F.R. § 162.402. Is there a model business lease form?](162.402.md) · 68 words
+- [25 C.F.R. § 162.411. How long may the term of a business lease run?](162.411.md) · 163 words
+- [25 C.F.R. § 162.412. What must the lease include if it contains an option to renew?](162.412.md) · 137 words
+- [25 C.F.R. § 162.413. Are there mandatory provisions that a business lease must contain?](162.413.md) · 533 words
+- [25 C.F.R. § 162.414. May permanent improvements be made under a business lease?](162.414.md) · 59 words
+- [25 C.F.R. § 162.415. How must a business lease address ownership of permanent improvements?](162.415.md) · 175 words
+- [25 C.F.R. § 162.416. How will BIA enforce removal requirements in a business lease?](162.416.md) · 75 words
+- [25 C.F.R. § 162.417. What requirements for due diligence must a business lease include?](162.417.md) · 182 words
+- [25 C.F.R. § 162.418. How must a business lease describe the land?](162.418.md) · 84 words
+- [25 C.F.R. § 162.419. May a business lease allow compatible uses?](162.419.md) · 60 words
+- [25 C.F.R. § 162.420. How much monetary compensation must be paid under a business lease of tribal land?](162.420.md) · 155 words
+- [25 C.F.R. § 162.421. How much monetary compensation must be paid under a business lease of individually owned Indian land?](162.421.md) · 390 words
+- [25 C.F.R. § 162.422. How will BIA determine fair market rental for a business lease?](162.422.md) · 139 words
+- [25 C.F.R. § 162.423. When are monetary compensation payments due under a business lease?](162.423.md) · 65 words
+- [25 C.F.R. § 162.424. Must a business lease specify who receives monetary compensation payments?](162.424.md) · 268 words
+- [25 C.F.R. § 162.425. What form of monetary compensation payment is acceptable under a business lease?](162.425.md) · 76 words
+- [25 C.F.R. § 162.426. May the business lease provide for non-monetary or varying types of compensation?](162.426.md) · 162 words
+- [25 C.F.R. § 162.427. Will BIA notify a lessee when a payment is due under a business lease?](162.427.md) · 50 words
+- [25 C.F.R. § 162.428. Must a business lease provide for compensation reviews or adjustments?](162.428.md) · 299 words
+- [25 C.F.R. § 162.429. What other types of payments are required under a business lease?](162.429.md) · 148 words
+- [25 C.F.R. § 162.434. Must a lessee provide a performance bond for a business lease?](162.434.md) · 438 words
+- [25 C.F.R. § 162.435. What forms of security are acceptable under a business lease?](162.435.md) · 188 words
+- [25 C.F.R. § 162.436. What is the release process for a performance bond or alternative form of security under a business lease?](162.436.md) · 98 words
+- [25 C.F.R. § 162.437. Must a lessee provide insurance for a business lease?](162.437.md) · 137 words
+- [25 C.F.R. § 162.438. What documents are required for BIA approval of a business lease?](162.438.md) · 378 words
+- [25 C.F.R. § 162.439. Will BIA review a proposed business lease before or during preparation of the NEPA review documentation?](162.439.md) · 74 words
+- [25 C.F.R. § 162.440. What is the approval process for a business lease?](162.440.md) · 415 words
+- [25 C.F.R. § 162.441. How will BIA decide whether to approve a business lease?](162.441.md) · 86 words
+- [25 C.F.R. § 162.442. When will a business lease be effective?](162.442.md) · 63 words
+- [25 C.F.R. § 162.443. Must a business lease document be recorded?](162.443.md) · 123 words
+- [25 C.F.R. § 162.444. Will BIA require an appeal bond for an appeal of a decision on a business lease document?](162.444.md) · 117 words
+- [25 C.F.R. § 162.445. May the parties amend a business lease?](162.445.md) · 36 words
+- [25 C.F.R. § 162.446. What are the consent requirements for an amendment to a business lease?](162.446.md) · 273 words
+- [25 C.F.R. § 162.447. What is the approval process for an amendment to a business lease?](162.447.md) · 198 words
+- [25 C.F.R. § 162.448. How will BIA decide whether to approve an amendment to a business lease?](162.448.md) · 112 words
+- [25 C.F.R. § 162.449. May a lessee assign a business lease?](162.449.md) · 177 words
+- [25 C.F.R. § 162.450. What are the consent requirements for an assignment of a business lease?](162.450.md) · 214 words
+- [25 C.F.R. § 162.451. What is the approval process for an assignment of a business lease?](162.451.md) · 96 words
+- [25 C.F.R. § 162.452. How will BIA decide whether to approve an assignment of a business lease?](162.452.md) · 212 words
+- [25 C.F.R. § 162.453. May a lessee sublease a business lease?](162.453.md) · 112 words
+- [25 C.F.R. § 162.454. What are the consent requirements for a sublease of a business lease?](162.454.md) · 193 words
+- [25 C.F.R. § 162.455. What is the approval process for a sublease of a business lease?](162.455.md) · 203 words
+- [25 C.F.R. § 162.456. How will BIA decide whether to approve a sublease of a business lease?](162.456.md) · 158 words
+- [25 C.F.R. § 162.457. May a lessee mortgage a business lease?](162.457.md) · 53 words
+- [25 C.F.R. § 162.458. What are the consent requirements for a leasehold mortgage of a business lease?](162.458.md) · 229 words
+- [25 C.F.R. § 162.459. What is the approval process for a leasehold mortgage of a business lease?](162.459.md) · 92 words
+- [25 C.F.R. § 162.460. How will BIA decide whether to approve a leasehold mortgage of a business lease?](162.460.md) · 149 words
+- [25 C.F.R. § 162.461. When will an amendment, assignment, sublease, or leasehold mortgage of a business lease be effective?](162.461.md) · 204 words
+- [25 C.F.R. § 162.462. What happens if BIA disapproves an amendment, assignment, sublease, or leasehold mortgage of a business lease?](162.462.md) · 37 words
+- [25 C.F.R. § 162.463. What happens if BIA does not meet a deadline for issuing a decision on a lease document?](162.463.md) · 297 words
+- [25 C.F.R. § 162.464. May BIA investigate compliance with a business lease?](162.464.md) · 72 words
+- [25 C.F.R. § 162.465. May a business lease provide for negotiated remedies if there is a violation?](162.465.md) · 329 words
+- [25 C.F.R. § 162.466. What will BIA do about a violation of a business lease?](162.466.md) · 377 words
+- [25 C.F.R. § 162.467. What will BIA do if the lessee does not cure a violation of a business lease on time?](162.467.md) · 416 words
+- [25 C.F.R. § 162.468. Will late payment charges or special fees apply to delinquent payments due under a business lease?](162.468.md) · 133 words
+- [25 C.F.R. § 162.469. How will payment rights relating to a business lease be allocated?](162.469.md) · 53 words
+- [25 C.F.R. § 162.470. When will a cancellation of a business lease be effective?](162.470.md) · 84 words
+- [25 C.F.R. § 162.471. What will BIA do if a lessee remains in possession after a business lease expires or is terminated or cancelled?](162.471.md) · 99 words
+- [25 C.F.R. § 162.472. Will BIA appeal bond regulations apply to cancellation decisions involving business leases?](162.472.md) · 69 words
+- [25 C.F.R. § 162.473. When will BIA issue a decision on an appeal from a business leasing decision?](162.473.md) · 21 words
+- [25 C.F.R. § 162.474. What happens if the lessee abandons the leased premises?](162.474.md) · 35 words
+
+## Part 162. Leases and Permits, Subpart E. Wind and Solar Resource Leases
+
+- [25 C.F.R. § 162.501. What types of leases does this subpart cover?](162.501.md) · 188 words
+- [25 C.F.R. § 162.502. Who must obtain a WEEL or WSR lease?](162.502.md) · 132 words
+- [25 C.F.R. § 162.503. Is there a model WEEL or WSR lease?](162.503.md) · 71 words
+- [25 C.F.R. § 162.511. What is the purpose of a WEEL?](162.511.md) · 62 words
+- [25 C.F.R. § 162.512. How long may the term of a WEEL run?](162.512.md) · 136 words
+- [25 C.F.R. § 162.513. Are there mandatory provisions a WEEL must contain?](162.513.md) · 472 words
+- [25 C.F.R. § 162.514. May permanent improvements be made under a WEEL?](162.514.md) · 108 words
+- [25 C.F.R. § 162.515. How must a WEEL address ownership of permanent improvements?](162.515.md) · 173 words
+- [25 C.F.R. § 162.516. How will BIA enforce removal requirements in a WEEL?](162.516.md) · 52 words
+- [25 C.F.R. § 162.517. What requirements for due diligence must a WEEL include?](162.517.md) · 161 words
+- [25 C.F.R. § 162.518. How must a WEEL describe the land?](162.518.md) · 83 words
+- [25 C.F.R. § 162.519. May a WEEL allow for compatible uses by the Indian landowner?](162.519.md) · 60 words
+- [25 C.F.R. § 162.520. Who owns the energy resource information obtained under the WEEL?](162.520.md) · 103 words
+- [25 C.F.R. § 162.521. May a lessee incorporate its WEEL analyses into its WSR lease analyses?](162.521.md) · 41 words
+- [25 C.F.R. § 162.522. May a WEEL contain an option for the lessee to enter into a WSR lease?](162.522.md) · 57 words
+- [25 C.F.R. § 162.523. How much compensation must be paid under a WEEL?](162.523.md) · 58 words
+- [25 C.F.R. § 162.524. Will BIA require a valuation for a WEEL?](162.524.md) · 9 words
+- [25 C.F.R. § 162.525. Must a lessee provide a performance bond for a WEEL?](162.525.md) · 19 words
+- [25 C.F.R. § 162.527. Must a lessee provide insurance for a WEEL?](162.527.md) · 153 words
+- [25 C.F.R. § 162.528. What documents are required for BIA approval of a WEEL?](162.528.md) · 296 words
+- [25 C.F.R. § 162.529. Will BIA review a proposed WEEL before or during preparation of the NEPA review documentation?](162.529.md) · 67 words
+- [25 C.F.R. § 162.530. What is the approval process for a WEEL?](162.530.md) · 443 words
+- [25 C.F.R. § 162.531. How will BIA decide whether to approve a WEEL?](162.531.md) · 85 words
+- [25 C.F.R. § 162.532. When will a WEEL be effective?](162.532.md) · 106 words
+- [25 C.F.R. § 162.533. Must a WEEL lease document be recorded?](162.533.md) · 121 words
+- [25 C.F.R. § 162.534. May the parties amend, assign, sublease, or mortgage a WEEL?](162.534.md) · 25 words
+- [25 C.F.R. § 162.535. What effectiveness, compliance, and enforcement provisions apply to WEELs?](162.535.md) · 39 words
+- [25 C.F.R. § 162.536. Under what circumstances may a WEEL be terminated?](162.536.md) · 16 words
+- [25 C.F.R. § 162.538. What is the purpose of a WSR lease?](162.538.md) · 62 words
+- [25 C.F.R. § 162.539. Must I obtain a WEEL before obtaining a WSR lease?](162.539.md) · 43 words
+- [25 C.F.R. § 162.540. How long may the term of a WSR lease run?](162.540.md) · 164 words
+- [25 C.F.R. § 162.541. What must the lease include if it contains an option to renew?](162.541.md) · 137 words
+- [25 C.F.R. § 162.542. Are there mandatory provisions a WSR lease must contain?](162.542.md) · 547 words
+- [25 C.F.R. § 162.543. May permanent improvements be made under a WSR lease?](162.543.md) · 110 words
+- [25 C.F.R. § 162.544. How must a WSR lease address ownership of permanent improvements?](162.544.md) · 175 words
+- [25 C.F.R. § 162.545. How will BIA enforce removal requirements in a WSR lease?](162.545.md) · 70 words
+- [25 C.F.R. § 162.546. What requirements for due diligence must a WSR lease include?](162.546.md) · 218 words
+- [25 C.F.R. § 162.547. How must a WSR lease describe the land?](162.547.md) · 84 words
+- [25 C.F.R. § 162.548. May a WSR lease allow compatible uses?](162.548.md) · 72 words
+- [25 C.F.R. § 162.549. How much monetary compensation must be paid under a WSR lease of tribal land?](162.549.md) · 154 words
+- [25 C.F.R. § 162.550. How much monetary compensation must be paid under a WSR lease of individually owned Indian land?](162.550.md) · 453 words
+- [25 C.F.R. § 162.551. How will BIA determine fair market rental for a WSR lease?](162.551.md) · 139 words
+- [25 C.F.R. § 162.552. When are monetary compensation payments due under a WSR lease?](162.552.md) · 65 words
+- [25 C.F.R. § 162.553. Must a WSR lease specify who receives monetary compensation payments?](162.553.md) · 267 words
+- [25 C.F.R. § 162.554. What form of monetary compensation payment is acceptable under a WSR lease?](162.554.md) · 76 words
+- [25 C.F.R. § 162.555. May a WSR lease provide for non-monetary or varying types of compensation?](162.555.md) · 163 words
+- [25 C.F.R. § 162.556. Will BIA notify a lessee when a payment is due under a WSR lease?](162.556.md) · 49 words
+- [25 C.F.R. § 162.557. Must a WSR lease provide for compensation reviews or adjustments?](162.557.md) · 292 words
+- [25 C.F.R. § 162.558. What other types of payments are required under a WSR lease?](162.558.md) · 149 words
+- [25 C.F.R. § 162.559. Must a lessee provide a performance bond for a WSR lease?](162.559.md) · 431 words
+- [25 C.F.R. § 162.560. What forms of security are acceptable under a WSR lease?](162.560.md) · 191 words
+- [25 C.F.R. § 162.561. What is the release process for a performance bond or alternative form of security under a WSR lease?](162.561.md) · 98 words
+- [25 C.F.R. § 162.562. Must a lessee provide insurance for a WSR lease?](162.562.md) · 137 words
+- [25 C.F.R. § 162.563. What documents are required for BIA approval of a WSR lease?](162.563.md) · 373 words
+- [25 C.F.R. § 162.564. Will BIA review a proposed WSR lease before or during preparation of the NEPA review documentation?](162.564.md) · 74 words
+- [25 C.F.R. § 162.565. What is the approval process for a WSR lease?](162.565.md) · 414 words
+- [25 C.F.R. § 162.566. How will BIA decide whether to approve a WSR lease?](162.566.md) · 88 words
+- [25 C.F.R. § 162.567. When will a WSR lease be effective?](162.567.md) · 62 words
+- [25 C.F.R. § 162.568. Must a WSR lease document be recorded?](162.568.md) · 121 words
+- [25 C.F.R. § 162.569. Will BIA require an appeal bond for an appeal of a decision on a WSR lease document?](162.569.md) · 118 words
+- [25 C.F.R. § 162.570. May the parties amend a WSR lease?](162.570.md) · 36 words
+- [25 C.F.R. § 162.571. What are the consent requirements for an amendment to a WSR lease?](162.571.md) · 270 words
+- [25 C.F.R. § 162.572. What is the approval process for an amendment to a WSR lease?](162.572.md) · 198 words
+- [25 C.F.R. § 162.573. How will BIA decide whether to approve an amendment to a WSR lease?](162.573.md) · 112 words
+- [25 C.F.R. § 162.574. May a lessee assign a WSR lease?](162.574.md) · 177 words
+- [25 C.F.R. § 162.575. What are the consent requirements for an assignment of a WSR lease?](162.575.md) · 210 words
+- [25 C.F.R. § 162.576. What is the approval process for an assignment of a WSR lease?](162.576.md) · 98 words
+- [25 C.F.R. § 162.577. How will BIA decide whether to approve an assignment of a WSR lease?](162.577.md) · 212 words
+- [25 C.F.R. § 162.578. May a lessee sublease a WSR lease?](162.578.md) · 100 words
+- [25 C.F.R. § 162.579. What are the consent requirements for a sublease of a WSR lease?](162.579.md) · 195 words
+- [25 C.F.R. § 162.580. What is the approval process for a sublease of a WSR lease?](162.580.md) · 208 words
+- [25 C.F.R. § 162.581. How will BIA decide whether to approve a sublease of a WSR lease?](162.581.md) · 148 words
+- [25 C.F.R. § 162.582. May a lessee mortgage a WSR lease?](162.582.md) · 53 words
+- [25 C.F.R. § 162.583. What are the consent requirements for a leasehold mortgage of a WSR lease?](162.583.md) · 225 words
+- [25 C.F.R. § 162.584. What is the approval process for a leasehold mortgage of a WSR lease?](162.584.md) · 92 words
+- [25 C.F.R. § 162.585. How will BIA decide whether to approve a leasehold mortgage of a WSR lease?](162.585.md) · 149 words
+- [25 C.F.R. § 162.586. When will an amendment, assignment, sublease, or leasehold mortgage of a WSR lease be effective?](162.586.md) · 201 words
+- [25 C.F.R. § 162.587. What happens if BIA disapproves an amendment, assignment, sublease, or leasehold mortgage of a WSR lease?](162.587.md) · 37 words
+- [25 C.F.R. § 162.588. What happens if BIA does not meet a deadline for issuing a decision on a lease document?](162.588.md) · 297 words
+- [25 C.F.R. § 162.589. May BIA investigate compliance with a WSR lease?](162.589.md) · 72 words
+- [25 C.F.R. § 162.590. May a WSR lease provide for negotiated remedies if there is a violation?](162.590.md) · 329 words
+- [25 C.F.R. § 162.591. What will BIA do about a violation of a WSR lease?](162.591.md) · 376 words
+- [25 C.F.R. § 162.592. What will BIA do if a lessee does not cure a violation of a WSR lease on time?](162.592.md) · 416 words
+- [25 C.F.R. § 162.593. Will late payment charges or special fees apply to delinquent payments due under a WSR lease?](162.593.md) · 132 words
+- [25 C.F.R. § 162.594. How will payment rights relating to WSR leases be allocated?](162.594.md) · 51 words
+- [25 C.F.R. § 162.595. When will a cancellation of a WSR lease be effective?](162.595.md) · 84 words
+- [25 C.F.R. § 162.596. What will BIA do if a lessee remains in possession after a WSR lease expires or is terminated or cancelled?](162.596.md) · 99 words
+- [25 C.F.R. § 162.597. Will BIA appeal bond regulations apply to cancellation decisions involving WSR leases?](162.597.md) · 69 words
+- [25 C.F.R. § 162.598. When will BIA issue a decision on an appeal from a WSR leasing decision?](162.598.md) · 21 words
+- [25 C.F.R. § 162.599. What happens if the lessee abandons the leased premises?](162.599.md) · 35 words
+
+## Part 162. Leases and Permits, Subpart F. Special Requirements for Certain Reservations
+
+- [25 C.F.R. § 162.600. Crow Reservation](162.600.md) · 831 words
+- [25 C.F.R. § 162.601. Fort Belknap Reservation](162.601.md) · 42 words
+- [25 C.F.R. § 162.602. Cabazon, Augustine, and Torres-Martinez Reservations, California](162.602.md) · 206 words
+- [25 C.F.R. § 162.603. San Xavier and Salt River Pima-Maricopa Reservations](162.603.md) · 512 words
+
+## Part 162. Leases and Permits, Subpart G. Records
+
+- [25 C.F.R. § 162.701. Who owns the records associated with this part?](162.701.md) · 109 words
+- [25 C.F.R. § 162.702. How must records associated with this part be preserved?](162.702.md) · 175 words
+- [25 C.F.R. § 162.703. How does the Paperwork Reduction Act affect this part?](162.703.md) · 65 words

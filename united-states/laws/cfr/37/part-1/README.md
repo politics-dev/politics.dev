@@ -1,0 +1,364 @@
+# 37 C.F.R. Part 1. Rules of Practice in Patent Cases
+
+[Title 37. Patents, Trademarks, and Copyrights](../README.md). Code id: `us/cfr/37`. 334 sections, 133,170 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 1. Rules of Practice in Patent Cases, Subpart A. General Provisions
+
+- [37 C.F.R. § 1.1. Addresses for non-trademark correspondence with the United States Patent and Trademark Office](1.1.md) · 806 words
+- [37 C.F.R. § 1.2. Business to be transacted in writing](1.2.md) · 72 words
+- [37 C.F.R. § 1.3. Business to be conducted with decorum and courtesy](1.3.md) · 68 words
+- [37 C.F.R. § 1.4. Nature of correspondence and signature requirements](1.4.md) · 1,634 words
+- [37 C.F.R. § 1.5. Identification of patent, patent application, or patent-related proceeding](1.5.md) · 513 words
+- [37 C.F.R. § 1.6. Receipt of correspondence](1.6.md) · 1,083 words
+- [37 C.F.R. § 1.7. Times for taking action; Expiration on Saturday, Sunday or Federal holiday](1.7.md) · 164 words
+- [37 C.F.R. § 1.8. Certificate of mailing or transmission](1.8.md) · 712 words
+- [37 C.F.R. § 1.9. Definitions](1.9.md) · 722 words
+- [37 C.F.R. § 1.10. Filing of correspondence by Priority Mail Express®](1.10.md) · 1,631 words
+- [37 C.F.R. § 1.11. Files open to the public](1.11.md) · 406 words
+- [37 C.F.R. § 1.12. Assignment records open to public inspection](1.12.md) · 422 words
+- [37 C.F.R. § 1.13. Copies and certified copies](1.13.md) · 151 words
+- [37 C.F.R. § 1.14. Patent applications preserved in confidence](1.14.md) · 2,840 words
+- [37 C.F.R. § 1.16. National application filing, search, and examination fees](1.16.md) · 1,414 words
+- [37 C.F.R. § 1.17. Patent application and reexamination processing fees](1.17.md) · 2,892 words
+- [37 C.F.R. § 1.18. Patent post allowance (including issue) fees](1.18.md) · 319 words
+- [37 C.F.R. § 1.19. Document supply fees](1.19.md) · 440 words
+- [37 C.F.R. § 1.20. Post-issuance fees](1.20.md) · 1,349 words
+- [37 C.F.R. § 1.21. Miscellaneous fees and charges](1.21.md) · 717 words
+- [37 C.F.R. § 1.22. Fees payable in advance](1.22.md) · 134 words
+- [37 C.F.R. § 1.23. Methods of payment](1.23.md) · 288 words
+- [37 C.F.R. § 1.25. Deposit accounts](1.25.md) · 695 words
+- [37 C.F.R. § 1.26. Refunds](1.26.md) · 494 words
+- [37 C.F.R. § 1.27. Definition of small entities and establishing status as a small entity to permit payment of small entity fees; when a determination of entitlement to small entity status and notification of loss of entitlement to small entity status are required; fraud on the Office](1.27.md) · 2,295 words
+- [37 C.F.R. § 1.28. Refunds when small entity status is later established; how errors in small entity status are excused](1.28.md) · 758 words
+- [37 C.F.R. § 1.29. Micro entity status](1.29.md) · 1,664 words
+
+## Part 1. Rules of Practice in Patent Cases, Subpart B. National Processing Provisions
+
+- [37 C.F.R. § 1.31. Applicant and patent owner may be represented by one or more patent practitioners or joint inventors](1.31.md) · 144 words
+- [37 C.F.R. § 1.32. Power of attorney](1.32.md) · 706 words
+- [37 C.F.R. § 1.33. Correspondence respecting patent applications, patent reexamination proceedings, and other proceedings](1.33.md) · 771 words
+- [37 C.F.R. § 1.34. Acting in a representative capacity](1.34.md) · 111 words
+- [37 C.F.R. § 1.36. Revocation of power of attorney; withdrawal of patent attorney or agent](1.36.md) · 372 words
+- [37 C.F.R. § 1.41. Inventorship](1.41.md) · 507 words
+- [37 C.F.R. § 1.42. Applicant for patent](1.42.md) · 242 words
+- [37 C.F.R. § 1.43. Application for patent by a legal representative of a deceased or legally incapacitated inventor](1.43.md) · 81 words
+- [37 C.F.R. § 1.45. Application for patent by joint inventors](1.45.md) · 242 words
+- [37 C.F.R. § 1.46. Application for patent by an assignee, obligated assignee, or a person who otherwise shows sufficient proprietary interest in the matter](1.46.md) · 756 words
+- [37 C.F.R. § 1.48. Correction of inventorship pursuant to 35 U.S.C. 116 or correction of the name or order of names in a patent application, other than a reissue application](1.48.md) · 485 words
+- [37 C.F.R. § 1.51. General requisites of an application](1.51.md) · 298 words
+- [37 C.F.R. § 1.52. Language, paper, writing, margins, read-only optical disc specifications](1.52.md) · 2,201 words
+- [37 C.F.R. § 1.53. Application number, filing date, and completion of application](1.53.md) · 3,178 words
+- [37 C.F.R. § 1.54. Parts of application to be filed together; filing receipt](1.54.md) · 95 words
+- [37 C.F.R. § 1.55. Claim for foreign priority](1.55.md) · 2,984 words
+- [37 C.F.R. § 1.56. Duty to disclose information material to patentability](1.56.md) · 630 words
+- [37 C.F.R. § 1.57. Incorporation by reference](1.57.md) · 1,488 words
+- [37 C.F.R. § 1.58. Chemical and mathematical formulae and tables](1.58.md) · 967 words
+- [37 C.F.R. § 1.59. Expungement of information or copy of papers in application file](1.59.md) · 188 words
+- [37 C.F.R. § 1.63. Inventor's oath or declaration](1.63.md) · 819 words
+- [37 C.F.R. § 1.64. Substitute statement in lieu of an oath or declaration](1.64.md) · 475 words
+- [37 C.F.R. § 1.66. Statements under oath](1.66.md) · 214 words
+- [37 C.F.R. § 1.67. Supplemental oath or declaration](1.67.md) · 184 words
+- [37 C.F.R. § 1.68. Declaration in lieu of oath](1.68.md) · 125 words
+- [37 C.F.R. § 1.69. Foreign language oaths and declarations](1.69.md) · 132 words
+- [37 C.F.R. § 1.71. Detailed description and specification of the invention](1.71.md) · 684 words
+- [37 C.F.R. § 1.72. Title and abstract](1.72.md) · 176 words
+- [37 C.F.R. § 1.73. Summary of the invention](1.73.md) · 52 words
+- [37 C.F.R. § 1.74. Reference to drawings](1.74.md) · 52 words
+- [37 C.F.R. § 1.75. Claim(s)](1.75.md) · 517 words
+- [37 C.F.R. § 1.76. Application data sheet](1.76.md) · 1,496 words
+- [37 C.F.R. § 1.77. Arrangement of application elements](1.77.md) · 365 words
+- [37 C.F.R. § 1.78. Claiming benefit of earlier filing date and cross-references to other applications](1.78.md) · 3,160 words
+- [37 C.F.R. § 1.81. Drawings required in patent application](1.81.md) · 188 words
+- [37 C.F.R. § 1.83. Content of drawing](1.83.md) · 202 words
+- [37 C.F.R. § 1.84. Standards for drawings](1.84.md) · 3,293 words
+- [37 C.F.R. § 1.85. Corrections to drawings](1.85.md) · 271 words
+- [37 C.F.R. § 1.91. Models or exhibits not generally admitted as part of application or patent](1.91.md) · 165 words
+- [37 C.F.R. § 1.93. Specimens](1.93.md) · 33 words
+- [37 C.F.R. § 1.94. Return of models, exhibits or specimens](1.94.md) · 310 words
+- [37 C.F.R. § 1.95. Copies of exhibits](1.95.md) · 47 words
+- [37 C.F.R. § 1.96. Submission of computer program listings](1.96.md) · 1,031 words
+- [37 C.F.R. § 1.97. Filing of information disclosure statement](1.97.md) · 607 words
+- [37 C.F.R. § 1.98. Content of information disclosure statement](1.98.md) · 638 words
+- [37 C.F.R. § 1.102. Advancement of examination](1.102.md) · 634 words
+- [37 C.F.R. § 1.103. Suspension of action by the Office](1.103.md) · 560 words
+- [37 C.F.R. § 1.104. Nature of examination](1.104.md) · 1,407 words
+- [37 C.F.R. § 1.105. Requirements for information](1.105.md) · 436 words
+- [37 C.F.R. § 1.109. Effective filing date of a claimed invention under the Leahy-Smith America Invents Act](1.109.md) · 130 words
+- [37 C.F.R. § 1.110. Inventorship and ownership of the subject matter of individual claims](1.110.md) · 91 words
+- [37 C.F.R. § 1.111. Reply by applicant or patent owner to a non-final Office action](1.111.md) · 448 words
+- [37 C.F.R. § 1.112. Reconsideration before final action](1.112.md) · 160 words
+- [37 C.F.R. § 1.113. Final rejection or action](1.113.md) · 197 words
+- [37 C.F.R. § 1.114. Request for continued examination](1.114.md) · 382 words
+- [37 C.F.R. § 1.115. Preliminary amendments](1.115.md) · 283 words
+- [37 C.F.R. § 1.116. Amendments and affidavits or other evidence after final action and prior to appeal](1.116.md) · 537 words
+- [37 C.F.R. § 1.121. Manner of making amendments in applications](1.121.md) · 1,713 words
+- [37 C.F.R. § 1.125. Substitute specification](1.125.md) · 236 words
+- [37 C.F.R. § 1.126. Numbering of claims](1.126.md) · 85 words
+- [37 C.F.R. § 1.129. Transitional procedures for limited examination after final rejection and restriction practice](1.129.md) · 722 words
+- [37 C.F.R. § 1.130. Affidavit or declaration of attribution or prior public disclosure under the Leahy-Smith America Invents Act](1.130.md) · 568 words
+- [37 C.F.R. § 1.131. Affidavit or declaration of prior invention or to disqualify commonly owned patent or published application as prior art](1.131.md) · 660 words
+- [37 C.F.R. § 1.132. Affidavits or declarations traversing rejections or objections](1.132.md) · 44 words
+- [37 C.F.R. § 1.133. Interviews](1.133.md) · 158 words
+- [37 C.F.R. § 1.134. Time period for reply to an Office action](1.134.md) · 47 words
+- [37 C.F.R. § 1.135. Abandonment for failure to reply within time period](1.135.md) · 159 words
+- [37 C.F.R. § 1.136. Extensions of time](1.136.md) · 717 words
+- [37 C.F.R. § 1.137. Revival of abandoned application, or terminated or limited reexamination prosecution](1.137.md) · 877 words
+- [37 C.F.R. § 1.138. Express abandonment](1.138.md) · 496 words
+- [37 C.F.R. § 1.141. Different inventions in one national application](1.141.md) · 174 words
+- [37 C.F.R. § 1.142. Requirement for restriction](1.142.md) · 120 words
+- [37 C.F.R. § 1.143. Reconsideration of requirement](1.143.md) · 90 words
+- [37 C.F.R. § 1.144. Petition from requirement for restriction](1.144.md) · 71 words
+- [37 C.F.R. § 1.145. Subsequent presentation of claims for different invention](1.145.md) · 56 words
+- [37 C.F.R. § 1.146. Election of species](1.146.md) · 107 words
+- [37 C.F.R. § 1.151. Rules applicable](1.151.md) · 25 words
+- [37 C.F.R. § 1.152. Design drawings](1.152.md) · 167 words
+- [37 C.F.R. § 1.153. Title, description and claim, oath or declaration](1.153.md) · 81 words
+- [37 C.F.R. § 1.154. Arrangement of application elements in a design application](1.154.md) · 155 words
+- [37 C.F.R. § 1.161. Rules applicable](1.161.md) · 25 words
+- [37 C.F.R. § 1.162. Applicant, oath or declaration](1.162.md) · 84 words
+- [37 C.F.R. § 1.163. Specification and arrangement of application elements in a plant application](1.163.md) · 244 words
+- [37 C.F.R. § 1.164. Claim](1.164.md) · 36 words
+- [37 C.F.R. § 1.165. Plant drawings](1.165.md) · 81 words
+- [37 C.F.R. § 1.166. Specimens](1.166.md) · 70 words
+- [37 C.F.R. § 1.167. Examination](1.167.md) · 19 words
+- [37 C.F.R. § 1.171. Application for reissue](1.171.md) · 43 words
+- [37 C.F.R. § 1.172. Reissue applicant](1.172.md) · 94 words
+- [37 C.F.R. § 1.173. Reissue specification, drawings, and amendments](1.173.md) · 1,091 words
+- [37 C.F.R. § 1.175. Inventor's oath or declaration for a reissue application](1.175.md) · 551 words
+- [37 C.F.R. § 1.176. Examination of reissue](1.176.md) · 118 words
+- [37 C.F.R. § 1.177. Issuance of multiple reissue patents](1.177.md) · 304 words
+- [37 C.F.R. § 1.178. Original patent; continuing duty of applicant](1.178.md) · 102 words
+- [37 C.F.R. § 1.181. Petition to the Director](1.181.md) · 402 words
+- [37 C.F.R. § 1.182. Questions not specifically provided for](1.182.md) · 72 words
+- [37 C.F.R. § 1.183. Suspension of rules](1.183.md) · 70 words
+- [37 C.F.R. § 1.191. Appeal to Patent Trial and Appeal Board](1.191.md) · 23 words
+- [37 C.F.R. § 1.197. Termination of proceedings](1.197.md) · 193 words
+- [37 C.F.R. § 1.198. Reopening after a final decision of the Patent Trial and Appeal Board](1.198.md) · 71 words
+- [37 C.F.R. § 1.211. Publication of applications](1.211.md) · 450 words
+- [37 C.F.R. § 1.213. Nonpublication request](1.213.md) · 315 words
+- [37 C.F.R. § 1.215. Patent application publication](1.215.md) · 525 words
+- [37 C.F.R. § 1.217. Publication of a redacted copy of an application](1.217.md) · 647 words
+- [37 C.F.R. § 1.219. Early publication](1.219.md) · 106 words
+- [37 C.F.R. § 1.221. Voluntary publication or republication of patent application publication](1.221.md) · 187 words
+- [37 C.F.R. § 1.248. Service of papers; manner of service; proof of service in cases other than interferences and trials](1.248.md) · 289 words
+- [37 C.F.R. § 1.251. Unlocatable file](1.251.md) · 428 words
+- [37 C.F.R. § 1.290. Submissions by third parties in applications](1.290.md) · 623 words
+- [37 C.F.R. § 1.291. Protests by the public against pending applications](1.291.md) · 731 words
+- [37 C.F.R. § 1.311. Notice of allowance](1.311.md) · 196 words
+- [37 C.F.R. § 1.312. Amendments after allowance](1.312.md) · 61 words
+- [37 C.F.R. § 1.313. Withdrawal from issue](1.313.md) · 331 words
+- [37 C.F.R. § 1.314. Issuance of patent](1.314.md) · 77 words
+- [37 C.F.R. § 1.316. Application abandoned for failure to pay issue fee](1.316.md) · 41 words
+- [37 C.F.R. § 1.321. Statutory disclaimers, including terminal disclaimers](1.321.md) · 593 words
+- [37 C.F.R. § 1.322. Certificate of correction of Office mistake](1.322.md) · 281 words
+- [37 C.F.R. § 1.323. Certificate of correction of applicant's mistake](1.323.md) · 83 words
+- [37 C.F.R. § 1.324. Correction of inventorship in patent, pursuant to 35 U.S.C. 256](1.324.md) · 279 words
+- [37 C.F.R. § 1.325. Other mistakes not corrected](1.325.md) · 31 words
+- [37 C.F.R. § 1.335. Filing of notice of arbitration awards](1.335.md) · 244 words
+- [37 C.F.R. § 1.362. Time for payment of maintenance fees](1.362.md) · 601 words
+- [37 C.F.R. § 1.363. Fee address for maintenance fee purposes](1.363.md) · 159 words
+- [37 C.F.R. § 1.366. Submission of maintenance fees](1.366.md) · 694 words
+- [37 C.F.R. § 1.377. Review of decision refusing to accept and record payment of a maintenance fee filed prior to expiration of patent](1.377.md) · 165 words
+- [37 C.F.R. § 1.378. Acceptance of delayed payment of maintenance fee in expired patent to reinstate patent](1.378.md) · 248 words
+
+## Part 1. Rules of Practice in Patent Cases, Subpart C. International Processing Provisions
+
+- [37 C.F.R. § 1.401. Definitions of terms under the Patent Cooperation Treaty](1.401.md) · 172 words
+- [37 C.F.R. § 1.412. The United States Receiving Office](1.412.md) · 265 words
+- [37 C.F.R. § 1.413. The United States International Searching Authority](1.413.md) · 200 words
+- [37 C.F.R. § 1.414. The United States Patent and Trademark Office as a Designated Office or Elected Office](1.414.md) · 146 words
+- [37 C.F.R. § 1.415. The International Bureau](1.415.md) · 88 words
+- [37 C.F.R. § 1.416. The United States International Preliminary Examining Authority](1.416.md) · 211 words
+- [37 C.F.R. § 1.417. Submission of translation of international publication](1.417.md) · 64 words
+- [37 C.F.R. § 1.419. Display of currently valid control number under the Paperwork Reduction Act](1.419.md) · 126 words
+- [37 C.F.R. § 1.421. Applicant for international application](1.421.md) · 354 words
+- [37 C.F.R. § 1.422. Legal representative as applicant in an international application](1.422.md) · 30 words
+- [37 C.F.R. § 1.424. Assignee, obligated assignee, or person having sufficient proprietary interest as applicant in an international application](1.424.md) · 129 words
+- [37 C.F.R. § 1.431. International application requirements](1.431.md) · 390 words
+- [37 C.F.R. § 1.432. Designation of States by filing an international application](1.432.md) · 106 words
+- [37 C.F.R. § 1.433. Physical requirements of international application](1.433.md) · 69 words
+- [37 C.F.R. § 1.434. The request](1.434.md) · 167 words
+- [37 C.F.R. § 1.435. The description](1.435.md) · 65 words
+- [37 C.F.R. § 1.436. The claims](1.436.md) · 45 words
+- [37 C.F.R. § 1.437. The drawings](1.437.md) · 35 words
+- [37 C.F.R. § 1.438. The abstract](1.438.md) · 71 words
+- [37 C.F.R. § 1.445. International application filing, processing and search fees](1.445.md) · 1,062 words
+- [37 C.F.R. § 1.446. Refund of international application filing and processing fees](1.446.md) · 357 words
+- [37 C.F.R. § 1.451. The priority claim and priority document in an international application](1.451.md) · 260 words
+- [37 C.F.R. § 1.452. Restoration of right of priority](1.452.md) · 220 words
+- [37 C.F.R. § 1.453. Transmittal of documents relating to earlier search or classification](1.453.md) · 266 words
+- [37 C.F.R. § 1.455. Representation in international applications](1.455.md) · 282 words
+- [37 C.F.R. § 1.461. Procedures for transmittal of record copy to the International Bureau](1.461.md) · 76 words
+- [37 C.F.R. § 1.465. Timing of application processing based on the priority date](1.465.md) · 146 words
+- [37 C.F.R. § 1.468. Delays in meeting time limits](1.468.md) · 34 words
+- [37 C.F.R. § 1.471. Corrections and amendments during international processing](1.471.md) · 199 words
+- [37 C.F.R. § 1.472. Changes in person, name, or address of applicants and inventors](1.472.md) · 44 words
+- [37 C.F.R. § 1.475. Unity of invention before the International Searching Authority, the International Preliminary Examining Authority and during the national stage](1.475.md) · 364 words
+- [37 C.F.R. § 1.476. Determination of unity of invention before the International Searching Authority](1.476.md) · 211 words
+- [37 C.F.R. § 1.477. Protest to lack of unity of invention before the International Searching Authority](1.477.md) · 153 words
+- [37 C.F.R. § 1.480. Demand for international preliminary examination](1.480.md) · 211 words
+- [37 C.F.R. § 1.481. Payment of international preliminary examination fees](1.481.md) · 188 words
+- [37 C.F.R. § 1.482. International preliminary examination and processing fees](1.482.md) · 304 words
+- [37 C.F.R. § 1.484. Conduct of international preliminary examination](1.484.md) · 437 words
+- [37 C.F.R. § 1.485. Amendments by applicant during international preliminary examination](1.485.md) · 54 words
+- [37 C.F.R. § 1.488. Determination of unity of invention before the International Preliminary Examining Authority](1.488.md) · 333 words
+- [37 C.F.R. § 1.489. Protest to lack of unity of invention before the International Preliminary Examining Authority](1.489.md) · 151 words
+- [37 C.F.R. § 1.491. National stage commencement, entry, and fulfillment](1.491.md) · 96 words
+- [37 C.F.R. § 1.492. National stage fees](1.492.md) · 1,141 words
+- [37 C.F.R. § 1.495. Entering the national stage in the United States of America](1.495.md) · 1,186 words
+- [37 C.F.R. § 1.496. Examination of international applications in the national stage](1.496.md) · 65 words
+- [37 C.F.R. § 1.497. Inventor's oath or declaration under 35 U.S.C. 371(c)(4)](1.497.md) · 274 words
+- [37 C.F.R. § 1.499. Unity of invention during the national stage](1.499.md) · 83 words
+
+## Part 1. Rules of Practice in Patent Cases, Subpart D
+
+- [37 C.F.R. § 1.501. Citation of prior art and written statements in patent files](1.501.md) · 495 words
+- [37 C.F.R. § 1.502. Processing of prior art citations during an](1.502.md) · 117 words
+- [37 C.F.R. § 1.510. Request for](1.510.md) · 596 words
+- [37 C.F.R. § 1.515. Determination of the request for](1.515.md) · 240 words
+- [37 C.F.R. § 1.520. ](1.520.md) · 140 words
+- [37 C.F.R. § 1.525. Order for](1.525.md) · 97 words
+- [37 C.F.R. § 1.530. Statement by patent owner in](1.530.md) · 1,222 words
+- [37 C.F.R. § 1.535. Reply by third party requester in](1.535.md) · 77 words
+- [37 C.F.R. § 1.540. Consideration of responses in](1.540.md) · 54 words
+- [37 C.F.R. § 1.550. Conduct of](1.550.md) · 887 words
+- [37 C.F.R. § 1.552. Scope of reexamination in](1.552.md) · 199 words
+- [37 C.F.R. § 1.555. Information material to patentability in](1.555.md) · 615 words
+- [37 C.F.R. § 1.560. Interviews in](1.560.md) · 224 words
+- [37 C.F.R. § 1.565. Concurrent office proceedings which include an](1.565.md) · 457 words
+- [37 C.F.R. § 1.570. Issuance and publication of](1.570.md) · 263 words
+
+## Part 1. Rules of Practice in Patent Cases, Subpart E. Supplemental Examination of Patents
+
+- [37 C.F.R. § 1.601. Filing of papers in supplemental examination](1.601.md) · 76 words
+- [37 C.F.R. § 1.605. Items of information](1.605.md) · 225 words
+- [37 C.F.R. § 1.610. Content of request for supplemental examination](1.610.md) · 621 words
+- [37 C.F.R. § 1.615. Format of papers filed in a supplemental examination proceeding](1.615.md) · 99 words
+- [37 C.F.R. § 1.620. Conduct of supplemental examination proceeding](1.620.md) · 392 words
+- [37 C.F.R. § 1.625. Conclusion of supplemental examination; publication of supplemental examination certificate; procedure after conclusion](1.625.md) · 365 words
+
+## Part 1. Rules of Practice in Patent Cases, Subpart F. Adjustment and Extension of Patent Term
+
+- [37 C.F.R. § 1.701. Extension of patent term due to examination delay under the Uruguay Round Agreements Act (original applications, other than designs, filed on or after June 8, 1995, and before May 29, 2000)](1.701.md) · 938 words
+- [37 C.F.R. § 1.702. Grounds for adjustment of patent term due to examination delay under the Patent Term Guarantee Act of 1999 (original applications, other than designs, filed on or after May 29, 2000)](1.702.md) · 762 words
+- [37 C.F.R. § 1.703. Period of adjustment of patent term due to examination delay](1.703.md) · 1,420 words
+- [37 C.F.R. § 1.704. Reduction of period of adjustment of patent term](1.704.md) · 2,358 words
+- [37 C.F.R. § 1.705. Patent term adjustment determination](1.705.md) · 475 words
+- [37 C.F.R. § 1.710. Patents subject to extension of the patent term](1.710.md) · 232 words
+- [37 C.F.R. § 1.720. Conditions for extension of patent term](1.720.md) · 534 words
+- [37 C.F.R. § 1.730. Applicant for extension of patent term; signature requirements](1.730.md) · 164 words
+- [37 C.F.R. § 1.740. Formal requirements for application for extension of patent term; correction of informalities](1.740.md) · 1,109 words
+- [37 C.F.R. § 1.741. Complete application given a filing date; petition procedure](1.741.md) · 307 words
+- [37 C.F.R. § 1.750. Determination of eligibility for extension of patent term](1.750.md) · 217 words
+- [37 C.F.R. § 1.760. Interim extension of patent term under 35 U.S.C. 156(e)(2)](1.760.md) · 167 words
+- [37 C.F.R. § 1.765. Duty of disclosure in patent term extension proceedings](1.765.md) · 526 words
+- [37 C.F.R. § 1.770. Express withdrawal of application for extension of patent term](1.770.md) · 111 words
+- [37 C.F.R. § 1.775. Calculation of patent term extension for a human drug, antibiotic drug or human biological product](1.775.md) · 775 words
+- [37 C.F.R. § 1.776. Calculation of patent term extension for a food additive or color additive](1.776.md) · 823 words
+- [37 C.F.R. § 1.777. Calculation of patent term extension for a medical device](1.777.md) · 770 words
+- [37 C.F.R. § 1.778. Calculation of patent term extension for an animal drug product](1.778.md) · 749 words
+- [37 C.F.R. § 1.779. Calculation of patent term extension for a veterinary biological product](1.779.md) · 652 words
+- [37 C.F.R. § 1.780. Certificate or order of extension of patent term](1.780.md) · 203 words
+- [37 C.F.R. § 1.785. Multiple applications for extension of term of the same patent or of different patents for the same regulatory review period for a product](1.785.md) · 390 words
+- [37 C.F.R. § 1.790. Interim extension of patent term under 35 U.S.C. 156(d)(5)](1.790.md) · 418 words
+- [37 C.F.R. § 1.791. Termination of interim extension granted prior to regulatory approval of a product for commercial marketing or use](1.791.md) · 85 words
+
+## Part 1. Rules of Practice in Patent Cases, Subpart G. Biotechnology Invention Disclosures
+
+- [37 C.F.R. § 1.801. Biological material](1.801.md) · 92 words
+- [37 C.F.R. § 1.802. Need or opportunity to make a deposit](1.802.md) · 202 words
+- [37 C.F.R. § 1.803. Acceptable depository](1.803.md) · 447 words
+- [37 C.F.R. § 1.804. Time of making an original deposit](1.804.md) · 96 words
+- [37 C.F.R. § 1.805. Replacement or supplement of deposit](1.805.md) · 730 words
+- [37 C.F.R. § 1.806. Term of deposit](1.806.md) · 76 words
+- [37 C.F.R. § 1.807. Viability of deposit](1.807.md) · 252 words
+- [37 C.F.R. § 1.808. Furnishing of samples](1.808.md) · 261 words
+- [37 C.F.R. § 1.809. Examination procedures](1.809.md) · 394 words
+- [37 C.F.R. § 1.821. Nucleotide and/or amino acid sequence disclosures in patent applications](1.821.md) · 1,426 words
+- [37 C.F.R. § 1.822. Symbols and format to be used for nucleotide and/or amino acid sequence data](1.822.md) · 965 words
+- [37 C.F.R. § 1.823. Requirements for content of a “Sequence Listing” part of the specification](1.823.md) · 468 words
+- [37 C.F.R. § 1.824. Form and format for a nucleotide and/or amino acid sequence submission as an ASCII plain text file](1.824.md) · 333 words
+- [37 C.F.R. § 1.825. Amendment to add or replace a “Sequence Listing” and CRF copy thereof](1.825.md) · 836 words
+- [37 C.F.R. § 1.831. Requirements for patent applications filed on or after July 1, 2022, having nucleotide and/or amino acid sequence disclosures](1.831.md) · 517 words
+- [37 C.F.R. § 1.832. Representation of nucleotide and/or amino acid sequence data in the “Sequence Listing XML” part of a patent application filed on or after July 1, 2022](1.832.md) · 496 words
+- [37 C.F.R. § 1.833. Requirements for a “Sequence Listing XML” for nucleotide and/or amino acid sequences as part of a patent application filed on or after July 1, 2022](1.833.md) · 227 words
+- [37 C.F.R. § 1.834. Form and format for nucleotide and/or amino acid sequence submissions as the “Sequence Listing XML” in patent applications filed on or after July 1, 2022](1.834.md) · 414 words
+- [37 C.F.R. § 1.835. Amendment to add or replace a “Sequence Listing XML” in patent applications filed on or after July 1, 2022](1.835.md) · 925 words
+- [37 C.F.R. § 1.839. Incorporation by reference](1.839.md) · 156 words
+
+## Part 1. Rules of Practice in Patent Cases, Subpart H
+
+- [37 C.F.R. § 1.902. Processing of prior art citations during an](1.902.md) · 120 words
+- [37 C.F.R. § 1.903. Service of papers on parties in](1.903.md) · 103 words
+- [37 C.F.R. § 1.904. Notice of](1.904.md) · 47 words
+- [37 C.F.R. § 1.905. Submission of papers by the public in](1.905.md) · 105 words
+- [37 C.F.R. § 1.906. Scope of reexamination in](1.906.md) · 146 words
+- [37 C.F.R. § 1.907. ](1.907.md) · 224 words
+- [37 C.F.R. § 1.913. Persons eligible to file, and time for filing, a request for](1.913.md) · 114 words
+- [37 C.F.R. § 1.915. Content of request for](1.915.md) · 512 words
+- [37 C.F.R. § 1.919. Filing date of request for](1.919.md) · 64 words
+- [37 C.F.R. § 1.923. Examiner's determination on the request for](1.923.md) · 148 words
+- [37 C.F.R. § 1.925. Partial refund if request for](1.925.md) · 31 words
+- [37 C.F.R. § 1.927. Petition to review refusal to order](1.927.md) · 87 words
+- [37 C.F.R. § 1.931. Order for](1.931.md) · 92 words
+- [37 C.F.R. § 1.933. Patent owner duty of disclosure in](1.933.md) · 170 words
+- [37 C.F.R. § 1.935. Initial Office action usually accompanies order for](1.935.md) · 21 words
+- [37 C.F.R. § 1.937. Conduct of](1.937.md) · 196 words
+- [37 C.F.R. § 1.939. Unauthorized papers in](1.939.md) · 51 words
+- [37 C.F.R. § 1.941. Amendments by patent owner in](1.941.md) · 22 words
+- [37 C.F.R. § 1.943. Requirements of responses, written comments, and briefs in](1.943.md) · 130 words
+- [37 C.F.R. § 1.945. Response to Office action by patent owner in](1.945.md) · 107 words
+- [37 C.F.R. § 1.947. Comments by third party requester to patent owner's response in](1.947.md) · 113 words
+- [37 C.F.R. § 1.948. Limitations on submission of prior art by third party requester following the order for](1.948.md) · 148 words
+- [37 C.F.R. § 1.949. Examiner's Office action closing prosecution in](1.949.md) · 96 words
+- [37 C.F.R. § 1.951. Options after Office action closing prosecution in](1.951.md) · 116 words
+- [37 C.F.R. § 1.953. Examiner's Right of Appeal Notice in](1.953.md) · 326 words
+- [37 C.F.R. § 1.955. Interviews prohibited in](1.955.md) · 18 words
+- [37 C.F.R. § 1.956. Patent owner extensions of time in](1.956.md) · 105 words
+- [37 C.F.R. § 1.957. Failure to file a timely, appropriate or complete response or comment in](1.957.md) · 213 words
+- [37 C.F.R. § 1.958. Petition to revive inter partes reexamination prosecution terminated for lack of patent owner response](1.958.md) · 44 words
+- [37 C.F.R. § 1.959. Appeal in](1.959.md) · 21 words
+- [37 C.F.R. § 1.979. Return of Jurisdiction from the Patent Trial and Appeal Board; termination of appeal proceedings](1.979.md) · 145 words
+- [37 C.F.R. § 1.981. Reopening after a final decision of the Patent Trial and Appeal Board](1.981.md) · 67 words
+- [37 C.F.R. § 1.983. Appeal to the United States Court of Appeals for the Federal Circuit in](1.983.md) · 512 words
+- [37 C.F.R. § 1.985. Notification of prior or concurrent proceedings in](1.985.md) · 145 words
+- [37 C.F.R. § 1.987. Suspension of](1.987.md) · 30 words
+- [37 C.F.R. § 1.989. Merger of concurrent reexamination proceedings](1.989.md) · 131 words
+- [37 C.F.R. § 1.991. Merger of concurrent reissue application and](1.991.md) · 200 words
+- [37 C.F.R. § 1.993. Suspension of concurrent interference and](1.993.md) · 109 words
+- [37 C.F.R. § 1.995. Third party requester's participation rights preserved in merged proceeding](1.995.md) · 73 words
+- [37 C.F.R. § 1.997. Issuance and publication of](1.997.md) · 219 words
+
+## Part 1. Rules of Practice in Patent Cases, Subpart I. International Design Application
+
+- [37 C.F.R. § 1.1001. Definitions related to international design applications](1.1001.md) · 118 words
+- [37 C.F.R. § 1.1002. The United States Patent and Trademark Office as an office of indirect filing](1.1002.md) · 105 words
+- [37 C.F.R. § 1.1003. The United States Patent and Trademark Office as a designated office](1.1003.md) · 98 words
+- [37 C.F.R. § 1.1004. The International Bureau](1.1004.md) · 140 words
+- [37 C.F.R. § 1.1005. Display of currently valid control number under the Paperwork Reduction Act](1.1005.md) · 126 words
+- [37 C.F.R. § 1.1011. Applicant for international design application](1.1011.md) · 108 words
+- [37 C.F.R. § 1.1012. Applicant's Contracting Party](1.1012.md) · 34 words
+- [37 C.F.R. § 1.1021. Contents of the international design application](1.1021.md) · 881 words
+- [37 C.F.R. § 1.1022. Form and signature](1.1022.md) · 27 words
+- [37 C.F.R. § 1.1023. Filing date of an international design application in the United States](1.1023.md) · 133 words
+- [37 C.F.R. § 1.1024. The description](1.1024.md) · 39 words
+- [37 C.F.R. § 1.1025. The claim](1.1025.md) · 53 words
+- [37 C.F.R. § 1.1026. Reproductions](1.1026.md) · 16 words
+- [37 C.F.R. § 1.1027. Specimens](1.1027.md) · 65 words
+- [37 C.F.R. § 1.1028. Deferment of publication](1.1028.md) · 33 words
+- [37 C.F.R. § 1.1031. International design application fees](1.1031.md) · 450 words
+- [37 C.F.R. § 1.1041. Representation in an international design application](1.1041.md) · 146 words
+- [37 C.F.R. § 1.1042. Correspondence respecting international design applications filed with the Office as an office of indirect filing](1.1042.md) · 56 words
+- [37 C.F.R. § 1.1045. Procedures for transmittal of international design application to the International Bureau](1.1045.md) · 259 words
+- [37 C.F.R. § 1.1051. Relief from prescribed time limits](1.1051.md) · 498 words
+- [37 C.F.R. § 1.1052. Conversion to a design application under 35 U.S.C. chapter 16](1.1052.md) · 333 words
+- [37 C.F.R. § 1.1061. Rules applicable](1.1061.md) · 62 words
+- [37 C.F.R. § 1.1062. Examination](1.1062.md) · 100 words
+- [37 C.F.R. § 1.1063. Notification of refusal](1.1063.md) · 152 words
+- [37 C.F.R. § 1.1064. One independent and distinct design](1.1064.md) · 101 words
+- [37 C.F.R. § 1.1065. Corrections and other changes in the International Register](1.1065.md) · 147 words
+- [37 C.F.R. § 1.1066. Correspondence address for a nonprovisional international design application](1.1066.md) · 99 words
+- [37 C.F.R. § 1.1067. Title, description, and inventor's oath or declaration](1.1067.md) · 158 words
+- [37 C.F.R. § 1.1068. Statement of grant of protection](1.1068.md) · 54 words
+- [37 C.F.R. § 1.1070. Notification of Invalidation](1.1070.md) · 67 words
+- [37 C.F.R. § 1.1071. Grant of protection for an industrial design only upon issuance of a patent](1.1071.md) · 66 words

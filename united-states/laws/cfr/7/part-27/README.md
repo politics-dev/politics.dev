@@ -1,0 +1,70 @@
+# 7 C.F.R. Part 27. Cotton Classification under Cotton Futures Legislation
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 64 sections, 6,221 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 27. Cotton Classification under Cotton Futures Legislation, Subpart A. Requirements
+
+- [7 C.F.R. § 27.1. Meaning of words](27.1.md) · 24 words
+- [7 C.F.R. § 27.2. Terms defined](27.2.md) · 464 words
+- [7 C.F.R. § 27.3. Requirements of subsection 15b(f) of the Act](27.3.md) · 135 words
+- [7 C.F.R. § 27.4. Obligations and rights under Act: not affected by regulations](27.4.md) · 66 words
+- [7 C.F.R. § 27.5. Effect of amendments](27.5.md) · 44 words
+- [7 C.F.R. § 27.8. Director](27.8.md) · 29 words
+- [7 C.F.R. § 27.9. Classing Offices; Quality Assurance Division](27.9.md) · 35 words
+- [7 C.F.R. § 27.10. Supervision of cotton inspection, weighing, sampling; and other duties](27.10.md) · 45 words
+- [7 C.F.R. § 27.11. Area Director, Marketing Services Office; responsibility](27.11.md) · 38 words
+- [7 C.F.R. § 27.12. Classification request for each lot of cotton](27.12.md) · 37 words
+- [7 C.F.R. § 27.13. Micronaire determination request incidental to classification request](27.13.md) · 10 words
+- [7 C.F.R. § 27.14. Filing of classification requests](27.14.md) · 23 words
+- [7 C.F.R. § 27.15. Withdrawal or rejection of classification or Micronaire determination requests](27.15.md) · 65 words
+- [7 C.F.R. § 27.16. Inspection; weighing; samples; supervision](27.16.md) · 59 words
+- [7 C.F.R. § 27.18. Persons not to be employed for inspection or sampling](27.18.md) · 50 words
+- [7 C.F.R. § 27.20. Drawing and handling of samples of cotton; inspection of bales](27.20.md) · 139 words
+- [7 C.F.R. § 27.22. Wrapping and marking of samples of cotton](27.22.md) · 99 words
+- [7 C.F.R. § 27.23. Duplicate sets of samples of cotton](27.23.md) · 65 words
+- [7 C.F.R. § 27.24. Delivery of samples of cotton](27.24.md) · 97 words
+- [7 C.F.R. § 27.25. Additional samples of cotton; drawing](27.25.md) · 22 words
+- [7 C.F.R. § 27.28. Disposition of samples](27.28.md) · 36 words
+- [7 C.F.R. § 27.31. Classification of cotton](27.31.md) · 115 words
+- [7 C.F.R. § 27.32. Order of classification](27.32.md) · 62 words
+- [7 C.F.R. § 27.33. Exposing of samples for classification](27.33.md) · 44 words
+- [7 C.F.R. § 27.34. Classification procedure](27.34.md) · 24 words
+- [7 C.F.R. § 27.35. Lower class of two samples to prevail](27.35.md) · 46 words
+- [7 C.F.R. § 27.36. Classification determinations based on official standards](27.36.md) · 25 words
+- [7 C.F.R. § 27.37. Cotton reduced in grade](27.37.md) · 55 words
+- [7 C.F.R. § 27.38. Terms defined for purposes of classification](27.38.md) · 376 words
+- [7 C.F.R. § 27.39. Issuance of classification records](27.39.md) · 90 words
+- [7 C.F.R. § 27.40. New certificates; conditions of issuance](27.40.md) · 100 words
+- [7 C.F.R. § 27.41. Lost certificate; duplicate](27.41.md) · 120 words
+- [7 C.F.R. § 27.42. Surrender of certificate](27.42.md) · 43 words
+- [7 C.F.R. § 27.43. Validity of cotton class certificates](27.43.md) · 43 words
+- [7 C.F.R. § 27.44. Invalidity of cotton class certificates](27.44.md) · 68 words
+- [7 C.F.R. § 27.45. No storage of cotton for classification at disapproved place](27.45.md) · 174 words
+- [7 C.F.R. § 27.46. Cotton withdrawn from storage](27.46.md) · 151 words
+- [7 C.F.R. § 27.47. Tender or delivery of cotton; conditions](27.47.md) · 80 words
+- [7 C.F.R. § 27.52. Delivery without certification](27.52.md) · 104 words
+- [7 C.F.R. § 27.53. Notice for delayed certification; requirements](27.53.md) · 103 words
+- [7 C.F.R. § 27.54. Inspection and sampling for delayed certification](27.54.md) · 119 words
+- [7 C.F.R. § 27.55. Requirements in lieu of cotton class certificates on delivery day](27.55.md) · 155 words
+- [7 C.F.R. § 27.57. Request for postponement](27.57.md) · 69 words
+- [7 C.F.R. § 27.58. Postponed classification; must be within 30 days](27.58.md) · 54 words
+- [7 C.F.R. § 27.59. Postponed classification; interference](27.59.md) · 32 words
+- [7 C.F.R. § 27.60. When original request deemed withdrawn](27.60.md) · 39 words
+- [7 C.F.R. § 27.73. Supervision of transfers of cotton](27.73.md) · 79 words
+- [7 C.F.R. § 27.80. Fees; review classification, futures classification and supervision](27.80.md) · 420 words
+- [7 C.F.R. § 27.81. Fees; certificates](27.81.md) · 61 words
+- [7 C.F.R. § 27.83. No fees for certain certificates](27.83.md) · 45 words
+- [7 C.F.R. § 27.85. Fees; withdrawn requests or applications](27.85.md) · 64 words
+- [7 C.F.R. § 27.87. Fees; classification and Micronaire determination information](27.87.md) · 70 words
+- [7 C.F.R. § 27.89. Expenses; inspection; sampling](27.89.md) · 87 words
+- [7 C.F.R. § 27.90. Bills for payment of fees and expenses](27.90.md) · 117 words
+- [7 C.F.R. § 27.91. Advance deposit may be required](27.91.md) · 57 words
+- [7 C.F.R. § 27.92. Method of payment; advance deposit](27.92.md) · 45 words
+- [7 C.F.R. § 27.93. Bona fide spot markets](27.93.md) · 301 words
+- [7 C.F.R. § 27.94. Spot markets for contract settlement purposes](27.94.md) · 80 words
+- [7 C.F.R. § 27.95. Spot markets to conform to Act and regulations](27.95.md) · 25 words
+- [7 C.F.R. § 27.96. Quotations in bona fide spot markets](27.96.md) · 209 words
+- [7 C.F.R. § 27.97. Ascertaining the accuracy of price quotations](27.97.md) · 258 words
+- [7 C.F.R. § 27.98. Value of grade where no sale; determination](27.98.md) · 344 words
+- [7 C.F.R. § 27.99. Values; expression](27.99.md) · 51 words
+- [7 C.F.R. § 27.100. Administration](27.100.md) · 35 words

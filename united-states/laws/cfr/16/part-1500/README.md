@@ -1,0 +1,71 @@
+# 16 C.F.R. Part 1500. Hazardous Substances and Articles: Administration and Enforcement Regulations
+
+[Title 16. Commercial Practices](../README.md). Code id: `us/cfr/16`. 65 sections, 66,376 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 1500. Hazardous Substances and Articles: Administration and Enforcement Regulations
+
+- [16 C.F.R. § 1500.1. Scope of subchapter](1500.1.md) · 33 words
+- [16 C.F.R. § 1500.2. Authority](1500.2.md) · 27 words
+- [16 C.F.R. § 1500.3. Definitions](1500.3.md) · 5,936 words
+- [16 C.F.R. § 1500.4. Human experience with hazardous substances](1500.4.md) · 160 words
+- [16 C.F.R. § 1500.5. Hazardous mixtures](1500.5.md) · 100 words
+- [16 C.F.R. § 1500.12. Products declared to be hazardous substances under section 3(a) of the act](1500.12.md) · 92 words
+- [16 C.F.R. § 1500.13. Listing of “strong sensitizer” substances](1500.13.md) · 104 words
+- [16 C.F.R. § 1500.14. Products requiring special labeling under section 3(b) of the act](1500.14.md) · 5,626 words
+- [16 C.F.R. § 1500.15. Labeling of fire extinguishers](1500.15.md) · 247 words
+- [16 C.F.R. § 1500.17. Banned hazardous substances](1500.17.md) · 2,973 words
+- [16 C.F.R. § 1500.18. Banned toys and other banned articles intended for use by children](1500.18.md) · 2,716 words
+- [16 C.F.R. § 1500.19. Misbranded toys and other articles intended for use by children](1500.19.md) · 2,662 words
+- [16 C.F.R. § 1500.20. Labeling requirement for advertising toys and games](1500.20.md) · 1,645 words
+- [16 C.F.R. § 1500.40. Method of testing toxic substances](1500.40.md) · 611 words
+- [16 C.F.R. § 1500.41. Method of testing primary irritant substances](1500.41.md) · 717 words
+- [16 C.F.R. § 1500.42. Test for eye irritants](1500.42.md) · 765 words
+- [16 C.F.R. § 1500.43. Method of test for flashpoint of volatile flammable materials by Tagliabue open-cup apparatus](1500.43.md) · 1,634 words
+- [16 C.F.R. § 1500.43a. Method of test for flashpoint of volatile flammable materials](1500.43a.md) · 3,936 words
+- [16 C.F.R. § 1500.44. Method for determining extremely flammable and flammable solids](1500.44.md) · 207 words
+- [16 C.F.R. § 1500.45. Method for determining extremely flammable and flammable contents of self-pressurized containers](1500.45.md) · 189 words
+- [16 C.F.R. § 1500.46. Method for determining flashpoint of extremely flammable contents of self-pressurized containers](1500.46.md) · 78 words
+- [16 C.F.R. § 1500.48. Technical requirements for determining a sharp point in toys and other articles intended for use by children under 8 years of age](1500.48.md) · 1,446 words
+- [16 C.F.R. § 1500.49. Technical requirements for determining a sharp metal or glass edge in toys and other articles intended for use by children under 8 years of age](1500.49.md) · 2,149 words
+- [16 C.F.R. § 1500.50. Test methods for simulating use and abuse of toys and other articles intended for use by children](1500.50.md) · 556 words
+- [16 C.F.R. § 1500.51. Test methods for simulating use and abuse of toys and other articles intended for use by children 18 months of age or less](1500.51.md) · 1,533 words
+- [16 C.F.R. § 1500.52. Test methods for simulating use and abuse of toys and other articles intended for use by children over 18 but not over 36 months of age](1500.52.md) · 1,541 words
+- [16 C.F.R. § 1500.53. Test methods for simulating use and abuse of toys and other articles intended for use by children over 36 but not over 96 months of age](1500.53.md) · 1,484 words
+- [16 C.F.R. § 1500.81. Exemptions for food, drugs, cosmetics, and fuels](1500.81.md) · 201 words
+- [16 C.F.R. § 1500.82. Exemption from full labeling and other requirements](1500.82.md) · 511 words
+- [16 C.F.R. § 1500.83. Exemptions for small packages, minor hazards, and special circumstances](1500.83.md) · 4,371 words
+- [16 C.F.R. § 1500.85. Exemptions from classification as banned hazardous substances](1500.85.md) · 945 words
+- [16 C.F.R. § 1500.86. Exemptions from classification as a banned toy or other banned article for use by children](1500.86.md) · 3,054 words
+- [16 C.F.R. § 1500.87. Children's products containing lead: inaccessible component parts](1500.87.md) · 705 words
+- [16 C.F.R. § 1500.88. Exemptions from lead limits under section 101 of the Consumer Product Safety Improvement Act for certain electronic devices](1500.88.md) · 663 words
+- [16 C.F.R. § 1500.89. Procedures and requirements for determinations regarding lead content of materials or products under section 101(a) of the Consumer Product Safety Improvement Act](1500.89.md) · 1,117 words
+- [16 C.F.R. § 1500.90. Procedures and requirements for exclusions from lead limits under section 101(b) of the Consumer Product Safety Improvement Act](1500.90.md) · 848 words
+- [16 C.F.R. § 1500.91. Determinations regarding lead content for certain materials or products under section 101 of the Consumer Product Safety Improvement Act](1500.91.md) · 708 words
+- [16 C.F.R. § 1500.121. Labeling requirements; prominence, placement, and conspicuousness](1500.121.md) · 2,974 words
+- [16 C.F.R. § 1500.122. Deceptive use of disclaimers](1500.122.md) · 79 words
+- [16 C.F.R. § 1500.123. Condensation of label information](1500.123.md) · 85 words
+- [16 C.F.R. § 1500.125. Labeling requirements for accompanying literature](1500.125.md) · 47 words
+- [16 C.F.R. § 1500.126. Substances determined to be “special hazards.”](1500.126.md) · 157 words
+- [16 C.F.R. § 1500.127. Substances with multiple hazards](1500.127.md) · 168 words
+- [16 C.F.R. § 1500.128. Label comment](1500.128.md) · 84 words
+- [16 C.F.R. § 1500.129. Substances named in the Federal Caustic Poison Act](1500.129.md) · 423 words
+- [16 C.F.R. § 1500.130. Self-pressurized containers: labeling](1500.130.md) · 223 words
+- [16 C.F.R. § 1500.133. Extremely flammable contact adhesives; labeling](1500.133.md) · 376 words
+- [16 C.F.R. § 1500.134. Policy on first aid labeling for saline emesis](1500.134.md) · 291 words
+- [16 C.F.R. § 1500.135. Summary of guidelines for determining chronic toxicity](1500.135.md) · 3,811 words
+- [16 C.F.R. § 1500.210. Responsibility](1500.210.md) · 33 words
+- [16 C.F.R. § 1500.211. Guaranty](1500.211.md) · 59 words
+- [16 C.F.R. § 1500.212. Definition of guaranty; suggested forms](1500.212.md) · 305 words
+- [16 C.F.R. § 1500.213. Presentation of views under section 7 of the act](1500.213.md) · 170 words
+- [16 C.F.R. § 1500.214. Examinations and investigations; samples](1500.214.md) · 167 words
+- [16 C.F.R. § 1500.230. Guidance for lead (Pb) in consumer products](1500.230.md) · 904 words
+- [16 C.F.R. § 1500.231. Guidance for hazardous liquid chemicals in children's products](1500.231.md) · 628 words
+- [16 C.F.R. § 1500.232. Statement on animal testing policy](1500.232.md) · 1,939 words
+- [16 C.F.R. § 1500.265. Imports; definitions](1500.265.md) · 117 words
+- [16 C.F.R. § 1500.266. Notice of sampling](1500.266.md) · 87 words
+- [16 C.F.R. § 1500.267. Payment for samples](1500.267.md) · 90 words
+- [16 C.F.R. § 1500.268. Hearing](1500.268.md) · 171 words
+- [16 C.F.R. § 1500.269. Application for authorization](1500.269.md) · 63 words
+- [16 C.F.R. § 1500.270. Granting of authorization](1500.270.md) · 210 words
+- [16 C.F.R. § 1500.271. Bonds](1500.271.md) · 193 words
+- [16 C.F.R. § 1500.272. Costs chargeable in connection with relabeling and reconditioning inadmissible imports](1500.272.md) · 232 words

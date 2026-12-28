@@ -1,0 +1,114 @@
+# 33 U.S.C. Chapter 1. Navigable Waters Generally
+
+[Title 33. Navigation and Navigable Waters](../README.md). Code id: `us/usc/33`. 105 sections in force, 18,101 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 1. Navigable Waters Generally, Subchapter I. General Provisions
+
+- [33 U.S.C. § 1. Regulations by Secretary of the Army for navigation of waters generally](1.md) · 188 words
+- [33 U.S.C. § 2. Regulations for navigation of South and Southwest Passes of Mississippi River; penalties](2.md) · 199 words
+- [33 U.S.C. § 3. Regulations to prevent injuries from target practice](3.md) · 588 words
+- [33 U.S.C. § 4. Water gauges on Mississippi River and tributaries](4.md) · 109 words
+- [33 U.S.C. § 5. Abolition of tolls on Government canals, canalized rivers, etc.; expense of operation, repairs to and reconstruction of canals, etc.; Panama Canal excepted; levies by non-Federal interest](5.md) · 448 words
+- [33 U.S.C. § 6. Free passage to harbor of Michigan City, Indiana](6.md) · 24 words
+- [33 U.S.C. § 7. Use of Government iron pier in Delaware Bay](7.md) · 27 words
+- [33 U.S.C. § 8. Toll free rivers in Alabama](8.md) · 55 words
+- [33 U.S.C. § 9. Des Moines River as toll free](9.md) · 31 words
+- [33 U.S.C. § 10. Waters in Louisiana Purchase as public highways](10.md) · 21 words
+- [33 U.S.C. § 11. Authority for compact between Middle Northwest States as to jurisdiction of offenses committed on boundary waters](11.md) · 183 words
+- [33 U.S.C. § 12. Port Arthur Ship Canal](12.md) · 331 words
+
+## Chapter 1. Navigable Waters Generally, Subchapter II. Waters Declared Nonnavigable: Change of Name
+
+- [33 U.S.C. § 21. Bayou Cocodrie, Louisiana](21.md) · 58 words
+- [33 U.S.C. § 22. Bayou Meto, Arkansas](22.md) · 27 words
+- [33 U.S.C. § 23. Bear Creek, Mississippi](23.md) · 47 words
+- [33 U.S.C. § 24. Big Tarkio River, Missouri](24.md) · 57 words
+- [33 U.S.C. § 25. Cache River, Arkansas](25.md) · 70 words
+- [33 U.S.C. § 26. Calumet River, Cook County, Illinois, old channel](26.md) · 241 words
+- [33 U.S.C. § 26a. Additional portion of Calumet River, old channel, abandoned as navigable water](26a.md) · 139 words
+- [33 U.S.C. § 26b. Portion of Calumet River, Chicago, as nonnavigable stream](26b.md) · 196 words
+- [33 U.S.C. § 27. Chicago River at Chicago, Illinois](27.md) · 369 words
+- [33 U.S.C. § 27a. Chicago River, West Fork of South Branch](27a.md) · 132 words
+- [33 U.S.C. § 27b. Chicago River, West arm of South Fork of South Branch](27b.md) · 298 words
+- [33 U.S.C. § 28. Crum River; old channel at mouth, Delaware Bay](28.md) · 174 words
+- [33 U.S.C. § 29. Cuivre River, Missouri](29.md) · 42 words
+- [33 U.S.C. § 29a. East River, Wisconsin](29a.md) · 64 words
+- [33 U.S.C. § 30. Grand River, Missouri, above Brunswick](30.md) · 44 words
+- [33 U.S.C. § 31. Iowa River, Iowa, above Toolsboro](31.md) · 67 words
+- [33 U.S.C. § 32. Lake George, Mississippi](32.md) · 54 words
+- [33 U.S.C. § 33. Little River, Arkansas, from Big Lake to Marked Tree](33.md) · 42 words
+- [33 U.S.C. § 34. Mill Slough, Oregon](34.md) · 69 words
+- [33 U.S.C. § 35. Mississippi River, West Channel, opposite La Crosse, Wisconsin](35.md) · 54 words
+- [33 U.S.C. § 36. Mosquito Creek, South Carolina](36.md) · 26 words
+- [33 U.S.C. § 37. Nodaway River, Missouri](37.md) · 56 words
+- [33 U.S.C. § 38. Oklawaha River, Florida; Kyle and Young Canal and “Morrison Landing extension” substituted](38.md) · 110 words
+- [33 U.S.C. § 39. Ollala Slough, Oregon](39.md) · 62 words
+- [33 U.S.C. § 40. One Hundred and Two River, Missouri](40.md) · 59 words
+- [33 U.S.C. § 41. Osage River, Missouri](41.md) · 69 words
+- [33 U.S.C. § 42. Platte River, Missouri](42.md) · 56 words
+- [33 U.S.C. § 43. Saint Marys River, Ohio and Indiana](43.md) · 25 words
+- [33 U.S.C. § 44. Sturgeon Bay, Illinois](44.md) · 94 words
+- [33 U.S.C. § 45. Swan Creek, Toledo, Ohio](45.md) · 63 words
+- [33 U.S.C. § 46. Tchula Lake, Mississippi](46.md) · 43 words
+- [33 U.S.C. § 47. Eagle Lake, Louisiana-Mississippi](47.md) · 60 words
+- [33 U.S.C. § 48. Noxubee River, Mississippi](48.md) · 46 words
+- [33 U.S.C. § 49. Bayou Saint John in New Orleans](49.md) · 51 words
+- [33 U.S.C. § 50. Turtle Bay and Turtle Bayou, Texas](50.md) · 76 words
+- [33 U.S.C. § 51. Scajaquada Creek, New York](51.md) · 60 words
+- [33 U.S.C. § 52. Park River, Connecticut](52.md) · 50 words
+- [33 U.S.C. § 53. Benton Harbor Canal, Michigan](53.md) · 59 words
+- [33 U.S.C. § 53a. Additional portion of Benton Harbor Canal, abandoned as navigable water](53a.md) · 61 words
+- [33 U.S.C. § 54. Burr Creek, Bridgeport, Connecticut](54.md) · 134 words
+- [33 U.S.C. § 55. Bayou Savage (or Chantilly) in New Orleans](55.md) · 44 words
+- [33 U.S.C. § 56. Fort Point Channel and South Bay, Boston, Massachusetts](56.md) · 80 words
+- [33 U.S.C. § 57. Pike Creek, Wisconsin](57.md) · 54 words
+- [33 U.S.C. § 58. Acushnet River section of New Bedford and Fairhaven Harbor, Massachusetts](58.md) · 99 words
+- [33 U.S.C. § 59. West River in West Haven, Connecticut](59.md) · 151 words
+- [33 U.S.C. § 59a. Back Cove, Portland, Maine](59a.md) · 127 words
+- [33 U.S.C. § 59b. Bayous Terrebonne and LeCarpe, Louisiana](59b.md) · 57 words
+- [33 U.S.C. § 59c. East River, New York](59c.md) · 73 words
+- [33 U.S.C. § 59c–1. East and Hudson Rivers, New York](59c-1.md) · 160 words
+- [33 U.S.C. § 59c–2. East River, New York](59c-2.md) · 303 words
+- [33 U.S.C. § 59c–3. Queens County, New York](59c-3.md) · 288 words
+- [33 U.S.C. § 59d. River Raisin, Michigan](59d.md) · 75 words
+- [33 U.S.C. § 59e. Bayou Lafourche, Louisiana](59e.md) · 116 words
+- [33 U.S.C. § 59e–1. Additional portion of Bayou Lafourche, Louisiana](59e-1.md) · 58 words
+- [33 U.S.C. § 59f. Boston Inner Harbor and Fort Point Channel, Massachusetts](59f.md) · 206 words
+- [33 U.S.C. § 59g. Steele and Washington Bayous, and Lake Washington, Mississippi](59g.md) · 41 words
+- [33 U.S.C. § 59h. San Francisco, California, Waterfront Area](59h.md) · 318 words
+- [33 U.S.C. § 59i. Patapsco River, Maryland](59i.md) · 342 words
+- [33 U.S.C. § 59j. Delaware River, Philadelphia County, Pennsylvania; permanent structures](59j.md) · 423 words
+- [33 U.S.C. § 59j–1. Declaration of nonnavigability for portions of the Delaware River](59j-1.md) · 292 words
+- [33 U.S.C. § 59k. Wicomico River, Maryland](59k.md) · 406 words
+- [33 U.S.C. § 59l. Nonapplicability of prohibitions and provisions for review and approval concerning wharves and piers](59l.md) · 69 words
+- [33 U.S.C. § 59m. Lake Oswego, Oregon; Lake Coeur d’Alene, Idaho; and Lake George, New York](59m.md) · 29 words
+- [33 U.S.C. § 59n. Hudson River, Hudson County, New Jersey](59n.md) · 581 words
+- [33 U.S.C. § 59n–1. Caven Point, New Jersey](59n-1.md) · 138 words
+- [33 U.S.C. § 59o. Hackensack River, Hudson County, New Jersey](59o.md) · 467 words
+- [33 U.S.C. § 59p. Kenduskeag Stream, Penobscot County, Maine](59p.md) · 60 words
+- [33 U.S.C. § 59q. Erie Basin, Buffalo Harbor, New York](59q.md) · 42 words
+- [33 U.S.C. § 59q–1. Union Canal, Outer Buffalo Harbor, New York](59q-1.md) · 70 words
+- [33 U.S.C. § 59r. Trent River, Craven County, North Carolina](59r.md) · 60 words
+- [33 U.S.C. § 59s. Green River, Washington](59s.md) · 45 words
+- [33 U.S.C. § 59t. Burnham Canal, Milwaukee, Wisconsin](59t.md) · 62 words
+- [33 U.S.C. § 59u. Lawyer’s Ditch, Essex County, New Jersey](59u.md) · 48 words
+- [33 U.S.C. § 59v. Middle River, Maryland](59v.md) · 237 words
+- [33 U.S.C. § 59w. Norton Basin and Jamaica Bay, New York](59w.md) · 49 words
+- [33 U.S.C. § 59x. Exemption from General Bridge Act of 1946](59x.md) · 112 words
+- [33 U.S.C. § 59y. Declaration of nonnavigability for portions of Coney Island Creek and Gravesend Bay, New York](59y.md) · 611 words
+- [33 U.S.C. § 59z. Declaration of nonnavigability of bodies of water in Ridgefield, New Jersey](59z.md) · 168 words
+- [33 U.S.C. § 59aa. Nonnavigability of Wisconsin River](59aa.md) · 58 words
+- [33 U.S.C. § 59bb. Declaration of nonnavigability for portions of Lake Erie](59bb.md) · 270 words
+- [33 U.S.C. § 59bb–1. Declaration of nonnavigability for Lake Erie, New York](59bb-1.md) · 318 words
+- [33 U.S.C. § 59cc. Declaration of nonnavigability of portion of Hudson River, New York](59cc.md) · 878 words
+- [33 U.S.C. § 59dd. Declaration of nonnavigability of portions of Cleveland Harbor, Ohio](59dd.md) · 699 words
+- [33 U.S.C. § 59ee. Portion of Sacramento River Barge Canal declared to not be navigable waters of United States](59ee.md) · 74 words
+- [33 U.S.C. § 59ee–1. Declaration of nonnavigability for portion of Sacramento Deep Water Ship Channel](59ee-1.md) · 40 words
+- [33 U.S.C. § 59ff. Declaration of nonnavigability for portions of Pelican Island, Texas](59ff.md) · 270 words
+- [33 U.S.C. § 59gg. Declaration of nonnavigability for portions of Cuyahoga County, Ohio](59gg.md) · 914 words
+- [33 U.S.C. § 59hh. Declaration of nonnavigability for portion of Pelican Island, Texas](59hh.md) · 738 words
+- [33 U.S.C. § 59ii. Declaration of nonnavigability of a portion of the canal known as the James River and Kanawha Canal in Richmond, Virginia](59ii.md) · 239 words
+- [33 U.S.C. § 59jj. Designation of nonnavigability for portions of Gloucester County, New Jersey](59jj.md) · 976 words
+- [33 U.S.C. § 59kk. Wateree River](59kk.md) · 67 words
+- [33 U.S.C. § 59ll. Central Delaware River, Philadelphia, Pennsylvania](59ll.md) · 257 words
+- [33 U.S.C. § 59mm. Coalbank Slough deemed not navigable waters of the United States for certain purposes](59mm.md) · 34 words

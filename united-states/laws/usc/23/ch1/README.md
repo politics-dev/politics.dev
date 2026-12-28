@@ -1,0 +1,81 @@
+# 23 U.S.C. Chapter 1. Federal-Aid Highways
+
+[Title 23. Highways](../README.md). Code id: `us/usc/23`. 75 sections in force, 118,430 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 1. Federal-Aid Highways
+
+- [23 U.S.C. § 101. Definitions and declaration of policy](101.md) · 2,904 words · featured: Federal-aid highways
+- [23 U.S.C. § 102. Program efficiencies](102.md) · 81 words · featured: Federal-aid highways
+- [23 U.S.C. § 103. National Highway System](103.md) · 1,441 words · featured: Federal-aid highways
+- [23 U.S.C. § 104. Apportionment](104.md) · 2,687 words · featured: Federal-aid highways
+- [23 U.S.C. § 106. Project approval and oversight](106.md) · 2,011 words · featured: Federal-aid highways
+- [23 U.S.C. § 107. Acquisition of rights-of-way—Interstate System](107.md) · 666 words · featured: Federal-aid highways
+- [23 U.S.C. § 108. Advance acquisition of real property](108.md) · 1,266 words · featured: Federal-aid highways
+- [23 U.S.C. § 109. Standards](109.md) · 2,224 words · featured: Federal-aid highways
+- [23 U.S.C. § 111. Agreements relating to use of and access to rights-of-way—Interstate System](111.md) · 958 words · featured: Federal-aid highways
+- [23 U.S.C. § 112. Letting of contracts](112.md) · 1,915 words · featured: Federal-aid highways
+- [23 U.S.C. § 113. Prevailing rate of wage](113.md) · 233 words · featured: Federal-aid highways
+- [23 U.S.C. § 114. Construction](114.md) · 854 words · featured: Federal-aid highways
+- [23 U.S.C. § 115. Advance construction](115.md) · 159 words · featured: Federal-aid highways
+- [23 U.S.C. § 116. Maintenance](116.md) · 329 words · featured: Federal-aid highways
+- [23 U.S.C. § 117. Nationally significant multimodal freight and highway projects](117.md) · 3,614 words · featured: Federal-aid highways
+- [23 U.S.C. § 118. Availability of funds](118.md) · 292 words · featured: Federal-aid highways
+- [23 U.S.C. § 119. National highway performance program](119.md) · 2,604 words · featured: Federal-aid highways
+- [23 U.S.C. § 120. Federal share payable](120.md) · 2,727 words · featured: Federal-aid highways
+- [23 U.S.C. § 121. Payment to States for construction](121.md) · 203 words · featured: Federal-aid highways
+- [23 U.S.C. § 122. Payments to States for bond and other debt instrument financing](122.md) · 332 words · featured: Federal-aid highways
+- [23 U.S.C. § 123. Relocation of utility facilities](123.md) · 826 words · featured: Federal-aid highways
+- [23 U.S.C. § 124. Bridge investment program](124.md) · 4,488 words · featured: Federal-aid highways
+- [23 U.S.C. § 125. Emergency relief](125.md) · 1,369 words · featured: Federal-aid highways
+- [23 U.S.C. § 126. Transferability of Federal-aid highway funds](126.md) · 191 words · featured: Federal-aid highways
+- [23 U.S.C. § 127. Vehicle weight limitations—Interstate System](127.md) · 4,496 words · featured: Federal-aid highways
+- [23 U.S.C. § 128. Public hearings](128.md) · 228 words · featured: Federal-aid highways
+- [23 U.S.C. § 129. Toll roads, bridges, tunnels, and ferries](129.md) · 3,328 words · featured: Federal-aid highways
+- [23 U.S.C. § 130. Railway-highway crossings](130.md) · 1,488 words · featured: Federal-aid highways
+- [23 U.S.C. § 131. Control of outdoor advertising](131.md) · 2,961 words · featured: Federal-aid highways
+- [23 U.S.C. § 132. Payments on Federal-aid projects undertaken by a Federal agency](132.md) · 206 words · featured: Federal-aid highways
+- [23 U.S.C. § 133. Surface transportation block grant program](133.md) · 3,651 words · featured: Federal-aid highways
+- [23 U.S.C. § 134. Metropolitan transportation planning](134.md) · 6,552 words · featured: Federal-aid highways
+- [23 U.S.C. § 135. Statewide and nonmetropolitan transportation planning](135.md) · 3,775 words · featured: Federal-aid highways
+- [23 U.S.C. § 136. Control of junkyards](136.md) · 777 words · featured: Federal-aid highways
+- [23 U.S.C. § 137. Fringe and corridor parking facilities](137.md) · 607 words · featured: Federal-aid highways
+- [23 U.S.C. § 138. Preservation of parklands](138.md) · 1,532 words · featured: Federal-aid highways
+- [23 U.S.C. § 139. Efficient environmental reviews for project decisionmaking and One Federal Decision](139.md) · 8,611 words · featured: Federal-aid highways
+- [23 U.S.C. § 140. Nondiscrimination](140.md) · 698 words · featured: Federal-aid highways
+- [23 U.S.C. § 141. Enforcement of requirements](141.md) · 420 words · featured: Federal-aid highways
+- [23 U.S.C. § 142. Public transportation](142.md) · 747 words · featured: Federal-aid highways
+- [23 U.S.C. § 143. Highway use tax evasion projects](143.md) · 927 words · featured: Federal-aid highways
+- [23 U.S.C. § 144. National bridge and tunnel inventory and inspection standards](144.md) · 2,379 words · featured: Federal-aid highways
+- [23 U.S.C. § 145. Federal-State relationship](145.md) · 197 words · featured: Federal-aid highways
+- [23 U.S.C. § 146. Carpool and vanpool projects](146.md) · 162 words · featured: Federal-aid highways
+- [23 U.S.C. § 147. Construction of ferry boats and ferry terminal facilities](147.md) · 670 words · featured: Federal-aid highways
+- [23 U.S.C. § 148. Highway safety improvement program](148.md) · 4,293 words · featured: Federal-aid highways
+- [23 U.S.C. § 149. Congestion mitigation and air quality improvement program](149.md) · 3,323 words · featured: Federal-aid highways
+- [23 U.S.C. § 150. National goals and performance management measures](150.md) · 782 words · featured: Federal-aid highways
+- [23 U.S.C. § 151. National electric vehicle charging and hydrogen, propane, and natural gas fueling corridors](151.md) · 2,823 words · featured: Federal-aid highways
+- [23 U.S.C. § 152. Hazard elimination program](152.md) · 534 words · featured: Federal-aid highways
+- [23 U.S.C. § 153. Use of safety belts and motorcycle helmets](153.md) · 1,432 words · featured: Federal-aid highways
+- [23 U.S.C. § 154. Open container requirements](154.md) · 1,006 words · featured: Federal-aid highways
+- [23 U.S.C. § 156. Proceeds from the sale or lease of real property](156.md) · 116 words · featured: Federal-aid highways
+- [23 U.S.C. § 157. National Environmental Policy Act of 1969 reporting program](157.md) · 708 words · featured: Federal-aid highways
+- [23 U.S.C. § 158. National minimum drinking age](158.md) · 356 words · featured: Federal-aid highways
+- [23 U.S.C. § 159. Revocation or suspension of drivers’ licenses of individuals convicted of drug offenses](159.md) · 536 words · featured: Federal-aid highways
+- [23 U.S.C. § 161. Operation of motor vehicles by intoxicated minors](161.md) · 459 words · featured: Federal-aid highways
+- [23 U.S.C. § 162. National scenic byways program](162.md) · 832 words · featured: Federal-aid highways
+- [23 U.S.C. § 163. Safety incentives to prevent operation of motor vehicles by intoxicated persons](163.md) · 522 words · featured: Federal-aid highways
+- [23 U.S.C. § 164. Minimum penalties for repeat offenders for driving while intoxicated or driving under the influence](164.md) · 1,165 words · featured: Federal-aid highways
+- [23 U.S.C. § 165. Territorial and Puerto Rico highway program](165.md) · 1,324 words · featured: Federal-aid highways
+- [23 U.S.C. § 166. HOV facilities](166.md) · 1,988 words · featured: Federal-aid highways
+- [23 U.S.C. § 167. National highway freight program](167.md) · 2,550 words · featured: Federal-aid highways
+- [23 U.S.C. § 168. Integration of planning and environmental review](168.md) · 1,260 words · featured: Federal-aid highways
+- [23 U.S.C. § 169. Development of programmatic mitigation plans](169.md) · 488 words · featured: Federal-aid highways
+- [23 U.S.C. § 170. Funding flexibility for transportation emergencies](170.md) · 202 words · featured: Federal-aid highways
+- [23 U.S.C. § 171. Wildlife crossings pilot program](171.md) · 1,140 words · featured: Federal-aid highways
+- [23 U.S.C. § 172. Wildlife-vehicle collision reduction and habitat connectivity improvement](172.md) · 1,217 words · featured: Federal-aid highways
+- [23 U.S.C. § 173. Rural surface transportation grant program](173.md) · 1,602 words · featured: Federal-aid highways
+- [23 U.S.C. § 174. State human capital plans](174.md) · 533 words · featured: Federal-aid highways
+- [23 U.S.C. § 175. Carbon reduction program](175.md) · 1,468 words · featured: Federal-aid highways
+- [23 U.S.C. § 176. Promoting Resilient Operations for Transformative, Efficient, and Cost-saving Transportation (PROTECT) program](176.md) · 5,109 words · featured: Federal-aid highways
+- [23 U.S.C. § 177. Neighborhood access and equity grant program](177.md) · 940 words · featured: Federal-aid highways
+- [23 U.S.C. § 178. Environmental review implementation funds](178.md) · 413 words · featured: Federal-aid highways
+- [23 U.S.C. § 179. Low-carbon transportation materials grants](179.md) · 523 words · featured: Federal-aid highways

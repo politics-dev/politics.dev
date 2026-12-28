@@ -1,0 +1,62 @@
+# 43 U.S.C. Chapter 22. Rights-Of-Way and Other Easements in Public Lands
+
+[Title 43. Public Lands](../README.md). Code id: `us/usc/43`. 56 sections in force, 9,228 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 22. Rights-Of-Way and Other Easements in Public Lands
+
+- [43 U.S.C. § 931. Navigable rivers as public highways](931.md) · 46 words
+- [43 U.S.C. § 931a. Authority of Attorney General to grant easements and rights-of-way to States, etc](931a.md) · 169 words
+- [43 U.S.C. § 931c. Permits, leases, or easements; authorization to grant; payment; limitation](931c.md) · 143 words
+- [43 U.S.C. § 931d. Additional authority of department or agency head](931d.md) · 45 words
+- [43 U.S.C. § 934. Right of way through public lands granted to railroads](934.md) · 155 words
+- [43 U.S.C. § 935. Several roads through canyons](935.md) · 210 words
+- [43 U.S.C. § 936. Condemnation of private land](936.md) · 109 words
+- [43 U.S.C. § 937. Filing profile of road; forfeiture of rights](937.md) · 165 words
+- [43 U.S.C. § 938. Lands excepted](938.md) · 52 words
+- [43 U.S.C. § 939. Alteration, amendment, or repeal](939.md) · 23 words
+- [43 U.S.C. § 940. Forfeiture of rights where railroad not constructed in five years after location](940.md) · 174 words
+- [43 U.S.C. § 941. Railroad stations on rights of way granted](941.md) · 90 words
+- [43 U.S.C. § 942–1. Rights of way in Alaska; railroad rights of way; reservations; water transportation connections; State title to submerged lands; Federal repossession as trustee; “navigable waters” defined; posting schedules of rates; changes in rates](942-1.md) · 591 words
+- [43 U.S.C. § 942–2. Rights of several roads through canyons](942-2.md) · 315 words
+- [43 U.S.C. § 942–3. Condemnation of land](942-3.md) · 736 words
+- [43 U.S.C. § 942–4. Filing preliminary survey, map and profile of road](942-4.md) · 113 words
+- [43 U.S.C. § 942–5. Filing map and profile of road section; forfeiture of rights; reversion of grant](942-5.md) · 317 words
+- [43 U.S.C. § 942–6. Rights of way for Alaskan wagon roads, wire rope, aerial, or other tramways; reservations; filing preliminary survey and map of location; alteration, amendment, repeal, or grant of equal rights; forfeiture of rights; reversion of grant; liens](942-6.md) · 1,129 words
+- [43 U.S.C. § 942–7. Military park, Indian or other reservation](942-7.md) · 50 words
+- [43 U.S.C. § 942–8. Reservation of right of alteration, amendment, or repeal; assignment of right of way](942-8.md) · 240 words
+- [43 U.S.C. § 942–9. Map location of road](942-9.md) · 94 words
+- [43 U.S.C. § 943. Right of way for railroads; reserved lands in Minnesota](943.md) · 372 words
+- [43 U.S.C. § 944. Right of way in Oklahoma and Arizona](944.md) · 87 words
+- [43 U.S.C. § 945. Reservation in patents of right of way for ditches or canals](945.md) · 68 words
+- [43 U.S.C. § 945a. Compensation for rights-of-way for certain reclamation projects](945a.md) · 101 words
+- [43 U.S.C. § 945b. Jurisdiction; procedure](945b.md) · 79 words
+- [43 U.S.C. § 946. Right of way to canal ditch companies and irrigation or drainage districts for irrigation or drainage purposes and operation and maintenance of reservoirs, canals, and laterals](946.md) · 264 words
+- [43 U.S.C. § 947. Map; damages to settlers](947.md) · 177 words
+- [43 U.S.C. § 948. Application to existing and future canals](948.md) · 222 words
+- [43 U.S.C. § 949. Use for canal or ditch only](949.md) · 51 words
+- [43 U.S.C. § 950. Right of way to canal and ditch companies for irrigation purposes; additional grants](950.md) · 109 words
+- [43 U.S.C. § 951. Right of way for water transportation, domestic purposes, or development of power](951.md) · 64 words
+- [43 U.S.C. § 952. Reservoir sites for water for livestock](952.md) · 199 words
+- [43 U.S.C. § 953. Declaratory statement as to reservoirs](953.md) · 95 words
+- [43 U.S.C. § 954. Survey; map of reservoirs](954.md) · 129 words
+- [43 U.S.C. § 955. Amendment, alteration, or repeal](955.md) · 16 words
+- [43 U.S.C. § 956. Right of way for tramroads, canals, or reservoirs](956.md) · 132 words
+- [43 U.S.C. § 957. Right of way to electric power companies](957.md) · 74 words
+- [43 U.S.C. § 958. Rights of way for wagon roads or railroads](958.md) · 51 words
+- [43 U.S.C. § 959. Rights of way for electrical plants, etc](959.md) · 375 words
+- [43 U.S.C. § 961. Rights-of-way for power and communications facilities](961.md) · 334 words
+- [43 U.S.C. § 962. Right of way in Colorado and Wyoming to pipeline companies](962.md) · 135 words
+- [43 U.S.C. § 963. Applications for Colorado and Wyoming pipeline right of way](963.md) · 130 words
+- [43 U.S.C. § 964. Limit of time for completion of Colorado and Wyoming pipelines; forfeiture](964.md) · 58 words
+- [43 U.S.C. § 965. Restriction on use of Colorado and Wyoming pipeline right of way](965.md) · 38 words
+- [43 U.S.C. § 966. Right of way in Arkansas to pipe-line companies](966.md) · 100 words
+- [43 U.S.C. § 967. Applications for Arkansas pipeline right of way](967.md) · 134 words
+- [43 U.S.C. § 968. Restriction on use of Arkansas pipeline right of way](968.md) · 38 words
+- [43 U.S.C. § 969. Forfeiture of Arkansas pipeline right of way for nonuser, etc](969.md) · 115 words
+- [43 U.S.C. § 970. Forfeiture of Arkansas pipeline right of way for violation of antitrust law](970.md) · 86 words
+- [43 U.S.C. § 971. Bathhouses, hotels, etc., adjacent to mineral, medicinal, etc., springs on public lands](971.md) · 91 words
+- [43 U.S.C. § 971a. Alaskan lands within highway, telephone, and pipeline withdrawals; disposal; amendment of land description of claim or entry on adjoining lands](971a.md) · 79 words
+- [43 U.S.C. § 971b. Sale of restored Alaskan lands; preference rights; consent of Federal agency](971b.md) · 69 words
+- [43 U.S.C. § 971c. Utilization or occupancy of Alaskan easements; consent of agency](971c.md) · 102 words
+- [43 U.S.C. § 971d. Effect on valid existing Alaskan rights](971d.md) · 16 words
+- [43 U.S.C. § 971e. Definition of restored Alaskan lands](971e.md) · 72 words

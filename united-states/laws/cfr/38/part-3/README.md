@@ -1,0 +1,293 @@
+# 38 C.F.R. Part 3. Adjudication
+
+[Title 38. Pensions, Bonuses, and Veterans' Relief](../README.md). Code id: `us/cfr/38`. 281 sections, 152,738 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 3. Adjudication, Subpart A. Pension, Compensation, and Dependency and Indemnity Compensation
+
+- [38 C.F.R. § 3.1. Definitions](3.1.md) · 2,144 words
+- [38 C.F.R. § 3.2. Periods of war](3.2.md) · 391 words
+- [38 C.F.R. § 3.3. Pension](3.3.md) · 1,575 words
+- [38 C.F.R. § 3.4. Compensation](3.4.md) · 293 words
+- [38 C.F.R. § 3.5. Dependency and indemnity compensation](3.5.md) · 441 words
+- [38 C.F.R. § 3.6. Duty periods](3.6.md) · 1,263 words
+- [38 C.F.R. § 3.7. Individuals and groups considered to have performed active military, naval, air, or space service](3.7.md) · 1,926 words
+- [38 C.F.R. § 3.10. Dependency and indemnity compensation rate for a surviving spouse](3.10.md) · 1,000 words
+- [38 C.F.R. § 3.11. Homicide](3.11.md) · 63 words
+- [38 C.F.R. § 3.12. Benefit eligibility based on character of discharge](3.12.md) · 1,740 words
+- [38 C.F.R. § 3.12a. Minimum active-duty service requirement](3.12a.md) · 537 words
+- [38 C.F.R. § 3.13. Discharge to change status](3.13.md) · 323 words
+- [38 C.F.R. § 3.14. Validity of enlistments](3.14.md) · 283 words
+- [38 C.F.R. § 3.15. Computation of service](3.15.md) · 79 words
+- [38 C.F.R. § 3.16. Service pension](3.16.md) · 50 words
+- [38 C.F.R. § 3.17. Disability and survivors pension; Mexican border period and later war periods](3.17.md) · 81 words
+- [38 C.F.R. § 3.20. Surviving spouse's benefit for month of veteran's death](3.20.md) · 369 words
+- [38 C.F.R. § 3.21. Monetary rates](3.21.md) · 120 words
+- [38 C.F.R. § 3.22. DIC benefits for survivors of certain veterans rated totally disabled at time of death](3.22.md) · 874 words
+- [38 C.F.R. § 3.23. Improved pension rates—Veterans and surviving spouses](3.23.md) · 780 words
+- [38 C.F.R. § 3.24. Improved pension rates—Surviving children](3.24.md) · 516 words
+- [38 C.F.R. § 3.25. Parent's dependency and indemnity compensation (DIC)—Method of payment computation](3.25.md) · 670 words
+- [38 C.F.R. § 3.26. Section 306 and old-law pension annual income limitations](3.26.md) · 140 words
+- [38 C.F.R. § 3.27. Automatic adjustment of benefit rates](3.27.md) · 299 words
+- [38 C.F.R. § 3.28. Automatic adjustment of section 306 and old-law pension income limitations](3.28.md) · 109 words
+- [38 C.F.R. § 3.29. Rounding](3.29.md) · 254 words
+- [38 C.F.R. § 3.30. Frequency of payment of improved pension and parents' dependency and indemnity compensation (DIC)](3.30.md) · 219 words
+- [38 C.F.R. § 3.31. Commencement of the period of payment](3.31.md) · 549 words
+- [38 C.F.R. § 3.32. Exchange rates for foreign currencies](3.32.md) · 311 words
+- [38 C.F.R. § 3.33. Reevaluation of Claims for Dependency and Indemnity Compensation Involving Presumptions of Service Connection Following Enactment of Public Law 117-168](3.33.md) · 423 words
+- [38 C.F.R. § 3.40. Philippine and Insular Forces](3.40.md) · 597 words
+- [38 C.F.R. § 3.41. Philippine service](3.41.md) · 439 words
+- [38 C.F.R. § 3.42. Compensation at the full-dollar rate for certain Filipino veterans residing in the United States](3.42.md) · 1,124 words
+- [38 C.F.R. § 3.43. Burial benefits at the full-dollar rate for certain Filipino veterans residing in the United States on the date of death](3.43.md) · 723 words
+- [38 C.F.R. § 3.50. Spouse and surviving spouse](3.50.md) · 160 words
+- [38 C.F.R. § 3.52. Marriages deemed valid](3.52.md) · 146 words
+- [38 C.F.R. § 3.53. Continuous cohabitation](3.53.md) · 203 words
+- [38 C.F.R. § 3.54. Marriage dates](3.54.md) · 508 words
+- [38 C.F.R. § 3.55. Reinstatement of benefits eligibility based upon terminated marital relationships](3.55.md) · 1,165 words
+- [38 C.F.R. § 3.57. Child](3.57.md) · 1,806 words
+- [38 C.F.R. § 3.58. Child adopted out of family](3.58.md) · 113 words
+- [38 C.F.R. § 3.59. Parent](3.59.md) · 135 words
+- [38 C.F.R. § 3.60. Definition of “living with”](3.60.md) · 33 words
+- [38 C.F.R. § 3.100. Delegations of authority](3.100.md) · 142 words
+- [38 C.F.R. § 3.102. Reasonable doubt](3.102.md) · 212 words
+- [38 C.F.R. § 3.103. Procedural due process and other rights](3.103.md) · 1,865 words
+- [38 C.F.R. § 3.104. Binding nature of decisions](3.104.md) · 237 words
+- [38 C.F.R. § 3.105. Revision of decisions](3.105.md) · 2,315 words
+- [38 C.F.R. § 3.106. Renouncement](3.106.md) · 325 words
+- [38 C.F.R. § 3.107. Awards where not all dependents apply](3.107.md) · 142 words
+- [38 C.F.R. § 3.108. State Department as agent of Department of Veterans Affairs](3.108.md) · 89 words
+- [38 C.F.R. § 3.109. Time limit](3.109.md) · 282 words
+- [38 C.F.R. § 3.110. Computation of time limit](3.110.md) · 147 words
+- [38 C.F.R. § 3.112. Fractions of one cent](3.112.md) · 24 words
+- [38 C.F.R. § 3.114. Change of law or Department of Veterans Affairs issue](3.114.md) · 496 words
+- [38 C.F.R. § 3.115. Access to financial records](3.115.md) · 127 words
+- [38 C.F.R. § 3.150. Forms to be furnished](3.150.md) · 135 words
+- [38 C.F.R. § 3.151. Claims for disability benefits](3.151.md) · 514 words
+- [38 C.F.R. § 3.152. Claims for death benefits](3.152.md) · 585 words
+- [38 C.F.R. § 3.153. Claims filed with Social Security](3.153.md) · 81 words
+- [38 C.F.R. § 3.154. Injury due to hospital treatment, etc](3.154.md) · 69 words
+- [38 C.F.R. § 3.155. How to file a claim](3.155.md) · 1,699 words
+- [38 C.F.R. § 3.156. New evidence](3.156.md) · 670 words
+- [38 C.F.R. § 3.158. Abandoned claims](3.158.md) · 243 words
+- [38 C.F.R. § 3.159. Department of Veterans Affairs assistance in developing claims](3.159.md) · 2,325 words
+- [38 C.F.R. § 3.160. Status of claims](3.160.md) · 501 words
+- [38 C.F.R. § 3.200. Testimony certified or under oath](3.200.md) · 107 words
+- [38 C.F.R. § 3.201. Exchange of evidence; Social Security and Department of Veterans Affairs](3.201.md) · 139 words
+- [38 C.F.R. § 3.202. Evidence from foreign countries](3.202.md) · 384 words
+- [38 C.F.R. § 3.203. Service records as evidence of service and character of discharge](3.203.md) · 512 words
+- [38 C.F.R. § 3.204. Evidence of dependents and age](3.204.md) · 355 words
+- [38 C.F.R. § 3.205. Marriage](3.205.md) · 490 words
+- [38 C.F.R. § 3.206. Divorce](3.206.md) · 213 words
+- [38 C.F.R. § 3.207. Void or annulled marriage](3.207.md) · 120 words
+- [38 C.F.R. § 3.208. Claims based on attained age](3.208.md) · 72 words
+- [38 C.F.R. § 3.209. Birth](3.209.md) · 411 words
+- [38 C.F.R. § 3.210. Child's relationship](3.210.md) · 644 words
+- [38 C.F.R. § 3.211. Death](3.211.md) · 424 words
+- [38 C.F.R. § 3.212. Unexplained absence for 7 years](3.212.md) · 173 words
+- [38 C.F.R. § 3.213. Change of status affecting entitlement](3.213.md) · 507 words
+- [38 C.F.R. § 3.214. Court decisions; unremarried surviving spouses](3.214.md) · 77 words
+- [38 C.F.R. § 3.215. Termination of marital relationship or conduct](3.215.md) · 107 words
+- [38 C.F.R. § 3.216. Mandatory disclosure of social security numbers](3.216.md) · 173 words
+- [38 C.F.R. § 3.217. Submission of statements or information affecting entitlement to benefits](3.217.md) · 366 words
+- [38 C.F.R. § 3.250. Dependency of parents; compensation](3.250.md) · 488 words
+- [38 C.F.R. § 3.251. Income of parents; dependency and indemnity compensation](3.251.md) · 293 words
+- [38 C.F.R. § 3.252. Annual income; pension; Mexican border period and later war periods](3.252.md) · 699 words
+- [38 C.F.R. § 3.256. Eligibility reporting requirements](3.256.md) · 403 words
+- [38 C.F.R. § 3.257. Children; no surviving spouse entitled](3.257.md) · 45 words
+- [38 C.F.R. § 3.260. Computation of income](3.260.md) · 538 words
+- [38 C.F.R. § 3.261. Character of income; exclusions and estates](3.261.md) · 1,735 words
+- [38 C.F.R. § 3.262. Evaluation of income](3.262.md) · 4,117 words
+- [38 C.F.R. § 3.263. Corpus of estate; net worth](3.263.md) · 274 words
+- [38 C.F.R. § 3.270. Applicability of various dependency, income and estate regulations](3.270.md) · 110 words
+- [38 C.F.R. § 3.271. Computation of income](3.271.md) · 794 words
+- [38 C.F.R. § 3.272. Exclusions from income](3.272.md) · 1,854 words
+- [38 C.F.R. § 3.273. Rate computation](3.273.md) · 386 words
+- [38 C.F.R. § 3.274. Net worth and VA pension](3.274.md) · 1,698 words
+- [38 C.F.R. § 3.275. How VA determines the asset amount for pension net worth determinations](3.275.md) · 551 words
+- [38 C.F.R. § 3.276. Asset transfers and penalty periods](3.276.md) · 1,492 words
+- [38 C.F.R. § 3.277. Eligibility reporting requirements](3.277.md) · 448 words
+- [38 C.F.R. § 3.278. Deductible medical expenses](3.278.md) · 1,553 words
+- [38 C.F.R. § 3.279. Statutory exclusions from income or assets (net worth or corpus of the estate)](3.279.md) · 1,383 words
+- [38 C.F.R. § 3.300. Claims based on the effects of tobacco products](3.300.md) · 241 words
+- [38 C.F.R. § 3.301. Line of duty and misconduct](3.301.md) · 805 words
+- [38 C.F.R. § 3.302. Service connection for mental unsoundness in suicide](3.302.md) · 255 words
+- [38 C.F.R. § 3.303. Principles relating to service connection](3.303.md) · 754 words
+- [38 C.F.R. § 3.304. Direct service connection; wartime and peacetime](3.304.md) · 1,370 words
+- [38 C.F.R. § 3.305. Direct service connection; peacetime service before January 1, 1947](3.305.md) · 274 words
+- [38 C.F.R. § 3.306. Aggravation of preservice disability](3.306.md) · 361 words
+- [38 C.F.R. § 3.307. Presumptive service connection for chronic, tropical, or prisoner-of-war related disease, disease associated with exposure to certain herbicide agents, or disease associated with exposure to contaminants in the water supply at Camp Lejeune; wartime and service on or after January 1, 1947](3.307.md) · 2,022 words
+- [38 C.F.R. § 3.308. Presumptive service connection; peacetime service before January 1, 1947](3.308.md) · 168 words
+- [38 C.F.R. § 3.309. Disease subject to presumptive service connection](3.309.md) · 2,470 words
+- [38 C.F.R. § 3.310. Disabilities that are proximately due to, or aggravated by, service-connected disease or injury](3.310.md) · 747 words
+- [38 C.F.R. § 3.311. Claims based on exposure to ionizing radiation](3.311.md) · 1,898 words
+- [38 C.F.R. § 3.312. Cause of death](3.312.md) · 469 words
+- [38 C.F.R. § 3.313. Claims based on service in Vietnam](3.313.md) · 65 words
+- [38 C.F.R. § 3.314. Basic pension determinations](3.314.md) · 567 words
+- [38 C.F.R. § 3.315. Basic eligibility determinations; dependents, loans, education](3.315.md) · 818 words
+- [38 C.F.R. § 3.316. Claims based on chronic effects of exposure to mustard gas and Lewisite](3.316.md) · 186 words
+- [38 C.F.R. § 3.317. Compensation for certain disabilities occurring in Persian Gulf veterans](3.317.md) · 1,931 words
+- [38 C.F.R. § 3.318. Presumptive service connection for amyotrophic lateral sclerosis](3.318.md) · 108 words
+- [38 C.F.R. § 3.320. Claims based on exposure to fine particulate matter](3.320.md) · 485 words
+- [38 C.F.R. § 3.320a. Presumptive service connection for bladder, ureter, and related genitourinary cancers](3.320a.md) · 332 words
+- [38 C.F.R. § 3.320b. Presumptive service connection for leukemias, multiple myelomas, myelodysplastic syndromes, and myelofibrosis](3.320b.md) · 230 words
+- [38 C.F.R. § 3.321. General rating considerations](3.321.md) · 406 words
+- [38 C.F.R. § 3.322. Rating of disabilities aggravated by service](3.322.md) · 215 words
+- [38 C.F.R. § 3.323. Combined ratings](3.323.md) · 186 words
+- [38 C.F.R. § 3.324. Multiple noncompensable service-connected disabilities](3.324.md) · 59 words
+- [38 C.F.R. § 3.326. Examinations](3.326.md) · 191 words
+- [38 C.F.R. § 3.327. Reexaminations](3.327.md) · 421 words
+- [38 C.F.R. § 3.328. lndependent medical opinions](3.328.md) · 402 words
+- [38 C.F.R. § 3.330. Resumption of rating when veteran subsequently reports for Department of Veterans Affairs examination](3.330.md) · 99 words
+- [38 C.F.R. § 3.340. Total and permanent total ratings and unemployability](3.340.md) · 498 words
+- [38 C.F.R. § 3.341. Total disability ratings for compensation purposes](3.341.md) · 216 words
+- [38 C.F.R. § 3.342. Permanent and total disability ratings for pension purposes](3.342.md) · 640 words
+- [38 C.F.R. § 3.343. Continuance of total disability ratings](3.343.md) · 468 words
+- [38 C.F.R. § 3.344. Stabilization of disability evaluations](3.344.md) · 558 words
+- [38 C.F.R. § 3.350. Special monthly compensation ratings](3.350.md) · 4,642 words
+- [38 C.F.R. § 3.351. Special monthly dependency and indemnity compensation, death compensation, pension and spouse's compensation ratings](3.351.md) · 712 words
+- [38 C.F.R. § 3.352. Criteria for determining need for aid and attendance and “permanently bedridden.”](3.352.md) · 968 words
+- [38 C.F.R. § 3.353. Determinations of incompetency and competency](3.353.md) · 524 words
+- [38 C.F.R. § 3.354. Determinations of insanity](3.354.md) · 153 words
+- [38 C.F.R. § 3.355. Testamentary capacity for insurance purposes](3.355.md) · 232 words
+- [38 C.F.R. § 3.356. Conditions which determine permanent incapacity for self-support](3.356.md) · 498 words
+- [38 C.F.R. § 3.357. Civil service preference ratings](3.357.md) · 62 words
+- [38 C.F.R. § 3.358. Compensation for disability or death from hospitalization, medical or surgical treatment, examinations or vocational rehabilitation training (§ 3.800)](3.358.md) · 974 words
+- [38 C.F.R. § 3.359. Determination of service connection for former members of the Armed Forces of Czechoslovakia or Poland](3.359.md) · 59 words
+- [38 C.F.R. § 3.360. Service-connected health-care eligibility of certain persons administratively discharged under other than honorable condition](3.360.md) · 150 words
+- [38 C.F.R. § 3.361. Benefits under 38 U.S.C. 1151(a) for additional disability or death due to hospital care, medical or surgical treatment, examination, training and rehabilitation services, or compensated work therapy program](3.361.md) · 1,233 words
+- [38 C.F.R. § 3.362. Offsets under 38 U.S.C. 1151(b) of benefits awarded under 38 U.S.C. 1151(a)](3.362.md) · 540 words
+- [38 C.F.R. § 3.363. Bar to benefits under 38 U.S.C. 1151](3.363.md) · 155 words
+- [38 C.F.R. § 3.370. Pulmonary tuberculosis shown by X-ray in active service](3.370.md) · 237 words
+- [38 C.F.R. § 3.371. Presumptive service connection for tuberculous disease; wartime and service on or after January 1, 1947](3.371.md) · 219 words
+- [38 C.F.R. § 3.372. Initial grant following inactivity of tuberculosis](3.372.md) · 136 words
+- [38 C.F.R. § 3.374. Effect of diagnosis of active tuberculosis](3.374.md) · 178 words
+- [38 C.F.R. § 3.375. Determination of inactivity (complete arrest) in tuberculosis](3.375.md) · 122 words
+- [38 C.F.R. § 3.378. Changes from activity in pulmonary tuberculosis pension cases](3.378.md) · 204 words
+- [38 C.F.R. § 3.379. Anterior poliomyelitis](3.379.md) · 48 words
+- [38 C.F.R. § 3.380. Diseases of allergic etiology](3.380.md) · 123 words
+- [38 C.F.R. § 3.381. Service connection of dental conditions for treatment purposes](3.381.md) · 565 words
+- [38 C.F.R. § 3.383. Special consideration for paired organs and extremities](3.383.md) · 583 words
+- [38 C.F.R. § 3.384. Psychosis](3.384.md) · 73 words
+- [38 C.F.R. § 3.385. Disability due to impaired hearing](3.385.md) · 78 words
+- [38 C.F.R. § 3.400. General](3.400.md) · 2,668 words
+- [38 C.F.R. § 3.401. Veterans](3.401.md) · 538 words
+- [38 C.F.R. § 3.402. Surviving spouse](3.402.md) · 357 words
+- [38 C.F.R. § 3.403. Children](3.403.md) · 507 words
+- [38 C.F.R. § 3.404. Parents](3.404.md) · 126 words
+- [38 C.F.R. § 3.405. Filipino veterans and their survivors; benefits at the full-dollar rate](3.405.md) · 242 words
+- [38 C.F.R. § 3.450. General Apportionment](3.450.md) · 94 words
+- [38 C.F.R. § 3.451. Apportionment claims](3.451.md) · 272 words
+- [38 C.F.R. § 3.452. Veteran's benefits apportionable](3.452.md) · 280 words
+- [38 C.F.R. § 3.453. Benefits not apportionable](3.453.md) · 118 words
+- [38 C.F.R. § 3.454. Apportionment of pension](3.454.md) · 38 words
+- [38 C.F.R. § 3.455. Apportionment of a surviving spouse's dependency and indemnity compensation](3.455.md) · 96 words
+- [38 C.F.R. § 3.500. General](3.500.md) · 889 words
+- [38 C.F.R. § 3.501. Veterans](3.501.md) · 838 words
+- [38 C.F.R. § 3.502. Surviving spouses](3.502.md) · 321 words
+- [38 C.F.R. § 3.503. Children](3.503.md) · 457 words
+- [38 C.F.R. § 3.504. Parents; aid and attendance](3.504.md) · 55 words
+- [38 C.F.R. § 3.505. Filipino veterans and their survivors; benefits at the full-dollar rate](3.505.md) · 313 words
+- [38 C.F.R. § 3.551. Reduction because of hospitalization](3.551.md) · 2,235 words
+- [38 C.F.R. § 3.552. Adjustment of allowance for aid and attendance](3.552.md) · 1,164 words
+- [38 C.F.R. § 3.556. Adjustment on discharge or release](3.556.md) · 623 words
+- [38 C.F.R. § 3.558. Resumption and payment of withheld benefits; incompetents with estates that equaled or exceeded statutory limit](3.558.md) · 159 words
+- [38 C.F.R. § 3.650. Rate for additional dependent](3.650.md) · 480 words
+- [38 C.F.R. § 3.651. Change in status of dependents](3.651.md) · 129 words
+- [38 C.F.R. § 3.652. Periodic certification of continued eligibility](3.652.md) · 276 words
+- [38 C.F.R. § 3.653. Foreign residence](3.653.md) · 427 words
+- [38 C.F.R. § 3.654. Active service pay](3.654.md) · 453 words
+- [38 C.F.R. § 3.655. Failure to report for Department of Veterans Affairs examination](3.655.md) · 601 words
+- [38 C.F.R. § 3.656. Disappearance of veteran](3.656.md) · 390 words
+- [38 C.F.R. § 3.657. Surviving spouse becomes entitled, or entitlement terminates](3.657.md) · 501 words
+- [38 C.F.R. § 3.658. Offsets; dependency and indemnity compensation](3.658.md) · 138 words
+- [38 C.F.R. § 3.659. Two parents in same parental line](3.659.md) · 232 words
+- [38 C.F.R. § 3.660. Dependency, income and estate](3.660.md) · 893 words
+- [38 C.F.R. § 3.661. Eligibility Verification Reports](3.661.md) · 395 words
+- [38 C.F.R. § 3.665. Incarcerated beneficiaries and fugitive felons—compensation](3.665.md) · 1,746 words
+- [38 C.F.R. § 3.666. Incarcerated beneficiaries and fugitive felons—pension](3.666.md) · 925 words
+- [38 C.F.R. § 3.667. School attendance](3.667.md) · 804 words
+- [38 C.F.R. § 3.669. Forfeiture](3.669.md) · 346 words
+- [38 C.F.R. § 3.700. General](3.700.md) · 1,561 words
+- [38 C.F.R. § 3.701. Elections of pension or compensation](3.701.md) · 286 words
+- [38 C.F.R. § 3.702. Dependency and indemnity compensation](3.702.md) · 668 words
+- [38 C.F.R. § 3.703. Two parents in same parental line](3.703.md) · 254 words
+- [38 C.F.R. § 3.704. Elections within class of dependents](3.704.md) · 202 words
+- [38 C.F.R. § 3.707. Dependents' educational assistance](3.707.md) · 83 words
+- [38 C.F.R. § 3.708. Federal Employees' Compensation](3.708.md) · 532 words
+- [38 C.F.R. § 3.710. Civil service annuitants](3.710.md) · 28 words
+- [38 C.F.R. § 3.711. Improved pension elections](3.711.md) · 120 words
+- [38 C.F.R. § 3.712. Improved pension elections; surviving spouses of Spanish-American War veterans](3.712.md) · 221 words
+- [38 C.F.R. § 3.713. Effective dates of improved pension elections](3.713.md) · 124 words
+- [38 C.F.R. § 3.714. Improved pension elections—public assistance beneficiaries](3.714.md) · 913 words
+- [38 C.F.R. § 3.715. Radiation Exposure Compensation Act of 1990, as amended](3.715.md) · 195 words
+- [38 C.F.R. § 3.750. Entitlement to concurrent receipt of military retired pay and disability compensation](3.750.md) · 795 words
+- [38 C.F.R. § 3.751. Statutory awards; retired service personnel](3.751.md) · 57 words
+- [38 C.F.R. § 3.753. Public Health Service](3.753.md) · 104 words
+- [38 C.F.R. § 3.754. Emergency officers' retirement pay](3.754.md) · 149 words
+- [38 C.F.R. § 3.800. Disability or death due to hospitalization, etc](3.800.md) · 659 words
+- [38 C.F.R. § 3.801. Special acts](3.801.md) · 289 words
+- [38 C.F.R. § 3.802. Medal of Honor](3.802.md) · 797 words
+- [38 C.F.R. § 3.803. Naval pension](3.803.md) · 131 words
+- [38 C.F.R. § 3.804. Special allowance under 38 U.S.C. 1312](3.804.md) · 395 words
+- [38 C.F.R. § 3.805. Loan guaranty for surviving spouses; certification](3.805.md) · 180 words
+- [38 C.F.R. § 3.806. Death gratuity; certification](3.806.md) · 198 words
+- [38 C.F.R. § 3.807. Dependents' educational assistance; certification](3.807.md) · 486 words
+- [38 C.F.R. § 3.808. Automobiles or other conveyances and adaptive equipment; certification](3.808.md) · 817 words
+- [38 C.F.R. § 3.809. Specially adapted housing under 38 U.S.C. 2101(a)(2)(A)(i)](3.809.md) · 502 words
+- [38 C.F.R. § 3.809a. Special home adaptation grants under 38 U.S.C. 2101(b)](3.809a.md) · 379 words
+- [38 C.F.R. § 3.810. Clothing allowance](3.810.md) · 674 words
+- [38 C.F.R. § 3.811. Minimum income annuity and gratuitous annuity](3.811.md) · 504 words
+- [38 C.F.R. § 3.812. Special allowance payable under section 156 of Pub. L. 97-377](3.812.md) · 1,036 words
+- [38 C.F.R. § 3.813. Interim benefits for disability or death due to chloracne or porphyria cutanea tarda](3.813.md) · 422 words
+- [38 C.F.R. § 3.814. Monetary allowance under 38 U.S.C. chapter 18 for an individual suffering from spina bifida whose biological father or mother is or was a Vietnam veteran or a veteran with covered service in Korea](3.814.md) · 1,583 words
+- [38 C.F.R. § 3.815. Monetary allowance under 38 U.S.C. chapter 18 for an individual with disability from covered birth defects whose biological mother is or was a Vietnam veteran; identification of covered birth defects](3.815.md) · 2,374 words
+- [38 C.F.R. § 3.816. Awards under the Nehmer Court Orders for disability or death caused by a condition presumptively associated with herbicide exposure](3.816.md) · 1,713 words
+- [38 C.F.R. § 3.900. General](3.900.md) · 191 words
+- [38 C.F.R. § 3.901. Fraud](3.901.md) · 401 words
+- [38 C.F.R. § 3.902. Treasonable acts](3.902.md) · 455 words
+- [38 C.F.R. § 3.903. Subversive activities](3.903.md) · 311 words
+- [38 C.F.R. § 3.904. Effect of forfeiture after veteran's death](3.904.md) · 245 words
+- [38 C.F.R. § 3.905. Declaration of forfeiture or remission of forfeiture](3.905.md) · 430 words
+- [38 C.F.R. § 3.950. Helpless children; Spanish-American and prior wars](3.950.md) · 70 words
+- [38 C.F.R. § 3.951. Preservation of disability ratings](3.951.md) · 152 words
+- [38 C.F.R. § 3.952. Protected ratings](3.952.md) · 182 words
+- [38 C.F.R. § 3.953. Pub. L. 85-56 and Pub. L. 85-857](3.953.md) · 394 words
+- [38 C.F.R. § 3.957. Service connection](3.957.md) · 115 words
+- [38 C.F.R. § 3.958. Federal employees' compensation cases](3.958.md) · 55 words
+- [38 C.F.R. § 3.959. Tuberculosis](3.959.md) · 36 words
+- [38 C.F.R. § 3.960. Section 306 and old-law pension protection](3.960.md) · 319 words
+- [38 C.F.R. § 3.1000. Entitlement under 38 U.S.C. 5121 to benefits due and unpaid upon death of a beneficiary](3.1000.md) · 1,221 words
+- [38 C.F.R. § 3.1001. Hospitalized competent veterans](3.1001.md) · 362 words
+- [38 C.F.R. § 3.1002. Political subdivisions of United States](3.1002.md) · 33 words
+- [38 C.F.R. § 3.1003. Returned and canceled checks](3.1003.md) · 306 words
+- [38 C.F.R. § 3.1007. Hospitalized incompetent veterans](3.1007.md) · 151 words
+- [38 C.F.R. § 3.1008. Accrued benefits payable to foreign beneficiaries](3.1008.md) · 109 words
+- [38 C.F.R. § 3.1009. Personal funds of patients](3.1009.md) · 298 words
+- [38 C.F.R. § 3.1010. Substitution under 38 U.S.C. 5121A following death of a claimant](3.1010.md) · 1,484 words
+
+## Part 3. Adjudication, Subpart B. Burial Benefits
+
+- [38 C.F.R. § 3.1700. Types of VA burial benefits](3.1700.md) · 274 words
+- [38 C.F.R. § 3.1701. Deceased veterans for whom VA may provide burial benefits](3.1701.md) · 82 words
+- [38 C.F.R. § 3.1702. Persons who may receive burial benefits; priority of payments](3.1702.md) · 867 words
+- [38 C.F.R. § 3.1703. Claims for burial benefits](3.1703.md) · 341 words
+- [38 C.F.R. § 3.1704. Burial allowance based on service-connected death](3.1704.md) · 218 words
+- [38 C.F.R. § 3.1705. Burial allowance based on non-service-connected death](3.1705.md) · 472 words
+- [38 C.F.R. § 3.1706. Burial allowance for a veteran who died while hospitalized by VA](3.1706.md) · 377 words
+- [38 C.F.R. § 3.1707. Plot or interment allowances for burial in a State veterans cemetery or other cemetery](3.1707.md) · 625 words
+- [38 C.F.R. § 3.1708. Burial of a veteran whose remains are unclaimed](3.1708.md) · 204 words
+- [38 C.F.R. § 3.1709. Transportation expenses for burial](3.1709.md) · 457 words
+- [38 C.F.R. § 3.1710. Escheat (payment of burial benefits to an estate with no heirs)](3.1710.md) · 38 words
+- [38 C.F.R. § 3.1711. Effect of contributions by government, public, or private organizations](3.1711.md) · 339 words
+- [38 C.F.R. § 3.1712. Effect of forfeiture on payment of burial benefits](3.1712.md) · 145 words
+- [38 C.F.R. § 3.1713. Eligibility based on status before 1958](3.1713.md) · 47 words
+
+## Part 3. Adjudication, Subpart D. Universal Adjudication Rules That Apply to Benefit Claims Governed by Part 3 of This Title
+
+- [38 C.F.R. § 3.2100. Scope of Applicability](3.2100.md) · 19 words
+- [38 C.F.R. § 3.2130. Will VA accept a signature by mark or thumbprint?](3.2130.md) · 81 words
+- [38 C.F.R. § 3.2400. Applicability of modernized review system](3.2400.md) · 347 words
+- [38 C.F.R. § 3.2500. Review of decisions](3.2500.md) · 1,007 words
+- [38 C.F.R. § 3.2501. Supplemental claims](3.2501.md) · 447 words
+- [38 C.F.R. § 3.2502. Return by higher-level adjudicator or remand by the Board of Veterans' Appeals](3.2502.md) · 117 words
+- [38 C.F.R. § 3.2600. Legacy review of benefit claims decisions](3.2600.md) · 571 words
+- [38 C.F.R. § 3.2601. Higher-level review](3.2601.md) · 1,069 words

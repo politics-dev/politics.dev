@@ -1,0 +1,119 @@
+# 16 U.S.C. Chapter 6. Game and Bird Preserves; Protection
+
+[Title 16. Conservation](../README.md). Code id: `us/usc/16`. 113 sections in force, 23,081 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 6. Game and Bird Preserves; Protection
+
+- [16 U.S.C. § 673. Wyoming Elk Reserve](673.md) · 129 words
+- [16 U.S.C. § 673a. Addition to the Wyoming Elk Reserve](673a.md) · 306 words
+- [16 U.S.C. § 673b. National Elk Refuge in Wyoming](673b.md) · 167 words
+- [16 U.S.C. § 673c. Conservation of elk in Wyoming](673c.md) · 649 words
+- [16 U.S.C. § 673d. Restoration and conservation of elk in California](673d.md) · 71 words
+- [16 U.S.C. § 673e. Cooperation of Secretaries of the Interior, Agriculture and Defense with State of California](673e.md) · 53 words
+- [16 U.S.C. § 673g. Plan for elk restoration and conservation; coordination of Secretary of the Interior with Federal, State and other officers; integration with State plans](673g.md) · 62 words
+- [16 U.S.C. § 674. White Horse Hill National Game Preserve](674.md) · 115 words
+- [16 U.S.C. § 674a. Sullys Hill National Park; transfer of control; change of name to White Horse Hill National Game Preserve; boundaries; use by public; hunting](674a.md) · 225 words
+- [16 U.S.C. § 674b. White Horse Hill National Game Preserve; acquisition of additional lands](674b.md) · 100 words
+- [16 U.S.C. § 674c. Boundary and division fences for White Horse Hill National Game Preserve; buildings and improvements; supplies; employees](674c.md) · 70 words
+- [16 U.S.C. § 674d. Authorization of appropriations](674d.md) · 41 words
+- [16 U.S.C. § 675. Norbeck Wildlife Preserve; establishment](675.md) · 68 words
+- [16 U.S.C. § 676. Hunting, trapping, killing, or capturing game on Norbeck Wildlife Preserve unlawful](676.md) · 104 words
+- [16 U.S.C. § 677. Inclosure of Norbeck Wildlife Preserve](677.md) · 109 words
+- [16 U.S.C. § 678. Exchange of lands with State of South Dakota and Norbeck Wildlife Preserve](678.md) · 149 words
+- [16 U.S.C. § 678a. Mining locations in Norbeck Wildlife Preserve; rules and regulations](678a.md) · 353 words
+- [16 U.S.C. § 678b. Redefinition of western boundary of Norbeck Wildlife Preserve](678b.md) · 137 words
+- [16 U.S.C. § 679. Patents to State of South Dakota of certain lands in Custer State Park; reservation of coal, oil, gas, and other mineral rights](679.md) · 266 words
+- [16 U.S.C. § 680. Game animal and bird refuge in South Dakota; establishment](680.md) · 164 words
+- [16 U.S.C. § 681. Erection of fence by South Dakota for game animal and bird refuge](681.md) · 127 words
+- [16 U.S.C. § 682. Game refuge in Ozark National Forest](682.md) · 106 words
+- [16 U.S.C. § 683. Areas set aside for protection of game and fish; unlawfully taking game or fish](683.md) · 130 words
+- [16 U.S.C. § 684. Game breeding areas in Wichita and Grand Canyon National Forests](684.md) · 48 words
+- [16 U.S.C. § 685. Hunting, trapping, killing, or capturing game in designated breeding areas unlawful](685.md) · 125 words
+- [16 U.S.C. § 686. Operation of local game laws not affected](686.md) · 52 words
+- [16 U.S.C. § 687. Grand Canyon Game Preserve included in park](687.md) · 39 words
+- [16 U.S.C. § 689. Tahquitz National Game Preserve](689.md) · 186 words
+- [16 U.S.C. § 689a. Other uses of land permitted in Tahquitz National Game Preserve](689a.md) · 72 words
+- [16 U.S.C. § 689b. Hunting, pursuing, capturing in Tahquitz National Game Preserve unlawful](689b.md) · 64 words
+- [16 U.S.C. § 689c. Rules and regulations for administration of the Tahquitz Preserve; predatory animals](689c.md) · 71 words
+- [16 U.S.C. § 689d. Acceptance of title to privately owned lands within Tahquitz Preserve](689d.md) · 56 words
+- [16 U.S.C. § 690. Bear River Migratory Bird Refuge; establishment; acquisition of lands](690.md) · 92 words
+- [16 U.S.C. § 690a. Maintenance of lands acquired as refuge and breeding place for migratory birds](690a.md) · 85 words
+- [16 U.S.C. § 690b. Consent of Utah to acquisition of lands for Bear River Refuge; approval of title to lands acquired](690b.md) · 135 words
+- [16 U.S.C. § 690c. Existence of easements, reservations, or exceptions as barring acquisition of lands](690c.md) · 110 words
+- [16 U.S.C. § 690d. Injuries to property on Bear River Refuge; disturbance of birds, etc.; violation of regulations for use of refuge](690d.md) · 115 words
+- [16 U.S.C. § 690e. Enforcement of laws and regulations; warrants and processes; jurisdiction of courts; forfeiture of property captured, injured, killed or removed](690e.md) · 283 words
+- [16 U.S.C. § 690f. Expenditures by Secretary of the Interior for construction, maintenance, etc., of Bear River Refuge; employment of necessary means to execute functions imposed on him](690f.md) · 75 words
+- [16 U.S.C. § 690g. Violation of laws and regulations; penalties](690g.md) · 54 words
+- [16 U.S.C. § 690h. “Person” defined](690h.md) · 20 words
+- [16 U.S.C. § 691. Cheyenne Bottoms Migratory Bird Refuge; location; acquisition of land](691.md) · 54 words
+- [16 U.S.C. § 691a. Establishment of Cheyenne Bottoms Migratory Bird Refuge; purpose](691a.md) · 60 words
+- [16 U.S.C. § 691c. Acquisition of areas for Cheyenne Bottoms Refuge; title; rights-of-way, easements, and reservations](691c.md) · 145 words
+- [16 U.S.C. § 691d. Applicability of certain statutes](691d.md) · 47 words
+- [16 U.S.C. § 692. Game sanctuaries or refuges in Ocala National Forest; creation](692.md) · 123 words
+- [16 U.S.C. § 692a. Hunting, pursuing, capturing, etc., in Ocala National Forest unlawful](692a.md) · 80 words
+- [16 U.S.C. § 693. Game sanctuaries and refuges in Ouachita National Forest](693.md) · 53 words
+- [16 U.S.C. § 693a. Rules and regulations for administration of Ouachita National Forest; violations; penalties](693a.md) · 64 words
+- [16 U.S.C. § 693b. Robert S. Kerr Memorial Arboretum and Nature Center in Ouachita National Forest; authority to establish](693b.md) · 148 words
+- [16 U.S.C. § 693c. Administration by Secretary of Agriculture of the Robert S. Kerr Center](693c.md) · 110 words
+- [16 U.S.C. § 693d. Cooperation with public and private agencies; contributions and gifts for Robert S. Kerr Center](693d.md) · 65 words
+- [16 U.S.C. § 694. Fish and game sanctuaries in national forests; establishment by President](694.md) · 201 words
+- [16 U.S.C. § 694a. Hunting, pursuing, capturing, etc., in sanctuaries in national forests unlawful](694a.md) · 78 words
+- [16 U.S.C. § 694b. Rules and regulations for administration of sanctuaries in national forests; jurisdiction of States](694b.md) · 117 words
+- [16 U.S.C. § 695. Migratory waterfowl and other wildlife refuge in California; participation by State of California](695.md) · 105 words
+- [16 U.S.C. § 695a. Title in United States of California refuge areas; existence of easements, reservations, etc.; affecting acquisition](695a.md) · 138 words
+- [16 U.S.C. § 695b. Applicability of certain statutes](695b.md) · 147 words
+- [16 U.S.C. § 695c. Availability of funds for construction of dams, buildings, etc., for California refuge](695c.md) · 76 words
+- [16 U.S.C. § 695d. Development of water supplies for waterfowl management in California; reauthorization of Central Valley Project](695d.md) · 89 words
+- [16 U.S.C. § 695e. Construction, operation, and maintenance of water supply development works](695e.md) · 128 words
+- [16 U.S.C. § 695f. Construction, etc., authorized by section 695e as not reimbursable or returnable under reclamation laws](695f.md) · 50 words
+- [16 U.S.C. § 695g. Authorization of appropriations](695g.md) · 49 words
+- [16 U.S.C. § 695h. Ownership by State of California of works constructed](695h.md) · 33 words
+- [16 U.S.C. § 695i. Authorization of Secretary of the Interior to contract for water delivery; nonreimbursable or nonreturnable basis of delivery](695i.md) · 487 words
+- [16 U.S.C. § 695j. Conformity of water use with California laws; construction of sections 695d to 695j–1](695j.md) · 62 words
+- [16 U.S.C. § 695j–1. Conformity of contracts with Federal law through negotiation of amendments](695j-1.md) · 26 words
+- [16 U.S.C. § 695k. Congressional declaration of policy for preservation of habitat for migratory waterfowl and prevention of depredations on agricultural crops](695k.md) · 96 words
+- [16 U.S.C. § 695l. Dedication of lands within boundaries of refuges to wildlife conservation; administration of lands for waterfowl management and optimum agricultural use; homestead entry prohibition; inclusion of other public lands; property of the United States](695l.md) · 274 words
+- [16 U.S.C. § 695m. Annual percentage payments of net revenues from leases of Klamath project lands on pro rata basis; limitation on payments; priority of use of net revenues](695m.md) · 274 words
+- [16 U.S.C. § 695n. Leases of Lower Klamath and Tule Lake National Wildlife Refuge reserved lands; management of other reserved public lands for waterfowl purposes](695n.md) · 169 words
+- [16 U.S.C. § 695o. Limitation on reduction of areas by diking or other construction](695o.md) · 43 words
+- [16 U.S.C. § 695p. Regulation of waters to maintain sump levels](695p.md) · 116 words
+- [16 U.S.C. § 695q. Research studies on Clear Lake Refuge; report to Congress](695q.md) · 50 words
+- [16 U.S.C. § 695r. Regulations by Secretary](695r.md) · 23 words
+- [16 U.S.C. § 696. National Key Deer Refuge; establishment; acquisition of property: exchanges, cash equalization payments; administration](696.md) · 276 words
+- [16 U.S.C. § 696a. Acquisition of title to properties for National Key Deer Refuge; rights-of-way and easements](696a.md) · 136 words
+- [16 U.S.C. § 696b. Authorization of appropriations; limitation](696b.md) · 70 words
+- [16 U.S.C. § 698. Big Thicket National Preserve](698.md) · 1,217 words
+- [16 U.S.C. § 698a. Acquisition of property for Big Thicket Preserve](698a.md) · 286 words
+- [16 U.S.C. § 698b. Right of use and occupancy of improved property on Big Thicket Preserve](698b.md) · 418 words
+- [16 U.S.C. § 698c. Administration of Big Thicket Preserve](698c.md) · 362 words
+- [16 U.S.C. § 698d. Review of Big Thicket Preserve area by Secretary; report to President](698d.md) · 73 words
+- [16 U.S.C. § 698e. Authorization of appropriations for Big Thicket Preserve](698e.md) · 116 words
+- [16 U.S.C. § 698f. Big Cypress National Preserve; Big Cypress National Preserve Addition](698f.md) · 844 words
+- [16 U.S.C. § 698g. Acquisition of lands for Big Cypress Preserve](698g.md) · 217 words
+- [16 U.S.C. § 698h. Right of use and occupancy of improved property on Big Cypress Preserve and Addition](698h.md) · 593 words
+- [16 U.S.C. § 698i. Administration of Big Cypress Preserve; applicability of other laws; rules and regulations for use of lands and waters; transportation facilities; consultation and cooperation with Secretary of Transportation](698i.md) · 250 words
+- [16 U.S.C. § 698j. Hunting, fishing, and trapping in Big Cypress Preserve and Addition authorized in accordance with applicable Federal and State laws; consultation with appropriate State agency prior to implementation of regulations restricting activities; land use and retention rights of Miccosukee and Seminole Indian Tribes](698j.md) · 186 words
+- [16 U.S.C. § 698k. Contracts for providing visitor services in Big Cypress Preserve and Addition; right of first refusal to Miccosukee and Seminole Tribes](698k.md) · 235 words
+- [16 U.S.C. § 698l. Review of Big Cypress Preserve area and Addition area by Secretary; report to President](698l.md) · 112 words
+- [16 U.S.C. § 698m. Authorization of appropriations for Big Cypress Preserve and Addition](698m.md) · 134 words
+- [16 U.S.C. § 698m–1. Big Cypress National Preserve Addition](698m-1.md) · 252 words
+- [16 U.S.C. § 698m–2. Establishment of recreational access points, roads, etc., in conjunction with creation of Big Cypress National Preserve Addition; cooperation among agencies](698m-2.md) · 65 words
+- [16 U.S.C. § 698m–3. Status of Big Cypress National Preserve and Addition; report to Congress; plan](698m-3.md) · 204 words
+- [16 U.S.C. § 698m–4. Oil and gas exploration, development, and production in Big Cypress National Preserve and Addition](698m-4.md) · 881 words
+- [16 U.S.C. § 698n. Timucuan Ecological and Historic Preserve](698n.md) · 581 words
+- [16 U.S.C. § 698o. Protection of significant historic assets](698o.md) · 118 words
+- [16 U.S.C. § 698p. Integrated administration and interpretation](698p.md) · 96 words
+- [16 U.S.C. § 698q. Little River Canyon National Preserve; establishment](698q.md) · 229 words
+- [16 U.S.C. § 698r. Administration](698r.md) · 821 words
+- [16 U.S.C. § 698s. Acquisition](698s.md) · 409 words
+- [16 U.S.C. § 698t. Authorization of appropriations](698t.md) · 21 words
+- [16 U.S.C. § 698u. Tallgrass Prairie National Preserve: findings and purposes](698u.md) · 285 words
+- [16 U.S.C. § 698u–1. Definitions](698u-1.md) · 71 words
+- [16 U.S.C. § 698u–2. Establishment of Tallgrass Prairie National Preserve](698u-2.md) · 215 words
+- [16 U.S.C. § 698u–3. Administration of National Preserve](698u-3.md) · 972 words
+- [16 U.S.C. § 698u–4. Limited authority to acquire](698u-4.md) · 117 words
+- [16 U.S.C. § 698u–5. Advisory Committee](698u-5.md) · 576 words
+- [16 U.S.C. § 698u–6. Restriction on authority](698u-6.md) · 31 words
+- [16 U.S.C. § 698u–7. Authorization of appropriations](698u-7.md) · 27 words
+- [16 U.S.C. § 698v–11. Valles Caldera National Preserve, New Mexico](698v-11.md) · 2,180 words
+- [16 U.S.C. § 698w. Special management requirements for Federal lands recently added to Craters of the Moon National Monument, Idaho](698w.md) · 242 words

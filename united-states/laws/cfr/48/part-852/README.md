@@ -1,0 +1,111 @@
+# 48 C.F.R. Part 852. Solicitation Provisions and Contract Clauses
+
+[Title 48. Federal Acquisition Regulations System](../README.md). Code id: `us/cfr/48`. 102 sections, 36,866 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 852. Solicitation Provisions and Contract Clauses, Subpart 852.1. Instructions for Using Provisions and Clauses
+
+- [48 C.F.R. § 852.101-70. Using part 852](852.101-70.md) · 32 words
+- [48 C.F.R. § 852.102. Incorporating provisions and clauses](852.102.md) · 363 words
+
+## Part 852. Solicitation Provisions and Contract Clauses, Subpart 852.2. Text of Provisions and Clauses
+
+- [48 C.F.R. § 852.201-70. Contracting Officer's Representative](852.201-70.md) · 75 words
+- [48 C.F.R. § 852.203-70. Commercial Advertising](852.203-70.md) · 64 words
+- [48 C.F.R. § 852.204-70. Personal Identity Verification of Contractor Personnel](852.204-70.md) · 81 words
+- [48 C.F.R. § 852.204-71. Information and Information Systems Security](852.204-71.md) · 4,366 words
+- [48 C.F.R. § 852.208-70. Service-Disabled Veteran-Owned and Veteran-Owned Small Business Evaluation Factors—Orders or BPAs](852.208-70.md) · 267 words
+- [48 C.F.R. § 852.208-71. Service-Disabled Veteran-Owned and Veteran-Owned Small Business Evaluation Factor Commitments—Orders and BPAs](852.208-71.md) · 166 words
+- [48 C.F.R. § 852.209-70. Organizational Conflicts of Interest](852.209-70.md) · 368 words
+- [48 C.F.R. § 852.211-70. Equipment Operation and Maintenance Manuals](852.211-70.md) · 133 words
+- [48 C.F.R. § 852.211-72. Technical Industry Standards](852.211-72.md) · 190 words
+- [48 C.F.R. § 852.211-76. Liquidated Damages—Reimbursement for Data Breach Costs](852.211-76.md) · 671 words
+- [48 C.F.R. § 852.212-71. Gray Market and Counterfeit Items](852.212-71.md) · 204 words
+- [48 C.F.R. § 852.212-72. Gray Market and Counterfeit Items—Information Technology Maintenance Allowing Other-than-New Parts](852.212-72.md) · 200 words
+- [48 C.F.R. § 852.214-71. Restrictions on Alternate Item(s)](852.214-71.md) · 62 words
+- [48 C.F.R. § 852.214-72. Alternate Item(s)](852.214-72.md) · 76 words
+- [48 C.F.R. § 852.214-73. Alternate Packaging and Packing](852.214-73.md) · 60 words
+- [48 C.F.R. § 852.214-74. Marking of Bid Samples](852.214-74.md) · 67 words
+- [48 C.F.R. § 852.215-70. Service-Disabled Veteran-Owned and Veteran-Owned Small Business Evaluation Factors](852.215-70.md) · 230 words
+- [48 C.F.R. § 852.215-71. Evaluation Factor Commitments](852.215-71.md) · 117 words
+- [48 C.F.R. § 852.215-72. Notice of Intent to Re-Solicit](852.215-72.md) · 65 words
+- [48 C.F.R. § 852.216-71. Economic Price Adjustment of Contract Price(s) Based on a Price Index](852.216-71.md) · 1,452 words
+- [48 C.F.R. § 852.216-72. Proportional Economic Price Adjustment of Contract Price(s) Based on a Price Index](852.216-72.md) · 1,915 words
+- [48 C.F.R. § 852.216-73. Economic Price Adjustment—State Nursing Home Care for Veterans](852.216-73.md) · 511 words
+- [48 C.F.R. § 852.216-74. Economic Rice Adjustment—Medicaid Labor Rates](852.216-74.md) · 588 words
+- [48 C.F.R. § 852.216-75. Economic Price Adjustment—Fuel Surcharge](852.216-75.md) · 749 words
+- [48 C.F.R. § 852.216-76. Requirements—Supplement for Mortuary Services](852.216-76.md) · 183 words
+- [48 C.F.R. § 852.217-70. Contract Action Definitization](852.217-70.md) · 403 words
+- [48 C.F.R. § 852.219-70. VA Small Business Subcontracting Plan Minimum Requirements](852.219-70.md) · 271 words
+- [48 C.F.R. § 852.219-71. Notification of Competition Limited to Eligible 8(a) Participants](852.219-71.md) · 112 words
+- [48 C.F.R. § 852.219-72. Notification of Section 8(a) Direct Award](852.219-72.md) · 398 words
+- [48 C.F.R. § 852.219-73. VA Notice of Total Set-Aside for Verified Service-Disabled Veteran-Owned Small Businesses](852.219-73.md) · 1,339 words
+- [48 C.F.R. § 852.219-74. VA Notice of Total Set-Aside for Verified Veteran-Owned Small Businesses](852.219-74.md) · 1,281 words
+- [48 C.F.R. § 852.219-75. VA Notice of Limitations on Subcontracting—Certificate of Compliance for Services and Construction](852.219-75.md) · 758 words
+- [48 C.F.R. § 852.219-76. VA Notice of Limitations on Subcontracting—Certificate of Compliance for Supplies and Products](852.219-76.md) · 1,020 words
+- [48 C.F.R. § 852.222-70. Contract Work-Hours and Safety Standards—Nursing Home Care for Veterans](852.222-70.md) · 239 words
+- [48 C.F.R. § 852.223-70. Instructions to Offerors—Sustainable Acquisition Plan](852.223-70.md) · 85 words
+- [48 C.F.R. § 852.223-71. Safety and Health](852.223-71.md) · 524 words
+- [48 C.F.R. § 852.228-70. Bond Premium Adjustment](852.228-70.md) · 58 words
+- [48 C.F.R. § 852.228-71. Indemnification and Insurance](852.228-71.md) · 369 words
+- [48 C.F.R. § 852.228-72. Assisting Service-Disabled Veteran-Owned and Veteran-Owned Small Businesses in Obtaining Bonds](852.228-72.md) · 80 words
+- [48 C.F.R. § 852.228-73. Indemnification of Contractor—Hazardous Research Projects](852.228-73.md) · 361 words
+- [48 C.F.R. § 852.232-70. Payments Under Fixed-Price Construction Contracts (Without NAS-CPM)](852.232-70.md) · 1,206 words
+- [48 C.F.R. § 852.232-71. Payments Under Fixed-Price Construction Contracts (Including NAS-CPM)](852.232-71.md) · 1,190 words
+- [48 C.F.R. § 852.232-72. Electronic Submission of Payment Requests](852.232-72.md) · 428 words
+- [48 C.F.R. § 852.233-70. Protest Content/Alternative Dispute Resolution](852.233-70.md) · 194 words
+- [48 C.F.R. § 852.233-71. Alternate Protest Procedure](852.233-71.md) · 92 words
+- [48 C.F.R. § 852.235-70. Research Misconduct](852.235-70.md) · 568 words
+- [48 C.F.R. § 852.235-71. Protection of Human Subjects](852.235-71.md) · 788 words
+- [48 C.F.R. § 852.235-72. Animal Welfare](852.235-72.md) · 203 words
+- [48 C.F.R. § 852.235-73. Facilities](852.235-73.md) · 94 words
+- [48 C.F.R. § 852.235-74. Acknowledgement of Support and Disclaimer](852.235-74.md) · 117 words
+- [48 C.F.R. § 852.235-75. Scientific and Technical Reports](852.235-75.md) · 49 words
+- [48 C.F.R. § 852.236-71. Specifications and Drawings for Construction](852.236-71.md) · 241 words
+- [48 C.F.R. § 852.236-72. Performance of Work by the Contractor](852.236-72.md) · 339 words
+- [48 C.F.R. § 852.236-79. Contractor Production Report](852.236-79.md) · 98 words
+- [48 C.F.R. § 852.236-80. Subcontracts and Work Coordination](852.236-80.md) · 700 words
+- [48 C.F.R. § 852.236-90. Restriction on Submission and Use of Equal Products](852.236-90.md) · 94 words
+- [48 C.F.R. § 852.236-92. Notice to Bidders—Additive or Deductive Bid Line Items](852.236-92.md) · 391 words
+- [48 C.F.R. § 852.237-70. Indemnification and Medical Liability Insurance](852.237-70.md) · 551 words
+- [48 C.F.R. § 852.237-71. Nonsmoking Policy for Children's Services](852.237-71.md) · 207 words
+- [48 C.F.R. § 852.237-72. Crime Control Act—Reporting of Child Abuse](852.237-72.md) · 132 words
+- [48 C.F.R. § 852.237-73. Crime Control Act—Requirement for Background Checks](852.237-73.md) · 187 words
+- [48 C.F.R. § 852.237-74. Non-discrimination in Service Delivery](852.237-74.md) · 156 words
+- [48 C.F.R. § 852.237-75. Key Personnel](852.237-75.md) · 176 words
+- [48 C.F.R. § 852.237-76. Award to Single Offeror](852.237-76.md) · 131 words
+- [48 C.F.R. § 852.237-77. Area of Performance](852.237-77.md) · 238 words
+- [48 C.F.R. § 852.237-78. Performance and Delivery](852.237-78.md) · 96 words
+- [48 C.F.R. § 852.237-79. Subcontracting](852.237-79.md) · 45 words
+- [48 C.F.R. § 852.237-80. Health Department and Transport Permits](852.237-80.md) · 64 words
+- [48 C.F.R. § 852.239-70. Security Requirements for Information Technology Resources](852.239-70.md) · 1,074 words
+- [48 C.F.R. § 852.239-71. Information System Security Plan and Accreditation](852.239-71.md) · 52 words
+- [48 C.F.R. § 852.239-72. Information System Design and Development](852.239-72.md) · 316 words
+- [48 C.F.R. § 852.239-73. Information System Hosting, Operation, Maintenance, or Use](852.239-73.md) · 1,243 words
+- [48 C.F.R. § 852.239-74. Security Controls Compliance Testing](852.239-74.md) · 139 words
+- [48 C.F.R. § 852.239-75. Information and Communication Technology Accessibility Notice](852.239-75.md) · 247 words
+- [48 C.F.R. § 852.239-76. Information and Communication Technology Accessibility](852.239-76.md) · 431 words
+- [48 C.F.R. § 852.241-70. Disputes—Utility Contracts](852.241-70.md) · 114 words
+- [48 C.F.R. § 852.242-70. Government Construction Contract Administration](852.242-70.md) · 397 words
+- [48 C.F.R. § 852.242-71. Administrative Contracting Officer](852.242-71.md) · 78 words
+- [48 C.F.R. § 852.243-70. Construction Contract Changes—Supplement](852.243-70.md) · 743 words
+- [48 C.F.R. § 852.246-71. Rejected Goods](852.246-71.md) · 147 words
+- [48 C.F.R. § 852.246-72. Frozen Processed Foods](852.246-72.md) · 55 words
+- [48 C.F.R. § 852.246-73. Noncompliance with Packaging, Packing, and/or Marking Requirements](852.246-73.md) · 131 words
+- [48 C.F.R. § 852.246-75. Warranty of Construction—Guarantee Period Services](852.246-75.md) · 197 words
+- [48 C.F.R. § 852.246-76. Purchase of Shellfish](852.246-76.md) · 150 words
+- [48 C.F.R. § 852.247-70. Determining Transportation Costs for Evaluation of Offers](852.247-70.md) · 183 words
+- [48 C.F.R. § 852.247-71. Delivery Location](852.247-71.md) · 35 words
+- [48 C.F.R. § 852.247-72. Marking Deliverables](852.247-72.md) · 56 words
+- [48 C.F.R. § 852.247-73. Packing for Domestic Shipment](852.247-73.md) · 55 words
+- [48 C.F.R. § 852.247-74. Advance Notice of Shipment](852.247-74.md) · 64 words
+- [48 C.F.R. § 852.247-75. Bills of Lading](852.247-75.md) · 307 words
+- [48 C.F.R. § 852.249-70. Termination for Default—Supplement for Mortuary Services](852.249-70.md) · 227 words
+- [48 C.F.R. § 852.252-70. Solicitation Provisions or Clauses Incorporated by Reference](852.252-70.md) · 128 words
+- [48 C.F.R. § 852.271-72. Time Spent by Counselee in Counseling Process](852.271-72.md) · 70 words
+- [48 C.F.R. § 852.271-73. Use and Publication of Counseling Results](852.271-73.md) · 64 words
+- [48 C.F.R. § 852.271-74. Inspection of Instruction, Counseling or Testing Operations](852.271-74.md) · 98 words
+- [48 C.F.R. § 852.273-70. Late offers](852.273-70.md) · 84 words
+- [48 C.F.R. § 852.273-71. Alternative negotiation techniques](852.273-71.md) · 81 words
+- [48 C.F.R. § 852.273-72. Alternative evaluation](852.273-72.md) · 177 words
+- [48 C.F.R. § 852.273-73. Evaluation—Health-Care Resources](852.273-73.md) · 331 words
+- [48 C.F.R. § 852.273-74. Award without exchanges](852.273-74.md) · 64 words

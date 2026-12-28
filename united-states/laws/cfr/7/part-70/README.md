@@ -1,0 +1,73 @@
+# 7 C.F.R. Part 70. Voluntary Grading of Poultry Products and Rabbit Products
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 67 sections, 9,554 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 70. Voluntary Grading of Poultry Products and Rabbit Products, Subpart A. Grading of Poultry Products and Rabbit Products
+
+- [7 C.F.R. § 70.1. Definitions](70.1.md) · 1,436 words
+- [7 C.F.R. § 70.2. Designation of official certificates, memoranda, marks, other identifications, and devices for purposes of the Agricultural Marketing Act](70.2.md) · 384 words
+- [7 C.F.R. § 70.3. Administration](70.3.md) · 118 words
+- [7 C.F.R. § 70.4. Services available](70.4.md) · 60 words
+- [7 C.F.R. § 70.5. Nondiscrimination](70.5.md) · 36 words
+- [7 C.F.R. § 70.6. OMB control number](70.6.md) · 115 words
+- [7 C.F.R. § 70.8. Other applicable regulations](70.8.md) · 26 words
+- [7 C.F.R. § 70.10. Basis of grading service](70.10.md) · 281 words
+- [7 C.F.R. § 70.12. Supervision](70.12.md) · 110 words
+- [7 C.F.R. § 70.13. Ready-to-cook poultry and rabbits and specified poultry food products](70.13.md) · 268 words
+- [7 C.F.R. § 70.14. Squabs and domesticated game birds; eligibility](70.14.md) · 62 words
+- [7 C.F.R. § 70.15. Equipment and facilities for graders](70.15.md) · 154 words
+- [7 C.F.R. § 70.16. Prerequisites to grading](70.16.md) · 32 words
+- [7 C.F.R. § 70.17. Accessibility of products](70.17.md) · 27 words
+- [7 C.F.R. § 70.18. Schedule of operation of official plants](70.18.md) · 130 words
+- [7 C.F.R. § 70.20. Who may be licensed and authorized](70.20.md) · 164 words
+- [7 C.F.R. § 70.21. Suspension of license; revocation](70.21.md) · 162 words
+- [7 C.F.R. § 70.22. Surrender of license](70.22.md) · 28 words
+- [7 C.F.R. § 70.23. Identification](70.23.md) · 26 words
+- [7 C.F.R. § 70.24. Financial interest of graders](70.24.md) · 14 words
+- [7 C.F.R. § 70.25. Political activity](70.25.md) · 75 words
+- [7 C.F.R. § 70.26. Cancellation of license](70.26.md) · 18 words
+- [7 C.F.R. § 70.29. Who may obtain grading service](70.29.md) · 32 words
+- [7 C.F.R. § 70.30. How application for service may be made; conditions of service](70.30.md) · 336 words
+- [7 C.F.R. § 70.31. Filing of application](70.31.md) · 20 words
+- [7 C.F.R. § 70.32. Authority of applicant](70.32.md) · 20 words
+- [7 C.F.R. § 70.33. Application for grading service in official plants; approval](70.33.md) · 116 words
+- [7 C.F.R. § 70.34. Rejection of application](70.34.md) · 338 words
+- [7 C.F.R. § 70.35. Withdrawal of application](70.35.md) · 36 words
+- [7 C.F.R. § 70.36. Order of service](70.36.md) · 38 words
+- [7 C.F.R. § 70.37. Types of Service](70.37.md) · 280 words
+- [7 C.F.R. § 70.38. Suspension or withdrawal of plant approval for correctable cause](70.38.md) · 403 words
+- [7 C.F.R. § 70.39. Form of application](70.39.md) · 40 words
+- [7 C.F.R. § 70.40. Debarment](70.40.md) · 70 words
+- [7 C.F.R. § 70.41. Misrepresentation, deceptive, or fraudulent act or practice](70.41.md) · 123 words
+- [7 C.F.R. § 70.42. Use of facsimile forms](70.42.md) · 34 words
+- [7 C.F.R. § 70.43. Willful violation of the regulations](70.43.md) · 12 words
+- [7 C.F.R. § 70.44. Interfering with a grader or employee of Service](70.44.md) · 105 words
+- [7 C.F.R. § 70.45. Misleading labeling](70.45.md) · 42 words
+- [7 C.F.R. § 70.46. Miscellaneous](70.46.md) · 24 words
+- [7 C.F.R. § 70.50. Approval of official identification and wording on labels](70.50.md) · 123 words
+- [7 C.F.R. § 70.51. Form of grademark and information required](70.51.md) · 471 words
+- [7 C.F.R. § 70.52. Prerequisites to packaging ready-to-cook poultry or rabbits identified with consumer grademarks](70.52.md) · 41 words
+- [7 C.F.R. § 70.54. Retention authorities](70.54.md) · 66 words
+- [7 C.F.R. § 70.55. Check grading officially identified product](70.55.md) · 54 words
+- [7 C.F.R. § 70.56. Grading requirements of poultry and rabbits identified with official identification](70.56.md) · 81 words
+- [7 C.F.R. § 70.60. Report of grading work](70.60.md) · 27 words
+- [7 C.F.R. § 70.61. Information to be furnished to graders](70.61.md) · 25 words
+- [7 C.F.R. § 70.62. Report of violations](70.62.md) · 30 words
+- [7 C.F.R. § 70.70. Payment of fees and charges](70.70.md) · 137 words
+- [7 C.F.R. § 70.71. Charges for services on an unscheduled basis](70.71.md) · 530 words
+- [7 C.F.R. § 70.72. Fees for appeal grading or review of a grader's decision](70.72.md) · 63 words
+- [7 C.F.R. § 70.75. Travel expenses and other charges](70.75.md) · 38 words
+- [7 C.F.R. § 70.77. Charges for services on a scheduled basis](70.77.md) · 812 words
+- [7 C.F.R. § 70.78. Fees or charges for grading service performed under cooperative agreement](70.78.md) · 31 words
+- [7 C.F.R. § 70.90. Forms](70.90.md) · 22 words
+- [7 C.F.R. § 70.91. Issuance](70.91.md) · 204 words
+- [7 C.F.R. § 70.92. Disposition](70.92.md) · 64 words
+- [7 C.F.R. § 70.93. Advance information](70.93.md) · 40 words
+- [7 C.F.R. § 70.100. Who may request an appeal grading or review of a grader's decision](70.100.md) · 75 words
+- [7 C.F.R. § 70.101. Where to file an appeal](70.101.md) · 167 words
+- [7 C.F.R. § 70.102. How to file an appeal](70.102.md) · 87 words
+- [7 C.F.R. § 70.103. When an application for an appeal grading may be refused](70.103.md) · 96 words
+- [7 C.F.R. § 70.104. Who shall perform the appeal](70.104.md) · 97 words
+- [7 C.F.R. § 70.105. Procedures for appeal gradings](70.105.md) · 160 words
+- [7 C.F.R. § 70.106. Appeal grading certificates](70.106.md) · 122 words
+- [7 C.F.R. § 70.110. Requirements for sanitation, facilities, and operating procedures in official plants](70.110.md) · 96 words

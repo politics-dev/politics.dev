@@ -1,0 +1,76 @@
+# 21 C.F.R. Part 573. Food Additives Permitted in Feed and Drinking Water of Animals
+
+[Title 21. Food and Drugs](../README.md). Code id: `us/cfr/21`. 70 sections, 16,290 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 573. Food Additives Permitted in Feed and Drinking Water of Animals, Subpart B. Food Additive Listing
+
+- [21 C.F.R. § 573.120. Acrylamide-acrylic acid resin](573.120.md) · 133 words
+- [21 C.F.R. § 573.130. Aminoglycoside 3′-phospho- transferase II](573.130.md) · 106 words
+- [21 C.F.R. § 573.140. Ammoniated cottonseed meal](573.140.md) · 206 words
+- [21 C.F.R. § 573.160. Ammoniated rice hulls](573.160.md) · 191 words
+- [21 C.F.R. § 573.170. Ammonium formate](573.170.md) · 393 words
+- [21 C.F.R. § 573.180. Anhydrous ammonia](573.180.md) · 359 words
+- [21 C.F.R. § 573.200. Condensed animal protein hydrolysate](573.200.md) · 182 words
+- [21 C.F.R. § 573.210. Benzoic acid](573.210.md) · 222 words
+- [21 C.F.R. § 573.220. Feed-grade biuret](573.220.md) · 202 words
+- [21 C.F.R. § 573.225. 1,3-Butylene glycol](573.225.md) · 97 words
+- [21 C.F.R. § 573.230. Calcium formate](573.230.md) · 383 words
+- [21 C.F.R. § 573.240. Calcium periodate](573.240.md) · 74 words
+- [21 C.F.R. § 573.260. Calcium silicate](573.260.md) · 29 words
+- [21 C.F.R. § 573.280. Feed-grade calcium stearate and sodium stearate](573.280.md) · 161 words
+- [21 C.F.R. § 573.300. Choline xanthate](573.300.md) · 33 words
+- [21 C.F.R. § 573.302. Chromium DL-methionine chelate](573.302.md) · 350 words
+- [21 C.F.R. § 573.304. Chromium propionate](573.304.md) · 433 words
+- [21 C.F.R. § 573.310. Crambe meal, heat toasted](573.310.md) · 154 words
+- [21 C.F.R. § 573.320. Diammonium phosphate](573.320.md) · 232 words
+- [21 C.F.R. § 573.340. Diatomaceous earth](573.340.md) · 84 words
+- [21 C.F.R. § 573.360. Disodium EDTA](573.360.md) · 118 words
+- [21 C.F.R. § 573.380. Ethoxyquin in animal feeds](573.380.md) · 221 words
+- [21 C.F.R. § 573.400. Ethoxyquin in certain dehydrated forage crops](573.400.md) · 416 words
+- [21 C.F.R. § 573.420. Ethyl cellulose](573.420.md) · 95 words
+- [21 C.F.R. § 573.440. Ethylene dichloride](573.440.md) · 100 words
+- [21 C.F.R. § 573.450. Fermented ammoniated condensed whey](573.450.md) · 220 words
+- [21 C.F.R. § 573.460. Formaldehyde](573.460.md) · 997 words
+- [21 C.F.R. § 573.480. Formic acid](573.480.md) · 431 words
+- [21 C.F.R. § 573.485. Fumonisin esterase](573.485.md) · 391 words
+- [21 C.F.R. § 573.490. Gamma-linolenic acid safflower meal](573.490.md) · 276 words
+- [21 C.F.R. § 573.492. Gamma-linolenic acid safflower oil](573.492.md) · 571 words
+- [21 C.F.R. § 573.496. Guanidinoacetic acid](573.496.md) · 230 words
+- [21 C.F.R. § 573.500. Condensed, extracted glutamic acid fermentation product](573.500.md) · 150 words
+- [21 C.F.R. § 573.520. Hemicellulose extract](573.520.md) · 114 words
+- [21 C.F.R. § 573.530. Hydrogenated corn syrup](573.530.md) · 125 words
+- [21 C.F.R. § 573.540. Hydrolyzed leather meal](573.540.md) · 154 words
+- [21 C.F.R. § 573.550. 25-hydroxyvitamin D](573.550.md) · 380 words
+- [21 C.F.R. § 573.560. Iron ammonium citrate](573.560.md) · 119 words
+- [21 C.F.R. § 573.580. Iron-choline citrate complex](573.580.md) · 28 words
+- [21 C.F.R. § 573.587. Komagataella pastoris dried yeast](573.587.md) · 152 words
+- [21 C.F.R. § 573.600. Lignin sulfonates](573.600.md) · 206 words
+- [21 C.F.R. § 573.615. Marine microalgae](573.615.md) · 257 words
+- [21 C.F.R. § 573.620. Menadione dimethylpyrimidinol bisulfite](573.620.md) · 106 words
+- [21 C.F.R. § 573.625. Menadione nicotinamide bisulfite](573.625.md) · 111 words
+- [21 C.F.R. § 573.637. Methyl esters of conjugated linoleic acid (cis-9, trans-11 and trans-10, cis-12-octadecadienoic acids)](573.637.md) · 329 words
+- [21 C.F.R. § 573.640. Methyl esters of higher fatty acids](573.640.md) · 701 words
+- [21 C.F.R. § 573.660. Methyl glucoside-coconut oil ester](573.660.md) · 52 words
+- [21 C.F.R. § 573.680. Mineral oil](573.680.md) · 176 words
+- [21 C.F.R. § 573.685. Natamycin](573.685.md) · 340 words
+- [21 C.F.R. § 573.696. Feed grade sodium formate](573.696.md) · 373 words
+- [21 C.F.R. § 573.700. Sodium nitrite](573.700.md) · 132 words
+- [21 C.F.R. § 573.720. Petrolatum](573.720.md) · 272 words
+- [21 C.F.R. § 573.740. Odorless light petroleum hydrocarbons](573.740.md) · 41 words
+- [21 C.F.R. § 573.760. Poloxalene](573.760.md) · 126 words
+- [21 C.F.R. § 573.780. Polyethylene](573.780.md) · 167 words
+- [21 C.F.R. § 573.800. Polyethylene glycol (400) mono- and dioleate](573.800.md) · 64 words
+- [21 C.F.R. § 573.820. Polyoxyethylene glycol (400) mono- and dioleates](573.820.md) · 20 words
+- [21 C.F.R. § 573.840. Polysorbate 60](573.840.md) · 58 words
+- [21 C.F.R. § 573.860. Polysorbate 80](573.860.md) · 21 words
+- [21 C.F.R. § 573.870. Poly(2-vinylpyridine-co-styrene)](573.870.md) · 403 words
+- [21 C.F.R. § 573.880. Normal propyl alcohol](573.880.md) · 46 words
+- [21 C.F.R. § 573.900. Pyrophyllite](573.900.md) · 37 words
+- [21 C.F.R. § 573.914. Salts of volatile fatty acids](573.914.md) · 348 words
+- [21 C.F.R. § 573.920. Selenium](573.920.md) · 1,661 words
+- [21 C.F.R. § 573.940. Silicon dioxide](573.940.md) · 236 words
+- [21 C.F.R. § 573.960. Sorbitan monostearate](573.960.md) · 28 words
+- [21 C.F.R. § 573.980. Taurine](573.980.md) · 97 words
+- [21 C.F.R. § 573.1000. Verxite](573.1000.md) · 386 words
+- [21 C.F.R. § 573.1010. Xanthan gum](573.1010.md) · 139 words
+- [21 C.F.R. § 573.1020. Yellow prussiate of soda](573.1020.md) · 45 words

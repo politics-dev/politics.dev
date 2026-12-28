@@ -1,0 +1,37 @@
+# 49 U.S.C. Chapter 53. Public Transportation
+
+[Title 49. Transportation](../README.md). Code id: `us/usc/49`. 31 sections in force, 57,348 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 53. Public Transportation
+
+- [49 U.S.C. § 5301. Policies and purposes](5301.md) · 180 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5302. Definitions](5302.md) · 2,083 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5303. Metropolitan transportation planning](5303.md) · 6,386 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5304. Statewide and nonmetropolitan transportation planning](5304.md) · 3,726 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5305. Planning programs](5305.md) · 914 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5306. Private enterprise participation in metropolitan planning and transportation improvement programs and relationship to other limitations](5306.md) · 123 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5307. Urbanized area formula grants](5307.md) · 1,935 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5309. Fixed guideway capital investment grants](5309.md) · 8,336 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5310. Formula grants for the enhanced mobility of seniors and individuals with disabilities](5310.md) · 1,812 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5311. Formula grants for rural areas](5311.md) · 2,559 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5312. Public transportation innovation](5312.md) · 2,611 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5314. Technical assistance and workforce development](5314.md) · 1,650 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5315. Private sector participation](5315.md) · 234 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5318. Bus testing facility](5318.md) · 505 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5321. Crime prevention and security](5321.md) · 53 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5323. General provisions](5323.md) · 4,017 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5324. Public transportation emergency relief program](5324.md) · 611 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5325. Contract requirements](5325.md) · 959 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5326. Transit asset management](5326.md) · 483 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5327. Project management oversight](5327.md) · 542 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5329. Public transportation safety program](5329.md) · 4,740 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5331. Alcohol and controlled substances testing](5331.md) · 1,235 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5332. Nondiscrimination](5332.md) · 316 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5333. Labor standards](5333.md) · 433 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5334. Administrative provisions](5334.md) · 1,976 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5335. National transit database](5335.md) · 204 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5336. Apportionment of appropriations for formula grants](5336.md) · 2,064 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5337. State of good repair grants](5337.md) · 1,742 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5338. Authorizations](5338.md) · 1,465 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5339. Grants for buses and bus facilities](5339.md) · 2,794 words · featured: Public transportation (federal transit law)
+- [49 U.S.C. § 5340. Apportionments based on growing States and high density States formula factors](5340.md) · 660 words · featured: Public transportation (federal transit law)

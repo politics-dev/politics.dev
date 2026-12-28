@@ -1,0 +1,112 @@
+# 17 C.F.R. Part 210. Form and Content of and Requirements for Financial Statements, Securities Act of 1933, Securities Exchange Act of 1934, Investment Company Act of 1940, Investment Advisers Act of 1940, and Energy Policy and Conservation Act of 1975
+
+[Title 17. Commodity and Securities Exchanges](../README.md). Code id: `us/cfr/17`. 106 sections, 70,488 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 210. Form and Content of and Requirements for Financial Statements, Securities Act of 1933, Securities Exchange Act of 1934, Investment Company Act of 1940, Investment Advisers Act of 1940, and Energy Policy and Conservation Act of 1975
+
+- [17 C.F.R. § 210.1-01. Application of Regulation S-X (17 CFR part 210)](210.1-01.md) · 278 words
+- [17 C.F.R. § 210.1-02. Definitions of terms used in Regulation S-X (17 CFR part 210)](210.1-02.md) · 3,748 words
+- [17 C.F.R. § 210.2-01. Qualifications of accountants](210.2-01.md) · 7,522 words
+- [17 C.F.R. § 210.2-02. Accountants' reports and attestation reports](210.2-02.md) · 794 words
+- [17 C.F.R. § 210.2-03. Examination of financial statements by foreign government auditors](210.2-03.md) · 46 words
+- [17 C.F.R. § 210.2-04. Examination of financial statements of persons other than the registrant](210.2-04.md) · 35 words
+- [17 C.F.R. § 210.2-05. Examination of financial statements by more than one accountant](210.2-05.md) · 107 words
+- [17 C.F.R. § 210.2-06. Retention of audit and review records](210.2-06.md) · 303 words
+- [17 C.F.R. § 210.2-07. Communication with audit committees](210.2-07.md) · 301 words
+- [17 C.F.R. § 210.3-01. Consolidated balance sheets](210.3-01.md) · 683 words
+- [17 C.F.R. § 210.3-02. Consolidated statements of comprehensive income and cash flows](210.3-02.md) · 278 words
+- [17 C.F.R. § 210.3-03. Instructions to statement of comprehensive income requirements](210.3-03.md) · 303 words
+- [17 C.F.R. § 210.3-04. Changes in stockholders' equity and noncontrolling interests](210.3-04.md) · 160 words
+- [17 C.F.R. § 210.3-05. Financial statements of businesses acquired or to be acquired](210.3-05.md) · 2,320 words
+- [17 C.F.R. § 210.3-06. Financial statements covering a period of nine to twelve months](210.3-06.md) · 198 words
+- [17 C.F.R. § 210.3-09. Separate financial statements of subsidiaries not consolidated and 50 percent or less owned persons](210.3-09.md) · 599 words
+- [17 C.F.R. § 210.3-10. Financial statements of guarantors and issuers of guaranteed securities registered or being registered](210.3-10.md) · 434 words
+- [17 C.F.R. § 210.3-11. Financial statements of an inactive registrant](210.3-11.md) · 158 words
+- [17 C.F.R. § 210.3-12. Age of financial statements at effective date of registration statement or at mailing date of proxy statement](210.3-12.md) · 715 words
+- [17 C.F.R. § 210.3-13. Filing of other financial statements in certain cases](210.3-13.md) · 107 words
+- [17 C.F.R. § 210.3-14. Special instructions for financial statements of real estate operations acquired or to be acquired](210.3-14.md) · 1,898 words
+- [17 C.F.R. § 210.3-15. Special provisions as to real estate investment trusts](210.3-15.md) · 21 words
+- [17 C.F.R. § 210.3-16. Financial statements of affiliates whose securities collateralize an issue registered or being registered](210.3-16.md) · 173 words
+- [17 C.F.R. § 210.3-17. Financial statements of natural persons](210.3-17.md) · 203 words
+- [17 C.F.R. § 210.3-18. Special provisions as to registered management investment companies and companies required to be registered as management investment companies](210.3-18.md) · 467 words
+- [17 C.F.R. § 210.3-20. Currency for financial statements](210.3-20.md) · 661 words
+- [17 C.F.R. § 210.3A-02. Consolidated financial statements of the registrant and its subsidiaries](210.3A-02.md) · 256 words
+- [17 C.F.R. § 210.3A-03. Statement as to principles of consolidation or combination followed](210.3A-03.md) · 60 words
+- [17 C.F.R. § 210.4-01. Form, order, and terminology](210.4-01.md) · 363 words
+- [17 C.F.R. § 210.4-02. Items not material](210.4-02.md) · 33 words
+- [17 C.F.R. § 210.4-03. Inapplicable captions and omission of unrequired or inapplicable financial statements](210.4-03.md) · 52 words
+- [17 C.F.R. § 210.4-04. Omission of substantially identical notes](210.4-04.md) · 73 words
+- [17 C.F.R. § 210.4-07. Discount on shares](210.4-07.md) · 22 words
+- [17 C.F.R. § 210.4-08. General notes to financial statements](210.4-08.md) · 1,814 words
+- [17 C.F.R. § 210.4-10. Financial accounting and reporting for oil and gas producing activities pursuant to the Federal securities laws and the Energy Policy and Conservation Act of 1975](210.4-10.md) · 6,145 words
+- [17 C.F.R. § 210.5-01. Application of §§ 210.5-01 to 210.5-04](210.5-01.md) · 76 words
+- [17 C.F.R. § 210.5-02. Balance sheets](210.5-02.md) · 2,901 words
+- [17 C.F.R. § 210.5-03. Statements of comprehensive income](210.5-03.md) · 746 words
+- [17 C.F.R. § 210.5-04. What schedules are to be filed](210.5-04.md) · 560 words
+- [17 C.F.R. § 210.6-01. Application of §§ 210.6-01 to 210.6-11](210.6-01.md) · 18 words
+- [17 C.F.R. § 210.6-02. Definition of certain terms](210.6-02.md) · 271 words
+- [17 C.F.R. § 210.6-03. Special rules of general application to registered investment companies and business development companies](210.6-03.md) · 1,720 words
+- [17 C.F.R. § 210.6-04. Balance sheets](210.6-04.md) · 770 words
+- [17 C.F.R. § 210.6-05. Statements of net assets](210.6-05.md) · 207 words
+- [17 C.F.R. § 210.6-06. Special provisions applicable to the balance sheets of issuers of face-amount certificates](210.6-06.md) · 600 words
+- [17 C.F.R. § 210.6-07. Statements of operations](210.6-07.md) · 1,097 words
+- [17 C.F.R. § 210.6-08. Special provisions applicable to the statements of operations of issuers of face-amount certificates](210.6-08.md) · 550 words
+- [17 C.F.R. § 210.6-09. Statements of changes in net assets](210.6-09.md) · 248 words
+- [17 C.F.R. § 210.6-10. What schedules are to be filed](210.6-10.md) · 1,083 words
+- [17 C.F.R. § 210.6-11. Financial statements of funds acquired or to be acquired](210.6-11.md) · 1,311 words
+- [17 C.F.R. § 210.6A-01. Application of §§ 210.6A-01 to 210.6A-05](210.6A-01.md) · 22 words
+- [17 C.F.R. § 210.6A-02. Special rules applicable to employee stock purchase, savings and similar plans](210.6A-02.md) · 254 words
+- [17 C.F.R. § 210.6A-03. Statements of financial condition](210.6A-03.md) · 197 words
+- [17 C.F.R. § 210.6A-04. Statements of comprehensive income and changes in plan equity](210.6A-04.md) · 330 words
+- [17 C.F.R. § 210.6A-05. What schedules are to be filed](210.6A-05.md) · 303 words
+- [17 C.F.R. § 210.7-01. Application of §§ 210.7-01 to 210.7-05](210.7-01.md) · 12 words
+- [17 C.F.R. § 210.7-02. General requirement](210.7-02.md) · 115 words
+- [17 C.F.R. § 210.7-03. Balance sheets](210.7-03.md) · 1,427 words
+- [17 C.F.R. § 210.7-04. Statements of comprehensive income](210.7-04.md) · 692 words
+- [17 C.F.R. § 210.7-05. What schedules are to be filed](210.7-05.md) · 544 words
+- [17 C.F.R. § 210.8-01. General requirements for Article 8](210.8-01.md) · 406 words
+- [17 C.F.R. § 210.8-02. Annual financial statements](210.8-02.md) · 96 words
+- [17 C.F.R. § 210.8-03. Interim financial statements](210.8-03.md) · 686 words
+- [17 C.F.R. § 210.8-04. Financial statements of businesses acquired or to be acquired](210.8-04.md) · 18 words
+- [17 C.F.R. § 210.8-05. Pro forma financial information](210.8-05.md) · 51 words
+- [17 C.F.R. § 210.8-06. Real estate operations acquired or to be acquired](210.8-06.md) · 18 words
+- [17 C.F.R. § 210.8-07. Limited partnerships](210.8-07.md) · 212 words
+- [17 C.F.R. § 210.8-08. Age of financial statements](210.8-08.md) · 319 words
+- [17 C.F.R. § 210.9-01. Application of §§ 210.9-01 to 210.9-07](210.9-01.md) · 37 words
+- [17 C.F.R. § 210.9-02. General requirement](210.9-02.md) · 24 words
+- [17 C.F.R. § 210.9-03. Balance sheets](210.9-03.md) · 1,296 words
+- [17 C.F.R. § 210.9-04. Statements of comprehensive income](210.9-04.md) · 511 words
+- [17 C.F.R. § 210.9-05. Foreign activities](210.9-05.md) · 255 words
+- [17 C.F.R. § 210.9-06. Condensed financial information of registrant](210.9-06.md) · 103 words
+- [17 C.F.R. § 210.10-01. Interim financial statements](210.10-01.md) · 1,653 words
+- [17 C.F.R. § 210.11-01. Presentation requirements](210.11-01.md) · 1,191 words
+- [17 C.F.R. § 210.11-02. Preparation requirements](210.11-02.md) · 2,472 words
+- [17 C.F.R. § 210.11-03. Presentation of financial forecast](210.11-03.md) · 201 words
+- [17 C.F.R. § 210.12-01. Application of §§ 210.12-01 to 210.12-29](210.12-01.md) · 18 words
+- [17 C.F.R. § 210.12-04. Condensed financial information of registrant](210.12-04.md) · 190 words
+- [17 C.F.R. § 210.12-09. Valuation and qualifying accounts](210.12-09.md) · 154 words
+- [17 C.F.R. § 210.12-12. Investments in securities of unaffiliated issuers](210.12-12.md) · 975 words
+- [17 C.F.R. § 210.12-12A. Investments—securities sold short](210.12-12A.md) · 253 words
+- [17 C.F.R. § 210.12-12B. Summary schedule of investments in securities of unaffiliated issuers](210.12-12B.md) · 1,374 words
+- [17 C.F.R. § 210.12-13. Open option contracts written](210.12-13.md) · 498 words
+- [17 C.F.R. § 210.12-13A. Open futures contracts](210.12-13A.md) · 157 words
+- [17 C.F.R. § 210.12-13B. Open forward foreign currency contracts](210.12-13B.md) · 146 words
+- [17 C.F.R. § 210.12-13C. Open swap contracts](210.12-13C.md) · 580 words
+- [17 C.F.R. § 210.12-13D. Investments other than those presented in §§ 210.12-12, 12-12A, 12-12B, 12-13, 12-13A, 12-13B, and 12-13C](210.12-13D.md) · 264 words
+- [17 C.F.R. § 210.12-14. Investments in and advances to affiliates](210.12-14.md) · 1,019 words
+- [17 C.F.R. § 210.12-15. Summary of investments—other than investments in related parties](210.12-15.md) · 337 words
+- [17 C.F.R. § 210.12-16. Supplementary insurance information](210.12-16.md) · 255 words
+- [17 C.F.R. § 210.12-17. Reinsurance](210.12-17.md) · 212 words
+- [17 C.F.R. § 210.12-18. Supplemental information (for property-casualty insurance underwriters)](210.12-18.md) · 418 words
+- [17 C.F.R. § 210.12-21. Investments in securities of unaffiliated issuers](210.12-21.md) · 435 words
+- [17 C.F.R. § 210.12-22. Investments in and advances to affiliates and income thereon](210.12-22.md) · 626 words
+- [17 C.F.R. § 210.12-23. Mortgage loans on real estate and interest earned on mortgages](210.12-23.md) · 755 words
+- [17 C.F.R. § 210.12-24. Real estate owned and rental income](210.12-24.md) · 482 words
+- [17 C.F.R. § 210.12-25. Supplementary profit and loss information](210.12-25.md) · 139 words
+- [17 C.F.R. § 210.12-26. Certificate reserves](210.12-26.md) · 292 words
+- [17 C.F.R. § 210.12-27. Qualified assets on deposit](210.12-27.md) · 89 words
+- [17 C.F.R. § 210.12-28. Real estate and accumulated depreciation](210.12-28.md) · 505 words
+- [17 C.F.R. § 210.12-29. Mortgage loans on real estate](210.12-29.md) · 605 words
+- [17 C.F.R. § 210.13-01. Guarantors and issuers of guaranteed securities registered or being registered](210.13-01.md) · 1,047 words
+- [17 C.F.R. § 210.13-02. Affiliates whose securities collateralize securities registered or being registered](210.13-02.md) · 898 words
+- [17 C.F.R. § 210.15-01. Acquisitions of businesses by a shell company (other than a business combination related shell company)](210.15-01.md) · 832 words

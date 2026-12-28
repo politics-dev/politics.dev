@@ -1,0 +1,380 @@
+# 33 C.F.R. Part 165. Regulated Navigation Areas and Limited Access Areas
+
+[Title 33. Navigation and Navigable Waters](../README.md). Code id: `us/cfr/33`. 356 sections, 208,613 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 165. Regulated Navigation Areas and Limited Access Areas, Subpart A. General
+
+- [33 C.F.R. § 165.1. Purpose of part](165.1.md) · 56 words
+- [33 C.F.R. § 165.3. Definitions](165.3.md) · 96 words
+- [33 C.F.R. § 165.5. Establishment procedures](165.5.md) · 252 words
+- [33 C.F.R. § 165.7. Notification](165.7.md) · 101 words
+- [33 C.F.R. § 165.8. Geographic coordinates](165.8.md) · 78 words
+- [33 C.F.R. § 165.9. Geographic application of limited and controlled access areas and regulated navigation areas](165.9.md) · 253 words
+
+## Part 165. Regulated Navigation Areas and Limited Access Areas, Subpart B. Regulated Navigation Areas
+
+- [33 C.F.R. § 165.10. Regulated navigation areas](165.10.md) · 27 words
+- [33 C.F.R. § 165.11. Vessel operating requirements (regulations)](165.11.md) · 81 words
+- [33 C.F.R. § 165.13. General regulations](165.13.md) · 48 words
+
+## Part 165. Regulated Navigation Areas and Limited Access Areas, Subpart C. Safety Zones
+
+- [33 C.F.R. § 165.20. Safety zones](165.20.md) · 52 words
+- [33 C.F.R. § 165.23. General regulations](165.23.md) · 120 words
+
+## Part 165. Regulated Navigation Areas and Limited Access Areas, Subpart D. Security Zones
+
+- [33 C.F.R. § 165.30. Security zones](165.30.md) · 130 words
+- [33 C.F.R. § 165.33. General regulations](165.33.md) · 151 words
+
+## Part 165. Regulated Navigation Areas and Limited Access Areas, Subpart E. Restricted Waterfront Areas
+
+- [33 C.F.R. § 165.40. Restricted waterfront areas](165.40.md) · 57 words
+
+## Part 165. Regulated Navigation Areas and Limited Access Areas, Subpart F. Specific Regulated Navigation Areas and Limited Access Areas
+
+- [33 C.F.R. § 165.T01-0149. Regulated Navigation Area; Raritan River, Perth Amboy, NJ](165.T01-0149.md) · 703 words
+- [33 C.F.R. § 165.T01-0336. Safety Zone; Hudson River, Manhattan, NY](165.T01-0336.md) · 367 words
+- [33 C.F.R. § 165.T01-0389. Regulated Navigation Area and Safety Zone; Hampton River, Hampton, NH](165.T01-0389.md) · 966 words
+- [33 C.F.R. § 165.T01-0401. Regulated Navigation Area; Piscataqua River, Newington, NH](165.T01-0401.md) · 617 words
+- [33 C.F.R. § 165.T01-0633. Regulated Navigation Area; Hudson River, Albany, NY](165.T01-0633.md) · 657 words
+- [33 C.F.R. § 165.T01-0830. Safety Zone; Hackensack River, Kearny and Secaucus, NJ](165.T01-0830.md) · 322 words
+- [33 C.F.R. § 165.T01-0956. Safety Zone; Glen Island Approach Bridge, Long Island Sound, New Rochelle, NY](165.T01-0956.md) · 362 words
+- [33 C.F.R. § 165.100. Regulated Navigation Area: Navigable waters within the USCG Northeast District](165.100.md) · 1,471 words
+- [33 C.F.R. § 165.101. Kittery, Maine—regulated navigation area](165.101.md) · 68 words
+- [33 C.F.R. § 165.102. Security Zone: Walkers Point, Kennebunkport ME](165.102.md) · 178 words
+- [33 C.F.R. § 165.103. Safety and Security Zones; LPG Vessel Transits in Portland, Maine, Captain of the Port Zone, Portsmouth Harbor, Portsmouth, New Hampshire](165.103.md) · 347 words
+- [33 C.F.R. § 165.104. Safety Zone: Vessel Launches, Bath Iron Works, Kennebec River, Bath, Maine](165.104.md) · 177 words
+- [33 C.F.R. § 165.105. Security Zones; Passenger Vessels, Portland, Maine, Captain of the Port Zone](165.105.md) · 330 words
+- [33 C.F.R. § 165.106. Security Zone: Seabrook Nuclear Power Plant, Seabrook, New Hampshire](165.106.md) · 174 words
+- [33 C.F.R. § 165.110. Safety and Security Zone; Liquefied Natural Gas Carrier Transits and Anchorage Operations, Boston, Massachusetts](165.110.md) · 446 words
+- [33 C.F.R. § 165.111. Safety Zone: Boston Harbor, Boston, Massachusetts](165.111.md) · 187 words
+- [33 C.F.R. § 165.112. Safety Zone: USS CASSIN YOUNG, Boston, Massachusetts](165.112.md) · 87 words
+- [33 C.F.R. § 165.113. Security Zone: Dignitary arrival/departure Logan International Airport, Boston, MA](165.113.md) · 462 words
+- [33 C.F.R. § 165.114. Safety and Security Zones: Escorted Vessels—Boston Harbor, Massachusetts](165.114.md) · 216 words
+- [33 C.F.R. § 165.116. Safety and Security Zones; Salem and Boston Harbors, Massachusetts](165.116.md) · 250 words
+- [33 C.F.R. § 165.117. Regulated Navigation Areas, Safety and Security Zones: Deepwater Ports, USCG Northeast District](165.117.md) · 487 words
+- [33 C.F.R. § 165.118. Safety Zones; recurring annual events held in Coast Guard Sector Boston Captain of the Port Zone](165.118.md) · 4,515 words
+- [33 C.F.R. § 165.119. Safety Zone; Captain of the Port Boston Fireworks display zones, Boston Harbor, Boston, MA](165.119.md) · 612 words
+- [33 C.F.R. § 165.120. Security Zone, John Joseph Moakley United States Courthouse, Boston, MA](165.120.md) · 567 words
+- [33 C.F.R. § 165.121. Safety and Security Zones: High Interest Vessels, Narragansett Bay, Rhode Island](165.121.md) · 278 words
+- [33 C.F.R. § 165.122. Regulated Navigation Area: Navigable waters within Narragansett Bay and the Providence River, Rhode Island](165.122.md) · 586 words
+- [33 C.F.R. § 165.123. Cruise Ships, Sector Southeastern New England Captain of the Port (COTP) Zone](165.123.md) · 506 words
+- [33 C.F.R. § 165.124. Security Zone; Electric Boat Shipyard, Narragansett Bay, Quonset Point, North Kingstown, RI](165.124.md) · 365 words
+- [33 C.F.R. § 165.125. Regulated Navigation Area; EPA Superfund Site, New Bedford Harbor, Massachusetts](165.125.md) · 257 words
+- [33 C.F.R. § 165.141. Safety Zone: Sunken vessel EMPIRE KNIGHT, Boon Island, ME](165.141.md) · 204 words
+- [33 C.F.R. § 165.150. New Haven Harbor, Quinnipiac River, Mill River](165.150.md) · 509 words
+- [33 C.F.R. § 165.151. Safety Zones; Fireworks Displays, Air Shows and Swim Events in the Captain of the Port Long Island Sound Zone](165.151.md) · 2,461 words
+- [33 C.F.R. § 165.153. Regulated Navigation Area: Long Island Sound Marine Inspection and Captain of the Port Zone](165.153.md) · 1,151 words
+- [33 C.F.R. § 165.154. Safety and Security Zones; Captain of the Port Long Island Sound Zone Safety and Security Zones](165.154.md) · 811 words
+- [33 C.F.R. § 165.156. Regulated Navigation Area: East Rockaway Inlet to Atlantic Beach Bridge, Nassau County, Long Island, New York](165.156.md) · 325 words
+- [33 C.F.R. § 165.160. Safety Zones; Recurring Fireworks Displays and Swim Events Held in Coast Guard Sector New York Zone](165.160.md) · 1,280 words
+- [33 C.F.R. § 165.162. Safety Zone; Witt-Penn Bridge Construction, Hackensack River, Jersey City, NJ](165.162.md) · 338 words
+- [33 C.F.R. § 165.163. Safety Zones; Port of New York/New Jersey Fleet Week](165.163.md) · 512 words
+- [33 C.F.R. § 165.164. Security Zones; Dignitary Arrival/Departure and United Nations Meetings, New York, NY](165.164.md) · 883 words
+- [33 C.F.R. § 165.165. Regulated Navigation Area; Hudson River South of the Troy Locks, NY](165.165.md) · 267 words
+- [33 C.F.R. § 165.166. Safety Zones; Coast Guard Captain of the Port New York Zone Drone Displays](165.166.md) · 484 words
+- [33 C.F.R. § 165.169. Safety and Security Zones: New York Marine Inspection Zone and Captain of the Port Zone](165.169.md) · 3,778 words
+- [33 C.F.R. § 165.171. Safety Zones for fireworks displays and swim events held in Coast Guard Sector Northern New England Captain of the Port Zone](165.171.md) · 2,403 words
+- [33 C.F.R. § 165.172. Safety Zone; Underwater Hazard, Gravesend Bay, Brooklyn, NY](165.172.md) · 187 words
+- [33 C.F.R. § 165.173. Safety Zones for annually recurring marine events held in Coast Guard Southeastern New England Captain of the Port Zone](165.173.md) · 3,329 words
+- [33 C.F.R. § 165.T05-0915. Safety Zones; Chesapeake Bay Bridge Tunnel, Chesapeake Bay Entrance, VA](165.T05-0915.md) · 418 words
+- [33 C.F.R. § 165.T05-1053. Safety Zone, Delaware River; Pipeline Removal; Marcus Hook, PA](165.T05-1053.md) · 504 words
+- [33 C.F.R. § 165.T05-1069. Safety Zone; Hampton Roads Bridge-Tunnel Expansion Project, Hampton/Norfolk, VA](165.T05-1069.md) · 1,091 words
+- [33 C.F.R. § 165.500. Safety/Security Zones; Chesapeake Bay, Maryland](165.500.md) · 239 words
+- [33 C.F.R. § 165.501. Chesapeake Bay entrance and Hampton Roads, VA and adjacent waters—Regulated Navigation Area](165.501.md) · 2,082 words
+- [33 C.F.R. § 165.502. Safety and Security Zone; Cove Point Liquefied Natural Gas Terminal, Chesapeake Bay, Maryland](165.502.md) · 225 words
+- [33 C.F.R. § 165.503. Security Zone; Captain of the Port Hampton Roads Zone](165.503.md) · 375 words
+- [33 C.F.R. § 165.504. Newport News Shipbuilding and Dry Dock Company Shipyard, James River, Newport News, Va](165.504.md) · 550 words
+- [33 C.F.R. § 165.505. Security Zone; Calvert Cliffs Nuclear Power Plant, Chesapeake Bay, Calvert County, Maryland](165.505.md) · 175 words
+- [33 C.F.R. § 165.506. Safety Zones; Fireworks Displays in the USCG East District](165.506.md) · 5,074 words
+- [33 C.F.R. § 165.507. Security Zone; Chesapeake Bay, between Sandy Point and Kent Island, MD](165.507.md) · 360 words
+- [33 C.F.R. § 165.508. Security Zone; Potomac River and Anacostia River, and adjacent waters; Washington, DC](165.508.md) · 1,192 words
+- [33 C.F.R. § 165.509. Security Zone; Severn River and College Creek, Annapolis, MD](165.509.md) · 377 words
+- [33 C.F.R. § 165.510. Delaware Bay and River, Salem River, Christina River and Schuylkill River-Regulated Navigation Area](165.510.md) · 977 words
+- [33 C.F.R. § 165.511. Security Zone; Atlantic Ocean, Chesapeake & Delaware Canal, Delaware Bay, Delaware River and its tributaries](165.511.md) · 496 words
+- [33 C.F.R. § 165.512. Safety Zone; Patapsco River, Northwest and Inner Harbors, Baltimore, MD](165.512.md) · 366 words
+- [33 C.F.R. § 165.513. Safety Zone; Magothy River, Sillery Bay, MD](165.513.md) · 419 words
+- [33 C.F.R. § 165.514. Safety Zone: Atlantic Intracoastal Waterway and connecting waters, vicinity of Marine Corps Base Camp Lejeune, North Carolina](165.514.md) · 512 words
+- [33 C.F.R. § 165.515. Safety Zone: Cape Fear River, Wilmington, North Carolina](165.515.md) · 383 words
+- [33 C.F.R. § 165.516. Safety Zones; Waterway Training Areas, Captain of the Port Maryland-National Capital Region Zone](165.516.md) · 496 words
+- [33 C.F.R. § 165.517. Safety Zone; Back River, Hampton, VA; Air Show](165.517.md) · 222 words
+- [33 C.F.R. § 165.518. Security Zone; Waters of the USCG East District](165.518.md) · 519 words
+- [33 C.F.R. § 165.520. Safety Zone; Hurricanes, Tropical Storms, and other Storms with High Winds; Captain of the Port Zone Sector Virginia](165.520.md) · 871 words
+- [33 C.F.R. § 165.521. Safety Zone[s] Hurricanes, Tropical Storms, and other Storms with High Winds; Captain of the Port Zone Maryland-National Capital Region](165.521.md) · 891 words
+- [33 C.F.R. § 165.522. Safety Zone; Hurricanes, Tropical Storms, and other Storms with High Winds; Captain of the Port Zone Sector Delaware Bay](165.522.md) · 906 words
+- [33 C.F.R. § 165.523. Safety Zone; Waterway Training Area, Sector Delaware Bay Captain of the Port Zone](165.523.md) · 327 words
+- [33 C.F.R. § 165.529. Safety Zone; Gallants Channel, Beaufort, NC](165.529.md) · 289 words
+- [33 C.F.R. § 165.530. Safety Zone: Cape Fear and Northeast Cape Fear Rivers, NC](165.530.md) · 180 words
+- [33 C.F.R. § 165.535. Safety Zone: Atlantic Ocean, Vicinity of Cape Henlopen State Park, Delaware](165.535.md) · 256 words
+- [33 C.F.R. § 165.550. Safety Zones: Ice covered waterways within the USCG East District](165.550.md) · 2,185 words
+- [33 C.F.R. § 165.552. Security Zone; Oyster Creek Generation Station, Forked River, Ocean County, New Jersey](165.552.md) · 279 words
+- [33 C.F.R. § 165.553. Security Zone; Salem and Hope Creek Generation Stations, Delaware River, Salem County, New Jersey](165.553.md) · 287 words
+- [33 C.F.R. § 165.554. Security Zone; Three Mile Island Generating Station, Susquehanna River, Dauphin County, Pennsylvania](165.554.md) · 289 words
+- [33 C.F.R. § 165.555. Safety Zone; Delaware River](165.555.md) · 188 words
+- [33 C.F.R. § 165.556. Regulated Navigation Area; Chesapeake and Delaware Canal, Chesapeake City Anchorage Basin, MD](165.556.md) · 381 words
+- [33 C.F.R. § 165.557. Security Zone; Potomac River, Montgomery County, MD](165.557.md) · 800 words
+- [33 C.F.R. § 165.558. Security Zone; Delaware River, and Schuylkill River, Philadelphia, PA](165.558.md) · 584 words
+- [33 C.F.R. § 165.559. Safety Zone, Schuylkill River; Philadelphia, PA](165.559.md) · 482 words
+- [33 C.F.R. § 165.560. Security Zone; Christina River, Newport, DE](165.560.md) · 439 words
+- [33 C.F.R. § 165.561. Security Zones; Lewes and Rehoboth Canal and Atlantic Ocean, Rehoboth Beach, DE](165.561.md) · 857 words
+- [33 C.F.R. § 165.562. Safety Zone; Hurricanes, Tropical Storms, and Other Storms with High Winds; Captain of the Port Zone Sector North Carolina](165.562.md) · 762 words
+- [33 C.F.R. § 165.T07-0935. Safety Zone; St. Johns River, Jacksonville, FL](165.T07-0935.md) · 308 words
+- [33 C.F.R. § 165.T07-1111. Safety Zone; Hillsborough Bay, Tampa, FL](165.T07-1111.md) · 236 words
+- [33 C.F.R. § 165.T07-1481. Safety Zone; Downed Aircraft, San Juan Harbor; San Juan, PR](165.T07-1481.md) · 203 words
+- [33 C.F.R. § 165.701. Vicinity, Kennedy Space Center, Merritt Island, Florida—security zone](165.701.md) · 485 words
+- [33 C.F.R. § 165.703. Security Zones; Old Port Tampa, Sunshine Skyway Bridge, Manbirtee Key, Seaport Manatee, MacDill Air Force Base, Port of Tampa, Port Sutton, St. Petersburg Harbor, Crystal River, Big Bend, and Weedon Island, FL](165.703.md) · 1,805 words
+- [33 C.F.R. § 165.704. Safety Zone: Savannah River, Savannah, Georgia](165.704.md) · 302 words
+- [33 C.F.R. § 165.705. Security Zones: Port Canaveral Harbor, Cape Canaveral Air Force Station, FL](165.705.md) · 339 words
+- [33 C.F.R. § 165.706. Safety Zone; Hurricanes, Tropical Storms and Other Disasters in South Florida](165.706.md) · 692 words
+- [33 C.F.R. § 165.707. Safety Zone; Hurricanes, Tropical Storms and Other Disasters in Florida Keys](165.707.md) · 748 words
+- [33 C.F.R. § 165.708. Safety/Security Zone; Charleston Harbor and Cooper River, Charleston, SC](165.708.md) · 141 words
+- [33 C.F.R. § 165.709. Security Zone; Charleston Harbor, Cooper River, South Carolina](165.709.md) · 225 words
+- [33 C.F.R. § 165.711. Safety Zone: Port Everglades, Fort Lauderdale, FL](165.711.md) · 278 words
+- [33 C.F.R. § 165.714. Regulated Navigation Area; Atlantic Ocean, Charleston, SC](165.714.md) · 131 words
+- [33 C.F.R. § 165.720. Safety Zone; natural and other disasters in Ports of Jacksonville, Fernandina, and Canaveral, Florida](165.720.md) · 780 words
+- [33 C.F.R. § 165.721. Safety Zone: St. Johns River, Jacksonville, FL](165.721.md) · 144 words
+- [33 C.F.R. § 165.722. Security Zone: St. Johns River, Jacksonville, Florida](165.722.md) · 237 words
+- [33 C.F.R. § 165.723. Safety Zone; Firework Displays in Captain of the Port Zone Jacksonville, Florida](165.723.md) · 339 words
+- [33 C.F.R. § 165.726. Regulated Navigation Areas; Miami River, Miami, Florida](165.726.md) · 362 words
+- [33 C.F.R. § 165.728. Jacksonville, Florida—safety zones](165.728.md) · 314 words
+- [33 C.F.R. § 165.729. Jacksonville Harbor, Florida—security zone](165.729.md) · 315 words
+- [33 C.F.R. § 165.730. King's Bay, Georgia—Regulated navigation area](165.730.md) · 62 words
+- [33 C.F.R. § 165.731. Security Zone: Cumberland Sound, Georgia](165.731.md) · 232 words
+- [33 C.F.R. § 165.732. Escorted Submarines Sector Jacksonville Captain of the Port Zone](165.732.md) · 195 words
+- [33 C.F.R. § 165.749. Security Zone: Escorted Vessels, Savannah, Georgia, Captain of the Port Zone](165.749.md) · 576 words
+- [33 C.F.R. § 165.751. Security Zone: LNG mooring slip, Savannah River, Savannah, Georgia](165.751.md) · 209 words
+- [33 C.F.R. § 165.753. Regulated navigation area; Tampa Bay, Florida](165.753.md) · 285 words
+- [33 C.F.R. § 165.754. Safety Zone; San Juan Harbor, San Juan, PR](165.754.md) · 491 words
+- [33 C.F.R. § 165.755. Safety Zone; Guayanilla, Puerto Rico](165.755.md) · 198 words
+- [33 C.F.R. § 165.756. Regulated Navigation Area; Savannah River, Georgia](165.756.md) · 1,101 words
+- [33 C.F.R. § 165.757. Safety Zones; Ports of Ponce, Tallaboa, and Guayanilla, Puerto Rico and Limetree Bay, St. Croix, U.S.V.I](165.757.md) · 335 words
+- [33 C.F.R. § 165.758. Security Zone; San Juan, Puerto Rico](165.758.md) · 397 words
+- [33 C.F.R. § 165.759. Security Zones; Ports of Jacksonville, Fernandina, and Canaveral, Florida](165.759.md) · 260 words
+- [33 C.F.R. § 165.760. Security Zones; Port of Palm Beach, Port Everglades, and Port of Miami, Florida](165.760.md) · 1,197 words
+- [33 C.F.R. § 165.761. Security Zones; Port of Key West, Florida](165.761.md) · 505 words
+- [33 C.F.R. § 165.762. Security Zone; St. Thomas, U.S. Virgin Islands](165.762.md) · 318 words
+- [33 C.F.R. § 165.763. Moving and Fixed Security Zone, Port of Fredericksted, Saint Croix, U.S. Virgin Islands](165.763.md) · 314 words
+- [33 C.F.R. § 165.764. Security Zone; Coast Guard Sector Key West, Trumbo Point Annex, Key West Harbor, Key West, FL](165.764.md) · 270 words
+- [33 C.F.R. § 165.765. Regulated Navigation Area; Port Everglades Harbor, Fort Lauderdale, Florida](165.765.md) · 277 words
+- [33 C.F.R. § 165.769. Security Zone; Escorted Vessels, Charleston, South Carolina, Captain of the Port Zone](165.769.md) · 574 words
+- [33 C.F.R. § 165.770. Security Zone; Limetree Bay Terminals, St. Croix, U.S. Virgin Islands](165.770.md) · 211 words
+- [33 C.F.R. § 165.771. Safety Zone; Bahia de Ponce, Puerto Rico](165.771.md) · 249 words
+- [33 C.F.R. § 165.773. Security Zone; Escorted Vessels in Captain of the Port Zone Jacksonville, Florida](165.773.md) · 574 words
+- [33 C.F.R. § 165.775. Regulated Navigation Area; Launch Area Offshore Cape Canaveral, FL](165.775.md) · 872 words
+- [33 C.F.R. § 165.776. Security Zone; Base San Juan, San Juan, PR](165.776.md) · 208 words
+- [33 C.F.R. § 165.777. Security Zone; West Basin, Port Canaveral Harbor, Cape Canaveral, Florida](165.777.md) · 409 words
+- [33 C.F.R. § 165.778. Security Zone; Port of Mayaguez, Puerto Rico](165.778.md) · 318 words
+- [33 C.F.R. § 165.779. Regulated Navigation Area; Holiday Events; Biscayne Bay, Miami, FL](165.779.md) · 275 words
+- [33 C.F.R. § 165.780. Safety Zone; Marine Safety Unit Savannah Safety Zone for Heavy Weather and other Natural Disasters, Savannah Captain of the Port Zone, Savannah, GA](165.780.md) · 584 words
+- [33 C.F.R. § 165.781. Safety Zone; hurricanes and other disasters in Western Florida](165.781.md) · 846 words
+- [33 C.F.R. § 165.782. Safety Zone; restricted visibility in Tampa Bay](165.782.md) · 548 words
+- [33 C.F.R. § 165.783. Safety Zone; firework displays in Captain of the Port Zone St. Petersburg, Florida](165.783.md) · 455 words
+- [33 C.F.R. § 165.785. Security Zone; Presidential Security Zone, Palm Beach, FL](165.785.md) · 563 words
+- [33 C.F.R. § 165.786. Safety Zone; recurring marine events, Sector Key West, Florida](165.786.md) · 1,046 words
+- [33 C.F.R. § 165.787. Safety Zones; Vieques Unexploded Ordnance Operations, East Vieques; Vieques, Puerto Rico](165.787.md) · 407 words
+- [33 C.F.R. § 165.788. Safety Zone; Bahia de San Juan, Ponce, Puerto Rico](165.788.md) · 310 words
+- [33 C.F.R. § 165.789. Safety Zone; Christiansted Harbor, St. Croix, USVI](165.789.md) · 421 words
+- [33 C.F.R. § 165.790. Regulated Navigation Area; Biscayne Bay Causeway Island Slip, Miami Beach, FL](165.790.md) · 217 words
+- [33 C.F.R. § 165.791. Safety Zones; Heavy Weather and Natural or Other Disasters in San Juan Captain of the Port Zone](165.791.md) · 761 words
+- [33 C.F.R. § 165.792. Regulated Navigation Area; Port of Miami, Miami, Florida](165.792.md) · 342 words
+- [33 C.F.R. § 165.793. Safety Zone; West of Cyril E. King Airport, St. Thomas, VI](165.793.md) · 245 words
+- [33 C.F.R. § 165.T08-0467. Safety Zone; M/T KALAHARI, Gulf of America, Pascagoula, MS](165.T08-0467.md) · 239 words
+- [33 C.F.R. § 165.T08-0643. Safety Zone; Beltway 8 Bridge Construction, Houston Ship Channel, Houston, TX](165.T08-0643.md) · 286 words
+- [33 C.F.R. § 165.T08-0713. Safety Zone; Lower Mississippi river, Natchez, MS](165.T08-0713.md) · 217 words
+- [33 C.F.R. § 165.T08-0914. Safety Zone; Taylor Bayou Turning Basin, Port Arthur, TX](165.T08-0914.md) · 225 words
+- [33 C.F.R. § 165.T08-0953. Security Zone; Corpus Christi Ship Channel. Corpus Christi, TX](165.T08-0953.md) · 213 words
+- [33 C.F.R. § 165.T08-0959. Safety Zone; Fireworks Display, Ohio River, Follansbee, WV](165.T08-0959.md) · 183 words
+- [33 C.F.R. § 165.T08-1214. Safety Zone; Sector Mobile Captain of the Port Zone, Mobile, AL](165.T08-1214.md) · 571 words
+- [33 C.F.R. § 165.T08-1487. Safety Zone; Gulf Intracoastal Waterway, Gulf Shores, AL](165.T08-1487.md) · 218 words
+- [33 C.F.R. § 165.T846. Safety Zone; Lower Mississippi River, Ohio River, and Upper Mississippi River, Bird's Point-New Madrid Floodway](165.T846.md) · 180 words
+- [33 C.F.R. § 165.801. Annual fireworks displays and other events in the USCG Heartland District requiring safety zones](165.801.md) · 6,847 words
+- [33 C.F.R. § 165.802. Lower Mississippi River, vicinity of Old River Control Structure—Safety Zone](165.802.md) · 119 words
+- [33 C.F.R. § 165.803. Mississippi River—regulated navigation area](165.803.md) · 1,748 words
+- [33 C.F.R. § 165.804. Safety Zone; Hurricanes, Tropical Storms and Other Disasters in Southeast Texas and Southwest Louisiana](165.804.md) · 805 words
+- [33 C.F.R. § 165.805. Security Zones; Calcasieu River and Ship Channel, Louisiana](165.805.md) · 665 words
+- [33 C.F.R. § 165.806. Sabine Neches Waterway, Texas—regulated navigation area](165.806.md) · 126 words
+- [33 C.F.R. § 165.807. Calcasieu River, Louisiana—regulated navigation area](165.807.md) · 114 words
+- [33 C.F.R. § 165.808. Corpus Christi Ship Channel, Corpus Christi, TX, safety zone](165.808.md) · 173 words
+- [33 C.F.R. § 165.809. Security Zone; Port of Corpus Christi Inner Harbor, Corpus Christi, TX](165.809.md) · 191 words
+- [33 C.F.R. § 165.810. Mississippi River, LA-regulated navigation area](165.810.md) · 1,055 words
+- [33 C.F.R. § 165.811. Atchafalaya River, Berwick Bay, LA-regulated navigation area](165.811.md) · 430 words
+- [33 C.F.R. § 165.812. Security Zones; Lower Mississippi River, Southwest Pass Sea Buoy to Mile Marker 96.0, New Orleans, LA](165.812.md) · 406 words
+- [33 C.F.R. § 165.813. Security Zones; Ports of Houston and Galveston, TX](165.813.md) · 446 words
+- [33 C.F.R. § 165.814. Security Zones; Captain of the Port Houston-Galveston Zone](165.814.md) · 679 words
+- [33 C.F.R. § 165.815. Ohio River at Louisville, KY; regulated navigation area](165.815.md) · 87 words
+- [33 C.F.R. § 165.817. Arkansas River, Mile 118.2 to 125.4, Little Rock Arkansas—regulated navigation area](165.817.md) · 332 words
+- [33 C.F.R. § 165.818. Moving Security Zones, for certain vessels in Freeport Entrance Channel, Freeport, Texas](165.818.md) · 458 words
+- [33 C.F.R. § 165.819. Security Zone; Sabine Bank Channel, Sabine Pass Channel and Sabine-Neches Waterway, TX](165.819.md) · 648 words
+- [33 C.F.R. § 165.820. Security Zone; Ohio River Mile, 34.6 to 35.1, Shippingport, Pennsylvania](165.820.md) · 141 words
+- [33 C.F.R. § 165.821. Ohio River at Cincinnati, OH; regulated navigation area](165.821.md) · 211 words
+- [33 C.F.R. § 165.822. Safety Zone; Fireworks Display, Kanawha River, WV](165.822.md) · 263 words
+- [33 C.F.R. § 165.823. Allegheny River, Monongahela River, and Ohio River, Pittsburgh, Pennsylvania; Regulated Navigation Area](165.823.md) · 188 words
+- [33 C.F.R. § 165.825. Security Zones; Captain of the Port St. Louis, Missouri](165.825.md) · 490 words
+- [33 C.F.R. § 165.827. Regulated Navigation Area; Galveston Channel, TX](165.827.md) · 124 words
+- [33 C.F.R. § 165.830. Regulated Navigation Area; Reporting Requirements for Barges Loaded with Certain Dangerous Cargoes, Inland Rivers, USCG Heartland District](165.830.md) · 2,414 words
+- [33 C.F.R. § 165.834. Safety Zone; Reoccurring Firework Displays near Convention Center on the Mobile River, Mobile, AL](165.834.md) · 361 words
+- [33 C.F.R. § 165.835. Security Zone; Port of Mobile, Mobile Ship Channel, Mobile, AL](165.835.md) · 470 words
+- [33 C.F.R. § 165.836. Security Zone; Escorted Vessels, Mobile, Alabama, Captain of the Port](165.836.md) · 571 words
+- [33 C.F.R. § 165.837. Safety Zone; Invista Inc Facility Docks, Victoria Barge Canal, Victoria, Texas](165.837.md) · 352 words
+- [33 C.F.R. § 165.838. Regulated Navigation Area; Gulf Intracoastal Waterway, Inner Harbor Navigation Canal, New Orleans, LA](165.838.md) · 2,272 words
+- [33 C.F.R. § 165.839. Safety Zone; Large Cruise Ships; Lower Mississippi River, Southwest Pass Sea Buoy to Mile Marker 96.0, New Orleans, LA](165.839.md) · 356 words
+- [33 C.F.R. § 165.840. Regulated Navigation Area, Gulf of America: Mississippi Canyon Block 20, South of New Orleans, LA](165.840.md) · 114 words
+- [33 C.F.R. § 165.842. Safety Zone; Upper Mississippi River between mile 38.0 and mile 46.0, Thebes, IL; and between mile 78.0 and mile 81.0, Grand Tower, IL](165.842.md) · 371 words
+- [33 C.F.R. § 165.843. Moving Security Zone; Escorted Vessels; Lower Mississippi River; New Orleans, LA](165.843.md) · 637 words
+- [33 C.F.R. § 165.844. Safety Zone; Tennessee River, Miles 446.0 to 454.5, Chattanooga, TN](165.844.md) · 204 words
+- [33 C.F.R. § 165.845. Safety Zone; Lower Mississippi River, mile markers 94 to 97 above Head of Passes, New Orleans, LA](165.845.md) · 306 words
+- [33 C.F.R. § 165.846. Security Zone; Lower Mississippi River, Mile Marker 94 to 97 Above Head of Passes, New Orleans, LA](165.846.md) · 321 words
+- [33 C.F.R. § 165.847. Safety Zones; Rocket Launches in the Gulf of America and South Bay, Boca Chica Beach, TX](165.847.md) · 502 words
+- [33 C.F.R. § 165.848. Security Zones; Vessels Carrying Dangerous Cargo, Corpus Christi and La Quinta Ship Channels, Corpus Christi, TX](165.848.md) · 335 words
+- [33 C.F.R. § 165.849. Safety Zone; Hurricanes, Tropical Storms, and Severe Weather Events within the Sector Mobile Captain of the Port Zone](165.849.md) · 1,259 words
+- [33 C.F.R. § 165.T09-0082. Safety Zone; Cleveland Dragon Boat Festival and Head of the Cuyahoga, Cuyahoga River, Cleveland, OH](165.T09-0082.md) · 460 words
+- [33 C.F.R. § 165.901. Great Lakes—regulated navigation areas and safety zones](165.901.md) · 715 words
+- [33 C.F.R. § 165.902. Safety Zone; Lower Niagara River at Niagara Falls, New York](165.902.md) · 143 words
+- [33 C.F.R. § 165.903. Safety Zones: Cuyahoga River and Old River, Cleveland, OH](165.903.md) · 623 words
+- [33 C.F.R. § 165.904. Lake Michigan at Chicago Harbor & Burnham Park Harbor—Safety and Security Zone](165.904.md) · 240 words
+- [33 C.F.R. § 165.905. USX Superfund Site Safety Zones: St. Louis River](165.905.md) · 123 words
+- [33 C.F.R. § 165.906. Lakeside Yacht Club in Cleveland Harbor, Cleveland, OH—regulated navigation areas](165.906.md) · 986 words
+- [33 C.F.R. § 165.910. Security Zones; Captain of the Port Lake Michigan](165.910.md) · 841 words
+- [33 C.F.R. § 165.911. Security Zones; Captain of the Port Eastern Great Lakes Zone](165.911.md) · 412 words
+- [33 C.F.R. § 165.912. Security Zone; Lake Erie, Perry, OH](165.912.md) · 129 words
+- [33 C.F.R. § 165.913. Security Zone; Burke Lakefront Airport, Lake Erie, Cleveland, OH](165.913.md) · 555 words
+- [33 C.F.R. § 165.915. Security zones; Captain of the Port Detroit](165.915.md) · 379 words
+- [33 C.F.R. § 165.916. Security Zones; Captain of the Port Milwaukee Zone, Lake Michigan](165.916.md) · 249 words
+- [33 C.F.R. § 165.918. Safety Zones; Recurring Safety Zones in Captain of the Port Northern Great Lakes](165.918.md) · 1,622 words
+- [33 C.F.R. § 165.920. Regulated Navigation Area: USCG Station Port Huron, Port Huron, MI, Lake Huron](165.920.md) · 117 words
+- [33 C.F.R. § 165.921. Regulated Navigation Area; Reporting Requirements for Barges Loaded with Certain Dangerous Cargoes, Illinois Waterway System located within the USCG Great Lakes District](165.921.md) · 1,975 words
+- [33 C.F.R. § 165.923. Regulated Navigation Area, Chicago Sanitary and Ship Canal, Romeoville, IL](165.923.md) · 921 words
+- [33 C.F.R. § 165.927. Safety Zone; St. Louis River, Duluth/Interlake Tar Remediation Site, Duluth, MN](165.927.md) · 272 words
+- [33 C.F.R. § 165.928. Security Zone; Mackinac Bridge, Straits of Mackinac, Michigan](165.928.md) · 707 words
+- [33 C.F.R. § 165.929. Safety Zones; annual events requiring safety zones in the Captain of the Port Lake Michigan Zone](165.929.md) · 6,269 words
+- [33 C.F.R. § 165.930. Safety Zone, Brandon Road Lock and Dam to Lake Michigan including Des Plaines River, Chicago Sanitary and Ship Canal, Chicago River, and Calumet-Saganashkee Channel, Chicago, IL](165.930.md) · 972 words
+- [33 C.F.R. § 165.931. Safety Zone, Chicago Harbor, Navy Pier Southeast, Chicago, IL](165.931.md) · 479 words
+- [33 C.F.R. § 165.932. Safety Zone; Ohio Street Beach Swim Course, Lake Michigan, Chicago Harbor, Chicago, IL](165.932.md) · 329 words
+- [33 C.F.R. § 165.933. Safety Zone, Chicago Harbor, Navy Pier East, Chicago, IL](165.933.md) · 488 words
+- [33 C.F.R. § 165.939. Safety Zones; Annual Events in the Captain of the Port Eastern Great Lakes Zone](165.939.md) · 3,541 words
+- [33 C.F.R. § 165.941. Safety Zones; Annual Events in the Captain of the Port Detroit Zone](165.941.md) · 3,312 words
+- [33 C.F.R. § 165.943. Safety Zones; Recurring Events in Captain of the Port Duluth Zone](165.943.md) · 1,328 words
+- [33 C.F.R. § 165.944. Regulated Navigation Area; Straits of Mackinac](165.944.md) · 846 words
+- [33 C.F.R. § 165.945. Regulated navigation area; St. Louis River Area of Concern, Duluth, Minnesota](165.945.md) · 1,302 words
+- [33 C.F.R. § 165.946. Regulated navigation area; EPA Superfund Site, Naplate, Illinois](165.946.md) · 250 words
+- [33 C.F.R. § 165.0971. Regulated Navigation Area; NW Natural Gasco Sediments Site Field Pilot Study, Willamette River, Portland, OR](165.0971.md) · 345 words
+- [33 C.F.R. § 165.972. Regulated Navigation Area; Ludington Harbor Channel and Pere Marquette Lake, Ludington, Michigan](165.972.md) · 564 words
+- [33 C.F.R. § 165.T11-233. Safety Zone; Los Angeles Main Channel, Los Angeles, CA](165.T11-233.md) · 213 words
+- [33 C.F.R. § 165.T11-265. Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA](165.T11-265.md) · 216 words
+- [33 C.F.R. § 165.1101. Security Zone: San Diego Bay, CA](165.1101.md) · 247 words
+- [33 C.F.R. § 165.1102. Security Zone; Naval Base Point Loma; San Diego Bay, CA](165.1102.md) · 391 words
+- [33 C.F.R. § 165.1103. Security Zone; Naval Mine Anti Submarine Warfare Command; San Diego Bay, San Diego, CA](165.1103.md) · 375 words
+- [33 C.F.R. § 165.1104. Security Zone: San Diego Bay, CA](165.1104.md) · 253 words
+- [33 C.F.R. § 165.1105. Security Zone: San Diego Bay, California](165.1105.md) · 159 words
+- [33 C.F.R. § 165.1106. San Diego Bay, California—safety zone](165.1106.md) · 182 words
+- [33 C.F.R. § 165.1107. San Diego Bay, California](165.1107.md) · 198 words
+- [33 C.F.R. § 165.1108. Security Zones; Cruise Ships, Port of San Diego, California](165.1108.md) · 262 words
+- [33 C.F.R. § 165.1110. Security Zone: Coronado Bay Bridge, San Diego, CA](165.1110.md) · 157 words
+- [33 C.F.R. § 165.1120. Security Zone; Naval Amphibious Base, San Diego, CA](165.1120.md) · 184 words
+- [33 C.F.R. § 165.1122. San Diego Bay, Mission Bay and their Approaches—Regulated navigation area](165.1122.md) · 585 words
+- [33 C.F.R. § 165.1123. Southern California Annual Firework Events for the San Diego Captain of the Port Zone](165.1123.md) · 878 words
+- [33 C.F.R. § 165.1124. Annual Firework Events on the Colorado River, between Davis Dam (Bullhead City, Arizona) and Headgate Dam (Parker, Arizona) within the San Diego Captain of Port Zone](165.1124.md) · 959 words
+- [33 C.F.R. § 165.1125. Southern California Annual Firework Events for the Los Angeles Long Beach Captain of the Port zone](165.1125.md) · 1,646 words
+- [33 C.F.R. § 165.1130. Security Zone; U.S. Coast Guard Base, Los Angeles Harbor Main Channel, Los Angeles, CA](165.1130.md) · 291 words
+- [33 C.F.R. § 165.1131. Security Zone: Wilson Cove, San Clemente Island, California](165.1131.md) · 172 words
+- [33 C.F.R. § 165.1141. Safety Zone; San Clemente 3 NM Safety Zone, San Clemente Island, CA](165.1141.md) · 972 words
+- [33 C.F.R. § 165.1151. Security Zones; liquefied hazardous gas tank vessels, San Pedro Bay, California](165.1151.md) · 433 words
+- [33 C.F.R. § 165.1152. San Pedro Bay, California—Regulated navigation area](165.1152.md) · 922 words
+- [33 C.F.R. § 165.1154. Security Zones; Cruise Ships, San Pedro Bay, California](165.1154.md) · 337 words
+- [33 C.F.R. § 165.1155. Security Zone; Diablo Canyon Nuclear Power Plant, Avila Beach, California](165.1155.md) · 154 words
+- [33 C.F.R. § 165.1156. Safety Zone; Offshore Marine Terminal, El Segundo, CA](165.1156.md) · 227 words
+- [33 C.F.R. § 165.1157. Security Zone; Cruise Ships, Santa Barbara, California](165.1157.md) · 212 words
+- [33 C.F.R. § 165.1171. Copper Canyon, Lake Havasu, Colorado River—Regulated Navigation Area](165.1171.md) · 409 words
+- [33 C.F.R. § 165.1181. San Francisco Bay Region, California—regulated navigation area](165.1181.md) · 2,327 words
+- [33 C.F.R. § 165.1182. Safety/Security Zone: San Francisco Bay, San Pablo Bay, Carquinez Strait, and Suisun Bay, CA](165.1182.md) · 333 words
+- [33 C.F.R. § 165.1183. Security Zones; tankers, cruise ships, and High Value Assets, San Francisco Bay and Delta Ports, Monterey Bay and Humboldt Bay, California](165.1183.md) · 595 words
+- [33 C.F.R. § 165.1184. Safety Zone; Coast Guard Use of Force Training Exercises, San Pablo Bay, CA](165.1184.md) · 354 words
+- [33 C.F.R. § 165.1185. Regulated Navigation Area; San Francisco Bay, San Pablo Bay, Carquinez Strait, Suisun Bay, Sacramento River, San Joaquin River, and connecting waters in California](165.1185.md) · 208 words
+- [33 C.F.R. § 165.1187. Security Zones; Golden Gate Bridge and the San Francisco-Oakland Bay Bridge, San Francisco Bay, California](165.1187.md) · 233 words
+- [33 C.F.R. § 165.1188. Safety Zone; Old Mormon Slough, Stockton California](165.1188.md) · 129 words
+- [33 C.F.R. § 165.1189. Security Zone; San Francisco Bay, San Francisco, CA](165.1189.md) · 221 words
+- [33 C.F.R. § 165.1190. Security Zone; San Francisco Bay, Oakland Estuary, Alameda, CA](165.1190.md) · 394 words
+- [33 C.F.R. § 165.1191. Northern California and Lake Tahoe Area Annual Fireworks Events](165.1191.md) · 2,931 words
+- [33 C.F.R. § 165.1192. Security Zones; Waters surrounding San Francisco International Airport and Oakland International Airport, San Francisco Bay, California](165.1192.md) · 505 words
+- [33 C.F.R. § 165.1195. Regulated Navigation Area; Humboldt Bay Bar Channel and Humboldt Bay Entrance Channel, Humboldt Bay, California](165.1195.md) · 984 words
+- [33 C.F.R. § 165.1196. Regulated Navigation Areas; Harbor Entrances along the Coast of Northern California](165.1196.md) · 1,961 words
+- [33 C.F.R. § 165.1197. Security Zones; San Francisco Bay, San Pablo Bay, Carquinez Strait, Suisun Bay, California](165.1197.md) · 857 words
+- [33 C.F.R. § 165.1198. Safety zone; Military Ocean Terminal Concord Safety Zone, Suisun Bay, Military Ocean Terminal Concord, CA](165.1198.md) · 353 words
+- [33 C.F.R. § 165.1199. Security Zones; Military Ocean Terminal Concord (MOTCO), Concord, California](165.1199.md) · 455 words
+- [33 C.F.R. § 165.11731. Security Zone: Escorted Vessels, Los Angeles-Long Beach, CA, Captain of the Port Zone](165.11731.md) · 559 words
+- [33 C.F.R. § 165.1301. Puget Sound and Adjacent Waters in Northwestern Washington—Regulated Navigation Area](165.1301.md) · 947 words
+- [33 C.F.R. § 165.1302. Bangor Naval Submarine Base, Bangor, WA](165.1302.md) · 417 words
+- [33 C.F.R. § 165.1303. Puget Sound and adjacent waters, WA—regulated navigation area](165.1303.md) · 336 words
+- [33 C.F.R. § 165.1305. Commencement Bay, Tacoma, WA](165.1305.md) · 163 words
+- [33 C.F.R. § 165.1307. Elliott Bay, Seattle, WA](165.1307.md) · 162 words
+- [33 C.F.R. § 165.1308. Columbia River, Vancouver, WA](165.1308.md) · 143 words
+- [33 C.F.R. § 165.1309. Eagle Harbor, Bainbridge Island, WA](165.1309.md) · 260 words
+- [33 C.F.R. § 165.1310. Strait of Juan de Fuca and adjacent coastal waters of Northwest Washington; Makah Whale Hunting—Regulated Navigation Area](165.1310.md) · 726 words
+- [33 C.F.R. § 165.1311. Olympic View Resource Area, Tacoma, WA](165.1311.md) · 266 words
+- [33 C.F.R. § 165.1312. Security Zone; Portland Rose Festival on Willamette River](165.1312.md) · 125 words
+- [33 C.F.R. § 165.1313. Security zone regulations, tank ship protection, Puget Sound and adjacent waters, Washington](165.1313.md) · 918 words
+- [33 C.F.R. § 165.1315. Safety Zone; Annual Fireworks Displays within the Sector Columbia River Captain of the Port Zone](165.1315.md) · 1,467 words
+- [33 C.F.R. § 165.1317. Security and Safety Zone; Large Passenger Vessel Protection, Puget Sound and adjacent waters, Washington](165.1317.md) · 1,134 words
+- [33 C.F.R. § 165.1318. Security and Safety Zone Regulations, Large Passenger Vessel Protection, Captain of the Port Columbia River Zone](165.1318.md) · 1,107 words
+- [33 C.F.R. § 165.1319. Seafair Air Show Performance, Seattle, WA](165.1319.md) · 231 words
+- [33 C.F.R. § 165.1321. Security Zone; Protection of Military Cargo, Captain of the Port Zone Puget Sound, WA](165.1321.md) · 1,176 words
+- [33 C.F.R. § 165.1322. Regulated Navigation Area: Willamette River Portland, Captain of the Port Columbia River Zone](165.1322.md) · 121 words
+- [33 C.F.R. § 165.1323. Regulated Navigation Area: Willamette River Captain of the Port Columbia River Zone](165.1323.md) · 204 words
+- [33 C.F.R. § 165.1324. Safety and Security Zone; Cruise Ship Protection, Elliott Bay and Pier-91, Seattle, Washington](165.1324.md) · 519 words
+- [33 C.F.R. § 165.1325. Regulated Navigation Areas; Bars Along the Coasts of Oregon and Washington](165.1325.md) · 3,206 words
+- [33 C.F.R. § 165.1326. Regulated Navigation Areas; Port of Portland Terminal 4, Willamette River, Portland, OR](165.1326.md) · 390 words
+- [33 C.F.R. § 165.1327. Security Zone; escorted U.S. Navy submarines in Sector Seattle Captain of the Port Zone](165.1327.md) · 182 words
+- [33 C.F.R. § 165.1328. Regulated Navigation Area; U.S. Navy submarines, Hood Canal, WA](165.1328.md) · 186 words
+- [33 C.F.R. § 165.1329. Regulated Navigation Area; Thea Foss, Middle Waterway, and Wheeler-Osgood Waterways EPA Superfund Cleanup Site, Commencement Bay, Tacoma, WA](165.1329.md) · 375 words
+- [33 C.F.R. § 165.1330. Safety Zone; Fleet Week Maritime Festival, Pier 66, Elliott Bay, Seattle, Washington](165.1330.md) · 316 words
+- [33 C.F.R. § 165.1332. Safety Zones; annual firework displays within the Captain of the Port, Puget Sound Area of Responsibility](165.1332.md) · 1,181 words
+- [33 C.F.R. § 165.1333. Security Zones, Seattle's Seafair Fleet Week moving vessels, Puget Sound, WA](165.1333.md) · 556 words
+- [33 C.F.R. § 165.1334. Security Zone; U.S. Coast Guard Base Seattle, Pier 36, Elliot Bay, Seattle, WA](165.1334.md) · 103 words
+- [33 C.F.R. § 165.1335. Security Zone; Vessels Carrying Hazardous Cargo, Sector Columbia River Captain of the Port Zone](165.1335.md) · 240 words
+- [33 C.F.R. § 165.1336. Regulated Navigation Area; Pacific Sound Resources and LockheedShipyard Superfund Sites, Elliott Bay, Seattle, WA](165.1336.md) · 333 words
+- [33 C.F.R. § 165.1337. Regulated Navigation Area, Zidell Waterfront Property, Willamette River, OR](165.1337.md) · 236 words
+- [33 C.F.R. § 165.1338. Regulated Navigation Area; Slip 4 Early Action Area Superfund Site, Lower Duwamish Waterway, Seattle, WA](165.1338.md) · 259 words
+- [33 C.F.R. § 165.1339. Safety Zone; Coast Guard Exercise Area, Hood Canal, Washington](165.1339.md) · 274 words
+- [33 C.F.R. § 165.1340. Safety Zone; Vigor Industrial Drydock Movement, West Duwamish Waterway; Seattle, WA](165.1340.md) · 310 words
+- [33 C.F.R. § 165.1341. Regulated Navigation Area; Lake Washington, Seattle, WA](165.1341.md) · 209 words
+- [33 C.F.R. § 165.1343. Regulated navigation area; NW Natural PGM Site, Willamette River, Portland, OR](165.1343.md) · 350 words
+- [33 C.F.R. § 165.1344. Regulated Navigation Area; Commencement Bay Nearshore/Tideflat Superfund Site, Commencement Bay, Tacoma, WA](165.1344.md) · 224 words
+- [33 C.F.R. § 165.1401. Apra Harbor, Guam—safety zones](165.1401.md) · 231 words
+- [33 C.F.R. § 165.1402. Safety Zone; Navy Underwater Detonation (UNDET) Exercises, GU](165.1402.md) · 234 words
+- [33 C.F.R. § 165.1403. Security Zones; Tinian, Commonwealth of the Northern Mariana Islands](165.1403.md) · 170 words
+- [33 C.F.R. § 165.1404. Apra Harbor, Guam—security zone](165.1404.md) · 115 words
+- [33 C.F.R. § 165.1405. Regulated Navigation Areas and Security Zones: Designated Escorted Vessels-Philippine Sea and Apra Harbor Guam, and Tanapag Harbor, Saipan, Commonwealth of the Northern Mariana Islands (CNMI)](165.1405.md) · 661 words
+- [33 C.F.R. § 165.1406. Safety Zone: Pacific Missile Range Facility (PMRF), Barking Sands, Island of Kauai, Hawaii](165.1406.md) · 160 words
+- [33 C.F.R. § 165.1407. Security Zones; Oahu, HI](165.1407.md) · 1,049 words
+- [33 C.F.R. § 165.1408. Security Zones; Maui, HI](165.1408.md) · 588 words
+- [33 C.F.R. § 165.1409. Security Zones; Hawaii, HI](165.1409.md) · 646 words
+- [33 C.F.R. § 165.1410. Security Zones; Kauai, HI](165.1410.md) · 580 words
+- [33 C.F.R. § 165.1411. Security zone; waters surrounding U.S. Forces vessel SBX-1, HI](165.1411.md) · 323 words
+- [33 C.F.R. § 165.1412. Security Zone; escorted U.S. Navy submarines in Sector Honolulu Captain of the Port Zone](165.1412.md) · 224 words
+- [33 C.F.R. § 165.1413. Regulated navigation area; Southern Oahu Tsunami Evacuation; Honolulu, Hawaii](165.1413.md) · 637 words
+- [33 C.F.R. § 165.1414. Safety Zone; Pacific Ocean, Kilauea Lava Flow Ocean Entry on Southeast Side of Island of Hawaii, HI](165.1414.md) · 465 words
+- [33 C.F.R. § 165.1415. Safety Zones; Hawaiian Islands Commercial Harbors; HI](165.1415.md) · 564 words
+- [33 C.F.R. § 165.1416. Safety Zone; Tarague Basin; Anderson AFB, GU](165.1416.md) · 306 words
+- [33 C.F.R. § 165.1417. Safety Zone; Tanapag Harbor, Saipan, CNMI](165.1417.md) · 313 words
+- [33 C.F.R. § 165.1418. Safety Zone; Cocos Lagoon, Merizo, GU](165.1418.md) · 306 words
+- [33 C.F.R. § 165.1419. Safety Zone; Apra Outer Harbor, Naval Base Guam](165.1419.md) · 322 words
+- [33 C.F.R. § 165.1701. Port Valdez, Valdez, Alaska—safety zone](165.1701.md) · 60 words
+- [33 C.F.R. § 165.1702. Gastineau Channel, Juneau, Alaska—safety zone](165.1702.md) · 124 words
+- [33 C.F.R. § 165.1703. Ammunition Island, Port Valdez, Alaska](165.1703.md) · 132 words
+- [33 C.F.R. § 165.1704. Prince William Sound, Alaska-regulated navigation area](165.1704.md) · 293 words
+- [33 C.F.R. § 165.1706. Gastineau Channel, Juneau, Alaska—Safety Zone](165.1706.md) · 138 words
+- [33 C.F.R. § 165.1708. Tongass Narrows, Ketchikan, Alaska—Safety Zone](165.1708.md) · 135 words
+- [33 C.F.R. § 165.1710. Port Valdez and Valdez Narrows, Valdez, Alaska—security zones](165.1710.md) · 408 words
+- [33 C.F.R. § 165.1711. Security Zones; Waters of the USCG Arctic District](165.1711.md) · 485 words
+- [33 C.F.R. § 165.1712. Safety Zones; Annual Independence Day Firework Displays, Skagway, Haines, and Wrangell, AK](165.1712.md) · 256 words
+- [33 C.F.R. § 165.1713. Safety Zone; City of Valdez Annual Fireworks Display within the Captain of the Port, Prince William Sound Zone, Port Valdez; Valdez, AK](165.1713.md) · 318 words
+- [33 C.F.R. § 165.1714. Safety Zone; Alaska Marine Highway System Port Valdez Ferry Terminal, Port Valdez; Valdez, AK](165.1714.md) · 425 words
+
+## Part 165. Regulated Navigation Areas and Limited Access Areas, Subpart G. Protection of Naval Vessels
+
+- [33 C.F.R. § 165.2010. Purpose](165.2010.md) · 98 words
+- [33 C.F.R. § 165.2015. Definitions](165.2015.md) · 306 words
+- [33 C.F.R. § 165.2020. Enforcement authority](165.2020.md) · 123 words
+- [33 C.F.R. § 165.2025. Atlantic Area](165.2025.md) · 447 words
+- [33 C.F.R. § 165.2030. Pacific Area](165.2030.md) · 439 words

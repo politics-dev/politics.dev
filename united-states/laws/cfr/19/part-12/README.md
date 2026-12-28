@@ -1,0 +1,109 @@
+# 19 C.F.R. Part 12. Special Classes of Merchandise
+
+[Title 19. Customs Duties](../README.md). Code id: `us/cfr/19`. 103 sections, 36,443 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 12. Special Classes of Merchandise
+
+- [19 C.F.R. § 12.1. Cooperation with certain agencies; joint regulations](12.1.md) · 228 words
+- [19 C.F.R. § 12.3. Release under bond; liquidated damages](12.3.md) · 270 words
+- [19 C.F.R. § 12.4. Exportation](12.4.md) · 41 words
+- [19 C.F.R. § 12.5. Shipment to other ports](12.5.md) · 41 words
+- [19 C.F.R. § 12.6. Affidavits required to accompany entry](12.6.md) · 215 words
+- [19 C.F.R. § 12.7. Permits required for importation](12.7.md) · 243 words
+- [19 C.F.R. § 12.8. Inspection; bond; release](12.8.md) · 616 words
+- [19 C.F.R. § 12.9. Release for final delivery to consignee](12.9.md) · 35 words
+- [19 C.F.R. § 12.10. Regulations and orders of the Department of Agriculture](12.10.md) · 71 words
+- [19 C.F.R. § 12.11. Requirements for entry and release](12.11.md) · 284 words
+- [19 C.F.R. § 12.12. Release under bond](12.12.md) · 89 words
+- [19 C.F.R. § 12.13. Unclaimed shipments](12.13.md) · 91 words
+- [19 C.F.R. § 12.14. Detention](12.14.md) · 109 words
+- [19 C.F.R. § 12.15. Disposition; refund of duty](12.15.md) · 45 words
+- [19 C.F.R. § 12.16. Joint regulations of the Secretary of the Treasury and the Secretary of Agriculture](12.16.md) · 239 words
+- [19 C.F.R. § 12.17. Importation restricted](12.17.md) · 82 words
+- [19 C.F.R. § 12.18. Labels](12.18.md) · 93 words
+- [19 C.F.R. § 12.19. Detention; samples](12.19.md) · 53 words
+- [19 C.F.R. § 12.20. Disposition](12.20.md) · 42 words
+- [19 C.F.R. § 12.21. Licensed establishments](12.21.md) · 81 words
+- [19 C.F.R. § 12.22. Labels; samples](12.22.md) · 123 words
+- [19 C.F.R. § 12.23. Detention; examination; disposition](12.23.md) · 287 words
+- [19 C.F.R. § 12.24. Regulations of the Department of Agriculture](12.24.md) · 193 words
+- [19 C.F.R. § 12.26. Importations of wild animals, fish, amphibians, reptiles, mollusks, and crustaceans; prohibited and endangered and threatened species; designated ports of entry; permits required](12.26.md) · 3,004 words
+- [19 C.F.R. § 12.27. Importation or exportation of wild animals or birds, or the dead bodies thereof illegally captured or killed, etc](12.27.md) · 56 words
+- [19 C.F.R. § 12.28. Importation of wild mammals and birds in violation of foreign law](12.28.md) · 130 words
+- [19 C.F.R. § 12.29. Plumage and eggs of wild birds](12.29.md) · 469 words
+- [19 C.F.R. § 12.30. Whaling](12.30.md) · 85 words
+- [19 C.F.R. § 12.31. Plant pests](12.31.md) · 111 words
+- [19 C.F.R. § 12.32. Honeybees and honeybee semen](12.32.md) · 123 words
+- [19 C.F.R. § 12.33. Importation of tea; entry; examination for customs purposes](12.33.md) · 172 words
+- [19 C.F.R. § 12.34. Importation prohibited; certificate of inspection; importer's declaration](12.34.md) · 268 words
+- [19 C.F.R. § 12.36. Regulations of Bureau of Narcotics](12.36.md) · 61 words
+- [19 C.F.R. § 12.37. Restricted importations](12.37.md) · 115 words
+- [19 C.F.R. § 12.38. Labeling requirements; shipments](12.38.md) · 42 words
+- [19 C.F.R. § 12.39. Imported articles involving unfair methods of competition or practices](12.39.md) · 1,369 words
+- [19 C.F.R. § 12.40. Seizure; disposition of seized articles; reports to United States attorney](12.40.md) · 584 words
+- [19 C.F.R. § 12.41. Prohibited films](12.41.md) · 197 words
+- [19 C.F.R. § 12.42. Findings of Commissioner of CBP](12.42.md) · 670 words
+- [19 C.F.R. § 12.43. Proof of admissibility](12.43.md) · 445 words
+- [19 C.F.R. § 12.44. Disposition](12.44.md) · 294 words
+- [19 C.F.R. § 12.45. Transportation and marketing of prison-labor products](12.45.md) · 80 words
+- [19 C.F.R. § 12.48. Importation prohibited; exceptions to prohibition of importation; procedure](12.48.md) · 380 words
+- [19 C.F.R. § 12.50. Consumer products and industrial equipment subject to energy conservation or labeling standards](12.50.md) · 728 words
+- [19 C.F.R. § 12.60. Importation prohibited](12.60.md) · 89 words
+- [19 C.F.R. § 12.61. Fur-seal or sea-otter skins permitted entry](12.61.md) · 138 words
+- [19 C.F.R. § 12.62. Enforcement; duties of Customs officers](12.62.md) · 203 words
+- [19 C.F.R. § 12.63. Seal-skin or sea-otter-skin waste](12.63.md) · 33 words
+- [19 C.F.R. § 12.73. Importation of motor vehicles and motor vehicle engines](12.73.md) · 2,203 words
+- [19 C.F.R. § 12.74. Importation of nonroad and stationary engines, vehicles, and equipment](12.74.md) · 974 words
+- [19 C.F.R. § 12.80. Federal motor vehicle safety standards](12.80.md) · 1,748 words
+- [19 C.F.R. § 12.85. Coast Guard boat and associated equipment safety standards](12.85.md) · 2,043 words
+- [19 C.F.R. § 12.90. Definitions](12.90.md) · 49 words
+- [19 C.F.R. § 12.91. Electronic products offered for importation under the Act](12.91.md) · 1,122 words
+- [19 C.F.R. § 12.95. Definitions](12.95.md) · 325 words
+- [19 C.F.R. § 12.96. Imports unrestricted under the Act](12.96.md) · 163 words
+- [19 C.F.R. § 12.97. Importations contrary to law](12.97.md) · 25 words
+- [19 C.F.R. § 12.98. Importations permitted by statutory exceptions](12.98.md) · 93 words
+- [19 C.F.R. § 12.99. Procedures for permitted entry](12.99.md) · 489 words
+- [19 C.F.R. § 12.100. Importations in good faith; common or contract carriage](12.100.md) · 137 words
+- [19 C.F.R. § 12.101. Seizure of prohibited switchblade knives](12.101.md) · 83 words
+- [19 C.F.R. § 12.102. Forfeiture](12.102.md) · 83 words
+- [19 C.F.R. § 12.103. Report to the U.S. Attorney](12.103.md) · 66 words
+- [19 C.F.R. § 12.104. Definitions](12.104.md) · 726 words
+- [19 C.F.R. § 12.104a. Importations prohibited](12.104a.md) · 141 words
+- [19 C.F.R. § 12.104b. State Parties to the Convention](12.104b.md) · 1,276 words
+- [19 C.F.R. § 12.104c. Importations permitted](12.104c.md) · 628 words
+- [19 C.F.R. § 12.104d. Detention of articles; time in which to comply](12.104d.md) · 119 words
+- [19 C.F.R. § 12.104e. Seizure and forfeiture](12.104e.md) · 417 words
+- [19 C.F.R. § 12.104f. Temporary disposition of materials and articles](12.104f.md) · 96 words
+- [19 C.F.R. § 12.104g. Specific items or categories designated by agreements or emergency actions](12.104g.md) · 1,703 words
+- [19 C.F.R. § 12.104h. Exempt materials and articles](12.104h.md) · 462 words
+- [19 C.F.R. § 12.104i. Enforcement](12.104i.md) · 61 words
+- [19 C.F.R. § 12.104j. Emergency protection for Iraqi cultural antiquities](12.104j.md) · 138 words
+- [19 C.F.R. § 12.104k. Emergency protection for Syrian cultural antiquities](12.104k.md) · 135 words
+- [19 C.F.R. § 12.105. Definitions](12.105.md) · 209 words
+- [19 C.F.R. § 12.106. Importation prohibited](12.106.md) · 43 words
+- [19 C.F.R. § 12.107. Importations permitted](12.107.md) · 130 words
+- [19 C.F.R. § 12.108. Detention of articles; time in which to comply](12.108.md) · 102 words
+- [19 C.F.R. § 12.109. Seizure and forfeiture](12.109.md) · 195 words
+- [19 C.F.R. § 12.110. Definitions](12.110.md) · 53 words
+- [19 C.F.R. § 12.111. Registration](12.111.md) · 62 words
+- [19 C.F.R. § 12.112. Notice of arrival of pesticides and devices](12.112.md) · 184 words
+- [19 C.F.R. § 12.113. Arrival and entry of shipment of pesticides and devices](12.113.md) · 326 words
+- [19 C.F.R. § 12.114. Release or refusal of delivery](12.114.md) · 76 words
+- [19 C.F.R. § 12.115. Release under bond of shipment detained for examination](12.115.md) · 162 words
+- [19 C.F.R. § 12.116. Samples](12.116.md) · 77 words
+- [19 C.F.R. § 12.117. Procedure after examination](12.117.md) · 318 words
+- [19 C.F.R. § 12.118. Toxic Substances Control Act](12.118.md) · 65 words
+- [19 C.F.R. § 12.119. Scope](12.119.md) · 54 words
+- [19 C.F.R. § 12.120. Definitions](12.120.md) · 406 words
+- [19 C.F.R. § 12.121. Reporting requirements](12.121.md) · 383 words
+- [19 C.F.R. § 12.122. Detention of certain shipments](12.122.md) · 270 words
+- [19 C.F.R. § 12.123. Procedure after detention](12.123.md) · 380 words
+- [19 C.F.R. § 12.124. Time limitations and extensions](12.124.md) · 136 words
+- [19 C.F.R. § 12.125. Notice of exportation](12.125.md) · 127 words
+- [19 C.F.R. § 12.126. Notice of abandonment](12.126.md) · 72 words
+- [19 C.F.R. § 12.127. Decision to store or dispose](12.127.md) · 80 words
+- [19 C.F.R. § 12.140. Entry of softwood lumber products from Canada](12.140.md) · 943 words
+- [19 C.F.R. § 12.142. Entry of softwood lumber and softwood lumber products from any country into the United States](12.142.md) · 1,645 words
+- [19 C.F.R. § 12.145. Entry or admission of certain steel products](12.145.md) · 96 words
+- [19 C.F.R. § 12.150. Merchandise prohibited by economic sanctions; detention; seizure or other disposition; blocked property](12.150.md) · 289 words
+- [19 C.F.R. § 12.152. Prohibitions and conditions on the importation and exportation of rough diamonds](12.152.md) · 638 words

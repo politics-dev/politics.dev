@@ -1,0 +1,362 @@
+# 40 C.F.R. Part 81. Designation of Areas for Air Quality Planning Purposes
+
+[Title 40. Protection of Environment](../README.md). Code id: `us/cfr/40`. 344 sections, 520,618 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 81. Designation of Areas for Air Quality Planning Purposes, Subpart A. Meaning of Terms
+
+- [40 C.F.R. § 81.1. Definitions](81.1.md) · 163 words
+
+## Part 81. Designation of Areas for Air Quality Planning Purposes, Subpart B. Designation of Air Quality Control Regions
+
+- [40 C.F.R. § 81.11. Scope](81.11.md) · 45 words
+- [40 C.F.R. § 81.12. National Capital Interstate Air Quality Control Region (District of Columbia, Maryland, and Virginia)](81.12.md) · 110 words
+- [40 C.F.R. § 81.13. New Jersey-New York-Connecticut Interstate Air Quality Control Region](81.13.md) · 159 words
+- [40 C.F.R. § 81.14. Metropolitan Chicago Interstate Air Quality Control Region](81.14.md) · 92 words
+- [40 C.F.R. § 81.15. Metropolitan Philadelphia Interstate Air Quality Control Region (Pennsylvania-New Jersey-Delaware)](81.15.md) · 93 words
+- [40 C.F.R. § 81.16. Metropolitan Denver Intrastate Air Quality Control Region](81.16.md) · 161 words
+- [40 C.F.R. § 81.17. Metropolitan Los Angeles Air Quality Control Region](81.17.md) · 1,169 words
+- [40 C.F.R. § 81.18. Metropolitan St. Louis Interstate Air Quality Control Region](81.18.md) · 98 words
+- [40 C.F.R. § 81.19. Metropolitan Boston Intrastate Air Quality Control Region](81.19.md) · 166 words
+- [40 C.F.R. § 81.20. Metropolitan Cincinnati Interstate Air Quality Control Region](81.20.md) · 99 words
+- [40 C.F.R. § 81.21. San Francisco Bay Area Intrastate Air Quality Control Region](81.21.md) · 575 words
+- [40 C.F.R. § 81.22. Greater Metropolitan Cleveland Intrastate Air Quality Control Region](81.22.md) · 78 words
+- [40 C.F.R. § 81.23. Southwest Pennsylvania Intrastate Air Quality Control Region](81.23.md) · 81 words
+- [40 C.F.R. § 81.24. Niagara Frontier Intrastate Air Quality Control Region](81.24.md) · 67 words
+- [40 C.F.R. § 81.25. Metropolitan Kansas City Interstate Air Quality Control Region](81.25.md) · 85 words
+- [40 C.F.R. § 81.26. Hartford-New Haven-Springfield Interstate Air Quality Control Region](81.26.md) · 206 words
+- [40 C.F.R. § 81.27. Minneapolis-St. Paul Intrastate Air Quality Control Region](81.27.md) · 75 words
+- [40 C.F.R. § 81.28. Metropolitan Baltimore Intrastate Air Quality Control Region](81.28.md) · 74 words
+- [40 C.F.R. § 81.29. Metropolitan Indianapolis Intrastate Air Quality Control Region](81.29.md) · 76 words
+- [40 C.F.R. § 81.30. Southeastern Wisconsin Intrastate Air Quality Control Region](81.30.md) · 87 words
+- [40 C.F.R. § 81.31. Metropolitan Providence Interstate Air Quality Control Region](81.31.md) · 134 words
+- [40 C.F.R. § 81.32. Puget Sound Intrastate Air Quality Control Region](81.32.md) · 69 words
+- [40 C.F.R. § 81.33. Steubenville-Weirton-Wheeling Interstate Air Quality Control Region](81.33.md) · 83 words
+- [40 C.F.R. § 81.34. Metropolitan Dayton Intrastate Air Quality Control Region](81.34.md) · 72 words
+- [40 C.F.R. § 81.35. Louisville Interstate Air Quality Control Region](81.35.md) · 71 words
+- [40 C.F.R. § 81.36. Maricopa Intrastate Air Quality Control Region](81.36.md) · 77 words
+- [40 C.F.R. § 81.37. Metropolitan Detroit-Port Huron Intrastate Air Quality Control Region](81.37.md) · 71 words
+- [40 C.F.R. § 81.38. Metropolitan Houston-Galveston Intrastate Air Quality Control Region](81.38.md) · 92 words
+- [40 C.F.R. § 81.39. Metropolitan Dallas-Fort Worth Intrastate Air Quality Control Region](81.39.md) · 105 words
+- [40 C.F.R. § 81.40. Metropolitan San Antonio Intrastate Air Quality Control Region](81.40.md) · 110 words
+- [40 C.F.R. § 81.41. Metropolitan Birmingham Intrastate Air Quality Control Region](81.41.md) · 94 words
+- [40 C.F.R. § 81.42. Chattanooga Interstate Air Quality Control Region](81.42.md) · 103 words
+- [40 C.F.R. § 81.43. Metropolitan Toledo Interstate Air Quality Control Region](81.43.md) · 72 words
+- [40 C.F.R. § 81.44. Metropolitan Memphis Interstate Air Quality Control Region](81.44.md) · 78 words
+- [40 C.F.R. § 81.45. Metropolitan Atlanta Intrastate Air Quality Control Region](81.45.md) · 104 words
+- [40 C.F.R. § 81.46. U.S. Virgin Islands Air Quality Control Region](81.46.md) · 60 words
+- [40 C.F.R. § 81.47. Central Oklahoma Intrastate Air Quality Control Region](81.47.md) · 90 words
+- [40 C.F.R. § 81.48. Champlain Valley Interstate Air Quality Control Region](81.48.md) · 98 words
+- [40 C.F.R. § 81.49. Southeast Florida Intrastate Air Quality Control Region](81.49.md) · 82 words
+- [40 C.F.R. § 81.50. Metropolitan Omaha-Council Bluffs Interstate Air Quality Control Region](81.50.md) · 73 words
+- [40 C.F.R. § 81.51. Portland Interstate Air Quality Control Region](81.51.md) · 129 words
+- [40 C.F.R. § 81.52. Wasatch Front Intrastate Air Quality Control Region](81.52.md) · 72 words
+- [40 C.F.R. § 81.53. Southern Louisiana-Southeast Texas Interstate Air Quality Control Region](81.53.md) · 191 words
+- [40 C.F.R. § 81.54. Cook Inlet Intrastate Air Quality Control Region](81.54.md) · 70 words
+- [40 C.F.R. § 81.55. Northeast Pennsylvania-Upper Delaware Valley Interstate Air Quality Control Region](81.55.md) · 109 words
+- [40 C.F.R. § 81.57. Eastern Tennessee-Southwestern Virginia Interstate Air Quality Control Region](81.57.md) · 168 words
+- [40 C.F.R. § 81.58. Columbus (Georgia)-Phenix City (Alabama) Interstate Air Quality Control Region](81.58.md) · 117 words
+- [40 C.F.R. § 81.59. Cumberland-Keyser Interstate Air Quality Control Region](81.59.md) · 93 words
+- [40 C.F.R. § 81.60. Duluth (Minnesota)-Superior (Wisconsin) Interstate Air Quality Control Region](81.60.md) · 105 words
+- [40 C.F.R. § 81.61. Evansville (Indiana)-Owensboro-Henderson (Kentucky) Interstate Air Quality Control Region](81.61.md) · 96 words
+- [40 C.F.R. § 81.62. Northeast Mississippi Intrastate Air Quality Control Region](81.62.md) · 137 words
+- [40 C.F.R. § 81.63. Metropolitan Fort Smith Interstate Air Quality Control Region](81.63.md) · 88 words
+- [40 C.F.R. § 81.64. Huntington (West Virginia)-Ashland (Kentucky)-Portsmouth-Ironton (Ohio) Interstate Air Quality Control Region](81.64.md) · 123 words
+- [40 C.F.R. § 81.65. Joplin (Missouri)-Northeast Oklahoma Interstate Air Quality Control Region](81.65.md) · 45 words
+- [40 C.F.R. § 81.66. Southeast Minnesota-La Crosse (Wisconsin) Interstate Air Quality Control Region](81.66.md) · 148 words
+- [40 C.F.R. § 81.67. Lake Michigan Intrastate Air Quality Control Region](81.67.md) · 113 words
+- [40 C.F.R. § 81.68. Mobile (Alabama)-Pensacola-Panama City (Florida)-Southern Mississippi Interstate Air Quality Control Region](81.68.md) · 193 words
+- [40 C.F.R. § 81.69. Paducah (Kentucky)-Cairo (Illinois) Interstate Air Quality Control Region](81.69.md) · 115 words
+- [40 C.F.R. § 81.70. Parkersburg (West Virginia)-Marietta (Ohio) Interstate Air Quality Control Region](81.70.md) · 86 words
+- [40 C.F.R. § 81.71. Rockford (Illinois)-Janesville-Beloit (Wisconsin) Interstate Air Quality Control Region](81.71.md) · 79 words
+- [40 C.F.R. § 81.72. Tennessee River Valley (Alabama)-Cumberland Mountains (Tennessee) Interstate Air Quality Control Region](81.72.md) · 144 words
+- [40 C.F.R. § 81.73. South Bend-Elkhart (Indiana)-Benton Harbor (Michigan) Interstate Air Quality Control Region](81.73.md) · 87 words
+- [40 C.F.R. § 81.74. Northwest Pennsylvania-Youngstown Interstate Air Quality Control Region](81.74.md) · 103 words
+- [40 C.F.R. § 81.75. Metropolitan Charlotte Interstate Air Quality Control Region](81.75.md) · 95 words
+- [40 C.F.R. § 81.76. State of Hawaii Air Quality Control Region](81.76.md) · 54 words
+- [40 C.F.R. § 81.77. Puerto Rico Air Quality Control Region](81.77.md) · 73 words
+- [40 C.F.R. § 81.78. Metropolitan Portland Intrastate Air Quality Control Region](81.78.md) · 69 words
+- [40 C.F.R. § 81.79. Northeastern Oklahoma Intrastate Air Quality Control Region](81.79.md) · 102 words
+- [40 C.F.R. § 81.80. Las Vegas Intrastate Air Quality Control Region](81.80.md) · 67 words
+- [40 C.F.R. § 81.81. Merrimack Valley-Southern New Hampshire Interstate Air Quality Control Region](81.81.md) · 120 words
+- [40 C.F.R. § 81.82. El Paso-Las Cruces-Alamogordo Interstate Air Quality Control Region](81.82.md) · 95 words
+- [40 C.F.R. § 81.83. Albuquerque-Mid Rio Grande Intrastate Air Quality Control Region](81.83.md) · 166 words
+- [40 C.F.R. § 81.84. Metropolitan Fargo-Moorhead Interstate Air Quality Control Region](81.84.md) · 72 words
+- [40 C.F.R. § 81.85. Metropolitan Sioux Falls Interstate Air Quality Control Region](81.85.md) · 151 words
+- [40 C.F.R. § 81.86. Metropolitan Sioux City Interstate Air Quality Control Region](81.86.md) · 84 words
+- [40 C.F.R. § 81.87. Metropolitan Boise Intrastate Air Quality Control Region](81.87.md) · 65 words
+- [40 C.F.R. § 81.88. Billings Intrastate Air Quality Control Region](81.88.md) · 179 words
+- [40 C.F.R. § 81.89. Metropolitan Cheyenne Intrastate Air Quality Control Region](81.89.md) · 69 words
+- [40 C.F.R. § 81.90. Androscoggin Valley Interstate Air Quality Control Region](81.90.md) · 279 words
+- [40 C.F.R. § 81.91. Jacksonville (Florida)-Brunswick (Georgia) Interstate Air Quality Control Region](81.91.md) · 149 words
+- [40 C.F.R. § 81.92. Monroe (Louisiana)—El Dorado (Arkansas) Interstate Air Quality Control Region](81.92.md) · 110 words
+- [40 C.F.R. § 81.93. Hampton Roads Intrastate Air Quality Control Region](81.93.md) · 80 words
+- [40 C.F.R. § 81.94. Shreveport-Texarkana-Tyler Interstate Air Quality Control Region](81.94.md) · 172 words
+- [40 C.F.R. § 81.95. Central Florida Intrastate Air Quality Control Region](81.95.md) · 72 words
+- [40 C.F.R. § 81.96. West Central Florida Intrastate Air Quality Control Region](81.96.md) · 81 words
+- [40 C.F.R. § 81.97. Southwest Florida Intrastate Air Quality Control Region](81.97.md) · 77 words
+- [40 C.F.R. § 81.98. Burlington-Keokuk Interstate Air Quality Control Region](81.98.md) · 191 words
+- [40 C.F.R. § 81.99. New Mexico Southern Border Intrastate Air Quality Control Region](81.99.md) · 87 words
+- [40 C.F.R. § 81.100. Eastern Washington-Northern Idaho Interstate Air Quality Control Region](81.100.md) · 93 words
+- [40 C.F.R. § 81.101. Metropolitan Dubuque Interstate Air Quality Control Region](81.101.md) · 82 words
+- [40 C.F.R. § 81.102. Metropolitan Quad Cities Interstate Air Quality Control Region](81.102.md) · 86 words
+- [40 C.F.R. § 81.104. Central Pennsylvania Intrastate Air Quality Control Region](81.104.md) · 92 words
+- [40 C.F.R. § 81.105. South Central Pennsylvania Intrastate Air Quality Control Region](81.105.md) · 77 words
+- [40 C.F.R. § 81.106. Greenville-Spartanburg Intrastate Air Quality Control Region](81.106.md) · 74 words
+- [40 C.F.R. § 81.107. Greenwood Intrastate Air Quality Control Region](81.107.md) · 74 words
+- [40 C.F.R. § 81.108. Columbia Intrastate Air Quality Control Region](81.108.md) · 70 words
+- [40 C.F.R. § 81.109. Florence Intrastate Air Quality Control Region](81.109.md) · 74 words
+- [40 C.F.R. § 81.110. Camden-Sumter Intrastate Air Quality Control Region](81.110.md) · 70 words
+- [40 C.F.R. § 81.111. Georgetown Intrastate Air Quality Control Region](81.111.md) · 68 words
+- [40 C.F.R. § 81.112. Charleston Intrastate Air Quality Control Region](81.112.md) · 148 words
+- [40 C.F.R. § 81.113. Savannah (Georgia)-Beaufort (South Carolina) Interstate Air Quality Control Region](81.113.md) · 96 words
+- [40 C.F.R. § 81.114. Augusta (Georgia)-Aiken (South Carolina) Interstate Air Quality Control Region](81.114.md) · 141 words
+- [40 C.F.R. § 81.115. Northwest Nevada Intrastate Air Quality Control Region](81.115.md) · 70 words
+- [40 C.F.R. § 81.116. Northern Missouri Intrastate Air Quality Control Region](81.116.md) · 149 words
+- [40 C.F.R. § 81.117. Southeast Missouri Intrastate Air Quality Control Region](81.117.md) · 112 words
+- [40 C.F.R. § 81.118. Southwest Missouri Intrastate Air Quality Control Region](81.118.md) · 133 words
+- [40 C.F.R. § 81.119. Western Tennessee Intrastate Air Quality Control Region](81.119.md) · 100 words
+- [40 C.F.R. § 81.120. Middle Tennessee Intrastate Air Quality Control Region](81.120.md) · 120 words
+- [40 C.F.R. § 81.121. Four Corners Interstate Air Quality Control Region](81.121.md) · 196 words
+- [40 C.F.R. § 81.122. Mississippi Delta Intrastate Air Quality Control Region](81.122.md) · 84 words
+- [40 C.F.R. § 81.123. Southeastern Oklahoma Intrastate Air Quality Control Region](81.123.md) · 98 words
+- [40 C.F.R. § 81.124. North Central Oklahoma Intrastate Air Quality Control Region](81.124.md) · 71 words
+- [40 C.F.R. § 81.125. Southwestern Oklahoma Intrastate Air Quality Control Region](81.125.md) · 84 words
+- [40 C.F.R. § 81.126. Northwestern Oklahoma Intrastate Air Quality Control Region](81.126.md) · 87 words
+- [40 C.F.R. § 81.127. Central New York Intrastate Air Quality Control Region](81.127.md) · 80 words
+- [40 C.F.R. § 81.128. Genesee-Finger Lakes Intrastate Air Quality Control Region](81.128.md) · 81 words
+- [40 C.F.R. § 81.129. Hudson Valley Intrastate Air Quality Control Region](81.129.md) · 89 words
+- [40 C.F.R. § 81.130. Southern Tier East Intrastate Air Quality Control Region](81.130.md) · 76 words
+- [40 C.F.R. § 81.131. Southern Tier West Intrastate Air Quality Control Region](81.131.md) · 78 words
+- [40 C.F.R. § 81.132. Abilene-Wichita Falls Intrastate Air Quality Control Region](81.132.md) · 121 words
+- [40 C.F.R. § 81.133. Amarillo-Lubbock Intrastate Air Quality Control Region](81.133.md) · 143 words
+- [40 C.F.R. § 81.134. Austin-Waco Intrastate Air Quality Control Region](81.134.md) · 121 words
+- [40 C.F.R. § 81.135. Brownsville-Laredo Intrastate Air Quality Control Region](81.135.md) · 75 words
+- [40 C.F.R. § 81.136. Corpus Christi-Victoria Intrastate Air Quality Control Region](81.136.md) · 103 words
+- [40 C.F.R. § 81.137. Midland-Odessa-San Angelo Intrastate Air Quality Control Region](81.137.md) · 122 words
+- [40 C.F.R. § 81.138. Central Arkansas Intrastate Air Quality Control Region](81.138.md) · 99 words
+- [40 C.F.R. § 81.139. Northeast Arkansas Intrastate Air Quality Control Region](81.139.md) · 99 words
+- [40 C.F.R. § 81.140. Northwest Arkansas Intrastate Air Quality Control Region](81.140.md) · 99 words
+- [40 C.F.R. § 81.141. Berkshire Intrastate Air Quality Control Region](81.141.md) · 62 words
+- [40 C.F.R. § 81.142. Central Massachusetts Intrastate Air Quality Control Region](81.142.md) · 125 words
+- [40 C.F.R. § 81.143. Central Virginia Intrastate Air Quality Control Region](81.143.md) · 91 words
+- [40 C.F.R. § 81.144. Northeastern Virginia Intrastate Air Quality Control Region](81.144.md) · 94 words
+- [40 C.F.R. § 81.145. State Capital Intrastate Air Quality Control Region](81.145.md) · 82 words
+- [40 C.F.R. § 81.146. Valley of Virginia Intrastate Air Quality Control Region](81.146.md) · 99 words
+- [40 C.F.R. § 81.147. Eastern Mountain Intrastate Air Quality Control Region](81.147.md) · 93 words
+- [40 C.F.R. § 81.148. Eastern Piedmont Intrastate Air Quality Control Region](81.148.md) · 95 words
+- [40 C.F.R. § 81.149. Northern Coastal Plain Intrastate Air Quality Control Region](81.149.md) · 94 words
+- [40 C.F.R. § 81.150. Northern Piedmont Intrastate Air Quality Control Region](81.150.md) · 85 words
+- [40 C.F.R. § 81.151. Sandhills Intrastate Air Quality Control Region](81.151.md) · 84 words
+- [40 C.F.R. § 81.152. Southern Coastal Plain Intrastate Air Quality Control Region](81.152.md) · 91 words
+- [40 C.F.R. § 81.153. Western Mountain Intrastate Air Quality Control Region](81.153.md) · 85 words
+- [40 C.F.R. § 81.154. Eastern Shore Intrastate Air Quality Control Region](81.154.md) · 80 words
+- [40 C.F.R. § 81.155. Central Maryland Intrastate Air Quality Control Region](81.155.md) · 62 words
+- [40 C.F.R. § 81.156. Southern Maryland Intrastate Air Quality Control Region](81.156.md) · 67 words
+- [40 C.F.R. § 81.157. North Central Wisconsin Intrastate Air Quality Control Region](81.157.md) · 83 words
+- [40 C.F.R. § 81.158. Southern Wisconsin Intrastate Air Quality Control Region](81.158.md) · 78 words
+- [40 C.F.R. § 81.159. Great Basin Valley Intrastate Air Quality Control Region](81.159.md) · 68 words
+- [40 C.F.R. § 81.160. North Central Coast Intrastate Air Quality Control Region](81.160.md) · 70 words
+- [40 C.F.R. § 81.161. North Coast Intrastate Air Quality Control Region](81.161.md) · 389 words
+- [40 C.F.R. § 81.162. Northeast Plateau Intrastate Air Quality Control Region](81.162.md) · 252 words
+- [40 C.F.R. § 81.163. Sacramento Valley Intrastate Air Quality Control Region](81.163.md) · 422 words
+- [40 C.F.R. § 81.164. San Diego Intrastate Air Quality Control Region](81.164.md) · 64 words
+- [40 C.F.R. § 81.165. San Joaquin Valley Intrastate Air Quality Control Region](81.165.md) · 259 words
+- [40 C.F.R. § 81.166. South Central Coast Intrastate Air Quality Control Region](81.166.md) · 422 words
+- [40 C.F.R. § 81.167. Southeast Desert Intrastate Air Quality Control Region](81.167.md) · 900 words
+- [40 C.F.R. § 81.168. Great Falls Intrastate Air Quality Control Region](81.168.md) · 79 words
+- [40 C.F.R. § 81.169. Helena Intrastate Air Quality Control Region](81.169.md) · 88 words
+- [40 C.F.R. § 81.170. Miles City Intrastate Air Quality Control Region](81.170.md) · 96 words
+- [40 C.F.R. § 81.171. Missoula Intrastate Air Quality Control Region](81.171.md) · 74 words
+- [40 C.F.R. § 81.172. Comanche Intrastate Air Quality Control Region](81.172.md) · 81 words
+- [40 C.F.R. § 81.173. Grand Mesa Intrastate Air Quality Control Region](81.173.md) · 84 words
+- [40 C.F.R. § 81.174. Pawnee Intrastate Air Quality Control Region](81.174.md) · 76 words
+- [40 C.F.R. § 81.175. San Isabel Intrastate Air Quality Control Region](81.175.md) · 83 words
+- [40 C.F.R. § 81.176. San Luis Intrastate Air Quality Control Region](81.176.md) · 74 words
+- [40 C.F.R. § 81.177. Yampa Intrastate Air Quality Control Region](81.177.md) · 71 words
+- [40 C.F.R. § 81.178. Southern Delaware Intrastate Air Quality Control Region](81.178.md) · 65 words
+- [40 C.F.R. § 81.179. Aroostook Intrastate Air Quality Control Region](81.179.md) · 113 words
+- [40 C.F.R. § 81.181. Down East Intrastate Air Quality Control Region](81.181.md) · 245 words
+- [40 C.F.R. § 81.182. Northwest Maine Intrastate Air Quality Control Region](81.182.md) · 517 words
+- [40 C.F.R. § 81.183. Eastern Connecticut Intrastate Air Quality Control Region](81.183.md) · 118 words
+- [40 C.F.R. § 81.184. Northwestern Connecticut Intrastate Air Quality Control Region](81.184.md) · 83 words
+- [40 C.F.R. § 81.185. Northern Washington Intrastate Air Quality Control Region](81.185.md) · 73 words
+- [40 C.F.R. § 81.187. Olympic-Northwest Washington Intrastate Air Quality Control Region](81.187.md) · 82 words
+- [40 C.F.R. § 81.189. South Central Washington Intrastate Air Quality Control Region](81.189.md) · 74 words
+- [40 C.F.R. § 81.190. Eastern Idaho Intrastate Air Quality Control Region](81.190.md) · 89 words
+- [40 C.F.R. § 81.191. Appalachian Intrastate Air Quality Control Region](81.191.md) · 102 words
+- [40 C.F.R. § 81.192. Bluegrass Intrastate Air Quality Control Region](81.192.md) · 94 words
+- [40 C.F.R. § 81.193. North Central Kentucky Intrastate Air Quality Control Region](81.193.md) · 89 words
+- [40 C.F.R. § 81.194. South Central Kentucky Intrastate Air Quality Control Region](81.194.md) · 101 words
+- [40 C.F.R. § 81.195. Central Michigan Intrastate Air Quality Control Region](81.195.md) · 118 words
+- [40 C.F.R. § 81.196. South Central Michigan Intrastate Air Quality Control Region](81.196.md) · 88 words
+- [40 C.F.R. § 81.197. Upper Michigan Intrastate Air Quality Control Region](81.197.md) · 128 words
+- [40 C.F.R. § 81.199. East Alabama Intrastate Air Quality Control Region](81.199.md) · 80 words
+- [40 C.F.R. § 81.200. Metropolitan Columbus Intrastate Air Quality Control Region](81.200.md) · 77 words
+- [40 C.F.R. § 81.201. Mansfield-Marion Intrastate Air Quality Control Region](81.201.md) · 78 words
+- [40 C.F.R. § 81.202. Northwest Ohio Intrastate Air Quality Control Region](81.202.md) · 92 words
+- [40 C.F.R. § 81.203. Sandusky Intrastate Air Quality Control Region](81.203.md) · 70 words
+- [40 C.F.R. § 81.204. Wilmington-Chillicothe-Logan Intrastate Air Quality Control Region](81.204.md) · 76 words
+- [40 C.F.R. § 81.205. Zanesville-Cambridge Intrastate Air Quality Control Region](81.205.md) · 74 words
+- [40 C.F.R. § 81.213. Casper Intrastate Air Quality Control Region](81.213.md) · 66 words
+- [40 C.F.R. § 81.214. Black Hills-Rapid City Intrastate Air Quality Control Region](81.214.md) · 91 words
+- [40 C.F.R. § 81.215. East Central Indiana Intrastate Air Quality Control Region](81.215.md) · 78 words
+- [40 C.F.R. § 81.216. Northeast Indiana Intrastate Air Quality Control Region](81.216.md) · 80 words
+- [40 C.F.R. § 81.217. Southern Indiana Intrastate Air Quality Control Region](81.217.md) · 107 words
+- [40 C.F.R. § 81.218. Wabash Valley Intrastate Air Quality Control Region](81.218.md) · 111 words
+- [40 C.F.R. § 81.219. Central Oregon Intrastate Air Quality Control Region](81.219.md) · 77 words
+- [40 C.F.R. § 81.220. Eastern Oregon Intrastate Air Quality Control Region](81.220.md) · 80 words
+- [40 C.F.R. § 81.221. Southwest Oregon Intrastate Air Quality Control Region](81.221.md) · 70 words
+- [40 C.F.R. § 81.226. Lincoln-Beatrice-Fairbury Intrastate Air Quality Control Region](81.226.md) · 69 words
+- [40 C.F.R. § 81.230. Allegheny Intrastate Air Quality Control Region](81.230.md) · 102 words
+- [40 C.F.R. § 81.231. Central West Virginia Intrastate Air Quality Control Region](81.231.md) · 86 words
+- [40 C.F.R. § 81.232. Eastern Panhandle Intrastate Air Quality Control Region](81.232.md) · 69 words
+- [40 C.F.R. § 81.233. Kanawha Valley Intrastate Air Quality Control Region](81.233.md) · 76 words
+- [40 C.F.R. § 81.234. North Central West Virginia Intrastate Air Quality Control Region](81.234.md) · 75 words
+- [40 C.F.R. § 81.235. Southern West Virginia Intrastate Air Quality Control Region](81.235.md) · 98 words
+- [40 C.F.R. § 81.236. Central Georgia Intrastate Air Quality Control Region](81.236.md) · 116 words
+- [40 C.F.R. § 81.237. Northeast Georgia Intrastate Air Quality Control Region](81.237.md) · 108 words
+- [40 C.F.R. § 81.238. Southwest Georgia Intrastate Air Quality Control Region](81.238.md) · 112 words
+- [40 C.F.R. § 81.239. Upper Rio Grande Valley Intrastate Air Quality Control Region](81.239.md) · 85 words
+- [40 C.F.R. § 81.240. Northeastern Plains Intrastate Air Quality Control Region](81.240.md) · 78 words
+- [40 C.F.R. § 81.241. Southwestern Mountains-Augustine Plains Intrastate Air Quality Control Region](81.241.md) · 173 words
+- [40 C.F.R. § 81.242. Pecos-Permian Basin Intrastate Air Quality Control Region](81.242.md) · 78 words
+- [40 C.F.R. § 81.243. Central Minnesota Intrastate Air Quality Control Region](81.243.md) · 79 words
+- [40 C.F.R. § 81.244. Northwest Minnesota Intrastate Air Quality Control Region](81.244.md) · 116 words
+- [40 C.F.R. § 81.245. Southwest Minnesota Intrastate Air Quality Control Region](81.245.md) · 100 words
+- [40 C.F.R. § 81.246. Northern Alaska Intrastate Air Quality Control Region](81.246.md) · 106 words
+- [40 C.F.R. § 81.247. South Central Alaska Intrastate Air Quality Control Region](81.247.md) · 111 words
+- [40 C.F.R. § 81.248. Southeastern Alaska Intrastate Air Quality Control Region](81.248.md) · 80 words
+- [40 C.F.R. § 81.249. Northwest Oregon Intrastate Air Quality Control Region](81.249.md) · 66 words
+- [40 C.F.R. § 81.250. North Central Kansas Intrastate Air Quality Control Region](81.250.md) · 93 words
+- [40 C.F.R. § 81.251. Northeast Kansas Intrastate Air Quality Control Region](81.251.md) · 88 words
+- [40 C.F.R. § 81.252. Northwest Kansas Intrastate Air Quality Control Region](81.252.md) · 102 words
+- [40 C.F.R. § 81.253. South Central Kansas Intrastate Air Quality Control Region](81.253.md) · 81 words
+- [40 C.F.R. § 81.254. Southeast Kansas Intrastate Air Quality Control Region](81.254.md) · 92 words
+- [40 C.F.R. § 81.255. Southwest Kansas Intrastate Air Quality Control Region](81.255.md) · 110 words
+- [40 C.F.R. § 81.256. Northeast Iowa Intrastate Air Quality Control Region](81.256.md) · 85 words
+- [40 C.F.R. § 81.257. North Central Iowa Intrastate Air Quality Control Region](81.257.md) · 92 words
+- [40 C.F.R. § 81.258. Northwest Iowa Intrastate Air Quality Control Region](81.258.md) · 86 words
+- [40 C.F.R. § 81.259. Southwest Iowa Intrastate Air Quality Control Region](81.259.md) · 96 words
+- [40 C.F.R. § 81.260. South Central Iowa Intrastate Air Quality Control Region](81.260.md) · 97 words
+- [40 C.F.R. § 81.261. Southeast Iowa Intrastate Air Quality Control Region](81.261.md) · 159 words
+- [40 C.F.R. § 81.262. North Central Illinois Intrastate Air Quality Control Region](81.262.md) · 74 words
+- [40 C.F.R. § 81.263. East Central Illinois Intrastate Air Quality Control Region](81.263.md) · 92 words
+- [40 C.F.R. § 81.264. West Central Illinois Intrastate Air Quality Control Region](81.264.md) · 95 words
+- [40 C.F.R. § 81.265. Southeast Illinois Intrastate Air Quality Control Region](81.265.md) · 102 words
+- [40 C.F.R. § 81.266. Alabama and Tombigbee Rivers Intrastate Air Quality Control Region](81.266.md) · 81 words
+- [40 C.F.R. § 81.267. Southeast Alabama Intrastate Air Quality Control Region](81.267.md) · 74 words
+- [40 C.F.R. § 81.268. Mohave-Yuma Intrastate Air Quality Control Region](81.268.md) · 72 words
+- [40 C.F.R. § 81.269. Pima Intrastate Air Quality Control Region](81.269.md) · 62 words
+- [40 C.F.R. § 81.270. Northern Arizona Intrastate Air Quality Control Region](81.270.md) · 68 words
+- [40 C.F.R. § 81.271. Central Arizona Intrastate Air Quality Control Region](81.271.md) · 64 words
+- [40 C.F.R. § 81.272. Southeast Arizona Intrastate Air Quality Control Region](81.272.md) · 69 words
+- [40 C.F.R. § 81.273. Lake County Intrastate Air Quality Control Region](81.273.md) · 62 words
+- [40 C.F.R. § 81.274. Mountain Counties Intrastate Air Quality Control Region](81.274.md) · 259 words
+- [40 C.F.R. § 81.275. Lake Tahoe Intrastate Air Quality Control Region](81.275.md) · 235 words
+- [40 C.F.R. § 81.276. Nevada Intrastate Air Quality Control Region](81.276.md) · 83 words
+
+## Part 81. Designation of Areas for Air Quality Planning Purposes, Subpart C. Section 107 Attainment Status Designations
+
+- [40 C.F.R. § 81.300. Scope](81.300.md) · 2,024 words
+- [40 C.F.R. § 81.301. Alabama](81.301.md) · 7,625 words
+- [40 C.F.R. § 81.302. Alaska](81.302.md) · 4,778 words
+- [40 C.F.R. § 81.303. Arizona](81.303.md) · 12,460 words
+- [40 C.F.R. § 81.304. Arkansas](81.304.md) · 8,734 words
+- [40 C.F.R. § 81.305. California](81.305.md) · 53,217 words
+- [40 C.F.R. § 81.306. Colorado](81.306.md) · 10,606 words
+- [40 C.F.R. § 81.307. Connecticut](81.307.md) · 2,549 words
+- [40 C.F.R. § 81.308. Delaware](81.308.md) · 1,564 words
+- [40 C.F.R. § 81.309. District of Columbia](81.309.md) · 1,326 words
+- [40 C.F.R. § 81.310. Florida](81.310.md) · 7,497 words
+- [40 C.F.R. § 81.311. Georgia](81.311.md) · 19,618 words
+- [40 C.F.R. § 81.312. Hawaii](81.312.md) · 1,533 words
+- [40 C.F.R. § 81.313. Idaho](81.313.md) · 5,897 words
+- [40 C.F.R. § 81.314. Illinois](81.314.md) · 14,225 words
+- [40 C.F.R. § 81.315. Indiana](81.315.md) · 11,381 words
+- [40 C.F.R. § 81.316. Iowa](81.316.md) · 10,902 words
+- [40 C.F.R. § 81.317. Kansas](81.317.md) · 13,449 words
+- [40 C.F.R. § 81.318. Kentucky](81.318.md) · 16,729 words
+- [40 C.F.R. § 81.319. Louisiana](81.319.md) · 7,923 words
+- [40 C.F.R. § 81.320. Maine](81.320.md) · 3,354 words
+- [40 C.F.R. § 81.321. Maryland](81.321.md) · 4,762 words
+- [40 C.F.R. § 81.322. Massachusetts](81.322.md) · 3,409 words
+- [40 C.F.R. § 81.323. Michigan](81.323.md) · 9,681 words
+- [40 C.F.R. § 81.324. Minnesota](81.324.md) · 11,457 words
+- [40 C.F.R. § 81.325. Mississippi](81.325.md) · 10,140 words
+- [40 C.F.R. § 81.326. Missouri](81.326.md) · 13,088 words
+- [40 C.F.R. § 81.327. Montana](81.327.md) · 8,213 words
+- [40 C.F.R. § 81.328. Nebraska](81.328.md) · 9,610 words
+- [40 C.F.R. § 81.329. Nevada](81.329.md) · 2,923 words
+- [40 C.F.R. § 81.330. New Hampshire](81.330.md) · 2,883 words
+- [40 C.F.R. § 81.331. New Jersey](81.331.md) · 3,705 words
+- [40 C.F.R. § 81.332. New Mexico](81.332.md) · 6,327 words
+- [40 C.F.R. § 81.333. New York](81.333.md) · 8,411 words
+- [40 C.F.R. § 81.334. North Carolina](81.334.md) · 13,955 words
+- [40 C.F.R. § 81.335. North Dakota](81.335.md) · 5,300 words
+- [40 C.F.R. § 81.336. Ohio](81.336.md) · 10,228 words
+- [40 C.F.R. § 81.337. Oklahoma](81.337.md) · 9,097 words
+- [40 C.F.R. § 81.338. Oregon](81.338.md) · 6,108 words
+- [40 C.F.R. § 81.339. Pennsylvania](81.339.md) · 11,129 words
+- [40 C.F.R. § 81.340. Rhode Island](81.340.md) · 1,559 words
+- [40 C.F.R. § 81.341. South Carolina](81.341.md) · 6,386 words
+- [40 C.F.R. § 81.342. South Dakota](81.342.md) · 6,542 words
+- [40 C.F.R. § 81.343. Tennessee](81.343.md) · 11,691 words
+- [40 C.F.R. § 81.344. Texas](81.344.md) · 26,917 words
+- [40 C.F.R. § 81.345. Utah](81.345.md) · 6,775 words
+- [40 C.F.R. § 81.346. Vermont](81.346.md) · 2,497 words
+- [40 C.F.R. § 81.347. Virginia](81.347.md) · 17,013 words
+- [40 C.F.R. § 81.348. Washington](81.348.md) · 7,784 words
+- [40 C.F.R. § 81.349. West Virginia](81.349.md) · 6,600 words
+- [40 C.F.R. § 81.350. Wisconsin](81.350.md) · 10,103 words
+- [40 C.F.R. § 81.351. Wyoming](81.351.md) · 4,804 words
+- [40 C.F.R. § 81.352. American Samoa](81.352.md) · 1,298 words
+- [40 C.F.R. § 81.353. Guam](81.353.md) · 1,202 words
+- [40 C.F.R. § 81.354. Northern Mariana Islands](81.354.md) · 1,267 words
+- [40 C.F.R. § 81.355. Puerto Rico](81.355.md) · 7,251 words
+- [40 C.F.R. § 81.356. Virgin Islands](81.356.md) · 1,267 words
+
+## Part 81. Designation of Areas for Air Quality Planning Purposes, Subpart D. Identification of Mandatory Class I Federal Areas Where Visibility Is an Important Value
+
+- [40 C.F.R. § 81.400. Scope](81.400.md) · 120 words
+- [40 C.F.R. § 81.401. Alabama](81.401.md) · 33 words
+- [40 C.F.R. § 81.402. Alaska](81.402.md) · 65 words
+- [40 C.F.R. § 81.403. Arizona](81.403.md) · 151 words
+- [40 C.F.R. § 81.404. Arkansas](81.404.md) · 45 words
+- [40 C.F.R. § 81.405. California](81.405.md) · 336 words
+- [40 C.F.R. § 81.406. Colorado](81.406.md) · 157 words
+- [40 C.F.R. § 81.407. Florida](81.407.md) · 54 words
+- [40 C.F.R. § 81.408. Georgia](81.408.md) · 54 words
+- [40 C.F.R. § 81.409. Hawaii](81.409.md) · 43 words
+- [40 C.F.R. § 81.410. Idaho](81.410.md) · 152 words
+- [40 C.F.R. § 81.411. Kentucky](81.411.md) · 34 words
+- [40 C.F.R. § 81.412. Louisiana](81.412.md) · 33 words
+- [40 C.F.R. § 81.413. Maine](81.413.md) · 60 words
+- [40 C.F.R. § 81.414. Michigan](81.414.md) · 44 words
+- [40 C.F.R. § 81.415. Minnesota](81.415.md) · 46 words
+- [40 C.F.R. § 81.416. Missouri](81.416.md) · 43 words
+- [40 C.F.R. § 81.417. Montana](81.417.md) · 207 words
+- [40 C.F.R. § 81.418. Nevada](81.418.md) · 33 words
+- [40 C.F.R. § 81.419. New Hampshire](81.419.md) · 46 words
+- [40 C.F.R. § 81.420. New Jersey](81.420.md) · 33 words
+- [40 C.F.R. § 81.421. New Mexico](81.421.md) · 121 words
+- [40 C.F.R. § 81.422. North Carolina](81.422.md) · 124 words
+- [40 C.F.R. § 81.423. North Dakota](81.423.md) · 44 words
+- [40 C.F.R. § 81.424. Oklahoma](81.424.md) · 34 words
+- [40 C.F.R. § 81.425. Oregon](81.425.md) · 175 words
+- [40 C.F.R. § 81.426. South Carolina](81.426.md) · 34 words
+- [40 C.F.R. § 81.427. South Dakota](81.427.md) · 44 words
+- [40 C.F.R. § 81.428. Tennessee](81.428.md) · 93 words
+- [40 C.F.R. § 81.429. Texas](81.429.md) · 45 words
+- [40 C.F.R. § 81.430. Utah](81.430.md) · 75 words
+- [40 C.F.R. § 81.431. Vermont](81.431.md) · 34 words
+- [40 C.F.R. § 81.432. Virgin Islands](81.432.md) · 34 words
+- [40 C.F.R. § 81.433. Virginia](81.433.md) · 45 words
+- [40 C.F.R. § 81.434. Washington](81.434.md) · 116 words
+- [40 C.F.R. § 81.435. West Virginia](81.435.md) · 45 words
+- [40 C.F.R. § 81.436. Wyoming](81.436.md) · 128 words
+- [40 C.F.R. § 81.437. New Brunswick, Canada](81.437.md) · 301 words
+
+## Part 81. Designation of Areas for Air Quality Planning Purposes, Subpart E. Identification of Interstate Transport Regions
+
+- [40 C.F.R. § 81.455. Scope](81.455.md) · 25 words
+- [40 C.F.R. § 81.457. Ozone Transport Region](81.457.md) · 393 words

@@ -1,0 +1,70 @@
+# 25 U.S.C. Chapter 12. Lease, Sale, or Surrender of Allotted or Unallotted Lands
+
+[Title 25. Indians](../README.md). Code id: `us/usc/25`. 64 sections in force, 13,339 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 12. Lease, Sale, or Surrender of Allotted or Unallotted Lands
+
+- [25 U.S.C. § 391. Continuance of restrictions on alienation in patent](391.md) · 67 words
+- [25 U.S.C. § 391a. Sale for town site; removal of restriction](391a.md) · 51 words
+- [25 U.S.C. § 392. Consent to or approval of alienation of allotments by Secretary of the Interior](392.md) · 178 words
+- [25 U.S.C. § 393. Leases of restricted allotments](393.md) · 66 words
+- [25 U.S.C. § 393a. Lands of Five Civilized Tribes](393a.md) · 119 words
+- [25 U.S.C. § 394. Leases of arid allotted lands](394.md) · 81 words
+- [25 U.S.C. § 395. Leases of allotted lands where allottee is in­capacitated](395.md) · 71 words
+- [25 U.S.C. § 396. Leases of allotted lands for mining purposes](396.md) · 199 words
+- [25 U.S.C. § 396a. Leases of unallotted lands for mining purposes; duration of leases](396a.md) · 87 words
+- [25 U.S.C. § 396b. Public auction of oil and gas leases; requirements](396b.md) · 221 words
+- [25 U.S.C. § 396c. Lessees of restricted lands to furnish bonds for performance](396c.md) · 117 words
+- [25 U.S.C. § 396d. Rules and regulations governing operations; limitations on oil or gas leases](396d.md) · 118 words
+- [25 U.S.C. § 396e. Officials authorized to approve leases](396e.md) · 36 words
+- [25 U.S.C. § 396f. Lands excepted from leasing provisions](396f.md) · 47 words
+- [25 U.S.C. § 396g. Subsurface storage of oil or gas](396g.md) · 233 words
+- [25 U.S.C. § 397. Leases of lands for grazing or mining](397.md) · 91 words
+- [25 U.S.C. § 398. Leases of unallotted lands for oil and gas mining purposes](398.md) · 210 words
+- [25 U.S.C. § 398a. Leases of unallotted lands for oil and gas mining purposes within Executive order Indian reservations](398a.md) · 49 words
+- [25 U.S.C. § 398b. Proceeds from rentals, royalties, and bonuses; disposition](398b.md) · 135 words
+- [25 U.S.C. § 398c. Taxes](398c.md) · 117 words
+- [25 U.S.C. § 398d. Changes in boundaries of Executive order reservations](398d.md) · 29 words
+- [25 U.S.C. § 398e. Applications for permits to prospect for oil and gas filed under other statutes; disposition](398e.md) · 613 words
+- [25 U.S.C. § 399. Leases of unallotted mineral lands withdrawn from entry under mining laws](399.md) · 1,717 words
+- [25 U.S.C. § 400. Leases for mining purposes of reserved and unallotted lands in Fort Peck and Blackfeet Indian Reservations](400.md) · 46 words
+- [25 U.S.C. § 400a. Lease for mining purposes of land reserved for agency or school; disposition of proceeds; royalty](400a.md) · 117 words
+- [25 U.S.C. § 401. Leases for mining purposes of unallotted lands in Kaw Reservation](401.md) · 170 words
+- [25 U.S.C. § 402. Leases of surplus lands](402.md) · 46 words
+- [25 U.S.C. § 402a. Lease of unallotted irrigable lands for farming purposes](402a.md) · 50 words
+- [25 U.S.C. § 403. Leases of lands held in trust](403.md) · 72 words
+- [25 U.S.C. § 403a. Lease of lands on Port Madison and Snohomish or Tulalip Indian Reservations in Washington](403a.md) · 100 words
+- [25 U.S.C. § 403a–1. Sale or partition by owners of interests in allotted lands in the Tulalip Reservation; termination of Federal title, trust, and restrictions](403a-1.md) · 164 words
+- [25 U.S.C. § 403a–2. Acquisition, management, and disposal of lands by Tulalip Tribe](403a-2.md) · 459 words
+- [25 U.S.C. § 403b. Lease of restricted lands in State of Washington](403b.md) · 102 words
+- [25 U.S.C. § 403c. Identity of lessor; period of lease](403c.md) · 147 words
+- [25 U.S.C. § 404. Sale on petition of allottee or heirs](404.md) · 315 words
+- [25 U.S.C. § 405. Sale of allotment of noncompetent Indian](405.md) · 139 words
+- [25 U.S.C. § 406. Sale of timber on lands held under trust](406.md) · 582 words
+- [25 U.S.C. § 407. Sale of timber on unallotted lands](407.md) · 104 words
+- [25 U.S.C. § 407d. Charges for special services to purchasers of timber](407d.md) · 96 words
+- [25 U.S.C. § 408. Surrender of allotments by relinquishment for benefit of children](408.md) · 110 words
+- [25 U.S.C. § 409. Sale of lands within reclamation projects](409.md) · 146 words
+- [25 U.S.C. § 409a. Sale of restricted lands; reinvestment in other restricted lands](409a.md) · 143 words
+- [25 U.S.C. § 410. Moneys from lease or sale of trust lands not liable for certain debts](410.md) · 63 words
+- [25 U.S.C. § 411. Interest on moneys from proceeds of sale](411.md) · 132 words
+- [25 U.S.C. § 412. Payment of taxes from share of allottee in tribal funds](412.md) · 163 words
+- [25 U.S.C. § 412a. Exemption from taxation of lands subject to restrictions against alienation; determination of homestead](412a.md) · 114 words
+- [25 U.S.C. § 413. Fees to cover cost of work performed for Indians](413.md) · 101 words
+- [25 U.S.C. § 414. Reservation of minerals in sale of Choctaw-Chickasaw lands](414.md) · 72 words
+- [25 U.S.C. § 415. Leases of restricted lands](415.md) · 3,351 words
+- [25 U.S.C. § 415a. Lease of lands of deceased Indians for benefit of heirs or devisees](415a.md) · 84 words
+- [25 U.S.C. § 415b. Advance payment of rent or other consideration](415b.md) · 36 words
+- [25 U.S.C. § 415c. Approval of leases](415c.md) · 44 words
+- [25 U.S.C. § 415d. Lease of restricted lands under other laws unaffected](415d.md) · 32 words
+- [25 U.S.C. § 416. Leases of trust or restricted lands on San Xavier and Salt River Pima-Maricopa Indian Reservations for public, religious, educational, recreational, residential, business, farming or grazing purposes](416.md) · 235 words
+- [25 U.S.C. § 416a. Lease provisions](416a.md) · 296 words
+- [25 U.S.C. § 416b. Development pursuant to lease](416b.md) · 211 words
+- [25 U.S.C. § 416c. Lease of lands of deceased Indians for benefit of heirs or devisees](416c.md) · 96 words
+- [25 U.S.C. § 416d. Advance payment of rent or other consideration](416d.md) · 36 words
+- [25 U.S.C. § 416e. Approval of leases](416e.md) · 44 words
+- [25 U.S.C. § 416f. Dedication of land for public purposes](416f.md) · 57 words
+- [25 U.S.C. § 416g. Contract for water, sewerage, law enforcement, or other public services](416g.md) · 55 words
+- [25 U.S.C. § 416h. Zoning, building, and sanitary regulations](416h.md) · 80 words
+- [25 U.S.C. § 416i. Restrictions](416i.md) · 228 words
+- [25 U.S.C. § 416j. Mission San Xavier del Bac](416j.md) · 49 words

@@ -1,0 +1,100 @@
+# 9 C.F.R. Part 354. Voluntary Inspection of Rabbits and Edible Products Thereof
+
+[Title 9. Animals and Animal Products](../README.md). Code id: `us/cfr/9`. 94 sections, 13,382 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 354. Voluntary Inspection of Rabbits and Edible Products Thereof
+
+- [9 C.F.R. § 354.1. Definitions](354.1.md) · 893 words
+- [9 C.F.R. § 354.2. Designation of official certificates, memoranda, marks, other identifications, and devices for purposes of the Agricultural Marketing Act](354.2.md) · 350 words
+- [9 C.F.R. § 354.3. Administration](354.3.md) · 117 words
+- [9 C.F.R. § 354.10. Inspection service](354.10.md) · 17 words
+- [9 C.F.R. § 354.12. Eligibility](354.12.md) · 56 words
+- [9 C.F.R. § 354.13. Supervision](354.13.md) · 46 words
+- [9 C.F.R. § 354.14. Authority to waive provisions of § 354.12](354.14.md) · 83 words
+- [9 C.F.R. § 354.20. Licensed or authorized inspectors](354.20.md) · 85 words
+- [9 C.F.R. § 354.21. Suspension of license; revocation](354.21.md) · 162 words
+- [9 C.F.R. § 354.22. Surrender of license](354.22.md) · 41 words
+- [9 C.F.R. § 354.23. Identification](354.23.md) · 28 words
+- [9 C.F.R. § 354.24. Financial interest of inspectors](354.24.md) · 14 words
+- [9 C.F.R. § 354.25. Political activity](354.25.md) · 106 words
+- [9 C.F.R. § 354.26. Schedule of operation of official plants](354.26.md) · 138 words
+- [9 C.F.R. § 354.30. Who may obtain inspection service](354.30.md) · 35 words
+- [9 C.F.R. § 354.31. How application for service may be made; conditions of resident service](354.31.md) · 200 words
+- [9 C.F.R. § 354.32. Filing of application](354.32.md) · 20 words
+- [9 C.F.R. § 354.33. Authority of applicant](354.33.md) · 20 words
+- [9 C.F.R. § 354.34. Application for inspection service in official plants; approval](354.34.md) · 1,057 words
+- [9 C.F.R. § 354.35. Rejection of application](354.35.md) · 292 words
+- [9 C.F.R. § 354.36. Withdrawal of application](354.36.md) · 36 words
+- [9 C.F.R. § 354.38. Suspension of plant approval](354.38.md) · 206 words
+- [9 C.F.R. § 354.45. Denial of service](354.45.md) · 271 words
+- [9 C.F.R. § 354.46. Misrepresentation; deceptive or fraudulent acts or practices](354.46.md) · 95 words
+- [9 C.F.R. § 354.47. Use of facsimile forms](354.47.md) · 34 words
+- [9 C.F.R. § 354.48. Willful violation of the regulations](354.48.md) · 12 words
+- [9 C.F.R. § 354.49. Interfering with an inspector or employee of Service](354.49.md) · 103 words
+- [9 C.F.R. § 354.51. Miscellaneous](354.51.md) · 24 words
+- [9 C.F.R. § 354.53. Other applicable regulations](354.53.md) · 26 words
+- [9 C.F.R. § 354.60. Approval of official identification](354.60.md) · 27 words
+- [9 C.F.R. § 354.62. Inspection mark with respect to product](354.62.md) · 18 words
+- [9 C.F.R. § 354.63. Marking inspected products](354.63.md) · 655 words
+- [9 C.F.R. § 354.64. Form of official identification](354.64.md) · 20 words
+- [9 C.F.R. § 354.65. Form of inspection mark](354.65.md) · 66 words
+- [9 C.F.R. § 354.70. Evidence of label approval](354.70.md) · 43 words
+- [9 C.F.R. § 354.71. Affixing of official identification](354.71.md) · 181 words
+- [9 C.F.R. § 354.72. Packaging](354.72.md) · 63 words
+- [9 C.F.R. § 354.73. Retention labels](354.73.md) · 42 words
+- [9 C.F.R. § 354.74. Prerequisites to inspection](354.74.md) · 32 words
+- [9 C.F.R. § 354.75. Accessibility of products](354.75.md) · 29 words
+- [9 C.F.R. § 354.76. Time of inspection in an official plant](354.76.md) · 47 words
+- [9 C.F.R. § 354.90. Report of inspection work](354.90.md) · 30 words
+- [9 C.F.R. § 354.91. Information to be furnished to inspectors](354.91.md) · 48 words
+- [9 C.F.R. § 354.92. Reports of violation](354.92.md) · 30 words
+- [9 C.F.R. § 354.100. Payment of fees and charges](354.100.md) · 114 words
+- [9 C.F.R. § 354.101. On a fee basis](354.101.md) · 119 words
+- [9 C.F.R. § 354.105. Fees for additional copies of inspection certificates](354.105.md) · 39 words
+- [9 C.F.R. § 354.106. Travel expenses and other charges](354.106.md) · 38 words
+- [9 C.F.R. § 354.107. Continuous inspection performed on a resident basis](354.107.md) · 99 words
+- [9 C.F.R. § 354.109. Fees or charges for inspection service performed under cooperative agreement](354.109.md) · 31 words
+- [9 C.F.R. § 354.110. Disposition of fees for inspection made under cooperative agreement](354.110.md) · 47 words
+- [9 C.F.R. § 354.120. Manner of handling products in an official plant](354.120.md) · 41 words
+- [9 C.F.R. § 354.121. Ante-mortem inspection](354.121.md) · 52 words
+- [9 C.F.R. § 354.122. Condemnation on ante-mortem inspection](354.122.md) · 123 words
+- [9 C.F.R. § 354.123. Segregation of suspects on ante-mortem inspection](354.123.md) · 104 words
+- [9 C.F.R. § 354.124. Quarantine of diseased rabbits](354.124.md) · 164 words
+- [9 C.F.R. § 354.125. Evisceration](354.125.md) · 65 words
+- [9 C.F.R. § 354.126. Carcasses held for further examination](354.126.md) · 73 words
+- [9 C.F.R. § 354.127. Condemnation and treatment of carcasses](354.127.md) · 53 words
+- [9 C.F.R. § 354.128. Certification of carcasses](354.128.md) · 31 words
+- [9 C.F.R. § 354.129. General](354.129.md) · 153 words
+- [9 C.F.R. § 354.130. Diseases or conditions evident which require condemnation](354.130.md) · 691 words
+- [9 C.F.R. § 354.131. Decomposition](354.131.md) · 56 words
+- [9 C.F.R. § 354.132. Disposal of condemned carcasses and parts](354.132.md) · 241 words
+- [9 C.F.R. § 354.133. Reinspection of edible products; ingredients](354.133.md) · 224 words
+- [9 C.F.R. § 354.134. Appeal inspections; how made](354.134.md) · 32 words
+- [9 C.F.R. § 354.140. Forms of inspection certificates](354.140.md) · 148 words
+- [9 C.F.R. § 354.141. Issuance and disposition of rabbits inspection certificates](354.141.md) · 175 words
+- [9 C.F.R. § 354.142. Food product inspection certificates; issuance and disposition](354.142.md) · 118 words
+- [9 C.F.R. § 354.143. Export certificates; issuance and disposition](354.143.md) · 150 words
+- [9 C.F.R. § 354.144. Advance information](354.144.md) · 37 words
+- [9 C.F.R. § 354.160. General](354.160.md) · 98 words
+- [9 C.F.R. § 354.161. Requirements as to manner of inspection](354.161.md) · 142 words
+- [9 C.F.R. § 354.162. Determining compliance with § 354.161](354.162.md) · 90 words
+- [9 C.F.R. § 354.210. Minimum standards for sanitation, facilities, and operating procedures in official plants](354.210.md) · 49 words
+- [9 C.F.R. § 354.220. Buildings](354.220.md) · 105 words
+- [9 C.F.R. § 354.221. Rooms and compartments](354.221.md) · 475 words
+- [9 C.F.R. § 354.222. Floors, walls, ceilings, etc](354.222.md) · 154 words
+- [9 C.F.R. § 354.223. Drainage and plumbing](354.223.md) · 314 words
+- [9 C.F.R. § 354.224. Water supply](354.224.md) · 100 words
+- [9 C.F.R. § 354.225. Lavatory accommodations](354.225.md) · 248 words
+- [9 C.F.R. § 354.226. Lighting and ventilation](354.226.md) · 111 words
+- [9 C.F.R. § 354.230. Equipment and utensils](354.230.md) · 664 words
+- [9 C.F.R. § 354.231. Accessibility](354.231.md) · 17 words
+- [9 C.F.R. § 354.232. Restrictions on use](354.232.md) · 74 words
+- [9 C.F.R. § 354.240. General](354.240.md) · 19 words
+- [9 C.F.R. § 354.241. Cleaning of rooms and compartments](354.241.md) · 270 words
+- [9 C.F.R. § 354.242. Cleaning of equipment and utensils](354.242.md) · 292 words
+- [9 C.F.R. § 354.243. Operations and procedures](354.243.md) · 440 words
+- [9 C.F.R. § 354.244. Temperatures and cooling and freezing procedures](354.244.md) · 326 words
+- [9 C.F.R. § 354.245. Vermin](354.245.md) · 36 words
+- [9 C.F.R. § 354.246. Exclusion of diseased persons](354.246.md) · 38 words
+- [9 C.F.R. § 354.247. Table showing types of materials](354.247.md) · 159 words
+- [9 C.F.R. § 354.248. Scope and applicability of rules of practice](354.248.md) · 45 words

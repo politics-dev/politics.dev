@@ -1,0 +1,136 @@
+# 26 C.F.R. Part 25. Gift Tax; Gifts Made After December 31, 1954
+
+[Title 26. Internal Revenue](../README.md). Code id: `us/cfr/26`. 130 sections, 141,352 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 25. Gift Tax; Gifts Made After December 31, 1954
+
+- [26 C.F.R. § 25.0-1. Introduction](25.0-1.md) · 820 words
+- [26 C.F.R. § 25.2207A-1. Right of recovery of gift taxes in the case of certain marital deduction property](25.2207A-1.md) · 956 words
+- [26 C.F.R. § 25.2207A-2. Effective date](25.2207A-2.md) · 70 words
+- [26 C.F.R. § 25.2501-1. Imposition of tax](25.2501-1.md) · 1,966 words
+- [26 C.F.R. § 25.2502-1. Rate of tax](25.2502-1.md) · 2,536 words
+- [26 C.F.R. § 25.2502-2. Donor primarily liable for tax](25.2502-2.md) · 369 words
+- [26 C.F.R. § 25.2503-1. General definitions of “taxable gifts” and of “total amount of gifts.”](25.2503-1.md) · 121 words
+- [26 C.F.R. § 25.2503-2. Exclusions from gifts](25.2503-2.md) · 1,026 words
+- [26 C.F.R. § 25.2503-3. Future interests in property](25.2503-3.md) · 829 words
+- [26 C.F.R. § 25.2503-4. Transfer for the benefit of a minor](25.2503-4.md) · 544 words
+- [26 C.F.R. § 25.2503-6. Exclusion for certain qualified transfer for tuition or medical expenses](25.2503-6.md) · 795 words
+- [26 C.F.R. § 25.2504-1. Taxable gifts for preceding calendar periods](25.2504-1.md) · 556 words
+- [26 C.F.R. § 25.2504-2. Determination of gifts for preceding calendar periods](25.2504-2.md) · 1,373 words
+- [26 C.F.R. § 25.2505-0. Table of contents](25.2505-0.md) · 192 words
+- [26 C.F.R. § 25.2505-1. Unified credit against gift tax; in general](25.2505-1.md) · 310 words
+- [26 C.F.R. § 25.2505-2. Gifts made by a surviving spouse having a DSUE amount available](25.2505-2.md) · 2,163 words
+- [26 C.F.R. § 25.2511-1. Transfers in general](25.2511-1.md) · 2,639 words
+- [26 C.F.R. § 25.2511-2. Cessation of donor's dominion and control](25.2511-2.md) · 1,169 words
+- [26 C.F.R. § 25.2511-3. Transfers by nonresidents not citizens](25.2511-3.md) · 978 words
+- [26 C.F.R. § 25.2512-0. Table of contents](25.2512-0.md) · 110 words
+- [26 C.F.R. § 25.2512-1. Valuation of property; in general](25.2512-1.md) · 479 words
+- [26 C.F.R. § 25.2512-2. Stocks and bonds](25.2512-2.md) · 1,927 words
+- [26 C.F.R. § 25.2512-3. Valuation of interest in businesses](25.2512-3.md) · 221 words
+- [26 C.F.R. § 25.2512-4. Valuation of notes](25.2512-4.md) · 110 words
+- [26 C.F.R. § 25.2512-5. Valuation of annuities, unitrust interests, interests for life or term of years, and remainder or reversionary interests](25.2512-5.md) · 4,823 words
+- [26 C.F.R. § 25.2512-6. Valuation of certain life insurance and annuity contracts; valuation of shares in an open-end investment company](25.2512-6.md) · 822 words
+- [26 C.F.R. § 25.2512-7. Effect of excise tax](25.2512-7.md) · 129 words
+- [26 C.F.R. § 25.2512-8. Transfers for insufficient consideration](25.2512-8.md) · 252 words
+- [26 C.F.R. § 25.2513-1. Gifts by husband or wife to third party considered as made one-half by each](25.2513-1.md) · 1,002 words
+- [26 C.F.R. § 25.2513-2. Manner and time of signifying consent](25.2513-2.md) · 729 words
+- [26 C.F.R. § 25.2513-3. Revocation of consent](25.2513-3.md) · 295 words
+- [26 C.F.R. § 25.2513-4. Joint and several liability for tax](25.2513-4.md) · 57 words
+- [26 C.F.R. § 25.2514-1. Transfers under power of appointment](25.2514-1.md) · 2,501 words
+- [26 C.F.R. § 25.2514-2. Powers of appointment created on or before October 21, 1942](25.2514-2.md) · 732 words
+- [26 C.F.R. § 25.2514-3. Powers of appointment created after October 21, 1942](25.2514-3.md) · 2,918 words
+- [26 C.F.R. § 25.2515-1. Tenancies by the entirety; in general](25.2515-1.md) · 3,606 words
+- [26 C.F.R. § 25.2515-2. Tenancies by the entirety; transfers treated as gifts; manner of election and valuation](25.2515-2.md) · 669 words
+- [26 C.F.R. § 25.2515-3. Termination of tenancy by the entirety; cases in which entire value of gift is determined under section 2515(b)](25.2515-3.md) · 976 words
+- [26 C.F.R. § 25.2515-4. Termination of tenancy by entirety; cases in which none, or a portion only, of value of gift is determined under section 2515(b)](25.2515-4.md) · 1,409 words
+- [26 C.F.R. § 25.2516-1. Certain property settlements](25.2516-1.md) · 124 words
+- [26 C.F.R. § 25.2516-2. Transfers in settlement of support obligations](25.2516-2.md) · 40 words
+- [26 C.F.R. § 25.2518-1. Qualified disclaimers of property; in general](25.2518-1.md) · 1,043 words
+- [26 C.F.R. § 25.2518-2. Requirements for a qualified disclaimer](25.2518-2.md) · 7,407 words
+- [26 C.F.R. § 25.2518-3. Disclaimer of less than an entire interest](25.2518-3.md) · 3,568 words
+- [26 C.F.R. § 25.2512-5A. Valuation of annuities, interests for life or a term of years, and remainder or reversionary interests transferred before June 1, 2023](25.2512-5A.md) · 5,207 words
+- [26 C.F.R. § 25.2519-1. Dispositions of certain life estates](25.2519-1.md) · 2,728 words
+- [26 C.F.R. § 25.2519-2. Effective date](25.2519-2.md) · 88 words
+- [26 C.F.R. § 25.2521-1. Specific exemption](25.2521-1.md) · 435 words
+- [26 C.F.R. § 25.2522(a)-1. Charitable and similar gifts; citizens or residents](25.2522-a--1.md) · 662 words
+- [26 C.F.R. § 25.2522(b)-1. Charitable and similar gifts; nonresidents not citizens](25.2522-b--1.md) · 153 words
+- [26 C.F.R. § 25.2522(c)-1. Disallowance of charitable, etc., deductions because of “prohibited transactions” in the case of gifts made before January 1, 1970](25.2522-c--1.md) · 550 words
+- [26 C.F.R. § 25.2522(c)-2. Disallowance of charitable, etc., deductions in the case of gifts made after December 31, 1969](25.2522-c--2.md) · 425 words
+- [26 C.F.R. § 25.2522(c)-3. Transfers not exclusively for charitable, etc., purposes in the case of gifts made after July 31, 1969](25.2522-c--3.md) · 6,331 words
+- [26 C.F.R. § 25.2522(c)-4. Disallowance of double deduction in the case of qualified terminable interest property](25.2522-c--4.md) · 39 words
+- [26 C.F.R. § 25.2522(d)-1. Additional cross references](25.2522-d--1.md) · 255 words
+- [26 C.F.R. § 25.2523(a)-1. Gift to spouse; in general](25.2523-a--1.md) · 1,949 words
+- [26 C.F.R. § 25.2523(b)-1. Life estate or other terminable interest](25.2523-b--1.md) · 2,125 words
+- [26 C.F.R. § 25.2523(c)-1. Interest in unidentified assets](25.2523-c--1.md) · 586 words
+- [26 C.F.R. § 25.2523(d)-1. Joint interests](25.2523-d--1.md) · 193 words
+- [26 C.F.R. § 25.2523(e)-1. Marital deduction; life estate with power of appointment in donee spouse](25.2523-e--1.md) · 5,599 words
+- [26 C.F.R. § 25.2523(f)-1. Election with respect to life estate transferred to donee spouse](25.2523-f--1.md) · 3,128 words
+- [26 C.F.R. § 25.2523(g)-1. Special rule for charitable remainder trusts](25.2523-g--1.md) · 398 words
+- [26 C.F.R. § 25.2523(h)-1. Denial of double deduction](25.2523-h--1.md) · 92 words
+- [26 C.F.R. § 25.2523(h)-2. Effective dates](25.2523-h--2.md) · 118 words
+- [26 C.F.R. § 25.2523(i)-1. Disallowance of marital deduction when spouse is not a United States citizen](25.2523-i--1.md) · 924 words
+- [26 C.F.R. § 25.2523(i)-2. Treatment of spousal joint tenancy property where one spouse is not a United States citizen](25.2523-i--2.md) · 1,300 words
+- [26 C.F.R. § 25.2523(i)-3. Effective date](25.2523-i--3.md) · 19 words
+- [26 C.F.R. § 25.2524-1. Extent of deductions](25.2524-1.md) · 358 words
+- [26 C.F.R. § 25.2523(f)-1A. Special rule applicable to community property transferred prior to January 1, 1982](25.2523-f--1A.md) · 1,101 words
+- [26 C.F.R. § 25.2701-0. Table of contents](25.2701-0.md) · 501 words
+- [26 C.F.R. § 25.2701-1. Special valuation rules in the case of transfers of certain interests in corporations and partnerships](25.2701-1.md) · 1,860 words
+- [26 C.F.R. § 25.2701-2. Special valuation rules for applicable retained interests](25.2701-2.md) · 2,947 words
+- [26 C.F.R. § 25.2701-3. Determination of amount of gift](25.2701-3.md) · 2,781 words
+- [26 C.F.R. § 25.2701-4. Accumulated qualified payments](25.2701-4.md) · 2,618 words
+- [26 C.F.R. § 25.2701-5. Adjustments to mitigate double taxation](25.2701-5.md) · 4,245 words
+- [26 C.F.R. § 25.2701-6. Indirect holding of interests](25.2701-6.md) · 1,431 words
+- [26 C.F.R. § 25.2701-7. Separate interests](25.2701-7.md) · 73 words
+- [26 C.F.R. § 25.2701-8. Effective dates](25.2701-8.md) · 57 words
+- [26 C.F.R. § 25.2702-0. Table of contents](25.2702-0.md) · 419 words
+- [26 C.F.R. § 25.2702-1. Special valuation rules in the case of transfers of interests in trust](25.2702-1.md) · 681 words
+- [26 C.F.R. § 25.2702-2. Definitions and valuation rules](25.2702-2.md) · 2,432 words
+- [26 C.F.R. § 25.2702-3. Qualified interests](25.2702-3.md) · 4,054 words
+- [26 C.F.R. § 25.2702-4. Certain property treated as held in trust](25.2702-4.md) · 793 words
+- [26 C.F.R. § 25.2702-5. Personal residence trusts](25.2702-5.md) · 4,578 words
+- [26 C.F.R. § 25.2702-6. Reduction in taxable gifts](25.2702-6.md) · 1,500 words
+- [26 C.F.R. § 25.2702-7. Effective dates](25.2702-7.md) · 160 words
+- [26 C.F.R. § 25.2703-1. Property subject to restrictive arrangements](25.2703-1.md) · 1,410 words
+- [26 C.F.R. § 25.2703-2. Effective date](25.2703-2.md) · 85 words
+- [26 C.F.R. § 25.2704-1. Lapse of certain rights](25.2704-1.md) · 2,158 words
+- [26 C.F.R. § 25.2704-2. Transfers subject to applicable restrictions](25.2704-2.md) · 988 words
+- [26 C.F.R. § 25.2704-3. Effective date](25.2704-3.md) · 141 words
+- [26 C.F.R. § 25.6001-1. Records required to be kept](25.6001-1.md) · 279 words
+- [26 C.F.R. § 25.6011-1. General requirement of return, statement, or list](25.6011-1.md) · 174 words
+- [26 C.F.R. § 25.6011-4. Requirement of statement disclosing participation in certain transactions by taxpayers](25.6011-4.md) · 105 words
+- [26 C.F.R. § 25.6019-1. Persons required to file returns](25.6019-1.md) · 822 words
+- [26 C.F.R. § 25.6019-2. Returns required in case of consent under section 2513](25.6019-2.md) · 301 words
+- [26 C.F.R. § 25.6019-3. Contents of return](25.6019-3.md) · 520 words
+- [26 C.F.R. § 25.6019-4. Description of property listed on return](25.6019-4.md) · 461 words
+- [26 C.F.R. § 25.6060-1. Reporting requirements for tax return preparers](25.6060-1.md) · 83 words
+- [26 C.F.R. § 25.6061-1. Signing of returns and other documents](25.6061-1.md) · 105 words
+- [26 C.F.R. § 25.6065-1. Verification of returns](25.6065-1.md) · 197 words
+- [26 C.F.R. § 25.6075-1. Returns, time for filing gift tax returns for gifts made after December 31, 1981](25.6075-1.md) · 756 words
+- [26 C.F.R. § 25.6075-2. Returns; time for filing gift tax returns for gifts made after December 31, 1976, and before January 1, 1982](25.6075-2.md) · 1,499 words
+- [26 C.F.R. § 25.6081-1. Automatic extension of time for filing gift tax returns](25.6081-1.md) · 417 words
+- [26 C.F.R. § 25.6091-1. Place for filing returns and other documents](25.6091-1.md) · 257 words
+- [26 C.F.R. § 25.6091-2. Exceptional cases](25.6091-2.md) · 28 words
+- [26 C.F.R. § 25.6107-1. Tax return preparer must furnish copy of return to taxpayer and must retain a copy or record](25.6107-1.md) · 83 words
+- [26 C.F.R. § 25.6109-1. Tax return preparers furnishing identifying numbers for returns or claims for refund](25.6109-1.md) · 74 words
+- [26 C.F.R. § 25.6151-1. Time and place for paying tax shown on return](25.6151-1.md) · 114 words
+- [26 C.F.R. § 25.6161-1. Extension of time for paying tax or deficiency](25.6161-1.md) · 699 words
+- [26 C.F.R. § 25.6165-1. Bonds where time to pay tax or deficiency has been extended](25.6165-1.md) · 92 words
+- [26 C.F.R. § 25.6302-1. Voluntary payments of gift taxes by electronic funds transfer](25.6302-1.md) · 32 words
+- [26 C.F.R. § 25.6321-1. Lien for taxes](25.6321-1.md) · 18 words
+- [26 C.F.R. § 25.6323-1. Validity and priority against certain persons](25.6323-1.md) · 28 words
+- [26 C.F.R. § 25.6324-1. Special lien for gift tax](25.6324-1.md) · 21 words
+- [26 C.F.R. § 25.6601-1. Interest on underpayment, nonpayment, or extensions of time for payment, of tax](25.6601-1.md) · 26 words
+- [26 C.F.R. § 25.6694-1. Section 6694 penalties applicable to tax return preparer](25.6694-1.md) · 51 words
+- [26 C.F.R. § 25.6694-2. Penalties for understatement due to an unreasonable position](25.6694-2.md) · 75 words
+- [26 C.F.R. § 25.6694-3. Penalty for understatement due to willful, reckless, or intentional conduct](25.6694-3.md) · 75 words
+- [26 C.F.R. § 25.6694-4. Extension of period of collection when tax return preparer pays 15 percent of a penalty for understatement of taxpayer's liability and certain other procedural matters](25.6694-4.md) · 99 words
+- [26 C.F.R. § 25.6695-1. Other assessable penalties with respect to the preparation of tax returns for other persons](25.6695-1.md) · 141 words
+- [26 C.F.R. § 25.6696-1. Claims for credit or refund by tax return preparers](25.6696-1.md) · 90 words
+- [26 C.F.R. § 25.6905-1. Discharge of executor from personal liability for decedent's income and gift taxes](25.6905-1.md) · 29 words
+- [26 C.F.R. § 25.7101-1. Form of bonds](25.7101-1.md) · 25 words
+- [26 C.F.R. § 25.7520-1. Valuation of annuities, unitrust interests, interests for life or terms of years, and remainder or reversionary interests](25.7520-1.md) · 1,505 words
+- [26 C.F.R. § 25.7520-2. Valuation of charitable interests](25.7520-2.md) · 770 words
+- [26 C.F.R. § 25.7520-3. Limitation on the application of section 7520](25.7520-3.md) · 5,062 words
+- [26 C.F.R. § 25.7520-4. Transitional rules](25.7520-4.md) · 123 words
+- [26 C.F.R. § 25.7701-1. Tax return preparer](25.7701-1.md) · 38 words
+- [26 C.F.R. § 25.7701-2. Definitions; spouse, husband and wife, husband, wife, marriage](25.7701-2.md) · 42 words

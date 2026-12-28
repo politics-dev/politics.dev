@@ -1,0 +1,69 @@
+# 28 U.S.C. Chapter 5. District Courts
+
+[Title 28. Judiciary and Judicial Procedure](../README.md). Code id: `us/usc/28`. 63 sections in force, 10,929 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Part I. Organization of Courts, Chapter 5. District Courts
+
+- [28 U.S.C. § 81. Alabama](81.md) · 304 words
+- [28 U.S.C. § 81A. Alaska](81A.md) · 16 words
+- [28 U.S.C. § 82. Arizona](82.md) · 17 words
+- [28 U.S.C. § 83. Arkansas](83.md) · 318 words
+- [28 U.S.C. § 84. California](84.md) · 260 words
+- [28 U.S.C. § 85. Colorado](85.md) · 21 words
+- [28 U.S.C. § 86. Connecticut](86.md) · 18 words
+- [28 U.S.C. § 87. Delaware](87.md) · 11 words
+- [28 U.S.C. § 88. District of Columbia](88.md) · 14 words
+- [28 U.S.C. § 89. Florida](89.md) · 182 words
+- [28 U.S.C. § 90. Georgia](90.md) · 531 words
+- [28 U.S.C. § 91. Hawaii](91.md) · 100 words
+- [28 U.S.C. § 92. Idaho](92.md) · 21 words
+- [28 U.S.C. § 93. Illinois](93.md) · 234 words
+- [28 U.S.C. § 94. Indiana](94.md) · 280 words
+- [28 U.S.C. § 95. Iowa](95.md) · 343 words
+- [28 U.S.C. § 96. Kansas](96.md) · 23 words
+- [28 U.S.C. § 97. Kentucky](97.md) · 194 words
+- [28 U.S.C. § 98. Louisiana](98.md) · 181 words
+- [28 U.S.C. § 99. Maine](99.md) · 13 words
+- [28 U.S.C. § 100. Maryland](100.md) · 103 words
+- [28 U.S.C. § 101. Massachusetts](101.md) · 16 words
+- [28 U.S.C. § 102. Michigan](102.md) · 217 words
+- [28 U.S.C. § 103. Minnesota](103.md) · 227 words
+- [28 U.S.C. § 104. Mississippi](104.md) · 259 words
+- [28 U.S.C. § 105. Missouri](105.md) · 323 words
+- [28 U.S.C. § 106. Montana](106.md) · 29 words
+- [28 U.S.C. § 107. Nebraska](107.md) · 15 words
+- [28 U.S.C. § 108. Nevada](108.md) · 19 words
+- [28 U.S.C. § 109. New Hampshire](109.md) · 14 words
+- [28 U.S.C. § 110. New Jersey](110.md) · 15 words
+- [28 U.S.C. § 111. New Mexico](111.md) · 22 words
+- [28 U.S.C. § 112. New York](112.md) · 242 words
+- [28 U.S.C. § 113. North Carolina](113.md) · 309 words
+- [28 U.S.C. § 114. North Dakota](114.md) · 17 words
+- [28 U.S.C. § 115. Ohio](115.md) · 213 words
+- [28 U.S.C. § 116. Oklahoma](116.md) · 188 words
+- [28 U.S.C. § 117. Oregon](117.md) · 20 words
+- [28 U.S.C. § 118. Pennsylvania](118.md) · 162 words
+- [28 U.S.C. § 119. Puerto Rico](119.md) · 16 words
+- [28 U.S.C. § 120. Rhode Island](120.md) · 12 words
+- [28 U.S.C. § 121. South Carolina](121.md) · 267 words
+- [28 U.S.C. § 122. South Dakota](122.md) · 158 words
+- [28 U.S.C. § 123. Tennessee](123.md) · 454 words
+- [28 U.S.C. § 124. Texas](124.md) · 913 words
+- [28 U.S.C. § 125. Utah](125.md) · 90 words
+- [28 U.S.C. § 126. Vermont](126.md) · 19 words
+- [28 U.S.C. § 127. Virginia](127.md) · 229 words
+- [28 U.S.C. § 128. Washington](128.md) · 114 words
+- [28 U.S.C. § 129. West Virginia](129.md) · 128 words
+- [28 U.S.C. § 130. Wisconsin](130.md) · 149 words
+- [28 U.S.C. § 131. Wyoming](131.md) · 29 words
+- [28 U.S.C. § 132. Creation and composition of district courts](132.md) · 122 words
+- [28 U.S.C. § 133. Appointment and number of district judges](133.md) · 757 words
+- [28 U.S.C. § 134. Tenure and residence of district judges](134.md) · 188 words
+- [28 U.S.C. § 135. Salaries of district judges](135.md) · 40 words
+- [28 U.S.C. § 136. Chief judges; precedence of district judges](136.md) · 492 words
+- [28 U.S.C. § 137. Division of business among district judges](137.md) · 424 words
+- [28 U.S.C. § 138. Terms abolished](138.md) · 8 words
+- [28 U.S.C. § 139. Times for holding regular sessions](139.md) · 95 words
+- [28 U.S.C. § 140. Adjournment](140.md) · 77 words
+- [28 U.S.C. § 141. Special sessions; places; notice](141.md) · 513 words
+- [28 U.S.C. § 144. Bias or prejudice of judge](144.md) · 144 words

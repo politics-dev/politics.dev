@@ -1,0 +1,71 @@
+# 33 C.F.R. Part 147. Safety Zones
+
+[Title 33. Navigation and Navigable Waters](../README.md). Code id: `us/cfr/33`. 65 sections, 12,075 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 147. Safety Zones
+
+- [33 C.F.R. § 147.1. Purpose of safety zones](147.1.md) · 152 words
+- [33 C.F.R. § 147.T01-0056. Safety Zone; Sunrise Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0487, Massachusetts, New York, and Rhode Island, Atlantic Ocean](147.T01-0056.md) · 1,378 words
+- [33 C.F.R. § 147.T01-0134. Safety Zone; Revolution Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0486, Offshore Rhode Island, Atlantic Ocean](147.T01-0134.md) · 1,126 words
+- [33 C.F.R. § 147.T01-0704. Safety Zone; Empire Wind 1 Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0512, Offshore New York and New Jersey, Atlantic Ocean](147.T01-0704.md) · 1,036 words
+- [33 C.F.R. § 147.T01-0985. Safety Zones; Coastal Virginial Offshore Wind—Commercial Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0483, Offshore Virginia, Atlantic Ocean](147.T01-0985.md) · 2,346 words
+- [33 C.F.R. § 147.5. Delegation of authority](147.5.md) · 27 words
+- [33 C.F.R. § 147.10. Establishment of safety zones](147.10.md) · 483 words
+- [33 C.F.R. § 147.15. Extent of safety zones](147.15.md) · 47 words
+- [33 C.F.R. § 147.20. Definitions](147.20.md) · 78 words
+- [33 C.F.R. § 147.801. Boxer Platform safety zone](147.801.md) · 84 words
+- [33 C.F.R. § 147.803. Bullwinkle Platform safety zone](147.803.md) · 73 words
+- [33 C.F.R. § 147.805. Ursa Tension Leg Platform safety zone](147.805.md) · 77 words
+- [33 C.F.R. § 147.807. West Delta 143 Platform safety zone](147.807.md) · 85 words
+- [33 C.F.R. § 147.809. Mars Tension Leg Platform safety zone](147.809.md) · 112 words
+- [33 C.F.R. § 147.811. Ram-Powell Tension Leg Platform safety zone](147.811.md) · 112 words
+- [33 C.F.R. § 147.813. Auger Tension Leg Platform safety zone](147.813.md) · 116 words
+- [33 C.F.R. § 147.815. ExxonMobil Hoover Floating OCS Facility safety zone](147.815.md) · 83 words
+- [33 C.F.R. § 147.817. Sir Douglas Morpeth Tension Leg Platform safety zone](147.817.md) · 87 words
+- [33 C.F.R. § 147.819. Allegheny Tension Leg Platform safety zone](147.819.md) · 85 words
+- [33 C.F.R. § 147.821. Brutus Tension Leg Platform safety zone](147.821.md) · 85 words
+- [33 C.F.R. § 147.823. Enchilada Platform safety zone](147.823.md) · 92 words
+- [33 C.F.R. § 147.825. Chevron Genesis Spar safety zone](147.825.md) · 80 words
+- [33 C.F.R. § 147.827. Marlin Tension Leg Platform safety zone](147.827.md) · 85 words
+- [33 C.F.R. § 147.829. Matterhorn Tension Leg Platform safety zone](147.829.md) · 91 words
+- [33 C.F.R. § 147.831. Holstein Truss Spar safety zone](147.831.md) · 86 words
+- [33 C.F.R. § 147.833. Na Kika FDS safety zone](147.833.md) · 88 words
+- [33 C.F.R. § 147.835. Magnolia TLP safety zone](147.835.md) · 87 words
+- [33 C.F.R. § 147.837. Marco Polo Tension Leg Platform safety zone](147.837.md) · 88 words
+- [33 C.F.R. § 147.839. Mad Dog Truss Spar Platform safety zone](147.839.md) · 95 words
+- [33 C.F.R. § 147.841. Atlantis Semi-Submersible safety zone](147.841.md) · 85 words
+- [33 C.F.R. § 147.843. Thunder Horse Semi-Submersible safety zone](147.843.md) · 86 words
+- [33 C.F.R. § 147.845. Perdido Regional Host safety zone](147.845.md) · 80 words
+- [33 C.F.R. § 147.847. Safety Zone; BW PIONEER Floating Production, Storage, and Offloading System Safety Zone](147.847.md) · 147 words
+- [33 C.F.R. § 147.849. Safety Zone; Olympus Tension Leg Platform](147.849.md) · 114 words
+- [33 C.F.R. § 147.851. Jack St. Malo Semi-Sub Facility Safety Zone](147.851.md) · 100 words
+- [33 C.F.R. § 147.853. Petronius Compliant Tower Facility Safety Zone](147.853.md) · 98 words
+- [33 C.F.R. § 147.855. Blind Faith Semi-Sub Facility Safety Zone](147.855.md) · 98 words
+- [33 C.F.R. § 147.857. Tahiti SPAR Facility Safety Zone](147.857.md) · 95 words
+- [33 C.F.R. § 147.859. Safety Zone; Gulfstar 1 SPAR, Mississippi Canyon Block 724, Outer Continental Shelf on the Gulf of America](147.859.md) · 98 words
+- [33 C.F.R. § 147.861. Interim Big Foot TLP Construction Site safety zone](147.861.md) · 109 words
+- [33 C.F.R. § 147.863. Turritella FPSO System Safety Zone](147.863.md) · 150 words
+- [33 C.F.R. § 147.865. Titan SPAR Facility Safety Zone](147.865.md) · 93 words
+- [33 C.F.R. § 147.867. Stampede TLP facility safety zone](147.867.md) · 105 words
+- [33 C.F.R. § 147.869. Safety Zone; Appomattox FPS Facility, Outer Continental Shelf on the Gulf of America](147.869.md) · 109 words
+- [33 C.F.R. § 147.871. Safety Zone, Constitution Spar, Outer Continental Shelf Facility, Green Canyon 680, Gulf of America](147.871.md) · 164 words
+- [33 C.F.R. § 147.873. Safety Zone; Lucius Spar, Outer Continental Shelf Facility, Keathley Canyon 875](147.873.md) · 148 words
+- [33 C.F.R. § 147.875. Safety Zone, Horn Mountain Spar, Outer Continental Shelf Facility, Mississippi Canyon 127](147.875.md) · 150 words
+- [33 C.F.R. § 147.877. Safety Zone, Heidelberg Spar, Outer Continental Shelf Facility, Green Canyon 860](147.877.md) · 148 words
+- [33 C.F.R. § 147.879. Safety Zone; Vito Floating Production System, Outer Continental Shelf Facility, Mississippi Canyon Block 939, Gulf of America](147.879.md) · 150 words
+- [33 C.F.R. § 147.883. ANCHOR Floating Production Unit safety zone](147.883.md) · 166 words
+- [33 C.F.R. § 147.1102. Platform GRACE safety zone](147.1102.md) · 73 words
+- [33 C.F.R. § 147.1103. Platform GINA safety zone](147.1103.md) · 73 words
+- [33 C.F.R. § 147.1104. Platform ELLEN & ELLY safety zone](147.1104.md) · 94 words
+- [33 C.F.R. § 147.1105. Platform HONDO safety zone](147.1105.md) · 74 words
+- [33 C.F.R. § 147.1106. Exxon Santa Ynez offshore storage and treatment vessel mooring safety zone](147.1106.md) · 71 words
+- [33 C.F.R. § 147.1107. Platform GILDA safety zone](147.1107.md) · 74 words
+- [33 C.F.R. § 147.1108. Platform EDITH safety zone](147.1108.md) · 74 words
+- [33 C.F.R. § 147.1109. Platform HERMOSA safety zone](147.1109.md) · 73 words
+- [33 C.F.R. § 147.1110. Platform HARVEST safety zone](147.1110.md) · 74 words
+- [33 C.F.R. § 147.1111. Platform EUREKA safety zone](147.1111.md) · 73 words
+- [33 C.F.R. § 147.1112. Platform HIDALGO safety zone](147.1112.md) · 73 words
+- [33 C.F.R. § 147.1113. Platform GAIL safety zone](147.1113.md) · 73 words
+- [33 C.F.R. § 147.1114. Platform HARMONY safety zone](147.1114.md) · 73 words
+- [33 C.F.R. § 147.1115. Platform HERITAGE safety zone](147.1115.md) · 73 words
+- [33 C.F.R. § 147.1116. Platform IRENE safety zone](147.1116.md) · 73 words

@@ -1,0 +1,97 @@
+# 21 C.F.R. Part 177. Indirect Food Additives: Polymers
+
+[Title 21. Food and Drugs](../README.md). Code id: `us/cfr/21`. 88 sections, 67,982 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 177. Indirect Food Additives: Polymers, Subpart B. Substances for Use as Basic Components of Single and Repeated Use Food Contact Surfaces
+
+- [21 C.F.R. § 177.1010. Acrylic and modified acrylic plastics, semirigid and rigid](177.1010.md) · 2,809 words
+- [21 C.F.R. § 177.1020. Acrylonitrile/butadiene/styrene co-polymer](177.1020.md) · 583 words
+- [21 C.F.R. § 177.1030. Acrylonitrile/butadiene/styrene/methyl methacrylate copolymer](177.1030.md) · 648 words
+- [21 C.F.R. § 177.1040. Acrylonitrile/styrene copoly-mer](177.1040.md) · 1,051 words
+- [21 C.F.R. § 177.1050. Acrylonitrile/styrene copoly-mer modified with butadiene/styrene elastomer](177.1050.md) · 929 words
+- [21 C.F.R. § 177.1060. ](177.1060.md) · 291 words
+- [21 C.F.R. § 177.1200. Cellophane](177.1200.md) · 2,120 words
+- [21 C.F.R. § 177.1210. Closures with sealing gaskets for food containers](177.1210.md) · 2,340 words
+- [21 C.F.R. § 177.1211. Cross-linked polyacrylate copolymers](177.1211.md) · 372 words
+- [21 C.F.R. § 177.1240. 1,4-Cyclohexylene dimethylene terephthalate and 1,4-cyclohexylene dimethylene isophthalate copolymer](177.1240.md) · 308 words
+- [21 C.F.R. § 177.1310. Ethylene-acrylic acid copolymers](177.1310.md) · 429 words
+- [21 C.F.R. § 177.1312. Ethylene-carbon monoxide copolymers](177.1312.md) · 378 words
+- [21 C.F.R. § 177.1315. Ethylene-1, 4-cyclohexylene dimethylene terephthalate copolymers](177.1315.md) · 1,172 words
+- [21 C.F.R. § 177.1320. Ethylene-ethyl acrylate copolymers](177.1320.md) · 534 words
+- [21 C.F.R. § 177.1330. Ionomeric resins](177.1330.md) · 2,246 words
+- [21 C.F.R. § 177.1340. Ethylene-methyl acrylate copolymer resins](177.1340.md) · 236 words
+- [21 C.F.R. § 177.1345. Ethylene/1,3-phenylene oxyethylene isophthalate/ terephthalate copolymer](177.1345.md) · 433 words
+- [21 C.F.R. § 177.1350. Ethylene-vinyl acetate copolymers](177.1350.md) · 950 words
+- [21 C.F.R. § 177.1360. Ethylene-vinyl acetate-vinyl alcohol copolymers](177.1360.md) · 827 words
+- [21 C.F.R. § 177.1380. Fluorocarbon resins](177.1380.md) · 566 words
+- [21 C.F.R. § 177.1390. Laminate structures for use at temperatures of 250 °F and above](177.1390.md) · 1,846 words
+- [21 C.F.R. § 177.1395. Laminate structures for use at temperatures between 120 °F and 250 °F](177.1395.md) · 483 words
+- [21 C.F.R. § 177.1400. Hydroxyethyl cellulose film, water-insoluble](177.1400.md) · 220 words
+- [21 C.F.R. § 177.1420. Isobutylene polymers](177.1420.md) · 203 words
+- [21 C.F.R. § 177.1430. Isobutylene-butene copolymers](177.1430.md) · 529 words
+- [21 C.F.R. § 177.1440. 4,4′-Isopropylidenediphenol-epichlorohydrin resins minimum molecular weight 10,000](177.1440.md) · 292 words
+- [21 C.F.R. § 177.1460. Melamine-formaldehyde resins in molded articles](177.1460.md) · 208 words
+- [21 C.F.R. § 177.1480. Nitrile rubber modified acrylonitrile-methyl acrylate copolymers](177.1480.md) · 498 words
+- [21 C.F.R. § 177.1500. Nylon resins](177.1500.md) · 3,082 words
+- [21 C.F.R. § 177.1520. Olefin polymers](177.1520.md) · 8,859 words
+- [21 C.F.R. § 177.1550. Perfluorocarbon resins](177.1550.md) · 1,158 words
+- [21 C.F.R. § 177.1555. Polyarylate resins](177.1555.md) · 204 words
+- [21 C.F.R. § 177.1556. Polyaryletherketone resins](177.1556.md) · 239 words
+- [21 C.F.R. § 177.1560. Polyarylsulfone resins](177.1560.md) · 349 words
+- [21 C.F.R. § 177.1570. Poly-1-butene resins and butene/ethylene copolymers](177.1570.md) · 610 words
+- [21 C.F.R. § 177.1580. Polycarbonate resins](177.1580.md) · 521 words
+- [21 C.F.R. § 177.1585. Polyestercarbonate resins](177.1585.md) · 705 words
+- [21 C.F.R. § 177.1590. Polyester elastomers](177.1590.md) · 285 words
+- [21 C.F.R. § 177.1595. Polyetherimide resin](177.1595.md) · 287 words
+- [21 C.F.R. § 177.1600. Polyethylene resins, carboxyl modified](177.1600.md) · 247 words
+- [21 C.F.R. § 177.1610. Polyethylene, chlorinated](177.1610.md) · 264 words
+- [21 C.F.R. § 177.1615. Polyethylene, fluorinated](177.1615.md) · 178 words
+- [21 C.F.R. § 177.1620. Polyethylene, oxidized](177.1620.md) · 319 words
+- [21 C.F.R. § 177.1630. Polyethylene phthalate polymers](177.1630.md) · 2,075 words
+- [21 C.F.R. § 177.1632. Poly(phenyleneterephthalamide) resins](177.1632.md) · 462 words
+- [21 C.F.R. § 177.1635. Poly(p-methylstyrene) and rubber-modified poly(p-methylstyrene)](177.1635.md) · 446 words
+- [21 C.F.R. § 177.1637. Poly(oxy-1,2-ethanediyloxycarbonyl-2,6-naphthalenediylcarbonyl) resins](177.1637.md) · 390 words
+- [21 C.F.R. § 177.1640. Polystyrene and rubber-modified polystyrene](177.1640.md) · 840 words
+- [21 C.F.R. § 177.1650. Polysulfide polymer-polyepoxy resins](177.1650.md) · 407 words
+- [21 C.F.R. § 177.1655. Polysulfone resins](177.1655.md) · 423 words
+- [21 C.F.R. § 177.1660. Poly (tetramethylene terephthalate)](177.1660.md) · 335 words
+- [21 C.F.R. § 177.1670. Polyvinyl alcohol film](177.1670.md) · 225 words
+- [21 C.F.R. § 177.1680. Polyurethane resins](177.1680.md) · 609 words
+- [21 C.F.R. § 177.1810. Styrene block polymers](177.1810.md) · 1,239 words
+- [21 C.F.R. § 177.1820. Styrene-maleic anhydride copolymers](177.1820.md) · 637 words
+- [21 C.F.R. § 177.1830. Styrene-methyl methacrylate copolymers](177.1830.md) · 196 words
+- [21 C.F.R. § 177.1850. Textryls](177.1850.md) · 280 words
+- [21 C.F.R. § 177.1900. Urea-formaldehyde resins in molded articles](177.1900.md) · 213 words
+- [21 C.F.R. § 177.1950. Vinyl chloride-ethylene copolymers](177.1950.md) · 1,380 words
+- [21 C.F.R. § 177.1960. Vinyl chloride-hexene-1 copolymers](177.1960.md) · 375 words
+- [21 C.F.R. § 177.1970. Vinyl chloride-lauryl vinyl ether copolymers](177.1970.md) · 683 words
+- [21 C.F.R. § 177.1980. Vinyl chloride-propylene copolymers](177.1980.md) · 1,593 words
+- [21 C.F.R. § 177.1990. Vinylidene chloride/methyl acrylate copolymers](177.1990.md) · 741 words
+- [21 C.F.R. § 177.2000. Vinylidene chloride/methyl acrylate/methyl methacrylate polymers](177.2000.md) · 502 words
+
+## Part 177. Indirect Food Additives: Polymers, Subpart C. Substances for Use Only as Components of Articles Intended for Repeated Use
+
+- [21 C.F.R. § 177.2210. Ethylene polymer, chlorosulfonated](177.2210.md) · 287 words
+- [21 C.F.R. § 177.2250. Filters, microporous polymeric](177.2250.md) · 259 words
+- [21 C.F.R. § 177.2260. Filters, resin-bonded](177.2260.md) · 1,425 words
+- [21 C.F.R. § 177.2280. 4,4′-Isopropylidenediphenolepichlorohydrin thermosetting epoxy resins](177.2280.md) · 246 words
+- [21 C.F.R. § 177.2355. Mineral reinforced nylon resins](177.2355.md) · 275 words
+- [21 C.F.R. § 177.2400. Perfluorocarbon cured elastomers](177.2400.md) · 603 words
+- [21 C.F.R. § 177.2410. Phenolic resins in molded articles](177.2410.md) · 340 words
+- [21 C.F.R. § 177.2415. Poly(aryletherketone) resins](177.2415.md) · 242 words
+- [21 C.F.R. § 177.2420. Polyester resins, cross-linked](177.2420.md) · 805 words
+- [21 C.F.R. § 177.2430. Polyether resins, chlorinated](177.2430.md) · 86 words
+- [21 C.F.R. § 177.2440. Polyethersulfone resins](177.2440.md) · 422 words
+- [21 C.F.R. § 177.2450. Polyamide-imide resins](177.2450.md) · 690 words
+- [21 C.F.R. § 177.2460. Poly(2,6-dimethyl-1,4-phenylene) oxide resins](177.2460.md) · 650 words
+- [21 C.F.R. § 177.2465. Polymethylmethacrylate/poly(trimethoxysilylpropyl)methacrylate copolymers](177.2465.md) · 118 words
+- [21 C.F.R. § 177.2470. Polyoxymethylene copolymer](177.2470.md) · 537 words
+- [21 C.F.R. § 177.2480. Polyoxymethylene homopolymer](177.2480.md) · 791 words
+- [21 C.F.R. § 177.2490. Polyphenylene sulfide resins](177.2490.md) · 463 words
+- [21 C.F.R. § 177.2500. Polyphenylene sulfone resins](177.2500.md) · 197 words
+- [21 C.F.R. § 177.2510. Polyvinylidene fluoride resins](177.2510.md) · 184 words
+- [21 C.F.R. § 177.2550. Reverse osmosis membranes](177.2550.md) · 647 words
+- [21 C.F.R. § 177.2600. Rubber articles intended for repeated use](177.2600.md) · 2,551 words
+- [21 C.F.R. § 177.2710. Styrene-divinylbenzene resins, cross-linked](177.2710.md) · 154 words
+- [21 C.F.R. § 177.2800. Textiles and textile fibers](177.2800.md) · 827 words
+- [21 C.F.R. § 177.2910. Ultra-filtration membranes](177.2910.md) · 324 words

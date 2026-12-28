@@ -1,0 +1,105 @@
+# 9 C.F.R. Part 590. Inspection of Eggs and Egg Products (Egg Products Inspection Act)
+
+[Title 9. Animals and Animal Products](../README.md). Code id: `us/cfr/9`. 96 sections, 16,109 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 590. Inspection of Eggs and Egg Products (Egg Products Inspection Act), Subpart A. General
+
+- [9 C.F.R. § 590.1. Meaning of words](590.1.md) · 22 words
+- [9 C.F.R. § 590.5. Terms defined](590.5.md) · 2,169 words
+- [9 C.F.R. § 590.10. Authority](590.10.md) · 111 words
+- [9 C.F.R. § 590.13. Federal and State cooperation](590.13.md) · 122 words
+- [9 C.F.R. § 590.18. OMB control numbers assigned pursuant to the Paperwork Reduction Act](590.18.md) · 545 words
+- [9 C.F.R. § 590.20. Inspection in accordance with methods prescribed or approved](590.20.md) · 32 words
+- [9 C.F.R. § 590.24. Egg products plants requiring continuous inspection](590.24.md) · 27 words
+- [9 C.F.R. § 590.26. Egg products entering or prepared in official plants](590.26.md) · 40 words
+- [9 C.F.R. § 590.28. Other inspections](590.28.md) · 40 words
+- [9 C.F.R. § 590.30. At official plants](590.30.md) · 130 words
+- [9 C.F.R. § 590.35. Eggs and egg products outside official plants](590.35.md) · 58 words
+- [9 C.F.R. § 590.40. Egg products not intended for human food](590.40.md) · 76 words
+- [9 C.F.R. § 590.45. Prohibition on eggs and egg products not intended for use as human food](590.45.md) · 345 words
+- [9 C.F.R. § 590.50. Egg temperature and labeling requirements](590.50.md) · 85 words
+- [9 C.F.R. § 590.100. Specific exemptions](590.100.md) · 171 words
+- [9 C.F.R. § 590.110. Licensed inspectors](590.110.md) · 84 words
+- [9 C.F.R. § 590.118. Identification](590.118.md) · 58 words
+- [9 C.F.R. § 590.120. Financial interest of inspectors](590.120.md) · 175 words
+- [9 C.F.R. § 590.122. Time of inspection](590.122.md) · 30 words
+- [9 C.F.R. § 590.124. Schedule of operation of official plants](590.124.md) · 127 words
+- [9 C.F.R. § 590.126. Overtime inspection service](590.126.md) · 196 words
+- [9 C.F.R. § 590.128. Holiday inspection service](590.128.md) · 235 words
+- [9 C.F.R. § 590.130. Basis of billing plants](590.130.md) · 181 words
+- [9 C.F.R. § 590.132. Access to plants](590.132.md) · 34 words
+- [9 C.F.R. § 590.134. Accessibility of product and cooler rooms](590.134.md) · 68 words
+- [9 C.F.R. § 590.136. Accommodations and equipment to be furnished by facilities for use of inspection program personnel in performing service](590.136.md) · 175 words
+- [9 C.F.R. § 590.140. Application for grant of inspection](590.140.md) · 59 words
+- [9 C.F.R. § 590.142. Filing of application](590.142.md) · 32 words
+- [9 C.F.R. § 590.144. Authority of applicant](590.144.md) · 19 words
+- [9 C.F.R. § 590.146. Survey and grant of inspection](590.146.md) · 88 words
+- [9 C.F.R. § 590.149. Conditions for receiving inspection](590.149.md) · 150 words
+- [9 C.F.R. § 590.150. Official plant numbers](590.150.md) · 48 words
+- [9 C.F.R. § 590.155. Inauguration of service](590.155.md) · 22 words
+- [9 C.F.R. § 590.160. Clean Water Act; refusal, suspension, or withdrawal of service](590.160.md) · 248 words
+- [9 C.F.R. § 590.161. Termination of plant approval](590.161.md) · 88 words
+- [9 C.F.R. § 590.200. Records and related requirements](590.200.md) · 401 words
+- [9 C.F.R. § 590.220. Information and assistance to be furnished to inspectors](590.220.md) · 37 words
+- [9 C.F.R. § 590.240. Detaining product](590.240.md) · 169 words
+- [9 C.F.R. § 590.300. Appeal inspections](590.300.md) · 38 words
+- [9 C.F.R. § 590.310. Appeal inspections; how made](590.310.md) · 32 words
+- [9 C.F.R. § 590.320. How to file an appeal inspection or decision review](590.320.md) · 47 words
+- [9 C.F.R. § 590.330. When an application for an appeal inspection may be refused](590.330.md) · 90 words
+- [9 C.F.R. § 590.340. Who must perform the appeal inspection or decision review](590.340.md) · 33 words
+- [9 C.F.R. § 590.350. Appeal samples](590.350.md) · 36 words
+- [9 C.F.R. § 590.400. Form of certificates](590.400.md) · 11 words
+- [9 C.F.R. § 590.402. Egg products inspection certificates](590.402.md) · 131 words
+- [9 C.F.R. § 590.404. Erasures or alterations made on official certificates](590.404.md) · 54 words
+- [9 C.F.R. § 590.406. Disposition of official certificates](590.406.md) · 39 words
+- [9 C.F.R. § 590.407. Export certification and marking of containers with export inspection mark](590.407.md) · 313 words
+- [9 C.F.R. § 590.410. Egg products required to be labeled](590.410.md) · 261 words
+- [9 C.F.R. § 590.411. Label approval](590.411.md) · 980 words
+- [9 C.F.R. § 590.412. Approval of generic labels](590.412.md) · 54 words
+- [9 C.F.R. § 590.413. Form of official identification symbol and inspection mark](590.413.md) · 103 words
+- [9 C.F.R. § 590.414. Products bearing the official inspection mark](590.414.md) · 62 words
+- [9 C.F.R. § 590.415. Use of other official identification](590.415.md) · 129 words
+- [9 C.F.R. § 590.417. Unauthorized use or disposition of approved labels](590.417.md) · 146 words
+- [9 C.F.R. § 590.418. Supervision of marking and packaging](590.418.md) · 69 words
+- [9 C.F.R. § 590.419. Reuse of containers bearing official identification prohibited](590.419.md) · 55 words
+- [9 C.F.R. § 590.420. Inspection](590.420.md) · 226 words
+- [9 C.F.R. § 590.422. Condemnation](590.422.md) · 95 words
+- [9 C.F.R. § 590.424. Reinspection](590.424.md) · 169 words
+- [9 C.F.R. § 590.426. Retention](590.426.md) · 88 words
+- [9 C.F.R. § 590.430. Limitation on entry of material](590.430.md) · 156 words
+- [9 C.F.R. § 590.435. Use of food ingredients and approval of materials](590.435.md) · 242 words
+- [9 C.F.R. § 590.440. Processing ova](590.440.md) · 121 words
+- [9 C.F.R. § 590.504. General operating procedures](590.504.md) · 417 words
+- [9 C.F.R. § 590.508. Candling and transfer-room operations](590.508.md) · 15 words
+- [9 C.F.R. § 590.510. Classifications of shell eggs used in the processing of egg products](590.510.md) · 424 words
+- [9 C.F.R. § 590.516. Cleaning of eggs prior to packaging, breaking, or pasteurizing](590.516.md) · 63 words
+- [9 C.F.R. § 590.522. Egg products processing room operations](590.522.md) · 26 words
+- [9 C.F.R. § 590.534. Freezing facilities](590.534.md) · 28 words
+- [9 C.F.R. § 590.570. Control of pathogens in pasteurized egg products](590.570.md) · 57 words
+- [9 C.F.R. § 590.580. Pathogen reduction standards testing](590.580.md) · 211 words
+- [9 C.F.R. § 590.590. Use of irradiated shell eggs to produce egg products](590.590.md) · 60 words
+- [9 C.F.R. § 590.700. Prohibition on disposition of restricted eggs](590.700.md) · 72 words
+- [9 C.F.R. § 590.720. Disposition of restricted eggs](590.720.md) · 400 words
+- [9 C.F.R. § 590.800. Identification of restricted eggs](590.800.md) · 112 words
+- [9 C.F.R. § 590.801. Nest-run or washed ungraded eggs](590.801.md) · 38 words
+- [9 C.F.R. § 590.840. Identification of inedible, unwholesome, or adulterated egg products](590.840.md) · 29 words
+- [9 C.F.R. § 590.860. Identification wording](590.860.md) · 11 words
+
+## Part 590. Inspection of Eggs and Egg Products (Egg Products Inspection Act), Subpart B. Imports
+
+- [9 C.F.R. § 590.900. Definitions; requirements for importation into the United States](590.900.md) · 237 words
+- [9 C.F.R. § 590.901. Egg products offered for entry and entered to be handled and transported as domestic; entry into official plants; transportation](590.901.md) · 135 words
+- [9 C.F.R. § 590.905. Importation of restricted eggs](590.905.md) · 126 words
+- [9 C.F.R. § 590.910. Eligibility of foreign countries for importation of egg products into the United States](590.910.md) · 300 words
+- [9 C.F.R. § 590.915. Imported products; foreign inspection certificates required](590.915.md) · 309 words
+- [9 C.F.R. § 590.920. Import inspection application](590.920.md) · 100 words
+- [9 C.F.R. § 590.925. Inspection of egg products offered for entry](590.925.md) · 164 words
+- [9 C.F.R. § 590.930. Egg products offered for entry, retention in customs custody; delivery under bond; movement prior to inspection; handling; equipment and assistance](590.930.md) · 214 words
+- [9 C.F.R. § 590.935. Means of conveyance and equipment used in handling egg products offered for entry to be maintained in sanitary condition](590.935.md) · 87 words
+- [9 C.F.R. § 590.940. Identification of egg products offered for entry; official import inspection marks and devices](590.940.md) · 655 words
+- [9 C.F.R. § 590.945. Egg products offered for entry; reporting of findings to customs; handling of articles refused entry; appeals, how made; denaturing procedures](590.945.md) · 756 words
+- [9 C.F.R. § 590.950. Labeling of immediate containers of egg products offered for entry](590.950.md) · 196 words
+- [9 C.F.R. § 590.955. Labeling of shipping containers of egg products offered for entry](590.955.md) · 88 words
+- [9 C.F.R. § 590.956. Relabeling of imported egg products](590.956.md) · 98 words
+- [9 C.F.R. § 590.960. Small importations for importer's personal use, display, or laboratory analysis](590.960.md) · 161 words
+- [9 C.F.R. § 590.965. Returned to the United States inspected and marked egg products; exemption](590.965.md) · 43 words

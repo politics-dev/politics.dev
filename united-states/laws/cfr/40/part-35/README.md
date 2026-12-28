@@ -1,0 +1,514 @@
+# 40 C.F.R. Part 35. State and Local Assistance
+
+[Title 40. Protection of Environment](../README.md). Code id: `us/cfr/40`. 478 sections, 95,214 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 35. State and Local Assistance
+
+- [40 C.F.R. § 35.001. Applicability](35.001.md) · 48 words
+
+## Part 35. State and Local Assistance, Subpart A. Environmental Program Grants
+
+- [40 C.F.R. § 35.100. Purpose of the subpart](35.100.md) · 89 words
+- [40 C.F.R. § 35.101. Environmental programs covered by the subpart](35.101.md) · 387 words
+- [40 C.F.R. § 35.102. Definitions of terms](35.102.md) · 569 words
+- [40 C.F.R. § 35.104. Components of a complete application](35.104.md) · 39 words
+- [40 C.F.R. § 35.105. Time frame for submitting an application](35.105.md) · 21 words
+- [40 C.F.R. § 35.107. Work plans](35.107.md) · 353 words
+- [40 C.F.R. § 35.108. Funding period](35.108.md) · 23 words
+- [40 C.F.R. § 35.109. Consolidated grants](35.109.md) · 136 words
+- [40 C.F.R. § 35.110. Time frame for EPA action](35.110.md) · 52 words
+- [40 C.F.R. § 35.111. Criteria for approving an application](35.111.md) · 138 words
+- [40 C.F.R. § 35.112. Factors considered in determining award amount](35.112.md) · 126 words
+- [40 C.F.R. § 35.113. Reimbursement for pre-award costs](35.113.md) · 82 words
+- [40 C.F.R. § 35.114. Amendments and other changes](35.114.md) · 320 words
+- [40 C.F.R. § 35.115. Evaluation of performance](35.115.md) · 242 words
+- [40 C.F.R. § 35.116. Direct implementation](35.116.md) · 66 words
+- [40 C.F.R. § 35.117. Unused funds](35.117.md) · 86 words
+- [40 C.F.R. § 35.118. Unexpended balances](35.118.md) · 51 words
+- [40 C.F.R. § 35.130. Purpose of Performance Partnership Grants](35.130.md) · 221 words
+- [40 C.F.R. § 35.132. Requirements summary](35.132.md) · 44 words
+- [40 C.F.R. § 35.133. Programs eligible for inclusion](35.133.md) · 157 words
+- [40 C.F.R. § 35.134. Eligible recipients](35.134.md) · 190 words
+- [40 C.F.R. § 35.135. Activities eligible for funding](35.135.md) · 139 words
+- [40 C.F.R. § 35.136. Cost share requirements](35.136.md) · 97 words
+- [40 C.F.R. § 35.137. Application requirements](35.137.md) · 206 words
+- [40 C.F.R. § 35.138. Competitive grants](35.138.md) · 143 words
+- [40 C.F.R. § 35.140. Purpose](35.140.md) · 88 words
+- [40 C.F.R. § 35.141. Definitions](35.141.md) · 139 words
+- [40 C.F.R. § 35.143. Allotment](35.143.md) · 81 words
+- [40 C.F.R. § 35.145. Maximum federal share](35.145.md) · 73 words
+- [40 C.F.R. § 35.146. Maintenance of effort](35.146.md) · 233 words
+- [40 C.F.R. § 35.147. Minimum cost share for a Performance Partnership Grant](35.147.md) · 241 words
+- [40 C.F.R. § 35.148. Award limitations](35.148.md) · 111 words
+- [40 C.F.R. § 35.160. Purpose](35.160.md) · 137 words
+- [40 C.F.R. § 35.161. Definition](35.161.md) · 49 words
+- [40 C.F.R. § 35.162. Basis for allotment](35.162.md) · 1,275 words
+- [40 C.F.R. § 35.165. Maintenance of effort](35.165.md) · 39 words
+- [40 C.F.R. § 35.168. Award limitations](35.168.md) · 236 words
+- [40 C.F.R. § 35.170. Purpose](35.170.md) · 87 words
+- [40 C.F.R. § 35.172. Allotment](35.172.md) · 71 words
+- [40 C.F.R. § 35.175. Maximum federal share](35.175.md) · 17 words
+- [40 C.F.R. § 35.178. Award limitations](35.178.md) · 73 words
+- [40 C.F.R. § 35.190. Purpose](35.190.md) · 72 words
+- [40 C.F.R. § 35.192. Basis for allotment](35.192.md) · 31 words
+- [40 C.F.R. § 35.195. Maximum federal share](35.195.md) · 17 words
+- [40 C.F.R. § 35.198. Award limitation](35.198.md) · 23 words
+- [40 C.F.R. § 35.210. Purpose](35.210.md) · 92 words
+- [40 C.F.R. § 35.212. Basis for allotment](35.212.md) · 68 words
+- [40 C.F.R. § 35.215. Maximum federal share](35.215.md) · 15 words
+- [40 C.F.R. § 35.218. Award limitation](35.218.md) · 32 words
+- [40 C.F.R. § 35.230. Purpose](35.230.md) · 70 words
+- [40 C.F.R. § 35.232. Basis for allotment](35.232.md) · 73 words
+- [40 C.F.R. § 35.235. Maximum federal share](35.235.md) · 15 words
+- [40 C.F.R. § 35.240. Purpose](35.240.md) · 72 words
+- [40 C.F.R. § 35.242. Basis for allotment](35.242.md) · 38 words
+- [40 C.F.R. § 35.245. Maximum federal share](35.245.md) · 15 words
+- [40 C.F.R. § 35.250. Purpose](35.250.md) · 95 words
+- [40 C.F.R. § 35.251. Basis for allotment](35.251.md) · 68 words
+- [40 C.F.R. § 35.252. Maximum federal share](35.252.md) · 15 words
+- [40 C.F.R. § 35.260. Purpose](35.260.md) · 70 words
+- [40 C.F.R. § 35.265. Maximum federal share](35.265.md) · 30 words
+- [40 C.F.R. § 35.266. Maintenance of effort](35.266.md) · 51 words
+- [40 C.F.R. § 35.268. Award limitations](35.268.md) · 383 words
+- [40 C.F.R. § 35.270. Purpose](35.270.md) · 89 words
+- [40 C.F.R. § 35.272. Funding coordination](35.272.md) · 26 words
+- [40 C.F.R. § 35.290. Purpose](35.290.md) · 365 words
+- [40 C.F.R. § 35.292. Basis for allotment](35.292.md) · 56 words
+- [40 C.F.R. § 35.295. Maximum federal share](35.295.md) · 24 words
+- [40 C.F.R. § 35.298. Award limitations](35.298.md) · 252 words
+- [40 C.F.R. § 35.310. Purpose](35.310.md) · 105 words
+- [40 C.F.R. § 35.312. Basis for allotment](35.312.md) · 20 words
+- [40 C.F.R. § 35.315. Maximum federal share](35.315.md) · 15 words
+- [40 C.F.R. § 35.318. Award limitation](35.318.md) · 33 words
+- [40 C.F.R. § 35.330. Purpose](35.330.md) · 87 words
+- [40 C.F.R. § 35.332. Basis for allotment](35.332.md) · 29 words
+- [40 C.F.R. § 35.335. Maximum federal share](35.335.md) · 15 words
+- [40 C.F.R. § 35.340. Purpose](35.340.md) · 41 words
+- [40 C.F.R. § 35.342. Competitive process](35.342.md) · 106 words
+- [40 C.F.R. § 35.343. Definitions](35.343.md) · 167 words
+- [40 C.F.R. § 35.345. Eligible applicants](35.345.md) · 43 words
+- [40 C.F.R. § 35.348. Award limitation](35.348.md) · 31 words
+- [40 C.F.R. § 35.349. Maximum federal share](35.349.md) · 22 words
+- [40 C.F.R. § 35.360. Purpose](35.360.md) · 133 words
+- [40 C.F.R. § 35.362. Competitive process](35.362.md) · 18 words
+- [40 C.F.R. § 35.364. Maximum federal share](35.364.md) · 14 words
+- [40 C.F.R. § 35.380. Purpose](35.380.md) · 80 words
+- [40 C.F.R. § 35.382. Competitive process](35.382.md) · 102 words
+- [40 C.F.R. § 35.385. Maximum federal share](35.385.md) · 25 words
+- [40 C.F.R. § 35.400. Purpose](35.400.md) · 265 words
+- [40 C.F.R. § 35.402. Allotment](35.402.md) · 29 words
+- [40 C.F.R. § 35.405. Maintenance of effort](35.405.md) · 57 words
+- [40 C.F.R. § 35.408. Award limitations](35.408.md) · 140 words
+- [40 C.F.R. § 35.410. Purpose](35.410.md) · 245 words
+- [40 C.F.R. § 35.412. Allotment](35.412.md) · 78 words
+- [40 C.F.R. § 35.415. Maximum federal share](35.415.md) · 15 words
+- [40 C.F.R. § 35.418. Award limitations](35.418.md) · 126 words
+- [40 C.F.R. § 35.419. Purpose](35.419.md) · 89 words
+- [40 C.F.R. § 35.420. Basis for allotment](35.420.md) · 26 words
+- [40 C.F.R. § 35.421. Maximum federal share](35.421.md) · 35 words
+
+## Part 35. State and Local Assistance, Subpart B. Environmental Program Grants for Tribes
+
+- [40 C.F.R. § 35.500. Purpose of the subpart](35.500.md) · 88 words
+- [40 C.F.R. § 35.501. Environmental programs covered by the subpart](35.501.md) · 354 words
+- [40 C.F.R. § 35.502. Definitions of terms](35.502.md) · 723 words
+- [40 C.F.R. § 35.503. Exceptions from this subpart](35.503.md) · 22 words
+- [40 C.F.R. § 35.504. Eligibility of an Intertribal Consortium](35.504.md) · 227 words
+- [40 C.F.R. § 35.505. Components of a complete application](35.505.md) · 43 words
+- [40 C.F.R. § 35.506. Time frame for submitting an application](35.506.md) · 21 words
+- [40 C.F.R. § 35.507. Work plans](35.507.md) · 361 words
+- [40 C.F.R. § 35.508. Funding period](35.508.md) · 25 words
+- [40 C.F.R. § 35.509. Consolidated grants](35.509.md) · 107 words
+- [40 C.F.R. § 35.510. Time frame for EPA action](35.510.md) · 37 words
+- [40 C.F.R. § 35.511. Criteria for approving an application](35.511.md) · 132 words
+- [40 C.F.R. § 35.512. Factors considered in determining award amount](35.512.md) · 106 words
+- [40 C.F.R. § 35.513. Reimbursement for pre-award costs](35.513.md) · 82 words
+- [40 C.F.R. § 35.514. Amendments and other changes](35.514.md) · 327 words
+- [40 C.F.R. § 35.515. Evaluation of performance](35.515.md) · 239 words
+- [40 C.F.R. § 35.516. Direct implementation](35.516.md) · 62 words
+- [40 C.F.R. § 35.517. Unused funds](35.517.md) · 87 words
+- [40 C.F.R. § 35.518. Unexpended balances](35.518.md) · 47 words
+- [40 C.F.R. § 35.530. Purpose of Performance Partnership Grants](35.530.md) · 221 words
+- [40 C.F.R. § 35.532. Requirements summary](35.532.md) · 208 words
+- [40 C.F.R. § 35.533. Programs eligible for inclusion](35.533.md) · 130 words
+- [40 C.F.R. § 35.534. Eligible recipients](35.534.md) · 93 words
+- [40 C.F.R. § 35.535. Activities eligible for funding](35.535.md) · 202 words
+- [40 C.F.R. § 35.536. Cost share requirements](35.536.md) · 301 words
+- [40 C.F.R. § 35.537. Application requirements](35.537.md) · 58 words
+- [40 C.F.R. § 35.538. Project period](35.538.md) · 59 words
+- [40 C.F.R. § 35.540. Purpose](35.540.md) · 63 words
+- [40 C.F.R. § 35.543. Eligible recipients](35.543.md) · 22 words
+- [40 C.F.R. § 35.545. Eligible activities](35.545.md) · 30 words
+- [40 C.F.R. § 35.548. Award limitations](35.548.md) · 101 words
+- [40 C.F.R. § 35.570. Purpose](35.570.md) · 105 words
+- [40 C.F.R. § 35.572. Definitions](35.572.md) · 107 words
+- [40 C.F.R. § 35.573. Eligible Tribe](35.573.md) · 103 words
+- [40 C.F.R. § 35.575. Maximum federal share](35.575.md) · 261 words
+- [40 C.F.R. § 35.576. Maintenance of effort](35.576.md) · 262 words
+- [40 C.F.R. § 35.578. Award limitation](35.578.md) · 51 words
+- [40 C.F.R. § 35.580. Purpose](35.580.md) · 94 words
+- [40 C.F.R. § 35.582. Definitions](35.582.md) · 56 words
+- [40 C.F.R. § 35.583. Eligible recipients](35.583.md) · 52 words
+- [40 C.F.R. § 35.585. Maximum federal share](35.585.md) · 103 words
+- [40 C.F.R. § 35.588. Award limitations](35.588.md) · 206 words
+- [40 C.F.R. § 35.600. Purpose](35.600.md) · 130 words
+- [40 C.F.R. § 35.603. Competitive process](35.603.md) · 76 words
+- [40 C.F.R. § 35.604. Maximum federal share](35.604.md) · 14 words
+- [40 C.F.R. § 35.610. Purpose](35.610.md) · 78 words
+- [40 C.F.R. § 35.613. Competitive process](35.613.md) · 95 words
+- [40 C.F.R. § 35.615. Maximum federal share](35.615.md) · 25 words
+- [40 C.F.R. § 35.630. Purpose](35.630.md) · 63 words
+- [40 C.F.R. § 35.632. Definition](35.632.md) · 24 words
+- [40 C.F.R. § 35.633. Eligibility requirements](35.633.md) · 52 words
+- [40 C.F.R. § 35.635. Maximum federal share](35.635.md) · 103 words
+- [40 C.F.R. § 35.636. Maintenance of effort](35.636.md) · 75 words
+- [40 C.F.R. § 35.638. Award limitations](35.638.md) · 391 words
+- [40 C.F.R. § 35.640. Purpose](35.640.md) · 70 words
+- [40 C.F.R. § 35.641. Eligible recipients](35.641.md) · 12 words
+- [40 C.F.R. § 35.642. Maximum federal share](35.642.md) · 15 words
+- [40 C.F.R. § 35.645. Basis for allotment](35.645.md) · 30 words
+- [40 C.F.R. § 35.646. Purpose](35.646.md) · 68 words
+- [40 C.F.R. § 35.649. Maximum federal share](35.649.md) · 15 words
+- [40 C.F.R. § 35.650. Purpose](35.650.md) · 91 words
+- [40 C.F.R. § 35.653. Eligible recipients](35.653.md) · 13 words
+- [40 C.F.R. § 35.655. Basis for allotment](35.655.md) · 31 words
+- [40 C.F.R. § 35.659. Maximum federal share](35.659.md) · 15 words
+- [40 C.F.R. § 35.660. Purpose](35.660.md) · 42 words
+- [40 C.F.R. § 35.661. Competitive process](35.661.md) · 111 words
+- [40 C.F.R. § 35.662. Definitions](35.662.md) · 158 words
+- [40 C.F.R. § 35.663. Eligible recipients](35.663.md) · 128 words
+- [40 C.F.R. § 35.668. Award limitation](35.668.md) · 29 words
+- [40 C.F.R. § 35.669. Maximum federal share](35.669.md) · 23 words
+- [40 C.F.R. § 35.670. Purpose](35.670.md) · 84 words
+- [40 C.F.R. § 35.672. Definition](35.672.md) · 20 words
+- [40 C.F.R. § 35.673. Annual amount reserved by EPA](35.673.md) · 26 words
+- [40 C.F.R. § 35.675. Maximum federal share](35.675.md) · 78 words
+- [40 C.F.R. § 35.676. Eligible recipients](35.676.md) · 123 words
+- [40 C.F.R. § 35.678. Award limitations](35.678.md) · 174 words
+- [40 C.F.R. § 35.680. Purpose](35.680.md) · 67 words
+- [40 C.F.R. § 35.682. Definition](35.682.md) · 20 words
+- [40 C.F.R. § 35.683. Annual amount reserved by EPA](35.683.md) · 33 words
+- [40 C.F.R. § 35.685. Maximum federal share](35.685.md) · 78 words
+- [40 C.F.R. § 35.686. Eligible recipients](35.686.md) · 123 words
+- [40 C.F.R. § 35.688. Award limitations](35.688.md) · 124 words
+- [40 C.F.R. § 35.690. Purpose](35.690.md) · 82 words
+- [40 C.F.R. § 35.691. Funding coordination](35.691.md) · 26 words
+- [40 C.F.R. § 35.693. Eligible recipients](35.693.md) · 128 words
+- [40 C.F.R. § 35.700. Purpose](35.700.md) · 283 words
+- [40 C.F.R. § 35.702. Basis for allotment](35.702.md) · 57 words
+- [40 C.F.R. § 35.703. Eligible recipients](35.703.md) · 126 words
+- [40 C.F.R. § 35.705. Maximum federal share](35.705.md) · 58 words
+- [40 C.F.R. § 35.708. Award limitations](35.708.md) · 307 words
+- [40 C.F.R. § 35.710. Purpose](35.710.md) · 101 words
+- [40 C.F.R. § 35.712. Competitive process](35.712.md) · 25 words
+- [40 C.F.R. § 35.713. Eligible recipients](35.713.md) · 132 words
+- [40 C.F.R. § 35.715. Maximum federal share](35.715.md) · 15 words
+- [40 C.F.R. § 35.718. Award limitation](35.718.md) · 33 words
+- [40 C.F.R. § 35.720. Purpose](35.720.md) · 72 words
+- [40 C.F.R. § 35.723. Competitive process](35.723.md) · 85 words
+- [40 C.F.R. § 35.725. Maximum federal share](35.725.md) · 15 words
+- [40 C.F.R. § 35.730. Purpose](35.730.md) · 51 words
+- [40 C.F.R. § 35.731. Eligible recipients](35.731.md) · 13 words
+- [40 C.F.R. § 35.732. Basis for allotment](35.732.md) · 36 words
+- [40 C.F.R. § 35.735. Maximum federal share](35.735.md) · 15 words
+- [40 C.F.R. § 35.736. Purpose](35.736.md) · 89 words
+- [40 C.F.R. § 35.737. Basis for allotment](35.737.md) · 26 words
+- [40 C.F.R. § 35.738. Maximum federal share](35.738.md) · 35 words
+
+## Part 35. State and Local Assistance, Subpart I. Grants for Construction of Treatment Works
+
+- [40 C.F.R. § 35.2000. Purpose and policy](35.2000.md) · 359 words
+- [40 C.F.R. § 35.2005. Definitions](35.2005.md) · 2,884 words
+- [40 C.F.R. § 35.2010. Allotment; reallotment](35.2010.md) · 397 words
+- [40 C.F.R. § 35.2012. Capitalization grants](35.2012.md) · 32 words
+- [40 C.F.R. § 35.2015. State priority system and project priority list](35.2015.md) · 1,198 words
+- [40 C.F.R. § 35.2020. Reserves](35.2020.md) · 663 words
+- [40 C.F.R. § 35.2021. Reallotment of reserves](35.2021.md) · 151 words
+- [40 C.F.R. § 35.2023. Water quality management planning](35.2023.md) · 206 words
+- [40 C.F.R. § 35.2024. Combined sewer overflows](35.2024.md) · 382 words
+- [40 C.F.R. § 35.2025. Allowance and advance of allowance](35.2025.md) · 239 words
+- [40 C.F.R. § 35.2030. Facilities planning](35.2030.md) · 889 words
+- [40 C.F.R. § 35.2032. Innovative and alternative technologies](35.2032.md) · 356 words
+- [40 C.F.R. § 35.2034. Privately owned individual systems](35.2034.md) · 152 words
+- [40 C.F.R. § 35.2035. Rotating biological contractor (RBC) replacement grants](35.2035.md) · 165 words
+- [40 C.F.R. § 35.2036. Design/build project grants](35.2036.md) · 710 words
+- [40 C.F.R. § 35.2040. Grant application](35.2040.md) · 657 words
+- [40 C.F.R. § 35.2042. Review of grant applications](35.2042.md) · 325 words
+- [40 C.F.R. § 35.2050. Effect of approval or certification of documents](35.2050.md) · 80 words
+- [40 C.F.R. § 35.2100. Limitations on award](35.2100.md) · 225 words
+- [40 C.F.R. § 35.2101. Advanced treatment](35.2101.md) · 45 words
+- [40 C.F.R. § 35.2102. Water quality management planning](35.2102.md) · 93 words
+- [40 C.F.R. § 35.2103. Priority determination](35.2103.md) · 37 words
+- [40 C.F.R. § 35.2104. Funding and other considerations](35.2104.md) · 240 words
+- [40 C.F.R. § 35.2105. Debarment and suspension](35.2105.md) · 110 words
+- [40 C.F.R. § 35.2106. Plan of operation](35.2106.md) · 54 words
+- [40 C.F.R. § 35.2107. Intermunicipal service agreements](35.2107.md) · 152 words
+- [40 C.F.R. § 35.2108. Phased or segmented treatment works](35.2108.md) · 227 words
+- [40 C.F.R. § 35.2109. Step 2 + 3](35.2109.md) · 79 words
+- [40 C.F.R. § 35.2110. Access to individual systems](35.2110.md) · 29 words
+- [40 C.F.R. § 35.2111. Revised water quality standards](35.2111.md) · 108 words
+- [40 C.F.R. § 35.2112. Marine discharge waiver applicants](35.2112.md) · 67 words
+- [40 C.F.R. § 35.2113. Environmental review](35.2113.md) · 99 words
+- [40 C.F.R. § 35.2114. Value engineering](35.2114.md) · 57 words
+- [40 C.F.R. § 35.2116. Collection system](35.2116.md) · 158 words
+- [40 C.F.R. § 35.2118. Preaward costs](35.2118.md) · 169 words
+- [40 C.F.R. § 35.2120. Infiltration/Inflow](35.2120.md) · 332 words
+- [40 C.F.R. § 35.2122. Approval of user charge system and proposed sewer use ordinance](35.2122.md) · 89 words
+- [40 C.F.R. § 35.2123. Reserve capacity](35.2123.md) · 395 words
+- [40 C.F.R. § 35.2125. Treatment of wastewater from industrial users](35.2125.md) · 103 words
+- [40 C.F.R. § 35.2127. Federal facilities](35.2127.md) · 62 words
+- [40 C.F.R. § 35.2130. Sewer use ordinance](35.2130.md) · 117 words
+- [40 C.F.R. § 35.2140. User charge system](35.2140.md) · 885 words
+- [40 C.F.R. § 35.2152. Federal share](35.2152.md) · 664 words
+- [40 C.F.R. § 35.2200. Grant conditions](35.2200.md) · 24 words
+- [40 C.F.R. § 35.2202. Step 2 + 3 projects](35.2202.md) · 72 words
+- [40 C.F.R. § 35.2203. Step 7 projects](35.2203.md) · 64 words
+- [40 C.F.R. § 35.2204. Project changes](35.2204.md) · 168 words
+- [40 C.F.R. § 35.2205. Maximum allowable project cost](35.2205.md) · 283 words
+- [40 C.F.R. § 35.2206. Operation and maintenance](35.2206.md) · 205 words
+- [40 C.F.R. § 35.2208. Adoption of sewer use ordinance and user charge system](35.2208.md) · 49 words
+- [40 C.F.R. § 35.2210. Land acquisition](35.2210.md) · 29 words
+- [40 C.F.R. § 35.2211. Field testing for Innovative and Alternative Technology Report](35.2211.md) · 50 words
+- [40 C.F.R. § 35.2212. Project initiation](35.2212.md) · 254 words
+- [40 C.F.R. § 35.2214. Grantee responsibilities](35.2214.md) · 134 words
+- [40 C.F.R. § 35.2216. Notice of building completion and final inspection](35.2216.md) · 44 words
+- [40 C.F.R. § 35.2218. Project performance](35.2218.md) · 376 words
+- [40 C.F.R. § 35.2250. Determination of allowable costs](35.2250.md) · 38 words
+- [40 C.F.R. § 35.2260. Advance purchase of eligible land](35.2260.md) · 40 words
+- [40 C.F.R. § 35.2262. Funding of field testing](35.2262.md) · 41 words
+- [40 C.F.R. § 35.2300. Grant payments](35.2300.md) · 470 words
+- [40 C.F.R. § 35.2350. Subagreement enforcement](35.2350.md) · 136 words
+
+## Part 35. State and Local Assistance, Subpart J. Construction Grants Program Delegation to States
+
+- [40 C.F.R. § 35.3000. Purpose](35.3000.md) · 401 words
+- [40 C.F.R. § 35.3005. Policy](35.3005.md) · 225 words
+- [40 C.F.R. § 35.3010. Delegation agreement](35.3010.md) · 301 words
+- [40 C.F.R. § 35.3015. Extent of State responsibilities](35.3015.md) · 291 words
+- [40 C.F.R. § 35.3020. Certification procedures](35.3020.md) · 163 words
+- [40 C.F.R. § 35.3025. Overview of State performance under delegation](35.3025.md) · 491 words
+- [40 C.F.R. § 35.3030. Right of review of State decision](35.3030.md) · 323 words
+- [40 C.F.R. § 35.3035. Public participation](35.3035.md) · 164 words
+
+## Part 35. State and Local Assistance, Subpart K. State Water Pollution Control Revolving Funds
+
+- [40 C.F.R. § 35.3100. Policy and purpose](35.3100.md) · 218 words
+- [40 C.F.R. § 35.3105. Definitions](35.3105.md) · 243 words
+- [40 C.F.R. § 35.3110. Fund establishment](35.3110.md) · 937 words
+- [40 C.F.R. § 35.3115. Eligible activities of the SRF](35.3115.md) · 113 words
+- [40 C.F.R. § 35.3120. Authorized types of assistance](35.3120.md) · 629 words
+- [40 C.F.R. § 35.3125. Limitations on SRF assistance](35.3125.md) · 309 words
+- [40 C.F.R. § 35.3130. The capitalization grant agreement](35.3130.md) · 124 words
+- [40 C.F.R. § 35.3135. Specific capitalization grant agreement requirements](35.3135.md) · 1,119 words
+- [40 C.F.R. § 35.3140. Environmental review requirements](35.3140.md) · 710 words
+- [40 C.F.R. § 35.3145. Application of other Federal authorities](35.3145.md) · 117 words
+- [40 C.F.R. § 35.3150. Intended Use Plan (IUP)](35.3150.md) · 434 words
+- [40 C.F.R. § 35.3155. Payments](35.3155.md) · 625 words
+- [40 C.F.R. § 35.3160. Cash draw rules](35.3160.md) · 777 words
+- [40 C.F.R. § 35.3165. Reports and audits](35.3165.md) · 565 words
+- [40 C.F.R. § 35.3170. Corrective action](35.3170.md) · 269 words
+
+## Part 35. State and Local Assistance, Subpart L. Drinking Water State Revolving Funds
+
+- [40 C.F.R. § 35.3500. Purpose, policy, and applicability](35.3500.md) · 313 words
+- [40 C.F.R. § 35.3505. Definitions](35.3505.md) · 558 words
+- [40 C.F.R. § 35.3510. Establishment of the DWSRF program](35.3510.md) · 464 words
+- [40 C.F.R. § 35.3515. Allotment and withholdings of funds](35.3515.md) · 825 words
+- [40 C.F.R. § 35.3520. Systems, projects, and project-related costs eligible for assistance from the Fund](35.3520.md) · 923 words
+- [40 C.F.R. § 35.3525. Authorized types of assistance from the Fund](35.3525.md) · 1,002 words
+- [40 C.F.R. § 35.3530. Limitations on uses of the Fund](35.3530.md) · 1,050 words
+- [40 C.F.R. § 35.3535. Authorized set-aside activities](35.3535.md) · 952 words
+- [40 C.F.R. § 35.3540. Requirements for funding set-aside activities](35.3540.md) · 648 words
+- [40 C.F.R. § 35.3545. Capitalization grant agreement](35.3545.md) · 495 words
+- [40 C.F.R. § 35.3550. Specific capitalization grant agreement requirements](35.3550.md) · 1,219 words
+- [40 C.F.R. § 35.3555. Intended Use Plan (IUP)](35.3555.md) · 1,405 words
+- [40 C.F.R. § 35.3560. General payment and cash draw rules](35.3560.md) · 520 words
+- [40 C.F.R. § 35.3565. Specific cash draw rules for authorized types of assistance from the Fund](35.3565.md) · 898 words
+- [40 C.F.R. § 35.3570. Reports and audits](35.3570.md) · 870 words
+- [40 C.F.R. § 35.3575. Application of Federal cross-cutting authorities (cross-cutters)](35.3575.md) · 367 words
+- [40 C.F.R. § 35.3580. Environmental review requirements](35.3580.md) · 1,091 words
+- [40 C.F.R. § 35.3585. Compliance assurance procedures](35.3585.md) · 332 words
+
+## Part 35. State and Local Assistance, Subpart M. Grants for Technical Assistance
+
+- [40 C.F.R. § 35.4000. Authority](35.4000.md) · 28 words
+- [40 C.F.R. § 35.4005. What is a Technical Assistance Grant?](35.4005.md) · 138 words
+- [40 C.F.R. § 35.4010. What does this subpart do?](35.4010.md) · 11 words
+- [40 C.F.R. § 35.4011. Do the general grant regulations apply to TAGs?](35.4011.md) · 35 words
+- [40 C.F.R. § 35.4012. If there appears to be a difference between the requirements of 2 CFR Parts 200 and 1500 and this subpart, which regulations should my group follow?](35.4012.md) · 68 words
+- [40 C.F.R. § 35.4015. Do certain words in this subpart have specific meaning?](35.4015.md) · 31 words
+- [40 C.F.R. § 35.4020. Is my community group eligible for a TAG?](35.4020.md) · 223 words
+- [40 C.F.R. § 35.4025. Is there any way my group can get a TAG if it is currently ineligible?](35.4025.md) · 147 words
+- [40 C.F.R. § 35.4030. Can I be part of a TAG group if I belong to an ineligible group?](35.4030.md) · 51 words
+- [40 C.F.R. § 35.4035. Does EPA use the same eligibility criteria for TAGs at “Federal facility” sites?](35.4035.md) · 43 words
+- [40 C.F.R. § 35.4040. How many groups can receive a TAG at one Superfund site?](35.4040.md) · 161 words
+- [40 C.F.R. § 35.4045. What requirements must my group meet as a TAG recipient?](35.4045.md) · 149 words
+- [40 C.F.R. § 35.4050. Must my group contribute toward the cost of a TAG?](35.4050.md) · 71 words
+- [40 C.F.R. § 35.4055. What if my group can't come up with the “matching funds?”](35.4055.md) · 139 words
+- [40 C.F.R. § 35.4060. How much money can my group receive through a TAG?](35.4060.md) · 125 words
+- [40 C.F.R. § 35.4065. How can my group get more than $50,000?](35.4065.md) · 263 words
+- [40 C.F.R. § 35.4070. How can my group spend TAG money?](35.4070.md) · 211 words
+- [40 C.F.R. § 35.4075. Are there things my group can't spend TAG money for?](35.4075.md) · 282 words
+- [40 C.F.R. § 35.4080. Does my group get a lump sum up front, or does EPA reimburse us for costs we incur?](35.4080.md) · 93 words
+- [40 C.F.R. § 35.4085. Can my group get an “advance payment” to help us get started?](35.4085.md) · 17 words
+- [40 C.F.R. § 35.4090. If my group is eligible for an advance payment, how do we get our funds?](35.4090.md) · 107 words
+- [40 C.F.R. § 35.4095. What can my group pay for with an advance payment?](35.4095.md) · 90 words
+- [40 C.F.R. § 35.4100. Can my group incur any costs prior to the award of our grant?](35.4100.md) · 88 words
+- [40 C.F.R. § 35.4105. What is the first step for getting a TAG?](35.4105.md) · 39 words
+- [40 C.F.R. § 35.4106. What information should an LOI include?](35.4106.md) · 57 words
+- [40 C.F.R. § 35.4110. What does EPA do once it receives the first LOI from a group?](35.4110.md) · 147 words
+- [40 C.F.R. § 35.4115. After the public notice that EPA has received an LOI, how much time does my group have to form a coalition or submit a separate LOI?](35.4115.md) · 54 words
+- [40 C.F.R. § 35.4120. What does my group do next?](35.4120.md) · 101 words
+- [40 C.F.R. § 35.4125. What else does my group need to do?](35.4125.md) · 64 words
+- [40 C.F.R. § 35.4130. What must be included in my group's budget?](35.4130.md) · 45 words
+- [40 C.F.R. § 35.4135. What period of time should my group's budget cover?](35.4135.md) · 37 words
+- [40 C.F.R. § 35.4140. What must be included in my group's work plan?](35.4140.md) · 83 words
+- [40 C.F.R. § 35.4145. How much time do my group or other interested groups have to submit a TAG application to EPA?](35.4145.md) · 147 words
+- [40 C.F.R. § 35.4150. What happens after my group submits its application to EPA?](35.4150.md) · 124 words
+- [40 C.F.R. § 35.4155. How does EPA decide whether to award a TAG to our group?](35.4155.md) · 79 words
+- [40 C.F.R. § 35.4160. What does EPA do if more than one group applies for a TAG at the same site?](35.4160.md) · 19 words
+- [40 C.F.R. § 35.4161. Does the TAG application process affect the schedule for work at my site?](35.4161.md) · 16 words
+- [40 C.F.R. § 35.4165. When does EPA award a TAG?](35.4165.md) · 55 words
+- [40 C.F.R. § 35.4170. What kinds of reporting does EPA require?](35.4170.md) · 241 words
+- [40 C.F.R. § 35.4175. What other reporting and record keeping requirements are there?](35.4175.md) · 73 words
+- [40 C.F.R. § 35.4180. Must my group keep financial records after we finish our TAG?](35.4180.md) · 86 words
+- [40 C.F.R. § 35.4185. What does my group do with reports our technical advisor prepares for us?](35.4185.md) · 42 words
+- [40 C.F.R. § 35.4190. How does my group identify a qualified technical advisor?](35.4190.md) · 144 words
+- [40 C.F.R. § 35.4195. Are there certain people my group cannot select to be our technical advisor, grant administrator, or other contractor under the grant?](35.4195.md) · 81 words
+- [40 C.F.R. § 35.4200. What restrictions apply to contractors my group procures for our TAG?](35.4200.md) · 34 words
+- [40 C.F.R. § 35.4205. How does my group procure a technical advisor or any other contractor?](35.4205.md) · 99 words
+- [40 C.F.R. § 35.4210. Must my group solicit and document bids for our procurements?](35.4210.md) · 262 words
+- [40 C.F.R. § 35.4215. What if my group can't find an adequate number of potential sources for a technical advisor or other contractor?](35.4215.md) · 27 words
+- [40 C.F.R. § 35.4220. How does my group ensure a prospective contractor does not have a conflict of interest?](35.4220.md) · 119 words
+- [40 C.F.R. § 35.4225. What if my group decides a prospective contractor has a conflict of interest?](35.4225.md) · 35 words
+- [40 C.F.R. § 35.4230. What are my group's contractual responsibilities once we procure a contractor?](35.4230.md) · 85 words
+- [40 C.F.R. § 35.4235. Are there specific provisions my group's contract(s) must contain?](35.4235.md) · 159 words
+- [40 C.F.R. § 35.4240. What provisions must my group's TAG contractor comply with if it subcontracts?](35.4240.md) · 83 words
+- [40 C.F.R. § 35.4245. How does my group resolve a disagreement with EPA regarding our TAG?](35.4245.md) · 39 words
+- [40 C.F.R. § 35.4250. Under what circumstances would EPA terminate my group's TAG?](35.4250.md) · 59 words
+- [40 C.F.R. § 35.4255. Can my group terminate our TAG?](35.4255.md) · 22 words
+- [40 C.F.R. § 35.4260. What other steps might EPA take if my group fails to comply with the terms and conditions of our award?](35.4260.md) · 89 words
+- [40 C.F.R. § 35.4265. How does my group close out our TAG?](35.4265.md) · 108 words
+- [40 C.F.R. § 35.4270. Definitions](35.4270.md) · 1,397 words
+- [40 C.F.R. § 35.4275. Where can my group get the documents this subpart references (for example Whitehouse OMB circulars, eCFR and tag Web site, EPA HQ/Regional offices, grant forms)?](35.4275.md) · 212 words
+
+## Part 35. State and Local Assistance, Subpart O. Cooperative Agreements and Superfund State Contracts for Superfund Response Actions
+
+- [40 C.F.R. § 35.6000. Authority](35.6000.md) · 27 words
+- [40 C.F.R. § 35.6005. Purpose and scope](35.6005.md) · 166 words
+- [40 C.F.R. § 35.6010. Indian Tribe and intertribal consortium eligibility](35.6010.md) · 198 words
+- [40 C.F.R. § 35.6015. Definitions](35.6015.md) · 1,881 words
+- [40 C.F.R. § 35.6020. Requirements for both applicants and recipients](35.6020.md) · 30 words
+- [40 C.F.R. § 35.6025. Exceptions from this subpart](35.6025.md) · 29 words
+- [40 C.F.R. § 35.6050. Eligibility for pre-remedial Cooperative Agreements](35.6050.md) · 13 words
+- [40 C.F.R. § 35.6055. State-lead pre-remedial Cooperative Agreements](35.6055.md) · 350 words
+- [40 C.F.R. § 35.6060. Political subdivision-lead pre-remedial Cooperative Agreements](35.6060.md) · 69 words
+- [40 C.F.R. § 35.6070. Indian Tribe-lead pre-remedial Cooperative Agreements](35.6070.md) · 28 words
+- [40 C.F.R. § 35.6100. Eligibility for remedial Cooperative Agreements](35.6100.md) · 13 words
+- [40 C.F.R. § 35.6105. State-lead remedial Cooperative Agreements](35.6105.md) · 1,152 words
+- [40 C.F.R. § 35.6110. Indian Tribe-lead remedial Cooperative Agreements](35.6110.md) · 132 words
+- [40 C.F.R. § 35.6115. Political subdivision-lead remedial Cooperative Agreements](35.6115.md) · 173 words
+- [40 C.F.R. § 35.6120. Notification of the out-of-State or out-of-an-Indian-Tribal-area-of-Indian-country transfer of CERCLA waste](35.6120.md) · 249 words
+- [40 C.F.R. § 35.6145. Eligibility for enforcement Cooperative Agreements](35.6145.md) · 190 words
+- [40 C.F.R. § 35.6150. Activities eligible for funding under enforcement Cooperative Agreements](35.6150.md) · 128 words
+- [40 C.F.R. § 35.6155. State, political subdivision or Indian Tribe-lead enforcement Cooperative Agreements](35.6155.md) · 187 words
+- [40 C.F.R. § 35.6200. Eligibility for removal Cooperative Agreements](35.6200.md) · 23 words
+- [40 C.F.R. § 35.6205. Removal Cooperative Agreements](35.6205.md) · 388 words
+- [40 C.F.R. § 35.6215. Eligibility for Core Program Cooperative Agreements](35.6215.md) · 122 words
+- [40 C.F.R. § 35.6220. General](35.6220.md) · 75 words
+- [40 C.F.R. § 35.6225. Activities eligible for funding under Core Program Cooperative Agreements](35.6225.md) · 332 words
+- [40 C.F.R. § 35.6230. Application requirements](35.6230.md) · 207 words
+- [40 C.F.R. § 35.6235. Cost sharing](35.6235.md) · 145 words
+- [40 C.F.R. § 35.6240. Eligibility for support agency Cooperative Agreements](35.6240.md) · 39 words
+- [40 C.F.R. § 35.6245. Allowable activities](35.6245.md) · 67 words
+- [40 C.F.R. § 35.6250. Support agency Cooperative Agreement requirements](35.6250.md) · 99 words
+- [40 C.F.R. § 35.6260. Combining Cooperative Agreement sites and activities](35.6260.md) · 175 words
+- [40 C.F.R. § 35.6270. Standards for financial management systems](35.6270.md) · 424 words
+- [40 C.F.R. § 35.6275. Period of availability of funds](35.6275.md) · 78 words
+- [40 C.F.R. § 35.6280. Payments](35.6280.md) · 256 words
+- [40 C.F.R. § 35.6285. Recipient payment of response costs](35.6285.md) · 769 words
+- [40 C.F.R. § 35.6290. Program income](35.6290.md) · 50 words
+- [40 C.F.R. § 35.6300. General personal property acquisition and use requirements](35.6300.md) · 102 words
+- [40 C.F.R. § 35.6305. Obtaining supplies](35.6305.md) · 60 words
+- [40 C.F.R. § 35.6310. Obtaining equipment](35.6310.md) · 19 words
+- [40 C.F.R. § 35.6315. Alternative methods for obtaining property](35.6315.md) · 482 words
+- [40 C.F.R. § 35.6320. Usage rate](35.6320.md) · 124 words
+- [40 C.F.R. § 35.6325. Title and EPA interest in CERCLA-funded property](35.6325.md) · 184 words
+- [40 C.F.R. § 35.6330. Title to federally owned property](35.6330.md) · 11 words
+- [40 C.F.R. § 35.6335. Property management standards](35.6335.md) · 265 words
+- [40 C.F.R. § 35.6340. Disposal of CERCLA-funded property](35.6340.md) · 401 words
+- [40 C.F.R. § 35.6345. Equipment disposal options](35.6345.md) · 112 words
+- [40 C.F.R. § 35.6350. Disposal of federally owned property](35.6350.md) · 39 words
+- [40 C.F.R. § 35.6400. Acquisition and transfer of interest](35.6400.md) · 139 words
+- [40 C.F.R. § 35.6405. Use](35.6405.md) · 15 words
+- [40 C.F.R. § 35.6450. General requirements](35.6450.md) · 30 words
+- [40 C.F.R. § 35.6500. General requirements](35.6500.md) · 90 words
+- [40 C.F.R. § 35.6550. Procurement system standards](35.6550.md) · 999 words
+- [40 C.F.R. § 35.6555. Competition](35.6555.md) · 413 words
+- [40 C.F.R. § 35.6565. Procurement methods](35.6565.md) · 757 words
+- [40 C.F.R. § 35.6570. Use of the same engineer during subsequent phases of response](35.6570.md) · 229 words
+- [40 C.F.R. § 35.6575. Restrictions on types of contracts](35.6575.md) · 104 words
+- [40 C.F.R. § 35.6585. Cost and price analysis](35.6585.md) · 224 words
+- [40 C.F.R. § 35.6590. Bonding and insurance](35.6590.md) · 72 words
+- [40 C.F.R. § 35.6595. Contract provisions](35.6595.md) · 194 words
+- [40 C.F.R. § 35.6600. Contractor claims](35.6600.md) · 258 words
+- [40 C.F.R. § 35.6605. Privity of contract](35.6605.md) · 21 words
+- [40 C.F.R. § 35.6610. Contracts awarded by a contractor](35.6610.md) · 117 words
+- [40 C.F.R. § 35.6650. Progress reports](35.6650.md) · 205 words
+- [40 C.F.R. § 35.6655. Notification of significant developments](35.6655.md) · 103 words
+- [40 C.F.R. § 35.6660. Property inventory reports](35.6660.md) · 218 words
+- [40 C.F.R. § 35.6670. Financial reports](35.6670.md) · 175 words
+- [40 C.F.R. § 35.6700. Project records](35.6700.md) · 420 words
+- [40 C.F.R. § 35.6705. Records retention](35.6705.md) · 223 words
+- [40 C.F.R. § 35.6710. Records access](35.6710.md) · 71 words
+- [40 C.F.R. § 35.6750. Modifications](35.6750.md) · 21 words
+- [40 C.F.R. § 35.6755. Monitoring program performance](35.6755.md) · 16 words
+- [40 C.F.R. § 35.6760. Remedies for noncompliance and termination](35.6760.md) · 36 words
+- [40 C.F.R. § 35.6765. Non-Federal audit](35.6765.md) · 18 words
+- [40 C.F.R. § 35.6770. Disputes](35.6770.md) · 19 words
+- [40 C.F.R. § 35.6775. Exclusion of third-party benefits](35.6775.md) · 11 words
+- [40 C.F.R. § 35.6780. Closeout](35.6780.md) · 70 words
+- [40 C.F.R. § 35.6785. Collection of amounts due](35.6785.md) · 17 words
+- [40 C.F.R. § 35.6790. Specific conditions](35.6790.md) · 34 words
+- [40 C.F.R. § 35.6800. Superfund State Contract](35.6800.md) · 103 words
+- [40 C.F.R. § 35.6805. Contents of an SSC](35.6805.md) · 1,028 words
+- [40 C.F.R. § 35.6815. Administrative requirements](35.6815.md) · 498 words
+- [40 C.F.R. § 35.6820. Conclusion of the SSC](35.6820.md) · 139 words
+
+## Part 35. State and Local Assistance, Subpart P. Financial Assistance for the National Estuary Program
+
+- [40 C.F.R. § 35.9000. Applicability](35.9000.md) · 59 words
+- [40 C.F.R. § 35.9005. Purpose](35.9005.md) · 31 words
+- [40 C.F.R. § 35.9010. Definitions](35.9010.md) · 176 words
+- [40 C.F.R. § 35.9015. Summary of annual process](35.9015.md) · 233 words
+- [40 C.F.R. § 35.9020. Planning targets](35.9020.md) · 84 words
+- [40 C.F.R. § 35.9030. Work program](35.9030.md) · 77 words
+- [40 C.F.R. § 35.9035. Budget period](35.9035.md) · 19 words
+- [40 C.F.R. § 35.9040. Application for assistance](35.9040.md) · 181 words
+- [40 C.F.R. § 35.9045. EPA action on application](35.9045.md) · 272 words
+- [40 C.F.R. § 35.9050. Assistance amount](35.9050.md) · 104 words
+- [40 C.F.R. § 35.9055. Evaluation of recipient performance](35.9055.md) · 136 words
+- [40 C.F.R. § 35.9060. Maximum Federal share](35.9060.md) · 67 words
+- [40 C.F.R. § 35.9065. Limitations](35.9065.md) · 261 words
+- [40 C.F.R. § 35.9070. National program assistance agreements](35.9070.md) · 75 words
+
+## Part 35. State and Local Assistance, Subpart Q. Credit Assistance for Water Infrastructure Projects
+
+- [40 C.F.R. § 35.10000. Purpose](35.10000.md) · 12 words
+- [40 C.F.R. § 35.10005. Definitions](35.10005.md) · 1,304 words
+- [40 C.F.R. § 35.10010. Limitations on assistance](35.10010.md) · 805 words
+- [40 C.F.R. § 35.10015. Application process](35.10015.md) · 359 words
+- [40 C.F.R. § 35.10020. Small community set-aside](35.10020.md) · 67 words
+- [40 C.F.R. § 35.10025. Federal requirements](35.10025.md) · 457 words
+- [40 C.F.R. § 35.10026. Federal flood risk management standard](35.10026.md) · 485 words
+- [40 C.F.R. § 35.10030. American iron and steel](35.10030.md) · 304 words
+- [40 C.F.R. § 35.10035. Labor standards](35.10035.md) · 48 words
+- [40 C.F.R. § 35.10040. Investment-grade ratings](35.10040.md) · 167 words
+- [40 C.F.R. § 35.10045. Threshold criteria](35.10045.md) · 295 words
+- [40 C.F.R. § 35.10050. Use of existing financing mechanisms](35.10050.md) · 195 words
+- [40 C.F.R. § 35.10055. Selection criteria](35.10055.md) · 498 words
+- [40 C.F.R. § 35.10060. Term sheets and approvals](35.10060.md) · 88 words
+- [40 C.F.R. § 35.10065. Closing on the credit agreement](35.10065.md) · 242 words
+- [40 C.F.R. § 35.10070. Credit agreement](35.10070.md) · 749 words
+- [40 C.F.R. § 35.10075. Reporting requirements](35.10075.md) · 87 words
+- [40 C.F.R. § 35.10080. Fees](35.10080.md) · 557 words

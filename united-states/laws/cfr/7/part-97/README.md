@@ -1,0 +1,78 @@
+# 7 C.F.R. Part 97. Plant Variety and Protection
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 72 sections, 9,778 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 97. Plant Variety and Protection
+
+- [7 C.F.R. § 97.1. General](97.1.md) · 84 words
+- [7 C.F.R. § 97.2. Meaning of words](97.2.md) · 553 words
+- [7 C.F.R. § 97.3. Plant Variety Protection Board](97.3.md) · 215 words
+- [7 C.F.R. § 97.5. General requirements](97.5.md) · 550 words
+- [7 C.F.R. § 97.6. Application for certificate](97.6.md) · 243 words
+- [7 C.F.R. § 97.7. Deposit of Voucher Specimen](97.7.md) · 1,457 words
+- [7 C.F.R. § 97.8. Specimen requirements](97.8.md) · 206 words
+- [7 C.F.R. § 97.9. Drawings and photographs](97.9.md) · 111 words
+- [7 C.F.R. § 97.10. Parts of an application to be filed together](97.10.md) · 26 words
+- [7 C.F.R. § 97.11. Application accepted and filed when received](97.11.md) · 87 words
+- [7 C.F.R. § 97.12. Number and filing date of an application](97.12.md) · 108 words
+- [7 C.F.R. § 97.13. When the owner is deceased or legally incapacitated](97.13.md) · 69 words
+- [7 C.F.R. § 97.14. Joint applicants](97.14.md) · 292 words
+- [7 C.F.R. § 97.15. Assigned varieties and certificates](97.15.md) · 56 words
+- [7 C.F.R. § 97.16. Amendment by applicant](97.16.md) · 117 words
+- [7 C.F.R. § 97.17. Papers of completed application to be retained](97.17.md) · 46 words
+- [7 C.F.R. § 97.18. Applications handled in confidence](97.18.md) · 261 words
+- [7 C.F.R. § 97.19. Publication of pending applications](97.19.md) · 149 words
+- [7 C.F.R. § 97.20. Abandonment for failure to respond within the time limit](97.20.md) · 174 words
+- [7 C.F.R. § 97.21. Extension of time for a reply](97.21.md) · 76 words
+- [7 C.F.R. § 97.22. Revival of an application abandoned for failure to reply](97.22.md) · 94 words
+- [7 C.F.R. § 97.23. Voluntary withdrawal and abandonment of an application](97.23.md) · 107 words
+- [7 C.F.R. § 97.24. Assignee](97.24.md) · 26 words
+- [7 C.F.R. § 97.100. Examination of applications](97.100.md) · 94 words
+- [7 C.F.R. § 97.101. Notice of allowance](97.101.md) · 91 words
+- [7 C.F.R. § 97.102. Amendments after allowance](97.102.md) · 21 words
+- [7 C.F.R. § 97.103. Issuance of a certificate](97.103.md) · 91 words
+- [7 C.F.R. § 97.104. Application or certificate abandoned](97.104.md) · 262 words
+- [7 C.F.R. § 97.105. Denial of an application](97.105.md) · 245 words
+- [7 C.F.R. § 97.106. Reply by applicant; request for reconsideration](97.106.md) · 204 words
+- [7 C.F.R. § 97.107. Reconsideration and final action](97.107.md) · 74 words
+- [7 C.F.R. § 97.108. Amendments after final action](97.108.md) · 86 words
+- [7 C.F.R. § 97.120. Corrected certificate—office mistake](97.120.md) · 45 words
+- [7 C.F.R. § 97.121. Corrected certificate—applicant's mistake](97.121.md) · 125 words
+- [7 C.F.R. § 97.122. Certified seed only election](97.122.md) · 45 words
+- [7 C.F.R. § 97.130. Recording of assignments](97.130.md) · 198 words
+- [7 C.F.R. § 97.131. Conditional assignments](97.131.md) · 53 words
+- [7 C.F.R. § 97.132. Assignment records open to public inspection](97.132.md) · 140 words
+- [7 C.F.R. § 97.140. After filing](97.140.md) · 71 words
+- [7 C.F.R. § 97.141. After issuance](97.141.md) · 73 words
+- [7 C.F.R. § 97.142. For testing or increase](97.142.md) · 50 words
+- [7 C.F.R. § 97.143. Certified seed only](97.143.md) · 127 words
+- [7 C.F.R. § 97.144. Additional marking or labeling](97.144.md) · 23 words
+- [7 C.F.R. § 97.150. Right to be represented](97.150.md) · 19 words
+- [7 C.F.R. § 97.151. Authorization](97.151.md) · 31 words
+- [7 C.F.R. § 97.152. Revocation of authorization; withdrawal](97.152.md) · 108 words
+- [7 C.F.R. § 97.153. Persons recognized](97.153.md) · 26 words
+- [7 C.F.R. § 97.154. Government employees](97.154.md) · 59 words
+- [7 C.F.R. § 97.155. Signatures](97.155.md) · 41 words
+- [7 C.F.R. § 97.156. Addresses](97.156.md) · 34 words
+- [7 C.F.R. § 97.157. Professional conduct](97.157.md) · 29 words
+- [7 C.F.R. § 97.175. Fees and charges](97.175.md) · 213 words
+- [7 C.F.R. § 97.176. Fees payable in advance](97.176.md) · 39 words
+- [7 C.F.R. § 97.177. Method of payment](97.177.md) · 64 words
+- [7 C.F.R. § 97.178. Refunds](97.178.md) · 107 words
+- [7 C.F.R. § 97.179. Copies and certified copies](97.179.md) · 72 words
+- [7 C.F.R. § 97.190. When open records are available](97.190.md) · 31 words
+- [7 C.F.R. § 97.200. Protests to the grant of a certificate](97.200.md) · 36 words
+- [7 C.F.R. § 97.201. Protest proceedings](97.201.md) · 316 words
+- [7 C.F.R. § 97.300. Petition to the Secretary](97.300.md) · 182 words
+- [7 C.F.R. § 97.301. Commissioner's answer](97.301.md) · 80 words
+- [7 C.F.R. § 97.302. Decision by the Secretary](97.302.md) · 71 words
+- [7 C.F.R. § 97.303. Action following the decision](97.303.md) · 125 words
+- [7 C.F.R. § 97.400. Extensions of time](97.400.md) · 41 words
+- [7 C.F.R. § 97.401. Miscellaneous provisions](97.401.md) · 79 words
+- [7 C.F.R. § 97.402. Service of papers](97.402.md) · 85 words
+- [7 C.F.R. § 97.403. Manner of service](97.403.md) · 164 words
+- [7 C.F.R. § 97.500. Appeal to U.S. Courts](97.500.md) · 103 words
+- [7 C.F.R. § 97.600. Administrative provisions](97.600.md) · 77 words
+- [7 C.F.R. § 97.700. Public interest in wide usage](97.700.md) · 203 words
+- [7 C.F.R. § 97.800. Publication of public variety descriptions](97.800.md) · 43 words
+- [7 C.F.R. § 97.900. Form of official identification symbol](97.900.md) · 75 words

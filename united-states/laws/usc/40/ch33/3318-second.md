@@ -1,0 +1,45 @@
+---
+id: us/usc/40/3318-second
+citation: 40 U.S.C. § 3318 (the second section 3318)
+title: Availability of Federal building project information
+place: us
+code: us/usc/40
+article: "Part A. General, Chapter 33. Acquisition, Construction, and Alteration"
+as_of: "Public Law 119-162 (December 12, 2026), except Public Law 119-155"
+status: as_of_source
+words: 262
+index: toc
+source: "https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc40@119-162not155.zip"
+---
+
+# 40 U.S.C. § 3318 (the second section 3318). Availability of Federal building project information
+
+*Source:* (Added Pub. L. 116–333, § 2(a), Jan. 13, 2021, 134 Stat. 5113.)
+
+(a) In General.—Not later than 180 days after the date of enactment of this section, and, at a minimum, on a quarterly basis thereafter, the Administrator shall make publicly available on a subpage of the website of the General Services Administration all prospectuses submitted pursuant to sections 3307 and 3316, and associated information subject to the following requirements:
+
+(1) The Administrator shall maintain such information in an easily accessible and readable, organized, downloadable, and searchable format.
+
+(2) The Administrator shall ensure the information is current and prospectuses and associated information updated on a regular basis.
+
+(3) The information required under this section shall be inclusive for a period of not less than 10 years.
+
+(4) The information shall include—
+
+(A) the last date on which the relevant webpage was updated;
+
+(B) approval dates of respective authorizing resolutions by each committee of jurisdiction, if applicable;
+
+(C) copies of respective committee of jurisdiction resolutions authorizing such prospectuses, as appropriate;
+
+(D) cross-references to any resubmitted or amended prospectuses and associated resolutions; and
+
+(E) such other information as determined by the Administrator.
+
+(b) Definitions.—In this section, the following definitions apply:
+
+(1) Prospectus.—The term “prospectus” means prospectuses, building surveys, and factsheets submitted to the committees of jurisdiction pursuant to sections 3307 and 3316.
+
+(2) Committees of jurisdiction.—The term “committees of jurisdiction” means the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Environment and Public Works of the Senate.
+
+(3) Associated information.—The term “associated information” means resolutions approved by the committees of jurisdiction and other information as required pursuant to subsection (a).

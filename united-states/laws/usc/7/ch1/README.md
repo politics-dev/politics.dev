@@ -1,0 +1,80 @@
+# 7 U.S.C. Chapter 1. Commodity Exchanges
+
+[Title 7. Agriculture](../README.md). Code id: `us/usc/7`. 74 sections in force, 88,137 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 1. Commodity Exchanges
+
+- [7 U.S.C. § 1. Short title](1.md) · 10 words
+- [7 U.S.C. § 1a. Definitions](1a.md) · 8,939 words
+- [7 U.S.C. § 1b. Requirements of Secretary of the Treasury regarding exemption of foreign exchange swaps and foreign exchange forwards from definition of the term “swap”](1b.md) · 294 words
+- [7 U.S.C. § 2. Jurisdiction of Commission; liability of principal for act of agent; Commodity Futures Trading Commission; transaction in interstate commerce](2.md) · 13,976 words
+- [7 U.S.C. § 5. Findings and purpose](5.md) · 167 words
+- [7 U.S.C. § 6. Regulation of futures trading and foreign transactions](6.md) · 2,624 words
+- [7 U.S.C. § 6a. Excessive speculation](6a.md) · 2,403 words
+- [7 U.S.C. § 6b. Contracts designed to defraud or mislead](6b.md) · 849 words
+- [7 U.S.C. § 6b–1. Enforcement authority](6b-1.md) · 402 words
+- [7 U.S.C. § 6c. Prohibited transactions](6c.md) · 2,256 words
+- [7 U.S.C. § 6d. Dealing by unregistered futures commission merchants or introducing brokers prohibited; duties in handling customer receipts; conflict-of-interest systems and procedures; Chief Compliance Officer; rules to avoid duplicative regulations; swap requirements; portfolio margining accounts](6d.md) · 1,758 words
+- [7 U.S.C. § 6e. Dealings by unregistered floor trader or broker prohibited](6e.md) · 94 words
+- [7 U.S.C. § 6f. Registration and financial requirements; risk assessment](6f.md) · 2,360 words
+- [7 U.S.C. § 6g. Reporting and recordkeeping](6g.md) · 398 words
+- [7 U.S.C. § 6h. False self-representation as registered entity member prohibited](6h.md) · 103 words
+- [7 U.S.C. § 6i. Reports of deals equal to or in excess of trading limits; books and records; cash and controlled transactions](6i.md) · 359 words
+- [7 U.S.C. § 6j. Restrictions on dual trading in security futures products on designated contract markets and registered derivatives transaction execution facilities](6j.md) · 360 words
+- [7 U.S.C. § 6k. Registration of associates of futures commission merchants, commodity pool operators, and commodity trading advisors; required disclosure of disqualifications; exemptions for associated persons](6k.md) · 1,034 words
+- [7 U.S.C. § 6l. Commodity trading advisors and commodity pool operators; Congressional finding](6l.md) · 137 words
+- [7 U.S.C. § 6m. Use of mails or other means or instrumentalities of interstate commerce by commodity trading advisors and commodity pool operators; relation to other law](6m.md) · 502 words
+- [7 U.S.C. § 6n. Registration of commodity trading advisors and commodity pool operators; application; expiration and renewal; record keeping and reports; disclosure; statements of account](6n.md) · 542 words
+- [7 U.S.C. § 6o. Fraud and misrepresentation by commodity trading advisors, commodity pool operators, and associated persons](6o.md) · 223 words
+- [7 U.S.C. § 6p. Standards and examinations](6p.md) · 310 words
+- [7 U.S.C. § 6q. Special procedures to encourage and facilitate bona fide hedging by agricultural producers](6q.md) · 209 words
+- [7 U.S.C. § 6r. Reporting and recordkeeping for uncleared swaps](6r.md) · 573 words
+- [7 U.S.C. § 6s. Registration and regulation of swap dealers and major swap participants](6s.md) · 3,925 words
+- [7 U.S.C. § 6t. Large swap trader reporting](6t.md) · 424 words
+- [7 U.S.C. § 7. Designation of boards of trade as contract markets](7.md) · 1,695 words
+- [7 U.S.C. § 7a–1. Derivatives clearing organizations](7a-1.md) · 3,243 words
+- [7 U.S.C. § 7a–2. Common provisions applicable to registered entities](7a-2.md) · 1,324 words
+- [7 U.S.C. § 7b. Suspension or revocation of designation as registered entity](7b.md) · 69 words
+- [7 U.S.C. § 7b–1. Designation of securities exchanges and associations as contract markets](7b-1.md) · 562 words
+- [7 U.S.C. § 7b–2. Privacy](7b-2.md) · 127 words
+- [7 U.S.C. § 7b–3. Swap execution facilities](7b-3.md) · 1,987 words
+- [7 U.S.C. § 8. Application for designation as contract market or derivatives transaction execution facility; time; suspension or revocation of designation; hearing; review by court of appeals](8.md) · 678 words
+- [7 U.S.C. § 9. Prohibition regarding manipulation and false information](9.md) · 1,536 words
+- [7 U.S.C. § 9a. Assessment of money penalties](9a.md) · 418 words
+- [7 U.S.C. § 9b. Rules prohibiting deceptive and other abusive telemarketing acts or practices](9b.md) · 232 words
+- [7 U.S.C. § 9c. Notice of investigations and enforcement actions](9c.md) · 98 words
+- [7 U.S.C. § 10a. Cooperative associations and corporations, exclusion from board of trade; rules of board inapplicable to payment of compensation by association](10a.md) · 466 words
+- [7 U.S.C. § 11. Vacation on request of designation or registration as “registered entity”; redesignation or reregistration](11.md) · 163 words
+- [7 U.S.C. § 12. Public disclosure](12.md) · 1,822 words
+- [7 U.S.C. § 12a. Registration of commodity dealers and associated persons; regulation of registered entities](12a.md) · 3,660 words
+- [7 U.S.C. § 12b. Trading ban violations; prohibition](12b.md) · 61 words
+- [7 U.S.C. § 12c. Disciplinary actions](12c.md) · 419 words
+- [7 U.S.C. § 12d. Commission action for noncompliance with export sales reporting requirements](12d.md) · 107 words
+- [7 U.S.C. § 13. Violations generally; punishment; costs of prosecution](13.md) · 1,529 words
+- [7 U.S.C. § 13–1. Violations, prohibition against dealings in motion picture box office receipts or onion futures; punishment](13-1.md) · 98 words
+- [7 U.S.C. § 13a. Nonenforcement of rules of government or other violations; cease and desist orders; fines and penalties; imprisonment; misdemeanor; separate offenses](13a.md) · 446 words
+- [7 U.S.C. § 13a–1. Enjoining or restraining violations](13a-1.md) · 817 words
+- [7 U.S.C. § 13a–2. Jurisdiction of States](13a-2.md) · 800 words
+- [7 U.S.C. § 13b. Manipulations or other violations; cease and desist orders against persons other than registered entities; punishment](13b.md) · 227 words
+- [7 U.S.C. § 13c. Responsibility as principal; minor violations](13c.md) · 228 words
+- [7 U.S.C. § 15b. Cotton futures contracts](15b.md) · 2,831 words
+- [7 U.S.C. § 16. Commission operations](16.md) · 981 words
+- [7 U.S.C. § 16a. Service fees and National Futures Association study](16a.md) · 490 words
+- [7 U.S.C. § 17. Separability](17.md) · 43 words
+- [7 U.S.C. § 17a. Separability of 1936 amendment](17a.md) · 81 words
+- [7 U.S.C. § 17b. Separability of 1968 amendment](17b.md) · 103 words
+- [7 U.S.C. § 18. Complaints against registered persons](18.md) · 1,369 words
+- [7 U.S.C. § 19. Consideration of costs and benefits and antitrust laws](19.md) · 235 words
+- [7 U.S.C. § 20. Market reports](20.md) · 228 words
+- [7 U.S.C. § 21. Registered futures associations](21.md) · 5,238 words
+- [7 U.S.C. § 22. Research and information programs; reports to Congress](22.md) · 120 words
+- [7 U.S.C. § 23. Standardized contracts for certain commodities](23.md) · 676 words
+- [7 U.S.C. § 24. Customer property with respect to commodity broker debtors; definitions](24.md) · 248 words
+- [7 U.S.C. § 24a. Swap data repositories](24a.md) · 1,283 words
+- [7 U.S.C. § 25. Private rights of action](25.md) · 1,806 words
+- [7 U.S.C. § 26. Commodity whistleblower incentives and protection](26.md) · 2,650 words
+- [7 U.S.C. § 27. Definitions](27.md) · 313 words
+- [7 U.S.C. § 27a. Exclusion of identified banking product](27a.md) · 375 words
+- [7 U.S.C. § 27c. Exclusion of certain other identified banking products](27c.md) · 280 words
+- [7 U.S.C. § 27d. Administration of the predominance test](27d.md) · 594 words
+- [7 U.S.C. § 27f. Contract enforcement](27f.md) · 150 words

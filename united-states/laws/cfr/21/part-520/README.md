@@ -1,0 +1,294 @@
+# 21 C.F.R. Part 520. Oral Dosage Form New Animal Drugs
+
+[Title 21. Food and Drugs](../README.md). Code id: `us/cfr/21`. 288 sections, 58,317 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 520. Oral Dosage Form New Animal Drugs
+
+- [21 C.F.R. § 520.23. Acepromazine](520.23.md) · 108 words
+- [21 C.F.R. § 520.28. Acetazolamide](520.28.md) · 88 words
+- [21 C.F.R. § 520.35. Afoxolaner, moxidectin, and pyrantel](520.35.md) · 284 words
+- [21 C.F.R. § 520.38a. Albendazole suspension](520.38a.md) · 447 words
+- [21 C.F.R. § 520.38b. Albendazole paste](520.38b.md) · 215 words
+- [21 C.F.R. § 520.43. Afoxolaner](520.43.md) · 155 words
+- [21 C.F.R. § 520.48. Altrenogest](520.48.md) · 209 words
+- [21 C.F.R. § 520.62. Aminopentamide](520.62.md) · 157 words
+- [21 C.F.R. § 520.82a. Aminopropazine](520.82a.md) · 91 words
+- [21 C.F.R. § 520.82b. Aminopropazine and neomycin](520.82b.md) · 102 words
+- [21 C.F.R. § 520.88a. Amoxicillin trihydrate film-coated tablets](520.88a.md) · 224 words
+- [21 C.F.R. § 520.88b. Amoxicillin trihydrate for oral suspension](520.88b.md) · 369 words
+- [21 C.F.R. § 520.88c. Amoxicillin trihydrate oral suspension](520.88c.md) · 118 words
+- [21 C.F.R. § 520.88d. Amoxicillin trihydrate soluble powder](520.88d.md) · 132 words
+- [21 C.F.R. § 520.88e. Amoxicillin trihydrate boluses](520.88e.md) · 121 words
+- [21 C.F.R. § 520.88f. Amoxicillin trihydrate tablets](520.88f.md) · 118 words
+- [21 C.F.R. § 520.88g. Amoxicillin and clavulanate potassium tablets](520.88g.md) · 353 words
+- [21 C.F.R. § 520.88h. Amoxicillin trihydrate and clavulanate potassium for oral suspension](520.88h.md) · 351 words
+- [21 C.F.R. § 520.90a. Ampicillin tablets](520.90a.md) · 173 words
+- [21 C.F.R. § 520.90b. Ampicillin capsules](520.90b.md) · 209 words
+- [21 C.F.R. § 520.90c. Ampicillin boluses](520.90c.md) · 105 words
+- [21 C.F.R. § 520.100. Amprolium](520.100.md) · 299 words
+- [21 C.F.R. § 520.110. Apramycin sulfate soluble powder](520.110.md) · 131 words
+- [21 C.F.R. § 520.136. Atinvicitinib tablets](520.136.md) · 91 words
+- [21 C.F.R. § 520.154a. Bacitracin methylenedisalicylate](520.154a.md) · 330 words
+- [21 C.F.R. § 520.154b. Bacitracin methylenedisalicylate and streptomycin sulfate powder](520.154b.md) · 115 words
+- [21 C.F.R. § 520.154c. Bacitracin zinc soluble powder](520.154c.md) · 155 words
+- [21 C.F.R. § 520.170. Bexagliflozin](520.170.md) · 94 words
+- [21 C.F.R. § 520.222. Bunamidine hydrochloride](520.222.md) · 179 words
+- [21 C.F.R. § 520.246. Butorphanol tablets](520.246.md) · 112 words
+- [21 C.F.R. § 520.260. ](520.260.md) · 257 words
+- [21 C.F.R. § 520.292. Capromorelin](520.292.md) · 135 words
+- [21 C.F.R. § 520.301. Caramiphen ethanedisulfonate and ammonium chloride tablets](520.301.md) · 58 words
+- [21 C.F.R. § 520.302. Carnidazole tablets](520.302.md) · 84 words
+- [21 C.F.R. § 520.304. Carprofen](520.304.md) · 240 words
+- [21 C.F.R. § 520.314. Cefadroxil](520.314.md) · 171 words
+- [21 C.F.R. § 520.370. Cefpodoxime tablets](520.370.md) · 184 words
+- [21 C.F.R. § 520.376. Cephalexin](520.376.md) · 85 words
+- [21 C.F.R. § 520.390a. Chloramphenicol tablets](520.390a.md) · 194 words
+- [21 C.F.R. § 520.390b. Chloramphenicol capsules](520.390b.md) · 114 words
+- [21 C.F.R. § 520.390c. Chloramphenicol palmitate oral suspension](520.390c.md) · 138 words
+- [21 C.F.R. § 520.434. Chlorphenesin carbamate tablets](520.434.md) · 135 words
+- [21 C.F.R. § 520.441. Chlortetracycline powder](520.441.md) · 1,538 words
+- [21 C.F.R. § 520.443. Chlortetracycline tablets and boluses](520.443.md) · 412 words
+- [21 C.F.R. § 520.445. Chlortetracycline and sulfamethazine powder](520.445.md) · 160 words
+- [21 C.F.R. § 520.446. Clindamycin capsules and tablets](520.446.md) · 256 words
+- [21 C.F.R. § 520.447. Clindamycin solution](520.447.md) · 252 words
+- [21 C.F.R. § 520.452. Clenbuterol syrup](520.452.md) · 241 words
+- [21 C.F.R. § 520.455. Clomipramine](520.455.md) · 107 words
+- [21 C.F.R. § 520.462. Clorsulon drench](520.462.md) · 133 words
+- [21 C.F.R. § 520.522. Cyclosporine](520.522.md) · 372 words
+- [21 C.F.R. § 520.530. Cythioate oral liquid](520.530.md) · 70 words
+- [21 C.F.R. § 520.531. Cythioate tablets](520.531.md) · 91 words
+- [21 C.F.R. § 520.534. Decoquinate](520.534.md) · 104 words
+- [21 C.F.R. § 520.538. Deracoxib](520.538.md) · 171 words
+- [21 C.F.R. § 520.540a. Dexamethasone powder](520.540a.md) · 148 words
+- [21 C.F.R. § 520.540b. Dexamethasone tablets and boluses](520.540b.md) · 224 words
+- [21 C.F.R. § 520.540c. Dexamethasone chewable tablets](520.540c.md) · 106 words
+- [21 C.F.R. § 520.563. Diatrizoate](520.563.md) · 109 words
+- [21 C.F.R. § 520.580. Dichlorophene and toluene](520.580.md) · 244 words
+- [21 C.F.R. § 520.581. Dichlorophene tablets](520.581.md) · 105 words
+- [21 C.F.R. § 520.596. Dichlorvos powder](520.596.md) · 657 words
+- [21 C.F.R. § 520.598. Dichlorvos tablets](520.598.md) · 111 words
+- [21 C.F.R. § 520.600. Dichlorvos capsules and pellets](520.600.md) · 105 words
+- [21 C.F.R. § 520.602. Dichlorvos gel](520.602.md) · 147 words
+- [21 C.F.R. § 520.606. Diclazuril](520.606.md) · 94 words
+- [21 C.F.R. § 520.608. Dicloxacillin](520.608.md) · 102 words
+- [21 C.F.R. § 520.622a. Diethylcarbamazine citrate tablets](520.622a.md) · 294 words
+- [21 C.F.R. § 520.622b. Diethylcarbamazine citrate syrup](520.622b.md) · 405 words
+- [21 C.F.R. § 520.622c. Diethylcarbamazine citrate chewable tablets](520.622c.md) · 289 words
+- [21 C.F.R. § 520.623. Diethylcarbamazine and oxibendazole chewable tablets](520.623.md) · 141 words
+- [21 C.F.R. § 520.666. Dirlotapide](520.666.md) · 129 words
+- [21 C.F.R. § 520.763a. Dithiazanine tablets](520.763a.md) · 149 words
+- [21 C.F.R. § 520.763b. Dithiazanine powder](520.763b.md) · 148 words
+- [21 C.F.R. § 520.763c. Dithiazanine iodide and piperazine citrate suspension](520.763c.md) · 179 words
+- [21 C.F.R. § 520.766. Domperidone](520.766.md) · 110 words
+- [21 C.F.R. § 520.784. Doxylamine](520.784.md) · 127 words
+- [21 C.F.R. § 520.812. Enrofloxacin](520.812.md) · 211 words
+- [21 C.F.R. § 520.816. Epsiprantel](520.816.md) · 92 words
+- [21 C.F.R. § 520.823. Erythromycin](520.823.md) · 274 words
+- [21 C.F.R. § 520.852. Estriol](520.852.md) · 91 words
+- [21 C.F.R. § 520.863. Ethylisobutrazine](520.863.md) · 70 words
+- [21 C.F.R. § 520.903a. Febantel paste](520.903a.md) · 148 words
+- [21 C.F.R. § 520.903b. Febantel suspension](520.903b.md) · 230 words
+- [21 C.F.R. § 520.903c. Febantel and praziquantel paste](520.903c.md) · 191 words
+- [21 C.F.R. § 520.903d. Febantel tablets](520.903d.md) · 146 words
+- [21 C.F.R. § 520.905a. Fenbendazole suspension](520.905a.md) · 724 words
+- [21 C.F.R. § 520.905b. Fenbendazole granules](520.905b.md) · 352 words
+- [21 C.F.R. § 520.905c. Fenbendazole paste](520.905c.md) · 365 words
+- [21 C.F.R. § 520.905d. Fenbendazole powder](520.905d.md) · 150 words
+- [21 C.F.R. § 520.928. Firocoxib tablets](520.928.md) · 236 words
+- [21 C.F.R. § 520.929. Firocoxib solution](520.929.md) · 89 words
+- [21 C.F.R. § 520.930. Firocoxib paste](520.930.md) · 86 words
+- [21 C.F.R. § 520.955. Florfenicol](520.955.md) · 110 words
+- [21 C.F.R. § 520.960. Flumethasone](520.960.md) · 132 words
+- [21 C.F.R. § 520.970. Flunixin](520.970.md) · 138 words
+- [21 C.F.R. § 520.980. Fluoxetine](520.980.md) · 79 words
+- [21 C.F.R. § 520.998. Fluralaner chewable tablets](520.998.md) · 361 words
+- [21 C.F.R. § 520.999. Fluralaner oral solution](520.999.md) · 144 words
+- [21 C.F.R. § 520.1010. Furosemide](520.1010.md) · 379 words
+- [21 C.F.R. § 520.1044a. Gentamicin sulfate oral solution](520.1044a.md) · 144 words
+- [21 C.F.R. § 520.1044b. Gentamicin sulfate pig pump oral solution](520.1044b.md) · 128 words
+- [21 C.F.R. § 520.1044c. Gentamicin sulfate powder](520.1044c.md) · 214 words
+- [21 C.F.R. § 520.1060. Glucose and glycine](520.1060.md) · 265 words
+- [21 C.F.R. § 520.1084. Grapiprant](520.1084.md) · 73 words
+- [21 C.F.R. § 520.1100. Griseofulvin](520.1100.md) · 378 words
+- [21 C.F.R. § 520.1120a. Haloxon drench](520.1120a.md) · 208 words
+- [21 C.F.R. § 520.1120b. Haloxon boluses](520.1120b.md) · 96 words
+- [21 C.F.R. § 520.1136. Ilunocitinib](520.1136.md) · 93 words
+- [21 C.F.R. § 520.1150. Imepitoin](520.1150.md) · 98 words
+- [21 C.F.R. § 520.1156. Imidacloprid](520.1156.md) · 118 words
+- [21 C.F.R. § 520.1157. Iodinated casein](520.1157.md) · 101 words
+- [21 C.F.R. § 520.1158. Iodochlorhydroxyquin](520.1158.md) · 71 words
+- [21 C.F.R. § 520.1189. Itraconazole](520.1189.md) · 80 words
+- [21 C.F.R. § 520.1192. Ivermectin paste](520.1192.md) · 433 words
+- [21 C.F.R. § 520.1193. Ivermectin tablets and chewables](520.1193.md) · 307 words
+- [21 C.F.R. § 520.1194. Ivermectin meal](520.1194.md) · 245 words
+- [21 C.F.R. § 520.1195. Ivermectin liquid](520.1195.md) · 583 words
+- [21 C.F.R. § 520.1196. Ivermectin and pyrantel tablets](520.1196.md) · 149 words
+- [21 C.F.R. § 520.1197. Ivermectin sustained-release bolus](520.1197.md) · 211 words
+- [21 C.F.R. § 520.1198. Ivermectin and praziquantel paste](520.1198.md) · 622 words
+- [21 C.F.R. § 520.1199. Ivermectin, pyrantel, and praziquantel tablets](520.1199.md) · 228 words
+- [21 C.F.R. § 520.1200. Ivermectin, fenbendazole, and praziquantel tablets](520.1200.md) · 123 words
+- [21 C.F.R. § 520.1204. Kanamycin, bismuth subcarbonate, activated](520.1204.md) · 163 words
+- [21 C.F.R. § 520.1242a. Levamisole powder](520.1242a.md) · 522 words
+- [21 C.F.R. § 520.1242b. Levamisol boluses or oblets](520.1242b.md) · 242 words
+- [21 C.F.R. § 520.1242c. Levamisol and piperazine](520.1242c.md) · 175 words
+- [21 C.F.R. § 520.1242d. Levamisole resinate](520.1242d.md) · 267 words
+- [21 C.F.R. § 520.1242e. Levamisole hydrochloride effervescent tablets](520.1242e.md) · 173 words
+- [21 C.F.R. § 520.1242f. Levamisol gel](520.1242f.md) · 221 words
+- [21 C.F.R. § 520.1242g. Levamisole resinate and famphur paste](520.1242g.md) · 208 words
+- [21 C.F.R. § 520.1248. Levothyroxine](520.1248.md) · 114 words
+- [21 C.F.R. § 520.1263a. Lincomycin tablets and syrup](520.1263a.md) · 119 words
+- [21 C.F.R. § 520.1263b. Lincomycin hydrochloride soluble powder](520.1263b.md) · 767 words
+- [21 C.F.R. § 520.1265. Lincomycin and spectinomycin powder](520.1265.md) · 203 words
+- [21 C.F.R. § 520.1284. Liothyronine](520.1284.md) · 126 words
+- [21 C.F.R. § 520.1286. Lotilaner](520.1286.md) · 270 words
+- [21 C.F.R. § 520.1287. Lotilaner, moxidectin, praziquantel, and pyrantel](520.1287.md) · 301 words
+- [21 C.F.R. § 520.1288. Lufenuron tablets](520.1288.md) · 288 words
+- [21 C.F.R. § 520.1289. Lufenuron suspension](520.1289.md) · 153 words
+- [21 C.F.R. § 520.1310. Marbofloxacin](520.1310.md) · 132 words
+- [21 C.F.R. § 520.1315. Maropitant](520.1315.md) · 215 words
+- [21 C.F.R. § 520.1320. Mebendazole](520.1320.md) · 221 words
+- [21 C.F.R. § 520.1326a. Mebendazole and trichlorfon powder](520.1326a.md) · 114 words
+- [21 C.F.R. § 520.1326b. Mebendazole and trichlorfon paste](520.1326b.md) · 175 words
+- [21 C.F.R. § 520.1330. Meclofenamic acid granules](520.1330.md) · 102 words
+- [21 C.F.R. § 520.1331. Meclofenamic acid tablets](520.1331.md) · 82 words
+- [21 C.F.R. § 520.1341. Megestrol](520.1341.md) · 137 words
+- [21 C.F.R. § 520.1367. Meloxicam](520.1367.md) · 154 words
+- [21 C.F.R. § 520.1375. Methimazole tablets](520.1375.md) · 117 words
+- [21 C.F.R. § 520.1376. Methimazole solution](520.1376.md) · 117 words
+- [21 C.F.R. § 520.1380. Methocarbamol](520.1380.md) · 110 words
+- [21 C.F.R. § 520.1408. Methylprednisolone](520.1408.md) · 107 words
+- [21 C.F.R. § 520.1409. Methylprednisolone and aspirin](520.1409.md) · 114 words
+- [21 C.F.R. § 520.1422. Metoserpate hydrochloride](520.1422.md) · 228 words
+- [21 C.F.R. § 520.1425. Metronidazole](520.1425.md) · 76 words
+- [21 C.F.R. § 520.1430. Mibolerone](520.1430.md) · 139 words
+- [21 C.F.R. § 520.1441. Milbemycin](520.1441.md) · 219 words
+- [21 C.F.R. § 520.1443. Milbemycin oxime and lufenuron](520.1443.md) · 230 words
+- [21 C.F.R. § 520.1445. Milbemycin oxime and praziquantel](520.1445.md) · 180 words
+- [21 C.F.R. § 520.1447. Milbemycin oxime, lufenuron, and praziquantel tablets](520.1447.md) · 190 words
+- [21 C.F.R. § 520.1450a. Morantel tartrate bolus](520.1450a.md) · 185 words
+- [21 C.F.R. § 520.1450b. Morantel tartrate cartridge](520.1450b.md) · 203 words
+- [21 C.F.R. § 520.1450c. Morantel tartrate sustained-release trilaminate cylinder/sheet](520.1450c.md) · 201 words
+- [21 C.F.R. § 520.1451. Moxidectin tablets](520.1451.md) · 78 words
+- [21 C.F.R. § 520.1452. Moxidectin gel](520.1452.md) · 209 words
+- [21 C.F.R. § 520.1453. Moxidectin and praziquantel gel](520.1453.md) · 232 words
+- [21 C.F.R. § 520.1454. Moxidectin solution](520.1454.md) · 146 words
+- [21 C.F.R. § 520.1468. Naproxen](520.1468.md) · 107 words
+- [21 C.F.R. § 520.1484. Neomycin](520.1484.md) · 324 words
+- [21 C.F.R. § 520.1510. Nitenpyram](520.1510.md) · 336 words
+- [21 C.F.R. § 520.1604. Oclacitinib](520.1604.md) · 108 words
+- [21 C.F.R. § 520.1615. Omeprazole](520.1615.md) · 193 words
+- [21 C.F.R. § 520.1616. Orbifloxacin tablets](520.1616.md) · 87 words
+- [21 C.F.R. § 520.1618. Orbifloxacin suspension](520.1618.md) · 183 words
+- [21 C.F.R. § 520.1628. Oxfendazole powder and pellets](520.1628.md) · 210 words
+- [21 C.F.R. § 520.1629. Oxfendazole paste](520.1629.md) · 304 words
+- [21 C.F.R. § 520.1630. Oxfendazole suspension](520.1630.md) · 312 words
+- [21 C.F.R. § 520.1631. Oxfendazole and trichlorfon paste](520.1631.md) · 196 words
+- [21 C.F.R. § 520.1638. Oxibendazole](520.1638.md) · 203 words
+- [21 C.F.R. § 520.1660b. Oxytetracycline capsules](520.1660b.md) · 108 words
+- [21 C.F.R. § 520.1660c. Oxytetracycline tablets](520.1660c.md) · 150 words
+- [21 C.F.R. § 520.1660d. Oxytetracycline powder](520.1660d.md) · 1,420 words
+- [21 C.F.R. § 520.1664. Oxytetracycline and carbomycin](520.1664.md) · 208 words
+- [21 C.F.R. § 520.1696a. Penicillin G powder](520.1696a.md) · 107 words
+- [21 C.F.R. § 520.1696c. Penicillin V tablets](520.1696c.md) · 97 words
+- [21 C.F.R. § 520.1705. Pergolide](520.1705.md) · 93 words
+- [21 C.F.R. § 520.1720a. Phenylbutazone tablets and boluses](520.1720a.md) · 236 words
+- [21 C.F.R. § 520.1720b. Phenylbutazone granules](520.1720b.md) · 131 words
+- [21 C.F.R. § 520.1720c. Phenylbutazone paste](520.1720c.md) · 143 words
+- [21 C.F.R. § 520.1720d. Phenylbutazone gel](520.1720d.md) · 114 words
+- [21 C.F.R. § 520.1720e. Phenylbutazone powder](520.1720e.md) · 163 words
+- [21 C.F.R. § 520.1760. Phenylpropanolamine](520.1760.md) · 168 words
+- [21 C.F.R. § 520.1780. Pimobendan tablets](520.1780.md) · 187 words
+- [21 C.F.R. § 520.1782. Pimobendan solution](520.1782.md) · 168 words
+- [21 C.F.R. § 520.1802a. Piperazine-carbon disulfide complex suspension](520.1802a.md) · 136 words
+- [21 C.F.R. § 520.1802b. Piperazine-carbon disulfide complex boluses](520.1802b.md) · 196 words
+- [21 C.F.R. § 520.1802c. Piperazine-carbon disulfide complex with phenothiazine suspension](520.1802c.md) · 111 words
+- [21 C.F.R. § 520.1803. Piperazine citrate capsules](520.1803.md) · 161 words
+- [21 C.F.R. § 520.1805. Piperazine phosphate with thenium closylate tablets](520.1805.md) · 166 words
+- [21 C.F.R. § 520.1806. Piperazine suspension](520.1806.md) · 110 words
+- [21 C.F.R. § 520.1840. Poloxalene](520.1840.md) · 241 words
+- [21 C.F.R. § 520.1855. Ponazuril](520.1855.md) · 106 words
+- [21 C.F.R. § 520.1858. Potassium bromide chewable tablets](520.1858.md) · 93 words
+- [21 C.F.R. § 520.1860. Pradofloxacin](520.1860.md) · 103 words
+- [21 C.F.R. § 520.1870. Praziquantel tablets](520.1870.md) · 390 words
+- [21 C.F.R. § 520.1871. Praziquantel and pyrantel](520.1871.md) · 324 words
+- [21 C.F.R. § 520.1872. Praziquantel, pyrantel pamoate, and febantel tablets](520.1872.md) · 328 words
+- [21 C.F.R. § 520.1880. Prednisolone](520.1880.md) · 105 words
+- [21 C.F.R. § 520.1892. Pregabalin](520.1892.md) · 86 words
+- [21 C.F.R. § 520.1900. Primidone](520.1900.md) · 117 words
+- [21 C.F.R. § 520.1920. Prochlorperazine and isopropamide](520.1920.md) · 186 words
+- [21 C.F.R. § 520.1921. Prochlorperazine, isopropamide, and neomycin](520.1921.md) · 180 words
+- [21 C.F.R. § 520.1962. Promazine](520.1962.md) · 86 words
+- [21 C.F.R. § 520.2002. Propiopromazine](520.2002.md) · 120 words
+- [21 C.F.R. § 520.2041. Pyrantel pamoate chewable tablets](520.2041.md) · 165 words
+- [21 C.F.R. § 520.2042. Pyrantel pamoate tablets](520.2042.md) · 212 words
+- [21 C.F.R. § 520.2043. Pyrantel pamoate suspension](520.2043.md) · 383 words
+- [21 C.F.R. § 520.2044. Pyrantel pamoate paste](520.2044.md) · 214 words
+- [21 C.F.R. § 520.2045. Pyrantel tartrate powder](520.2045.md) · 249 words
+- [21 C.F.R. § 520.2046. Pyrantel tartrate pellets](520.2046.md) · 157 words
+- [21 C.F.R. § 520.2075. Robenacoxib](520.2075.md) · 235 words
+- [21 C.F.R. § 520.2086. Sarolaner](520.2086.md) · 159 words
+- [21 C.F.R. § 520.2090. Sarolaner, moxidectin, and pyrantel](520.2090.md) · 316 words
+- [21 C.F.R. § 520.2098. Selegiline](520.2098.md) · 107 words
+- [21 C.F.R. § 520.2100. Selenium and vitamin E](520.2100.md) · 216 words
+- [21 C.F.R. § 520.2123a. Spectinomycin tablets](520.2123a.md) · 91 words
+- [21 C.F.R. § 520.2123b. Spectinomycin powder](520.2123b.md) · 180 words
+- [21 C.F.R. § 520.2123c. Spectinomycin solution](520.2123c.md) · 133 words
+- [21 C.F.R. § 520.2130. Spinosad](520.2130.md) · 175 words
+- [21 C.F.R. § 520.2134. Spinosad and milbemycin](520.2134.md) · 180 words
+- [21 C.F.R. § 520.2138. Spironolactone and benazepril](520.2138.md) · 142 words
+- [21 C.F.R. § 520.2150. Stanozolol](520.2150.md) · 106 words
+- [21 C.F.R. § 520.2158. Streptomycin](520.2158.md) · 235 words
+- [21 C.F.R. § 520.2184. Sulfachloropyrazine](520.2184.md) · 111 words
+- [21 C.F.R. § 520.2200. Sulfachlorpyridazine](520.2200.md) · 243 words
+- [21 C.F.R. § 520.2215. Sulfadiazine/pyrimethamine suspension](520.2215.md) · 96 words
+- [21 C.F.R. § 520.2218. Sulfamerazine, sulfamethazine, and sulfaquinoxaline powder](520.2218.md) · 342 words
+- [21 C.F.R. § 520.2220a. Sulfadimethoxine oral solution and soluble powder](520.2220a.md) · 396 words
+- [21 C.F.R. § 520.2220b. Sulfadimethoxine suspension](520.2220b.md) · 103 words
+- [21 C.F.R. § 520.2220c. Sulfadimethoxine tablet](520.2220c.md) · 106 words
+- [21 C.F.R. § 520.2220d. Sulfadimethoxine bolus](520.2220d.md) · 173 words
+- [21 C.F.R. § 520.2220e. Sulfadimethoxine extended-release bolus](520.2220e.md) · 141 words
+- [21 C.F.R. § 520.2220f. Sulfadimethoxine and ormetoprim tablet](520.2220f.md) · 166 words
+- [21 C.F.R. § 520.2240a. Sulfaethoxypyridazine solution](520.2240a.md) · 223 words
+- [21 C.F.R. § 520.2240b. Sulfaethoxypyridazine tablets](520.2240b.md) · 245 words
+- [21 C.F.R. § 520.2260a. Sulfamethazine oblets and boluses](520.2260a.md) · 473 words
+- [21 C.F.R. § 520.2260b. Sulfamethazine sustained-release boluses](520.2260b.md) · 644 words
+- [21 C.F.R. § 520.2260c. Sulfamethazine sustained-release tablets](520.2260c.md) · 110 words
+- [21 C.F.R. § 520.2261a. Sulfamethazine solution](520.2261a.md) · 461 words
+- [21 C.F.R. § 520.2261b. Sulfamethazine powder](520.2261b.md) · 711 words
+- [21 C.F.R. § 520.2280. Sulfamethizole and methenamine](520.2280.md) · 138 words
+- [21 C.F.R. § 520.2325a. Sulfaquinoxaline powder and solution](520.2325a.md) · 496 words
+- [21 C.F.R. § 520.2325b. Sulfaquinoxaline drench](520.2325b.md) · 132 words
+- [21 C.F.R. § 520.2330. Sulfisoxazole tablets](520.2330.md) · 140 words
+- [21 C.F.R. § 520.2335. Telmisartan](520.2335.md) · 79 words
+- [21 C.F.R. § 520.2340. Tepoxalin](520.2340.md) · 83 words
+- [21 C.F.R. § 520.2345a. Tetracycline capsules](520.2345a.md) · 100 words
+- [21 C.F.R. § 520.2345b. Tetracycline tablets](520.2345b.md) · 125 words
+- [21 C.F.R. § 520.2345c. Tetracycline boluses](520.2345c.md) · 171 words
+- [21 C.F.R. § 520.2345d. Tetracycline powder](520.2345d.md) · 604 words
+- [21 C.F.R. § 520.2345e. Tetracycline solution](520.2345e.md) · 216 words
+- [21 C.F.R. § 520.2345f. Tetracycline phosphate complex and sodium novobiocin capsules](520.2345f.md) · 106 words
+- [21 C.F.R. § 520.2345g. Tetracycline hydrochloride and sodium novobiocin tablets](520.2345g.md) · 124 words
+- [21 C.F.R. § 520.2345h. Tetracycline hydrochloride, sodium novobiocin, and prednisolone tablets](520.2345h.md) · 180 words
+- [21 C.F.R. § 520.2362. Thenium closylate](520.2362.md) · 128 words
+- [21 C.F.R. § 520.2382. Thiabendazole and triclorfon](520.2382.md) · 147 words
+- [21 C.F.R. § 520.2455. Tiamulin](520.2455.md) · 252 words
+- [21 C.F.R. § 520.2471. Tilmicosin](520.2471.md) · 164 words
+- [21 C.F.R. § 520.2473a. Tioxidazole granules](520.2473a.md) · 158 words
+- [21 C.F.R. § 520.2473b. Tioxidazole paste](520.2473b.md) · 165 words
+- [21 C.F.R. § 520.2475. Toceranib](520.2475.md) · 96 words
+- [21 C.F.R. § 520.2520a. Trichlorfon and atropine](520.2520a.md) · 88 words
+- [21 C.F.R. § 520.2520b. Trichlorfon boluses](520.2520b.md) · 106 words
+- [21 C.F.R. § 520.2520c. Trichlorfon granules](520.2520c.md) · 87 words
+- [21 C.F.R. § 520.2520d. Trichlorfon, phenothiazine, and piperazine](520.2520d.md) · 157 words
+- [21 C.F.R. § 520.2582. Triflupromazine](520.2582.md) · 107 words
+- [21 C.F.R. § 520.2598. Trilostane](520.2598.md) · 84 words
+- [21 C.F.R. § 520.2604. Trimeprazine and prednisolone tablets](520.2604.md) · 186 words
+- [21 C.F.R. § 520.2605. Trimeprazine and prednisolone capsules](520.2605.md) · 242 words
+- [21 C.F.R. § 520.2610. Trimethoprim and sulfadiazine tablets](520.2610.md) · 204 words
+- [21 C.F.R. § 520.2611. Trimethoprim and sulfadiazine paste](520.2611.md) · 172 words
+- [21 C.F.R. § 520.2612. Trimethoprim and sulfadiazine suspension](520.2612.md) · 298 words
+- [21 C.F.R. § 520.2613. Trimethoprim and sulfadiazine powder](520.2613.md) · 118 words
+- [21 C.F.R. § 520.2640. Tylosin](520.2640.md) · 559 words
+- [21 C.F.R. § 520.2645. Tylvalosin](520.2645.md) · 149 words
+- [21 C.F.R. § 520.2654. Velagliflozin](520.2654.md) · 81 words
+- [21 C.F.R. § 520.2700. Verdinexor tablets](520.2700.md) · 124 words

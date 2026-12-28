@@ -1,0 +1,207 @@
+# 16 U.S.C. Chapter 2. National Forests
+
+[Title 16. Conservation](../README.md). Code id: `us/usc/16`. 198 sections in force, 77,653 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 2. National Forests, Subchapter I. Establishment and Administration
+
+- [16 U.S.C. § 471a. Forest reserves in New Mexico and Arizona restricted](471a.md) · 36 words
+- [16 U.S.C. § 471c. Lands in California set aside as reserved forest lands](471c.md) · 331 words
+- [16 U.S.C. § 471d. Additional forest reserves in California](471d.md) · 243 words
+- [16 U.S.C. § 471e. Extension of boundaries of Sequoia National Forest](471e.md) · 112 words
+- [16 U.S.C. § 471f. Cradle of Forestry in America in Pisgah National Forest; establishment; statement of purposes; publication in Federal Register](471f.md) · 149 words
+- [16 U.S.C. § 471g. Administration, protection, and development; use of natural resources](471g.md) · 102 words
+- [16 U.S.C. § 471h. Cooperation with public and private agencies, organizations, and individuals; acceptance of contributions and gifts](471h.md) · 62 words
+- [16 U.S.C. § 471i. Pinelands National Reserve](471i.md) · 3,988 words
+- [16 U.S.C. § 471j. Headwaters Forest and Elk River Property acquisition](471j.md) · 1,973 words
+- [16 U.S.C. § 472. Laws affecting national forest lands](472.md) · 65 words
+- [16 U.S.C. § 472a. Timber sales on National Forest System lands](472a.md) · 1,404 words
+- [16 U.S.C. § 473. Revocation, modification, or vacation of orders or proclamations establishing national forests](473.md) · 70 words
+- [16 U.S.C. § 474. Surveys; plats and field notes; maps; effect under Act](474.md) · 179 words
+- [16 U.S.C. § 475. Purposes for which national forests may be established and administered](475.md) · 159 words
+- [16 U.S.C. § 477. Use of timber and stone by settlers](477.md) · 74 words
+- [16 U.S.C. § 478. Egress or ingress of actual settlers; prospecting](478.md) · 128 words
+- [16 U.S.C. § 478a. Townsites](478a.md) · 190 words
+- [16 U.S.C. § 479. Sites for schools and churches](479.md) · 50 words
+- [16 U.S.C. § 479a. Conveyance of National Forest System lands for educational purposes](479a.md) · 518 words
+- [16 U.S.C. § 480. Civil and criminal jurisdiction](480.md) · 87 words
+- [16 U.S.C. § 481. Use of waters](481.md) · 45 words
+- [16 U.S.C. § 482. Mineral lands; restoration to public domain; location and entry](482.md) · 164 words
+- [16 U.S.C. § 482a. Mining rights in Prescott National Forest](482a.md) · 518 words
+- [16 U.S.C. § 482b. Mount Hood National Forest; mining rights](482b.md) · 209 words
+- [16 U.S.C. § 482c. Patents affecting forest lands](482c.md) · 139 words
+- [16 U.S.C. § 482d. Perfection of claims within forest](482d.md) · 65 words
+- [16 U.S.C. § 482e. Lincoln National Forest; mining rights](482e.md) · 479 words
+- [16 U.S.C. § 482f. Patents affecting forest lands](482f.md) · 147 words
+- [16 U.S.C. § 482g. Perfection of claims within forest](482g.md) · 79 words
+- [16 U.S.C. § 482h. Coronado National Forest; mining rights](482h.md) · 275 words
+- [16 U.S.C. § 482h–1. Protection of scenic values of forest](482h-1.md) · 308 words
+- [16 U.S.C. § 482h–2. Cutting of timber; reservation of patent rights](482h-2.md) · 137 words
+- [16 U.S.C. § 482h–3. Perfection of mining claims](482h-3.md) · 58 words
+- [16 U.S.C. § 482i. Plumas National Forest; offer of lands; additions; mining rights](482i.md) · 177 words
+- [16 U.S.C. § 482j. Santa Fe National Forest; mining rights; protection of scenic values](482j.md) · 332 words
+- [16 U.S.C. § 482k. Patents affecting forest lands](482k.md) · 137 words
+- [16 U.S.C. § 482l. Perfection of mining claims within forest](482l.md) · 59 words
+- [16 U.S.C. § 482m. Teton National Forest in Wyoming; additional lands](482m.md) · 196 words
+- [16 U.S.C. § 482n. Coconino National Forest; mining rights; protection of scenic values](482n.md) · 287 words
+- [16 U.S.C. § 482n–1. Cutting of timber within forest; reservation of patent rights](482n-1.md) · 137 words
+- [16 U.S.C. § 482n–2. Perfection of mining claims within forest](482n-2.md) · 58 words
+- [16 U.S.C. § 482n–3. Sedona-Oak Creek area](482n-3.md) · 253 words
+- [16 U.S.C. § 482o. Kaibab National Forest; mining rights; protection of scenic values](482o.md) · 438 words
+- [16 U.S.C. § 482p. Patents affecting lands within forest](482p.md) · 143 words
+- [16 U.S.C. § 482q. Perfection of mining claims within forest](482q.md) · 58 words
+- [16 U.S.C. § 484a. Exchange of lands in national forests; public schools; deposit of funds by school authority with insufficient exchange land; limitations on use](484a.md) · 262 words
+- [16 U.S.C. § 485. Exchange of lands in national forests; cutting timber in national forests in exchange for lands therein](485.md) · 245 words
+- [16 U.S.C. § 486. Exchange of lands in national forests; reservations of timber, minerals, or easements](486.md) · 200 words
+- [16 U.S.C. § 487. Cutting timber on land added to Siskiyou National Forest](487.md) · 126 words
+- [16 U.S.C. § 487a. Cutting timber on lands added to Rogue River National Forest](487a.md) · 148 words
+- [16 U.S.C. § 488. Establishment of exterior boundaries of national forests](488.md) · 111 words
+- [16 U.S.C. § 490. Deposits from timber purchasers to defray cost of disposing of debris](490.md) · 90 words
+- [16 U.S.C. § 492. Earth, stone, and timber for Departments of the Army and Navy, and Government works in Alaska](492.md) · 139 words
+- [16 U.S.C. § 494. Calaveras Bigtree National Forest](494.md) · 443 words
+- [16 U.S.C. § 495. Leases of lands for sanitariums or hotels](495.md) · 172 words
+- [16 U.S.C. § 496. Disposition of funds](496.md) · 27 words
+- [16 U.S.C. § 497. Use and occupation of lands for hotels, resorts, summer homes, stores, and facilities for industrial, commercial, educational or public uses](497.md) · 272 words
+- [16 U.S.C. § 497a. Occupancy and use under permit of lands in Alaska for various purposes; period of permit; size of allotment; prohibitions; termination](497a.md) · 155 words
+- [16 U.S.C. § 497b. Ski area permits](497b.md) · 741 words
+- [16 U.S.C. § 497c. Ski area permit rental charge](497c.md) · 1,454 words
+- [16 U.S.C. § 497d. Recreation residence fees](497d.md) · 111 words
+- [16 U.S.C. § 497e. Enhancing Forest Service administration of rights-of-way and land uses](497e.md) · 321 words
+- [16 U.S.C. § 498. Cooperative work agreements: disposal of moneys received; refund of excess; payment from appropriation; conflict of interest](498.md) · 310 words
+- [16 U.S.C. § 499. Disposal of money received by or on account of Forest Service; refund of excess and moneys erroneously collected; receipts from permits](499.md) · 246 words
+- [16 U.S.C. § 500. Payment and evaluation of receipts to State or Territory for schools and roads; moneys received; projections of revenues and estimated payments](500.md) · 298 words
+- [16 U.S.C. § 501. Expenditures from receipts for roads and trails; cooperation with State authorities; evaluation of receipts](501.md) · 137 words
+- [16 U.S.C. § 502. Rental of property for Forest Service; forage, care, and housing of animals; storage of vehicles and other equipment; pack stock; loss, damage, or destruction of horses, vehicles, and other equipment](502.md) · 246 words
+- [16 U.S.C. § 504. Purchases of tree seeds, cones, forage plant seed, and nursery stock for national forests](504.md) · 68 words
+- [16 U.S.C. § 504a. Sale of forest-tree seed and nursery stock to States and political subdivisions; disposition of moneys; exchanges; limitation](504a.md) · 187 words
+- [16 U.S.C. § 505. Use of national forests established on land reserved for purposes of national defense; maintenance available](505.md) · 115 words
+- [16 U.S.C. § 505a. Interchange of lands between Department of Agriculture and military departments of Department of Defense; report to Congress](505a.md) · 158 words
+- [16 U.S.C. § 505b. Laws applicable](505b.md) · 116 words
+- [16 U.S.C. § 508b. National forests in Minnesota; authority to prospect, develop, mine, remove, and utilize mineral resources](508b.md) · 222 words
+- [16 U.S.C. § 511. Reinstatement of entries canceled or relinquished](511.md) · 67 words
+- [16 U.S.C. § 515. Examination, location, and purchase of forested, cut-over, or denuded lands; consent of State legislature to acquisition of land by the United States](515.md) · 107 words
+- [16 U.S.C. § 516. Exchange of lands in the public interest; equal value; cutting and removing timber; publication of contemplated exchange](516.md) · 248 words
+- [16 U.S.C. § 517. Title to lands to be acquired](517.md) · 58 words
+- [16 U.S.C. § 517a. Payment of awards in condemnation proceedings](517a.md) · 63 words
+- [16 U.S.C. § 518. Acquisition of lands not defeated by rights-of-way, easements, and reservations](518.md) · 148 words
+- [16 U.S.C. § 519. Agricultural lands included in tracts acquired; sale for homesteads](519.md) · 198 words
+- [16 U.S.C. § 519a. Transfer of forest reservation lands for military purposes](519a.md) · 180 words
+- [16 U.S.C. § 520. Regulations as to mineral resources](520.md) · 99 words
+- [16 U.S.C. § 521. Lands acquired to be reserved, held, and administered as national forest lands; designation](521.md) · 79 words
+- [16 U.S.C. § 521a. Administration, management, and consolidation of certain lands](521a.md) · 241 words
+- [16 U.S.C. § 521b. Report of Secretary of Agriculture prior to purchase or exchange of land; contents; waiting period](521b.md) · 198 words
+- [16 U.S.C. § 521c. Definitions](521c.md) · 90 words
+- [16 U.S.C. § 521d. Sale, exchange, or interchange of National Forest System land](521d.md) · 364 words
+- [16 U.S.C. § 521e. Small parcels and road rights-of-way](521e.md) · 320 words
+- [16 U.S.C. § 521f. Costs of conveyance and value of improvements](521f.md) · 196 words
+- [16 U.S.C. § 521g. Road rights-of-way subject to State or local law](521g.md) · 49 words
+- [16 U.S.C. § 521h. Regulations; contents](521h.md) · 83 words
+- [16 U.S.C. § 521i. Unaffected lands](521i.md) · 52 words
+- [16 U.S.C. § 524. Rights-of-way for dams, reservoirs, or water plants for municipal, mining, and milling purposes](524.md) · 92 words
+- [16 U.S.C. § 525. Rights-of-way for wagon roads or railroads](525.md) · 51 words
+- [16 U.S.C. § 526. Establishment and protection of water rights](526.md) · 61 words
+- [16 U.S.C. § 527. Use of Forest Service funds for administration of certain lands](527.md) · 56 words
+- [16 U.S.C. § 528. Development and administration of renewable surface resources for multiple use and sustained yield of products and services; Congressional declaration of policy and purpose](528.md) · 127 words
+- [16 U.S.C. § 529. Authorization of development and administration consideration to relative values of resources; areas of wilderness](529.md) · 80 words
+- [16 U.S.C. § 530. Cooperation for purposes of development and administration with State and local governmental agencies and others](530.md) · 37 words
+- [16 U.S.C. § 531. Definitions](531.md) · 197 words
+- [16 U.S.C. § 532. Roads and trails system; Congressional findings and declaration of policy](532.md) · 119 words
+- [16 U.S.C. § 533. Grant of easements for road rights-of-way; authority of Secretary of Agriculture; regulations](533.md) · 75 words
+- [16 U.S.C. § 534. Termination and cancellation of easements; notice; hearing](534.md) · 102 words
+- [16 U.S.C. § 535. Forest development roads; acquisition, construction, and maintenance; maximum economy; methods of financing; cost arrangements for construction standards; transfer of unused effective purchaser credit for road construction](535.md) · 254 words
+- [16 U.S.C. § 535a. Forest development roads: prohibition on credits; inclusion of construction costs in notice of sale; special election by small business concerns; construction standards; authorization of harvesting; treatment of road value](535a.md) · 932 words
+- [16 U.S.C. § 536. Recording of instruments; furnishing of instruments affecting public domain lands to Secretary of the Interior](536.md) · 52 words
+- [16 U.S.C. § 537. Maintenance and reconstruction by road users; funds for maintenance and reconstruction; availability of deposits until expended, transfer of funds, and refunds](537.md) · 221 words
+- [16 U.S.C. § 538. User fees fund for delayed payments to grantors](538.md) · 86 words
+- [16 U.S.C. § 538a. Forest Service Legacy Road and Trail Remediation Program](538a.md) · 834 words
+- [16 U.S.C. § 539. Additions to existing national forests; administration](539.md) · 260 words
+- [16 U.S.C. § 539a. Mining and mineral leasing on certain national forest lands](539a.md) · 153 words
+- [16 U.S.C. § 539b. Fisheries on national forest lands in Alaska](539b.md) · 764 words
+- [16 U.S.C. § 539c. Cooperative fisheries planning; report to Congress](539c.md) · 179 words
+- [16 U.S.C. § 539d. National forest timber utilization program](539d.md) · 804 words
+- [16 U.S.C. § 539e. Reports](539e.md) · 210 words
+- [16 U.S.C. § 539f. Nonprofit organization user of national forest lands](539f.md) · 218 words
+- [16 U.S.C. § 539g. Kings River Special Management Area](539g.md) · 927 words
+- [16 U.S.C. § 539h. Greer Spring Special Management Area](539h.md) · 347 words
+- [16 U.S.C. § 539i. Fossil Ridge Recreation Management Area](539i.md) · 374 words
+- [16 U.S.C. § 539j. Bowen Gulch Protection Area](539j.md) · 292 words
+- [16 U.S.C. § 539k. Kelly Butte Special Management Area](539k.md) · 305 words
+- [16 U.S.C. § 539l. Designation of James Peak Protection Area, Colorado](539l.md) · 1,319 words
+- [16 U.S.C. § 539l–1. Inholdings](539l-1.md) · 384 words
+- [16 U.S.C. § 539l–2. James Peak Fall River trailhead](539l-2.md) · 247 words
+- [16 U.S.C. § 539l–3. Loop trail study; authorization](539l-3.md) · 119 words
+- [16 U.S.C. § 539l–4. Other administrative provisions](539l-4.md) · 180 words
+- [16 U.S.C. § 539l–5. Wilderness potential](539l-5.md) · 106 words
+- [16 U.S.C. § 539m. Findings and purposes](539m.md) · 200 words
+- [16 U.S.C. § 539m–1. Definitions](539m-1.md) · 785 words
+- [16 U.S.C. § 539m–2. T’uf Shur Bien Preservation Trust Area](539m-2.md) · 683 words
+- [16 U.S.C. § 539m–3. Pueblo rights and interests in the Area](539m-3.md) · 393 words
+- [16 U.S.C. § 539m–4. Limitations on Pueblo rights and interests in the Area](539m-4.md) · 126 words
+- [16 U.S.C. § 539m–5. Management of the Area](539m-5.md) · 692 words
+- [16 U.S.C. § 539m–6. Jurisdiction over the Area](539m-6.md) · 619 words
+- [16 U.S.C. § 539m–7. Subdivisions and other property interests](539m-7.md) · 1,267 words
+- [16 U.S.C. § 539m–8. Extinguishment of claims](539m-8.md) · 299 words
+- [16 U.S.C. § 539m–9. Construction](539m-9.md) · 218 words
+- [16 U.S.C. § 539m–10. Judicial review](539m-10.md) · 144 words
+- [16 U.S.C. § 539m–11. Provisions relating to contributions and land exchange](539m-11.md) · 1,044 words
+- [16 U.S.C. § 539m–12. Authorization of appropriations](539m-12.md) · 47 words
+- [16 U.S.C. § 539n. Crystal Springs Watershed Special Resources Management Unit](539n.md) · 897 words
+- [16 U.S.C. § 539o. Ancient Bristlecone Pine Forest](539o.md) · 439 words
+- [16 U.S.C. § 539p. Southeast Arizona land exchange and conservation](539p.md) · 3,887 words
+- [16 U.S.C. § 539q. Hermosa Creek watershed protection](539q.md) · 2,379 words
+- [16 U.S.C. § 539r. Rocky Mountain Front Conservation Management Area and wilderness additions](539r.md) · 1,986 words
+- [16 U.S.C. § 539s. Frank and Jeanne Moore Wild Steelhead Special Management Area](539s.md) · 789 words
+
+## Chapter 2. National Forests, Subchapter II. Scenic Areas
+
+- [16 U.S.C. § 541. Cascade Head Scenic-Research Area; establishment](541.md) · 82 words
+- [16 U.S.C. § 541a. Administration, protection, development, and regulation of use](541a.md) · 54 words
+- [16 U.S.C. § 541b. Boundaries of scenic-research area; adjustments to subarea boundaries; development of management plan; establishment of subareas; management objectives](541b.md) · 417 words
+- [16 U.S.C. § 541c. Extension of boundaries of Siuslaw National Forest; transfer of Federal property to Secretary](541c.md) · 99 words
+- [16 U.S.C. § 541d. Acquisition of property within the scenic-research area; consent of owner; substantial change in use or maintenance of property](541d.md) · 306 words
+- [16 U.S.C. § 541e. Availability of funds for acquisition of lands, etc., within added area](541e.md) · 43 words
+- [16 U.S.C. § 541f. Withdrawal from location, entry and patent under mining laws; withdrawal from disposition under mineral leasing laws](541f.md) · 38 words
+- [16 U.S.C. § 541g. Advisory council for scenic-research area; membership; designation of chairman; compensation; consultation by Secretary](541g.md) · 355 words
+- [16 U.S.C. § 541h. Cooperation with State of Oregon in administration and protection of lands; civil and criminal jurisdiction; power of taxation](541h.md) · 100 words
+- [16 U.S.C. § 542. Langmuir Research Site; establishment](542.md) · 47 words
+- [16 U.S.C. § 542a. Congressional findings](542a.md) · 42 words
+- [16 U.S.C. § 542b. Administration, protection, and regulation of use](542b.md) · 41 words
+- [16 U.S.C. § 542c. Land use agreement](542c.md) · 62 words
+- [16 U.S.C. § 542d. Comprehensive management plan](542d.md) · 429 words
+- [16 U.S.C. § 543. Mono Basin National Forest Scenic Area; establishment](543.md) · 186 words
+- [16 U.S.C. § 543a. Extension of National Forest boundary](543a.md) · 82 words
+- [16 U.S.C. § 543b. Acquisition of lands](543b.md) · 427 words
+- [16 U.S.C. § 543c. Administration](543c.md) · 1,497 words
+- [16 U.S.C. § 543d. Ecological studies; reports to Congressional committees and to Chief of Forest Service; progress reports](543d.md) · 167 words
+- [16 U.S.C. § 543e. Scenic Area Advisory Board](543e.md) · 489 words
+- [16 U.S.C. § 543f. Traditional Native American uses](543f.md) · 111 words
+- [16 U.S.C. § 543g. Authorization of appropriations](543g.md) · 39 words
+- [16 U.S.C. § 543h. New spending authority](543h.md) · 49 words
+- [16 U.S.C. § 544. Columbia River Gorge National Scenic Area; definitions](544.md) · 731 words
+- [16 U.S.C. § 544a. Purposes](544a.md) · 76 words
+- [16 U.S.C. § 544b. Establishment of scenic area](544b.md) · 814 words
+- [16 U.S.C. § 544c. Columbia River Gorge Commission](544c.md) · 975 words
+- [16 U.S.C. § 544d. Scenic area management plan](544d.md) · 1,435 words
+- [16 U.S.C. § 544e. Administration of scenic area](544e.md) · 568 words
+- [16 U.S.C. § 544f. Administration of special management areas](544f.md) · 1,855 words
+- [16 U.S.C. § 544g. Land acquisition](544g.md) · 2,037 words
+- [16 U.S.C. § 544h. Interim management](544h.md) · 620 words
+- [16 U.S.C. § 544i. Economic development](544i.md) · 313 words
+- [16 U.S.C. § 544j. Old Columbia River Highway](544j.md) · 73 words
+- [16 U.S.C. § 544k. Tributary rivers and streams](544k.md) · 458 words
+- [16 U.S.C. § 544l. Implementation measures](544l.md) · 1,630 words
+- [16 U.S.C. § 544m. Enforcement](544m.md) · 1,186 words
+- [16 U.S.C. § 544n. Authorization of appropriations](544n.md) · 354 words
+- [16 U.S.C. § 544o. Savings provisions](544o.md) · 715 words
+- [16 U.S.C. § 544p. Severability](544p.md) · 60 words
+- [16 U.S.C. § 545. Mount Pleasant National Scenic Area; purposes](545.md) · 79 words
+- [16 U.S.C. § 545a. Establishment of Mount Pleasant National Scenic Area](545a.md) · 699 words
+- [16 U.S.C. § 545b. Opal Creek Wilderness and Scenic Recreation Area](545b.md) · 3,597 words
+- [16 U.S.C. § 546. Establishment of Saint Helena Island National Scenic Area, Michigan](546.md) · 148 words
+- [16 U.S.C. § 546a. Boundaries](546a.md) · 130 words
+- [16 U.S.C. § 546a–1. Administration and management](546a-1.md) · 492 words
+- [16 U.S.C. § 546a–2. Fish and game](546a-2.md) · 33 words
+- [16 U.S.C. § 546a–3. Minerals](546a-3.md) · 89 words
+- [16 U.S.C. § 546a–4. Acquisition](546a-4.md) · 90 words
+- [16 U.S.C. § 546a–5. Authorization of appropriations](546a-5.md) · 83 words
+- [16 U.S.C. § 546b. Seng Mountain and Bear Creek Scenic Areas, Jefferson National Forest, Virginia](546b.md) · 698 words
+- [16 U.S.C. § 546b–1. Maps and boundary descriptions](546b-1.md) · 217 words

@@ -1,0 +1,96 @@
+# 2 C.F.R. Part 1108. Definitions of Terms Used in Subchapters a Through F of This Chapter
+
+[Title 2. Federal Financial Assistance](../README.md). Code id: `us/cfr/2`. 87 sections, 5,711 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 1108. Definitions of Terms Used in Subchapters a Through F of This Chapter, Subpart A. General
+
+- [2 C.F.R. § 1108.1. Purpose of this part](1108.1.md) · 81 words
+- [2 C.F.R. § 1108.2. Precedence of definitions of terms in national policy requirements](1108.2.md) · 309 words
+- [2 C.F.R. § 1108.3. Definitions of terms used in the Governmentwide cost principles or single audit requirements](1108.3.md) · 204 words
+- [2 C.F.R. § 1108.4. Definitions of terms that vary depending on context](1108.4.md) · 44 words
+
+## Part 1108. Definitions of Terms Used in Subchapters a Through F of This Chapter, Subpart B. Definitions
+
+- [2 C.F.R. § 1108.10. Acquire](1108.10.md) · 138 words
+- [2 C.F.R. § 1108.15. Acquisition](1108.15.md) · 51 words
+- [2 C.F.R. § 1108.20. Acquisition cost](1108.20.md) · 150 words
+- [2 C.F.R. § 1108.25. Administrative offset](1108.25.md) · 29 words
+- [2 C.F.R. § 1108.30. Advance payment](1108.30.md) · 36 words
+- [2 C.F.R. § 1108.35. Advanced research](1108.35.md) · 114 words
+- [2 C.F.R. § 1108.40. Agreements officer](1108.40.md) · 18 words
+- [2 C.F.R. § 1108.45. Applied research](1108.45.md) · 100 words
+- [2 C.F.R. § 1108.50. Approved budget](1108.50.md) · 104 words
+- [2 C.F.R. § 1108.55. Assistance](1108.55.md) · 53 words
+- [2 C.F.R. § 1108.60. Award](1108.60.md) · 40 words
+- [2 C.F.R. § 1108.65. Award administration office](1108.65.md) · 36 words
+- [2 C.F.R. § 1108.70. Basic research](1108.70.md) · 84 words
+- [2 C.F.R. § 1108.75. Capital asset](1108.75.md) · 79 words
+- [2 C.F.R. § 1108.80. Claim](1108.80.md) · 102 words
+- [2 C.F.R. § 1108.85. Cognizant agency for indirect costs](1108.85.md) · 119 words
+- [2 C.F.R. § 1108.90. Contract](1108.90.md) · 47 words
+- [2 C.F.R. § 1108.95. Contracting activity](1108.95.md) · 25 words
+- [2 C.F.R. § 1108.100. Contracting officer](1108.100.md) · 23 words
+- [2 C.F.R. § 1108.105. Contractor](1108.105.md) · 19 words
+- [2 C.F.R. § 1108.110. Cooperative agreement](1108.110.md) · 69 words
+- [2 C.F.R. § 1108.115. Co-principal investigator](1108.115.md) · 64 words
+- [2 C.F.R. § 1108.120. Cost allocation plan](1108.120.md) · 45 words
+- [2 C.F.R. § 1108.125. Cost sharing or matching](1108.125.md) · 31 words
+- [2 C.F.R. § 1108.128. Cost type award](1108.128.md) · 31 words
+- [2 C.F.R. § 1108.130. Cost-type contract](1108.130.md) · 52 words
+- [2 C.F.R. § 1108.135. Cost-type subaward](1108.135.md) · 46 words
+- [2 C.F.R. § 1108.140. Debarment](1108.140.md) · 71 words
+- [2 C.F.R. § 1108.145. Debt](1108.145.md) · 81 words
+- [2 C.F.R. § 1108.150. Delinquent debt](1108.150.md) · 68 words
+- [2 C.F.R. § 1108.155. Development](1108.155.md) · 72 words
+- [2 C.F.R. § 1108.160. Direct costs](1108.160.md) · 26 words
+- [2 C.F.R. § 1108.165. DoD Components](1108.165.md) · 50 words
+- [2 C.F.R. § 1108.170. Equipment](1108.170.md) · 44 words
+- [2 C.F.R. § 1108.175. Exempt property](1108.175.md) · 118 words
+- [2 C.F.R. § 1108.180. Expenditures](1108.180.md) · 183 words
+- [2 C.F.R. § 1108.185. Federal interest](1108.185.md) · 63 words
+- [2 C.F.R. § 1108.190. Federal share](1108.190.md) · 18 words
+- [2 C.F.R. § 1108.195. Fixed-amount award](1108.195.md) · 34 words
+- [2 C.F.R. § 1108.200. Fixed-amount subaward](1108.200.md) · 50 words
+- [2 C.F.R. § 1108.205. Foreign organization](1108.205.md) · 170 words
+- [2 C.F.R. § 1108.210. Foreign public entity](1108.210.md) · 75 words
+- [2 C.F.R. § 1108.215. Grant](1108.215.md) · 88 words
+- [2 C.F.R. § 1108.220. Grants officer](1108.220.md) · 19 words
+- [2 C.F.R. § 1108.225. Indian tribe](1108.225.md) · 86 words
+- [2 C.F.R. § 1108.230. Indirect costs (also known as “Facilities and Administrative,” or F&A, costs)](1108.230.md) · 35 words
+- [2 C.F.R. § 1108.235. Institution of higher education](1108.235.md) · 12 words
+- [2 C.F.R. § 1108.240. Intangible property](1108.240.md) · 45 words
+- [2 C.F.R. § 1108.245. Local government](1108.245.md) · 83 words
+- [2 C.F.R. § 1108.250. Management decision](1108.250.md) · 81 words
+- [2 C.F.R. § 1108.255. Nonprocurement instrument](1108.255.md) · 44 words
+- [2 C.F.R. § 1108.260. Nonprofit organization](1108.260.md) · 57 words
+- [2 C.F.R. § 1108.265. Obligation](1108.265.md) · 117 words
+- [2 C.F.R. § 1108.270. Office of Management and Budget](1108.270.md) · 19 words
+- [2 C.F.R. § 1108.275. Outlays](1108.275.md) · 8 words
+- [2 C.F.R. § 1108.280. Participant support costs](1108.280.md) · 38 words
+- [2 C.F.R. § 1108.285. Period of performance](1108.285.md) · 28 words
+- [2 C.F.R. § 1108.290. Personal property](1108.290.md) · 23 words
+- [2 C.F.R. § 1108.295. Principal investigator](1108.295.md) · 131 words
+- [2 C.F.R. § 1108.298. Prior approval](1108.298.md) · 79 words
+- [2 C.F.R. § 1108.300. Procurement contract](1108.300.md) · 75 words
+- [2 C.F.R. § 1108.305. Procurement transaction](1108.305.md) · 50 words
+- [2 C.F.R. § 1108.310. Program income](1108.310.md) · 224 words
+- [2 C.F.R. § 1108.315. Project costs](1108.315.md) · 55 words
+- [2 C.F.R. § 1108.320. Property](1108.320.md) · 17 words
+- [2 C.F.R. § 1108.325. Real property](1108.325.md) · 17 words
+- [2 C.F.R. § 1108.330. Recipient](1108.330.md) · 19 words
+- [2 C.F.R. § 1108.335. Research](1108.335.md) · 7 words
+- [2 C.F.R. § 1108.340. Simplified acquisition threshold](1108.340.md) · 30 words
+- [2 C.F.R. § 1108.345. Small award](1108.345.md) · 30 words
+- [2 C.F.R. § 1108.350. State](1108.350.md) · 51 words
+- [2 C.F.R. § 1108.355. Subaward](1108.355.md) · 37 words
+- [2 C.F.R. § 1108.360. Subrecipient](1108.360.md) · 8 words
+- [2 C.F.R. § 1108.365. Supplies](1108.365.md) · 24 words
+- [2 C.F.R. § 1108.370. Suspension](1108.370.md) · 109 words
+- [2 C.F.R. § 1108.375. Technology investment agreement](1108.375.md) · 89 words
+- [2 C.F.R. § 1108.380. Termination](1108.380.md) · 26 words
+- [2 C.F.R. § 1108.385. Third-party in-kind contribution](1108.385.md) · 74 words
+- [2 C.F.R. § 1108.390. Total value](1108.390.md) · 67 words
+- [2 C.F.R. § 1108.395. Unique entity identifier](1108.395.md) · 36 words
+- [2 C.F.R. § 1108.400. Unobligated balance](1108.400.md) · 57 words
+- [2 C.F.R. § 1108.405. Voluntary (committed or uncommitted) cost sharing](1108.405.md) · 103 words
+- [2 C.F.R. § 1108.410. Working capital advance](1108.410.md) · 47 words

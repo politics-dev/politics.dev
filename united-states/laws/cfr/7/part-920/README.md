@@ -1,0 +1,63 @@
+# 7 C.F.R. Part 920. Kiwifruit Grown in California
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 57 sections, 8,421 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 920. Kiwifruit Grown in California
+
+- [7 C.F.R. § 920.1. Secretary](920.1.md) · 33 words
+- [7 C.F.R. § 920.2. Act](920.2.md) · 38 words
+- [7 C.F.R. § 920.3. Person](920.3.md) · 12 words
+- [7 C.F.R. § 920.4. Production area](920.4.md) · 7 words
+- [7 C.F.R. § 920.5. Kiwifruit](920.5.md) · 13 words
+- [7 C.F.R. § 920.6. Varieties](920.6.md) · 10 words
+- [7 C.F.R. § 920.7. Fiscal period](920.7.md) · 46 words
+- [7 C.F.R. § 920.8. Committee](920.8.md) · 11 words
+- [7 C.F.R. § 920.9. Grower](920.9.md) · 23 words
+- [7 C.F.R. § 920.10. Handler](920.10.md) · 24 words
+- [7 C.F.R. § 920.11. Handle](920.11.md) · 92 words
+- [7 C.F.R. § 920.12. District](920.12.md) · 61 words
+- [7 C.F.R. § 920.13. Pack](920.13.md) · 27 words
+- [7 C.F.R. § 920.14. Container](920.14.md) · 24 words
+- [7 C.F.R. § 920.20. Establishment and membership](920.20.md) · 138 words
+- [7 C.F.R. § 920.21. Term of office](920.21.md) · 96 words
+- [7 C.F.R. § 920.22. Nomination](920.22.md) · 212 words
+- [7 C.F.R. § 920.23. Selection](920.23.md) · 50 words
+- [7 C.F.R. § 920.24. Failure to nominate](920.24.md) · 43 words
+- [7 C.F.R. § 920.25. Acceptance](920.25.md) · 42 words
+- [7 C.F.R. § 920.26. Vacancies](920.26.md) · 141 words
+- [7 C.F.R. § 920.27. Alternate members](920.27.md) · 109 words
+- [7 C.F.R. § 920.30. Powers](920.30.md) · 66 words
+- [7 C.F.R. § 920.31. Duties](920.31.md) · 311 words
+- [7 C.F.R. § 920.32. Procedure](920.32.md) · 159 words
+- [7 C.F.R. § 920.33. Expenses and compensation](920.33.md) · 117 words
+- [7 C.F.R. § 920.34. Annual report](920.34.md) · 41 words
+- [7 C.F.R. § 920.40. Expenses](920.40.md) · 63 words
+- [7 C.F.R. § 920.41. Assessments](920.41.md) · 355 words
+- [7 C.F.R. § 920.42. Accounting](920.42.md) · 408 words
+- [7 C.F.R. § 920.45. Contributions](920.45.md) · 45 words
+- [7 C.F.R. § 920.47. Production and postharvest research](920.47.md) · 32 words
+- [7 C.F.R. § 920.48. Market research and development](920.48.md) · 34 words
+- [7 C.F.R. § 920.50. Marketing policy](920.50.md) · 136 words
+- [7 C.F.R. § 920.51. Recommendations for regulation](920.51.md) · 116 words
+- [7 C.F.R. § 920.52. Issuance of regulations](920.52.md) · 170 words
+- [7 C.F.R. § 920.53. Modification, suspension, or termination of regulations](920.53.md) · 137 words
+- [7 C.F.R. § 920.54. Special purpose shipments](920.54.md) · 235 words
+- [7 C.F.R. § 920.55. Inspection and certification](920.55.md) · 233 words
+- [7 C.F.R. § 920.60. Reports](920.60.md) · 341 words
+- [7 C.F.R. § 920.61. Compliance](920.61.md) · 135 words
+- [7 C.F.R. § 920.62. Right of the Secretary](920.62.md) · 93 words
+- [7 C.F.R. § 920.63. Termination](920.63.md) · 316 words
+- [7 C.F.R. § 920.64. Proceeding after termination](920.64.md) · 185 words
+- [7 C.F.R. § 920.65. Effect of termination or amendment](920.65.md) · 107 words
+- [7 C.F.R. § 920.66. Duration of immunities](920.66.md) · 33 words
+- [7 C.F.R. § 920.67. Agents](920.67.md) · 47 words
+- [7 C.F.R. § 920.68. Derogation](920.68.md) · 57 words
+- [7 C.F.R. § 920.69. Personal liability](920.69.md) · 64 words
+- [7 C.F.R. § 920.70. Separability](920.70.md) · 46 words
+- [7 C.F.R. § 920.110. Exemptions](920.110.md) · 334 words
+- [7 C.F.R. § 920.112. Late payments](920.112.md) · 69 words
+- [7 C.F.R. § 920.122. Nomination procedures](920.122.md) · 485 words
+- [7 C.F.R. § 920.160. Reports](920.160.md) · 742 words
+- [7 C.F.R. § 920.213. Assessment rate](920.213.md) · 26 words
+- [7 C.F.R. § 920.302. Grade, size, pack, and container regulations](920.302.md) · 698 words
+- [7 C.F.R. § 920.303. Container marking regulations](920.303.md) · 733 words

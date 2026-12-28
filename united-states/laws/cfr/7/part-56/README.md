@@ -1,0 +1,73 @@
+# 7 C.F.R. Part 56. Voluntary Grading of Shell Eggs
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 67 sections, 11,137 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 56. Voluntary Grading of Shell Eggs, Subpart A. Grading of Shell Eggs
+
+- [7 C.F.R. § 56.1. Meaning of words and terms defined](56.1.md) · 1,357 words
+- [7 C.F.R. § 56.2. Designation of official certificates, memoranda, marks, other identifications, and devices for purposes of the Agricultural Marketing Act](56.2.md) · 386 words
+- [7 C.F.R. § 56.3. Administration](56.3.md) · 117 words
+- [7 C.F.R. § 56.4. Basis of grading service](56.4.md) · 315 words
+- [7 C.F.R. § 56.5. Accessibility of product](56.5.md) · 30 words
+- [7 C.F.R. § 56.6. Supervision](56.6.md) · 111 words
+- [7 C.F.R. § 56.7. Nondiscrimination](56.7.md) · 37 words
+- [7 C.F.R. § 56.8. Other applicable regulations](56.8.md) · 26 words
+- [7 C.F.R. § 56.9. OMB control number](56.9.md) · 121 words
+- [7 C.F.R. § 56.10. Who may be licensed and authorized](56.10.md) · 202 words
+- [7 C.F.R. § 56.11. Financial interest of graders](56.11.md) · 14 words
+- [7 C.F.R. § 56.12. Suspension of license; revocation](56.12.md) · 164 words
+- [7 C.F.R. § 56.13. Cancellation of license](56.13.md) · 18 words
+- [7 C.F.R. § 56.14. Surrender of license](56.14.md) · 30 words
+- [7 C.F.R. § 56.15. Political activity](56.15.md) · 76 words
+- [7 C.F.R. § 56.16. Identification](56.16.md) · 26 words
+- [7 C.F.R. § 56.17. Equipment and facilities for graders](56.17.md) · 240 words
+- [7 C.F.R. § 56.18. Schedule of operation of official plants](56.18.md) · 130 words
+- [7 C.F.R. § 56.19. Prerequisites to grading](56.19.md) · 32 words
+- [7 C.F.R. § 56.20. Who may obtain grading service](56.20.md) · 32 words
+- [7 C.F.R. § 56.21. How application for service may be made; conditions of service](56.21.md) · 337 words
+- [7 C.F.R. § 56.22. Filing of application](56.22.md) · 20 words
+- [7 C.F.R. § 56.23. Form of application](56.23.md) · 40 words
+- [7 C.F.R. § 56.24. Rejection of application](56.24.md) · 339 words
+- [7 C.F.R. § 56.25. Withdrawal of Application](56.25.md) · 36 words
+- [7 C.F.R. § 56.26. Authority of applicant](56.26.md) · 21 words
+- [7 C.F.R. § 56.27. Order of service](56.27.md) · 38 words
+- [7 C.F.R. § 56.28. Types of service](56.28.md) · 288 words
+- [7 C.F.R. § 56.29. Suspension or withdrawal of plant approval for correctable cause](56.29.md) · 398 words
+- [7 C.F.R. § 56.30. Application for grading service in official plants; approval](56.30.md) · 110 words
+- [7 C.F.R. § 56.31. Report of grading work](56.31.md) · 27 words
+- [7 C.F.R. § 56.32. Information to be furnished to graders](56.32.md) · 25 words
+- [7 C.F.R. § 56.33. Report of violations](56.33.md) · 31 words
+- [7 C.F.R. § 56.35. Authority to use, and approval of official identification](56.35.md) · 407 words
+- [7 C.F.R. § 56.36. Form of grademark and information required](56.36.md) · 421 words
+- [7 C.F.R. § 56.37. Lot marking of officially identified shell eggs](56.37.md) · 62 words
+- [7 C.F.R. § 56.38. Retention authorities](56.38.md) · 83 words
+- [7 C.F.R. § 56.39. Quality assurance inspector required](56.39.md) · 52 words
+- [7 C.F.R. § 56.40. Grading requirements of shell eggs identified with grademarks](56.40.md) · 174 words
+- [7 C.F.R. § 56.41. Check grading officially identified product](56.41.md) · 59 words
+- [7 C.F.R. § 56.45. Payment of fees and charges](56.45.md) · 138 words
+- [7 C.F.R. § 56.46. Charges for service on an unscheduled basis](56.46.md) · 535 words
+- [7 C.F.R. § 56.47. Fees for appeal grading or review of a grader's decision](56.47.md) · 63 words
+- [7 C.F.R. § 56.49. Travel expenses and other charges](56.49.md) · 38 words
+- [7 C.F.R. § 56.52. Charges for services on a scheduled basis](56.52.md) · 805 words
+- [7 C.F.R. § 56.53. Fees or charges for grading service performed under cooperative agreement](56.53.md) · 30 words
+- [7 C.F.R. § 56.55. Forms](56.55.md) · 22 words
+- [7 C.F.R. § 56.56. Issuance](56.56.md) · 204 words
+- [7 C.F.R. § 56.57. Disposition](56.57.md) · 62 words
+- [7 C.F.R. § 56.58. Advance information](56.58.md) · 37 words
+- [7 C.F.R. § 56.60. Who may request an appeal grading or review of a grader's decision](56.60.md) · 76 words
+- [7 C.F.R. § 56.61. Where to file an appeal](56.61.md) · 169 words
+- [7 C.F.R. § 56.62. How to file an appeal](56.62.md) · 87 words
+- [7 C.F.R. § 56.63. When an application for an appeal grading may be refused](56.63.md) · 92 words
+- [7 C.F.R. § 56.64. Who shall perform the appeal](56.64.md) · 97 words
+- [7 C.F.R. § 56.65. Procedures for appeal gradings](56.65.md) · 83 words
+- [7 C.F.R. § 56.66. Appeal grading certificates](56.66.md) · 122 words
+- [7 C.F.R. § 56.68. Debarment](56.68.md) · 70 words
+- [7 C.F.R. § 56.69. Misrepresentation, deceptive, or fraudulent act or practice](56.69.md) · 123 words
+- [7 C.F.R. § 56.70. Use of facsimile forms](56.70.md) · 34 words
+- [7 C.F.R. § 56.71. Willful violation of the regulations](56.71.md) · 12 words
+- [7 C.F.R. § 56.72. Interfering with a grader or employee of the AMS](56.72.md) · 104 words
+- [7 C.F.R. § 56.73. Misleading labeling](56.73.md) · 41 words
+- [7 C.F.R. § 56.74. Miscellaneous](56.74.md) · 24 words
+- [7 C.F.R. § 56.75. Applicability of facility and operating requirements](56.75.md) · 21 words
+- [7 C.F.R. § 56.76. Minimum facility and operating requirements for shell egg grading and packing plants](56.76.md) · 1,580 words
+- [7 C.F.R. § 56.77. Health and hygiene of personnel](56.77.md) · 36 words

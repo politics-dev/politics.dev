@@ -1,0 +1,127 @@
+# 29 C.F.R. Part 18. Rules of Practice and Procedure for Administrative Hearings Before the Office of Administrative Law Judges
+
+[Title 29. Labor](../README.md). Code id: `us/cfr/29`. 118 sections, 30,745 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 18. Rules of Practice and Procedure for Administrative Hearings Before the Office of Administrative Law Judges, Subpart A. General
+
+- [29 C.F.R. § 18.10. Scope and purpose](18.10.md) · 179 words
+- [29 C.F.R. § 18.11. Definitions](18.11.md) · 290 words
+- [29 C.F.R. § 18.12. Proceedings before administrative law judge](18.12.md) · 163 words
+- [29 C.F.R. § 18.13. Settlement judge procedure](18.13.md) · 461 words
+- [29 C.F.R. § 18.14. Ex parte communication](18.14.md) · 24 words
+- [29 C.F.R. § 18.15. Substitution of administrative law judge](18.15.md) · 170 words
+- [29 C.F.R. § 18.16. Disqualification](18.16.md) · 71 words
+- [29 C.F.R. § 18.17. Legal assistance](18.17.md) · 18 words
+- [29 C.F.R. § 18.20. Parties to a proceeding](18.20.md) · 50 words
+- [29 C.F.R. § 18.21. Party appearance and participation](18.21.md) · 135 words
+- [29 C.F.R. § 18.22. Representatives](18.22.md) · 698 words
+- [29 C.F.R. § 18.23. Disqualification of representatives](18.23.md) · 295 words
+- [29 C.F.R. § 18.24. Briefs from amicus curiae](18.24.md) · 106 words
+- [29 C.F.R. § 18.30. Service and filing](18.30.md) · 899 words
+- [29 C.F.R. § 18.31. Privacy protection for filings and exhibits](18.31.md) · 284 words
+- [29 C.F.R. § 18.32. Computing and extending time](18.32.md) · 400 words
+- [29 C.F.R. § 18.33. Motions and other papers](18.33.md) · 524 words
+- [29 C.F.R. § 18.34. Format of papers filed](18.34.md) · 122 words
+- [29 C.F.R. § 18.35. Signing motions and other papers; representations to the judge; sanctions](18.35.md) · 531 words
+- [29 C.F.R. § 18.36. Amendments after referral to the Office of Administrative Law Judges](18.36.md) · 11 words
+- [29 C.F.R. § 18.40. Notice of hearing](18.40.md) · 124 words
+- [29 C.F.R. § 18.41. Continuances and changes in place or manner of hearing](18.41.md) · 117 words
+- [29 C.F.R. § 18.42. Expedited proceedings](18.42.md) · 54 words
+- [29 C.F.R. § 18.43. Consolidation; separate hearings](18.43.md) · 78 words
+- [29 C.F.R. § 18.44. Prehearing conference](18.44.md) · 473 words
+- [29 C.F.R. § 18.50. General provisions governing disclosure and discovery](18.50.md) · 1,783 words
+- [29 C.F.R. § 18.51. Discovery scope and limits](18.51.md) · 1,121 words
+- [29 C.F.R. § 18.52. Protective orders](18.52.md) · 241 words
+- [29 C.F.R. § 18.53. Supplementing disclosures and responses](18.53.md) · 143 words
+- [29 C.F.R. § 18.54. Stipulations about discovery procedure](18.54.md) · 90 words
+- [29 C.F.R. § 18.55. Using depositions at hearings](18.55.md) · 958 words
+- [29 C.F.R. § 18.56. Subpoena](18.56.md) · 1,524 words
+- [29 C.F.R. § 18.57. Failure to make disclosures or to cooperate in discovery; sanctions](18.57.md) · 861 words
+- [29 C.F.R. § 18.60. Interrogatories to parties](18.60.md) · 412 words
+- [29 C.F.R. § 18.61. Producing documents, electronically stored information, and tangible things, or entering onto land, for inspection and other purposes](18.61.md) · 484 words
+- [29 C.F.R. § 18.62. Physical and mental examinations](18.62.md) · 253 words
+- [29 C.F.R. § 18.63. Requests for admission](18.63.md) · 504 words
+- [29 C.F.R. § 18.64. Depositions by oral examination](18.64.md) · 1,722 words
+- [29 C.F.R. § 18.65. Depositions by written questions](18.65.md) · 444 words
+- [29 C.F.R. § 18.70. Motions for dispositive action](18.70.md) · 165 words
+- [29 C.F.R. § 18.71. Approval of settlement or consent findings](18.71.md) · 158 words
+- [29 C.F.R. § 18.72. Summary decision](18.72.md) · 612 words
+- [29 C.F.R. § 18.80. Prehearing statement](18.80.md) · 242 words
+- [29 C.F.R. § 18.81. Formal hearing](18.81.md) · 152 words
+- [29 C.F.R. § 18.82. Exhibits](18.82.md) · 399 words
+- [29 C.F.R. § 18.83. Stipulations](18.83.md) · 116 words
+- [29 C.F.R. § 18.84. Official notice](18.84.md) · 42 words
+- [29 C.F.R. § 18.85. Privileged, sensitive, or classified material](18.85.md) · 219 words
+- [29 C.F.R. § 18.86. Hearing room conduct](18.86.md) · 53 words
+- [29 C.F.R. § 18.87. Standards of conduct](18.87.md) · 158 words
+- [29 C.F.R. § 18.88. Transcript of proceedings](18.88.md) · 114 words
+- [29 C.F.R. § 18.90. Closing the record; subsequent motions](18.90.md) · 186 words
+- [29 C.F.R. § 18.91. Post-hearing brief](18.91.md) · 44 words
+- [29 C.F.R. § 18.92. Decision and order](18.92.md) · 15 words
+- [29 C.F.R. § 18.93. Motion for reconsideration](18.93.md) · 26 words
+- [29 C.F.R. § 18.94. Indicative ruling on a motion for relief that is barred by a pending petition for review](18.94.md) · 121 words
+- [29 C.F.R. § 18.95. Review of decision and review by the Secretary](18.95.md) · 549 words
+
+## Part 18. Rules of Practice and Procedure for Administrative Hearings Before the Office of Administrative Law Judges, Subpart B. Rules of Evidence
+
+- [29 C.F.R. § 18.101. Scope](18.101.md) · 116 words
+- [29 C.F.R. § 18.102. Purpose and construction](18.102.md) · 40 words
+- [29 C.F.R. § 18.103. Rulings on evidence](18.103.md) · 238 words
+- [29 C.F.R. § 18.104. Preliminary questions](18.104.md) · 128 words
+- [29 C.F.R. § 18.105. Limited admissibility](18.105.md) · 38 words
+- [29 C.F.R. § 18.106. Remainder of or related writings or recorded statements](18.106.md) · 45 words
+- [29 C.F.R. § 18.201. Official notice of adjudicative facts](18.201.md) · 197 words
+- [29 C.F.R. § 18.301. Presumptions in general](18.301.md) · 84 words
+- [29 C.F.R. § 18.302. Applicability of state law](18.302.md) · 34 words
+- [29 C.F.R. § 18.401. Definition of](18.401.md) · 36 words
+- [29 C.F.R. § 18.402. Relevant evidence generally admissible; irrelevant evidence inadmissible](18.402.md) · 50 words
+- [29 C.F.R. § 18.403. Exclusion of relevant evidence on grounds of confusion or waste of time](18.403.md) · 43 words
+- [29 C.F.R. § 18.404. Character evidence not admissible to prove conduct; exceptions; other crimes](18.404.md) · 102 words
+- [29 C.F.R. § 18.405. Methods of proving character](18.405.md) · 90 words
+- [29 C.F.R. § 18.406. Habit; routine practice](18.406.md) · 51 words
+- [29 C.F.R. § 18.407. Subsequent remedial measures](18.407.md) · 70 words
+- [29 C.F.R. § 18.408. Compromise and offers to compromise](18.408.md) · 119 words
+- [29 C.F.R. § 18.409. Payment of medical and similar expenses](18.409.md) · 27 words
+- [29 C.F.R. § 18.410. Inadmissibility of pleas, plea discussion, and related statements](18.410.md) · 146 words
+- [29 C.F.R. § 18.411. Liability insurance](18.411.md) · 58 words
+- [29 C.F.R. § 18.501. General rule](18.501.md) · 118 words
+- [29 C.F.R. § 18.601. General rule of competency](18.601.md) · 49 words
+- [29 C.F.R. § 18.602. Lack of personal knowledge](18.602.md) · 58 words
+- [29 C.F.R. § 18.603. Oath or affirmation](18.603.md) · 40 words
+- [29 C.F.R. § 18.604. Interpreters](18.604.md) · 29 words
+- [29 C.F.R. § 18.605. Competency of judge as witness](18.605.md) · 26 words
+- [29 C.F.R. § 18.607. Who may impeach](18.607.md) · 17 words
+- [29 C.F.R. § 18.608. Evidence of character and conduct of witness](18.608.md) · 192 words
+- [29 C.F.R. § 18.609. Impeachment by evidence of conviction of crime](18.609.md) · 241 words
+- [29 C.F.R. § 18.610. Religious beliefs or opinions](18.610.md) · 34 words
+- [29 C.F.R. § 18.611. Mode and order of interrogation and presentation](18.611.md) · 152 words
+- [29 C.F.R. § 18.612. Writing used to refresh memory](18.612.md) · 153 words
+- [29 C.F.R. § 18.613. Prior statements of witnesses](18.613.md) · 121 words
+- [29 C.F.R. § 18.614. Calling and interrogation of witnesses by judge](18.614.md) · 71 words
+- [29 C.F.R. § 18.615. Exclusion of witnesses](18.615.md) · 89 words
+- [29 C.F.R. § 18.701. Opinion testimony by lay witnesses](18.701.md) · 54 words
+- [29 C.F.R. § 18.702. Testimony by experts](18.702.md) · 50 words
+- [29 C.F.R. § 18.703. Bases of opinion testimony by experts](18.703.md) · 64 words
+- [29 C.F.R. § 18.704. Opinion on ultimate issue](18.704.md) · 30 words
+- [29 C.F.R. § 18.705. Disclosure of facts or data underlying expert opinion](18.705.md) · 45 words
+- [29 C.F.R. § 18.706. Judge appointed experts](18.706.md) · 262 words
+- [29 C.F.R. § 18.801. Definitions](18.801.md) · 259 words
+- [29 C.F.R. § 18.802. Hearsay rule](18.802.md) · 34 words
+- [29 C.F.R. § 18.803. Hearsay exceptions; availability of declarant immaterial](18.803.md) · 2,509 words
+- [29 C.F.R. § 18.804. Hearsay exceptions; declarant unavailable](18.804.md) · 635 words
+- [29 C.F.R. § 18.805. Hearsay within hearsay](18.805.md) · 30 words
+- [29 C.F.R. § 18.806. Attacking and supporting credibility of declarant](18.806.md) · 120 words
+- [29 C.F.R. § 18.901. Requirement of authentication or identification](18.901.md) · 431 words
+- [29 C.F.R. § 18.902. Self-authentication](18.902.md) · 1,798 words
+- [29 C.F.R. § 18.903. Subscribing witness' testimony unnecessary](18.903.md) · 29 words
+- [29 C.F.R. § 18.1001. Definitions](18.1001.md) · 188 words
+- [29 C.F.R. § 18.1002. Requirement of original](18.1002.md) · 49 words
+- [29 C.F.R. § 18.1003. Admissibility of duplicates](18.1003.md) · 41 words
+- [29 C.F.R. § 18.1004. Admissibility of other evidence of contents](18.1004.md) · 137 words
+- [29 C.F.R. § 18.1005. Public records](18.1005.md) · 84 words
+- [29 C.F.R. § 18.1006. Summaries](18.1006.md) · 61 words
+- [29 C.F.R. § 18.1007. Testimony or written admission of party](18.1007.md) · 34 words
+- [29 C.F.R. § 18.1008. Functions of the judge](18.1008.md) · 105 words
+- [29 C.F.R. § 18.1101. Applicability of rules](18.1101.md) · 331 words
+- [29 C.F.R. § 18.1103. Title](18.1103.md) · 22 words
+- [29 C.F.R. § 18.1104. Effective date](18.1104.md) · 53 words

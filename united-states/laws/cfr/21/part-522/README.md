@@ -1,0 +1,190 @@
+# 21 C.F.R. Part 522. Implantation or Injectable Dosage Form New Animal Drugs
+
+[Title 21. Food and Drugs](../README.md). Code id: `us/cfr/21`. 184 sections, 47,281 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 522. Implantation or Injectable Dosage Form New Animal Drugs
+
+- [21 C.F.R. § 522.23. Acepromazine](522.23.md) · 106 words
+- [21 C.F.R. § 522.52. Alfaxalone](522.52.md) · 268 words
+- [21 C.F.R. § 522.56. Amikacin](522.56.md) · 110 words
+- [21 C.F.R. § 522.62. Aminopentamide](522.62.md) · 156 words
+- [21 C.F.R. § 522.82. Aminopropazine](522.82.md) · 157 words
+- [21 C.F.R. § 522.88. Amoxicillin](522.88.md) · 427 words
+- [21 C.F.R. § 522.90a. Ampicillin trihydrate suspension](522.90a.md) · 510 words
+- [21 C.F.R. § 522.90b. Ampicillin trihydrate powder for injection](522.90b.md) · 237 words
+- [21 C.F.R. § 522.90c. Ampicillin sodium](522.90c.md) · 131 words
+- [21 C.F.R. § 522.144. Arsenamide](522.144.md) · 88 words
+- [21 C.F.R. § 522.147. Atipamezole](522.147.md) · 101 words
+- [21 C.F.R. § 522.150. Azaperone](522.150.md) · 87 words
+- [21 C.F.R. § 522.158. Bedinvetmab](522.158.md) · 81 words
+- [21 C.F.R. § 522.161. Betamethasone](522.161.md) · 270 words
+- [21 C.F.R. § 522.163. Betamethasone dipropionate and betamethasone sodium phosphate aqueous suspension](522.163.md) · 269 words
+- [21 C.F.R. § 522.167. Betamethasone sodium phosphate and betamethasone acetate](522.167.md) · 106 words
+- [21 C.F.R. § 522.204. Boldenone](522.204.md) · 99 words
+- [21 C.F.R. § 522.224. Bupivacaine](522.224.md) · 114 words
+- [21 C.F.R. § 522.230. Buprenorphine](522.230.md) · 92 words
+- [21 C.F.R. § 522.234. Butamisole](522.234.md) · 106 words
+- [21 C.F.R. § 522.246. Butorphanol](522.246.md) · 329 words
+- [21 C.F.R. § 522.275. N-Butylscopolammonium](522.275.md) · 81 words
+- [21 C.F.R. § 522.304. Carprofen](522.304.md) · 114 words
+- [21 C.F.R. § 522.311. Cefovecin](522.311.md) · 155 words
+- [21 C.F.R. § 522.313a. Ceftiofur crystalline free acid](522.313a.md) · 593 words
+- [21 C.F.R. § 522.313b. Ceftiofur hydrochloride](522.313b.md) · 513 words
+- [21 C.F.R. § 522.313c. Ceftiofur sodium](522.313c.md) · 539 words
+- [21 C.F.R. § 522.380. Chloral hydrate, pentobarbital, and magnesium sulfate](522.380.md) · 123 words
+- [21 C.F.R. § 522.390. Chloramphenicol](522.390.md) · 127 words
+- [21 C.F.R. § 522.454. Clodronate](522.454.md) · 92 words
+- [21 C.F.R. § 522.460. Cloprostenol](522.460.md) · 460 words
+- [21 C.F.R. § 522.468. Colistimethate sodium powder for injection](522.468.md) · 141 words
+- [21 C.F.R. § 522.480. Corticotropin](522.480.md) · 164 words
+- [21 C.F.R. § 522.500. Cosyntropin injection](522.500.md) · 111 words
+- [21 C.F.R. § 522.522. Danofloxacin](522.522.md) · 202 words
+- [21 C.F.R. § 522.533. Deslorelin](522.533.md) · 117 words
+- [21 C.F.R. § 522.535. Desoxycorticosterone](522.535.md) · 196 words
+- [21 C.F.R. § 522.536. Detomidine](522.536.md) · 138 words
+- [21 C.F.R. § 522.540. Dexamethasone solution](522.540.md) · 642 words
+- [21 C.F.R. § 522.558. Dexmedetomidine](522.558.md) · 233 words
+- [21 C.F.R. § 522.563. Diatrizoate](522.563.md) · 308 words
+- [21 C.F.R. § 522.650. Dihydrostreptomycin sulfate injection](522.650.md) · 155 words
+- [21 C.F.R. § 522.690. Dinoprost](522.690.md) · 399 words
+- [21 C.F.R. § 522.723. Diprenorphine](522.723.md) · 146 words
+- [21 C.F.R. § 522.770. Doramectin](522.770.md) · 237 words
+- [21 C.F.R. § 522.772. Doramectin and levamisole](522.772.md) · 316 words
+- [21 C.F.R. § 522.784. Doxylamine](522.784.md) · 131 words
+- [21 C.F.R. § 522.800. Droperidol and fentanyl](522.800.md) · 254 words
+- [21 C.F.R. § 522.810. Embutramide, chloroquine, and lidocaine solution](522.810.md) · 80 words
+- [21 C.F.R. § 522.812. Enrofloxacin](522.812.md) · 589 words
+- [21 C.F.R. § 522.814. Eprinomectin](522.814.md) · 243 words
+- [21 C.F.R. § 522.820. Erythromycin](522.820.md) · 351 words
+- [21 C.F.R. § 522.840. Estradiol](522.840.md) · 520 words
+- [21 C.F.R. § 522.850. Estradiol valerate and norgestomet in combination](522.850.md) · 227 words
+- [21 C.F.R. § 522.863. Ethylisobutrazine](522.863.md) · 89 words
+- [21 C.F.R. § 522.883. Etorphine](522.883.md) · 123 words
+- [21 C.F.R. § 522.914. Fenprostalene](522.914.md) · 250 words
+- [21 C.F.R. § 522.930. Firocoxib](522.930.md) · 119 words
+- [21 C.F.R. § 522.955. Florfenicol](522.955.md) · 660 words
+- [21 C.F.R. § 522.956. Florfenicol and flunixin](522.956.md) · 208 words
+- [21 C.F.R. § 522.960a. Flumethasone suspension](522.960a.md) · 120 words
+- [21 C.F.R. § 522.960b. Flumethasone acetate solution](522.960b.md) · 163 words
+- [21 C.F.R. § 522.960c. Flumethasone solution](522.960c.md) · 331 words
+- [21 C.F.R. § 522.970. Flunixin](522.970.md) · 382 words
+- [21 C.F.R. § 522.995. Fluprostenol](522.995.md) · 104 words
+- [21 C.F.R. § 522.998. Fluralaner](522.998.md) · 217 words
+- [21 C.F.R. § 522.1002. Follicle stimulating hormone](522.1002.md) · 348 words
+- [21 C.F.R. § 522.1008. Frunevetmab](522.1008.md) · 91 words
+- [21 C.F.R. § 522.1010. Furosemide](522.1010.md) · 412 words
+- [21 C.F.R. § 522.1014. Gamithromycin](522.1014.md) · 186 words
+- [21 C.F.R. § 522.1020. Gelatin](522.1020.md) · 145 words
+- [21 C.F.R. § 522.1044. Gentamicin](522.1044.md) · 652 words
+- [21 C.F.R. § 522.1055. Gleptoferron](522.1055.md) · 101 words
+- [21 C.F.R. § 522.1066. Glycopyrrolate](522.1066.md) · 87 words
+- [21 C.F.R. § 522.1077. Gonadorelin](522.1077.md) · 598 words
+- [21 C.F.R. § 522.1079. Serum gonadotropin and chorionic gonadotropin](522.1079.md) · 177 words
+- [21 C.F.R. § 522.1081. Chorionic gonadotropin](522.1081.md) · 267 words
+- [21 C.F.R. § 522.1083. Gonadotropin releasing factor analog-diphtheria toxoid conjugate](522.1083.md) · 153 words
+- [21 C.F.R. § 522.1085. Guaifenesin powder for injection](522.1085.md) · 108 words
+- [21 C.F.R. § 522.1086. Guaifenesin solution](522.1086.md) · 87 words
+- [21 C.F.R. § 522.1125. Hemoglobin glutamer-200 (bovine)](522.1125.md) · 131 words
+- [21 C.F.R. § 522.1145. Hyaluronate](522.1145.md) · 676 words
+- [21 C.F.R. § 522.1155. Imidocarb powder for injection](522.1155.md) · 185 words
+- [21 C.F.R. § 522.1156. Imidocarb solution](522.1156.md) · 97 words
+- [21 C.F.R. § 522.1160. Insulin](522.1160.md) · 534 words
+- [21 C.F.R. § 522.1182. Iron injection](522.1182.md) · 538 words
+- [21 C.F.R. § 522.1185. Isoflupredone](522.1185.md) · 252 words
+- [21 C.F.R. § 522.1192. Ivermectin](522.1192.md) · 516 words
+- [21 C.F.R. § 522.1193. Ivermectin and clorsulon](522.1193.md) · 290 words
+- [21 C.F.R. § 522.1204. Kanamycin](522.1204.md) · 96 words
+- [21 C.F.R. § 522.1222. Ketamine](522.1222.md) · 123 words
+- [21 C.F.R. § 522.1223. Ketamine, promazine, and aminopentamide](522.1223.md) · 104 words
+- [21 C.F.R. § 522.1225. Ketoprofen](522.1225.md) · 296 words
+- [21 C.F.R. § 522.1242. Levamisole](522.1242.md) · 231 words
+- [21 C.F.R. § 522.1260. Lincomycin](522.1260.md) · 320 words
+- [21 C.F.R. § 522.1289. Lufenuron](522.1289.md) · 82 words
+- [21 C.F.R. § 522.1290. Luprostiol](522.1290.md) · 152 words
+- [21 C.F.R. § 522.1315. Maropitant](522.1315.md) · 134 words
+- [21 C.F.R. § 522.1335. Medetomidine](522.1335.md) · 118 words
+- [21 C.F.R. § 522.1338. Medetomidine and vatinoxan](522.1338.md) · 107 words
+- [21 C.F.R. § 522.1350. Melatonin implant](522.1350.md) · 79 words
+- [21 C.F.R. § 522.1362. Melarsomine powder for injection](522.1362.md) · 112 words
+- [21 C.F.R. § 522.1367. Meloxicam](522.1367.md) · 172 words
+- [21 C.F.R. § 522.1372. Mepivacaine](522.1372.md) · 134 words
+- [21 C.F.R. § 522.1380. Methocarbamol](522.1380.md) · 174 words
+- [21 C.F.R. § 522.1410. Methylprednisolone](522.1410.md) · 221 words
+- [21 C.F.R. § 522.1450. Moxidectin solution](522.1450.md) · 285 words
+- [21 C.F.R. § 522.1451. Moxidectin microspheres for injection](522.1451.md) · 254 words
+- [21 C.F.R. § 522.1452. Nalorphine](522.1452.md) · 88 words
+- [21 C.F.R. § 522.1465. Naltrexone](522.1465.md) · 118 words
+- [21 C.F.R. § 522.1468. Naproxen for injection](522.1468.md) · 133 words
+- [21 C.F.R. § 522.1484. Neomycin](522.1484.md) · 119 words
+- [21 C.F.R. § 522.1503. Neostigmine](522.1503.md) · 149 words
+- [21 C.F.R. § 522.1610. Oleate sodium](522.1610.md) · 134 words
+- [21 C.F.R. § 522.1660a. Oxytetracycline solution, 200 milligrams/milliliter](522.1660a.md) · 414 words
+- [21 C.F.R. § 522.1660b. Oxytetracycline solution, 300 milligrams/milliliter](522.1660b.md) · 599 words
+- [21 C.F.R. § 522.1662. Oxytetracycline](522.1662.md) · 2,493 words
+- [21 C.F.R. § 522.1663. Oxytetracycline hydrochloride with lidocaine injection](522.1663.md) · 169 words
+- [21 C.F.R. § 522.1664. Oxytetracycline and flunixin](522.1664.md) · 222 words
+- [21 C.F.R. § 522.1680. Oxytocin](522.1680.md) · 279 words
+- [21 C.F.R. § 522.1684. Pegbovigrastim](522.1684.md) · 134 words
+- [21 C.F.R. § 522.1696a. Penicillin G benzathine and penicillin G procaine suspension](522.1696a.md) · 336 words
+- [21 C.F.R. § 522.1696b. Penicillin G procaine aqueous suspension](522.1696b.md) · 304 words
+- [21 C.F.R. § 522.1696c. Penicillin G procaine in oil](522.1696c.md) · 97 words
+- [21 C.F.R. § 522.1698. Pentazocine](522.1698.md) · 167 words
+- [21 C.F.R. § 522.1700. Pentobarbital and phenytoin](522.1700.md) · 152 words
+- [21 C.F.R. § 522.1703. Pentobarbital](522.1703.md) · 197 words
+- [21 C.F.R. § 522.1704. Pentosan polysulfate sodium](522.1704.md) · 89 words
+- [21 C.F.R. § 522.1720. Phenylbutazone](522.1720.md) · 265 words
+- [21 C.F.R. § 522.1820. Pituitary luteinizing hormone powder for injection](522.1820.md) · 135 words
+- [21 C.F.R. § 522.1850. Polysulfated glycosaminoglycan](522.1850.md) · 175 words
+- [21 C.F.R. § 522.1860. Pradofloxacin](522.1860.md) · 352 words
+- [21 C.F.R. § 522.1862. Pralidoxime powder for injection](522.1862.md) · 251 words
+- [21 C.F.R. § 522.1870. Praziquantel](522.1870.md) · 183 words
+- [21 C.F.R. § 522.1881. Prednisolone acetate](522.1881.md) · 241 words
+- [21 C.F.R. § 522.1883. Prednisolone sodium phosphate](522.1883.md) · 112 words
+- [21 C.F.R. § 522.1884. Prednisolone sodium succinate](522.1884.md) · 284 words
+- [21 C.F.R. § 522.1890. Prednisone suspension](522.1890.md) · 119 words
+- [21 C.F.R. § 522.1920. Prochlorperazine and isopropamide](522.1920.md) · 159 words
+- [21 C.F.R. § 522.1940. Progesterone and estradiol benzoate](522.1940.md) · 861 words
+- [21 C.F.R. § 522.1962. Promazine](522.1962.md) · 233 words
+- [21 C.F.R. § 522.2002. Propiopromazine](522.2002.md) · 87 words
+- [21 C.F.R. § 522.2005. Propofol](522.2005.md) · 311 words
+- [21 C.F.R. § 522.2012. Prostalene](522.2012.md) · 79 words
+- [21 C.F.R. § 522.2063. Pyrilamine](522.2063.md) · 189 words
+- [21 C.F.R. § 522.2065. Rabacfosadine](522.2065.md) · 88 words
+- [21 C.F.R. § 522.2075. Robenacoxib](522.2075.md) · 227 words
+- [21 C.F.R. § 522.2076. Romifidine](522.2076.md) · 121 words
+- [21 C.F.R. § 522.2092. Secobarbital and dibucaine](522.2092.md) · 146 words
+- [21 C.F.R. § 522.2100. Selenium and vitamin E](522.2100.md) · 776 words
+- [21 C.F.R. § 522.2112. Sometribove zinc suspension](522.2112.md) · 203 words
+- [21 C.F.R. § 522.2120. Spectinomycin hydrochloride](522.2120.md) · 277 words
+- [21 C.F.R. § 522.2121. Spectinomycin sulfate](522.2121.md) · 158 words
+- [21 C.F.R. § 522.2150. Stanozolol](522.2150.md) · 124 words
+- [21 C.F.R. § 522.2220. Sulfadimethoxine](522.2220.md) · 521 words
+- [21 C.F.R. § 522.2240. Sulfaethoxypyridazine](522.2240.md) · 161 words
+- [21 C.F.R. § 522.2260. Sulfamethazine](522.2260.md) · 178 words
+- [21 C.F.R. § 522.2340. Sulfomyxin](522.2340.md) · 234 words
+- [21 C.F.R. § 522.2343. Testosterone propionate and estradiol benzoate](522.2343.md) · 363 words
+- [21 C.F.R. § 522.2404. Thialbarbitone sodium for injection](522.2404.md) · 236 words
+- [21 C.F.R. § 522.2424. Thiamylal](522.2424.md) · 189 words
+- [21 C.F.R. § 522.2444a. Thiopental powder for injection](522.2444a.md) · 144 words
+- [21 C.F.R. § 522.2444b. Thiopental and pentobarbital powder for injection](522.2444b.md) · 145 words
+- [21 C.F.R. § 522.2450. Tigilanol](522.2450.md) · 96 words
+- [21 C.F.R. § 522.2460. Tildipirosin](522.2460.md) · 180 words
+- [21 C.F.R. § 522.2470. Tiletamine and zolazepam](522.2470.md) · 382 words
+- [21 C.F.R. § 522.2471. Tilmicosin](522.2471.md) · 226 words
+- [21 C.F.R. § 522.2473. Tiludronate](522.2473.md) · 98 words
+- [21 C.F.R. § 522.2474. Tolazoline](522.2474.md) · 114 words
+- [21 C.F.R. § 522.2476. Trenbolone acetate](522.2476.md) · 370 words
+- [21 C.F.R. § 522.2477. Trenbolone acetate and estradiol](522.2477.md) · 1,201 words
+- [21 C.F.R. § 522.2478. Trenbolone acetate and estradiol benzoate](522.2478.md) · 1,117 words
+- [21 C.F.R. § 522.2483. Triamcinolone](522.2483.md) · 361 words
+- [21 C.F.R. § 522.2582. Triflupromazine](522.2582.md) · 196 words
+- [21 C.F.R. § 522.2610. Trimethoprim and sulfadiazine](522.2610.md) · 251 words
+- [21 C.F.R. § 522.2615. Tripelennamine](522.2615.md) · 290 words
+- [21 C.F.R. § 522.2630. Tulathromycin](522.2630.md) · 434 words
+- [21 C.F.R. § 522.2632. Tulathromycin and ketoprofen](522.2632.md) · 231 words
+- [21 C.F.R. § 522.2640. Tylosin](522.2640.md) · 518 words
+- [21 C.F.R. § 522.2662. Xylazine](522.2662.md) · 452 words
+- [21 C.F.R. § 522.2670. Yohimbine](522.2670.md) · 205 words
+- [21 C.F.R. § 522.2680. Zeranol](522.2680.md) · 466 words
+- [21 C.F.R. § 522.2690. Zinc gluconate](522.2690.md) · 97 words
+- [21 C.F.R. § 522.2694. Zinc, copper, manganese, and selenium](522.2694.md) · 144 words

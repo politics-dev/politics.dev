@@ -1,0 +1,113 @@
+# 42 U.S.C. Chapter 16. National Science Foundation
+
+[Title 42. The Public Health and Welfare](../README.md). Code id: `us/usc/42`. 107 sections in force, 42,639 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 16. National Science Foundation
+
+- [42 U.S.C. § 1861. Establishment; composition](1861.md) · 45 words
+- [42 U.S.C. § 1862. Functions](1862.md) · 933 words
+- [42 U.S.C. § 1862a. Findings and purpose](1862a.md) · 281 words
+- [42 U.S.C. § 1862b. Establishment of Program](1862b.md) · 581 words
+- [42 U.S.C. § 1862c. Procedures, guidelines, and planning activities](1862c.md) · 886 words
+- [42 U.S.C. § 1862d. Set-aside for certain institutions](1862d.md) · 69 words
+- [42 U.S.C. § 1862e. Evaluations of research centers](1862e.md) · 58 words
+- [42 U.S.C. § 1862f. Research center consortia](1862f.md) · 28 words
+- [42 U.S.C. § 1862g. Established Program to Stimulate Competitive Research](1862g.md) · 135 words
+- [42 U.S.C. § 1862h. Congressional statement of findings and declaration of purposes respecting scientific and technical education and training](1862h.md) · 215 words
+- [42 U.S.C. § 1862i. STEM education](1862i.md) · 2,069 words
+- [42 U.S.C. § 1862j. Authorization of appropriations](1862j.md) · 25 words
+- [42 U.S.C. § 1862k. Findings; core strategies](1862k.md) · 360 words
+- [42 U.S.C. § 1862l. National research facilities](1862l.md) · 307 words
+- [42 U.S.C. § 1862m. Financial disclosure](1862m.md) · 36 words
+- [42 U.S.C. § 1862n. Mathematics and science education partnerships](1862n.md) · 2,341 words
+- [42 U.S.C. § 1862n–1. Robert Noyce Teacher Scholarship Program](1862n-1.md) · 3,003 words
+- [42 U.S.C. § 1862n–1a. National Science Foundation Teaching Fellowships and Master Teaching Fellowships](1862n-1a.md) · 2,516 words
+- [42 U.S.C. § 1862n–2. Establishment of centers for research on mathematics and science learning and education improvement](1862n-2.md) · 705 words
+- [42 U.S.C. § 1862n–3. Duplication of programs](1862n-3.md) · 214 words
+- [42 U.S.C. § 1862n–4. Major research equipment and facilities construction plan](1862n-4.md) · 240 words
+- [42 U.S.C. § 1862n–5. Board meetings; audits; reports; scholarship eligibility](1862n-5.md) · 242 words
+- [42 U.S.C. § 1862n–6. Undergraduate education reform](1862n-6.md) · 551 words
+- [42 U.S.C. § 1862n–7. Reports](1862n-7.md) · 698 words
+- [42 U.S.C. § 1862n–8. Evaluations](1862n-8.md) · 329 words
+- [42 U.S.C. § 1862n–9. Astronomy and Astrophysics Advisory Committee](1862n-9.md) · 413 words
+- [42 U.S.C. § 1862n–10. Minority-serving institutions undergraduate program](1862n-10.md) · 181 words
+- [42 U.S.C. § 1862o. Postdoctoral research fellows](1862o.md) · 128 words
+- [42 U.S.C. § 1862o–1. Responsible conduct of research](1862o-1.md) · 86 words
+- [42 U.S.C. § 1862o–2. Reporting of research results](1862o-2.md) · 46 words
+- [42 U.S.C. § 1862o–3. Sharing research results](1862o-3.md) · 83 words
+- [42 U.S.C. § 1862o–4. Funding for successful science, technology, engineering, and mathematics education programs](1862o-4.md) · 116 words
+- [42 U.S.C. § 1862o–5. Meeting critical national science needs](1862o-5.md) · 159 words
+- [42 U.S.C. § 1862o–6. Research on innovation and inventiveness](1862o-6.md) · 30 words
+- [42 U.S.C. § 1862o–7. Cyberinfrastructure](1862o-7.md) · 110 words
+- [42 U.S.C. § 1862o–8. Pilot program of grants for new investigators](1862o-8.md) · 311 words
+- [42 U.S.C. § 1862o–9. Broader impacts merit review criterion](1862o-9.md) · 248 words
+- [42 U.S.C. § 1862o–10. Advanced information and communications technology research](1862o-10.md) · 362 words
+- [42 U.S.C. § 1862o–12. Hispanic-serving institutions undergraduate program](1862o-12.md) · 115 words
+- [42 U.S.C. § 1862o–13. Professional science master’s degree programs](1862o-13.md) · 667 words
+- [42 U.S.C. § 1862o–14. Major research instrumentation](1862o-14.md) · 259 words
+- [42 U.S.C. § 1862o–15. Limit on proposals](1862o-15.md) · 202 words
+- [42 U.S.C. § 1862p. National Center for Science and Engineering Statistics](1862p.md) · 227 words
+- [42 U.S.C. § 1862p–1. National Science Foundation manufacturing research and education](1862p-1.md) · 154 words
+- [42 U.S.C. § 1862p–2. Partnerships for innovation](1862p-2.md) · 406 words
+- [42 U.S.C. § 1862p–3. Sustainable chemistry basic research](1862p-3.md) · 132 words
+- [42 U.S.C. § 1862p–4. Undergraduate broadening participation program](1862p-4.md) · 34 words
+- [42 U.S.C. § 1862p–5. Research experiences for high school students](1862p-5.md) · 36 words
+- [42 U.S.C. § 1862p–6. Research experiences for undergraduates](1862p-6.md) · 336 words
+- [42 U.S.C. § 1862p–7. STEM industry internship programs](1862p-7.md) · 386 words
+- [42 U.S.C. § 1862p–8. Cyber-enabled learning for national challenges](1862p-8.md) · 50 words
+- [42 U.S.C. § 1862p–9. Experimental Program to Stimulate Competitive Research](1862p-9.md) · 1,238 words
+- [42 U.S.C. § 1862p–10. Academic technology transfer and commercialization of university research](1862p-10.md) · 206 words
+- [42 U.S.C. § 1862p–11. NSF grants in support of sponsored post-doctoral fellowship programs](1862p-11.md) · 68 words
+- [42 U.S.C. § 1862p–12. Cloud computing research enhancement](1862p-12.md) · 366 words
+- [42 U.S.C. § 1862p–13. Tribal colleges and universities program](1862p-13.md) · 392 words
+- [42 U.S.C. § 1862p–14. Broader Impacts Review Criterion](1862p-14.md) · 352 words
+- [42 U.S.C. § 1862p–15. Twenty-first century graduate education](1862p-15.md) · 635 words
+- [42 U.S.C. § 1862q. Informal STEM education](1862q.md) · 1,152 words
+- [42 U.S.C. § 1862r. Research in disabilities education](1862r.md) · 96 words
+- [42 U.S.C. § 1862r–1. Dyslexia](1862r-1.md) · 270 words
+- [42 U.S.C. § 1862s. Reaffirmation of merit-based peer review](1862s.md) · 230 words
+- [42 U.S.C. § 1862s–1. Transparency and accountability](1862s-1.md) · 220 words
+- [42 U.S.C. § 1862s–2. Oversight of NSF major multi-user research facility projects](1862s-2.md) · 1,285 words
+- [42 U.S.C. § 1862s–3. Personnel oversight](1862s-3.md) · 212 words
+- [42 U.S.C. § 1862s–4. Brain Research through Advancing Innovative Neurotechnologies Initiative](1862s-4.md) · 94 words
+- [42 U.S.C. § 1862s–5. Programs to expand STEM opportunities](1862s-5.md) · 2,344 words
+- [42 U.S.C. § 1862s–6. Presidential awards for excellence in STEM mentoring](1862s-6.md) · 61 words
+- [42 U.S.C. § 1862s–7. Computer science education research](1862s-7.md) · 628 words
+- [42 U.S.C. § 1862s–8. Innovation Corps](1862s-8.md) · 728 words
+- [42 U.S.C. § 1862s–9. Translational research grants](1862s-9.md) · 302 words
+- [42 U.S.C. § 1862t. Supporting veterans in STEM education and computer science](1862t.md) · 476 words
+- [42 U.S.C. § 1862u. NSF support of research on opioid addiction](1862u.md) · 31 words
+- [42 U.S.C. § 1862v. National Science Foundation research](1862v.md) · 189 words
+- [42 U.S.C. § 1862w. NSF support of research on impacts of social media on human trafficking](1862w.md) · 634 words
+- [42 U.S.C. § 1863. National Science Board](1863.md) · 1,035 words
+- [42 U.S.C. § 1864. Director of Foundation](1864.md) · 442 words
+- [42 U.S.C. § 1864a. Deputy Director of the Foundation](1864a.md) · 135 words
+- [42 U.S.C. § 1865. Executive Committee](1865.md) · 282 words
+- [42 U.S.C. § 1866. Divisions within Foundation](1866.md) · 22 words
+- [42 U.S.C. § 1868. Special commissions](1868.md) · 53 words
+- [42 U.S.C. § 1869. Scholarships and graduate fellowships](1869.md) · 319 words
+- [42 U.S.C. § 1869a. Contracts for precollege science or engineering curriculum development activities; inspection of materials by parent or guardian](1869a.md) · 176 words
+- [42 U.S.C. § 1869b. Issuance of instructions to grantees of pre-college curriculum projects](1869b.md) · 76 words
+- [42 U.S.C. § 1869c. Low-income scholarship program](1869c.md) · 401 words
+- [42 U.S.C. § 1870. General authority of Foundation](1870.md) · 551 words
+- [42 U.S.C. § 1870a. Buy-American requirements](1870a.md) · 222 words
+- [42 U.S.C. § 1871. Disposition of inventions produced under contracts or other arrangements](1871.md) · 88 words
+- [42 U.S.C. § 1872. International cooperation and coordination with foreign policy](1872.md) · 283 words
+- [42 U.S.C. § 1873. Employment of personnel](1873.md) · 1,321 words
+- [42 U.S.C. § 1874. Security provisions](1874.md) · 323 words
+- [42 U.S.C. § 1875. Appropriations](1875.md) · 24 words
+- [42 U.S.C. § 1875a. National Science Foundation Nonrecurring Expenses Fund](1875a.md) · 186 words
+- [42 U.S.C. § 1880. National Medal of Science](1880.md) · 54 words
+- [42 U.S.C. § 1881. Award of National Medal of Science](1881.md) · 186 words
+- [42 U.S.C. § 1881a. Alan T. Waterman Award](1881a.md) · 119 words
+- [42 U.S.C. § 1881b. Presidential awards for teaching excellence](1881b.md) · 258 words
+- [42 U.S.C. § 1882. Information furnished to Congressional committees](1882.md) · 63 words
+- [42 U.S.C. § 1883. Office of Small Business Research and Development](1883.md) · 190 words
+- [42 U.S.C. § 1885. Congressional statement of findings and declaration of policy respecting equal opportunities in science and engineering](1885.md) · 207 words
+- [42 U.S.C. § 1885a. Women in science and engineering; support of activities by Foundation for promotion, etc](1885a.md) · 396 words
+- [42 U.S.C. § 1885b. Participation in science and engineering of minorities and persons with disabilities](1885b.md) · 64 words
+- [42 U.S.C. § 1885c. Committee on Equal Opportunities in Science and Engineering](1885c.md) · 290 words
+- [42 U.S.C. § 1885d. Biennial reports](1885d.md) · 259 words
+- [42 U.S.C. § 1886. Data collection and analysis](1886.md) · 121 words
+- [42 U.S.C. § 1886a. Data on specific fields of study](1886a.md) · 93 words
+- [42 U.S.C. § 1887. Indemnification of grantees, contractors, and subcontractors under ocean drilling program; approvals and certifications by Director](1887.md) · 47 words

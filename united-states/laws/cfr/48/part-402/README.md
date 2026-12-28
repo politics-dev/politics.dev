@@ -1,0 +1,7 @@
+# 48 C.F.R. Part 402. Definitions of Words and Terms
+
+[Title 48. Federal Acquisition Regulations System](../README.md). Code id: `us/cfr/48`. 1 sections, 126 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 402. Definitions of Words and Terms, Subpart 402.1. Definitions
+
+- [48 C.F.R. § 402.101. Definitions](402.101.md) · 126 words

@@ -1,0 +1,95 @@
+# 10 C.F.R. Part 51. Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions
+
+[Title 10. Energy](../README.md). Code id: `us/cfr/10`. 86 sections, 28,711 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 51. Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions
+
+- [10 C.F.R. § 51.1. Scope](51.1.md) · 77 words
+- [10 C.F.R. § 51.2. Subparts](51.2.md) · 22 words
+- [10 C.F.R. § 51.3. Resolution of conflict](51.3.md) · 40 words
+- [10 C.F.R. § 51.4. Definitions](51.4.md) · 388 words
+- [10 C.F.R. § 51.5. Interpretations](51.5.md) · 117 words
+- [10 C.F.R. § 51.6. Specific exemptions](51.6.md) · 40 words
+
+## Part 51. Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions, Subpart A. National Environmental Policy Act—Regulations Implementing Section 102(2)
+
+- [10 C.F.R. § 51.10. Purpose and scope of subpart; application of regulations of Council on Environmental Quality](51.10.md) · 526 words
+- [10 C.F.R. § 51.12. Application of subpart to ongoing environmental work](51.12.md) · 110 words
+- [10 C.F.R. § 51.13. Emergencies](51.13.md) · 70 words
+- [10 C.F.R. § 51.14. Definitions](51.14.md) · 524 words
+- [10 C.F.R. § 51.15. Time schedules](51.15.md) · 144 words
+- [10 C.F.R. § 51.16. Proprietary information](51.16.md) · 98 words
+- [10 C.F.R. § 51.17. Information collection requirements; OMB approval](51.17.md) · 113 words
+- [10 C.F.R. § 51.20. Criteria for and identification of licensing and regulatory actions requiring environmental impact statements](51.20.md) · 532 words
+- [10 C.F.R. § 51.21. Criteria for and identification of licensing and regulatory actions requiring environmental assessments](51.21.md) · 75 words
+- [10 C.F.R. § 51.22. Categorical exclusions](51.22.md) · 1,571 words
+- [10 C.F.R. § 51.23. Environmental impacts of continued storage of spent nuclear fuel beyond the licensed life for operation of a reactor](51.23.md) · 192 words
+- [10 C.F.R. § 51.25. Determination to prepare environmental impact statement or environmental assessment; eligibility for categorical exclusion](51.25.md) · 85 words
+- [10 C.F.R. § 51.26. Requirement to publish notice of intent and conduct scoping process](51.26.md) · 316 words
+- [10 C.F.R. § 51.27. Notice of intent](51.27.md) · 405 words
+- [10 C.F.R. § 51.28. Scoping—participants](51.28.md) · 208 words
+- [10 C.F.R. § 51.29. Scoping-environmental impact statement and supplement to environmental impact statement](51.29.md) · 429 words
+- [10 C.F.R. § 51.30. Environmental assessment](51.30.md) · 514 words
+- [10 C.F.R. § 51.31. Determinations based on environmental assessment](51.31.md) · 606 words
+- [10 C.F.R. § 51.32. Finding of no significant impact](51.32.md) · 188 words
+- [10 C.F.R. § 51.33. Draft finding of no significant impact; distribution](51.33.md) · 285 words
+- [10 C.F.R. § 51.34. Preparation of finding of no significant impact](51.34.md) · 126 words
+- [10 C.F.R. § 51.35. Requirement to publish finding of no significant impact; limitation on Commission action](51.35.md) · 59 words
+- [10 C.F.R. § 51.40. Consultation with NRC staff](51.40.md) · 291 words
+- [10 C.F.R. § 51.41. Requirement to submit environmental information](51.41.md) · 73 words
+- [10 C.F.R. § 51.45. Environmental report](51.45.md) · 849 words
+- [10 C.F.R. § 51.49. Environmental report—limited work authorization](51.49.md) · 1,214 words
+- [10 C.F.R. § 51.50. Environmental report—construction permit, early site permit, or combined license stage](51.50.md) · 1,498 words
+- [10 C.F.R. § 51.51. Uranium fuel cycle environmental data—Table S-3](51.51.md) · 1,233 words
+- [10 C.F.R. § 51.52. Environmental effects of transportation of fuel and waste—Table S-4](51.52.md) · 858 words
+- [10 C.F.R. § 51.53. Postconstruction environmental reports](51.53.md) · 1,624 words
+- [10 C.F.R. § 51.54. Environmental report—manufacturing license](51.54.md) · 212 words
+- [10 C.F.R. § 51.55. Environmental report—standard design certification](51.55.md) · 153 words
+- [10 C.F.R. § 51.56. Environmental report—non-power production or utilization facility](51.56.md) · 137 words
+- [10 C.F.R. § 51.58. Environmental report—number of copies; distribution](51.58.md) · 522 words
+- [10 C.F.R. § 51.60. Environmental report—materials licenses](51.60.md) · 562 words
+- [10 C.F.R. § 51.61. Environmental report—independent spent fuel storage installation (ISFSI) or monitored retrievable storage installation (MRS) license](51.61.md) · 161 words
+- [10 C.F.R. § 51.62. Environmental report—land disposal of radioactive waste licensed under 10 CFR part 61](51.62.md) · 235 words
+- [10 C.F.R. § 51.66. Environmental report—number of copies; distribution](51.66.md) · 134 words
+- [10 C.F.R. § 51.67. Environmental information concerning geologic repositories](51.67.md) · 317 words
+- [10 C.F.R. § 51.68. Environmental report—rulemaking](51.68.md) · 73 words
+- [10 C.F.R. § 51.70. Draft environmental impact statement—general](51.70.md) · 214 words
+- [10 C.F.R. § 51.71. Draft environmental impact statement—contents](51.71.md) · 837 words
+- [10 C.F.R. § 51.72. Supplement to draft environmental impact statement](51.72.md) · 131 words
+- [10 C.F.R. § 51.73. Request for comments on draft environmental impact statement](51.73.md) · 178 words
+- [10 C.F.R. § 51.74. Distribution of draft environmental impact statement and supplement to draft environmental impact statement; news releases](51.74.md) · 218 words
+- [10 C.F.R. § 51.75. Draft environmental impact statement—construction permit, early site permit, or combined license](51.75.md) · 1,139 words
+- [10 C.F.R. § 51.76. Draft environmental impact statement—limited work authorization](51.76.md) · 1,026 words
+- [10 C.F.R. § 51.77. Distribution of draft environmental impact statement](51.77.md) · 126 words
+- [10 C.F.R. § 51.80. Draft environmental impact statement—materials license](51.80.md) · 207 words
+- [10 C.F.R. § 51.81. Distribution of draft environmental impact statement](51.81.md) · 27 words
+- [10 C.F.R. § 51.85. Draft environmental impact statement—rulemaking](51.85.md) · 40 words
+- [10 C.F.R. § 51.86. Distribution of draft environmental impact statement](51.86.md) · 27 words
+- [10 C.F.R. § 51.88. Proposals for legislation](51.88.md) · 23 words
+- [10 C.F.R. § 51.90. Final environmental impact statement—general](51.90.md) · 54 words
+- [10 C.F.R. § 51.91. Final environmental impact statement—contents](51.91.md) · 298 words
+- [10 C.F.R. § 51.92. Supplement to the final environmental impact statement](51.92.md) · 542 words
+- [10 C.F.R. § 51.93. Distribution of final environmental impact statement and supplement to final environmental impact statement; news releases](51.93.md) · 225 words
+- [10 C.F.R. § 51.94. Requirement to consider final environmental impact statement](51.94.md) · 56 words
+- [10 C.F.R. § 51.95. Postconstruction environmental impact statements](51.95.md) · 962 words
+- [10 C.F.R. § 51.96. Final supplemental environmental impact statement relying on a generic environmental impact statement for licensing new nuclear reactors](51.96.md) · 494 words
+- [10 C.F.R. § 51.97. Final environmental impact statement—materials license](51.97.md) · 198 words
+- [10 C.F.R. § 51.100. Timing of Commission action](51.100.md) · 249 words
+- [10 C.F.R. § 51.101. Limitations on actions](51.101.md) · 360 words
+- [10 C.F.R. § 51.102. Requirement to provide a record of decision; preparation](51.102.md) · 135 words
+- [10 C.F.R. § 51.103. Record of decision—general](51.103.md) · 297 words
+- [10 C.F.R. § 51.104. NRC proceeding using public hearings](51.104.md) · 187 words
+- [10 C.F.R. § 51.105a. Public hearings in proceedings for issuance of manufacturing licenses](51.105a.md) · 51 words
+- [10 C.F.R. § 51.106. Public hearings in proceedings for issuance of operating licenses](51.106.md) · 190 words
+- [10 C.F.R. § 51.108. Public hearings on Commission findings that inspections, tests, analyses, and acceptance criteria of combined licenses are met](51.108.md) · 92 words
+- [10 C.F.R. § 51.109. Public hearings in proceedings for issuance of materials license with respect to a geologic repository](51.109.md) · 863 words
+- [10 C.F.R. § 51.116. Notice of intent](51.116.md) · 82 words
+- [10 C.F.R. § 51.117. Draft environmental impact statement—notice of availability](51.117.md) · 160 words
+- [10 C.F.R. § 51.118. Final environmental impact statement—notice of availability](51.118.md) · 151 words
+- [10 C.F.R. § 51.119. Publication of finding of no significant impact; distribution](51.119.md) · 174 words
+- [10 C.F.R. § 51.120. Availability of environmental documents for public inspection](51.120.md) · 43 words
+- [10 C.F.R. § 51.121. Status of NEPA actions](51.121.md) · 153 words
+- [10 C.F.R. § 51.122. List of interested organizations and groups](51.122.md) · 95 words
+- [10 C.F.R. § 51.123. Charges for environmental documents; distribution to public; distribution to governmental agencies](51.123.md) · 255 words
+- [10 C.F.R. § 51.124. Commission duty to comment](51.124.md) · 103 words
+- [10 C.F.R. § 51.125. Responsible official](51.125.md) · 43 words

@@ -1,0 +1,108 @@
+# 7 C.F.R. Part 160. Regulations and Standards for Naval Stores
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 102 sections, 9,643 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 160. Regulations and Standards for Naval Stores
+
+- [7 C.F.R. § 160.1. Definitions of general terms](160.1.md) · 624 words
+- [7 C.F.R. § 160.2. Spirits of turpentine defined](160.2.md) · 68 words
+- [7 C.F.R. § 160.3. Rosin defined](160.3.md) · 94 words
+- [7 C.F.R. § 160.4. Reclaimed rosin](160.4.md) · 99 words
+- [7 C.F.R. § 160.5. Standards for naval stores](160.5.md) · 45 words
+- [7 C.F.R. § 160.6. Standard designations for turpentine](160.6.md) · 40 words
+- [7 C.F.R. § 160.7. Gum spirits of turpentine](160.7.md) · 47 words
+- [7 C.F.R. § 160.8. Steam distilled wood turpentine](160.8.md) · 63 words
+- [7 C.F.R. § 160.9. Destructively distilled wood turpentine](160.9.md) · 46 words
+- [7 C.F.R. § 160.10. Sulphate wood turpentine](160.10.md) · 39 words
+- [7 C.F.R. § 160.11. Quality requirements](160.11.md) · 51 words
+- [7 C.F.R. § 160.12. Standard designations for rosin](160.12.md) · 146 words
+- [7 C.F.R. § 160.13. Grade designations for rosin](160.13.md) · 107 words
+- [7 C.F.R. § 160.14. Opaque rosin](160.14.md) · 49 words
+- [7 C.F.R. § 160.15. New standards](160.15.md) · 177 words
+- [7 C.F.R. § 160.16. Modification of existing standards](160.16.md) · 176 words
+- [7 C.F.R. § 160.17. Laboratory analysis](160.17.md) · 59 words
+- [7 C.F.R. § 160.18. Determining the grade of rosin](160.18.md) · 53 words
+- [7 C.F.R. § 160.19. Samples of rosin for grading](160.19.md) · 548 words
+- [7 C.F.R. § 160.20. More than one grade in a container](160.20.md) · 79 words
+- [7 C.F.R. § 160.21. Rosin not fit for grading](160.21.md) · 59 words
+- [7 C.F.R. § 160.22. Collecting samples; issuing certificates](160.22.md) · 51 words
+- [7 C.F.R. § 160.23. Disposition of samples](160.23.md) · 31 words
+- [7 C.F.R. § 160.24. Inspection on request](160.24.md) · 39 words
+- [7 C.F.R. § 160.24a. Inspection as to condition of drums containing rosin and the quality and condition of the rosin therein upon request](160.24a.md) · 178 words
+- [7 C.F.R. § 160.25. How requests shall be made](160.25.md) · 146 words
+- [7 C.F.R. § 160.26. Withdrawal of request](160.26.md) · 54 words
+- [7 C.F.R. § 160.27. Containers to be made ready](160.27.md) · 70 words
+- [7 C.F.R. § 160.28. Tank cars of turpentine](160.28.md) · 62 words
+- [7 C.F.R. § 160.29. Containers to remain intact](160.29.md) · 50 words
+- [7 C.F.R. § 160.30. Contents of containers to be designated](160.30.md) · 48 words
+- [7 C.F.R. § 160.31. Time and manner of sampling](160.31.md) · 52 words
+- [7 C.F.R. § 160.32. Marking containers](160.32.md) · 66 words
+- [7 C.F.R. § 160.33. Containers not acceptable for inspection](160.33.md) · 64 words
+- [7 C.F.R. § 160.34. Responsibility of interested person](160.34.md) · 97 words
+- [7 C.F.R. § 160.35. Illegible inspection marks](160.35.md) · 69 words
+- [7 C.F.R. § 160.36. Authority for changing marks](160.36.md) · 35 words
+- [7 C.F.R. § 160.37. Prior marks to be removed](160.37.md) · 58 words
+- [7 C.F.R. § 160.38. Permit to use licensed inspector](160.38.md) · 44 words
+- [7 C.F.R. § 160.39. Form of application for license or permit](160.39.md) · 45 words
+- [7 C.F.R. § 160.40. Applicant for license to be examined](160.40.md) · 38 words
+- [7 C.F.R. § 160.41. Issuance of temporary license](160.41.md) · 130 words
+- [7 C.F.R. § 160.42. Limitation of license](160.42.md) · 48 words
+- [7 C.F.R. § 160.43. Licensed inspector to be disinterested](160.43.md) · 35 words
+- [7 C.F.R. § 160.44. Other duties of licensed inspectors](160.44.md) · 61 words
+- [7 C.F.R. § 160.45. Conditions governing licensed inspection](160.45.md) · 105 words
+- [7 C.F.R. § 160.46. Identification of containers](160.46.md) · 60 words
+- [7 C.F.R. § 160.47. Periodic re-inspection](160.47.md) · 62 words
+- [7 C.F.R. § 160.48. Form of certificate](160.48.md) · 17 words
+- [7 C.F.R. § 160.49. Responsibility for inspection certificates and forms](160.49.md) · 57 words
+- [7 C.F.R. § 160.50. Reports to be made by accredited processors](160.50.md) · 106 words
+- [7 C.F.R. § 160.51. Report of non-conformance](160.51.md) · 59 words
+- [7 C.F.R. § 160.52. Suspension or revocation of licenses](160.52.md) · 382 words
+- [7 C.F.R. § 160.53. Stopping inspection by suspended inspector](160.53.md) · 48 words
+- [7 C.F.R. § 160.54. Suspension or revocation of permits](160.54.md) · 376 words
+- [7 C.F.R. § 160.55. Voluntary discontinuance of licensed inspection](160.55.md) · 108 words
+- [7 C.F.R. § 160.56. Compensation of licensed inspectors](160.56.md) · 79 words
+- [7 C.F.R. § 160.57. Fees for licensed inspection permits](160.57.md) · 31 words
+- [7 C.F.R. § 160.58. Fees for inspection and certification by licensed inspectors](160.58.md) · 49 words
+- [7 C.F.R. § 160.59. Appeal inspections](160.59.md) · 53 words
+- [7 C.F.R. § 160.60. Charge for appeal inspection](160.60.md) · 61 words
+- [7 C.F.R. § 160.61. Kinds of certificates issued](160.61.md) · 89 words
+- [7 C.F.R. § 160.62. When a certificate may be issued](160.62.md) · 84 words
+- [7 C.F.R. § 160.63. When a certificate may not be issued](160.63.md) · 67 words
+- [7 C.F.R. § 160.64. Issuance of loan and sale certificate](160.64.md) · 87 words
+- [7 C.F.R. § 160.65. Prior certification required](160.65.md) · 51 words
+- [7 C.F.R. § 160.66. Fees for inspection services](160.66.md) · 56 words
+- [7 C.F.R. § 160.67. Fees under cooperative agreements](160.67.md) · 30 words
+- [7 C.F.R. § 160.68. Collection of fees](160.68.md) · 58 words
+- [7 C.F.R. § 160.69. Expenses to be borne by person requesting service](160.69.md) · 37 words
+- [7 C.F.R. § 160.70. Rendition of claims](160.70.md) · 54 words
+- [7 C.F.R. § 160.71. Delinquent claims](160.71.md) · 119 words
+- [7 C.F.R. § 160.73. Availability of standards](160.73.md) · 132 words
+- [7 C.F.R. § 160.74. Loan of standards without security](160.74.md) · 242 words
+- [7 C.F.R. § 160.75. Loan of standards under security deposit](160.75.md) · 43 words
+- [7 C.F.R. § 160.76. Annual charge for use of standards](160.76.md) · 205 words
+- [7 C.F.R. § 160.77. Reporting on use of standards](160.77.md) · 43 words
+- [7 C.F.R. § 160.78. Loss or damage of standards](160.78.md) · 66 words
+- [7 C.F.R. § 160.79. Request for additional standards](160.79.md) · 110 words
+- [7 C.F.R. § 160.80. Denial of loan of additional standards](160.80.md) · 88 words
+- [7 C.F.R. § 160.81. Surrender of standards](160.81.md) · 39 words
+- [7 C.F.R. § 160.82. Return of security](160.82.md) · 70 words
+- [7 C.F.R. § 160.83. Miscellaneous receipts](160.83.md) · 35 words
+- [7 C.F.R. § 160.84. Identification of shipments](160.84.md) · 39 words
+- [7 C.F.R. § 160.85. Sale of mixed turpentine not lawful](160.85.md) · 31 words
+- [7 C.F.R. § 160.86. Prohibited use of United States Standards](160.86.md) · 131 words
+- [7 C.F.R. § 160.87. Prohibited use of word “turpentine” or derivatives thereof](160.87.md) · 59 words
+- [7 C.F.R. § 160.88. Permitted use of words “turpentine” and “rosin.”](160.88.md) · 55 words
+- [7 C.F.R. § 160.89. Medicinal preparations](160.89.md) · 38 words
+- [7 C.F.R. § 160.90. False, misleading, or deceitful practices](160.90.md) · 33 words
+- [7 C.F.R. § 160.91. Meaning of words “pine” and “pine tree.”](160.91.md) · 76 words
+- [7 C.F.R. § 160.92. Meaning of word “gallon.”](160.92.md) · 124 words
+- [7 C.F.R. § 160.93. Powdered rosin](160.93.md) · 82 words
+- [7 C.F.R. § 160.94. Spirits of turpentine for medicinal use](160.94.md) · 47 words
+- [7 C.F.R. § 160.95. Proceedings prior to reporting violations of the act](160.95.md) · 118 words
+- [7 C.F.R. § 160.96. Report of violations for prosecution](160.96.md) · 93 words
+- [7 C.F.R. § 160.97. Publication](160.97.md) · 42 words
+- [7 C.F.R. § 160.201. Fees generally for field inspection and certification of naval stores and drum containers of rosin](160.201.md) · 416 words
+- [7 C.F.R. § 160.202. Fees generally for laboratory analysis and testing](160.202.md) · 218 words
+- [7 C.F.R. § 160.203. Fees for inspection and certification of other naval stores material](160.203.md) · 56 words
+- [7 C.F.R. § 160.204. Fees for extra cost and hourly rate service](160.204.md) · 210 words
+- [7 C.F.R. § 160.205. Permit fees for eligible processing plants under licensed inspection](160.205.md) · 77 words

@@ -1,0 +1,101 @@
+# 38 C.F.R. Part 4. Schedule for Rating Disabilities
+
+[Title 38. Pensions, Bonuses, and Veterans' Relief](../README.md). Code id: `us/cfr/38`. 92 sections, 66,441 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 4. Schedule for Rating Disabilities, Subpart A. General Policy in Rating
+
+- [38 C.F.R. § 4.1. Essentials of evaluative rating](4.1.md) · 170 words
+- [38 C.F.R. § 4.2. Interpretation of examination reports](4.2.md) · 139 words
+- [38 C.F.R. § 4.3. Resolution of reasonable doubt](4.3.md) · 66 words
+- [38 C.F.R. § 4.6. Evaluation of evidence](4.6.md) · 98 words
+- [38 C.F.R. § 4.7. Higher of two evaluations](4.7.md) · 40 words
+- [38 C.F.R. § 4.9. Congenital or developmental defects](4.9.md) · 35 words
+- [38 C.F.R. § 4.10. Functional impairment](4.10.md) · 152 words
+- [38 C.F.R. § 4.13. Effect of change of diagnosis](4.13.md) · 136 words
+- [38 C.F.R. § 4.14. Avoidance of pyramiding](4.14.md) · 93 words
+- [38 C.F.R. § 4.15. Total disability ratings](4.15.md) · 210 words
+- [38 C.F.R. § 4.16. Total disability ratings for compensation based on unemployability of the individual](4.16.md) · 453 words
+- [38 C.F.R. § 4.17. Total disability ratings for pension based on unemployability and age of the individual](4.17.md) · 236 words
+- [38 C.F.R. § 4.17a. Misconduct etiology](4.17a.md) · 85 words
+- [38 C.F.R. § 4.18. Unemployability](4.18.md) · 172 words
+- [38 C.F.R. § 4.19. Age in service-connected claims](4.19.md) · 57 words
+- [38 C.F.R. § 4.20. Analogous ratings](4.20.md) · 81 words
+- [38 C.F.R. § 4.21. Application of rating schedule](4.21.md) · 58 words
+- [38 C.F.R. § 4.22. Rating of disabilities aggravated by active service](4.22.md) · 151 words
+- [38 C.F.R. § 4.23. Attitude of rating officers](4.23.md) · 97 words
+- [38 C.F.R. § 4.24. Correspondence](4.24.md) · 109 words
+- [38 C.F.R. § 4.25. Combined ratings table](4.25.md) · 2,217 words
+- [38 C.F.R. § 4.26. Bilateral factor](4.26.md) · 401 words
+- [38 C.F.R. § 4.27. Use of diagnostic code numbers](4.27.md) · 308 words
+- [38 C.F.R. § 4.28. Prestabilization rating from date of discharge from service](4.28.md) · 317 words
+- [38 C.F.R. § 4.29. Ratings for service-connected disabilities requiring hospital treatment or observation](4.29.md) · 656 words
+- [38 C.F.R. § 4.30. Convalescent ratings](4.30.md) · 391 words
+- [38 C.F.R. § 4.31. Zero percent evaluations](4.31.md) · 34 words
+
+## Part 4. Schedule for Rating Disabilities, Subpart B. Disability Ratings
+
+- [38 C.F.R. § 4.40. Functional loss](4.40.md) · 169 words
+- [38 C.F.R. § 4.41. History of injury](4.41.md) · 114 words
+- [38 C.F.R. § 4.42. Complete medical examination of injury cases](4.42.md) · 127 words
+- [38 C.F.R. § 4.43. Osteomyelitis](4.43.md) · 78 words
+- [38 C.F.R. § 4.44. The bones](4.44.md) · 109 words
+- [38 C.F.R. § 4.45. The joints](4.45.md) · 203 words
+- [38 C.F.R. § 4.46. Accurate measurement](4.46.md) · 55 words
+- [38 C.F.R. § 4.55. Principles of combined ratings for muscle injuries](4.55.md) · 335 words
+- [38 C.F.R. § 4.56. Evaluation of muscle disabilities](4.56.md) · 786 words
+- [38 C.F.R. § 4.57. Static foot deformities](4.57.md) · 282 words
+- [38 C.F.R. § 4.58. Arthritis due to strain](4.58.md) · 126 words
+- [38 C.F.R. § 4.59. Painful motion](4.59.md) · 159 words
+- [38 C.F.R. § 4.61. Examination](4.61.md) · 29 words
+- [38 C.F.R. § 4.62. Circulatory disturbances](4.62.md) · 24 words
+- [38 C.F.R. § 4.63. Loss of use of hand or foot](4.63.md) · 197 words
+- [38 C.F.R. § 4.64. Loss of use of both buttocks](4.64.md) · 86 words
+- [38 C.F.R. § 4.66. Sacroiliac joint](4.66.md) · 190 words
+- [38 C.F.R. § 4.67. Pelvic bones](4.67.md) · 42 words
+- [38 C.F.R. § 4.68. Amputation rule](4.68.md) · 89 words
+- [38 C.F.R. § 4.69. Dominant hand](4.69.md) · 51 words
+- [38 C.F.R. § 4.70. Inadequate examinations](4.70.md) · 84 words
+- [38 C.F.R. § 4.71. Measurement of ankylosis and joint motion](4.71.md) · 133 words
+- [38 C.F.R. § 4.71a. Schedule of ratings—musculoskeletal system](4.71a.md) · 9,814 words
+- [38 C.F.R. § 4.73. Schedule of ratings—muscle injuries](4.73.md) · 2,208 words
+- [38 C.F.R. § 4.75. General considerations for evaluating visual impairment](4.75.md) · 365 words
+- [38 C.F.R. § 4.76. Visual acuity](4.76.md) · 284 words
+- [38 C.F.R. § 4.76a. Computation of average concentric contraction of visual fields](4.76a.md) · 161 words
+- [38 C.F.R. § 4.77. Visual fields](4.77.md) · 317 words
+- [38 C.F.R. § 4.78. Muscle function](4.78.md) · 301 words
+- [38 C.F.R. § 4.79. Schedule of ratings—eye](4.79.md) · 2,373 words
+- [38 C.F.R. § 4.85. Evaluation of hearing impairment](4.85.md) · 389 words
+- [38 C.F.R. § 4.86. Exceptional patterns of hearing impairment](4.86.md) · 118 words
+- [38 C.F.R. § 4.87. Schedule of ratings—ear](4.87.md) · 572 words
+- [38 C.F.R. § 4.87a. Schedule of ratings—other sense organs](4.87a.md) · 55 words
+- [38 C.F.R. § 4.88a. Chronic fatigue syndrome](4.88a.md) · 132 words
+- [38 C.F.R. § 4.88b. Schedule of ratings—infectious diseases, immune disorders and nutritional deficiencies](4.88b.md) · 2,517 words
+- [38 C.F.R. § 4.88c. Ratings for inactive nonpulmonary tuberculosis initially entitled after August 19, 1968](4.88c.md) · 204 words
+- [38 C.F.R. § 4.89. Ratings for inactive nonpulmonary tuberculosis in effect on August 19, 1968](4.89.md) · 388 words
+- [38 C.F.R. § 4.96. Special provisions regarding evaluation of respiratory conditions](4.96.md) · 622 words
+- [38 C.F.R. § 4.97. Schedule of ratings—respiratory system](4.97.md) · 3,585 words
+- [38 C.F.R. § 4.100. Application of the general rating formula for diseases of the heart](4.100.md) · 88 words
+- [38 C.F.R. § 4.104. Schedule of ratings—cardiovascular system](4.104.md) · 3,426 words
+- [38 C.F.R. § 4.112. Weight loss and nutrition](4.112.md) · 378 words
+- [38 C.F.R. § 4.113. Coexisting abdominal conditions](4.113.md) · 84 words
+- [38 C.F.R. § 4.114. Schedule of ratings—digestive system](4.114.md) · 6,374 words
+- [38 C.F.R. § 4.115. Nephritis](4.115.md) · 172 words
+- [38 C.F.R. § 4.115a. Ratings of the genitourinary system—dysfunctions](4.115a.md) · 735 words
+- [38 C.F.R. § 4.115b. Ratings of the genitourinary system—diagnoses](4.115b.md) · 1,305 words
+- [38 C.F.R. § 4.116. Schedule of ratings—gynecological conditions and disorders of the breast](4.116.md) · 1,309 words
+- [38 C.F.R. § 4.117. Schedule of ratings—hemic and lymphatic systems](4.117.md) · 2,884 words
+- [38 C.F.R. § 4.118. Schedule of ratings—skin](4.118.md) · 3,375 words
+- [38 C.F.R. § 4.119. Schedule of ratings—endocrine system](4.119.md) · 1,712 words
+- [38 C.F.R. § 4.120. Evaluations by comparison](4.120.md) · 97 words
+- [38 C.F.R. § 4.121. Identification of epilepsy](4.121.md) · 76 words
+- [38 C.F.R. § 4.122. Psychomotor epilepsy](4.122.md) · 299 words
+- [38 C.F.R. § 4.123. Neuritis, cranial or peripheral](4.123.md) · 84 words
+- [38 C.F.R. § 4.124. Neuralgia, cranial or peripheral](4.124.md) · 62 words
+- [38 C.F.R. § 4.124a. Schedule of ratings—neurological conditions and convulsive disorders](4.124a.md) · 6,402 words
+- [38 C.F.R. § 4.125. Diagnosis of mental disorders](4.125.md) · 258 words
+- [38 C.F.R. § 4.126. Evaluation of disability from mental disorders](4.126.md) · 190 words
+- [38 C.F.R. § 4.127. Intellectual disability (intellectual developmental disorder) and personality disorders](4.127.md) · 57 words
+- [38 C.F.R. § 4.128. Convalescence ratings following extended hospitalization](4.128.md) · 71 words
+- [38 C.F.R. § 4.129. Mental disorders due to traumatic stress](4.129.md) · 64 words
+- [38 C.F.R. § 4.130. Schedule of ratings—Mental disorders](4.130.md) · 907 words
+- [38 C.F.R. § 4.150. Schedule of ratings—dental and oral conditions](4.150.md) · 1,197 words

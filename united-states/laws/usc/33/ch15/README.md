@@ -1,0 +1,104 @@
+# 33 U.S.C. Chapter 15. Flood Control
+
+[Title 33. Navigation and Navigable Waters](../README.md). Code id: `us/usc/33`. 98 sections in force, 23,871 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 15. Flood Control
+
+- [33 U.S.C. § 701. Flood control generally](701.md) · 434 words
+- [33 U.S.C. § 701–1. Declaration of policy of 1944 act](701-1.md) · 933 words
+- [33 U.S.C. § 701a. Declaration of policy of 1936 act](701a.md) · 157 words
+- [33 U.S.C. § 701a–1. “Flood control” defined; jurisdiction of Federal investigations](701a-1.md) · 127 words
+- [33 U.S.C. § 701b. Supervision of Secretary of the Army; reclamation projects unaffected](701b.md) · 142 words
+- [33 U.S.C. § 701b–1. Transfer of jurisdiction in certain cases to Department of Agriculture](701b-1.md) · 316 words
+- [33 U.S.C. § 701b–2. Cooperation by Secretaries of the Army and Agriculture; expenditures](701b-2.md) · 169 words
+- [33 U.S.C. § 701b–3. Examinations and surveys; availability of appropriations](701b-3.md) · 70 words
+- [33 U.S.C. § 701b–4. Administration of surveys; number authorized; reports](701b-4.md) · 176 words
+- [33 U.S.C. § 701b–6. Examinations and surveys by Secretary of Agriculture](701b-6.md) · 105 words
+- [33 U.S.C. § 701b–7. Supplemental reports to Senate Environment and Public Works Committee and House Public Works Committee](701b-7.md) · 76 words
+- [33 U.S.C. § 701b–8. Submission of report by Chief of Engineers](701b-8.md) · 65 words
+- [33 U.S.C. § 701b–8a. Discontinuance of preliminary examination reports](701b-8a.md) · 63 words
+- [33 U.S.C. § 701b–9. Availability of appropriations for expenses incident to operation of power boats or vessels; expenses defined; certification of expenditures](701b-9.md) · 117 words
+- [33 U.S.C. § 701b–11. Flood protection projects](701b-11.md) · 149 words
+- [33 U.S.C. § 701b–12. Floodplain management requirements](701b-12.md) · 278 words
+- [33 U.S.C. § 701b–14. Structural integrity evaluations](701b-14.md) · 102 words
+- [33 U.S.C. § 701b–15. Non-Federal plans to provide additional flood risk reduction](701b-15.md) · 104 words
+- [33 U.S.C. § 701b–16. Management of flood risk reduction projects](701b-16.md) · 127 words
+- [33 U.S.C. § 701b–17. Corps of Engineers Western Water Cooperative Committee](701b-17.md) · 669 words
+- [33 U.S.C. § 701c. Rights-of-way, easements, etc.; acquisition by local authorities; maintenance and operation; protection of United States from liability for damages; requisites to run-off and water-flow retardation and soil erosion prevention assistance](701c.md) · 599 words
+- [33 U.S.C. § 701c–1. Acquirement of titles for certain projects and to lands, easements, rights-of-way; reimbursement of local agencies](701c-1.md) · 484 words
+- [33 U.S.C. § 701c–2. Acquisition and sale of land](701c-2.md) · 28 words
+- [33 U.S.C. § 701c–3. Lease receipts; payment of portion to States](701c-3.md) · 260 words
+- [33 U.S.C. § 701d. Compacts between States; consent of Congress](701d.md) · 202 words
+- [33 U.S.C. § 701e. Effect of act](701e.md) · 115 words
+- [33 U.S.C. § 701f. Authorization of appropriations](701f.md) · 55 words
+- [33 U.S.C. § 701f–1. Additional authorization](701f-1.md) · 116 words
+- [33 U.S.C. § 701f–2. Funds for specific and authorized projects merged with and accounted for under regular annual appropriation](701f-2.md) · 40 words
+- [33 U.S.C. § 701f–3. Expenditure in watersheds of funds appropriated for flood prevention purposes](701f-3.md) · 146 words
+- [33 U.S.C. § 701g. Removal of obstructions; clearing channels](701g.md) · 100 words
+- [33 U.S.C. § 701h. Contributions by States, political subdivisions, and other non-Federal interests](701h.md) · 404 words
+- [33 U.S.C. § 701h–1. Contributions by States and political subdivisions for immediate use on authorized flood-control work; repayment](701h-1.md) · 144 words
+- [33 U.S.C. § 701h–2. No adverse effect on processes](701h-2.md) · 120 words
+- [33 U.S.C. § 701h–3. State contribution of funds for certain operation and maintenance costs](701h-3.md) · 93 words
+- [33 U.S.C. § 701h–4. Acceptance of funds for harbor dredging](701h-4.md) · 68 words
+- [33 U.S.C. § 701i. Elimination from protection of areas subject to evacuation](701i.md) · 183 words
+- [33 U.S.C. § 701j. Installation in dams of facilities for future development of hydroelectric power](701j.md) · 46 words
+- [33 U.S.C. § 701k. Crediting reimbursements for lost, stolen, or damaged property](701k.md) · 94 words
+- [33 U.S.C. § 701m. Insufficient Congressional authorization; preparations for and modification of project](701m.md) · 180 words
+- [33 U.S.C. § 701n. Emergency response to natural disasters](701n.md) · 2,521 words
+- [33 U.S.C. § 701n–1. Biennial report to Congress](701n-1.md) · 143 words
+- [33 U.S.C. § 701n–2. Monthly report to Congress](701n-2.md) · 98 words
+- [33 U.S.C. § 701n–3. Permanent measures to reduce emergency flood fighting needs for communities subject to repetitive flooding](701n-3.md) · 555 words
+- [33 U.S.C. § 701p. Railroad bridge alterations at Federal expense](701p.md) · 39 words
+- [33 U.S.C. § 701q. Repair and protection of highways, railroads, and utilities damaged by operation of dams or reservoir](701q.md) · 113 words
+- [33 U.S.C. § 701q–1. Repair and restoration of embankments](701q-1.md) · 141 words
+- [33 U.S.C. § 701r. Protection of highways, bridge approaches, lighthouses, public works, and nonprofit public services](701r.md) · 140 words
+- [33 U.S.C. § 701r–1. Utilization of public roads](701r-1.md) · 529 words
+- [33 U.S.C. § 701s. Small flood control projects; appropriations; amount limitation for single locality; conditions](701s.md) · 181 words
+- [33 U.S.C. § 701t. Emergency fund for flood damage; amount; commitments to be fulfilled by local interests](701t.md) · 222 words
+- [33 U.S.C. § 701u. International engineering or scientific conferences; attendance](701u.md) · 74 words
+- [33 U.S.C. § 702. Mississippi River](702.md) · 213 words
+- [33 U.S.C. § 702a. Adoption of 1927 project; execution; creation of board; scope of authority; appropriation](702a.md) · 552 words
+- [33 U.S.C. § 702a–1. Modification of project of 1927; adoption](702a-1.md) · 118 words
+- [33 U.S.C. § 702a–1a. Further modification of 1927 project; adoption; appropriation](702a-1a.md) · 120 words
+- [33 U.S.C. § 702a–1b. Further modification; adoption](702a-1b.md) · 41 words
+- [33 U.S.C. § 702a–2. Abandonment of Boeuf Floodway](702a-2.md) · 62 words
+- [33 U.S.C. § 702a–3. Levees; raising and enlarging](702a-3.md) · 50 words
+- [33 U.S.C. § 702a–4. Fuse-plug levees](702a-4.md) · 162 words
+- [33 U.S.C. § 702a–5. Back levee north of Eudora Floodway](702a-5.md) · 159 words
+- [33 U.S.C. § 702a–6. Drainage necessitated by floodway levees](702a-6.md) · 20 words
+- [33 U.S.C. § 702a–7. Railroad and highway crossings over floodways](702a-7.md) · 165 words
+- [33 U.S.C. § 702a–8. Additional roads; construction by United States](702a-8.md) · 53 words
+- [33 U.S.C. § 702a–9. Lands, easements, and rights-of-way; acquisition by local authorities; reimbursement; protection of United States from liability for damages](702a-9.md) · 457 words
+- [33 U.S.C. § 702a–10. Flowage rights and rights-of-way; reimbursement of local authorities; highway crossings; use of properties for national forests or wildlife refuges](702a-10.md) · 932 words
+- [33 U.S.C. § 702a–11. Morganza Floodway; Eudora Floodway](702a-11.md) · 842 words
+- [33 U.S.C. § 702a–12. Modified Lower Mississippi River project as of](702a-12.md) · 1,184 words
+- [33 U.S.C. § 702b. Local contribution toward cost of flood control work](702b.md) · 193 words
+- [33 U.S.C. § 702c. Expenditures for construction work; conditions precedent; liability for damage from flood waters; condemnation proceedings; floodage rights](702c.md) · 326 words
+- [33 U.S.C. § 702d. Flowage rights; condemnation proceedings; benefits to property](702d.md) · 309 words
+- [33 U.S.C. § 702d–1. Bonnet Carre Spillway and Floodway; rights-of-way, etc., over lands](702d-1.md) · 145 words
+- [33 U.S.C. § 702e. Maps for project; preparation](702e.md) · 83 words
+- [33 U.S.C. § 702f. Expenditures for earlier projects](702f.md) · 217 words
+- [33 U.S.C. § 702g. Appropriation for emergency fund](702g.md) · 271 words
+- [33 U.S.C. § 702g–1. Additional appropriation for emergency fund](702g-1.md) · 265 words
+- [33 U.S.C. § 702h. Prosecution of project by Mississippi River Commission; president of commission; salaries](702h.md) · 320 words
+- [33 U.S.C. § 702i. Certain sections applicable to property and rights acquired or constructed](702i.md) · 52 words
+- [33 U.S.C. § 702j. Projects relating to tributary streams; report to Congress; appropriation](702j.md) · 491 words
+- [33 U.S.C. § 702j–1. Saint Francis and Yazoo Rivers; lands and easements; alteration of highways; cooperation of States](702j-1.md) · 438 words
+- [33 U.S.C. § 702j–2. White River Levee District; rights-of-way; drainage facilities; flowage rights; acquisition by local authorities; protection of United States from liability for damages](702j-2.md) · 244 words
+- [33 U.S.C. § 702k. Surveys below Cape Girardeau, Missouri; resurvey of levee in Tennessee](702k.md) · 276 words
+- [33 U.S.C. § 702k–1. Authorization of appropriation](702k-1.md) · 52 words
+- [33 U.S.C. § 702k–2. Separability](702k-2.md) · 52 words
+- [33 U.S.C. § 702l. Repeal of inconsistent laws](702l.md) · 26 words
+- [33 U.S.C. § 702m. Interest of Members of Congress in contracts for acquisition of land](702m.md) · 56 words
+- [33 U.S.C. § 702n. Levee rights-of-way; payment or reimbursement for](702n.md) · 179 words
+- [33 U.S.C. § 702o. Mississippi River and Tributaries Project](702o.md) · 107 words
+- [33 U.S.C. § 703. Sacramento River, California](703.md) · 611 words
+- [33 U.S.C. § 704. Modification of project](704.md) · 67 words
+- [33 U.S.C. § 705. Salmon River, Alaska; flood control work authorized](705.md) · 74 words
+- [33 U.S.C. § 706. Secretary of Commerce; current precipitation information; appropriation](706.md) · 121 words
+- [33 U.S.C. § 707. Sumner Dam and Lake Sumner; declaration of purpose; report to Congress; appropriation](707.md) · 148 words
+- [33 U.S.C. § 708. Sale of surplus waters for domestic and industrial uses; disposition of moneys](708.md) · 89 words
+- [33 U.S.C. § 709. Regulations for use of storage waters; application to Tennessee Valley Authority](709.md) · 125 words
+- [33 U.S.C. § 709a. Information on floods and flood damage](709a.md) · 534 words
+- [33 U.S.C. § 709b. Flood hazard information](709b.md) · 54 words
+- [33 U.S.C. § 709c. Emergency communication of risk](709c.md) · 204 words

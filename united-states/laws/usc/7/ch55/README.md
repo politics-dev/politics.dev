@@ -1,0 +1,159 @@
+# 7 U.S.C. Chapter 55. Department of Agriculture
+
+[Title 7. Agriculture](../README.md). Code id: `us/usc/7`. 153 sections in force, 25,674 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 55. Department of Agriculture
+
+- [7 U.S.C. § 2201. Establishment of Department](2201.md) · 71 words
+- [7 U.S.C. § 2202. Executive Department; Secretary](2202.md) · 98 words
+- [7 U.S.C. § 2203. Seal](2203.md) · 54 words
+- [7 U.S.C. § 2204. General duties of Secretary; advisory functions; research and development](2204.md) · 202 words
+- [7 U.S.C. § 2204–1. Delegation of regulatory functions of Secretary of Agriculture; definitions](2204-1.md) · 127 words
+- [7 U.S.C. § 2204–2. Delegation of regulatory functions to designated employees; status of employees; number; revocation of delegation](2204-2.md) · 153 words
+- [7 U.S.C. § 2204–3. Authority of designated employees; retroactive revocation of delegation](2204-3.md) · 94 words
+- [7 U.S.C. § 2204–4. Delegation of functions under other laws as unaffected](2204-4.md) · 47 words
+- [7 U.S.C. § 2204–5. Authorization of appropriations for cooperative research projects](2204-5.md) · 25 words
+- [7 U.S.C. § 2204a. Rural development; utilization of non-Federal offices; location of field units; interchange of personnel and facilities](2204a.md) · 139 words
+- [7 U.S.C. § 2204b. Rural development policy](2204b.md) · 1,140 words
+- [7 U.S.C. § 2204b–1. Rural development](2204b-1.md) · 103 words
+- [7 U.S.C. § 2204b–2. Temporary prioritization of rural health assistance](2204b-2.md) · 488 words
+- [7 U.S.C. § 2204b–3. Council on Rural Community Innovation and Economic Development](2204b-3.md) · 1,153 words
+- [7 U.S.C. § 2204b–4. Institute for Rural Partnerships](2204b-4.md) · 97 words
+- [7 U.S.C. § 2204c. Water management for rural areas](2204c.md) · 467 words
+- [7 U.S.C. § 2204d. Encouragement of private contracting](2204d.md) · 118 words
+- [7 U.S.C. § 2204e. Office of Risk Assessment and Cost-Benefit Analysis](2204e.md) · 499 words
+- [7 U.S.C. § 2204g. Authority of Secretary of Agriculture to conduct census of agriculture](2204g.md) · 604 words
+- [7 U.S.C. § 2204h. Local food production and program evaluation](2204h.md) · 486 words
+- [7 U.S.C. § 2204i. Reports on land access and farmland ownership data collection](2204i.md) · 447 words
+- [7 U.S.C. § 2204j. National agriculture imagery program](2204j.md) · 137 words
+- [7 U.S.C. § 2205. Duties of former Commissioner of Agriculture transferred to Secretary](2205.md) · 33 words
+- [7 U.S.C. § 2206. Custody of property and records](2206.md) · 35 words
+- [7 U.S.C. § 2206a. Conveyance of excess Federal personal property](2206a.md) · 134 words
+- [7 U.S.C. § 2206b. Availability of excess and surplus computers in rural areas](2206b.md) · 54 words
+- [7 U.S.C. § 2207. Reports](2207.md) · 68 words
+- [7 U.S.C. § 2207a. Reports to Congress on obligation and expenditure](2207a.md) · 107 words
+- [7 U.S.C. § 2207b. Program metrics](2207b.md) · 244 words
+- [7 U.S.C. § 2207c. Annual report on work of agricultural experiment stations and of college extension work; publication and distribution](2207c.md) · 134 words
+- [7 U.S.C. § 2207d. Reports on disbursement of funds for agricultural research and extension at 1862 and 1890 land-grant colleges, including Tuskegee University](2207d.md) · 93 words
+- [7 U.S.C. § 2208. Expenditure of appropriations; accounting](2208.md) · 21 words
+- [7 U.S.C. § 2208a. Loan levels provided to Department of Agriculture](2208a.md) · 27 words
+- [7 U.S.C. § 2209. Additional statement of expenditures](2209.md) · 24 words
+- [7 U.S.C. § 2209a. Advances to chiefs of field parties](2209a.md) · 32 words
+- [7 U.S.C. § 2209b. Availability of appropriations](2209b.md) · 182 words
+- [7 U.S.C. § 2209c. Use of funds for one-year contracts to be performed in two fiscal years](2209c.md) · 54 words
+- [7 U.S.C. § 2209d. Statement of percentage and dollar amount of Federal funding](2209d.md) · 85 words
+- [7 U.S.C. § 2209e. Prohibition on payments to parties involved with prohibited drug-producing plants](2209e.md) · 72 words
+- [7 U.S.C. § 2209f. Restriction on commodity purchase program payments](2209f.md) · 36 words
+- [7 U.S.C. § 2209g. Availability of funds for uniforms or allowances](2209g.md) · 38 words
+- [7 U.S.C. § 2209h. Reimbursement of Office of the General Counsel](2209h.md) · 97 words
+- [7 U.S.C. § 2209i. Funding for preparation of final agency decisions regarding discrimination complaints](2209i.md) · 50 words
+- [7 U.S.C. § 2209j. Permanent debarment from participation in Department of Agriculture programs for fraud](2209j.md) · 102 words
+- [7 U.S.C. § 2209k. Prohibition on payments to fossil fuel refiners and importers](2209k.md) · 193 words
+- [7 U.S.C. § 2210. Deputy Secretary of Agriculture; appointment](2210.md) · 31 words
+- [7 U.S.C. § 2211. Powers and duties of Deputy Secretary of Agriculture](2211.md) · 52 words
+- [7 U.S.C. § 2214. General Counsel; appointment](2214.md) · 66 words
+- [7 U.S.C. § 2215. Chief clerk](2215.md) · 9 words
+- [7 U.S.C. § 2217. Oaths, affirmations, and affidavits taken by officers, agents, or employees of Department; use and effect](2217.md) · 165 words
+- [7 U.S.C. § 2217a. Power to administer oaths, examine witnesses, or require production of books, etc](2217a.md) · 129 words
+- [7 U.S.C. § 2218. Fee for administering or taking oaths, affirmations, and affidavits](2218.md) · 38 words
+- [7 U.S.C. § 2219. Salaries; how paid](2219.md) · 34 words
+- [7 U.S.C. § 2219a. Overtime and holiday pay](2219a.md) · 122 words
+- [7 U.S.C. § 2220. Certain officials and employees of Department and others not subject to restriction on payment of compensation to Government officials and employees](2220.md) · 89 words
+- [7 U.S.C. § 2221. Details of persons from or to office of Secretary](2221.md) · 32 words
+- [7 U.S.C. § 2222. Details of law clerks](2222.md) · 17 words
+- [7 U.S.C. § 2223. Details of employees from and to library and bureaus and offices](2223.md) · 46 words
+- [7 U.S.C. § 2224. Details of employees from and to Division of Accounts and Disbursements and bureaus and offices; traveling expenses](2224.md) · 97 words
+- [7 U.S.C. § 2224a. Utilization of employees of agencies for part-time and intermittent assistance to other agencies; exclusion of overtime resulting from natural disasters from staff year ceilings](2224a.md) · 103 words
+- [7 U.S.C. § 2225. Employment of temporary personnel](2225.md) · 49 words
+- [7 U.S.C. § 2225a. Contracts for consulting services](2225a.md) · 65 words
+- [7 U.S.C. § 2225b. Personal service contracts for veterinarians](2225b.md) · 43 words
+- [7 U.S.C. § 2225c. Employment contracts for services abroad](2225c.md) · 202 words
+- [7 U.S.C. § 2225d. Availability of Department of Agriculture funds for temporary employment](2225d.md) · 46 words
+- [7 U.S.C. § 2226. Employment of persons for forest fire fighting, pest control, and handling of animals](2226.md) · 59 words
+- [7 U.S.C. § 2227. Traveling expenses](2227.md) · 41 words
+- [7 U.S.C. § 2228. Emergency subsistence for employees](2228.md) · 41 words
+- [7 U.S.C. § 2229. Travel and per diem expenses of temporary or seasonal employees](2229.md) · 76 words
+- [7 U.S.C. § 2230. Employees in Alaska; subsistence, equipment, and supplies](2230.md) · 53 words
+- [7 U.S.C. § 2231. Official expenses of employees stationed abroad](2231.md) · 67 words
+- [7 U.S.C. § 2231a. Reimbursement of employees for costs of State licenses and certification fees](2231a.md) · 59 words
+- [7 U.S.C. § 2231b. First amendment rights of employees of the United States Department of Agriculture](2231b.md) · 99 words
+- [7 U.S.C. § 2232. Stenographic reporting service](2232.md) · 12 words
+- [7 U.S.C. § 2233. Funds available for expenses of advisory committees](2233.md) · 34 words
+- [7 U.S.C. § 2234. Purchases for bureaus from appropriations for contingent expenses](2234.md) · 67 words
+- [7 U.S.C. § 2235. Working capital fund established; use of central services by bureaus, etc., of the Department](2235.md) · 254 words
+- [7 U.S.C. § 2235a. Deposit and retention of credit card refunds or rebates](2235a.md) · 79 words
+- [7 U.S.C. § 2236. Working capital fund for Agricultural Research Center; establishment](2236.md) · 113 words
+- [7 U.S.C. § 2237. Use of field work funds for employment of men with equipment, etc](2237.md) · 30 words
+- [7 U.S.C. § 2238. Use of field work funds for purchase of arms and ammunition](2238.md) · 56 words
+- [7 U.S.C. § 2239. Funds for printing, binding, and scientific and technical article reprint purchases](2239.md) · 24 words
+- [7 U.S.C. § 2240. Reimbursement of appropriation for salaries and compensation of employees in mechanical shops](2240.md) · 64 words
+- [7 U.S.C. § 2241. Sale or exchange of animals or animal products](2241.md) · 70 words
+- [7 U.S.C. § 2241a. Exchange or sale authority](2241a.md) · 174 words
+- [7 U.S.C. § 2241b. Purchase of seeds and plants for distribution](2241b.md) · 29 words
+- [7 U.S.C. § 2242a. User fees for reports, publications, and software](2242a.md) · 221 words
+- [7 U.S.C. § 2242b. Translation of publications into foreign languages](2242b.md) · 42 words
+- [7 U.S.C. § 2243. Sale of photographic prints and maps](2243.md) · 45 words
+- [7 U.S.C. § 2245. Sale of prints and lantern slides](2245.md) · 65 words
+- [7 U.S.C. § 2246. Loan, rental, or sale of films](2246.md) · 70 words
+- [7 U.S.C. § 2247. Sale of samples of pure sugars](2247.md) · 70 words
+- [7 U.S.C. § 2247a. Farm or food products; sale of samples, practical forms, etc](2247a.md) · 52 words
+- [7 U.S.C. § 2248. Statistics relating to turpentine and rosin](2248.md) · 59 words
+- [7 U.S.C. § 2249. Amount and character of cooperation](2249.md) · 58 words
+- [7 U.S.C. § 2250. Construction and repair of buildings and public improvements](2250.md) · 62 words
+- [7 U.S.C. § 2250a. Erection of buildings and other structures on non-Federal lands; duration of use of such lands; removal of structures after termination of use; availability of funds for expenses of acquiring long-term leases or other agreements](2250a.md) · 150 words
+- [7 U.S.C. § 2250b. Nonrecurring expenses fund](2250b.md) · 185 words
+- [7 U.S.C. § 2251. Reimbursement of Production and Marketing Administration appropriations for expenses of maintaining registers of indebtedness and making set-offs](2251.md) · 107 words
+- [7 U.S.C. § 2252. Reimbursement of Production and Marketing Administration appropriations for costs of procuring agricultural commodities for nongovernmental agencies or foreign governments](2252.md) · 61 words
+- [7 U.S.C. § 2253. Adjustment by Secretary of titles to lands acquired by Government and subject to his control](2253.md) · 254 words
+- [7 U.S.C. § 2254. Operation, maintenance and purchase of aircraft by Agricultural Research Service; construction and repair of buildings](2254.md) · 45 words
+- [7 U.S.C. § 2254a. Availability of funds appropriated for Agricultural Research Service for research related to tobacco or tobacco products](2254a.md) · 33 words
+- [7 U.S.C. § 2254b. Availability of funds appropriated for Agricultural Research Service for research related to tobacco or tobacco products; exception](2254b.md) · 59 words
+- [7 U.S.C. § 2254c. Research](2254c.md) · 48 words
+- [7 U.S.C. § 2255. Membership in International Wheat Advisory Committee, International Sugar Council, etc](2255.md) · 90 words
+- [7 U.S.C. § 2255a. Financial assistance to national and international conferences](2255a.md) · 37 words
+- [7 U.S.C. § 2255b. Department of Agriculture conference transparency](2255b.md) · 330 words
+- [7 U.S.C. § 2256. Inspections, analyses, and tests for other Government departments and agencies; reimbursement](2256.md) · 72 words
+- [7 U.S.C. § 2257. Interchangeability of funds for miscellaneous expenses and general expenses](2257.md) · 74 words
+- [7 U.S.C. § 2258. Purchase of newspapers](2258.md) · 21 words
+- [7 U.S.C. § 2259. Market-inspection certificates as prima facie evidence](2259.md) · 33 words
+- [7 U.S.C. § 2261. Credit of donations and proceeds from exhibitions to appropriations concerned with foreign market development programs](2261.md) · 54 words
+- [7 U.S.C. § 2262. Employee liability insurance on motor vehicles in foreign countries](2262.md) · 68 words
+- [7 U.S.C. § 2262a. Overseas tort claims](2262a.md) · 103 words
+- [7 U.S.C. § 2263. Transfer of funds](2263.md) · 112 words
+- [7 U.S.C. § 2264. National Agricultural Library; acceptance of gifts, bequests, or devises; conditional gifts](2264.md) · 93 words
+- [7 U.S.C. § 2265. Deposit of money accepted for benefit of National Agricultural Library; disbursement](2265.md) · 71 words
+- [7 U.S.C. § 2266. Congressional reaffirmation of policy to foster and encourage family farms](2266.md) · 132 words
+- [7 U.S.C. § 2266a. Century Farms program](2266a.md) · 101 words
+- [7 U.S.C. § 2266b. Eligibility for operators on heirs property land to obtain a farm number](2266b.md) · 425 words
+- [7 U.S.C. § 2268. Public lands; relinquishment](2268.md) · 82 words
+- [7 U.S.C. § 2268a. Acquisition of land; options](2268a.md) · 102 words
+- [7 U.S.C. § 2269. Gifts of property; acceptance and administration by Secretary of Agriculture; Federal tax law consideration; separate fund in Treasury; regulations](2269.md) · 170 words
+- [7 U.S.C. § 2270. Authority of Office of Inspector General](2270.md) · 224 words
+- [7 U.S.C. § 2270a. Office of Inspector General; transfer of forfeiture funds for law enforcement activities](2270a.md) · 95 words
+- [7 U.S.C. § 2270b. Department of Agriculture Inspector General investigation of Forest Service firefighter deaths](2270b.md) · 62 words
+- [7 U.S.C. § 2270c. Submission of results](2270c.md) · 39 words
+- [7 U.S.C. § 2271. Marketing education programs for small and medium size family farm operations](2271.md) · 45 words
+- [7 U.S.C. § 2271a. Advanced marketing training for farmers and ranchers](2271a.md) · 49 words
+- [7 U.S.C. § 2272. Volunteers for Department of Agriculture programs](2272.md) · 143 words
+- [7 U.S.C. § 2272a. Funds for incidental expenses and promotional items relating to volunteers](2272a.md) · 70 words
+- [7 U.S.C. § 2273. Local search and rescue operations](2273.md) · 56 words
+- [7 U.S.C. § 2274. Firearm authority of employees engaged in animal quarantine enforcement](2274.md) · 119 words
+- [7 U.S.C. § 2274a. Firearm authority of employees conducting field work in remote locations](2274a.md) · 44 words
+- [7 U.S.C. § 2276. Confidentiality of information](2276.md) · 662 words
+- [7 U.S.C. § 2277. Contracts by Animal and Plant Health Inspection Service for services to be performed abroad](2277.md) · 73 words
+- [7 U.S.C. § 2278. Consistency with international obligations of United States](2278.md) · 171 words
+- [7 U.S.C. § 2279. Farming opportunities training and outreach](2279.md) · 3,986 words
+- [7 U.S.C. § 2279–1. Transparency and accountability for socially disadvantaged farmers and ranchers](2279-1.md) · 472 words
+- [7 U.S.C. § 2279–2. Report of civil rights complaints, resolutions, and actions](2279-2.md) · 150 words
+- [7 U.S.C. § 2279a. Fair and equitable treatment of socially disadvantaged producers](2279a.md) · 332 words
+- [7 U.S.C. § 2279b. Department of Agriculture educational, training, and professional development activities](2279b.md) · 1,077 words
+- [7 U.S.C. § 2279c. Student internship programs](2279c.md) · 649 words
+- [7 U.S.C. § 2279d. Compensatory damages in claims under Rehabilitation Act of 1973](2279d.md) · 114 words
+- [7 U.S.C. § 2279e. Civil penalty](2279e.md) · 269 words
+- [7 U.S.C. § 2279f. Subpoena authority](2279f.md) · 371 words
+- [7 U.S.C. § 2279g. Marketing services; cooperative agreements](2279g.md) · 120 words
+- [7 U.S.C. § 2279h. Cross-servicing activities of National Finance Center](2279h.md) · 22 words
+- [7 U.S.C. § 2279i. Cooperation with State and other agencies; expenditures](2279i.md) · 109 words
+- [7 U.S.C. § 2279j. Conversion authority](2279j.md) · 128 words
+- [7 U.S.C. § 2279k. Authorization of protection operations for the Secretary of Agriculture and others](2279k.md) · 378 words
+- [7 U.S.C. § 2279l. National Detector Dog Training Center](2279l.md) · 189 words

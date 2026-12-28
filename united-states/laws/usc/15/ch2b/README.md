@@ -1,0 +1,99 @@
+# 15 U.S.C. Chapter 2B. Securities Exchanges
+
+[Title 15. Commerce and Trade](../README.md). Code id: `us/usc/15`. 93 sections in force, 170,963 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 2B. Securities Exchanges
+
+- [15 U.S.C. § 78a. Short title](78a.md) · 12 words
+- [15 U.S.C. § 78b. Necessity for regulation](78b.md) · 509 words
+- [15 U.S.C. § 78c. Definitions and application](78c.md) · 15,542 words
+- [15 U.S.C. § 78c–1. Swap agreements](78c-1.md) · 212 words
+- [15 U.S.C. § 78c–2. Securities-related derivatives](78c-2.md) · 152 words
+- [15 U.S.C. § 78c–3. Clearing for security-based swaps](78c-3.md) · 3,075 words
+- [15 U.S.C. § 78c–4. Security-based swap execution facilities](78c-4.md) · 1,628 words
+- [15 U.S.C. § 78c–5. Segregation of assets held as collateral in security-based swap transactions](78c-5.md) · 1,219 words
+- [15 U.S.C. § 78d. Securities and Exchange Commission](78d.md) · 2,961 words
+- [15 U.S.C. § 78d–1. Delegation of functions by Commission](78d-1.md) · 428 words
+- [15 U.S.C. § 78d–2. Transfer of functions with respect to assignment of personnel to chairman](78d-2.md) · 72 words
+- [15 U.S.C. § 78d–3. Appearance and practice before the Commission](78d-3.md) · 214 words
+- [15 U.S.C. § 78d–4. Additional duties of Inspector General](78d-4.md) · 307 words
+- [15 U.S.C. § 78d–5. Deadline for completing enforcement investigations and compliance examinations and inspections](78d-5.md) · 421 words
+- [15 U.S.C. § 78d–6. Report and certification of internal supervisory controls](78d-6.md) · 620 words
+- [15 U.S.C. § 78d–7. Triennial report on personnel management](78d-7.md) · 563 words
+- [15 U.S.C. § 78d–8. Annual financial controls audit](78d-8.md) · 251 words
+- [15 U.S.C. § 78d–9. Report on oversight of national securities associations](78d-9.md) · 404 words
+- [15 U.S.C. § 78e. Transactions on unregistered exchanges](78e.md) · 130 words
+- [15 U.S.C. § 78f. National securities exchanges](78f.md) · 6,154 words
+- [15 U.S.C. § 78g. Margin requirements](78g.md) · 2,108 words
+- [15 U.S.C. § 78h. Restrictions on borrowing and lending by members, brokers, and dealers](78h.md) · 198 words
+- [15 U.S.C. § 78i. Manipulation of security prices](78i.md) · 1,912 words
+- [15 U.S.C. § 78j. Manipulative and deceptive devices](78j.md) · 403 words
+- [15 U.S.C. § 78j–1. Audit requirements](78j-1.md) · 2,294 words
+- [15 U.S.C. § 78j–2. Position limits and position accountability for security-based swaps and large trader reporting](78j-2.md) · 619 words
+- [15 U.S.C. § 78j–3. Compensation committees](78j-3.md) · 1,238 words
+- [15 U.S.C. § 78j–4. Recovery of erroneously awarded compensation policy](78j-4.md) · 181 words
+- [15 U.S.C. § 78k. Trading by members of exchanges, brokers, and dealers](78k.md) · 1,502 words
+- [15 U.S.C. § 78k–1. National market system for securities; securities information processors](78k-1.md) · 3,388 words
+- [15 U.S.C. § 78l. Registration requirements for securities](78l.md) · 5,556 words
+- [15 U.S.C. § 78l–1. Applications for unlisted trading privileges deemed filed under](78l-1.md) · 55 words
+- [15 U.S.C. § 78m. Periodical and other reports](78m.md) · 10,445 words
+- [15 U.S.C. § 78m–1. Reporting and recordkeeping for certain security-based swaps](78m-1.md) · 614 words
+- [15 U.S.C. § 78m–2. Reporting requirements regarding coal or other mine safety](78m-2.md) · 832 words
+- [15 U.S.C. § 78n. Proxies](78n.md) · 4,723 words
+- [15 U.S.C. § 78n–1. Shareholder approval of executive compensation](78n-1.md) · 819 words
+- [15 U.S.C. § 78n–2. Corporate governance](78n-2.md) · 79 words
+- [15 U.S.C. § 78o. Registration and regulation of brokers and dealers](78o.md) · 10,758 words
+- [15 U.S.C. § 78o–1. Brokers deemed to be registered](78o-1.md) · 41 words
+- [15 U.S.C. § 78o–2. Liabilities arising prior to amendment unaffected](78o-2.md) · 41 words
+- [15 U.S.C. § 78o–3. Registered securities associations](78o-3.md) · 5,104 words
+- [15 U.S.C. § 78o–4. Municipal securities](78o-4.md) · 5,590 words
+- [15 U.S.C. § 78o–4a. Commission Office of Municipal Securities](78o-4a.md) · 124 words
+- [15 U.S.C. § 78o–5. Government securities brokers and dealers](78o-5.md) · 6,395 words
+- [15 U.S.C. § 78o–6. Securities analysts and research reports](78o-6.md) · 953 words
+- [15 U.S.C. § 78o–7. Registration of nationally recognized statistical rating organizations](78o-7.md) · 7,308 words
+- [15 U.S.C. § 78o–8. Universal ratings symbols](78o-8.md) · 150 words
+- [15 U.S.C. § 78o–9. Study and rulemaking on assigned credit ratings](78o-9.md) · 488 words
+- [15 U.S.C. § 78o–10. Registration and regulation of security-based swap dealers and major security-based swap participants](78o-10.md) · 4,658 words
+- [15 U.S.C. § 78o–11. Credit risk retention](78o-11.md) · 2,048 words
+- [15 U.S.C. § 78p. Directors, officers, and principal stockholders](78p.md) · 1,251 words
+- [15 U.S.C. § 78q. Records and reports](78q.md) · 4,787 words
+- [15 U.S.C. § 78q–1. National system for clearance and settlement of securities transactions](78q-1.md) · 5,588 words
+- [15 U.S.C. § 78q–2. Automated quotation systems for penny stocks](78q-2.md) · 458 words
+- [15 U.S.C. § 78r. Liability for misleading statements](78r.md) · 294 words
+- [15 U.S.C. § 78s. Registration, responsibilities, and oversight of self-regulatory organizations](78s.md) · 6,799 words
+- [15 U.S.C. § 78t. Liability of controlling persons and persons who aid and abet violations](78t.md) · 454 words
+- [15 U.S.C. § 78t–1. Liability to contemporaneous traders for insider trading](78t-1.md) · 439 words
+- [15 U.S.C. § 78u. Investigations and actions](78u.md) · 4,358 words
+- [15 U.S.C. § 78u–1. Civil penalties for insider trading](78u-1.md) · 1,444 words
+- [15 U.S.C. § 78u–2. Civil remedies in administrative proceedings](78u-2.md) · 1,032 words
+- [15 U.S.C. § 78u–3. Cease-and-desist proceedings](78u-3.md) · 1,408 words
+- [15 U.S.C. § 78u–4. Private securities litigation](78u-4.md) · 4,582 words
+- [15 U.S.C. § 78u–5. Application of safe harbor for forward-looking statements](78u-5.md) · 1,362 words
+- [15 U.S.C. § 78u–6. Securities whistleblower incentives and protection](78u-6.md) · 2,405 words
+- [15 U.S.C. § 78u–7. Implementation and transition provisions for whistleblower protection](78u-7.md) · 222 words
+- [15 U.S.C. § 78v. Hearings by Commission](78v.md) · 34 words
+- [15 U.S.C. § 78w. Rules, regulations, and orders; annual reports](78w.md) · 1,312 words
+- [15 U.S.C. § 78x. Public availability of information](78x.md) · 763 words
+- [15 U.S.C. § 78y. Court review of orders and rules](78y.md) · 1,343 words
+- [15 U.S.C. § 78z. Unlawful representations](78z.md) · 156 words
+- [15 U.S.C. § 78aa. Jurisdiction of offenses and suits](78aa.md) · 390 words
+- [15 U.S.C. § 78aa–1. Special provision relating to statute of limitations on private causes of action](78aa-1.md) · 142 words
+- [15 U.S.C. § 78bb. Effect on existing law](78bb.md) · 2,214 words
+- [15 U.S.C. § 78cc. Validity of contracts](78cc.md) · 584 words
+- [15 U.S.C. § 78dd. Foreign securities exchanges](78dd.md) · 316 words
+- [15 U.S.C. § 78dd–1. Prohibited foreign trade practices by issuers](78dd-1.md) · 2,100 words
+- [15 U.S.C. § 78dd–2. Prohibited foreign trade practices by domestic concerns](78dd-2.md) · 2,716 words
+- [15 U.S.C. § 78dd–3. Prohibited foreign trade practices by persons other than issuers or domestic concerns](78dd-3.md) · 1,712 words
+- [15 U.S.C. § 78ee. Transaction fees](78ee.md) · 1,435 words
+- [15 U.S.C. § 78ff. Penalties](78ff.md) · 518 words
+- [15 U.S.C. § 78gg. Separability](78gg.md) · 51 words
+- [15 U.S.C. § 78hh. Effective date](78hh.md) · 55 words
+- [15 U.S.C. § 78hh–1. Effective date of certain sections](78hh-1.md) · 64 words
+- [15 U.S.C. § 78kk. Authorization of appropriations](78kk.md) · 61 words
+- [15 U.S.C. § 78ll. Requirements for the EDGAR system](78ll.md) · 188 words
+- [15 U.S.C. § 78mm. General exemptive authority](78mm.md) · 322 words
+- [15 U.S.C. § 78nn. Tennessee Valley Authority](78nn.md) · 277 words
+- [15 U.S.C. § 78oo. Federal National Mortgage Association, Federal Home Loan Mortgage Corporation, Federal Home Loan Banks](78oo.md) · 242 words
+- [15 U.S.C. § 78pp. Investor Advisory Committee](78pp.md) · 680 words
+- [15 U.S.C. § 78qq. Small Business Capital Formation Advisory Committee](78qq.md) · 830 words
+- [15 U.S.C. § 78rr. Data standards for security-based swap reporting](78rr.md) · 77 words

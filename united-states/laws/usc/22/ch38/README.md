@@ -1,0 +1,163 @@
+# 22 U.S.C. Chapter 38. Department of State
+
+[Title 22. Foreign Relations and Intercourse](../README.md). Code id: `us/usc/22`. 157 sections in force, 58,573 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 38. Department of State
+
+- [22 U.S.C. § 2651. Establishment of Department](2651.md) · 30 words
+- [22 U.S.C. § 2651a. Organization of Department of State](2651a.md) · 10,337 words
+- [22 U.S.C. § 2652c. Assistant Secretary of State for Verification and Compliance](2652c.md) · 569 words
+- [22 U.S.C. § 2655a. Bureau of Oceans and International Environmental and Scientific Affairs within Department of State; Assistant Secretary of State as head of Bureau](2655a.md) · 88 words
+- [22 U.S.C. § 2655b. Diplomatic presence overseas](2655b.md) · 175 words
+- [22 U.S.C. § 2655c. Bureau of Educational and Cultural Affairs](2655c.md) · 76 words
+- [22 U.S.C. § 2656. Management of foreign affairs](2656.md) · 102 words
+- [22 U.S.C. § 2656a. Congressional declaration of findings of major significance of modern scientific and technological advances in foreign policy](2656a.md) · 137 words
+- [22 U.S.C. § 2656b. Congressional declaration of policy regarding consequences of science and technology on conduct of foreign policy](2656b.md) · 279 words
+- [22 U.S.C. § 2656c. Responsibilities of President](2656c.md) · 292 words
+- [22 U.S.C. § 2656d. Responsibilities of Secretary of State](2656d.md) · 599 words
+- [22 U.S.C. § 2656e. Terrorism-related travel advisories](2656e.md) · 38 words
+- [22 U.S.C. § 2656f. Annual country reports on terrorism](2656f.md) · 1,321 words
+- [22 U.S.C. § 2656g. Report on terrorist assets in United States](2656g.md) · 145 words
+- [22 U.S.C. § 2656h. International credit reports](2656h.md) · 187 words
+- [22 U.S.C. § 2656i. Counterdrug and anticrime activities of Department of State](2656i.md) · 812 words
+- [22 U.S.C. § 2656j. Countering white identity terrorism globally](2656j.md) · 1,474 words
+- [22 U.S.C. § 2656k. Human rights awareness for American athletic delegations](2656k.md) · 495 words
+- [22 U.S.C. § 2657. Custody of seals and property](2657.md) · 48 words
+- [22 U.S.C. § 2658a. Foreign Affairs Manual and Foreign Affairs Handbook changes](2658a.md) · 249 words
+- [22 U.S.C. § 2659. State statutes to be procured](2659.md) · 25 words
+- [22 U.S.C. § 2660. Copies of treaties furnished to Director of the Government Publishing Office](2660.md) · 98 words
+- [22 U.S.C. § 2661. Procurement of information for corporations, firms and individuals; expense of cablegrams and telephone service involved; appropriation](2661.md) · 138 words
+- [22 U.S.C. § 2661a. Foreign contracts or arrangements; discrimination](2661a.md) · 133 words
+- [22 U.S.C. § 2661b. Services provided to the press](2661b.md) · 35 words
+- [22 U.S.C. § 2664. Distribution of duties of officers, clerks, and employees](2664.md) · 41 words
+- [22 U.S.C. § 2664a. Protection of Civil Service employees](2664a.md) · 349 words
+- [22 U.S.C. § 2665. Personal services other than those provided for](2665.md) · 35 words
+- [22 U.S.C. § 2665a. Foreign Service fellowships](2665a.md) · 91 words
+- [22 U.S.C. § 2665b. Veterans Innovation Partnership Fellowship Program](2665b.md) · 151 words
+- [22 U.S.C. § 2665c. Thomas R. Pickering Foreign Affairs Fellowship Program](2665c.md) · 68 words
+- [22 U.S.C. § 2665d. Charles B. Rangel International Affairs Fellowship Program](2665d.md) · 61 words
+- [22 U.S.C. § 2668. Requisitions for advances to pay lawful obligations](2668.md) · 419 words
+- [22 U.S.C. § 2668a. Disposition of trust funds received from foreign governments for citizens of United States](2668a.md) · 109 words
+- [22 U.S.C. § 2669. Printing and binding outside continental United States; settlement and payment of claims by foreign governments; employment of aliens; official functions and courtesies; purchase of uniforms; payment of tort claims; payment of assumed obligations in Germany; telecommunications services; security; special purpose passenger motor vehicles; pay obligations arising under international conventions or contracts; personal service contracts](2669.md) · 649 words
+- [22 U.S.C. § 2669–1. Payment of tort claims arising in connection with overseas operations](2669-1.md) · 47 words
+- [22 U.S.C. § 2669a. Diplomatic Telecommunications Service](2669a.md) · 608 words
+- [22 U.S.C. § 2669b. Reaffirming United States international telecommunications policy](2669b.md) · 147 words
+- [22 U.S.C. § 2670. Insurance on motor vehicles in foreign countries; tie lines and teletype equipment; ice and drinking water; excise taxes on negotiable instruments; remains of deceased persons; relief, protection, and burial of seamen; acknowledgement of services of foreign vessels and aircraft; rentals and leases](2670.md) · 367 words
+- [22 U.S.C. § 2671. Emergency expenditures](2671.md) · 774 words
+- [22 U.S.C. § 2672. Participation in international activities; restriction; expenses](2672.md) · 207 words
+- [22 U.S.C. § 2672a. Alternate United States Commissioners for international fisheries commissions](2672a.md) · 221 words
+- [22 U.S.C. § 2672b. Compensation of Alternate United States Commissioners; travel expenses and other allowances](2672b.md) · 42 words
+- [22 U.S.C. § 2673. International Civil Aviation Organization; availability of funds for participation](2673.md) · 46 words
+- [22 U.S.C. § 2674. Availability of exchange allowances or proceeds derived from exchange or sale of motor vehicles](2674.md) · 46 words
+- [22 U.S.C. § 2675. Allocation or transfer to other agencies of funds appropriated to Department of State; authority for expenditure of funds](2675.md) · 80 words
+- [22 U.S.C. § 2676. Contracts in foreign countries](2676.md) · 57 words
+- [22 U.S.C. § 2677. Availability of funds for travel expenses and transportation of personal effects, household goods, or automobiles](2677.md) · 82 words
+- [22 U.S.C. § 2678. Reduction in earmarks if appropriations are less than authorizations](2678.md) · 127 words
+- [22 U.S.C. § 2679. Maximum rates of per diem in lieu of subsistence payable to foreign participants in exchange of persons program or in program of furnishing technical information and assistance](2679.md) · 80 words
+- [22 U.S.C. § 2679a. Procurement contracts](2679a.md) · 209 words
+- [22 U.S.C. § 2679b. Prohibition against fraudulent use of “Made in America” labels](2679b.md) · 88 words
+- [22 U.S.C. § 2679c. Prohibition on discriminatory contracts](2679c.md) · 826 words
+- [22 U.S.C. § 2679d. Exemption from certain procurement protest procedures for noncompetitive contracting in emergency circumstances](2679d.md) · 70 words
+- [22 U.S.C. § 2679e. List of certain telecommunications providers](2679e.md) · 275 words
+- [22 U.S.C. § 2680. Appropriations for State Department; information to congressional committees](2680.md) · 236 words
+- [22 U.S.C. § 2680–1. Deadline for responses to questions from congressional committees](2680-1.md) · 91 words
+- [22 U.S.C. § 2680–2. Facilitating access to Department of State](2680-2.md) · 72 words
+- [22 U.S.C. § 2680–3. Responsiveness to Congressional Research Service inquiries and Congressional Budget Office inquiries](2680-3.md) · 166 words
+- [22 U.S.C. § 2680–4. Periodic briefings from Bureau of Intelligence and Research](2680-4.md) · 161 words
+- [22 U.S.C. § 2680a. Compensation for disability or death](2680a.md) · 52 words
+- [22 U.S.C. § 2680b. Special rules for certain monthly workers’ compensation payments and other payments for Department of State personnel under chief of mission authority](2680b.md) · 1,700 words
+- [22 U.S.C. § 2681. International broadcasting facilities; transfer to Department of State; acquisition of property](2681.md) · 170 words
+- [22 U.S.C. § 2682. Liquidation and disposal of broadcasting facilities](2682.md) · 44 words
+- [22 U.S.C. § 2683. Assumption of obligations of operation of broadcasting facilities](2683.md) · 28 words
+- [22 U.S.C. § 2684. Capital fund for Department of State to centralize reproduction, editorial, data processing, audiovisual and other services; maximum amount; operation of fund](2684.md) · 397 words
+- [22 U.S.C. § 2684a. Capital Investment Fund](2684a.md) · 122 words
+- [22 U.S.C. § 2684b. Strengthening the Chief Information Officer of the Department of State](2684b.md) · 660 words
+- [22 U.S.C. § 2685. Reimbursement for detailed State Department personnel](2685.md) · 262 words
+- [22 U.S.C. § 2686. Review of world-wide supply, demand, and price of basic raw and processed materials](2686.md) · 204 words
+- [22 U.S.C. § 2686a. Appointment of Special Coordinator for water policy negotiations and water resources policy](2686a.md) · 89 words
+- [22 U.S.C. § 2687. Use of appropriated funds for unusual expenses of United States Representative to Organization of American States](2687.md) · 44 words
+- [22 U.S.C. § 2688. Ambassadors; criteria regarding selection and confirmation](2688.md) · 56 words
+- [22 U.S.C. § 2689. American Sections, International Joint Commission, United States and Canada; funds for representation expenses and official entertainment within the United States](2689.md) · 41 words
+- [22 U.S.C. § 2690. Foreign gifts; audit; reports to Congress](2690.md) · 89 words
+- [22 U.S.C. § 2692. Compensation for persons participating in State Department proceedings; availability of funds](2692.md) · 134 words
+- [22 U.S.C. § 2694. Limitation on purchase of gifts for foreign individuals; report to Speaker of the House and chairman of the Committee on Foreign Relations of the Senate](2694.md) · 148 words
+- [22 U.S.C. § 2695. Administrative services](2695.md) · 418 words
+- [22 U.S.C. § 2695a. Foreign language services](2695a.md) · 86 words
+- [22 U.S.C. § 2696. Nondiscretionary personnel costs, currency fluctuations, and other contingencies](2696.md) · 829 words
+- [22 U.S.C. § 2697. Acceptance of gifts on behalf of United States](2697.md) · 702 words
+- [22 U.S.C. § 2698. Procurement of legal services](2698.md) · 93 words
+- [22 U.S.C. § 2699. Employment opportunities for family members](2699.md) · 103 words
+- [22 U.S.C. § 2700. Use of vehicles](2700.md) · 56 words
+- [22 U.S.C. § 2701. Educational facilities](2701.md) · 230 words
+- [22 U.S.C. § 2701a. Education allowance for dependents of Department of State employees located in United States territories](2701a.md) · 112 words
+- [22 U.S.C. § 2702. Malpractice protection](2702.md) · 879 words
+- [22 U.S.C. § 2703. Services and facilities for employees at posts abroad](2703.md) · 496 words
+- [22 U.S.C. § 2703a. Emergency back-up care](2703a.md) · 84 words
+- [22 U.S.C. § 2704. Subsistence expenses](2704.md) · 141 words
+- [22 U.S.C. § 2705. Documentation of citizenship](2705.md) · 135 words
+- [22 U.S.C. § 2706. Reprograming of funds; notice requirements](2706.md) · 362 words
+- [22 U.S.C. § 2706a. Rewards payments](2706a.md) · 75 words
+- [22 U.S.C. § 2707. International communications and information policy; duties of Secretary of State](2707.md) · 343 words
+- [22 U.S.C. § 2708. Department of State rewards program](2708.md) · 2,455 words
+- [22 U.S.C. § 2708a. Award of Thomas Jefferson Star for Foreign Service](2708a.md) · 291 words
+- [22 U.S.C. § 2709. Special agents](2709.md) · 594 words
+- [22 U.S.C. § 2710. Expenses relating to participation in arbitrations of certain disputes](2710.md) · 513 words
+- [22 U.S.C. § 2711. Counterterrorism Protection Fund](2711.md) · 126 words
+- [22 U.S.C. § 2712. Authority to control certain terrorism-related services](2712.md) · 544 words
+- [22 U.S.C. § 2713. Protection of historic and artistic furnishings of reception areas of the Harry S Truman Federal Building](2713.md) · 448 words
+- [22 U.S.C. § 2714. Denial of passports to certain convicted drug traffickers](2714.md) · 523 words
+- [22 U.S.C. § 2714a. Revocation or denial of passport in case of certain unpaid taxes](2714a.md) · 490 words
+- [22 U.S.C. § 2715. Procedures regarding major disasters and incidents abroad affecting United States citizens](2715.md) · 205 words
+- [22 U.S.C. § 2715a. Provision of information on certain violent crimes abroad to victims and victims’ families](2715a.md) · 261 words
+- [22 U.S.C. § 2715b. Notification of next of kin; reports of death](2715b.md) · 181 words
+- [22 U.S.C. § 2715c. Conservation and disposition of estates](2715c.md) · 1,203 words
+- [22 U.S.C. § 2716. Debt collection](2716.md) · 194 words
+- [22 U.S.C. § 2717. Defense trade controls registration fees](2717.md) · 173 words
+- [22 U.S.C. § 2718. Fees received for use of Blair House](2718.md) · 100 words
+- [22 U.S.C. § 2719. Grants for training and education in international affairs](2719.md) · 285 words
+- [22 U.S.C. § 2719a. Foreign affairs training](2719a.md) · 1,930 words
+- [22 U.S.C. § 2719b. Training and professional development prioritization](2719b.md) · 369 words
+- [22 U.S.C. § 2719c. Facilitation and encouragement of training and professional development for Foreign Service and Civil Service personnel](2719c.md) · 488 words
+- [22 U.S.C. § 2719d. Language incentive pay for civil service employees](2719d.md) · 94 words
+- [22 U.S.C. § 2720. Closing of consular and diplomatic posts abroad](2720.md) · 327 words
+- [22 U.S.C. § 2721. Impermissible basis for denial of passports](2721.md) · 50 words
+- [22 U.S.C. § 2722. International meetings](2722.md) · 91 words
+- [22 U.S.C. § 2723. Denial of visas](2723.md) · 260 words
+- [22 U.S.C. § 2724. Fees for commercial services](2724.md) · 144 words
+- [22 U.S.C. § 2725. Fees for use of the George P. Shultz National Foreign Affairs Training Center](2725.md) · 70 words
+- [22 U.S.C. § 2726. Fee for use of diplomatic reception rooms](2726.md) · 64 words
+- [22 U.S.C. § 2727. Accounting of collections in budget presentation documents](2727.md) · 55 words
+- [22 U.S.C. § 2728. Crimes committed by diplomats](2728.md) · 581 words
+- [22 U.S.C. § 2729. State Department records of overseas deaths of United States citizens from nonnatural causes](2729.md) · 189 words
+- [22 U.S.C. § 2730. Prohibition on funding the involuntary return of refugees](2730.md) · 370 words
+- [22 U.S.C. § 2731. Monitoring and combating anti-Semitism](2731.md) · 386 words
+- [22 U.S.C. § 2732. Public diplomacy responsibilities of the Department of State](2732.md) · 287 words
+- [22 U.S.C. § 2732a. Avoiding duplication of programs and efforts](2732a.md) · 56 words
+- [22 U.S.C. § 2732b. Improving research and evaluation of public diplomacy](2732b.md) · 921 words
+- [22 U.S.C. § 2732c. Submission of federally funded research and development center reports to Congress](2732c.md) · 83 words
+- [22 U.S.C. § 2733. Reemployment of annuitants under the Civil Service Retirement System and Federal Employees’ Retirement System](2733.md) · 126 words
+- [22 U.S.C. § 2734. Reconstruction and stabilization](2734.md) · 761 words
+- [22 U.S.C. § 2734a. Authorities related to personnel](2734a.md) · 169 words
+- [22 U.S.C. § 2734b. Report on diversity recruitment, employment, retention, and promotion](2734b.md) · 149 words
+- [22 U.S.C. § 2734c. Employee assignment restrictions](2734c.md) · 182 words
+- [22 U.S.C. § 2734d. Recruitment and retention of individuals who have lived, worked, or studied in predominantly Muslim countries or communities](2734d.md) · 106 words
+- [22 U.S.C. § 2734e. Annual Report](2734e.md) · 239 words
+- [22 U.S.C. § 2734f. Strategic staffing plan for the Department of State](2734f.md) · 357 words
+- [22 U.S.C. § 2734g. Promoting transparency and accountability in the Department of State workforce](2734g.md) · 149 words
+- [22 U.S.C. § 2734h. Increased accountability in assignment restrictions and reviews](2734h.md) · 522 words
+- [22 U.S.C. § 2735. Foreign relations exchange programs](2735.md) · 369 words
+- [22 U.S.C. § 2735a. Presidential Envoy for the Abraham Accords, Negev Forum, and Related Integration and Normalization Fora and Agreements](2735a.md) · 1,231 words
+- [22 U.S.C. § 2735b. National Museum of American Diplomacy](2735b.md) · 560 words
+- [22 U.S.C. § 2736. Exit interviews for workforce](2736.md) · 298 words
+- [22 U.S.C. § 2736a. Recruitment and retention](2736a.md) · 352 words
+- [22 U.S.C. § 2736b. Leadership engagement and accountability](2736b.md) · 162 words
+- [22 U.S.C. § 2736c. Professional development opportunities and tools](2736c.md) · 247 words
+- [22 U.S.C. § 2736d. Payne fellowship authorization](2736d.md) · 57 words
+- [22 U.S.C. § 2736d–1. Donald M. Payne International Development Fellowship Program](2736d-1.md) · 59 words
+- [22 U.S.C. § 2736e. Voluntary participation](2736e.md) · 69 words
+- [22 U.S.C. § 2736f. Efforts to improve retention and prevent retaliation](2736f.md) · 598 words
+- [22 U.S.C. § 2737. Department of State paid Student Internship Program](2737.md) · 1,149 words
+- [22 U.S.C. § 2738. Mid-Career Mentoring Program](2738.md) · 440 words
+- [22 U.S.C. § 2739. Civil service rotational program](2739.md) · 257 words
+- [22 U.S.C. § 2740. Career intermission program adjustment to enhance retention](2740.md) · 76 words
+- [22 U.S.C. § 2741. Authority to pay for or reimburse for certain security services](2741.md) · 124 words

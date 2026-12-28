@@ -1,0 +1,70 @@
+# 38 C.F.R. Part 18b. Practice and Procedure under Title VI of the Civil Rights Act of 1964 and Part 18 of This Chapter
+
+[Title 38. Pensions, Bonuses, and Veterans' Relief](../README.md). Code id: `us/cfr/38`. 64 sections, 5,466 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 18b. Practice and Procedure under Title VI of the Civil Rights Act of 1964 and Part 18 of This Chapter
+
+- [38 C.F.R. § 18b.1. Scope of rules](18b.1.md) · 54 words
+- [38 C.F.R. § 18b.2. Reviewing authority](18b.2.md) · 45 words
+- [38 C.F.R. § 18b.9. Definitions](18b.9.md) · 18 words
+- [38 C.F.R. § 18b.10. Records to be public](18b.10.md) · 53 words
+- [38 C.F.R. § 18b.11. Use of number](18b.11.md) · 23 words
+- [38 C.F.R. § 18b.12. Suspension of rules](18b.12.md) · 43 words
+- [38 C.F.R. § 18b.13. Appearance](18b.13.md) · 71 words
+- [38 C.F.R. § 18b.14. Authority for representation](18b.14.md) · 17 words
+- [38 C.F.R. § 18b.15. Exclusion from hearing for misconduct](18b.15.md) · 45 words
+- [38 C.F.R. § 18b.16. Parties](18b.16.md) · 49 words
+- [38 C.F.R. § 18b.17. Amici curiae](18b.17.md) · 280 words
+- [38 C.F.R. § 18b.18. Complainants not parties](18b.18.md) · 35 words
+- [38 C.F.R. § 18b.20. Form of documents to be filed](18b.20.md) · 69 words
+- [38 C.F.R. § 18b.21. Signature of documents](18b.21.md) · 98 words
+- [38 C.F.R. § 18b.22. Filing and service](18b.22.md) · 152 words
+- [38 C.F.R. § 18b.23. Service; how made](18b.23.md) · 94 words
+- [38 C.F.R. § 18b.24. Date of service](18b.24.md) · 52 words
+- [38 C.F.R. § 18b.25. Certificate of service](18b.25.md) · 59 words
+- [38 C.F.R. § 18b.26. Computation](18b.26.md) · 88 words
+- [38 C.F.R. § 18b.27. Extension of time or postponement](18b.27.md) · 64 words
+- [38 C.F.R. § 18b.28. Reduction of time to file documents](18b.28.md) · 41 words
+- [38 C.F.R. § 18b.30. Notice of hearing or opportunity for hearing](18b.30.md) · 28 words
+- [38 C.F.R. § 18b.31. Answer to notice](18b.31.md) · 113 words
+- [38 C.F.R. § 18b.32. Amendment of notice or answer](18b.32.md) · 125 words
+- [38 C.F.R. § 18b.33. Request for hearing](18b.33.md) · 73 words
+- [38 C.F.R. § 18b.34. Consolidation](18b.34.md) · 62 words
+- [38 C.F.R. § 18b.35. Motions](18b.35.md) · 92 words
+- [38 C.F.R. § 18b.36. Responses to motions and petitions](18b.36.md) · 43 words
+- [38 C.F.R. § 18b.37. Disposition of motions and petitions](18b.37.md) · 117 words
+- [38 C.F.R. § 18b.40. Who presides](18b.40.md) · 36 words
+- [38 C.F.R. § 18b.41. Designation of an administrative law judge](18b.41.md) · 125 words
+- [38 C.F.R. § 18b.42. Authority of presiding officer](18b.42.md) · 219 words
+- [38 C.F.R. § 18b.50. Statements of position and trial briefs](18b.50.md) · 34 words
+- [38 C.F.R. § 18b.51. Evidentiary purpose](18b.51.md) · 213 words
+- [38 C.F.R. § 18b.52. Testimony](18b.52.md) · 101 words
+- [38 C.F.R. § 18b.53. Exhibits](18b.53.md) · 72 words
+- [38 C.F.R. § 18b.54. Affidavits](18b.54.md) · 132 words
+- [38 C.F.R. § 18b.55. Depositions](18b.55.md) · 37 words
+- [38 C.F.R. § 18b.56. Admissions as to facts and documents](18b.56.md) · 250 words
+- [38 C.F.R. § 18b.57. Evidence](18b.57.md) · 10 words
+- [38 C.F.R. § 18b.58. Cross-examination](18b.58.md) · 21 words
+- [38 C.F.R. § 18b.59. Unsponsored written material](18b.59.md) · 45 words
+- [38 C.F.R. § 18b.60. Objections](18b.60.md) · 13 words
+- [38 C.F.R. § 18b.61. Exceptions to rulings of presiding officer unnecessary](18b.61.md) · 52 words
+- [38 C.F.R. § 18b.62. Official notice](18b.62.md) · 35 words
+- [38 C.F.R. § 18b.63. Public document items](18b.63.md) · 110 words
+- [38 C.F.R. § 18b.64. Offer of proof](18b.64.md) · 84 words
+- [38 C.F.R. § 18b.65. Appeals from ruling of presiding officer](18b.65.md) · 153 words
+- [38 C.F.R. § 18b.66. Official transcript](18b.66.md) · 97 words
+- [38 C.F.R. § 18b.67. Record for decision](18b.67.md) · 36 words
+- [38 C.F.R. § 18b.70. Posthearing briefs; proposed findings and conclusions](18b.70.md) · 56 words
+- [38 C.F.R. § 18b.71. Decisions following hearing](18b.71.md) · 61 words
+- [38 C.F.R. § 18b.72. Exceptions to initial or recommended decisions](18b.72.md) · 63 words
+- [38 C.F.R. § 18b.73. Final decisions](18b.73.md) · 166 words
+- [38 C.F.R. § 18b.74. Oral argument to the reviewing authority](18b.74.md) · 225 words
+- [38 C.F.R. § 18b.75. Review by the Secretary](18b.75.md) · 157 words
+- [38 C.F.R. § 18b.76. Service on amici curiae](18b.76.md) · 53 words
+- [38 C.F.R. § 18b.77. Final Department action](18b.77.md) · 125 words
+- [38 C.F.R. § 18b.90. Conduct](18b.90.md) · 76 words
+- [38 C.F.R. § 18b.91. Improper conduct](18b.91.md) · 126 words
+- [38 C.F.R. § 18b.92. Ex parte communications](18b.92.md) · 120 words
+- [38 C.F.R. § 18b.93. Expeditious treatment](18b.93.md) · 49 words
+- [38 C.F.R. § 18b.94. Matters not prohibited](18b.94.md) · 113 words
+- [38 C.F.R. § 18b.95. Filing of ex parte communications](18b.95.md) · 98 words

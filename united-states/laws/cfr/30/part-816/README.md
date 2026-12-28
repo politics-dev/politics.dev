@@ -1,0 +1,61 @@
+# 30 C.F.R. Part 816. Permanent Program Performance Standards—surface Mining Activities
+
+[Title 30. Mineral Resources](../README.md). Code id: `us/cfr/30`. 55 sections, 19,950 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 816. Permanent Program Performance Standards—surface Mining Activities
+
+- [30 C.F.R. § 816.1. Scope](816.1.md) · 22 words
+- [30 C.F.R. § 816.2. Objectives](816.2.md) · 29 words
+- [30 C.F.R. § 816.10. Information collection](816.10.md) · 165 words
+- [30 C.F.R. § 816.11. Signs and markers](816.11.md) · 210 words
+- [30 C.F.R. § 816.13. Casing and sealing of drilled holes: General requirements](816.13.md) · 140 words
+- [30 C.F.R. § 816.14. Casing and sealing of drilled holes: Temporary](816.14.md) · 87 words
+- [30 C.F.R. § 816.15. Casing and sealing of drilled holes: Permanent](816.15.md) · 111 words
+- [30 C.F.R. § 816.22. Topsoil and subsoil](816.22.md) · 755 words
+- [30 C.F.R. § 816.41. Hydrologic-balance protection](816.41.md) · 1,461 words
+- [30 C.F.R. § 816.42. Hydrologic balance: Water quality standards and effluent limitations](816.42.md) · 48 words
+- [30 C.F.R. § 816.43. Diversions](816.43.md) · 641 words
+- [30 C.F.R. § 816.45. Hydrologic balance: Sediment control measures](816.45.md) · 246 words
+- [30 C.F.R. § 816.46. Hydrologic balance: Siltation structures](816.46.md) · 614 words
+- [30 C.F.R. § 816.47. Hydrologic balance: Discharge structures](816.47.md) · 58 words
+- [30 C.F.R. § 816.49. Impoundments](816.49.md) · 1,670 words
+- [30 C.F.R. § 816.56. Postmining rehabilitation of sedimentation ponds, diversions, impoundments, and treatment facilities](816.56.md) · 82 words
+- [30 C.F.R. § 816.57. Hydrologic balance: Stream buffer zones](816.57.md) · 128 words
+- [30 C.F.R. § 816.59. Coal recovery](816.59.md) · 44 words
+- [30 C.F.R. § 816.61. Use of explosives: General requirements](816.61.md) · 378 words
+- [30 C.F.R. § 816.62. Use of explosives: Preblasting survey](816.62.md) · 290 words
+- [30 C.F.R. § 816.64. Use of explosives: Blasting schedule](816.64.md) · 363 words
+- [30 C.F.R. § 816.66. Use of explosives: Blasting signs, warnings, and access control](816.66.md) · 234 words
+- [30 C.F.R. § 816.67. Use of explosives: Control of adverse effects](816.67.md) · 964 words
+- [30 C.F.R. § 816.68. Use of explosives: Records of blasting operations](816.68.md) · 255 words
+- [30 C.F.R. § 816.71. Disposal of excess spoil: General requirements](816.71.md) · 1,336 words
+- [30 C.F.R. § 816.72. Disposal of excess spoil: Valley fills/head-of-hollow fills](816.72.md) · 481 words
+- [30 C.F.R. § 816.73. Disposal of excess spoil: Durable rock fills](816.73.md) · 287 words
+- [30 C.F.R. § 816.74. Disposal of excess spoil: Preexisting benches](816.74.md) · 653 words
+- [30 C.F.R. § 816.79. Protection of underground mining](816.79.md) · 101 words
+- [30 C.F.R. § 816.81. Coal mine waste: General requirements](816.81.md) · 404 words
+- [30 C.F.R. § 816.83. Coal mine waste: Refuse piles](816.83.md) · 763 words
+- [30 C.F.R. § 816.84. Coal mine waste: Impounding structures](816.84.md) · 393 words
+- [30 C.F.R. § 816.87. Coal mine waste: Burning and burned waste utilization](816.87.md) · 113 words
+- [30 C.F.R. § 816.89. Disposal of noncoal mine wastes](816.89.md) · 240 words
+- [30 C.F.R. § 816.95. Stabilization of surface areas](816.95.md) · 85 words
+- [30 C.F.R. § 816.97. Protection of fish, wildlife, and related environmental values](816.97.md) · 693 words
+- [30 C.F.R. § 816.99. Slides and other damage](816.99.md) · 105 words
+- [30 C.F.R. § 816.100. Contemporaneous reclamation](816.100.md) · 58 words
+- [30 C.F.R. § 816.102. Backfilling and grading: General requirements](816.102.md) · 569 words
+- [30 C.F.R. § 816.104. Backfilling and grading: Thin overburden](816.104.md) · 165 words
+- [30 C.F.R. § 816.105. Backfilling and grading: Thick overburden](816.105.md) · 178 words
+- [30 C.F.R. § 816.106. Backfilling and grading: Previously mined areas](816.106.md) · 238 words
+- [30 C.F.R. § 816.107. Backfilling and grading: Steep slopes](816.107.md) · 175 words
+- [30 C.F.R. § 816.111. Revegetation: General requirements](816.111.md) · 269 words
+- [30 C.F.R. § 816.113. Revegetation: Timing](816.113.md) · 40 words
+- [30 C.F.R. § 816.114. Revegetation: Mulching and other soil stabilizing practices](816.114.md) · 62 words
+- [30 C.F.R. § 816.116. Revegetation: Standards for success](816.116.md) · 1,209 words
+- [30 C.F.R. § 816.131. Cessation of operations: Temporary](816.131.md) · 170 words
+- [30 C.F.R. § 816.132. Cessation of operations: Permanent](816.132.md) · 69 words
+- [30 C.F.R. § 816.133. Postmining land use](816.133.md) · 630 words
+- [30 C.F.R. § 816.150. Roads: general](816.150.md) · 628 words
+- [30 C.F.R. § 816.151. Primary roads](816.151.md) · 447 words
+- [30 C.F.R. § 816.180. Utility installations](816.180.md) · 63 words
+- [30 C.F.R. § 816.181. Support facilities](816.181.md) · 121 words
+- [30 C.F.R. § 816.200. Interpretative rules related to general performance standards](816.200.md) · 210 words

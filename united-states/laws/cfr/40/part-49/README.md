@@ -1,0 +1,389 @@
+# 40 C.F.R. Part 49. Indian Country: Air Quality Planning and Management
+
+[Title 40. Protection of Environment](../README.md). Code id: `us/cfr/40`. 365 sections, 122,344 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 49. Indian Country: Air Quality Planning and Management, Subpart A. Tribal Authority
+
+- [40 C.F.R. § 49.1. Program overview](49.1.md) · 93 words
+- [40 C.F.R. § 49.2. Definitions](49.2.md) · 153 words
+- [40 C.F.R. § 49.3. General Tribal Clean Air Act authority](49.3.md) · 45 words
+- [40 C.F.R. § 49.4. Clean Air Act provisions for which it is not appropriate to treat tribes in the same manner as States](49.4.md) · 643 words
+- [40 C.F.R. § 49.5. Tribal requests for additional Clean Air Act provisions for which it is not appropriate to treat tribes in the same manner as States](49.5.md) · 67 words
+- [40 C.F.R. § 49.6. Tribal eligibility requirements](49.6.md) · 147 words
+- [40 C.F.R. § 49.7. Request by an Indian tribe for eligibility determination and Clean Air Act program approval](49.7.md) · 829 words
+- [40 C.F.R. § 49.8. Provisions for tribal criminal enforcement authority](49.8.md) · 97 words
+- [40 C.F.R. § 49.9. EPA review of tribal Clean Air Act applications](49.9.md) · 490 words
+- [40 C.F.R. § 49.10. EPA review of State Clean Air Act programs](49.10.md) · 36 words
+- [40 C.F.R. § 49.11. Actions under section 301(d)(4) authority](49.11.md) · 226 words
+
+## Part 49. Indian Country: Air Quality Planning and Management, Subpart C. General Federal Implementation Plan Provisions
+
+- [40 C.F.R. § 49.101. Introduction](49.101.md) · 476 words
+- [40 C.F.R. § 49.102. Definitions](49.102.md) · 304 words
+- [40 C.F.R. § 49.103. Delegation of authority of administration to Indian tribes](49.103.md) · 635 words
+- [40 C.F.R. § 49.104. Requirements regarding threatened or endangered species and historic properties](49.104.md) · 694 words
+- [40 C.F.R. § 49.105. Requirements](49.105.md) · 998 words
+- [40 C.F.R. § 49.121. Introduction](49.121.md) · 294 words
+- [40 C.F.R. § 49.122. Partial delegation of administrative authority to a Tribe](49.122.md) · 577 words
+- [40 C.F.R. § 49.123. General provisions](49.123.md) · 3,593 words
+- [40 C.F.R. § 49.124. Rule for limiting visible emissions](49.124.md) · 522 words
+- [40 C.F.R. § 49.125. Rule for limiting the emissions of particulate matter](49.125.md) · 397 words
+- [40 C.F.R. § 49.126. Rule for limiting fugitive particulate matter emissions](49.126.md) · 720 words
+- [40 C.F.R. § 49.127. Rule for woodwaste burners](49.127.md) · 484 words
+- [40 C.F.R. § 49.128. Rule for limiting particulate matter emissions from wood products industry sources](49.128.md) · 447 words
+- [40 C.F.R. § 49.129. Rule for limiting emissions of sulfur dioxide](49.129.md) · 360 words
+- [40 C.F.R. § 49.130. Rule for limiting sulfur in fuels](49.130.md) · 791 words
+- [40 C.F.R. § 49.131. General rule for open burning](49.131.md) · 1,026 words
+- [40 C.F.R. § 49.132. Rule for general open burning permits](49.132.md) · 719 words
+- [40 C.F.R. § 49.133. Rule for agricultural burning permits](49.133.md) · 628 words
+- [40 C.F.R. § 49.134. Rule for forestry and silvicultural burning permits](49.134.md) · 642 words
+- [40 C.F.R. § 49.135. Rule for emissions detrimental to public health or welfare](49.135.md) · 405 words
+- [40 C.F.R. § 49.137. Rule for air pollution episodes](49.137.md) · 994 words
+- [40 C.F.R. § 49.138. Rule for the registration of air pollution sources and the reporting of emissions](49.138.md) · 1,692 words
+- [40 C.F.R. § 49.139. Rule for non-Title V operating permits](49.139.md) · 1,857 words
+- [40 C.F.R. § 49.151. Program overview](49.151.md) · 1,953 words
+- [40 C.F.R. § 49.152. Definitions](49.152.md) · 1,625 words
+- [40 C.F.R. § 49.153. Applicability](49.153.md) · 2,167 words
+- [40 C.F.R. § 49.154. Permit application requirements](49.154.md) · 1,326 words
+- [40 C.F.R. § 49.155. Permit requirements](49.155.md) · 1,118 words
+- [40 C.F.R. § 49.156. General permits and permits by rule](49.156.md) · 2,612 words
+- [40 C.F.R. § 49.157. Public participation requirements](49.157.md) · 1,144 words
+- [40 C.F.R. § 49.158. Synthetic minor source permits](49.158.md) · 1,403 words
+- [40 C.F.R. § 49.159. Final permit issuance and administrative and judicial review](49.159.md) · 847 words
+- [40 C.F.R. § 49.160. Registration program for minor sources in Indian country](49.160.md) · 1,537 words
+- [40 C.F.R. § 49.161. Administration and delegation of the minor NSR program in Indian country](49.161.md) · 1,418 words
+- [40 C.F.R. § 49.162. Air quality permit by rule for new or modified true minor source auto body repair and miscellaneous surface coating operations in Indian country](49.162.md) · 7,617 words
+- [40 C.F.R. § 49.163. Air quality permit by rule for new or modified true minor source petroleum dry cleaning facilities in Indian country](49.163.md) · 4,182 words
+- [40 C.F.R. § 49.164. Air quality permit by rule for new or modified true minor source gasoline dispensing facilities in Indian country](49.164.md) · 5,534 words
+- [40 C.F.R. § 49.166. Program overview](49.166.md) · 648 words
+- [40 C.F.R. § 49.167. Definitions](49.167.md) · 596 words
+- [40 C.F.R. § 49.168. Does this program apply to me?](49.168.md) · 189 words
+- [40 C.F.R. § 49.169. Permit approval criteria](49.169.md) · 275 words
+- [40 C.F.R. § 49.170. Emission offset requirement exemption](49.170.md) · 183 words
+- [40 C.F.R. § 49.171. Public participation requirements](49.171.md) · 986 words
+- [40 C.F.R. § 49.172. Final permit issuance and administrative and judicial review](49.172.md) · 940 words
+- [40 C.F.R. § 49.173. Administration and delegation of the nonattainment major NSR program in Indian country](49.173.md) · 1,333 words
+
+## Part 49. Indian Country: Air Quality Planning and Management, Subpart D. Implementation Plans for Tribes—Region I
+
+- [40 C.F.R. § 49.201. Identification of plan](49.201.md) · 521 words
+- [40 C.F.R. § 49.202. Identification of Plan](49.202.md) · 400 words
+
+## Part 49. Indian Country: Air Quality Planning and Management, Subpart E. Implementation Plans for Tribes—Region II
+
+- [40 C.F.R. § 49.471. Identification of plan](49.471.md) · 515 words
+
+## Part 49. Indian Country: Air Quality Planning and Management, Subpart K. Implementation Plans for Tribes—Region VIII
+
+- [40 C.F.R. § 49.4161. Introduction](49.4161.md) · 266 words
+- [40 C.F.R. § 49.4162. Delegation of authority of administration to the tribes](49.4162.md) · 537 words
+- [40 C.F.R. § 49.4163. General provisions](49.4163.md) · 1,441 words
+- [40 C.F.R. § 49.4164. Construction and operational control measures](49.4164.md) · 641 words
+- [40 C.F.R. § 49.4165. Control equipment requirements](49.4165.md) · 1,596 words
+- [40 C.F.R. § 49.4166. Monitoring requirements](49.4166.md) · 689 words
+- [40 C.F.R. § 49.4167. Recordkeeping requirements](49.4167.md) · 693 words
+- [40 C.F.R. § 49.4168. Notification and reporting requirements](49.4168.md) · 406 words
+- [40 C.F.R. § 49.4169. Introduction](49.4169.md) · 436 words
+- [40 C.F.R. § 49.4170. Delegation of authority of administration to the Tribe](49.4170.md) · 506 words
+- [40 C.F.R. § 49.4171. General provisions](49.4171.md) · 1,476 words
+- [40 C.F.R. § 49.4172. Emissions inventory](49.4172.md) · 251 words
+- [40 C.F.R. § 49.4173. VOC emissions control requirements for storage vessels](49.4173.md) · 1,104 words
+- [40 C.F.R. § 49.4174. VOC emissions control requirements for dehydrators](49.4174.md) · 351 words
+- [40 C.F.R. § 49.4175. VOC emissions control requirements for pneumatic pumps](49.4175.md) · 337 words
+- [40 C.F.R. § 49.4176. VOC emissions control requirements for covers and closed-vent systems](49.4176.md) · 809 words
+- [40 C.F.R. § 49.4177. VOC emissions control devices](49.4177.md) · 657 words
+- [40 C.F.R. § 49.4178. VOC emissions control requirements for fugitive emissions](49.4178.md) · 1,524 words
+- [40 C.F.R. § 49.4179. VOC emissions control requirements for tank truck loading](49.4179.md) · 85 words
+- [40 C.F.R. § 49.4180. VOC emissions control requirements for pneumatic controllers](49.4180.md) · 136 words
+- [40 C.F.R. § 49.4181. Other combustion devices](49.4181.md) · 76 words
+- [40 C.F.R. § 49.4182. Monitoring and testing requirements](49.4182.md) · 955 words
+- [40 C.F.R. § 49.4183. Recordkeeping requirements](49.4183.md) · 909 words
+- [40 C.F.R. § 49.4184. Notification and reporting requirements](49.4184.md) · 935 words
+- [40 C.F.R. § 49.4200. Identification of plan](49.4200.md) · 361 words
+
+## Part 49. Indian Country: Air Quality Planning and Management, Subpart L. Implementation Plans for Tribes—Region IX
+
+- [40 C.F.R. § 49.5511. Identification of plan](49.5511.md) · 821 words
+- [40 C.F.R. § 49.5512. Federal Implementation Plan Provisions for Four Corners Power Plant, Navajo Nation](49.5512.md) · 5,662 words
+- [40 C.F.R. § 49.5514. EPA-approved Tribal rules and plans](49.5514.md) · 170 words
+- [40 C.F.R. § 49.5515. Federal implementation plan for Tri-Cities landfill, Salt River Pima-Maricopa Indian Community](49.5515.md) · 1,607 words
+
+## Part 49. Indian Country: Air Quality Planning and Management, Subpart M. Implementation Plans for Tribes—Region X
+
+- [40 C.F.R. § 49.9861. Identification of plan](49.9861.md) · 49 words
+- [40 C.F.R. § 49.9862. Approval status](49.9862.md) · 22 words
+- [40 C.F.R. § 49.9865. Classification of regions for episode plans](49.9865.md) · 64 words
+- [40 C.F.R. § 49.9866. Contents of implementation plan](49.9866.md) · 126 words
+- [40 C.F.R. § 49.9868. Permits to construct](49.9868.md) · 23 words
+- [40 C.F.R. § 49.9869. Permits to operate](49.9869.md) · 22 words
+- [40 C.F.R. § 49.9870. Federally-promulgated regulations and Federal implementation plans](49.9870.md) · 127 words
+- [40 C.F.R. § 49.9891. Identification of plan](49.9891.md) · 41 words
+- [40 C.F.R. § 49.9892. Approval status](49.9892.md) · 17 words
+- [40 C.F.R. § 49.9895. Classification of regions for episode plans](49.9895.md) · 59 words
+- [40 C.F.R. § 49.9896. Contents of implementation plan](49.9896.md) · 121 words
+- [40 C.F.R. § 49.9898. Permits to construct](49.9898.md) · 23 words
+- [40 C.F.R. § 49.9899. Permits to operate](49.9899.md) · 22 words
+- [40 C.F.R. § 49.9900. Federally-promulgated regulations and Federal implementation plans](49.9900.md) · 122 words
+- [40 C.F.R. § 49.9921. Identification of plan](49.9921.md) · 44 words
+- [40 C.F.R. § 49.9922. Approval status](49.9922.md) · 18 words
+- [40 C.F.R. § 49.9925. Classification of regions for episode plans](49.9925.md) · 60 words
+- [40 C.F.R. § 49.9926. Contents of implementation plan](49.9926.md) · 122 words
+- [40 C.F.R. § 49.9928. Permits to construct](49.9928.md) · 23 words
+- [40 C.F.R. § 49.9929. Permits to operate](49.9929.md) · 22 words
+- [40 C.F.R. § 49.9930. Federally-promulgated regulations and Federal implementation plans](49.9930.md) · 158 words
+- [40 C.F.R. § 49.9951. Identification of plan](49.9951.md) · 41 words
+- [40 C.F.R. § 49.9952. Approval status](49.9952.md) · 17 words
+- [40 C.F.R. § 49.9955. Classification of regions for episode plans](49.9955.md) · 59 words
+- [40 C.F.R. § 49.9956. Contents of implementation plan](49.9956.md) · 142 words
+- [40 C.F.R. § 49.9958. Permits to construct](49.9958.md) · 23 words
+- [40 C.F.R. § 49.9959. Permits to operate](49.9959.md) · 22 words
+- [40 C.F.R. § 49.9960. Federally-promulgated regulations and Federal implementation plans](49.9960.md) · 182 words
+- [40 C.F.R. § 49.9981. Identification of plan](49.9981.md) · 56 words
+- [40 C.F.R. § 49.9982. Approval status](49.9982.md) · 28 words
+- [40 C.F.R. § 49.9985. Classification of regions for episode plans](49.9985.md) · 70 words
+- [40 C.F.R. § 49.9986. Contents of implementation plan](49.9986.md) · 132 words
+- [40 C.F.R. § 49.9988. Permits to construct](49.9988.md) · 23 words
+- [40 C.F.R. § 49.9989. Permits to operate](49.9989.md) · 22 words
+- [40 C.F.R. § 49.9990. Federally-promulgated regulations and Federal implementation plans](49.9990.md) · 133 words
+- [40 C.F.R. § 49.10011. Identification of plan](49.10011.md) · 40 words
+- [40 C.F.R. § 49.10012. Approval status](49.10012.md) · 20 words
+- [40 C.F.R. § 49.10015. Classification of regions for episode plans](49.10015.md) · 62 words
+- [40 C.F.R. § 49.10016. Contents of implementation plan](49.10016.md) · 124 words
+- [40 C.F.R. § 49.10018. Permits to construct](49.10018.md) · 23 words
+- [40 C.F.R. § 49.10019. Permits to operate](49.10019.md) · 22 words
+- [40 C.F.R. § 49.10020. Federally-promulgated regulations and Federal implementation plans](49.10020.md) · 125 words
+- [40 C.F.R. § 49.10041. Identification of plan](49.10041.md) · 48 words
+- [40 C.F.R. § 49.10042. Approval status](49.10042.md) · 24 words
+- [40 C.F.R. § 49.10045. Classification of regions for episode plans](49.10045.md) · 66 words
+- [40 C.F.R. § 49.10046. Contents of implementation plan](49.10046.md) · 128 words
+- [40 C.F.R. § 49.10048. Permits to construct](49.10048.md) · 23 words
+- [40 C.F.R. § 49.10049. Permits to operate](49.10049.md) · 22 words
+- [40 C.F.R. § 49.10050. Federally-promulgated regulations and Federal implementation plans](49.10050.md) · 129 words
+- [40 C.F.R. § 49.10101. Identification of plan](49.10101.md) · 50 words
+- [40 C.F.R. § 49.10102. Approval status](49.10102.md) · 25 words
+- [40 C.F.R. § 49.10105. Classification of regions for episode plans](49.10105.md) · 67 words
+- [40 C.F.R. § 49.10106. Contents of implementation plan](49.10106.md) · 129 words
+- [40 C.F.R. § 49.10108. Permits to construct](49.10108.md) · 23 words
+- [40 C.F.R. § 49.10109. Permits to operate](49.10109.md) · 22 words
+- [40 C.F.R. § 49.10110. Federally-promulgated regulations and Federal implementation plans](49.10110.md) · 130 words
+- [40 C.F.R. § 49.10131. Identification of plan](49.10131.md) · 44 words
+- [40 C.F.R. § 49.10132. Approval status](49.10132.md) · 18 words
+- [40 C.F.R. § 49.10135. Classification of regions for episode plans](49.10135.md) · 60 words
+- [40 C.F.R. § 49.10136. Contents of implementation plan](49.10136.md) · 122 words
+- [40 C.F.R. § 49.10138. Permits to construct](49.10138.md) · 23 words
+- [40 C.F.R. § 49.10139. Permits to operate](49.10139.md) · 22 words
+- [40 C.F.R. § 49.10140. Federally-promulgated regulations and Federal implementation plans](49.10140.md) · 123 words
+- [40 C.F.R. § 49.10161. Identification of plan](49.10161.md) · 42 words
+- [40 C.F.R. § 49.10162. Approval status](49.10162.md) · 21 words
+- [40 C.F.R. § 49.10165. Classification of regions for episode plans](49.10165.md) · 63 words
+- [40 C.F.R. § 49.10166. Contents of implementation plan](49.10166.md) · 125 words
+- [40 C.F.R. § 49.10168. Permits to construct](49.10168.md) · 23 words
+- [40 C.F.R. § 49.10169. Permits to operate](49.10169.md) · 22 words
+- [40 C.F.R. § 49.10170. Federally-promulgated regulations and Federal implementation plans](49.10170.md) · 126 words
+- [40 C.F.R. § 49.10191. Identification of plan](49.10191.md) · 38 words
+- [40 C.F.R. § 49.10192. Approval status](49.10192.md) · 17 words
+- [40 C.F.R. § 49.10195. Classification of regions for episode plans](49.10195.md) · 59 words
+- [40 C.F.R. § 49.10196. Contents of implementation plan](49.10196.md) · 121 words
+- [40 C.F.R. § 49.10198. Permits to construct](49.10198.md) · 79 words
+- [40 C.F.R. § 49.10199. Permits to operate](49.10199.md) · 22 words
+- [40 C.F.R. § 49.10200. Federally-promulgated regulations and Federal implementation plans](49.10200.md) · 122 words
+- [40 C.F.R. § 49.10221. Identification of plan](49.10221.md) · 42 words
+- [40 C.F.R. § 49.10222. Approval status](49.10222.md) · 21 words
+- [40 C.F.R. § 49.10225. Classification of regions for episode plans](49.10225.md) · 63 words
+- [40 C.F.R. § 49.10226. Contents of implementation plan](49.10226.md) · 125 words
+- [40 C.F.R. § 49.10228. Permits to construct](49.10228.md) · 23 words
+- [40 C.F.R. § 49.10229. Permits to operate](49.10229.md) · 22 words
+- [40 C.F.R. § 49.10230. Federally-promulgated regulations and Federal implementation plans](49.10230.md) · 126 words
+- [40 C.F.R. § 49.10251. Identification of plan](49.10251.md) · 44 words
+- [40 C.F.R. § 49.10252. Approval status](49.10252.md) · 22 words
+- [40 C.F.R. § 49.10255. Classification of regions for episode plans](49.10255.md) · 64 words
+- [40 C.F.R. § 49.10256. Contents of implementation plan](49.10256.md) · 126 words
+- [40 C.F.R. § 49.10258. Permits to construct](49.10258.md) · 23 words
+- [40 C.F.R. § 49.10259. Permits to operate](49.10259.md) · 22 words
+- [40 C.F.R. § 49.10260. Federally-promulgated regulations and Federal implementation plans](49.10260.md) · 127 words
+- [40 C.F.R. § 49.10281. Identification of plan](49.10281.md) · 40 words
+- [40 C.F.R. § 49.10282. Approval status](49.10282.md) · 18 words
+- [40 C.F.R. § 49.10285. Classification of regions for episode plans](49.10285.md) · 60 words
+- [40 C.F.R. § 49.10286. Contents of implementation plan](49.10286.md) · 122 words
+- [40 C.F.R. § 49.10288. Permits to construct](49.10288.md) · 23 words
+- [40 C.F.R. § 49.10289. Permits to operate](49.10289.md) · 22 words
+- [40 C.F.R. § 49.10290. Federally-promulgated regulations and Federal implementation plans](49.10290.md) · 123 words
+- [40 C.F.R. § 49.10311. Identification of plan](49.10311.md) · 37 words
+- [40 C.F.R. § 49.10312. Approval status](49.10312.md) · 17 words
+- [40 C.F.R. § 49.10315. Classification of regions for episode plans](49.10315.md) · 59 words
+- [40 C.F.R. § 49.10316. Contents of implementation plan](49.10316.md) · 121 words
+- [40 C.F.R. § 49.10318. Permits to construct](49.10318.md) · 23 words
+- [40 C.F.R. § 49.10319. Permits to operate](49.10319.md) · 22 words
+- [40 C.F.R. § 49.10320. Federally-promulgated regulations and Federal implementation plans](49.10320.md) · 122 words
+- [40 C.F.R. § 49.10341. Identification of plan](49.10341.md) · 39 words
+- [40 C.F.R. § 49.10342. Approval status](49.10342.md) · 18 words
+- [40 C.F.R. § 49.10345. Classification of regions for episode plans](49.10345.md) · 60 words
+- [40 C.F.R. § 49.10346. Contents of implementation plan](49.10346.md) · 122 words
+- [40 C.F.R. § 49.10348. Permits to construct](49.10348.md) · 23 words
+- [40 C.F.R. § 49.10349. Permits to operate](49.10349.md) · 22 words
+- [40 C.F.R. § 49.10350. Federally-promulgated regulations and Federal implementation plans](49.10350.md) · 123 words
+- [40 C.F.R. § 49.10371. Identification of plan](49.10371.md) · 38 words
+- [40 C.F.R. § 49.10372. Approval status](49.10372.md) · 17 words
+- [40 C.F.R. § 49.10375. Classification of regions for episode plans](49.10375.md) · 59 words
+- [40 C.F.R. § 49.10376. Contents of implementation plan](49.10376.md) · 121 words
+- [40 C.F.R. § 49.10378. Permits to construct](49.10378.md) · 23 words
+- [40 C.F.R. § 49.10379. Permits to operate](49.10379.md) · 22 words
+- [40 C.F.R. § 49.10380. Federally-promulgated regulations and Federal implementation plans](49.10380.md) · 122 words
+- [40 C.F.R. § 49.10401. Identification of plan](49.10401.md) · 47 words
+- [40 C.F.R. § 49.10402. Approval status](49.10402.md) · 18 words
+- [40 C.F.R. § 49.10405. Classification of regions for episode plans](49.10405.md) · 60 words
+- [40 C.F.R. § 49.10406. Contents of implementation plan](49.10406.md) · 170 words
+- [40 C.F.R. § 49.10408. Permits to construct](49.10408.md) · 23 words
+- [40 C.F.R. § 49.10409. Permits to operate](49.10409.md) · 22 words
+- [40 C.F.R. § 49.10410. Federally-promulgated regulations and Federal implementation plans](49.10410.md) · 210 words
+- [40 C.F.R. § 49.10411. Permits for general open burning, agricultural burning, and forestry and silvicultural burning](49.10411.md) · 73 words
+- [40 C.F.R. § 49.10431. Identification of plan](49.10431.md) · 38 words
+- [40 C.F.R. § 49.10432. Approval status](49.10432.md) · 17 words
+- [40 C.F.R. § 49.10435. Classification of regions for episode plans](49.10435.md) · 59 words
+- [40 C.F.R. § 49.10436. Contents of implementation plan](49.10436.md) · 121 words
+- [40 C.F.R. § 49.10438. Permits to construct](49.10438.md) · 23 words
+- [40 C.F.R. § 49.10439. Permits to operate](49.10439.md) · 22 words
+- [40 C.F.R. § 49.10440. Federally-promulgated regulations and Federal implementation plans](49.10440.md) · 122 words
+- [40 C.F.R. § 49.10461. Identification of plan](49.10461.md) · 42 words
+- [40 C.F.R. § 49.10462. Approval status](49.10462.md) · 21 words
+- [40 C.F.R. § 49.10465. Classification of regions for episode plans](49.10465.md) · 63 words
+- [40 C.F.R. § 49.10466. Contents of implementation plan](49.10466.md) · 125 words
+- [40 C.F.R. § 49.10468. Permits to construct](49.10468.md) · 23 words
+- [40 C.F.R. § 49.10469. Permits to operate](49.10469.md) · 22 words
+- [40 C.F.R. § 49.10470. Federally-promulgated regulations and Federal implementation plans](49.10470.md) · 126 words
+- [40 C.F.R. § 49.10491. Identification of plan](49.10491.md) · 40 words
+- [40 C.F.R. § 49.10492. Approval status](49.10492.md) · 18 words
+- [40 C.F.R. § 49.10495. Classification of regions for episode plans](49.10495.md) · 60 words
+- [40 C.F.R. § 49.10496. Contents of implementation plan](49.10496.md) · 122 words
+- [40 C.F.R. § 49.10498. Permits to construct](49.10498.md) · 23 words
+- [40 C.F.R. § 49.10499. Permits to operate](49.10499.md) · 22 words
+- [40 C.F.R. § 49.10500. Federally-promulgated regulations and Federal implementation plans](49.10500.md) · 123 words
+- [40 C.F.R. § 49.10521. Identification of plan](49.10521.md) · 69 words
+- [40 C.F.R. § 49.10522. Approval status](49.10522.md) · 24 words
+- [40 C.F.R. § 49.10525. Classification of regions for episode plans](49.10525.md) · 66 words
+- [40 C.F.R. § 49.10526. Contents of implementation plan](49.10526.md) · 128 words
+- [40 C.F.R. § 49.10528. Permits to construct](49.10528.md) · 23 words
+- [40 C.F.R. § 49.10529. Permits to operate](49.10529.md) · 22 words
+- [40 C.F.R. § 49.10530. Federally-promulgated regulations and Federal implementation plans](49.10530.md) · 128 words
+- [40 C.F.R. § 49.10551. Identification of plan](49.10551.md) · 37 words
+- [40 C.F.R. § 49.10552. Approval status](49.10552.md) · 17 words
+- [40 C.F.R. § 49.10555. Classification of regions for episode plans](49.10555.md) · 59 words
+- [40 C.F.R. § 49.10556. Contents of implementation plan](49.10556.md) · 121 words
+- [40 C.F.R. § 49.10558. Permits to construct](49.10558.md) · 23 words
+- [40 C.F.R. § 49.10559. Permits to operate](49.10559.md) · 22 words
+- [40 C.F.R. § 49.10560. Federally-promulgated regulations and Federal implementation plans](49.10560.md) · 122 words
+- [40 C.F.R. § 49.10581. Identification of plan](49.10581.md) · 37 words
+- [40 C.F.R. § 49.10582. Approval status](49.10582.md) · 17 words
+- [40 C.F.R. § 49.10585. Classification of regions for episode plans](49.10585.md) · 59 words
+- [40 C.F.R. § 49.10586. Contents of implementation plan](49.10586.md) · 121 words
+- [40 C.F.R. § 49.10588. Permits to construct](49.10588.md) · 23 words
+- [40 C.F.R. § 49.10589. Permits to operate](49.10589.md) · 22 words
+- [40 C.F.R. § 49.10590. Federally-promulgated regulations and Federal implementation plans](49.10590.md) · 157 words
+- [40 C.F.R. § 49.10641. Identification of plan](49.10641.md) · 41 words
+- [40 C.F.R. § 49.10642. Approval status](49.10642.md) · 20 words
+- [40 C.F.R. § 49.10645. Classification of regions for episode plans](49.10645.md) · 62 words
+- [40 C.F.R. § 49.10646. Contents of implementation plan](49.10646.md) · 124 words
+- [40 C.F.R. § 49.10648. Permits to construct](49.10648.md) · 23 words
+- [40 C.F.R. § 49.10649. Permits to operate](49.10649.md) · 22 words
+- [40 C.F.R. § 49.10650. Federally-promulgated regulations and Federal implementation plans](49.10650.md) · 125 words
+- [40 C.F.R. § 49.10671. Identification of plan](49.10671.md) · 46 words
+- [40 C.F.R. § 49.10672. Approval status](49.10672.md) · 19 words
+- [40 C.F.R. § 49.10675. Classification of regions for episode plans](49.10675.md) · 61 words
+- [40 C.F.R. § 49.10676. Contents of implementation plan](49.10676.md) · 123 words
+- [40 C.F.R. § 49.10678. Permits to construct](49.10678.md) · 23 words
+- [40 C.F.R. § 49.10679. Permits to operate](49.10679.md) · 22 words
+- [40 C.F.R. § 49.10680. Federally-promulgated regulations and Federal implementation plans](49.10680.md) · 124 words
+- [40 C.F.R. § 49.10701. Identification of plan](49.10701.md) · 45 words
+- [40 C.F.R. § 49.10702. Approval status](49.10702.md) · 19 words
+- [40 C.F.R. § 49.10705. Classification of regions for episode plans](49.10705.md) · 61 words
+- [40 C.F.R. § 49.10706. Contents of implementation plan](49.10706.md) · 146 words
+- [40 C.F.R. § 49.10708. Permits to construct](49.10708.md) · 23 words
+- [40 C.F.R. § 49.10709. Permits to operate](49.10709.md) · 22 words
+- [40 C.F.R. § 49.10710. Federally-promulgated regulations and Federal implementation plans](49.10710.md) · 147 words
+- [40 C.F.R. § 49.10711. Federal Implementation Plan for the Astaris-Idaho LLC Facility (formerly owned by FMC Corporation) in the Fort Hall PM-10 Nonattainment Area](49.10711.md) · 15,958 words
+- [40 C.F.R. § 49.10731. Identification of plan](49.10731.md) · 41 words
+- [40 C.F.R. § 49.10732. Approval status](49.10732.md) · 17 words
+- [40 C.F.R. § 49.10735. Classification of regions for episode plans](49.10735.md) · 59 words
+- [40 C.F.R. § 49.10736. Contents of implementation plan](49.10736.md) · 121 words
+- [40 C.F.R. § 49.10738. Permits to construct](49.10738.md) · 23 words
+- [40 C.F.R. § 49.10739. Permits to operate](49.10739.md) · 22 words
+- [40 C.F.R. § 49.10740. Federally-promulgated regulations and Federal implementation plans](49.10740.md) · 122 words
+- [40 C.F.R. § 49.10761. Identification of plan](49.10761.md) · 38 words
+- [40 C.F.R. § 49.10762. Approval status](49.10762.md) · 17 words
+- [40 C.F.R. § 49.10765. Classification of regions for episode plans](49.10765.md) · 59 words
+- [40 C.F.R. § 49.10766. Contents of implementation plan](49.10766.md) · 121 words
+- [40 C.F.R. § 49.10768. Permits to construct](49.10768.md) · 23 words
+- [40 C.F.R. § 49.10769. Permits to operate](49.10769.md) · 22 words
+- [40 C.F.R. § 49.10770. Federally-promulgated regulations and Federal implementation plans](49.10770.md) · 122 words
+- [40 C.F.R. § 49.10821. Identification of plan](49.10821.md) · 37 words
+- [40 C.F.R. § 49.10822. Approval status](49.10822.md) · 17 words
+- [40 C.F.R. § 49.10825. Classification of regions for episode plans](49.10825.md) · 59 words
+- [40 C.F.R. § 49.10826. Contents of implementation plan](49.10826.md) · 121 words
+- [40 C.F.R. § 49.10828. Permits to construct](49.10828.md) · 23 words
+- [40 C.F.R. § 49.10829. Permits to operate](49.10829.md) · 22 words
+- [40 C.F.R. § 49.10830. Federally-promulgated regulations and Federal implementation plans](49.10830.md) · 122 words
+- [40 C.F.R. § 49.10851. Identification of plan](49.10851.md) · 39 words
+- [40 C.F.R. § 49.10852. Approval status](49.10852.md) · 18 words
+- [40 C.F.R. § 49.10855. Classification of regions for episode plans](49.10855.md) · 60 words
+- [40 C.F.R. § 49.10856. Contents of implementation plan](49.10856.md) · 122 words
+- [40 C.F.R. § 49.10858. Permits to construct](49.10858.md) · 23 words
+- [40 C.F.R. § 49.10859. Permits to operate](49.10859.md) · 22 words
+- [40 C.F.R. § 49.10860. Federally-promulgated regulations and Federal implementation plans](49.10860.md) · 123 words
+- [40 C.F.R. § 49.10881. Identification of plan](49.10881.md) · 40 words
+- [40 C.F.R. § 49.10882. Approval status](49.10882.md) · 20 words
+- [40 C.F.R. § 49.10885. Classification of regions for episode plans](49.10885.md) · 62 words
+- [40 C.F.R. § 49.10886. Contents of implementation plan](49.10886.md) · 124 words
+- [40 C.F.R. § 49.10888. Permits to construct](49.10888.md) · 23 words
+- [40 C.F.R. § 49.10889. Permits to operate](49.10889.md) · 22 words
+- [40 C.F.R. § 49.10890. Federally-promulgated regulations and Federal implementation plans](49.10890.md) · 125 words
+- [40 C.F.R. § 49.10921. Identification of plan](49.10921.md) · 44 words
+- [40 C.F.R. § 49.10922. Approval status](49.10922.md) · 18 words
+- [40 C.F.R. § 49.10925. Classification of regions for episode plans](49.10925.md) · 60 words
+- [40 C.F.R. § 49.10926. Contents of implementation plan](49.10926.md) · 122 words
+- [40 C.F.R. § 49.10928. Permits to construct](49.10928.md) · 23 words
+- [40 C.F.R. § 49.10929. Permits to operate](49.10929.md) · 22 words
+- [40 C.F.R. § 49.10930. Federally-promulgated regulations and Federal implementation plans](49.10930.md) · 123 words
+- [40 C.F.R. § 49.10951. Identification of plan](49.10951.md) · 37 words
+- [40 C.F.R. § 49.10952. Approval status](49.10952.md) · 18 words
+- [40 C.F.R. § 49.10955. Classification of regions for episode plans](49.10955.md) · 59 words
+- [40 C.F.R. § 49.10956. Contents of implementation plan](49.10956.md) · 158 words
+- [40 C.F.R. § 49.10957. EPA-approved Tribal rules and plans](49.10957.md) · 954 words
+- [40 C.F.R. § 49.10958. Permits to construct](49.10958.md) · 23 words
+- [40 C.F.R. § 49.10959. Permits to operate](49.10959.md) · 22 words
+- [40 C.F.R. § 49.10960. Federally-promulgated regulations and Federal implementation plans](49.10960.md) · 116 words
+- [40 C.F.R. § 49.10981. Identification of plan](49.10981.md) · 37 words
+- [40 C.F.R. § 49.10982. Approval status](49.10982.md) · 17 words
+- [40 C.F.R. § 49.10985. Classification of regions for episode plans](49.10985.md) · 59 words
+- [40 C.F.R. § 49.10986. Contents of implementation plan](49.10986.md) · 121 words
+- [40 C.F.R. § 49.10988. Permits to construct](49.10988.md) · 23 words
+- [40 C.F.R. § 49.10989. Permits to operate](49.10989.md) · 22 words
+- [40 C.F.R. § 49.10990. Federally-promulgated regulations and Federal implementation plans](49.10990.md) · 122 words
+- [40 C.F.R. § 49.11011. Identification of plan](49.11011.md) · 41 words
+- [40 C.F.R. § 49.11012. Approval status](49.11012.md) · 17 words
+- [40 C.F.R. § 49.11015. Classification of regions for episode plans](49.11015.md) · 59 words
+- [40 C.F.R. § 49.11016. Contents of implementation plan](49.11016.md) · 148 words
+- [40 C.F.R. § 49.11018. Permits to construct](49.11018.md) · 23 words
+- [40 C.F.R. § 49.11019. Permits to operate](49.11019.md) · 22 words
+- [40 C.F.R. § 49.11020. Federally-promulgated regulations and Federal implementation plans](49.11020.md) · 192 words
+- [40 C.F.R. § 49.11021. Permits for general open burning, agricultural burning, and forestry and silvicultural burning](49.11021.md) · 73 words
+- [40 C.F.R. § 49.11041. Identification of plan](49.11041.md) · 44 words
+- [40 C.F.R. § 49.11042. Approval status](49.11042.md) · 22 words
+- [40 C.F.R. § 49.11045. Classification of regions for episode plans](49.11045.md) · 64 words
+- [40 C.F.R. § 49.11046. Contents of implementation plan](49.11046.md) · 126 words
+- [40 C.F.R. § 49.11048. Permits to construct](49.11048.md) · 23 words
+- [40 C.F.R. § 49.11049. Permits to operate](49.11049.md) · 22 words
+- [40 C.F.R. § 49.11050. Federally-promulgated regulations and Federal implementation plans](49.11050.md) · 127 words
+- [40 C.F.R. § 49.11071. Identification of plan](49.11071.md) · 43 words
+- [40 C.F.R. § 49.11072. Approval status](49.11072.md) · 18 words
+- [40 C.F.R. § 49.11075. Classification of regions for episode plans](49.11075.md) · 60 words
+- [40 C.F.R. § 49.11076. Contents of implementation plan](49.11076.md) · 122 words
+- [40 C.F.R. § 49.11078. Permits to construct](49.11078.md) · 23 words
+- [40 C.F.R. § 49.11079. Permits to operate](49.11079.md) · 22 words
+- [40 C.F.R. § 49.11080. Federally-promulgated regulations and Federal implementation plans](49.11080.md) · 123 words
+- [40 C.F.R. § 49.11101. Identification of plan](49.11101.md) · 43 words
+- [40 C.F.R. § 49.11102. Approval status](49.11102.md) · 17 words
+- [40 C.F.R. § 49.11105. Classification of regions for episode plans](49.11105.md) · 59 words
+- [40 C.F.R. § 49.11106. Contents of implementation plan](49.11106.md) · 121 words
+- [40 C.F.R. § 49.11108. Permits to construct](49.11108.md) · 23 words
+- [40 C.F.R. § 49.11109. Permits to operate](49.11109.md) · 22 words
+- [40 C.F.R. § 49.11110. Federally-promulgated regulations and Federal implementation plans](49.11110.md) · 122 words

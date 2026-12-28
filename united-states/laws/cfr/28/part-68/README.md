@@ -1,0 +1,64 @@
+# 28 C.F.R. Part 68. Rules of Practice and Procedure for Immigration-Related Administrative Hearings Before Ocaho Administrative Law Judges
+
+[Title 28. Judicial Administration](../README.md). Code id: `us/cfr/28`. 58 sections, 20,343 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 68. Rules of Practice and Procedure for Immigration-Related Administrative Hearings Before Ocaho Administrative Law Judges
+
+- [28 C.F.R. § 68.1. Scope of rules](68.1.md) · 178 words
+- [28 C.F.R. § 68.2. Definitions](68.2.md) · 1,795 words
+- [28 C.F.R. § 68.3. Service of complaints, notices, written orders, and decisions](68.3.md) · 265 words
+- [28 C.F.R. § 68.4. Complaints regarding unfair immigration-related employment practices](68.4.md) · 184 words
+- [28 C.F.R. § 68.5. Notice of date, time, and place of hearing](68.5.md) · 141 words
+- [28 C.F.R. § 68.6. Filing and service of documents](68.6.md) · 891 words
+- [28 C.F.R. § 68.7. Form of pleadings](68.7.md) · 547 words
+- [28 C.F.R. § 68.8. Time computations](68.8.md) · 261 words
+- [28 C.F.R. § 68.9. Responsive pleadings—answer](68.9.md) · 418 words
+- [28 C.F.R. § 68.10. Motion to dismiss for failure to state a claim upon which relief can be granted](68.10.md) · 165 words
+- [28 C.F.R. § 68.11. Motions and requests](68.11.md) · 288 words
+- [28 C.F.R. § 68.12. Prehearing statements](68.12.md) · 179 words
+- [28 C.F.R. § 68.13. Conferences](68.13.md) · 526 words
+- [28 C.F.R. § 68.14. Consent findings or dismissal](68.14.md) · 295 words
+- [28 C.F.R. § 68.15. Intervenor in unfair immigration-related employment cases](68.15.md) · 49 words
+- [28 C.F.R. § 68.16. Consolidation of hearings](68.16.md) · 100 words
+- [28 C.F.R. § 68.17. Amicus curiae](68.17.md) · 49 words
+- [28 C.F.R. § 68.18. Discovery—general provisions](68.18.md) · 537 words
+- [28 C.F.R. § 68.19. Written interrogatories to parties](68.19.md) · 263 words
+- [28 C.F.R. § 68.20. Production of documents, things, and inspection of land](68.20.md) · 248 words
+- [28 C.F.R. § 68.21. Admissions](68.21.md) · 257 words
+- [28 C.F.R. § 68.22. Depositions](68.22.md) · 410 words
+- [28 C.F.R. § 68.23. Motion to compel response to discovery; sanctions](68.23.md) · 580 words
+- [28 C.F.R. § 68.24. Use of depositions at hearings](68.24.md) · 605 words
+- [28 C.F.R. § 68.25. Subpoenas](68.25.md) · 644 words
+- [28 C.F.R. § 68.26. Designation of Administrative Law Judge](68.26.md) · 95 words
+- [28 C.F.R. § 68.27. Continuances](68.27.md) · 196 words
+- [28 C.F.R. § 68.28. Authority of Administrative Law Judge](68.28.md) · 272 words
+- [28 C.F.R. § 68.29. Unavailability of Administrative Law Judge](68.29.md) · 41 words
+- [28 C.F.R. § 68.30. Disqualification](68.30.md) · 263 words
+- [28 C.F.R. § 68.31. Separation of functions](68.31.md) · 52 words
+- [28 C.F.R. § 68.32. Expedition](68.32.md) · 20 words
+- [28 C.F.R. § 68.33. Participation of parties and representation](68.33.md) · 882 words
+- [28 C.F.R. § 68.34. Legal assistance](68.34.md) · 15 words
+- [28 C.F.R. § 68.35. Standards of conduct](68.35.md) · 122 words
+- [28 C.F.R. § 68.36. ](68.36.md) · 152 words
+- [28 C.F.R. § 68.37. Waiver of right to appear and failure to participate or to appear](68.37.md) · 328 words
+- [28 C.F.R. § 68.38. Motion for summary decision](68.38.md) · 350 words
+- [28 C.F.R. § 68.39. Formal hearings](68.39.md) · 295 words
+- [28 C.F.R. § 68.40. Evidence](68.40.md) · 590 words
+- [28 C.F.R. § 68.41. Official notice](68.41.md) · 62 words
+- [28 C.F.R. § 68.42. In camera and protective orders](68.42.md) · 260 words
+- [28 C.F.R. § 68.43. Exhibits](68.43.md) · 144 words
+- [28 C.F.R. § 68.44. Records in other proceedings](68.44.md) · 45 words
+- [28 C.F.R. § 68.45. Designation of parts of documents](68.45.md) · 171 words
+- [28 C.F.R. § 68.46. Authenticity](68.46.md) · 58 words
+- [28 C.F.R. § 68.47. Stipulations](68.47.md) · 69 words
+- [28 C.F.R. § 68.48. Record of hearings](68.48.md) · 164 words
+- [28 C.F.R. § 68.49. Closing the record](68.49.md) · 132 words
+- [28 C.F.R. § 68.50. Receipt of documents after hearing](68.50.md) · 96 words
+- [28 C.F.R. § 68.51. Restricted access](68.51.md) · 87 words
+- [28 C.F.R. § 68.52. Final order of the Administrative Law Judge](68.52.md) · 3,171 words
+- [28 C.F.R. § 68.53. Review of an interlocutory order of an Administrative Law Judge in cases arising under section 274A or 274C of the INA or an IMBRA case](68.53.md) · 488 words
+- [28 C.F.R. § 68.54. Administrative review of a final order of an Administrative Law Judge in cases arising under section 274A or 274C of the INA or an IMBRA case](68.54.md) · 681 words
+- [28 C.F.R. § 68.55. Referral of a case arising under section 274A, 274B, or 274C of the INA or an IMBRA case to the Attorney General for review](68.55.md) · 899 words
+- [28 C.F.R. § 68.56. Judicial review of a final agency order in cases arising under section 274A or 274C](68.56.md) · 95 words
+- [28 C.F.R. § 68.57. Judicial review of a final agency order in cases arising under section 274B](68.57.md) · 146 words
+- [28 C.F.R. § 68.58. Filing of the official record](68.58.md) · 27 words

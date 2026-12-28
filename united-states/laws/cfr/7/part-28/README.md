@@ -1,0 +1,183 @@
+# 7 C.F.R. Part 28. Cotton Classing, Testing, and Standards
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 165 sections, 18,343 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 28. Cotton Classing, Testing, and Standards, Subpart A. Requirements Under the United States Cotton Standards Act
+
+- [7 C.F.R. § 28.1. Meaning of words](28.1.md) · 24 words
+- [7 C.F.R. § 28.2. Terms defined](28.2.md) · 506 words
+- [7 C.F.R. § 28.3. Director](28.3.md) · 37 words
+- [7 C.F.R. § 28.4. Classing offices](28.4.md) · 34 words
+- [7 C.F.R. § 28.7. Area Director, Classing Office; responsibility](28.7.md) · 93 words
+- [7 C.F.R. § 28.8. Classification of cotton; determination](28.8.md) · 154 words
+- [7 C.F.R. § 28.9. Inspection; sampling; classification](28.9.md) · 73 words
+- [7 C.F.R. § 28.15. Classification and comparison; requests](28.15.md) · 238 words
+- [7 C.F.R. § 28.16. Request for return of samples](28.16.md) · 31 words
+- [7 C.F.R. § 28.17. Filing of requests for classification or comparison](28.17.md) · 61 words
+- [7 C.F.R. § 28.18. One request only for classification](28.18.md) · 97 words
+- [7 C.F.R. § 28.19. Withdrawal or rejection of classification request](28.19.md) · 62 words
+- [7 C.F.R. § 28.20. When license is required](28.20.md) · 46 words
+- [7 C.F.R. § 28.21. Eligibility and application](28.21.md) · 51 words
+- [7 C.F.R. § 28.22. Authority granted by license](28.22.md) · 70 words
+- [7 C.F.R. § 28.23. Suspension or revocation of license](28.23.md) · 360 words
+- [7 C.F.R. § 28.24. Surrender of license certificate](28.24.md) · 20 words
+- [7 C.F.R. § 28.25. Samples for Form A determination](28.25.md) · 397 words
+- [7 C.F.R. § 28.26. Samples for Form C determination](28.26.md) · 51 words
+- [7 C.F.R. § 28.27. Samples for Form D determination](28.27.md) · 57 words
+- [7 C.F.R. § 28.28. Lost or damaged samples](28.28.md) · 15 words
+- [7 C.F.R. § 28.29. Return of samples](28.29.md) · 44 words
+- [7 C.F.R. § 28.30. Samples not returned are property of Department](28.30.md) · 27 words
+- [7 C.F.R. § 28.31. Denial of service](28.31.md) · 71 words
+- [7 C.F.R. § 28.32. Misrepresentation; deceptive or fraudulent acts or practices; violations](28.32.md) · 99 words
+- [7 C.F.R. § 28.35. Method of classification](28.35.md) · 29 words
+- [7 C.F.R. § 28.36. Order of classification](28.36.md) · 61 words
+- [7 C.F.R. § 28.37. Exposing of samples for classification](28.37.md) · 46 words
+- [7 C.F.R. § 28.38. Lower class (of two samples) to determine classification](28.38.md) · 44 words
+- [7 C.F.R. § 28.40. Terms defined; cotton classification](28.40.md) · 495 words
+- [7 C.F.R. § 28.45. Scope of comparison; requests](28.45.md) · 69 words
+- [7 C.F.R. § 28.46. Method of submitting samples and types](28.46.md) · 24 words
+- [7 C.F.R. § 28.47. Statement of finding for comparisons](28.47.md) · 43 words
+- [7 C.F.R. § 28.55. Issuance of memoranda and certificates](28.55.md) · 52 words
+- [7 C.F.R. § 28.56. Form A and Form D memorandum](28.56.md) · 105 words
+- [7 C.F.R. § 28.57. Form C certificate](28.57.md) · 107 words
+- [7 C.F.R. § 28.58. New memorandum or certificate; issuance](28.58.md) · 124 words
+- [7 C.F.R. § 28.59. Lost memorandum or certificate may be replaced by duplicate](28.59.md) · 125 words
+- [7 C.F.R. § 28.60. Surrender of memoranda or certificates](28.60.md) · 77 words
+- [7 C.F.R. § 28.65. Provisions for reviews](28.65.md) · 22 words
+- [7 C.F.R. § 28.66. Review procedure](28.66.md) · 224 words
+- [7 C.F.R. § 28.68. Withdrawal of application for review](28.68.md) · 41 words
+- [7 C.F.R. § 28.105. Practical forms of cotton standards](28.105.md) · 319 words
+- [7 C.F.R. § 28.106. Universal cotton standards](28.106.md) · 46 words
+- [7 C.F.R. § 28.107. Original cotton standards and reserve sets](28.107.md) · 484 words
+- [7 C.F.R. § 28.115. Fees and costs; payment](28.115.md) · 157 words
+- [7 C.F.R. § 28.116. Amounts of fees for classification; exemption](28.116.md) · 549 words
+- [7 C.F.R. § 28.117. Fee for new memorandum or certificate](28.117.md) · 74 words
+- [7 C.F.R. § 28.118. When no fee collected for new certificate or memorandum](28.118.md) · 51 words
+- [7 C.F.R. § 28.119. Fee when request for classification is withdrawn](28.119.md) · 47 words
+- [7 C.F.R. § 28.120. Expenses to be borne by party requesting classification](28.120.md) · 57 words
+- [7 C.F.R. § 28.121. Advance deposits](28.121.md) · 42 words
+- [7 C.F.R. § 28.122. Fee for practical classing examination](28.122.md) · 56 words
+- [7 C.F.R. § 28.123. Costs of practical forms of cotton standards](28.123.md) · 159 words
+- [7 C.F.R. § 28.124. Payments; procedure](28.124.md) · 48 words
+- [7 C.F.R. § 28.125. No voiding or modifying claims for payment](28.125.md) · 42 words
+- [7 C.F.R. § 28.126. Loaning of forms and exhibits](28.126.md) · 52 words
+- [7 C.F.R. § 28.160. Cotton examiners on foreign exchanges](28.160.md) · 87 words
+- [7 C.F.R. § 28.161. Disputes involving contracts for shipment of cotton from United States](28.161.md) · 278 words
+- [7 C.F.R. § 28.162. Procedure](28.162.md) · 34 words
+- [7 C.F.R. § 28.165. OMB control numbers assigned pursuant to the Paperwork Reduction Act](28.165.md) · 131 words
+
+## Part 28. Cotton Classing, Testing, and Standards, Subpart B. Classification for Foreign-Growth Cotton
+
+- [7 C.F.R. § 28.175. Administrative and general](28.175.md) · 72 words
+- [7 C.F.R. § 28.176. Designation of official certificates, memoranda, marks, other identifications, and devices for purpose of the Agricultural Marketing Act](28.176.md) · 307 words
+- [7 C.F.R. § 28.177. Request for classification and comparison of cotton](28.177.md) · 58 words
+- [7 C.F.R. § 28.178. Submission of cotton samples](28.178.md) · 320 words
+- [7 C.F.R. § 28.179. Lost or damaged samples](28.179.md) · 45 words
+- [7 C.F.R. § 28.180. No return of samples](28.180.md) · 24 words
+- [7 C.F.R. § 28.181. Withdrawal of classification request](28.181.md) · 44 words
+- [7 C.F.R. § 28.182. Denial of service](28.182.md) · 82 words
+- [7 C.F.R. § 28.183. Methods of cotton classification and comparison](28.183.md) · 209 words
+- [7 C.F.R. § 28.184. Availability of electronic cotton classification data](28.184.md) · 59 words
+- [7 C.F.R. § 28.185. Issuance of cotton classification memoranda](28.185.md) · 133 words
+- [7 C.F.R. § 28.186. Review of cotton classification or comparison](28.186.md) · 45 words
+- [7 C.F.R. § 28.187. Surrender of memoranda](28.187.md) · 58 words
+- [7 C.F.R. § 28.188. Fee amounts](28.188.md) · 20 words
+- [7 C.F.R. § 28.189. Expenses to be borne by party requesting classification](28.189.md) · 50 words
+- [7 C.F.R. § 28.190. Advance deposits](28.190.md) · 14 words
+- [7 C.F.R. § 28.191. Payments methods](28.191.md) · 130 words
+- [7 C.F.R. § 28.192. No voiding or modifying claims for payment](28.192.md) · 42 words
+
+## Part 28. Cotton Classing, Testing, and Standards, Subpart C. Standards
+
+- [7 C.F.R. § 28.301. Measurement: humidity; temperature](28.301.md) · 43 words
+- [7 C.F.R. § 28.302. Terms of designation](28.302.md) · 104 words
+- [7 C.F.R. § 28.303. Standards for length of staple for American upland cotton](28.303.md) · 349 words
+- [7 C.F.R. § 28.304. Original representation of American Pima cotton staple lengths](28.304.md) · 101 words
+- [7 C.F.R. § 28.306. Over](28.306.md) · 41 words
+- [7 C.F.R. § 28.307. Bale of different staple lengths](28.307.md) · 46 words
+- [7 C.F.R. § 28.401. Good Middling Color](28.401.md) · 46 words
+- [7 C.F.R. § 28.402. Strict Middling Color](28.402.md) · 46 words
+- [7 C.F.R. § 28.403. Middling Color](28.403.md) · 44 words
+- [7 C.F.R. § 28.404. Strict Low Middling Color](28.404.md) · 48 words
+- [7 C.F.R. § 28.405. Low Middling Color](28.405.md) · 46 words
+- [7 C.F.R. § 28.406. Strict Good Ordinary Color](28.406.md) · 48 words
+- [7 C.F.R. § 28.407. Good Ordinary Color](28.407.md) · 46 words
+- [7 C.F.R. § 28.411. Good Middling Light Spotted Color](28.411.md) · 24 words
+- [7 C.F.R. § 28.412. Strict Middling Light Spotted Color](28.412.md) · 24 words
+- [7 C.F.R. § 28.413. Middling Light Spotted Color](28.413.md) · 21 words
+- [7 C.F.R. § 28.414. Strict Low Middling Light Spotted Color](28.414.md) · 27 words
+- [7 C.F.R. § 28.415. Low Middling Light Spotted Color](28.415.md) · 24 words
+- [7 C.F.R. § 28.416. Strict Good Ordinary Light Spotted Color](28.416.md) · 27 words
+- [7 C.F.R. § 28.421. Good Middling Spotted Color](28.421.md) · 14 words
+- [7 C.F.R. § 28.422. Strict Middling Spotted Color](28.422.md) · 48 words
+- [7 C.F.R. § 28.423. Middling Spotted Color](28.423.md) · 46 words
+- [7 C.F.R. § 28.424. Strict Low Middling Spotted Color](28.424.md) · 50 words
+- [7 C.F.R. § 28.425. Low Middling Spotted Color](28.425.md) · 48 words
+- [7 C.F.R. § 28.426. Strict Good Ordinary Spotted Color](28.426.md) · 50 words
+- [7 C.F.R. § 28.431. Strict Middling Tinged Color](28.431.md) · 13 words
+- [7 C.F.R. § 28.432. Middling Tinged Color](28.432.md) · 46 words
+- [7 C.F.R. § 28.433. Strict Low Middling Tinged Color](28.433.md) · 50 words
+- [7 C.F.R. § 28.434. Low Middling Tinged Color](28.434.md) · 48 words
+- [7 C.F.R. § 28.441. Strict Middling Yellow Stained Color](28.441.md) · 17 words
+- [7 C.F.R. § 28.442. Middling Yellow Stained Color](28.442.md) · 17 words
+- [7 C.F.R. § 28.451. Below Color Grade Cotton](28.451.md) · 105 words
+- [7 C.F.R. § 28.461. Leaf Grade 1](28.461.md) · 46 words
+- [7 C.F.R. § 28.462. Leaf Grade 2](28.462.md) · 46 words
+- [7 C.F.R. § 28.463. Leaf Grade 3](28.463.md) · 45 words
+- [7 C.F.R. § 28.464. Leaf Grade 4](28.464.md) · 47 words
+- [7 C.F.R. § 28.465. Leaf Grade 5](28.465.md) · 46 words
+- [7 C.F.R. § 28.466. Leaf Grade 6](28.466.md) · 47 words
+- [7 C.F.R. § 28.467. Leaf Grade 7](28.467.md) · 46 words
+- [7 C.F.R. § 28.471. Below Leaf Grade Cotton](28.471.md) · 53 words
+- [7 C.F.R. § 28.480. General](28.480.md) · 169 words
+- [7 C.F.R. § 28.481. Alternate title for standards](28.481.md) · 32 words
+- [7 C.F.R. § 28.482. United States Cotton Futures Act](28.482.md) · 36 words
+- [7 C.F.R. § 28.501. Color Grade No. 1](28.501.md) · 53 words
+- [7 C.F.R. § 28.502. Color Grade No. 2](28.502.md) · 53 words
+- [7 C.F.R. § 28.503. Color Grade No. 3](28.503.md) · 53 words
+- [7 C.F.R. § 28.504. Color Grade No. 4](28.504.md) · 53 words
+- [7 C.F.R. § 28.505. Color Grade No. 5](28.505.md) · 53 words
+- [7 C.F.R. § 28.506. Color Grade No. 6](28.506.md) · 53 words
+- [7 C.F.R. § 28.507. Color Grade No. 7](28.507.md) · 21 words
+- [7 C.F.R. § 28.511. Leaf Grade No. 1](28.511.md) · 53 words
+- [7 C.F.R. § 28.512. Leaf Grade No. 2](28.512.md) · 53 words
+- [7 C.F.R. § 28.513. Leaf Grade No. 3](28.513.md) · 53 words
+- [7 C.F.R. § 28.514. Leaf Grade No. 4](28.514.md) · 53 words
+- [7 C.F.R. § 28.515. Leaf Grade No. 5](28.515.md) · 53 words
+- [7 C.F.R. § 28.516. Leaf Grade No. 6](28.516.md) · 53 words
+- [7 C.F.R. § 28.517. Leaf Grade No. 7](28.517.md) · 21 words
+- [7 C.F.R. § 28.521. Application of color and leaf grade standards](28.521.md) · 62 words
+- [7 C.F.R. § 28.522. Explanatory terms](28.522.md) · 96 words
+- [7 C.F.R. § 28.525. Symbols and code numbers](28.525.md) · 879 words
+- [7 C.F.R. § 28.601. Official cotton standards for fiber fineness and maturity](28.601.md) · 42 words
+- [7 C.F.R. § 28.602. Terms of designations](28.602.md) · 57 words
+- [7 C.F.R. § 28.603. Procedures for air flow tests of micronaire reading](28.603.md) · 406 words
+
+## Part 28. Cotton Classing, Testing, and Standards, Subpart D. Cotton Classification and Market News Service for Producers
+
+- [7 C.F.R. § 28.901. Definitions](28.901.md) · 184 words
+- [7 C.F.R. § 28.902. Director](28.902.md) · 26 words
+- [7 C.F.R. § 28.903. Classification of samples](28.903.md) · 51 words
+- [7 C.F.R. § 28.904. Market news](28.904.md) · 25 words
+- [7 C.F.R. § 28.906. Sampling arrangements](28.906.md) · 79 words
+- [7 C.F.R. § 28.907. Responsibilities of licensed gins or warehouses](28.907.md) · 35 words
+- [7 C.F.R. § 28.908. Samples](28.908.md) · 503 words
+- [7 C.F.R. § 28.909. Costs](28.909.md) · 170 words
+- [7 C.F.R. § 28.910. Classification of samples and issuances of classification data](28.910.md) · 265 words
+- [7 C.F.R. § 28.911. Review classification](28.911.md) · 174 words
+- [7 C.F.R. § 28.917. Limitations of Services](28.917.md) · 47 words
+
+## Part 28. Cotton Classing, Testing, and Standards, Subpart E. Cotton Fiber and Processing Tests
+
+- [7 C.F.R. § 28.950. Terms defined](28.950.md) · 123 words
+- [7 C.F.R. § 28.951. Director](28.951.md) · 26 words
+- [7 C.F.R. § 28.952. Testing of samples](28.952.md) · 58 words
+- [7 C.F.R. § 28.953. Requirements as to samples](28.953.md) · 139 words
+- [7 C.F.R. § 28.954. Costs of submitting samples](28.954.md) · 16 words
+- [7 C.F.R. § 28.955. Disposition of samples](28.955.md) · 39 words
+- [7 C.F.R. § 28.956. Prescribed fees](28.956.md) · 2,713 words
+- [7 C.F.R. § 28.957. Special tests and fees](28.957.md) · 58 words
+- [7 C.F.R. § 28.958. Payment of fees](28.958.md) · 79 words
+- [7 C.F.R. § 28.959. Limitation of testing services](28.959.md) · 76 words
+- [7 C.F.R. § 28.960. Confidential information](28.960.md) · 46 words
+- [7 C.F.R. § 28.961. False and misleading information](28.961.md) · 40 words

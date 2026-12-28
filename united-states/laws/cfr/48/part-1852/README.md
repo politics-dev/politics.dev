@@ -1,0 +1,140 @@
+# 48 C.F.R. Part 1852. Solicitation Provisions and Contract Clauses
+
+[Title 48. Federal Acquisition Regulations System](../README.md). Code id: `us/cfr/48`. 128 sections, 52,576 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 1852. Solicitation Provisions and Contract Clauses
+
+- [48 C.F.R. § 1852.000. Scope of part](1852.000.md) · 50 words
+
+## Part 1852. Solicitation Provisions and Contract Clauses, Subpart 1852.2. Texts of Provisions and Clauses
+
+- [48 C.F.R. § 1852.203-70. Display of Inspector General Hotline Posters](1852.203-70.md) · 66 words
+- [48 C.F.R. § 1852.203-71. Requirement to inform employees of whistleblower rights](1852.203-71.md) · 75 words
+- [48 C.F.R. § 1852.204-75. Security classification requirements](1852.204-75.md) · 76 words
+- [48 C.F.R. § 1852.204-76. Security requirements for unclassified information technology resources](1852.204-76.md) · 675 words
+- [48 C.F.R. § 1852.208-81. Restrictions on Printing and Duplicating](1852.208-81.md) · 381 words
+- [48 C.F.R. § 1852.209-71. Limitation of future contracting](1852.209-71.md) · 264 words
+- [48 C.F.R. § 1852.211-70. Packaging, handling, and transportation](1852.211-70.md) · 154 words
+- [48 C.F.R. § 1852.213-70. Offeror Representations and Certifications—Other Than Commercial Products and Commercial Services](1852.213-70.md) · 3,274 words
+- [48 C.F.R. § 1852.213-71. Evaluation—Other Than Commercial Products and Commercial Services](1852.213-71.md) · 145 words
+- [48 C.F.R. § 1852.214-70. Caution to offerors furnishing descriptive literature](1852.214-70.md) · 145 words
+- [48 C.F.R. § 1852.214-71. Grouping for Aggregate Award](1852.214-71.md) · 93 words
+- [48 C.F.R. § 1852.214-72. Full quantities](1852.214-72.md) · 52 words
+- [48 C.F.R. § 1852.215-77. Preproposal/pre-bid conference](1852.215-77.md) · 426 words
+- [48 C.F.R. § 1852.215-78. Make or buy program requirements](1852.215-78.md) · 233 words
+- [48 C.F.R. § 1852.215-79. Price adjustment for “Make- or-Buy” changes](1852.215-79.md) · 57 words
+- [48 C.F.R. § 1852.215-81. Proposal page limitations](1852.215-81.md) · 276 words
+- [48 C.F.R. § 1852.215-84. Ombudsman](1852.215-84.md) · 218 words
+- [48 C.F.R. § 1852.215-85. Proposal Adequacy Checklist](1852.215-85.md) · 2,036 words
+- [48 C.F.R. § 1852.216-72. Award term](1852.216-72.md) · 761 words
+- [48 C.F.R. § 1852.216-73. Estimated cost and cost sharing](1852.216-73.md) · 204 words
+- [48 C.F.R. § 1852.216-74. Estimated cost and fixed fee](1852.216-74.md) · 42 words
+- [48 C.F.R. § 1852.216-75. Payment of fixed fee](1852.216-75.md) · 40 words
+- [48 C.F.R. § 1852.216-76. Award fee for service contracts](1852.216-76.md) · 549 words
+- [48 C.F.R. § 1852.216-77. Award fee for end item contracts](1852.216-77.md) · 775 words
+- [48 C.F.R. § 1852.216-78. Firm fixed price](1852.216-78.md) · 30 words
+- [48 C.F.R. § 1852.216-80. Task ordering procedure](1852.216-80.md) · 600 words
+- [48 C.F.R. § 1852.216-81. Estimated cost](1852.216-81.md) · 44 words
+- [48 C.F.R. § 1852.216-83. Fixed price incentive](1852.216-83.md) · 78 words
+- [48 C.F.R. § 1852.216-84. Estimated cost and incentive fee](1852.216-84.md) · 89 words
+- [48 C.F.R. § 1852.216-85. Estimated cost and award fee](1852.216-85.md) · 120 words
+- [48 C.F.R. § 1852.216-88. Performance incentive](1852.216-88.md) · 561 words
+- [48 C.F.R. § 1852.216-89. Assignment and release forms](1852.216-89.md) · 90 words
+- [48 C.F.R. § 1852.216-90. Allowability of legal costs incurred in connection with a whistleblower proceeding](1852.216-90.md) · 133 words
+- [48 C.F.R. § 1852.217-71. Phased acquisition using down-selection procedures](1852.217-71.md) · 448 words
+- [48 C.F.R. § 1852.217-72. Phased acquisition using progressive competition down-selection procedures](1852.217-72.md) · 547 words
+- [48 C.F.R. § 1852.219-11. Special 8(a) contract conditions](1852.219-11.md) · 270 words
+- [48 C.F.R. § 1852.219-18. Notification of competition limited to eligible 8(a) concerns](1852.219-18.md) · 279 words
+- [48 C.F.R. § 1852.219-73. Small business subcontracting plan](1852.219-73.md) · 67 words
+- [48 C.F.R. § 1852.219-75. Individual Subcontracting Reports](1852.219-75.md) · 50 words
+- [48 C.F.R. § 1852.219-77. NASA Mentor-Protégé Program](1852.219-77.md) · 249 words
+- [48 C.F.R. § 1852.219-79. Mentor requirements and evaluation](1852.219-79.md) · 601 words
+- [48 C.F.R. § 1852.219-80. Limitation on subcontracting—SBIR Phase I program](1852.219-80.md) · 59 words
+- [48 C.F.R. § 1852.219-81. Limitation on subcontracting—SBIR Phase II program](1852.219-81.md) · 93 words
+- [48 C.F.R. § 1852.219-82. Limitation on subcontracting—STTR program](1852.219-82.md) · 96 words
+- [48 C.F.R. § 1852.219-83. Limitation of the principal investigator—SBIR program](1852.219-83.md) · 106 words
+- [48 C.F.R. § 1852.219-84. Limitation of the principal investigator—STTR program](1852.219-84.md) · 153 words
+- [48 C.F.R. § 1852.219-85. Conditions for final payment—SBIR and STTR contracts](1852.219-85.md) · 321 words
+- [48 C.F.R. § 1852.223-70. Safety and Health Measures and Mishap Reporting](1852.223-70.md) · 624 words
+- [48 C.F.R. § 1852.223-71. Authorization for Radio Frequency Use](1852.223-71.md) · 136 words
+- [48 C.F.R. § 1852.223-72. Safety and health (short form)](1852.223-72.md) · 146 words
+- [48 C.F.R. § 1852.223-73. Safety and health plan](1852.223-73.md) · 196 words
+- [48 C.F.R. § 1852.223-74. Drug- and Alcohol-Free Workforce](1852.223-74.md) · 959 words
+- [48 C.F.R. § 1852.223-75. Major breach of safety or security](1852.223-75.md) · 717 words
+- [48 C.F.R. § 1852.223-76. Federal Automotive Statistical Tool Reporting](1852.223-76.md) · 72 words
+- [48 C.F.R. § 1852.225-8. Duty-free entry of space articles (FEB 2000)](1852.225-8.md) · 38 words
+- [48 C.F.R. § 1852.225-70. Export Licenses](1852.225-70.md) · 263 words
+- [48 C.F.R. § 1852.227-11. Patent Rights—Ownership by the Contractor (APR 2015)](1852.227-11.md) · 492 words
+- [48 C.F.R. § 1852.227-14. Rights In Data—General (APR 2015)](1852.227-14.md) · 585 words
+- [48 C.F.R. § 1852.227-19. Commercial computer software—Restricted rights (JUL 1997)](1852.227-19.md) · 177 words
+- [48 C.F.R. § 1852.227-70. New Technology—Other than a Small Business Firm or Nonprofit Organization](1852.227-70.md) · 3,037 words
+- [48 C.F.R. § 1852.227-71. Requests for Waiver of Rights to Inventions](1852.227-71.md) · 844 words
+- [48 C.F.R. § 1852.227-72. Designation of New Technology Representative and Patent Representative](1852.227-72.md) · 221 words
+- [48 C.F.R. § 1852.227-84. Patent Rights Clauses](1852.227-84.md) · 111 words
+- [48 C.F.R. § 1852.227-85. Invention Reporting and Rights—Foreign](1852.227-85.md) · 436 words
+- [48 C.F.R. § 1852.227-86. Commercial Computer Software License](1852.227-86.md) · 654 words
+- [48 C.F.R. § 1852.227-88. Government-furnished computer software and related technical data](1852.227-88.md) · 868 words
+- [48 C.F.R. § 1852.228-70. Aircraft ground and flight risk](1852.228-70.md) · 2,590 words
+- [48 C.F.R. § 1852.228-71. Aircraft flight risks](1852.228-71.md) · 536 words
+- [48 C.F.R. § 1852.228-75. Minimum insurance coverage](1852.228-75.md) · 331 words
+- [48 C.F.R. § 1852.228-76. Cross-waiver of liability for international space station activities](1852.228-76.md) · 1,151 words
+- [48 C.F.R. § 1852.228-78. Cross-waiver of liability for science or space exploration activities unrelated to the International Space Station](1852.228-78.md) · 1,010 words
+- [48 C.F.R. § 1852.228-80. Insurance—Immunity From Tort Liability](1852.228-80.md) · 169 words
+- [48 C.F.R. § 1852.228-81. Insurance—Partial Immunity From Tort Liability](1852.228-81.md) · 173 words
+- [48 C.F.R. § 1852.228-82. Insurance—Total Immunity From Tort Liability](1852.228-82.md) · 171 words
+- [48 C.F.R. § 1852.231-70. Precontract costs](1852.231-70.md) · 53 words
+- [48 C.F.R. § 1852.232-70. NASA modification of FAR 52.232-12](1852.232-70.md) · 444 words
+- [48 C.F.R. § 1852.232-77. Limitation of funds (fixed-price contract)](1852.232-77.md) · 874 words
+- [48 C.F.R. § 1852.232-79. Payment for on-site preparatory costs](1852.232-79.md) · 65 words
+- [48 C.F.R. § 1852.232-80. Submission of vouchers for payment](1852.232-80.md) · 481 words
+- [48 C.F.R. § 1852.232-81. Contract funding](1852.232-81.md) · 82 words
+- [48 C.F.R. § 1852.232-82. Submission of requests for progress payments](1852.232-82.md) · 78 words
+- [48 C.F.R. § 1852.233-70. Protests to NASA](1852.233-70.md) · 180 words
+- [48 C.F.R. § 1852.234-1. Notice of Earned Value Management System](1852.234-1.md) · 406 words
+- [48 C.F.R. § 1852.234-2. Earned Value Management System](1852.234-2.md) · 984 words
+- [48 C.F.R. § 1852.235-70. Center for AeroSpace Information](1852.235-70.md) · 157 words
+- [48 C.F.R. § 1852.235-71. Key personnel and facilities](1852.235-71.md) · 182 words
+- [48 C.F.R. § 1852.235-72. Instructions for responding to NASA Research Announcements](1852.235-72.md) · 3,004 words
+- [48 C.F.R. § 1852.235-73. Final Scientific and Technical Reports](1852.235-73.md) · 1,014 words
+- [48 C.F.R. § 1852.235-74. Additional Reports of Work—Research and Development](1852.235-74.md) · 292 words
+- [48 C.F.R. § 1852.236-71. Additive or deductive items](1852.236-71.md) · 314 words
+- [48 C.F.R. § 1852.236-72. Bids with unit prices](1852.236-72.md) · 119 words
+- [48 C.F.R. § 1852.236-73. Hurricane plan](1852.236-73.md) · 90 words
+- [48 C.F.R. § 1852.236-74. Magnitude of requirement](1852.236-74.md) · 34 words
+- [48 C.F.R. § 1852.236-75. Partnering for construction contracts](1852.236-75.md) · 284 words
+- [48 C.F.R. § 1852.237-70. Emergency evacuation procedures](1852.237-70.md) · 68 words
+- [48 C.F.R. § 1852.237-71. Pension portability](1852.237-71.md) · 279 words
+- [48 C.F.R. § 1852.237-72. Access to Sensitive Information](1852.237-72.md) · 463 words
+- [48 C.F.R. § 1852.237-73. Release of Sensitive Information](1852.237-73.md) · 872 words
+- [48 C.F.R. § 1852.239-70. Alternate delivery points](1852.239-70.md) · 208 words
+- [48 C.F.R. § 1852.242-71. Travel outside of the United States](1852.242-71.md) · 133 words
+- [48 C.F.R. § 1852.242-72. Denied Access to NASA Facilities](1852.242-72.md) · 639 words
+- [48 C.F.R. § 1852.242-73. NASA contractor financial management reporting](1852.242-73.md) · 291 words
+- [48 C.F.R. § 1852.242-78. Emergency Medical Services and Evacuation](1852.242-78.md) · 95 words
+- [48 C.F.R. § 1852.243-72. Equitable adjustments](1852.243-72.md) · 490 words
+- [48 C.F.R. § 1852.244-70. Geographic participation in the aerospace program](1852.244-70.md) · 106 words
+- [48 C.F.R. § 1852.245-70. Contractor requests for Government-furnished property](1852.245-70.md) · 585 words
+- [48 C.F.R. § 1852.245-71. Installation-accountable Government property](1852.245-71.md) · 800 words
+- [48 C.F.R. § 1852.245-72. Liability for Government property furnished for repair or other services](1852.245-72.md) · 278 words
+- [48 C.F.R. § 1852.245-73. Financial reporting of NASA property in the custody of contractors](1852.245-73.md) · 676 words
+- [48 C.F.R. § 1852.245-74. Identification and marking of Government equipment](1852.245-74.md) · 322 words
+- [48 C.F.R. § 1852.245-75. Property management changes](1852.245-75.md) · 104 words
+- [48 C.F.R. § 1852.245-76. List of Government property furnished pursuant to FAR 52.245-1](1852.245-76.md) · 113 words
+- [48 C.F.R. § 1852.245-77. List of Government property furnished pursuant to FAR 52.245-2](1852.245-77.md) · 118 words
+- [48 C.F.R. § 1852.245-78. Physical inventory of capital personal property](1852.245-78.md) · 452 words
+- [48 C.F.R. § 1852.245-79. Records and disposition reports for Government property with potential historic or significant real value](1852.245-79.md) · 176 words
+- [48 C.F.R. § 1852.245-80. Government property management information](1852.245-80.md) · 577 words
+- [48 C.F.R. § 1852.245-81. List of available Government property](1852.245-81.md) · 152 words
+- [48 C.F.R. § 1852.245-82. Occupancy management requirements](1852.245-82.md) · 234 words
+- [48 C.F.R. § 1852.245-83. Real property management requirements](1852.245-83.md) · 308 words
+- [48 C.F.R. § 1852.246-71. Government contract quality assurance functions](1852.246-71.md) · 72 words
+- [48 C.F.R. § 1852.246-72. Material inspection and receiving report](1852.246-72.md) · 174 words
+- [48 C.F.R. § 1852.246-73. Human space flight item](1852.246-73.md) · 100 words
+- [48 C.F.R. § 1852.246-74. Contractor Counterfeit Electronic Part Detection and Avoidance](1852.246-74.md) · 1,004 words
+- [48 C.F.R. § 1852.247-71. Protection of the Florida Manatee](1852.247-71.md) · 284 words
+- [48 C.F.R. § 1852.247-72. Advance notice of shipment](1852.247-72.md) · 64 words
+- [48 C.F.R. § 1852.247-73. Bills of Lading](1852.247-73.md) · 308 words
+
+## Part 1852. Solicitation Provisions and Contract Clauses, Subpart 1852.3. Provision and Clause Matrix
+
+- [48 C.F.R. § 1852.300. Scope of subpart](1852.300.md) · 36 words

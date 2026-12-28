@@ -1,0 +1,288 @@
+# 21 C.F.R. Part 866. Immunology and Microbiology Devices
+
+[Title 21. Food and Drugs](../README.md). Code id: `us/cfr/21`. 264 sections, 98,156 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 866. Immunology and Microbiology Devices, Subpart A. General Provisions
+
+- [21 C.F.R. § 866.1. Scope](866.1.md) · 178 words
+- [21 C.F.R. § 866.3. Effective dates of requirement for premarket approval](866.3.md) · 527 words
+- [21 C.F.R. § 866.9. Limitations of exemptions from section 510(k) of the Federal Food, Drug, and Cosmetic Act (the act)](866.9.md) · 418 words
+
+## Part 866. Immunology and Microbiology Devices, Subpart B. Diagnostic Devices
+
+- [21 C.F.R. § 866.1620. Antimicrobial susceptibility test disc](866.1620.md) · 135 words
+- [21 C.F.R. § 866.1640. Antimicrobial susceptibility test powder](866.1640.md) · 65 words
+- [21 C.F.R. § 866.1645. Fully automated short-term incubation cycle antimicrobial susceptibility system](866.1645.md) · 94 words
+- [21 C.F.R. § 866.1650. A cellular analysis system for multiplexed antimicrobial susceptibility testing](866.1650.md) · 263 words
+- [21 C.F.R. § 866.1655. System for detection of microorganisms and antimicrobial resistance using reporter expression](866.1655.md) · 659 words
+- [21 C.F.R. § 866.1700. Culture medium for antimicrobial susceptibility tests](866.1700.md) · 71 words
+
+## Part 866. Immunology and Microbiology Devices, Subpart C. Microbiology Devices
+
+- [21 C.F.R. § 866.2050. Staphylococcal typing bacteriophage](866.2050.md) · 76 words
+- [21 C.F.R. § 866.2120. Anaerobic chamber](866.2120.md) · 96 words
+- [21 C.F.R. § 866.2160. Coagulase plasma](866.2160.md) · 112 words
+- [21 C.F.R. § 866.2170. Automated colony counter](866.2170.md) · 84 words
+- [21 C.F.R. § 866.2180. Manual colony counter](866.2180.md) · 134 words
+- [21 C.F.R. § 866.2190. Automated image assessment system for microbial colonies on solid culture media](866.2190.md) · 475 words
+- [21 C.F.R. § 866.2300. Multipurpose culture medium](866.2300.md) · 90 words
+- [21 C.F.R. § 866.2320. Differential culture medium](866.2320.md) · 121 words
+- [21 C.F.R. § 866.2330. Enriched culture medium](866.2330.md) · 114 words
+- [21 C.F.R. § 866.2350. Microbiological assay culture medium](866.2350.md) · 146 words
+- [21 C.F.R. § 866.2360. Selective culture medium](866.2360.md) · 105 words
+- [21 C.F.R. § 866.2390. Transport culture medium](866.2390.md) · 65 words
+- [21 C.F.R. § 866.2410. Culture medium for pathogenic](866.2410.md) · 69 words
+- [21 C.F.R. § 866.2420. Oxidase screening test for gonorrhea](866.2420.md) · 166 words
+- [21 C.F.R. § 866.2440. Automated medium dispensing and stacking device](866.2440.md) · 100 words
+- [21 C.F.R. § 866.2450. Supplement for culture media](866.2450.md) · 95 words
+- [21 C.F.R. § 866.2480. Quality control kit for culture media](866.2480.md) · 100 words
+- [21 C.F.R. § 866.2500. Microtiter diluting and dispensing device](866.2500.md) · 66 words
+- [21 C.F.R. § 866.2540. Microbiological incubator](866.2540.md) · 107 words
+- [21 C.F.R. § 866.2560. Microbial growth monitor](866.2560.md) · 103 words
+- [21 C.F.R. § 866.2580. Gas-generating device](866.2580.md) · 80 words
+- [21 C.F.R. § 866.2600. Wood's fluorescent lamp](866.2600.md) · 109 words
+- [21 C.F.R. § 866.2660. Microorganism differentiation and identification device](866.2660.md) · 90 words
+- [21 C.F.R. § 866.2680. ](866.2680.md) · 316 words
+- [21 C.F.R. § 866.2850. Automated zone reader](866.2850.md) · 58 words
+- [21 C.F.R. § 866.2900. Microbiological specimen collection and transport device](866.2900.md) · 114 words
+- [21 C.F.R. § 866.2950. Microbial nucleic acid storage and stabilization device](866.2950.md) · 247 words
+- [21 C.F.R. § 866.2952. Device to preserve and stabilize relative abundances of microbial nucleic acids in clinical samples](866.2952.md) · 388 words
+
+## Part 866. Immunology and Microbiology Devices, Subpart D. Serological Reagents
+
+- [21 C.F.R. § 866.3010. ](866.3010.md) · 103 words
+- [21 C.F.R. § 866.3020. Adenovirus serological reagents](866.3020.md) · 118 words
+- [21 C.F.R. § 866.3035. ](866.3035.md) · 94 words
+- [21 C.F.R. § 866.3040. ](866.3040.md) · 94 words
+- [21 C.F.R. § 866.3045. In vitro diagnostic device for](866.3045.md) · 561 words
+- [21 C.F.R. § 866.3046. Simple in vitro diagnostic device for the detection of secreted proteins from](866.3046.md) · 1,242 words
+- [21 C.F.R. § 866.3050. Beta-glucan serological assays](866.3050.md) · 105 words
+- [21 C.F.R. § 866.3060. ](866.3060.md) · 102 words
+- [21 C.F.R. § 866.3065. ](866.3065.md) · 113 words
+- [21 C.F.R. § 866.3085. ](866.3085.md) · 127 words
+- [21 C.F.R. § 866.3110. ](866.3110.md) · 90 words
+- [21 C.F.R. § 866.3120. Chlamydia serological reagents](866.3120.md) · 108 words
+- [21 C.F.R. § 866.3125. ](866.3125.md) · 96 words
+- [21 C.F.R. § 866.3130. Clostridium difficile toxin gene amplification assay](866.3130.md) · 115 words
+- [21 C.F.R. § 866.3135. ](866.3135.md) · 101 words
+- [21 C.F.R. § 866.3140. ](866.3140.md) · 121 words
+- [21 C.F.R. § 866.3145. Coxsackievirus serological reagents](866.3145.md) · 136 words
+- [21 C.F.R. § 866.3165. ](866.3165.md) · 123 words
+- [21 C.F.R. § 866.3169. Hepatitis C virus antibody tests](866.3169.md) · 835 words
+- [21 C.F.R. § 866.3170. Nucleic acid-based hepatitis C virus ribonucleic acid tests](866.3170.md) · 1,362 words
+- [21 C.F.R. § 866.3172. Qualitative hepatitis B virus antigen assays](866.3172.md) · 1,035 words
+- [21 C.F.R. § 866.3173. Hepatitis B virus antibody assays](866.3173.md) · 1,159 words
+- [21 C.F.R. § 866.3174. Hepatitis B virus nucleic acid-based assays](866.3174.md) · 917 words
+- [21 C.F.R. § 866.3175. Cytomegalovirus serological reagents](866.3175.md) · 112 words
+- [21 C.F.R. § 866.3180. Quantitative cytomegalovirus nucleic acid tests for transplant patient management](866.3180.md) · 923 words
+- [21 C.F.R. § 866.3181. Cytomegalovirus nucleic acid detection device for congenital cytomegalovirus infection](866.3181.md) · 490 words
+- [21 C.F.R. § 866.3183. Quantitative viral nucleic acid test for transplant patient management](866.3183.md) · 937 words
+- [21 C.F.R. § 866.3200. ](866.3200.md) · 104 words
+- [21 C.F.R. § 866.3205. Echovirus serological reagents](866.3205.md) · 131 words
+- [21 C.F.R. § 866.3210. Endotoxin assay](866.3210.md) · 83 words
+- [21 C.F.R. § 866.3215. Device to detect and measure non-microbial analyte(s) in human clinical specimens to aid in assessment of patients with suspected sepsis](866.3215.md) · 455 words
+- [21 C.F.R. § 866.3220. ](866.3220.md) · 130 words
+- [21 C.F.R. § 866.3225. Enterovirus nucleic acid assay](866.3225.md) · 107 words
+- [21 C.F.R. § 866.3230. Device to detect and measure non-microbial analytes to aid in the detection and identification of localized human infections](866.3230.md) · 733 words
+- [21 C.F.R. § 866.3231. Device to detect bacterial protease activity in chronic wound fluid](866.3231.md) · 643 words
+- [21 C.F.R. § 866.3235. Epstein-Barr virus serological reagents](866.3235.md) · 82 words
+- [21 C.F.R. § 866.3236. Device to detect or measure nucleic acid from viruses associated with head and neck cancers](866.3236.md) · 533 words
+- [21 C.F.R. § 866.3240. Equine encephalomyelitis virus serological reagents](866.3240.md) · 106 words
+- [21 C.F.R. § 866.3250. ](866.3250.md) · 99 words
+- [21 C.F.R. § 866.3255. ](866.3255.md) · 156 words
+- [21 C.F.R. § 866.3270. ](866.3270.md) · 141 words
+- [21 C.F.R. § 866.3280. ](866.3280.md) · 159 words
+- [21 C.F.R. § 866.3290. Gonococcal antibody test (GAT)](866.3290.md) · 109 words
+- [21 C.F.R. § 866.3300. ](866.3300.md) · 122 words
+- [21 C.F.R. § 866.3305. Herpes simplex virus serological assays](866.3305.md) · 181 words
+- [21 C.F.R. § 866.3307. Herpes simplex virus nucleic acid-based assay for central nervous system infections](866.3307.md) · 320 words
+- [21 C.F.R. § 866.3309. Herpes virus nucleic acid-based cutaneous and mucocutaneous lesion panel](866.3309.md) · 339 words
+- [21 C.F.R. § 866.3310. Hepatitis A virus (HAV) serological assays](866.3310.md) · 147 words
+- [21 C.F.R. § 866.3320. ](866.3320.md) · 142 words
+- [21 C.F.R. § 866.3328. Influenza virus antigen detection test system](866.3328.md) · 1,094 words
+- [21 C.F.R. § 866.3330. Influenza virus serological reagents](866.3330.md) · 82 words
+- [21 C.F.R. § 866.3332. Reagents for detection of specific novel influenza A viruses](866.3332.md) · 167 words
+- [21 C.F.R. § 866.3336. John Cunningham Virus serological reagents](866.3336.md) · 112 words
+- [21 C.F.R. § 866.3340. ](866.3340.md) · 108 words
+- [21 C.F.R. § 866.3350. ](866.3350.md) · 131 words
+- [21 C.F.R. § 866.3355. ](866.3355.md) · 169 words
+- [21 C.F.R. § 866.3360. Lymphocytic choriomeningitis virus serological reagents](866.3360.md) · 117 words
+- [21 C.F.R. § 866.3361. Mass spectrometer system for clinical use for the identification of microorganisms](866.3361.md) · 215 words
+- [21 C.F.R. § 866.3365. Multiplex nucleic acid assay for identification of microorganisms and resistance markers from positive blood cultures](866.3365.md) · 140 words
+- [21 C.F.R. § 866.3367. Device to detect and identify microbial nucleic acids by FISH in clinical specimens](866.3367.md) · 275 words
+- [21 C.F.R. § 866.3370. ](866.3370.md) · 78 words
+- [21 C.F.R. § 866.3372. Nucleic acid-based in vitro diagnostic devices for the detection of Mycobacterium tuberculosis complex in respiratory specimens](866.3372.md) · 151 words
+- [21 C.F.R. § 866.3373. Nucleic acid-based in vitro diagnostic devices for the detection of Mycobacterium tuberculosis complex (MTB-complex) and the genetic mutations associated with MTB-complex antibiotic resistance in respiratory specimens](866.3373.md) · 714 words
+- [21 C.F.R. § 866.3375. ](866.3375.md) · 149 words
+- [21 C.F.R. § 866.3376. Device to detect and identify fungal nucleic acids directly in respiratory specimens](866.3376.md) · 429 words
+- [21 C.F.R. § 866.3378. Clinical mass spectrometry microorganism identification and differentiation system](866.3378.md) · 792 words
+- [21 C.F.R. § 866.3380. Mumps virus serological reagents](866.3380.md) · 129 words
+- [21 C.F.R. § 866.3385. System for detection of nucleic acid from non-viral microorganism(s) causing sexually transmitted infections using home-collected specimens](866.3385.md) · 1,363 words
+- [21 C.F.R. § 866.3390. ](866.3390.md) · 129 words
+- [21 C.F.R. § 866.3393. Device to detect nucleic acids from non-viral microorganism(s) causing sexually transmitted infections and associated resistance marker(s)](866.3393.md) · 725 words
+- [21 C.F.R. § 866.3395. Norovirus serological reagents](866.3395.md) · 149 words
+- [21 C.F.R. § 866.3400. Parainfluenza virus serological reagents](866.3400.md) · 92 words
+- [21 C.F.R. § 866.3402. Plasmodium species antigen detection assays](866.3402.md) · 150 words
+- [21 C.F.R. § 866.3405. Poliovirus serological reagents](866.3405.md) · 131 words
+- [21 C.F.R. § 866.3410. ](866.3410.md) · 135 words
+- [21 C.F.R. § 866.3415. ](866.3415.md) · 122 words
+- [21 C.F.R. § 866.3460. Rabiesvirus immunofluorescent reagents](866.3460.md) · 85 words
+- [21 C.F.R. § 866.3470. Reovirus serological reagents](866.3470.md) · 85 words
+- [21 C.F.R. § 866.3480. Respiratory syncytial virus serological reagents](866.3480.md) · 132 words
+- [21 C.F.R. § 866.3490. Rhinovirus serological reagents](866.3490.md) · 78 words
+- [21 C.F.R. § 866.3500. Rickettsia serological reagents](866.3500.md) · 130 words
+- [21 C.F.R. § 866.3510. Rubella virus serological reagents](866.3510.md) · 197 words
+- [21 C.F.R. § 866.3520. Rubeola (measles) virus serological reagents](866.3520.md) · 96 words
+- [21 C.F.R. § 866.3550. ](866.3550.md) · 124 words
+- [21 C.F.R. § 866.3600. ](866.3600.md) · 134 words
+- [21 C.F.R. § 866.3630. ](866.3630.md) · 91 words
+- [21 C.F.R. § 866.3660. ](866.3660.md) · 95 words
+- [21 C.F.R. § 866.3680. ](866.3680.md) · 88 words
+- [21 C.F.R. § 866.3700. ](866.3700.md) · 118 words
+- [21 C.F.R. § 866.3720. ](866.3720.md) · 100 words
+- [21 C.F.R. § 866.3740. ](866.3740.md) · 118 words
+- [21 C.F.R. § 866.3780. ](866.3780.md) · 119 words
+- [21 C.F.R. § 866.3820. ](866.3820.md) · 85 words
+- [21 C.F.R. § 866.3830. ](866.3830.md) · 97 words
+- [21 C.F.R. § 866.3850. ](866.3850.md) · 96 words
+- [21 C.F.R. § 866.3860. ](866.3860.md) · 130 words
+- [21 C.F.R. § 866.3870. ](866.3870.md) · 103 words
+- [21 C.F.R. § 866.3900. Varicella-zoster virus serological reagents](866.3900.md) · 108 words
+- [21 C.F.R. § 866.3920. Assayed quality control material for clinical microbiology assays](866.3920.md) · 392 words
+- [21 C.F.R. § 866.3930. ](866.3930.md) · 117 words
+- [21 C.F.R. § 866.3935. Zika virus serological reagents](866.3935.md) · 624 words
+- [21 C.F.R. § 866.3940. West Nile virus serological reagents](866.3940.md) · 93 words
+- [21 C.F.R. § 866.3945. Dengue virus serological reagents](866.3945.md) · 87 words
+- [21 C.F.R. § 866.3946. Dengue virus nucleic acid amplification test reagents](866.3946.md) · 123 words
+- [21 C.F.R. § 866.3950. In vitro human immunodeficiency virus (HIV) drug resistance genotype assay](866.3950.md) · 104 words
+- [21 C.F.R. § 866.3955. Human immunodeficiency virus (HIV) drug resistance genotyping assay using next generation sequencing technology](866.3955.md) · 763 words
+- [21 C.F.R. § 866.3956. Human immunodeficiency virus (HIV) serological diagnostic and/or supplemental test](866.3956.md) · 1,743 words
+- [21 C.F.R. § 866.3957. Human immunodeficiency virus (HIV) nucleic acid (NAT) diagnostic and/or supplemental test](866.3957.md) · 1,746 words
+- [21 C.F.R. § 866.3958. Human immunodeficiency virus (HIV) viral load monitoring test](866.3958.md) · 965 words
+- [21 C.F.R. § 866.3960. Nucleic acid-based device for the amplification, detection, and identification of microbial pathogens directly from whole blood specimens](866.3960.md) · 322 words
+- [21 C.F.R. § 866.3966. Device to detect and identify selected microbial agents that cause acute febrile illness](866.3966.md) · 585 words
+- [21 C.F.R. § 866.3970. Device to detect and identify microbial pathogen nucleic acids in cerebrospinal fluid](866.3970.md) · 393 words
+- [21 C.F.R. § 866.3975. Device that detects nucleic acid sequences from microorganisms associated with vaginitis and bacterial vaginosis](866.3975.md) · 373 words
+- [21 C.F.R. § 866.3980. Respiratory viral panel multiplex nucleic acid assay](866.3980.md) · 240 words
+- [21 C.F.R. § 866.3981. Device to detect and identify nucleic acid targets in respiratory specimens from microbial agents that cause the SARS-CoV-2 respiratory infection and other microbial agents when in a multi-target test](866.3981.md) · 1,923 words
+- [21 C.F.R. § 866.3982. Simple point-of-care device to directly detect SARS-CoV-2 viral targets from clinical specimens in near-patient settings](866.3982.md) · 1,908 words
+- [21 C.F.R. § 866.3983. SARS-CoV-2 serology test](866.3983.md) · 1,961 words
+- [21 C.F.R. § 866.3984. Over-the-counter test to detect SARS-CoV-2 from clinical specimens](866.3984.md) · 1,930 words
+- [21 C.F.R. § 866.3985. Device to detect and identify microorganisms and associated resistance marker nucleic acids directly in respiratory specimens](866.3985.md) · 621 words
+- [21 C.F.R. § 866.3988. Device to detect and identify microorganism nucleic acids and resistance markers from patients with suspected orthopedic infection](866.3988.md) · 585 words
+- [21 C.F.R. § 866.3990. Gastrointestinal microorganism multiplex nucleic acid-based assay](866.3990.md) · 162 words
+- [21 C.F.R. § 866.4001. A multiplex respiratory panel to detect and identify emerging respiratory pathogen(s) and common respiratory pathogens in human clinical specimens](866.4001.md) · 2,829 words
+
+## Part 866. Immunology and Microbiology Devices, Subpart E. Immunology Laboratory Equipment and Reagents
+
+- [21 C.F.R. § 866.4070. RNA Preanalytical Systems](866.4070.md) · 86 words
+- [21 C.F.R. § 866.4100. Complement reagent](866.4100.md) · 74 words
+- [21 C.F.R. § 866.4500. Immunoelectrophoresis equipment](866.4500.md) · 110 words
+- [21 C.F.R. § 866.4520. Immunofluorometer equipment](866.4520.md) · 150 words
+- [21 C.F.R. § 866.4540. Immunonephelometer equipment](866.4540.md) · 151 words
+- [21 C.F.R. § 866.4600. Ouchterlony agar plate](866.4600.md) · 95 words
+- [21 C.F.R. § 866.4700. Automated fluorescence](866.4700.md) · 115 words
+- [21 C.F.R. § 866.4750. Automated indirect immunofluorescence microscope and software-assisted system](866.4750.md) · 742 words
+- [21 C.F.R. § 866.4800. Radial immunodiffusion plate](866.4800.md) · 93 words
+- [21 C.F.R. § 866.4830. Rocket immunoelectrophoresis equipment](866.4830.md) · 111 words
+- [21 C.F.R. § 866.4900. Support gel](866.4900.md) · 73 words
+
+## Part 866. Immunology and Microbiology Devices, Subpart F. Immunological Test Systems
+
+- [21 C.F.R. § 866.5040. Albumin immunological test system](866.5040.md) · 72 words
+- [21 C.F.R. § 866.5060. Prealbumin immunological test system](866.5060.md) · 76 words
+- [21 C.F.R. § 866.5065. Human allotypic marker immunological test system](866.5065.md) · 80 words
+- [21 C.F.R. § 866.5080. ](866.5080.md) · 48 words
+- [21 C.F.R. § 866.5090. Antimitochondrial antibody immunological test system](866.5090.md) · 72 words
+- [21 C.F.R. § 866.5100. Antinuclear antibody immunological test system](866.5100.md) · 112 words
+- [21 C.F.R. § 866.5110. Antiparietal antibody immunological test system](866.5110.md) · 100 words
+- [21 C.F.R. § 866.5120. Antismooth muscle antibody immunological test system](866.5120.md) · 68 words
+- [21 C.F.R. § 866.5130. ](866.5130.md) · 66 words
+- [21 C.F.R. § 866.5150. Bence-Jones proteins immunological test system](866.5150.md) · 158 words
+- [21 C.F.R. § 866.5160. ](866.5160.md) · 74 words
+- [21 C.F.R. § 866.5170. Breast milk immunological test system](866.5170.md) · 57 words
+- [21 C.F.R. § 866.5180. Fecal calprotectin immunological test system](866.5180.md) · 106 words
+- [21 C.F.R. § 866.5200. Carbonic anhydrase B and C immunological test system](866.5200.md) · 79 words
+- [21 C.F.R. § 866.5210. Ceruloplasmin immunological test system](866.5210.md) · 75 words
+- [21 C.F.R. § 866.5220. Cohn fraction II immunological test system](866.5220.md) · 124 words
+- [21 C.F.R. § 866.5230. Colostrum immunological test system](866.5230.md) · 81 words
+- [21 C.F.R. § 866.5240. Complement components immunological test system](866.5240.md) · 79 words
+- [21 C.F.R. § 866.5250. Complement C](866.5250.md) · 98 words
+- [21 C.F.R. § 866.5260. Complement C](866.5260.md) · 62 words
+- [21 C.F.R. § 866.5270. C-reactive protein immunological test system](866.5270.md) · 52 words
+- [21 C.F.R. § 866.5320. Properdin factor B immunological test system](866.5320.md) · 204 words
+- [21 C.F.R. § 866.5330. Factor XIII, A, S, immunological test system](866.5330.md) · 103 words
+- [21 C.F.R. § 866.5340. Ferritin immunological test system](866.5340.md) · 59 words
+- [21 C.F.R. § 866.5350. Fibrinopeptide A immunological test system](866.5350.md) · 55 words
+- [21 C.F.R. § 866.5360. Cohn fraction IV immunological test system](866.5360.md) · 114 words
+- [21 C.F.R. § 866.5370. Cohn fraction V immunological test system](866.5370.md) · 96 words
+- [21 C.F.R. § 866.5380. Free secretory component immunological test system](866.5380.md) · 88 words
+- [21 C.F.R. § 866.5400. ](866.5400.md) · 80 words
+- [21 C.F.R. § 866.5420. ](866.5420.md) · 90 words
+- [21 C.F.R. § 866.5425. ](866.5425.md) · 89 words
+- [21 C.F.R. § 866.5430. ](866.5430.md) · 78 words
+- [21 C.F.R. § 866.5440. ](866.5440.md) · 84 words
+- [21 C.F.R. § 866.5460. Haptoglobin immunological test system](866.5460.md) · 98 words
+- [21 C.F.R. § 866.5470. Hemoglobin immunological test system](866.5470.md) · 113 words
+- [21 C.F.R. § 866.5490. Hemopexin immunological test system](866.5490.md) · 107 words
+- [21 C.F.R. § 866.5500. Hypersensitivity pneumonitis immunological test system](866.5500.md) · 84 words
+- [21 C.F.R. § 866.5510. Immunoglobulins A, G, M, D, and E immunological test system](866.5510.md) · 67 words
+- [21 C.F.R. § 866.5520. Immunoglobulin G (Fab fragment specific) immunological test system](866.5520.md) · 116 words
+- [21 C.F.R. § 866.5530. Immunoglobulin G (Fc fragment specific) immunological test system](866.5530.md) · 98 words
+- [21 C.F.R. § 866.5540. Immunoglobulin G (Fd fragment specific) immunological test system](866.5540.md) · 91 words
+- [21 C.F.R. § 866.5550. Immunoglobulin (light chain specific) immunological test system](866.5550.md) · 131 words
+- [21 C.F.R. § 866.5560. Lactic dehydrogenase immunological test system](866.5560.md) · 118 words
+- [21 C.F.R. § 866.5570. Lactoferrin immunological test system](866.5570.md) · 87 words
+- [21 C.F.R. § 866.5580. ](866.5580.md) · 52 words
+- [21 C.F.R. § 866.5590. Lipoprotein X immunological test system](866.5590.md) · 73 words
+- [21 C.F.R. § 866.5600. Low-density lipoprotein immunological test system](866.5600.md) · 65 words
+- [21 C.F.R. § 866.5620. ](866.5620.md) · 73 words
+- [21 C.F.R. § 866.5630. ](866.5630.md) · 77 words
+- [21 C.F.R. § 866.5640. Infectious mononucleosis immunological test system](866.5640.md) · 53 words
+- [21 C.F.R. § 866.5660. Multiple autoantibodies immunological test system](866.5660.md) · 65 words
+- [21 C.F.R. § 866.5665. Aquaporin-4 autoantibody immunological test system](866.5665.md) · 878 words
+- [21 C.F.R. § 866.5670. Zinc transporter 8 autoantibody immunological test system](866.5670.md) · 958 words
+- [21 C.F.R. § 866.5680. Myoglobin immunological test system](866.5680.md) · 55 words
+- [21 C.F.R. § 866.5700. Whole human plasma or serum immunological test system](866.5700.md) · 95 words
+- [21 C.F.R. § 866.5715. Plasminogen immunological test system](866.5715.md) · 82 words
+- [21 C.F.R. § 866.5735. Prothrombin immunological test system](866.5735.md) · 108 words
+- [21 C.F.R. § 866.5750. Radioallergosorbent (RAST) immunological test system](866.5750.md) · 6,683 words
+- [21 C.F.R. § 866.5760. Tryptase test system](866.5760.md) · 86 words
+- [21 C.F.R. § 866.5765. Retinol-binding protein immunological test system](866.5765.md) · 82 words
+- [21 C.F.R. § 866.5775. Rheumatoid factor immunological test system](866.5775.md) · 53 words
+- [21 C.F.R. § 866.5780. Anti-phospholipase A2 receptor immunological test system](866.5780.md) · 902 words
+- [21 C.F.R. § 866.5785. Anti-](866.5785.md) · 86 words
+- [21 C.F.R. § 866.5800. Seminal fluid (sperm) immunological test system](866.5800.md) · 78 words
+- [21 C.F.R. § 866.5820. Systemic lupus erythematosus immunological test system](866.5820.md) · 84 words
+- [21 C.F.R. § 866.5830. Brain trauma assessment test](866.5830.md) · 848 words
+- [21 C.F.R. § 866.5840. Alzheimer's disease pathology assessment test](866.5840.md) · 590 words
+- [21 C.F.R. § 866.5860. Total spinal fluid immunological test system](866.5860.md) · 80 words
+- [21 C.F.R. § 866.5870. Thyroid autoantibody immunological test system](866.5870.md) · 81 words
+- [21 C.F.R. § 866.5880. Transferrin immunological test system](866.5880.md) · 65 words
+- [21 C.F.R. § 866.5890. Inter-](866.5890.md) · 79 words
+- [21 C.F.R. § 866.5900. Cystic fibrosis transmembrane conductance regulator (CFTR) gene mutation detection system](866.5900.md) · 99 words
+- [21 C.F.R. § 866.5910. Quality control material for cystic fibrosis nucleic acid assays](866.5910.md) · 127 words
+- [21 C.F.R. § 866.5920. Postnatal chromosomal copy number variation detection system](866.5920.md) · 1,113 words
+- [21 C.F.R. § 866.5930. Newborn screening test for severe combined immunodeficiency disorder (SCID)](866.5930.md) · 1,489 words
+- [21 C.F.R. § 866.5940. Autosomal recessive carrier screening gene mutation detection system](866.5940.md) · 2,934 words
+- [21 C.F.R. § 866.5950. Genetic health risk assessment system](866.5950.md) · 4,754 words
+- [21 C.F.R. § 866.5960. Human leukocyte antigen typing companion diagnostic test](866.5960.md) · 447 words
+- [21 C.F.R. § 866.5970. Inherited nucleotide repeat disorder DNA test](866.5970.md) · 988 words
+- [21 C.F.R. § 866.5980. Spinal Muscular Atrophy newborn screening test system](866.5980.md) · 1,203 words
+
+## Part 866. Immunology and Microbiology Devices, Subpart G. Tumor Associated Antigen immunological Test Systems
+
+- [21 C.F.R. § 866.6000. Whole exome sequencing constituent device](866.6000.md) · 1,411 words
+- [21 C.F.R. § 866.6010. Tumor-associated antigen immunological test system](866.6010.md) · 109 words
+- [21 C.F.R. § 866.6020. Immunomagnetic circulating cancer cell selection and enumeration system](866.6020.md) · 110 words
+- [21 C.F.R. § 866.6030. AFP-L3% immunological test system](866.6030.md) · 106 words
+- [21 C.F.R. § 866.6040. Gene expression profiling test system for breast cancer prognosis](866.6040.md) · 87 words
+- [21 C.F.R. § 866.6050. Ovarian adnexal mass assessment score test system](866.6050.md) · 166 words
+- [21 C.F.R. § 866.6060. BCR-ABL quantitation test](866.6060.md) · 650 words
+- [21 C.F.R. § 866.6070. Mutation detection test for myeloproliferative neoplasms](866.6070.md) · 596 words
+- [21 C.F.R. § 866.6080. Next generation sequencing based tumor profiling test](866.6080.md) · 1,310 words
+- [21 C.F.R. § 866.6090. Cancer predisposition risk assessment system](866.6090.md) · 3,891 words
+- [21 C.F.R. § 866.6095. High throughput DNA sequencing for hereditary cancer predisposition assessment test system](866.6095.md) · 2,388 words
+- [21 C.F.R. § 866.6100. DNA-based test to measure minimal residual disease in hematological malignancies](866.6100.md) · 901 words
+- [21 C.F.R. § 866.6110. Circulating tumor cell enrichment device](866.6110.md) · 797 words
+- [21 C.F.R. § 866.6120. Hematopoietic cell enrichment kit](866.6120.md) · 637 words

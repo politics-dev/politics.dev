@@ -1,0 +1,126 @@
+# 49 C.F.R. Part 230. Steam Locomotive Inspection and Maintenance Standards
+
+[Title 49. Transportation](../README.md). Code id: `us/cfr/49`. 114 sections, 16,301 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 230. Steam Locomotive Inspection and Maintenance Standards, Subpart A. General
+
+- [49 C.F.R. § 230.1. Purpose and scope](230.1.md) · 40 words
+- [49 C.F.R. § 230.2. Applicability](230.2.md) · 239 words
+- [49 C.F.R. § 230.3. Implementation](230.3.md) · 648 words
+- [49 C.F.R. § 230.4. Penalties](230.4.md) · 137 words
+- [49 C.F.R. § 230.5. Preemptive effect](230.5.md) · 83 words
+- [49 C.F.R. § 230.6. Waivers](230.6.md) · 214 words
+- [49 C.F.R. § 230.7. Responsibility for compliance](230.7.md) · 158 words
+- [49 C.F.R. § 230.8. Definitions](230.8.md) · 768 words
+- [49 C.F.R. § 230.11. Repair of non-complying conditions](230.11.md) · 35 words
+- [49 C.F.R. § 230.12. Movement of non-complying steam locomotives](230.12.md) · 454 words
+- [49 C.F.R. § 230.13. Daily inspection](230.13.md) · 301 words
+- [49 C.F.R. § 230.14. Thirty-one (31) service day inspection](230.14.md) · 304 words
+- [49 C.F.R. § 230.15. Ninety-two (92) service day inspection](230.15.md) · 154 words
+- [49 C.F.R. § 230.16. Annual inspection](230.16.md) · 273 words
+- [49 C.F.R. § 230.17. One thousand four hundred seventy-two (1472) service day inspection](230.17.md) · 230 words
+- [49 C.F.R. § 230.18. Service days](230.18.md) · 211 words
+- [49 C.F.R. § 230.19. Posting of FRA Form No. 1 and FRA Form No. 3](230.19.md) · 136 words
+- [49 C.F.R. § 230.20. Alteration and repair report for steam locomotive boilers](230.20.md) · 262 words
+- [49 C.F.R. § 230.21. Steam locomotive number change](230.21.md) · 43 words
+- [49 C.F.R. § 230.22. Accident reports](230.22.md) · 138 words
+
+## Part 230. Steam Locomotive Inspection and Maintenance Standards, Subpart B. Boilers and Appurtenances
+
+- [49 C.F.R. § 230.23. Responsibility for general construction and safe working pressure](230.23.md) · 125 words
+- [49 C.F.R. § 230.24. Maximum allowable stress](230.24.md) · 57 words
+- [49 C.F.R. § 230.25. Maximum allowable stress on stays and braces](230.25.md) · 45 words
+- [49 C.F.R. § 230.26. Tensile strength of shell plates](230.26.md) · 28 words
+- [49 C.F.R. § 230.27. Maximum shearing strength of rivets](230.27.md) · 67 words
+- [49 C.F.R. § 230.28. Higher shearing strength of rivets](230.28.md) · 33 words
+- [49 C.F.R. § 230.29. Inspection and repair](230.29.md) · 185 words
+- [49 C.F.R. § 230.30. Lap-joint seam boilers](230.30.md) · 50 words
+- [49 C.F.R. § 230.31. Flues to be removed](230.31.md) · 146 words
+- [49 C.F.R. § 230.32. Time and method of inspection](230.32.md) · 291 words
+- [49 C.F.R. § 230.33. Welded repairs and alterations](230.33.md) · 343 words
+- [49 C.F.R. § 230.34. Riveted repairs and alterations](230.34.md) · 200 words
+- [49 C.F.R. § 230.35. Pressure testing](230.35.md) · 25 words
+- [49 C.F.R. § 230.36. Hydrostatic testing of boilers](230.36.md) · 129 words
+- [49 C.F.R. § 230.37. Steam test following repairs or alterations](230.37.md) · 55 words
+- [49 C.F.R. § 230.38. Telltale holes](230.38.md) · 89 words
+- [49 C.F.R. § 230.39. Broken staybolts](230.39.md) · 209 words
+- [49 C.F.R. § 230.40. Time and method of staybolt testing](230.40.md) · 222 words
+- [49 C.F.R. § 230.41. Flexible staybolts with caps](230.41.md) · 256 words
+- [49 C.F.R. § 230.42. Location of gauges](230.42.md) · 38 words
+- [49 C.F.R. § 230.43. Gauge siphon](230.43.md) · 49 words
+- [49 C.F.R. § 230.44. Time of testing](230.44.md) · 24 words
+- [49 C.F.R. § 230.45. Method of testing](230.45.md) · 105 words
+- [49 C.F.R. § 230.46. Badge plates](230.46.md) · 39 words
+- [49 C.F.R. § 230.47. Boiler number](230.47.md) · 135 words
+- [49 C.F.R. § 230.48. Number and capacity](230.48.md) · 110 words
+- [49 C.F.R. § 230.49. Setting of safety relief valves](230.49.md) · 228 words
+- [49 C.F.R. § 230.50. Time of testing](230.50.md) · 26 words
+- [49 C.F.R. § 230.51. Number and location](230.51.md) · 60 words
+- [49 C.F.R. § 230.52. Water glass valves](230.52.md) · 40 words
+- [49 C.F.R. § 230.53. Time of cleaning](230.53.md) · 61 words
+- [49 C.F.R. § 230.54. Testing and maintenance](230.54.md) · 78 words
+- [49 C.F.R. § 230.55. Tubular type water and lubricator glasses and shields](230.55.md) · 93 words
+- [49 C.F.R. § 230.56. Water glass lamps](230.56.md) · 25 words
+- [49 C.F.R. § 230.57. Injectors and feedwater pumps](230.57.md) · 129 words
+- [49 C.F.R. § 230.58. Flue plugs](230.58.md) · 103 words
+- [49 C.F.R. § 230.59. Fusible plugs](230.59.md) · 55 words
+- [49 C.F.R. § 230.60. Time of washing](230.60.md) · 129 words
+- [49 C.F.R. § 230.61. Arch tubes, water bar tubes, circulators and thermic siphons](230.61.md) · 150 words
+- [49 C.F.R. § 230.62. Dry pipe](230.62.md) · 42 words
+- [49 C.F.R. § 230.63. Smoke box, steam pipes and pressure parts](230.63.md) · 53 words
+- [49 C.F.R. § 230.64. Leaks under lagging](230.64.md) · 53 words
+- [49 C.F.R. § 230.65. Steam blocking view of engine crew](230.65.md) · 33 words
+
+## Part 230. Steam Locomotive Inspection and Maintenance Standards, Subpart C. Steam Locomotives and Tenders
+
+- [49 C.F.R. § 230.66. Design, construction, and maintenance](230.66.md) · 24 words
+- [49 C.F.R. § 230.67. Responsibility for inspection and repairs](230.67.md) · 77 words
+- [49 C.F.R. § 230.68. Speed indicators](230.68.md) · 37 words
+- [49 C.F.R. § 230.69. Ash pans](230.69.md) · 37 words
+- [49 C.F.R. § 230.70. Safe condition](230.70.md) · 139 words
+- [49 C.F.R. § 230.71. Orifice testing of compressors](230.71.md) · 248 words
+- [49 C.F.R. § 230.72. Testing main reservoirs](230.72.md) · 574 words
+- [49 C.F.R. § 230.73. Air gauges](230.73.md) · 88 words
+- [49 C.F.R. § 230.74. Time of cleaning](230.74.md) · 61 words
+- [49 C.F.R. § 230.75. Stenciling dates of tests and cleaning](230.75.md) · 49 words
+- [49 C.F.R. § 230.76. Piston travel](230.76.md) · 89 words
+- [49 C.F.R. § 230.77. Foundation brake gear](230.77.md) · 105 words
+- [49 C.F.R. § 230.78. Leakage](230.78.md) · 137 words
+- [49 C.F.R. § 230.79. Train signal system](230.79.md) · 37 words
+- [49 C.F.R. § 230.80. Cabs](230.80.md) · 193 words
+- [49 C.F.R. § 230.81. Cab aprons](230.81.md) · 80 words
+- [49 C.F.R. § 230.82. Fire doors](230.82.md) · 134 words
+- [49 C.F.R. § 230.83. Cylinder cocks](230.83.md) · 34 words
+- [49 C.F.R. § 230.84. Sanders](230.84.md) · 37 words
+- [49 C.F.R. § 230.85. Audible warning device](230.85.md) · 139 words
+- [49 C.F.R. § 230.86. Required illumination](230.86.md) · 171 words
+- [49 C.F.R. § 230.87. Cab lights](230.87.md) · 104 words
+- [49 C.F.R. § 230.88. Throttles](230.88.md) · 26 words
+- [49 C.F.R. § 230.89. Reverse gear](230.89.md) · 213 words
+- [49 C.F.R. § 230.90. Draw gear between steam locomotive and tender](230.90.md) · 266 words
+- [49 C.F.R. § 230.91. Chafing irons](230.91.md) · 26 words
+- [49 C.F.R. § 230.92. Draw gear and draft systems](230.92.md) · 23 words
+- [49 C.F.R. § 230.93. Pistons and piston rods](230.93.md) · 62 words
+- [49 C.F.R. § 230.94. Crossheads](230.94.md) · 28 words
+- [49 C.F.R. § 230.95. Guides](230.95.md) · 15 words
+- [49 C.F.R. § 230.96. Main, side, and valve motion rods](230.96.md) · 261 words
+- [49 C.F.R. § 230.97. Crank pins](230.97.md) · 45 words
+- [49 C.F.R. § 230.98. Driving, trailing, and engine truck axles](230.98.md) · 161 words
+- [49 C.F.R. § 230.99. Tender truck axles](230.99.md) · 108 words
+- [49 C.F.R. § 230.100. Defects in tender truck axles and journals](230.100.md) · 170 words
+- [49 C.F.R. § 230.101. Steam locomotive driving journal boxes](230.101.md) · 49 words
+- [49 C.F.R. § 230.102. Tender plain bearing journal boxes](230.102.md) · 217 words
+- [49 C.F.R. § 230.103. Tender roller bearing journal boxes](230.103.md) · 14 words
+- [49 C.F.R. § 230.104. Driving box shoes and wedges](230.104.md) · 16 words
+- [49 C.F.R. § 230.105. Lateral motion](230.105.md) · 138 words
+- [49 C.F.R. § 230.106. Steam locomotive frame](230.106.md) · 80 words
+- [49 C.F.R. § 230.107. Tender frame and body](230.107.md) · 181 words
+- [49 C.F.R. § 230.108. Steam locomotive leading and trailing trucks](230.108.md) · 98 words
+- [49 C.F.R. § 230.109. Tender trucks](230.109.md) · 354 words
+- [49 C.F.R. § 230.110. Pilots](230.110.md) · 50 words
+- [49 C.F.R. § 230.111. Spring rigging](230.111.md) · 156 words
+- [49 C.F.R. § 230.112. Wheels and tires](230.112.md) · 836 words
+- [49 C.F.R. § 230.113. Wheels and tire defects](230.113.md) · 432 words
+- [49 C.F.R. § 230.114. Wheel centers](230.114.md) · 218 words
+- [49 C.F.R. § 230.115. Feed water tanks](230.115.md) · 142 words
+- [49 C.F.R. § 230.116. Oil tanks](230.116.md) · 81 words

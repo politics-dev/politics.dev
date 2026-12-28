@@ -1,0 +1,435 @@
+# 14 C.F.R. Part 25. Airworthiness Standards: Transport Category Airplanes
+
+[Title 14. Aeronautics and Space](../README.md). Code id: `us/cfr/14`. 405 sections, 98,915 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 25. Airworthiness Standards: Transport Category Airplanes, Subpart A. General
+
+- [14 C.F.R. § 25.1. Applicability](25.1.md) · 45 words
+- [14 C.F.R. § 25.2. Special retroactive requirements](25.2.md) · 210 words
+- [14 C.F.R. § 25.3. Special provisions for ETOPS type design approvals](25.3.md) · 183 words
+- [14 C.F.R. § 25.4. Definitions](25.4.md) · 438 words
+- [14 C.F.R. § 25.5. Incorporations by reference](25.5.md) · 166 words
+
+## Part 25. Airworthiness Standards: Transport Category Airplanes, Subpart B. Flight
+
+- [14 C.F.R. § 25.21. Proof of compliance](25.21.md) · 657 words
+- [14 C.F.R. § 25.23. Load distribution limits](25.23.md) · 95 words
+- [14 C.F.R. § 25.25. Weight limits](25.25.md) · 210 words
+- [14 C.F.R. § 25.27. Center of gravity limits](25.27.md) · 56 words
+- [14 C.F.R. § 25.29. Empty weight and corresponding center of gravity](25.29.md) · 88 words
+- [14 C.F.R. § 25.31. Removable ballast](25.31.md) · 15 words
+- [14 C.F.R. § 25.33. Propeller speed and pitch limits](25.33.md) · 156 words
+- [14 C.F.R. § 25.101. General](25.101.md) · 555 words
+- [14 C.F.R. § 25.103. Stall speed](25.103.md) · 348 words
+- [14 C.F.R. § 25.105. Takeoff](25.105.md) · 312 words
+- [14 C.F.R. § 25.107. Takeoff speeds](25.107.md) · 722 words
+- [14 C.F.R. § 25.109. Accelerate-stop distance](25.109.md) · 968 words
+- [14 C.F.R. § 25.111. Takeoff path](25.111.md) · 620 words
+- [14 C.F.R. § 25.113. Takeoff distance and takeoff run](25.113.md) · 441 words
+- [14 C.F.R. § 25.115. Takeoff flight path](25.115.md) · 133 words
+- [14 C.F.R. § 25.117. Climb: general](25.117.md) · 38 words
+- [14 C.F.R. § 25.119. Landing climb: All-engines-operating](25.119.md) · 110 words
+- [14 C.F.R. § 25.121. Climb: One-engine-inoperative](25.121.md) · 828 words
+- [14 C.F.R. § 25.123. En route flight paths](25.123.md) · 292 words
+- [14 C.F.R. § 25.125. Landing](25.125.md) · 582 words
+- [14 C.F.R. § 25.143. General](25.143.md) · 988 words
+- [14 C.F.R. § 25.145. Longitudinal control](25.145.md) · 501 words
+- [14 C.F.R. § 25.147. Directional and lateral control](25.147.md) · 457 words
+- [14 C.F.R. § 25.149. Minimum control speed](25.149.md) · 999 words
+- [14 C.F.R. § 25.161. Trim](25.161.md) · 340 words
+- [14 C.F.R. § 25.171. General](25.171.md) · 47 words
+- [14 C.F.R. § 25.173. Static longitudinal stability](25.173.md) · 243 words
+- [14 C.F.R. § 25.175. Demonstration of static longitudinal stability](25.175.md) · 733 words
+- [14 C.F.R. § 25.177. Static lateral-directional stability](25.177.md) · 388 words
+- [14 C.F.R. § 25.181. Dynamic stability](25.181.md) · 86 words
+- [14 C.F.R. § 25.201. Stall demonstration](25.201.md) · 319 words
+- [14 C.F.R. § 25.203. Stall characteristics](25.203.md) · 203 words
+- [14 C.F.R. § 25.207. Stall warning](25.207.md) · 971 words
+- [14 C.F.R. § 25.231. Longitudinal stability and control](25.231.md) · 95 words
+- [14 C.F.R. § 25.233. Directional stability and control](25.233.md) · 137 words
+- [14 C.F.R. § 25.235. Taxiing condition](25.235.md) · 29 words
+- [14 C.F.R. § 25.237. Wind velocities](25.237.md) · 216 words
+- [14 C.F.R. § 25.239. Spray characteristics, control, and stability on water](25.239.md) · 224 words
+- [14 C.F.R. § 25.251. Vibration and buffeting](25.251.md) · 256 words
+- [14 C.F.R. § 25.253. High-speed characteristics](25.253.md) · 536 words
+- [14 C.F.R. § 25.255. Out-of-trim characteristics](25.255.md) · 552 words
+
+## Part 25. Airworthiness Standards: Transport Category Airplanes, Subpart C. Structure
+
+- [14 C.F.R. § 25.301. Loads](25.301.md) · 128 words
+- [14 C.F.R. § 25.302. Interaction of systems and structures](25.302.md) · 987 words
+- [14 C.F.R. § 25.303. Factor of safety](25.303.md) · 47 words
+- [14 C.F.R. § 25.305. Strength and deformation](25.305.md) · 280 words
+- [14 C.F.R. § 25.307. Proof of structure](25.307.md) · 140 words
+- [14 C.F.R. § 25.321. General](25.321.md) · 235 words
+- [14 C.F.R. § 25.331. Symmetric maneuvering conditions](25.331.md) · 814 words
+- [14 C.F.R. § 25.333. Flight maneuvering envelope](25.333.md) · 55 words
+- [14 C.F.R. § 25.335. Design airspeeds](25.335.md) · 788 words
+- [14 C.F.R. § 25.337. Limit maneuvering load factors](25.337.md) · 159 words
+- [14 C.F.R. § 25.341. Gust and turbulence loads](25.341.md) · 1,042 words
+- [14 C.F.R. § 25.343. Design fuel and oil loads](25.343.md) · 190 words
+- [14 C.F.R. § 25.345. High lift devices](25.345.md) · 347 words
+- [14 C.F.R. § 25.349. Rolling conditions](25.349.md) · 317 words
+- [14 C.F.R. § 25.351. Yaw maneuver conditions](25.351.md) · 239 words
+- [14 C.F.R. § 25.353. Rudder control reversal conditions](25.353.md) · 319 words
+- [14 C.F.R. § 25.361. Engine and auxiliary power unit torque](25.361.md) · 327 words
+- [14 C.F.R. § 25.362. Engine failure loads](25.362.md) · 114 words
+- [14 C.F.R. § 25.363. Side load on engine and auxiliary power unit mounts](25.363.md) · 92 words
+- [14 C.F.R. § 25.365. Pressurized compartment loads](25.365.md) · 544 words
+- [14 C.F.R. § 25.367. Unsymmetrical loads due to engine failure](25.367.md) · 239 words
+- [14 C.F.R. § 25.371. Gyroscopic loads](25.371.md) · 81 words
+- [14 C.F.R. § 25.373. Speed control devices](25.373.md) · 107 words
+- [14 C.F.R. § 25.391. Control surface loads: General](25.391.md) · 65 words
+- [14 C.F.R. § 25.393. Loads parallel to hinge line](25.393.md) · 62 words
+- [14 C.F.R. § 25.395. Control system](25.395.md) · 92 words
+- [14 C.F.R. § 25.397. Control system loads](25.397.md) · 299 words
+- [14 C.F.R. § 25.399. Dual control system](25.399.md) · 67 words
+- [14 C.F.R. § 25.405. Secondary control system](25.405.md) · 120 words
+- [14 C.F.R. § 25.407. Trim tab effects](25.407.md) · 108 words
+- [14 C.F.R. § 25.409. Tabs](25.409.md) · 107 words
+- [14 C.F.R. § 25.415. Ground gust conditions](25.415.md) · 667 words
+- [14 C.F.R. § 25.427. Unsymmetrical loads](25.427.md) · 179 words
+- [14 C.F.R. § 25.445. Auxiliary aerodynamic surfaces](25.445.md) · 117 words
+- [14 C.F.R. § 25.457. Wing flaps](25.457.md) · 38 words
+- [14 C.F.R. § 25.459. Special devices](25.459.md) · 20 words
+- [14 C.F.R. § 25.471. General](25.471.md) · 235 words
+- [14 C.F.R. § 25.473. Landing load conditions and assumptions](25.473.md) · 221 words
+- [14 C.F.R. § 25.477. Landing gear arrangement](25.477.md) · 26 words
+- [14 C.F.R. § 25.479. Level landing conditions](25.479.md) · 410 words
+- [14 C.F.R. § 25.481. Tail-down landing conditions](25.481.md) · 210 words
+- [14 C.F.R. § 25.483. One-gear landing conditions](25.483.md) · 74 words
+- [14 C.F.R. § 25.485. Side load conditions](25.485.md) · 117 words
+- [14 C.F.R. § 25.487. Rebound landing condition](25.487.md) · 85 words
+- [14 C.F.R. § 25.489. Ground handling conditions](25.489.md) · 55 words
+- [14 C.F.R. § 25.491. Taxi, takeoff and landing roll](25.491.md) · 45 words
+- [14 C.F.R. § 25.493. Braked roll conditions](25.493.md) · 494 words
+- [14 C.F.R. § 25.495. Turning](25.495.md) · 64 words
+- [14 C.F.R. § 25.497. Tail-wheel yawing](25.497.md) · 86 words
+- [14 C.F.R. § 25.499. Nose-wheel yaw and steering](25.499.md) · 345 words
+- [14 C.F.R. § 25.503. Pivoting](25.503.md) · 63 words
+- [14 C.F.R. § 25.507. Reversed braking](25.507.md) · 103 words
+- [14 C.F.R. § 25.509. Towing loads](25.509.md) · 447 words
+- [14 C.F.R. § 25.511. Ground load: unsymmetrical loads on multiple-wheel units](25.511.md) · 660 words
+- [14 C.F.R. § 25.519. Jacking and tie-down provisions](25.519.md) · 262 words
+- [14 C.F.R. § 25.521. General](25.521.md) · 83 words
+- [14 C.F.R. § 25.523. Design weights and center of gravity positions](25.523.md) · 80 words
+- [14 C.F.R. § 25.525. Application of loads](25.525.md) · 140 words
+- [14 C.F.R. § 25.527. Hull and main float load factors](25.527.md) · 284 words
+- [14 C.F.R. § 25.529. Hull and main float landing conditions](25.529.md) · 323 words
+- [14 C.F.R. § 25.531. Hull and main float takeoff condition](25.531.md) · 101 words
+- [14 C.F.R. § 25.533. Hull and main float bottom pressures](25.533.md) · 540 words
+- [14 C.F.R. § 25.535. Auxiliary float loads](25.535.md) · 610 words
+- [14 C.F.R. § 25.537. Seawing loads](25.537.md) · 10 words
+- [14 C.F.R. § 25.561. General](25.561.md) · 305 words
+- [14 C.F.R. § 25.562. Emergency landing dynamic conditions](25.562.md) · 611 words
+- [14 C.F.R. § 25.563. Structural ditching provisions](25.563.md) · 13 words
+- [14 C.F.R. § 25.571. Damage-tolerance and fatigue evaluation of structure](25.571.md) · 1,167 words
+- [14 C.F.R. § 25.581. Lightning protection](25.581.md) · 92 words
+
+## Part 25. Airworthiness Standards: Transport Category Airplanes, Subpart D. Design and Construction
+
+- [14 C.F.R. § 25.601. General](25.601.md) · 32 words
+- [14 C.F.R. § 25.603. Materials](25.603.md) · 75 words
+- [14 C.F.R. § 25.605. Fabrication methods](25.605.md) · 54 words
+- [14 C.F.R. § 25.607. Fasteners](25.607.md) · 122 words
+- [14 C.F.R. § 25.609. Protection of structure](25.609.md) · 42 words
+- [14 C.F.R. § 25.611. Accessibility provisions](25.611.md) · 100 words
+- [14 C.F.R. § 25.613. Material strength properties and material design values](25.613.md) · 233 words
+- [14 C.F.R. § 25.619. Special factors](25.619.md) · 60 words
+- [14 C.F.R. § 25.621. Casting factors](25.621.md) · 919 words
+- [14 C.F.R. § 25.623. Bearing factors](25.623.md) · 59 words
+- [14 C.F.R. § 25.625. Fitting factors](25.625.md) · 170 words
+- [14 C.F.R. § 25.629. Aeroelastic stability requirements](25.629.md) · 866 words
+- [14 C.F.R. § 25.631. Bird strike damage](25.631.md) · 99 words
+- [14 C.F.R. § 25.651. Proof of strength](25.651.md) · 51 words
+- [14 C.F.R. § 25.655. Installation](25.655.md) · 69 words
+- [14 C.F.R. § 25.657. Hinges](25.657.md) · 89 words
+- [14 C.F.R. § 25.671. General](25.671.md) · 431 words
+- [14 C.F.R. § 25.672. Stability augmentation and automatic and power-operated systems](25.672.md) · 269 words
+- [14 C.F.R. § 25.675. Stops](25.675.md) · 75 words
+- [14 C.F.R. § 25.677. Trim systems](25.677.md) · 163 words
+- [14 C.F.R. § 25.679. Control system gust locks](25.679.md) · 102 words
+- [14 C.F.R. § 25.681. Limit load static tests](25.681.md) · 75 words
+- [14 C.F.R. § 25.683. Operation tests](25.683.md) · 171 words
+- [14 C.F.R. § 25.685. Control system details](25.685.md) · 78 words
+- [14 C.F.R. § 25.689. Cable systems](25.689.md) · 201 words
+- [14 C.F.R. § 25.693. Joints](25.693.md) · 72 words
+- [14 C.F.R. § 25.697. Lift and drag devices, controls](25.697.md) · 180 words
+- [14 C.F.R. § 25.699. Lift and drag device indicator](25.699.md) · 124 words
+- [14 C.F.R. § 25.701. Flap and slat interconnection](25.701.md) · 205 words
+- [14 C.F.R. § 25.703. Takeoff warning system](25.703.md) · 179 words
+- [14 C.F.R. § 25.721. General](25.721.md) · 273 words
+- [14 C.F.R. § 25.723. Shock absorption tests](25.723.md) · 204 words
+- [14 C.F.R. § 25.729. Retracting mechanism](25.729.md) · 705 words
+- [14 C.F.R. § 25.731. Wheels](25.731.md) · 111 words
+- [14 C.F.R. § 25.733. Tires](25.733.md) · 614 words
+- [14 C.F.R. § 25.735. Brakes and braking systems](25.735.md) · 866 words
+- [14 C.F.R. § 25.737. Skis](25.737.md) · 31 words
+- [14 C.F.R. § 25.751. Main float buoyancy](25.751.md) · 41 words
+- [14 C.F.R. § 25.753. Main float design](25.753.md) · 14 words
+- [14 C.F.R. § 25.755. Hulls](25.755.md) · 59 words
+- [14 C.F.R. § 25.771. Pilot compartment](25.771.md) · 179 words
+- [14 C.F.R. § 25.772. Pilot compartment doors](25.772.md) · 111 words
+- [14 C.F.R. § 25.773. Pilot compartment view](25.773.md) · 803 words
+- [14 C.F.R. § 25.775. Windshields and windows](25.775.md) · 350 words
+- [14 C.F.R. § 25.777. Cockpit controls](25.777.md) · 334 words
+- [14 C.F.R. § 25.779. Motion and effect of cockpit controls](25.779.md) · 222 words
+- [14 C.F.R. § 25.781. Cockpit control knob shape](25.781.md) · 22 words
+- [14 C.F.R. § 25.783. Fuselage doors](25.783.md) · 1,507 words
+- [14 C.F.R. § 25.785. Seats, berths, safety belts, and harnesses](25.785.md) · 911 words
+- [14 C.F.R. § 25.787. Stowage compartments](25.787.md) · 233 words
+- [14 C.F.R. § 25.789. Retention of items of mass in passenger and crew compartments and galleys](25.789.md) · 85 words
+- [14 C.F.R. § 25.791. Passenger information signs and placards](25.791.md) · 211 words
+- [14 C.F.R. § 25.793. Floor surfaces](25.793.md) · 19 words
+- [14 C.F.R. § 25.795. Security considerations](25.795.md) · 1,089 words
+- [14 C.F.R. § 25.801. Ditching](25.801.md) · 266 words
+- [14 C.F.R. § 25.803. Emergency evacuation](25.803.md) · 140 words
+- [14 C.F.R. § 25.807. Emergency exits](25.807.md) · 1,757 words
+- [14 C.F.R. § 25.809. Emergency exit arrangement](25.809.md) · 583 words
+- [14 C.F.R. § 25.810. Emergency egress assist means and escape routes](25.810.md) · 1,089 words
+- [14 C.F.R. § 25.811. Emergency exit marking](25.811.md) · 698 words
+- [14 C.F.R. § 25.812. Emergency lighting](25.812.md) · 1,459 words
+- [14 C.F.R. § 25.813. Emergency exit access](25.813.md) · 1,228 words
+- [14 C.F.R. § 25.815. Width of aisle](25.815.md) · 103 words
+- [14 C.F.R. § 25.817. Maximum number of seats abreast](25.817.md) · 26 words
+- [14 C.F.R. § 25.819. Lower deck service compartments (including galleys)](25.819.md) · 455 words
+- [14 C.F.R. § 25.820. Lavatory doors](25.820.md) · 37 words
+- [14 C.F.R. § 25.831. Ventilation](25.831.md) · 456 words
+- [14 C.F.R. § 25.832. Cabin ozone concentration](25.832.md) · 152 words
+- [14 C.F.R. § 25.833. Combustion heating systems](25.833.md) · 5 words
+- [14 C.F.R. § 25.841. Pressurized cabins](25.841.md) · 813 words
+- [14 C.F.R. § 25.843. Tests for pressurized cabins](25.843.md) · 173 words
+- [14 C.F.R. § 25.851. Fire extinguishers](25.851.md) · 451 words
+- [14 C.F.R. § 25.853. Compartment interiors](25.853.md) · 448 words
+- [14 C.F.R. § 25.854. Lavatory fire protection](25.854.md) · 97 words
+- [14 C.F.R. § 25.855. Cargo or baggage compartments](25.855.md) · 395 words
+- [14 C.F.R. § 25.856. Thermal/Acoustic insulation materials](25.856.md) · 125 words
+- [14 C.F.R. § 25.857. Cargo compartment classification](25.857.md) · 457 words
+- [14 C.F.R. § 25.858. Cargo or baggage compartment smoke or fire detection systems](25.858.md) · 114 words
+- [14 C.F.R. § 25.859. Combustion heater fire protection](25.859.md) · 778 words
+- [14 C.F.R. § 25.863. Flammable fluid fire protection](25.863.md) · 201 words
+- [14 C.F.R. § 25.865. Fire protection of flight controls, engine mounts, and other flight structure](25.865.md) · 50 words
+- [14 C.F.R. § 25.867. Fire protection: other components](25.867.md) · 62 words
+- [14 C.F.R. § 25.869. Fire protection: systems](25.869.md) · 176 words
+- [14 C.F.R. § 25.871. Leveling means](25.871.md) · 17 words
+- [14 C.F.R. § 25.875. Reinforcement near propellers](25.875.md) · 52 words
+- [14 C.F.R. § 25.899. Electrical bonding and protection against static electricity](25.899.md) · 84 words
+
+## Part 25. Airworthiness Standards: Transport Category Airplanes, Subpart E. Powerplant
+
+- [14 C.F.R. § 25.901. Installation](25.901.md) · 193 words
+- [14 C.F.R. § 25.903. Engines](25.903.md) · 652 words
+- [14 C.F.R. § 25.904. Automatic takeoff thrust control system (ATTCS)](25.904.md) · 41 words
+- [14 C.F.R. § 25.905. Propellers](25.905.md) · 106 words
+- [14 C.F.R. § 25.907. Propeller vibration and fatigue](25.907.md) · 259 words
+- [14 C.F.R. § 25.925. Propeller clearance](25.925.md) · 225 words
+- [14 C.F.R. § 25.929. Propeller deicing](25.929.md) · 81 words
+- [14 C.F.R. § 25.933. Reversing systems](25.933.md) · 321 words
+- [14 C.F.R. § 25.934. Turbojet engine thrust reverser system tests](25.934.md) · 16 words
+- [14 C.F.R. § 25.937. Turbopropeller-drag limiting systems](25.937.md) · 67 words
+- [14 C.F.R. § 25.939. Turbine engine operating characteristics](25.939.md) · 73 words
+- [14 C.F.R. § 25.941. Inlet, engine, and exhaust compatibility](25.941.md) · 147 words
+- [14 C.F.R. § 25.943. Negative acceleration](25.943.md) · 59 words
+- [14 C.F.R. § 25.945. Thrust or power augmentation system](25.945.md) · 285 words
+- [14 C.F.R. § 25.951. General](25.951.md) · 171 words
+- [14 C.F.R. § 25.952. Fuel system analysis and test](25.952.md) · 75 words
+- [14 C.F.R. § 25.953. Fuel system independence](25.953.md) · 42 words
+- [14 C.F.R. § 25.954. Fuel system lightning protection](25.954.md) · 262 words
+- [14 C.F.R. § 25.955. Fuel flow](25.955.md) · 277 words
+- [14 C.F.R. § 25.957. Flow between interconnected tanks](25.957.md) · 37 words
+- [14 C.F.R. § 25.959. Unusable fuel supply](25.959.md) · 59 words
+- [14 C.F.R. § 25.961. Fuel system hot weather operation](25.961.md) · 392 words
+- [14 C.F.R. § 25.963. Fuel tanks: general](25.963.md) · 697 words
+- [14 C.F.R. § 25.965. Fuel tank tests](25.965.md) · 538 words
+- [14 C.F.R. § 25.967. Fuel tank installations](25.967.md) · 223 words
+- [14 C.F.R. § 25.969. Fuel tank expansion space](25.969.md) · 56 words
+- [14 C.F.R. § 25.971. Fuel tank sump](25.971.md) · 128 words
+- [14 C.F.R. § 25.973. Fuel tank filler connection](25.973.md) · 80 words
+- [14 C.F.R. § 25.975. Fuel tank vents and carburetor vapor vents](25.975.md) · 298 words
+- [14 C.F.R. § 25.977. Fuel tank outlet](25.977.md) · 108 words
+- [14 C.F.R. § 25.979. Pressure fueling system](25.979.md) · 232 words
+- [14 C.F.R. § 25.981. Fuel tank explosion prevention](25.981.md) · 680 words
+- [14 C.F.R. § 25.991. Fuel pumps](25.991.md) · 121 words
+- [14 C.F.R. § 25.993. Fuel system lines and fittings](25.993.md) · 136 words
+- [14 C.F.R. § 25.994. Fuel system components](25.994.md) · 49 words
+- [14 C.F.R. § 25.995. Fuel valves](25.995.md) · 42 words
+- [14 C.F.R. § 25.997. Fuel strainer or filter](25.997.md) · 181 words
+- [14 C.F.R. § 25.999. Fuel system drains](25.999.md) · 94 words
+- [14 C.F.R. § 25.1001. Fuel jettisoning system](25.1001.md) · 557 words
+- [14 C.F.R. § 25.1011. General](25.1011.md) · 164 words
+- [14 C.F.R. § 25.1013. Oil tanks](25.1013.md) · 339 words
+- [14 C.F.R. § 25.1015. Oil tank tests](25.1015.md) · 116 words
+- [14 C.F.R. § 25.1017. Oil lines and fittings](25.1017.md) · 88 words
+- [14 C.F.R. § 25.1019. Oil strainer or filter](25.1019.md) · 275 words
+- [14 C.F.R. § 25.1021. Oil system drains](25.1021.md) · 35 words
+- [14 C.F.R. § 25.1023. Oil radiators](25.1023.md) · 56 words
+- [14 C.F.R. § 25.1025. Oil valves](25.1025.md) · 67 words
+- [14 C.F.R. § 25.1027. Propeller feathering system](25.1027.md) · 123 words
+- [14 C.F.R. § 25.1041. General](25.1041.md) · 55 words
+- [14 C.F.R. § 25.1043. Cooling tests](25.1043.md) · 333 words
+- [14 C.F.R. § 25.1045. Cooling test procedures](25.1045.md) · 370 words
+- [14 C.F.R. § 25.1091. Air induction](25.1091.md) · 291 words
+- [14 C.F.R. § 25.1093. Induction system icing protection](25.1093.md) · 666 words
+- [14 C.F.R. § 25.1101. Carburetor air preheater design](25.1101.md) · 46 words
+- [14 C.F.R. § 25.1103. Induction system ducts and air duct systems](25.1103.md) · 286 words
+- [14 C.F.R. § 25.1105. Induction system screens](25.1105.md) · 68 words
+- [14 C.F.R. § 25.1107. Inter-coolers and after-coolers](25.1107.md) · 24 words
+- [14 C.F.R. § 25.1121. General](25.1121.md) · 244 words
+- [14 C.F.R. § 25.1123. Exhaust piping](25.1123.md) · 69 words
+- [14 C.F.R. § 25.1125. Exhaust heat exchangers](25.1125.md) · 178 words
+- [14 C.F.R. § 25.1127. Exhaust driven turbo-superchargers](25.1127.md) · 106 words
+- [14 C.F.R. § 25.1141. Powerplant controls: general](25.1141.md) · 204 words
+- [14 C.F.R. § 25.1142. Auxiliary power unit controls](25.1142.md) · 20 words
+- [14 C.F.R. § 25.1143. Engine controls](25.1143.md) · 149 words
+- [14 C.F.R. § 25.1145. Ignition switches](25.1145.md) · 67 words
+- [14 C.F.R. § 25.1147. Mixture controls](25.1147.md) · 90 words
+- [14 C.F.R. § 25.1149. Propeller speed and pitch controls](25.1149.md) · 69 words
+- [14 C.F.R. § 25.1153. Propeller feathering controls](25.1153.md) · 56 words
+- [14 C.F.R. § 25.1155. Reverse thrust and propeller pitch settings below the flight regime](25.1155.md) · 62 words
+- [14 C.F.R. § 25.1157. Carburetor air temperature controls](25.1157.md) · 12 words
+- [14 C.F.R. § 25.1159. Supercharger controls](25.1159.md) · 26 words
+- [14 C.F.R. § 25.1161. Fuel jettisoning system controls](25.1161.md) · 28 words
+- [14 C.F.R. § 25.1163. Powerplant accessories](25.1163.md) · 110 words
+- [14 C.F.R. § 25.1165. Engine ignition systems](25.1165.md) · 274 words
+- [14 C.F.R. § 25.1167. Accessory gearboxes](25.1167.md) · 89 words
+- [14 C.F.R. § 25.1181. Designated fire zones; regions included](25.1181.md) · 108 words
+- [14 C.F.R. § 25.1182. Nacelle areas behind firewalls, and engine pod attaching structures containing flammable fluid lines](25.1182.md) · 89 words
+- [14 C.F.R. § 25.1183. Flammable fluid-carrying components](25.1183.md) · 218 words
+- [14 C.F.R. § 25.1185. Flammable fluids](25.1185.md) · 131 words
+- [14 C.F.R. § 25.1187. Drainage and ventilation of fire zones](25.1187.md) · 166 words
+- [14 C.F.R. § 25.1189. Shutoff means](25.1189.md) · 274 words
+- [14 C.F.R. § 25.1191. Firewalls](25.1191.md) · 95 words
+- [14 C.F.R. § 25.1192. Engine accessory section diaphragm](25.1192.md) · 34 words
+- [14 C.F.R. § 25.1193. Cowling and nacelle skin](25.1193.md) · 189 words
+- [14 C.F.R. § 25.1195. Fire extinguishing systems](25.1195.md) · 190 words
+- [14 C.F.R. § 25.1197. Fire extinguishing agents](25.1197.md) · 163 words
+- [14 C.F.R. § 25.1199. Extinguishing agent containers](25.1199.md) · 172 words
+- [14 C.F.R. § 25.1201. Fire extinguishing system materials](25.1201.md) · 32 words
+- [14 C.F.R. § 25.1203. Fire detector system](25.1203.md) · 333 words
+- [14 C.F.R. § 25.1207. Compliance](25.1207.md) · 51 words
+
+## Part 25. Airworthiness Standards: Transport Category Airplanes, Subpart F. Equipment
+
+- [14 C.F.R. § 25.1301. Function and installation](25.1301.md) · 47 words
+- [14 C.F.R. § 25.1302. Installed systems and equipment for use by the flightcrew](25.1302.md) · 323 words
+- [14 C.F.R. § 25.1303. Flight and navigation instruments](25.1303.md) · 300 words
+- [14 C.F.R. § 25.1305. Powerplant instruments](25.1305.md) · 729 words
+- [14 C.F.R. § 25.1307. Miscellaneous equipment](25.1307.md) · 119 words
+- [14 C.F.R. § 25.1309. Equipment, systems, and installations](25.1309.md) · 527 words
+- [14 C.F.R. § 25.1310. Power source capacity and distribution](25.1310.md) · 187 words
+- [14 C.F.R. § 25.1316. Electrical and electronic system lightning protection](25.1316.md) · 127 words
+- [14 C.F.R. § 25.1317. High-intensity Radiated Fields (HIRF) Protection](25.1317.md) · 372 words
+- [14 C.F.R. § 25.1321. Arrangement and visibility](25.1321.md) · 259 words
+- [14 C.F.R. § 25.1322. Flightcrew alerting](25.1322.md) · 404 words
+- [14 C.F.R. § 25.1323. Airspeed indicating system](25.1323.md) · 612 words
+- [14 C.F.R. § 25.1324. Angle of attack system](25.1324.md) · 145 words
+- [14 C.F.R. § 25.1325. Static pressure systems](25.1325.md) · 667 words
+- [14 C.F.R. § 25.1326. Pitot heat indication systems](25.1326.md) · 99 words
+- [14 C.F.R. § 25.1327. Magnetic direction indicator](25.1327.md) · 42 words
+- [14 C.F.R. § 25.1329. Flight guidance system](25.1329.md) · 715 words
+- [14 C.F.R. § 25.1331. Instruments using a power supply](25.1331.md) · 211 words
+- [14 C.F.R. § 25.1333. Instrument systems](25.1333.md) · 164 words
+- [14 C.F.R. § 25.1337. Powerplant instruments](25.1337.md) · 417 words
+- [14 C.F.R. § 25.1351. General](25.1351.md) · 390 words
+- [14 C.F.R. § 25.1353. Electrical equipment and installations](25.1353.md) · 362 words
+- [14 C.F.R. § 25.1355. Distribution system](25.1355.md) · 73 words
+- [14 C.F.R. § 25.1357. Circuit protective devices](25.1357.md) · 286 words
+- [14 C.F.R. § 25.1360. Precautions against injury](25.1360.md) · 58 words
+- [14 C.F.R. § 25.1362. Electrical supplies for emergency conditions](25.1362.md) · 47 words
+- [14 C.F.R. § 25.1363. Electrical system tests](25.1363.md) · 103 words
+- [14 C.F.R. § 25.1365. Electrical appliances, motors, and transformers](25.1365.md) · 185 words
+- [14 C.F.R. § 25.1381. Instrument lights](25.1381.md) · 80 words
+- [14 C.F.R. § 25.1383. Landing lights](25.1383.md) · 84 words
+- [14 C.F.R. § 25.1385. Position light system installation](25.1385.md) · 158 words
+- [14 C.F.R. § 25.1387. Position light system dihedral angles](25.1387.md) · 247 words
+- [14 C.F.R. § 25.1389. Position light distribution and intensities](25.1389.md) · 340 words
+- [14 C.F.R. § 25.1391. Minimum intensities in the horizontal plane of forward and rear position lights](25.1391.md) · 78 words
+- [14 C.F.R. § 25.1393. Minimum intensities in any vertical plane of forward and rear position lights](25.1393.md) · 86 words
+- [14 C.F.R. § 25.1395. Maximum intensities in overlapping beams of forward and rear position lights](25.1395.md) · 174 words
+- [14 C.F.R. § 25.1397. Color specifications](25.1397.md) · 108 words
+- [14 C.F.R. § 25.1399. Riding light](25.1399.md) · 60 words
+- [14 C.F.R. § 25.1401. Anticollision light system](25.1401.md) · 433 words
+- [14 C.F.R. § 25.1403. Wing icing detection lights](25.1403.md) · 72 words
+- [14 C.F.R. § 25.1411. General](25.1411.md) · 312 words
+- [14 C.F.R. § 25.1415. Ditching equipment](25.1415.md) · 189 words
+- [14 C.F.R. § 25.1419. Ice protection](25.1419.md) · 469 words
+- [14 C.F.R. § 25.1420. Supercooled large drop icing conditions](25.1420.md) · 507 words
+- [14 C.F.R. § 25.1421. Megaphones](25.1421.md) · 31 words
+- [14 C.F.R. § 25.1423. Public address system](25.1423.md) · 260 words
+- [14 C.F.R. § 25.1431. Electronic equipment](25.1431.md) · 118 words
+- [14 C.F.R. § 25.1433. Vacuum systems](25.1433.md) · 34 words
+- [14 C.F.R. § 25.1435. Hydraulic systems](25.1435.md) · 606 words
+- [14 C.F.R. § 25.1438. Pressurization and pneumatic systems](25.1438.md) · 83 words
+- [14 C.F.R. § 25.1439. Protective breathing equipment](25.1439.md) · 442 words
+- [14 C.F.R. § 25.1441. Oxygen equipment and supply](25.1441.md) · 95 words
+- [14 C.F.R. § 25.1443. Minimum mass flow of supplemental oxygen](25.1443.md) · 410 words
+- [14 C.F.R. § 25.1445. Equipment standards for the oxygen distributing system](25.1445.md) · 86 words
+- [14 C.F.R. § 25.1447. Equipment standards for oxygen dispensing units](25.1447.md) · 566 words
+- [14 C.F.R. § 25.1449. Means for determining use of oxygen](25.1449.md) · 20 words
+- [14 C.F.R. § 25.1450. Chemical oxygen generators](25.1450.md) · 178 words
+- [14 C.F.R. § 25.1453. Protection of oxygen equipment from rupture](25.1453.md) · 34 words
+- [14 C.F.R. § 25.1455. Draining of fluids subject to freezing](25.1455.md) · 40 words
+- [14 C.F.R. § 25.1457. Cockpit voice recorders](25.1457.md) · 950 words
+- [14 C.F.R. § 25.1459. Flight data recorders](25.1459.md) · 547 words
+- [14 C.F.R. § 25.1461. Equipment containing high energy rotors](25.1461.md) · 145 words
+
+## Part 25. Airworthiness Standards: Transport Category Airplanes, Subpart G. Operating Limitations and Information
+
+- [14 C.F.R. § 25.1501. General](25.1501.md) · 47 words
+- [14 C.F.R. § 25.1503. Airspeed limitations: general](25.1503.md) · 26 words
+- [14 C.F.R. § 25.1505. Maximum operating limit speed](25.1505.md) · 119 words
+- [14 C.F.R. § 25.1507. Maneuvering speed](25.1507.md) · 21 words
+- [14 C.F.R. § 25.1511. Flap extended speed](25.1511.md) · 34 words
+- [14 C.F.R. § 25.1513. Minimum control speed](25.1513.md) · 16 words
+- [14 C.F.R. § 25.1515. Landing gear speeds](25.1515.md) · 97 words
+- [14 C.F.R. § 25.1516. Other speed limitations](25.1516.md) · 9 words
+- [14 C.F.R. § 25.1517. Rough air speed, V](25.1517.md) · 119 words
+- [14 C.F.R. § 25.1519. Weight, center of gravity, and weight distribution](25.1519.md) · 22 words
+- [14 C.F.R. § 25.1521. Powerplant limitations](25.1521.md) · 341 words
+- [14 C.F.R. § 25.1522. Auxiliary power unit limitations](25.1522.md) · 30 words
+- [14 C.F.R. § 25.1523. Minimum flight crew](25.1523.md) · 63 words
+- [14 C.F.R. § 25.1525. Kinds of operation](25.1525.md) · 27 words
+- [14 C.F.R. § 25.1527. Ambient air temperature and operating altitude](25.1527.md) · 28 words
+- [14 C.F.R. § 25.1529. Instructions for Continued Airworthiness](25.1529.md) · 56 words
+- [14 C.F.R. § 25.1531. Maneuvering flight load factors](25.1531.md) · 21 words
+- [14 C.F.R. § 25.1533. Additional operating limitations](25.1533.md) · 294 words
+- [14 C.F.R. § 25.1535. ETOPS approval](25.1535.md) · 24 words
+- [14 C.F.R. § 25.1541. General](25.1541.md) · 64 words
+- [14 C.F.R. § 25.1543. Instrument markings: general](25.1543.md) · 46 words
+- [14 C.F.R. § 25.1545. Airspeed limitation information](25.1545.md) · 18 words
+- [14 C.F.R. § 25.1547. Magnetic direction indicator](25.1547.md) · 70 words
+- [14 C.F.R. § 25.1549. Powerplant and auxiliary power unit instruments](25.1549.md) · 106 words
+- [14 C.F.R. § 25.1551. Oil quantity indication](25.1551.md) · 17 words
+- [14 C.F.R. § 25.1553. Fuel quantity indicator](25.1553.md) · 44 words
+- [14 C.F.R. § 25.1555. Control markings](25.1555.md) · 177 words
+- [14 C.F.R. § 25.1557. Miscellaneous markings and placards](25.1557.md) · 210 words
+- [14 C.F.R. § 25.1561. Safety equipment](25.1561.md) · 99 words
+- [14 C.F.R. § 25.1563. Airspeed placard](25.1563.md) · 25 words
+- [14 C.F.R. § 25.1581. General](25.1581.md) · 132 words
+- [14 C.F.R. § 25.1583. Operating limitations](25.1583.md) · 527 words
+- [14 C.F.R. § 25.1585. Operating procedures](25.1585.md) · 237 words
+- [14 C.F.R. § 25.1587. Performance information](25.1587.md) · 245 words
+
+## Part 25. Airworthiness Standards: Transport Category Airplanes, Subpart H. Electrical Wiring Interconnection Systems (EWIS)
+
+- [14 C.F.R. § 25.1701. Definition](25.1701.md) · 290 words
+- [14 C.F.R. § 25.1703. Function and installation: EWIS](25.1703.md) · 145 words
+- [14 C.F.R. § 25.1705. Systems and functions: EWIS](25.1705.md) · 158 words
+- [14 C.F.R. § 25.1707. System separation: EWIS](25.1707.md) · 654 words
+- [14 C.F.R. § 25.1709. System safety: EWIS](25.1709.md) · 35 words
+- [14 C.F.R. § 25.1711. Component identification: EWIS](25.1711.md) · 200 words
+- [14 C.F.R. § 25.1713. Fire protection: EWIS](25.1713.md) · 87 words
+- [14 C.F.R. § 25.1715. Electrical bonding and protection against static electricity: EWIS](25.1715.md) · 64 words
+- [14 C.F.R. § 25.1717. Circuit protective devices: EWIS](25.1717.md) · 38 words
+- [14 C.F.R. § 25.1719. Accessibility provisions: EWIS](25.1719.md) · 18 words
+- [14 C.F.R. § 25.1721. Protection of EWIS](25.1721.md) · 108 words
+- [14 C.F.R. § 25.1723. Flammable fluid fire protection: EWIS](25.1723.md) · 34 words
+- [14 C.F.R. § 25.1725. Powerplants: EWIS](25.1725.md) · 94 words
+- [14 C.F.R. § 25.1727. Flammable fluid shutoff means: EWIS](25.1727.md) · 45 words
+- [14 C.F.R. § 25.1729. Instructions for Continued Airworthiness: EWIS](25.1729.md) · 29 words
+- [14 C.F.R. § 25.1731. Powerplant and APU fire detector system: EWIS](25.1731.md) · 98 words
+- [14 C.F.R. § 25.1733. Fire detector systems, general: EWIS](25.1733.md) · 35 words
+
+## Part 25. Airworthiness Standards: Transport Category Airplanes, Subpart I. Special Federal Aviation Regulations
+
+- [14 C.F.R. § 25.1801. SFAR No. 111—Lavatory Oxygen Systems](25.1801.md) · 13 words

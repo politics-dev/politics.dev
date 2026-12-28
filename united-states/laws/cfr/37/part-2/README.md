@@ -1,0 +1,156 @@
+# 37 C.F.R. Part 2. Rules of Practice in Trademark Cases
+
+[Title 37. Patents, Trademarks, and Copyrights](../README.md). Code id: `us/cfr/37`. 150 sections, 64,454 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 2. Rules of Practice in Trademark Cases
+
+- [37 C.F.R. § 2.2. Definitions](2.2.md) · 992 words
+- [37 C.F.R. § 2.6. Trademark fees](2.6.md) · 1,584 words
+- [37 C.F.R. § 2.7. Fastener recordal fees](2.7.md) · 23 words
+- [37 C.F.R. § 2.11. Requirement for representation](2.11.md) · 298 words
+- [37 C.F.R. § 2.17. Recognition for representation](2.17.md) · 827 words
+- [37 C.F.R. § 2.18. Correspondence, with whom held](2.18.md) · 364 words
+- [37 C.F.R. § 2.19. Revocation or withdrawal of attorney](2.19.md) · 402 words
+- [37 C.F.R. § 2.20. Declarations in lieu of oaths](2.20.md) · 92 words
+- [37 C.F.R. § 2.21. Requirements for receiving a filing date](2.21.md) · 192 words
+- [37 C.F.R. § 2.22. Requirements for a base application](2.22.md) · 663 words
+- [37 C.F.R. § 2.23. Requirement to correspond electronically with the Office and duty to monitor status](2.23.md) · 226 words
+- [37 C.F.R. § 2.24. Designation and revocation of domestic representative by foreign applicant](2.24.md) · 92 words
+- [37 C.F.R. § 2.25. Documents not returnable](2.25.md) · 29 words
+- [37 C.F.R. § 2.27. Pending trademark application index; access to applications](2.27.md) · 248 words
+- [37 C.F.R. § 2.32. Requirements for a complete trademark or service mark application](2.32.md) · 456 words
+- [37 C.F.R. § 2.33. Verified statement for a trademark or service mark](2.33.md) · 564 words
+- [37 C.F.R. § 2.34. Bases for filing a trademark or service mark application](2.34.md) · 878 words
+- [37 C.F.R. § 2.35. Adding, deleting, or substituting bases](2.35.md) · 392 words
+- [37 C.F.R. § 2.36. Identification of prior registrations](2.36.md) · 38 words
+- [37 C.F.R. § 2.37. Description of mark](2.37.md) · 42 words
+- [37 C.F.R. § 2.38. Use by predecessor or by related companies](2.38.md) · 117 words
+- [37 C.F.R. § 2.41. Proof of distinctiveness under section 2(f)](2.41.md) · 1,036 words
+- [37 C.F.R. § 2.42. Concurrent use](2.42.md) · 339 words
+- [37 C.F.R. § 2.43. Service mark](2.43.md) · 38 words
+- [37 C.F.R. § 2.44. Requirements for a complete collective mark application](2.44.md) · 1,311 words
+- [37 C.F.R. § 2.45. Requirements for a complete certification mark application; restriction on certification mark application](2.45.md) · 1,400 words
+- [37 C.F.R. § 2.46. Principal Register](2.46.md) · 44 words
+- [37 C.F.R. § 2.47. Supplemental Register](2.47.md) · 160 words
+- [37 C.F.R. § 2.48. Office does not issue duplicate registrations](2.48.md) · 34 words
+- [37 C.F.R. § 2.51. Drawing required](2.51.md) · 199 words
+- [37 C.F.R. § 2.52. Types of drawings and format for drawings](2.52.md) · 539 words
+- [37 C.F.R. § 2.53. Requirements for drawings filed through the TEAS](2.53.md) · 167 words
+- [37 C.F.R. § 2.54. Requirements for drawings submitted on paper](2.54.md) · 182 words
+- [37 C.F.R. § 2.56. Specimens](2.56.md) · 551 words
+- [37 C.F.R. § 2.59. Filing substitute specimen(s)](2.59.md) · 247 words
+- [37 C.F.R. § 2.61. Action by examiner](2.61.md) · 89 words
+- [37 C.F.R. § 2.62. Procedure for submitting response](2.62.md) · 255 words
+- [37 C.F.R. § 2.63. Action after response](2.63.md) · 655 words
+- [37 C.F.R. § 2.64. Reinstatement of applications and registrations abandoned, cancelled, or expired due to Office error](2.64.md) · 661 words
+- [37 C.F.R. § 2.65. Abandonment](2.65.md) · 263 words
+- [37 C.F.R. § 2.66. Revival of applications abandoned in full or in part due to unintentional delay](2.66.md) · 907 words
+- [37 C.F.R. § 2.67. Suspension of action by the Patent and Trademark Office](2.67.md) · 192 words
+- [37 C.F.R. § 2.68. Express abandonment (withdrawal) of application](2.68.md) · 123 words
+- [37 C.F.R. § 2.69. Compliance with other laws](2.69.md) · 52 words
+- [37 C.F.R. § 2.71. Amendments to correct informalities](2.71.md) · 340 words
+- [37 C.F.R. § 2.72. Amendments to description or drawing of the mark](2.72.md) · 293 words
+- [37 C.F.R. § 2.73. Amendment to recite concurrent use](2.73.md) · 66 words
+- [37 C.F.R. § 2.74. Form and signature of amendment](2.74.md) · 123 words
+- [37 C.F.R. § 2.75. Amendment to change application to different register](2.75.md) · 152 words
+- [37 C.F.R. § 2.76. Amendment to allege use](2.76.md) · 927 words
+- [37 C.F.R. § 2.77. Amendments between notice of allowance and statement of use](2.77.md) · 135 words
+- [37 C.F.R. § 2.80. Publication for opposition](2.80.md) · 61 words
+- [37 C.F.R. § 2.81. Post publication](2.81.md) · 137 words
+- [37 C.F.R. § 2.82. Marks on Supplemental Register published only upon registration](2.82.md) · 60 words
+- [37 C.F.R. § 2.83. Conflicting marks](2.83.md) · 144 words
+- [37 C.F.R. § 2.84. Jurisdiction over published applications](2.84.md) · 255 words
+- [37 C.F.R. § 2.85. Classification schedules](2.85.md) · 565 words
+- [37 C.F.R. § 2.86. Multiple-class applications](2.86.md) · 635 words
+- [37 C.F.R. § 2.87. Dividing an application](2.87.md) · 866 words
+- [37 C.F.R. § 2.88. Statement of use after notice of allowance](2.88.md) · 1,180 words
+- [37 C.F.R. § 2.89. Extensions of time for filing a statement of use](2.89.md) · 1,510 words
+- [37 C.F.R. § 2.91. Petition for expungement or reexamination](2.91.md) · 1,219 words
+- [37 C.F.R. § 2.92. Institution of ex parte expungement and reexamination proceedings](2.92.md) · 886 words
+- [37 C.F.R. § 2.93. Expungement and reexamination procedures](2.93.md) · 1,530 words
+- [37 C.F.R. § 2.94. Action after expungement or reexamination](2.94.md) · 49 words
+- [37 C.F.R. § 2.99. Application to register as concurrent user](2.99.md) · 741 words
+- [37 C.F.R. § 2.101. Filing an opposition](2.101.md) · 487 words
+- [37 C.F.R. § 2.102. Extension of time for filing an opposition](2.102.md) · 690 words
+- [37 C.F.R. § 2.104. Contents of opposition](2.104.md) · 130 words
+- [37 C.F.R. § 2.105. Notification to parties of opposition proceeding(s)](2.105.md) · 451 words
+- [37 C.F.R. § 2.106. Answer](2.106.md) · 605 words
+- [37 C.F.R. § 2.107. Amendment of pleadings in an opposition proceeding](2.107.md) · 187 words
+- [37 C.F.R. § 2.111. Filing petition for cancellation](2.111.md) · 554 words
+- [37 C.F.R. § 2.112. Contents of petition for cancellation](2.112.md) · 135 words
+- [37 C.F.R. § 2.113. Notification of cancellation proceeding](2.113.md) · 460 words
+- [37 C.F.R. § 2.114. Answer](2.114.md) · 697 words
+- [37 C.F.R. § 2.115. Amendment of pleadings in a cancellation proceeding](2.115.md) · 28 words
+- [37 C.F.R. § 2.116. Federal Rules of Civil Procedure](2.116.md) · 371 words
+- [37 C.F.R. § 2.117. Suspension of proceedings](2.117.md) · 220 words
+- [37 C.F.R. § 2.118. Undelivered Office notices](2.118.md) · 41 words
+- [37 C.F.R. § 2.119. Service and signing](2.119.md) · 637 words
+- [37 C.F.R. § 2.120. Discovery](2.120.md) · 4,612 words
+- [37 C.F.R. § 2.121. Assignment of times for taking testimony and presenting evidence](2.121.md) · 884 words
+- [37 C.F.R. § 2.122. Matters in evidence](2.122.md) · 1,039 words
+- [37 C.F.R. § 2.123. Trial testimony in](2.123.md) · 1,799 words
+- [37 C.F.R. § 2.124. Depositions upon written questions](2.124.md) · 948 words
+- [37 C.F.R. § 2.125. Filing and service of testimony](2.125.md) · 451 words
+- [37 C.F.R. § 2.126. Form of submissions to the Trademark Trial and Appeal Board](2.126.md) · 380 words
+- [37 C.F.R. § 2.127. Motions](2.127.md) · 972 words
+- [37 C.F.R. § 2.128. Briefs at final hearing](2.128.md) · 459 words
+- [37 C.F.R. § 2.129. Oral argument; reconsideration](2.129.md) · 382 words
+- [37 C.F.R. § 2.130. New matter suggested by the trademark examining attorney](2.130.md) · 124 words
+- [37 C.F.R. § 2.131. Remand after decision in](2.131.md) · 151 words
+- [37 C.F.R. § 2.132. Involuntary dismissal for failure to take testimony](2.132.md) · 380 words
+- [37 C.F.R. § 2.133. Amendment of application or registration during proceedings](2.133.md) · 210 words
+- [37 C.F.R. § 2.134. Surrender or voluntary cancellation of registration](2.134.md) · 239 words
+- [37 C.F.R. § 2.135. Abandonment of application or mark](2.135.md) · 67 words
+- [37 C.F.R. § 2.136. Status of application or registration on termination of proceeding](2.136.md) · 135 words
+- [37 C.F.R. § 2.141. Ex parte appeals](2.141.md) · 353 words
+- [37 C.F.R. § 2.142. Time and manner of](2.142.md) · 1,273 words
+- [37 C.F.R. § 2.144. Reconsideration of decision on](2.144.md) · 41 words
+- [37 C.F.R. § 2.145. Appeal to court and civil action](2.145.md) · 1,556 words
+- [37 C.F.R. § 2.146. Petitions to the Director](2.146.md) · 1,129 words
+- [37 C.F.R. § 2.147. Petition to the Director to accept a paper submission](2.147.md) · 624 words
+- [37 C.F.R. § 2.148. Director may suspend certain rules](2.148.md) · 45 words
+- [37 C.F.R. § 2.149. Letters of protest against pending applications](2.149.md) · 820 words
+- [37 C.F.R. § 2.151. Certificate](2.151.md) · 86 words
+- [37 C.F.R. § 2.153. Publication requirements](2.153.md) · 110 words
+- [37 C.F.R. § 2.154. Publication in](2.154.md) · 39 words
+- [37 C.F.R. § 2.155. Notice of publication](2.155.md) · 30 words
+- [37 C.F.R. § 2.156. Not subject to opposition; subject to cancellation](2.156.md) · 38 words
+- [37 C.F.R. § 2.158. Reregistration of marks registered under Acts of 1881, 1905, and 1920](2.158.md) · 84 words
+- [37 C.F.R. § 2.160. Affidavit or declaration of continued use or excusable nonuse required to avoid cancellation of registration](2.160.md) · 171 words
+- [37 C.F.R. § 2.161. Requirements for a complete affidavit or declaration of use in commerce or excusable nonuse; requirement for the submission of additional information, exhibits, affidavits or declarations, and specimens; and fee for deletions of goods, services, and/or classes from a registration](2.161.md) · 892 words
+- [37 C.F.R. § 2.162. Notice to registrant](2.162.md) · 68 words
+- [37 C.F.R. § 2.163. Acknowledgment of receipt of affidavit or declaration](2.163.md) · 186 words
+- [37 C.F.R. § 2.164. Correcting deficiencies in affidavit or declaration](2.164.md) · 220 words
+- [37 C.F.R. § 2.165. Petition to Director to review refusal](2.165.md) · 119 words
+- [37 C.F.R. § 2.166. Affidavit of continued use or excusable nonuse combined with renewal application](2.166.md) · 43 words
+- [37 C.F.R. § 2.167. Affidavit or declaration under section 15](2.167.md) · 529 words
+- [37 C.F.R. § 2.168. Affidavit or declaration under section 15 combined with affidavit or declaration under sections 8 or 71, or with renewal application](2.168.md) · 117 words
+- [37 C.F.R. § 2.171. New certificate on change of ownership](2.171.md) · 456 words
+- [37 C.F.R. § 2.172. Surrender for cancellation](2.172.md) · 120 words
+- [37 C.F.R. § 2.173. Amendment of registration](2.173.md) · 449 words
+- [37 C.F.R. § 2.174. Correction of Office mistake](2.174.md) · 85 words
+- [37 C.F.R. § 2.175. Correction of mistake by owner](2.175.md) · 126 words
+- [37 C.F.R. § 2.176. Consideration of above matters](2.176.md) · 100 words
+- [37 C.F.R. § 2.177. Action on court order under section 37](2.177.md) · 318 words
+- [37 C.F.R. § 2.181. Term of original registrations and renewals](2.181.md) · 218 words
+- [37 C.F.R. § 2.182. Time for filing renewal application](2.182.md) · 43 words
+- [37 C.F.R. § 2.183. Requirements for a complete renewal application](2.183.md) · 240 words
+- [37 C.F.R. § 2.184. Refusal of renewal](2.184.md) · 168 words
+- [37 C.F.R. § 2.185. Correcting deficiencies in renewal application](2.185.md) · 200 words
+- [37 C.F.R. § 2.186. Petition to Director to review refusal of renewal](2.186.md) · 114 words
+- [37 C.F.R. § 2.189. Requirement to provide domicile address](2.189.md) · 19 words
+- [37 C.F.R. § 2.190. Addresses for trademark correspondence with the United States Patent and Trademark Office](2.190.md) · 271 words
+- [37 C.F.R. § 2.191. Action of the Office based on the written record](2.191.md) · 42 words
+- [37 C.F.R. § 2.192. Business to be conducted with decorum and courtesy](2.192.md) · 68 words
+- [37 C.F.R. § 2.193. Trademark correspondence and signature requirements](2.193.md) · 1,566 words
+- [37 C.F.R. § 2.194. Identification of trademark application or registration](2.194.md) · 60 words
+- [37 C.F.R. § 2.195. Filing date of trademark correspondence](2.195.md) · 339 words
+- [37 C.F.R. § 2.196. Times for taking action: Expiration on Saturday, Sunday or Federal holiday](2.196.md) · 79 words
+- [37 C.F.R. § 2.197. Certificate of mailing](2.197.md) · 248 words
+- [37 C.F.R. § 2.198. Filing of correspondence by Priority Mail Express®](2.198.md) · 416 words
+- [37 C.F.R. § 2.200. Assignment records open to public inspection](2.200.md) · 139 words
+- [37 C.F.R. § 2.201. Copies and certified copies](2.201.md) · 111 words
+- [37 C.F.R. § 2.206. Trademark fees payable in advance](2.206.md) · 83 words
+- [37 C.F.R. § 2.207. Methods of payment](2.207.md) · 270 words
+- [37 C.F.R. § 2.208. Deposit accounts](2.208.md) · 427 words
+- [37 C.F.R. § 2.209. Refunds](2.209.md) · 344 words

@@ -1,0 +1,75 @@
+# 12 U.S.C. Chapter 16. Federal Deposit Insurance Corporation
+
+[Title 12. Banks and Banking](../README.md). Code id: `us/usc/12`. 69 sections in force, 134,128 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 16. Federal Deposit Insurance Corporation
+
+- [12 U.S.C. § 1811. Federal Deposit Insurance Corporation](1811.md) · 122 words
+- [12 U.S.C. § 1812. Management](1812.md) · 889 words
+- [12 U.S.C. § 1813. Definitions](1813.md) · 3,326 words
+- [12 U.S.C. § 1814. Insured depository institutions](1814.md) · 233 words
+- [12 U.S.C. § 1815. Deposit insurance](1815.md) · 2,535 words
+- [12 U.S.C. § 1816. Factors to be considered](1816.md) · 150 words
+- [12 U.S.C. § 1817. Assessments](1817.md) · 11,057 words
+- [12 U.S.C. § 1818. Termination of status as insured depository institution](1818.md) · 12,936 words
+- [12 U.S.C. § 1819. Corporate powers](1819.md) · 696 words
+- [12 U.S.C. § 1820. Administration of Corporation](1820.md) · 4,700 words
+- [12 U.S.C. § 1820a. Examination of investment companies](1820a.md) · 303 words
+- [12 U.S.C. § 1821. Insurance Funds](1821.md) · 23,632 words
+- [12 U.S.C. § 1821a. FSLIC Resolution Fund](1821a.md) · 622 words
+- [12 U.S.C. § 1822. Corporation as receiver](1822.md) · 1,826 words
+- [12 U.S.C. § 1823. Corporation monies](1823.md) · 8,439 words
+- [12 U.S.C. § 1824. Borrowing authority](1824.md) · 1,514 words
+- [12 U.S.C. § 1825. Issuance of notes, debentures, bonds, and other obligations; exemptions](1825.md) · 948 words
+- [12 U.S.C. § 1826. Forms of obligations; preparation by Secretary of the Treasury](1826.md) · 114 words
+- [12 U.S.C. § 1827. Reports by Corporation; audit of financial transactions; report on audits; employment of certified public accountants for audits](1827.md) · 1,181 words
+- [12 U.S.C. § 1828. Regulations governing insured depository institutions](1828.md) · 9,124 words
+- [12 U.S.C. § 1828a. Prudential safeguards](1828a.md) · 826 words
+- [12 U.S.C. § 1828b. Interagency data sharing](1828b.md) · 352 words
+- [12 U.S.C. § 1829. Penalty for unauthorized participation by convicted individual](1829.md) · 1,896 words
+- [12 U.S.C. § 1829a. Participation by State nonmember insured banks in lotteries and related activities](1829a.md) · 463 words
+- [12 U.S.C. § 1829b. Retention of records by insured depository institutions](1829b.md) · 1,257 words
+- [12 U.S.C. § 1829c. Making online banking initiation legal and easy](1829c.md) · 636 words
+- [12 U.S.C. § 1830. Nondiscrimination](1830.md) · 61 words
+- [12 U.S.C. § 1831. Separability of certain provisions of this chapter](1831.md) · 37 words
+- [12 U.S.C. § 1831a. Activities of insured State banks](1831a.md) · 2,031 words
+- [12 U.S.C. § 1831b. Disclosures with respect to certain federally related mortgage loans](1831b.md) · 204 words
+- [12 U.S.C. § 1831c. Assuring consistent oversight of subsidiaries of holding companies](1831c.md) · 1,133 words
+- [12 U.S.C. § 1831d. State-chartered insured depository institutions and insured branches of foreign banks](1831d.md) · 351 words
+- [12 U.S.C. § 1831e. Activities of savings associations](1831e.md) · 1,671 words
+- [12 U.S.C. § 1831f. Brokered deposits](1831f.md) · 2,046 words
+- [12 U.S.C. § 1831g. Contracts between depository institutions and persons providing goods, products, or services](1831g.md) · 272 words
+- [12 U.S.C. § 1831i. Agency disapproval of directors and senior executive officers of insured depository institutions or depository institution holding companies](1831i.md) · 475 words
+- [12 U.S.C. § 1831j. Depository institution employee protection remedy](1831j.md) · 501 words
+- [12 U.S.C. § 1831k. Reward for information leading to recoveries or civil penalties](1831k.md) · 342 words
+- [12 U.S.C. § 1831l. Coordination of risk analysis between SEC and Federal banking agencies](1831l.md) · 107 words
+- [12 U.S.C. § 1831m. Early identification of needed improvements in financial management](1831m.md) · 1,963 words
+- [12 U.S.C. § 1831m–1. Reports of information regarding safety and soundness of depository institutions](1831m-1.md) · 595 words
+- [12 U.S.C. § 1831n. Accounting objectives, standards, and requirements](1831n.md) · 572 words
+- [12 U.S.C. § 1831o. Prompt corrective action](1831o.md) · 5,400 words
+- [12 U.S.C. § 1831o–1. Source of strength](1831o-1.md) · 450 words
+- [12 U.S.C. § 1831p–1. Standards for safety and soundness](1831p-1.md) · 1,193 words
+- [12 U.S.C. § 1831q. FDIC affordable housing program](1831q.md) · 7,137 words
+- [12 U.S.C. § 1831r. Payments on foreign deposits prohibited](1831r.md) · 232 words
+- [12 U.S.C. § 1831r–1. Notice of branch closure](1831r-1.md) · 791 words
+- [12 U.S.C. § 1831t. Depository institutions lacking Federal deposit insurance](1831t.md) · 1,481 words
+- [12 U.S.C. § 1831u. Interstate bank mergers](1831u.md) · 3,046 words
+- [12 U.S.C. § 1831v. Authority of State insurance regulator and Securities and Exchange Commission](1831v.md) · 353 words
+- [12 U.S.C. § 1831w. Safety and soundness firewalls applicable to financial subsidiaries of banks](1831w.md) · 303 words
+- [12 U.S.C. § 1831x. Insurance customer protections](1831x.md) · 1,914 words
+- [12 U.S.C. § 1831y. CRA sunshine requirements](1831y.md) · 1,346 words
+- [12 U.S.C. § 1831z. Bi-annual FDIC survey and report on encouraging use of depository institutions by the unbanked](1831z.md) · 253 words
+- [12 U.S.C. § 1831aa. Enforcement of agreements](1831aa.md) · 147 words
+- [12 U.S.C. § 1831bb. Capital requirements for certain acquisition, development, or construction loans](1831bb.md) · 713 words
+- [12 U.S.C. § 1831cc. Data standards](1831cc.md) · 136 words
+- [12 U.S.C. § 1831dd. Open data publication](1831dd.md) · 67 words
+- [12 U.S.C. § 1832. Withdrawals by negotiable or transferable instruments for transfers to third parties](1832.md) · 316 words
+- [12 U.S.C. § 1833a. Civil penalties](1833a.md) · 567 words
+- [12 U.S.C. § 1833b. Comparability in compensation schedules](1833b.md) · 150 words
+- [12 U.S.C. § 1833c. Comptroller General audit and access to records](1833c.md) · 385 words
+- [12 U.S.C. § 1833e. Equal opportunity](1833e.md) · 301 words
+- [12 U.S.C. § 1834. Reduced assessment rate for deposits attributable to lifeline accounts](1834.md) · 445 words
+- [12 U.S.C. § 1834a. Assessment credits for qualifying activities relating to distressed communities](1834a.md) · 2,629 words
+- [12 U.S.C. § 1834b. Community development organizations](1834b.md) · 731 words
+- [12 U.S.C. § 1835. Insured depository institution capital requirements for transfers of small business obligations](1835.md) · 667 words
+- [12 U.S.C. § 1835a. Prohibition against deposit production offices](1835a.md) · 837 words

@@ -1,0 +1,432 @@
+# 33 C.F.R. Part 117. Drawbridge Operation Regulations
+
+[Title 33. Navigation and Navigable Waters](../README.md). Code id: `us/cfr/33`. 423 sections, 66,951 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 117. Drawbridge Operation Regulations, Subpart A. General Requirements
+
+- [33 C.F.R. § 117.1. Purpose](117.1.md) · 129 words
+- [33 C.F.R. § 117.4. Definitions](117.4.md) · 283 words
+- [33 C.F.R. § 117.5. When the drawbridge must open](117.5.md) · 34 words
+- [33 C.F.R. § 117.7. General requirements of drawbridge owners](117.7.md) · 119 words
+- [33 C.F.R. § 117.8. Permanent changes to drawbridge operation](117.8.md) · 91 words
+- [33 C.F.R. § 117.9. Delaying opening of a draw](117.9.md) · 128 words
+- [33 C.F.R. § 117.11. Unnecessary opening of the draw](117.11.md) · 65 words
+- [33 C.F.R. § 117.15. Signals](117.15.md) · 573 words
+- [33 C.F.R. § 117.17. Signalling for contiguous drawbridges](117.17.md) · 65 words
+- [33 C.F.R. § 117.19. Signalling when two or more vessels are approaching a drawbridge](117.19.md) · 70 words
+- [33 C.F.R. § 117.21. Signalling for an opened drawbridge](117.21.md) · 38 words
+- [33 C.F.R. § 117.23. Installation of radiotelephones](117.23.md) · 122 words
+- [33 C.F.R. § 117.24. Radiotelephone installation identification](117.24.md) · 197 words
+- [33 C.F.R. § 117.31. Drawbridge operations for emergency vehicles and emergency vessels](117.31.md) · 141 words
+- [33 C.F.R. § 117.33. Closure of draw for natural disasters or civil disorders](117.33.md) · 38 words
+- [33 C.F.R. § 117.35. Temporary change to a drawbridge operating schedule](117.35.md) · 315 words
+- [33 C.F.R. § 117.36. Closure of drawbridge for emergency repair](117.36.md) · 108 words
+- [33 C.F.R. § 117.39. Authorized closure of drawbridge due to infrequent requests for openings](117.39.md) · 141 words
+- [33 C.F.R. § 117.40. Advance notice for drawbridge opening](117.40.md) · 80 words
+- [33 C.F.R. § 117.41. Maintaining drawbridges in the fully open position](117.41.md) · 97 words
+- [33 C.F.R. § 117.42. Remotely operated and automated drawbridges](117.42.md) · 56 words
+- [33 C.F.R. § 117.47. Clearance gauges](117.47.md) · 117 words
+- [33 C.F.R. § 117.49. Process of violations](117.49.md) · 45 words
+
+## Part 117. Drawbridge Operation Regulations, Subpart B. Specific Requirements
+
+- [33 C.F.R. § 117.51. General](117.51.md) · 69 words
+- [33 C.F.R. § 117.55. Posting of requirements](117.55.md) · 108 words
+- [33 C.F.R. § 117.59. Special requirements due to hazards](117.59.md) · 48 words
+- [33 C.F.R. § 117.101. Alabama River](117.101.md) · 117 words
+- [33 C.F.R. § 117.103. Bayou La Batre](117.103.md) · 90 words
+- [33 C.F.R. § 117.105. Bayou Sara](117.105.md) · 215 words
+- [33 C.F.R. § 117.106. Black Warrior River](117.106.md) · 282 words
+- [33 C.F.R. § 117.107. Chattahoochee River](117.107.md) · 25 words
+- [33 C.F.R. § 117.109. Coosa River](117.109.md) · 24 words
+- [33 C.F.R. § 117.111. Mobile River](117.111.md) · 154 words
+- [33 C.F.R. § 117.113. Tensaw River](117.113.md) · 33 words
+- [33 C.F.R. § 117.118. Tombigbee River](117.118.md) · 596 words
+- [33 C.F.R. § 117.123. Arkansas Waterway](117.123.md) · 738 words
+- [33 C.F.R. § 117.125. Black River](117.125.md) · 17 words
+- [33 C.F.R. § 117.129. Little Red River](117.129.md) · 37 words
+- [33 C.F.R. § 117.131. Little River](117.131.md) · 21 words
+- [33 C.F.R. § 117.133. Ouachita River](117.133.md) · 22 words
+- [33 C.F.R. § 117.135. Red River](117.135.md) · 22 words
+- [33 C.F.R. § 117.139. White River](117.139.md) · 82 words
+- [33 C.F.R. § 117.140. General](117.140.md) · 29 words
+- [33 C.F.R. § 117.141. American River](117.141.md) · 20 words
+- [33 C.F.R. § 117.143. Bishop Cut](117.143.md) · 42 words
+- [33 C.F.R. § 117.147. Cerritos Channel](117.147.md) · 91 words
+- [33 C.F.R. § 117.149. China Basin, Mission Creek](117.149.md) · 32 words
+- [33 C.F.R. § 117.150. Connection Slough](117.150.md) · 129 words
+- [33 C.F.R. § 117.151. Cordelia Slough (a tributary of Suisun Bay)](117.151.md) · 24 words
+- [33 C.F.R. § 117.153. Corte Madera Creek](117.153.md) · 33 words
+- [33 C.F.R. § 117.155. Eureka Slough](117.155.md) · 45 words
+- [33 C.F.R. § 117.157. Georgiana Slough](117.157.md) · 87 words
+- [33 C.F.R. § 117.159. Grant Line Canal](117.159.md) · 36 words
+- [33 C.F.R. § 117.161. Honker Cut](117.161.md) · 43 words
+- [33 C.F.R. § 117.162T. Honker Cut](117.162T.md) · 28 words
+- [33 C.F.R. § 117.163. Islais Creek (Channel)](117.163.md) · 66 words
+- [33 C.F.R. § 117.165. Lindsey Slough](117.165.md) · 43 words
+- [33 C.F.R. § 117.167. Little Potato Slough](117.167.md) · 40 words
+- [33 C.F.R. § 117.169. Mare Island Strait and the Napa River](117.169.md) · 152 words
+- [33 C.F.R. § 117.171. Middle River](117.171.md) · 188 words
+- [33 C.F.R. § 117.173. Miner Slough](117.173.md) · 48 words
+- [33 C.F.R. § 117.175. Mokelumne River](117.175.md) · 313 words
+- [33 C.F.R. § 117.177. Mud Slough](117.177.md) · 24 words
+- [33 C.F.R. § 117.179. Newark Slough](117.179.md) · 36 words
+- [33 C.F.R. § 117.181. Oakland Inner Harbor Tidal Canal](117.181.md) · 104 words
+- [33 C.F.R. § 117.183. Old River](117.183.md) · 46 words
+- [33 C.F.R. § 117.185. Pacheco Creek](117.185.md) · 33 words
+- [33 C.F.R. § 117.187. Petaluma River](117.187.md) · 224 words
+- [33 C.F.R. § 117.189. Sacramento River](117.189.md) · 207 words
+- [33 C.F.R. § 117.191. San Joaquin River](117.191.md) · 108 words
+- [33 C.F.R. § 117.193. San Leandro Bay](117.193.md) · 106 words
+- [33 C.F.R. § 117.195. Snodgrass Slough](117.195.md) · 34 words
+- [33 C.F.R. § 117.197. Sonoma Creek](117.197.md) · 24 words
+- [33 C.F.R. § 117.199. Steamboat Slough](117.199.md) · 66 words
+- [33 C.F.R. § 117.201. Sutter Slough](117.201.md) · 42 words
+- [33 C.F.R. § 117.202. Cold Spring Brook](117.202.md) · 60 words
+- [33 C.F.R. § 117.205. Connecticut River](117.205.md) · 220 words
+- [33 C.F.R. § 117.207. Housatonic River](117.207.md) · 228 words
+- [33 C.F.R. § 117.209. Mianus River](117.209.md) · 151 words
+- [33 C.F.R. § 117.211. Mystic River](117.211.md) · 210 words
+- [33 C.F.R. § 117.213. New Haven Harbor, Quinnipiac and Mill Rivers](117.213.md) · 334 words
+- [33 C.F.R. § 117.215. Niantic River](117.215.md) · 134 words
+- [33 C.F.R. § 117.217. Norwalk River](117.217.md) · 316 words
+- [33 C.F.R. § 117.219. Pequonnock River](117.219.md) · 227 words
+- [33 C.F.R. § 117.221. Saugatuck River](117.221.md) · 275 words
+- [33 C.F.R. § 117.223. Shaw Cove](117.223.md) · 145 words
+- [33 C.F.R. § 117.224. Thames River](117.224.md) · 173 words
+- [33 C.F.R. § 117.225. Yellow Mill Channel](117.225.md) · 35 words
+- [33 C.F.R. § 117.231. Brandywine Creek](117.231.md) · 33 words
+- [33 C.F.R. § 117.233. Broad Creek](117.233.md) · 33 words
+- [33 C.F.R. § 117.234. Cedar Creek](117.234.md) · 52 words
+- [33 C.F.R. § 117.235. Chesapeake and Delaware Canal](117.235.md) · 68 words
+- [33 C.F.R. § 117.237. Christina River](117.237.md) · 727 words
+- [33 C.F.R. § 117.239. Lewes and Rehoboth Canal](117.239.md) · 51 words
+- [33 C.F.R. § 117.241. Mispillion River](117.241.md) · 25 words
+- [33 C.F.R. § 117.243. Nanticoke River](117.243.md) · 190 words
+- [33 C.F.R. § 117.245. Smyrna River](117.245.md) · 24 words
+- [33 C.F.R. § 117.253. Anacostia River](117.253.md) · 412 words
+- [33 C.F.R. § 117.255. Potomac River](117.255.md) · 383 words
+- [33 C.F.R. § 117.258. Apalachicola River](117.258.md) · 69 words
+- [33 C.F.R. § 117.261. Atlantic Intracoastal Waterway from St. Marys River to Key Largo](117.261.md) · 1,386 words
+- [33 C.F.R. § 117.263. Banana River](117.263.md) · 82 words
+- [33 C.F.R. § 117.268. Billy's Creek](117.268.md) · 41 words
+- [33 C.F.R. § 117.269. Biscayne Bay](117.269.md) · 38 words
+- [33 C.F.R. § 117.271. Blackwater River](117.271.md) · 38 words
+- [33 C.F.R. § 117.273. Canaveral Barge Canal](117.273.md) · 207 words
+- [33 C.F.R. § 117.279. Coffeepot Bayou](117.279.md) · 22 words
+- [33 C.F.R. § 117.283. Dunns Creek](117.283.md) · 22 words
+- [33 C.F.R. § 117.285. Grand Canal](117.285.md) · 116 words
+- [33 C.F.R. § 117.287. Gulf Intracoastal Waterway](117.287.md) · 652 words
+- [33 C.F.R. § 117.289. Hillsboro Inlet](117.289.md) · 56 words
+- [33 C.F.R. § 117.291. Hillsborough River](117.291.md) · 191 words
+- [33 C.F.R. § 117.293. Indian Creek](117.293.md) · 135 words
+- [33 C.F.R. § 117.297. Little Manatee River](117.297.md) · 166 words
+- [33 C.F.R. § 117.299. Loxahatchee River](117.299.md) · 123 words
+- [33 C.F.R. § 117.300. Manatee River](117.300.md) · 116 words
+- [33 C.F.R. § 117.301. Massalina Bayou](117.301.md) · 55 words
+- [33 C.F.R. § 117.303. Matlacha Pass](117.303.md) · 67 words
+- [33 C.F.R. § 117.304. Miami Beach Channel](117.304.md) · 97 words
+- [33 C.F.R. § 117.305. Miami River](117.305.md) · 234 words
+- [33 C.F.R. § 117.307. Miami River, North Fork](117.307.md) · 29 words
+- [33 C.F.R. § 117.307T. Miami River, North Fork](117.307T.md) · 21 words
+- [33 C.F.R. § 117.311. New Pass](117.311.md) · 73 words
+- [33 C.F.R. § 117.313. New River](117.313.md) · 789 words
+- [33 C.F.R. § 117.315. New River, South Fork](117.315.md) · 108 words
+- [33 C.F.R. § 117.317. Okeechobee Waterway](117.317.md) · 1,080 words
+- [33 C.F.R. § 117.319. Oklawaha River](117.319.md) · 62 words
+- [33 C.F.R. § 117.323. Outer Clam Bay](117.323.md) · 22 words
+- [33 C.F.R. § 117.324. Rice Creek](117.324.md) · 22 words
+- [33 C.F.R. § 117.325. St. Johns River](117.325.md) · 446 words
+- [33 C.F.R. § 117.329. St. Marys River](117.329.md) · 30 words
+- [33 C.F.R. § 117.331. Snake Creek](117.331.md) · 30 words
+- [33 C.F.R. § 117.335. Taylor Creek](117.335.md) · 21 words
+- [33 C.F.R. § 117.337. Trout River](117.337.md) · 117 words
+- [33 C.F.R. § 117.341. Whitcomb Bayou](117.341.md) · 24 words
+- [33 C.F.R. § 117.351. Altamaha River](117.351.md) · 53 words
+- [33 C.F.R. § 117.359. Chattahoochee River](117.359.md) · 8 words
+- [33 C.F.R. § 117.361. Flint River](117.361.md) · 27 words
+- [33 C.F.R. § 117.363. Ocmulgee River](117.363.md) · 17 words
+- [33 C.F.R. § 117.371. Savannah River](117.371.md) · 63 words
+- [33 C.F.R. § 117.373. St. Marys River](117.373.md) · 9 words
+- [33 C.F.R. § 117.381. Clearwater River](117.381.md) · 31 words
+- [33 C.F.R. § 117.383. Pend Oreille River](117.383.md) · 23 words
+- [33 C.F.R. § 117.385. Snake River](117.385.md) · 166 words
+- [33 C.F.R. § 117.391. Chicago River](117.391.md) · 523 words
+- [33 C.F.R. § 117.393. Illinois Waterway](117.393.md) · 1,283 words
+- [33 C.F.R. § 117.397. Wabash River](117.397.md) · 18 words
+- [33 C.F.R. § 117.400. Indiana Harbor Canal](117.400.md) · 364 words
+- [33 C.F.R. § 117.401. Trail Creek](117.401.md) · 178 words
+- [33 C.F.R. § 117.403. Wabash River](117.403.md) · 8 words
+- [33 C.F.R. § 117.407. Missouri River](117.407.md) · 8 words
+- [33 C.F.R. § 117.411. Missouri River](117.411.md) · 83 words
+- [33 C.F.R. § 117.415. Green River](117.415.md) · 201 words
+- [33 C.F.R. § 117.417. Ohio River](117.417.md) · 23 words
+- [33 C.F.R. § 117.422. Amite River](117.422.md) · 56 words
+- [33 C.F.R. § 117.423. Atchafalaya River](117.423.md) · 37 words
+- [33 C.F.R. § 117.424. Belle River](117.424.md) · 71 words
+- [33 C.F.R. § 117.425. Black Bayou](117.425.md) · 50 words
+- [33 C.F.R. § 117.429. Boeuf Bayou](117.429.md) · 36 words
+- [33 C.F.R. § 117.433. Bonfouca Bayou](117.433.md) · 104 words
+- [33 C.F.R. § 117.434. Caddo Lake](117.434.md) · 25 words
+- [33 C.F.R. § 117.435. Carlin Bayou](117.435.md) · 214 words
+- [33 C.F.R. § 117.436. Chef Menteur Pass](117.436.md) · 60 words
+- [33 C.F.R. § 117.438. Colyell Bayou](117.438.md) · 29 words
+- [33 C.F.R. § 117.439. Company Canal](117.439.md) · 136 words
+- [33 C.F.R. § 117.440. Des Allemands Bayou](117.440.md) · 68 words
+- [33 C.F.R. § 117.441. D'Inde Bayou](117.441.md) · 32 words
+- [33 C.F.R. § 117.443. Du Large Bayou](117.443.md) · 37 words
+- [33 C.F.R. § 117.444. Falgout Canal](117.444.md) · 63 words
+- [33 C.F.R. § 117.445. Franklin Canal](117.445.md) · 81 words
+- [33 C.F.R. § 117.449. Grosse Tete Bayou](117.449.md) · 27 words
+- [33 C.F.R. § 117.451. Gulf Intracoastal Waterway](117.451.md) · 279 words
+- [33 C.F.R. § 117.453. Houma Canal](117.453.md) · 22 words
+- [33 C.F.R. § 117.455. Houma Navigation Canal](117.455.md) · 60 words
+- [33 C.F.R. § 117.457. Houston River](117.457.md) · 26 words
+- [33 C.F.R. § 117.458. Inner Harbor Navigation Canal, New Orleans](117.458.md) · 207 words
+- [33 C.F.R. § 117.459. Kelso Bayou](117.459.md) · 113 words
+- [33 C.F.R. § 117.460. La Carpe Bayou](117.460.md) · 51 words
+- [33 C.F.R. § 117.461. Lacassine Bayou](117.461.md) · 31 words
+- [33 C.F.R. § 117.463. Lacombe Bayou](117.463.md) · 47 words
+- [33 C.F.R. § 117.465. Lafourche Bayou](117.465.md) · 475 words
+- [33 C.F.R. § 117.467. Lake Pontchartrain](117.467.md) · 600 words
+- [33 C.F.R. § 117.469. Liberty Bayou](117.469.md) · 36 words
+- [33 C.F.R. § 117.475. Little (Petit) Caillou Bayou](117.475.md) · 106 words
+- [33 C.F.R. § 117.477. Lower Atchafalaya River](117.477.md) · 74 words
+- [33 C.F.R. § 117.478. Lower Grand River](117.478.md) · 213 words
+- [33 C.F.R. § 117.480. Mermentau River](117.480.md) · 68 words
+- [33 C.F.R. § 117.481. Milhomme Bayou](117.481.md) · 57 words
+- [33 C.F.R. § 117.484. Pass Manchac](117.484.md) · 372 words
+- [33 C.F.R. § 117.486. Pearl River](117.486.md) · 79 words
+- [33 C.F.R. § 117.487. Pierre Pass](117.487.md) · 68 words
+- [33 C.F.R. § 117.488. Plaquemine Bayou](117.488.md) · 55 words
+- [33 C.F.R. § 117.489. Plaquemine Brule Bayou](117.489.md) · 48 words
+- [33 C.F.R. § 117.491. Red River](117.491.md) · 182 words
+- [33 C.F.R. § 117.493. Sabine River](117.493.md) · 24 words
+- [33 C.F.R. § 117.494. Schooner Bayou Canal](117.494.md) · 67 words
+- [33 C.F.R. § 117.497. Stumpy Bayou](117.497.md) · 29 words
+- [33 C.F.R. § 117.500. Tchefuncta River](117.500.md) · 115 words
+- [33 C.F.R. § 117.501. Teche Bayou](117.501.md) · 311 words
+- [33 C.F.R. § 117.503. Tensas River](117.503.md) · 22 words
+- [33 C.F.R. § 117.505. Terrebonne Bayou](117.505.md) · 218 words
+- [33 C.F.R. § 117.507. Tigre Bayou](117.507.md) · 48 words
+- [33 C.F.R. § 117.509. Vermilion River](117.509.md) · 180 words
+- [33 C.F.R. § 117.511. West Pearl River](117.511.md) · 23 words
+- [33 C.F.R. § 117.523. Back River](117.523.md) · 86 words
+- [33 C.F.R. § 117.525. Kennebec River](117.525.md) · 114 words
+- [33 C.F.R. § 117.531. Piscataqua River](117.531.md) · 318 words
+- [33 C.F.R. § 117.533. Sheepscot River](117.533.md) · 51 words
+- [33 C.F.R. § 117.537. Townsend Gut](117.537.md) · 56 words
+- [33 C.F.R. § 117.543. Bear Creek](117.543.md) · 81 words
+- [33 C.F.R. § 117.547. Bush River](117.547.md) · 249 words
+- [33 C.F.R. § 117.549. Cambridge Harbor](117.549.md) · 49 words
+- [33 C.F.R. § 117.551. Chester River](117.551.md) · 22 words
+- [33 C.F.R. § 117.553. Choptank River](117.553.md) · 88 words
+- [33 C.F.R. § 117.557. Curtis Creek](117.557.md) · 29 words
+- [33 C.F.R. § 117.559. Isle of Wight (Sinepuxent) Bay](117.559.md) · 174 words
+- [33 C.F.R. § 117.561. Kent Island Narrows](117.561.md) · 121 words
+- [33 C.F.R. § 117.563. Marshyhope Creek](117.563.md) · 29 words
+- [33 C.F.R. § 117.565. Miles River](117.565.md) · 53 words
+- [33 C.F.R. § 117.566. Patapsco River—Middle Branch](117.566.md) · 237 words
+- [33 C.F.R. § 117.567. Patuxent River](117.567.md) · 49 words
+- [33 C.F.R. § 117.569. Pocomoke River](117.569.md) · 109 words
+- [33 C.F.R. § 117.570. Sassafras River](117.570.md) · 45 words
+- [33 C.F.R. § 117.571. Spa Creek](117.571.md) · 216 words
+- [33 C.F.R. § 117.573. Stoney Creek](117.573.md) · 102 words
+- [33 C.F.R. § 117.575. Susquehanna River](117.575.md) · 24 words
+- [33 C.F.R. § 117.577. Weems Creek](117.577.md) · 43 words
+- [33 C.F.R. § 117.579. Wicomico River (North Prong)](117.579.md) · 35 words
+- [33 C.F.R. § 117.585. Acushnet River](117.585.md) · 167 words
+- [33 C.F.R. § 117.586. Annisquam River and Blynman Canal](117.586.md) · 66 words
+- [33 C.F.R. § 117.587. Apponagansett River](117.587.md) · 161 words
+- [33 C.F.R. § 117.588. Bass River](117.588.md) · 88 words
+- [33 C.F.R. § 117.589. Cape Cod Canal](117.589.md) · 145 words
+- [33 C.F.R. § 117.591. Charles River and its tributaries](117.591.md) · 441 words
+- [33 C.F.R. § 117.593. Chelsea River](117.593.md) · 142 words
+- [33 C.F.R. § 117.595. Danvers River](117.595.md) · 293 words
+- [33 C.F.R. § 117.597. Dorchester Bay](117.597.md) · 189 words
+- [33 C.F.R. § 117.598. Eel Pond Channel](117.598.md) · 237 words
+- [33 C.F.R. § 117.600. Lagoon Pond](117.600.md) · 165 words
+- [33 C.F.R. § 117.603. Manchester Harbor](117.603.md) · 121 words
+- [33 C.F.R. § 117.605. Merrimack River](117.605.md) · 143 words
+- [33 C.F.R. § 117.607. Mitchell River](117.607.md) · 94 words
+- [33 C.F.R. § 117.609. Mystic River](117.609.md) · 81 words
+- [33 C.F.R. § 117.611. Neponset River](117.611.md) · 107 words
+- [33 C.F.R. § 117.615. Plum Island River](117.615.md) · 115 words
+- [33 C.F.R. § 117.618. Saugus River](117.618.md) · 302 words
+- [33 C.F.R. § 117.619. Taunton River](117.619.md) · 268 words
+- [33 C.F.R. § 117.620. Westport River—East Branch](117.620.md) · 92 words
+- [33 C.F.R. § 117.621. West Bay](117.621.md) · 129 words
+- [33 C.F.R. § 117.622. Weymouth Fore River](117.622.md) · 125 words
+- [33 C.F.R. § 117.624. Black River (South Haven)](117.624.md) · 188 words
+- [33 C.F.R. § 117.625. Black River (Port Huron)](117.625.md) · 269 words
+- [33 C.F.R. § 117.627. Cheboygan River](117.627.md) · 244 words
+- [33 C.F.R. § 117.631. Detroit River (Trenton Channel)](117.631.md) · 332 words
+- [33 C.F.R. § 117.633. Grand River](117.633.md) · 168 words
+- [33 C.F.R. § 117.635. Keweenaw Waterway](117.635.md) · 135 words
+- [33 C.F.R. § 117.637. Manistee River](117.637.md) · 156 words
+- [33 C.F.R. § 117.641. Pine River (Charlevoix)](117.641.md) · 194 words
+- [33 C.F.R. § 117.643. Pine River (St. Clair)](117.643.md) · 88 words
+- [33 C.F.R. § 117.645. River Rouge](117.645.md) · 586 words
+- [33 C.F.R. § 117.647. Saginaw River](117.647.md) · 256 words
+- [33 C.F.R. § 117.651. St. Joseph River](117.651.md) · 179 words
+- [33 C.F.R. § 117.653. St. Mary's Falls Canal](117.653.md) · 97 words
+- [33 C.F.R. § 117.655. Thunder Bay River](117.655.md) · 32 words
+- [33 C.F.R. § 117.661. Duluth Ship Canal (Duluth-Superior Harbor)](117.661.md) · 197 words
+- [33 C.F.R. § 117.664. Rainy River, Rainy Lake and their tributaries](117.664.md) · 144 words
+- [33 C.F.R. § 117.665. Red River of the North](117.665.md) · 14 words
+- [33 C.F.R. § 117.667. St. Croix River](117.667.md) · 166 words
+- [33 C.F.R. § 117.669. St. Louis River (Duluth-Superior Harbor)](117.669.md) · 81 words
+- [33 C.F.R. § 117.671. Upper Mississippi River](117.671.md) · 108 words
+- [33 C.F.R. § 117.675. Back Bay of Biloxi](117.675.md) · 83 words
+- [33 C.F.R. § 117.681. Old Fort Bayou](117.681.md) · 98 words
+- [33 C.F.R. § 117.683. Pearl River](117.683.md) · 8 words
+- [33 C.F.R. § 117.684. Bayou Portage](117.684.md) · 32 words
+- [33 C.F.R. § 117.685. Tchoutacabouffa River](117.685.md) · 26 words
+- [33 C.F.R. § 117.686. Yazoo River](117.686.md) · 137 words
+- [33 C.F.R. § 117.687. Missouri River](117.687.md) · 67 words
+- [33 C.F.R. § 117.691. Missouri River](117.691.md) · 58 words
+- [33 C.F.R. § 117.697. Hampton River](117.697.md) · 295 words
+- [33 C.F.R. § 117.699. Little Harbor](117.699.md) · 52 words
+- [33 C.F.R. § 117.700. Piscataqua River](117.700.md) · 8 words
+- [33 C.F.R. § 117.701. Alloway Creek](117.701.md) · 29 words
+- [33 C.F.R. § 117.702. Arthur Kill](117.702.md) · 698 words
+- [33 C.F.R. § 117.705. Beaver Dam Creek](117.705.md) · 53 words
+- [33 C.F.R. § 117.709. Cheesequake Creek](117.709.md) · 269 words
+- [33 C.F.R. § 117.714. Corson Inlet](117.714.md) · 52 words
+- [33 C.F.R. § 117.716. Delaware River](117.716.md) · 660 words
+- [33 C.F.R. § 117.718. Elizabeth River](117.718.md) · 38 words
+- [33 C.F.R. § 117.719. Glimmer Glass (Debbie's Creek)](117.719.md) · 149 words
+- [33 C.F.R. § 117.720. Great Channel](117.720.md) · 123 words
+- [33 C.F.R. § 117.721. Grassy Sound Channel](117.721.md) · 94 words
+- [33 C.F.R. § 117.723. Hackensack River](117.723.md) · 1,000 words
+- [33 C.F.R. § 117.729. Mantua Creek](117.729.md) · 568 words
+- [33 C.F.R. § 117.731. Mullica River](117.731.md) · 135 words
+- [33 C.F.R. § 117.733. New Jersey Intracoastal Waterway](117.733.md) · 1,672 words
+- [33 C.F.R. § 117.734. Navesink River (Swimming River)](117.734.md) · 77 words
+- [33 C.F.R. § 117.735. Newark Bay](117.735.md) · 415 words
+- [33 C.F.R. § 117.736. Oceanport Creek](117.736.md) · 136 words
+- [33 C.F.R. § 117.737. Oldmans Creek](117.737.md) · 62 words
+- [33 C.F.R. § 117.739. Passaic River](117.739.md) · 714 words
+- [33 C.F.R. § 117.741. Raccoon Creek](117.741.md) · 388 words
+- [33 C.F.R. § 117.743. Rahway River](117.743.md) · 558 words
+- [33 C.F.R. § 117.745. Rancocas Creek](117.745.md) · 253 words
+- [33 C.F.R. § 117.747. Raritan River](117.747.md) · 145 words
+- [33 C.F.R. § 117.750. Schellenger Creek](117.750.md) · 22 words
+- [33 C.F.R. § 117.751. Shark River (South Channel)](117.751.md) · 206 words
+- [33 C.F.R. § 117.755. Shrewsbury River](117.755.md) · 129 words
+- [33 C.F.R. § 117.756. South River](117.756.md) · 93 words
+- [33 C.F.R. § 117.757. Townsend Inlet](117.757.md) · 93 words
+- [33 C.F.R. § 117.759. Wading River](117.759.md) · 25 words
+- [33 C.F.R. § 117.769. Black Rock Canal](117.769.md) · 139 words
+- [33 C.F.R. § 117.771. Bronx River](117.771.md) · 63 words
+- [33 C.F.R. § 117.773. Buffalo River](117.773.md) · 399 words
+- [33 C.F.R. § 117.781. East River](117.781.md) · 197 words
+- [33 C.F.R. § 117.785. Genesee River](117.785.md) · 143 words
+- [33 C.F.R. § 117.787. Gowanus Canal](117.787.md) · 60 words
+- [33 C.F.R. § 117.789. Harlem River](117.789.md) · 397 words
+- [33 C.F.R. § 117.791. Hudson River](117.791.md) · 235 words
+- [33 C.F.R. § 117.793. Hutchinson River (Eastchester Creek)](117.793.md) · 332 words
+- [33 C.F.R. § 117.795. Jamaica Bay and Connecting Waterways](117.795.md) · 116 words
+- [33 C.F.R. § 117.797. Lake Champlain](117.797.md) · 215 words
+- [33 C.F.R. § 117.799. Long Island, New York Inland Waterway from East Rockaway Inlet to Shinnecock Canal](117.799.md) · 742 words
+- [33 C.F.R. § 117.800. Mill Neck Creek](117.800.md) · 72 words
+- [33 C.F.R. § 117.801. Newtown Creek, Dutch Kills, English Kills and their tributaries](117.801.md) · 463 words
+- [33 C.F.R. § 117.802. New Rochelle Harbor](117.802.md) · 121 words
+- [33 C.F.R. § 117.803. Niagara River](117.803.md) · 21 words
+- [33 C.F.R. § 117.815. Westchester Creek](117.815.md) · 87 words
+- [33 C.F.R. § 117.820. Atlantic Intracoastal Waterway (Alternate Route), Great Dismal Swamp Canal](117.820.md) · 210 words
+- [33 C.F.R. § 117.821. Atlantic Intracoastal Waterway, Albermarle Sound to Sunset Beach](117.821.md) · 270 words
+- [33 C.F.R. § 117.822. Cape Fear River](117.822.md) · 57 words
+- [33 C.F.R. § 117.825. Newport River](117.825.md) · 23 words
+- [33 C.F.R. § 117.829. Northeast Cape Fear River](117.829.md) · 480 words
+- [33 C.F.R. § 117.831. Pamlico and Tar Rivers](117.831.md) · 36 words
+- [33 C.F.R. § 117.833. Pasquotank River](117.833.md) · 117 words
+- [33 C.F.R. § 117.835. Perquimans River](117.835.md) · 48 words
+- [33 C.F.R. § 117.843. Trent River](117.843.md) · 89 words
+- [33 C.F.R. § 117.847. Ashtabula River](117.847.md) · 227 words
+- [33 C.F.R. § 117.848. Cleveland Harbor](117.848.md) · 273 words
+- [33 C.F.R. § 117.849. Muskingum River (Zanesville Canal)](117.849.md) · 73 words
+- [33 C.F.R. § 117.850. Black River](117.850.md) · 89 words
+- [33 C.F.R. § 117.851. Portage River](117.851.md) · 175 words
+- [33 C.F.R. § 117.853. Sandusky Bay](117.853.md) · 54 words
+- [33 C.F.R. § 117.855. Maumee River](117.855.md) · 220 words
+- [33 C.F.R. § 117.861. Blind Slough](117.861.md) · 72 words
+- [33 C.F.R. § 117.865. Clatskanie River](117.865.md) · 72 words
+- [33 C.F.R. § 117.869. Columbia River](117.869.md) · 337 words
+- [33 C.F.R. § 117.871. Coos Bay](117.871.md) · 31 words
+- [33 C.F.R. § 117.873. Coos River](117.873.md) · 25 words
+- [33 C.F.R. § 117.875. Coquille River](117.875.md) · 43 words
+- [33 C.F.R. § 117.879. Isthmus Slough](117.879.md) · 26 words
+- [33 C.F.R. § 117.881. John Day River](117.881.md) · 72 words
+- [33 C.F.R. § 117.887. Oregon Slough (North Portland Harbor)](117.887.md) · 27 words
+- [33 C.F.R. § 117.889. Siuslaw River](117.889.md) · 50 words
+- [33 C.F.R. § 117.892. South Slough](117.892.md) · 67 words
+- [33 C.F.R. § 117.893. Umpqua River](117.893.md) · 70 words
+- [33 C.F.R. § 117.895. Wallooskee River](117.895.md) · 25 words
+- [33 C.F.R. § 117.897. Willamette River](117.897.md) · 363 words
+- [33 C.F.R. § 117.899. Youngs Bay and Lewis and Clark River](117.899.md) · 352 words
+- [33 C.F.R. § 117.901. Chester Creek](117.901.md) · 23 words
+- [33 C.F.R. § 117.903. Darby Creek](117.903.md) · 535 words
+- [33 C.F.R. § 117.904. Delaware River](117.904.md) · 9 words
+- [33 C.F.R. § 117.905. Schuylkill River](117.905.md) · 313 words
+- [33 C.F.R. § 117.911. Atlantic Intracoastal Waterway, Little River to Savannah River](117.911.md) · 327 words
+- [33 C.F.R. § 117.913. Ashepoo River](117.913.md) · 42 words
+- [33 C.F.R. § 117.915. Ashley River](117.915.md) · 113 words
+- [33 C.F.R. § 117.923. Congaree River](117.923.md) · 24 words
+- [33 C.F.R. § 117.925. Cooper River](117.925.md) · 25 words
+- [33 C.F.R. § 117.929. Durham Creek](117.929.md) · 67 words
+- [33 C.F.R. § 117.936. Savannah River](117.936.md) · 8 words
+- [33 C.F.R. § 117.938. Waccamaw River](117.938.md) · 42 words
+- [33 C.F.R. § 117.941. Missouri River](117.941.md) · 30 words
+- [33 C.F.R. § 117.943. Cumberland River](117.943.md) · 89 words
+- [33 C.F.R. § 117.949. Tennessee River](117.949.md) · 138 words
+- [33 C.F.R. § 117.951. Arroyo Colorado River](117.951.md) · 24 words
+- [33 C.F.R. § 117.953. Brazos River (Diversion Channel)](117.953.md) · 46 words
+- [33 C.F.R. § 117.955. Buffalo Bayou](117.955.md) · 32 words
+- [33 C.F.R. § 117.959. Chocolate Bayou](117.959.md) · 21 words
+- [33 C.F.R. § 117.965. Cow Bayou](117.965.md) · 34 words
+- [33 C.F.R. § 117.966. Galveston Channel](117.966.md) · 73 words
+- [33 C.F.R. § 117.967. Greens Bayou](117.967.md) · 40 words
+- [33 C.F.R. § 117.968. Gulf Intracoastal Waterway](117.968.md) · 67 words
+- [33 C.F.R. § 117.971. Neches River](117.971.md) · 198 words
+- [33 C.F.R. § 117.975. Old Brazos River](117.975.md) · 29 words
+- [33 C.F.R. § 117.981. Sabine River](117.981.md) · 8 words
+- [33 C.F.R. § 117.984. San Bernard River](117.984.md) · 44 words
+- [33 C.F.R. § 117.988. Taylor Bayou Outfall Canal (Joint Outfall Canal (JOC))](117.988.md) · 220 words
+- [33 C.F.R. § 117.989. Trinity River](117.989.md) · 37 words
+- [33 C.F.R. § 117.991. Victoria Barge Canal](117.991.md) · 238 words
+- [33 C.F.R. § 117.993. Lake Champlain](117.993.md) · 663 words
+- [33 C.F.R. § 117.995. Appomattox River](117.995.md) · 59 words
+- [33 C.F.R. § 117.997. Atlantic Intracoastal Waterway, South Branch of the Elizabeth River to the Albermarle and Chesapeake Canal](117.997.md) · 1,454 words
+- [33 C.F.R. § 117.1005. Chincoteague Channel](117.1005.md) · 37 words
+- [33 C.F.R. § 117.1007. Elizabeth River—Eastern Branch](117.1007.md) · 697 words
+- [33 C.F.R. § 117.1021. North Landing River](117.1021.md) · 63 words
+- [33 C.F.R. § 117.1023. Pamunkey River](117.1023.md) · 29 words
+- [33 C.F.R. § 117.1025. York River](117.1025.md) · 59 words
+- [33 C.F.R. § 117.1029. Chambers Bay](117.1029.md) · 73 words
+- [33 C.F.R. § 117.1031. Chehalis River](117.1031.md) · 35 words
+- [33 C.F.R. § 117.1035. Columbia River](117.1035.md) · 589 words
+- [33 C.F.R. § 117.1037. Cowlitz River](117.1037.md) · 148 words
+- [33 C.F.R. § 117.1041. Duwamish Waterway](117.1041.md) · 376 words
+- [33 C.F.R. § 117.1045. Hood Canal](117.1045.md) · 237 words
+- [33 C.F.R. § 117.1047. Hoquiam River](117.1047.md) · 209 words
+- [33 C.F.R. § 117.1051. Lake Washington Ship Canal](117.1051.md) · 396 words
+- [33 C.F.R. § 117.1053. Lewis River](117.1053.md) · 23 words
+- [33 C.F.R. § 117.1055. Skagit River](117.1055.md) · 39 words
+- [33 C.F.R. § 117.1058. Snake River](117.1058.md) · 323 words
+- [33 C.F.R. § 117.1059. Snohomish River, Steamboat Slough, and Ebey Slough](117.1059.md) · 408 words
+- [33 C.F.R. § 117.1061. Tacoma Harbor](117.1061.md) · 118 words
+- [33 C.F.R. § 117.1063. Willapa River South Fork](117.1063.md) · 34 words
+- [33 C.F.R. § 117.1065. Wishkah River](117.1065.md) · 178 words
+- [33 C.F.R. § 117.1081. Black River](117.1081.md) · 48 words
+- [33 C.F.R. § 117.1083. Duluth-Superior Harbor (St. Louis River)](117.1083.md) · 11 words
+- [33 C.F.R. § 117.1087. Fox River](117.1087.md) · 500 words
+- [33 C.F.R. § 117.1089. Manitowoc River](117.1089.md) · 284 words
+- [33 C.F.R. § 117.1091. Menomonee River](117.1091.md) · 73 words
+- [33 C.F.R. § 117.1093. Milwaukee, Menomonee, and Kinnickinnic Rivers and South Menomonee and Burnham Canals](117.1093.md) · 774 words
+- [33 C.F.R. § 117.1095. Root River](117.1095.md) · 170 words
+- [33 C.F.R. § 117.1097. Sheboygan River](117.1097.md) · 191 words
+- [33 C.F.R. § 117.1099. St. Croix River](117.1099.md) · 9 words
+- [33 C.F.R. § 117.1101. Sturgeon Bay](117.1101.md) · 307 words
+- [33 C.F.R. § 117.1103. Upper Mississippi River](117.1103.md) · 9 words
+- [33 C.F.R. § 117.1107. Wolf River](117.1107.md) · 46 words

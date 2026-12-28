@@ -1,0 +1,633 @@
+# 38 C.F.R. Part 21. Veteran Readiness and Employment and Education
+
+[Title 38. Pensions, Bonuses, and Veterans' Relief](../README.md). Code id: `us/cfr/38`. 591 sections, 300,962 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart A. Veteran Readiness and Employment
+
+- [38 C.F.R. § 21.1. Training and rehabilitation for veterans with service-connected disabilities](21.1.md) · 164 words
+- [38 C.F.R. § 21.21. Election of benefits under education programs administered by the Department of Veterans Affairs](21.21.md) · 154 words
+- [38 C.F.R. § 21.22. Nonduplication—Federal programs](21.22.md) · 201 words
+- [38 C.F.R. § 21.30. Claims](21.30.md) · 27 words
+- [38 C.F.R. § 21.31. Informal claim](21.31.md) · 108 words
+- [38 C.F.R. § 21.32. Notification by VA of necessary information or evidence when a claim is filed; time for claimant response and VA action](21.32.md) · 613 words
+- [38 C.F.R. § 21.33. VA has a duty to assist claimants in obtaining evidence](21.33.md) · 1,192 words
+- [38 C.F.R. § 21.35. Definitions](21.35.md) · 1,189 words
+- [38 C.F.R. § 21.40. Basic entitlement to vocational rehabilitation benefits and services](21.40.md) · 483 words
+- [38 C.F.R. § 21.41. Basic period of eligibility](21.41.md) · 320 words
+- [38 C.F.R. § 21.42. Deferral or extension of the basic period of eligibility](21.42.md) · 556 words
+- [38 C.F.R. § 21.44. Extension of the basic period of eligibility for a veteran with a serious employment handicap](21.44.md) · 247 words
+- [38 C.F.R. § 21.45. Extending the period of eligibility for a program of independent living beyond basic period of eligibility](21.45.md) · 90 words
+- [38 C.F.R. § 21.46. Veteran ordered to active duty; extension of basic period of eligibility](21.46.md) · 61 words
+- [38 C.F.R. § 21.47. Eligibility for employment assistance](21.47.md) · 502 words
+- [38 C.F.R. § 21.48. Severance of service-connection—reduction to noncompensable degree](21.48.md) · 250 words
+- [38 C.F.R. § 21.50. Initial evaluation](21.50.md) · 339 words
+- [38 C.F.R. § 21.51. Determining employment handicap](21.51.md) · 256 words
+- [38 C.F.R. § 21.52. Determining serious employment handicap](21.52.md) · 488 words
+- [38 C.F.R. § 21.53. Reasonable feasibility of achieving a vocational goal](21.53.md) · 453 words
+- [38 C.F.R. § 21.57. Extended evaluation](21.57.md) · 252 words
+- [38 C.F.R. § 21.58. Redetermination of employment handicap and serious employment handicap](21.58.md) · 259 words
+- [38 C.F.R. § 21.60. Vocational Rehabilitation Panel](21.60.md) · 343 words
+- [38 C.F.R. § 21.62. Duties of the Vocational Rehabilitation Panel](21.62.md) · 192 words
+- [38 C.F.R. § 21.70. Vocational rehabilitation](21.70.md) · 312 words
+- [38 C.F.R. § 21.72. Rehabilitation to the point of employability](21.72.md) · 551 words
+- [38 C.F.R. § 21.73. Duration of employment assistance programs](21.73.md) · 106 words
+- [38 C.F.R. § 21.74. Extended evaluation](21.74.md) · 263 words
+- [38 C.F.R. § 21.76. Independent living](21.76.md) · 113 words
+- [38 C.F.R. § 21.78. Approving more than 48 months of rehabilitation](21.78.md) · 799 words
+- [38 C.F.R. § 21.79. Determining entitlement usage under Chapter 31](21.79.md) · 912 words
+- [38 C.F.R. § 21.80. Requirement for a rehabilitation plan](21.80.md) · 305 words
+- [38 C.F.R. § 21.82. Completing the plan under Chapter 31](21.82.md) · 248 words
+- [38 C.F.R. § 21.84. Individualized written rehabilitation plan](21.84.md) · 313 words
+- [38 C.F.R. § 21.86. Individualized extended evaluation plan](21.86.md) · 109 words
+- [38 C.F.R. § 21.88. Individualized employment assistance plan](21.88.md) · 165 words
+- [38 C.F.R. § 21.90. Individualized independent living plan](21.90.md) · 152 words
+- [38 C.F.R. § 21.92. Preparation of the plan](21.92.md) · 102 words
+- [38 C.F.R. § 21.94. Changing the plan](21.94.md) · 236 words
+- [38 C.F.R. § 21.96. Review of the plan](21.96.md) · 87 words
+- [38 C.F.R. § 21.100. Counseling](21.100.md) · 476 words
+- [38 C.F.R. § 21.120. Educational and vocational training services](21.120.md) · 304 words
+- [38 C.F.R. § 21.122. School course](21.122.md) · 142 words
+- [38 C.F.R. § 21.123. On-job course](21.123.md) · 136 words
+- [38 C.F.R. § 21.124. Combination course](21.124.md) · 225 words
+- [38 C.F.R. § 21.126. Farm cooperative course](21.126.md) · 460 words
+- [38 C.F.R. § 21.128. Independent study course](21.128.md) · 102 words
+- [38 C.F.R. § 21.129. Home study course](21.129.md) · 123 words
+- [38 C.F.R. § 21.130. Educational and vocational courses outside the United States](21.130.md) · 131 words
+- [38 C.F.R. § 21.132. Repetition of the course](21.132.md) · 230 words
+- [38 C.F.R. § 21.134. Limitation on flight training](21.134.md) · 43 words
+- [38 C.F.R. § 21.140. Evaluation and improvement of rehabilitation potential](21.140.md) · 294 words
+- [38 C.F.R. § 21.142. Adult basic education](21.142.md) · 107 words
+- [38 C.F.R. § 21.144. Vocational course in a sheltered workshop or rehabilitation facility](21.144.md) · 74 words
+- [38 C.F.R. § 21.146. Independent instructor course](21.146.md) · 348 words
+- [38 C.F.R. § 21.148. Tutorial assistance](21.148.md) · 153 words
+- [38 C.F.R. § 21.150. Reader service](21.150.md) · 323 words
+- [38 C.F.R. § 21.152. Interpreter service for the hearing impaired](21.152.md) · 246 words
+- [38 C.F.R. § 21.154. Special transportation assistance](21.154.md) · 303 words
+- [38 C.F.R. § 21.155. Services to a veteran's family](21.155.md) · 211 words
+- [38 C.F.R. § 21.156. Other incidental goods and services](21.156.md) · 106 words
+- [38 C.F.R. § 21.160. Independent living services](21.160.md) · 426 words
+- [38 C.F.R. § 21.162. Participation in a program of independent living services](21.162.md) · 217 words
+- [38 C.F.R. § 21.180. Case status system](21.180.md) · 623 words
+- [38 C.F.R. § 21.182. “Applicant” status](21.182.md) · 269 words
+- [38 C.F.R. § 21.184. “Evaluation and planning” status](21.184.md) · 326 words
+- [38 C.F.R. § 21.186. “Ineligible” status](21.186.md) · 149 words
+- [38 C.F.R. § 21.188. “Extended evaluation” status](21.188.md) · 342 words
+- [38 C.F.R. § 21.190. “Rehabilitation to the point of employability” status](21.190.md) · 680 words
+- [38 C.F.R. § 21.192. “Independent living program” status](21.192.md) · 334 words
+- [38 C.F.R. § 21.194. “Employment services” status](21.194.md) · 261 words
+- [38 C.F.R. § 21.196. “Rehabilitated” status](21.196.md) · 118 words
+- [38 C.F.R. § 21.197. “Interrupted” status](21.197.md) · 582 words
+- [38 C.F.R. § 21.198. “Discontinued” status](21.198.md) · 678 words
+- [38 C.F.R. § 21.210. Supplies](21.210.md) · 126 words
+- [38 C.F.R. § 21.212. General policy in furnishing supplies during periods of rehabilitation](21.212.md) · 394 words
+- [38 C.F.R. § 21.214. Furnishing supplies for special programs](21.214.md) · 539 words
+- [38 C.F.R. § 21.216. Special equipment](21.216.md) · 239 words
+- [38 C.F.R. § 21.218. Methods of furnishing supplies](21.218.md) · 151 words
+- [38 C.F.R. § 21.219. Supplies consisting of clothing, magazines and periodicals, and items which may be personally used by the veteran](21.219.md) · 113 words
+- [38 C.F.R. § 21.220. Replacement of supplies](21.220.md) · 292 words
+- [38 C.F.R. § 21.224. Prevention of abuse](21.224.md) · 60 words
+- [38 C.F.R. § 21.240. Medical treatment, care and services](21.240.md) · 306 words
+- [38 C.F.R. § 21.242. Resources for provision of treatment, care and services](21.242.md) · 110 words
+- [38 C.F.R. § 21.250. Overview of employment services](21.250.md) · 314 words
+- [38 C.F.R. § 21.252. Job development and placement services](21.252.md) · 299 words
+- [38 C.F.R. § 21.254. Supportive services](21.254.md) · 287 words
+- [38 C.F.R. § 21.256. Incentives for employers](21.256.md) · 674 words
+- [38 C.F.R. § 21.257. Self-employment](21.257.md) · 483 words
+- [38 C.F.R. § 21.258. Cost limitations on approval of self-employment plans](21.258.md) · 48 words
+- [38 C.F.R. § 21.260. Subsistence allowance](21.260.md) · 3,938 words
+- [38 C.F.R. § 21.262. Procurement and reimbursement of cost for training and rehabilitation services, supplies, or facilities](21.262.md) · 79 words
+- [38 C.F.R. § 21.264. Election of payment at the 38 U.S.C. chapter 30 educational assistance rate or election of payment of Post-9/11 subsistence allowance](21.264.md) · 447 words
+- [38 C.F.R. § 21.266. Payment of subsistence allowance under special conditions](21.266.md) · 553 words
+- [38 C.F.R. § 21.268. Employment adjustment allowance](21.268.md) · 358 words
+- [38 C.F.R. § 21.270. Payment of subsistence allowance during leave and other periods](21.270.md) · 148 words
+- [38 C.F.R. § 21.272. Veteran-student services](21.272.md) · 598 words
+- [38 C.F.R. § 21.274. Revolving fund loan](21.274.md) · 490 words
+- [38 C.F.R. § 21.276. Incarcerated veterans](21.276.md) · 354 words
+- [38 C.F.R. § 21.282. Effective date of induction into a rehabilitation program; retroactive induction](21.282.md) · 450 words
+- [38 C.F.R. § 21.283. Rehabilitated](21.283.md) · 529 words
+- [38 C.F.R. § 21.284. Reentrance into a rehabilitation program](21.284.md) · 451 words
+- [38 C.F.R. § 21.290. Training and rehabilitation resources](21.290.md) · 124 words
+- [38 C.F.R. § 21.292. Course approvals](21.292.md) · 281 words
+- [38 C.F.R. § 21.294. Selecting the training or rehabilitation facility](21.294.md) · 932 words
+- [38 C.F.R. § 21.296. Selecting a training establishment for on-job training](21.296.md) · 324 words
+- [38 C.F.R. § 21.298. Selecting a farm](21.298.md) · 570 words
+- [38 C.F.R. § 21.299. Use of Government facilities for on-job training or work experience at no or nominal pay](21.299.md) · 601 words
+- [38 C.F.R. § 21.310. Rate of pursuit of a rehabilitation program](21.310.md) · 913 words
+- [38 C.F.R. § 21.312. Reduced work tolerance](21.312.md) · 243 words
+- [38 C.F.R. § 21.314. Pursuit of training under special conditions](21.314.md) · 57 words
+- [38 C.F.R. § 21.320. Awards for subsistence allowance and authorization of rehabilitation services](21.320.md) · 354 words
+- [38 C.F.R. § 21.322. Commencing dates of subsistence allowance](21.322.md) · 970 words
+- [38 C.F.R. § 21.324. Reduction or termination dates of subsistence allowance](21.324.md) · 1,401 words
+- [38 C.F.R. § 21.326. Authorization of employment services](21.326.md) · 212 words
+- [38 C.F.R. § 21.328. Two veteran cases—dependents](21.328.md) · 46 words
+- [38 C.F.R. § 21.332. Payments of subsistence allowance](21.332.md) · 465 words
+- [38 C.F.R. § 21.334. Election of payment at the Chapter 30 rate](21.334.md) · 449 words
+- [38 C.F.R. § 21.340. Introduction](21.340.md) · 127 words
+- [38 C.F.R. § 21.342. Leave accounting policy](21.342.md) · 297 words
+- [38 C.F.R. § 21.344. Facility offering training or rehabilitation services](21.344.md) · 195 words
+- [38 C.F.R. § 21.346. Facility temporarily not offering training or rehabilitation services](21.346.md) · 368 words
+- [38 C.F.R. § 21.348. Leave following completion of a period of training or rehabilitation services](21.348.md) · 62 words
+- [38 C.F.R. § 21.350. Unauthorized absences](21.350.md) · 93 words
+- [38 C.F.R. § 21.362. Satisfactory conduct and cooperation](21.362.md) · 399 words
+- [38 C.F.R. § 21.364. Unsatisfactory conduct and cooperation](21.364.md) · 331 words
+- [38 C.F.R. § 21.370. Intraregional travel at government expense](21.370.md) · 637 words
+- [38 C.F.R. § 21.372. Interregional transfer at government expense](21.372.md) · 490 words
+- [38 C.F.R. § 21.374. Authorization for travel of attendants](21.374.md) · 284 words
+- [38 C.F.R. § 21.376. Travel expenses for initial evaluation and counseling](21.376.md) · 77 words
+- [38 C.F.R. § 21.380. Establishment of qualifications for personnel providing assistance under Chapter 31](21.380.md) · 78 words
+- [38 C.F.R. § 21.382. Training and staff development for personnel providing assistance under Chapter 31](21.382.md) · 274 words
+- [38 C.F.R. § 21.390. Rehabilitation research and special projects](21.390.md) · 241 words
+- [38 C.F.R. § 21.400. Veterans' Advisory Committee on Rehabilitation](21.400.md) · 222 words
+- [38 C.F.R. § 21.402. Responsibilities of the Veterans' Advisory Committee on Rehabilitation](21.402.md) · 186 words
+- [38 C.F.R. § 21.410. Delegation of authority](21.410.md) · 54 words
+- [38 C.F.R. § 21.412. Finality of decisions](21.412.md) · 140 words
+- [38 C.F.R. § 21.414. Revision of decision](21.414.md) · 63 words
+- [38 C.F.R. § 21.416. Review of decisions](21.416.md) · 198 words
+- [38 C.F.R. § 21.420. Informing the veteran](21.420.md) · 334 words
+- [38 C.F.R. § 21.422. Reduction in subsistence allowance following the loss of a dependent](21.422.md) · 603 words
+- [38 C.F.R. § 21.430. Accountability for authorization and payment of training and rehabilitation services](21.430.md) · 257 words
+- [38 C.F.R. § 21.440. Purpose and scope](21.440.md) · 56 words
+- [38 C.F.R. § 21.441. Definitions](21.441.md) · 755 words
+- [38 C.F.R. § 21.442. VEPFS grants—general](21.442.md) · 157 words
+- [38 C.F.R. § 21.443. Permissible uses of VEPFS grant funds](21.443.md) · 125 words
+- [38 C.F.R. § 21.444. Notice of funding availability](21.444.md) · 115 words
+- [38 C.F.R. § 21.445. Application](21.445.md) · 229 words
+- [38 C.F.R. § 21.446. Scoring and selection](21.446.md) · 320 words
+- [38 C.F.R. § 21.447. VEPFS grant agreement](21.447.md) · 196 words
+- [38 C.F.R. § 21.448. Recipient reporting requirements](21.448.md) · 135 words
+- [38 C.F.R. § 21.449. Recovery of funds](21.449.md) · 57 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart B. Claims and Applications for Educational Assistance
+
+- [38 C.F.R. § 21.1029. Definitions](21.1029.md) · 1,104 words
+- [38 C.F.R. § 21.1030. Claims](21.1030.md) · 775 words
+- [38 C.F.R. § 21.1031. VA responsibilities when a claim is filed](21.1031.md) · 436 words
+- [38 C.F.R. § 21.1032. VA has a duty to assist claimants in obtaining evidence](21.1032.md) · 1,142 words
+- [38 C.F.R. § 21.1033. Time limits](21.1033.md) · 565 words
+- [38 C.F.R. § 21.1034. Review of decisions](21.1034.md) · 316 words
+- [38 C.F.R. § 21.1035. Legacy review of benefit claims decisions](21.1035.md) · 503 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart C. Survivors' and Dependents' Educational Assistance Under 38 U.S.C. Chapter 35
+
+- [38 C.F.R. § 21.3001. Delegation of authority](21.3001.md) · 63 words
+- [38 C.F.R. § 21.3002. Administration of Survivors' and Dependents' Educational Assistance Program](21.3002.md) · 38 words
+- [38 C.F.R. § 21.3020. Educational assistance](21.3020.md) · 143 words
+- [38 C.F.R. § 21.3021. Definitions](21.3021.md) · 1,736 words
+- [38 C.F.R. § 21.3022. Nonduplication—programs administered by VA](21.3022.md) · 239 words
+- [38 C.F.R. § 21.3023. Nonduplication; pension, compensation, and dependency and indemnity compensation](21.3023.md) · 586 words
+- [38 C.F.R. § 21.3024. Nonduplication; Federal Employees' Compensation Act](21.3024.md) · 383 words
+- [38 C.F.R. § 21.3025. Nonduplication; Federal programs](21.3025.md) · 72 words
+- [38 C.F.R. § 21.3030. Claims](21.3030.md) · 36 words
+- [38 C.F.R. § 21.3040. Eligibility; child](21.3040.md) · 273 words
+- [38 C.F.R. § 21.3041. Periods of eligibility; child](21.3041.md) · 2,786 words
+- [38 C.F.R. § 21.3042. Service with Armed Forces](21.3042.md) · 87 words
+- [38 C.F.R. § 21.3043. Suspension of program; child](21.3043.md) · 274 words
+- [38 C.F.R. § 21.3044. Entitlement](21.3044.md) · 220 words
+- [38 C.F.R. § 21.3045. Entitlement charges](21.3045.md) · 2,121 words
+- [38 C.F.R. § 21.3046. Periods of eligibility; spouses and surviving spouses](21.3046.md) · 1,554 words
+- [38 C.F.R. § 21.3047. Extended period of eligibility due to physical or mental disability](21.3047.md) · 720 words
+- [38 C.F.R. § 21.3100. Counseling](21.3100.md) · 196 words
+- [38 C.F.R. § 21.3102. Required counseling](21.3102.md) · 112 words
+- [38 C.F.R. § 21.3103. Failure to cooperate](21.3103.md) · 54 words
+- [38 C.F.R. § 21.3104. Special training](21.3104.md) · 204 words
+- [38 C.F.R. § 21.3105. Travel expenses](21.3105.md) · 90 words
+- [38 C.F.R. § 21.3130. Educational assistance](21.3130.md) · 401 words
+- [38 C.F.R. § 21.3131. Rates of payment](21.3131.md) · 354 words
+- [38 C.F.R. § 21.3132. Reductions in survivors' and dependents' educational assistance](21.3132.md) · 1,118 words
+- [38 C.F.R. § 21.3133. Payment procedures](21.3133.md) · 328 words
+- [38 C.F.R. § 21.3135. Reduction or discontinuance dates for awards of educational assistance allowance](21.3135.md) · 1,209 words
+- [38 C.F.R. § 21.3300. Special restorative training](21.3300.md) · 420 words
+- [38 C.F.R. § 21.3301. Need](21.3301.md) · 641 words
+- [38 C.F.R. § 21.3302. Special restorative training agreements and reports](21.3302.md) · 125 words
+- [38 C.F.R. § 21.3303. Extent of training](21.3303.md) · 329 words
+- [38 C.F.R. § 21.3304. Assistance during training](21.3304.md) · 267 words
+- [38 C.F.R. § 21.3305. “Interrupted” status](21.3305.md) · 231 words
+- [38 C.F.R. § 21.3306. Reentrance after interruption](21.3306.md) · 237 words
+- [38 C.F.R. § 21.3307. “Discontinued” status](21.3307.md) · 224 words
+- [38 C.F.R. § 21.3330. Payments](21.3330.md) · 120 words
+- [38 C.F.R. § 21.3331. Commencing date](21.3331.md) · 51 words
+- [38 C.F.R. § 21.3332. Discontinuance dates](21.3332.md) · 91 words
+- [38 C.F.R. § 21.3333. Rates](21.3333.md) · 757 words
+- [38 C.F.R. § 21.3344. Special assistance for the educationally disadvantaged](21.3344.md) · 325 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart D. Administration of Educational Assistance Programs
+
+- [38 C.F.R. § 21.4001. Delegations of authority](21.4001.md) · 398 words
+- [38 C.F.R. § 21.4002. Finality of decisions](21.4002.md) · 130 words
+- [38 C.F.R. § 21.4003. Revision of decisions](21.4003.md) · 66 words
+- [38 C.F.R. § 21.4005. Conflicting interests](21.4005.md) · 1,653 words
+- [38 C.F.R. § 21.4006. False or misleading statements](21.4006.md) · 258 words
+- [38 C.F.R. § 21.4007. Forfeiture](21.4007.md) · 43 words
+- [38 C.F.R. § 21.4008. Prevention of overpayments](21.4008.md) · 134 words
+- [38 C.F.R. § 21.4009. Waiver or recovery of overpayments](21.4009.md) · 1,337 words
+- [38 C.F.R. § 21.4020. Two or more programs](21.4020.md) · 247 words
+- [38 C.F.R. § 21.4022. Nonduplication—programs administered by VA](21.4022.md) · 254 words
+- [38 C.F.R. § 21.4131. Commencing dates](21.4131.md) · 1,632 words
+- [38 C.F.R. § 21.4135. Discontinuance dates](21.4135.md) · 1,884 words
+- [38 C.F.R. § 21.4136. Withdrawals or nonpunitive grades may result in nonpayment](21.4136.md) · 528 words
+- [38 C.F.R. § 21.4138. Certifications and release of payments](21.4138.md) · 2,514 words
+- [38 C.F.R. § 21.4145. Work-study allowance](21.4145.md) · 922 words
+- [38 C.F.R. § 21.4146. Assignments of benefits prohibited](21.4146.md) · 403 words
+- [38 C.F.R. § 21.4150. Designation](21.4150.md) · 580 words
+- [38 C.F.R. § 21.4151. Cooperation](21.4151.md) · 348 words
+- [38 C.F.R. § 21.4152. Control by agencies of the United States](21.4152.md) · 189 words
+- [38 C.F.R. § 21.4153. Reimbursement of expenses](21.4153.md) · 1,217 words
+- [38 C.F.R. § 21.4154. Report of activities](21.4154.md) · 190 words
+- [38 C.F.R. § 21.4155. Evaluations of State approving agency performance](21.4155.md) · 514 words
+- [38 C.F.R. § 21.4200. Definitions](21.4200.md) · 2,990 words
+- [38 C.F.R. § 21.4201. Restrictions on enrollment; percentage of students receiving financial support](21.4201.md) · 2,835 words
+- [38 C.F.R. § 21.4202. Overcharges; restrictions on enrollments](21.4202.md) · 56 words
+- [38 C.F.R. § 21.4203. Reports—requirements](21.4203.md) · 1,988 words
+- [38 C.F.R. § 21.4204. Periodic certifications](21.4204.md) · 358 words
+- [38 C.F.R. § 21.4206. Reporting fee](21.4206.md) · 640 words
+- [38 C.F.R. § 21.4209. Examination of records](21.4209.md) · 814 words
+- [38 C.F.R. § 21.4210. Suspension and discontinuance of educational assistance payments, and of enrollments or reenrollments for pursuit of approved courses](21.4210.md) · 2,242 words
+- [38 C.F.R. § 21.4211. Composition, jurisdiction, and duties of Committee on Educational Allowances](21.4211.md) · 909 words
+- [38 C.F.R. § 21.4212. Referral to Committee on Educational Allowances](21.4212.md) · 373 words
+- [38 C.F.R. § 21.4213. Notice of hearing by Committee on Educational Allowances](21.4213.md) · 225 words
+- [38 C.F.R. § 21.4214. Hearing rules and procedures for Committee on Educational Allowances](21.4214.md) · 1,764 words
+- [38 C.F.R. § 21.4215. Decision of Director of VA Regional Processing Office of jurisdiction](21.4215.md) · 521 words
+- [38 C.F.R. § 21.4216. Review of decision of Director of VA Regional Processing Office of jurisdiction](21.4216.md) · 263 words
+- [38 C.F.R. § 21.4232. Specialized vocational training—38 U.S.C. Chapter 35](21.4232.md) · 257 words
+- [38 C.F.R. § 21.4233. Combination](21.4233.md) · 1,228 words
+- [38 C.F.R. § 21.4234. Change of program](21.4234.md) · 1,090 words
+- [38 C.F.R. § 21.4235. Programs of education that include flight training](21.4235.md) · 1,006 words
+- [38 C.F.R. § 21.4236. Tutorial assistance](21.4236.md) · 261 words
+- [38 C.F.R. § 21.4250. Course and licensing and certification test approval; jurisdiction and notices](21.4250.md) · 1,145 words
+- [38 C.F.R. § 21.4251. Minimum period of operation requirement for educational institutions](21.4251.md) · 1,009 words
+- [38 C.F.R. § 21.4252. Courses precluded; erroneous, deceptive, or misleading practices](21.4252.md) · 2,126 words
+- [38 C.F.R. § 21.4253. Accredited courses](21.4253.md) · 1,998 words
+- [38 C.F.R. § 21.4254. Nonaccredited courses](21.4254.md) · 1,543 words
+- [38 C.F.R. § 21.4255. Refund policy; nonaccredited courses](21.4255.md) · 816 words
+- [38 C.F.R. § 21.4256. Correspondence programs and courses](21.4256.md) · 825 words
+- [38 C.F.R. § 21.4257. Cooperative courses](21.4257.md) · 15 words
+- [38 C.F.R. § 21.4258. Notice of approval](21.4258.md) · 619 words
+- [38 C.F.R. § 21.4259. Suspension or disapproval](21.4259.md) · 533 words
+- [38 C.F.R. § 21.4260. Courses in foreign countries](21.4260.md) · 634 words
+- [38 C.F.R. § 21.4261. Apprentice courses](21.4261.md) · 373 words
+- [38 C.F.R. § 21.4262. Other training on-the-job courses](21.4262.md) · 861 words
+- [38 C.F.R. § 21.4263. Approval of flight training courses](21.4263.md) · 2,894 words
+- [38 C.F.R. § 21.4264. Farm cooperative courses](21.4264.md) · 497 words
+- [38 C.F.R. § 21.4265. Practical training approved as institutional training or on-job training](21.4265.md) · 1,240 words
+- [38 C.F.R. § 21.4266. Approval of courses at a branch campus or extension](21.4266.md) · 1,121 words
+- [38 C.F.R. § 21.4267. Approval of independent study](21.4267.md) · 558 words
+- [38 C.F.R. § 21.4268. Approval of licensing and certification tests](21.4268.md) · 1,799 words
+- [38 C.F.R. § 21.4269. Bar to approval](21.4269.md) · 700 words
+- [38 C.F.R. § 21.4270. Measurement of courses](21.4270.md) · 1,837 words
+- [38 C.F.R. § 21.4272. Collegiate course measurement](21.4272.md) · 902 words
+- [38 C.F.R. § 21.4273. Collegiate graduate](21.4273.md) · 329 words
+- [38 C.F.R. § 21.4274. Law courses](21.4274.md) · 115 words
+- [38 C.F.R. § 21.4275. Practical training courses; measurement](21.4275.md) · 353 words
+- [38 C.F.R. § 21.4277. Discontinuance: unsatisfactory progress, conduct and attendance](21.4277.md) · 289 words
+- [38 C.F.R. § 21.4278. Reentrance after discontinuance](21.4278.md) · 204 words
+- [38 C.F.R. § 21.4279. Combination correspondence-residence program](21.4279.md) · 292 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart F. Education Loans
+
+- [38 C.F.R. § 21.4500. Definitions](21.4500.md) · 1,328 words
+- [38 C.F.R. § 21.4501. Eligibility](21.4501.md) · 402 words
+- [38 C.F.R. § 21.4502. Applications](21.4502.md) · 453 words
+- [38 C.F.R. § 21.4503. Determination of loan amount](21.4503.md) · 571 words
+- [38 C.F.R. § 21.4504. Promissory note](21.4504.md) · 577 words
+- [38 C.F.R. § 21.4505. Check delivery](21.4505.md) · 222 words
+- [38 C.F.R. § 21.4507. Advertising](21.4507.md) · 104 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart G. Post-Vietnam Era Veterans' Educational Assistance Under 38 U.S.C. Chapter 32
+
+- [38 C.F.R. § 21.5001. Administration of benefits: 38 U.S.C. Chapter 32](21.5001.md) · 137 words
+- [38 C.F.R. § 21.5020. Post-Vietnam era veterans' educational assistance](21.5020.md) · 33 words
+- [38 C.F.R. § 21.5021. Definitions](21.5021.md) · 2,160 words
+- [38 C.F.R. § 21.5022. Eligibility under more than one program](21.5022.md) · 485 words
+- [38 C.F.R. § 21.5023. Nonduplication; Federal programs](21.5023.md) · 91 words
+- [38 C.F.R. § 21.5030. Applications, claims, and time limits](21.5030.md) · 86 words
+- [38 C.F.R. § 21.5040. Basic eligibility](21.5040.md) · 1,260 words
+- [38 C.F.R. § 21.5041. Periods of entitlement](21.5041.md) · 245 words
+- [38 C.F.R. § 21.5042. Extended period of eligibility](21.5042.md) · 844 words
+- [38 C.F.R. § 21.5050. Application requirements for participation](21.5050.md) · 84 words
+- [38 C.F.R. § 21.5052. Contribution requirements](21.5052.md) · 588 words
+- [38 C.F.R. § 21.5053. Restoration of contributions (Persian Gulf War)](21.5053.md) · 138 words
+- [38 C.F.R. § 21.5054. Dates of participation](21.5054.md) · 214 words
+- [38 C.F.R. § 21.5058. Resumption of participation](21.5058.md) · 240 words
+- [38 C.F.R. § 21.5060. Disenrollment](21.5060.md) · 212 words
+- [38 C.F.R. § 21.5062. Date of disenrollment](21.5062.md) · 55 words
+- [38 C.F.R. § 21.5064. Refund upon disenrollment](21.5064.md) · 472 words
+- [38 C.F.R. § 21.5065. Refunds without disenrollment](21.5065.md) · 879 words
+- [38 C.F.R. § 21.5066. Suspension of participation](21.5066.md) · 75 words
+- [38 C.F.R. § 21.5067. Death of participant](21.5067.md) · 199 words
+- [38 C.F.R. § 21.5070. Entitlement](21.5070.md) · 51 words
+- [38 C.F.R. § 21.5071. Months of entitlement allowed](21.5071.md) · 213 words
+- [38 C.F.R. § 21.5072. Entitlement charge](21.5072.md) · 1,509 words
+- [38 C.F.R. § 21.5076. Entitlement charge—overpayment cases](21.5076.md) · 323 words
+- [38 C.F.R. § 21.5078. Interruption to conserve entitlement](21.5078.md) · 236 words
+- [38 C.F.R. § 21.5100. Counseling](21.5100.md) · 325 words
+- [38 C.F.R. § 21.5103. Travel expenses](21.5103.md) · 87 words
+- [38 C.F.R. § 21.5130. Payments; educational assistance allowance](21.5130.md) · 58 words
+- [38 C.F.R. § 21.5131. Educational assistance allowance](21.5131.md) · 289 words
+- [38 C.F.R. § 21.5132. Criteria used in determining benefit payments](21.5132.md) · 99 words
+- [38 C.F.R. § 21.5133. Certifications and release of payments](21.5133.md) · 335 words
+- [38 C.F.R. § 21.5134. Restrictions on paying benefits to servicepersons](21.5134.md) · 137 words
+- [38 C.F.R. § 21.5135. Advance payments](21.5135.md) · 16 words
+- [38 C.F.R. § 21.5136. Benefit payments—secondary school program](21.5136.md) · 406 words
+- [38 C.F.R. § 21.5137. Benefit payments and charges against entitlement for taking an approved licensing or certification test](21.5137.md) · 164 words
+- [38 C.F.R. § 21.5138. Computation of benefit payments and monthly rates](21.5138.md) · 1,465 words
+- [38 C.F.R. § 21.5139. Computation of benefit payments for incarcerated individuals](21.5139.md) · 322 words
+- [38 C.F.R. § 21.5141. Tutorial assistance](21.5141.md) · 44 words
+- [38 C.F.R. § 21.5150. State approving agencies](21.5150.md) · 54 words
+- [38 C.F.R. § 21.5200. Schools](21.5200.md) · 202 words
+- [38 C.F.R. § 21.5230. Programs of education](21.5230.md) · 278 words
+- [38 C.F.R. § 21.5231. Combination](21.5231.md) · 24 words
+- [38 C.F.R. § 21.5232. Change of program](21.5232.md) · 26 words
+- [38 C.F.R. § 21.5250. Courses](21.5250.md) · 214 words
+- [38 C.F.R. § 21.5270. Assessment and pursuit of course](21.5270.md) · 147 words
+- [38 C.F.R. § 21.5290. Educational Assistance Pilot Program](21.5290.md) · 80 words
+- [38 C.F.R. § 21.5292. Reduced monthly contribution for certain individuals](21.5292.md) · 508 words
+- [38 C.F.R. § 21.5294. Transfer of entitlement](21.5294.md) · 719 words
+- [38 C.F.R. § 21.5296. Extended period of eligibility](21.5296.md) · 1,168 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart H. Educational Assistance Test Program
+
+- [38 C.F.R. § 21.5701. Establishment of educational assistance test program](21.5701.md) · 90 words
+- [38 C.F.R. § 21.5703. Overview](21.5703.md) · 24 words
+- [38 C.F.R. § 21.5705. Transfer of authority](21.5705.md) · 30 words
+- [38 C.F.R. § 21.5720. Definitions](21.5720.md) · 595 words
+- [38 C.F.R. § 21.5725. Obtaining benefits](21.5725.md) · 138 words
+- [38 C.F.R. § 21.5730. Applications, claims, and time limits](21.5730.md) · 36 words
+- [38 C.F.R. § 21.5740. Eligibility](21.5740.md) · 319 words
+- [38 C.F.R. § 21.5741. Eligibility under more than one program](21.5741.md) · 324 words
+- [38 C.F.R. § 21.5742. Entitlement](21.5742.md) · 350 words
+- [38 C.F.R. § 21.5743. Transfer of entitlement](21.5743.md) · 921 words
+- [38 C.F.R. § 21.5744. Charges against entitlement](21.5744.md) · 362 words
+- [38 C.F.R. § 21.5745. Period of entitlement](21.5745.md) · 103 words
+- [38 C.F.R. § 21.5800. Courses](21.5800.md) · 170 words
+- [38 C.F.R. § 21.5810. Certifications of enrollment](21.5810.md) · 145 words
+- [38 C.F.R. § 21.5812. Reports of withdrawals and terminations of attendance and changes in training time](21.5812.md) · 281 words
+- [38 C.F.R. § 21.5816. False or fraudulent claims](21.5816.md) · 59 words
+- [38 C.F.R. § 21.5820. Educational assistance](21.5820.md) · 646 words
+- [38 C.F.R. § 21.5822. Subsistence allowance](21.5822.md) · 531 words
+- [38 C.F.R. § 21.5824. Nonduplication: Federal programs](21.5824.md) · 211 words
+- [38 C.F.R. § 21.5828. False or misleading statements](21.5828.md) · 87 words
+- [38 C.F.R. § 21.5830. Payment of educational assistance](21.5830.md) · 80 words
+- [38 C.F.R. § 21.5831. Commencing date of subsistence allowance](21.5831.md) · 311 words
+- [38 C.F.R. § 21.5834. Discontinuance dates: General](21.5834.md) · 127 words
+- [38 C.F.R. § 21.5835. Specific discontinuance dates](21.5835.md) · 845 words
+- [38 C.F.R. § 21.5838. Overpayments](21.5838.md) · 319 words
+- [38 C.F.R. § 21.5870. Measurement of courses](21.5870.md) · 569 words
+- [38 C.F.R. § 21.5900. Administration of benefits program—chapter 107, title 10 U.S.C](21.5900.md) · 27 words
+- [38 C.F.R. § 21.5901. Delegations of authority](21.5901.md) · 133 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart I. Temporary Program of Vocational Training for Certain New Pension Recipients
+
+- [38 C.F.R. § 21.6001. Temporary vocational training program for certain pension recipients](21.6001.md) · 29 words
+- [38 C.F.R. § 21.6005. Definitions](21.6005.md) · 448 words
+- [38 C.F.R. § 21.6010. Applicability of rules and administrative procedures under 38 U.S.C., Chapter 31](21.6010.md) · 216 words
+- [38 C.F.R. § 21.6015. Claims and elections](21.6015.md) · 480 words
+- [38 C.F.R. § 21.6021. Nonduplication—38 U.S.C., chapters 30, 31, 32, 34 and 35](21.6021.md) · 264 words
+- [38 C.F.R. § 21.6040. Eligibility for vocational training and employment assistance](21.6040.md) · 540 words
+- [38 C.F.R. § 21.6042. Entry, reentry and completion](21.6042.md) · 231 words
+- [38 C.F.R. § 21.6050. Participation of eligible veterans in an evaluation](21.6050.md) · 472 words
+- [38 C.F.R. § 21.6052. Evaluations](21.6052.md) · 204 words
+- [38 C.F.R. § 21.6054. Criteria for determining good employment potential](21.6054.md) · 497 words
+- [38 C.F.R. § 21.6056. Cooperation of the veteran in an evaluation](21.6056.md) · 263 words
+- [38 C.F.R. § 21.6058. Consequences of evaluation](21.6058.md) · 165 words
+- [38 C.F.R. § 21.6059. Limitations on the number of evaluations](21.6059.md) · 293 words
+- [38 C.F.R. § 21.6060. Services and assistance](21.6060.md) · 250 words
+- [38 C.F.R. § 21.6070. Basic duration of a vocational training program](21.6070.md) · 791 words
+- [38 C.F.R. § 21.6072. Extending the duration of a vocational training program](21.6072.md) · 588 words
+- [38 C.F.R. § 21.6074. Computing the period of vocational training program participation](21.6074.md) · 250 words
+- [38 C.F.R. § 21.6080. Requirement for an individualized written rehabilitation or employment assistance plan](21.6080.md) · 360 words
+- [38 C.F.R. § 21.6082. Completing the plan](21.6082.md) · 133 words
+- [38 C.F.R. § 21.6100. Counseling](21.6100.md) · 52 words
+- [38 C.F.R. § 21.6120. Educational and vocational training services](21.6120.md) · 536 words
+- [38 C.F.R. § 21.6140. Evaluation and improvement of rehabilitation potential](21.6140.md) · 295 words
+- [38 C.F.R. § 21.6160. Independent living services](21.6160.md) · 251 words
+- [38 C.F.R. § 21.6180. Case status system](21.6180.md) · 129 words
+- [38 C.F.R. § 21.6210. Supplies](21.6210.md) · 208 words
+- [38 C.F.R. § 21.6240. Medical treatment, care and services](21.6240.md) · 243 words
+- [38 C.F.R. § 21.6242. Resources for provision of medical treatment, care and services](21.6242.md) · 141 words
+- [38 C.F.R. § 21.6260. Financial assistance](21.6260.md) · 79 words
+- [38 C.F.R. § 21.6282. Effective dates of induction into and termination of vocational training](21.6282.md) · 80 words
+- [38 C.F.R. § 21.6284. Reentrance into a training program](21.6284.md) · 331 words
+- [38 C.F.R. § 21.6290. Training resources](21.6290.md) · 116 words
+- [38 C.F.R. § 21.6310. Rate of pursuit](21.6310.md) · 310 words
+- [38 C.F.R. § 21.6320. Authorization of services under Chapter 31 rules](21.6320.md) · 66 words
+- [38 C.F.R. § 21.6340. Leaves of absence](21.6340.md) · 142 words
+- [38 C.F.R. § 21.6362. Satisfactory conduct and cooperation](21.6362.md) · 31 words
+- [38 C.F.R. § 21.6370. Authorization of transportation services](21.6370.md) · 393 words
+- [38 C.F.R. § 21.6380. Additional applicable Chapter 31 regulations](21.6380.md) · 52 words
+- [38 C.F.R. § 21.6410. Delegation of authority](21.6410.md) · 84 words
+- [38 C.F.R. § 21.6420. Coordination with the Veterans Service Center](21.6420.md) · 325 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart J. Temporary Program of Vocational Training and Rehabilitation
+
+- [38 C.F.R. § 21.6501. Overview](21.6501.md) · 193 words
+- [38 C.F.R. § 21.6503. Definitions](21.6503.md) · 131 words
+- [38 C.F.R. § 21.6505. Participation in the temporary program](21.6505.md) · 17 words
+- [38 C.F.R. § 21.6507. Special benefits for qualified veterans under test program](21.6507.md) · 143 words
+- [38 C.F.R. § 21.6509. Notice to qualified veterans](21.6509.md) · 194 words
+- [38 C.F.R. § 21.6515. Formulation of rehabilitation plan](21.6515.md) · 102 words
+- [38 C.F.R. § 21.6519. Eligibility of qualified veterans for employment and counseling services](21.6519.md) · 226 words
+- [38 C.F.R. § 21.6521. Employment of qualified veterans](21.6521.md) · 116 words
+- [38 C.F.R. § 21.6523. Entry and reentry into a program of counseling and employment services under 38 U.S.C. 3104(a) (2) and (5)](21.6523.md) · 95 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart K. All Volunteer Force Educational Assistance Program (Montgomery GI Bill—Active Duty)
+
+- [38 C.F.R. § 21.7000. Establishment of educational assistance program](21.7000.md) · 38 words
+- [38 C.F.R. § 21.7020. Definitions](21.7020.md) · 4,783 words
+- [38 C.F.R. § 21.7030. Applications, claims, and time limits](21.7030.md) · 33 words
+- [38 C.F.R. § 21.7032. Time limits for making elections](21.7032.md) · 212 words
+- [38 C.F.R. § 21.7040. Categories of basic eligibility](21.7040.md) · 54 words
+- [38 C.F.R. § 21.7042. Basic eligibility requirements](21.7042.md) · 4,579 words
+- [38 C.F.R. § 21.7044. Persons with eligibility under 38 U.S.C. chapter 34](21.7044.md) · 2,371 words
+- [38 C.F.R. § 21.7045. Eligibility based on involuntary separation, voluntary separation, or participation in the Post-Vietnam Era Veterans' Educational Assistance Program](21.7045.md) · 2,198 words
+- [38 C.F.R. § 21.7046. Eligibility for supplemental educational assistance](21.7046.md) · 613 words
+- [38 C.F.R. § 21.7050. Ending dates of eligibility](21.7050.md) · 1,706 words
+- [38 C.F.R. § 21.7051. Extended period of eligibility](21.7051.md) · 573 words
+- [38 C.F.R. § 21.7070. Entitlement](21.7070.md) · 31 words
+- [38 C.F.R. § 21.7072. Entitlement to basic educational assistance](21.7072.md) · 1,178 words
+- [38 C.F.R. § 21.7073. Entitlement for some individuals who establish eligibility during the open period or who establish eligibility before involuntary separation](21.7073.md) · 464 words
+- [38 C.F.R. § 21.7074. Entitlement to supplemental educational assistance](21.7074.md) · 71 words
+- [38 C.F.R. § 21.7075. Entitlement to tuition assistance top-up](21.7075.md) · 75 words
+- [38 C.F.R. § 21.7076. Entitlement charges](21.7076.md) · 2,231 words
+- [38 C.F.R. § 21.7080. Transfer of entitlement](21.7080.md) · 1,895 words
+- [38 C.F.R. § 21.7100. Counseling](21.7100.md) · 440 words
+- [38 C.F.R. § 21.7103. Travel expenses](21.7103.md) · 231 words
+- [38 C.F.R. § 21.7110. Selection of a program of education](21.7110.md) · 259 words
+- [38 C.F.R. § 21.7112. Programs of education combining two or more types of courses](21.7112.md) · 310 words
+- [38 C.F.R. § 21.7114. Change of program](21.7114.md) · 85 words
+- [38 C.F.R. § 21.7120. Courses included in programs of education](21.7120.md) · 735 words
+- [38 C.F.R. § 21.7122. Courses precluded](21.7122.md) · 728 words
+- [38 C.F.R. § 21.7124. Overcharges](21.7124.md) · 126 words
+- [38 C.F.R. § 21.7130. Educational assistance](21.7130.md) · 37 words
+- [38 C.F.R. § 21.7131. Commencing dates](21.7131.md) · 3,888 words
+- [38 C.F.R. § 21.7133. Suspension or discontinuance of payments](21.7133.md) · 19 words
+- [38 C.F.R. § 21.7135. Discontinuance dates](21.7135.md) · 3,370 words
+- [38 C.F.R. § 21.7136. Rates of payment of basic educational assistance](21.7136.md) · 3,291 words
+- [38 C.F.R. § 21.7137. Rates of payment of basic educational assistance for individuals with remaining entitlement under 38 U.S.C. chapter 34](21.7137.md) · 1,600 words
+- [38 C.F.R. § 21.7138. Rates of supplemental educational assistance](21.7138.md) · 624 words
+- [38 C.F.R. § 21.7139. Conditions which result in reduced rates or no payment](21.7139.md) · 1,247 words
+- [38 C.F.R. § 21.7140. Certifications and release of payments](21.7140.md) · 801 words
+- [38 C.F.R. § 21.7141. Tutorial assistance](21.7141.md) · 44 words
+- [38 C.F.R. § 21.7142. Accelerated payments, payment of tuition assistance top-up, and licensing or certification test reimbursement](21.7142.md) · 464 words
+- [38 C.F.R. § 21.7143. Nonduplication of educational assistance](21.7143.md) · 411 words
+- [38 C.F.R. § 21.7144. Overpayments](21.7144.md) · 170 words
+- [38 C.F.R. § 21.7150. Pursuit](21.7150.md) · 46 words
+- [38 C.F.R. § 21.7151. Advance payment and accelerated payment certifications](21.7151.md) · 781 words
+- [38 C.F.R. § 21.7152. Certification of enrollment](21.7152.md) · 429 words
+- [38 C.F.R. § 21.7153. Progress and conduct](21.7153.md) · 365 words
+- [38 C.F.R. § 21.7154. Pursuit and absences](21.7154.md) · 797 words
+- [38 C.F.R. § 21.7156. Other required reports](21.7156.md) · 768 words
+- [38 C.F.R. § 21.7158. False, late, or missing reports](21.7158.md) · 215 words
+- [38 C.F.R. § 21.7159. Reporting fee](21.7159.md) · 53 words
+- [38 C.F.R. § 21.7170. Course measurement](21.7170.md) · 58 words
+- [38 C.F.R. § 21.7172. Measurement of concurrent enrollments](21.7172.md) · 598 words
+- [38 C.F.R. § 21.7200. State approving agencies](21.7200.md) · 102 words
+- [38 C.F.R. § 21.7220. Course approval](21.7220.md) · 309 words
+- [38 C.F.R. § 21.7222. Courses and enrollments which may not be approved](21.7222.md) · 147 words
+- [38 C.F.R. § 21.7280. Death benefit](21.7280.md) · 461 words
+- [38 C.F.R. § 21.7301. Delegations of authority](21.7301.md) · 121 words
+- [38 C.F.R. § 21.7302. Finality of decisions](21.7302.md) · 233 words
+- [38 C.F.R. § 21.7303. Revision of decisions](21.7303.md) · 37 words
+- [38 C.F.R. § 21.7305. Conflicting interests](21.7305.md) · 17 words
+- [38 C.F.R. § 21.7307. Examination of records](21.7307.md) · 17 words
+- [38 C.F.R. § 21.7310. Civil rights](21.7310.md) · 128 words
+- [38 C.F.R. § 21.7320. Procedural protection; reduction following loss of dependent](21.7320.md) · 174 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart L. Educational Assistance for Members of the Selected Reserve
+
+- [38 C.F.R. § 21.7500. Establishment and purpose of educational assistance program](21.7500.md) · 24 words
+- [38 C.F.R. § 21.7520. Definitions](21.7520.md) · 3,285 words
+- [38 C.F.R. § 21.7530. Applications, claims, and time limits](21.7530.md) · 33 words
+- [38 C.F.R. § 21.7540. Eligibility for educational assistance](21.7540.md) · 1,000 words
+- [38 C.F.R. § 21.7550. Ending dates of eligibility](21.7550.md) · 810 words
+- [38 C.F.R. § 21.7551. Extended period of eligibility](21.7551.md) · 618 words
+- [38 C.F.R. § 21.7570. Entitlement](21.7570.md) · 42 words
+- [38 C.F.R. § 21.7576. Entitlement charges](21.7576.md) · 1,384 words
+- [38 C.F.R. § 21.7600. Counseling](21.7600.md) · 444 words
+- [38 C.F.R. § 21.7603. Travel expenses](21.7603.md) · 39 words
+- [38 C.F.R. § 21.7610. Selection of a program of education](21.7610.md) · 136 words
+- [38 C.F.R. § 21.7612. Programs of education combining two or more types of courses](21.7612.md) · 274 words
+- [38 C.F.R. § 21.7614. Changes of program](21.7614.md) · 42 words
+- [38 C.F.R. § 21.7620. Courses included in programs of education](21.7620.md) · 651 words
+- [38 C.F.R. § 21.7622. Courses precluded](21.7622.md) · 965 words
+- [38 C.F.R. § 21.7624. Overcharges and restrictions on enrollments](21.7624.md) · 135 words
+- [38 C.F.R. § 21.7630. Educational assistance](21.7630.md) · 45 words
+- [38 C.F.R. § 21.7631. Commencing dates](21.7631.md) · 943 words
+- [38 C.F.R. § 21.7633. Suspension or discontinuance of payments](21.7633.md) · 19 words
+- [38 C.F.R. § 21.7635. Discontinuance dates](21.7635.md) · 2,474 words
+- [38 C.F.R. § 21.7636. Rates of payment](21.7636.md) · 479 words
+- [38 C.F.R. § 21.7639. Conditions which result in reduced rates or no payment](21.7639.md) · 1,225 words
+- [38 C.F.R. § 21.7640. Release of payments](21.7640.md) · 661 words
+- [38 C.F.R. § 21.7642. Nonduplication of educational assistance](21.7642.md) · 488 words
+- [38 C.F.R. § 21.7644. Overpayments](21.7644.md) · 402 words
+- [38 C.F.R. § 21.7650. Pursuit](21.7650.md) · 22 words
+- [38 C.F.R. § 21.7652. Certification of enrollment and verification of pursuit](21.7652.md) · 631 words
+- [38 C.F.R. § 21.7653. Progress, conduct, and attendance](21.7653.md) · 740 words
+- [38 C.F.R. § 21.7654. Pursuit and absences](21.7654.md) · 372 words
+- [38 C.F.R. § 21.7656. Other required reports](21.7656.md) · 637 words
+- [38 C.F.R. § 21.7658. False, late, or missing reports](21.7658.md) · 204 words
+- [38 C.F.R. § 21.7659. Reporting fee](21.7659.md) · 24 words
+- [38 C.F.R. § 21.7670. Measurement of courses leading to a standard, undergraduate college degree](21.7670.md) · 398 words
+- [38 C.F.R. § 21.7672. Measurement of courses not leading to a standard college degree](21.7672.md) · 716 words
+- [38 C.F.R. § 21.7673. Measurement of concurrent enrollments](21.7673.md) · 527 words
+- [38 C.F.R. § 21.7674. Measurement of practical training courses](21.7674.md) · 214 words
+- [38 C.F.R. § 21.7700. State approving agencies](21.7700.md) · 100 words
+- [38 C.F.R. § 21.7720. Course approval](21.7720.md) · 283 words
+- [38 C.F.R. § 21.7722. Courses and enrollments which may not be approved](21.7722.md) · 308 words
+- [38 C.F.R. § 21.7801. Delegation of authority](21.7801.md) · 141 words
+- [38 C.F.R. § 21.7802. Finality of decisions](21.7802.md) · 190 words
+- [38 C.F.R. § 21.7803. Revision of decisions](21.7803.md) · 37 words
+- [38 C.F.R. § 21.7805. Conflicting interests](21.7805.md) · 35 words
+- [38 C.F.R. § 21.7807. Examination of records](21.7807.md) · 35 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart M. Vocational Training and Rehabilitation for Certain Children of Vietnam Veterans and Veterans with Covered Service in Korea—Spina Bifida and Covered Birth Defects
+
+- [38 C.F.R. § 21.8010. Definitions and abbreviations](21.8010.md) · 413 words
+- [38 C.F.R. § 21.8012. Vocational training program for certain children of Vietnam veterans and veterans with covered service in Korea—spina bifida and covered birth defects](21.8012.md) · 68 words
+- [38 C.F.R. § 21.8014. Application](21.8014.md) · 252 words
+- [38 C.F.R. § 21.8015. Notification by VA of necessary information or evidence when a claim is filed; time for claimant response and VA action; and VA's duty to assist claimants in obtaining evidence](21.8015.md) · 24 words
+- [38 C.F.R. § 21.8016. Nonduplication of benefits](21.8016.md) · 194 words
+- [38 C.F.R. § 21.8020. Entitlement to vocational training and employment assistance](21.8020.md) · 632 words
+- [38 C.F.R. § 21.8022. Entry and reentry](21.8022.md) · 112 words
+- [38 C.F.R. § 21.8030. Requirement for evaluation of child](21.8030.md) · 98 words
+- [38 C.F.R. § 21.8032. Evaluations](21.8032.md) · 179 words
+- [38 C.F.R. § 21.8050. Scope of training, services, and assistance](21.8050.md) · 347 words
+- [38 C.F.R. § 21.8070. Basic duration of a vocational training program](21.8070.md) · 465 words
+- [38 C.F.R. § 21.8072. Authorizing training, services, and assistance beyond the initial individualized written plan of vocational rehabilitation](21.8072.md) · 312 words
+- [38 C.F.R. § 21.8074. Computing the period for vocational training program participation](21.8074.md) · 222 words
+- [38 C.F.R. § 21.8080. Requirement for an individualized written plan of vocational rehabilitation](21.8080.md) · 200 words
+- [38 C.F.R. § 21.8082. Inability of child to complete individualized written plan of vocational rehabilitation or achieve vocational goal](21.8082.md) · 453 words
+- [38 C.F.R. § 21.8100. Counseling](21.8100.md) · 56 words
+- [38 C.F.R. § 21.8120. Vocational training, services, and assistance](21.8120.md) · 483 words
+- [38 C.F.R. § 21.8140. Evaluation and improvement of vocational potential](21.8140.md) · 418 words
+- [38 C.F.R. § 21.8210. Supplies](21.8210.md) · 206 words
+- [38 C.F.R. § 21.8260. Training, services, and assistance costs](21.8260.md) · 49 words
+- [38 C.F.R. § 21.8280. Effective date of induction into a vocational training program](21.8280.md) · 41 words
+- [38 C.F.R. § 21.8282. Termination of a vocational training program](21.8282.md) · 389 words
+- [38 C.F.R. § 21.8284. Additional vocational training](21.8284.md) · 231 words
+- [38 C.F.R. § 21.8286. Training resources](21.8286.md) · 126 words
+- [38 C.F.R. § 21.8310. Rate of pursuit](21.8310.md) · 218 words
+- [38 C.F.R. § 21.8320. Authorization of services](21.8320.md) · 68 words
+- [38 C.F.R. § 21.8340. Leaves of absence](21.8340.md) · 134 words
+- [38 C.F.R. § 21.8360. Satisfactory conduct and cooperation](21.8360.md) · 92 words
+- [38 C.F.R. § 21.8370. Authorization of transportation services](21.8370.md) · 453 words
+- [38 C.F.R. § 21.8380. Additional applicable regulations](21.8380.md) · 38 words
+- [38 C.F.R. § 21.8410. Delegation of authority](21.8410.md) · 42 words
+
+## Part 21. Veteran Readiness and Employment and Education, Subpart P. Post-9/11 GI Bill
+
+- [38 C.F.R. § 21.9500. Introduction](21.9500.md) · 26 words
+- [38 C.F.R. § 21.9505. Definitions—for provisions effective before August 1, 2011](21.9505.md) · 1,707 words
+- [38 C.F.R. § 21.9506. Definitions—for provisions effective after July 31, 2011](21.9506.md) · 1,938 words
+- [38 C.F.R. § 21.9510. Claims, VA's duty to assist, and time limits](21.9510.md) · 40 words
+- [38 C.F.R. § 21.9520. Basic eligibility](21.9520.md) · 755 words
+- [38 C.F.R. § 21.9525. Eligibility for increased and supplemental educational assistance](21.9525.md) · 503 words
+- [38 C.F.R. § 21.9530. Eligibility time limit](21.9530.md) · 602 words
+- [38 C.F.R. § 21.9535. Extended period of eligibility](21.9535.md) · 465 words
+- [38 C.F.R. § 21.9550. Entitlement](21.9550.md) · 230 words
+- [38 C.F.R. § 21.9555. Entitlement to supplemental educational assistance](21.9555.md) · 69 words
+- [38 C.F.R. § 21.9560. Entitlement charges—for provisions effective before August 1, 2011](21.9560.md) · 1,410 words
+- [38 C.F.R. § 21.9561. Entitlement charges—for provisions effective after July 31, 2011](21.9561.md) · 1,635 words
+- [38 C.F.R. § 21.9570. Transfer of entitlement—for provisions effective before August 1, 2011](21.9570.md) · 1,933 words
+- [38 C.F.R. § 21.9571. Transfer of Entitlement—for provisions effective after July 31, 2011](21.9571.md) · 2,089 words
+- [38 C.F.R. § 21.9580. Counseling](21.9580.md) · 43 words
+- [38 C.F.R. § 21.9585. Travel expenses](21.9585.md) · 32 words
+- [38 C.F.R. § 21.9590. Approved programs of education and courses—for provisions effective before August 1, 2011](21.9590.md) · 469 words
+- [38 C.F.R. § 21.9591. Approved programs of education and courses—for provisions effective after July 31, 2011](21.9591.md) · 401 words
+- [38 C.F.R. § 21.9600. Overcharges—for provisions effective before August 1, 2011](21.9600.md) · 161 words
+- [38 C.F.R. § 21.9601. Overcharges—for provisions effective after July 31, 2011](21.9601.md) · 204 words
+- [38 C.F.R. § 21.9620. Educational assistance](21.9620.md) · 39 words
+- [38 C.F.R. § 21.9625. Beginning dates—for provisions effective before August 1, 2011](21.9625.md) · 1,828 words
+- [38 C.F.R. § 21.9626. Beginning dates—for provisions effective after July 31, 2011](21.9626.md) · 2,323 words
+- [38 C.F.R. § 21.9630. Suspension or discontinuance of payments](21.9630.md) · 16 words
+- [38 C.F.R. § 21.9635. Discontinuance dates—for provisions effective before August 1, 2011](21.9635.md) · 3,348 words
+- [38 C.F.R. § 21.9636. Discontinuance dates—for provisions effective after July 31, 2011](21.9636.md) · 3,778 words
+- [38 C.F.R. § 21.9640. Rates of payment of educational assistance—for provisions effective before August 1, 2011](21.9640.md) · 3,438 words
+- [38 C.F.R. § 21.9641. Rates of payment of educational assistance—for provisions effective after July 31, 2011](21.9641.md) · 3,085 words
+- [38 C.F.R. § 21.9645. Refund of basic contribution to chapter 30](21.9645.md) · 376 words
+- [38 C.F.R. § 21.9650. Increase in educational assistance](21.9650.md) · 795 words
+- [38 C.F.R. § 21.9655. Rates of supplemental educational assistance](21.9655.md) · 363 words
+- [38 C.F.R. § 21.9660. Rural relocation benefit](21.9660.md) · 131 words
+- [38 C.F.R. § 21.9665. Reimbursement for licensing or certification tests—for provisions effective before August 1, 2011](21.9665.md) · 71 words
+- [38 C.F.R. § 21.9667. Reimbursement for licensing or certification tests—for provisions effective after July 31, 2011](21.9667.md) · 136 words
+- [38 C.F.R. § 21.9668. Reimbursement for national tests](21.9668.md) · 117 words
+- [38 C.F.R. § 21.9670. Work-study allowance](21.9670.md) · 36 words
+- [38 C.F.R. § 21.9675. Conditions that result in reduced rates or no payment—for provisions effective before August 1, 2011](21.9675.md) · 805 words
+- [38 C.F.R. § 21.9676. Conditions that result in reduced rates or no payment—for provisions effective after July 31, 2011](21.9676.md) · 600 words
+- [38 C.F.R. § 21.9680. Certifications and release of payments—for provisions effective before August 1, 2011](21.9680.md) · 2,679 words
+- [38 C.F.R. § 21.9681. Certifications and release of payments—for provisions effective after July 31, 2011](21.9681.md) · 1,485 words
+- [38 C.F.R. § 21.9685. Tutorial Assistance](21.9685.md) · 190 words
+- [38 C.F.R. § 21.9690. Nonduplication of educational assistance—for provisions effective before August 1, 2011](21.9690.md) · 297 words
+- [38 C.F.R. § 21.9691. Nonduplication of educational assistance—for provisions effective after July 31, 2011](21.9691.md) · 1,242 words
+- [38 C.F.R. § 21.9695. Overpayments](21.9695.md) · 793 words
+- [38 C.F.R. § 21.9700. Yellow Ribbon Program](21.9700.md) · 738 words
+- [38 C.F.R. § 21.9710. Pursuit](21.9710.md) · 45 words
+- [38 C.F.R. § 21.9715. Advance payment certification](21.9715.md) · 226 words
+- [38 C.F.R. § 21.9720. Certification of enrollment—for provisions effective before August 1, 2011](21.9720.md) · 381 words
+- [38 C.F.R. § 21.9721. Certification of enrollment—for provisions effective after July 31, 2011](21.9721.md) · 384 words
+- [38 C.F.R. § 21.9725. Progress and conduct](21.9725.md) · 367 words
+- [38 C.F.R. § 21.9735. Other required reports](21.9735.md) · 34 words
+- [38 C.F.R. § 21.9740. False, late, or missing reports](21.9740.md) · 191 words
+- [38 C.F.R. § 21.9745. Reporting fee](21.9745.md) · 42 words
+- [38 C.F.R. § 21.9750. Course measurement](21.9750.md) · 689 words
+- [38 C.F.R. § 21.9765. Program of education approval](21.9765.md) · 36 words
+- [38 C.F.R. § 21.9770. Administrative](21.9770.md) · 92 words

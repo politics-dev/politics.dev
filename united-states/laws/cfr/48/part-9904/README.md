@@ -1,0 +1,112 @@
+# 48 C.F.R. Part 9904. Cost Accounting Standards
+
+[Title 48. Federal Acquisition Regulations System](../README.md). Code id: `us/cfr/48`. 106 sections, 62,686 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 9904. Cost Accounting Standards
+
+- [48 C.F.R. § 9904.401-20. Purpose](9904.401-20.md) · 137 words
+- [48 C.F.R. § 9904.401-30. Definitions](9904.401-30.md) · 206 words
+- [48 C.F.R. § 9904.401-40. Fundamental requirement](9904.401-40.md) · 108 words
+- [48 C.F.R. § 9904.401-50. Techniques for application](9904.401-50.md) · 231 words
+- [48 C.F.R. § 9904.401-60. Illustrations](9904.401-60.md) · 368 words
+- [48 C.F.R. § 9904.401-61. Interpretation](9904.401-61.md) · 404 words
+- [48 C.F.R. § 9904.401-62. Exemption](9904.401-62.md) · 4 words
+- [48 C.F.R. § 9904.401-63. Effective date](9904.401-63.md) · 9 words
+- [48 C.F.R. § 9904.402-20. Purpose](9904.402-20.md) · 106 words
+- [48 C.F.R. § 9904.402-30. Definitions](9904.402-30.md) · 290 words
+- [48 C.F.R. § 9904.402-40. Fundamental requirement](9904.402-40.md) · 112 words
+- [48 C.F.R. § 9904.402-50. Techniques for application](9904.402-50.md) · 368 words
+- [48 C.F.R. § 9904.402-60. Illustrations](9904.402-60.md) · 471 words
+- [48 C.F.R. § 9904.402-61. Interpretation](9904.402-61.md) · 245 words
+- [48 C.F.R. § 9904.402-62. Exemption](9904.402-62.md) · 4 words
+- [48 C.F.R. § 9904.402-63. Effective date](9904.402-63.md) · 9 words
+- [48 C.F.R. § 9904.403-20. Purpose](9904.403-20.md) · 148 words
+- [48 C.F.R. § 9904.403-30. Definitions](9904.403-30.md) · 319 words
+- [48 C.F.R. § 9904.403-40. Fundamental requirement](9904.403-40.md) · 985 words
+- [48 C.F.R. § 9904.403-50. Techniques for application](9904.403-50.md) · 1,095 words
+- [48 C.F.R. § 9904.403-60. Illustrations](9904.403-60.md) · 398 words
+- [48 C.F.R. § 9904.403-61. Interpretation](9904.403-61.md) · 341 words
+- [48 C.F.R. § 9904.403-63. Effective date](9904.403-63.md) · 69 words
+- [48 C.F.R. § 9904.405-20. Purpose](9904.405-20.md) · 140 words
+- [48 C.F.R. § 9904.405-30. Definitions](9904.405-30.md) · 190 words
+- [48 C.F.R. § 9904.405-40. Fundamental requirement](9904.405-40.md) · 673 words
+- [48 C.F.R. § 9904.405-50. Techniques for application](9904.405-50.md) · 366 words
+- [48 C.F.R. § 9904.405-60. Illustrations](9904.405-60.md) · 754 words
+- [48 C.F.R. § 9904.405-62. Exemption](9904.405-62.md) · 4 words
+- [48 C.F.R. § 9904.405-63. Effective date](9904.405-63.md) · 9 words
+- [48 C.F.R. § 9904.406-20. Purpose](9904.406-20.md) · 67 words
+- [48 C.F.R. § 9904.406-30. Definitions](9904.406-30.md) · 188 words
+- [48 C.F.R. § 9904.406-40. Fundamental requirement](9904.406-40.md) · 209 words
+- [48 C.F.R. § 9904.406-50. Techniques for application](9904.406-50.md) · 573 words
+- [48 C.F.R. § 9904.406-60. Illustrations](9904.406-60.md) · 484 words
+- [48 C.F.R. § 9904.406-61. Interpretation](9904.406-61.md) · 794 words
+- [48 C.F.R. § 9904.406-62. Exemption](9904.406-62.md) · 4 words
+- [48 C.F.R. § 9904.406-63. Effective date](9904.406-63.md) · 69 words
+- [48 C.F.R. § 9904.410-20. Purpose](9904.410-20.md) · 103 words
+- [48 C.F.R. § 9904.410-30. Definitions](9904.410-30.md) · 385 words
+- [48 C.F.R. § 9904.410-40. Fundamental requirement](9904.410-40.md) · 208 words
+- [48 C.F.R. § 9904.410-50. Techniques for application](9904.410-50.md) · 1,051 words
+- [48 C.F.R. § 9904.410-60. Illustrations](9904.410-60.md) · 1,830 words
+- [48 C.F.R. § 9904.410-62. Exemption](9904.410-62.md) · 18 words
+- [48 C.F.R. § 9904.410-63. Effective date](9904.410-63.md) · 2,091 words
+- [48 C.F.R. § 9904.412-20. Purpose](9904.412-20.md) · 103 words
+- [48 C.F.R. § 9904.412-30. Definitions](9904.412-30.md) · 1,408 words
+- [48 C.F.R. § 9904.412-40. Fundamental requirement](9904.412-40.md) · 471 words
+- [48 C.F.R. § 9904.412-50. Techniques for application](9904.412-50.md) · 2,712 words
+- [48 C.F.R. § 9904.412-60. Illustrations](9904.412-60.md) · 4,076 words
+- [48 C.F.R. § 9904.412-60.1. Illustrations—CAS Pension Harmonization Rule](9904.412-60.1.md) · 5,600 words
+- [48 C.F.R. § 9904.412-62. Exemption](9904.412-62.md) · 4 words
+- [48 C.F.R. § 9904.412-63. Effective Date](9904.412-63.md) · 303 words
+- [48 C.F.R. § 9904.412-64. Transition method](9904.412-64.md) · 1,851 words
+- [48 C.F.R. § 9904.412-64.1. Transition Method for the CAS Pension Harmonization Rule](9904.412-64.1.md) · 3,037 words
+- [48 C.F.R. § 9904.413-20. Purpose](9904.413-20.md) · 64 words
+- [48 C.F.R. § 9904.413-30. Definitions](9904.413-30.md) · 1,354 words
+- [48 C.F.R. § 9904.413-40. Fundamental requirement](9904.413-40.md) · 278 words
+- [48 C.F.R. § 9904.413-50. Techniques for application](9904.413-50.md) · 2,869 words
+- [48 C.F.R. § 9904.413-60. Illustrations](9904.413-60.md) · 5,168 words
+- [48 C.F.R. § 9904.413-62. Exemption](9904.413-62.md) · 4 words
+- [48 C.F.R. § 9904.413-63. Effective Date](9904.413-63.md) · 302 words
+- [48 C.F.R. § 9904.413-64. Transition method](9904.413-64.md) · 259 words
+- [48 C.F.R. § 9904.413-64.1. Transition Method for the CAS Pension Harmonization Rule](9904.413-64.1.md) · 25 words
+- [48 C.F.R. § 9904.414-20. Purpose](9904.414-20.md) · 54 words
+- [48 C.F.R. § 9904.414-30. Definitions](9904.414-30.md) · 209 words
+- [48 C.F.R. § 9904.414-40. Fundamental requirement](9904.414-40.md) · 92 words
+- [48 C.F.R. § 9904.414-50. Techniques for application](9904.414-50.md) · 291 words
+- [48 C.F.R. § 9904.414-60. Illustrations](9904.414-60.md) · 22 words
+- [48 C.F.R. § 9904.414-62. Exemption](9904.414-62.md) · 96 words
+- [48 C.F.R. § 9904.414-63. Effective date](9904.414-63.md) · 1,053 words
+- [48 C.F.R. § 9904.415-20. Purpose](9904.415-20.md) · 106 words
+- [48 C.F.R. § 9904.415-30. Definitions](9904.415-30.md) · 274 words
+- [48 C.F.R. § 9904.415-40. Fundamental requirement](9904.415-40.md) · 173 words
+- [48 C.F.R. § 9904.415-50. Techniques for application](9904.415-50.md) · 1,842 words
+- [48 C.F.R. § 9904.415-60. Illustrations](9904.415-60.md) · 1,853 words
+- [48 C.F.R. § 9904.415-62. Exemption](9904.415-62.md) · 4 words
+- [48 C.F.R. § 9904.415-63. Effective date](9904.415-63.md) · 163 words
+- [48 C.F.R. § 9904.416-20. Purpose](9904.416-20.md) · 53 words
+- [48 C.F.R. § 9904.416-30. Definitions](9904.416-30.md) · 190 words
+- [48 C.F.R. § 9904.416-40. Fundamental requirement](9904.416-40.md) · 58 words
+- [48 C.F.R. § 9904.416-50. Techniques for application](9904.416-50.md) · 1,460 words
+- [48 C.F.R. § 9904.416-60. Illustrations](9904.416-60.md) · 1,109 words
+- [48 C.F.R. § 9904.416-62. Exemption](9904.416-62.md) · 4 words
+- [48 C.F.R. § 9904.416-63. Effective date](9904.416-63.md) · 69 words
+- [48 C.F.R. § 9904.417-20. Purpose](9904.417-20.md) · 70 words
+- [48 C.F.R. § 9904.417-30. Definitions](9904.417-30.md) · 144 words
+- [48 C.F.R. § 9904.417-40. Fundamental requirement](9904.417-40.md) · 35 words
+- [48 C.F.R. § 9904.417-50. Techniques for application](9904.417-50.md) · 182 words
+- [48 C.F.R. § 9904.417-60. Illustrations](9904.417-60.md) · 709 words
+- [48 C.F.R. § 9904.417-62. Exemption](9904.417-62.md) · 4 words
+- [48 C.F.R. § 9904.417-63. Effective date](9904.417-63.md) · 69 words
+- [48 C.F.R. § 9904.418-20. Purpose](9904.418-20.md) · 85 words
+- [48 C.F.R. § 9904.418-30. Definitions](9904.418-30.md) · 264 words
+- [48 C.F.R. § 9904.418-40. Fundamental requirements](9904.418-40.md) · 269 words
+- [48 C.F.R. § 9904.418-50. Techniques for application](9904.418-50.md) · 1,757 words
+- [48 C.F.R. § 9904.418-60. Illustrations](9904.418-60.md) · 1,054 words
+- [48 C.F.R. § 9904.418-62. Exemptions](9904.418-62.md) · 18 words
+- [48 C.F.R. § 9904.418-63. Effective date](9904.418-63.md) · 69 words
+- [48 C.F.R. § 9904.420-20. Purpose](9904.420-20.md) · 57 words
+- [48 C.F.R. § 9904.420-30. Definitions](9904.420-30.md) · 497 words
+- [48 C.F.R. § 9904.420-40. Fundamental requirement](9904.420-40.md) · 213 words
+- [48 C.F.R. § 9904.420-50. Techniques for application](9904.420-50.md) · 659 words
+- [48 C.F.R. § 9904.420-60. Illustrations](9904.420-60.md) · 744 words
+- [48 C.F.R. § 9904.420-62. Exemptions](9904.420-62.md) · 18 words
+- [48 C.F.R. § 9904.420-63. Effective date](9904.420-63.md) · 69 words

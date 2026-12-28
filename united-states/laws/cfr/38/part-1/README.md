@@ -1,0 +1,214 @@
+# 38 C.F.R. Part 1. General Provisions
+
+[Title 38. Pensions, Bonuses, and Veterans' Relief](../README.md). Code id: `us/cfr/38`. 208 sections, 81,230 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 1. General Provisions
+
+- [38 C.F.R. § 1.9. Description, use, and display of VA seal and flag](1.9.md) · 1,216 words
+- [38 C.F.R. § 1.10. Eligibility for and disposition of the United States flag for burial purposes](1.10.md) · 723 words
+- [38 C.F.R. § 1.11. Quarters for Department of Veterans Affairs employees in Government-owned or -rented buildings overseas](1.11.md) · 117 words
+- [38 C.F.R. § 1.15. Standards for program evaluation](1.15.md) · 597 words
+- [38 C.F.R. § 1.17. Evaluation of studies relating to health effects of radiation exposure](1.17.md) · 508 words
+- [38 C.F.R. § 1.18. Guidelines for establishing presumptions of service connection for former prisoners of war](1.18.md) · 552 words
+- [38 C.F.R. § 1.200. Purpose](1.200.md) · 28 words
+- [38 C.F.R. § 1.201. Employee's duty to report](1.201.md) · 47 words
+- [38 C.F.R. § 1.203. Information to be reported to VA Police](1.203.md) · 78 words
+- [38 C.F.R. § 1.204. Information to be reported to the Office of Inspector General](1.204.md) · 87 words
+- [38 C.F.R. § 1.205. Notification to the Attorney General or United States Attorney's Office](1.205.md) · 34 words
+- [38 C.F.R. § 1.218. Security and law enforcement at VA facilities](1.218.md) · 4,058 words
+- [38 C.F.R. § 1.220. On-site activities by pharmaceutical company representatives at VA medical facilities](1.220.md) · 2,194 words
+- [38 C.F.R. § 1.300. Purpose](1.300.md) · 27 words
+- [38 C.F.R. § 1.301. Definitions](1.301.md) · 135 words
+- [38 C.F.R. § 1.302. Applicability and scope](1.302.md) · 149 words
+- [38 C.F.R. § 1.303. Policy](1.303.md) · 411 words
+- [38 C.F.R. § 1.460. Definitions](1.460.md) · 2,098 words
+- [38 C.F.R. § 1.461. Applicability](1.461.md) · 1,023 words
+- [38 C.F.R. § 1.462. Confidentiality restrictions](1.462.md) · 369 words
+- [38 C.F.R. § 1.463. Criminal penalty for violations](1.463.md) · 44 words
+- [38 C.F.R. § 1.464. Minor patients](1.464.md) · 518 words
+- [38 C.F.R. § 1.465. Incompetent and deceased patients](1.465.md) · 280 words
+- [38 C.F.R. § 1.466. Security for records](1.466.md) · 101 words
+- [38 C.F.R. § 1.467. Restrictions on the use of identification cards and public signs](1.467.md) · 144 words
+- [38 C.F.R. § 1.468. Relationship to Federal statutes protecting research subjects against compulsory disclosure of their identity](1.468.md) · 297 words
+- [38 C.F.R. § 1.469. Patient access and restrictions on use](1.469.md) · 143 words
+- [38 C.F.R. § 1.475. Form of written consent](1.475.md) · 494 words
+- [38 C.F.R. § 1.476. Prohibition on redisclosure](1.476.md) · 130 words
+- [38 C.F.R. § 1.477. Disclosures permitted with written consent](1.477.md) · 64 words
+- [38 C.F.R. § 1.478. Disclosures to prevent multiple enrollments in detoxification and maintenance treatment programs; not applicable to records relating to sickle cell anemia or infection with the human immunodeficiency virus](1.478.md) · 417 words
+- [38 C.F.R. § 1.479. Disclosures to elements of the criminal justice system which have referred patients](1.479.md) · 386 words
+- [38 C.F.R. § 1.481. Disclosure of medical records of veterans who receive non-VA health care](1.481.md) · 74 words
+- [38 C.F.R. § 1.482. Disclosure of medical records to recover or collect reasonable charges](1.482.md) · 84 words
+- [38 C.F.R. § 1.483. Disclosure of information to participate in state prescription drug monitoring programs](1.483.md) · 31 words
+- [38 C.F.R. § 1.484. Disclosure of medical information to the surrogate of a patient who lacks decision-making capacity](1.484.md) · 97 words
+- [38 C.F.R. § 1.485. Medical emergencies](1.485.md) · 254 words
+- [38 C.F.R. § 1.485a. Eye, organ and tissue donation](1.485a.md) · 201 words
+- [38 C.F.R. § 1.486. Disclosure of information related to infection with the human immunodeficiency virus to public health authorities](1.486.md) · 189 words
+- [38 C.F.R. § 1.487. Disclosure of information related to infection with the human immunodeficiency virus to the spouse or sexual partner of the patient](1.487.md) · 190 words
+- [38 C.F.R. § 1.488. Research activities](1.488.md) · 235 words
+- [38 C.F.R. § 1.489. Audit and evaluation activities](1.489.md) · 339 words
+- [38 C.F.R. § 1.490. Legal effect of order](1.490.md) · 191 words
+- [38 C.F.R. § 1.491. Confidential communications](1.491.md) · 148 words
+- [38 C.F.R. § 1.492. Order not applicable to records disclosed without consent to researchers, auditors and evaluators](1.492.md) · 75 words
+- [38 C.F.R. § 1.493. Procedures and criteria for orders authorizing disclosures for noncriminal purposes](1.493.md) · 461 words
+- [38 C.F.R. § 1.494. Procedures and criteria for orders authorizing disclosure and use of records to criminally investigate or prosecute patients](1.494.md) · 558 words
+- [38 C.F.R. § 1.495. Procedures and criteria for orders authorizing disclosure and use of records to investigate or prosecute VA or employees of VA](1.495.md) · 335 words
+- [38 C.F.R. § 1.496. Orders authorizing the use of undercover agents and informants to criminally investigate employees or agents of VA](1.496.md) · 441 words
+- [38 C.F.R. § 1.500. General](1.500.md) · 449 words
+- [38 C.F.R. § 1.501. Release of information by the Secretary](1.501.md) · 34 words
+- [38 C.F.R. § 1.502. Disclosure of the amount of monetary benefits](1.502.md) · 33 words
+- [38 C.F.R. § 1.503. Disclosure of information to a veteran or his or her duly authorized representative as to matters concerning the veteran alone](1.503.md) · 89 words
+- [38 C.F.R. § 1.504. Disclosure of information to a widow, child, or other claimant](1.504.md) · 108 words
+- [38 C.F.R. § 1.505. Genealogy](1.505.md) · 72 words
+- [38 C.F.R. § 1.506. Disclosure of records to Federal Government departments, State unemployment compensation agencies, and the Office of Servicemembers' Group Life Insurance](1.506.md) · 149 words
+- [38 C.F.R. § 1.507. Disclosures to members of Congress](1.507.md) · 159 words
+- [38 C.F.R. § 1.508. Disclosure in cases where claimants are charged with or convicted of criminal offenses](1.508.md) · 223 words
+- [38 C.F.R. § 1.509. Disclosure to courts in proceedings in the nature of an inquest](1.509.md) · 84 words
+- [38 C.F.R. § 1.510. Disclosure to insurance companies cooperating with the Department of Justice in the defense of insurance suits against the United States](1.510.md) · 388 words
+- [38 C.F.R. § 1.511. Disclosure of claimant records in connection with judicial proceedings generally](1.511.md) · 2,123 words
+- [38 C.F.R. § 1.512. Disclosure of loan guaranty information](1.512.md) · 598 words
+- [38 C.F.R. § 1.513. Disclosure of information contained in Armed Forces service and related medical records in Department of Veterans Affairs custody](1.513.md) · 463 words
+- [38 C.F.R. § 1.514. Disclosure to private physicians and hospitals other than Department of Veterans Affairs](1.514.md) · 263 words
+- [38 C.F.R. § 1.514a. Disclosure to private psychologists](1.514a.md) · 148 words
+- [38 C.F.R. § 1.514b. Disclosures to procurement organizations](1.514b.md) · 209 words
+- [38 C.F.R. § 1.515. Disclosure of information to participate in state prescription drug monitoring programs](1.515.md) · 224 words
+- [38 C.F.R. § 1.516. Disclosure of information to undertaker concerning burial of a deceased veteran](1.516.md) · 179 words
+- [38 C.F.R. § 1.517. Disclosure of vocational rehabilitation and education information to educational institutions cooperating with the Department of Veterans Affairs](1.517.md) · 124 words
+- [38 C.F.R. § 1.518. Addresses of claimants](1.518.md) · 526 words
+- [38 C.F.R. § 1.519. Lists of names and addresses](1.519.md) · 622 words
+- [38 C.F.R. § 1.520. Confidentiality of social data](1.520.md) · 158 words
+- [38 C.F.R. § 1.521. Special restrictions concerning social security records](1.521.md) · 103 words
+- [38 C.F.R. § 1.522. Determination of the question as to whether disclosure will be prejudicial to the mental or physical health of claimant](1.522.md) · 57 words
+- [38 C.F.R. § 1.523. To commanding officers of State soldiers' homes](1.523.md) · 169 words
+- [38 C.F.R. § 1.524. Persons authorized to represent claimants](1.524.md) · 92 words
+- [38 C.F.R. § 1.525. Inspection of records by or disclosure of information to recognized representatives of organizations and recognized attorneys](1.525.md) · 1,180 words
+- [38 C.F.R. § 1.526. Copies of records and papers](1.526.md) · 1,051 words
+- [38 C.F.R. § 1.527. Administrative review](1.527.md) · 105 words
+- [38 C.F.R. § 1.550. Purpose](1.550.md) · 416 words
+- [38 C.F.R. § 1.551. Definitions](1.551.md) · 555 words
+- [38 C.F.R. § 1.552. General provisions](1.552.md) · 139 words
+- [38 C.F.R. § 1.553. Public reading rooms and discretionary disclosures](1.553.md) · 250 words
+- [38 C.F.R. § 1.554. Requirements for making requests](1.554.md) · 1,255 words
+- [38 C.F.R. § 1.555. Responsibility for responding to requests](1.555.md) · 405 words
+- [38 C.F.R. § 1.556. Timing of responses to requests](1.556.md) · 719 words
+- [38 C.F.R. § 1.557. Responses to requests](1.557.md) · 691 words
+- [38 C.F.R. § 1.558. Business information](1.558.md) · 996 words
+- [38 C.F.R. § 1.559. Appeals](1.559.md) · 921 words
+- [38 C.F.R. § 1.560. Maintenance and preservation of records](1.560.md) · 78 words
+- [38 C.F.R. § 1.561. Fees](1.561.md) · 4,342 words
+- [38 C.F.R. § 1.562. Other rights and services](1.562.md) · 34 words
+- [38 C.F.R. § 1.575. Social security numbers in veterans' benefits matters](1.575.md) · 584 words
+- [38 C.F.R. § 1.576. General policies, conditions of disclosure, accounting of certain disclosures, and definitions](1.576.md) · 1,752 words
+- [38 C.F.R. § 1.577. Access to records](1.577.md) · 831 words
+- [38 C.F.R. § 1.579. Amendment of records](1.579.md) · 678 words
+- [38 C.F.R. § 1.580. Administrative review](1.580.md) · 316 words
+- [38 C.F.R. § 1.582. Exemptions](1.582.md) · 4,194 words
+- [38 C.F.R. § 1.600. Purpose](1.600.md) · 645 words
+- [38 C.F.R. § 1.601. Qualifications for access](1.601.md) · 428 words
+- [38 C.F.R. § 1.602. Utilization of access](1.602.md) · 511 words
+- [38 C.F.R. § 1.603. Revocation and reconsideration](1.603.md) · 1,180 words
+- [38 C.F.R. § 1.650. Purpose](1.650.md) · 35 words
+- [38 C.F.R. § 1.651. Definitions](1.651.md) · 106 words
+- [38 C.F.R. § 1.652. Criteria for determining rights to employee inventions](1.652.md) · 81 words
+- [38 C.F.R. § 1.653. Delegation of authority](1.653.md) · 86 words
+- [38 C.F.R. § 1.654. Patenting of inventions](1.654.md) · 126 words
+- [38 C.F.R. § 1.655. Government license in invention of employee](1.655.md) · 88 words
+- [38 C.F.R. § 1.656. Information to be submitted by inventor](1.656.md) · 407 words
+- [38 C.F.R. § 1.657. Determination of rights](1.657.md) · 41 words
+- [38 C.F.R. § 1.658. Right of appeal](1.658.md) · 44 words
+- [38 C.F.R. § 1.659. Relationship to incentive awards program](1.659.md) · 125 words
+- [38 C.F.R. § 1.660. Expeditious handling](1.660.md) · 60 words
+- [38 C.F.R. § 1.661. Information to be kept confidential](1.661.md) · 36 words
+- [38 C.F.R. § 1.662. Provisions of regulations made a condition of employment](1.662.md) · 24 words
+- [38 C.F.R. § 1.663. Licensing of Government-owned inventions](1.663.md) · 292 words
+- [38 C.F.R. § 1.670. Purpose](1.670.md) · 76 words
+- [38 C.F.R. § 1.671. Definitions](1.671.md) · 191 words
+- [38 C.F.R. § 1.672. Responsibilities](1.672.md) · 148 words
+- [38 C.F.R. § 1.673. Responsibility for violations of the administrative subdivision of funds](1.673.md) · 185 words
+- [38 C.F.R. § 1.700. Purpose](1.700.md) · 20 words
+- [38 C.F.R. § 1.701. Contact person for missing children official mail program](1.701.md) · 51 words
+- [38 C.F.R. § 1.702. Policy](1.702.md) · 415 words
+- [38 C.F.R. § 1.703. Percentage estimate](1.703.md) · 27 words
+- [38 C.F.R. § 1.705. Restrictions on use of missing children information](1.705.md) · 139 words
+- [38 C.F.R. § 1.710. Homeless claimants: Delivery of benefit payments and correspondence](1.710.md) · 400 words
+- [38 C.F.R. § 1.891. Purpose of program](1.891.md) · 110 words
+- [38 C.F.R. § 1.892. Review of positions](1.892.md) · 64 words
+- [38 C.F.R. § 1.893. Establishing and converting part-time positions](1.893.md) · 56 words
+- [38 C.F.R. § 1.894. Annual goals and timetables](1.894.md) · 43 words
+- [38 C.F.R. § 1.895. Review and evaluation](1.895.md) · 36 words
+- [38 C.F.R. § 1.896. Publicizing vacancies](1.896.md) · 33 words
+- [38 C.F.R. § 1.897. Exceptions](1.897.md) · 25 words
+- [38 C.F.R. § 1.900. Prescription of standards](1.900.md) · 149 words
+- [38 C.F.R. § 1.901. No private rights created](1.901.md) · 61 words
+- [38 C.F.R. § 1.902. Antitrust, fraud, and tax and interagency claims](1.902.md) · 238 words
+- [38 C.F.R. § 1.903. Settlement, waiver, or compromise under other statutory or regulatory authority](1.903.md) · 102 words
+- [38 C.F.R. § 1.904. Form of payment](1.904.md) · 29 words
+- [38 C.F.R. § 1.905. Subdivision of claims not authorized](1.905.md) · 73 words
+- [38 C.F.R. § 1.906. Required administrative proceedings](1.906.md) · 69 words
+- [38 C.F.R. § 1.907. Definitions](1.907.md) · 135 words
+- [38 C.F.R. § 1.910. Aggressive collection action](1.910.md) · 293 words
+- [38 C.F.R. § 1.911. Collection of debts owed by reason of participation in a benefits program](1.911.md) · 680 words
+- [38 C.F.R. § 1.911a. Collection of non-benefit debts](1.911a.md) · 721 words
+- [38 C.F.R. § 1.912. Collection by offset](1.912.md) · 1,598 words
+- [38 C.F.R. § 1.912a. Collection by offset—from VA benefit payments](1.912a.md) · 592 words
+- [38 C.F.R. § 1.913. Liquidation of collateral](1.913.md) · 159 words
+- [38 C.F.R. § 1.914. Collection in installments](1.914.md) · 180 words
+- [38 C.F.R. § 1.915. Interest, administrative costs, and penalties](1.915.md) · 825 words
+- [38 C.F.R. § 1.916. Disclosure of debt information to consumer reporting agencies (CRA)](1.916.md) · 1,262 words
+- [38 C.F.R. § 1.917. Contracting for collection services](1.917.md) · 544 words
+- [38 C.F.R. § 1.918. Use and disclosure of mailing addresses](1.918.md) · 92 words
+- [38 C.F.R. § 1.919. Administrative offset against amounts payable from Civil Service Retirement and Disability Fund, Federal Employees Retirement System (FERS), final salary check, and lump sum leave payments](1.919.md) · 459 words
+- [38 C.F.R. § 1.920. Referral of VA debts](1.920.md) · 297 words
+- [38 C.F.R. § 1.921. Analysis of costs](1.921.md) · 80 words
+- [38 C.F.R. § 1.922. Exemptions](1.922.md) · 184 words
+- [38 C.F.R. § 1.923. Administrative wage garnishment](1.923.md) · 1,259 words
+- [38 C.F.R. § 1.924. Suspension or revocation of eligibility for federal loans, loan insurance, loan guarantees, licenses, permits, or privileges](1.924.md) · 610 words
+- [38 C.F.R. § 1.929. Reduction of debt through performance of work-study services](1.929.md) · 1,186 words
+- [38 C.F.R. § 1.930. Scope and application](1.930.md) · 251 words
+- [38 C.F.R. § 1.931. Bases for compromise](1.931.md) · 611 words
+- [38 C.F.R. § 1.932. Enforcement policy](1.932.md) · 46 words
+- [38 C.F.R. § 1.933. Joint and several liability](1.933.md) · 99 words
+- [38 C.F.R. § 1.934. Further review of compromise offers](1.934.md) · 83 words
+- [38 C.F.R. § 1.935. Consideration of tax consequences to the Government](1.935.md) · 29 words
+- [38 C.F.R. § 1.936. Mutual releases of the debtor and VA](1.936.md) · 124 words
+- [38 C.F.R. § 1.940. Scope and application](1.940.md) · 221 words
+- [38 C.F.R. § 1.941. Suspension of collection activity](1.941.md) · 334 words
+- [38 C.F.R. § 1.942. Termination of collection activity](1.942.md) · 492 words
+- [38 C.F.R. § 1.943. Exception to termination](1.943.md) · 37 words
+- [38 C.F.R. § 1.944. Discharge of indebtedness; reporting requirements](1.944.md) · 309 words
+- [38 C.F.R. § 1.945. Authority to suspend or terminate collection action on certain benefit indebtedness; authority for refunds](1.945.md) · 773 words
+- [38 C.F.R. § 1.950. Prompt referral](1.950.md) · 362 words
+- [38 C.F.R. § 1.951. Claims Collection Litigation Report (CCLR)](1.951.md) · 114 words
+- [38 C.F.R. § 1.952. Preservation of evidence](1.952.md) · 62 words
+- [38 C.F.R. § 1.953. Minimum amount of referrals to the Department of Justice](1.953.md) · 210 words
+- [38 C.F.R. § 1.955. Regional office Committees on Waivers and Compromises](1.955.md) · 700 words
+- [38 C.F.R. § 1.956. Jurisdiction](1.956.md) · 282 words
+- [38 C.F.R. § 1.957. Committee authority](1.957.md) · 576 words
+- [38 C.F.R. § 1.958. Finality of decisions](1.958.md) · 82 words
+- [38 C.F.R. § 1.959. Records and certificates](1.959.md) · 41 words
+- [38 C.F.R. § 1.960. Legal and technical assistance](1.960.md) · 115 words
+- [38 C.F.R. § 1.961. Releases](1.961.md) · 56 words
+- [38 C.F.R. § 1.962. Waiver of overpayments](1.962.md) · 373 words
+- [38 C.F.R. § 1.963. Waiver; other than loan guaranty](1.963.md) · 215 words
+- [38 C.F.R. § 1.963a. Waiver; erroneous payments of pay and allowances](1.963a.md) · 368 words
+- [38 C.F.R. § 1.964. Waiver; loan guaranty](1.964.md) · 331 words
+- [38 C.F.R. § 1.965. Application of standard](1.965.md) · 300 words
+- [38 C.F.R. § 1.966. Scope of waiver decisions](1.966.md) · 140 words
+- [38 C.F.R. § 1.967. Refunds](1.967.md) · 325 words
+- [38 C.F.R. § 1.969. Revision of waiver decisions](1.969.md) · 229 words
+- [38 C.F.R. § 1.970. Standards for compromise](1.970.md) · 105 words
+- [38 C.F.R. § 1.980. Scope](1.980.md) · 474 words
+- [38 C.F.R. § 1.981. Definitions](1.981.md) · 357 words
+- [38 C.F.R. § 1.982. Salary offsets of debts involving benefits under the laws administered by VA](1.982.md) · 414 words
+- [38 C.F.R. § 1.983. Notice requirements before salary offsets of debts not involving benefits under the laws administered by VA](1.983.md) · 639 words
+- [38 C.F.R. § 1.984. Request for a hearing](1.984.md) · 180 words
+- [38 C.F.R. § 1.985. Form, notice of, and conduct of hearing](1.985.md) · 338 words
+- [38 C.F.R. § 1.986. Result if employee fails to meet deadlines](1.986.md) · 98 words
+- [38 C.F.R. § 1.987. Review by the hearing official or administrative law judge](1.987.md) · 55 words
+- [38 C.F.R. § 1.988. Written decision following a hearing requested under § 1.984](1.988.md) · 135 words
+- [38 C.F.R. § 1.989. Review of VA records related to the debt](1.989.md) · 106 words
+- [38 C.F.R. § 1.990. Written agreement to repay debt as alternative to salary offset](1.990.md) · 161 words
+- [38 C.F.R. § 1.991. Procedures for salary offset: when deductions may begin](1.991.md) · 194 words
+- [38 C.F.R. § 1.992. Procedures for salary offset](1.992.md) · 253 words
+- [38 C.F.R. § 1.993. Non-waiver of rights](1.993.md) · 101 words
+- [38 C.F.R. § 1.995. Requesting recovery through centralized administrative offset](1.995.md) · 337 words
+- [38 C.F.R. § 1.1000. Garnishment of payments after disbursement](1.1000.md) · 72 words

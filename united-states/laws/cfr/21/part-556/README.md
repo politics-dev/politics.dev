@@ -1,0 +1,115 @@
+# 21 C.F.R. Part 556. Tolerances for Residues of New Animal Drugs in Food
+
+[Title 21. Food and Drugs](../README.md). Code id: `us/cfr/21`. 106 sections, 6,627 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 556. Tolerances for Residues of New Animal Drugs in Food, Subpart A. General Provisions
+
+- [21 C.F.R. § 556.1. Scope](556.1.md) · 121 words
+- [21 C.F.R. § 556.3. Definitions](556.3.md) · 439 words
+- [21 C.F.R. § 556.5. General considerations](556.5.md) · 246 words
+
+## Part 556. Tolerances for Residues of New Animal Drugs in Food, Subpart B. Specific Tolerances for Residues of Approved and Conditionally Approved New Animal Drugs
+
+- [21 C.F.R. § 556.34. Albendazole](556.34.md) · 77 words
+- [21 C.F.R. § 556.36. Altrenogest](556.36.md) · 54 words
+- [21 C.F.R. § 556.38. Amoxicillin](556.38.md) · 32 words
+- [21 C.F.R. § 556.40. Ampicillin](556.40.md) · 35 words
+- [21 C.F.R. § 556.50. Amprolium](556.50.md) · 72 words
+- [21 C.F.R. § 556.52. Apramycin](556.52.md) · 51 words
+- [21 C.F.R. § 556.60. Avilamycin](556.60.md) · 52 words
+- [21 C.F.R. § 556.68. Azaperone](556.68.md) · 46 words
+- [21 C.F.R. § 556.70. Bacitracin](556.70.md) · 63 words
+- [21 C.F.R. § 556.75. Bambermycins](556.75.md) · 44 words
+- [21 C.F.R. § 556.100. Carbadox](556.100.md) · 32 words
+- [21 C.F.R. § 556.110. Carbomycin](556.110.md) · 29 words
+- [21 C.F.R. § 556.113. Ceftiofur](556.113.md) · 143 words
+- [21 C.F.R. § 556.115. Cephapirin](556.115.md) · 37 words
+- [21 C.F.R. § 556.118. Chloramine-T](556.118.md) · 49 words
+- [21 C.F.R. § 556.120. Chlorhexidine](556.120.md) · 29 words
+- [21 C.F.R. § 556.150. Chlortetracycline](556.150.md) · 126 words
+- [21 C.F.R. § 556.160. Clopidol](556.160.md) · 36 words
+- [21 C.F.R. § 556.163. Clorsulon](556.163.md) · 56 words
+- [21 C.F.R. § 556.165. Cloxacillin](556.165.md) · 30 words
+- [21 C.F.R. § 556.167. Colistimethate](556.167.md) · 30 words
+- [21 C.F.R. § 556.168. Coumaphos](556.168.md) · 48 words
+- [21 C.F.R. § 556.169. Danofloxacin](556.169.md) · 54 words
+- [21 C.F.R. § 556.170. Decoquinate](556.170.md) · 82 words
+- [21 C.F.R. § 556.180. Dichlorvos](556.180.md) · 30 words
+- [21 C.F.R. § 556.185. Diclazuril](556.185.md) · 56 words
+- [21 C.F.R. § 556.200. Dihydrostreptomycin](556.200.md) · 53 words
+- [21 C.F.R. § 556.222. Doramectin](556.222.md) · 62 words
+- [21 C.F.R. § 556.224. Efrotomycin](556.224.md) · 46 words
+- [21 C.F.R. § 556.226. Enrofloxacin](556.226.md) · 61 words
+- [21 C.F.R. § 556.227. Eprinomectin](556.227.md) · 61 words
+- [21 C.F.R. § 556.230. Erythromycin](556.230.md) · 51 words
+- [21 C.F.R. § 556.240. Estradiol and related esters](556.240.md) · 63 words
+- [21 C.F.R. § 556.260. Ethopabate](556.260.md) · 39 words
+- [21 C.F.R. § 556.273. Famphur](556.273.md) · 37 words
+- [21 C.F.R. § 556.275. Fenbendazole](556.275.md) · 136 words
+- [21 C.F.R. § 556.277. Fenprostalene](556.277.md) · 52 words
+- [21 C.F.R. § 556.280. Fenthion](556.280.md) · 30 words
+- [21 C.F.R. § 556.283. Florfenicol](556.283.md) · 90 words
+- [21 C.F.R. § 556.286. Flunixin](556.286.md) · 90 words
+- [21 C.F.R. § 556.290. Fluralaner](556.290.md) · 71 words
+- [21 C.F.R. § 556.292. Gamithromycin](556.292.md) · 54 words
+- [21 C.F.R. § 556.300. Gentamicin](556.300.md) · 77 words
+- [21 C.F.R. § 556.304. Gonadotropin](556.304.md) · 71 words
+- [21 C.F.R. § 556.308. Halofuginone](556.308.md) · 55 words
+- [21 C.F.R. § 556.310. Haloxon](556.310.md) · 32 words
+- [21 C.F.R. § 556.316. Hetacillin](556.316.md) · 32 words
+- [21 C.F.R. § 556.330. Hygromycin B](556.330.md) · 31 words
+- [21 C.F.R. § 556.344. Ivermectin](556.344.md) · 94 words
+- [21 C.F.R. § 556.345. Ketoprofen](556.345.md) · 52 words
+- [21 C.F.R. § 556.346. Laidlomycin](556.346.md) · 49 words
+- [21 C.F.R. § 556.347. Lasalocid](556.347.md) · 91 words
+- [21 C.F.R. § 556.350. Levamisole](556.350.md) · 50 words
+- [21 C.F.R. § 556.360. Lincomycin](556.360.md) · 91 words
+- [21 C.F.R. § 556.370. Lubabegron](556.370.md) · 60 words
+- [21 C.F.R. § 556.375. Maduramicin](556.375.md) · 31 words
+- [21 C.F.R. § 556.380. Melengestrol](556.380.md) · 27 words
+- [21 C.F.R. § 556.410. Metoserpate](556.410.md) · 30 words
+- [21 C.F.R. § 556.420. Monensin](556.420.md) · 81 words
+- [21 C.F.R. § 556.425. Morantel](556.425.md) · 69 words
+- [21 C.F.R. § 556.426. Moxidectin](556.426.md) · 79 words
+- [21 C.F.R. § 556.428. Narasin](556.428.md) · 52 words
+- [21 C.F.R. § 556.430. Neomycin](556.430.md) · 129 words
+- [21 C.F.R. § 556.445. Nicarbazin](556.445.md) · 54 words
+- [21 C.F.R. § 556.460. Novobiocin](556.460.md) · 47 words
+- [21 C.F.R. § 556.470. Nystatin](556.470.md) · 36 words
+- [21 C.F.R. § 556.490. Ormetoprim](556.490.md) · 41 words
+- [21 C.F.R. § 556.495. Oxfendazole](556.495.md) · 51 words
+- [21 C.F.R. § 556.500. Oxytetracycline](556.500.md) · 130 words
+- [21 C.F.R. § 556.510. Penicillin](556.510.md) · 65 words
+- [21 C.F.R. § 556.515. Pirlimycin](556.515.md) · 58 words
+- [21 C.F.R. § 556.517. Poloxalene](556.517.md) · 32 words
+- [21 C.F.R. § 556.530. Pradofloxacin](556.530.md) · 54 words
+- [21 C.F.R. § 556.540. Progesterone](556.540.md) · 61 words
+- [21 C.F.R. § 556.560. Pyrantel](556.560.md) · 36 words
+- [21 C.F.R. § 556.570. Ractopamine](556.570.md) · 77 words
+- [21 C.F.R. § 556.580. Robenidine](556.580.md) · 38 words
+- [21 C.F.R. § 556.592. Salinomycin](556.592.md) · 54 words
+- [21 C.F.R. § 556.597. Semduramicin](556.597.md) · 50 words
+- [21 C.F.R. § 556.600. Spectinomycin](556.600.md) · 74 words
+- [21 C.F.R. § 556.610. Streptomycin](556.610.md) · 50 words
+- [21 C.F.R. § 556.625. Sulfachloropyrazine](556.625.md) · 29 words
+- [21 C.F.R. § 556.630. Sulfachlorpyridazine](556.630.md) · 34 words
+- [21 C.F.R. § 556.640. Sulfadimethoxine](556.640.md) · 59 words
+- [21 C.F.R. § 556.650. Sulfaethoxypyridazine](556.650.md) · 40 words
+- [21 C.F.R. § 556.660. Sulfamerazine](556.660.md) · 29 words
+- [21 C.F.R. § 556.670. Sulfamethazine](556.670.md) · 54 words
+- [21 C.F.R. § 556.685. Sulfaquinoxaline](556.685.md) · 42 words
+- [21 C.F.R. § 556.700. Sulfomyxin](556.700.md) · 31 words
+- [21 C.F.R. § 556.710. Testosterone](556.710.md) · 57 words
+- [21 C.F.R. § 556.720. Tetracycline](556.720.md) · 99 words
+- [21 C.F.R. § 556.732. Tiamulin](556.732.md) · 51 words
+- [21 C.F.R. § 556.733. Tildipirosin](556.733.md) · 54 words
+- [21 C.F.R. § 556.735. Tilmicosin](556.735.md) · 79 words
+- [21 C.F.R. § 556.739. Trenbolone](556.739.md) · 51 words
+- [21 C.F.R. § 556.741. Tripelennamine](556.741.md) · 35 words
+- [21 C.F.R. § 556.745. Tulathromycin](556.745.md) · 56 words
+- [21 C.F.R. § 556.746. Tylosin](556.746.md) · 67 words
+- [21 C.F.R. § 556.748. Tylvalosin](556.748.md) · 47 words
+- [21 C.F.R. § 556.750. Virginiamycin](556.750.md) · 71 words
+- [21 C.F.R. § 556.760. Zeranol](556.760.md) · 54 words
+- [21 C.F.R. § 556.765. Zilpaterol](556.765.md) · 55 words
+- [21 C.F.R. § 556.770. Zoalene](556.770.md) · 47 words

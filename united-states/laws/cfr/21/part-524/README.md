@@ -1,0 +1,90 @@
+# 21 C.F.R. Part 524. Ophthalmic and Topical Dosage Form New Animal Drugs
+
+[Title 21. Food and Drugs](../README.md). Code id: `us/cfr/21`. 84 sections, 14,181 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 524. Ophthalmic and Topical Dosage Form New Animal Drugs
+
+- [21 C.F.R. § 524.86. Amitraz](524.86.md) · 88 words
+- [21 C.F.R. § 524.154. Bacitracin, neomycin, and polymyxin B ophthalmic ointment](524.154.md) · 164 words
+- [21 C.F.R. § 524.155. Bacitracin, neomycin, polymyxin B, and hydrocortisone ophthalmic ointment](524.155.md) · 101 words
+- [21 C.F.R. § 524.230. Buprenorphine](524.230.md) · 119 words
+- [21 C.F.R. § 524.390. Chloramphenicol ophthalmic ointment](524.390.md) · 91 words
+- [21 C.F.R. § 524.402. Chlorhexidine](524.402.md) · 57 words
+- [21 C.F.R. § 524.450. Clotrimazole](524.450.md) · 83 words
+- [21 C.F.R. § 524.463. Copper naphthenate](524.463.md) · 87 words
+- [21 C.F.R. § 524.575. Cyclosporine ophthalmic ointment](524.575.md) · 85 words
+- [21 C.F.R. § 524.590. Diclofenac](524.590.md) · 116 words
+- [21 C.F.R. § 524.660. Dimethyl sulfoxide](524.660.md) · 142 words
+- [21 C.F.R. § 524.770. Doramectin](524.770.md) · 294 words
+- [21 C.F.R. § 524.775. Emodepside and praziquantel](524.775.md) · 121 words
+- [21 C.F.R. § 524.802. Enrofloxacin and silver sulfadiazine otic emulsion](524.802.md) · 106 words
+- [21 C.F.R. § 524.814. Eprinomectin](524.814.md) · 223 words
+- [21 C.F.R. § 524.815. Eprinomectin and praziquantel](524.815.md) · 161 words
+- [21 C.F.R. § 524.838. Esafoxolaner, eprinomectin, and praziquantel](524.838.md) · 187 words
+- [21 C.F.R. § 524.900. Famphur](524.900.md) · 211 words
+- [21 C.F.R. § 524.920. Fenthion](524.920.md) · 791 words
+- [21 C.F.R. § 524.955. Florfenicol, terbinafine, and betamethasone acetate otic gel](524.955.md) · 93 words
+- [21 C.F.R. § 524.957. Florfenicol, terbinafine, and mometasone otic solution](524.957.md) · 103 words
+- [21 C.F.R. § 524.960. Flumethasone, neomycin, and polymyxin B ophthalmic solution](524.960.md) · 134 words
+- [21 C.F.R. § 524.970. Flunixin](524.970.md) · 269 words
+- [21 C.F.R. § 524.981a. Fluocinolone cream](524.981a.md) · 103 words
+- [21 C.F.R. § 524.981b. Fluocinolone solution](524.981b.md) · 104 words
+- [21 C.F.R. § 524.981c. Fluocinolone and neomycin cream](524.981c.md) · 112 words
+- [21 C.F.R. § 524.981d. Fluocinolone and dimethyl sulfoxide solution](524.981d.md) · 104 words
+- [21 C.F.R. § 524.981e. Fluocinolone and dimethyl sulfoxide otic solution](524.981e.md) · 98 words
+- [21 C.F.R. § 524.998. Fluralaner](524.998.md) · 325 words
+- [21 C.F.R. § 524.1001. Fluralaner and moxidectin](524.1001.md) · 207 words
+- [21 C.F.R. § 524.1005. Furazolidone powder](524.1005.md) · 249 words
+- [21 C.F.R. § 524.1044a. Gentamicin ophthalmic solution](524.1044a.md) · 87 words
+- [21 C.F.R. § 524.1044b. Gentamicin and betamethasone otic solution](524.1044b.md) · 136 words
+- [21 C.F.R. § 524.1044c. Gentamicin ophthalmic ointment](524.1044c.md) · 82 words
+- [21 C.F.R. § 524.1044d. Gentamicin and betamethasone ointment](524.1044d.md) · 117 words
+- [21 C.F.R. § 524.1044e. Gentamicin spray](524.1044e.md) · 141 words
+- [21 C.F.R. § 524.1044f. Gentamicin and betamethasone spray](524.1044f.md) · 109 words
+- [21 C.F.R. § 524.1044g. Gentamicin, betamethasone, and clotrimazole ointment](524.1044g.md) · 234 words
+- [21 C.F.R. § 524.1044h. Gentamicin, mometasone, and clotrimazole otic suspension](524.1044h.md) · 185 words
+- [21 C.F.R. § 524.1044i. Gentamicin and betamethasone ophthalmic solution](524.1044i.md) · 94 words
+- [21 C.F.R. § 524.1132. Hydrocortisone, miconazole, and gentamicin otic suspension](524.1132.md) · 95 words
+- [21 C.F.R. § 524.1140. Imidacloprid and ivermectin](524.1140.md) · 120 words
+- [21 C.F.R. § 524.1144j. Gentamicin, posaconazole, and mometasone furoate otic suspension](524.1144j.md) · 108 words
+- [21 C.F.R. § 524.1146. Imidacloprid and moxidectin](524.1146.md) · 346 words
+- [21 C.F.R. § 524.1193. Ivermectin topical solution](524.1193.md) · 241 words
+- [21 C.F.R. § 524.1195. Ivermectin otic suspension](524.1195.md) · 96 words
+- [21 C.F.R. § 524.1200a. Kanamycin ophthalmic ointment](524.1200a.md) · 119 words
+- [21 C.F.R. § 524.1200b. Kanamycin ophthalmic solution](524.1200b.md) · 136 words
+- [21 C.F.R. § 524.1204. Kanamycin, amphomycin, and hydrocortisone ointment](524.1204.md) · 145 words
+- [21 C.F.R. § 524.1240. Levamisole](524.1240.md) · 166 words
+- [21 C.F.R. § 524.1312. Marbofloxacin, terbinafine, and dexamethasone otic suspension](524.1312.md) · 95 words
+- [21 C.F.R. § 524.1376. 2-Mercaptobenzothiazole solution](524.1376.md) · 78 words
+- [21 C.F.R. § 524.1443. Miconazole](524.1443.md) · 151 words
+- [21 C.F.R. § 524.1445. Miconazole, polymixin B, and prednisolone suspension](524.1445.md) · 94 words
+- [21 C.F.R. § 524.1446. Milbemycin otic solution](524.1446.md) · 92 words
+- [21 C.F.R. § 524.1448. Mirtazapine transdermal ointment](524.1448.md) · 103 words
+- [21 C.F.R. § 524.1450. Moxidectin](524.1450.md) · 399 words
+- [21 C.F.R. § 524.1465. Mupirocin](524.1465.md) · 85 words
+- [21 C.F.R. § 524.1484b. Neomycin, isoflupredone, and tetracaine powder](524.1484b.md) · 166 words
+- [21 C.F.R. § 524.1484c. Neomycin, isoflupredone, and tetracaine ointment](524.1484c.md) · 228 words
+- [21 C.F.R. § 524.1484d. Neomycin, hydrocortisone, and tetracaine otic ointment](524.1484d.md) · 121 words
+- [21 C.F.R. § 524.1484e. Neomycin and polymyxin B ophthalmic solution](524.1484e.md) · 95 words
+- [21 C.F.R. § 524.1484f. Neomycin, prednisolone, and tetracaine otic suspension](524.1484f.md) · 124 words
+- [21 C.F.R. § 524.1484g. Neomycin, thiabendazole, and dexamethasone solution](524.1484g.md) · 127 words
+- [21 C.F.R. § 524.1484h. Neomycin, penicillin, polymyxin B, and hydrocortisone suspension](524.1484h.md) · 233 words
+- [21 C.F.R. § 524.1484i. Neomycin and hydrocortisone ointment](524.1484i.md) · 137 words
+- [21 C.F.R. § 524.1484k. Neomycin and prednisolone suspension](524.1484k.md) · 143 words
+- [21 C.F.R. § 524.1580a. Nitrofurazone ointment](524.1580a.md) · 209 words
+- [21 C.F.R. § 524.1580b. Nitrofurazone soluble powder](524.1580b.md) · 108 words
+- [21 C.F.R. § 524.1600a. Nystatin, neomycin, thiostrepton, and triamcinolone ointment](524.1600a.md) · 251 words
+- [21 C.F.R. § 524.1600b. Nystatin, neomycin, thiostrepton, and triamcinolone ophthalmic ointment](524.1600b.md) · 178 words
+- [21 C.F.R. § 524.1610. Orbifloxacin, mometasone furoate monohydrate, and posaconazole suspension](524.1610.md) · 124 words
+- [21 C.F.R. § 524.1662a. Oxytetracycline and hydrocortisone spray](524.1662a.md) · 260 words
+- [21 C.F.R. § 524.1662b. Oxytetracycline and polymyxin B ophthalmic ointment](524.1662b.md) · 154 words
+- [21 C.F.R. § 524.1742. Phosmet emulsifiable liquid](524.1742.md) · 976 words
+- [21 C.F.R. § 524.1982. Proparacaine ophthalmic solution](524.1982.md) · 525 words
+- [21 C.F.R. § 524.2080. Ropinirole](524.2080.md) · 120 words
+- [21 C.F.R. § 524.2098. Selamectin](524.2098.md) · 164 words
+- [21 C.F.R. § 524.2099. Selamectin and sarolaner](524.2099.md) · 236 words
+- [21 C.F.R. § 524.2101. Selenium disulfide suspension](524.2101.md) · 116 words
+- [21 C.F.R. § 524.2338. Terbinafine and betamethasone acetate](524.2338.md) · 86 words
+- [21 C.F.R. § 524.2350. Tolnaftate cream](524.2350.md) · 85 words
+- [21 C.F.R. § 524.2482. Triamcinolone spray](524.2482.md) · 103 words
+- [21 C.F.R. § 524.2620. Liquid crystalline trypsin, Peru balsam, castor oil](524.2620.md) · 130 words

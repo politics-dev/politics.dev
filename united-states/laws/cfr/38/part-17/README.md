@@ -1,0 +1,303 @@
+# 38 C.F.R. Part 17. Medical
+
+[Title 38. Pensions, Bonuses, and Veterans' Relief](../README.md). Code id: `us/cfr/38`. 297 sections, 133,333 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 17. Medical
+
+- [38 C.F.R. § 17.1. Incorporation by reference](17.1.md) · 349 words
+- [38 C.F.R. § 17.30. Definitions](17.30.md) · 277 words
+- [38 C.F.R. § 17.31. Duty periods defined](17.31.md) · 3,186 words
+- [38 C.F.R. § 17.32. Informed consent and advance directives](17.32.md) · 3,198 words
+- [38 C.F.R. § 17.33. Patients' rights](17.33.md) · 1,872 words
+- [38 C.F.R. § 17.34. Tentative eligibility determinations](17.34.md) · 150 words
+- [38 C.F.R. § 17.35. Hospital care and outpatient services in foreign countries](17.35.md) · 203 words
+- [38 C.F.R. § 17.36. Enrollment—provision of hospital and outpatient care to veterans](17.36.md) · 2,772 words
+- [38 C.F.R. § 17.37. Enrollment not required—provision of hospital and outpatient care to veterans](17.37.md) · 472 words
+- [38 C.F.R. § 17.38. Medical benefits package](17.38.md) · 897 words
+- [38 C.F.R. § 17.39. Certain Filipino veterans](17.39.md) · 180 words
+- [38 C.F.R. § 17.40. Additional services for indigents](17.40.md) · 77 words
+- [38 C.F.R. § 17.41. Persons eligible for hospital observation and physical examination](17.41.md) · 188 words
+- [38 C.F.R. § 17.42. Examinations on an outpatient basis](17.42.md) · 55 words
+- [38 C.F.R. § 17.43. Persons entitled to hospital care](17.43.md) · 248 words
+- [38 C.F.R. § 17.44. Hospital care for certain retirees with chronic disability (Executive Orders 10122, 10400 and 11733)](17.44.md) · 368 words
+- [38 C.F.R. § 17.45. Hospital care for research purposes](17.45.md) · 48 words
+- [38 C.F.R. § 17.46. Eligibility for hospital, domiciliary or nursing home care of persons discharged or released from active military, naval, or air service](17.46.md) · 315 words
+- [38 C.F.R. § 17.47. Considerations applicable in determining eligibility for hospital care, medical services, nursing home care, or domiciliary care](17.47.md) · 2,511 words
+- [38 C.F.R. § 17.48. Compensated Work Therapy/Transitional Residences program](17.48.md) · 463 words
+- [38 C.F.R. § 17.49. Priorities for outpatient medical services and inpatient hospital care](17.49.md) · 49 words
+- [38 C.F.R. § 17.50. Use of Department of Defense, Public Health Service or other Federal hospitals with beds allocated to the Department of Veterans Affairs](17.50.md) · 160 words
+- [38 C.F.R. § 17.51. Emergency use of Department of Defense, Public Health Service or other Federal hospitals](17.51.md) · 69 words
+- [38 C.F.R. § 17.52. Hospital care and medical services in non-VA facilities](17.52.md) · 969 words
+- [38 C.F.R. § 17.53. Limitations on use of public or private hospitals](17.53.md) · 171 words
+- [38 C.F.R. § 17.55. Payment for authorized public or private hospital care](17.55.md) · 744 words
+- [38 C.F.R. § 17.56. VA payment for inpatient and outpatient health care professional services at non-departmental facilities and other medical charges associated with non-VA outpatient care](17.56.md) · 724 words
+- [38 C.F.R. § 17.57. Use of community nursing homes](17.57.md) · 131 words
+- [38 C.F.R. § 17.58. Evacuation of community nursing homes](17.58.md) · 34 words
+- [38 C.F.R. § 17.60. Extensions of community nursing home care beyond six months](17.60.md) · 181 words
+- [38 C.F.R. § 17.61. Eligibility](17.61.md) · 135 words
+- [38 C.F.R. § 17.62. Definitions](17.62.md) · 289 words
+- [38 C.F.R. § 17.63. Approval of community residential care facilities](17.63.md) · 2,577 words
+- [38 C.F.R. § 17.65. Approvals and provisional approvals of community residential care facilities](17.65.md) · 466 words
+- [38 C.F.R. § 17.66. Notice of noncompliance with VA standards](17.66.md) · 180 words
+- [38 C.F.R. § 17.67. Request for a hearing](17.67.md) · 110 words
+- [38 C.F.R. § 17.68. Notice and conduct of hearing](17.68.md) · 175 words
+- [38 C.F.R. § 17.69. Waiver of opportunity for hearing](17.69.md) · 109 words
+- [38 C.F.R. § 17.70. Written decision following a hearing](17.70.md) · 198 words
+- [38 C.F.R. § 17.71. Revocation of VA approval](17.71.md) · 292 words
+- [38 C.F.R. § 17.72. Availability of information](17.72.md) · 28 words
+- [38 C.F.R. § 17.73. Medical foster homes—general](17.73.md) · 596 words
+- [38 C.F.R. § 17.74. Standards applicable to medical foster homes](17.74.md) · 1,998 words
+- [38 C.F.R. § 17.80. Alcohol and drug dependence or abuse treatment and rehabilitation in residential and nonresidential facilities by contract](17.80.md) · 398 words
+- [38 C.F.R. § 17.81. Contracts for residential treatment services for veterans with alcohol or drug dependence or abuse disabilities](17.81.md) · 788 words
+- [38 C.F.R. § 17.82. Contracts for outpatient services for veterans with alcohol or drug dependence or abuse disabilities](17.82.md) · 701 words
+- [38 C.F.R. § 17.83. Limitations on payment for alcohol and drug dependence or abuse treatment and rehabilitation](17.83.md) · 34 words
+- [38 C.F.R. § 17.85. Treatment of research-related injuries to human subjects](17.85.md) · 263 words
+- [38 C.F.R. § 17.86. Provision of hospital care and medical services during certain disasters and emergencies under 38 U.S.C. 1785](17.86.md) · 459 words
+- [38 C.F.R. § 17.90. Medical care for veterans receiving vocational training under 38 U.S.C. chapter 15](17.90.md) · 150 words
+- [38 C.F.R. § 17.91. Protection of health-care eligibility](17.91.md) · 213 words
+- [38 C.F.R. § 17.92. Outpatient care for research purposes](17.92.md) · 46 words
+- [38 C.F.R. § 17.93. Eligibility for outpatient services](17.93.md) · 369 words
+- [38 C.F.R. § 17.94. Outpatient medical services for military retirees and other beneficiaries](17.94.md) · 74 words
+- [38 C.F.R. § 17.95. Outpatient medical services for Department of Veterans Affairs employees and others in emergencies](17.95.md) · 43 words
+- [38 C.F.R. § 17.96. Medication prescribed by non-VA physicians](17.96.md) · 248 words
+- [38 C.F.R. § 17.98. Mental health services](17.98.md) · 205 words
+- [38 C.F.R. § 17.100. Requirements for provider-based status](17.100.md) · 1,816 words
+- [38 C.F.R. § 17.101. Collection or recovery by VA for medical care or services provided or furnished to a veteran for a non-service connected disability](17.101.md) · 12,018 words
+- [38 C.F.R. § 17.102. Charges for care or services](17.102.md) · 538 words
+- [38 C.F.R. § 17.103. Referrals of compromise settlement offers](17.103.md) · 344 words
+- [38 C.F.R. § 17.104. Terminations and suspensions](17.104.md) · 162 words
+- [38 C.F.R. § 17.105. Waivers](17.105.md) · 486 words
+- [38 C.F.R. § 17.106. VA collection rules; third-party payers](17.106.md) · 2,165 words
+- [38 C.F.R. § 17.107. VA response to disruptive behavior of patients](17.107.md) · 678 words
+- [38 C.F.R. § 17.108. Copayments for inpatient hospital care and outpatient medical care](17.108.md) · 1,900 words
+- [38 C.F.R. § 17.109. Presumptive eligibility for psychosis and mental illness other than psychosis](17.109.md) · 243 words
+- [38 C.F.R. § 17.110. Copayments for medication](17.110.md) · 2,035 words
+- [38 C.F.R. § 17.111. Copayments for extended care services](17.111.md) · 2,141 words
+- [38 C.F.R. § 17.112. Services or ceremonies on Department of Veterans Affairs hospital or center reservations](17.112.md) · 273 words
+- [38 C.F.R. § 17.113. Conditions of custody](17.113.md) · 73 words
+- [38 C.F.R. § 17.114. Submittal of claim for reimbursement](17.114.md) · 221 words
+- [38 C.F.R. § 17.115. Claims in cases of incompetent patients](17.115.md) · 89 words
+- [38 C.F.R. § 17.116. Adjudication of claims](17.116.md) · 178 words
+- [38 C.F.R. § 17.120. Payment or reimbursement for emergency treatment furnished by non-VA providers to certain veterans with service-connected disabilities](17.120.md) · 426 words
+- [38 C.F.R. § 17.121. Limitations on payment or reimbursement of the costs of emergency treatment not previously authorized](17.121.md) · 372 words
+- [38 C.F.R. § 17.123. Claimants](17.123.md) · 49 words
+- [38 C.F.R. § 17.124. Preparation of claims](17.124.md) · 103 words
+- [38 C.F.R. § 17.125. Where to file claims](17.125.md) · 145 words
+- [38 C.F.R. § 17.126. Timely filing](17.126.md) · 186 words
+- [38 C.F.R. § 17.127. Date of filing claims](17.127.md) · 46 words
+- [38 C.F.R. § 17.128. Allowable rates and fees](17.128.md) · 50 words
+- [38 C.F.R. § 17.129. Retroactive payments prohibited](17.129.md) · 97 words
+- [38 C.F.R. § 17.130. Payment for treatment dependent upon preference prohibited](17.130.md) · 26 words
+- [38 C.F.R. § 17.131. Payment of abandoned claims prohibited](17.131.md) · 100 words
+- [38 C.F.R. § 17.132. Appeals](17.132.md) · 91 words
+- [38 C.F.R. § 17.133. Procedures](17.133.md) · 301 words
+- [38 C.F.R. § 17.142. Authority to approve sharing agreements, contracts for scarce medical specialist services and contracts for other medical services](17.142.md) · 182 words
+- [38 C.F.R. § 17.148. Service dogs](17.148.md) · 935 words
+- [38 C.F.R. § 17.149. Sensori-neural aids](17.149.md) · 265 words
+- [38 C.F.R. § 17.151. Invalid lifts for recipients of aid and attendance allowance or special monthly compensation](17.151.md) · 227 words
+- [38 C.F.R. § 17.152. Devices to assist in overcoming the handicap of deafness](17.152.md) · 48 words
+- [38 C.F.R. § 17.154. Equipment for blind veterans](17.154.md) · 28 words
+- [38 C.F.R. § 17.155. Minimum standards of safety and quality for automotive adaptive equipment](17.155.md) · 280 words
+- [38 C.F.R. § 17.156. Eligibility for automobile adaptive equipment](17.156.md) · 216 words
+- [38 C.F.R. § 17.157. Definitions](17.157.md) · 468 words
+- [38 C.F.R. § 17.158. Limitations on assistance](17.158.md) · 1,717 words
+- [38 C.F.R. § 17.159. Obtaining vehicles for special driver training courses](17.159.md) · 85 words
+- [38 C.F.R. § 17.160. Authorization of dental examinations](17.160.md) · 230 words
+- [38 C.F.R. § 17.161. Authorization of outpatient dental treatment](17.161.md) · 1,016 words
+- [38 C.F.R. § 17.162. Eligibility for Class II dental treatment without rating action](17.162.md) · 177 words
+- [38 C.F.R. § 17.163. Posthospital outpatient dental treatment](17.163.md) · 36 words
+- [38 C.F.R. § 17.164. Patient responsibility in making and keeping dental appointments](17.164.md) · 37 words
+- [38 C.F.R. § 17.165. Emergency outpatient dental treatment](17.165.md) · 89 words
+- [38 C.F.R. § 17.166. Dental services for hospital or nursing home patients and domiciled members](17.166.md) · 40 words
+- [38 C.F.R. § 17.169. VA Dental Insurance Program for veterans and survivors and dependents of veterans (VADIP)](17.169.md) · 1,162 words
+- [38 C.F.R. § 17.170. Autopsies](17.170.md) · 599 words
+- [38 C.F.R. § 17.180. Delegation of authority](17.180.md) · 94 words
+- [38 C.F.R. § 17.230. Contingency backup to the Department of Defense](17.230.md) · 265 words
+- [38 C.F.R. § 17.240. Sharing health-care resources](17.240.md) · 359 words
+- [38 C.F.R. § 17.241. Sharing medical information services](17.241.md) · 373 words
+- [38 C.F.R. § 17.242. Coordination of programs with Department of Health and Human Services](17.242.md) · 44 words
+- [38 C.F.R. § 17.243. Purpose and scope](17.243.md) · 123 words
+- [38 C.F.R. § 17.244. Definitions](17.244.md) · 245 words
+- [38 C.F.R. § 17.245. Covered facilities](17.245.md) · 84 words
+- [38 C.F.R. § 17.246. Consideration factors for placement of residents](17.246.md) · 519 words
+- [38 C.F.R. § 17.247. Determination process for placement of residents](17.247.md) · 252 words
+- [38 C.F.R. § 17.248. Costs of placing residents and new residency programs](17.248.md) · 324 words
+- [38 C.F.R. § 17.250. Scope of the grant program](17.250.md) · 86 words
+- [38 C.F.R. § 17.251. The Subcommittee on Academic Affairs](17.251.md) · 77 words
+- [38 C.F.R. § 17.252. Ex officio member of subcommittee](17.252.md) · 20 words
+- [38 C.F.R. § 17.253. Applicants for grants](17.253.md) · 37 words
+- [38 C.F.R. § 17.254. Applications](17.254.md) · 550 words
+- [38 C.F.R. § 17.255. Applications for grants for programs which include construction projects](17.255.md) · 137 words
+- [38 C.F.R. § 17.256. Amended or supplemental applications](17.256.md) · 47 words
+- [38 C.F.R. § 17.257. Awards procedures](17.257.md) · 158 words
+- [38 C.F.R. § 17.258. Terms and conditions to which awards are subject](17.258.md) · 180 words
+- [38 C.F.R. § 17.259. Direct costs](17.259.md) · 57 words
+- [38 C.F.R. § 17.260. Patient care costs to be excluded from direct costs](17.260.md) · 60 words
+- [38 C.F.R. § 17.261. Indirect costs](17.261.md) · 92 words
+- [38 C.F.R. § 17.262. Authority to approve applications discretionary](17.262.md) · 40 words
+- [38 C.F.R. § 17.263. Suspension and termination procedures](17.263.md) · 1,003 words
+- [38 C.F.R. § 17.264. Recoupments and releases](17.264.md) · 158 words
+- [38 C.F.R. § 17.265. Payments](17.265.md) · 380 words
+- [38 C.F.R. § 17.266. Copyrights and patents](17.266.md) · 31 words
+- [38 C.F.R. § 17.270. General provisions and definitions](17.270.md) · 783 words
+- [38 C.F.R. § 17.271. Eligibility](17.271.md) · 583 words
+- [38 C.F.R. § 17.272. Benefits limitations/exclusions](17.272.md) · 2,702 words
+- [38 C.F.R. § 17.273. Preauthorization](17.273.md) · 130 words
+- [38 C.F.R. § 17.274. Cost sharing](17.274.md) · 650 words
+- [38 C.F.R. § 17.275. CHAMPVA determined allowable amount calculation](17.275.md) · 1,015 words
+- [38 C.F.R. § 17.276. Claim filing deadline](17.276.md) · 320 words
+- [38 C.F.R. § 17.277. Appeals](17.277.md) · 306 words
+- [38 C.F.R. § 17.278. Medical care cost recovery](17.278.md) · 13 words
+- [38 C.F.R. § 17.279. Confidentiality of records](17.279.md) · 14 words
+- [38 C.F.R. § 17.380. In vitro fertilization treatment](17.380.md) · 294 words
+- [38 C.F.R. § 17.390. Reimbursement for qualifying adoption expenses incurred by certain veterans](17.390.md) · 1,229 words
+- [38 C.F.R. § 17.395. Transplant procedures with live donors, and related services](17.395.md) · 1,408 words
+- [38 C.F.R. § 17.400. Hospital care and medical services for Camp Lejeune veterans](17.400.md) · 486 words
+- [38 C.F.R. § 17.410. Hospital care and medical services for Camp Lejeune family members](17.410.md) · 804 words
+- [38 C.F.R. § 17.412. Fertility counseling and treatment for certain spouses](17.412.md) · 310 words
+- [38 C.F.R. § 17.415. Full practice authority for advanced practice registered nurses](17.415.md) · 677 words
+- [38 C.F.R. § 17.417. Health care professionals practicing via telehealth](17.417.md) · 974 words
+- [38 C.F.R. § 17.419. Health care professionals' practice in VA](17.419.md) · 553 words
+- [38 C.F.R. § 17.450. Center for Innovation for Care and Payment](17.450.md) · 1,241 words
+- [38 C.F.R. § 17.500. General](17.500.md) · 277 words
+- [38 C.F.R. § 17.501. Confidential and privileged documents](17.501.md) · 1,308 words
+- [38 C.F.R. § 17.502. Applicability of other statutes](17.502.md) · 148 words
+- [38 C.F.R. § 17.503. Improper disclosure](17.503.md) · 87 words
+- [38 C.F.R. § 17.504. Disclosure methods](17.504.md) · 175 words
+- [38 C.F.R. § 17.505. Disclosure authorities](17.505.md) · 52 words
+- [38 C.F.R. § 17.506. Appeal of decision by Veterans Health Administration to deny disclosure](17.506.md) · 96 words
+- [38 C.F.R. § 17.507. Employee responsibilities](17.507.md) · 94 words
+- [38 C.F.R. § 17.508. Access to quality assurance records and documents within the agency](17.508.md) · 398 words
+- [38 C.F.R. § 17.509. Authorized disclosure: Non-Department of Veterans Affairs requests](17.509.md) · 1,127 words
+- [38 C.F.R. § 17.510. Redisclosure](17.510.md) · 46 words
+- [38 C.F.R. § 17.511. Penalties for violations](17.511.md) · 82 words
+- [38 C.F.R. § 17.525. Purpose](17.525.md) · 71 words
+- [38 C.F.R. § 17.526. Definitions](17.526.md) · 364 words
+- [38 C.F.R. § 17.527. Eligibility](17.527.md) · 329 words
+- [38 C.F.R. § 17.528. Application](17.528.md) · 303 words
+- [38 C.F.R. § 17.529. Award procedures](17.529.md) · 237 words
+- [38 C.F.R. § 17.530. Agreement and obligated service](17.530.md) · 299 words
+- [38 C.F.R. § 17.531. Failure to comply with terms and conditions of agreement](17.531.md) · 96 words
+- [38 C.F.R. § 17.535. Purpose](17.535.md) · 49 words
+- [38 C.F.R. § 17.536. Eligibility](17.536.md) · 190 words
+- [38 C.F.R. § 17.537. Award procedures](17.537.md) · 161 words
+- [38 C.F.R. § 17.538. Agreement and obligated service](17.538.md) · 363 words
+- [38 C.F.R. § 17.539. Failure to comply with terms and conditions of agreement](17.539.md) · 125 words
+- [38 C.F.R. § 17.545. Purpose](17.545.md) · 43 words
+- [38 C.F.R. § 17.547. Eligibility](17.547.md) · 99 words
+- [38 C.F.R. § 17.548. Application procedures](17.548.md) · 163 words
+- [38 C.F.R. § 17.549. Award procedures](17.549.md) · 461 words
+- [38 C.F.R. § 17.551. Agreement and obligated service](17.551.md) · 569 words
+- [38 C.F.R. § 17.553. Failure to comply with terms and conditions of agreement](17.553.md) · 432 words
+- [38 C.F.R. § 17.600. Purpose](17.600.md) · 81 words
+- [38 C.F.R. § 17.601. Definitions](17.601.md) · 939 words
+- [38 C.F.R. § 17.602. Eligibility](17.602.md) · 270 words
+- [38 C.F.R. § 17.603. Availability of HPSP scholarships](17.603.md) · 298 words
+- [38 C.F.R. § 17.604. Application for the HPSP](17.604.md) · 37 words
+- [38 C.F.R. § 17.605. Selection of participants](17.605.md) · 493 words
+- [38 C.F.R. § 17.606. Award procedures](17.606.md) · 376 words
+- [38 C.F.R. § 17.607. Obligated service](17.607.md) · 657 words
+- [38 C.F.R. § 17.608. Deferment of obligated service](17.608.md) · 470 words
+- [38 C.F.R. § 17.609. Pay during period of obligated service](17.609.md) · 70 words
+- [38 C.F.R. § 17.610. Failure to comply with terms and conditions of participation](17.610.md) · 553 words
+- [38 C.F.R. § 17.611. Bankruptcy](17.611.md) · 38 words
+- [38 C.F.R. § 17.612. Cancellation, waiver, or suspension of obligation](17.612.md) · 535 words
+- [38 C.F.R. § 17.613. Purpose](17.613.md) · 41 words
+- [38 C.F.R. § 17.614. Definitions](17.614.md) · 195 words
+- [38 C.F.R. § 17.615. Eligibility](17.615.md) · 156 words
+- [38 C.F.R. § 17.616. Award procedures](17.616.md) · 206 words
+- [38 C.F.R. § 17.617. Agreement and obligated service](17.617.md) · 289 words
+- [38 C.F.R. § 17.618. Failure to comply with terms and conditions of agreement](17.618.md) · 156 words
+- [38 C.F.R. § 17.625. Purpose](17.625.md) · 102 words
+- [38 C.F.R. § 17.626. Definitions](17.626.md) · 13 words
+- [38 C.F.R. § 17.627. Eligibility for the VIOMPSP](17.627.md) · 147 words
+- [38 C.F.R. § 17.628. Availability of VIOMPSP scholarships](17.628.md) · 66 words
+- [38 C.F.R. § 17.629. Application for the VIOMPSP](17.629.md) · 103 words
+- [38 C.F.R. § 17.630. Selection of VIOMPSP participants](17.630.md) · 315 words
+- [38 C.F.R. § 17.631. Award procedures](17.631.md) · 321 words
+- [38 C.F.R. § 17.632. Obligated service](17.632.md) · 299 words
+- [38 C.F.R. § 17.633. Deferment of obligated service](17.633.md) · 24 words
+- [38 C.F.R. § 17.634. Failure to comply with terms and conditions of participation](17.634.md) · 550 words
+- [38 C.F.R. § 17.635. Bankruptcy](17.635.md) · 18 words
+- [38 C.F.R. § 17.636. Cancellation, waiver, or suspension of obligation](17.636.md) · 20 words
+- [38 C.F.R. § 17.640. Purpose](17.640.md) · 31 words
+- [38 C.F.R. § 17.641. Definitions](17.641.md) · 513 words
+- [38 C.F.R. § 17.642. Eligibility](17.642.md) · 278 words
+- [38 C.F.R. § 17.643. Application for the PREL](17.643.md) · 324 words
+- [38 C.F.R. § 17.644. Selection of participants](17.644.md) · 237 words
+- [38 C.F.R. § 17.645. Award procedures](17.645.md) · 137 words
+- [38 C.F.R. § 17.646. Obligated service](17.646.md) · 102 words
+- [38 C.F.R. § 17.647. Failure to comply with terms and conditions of participation](17.647.md) · 94 words
+- [38 C.F.R. § 17.655. Ecclesiastical endorsing organizations](17.655.md) · 1,269 words
+- [38 C.F.R. § 17.700. Purpose and scope](17.700.md) · 65 words
+- [38 C.F.R. § 17.701. Definitions](17.701.md) · 289 words
+- [38 C.F.R. § 17.702. Grants—general](17.702.md) · 110 words
+- [38 C.F.R. § 17.703. Eligibility and application](17.703.md) · 148 words
+- [38 C.F.R. § 17.705. Scoring criteria and selection](17.705.md) · 636 words
+- [38 C.F.R. § 17.710. Notice of Fund Availability](17.710.md) · 120 words
+- [38 C.F.R. § 17.715. Grant agreements](17.715.md) · 267 words
+- [38 C.F.R. § 17.720. Payments under the grant](17.720.md) · 20 words
+- [38 C.F.R. § 17.725. Grantee reporting requirements](17.725.md) · 169 words
+- [38 C.F.R. § 17.730. Recovery of funds by VA](17.730.md) · 111 words
+- [38 C.F.R. § 17.800. Purpose](17.800.md) · 82 words
+- [38 C.F.R. § 17.801. Definitions](17.801.md) · 148 words
+- [38 C.F.R. § 17.802. Application provisions](17.802.md) · 340 words
+- [38 C.F.R. § 17.803. Order of consideration](17.803.md) · 57 words
+- [38 C.F.R. § 17.804. Loan approval criteria](17.804.md) · 444 words
+- [38 C.F.R. § 17.805. Additional terms of loans](17.805.md) · 118 words
+- [38 C.F.R. § 17.900. Definitions](17.900.md) · 960 words
+- [38 C.F.R. § 17.901. Provision of health care](17.901.md) · 422 words
+- [38 C.F.R. § 17.902. Preauthorization](17.902.md) · 270 words
+- [38 C.F.R. § 17.903. Payment](17.903.md) · 760 words
+- [38 C.F.R. § 17.904. Review and appeal process](17.904.md) · 334 words
+- [38 C.F.R. § 17.905. Medical records](17.905.md) · 41 words
+- [38 C.F.R. § 17.1000. Payment or reimbursement for emergency services for nonservice-connected conditions in non-VA facilities](17.1000.md) · 119 words
+- [38 C.F.R. § 17.1001. Definitions](17.1001.md) · 267 words
+- [38 C.F.R. § 17.1002. Substantive conditions for payment or reimbursement](17.1002.md) · 553 words
+- [38 C.F.R. § 17.1003. Emergency transportation](17.1003.md) · 276 words
+- [38 C.F.R. § 17.1004. Filing claims](17.1004.md) · 577 words
+- [38 C.F.R. § 17.1005. Payment limitations](17.1005.md) · 707 words
+- [38 C.F.R. § 17.1006. Decisionmakers](17.1006.md) · 69 words
+- [38 C.F.R. § 17.1007. Independent right of recovery](17.1007.md) · 431 words
+- [38 C.F.R. § 17.1008. Balance billing prohibited](17.1008.md) · 104 words
+- [38 C.F.R. § 17.1200. Purpose and scope](17.1200.md) · 76 words
+- [38 C.F.R. § 17.1205. Definitions](17.1205.md) · 351 words
+- [38 C.F.R. § 17.1210. Eligibility](17.1210.md) · 112 words
+- [38 C.F.R. § 17.1215. Periods of emergent suicide care](17.1215.md) · 133 words
+- [38 C.F.R. § 17.1220. Provision of emergent suicide care](17.1220.md) · 105 words
+- [38 C.F.R. § 17.1225. Payment or reimbursement for emergent suicide care](17.1225.md) · 708 words
+- [38 C.F.R. § 17.1230. Payment or reimbursement of emergency transportation](17.1230.md) · 294 words
+- [38 C.F.R. § 17.2000. Vet Center services](17.2000.md) · 1,002 words
+- [38 C.F.R. § 17.3100. Purpose and scope](17.3100.md) · 103 words
+- [38 C.F.R. § 17.3101. Definitions](17.3101.md) · 225 words
+- [38 C.F.R. § 17.3102. Eligibility](17.3102.md) · 77 words
+- [38 C.F.R. § 17.3105. HISA benefit lifetime limits](17.3105.md) · 529 words
+- [38 C.F.R. § 17.3120. Application for HISA benefits](17.3120.md) · 345 words
+- [38 C.F.R. § 17.3125. Approving HISA benefits applications](17.3125.md) · 183 words
+- [38 C.F.R. § 17.3126. Disapproving HISA benefits applications](17.3126.md) · 51 words
+- [38 C.F.R. § 17.3130. HISA benefits payment procedures](17.3130.md) · 816 words
+- [38 C.F.R. § 17.3200. Purpose and scope](17.3200.md) · 255 words
+- [38 C.F.R. § 17.3210. Definitions](17.3210.md) · 934 words
+- [38 C.F.R. § 17.3220. Eligibility](17.3220.md) · 89 words
+- [38 C.F.R. § 17.3230. Authorized items and services](17.3230.md) · 501 words
+- [38 C.F.R. § 17.3240. Furnishing authorized items and services](17.3240.md) · 164 words
+- [38 C.F.R. § 17.3250. Veteran responsibilities](17.3250.md) · 137 words
+- [38 C.F.R. § 17.3500. VA application of 42 CFR part 493 standards for clinical laboratory operations](17.3500.md) · 1,008 words
+- [38 C.F.R. § 17.4000. Purpose and scope](17.4000.md) · 78 words
+- [38 C.F.R. § 17.4005. Definitions](17.4005.md) · 497 words
+- [38 C.F.R. § 17.4010. Veteran eligibility](17.4010.md) · 744 words
+- [38 C.F.R. § 17.4015. Designated VA medical service lines](17.4015.md) · 391 words
+- [38 C.F.R. § 17.4020. Authorized non-VA care](17.4020.md) · 665 words
+- [38 C.F.R. § 17.4025. Effect on other provisions](17.4025.md) · 215 words
+- [38 C.F.R. § 17.4030. Eligible entities and providers](17.4030.md) · 179 words
+- [38 C.F.R. § 17.4035. Payment rates](17.4035.md) · 364 words
+- [38 C.F.R. § 17.4040. Designated access standards](17.4040.md) · 191 words
+- [38 C.F.R. § 17.4100. Definitions](17.4100.md) · 210 words
+- [38 C.F.R. § 17.4105. Purpose and Scope](17.4105.md) · 162 words
+- [38 C.F.R. § 17.4110. Entity or provider certification](17.4110.md) · 1,047 words
+- [38 C.F.R. § 17.4115. VA use of Veterans Care Agreements](17.4115.md) · 1,063 words
+- [38 C.F.R. § 17.4120. Payment rates](17.4120.md) · 296 words
+- [38 C.F.R. § 17.4125. Review of Veterans Care Agreements](17.4125.md) · 89 words
+- [38 C.F.R. § 17.4130. Discontinuation of Veterans Care Agreements](17.4130.md) · 453 words
+- [38 C.F.R. § 17.4135. Disputes](17.4135.md) · 1,257 words
+- [38 C.F.R. § 17.4600. Urgent care](17.4600.md) · 1,472 words

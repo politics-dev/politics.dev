@@ -1,0 +1,38 @@
+# 7 U.S.C. Chapter 51. Supplemental Nutrition Assistance Program
+
+[Title 7. Agriculture](../README.md). Code id: `us/usc/7`. 32 sections in force, 75,675 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 51. Supplemental Nutrition Assistance Program
+
+- [7 U.S.C. § 2011. Congressional declaration of policy](2011.md) · 200 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2012. Definitions](2012.md) · 3,286 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2012a. Publicly operated community health centers](2012a.md) · 48 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2013. Establishment of supplemental nutrition assistance program](2013.md) · 1,327 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2014. Eligible households](2014.md) · 7,685 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2014a. Notice of change in State of residence of certified household](2014a.md) · 56 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2015. Eligibility disqualifications](2015.md) · 9,778 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2016. Issuance and use of program benefits](2016.md) · 4,838 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2016a. EBT benefit fraud prevention](2016a.md) · 1,123 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2017. Value of allotment](2017.md) · 1,719 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2018. Approval of retail food stores and wholesale food concerns](2018.md) · 2,128 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2019. Redemption of program benefits](2019.md) · 363 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2020. Administration](2020.md) · 7,813 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2021. Civil penalties and disqualification of retail food stores and wholesale food concerns](2021.md) · 2,189 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2022. Disposition of claims](2022.md) · 1,397 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2023. Administrative and judicial review; restoration of rights](2023.md) · 1,099 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2024. Violations and enforcement](2024.md) · 1,138 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2025. Administrative cost-sharing and quality control](2025.md) · 9,858 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2026. Research, demonstration, and evaluations](2026.md) · 6,093 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2026a. Healthy fluid milk incentives projects](2026a.md) · 594 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2027. Appropriations and allotments](2027.md) · 1,059 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2028. Consolidated block grants for Puerto Rico and American Samoa](2028.md) · 1,905 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2029. Workfare](2029.md) · 827 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2031. Minnesota Family Investment Project](2031.md) · 3,933 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2032. Automated data processing and information retrieval systems](2032.md) · 402 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2034. Assistance for community food projects](2034.md) · 957 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2035. Simplified supplemental nutrition assistance program](2035.md) · 924 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2036. Availability of commodities for emergency food assistance program](2036.md) · 380 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2036a. Nutrition education and obesity prevention grant program](2036a.md) · 1,779 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2036b. Retail food store and recipient trafficking](2036b.md) · 229 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2036c. Annual State report on verification of SNAP participation](2036c.md) · 280 words · featured: Supplemental Nutrition Assistance Program (food stamps)
+- [7 U.S.C. § 2036d. Pilot projects to encourage the use of public-private partnerships committed to addressing food insecurity](2036d.md) · 268 words · featured: Supplemental Nutrition Assistance Program (food stamps)

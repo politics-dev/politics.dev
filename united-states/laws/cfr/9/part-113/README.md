@@ -1,0 +1,124 @@
+# 9 C.F.R. Part 113. Standard Requirements
+
+[Title 9. Animals and Animal Products](../README.md). Code id: `us/cfr/9`. 118 sections, 75,599 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 113. Standard Requirements
+
+- [9 C.F.R. § 113.1. Compliance](113.1.md) · 39 words
+- [9 C.F.R. § 113.2. Testing aids](113.2.md) · 226 words
+- [9 C.F.R. § 113.3. Sampling of biological products](113.3.md) · 1,462 words
+- [9 C.F.R. § 113.4. Exemptions to tests](113.4.md) · 62 words
+- [9 C.F.R. § 113.5. General testing](113.5.md) · 326 words
+- [9 C.F.R. § 113.6. Animal and Plant Health Inspection Service testing](113.6.md) · 143 words
+- [9 C.F.R. § 113.7. Multiple fractions](113.7.md) · 161 words
+- [9 C.F.R. § 113.8. In vitro tests for serial release](113.8.md) · 2,182 words
+- [9 C.F.R. § 113.9. New potency test](113.9.md) · 132 words
+- [9 C.F.R. § 113.10. Testing of bulk material for export or for further manufacture](113.10.md) · 90 words
+- [9 C.F.R. § 113.25. Culture media for detection of bacteria and fungi](113.25.md) · 312 words
+- [9 C.F.R. § 113.26. Detection of viable bacteria and fungi except in live vaccine](113.26.md) · 548 words
+- [9 C.F.R. § 113.27. Detection of extraneous viable bacteria and fungi in live vaccines](113.27.md) · 1,695 words
+- [9 C.F.R. § 113.28. Detection of mycoplasma contamination](113.28.md) · 771 words
+- [9 C.F.R. § 113.29. Determination of moisture content in desiccated biological products](113.29.md) · 490 words
+- [9 C.F.R. § 113.30. Detection of Salmonella contamination](113.30.md) · 186 words
+- [9 C.F.R. § 113.31. Detection of avian lymphoid leukosis](113.31.md) · 570 words
+- [9 C.F.R. § 113.32. Detection of Brucella contamination](113.32.md) · 153 words
+- [9 C.F.R. § 113.33. Mouse safety tests](113.33.md) · 362 words
+- [9 C.F.R. § 113.34. Detection of hemagglutinating viruses](113.34.md) · 264 words
+- [9 C.F.R. § 113.35. Detection of viricidal activity](113.35.md) · 382 words
+- [9 C.F.R. § 113.36. Detection of pathogens by the chicken inoculation test](113.36.md) · 285 words
+- [9 C.F.R. § 113.37. Detection of pathogens by the chicken embryo inoculation test](113.37.md) · 287 words
+- [9 C.F.R. § 113.38. Guinea pig safety test](113.38.md) · 172 words
+- [9 C.F.R. § 113.39. Cat safety tests](113.39.md) · 396 words
+- [9 C.F.R. § 113.40. Dog safety tests](113.40.md) · 329 words
+- [9 C.F.R. § 113.41. Calf safety test](113.41.md) · 124 words
+- [9 C.F.R. § 113.42. Detection of lymphocytic choriomeningitis contamination](113.42.md) · 108 words
+- [9 C.F.R. § 113.43. Detection of chlamydial agents](113.43.md) · 256 words
+- [9 C.F.R. § 113.44. Swine safety test](113.44.md) · 143 words
+- [9 C.F.R. § 113.45. Sheep safety test](113.45.md) · 143 words
+- [9 C.F.R. § 113.46. Detection of cytopathogenic and/or hemadsorbing agents](113.46.md) · 323 words
+- [9 C.F.R. § 113.47. Detection of extraneous viruses by the fluorescent antibody technique](113.47.md) · 711 words
+- [9 C.F.R. § 113.50. Ingredients of biological products](113.50.md) · 68 words
+- [9 C.F.R. § 113.51. Requirements for primary cells used for production of biologics](113.51.md) · 455 words
+- [9 C.F.R. § 113.52. Requirements for cell lines used for production of biologics](113.52.md) · 1,298 words
+- [9 C.F.R. § 113.53. Requirements for ingredients of animal origin used for production of biologics](113.53.md) · 743 words
+- [9 C.F.R. § 113.54. Sterile diluent](113.54.md) · 133 words
+- [9 C.F.R. § 113.55. Detection of extraneous agents in Master Seed Virus](113.55.md) · 364 words
+- [9 C.F.R. § 113.64. General requirements for live bacterial vaccines](113.64.md) · 638 words
+- [9 C.F.R. § 113.65. Brucella Abortus Vaccine](113.65.md) · 847 words
+- [9 C.F.R. § 113.66. Anthrax Spore Vaccine—Nonencapsulated](113.66.md) · 508 words
+- [9 C.F.R. § 113.67. Erysipelothrix Rhusiopathiae Vaccine](113.67.md) · 674 words
+- [9 C.F.R. § 113.68. Pasteurella Haemolytica Vaccine, Bovine](113.68.md) · 687 words
+- [9 C.F.R. § 113.69. Pasteurella Multocida Vaccine, Bovine](113.69.md) · 707 words
+- [9 C.F.R. § 113.70. Pasteurella Multocida Vaccine, Avian Isolate](113.70.md) · 615 words
+- [9 C.F.R. § 113.71. Chlamydia Psittaci Vaccine (Feline Pneumonitis), Live Chlamydia](113.71.md) · 625 words
+- [9 C.F.R. § 113.100. General requirements for inactivated bacterial products](113.100.md) · 555 words
+- [9 C.F.R. § 113.101. Leptospira Pomona Bacterin](113.101.md) · 427 words
+- [9 C.F.R. § 113.102. Leptospira Icterohaemorrhagiae Bacterin](113.102.md) · 432 words
+- [9 C.F.R. § 113.103. Leptospira Canicola Bacterin](113.103.md) · 431 words
+- [9 C.F.R. § 113.104. Leptospira Grippotyphosa Bacterin](113.104.md) · 412 words
+- [9 C.F.R. § 113.105. Leptospira Hardjo Bacterin](113.105.md) · 143 words
+- [9 C.F.R. § 113.106. Clostridium Chauvoei Bacterin](113.106.md) · 431 words
+- [9 C.F.R. § 113.107. Clostridium Haemolyticum Bacterin](113.107.md) · 432 words
+- [9 C.F.R. § 113.108. Clostridium Novyi Bacterin-Toxoid](113.108.md) · 917 words
+- [9 C.F.R. § 113.109. Clostridium Sordellii Bacterin-Toxoid](113.109.md) · 913 words
+- [9 C.F.R. § 113.110. Clostridium Botulinum Type C Bacterin-Toxoid](113.110.md) · 277 words
+- [9 C.F.R. § 113.111. Clostridium Perfringens Type C Toxoid and Bacterin-Toxoid](113.111.md) · 831 words
+- [9 C.F.R. § 113.112. Clostridium Perfringens Type D Toxoid and Bacterin-Toxoid](113.112.md) · 835 words
+- [9 C.F.R. § 113.113. Autogenous biologics](113.113.md) · 1,724 words
+- [9 C.F.R. § 113.114. Tetanus Toxoid](113.114.md) · 476 words
+- [9 C.F.R. § 113.115. Staphylococcus Aureus Bacterin-Toxoid](113.115.md) · 548 words
+- [9 C.F.R. § 113.116. Pasteurella Multocida Bacterin, Avian Isolate, Type 4](113.116.md) · 599 words
+- [9 C.F.R. § 113.117. Pasteurella Multocida Bacterin, Avian Isolate, Type 1](113.117.md) · 607 words
+- [9 C.F.R. § 113.118. Pasteurella Multocida Bacterin, Avian Isolate, Type 3](113.118.md) · 607 words
+- [9 C.F.R. § 113.119. Erysipelothrix Rhusiopathiae Bacterin](113.119.md) · 748 words
+- [9 C.F.R. § 113.120. Salmonella Typhimurium Bacterin](113.120.md) · 754 words
+- [9 C.F.R. § 113.121. Pasteurella Multocida Bacterin](113.121.md) · 782 words
+- [9 C.F.R. § 113.122. Salmonella Choleraesuis Bacterin](113.122.md) · 783 words
+- [9 C.F.R. § 113.123. Salmonella Dublin Bacterin](113.123.md) · 767 words
+- [9 C.F.R. § 113.200. General requirements for killed virus vaccines](113.200.md) · 401 words
+- [9 C.F.R. § 113.204. Mink Enteritis Vaccine, Killed Virus](113.204.md) · 380 words
+- [9 C.F.R. § 113.205. Newcastle Disease Vaccine, Killed Virus](113.205.md) · 282 words
+- [9 C.F.R. § 113.206. Wart Vaccine, Killed Virus](113.206.md) · 198 words
+- [9 C.F.R. § 113.207. Encephalomyelitis Vaccine, Eastern, Western, and Venezuelan, Killed Virus](113.207.md) · 582 words
+- [9 C.F.R. § 113.208. Avian Encephalomyelitis Vaccine, Killed Virus](113.208.md) · 550 words
+- [9 C.F.R. § 113.209. Rabies Vaccine, Killed Virus](113.209.md) · 1,450 words
+- [9 C.F.R. § 113.210. Feline Calicivirus Vaccine, Killed Virus](113.210.md) · 535 words
+- [9 C.F.R. § 113.212. Bursal Disease Vaccine, Killed Virus](113.212.md) · 661 words
+- [9 C.F.R. § 113.215. Bovine Virus Diarrhea Vaccine, Killed Virus](113.215.md) · 633 words
+- [9 C.F.R. § 113.216. Bovine Rhinotracheitis Vaccine, Killed Virus](113.216.md) · 643 words
+- [9 C.F.R. § 113.300. General requirements for live virus vaccines](113.300.md) · 513 words
+- [9 C.F.R. § 113.301. Ovine Ecthyma Vaccine](113.301.md) · 310 words
+- [9 C.F.R. § 113.302. Distemper Vaccine—Mink](113.302.md) · 736 words
+- [9 C.F.R. § 113.303. Bluetongue Vaccine](113.303.md) · 706 words
+- [9 C.F.R. § 113.304. Feline Panleukopenia Vaccine](113.304.md) · 813 words
+- [9 C.F.R. § 113.305. Canine Hepatitis and Canine Adenovirus Type 2 Vaccine](113.305.md) · 864 words
+- [9 C.F.R. § 113.306. Canine Distemper Vaccine](113.306.md) · 658 words
+- [9 C.F.R. § 113.308. Encephalomyelitis Vaccine, Venezuelan](113.308.md) · 559 words
+- [9 C.F.R. § 113.309. Bovine Parainfluenza](113.309.md) · 1,024 words
+- [9 C.F.R. § 113.310. Bovine Rhinotracheitis Vaccine](113.310.md) · 744 words
+- [9 C.F.R. § 113.311. Bovine Virus Diarrhea Vaccine](113.311.md) · 737 words
+- [9 C.F.R. § 113.312. Rabies Vaccine, Live Virus](113.312.md) · 1,897 words
+- [9 C.F.R. § 113.313. Measles Vaccine](113.313.md) · 733 words
+- [9 C.F.R. § 113.314. Feline Calicivirus Vaccine](113.314.md) · 661 words
+- [9 C.F.R. § 113.315. Feline Rhinotracheitis Vaccine](113.315.md) · 659 words
+- [9 C.F.R. § 113.316. Canine Parainfluenza Vaccine](113.316.md) · 673 words
+- [9 C.F.R. § 113.317. Parvovirus Vaccine (Canine)](113.317.md) · 664 words
+- [9 C.F.R. § 113.318. Pseudorabies Vaccine](113.318.md) · 478 words
+- [9 C.F.R. § 113.325. Avian Encephalomyelitis Vaccine](113.325.md) · 913 words
+- [9 C.F.R. § 113.326. Avian Pox Vaccine](113.326.md) · 1,030 words
+- [9 C.F.R. § 113.327. Bronchitis Vaccine](113.327.md) · 1,355 words
+- [9 C.F.R. § 113.328. Fowl Laryngotracheitis Vaccine](113.328.md) · 1,128 words
+- [9 C.F.R. § 113.329. Newcastle Disease Vaccine](113.329.md) · 1,100 words
+- [9 C.F.R. § 113.330. Marek's Disease Vaccines](113.330.md) · 1,495 words
+- [9 C.F.R. § 113.331. Bursal Disease Vaccine](113.331.md) · 1,346 words
+- [9 C.F.R. § 113.332. Tenosynovitis Vaccine](113.332.md) · 1,187 words
+- [9 C.F.R. § 113.406. Tuberculin, Intradermic](113.406.md) · 941 words
+- [9 C.F.R. § 113.407. Pullorum antigen](113.407.md) · 504 words
+- [9 C.F.R. § 113.408. Avian mycoplasma antigen](113.408.md) · 575 words
+- [9 C.F.R. § 113.409. Tuberculin—PPD Bovis, Intradermic](113.409.md) · 1,008 words
+- [9 C.F.R. § 113.450. General requirements for antibody products](113.450.md) · 2,611 words
+- [9 C.F.R. § 113.451. Tetanus Antitoxin](113.451.md) · 848 words
+- [9 C.F.R. § 113.452. Erysipelothrix Rhusiopathiae Antibody](113.452.md) · 311 words
+- [9 C.F.R. § 113.454. Clostridium Perfringens Type C Antitoxin](113.454.md) · 646 words
+- [9 C.F.R. § 113.455. Clostridium Perfringens Type D Antitoxin](113.455.md) · 643 words
+- [9 C.F.R. § 113.499. Products for treatment of failure of passive transfer](113.499.md) · 588 words

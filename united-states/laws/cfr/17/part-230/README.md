@@ -1,0 +1,214 @@
+# 17 C.F.R. Part 230. General Rules and Regulations, Securities Act of 1933
+
+[Title 17. Commodity and Securities Exchanges](../README.md). Code id: `us/cfr/17`. 208 sections, 148,414 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 230. General Rules and Regulations, Securities Act of 1933
+
+- [17 C.F.R. § 230.100. Definitions of terms used in the rules and regulations](230.100.md) · 247 words
+- [17 C.F.R. § 230.110. Business hours of the Commission](230.110.md) · 222 words
+- [17 C.F.R. § 230.111. Payment of filing fees](230.111.md) · 58 words
+- [17 C.F.R. § 230.120. Inspection of registration statements](230.120.md) · 57 words
+- [17 C.F.R. § 230.122. Non-disclosure of information obtained in the course of examinations and investigations](230.122.md) · 223 words
+- [17 C.F.R. § 230.130. Definition of “rules and regulations” as used in certain sections of the Act](230.130.md) · 36 words
+- [17 C.F.R. § 230.131. Definition of security issued under governmental obligations](230.131.md) · 263 words
+- [17 C.F.R. § 230.132. Definition of “common trust fund” as used in section 3(a)(2) of the Act](230.132.md) · 163 words
+- [17 C.F.R. § 230.133. Definition for purposes of section 5 of the Act, of “sale”, “offer”, “offer to sell”, and “offer for sale”](230.133.md) · 1,153 words
+- [17 C.F.R. § 230.134. Communications not deemed a prospectus](230.134.md) · 1,540 words
+- [17 C.F.R. § 230.134a. Options material not deemed a prospectus](230.134a.md) · 189 words
+- [17 C.F.R. § 230.134b. Statements of additional information](230.134b.md) · 117 words
+- [17 C.F.R. § 230.135. Notice of proposed registered offerings](230.135.md) · 482 words
+- [17 C.F.R. § 230.135a. Generic advertising](230.135a.md) · 320 words
+- [17 C.F.R. § 230.135b. Materials not deemed an offer to sell or offer to buy nor a prospectus](230.135b.md) · 89 words
+- [17 C.F.R. § 230.135c. Notice of certain proposed unregistered offerings](230.135c.md) · 651 words
+- [17 C.F.R. § 230.135d. Communications involving security-based swaps](230.135d.md) · 392 words
+- [17 C.F.R. § 230.135e. Offshore press conferences, meetings with issuer representatives conducted offshore, and press-related materials released offshore](230.135e.md) · 396 words
+- [17 C.F.R. § 230.136. Definition of certain terms in relation to assessable stock](230.136.md) · 259 words
+- [17 C.F.R. § 230.137. Publications or distributions of research reports by brokers or dealers that are not participating in an issuer's registered distribution of securities](230.137.md) · 435 words
+- [17 C.F.R. § 230.138. Publications or distributions of research reports by brokers or dealers about securities other than those they are distributing](230.138.md) · 834 words
+- [17 C.F.R. § 230.139. Publications or distributions of research reports by brokers or dealers distributing securities](230.139.md) · 1,165 words
+- [17 C.F.R. § 230.139a. Publications by brokers or dealers distributing asset-backed securities](230.139a.md) · 346 words
+- [17 C.F.R. § 230.139b. Publications or distributions of covered investment fund research reports by brokers or dealers distributing securities](230.139b.md) · 1,530 words
+- [17 C.F.R. § 230.140. Definition of “distribution” in section 2(11) for certain transactions](230.140.md) · 103 words
+- [17 C.F.R. § 230.141. Definition of “commission from an underwriter or dealer not in excess of the usual and customary distributors' or sellers' commissions” in section 2(11), for certain transactions](230.141.md) · 250 words
+- [17 C.F.R. § 230.142. Definition of “participates” and “participation,” as used in section 2(11), in relation to certain transactions](230.142.md) · 273 words
+- [17 C.F.R. § 230.143. Definition of “has purchased”, “sells for”, “participates”, and “participation”, as used in section 2(11), in relation to certain transactions of foreign governments for war purposes](230.143.md) · 135 words
+- [17 C.F.R. § 230.144. Persons deemed not to be engaged in a distribution and therefore not underwriters](230.144.md) · 6,216 words
+- [17 C.F.R. § 230.144A. Private resales of securities to institutions](230.144A.md) · 2,839 words
+- [17 C.F.R. § 230.145. Reclassification of securities, mergers, consolidations and acquisitions of assets](230.145.md) · 1,190 words
+- [17 C.F.R. § 230.145a. Business combinations with reporting shell companies](230.145a.md) · 168 words
+- [17 C.F.R. § 230.146. Rules under section 18 of the Act](230.146.md) · 237 words
+- [17 C.F.R. § 230.147. Intrastate offers and sales](230.147.md) · 1,539 words
+- [17 C.F.R. § 230.147A. Intrastate sales exemption](230.147A.md) · 1,449 words
+- [17 C.F.R. § 230.148. Exemption from general solicitation or general advertising](230.148.md) · 408 words
+- [17 C.F.R. § 230.149. Definition of “exchanged” in section 3(a)(9), for certain transactions](230.149.md) · 119 words
+- [17 C.F.R. § 230.150. Definition of “commission or other remuneration” in section 3(a)(9), for certain transactions](230.150.md) · 50 words
+- [17 C.F.R. § 230.151. Safe harbor definition of certain “annuity contracts or optional annuity contracts” within the meaning of section 3(a)(8)](230.151.md) · 347 words
+- [17 C.F.R. § 230.152. Integration](230.152.md) · 1,523 words
+- [17 C.F.R. § 230.152a. Offer or sale of certain fractional interests](230.152a.md) · 161 words
+- [17 C.F.R. § 230.153. Definition of “preceded by a prospectus” as used in section 5(b)(2) of the Act, in relation to certain transactions](230.153.md) · 384 words
+- [17 C.F.R. § 230.153a. Definition of “preceded by a prospectus” as used in section 5(b)(2) of the Act, in relation to certain transactions requiring approval of security holders](230.153a.md) · 125 words
+- [17 C.F.R. § 230.153b. Definition of “preceded by a prospectus”, as used in section 5(b)(2), in connection with certain transactions in standardized options](230.153b.md) · 158 words
+- [17 C.F.R. § 230.154. Delivery of prospectuses to investors at the same address](230.154.md) · 620 words
+- [17 C.F.R. § 230.156. Investment company and registered non-variable annuity sales literature](230.156.md) · 719 words
+- [17 C.F.R. § 230.157. Small entities under the Securities Act for purposes of the Regulatory Flexibility Act](230.157.md) · 172 words
+- [17 C.F.R. § 230.158. Definitions of certain terms in the last paragraph of section 11(a)](230.158.md) · 775 words
+- [17 C.F.R. § 230.159. Information available to purchaser at time of contract of sale](230.159.md) · 245 words
+- [17 C.F.R. § 230.159A. Certain definitions for purposes of section 12(a)(2) of the Act](230.159A.md) · 690 words
+- [17 C.F.R. § 230.160. Registered investment company exemption from Section 101(c)(1) of the Electronic Signatures in Global and National Commerce Act](230.160.md) · 66 words
+- [17 C.F.R. § 230.161. Amendments to rules and regulations governing exemptions](230.161.md) · 116 words
+- [17 C.F.R. § 230.162. Submission of tenders in registered exchange offers](230.162.md) · 374 words
+- [17 C.F.R. § 230.163. Exemption from section 5(c) of the Act for certain communications by or on behalf of well-known seasoned issuers](230.163.md) · 1,024 words
+- [17 C.F.R. § 230.163A. Exemption from section 5(c) of the Act for certain communications made by or on behalf of issuers more than 30 days before a registration statement is filed](230.163A.md) · 457 words
+- [17 C.F.R. § 230.163B. Exemption from section 5(b)(1) and section 5(c) of the Act for certain communications to qualified institutional buyers or institutional accredited investors](230.163B.md) · 342 words
+- [17 C.F.R. § 230.164. Post-filing free writing prospectuses in connection with certain registered offerings](230.164.md) · 913 words
+- [17 C.F.R. § 230.165. Offers made in connection with a business combination transaction](230.165.md) · 577 words
+- [17 C.F.R. § 230.166. Exemption from section 5(c) for certain communications in connection with business combination transactions](230.166.md) · 169 words
+- [17 C.F.R. § 230.167. Communications in connection with certain registered offerings of asset-backed securities](230.167.md) · 492 words
+- [17 C.F.R. § 230.168. Exemption from sections 2(a)(10) and 5(c) of the Act for certain communications of regularly released factual business information and forward-looking information](230.168.md) · 1,053 words
+- [17 C.F.R. § 230.169. Exemption from sections 2(a)(10) and 5(c) of the Act for certain communications of regularly released factual business information](230.169.md) · 528 words
+- [17 C.F.R. § 230.170. Prohibition of use of certain financial statements](230.170.md) · 142 words
+- [17 C.F.R. § 230.171. Disclosure detrimental to the national defense or foreign policy](230.171.md) · 351 words
+- [17 C.F.R. § 230.172. Delivery of prospectuses](230.172.md) · 430 words
+- [17 C.F.R. § 230.173. Notice of registration](230.173.md) · 329 words
+- [17 C.F.R. § 230.174. Delivery of prospectus by dealers; exemptions under section 4(3) of the Act](230.174.md) · 602 words
+- [17 C.F.R. § 230.175. Liability for certain statements by issuers](230.175.md) · 810 words
+- [17 C.F.R. § 230.176. Circumstances affecting the determination of what constitutes reasonable investigation and reasonable grounds for belief under section 11 of the Securities Act](230.176.md) · 190 words
+- [17 C.F.R. § 230.180. Exemption from registration of interests and participations issued in connection with certain H.R. 10 plans](230.180.md) · 411 words
+- [17 C.F.R. § 230.190. Registration of underlying securities in asset-backed securities transactions](230.190.md) · 927 words
+- [17 C.F.R. § 230.191. Definition of “issuer” in section 2(a)(4) of the Act in relation to asset-backed securities](230.191.md) · 104 words
+- [17 C.F.R. § 230.192. Conflicts of interest relating to certain securitizations](230.192.md) · 1,645 words
+- [17 C.F.R. § 230.193. Review of underlying assets in asset-backed securities transactions](230.193.md) · 250 words
+- [17 C.F.R. § 230.194. Definitions of the terms “swap” and “security-based swap” as used in the Act](230.194.md) · 81 words
+- [17 C.F.R. § 230.215. Accredited investor](230.215.md) · 38 words
+- [17 C.F.R. § 230.236. Exemption of shares offered in connection with certain transactions](230.236.md) · 202 words
+- [17 C.F.R. § 230.237. Exemption for offers and sales to certain Canadian tax-deferred retirement savings accounts](230.237.md) · 540 words
+- [17 C.F.R. § 230.238. Exemption for standardized options](230.238.md) · 190 words
+- [17 C.F.R. § 230.239. Exemption for offers and sales of certain security-based swaps](230.239.md) · 425 words
+- [17 C.F.R. § 230.240. Exemption for certain security-based swaps](230.240.md) · 140 words
+- [17 C.F.R. § 230.241. Solicitations of interest](230.241.md) · 319 words
+- [17 C.F.R. § 230.251. Scope of exemption](230.251.md) · 2,108 words
+- [17 C.F.R. § 230.252. Offering statement](230.252.md) · 543 words
+- [17 C.F.R. § 230.253. Offering circular](230.253.md) · 1,224 words
+- [17 C.F.R. § 230.254. Preliminary offering circular](230.254.md) · 286 words
+- [17 C.F.R. § 230.255. Solicitations of interest and other communications](230.255.md) · 510 words
+- [17 C.F.R. § 230.256. Definition of “qualified purchaser”](230.256.md) · 35 words
+- [17 C.F.R. § 230.257. Periodic and current reporting; exit report](230.257.md) · 1,435 words
+- [17 C.F.R. § 230.258. Suspension of the exemption](230.258.md) · 536 words
+- [17 C.F.R. § 230.259. Withdrawal or abandonment of offering statements](230.259.md) · 159 words
+- [17 C.F.R. § 230.260. Insignificant deviations from a term, condition or requirement of Regulation A](230.260.md) · 222 words
+- [17 C.F.R. § 230.261. Definitions](230.261.md) · 271 words
+- [17 C.F.R. § 230.262. Disqualification provisions](230.262.md) · 1,392 words
+- [17 C.F.R. § 230.263. Consent to service of process](230.263.md) · 98 words
+- [17 C.F.R. § 230.400. Application of §§ 230.400 to 230.494, inclusive](230.400.md) · 57 words
+- [17 C.F.R. § 230.401. Requirements as to proper form](230.401.md) · 752 words
+- [17 C.F.R. § 230.401a. Requirements as to proper form](230.401a.md) · 66 words
+- [17 C.F.R. § 230.402. Number of copies; binding; signatures](230.402.md) · 562 words
+- [17 C.F.R. § 230.403. Requirements as to paper, printing, language and pagination](230.403.md) · 752 words
+- [17 C.F.R. § 230.404. Preparation of registration statement](230.404.md) · 380 words
+- [17 C.F.R. § 230.405. Definitions of terms](230.405.md) · 7,934 words
+- [17 C.F.R. § 230.406. Confidential treatment of information filed with the Commission](230.406.md) · 1,118 words
+- [17 C.F.R. § 230.408. Additional information](230.408.md) · 116 words
+- [17 C.F.R. § 230.409. Information unknown or not reasonably available](230.409.md) · 140 words
+- [17 C.F.R. § 230.410. Disclaimer of control](230.410.md) · 43 words
+- [17 C.F.R. § 230.411. Incorporation by reference](230.411.md) · 552 words
+- [17 C.F.R. § 230.412. Modified or superseded documents](230.412.md) · 372 words
+- [17 C.F.R. § 230.413. Registration of additional securities and additional classes of securities](230.413.md) · 161 words
+- [17 C.F.R. § 230.414. Registration by certain successor issuers](230.414.md) · 308 words
+- [17 C.F.R. § 230.415. Delayed or continuous offering and sale of securities](230.415.md) · 1,167 words
+- [17 C.F.R. § 230.416. Securities to be issued as a result of stock splits, stock dividends and anti-dilution provisions and interests to be issued pursuant to certain employee benefit plans](230.416.md) · 282 words
+- [17 C.F.R. § 230.417. Date of financial statements](230.417.md) · 61 words
+- [17 C.F.R. § 230.418. Supplemental information](230.418.md) · 807 words
+- [17 C.F.R. § 230.419. Offerings by blank check companies](230.419.md) · 2,385 words
+- [17 C.F.R. § 230.420. Legibility of prospectus](230.420.md) · 155 words
+- [17 C.F.R. § 230.421. Presentation of information in prospectuses](230.421.md) · 581 words
+- [17 C.F.R. § 230.423. Date of prospectuses](230.423.md) · 111 words
+- [17 C.F.R. § 230.424. Filing of prospectuses, number of copies](230.424.md) · 2,123 words
+- [17 C.F.R. § 230.425. Filing of certain prospectuses and communications under § 230.135 in connection with business combination transactions](230.425.md) · 296 words
+- [17 C.F.R. § 230.426. Filing of certain prospectuses under § 230.167 in connection with certain offerings of asset-backed securities](230.426.md) · 627 words
+- [17 C.F.R. § 230.427. Contents of prospectus used after nine months](230.427.md) · 64 words
+- [17 C.F.R. § 230.428. Documents constituting a section 10(a) prospectus for Form S-8 registration statement; requirements relating to offerings of securities registered on Form S-8](230.428.md) · 1,289 words
+- [17 C.F.R. § 230.429. Prospectus relating to several registration statements](230.429.md) · 183 words
+- [17 C.F.R. § 230.430. Prospectus for use prior to effective date](230.430.md) · 343 words
+- [17 C.F.R. § 230.430A. Prospectus in a registration statement at the time of effectiveness](230.430A.md) · 900 words
+- [17 C.F.R. § 230.430B. Prospectus in a registration statement after effective date](230.430B.md) · 1,884 words
+- [17 C.F.R. § 230.430C. Prospectus in a registration statement pertaining to an offering other than pursuant to Rule 430A or Rule 430B after the effective date](230.430C.md) · 253 words
+- [17 C.F.R. § 230.430D. Prospectus in a registration statement after effective date for asset-backed securities offerings](230.430D.md) · 1,724 words
+- [17 C.F.R. § 230.431. Summary prospectuses](230.431.md) · 987 words
+- [17 C.F.R. § 230.432. Additional information required to be included in prospectuses relating to tender offers](230.432.md) · 88 words
+- [17 C.F.R. § 230.433. Conditions to permissible post-filing free writing prospectuses](230.433.md) · 3,812 words
+- [17 C.F.R. § 230.436. Consents required in special cases](230.436.md) · 599 words
+- [17 C.F.R. § 230.437. Application to dispense with consent](230.437.md) · 75 words
+- [17 C.F.R. § 230.437a. Written consents](230.437a.md) · 155 words
+- [17 C.F.R. § 230.438. Consents of persons about to become directors](230.438.md) · 82 words
+- [17 C.F.R. § 230.439. Consent to use of material incorporated by reference](230.439.md) · 192 words
+- [17 C.F.R. § 230.455. Place of filing](230.455.md) · 57 words
+- [17 C.F.R. § 230.456. Date of filing; timing of fee payment](230.456.md) · 2,307 words
+- [17 C.F.R. § 230.457. Computation of fee](230.457.md) · 2,690 words
+- [17 C.F.R. § 230.459. Calculation of effective date](230.459.md) · 79 words
+- [17 C.F.R. § 230.460. Distribution of preliminary prospectus](230.460.md) · 546 words
+- [17 C.F.R. § 230.461. Acceleration of effective date](230.461.md) · 1,044 words
+- [17 C.F.R. § 230.462. Immediate effectiveness of certain registration statements and post-effective amendments](230.462.md) · 389 words
+- [17 C.F.R. § 230.463. Report of offering of securities and use of proceeds therefrom](230.463.md) · 408 words
+- [17 C.F.R. § 230.464. Effective date of post-effective amendments to registration statements filed on Form S-8 and on certain Forms S-3, S-4, F-2 and F-3](230.464.md) · 201 words
+- [17 C.F.R. § 230.466. Effective date of certain registration statements on Form F-6](230.466.md) · 384 words
+- [17 C.F.R. § 230.467. Effectiveness of registration statements and post-effective amendments thereto made on Forms F-7, F-8, F-10 and F-80](230.467.md) · 243 words
+- [17 C.F.R. § 230.470. Formal requirements for amendments](230.470.md) · 61 words
+- [17 C.F.R. § 230.471. Signatures to amendments](230.471.md) · 212 words
+- [17 C.F.R. § 230.472. Filing of amendments; number of copies](230.472.md) · 458 words
+- [17 C.F.R. § 230.473. Delaying amendments](230.473.md) · 464 words
+- [17 C.F.R. § 230.474. Date of filing of amendments](230.474.md) · 38 words
+- [17 C.F.R. § 230.475. Amendment filed with consent of Commission](230.475.md) · 92 words
+- [17 C.F.R. § 230.475a. Certain pre-effective amendments deemed filed with the consent of the Commission](230.475a.md) · 71 words
+- [17 C.F.R. § 230.476. Amendment filed pursuant to order of Commission](230.476.md) · 73 words
+- [17 C.F.R. § 230.477. Withdrawal of registration statement or amendment](230.477.md) · 283 words
+- [17 C.F.R. § 230.478. Powers to amend or withdraw registration statement](230.478.md) · 181 words
+- [17 C.F.R. § 230.479. Procedure with respect to abandoned registration statements and post-effective amendments](230.479.md) · 314 words
+- [17 C.F.R. § 230.480. Title of securities](230.480.md) · 201 words
+- [17 C.F.R. § 230.481. Information required in prospectuses](230.481.md) · 1,145 words
+- [17 C.F.R. § 230.482. Advertising by an investment company as satisfying requirements of section 10](230.482.md) · 3,474 words
+- [17 C.F.R. § 230.483. Exhibits for certain registration statements](230.483.md) · 704 words
+- [17 C.F.R. § 230.484. Undertaking required in certain registration statements](230.484.md) · 355 words
+- [17 C.F.R. § 230.485. Effective date of post-effective amendments filed by certain registered investment companies or issuers offering registered non-variable annuities](230.485.md) · 1,798 words
+- [17 C.F.R. § 230.486. Effective date of post-effective amendments and registration statements filed by certain closed-end management investment companies](230.486.md) · 1,585 words
+- [17 C.F.R. § 230.487. Effectiveness of registration statements filed by certain unit investment trusts](230.487.md) · 779 words
+- [17 C.F.R. § 230.488. Effective date of registration statements relating to securities to be issued in certain business combination transactions](230.488.md) · 430 words
+- [17 C.F.R. § 230.489. Filing of form by foreign banks and insurance companies and certain of their holding companies and finance subsidiaries](230.489.md) · 267 words
+- [17 C.F.R. § 230.490. Information to be furnished under paragraph (3) of Schedule B](230.490.md) · 96 words
+- [17 C.F.R. § 230.491. Information to be furnished under paragraph (6) of Schedule B](230.491.md) · 67 words
+- [17 C.F.R. § 230.492. Omissions from prospectuses](230.492.md) · 129 words
+- [17 C.F.R. § 230.493. Additional Schedule B disclosure and filing requirements](230.493.md) · 156 words
+- [17 C.F.R. § 230.494. Newspaper prospectuses](230.494.md) · 759 words
+- [17 C.F.R. § 230.495. Preparation of registration statement](230.495.md) · 563 words
+- [17 C.F.R. § 230.496. Contents of prospectus and statement of additional information used after nine months](230.496.md) · 175 words
+- [17 C.F.R. § 230.497. Filing of investment company or registered non-variable annuity prospectuses—number of copies](230.497.md) · 1,188 words
+- [17 C.F.R. § 230.498. Summary Prospectuses for open-end management investment companies](230.498.md) · 2,704 words
+- [17 C.F.R. § 230.498A. Summary prospectuses for separate accounts offering variable annuity and variable life insurance contracts and for offering registered non-variable annuity contracts](230.498A.md) · 5,200 words
+- [17 C.F.R. § 230.500. Use of Regulation D](230.500.md) · 570 words
+- [17 C.F.R. § 230.501. Definitions and terms used in Regulation D](230.501.md) · 2,738 words
+- [17 C.F.R. § 230.502. General conditions to be met](230.502.md) · 1,844 words
+- [17 C.F.R. § 230.503. Filing of notice of sales](230.503.md) · 635 words
+- [17 C.F.R. § 230.504. Exemption for limited offerings and sales of securities not exceeding $10,000,000](230.504.md) · 570 words
+- [17 C.F.R. § 230.506. Exemption for limited offers and sales without regard to dollar amount of offering](230.506.md) · 2,320 words
+- [17 C.F.R. § 230.507. Disqualifying provision relating to exemptions under §§ 230.504 and 230.506](230.507.md) · 85 words
+- [17 C.F.R. § 230.508. Insignificant deviations from a term, condition or requirement of Regulation D](230.508.md) · 208 words
+- [17 C.F.R. § 230.601. Definitions of terms used in §§ 230.601 to 230.610a](230.601.md) · 121 words
+- [17 C.F.R. § 230.602. Securities exempted](230.602.md) · 887 words
+- [17 C.F.R. § 230.603. Amount of securities exempted](230.603.md) · 286 words
+- [17 C.F.R. § 230.604. Filing of notification on Form 1-E](230.604.md) · 303 words
+- [17 C.F.R. § 230.605. Filing and use of the offering circular](230.605.md) · 1,094 words
+- [17 C.F.R. § 230.606. Offering not in excess of $100,000](230.606.md) · 183 words
+- [17 C.F.R. § 230.607. Sales material to be filed](230.607.md) · 125 words
+- [17 C.F.R. § 230.608. Prohibition of certain statements](230.608.md) · 85 words
+- [17 C.F.R. § 230.609. Reports of sales hereunder](230.609.md) · 92 words
+- [17 C.F.R. § 230.610. Suspension of exemption](230.610.md) · 582 words
+- [17 C.F.R. § 230.610a. Schedule A: Contents of offering circular for small business investment companies; Schedule B: Contents of offering circular for business development companies](230.610a.md) · 3,406 words
+- [17 C.F.R. § 230.701. Exemption for offers and sales of securities pursuant to certain compensatory benefit plans and contracts relating to compensation](230.701.md) · 1,878 words
+- [17 C.F.R. § 230.800. Definitions for §§ 230.800, 230.801 and 230.802](230.800.md) · 1,248 words
+- [17 C.F.R. § 230.801. Exemption in connection with a rights offering](230.801.md) · 566 words
+- [17 C.F.R. § 230.802. Exemption for offerings in connection with an exchange offer or business combination for the securities of foreign private issuers](230.802.md) · 664 words
+- [17 C.F.R. § 230.901. General statement](230.901.md) · 56 words
+- [17 C.F.R. § 230.902. Definitions](230.902.md) · 3,308 words
+- [17 C.F.R. § 230.903. Offers or sales of securities by the issuer, a distributor, any of their respective affiliates, or any person acting on behalf of any of the foregoing; conditions relating to specific securities](230.903.md) · 1,691 words
+- [17 C.F.R. § 230.904. Offshore resales](230.904.md) · 414 words
+- [17 C.F.R. § 230.905. Resale limitations](230.905.md) · 121 words
+- [17 C.F.R. § 230.1001. Exemption for transactions exempt from qualification under § 25102(n) of the California Corporations Code](230.1001.md) · 308 words

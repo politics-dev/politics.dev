@@ -1,0 +1,304 @@
+# 27 C.F.R. Part 9. American Viticultural Areas
+
+[Title 27. Alcohol, Tobacco Products and Firearms](../README.md). Code id: `us/cfr/27`. 289 sections, 183,580 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 9. American Viticultural Areas
+
+- [27 C.F.R. § 9.0. Scope](9.0.md) · 29 words
+
+## Part 9. American Viticultural Areas, Subpart A. General Provisions
+
+- [27 C.F.R. § 9.1. Definitions](9.1.md) · 284 words
+- [27 C.F.R. § 9.2. Territorial extent](9.2.md) · 18 words
+- [27 C.F.R. § 9.3. Delegations of the Administrator](9.3.md) · 80 words
+
+## Part 9. American Viticultural Areas, Subpart B. AVA Petitions
+
+- [27 C.F.R. § 9.11. Submission of AVA petitions](9.11.md) · 272 words
+- [27 C.F.R. § 9.12. AVA petition requirements](9.12.md) · 1,322 words
+- [27 C.F.R. § 9.13. Initial processing of AVA petitions](9.13.md) · 188 words
+- [27 C.F.R. § 9.14. AVA rulemaking process](9.14.md) · 240 words
+
+## Part 9. American Viticultural Areas, Subpart C. Approved American Viticultural Areas
+
+- [27 C.F.R. § 9.21. General](9.21.md) · 23 words
+- [27 C.F.R. § 9.22. Augusta](9.22.md) · 187 words
+- [27 C.F.R. § 9.23. Napa Valley](9.23.md) · 172 words
+- [27 C.F.R. § 9.24. Chalone](9.24.md) · 172 words
+- [27 C.F.R. § 9.25. San Pasqual Valley](9.25.md) · 251 words
+- [27 C.F.R. § 9.26. Guenoc Valley](9.26.md) · 207 words
+- [27 C.F.R. § 9.27. Lime Kiln Valley](9.27.md) · 214 words
+- [27 C.F.R. § 9.28. Santa Maria Valley](9.28.md) · 408 words
+- [27 C.F.R. § 9.29. Sonoma Valley](9.29.md) · 355 words
+- [27 C.F.R. § 9.30. North Coast](9.30.md) · 669 words
+- [27 C.F.R. § 9.31. Santa Cruz Mountains](9.31.md) · 858 words
+- [27 C.F.R. § 9.32. Los Carneros](9.32.md) · 639 words
+- [27 C.F.R. § 9.33. Fennville](9.33.md) · 198 words
+- [27 C.F.R. § 9.34. Finger Lakes](9.34.md) · 378 words
+- [27 C.F.R. § 9.35. Edna Valley](9.35.md) · 320 words
+- [27 C.F.R. § 9.36. McDowell Valley](9.36.md) · 440 words
+- [27 C.F.R. § 9.37. California Shenandoah Valley](9.37.md) · 394 words
+- [27 C.F.R. § 9.38. Cienega Valley](9.38.md) · 539 words
+- [27 C.F.R. § 9.39. Paicines](9.39.md) · 532 words
+- [27 C.F.R. § 9.40. Leelanau Peninsula](9.40.md) · 86 words
+- [27 C.F.R. § 9.41. Lancaster Valley](9.41.md) · 850 words
+- [27 C.F.R. § 9.42. Cole Ranch](9.42.md) · 149 words
+- [27 C.F.R. § 9.43. Rocky Knob](9.43.md) · 299 words
+- [27 C.F.R. § 9.44. Solano County Green Valley](9.44.md) · 245 words
+- [27 C.F.R. § 9.45. Suisun Valley](9.45.md) · 230 words
+- [27 C.F.R. § 9.46. Livermore Valley](9.46.md) · 939 words
+- [27 C.F.R. § 9.47. Hudson River Region](9.47.md) · 399 words
+- [27 C.F.R. § 9.48. Monticello](9.48.md) · 374 words
+- [27 C.F.R. § 9.49. Central Delaware Valley](9.49.md) · 848 words
+- [27 C.F.R. § 9.50. Temecula Valley](9.50.md) · 820 words
+- [27 C.F.R. § 9.51. Isle St. George](9.51.md) · 94 words
+- [27 C.F.R. § 9.52. Chalk Hill](9.52.md) · 1,076 words
+- [27 C.F.R. § 9.53. Alexander Valley](9.53.md) · 1,490 words
+- [27 C.F.R. § 9.54. Santa Ynez Valley](9.54.md) · 697 words
+- [27 C.F.R. § 9.55. Bell Mountain](9.55.md) · 334 words
+- [27 C.F.R. § 9.56. San Lucas](9.56.md) · 870 words
+- [27 C.F.R. § 9.57. Green Valley of Russian River Valley](9.57.md) · 604 words
+- [27 C.F.R. § 9.58. Carmel Valley](9.58.md) · 435 words
+- [27 C.F.R. § 9.59. Arroyo Seco](9.59.md) · 790 words
+- [27 C.F.R. § 9.60. Shenandoah Valley](9.60.md) · 496 words
+- [27 C.F.R. § 9.61. El Dorado](9.61.md) · 683 words
+- [27 C.F.R. § 9.62. Loramie Creek](9.62.md) · 201 words
+- [27 C.F.R. § 9.63. Linganore](9.63.md) · 450 words
+- [27 C.F.R. § 9.64. Dry Creek Valley](9.64.md) · 942 words
+- [27 C.F.R. § 9.65. North Fork of Roanoke](9.65.md) · 339 words
+- [27 C.F.R. § 9.66. Russian River Valley](9.66.md) · 1,299 words
+- [27 C.F.R. § 9.67. Catoctin](9.67.md) · 585 words
+- [27 C.F.R. § 9.68. Merritt Island](9.68.md) · 172 words
+- [27 C.F.R. § 9.69. Yakima Valley](9.69.md) · 480 words
+- [27 C.F.R. § 9.70. Northern Sonoma](9.70.md) · 1,508 words
+- [27 C.F.R. § 9.71. Hermann](9.71.md) · 246 words
+- [27 C.F.R. § 9.72. Southeastern New England](9.72.md) · 418 words
+- [27 C.F.R. § 9.73. Martha's Vineyard](9.73.md) · 97 words
+- [27 C.F.R. § 9.74. Columbia Valley](9.74.md) · 1,578 words
+- [27 C.F.R. § 9.75. Central Coast](9.75.md) · 2,206 words
+- [27 C.F.R. § 9.76. Knights Valley](9.76.md) · 441 words
+- [27 C.F.R. § 9.77. Altus](9.77.md) · 228 words
+- [27 C.F.R. § 9.78. Ohio River Valley](9.78.md) · 897 words
+- [27 C.F.R. § 9.79. Lake Michigan Shore](9.79.md) · 236 words
+- [27 C.F.R. § 9.80. York Mountain](9.80.md) · 186 words
+- [27 C.F.R. § 9.81. Fiddletown](9.81.md) · 284 words
+- [27 C.F.R. § 9.82. Potter Valley](9.82.md) · 190 words
+- [27 C.F.R. § 9.83. Lake Erie](9.83.md) · 471 words
+- [27 C.F.R. § 9.84. Paso Robles](9.84.md) · 365 words
+- [27 C.F.R. § 9.85. Willow Creek](9.85.md) · 224 words
+- [27 C.F.R. § 9.86. Anderson Valley](9.86.md) · 339 words
+- [27 C.F.R. § 9.87. Grand River Valley](9.87.md) · 153 words
+- [27 C.F.R. § 9.88. Pacheco Pass](9.88.md) · 235 words
+- [27 C.F.R. § 9.89. Umpqua Valley](9.89.md) · 641 words
+- [27 C.F.R. § 9.90. Willamette Valley](9.90.md) · 999 words
+- [27 C.F.R. § 9.91. Walla Walla Valley](9.91.md) · 371 words
+- [27 C.F.R. § 9.92. Madera](9.92.md) · 387 words
+- [27 C.F.R. § 9.93. Mendocino](9.93.md) · 961 words
+- [27 C.F.R. § 9.94. Howell Mountain](9.94.md) · 206 words
+- [27 C.F.R. § 9.95. Clarksburg](9.95.md) · 416 words
+- [27 C.F.R. § 9.96. Mississippi Delta](9.96.md) · 400 words
+- [27 C.F.R. § 9.97. Sonoita](9.97.md) · 217 words
+- [27 C.F.R. § 9.98. Monterey](9.98.md) · 2,944 words
+- [27 C.F.R. § 9.99. Clear Lake](9.99.md) · 716 words
+- [27 C.F.R. § 9.100. Mesilla Valley](9.100.md) · 742 words
+- [27 C.F.R. § 9.101. The Hamptons, Long Island](9.101.md) · 313 words
+- [27 C.F.R. § 9.102. Sonoma Mountain](9.102.md) · 285 words
+- [27 C.F.R. § 9.103. Mimbres Valley](9.103.md) · 1,836 words
+- [27 C.F.R. § 9.104. South Coast](9.104.md) · 439 words
+- [27 C.F.R. § 9.105. Cumberland Valley](9.105.md) · 1,270 words
+- [27 C.F.R. § 9.106. North Yuba](9.106.md) · 865 words
+- [27 C.F.R. § 9.107. Lodi](9.107.md) · 881 words
+- [27 C.F.R. § 9.108. Ozark Mountain](9.108.md) · 681 words
+- [27 C.F.R. § 9.109. Northern Neck George Washington Birthplace](9.109.md) · 259 words
+- [27 C.F.R. § 9.110. San Benito](9.110.md) · 668 words
+- [27 C.F.R. § 9.111. Kanawha River Valley](9.111.md) · 544 words
+- [27 C.F.R. § 9.112. Arkansas Mountain](9.112.md) · 370 words
+- [27 C.F.R. § 9.113. North Fork of Long Island](9.113.md) · 398 words
+- [27 C.F.R. § 9.114. Old Mission Peninsula](9.114.md) · 318 words
+- [27 C.F.R. § 9.115. Ozark Highlands](9.115.md) · 583 words
+- [27 C.F.R. § 9.116. Sonoma Coast](9.116.md) · 886 words
+- [27 C.F.R. § 9.117. Stags Leap District](9.117.md) · 287 words
+- [27 C.F.R. § 9.118. Ben Lomond Mountain](9.118.md) · 599 words
+- [27 C.F.R. § 9.119. Middle Rio Grande Valley](9.119.md) · 1,614 words
+- [27 C.F.R. § 9.120. Sierra Foothills](9.120.md) · 890 words
+- [27 C.F.R. § 9.121. Warren Hills](9.121.md) · 305 words
+- [27 C.F.R. § 9.122. Western Connecticut Highlands](9.122.md) · 271 words
+- [27 C.F.R. § 9.123. Mt. Veeder](9.123.md) · 416 words
+- [27 C.F.R. § 9.124. Wild Horse Valley](9.124.md) · 378 words
+- [27 C.F.R. § 9.125. Fredericksburg in the Texas Hill Country](9.125.md) · 667 words
+- [27 C.F.R. § 9.126. Santa Clara Valley](9.126.md) · 1,081 words
+- [27 C.F.R. § 9.127. Cayuga Lake](9.127.md) · 368 words
+- [27 C.F.R. § 9.128. Seneca Lake](9.128.md) · 866 words
+- [27 C.F.R. § 9.129. Arroyo Grande Valley](9.129.md) · 1,265 words
+- [27 C.F.R. § 9.130. San Ysidro District](9.130.md) · 449 words
+- [27 C.F.R. § 9.131. Mt. Harlan](9.131.md) · 425 words
+- [27 C.F.R. § 9.132. Rogue Valley](9.132.md) · 701 words
+- [27 C.F.R. § 9.133. Rutherford](9.133.md) · 631 words
+- [27 C.F.R. § 9.134. Oakville](9.134.md) · 800 words
+- [27 C.F.R. § 9.135. Virginia's Eastern Shore](9.135.md) · 237 words
+- [27 C.F.R. § 9.136. Texas Hill Country](9.136.md) · 472 words
+- [27 C.F.R. § 9.137. Grand Valley](9.137.md) · 740 words
+- [27 C.F.R. § 9.138. Benmore Valley](9.138.md) · 492 words
+- [27 C.F.R. § 9.139. Santa Lucia Highlands](9.139.md) · 917 words
+- [27 C.F.R. § 9.140. Atlas Peak](9.140.md) · 500 words
+- [27 C.F.R. § 9.141. Escondido Valley](9.141.md) · 240 words
+- [27 C.F.R. § 9.142. Bennett Valley](9.142.md) · 516 words
+- [27 C.F.R. § 9.143. Spring Mountain District](9.143.md) · 355 words
+- [27 C.F.R. § 9.144. Texas High Plains](9.144.md) · 350 words
+- [27 C.F.R. § 9.145. Dunnigan Hills](9.145.md) · 570 words
+- [27 C.F.R. § 9.146. Lake Wisconsin](9.146.md) · 396 words
+- [27 C.F.R. § 9.147. Hames Valley](9.147.md) · 363 words
+- [27 C.F.R. § 9.148. Seiad Valley](9.148.md) · 424 words
+- [27 C.F.R. § 9.149. St. Helena](9.149.md) · 743 words
+- [27 C.F.R. § 9.150. Cucamonga Valley](9.150.md) · 590 words
+- [27 C.F.R. § 9.151. Puget Sound](9.151.md) · 1,069 words
+- [27 C.F.R. § 9.152. Malibu-Newton Canyon](9.152.md) · 299 words
+- [27 C.F.R. § 9.153. Redwood Valley](9.153.md) · 543 words
+- [27 C.F.R. § 9.154. Chiles Valley](9.154.md) · 618 words
+- [27 C.F.R. § 9.155. Texas Davis Mountains](9.155.md) · 489 words
+- [27 C.F.R. § 9.156. Diablo Grande](9.156.md) · 265 words
+- [27 C.F.R. § 9.157. San Francisco Bay](9.157.md) · 2,477 words
+- [27 C.F.R. § 9.158. Mendocino Ridge](9.158.md) · 489 words
+- [27 C.F.R. § 9.159. Yorkville Highlands](9.159.md) · 357 words
+- [27 C.F.R. § 9.160. Yountville](9.160.md) · 856 words
+- [27 C.F.R. § 9.161. Oak Knoll District of Napa Valley](9.161.md) · 526 words
+- [27 C.F.R. § 9.162. Sta. Rita Hills](9.162.md) · 829 words
+- [27 C.F.R. § 9.163. Salado Creek](9.163.md) · 471 words
+- [27 C.F.R. § 9.164. River Junction](9.164.md) · 264 words
+- [27 C.F.R. § 9.165. Applegate Valley](9.165.md) · 387 words
+- [27 C.F.R. § 9.166. Diamond Mountain District](9.166.md) · 288 words
+- [27 C.F.R. § 9.167. Red Mountain](9.167.md) · 381 words
+- [27 C.F.R. § 9.168. Fair Play](9.168.md) · 541 words
+- [27 C.F.R. § 9.169. Red Hills Lake County](9.169.md) · 1,312 words
+- [27 C.F.R. § 9.170. Long Island](9.170.md) · 109 words
+- [27 C.F.R. § 9.171. San Bernabe](9.171.md) · 730 words
+- [27 C.F.R. § 9.172. West Elks](9.172.md) · 1,130 words
+- [27 C.F.R. § 9.173. Rockpile](9.173.md) · 579 words
+- [27 C.F.R. § 9.174. Yadkin Valley](9.174.md) · 544 words
+- [27 C.F.R. § 9.175. Dos Rios](9.175.md) · 673 words
+- [27 C.F.R. § 9.176. Capay Valley](9.176.md) · 312 words
+- [27 C.F.R. § 9.177. Alexandria Lakes](9.177.md) · 440 words
+- [27 C.F.R. § 9.178. Columbia Gorge](9.178.md) · 1,152 words
+- [27 C.F.R. § 9.179. Southern Oregon](9.179.md) · 1,330 words
+- [27 C.F.R. § 9.180. Dundee Hills](9.180.md) · 261 words
+- [27 C.F.R. § 9.181. McMinnville](9.181.md) · 716 words
+- [27 C.F.R. § 9.182. Ribbon Ridge](9.182.md) · 224 words
+- [27 C.F.R. § 9.183. Yamhill-Carlton](9.183.md) · 1,028 words
+- [27 C.F.R. § 9.184. Trinity Lakes](9.184.md) · 1,675 words
+- [27 C.F.R. § 9.185. Texoma](9.185.md) · 451 words
+- [27 C.F.R. § 9.186. Niagara Escarpment](9.186.md) · 745 words
+- [27 C.F.R. § 9.187. Covelo](9.187.md) · 753 words
+- [27 C.F.R. § 9.188. Horse Heaven Hills](9.188.md) · 1,404 words
+- [27 C.F.R. § 9.189. High Valley](9.189.md) · 479 words
+- [27 C.F.R. § 9.190. Red Hill Douglas County, Oregon](9.190.md) · 414 words
+- [27 C.F.R. § 9.191. Ramona Valley](9.191.md) · 301 words
+- [27 C.F.R. § 9.192. Wahluke Slope](9.192.md) · 378 words
+- [27 C.F.R. § 9.193. Rattlesnake Hills](9.193.md) · 455 words
+- [27 C.F.R. § 9.194. San Antonio Valley](9.194.md) · 644 words
+- [27 C.F.R. § 9.195. Alta Mesa](9.195.md) · 750 words
+- [27 C.F.R. § 9.196. Borden Ranch](9.196.md) · 430 words
+- [27 C.F.R. § 9.197. Clements Hills](9.197.md) · 322 words
+- [27 C.F.R. § 9.198. Cosumnes River](9.198.md) · 407 words
+- [27 C.F.R. § 9.199. Jahant](9.199.md) · 340 words
+- [27 C.F.R. § 9.200. Mokelumne River](9.200.md) · 359 words
+- [27 C.F.R. § 9.201. Sloughhouse](9.201.md) · 570 words
+- [27 C.F.R. § 9.202. Eola-Amity Hills](9.202.md) · 605 words
+- [27 C.F.R. § 9.203. Saddle Rock-Malibu](9.203.md) · 614 words
+- [27 C.F.R. § 9.204. Tracy Hills](9.204.md) · 659 words
+- [27 C.F.R. § 9.205. Chehalem Mountains](9.205.md) · 1,641 words
+- [27 C.F.R. § 9.206. Shawnee Hills](9.206.md) · 697 words
+- [27 C.F.R. § 9.207. Outer Coastal Plain](9.207.md) · 725 words
+- [27 C.F.R. § 9.208. Snake River Valley](9.208.md) · 1,472 words
+- [27 C.F.R. § 9.209. Calistoga](9.209.md) · 651 words
+- [27 C.F.R. § 9.210. Lehigh Valley](9.210.md) · 746 words
+- [27 C.F.R. § 9.211. Swan Creek](9.211.md) · 265 words
+- [27 C.F.R. § 9.212. Leona Valley](9.212.md) · 845 words
+- [27 C.F.R. § 9.213. Snipes Mountain](9.213.md) · 349 words
+- [27 C.F.R. § 9.214. Haw River Valley](9.214.md) · 653 words
+- [27 C.F.R. § 9.215. Lake Chelan](9.215.md) · 729 words
+- [27 C.F.R. § 9.216. Upper Mississippi River Valley](9.216.md) · 654 words
+- [27 C.F.R. § 9.217. Happy Canyon of Santa Barbara](9.217.md) · 562 words
+- [27 C.F.R. § 9.218. Sierra Pelona Valley](9.218.md) · 945 words
+- [27 C.F.R. § 9.219. Antelope Valley of the California High Desert](9.219.md) · 971 words
+- [27 C.F.R. § 9.220. Pine Mountain-Cloverdale Peak](9.220.md) · 370 words
+- [27 C.F.R. § 9.221. Fort Ross-Seaview](9.221.md) · 763 words
+- [27 C.F.R. § 9.222. Naches Heights](9.222.md) · 672 words
+- [27 C.F.R. § 9.223. Coombsville](9.223.md) · 496 words
+- [27 C.F.R. § 9.224. Wisconsin Ledge](9.224.md) · 594 words
+- [27 C.F.R. § 9.225. Middleburg Virginia](9.225.md) · 1,500 words
+- [27 C.F.R. § 9.226. Inwood Valley](9.226.md) · 650 words
+- [27 C.F.R. § 9.227. Ancient Lakes of Columbia Valley](9.227.md) · 551 words
+- [27 C.F.R. § 9.228. Indiana Uplands](9.228.md) · 945 words
+- [27 C.F.R. § 9.229. Elkton Oregon](9.229.md) · 569 words
+- [27 C.F.R. § 9.230. Ballard Canyon](9.230.md) · 570 words
+- [27 C.F.R. § 9.231. Moon Mountain District Sonoma County](9.231.md) · 447 words
+- [27 C.F.R. § 9.232. Big Valley District-Lake County](9.232.md) · 801 words
+- [27 C.F.R. § 9.233. Kelsey Bench-Lake County](9.233.md) · 1,140 words
+- [27 C.F.R. § 9.234. Upper Hiwassee Highlands](9.234.md) · 1,155 words
+- [27 C.F.R. § 9.235. Malibu Coast](9.235.md) · 1,435 words
+- [27 C.F.R. § 9.236. Manton Valley](9.236.md) · 583 words
+- [27 C.F.R. § 9.237. Eagle Peak Mendocino County](9.237.md) · 917 words
+- [27 C.F.R. § 9.238. Adelaida District](9.238.md) · 684 words
+- [27 C.F.R. § 9.239. Creston District](9.239.md) · 899 words
+- [27 C.F.R. § 9.240. El Pomar District](9.240.md) · 865 words
+- [27 C.F.R. § 9.241. Paso Robles Estrella District](9.241.md) · 833 words
+- [27 C.F.R. § 9.242. Paso Robles Geneseo District](9.242.md) · 791 words
+- [27 C.F.R. § 9.243. Paso Robles Highlands District](9.243.md) · 749 words
+- [27 C.F.R. § 9.244. Paso Robles Willow Creek District](9.244.md) · 1,015 words
+- [27 C.F.R. § 9.245. San Juan Creek](9.245.md) · 947 words
+- [27 C.F.R. § 9.246. San Miguel District](9.246.md) · 430 words
+- [27 C.F.R. § 9.247. Santa Margarita Ranch](9.247.md) · 682 words
+- [27 C.F.R. § 9.248. Templeton Gap District](9.248.md) · 1,244 words
+- [27 C.F.R. § 9.249. The Rocks District of Milton-Freewater](9.249.md) · 506 words
+- [27 C.F.R. § 9.250. Fountaingrove District](9.250.md) · 513 words
+- [27 C.F.R. § 9.251. Squaw Valley-Miramonte](9.251.md) · 504 words
+- [27 C.F.R. § 9.252. Eagle Foothills](9.252.md) · 721 words
+- [27 C.F.R. § 9.253. Los Olivos District](9.253.md) · 585 words
+- [27 C.F.R. § 9.254. Lamorinda](9.254.md) · 658 words
+- [27 C.F.R. § 9.255. Loess Hills District](9.255.md) · 1,630 words
+- [27 C.F.R. § 9.256. Lewis-Clark Valley](9.256.md) · 866 words
+- [27 C.F.R. § 9.257. Tip of the Mitt](9.257.md) · 433 words
+- [27 C.F.R. § 9.258. Champlain Valley of New York](9.258.md) · 847 words
+- [27 C.F.R. § 9.259. Willcox](9.259.md) · 995 words
+- [27 C.F.R. § 9.260. Appalachian High Country](9.260.md) · 1,579 words
+- [27 C.F.R. § 9.261. Petaluma Gap](9.261.md) · 1,421 words
+- [27 C.F.R. § 9.262. Cape May Peninsula](9.262.md) · 841 words
+- [27 C.F.R. § 9.263. Dahlonega Plateau](9.263.md) · 660 words
+- [27 C.F.R. § 9.264. Upper Hudson](9.264.md) · 546 words
+- [27 C.F.R. § 9.265. Van Duzer Corridor](9.265.md) · 393 words
+- [27 C.F.R. § 9.266. Crest of the Blue Ridge Henderson County](9.266.md) · 874 words
+- [27 C.F.R. § 9.267. Eastern Connecticut Highlands](9.267.md) · 697 words
+- [27 C.F.R. § 9.268. Tualatin Hills](9.268.md) · 659 words
+- [27 C.F.R. § 9.269. Laurelwood District](9.269.md) · 1,133 words
+- [27 C.F.R. § 9.270. Alisos Canyon](9.270.md) · 388 words
+- [27 C.F.R. § 9.271. Royal Slope](9.271.md) · 638 words
+- [27 C.F.R. § 9.272. Candy Mountain](9.272.md) · 308 words
+- [27 C.F.R. § 9.273. Tehachapi Mountains](9.273.md) · 950 words
+- [27 C.F.R. § 9.274. Palos Verdes Peninsula](9.274.md) · 271 words
+- [27 C.F.R. § 9.275. White Bluffs](9.275.md) · 669 words
+- [27 C.F.R. § 9.276. The Burn of Columbia Valley](9.276.md) · 309 words
+- [27 C.F.R. § 9.277. Goose Gap](9.277.md) · 441 words
+- [27 C.F.R. § 9.278. Ulupalakua AVA](9.278.md) · 267 words
+- [27 C.F.R. § 9.279. Virginia Peninsula AVA](9.279.md) · 467 words
+- [27 C.F.R. § 9.280. Verde Valley AVA](9.280.md) · 877 words
+- [27 C.F.R. § 9.281. Lower Long Tom](9.281.md) · 596 words
+- [27 C.F.R. § 9.282. San Luis Obispo Coast](9.282.md) · 1,814 words
+- [27 C.F.R. § 9.283. West Sonoma Coast](9.283.md) · 1,496 words
+- [27 C.F.R. § 9.284. Mount Pisgah, Polk County, Oregon](9.284.md) · 477 words
+- [27 C.F.R. § 9.285. Paulsell Valley AVA](9.285.md) · 592 words
+- [27 C.F.R. § 9.286. Upper Lake Valley](9.286.md) · 639 words
+- [27 C.F.R. § 9.287. Rocky Reach](9.287.md) · 553 words
+- [27 C.F.R. § 9.288. Gabilan Mountains](9.288.md) · 771 words
+- [27 C.F.R. § 9.289. Long Valley-Lake County](9.289.md) · 832 words
+- [27 C.F.R. § 9.290. Winters Highlands](9.290.md) · 379 words
+- [27 C.F.R. § 9.291. Contra Costa](9.291.md) · 904 words
+- [27 C.F.R. § 9.292. Comptche](9.292.md) · 418 words
+- [27 C.F.R. § 9.293. Yucaipa Valley AVA](9.293.md) · 915 words
+- [27 C.F.R. § 9.294. Upper Cumberland](9.294.md) · 848 words
+- [27 C.F.R. § 9.295. San Luis Rey AVA](9.295.md) · 816 words
+- [27 C.F.R. § 9.296. Crystal Springs of Napa Valley](9.296.md) · 360 words
+- [27 C.F.R. § 9.297. Beverly, Washington](9.297.md) · 417 words
+- [27 C.F.R. § 9.298. Tryon Foothills](9.298.md) · 354 words
+- [27 C.F.R. § 9.299. Nashoba Valley](9.299.md) · 363 words
+- [27 C.F.R. § 9.300. Nine Lakes of East Tennessee AVA](9.300.md) · 1,000 words
+- [27 C.F.R. § 9.301. Columbia Hills](9.301.md) · 263 words

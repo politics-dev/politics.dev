@@ -1,0 +1,65 @@
+# 43 U.S.C. Chapter 31. Department of the Interior
+
+[Title 43. Public Lands](../README.md). Code id: `us/usc/43`. 59 sections in force, 7,682 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 31. Department of the Interior
+
+- [43 U.S.C. § 1451. Establishment](1451.md) · 32 words
+- [43 U.S.C. § 1452. Deputy Secretary of the Interior; appointment](1452.md) · 29 words
+- [43 U.S.C. § 1453. Assistant Secretaries of the Interior](1453.md) · 41 words
+- [43 U.S.C. § 1453a. Additional Assistant Secretary of the Interior; appointment; duties; compensation](1453a.md) · 78 words
+- [43 U.S.C. § 1454. Duties of Assistant Secretary and assistant to Secretary](1454.md) · 51 words
+- [43 U.S.C. § 1455. Solicitor; appointment; duties](1455.md) · 47 words
+- [43 U.S.C. § 1456. Chief clerk](1456.md) · 66 words
+- [43 U.S.C. § 1457. Duties of Secretary](1457.md) · 75 words
+- [43 U.S.C. § 1457a. Authorization of appropriations for particular programs](1457a.md) · 539 words
+- [43 U.S.C. § 1457b. Use of cooperative agreements](1457b.md) · 89 words
+- [43 U.S.C. § 1457c. Power of Secretary or designated officer](1457c.md) · 40 words
+- [43 U.S.C. § 1458. Secretary to exercise certain powers over Territories](1458.md) · 44 words
+- [43 U.S.C. § 1459. Expenditures of department](1459.md) · 45 words
+- [43 U.S.C. § 1460. Copies of records, documents, etc.; charges; disposition of receipts](1460.md) · 195 words
+- [43 U.S.C. § 1461. Rules and regulations governing inspection and copying](1461.md) · 91 words
+- [43 U.S.C. § 1462. Attestation of copies by official seal](1462.md) · 29 words
+- [43 U.S.C. § 1463. Disposition of receipts](1463.md) · 24 words
+- [43 U.S.C. § 1464. Agents or attorneys representing claimants before department](1464.md) · 152 words
+- [43 U.S.C. § 1465. Annual reports of department and its bureaus](1465.md) · 31 words
+- [43 U.S.C. § 1466. Administration of oaths, affirmations, etc., by employees of Division of Investigations; force and effect](1466.md) · 116 words
+- [43 U.S.C. § 1467. Working capital fund; establishment; uses; reimbursement](1467.md) · 144 words
+- [43 U.S.C. § 1467a. Working capital fund; credit card refunds or rebates](1467a.md) · 76 words
+- [43 U.S.C. § 1468. Working capital fund; availability for uniforms or allowances therefor](1468.md) · 33 words
+- [43 U.S.C. § 1469. Employment and compensation of personnel to perform work occasioned by emergencies](1469.md) · 55 words
+- [43 U.S.C. § 1470. Appropriations; availability for certain administrative expenses](1470.md) · 32 words
+- [43 U.S.C. § 1471. Appropriations; availability for payment of property damages](1471.md) · 45 words
+- [43 U.S.C. § 1471a. Availability of appropriations for emergency repair or replacement of damaged or destroyed facilities and equipment](1471a.md) · 101 words
+- [43 U.S.C. § 1471b. Availability of appropriations for suppression and emergency prevention of forest and range fires](1471b.md) · 77 words
+- [43 U.S.C. § 1471c. Availability of appropriations for operation of warehouses, garages, shops, and similar facilities](1471c.md) · 101 words
+- [43 U.S.C. § 1471c–1. Availability of appropriations for operation of warehouses, garages, shops, and similar facilities](1471c-1.md) · 90 words
+- [43 U.S.C. § 1471d. Availability of appropriations for transportation, reprint, telephone, and library membership expenses](1471d.md) · 98 words
+- [43 U.S.C. § 1471e. Reimbursement of employee license costs and certification fees](1471e.md) · 62 words
+- [43 U.S.C. § 1471f. Availability of appropriations for incremental funding of research work orders for cooperative agreements](1471f.md) · 95 words
+- [43 U.S.C. § 1471g. Availability of appropriations to support Memorial Day and Fourth of July ceremonies and activities in National Capital Region](1471g.md) · 44 words
+- [43 U.S.C. § 1471h. Availability of appropriations for uniforms or allowances](1471h.md) · 37 words
+- [43 U.S.C. § 1471i. Availability of appropriations for services or rentals](1471i.md) · 45 words
+- [43 U.S.C. § 1472. Bureau of Reclamation working capital fund](1472.md) · 392 words
+- [43 U.S.C. § 1473. Acceptance of contributions from private and public sources by Mineral Management Service](1473.md) · 84 words
+- [43 U.S.C. § 1473a. Acceptance of contributions by Secretary; cooperation with prosecution of projects](1473a.md) · 51 words
+- [43 U.S.C. § 1473b. Awards for contributions to Department of the Interior programs](1473b.md) · 50 words
+- [43 U.S.C. § 1473c. Payment of costs incidental to services contributed by volunteers](1473c.md) · 45 words
+- [43 U.S.C. § 1473d. Insurance costs covering vehicles, aircraft, and boats operated by Department of the Interior in Canada and Mexico](1473d.md) · 41 words
+- [43 U.S.C. § 1473e. Acceptance of donations and bequests for Natural Resources Library](1473e.md) · 46 words
+- [43 U.S.C. § 1474. Availability of receipts from administrative fees for program operations in Mining Law Administration](1474.md) · 61 words
+- [43 U.S.C. § 1474a. Emergency Department of the Interior Firefighting Fund; amounts considered “emergency requirements”](1474a.md) · 66 words
+- [43 U.S.C. § 1474b. Natural Resource Damage Assessment and Restoration Fund; availability of assessments](1474b.md) · 43 words
+- [43 U.S.C. § 1474b–1. Transfer of funds from Natural Resource Damage Assessment and Restoration Fund](1474b-1.md) · 176 words
+- [43 U.S.C. § 1474c. North American Wetlands Conservation Fund; availability of fines or forfeitures](1474c.md) · 36 words
+- [43 U.S.C. § 1474d. Environmental Improvement and Restoration Fund](1474d.md) · 1,201 words
+- [43 U.S.C. § 1474e. Sums received by the Bureau of Land Management for the sale of seeds](1474e.md) · 53 words
+- [43 U.S.C. § 1474f. Sums received by the Bureau of Land Management from vendors under enterprise information technology-procurements](1474f.md) · 67 words
+- [43 U.S.C. § 1474g. Department of the Interior Nonrecurring Expenses Fund](1474g.md) · 202 words
+- [43 U.S.C. § 1475. Bureau of Reclamation acceptance of services of volunteers](1475.md) · 109 words
+- [43 U.S.C. § 1475a. Participation of non-Federal entities in contract negotiations and source selection proceedings](1475a.md) · 75 words
+- [43 U.S.C. § 1475b. Volunteer authority](1475b.md) · 431 words
+- [43 U.S.C. § 1476. Elimination of oaths for written statements; discretion of Secretary of the Interior](1476.md) · 43 words
+- [43 U.S.C. § 1476a. Unsworn written statements subject to penalties of presenting false claims](1476a.md) · 26 words
+- [43 U.S.C. § 1477. Snow water supply forecasting](1477.md) · 692 words
+- [43 U.S.C. § 1478. Appraisal and valuation services for real property](1478.md) · 743 words

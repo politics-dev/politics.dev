@@ -1,0 +1,105 @@
+# 7 C.F.R. Part 1221. Sorghum Promotion, Research, and Information Order
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 96 sections, 12,246 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 1221. Sorghum Promotion, Research, and Information Order, Subpart A. Sorghum Promotion, Research, and Information Order
+
+- [7 C.F.R. § 1221.1. Act](1221.1.md) · 18 words
+- [7 C.F.R. § 1221.2. Board](1221.2.md) · 31 words
+- [7 C.F.R. § 1221.3. Calendar year](1221.3.md) · 12 words
+- [7 C.F.R. § 1221.4. Certified organization](1221.4.md) · 26 words
+- [7 C.F.R. § 1221.5. Conflict of interest](1221.5.md) · 45 words
+- [7 C.F.R. § 1221.6. Crop year](1221.6.md) · 28 words
+- [7 C.F.R. § 1221.7. Customs](1221.7.md) · 15 words
+- [7 C.F.R. § 1221.8. Department](1221.8.md) · 37 words
+- [7 C.F.R. § 1221.9. First handler](1221.9.md) · 117 words
+- [7 C.F.R. § 1221.10. Fiscal period](1221.10.md) · 28 words
+- [7 C.F.R. § 1221.11. Handle](1221.11.md) · 42 words
+- [7 C.F.R. § 1221.12. Harvest](1221.12.md) · 18 words
+- [7 C.F.R. § 1221.13. Importer](1221.13.md) · 76 words
+- [7 C.F.R. § 1221.14. Information](1221.14.md) · 111 words
+- [7 C.F.R. § 1221.15. Market](1221.15.md) · 24 words
+- [7 C.F.R. § 1221.16. Net market price](1221.16.md) · 26 words
+- [7 C.F.R. § 1221.17. Net market value](1221.17.md) · 100 words
+- [7 C.F.R. § 1221.18. Order](1221.18.md) · 32 words
+- [7 C.F.R. § 1221.19. Part and subpart](1221.19.md) · 33 words
+- [7 C.F.R. § 1221.20. Person](1221.20.md) · 16 words
+- [7 C.F.R. § 1221.21. Producer](1221.21.md) · 32 words
+- [7 C.F.R. § 1221.22. Production](1221.22.md) · 79 words
+- [7 C.F.R. § 1221.23. Promotion](1221.23.md) · 42 words
+- [7 C.F.R. § 1221.24. Qualified sorghum producer organization](1221.24.md) · 63 words
+- [7 C.F.R. § 1221.25. Referendum](1221.25.md) · 39 words
+- [7 C.F.R. § 1221.26. Research](1221.26.md) · 54 words
+- [7 C.F.R. § 1221.27. Secretary](1221.27.md) · 39 words
+- [7 C.F.R. § 1221.28. Sorghum](1221.28.md) · 54 words
+- [7 C.F.R. § 1221.29. State](1221.29.md) · 25 words
+- [7 C.F.R. § 1221.30. Suspend](1221.30.md) · 34 words
+- [7 C.F.R. § 1221.31. Terminate](1221.31.md) · 33 words
+- [7 C.F.R. § 1221.32. United States](1221.32.md) · 27 words
+- [7 C.F.R. § 1221.100. Establishment and representation](1221.100.md) · 352 words
+- [7 C.F.R. § 1221.101. Nominations](1221.101.md) · 309 words
+- [7 C.F.R. § 1221.102. Nominee's agreement to serve](1221.102.md) · 81 words
+- [7 C.F.R. § 1221.103. Appointment](1221.103.md) · 26 words
+- [7 C.F.R. § 1221.104. Term of office](1221.104.md) · 233 words
+- [7 C.F.R. § 1221.105. Vacancies](1221.105.md) · 83 words
+- [7 C.F.R. § 1221.106. Removal](1221.106.md) · 76 words
+- [7 C.F.R. § 1221.107. Certification of organizations](1221.107.md) · 323 words
+- [7 C.F.R. § 1221.108. Procedure](1221.108.md) · 343 words
+- [7 C.F.R. § 1221.109. Compensation and reimbursement](1221.109.md) · 34 words
+- [7 C.F.R. § 1221.110. Powers and duties](1221.110.md) · 739 words
+- [7 C.F.R. § 1221.111. Prohibited activities](1221.111.md) · 102 words
+- [7 C.F.R. § 1221.112. Budget and expenses](1221.112.md) · 725 words
+- [7 C.F.R. § 1221.113. Financial statements](1221.113.md) · 112 words
+- [7 C.F.R. § 1221.114. Operating reserve](1221.114.md) · 37 words
+- [7 C.F.R. § 1221.115. Investment of funds](1221.115.md) · 71 words
+- [7 C.F.R. § 1221.116. Assessments](1221.116.md) · 803 words
+- [7 C.F.R. § 1221.117. Exemptions](1221.117.md) · 791 words
+- [7 C.F.R. § 1221.121. Programs, plans, and projects](1221.121.md) · 254 words
+- [7 C.F.R. § 1221.122. Independent evaluation](1221.122.md) · 78 words
+- [7 C.F.R. § 1221.123. Patents, copyrights, inventions, trademarks, information, publications, and product formulations](1221.123.md) · 209 words
+- [7 C.F.R. § 1221.124. Reports](1221.124.md) · 253 words
+- [7 C.F.R. § 1221.125. Books and records](1221.125.md) · 186 words
+- [7 C.F.R. § 1221.126. Use of information](1221.126.md) · 72 words
+- [7 C.F.R. § 1221.127. Confidential treatment](1221.127.md) · 229 words
+- [7 C.F.R. § 1221.128. Qualification](1221.128.md) · 377 words
+- [7 C.F.R. § 1221.128 (the second section 1221.128). Qualification](1221.128-second.md) · 32 words
+- [7 C.F.R. § 1221.129. Right of the Secretary](1221.129.md) · 29 words
+- [7 C.F.R. § 1221.130. Referenda](1221.130.md) · 231 words
+- [7 C.F.R. § 1221.131. Suspension or termination](1221.131.md) · 187 words
+- [7 C.F.R. § 1221.132. Proceedings after termination](1221.132.md) · 276 words
+- [7 C.F.R. § 1221.133. Effect of termination or amendment](1221.133.md) · 85 words
+- [7 C.F.R. § 1221.134. Personal liability](1221.134.md) · 51 words
+- [7 C.F.R. § 1221.135. Separability](1221.135.md) · 43 words
+- [7 C.F.R. § 1221.136. Amendments](1221.136.md) · 29 words
+- [7 C.F.R. § 1221.137. Rules and regulations](1221.137.md) · 21 words
+- [7 C.F.R. § 1221.138. OMB control number](1221.138.md) · 36 words
+
+## Part 1221. Sorghum Promotion, Research, and Information Order, Subpart B. Procedures for the Conduct of Referenda
+
+- [7 C.F.R. § 1221.200. Terms defined](1221.200.md) · 28 words
+- [7 C.F.R. § 1221.201. Administrator, AMS](1221.201.md) · 35 words
+- [7 C.F.R. § 1221.202. Administrator, FSA](1221.202.md) · 35 words
+- [7 C.F.R. § 1221.203. Eligible person](1221.203.md) · 38 words
+- [7 C.F.R. § 1221.204. Farm Service Agency](1221.204.md) · 15 words
+- [7 C.F.R. § 1221.205. Farm Service Agency County Committee](1221.205.md) · 34 words
+- [7 C.F.R. § 1221.206. Farm Service Agency County Executive Director](1221.206.md) · 49 words
+- [7 C.F.R. § 1221.207. Farm Service Agency State Committee](1221.207.md) · 35 words
+- [7 C.F.R. § 1221.208. Farm Service Agency State Executive Director](1221.208.md) · 42 words
+- [7 C.F.R. § 1221.209. Public notice](1221.209.md) · 56 words
+- [7 C.F.R. § 1221.210. Representative period](1221.210.md) · 16 words
+- [7 C.F.R. § 1221.211. Voting period](1221.211.md) · 19 words
+- [7 C.F.R. § 1221.220. General](1221.220.md) · 61 words
+- [7 C.F.R. § 1221.221. Supervision of the process for conducting referenda](1221.221.md) · 23 words
+- [7 C.F.R. § 1221.222. Eligibility](1221.222.md) · 274 words
+- [7 C.F.R. § 1221.223. Time and place of the referendum](1221.223.md) · 199 words
+- [7 C.F.R. § 1221.224. Facilities](1221.224.md) · 76 words
+- [7 C.F.R. § 1221.225. Certification and referendum ballot form](1221.225.md) · 88 words
+- [7 C.F.R. § 1221.226. Certification and voting procedures](1221.226.md) · 637 words
+- [7 C.F.R. § 1221.227. Canvassing voting ballots](1221.227.md) · 568 words
+- [7 C.F.R. § 1221.228. Counting ballots](1221.228.md) · 94 words
+- [7 C.F.R. § 1221.229. FSA county office report](1221.229.md) · 164 words
+- [7 C.F.R. § 1221.230. FSA State office report](1221.230.md) · 83 words
+- [7 C.F.R. § 1221.231. Results of the referendum](1221.231.md) · 124 words
+- [7 C.F.R. § 1221.232. Disposition of records](1221.232.md) · 108 words
+- [7 C.F.R. § 1221.233. Instructions and forms](1221.233.md) · 19 words
+- [7 C.F.R. § 1221.234. Confidentiality](1221.234.md) · 52 words

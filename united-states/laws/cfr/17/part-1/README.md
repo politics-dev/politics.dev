@@ -1,0 +1,69 @@
+# 17 C.F.R. Part 1. General Regulations under the Commodity Exchange Act
+
+[Title 17. Commodity and Securities Exchanges](../README.md). Code id: `us/cfr/17`. 63 sections, 109,505 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 1. General Regulations under the Commodity Exchange Act
+
+- [17 C.F.R. § 1.2. Liability of principal for act of agent](1.2.md) · 55 words
+- [17 C.F.R. § 1.3. Definitions](1.3.md) · 20,200 words
+- [17 C.F.R. § 1.4. Electronic signatures, acknowledgments and verifications](1.4.md) · 242 words
+- [17 C.F.R. § 1.6. Anti-evasion](1.6.md) · 183 words
+- [17 C.F.R. § 1.7. Books and records requirements for security-based swap agreements](1.7.md) · 282 words
+- [17 C.F.R. § 1.8. Requests for interpretation of swaps, security-based swaps, and mixed swaps](1.8.md) · 789 words
+- [17 C.F.R. § 1.9. Regulation of mixed swaps](1.9.md) · 970 words
+- [17 C.F.R. § 1.10. Financial reports of futures commission merchants and introducing brokers](1.10.md) · 7,479 words
+- [17 C.F.R. § 1.11. Risk Management Program for futures commission merchants](1.11.md) · 2,393 words
+- [17 C.F.R. § 1.12. Maintenance of minimum financial requirements by futures commission merchants and introducing brokers](1.12.md) · 3,027 words
+- [17 C.F.R. § 1.14. Risk assessment recordkeeping requirements for futures commission merchants](1.14.md) · 2,282 words
+- [17 C.F.R. § 1.15. Risk assessment reporting requirements for futures commission merchants](1.15.md) · 2,253 words
+- [17 C.F.R. § 1.16. Qualifications and reports of accountants](1.16.md) · 3,570 words
+- [17 C.F.R. § 1.17. Minimum financial requirements for futures commission merchants and introducing brokers](1.17.md) · 16,610 words
+- [17 C.F.R. § 1.18. Records for and relating to financial reporting and monthly computation by futures commission merchants and introducing brokers](1.18.md) · 435 words
+- [17 C.F.R. § 1.19. Prohibited trading in certain “puts” and “calls”](1.19.md) · 106 words
+- [17 C.F.R. § 1.20. Futures customer funds to be segregated and separately accounted for](1.20.md) · 3,010 words
+- [17 C.F.R. § 1.21. Care of money and equities accruing to futures customers](1.21.md) · 163 words
+- [17 C.F.R. § 1.22. Use of futures customer funds restricted](1.22.md) · 843 words
+- [17 C.F.R. § 1.23. Interest of futures commission merchant in segregated futures customer funds; additions and withdrawals](1.23.md) · 1,682 words
+- [17 C.F.R. § 1.24. Segregated funds; exclusions therefrom](1.24.md) · 78 words
+- [17 C.F.R. § 1.25. Investment of customer funds](1.25.md) · 4,648 words
+- [17 C.F.R. § 1.26. Deposit of instruments purchased with futures customer funds](1.26.md) · 334 words
+- [17 C.F.R. § 1.27. Record of investments](1.27.md) · 300 words
+- [17 C.F.R. § 1.28. Appraisal of instruments purchased with customer funds](1.28.md) · 53 words
+- [17 C.F.R. § 1.29. Gains and losses resulting from investment of customer funds](1.29.md) · 109 words
+- [17 C.F.R. § 1.30. Loans by futures commission merchants; treatment of proceeds](1.30.md) · 129 words
+- [17 C.F.R. § 1.31. Regulatory records; retention and production](1.31.md) · 769 words
+- [17 C.F.R. § 1.32. Reporting of segregated account computation and details regarding the holding of futures customer funds](1.32.md) · 1,120 words
+- [17 C.F.R. § 1.33. Monthly and confirmation statements](1.33.md) · 1,255 words
+- [17 C.F.R. § 1.34. Monthly record, “point balance”](1.34.md) · 249 words
+- [17 C.F.R. § 1.35. Records of commodity interest and related cash or forward transactions](1.35.md) · 4,809 words
+- [17 C.F.R. § 1.36. Record of securities and property received from customers](1.36.md) · 360 words
+- [17 C.F.R. § 1.37. Customer's name, address, and occupation recorded; record of guarantor or controller of account](1.37.md) · 391 words
+- [17 C.F.R. § 1.38. Execution of transactions](1.38.md) · 213 words
+- [17 C.F.R. § 1.39. Simultaneous buying and selling orders of different principals; execution of, for and between principals](1.39.md) · 734 words
+- [17 C.F.R. § 1.40. Crop, market information letters, reports; copies required](1.40.md) · 102 words
+- [17 C.F.R. § 1.41. Designation of hedging accounts](1.41.md) · 271 words
+- [17 C.F.R. § 1.42. Delivery accounts](1.42.md) · 107 words
+- [17 C.F.R. § 1.43. Letters of credit as collateral](1.43.md) · 246 words
+- [17 C.F.R. § 1.44. Margin adequacy and treatment of separate accounts](1.44.md) · 3,321 words
+- [17 C.F.R. § 1.46. Application and closing out of offsetting long and short positions](1.46.md) · 1,422 words
+- [17 C.F.R. § 1.49. Denomination of customer funds and location of depositories](1.49.md) · 651 words
+- [17 C.F.R. § 1.52. Self-regulatory organization adoption and surveillance of minimum financial requirements](1.52.md) · 4,404 words
+- [17 C.F.R. § 1.54. Contract market rules submitted to and approved or not disapproved by the Secretary of Agriculture](1.54.md) · 94 words
+- [17 C.F.R. § 1.55. Public disclosures by futures commission merchants](1.55.md) · 4,011 words
+- [17 C.F.R. § 1.56. Prohibition of guarantees against loss](1.56.md) · 190 words
+- [17 C.F.R. § 1.57. Operations and activities of introducing brokers](1.57.md) · 466 words
+- [17 C.F.R. § 1.58. Gross collection of exchange-set margins](1.58.md) · 285 words
+- [17 C.F.R. § 1.59. Activities of self-regulatory organization employees, governing board members, committee members, and consultants](1.59.md) · 1,326 words
+- [17 C.F.R. § 1.60. Pending legal proceedings](1.60.md) · 618 words
+- [17 C.F.R. § 1.63. Service on self-regulatory organization governing boards or committees by persons with disciplinary histories](1.63.md) · 989 words
+- [17 C.F.R. § 1.64. Composition of various self-regulatory organization governing boards and major disciplinary committees](1.64.md) · 887 words
+- [17 C.F.R. § 1.65. Notice of bulk transfers and disclosure obligations to customers](1.65.md) · 1,027 words
+- [17 C.F.R. § 1.66. No-action positions with respect to floor traders](1.66.md) · 1,123 words
+- [17 C.F.R. § 1.67. Notification of final disciplinary action involving financial harm to a customer](1.67.md) · 295 words
+- [17 C.F.R. § 1.69. Voting by interested members of self-regulatory organization governing boards and various committees](1.69.md) · 1,477 words
+- [17 C.F.R. § 1.70. Notification of State enforcement actions brought under the Commodity Exchange Act](1.70.md) · 453 words
+- [17 C.F.R. § 1.71. Conflicts of interest policies and procedures by futures commission merchants and introducing brokers](1.71.md) · 2,394 words
+- [17 C.F.R. § 1.72. Restrictions on customer clearing arrangements](1.72.md) · 127 words
+- [17 C.F.R. § 1.73. Clearing futures commission merchant risk management](1.73.md) · 643 words
+- [17 C.F.R. § 1.74. Futures commission merchant acceptance for clearing](1.74.md) · 224 words
+- [17 C.F.R. § 1.75. Delegation of authority to the Director of the Division of Clearing and Risk to establish an alternative compliance schedule to comply with futures commission merchant acceptance for clearing](1.75.md) · 227 words

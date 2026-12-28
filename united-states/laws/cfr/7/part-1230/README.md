@@ -1,0 +1,122 @@
+# 7 C.F.R. Part 1230. Pork Promotion, Research, and Consumer Information
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 110 sections, 14,915 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 1230. Pork Promotion, Research, and Consumer Information, Subpart A. Pork Promotion, Research, and Consumer Information Order
+
+- [7 C.F.R. § 1230.1. Act](1230.1.md) · 19 words
+- [7 C.F.R. § 1230.2. Department](1230.2.md) · 8 words
+- [7 C.F.R. § 1230.3. Secretary](1230.3.md) · 38 words
+- [7 C.F.R. § 1230.4. Board](1230.4.md) · 11 words
+- [7 C.F.R. § 1230.5. Consumer information](1230.5.md) · 33 words
+- [7 C.F.R. § 1230.6. Council](1230.6.md) · 31 words
+- [7 C.F.R. § 1230.7. Customs Service](1230.7.md) · 15 words
+- [7 C.F.R. § 1230.8. Delegate Body](1230.8.md) · 14 words
+- [7 C.F.R. § 1230.9. Fiscal period](1230.9.md) · 23 words
+- [7 C.F.R. § 1230.10. Imported](1230.10.md) · 18 words
+- [7 C.F.R. § 1230.11. Imported pork and pork products](1230.11.md) · 65 words
+- [7 C.F.R. § 1230.12. Importer](1230.12.md) · 16 words
+- [7 C.F.R. § 1230.13. Market](1230.13.md) · 16 words
+- [7 C.F.R. § 1230.14. Market value](1230.14.md) · 108 words
+- [7 C.F.R. § 1230.15. Part and subpart](1230.15.md) · 30 words
+- [7 C.F.R. § 1230.16. Person](1230.16.md) · 15 words
+- [7 C.F.R. § 1230.17. Plans and projects](1230.17.md) · 13 words
+- [7 C.F.R. § 1230.18. Porcine animal](1230.18.md) · 69 words
+- [7 C.F.R. § 1230.19. Pork](1230.19.md) · 8 words
+- [7 C.F.R. § 1230.20. Pork product](1230.20.md) · 16 words
+- [7 C.F.R. § 1230.21. Producer](1230.21.md) · 16 words
+- [7 C.F.R. § 1230.22. Promotion](1230.22.md) · 55 words
+- [7 C.F.R. § 1230.23. Research](1230.23.md) · 36 words
+- [7 C.F.R. § 1230.24. State](1230.24.md) · 7 words
+- [7 C.F.R. § 1230.25. State association](1230.25.md) · 151 words
+- [7 C.F.R. § 1230.26. State where produced](1230.26.md) · 53 words
+- [7 C.F.R. § 1230.30. Establishment and membership](1230.30.md) · 220 words
+- [7 C.F.R. § 1230.31. Nomination and appointment of producer members](1230.31.md) · 204 words
+- [7 C.F.R. § 1230.32. Conduct of election](1230.32.md) · 261 words
+- [7 C.F.R. § 1230.33. Appointment of importer members](1230.33.md) · 15 words
+- [7 C.F.R. § 1230.34. Term of office](1230.34.md) · 62 words
+- [7 C.F.R. § 1230.35. Vacancies](1230.35.md) · 55 words
+- [7 C.F.R. § 1230.36. Procedure](1230.36.md) · 195 words
+- [7 C.F.R. § 1230.37. Officers](1230.37.md) · 36 words
+- [7 C.F.R. § 1230.38. Compensation and reimbursement](1230.38.md) · 48 words
+- [7 C.F.R. § 1230.39. Powers and duties of the Delegate Body](1230.39.md) · 124 words
+- [7 C.F.R. § 1230.50. Establishment and membership](1230.50.md) · 49 words
+- [7 C.F.R. § 1230.51. Term of office](1230.51.md) · 163 words
+- [7 C.F.R. § 1230.52. Nominations](1230.52.md) · 18 words
+- [7 C.F.R. § 1230.53. Nominee's agreement to serve](1230.53.md) · 110 words
+- [7 C.F.R. § 1230.54. Appointment](1230.54.md) · 36 words
+- [7 C.F.R. § 1230.55. Vacancies](1230.55.md) · 150 words
+- [7 C.F.R. § 1230.56. Procedure](1230.56.md) · 194 words
+- [7 C.F.R. § 1230.57. Compensation and reimbursement](1230.57.md) · 49 words
+- [7 C.F.R. § 1230.58. Powers and duties of the Board](1230.58.md) · 801 words
+- [7 C.F.R. § 1230.60. Promotion, research, and consumer information](1230.60.md) · 272 words
+- [7 C.F.R. § 1230.70. Expenses](1230.70.md) · 160 words
+- [7 C.F.R. § 1230.71. Assessments](1230.71.md) · 652 words
+- [7 C.F.R. § 1230.72. Distribution of assessments](1230.72.md) · 246 words
+- [7 C.F.R. § 1230.73. Uses of distributed assessments](1230.73.md) · 185 words
+- [7 C.F.R. § 1230.74. Prohibited use of distributed assessments](1230.74.md) · 114 words
+- [7 C.F.R. § 1230.75. Adjustment of accounts](1230.75.md) · 116 words
+- [7 C.F.R. § 1230.76. Charges](1230.76.md) · 141 words
+- [7 C.F.R. § 1230.80. Reports](1230.80.md) · 81 words
+- [7 C.F.R. § 1230.81. Books and records](1230.81.md) · 70 words
+- [7 C.F.R. § 1230.82. Confidential treatment](1230.82.md) · 253 words
+- [7 C.F.R. § 1230.85. Proceedings after termination](1230.85.md) · 237 words
+- [7 C.F.R. § 1230.86. Effect of termination or amendment](1230.86.md) · 100 words
+- [7 C.F.R. § 1230.87. Personal liability](1230.87.md) · 49 words
+- [7 C.F.R. § 1230.88. Patents, copyrights, inventions, and publications](1230.88.md) · 104 words
+- [7 C.F.R. § 1230.89. Amendments](1230.89.md) · 30 words
+- [7 C.F.R. § 1230.90. Separability](1230.90.md) · 43 words
+- [7 C.F.R. § 1230.91. Paperwork Reduction Act assigned number](1230.91.md) · 36 words
+
+## Part 1230. Pork Promotion, Research, and Consumer Information, Subpart B. Rules and Regulations
+
+- [7 C.F.R. § 1230.100. Terms defined](1230.100.md) · 28 words
+- [7 C.F.R. § 1230.102. Exemption](1230.102.md) · 797 words
+- [7 C.F.R. § 1230.110. Assessments on imported pork and pork products](1230.110.md) · 827 words
+- [7 C.F.R. § 1230.111. Remittance of assessments on domestic porcine animals](1230.111.md) · 219 words
+- [7 C.F.R. § 1230.112. Rate of assessment](1230.112.md) · 16 words
+- [7 C.F.R. § 1230.113. Collection and remittance of assessments for the sale of feeder pigs and market hogs](1230.113.md) · 92 words
+- [7 C.F.R. § 1230.115. Submission of annual financial statements](1230.115.md) · 171 words
+- [7 C.F.R. § 1230.120. OMB control number assigned pursuant to the Paperwork Reduction Act](1230.120.md) · 37 words
+
+## Part 1230. Pork Promotion, Research, and Consumer Information, Subpart E. Procedures for the Conduct of Referendum
+
+- [7 C.F.R. § 1230.601. Act](1230.601.md) · 21 words
+- [7 C.F.R. § 1230.602. Administrator, AMS](1230.602.md) · 40 words
+- [7 C.F.R. § 1230.603. Administrator, FSA](1230.603.md) · 40 words
+- [7 C.F.R. § 1230.604. Department](1230.604.md) · 10 words
+- [7 C.F.R. § 1230.605. Farm Service Agency](1230.605.md) · 18 words
+- [7 C.F.R. § 1230.606. Farm Service Agency County Committee](1230.606.md) · 35 words
+- [7 C.F.R. § 1230.607. Farm Service Agency County Executive Director](1230.607.md) · 51 words
+- [7 C.F.R. § 1230.608. Imported porcine animals, pork, and pork products](1230.608.md) · 40 words
+- [7 C.F.R. § 1230.609. Importer](1230.609.md) · 18 words
+- [7 C.F.R. § 1230.610. Order](1230.610.md) · 12 words
+- [7 C.F.R. § 1230.611. Porcine animal](1230.611.md) · 71 words
+- [7 C.F.R. § 1230.612. Person](1230.612.md) · 18 words
+- [7 C.F.R. § 1230.613. Pork](1230.613.md) · 10 words
+- [7 C.F.R. § 1230.614. Pork product](1230.614.md) · 16 words
+- [7 C.F.R. § 1230.615. Producer](1230.615.md) · 18 words
+- [7 C.F.R. § 1230.616. Public notice](1230.616.md) · 50 words
+- [7 C.F.R. § 1230.617. Referendum](1230.617.md) · 46 words
+- [7 C.F.R. § 1230.618. Representative period](1230.618.md) · 35 words
+- [7 C.F.R. § 1230.619. Secretary](1230.619.md) · 41 words
+- [7 C.F.R. § 1230.620. State](1230.620.md) · 9 words
+- [7 C.F.R. § 1230.621. Voting period](1230.621.md) · 13 words
+- [7 C.F.R. § 1230.622. General](1230.622.md) · 72 words
+- [7 C.F.R. § 1230.623. Supervision of referendum](1230.623.md) · 15 words
+- [7 C.F.R. § 1230.624. Eligibility](1230.624.md) · 340 words
+- [7 C.F.R. § 1230.625. Time and place of registration and voting](1230.625.md) · 124 words
+- [7 C.F.R. § 1230.626. Facilities for registering and voting](1230.626.md) · 218 words
+- [7 C.F.R. § 1230.627. Registration form and ballot](1230.627.md) · 161 words
+- [7 C.F.R. § 1230.628. Registration and voting procedures for producers](1230.628.md) · 1,058 words
+- [7 C.F.R. § 1230.629. Registration and voting procedures for importers](1230.629.md) · 590 words
+- [7 C.F.R. § 1230.630. List of registered voters](1230.630.md) · 171 words
+- [7 C.F.R. § 1230.631. Challenge of votes](1230.631.md) · 580 words
+- [7 C.F.R. § 1230.632. Receiving ballots](1230.632.md) · 154 words
+- [7 C.F.R. § 1230.633. Canvassing ballots](1230.633.md) · 832 words
+- [7 C.F.R. § 1230.634. FSA county office report](1230.634.md) · 121 words
+- [7 C.F.R. § 1230.635. FSA State office report](1230.635.md) · 86 words
+- [7 C.F.R. § 1230.636. Results of the referendum](1230.636.md) · 159 words
+- [7 C.F.R. § 1230.637. Disposition of ballots and records](1230.637.md) · 239 words
+- [7 C.F.R. § 1230.638. Instructions and forms](1230.638.md) · 26 words
+- [7 C.F.R. § 1230.639. Additional absentee voter challenge period](1230.639.md) · 607 words

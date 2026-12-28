@@ -1,0 +1,117 @@
+# 7 C.F.R. Part 201. Federal Seed Act Requirements
+
+[Title 7. Agriculture](../README.md). Code id: `us/cfr/7`. 111 sections, 47,166 words. Edition: eCFR, up to date as of 2026-12-17.
+
+## Part 201. Federal Seed Act Requirements
+
+- [7 C.F.R. § 201.1. Meaning of words](201.1.md) · 26 words
+- [7 C.F.R. § 201.2. Terms defined](201.2.md) · 3,351 words
+- [7 C.F.R. § 201.3. Administrator](201.3.md) · 29 words
+- [7 C.F.R. § 201.4. Maintenance and accessibility](201.4.md) · 236 words
+- [7 C.F.R. § 201.5. Origin](201.5.md) · 102 words
+- [7 C.F.R. § 201.6. Germination](201.6.md) · 61 words
+- [7 C.F.R. § 201.7. Purity (including variety)](201.7.md) · 127 words
+- [7 C.F.R. § 201.7a. Treated seed](201.7a.md) · 68 words
+- [7 C.F.R. § 201.8. Contents of the label](201.8.md) · 70 words
+- [7 C.F.R. § 201.9. Kind](201.9.md) · 98 words
+- [7 C.F.R. § 201.10. Variety](201.10.md) · 208 words
+- [7 C.F.R. § 201.11. Type](201.11.md) · 216 words
+- [7 C.F.R. § 201.11a. Hybrid](201.11a.md) · 177 words
+- [7 C.F.R. § 201.12. Name of kind and variety](201.12.md) · 53 words
+- [7 C.F.R. § 201.12a. Seed mixtures](201.12a.md) · 30 words
+- [7 C.F.R. § 201.13. Lot number or other identification](201.13.md) · 30 words
+- [7 C.F.R. § 201.14. Origin](201.14.md) · 150 words
+- [7 C.F.R. § 201.15. Weed seeds](201.15.md) · 31 words
+- [7 C.F.R. § 201.16. Noxious-weed seeds](201.16.md) · 555 words
+- [7 C.F.R. § 201.17. Noxious-weed seeds in the District of Columbia](201.17.md) · 66 words
+- [7 C.F.R. § 201.18. Other agricultural seeds](201.18.md) · 39 words
+- [7 C.F.R. § 201.19. Inert matter](201.19.md) · 11 words
+- [7 C.F.R. § 201.20. Germination](201.20.md) · 73 words
+- [7 C.F.R. § 201.21. Hard seed or dormant seed](201.21.md) · 42 words
+- [7 C.F.R. § 201.22. Date of test](201.22.md) · 256 words
+- [7 C.F.R. § 201.23. Seller and buyer information](201.23.md) · 109 words
+- [7 C.F.R. § 201.24. Code designation](201.24.md) · 70 words
+- [7 C.F.R. § 201.24a. Inoculated seed](201.24a.md) · 42 words
+- [7 C.F.R. § 201.25. Contents of the label](201.25.md) · 51 words
+- [7 C.F.R. § 201.26. Kind, variety, and hybrid](201.26.md) · 180 words
+- [7 C.F.R. § 201.26a. Vegetable seed mixtures](201.26a.md) · 30 words
+- [7 C.F.R. § 201.27. Seller and buyer information](201.27.md) · 109 words
+- [7 C.F.R. § 201.28. Code designation](201.28.md) · 70 words
+- [7 C.F.R. § 201.29. Germination of vegetable seed in containers of 1 pound or less](201.29.md) · 114 words
+- [7 C.F.R. § 201.29a. Germination of vegetable seed in containers of more than 1 pound](201.29a.md) · 29 words
+- [7 C.F.R. § 201.30. Hard seed](201.30.md) · 42 words
+- [7 C.F.R. § 201.30a. Date of test](201.30a.md) · 108 words
+- [7 C.F.R. § 201.30b. Lot number or other lot identification of vegetable seed in containers of more than 1 pound](201.30b.md) · 41 words
+- [7 C.F.R. § 201.30c. Noxious-weed seeds of vegetable seed in containers of more than 1 pound](201.30c.md) · 119 words
+- [7 C.F.R. § 201.31. Minimum germination standards for vegetable seeds in interstate commerce](201.31.md) · 399 words
+- [7 C.F.R. § 201.31a. Labeling treated seed](201.31a.md) · 689 words
+- [7 C.F.R. § 201.32. Screenings](201.32.md) · 38 words
+- [7 C.F.R. § 201.33. Seed in bulk or large quantities; seed for cleaning or processing](201.33.md) · 357 words
+- [7 C.F.R. § 201.34. Kind, variety, and type; treatment substances; designation as hybrid](201.34.md) · 665 words
+- [7 C.F.R. § 201.35. Blank spaces](201.35.md) · 18 words
+- [7 C.F.R. § 201.36. The words “free” and “none.”](201.36.md) · 26 words
+- [7 C.F.R. § 201.36a. Disclaimers and nonwarranties](201.36a.md) · 35 words
+- [7 C.F.R. § 201.36b. Name of kind and variety; designation as hybrid](201.36b.md) · 456 words
+- [7 C.F.R. § 201.36c. Hermetically-sealed containers](201.36c.md) · 484 words
+- [7 C.F.R. § 201.37. Authorization](201.37.md) · 55 words
+- [7 C.F.R. § 201.39. General procedure](201.39.md) · 239 words
+- [7 C.F.R. § 201.40. Bulk](201.40.md) · 71 words
+- [7 C.F.R. § 201.41. Bags](201.41.md) · 102 words
+- [7 C.F.R. § 201.42. Small containers](201.42.md) · 45 words
+- [7 C.F.R. § 201.43. Size of sample](201.43.md) · 157 words
+- [7 C.F.R. § 201.44. Forwarding samples](201.44.md) · 41 words
+- [7 C.F.R. § 201.45. Obtaining the working sample](201.45.md) · 119 words
+- [7 C.F.R. § 201.46. Weight of working sample](201.46.md) · 3,437 words
+- [7 C.F.R. § 201.47. Separation](201.47.md) · 527 words
+- [7 C.F.R. § 201.47a. Seed unit](201.47a.md) · 328 words
+- [7 C.F.R. § 201.47b. Working samples](201.47b.md) · 30 words
+- [7 C.F.R. § 201.48. Kind or variety considered pure seed](201.48.md) · 645 words
+- [7 C.F.R. § 201.49. Other crop seed](201.49.md) · 237 words
+- [7 C.F.R. § 201.50. Weed seed](201.50.md) · 233 words
+- [7 C.F.R. § 201.51. Inert matter](201.51.md) · 743 words
+- [7 C.F.R. § 201.51a. Special procedures for purity analysis](201.51a.md) · 1,097 words
+- [7 C.F.R. § 201.51b. Purity procedures for coated seed](201.51b.md) · 218 words
+- [7 C.F.R. § 201.52. Noxious-weed seeds](201.52.md) · 221 words
+- [7 C.F.R. § 201.53. Source of seeds for germination](201.53.md) · 167 words
+- [7 C.F.R. § 201.54. Number of seeds for germination](201.54.md) · 65 words
+- [7 C.F.R. § 201.55. Retests](201.55.md) · 706 words
+- [7 C.F.R. § 201.55a. Moisture and aeration of substratum](201.55a.md) · 327 words
+- [7 C.F.R. § 201.56. Interpretation](201.56.md) · 485 words
+- [7 C.F.R. § 201.56-1. Goosefoot family, Chenopodiaceae, and Carpetweed family, Aizoaceae](201.56-1.md) · 291 words
+- [7 C.F.R. § 201.56-2. Sunflower family, Asteraceae (Compositae)](201.56-2.md) · 499 words
+- [7 C.F.R. § 201.56-3. Mustard family, Brassicaceae (Cruciferae)](201.56-3.md) · 217 words
+- [7 C.F.R. § 201.56-4. Cucurbit family, (Cucurbitaceae)](201.56-4.md) · 216 words
+- [7 C.F.R. § 201.56-5. Grass family, Poaceae (Gramineae)](201.56-5.md) · 1,279 words
+- [7 C.F.R. § 201.56-6. Legume or pea family, Fabaceae (Leguminosae)](201.56-6.md) · 1,901 words
+- [7 C.F.R. § 201.56-7. Lily family, Liliaceae](201.56-7.md) · 470 words
+- [7 C.F.R. § 201.56-8. Flax family, Linaceae](201.56-8.md) · 188 words
+- [7 C.F.R. § 201.56-9. Mallow family, Malvaceae](201.56-9.md) · 240 words
+- [7 C.F.R. § 201.56-10. Spurge family, Euphorbiaceae](201.56-10.md) · 165 words
+- [7 C.F.R. § 201.56-11. Knotweed family, Polygonaceae](201.56-11.md) · 171 words
+- [7 C.F.R. § 201.56-12. Miscellaneous plant families](201.56-12.md) · 222 words
+- [7 C.F.R. § 201.57. Hard seeds](201.57.md) · 120 words
+- [7 C.F.R. § 201.57a. Dormant seeds](201.57a.md) · 160 words
+- [7 C.F.R. § 201.58. Substrata, temperature, duration of test, and certain other specific directions for testing for germination and hard seed](201.58.md) · 8,598 words
+- [7 C.F.R. § 201.58a. Indistinguishable seeds](201.58a.md) · 1,008 words
+- [7 C.F.R. § 201.58b. Origin](201.58b.md) · 22 words
+- [7 C.F.R. § 201.58c. Detection of captan, mercury, or thiram on seed](201.58c.md) · 27 words
+- [7 C.F.R. § 201.58d. Fungal endophyte test](201.58d.md) · 434 words
+- [7 C.F.R. § 201.59. Application](201.59.md) · 125 words
+- [7 C.F.R. § 201.60. Purity percentages](201.60.md) · 950 words
+- [7 C.F.R. § 201.61. Fluorescence percentages in ryegrasses](201.61.md) · 565 words
+- [7 C.F.R. § 201.62. Tests for determination of percentages of kind, variety, type, hybrid, or offtype](201.62.md) · 864 words
+- [7 C.F.R. § 201.63. Germination](201.63.md) · 122 words
+- [7 C.F.R. § 201.64. Pure live seed](201.64.md) · 28 words
+- [7 C.F.R. § 201.65. Noxious-weed seeds in interstate commerce](201.65.md) · 676 words
+- [7 C.F.R. § 201.67. Seed certifying agency standards and procedures](201.67.md) · 50 words
+- [7 C.F.R. § 201.68. Eligibility requirements for certification of varieties](201.68.md) · 203 words
+- [7 C.F.R. § 201.69. Classes of certified seed](201.69.md) · 16 words
+- [7 C.F.R. § 201.70. Limitations of generations for certified seed](201.70.md) · 140 words
+- [7 C.F.R. § 201.71. Establishing the source of all classes of certified seed](201.71.md) · 22 words
+- [7 C.F.R. § 201.72. Production of all classes of certified seed](201.72.md) · 150 words
+- [7 C.F.R. § 201.73. Processors and processing of all classes of certified seed](201.73.md) · 150 words
+- [7 C.F.R. § 201.74. Labeling of all classes of certified seed](201.74.md) · 161 words
+- [7 C.F.R. § 201.75. Interagency certification](201.75.md) · 205 words
+- [7 C.F.R. § 201.76. Minimum Land, Isolation, Field, and Seed Standards](201.76.md) · 5,252 words
+- [7 C.F.R. § 201.77. Length of stand requirements](201.77.md) · 155 words
+- [7 C.F.R. § 201.78. Pollen control for hybrids](201.78.md) · 423 words

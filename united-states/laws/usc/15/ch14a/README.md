@@ -1,0 +1,89 @@
+# 15 U.S.C. Chapter 14A. Aid to Small Business
+
+[Title 15. Commerce and Trade](../README.md). Code id: `us/usc/15`. 83 sections in force, 160,945 words. Edition: Public Law 119-162 (December 12, 2026), except Public Law 119-155.
+
+## Chapter 14A. Aid to Small Business
+
+- [15 U.S.C. § 631. Declaration of policy](631.md) · 1,828 words
+- [15 U.S.C. § 631a. Congressional declaration of small business economic policy](631a.md) · 259 words
+- [15 U.S.C. § 631b. Reports to Congress; state of small business](631b.md) · 515 words
+- [15 U.S.C. § 631c. Small Business Manufacturing Task Force](631c.md) · 288 words
+- [15 U.S.C. § 632. Definitions](632.md) · 5,302 words
+- [15 U.S.C. § 633. Small Business Administration](633.md) · 3,164 words
+- [15 U.S.C. § 633a. Detailed justification for proposed changes in budget requests](633a.md) · 94 words
+- [15 U.S.C. § 634. General powers](634.md) · 4,529 words
+- [15 U.S.C. § 634a. Office of Advocacy within Small Business Administration; Chief Counsel for Advocacy](634a.md) · 46 words
+- [15 U.S.C. § 634b. Primary functions of Office of Advocacy](634b.md) · 493 words
+- [15 U.S.C. § 634c. Additional duties of Office of Advocacy](634c.md) · 846 words
+- [15 U.S.C. § 634d. Staff and powers of Office of Advocacy](634d.md) · 266 words
+- [15 U.S.C. § 634e. Assistance of Government agencies](634e.md) · 43 words
+- [15 U.S.C. § 634f. Reports](634f.md) · 126 words
+- [15 U.S.C. § 634g. Budgetary line item and authorization of appropriations](634g.md) · 154 words
+- [15 U.S.C. § 635. Deposit of moneys; depositaries, custodians, and fiscal agents; contributions to employees’ compensation funds](635.md) · 199 words
+- [15 U.S.C. § 636. Additional powers](636.md) · 37,236 words
+- [15 U.S.C. § 636b. Disaster loan interest rates](636b.md) · 130 words
+- [15 U.S.C. § 636c. Age of applicant for disaster loans](636c.md) · 56 words
+- [15 U.S.C. § 636d. Disaster aid to major sources of employment](636d.md) · 239 words
+- [15 U.S.C. § 636e. Definitions](636e.md) · 213 words
+- [15 U.S.C. § 636f. Coordination of efforts between the Administrator and the Internal Revenue Service to expedite loan processing](636f.md) · 39 words
+- [15 U.S.C. § 636g. Development and implementation of major disaster response plan](636g.md) · 582 words
+- [15 U.S.C. § 636h. Disaster planning responsibilities](636h.md) · 343 words
+- [15 U.S.C. § 636i. Small business bonding threshold](636i.md) · 176 words
+- [15 U.S.C. § 636k. Reports on disaster assistance](636k.md) · 1,489 words
+- [15 U.S.C. § 636l. Semiannual report](636l.md) · 110 words
+- [15 U.S.C. § 636m. Loan forgiveness](636m.md) · 3,804 words
+- [15 U.S.C. § 637. Additional powers](637.md) · 14,993 words
+- [15 U.S.C. § 637b. Availability of information](637b.md) · 132 words
+- [15 U.S.C. § 637c. Definitions](637c.md) · 71 words
+- [15 U.S.C. § 637d. Subcontracting plan reports](637d.md) · 212 words
+- [15 U.S.C. § 638. Research and development](638.md) · 25,708 words
+- [15 U.S.C. § 638b. Reducing vulnerability of SBIR and STTR programs to fraud, waste, and abuse](638b.md) · 1,128 words
+- [15 U.S.C. § 639. Reporting requirements and agency cooperation](639.md) · 1,374 words
+- [15 U.S.C. § 639a. Review of loan program; submission of estimated needs for additional authorization](639a.md) · 125 words
+- [15 U.S.C. § 639b. Oversight](639b.md) · 213 words
+- [15 U.S.C. § 640. Voluntary agreements among small-business concerns](640.md) · 362 words
+- [15 U.S.C. § 641. Transfer to Administration of other functions, powers, and duties](641.md) · 61 words
+- [15 U.S.C. § 642. Requirements for loans](642.md) · 207 words
+- [15 U.S.C. § 643. Fair charge for use of Government-owned property](643.md) · 42 words
+- [15 U.S.C. § 644. Awards or contracts](644.md) · 11,600 words
+- [15 U.S.C. § 644a. Small Business Procurement Advisory Council](644a.md) · 317 words
+- [15 U.S.C. § 645. Offenses and penalties](645.md) · 1,128 words
+- [15 U.S.C. § 645a. Annual report on suspensions and debarments proposed by Small Business Administration](645a.md) · 185 words
+- [15 U.S.C. § 646. Liens](646.md) · 64 words
+- [15 U.S.C. § 647. Duplication of activities of other Federal departments or agencies](647.md) · 137 words
+- [15 U.S.C. § 648. Small business development center program authorization](648.md) · 7,113 words
+- [15 U.S.C. § 648b. Grants for SBDCs](648b.md) · 239 words
+- [15 U.S.C. § 648c. SBA and USPTO partnerships](648c.md) · 109 words
+- [15 U.S.C. § 649. Office of International Trade](649.md) · 4,477 words
+- [15 U.S.C. § 649b. Grants, contracts and cooperative agreements for international marketing programs](649b.md) · 771 words
+- [15 U.S.C. § 649c. Authorization of appropriations](649c.md) · 48 words
+- [15 U.S.C. § 649d. Central information clearinghouse](649d.md) · 68 words
+- [15 U.S.C. § 650. Supervisory and enforcement authority for small business lending companies](650.md) · 2,753 words
+- [15 U.S.C. § 651. National small business tree planting program](651.md) · 657 words
+- [15 U.S.C. § 652. Central European Enterprise Development Commission](652.md) · 611 words
+- [15 U.S.C. § 653. Office of Rural Affairs](653.md) · 193 words
+- [15 U.S.C. § 654. Paul D. Coverdell drug-free workplace program](654.md) · 1,091 words
+- [15 U.S.C. § 655. Pilot Technology Access Program](655.md) · 643 words
+- [15 U.S.C. § 656. Women’s Business Center program](656.md) · 2,645 words
+- [15 U.S.C. § 657. Oversight of regulatory enforcement](657.md) · 913 words
+- [15 U.S.C. § 657a. HUBZone program](657a.md) · 4,056 words
+- [15 U.S.C. § 657b. Veterans programs](657b.md) · 2,044 words
+- [15 U.S.C. § 657d. Federal and State Technology Partnership Program](657d.md) · 1,937 words
+- [15 U.S.C. § 657e. Mentoring Networks](657e.md) · 413 words
+- [15 U.S.C. § 657f. Procurement program for small business concerns owned and controlled by service-disabled veterans](657f.md) · 1,234 words
+- [15 U.S.C. § 657f–1. Certification of small business concerns owned and controlled by veterans](657f-1.md) · 204 words
+- [15 U.S.C. § 657g. Participation in federally funded projects](657g.md) · 77 words
+- [15 U.S.C. § 657h. Small business energy efficiency](657h.md) · 1,838 words
+- [15 U.S.C. § 657i. Coordination of disaster assistance programs with FEMA](657i.md) · 140 words
+- [15 U.S.C. § 657j. Information tracking and follow-up system for disaster assistance](657j.md) · 389 words
+- [15 U.S.C. § 657k. Disaster processing redundancy](657k.md) · 66 words
+- [15 U.S.C. § 657l. Comprehensive disaster response plan](657l.md) · 254 words
+- [15 U.S.C. § 657m. Plans to secure sufficient office space](657m.md) · 50 words
+- [15 U.S.C. § 657n. Immediate Disaster Assistance program](657n.md) · 267 words
+- [15 U.S.C. § 657o. Annual reports on disaster assistance](657o.md) · 137 words
+- [15 U.S.C. § 657p. Outreach regarding health insurance options available to children](657p.md) · 649 words
+- [15 U.S.C. § 657q. Consolidation of contract requirements](657q.md) · 624 words
+- [15 U.S.C. § 657r. Mentor-protege programs](657r.md) · 1,273 words
+- [15 U.S.C. § 657s. Limitations on subcontracting](657s.md) · 891 words
+- [15 U.S.C. § 657t. Office of Credit Risk Management](657t.md) · 1,119 words
+- [15 U.S.C. § 657u. Lender Oversight Committee](657u.md) · 324 words
