@@ -1,0 +1,976 @@
+{
+ "us-co-limon-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 605,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance enacting the town code, revising and compiling existing ordinances",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Title and scope, rules of construction, repeal, publication, amendments, definitions, enforcement, penalty",
+    "first": 5,
+    "last": 18,
+    "sections": 14
+   },
+   {
+    "key": "11",
+    "file": "11-voting-precincts.md",
+    "label": "Chapter 11. Voting precincts",
+    "name": "Voting precincts",
+    "about": "Single town voting precinct within town limits",
+    "first": 20,
+    "last": 20,
+    "sections": 1
+   },
+   {
+    "key": "30",
+    "file": "30-mayor-and-board-meetings.md",
+    "label": "Chapter 30. Mayor and board meetings",
+    "name": "Mayor and board meetings",
+    "about": "Mayor duties, meetings, order of business, quorum, committees, vacancies",
+    "first": 25,
+    "last": 38,
+    "sections": 14
+   },
+   {
+    "key": "31",
+    "file": "31-town-employees-and-finances.md",
+    "label": "Chapter 31. Town employees and finances",
+    "name": "Town employees and finances",
+    "about": "Salaries, payroll, town attorney, purchases, budget appropriations, records, pension plan, elections",
+    "first": 42,
+    "last": 69,
+    "sections": 27
+   },
+   {
+    "key": "32",
+    "file": "32-cemetery-and-library.md",
+    "label": "Chapter 32. Cemetery and library",
+    "name": "Cemetery and library",
+    "about": "Cemetery board, perpetual care, lot sales, library rules, overdue books, board vacancies",
+    "first": 73,
+    "last": 91,
+    "sections": 19
+   },
+   {
+    "key": "33",
+    "file": "33-police-and-hazardous-materials.md",
+    "label": "Chapter 33. Police and hazardous materials",
+    "name": "Police and hazardous materials",
+    "about": "Police chief duties, arrests, seized property, emergency hazardous material response, cost reimbursement",
+    "first": 93,
+    "last": 112,
+    "sections": 20
+   },
+   {
+    "key": "34",
+    "file": "34-municipal-court.md",
+    "label": "Chapter 34. Municipal court",
+    "name": "Municipal court",
+    "about": "Court establishment, municipal judge pay, court clerk, bonds, procedures, fines, appeals",
+    "first": 114,
+    "last": 121,
+    "sections": 8
+   },
+   {
+    "key": "35",
+    "file": "35-contracts-and-budget.md",
+    "label": "Chapter 35. Contracts and budget",
+    "name": "Contracts and budget",
+    "about": "Contracts, purchases, conveyances, annual budget appropriation, depository for funds",
+    "first": 123,
+    "last": 125,
+    "sections": 3
+   },
+   {
+    "key": "36",
+    "file": "36-telephone-and-sales-taxes.md",
+    "label": "Chapter 36. Telephone and sales taxes",
+    "name": "Telephone and sales taxes",
+    "about": "Telephone utility tax, sales and use tax, penalty",
+    "first": 127,
+    "last": 129,
+    "sections": 3
+   },
+   {
+    "key": "50",
+    "file": "50-billing-delinquency-and-liens.md",
+    "label": "Chapter 50. Billing, delinquency and liens",
+    "name": "Billing, delinquency and liens",
+    "about": "Billing and due dates, shut-off dates, interest, delinquent notices, liens",
+    "first": 131,
+    "last": 138,
+    "sections": 8
+   },
+   {
+    "key": "51",
+    "file": "51-trash-and-refuse.md",
+    "label": "Chapter 51. Trash and refuse",
+    "name": "Trash and refuse",
+    "about": "Refuse containers, burning, town collection, tree trimmings, dead animals, hazardous waste",
+    "first": 142,
+    "last": 181,
+    "sections": 40
+   },
+   {
+    "key": "52",
+    "file": "52-water-service.md",
+    "label": "Chapter 52. Water service",
+    "name": "Water service",
+    "about": "Water connections, meters, plumbing, rates, tampering, cross-connection and backflow devices",
+    "first": 186,
+    "last": 209,
+    "sections": 24
+   },
+   {
+    "key": "53",
+    "file": "53-sewer-service.md",
+    "label": "Chapter 53. Sewer service",
+    "name": "Sewer service",
+    "about": "Wastewater service, prohibited wastes, connections, service lines, plant investment fees, rates",
+    "first": 216,
+    "last": 254,
+    "sections": 39
+   },
+   {
+    "key": "54",
+    "file": "54-wastewater-discharge-permits.md",
+    "label": "Chapter 54. Wastewater discharge permits",
+    "name": "Wastewater discharge permits",
+    "about": "Discharge permits, prohibited discharge standards, local limits, monitoring, consent orders, penalties",
+    "first": 260,
+    "last": 309,
+    "sections": 50
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-code.md",
+    "label": "Chapter 70. Traffic code",
+    "name": "Traffic code",
+    "about": "Model traffic code adoption, deletions and amendments, application, interpretation, penalty",
+    "first": 312,
+    "last": 315,
+    "sections": 4
+   },
+   {
+    "key": "71",
+    "file": "71-routes-and-parking.md",
+    "label": "Chapter 71. Routes and parking",
+    "name": "Routes and parking",
+    "about": "Routes established, parking rules, enforcement, maps and signs, penalties",
+    "first": 317,
+    "last": 322,
+    "sections": 6
+   },
+   {
+    "key": "72",
+    "file": "72-vehicle-operation-and-speed.md",
+    "label": "Chapter 72. Vehicle operation and speed",
+    "name": "Vehicle operation and speed",
+    "about": "Authorized and restricted operation, registration, turn restrictions, through streets, speed limits",
+    "first": 325,
+    "last": 334,
+    "sections": 9
+   },
+   {
+    "key": "75",
+    "file": "75-vehicle-use-rules.md",
+    "label": "Chapter 75. Vehicle use rules",
+    "name": "Vehicle use rules",
+    "about": "Use on public streets and town property, parental liability, operating rules",
+    "first": 336,
+    "last": 342,
+    "sections": 7
+   },
+   {
+    "key": "90",
+    "file": "90-dog-control.md",
+    "label": "Chapter 90. Dog control",
+    "name": "Dog control",
+    "about": "Dog licenses and vaccination, dangerous and aggressive dogs, impoundment, muzzling, livestock",
+    "first": 347,
+    "last": 377,
+    "sections": 31
+   },
+   {
+    "key": "91",
+    "file": "91-nuisances.md",
+    "label": "Chapter 91. Nuisances",
+    "name": "Nuisances",
+    "about": "Declared nuisances, abatement procedures, code enforcement, abatement costs, penalties",
+    "first": 382,
+    "last": 395,
+    "sections": 14
+   },
+   {
+    "key": "92",
+    "file": "92-unclaimed-property.md",
+    "label": "Chapter 92. Unclaimed property",
+    "name": "Unclaimed property",
+    "about": "Disposition procedure and sale of unclaimed property",
+    "first": 397,
+    "last": 400,
+    "sections": 4
+   },
+   {
+    "key": "93",
+    "file": "93-town-parks.md",
+    "label": "Chapter 93. Town parks",
+    "name": "Town parks",
+    "about": "Park hours, park property destruction, huckstering, disturbing the peace",
+    "first": 402,
+    "last": 405,
+    "sections": 4
+   },
+   {
+    "key": "94",
+    "file": "94.md",
+    "label": "Chapter 94",
+    "name": "",
+    "about": "Permit application, police investigation, restrictions, permit revocation",
+    "first": 407,
+    "last": 411,
+    "sections": 5
+   },
+   {
+    "key": "95",
+    "file": "95-cemetery.md",
+    "label": "Chapter 95. Cemetery",
+    "name": "Cemetery",
+    "about": "Cemetery fees, lot sales, grave openings, monuments, decorations, funerals, burial rules",
+    "first": 413,
+    "last": 425,
+    "sections": 13
+   },
+   {
+    "key": "96",
+    "file": "96-fuel-storage-and-sale.md",
+    "label": "Chapter 96. Fuel storage and sale",
+    "name": "Fuel storage and sale",
+    "about": "Storage limits, tank car drawing, fuel deliveries, oil burners, penalties",
+    "first": 427,
+    "last": 434,
+    "sections": 8
+   },
+   {
+    "key": "97",
+    "file": "97-fireworks.md",
+    "label": "Chapter 97. Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks definitions, unlawful use or sale, permitted display, emergency bans, penalties",
+    "first": 436,
+    "last": 440,
+    "sections": 5
+   },
+   {
+    "key": "110",
+    "file": "110.md",
+    "label": "Chapter 110",
+    "name": "",
+    "about": "Application to sell, fees, storage or sale in recreation areas or buildings",
+    "first": 443,
+    "last": 444,
+    "sections": 2
+   },
+   {
+    "key": "111",
+    "file": "111-possession-by-minors.md",
+    "label": "Chapter 111. Possession by minors",
+    "name": "Possession by minors",
+    "about": "Minors' possession, furnishing items to minors, retail sales, vending machines, penalties",
+    "first": 448,
+    "last": 454,
+    "sections": 7
+   },
+   {
+    "key": "112",
+    "file": "112-sales-permits.md",
+    "label": "Chapter 112. Sales permits",
+    "name": "Sales permits",
+    "about": "Permit applications, fees, background checks, business conduct, permit display, sales records",
+    "first": 456,
+    "last": 465,
+    "sections": 10
+   },
+   {
+    "key": "113",
+    "file": "113.md",
+    "label": "Chapter 113",
+    "name": "",
+    "about": "Purpose and prohibition, definitions, enforcement, violations, scope, penalty",
+    "first": 467,
+    "last": 472,
+    "sections": 6
+   },
+   {
+    "key": "114",
+    "file": "114-franchise-application-fees.md",
+    "label": "Chapter 114. Franchise application fees",
+    "name": "Franchise application fees",
+    "about": "Application fees, town expense records, final payment, fee review, challenges",
+    "first": 475,
+    "last": 481,
+    "sections": 7
+   },
+   {
+    "key": "115",
+    "file": "115-business-licenses.md",
+    "label": "Chapter 115. Business licenses",
+    "name": "Business licenses",
+    "about": "Location limits, license fees, revocation, hours, conduct, age limits, lighting",
+    "first": 483,
+    "last": 499,
+    "sections": 17
+   },
+   {
+    "key": "130",
+    "file": "130-criminal-attempts-and-accomplices.md",
+    "label": "Chapter 130. Criminal attempts and accomplices",
+    "name": "Criminal attempts and accomplices",
+    "about": "Criminal attempt, conspiracy, complicity, accessory and aiding-and-abetting liability, penalty",
+    "first": 502,
+    "last": 508,
+    "sections": 7
+   },
+   {
+    "key": "131",
+    "file": "131-offenses-against-officials.md",
+    "label": "Chapter 131. Offenses against officials",
+    "name": "Offenses against officials",
+    "about": "Impersonating officers, obstructing police, false reports, resisting arrest, escape, removing notices",
+    "first": 510,
+    "last": 515,
+    "sections": 6
+   },
+   {
+    "key": "132",
+    "file": "132-public-property-conduct.md",
+    "label": "Chapter 132. Public property conduct",
+    "name": "Public property conduct",
+    "about": "Interfering in public buildings, obstructing sidewalks, damaging street signs",
+    "first": 517,
+    "last": 520,
+    "sections": 4
+   },
+   {
+    "key": "133",
+    "file": "133-property-crimes.md",
+    "label": "Chapter 133. Property crimes",
+    "name": "Property crimes",
+    "about": "Criminal mischief, trespass, theft, shoplifting, graffiti, tampering, unauthorized connections",
+    "first": 522,
+    "last": 532,
+    "sections": 11
+   },
+   {
+    "key": "134",
+    "file": "134-disorderly-conduct-and-loitering.md",
+    "label": "Chapter 134. Disorderly conduct and loitering",
+    "name": "Disorderly conduct and loitering",
+    "about": "Harassment, loitering, public indecency, flammable liquid storage, camping, throwing missiles",
+    "first": 534,
+    "last": 542,
+    "sections": 9
+   },
+   {
+    "key": "135",
+    "file": "135-firearms-and-wildlife.md",
+    "label": "Chapter 135. Firearms and wildlife",
+    "name": "Firearms and wildlife",
+    "about": "Construction material storage, wildlife shooting, fire hydrants, discharging firearms",
+    "first": 544,
+    "last": 547,
+    "sections": 4
+   },
+   {
+    "key": "136",
+    "file": "136-curfew-and-minors.md",
+    "label": "Chapter 136. Curfew and minors",
+    "name": "Curfew and minors",
+    "about": "Curfew, parental responsibility, encouraging delinquency, false statements, tobacco sales",
+    "first": 549,
+    "last": 554,
+    "sections": 6
+   },
+   {
+    "key": "137",
+    "file": "137-alcohol-and-marijuana.md",
+    "label": "Chapter 137. Alcohol and marijuana",
+    "name": "Alcohol and marijuana",
+    "about": "Underage drinking, public consumption, marijuana and controlled substance possession",
+    "first": 556,
+    "last": 561,
+    "sections": 6
+   },
+   {
+    "key": "150",
+    "file": "150-building-codes.md",
+    "label": "Chapter 150. Building codes",
+    "name": "Building codes",
+    "about": "International building, residential, mechanical, plumbing, fire codes; electrical code",
+    "first": 564,
+    "last": 573,
+    "sections": 9
+   },
+   {
+    "key": "151",
+    "file": "151-nuisance-abatement.md",
+    "label": "Chapter 151. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance definitions, inspections, abatement proceedings, enforcement, penalties",
+    "first": 575,
+    "last": 581,
+    "sections": 7
+   },
+   {
+    "key": "152",
+    "file": "152-installer-certification.md",
+    "label": "Chapter 152. Installer certification",
+    "name": "Installer certification",
+    "about": "Installer registration, inspections, complaints, skirting, setbacks, suspensions",
+    "first": 583,
+    "last": 601,
+    "sections": 19
+   },
+   {
+    "key": "153",
+    "file": "153-utility-work-in-rights-of-way.md",
+    "label": "Chapter 153. Utility work in rights-of-way",
+    "name": "Utility work in rights-of-way",
+    "about": "Permits, fees, insurance, traffic control, relocation, underground construction, cost recovery",
+    "first": 606,
+    "last": 646,
+    "sections": 38
+   },
+   {
+    "key": "154",
+    "file": "154-sidewalks-trash-and-numbering.md",
+    "label": "Chapter 154. Sidewalks, trash and numbering",
+    "name": "Sidewalks, trash and numbering",
+    "about": "Sidewalk permits, rubbish disposal, burning trash, handbills, building numbers",
+    "first": 652,
+    "last": 672,
+    "sections": 18
+   },
+   {
+    "key": "155",
+    "file": "155-trees-and-noxious-weeds.md",
+    "label": "Chapter 155. Trees and noxious weeds",
+    "name": "Trees and noxious weeds",
+    "about": "Tree board, street and park trees, dead tree removal, firewood, stumps, noxious weeds",
+    "first": 675,
+    "last": 690,
+    "sections": 16
+   },
+   {
+    "key": "156",
+    "file": "156.md",
+    "label": "Chapter 156",
+    "name": "",
+    "about": "Permit fees, bonds, technical requirements, repairs without permit, equipment markings",
+    "first": 692,
+    "last": 706,
+    "sections": 15
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl, such as chickens, ducks and geese, and livestock may not be kept inside town limits unless the Land Development Code allows them. Pet birds such as parakeets and parrots are excluded from fowl.",
+    "sections": [
+     374,
+     375
+    ],
+    "cites": [
+     {
+      "n": 374,
+      "name": "§ 90.040",
+      "file": "90-dog-control.md"
+     },
+     {
+      "n": 375,
+      "name": "§ 90.041",
+      "file": "90-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs brought into town and kept over 30 days must be licensed. Dogs may not run at large unless under reasonable control, meaning leashed with the owner.",
+    "sections": [
+     358,
+     348,
+     356
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "§ 90.012",
+      "file": "90-dog-control.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 90.002",
+      "file": "90-dog-control.md"
+     },
+     {
+      "n": 356,
+      "name": "§ 90.010",
+      "file": "90-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The town is the sole trash collector, except where it contracts with a private firm. Only the owner or occupant may handle a home's garbage containers.",
+    "sections": [
+     658,
+     160
+    ],
+    "cites": [
+     {
+      "n": 658,
+      "name": "§ 154.016",
+      "file": "154-sidewalks-trash-and-numbering.md"
+     },
+     {
+      "n": 160,
+      "name": "§ 51.033",
+      "file": "51-trash-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear snow and ice from adjoining sidewalks as soon as practical, and within 48 hours after a snowfall, unless the Town Manager extends the time.",
+    "sections": [
+     659
+    ],
+    "cites": [
+     {
+      "n": 659,
+      "name": "§ 154.017",
+      "file": "154-sidewalks-trash-and-numbering.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permit fees follow a table in the adopted building code. One-story detached accessory buildings of 120 square feet or less need no permit under the residential code.",
+    "sections": [
+     565,
+     564
+    ],
+    "cites": [
+     {
+      "n": 565,
+      "name": "§ 150.002",
+      "file": "150-building-codes.md"
+     },
+     {
+      "n": 564,
+      "name": "§ 150.001",
+      "file": "150-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A one-story detached accessory building of 120 square feet or less needs no permit under the residential code. Setbacks from property lines and roads still apply.",
+    "sections": [
+     565,
+     595
+    ],
+    "cites": [
+     {
+      "n": 565,
+      "name": "§ 150.002",
+      "file": "150-building-codes.md"
+     },
+     {
+      "n": 595,
+      "name": "§ 152.013",
+      "file": "152-installer-certification.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Smoke from burning rubbish, leaves or trash is a nuisance, except non-commercial cooking and recreational fire pits or grills. Burn bans by the county or fire district still apply.",
+    "sections": [
+     387,
+     151,
+     385
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 91.018",
+      "file": "91-nuisances.md"
+     },
+     {
+      "n": 151,
+      "name": "§ 51.010",
+      "file": "51-trash-and-refuse.md"
+     },
+     {
+      "n": 385,
+      "name": "§ 91.016",
+      "file": "91-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Nuisances are banned, including acts that substantially annoy the public's comfort or repose. Excessive dog barking is unlawful. Right-of-way work is barred 8 p.m. to 7 a.m. and weekends without approval.",
+    "sections": [
+     387,
+     348,
+     629
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 91.018",
+      "file": "91-nuisances.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 90.002",
+      "file": "90-dog-control.md"
+     },
+     {
+      "n": 629,
+      "name": "§ 153.036",
+      "file": "153-utility-work-in-rights-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be on streets, alleys or public places from 12 a.m. to 5 a.m. daily, unless with a parent or on an errand or job.",
+    "sections": [
+     549
+    ],
+    "cites": [
+     {
+      "n": 549,
+      "name": "§ 136.001",
+      "file": "136-curfew-and-minors.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds must be cut close to the ground; no height is set. Uncut weeds are a nuisance. After five days' notice the town may cut them and bill the owner.",
+    "sections": [
+     387,
+     388
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 91.018",
+      "file": "91-nuisances.md"
+     },
+     {
+      "n": 388,
+      "name": "§ 91.019",
+      "file": "91-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junked, discarded or partly wrecked vehicle left on a lot or adjoining right-of-way for over 20 days is a nuisance. Junkyards are allowed only in zoned districts.",
+    "sections": [
+     390
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 91.036",
+      "file": "91-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parked RVs and trailers may not house people or animals, except temporary sleeping on private land with permission: 14 days in a row, 30 a year.",
+    "sections": [
+     541
+    ],
+    "cites": [
+     {
+      "n": 541,
+      "name": "§ 134.008",
+      "file": "134-disorderly-conduct-and-loitering.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf cars need a driver 16 or older, are limited to designated roads of 35 mph or less, and may not use sidewalks. Insurance and night lights are required.",
+    "sections": [
+     327,
+     336
+    ],
+    "cites": [
+     {
+      "n": 327,
+      "name": "§ 72.003",
+      "file": "72-vehicle-operation-and-speed.md"
+     },
+     {
+      "n": 336,
+      "name": "§ 75.001",
+      "file": "75-vehicle-use-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Only permissible fireworks may be set off. Anyone under 16 may do so only with adult supervision.",
+    "sections": [
+     437,
+     438
+    ],
+    "cites": [
+     {
+      "n": 437,
+      "name": "§ 97.002",
+      "file": "97-fireworks.md"
+     },
+     {
+      "n": 438,
+      "name": "§ 97.003",
+      "file": "97-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog has caused bodily or serious injury, or death, to a person or domestic animal. Owning an aggressive dog is prohibited, except under conditions the code sets.",
+    "sections": [
+     347,
+     350
+    ],
+    "cites": [
+     {
+      "n": 347,
+      "name": "§ 90.001",
+      "file": "90-dog-control.md"
+     },
+     {
+      "n": 350,
+      "name": "§ 90.004",
+      "file": "90-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a transient sales permit from the Town Clerk, and must be 18 or older. Sellers may not enter homes uninvited or approach no-solicitors signs.",
+    "sections": [
+     459,
+     461,
+     458
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 112.004",
+      "file": "112-sales-permits.md"
+     },
+     {
+      "n": 461,
+      "name": "§ 112.006",
+      "file": "112-sales-permits.md"
+     },
+     {
+      "n": 458,
+      "name": "§ 112.003",
+      "file": "112-sales-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Town resident yard and garage sales under two days long, and under seven days in a year, are exempt from the chapter. Sales beyond those limits are not exempt.",
+    "sections": [
+     458
+    ],
+    "cites": [
+     {
+      "n": 458,
+      "name": "§ 112.003",
+      "file": "112-sales-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Any business not allowed in its district under the Land Development Code is a nuisance, so home businesses depend on zoning.",
+    "sections": [
+     387
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 91.018",
+      "file": "91-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is banned on town property unless allowed, and on private property except brief RV sleeping. Living or sleeping in a motor vehicle is banned.",
+    "sections": [
+     542,
+     541
+    ],
+    "cites": [
+     {
+      "n": 542,
+      "name": "§ 134.009",
+      "file": "134-disorderly-conduct-and-loitering.md"
+     },
+     {
+      "n": 541,
+      "name": "§ 134.008",
+      "file": "134-disorderly-conduct-and-loitering.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Swimming pool drainage may not go into the town's sewer under the general discharge rules.",
+    "sections": [
+     268
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 54.020",
+      "file": "54-wastewater-discharge-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings with unsafe exits, fire or flood damage, or deterioration that attracts children or crime can be declared dangerous. The owner then gets an order to repair, vacate or demolish.",
+    "sections": [
+     576,
+     579
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 151.002",
+      "file": "151-nuisance-abatement.md"
+     },
+     {
+      "n": 579,
+      "name": "§ 151.005",
+      "file": "151-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations can bring a fine up to $2,650, up to a year in jail, and each day is a separate offense. Some fines cap at $500 per occurrence.",
+    "sections": [
+     508,
+     120
+    ],
+    "cites": [
+     {
+      "n": 508,
+      "name": "§ 130.999",
+      "file": "130-criminal-attempts-and-accomplices.md"
+     },
+     {
+      "n": 120,
+      "name": "§ 34.007",
+      "file": "34-municipal-court.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Model Traffic Code (2020 edition), adopted by § 70.001.",
+   "International Building Code (2018), adopted by § 150.001.",
+   "International Residential Code (2018), adopted by § 150.002.",
+   "International Plumbing Code (2018), adopted by § 150.004.",
+   "National Electrical Code (2023), adopted by § 150.009."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 17,
+   "noise": 1,
+   "trash-and-burning": 47,
+   "parking-and-vehicles": 7,
+   "traffic": 28,
+   "streets-and-sidewalks": 60,
+   "building-and-permits": 51,
+   "zoning": 16,
+   "housing-and-rentals": 14,
+   "nuisances": 33,
+   "home-business": 1,
+   "business-licenses": 49,
+   "alcohol-and-tobacco": 25,
+   "fire-and-fireworks": 20,
+   "signs": 1,
+   "utilities": 136,
+   "taxes-and-fees": 46,
+   "parks-and-public-property": 40,
+   "public-offenses": 62,
+   "health": 31,
+   "emergencies": 12,
+   "enforcement": 86,
+   "government": 106
+  }
+ }
+}

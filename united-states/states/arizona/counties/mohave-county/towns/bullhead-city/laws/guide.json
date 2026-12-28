@@ -1,0 +1,713 @@
+{
+ "us-az-bullhead-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1569,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use this code and its organization",
+    "first": 23,
+    "last": 26,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-general-rules.md",
+    "label": "Title 1. Code adoption and general rules",
+    "name": "Code adoption and general rules",
+    "about": "Effective date, severability, interpreting words, general penalties",
+    "first": 43,
+    "last": 76,
+    "sections": 31
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-council-1.md",
+    "label": "Title 2. City government and council (part 1 of 2)",
+    "name": "City government and council",
+    "about": "Council terms, elections, vacancies, meetings, magistrate court, records",
+    "part": 1,
+    "parts": 2,
+    "first": 79,
+    "last": 170,
+    "sections": 82
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-council-2.md",
+    "label": "Title 2. City government and council (part 2 of 2)",
+    "name": "City government and council",
+    "about": "City clerk, commissions, city manager, strikes, arbitration, rules",
+    "part": 2,
+    "parts": 2,
+    "first": 172,
+    "last": 259,
+    "sections": 68
+   },
+   {
+    "key": "3",
+    "file": "03-city-taxes-and-fees.md",
+    "label": "Title 3. City taxes and fees",
+    "name": "City taxes and fees",
+    "about": "Transaction privilege tax, tax returns, liens, collection fees, competitive bidding",
+    "first": 263,
+    "last": 377,
+    "sections": 103
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-1.md",
+    "label": "Title 5. Business licenses (part 1 of 3)",
+    "name": "Business licenses",
+    "about": "License issuance, penalties, itinerant vendors, special events, massage practitioners",
+    "part": 1,
+    "parts": 3,
+    "first": 381,
+    "last": 467,
+    "sections": 79
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-2.md",
+    "label": "Title 5. Business licenses (part 2 of 3)",
+    "name": "Business licenses",
+    "about": "Sexually oriented business licenses, pawnbrokers, secondhand dealers, peddlers",
+    "part": 2,
+    "parts": 3,
+    "first": 469,
+    "last": 530,
+    "sections": 59
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-3.md",
+    "label": "Title 5. Business licenses (part 3 of 3)",
+    "name": "Business licenses",
+    "about": "Medical marijuana permits, insurance, permit revocation, appeals, penalties",
+    "part": 3,
+    "parts": 3,
+    "first": 532,
+    "last": 573,
+    "sections": 38
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, rabies vaccination, animals at large, vicious animals, chickens",
+    "first": 576,
+    "last": 623,
+    "sections": 43
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-1.md",
+    "label": "Title 8. Health and sanitation (part 1 of 2)",
+    "name": "Health and sanitation",
+    "about": "False alarm penalties, noise, graffiti, abatement liens, smoking",
+    "part": 1,
+    "parts": 2,
+    "first": 627,
+    "last": 688,
+    "sections": 59
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-2.md",
+    "label": "Title 8. Health and sanitation (part 2 of 2)",
+    "name": "Health and sanitation",
+    "about": "Colorado River water waste, trash collection, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 690,
+    "last": 718,
+    "sections": 26
+   },
+   {
+    "key": "9",
+    "file": "09-public-peace-and-safety.md",
+    "label": "Title 9. Public peace and safety",
+    "name": "Public peace and safety",
+    "about": "Noise, curfews, fireworks, littering, handbills, dangerous construction, bus stops",
+    "first": 722,
+    "last": 766,
+    "sections": 40
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signs, speed limits, parking, abandoned vehicles, sleeping on public land",
+    "first": 769,
+    "last": 815,
+    "sections": 43
+   },
+   {
+    "key": "12",
+    "file": "12-parks-and-parades.md",
+    "label": "Title 12. Parks and parades",
+    "name": "Parks and parades",
+    "about": "Park hours, dogs, fires, parade permits, right-of-way permits, public works construction",
+    "first": 819,
+    "last": 857,
+    "sections": 37
+   },
+   {
+    "key": "13",
+    "file": "13-utilities-and-sewer-1.md",
+    "label": "Title 13. Utilities and sewer (part 1 of 2)",
+    "name": "Utilities and sewer",
+    "about": "Utility service agreements, billing, shutoffs, liens, sewer discharge limits",
+    "part": 1,
+    "parts": 2,
+    "first": 860,
+    "last": 917,
+    "sections": 54
+   },
+   {
+    "key": "13",
+    "file": "13-utilities-and-sewer-2.md",
+    "label": "Title 13. Utilities and sewer (part 2 of 2)",
+    "name": "Utilities and sewer",
+    "about": "Water meters, backflow prevention, sewer enforcement, public transit fares",
+    "part": 2,
+    "parts": 2,
+    "first": 920,
+    "last": 957,
+    "sections": 34
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-construction-codes-1.md",
+    "label": "Title 15. Building and construction codes (part 1 of 2)",
+    "name": "Building and construction codes",
+    "about": "Building permits, fees, building and electrical codes, property boundaries, certificates of occupancy",
+    "part": 1,
+    "parts": 2,
+    "first": 962,
+    "last": 1031,
+    "sections": 54
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-construction-codes-2.md",
+    "label": "Title 15. Building and construction codes (part 2 of 2)",
+    "name": "Building and construction codes",
+    "about": "Floodplain rules, water allocations, water resources fee, property posting, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 1032,
+    "last": 1121,
+    "sections": 82
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-land-splits-1.md",
+    "label": "Title 16. Subdivisions and land splits (part 1 of 2)",
+    "name": "Subdivisions and land splits",
+    "about": "Plat definitions, land split maps, parcel plats, preliminary plat submittals, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 1124,
+    "last": 1226,
+    "sections": 95
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-land-splits-2.md",
+    "label": "Title 16. Subdivisions and land splits (part 2 of 2)",
+    "name": "Subdivisions and land splits",
+    "about": "Condominium conversion, street design, utilities, water supply, financial assurances",
+    "part": 2,
+    "parts": 2,
+    "first": 1228,
+    "last": 1281,
+    "sections": 47
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-1.md",
+    "label": "Title 17. Zoning and land use (part 1 of 5)",
+    "name": "Zoning and land use",
+    "about": "Zoning definitions, guest houses, medical marijuana, residential care homes, parking lots",
+    "part": 1,
+    "parts": 5,
+    "first": 1284,
+    "last": 1488,
+    "sections": 204
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-2.md",
+    "label": "Title 17. Zoning and land use (part 2 of 5)",
+    "name": "Zoning and land use",
+    "about": "Building heights, yards, home occupations, off-street parking, landscaping, zoning commission action",
+    "part": 2,
+    "parts": 5,
+    "first": 1491,
+    "last": 1603,
+    "sections": 105
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-3.md",
+    "label": "Title 17. Zoning and land use (part 3 of 5)",
+    "name": "Zoning and land use",
+    "about": "Conditional use permits, signs, performance standards, noise overlay, height limits",
+    "part": 3,
+    "parts": 5,
+    "first": 1605,
+    "last": 1691,
+    "sections": 79
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-4.md",
+    "label": "Title 17. Zoning and land use (part 4 of 5)",
+    "name": "Zoning and land use",
+    "about": "Density, parking, fees, yards, sign rules, political and message signs",
+    "part": 4,
+    "parts": 5,
+    "first": 1693,
+    "last": 1756,
+    "sections": 57
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-5.md",
+    "label": "Title 17. Zoning and land use (part 5 of 5)",
+    "name": "Zoning and land use",
+    "about": "Landscaping, parking, planning commission, zoning administrator, appeals",
+    "part": 5,
+    "parts": 5,
+    "first": 1758,
+    "last": 1928,
+    "sections": 48
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Single-family homes need lidded containers, emptied at least twice a week. Set out no earlier than 8 a.m. the day before collection; remove by 8 a.m. the day after.",
+    "sections": [
+     1497,
+     703
+    ],
+    "cites": [
+     {
+      "n": 1497,
+      "name": "§ 17.06.060",
+      "file": "17-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 703,
+      "name": "§ 8.16.070",
+      "file": "08-health-and-sanitation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Pay the license fee within 30 days of getting a dog. Dogs may not run at large; leashes of six feet or less with a person in control are allowed.",
+    "sections": [
+     601,
+     596
+    ],
+    "cites": [
+     {
+      "n": 601,
+      "name": "§ 6.08.080",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 596,
+      "name": "§ 6.08.040",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Single-family lots: 4 feet in front yards, 6 feet in side and rear yards; gates may add 2 feet. Within 25 feet of a street corner, 3 feet.",
+    "sections": [
+     1502
+    ],
+    "cites": [
+     {
+      "n": 1502,
+      "name": "§ 17.06.110",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise that disturbs neighbors is unlawful, and noise after 10 p.m. (11 p.m. Friday and Saturday) until 5 a.m. is presumed unreasonable.",
+    "sections": [
+     655,
+     656
+    ],
+    "cites": [
+     {
+      "n": 655,
+      "name": "§ 8.08.110",
+      "file": "08-health-and-sanitation-1.md"
+     },
+     {
+      "n": 656,
+      "name": "§ 8.08.115",
+      "file": "08-health-and-sanitation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junked, dismantled or inoperable vehicle may not be kept unsheltered on any lot in the city, and may not be kept on city streets or rights-of-way.",
+    "sections": [
+     644,
+     642
+    ],
+    "cites": [
+     {
+      "n": 644,
+      "name": "§ 8.08.050",
+      "file": "08-health-and-sanitation-1.md"
+     },
+     {
+      "n": 642,
+      "name": "§ 8.08.030",
+      "file": "08-health-and-sanitation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Recreational vehicles, trailers and boats may not park on any street more than 48 hours. Trucks over one ton are barred from streets 6 p.m. to 6 a.m.",
+    "sections": [
+     795
+    ],
+    "cites": [
+     {
+      "n": 795,
+      "name": "§ 10.12.060",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before construction that needs one. One-story sheds up to 120 square feet with no electrical, mechanical or plumbing are exempt.",
+    "sections": [
+     964,
+     982
+    ],
+    "cites": [
+     {
+      "n": 964,
+      "name": "§ 15.04.030",
+      "file": "15-building-and-construction-codes-1.md"
+     },
+     {
+      "n": 982,
+      "name": "§ 15.12.010",
+      "file": "15-building-and-construction-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In single-family zones, buildings in required yards max 15 feet. Elsewhere, up to the house height or 25 feet, whichever is greater. Front-half detached buildings need house setbacks.",
+    "sections": [
+     1507
+    ],
+    "cites": [
+     {
+      "n": 1507,
+      "name": "§ 17.06.140",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools need code enclosures. Single-family: side or rear yards, or front yards on lots over ten thousand square feet. Other zones: side or rear yards, 25 feet from property lines.",
+    "sections": [
+     1510,
+     1000
+    ],
+    "cites": [
+     {
+      "n": 1510,
+      "name": "§ 17.06.170",
+      "file": "17-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 1000,
+      "name": "§ 15.30.010",
+      "file": "15-building-and-construction-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Single-family zones: up to six hens on the first half acre; six more per extra half acre. No roosters. Enclosures in rear or side yards, 10 feet from property lines.",
+    "sections": [
+     619
+    ],
+    "cites": [
+     {
+      "n": 619,
+      "name": "§ 6.12.075",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks only May 4-6, June 24-July 6 and Dec 26-Jan 4, 8:01 a.m. to 10:59 p.m., extended to 1 a.m. on Dec 31-Jan 1 and July 4-5.",
+    "sections": [
+     761
+    ],
+    "cites": [
+     {
+      "n": 761,
+      "name": "§ 9.24.020",
+      "file": "09-public-peace-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Allowed in residential districts: up to six sales per property a year, each up to three days, daylight hours only. Items stay in a garage or storage building between sales.",
+    "sections": [
+     1525
+    ],
+    "cites": [
+     {
+      "n": 1525,
+      "name": "§ 17.06.300",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed in homes if it stays inside the dwelling or accessory building. No outside signs, displays or storage, no non-family employees, and no added customer parking.",
+    "sections": [
+     1524,
+     1377
+    ],
+    "cites": [
+     {
+      "n": 1524,
+      "name": "§ 17.06.290",
+      "file": "17-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 1377,
+      "name": "§ 17.04.400",
+      "file": "17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a vacation rental needs an annual city permit, a two hundred fifty dollar nonrefundable fee, at least one million dollars of liability insurance, and county registration. Renting without one is prohibited.",
+    "sections": [
+     562,
+     561
+    ],
+    "cites": [
+     {
+      "n": 562,
+      "name": "§ 5.40.030",
+      "file": "05-business-licenses-3.md"
+     },
+     {
+      "n": 561,
+      "name": "§ 5.40.020",
+      "file": "05-business-licenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes, door-to-door sellers must register with finance and get a photo ID card and pay an annual fee. Charity solicitors register but pay no fee.",
+    "sections": [
+     521,
+     522
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 5.24.020",
+      "file": "05-business-licenses-2.md"
+     },
+     {
+      "n": 522,
+      "name": "§ 5.24.030",
+      "file": "05-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 14: no loitering away from home 10 p.m. to 5 a.m. Ages fourteen to under eighteen: midnight to 5 a.m. weekdays; 1 to 5 a.m. weekends and holidays. Accompanied minors are exempt.",
+    "sections": [
+     755
+    ],
+    "cites": [
+     {
+      "n": 755,
+      "name": "§ 9.16.010",
+      "file": "09-public-peace-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "RVs can't be slept in outside RV parks, except at a home 14 days a year. Tents or vehicles on public land are barred unless homeless people outnumber shelter beds.",
+    "sections": [
+     1526,
+     798
+    ],
+    "cites": [
+     {
+      "n": 1526,
+      "name": "§ 17.06.310",
+      "file": "17-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 798,
+      "name": "§ 10.12.090",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed public places and workplaces with ten or more employees, except designated smoking areas. Private homes, bars, hotel rooms and private clubs are exempt.",
+    "sections": [
+     681,
+     683
+    ],
+    "cites": [
+     {
+      "n": 681,
+      "name": "§ 8.12.030",
+      "file": "08-health-and-sanitation-1.md"
+     },
+     {
+      "n": 683,
+      "name": "§ 8.12.050",
+      "file": "08-health-and-sanitation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings must avoid deterioration that threatens safety or looks blighted. Unfinished work with an expired permit needs a new or demolition permit within 30 days of city notice.",
+    "sections": [
+     1095,
+     975
+    ],
+    "cites": [
+     {
+      "n": 1095,
+      "name": "§ 15.54.040",
+      "file": "15-building-and-construction-codes-2.md"
+     },
+     {
+      "n": 975,
+      "name": "§ 15.04.125",
+      "file": "15-building-and-construction-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no stated penalty are Class 1 misdemeanors: a fine up to two thousand five hundred dollars, up to six months' imprisonment, or both. Each day counts as a separate offense.",
+    "sections": [
+     74
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "§ 1.08.010",
+      "file": "01-code-adoption-and-general-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "grass-height",
+   "burning",
+   "golf-carts",
+   "snow"
+  ],
+  "missing": [
+   "The 2018 International Building Code, with city changes, adopted by § 15.12.010.",
+   "The 2018 International Residential Code for one- and two-family homes, adopted by § 15.14.010.",
+   "The 2018 International Swimming Pool and Spa Code, with Arizona Department of Environmental Quality pool rules that override it, adopted by § 15.30.010.",
+   "The comprehensive fee schedule, a 1998 document setting license, permit and late fees, adopted by § 3.40.010.",
+   "The FEMA flood insurance study for Mohave County, dated December 30, 2020, adopted by § 15.36.070."
+  ],
+  "topics": {
+   "pets-and-animals": 53,
+   "yards-and-weeds": 26,
+   "fences": 16,
+   "noise": 15,
+   "trash-and-burning": 45,
+   "parking-and-vehicles": 56,
+   "traffic": 63,
+   "streets-and-sidewalks": 84,
+   "building-and-permits": 147,
+   "zoning": 457,
+   "housing-and-rentals": 100,
+   "nuisances": 67,
+   "home-business": 3,
+   "business-licenses": 186,
+   "alcohol-and-tobacco": 31,
+   "fire-and-fireworks": 12,
+   "signs": 33,
+   "utilities": 150,
+   "taxes-and-fees": 107,
+   "parks-and-public-property": 73,
+   "public-offenses": 62,
+   "health": 36,
+   "emergencies": 38,
+   "enforcement": 191,
+   "government": 280
+  }
+ }
+}

@@ -1,0 +1,718 @@
+{
+ "us-az-clifton-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 420,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code title, definitions, severability, repealed ordinances, general penalties",
+    "first": 5,
+    "last": 24,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-council-and-elections.md",
+    "label": "Chapter 30. Council and elections",
+    "name": "Council and elections",
+    "about": "Mayor and council duties, vacancies, elections, initiative and referendum, meetings, ordinances",
+    "first": 26,
+    "last": 67,
+    "sections": 40
+   },
+   {
+    "key": "31",
+    "file": "31-planning-agency-and-fees.md",
+    "label": "Chapter 31. Planning agency and fees",
+    "name": "Planning agency and fees",
+    "about": "Town council designated as planning agency, schedule of fees",
+    "first": 70,
+    "last": 71,
+    "sections": 2
+   },
+   {
+    "key": "32",
+    "file": "32-town-officers-and-employees.md",
+    "label": "Chapter 32. Town officers and employees",
+    "name": "Town officers and employees",
+    "about": "Town manager, clerk, police chief, attorney, employee conditions, legal defense",
+    "first": 77,
+    "last": 102,
+    "sections": 26
+   },
+   {
+    "key": "33",
+    "file": "33-town-purchasing-and-bidding.md",
+    "label": "Chapter 33. Town purchasing and bidding",
+    "name": "Town purchasing and bidding",
+    "about": "Bidding, lowest responsible bidder, performance bonds, emergency purchases, professional services",
+    "first": 104,
+    "last": 113,
+    "sections": 10
+   },
+   {
+    "key": "34",
+    "file": "34-municipal-court.md",
+    "label": "Chapter 34. Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, proceedings, user charges, judge appointment, hearing officers, penalties",
+    "first": 117,
+    "last": 123,
+    "sections": 7
+   },
+   {
+    "key": "35",
+    "file": "35-police-and-fire-departments.md",
+    "label": "Chapter 35. Police and fire departments",
+    "name": "Police and fire departments",
+    "about": "Police duties, firefighter appointments, fire chief orders, fire alarms, rewards",
+    "first": 127,
+    "last": 145,
+    "sections": 18
+   },
+   {
+    "key": "36",
+    "file": "36-town-tax-code.md",
+    "label": "Chapter 36. Town tax code",
+    "name": "Town tax code",
+    "about": "Adoption of the model tax code and amending ordinances",
+    "first": 147,
+    "last": 147,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "50-garbage-and-refuse-collection.md",
+    "label": "Chapter 50. Garbage and refuse collection",
+    "name": "Garbage and refuse collection",
+    "about": "Refuse collection system, service charges, garbage disposal, containers, hazardous waste, enforcement",
+    "first": 150,
+    "last": 159,
+    "sections": 10
+   },
+   {
+    "key": "51",
+    "file": "51-sewer-system.md",
+    "label": "Chapter 51. Sewer system",
+    "name": "Sewer system",
+    "about": "Sewer connections, user charges, prohibited wastes, manholes, sewage tests, enforcement",
+    "first": 163,
+    "last": 194,
+    "sections": 31
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-enforcement.md",
+    "label": "Chapter 70. Traffic enforcement",
+    "name": "Traffic enforcement",
+    "about": "Police traffic duties, accident investigations and reports, civil traffic violations",
+    "first": 197,
+    "last": 203,
+    "sections": 7
+   },
+   {
+    "key": "71",
+    "file": "71-traffic-rules.md",
+    "label": "Chapter 71. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Traffic signs, crosswalks, one-way streets, intersections, distracted driving, unattended vehicles",
+    "first": 205,
+    "last": 218,
+    "sections": 14
+   },
+   {
+    "key": "72",
+    "file": "72-parking-rules.md",
+    "label": "Chapter 72. Parking rules",
+    "name": "Parking rules",
+    "about": "Parking methods, sidewalks, disabled spaces, school zones, vehicle repairs, prohibited parking",
+    "first": 220,
+    "last": 232,
+    "sections": 13
+   },
+   {
+    "key": "73",
+    "file": "73-engine-brake-ban.md",
+    "label": "Chapter 73. Engine brake ban",
+    "name": "Engine brake ban",
+    "about": "Banned unmuffled compression brakes, brake definitions",
+    "first": 234,
+    "last": 235,
+    "sections": 2
+   },
+   {
+    "key": "74",
+    "file": "74-motorized-play-vehicles.md",
+    "label": "Chapter 74. Motorized play vehicles",
+    "name": "Motorized play vehicles",
+    "about": "Motorized play vehicles, scooters, pocket bikes, motorized skateboards",
+    "first": 237,
+    "last": 237,
+    "sections": 1
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Animal cruelty, impoundment, dangerous animals, rabies vaccination, animal licenses, kennels",
+    "first": 244,
+    "last": 276,
+    "sections": 32
+   },
+   {
+    "key": "91",
+    "file": "91-fire-code.md",
+    "label": "Chapter 91. Fire code",
+    "name": "Fire code",
+    "about": "International Fire Code, 2009 edition, fire and explosion safety",
+    "first": 278,
+    "last": 278,
+    "sections": 1
+   },
+   {
+    "key": "93",
+    "file": "93-litter-and-property-cleanup.md",
+    "label": "Chapter 93. Litter and property cleanup",
+    "name": "Litter and property cleanup",
+    "about": "Litter, property maintenance, abatement notices, appeals, liens and assessments",
+    "first": 281,
+    "last": 297,
+    "sections": 17
+   },
+   {
+    "key": "94",
+    "file": "94-trees-and-hedges.md",
+    "label": "Chapter 94. Trees and hedges",
+    "name": "Trees and hedges",
+    "about": "Trimming trees and hedges, injury to trees, trees outside property line",
+    "first": 299,
+    "last": 302,
+    "sections": 4
+   },
+   {
+    "key": "110",
+    "file": "110.md",
+    "label": "Chapter 110",
+    "name": "",
+    "about": "License required, issuance, fees, posting, revocation, notice of hearing, appeal",
+    "first": 305,
+    "last": 314,
+    "sections": 10
+   },
+   {
+    "key": "111",
+    "file": "111-street-and-sidewalk-selling.md",
+    "label": "Chapter 111. Street and sidewalk selling",
+    "name": "Street and sidewalk selling",
+    "about": "Permission to sell on streets or sidewalks, posted signs",
+    "first": 316,
+    "last": 317,
+    "sections": 2
+   },
+   {
+    "key": "112",
+    "file": "112-cable-television-licenses.md",
+    "label": "Chapter 112. Cable television licenses",
+    "name": "Cable television licenses",
+    "about": "Cable service definitions, license required, license proposals",
+    "first": 319,
+    "last": 321,
+    "sections": 3
+   },
+   {
+    "key": "113",
+    "file": "113-wireless-facilities.md",
+    "label": "Chapter 113. Wireless facilities",
+    "name": "Wireless facilities",
+    "about": "Small wireless facilities, microcell equipment on strands, general provisions, penalty",
+    "first": 323,
+    "last": 330,
+    "sections": 8
+   },
+   {
+    "key": "114",
+    "file": "114.md",
+    "label": "Chapter 114",
+    "name": "",
+    "about": "Licensing, reports to law enforcement, record retention, fees, fines",
+    "first": 332,
+    "last": 338,
+    "sections": 7
+   },
+   {
+    "key": "130",
+    "file": "130-public-nuisances.md",
+    "label": "Chapter 130. Public nuisances",
+    "name": "Public nuisances",
+    "about": "Dangerous construction, fences, fireworks, noise, offensive businesses, parks hours, trailer courts",
+    "first": 340,
+    "last": 361,
+    "sections": 22
+   },
+   {
+    "key": "150",
+    "file": "150-property-address-posting.md",
+    "label": "Chapter 150. Property address posting",
+    "name": "Property address posting",
+    "about": "Every property with a structure must post its street address",
+    "first": 364,
+    "last": 364,
+    "sections": 1
+   },
+   {
+    "key": "151",
+    "file": "151-building-codes.md",
+    "label": "Chapter 151. Building codes",
+    "name": "Building codes",
+    "about": "International Building Code, plumbing and mechanical codes, permit fees, street assessments",
+    "first": 367,
+    "last": 385,
+    "sections": 19
+   },
+   {
+    "key": "152",
+    "file": "152-historic-preservation.md",
+    "label": "Chapter 152. Historic preservation",
+    "name": "Historic preservation",
+    "about": "Landmark designations, historic districts, certificates of appropriateness, hardship, maintenance, appeals",
+    "first": 387,
+    "last": 400,
+    "sections": 14
+   },
+   {
+    "key": "153",
+    "file": "153-parks-rules-and-permits.md",
+    "label": "Chapter 153. Parks rules and permits",
+    "name": "Parks rules and permits",
+    "about": "Park permits, fees, dog leashes, alcohol, signs, event insurance",
+    "first": 403,
+    "last": 416,
+    "sections": 14
+   },
+   {
+    "key": "154",
+    "file": "154-floodplain-development.md",
+    "label": "Chapter 154. Floodplain development",
+    "name": "Floodplain development",
+    "about": "Special flood hazard areas, floodway standards, permits, variances, floodplain review board",
+    "first": 423,
+    "last": 449,
+    "sections": 26
+   },
+   {
+    "key": "155",
+    "file": "155-subdivisions.md",
+    "label": "Chapter 155. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Plats, preliminary and final approval, street names, lot planning, engineering plans",
+    "first": 452,
+    "last": 490,
+    "sections": 38
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over four months must be licensed, except visitors staying 30 days or less. Off the owner's property, dogs need a leash six feet or less.",
+    "sections": [
+     269,
+     253
+    ],
+    "cites": [
+     {
+      "n": 269,
+      "name": "§ 90.060",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 90.010",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping livestock or poultry inside town limits is unlawful unless it is in a corral or other suitable enclosure, and they may not run at large.",
+    "sections": [
+     248
+    ],
+    "cites": [
+     {
+      "n": 248,
+      "name": "§ 90.005",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Dump refuse only at town-designated locations. Residents may contract with the town for collection; extra refuse must be disposed of lawfully.",
+    "sections": [
+     157,
+     151
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 50.08",
+      "file": "50-garbage-and-refuse-collection.md"
+     },
+     {
+      "n": 151,
+      "name": "§ 50.02",
+      "file": "50-garbage-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, brush or grass over six inches tall count as litter. Keeping litter, or any public nuisance, on property you control is unlawful.",
+    "sections": [
+     281,
+     282
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 93.01",
+      "file": "93-litter-and-property-cleanup.md"
+     },
+     {
+      "n": 282,
+      "name": "§ 93.02",
+      "file": "93-litter-and-property-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners or tenants beside a public sidewalk must clear its snow and ice. After notice allowing up to 24 hours, the town may clear it and charge the property.",
+    "sections": [
+     353
+    ],
+    "cites": [
+     {
+      "n": 353,
+      "name": "§ 130.14",
+      "file": "130-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning rubbish or garbage within town limits is unlawful. Rubbish includes leaves, brush and weeds.",
+    "sections": [
+     157,
+     150
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 50.08",
+      "file": "50-garbage-and-refuse-collection.md"
+     },
+     {
+      "n": 150,
+      "name": "§ 50.01",
+      "file": "50-garbage-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Businesses and places of amusement may not play music loudly enough to disturb others; that is a public nuisance. Vehicle-mounted loudspeakers need Chief of Police permission.",
+    "sections": [
+     346
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 130.07",
+      "file": "130-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be on streets or public places from 10 p.m. to 5 a.m. unless accompanied by a parent or guardian, with exceptions. The Mayor may also impose emergency curfews.",
+    "sections": [
+     345,
+     38
+    ],
+    "cites": [
+     {
+      "n": 345,
+      "name": "§ 130.06",
+      "file": "130-public-nuisances.md"
+     },
+     {
+      "n": 38,
+      "name": "§ 30.023",
+      "file": "30-council-and-elections.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code is a Class One misdemeanor: a fine up to $2,500, up to six months in jail, or both. Each day of a continuing violation counts as a separate offense.",
+    "sections": [
+     24
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Having fireworks for display or amusement is unlawful, except a permitted pyrotechnic display in parks or open spaces. Fireworks are banned on park grounds.",
+    "sections": [
+     344,
+     407
+    ],
+    "cites": [
+     {
+      "n": 344,
+      "name": "§ 130.05",
+      "file": "130-public-nuisances.md"
+     },
+     {
+      "n": 407,
+      "name": "§ 153.05",
+      "file": "153-parks-rules-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In town parks, camping is banned outside authorized areas. Using a house trailer or similar vehicle as a dwelling is unlawful except on town-approved ground or licensed camps.",
+    "sections": [
+     407,
+     361
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 153.05",
+      "file": "153-parks-rules-and-permits.md"
+     },
+     {
+      "n": 361,
+      "name": "§ 130.22",
+      "file": "130-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "In town parks, smoking is allowed only where proper containers are provided. The shown rules do not address vaping or smoking elsewhere.",
+    "sections": [
+     407
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 153.05",
+      "file": "153-parks-rules-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a permit to dig up a street or connect to the town sewer?",
+    "a": "Digging in a public street, alley or right-of-way needs a Public Works permit first. Digging up a street to connect to the town sewer also needs one.",
+    "sections": [
+     341,
+     179
+    ],
+    "cites": [
+     {
+      "n": 341,
+      "name": "§ 130.02",
+      "file": "130-public-nuisances.md"
+     },
+     {
+      "n": 179,
+      "name": "§ 51.42",
+      "file": "51-sewer-system.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pool water may not go into the sanitary sewer. Pool chemicals may not go in refuse containers; residents call the Public Works Director for disposal.",
+    "sections": [
+     188,
+     158
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 51.60",
+      "file": "51-sewer-system.md"
+     },
+     {
+      "n": 158,
+      "name": "§ 50.09",
+      "file": "50-garbage-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Most listed businesses pay a $20 yearly license fee, and any unlisted business pays $20.",
+    "sections": [
+     312
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 110.08",
+      "file": "110.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Can I sell door to door?",
+    "a": "Peddlers pay a $100 yearly license fee. Solicitors may not knock where a 'no peddlers, solicitors or canvassers' sign is posted.",
+    "sections": [
+     312,
+     317
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 110.08",
+      "file": "110.md"
+     },
+     {
+      "n": 317,
+      "name": "§ 111.02",
+      "file": "111-street-and-sidewalk-selling.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle without current plates that is inoperable, stripped or junked counts as abandoned. Abandoned cars count as litter, and maintaining a public nuisance on your property is unlawful.",
+    "sections": [
+     281,
+     282
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 93.01",
+      "file": "93-litter-and-property-cleanup.md"
+     },
+     {
+      "n": 282,
+      "name": "§ 93.02",
+      "file": "93-litter-and-property-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building is unsafe if it lacks exits, is a fire hazard, or is vacant for a long time and not secured. The Uniform Code for Abatement of Dangerous Buildings is also adopted.",
+    "sections": [
+     282,
+     374
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 93.02",
+      "file": "93-litter-and-property-cleanup.md"
+     },
+     {
+      "n": 374,
+      "name": "§ 151.08",
+      "file": "151-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Police or Animal Control may kill a dangerous animal to protect people or property. A vicious animal is destroyed only on a Magistrate order after notice and hearing.",
+    "sections": [
+     250
+    ],
+    "cites": [
+     {
+      "n": 250,
+      "name": "§ 90.007",
+      "file": "90-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "sheds",
+   "garage-sales",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "International Building Code (2009 edition), which governs erection and alteration of buildings and structures, adopted by § 151.01."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 4,
+   "fences": 2,
+   "noise": 4,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 17,
+   "traffic": 30,
+   "streets-and-sidewalks": 49,
+   "building-and-permits": 30,
+   "zoning": 49,
+   "housing-and-rentals": 3,
+   "nuisances": 29,
+   "business-licenses": 23,
+   "alcohol-and-tobacco": 2,
+   "fire-and-fireworks": 14,
+   "signs": 2,
+   "utilities": 48,
+   "taxes-and-fees": 24,
+   "parks-and-public-property": 17,
+   "public-offenses": 27,
+   "health": 17,
+   "emergencies": 29,
+   "enforcement": 52,
+   "government": 102
+  }
+ }
+}

@@ -1,0 +1,603 @@
+{
+ "us-co-city-of-creede-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 657,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adoption ordinance, secondary codes by reference, repeal of prior ordinances, penalties",
+    "first": 5,
+    "last": 5,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-general-penalties.md",
+    "label": "Title 1. Code adoption and general penalties",
+    "name": "Code adoption and general penalties",
+    "about": "Code adoption, publication of ordinances, general penalties, altering the code, emergency entry",
+    "first": 11,
+    "last": 48,
+    "sections": 35
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-elections.md",
+    "label": "Title 2. City government and elections",
+    "name": "City government and elections",
+    "about": "Elections, council meetings, municipal court, reserve police, outside fire protection",
+    "first": 52,
+    "last": 142,
+    "sections": 84
+   },
+   {
+    "key": "4",
+    "file": "04-taxes-funds-and-purchasing.md",
+    "label": "Title 4. Taxes, funds and purchasing",
+    "name": "Taxes, funds and purchasing",
+    "about": "Fund creation, sales tax, collection and penalties, purchasing bids, surplus stock",
+    "first": 146,
+    "last": 178,
+    "sections": 30
+   },
+   {
+    "key": "5",
+    "file": "05-cable-television-franchise.md",
+    "label": "Title 5. Cable television franchise",
+    "name": "Cable television franchise",
+    "about": "Franchise grant and payments, facility location, service restoration, inspections, removal of equipment",
+    "first": 181,
+    "last": 226,
+    "sections": 46
+   },
+   {
+    "key": "6",
+    "file": "06.md",
+    "label": "Title 6",
+    "name": "",
+    "about": "Suspension or revocation, optional premises, educational requirements, revocable permits, insurance, fees",
+    "first": 230,
+    "last": 247,
+    "sections": 17
+   },
+   {
+    "key": "7",
+    "file": "07-nuisances-and-animals.md",
+    "label": "Title 7. Nuisances and animals",
+    "name": "Nuisances and animals",
+    "about": "Nuisance penalties, littering, garbage, inoperable vehicles, dog confinement, rabies inoculation",
+    "first": 253,
+    "last": 335,
+    "sections": 78
+   },
+   {
+    "key": "8",
+    "file": "08-traffic-and-parking.md",
+    "label": "Title 8. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking bans, Willow Creek Flume rules, speed and right-of-way, rallies, off-highway vehicles",
+    "first": 340,
+    "last": 359,
+    "sections": 19
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-development-code-1.md",
+    "label": "Title 9. Zoning and development code (part 1 of 4)",
+    "name": "Zoning and development code",
+    "about": "Enforcement, zoning amendments, subdivisions, special review uses, board of adjustments, right-of-way vacation",
+    "part": 1,
+    "parts": 4,
+    "first": 362,
+    "last": 400,
+    "sections": 38
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-development-code-2.md",
+    "label": "Title 9. Zoning and development code (part 2 of 4)",
+    "name": "Zoning and development code",
+    "about": "Zoning districts, use rules, streets, sidewalks, easements, school sites, lighting, potable water",
+    "part": 2,
+    "parts": 4,
+    "first": 401,
+    "last": 439,
+    "sections": 39
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-development-code-3.md",
+    "label": "Title 9. Zoning and development code (part 3 of 4)",
+    "name": "Zoning and development code",
+    "about": "Recreational vehicle parks, park standards, refuse, fire protection, licensing and inspection",
+    "part": 3,
+    "parts": 4,
+    "first": 440,
+    "last": 469,
+    "sections": 30
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-development-code-4.md",
+    "label": "Title 9. Zoning and development code (part 4 of 4)",
+    "name": "Zoning and development code",
+    "about": "Three-mile plan, annexation petitions and elections, disconnection petitions and standards, tax liabilities",
+    "part": 4,
+    "parts": 4,
+    "first": 470,
+    "last": 484,
+    "sections": 15
+   },
+   {
+    "key": "10",
+    "file": "10-crimes-and-public-order.md",
+    "label": "Title 10. Crimes and public order",
+    "name": "Crimes and public order",
+    "about": "Theft, false alarms, public indecency, alcohol to minors, weapons, camping, fireworks, animal cruelty",
+    "first": 490,
+    "last": 591,
+    "sections": 98
+   },
+   {
+    "key": "11",
+    "file": "11-sidewalks-and-public-property.md",
+    "label": "Title 11. Sidewalks and public property",
+    "name": "Sidewalks and public property",
+    "about": "Sidewalk repair, snow and ice removal, sidewalk displays, permits, penalties",
+    "first": 595,
+    "last": 603,
+    "sections": 9
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-utilities.md",
+    "label": "Title 13. Water and sewer utilities",
+    "name": "Water and sewer utilities",
+    "about": "Tap permits, unauthorized connections, system development fees, drainage service charges, swimming pools",
+    "first": 609,
+    "last": 680,
+    "sections": 69
+   },
+   {
+    "key": "15",
+    "file": "15-annexation-rules.md",
+    "label": "Title 15. Annexation rules",
+    "name": "Annexation rules",
+    "about": "Annexation petitions, impact reports, annexation ordinance, final submission",
+    "first": 683,
+    "last": 688,
+    "sections": 6
+   },
+   {
+    "key": "18",
+    "file": "18-permits-and-outdoor-lighting.md",
+    "label": "Title 18. Permits and outdoor lighting",
+    "name": "Permits and outdoor lighting",
+    "about": "Building and development permits, revocable permits, nuisance declarations, penalties, outdoor lighting",
+    "first": 699,
+    "last": 737,
+    "sections": 34
+   },
+   {
+    "key": "19",
+    "file": "19.md",
+    "label": "Title 19",
+    "name": "",
+    "about": "Permit procedures, operating restrictions, permit denial, revocation and suspension, transfers",
+    "first": 740,
+    "last": 748,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens are allowed only if kept securely in a pen or building. They may not run loose or go onto a neighbor's property.",
+    "sections": [
+     320,
+     484
+    ],
+    "cites": [
+     {
+      "n": 320,
+      "name": "§ 7-7-70",
+      "file": "07-nuisances-and-animals.md"
+     },
+     {
+      "n": 484,
+      "name": "§ 9-9-10",
+      "file": "09-zoning-and-development-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large. Off the owner's premises, a dog needs a leash of 10 feet or less, or actual voice control within sight and 100 feet.",
+    "sections": [
+     331
+    ],
+    "cites": [
+     {
+      "n": 331,
+      "name": "§ 7-7-300",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping a vicious dog in the city is banned. Vicious means unprovoked biting or attacking people or animals, or menacing approaches in public. It is defined by behavior, not breed.",
+    "sections": [
+     333
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 7-7-320",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Developed property: grass and weeds max 8 inches; over one acre, 16 inches on the property (8 inches in the right-of-way).",
+    "sections": [
+     285
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 7-2-170",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is prohibited, as are construction noises 10 p.m. to 7 a.m. Lawn equipment and construction are exempt 7 a.m. to 10 p.m.; street advertising loudspeakers are banned.",
+    "sections": [
+     571,
+     572
+    ],
+    "cites": [
+     {
+      "n": 571,
+      "name": "§ 10-10-20",
+      "file": "10-crimes-and-public-order.md"
+     },
+     {
+      "n": 572,
+      "name": "§ 10-10-30",
+      "file": "10-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, rubbish, waste, hay, grass clippings or other combustibles is banned, except waste paper, and is a nuisance. Leaves aren't named, but 'other combustibles' may cover them.",
+    "sections": [
+     295
+    ],
+    "cites": [
+     {
+      "n": 295,
+      "name": "§ 7-3-100",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Adjoining owners, occupants or lessees must clear snow and ice from the sidewalk within 24 hours after snow starts falling or a hazard forms, whichever comes first.",
+    "sections": [
+     596,
+     595
+    ],
+    "cites": [
+     {
+      "n": 596,
+      "name": "§ 11-1-20",
+      "file": "11-sidewalks-and-public-property.md"
+     },
+     {
+      "n": 595,
+      "name": "§ 11-1-10",
+      "file": "11-sidewalks-and-public-property.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required to erect, build, enlarge, alter, repair, move, remove, convert, demolish or occupy any building or structure in the city.",
+    "sections": [
+     699
+    ],
+    "cites": [
+     {
+      "n": 699,
+      "name": "§ 18-1-10",
+      "file": "18-permits-and-outdoor-lighting.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-1 single-family districts, accessory buildings need a 55-foot front setback and 5-foot side and rear setbacks.",
+    "sections": [
+     409,
+     422
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 9-4-60",
+      "file": "09-zoning-and-development-code-2.md"
+     },
+     {
+      "n": 422,
+      "name": "§ 9-4-190",
+      "file": "09-zoning-and-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Connecting a pool to the sewer needs a city special permit, which sets when water may drain. Pool drainage is limited to 11 p.m. to 6 a.m.",
+    "sections": [
+     645,
+     658
+    ],
+    "cites": [
+     {
+      "n": 645,
+      "name": "§ 13-4-90",
+      "file": "13-water-and-sewer-utilities.md"
+     },
+     {
+      "n": 658,
+      "name": "§ 13-6-40",
+      "file": "13-water-and-sewer-utilities.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are a permitted use in R-1 single-family and mobile home park districts. The standards for home occupations aren't in these excerpts.",
+    "sections": [
+     409,
+     413
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 9-4-60",
+      "file": "09-zoning-and-development-code-2.md"
+     },
+     {
+      "n": 413,
+      "name": "§ 9-4-100",
+      "file": "09-zoning-and-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, trailers, motor homes and buses may not park on streets or rights-of-way, except for visits up to 24 hours. Off-street, stays over 72 hours need rear-yard screening or an enclosed building.",
+    "sections": [
+     428
+    ],
+    "cites": [
+     {
+      "n": 428,
+      "name": "§ 9-5-50",
+      "file": "09-zoning-and-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keeping an inoperable vehicle in the city is a nuisance unless the property is zoned for it. Exempt: licensed collector cars, cars in enclosed buildings, and damaged cars awaiting insurance (60 days).",
+    "sections": [
+     278
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "§ 7-2-110",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping or overnight camping in a parked vehicle on city streets or public places is banned unless the City Manager issues a fee-based limited permit.",
+    "sections": [
+     509
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 10-3-70",
+      "file": "10-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Only the city, its contractors or city-licensed operators may collect garbage. You may haul your own waste if disposed of properly under city rules.",
+    "sections": [
+     300,
+     305
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 7-4-30",
+      "file": "07-nuisances-and-animals.md"
+     },
+     {
+      "n": 305,
+      "name": "§ 7-4-80",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and other off-highway vehicles may run only on Loma Avenue, Third Street, and La Garita Street (Third to Seventh), with a driver's license and insurance. Golf carts aren't named.",
+    "sections": [
+     359
+    ],
+    "cites": [
+     {
+      "n": 359,
+      "name": "§ 8-3-10",
+      "file": "08-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling, possessing for sale, or using fireworks in the city is unlawful except as the fireworks article provides. Its exceptions aren't in these excerpts.",
+    "sections": [
+     584,
+     587
+    ],
+    "cites": [
+     {
+      "n": 584,
+      "name": "§ 10-12-20",
+      "file": "10-crimes-and-public-order.md"
+     },
+     {
+      "n": 587,
+      "name": "§ 10-12-50",
+      "file": "10-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant buildings: broken windows must be replaced or boarded within 72 hours after city notice, and doors locked or boarded. Structures endangering safety are public nuisances.",
+    "sections": [
+     281,
+     284
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 7-2-130",
+      "file": "07-nuisances-and-animals.md"
+     },
+     {
+      "n": 284,
+      "name": "§ 7-2-160",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty carries a fine up to $1,000 plus costs and attorney's fees. Ignoring an enforcement order can bring a fine, jail, or both.",
+    "sections": [
+     39,
+     265
+    ],
+    "cites": [
+     {
+      "n": 39,
+      "name": "§ 1-4-20",
+      "file": "01-code-adoption-and-general-penalties.md"
+     },
+     {
+      "n": 265,
+      "name": "§ 7-1-130",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "In a declared emergency, the mayor may set a curfew for everyone in an area, who must leave public streets, alleys and parks. It does not single out minors.",
+    "sections": [
+     131
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 2-8-30",
+      "file": "02-city-government-and-elections.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "Building code: the 2003 International Building Code and International Residential Code, adopted by reference (§ 18-2-10).",
+   "Electrical code: the 2002 National Electrical Code, adopted by reference (§ 18-3-10).",
+   "Plumbing code: the 2003 International Plumbing Code, adopted by reference (§ 18-5-10).",
+   "Fire code: the 2003 International Fire Code, adopted by reference (§ 18-6-10).",
+   "Traffic rules: the 2010 Model Traffic Code, adopted by reference (§ 8-1-10)."
+  ],
+  "topics": {
+   "pets-and-animals": 31,
+   "yards-and-weeds": 7,
+   "fences": 1,
+   "noise": 6,
+   "trash-and-burning": 27,
+   "parking-and-vehicles": 7,
+   "traffic": 28,
+   "streets-and-sidewalks": 42,
+   "building-and-permits": 32,
+   "zoning": 136,
+   "housing-and-rentals": 6,
+   "nuisances": 45,
+   "home-business": 1,
+   "business-licenses": 57,
+   "alcohol-and-tobacco": 21,
+   "fire-and-fireworks": 18,
+   "signs": 4,
+   "utilities": 92,
+   "taxes-and-fees": 44,
+   "parks-and-public-property": 14,
+   "public-offenses": 67,
+   "health": 17,
+   "emergencies": 16,
+   "enforcement": 83,
+   "government": 162
+  }
+ }
+}

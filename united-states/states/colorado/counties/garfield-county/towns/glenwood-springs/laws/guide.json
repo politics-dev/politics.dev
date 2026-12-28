@@ -1,0 +1,1645 @@
+{
+ "us-co-glenwood-springs/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1281,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering, prefatory synopsis, preamble",
+    "first": 39,
+    "last": 63,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "001-city-powers-and-boundaries.md",
+    "label": "Title 1. City powers and boundaries",
+    "name": "City powers and boundaries",
+    "about": "City name and boundaries, powers, rights and liabilities, charter, ordinances in force",
+    "first": 64,
+    "last": 68,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "002-elections.md",
+    "label": "Title 2. Elections",
+    "name": "Elections",
+    "about": "Municipal election dates, judges, special elections, wards, nominations, elected officers",
+    "first": 69,
+    "last": 78,
+    "sections": 10
+   },
+   {
+    "key": "3",
+    "file": "003-city-council.md",
+    "label": "Title 3. City council",
+    "name": "City council",
+    "about": "Council qualifications, mayor and terms, vacancies, pay, meetings, independent audit",
+    "first": 79,
+    "last": 90,
+    "sections": 12
+   },
+   {
+    "key": "4",
+    "file": "004-ordinances-and-codes.md",
+    "label": "Title 4. Ordinances and codes",
+    "name": "Ordinances and codes",
+    "about": "Ordinance form and passage, voting, codes adopted by reference, severability, disposition",
+    "first": 91,
+    "last": 99,
+    "sections": 9
+   },
+   {
+    "key": "5",
+    "file": "005-initiative-referendum-and-recall.md",
+    "label": "Title 5. Initiative, referendum and recall",
+    "name": "Initiative, referendum and recall",
+    "about": "Citizen petitions, referendum deadlines, submission to voters, recall procedures",
+    "first": 100,
+    "last": 108,
+    "sections": 9
+   },
+   {
+    "key": "6",
+    "file": "006-city-manager.md",
+    "label": "Title 6. City manager",
+    "name": "City manager",
+    "about": "City manager appointment and powers, finance director and city clerk duties, departments",
+    "first": 109,
+    "last": 116,
+    "sections": 8
+   },
+   {
+    "key": "7",
+    "file": "007-boards-and-commissions.md",
+    "label": "Title 7. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Creating, merging or abolishing boards and commissions, services provided",
+    "first": 117,
+    "last": 118,
+    "sections": 2
+   },
+   {
+    "key": "8",
+    "file": "008-city-attorney.md",
+    "label": "Title 8. City attorney",
+    "name": "City attorney",
+    "about": "City attorney appointment and duties, special counsel, municipal judges, assistant judges",
+    "first": 119,
+    "last": 124,
+    "sections": 6
+   },
+   {
+    "key": "9",
+    "file": "009-budget-and-appropriations.md",
+    "label": "Title 9. Budget and appropriations",
+    "name": "Budget and appropriations",
+    "about": "Fiscal year, budget hearings and adoption, tax levy, funds, contingencies, transfers, investments",
+    "first": 125,
+    "last": 140,
+    "sections": 16
+   },
+   {
+    "key": "10",
+    "file": "010-bonds-and-improvement-districts.md",
+    "label": "Title 10. Bonds and improvement districts",
+    "name": "Bonds and improvement districts",
+    "about": "General obligation and sewer bonds, refunding, special improvement districts, bond sales limits",
+    "first": 141,
+    "last": 147,
+    "sections": 7
+   },
+   {
+    "key": "11",
+    "file": "011-taxes-and-special-assessments.md",
+    "label": "Title 11. Taxes and special assessments",
+    "name": "Taxes and special assessments",
+    "about": "Municipal tax levies, local improvement assessments, acquiring property",
+    "first": 148,
+    "last": 149,
+    "sections": 2
+   },
+   {
+    "key": "12",
+    "file": "012-franchises.md",
+    "label": "Title 12. Franchises",
+    "name": "Franchises",
+    "about": "Utility franchises, revocable permits, franchise terms and compensation, condemnation, shared facilities",
+    "first": 150,
+    "last": 160,
+    "sections": 11
+   },
+   {
+    "key": "13",
+    "file": "013-charter-provisions.md",
+    "label": "Title 13. Charter provisions",
+    "name": "Charter provisions",
+    "about": "Water rights in annexation, eminent domain, bidding, zoning, growth accountability, amendments",
+    "first": 161,
+    "last": 184,
+    "sections": 22
+   },
+   {
+    "key": "b10",
+    "file": "b010-code-general-provisions.md",
+    "label": "Title 10 (second numbering). Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code rules and amendments, campaign finance, warrants and checks, unclaimed property",
+    "first": 192,
+    "last": 225,
+    "sections": 32
+   },
+   {
+    "key": "b20",
+    "file": "b020-city-council-and-boards.md",
+    "label": "Title 20 (second numbering). City council and boards",
+    "name": "City council and boards",
+    "about": "Council and board meetings, agendas, voting, appointments, compensation, conflict disclosure",
+    "first": 230,
+    "last": 258,
+    "sections": 29
+   },
+   {
+    "key": "b30",
+    "file": "b030-municipal-court.md",
+    "label": "Title 30 (second numbering). Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, bail, plea agreements, sentencing, probation, restitution, unpaid fines",
+    "first": 262,
+    "last": 282,
+    "sections": 21
+   },
+   {
+    "key": "b40",
+    "file": "b040-sales-and-use-tax.md",
+    "label": "Title 40 (second numbering). Sales and use tax",
+    "name": "Sales and use tax",
+    "about": "Sales tax exemptions, marketplace sales, remittance, rebates, telephone and gas taxes",
+    "first": 289,
+    "last": 356,
+    "sections": 67
+   },
+   {
+    "key": "b50",
+    "file": "b050-business-licenses-1.md",
+    "label": "Title 50 (second numbering). Business licenses (part 1 of 2)",
+    "name": "Business licenses",
+    "about": "License applications, renewals, denials, contractor and plumbing licenses, lodging, alcohol licenses",
+    "part": 1,
+    "parts": 2,
+    "first": 366,
+    "last": 431,
+    "sections": 63
+   },
+   {
+    "key": "b50",
+    "file": "b050-business-licenses-2.md",
+    "label": "Title 50 (second numbering). Business licenses (part 2 of 2)",
+    "name": "Business licenses",
+    "about": "Adult theater rules, minors, tobacco product licenses, inspections, civil penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 432,
+    "last": 497,
+    "sections": 64
+   },
+   {
+    "key": "b60",
+    "file": "b060-building-codes.md",
+    "label": "Title 60 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "International Building Code adoption, copies of codes, liability, violations and penalties",
+    "first": 513,
+    "last": 520,
+    "sections": 7
+   },
+   {
+    "key": "b101",
+    "file": "b101-building-codes.md",
+    "label": "Title 101 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Building code short title",
+    "first": 521,
+    "last": 521,
+    "sections": 1
+   },
+   {
+    "key": "b104",
+    "file": "b104-building-codes.md",
+    "label": "Title 104 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Building official enforcement authority, general provisions, liability, legal defense",
+    "first": 522,
+    "last": 524,
+    "sections": 3
+   },
+   {
+    "key": "b105",
+    "file": "b105-building-codes.md",
+    "label": "Title 105 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Work exempt from building permits, permit expiration",
+    "first": 525,
+    "last": 526,
+    "sections": 2
+   },
+   {
+    "key": "b107",
+    "file": "b107-building-codes.md",
+    "label": "Title 107 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Building permit submittal documents, site plan requirements, proof of water and sewer",
+    "first": 527,
+    "last": 529,
+    "sections": 3
+   },
+   {
+    "key": "b109",
+    "file": "b109-building-permit-fees.md",
+    "label": "Title 109 (second numbering). Building permit fees",
+    "name": "Building permit fees",
+    "about": "Permit fee schedule, plan review, refunds, re-inspections, work before permits, energy rebates",
+    "first": 530,
+    "last": 542,
+    "sections": 12
+   },
+   {
+    "key": "b110",
+    "file": "b110-construction-inspections.md",
+    "label": "Title 110 (second numbering). Construction inspections",
+    "name": "Construction inspections",
+    "about": "Construction site sanitation, lath and gypsum board inspection, inspection requests",
+    "first": 543,
+    "last": 545,
+    "sections": 3
+   },
+   {
+    "key": "b111",
+    "file": "b111-occupancy-certificates.md",
+    "label": "Title 111 (second numbering). Occupancy certificates",
+    "name": "Occupancy certificates",
+    "about": "Use and occupancy rules, temporary occupancy",
+    "first": 546,
+    "last": 547,
+    "sections": 2
+   },
+   {
+    "key": "b113",
+    "file": "b113-building-appeals-board.md",
+    "label": "Title 113 (second numbering). Building appeals board",
+    "name": "Building appeals board",
+    "about": "Board of appeals, qualifications, notice of appeal, effect of appeal",
+    "first": 548,
+    "last": 551,
+    "sections": 4
+   },
+   {
+    "key": "b202",
+    "file": "b202-building-definitions.md",
+    "label": "Title 202 (second numbering). Building definitions",
+    "name": "Building definitions",
+    "about": "Additional building code definitions",
+    "first": 552,
+    "last": 552,
+    "sections": 1
+   },
+   {
+    "key": "b310",
+    "file": "b310-building-definitions.md",
+    "label": "Title 310 (second numbering). Building definitions",
+    "name": "Building definitions",
+    "about": "Additional building code definitions",
+    "first": 553,
+    "last": 553,
+    "sections": 1
+   },
+   {
+    "key": "b312",
+    "file": "b312-building-codes.md",
+    "label": "Title 312 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Utility and miscellaneous building groups, general provisions",
+    "first": 554,
+    "last": 554,
+    "sections": 1
+   },
+   {
+    "key": "b508",
+    "file": "b508-building-codes.md",
+    "label": "Title 508 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Occupancy separation, limitations, plumbing facilities",
+    "first": 556,
+    "last": 558,
+    "sections": 3
+   },
+   {
+    "key": "b710",
+    "file": "b710-building-codes.md",
+    "label": "Title 710 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "General smoke partition rules",
+    "first": 559,
+    "last": 559,
+    "sections": 1
+   },
+   {
+    "key": "b1403",
+    "file": "b1403-building-codes.md",
+    "label": "Title 1403 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Moisture control during construction",
+    "first": 560,
+    "last": 560,
+    "sections": 1
+   },
+   {
+    "key": "b1503",
+    "file": "b1503-building-codes.md",
+    "label": "Title 1503 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Snow shed barriers for roofs",
+    "first": 561,
+    "last": 562,
+    "sections": 2
+   },
+   {
+    "key": "b1507",
+    "file": "b1507-building-codes.md",
+    "label": "Title 1507 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Deck slope rules for roofs",
+    "first": 563,
+    "last": 563,
+    "sections": 1
+   },
+   {
+    "key": "b1608",
+    "file": "b1608-building-codes.md",
+    "label": "Title 1608 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Alternate design method, ground snow loads, climatic and geographic design criteria",
+    "first": 564,
+    "last": 566,
+    "sections": 3
+   },
+   {
+    "key": "b1613",
+    "file": "b1613-building-codes.md",
+    "label": "Title 1613 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Scope and earthquake loads",
+    "first": 567,
+    "last": 567,
+    "sections": 1
+   },
+   {
+    "key": "b1801",
+    "file": "b1801-building-codes.md",
+    "label": "Title 1801 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Permits required for grading work",
+    "first": 568,
+    "last": 568,
+    "sections": 1
+   },
+   {
+    "key": "b1807",
+    "file": "b1807-building-codes.md",
+    "label": "Title 1807 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Retaining walls, embedded posts and poles",
+    "first": 569,
+    "last": 570,
+    "sections": 2
+   },
+   {
+    "key": "b1808",
+    "file": "b1808-building-codes.md",
+    "label": "Title 1808 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "General foundation design, shallow and deep foundations",
+    "first": 571,
+    "last": 571,
+    "sections": 1
+   },
+   {
+    "key": "b1809",
+    "file": "b1809-building-codes.md",
+    "label": "Title 1809 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Frost protection, prescriptive footings for light-frame construction",
+    "first": 572,
+    "last": 573,
+    "sections": 2
+   },
+   {
+    "key": "b1810",
+    "file": "b1810-building-codes.md",
+    "label": "Title 1810 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "General deep foundation rules",
+    "first": 574,
+    "last": 574,
+    "sections": 1
+   },
+   {
+    "key": "b2901",
+    "file": "b2901-building-codes.md",
+    "label": "Title 2901 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Scope of this chapter",
+    "first": 575,
+    "last": 575,
+    "sections": 1
+   },
+   {
+    "key": "b2902",
+    "file": "b2902-building-codes.md",
+    "label": "Title 2902 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Separate facilities in buildings",
+    "first": 576,
+    "last": 576,
+    "sections": 1
+   },
+   {
+    "key": "b3001",
+    "file": "b3001-building-codes.md",
+    "label": "Title 3001 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Permitting and fees for elevators",
+    "first": 577,
+    "last": 577,
+    "sections": 1
+   },
+   {
+    "key": "b3105",
+    "file": "b3105-building-codes.md",
+    "label": "Title 3105 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Canopy construction and special provisions",
+    "first": 578,
+    "last": 578,
+    "sections": 1
+   },
+   {
+    "key": "b3311",
+    "file": "b3311-building-codes.md",
+    "label": "Title 3311 (second numbering). Building codes",
+    "name": "Building codes",
+    "about": "Demolition of buildings, standpipe water supply",
+    "first": 579,
+    "last": 580,
+    "sections": 2
+   },
+   {
+    "key": "c60",
+    "file": "c060-residential-building-code.md",
+    "label": "Title 60 (third numbering). Residential building code",
+    "name": "Residential building code",
+    "about": "Residential code adoption, permits, fees, inspections, expirations, penalties",
+    "first": 581,
+    "last": 606,
+    "sections": 18
+   },
+   {
+    "key": "c112",
+    "file": "c112-residential-building-code.md",
+    "label": "Title 112 (third numbering). Residential building code",
+    "name": "Residential building code",
+    "about": "Residential board of appeals, climatic design criteria, foundations, roofs, chimneys, plumbing",
+    "first": 607,
+    "last": 645,
+    "sections": 37
+   },
+   {
+    "key": "d60",
+    "file": "d060-plumbing-code.md",
+    "label": "Title 60 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Plumbing code adoption, violations, conflicts, residential code commentary",
+    "first": 646,
+    "last": 647,
+    "sections": 2
+   },
+   {
+    "key": "d101",
+    "file": "d101-plumbing-code.md",
+    "label": "Title 101 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Plumbing code title and purpose",
+    "first": 648,
+    "last": 649,
+    "sections": 2
+   },
+   {
+    "key": "d103",
+    "file": "d103-plumbing-code.md",
+    "label": "Title 103 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Building official appointment and liability",
+    "first": 650,
+    "last": 651,
+    "sections": 2
+   },
+   {
+    "key": "d109",
+    "file": "d109-plumbing-code.md",
+    "label": "Title 109 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Work before permit issuance, fee schedule, fee refunds, re-inspection fees",
+    "first": 652,
+    "last": 655,
+    "sections": 4
+   },
+   {
+    "key": "d114",
+    "file": "d114-plumbing-code.md",
+    "label": "Title 114 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Means of appeal to the building board",
+    "first": 656,
+    "last": 656,
+    "sections": 1
+   },
+   {
+    "key": "d202",
+    "file": "d202-plumbing-code.md",
+    "label": "Title 202 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Additional plumbing code definitions",
+    "first": 657,
+    "last": 657,
+    "sections": 1
+   },
+   {
+    "key": "d305",
+    "file": "d305-plumbing-code.md",
+    "label": "Title 305 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Sewer depth requirements for building connections",
+    "first": 658,
+    "last": 658,
+    "sections": 1
+   },
+   {
+    "key": "d413",
+    "file": "d413-plumbing-code.md",
+    "label": "Title 413 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Public laundries and central washing facilities",
+    "first": 660,
+    "last": 660,
+    "sections": 1
+   },
+   {
+    "key": "d608",
+    "file": "d608-plumbing-code.md",
+    "label": "Title 608 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Protection of potable water supply",
+    "first": 661,
+    "last": 661,
+    "sections": 1
+   },
+   {
+    "key": "d903",
+    "file": "d903-plumbing-code.md",
+    "label": "Title 903 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Roof extensions for open vent pipes",
+    "first": 662,
+    "last": 662,
+    "sections": 1
+   },
+   {
+    "key": "d1104",
+    "file": "d1104-plumbing-code.md",
+    "label": "Title 1104 (numbering 4). Plumbing code",
+    "name": "Plumbing code",
+    "about": "Combining storm and sanitary drainage",
+    "first": 663,
+    "last": 663,
+    "sections": 1
+   },
+   {
+    "key": "e60",
+    "file": "e060-mechanical-code.md",
+    "label": "Title 60 (numbering 5). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Mechanical code adoption, penalties, conflicts, plumbing code commentary",
+    "first": 664,
+    "last": 666,
+    "sections": 3
+   },
+   {
+    "key": "e101",
+    "file": "e101-mechanical-code.md",
+    "label": "Title 101 (numbering 5). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Adoption of International Mechanical Code, title and scope",
+    "first": 667,
+    "last": 667,
+    "sections": 1
+   },
+   {
+    "key": "e103",
+    "file": "e103-mechanical-code.md",
+    "label": "Title 103 (numbering 5). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Building official appointment, liability, fee schedule",
+    "first": 668,
+    "last": 670,
+    "sections": 3
+   },
+   {
+    "key": "e109",
+    "file": "e109-mechanical-code.md",
+    "label": "Title 109 (numbering 5). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Fee refunds, re-inspection fees",
+    "first": 672,
+    "last": 673,
+    "sections": 2
+   },
+   {
+    "key": "e114",
+    "file": "e114-mechanical-code.md",
+    "label": "Title 114 (numbering 5). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Appeals to the building board of appeals",
+    "first": 674,
+    "last": 674,
+    "sections": 1
+   },
+   {
+    "key": "e805",
+    "file": "e805-mechanical-code.md",
+    "label": "Title 805 (numbering 5). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Fire blocking for factory-built chimneys",
+    "first": 675,
+    "last": 675,
+    "sections": 1
+   },
+   {
+    "key": "e903",
+    "file": "e903-mechanical-code.md",
+    "label": "Title 903 (numbering 5). Mechanical code",
+    "name": "Mechanical code",
+    "about": "Ban on unvented gas log heaters",
+    "first": 676,
+    "last": 676,
+    "sections": 1
+   },
+   {
+    "key": "f60",
+    "file": "f060-property-maintenance-code.md",
+    "label": "Title 60 (numbering 6). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Adoption of property maintenance code, penalties, commentary",
+    "first": 677,
+    "last": 678,
+    "sections": 2
+   },
+   {
+    "key": "f101",
+    "file": "f101-property-maintenance-code.md",
+    "label": "Title 101 (numbering 6). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Title and citation of the property maintenance code",
+    "first": 680,
+    "last": 680,
+    "sections": 1
+   },
+   {
+    "key": "f103",
+    "file": "f103-property-maintenance-code.md",
+    "label": "Title 103 (numbering 6). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Liability limits for the city and its employees",
+    "first": 681,
+    "last": 681,
+    "sections": 1
+   },
+   {
+    "key": "f107",
+    "file": "f107-property-maintenance-code.md",
+    "label": "Title 107 (numbering 6). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Appeals of building official decisions",
+    "first": 682,
+    "last": 682,
+    "sections": 1
+   },
+   {
+    "key": "f110",
+    "file": "f110-property-maintenance-code.md",
+    "label": "Title 110 (numbering 6). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Fines for ignoring stop work orders",
+    "first": 683,
+    "last": 683,
+    "sections": 1
+   },
+   {
+    "key": "f404",
+    "file": "f404-property-maintenance-code.md",
+    "label": "Title 404 (numbering 6). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Room area, overcrowding, minimum sleeping area rules",
+    "first": 684,
+    "last": 688,
+    "sections": 5
+   },
+   {
+    "key": "g60",
+    "file": "g060-adopted-building-codes.md",
+    "label": "Title 60 (numbering 7). Adopted building codes",
+    "name": "Adopted building codes",
+    "about": "Existing building, energy conservation, fire code adoptions, conflicts",
+    "first": 689,
+    "last": 706,
+    "sections": 10
+   },
+   {
+    "key": "g101",
+    "file": "g101-fire-code.md",
+    "label": "Title 101 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Title and citation of the fire code",
+    "first": 707,
+    "last": 707,
+    "sections": 1
+   },
+   {
+    "key": "g104",
+    "file": "g104-fire-code.md",
+    "label": "Title 104 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Liability limits for the city and staff",
+    "first": 708,
+    "last": 708,
+    "sections": 1
+   },
+   {
+    "key": "g105",
+    "file": "g105-fire-code.md",
+    "label": "Title 105 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "LP-gas operational permits and exemptions",
+    "first": 709,
+    "last": 709,
+    "sections": 1
+   },
+   {
+    "key": "g106",
+    "file": "g106-fire-code.md",
+    "label": "Title 106 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Sprinkler plan signatures and submittal rules",
+    "first": 710,
+    "last": 710,
+    "sections": 1
+   },
+   {
+    "key": "g111",
+    "file": "g111-fire-code.md",
+    "label": "Title 111 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Appeals, notice of appeal, appeal qualifications",
+    "first": 711,
+    "last": 714,
+    "sections": 4
+   },
+   {
+    "key": "g112",
+    "file": "g112-fire-code.md",
+    "label": "Title 112 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Compliance with orders, violation penalties, owner liability",
+    "first": 715,
+    "last": 716,
+    "sections": 2
+   },
+   {
+    "key": "g113",
+    "file": "g113-fire-code.md",
+    "label": "Title 113 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Fines for ignoring stop work orders",
+    "first": 717,
+    "last": 717,
+    "sections": 1
+   },
+   {
+    "key": "g308",
+    "file": "g308-fire-code.md",
+    "label": "Title 308 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Open flames and pyrotechnics in Group A occupancies",
+    "first": 718,
+    "last": 720,
+    "sections": 3
+   },
+   {
+    "key": "g315",
+    "file": "g315-fire-code.md",
+    "label": "Title 315 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Shipping containers for commercial storage, permits, modifications",
+    "first": 721,
+    "last": 726,
+    "sections": 6
+   },
+   {
+    "key": "g507",
+    "file": "g507-fire-code.md",
+    "label": "Title 507 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Water supply for fire flow, snow removal",
+    "first": 727,
+    "last": 728,
+    "sections": 2
+   },
+   {
+    "key": "g903",
+    "file": "g903-fire-code.md",
+    "label": "Title 903 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Automatic sprinkler systems, allowable floor area, Group M",
+    "first": 729,
+    "last": 732,
+    "sections": 4
+   },
+   {
+    "key": "g907",
+    "file": "g907-fire-code.md",
+    "label": "Title 907 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Fire alarm installation and technician certification",
+    "first": 733,
+    "last": 740,
+    "sections": 4
+   },
+   {
+    "key": "g913",
+    "file": "g913-fire-code.md",
+    "label": "Title 913 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Valve supervision rules in the fire code",
+    "first": 741,
+    "last": 741,
+    "sections": 1
+   },
+   {
+    "key": "g5601",
+    "file": "g5601-fireworks.md",
+    "label": "Title 5601 (numbering 7). Fireworks",
+    "name": "Fireworks",
+    "about": "Toy caps, sparklers, smoke snakes, storage, sale, use",
+    "first": 742,
+    "last": 742,
+    "sections": 1
+   },
+   {
+    "key": "g5608",
+    "file": "g5608-fireworks.md",
+    "label": "Title 5608 (numbering 7). Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks displays, indoor pyrotechnic displays ban",
+    "first": 743,
+    "last": 744,
+    "sections": 2
+   },
+   {
+    "key": "g5706",
+    "file": "g5706-fire-code.md",
+    "label": "Title 5706 (numbering 7). Fire code",
+    "name": "Fire code",
+    "about": "Permanent and temporary above-ground liquid tanks, permits",
+    "first": 745,
+    "last": 745,
+    "sections": 1
+   },
+   {
+    "key": "h60",
+    "file": "h060-adopted-technical-codes.md",
+    "label": "Title 60 (numbering 8). Adopted technical codes",
+    "name": "Adopted technical codes",
+    "about": "Fire, electrical, fuel gas code adoptions, work permits, inspectors",
+    "first": 746,
+    "last": 755,
+    "sections": 10
+   },
+   {
+    "key": "h101",
+    "file": "h101-fuel-gas-code.md",
+    "label": "Title 101 (numbering 8). Fuel gas code",
+    "name": "Fuel gas code",
+    "about": "Title and citation of the fuel gas code",
+    "first": 756,
+    "last": 756,
+    "sections": 1
+   },
+   {
+    "key": "h103",
+    "file": "h103-fuel-gas-code.md",
+    "label": "Title 103 (numbering 8). Fuel gas code",
+    "name": "Fuel gas code",
+    "about": "Creation of agency, section deleted",
+    "first": 757,
+    "last": 757,
+    "sections": 1
+   },
+   {
+    "key": "h109",
+    "file": "h109-fuel-gas-code.md",
+    "label": "Title 109 (numbering 8). Fuel gas code",
+    "name": "Fuel gas code",
+    "about": "Fees for gas appliance and gas system work",
+    "first": 760,
+    "last": 760,
+    "sections": 1
+   },
+   {
+    "key": "h113",
+    "file": "h113-fuel-gas-code.md",
+    "label": "Title 113 (numbering 8). Fuel gas code",
+    "name": "Fuel gas code",
+    "about": "Appeal process to the building board",
+    "first": 761,
+    "last": 761,
+    "sections": 1
+   },
+   {
+    "key": "i60",
+    "file": "i060.md",
+    "label": "Title 60 (numbering 9)",
+    "name": "",
+    "about": "Untitled section, only text on appeals to planning commission",
+    "first": 762,
+    "last": 762,
+    "sections": 1
+   },
+   {
+    "key": "i303",
+    "file": "i303-fuel-gas-code.md",
+    "label": "Title 303 (numbering 9). Fuel gas code",
+    "name": "Fuel gas code",
+    "about": "Prohibited locations, unvented room heater ban",
+    "first": 764,
+    "last": 764,
+    "sections": 1
+   },
+   {
+    "key": "i403",
+    "file": "i403-fuel-gas-code.md",
+    "label": "Title 403 (numbering 9). Fuel gas code",
+    "name": "Fuel gas code",
+    "about": "Galvanized pipe ban for propane",
+    "first": 765,
+    "last": 765,
+    "sections": 1
+   },
+   {
+    "key": "i406",
+    "file": "i406-fuel-gas-code.md",
+    "label": "Title 406 (numbering 9). Fuel gas code",
+    "name": "Fuel gas code",
+    "about": "Gas piping test pressure requirements",
+    "first": 766,
+    "last": 766,
+    "sections": 1
+   },
+   {
+    "key": "i501",
+    "file": "i501-fuel-gas-code.md",
+    "label": "Title 501 (numbering 9). Fuel gas code",
+    "name": "Fuel gas code",
+    "about": "Appliances exempt from venting, unvented room heaters",
+    "first": 767,
+    "last": 769,
+    "sections": 2
+   },
+   {
+    "key": "j60",
+    "file": "j060-street-permits.md",
+    "label": "Title 60 (numbering 10). Street permits",
+    "name": "Street permits",
+    "about": "Street cut, obstruction, access, sidewalk permits, pool code adoption",
+    "first": 770,
+    "last": 777,
+    "sections": 8
+   },
+   {
+    "key": "j101",
+    "file": "j101-swimming-pool-code.md",
+    "label": "Title 101 (numbering 10). Swimming pool code",
+    "name": "Swimming pool code",
+    "about": "Title and citation of the pool code",
+    "first": 779,
+    "last": 779,
+    "sections": 1
+   },
+   {
+    "key": "j104",
+    "file": "j104-swimming-pool-code.md",
+    "label": "Title 104 (numbering 10). Swimming pool code",
+    "name": "Swimming pool code",
+    "about": "Liability limits for the city and staff",
+    "first": 780,
+    "last": 780,
+    "sections": 1
+   },
+   {
+    "key": "j108",
+    "file": "j108-swimming-pool-code.md",
+    "label": "Title 108 (numbering 10). Swimming pool code",
+    "name": "Swimming pool code",
+    "about": "Schedule of plumbing permit fees, Table 1-A",
+    "first": 781,
+    "last": 781,
+    "sections": 1
+   },
+   {
+    "key": "j70",
+    "file": "j070-zoning-and-land-use-1.md",
+    "label": "Title 70 (numbering 10). Zoning and land use (part 1 of 9)",
+    "name": "Zoning and land use",
+    "about": "Zoning purpose, nonconforming uses, district standards, enforcement",
+    "part": 1,
+    "parts": 9,
+    "first": 783,
+    "last": 850,
+    "sections": 68
+   },
+   {
+    "key": "j70",
+    "file": "j070-zoning-and-land-use-2.md",
+    "label": "Title 70 (numbering 10). Zoning and land use (part 2 of 9)",
+    "name": "Zoning and land use",
+    "about": "Use rules, small cell towers, home businesses, temporary uses, permits",
+    "part": 2,
+    "parts": 9,
+    "first": 851,
+    "last": 870,
+    "sections": 20
+   },
+   {
+    "key": "j70",
+    "file": "j070-zoning-and-land-use-3.md",
+    "label": "Title 70 (numbering 10). Zoning and land use (part 3 of 9)",
+    "name": "Zoning and land use",
+    "about": "Limits of disturbance, geologic hazards, floodplain definitions, manufactured homes",
+    "part": 3,
+    "parts": 9,
+    "first": 871,
+    "last": 893,
+    "sections": 23
+   },
+   {
+    "key": "j70",
+    "file": "j070-zoning-and-land-use-4.md",
+    "label": "Title 70 (numbering 10). Zoning and land use (part 4 of 9)",
+    "name": "Zoning and land use",
+    "about": "Open space, school land dedication, landscaping, fencing, parking, street connections",
+    "part": 4,
+    "parts": 9,
+    "first": 894,
+    "last": 928,
+    "sections": 35
+   },
+   {
+    "key": "j70",
+    "file": "j070-zoning-and-land-use-5.md",
+    "label": "Title 70 (numbering 10). Zoning and land use (part 5 of 9)",
+    "name": "Zoning and land use",
+    "about": "Residential and commercial building design, exterior lighting, building colors",
+    "part": 5,
+    "parts": 9,
+    "first": 929,
+    "last": 973,
+    "sections": 45
+   },
+   {
+    "key": "j70",
+    "file": "j070-zoning-and-land-use-6.md",
+    "label": "Title 70 (numbering 10). Zoning and land use (part 6 of 9)",
+    "name": "Zoning and land use",
+    "about": "Signs, inclusionary housing, landmark alterations, development review procedures",
+    "part": 6,
+    "parts": 9,
+    "first": 974,
+    "last": 1025,
+    "sections": 49
+   },
+   {
+    "key": "j70",
+    "file": "j070-zoning-and-land-use-7.md",
+    "label": "Title 70 (numbering 10). Zoning and land use (part 7 of 9)",
+    "name": "Zoning and land use",
+    "about": "Zoning amendments, approval criteria, subdivisions, variances, review bodies",
+    "part": 7,
+    "parts": 9,
+    "first": 1026,
+    "last": 1077,
+    "sections": 51
+   },
+   {
+    "key": "j70",
+    "file": "j070-zoning-and-land-use-8.md",
+    "label": "Title 70 (numbering 10). Zoning and land use (part 8 of 9)",
+    "name": "Zoning and land use",
+    "about": "Rules of construction and definitions of land uses",
+    "part": 8,
+    "parts": 9,
+    "first": 1078,
+    "last": 1083,
+    "sections": 6
+   },
+   {
+    "key": "j70",
+    "file": "j070-zoning-and-land-use-9.md",
+    "label": "Title 70 (numbering 10). Zoning and land use (part 9 of 9)",
+    "name": "Zoning and land use",
+    "about": "State interest designations, permit authority, conditions, financial security",
+    "part": 9,
+    "parts": 9,
+    "first": 1084,
+    "last": 1132,
+    "sections": 48
+   },
+   {
+    "key": "j80",
+    "file": "j080-utilities.md",
+    "label": "Title 80 (numbering 10). Utilities",
+    "name": "Utilities",
+    "about": "Utility service, water meters, line extensions, liens, bulk water rates",
+    "first": 1142,
+    "last": 1221,
+    "sections": 75
+   },
+   {
+    "key": "j90",
+    "file": "j090-parks-and-public-property-1.md",
+    "label": "Title 90 (numbering 10). Parks and public property (part 1 of 2)",
+    "name": "Parks and public property",
+    "about": "Airport, parks, sidewalks, curbs, street repairs, trail vehicle ban",
+    "part": 1,
+    "parts": 2,
+    "first": 1229,
+    "last": 1268,
+    "sections": 37
+   },
+   {
+    "key": "j90",
+    "file": "j090-parks-and-public-property-2.md",
+    "label": "Title 90 (numbering 10). Parks and public property (part 2 of 2)",
+    "name": "Parks and public property",
+    "about": "Trees on public and private land, tree cutter licenses, newsracks, landfill",
+    "part": 2,
+    "parts": 2,
+    "first": 1269,
+    "last": 1302,
+    "sections": 30
+   },
+   {
+    "key": "j100",
+    "file": "j100-nuisances-and-noise.md",
+    "label": "Title 100 (numbering 10). Nuisances and noise",
+    "name": "Nuisances and noise",
+    "about": "Littering, weeds, trash, rabies, animal rules, solid fuel devices, noise",
+    "first": 1305,
+    "last": 1361,
+    "sections": 54
+   },
+   {
+    "key": "j110",
+    "file": "j110-police-and-fire-services.md",
+    "label": "Title 110 (numbering 10). Police and fire services",
+    "name": "Police and fire services",
+    "about": "Police and fire departments, emergency medical services, fire restrictions, alarm fees",
+    "first": 1366,
+    "last": 1411,
+    "sections": 42
+   },
+   {
+    "key": "j120",
+    "file": "j120-crimes-and-traffic-1.md",
+    "label": "Title 120 (numbering 10). Crimes and traffic (part 1 of 2)",
+    "name": "Crimes and traffic",
+    "about": "Assault, theft, trespass, weapons, alcohol, drugs, traffic code, phone use",
+    "part": 1,
+    "parts": 2,
+    "first": 1416,
+    "last": 1475,
+    "sections": 58
+   },
+   {
+    "key": "j120",
+    "file": "j120-crimes-and-traffic-2.md",
+    "label": "Title 120 (numbering 10). Crimes and traffic (part 2 of 2)",
+    "name": "Crimes and traffic",
+    "about": "Penalties, traffic fines, automated vehicle identification systems",
+    "part": 2,
+    "parts": 2,
+    "first": 1476,
+    "last": 1481,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping chickens needs a backyard chicken permit, which covers hens only. Ducks, geese, turkeys, goats and more than four rabbits are banned.",
+    "sections": [
+     1320,
+     1081
+    ],
+    "cites": [
+     {
+      "n": 1320,
+      "name": "§ 100.020.020",
+      "file": "j100-nuisances-and-noise.md"
+     },
+     {
+      "n": 1081,
+      "name": "§ 070.070.020",
+      "file": "j070-zoning-and-land-use-8.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog needs a city license renewed yearly: $5 if spayed or neutered, $15 otherwise, with proof of rabies shots. Off the owner's property, dogs must be under a leash.",
+    "sections": [
+     1323,
+     1319
+    ],
+    "cites": [
+     {
+      "n": 1323,
+      "name": "§ 100.020.050",
+      "file": "j100-nuisances-and-noise.md"
+     },
+     {
+      "n": 1319,
+      "name": "§ 100.020.010",
+      "file": "j100-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Construction is barred outside 7 a.m. to 8 p.m. weekdays and 8 a.m. to 6 p.m. weekends unless the City Manager permits. Devices plainly audible 25 feet away are a nuisance.",
+    "sections": [
+     1359
+    ],
+    "cites": [
+     {
+      "n": 1359,
+      "name": "§ 100.070.030",
+      "file": "j100-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set out containers only from 6 a.m. to 7 p.m. on your collection day, and remove them that day. Storing containers in streets, alleys or easements is banned.",
+    "sections": [
+     1317
+    ],
+    "cites": [
+     {
+      "n": 1317,
+      "name": "§ 100.010.090",
+      "file": "j100-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear snow and ice from the full width of the sidewalk along their property within 24 hours. Pushing snow into streets or public property is banned.",
+    "sections": [
+     1255
+    ],
+    "cites": [
+     {
+      "n": 1255,
+      "name": "§ 090.040.080",
+      "file": "j090-parks-and-public-property-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and non-noxious weeds may not reach 12 inches on your lot or the adjoining right-of-way. Noxious weeds are banned. Native grasses and xeriscaping are exempt if kept managed.",
+    "sections": [
+     1307
+    ],
+    "cites": [
+     {
+      "n": 1307,
+      "name": "§ 100.010.030",
+      "file": "j100-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals must be owner-occupied or run by a resident manager, with stays of 30 days or less. Caps apply: 5% of units outside the General Improvement District, 15% inside it.",
+    "sections": [
+     850,
+     851
+    ],
+    "cites": [
+     {
+      "n": 850,
+      "name": "c. Operation",
+      "file": "j070-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 851,
+      "name": "d. Use and Occupancy Restrictions",
+      "file": "j070-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In residential zones, a home business with employees or client visits is limited to one per lot and 30% of home and accessory-building floor area. No outdoor storage.",
+    "sections": [
+     866
+    ],
+    "cites": [
+     {
+      "n": 866,
+      "name": "(3) Home Occupations",
+      "file": "j070-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned in indoor public places, rented hotel rooms, outdoor dining areas, parks and playing fields, and within 25 feet of entrances or transit stops.",
+    "sections": [
+     1346
+    ],
+    "cites": [
+     {
+      "n": 1346,
+      "name": "§ 100.040.030",
+      "file": "j100-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations can bring a fine up to $2,650, up to 364 days in jail, or both. Each day a violation continues counts as a separate offense.",
+    "sections": [
+     202
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 010.020.080",
+      "file": "b010-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages: no front yard; 5 feet from side lot lines; 10 feet from rear lines on alleys, seven and a half without; 40% rear yard cap.",
+    "sections": [
+     864
+    ],
+    "cites": [
+     {
+      "n": 864,
+      "name": "§ 070.030.040",
+      "file": "j070-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle with no current plates, or unable to move under its own power, counts as junk. Junk on property falls under the property rules in 100.010.030, and violations of them are nuisances.",
+    "sections": [
+     1306,
+     1310
+    ],
+    "cites": [
+     {
+      "n": 1306,
+      "name": "§ 100.010.020",
+      "file": "j100-nuisances-and-noise.md"
+     },
+     {
+      "n": 1310,
+      "name": "§ 100.010.040",
+      "file": "j100-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools and spas follow the International Swimming Pool and Spa Code, 2021 edition. Violations can bring a fine up to $1,000, and each day counts as a separate offense.",
+    "sections": [
+     777
+    ],
+    "cites": [
+     {
+      "n": 777,
+      "name": "§ 060.150.010",
+      "file": "j060-street-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Certain fireworks can't be sold or used in the city. Public displays need approved fireworks and a state display operator certificate.",
+    "sections": [
+     1385,
+     744
+    ],
+    "cites": [
+     {
+      "n": 1385,
+      "name": "§ 110.020.150",
+      "file": "j110-police-and-fire-services.md"
+     },
+     {
+      "n": 744,
+      "name": "§ 5608.3",
+      "file": "g5608-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping or sleeping on public land, or in a parked vehicle, is banned in the downtown area and the 27th Street underpass.",
+    "sections": [
+     1441
+    ],
+    "cites": [
+     {
+      "n": 1441,
+      "name": "§ 120.020.100",
+      "file": "j120-crimes-and-traffic-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Long-term or recurring yard and garage sales need a $50 temporary use permit, allowed only in M1, M2, M3, CO and RE zones. One-time sales are not named.",
+    "sections": [
+     383
+    ],
+    "cites": [
+     {
+      "n": 383,
+      "name": "§ 050.030.010",
+      "file": "b050-business-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Selling at retail in the city needs a City retail sales tax license. Peddlers, solicitors and transient merchants also post a deposit set by Council resolution.",
+    "sections": [
+     378
+    ],
+    "cites": [
+     {
+      "n": 378,
+      "name": "§ 050.020.010",
+      "file": "b050-business-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Any grading in the city needs a grading permit. Accessory buildings and fences skip site plan review. Building work follows the adopted International Building Code.",
+    "sections": [
+     568,
+     1037,
+     520
+    ],
+    "cites": [
+     {
+      "n": 568,
+      "name": "§ 1801.2",
+      "file": "b1801-building-codes.md"
+     },
+     {
+      "n": 1037,
+      "name": "§ 070.060.050",
+      "file": "j070-zoning-and-land-use-7.md"
+     },
+     {
+      "n": 520,
+      "name": "§ 060.020.010",
+      "file": "b060-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Where official signs prohibit stopping or parking, vehicles may not park there, except to avoid traffic conflicts or follow police directions (1204(10)).",
+    "sections": [
+     1475
+    ],
+    "cites": [
+     {
+      "n": 1475,
+      "name": "\"Section 1204(10) Stopping, Standing, or…",
+      "file": "j120-crimes-and-traffic-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Historic landmarks need preservation board review before demolition. A building declared unsafe by the Community Development Department may be repaired or removed without that review.",
+    "sections": [
+     1016
+    ],
+    "cites": [
+     {
+      "n": 1016,
+      "name": "(1) Economic Hardship Exemption",
+      "file": "j070-zoning-and-land-use-6.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "curfew"
+  ],
+  "missing": [
+   "International Building Code, 2021 edition, with local amendments: construction and building permit rules, adopted by reference (§ 060.020.010).",
+   "International Plumbing Code, 2021 edition: plumbing work, adopted by reference (§ 060.040.010).",
+   "Model Traffic Code for Colorado, 2020 edition: traffic and parking rules, adopted by reference (§ 120.040.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 18,
+   "yards-and-weeds": 14,
+   "fences": 8,
+   "noise": 9,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 19,
+   "traffic": 22,
+   "streets-and-sidewalks": 68,
+   "building-and-permits": 195,
+   "zoning": 303,
+   "housing-and-rentals": 37,
+   "nuisances": 22,
+   "home-business": 4,
+   "business-licenses": 126,
+   "alcohol-and-tobacco": 62,
+   "fire-and-fireworks": 75,
+   "signs": 12,
+   "utilities": 133,
+   "taxes-and-fees": 170,
+   "parks-and-public-property": 46,
+   "public-offenses": 70,
+   "health": 52,
+   "emergencies": 35,
+   "enforcement": 147,
+   "government": 278
+  }
+ }
+}

@@ -1,0 +1,582 @@
+{
+ "us-ak-bethel/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1402,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption and citation, severability, eminent domain, search warrants, logo, seal, boundaries",
+    "first": 3,
+    "last": 51,
+    "sections": 41
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-ethics-1.md",
+    "label": "Title 2. City government and ethics (part 1 of 2)",
+    "name": "City government and ethics",
+    "about": "Council meetings, quorum, vacancies, resolutions, conflicts of interest, board of ethics",
+    "part": 1,
+    "parts": 2,
+    "first": 58,
+    "last": 134,
+    "sections": 67
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-ethics-2.md",
+    "label": "Title 2. City government and ethics (part 2 of 2)",
+    "name": "City government and ethics",
+    "about": "City manager duties, public records, committees, planning and port commissions, finance committee",
+    "part": 2,
+    "parts": 2,
+    "first": 136,
+    "last": 225,
+    "sections": 70
+   },
+   {
+    "key": "3",
+    "file": "03-city-personnel-rules.md",
+    "label": "Title 3. City personnel rules",
+    "name": "City personnel rules",
+    "about": "Job classes, recruitment, discipline, pay, hours, leave, benefits, drug testing, teleworking",
+    "first": 228,
+    "last": 309,
+    "sections": 61
+   },
+   {
+    "key": "4",
+    "file": "04-finance-purchasing-and-taxes-1.md",
+    "label": "Title 4. Finance, purchasing and taxes (part 1 of 4)",
+    "name": "Finance, purchasing and taxes",
+    "about": "Budget, appropriations, city property disposal, vehicle tax, tax penalties, refunds",
+    "part": 1,
+    "parts": 4,
+    "first": 312,
+    "last": 392,
+    "sections": 68
+   },
+   {
+    "key": "4",
+    "file": "04-finance-purchasing-and-taxes-2.md",
+    "label": "Title 4. Finance, purchasing and taxes (part 2 of 4)",
+    "name": "Finance, purchasing and taxes",
+    "about": "Sales tax certificates, exemptions, filing schedule, late penalties, refunds, audits, liens",
+    "part": 2,
+    "parts": 4,
+    "first": 393,
+    "last": 430,
+    "sections": 38
+   },
+   {
+    "key": "4",
+    "file": "04-finance-purchasing-and-taxes-3.md",
+    "label": "Title 4. Finance, purchasing and taxes (part 3 of 4)",
+    "name": "Finance, purchasing and taxes",
+    "about": "Remote seller registration, cigarette tax, tobacco licenses, distributor reports",
+    "part": 3,
+    "parts": 4,
+    "first": 432,
+    "last": 483,
+    "sections": 50
+   },
+   {
+    "key": "4",
+    "file": "04-finance-purchasing-and-taxes-4.md",
+    "label": "Title 4. Finance, purchasing and taxes (part 4 of 4)",
+    "name": "Finance, purchasing and taxes",
+    "about": "Competitive bids and proposals, local preferences, contract approval, purchasing appeals",
+    "part": 4,
+    "parts": 4,
+    "first": 486,
+    "last": 547,
+    "sections": 54
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-transport-licenses-1.md",
+    "label": "Title 5. Business and transport licenses (part 1 of 2)",
+    "name": "Business and transport licenses",
+    "about": "Alcohol license hours, server training, spirits sales, inspections, marijuana handler permits, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 552,
+    "last": 616,
+    "sections": 62
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-transport-licenses-2.md",
+    "label": "Title 5. Business and transport licenses (part 2 of 2)",
+    "name": "Business and transport licenses",
+    "about": "Taxicab, river taxi and limousine permits, chauffeur licenses, insurance, dispatch services",
+    "part": 2,
+    "parts": 2,
+    "first": 619,
+    "last": 663,
+    "sections": 42
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog licensing, rabies vaccination, animals at large, impoundment, shelter, dog park, penalties",
+    "first": 668,
+    "last": 683,
+    "sections": 14
+   },
+   {
+    "key": "7",
+    "file": "07-elections.md",
+    "label": "Title 7. Elections",
+    "name": "Elections",
+    "about": "Ballot rules, absentee voting, vote counting, recounts, ties, write-ins, initiative petitions",
+    "first": 687,
+    "last": 793,
+    "sections": 94
+   },
+   {
+    "key": "8",
+    "file": "08-public-health-and-safety.md",
+    "label": "Title 8. Public health and safety",
+    "name": "Public health and safety",
+    "about": "Smoking bans, mask mandates, plastic bag and foam bans, minors' helmets",
+    "first": 796,
+    "last": 827,
+    "sections": 27
+   },
+   {
+    "key": "9",
+    "file": "09-public-order-and-nuisances.md",
+    "label": "Title 9. Public order and nuisances",
+    "name": "Public order and nuisances",
+    "about": "Curfew, firearms discharge, defacing property, 911 abuse, laser pointers, public nuisance abatement",
+    "first": 830,
+    "last": 901,
+    "sections": 36
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-abandoned-vehicles.md",
+    "label": "Title 10. Traffic and abandoned vehicles",
+    "name": "Traffic and abandoned vehicles",
+    "about": "State traffic laws, fines, snow machines, ATVs, junk and abandoned vehicles",
+    "first": 904,
+    "last": 938,
+    "sections": 29
+   },
+   {
+    "key": "12",
+    "file": "12-public-ways-and-encroachments.md",
+    "label": "Title 12. Public ways and encroachments",
+    "name": "Public ways and encroachments",
+    "about": "Permits for work in public ways, encroachments, utility relocation, bonds, appeals",
+    "first": 942,
+    "last": 963,
+    "sections": 20
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-cemeteries-1.md",
+    "label": "Title 13. Water, sewer and cemeteries (part 1 of 2)",
+    "name": "Water, sewer and cemeteries",
+    "about": "Water mains, service connections, billing, delinquency, drains, garbage containers, debris",
+    "part": 1,
+    "parts": 2,
+    "first": 967,
+    "last": 1087,
+    "sections": 118
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-cemeteries-2.md",
+    "label": "Title 13. Water, sewer and cemeteries (part 2 of 2)",
+    "name": "Water, sewer and cemeteries",
+    "about": "Water service rules, senior credit, garbage collection, burial, grave markers, cemetery rules",
+    "part": 2,
+    "parts": 2,
+    "first": 1089,
+    "last": 1124,
+    "sections": 30
+   },
+   {
+    "key": "14",
+    "file": "14-port-and-harbor-1.md",
+    "label": "Title 14. Port and harbor (part 1 of 2)",
+    "name": "Port and harbor",
+    "about": "Port rules, vessel safety, moorage fees, houseboats, fishing, petroleum products",
+    "part": 1,
+    "parts": 2,
+    "first": 1128,
+    "last": 1226,
+    "sections": 91
+   },
+   {
+    "key": "14",
+    "file": "14-port-and-harbor-2.md",
+    "label": "Title 14. Port and harbor (part 2 of 2)",
+    "name": "Port and harbor",
+    "about": "Harbor tariff, launch ramp, float bumpers, abandoned boats, impoundment and sale",
+    "part": 2,
+    "parts": 2,
+    "first": 1228,
+    "last": 1274,
+    "sections": 41
+   },
+   {
+    "key": "15",
+    "file": "15-floodplain-building-rules.md",
+    "label": "Title 15. Floodplain building rules",
+    "name": "Floodplain building rules",
+    "about": "Floodplain permits, mobile home standards, flood elevation, floodproofing, enforcement, appeals",
+    "first": 1278,
+    "last": 1343,
+    "sections": 60
+   },
+   {
+    "key": "16",
+    "file": "16-planning-and-land-use-permits-1.md",
+    "label": "Title 16. Planning and land use permits (part 1 of 2)",
+    "name": "Planning and land use permits",
+    "about": "Comprehensive plan, conditional use permits, wind energy systems, planning review, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 1346,
+    "last": 1390,
+    "sections": 42
+   },
+   {
+    "key": "16",
+    "file": "16-planning-and-land-use-permits-2.md",
+    "label": "Title 16. Planning and land use permits (part 2 of 2)",
+    "name": "Planning and land use permits",
+    "about": "Scope, interpretation rules, and definitions for titles 15 to 18",
+    "part": 2,
+    "parts": 2,
+    "first": 1392,
+    "last": 1394,
+    "sections": 3
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions-and-plats-1.md",
+    "label": "Title 17. Subdivisions and plats (part 1 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Plat approval, preliminary plats, abbreviated plats, street and lot standards, easements",
+    "part": 1,
+    "parts": 2,
+    "first": 1398,
+    "last": 1472,
+    "sections": 66
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions-and-plats-2.md",
+    "label": "Title 17. Subdivisions and plats (part 2 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Survey monuments, vacating plats, final plats, street names, house numbering, address signs",
+    "part": 2,
+    "parts": 2,
+    "first": 1474,
+    "last": 1515,
+    "sections": 38
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-1.md",
+    "label": "Title 18. Zoning and land use (part 1 of 2)",
+    "name": "Zoning and land use",
+    "about": "Permitted uses, setbacks, conditional uses, building height, lot size, noise, parking standards",
+    "part": 1,
+    "parts": 2,
+    "first": 1518,
+    "last": 1624,
+    "sections": 87
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-2.md",
+    "label": "Title 18. Zoning and land use (part 2 of 2)",
+    "name": "Zoning and land use",
+    "about": "Zoning hearings, appeals to superior court, text amendments, nonconforming lots, complaints",
+    "part": 2,
+    "parts": 2,
+    "first": 1626,
+    "last": 1690,
+    "sections": 53
+   }
+  ],
+  "answers": [
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Youths may not be on public streets or unsupervised public places 10 p.m.-5 a.m. Sunday to Thursday, or midnight-5 a.m. Friday and Saturday. Parent-accompanied youths are excepted.",
+    "sections": [
+     847,
+     848
+    ],
+    "cites": [
+     {
+      "n": 847,
+      "name": "§ 9.05.020",
+      "file": "09-public-order-and-nuisances.md"
+     },
+     {
+      "n": 848,
+      "name": "§ 9.05.030",
+      "file": "09-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs six months and older need a city license, which expires December 31 unless microchipped. Rabies proof is required. Off your property, dogs must be leashed, except in dog parks.",
+    "sections": [
+     673,
+     669
+    ],
+    "cites": [
+     {
+      "n": 673,
+      "name": "§ 6.04.050",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 669,
+      "name": "§ 6.04.020",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "In residential zones, loud noise is barred 11 p.m. to 6 a.m. Loud means above 80 dBA at the receiving property line. Aircraft and emergency equipment are exempt.",
+    "sections": [
+     1569
+    ],
+    "cites": [
+     {
+      "n": 1569,
+      "name": "§ 18.32.080",
+      "file": "18-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put containers at the spot agreed with public works or the contractor, along the public right-of-way. Containers hold 40 gallons max, weigh 75 pounds full at most, and no cardboard.",
+    "sections": [
+     1076,
+     1071
+    ],
+    "cites": [
+     {
+      "n": 1076,
+      "name": "§ 13.12.200",
+      "file": "13-water-sewer-and-cemeteries-1.md"
+     },
+     {
+      "n": 1071,
+      "name": "§ 13.12.150",
+      "file": "13-water-sewer-and-cemeteries-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed public places like restaurants, stores, elevators and buses. Exceptions include qualifying bars, retail tobacco stores and 25 percent of hotel rooms. Vaping isn't named.",
+    "sections": [
+     809,
+     812
+    ],
+    "cites": [
+     {
+      "n": 809,
+      "name": "§ 8.10.040",
+      "file": "08-public-health-and-safety.md"
+     },
+     {
+      "n": 812,
+      "name": "§ 8.10.070",
+      "file": "08-public-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing a junk vehicle on public or private land is unlawful if it creates a public nuisance or health or safety hazard. Police may remove such vehicles.",
+    "sections": [
+     934,
+     931
+    ],
+    "cites": [
+     {
+      "n": 934,
+      "name": "§ 10.15.040",
+      "file": "10-traffic-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 931,
+      "name": "§ 10.15.010",
+      "file": "10-traffic-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In residential zones, a bed-and-breakfast homestay is allowed as an accessory use if the owner's primary home is there. Up to three guest rooms, each needing one extra parking space.",
+    "sections": [
+     1570
+    ],
+    "cites": [
+     {
+      "n": 1570,
+      "name": "§ 18.32.090",
+      "file": "18-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs may drive on city roads if registered with the DMV, insured, wearing a helmet, under 1,500 pounds, and driven by a licensed driver. These sections cover ATVs only.",
+    "sections": [
+     920
+    ],
+    "cites": [
+     {
+      "n": 920,
+      "name": "§ 10.03.040",
+      "file": "10-traffic-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous animal is one that, unprovoked, attacks, harms or kills a person or another domestic animal. Any mammal with no licensed rabies vaccine also counts.",
+    "sections": [
+     668
+    ],
+    "cites": [
+     {
+      "n": 668,
+      "name": "§ 6.04.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "City officials may report a fire hazard, health hazard or public nuisance to the council. The owner gets notice and a hearing, set at least 10 days after the report.",
+    "sections": [
+     1278
+    ],
+    "cites": [
+     {
+      "n": 1278,
+      "name": "§ 15.04.010",
+      "file": "15-floodplain-building-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the GU district only, any accessory structure serving the main use on the lot is permitted. A freezer van may be used for storage, not as a home.",
+    "sections": [
+     1588
+    ],
+    "cites": [
+     {
+      "n": 1588,
+      "name": "§ 18.36.020",
+      "file": "18-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are infractions with fines up to $400, unless another penalty applies. Offenses on a listed fine schedule can be paid without court; unlisted offenses need a court appearance.",
+    "sections": [
+     49,
+     50
+    ],
+    "cites": [
+     {
+      "n": 49,
+      "name": "§ 1.06.070",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 50,
+      "name": "§ 1.06.080",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "State traffic and vehicle rules (13 AAC 02, 04, 06 and 40), adopted by reference (§ 10.07.010).",
+   "Federal flood insurance maps (FIRM) and flood-hazard standards, adopted by reference (§ 15.08.091)."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 1,
+   "fences": 1,
+   "noise": 4,
+   "trash-and-burning": 37,
+   "parking-and-vehicles": 23,
+   "traffic": 44,
+   "streets-and-sidewalks": 59,
+   "building-and-permits": 42,
+   "zoning": 259,
+   "housing-and-rentals": 18,
+   "nuisances": 33,
+   "home-business": 2,
+   "business-licenses": 74,
+   "alcohol-and-tobacco": 75,
+   "fire-and-fireworks": 21,
+   "signs": 1,
+   "utilities": 127,
+   "taxes-and-fees": 163,
+   "parks-and-public-property": 158,
+   "public-offenses": 39,
+   "health": 35,
+   "emergencies": 39,
+   "enforcement": 186,
+   "government": 432
+  }
+ }
+}

@@ -1,0 +1,2417 @@
+{
+ "us-ca-san-francisco/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 3354,
+  "filter": false,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-city-rules.md",
+    "label": "Chapter 1. General city rules",
+    "name": "General city rules",
+    "about": "Official symbols, weights and measures, taximeters, pest control fees, street repair",
+    "first": 10,
+    "last": 73,
+    "sections": 59
+   },
+   {
+    "key": "2",
+    "file": "02-board-of-supervisors-procedures.md",
+    "label": "Chapter 2. Board of supervisors procedures",
+    "name": "Board of supervisors procedures",
+    "about": "Supervisor nominations, ballot measures, language services, airport bonds, newspapers",
+    "first": 76,
+    "last": 138,
+    "sections": 50
+   },
+   {
+    "key": "2A",
+    "file": "02a-city-departments-and-officers-1.md",
+    "label": "Chapter 2A. City departments and officers (part 1 of 3)",
+    "name": "City departments and officers",
+    "about": "Mayor succession, police and fire ranks, public utility rates, sexual assault DNA rights",
+    "part": 1,
+    "parts": 3,
+    "first": 141,
+    "last": 197,
+    "sections": 47
+   },
+   {
+    "key": "2A",
+    "file": "02a-city-departments-and-officers-2.md",
+    "label": "Chapter 2A. City departments and officers (part 2 of 3)",
+    "name": "City departments and officers",
+    "about": "Fine arts museum sales, airport leases, emergency management, small business office",
+    "part": 2,
+    "parts": 3,
+    "first": 198,
+    "last": 253,
+    "sections": 42
+   },
+   {
+    "key": "2A",
+    "file": "02a-city-departments-and-officers-3.md",
+    "label": "Chapter 2A. City departments and officers (part 3 of 3)",
+    "name": "City departments and officers",
+    "about": "Legacy business grants, small business relief, cannabis office, homelessness department, flood hazard",
+    "part": 3,
+    "parts": 3,
+    "first": 254,
+    "last": 297,
+    "sections": 29
+   },
+   {
+    "key": "2B",
+    "file": "02b-appeal-boards-and-hearings.md",
+    "label": "Chapter 2B. Appeal boards and hearings",
+    "name": "Appeal boards and hearings",
+    "about": "Board membership, tax appeals, hearing officers, fees, assessment appeals, remote hearings",
+    "first": 300,
+    "last": 324,
+    "sections": 23
+   },
+   {
+    "key": "3",
+    "file": "03-budget-and-appropriations.md",
+    "label": "Chapter 3. Budget and appropriations",
+    "name": "Budget and appropriations",
+    "about": "Budget timetable, five-year plan, appropriation ordinances, transfers, art enrichment",
+    "first": 327,
+    "last": 358,
+    "sections": 26
+   },
+   {
+    "key": "4",
+    "file": "04-city-property-and-buildings.md",
+    "label": "Chapter 4. City property and buildings",
+    "name": "City property and buildings",
+    "about": "City hall fees, vending stands, city vehicles, naming, parking fees, filming",
+    "first": 362,
+    "last": 397,
+    "sections": 36
+   },
+   {
+    "key": "5",
+    "file": "05-advisory-bodies-and-commissions-1.md",
+    "label": "Chapter 5. Advisory bodies and commissions (part 1 of 3)",
+    "name": "Advisory bodies and commissions",
+    "about": "Commission powers, terms, removal for absences, meetings, community corrections, capital planning",
+    "part": 1,
+    "parts": 3,
+    "first": 401,
+    "last": 573,
+    "sections": 60
+   },
+   {
+    "key": "5",
+    "file": "05-advisory-bodies-and-commissions-2.md",
+    "label": "Chapter 5. Advisory bodies and commissions (part 2 of 3)",
+    "name": "Advisory bodies and commissions",
+    "about": "Behavioral health, technology, family violence, child care and animal advisory councils",
+    "part": 2,
+    "parts": 3,
+    "first": 579,
+    "last": 712,
+    "sections": 45
+   },
+   {
+    "key": "5",
+    "file": "05-advisory-bodies-and-commissions-3.md",
+    "label": "Chapter 5. Advisory bodies and commissions (part 3 of 3)",
+    "name": "Advisory bodies and commissions",
+    "about": "Citizens advisory councils, LGBTQI+ advisory council, children and families oversight",
+    "part": 3,
+    "parts": 3,
+    "first": 722,
+    "last": 858,
+    "sections": 67
+   },
+   {
+    "key": "6",
+    "file": "06-public-works-contracts-1.md",
+    "label": "Chapter 6. Public works contracts (part 1 of 2)",
+    "name": "Public works contracts",
+    "about": "Contract procedures, local preferences, bids, prevailing wages, labor agreements, professional services",
+    "part": 1,
+    "parts": 2,
+    "first": 861,
+    "last": 883,
+    "sections": 21
+   },
+   {
+    "key": "6",
+    "file": "06-public-works-contracts-2.md",
+    "label": "Chapter 6. Public works contracts (part 2 of 2)",
+    "name": "Public works contracts",
+    "about": "Design-build, emergency repairs, job order contracts, debarment, false claims, collusion",
+    "part": 2,
+    "parts": 2,
+    "first": 884,
+    "last": 909,
+    "sections": 23
+   },
+   {
+    "key": "7",
+    "file": "07-emergency-management.md",
+    "label": "Chapter 7. Emergency management",
+    "name": "Emergency management",
+    "about": "Disaster council, emergency services, auxiliary reserves, disaster worker training, violations",
+    "first": 911,
+    "last": 928,
+    "sections": 17
+   },
+   {
+    "key": "8",
+    "file": "08-public-records-and-fees.md",
+    "label": "Chapter 8. Public records and fees",
+    "name": "Public records and fees",
+    "about": "Record retention and destruction, library fees, police fees, recorder fees, controller fees",
+    "first": 931,
+    "last": 991,
+    "sections": 55
+   },
+   {
+    "key": "9A",
+    "file": "09a-farmers-markets.md",
+    "label": "Chapter 9A. Farmers' markets",
+    "name": "Farmers' markets",
+    "about": "Farmers' market registration, operating standards, city-operated market fees, preemption",
+    "first": 993,
+    "last": 999,
+    "sections": 7
+   },
+   {
+    "key": "9B",
+    "file": "09b.md",
+    "label": "Chapter 9B",
+    "name": "",
+    "about": "Approved sales locations, permission to sell, fees, suspensions, appeals, rules",
+    "first": 1014,
+    "last": 1024,
+    "sections": 11
+   },
+   {
+    "key": "10",
+    "file": "10-city-finances-and-claims-1.md",
+    "label": "Chapter 10. City finances and claims (part 1 of 5)",
+    "name": "City finances and claims",
+    "about": "Disbursements, claims against city, unsecured property taxes, receipts, controller offsets",
+    "part": 1,
+    "parts": 5,
+    "first": 1028,
+    "last": 1126,
+    "sections": 85
+   },
+   {
+    "key": "10",
+    "file": "10-city-finances-and-claims-2.md",
+    "label": "Chapter 10. City finances and claims (part 2 of 5)",
+    "name": "City finances and claims",
+    "about": "Controller audits, accounts receivable, refunds, certificates of participation, affordable housing fund",
+    "part": 2,
+    "parts": 5,
+    "first": 1127,
+    "last": 1250,
+    "sections": 84
+   },
+   {
+    "key": "10",
+    "file": "10-city-finances-and-claims-3.md",
+    "label": "Chapter 10. City finances and claims (part 3 of 5)",
+    "name": "City finances and claims",
+    "about": "Special funds for housing, libraries, arts, hotel tax, playgrounds, cannabis",
+    "part": 3,
+    "parts": 5,
+    "first": 1251,
+    "last": 1311,
+    "sections": 56
+   },
+   {
+    "key": "10",
+    "file": "10-city-finances-and-claims-4.md",
+    "label": "Chapter 10. City finances and claims (part 4 of 5)",
+    "name": "City finances and claims",
+    "about": "Special funds for police training, public health, utilities, recreation, rent board",
+    "part": 4,
+    "parts": 5,
+    "first": 1312,
+    "last": 1380,
+    "sections": 65
+   },
+   {
+    "key": "10",
+    "file": "10-city-finances-and-claims-5.md",
+    "label": "Chapter 10. City finances and claims (part 5 of 5)",
+    "name": "City finances and claims",
+    "about": "Special funds for small business, war memorial, water, grants, cash revolving funds",
+    "part": 5,
+    "parts": 5,
+    "first": 1381,
+    "last": 1605,
+    "sections": 68
+   },
+   {
+    "key": "10A",
+    "file": "10a-paid-sheriff-services.md",
+    "label": "Chapter 10A. Paid sheriff services",
+    "name": "Paid sheriff services",
+    "about": "Requests for sheriff services, payment, compensation, member eligibility, reporting",
+    "first": 1608,
+    "last": 1615,
+    "sections": 8
+   },
+   {
+    "key": "10B",
+    "file": "10b-paid-police-and-city-services.md",
+    "label": "Chapter 10B. Paid police and city services",
+    "name": "Paid police and city services",
+    "about": "Police services for pay, rates, street cleaning, parking enforcement, traffic control",
+    "first": 1617,
+    "last": 1632,
+    "sections": 16
+   },
+   {
+    "key": "10C",
+    "file": "10c-vehicle-tow-reimbursement.md",
+    "label": "Chapter 10C. Vehicle tow reimbursement",
+    "name": "Vehicle tow reimbursement",
+    "about": "Tow fee reimbursement, conditions, time limits, insurance, subrogation, reports",
+    "first": 1634,
+    "last": 1646,
+    "sections": 12
+   },
+   {
+    "key": "10E",
+    "file": "10e-downtown-plan-and-fees.md",
+    "label": "Chapter 10E. Downtown plan and fees",
+    "name": "Downtown plan and fees",
+    "about": "Downtown plan findings, reporting requirements, housing reports, fee surcharge",
+    "first": 1650,
+    "last": 1664,
+    "sections": 8
+   },
+   {
+    "key": "10G",
+    "file": "10g-permit-and-fee-surcharges.md",
+    "label": "Chapter 10G. Permit and fee surcharges",
+    "name": "Permit and fee surcharges",
+    "about": "Surcharge on permits and fees, categories, annual rate adjustment",
+    "first": 1666,
+    "last": 1667,
+    "sections": 2
+   },
+   {
+    "key": "10H",
+    "file": "10h-emergency-response-costs.md",
+    "label": "Chapter 10H. Emergency response costs",
+    "name": "Emergency response costs",
+    "about": "Charging for emergency response costs, collection, severability",
+    "first": 1669,
+    "last": 1672,
+    "sections": 4
+   },
+   {
+    "key": "11",
+    "file": "11-utility-franchise-fees.md",
+    "label": "Chapter 11. Utility franchise fees",
+    "name": "Utility franchise fees",
+    "about": "Franchise fees for gas, electric and communications, reports, enforcement, reserved rights",
+    "first": 1675,
+    "last": 1767,
+    "sections": 85
+   },
+   {
+    "key": "12",
+    "file": "12-housing-authority-board.md",
+    "label": "Chapter 12. Housing authority board",
+    "name": "Housing authority board",
+    "about": "Board findings, appointment of housing authority commissioners",
+    "first": 1775,
+    "last": 1776,
+    "sections": 2
+   },
+   {
+    "key": "12A",
+    "file": "12a-discrimination-complaints.md",
+    "label": "Chapter 12A. Discrimination complaints",
+    "name": "Discrimination complaints",
+    "about": "Unfair neighborhood practices, complaints and settlements, data reports, racial equity office",
+    "first": 1778,
+    "last": 1796,
+    "sections": 17
+   },
+   {
+    "key": "12D",
+    "file": "12d-minority-and-women-business-contracts-1.md",
+    "label": "Chapter 12D. Minority and women business contracts (part 1 of 2)",
+    "name": "Minority and women business contracts",
+    "about": "MBE and WBE contract preferences, subcontractor goals, compliance monitoring, reporting",
+    "part": 1,
+    "parts": 2,
+    "first": 1822,
+    "last": 1850,
+    "sections": 26
+   },
+   {
+    "key": "12D",
+    "file": "12d-minority-and-women-business-contracts-2.md",
+    "label": "Chapter 12D. Minority and women business contracts (part 2 of 2)",
+    "name": "Minority and women business contracts",
+    "about": "Contract assurances, public works and purchasing contracts, consultants, subcontracting, waivers",
+    "part": 2,
+    "parts": 2,
+    "first": 1851,
+    "last": 1871,
+    "sections": 21
+   },
+   {
+    "key": "12E",
+    "file": "12e-gas-landscaping-equipment-ban.md",
+    "label": "Chapter 12E. Gas landscaping equipment ban",
+    "name": "Gas landscaping equipment ban",
+    "about": "Ban on gas-powered landscaping equipment in city contracts, waivers, rules, preemption",
+    "first": 1875,
+    "last": 1879,
+    "sections": 5
+   },
+   {
+    "key": "12F",
+    "file": "12f.md",
+    "label": "Chapter 12F",
+    "name": "",
+    "about": "General provisions, requirements, administration, remedies, waivers, sunset date",
+    "first": 1882,
+    "last": 1890,
+    "sections": 9
+   },
+   {
+    "key": "12G",
+    "file": "12g-city-funds-for-campaigns.md",
+    "label": "Chapter 12G. City funds for campaigns",
+    "name": "City funds for campaigns",
+    "about": "Ban on city funds for campaigns, audits, rules, penalties",
+    "first": 1892,
+    "last": 1895,
+    "sections": 4
+   },
+   {
+    "key": "12H",
+    "file": "12h-sanctuary-city-policy.md",
+    "label": "Chapter 12H. Sanctuary city policy",
+    "name": "Sanctuary city policy",
+    "about": "Refuge policy, limits on city funds, employee information, enforcement",
+    "first": 1897,
+    "last": 1903,
+    "sections": 6
+   },
+   {
+    "key": "12I",
+    "file": "12i-law-enforcement-restrictions.md",
+    "label": "Chapter 12I. Law enforcement restrictions",
+    "name": "Law enforcement restrictions",
+    "about": "Restrictions on law enforcement officials, semiannual reports, severability",
+    "first": 1905,
+    "last": 1911,
+    "sections": 7
+   },
+   {
+    "key": "12L",
+    "file": "12l-public-access-to-meetings.md",
+    "label": "Chapter 12L. Public access to meetings",
+    "name": "Public access to meetings",
+    "about": "Public meetings and records for nonprofits with city contracts, community representation, compliance",
+    "first": 1937,
+    "last": 1946,
+    "sections": 10
+   },
+   {
+    "key": "12M",
+    "file": "12m-private-information-protection.md",
+    "label": "Chapter 12M. Private information protection",
+    "name": "Private information protection",
+    "about": "Nondisclosure of private information, contract requirements, enforcement, exceptions",
+    "first": 1949,
+    "last": 1956,
+    "sections": 8
+   },
+   {
+    "key": "12N",
+    "file": "12n-youth-service-contract-rules.md",
+    "label": "Chapter 12N. Youth service contract rules",
+    "name": "Youth service contract rules",
+    "about": "Youth service providers, lesbian, gay and bisexual services, city department requirements",
+    "first": 1959,
+    "last": 1962,
+    "sections": 4
+   },
+   {
+    "key": "12S",
+    "file": "12s-working-families-tax-credit.md",
+    "label": "Chapter 12S. Working families tax credit",
+    "name": "Working families tax credit",
+    "about": "Working families credit program, city forms and information",
+    "first": 2040,
+    "last": 2041,
+    "sections": 2
+   },
+   {
+    "key": "12Y",
+    "file": "12y-slavery-era-disclosure.md",
+    "label": "Chapter 12Y. Slavery era disclosure",
+    "name": "Slavery era disclosure",
+    "about": "Slavery era disclosure, voluntary contributions, enforcement, definitions, exceptions",
+    "first": 2120,
+    "last": 2126,
+    "sections": 7
+   },
+   {
+    "key": "13",
+    "file": "13-jail-inmate-labor.md",
+    "label": "Chapter 13. Jail inmate labor",
+    "name": "Jail inmate labor",
+    "about": "Inmate labor, work furlough program, home detention, jail goods",
+    "first": 2148,
+    "last": 2160,
+    "sections": 9
+   },
+   {
+    "key": "14A",
+    "file": "14a-nondiscrimination-in-contracts.md",
+    "label": "Chapter 14A. Nondiscrimination in contracts",
+    "name": "Nondiscrimination in contracts",
+    "about": "Public contracting discrimination ban, bonding assistance, subcontracting, monitoring, reporting",
+    "first": 2179,
+    "last": 2199,
+    "sections": 21
+   },
+   {
+    "key": "14B",
+    "file": "14b-local-business-contracting.md",
+    "label": "Chapter 14B. Local business contracting",
+    "name": "Local business contracting",
+    "about": "Local business certification, subcontracting requirements, design-build, project zip code",
+    "first": 2202,
+    "last": 2243,
+    "sections": 42
+   },
+   {
+    "key": "15",
+    "file": "15-public-health-services.md",
+    "label": "Chapter 15. Public health services",
+    "name": "Public health services",
+    "about": "Mental health, substance use, HIV and overdose programs, volunteer auxiliaries, emergency communications",
+    "first": 2249,
+    "last": 2268,
+    "sections": 17
+   },
+   {
+    "key": "16",
+    "file": "16-city-employee-pay-and-benefits-1.md",
+    "label": "Chapter 16. City employee pay and benefits (part 1 of 5)",
+    "name": "City employee pay and benefits",
+    "about": "Military leave, holidays, vacations, harassment training, equal employment, administrative leave",
+    "part": 1,
+    "parts": 5,
+    "first": 2276,
+    "last": 2318,
+    "sections": 37
+   },
+   {
+    "key": "16",
+    "file": "16-city-employee-pay-and-benefits-2.md",
+    "label": "Chapter 16. City employee pay and benefits (part 2 of 5)",
+    "name": "City employee pay and benefits",
+    "about": "Retirement definitions, service credit, interest rates, membership, benefit continuation",
+    "part": 2,
+    "parts": 5,
+    "first": 2319,
+    "last": 2400,
+    "sections": 81
+   },
+   {
+    "key": "16",
+    "file": "16-city-employee-pay-and-benefits-3.md",
+    "label": "Chapter 16. City employee pay and benefits (part 3 of 5)",
+    "name": "City employee pay and benefits",
+    "about": "Deferred retirement option plan, optional allowances, disability retirement, death benefits, survivor benefits",
+    "part": 3,
+    "parts": 5,
+    "first": 2401,
+    "last": 2453,
+    "sections": 52
+   },
+   {
+    "key": "16",
+    "file": "16-city-employee-pay-and-benefits-4.md",
+    "label": "Chapter 16. City employee pay and benefits (part 4 of 5)",
+    "name": "City employee pay and benefits",
+    "about": "Health coverage, disability benefits, bargaining units, unfair labor practices",
+    "part": 4,
+    "parts": 5,
+    "first": 2456,
+    "last": 2541,
+    "sections": 65
+   },
+   {
+    "key": "16",
+    "file": "16-city-employee-pay-and-benefits-5.md",
+    "label": "Chapter 16. City employee pay and benefits (part 5 of 5)",
+    "name": "City employee pay and benefits",
+    "about": "Deferred compensation, uniform records, retiree board elections, ballots, cafeteria plan",
+    "part": 5,
+    "parts": 5,
+    "first": 2543,
+    "last": 2596,
+    "sections": 42
+   },
+   {
+    "key": "17",
+    "file": "17-parking-authority.md",
+    "label": "Chapter 17. Parking authority",
+    "name": "Parking authority",
+    "about": "Parking authority creation, off-street parking facilities, leases, property transfers",
+    "first": 2598,
+    "last": 2607,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-city-payroll-and-timesheets.md",
+    "label": "Chapter 18. City payroll and timesheets",
+    "name": "City payroll and timesheets",
+    "about": "Timesheets, payrolls, pay periods, overtime limits, employee information reports",
+    "first": 2609,
+    "last": 2619,
+    "sections": 7
+   },
+   {
+    "key": "19",
+    "file": "19-public-safety-camera-limits.md",
+    "label": "Chapter 19. Public safety camera limits",
+    "name": "Public safety camera limits",
+    "about": "Limits on public safety cameras, approval, notice, oversight protocols, removal",
+    "first": 2621,
+    "last": 2639,
+    "sections": 11
+   },
+   {
+    "key": "19A",
+    "file": "19a-substance-abuse-treatment.md",
+    "label": "Chapter 19A. Substance abuse treatment",
+    "name": "Substance abuse treatment",
+    "about": "Treatment on demand, free substance abuse services, residential treatment slots",
+    "first": 2640,
+    "last": 2640,
+    "sections": 1
+   },
+   {
+    "key": "19B",
+    "file": "19b-surveillance-technology-oversight.md",
+    "label": "Chapter 19B. Surveillance technology oversight",
+    "name": "Surveillance technology oversight",
+    "about": "Surveillance technology policies, impact reports, annual reports, exigent use, enforcement",
+    "first": 2644,
+    "last": 2653,
+    "sections": 10
+   },
+   {
+    "key": "20",
+    "file": "20-public-aid-and-social-services-1.md",
+    "label": "Chapter 20. Public aid and social services (part 1 of 2)",
+    "name": "Public aid and social services",
+    "about": "Public aid eligibility, rent payments, fraud, hearings, substance abuse screening, funding",
+    "part": 1,
+    "parts": 2,
+    "first": 2658,
+    "last": 2778,
+    "sections": 90
+   },
+   {
+    "key": "20",
+    "file": "20-public-aid-and-social-services-2.md",
+    "label": "Chapter 20. Public aid and social services (part 2 of 2)",
+    "name": "Public aid and social services",
+    "about": "Early care and education, annual reports, reporting rules, cash aid plan",
+    "part": 2,
+    "parts": 2,
+    "first": 2780,
+    "last": 3022,
+    "sections": 68
+   },
+   {
+    "key": "21",
+    "file": "21-city-purchasing-and-contracts.md",
+    "label": "Chapter 21. City purchasing and contracts",
+    "name": "City purchasing and contracts",
+    "about": "Competitive bids, emergency buying, contract terms, insurance, audits, dispute resolution",
+    "first": 3025,
+    "last": 3078,
+    "sections": 49
+   },
+   {
+    "key": "21A",
+    "file": "21a-group-purchasing-for-health.md",
+    "label": "Chapter 21A. Group purchasing for health",
+    "name": "Group purchasing for health",
+    "about": "Membership in group purchasing organizations, health director purchasing authority",
+    "first": 3081,
+    "last": 3085,
+    "sections": 5
+   },
+   {
+    "key": "21B",
+    "file": "21b.md",
+    "label": "Chapter 21B",
+    "name": "",
+    "about": "Core initiative contracts and leases, donations, transfer of funds, reporting, sunset",
+    "first": 3099,
+    "last": 3105,
+    "sections": 7
+   },
+   {
+    "key": "21D",
+    "file": "21d-good-food-purchasing.md",
+    "label": "Chapter 21D. Good food purchasing",
+    "name": "Good food purchasing",
+    "about": "Good food purchasing standards for hospitals and jails, goals, reporting, sunset",
+    "first": 3119,
+    "last": 3124,
+    "sections": 6
+   },
+   {
+    "key": "21E",
+    "file": "21e-prison-profit-contracts-ban.md",
+    "label": "Chapter 21E. Prison profit contracts ban",
+    "name": "Prison profit contracts ban",
+    "about": "Ban on profiting from contracts for incarcerated persons",
+    "first": 3126,
+    "last": 3129,
+    "sections": 4
+   },
+   {
+    "key": "21F",
+    "file": "21f-contract-reporting-and-enforcement.md",
+    "label": "Chapter 21F. Contract reporting and enforcement",
+    "name": "Contract reporting and enforcement",
+    "about": "Contracting process, contract requirements, reporting, monitoring, appeals, damages",
+    "first": 3131,
+    "last": 3144,
+    "sections": 14
+   },
+   {
+    "key": "21G",
+    "file": "21g-city-grant-rules.md",
+    "label": "Chapter 21G. City grant rules",
+    "name": "City grant rules",
+    "about": "Grant competition, sole source grants, grant terms, debarment, rebates, multiyear grants",
+    "first": 3148,
+    "last": 3161,
+    "sections": 13
+   },
+   {
+    "key": "21H",
+    "file": "21h-contractor-qualifications.md",
+    "label": "Chapter 21H. Contractor qualifications",
+    "name": "Contractor qualifications",
+    "about": "Minimum qualifications, implementation, exceptions, waivers",
+    "first": 3163,
+    "last": 3169,
+    "sections": 7
+   },
+   {
+    "key": "22",
+    "file": "22-electrical-installations.md",
+    "label": "Chapter 22. Electrical installations",
+    "name": "Electrical installations",
+    "about": "Electricity department duties, new installation plans, public utility facilities",
+    "first": 3172,
+    "last": 3175,
+    "sections": 4
+   },
+   {
+    "key": "22A",
+    "file": "22a-city-technology-and-information.md",
+    "label": "Chapter 22A. City technology and information",
+    "name": "City technology and information",
+    "about": "Chief information officer, technology operating plan, department coordination, communications",
+    "first": 3177,
+    "last": 3183,
+    "sections": 6
+   },
+   {
+    "key": "22B",
+    "file": "22b-electricity-department-duties.md",
+    "label": "Chapter 22B. Electricity department duties",
+    "name": "Electricity department duties",
+    "about": "General manager duties, implementation report, electricity department oversight",
+    "first": 3185,
+    "last": 3187,
+    "sections": 3
+   },
+   {
+    "key": "22C",
+    "file": "22c-internet-filtering-software-ban.md",
+    "label": "Chapter 22C. Internet filtering software ban",
+    "name": "Internet filtering software ban",
+    "about": "Ban on filtering software, funding loss requests, definitions, findings",
+    "first": 3189,
+    "last": 3192,
+    "sections": 4
+   },
+   {
+    "key": "22D",
+    "file": "22d-city-data-standards.md",
+    "label": "Chapter 22D. City data standards",
+    "name": "City data standards",
+    "about": "Chief data officer, department duties, data standards, compliance",
+    "first": 3194,
+    "last": 3196,
+    "sections": 3
+   },
+   {
+    "key": "22E",
+    "file": "22e-city-fiber-optic-network.md",
+    "label": "Chapter 22E. City fiber-optic network",
+    "name": "City fiber-optic network",
+    "about": "Centralized map of fiber-optic facilities, future expansion, definitions",
+    "first": 3198,
+    "last": 3201,
+    "sections": 4
+   },
+   {
+    "key": "22G",
+    "file": "22g-emerging-technology-office.md",
+    "label": "Chapter 22G. Emerging technology office",
+    "name": "Emerging technology office",
+    "about": "Office of emerging technology, mission, powers, pilot project approvals",
+    "first": 3203,
+    "last": 3206,
+    "sections": 4
+   },
+   {
+    "key": "22H",
+    "file": "22h-health-data-privacy.md",
+    "label": "Chapter 22H. Health data privacy",
+    "name": "Health data privacy",
+    "about": "Hybrid entity designation, covered entities and business associates, reports",
+    "first": 3208,
+    "last": 3212,
+    "sections": 5
+   },
+   {
+    "key": "221",
+    "file": "221-cybersecurity.md",
+    "label": "Chapter 221. Cybersecurity",
+    "name": "Cybersecurity",
+    "about": "Executive directive on protecting city technology and information, purpose, definitions",
+    "first": 3214,
+    "last": 3216,
+    "sections": 3
+   },
+   {
+    "key": "22I",
+    "file": "22i-cybersecurity.md",
+    "label": "Chapter 22I. Cybersecurity",
+    "name": "Cybersecurity",
+    "about": "Office of cyber security, city chief information security officer, city departments",
+    "first": 3217,
+    "last": 3219,
+    "sections": 3
+   },
+   {
+    "key": "22J",
+    "file": "22j.md",
+    "label": "Chapter 22J",
+    "name": "",
+    "about": "Background and findings, definitions, roles and responsibilities, enforcement",
+    "first": 3221,
+    "last": 3225,
+    "sections": 5
+   },
+   {
+    "key": "23",
+    "file": "23-city-property-sales-and-leases-1.md",
+    "label": "Chapter 23. City property sales and leases (part 1 of 2)",
+    "name": "City property sales and leases",
+    "about": "Sales, leases and transfers of city property, park land, lease reporting",
+    "part": 1,
+    "parts": 2,
+    "first": 3229,
+    "last": 3280,
+    "sections": 37
+   },
+   {
+    "key": "23",
+    "file": "23-city-property-sales-and-leases-2.md",
+    "label": "Chapter 23. City property sales and leases (part 2 of 2)",
+    "name": "City property sales and leases",
+    "about": "Property valuation, lot line window agreements, fees, labor and management conflict minimization",
+    "part": 2,
+    "parts": 2,
+    "first": 3282,
+    "last": 3311,
+    "sections": 24
+   },
+   {
+    "key": "23A",
+    "file": "23a-surplus-public-land-for-housing.md",
+    "label": "Chapter 23A. Surplus public land for housing",
+    "name": "Surplus public land for housing",
+    "about": "Surplus property review, transfers, public land for affordable housing, disposition",
+    "first": 3313,
+    "last": 3326,
+    "sections": 13
+   },
+   {
+    "key": "24",
+    "file": "24-redevelopment-agency.md",
+    "label": "Chapter 24. Redevelopment agency",
+    "name": "Redevelopment agency",
+    "about": "Agency creation, membership, quarterly reports, compensation, planning recommendations",
+    "first": 3328,
+    "last": 3334,
+    "sections": 7
+   },
+   {
+    "key": "24A",
+    "file": "24a-rent-supplement-assistance.md",
+    "label": "Chapter 24A. Rent supplement assistance",
+    "name": "Rent supplement assistance",
+    "about": "Rent supplement contracts, eligible owners and tenants, payments, income recertification, leases",
+    "first": 3338,
+    "last": 3358,
+    "sections": 19
+   },
+   {
+    "key": "25",
+    "file": "25-underground-street-lighting.md",
+    "label": "Chapter 25. Underground street lighting",
+    "name": "Underground street lighting",
+    "about": "Underground street lighting in plans, new subdivisions, street improvements, ownership",
+    "first": 3372,
+    "last": 3377,
+    "sections": 6
+   },
+   {
+    "key": "27",
+    "file": "27-healthy-nail-salon-program.md",
+    "label": "Chapter 27. Healthy nail salon program",
+    "name": "Healthy nail salon program",
+    "about": "Healthy nail salon recognition program, regulations, notices, disclaimer",
+    "first": 3403,
+    "last": 3408,
+    "sections": 6
+   },
+   {
+    "key": "28",
+    "file": "28-contractor-debarment.md",
+    "label": "Chapter 28. Contractor debarment",
+    "name": "Contractor debarment",
+    "about": "Debarment and suspension grounds, hearings, hearing officers, publication of debarments",
+    "first": 3410,
+    "last": 3422,
+    "sections": 13
+   },
+   {
+    "key": "29",
+    "file": "29-environmental-review-by-supervisors.md",
+    "label": "Chapter 29. Environmental review by supervisors",
+    "name": "Environmental review by supervisors",
+    "about": "Board of Supervisors environmental determinations, submittals, resubmittal, ongoing review",
+    "first": 3425,
+    "last": 3432,
+    "sections": 8
+   },
+   {
+    "key": "29A",
+    "file": "29a-power-plant-approvals.md",
+    "label": "Chapter 29A. Power plant approvals",
+    "name": "Power plant approvals",
+    "about": "Board approval of power plants, consistency with planning criteria",
+    "first": 3434,
+    "last": 3434,
+    "sections": 1
+   },
+   {
+    "key": "29B",
+    "file": "29b-child-care-feasibility-studies.md",
+    "label": "Chapter 29B. Child care feasibility studies",
+    "name": "Child care feasibility studies",
+    "about": "Child care feasibility studies, annual city administrator reports, definitions",
+    "first": 3436,
+    "last": 3441,
+    "sections": 6
+   },
+   {
+    "key": "30",
+    "file": "30-workforce-development.md",
+    "label": "Chapter 30. Workforce development",
+    "name": "Workforce development",
+    "about": "Workforce development office, outreach, academies, minimum requirements, reporting",
+    "first": 3443,
+    "last": 3467,
+    "sections": 19
+   },
+   {
+    "key": "31",
+    "file": "31-environmental-review-rules.md",
+    "label": "Chapter 31. Environmental review rules",
+    "name": "Environmental review rules",
+    "about": "Environmental impact reports, exemptions, negative declarations, appeals, review fees",
+    "first": 3470,
+    "last": 3498,
+    "sections": 25
+   },
+   {
+    "key": "32",
+    "file": "32-home-rehabilitation-loans.md",
+    "label": "Chapter 32. Home rehabilitation loans",
+    "name": "Home rehabilitation loans",
+    "about": "Rehabilitation loan limits, security, transfers, rent increase limits, relocation assistance",
+    "first": 3515,
+    "last": 3586,
+    "sections": 58
+   },
+   {
+    "key": "33",
+    "file": "33.md",
+    "label": "Chapter 33",
+    "name": "",
+    "about": "Findings, policy declaration, department powers and duties, cooperation, reports",
+    "first": 3588,
+    "last": 3594,
+    "sections": 7
+   },
+   {
+    "key": "33A",
+    "file": "33a-womens-equality-principles.md",
+    "label": "Chapter 33A. Women's equality principles",
+    "name": "Women's equality principles",
+    "about": "Local CEDAW principles, task force, violence against women, health care, economic development",
+    "first": 3597,
+    "last": 3609,
+    "sections": 13
+   },
+   {
+    "key": "34",
+    "file": "34-zoning-changes-and-variances.md",
+    "label": "Chapter 34. Zoning changes and variances",
+    "name": "Zoning changes and variances",
+    "about": "Zoning reclassifications, conditional uses, variances, board of appeals",
+    "first": 3612,
+    "last": 3616,
+    "sections": 5
+   },
+   {
+    "key": "35",
+    "file": "35-production-and-repair-businesses.md",
+    "label": "Chapter 35. Production and repair businesses",
+    "name": "Production and repair businesses",
+    "about": "Protecting production and repair uses, residential transfer notices, planning review",
+    "first": 3619,
+    "last": 3627,
+    "sections": 9
+   },
+   {
+    "key": "36",
+    "file": "36-planning-area-reports.md",
+    "label": "Chapter 36. Planning area reports",
+    "name": "Planning area reports",
+    "about": "Planning area progress reports, Market and Octavia plans, applicability",
+    "first": 3629,
+    "last": 3632,
+    "sections": 3
+   },
+   {
+    "key": "37",
+    "file": "37-residential-rent-control-1.md",
+    "label": "Chapter 37. Residential rent control (part 1 of 3)",
+    "name": "Residential rent control",
+    "about": "Base rent, rent increase limits, rent board, capital improvement certifications",
+    "part": 1,
+    "parts": 3,
+    "first": 3636,
+    "last": 3642,
+    "sections": 7
+   },
+   {
+    "key": "37",
+    "file": "37-residential-rent-control-2.md",
+    "label": "Chapter 37. Residential rent control (part 2 of 3)",
+    "name": "Residential rent control",
+    "about": "Rent arbitration, eviction rules, relocation payments, no-fault eviction notices",
+    "part": 2,
+    "parts": 3,
+    "first": 3643,
+    "last": 3653,
+    "sections": 10
+   },
+   {
+    "key": "37",
+    "file": "37-residential-rent-control-3.md",
+    "label": "Chapter 37. Residential rent control (part 3 of 3)",
+    "name": "Residential rent control",
+    "about": "Buyout agreements, tenant harassment, algorithmic rent devices, enforcement, keys",
+    "part": 3,
+    "parts": 3,
+    "first": 3654,
+    "last": 3665,
+    "sections": 12
+   },
+   {
+    "key": "37A",
+    "file": "37a-rent-board-fee.md",
+    "label": "Chapter 37A. Rent board fee",
+    "name": "Rent board fee",
+    "about": "Imposition of the fee, recovery limits, notice, rent stabilization fund",
+    "first": 3667,
+    "last": 3675,
+    "sections": 9
+   },
+   {
+    "key": "37B",
+    "file": "37b-legacy-tenant-rent-limits.md",
+    "label": "Chapter 37B. Legacy tenant rent limits",
+    "name": "Legacy tenant rent limits",
+    "about": "Initial base rent, rent increase limits, legacy tenant option, income verification",
+    "first": 3677,
+    "last": 3681,
+    "sections": 5
+   },
+   {
+    "key": "38",
+    "file": "38-disability-access-rules.md",
+    "label": "Chapter 38. Disability access rules",
+    "name": "Disability access rules",
+    "about": "Disability access improvements, landlord and tenant duties, priority permits, notices",
+    "first": 3690,
+    "last": 3699,
+    "sections": 8
+   },
+   {
+    "key": "39",
+    "file": "39-replacement-housing-rules.md",
+    "label": "Chapter 39. Replacement housing rules",
+    "name": "Replacement housing rules",
+    "about": "Right to return, replacement units, relocation plans, eligibility, tax credit units",
+    "first": 3715,
+    "last": 3730,
+    "sections": 16
+   },
+   {
+    "key": "40",
+    "file": "40-housing-loans-and-inspections.md",
+    "label": "Chapter 40. Housing loans and inspections",
+    "name": "Housing loans and inspections",
+    "about": "Rehab loan bonds, building inspections in strategy areas, loan limits, conversion limits",
+    "first": 3734,
+    "last": 3774,
+    "sections": 32
+   },
+   {
+    "key": "41",
+    "file": "41-residential-hotel-conversions.md",
+    "label": "Chapter 41. Residential hotel conversions",
+    "name": "Residential hotel conversions",
+    "about": "Conversion permits, one-for-one replacement, demolition, fines, annual reviews",
+    "first": 3776,
+    "last": 3800,
+    "sections": 25
+   },
+   {
+    "key": "41A",
+    "file": "41a-residential-hotel-conversions.md",
+    "label": "Chapter 41A. Residential hotel conversions",
+    "name": "Residential hotel conversions",
+    "about": "Unlawful conversion remedies, violation notices, administrative hearings, enforcement",
+    "first": 3802,
+    "last": 3814,
+    "sections": 12
+   },
+   {
+    "key": "41B",
+    "file": "41b-apartment-building-sale-rights.md",
+    "label": "Chapter 41B. Apartment building sale rights",
+    "name": "Apartment building sale rights",
+    "about": "Right of first offer, right of first refusal, nonprofit buyers, rent-restricted preservation",
+    "first": 3816,
+    "last": 3829,
+    "sections": 14
+   },
+   {
+    "key": "41C",
+    "file": "41c-conversions-prohibited.md",
+    "label": "Chapter 41C. Conversions prohibited",
+    "name": "Conversions prohibited",
+    "about": "Ban on conversions, enforcement, ordinance review, severability",
+    "first": 3831,
+    "last": 3837,
+    "sections": 7
+   },
+   {
+    "key": "41D",
+    "file": "41d-hotel-visitor-policies.md",
+    "label": "Chapter 41D. Hotel visitor policies",
+    "name": "Hotel visitor policies",
+    "about": "Uniform visitor policy for single room occupancy hotels, supplemental policies, petitions",
+    "first": 3841,
+    "last": 3849,
+    "sections": 9
+   },
+   {
+    "key": "41E",
+    "file": "41e-hotel-visitor-policies.md",
+    "label": "Chapter 41E. Hotel visitor policies",
+    "name": "Hotel visitor policies",
+    "about": "Mailboxes for permanent hotel residents, violation petitions, liability limits",
+    "first": 3851,
+    "last": 3855,
+    "sections": 5
+   },
+   {
+    "key": "41F",
+    "file": "41f-conversions-restricted.md",
+    "label": "Chapter 41F. Conversions restricted",
+    "name": "Conversions restricted",
+    "about": "Conversion restrictions, definitions, enforcement, severability",
+    "first": 3859,
+    "last": 3864,
+    "sections": 6
+   },
+   {
+    "key": "41G",
+    "file": "41g-residential-hotel-occupant-protections.md",
+    "label": "Chapter 41G. Residential hotel occupant protections",
+    "name": "Residential hotel occupant protections",
+    "about": "Policies and protocols protecting residential hotel occupants, definitions, severability",
+    "first": 3866,
+    "last": 3870,
+    "sections": 5
+   },
+   {
+    "key": "43",
+    "file": "43-municipal-bond-financing-1.md",
+    "label": "Chapter 43. Municipal bond financing (part 1 of 2)",
+    "name": "Municipal bond financing",
+    "about": "Bond issuance, pledged revenues, bond validity, interest payments, fees",
+    "part": 1,
+    "parts": 2,
+    "first": 3902,
+    "last": 4021,
+    "sections": 110
+   },
+   {
+    "key": "43",
+    "file": "43-municipal-bond-financing-2.md",
+    "label": "Chapter 43. Municipal bond financing (part 2 of 2)",
+    "name": "Municipal bond financing",
+    "about": "Refunding bonds, surplus revenues, additional authority, limitation of actions",
+    "part": 2,
+    "parts": 2,
+    "first": 4023,
+    "last": 4122,
+    "sections": 88
+   },
+   {
+    "key": "45",
+    "file": "45-jury-fees-and-ev-charging.md",
+    "label": "Chapter 45. Jury fees and EV charging",
+    "name": "Jury fees and EV charging",
+    "about": "Grand and trial juror fees, curbside electric vehicle charging permits",
+    "first": 4133,
+    "last": 4137,
+    "sections": 4
+   },
+   {
+    "key": "47",
+    "file": "47.md",
+    "label": "Chapter 47",
+    "name": "",
+    "about": "Findings and purpose, definitions, application of preference, implementation and monitoring",
+    "first": 4139,
+    "last": 4144,
+    "sections": 6
+   },
+   {
+    "key": "48",
+    "file": "48-homeless-housing-subsidies.md",
+    "label": "Chapter 48. Homeless housing subsidies",
+    "name": "Homeless housing subsidies",
+    "about": "Program administration, homeless board oversight, subsidy amounts and time limits, liability limits",
+    "first": 4146,
+    "last": 4152,
+    "sections": 7
+   },
+   {
+    "key": "49",
+    "file": "49-rental-security-deposits.md",
+    "label": "Chapter 49. Rental security deposits",
+    "name": "Rental security deposits",
+    "about": "Security deposit definitions, interest payments, remedies, waivers",
+    "first": 4154,
+    "last": 4158,
+    "sections": 5
+   },
+   {
+    "key": "49A",
+    "file": "49a-tenant-organizing-rights.md",
+    "label": "Chapter 49A. Tenant organizing rights",
+    "name": "Tenant organizing rights",
+    "about": "Non-interference in tenant organizing, tenant associations, regulations, remedies, limitations",
+    "first": 4160,
+    "last": 4165,
+    "sections": 6
+   },
+   {
+    "key": "49B",
+    "file": "49b-rental-lock-replacement.md",
+    "label": "Chapter 49B. Rental lock replacement",
+    "name": "Rental lock replacement",
+    "about": "Re-keying or replacing locks, other remedies",
+    "first": 4167,
+    "last": 4169,
+    "sections": 3
+   },
+   {
+    "key": "50",
+    "file": "50-facility-improvement-loans.md",
+    "label": "Chapter 50. Facility improvement loans",
+    "name": "Facility improvement loans",
+    "about": "Loan eligibility, maximum amounts, interest and fees, security, insurance, transfers",
+    "first": 4172,
+    "last": 4187,
+    "sections": 13
+   },
+   {
+    "key": "51",
+    "file": "51-carbon-mitigation-program.md",
+    "label": "Chapter 51. Carbon mitigation program",
+    "name": "Carbon mitigation program",
+    "about": "Tax collector and mayor duties, fund expenditures, carbon mitigation program",
+    "first": 4189,
+    "last": 4194,
+    "sections": 6
+   },
+   {
+    "key": "53",
+    "file": "53-urban-agriculture.md",
+    "label": "Chapter 53. Urban agriculture",
+    "name": "Urban agriculture",
+    "about": "Urban agriculture definition, city program, agriculture goals",
+    "first": 4196,
+    "last": 4199,
+    "sections": 4
+   },
+   {
+    "key": "53A",
+    "file": "53a-urban-agriculture-incentives.md",
+    "label": "Chapter 53A. Urban agriculture incentives",
+    "name": "Urban agriculture incentives",
+    "about": "Incentive zone, eligibility certificates, contracts, site inspections, contract cancellation, renewal",
+    "first": 4201,
+    "last": 4211,
+    "sections": 11
+   },
+   {
+    "key": "55",
+    "file": "55-mechanical-street-sweeping.md",
+    "label": "Chapter 55. Mechanical street sweeping",
+    "name": "Mechanical street sweeping",
+    "about": "Background, evaluation of mechanical street sweeping operations",
+    "first": 4218,
+    "last": 4219,
+    "sections": 2
+   },
+   {
+    "key": "56",
+    "file": "56-development-agreements.md",
+    "label": "Chapter 56. Development agreements",
+    "name": "Development agreements",
+    "about": "Application, agreement contents, notice, hearings, amendments, termination, periodic review",
+    "first": 4221,
+    "last": 4245,
+    "sections": 25
+   },
+   {
+    "key": "57",
+    "file": "57-film-commission-and-rebates.md",
+    "label": "Chapter 57. Film commission and rebates",
+    "name": "Film commission and rebates",
+    "about": "Film commission powers, film company requirements, rebate program, administrative penalties, licensing",
+    "first": 4249,
+    "last": 4258,
+    "sections": 10
+   },
+   {
+    "key": "58",
+    "file": "58-tenant-legal-representation.md",
+    "label": "Chapter 58. Tenant legal representation",
+    "name": "Tenant legal representation",
+    "about": "Civil counsel pilot program, funding, legal representation for tenants facing eviction",
+    "first": 4263,
+    "last": 4266,
+    "sections": 4
+   },
+   {
+    "key": "58A",
+    "file": "58a-domestic-violence-civil-counsel.md",
+    "label": "Chapter 58A. Domestic violence civil counsel",
+    "name": "Domestic violence civil counsel",
+    "about": "Civil counsel pilot for domestic violence victims, funding, administration, evaluation, recommendations",
+    "first": 4268,
+    "last": 4271,
+    "sections": 4
+   },
+   {
+    "key": "59",
+    "file": "59-healthy-food-incentives.md",
+    "label": "Chapter 59. Healthy food incentives",
+    "name": "Healthy food incentives",
+    "about": "Healthy food retailer incentives program, rules, funding policy, annual progress reports",
+    "first": 4273,
+    "last": 4281,
+    "sections": 9
+   },
+   {
+    "key": "59A",
+    "file": "59a-food-security.md",
+    "label": "Chapter 59A. Food security",
+    "name": "Food security",
+    "about": "Purpose and intent, food security and equity reports, general welfare clause",
+    "first": 4283,
+    "last": 4285,
+    "sections": 3
+   },
+   {
+    "key": "60",
+    "file": "60-subsidized-housing-protections.md",
+    "label": "Chapter 60. Subsidized housing protections",
+    "name": "Subsidized housing protections",
+    "about": "Prepayment notice, relocation benefits, purchase rights, subsidy expirations, civil penalties",
+    "first": 4287,
+    "last": 4300,
+    "sections": 14
+   },
+   {
+    "key": "61",
+    "file": "61-waterfront-land-use.md",
+    "label": "Chapter 61. Waterfront land use",
+    "name": "Waterfront land use",
+    "about": "Maritime and non-maritime land uses, waterfront height limit vote, jobs-housing linkage",
+    "first": 4302,
+    "last": 4313,
+    "sections": 12
+   },
+   {
+    "key": "62",
+    "file": "62-domestic-partnerships.md",
+    "label": "Chapter 62. Domestic partnerships",
+    "name": "Domestic partnerships",
+    "about": "Establishing and ending domestic partnerships, filing fees, civil ceremonies, civil union recognition",
+    "first": 4315,
+    "last": 4327,
+    "sections": 13
+   },
+   {
+    "key": "63",
+    "file": "63-landscape-water-efficiency.md",
+    "label": "Chapter 63. Landscape water efficiency",
+    "name": "Landscape water efficiency",
+    "about": "Irrigation efficiency, water efficient landscapes, irrigation audits, water waste, enforcement",
+    "first": 4330,
+    "last": 4340,
+    "sections": 11
+   },
+   {
+    "key": "64",
+    "file": "64-masonry-dry-cutting-rules.md",
+    "label": "Chapter 64. Masonry dry-cutting rules",
+    "name": "Masonry dry-cutting rules",
+    "about": "Masonry dry-cutting ban for city employees, fire department protective equipment rules",
+    "first": 4342,
+    "last": 4343,
+    "sections": 2
+   },
+   {
+    "key": "65",
+    "file": "65-rent-reductions-and-relocation.md",
+    "label": "Chapter 65. Rent reductions and relocation",
+    "name": "Rent reductions and relocation",
+    "about": "Tenant notices, rent reduction formula, habitable rooms, relocation expenses and maximums",
+    "first": 4345,
+    "last": 4354,
+    "sections": 10
+   },
+   {
+    "key": "65A",
+    "file": "65a-temporary-loss-of-housing-services.md",
+    "label": "Chapter 65A. Temporary loss of housing services",
+    "name": "Temporary loss of housing services",
+    "about": "Temporary severance notices, compensation, substitute housing services, rent board petitions",
+    "first": 4357,
+    "last": 4362,
+    "sections": 6
+   },
+   {
+    "key": "66",
+    "file": "66-housing-preservation-loans.md",
+    "label": "Chapter 66. Housing preservation loans",
+    "name": "Housing preservation loans",
+    "about": "Program rules, loan criteria, contracting, prevailing wages, insurance, loan servicing, compliance monitoring",
+    "first": 4364,
+    "last": 4380,
+    "sections": 17
+   },
+   {
+    "key": "67",
+    "file": "67-open-government-and-public-records.md",
+    "label": "Chapter 67. Open government and public records",
+    "name": "Open government and public records",
+    "about": "Public meetings, closed sessions, public records, recording, fees, sunshine task force",
+    "first": 4408,
+    "last": 4457,
+    "sections": 47
+   },
+   {
+    "key": "67A",
+    "file": "67a-cell-phone-prohibition.md",
+    "label": "Chapter 67A. Cell phone prohibition",
+    "name": "Cell phone prohibition",
+    "about": "Prohibiting cell phones, pagers and similar sound-producing devices",
+    "first": 4459,
+    "last": 4459,
+    "sections": 1
+   },
+   {
+    "key": "67B",
+    "file": "67b-parental-leave-and-teleconferencing.md",
+    "label": "Chapter 67B. Parental leave and teleconferencing",
+    "name": "Parental leave and teleconferencing",
+    "about": "Parental leave policies, teleconferencing",
+    "first": 4461,
+    "last": 4461,
+    "sections": 1
+   },
+   {
+    "key": "68",
+    "file": "68-cultural-equity-grants.md",
+    "label": "Chapter 68. Cultural equity grants",
+    "name": "Cultural equity grants",
+    "about": "Cultural equity endowment fund, artist commissions, project grants, facilities fund",
+    "first": 4463,
+    "last": 4470,
+    "sections": 8
+   },
+   {
+    "key": "69",
+    "file": "69-health-authority.md",
+    "label": "Chapter 69. Health authority",
+    "name": "Health authority",
+    "about": "Health authority establishment, purpose, powers, governing body, required insurance",
+    "first": 4472,
+    "last": 4477,
+    "sections": 6
+   },
+   {
+    "key": "70",
+    "file": "70.md",
+    "label": "Chapter 70",
+    "name": "",
+    "about": "Governing body membership, powers, fiscal provisions, annual plan, transition, termination",
+    "first": 4479,
+    "last": 4489,
+    "sections": 11
+   },
+   {
+    "key": "71",
+    "file": "71-historical-property-contracts.md",
+    "label": "Chapter 71. Historical property contracts",
+    "name": "Historical property contracts",
+    "about": "Eligibility, application, approval, contract terms, fees, monitoring report",
+    "first": 4491,
+    "last": 4497,
+    "sections": 7
+   },
+   {
+    "key": "72",
+    "file": "72-lead-hazard-relocation.md",
+    "label": "Chapter 72. Lead hazard relocation",
+    "name": "Lead hazard relocation",
+    "about": "Relocation assistance during lead hazard work, rent increase limits, violations, penalties, enforcement",
+    "first": 4499,
+    "last": 4505,
+    "sections": 7
+   },
+   {
+    "key": "74",
+    "file": "74-rent-escrow-account-program.md",
+    "label": "Chapter 74. Rent escrow account program",
+    "name": "Rent escrow account program",
+    "about": "REAP funds, precertification, escrow accounts, lien recording, refunds, administrative costs",
+    "first": 4508,
+    "last": 4522,
+    "sections": 15
+   },
+   {
+    "key": "77",
+    "file": "77-appeal-procedures.md",
+    "label": "Chapter 77. Appeal procedures",
+    "name": "Appeal procedures",
+    "about": "Appeals to commission, technical board hearings, notices, commission rules, fees",
+    "first": 4526,
+    "last": 4536,
+    "sections": 11
+   },
+   {
+    "key": "78",
+    "file": "78-permit-tracking-system.md",
+    "label": "Chapter 78. Permit tracking system",
+    "name": "Permit tracking system",
+    "about": "Permit tracking system, reporting requirements, compliance",
+    "first": 4538,
+    "last": 4541,
+    "sections": 4
+   },
+   {
+    "key": "79",
+    "file": "79-public-notice-for-city-projects.md",
+    "label": "Chapter 79. Public notice for city projects",
+    "name": "Public notice for city projects",
+    "about": "Exemptions, signposting requirements, alternative notice, property entry, rights affected",
+    "first": 4544,
+    "last": 4551,
+    "sections": 8
+   },
+   {
+    "key": "79A",
+    "file": "79a-public-notice-for-city-projects.md",
+    "label": "Chapter 79A. Public notice for city projects",
+    "name": "Public notice for city projects",
+    "about": "Signposting, website notices, written notices, sponsoring office reports to board",
+    "first": 4553,
+    "last": 4559,
+    "sections": 7
+   },
+   {
+    "key": "80",
+    "file": "80-nuisance-abatement.md",
+    "label": "Chapter 80. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Notices of violation, summary abatement, city abatement, injunctions, civil penalties, cost recovery",
+    "first": 4561,
+    "last": 4572,
+    "sections": 12
+   },
+   {
+    "key": "80A",
+    "file": "80a-nuisance-abatement.md",
+    "label": "Chapter 80A. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Owner duties to abate nuisances, tenant notice, cost recovery, penalties, city obligations",
+    "first": 4575,
+    "last": 4578,
+    "sections": 4
+   },
+   {
+    "key": "82",
+    "file": "82-local-hiring-requirements.md",
+    "label": "Chapter 82. Local hiring requirements",
+    "name": "Local hiring requirements",
+    "about": "Local hiring requirements, incentives, contractor duties, enforcement",
+    "first": 4580,
+    "last": 4588,
+    "sections": 9
+   },
+   {
+    "key": "83",
+    "file": "83-first-source-hiring.md",
+    "label": "Chapter 83. First source hiring",
+    "name": "First source hiring",
+    "about": "First source hiring for contracts and permits, violations, records, collective bargaining",
+    "first": 4590,
+    "last": 4607,
+    "sections": 17
+   },
+   {
+    "key": "84",
+    "file": "84-disqualification-rent-assistance.md",
+    "label": "Chapter 84. Disqualification rent assistance",
+    "name": "Disqualification rent assistance",
+    "about": "Disqualification rent assistance program, funding procedure, general welfare",
+    "first": 4609,
+    "last": 4613,
+    "sections": 5
+   },
+   {
+    "key": "85",
+    "file": "85-housing-innovation-program.md",
+    "label": "Chapter 85. Housing innovation program",
+    "name": "Housing innovation program",
+    "about": "Housing innovation program, administration, general welfare undertaking",
+    "first": 4615,
+    "last": 4620,
+    "sections": 6
+   },
+   {
+    "key": "87",
+    "file": "87-fair-housing-compliance.md",
+    "label": "Chapter 87. Fair housing compliance",
+    "name": "Fair housing compliance",
+    "about": "Fair housing law compliance, reasonable accommodations, nondiscriminatory conditions and standards, state agencies",
+    "first": 4633,
+    "last": 4643,
+    "sections": 11
+   },
+   {
+    "key": "88",
+    "file": "88.md",
+    "label": "Chapter 88",
+    "name": "",
+    "about": "Findings and purposes, definitions, efficiency plans, training",
+    "first": 4645,
+    "last": 4652,
+    "sections": 5
+   },
+   {
+    "key": "89",
+    "file": "89.md",
+    "label": "Chapter 89",
+    "name": "",
+    "about": "Establishment, director appointment, staff, department duties, transfer of functions",
+    "first": 4654,
+    "last": 4656,
+    "sections": 3
+   },
+   {
+    "key": "90",
+    "file": "90-entertainment-commission.md",
+    "label": "Chapter 90. Entertainment commission",
+    "name": "Entertainment commission",
+    "about": "Entertainment commission powers, executive director, permit administrators, sound technicians, fees",
+    "first": 4658,
+    "last": 4666,
+    "sections": 9
+   },
+   {
+    "key": "90A",
+    "file": "90a-music-and-culture-sustainability.md",
+    "label": "Chapter 90A. Music and culture sustainability",
+    "name": "Music and culture sustainability",
+    "about": "Music and culture policy, streamlined permits, permit hearings, code revisions, general plan",
+    "first": 4668,
+    "last": 4676,
+    "sections": 9
+   },
+   {
+    "key": "91",
+    "file": "91-language-access-services.md",
+    "label": "Chapter 91. Language access services",
+    "name": "Language access services",
+    "about": "Bilingual employees, translated materials and signs, public meetings, complaints, annual reports",
+    "first": 4679,
+    "last": 4697,
+    "sections": 19
+   },
+   {
+    "key": "92",
+    "file": "92-consumer-loan-counseling-pilot.md",
+    "label": "Chapter 92. Consumer loan counseling pilot",
+    "name": "Consumer loan counseling pilot",
+    "about": "Pilot consumer loan education and counseling programs, board report",
+    "first": 4699,
+    "last": 4702,
+    "sections": 4
+   },
+   {
+    "key": "93",
+    "file": "93-pregnancy-information-disclosure.md",
+    "label": "Chapter 93. Pregnancy information disclosure",
+    "name": "Pregnancy information disclosure",
+    "about": "Findings, definitions, violations, enforcement, pregnancy information disclosure",
+    "first": 4704,
+    "last": 4708,
+    "sections": 5
+   },
+   {
+    "key": "93A",
+    "file": "93a-reproductive-health-access.md",
+    "label": "Chapter 93A. Reproductive health access",
+    "name": "Reproductive health access",
+    "about": "Access to reproductive health services, city funds, discrimination monitoring",
+    "first": 4710,
+    "last": 4713,
+    "sections": 4
+   },
+   {
+    "key": "94",
+    "file": "94-public-plazas.md",
+    "label": "Chapter 94. Public plazas",
+    "name": "Public plazas",
+    "about": "Plaza program, plaza regulations, good neighbor policies, street plazas, fees",
+    "first": 4715,
+    "last": 4720,
+    "sections": 6
+   },
+   {
+    "key": "94A",
+    "file": "94a-shared-spaces-program.md",
+    "label": "Chapter 94A. Shared spaces program",
+    "name": "Shared spaces program",
+    "about": "Shared space permits, operational rules, enforcement, appeals, fees, pandemic permit extensions",
+    "first": 4723,
+    "last": 4741,
+    "sections": 19
+   },
+   {
+    "key": "94B",
+    "file": "94b-entertainment-zones.md",
+    "label": "Chapter 94B. Entertainment zones",
+    "name": "Entertainment zones",
+    "about": "Entertainment zone definitions, controls, implementation, locations",
+    "first": 4743,
+    "last": 4746,
+    "sections": 4
+   },
+   {
+    "key": "94C",
+    "file": "94c-hospitality-zones.md",
+    "label": "Chapter 94C. Hospitality zones",
+    "name": "Hospitality zones",
+    "about": "Findings and establishment of hospitality zone",
+    "first": 4748,
+    "last": 4749,
+    "sections": 2
+   },
+   {
+    "key": "94D",
+    "file": "94d.md",
+    "label": "Chapter 94D",
+    "name": "",
+    "about": "Policies, interagency coordination, eligible activation locations, permits, enforcement, fees",
+    "first": 4751,
+    "last": 4755,
+    "sections": 5
+   },
+   {
+    "key": "95",
+    "file": "95-municipal-identification-cards.md",
+    "label": "Chapter 95. Municipal identification cards",
+    "name": "Municipal identification cards",
+    "about": "Definitions, card eligibility, proof of identity and residency",
+    "first": 4757,
+    "last": 4762,
+    "sections": 6
+   },
+   {
+    "key": "96",
+    "file": "96-police-oversight.md",
+    "label": "Chapter 96. Police oversight",
+    "name": "Police oversight",
+    "about": "Police complaints, subpoenas, officer training, shooting investigations, officer privacy",
+    "first": 4764,
+    "last": 4775,
+    "sections": 12
+   },
+   {
+    "key": "96A",
+    "file": "96a-police-data-reporting.md",
+    "label": "Chapter 96A. Police data reporting",
+    "name": "Police data reporting",
+    "about": "Data collection, quarterly reports, justice department data, crime victim data",
+    "first": 4777,
+    "last": 4784,
+    "sections": 8
+   },
+   {
+    "key": "96B",
+    "file": "96b-cannabis-enforcement-priorities.md",
+    "label": "Chapter 96B. Cannabis enforcement priorities",
+    "name": "Cannabis enforcement priorities",
+    "about": "Lowest law enforcement priority, cannabis policy reform, general welfare clause",
+    "first": 4787,
+    "last": 4795,
+    "sections": 8
+   },
+   {
+    "key": "96C",
+    "file": "96c-police-interrogation-rules.md",
+    "label": "Chapter 96C. Police interrogation rules",
+    "name": "Police interrogation rules",
+    "about": "Restrictions on interrogation, provision of counsel, general welfare clause, severability",
+    "first": 4798,
+    "last": 4802,
+    "sections": 5
+   },
+   {
+    "key": "96D",
+    "file": "96d.md",
+    "label": "Chapter 96D",
+    "name": "",
+    "about": "Findings, district attorney's right of first refusal, general welfare, severability",
+    "first": 4805,
+    "last": 4808,
+    "sections": 4
+   },
+   {
+    "key": "96E",
+    "file": "96e-domestic-violence-data-reporting.md",
+    "label": "Chapter 96E. Domestic violence data reporting",
+    "name": "Domestic violence data reporting",
+    "about": "Quarterly domestic violence data reporting, general welfare, severability",
+    "first": 4811,
+    "last": 4815,
+    "sections": 5
+   },
+   {
+    "key": "96F",
+    "file": "96f-community-policing-plans.md",
+    "label": "Chapter 96F. Community policing plans",
+    "name": "Community policing plans",
+    "about": "Community policing plans, foot and bike patrols, general welfare clause",
+    "first": 4817,
+    "last": 4818,
+    "sections": 2
+   },
+   {
+    "key": "96G",
+    "file": "96g-dna-database-rules.md",
+    "label": "Chapter 96G. DNA database rules",
+    "name": "DNA database rules",
+    "about": "DNA profile purge, prohibited uploads, non-CODIS databases, controller audit, public notice",
+    "first": 4820,
+    "last": 4830,
+    "sections": 11
+   },
+   {
+    "key": "96H",
+    "file": "96h-police-equipment-acquisition.md",
+    "label": "Chapter 96H. Police equipment acquisition",
+    "name": "Police equipment acquisition",
+    "about": "Funding, acquisition and use of law enforcement equipment",
+    "first": 4832,
+    "last": 4832,
+    "sections": 1
+   },
+   {
+    "key": "96I",
+    "file": "96i-community-engagement-standards.md",
+    "label": "Chapter 96I. Community engagement standards",
+    "name": "Community engagement standards",
+    "about": "Engagement standards, department efficiency, implementation, board amendments",
+    "first": 4834,
+    "last": 4837,
+    "sections": 4
+   },
+   {
+    "key": "96J",
+    "file": "96j-police-training-and-safety-plans.md",
+    "label": "Chapter 96J. Police training and safety plans",
+    "name": "Police training and safety plans",
+    "about": "Training and safety plans for reproductive health care",
+    "first": 4839,
+    "last": 4839,
+    "sections": 1
+   },
+   {
+    "key": "97",
+    "file": "97-healthcare-impact-reports.md",
+    "label": "Chapter 97. Healthcare impact reports",
+    "name": "Healthcare impact reports",
+    "about": "Findings, healthcare impact report preparation, report costs",
+    "first": 4841,
+    "last": 4844,
+    "sections": 4
+   },
+   {
+    "key": "98",
+    "file": "98-better-streets-policy.md",
+    "label": "Chapter 98. Better streets policy",
+    "name": "Better streets policy",
+    "about": "Governing principles, department coordination, sidewalk widths, street lighting",
+    "first": 4846,
+    "last": 4849,
+    "sections": 3
+   },
+   {
+    "key": "99",
+    "file": "99-city-electricity-supply.md",
+    "label": "Chapter 99. City electricity supply",
+    "name": "City electricity supply",
+    "about": "Feasibility study, city electric service, community choice aggregation, developer electric facilities",
+    "first": 4851,
+    "last": 4855,
+    "sections": 5
+   },
+   {
+    "key": "100",
+    "file": "100-administrative-citations-and-fines.md",
+    "label": "Chapter 100. Administrative citations and fines",
+    "name": "Administrative citations and fines",
+    "about": "Citations, fine amounts, late fees, liens, appeals, hearing officers, judicial review",
+    "first": 4858,
+    "last": 4873,
+    "sections": 16
+   },
+   {
+    "key": "101",
+    "file": "101-sugary-drink-restrictions.md",
+    "label": "Chapter 101. Sugary drink restrictions",
+    "name": "Sugary drink restrictions",
+    "about": "Sugar-sweetened beverage purchases by city, sale and distribution bans, waivers, penalties",
+    "first": 4875,
+    "last": 4881,
+    "sections": 7
+   },
+   {
+    "key": "102",
+    "file": "102-children-and-families-council.md",
+    "label": "Chapter 102. Children and families council",
+    "name": "Children and families council",
+    "about": "Council members, governance, functions, children and families plan",
+    "first": 4883,
+    "last": 4889,
+    "sections": 7
+   },
+   {
+    "key": "103",
+    "file": "103.md",
+    "label": "Chapter 103",
+    "name": "",
+    "about": "Findings and purpose, definitions, assistance with government registry or database, civil action",
+    "first": 4891,
+    "last": 4897,
+    "sections": 7
+   },
+   {
+    "key": "104",
+    "file": "104-data-collection-and-privacy.md",
+    "label": "Chapter 104. Data collection and privacy",
+    "name": "Data collection and privacy",
+    "about": "Data collection, confidentiality, privacy, contracts, grants, monitoring and reporting",
+    "first": 4899,
+    "last": 4907,
+    "sections": 9
+   },
+   {
+    "key": "105",
+    "file": "105-cigarette-litter-fee.md",
+    "label": "Chapter 105. Cigarette litter fee",
+    "name": "Cigarette litter fee",
+    "about": "Cigarette litter abatement fee, enforcement, records, operative dates",
+    "first": 4909,
+    "last": 4915,
+    "sections": 6
+   },
+   {
+    "key": "106",
+    "file": "106-navigation-centers.md",
+    "label": "Chapter 106. Navigation centers",
+    "name": "Navigation centers",
+    "about": "Navigation center operations, entry and exit plans, housing revenue plan, transfers",
+    "first": 4917,
+    "last": 4923,
+    "sections": 7
+   },
+   {
+    "key": "107",
+    "file": "107-cultural-districts.md",
+    "label": "Chapter 107. Cultural districts",
+    "name": "Cultural districts",
+    "about": "Cultural district definition, goals, list of districts, establishment process, mayor's office duties",
+    "first": 4926,
+    "last": 4931,
+    "sections": 6
+   },
+   {
+    "key": "107A",
+    "file": "107a-cultural-district-reports.md",
+    "label": "Chapter 107A. Cultural district reports",
+    "name": "Cultural district reports",
+    "about": "Required reports on the African American Arts and Cultural District",
+    "first": 4933,
+    "last": 4934,
+    "sections": 2
+   },
+   {
+    "key": "107B",
+    "file": "107b-cultural-district-reports.md",
+    "label": "Chapter 107B. Cultural district reports",
+    "name": "Cultural district reports",
+    "about": "Report preparation, city department assistance, community outreach, board consideration, progress reports",
+    "first": 4936,
+    "last": 4942,
+    "sections": 7
+   },
+   {
+    "key": "107C",
+    "file": "107c-cultural-district-reports.md",
+    "label": "Chapter 107C. Cultural district reports",
+    "name": "Cultural district reports",
+    "about": "Report preparation, city department assistance, community outreach, community-based organization help",
+    "first": 4945,
+    "last": 4951,
+    "sections": 5
+   },
+   {
+    "key": "107D",
+    "file": "107d-sunset-chinese-cultural-district.md",
+    "label": "Chapter 107D. Sunset Chinese cultural district",
+    "name": "Sunset Chinese cultural district",
+    "about": "Findings on the Sunset Chinese Cultural District",
+    "first": 4954,
+    "last": 4954,
+    "sections": 1
+   },
+   {
+    "key": "107E",
+    "file": "107e-cultural-district-reports.md",
+    "label": "Chapter 107E. Cultural district reports",
+    "name": "Cultural district reports",
+    "about": "Report preparation, community-based organization assistance",
+    "first": 4956,
+    "last": 4962,
+    "sections": 3
+   },
+   {
+    "key": "109",
+    "file": "109-priority-processing.md",
+    "label": "Chapter 109. Priority processing",
+    "name": "Priority processing",
+    "about": "Priority processing, responsible staff, existing legal requirements, quarterly reports",
+    "first": 4964,
+    "last": 4968,
+    "sections": 5
+   },
+   {
+    "key": "110",
+    "file": "110.md",
+    "label": "Chapter 110",
+    "name": "",
+    "about": "Program establishment, eligibility, implementation, loan terms, loan administration, severability",
+    "first": 4970,
+    "last": 4977,
+    "sections": 8
+   },
+   {
+    "key": "111",
+    "file": "111-senior-and-disability-housing.md",
+    "label": "Chapter 111. Senior and disability housing",
+    "name": "Senior and disability housing",
+    "about": "Housing needs reports for seniors and people with disabilities",
+    "first": 4979,
+    "last": 4981,
+    "sections": 2
+   },
+   {
+    "key": "115",
+    "file": "115.md",
+    "label": "Chapter 115",
+    "name": "",
+    "about": "Registration requirements, annual fees, late fees, transfer prohibition, violations, penalties",
+    "first": 4982,
+    "last": 4990,
+    "sections": 9
+   },
+   {
+    "key": "116",
+    "file": "116-protecting-entertainment-venues.md",
+    "label": "Chapter 116. Protecting entertainment venues",
+    "name": "Protecting entertainment venues",
+    "about": "Existing venue protections, acoustical measurements, commission hearings, residential sale disclosures",
+    "first": 4992,
+    "last": 5002,
+    "sections": 11
+   },
+   {
+    "key": "117",
+    "file": "117-site-loans-and-grants.md",
+    "label": "Chapter 117. Site loans and grants",
+    "name": "Site loans and grants",
+    "about": "Eligible sites, program management, regulations, loan terms, loan and grant administration",
+    "first": 5005,
+    "last": 5009,
+    "sections": 5
+   },
+   {
+    "key": "118",
+    "file": "118-shelter-policy-and-registration.md",
+    "label": "Chapter 118. Shelter policy and registration",
+    "name": "Shelter policy and registration",
+    "about": "Shelter policy, telephonic shelter registration, annual unsheltered count, implementation and evaluation",
+    "first": 5013,
+    "last": 5022,
+    "sections": 10
+   },
+   {
+    "key": "119",
+    "file": "119-large-vehicle-refuge-program.md",
+    "label": "Chapter 119. Large vehicle refuge program",
+    "name": "Large vehicle refuge program",
+    "about": "Program establishment, property survey, eligibility, operational requirements, large vehicle refuge permits",
+    "first": 5025,
+    "last": 5035,
+    "sections": 9
+   },
+   {
+    "key": "120",
+    "file": "120-loan-and-grant-program.md",
+    "label": "Chapter 120. Loan and grant program",
+    "name": "Loan and grant program",
+    "about": "Program management, regulations, loan terms, loan and grant administration, board reports",
+    "first": 5037,
+    "last": 5042,
+    "sections": 6
+   },
+   {
+    "key": "121",
+    "file": "121-juvenile-hall-closure.md",
+    "label": "Chapter 121. Juvenile hall closure",
+    "name": "Juvenile hall closure",
+    "about": "Definitions, findings, closure of juvenile hall",
+    "first": 5045,
+    "last": 5047,
+    "sections": 3
+   },
+   {
+    "key": "122",
+    "file": "122-county-jail-closure.md",
+    "label": "Chapter 122. County jail closure",
+    "name": "County jail closure",
+    "about": "Closure of County Jail 4",
+    "first": 5049,
+    "last": 5049,
+    "sections": 1
+   },
+   {
+    "key": "123",
+    "file": "123-library-laureate-program.md",
+    "label": "Chapter 123. Library laureate program",
+    "name": "Library laureate program",
+    "about": "Laureate program application and selection, laureate agreements, rules and regulations",
+    "first": 5051,
+    "last": 5055,
+    "sections": 5
+   },
+   {
+    "key": "123A",
+    "file": "123a-read-to-recovery-program.md",
+    "label": "Chapter 123A. Read to recovery program",
+    "name": "Read to recovery program",
+    "about": "Findings, definitions, read to recovery program, general welfare undertaking",
+    "first": 5057,
+    "last": 5060,
+    "sections": 4
+   },
+   {
+    "key": "124",
+    "file": "124.md",
+    "label": "Chapter 124",
+    "name": "",
+    "about": "Equitable distribution, exceptions, reporting, confidentiality law compliance, sunset date",
+    "first": 5062,
+    "last": 5067,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a unit for tourist or transient use is unlawful, except for a Permanent Resident's primary residence: 275 days occupied a year, on the registry, $500,000 liability insurance.",
+    "sections": [
+     3806
+    ],
+    "cites": [
+     {
+      "n": 3806,
+      "name": "§ 41A.5",
+      "file": "41a-residential-hotel-conversions.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fines are due 30 days or more after service. Fines unpaid 30 days past due get a 10% late penalty, 1% monthly interest, and may become a lien on related property.",
+    "sections": [
+     4863,
+     4864
+    ],
+    "cites": [
+     {
+      "n": 4863,
+      "name": "§ 100.6",
+      "file": "100-administrative-citations-and-fines.md"
+     },
+     {
+      "n": 4864,
+      "name": "§ 100.7",
+      "file": "100-administrative-citations-and-fines.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Front-yard trash cans are exempt from the 72-hour outdoor storage rule during the 24-hour garbage pickup window. Property kept with rubbish or debris can still be blight.",
+    "sections": [
+     4563
+    ],
+    "cites": [
+     {
+      "n": 4563,
+      "name": "§ 80.3",
+      "file": "80-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is prohibited on City Plazas and Shared Spaces, with Park Code 3.12 applying. These sections cover only those two kinds of public space.",
+    "sections": [
+     4717,
+     4728
+    ],
+    "cites": [
+     {
+      "n": 4717,
+      "name": "§ 94.3",
+      "file": "94-public-plazas.md"
+     },
+     {
+      "n": 4728,
+      "name": "§ 94A.6",
+      "file": "94a-shared-spaces-program.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is prohibited in unenclosed areas of City property under a department's control, such as parks, gardens, playing fields, piers, and farmers' markets, and in City Plazas and Shared Spaces.",
+    "sections": [
+     4717,
+     4728
+    ],
+    "cites": [
+     {
+      "n": 4717,
+      "name": "§ 94.3",
+      "file": "94-public-plazas.md"
+     },
+     {
+      "n": 4728,
+      "name": "§ 94A.6",
+      "file": "94a-shared-spaces-program.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "On City Plazas and Shared Spaces, noise and odors must stay within the space so they are not a nuisance to neighbors.",
+    "sections": [
+     4718,
+     4728
+    ],
+    "cites": [
+     {
+      "n": 4718,
+      "name": "§ 94.4",
+      "file": "94-public-plazas.md"
+     },
+     {
+      "n": 4728,
+      "name": "§ 94A.6",
+      "file": "94a-shared-spaces-program.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Public Works can order blighted property abated, including deteriorated buildings with broken windows, and charge enforcement costs. Unsafe buildings are handled by Building Inspection.",
+    "sections": [
+     4564,
+     4563
+    ],
+    "cites": [
+     {
+      "n": 4564,
+      "name": "§ 80.4",
+      "file": "80-nuisance-abatement.md"
+     },
+     {
+      "n": 4563,
+      "name": "§ 80.3",
+      "file": "80-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the floodplain chapter only, a shed under 150 square feet and $1,500 in value counts as an accessory structure. This is a definition, not a general shed rule.",
+    "sections": [
+     267
+    ],
+    "cites": [
+     {
+      "n": 267,
+      "name": "§ 2A.281",
+      "file": "02a-city-departments-and-officers-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "door-to-door",
+   "curfew"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 8,
+   "yards-and-weeds": 5,
+   "noise": 12,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 51,
+   "traffic": 17,
+   "streets-and-sidewalks": 127,
+   "building-and-permits": 156,
+   "zoning": 167,
+   "housing-and-rentals": 553,
+   "nuisances": 27,
+   "business-licenses": 191,
+   "alcohol-and-tobacco": 39,
+   "fire-and-fireworks": 17,
+   "signs": 4,
+   "utilities": 102,
+   "taxes-and-fees": 395,
+   "parks-and-public-property": 166,
+   "public-offenses": 134,
+   "health": 206,
+   "emergencies": 46,
+   "enforcement": 290,
+   "government": 2359
+  }
+ }
+}

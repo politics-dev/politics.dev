@@ -1,0 +1,751 @@
+{
+ "us-ca-sonora/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1757,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-and-enforcement.md",
+    "label": "Title 1. General code and enforcement",
+    "name": "General code and enforcement",
+    "about": "Code adoption, administrative citations, nuisance abatement, violation notices, appeals",
+    "first": 22,
+    "last": 114,
+    "sections": 92
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-cemeteries.md",
+    "label": "Title 2. City government and cemeteries",
+    "name": "City government and cemeteries",
+    "about": "City officers, council pay, emergency medical, personnel, cemetery graves and markers",
+    "first": 125,
+    "last": 225,
+    "sections": 101
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-public-contracts-1.md",
+    "label": "Title 3. Taxes and public contracts (part 1 of 2)",
+    "name": "Taxes and public contracts",
+    "about": "Sales and use tax rules, exemptions, penalties, refunds, claims procedures",
+    "part": 1,
+    "parts": 2,
+    "first": 240,
+    "last": 330,
+    "sections": 90
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-public-contracts-2.md",
+    "label": "Title 3. Taxes and public contracts (part 2 of 2)",
+    "name": "Taxes and public contracts",
+    "about": "Transactions and use tax rates, fees, bidding, formal contracts, change orders",
+    "part": 2,
+    "parts": 2,
+    "first": 331,
+    "last": 370,
+    "sections": 40
+   },
+   {
+    "key": "4",
+    "file": "04-cable-tv-franchise-1.md",
+    "label": "Title 4. Cable TV franchise (part 1 of 2)",
+    "name": "Cable TV franchise",
+    "about": "Franchise requirements, franchise fees, records, privacy, facility removal",
+    "part": 1,
+    "parts": 2,
+    "first": 376,
+    "last": 413,
+    "sections": 38
+   },
+   {
+    "key": "4",
+    "file": "04-cable-tv-franchise-2.md",
+    "label": "Title 4. Cable TV franchise (part 2 of 2)",
+    "name": "Cable TV franchise",
+    "about": "Service standards, billing refunds, subscriber notices, deposits, audits, rights-of-way",
+    "part": 2,
+    "parts": 2,
+    "first": 414,
+    "last": 456,
+    "sections": 42
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits.md",
+    "label": "Title 5. Business licenses and permits",
+    "name": "Business licenses and permits",
+    "about": "License fees, applications, revocation, operating rules, public liability, park permits",
+    "first": 462,
+    "last": 539,
+    "sections": 78
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal licenses, rabies vaccines, kennels, impoundment, quarantine, nuisance animals",
+    "first": 541,
+    "last": 600,
+    "sections": 60
+   },
+   {
+    "key": "7",
+    "file": "07-solid-waste-and-recycling.md",
+    "label": "Title 7. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Garbage franchises, recycling, organic waste, food waste, compost requirements",
+    "first": 609,
+    "last": 720,
+    "sections": 112
+   },
+   {
+    "key": "8",
+    "file": "08-public-safety-and-nuisances.md",
+    "label": "Title 8. Public safety and nuisances",
+    "name": "Public safety and nuisances",
+    "about": "Flammable storage, construction noise, graffiti, alarm permits, false alarms, cannabis",
+    "first": 728,
+    "last": 807,
+    "sections": 78
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-and-property-1.md",
+    "label": "Title 9. Public conduct and property (part 1 of 2)",
+    "name": "Public conduct and property",
+    "about": "Sidewalk riding, skateboards, solicitation licenses, sitting on sidewalks, camping",
+    "part": 1,
+    "parts": 2,
+    "first": 825,
+    "last": 922,
+    "sections": 98
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-and-property-2.md",
+    "label": "Title 9. Public conduct and property (part 2 of 2)",
+    "name": "Public conduct and property",
+    "about": "Abandoned shopping carts, cart signs, impounds, retrieval businesses, prevention plans",
+    "part": 2,
+    "parts": 2,
+    "first": 923,
+    "last": 956,
+    "sections": 34
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking zones, curb markings, impoundment, speed limits, truck routes, abandoned vehicles",
+    "first": 963,
+    "last": 1008,
+    "sections": 46
+   },
+   {
+    "key": "12",
+    "file": "12-streets-trees-and-landscaping.md",
+    "label": "Title 12. Streets, trees and landscaping",
+    "name": "Streets, trees and landscaping",
+    "about": "Street work permits, backfill, sidewalk maintenance, public tree care, landscape water rules",
+    "first": 1018,
+    "last": 1107,
+    "sections": 88
+   },
+   {
+    "key": "14",
+    "file": "14-property-nuisances-and-abatement.md",
+    "label": "Title 14. Property nuisances and abatement",
+    "name": "Property nuisances and abatement",
+    "about": "Property maintenance, rubbish, graffiti, vehicle parking, abatement costs, receivership",
+    "first": 1111,
+    "last": 1159,
+    "sections": 49
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-1.md",
+    "label": "Title 15. Buildings and construction (part 1 of 3)",
+    "name": "Buildings and construction",
+    "about": "Adopted building codes, appeals board, permit validity, repairs, construction documents",
+    "part": 1,
+    "parts": 3,
+    "first": 1176,
+    "last": 1286,
+    "sections": 111
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-2.md",
+    "label": "Title 15. Buildings and construction (part 2 of 3)",
+    "name": "Buildings and construction",
+    "about": "Inspections, occupancy changes, unsafe buildings, abatement, vacate notices, house numbers",
+    "part": 2,
+    "parts": 3,
+    "first": 1287,
+    "last": 1370,
+    "sections": 84
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-3.md",
+    "label": "Title 15. Buildings and construction (part 3 of 3)",
+    "name": "Buildings and construction",
+    "about": "Sign size and design rules, banners, closed-business signs, flood hazard rules",
+    "part": 3,
+    "parts": 3,
+    "first": 1371,
+    "last": 1423,
+    "sections": 52
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-land-division-1.md",
+    "label": "Title 16. Subdivisions and land division (part 1 of 2)",
+    "name": "Subdivisions and land division",
+    "about": "Major and minor subdivisions, tentative and parcel maps, streets, curbs, grading",
+    "part": 1,
+    "parts": 2,
+    "first": 1431,
+    "last": 1474,
+    "sections": 43
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-land-division-2.md",
+    "label": "Title 16. Subdivisions and land division (part 2 of 2)",
+    "name": "Subdivisions and land division",
+    "about": "Hillside preservation, improvement security, planned developments, lot mergers",
+    "part": 2,
+    "parts": 2,
+    "first": 1475,
+    "last": 1537,
+    "sections": 63
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-1.md",
+    "label": "Title 17. Zoning code (part 1 of 4)",
+    "name": "Zoning code",
+    "about": "Zoning districts, allowed uses, height and yard rules, planned developments, historic appeals",
+    "part": 1,
+    "parts": 4,
+    "first": 1573,
+    "last": 1670,
+    "sections": 96
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-2.md",
+    "label": "Title 17. Zoning code (part 2 of 4)",
+    "name": "Zoning code",
+    "about": "Hillside specific plan, grading, erosion control, parking, slope density rules",
+    "part": 2,
+    "parts": 4,
+    "first": 1671,
+    "last": 1725,
+    "sections": 51
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-3.md",
+    "label": "Title 17. Zoning code (part 3 of 4)",
+    "name": "Zoning code",
+    "about": "Yards, parking, cargo containers, accessory dwellings, temporary uses, code enforcement",
+    "part": 3,
+    "parts": 4,
+    "first": 1726,
+    "last": 1834,
+    "sections": 109
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-4.md",
+    "label": "Title 17. Zoning code (part 4 of 4)",
+    "name": "Zoning code",
+    "about": "Large family daycare, collection facilities, demolition requests, indemnity, appeals",
+    "part": 4,
+    "parts": 4,
+    "first": 1835,
+    "last": 1937,
+    "sections": 102
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, within limits. On lots up to 0.49 acre, about 3 chickens; larger-lot limits are in a table cut off here. Chickens may not run at large.",
+    "sections": [
+     1934,
+     588,
+     544
+    ],
+    "cites": [
+     {
+      "n": 1934,
+      "name": "§ 17.77.020",
+      "file": "17-zoning-code-4.md"
+     },
+     {
+      "n": 588,
+      "name": "§ 6.04.300",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 544,
+      "name": "Animals",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog living in the city needs a dog license issued annually (Title 6). Owners may not let any animal run at large.",
+    "sections": [
+     544,
+     588
+    ],
+    "cites": [
+     {
+      "n": 544,
+      "name": "Animals",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 588,
+      "name": "§ 6.04.300",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no banned breeds. Animals declared dangerous or vicious must be licensed and wear ID, and owners must report changes within two working days.",
+    "sections": [
+     582,
+     543
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "§ 6.04.264",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 543,
+      "name": "§ 6.04.020",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences, walls or hedges up to six feet may sit in required yards; on residential corner lots, three feet near the intersection. Fences up to seven feet need no permit.",
+    "sections": [
+     1731,
+     1249
+    ],
+    "cites": [
+     {
+      "n": 1731,
+      "name": "§ 17.40.040",
+      "file": "17-zoning-code-3.md"
+     },
+     {
+      "n": 1249,
+      "name": "§ 15.10.020",
+      "file": "15-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Within 30 feet of a building, dead or dying plants must be cleared, and live ground cover under 18 inches may stay. The grass height limit is in cut-off text.",
+    "sections": [
+     743
+    ],
+    "cites": [
+     {
+      "n": 743,
+      "name": "§ 8.12.030",
+      "file": "08-public-safety-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Residential quiet hours run 10 p.m. to 7 a.m. weekdays and 8 a.m. weekends. Under the rental rules, unreasonably loud noise in those hours is a public nuisance.",
+    "sections": [
+     1885,
+     1879
+    ],
+    "cites": [
+     {
+      "n": 1885,
+      "name": "I. Noise",
+      "file": "17-zoning-code-4.md"
+     },
+     {
+      "n": 1879,
+      "name": "§ 17.64.020",
+      "file": "17-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is barred unless the California Fire Code allows it. Cooking fires and pre-approved recreational fires using clean dry wood or charcoal are allowed.",
+    "sections": [
+     779
+    ],
+    "cites": [
+     {
+      "n": 779,
+      "name": "§ 8.32.010",
+      "file": "08-public-safety-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in city limits. It is unlawful to possess, store, sell or set off any fireworks, including those legal under state law.",
+    "sections": [
+     736,
+     739
+    ],
+    "cites": [
+     {
+      "n": 736,
+      "name": "§ 8.08.020",
+      "file": "08-public-safety-and-nuisances.md"
+     },
+     {
+      "n": 739,
+      "name": "§ 8.08.050",
+      "file": "08-public-safety-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "An RV, boat, trailer or camper stored over 72 hours outside a garage or carport on unimproved ground is a public nuisance. Parking on sidewalks is unlawful.",
+    "sections": [
+     1140
+    ],
+    "cites": [
+     {
+      "n": 1140,
+      "name": "§ 14.01.280",
+      "file": "14-property-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Cars outside a garage over 72 hours are a nuisance if defective or unlicensed over six months. Leaving an inoperable one anywhere over 72 hours is a misdemeanor unless enclosed.",
+    "sections": [
+     1141,
+     1006
+    ],
+    "cites": [
+     {
+      "n": 1141,
+      "name": "§ 14.01.290",
+      "file": "14-property-nuisances-and-abatement.md"
+     },
+     {
+      "n": 1006,
+      "name": "§ 10.20.090",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners of property along a sidewalk must keep it safe, in repair and free of obstructions.",
+    "sections": [
+     1024
+    ],
+    "cites": [
+     {
+      "n": 1024,
+      "name": "§ 12.04.060",
+      "file": "12-streets-trees-and-landscaping.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building, altering, demolishing or moving a structure needs a permit. Sheds and playhouses up to one hundred twenty square feet, and fences up to seven feet, are exempt.",
+    "sections": [
+     1194,
+     1249
+    ],
+    "cites": [
+     {
+      "n": 1194,
+      "name": "§ 15.08.150",
+      "file": "15-buildings-and-construction-1.md"
+     },
+     {
+      "n": 1249,
+      "name": "§ 15.10.020",
+      "file": "15-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and playhouses up to one hundred twenty square feet need no building permit. Carports up to three hundred forty square feet on lots up to half an acre may get reduced setbacks.",
+    "sections": [
+     1249,
+     1735
+    ],
+    "cites": [
+     {
+      "n": 1249,
+      "name": "§ 15.10.020",
+      "file": "15-buildings-and-construction-1.md"
+     },
+     {
+      "n": 1735,
+      "name": "§ 17.40.080",
+      "file": "17-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Prefabricated pools under twenty-four inches deep need no building permit.",
+    "sections": [
+     1249
+    ],
+    "cites": [
+     {
+      "n": 1249,
+      "name": "§ 15.10.020",
+      "file": "15-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, with approval under Chapter 17.59. It must stay inside the home or garage, use at most 25% of floor area, and have no on-site employees, signs or sales.",
+    "sections": [
+     1847,
+     1577
+    ],
+    "cites": [
+     {
+      "n": 1847,
+      "name": "§ 17.59.020",
+      "file": "17-zoning-code-4.md"
+     },
+     {
+      "n": 1577,
+      "name": "Zoning",
+      "file": "17-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals of an ADU need a Transient Use Permit under Chapter 17.64. The permit terms are cut off in these sections.",
+    "sections": [
+     1819,
+     1879
+    ],
+    "cites": [
+     {
+      "n": 1819,
+      "name": "§ 17.55.080",
+      "file": "17-zoning-code-3.md"
+     },
+     {
+      "n": 1879,
+      "name": "§ 17.64.020",
+      "file": "17-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes. Minors under 18 may not be in public places or businesses from 11 p.m. to 5 a.m., except with a parent or adult, or going to or from work.",
+    "sections": [
+     854,
+     853
+    ],
+    "cites": [
+     {
+      "n": 854,
+      "name": "§ 9.28.020",
+      "file": "09-public-conduct-and-property-1.md"
+     },
+     {
+      "n": 853,
+      "name": "§ 9.28.010",
+      "file": "09-public-conduct-and-property-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No camping on public property. On private property, camping needs the owner's consent. No sleeping in a parked vehicle midnight to 5 a.m. on public property. Exceptions in 9.56.050 apply.",
+    "sections": [
+     914,
+     915
+    ],
+    "cites": [
+     {
+      "n": 914,
+      "name": "§ 9.56.030",
+      "file": "09-public-conduct-and-property-1.md"
+     },
+     {
+      "n": 915,
+      "name": "§ 9.56.040",
+      "file": "09-public-conduct-and-property-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant buildings left open to entry are a public nuisance. An unsecured vacant structure counts as unsafe, and one abandoned over six months can be dangerous.",
+    "sections": [
+     1121,
+     1240,
+     1336
+    ],
+    "cites": [
+     {
+      "n": 1121,
+      "name": "§ 14.01.110",
+      "file": "14-property-nuisances-and-abatement.md"
+     },
+     {
+      "n": 1240,
+      "name": "§ 15.08.400",
+      "file": "15-buildings-and-construction-1.md"
+     },
+     {
+      "n": 1336,
+      "name": "§ 15.14.110",
+      "file": "15-buildings-and-construction-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Everyone must subscribe to the franchised trash service and separate recyclables and food waste. Pickup is not before 6 a.m., after 7 p.m., or on Sundays, barring emergencies.",
+    "sections": [
+     711,
+     700
+    ],
+    "cites": [
+     {
+      "n": 711,
+      "name": "§ 7.24.160",
+      "file": "07-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 700,
+      "name": "§ 7.24.010",
+      "file": "07-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Some violations are misdemeanors fined up to one thousand dollars. Under 9.08.020, infractions carry up to one hundred dollars for a first offense and two hundred fifty dollars for a second within 90 days.",
+    "sections": [
+     739,
+     614,
+     837
+    ],
+    "cites": [
+     {
+      "n": 739,
+      "name": "§ 8.08.050",
+      "file": "08-public-safety-and-nuisances.md"
+     },
+     {
+      "n": 614,
+      "name": "§ 7.04.050",
+      "file": "07-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 837,
+      "name": "§ 9.08.020",
+      "file": "09-public-conduct-and-property-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "garage-sales",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "Building codes, including the California Building Standards Code, adopted by reference (§ 15.04.010).",
+   "Fire code: the California Fire Code (Title 24, Chapter 9), adopted for open burning (§ 8.32.010).",
+   "Flood maps: the FEMA flood insurance study and rate maps for Tuolumne County, adopted for flood areas (§ 15.36.070)."
+  ],
+  "topics": {
+   "pets-and-animals": 68,
+   "yards-and-weeds": 36,
+   "fences": 5,
+   "noise": 9,
+   "trash-and-burning": 129,
+   "parking-and-vehicles": 75,
+   "traffic": 48,
+   "streets-and-sidewalks": 117,
+   "building-and-permits": 199,
+   "zoning": 394,
+   "housing-and-rentals": 106,
+   "nuisances": 134,
+   "home-business": 10,
+   "business-licenses": 178,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 39,
+   "signs": 33,
+   "utilities": 132,
+   "taxes-and-fees": 162,
+   "parks-and-public-property": 47,
+   "public-offenses": 94,
+   "health": 42,
+   "emergencies": 69,
+   "enforcement": 292,
+   "government": 209
+  }
+ }
+}

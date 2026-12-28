@@ -1,0 +1,537 @@
+{
+ "us-co-dove-creek-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 412,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, ordinance adopting the 2021 municipal code by reference",
+    "first": 5,
+    "last": 10,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Chapter 1. General provisions",
+    "name": "General provisions",
+    "about": "Town seal, code citation, definitions, amendments, general penalty, boundaries, severability",
+    "first": 19,
+    "last": 36,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-town-board-and-manager.md",
+    "label": "Chapter 2. Town board and manager",
+    "name": "Town board and manager",
+    "about": "Trustee and mayor terms, vacancies, pay, meeting rules, consent agenda, town manager",
+    "first": 46,
+    "last": 64,
+    "sections": 19
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-pets.md",
+    "label": "Chapter 4. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog licenses, rabies vaccination, dogs at large, pound, livestock, fowl, dog limits",
+    "first": 71,
+    "last": 100,
+    "sections": 25
+   },
+   {
+    "key": "6",
+    "file": "06-tastings-and-marijuana-businesses.md",
+    "label": "Chapter 6. Tastings and marijuana businesses",
+    "name": "Tastings and marijuana businesses",
+    "about": "Tastings, marijuana cultivation, testing and manufacturing facilities",
+    "first": 103,
+    "last": 106,
+    "sections": 4
+   },
+   {
+    "key": "8",
+    "file": "08-municipal-court.md",
+    "label": "Chapter 8. Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, warrants, code enforcement summonses, rules of conduct",
+    "first": 113,
+    "last": 117,
+    "sections": 5
+   },
+   {
+    "key": "10",
+    "file": "10-emergency-powers.md",
+    "label": "Chapter 10. Emergency powers",
+    "name": "Emergency powers",
+    "about": "Mayor and manager emergency authority, procurement, suspended services, continuity of government",
+    "first": 123,
+    "last": 130,
+    "sections": 8
+   },
+   {
+    "key": "12",
+    "file": "12-public-alcohol-use.md",
+    "label": "Chapter 12. Public alcohol use",
+    "name": "Public alcohol use",
+    "about": "Public possession and consumption of alcohol, prohibited acts, penalties",
+    "first": 139,
+    "last": 142,
+    "sections": 4
+   },
+   {
+    "key": "14",
+    "file": "14-property-maintenance.md",
+    "label": "Chapter 14. Property maintenance",
+    "name": "Property maintenance",
+    "about": "Unsafe structures, weeds, motor vehicles, rubbish and garbage, infestations, emergency repairs",
+    "first": 163,
+    "last": 240,
+    "sections": 73
+   },
+   {
+    "key": "16",
+    "file": "16-litter-and-weeds.md",
+    "label": "Chapter 16. Litter and weeds",
+    "name": "Litter and weeds",
+    "about": "Littering, junk storage, weeds, burning, garbage and weed removal, penalties",
+    "first": 246,
+    "last": 254,
+    "sections": 9
+   },
+   {
+    "key": "18",
+    "file": "18-parking-regulations.md",
+    "label": "Chapter 18. Parking regulations",
+    "name": "Parking regulations",
+    "about": "Parking rules, property owner duties, notices, penalties, vehicle obstructions",
+    "first": 260,
+    "last": 264,
+    "sections": 5
+   },
+   {
+    "key": "20",
+    "file": "20-sales-and-use-tax.md",
+    "label": "Chapter 20. Sales and use tax",
+    "name": "Sales and use tax",
+    "about": "Sales tax licenses, taxed items, exemptions, tax rates, collection, vehicle tax payments",
+    "first": 271,
+    "last": 298,
+    "sections": 27
+   },
+   {
+    "key": "22",
+    "file": "22-off-highway-vehicles-and-parking.md",
+    "label": "Chapter 22. Off-highway vehicles and parking",
+    "name": "Off-highway vehicles and parking",
+    "about": "Off-highway vehicle operation, registration, equipment, recreational vehicle parking, parent duties",
+    "first": 305,
+    "last": 327,
+    "sections": 22
+   },
+   {
+    "key": "24",
+    "file": "24-water-and-sewer.md",
+    "label": "Chapter 24. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water and sewer rates, tap fees, connections, delinquent accounts, shutoffs, industrial discharges",
+    "first": 335,
+    "last": 436,
+    "sections": 90
+   },
+   {
+    "key": "26",
+    "file": "26-floodplain-and-land-use-1.md",
+    "label": "Chapter 26. Floodplain and land use (part 1 of 2)",
+    "name": "Floodplain and land use",
+    "about": "Floodplain permits, flood standards, shallow flooding zones, watercourse alterations",
+    "part": 1,
+    "parts": 2,
+    "first": 466,
+    "last": 530,
+    "sections": 56
+   },
+   {
+    "key": "26",
+    "file": "26-floodplain-and-land-use-2.md",
+    "label": "Chapter 26. Floodplain and land use (part 2 of 2)",
+    "name": "Floodplain and land use",
+    "about": "Subdivision streets, utilities, improvement guarantees, zoning districts, variances, fees",
+    "part": 2,
+    "parts": 2,
+    "first": 531,
+    "last": 580,
+    "sections": 46
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl must stay securely enclosed in a pen or building and never run loose or onto a neighbor's land. Roosters are banned, along with hogs, sheep, goats, cattle and horses.",
+    "sections": [
+     95,
+     94
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "§ 4-102",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 94,
+      "name": "§ 4-101",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a license by May 1 yearly, or within 30 days of turning six months or being acquired. Off the owner's property, dogs must be leashed, corded or chained.",
+    "sections": [
+     80,
+     77,
+     88
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "§ 4-49",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 77,
+      "name": "§ 4-28",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 88,
+      "name": "§ 4-57",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds on all premises and exterior property must stay under eight inches. Cultivated flowers and gardens, plus trees and shrubs, are not weeds under this rule.",
+    "sections": [
+     221
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 14-226",
+      "file": "14-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Owners of dogs, cats or fowl may not let them make loud or unusual noise that unreasonably disturbs neighbors. This covers animal noise only. In the commercial district, unreasonable noise is also barred.",
+    "sections": [
+     91,
+     566
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "§ 4-77",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 566,
+      "name": "(d) Performance standards",
+      "file": "26-floodplain-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "You may not burn close enough to endanger a building or asphalt pavement. Burning papers or other material the wind can blow about is barred unless done in a stove, fireplace, furnace or fine-screened incinerator.",
+    "sections": [
+     251
+    ],
+    "cites": [
+     {
+      "n": 251,
+      "name": "§ 16-24",
+      "file": "16-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No one may park or occupy a recreational vehicle or park trailer on Town streets, alleys or Town land. Fines run up to $499. Boats are not named.",
+    "sections": [
+     327,
+     326
+    ],
+    "cites": [
+     {
+      "n": 327,
+      "name": "§ 22-94",
+      "file": "22-off-highway-vehicles-and-parking.md"
+     },
+     {
+      "n": 326,
+      "name": "§ 22-93",
+      "file": "22-off-highway-vehicles-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Unlicensed recreational vehicles, including ATVs, may not run on Town property, parks or private land without written permission. Golf carts are not named. Public streets follow other ordinances and state law.",
+    "sections": [
+     321,
+     320
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 22-88",
+      "file": "22-off-highway-vehicles-and-parking.md"
+     },
+     {
+      "n": 320,
+      "name": "§ 22-87",
+      "file": "22-off-highway-vehicles-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners of property along a sidewalk must keep it clear of snow and ice. The Town accepts no liability if an owner fails to do so.",
+    "sections": [
+     261
+    ],
+    "cites": [
+     {
+      "n": 261,
+      "name": "§ 18-20",
+      "file": "18-parking-regulations.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Sewer taps and sewer pipe work need a written permit from the Town clerk. One- and two-family dwellings and townhouses follow the adopted 2018 International Residential Code, which provides for permits.",
+    "sections": [
+     390,
+     504
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 24-170",
+      "file": "24-water-and-sewer.md"
+     },
+     {
+      "n": 504,
+      "name": "§ 26-280",
+      "file": "26-floodplain-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "The setback rule covers any building. In district A, buildings must sit at least 25 feet from the front, 10 feet from the rear and 7.5 feet from the side lot lines. Accessory structures must be kept sound.",
+    "sections": [
+     570,
+     223
+    ],
+    "cites": [
+     {
+      "n": 570,
+      "name": "§ 26-533",
+      "file": "26-floodplain-and-land-use-2.md"
+     },
+     {
+      "n": 223,
+      "name": "§ 14-228",
+      "file": "14-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations meeting § 26-535 are allowed in every district: residents plus three employees, up to 750 square feet, no outside storage, and no unreasonable noise, glare or odor off the property.",
+    "sections": [
+     572,
+     560
+    ],
+    "cites": [
+     {
+      "n": 572,
+      "name": "§ 26-535",
+      "file": "26-floodplain-and-land-use-2.md"
+     },
+     {
+      "n": 560,
+      "name": "§ 26-526",
+      "file": "26-floodplain-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term room rentals, such as bed and breakfasts, do not qualify as a home occupation under § 26-535. The sections shown do not address renting out a whole home.",
+    "sections": [
+     572,
+     560
+    ],
+    "cites": [
+     {
+      "n": 572,
+      "name": "§ 26-535",
+      "file": "26-floodplain-and-land-use-2.md"
+     },
+     {
+      "n": 560,
+      "name": "§ 26-526",
+      "file": "26-floodplain-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Neglected, abandoned or collapse-prone buildings count as dangerous under § 14-99. The Town pays for emergency repairs, then takes legal action against the owner to recover the costs.",
+    "sections": [
+     196,
+     209
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 14-99",
+      "file": "14-property-maintenance.md"
+     },
+     {
+      "n": 209,
+      "name": "§ 14-132",
+      "file": "14-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must go in approved containers and be disposed of in a clean, sanitary way. After Town notice, owners have ten days to clear trash, or the Town removes it and assesses the cost to the owner.",
+    "sections": [
+     231,
+     253
+    ],
+    "cites": [
+     {
+      "n": 231,
+      "name": "§ 14-258",
+      "file": "14-property-maintenance.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 16-26",
+      "file": "16-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $499, up to one year in jail, or both, with each day a separate offense. Vehicle-code violations under § 22-26: fine up to $2,650, no jail.",
+    "sections": [
+     34,
+     311
+    ],
+    "cites": [
+     {
+      "n": 34,
+      "name": "§ 1-15",
+      "file": "01-general-provisions.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 22-26",
+      "file": "22-off-highway-vehicles-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Selling goods at retail needs a license from the Town clerk, good until the end of the year it is issued. Only sellers of commodities exempt from the Town sales tax are excused.",
+    "sections": [
+     273
+    ],
+    "cites": [
+     {
+      "n": 273,
+      "name": "§ 20-3",
+      "file": "20-sales-and-use-tax.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "junk-cars",
+   "pools",
+   "garage-sales",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The 2018 International Residential Code for one- and two-family homes, with listed appendices: adopted by reference in § 26-280.",
+   "The 2020 model traffic code, which sets the traffic rules and fines: adopted by reference in § 22-23."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 8,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 12,
+   "traffic": 20,
+   "streets-and-sidewalks": 18,
+   "building-and-permits": 39,
+   "zoning": 58,
+   "housing-and-rentals": 22,
+   "nuisances": 46,
+   "home-business": 1,
+   "business-licenses": 7,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 1,
+   "utilities": 101,
+   "taxes-and-fees": 46,
+   "parks-and-public-property": 2,
+   "public-offenses": 3,
+   "health": 24,
+   "emergencies": 38,
+   "enforcement": 73,
+   "government": 79
+  }
+ }
+}

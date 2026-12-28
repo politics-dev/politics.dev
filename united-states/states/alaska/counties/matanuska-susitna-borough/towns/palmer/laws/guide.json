@@ -1,0 +1,724 @@
+{
+ "us-ak-palmer/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1819,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Title 1. General code rules",
+    "name": "General code rules",
+    "about": "Code adoption, definitions, fines, city seal, city limits, penalties, computation of time",
+    "first": 3,
+    "last": 33,
+    "sections": 24
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-1.md",
+    "label": "Title 2. City government (part 1 of 2)",
+    "name": "City government",
+    "about": "Council composition, meetings, ordinances, resolutions, conflicts of interest, boards and commissions",
+    "part": 1,
+    "parts": 2,
+    "first": 38,
+    "last": 142,
+    "sections": 91
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-2.md",
+    "label": "Title 2. City government (part 2 of 2)",
+    "name": "City government",
+    "about": "Board and commission rules, voting, conflicts, police duties, public city records",
+    "part": 2,
+    "parts": 2,
+    "first": 144,
+    "last": 231,
+    "sections": 78
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-purchasing-and-bonds-1.md",
+    "label": "Title 3. Taxes, purchasing and bonds (part 1 of 3)",
+    "name": "Taxes, purchasing and bonds",
+    "about": "Special assessments, property assessment roll, personal property tax, tax rate",
+    "part": 1,
+    "parts": 3,
+    "first": 235,
+    "last": 308,
+    "sections": 66
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-purchasing-and-bonds-2.md",
+    "label": "Title 3. Taxes, purchasing and bonds (part 2 of 3)",
+    "name": "Taxes, purchasing and bonds",
+    "about": "Sales tax returns, audits, penalties, purchasing contracts, bids, property disposal",
+    "part": 2,
+    "parts": 3,
+    "first": 309,
+    "last": 359,
+    "sections": 48
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-purchasing-and-bonds-3.md",
+    "label": "Title 3. Taxes, purchasing and bonds (part 3 of 3)",
+    "name": "Taxes, purchasing and bonds",
+    "about": "Competitive proposals, debarment, surplus property auctions, capital program, bonds, investments",
+    "part": 3,
+    "parts": 3,
+    "first": 360,
+    "last": 432,
+    "sections": 66
+   },
+   {
+    "key": "4",
+    "file": "04-city-employees-1.md",
+    "label": "Title 4. City employees (part 1 of 2)",
+    "name": "City employees",
+    "about": "Pay ranges, hiring, residency, holiday pay, overtime, personal leave, family leave, teleworking",
+    "part": 1,
+    "parts": 2,
+    "first": 435,
+    "last": 505,
+    "sections": 63
+   },
+   {
+    "key": "4",
+    "file": "04-city-employees-2.md",
+    "label": "Title 4. City employees (part 2 of 2)",
+    "name": "City employees",
+    "about": "Discipline, travel and per diem, training, harassment, retaliation, whistleblower protection, legal representation",
+    "part": 2,
+    "parts": 2,
+    "first": 507,
+    "last": 589,
+    "sections": 72
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-solicitor-licenses.md",
+    "label": "Title 5. Business and solicitor licenses",
+    "name": "Business and solicitor licenses",
+    "about": "License types, renewals, suspensions, solicitors, itinerant vendor permits",
+    "first": 592,
+    "last": 649,
+    "sections": 54
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal cruelty, animals at large, dog bite quarantines, licenses, impoundment, redemption fees",
+    "first": 653,
+    "last": 695,
+    "sections": 36
+   },
+   {
+    "key": "7",
+    "file": "07-airport-rules.md",
+    "label": "Title 7. Airport rules",
+    "name": "Airport rules",
+    "about": "Aircraft parking and impound, fueling, hangars, noise, helicopters, airport liability",
+    "first": 698,
+    "last": 765,
+    "sections": 54
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-and-nuisances.md",
+    "label": "Title 8. Garbage and nuisances",
+    "name": "Garbage and nuisances",
+    "about": "Garbage collection, dumpsters, snow and ice removal, junk vehicles, alarm registration, smoking",
+    "first": 768,
+    "last": 866,
+    "sections": 85
+   },
+   {
+    "key": "9",
+    "file": "09-public-peace-and-conduct.md",
+    "label": "Title 9. Public peace and conduct",
+    "name": "Public peace and conduct",
+    "about": "Indecent exposure, obscenity, prostitution loitering, drug paraphernalia, water pollution, poisons",
+    "first": 876,
+    "last": 986,
+    "sections": 82
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "State traffic laws, bail schedule, parking limits, towing, off-highway vehicles, licenses, fines",
+    "first": 990,
+    "last": 1016,
+    "sections": 25
+   },
+   {
+    "key": "12",
+    "file": "12-streets-parks-and-trees.md",
+    "label": "Title 12. Streets, parks and trees",
+    "name": "Streets, parks and trees",
+    "about": "Park development fees, sidewalks, drainage, encroachments, skateboard rules, tree donations",
+    "first": 1020,
+    "last": 1086,
+    "sections": 59
+   },
+   {
+    "key": "13",
+    "file": "13-utilities-and-sewer-use.md",
+    "label": "Title 13. Utilities and sewer use",
+    "name": "Utilities and sewer use",
+    "about": "Street utility permits, water and sewer connections, industrial discharge permits, pretreatment",
+    "first": 1089,
+    "last": 1153,
+    "sections": 60
+   },
+   {
+    "key": "14",
+    "file": "14-signs-and-sign-rules.md",
+    "label": "Title 14. Signs and sign rules",
+    "name": "Signs and sign rules",
+    "about": "Sign definitions, animated and banner signs, residential signs, lighting, appeals",
+    "first": 1157,
+    "last": 1253,
+    "sections": 94
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-fire-codes.md",
+    "label": "Title 15. Building and fire codes",
+    "name": "Building and fire codes",
+    "about": "Building code adoption, plan review fees, plumbing, electrical, fire protection, snow loads",
+    "first": 1257,
+    "last": 1446,
+    "sections": 141
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-plats.md",
+    "label": "Title 16. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Blocks, lots, cul-de-sacs, easements, streets, reserve strips, lot dimensions, submittals",
+    "first": 1450,
+    "last": 1538,
+    "sections": 81
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-1.md",
+    "label": "Title 17. Zoning (part 1 of 4)",
+    "name": "Zoning",
+    "about": "Zoning definitions, zoning map, conditional use permits, shelters, nursing homes, setbacks",
+    "part": 1,
+    "parts": 4,
+    "first": 1542,
+    "last": 1719,
+    "sections": 169
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-2.md",
+    "label": "Title 17. Zoning (part 2 of 4)",
+    "name": "Zoning",
+    "about": "Building height, parking, fencing, permitted and prohibited uses, lot areas, large retail",
+    "part": 2,
+    "parts": 4,
+    "first": 1722,
+    "last": 1835,
+    "sections": 100
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-3.md",
+    "label": "Title 17. Zoning (part 3 of 4)",
+    "name": "Zoning",
+    "about": "Fences, parking, accessory structures, setback amnesty, nonconforming lots, tall structures",
+    "part": 3,
+    "parts": 4,
+    "first": 1837,
+    "last": 1944,
+    "sections": 94
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-4.md",
+    "label": "Title 17. Zoning (part 4 of 4)",
+    "name": "Zoning",
+    "about": "Variances, zoning map amendments, appeals, short-term rentals, signs, mobile homes",
+    "part": 4,
+    "parts": 4,
+    "first": 1946,
+    "last": 2040,
+    "sections": 85
+   },
+   {
+    "key": "18",
+    "file": "18-elections.md",
+    "label": "Title 18. Elections",
+    "name": "Elections",
+    "about": "Regular elections, propositions, voter qualification, write-ins, early voting, ballot counting, recounts",
+    "first": 2043,
+    "last": 2147,
+    "sections": 92
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register my dog or cat?",
+    "a": "Within city limits, each dog or cat over six months must be registered with police, with a current rabies vaccination. Licenses last three years; the fee is set in the budget.",
+    "sections": [
+     668,
+     670
+    ],
+    "cites": [
+     {
+      "n": 668,
+      "name": "§ 6.12.005",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 670,
+      "name": "§ 6.12.020",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary noise that disturbs a neighborhood is unlawful. From 10 p.m. to 6 a.m., running generators, chain saws, lawn mowers or sound devices audible in a neighbor's home needs a city permit.",
+    "sections": [
+     821,
+     822
+    ],
+    "cites": [
+     {
+      "n": 821,
+      "name": "§ 8.36.020",
+      "file": "08-garbage-and-nuisances.md"
+     },
+     {
+      "n": 822,
+      "name": "§ 8.36.025",
+      "file": "08-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Bag garbage, place it in a city plastic container, and set it out 5 to 8 a.m. on pickup day, bringing it in by 7 p.m. No paper bags or cardboard boxes at the curb.",
+    "sections": [
+     808,
+     812
+    ],
+    "cites": [
+     {
+      "n": 808,
+      "name": "§ 8.20.060",
+      "file": "08-garbage-and-nuisances.md"
+     },
+     {
+      "n": 812,
+      "name": "§ 8.20.100",
+      "file": "08-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or occupant of property bordering a sidewalk must promptly remove snow and sand ice. Salt needs the city engineer's consent. The city may clear it and bill the property.",
+    "sections": [
+     825
+    ],
+    "cites": [
+     {
+      "n": 825,
+      "name": "§ 8.36.050",
+      "file": "08-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning grass, brush, garbage, debris or other refuse needs a permit from Palmer fire and rescue. Without one it's a public nuisance, and the burner may owe fire costs.",
+    "sections": [
+     821
+    ],
+    "cites": [
+     {
+      "n": 821,
+      "name": "§ 8.36.020",
+      "file": "08-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Class C fireworks bought outside city limits, Dec. 31 9 p.m. to 1 a.m. Alaska time, on private property with owner's OK and an adult 21+ supervising. Not near schools or waterways.",
+    "sections": [
+     863,
+     1069
+    ],
+    "cites": [
+     {
+      "n": 863,
+      "name": "§ 8.42.040",
+      "file": "08-garbage-and-nuisances.md"
+     },
+     {
+      "n": 1069,
+      "name": "§ 12.24.025",
+      "file": "12-streets-parks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No trailer or recreational vehicle may park on city streets, alleys or rights-of-way from 10 p.m. to 8 a.m., except Friday 10 p.m. through Monday 8 a.m.",
+    "sections": [
+     1004
+    ],
+    "cites": [
+     {
+      "n": 1004,
+      "name": "§ 10.04.120",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Side and rear yards in R districts allow fences and walls up to six feet. Toward the front line: four feet max, at least half open above two feet.",
+    "sections": [
+     1915
+    ],
+    "cites": [
+     {
+      "n": 1915,
+      "name": "§ 17.60.070",
+      "file": "17-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable junk vehicle may not sit in public view in the city for over 10 days. Registered, insured vehicles are presumed not junk. The city manager may allow 30 days for repairs.",
+    "sections": [
+     835,
+     836
+    ],
+    "cites": [
+     {
+      "n": 835,
+      "name": "§ 8.37.010",
+      "file": "08-garbage-and-nuisances.md"
+     },
+     {
+      "n": 836,
+      "name": "§ 8.37.020",
+      "file": "08-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In limited commercial and central business districts, storage buildings may not exceed 400 square feet, must sit behind the main building, and must meet building codes and setbacks.",
+    "sections": [
+     1762,
+     1776
+    ],
+    "cites": [
+     {
+      "n": 1762,
+      "name": "§ 17.29.028",
+      "file": "17-zoning-2.md"
+     },
+     {
+      "n": 1776,
+      "name": "§ 17.30.028",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "On residential property, up to two garage or yard sales a year, each up to three days. Nothing may be displayed in the public right-of-way, and signs come down when the sale ends.",
+    "sections": [
+     1916,
+     1614
+    ],
+    "cites": [
+     {
+      "n": 1916,
+      "name": "§ 17.60.075",
+      "file": "17-zoning-3.md"
+     },
+     {
+      "n": 1614,
+      "name": "§ 17.08.196",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Residents may run a home occupation if it stays secondary to living there, with no outside sign over four square feet. Rural residential home businesses need a conditional use permit.",
+    "sections": [
+     1624,
+     1622
+    ],
+    "cites": [
+     {
+      "n": 1624,
+      "name": "§ 17.08.220",
+      "file": "17-zoning-1.md"
+     },
+     {
+      "n": 1622,
+      "name": "§ 17.08.217",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rentals under 30 days vary by district. In R-1, only a room in an owner-occupied home is allowed, with a conditional use permit; whole-home rentals are not.",
+    "sections": [
+     2004,
+     2008
+    ],
+    "cites": [
+     {
+      "n": 2004,
+      "name": "§ 17.89.030",
+      "file": "17-zoning-4.md"
+     },
+     {
+      "n": 2008,
+      "name": "§ 17.89.070",
+      "file": "17-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Anyone soliciting in the city, including taking orders, selling insurance or subscriptions, or seeking charitable gifts, needs a solicitor's license before starting, on top of a business license.",
+    "sections": [
+     617,
+     615
+    ],
+    "cites": [
+     {
+      "n": 617,
+      "name": "§ 5.13.030",
+      "file": "05-business-and-solicitor-licenses.md"
+     },
+     {
+      "n": 615,
+      "name": "§ 5.13.010",
+      "file": "05-business-and-solicitor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places or businesses from midnight to 5 a.m. Parents who knowingly allow it also violate. Exceptions include a parent, a signed errand, emergencies and work.",
+    "sections": [
+     961,
+     962,
+     963
+    ],
+    "cites": [
+     {
+      "n": 961,
+      "name": "§ 9.67.010",
+      "file": "09-public-peace-and-conduct.md"
+     },
+     {
+      "n": 962,
+      "name": "§ 9.67.020",
+      "file": "09-public-peace-and-conduct.md"
+     },
+     {
+      "n": 963,
+      "name": "§ 9.67.030",
+      "file": "09-public-peace-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned indoors in workplaces and public places, in parks and playgrounds outside designated areas, and within 50 feet of hospital and clinic entrances.",
+    "sections": [
+     782,
+     781
+    ],
+    "cites": [
+     {
+      "n": 782,
+      "name": "§ 8.10.020",
+      "file": "08-garbage-and-nuisances.md"
+     },
+     {
+      "n": 781,
+      "name": "§ 8.10.010",
+      "file": "08-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Unfenced or inadequately fenced pools, and other dangerous excavations, can be a public nuisance. Pool uses need one parking space per four people of pool capacity.",
+    "sections": [
+     821,
+     1927
+    ],
+    "cites": [
+     {
+      "n": 821,
+      "name": "§ 8.36.020",
+      "file": "08-garbage-and-nuisances.md"
+     },
+     {
+      "n": 1927,
+      "name": "§ 17.64.031",
+      "file": "17-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Signs need a city permit. New buildings can't get a permit if they conflict with the comprehensive plan or city rules.",
+    "sections": [
+     1243,
+     1260
+    ],
+    "cites": [
+     {
+      "n": 1243,
+      "name": "§ 14.08.150",
+      "file": "14-signs-and-sign-rules.md"
+     },
+     {
+      "n": 1260,
+      "name": "§ 15.00.040",
+      "file": "15-building-and-fire-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Dangerous: without provocation, approaches a person threateningly. Vicious: bites, injures or attacks a person, or attacks a domestic animal without provocation. Classified animals must be registered with police.",
+    "sections": [
+     674,
+     673
+    ],
+    "cites": [
+     {
+      "n": 674,
+      "name": "§ 6.14.020",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 673,
+      "name": "§ 6.14.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unsafe structure, fire hazard, or dangerous building is a public nuisance.",
+    "sections": [
+     821
+    ],
+    "cites": [
+     {
+      "n": 821,
+      "name": "§ 8.36.020",
+      "file": "08-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fines are set in the city's adopted budget. Minor offenses that can't cause jail or loss of a valuable license can be paid to the clerk of court without a court appearance, plus a surcharge.",
+    "sections": [
+     25
+    ],
+    "cites": [
+     {
+      "n": 25,
+      "name": "§ 1.08.011",
+      "file": "01-general-code-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "golf-carts",
+   "camping"
+  ],
+  "missing": [
+   "The official zoning map, kept at City Hall and adopted by reference: it sets each lot's district, which decides which rules apply (§ 17.04.060).",
+   "The building code the city adopts and amends; its base text is not in these sections (§ 15.02.301.1 amends it)."
+  ],
+  "topics": {
+   "pets-and-animals": 36,
+   "yards-and-weeds": 6,
+   "fences": 13,
+   "noise": 10,
+   "trash-and-burning": 25,
+   "parking-and-vehicles": 65,
+   "traffic": 31,
+   "streets-and-sidewalks": 77,
+   "building-and-permits": 153,
+   "zoning": 427,
+   "housing-and-rentals": 83,
+   "nuisances": 45,
+   "home-business": 10,
+   "business-licenses": 88,
+   "alcohol-and-tobacco": 31,
+   "fire-and-fireworks": 47,
+   "signs": 89,
+   "utilities": 91,
+   "taxes-and-fees": 153,
+   "parks-and-public-property": 123,
+   "public-offenses": 81,
+   "health": 43,
+   "emergencies": 6,
+   "enforcement": 180,
+   "government": 559
+  }
+ }
+}

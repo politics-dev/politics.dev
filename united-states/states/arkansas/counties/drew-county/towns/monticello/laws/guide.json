@@ -1,0 +1,619 @@
+{
+ "us-ar-monticello/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 742,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How chapter and section numbers are assigned",
+    "first": 6,
+    "last": 11,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, rules of construction, definitions, general penalty, severability",
+    "first": 18,
+    "last": 31,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration.md",
+    "label": "Chapter 2. City administration",
+    "name": "City administration",
+    "about": "Council procedure, city classification, purchasing, employee drug testing, departments",
+    "first": 46,
+    "last": 115,
+    "sections": 63
+   },
+   {
+    "key": "3",
+    "file": "03-posting-signs-and-handbills.md",
+    "label": "Chapter 3. Posting signs and handbills",
+    "name": "Posting signs and handbills",
+    "about": "Posters, banners, stickers, sound vehicles, marking streets and sidewalks",
+    "first": 118,
+    "last": 133,
+    "sections": 15
+   },
+   {
+    "key": "4",
+    "file": "04-amusements-and-private-clubs.md",
+    "label": "Chapter 4. Amusements and private clubs",
+    "name": "Amusements and private clubs",
+    "about": "Ride insurance, private club permits, alcohol hours, film ratings, gambling",
+    "first": 138,
+    "last": 171,
+    "sections": 31
+   },
+   {
+    "key": "5",
+    "file": "05-animals-and-pets.md",
+    "label": "Chapter 5. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Vaccination, dangerous dogs, cruelty, livestock, impoundment, rabies control",
+    "first": 174,
+    "last": 192,
+    "sections": 19
+   },
+   {
+    "key": "6",
+    "file": "06-airport-board-and-zoning.md",
+    "label": "Chapter 6. Airport board and zoning",
+    "name": "Airport board and zoning",
+    "about": "Airport board members, powers, airport zones, height limits, use restrictions",
+    "first": 200,
+    "last": 236,
+    "sections": 36
+   },
+   {
+    "key": "7",
+    "file": "07-building-codes-and-permits.md",
+    "label": "Chapter 7. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Permit fees, condemned buildings, electrical and mechanical codes, electrician licenses",
+    "first": 245,
+    "last": 306,
+    "sections": 54
+   },
+   {
+    "key": "8",
+    "file": "08-emergency-management.md",
+    "label": "Chapter 8. Emergency management",
+    "name": "Emergency management",
+    "about": "Civil defense, emergency powers, mutual aid agreements, advisory board",
+    "first": 312,
+    "last": 333,
+    "sections": 20
+   },
+   {
+    "key": "9",
+    "file": "09-municipal-court-and-curfew.md",
+    "label": "Chapter 9. Municipal court and curfew",
+    "name": "Municipal court and curfew",
+    "about": "Court jurisdiction, city jail, judge terms, juvenile curfew, parental responsibility, elections",
+    "first": 338,
+    "last": 371,
+    "sections": 30
+   },
+   {
+    "key": "10",
+    "file": "10.md",
+    "label": "Chapter 10",
+    "name": "",
+    "about": "Fire inspections, burning permits, housing discrimination, identity theft rules",
+    "first": 378,
+    "last": 460,
+    "sections": 68
+   },
+   {
+    "key": "11",
+    "file": "11-business-licenses-and-taxes.md",
+    "label": "Chapter 11. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Fortune-tellers, auctioneers, license fees, gross receipts tax, advertising fund",
+    "first": 466,
+    "last": 480,
+    "sections": 14
+   },
+   {
+    "key": "12",
+    "file": "12-manufactured-home-rules.md",
+    "label": "Chapter 12. Manufactured home rules",
+    "name": "Manufactured home rules",
+    "about": "Manufactured home permits, park and subdivision rules, placement, violations",
+    "first": 483,
+    "last": 492,
+    "sections": 10
+   },
+   {
+    "key": "13",
+    "file": "13-cemetery-board.md",
+    "label": "Chapter 13. Cemetery board",
+    "name": "Cemetery board",
+    "about": "Cemetery board members, terms, meetings, cemetery fund, director",
+    "first": 497,
+    "last": 516,
+    "sections": 19
+   },
+   {
+    "key": "14",
+    "file": "14-inoperable-vehicles-and-nuisances.md",
+    "label": "Chapter 14. Inoperable vehicles and nuisances",
+    "name": "Inoperable vehicles and nuisances",
+    "about": "Owner duties, nuisance property, inoperable vehicle removal, storage, penalties",
+    "first": 519,
+    "last": 532,
+    "sections": 14
+   },
+   {
+    "key": "15",
+    "file": "15-public-order-offenses.md",
+    "label": "Chapter 15. Public order offenses",
+    "name": "Public order offenses",
+    "about": "Weapons discharge, vandalism, loud noise, emergency restrictions, minors' materials",
+    "first": 536,
+    "last": 555,
+    "sections": 20
+   },
+   {
+    "key": "16",
+    "file": "16-parks-and-recreation.md",
+    "label": "Chapter 16. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park curfew, skateboards, tobacco, fishing tournaments, parks commission, dealer records",
+    "first": 559,
+    "last": 584,
+    "sections": 23
+   },
+   {
+    "key": "17",
+    "file": "17.md",
+    "label": "Chapter 17",
+    "name": "",
+    "about": "Permit applications, fingerprints, bonds, hours of operation, license revocation, penalties",
+    "first": 588,
+    "last": 608,
+    "sections": 21
+   },
+   {
+    "key": "18",
+    "file": "18-planning-and-flood-control.md",
+    "label": "Chapter 18. Planning and flood control",
+    "name": "Planning and flood control",
+    "about": "Land use plan, planning commission, flood damage reduction, stormwater and drainage plans",
+    "first": 614,
+    "last": 653,
+    "sections": 37
+   },
+   {
+    "key": "19",
+    "file": "19-plumbing-code.md",
+    "label": "Chapter 19. Plumbing code",
+    "name": "Plumbing code",
+    "about": "Plumbing permits, inspections, bonds, street openings, water purity, penalties",
+    "first": 656,
+    "last": 665,
+    "sections": 10
+   },
+   {
+    "key": "20",
+    "file": "20-garbage-and-trash.md",
+    "label": "Chapter 20. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Garbage bags, dumpsters, solid waste fees, burning ban, trash containers, pickup",
+    "first": 669,
+    "last": 687,
+    "sections": 18
+   },
+   {
+    "key": "21",
+    "file": "21-streets-sidewalks-and-trees.md",
+    "label": "Chapter 21. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Crosswalk ramps, right-of-way permits, street numbering, tree board, tree protection",
+    "first": 693,
+    "last": 726,
+    "sections": 34
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-regulations.md",
+    "label": "Chapter 22. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat requirements, streets, lots, water and sewer lines, drainage, variances",
+    "first": 729,
+    "last": 751,
+    "sections": 23
+   },
+   {
+    "key": "23",
+    "file": "23-taxicab-licenses.md",
+    "label": "Chapter 23. Taxicab licenses",
+    "name": "Taxicab licenses",
+    "about": "Taxi license fees, insurance, taxi stands, passenger drop-off",
+    "first": 754,
+    "last": 762,
+    "sections": 9
+   },
+   {
+    "key": "24",
+    "file": "24-traffic-and-parking.md",
+    "label": "Chapter 24. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "State traffic laws, vehicle weight, handicap parking, signs, school zones, two-hour parking",
+    "first": 768,
+    "last": 798,
+    "sections": 31
+   },
+   {
+    "key": "25",
+    "file": "25-sewer-and-wastewater.md",
+    "label": "Chapter 25. Sewer and wastewater",
+    "name": "Sewer and wastewater",
+    "about": "Sewer charges, connections, prohibited discharges, pretreatment, backflow protection",
+    "first": 817,
+    "last": 929,
+    "sections": 107
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl, including chickens, are allowed in city limits. Pens need 10 square feet per bird, a top and sides, and must sit 100 feet from any other home or business.",
+    "sections": [
+     191
+    ],
+    "cites": [
+     {
+      "n": 191,
+      "name": "(b) Fowl. The keeping within the corporate…",
+      "file": "05-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must stay on your property or be leashed by a responsible handler, and may not run loose in streets, parks or public places.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "(b) Restraint in transit",
+      "file": "05-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breeds named. Barking or growling alone does not make a dog dangerous. Vicious dogs must be in a secure pen or enclosure, or muzzled on a 4-foot leash.",
+    "sections": [
+     180,
+     182
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "§ 5-5",
+      "file": "05-animals-and-pets.md"
+     },
+     {
+      "n": 182,
+      "name": "(e) Disposition of dangerous dogs, and…",
+      "file": "05-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put residential garbage containers at the curb or beside the alley; collectors will not enter houses. Using another's dumpster without permission is a violation (fines up to $75 first offense).",
+    "sections": [
+     684,
+     673
+    ],
+    "cites": [
+     {
+      "n": 684,
+      "name": "§ 20-34",
+      "file": "20-garbage-and-trash.md"
+     },
+     {
+      "n": 673,
+      "name": "§ 20-5",
+      "file": "20-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not grow over 12 inches high on any property in the city. Owners must also cut weeds and remove garbage and debris.",
+    "sections": [
+     520
+    ],
+    "cites": [
+     {
+      "n": 520,
+      "name": "§ 14-2",
+      "file": "14-inoperable-vehicles-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise audible 75 feet or more away that disturbs others is unlawful. Building work from 9 p.m. to 5 a.m. is banned unless urgent and permitted by the police chief.",
+    "sections": [
+     539
+    ],
+    "cites": [
+     {
+      "n": 539,
+      "name": "§ 15-4",
+      "file": "15-public-order-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Residents may burn leaves and grass, though discouraged, from one hour before sunrise to two hours after sunset, unless a burn ban applies. Burning trash, garbage or rubbish is prohibited.",
+    "sections": [
+     398,
+     399
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "§ 10-82",
+      "file": "10.md"
+     },
+     {
+      "n": 399,
+      "name": "§ 10-83",
+      "file": "10.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be set off in streets, alleys, public ways or public places, and no one may sell them inside city limits.",
+    "sections": [
+     384,
+     383
+    ],
+    "cites": [
+     {
+      "n": 384,
+      "name": "§ 10-17",
+      "file": "10.md"
+     },
+     {
+      "n": 383,
+      "name": "§ 10-16",
+      "file": "10.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be on streets or public areas 10:30 p.m. to 5 a.m. Sunday-Thursday, or 12:30 a.m. to 5 a.m. Friday and Saturday. Parent escort or work is exempt.",
+    "sections": [
+     358,
+     359
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "§ 9.5-2",
+      "file": "09-municipal-court-and-curfew.md"
+     },
+     {
+      "n": 359,
+      "name": "§ 9.5-3",
+      "file": "09-municipal-court-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Leaving an inoperable vehicle in the open on private property for over 30 days after a complaint violates the code unless you hold a permit. Enclosed vehicles are exempt.",
+    "sections": [
+     527,
+     531
+    ],
+    "cites": [
+     {
+      "n": 527,
+      "name": "§ 14-32",
+      "file": "14-inoperable-vehicles-and-nuisances.md"
+     },
+     {
+      "n": 531,
+      "name": "§ 14-36",
+      "file": "14-inoperable-vehicles-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit application must include drawings, a plat showing setbacks, and proof of contractor licensing. Altering a city stormwater channel or swale also requires one.",
+    "sections": [
+     252,
+     650
+    ],
+    "cites": [
+     {
+      "n": 252,
+      "name": "§ 7-16",
+      "file": "07-building-codes-and-permits.md"
+     },
+     {
+      "n": 650,
+      "name": "§ 18-58",
+      "file": "18-planning-and-flood-control.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals of hotel, motel or short-term condominium accommodations under 30 days are taxed at 3% of gross receipts, collected by the Monticello Advertising and Promotion Commission.",
+    "sections": [
+     476
+    ],
+    "cites": [
+     {
+      "n": 476,
+      "name": "§ 11-62",
+      "file": "11-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a city permit and license: a sworn application, photo, fingerprints and state transient merchant permit. Licenses expire at midnight on the last day of their term.",
+    "sections": [
+     596,
+     606
+    ],
+    "cites": [
+     {
+      "n": 596,
+      "name": "§ 17-20",
+      "file": "17.md"
+     },
+     {
+      "n": 606,
+      "name": "§ 17-30",
+      "file": "17.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools and lawn sprinklers may be put on a separate water meter, which is optional. The minimum monthly charge is $4.00 for 0 to 2,000 gallons.",
+    "sections": [
+     832
+    ],
+    "cites": [
+     {
+      "n": 832,
+      "name": "§ 25-49",
+      "file": "25-sewer-and-wastewater.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "All city park facilities are tobacco free: smoking, chewing tobacco and snuff are banned, including at City Park, the sports complex, and Jordan Park. A violation is a $25 fine.",
+    "sections": [
+     563
+    ],
+    "cites": [
+     {
+      "n": 563,
+      "name": "§ 16-5",
+      "file": "16-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Three- or four-wheeled all-terrain vehicles may not be driven in city streets, highways, parks or on city land. Fine: $25 to $100.",
+    "sections": [
+     773
+    ],
+    "cites": [
+     {
+      "n": 773,
+      "name": "§ 24-6",
+      "file": "24-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no fine is set, a violation carries up to $500 per offense, doubled for each repeat. Ongoing violations can be fined up to $250 per day.",
+    "sections": [
+     28
+    ],
+    "cites": [
+     {
+      "n": 28,
+      "name": "§ 1-10",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "rv-parking",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Building and fire rules: the 2012 Arkansas Fire Prevention Code, with its building volume, adopted in § 10-30.",
+   "Mechanical rules: the Arkansas State Mechanical Code (2010 edition), adopted in § 7-161.",
+   "Plumbing rules: the Arkansas State Plumbing Code, adopted in § 19-2.",
+   "Flood rules: the Flood Damage Prevention Code for Monticello (October 21, 2010), adopted in § 18-36."
+  ],
+  "topics": {
+   "pets-and-animals": 19,
+   "yards-and-weeds": 11,
+   "fences": 1,
+   "noise": 4,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 27,
+   "traffic": 31,
+   "streets-and-sidewalks": 53,
+   "building-and-permits": 67,
+   "zoning": 71,
+   "housing-and-rentals": 36,
+   "nuisances": 23,
+   "business-licenses": 71,
+   "alcohol-and-tobacco": 15,
+   "fire-and-fireworks": 18,
+   "signs": 16,
+   "utilities": 145,
+   "taxes-and-fees": 38,
+   "parks-and-public-property": 40,
+   "public-offenses": 45,
+   "health": 15,
+   "emergencies": 35,
+   "enforcement": 84,
+   "government": 216
+  }
+ }
+}

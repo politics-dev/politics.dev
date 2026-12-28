@@ -1,0 +1,339 @@
+{
+ "us-ar-columbia-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 115,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code title, interpretation, definitions, ordinance effect, public records, general penalty",
+    "first": 4,
+    "last": 24,
+    "sections": 21
+   },
+   {
+    "key": "30",
+    "file": "30-county-meetings-and-committees.md",
+    "label": "Chapter 30. County meetings and committees",
+    "name": "County meetings and committees",
+    "about": "Meeting agendas, regular and special meetings, executive sessions, public notice, committees",
+    "first": 27,
+    "last": 38,
+    "sections": 12
+   },
+   {
+    "key": "31",
+    "file": "31-county-officer-salaries.md",
+    "label": "Chapter 31. County officer salaries",
+    "name": "County officer salaries",
+    "about": "Salary adjustments in election years for clerk, treasurer, sheriff, attorney",
+    "first": 40,
+    "last": 46,
+    "sections": 7
+   },
+   {
+    "key": "32",
+    "file": "32-county-boards-and-commissions.md",
+    "label": "Chapter 32. County boards and commissions",
+    "name": "County boards and commissions",
+    "about": "Indigent counsel commission, county depository board, county library board",
+    "first": 48,
+    "last": 50,
+    "sections": 3
+   },
+   {
+    "key": "33",
+    "file": "33-county-personnel-policies.md",
+    "label": "Chapter 33. County personnel policies",
+    "name": "County personnel policies",
+    "about": "Personnel manual, drug testing, pay raises, county vehicles, expense reimbursement",
+    "first": 52,
+    "last": 57,
+    "sections": 6
+   },
+   {
+    "key": "34",
+    "file": "34-courts-fees-and-grants.md",
+    "label": "Chapter 34. Courts, fees and grants",
+    "name": "Courts, fees and grants",
+    "about": "Jury service, court costs, prisoner fees, fair housing, excessive force",
+    "first": 60,
+    "last": 73,
+    "sections": 14
+   },
+   {
+    "key": "35",
+    "file": "35-county-sales-taxes.md",
+    "label": "Chapter 35. County sales taxes",
+    "name": "County sales taxes",
+    "about": "Sales and use tax levies, construction rebates, sheriff equipment fund",
+    "first": 75,
+    "last": 78,
+    "sections": 4
+   },
+   {
+    "key": "36",
+    "file": "36.md",
+    "label": "Chapter 36",
+    "name": "",
+    "about": "Licensing and qualifications, insurance, reporting, license revocation, 911 service charge, penalty",
+    "first": 82,
+    "last": 91,
+    "sections": 9
+   },
+   {
+    "key": "50",
+    "file": "50-dumpster-regulations.md",
+    "label": "Chapter 50. Dumpster regulations",
+    "name": "Dumpster regulations",
+    "about": "Dumpster definitions, solid waste disposal rules, litter laws, state regulations",
+    "first": 94,
+    "last": 94,
+    "sections": 1
+   },
+   {
+    "key": "90",
+    "file": "90-burning-regulations.md",
+    "label": "Chapter 90. Burning regulations",
+    "name": "Burning regulations",
+    "about": "County judge burning bans during dry weather, penalties",
+    "first": 98,
+    "last": 99,
+    "sections": 2
+   },
+   {
+    "key": "91",
+    "file": "91.md",
+    "label": "Chapter 91",
+    "name": "",
+    "about": "Definitions, prohibited acts, additional regulations, rule violations, penalty",
+    "first": 101,
+    "last": 105,
+    "sections": 5
+   },
+   {
+    "key": "92",
+    "file": "92-county-road-access-permits.md",
+    "label": "Chapter 92. County road access permits",
+    "name": "County road access permits",
+    "about": "Permits to access county roads from adjoining property, penalty",
+    "first": 107,
+    "last": 108,
+    "sections": 2
+   },
+   {
+    "key": "93",
+    "file": "93-dangerous-dogs.md",
+    "label": "Chapter 93. Dangerous dogs",
+    "name": "Dangerous dogs",
+    "about": "Dog fighting ban, dangerous dog procedures, registration, penalties",
+    "first": 110,
+    "last": 117,
+    "sections": 8
+   },
+   {
+    "key": "94",
+    "file": "94-noise-rules.md",
+    "label": "Chapter 94. Noise rules",
+    "name": "Noise rules",
+    "about": "Noise attenuation requirements, measurement procedure, limits, violations, penalties",
+    "first": 119,
+    "last": 125,
+    "sections": 7
+   },
+   {
+    "key": "110",
+    "file": "110-scrap-metal-dealers.md",
+    "label": "Chapter 110. Scrap metal dealers",
+    "name": "Scrap metal dealers",
+    "about": "Electronic inventory records for scrap metal vendors, penalty",
+    "first": 128,
+    "last": 129,
+    "sections": 2
+   },
+   {
+    "key": "130",
+    "file": "130-disturbing-the-peace.md",
+    "label": "Chapter 130. Disturbing the peace",
+    "name": "Disturbing the peace",
+    "about": "Loud noise and abusive language that disturb neighborhoods",
+    "first": 131,
+    "last": 131,
+    "sections": 1
+   },
+   {
+    "key": "150",
+    "file": "150-flood-damage-prevention.md",
+    "label": "Chapter 150. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood loss reduction methods, floodplain code adoption, compliance, penalties",
+    "first": 133,
+    "last": 143,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where an ordinance sets no fine, a violation costs up to $500 per offense, double for each repeat. A continuing violation can cost up to $250 per day.",
+    "sections": [
+     24
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Willfully and maliciously disturbing a neighborhood or person by loud or unusual noise is a misdemeanor. The fine is up to $300 and/or up to three months in County Jail.",
+    "sections": [
+     131
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 130.01",
+      "file": "130-disturbing-the-peace.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "The county code bars it only during a burning ban, which the County Judge can declare in dry weather for all burning outside a building. Breaking a ban costs up to $500 for a first offense and $1,000 after. State rules may also apply.",
+    "sections": [
+     98,
+     99
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "§ 90.01",
+      "file": "90-burning-regulations.md"
+     },
+     {
+      "n": 99,
+      "name": "§ 90.99",
+      "file": "90-burning-regulations.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Only dogs a District Court has declared dangerous must be registered, for a $50 fee, through the County Judge's office. Such dogs wear a collar with an owner tag.",
+    "sections": [
+     115,
+     116
+    ],
+    "cites": [
+     {
+      "n": 115,
+      "name": "§ 93.06",
+      "file": "93-dangerous-dogs.md"
+     },
+     {
+      "n": 116,
+      "name": "§ 93.07",
+      "file": "93-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Only the District Court can label a dog dangerous, after sworn evidence at a hearing. The sections shown name no dog breeds.",
+    "sections": [
+     114,
+     115
+    ],
+    "cites": [
+     {
+      "n": 114,
+      "name": "§ 93.05",
+      "file": "93-dangerous-dogs.md"
+     },
+     {
+      "n": 115,
+      "name": "§ 93.06",
+      "file": "93-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Before you create a new access from your property onto a county road, the County Judge's office must issue a permit. Existing accesses need none. This covers road access only.",
+    "sections": [
+     107
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "§ 92.01",
+      "file": "92-county-road-access-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "Flood Damage Prevention Code, dated August 14, 2006, which covers floodplain development, adopted by reference (§ 150.06)."
+  ],
+  "topics": {
+   "pets-and-animals": 8,
+   "fences": 1,
+   "noise": 8,
+   "trash-and-burning": 3,
+   "parking-and-vehicles": 1,
+   "traffic": 1,
+   "streets-and-sidewalks": 2,
+   "building-and-permits": 2,
+   "zoning": 6,
+   "housing-and-rentals": 1,
+   "business-licenses": 7,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 1,
+   "utilities": 1,
+   "taxes-and-fees": 10,
+   "parks-and-public-property": 5,
+   "public-offenses": 5,
+   "health": 7,
+   "emergencies": 11,
+   "enforcement": 30,
+   "government": 61
+  }
+ }
+}

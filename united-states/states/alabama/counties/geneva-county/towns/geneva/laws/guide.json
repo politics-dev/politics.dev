@@ -1,0 +1,609 @@
+{
+ "us-al-geneva/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 664,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system explained",
+    "first": 3,
+    "last": 3,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "Code citation, construction rules, catchlines, repeals, severability, supplementation, penalties, rates and fees",
+    "first": 15,
+    "last": 31,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-council-rules-and-personnel.md",
+    "label": "Chapter 2. Council rules and personnel",
+    "name": "Council rules and personnel",
+    "about": "Council meeting rules, quorum, councilmember pay, personnel manual, retiree insurance, qualifying fee",
+    "first": 38,
+    "last": 94,
+    "sections": 52
+   },
+   {
+    "key": "4",
+    "file": "04-alcoholic-beverage-sales.md",
+    "label": "Chapter 4. Alcoholic beverage sales",
+    "name": "Alcoholic beverage sales",
+    "about": "Liquor licenses, license fees, under-21 sales, brown bagging, private clubs, restaurant rules",
+    "first": 98,
+    "last": 125,
+    "sections": 27
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-pets.md",
+    "label": "Chapter 6. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Livestock, fowl at large, hens, dog tags, vaccination, impounding, barking dogs",
+    "first": 134,
+    "last": 171,
+    "sections": 37
+   },
+   {
+    "key": "8",
+    "file": "08-building-codes.md",
+    "label": "Chapter 8. Building codes",
+    "name": "Building codes",
+    "about": "Adopted building codes, definitions, official references, enforcement",
+    "first": 175,
+    "last": 178,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-municipal-court.md",
+    "label": "Chapter 10. Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, judges, magistrates, warrants, minimum fines, corrections fund, program fees",
+    "first": 183,
+    "last": 211,
+    "sections": 29
+   },
+   {
+    "key": "12",
+    "file": "12-flood-damage-prevention.md",
+    "label": "Chapter 12. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood permits, administrator duties, building standards, manufactured homes, floodways, variances",
+    "first": 216,
+    "last": 249,
+    "sections": 34
+   },
+   {
+    "key": "14",
+    "file": "14-police-department.md",
+    "label": "Chapter 14. Police department",
+    "name": "Police department",
+    "about": "Police qualifications, appointments, supervision, equipment, arrest powers, weapons, penalties",
+    "first": 255,
+    "last": 265,
+    "sections": 11
+   },
+   {
+    "key": "16",
+    "file": "16-peddlers-solicitors-and-yard-sales.md",
+    "label": "Chapter 16. Peddlers, solicitors and yard sales",
+    "name": "Peddlers, solicitors and yard sales",
+    "about": "Uninvited solicitation licenses, yard sale licenses, peddler permits, tax holiday, civil penalties",
+    "first": 281,
+    "last": 360,
+    "sections": 76
+   },
+   {
+    "key": "18",
+    "file": "18-mobile-homes-and-trailers.md",
+    "label": "Chapter 18. Mobile homes and trailers",
+    "name": "Mobile homes and trailers",
+    "about": "Mobile home districts, trailer placement, tie-downs, sewage rules, special exemptions, vacant homes",
+    "first": 366,
+    "last": 384,
+    "sections": 18
+   },
+   {
+    "key": "20",
+    "file": "20-nuisances-and-abandoned-vehicles.md",
+    "label": "Chapter 20. Nuisances and abandoned vehicles",
+    "name": "Nuisances and abandoned vehicles",
+    "about": "Nuisance notices, abandoned vehicles, junk vehicles, weeds, outdoor event smoking",
+    "first": 396,
+    "last": 458,
+    "sections": 61
+   },
+   {
+    "key": "22",
+    "file": "22-misdemeanors-and-offenses.md",
+    "label": "Chapter 22. Misdemeanors and offenses",
+    "name": "Misdemeanors and offenses",
+    "about": "Fuel storage, electric fences, posted signs, firearm discharge, rewards, oil drilling",
+    "first": 462,
+    "last": 471,
+    "sections": 10
+   },
+   {
+    "key": "24",
+    "file": "24-garbage-collection.md",
+    "label": "Chapter 24. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Mandatory service, collection fees, billing, yard trash, bulky items, building debris",
+    "first": 475,
+    "last": 491,
+    "sections": 17
+   },
+   {
+    "key": "26",
+    "file": "26-boat-ramp-and-street-addresses.md",
+    "label": "Chapter 26. Boat ramp and street addresses",
+    "name": "Boat ramp and street addresses",
+    "about": "Robert Fowler Park boat ramp permits, liability, street names, building numbers",
+    "first": 497,
+    "last": 506,
+    "sections": 9
+   },
+   {
+    "key": "28",
+    "file": "28-traffic-and-parking.md",
+    "label": "Chapter 28. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Stop signs, four-way stops, speed zones, semi-trailer bans, parking, impoundment",
+    "first": 512,
+    "last": 602,
+    "sections": 77
+   },
+   {
+    "key": "30",
+    "file": "30-zoning-and-sewer-rules-1.md",
+    "label": "Chapter 30. Zoning and sewer rules (part 1 of 2)",
+    "name": "Zoning and sewer rules",
+    "about": "Sewer connections, waste discharge, fluoride approval, well specifications, utilities",
+    "part": 1,
+    "parts": 2,
+    "first": 623,
+    "last": 746,
+    "sections": 105
+   },
+   {
+    "key": "30",
+    "file": "30-zoning-and-sewer-rules-2.md",
+    "label": "Chapter 30. Zoning and sewer rules (part 2 of 2)",
+    "name": "Zoning and sewer rules",
+    "about": "Zoning districts, parking, landscaping, appeals, nuisance abatement, special exceptions",
+    "part": 2,
+    "parts": 2,
+    "first": 747,
+    "last": 906,
+    "sections": 79
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that unreasonably disturbs others is banned. Radios or devices plainly audible 50 feet away in commercial, residential or public places are unlawful.",
+    "sections": [
+     436,
+     437
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "§ 20-78",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 437,
+      "name": "Nuisances",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches tall, other than ornamental plants, are a nuisance on any property in the city or its police jurisdiction.",
+    "sections": [
+     451,
+     449
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 20-127",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 449,
+      "name": "§ 20-125",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences or walls on residential land, or abutting a residential district, may not exceed eight feet. Where the lot line abuts a nonresidential district, they may be up to ten feet.",
+    "sections": [
+     745
+    ],
+    "cites": [
+     {
+      "n": 745,
+      "name": "§ 3.08",
+      "file": "30-zoning-and-sewer-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A nonoperating, wrecked or junked vehicle may not stay on private property longer than 30 days. Exceptions include a vehicle in an enclosed building or out of traffic's view.",
+    "sections": [
+     405,
+     403
+    ],
+    "cites": [
+     {
+      "n": 405,
+      "name": "§ 20-18",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 403,
+      "name": "Nuisances",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "These sections don't say whether hens may be kept. Fowl may not run loose on streets, sidewalks or public places, or within 100 feet of another's occupied home.",
+    "sections": [
+     136,
+     143
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "§ 6-15",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 143,
+      "name": "§ 6-22",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping a vicious dog in the city is unlawful unless securely confined. A dog that bites or fiercely attacks is presumed vicious. A vicious dog at large is a public nuisance.",
+    "sections": [
+     162,
+     163,
+     170
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "§ 6-72",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 163,
+      "name": "Animals",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 170,
+      "name": "§ 6-99",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog without a vaccination tag issued within the past 12 months is impounded as a public nuisance. Dogs found running at large may be captured.",
+    "sections": [
+     164,
+     161,
+     160
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 6-73",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 161,
+      "name": "§ 6-71",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 160,
+      "name": "§ 6-70",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Where can I store an RV, boat or trailer?",
+    "a": "RVs, travel trailers, motor homes and boats may be stored in any district if kept in the rear yard or an enclosed building. Other storage needs a Board of Adjustment special exception.",
+    "sections": [
+     749
+    ],
+    "cites": [
+     {
+      "n": 749,
+      "name": "§ 3.12",
+      "file": "30-zoning-and-sewer-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed public places such as offices, stores and hotels. Private homes and employee-free private clubs are exempt.",
+    "sections": [
+     420,
+     427
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 20-37",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 427,
+      "name": "§ 20-44",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Only garbage in the city-issued container is collected, and it must be pushed to the curb. Each account gets one free container and may buy one more.",
+    "sections": [
+     477,
+     478
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 24-3",
+      "file": "24-garbage-collection.md"
+     },
+     {
+      "n": 478,
+      "name": "§ 24-4",
+      "file": "24-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before building, moving or altering any structure, including accessory ones, except for repairs that leave walls, chimneys, stairways and height unchanged.",
+    "sections": [
+     805,
+     806
+    ],
+    "cites": [
+     {
+      "n": 805,
+      "name": "§ 11.02",
+      "file": "30-zoning-and-sewer-rules-2.md"
+     },
+     {
+      "n": 806,
+      "name": "§ 11.03",
+      "file": "30-zoning-and-sewer-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory structures may not sit forward of the front building line; in residential districts they must be behind the home. Setbacks are at least 5 feet from rear and side lot lines.",
+    "sections": [
+     747,
+     805,
+     735
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 3.10",
+      "file": "30-zoning-and-sewer-rules-2.md"
+     },
+     {
+      "n": 805,
+      "name": "§ 11.02",
+      "file": "30-zoning-and-sewer-rules-2.md"
+     },
+     {
+      "n": 735,
+      "name": "§ 2.04",
+      "file": "30-zoning-and-sewer-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private below-ground pools on residential lots must be in the rear yard and at least 10 feet from the nearest lot line. Above-ground pools are not addressed.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 3.10",
+      "file": "30-zoning-and-sewer-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Each scheduled yard sale needs a permit, and each day counts as one. On commercial property, more than four sales a year requires a city business license.",
+    "sections": [
+     338,
+     341
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "§ 16-159",
+      "file": "16-peddlers-solicitors-and-yard-sales.md"
+     },
+     {
+      "n": 341,
+      "name": "§ 16-162",
+      "file": "16-peddlers-solicitors-and-yard-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In agricultural and residential districts, home businesses are limited to single-family homes and duplexes, with no signs and under 25% of floor space. B-1 to B-3 districts are exempt.",
+    "sections": [
+     779
+    ],
+    "cites": [
+     {
+      "n": 779,
+      "name": "§ 7.03",
+      "file": "30-zoning-and-sewer-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Selling arts, crafts, new items or produce requires a city business license. Peddlers may not go door to door to homes; businesses may be visited with a license.",
+    "sections": [
+     343,
+     345
+    ],
+    "cites": [
+     {
+      "n": 343,
+      "name": "§ 16-164",
+      "file": "16-peddlers-solicitors-and-yard-sales.md"
+     },
+     {
+      "n": 345,
+      "name": "§ 16-166",
+      "file": "16-peddlers-solicitors-and-yard-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After written notice, the enforcing official can order an owner to abate a nuisance; the owner may request a hearing. Unsafe buildings can be ordered vacated and posted.",
+    "sections": [
+     408,
+     403
+    ],
+    "cites": [
+     {
+      "n": 408,
+      "name": "§ 20-21",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 403,
+      "name": "Nuisances",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of the code can bring fines up to $500 and up to six months in jail. Each day of a nuisance violation is a separate offense.",
+    "sections": [
+     26,
+     448
+    ],
+    "cites": [
+     {
+      "n": 26,
+      "name": "§ 1-11",
+      "file": "01-general-code-rules.md"
+     },
+     {
+      "n": 448,
+      "name": "§ 20-109",
+      "file": "20-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "Technical building and construction codes, including a 2009 International code, are adopted by reference in § 8-1."
+  ],
+  "topics": {
+   "pets-and-animals": 40,
+   "yards-and-weeds": 12,
+   "fences": 7,
+   "noise": 3,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 43,
+   "traffic": 52,
+   "streets-and-sidewalks": 15,
+   "building-and-permits": 34,
+   "zoning": 130,
+   "housing-and-rentals": 36,
+   "nuisances": 38,
+   "home-business": 10,
+   "business-licenses": 58,
+   "alcohol-and-tobacco": 40,
+   "fire-and-fireworks": 4,
+   "signs": 3,
+   "utilities": 85,
+   "taxes-and-fees": 70,
+   "parks-and-public-property": 8,
+   "public-offenses": 19,
+   "health": 41,
+   "emergencies": 39,
+   "enforcement": 110,
+   "government": 122
+  }
+ }
+}

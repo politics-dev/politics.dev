@@ -1,0 +1,104 @@
+# Alcohol and tobacco across Colorado
+
+[United States](../../../README.md) › [Colorado](../README.md) › **Alcohol and tobacco**
+
+55 places in this repo have sections about alcohol, bars, cereal malt beverage, tobacco, drugs. Compare how each one handles it, or find an idea worth adapting. Topics and answers are an AI-written guide, not the law, and a place that isn't listed can still have a rule.
+
+## Where is smoking or vaping banned?
+
+| Place | Answer | Law |
+| --- | --- | --- |
+| Akron Town, CO | Smoking and vaping are banned in all Akron municipal parks and within a reasonable distance, at least 15 feet, of any park. | [§ 5-5-3](../counties/washington-county/towns/akron-town/laws/city-code-locus/05-nuisances-and-public-health.md#106), [§ 5-5-2](../counties/washington-county/towns/akron-town/laws/city-code-locus/05-nuisances-and-public-health.md#105) |
+| Alamosa, CO | No smoking in public buildings or their entryways, or in common areas of dwellings. Smoking lounges and federal property are exceptions. Owners may ban it on their own property. | [§ 11-69](../counties/alamosa-county/towns/alamosa/laws/city-code-locus/11-crimes-and-public-order.md#696) |
+| Arvada, CO | Smoking is banned in public places (parks, trails, restaurants, outdoor seating), sports arenas and cigar bars. No one under 21 may enter a smoking business, such as a hookah bar. | [§ 38-304](../counties/jefferson-county/towns/arvada/laws/city-code-locus/38-noise-smoking-and-nuisances.md#1084), [§ 38-305](../counties/jefferson-county/towns/arvada/laws/city-code-locus/38-noise-smoking-and-nuisances.md#1085), [§ 38-303](../counties/jefferson-county/towns/arvada/laws/city-code-locus/38-noise-smoking-and-nuisances.md#1082) |
+| Aspen, CO | Smoking and vaping (electronic smoking devices) are banned indoors in workplaces and public places, and outdoors in dining areas, service areas and at open public events. | [§ 13.16.040](../counties/pitkin-county/towns/aspen/laws/city-code-locus/d13-environmental-and-tobacco-rules-1.md#830), [§ 13.16.050](../counties/pitkin-county/towns/aspen/laws/city-code-locus/d13-environmental-and-tobacco-rules-1.md#831) |
+| Aurora, CO | Smoking or vaping in a car with anyone under 18 present is banned, but that section says it expires February 28, 2020 unless council extends it. | [§ 94-349](../counties/arapahoe-county/towns/aurora/laws/city-code-locus/94-crimes-and-public-order-2.md#1663) |
+| Black Hawk, CO | Smoking exceptions: private homes and cars, hotel rooms up to 25 percent of rooms, retail tobacco shops, business outdoor areas, and non-public workplaces with three or fewer employees. | [§ 7-154](../counties/gilpin-county/towns/black-hawk/laws/city-code-locus/07-health-sanitation-and-animals.md#1105) |
+| Broomfield, CO | No smoking in parks, public transit waiting areas, outdoor athletic areas, at city-permitted public events, or on public outdoor patios, dining or bar areas, plus anywhere state law bans it. | [§ 8-02-030](../towns/broomfield/laws/city-code-locus/08-health-and-nuisances.md#967) |
+| Buena Vista Town, CO | Smoking and vaping are banned on Town property, including parks, trails, open space, playgrounds and recreation facilities. Streets, sidewalks and alleys are excluded. | [§ 10-185](../counties/chaffee-county/towns/buena-vista-town/laws/city-code-locus/10-crimes-and-public-order-1.md#736) |
+| Burlington, CO | Marijuana use, possession, sale or growing is banned in city buildings, facilities and vehicles, including City Hall and the public library. | [§ 9.04.021](../counties/kit-carson-county/towns/burlington/laws/city-code-locus/b09-crimes-and-public-peace.md#203) |
+| Cañon City, CO | Smoking is banned indoors in places like stores, schools and libraries, and in parks within 100 feet of playgrounds. Private homes and cars are exempt, unless used for child care. | [§ 9.23.020](../counties/fremont-county/towns/canon-city/laws/city-code-locus/09-crimes-and-public-peace-1.md#860), [§ 9.23.030](../counties/fremont-county/towns/canon-city/laws/city-code-locus/09-crimes-and-public-peace-1.md#861) |
+| Craig, CO | Anyone under 18 may not use tobacco, nicotine or vape products in public places such as streets, rights-of-way and vehicles. Over-18 district students may not use them on district property. | [§ 9.63.030](../counties/moffat-county/towns/craig/laws/city-code-locus/09-crimes-and-public-peace-2.md#984), [§ 9.63.010](../counties/moffat-county/towns/craig/laws/city-code-locus/09-crimes-and-public-peace-2.md#982) |
+| Denver, CO | Smoking and vaping are banned on the 16th Street Mall. Hospital-adjoining public sidewalks are smoke-free, fines up to $300. Pools, tennis courts and stadium seating also bar smoking. | [§ 38-9](../towns/denver/laws/city-code-locus/38-crimes-and-public-order-1.md#3092), [§ 38-8](../towns/denver/laws/city-code-locus/38-crimes-and-public-order-1.md#3091), [§ 24-303](../towns/denver/laws/city-code-locus/24-public-health-and-disease-control-2.md#2307) |
+| Elizabeth Town, CO | Smoking and electronic smoking devices are banned on public property, including parks, trails, playgrounds and public buildings. Streets, sidewalks and alleys are excluded. | [§ 10-5-220](../counties/elbert-county/towns/elizabeth-town/laws/city-code-locus/10-criminal-offenses.md#716) |
+| Fort Collins, CO | Smoking is banned in all public places and enclosed workplace areas such as offices, restrooms and elevators, with exceptions. Tobacco sales require ID checks for buyers under 21. | [§ 12-59](../counties/larimer-county/towns/fort-collins/laws/city-code-locus/12-waste-health-and-environment-1.md#1362), [§ 12-60](../counties/larimer-county/towns/fort-collins/laws/city-code-locus/12-waste-health-and-environment-1.md#1364), [§ 12-97](../counties/larimer-county/towns/fort-collins/laws/city-code-locus/12-waste-health-and-environment-1.md#1391) |
+| Fort Morgan, CO | Anyone under 21 may not possess or use any tobacco product, including electronic smoking devices, anywhere in the City. This covers only people under 21. | [§ 10-4-40](../counties/morgan-county/towns/fort-morgan/laws/city-code-locus/10-criminal-offenses-1.md#658), [§ 10-4-10](../counties/morgan-county/towns/fort-morgan/laws/city-code-locus/10-criminal-offenses-1.md#655) |
+| Fountain, CO | Outdoor smoking is barred during burn restrictions except inside enclosed buildings or vehicles, developed recreational sites, or a cleared 3-foot spot. Selling or giving tobacco to under-21s is unlawful. | [§ 9.44.020](../counties/el-paso-county/towns/fountain/laws/city-code-locus/b09-criminal-offenses-2.md#921), [§ 9.56.060](../counties/el-paso-county/towns/fountain/laws/city-code-locus/b09-criminal-offenses-2.md#944) |
+| Frisco Town, CO | Indoors, smoking is banned in listed places: bars, food service, grocery stores, gyms, elevators, and non-exempt workplaces. Section 127-44 sets exceptions. | [§ 127-43](../counties/summit-county/towns/frisco-town/laws/city-code-locus/127-public-order-and-offenses.md#673) |
+| Glenwood Springs, CO | Smoking and vaping are banned in indoor public places, rented hotel rooms, outdoor dining areas, parks and playing fields, and within 25 feet of entrances or transit stops. | [§ 100.040.030](../counties/garfield-county/towns/glenwood-springs/laws/city-code-locus/j100-nuisances-and-noise.md#1346) |
+| Grand Junction, CO | Smoking is restricted in enclosed public places, and entrances must post No Smoking signs. Vapes count as tobacco products. The covered places are listed in the section. | [(a) Definitions](../counties/mesa-county/towns/grand-junction/laws/city-code-locus/08-nuisance-and-tree-rules-1.md#640), [§ 9.04.210](../counties/mesa-county/towns/grand-junction/laws/city-code-locus/09-crimes-and-public-order.md#720) |
+| Greeley, CO | Smoking and vaping are banned in public places and common areas. In city natural areas and trails, the same ban applies. | [§ 12-154](../counties/weld-county/towns/greeley/laws/city-code-locus/b12-health-and-environment-1.md#1405), [§ 12-152](../counties/weld-county/towns/greeley/laws/city-code-locus/b12-health-and-environment-1.md#1403), [§ 18-452](../counties/weld-county/towns/greeley/laws/city-code-locus/b18-sidewalks-and-street-trees-2.md#2180) |
+| La Jara Town, CO | Smoking is banned in all town-owned buildings, town vehicles and town equipment. The definition covers only lit pipes, cigars and cigarettes, so vaping is not named. | [§ 35.02](../counties/conejos-county/towns/la-jara-town/laws/city-code-locus/35-smoking-rules.md#80), [§ 35.01](../counties/conejos-county/towns/la-jara-town/laws/city-code-locus/35-smoking-rules.md#79) |
+| Lamar, CO | Smoking or vaping is banned in a theater or public show while an audience is seated, unless council and the fire chief allow it. Open marijuana is banned in vehicles and public places. | [§ 8-125](../counties/prowers-county/towns/lamar/laws/city-code-locus/b08-business-licenses-1.md#497), [§ 14-63](../counties/prowers-county/towns/lamar/laws/city-code-locus/b14-offenses-and-public-order.md#651) |
+| Las Animas, CO | Burning tobacco is banned in City parks, City trails and City-owned recreation facilities. A first violation gets a warning, and a later one can be fined up to $25. These sections cover only City property. | [§ 14-30](../counties/bent-county/towns/las-animas/laws/city-code-locus/14-offenses-and-nuisances.md#454) |
+| Leadville, CO | Only during fire bans: Stage II allows smoking only in enclosed buildings, vehicles, recreation areas or cleared 3-foot areas. Stage III allows enclosed buildings only. | [Fire Ban Classifications](../counties/lake-county/towns/leadville/laws/city-code-locus/09-crimes-and-public-order.md#537) |
+| Longmont, CO | Smoking and vaping are banned in indoor public places and workplaces, and around the civic center, library, senior center and downtown Main Street. Small private workplaces and tobacco shops are exempt. | [§ 9.40.030](../counties/boulder-county/towns/longmont/laws/city-code-locus/c09-public-health-and-nuisances-1.md#1372), [§ 9.40.040](../counties/boulder-county/towns/longmont/laws/city-code-locus/c09-public-health-and-nuisances-1.md#1373) |
+| Monte Vista, CO | Smoking is banned in most indoor public places, including restaurants, bars, grocery stores, City Hall, health care facilities and public buildings, subject to the exceptions in 8-11-40. | [§ 8-11-30](../counties/rio-grande-county/towns/monte-vista/laws/city-code-locus/08-criminal-offenses-2.md#679), [§ 8-8-40](../counties/rio-grande-county/towns/monte-vista/laws/city-code-locus/08-criminal-offenses-2.md#659) |
+| Montrose, CO | Indoor smoking is banned in public places, grocery stores, schools and health facilities, and outdoors at building entryways and city pools or playgrounds. Private homes and business patios are exempt. | [§ 8-2-3](../counties/montrose-county/towns/montrose/laws/city-code-locus/08-smoking-stoves-and-marijuana.md#624), [§ 8-2-4](../counties/montrose-county/towns/montrose/laws/city-code-locus/08-smoking-stoves-and-marijuana.md#625) |
+| Ouray, CO | Minors may not possess or use tobacco products, meaning anything containing tobacco leaf. This section does not set adult smoking places. | [§ 2](../counties/ouray-county/towns/ouray/laws/city-code-locus/10-crimes-and-nuisances.md#202), [§ 1](../counties/ouray-county/towns/ouray/laws/city-code-locus/10-crimes-and-nuisances.md#201) |
+| Pueblo, CO | Smoking is banned in enclosed public places such as restaurants, bars, stores, offices, elevators and transit stops. It is also banned on sidewalks and lawns next to hospitals. | [§ 7-6-5](../counties/pueblo-county/towns/pueblo/laws/city-code-locus/b07-litter-and-nuisances.md#1057), [§ 7-6-6.1](../counties/pueblo-county/towns/pueblo/laws/city-code-locus/b07-litter-and-nuisances.md#1059) |
+| Saguache Town, CO | Smoking is banned indoors in public buildings, restaurants, bars, grocery stores, gyms, Town Hall, schools and non-exempt workplaces, with exceptions. | [§ 10-13-30](../counties/saguache-county/towns/saguache-town/laws/city-code-locus/10-crimes-and-offenses-2.md#671), [General Offenses - Clean Indoor Air Act](../counties/saguache-county/towns/saguache-town/laws/city-code-locus/10-crimes-and-offenses-2.md#670) |
+| Silverton Town, CO | A 2021 fire ordinance restricts outdoor smoking, except in enclosed spaces or developed recreation sites, fines up to $1,000. Its opening lines are missing, so check it's in force. | [Streets, Sidewalks and Public Property - Public…](../counties/san-juan-county/towns/silverton-town/laws/city-code-locus/11-streets-sidewalks-and-parks.md#783) |
+| Steamboat Springs, CO | Smoking is banned in most public places, including restaurants and bars with outdoor seating, retail stores, offices, elevators and school grounds. | [§ 11-5](../counties/routt-county/towns/steamboat-springs/laws/city-code-locus/11-smoke-free-places.md#730), [§ 11-9](../counties/routt-county/towns/steamboat-springs/laws/city-code-locus/11-smoke-free-places.md#734) |
+| Thornton, CO | Smoking and vaping are banned indoors in public places such as restaurants, bars, elevators and offices, and at entryways (a 15-foot radius). Exempt: private homes, outdoor areas, and workplaces with three or fewer employees. | [§ 38-459](../counties/adams-county/towns/thornton/laws/city-code-locus/b38-crimes-nuisances-and-traffic-3.md#1653), [§ 38-460](../counties/adams-county/towns/thornton/laws/city-code-locus/b38-crimes-nuisances-and-traffic-3.md#1654), [§ 38-457](../counties/adams-county/towns/thornton/laws/city-code-locus/b38-crimes-nuisances-and-traffic-3.md#1651) |
+| Walsenburg, CO | Indoor smoking of tobacco or marijuana is banned in many places, including bars, food service establishments, grocery stores, gyms, elevators and multi-unit common areas. | [§ 10-12-20](../counties/huerfano-county/towns/walsenburg/laws/city-code-locus/10-crimes-and-public-order-2.md#719), [§ 10-12-10](../counties/huerfano-county/towns/walsenburg/laws/city-code-locus/10-crimes-and-public-order-2.md#718) |
+
+## All sections on this topic
+
+| Place | Sections |
+| --- | ---: |
+| [Akron Town, CO](../counties/washington-county/towns/akron-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 14 |
+| [Alamosa, CO](../counties/alamosa-county/towns/alamosa/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 58 |
+| [Arvada, CO](../counties/jefferson-county/towns/arvada/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 86 |
+| [Aspen, CO](../counties/pitkin-county/towns/aspen/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 90 |
+| [Aurora, CO](../counties/arapahoe-county/towns/aurora/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 111 |
+| [Black Hawk, CO](../counties/gilpin-county/towns/black-hawk/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 162 |
+| [Broomfield, CO](../towns/broomfield/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 103 |
+| [Buena Vista Town, CO](../counties/chaffee-county/towns/buena-vista-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 86 |
+| [Burlington, CO](../counties/kit-carson-county/towns/burlington/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 6 |
+| [Cañon City, CO](../counties/fremont-county/towns/canon-city/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 68 |
+| [City of Creede Town, CO](../counties/mineral-county/towns/city-of-creede-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 21 |
+| [Craig, CO](../counties/moffat-county/towns/craig/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 78 |
+| [Crested Butte Town, CO](../counties/gunnison-county/towns/crested-butte-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 83 |
+| [Denver, CO](../towns/denver/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 148 |
+| [Dolores Town, CO](../counties/montezuma-county/towns/dolores-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 79 |
+| [Dove Creek Town, CO](../counties/dolores-county/towns/dove-creek-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 8 |
+| [Durango, CO](../counties/la-plata-county/towns/durango/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 81 |
+| [Eagle Town, CO](../counties/eagle-county/towns/eagle-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 94 |
+| [Elizabeth Town, CO](../counties/elbert-county/towns/elizabeth-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 45 |
+| [Fairplay Town, CO](../counties/park-county/towns/fairplay-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 43 |
+| [Fort Collins, CO](../counties/larimer-county/towns/fort-collins/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 148 |
+| [Fort Morgan, CO](../counties/morgan-county/towns/fort-morgan/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 40 |
+| [Fountain, CO](../counties/el-paso-county/towns/fountain/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 52 |
+| [Fowler Town, CO](../counties/otero-county/towns/fowler-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 11 |
+| [Fraser Town, CO](../counties/grand-county/towns/fraser-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 47 |
+| [Frisco Town, CO](../counties/summit-county/towns/frisco-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 70 |
+| [Glenwood Springs, CO](../counties/garfield-county/towns/glenwood-springs/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 62 |
+| [Grand Junction, CO](../counties/mesa-county/towns/grand-junction/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 60 |
+| [Greeley, CO](../counties/weld-county/towns/greeley/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 65 |
+| [Holyoke, CO](../counties/phillips-county/towns/holyoke/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 24 |
+| [Idaho Springs, CO](../counties/clear-creek-county/towns/idaho-springs/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 45 |
+| [La Jara Town, CO](../counties/conejos-county/towns/la-jara-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 13 |
+| [Lake City Town, CO](../counties/hinsdale-county/towns/lake-city-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 13 |
+| [Lamar, CO](../counties/prowers-county/towns/lamar/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 50 |
+| [Las Animas, CO](../counties/bent-county/towns/las-animas/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 54 |
+| [Leadville, CO](../counties/lake-county/towns/leadville/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 84 |
+| [Limon Town, CO](../counties/lincoln-county/towns/limon-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 25 |
+| [Longmont, CO](../counties/boulder-county/towns/longmont/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 80 |
+| [Monte Vista, CO](../counties/rio-grande-county/towns/monte-vista/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 55 |
+| [Montrose, CO](../counties/montrose-county/towns/montrose/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 22 |
+| [Mountain Village Town, CO](../counties/san-miguel-county/towns/mountain-village-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 31 |
+| [Ouray, CO](../counties/ouray-county/towns/ouray/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 13 |
+| [Pagosa Springs Town, CO](../counties/archuleta-county/towns/pagosa-springs-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 78 |
+| [Paonia Town, CO](../counties/delta-county/towns/paonia-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 48 |
+| [Pueblo, CO](../counties/pueblo-county/towns/pueblo/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 124 |
+| [Saguache Town, CO](../counties/saguache-county/towns/saguache-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 49 |
+| [Silver Cliff Town, CO](../counties/custer-county/towns/silver-cliff-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 39 |
+| [Silverton Town, CO](../counties/san-juan-county/towns/silverton-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 65 |
+| [Springfield Town, CO](../counties/baca-county/towns/springfield-town/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 16 |
+| [Steamboat Springs, CO](../counties/routt-county/towns/steamboat-springs/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 46 |
+| [Sterling, CO](../counties/logan-county/towns/sterling/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 76 |
+| [Thornton, CO](../counties/adams-county/towns/thornton/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 70 |
+| [Walsenburg, CO](../counties/huerfano-county/towns/walsenburg/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 67 |
+| [Woodland Park, CO](../counties/teller-county/towns/woodland-park/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 44 |
+| [Yuma, CO](../counties/yuma-county/towns/yuma/laws/city-code-locus/topics/alcohol-and-tobacco.md) | 43 |

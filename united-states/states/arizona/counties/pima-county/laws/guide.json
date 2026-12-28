@@ -1,0 +1,833 @@
+{
+ "us-az-pima-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1938,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Title 1. General code rules",
+    "name": "General code rules",
+    "about": "Code adoption, citation, definitions, severability, notice service, violation penalties",
+    "first": 8,
+    "last": 25,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-county-government.md",
+    "label": "Title 2. County government",
+    "name": "County government",
+    "about": "Initiatives and referendums, merit system, employee meet and confer, residency, public meetings",
+    "first": 29,
+    "last": 84,
+    "sections": 49
+   },
+   {
+    "key": "3",
+    "file": "03-county-finance-and-bonds.md",
+    "label": "Title 3. County finance and bonds",
+    "name": "County finance and bonds",
+    "about": "Risk management trust fund, bond implementation plans, bond advisory committee, annual appropriations",
+    "first": 88,
+    "last": 122,
+    "sections": 32
+   },
+   {
+    "key": "4",
+    "file": "04-indigent-medical-care.md",
+    "label": "Title 4. Indigent medical care",
+    "name": "Indigent medical care",
+    "about": "County residency, indigent care applications, appeals, private hospital care, long-term care, liens",
+    "first": 125,
+    "last": 136,
+    "sections": 12
+   },
+   {
+    "key": "5",
+    "file": "05.md",
+    "label": "Title 5",
+    "name": "",
+    "about": "License agreements, pledged articles, reports to sheriff, licensee property, license applications",
+    "first": 141,
+    "last": 205,
+    "sections": 58
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, vaccinations, spay and neuter, dangerous animals, shelter fees",
+    "first": 209,
+    "last": 270,
+    "sections": 58
+   },
+   {
+    "key": "7",
+    "file": "07-solid-waste-and-nuisances-1.md",
+    "label": "Title 7. Solid waste and nuisances (part 1 of 2)",
+    "name": "Solid waste and nuisances",
+    "about": "Hauler licenses, recycling collection, containers, operating permits, license fees",
+    "part": 1,
+    "parts": 2,
+    "first": 274,
+    "last": 383,
+    "sections": 85
+   },
+   {
+    "key": "7",
+    "file": "07-solid-waste-and-nuisances-2.md",
+    "label": "Title 7. Solid waste and nuisances (part 2 of 2)",
+    "name": "Solid waste and nuisances",
+    "about": "Illegal dumping, weed removal, nuisance abatement, mulberry and olive trees, civil penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 385,
+    "last": 432,
+    "sections": 41
+   },
+   {
+    "key": "8",
+    "file": "08-public-health-rules-1.md",
+    "label": "Title 8. Public health rules (part 1 of 3)",
+    "name": "Public health rules",
+    "about": "Permits, water supply, refuse, insect control, mobile food and park rules",
+    "part": 1,
+    "parts": 3,
+    "first": 435,
+    "last": 511,
+    "sections": 70
+   },
+   {
+    "key": "8",
+    "file": "08-public-health-rules-2.md",
+    "label": "Title 8. Public health rules (part 2 of 3)",
+    "name": "Public health rules",
+    "about": "Pool and bathing place licenses, plans, disinfection, first aid equipment, closures",
+    "part": 2,
+    "parts": 3,
+    "first": 513,
+    "last": 567,
+    "sections": 52
+   },
+   {
+    "key": "8",
+    "file": "08-public-health-rules-3.md",
+    "label": "Title 8. Public health rules (part 3 of 3)",
+    "name": "Public health rules",
+    "about": "Smoking bans, pest control, operating permits, drought water rules, disease prevention",
+    "part": 3,
+    "parts": 3,
+    "first": 569,
+    "last": 629,
+    "sections": 51
+   },
+   {
+    "key": "9",
+    "file": "09.md",
+    "label": "Title 9",
+    "name": "",
+    "about": "Emergency vehicle permits, false alarm fines, vehicle noise, firearm loss reports",
+    "first": 635,
+    "last": 754,
+    "sections": 104
+   },
+   {
+    "key": "10",
+    "file": "10-roads-and-highways-1.md",
+    "label": "Title 10. Roads and highways (part 1 of 3)",
+    "name": "Roads and highways",
+    "about": "Oversize load permits, warning flags, lights, utility notices, weather limits, road acceptance",
+    "part": 1,
+    "parts": 3,
+    "first": 758,
+    "last": 847,
+    "sections": 77
+   },
+   {
+    "key": "10",
+    "file": "10-roads-and-highways-2.md",
+    "label": "Title 10. Roads and highways (part 2 of 3)",
+    "name": "Roads and highways",
+    "about": "Disabled parking, helmet use, road work permits, permit fees, appeals",
+    "part": 2,
+    "parts": 3,
+    "first": 848,
+    "last": 934,
+    "sections": 71
+   },
+   {
+    "key": "10",
+    "file": "10-roads-and-highways-3.md",
+    "label": "Title 10. Roads and highways (part 3 of 3)",
+    "name": "Roads and highways",
+    "about": "Utility licenses, wireless facilities, scenic routes, road design, community advisory committees",
+    "part": 3,
+    "parts": 3,
+    "first": 937,
+    "last": 1000,
+    "sections": 59
+   },
+   {
+    "key": "11",
+    "file": "11-purchasing-and-contracts.md",
+    "label": "Title 11. Purchasing and contracts",
+    "name": "Purchasing and contracts",
+    "about": "Competitive bids, small purchases, contractor debarment, prevailing wages, heat illness plans",
+    "first": 1004,
+    "last": 1084,
+    "sections": 60
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-and-wastewater-1.md",
+    "label": "Title 13. Sewer and wastewater (part 1 of 2)",
+    "name": "Sewer and wastewater",
+    "about": "Sewer connections, septage hauling, sewer fees, grease interceptors, conservation surcharges",
+    "part": 1,
+    "parts": 2,
+    "first": 1090,
+    "last": 1124,
+    "sections": 30
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-and-wastewater-2.md",
+    "label": "Title 13. Sewer and wastewater (part 2 of 2)",
+    "name": "Sewer and wastewater",
+    "about": "Industrial discharge permits, prohibited wastes, violation notices, appeals, grease interceptors, fees",
+    "part": 2,
+    "parts": 2,
+    "first": 1130,
+    "last": 1191,
+    "sections": 46
+   },
+   {
+    "key": "14",
+    "file": "14-renewable-energy-districts.md",
+    "label": "Title 14. Renewable energy districts",
+    "name": "Renewable energy districts",
+    "about": "Renewable energy incentive districts, performance standards, incentive plan",
+    "first": 1194,
+    "last": 1198,
+    "sections": 4
+   },
+   {
+    "key": "15",
+    "file": "15-building-codes.md",
+    "label": "Title 15. Building codes",
+    "name": "Building codes",
+    "about": "Adopted building codes, building official, civil infractions, appeals, board of appeals",
+    "first": 1206,
+    "last": 1232,
+    "sections": 21
+   },
+   {
+    "key": "16",
+    "file": "16-floodplains-and-drainage-1.md",
+    "label": "Title 16. Floodplains and drainage (part 1 of 2)",
+    "name": "Floodplains and drainage",
+    "about": "Floodplain use permits, floodway rules, riparian habitat mitigation, mining reclamation, manufactured homes",
+    "part": 1,
+    "parts": 2,
+    "first": 1236,
+    "last": 1352,
+    "sections": 110
+   },
+   {
+    "key": "16",
+    "file": "16-floodplains-and-drainage-2.md",
+    "label": "Title 16. Floodplains and drainage (part 2 of 2)",
+    "name": "Floodplains and drainage",
+    "about": "Fill rules, wash setbacks, gravel pits, floodplain variances, violation abatement",
+    "part": 2,
+    "parts": 2,
+    "first": 1355,
+    "last": 1448,
+    "sections": 75
+   },
+   {
+    "key": "17",
+    "file": "17-air-pollution-control-1.md",
+    "label": "Title 17. Air pollution control (part 1 of 6)",
+    "name": "Air pollution control",
+    "about": "Air control board, its members, meetings, functions, public participation, judicial review",
+    "part": 1,
+    "parts": 6,
+    "first": 1453,
+    "last": 1503,
+    "sections": 42
+   },
+   {
+    "key": "17",
+    "file": "17-air-pollution-control-2.md",
+    "label": "Title 17. Air pollution control (part 2 of 6)",
+    "name": "Air pollution control",
+    "about": "Air quality standards, nonattainment areas, air permits, permit appeals",
+    "part": 2,
+    "parts": 6,
+    "first": 1506,
+    "last": 1554,
+    "sections": 41
+   },
+   {
+    "key": "17",
+    "file": "17-air-pollution-control-3.md",
+    "label": "Title 17. Air pollution control (part 3 of 6)",
+    "name": "Air pollution control",
+    "about": "Class I and II air permits, acid rain, permit renewals, public notice",
+    "part": 3,
+    "parts": 6,
+    "first": 1555,
+    "last": 1593,
+    "sections": 33
+   },
+   {
+    "key": "17",
+    "file": "17-air-pollution-control-4.md",
+    "label": "Title 17. Air pollution control (part 4 of 6)",
+    "name": "Air pollution control",
+    "about": "Dust and burning permits, excess emission reports, particulate and fuel rules",
+    "part": 4,
+    "parts": 6,
+    "first": 1594,
+    "last": 1648,
+    "sections": 38
+   },
+   {
+    "key": "17",
+    "file": "17-air-pollution-control-5.md",
+    "label": "Title 17. Air pollution control (part 5 of 6)",
+    "name": "Air pollution control",
+    "about": "Emission standards for incinerators, plants, landfills, and hazardous air pollutants",
+    "part": 5,
+    "parts": 6,
+    "first": 1649,
+    "last": 1685,
+    "sections": 33
+   },
+   {
+    "key": "17",
+    "file": "17-air-pollution-control-6.md",
+    "label": "Title 17. Air pollution control (part 6 of 6)",
+    "name": "Air pollution control",
+    "about": "Nonattainment permits, ozone rules, refrigerant sales, air pollution episodes, major employer requirements",
+    "part": 6,
+    "parts": 6,
+    "first": 1686,
+    "last": 1776,
+    "sections": 62
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-1.md",
+    "label": "Title 18. Zoning code (part 1 of 12)",
+    "name": "Zoning code",
+    "about": "Zoning purpose, zone definitions, zoning maps, code amendments, severability",
+    "part": 1,
+    "parts": 12,
+    "first": 1779,
+    "last": 1793,
+    "sections": 12
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-2.md",
+    "label": "Title 18. Zoning code (part 2 of 12)",
+    "name": "Zoning code",
+    "about": "Lots and parcels, land use regulations, accessory buildings, home occupations, setback modifications",
+    "part": 2,
+    "parts": 12,
+    "first": 1796,
+    "last": 1807,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-3.md",
+    "label": "Title 18. Zoning code (part 3 of 12)",
+    "name": "Zoning code",
+    "about": "Lot options, conservation subdivisions, cluster developments, nonconforming uses",
+    "part": 3,
+    "parts": 12,
+    "first": 1808,
+    "last": 1856,
+    "sections": 42
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-4.md",
+    "label": "Title 18. Zoning code (part 4 of 12)",
+    "name": "Zoning code",
+    "about": "Lot reduction, mobile home parks, shopping centers, open space, residential standards",
+    "part": 4,
+    "parts": 12,
+    "first": 1858,
+    "last": 1964,
+    "sections": 84
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-5.md",
+    "label": "Title 18. Zoning code (part 5 of 12)",
+    "name": "Zoning code",
+    "about": "Mixed use options, nonresidential and residential standards, detached accessory buildings, review procedures",
+    "part": 5,
+    "parts": 12,
+    "first": 1969,
+    "last": 2014,
+    "sections": 33
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-6.md",
+    "label": "Title 18. Zoning code (part 6 of 12)",
+    "name": "Zoning code",
+    "about": "Airport zones, private airstrips, golf course plans, protected peaks and ridges, grading",
+    "part": 6,
+    "parts": 12,
+    "first": 2016,
+    "last": 2055,
+    "sections": 36
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-7.md",
+    "label": "Title 18. Zoning code (part 7 of 12)",
+    "name": "Zoning code",
+    "about": "Special use permits, development zones, rezoning procedures, subdivision plat rules",
+    "part": 7,
+    "parts": 12,
+    "first": 2056,
+    "last": 2102,
+    "sections": 38
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-8.md",
+    "label": "Title 18. Zoning code (part 8 of 12)",
+    "name": "Zoning code",
+    "about": "Assurances, violations and penalties, native plant preservation, waivers",
+    "part": 8,
+    "parts": 12,
+    "first": 2103,
+    "last": 2143,
+    "sections": 38
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-9.md",
+    "label": "Title 18. Zoning code (part 9 of 12)",
+    "name": "Zoning code",
+    "about": "Landscaping and bufferyards, off-street parking, off-street loading, scenic routes, gateway overlay zones",
+    "part": 9,
+    "parts": 12,
+    "first": 2145,
+    "last": 2172,
+    "sections": 24
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-10.md",
+    "label": "Title 18. Zoning code (part 10 of 12)",
+    "name": "Zoning code",
+    "about": "Sign rules, grading permits, site revegetation, terracing, setbacks, building height, addressing",
+    "part": 10,
+    "parts": 12,
+    "first": 2174,
+    "last": 2220,
+    "sections": 42
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-11.md",
+    "label": "Title 18. Zoning code (part 11 of 12)",
+    "name": "Zoning code",
+    "about": "Street names, comprehensive plan amendments, protest petitions, plan implementation",
+    "part": 11,
+    "parts": 12,
+    "first": 2221,
+    "last": 2270,
+    "sections": 44
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-12.md",
+    "label": "Title 18. Zoning code (part 12 of 12)",
+    "name": "Zoning code",
+    "about": "Development rights transfers, board of adjustment, temporary use permits, appeals",
+    "part": 12,
+    "parts": 12,
+    "first": 2272,
+    "last": 2314,
+    "sections": 38
+   },
+   {
+    "key": "19",
+    "file": "19-development-impact-fees.md",
+    "label": "Title 19. Development impact fees",
+    "name": "Development impact fees",
+    "about": "Roadway impact fees, infrastructure plans, fee credits, development agreements, refunds, appeals",
+    "first": 2317,
+    "last": 2338,
+    "sections": 19
+   },
+   {
+    "key": "20",
+    "file": "20-equal-opportunity-contracting.md",
+    "label": "Title 20. Equal opportunity contracting",
+    "name": "Equal opportunity contracting",
+    "about": "Subcontracting goals, good faith efforts, contractor reporting, sanctions, certification, appeals",
+    "first": 2341,
+    "last": 2383,
+    "sections": 29
+   },
+   {
+    "key": "21",
+    "file": "21-facility-impact-permits.md",
+    "label": "Title 21. Facility impact permits",
+    "name": "Facility impact permits",
+    "about": "Facility impact permit tiers, insurance, bonds, in lieu fees, inspections, penalties",
+    "first": 2387,
+    "last": 2404,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Curbside pickup: containers may go out from 5 p.m. the day before. They must be removed by 8 p.m. on pickup day, or two hours after collection if later.",
+    "sections": [
+     364,
+     363
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 7.25.060",
+      "file": "07-solid-waste-and-nuisances-1.md"
+     },
+     {
+      "n": 363,
+      "name": "§ 7.25.050",
+      "file": "07-solid-waste-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs 3 months or older kept here 30 days need rabies shots and a license. Fees: $60 unaltered, $15 altered. Owners 65 or older, or disabled: $10 per altered dog.",
+    "sections": [
+     221
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 6.04.070",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to 7 feet for security or privacy are exempt from setbacks; 8 feet in side or rear yards of one-acre-plus lots. Chapter 18.67 caps some at 4 feet.",
+    "sections": [
+     1799,
+     2083
+    ],
+    "cites": [
+     {
+      "n": 1799,
+      "name": "§ 18.07.050",
+      "file": "18-zoning-code-2.md"
+     },
+     {
+      "n": 2083,
+      "name": "§ 18.67.050",
+      "file": "18-zoning-code-7.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry in rural, residential, business or industrial zones must be fenced or restrained from roaming. Coops or sheds sheltering chickens must be 20 feet from any dwelling on adjoining properties.",
+    "sections": [
+     1797,
+     1905,
+     1912
+    ],
+    "cites": [
+     {
+      "n": 1797,
+      "name": "§ 18.07.030",
+      "file": "18-zoning-code-2.md"
+     },
+     {
+      "n": 1905,
+      "name": "§ 18.27.040",
+      "file": "18-zoning-code-4.md"
+     },
+     {
+      "n": 1912,
+      "name": "§ 18.29.040",
+      "file": "18-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the covered zones, accessory buildings may cover up to 5 percent of the lot and reach 12 feet high. Setbacks from property lines follow the county building code.",
+    "sections": [
+     1905,
+     1912
+    ],
+    "cites": [
+     {
+      "n": 1905,
+      "name": "§ 18.27.040",
+      "file": "18-zoning-code-4.md"
+     },
+     {
+      "n": 1912,
+      "name": "§ 18.29.040",
+      "file": "18-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Radios and instruments heard over 125 feet away in an annoying way are unlawful. From 10 p.m. to 7 a.m., they may not be heard past the property line.",
+    "sections": [
+     703,
+     706
+    ],
+    "cites": [
+     {
+      "n": 703,
+      "name": "§ 9.30.050",
+      "file": "09.md"
+     },
+     {
+      "n": 706,
+      "name": "§ 9.30.080",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs a county permit: $30 for residential burns, valid up to 3 days in any 30-day period. Permits require burn piles 50 feet from any structure.",
+    "sections": [
+     1617,
+     1618
+    ],
+    "cites": [
+     {
+      "n": 1617,
+      "name": "§ 17.14.080",
+      "file": "17-air-pollution-control-4.md"
+     },
+     {
+      "n": 1618,
+      "name": "Open Burning Permit Fee Schedules",
+      "file": "17-air-pollution-control-4.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "In unincorporated areas, minors before their sixteenth birthday may not be out away from home 10 p.m. to 5 a.m. Those past sixteenth but before eighteenth: midnight to 5 a.m.",
+    "sections": [
+     696
+    ],
+    "cites": [
+     {
+      "n": 696,
+      "name": "§ 9.20.020",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations need a permit from the chief zoning inspector. Only a full-time occupant may run one, with at most one nonresident employee, and no outdoor display of stock.",
+    "sections": [
+     1806
+    ],
+    "cites": [
+     {
+      "n": 1806,
+      "name": "A. General Standards. Home occupations are…",
+      "file": "18-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be used, sold or possessed except as permitted. Displays need a permit, last 30 minutes or less, and are barred during Forest Service stage three fire restrictions.",
+    "sections": [
+     638,
+     641,
+     642
+    ],
+    "cites": [
+     {
+      "n": 638,
+      "name": "§ 9.04.040",
+      "file": "09.md"
+     },
+     {
+      "n": 641,
+      "name": "§ 9.04.070",
+      "file": "09.md"
+     },
+     {
+      "n": 642,
+      "name": "§ 9.04.080",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Common bermuda grass must be mowed often enough to prevent pollination, and freely pollinating grass is a nuisance.",
+    "sections": [
+     420
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 7.41.020",
+      "file": "07-solid-waste-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Public and semipublic pools, such as apartment or hotel pools, must be fenced off from the rest of the property. Public pools need one lifeguard chair per two thousand square feet.",
+    "sections": [
+     557,
+     558
+    ],
+    "cites": [
+     {
+      "n": 557,
+      "name": "§ 8.32.190",
+      "file": "08-public-health-rules-2.md"
+     },
+     {
+      "n": 558,
+      "name": "§ 8.32.200",
+      "file": "08-public-health-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious animal is one that bites, attempts to bite, endangers or injures people or other animals. Keeping one is unlawful. Owners whose animal bites face a Class 1 misdemeanor.",
+    "sections": [
+     226
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 6.04.120",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In historic district zones, no building permit issues for new construction, alterations, moves or demolition until the zoning inspector approves a design plan.",
+    "sections": [
+     2068
+    ],
+    "cites": [
+     {
+      "n": 2068,
+      "name": "§ 18.63.080",
+      "file": "18-zoning-code-7.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by rule. A dog at large on streets or private property is a Class 2 misdemeanor, fined one hundred to seven hundred fifty dollars.",
+    "sections": [
+     212
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "hybrid waste removal required-Exceptions-Penalty",
+      "file": "06-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Pima County building codes (Title 15), used for accessory-building setbacks: § 18.27.040.",
+   "Arizona drinking water rules, A.A.C. R18-4-101 to R18-4-405, enforced by the county: § 7.37.050.",
+   "Pima County Engineering Design Standards for construction work: § 13.20.150."
+  ],
+  "topics": {
+   "pets-and-animals": 63,
+   "yards-and-weeds": 57,
+   "fences": 9,
+   "noise": 18,
+   "trash-and-burning": 56,
+   "parking-and-vehicles": 27,
+   "traffic": 124,
+   "streets-and-sidewalks": 118,
+   "building-and-permits": 157,
+   "zoning": 437,
+   "housing-and-rentals": 62,
+   "nuisances": 23,
+   "home-business": 4,
+   "business-licenses": 127,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 18,
+   "signs": 15,
+   "utilities": 202,
+   "taxes-and-fees": 79,
+   "parks-and-public-property": 51,
+   "public-offenses": 57,
+   "health": 378,
+   "emergencies": 158,
+   "enforcement": 264,
+   "government": 375
+  }
+ }
+}

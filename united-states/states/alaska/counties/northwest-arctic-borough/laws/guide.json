@@ -1,0 +1,394 @@
+{
+ "us-ak-northwest-arctic-borough/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 846,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preamble, home rule powers, responsive local government",
+    "first": 3,
+    "last": 3,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-name-and-powers.md",
+    "label": "Title 1. Name and powers",
+    "name": "Name and powers",
+    "about": "Borough name, boundaries, powers, intergovernmental relations",
+    "first": 5,
+    "last": 8,
+    "sections": 4
+   },
+   {
+    "key": "2",
+    "file": "02-borough-assembly.md",
+    "label": "Title 2. Borough assembly",
+    "name": "Borough assembly",
+    "about": "Assembly powers, members, terms, elections, vacancies, meetings, investigations, clerk",
+    "first": 10,
+    "last": 20,
+    "sections": 11
+   },
+   {
+    "key": "3",
+    "file": "03-ordinances-and-resolutions.md",
+    "label": "Title 3. Ordinances and resolutions",
+    "name": "Ordinances and resolutions",
+    "about": "Ordinance form and procedure, emergency ordinances, codes, resolution readings and posting",
+    "first": 22,
+    "last": 29,
+    "sections": 8
+   },
+   {
+    "key": "4",
+    "file": "04-mayors-office.md",
+    "label": "Title 4. Mayor's office",
+    "name": "Mayor's office",
+    "about": "Mayor's veto, election and term, vacancies, successors, salary",
+    "first": 31,
+    "last": 37,
+    "sections": 7
+   },
+   {
+    "key": "5",
+    "file": "05-elections.md",
+    "label": "Title 5. Elections",
+    "name": "Elections",
+    "about": "Regular and special elections, October voting date, published election notice",
+    "first": 39,
+    "last": 40,
+    "sections": 2
+   },
+   {
+    "key": "7",
+    "file": "07-planning-and-platting.md",
+    "label": "Title 7. Planning and platting",
+    "name": "Planning and platting",
+    "about": "Planning commission, comprehensive plan, platting and subdivision regulations",
+    "first": 42,
+    "last": 44,
+    "sections": 3
+   },
+   {
+    "key": "8",
+    "file": "08-public-schools.md",
+    "label": "Title 8. Public schools",
+    "name": "Public schools",
+    "about": "School system, school board, school budget, joint conference",
+    "first": 46,
+    "last": 50,
+    "sections": 5
+   },
+   {
+    "key": "9",
+    "file": "09-budget-and-finances.md",
+    "label": "Title 9. Budget and finances",
+    "name": "Budget and finances",
+    "about": "Budget hearings, appropriations, capital improvements, audits, investment fund, enterprise funds",
+    "first": 51,
+    "last": 62,
+    "sections": 12
+   },
+   {
+    "key": "10",
+    "file": "10-borrowing-and-bonds.md",
+    "label": "Title 10. Borrowing and bonds",
+    "name": "Borrowing and bonds",
+    "about": "Borrowing limits, bond elections, sale of bonds, bond challenges, investment interest",
+    "first": 64,
+    "last": 71,
+    "sections": 8
+   },
+   {
+    "key": "11",
+    "file": "11-property-tax.md",
+    "label": "Title 11. Property tax",
+    "name": "Property tax",
+    "about": "Tax assessment and collection, taxable private interests, property tax, appeals",
+    "first": 73,
+    "last": 75,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-service-areas.md",
+    "label": "Title 12. Service areas",
+    "name": "Service areas",
+    "about": "Service area purpose, establishment, criteria, financing",
+    "first": 77,
+    "last": 81,
+    "sections": 5
+   },
+   {
+    "key": "14",
+    "file": "14-charter-amendments.md",
+    "label": "Title 14. Charter amendments",
+    "name": "Charter amendments",
+    "about": "Proposing amendments, elections on amendments, effective dates",
+    "first": 83,
+    "last": 85,
+    "sections": 3
+   },
+   {
+    "key": "15",
+    "file": "15-ethics-and-public-records.md",
+    "label": "Title 15. Ethics and public records",
+    "name": "Ethics and public records",
+    "about": "Financial conflicts, prohibitions, surety bonds, oaths, public records, property dedication",
+    "first": 87,
+    "last": 98,
+    "sections": 12
+   },
+   {
+    "key": "16",
+    "file": "16-assets-and-budget.md",
+    "label": "Title 16. Assets and budget",
+    "name": "Assets and budget",
+    "about": "Assets and liabilities, ordinances and resolutions, budget, continuing actions",
+    "first": 99,
+    "last": 102,
+    "sections": 4
+   },
+   {
+    "key": "b1",
+    "file": "b01-general-code-rules.md",
+    "label": "Title 1 (second numbering). General code rules",
+    "name": "General code rules",
+    "about": "Code adoption, definitions, borough name and powers, Inupiaq language, general penalties",
+    "first": 104,
+    "last": 127,
+    "sections": 24
+   },
+   {
+    "key": "b2",
+    "file": "b02-borough-government-1.md",
+    "label": "Title 2 (second numbering). Borough government (part 1 of 2)",
+    "name": "Borough government",
+    "about": "Assembly seats and pay, meetings, agenda, veto, vacancies, clerk, ethics complaints",
+    "part": 1,
+    "parts": 2,
+    "first": 132,
+    "last": 224,
+    "sections": 91
+   },
+   {
+    "key": "b2",
+    "file": "b02-borough-government-2.md",
+    "label": "Title 2 (second numbering). Borough government (part 2 of 2)",
+    "name": "Borough government",
+    "about": "Property leases, scholarship awards, workforce reductions, records, conflicts of interest",
+    "part": 2,
+    "parts": 2,
+    "first": 225,
+    "last": 326,
+    "sections": 95
+   },
+   {
+    "key": "b3",
+    "file": "b03-personnel-system.md",
+    "label": "Title 3 (second numbering). Personnel system",
+    "name": "Personnel system",
+    "about": "Merit hiring, pay and leave, health insurance, drug-free workplace, discipline, grievances",
+    "first": 336,
+    "last": 435,
+    "sections": 96
+   },
+   {
+    "key": "b4",
+    "file": "b04-elections.md",
+    "label": "Title 4 (second numbering). Elections",
+    "name": "Elections",
+    "about": "Election time, judges, canvass, nominations, ballots, absentee voting, contests",
+    "first": 437,
+    "last": 513,
+    "sections": 73
+   },
+   {
+    "key": "b6",
+    "file": "b06-budget-and-purchasing-1.md",
+    "label": "Title 6 (second numbering). Budget and purchasing (part 1 of 2)",
+    "name": "Budget and purchasing",
+    "about": "Budget, mining taxes, budget summary, procurement rules, bids, protest appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 518,
+    "last": 619,
+    "sections": 96
+   },
+   {
+    "key": "b6",
+    "file": "b06-budget-and-purchasing-2.md",
+    "label": "Title 6 (second numbering). Budget and purchasing (part 2 of 2)",
+    "name": "Budget and purchasing",
+    "about": "Investment policy, sustainability fund, emergency powers, organizational donations, loans",
+    "part": 2,
+    "parts": 2,
+    "first": 620,
+    "last": 651,
+    "sections": 32
+   },
+   {
+    "key": "b7",
+    "file": "b07-excise-and-severance-taxes.md",
+    "label": "Title 7 (second numbering). Excise and severance taxes",
+    "name": "Excise and severance taxes",
+    "about": "Taxable resources, exemptions, tax returns, tobacco and marijuana excise taxes, tax liens",
+    "first": 653,
+    "last": 688,
+    "sections": 36
+   },
+   {
+    "key": "b8",
+    "file": "b08-planning-and-platting.md",
+    "label": "Title 8 (second numbering). Planning and platting",
+    "name": "Planning and platting",
+    "about": "Planning commission, village committees, platting standards, petition reviews, appeals",
+    "first": 690,
+    "last": 745,
+    "sections": 54
+   },
+   {
+    "key": "b9",
+    "file": "b09-coastal-zone-land-use-1.md",
+    "label": "Title 9 (second numbering). Coastal zone land use (part 1 of 2)",
+    "name": "Coastal zone land use",
+    "about": "Coastal management plan, appeals, enforcement, habitat conservation, transportation corridor districts",
+    "part": 1,
+    "parts": 2,
+    "first": 757,
+    "last": 813,
+    "sections": 54
+   },
+   {
+    "key": "b9",
+    "file": "b09-coastal-zone-land-use-2.md",
+    "label": "Title 9 (second numbering). Coastal zone land use (part 2 of 2)",
+    "name": "Coastal zone land use",
+    "about": "Permit approvals, village and resource districts, master plan, violation penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 814,
+    "last": 848,
+    "sections": 31
+   },
+   {
+    "key": "b10",
+    "file": "b10-community-utility-program.md",
+    "label": "Title 10 (second numbering). Community utility program",
+    "name": "Community utility program",
+    "about": "Coordinator, annual appropriations, transportation planning organization, staff, meetings",
+    "first": 858,
+    "last": 877,
+    "sections": 14
+   },
+   {
+    "key": "b11",
+    "file": "b11.md",
+    "label": "Title 11 (second numbering)",
+    "name": "",
+    "about": "Department duties, responsibilities, chairman authority, committees, meetings, reporting, funding",
+    "first": 880,
+    "last": 900,
+    "sections": 21
+   },
+   {
+    "key": "b12",
+    "file": "b12-public-safety-and-emergencies.md",
+    "label": "Title 12 (second numbering). Public safety and emergencies",
+    "name": "Public safety and emergencies",
+    "about": "Public safety director, fire department, disaster prevention, search and rescue, liability",
+    "first": 903,
+    "last": 943,
+    "sections": 41
+   }
+  ],
+  "answers": [
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a borough ordinance can bring a fine up to $1,000, up to 90 days in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     125
+    ],
+    "cites": [
+     {
+      "n": 125,
+      "name": "§ 1.16.010",
+      "file": "b01-general-code-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Anyone starting an activity for a land 'use' defined in borough code needs a borough permit before it begins.",
+    "sections": [
+     808
+    ],
+    "cites": [
+     {
+      "n": 808,
+      "name": "§ 9.16.005",
+      "file": "b09-coastal-zone-land-use-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "Standard building, fire and other codes the assembly may adopt by reference: the adopting power is in § 2.08.090 and § 3.05, but none of the adopted codes are named in these sections.",
+   "Alaska state statutes the borough adopts by reference, such as for penalties: the adopting power is in § 3.05."
+  ],
+  "topics": {
+   "parking-and-vehicles": 3,
+   "traffic": 4,
+   "streets-and-sidewalks": 6,
+   "building-and-permits": 5,
+   "zoning": 100,
+   "housing-and-rentals": 1,
+   "business-licenses": 9,
+   "alcohol-and-tobacco": 32,
+   "fire-and-fireworks": 10,
+   "utilities": 11,
+   "taxes-and-fees": 71,
+   "parks-and-public-property": 13,
+   "public-offenses": 6,
+   "health": 1,
+   "emergencies": 33,
+   "enforcement": 72,
+   "government": 636
+  }
+ }
+}

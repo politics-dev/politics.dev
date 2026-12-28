@@ -1,0 +1,359 @@
+{
+ "us-ar-jackson-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 206,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Amending ordinances from 1999 through 2022",
+    "first": 4,
+    "last": 12,
+    "sections": 9
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code definitions, rules of interpretation, severability, repeals, effective dates, general penalty",
+    "first": 15,
+    "last": 35,
+    "sections": 21
+   },
+   {
+    "key": "30",
+    "file": "30-county-government.md",
+    "label": "Chapter 30. County government",
+    "name": "County government",
+    "about": "Quorum court procedures, meeting times, special meetings, additional county services",
+    "first": 37,
+    "last": 40,
+    "sections": 4
+   },
+   {
+    "key": "31",
+    "file": "31.md",
+    "label": "Chapter 31",
+    "name": "",
+    "about": "Board created, members, director duties, monthly reports, funding, facility control, indentures, finances",
+    "first": 52,
+    "last": 114,
+    "sections": 63
+   },
+   {
+    "key": "32",
+    "file": "32-employee-and-sheriff-policies.md",
+    "label": "Chapter 32. Employee and sheriff policies",
+    "name": "Employee and sheriff policies",
+    "about": "Employment policy manual, sheriff's office policy manual adopted by reference",
+    "first": 116,
+    "last": 117,
+    "sections": 2
+   },
+   {
+    "key": "33",
+    "file": "33-jurors-jail-and-public-defender.md",
+    "label": "Chapter 33. Jurors, jail and public defender",
+    "name": "Jurors, jail and public defender",
+    "about": "Juror pay, prisoner housing costs, inmate health care, public defender office",
+    "first": 121,
+    "last": 135,
+    "sections": 15
+   },
+   {
+    "key": "34",
+    "file": "34-county-special-funds.md",
+    "label": "Chapter 34. County special funds",
+    "name": "County special funds",
+    "about": "Rescue, indigent defense, drug court, marriage license and health fees",
+    "first": 139,
+    "last": 153,
+    "sections": 14
+   },
+   {
+    "key": "35",
+    "file": "35-county-taxes.md",
+    "label": "Chapter 35. County taxes",
+    "name": "County taxes",
+    "about": "Delinquent property taxes, timber tax, improvement district taxes, sales and use tax",
+    "first": 156,
+    "last": 170,
+    "sections": 13
+   },
+   {
+    "key": "36",
+    "file": "36-sheriff-and-courthouse.md",
+    "label": "Chapter 36. Sheriff and courthouse",
+    "name": "Sheriff and courthouse",
+    "about": "Courthouse smoking, hot checks, seized property sales, sheriff towing policy, vote centers",
+    "first": 172,
+    "last": 179,
+    "sections": 8
+   },
+   {
+    "key": "50",
+    "file": "50-utility-hookup-reports.md",
+    "label": "Chapter 50. Utility hookup reports",
+    "name": "Utility hookup reports",
+    "about": "Utility companies report new hookups to county emergency office monthly",
+    "first": 182,
+    "last": 182,
+    "sections": 1
+   },
+   {
+    "key": "51",
+    "file": "51-solid-waste-and-landfill.md",
+    "label": "Chapter 51. Solid waste and landfill",
+    "name": "Solid waste and landfill",
+    "about": "Landfill fees, outside refuse, hauling services, billing and collection, equipment leases",
+    "first": 185,
+    "last": 194,
+    "sections": 9
+   },
+   {
+    "key": "52",
+    "file": "52-groundwater-use.md",
+    "label": "Chapter 52. Groundwater use",
+    "name": "Groundwater use",
+    "about": "Groundwater use as drinking water, definitions, penalty",
+    "first": 196,
+    "last": 198,
+    "sections": 3
+   },
+   {
+    "key": "70",
+    "file": "70-county-roads-and-bridges.md",
+    "label": "Chapter 70. County roads and bridges",
+    "name": "County roads and bridges",
+    "about": "Hazardous driving, levee driving, road weight limits, state reimbursement program",
+    "first": 201,
+    "last": 211,
+    "sections": 9
+   },
+   {
+    "key": "91",
+    "file": "91-fair-housing.md",
+    "label": "Chapter 91. Fair housing",
+    "name": "Fair housing",
+    "about": "Equal opportunity fair housing program, anti-displacement plan",
+    "first": 213,
+    "last": 214,
+    "sections": 2
+   },
+   {
+    "key": "92",
+    "file": "92-burning-bans.md",
+    "label": "Chapter 92. Burning bans",
+    "name": "Burning bans",
+    "about": "Dry-weather burning bans declared by county judge, public notice",
+    "first": 216,
+    "last": 216,
+    "sections": 1
+   },
+   {
+    "key": "93",
+    "file": "93-roads-and-building-addresses.md",
+    "label": "Chapter 93. Roads and building addresses",
+    "name": "Roads and building addresses",
+    "about": "County road rights-of-way widths, building numbering system, address application, plat book",
+    "first": 220,
+    "last": 229,
+    "sections": 10
+   },
+   {
+    "key": "94",
+    "file": "94-mutual-aid-agreements.md",
+    "label": "Chapter 94. Mutual aid agreements",
+    "name": "Mutual aid agreements",
+    "about": "Mutual aid agreements with counties, cities and towns",
+    "first": 231,
+    "last": 232,
+    "sections": 2
+   },
+   {
+    "key": "95",
+    "file": "95-litter-and-illegal-dumping.md",
+    "label": "Chapter 95. Litter and illegal dumping",
+    "name": "Litter and illegal dumping",
+    "about": "Littering penalties, illegal dump control officer, violation notices, grievance process",
+    "first": 234,
+    "last": 242,
+    "sections": 9
+   },
+   {
+    "key": "150",
+    "file": "150-flood-damage-prevention.md",
+    "label": "Chapter 150. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood code adopted by reference, covered lands, compliance, warning disclaimer, penalties",
+    "first": 247,
+    "last": 257,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "During a county burning ban, outdoor burning in unincorporated areas needs a permit from the County Fire Coordinator. Violations: $25 to $300 fine, or up to one year jail.",
+    "sections": [
+     216
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 92.01",
+      "file": "92-burning-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grasses and weeds must not be over 12 inches tall. Limbs and branches can't be piled up on a property for more than two weeks. This is in the vegetation definition.",
+    "sections": [
+     234
+    ],
+    "cites": [
+     {
+      "n": 234,
+      "name": "§ 95.01",
+      "file": "95-litter-and-illegal-dumping.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on a county road?",
+    "a": "No. Parking a motor vehicle, trailer or other large item on the driving surface of a county road is unlawful. This covers county roads only, not every street.",
+    "sections": [
+     220,
+     35
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "§ 93.01",
+      "file": "93-roads-and-building-addresses.md"
+     },
+     {
+      "n": 35,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "Where can I dump trash?",
+    "a": "Dumping trash on land you don't own is unlawful. Landfill customers 30 or more days late on bills are barred from dumping until they pay. Outside-county refuse needs Committee approval.",
+    "sections": [
+     185,
+     194,
+     191
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "§ 51.01",
+      "file": "51-solid-waste-and-landfill.md"
+     },
+     {
+      "n": 194,
+      "name": "§ 51.22",
+      "file": "51-solid-waste-and-landfill.md"
+     },
+     {
+      "n": 191,
+      "name": "§ 51.19",
+      "file": "51-solid-waste-and-landfill.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no specific penalty is set, a violation carries a fine up to $500, or $1,000 for each repeat. Each day a violation continues counts as a separate offense.",
+    "sections": [
+     35
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking a cigarette, cigar or pipe is banned inside the Jackson County Courthouse building. The code does not mention vaping.",
+    "sections": [
+     172
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "§ 36.01",
+      "file": "36-sheriff-and-courthouse.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "noise",
+   "fireworks",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Flood Damage Prevention Code for Jackson County, Arkansas (dated February 11, 2021), which governs building in flood areas: adopted by reference in § 150.06."
+  ],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 2,
+   "trash-and-burning": 9,
+   "parking-and-vehicles": 4,
+   "traffic": 5,
+   "streets-and-sidewalks": 3,
+   "building-and-permits": 3,
+   "zoning": 4,
+   "housing-and-rentals": 2,
+   "nuisances": 10,
+   "business-licenses": 3,
+   "alcohol-and-tobacco": 3,
+   "fire-and-fireworks": 1,
+   "utilities": 9,
+   "taxes-and-fees": 29,
+   "parks-and-public-property": 11,
+   "public-offenses": 15,
+   "health": 9,
+   "emergencies": 18,
+   "enforcement": 15,
+   "government": 136
+  }
+ }
+}

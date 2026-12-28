@@ -1,0 +1,558 @@
+{
+ "us-co-lake-city-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 459,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adopting the new municipal code and repealing old ordinances",
+    "first": 17,
+    "last": 17,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, amendments, general penalty, publication of ordinances",
+    "first": 26,
+    "last": 42,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-town-board-and-officers.md",
+    "label": "Chapter 2. Town board and officers",
+    "name": "Town board and officers",
+    "about": "Board meetings, bidding, officer appointments, treasurer, attorney, tree board, elections",
+    "first": 56,
+    "last": 117,
+    "sections": 49
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-refuse.md",
+    "label": "Chapter 4. Animals and refuse",
+    "name": "Animals and refuse",
+    "about": "Animal control, vicious dogs, rabies, licenses, livestock, wildlife feeding, refuse storage",
+    "first": 124,
+    "last": 150,
+    "sections": 25
+   },
+   {
+    "key": "5",
+    "file": "05-building-codes.md",
+    "label": "Chapter 5. Building codes",
+    "name": "Building codes",
+    "about": "Adopted building codes, changes, factory-built structures, nonconforming homes, fees",
+    "first": 158,
+    "last": 173,
+    "sections": 15
+   },
+   {
+    "key": "6",
+    "file": "06-business-licenses.md",
+    "label": "Chapter 6. Business licenses",
+    "name": "Business licenses",
+    "about": "Annual business license fees, transfers, natural medicine business rules, school distance limits",
+    "first": 178,
+    "last": 200,
+    "sections": 23
+   },
+   {
+    "key": "8",
+    "file": "08-litter-junk-and-trees.md",
+    "label": "Chapter 8. Litter, junk and trees",
+    "name": "Litter, junk and trees",
+    "about": "Litter, junk, abatement, town tree care, tree trimmer licenses, undesirable plants",
+    "first": 209,
+    "last": 227,
+    "sections": 19
+   },
+   {
+    "key": "9",
+    "file": "09-budget-and-finances.md",
+    "label": "Chapter 9. Budget and finances",
+    "name": "Budget and finances",
+    "about": "Fiscal year, budget, tax levy, appropriations, deposits, investments, annual audit",
+    "first": 230,
+    "last": 238,
+    "sections": 9
+   },
+   {
+    "key": "10",
+    "file": "10-floodplain-management.md",
+    "label": "Chapter 10. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Flood hazard areas, floodplain permits, variances, penalties, construction standards, floodways",
+    "first": 242,
+    "last": 282,
+    "sections": 40
+   },
+   {
+    "key": "12",
+    "file": "12-historic-preservation.md",
+    "label": "Chapter 12. Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic commission, preservation district, register, building permit review, alterations, enforcement",
+    "first": 286,
+    "last": 296,
+    "sections": 11
+   },
+   {
+    "key": "13",
+    "file": "13-municipal-court.md",
+    "label": "Chapter 13. Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, procedure, judicial powers, sentencing, enforcing fines",
+    "first": 298,
+    "last": 307,
+    "sections": 7
+   },
+   {
+    "key": "14",
+    "file": "14-offenses-and-public-order.md",
+    "label": "Chapter 14. Offenses and public order",
+    "name": "Offenses and public order",
+    "about": "Trespassing, theft, noise, fireworks, explosives, liquor laws, guns, resisting arrest",
+    "first": 318,
+    "last": 349,
+    "sections": 30
+   },
+   {
+    "key": "16",
+    "file": "16-entering-private-residences.md",
+    "label": "Chapter 16. Entering private residences",
+    "name": "Entering private residences",
+    "about": "Going on private residences without consent, permits, permitted-event exception",
+    "first": 353,
+    "last": 358,
+    "sections": 4
+   },
+   {
+    "key": "17",
+    "file": "17-sidewalks-permits-and-numbering.md",
+    "label": "Chapter 17. Sidewalks, permits and numbering",
+    "name": "Sidewalks, permits and numbering",
+    "about": "Sidewalk construction and repair, encroachment permits, bonds, snow removal, address numbers",
+    "first": 371,
+    "last": 406,
+    "sections": 34
+   },
+   {
+    "key": "19",
+    "file": "19-subdivisions.md",
+    "label": "Chapter 19. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision procedure, required improvements, design standards, minor subdivisions, lot splits, replats",
+    "first": 410,
+    "last": 425,
+    "sections": 16
+   },
+   {
+    "key": "20",
+    "file": "20-off-highway-vehicles-and-streets.md",
+    "label": "Chapter 20. Off-highway vehicles and streets",
+    "name": "Off-highway vehicles and streets",
+    "about": "Highway 149 rules, off-highway vehicles, tire limits, age and license rules, penalties",
+    "first": 431,
+    "last": 452,
+    "sections": 18
+   },
+   {
+    "key": "21",
+    "file": "21-utilities-and-cable-franchise-1.md",
+    "label": "Chapter 21. Utilities and cable franchise (part 1 of 2)",
+    "name": "Utilities and cable franchise",
+    "about": "Internet service, water and sewer connections, plant fees, rates, shutoffs, groundwater",
+    "part": 1,
+    "parts": 2,
+    "first": 461,
+    "last": 516,
+    "sections": 53
+   },
+   {
+    "key": "21",
+    "file": "21-utilities-and-cable-franchise-2.md",
+    "label": "Chapter 21. Utilities and cable franchise (part 2 of 2)",
+    "name": "Utilities and cable franchise",
+    "about": "Cable TV franchise terms, permit fees, insurance, pole use, service rules, records",
+    "part": 2,
+    "parts": 2,
+    "first": 517,
+    "last": 550,
+    "sections": 34
+   },
+   {
+    "key": "23",
+    "file": "23-zoning.md",
+    "label": "Chapter 23. Zoning",
+    "name": "Zoning",
+    "about": "Zoning districts, permits, signs, variances and appeals, mobile home park design",
+    "first": 554,
+    "last": 607,
+    "sections": 54
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs six months or older need a town license within 30 days of getting one. Off your property, they must be leashed, except in Memorial Park.",
+    "sections": [
+     132,
+     128
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "§ 4-28",
+      "file": "04-animals-and-refuse.md"
+     },
+     {
+      "n": 128,
+      "name": "§ 4-24",
+      "file": "04-animals-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl must be securely penned or housed, never running loose or onto neighbors' property. Keep premises clean and remove manure weekly.",
+    "sections": [
+     140,
+     141
+    ],
+    "cites": [
+     {
+      "n": 140,
+      "name": "§ 4-82",
+      "file": "04-animals-and-refuse.md"
+     },
+     {
+      "n": 141,
+      "name": "§ 4-83",
+      "file": "04-animals-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a unit for under 30 consecutive days needs a permit issued to the owner, who needs $500,000 liability insurance and a fire inspection. Hotels, motels, lodges are exempt.",
+    "sections": [
+     560,
+     561,
+     562
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "(a) Permit requirement",
+      "file": "23-zoning.md"
+     },
+     {
+      "n": 561,
+      "name": "Zoning",
+      "file": "23-zoning.md"
+     },
+     {
+      "n": 562,
+      "name": "Zoning",
+      "file": "23-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Unoccupied RVs and travel homes may park on town streets up to 24 hours if registered and licensed. Snow-removal limits apply Nov. 1 to Mar. 30.",
+    "sections": [
+     582,
+     439
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "Zoning",
+      "file": "23-zoning.md"
+     },
+     {
+      "n": 439,
+      "name": "§ 1202",
+      "file": "20-off-highway-vehicles-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "No fence may exceed six feet, or eight feet in the general business district. Within 30 feet of a street intersection, the limit is four feet.",
+    "sections": [
+     583
+    ],
+    "cites": [
+     {
+      "n": 583,
+      "name": "Zoning",
+      "file": "23-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning any substance on open premises is unlawful. The one exception: noncommercial household trash in a masonry incinerator or fireplace under 10 cubic feet.",
+    "sections": [
+     217
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "§ 8-74",
+      "file": "08-litter-junk-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is unlawful. Music or radios audible 50 feet away (150 in business zones) from 11 p.m. to 7 a.m. are presumed violations.",
+    "sections": [
+     346,
+     345
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 14-255",
+      "file": "14-offenses-and-public-order.md"
+     },
+     {
+      "n": 345,
+      "name": "§ 14-254",
+      "file": "14-offenses-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk must be enclosed or screened from view on your property. Up to two junked vehicles being repaired may stay if covered. Junked vehicles may not sit on streets.",
+    "sections": [
+     211,
+     439
+    ],
+    "cites": [
+     {
+      "n": 211,
+      "name": "§ 8-21",
+      "file": "08-litter-junk-and-trees.md"
+     },
+     {
+      "n": 439,
+      "name": "§ 1202",
+      "file": "20-off-highway-vehicles-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or occupant of property alongside a sidewalk must not let snow or ice stay on it longer than 24 hours after the last snowfall or ice formation.",
+    "sections": [
+     375
+    ],
+    "cites": [
+     {
+      "n": 375,
+      "name": "§ 17-23",
+      "file": "17-sidewalks-permits-and-numbering.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, if it stays inside the home, uses at most 20 percent of its floor space, employs only residents, and causes no noise, odor, or glare off the property.",
+    "sections": [
+     581
+    ],
+    "cites": [
+     {
+      "n": 581,
+      "name": "§ 23-16",
+      "file": "23-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping or living in an RV, travel home or other vehicle on any land is barred, except in designated campgrounds or under a temporary permit (30 days max).",
+    "sections": [
+     582
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "Zoning",
+      "file": "23-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog is one that has bitten, or is likely to bite, without provocation. Owners must post a warning and confine it or leash it to 8 feet.",
+    "sections": [
+     130
+    ],
+    "cites": [
+     {
+      "n": 130,
+      "name": "§ 4-26",
+      "file": "04-animals-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unoccupied building in such disrepair that it may collapse or poses a safety hazard is declared a nuisance, which the town may abate.",
+    "sections": [
+     214
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "Environment",
+      "file": "08-litter-junk-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Factory-built homes and structures need a building permit before they are erected, moved or placed. In the historic district, permits for exterior changes go to commission review.",
+    "sections": [
+     169,
+     291
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "§ 5-95",
+      "file": "05-building-codes.md"
+     },
+     {
+      "n": 291,
+      "name": "§ 12-5",
+      "file": "12-historic-preservation.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the historic district, a storage shed needs a certificate of appropriateness even when no building permit is required.",
+    "sections": [
+     291
+    ],
+    "cites": [
+     {
+      "n": 291,
+      "name": "§ 12-5",
+      "file": "12-historic-preservation.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and other off-highway vehicles may use town public roads except state highways, if the operator holds a valid license and insurance. Disabled adults may get permits for electric carts.",
+    "sections": [
+     17,
+     447
+    ],
+    "cites": [
+     {
+      "n": 17,
+      "name": "Town of lake city, Colorado",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 447,
+      "name": "§ 20-77",
+      "file": "20-off-highway-vehicles-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code can bring a fine up to $2,650, and each day a violation continues counts as a separate offense.",
+    "sections": [
+     40
+    ],
+    "cites": [
+     {
+      "n": 40,
+      "name": "§ 1-14",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fireworks",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "Traffic: the 2020 Model Traffic Code, adopted by reference in § 20-23.",
+   "Building: the two building codes adopted by reference in § 5-19, including the International Building and Residential Codes."
+  ],
+  "topics": {
+   "pets-and-animals": 24,
+   "yards-and-weeds": 11,
+   "fences": 3,
+   "noise": 6,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 7,
+   "traffic": 18,
+   "streets-and-sidewalks": 33,
+   "building-and-permits": 41,
+   "zoning": 93,
+   "housing-and-rentals": 22,
+   "nuisances": 16,
+   "home-business": 1,
+   "business-licenses": 32,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 9,
+   "signs": 10,
+   "utilities": 88,
+   "taxes-and-fees": 32,
+   "parks-and-public-property": 8,
+   "public-offenses": 23,
+   "health": 10,
+   "emergencies": 42,
+   "enforcement": 54,
+   "government": 95
+  }
+ }
+}

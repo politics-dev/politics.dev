@@ -1,0 +1,514 @@
+{
+ "us-ak-hoonah/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 972,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the code, chapters, statutory references",
+    "first": 23,
+    "last": 30,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-general-rules.md",
+    "label": "Title 1. Code adoption and general rules",
+    "name": "Code adoption and general rules",
+    "about": "Code adoption, city history, seal, open records, general penalty, surcharge, interest rate",
+    "first": 42,
+    "last": 72,
+    "sections": 28
+   },
+   {
+    "key": "2",
+    "file": "02-elections-and-recalls.md",
+    "label": "Title 2. Elections and recalls",
+    "name": "Elections and recalls",
+    "about": "Election officials, ballots, canvass, absentee ballots, election notices, recall petitions, initiatives",
+    "first": 75,
+    "last": 153,
+    "sections": 70
+   },
+   {
+    "key": "3",
+    "file": "03-city-government-and-services.md",
+    "label": "Title 3. City government and services",
+    "name": "City government and services",
+    "about": "Elected officers, veto, police, fire, emergency medical services, disaster plan",
+    "first": 157,
+    "last": 266,
+    "sections": 80
+   },
+   {
+    "key": "4",
+    "file": "04-sales-tax.md",
+    "label": "Title 4. Sales tax",
+    "name": "Sales tax",
+    "about": "Sales tax allocations, monthly returns, exemptions, games tax, tax liens, investment rules, remittance",
+    "first": 270,
+    "last": 318,
+    "sections": 44
+   },
+   {
+    "key": "5",
+    "file": "05-alcohol-and-for-hire-licenses.md",
+    "label": "Title 5. Alcohol and for-hire licenses",
+    "name": "Alcohol and for-hire licenses",
+    "about": "Alcohol sales hours, minors entry, licenses, for-hire driver permits, security guards",
+    "first": 321,
+    "last": 400,
+    "sections": 74
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Cruelty, wolf hybrids, dog licenses, dangerous dogs, spay or neuter, impoundment",
+    "first": 404,
+    "last": 478,
+    "sections": 71
+   },
+   {
+    "key": "8",
+    "file": "08-public-health-and-nuisances.md",
+    "label": "Title 8. Public health and nuisances",
+    "name": "Public health and nuisances",
+    "about": "Communicable diseases, disinfection, burial, nuisances, litter, watershed buffers, public exhibitions",
+    "first": 482,
+    "last": 566,
+    "sections": 77
+   },
+   {
+    "key": "9",
+    "file": "09-crimes-and-public-order.md",
+    "label": "Title 9. Crimes and public order",
+    "name": "Crimes and public order",
+    "about": "Disorderly conduct, assault, larceny, trespass, firearms, tobacco and marijuana rules, trapping",
+    "first": 570,
+    "last": 602,
+    "sections": 32
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "State traffic laws, parking penalties, vehicle seizure and impoundment, snow vehicles",
+    "first": 605,
+    "last": 664,
+    "sections": 52
+   },
+   {
+    "key": "12",
+    "file": "12-harbor-and-vessels.md",
+    "label": "Title 12. Harbor and vessels",
+    "name": "Harbor and vessels",
+    "about": "Harbor policy, vessel restrictions, float bumpers, wharf fees, derelict vessels, moorage",
+    "first": 669,
+    "last": 721,
+    "sections": 47
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-utility-billing.md",
+    "label": "Title 13. Water, sewer and utility billing",
+    "name": "Water, sewer and utility billing",
+    "about": "Refuse rules, billing, interceptors, water service classes, meters, discontinuance",
+    "first": 724,
+    "last": 830,
+    "sections": 103
+   },
+   {
+    "key": "15",
+    "file": "15-floodplain-development.md",
+    "label": "Title 15. Floodplain development",
+    "name": "Floodplain development",
+    "about": "Floodplain permits, flood hazard areas, construction standards, utilities, manufactured homes, variances, penalties",
+    "first": 834,
+    "last": 877,
+    "sections": 39
+   },
+   {
+    "key": "16",
+    "file": "16-public-land-sales-and-leases.md",
+    "label": "Title 16. Public land sales and leases",
+    "name": "Public land sales and leases",
+    "about": "Acquisition and sale of property, public sales, leases, tidelands, inspections, subdivision adoption",
+    "first": 880,
+    "last": 959,
+    "sections": 73
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions-and-plats.md",
+    "label": "Title 17. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat types, preapplications, design standards, streets, easements, cluster developments, appeals, monumentation",
+    "first": 962,
+    "last": 1080,
+    "sections": 104
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use.md",
+    "label": "Title 18. Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Allowed uses, density, conditional uses, rezones, nonconforming development, signs, communications towers",
+    "first": 1083,
+    "last": 1167,
+    "sections": 75
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be licensed within 30 days of acquisition or six months of age. Fee: $15 if neutered, $25 if not. Leash required in parks; no running at large.",
+    "sections": [
+     414,
+     444,
+     449
+    ],
+    "cites": [
+     {
+      "n": 414,
+      "name": "§ 6.04.090",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 444,
+      "name": "§ 6.08.050",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 449,
+      "name": "§ 6.08.120",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise that disturbs others, in public or on their property without consent, is disorderly conduct. Annoying animal noise is also barred.",
+    "sections": [
+     570,
+     408
+    ],
+    "cites": [
+     {
+      "n": 570,
+      "name": "§ 9.04.010",
+      "file": "09-crimes-and-public-order.md"
+     },
+     {
+      "n": 408,
+      "name": "§ 6.04.030",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keep refuse containers closed, clean and upright, with enough capacity between pickups. Occupants must notify the city garbage service that pickup is needed.",
+    "sections": [
+     735,
+     741
+    ],
+    "cites": [
+     {
+      "n": 735,
+      "name": "§ 13.08.030",
+      "file": "13-water-sewer-and-utility-billing.md"
+     },
+     {
+      "n": 741,
+      "name": "§ 13.08.100",
+      "file": "13-water-sewer-and-utility-billing.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A disabled or inoperable vehicle may not stay on a street or city property more than 24 hours. Fine is at least $25 for each 24 hours until it is removed.",
+    "sections": [
+     615
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 10.05.040",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Only certain Class C fireworks may be used, in a city-posted area, on the day and time set yearly by resolution. Throwing them or using them from vehicles is unlawful.",
+    "sections": [
+     556,
+     555
+    ],
+    "cites": [
+     {
+      "n": 556,
+      "name": "§ 8.24.060",
+      "file": "08-public-health-and-nuisances.md"
+     },
+     {
+      "n": 555,
+      "name": "§ 8.24.050",
+      "file": "08-public-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs a city permit, a tended fire 50 feet or more from buildings, and wind away from structures. Campfires and barbecues are not open burning.",
+    "sections": [
+     566,
+     565
+    ],
+    "cites": [
+     {
+      "n": 566,
+      "name": "§ 8.40.020",
+      "file": "08-public-health-and-nuisances.md"
+     },
+     {
+      "n": 565,
+      "name": "§ 8.40.010",
+      "file": "08-public-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Work that changes grade or drainage with fill, adds a structure outside the existing footprint, or misses elevation or zoning rules needs a real property development permit.",
+    "sections": [
+     956
+    ],
+    "cites": [
+     {
+      "n": 956,
+      "name": "§ 16.24.010",
+      "file": "16-public-land-sales-and-leases.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco use, including vaping, is banned at Keidladee playground, its bleachers and youth center property. Marijuana use in public places is an infraction.",
+    "sections": [
+     599,
+     600
+    ],
+    "cites": [
+     {
+      "n": 599,
+      "name": "§ 9.04.310",
+      "file": "09-crimes-and-public-order.md"
+     },
+     {
+      "n": 600,
+      "name": "§ 9.04.320",
+      "file": "09-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not remain in public during curfew: 10 p.m. to 5 a.m., or 11 p.m. Sunday to Thursday, May 15 to Sept 1; midnight Friday, Saturday, holidays.",
+    "sections": [
+     602
+    ],
+    "cites": [
+     {
+      "n": 602,
+      "name": "§ 9.08.010",
+      "file": "09-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No vehicle may park on a street or city property over 72 hours. In RV parks, units must stay licensed and keep their wheels.",
+    "sections": [
+     615,
+     1142
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 10.05.040",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 1142,
+      "name": "§ 18.08.050",
+      "file": "18-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that, without provocation, chases or threatens people or has a known tendency to attack is potentially dangerous. A court may order such an animal destroyed.",
+    "sections": [
+     425,
+     434
+    ],
+    "cites": [
+     {
+      "n": 425,
+      "name": "§ 6.04.130",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 434,
+      "name": "§ 6.04.155",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The mayor, fire chief or police chief may order an imminently dangerous building repaired, altered or closed. Owners may appeal within ten days.",
+    "sections": [
+     508
+    ],
+    "cites": [
+     {
+      "n": 508,
+      "name": "§ 8.08.180",
+      "file": "08-public-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking the code is a minor offense, fined up to $500, with each day counted separately. Building code violations carry up to $300 or 30 days.",
+    "sections": [
+     67,
+     836
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "§ 1.16.010",
+      "file": "01-code-adoption-and-general-rules.md"
+     },
+     {
+      "n": 836,
+      "name": "§ 15.04.020",
+      "file": "15-floodplain-development.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Rank weeds or grass that are, or are likely to be, breeding places for flies, mosquitoes, vermin or disease germs are a public nuisance.",
+    "sections": [
+     498
+    ],
+    "cites": [
+     {
+      "n": 498,
+      "name": "§ 8.08.080",
+      "file": "08-public-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the floodplain chapter, sheds and detached garages worth 10% or less of the main building's value must be anchored and not used for living.",
+    "sections": [
+     852
+    ],
+    "cites": [
+     {
+      "n": 852,
+      "name": "§ 15.20.050",
+      "file": "15-floodplain-development.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "No one may let a pool become nauseous, foul or offensive to public health and comfort.",
+    "sections": [
+     496
+    ],
+    "cites": [
+     {
+      "n": 496,
+      "name": "§ 8.08.060",
+      "file": "08-public-health-and-nuisances.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "Building construction rules, adopted by reference in § 15.04.010.",
+   "State traffic laws (13 AAC and AS 28), adopted by reference in § 10.04.010."
+  ],
+  "topics": {
+   "pets-and-animals": 76,
+   "noise": 5,
+   "trash-and-burning": 35,
+   "parking-and-vehicles": 30,
+   "traffic": 43,
+   "streets-and-sidewalks": 38,
+   "building-and-permits": 33,
+   "zoning": 160,
+   "housing-and-rentals": 26,
+   "nuisances": 26,
+   "home-business": 3,
+   "business-licenses": 57,
+   "alcohol-and-tobacco": 49,
+   "fire-and-fireworks": 22,
+   "signs": 17,
+   "utilities": 122,
+   "taxes-and-fees": 95,
+   "parks-and-public-property": 62,
+   "public-offenses": 54,
+   "health": 42,
+   "emergencies": 54,
+   "enforcement": 119,
+   "government": 294
+  }
+ }
+}

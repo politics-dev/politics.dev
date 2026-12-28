@@ -1,0 +1,2390 @@
+{
+ "us-ca-imperial-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 2091,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Title definitions and statutory references",
+    "first": 96,
+    "last": 101,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "00001-code-adoption-and-enforcement.md",
+    "label": "Title 1. Code adoption and enforcement",
+    "name": "Code adoption and enforcement",
+    "about": "Code adoption, judicial review, violation notices, hearings, abatement, reinspection fees, citations",
+    "first": 113,
+    "last": 173,
+    "sections": 54
+   },
+   {
+    "key": "2",
+    "file": "00002-county-offices-and-board-1.md",
+    "label": "Title 2. County offices and board (part 1 of 2)",
+    "name": "County offices and board",
+    "about": "Board meetings, supervisor districts, county offices, public administrator, public defender",
+    "part": 1,
+    "parts": 2,
+    "first": 176,
+    "last": 283,
+    "sections": 84
+   },
+   {
+    "key": "2",
+    "file": "00002-county-offices-and-board-2.md",
+    "label": "Title 2. County offices and board (part 2 of 2)",
+    "name": "County offices and board",
+    "about": "Public guardian, development authority, disaster council, children and families trust fund",
+    "part": 2,
+    "parts": 2,
+    "first": 285,
+    "last": 389,
+    "sections": 86
+   },
+   {
+    "key": "3",
+    "file": "00003-county-employees-1.md",
+    "label": "Title 3. County employees (part 1 of 3)",
+    "name": "County employees",
+    "about": "Hiring, probation, promotions, sick leave, vacation, holidays, military and pregnancy leave",
+    "part": 1,
+    "parts": 3,
+    "first": 392,
+    "last": 431,
+    "sections": 38
+   },
+   {
+    "key": "3",
+    "file": "00003-county-employees-2.md",
+    "label": "Title 3. County employees (part 2 of 3)",
+    "name": "County employees",
+    "about": "Pay classifications, salary rules, recruitment, nondiscrimination, medical fitness evaluations",
+    "part": 2,
+    "parts": 3,
+    "first": 433,
+    "last": 495,
+    "sections": 57
+   },
+   {
+    "key": "3",
+    "file": "00003-county-employees-3.md",
+    "label": "Title 3. County employees (part 3 of 3)",
+    "name": "County employees",
+    "about": "Temporary jobs, discipline, early retirement, cost-of-living adjustments, vehicles, travel",
+    "part": 3,
+    "parts": 3,
+    "first": 497,
+    "last": 572,
+    "sections": 66
+   },
+   {
+    "key": "4",
+    "file": "00004-taxes-fees-and-bidding-1.md",
+    "label": "Title 4. Taxes, fees and bidding (part 1 of 2)",
+    "name": "Taxes, fees and bidding",
+    "about": "Claims, bidding procedures, specifications, seller permits, use tax, sales tax rates, refunds",
+    "part": 1,
+    "parts": 2,
+    "first": 575,
+    "last": 660,
+    "sections": 81
+   },
+   {
+    "key": "4",
+    "file": "00004-taxes-fees-and-bidding-2.md",
+    "label": "Title 4. Taxes, fees and bidding (part 2 of 2)",
+    "name": "Taxes, fees and bidding",
+    "about": "Tax reporting, refunds, delinquency, fees, senior citizen reductions, transfers",
+    "part": 2,
+    "parts": 2,
+    "first": 663,
+    "last": 751,
+    "sections": 78
+   },
+   {
+    "key": "5",
+    "file": "00005-business-licenses-and-cable-tv-1.md",
+    "label": "Title 5. Business licenses and cable TV (part 1 of 2)",
+    "name": "Business licenses and cable TV",
+    "about": "Business license requirements, fees, revocations, criminal history checks, cable franchise terms",
+    "part": 1,
+    "parts": 2,
+    "first": 754,
+    "last": 811,
+    "sections": 52
+   },
+   {
+    "key": "5",
+    "file": "00005-business-licenses-and-cable-tv-2.md",
+    "label": "Title 5. Business licenses and cable TV (part 2 of 2)",
+    "name": "Business licenses and cable TV",
+    "about": "Haystack and hayloading pick-up orders, weights and measures, water submeters",
+    "part": 2,
+    "parts": 2,
+    "first": 814,
+    "last": 856,
+    "sections": 33
+   },
+   {
+    "key": "6",
+    "file": "00006-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog and cat licenses, vaccinations, quarantine, rabies control, impounding dangerous animals",
+    "first": 861,
+    "last": 914,
+    "sections": 51
+   },
+   {
+    "key": "8",
+    "file": "00008-health-and-safety-rules-1.md",
+    "label": "Title 8. Health and safety rules (part 1 of 3)",
+    "name": "Health and safety rules",
+    "about": "Health fees, alarm permits, fire code, propane storage, fireworks",
+    "part": 1,
+    "parts": 3,
+    "first": 918,
+    "last": 996,
+    "sections": 72
+   },
+   {
+    "key": "8",
+    "file": "00008-health-and-safety-rules-2.md",
+    "label": "Title 8. Health and safety rules (part 2 of 3)",
+    "name": "Health and safety rules",
+    "about": "Quarantine and apiary inspections, pest control registration, pilots, fees",
+    "part": 2,
+    "parts": 3,
+    "first": 1001,
+    "last": 1065,
+    "sections": 56
+   },
+   {
+    "key": "8",
+    "file": "00008-health-and-safety-rules-3.md",
+    "label": "Title 8. Health and safety rules (part 3 of 3)",
+    "name": "Health and safety rules",
+    "about": "Septic system permits, gray water, failing systems, inspections, dumping nuisances",
+    "part": 3,
+    "parts": 3,
+    "first": 1066,
+    "last": 1119,
+    "sections": 46
+   },
+   {
+    "key": "90101",
+    "file": "90101-zoning-code-general-rules.md",
+    "label": "Title 90101. Zoning code general rules",
+    "name": "Zoning code general rules",
+    "about": "Citation, purpose, applicability, penalties, judicial review, severability",
+    "first": 1155,
+    "last": 1162,
+    "sections": 8
+   },
+   {
+    "key": "90102",
+    "file": "90102-planning-department-and-administration.md",
+    "label": "Title 90102. Planning department and administration",
+    "name": "Planning department and administration",
+    "about": "Planning development services department, delegated authority, zoning administration",
+    "first": 1164,
+    "last": 1167,
+    "sections": 4
+   },
+   {
+    "key": "90103",
+    "file": "90103-planning-commission.md",
+    "label": "Title 90103. Planning commission",
+    "name": "Planning commission",
+    "about": "Commission creation, terms, vacancies, pay, meetings, powers and duties",
+    "first": 1169,
+    "last": 1177,
+    "sections": 9
+   },
+   {
+    "key": "90104",
+    "file": "90104-permit-application-procedure.md",
+    "label": "Title 90104. Permit application procedure",
+    "name": "Permit application procedure",
+    "about": "Application forms, procedure, hearing scheduling, public and applicant notice",
+    "first": 1179,
+    "last": 1182,
+    "sections": 4
+   },
+   {
+    "key": "90105",
+    "file": "90105-nonconforming-uses-and-structures.md",
+    "label": "Title 90105. Nonconforming uses and structures",
+    "name": "Nonconforming uses and structures",
+    "about": "Nonconforming structures, uses, lots, setbacks, signs, status determinations",
+    "first": 1184,
+    "last": 1192,
+    "sections": 9
+   },
+   {
+    "key": "90107",
+    "file": "90107-environmental-review-and-mitigation.md",
+    "label": "Title 90107. Environmental review and mitigation",
+    "name": "Environmental review and mitigation",
+    "about": "CEQA mitigation monitoring checklist, project design measures, parks commission",
+    "first": 1194,
+    "last": 1198,
+    "sections": 5
+   },
+   {
+    "key": "90108",
+    "file": "90108.md",
+    "label": "Title 90108",
+    "name": "",
+    "about": "Commission meetings, powers and duties, rules of procedure",
+    "first": 1199,
+    "last": 1201,
+    "sections": 3
+   },
+   {
+    "key": "90201",
+    "file": "90201-zoning-maps-and-boundaries.md",
+    "label": "Title 90201. Zoning maps and boundaries",
+    "name": "Zoning maps and boundaries",
+    "about": "Zoning boundaries, incorporated zoning maps, interpretation rules",
+    "first": 1203,
+    "last": 1205,
+    "sections": 3
+   },
+   {
+    "key": "90202",
+    "file": "90202-zoning-variances.md",
+    "label": "Title 90202. Zoning variances",
+    "name": "Zoning variances",
+    "about": "Variance definition, limits, applications, director authority, time limits, revocation",
+    "first": 1207,
+    "last": 1214,
+    "sections": 8
+   },
+   {
+    "key": "90203",
+    "file": "90203-conditional-use-permits.md",
+    "label": "Title 90203. Conditional use permits",
+    "name": "Conditional use permits",
+    "about": "Minor and intermediate permits, conditions, time limits, monitoring, revocation",
+    "first": 1216,
+    "last": 1226,
+    "sections": 11
+   },
+   {
+    "key": "90204",
+    "file": "90204-zone-changes.md",
+    "label": "Title 90204. Zone changes",
+    "name": "Zone changes",
+    "about": "Zone change applications, general plan compliance, conditional changes, map changes",
+    "first": 1228,
+    "last": 1234,
+    "sections": 7
+   },
+   {
+    "key": "90205",
+    "file": "90205-general-plan-amendments.md",
+    "label": "Title 90205. General plan amendments",
+    "name": "General plan amendments",
+    "about": "General plan updates and amendments, specific plans, hearings, approval authority",
+    "first": 1236,
+    "last": 1247,
+    "sections": 12
+   },
+   {
+    "key": "90301",
+    "file": "90301-residential-development-standards.md",
+    "label": "Title 90301. Residential development standards",
+    "name": "Residential development standards",
+    "about": "Residential zone development standards, plot plan review, application content",
+    "first": 1249,
+    "last": 1251,
+    "sections": 3
+   },
+   {
+    "key": "90302",
+    "file": "90302-landscaping-standards.md",
+    "label": "Title 90302. Landscaping standards",
+    "name": "Landscaping standards",
+    "about": "Landscaping rules for each use, water-efficient plant lists, maintenance, submittals",
+    "first": 1253,
+    "last": 1272,
+    "sections": 20
+   },
+   {
+    "key": "90303",
+    "file": "90303-minimum-lot-size-and-shape.md",
+    "label": "Title 90303. Minimum lot size and shape",
+    "name": "Minimum lot size and shape",
+    "about": "Minimum lot sizes, length to width ratios, substandard lots",
+    "first": 1274,
+    "last": 1276,
+    "sections": 3
+   },
+   {
+    "key": "90305",
+    "file": "90305-residential-density-bonuses.md",
+    "label": "Title 90305. Residential density bonuses",
+    "name": "Residential density bonuses",
+    "about": "Density bonus up to twenty percent for specified residential projects",
+    "first": 1279,
+    "last": 1281,
+    "sections": 3
+   },
+   {
+    "key": "90306",
+    "file": "90306-design-and-site-plan-review.md",
+    "label": "Title 90306. Design and site plan review",
+    "name": "Design and site plan review",
+    "about": "Design review, site plan permits, development, design and performance standards",
+    "first": 1283,
+    "last": 1288,
+    "sections": 6
+   },
+   {
+    "key": "90307",
+    "file": "90307.md",
+    "label": "Title 90307",
+    "name": "",
+    "about": "Applicability, review procedure, review authority, approval findings, conditions of approval",
+    "first": 1290,
+    "last": 1296,
+    "sections": 7
+   },
+   {
+    "key": "90401",
+    "file": "90401-sign-rules.md",
+    "label": "Title 90401. Sign rules",
+    "name": "Sign rules",
+    "about": "Monument, pole, building, billboard, banner signs, exemptions, prohibited signs",
+    "first": 1299,
+    "last": 1309,
+    "sections": 11
+   },
+   {
+    "key": "90402",
+    "file": "90402-parking-requirements.md",
+    "label": "Title 90402. Parking requirements",
+    "name": "Parking requirements",
+    "about": "Required parking spaces, space sizes, compact and handicapped spaces, loading, design",
+    "first": 1311,
+    "last": 1320,
+    "sections": 10
+   },
+   {
+    "key": "90403",
+    "file": "90403.md",
+    "label": "Title 90403",
+    "name": "",
+    "about": "Prohibited materials, location, construction standards, permits, height limit",
+    "first": 1322,
+    "last": 1328,
+    "sections": 7
+   },
+   {
+    "key": "90404",
+    "file": "90404-home-businesses.md",
+    "label": "Title 90404. Home businesses",
+    "name": "Home businesses",
+    "about": "Permitted home occupations, prohibited ones, minimum standards, permit application, review",
+    "first": 1330,
+    "last": 1336,
+    "sections": 7
+   },
+   {
+    "key": "90405",
+    "file": "90405-accessory-dwelling-units.md",
+    "label": "Title 90405. Accessory dwelling units",
+    "name": "Accessory dwelling units",
+    "about": "Accessory and junior dwelling units, standards, permits, land use review",
+    "first": 1338,
+    "last": 1345,
+    "sections": 8
+   },
+   {
+    "key": "90406",
+    "file": "90406-personal-cultivation-rules.md",
+    "label": "Title 90406. Personal cultivation rules",
+    "name": "Personal cultivation rules",
+    "about": "Personal cultivation standards, definitions, interpretation, applicability",
+    "first": 1347,
+    "last": 1350,
+    "sections": 4
+   },
+   {
+    "key": "90407",
+    "file": "90407-ev-charging-requirements.md",
+    "label": "Title 90407. EV charging requirements",
+    "name": "EV charging requirements",
+    "about": "Electric vehicle charging system requirements, building official duties, permits",
+    "first": 1352,
+    "last": 1357,
+    "sections": 6
+   },
+   {
+    "key": "90501",
+    "file": "90501-general-zoning-regulations.md",
+    "label": "Title 90501. General zoning regulations",
+    "name": "General zoning regulations",
+    "about": "Zone uses, urban, airport height, mixed-use zones, yards, pools, fireworks",
+    "first": 1359,
+    "last": 1374,
+    "sections": 16
+   },
+   {
+    "key": "90502",
+    "file": "90502-r-1-residential-zone.md",
+    "label": "Title 90502. R-1 residential zone",
+    "name": "R-1 residential zone",
+    "about": "R-1 permitted uses, lot size, setbacks, animals, yard sales",
+    "first": 1376,
+    "last": 1389,
+    "sections": 14
+   },
+   {
+    "key": "90503",
+    "file": "90503-r-2-residential-zone.md",
+    "label": "Title 90503. R-2 residential zone",
+    "name": "R-2 residential zone",
+    "about": "R-2 permitted uses, lot size, setbacks, animals, fencing, yard sales",
+    "first": 1391,
+    "last": 1402,
+    "sections": 12
+   },
+   {
+    "key": "90504",
+    "file": "90504-r-3-residential-zone.md",
+    "label": "Title 90504. R-3 residential zone",
+    "name": "R-3 residential zone",
+    "about": "R-3 permitted uses, lot size, minimum lot area, setbacks, special procedures",
+    "first": 1404,
+    "last": 1411,
+    "sections": 8
+   },
+   {
+    "key": "90505",
+    "file": "90505-r-4-residential-zone.md",
+    "label": "Title 90505. R-4 residential zone",
+    "name": "R-4 residential zone",
+    "about": "R-4 permitted uses, parking, signs, landscaping, animals, site plan review",
+    "first": 1414,
+    "last": 1423,
+    "sections": 10
+   },
+   {
+    "key": "90507",
+    "file": "90507-a-1-agricultural-zone.md",
+    "label": "Title 90507. A-1 agricultural zone",
+    "name": "A-1 agricultural zone",
+    "about": "A-1 permitted uses, distances between structures, parking, signs, landscaping, animals",
+    "first": 1426,
+    "last": 1434,
+    "sections": 9
+   },
+   {
+    "key": "90508",
+    "file": "90508-a-2-agricultural-zone.md",
+    "label": "Title 90508. A-2 agricultural zone",
+    "name": "A-2 agricultural zone",
+    "about": "A-2 permitted and conditional uses, lot reduction exceptions, parking, signs",
+    "first": 1437,
+    "last": 1446,
+    "sections": 10
+   },
+   {
+    "key": "90509",
+    "file": "90509-a-3-agricultural-zone.md",
+    "label": "Title 90509. A-3 agricultural zone",
+    "name": "A-3 agricultural zone",
+    "about": "A-3 permitted uses, minimum lot size, lot reductions, parking, landscaping, signs",
+    "first": 1448,
+    "last": 1458,
+    "sections": 11
+   },
+   {
+    "key": "90510",
+    "file": "90510-am-1-zone-uses.md",
+    "label": "Title 90510. AM-1 zone uses",
+    "name": "AM-1 zone uses",
+    "about": "Permitted and conditional uses, prohibited uses, distances, parking, signs, landscaping",
+    "first": 1460,
+    "last": 1467,
+    "sections": 8
+   },
+   {
+    "key": "90511",
+    "file": "90511-am-2-agricultural-industrial-zone.md",
+    "label": "Title 90511. AM-2 agricultural industrial zone",
+    "name": "AM-2 agricultural industrial zone",
+    "about": "AM-2 permitted uses, agricultural-related industrial uses, purpose and intent",
+    "first": 1469,
+    "last": 1470,
+    "sections": 2
+   },
+   {
+    "key": "90512",
+    "file": "90512-c-1-commercial-zone.md",
+    "label": "Title 90512. C-1 commercial zone",
+    "name": "C-1 commercial zone",
+    "about": "C-1 permitted and conditional uses, prohibited uses, lot size, yards, height, parking",
+    "first": 1472,
+    "last": 1481,
+    "sections": 10
+   },
+   {
+    "key": "90513",
+    "file": "90513-c-2-medium-commercial-zone.md",
+    "label": "Title 90513. C-2 medium commercial zone",
+    "name": "C-2 medium commercial zone",
+    "about": "Retail, shopping centers, commercial uses, major highway locations",
+    "first": 1483,
+    "last": 1484,
+    "sections": 2
+   },
+   {
+    "key": "90514",
+    "file": "90514-c-3-commercial-zone.md",
+    "label": "Title 90514. C-3 commercial zone",
+    "name": "C-3 commercial zone",
+    "about": "C-3 permitted and conditional uses, landscaping, signs, yard maintenance, development standards",
+    "first": 1486,
+    "last": 1492,
+    "sections": 7
+   },
+   {
+    "key": "90515",
+    "file": "90515-m-1-and-m-2-industrial-zones.md",
+    "label": "Title 90515. M-1 and M-2 industrial zones",
+    "name": "M-1 and M-2 industrial zones",
+    "about": "M-1 permitted and conditional uses, M-2 medium industrial uses",
+    "first": 1494,
+    "last": 1497,
+    "sections": 4
+   },
+   {
+    "key": "90516",
+    "file": "90516.md",
+    "label": "Title 90516",
+    "name": "",
+    "about": "Conditional uses, prohibited uses, minimum lot size",
+    "first": 1498,
+    "last": 1500,
+    "sections": 3
+   },
+   {
+    "key": "90517",
+    "file": "90517-m-3-heavy-industrial-zone.md",
+    "label": "Title 90517. M-3 heavy industrial zone",
+    "name": "M-3 heavy industrial zone",
+    "about": "Heavy manufacturing and fabrication uses, indoor and outdoor processing",
+    "first": 1502,
+    "last": 1503,
+    "sections": 2
+   },
+   {
+    "key": "90518",
+    "file": "90518-s-1-zone-uses.md",
+    "label": "Title 90518. S-1 zone uses",
+    "name": "S-1 zone uses",
+    "about": "S-1 permitted uses and conditional use permit uses",
+    "first": 1505,
+    "last": 1507,
+    "sections": 3
+   },
+   {
+    "key": "90519",
+    "file": "90519-s-2-zone-uses.md",
+    "label": "Title 90519. S-2 zone uses",
+    "name": "S-2 zone uses",
+    "about": "S-2 permitted and conditional uses, parking, signs, landscaping, animals",
+    "first": 1509,
+    "last": 1515,
+    "sections": 7
+   },
+   {
+    "key": "90520",
+    "file": "90520-g-s-zone-uses.md",
+    "label": "Title 90520. G/S zone uses",
+    "name": "G/S zone uses",
+    "about": "G/S permitted and conditional uses, definitions, zone classifications",
+    "first": 1517,
+    "last": 1520,
+    "sections": 4
+   },
+   {
+    "key": "90701",
+    "file": "90701-noise-control.md",
+    "label": "Title 90701. Noise control",
+    "name": "Noise control",
+    "about": "Noise purpose and intent, definitions, noise danger findings",
+    "first": 1522,
+    "last": 1523,
+    "sections": 2
+   },
+   {
+    "key": "90703",
+    "file": "90703-noise-control.md",
+    "label": "Title 90703. Noise control",
+    "name": "Noise control",
+    "about": "General noise prohibitions, burglar alarm rules, disturbing and offensive noises",
+    "first": 1525,
+    "last": 1527,
+    "sections": 3
+   },
+   {
+    "key": "90801",
+    "file": "90801-subdivision-rules.md",
+    "label": "Title 90801. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Subdivision requirements, exclusions, advisory agency, sewer and septic standards",
+    "first": 1529,
+    "last": 1534,
+    "sections": 6
+   },
+   {
+    "key": "90802",
+    "file": "90802-subdivision-fees-and-procedure.md",
+    "label": "Title 90802. Subdivision fees and procedure",
+    "name": "Subdivision fees and procedure",
+    "about": "Subdivision application and map fees, inspection fees, tentative map procedure",
+    "first": 1536,
+    "last": 1539,
+    "sections": 4
+   },
+   {
+    "key": "90803",
+    "file": "90803-subdivision-map-revisions.md",
+    "label": "Title 90803. Subdivision map revisions",
+    "name": "Subdivision map revisions",
+    "about": "Revising an approved tentative map, fees, filing with planning department",
+    "first": 1540,
+    "last": 1540,
+    "sections": 1
+   },
+   {
+    "key": "90804",
+    "file": "90804-subdivision-standards.md",
+    "label": "Title 90804. Subdivision standards",
+    "name": "Subdivision standards",
+    "about": "Subdivision conformance, lot reductions, conditions, residential subdivision standards",
+    "first": 1542,
+    "last": 1545,
+    "sections": 4
+   },
+   {
+    "key": "90805",
+    "file": "90805-parcel-maps.md",
+    "label": "Title 90805. Parcel maps",
+    "name": "Parcel maps",
+    "about": "Parcel map waivers, dedications, improvement agreements, map requirements, county surveyor review",
+    "first": 1547,
+    "last": 1559,
+    "sections": 13
+   },
+   {
+    "key": "90806",
+    "file": "90806-major-subdivisions.md",
+    "label": "Title 90806. Major subdivisions",
+    "name": "Major subdivisions",
+    "about": "Major subdivision applications, hearings, final maps, improvements, security, monuments",
+    "first": 1561,
+    "last": 1582,
+    "sections": 22
+   },
+   {
+    "key": "90807",
+    "file": "90807-lot-line-adjustments.md",
+    "label": "Title 90807. Lot line adjustments",
+    "name": "Lot line adjustments",
+    "about": "Lot line adjustment applications, site plans, hearings, final decisions, appeals",
+    "first": 1584,
+    "last": 1591,
+    "sections": 8
+   },
+   {
+    "key": "90808",
+    "file": "90808-lot-mergers.md",
+    "label": "Title 90808. Lot mergers",
+    "name": "Lot mergers",
+    "about": "Lot merger applications, site plans, contiguous lots, owner-initiated merger",
+    "first": 1593,
+    "last": 1596,
+    "sections": 4
+   },
+   {
+    "key": "90809",
+    "file": "90809-lot-mergers.md",
+    "label": "Title 90809. Lot mergers",
+    "name": "Lot mergers",
+    "about": "Merger status notices, hearings, determinations, appeals to planning commission",
+    "first": 1598,
+    "last": 1603,
+    "sections": 6
+   },
+   {
+    "key": "90810",
+    "file": "90810-reversions-to-acreage.md",
+    "label": "Title 90810. Reversions to acreage",
+    "name": "Reversions to acreage",
+    "about": "Reverting recorded maps to acreage, owner and board initiation, hearings",
+    "first": 1605,
+    "last": 1609,
+    "sections": 5
+   },
+   {
+    "key": "90811",
+    "file": "90811-county-surveyor.md",
+    "label": "Title 90811. County surveyor",
+    "name": "County surveyor",
+    "about": "County surveyor appointment, map filing requirements",
+    "first": 1611,
+    "last": 1612,
+    "sections": 2
+   },
+   {
+    "key": "90812",
+    "file": "90812-subdivision-enforcement.md",
+    "label": "Title 90812. Subdivision enforcement",
+    "name": "Subdivision enforcement",
+    "about": "Violation notices, withheld permits, building permit checks, certificates of compliance, appeals",
+    "first": 1614,
+    "last": 1624,
+    "sections": 11
+   },
+   {
+    "key": "90813",
+    "file": "90813.md",
+    "label": "Title 90813",
+    "name": "",
+    "about": "Owner-occupancy affidavit, disqualifying criteria, recorded covenant, parking, encroachment permit, enforcement",
+    "first": 1626,
+    "last": 1637,
+    "sections": 12
+   },
+   {
+    "key": "90901",
+    "file": "90901-land-use-permit-fees.md",
+    "label": "Title 90901. Land use permit fees",
+    "name": "Land use permit fees",
+    "about": "Filing and processing fees for land use applications and permits",
+    "first": 1639,
+    "last": 1642,
+    "sections": 3
+   },
+   {
+    "key": "90902",
+    "file": "90902-building-permit-fees.md",
+    "label": "Title 90902. Building permit fees",
+    "name": "Building permit fees",
+    "about": "Strong motion instrumentation fees, plumbing fees, mechanical fees",
+    "first": 1644,
+    "last": 1650,
+    "sections": 4
+   },
+   {
+    "key": "90903",
+    "file": "90903.md",
+    "label": "Title 90903",
+    "name": "",
+    "about": "Permit to operate, monitoring fees, tank repairs, special inspections",
+    "first": 1652,
+    "last": 1657,
+    "sections": 5
+   },
+   {
+    "key": "90904",
+    "file": "90904.md",
+    "label": "Title 90904",
+    "name": "",
+    "about": "Permit to operate fees, local permit fees, late payment penalty, definitions",
+    "first": 1659,
+    "last": 1663,
+    "sections": 5
+   },
+   {
+    "key": "91002",
+    "file": "91002-building-code-administration.md",
+    "label": "Title 91002. Building code administration",
+    "name": "Building code administration",
+    "about": "Building official duties, permit fees, appeals board, violations, occupancy certificates, geotechnical reports",
+    "first": 1665,
+    "last": 1702,
+    "sections": 38
+   },
+   {
+    "key": "91003",
+    "file": "91003-california-building-code.md",
+    "label": "Title 91003. California building code",
+    "name": "California building code",
+    "about": "Adoption of the California Building Code and county modifications",
+    "first": 1704,
+    "last": 1705,
+    "sections": 2
+   },
+   {
+    "key": "91004",
+    "file": "91004-california-plumbing-code.md",
+    "label": "Title 91004. California plumbing code",
+    "name": "California plumbing code",
+    "about": "Adoption of the California Plumbing Code and county modifications",
+    "first": 1707,
+    "last": 1708,
+    "sections": 2
+   },
+   {
+    "key": "91005",
+    "file": "91005-california-electrical-code.md",
+    "label": "Title 91005. California electrical code",
+    "name": "California electrical code",
+    "about": "Adoption of the California Electrical Code, existing systems, unsafe equipment, permits, appeals",
+    "first": 1710,
+    "last": 1717,
+    "sections": 8
+   },
+   {
+    "key": "91006",
+    "file": "91006-california-residential-code.md",
+    "label": "Title 91006. California residential code",
+    "name": "California residential code",
+    "about": "Adoption of the California Residential Code and county modifications",
+    "first": 1719,
+    "last": 1720,
+    "sections": 2
+   },
+   {
+    "key": "91007",
+    "file": "91007-california-mechanical-code.md",
+    "label": "Title 91007. California mechanical code",
+    "name": "California mechanical code",
+    "about": "Adoption of the 2022 California Mechanical Code, fees, citations",
+    "first": 1722,
+    "last": 1724,
+    "sections": 3
+   },
+   {
+    "key": "91008",
+    "file": "91008-dangerous-buildings.md",
+    "label": "Title 91008. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Adoption of the dangerous buildings abatement code, modifications, citations",
+    "first": 1726,
+    "last": 1728,
+    "sections": 3
+   },
+   {
+    "key": "91009",
+    "file": "91009-international-zoning-code.md",
+    "label": "Title 91009. International zoning code",
+    "name": "International zoning code",
+    "about": "Adoption of the International Zoning Code, fees, citations",
+    "first": 1730,
+    "last": 1732,
+    "sections": 3
+   },
+   {
+    "key": "91010",
+    "file": "91010-solar-energy-permits.md",
+    "label": "Title 91010. Solar energy permits",
+    "name": "Solar energy permits",
+    "about": "Solar photovoltaic electrical permits, permit conditions, application, fees",
+    "first": 1734,
+    "last": 1738,
+    "sections": 4
+   },
+   {
+    "key": "91011",
+    "file": "91011.md",
+    "label": "Title 91011",
+    "name": "",
+    "about": "When permits are required, application, conditions, decisions and appeals, violations",
+    "first": 1740,
+    "last": 1746,
+    "sections": 7
+   },
+   {
+    "key": "91012",
+    "file": "91012-green-building-standards.md",
+    "label": "Title 91012. Green building standards",
+    "name": "Green building standards",
+    "about": "Construction waste recycling, pollutant control, building commissioning, operation manuals, inspections",
+    "first": 1748,
+    "last": 1765,
+    "sections": 18
+   },
+   {
+    "key": "91101",
+    "file": "91101.md",
+    "label": "Title 91101",
+    "name": "",
+    "about": "Short title, purpose, definitions, applicability, state law references",
+    "first": 1769,
+    "last": 1773,
+    "sections": 5
+   },
+   {
+    "key": "91102",
+    "file": "91102.md",
+    "label": "Title 91102",
+    "name": "",
+    "about": "Enforcement responsibility, right of entry, appeals board, state surcharge fees, refunds, permit fees",
+    "first": 1775,
+    "last": 1783,
+    "sections": 9
+   },
+   {
+    "key": "91103",
+    "file": "91103.md",
+    "label": "Title 91103",
+    "name": "",
+    "about": "Special conditions, abandoned tank rules, tank removal, installation procedures",
+    "first": 1784,
+    "last": 1789,
+    "sections": 6
+   },
+   {
+    "key": "91104",
+    "file": "91104-penalties-and-citations.md",
+    "label": "Title 91104. Penalties and citations",
+    "name": "Penalties and citations",
+    "about": "General penalties, misdemeanor penalties, effective date, citations",
+    "first": 1791,
+    "last": 1794,
+    "sections": 4
+   },
+   {
+    "key": "91201",
+    "file": "91201.md",
+    "label": "Title 91201",
+    "name": "",
+    "about": "Enforcement responsibility, assignment of personnel, purpose, program objectives",
+    "first": 1796,
+    "last": 1799,
+    "sections": 4
+   },
+   {
+    "key": "91202",
+    "file": "91202-recreational-park-trailers.md",
+    "label": "Title 91202. Recreational park trailers",
+    "name": "Recreational park trailers",
+    "about": "Recreational park trailer standards, definitions, regulations, RV removal",
+    "first": 1801,
+    "last": 1804,
+    "sections": 4
+   },
+   {
+    "key": "91301",
+    "file": "91301-land-use-enforcement.md",
+    "label": "Title 91301. Land use enforcement",
+    "name": "Land use enforcement",
+    "about": "Enforcement purpose, definitions, when permits are not issued",
+    "first": 1806,
+    "last": 1808,
+    "sections": 3
+   },
+   {
+    "key": "91302",
+    "file": "91302-public-nuisance-abatement.md",
+    "label": "Title 91302. Public nuisance abatement",
+    "name": "Public nuisance abatement",
+    "about": "Nuisance definition, scope, public nuisance abatement, summary abatement",
+    "first": 1810,
+    "last": 1814,
+    "sections": 5
+   },
+   {
+    "key": "91303",
+    "file": "91303-permit-revocation.md",
+    "label": "Title 91303. Permit revocation",
+    "name": "Permit revocation",
+    "about": "Grounds, initiating action to modify, suspend or revoke permits, notice and hearing",
+    "first": 1816,
+    "last": 1818,
+    "sections": 3
+   },
+   {
+    "key": "91304",
+    "file": "91304-civil-remedies-and-penalties.md",
+    "label": "Title 91304. Civil remedies and penalties",
+    "name": "Civil remedies and penalties",
+    "about": "Injunctions, abatement, civil remedies and penalties for land use violations",
+    "first": 1820,
+    "last": 1821,
+    "sections": 2
+   },
+   {
+    "key": "91305",
+    "file": "91305-criminal-penalties.md",
+    "label": "Title 91305. Criminal penalties",
+    "name": "Criminal penalties",
+    "about": "Criminal violations of land use ordinances and permit conditions",
+    "first": 1823,
+    "last": 1823,
+    "sections": 1
+   },
+   {
+    "key": "91306",
+    "file": "91306-liability-and-damages.md",
+    "label": "Title 91306. Liability and damages",
+    "name": "Liability and damages",
+    "about": "Who is liable, treble damages, payment of abatement costs and penalties",
+    "first": 1825,
+    "last": 1827,
+    "sections": 3
+   },
+   {
+    "key": "91307",
+    "file": "91307-notices-of-noncompliance.md",
+    "label": "Title 91307. Notices of noncompliance",
+    "name": "Notices of noncompliance",
+    "about": "Recording notices of noncompliance with county recorder, notifying property owners",
+    "first": 1829,
+    "last": 1829,
+    "sections": 1
+   },
+   {
+    "key": "91308",
+    "file": "91308-remedies-and-penalties.md",
+    "label": "Title 91308. Remedies and penalties",
+    "name": "Remedies and penalties",
+    "about": "Cumulative remedies, penalties, duty to correct violations",
+    "first": 1831,
+    "last": 1831,
+    "sections": 1
+   },
+   {
+    "key": "91309",
+    "file": "91309-abatement-costs-and-appeals.md",
+    "label": "Title 91309. Abatement costs and appeals",
+    "name": "Abatement costs and appeals",
+    "about": "Abatement records, violation notices, cost summaries, appeals, hearing requests, cost review",
+    "first": 1833,
+    "last": 1840,
+    "sections": 8
+   },
+   {
+    "key": "91401",
+    "file": "91401-land-use-definitions.md",
+    "label": "Title 91401. Land use definitions",
+    "name": "Land use definitions",
+    "about": "Definitions of terms A, E and F, including abut",
+    "first": 1842,
+    "last": 1844,
+    "sections": 3
+   },
+   {
+    "key": "91501",
+    "file": "91501-geologic-hazard-zones.md",
+    "label": "Title 91501. Geologic hazard zones",
+    "name": "Geologic hazard zones",
+    "about": "Special studies zones, Alquist-Priolo Geologic Hazards Zone Act, definitions",
+    "first": 1846,
+    "last": 1847,
+    "sections": 2
+   },
+   {
+    "key": "91502",
+    "file": "91502-geologic-hazard-zones.md",
+    "label": "Title 91502. Geologic hazard zones",
+    "name": "Geologic hazard zones",
+    "about": "Residential dwelling standards in special studies zones, application requirements, approvals",
+    "first": 1849,
+    "last": 1851,
+    "sections": 3
+   },
+   {
+    "key": "91601",
+    "file": "91601-flood-damage-prevention.md",
+    "label": "Title 91601. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood damage findings, purpose, flood loss reduction methods, definitions, general provisions",
+    "first": 1853,
+    "last": 1858,
+    "sections": 6
+   },
+   {
+    "key": "91603",
+    "file": "91603-flood-damage-prevention.md",
+    "label": "Title 91603. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood protection disclaimer of liability, severability",
+    "first": 1859,
+    "last": 1860,
+    "sections": 2
+   },
+   {
+    "key": "91604",
+    "file": "91604-flood-damage-prevention.md",
+    "label": "Title 91604. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain development permits, floodplain administrator designation and duties",
+    "first": 1862,
+    "last": 1864,
+    "sections": 3
+   },
+   {
+    "key": "91605",
+    "file": "91605-flood-damage-prevention.md",
+    "label": "Title 91605. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood construction standards, anchoring, materials, utilities, floodways, manufactured homes",
+    "first": 1866,
+    "last": 1875,
+    "sections": 10
+   },
+   {
+    "key": "91606",
+    "file": "91606-flood-damage-prevention.md",
+    "label": "Title 91606. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Appeals board hearings, conditions for flood variances",
+    "first": 1877,
+    "last": 1880,
+    "sections": 3
+   },
+   {
+    "key": "91701",
+    "file": "91701.md",
+    "label": "Title 91701",
+    "name": "",
+    "about": "General standards, new project application requirements, new project standards",
+    "first": 1881,
+    "last": 1883,
+    "sections": 3
+   },
+   {
+    "key": "91702",
+    "file": "91702-geothermal-project-standards.md",
+    "label": "Title 91702. Geothermal project standards",
+    "name": "Geothermal project standards",
+    "about": "Geothermal drilling standards, site size limits, test facilities and ponds",
+    "first": 1885,
+    "last": 1886,
+    "sections": 2
+   },
+   {
+    "key": "91801",
+    "file": "91801-weed-abatement.md",
+    "label": "Title 91801. Weed abatement",
+    "name": "Weed abatement",
+    "about": "Weed definition, owner duties, notices to abate, appeals, abatement costs, collection",
+    "first": 1888,
+    "last": 1896,
+    "sections": 9
+   },
+   {
+    "key": "91902",
+    "file": "91902-street-name-appeals.md",
+    "label": "Title 91902. Street name appeals",
+    "name": "Street name appeals",
+    "about": "Appeals of planning commission street name decisions by adjacent property owners",
+    "first": 1898,
+    "last": 1898,
+    "sections": 1
+   },
+   {
+    "key": "92001",
+    "file": "92001.md",
+    "label": "Title 92001",
+    "name": "",
+    "about": "Purpose, definitions, incorporation by reference, scope, vested rights, fee schedule",
+    "first": 1900,
+    "last": 1906,
+    "sections": 7
+   },
+   {
+    "key": "92002",
+    "file": "92002.md",
+    "label": "Title 92002",
+    "name": "",
+    "about": "Process, annual report requirements, inspections, violations and penalties",
+    "first": 1908,
+    "last": 1911,
+    "sections": 4
+   },
+   {
+    "key": "92101",
+    "file": "92101-groundwater-protection.md",
+    "label": "Title 92101. Groundwater protection",
+    "name": "Groundwater protection",
+    "about": "Groundwater preservation purpose, definitions, county water resource management",
+    "first": 1913,
+    "last": 1914,
+    "sections": 2
+   },
+   {
+    "key": "92102",
+    "file": "92102-groundwater-permits.md",
+    "label": "Title 92102. Groundwater permits",
+    "name": "Groundwater permits",
+    "about": "Permits required, application procedures, suspension and revocation",
+    "first": 1916,
+    "last": 1918,
+    "sections": 3
+   },
+   {
+    "key": "92103",
+    "file": "92103-well-registration-and-standards.md",
+    "label": "Title 92103. Well registration and standards",
+    "name": "Well registration and standards",
+    "about": "Well registration, completion reports, well standards, variances, appeals, inspections",
+    "first": 1920,
+    "last": 1926,
+    "sections": 7
+   },
+   {
+    "key": "92104",
+    "file": "92104-groundwater-enforcement.md",
+    "label": "Title 92104. Groundwater enforcement",
+    "name": "Groundwater enforcement",
+    "about": "Groundwater enforcement, double permit fees for work started without permits",
+    "first": 1928,
+    "last": 1929,
+    "sections": 2
+   },
+   {
+    "key": "92201",
+    "file": "92201-groundwater-management.md",
+    "label": "Title 92201. Groundwater management",
+    "name": "Groundwater management",
+    "about": "Groundwater commission, enforcement, permit procedures, well interference disputes",
+    "first": 1930,
+    "last": 1935,
+    "sections": 6
+   },
+   {
+    "key": "92202",
+    "file": "92202-groundwater-extraction-permits.md",
+    "label": "Title 92202. Groundwater extraction permits",
+    "name": "Groundwater extraction permits",
+    "about": "Extraction facility permits, extraction statements, facility closure notices, well interference",
+    "first": 1937,
+    "last": 1943,
+    "sections": 7
+   },
+   {
+    "key": "92203",
+    "file": "92203-water-export-permits.md",
+    "label": "Title 92203. Water export permits",
+    "name": "Water export permits",
+    "about": "Exportation facility registration, export permits, existing facility deadlines",
+    "first": 1945,
+    "last": 1946,
+    "sections": 2
+   },
+   {
+    "key": "92204",
+    "file": "92204-water-export-limits.md",
+    "label": "Title 92204. Water export limits",
+    "name": "Water export limits",
+    "about": "Water export priorities, overdraft suspensions, supply allocations, operator shares, hearings",
+    "first": 1948,
+    "last": 1954,
+    "sections": 7
+   },
+   {
+    "key": "92205",
+    "file": "92205-groundwater-extraction-charges.md",
+    "label": "Title 92205. Groundwater extraction charges",
+    "name": "Groundwater extraction charges",
+    "about": "Extraction and exportation charges, charge determination, payment and collection",
+    "first": 1956,
+    "last": 1958,
+    "sections": 3
+   },
+   {
+    "key": "92206",
+    "file": "92206-artificial-groundwater-recharge.md",
+    "label": "Title 92206. Artificial groundwater recharge",
+    "name": "Artificial groundwater recharge",
+    "about": "Recharge facility establishment, operation permits, measuring devices, recharge statements",
+    "first": 1960,
+    "last": 1963,
+    "sections": 4
+   },
+   {
+    "key": "92207",
+    "file": "92207-groundwater-availability-review.md",
+    "label": "Title 92207. Groundwater availability review",
+    "name": "Groundwater availability review",
+    "about": "Required information, groundwater availability for projects, project approval or denial",
+    "first": 1965,
+    "last": 1967,
+    "sections": 3
+   },
+   {
+    "key": "92208",
+    "file": "92208-groundwater-civil-penalties.md",
+    "label": "Title 92208. Groundwater civil penalties",
+    "name": "Groundwater civil penalties",
+    "about": "Civil penalties up to $1,000 per day per violation, additional penalties",
+    "first": 1969,
+    "last": 1970,
+    "sections": 2
+   },
+   {
+    "key": "92209",
+    "file": "92209-groundwater-appeals-and-review.md",
+    "label": "Title 92209. Groundwater appeals and review",
+    "name": "Groundwater appeals and review",
+    "about": "Director revocations and denials, commission orders, appeals to board of supervisors",
+    "first": 1972,
+    "last": 1979,
+    "sections": 8
+   },
+   {
+    "key": "92301",
+    "file": "92301-development-agreements.md",
+    "label": "Title 92301. Development agreements",
+    "name": "Development agreements",
+    "about": "Development agreement authority, applicant qualifications, fees, forms, application review",
+    "first": 1981,
+    "last": 1988,
+    "sections": 8
+   },
+   {
+    "key": "92302",
+    "file": "92302-development-agreements.md",
+    "label": "Title 92302. Development agreements",
+    "name": "Development agreements",
+    "about": "Development agreement contents, public benefits, term, reserved rights, construction codes",
+    "first": 1990,
+    "last": 1994,
+    "sections": 5
+   },
+   {
+    "key": "92303",
+    "file": "92303-development-agreements.md",
+    "label": "Title 92303. Development agreements",
+    "name": "Development agreements",
+    "about": "Notice requirements, hearing rules, irregularities in proceedings",
+    "first": 1996,
+    "last": 2000,
+    "sections": 5
+   },
+   {
+    "key": "92304",
+    "file": "92304-development-agreements.md",
+    "label": "Title 92304. Development agreements",
+    "name": "Development agreements",
+    "about": "Planning commission recommendation, board decision, approval, nonresidential project recordation",
+    "first": 2002,
+    "last": 2005,
+    "sections": 4
+   },
+   {
+    "key": "92306",
+    "file": "92306-development-agreements.md",
+    "label": "Title 92306. Development agreements",
+    "name": "Development agreements",
+    "about": "Amending or canceling agreements by mutual consent, procedure",
+    "first": 2007,
+    "last": 2008,
+    "sections": 2
+   },
+   {
+    "key": "92307",
+    "file": "92307-development-agreements.md",
+    "label": "Title 92307. Development agreements",
+    "name": "Development agreements",
+    "about": "Annual review of agreement compliance, special reviews, procedure",
+    "first": 2010,
+    "last": 2012,
+    "sections": 3
+   },
+   {
+    "key": "92308",
+    "file": "92308-development-agreements.md",
+    "label": "Title 92308. Development agreements",
+    "name": "Development agreements",
+    "about": "Modification or termination proceedings, hearings, enforcement, appeals",
+    "first": 2014,
+    "last": 2019,
+    "sections": 6
+   },
+   {
+    "key": "92310",
+    "file": "92310-solar-and-battery-project-approvals.md",
+    "label": "Title 92310. Solar and battery project approvals",
+    "name": "Solar and battery project approvals",
+    "about": "Titan and Seville solar agreements, Westside battery storage approval, limitations periods",
+    "first": 2020,
+    "last": 2025,
+    "sections": 6
+   },
+   {
+    "key": "92311",
+    "file": "92311-development-agreements.md",
+    "label": "Title 92311. Development agreements",
+    "name": "Development agreements",
+    "about": "Development agreement authority, applicant qualifications, fees, forms",
+    "first": 2027,
+    "last": 2032,
+    "sections": 6
+   },
+   {
+    "key": "92312",
+    "file": "92312-development-agreements.md",
+    "label": "Title 92312. Development agreements",
+    "name": "Development agreements",
+    "about": "Development agreement contents, public benefits, term, reserved rights, construction codes",
+    "first": 2034,
+    "last": 2038,
+    "sections": 5
+   },
+   {
+    "key": "92313",
+    "file": "92313-development-agreements.md",
+    "label": "Title 92313. Development agreements",
+    "name": "Development agreements",
+    "about": "Notice form, timing, existing-law declaration, hearing rules, irregularities",
+    "first": 2040,
+    "last": 2046,
+    "sections": 7
+   },
+   {
+    "key": "92314",
+    "file": "92314-development-agreements.md",
+    "label": "Title 92314. Development agreements",
+    "name": "Development agreements",
+    "about": "Planning commission recommendation, board decision, approval, residential recordation",
+    "first": 2048,
+    "last": 2051,
+    "sections": 4
+   },
+   {
+    "key": "92316",
+    "file": "92316-development-agreements.md",
+    "label": "Title 92316. Development agreements",
+    "name": "Development agreements",
+    "about": "Amending or canceling agreements by mutual consent, procedure",
+    "first": 2053,
+    "last": 2054,
+    "sections": 2
+   },
+   {
+    "key": "92317",
+    "file": "92317-development-agreements.md",
+    "label": "Title 92317. Development agreements",
+    "name": "Development agreements",
+    "about": "Annual compliance review, special reviews, procedure",
+    "first": 2056,
+    "last": 2058,
+    "sections": 3
+   },
+   {
+    "key": "92318",
+    "file": "92318-development-agreements.md",
+    "label": "Title 92318. Development agreements",
+    "name": "Development agreements",
+    "about": "Modification or termination proceedings and hearings",
+    "first": 2060,
+    "last": 2062,
+    "sections": 3
+   },
+   {
+    "key": "92320",
+    "file": "92320-specific-plan-project-approvals.md",
+    "label": "Title 92320. Specific plan project approvals",
+    "name": "Specific plan project approvals",
+    "about": "McCabe Ranch subdivision and 101 Ranch specific plan findings, approval, limitations",
+    "first": 2064,
+    "last": 2071,
+    "sections": 8
+   },
+   {
+    "key": "92321",
+    "file": "92321-development-agreements.md",
+    "label": "Title 92321. Development agreements",
+    "name": "Development agreements",
+    "about": "Development agreement authority, fees, Rancho Los Lagos specific plan findings, approval",
+    "first": 2073,
+    "last": 2083,
+    "sections": 11
+   },
+   {
+    "key": "92322",
+    "file": "92322-development-agreements.md",
+    "label": "Title 92322. Development agreements",
+    "name": "Development agreements",
+    "about": "Development agreement contents, public benefits, term, reserved rights, construction codes",
+    "first": 2085,
+    "last": 2089,
+    "sections": 5
+   },
+   {
+    "key": "92323",
+    "file": "92323-development-agreements.md",
+    "label": "Title 92323. Development agreements",
+    "name": "Development agreements",
+    "about": "Notice rules, hearing rules, mixed-use project review standards, findings, decision",
+    "first": 2091,
+    "last": 2095,
+    "sections": 5
+   },
+   {
+    "key": "92324",
+    "file": "92324-development-agreements.md",
+    "label": "Title 92324. Development agreements",
+    "name": "Development agreements",
+    "about": "Planning commission recommendation, board decision, approval, mixed-use recordation",
+    "first": 2096,
+    "last": 2099,
+    "sections": 4
+   },
+   {
+    "key": "92326",
+    "file": "92326-development-agreements.md",
+    "label": "Title 92326. Development agreements",
+    "name": "Development agreements",
+    "about": "Amending or canceling agreements by mutual consent, procedure",
+    "first": 2101,
+    "last": 2102,
+    "sections": 2
+   },
+   {
+    "key": "92327",
+    "file": "92327-development-agreements.md",
+    "label": "Title 92327. Development agreements",
+    "name": "Development agreements",
+    "about": "Annual review of agreement compliance, special reviews, procedure",
+    "first": 2104,
+    "last": 2106,
+    "sections": 3
+   },
+   {
+    "key": "92328",
+    "file": "92328-development-agreements.md",
+    "label": "Title 92328. Development agreements",
+    "name": "Development agreements",
+    "about": "Modification or termination proceedings, hearings, enforcement, appeals",
+    "first": 2108,
+    "last": 2112,
+    "sections": 5
+   },
+   {
+    "key": "92329",
+    "file": "92329-development-agreements.md",
+    "label": "Title 92329. Development agreements",
+    "name": "Development agreements",
+    "about": "Modification or suspension of agreements to comply with state or federal law",
+    "first": 2113,
+    "last": 2114,
+    "sections": 2
+   },
+   {
+    "key": "92401",
+    "file": "92401-telecommunication-facilities.md",
+    "label": "Title 92401. Telecommunication facilities",
+    "name": "Telecommunication facilities",
+    "about": "Definitions, exemptions, permits, radio-frequency exposure review, towers, life of approval",
+    "first": 2116,
+    "last": 2131,
+    "sections": 16
+   },
+   {
+    "key": "92404",
+    "file": "92404-telecommunication-facilities.md",
+    "label": "Title 92404. Telecommunication facilities",
+    "name": "Telecommunication facilities",
+    "about": "Permitting, alternatives and visual analysis, radio-frequency review, modifications",
+    "first": 2133,
+    "last": 2140,
+    "sections": 8
+   },
+   {
+    "key": "92412",
+    "file": "92412-telecommunication-facilities.md",
+    "label": "Title 92412. Telecommunication facilities",
+    "name": "Telecommunication facilities",
+    "about": "Permit terms, co-located facilities, life of approvals",
+    "first": 2142,
+    "last": 2142,
+    "sections": 1
+   },
+   {
+    "key": "92413",
+    "file": "92413-telecommunication-facilities.md",
+    "label": "Title 92413. Telecommunication facilities",
+    "name": "Telecommunication facilities",
+    "about": "Nonconforming telecom facilities, expansions, replacements, time extensions, zoning maps",
+    "first": 2144,
+    "last": 2153,
+    "sections": 9
+   },
+   {
+    "key": "92505",
+    "file": "92505-zoning-maps-by-area.md",
+    "label": "Title 92505. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 5 for the Imperial area, and its amendment",
+    "first": 2155,
+    "last": 2156,
+    "sections": 2
+   },
+   {
+    "key": "92506",
+    "file": "92506-zoning-maps-by-area.md",
+    "label": "Title 92506. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 6 for the Calipatria area, and its amendment",
+    "first": 2158,
+    "last": 2163,
+    "sections": 5
+   },
+   {
+    "key": "92509",
+    "file": "92509-zoning-maps-by-area.md",
+    "label": "Title 92509. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Maps No. 9 and 9A for Seeley area and townsite, and amendment",
+    "first": 2165,
+    "last": 2168,
+    "sections": 4
+   },
+   {
+    "key": "92510",
+    "file": "92510-zoning-maps-by-area.md",
+    "label": "Title 92510. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 10 for the Eucalyptus area, and its amendment",
+    "first": 2170,
+    "last": 2171,
+    "sections": 2
+   },
+   {
+    "key": "92511",
+    "file": "92511-zoning-maps-by-area.md",
+    "label": "Title 92511. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Maps No. 11 and 11A for Niland area and townsite",
+    "first": 2173,
+    "last": 2174,
+    "sections": 2
+   },
+   {
+    "key": "92512",
+    "file": "92512-zoning-maps-by-area.md",
+    "label": "Title 92512. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Maps No. 12 for Heber area and No. 13 for melon area",
+    "first": 2177,
+    "last": 2180,
+    "sections": 4
+   },
+   {
+    "key": "92514",
+    "file": "92514-zoning-maps-by-area.md",
+    "label": "Title 92514. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 14 for Keystone area, and its amendment",
+    "first": 2182,
+    "last": 2185,
+    "sections": 4
+   },
+   {
+    "key": "92515",
+    "file": "92515-zoning-maps-by-area.md",
+    "label": "Title 92515. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Maps No. 15 for Meloland area and No. 16 for rose school area",
+    "first": 2187,
+    "last": 2189,
+    "sections": 3
+   },
+   {
+    "key": "92517",
+    "file": "92517-zoning-maps-by-area.md",
+    "label": "Title 92517. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 17 for Heber Dunes area, and its amendment",
+    "first": 2191,
+    "last": 2197,
+    "sections": 7
+   },
+   {
+    "key": "92523",
+    "file": "92523-zoning-maps-by-area.md",
+    "label": "Title 92523. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 23 for Rockwood area, effective date",
+    "first": 2199,
+    "last": 2203,
+    "sections": 4
+   },
+   {
+    "key": "92527",
+    "file": "92527-zoning-maps-by-area.md",
+    "label": "Title 92527. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 27 for Mount Signal area, and its amendment",
+    "first": 2205,
+    "last": 2207,
+    "sections": 3
+   },
+   {
+    "key": "92529",
+    "file": "92529-zoning-maps-by-area.md",
+    "label": "Title 92529. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning maps 29 and 30 for the Sandia area",
+    "first": 2209,
+    "last": 2214,
+    "sections": 6
+   },
+   {
+    "key": "92534",
+    "file": "92534-zoning-maps-by-area.md",
+    "label": "Title 92534. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 34 for Mesquite School area, and its amendment",
+    "first": 2216,
+    "last": 2217,
+    "sections": 2
+   },
+   {
+    "key": "92535",
+    "file": "92535-zoning-maps-by-area.md",
+    "label": "Title 92535. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 35 for Alamorio area, and its amendment",
+    "first": 2219,
+    "last": 2225,
+    "sections": 7
+   },
+   {
+    "key": "92539",
+    "file": "92539-zoning-maps-by-area.md",
+    "label": "Title 92539. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Map No. 39 for McCabe area, and its amendment",
+    "first": 2227,
+    "last": 2229,
+    "sections": 3
+   },
+   {
+    "key": "92540",
+    "file": "92540-zoning-maps-by-area.md",
+    "label": "Title 92540. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Maps No. 40, 41 and 42 for Westside School, Turn and Estelle East areas",
+    "first": 2231,
+    "last": 2237,
+    "sections": 7
+   },
+   {
+    "key": "92545",
+    "file": "92545-zoning-maps-by-area.md",
+    "label": "Title 92545. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Maps No. 45, 46 and 49 for Imperial West, Lantana School and Wister areas",
+    "first": 2239,
+    "last": 2251,
+    "sections": 13
+   },
+   {
+    "key": "92557",
+    "file": "92557-zoning-maps-by-area.md",
+    "label": "Title 92557. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Maps No. 57 and 57A for Palo Verde area and townsite",
+    "first": 2253,
+    "last": 2255,
+    "sections": 3
+   },
+   {
+    "key": "92559",
+    "file": "92559-zoning-maps-by-area.md",
+    "label": "Title 92559. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Maps No. 59, 62 and 65 for Ocotillo, Desert Shores and Winterhaven",
+    "first": 2257,
+    "last": 2268,
+    "sections": 10
+   },
+   {
+    "key": "92569",
+    "file": "92569-zoning-maps-by-area.md",
+    "label": "Title 92569. Zoning maps by area",
+    "name": "Zoning maps by area",
+    "about": "Zoning Maps No. 69 for Vista Del Mar area and No. 70 for county area",
+    "first": 2270,
+    "last": 2272,
+    "sections": 3
+   },
+   {
+    "key": "92601",
+    "file": "92601.md",
+    "label": "Title 92601",
+    "name": "",
+    "about": "Short title, purpose, scope, definitions, administration, analysis, design tables, glossary",
+    "first": 2274,
+    "last": 2283,
+    "sections": 10
+   },
+   {
+    "key": "92701",
+    "file": "92701-abandoned-vehicles.md",
+    "label": "Title 92701. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Abandoned vehicle officer, abatement notices, vehicle disposal, cost recovery, infractions",
+    "first": 2284,
+    "last": 2295,
+    "sections": 12
+   },
+   {
+    "key": "92801",
+    "file": "92801-ground-cover-standards.md",
+    "label": "Title 92801. Ground cover standards",
+    "name": "Ground cover standards",
+    "about": "Purpose, definitions, standards, ground cover maintenance",
+    "first": 2297,
+    "last": 2300,
+    "sections": 4
+   },
+   {
+    "key": "92901",
+    "file": "92901-surface-mining-permits.md",
+    "label": "Title 92901. Surface mining permits",
+    "name": "Surface mining permits",
+    "about": "Wonderstone aggregate surface mining permit, director and commission authority, revocation, park use",
+    "first": 2302,
+    "last": 2311,
+    "sections": 10
+   },
+   {
+    "key": "93001",
+    "file": "93001-park-rules.md",
+    "label": "Title 93001. Park rules",
+    "name": "Park rules",
+    "about": "Restrooms, fires, smoking, alcohol, boats, swimming, vehicles, hours, sound equipment",
+    "first": 2312,
+    "last": 2330,
+    "sections": 19
+   },
+   {
+    "key": "93002",
+    "file": "93002-water-recreation-rules.md",
+    "label": "Title 93002. Water recreation rules",
+    "name": "Water recreation rules",
+    "about": "Waterskiing and swimming bans, exceptions, boating speed limits",
+    "first": 2332,
+    "last": 2335,
+    "sections": 4
+   },
+   {
+    "key": "93003",
+    "file": "93003.md",
+    "label": "Title 93003",
+    "name": "",
+    "about": "Prohibitions, exempt locations and vehicles, violation penalties, permit system, nuisance abatement",
+    "first": 2337,
+    "last": 2344,
+    "sections": 8
+   },
+   {
+    "key": "93004",
+    "file": "93004-sand-dunes-recreation-rules.md",
+    "label": "Title 93004. Sand dunes recreation rules",
+    "name": "Sand dunes recreation rules",
+    "about": "Sand dunes purpose, prohibitions, exceptions, posting, enforcement, penalties",
+    "first": 2346,
+    "last": 2351,
+    "sections": 6
+   },
+   {
+    "key": "93101",
+    "file": "93101-stormwater-pollution-control.md",
+    "label": "Title 93101. Stormwater pollution control",
+    "name": "Stormwater pollution control",
+    "about": "Clean water findings, definitions, stormwater pollution rules",
+    "first": 2353,
+    "last": 2354,
+    "sections": 2
+   },
+   {
+    "key": "93102",
+    "file": "93102-stormwater-pollution-control.md",
+    "label": "Title 93102. Stormwater pollution control",
+    "name": "Stormwater pollution control",
+    "about": "Prohibited discharges, conditional exemptions",
+    "first": 2356,
+    "last": 2357,
+    "sections": 2
+   },
+   {
+    "key": "93103",
+    "file": "93103-stormwater-pollution-control.md",
+    "label": "Title 93103. Stormwater pollution control",
+    "name": "Stormwater pollution control",
+    "about": "Best management practices, permit responsibilities, waste disposal",
+    "first": 2359,
+    "last": 2361,
+    "sections": 3
+   },
+   {
+    "key": "93104",
+    "file": "93104-stormwater-pollution-control.md",
+    "label": "Title 93104. Stormwater pollution control",
+    "name": "Stormwater pollution control",
+    "about": "State construction permit compliance, erosion and sediment control plans, stop work orders",
+    "first": 2363,
+    "last": 2365,
+    "sections": 3
+   },
+   {
+    "key": "93105",
+    "file": "93105-stormwater-pollution-control.md",
+    "label": "Title 93105. Stormwater pollution control",
+    "name": "Stormwater pollution control",
+    "about": "Post-construction controls, inspections, enforcement, severability",
+    "first": 2367,
+    "last": 2370,
+    "sections": 4
+   },
+   {
+    "key": "93201",
+    "file": "93201.md",
+    "label": "Title 93201",
+    "name": "",
+    "about": "Purpose, definitions, utility provider requirements, contractors, other jurisdiction permits",
+    "first": 2372,
+    "last": 2377,
+    "sections": 6
+   },
+   {
+    "key": "93202",
+    "file": "93202-expedited-permit-process.md",
+    "label": "Title 93202. Expedited permit process",
+    "name": "Expedited permit process",
+    "about": "Expedited eligibility, checklists, processing time, submittals, signatures, permit denial, inspections",
+    "first": 2379,
+    "last": 2387,
+    "sections": 9
+   },
+   {
+    "key": "93203",
+    "file": "93203-expedited-permit-process.md",
+    "label": "Title 93203. Expedited permit process",
+    "name": "Expedited permit process",
+    "about": "Expedited permit eligibility, checklists, required documents and fees",
+    "first": 2389,
+    "last": 2391,
+    "sections": 3
+   },
+   {
+    "key": "93204",
+    "file": "93204-expedited-permit-process.md",
+    "label": "Title 93204. Expedited permit process",
+    "name": "Expedited permit process",
+    "about": "Expedited permit fee limits, EV charging station fees, payment",
+    "first": 2393,
+    "last": 2397,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "00010-traffic-and-parking-rules.md",
+    "label": "Title 10. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Traffic control devices, speed limits, one-way streets, parking, vehicle removal, penalties",
+    "first": 2400,
+    "last": 2452,
+    "sections": 45
+   },
+   {
+    "key": "11",
+    "file": "00011-curfew-and-firearms-rules.md",
+    "label": "Title 11. Curfew and firearms rules",
+    "name": "Curfew and firearms rules",
+    "about": "General curfew, firearm discharge rules, fair housing policy, miscellaneous offenses",
+    "first": 2455,
+    "last": 2467,
+    "sections": 10
+   },
+   {
+    "key": "12",
+    "file": "00012-roads-and-encroachment-permits.md",
+    "label": "Title 12. Roads and encroachment permits",
+    "name": "Roads and encroachment permits",
+    "about": "Encroachment permits, street improvements, work requirements, fees, appeals, tree removal",
+    "first": 2470,
+    "last": 2545,
+    "sections": 61
+   },
+   {
+    "key": "13",
+    "file": "00013-public-water-systems.md",
+    "label": "Title 13. Public water systems",
+    "name": "Public water systems",
+    "about": "Public water systems, backflow prevention, benefit fees, special tax, appeals",
+    "first": 2548,
+    "last": 2593,
+    "sections": 38
+   },
+   {
+    "key": "14",
+    "file": "00014-cannabis-and-hemp-rules.md",
+    "label": "Title 14. Cannabis and hemp rules",
+    "name": "Cannabis and hemp rules",
+    "about": "Medical and recreational cannabis, commercial licenses, testing, industrial hemp rules",
+    "first": 2596,
+    "last": 2858,
+    "sections": 27
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required in unincorporated areas before you erect, alter, repair, move or demolish a building or structure, or install plumbing, gas or electrical work.",
+    "sections": [
+     1670
+    ],
+    "cites": [
+     {
+      "n": 1670,
+      "name": "§ 91002.06",
+      "file": "91002-building-code-administration.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "On R-1 lots, up to five small fowl, rabbits or birds for domestic or hobby use, kept enclosed and not free to leave the property. A-1 zones have separate poultry rules.",
+    "sections": [
+     1387,
+     1427
+    ],
+    "cites": [
+     {
+      "n": 1387,
+      "name": "§ 90502.13",
+      "file": "90502-r-1-residential-zone.md"
+     },
+     {
+      "n": 1427,
+      "name": "§ 90507.01",
+      "file": "90507-a-1-agricultural-zone.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Unincorporated dogs can't run loose unless confined or restrained. On your own or permitted property, dogs may roam within sight and under sound or gesture control.",
+    "sections": [
+     887,
+     888
+    ],
+    "cites": [
+     {
+      "n": 887,
+      "name": "§ 6.08.120",
+      "file": "00006-animal-control.md"
+     },
+     {
+      "n": 888,
+      "name": "§ 6.08.130",
+      "file": "00006-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In R zones, front-yard fences max 30 inches if solid, 48 if see-through; corner lots 30 inches near traffic sight lines. Fences over 84 inches need a permit.",
+    "sections": [
+     1328,
+     1327
+    ],
+    "cites": [
+     {
+      "n": 1328,
+      "name": "§ 90403.06",
+      "file": "90403.md"
+     },
+     {
+      "n": 1327,
+      "name": "§ 90403.05",
+      "file": "90403.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings in R-1 to R-4 zones can't sit in front of the main building. R-1 detached buildings max two stories or 25 feet.",
+    "sections": [
+     1368,
+     1382
+    ],
+    "cites": [
+     {
+      "n": 1368,
+      "name": "§ 90501.12",
+      "file": "90501-general-zoning-regulations.md"
+     },
+     {
+      "n": 1382,
+      "name": "§ 90502.06",
+      "file": "90502-r-1-residential-zone.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools can't be in front yards; set 5 feet from rear and 4 from side lot lines. Pool enclosures: at least 5 feet tall, self-closing gates.",
+    "sections": [
+     1371,
+     1705
+    ],
+    "cites": [
+     {
+      "n": 1371,
+      "name": "§ 90501.16",
+      "file": "90501-general-zoning-regulations.md"
+     },
+     {
+      "n": 1705,
+      "name": "§ 91003.01",
+      "file": "91003-california-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Disturbing noise in residential or public areas is banned. Sound devices audible 50 feet away from 10 p.m. to 7 a.m. are presumed a violation.",
+    "sections": [
+     1527
+    ],
+    "cites": [
+     {
+      "n": 1527,
+      "name": "§ 90703.02",
+      "file": "90703-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors can't loiter in public: midnight to sunrise June 15 to Sept 15; otherwise 10 p.m. Sun-Thu and midnight Fri-Sat. Accompanied minors are exempt.",
+    "sections": [
+     2456,
+     2457
+    ],
+    "cites": [
+     {
+      "n": 2456,
+      "name": "§ 11.04.020",
+      "file": "00011-curfew-and-firearms-rules.md"
+     },
+     {
+      "n": 2457,
+      "name": "§ 11.04.030",
+      "file": "00011-curfew-and-firearms-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned, wrecked or inoperable vehicles on any property may be abated and removed. On farm land or parcels with no dwelling, owners get 12 days after notice to claim.",
+    "sections": [
+     2287,
+     2291
+    ],
+    "cites": [
+     {
+      "n": 2287,
+      "name": "§ 92701.06",
+      "file": "92701-abandoned-vehicles.md"
+     },
+     {
+      "n": 2291,
+      "name": "§ 92701.13",
+      "file": "92701-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales need no permit if they last two consecutive days or less, occur up to twice a year, and stay on the property.",
+    "sections": [
+     1388,
+     1400
+    ],
+    "cites": [
+     {
+      "n": 1388,
+      "name": "§ 90502.14",
+      "file": "90502-r-1-residential-zone.md"
+     },
+     {
+      "n": 1400,
+      "name": "§ 90503.14",
+      "file": "90503-r-2-residential-zone.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a permit. Barber and beauty shops, car repair, gift shops, restaurants, kennels and cannabis manufacturing are among the prohibited uses.",
+    "sections": [
+     1335,
+     1332
+    ],
+    "cites": [
+     {
+      "n": 1335,
+      "name": "§ 90404.05",
+      "file": "90404-home-businesses.md"
+     },
+     {
+      "n": 1332,
+      "name": "§ 90404.02",
+      "file": "90404-home-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in county parks unless a director's permit covers a display. Commercial storage in A-2 zones needs a conditional use permit.",
+    "sections": [
+     2317,
+     1372
+    ],
+    "cites": [
+     {
+      "n": 2317,
+      "name": "§ 93001.15",
+      "file": "93001-park-rules.md"
+     },
+     {
+      "n": 1372,
+      "name": "§ 90501.17",
+      "file": "90501-general-zoning-regulations.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "One bite or attack can make a dog potentially dangerous. A declared potentially dangerous dog with two harmful incidents within 36 months can be impounded or abated.",
+    "sections": [
+     908,
+     910
+    ],
+    "cites": [
+     {
+      "n": 908,
+      "name": "§ 6.16.020",
+      "file": "00006-animal-control.md"
+     },
+     {
+      "n": 910,
+      "name": "§ 6.16.040",
+      "file": "00006-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Infraction fines: $100 first offense, $200 second within a year, $500 each later one within a year. Misdemeanors: up to $1,000 and/or six months jail.",
+    "sections": [
+     142
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "§ 1.16.010",
+      "file": "00001-code-adoption-and-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official investigates dangerous or unsafe buildings and orders the owner to stop their use. Unsafe electrical systems are public nuisances to be repaired or removed.",
+    "sections": [
+     1669,
+     1713
+    ],
+    "cites": [
+     {
+      "n": 1669,
+      "name": "§ 91002.05",
+      "file": "91002-building-code-administration.md"
+     },
+     {
+      "n": 1713,
+      "name": "§ 91005.07",
+      "file": "91005-california-electrical-code.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "Zoning: the 2021 International Zoning Code is adopted by reference, so district rules and setbacks beyond these sections are not here (§ 91009.00).",
+   "Building construction: the 2022 California Building Code is adopted by reference (§ 91003.00).",
+   "Residential construction: the 2022 California Residential Code is adopted by reference (§ 91006.00).",
+   "Dangerous buildings: the 1997 Uniform Code for the Abatement of Dangerous Buildings is adopted by reference (§ 91008.00)."
+  ],
+  "topics": {
+   "pets-and-animals": 69,
+   "yards-and-weeds": 40,
+   "fences": 8,
+   "noise": 10,
+   "trash-and-burning": 38,
+   "parking-and-vehicles": 65,
+   "traffic": 29,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 165,
+   "zoning": 638,
+   "housing-and-rentals": 59,
+   "nuisances": 53,
+   "home-business": 12,
+   "business-licenses": 79,
+   "alcohol-and-tobacco": 35,
+   "fire-and-fireworks": 20,
+   "signs": 26,
+   "utilities": 157,
+   "taxes-and-fees": 319,
+   "parks-and-public-property": 59,
+   "public-offenses": 83,
+   "health": 167,
+   "emergencies": 62,
+   "enforcement": 268,
+   "government": 433
+  }
+ }
+}

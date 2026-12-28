@@ -1,0 +1,642 @@
+{
+ "us-ca-tehama-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1561,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the code, county charter, county officers, auditor, groundwater conservation",
+    "first": 22,
+    "last": 47,
+    "sections": 11
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Interpretation, general penalty, definitions, working dog license, reserved sections",
+    "first": 54,
+    "last": 173,
+    "sections": 84
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-county-offices-1.md",
+    "label": "Title 2. Boards and county offices (part 1 of 2)",
+    "name": "Boards and county offices",
+    "about": "Meeting times, districts, office creation, qualifications, bonds, appointments, deposit of funds",
+    "part": 1,
+    "parts": 2,
+    "first": 177,
+    "last": 267,
+    "sections": 59
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-county-offices-2.md",
+    "label": "Title 2. Boards and county offices (part 2 of 2)",
+    "name": "Boards and county offices",
+    "about": "Bylaws, board membership, meetings, library hours, travel expenses, commercial use, fees",
+    "part": 2,
+    "parts": 2,
+    "first": 272,
+    "last": 329,
+    "sections": 45
+   },
+   {
+    "key": "3",
+    "file": "03-county-employees-and-pay.md",
+    "label": "Title 3. County employees and pay",
+    "name": "County employees and pay",
+    "about": "Authorized positions, eligibility lists, salaries, sick and vacation leave, extra help",
+    "first": 340,
+    "last": 383,
+    "sections": 32
+   },
+   {
+    "key": "4",
+    "file": "04-sales-tax-rentals-and-purchasing.md",
+    "label": "Title 4. Sales tax, rentals and purchasing",
+    "name": "Sales tax, rentals and purchasing",
+    "about": "Use taxes, rental permits, hosting platforms, purchasing approvals, auctions, unclaimed property",
+    "first": 387,
+    "last": 499,
+    "sections": 94
+   },
+   {
+    "key": "6",
+    "file": "06-permits-franchises-and-pest-control-1.md",
+    "label": "Title 6. Permits, franchises and pest control (part 1 of 3)",
+    "name": "Permits, franchises and pest control",
+    "about": "Peddler permits, franchise grants, acceptance, transfers, franchise fees",
+    "part": 1,
+    "parts": 3,
+    "first": 503,
+    "last": 532,
+    "sections": 22
+   },
+   {
+    "key": "6",
+    "file": "06-permits-franchises-and-pest-control-2.md",
+    "label": "Title 6. Permits, franchises and pest control (part 2 of 3)",
+    "name": "Permits, franchises and pest control",
+    "about": "Franchise standards, maintenance, rates, weighing device fees, inspections, revocation",
+    "part": 2,
+    "parts": 3,
+    "first": 533,
+    "last": 595,
+    "sections": 50
+   },
+   {
+    "key": "6",
+    "file": "06-permits-franchises-and-pest-control-3.md",
+    "label": "Title 6. Permits, franchises and pest control (part 3 of 3)",
+    "name": "Permits, franchises and pest control",
+    "about": "Olive fruit fly, walnut buying, proof of ownership, industrial hemp permits, enforcement",
+    "part": 3,
+    "parts": 3,
+    "first": 597,
+    "last": 633,
+    "sections": 33
+   },
+   {
+    "key": "7",
+    "file": "07-animal-control-1.md",
+    "label": "Title 7. Animal control (part 1 of 2)",
+    "name": "Animal control",
+    "about": "Animal care rules, identification, nuisances, dog licenses, vaccination, civil penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 637,
+    "last": 720,
+    "sections": 75
+   },
+   {
+    "key": "7",
+    "file": "07-animal-control-2.md",
+    "label": "Title 7. Animal control (part 2 of 2)",
+    "name": "Animal control",
+    "about": "Dogs at large, vicious dogs, impoundment, fees, summary seizure, livestock injury penalty",
+    "part": 2,
+    "parts": 2,
+    "first": 724,
+    "last": 776,
+    "sections": 42
+   },
+   {
+    "key": "9",
+    "file": "09-health-and-safety-1.md",
+    "label": "Title 9. Health and safety (part 1 of 5)",
+    "name": "Health and safety",
+    "about": "Abandoned vehicles, garbage disposal, firebreaks, litter, nuisance notices, civil enforcement",
+    "part": 1,
+    "parts": 5,
+    "first": 783,
+    "last": 875,
+    "sections": 77
+   },
+   {
+    "key": "9",
+    "file": "09-health-and-safety-2.md",
+    "label": "Title 9. Health and safety (part 2 of 5)",
+    "name": "Health and safety",
+    "about": "Butane sales tracking, administrative penalties, road and address standards, assessments",
+    "part": 2,
+    "parts": 5,
+    "first": 876,
+    "last": 1002,
+    "sections": 108
+   },
+   {
+    "key": "9",
+    "file": "09-health-and-safety-3.md",
+    "label": "Title 9. Health and safety (part 3 of 5)",
+    "name": "Health and safety",
+    "about": "Septic and sewer connections, medicine stewardship plans, sharps disposal, plan fees",
+    "part": 3,
+    "parts": 5,
+    "first": 1003,
+    "last": 1063,
+    "sections": 47
+   },
+   {
+    "key": "9",
+    "file": "09-health-and-safety-4.md",
+    "label": "Title 9. Health and safety (part 4 of 5)",
+    "name": "Health and safety",
+    "about": "Groundwater extraction permits, well location and construction, disinfection, appeals, violations",
+    "part": 4,
+    "parts": 5,
+    "first": 1066,
+    "last": 1118,
+    "sections": 48
+   },
+   {
+    "key": "9",
+    "file": "09-health-and-safety-5.md",
+    "label": "Title 9. Health and safety (part 5 of 5)",
+    "name": "Health and safety",
+    "about": "Grading permits, cuts and setbacks, inspections, recycling for generators, haulers, edible food",
+    "part": 5,
+    "parts": 5,
+    "first": 1124,
+    "last": 1184,
+    "sections": 57
+   },
+   {
+    "key": "10",
+    "file": "10-code-enforcement.md",
+    "label": "Title 10. Code enforcement",
+    "name": "Code enforcement",
+    "about": "Unlawful acts, money judgments, citations, liens, stop orders, payment plans",
+    "first": 1187,
+    "last": 1248,
+    "sections": 54
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-signs-and-markings.md",
+    "label": "Title 11. Traffic signs and markings",
+    "name": "Traffic signs and markings",
+    "about": "Traffic signs on named county roads, bicycle restrictions, cattle guards, fences",
+    "first": 1251,
+    "last": 1382,
+    "sections": 76
+   },
+   {
+    "key": "13",
+    "file": "13.md",
+    "label": "Title 13",
+    "name": "",
+    "about": "Definitions, licenses, permits, insurance, appeals, public hearings, parks, interim management plans",
+    "first": 1386,
+    "last": 1453,
+    "sections": 56
+   },
+   {
+    "key": "15",
+    "file": "15-building-code-1.md",
+    "label": "Title 15. Building code (part 1 of 2)",
+    "name": "Building code",
+    "about": "Unsafe buildings, permits, certificates of occupancy, code amendments, expense assessments against parcels",
+    "part": 1,
+    "parts": 2,
+    "first": 1458,
+    "last": 1509,
+    "sections": 44
+   },
+   {
+    "key": "15",
+    "file": "15-building-code-2.md",
+    "label": "Title 15. Building code (part 2 of 2)",
+    "name": "Building code",
+    "about": "Pool safety, automatic fire sprinklers, construction sites, manufactured homes, flood standards, variances",
+    "part": 2,
+    "parts": 2,
+    "first": 1510,
+    "last": 1621,
+    "sections": 85
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions.md",
+    "label": "Title 16. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Land division rules, parcel maps, private roads, lien certificates, certificates of compliance",
+    "first": 1624,
+    "last": 1706,
+    "sections": 67
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-1.md",
+    "label": "Title 17. Zoning (part 1 of 4)",
+    "name": "Zoning",
+    "about": "Zoning districts, accessory dwellings, farmworker housing, height, Williamson Act lands",
+    "part": 1,
+    "parts": 4,
+    "first": 1710,
+    "last": 1783,
+    "sections": 60
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-2.md",
+    "label": "Title 17. Zoning (part 2 of 4)",
+    "name": "Zoning",
+    "about": "Lot and yard rules, building distances, height and coverage, use permits, agricultural district rules",
+    "part": 2,
+    "parts": 4,
+    "first": 1786,
+    "last": 1942,
+    "sections": 115
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-3.md",
+    "label": "Title 17. Zoning (part 3 of 4)",
+    "name": "Zoning",
+    "about": "Use permits, noise, barking dogs, schools and religious facilities, enforcement, specific plans",
+    "part": 3,
+    "parts": 4,
+    "first": 1947,
+    "last": 2021,
+    "sections": 59
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-4.md",
+    "label": "Title 17. Zoning (part 4 of 4)",
+    "name": "Zoning",
+    "about": "Operation and location standards, noise, setbacks, temporary occupancy, livestock, event venues, revocation",
+    "part": 4,
+    "parts": 4,
+    "first": 2026,
+    "last": 2368,
+    "sections": 61
+   }
+  ],
+  "answers": [
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a home on residential property for 30 days or less needs a short-term rental permit from the county Tax Collector, valid until June 30 and not transferable.",
+    "sections": [
+     443
+    ],
+    "cites": [
+     {
+      "n": 443,
+      "name": "§ 4.13.030",
+      "file": "04-sales-tax-rentals-and-purchasing.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In R districts, side and rear yard fences may not exceed six feet, and fences and hedges in the front yard setback may not exceed three feet.",
+    "sections": [
+     1733
+    ],
+    "cites": [
+     {
+      "n": 1733,
+      "name": "§ 17.08.030",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that disturbs a neighborhood is unlawful. Quiet hours: 10 p.m. to 7 a.m. weekdays and 10:30 p.m. to 8 a.m. weekends. Parks and emergency work are exempt.",
+    "sections": [
+     1989,
+     1990
+    ],
+    "cites": [
+     {
+      "n": 1989,
+      "name": "§ 17.77.030",
+      "file": "17-zoning-3.md"
+     },
+     {
+      "n": 1990,
+      "name": "§ 17.77.040",
+      "file": "17-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run loose off their owner's property. A dog on a substantial leash under its owner's control is not running at large. Potentially dangerous dogs must be licensed.",
+    "sections": [
+     725,
+     743
+    ],
+    "cites": [
+     {
+      "n": 725,
+      "name": "§ 7.25.050",
+      "file": "07-animal-control-2.md"
+     },
+     {
+      "n": 743,
+      "name": "§ 7.30.060",
+      "file": "07-animal-control-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached garages and accessory buildings must sit 8 feet or more from the house. Sheds up to one hundred twenty square feet, outside setbacks and 6 feet from the house, need no permit.",
+    "sections": [
+     1732,
+     1472
+    ],
+    "cites": [
+     {
+      "n": 1732,
+      "name": "§ 17.08.020",
+      "file": "17-zoning-1.md"
+     },
+     {
+      "n": 1472,
+      "name": "§ 15.02.310",
+      "file": "15-building-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required to build, enlarge or repair a structure unless exempt; exemptions, with conditions, include sheds up to one hundred twenty square feet and fences up to six feet.",
+    "sections": [
+     1472
+    ],
+    "cites": [
+     {
+      "n": 1472,
+      "name": "§ 15.02.310",
+      "file": "15-building-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A new pool, or remodel, at a private single-family home needs at least two of seven drowning-prevention features, one being an enclosure or safety cover.",
+    "sections": [
+     1532,
+     1533
+    ],
+    "cites": [
+     {
+      "n": 1532,
+      "name": "§ 15.24.40",
+      "file": "15-building-code-2.md"
+     },
+     {
+      "n": 1533,
+      "name": "§ 15.24.050",
+      "file": "15-building-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Residential debris burning is banned June 1 to fire season's end, or July 1 in four named communities. In May, an LE-62A burn permit is required.",
+    "sections": [
+     921,
+     919
+    ],
+    "cites": [
+     {
+      "n": 921,
+      "name": "§ 9.12.070",
+      "file": "09-health-and-safety-2.md"
+     },
+     {
+      "n": 919,
+      "name": "§ 9.12.050",
+      "file": "09-health-and-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Stored RVs and travel trailers on a lot with a home must be disconnected from utilities, road-ready, and set back 20 feet in front and 5 feet on sides and rear.",
+    "sections": [
+     2075
+    ],
+    "cites": [
+     {
+      "n": 2075,
+      "name": "§ 17.86.110",
+      "file": "17-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned, wrecked or inoperative vehicles on a property are a public nuisance, except registered, non-abandoned vehicles in active restoration.",
+    "sections": [
+     1217
+    ],
+    "cites": [
+     {
+      "n": 1217,
+      "name": "§ 10.16.020",
+      "file": "10-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In AG-1 agricultural zones, home occupations are permitted, except where Section 17.10.080 applies.",
+    "sections": [
+     1748
+    ],
+    "cites": [
+     {
+      "n": 1748,
+      "name": "§ 17.10.020",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "A peddler or itinerant vendor selling goods door to door needs a county license, paid in advance to the sheriff. Charitable, nonprofit and religious groups are exempt.",
+    "sections": [
+     516
+    ],
+    "cites": [
+     {
+      "n": 516,
+      "name": "Peddlers and solicitors",
+      "file": "06-permits-franchises-and-pest-control-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not loiter in public from 11 p.m. to 5 a.m., or from midnight on Friday and Saturday nights, unless with a parent, guardian or adult.",
+    "sections": [
+     1192
+    ],
+    "cites": [
+     {
+      "n": 1192,
+      "name": "§ 10.08.010",
+      "file": "10-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Unprovoked biting with less than severe injury, or twice needing defensive action within 36 months, makes a dog potentially dangerous. Once designated, it must be kept indoors or in a secure enclosure.",
+    "sections": [
+     642,
+     743
+    ],
+    "cites": [
+     {
+      "n": 642,
+      "name": "§ 7.04.050",
+      "file": "07-animal-control-1.md"
+     },
+     {
+      "n": 743,
+      "name": "§ 7.30.060",
+      "file": "07-animal-control-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and refuse may not be dumped on public rights-of-way or premises except at an approved disposal area. Refuse hauled over county roads must be tied and covered.",
+    "sections": [
+     810
+    ],
+    "cites": [
+     {
+      "n": 810,
+      "name": "§ 9.04.020",
+      "file": "09-health-and-safety-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of Titles 9, 15 and 17 are infractions: one hundred dollars for a first conviction, five hundred for a second, one thousand for a third within twelve months. Each day is a separate offense.",
+    "sections": [
+     1206
+    ],
+    "cites": [
+     {
+      "n": 1206,
+      "name": "§ 10.14.060",
+      "file": "10-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings that are structurally inadequate, a fire hazard, dangerous, or unsafe through neglect or abandonment are public nuisances, to be repaired, demolished or removed.",
+    "sections": [
+     1469
+    ],
+    "cites": [
+     {
+      "n": 1469,
+      "name": "§ 15.02.230",
+      "file": "15-building-code-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Uniform Code for the Abatement of Dangerous Buildings, 1997 edition, the procedure for unsafe buildings (§ 15.12.030).",
+   "The California Residential Code, 2022 edition, the building code for homes and pools (§ 15.06.030).",
+   "The Uniform Housing Code, 1997 edition, housing standards for dwellings (§ 15.08.030)."
+  ],
+  "topics": {
+   "pets-and-animals": 117,
+   "yards-and-weeds": 3,
+   "fences": 1,
+   "noise": 25,
+   "trash-and-burning": 39,
+   "parking-and-vehicles": 36,
+   "traffic": 67,
+   "streets-and-sidewalks": 49,
+   "building-and-permits": 146,
+   "zoning": 354,
+   "housing-and-rentals": 64,
+   "nuisances": 100,
+   "business-licenses": 81,
+   "alcohol-and-tobacco": 28,
+   "fire-and-fireworks": 63,
+   "signs": 17,
+   "utilities": 129,
+   "taxes-and-fees": 175,
+   "parks-and-public-property": 35,
+   "public-offenses": 67,
+   "health": 108,
+   "emergencies": 42,
+   "enforcement": 225,
+   "government": 338
+  }
+ }
+}

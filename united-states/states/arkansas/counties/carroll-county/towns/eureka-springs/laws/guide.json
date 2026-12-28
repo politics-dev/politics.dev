@@ -1,0 +1,681 @@
+{
+ "us-ar-eureka-springs/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1084,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adopting the city's new municipal code",
+    "first": 10,
+    "last": 10,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "How code is cited, rules of construction, severability, amendments, general penalty",
+    "first": 24,
+    "last": 55,
+    "sections": 18
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-1.md",
+    "label": "Title 2. City government (part 1 of 2)",
+    "name": "City government",
+    "about": "First-class city operation, officers, volunteer firefighters, budget, advertising and promotion tax",
+    "part": 1,
+    "parts": 2,
+    "first": 59,
+    "last": 179,
+    "sections": 96
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-2.md",
+    "label": "Title 2. City government (part 2 of 2)",
+    "name": "City government",
+    "about": "Historic district commission, appropriateness certificates, gross receipts tax, cemetery trust fund, blasting",
+    "part": 2,
+    "parts": 2,
+    "first": 180,
+    "last": 215,
+    "sections": 31
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-purchasing.md",
+    "label": "Title 3. Taxes and purchasing",
+    "name": "Taxes and purchasing",
+    "about": "Sales and use tax, purchasing limits, land bank, film incentives, claims settlement",
+    "first": 218,
+    "last": 267,
+    "sections": 38
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-franchises-1.md",
+    "label": "Title 4. Business licenses and franchises (part 1 of 2)",
+    "name": "Business licenses and franchises",
+    "about": "Electric and gas franchises, license taxes, permit fees, termination procedures, pipe expenses",
+    "part": 1,
+    "parts": 2,
+    "first": 270,
+    "last": 365,
+    "sections": 87
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-franchises-2.md",
+    "label": "Title 4. Business licenses and franchises (part 2 of 2)",
+    "name": "Business licenses and franchises",
+    "about": "Business license, bait and switch ads, lotteries, permit revocation, restaurant distance rules",
+    "part": 2,
+    "parts": 2,
+    "first": 367,
+    "last": 424,
+    "sections": 50
+   },
+   {
+    "key": "5",
+    "file": "05-nuisance-properties-and-trash.md",
+    "label": "Title 5. Nuisance properties and trash",
+    "name": "Nuisance properties and trash",
+    "about": "Property maintenance liens, nuisance structures, inoperative vehicles, trash pickup, recycling",
+    "first": 427,
+    "last": 464,
+    "sections": 34
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, vicious animals, domestic fowl, stables, feeding deer, animal penalties",
+    "first": 467,
+    "last": 530,
+    "sections": 57
+   },
+   {
+    "key": "7",
+    "file": "07-offenses-and-public-safety-1.md",
+    "label": "Title 7. Offenses and public safety (part 1 of 2)",
+    "name": "Offenses and public safety",
+    "about": "Criminal statutes, liquor licenses, entertainment districts, fireworks, curfew, emergency corps",
+    "part": 1,
+    "parts": 2,
+    "first": 533,
+    "last": 657,
+    "sections": 111
+   },
+   {
+    "key": "7",
+    "file": "07-offenses-and-public-safety-2.md",
+    "label": "Title 7. Offenses and public safety (part 2 of 2)",
+    "name": "Offenses and public safety",
+    "about": "Sign standards and permits, tree removal, domestic partnerships, housing discrimination",
+    "part": 2,
+    "parts": 2,
+    "first": 662,
+    "last": 740,
+    "sections": 73
+   },
+   {
+    "key": "8",
+    "file": "08-traffic-and-parking.md",
+    "label": "Title 8. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking rules, disabled parking, speed limits, tour buses, temporary parking permits",
+    "first": 743,
+    "last": 857,
+    "sections": 95
+   },
+   {
+    "key": "9",
+    "file": "09-streets-and-sidewalks.md",
+    "label": "Title 9. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Sidewalk repair, driveway construction, street cuts, vacating streets and alleys, gutters",
+    "first": 860,
+    "last": 884,
+    "sections": 20
+   },
+   {
+    "key": "10",
+    "file": "10-sewer-and-water-service-1.md",
+    "label": "Title 10. Sewer and water service (part 1 of 2)",
+    "name": "Sewer and water service",
+    "about": "Sewer use, grease traps, wastewater rates, building sewers, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 887,
+    "last": 955,
+    "sections": 62
+   },
+   {
+    "key": "10",
+    "file": "10-sewer-and-water-service-2.md",
+    "label": "Title 10. Sewer and water service (part 2 of 2)",
+    "name": "Sewer and water service",
+    "about": "Water mains, fire hydrants, backflow prevention, bulk water sales, hauler permits",
+    "part": 2,
+    "parts": 2,
+    "first": 957,
+    "last": 1042,
+    "sections": 79
+   },
+   {
+    "key": "11",
+    "file": "11-building-and-construction.md",
+    "label": "Title 11. Building and construction",
+    "name": "Building and construction",
+    "about": "Building permits, inspector powers, house numbers, satellite dishes, erosion control",
+    "first": 1045,
+    "last": 1152,
+    "sections": 92
+   },
+   {
+    "key": "12",
+    "file": "12-parks-and-recreation.md",
+    "label": "Title 12. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Water Street Park, park board, revenue bonds, illegal camping, condemnation",
+    "first": 1155,
+    "last": 1168,
+    "sections": 12
+   },
+   {
+    "key": "13",
+    "file": "13-planning-and-flood-rules.md",
+    "label": "Title 13. Planning and flood rules",
+    "name": "Planning and flood rules",
+    "about": "Commission powers and quorum, commercial construction review, flood hazard standards, floodways, variances",
+    "first": 1171,
+    "last": 1204,
+    "sections": 31
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-1.md",
+    "label": "Title 14. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Residential and commercial districts, conditional uses, nonconforming uses, landscaping, rezonings",
+    "part": 1,
+    "parts": 2,
+    "first": 1207,
+    "last": 1262,
+    "sections": 52
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-2.md",
+    "label": "Title 14. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Conditional use permits, building permits, zoning fees, appeals, wireless towers",
+    "part": 2,
+    "parts": 2,
+    "first": 1263,
+    "last": 1297,
+    "sections": 33
+   },
+   {
+    "key": "15",
+    "file": "15-subdivision-regulations.md",
+    "label": "Title 15. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Final plats, street and lot standards, utilities, preliminary approval, penalties",
+    "first": 1300,
+    "last": 1311,
+    "sections": 12
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to ten chickens or chicks, no males, on a permitted property. Keep them enclosed, never free range. The predator-proof coop generally stays out of the front yard, with exceptions.",
+    "sections": [
+     493,
+     500
+    ],
+    "cites": [
+     {
+      "n": 493,
+      "name": "§ 6.05.020",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 500,
+      "name": "§ 6.06.040",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Dogs and cats over three months need a city license, applied for within 30 days of acquiring them. Dogs on public property or at events must be leashed.",
+    "sections": [
+     477,
+     475,
+     469
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 6.04.080",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 475,
+      "name": "§ 6.04.060",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 469,
+      "name": "Dogs",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Front and side grass visible from the street must be cut when over 8 inches. Weeds visible from the street or alley must be cut or removed. Owners and occupants are both responsible.",
+    "sections": [
+     429
+    ],
+    "cites": [
+     {
+      "n": 429,
+      "name": "§ 5.04.020",
+      "file": "05-nuisance-properties-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary loud noise is unlawful at any hour. In residential areas, sound heard beyond your property that annoys others is unlawful. In C-1 and C-2 zones, sound past the property line is capped at 65 decibels.",
+    "sections": [
+     607,
+     596
+    ],
+    "cites": [
+     {
+      "n": 607,
+      "name": "§ 7.16.140",
+      "file": "07-offenses-and-public-safety-1.md"
+     },
+     {
+      "n": 596,
+      "name": "§ 7.16.040",
+      "file": "07-offenses-and-public-safety-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles, trailers, boats or equipment in sight from a city street for 14 days must be removed. No current registration counts as inoperable. Vehicles in closed garages or outbuildings are exempt.",
+    "sections": [
+     436
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "§ 5.04.090",
+      "file": "05-nuisance-properties-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. A building permit is needed to erect, alter or move a structure, and for painting, fencing, sidewalks, driveways and retaining walls. New commercial construction also needs planning commission approval.",
+    "sections": [
+     1056,
+     1270,
+     1057
+    ],
+    "cites": [
+     {
+      "n": 1056,
+      "name": "A. Building permits-Residential",
+      "file": "11-building-and-construction.md"
+     },
+     {
+      "n": 1270,
+      "name": "B. Building permits",
+      "file": "14-zoning-2.md"
+     },
+     {
+      "n": 1057,
+      "name": "B. Building permits-Commercial",
+      "file": "11-building-and-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In residential districts, sheds go on the rear half of the lot, at least 10 feet from any dwelling and 5 feet from a rear alley. Portable buildings over 150 square feet are prohibited.",
+    "sections": [
+     1248
+    ],
+    "cites": [
+     {
+      "n": 1248,
+      "name": "§ 14.08.040",
+      "file": "14-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Notify the water department 3 hours before filling a pool with city water. Emptying it onto the ground can waive the sewer charge, once per calendar year. Sewer-connected pools pay a $1,000 capacity fee.",
+    "sections": [
+     981,
+     928
+    ],
+    "cites": [
+     {
+      "n": 981,
+      "name": "§ 10.32.080",
+      "file": "10-sewer-and-water-service-2.md"
+     },
+     {
+      "n": 928,
+      "name": "Eureka Springs code",
+      "file": "10-sewer-and-water-service-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "For commercial customers: bags and containers go curbside by 5 a.m. on collection day, and bags may go out after sunset the evening before. Collection runs 5 a.m. to 6 p.m.",
+    "sections": [
+     449
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 5.12.040",
+      "file": "05-nuisance-properties-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Children under 11 must be accompanied by a parent or guardian in public places from 9 p.m. to 6 a.m. Those 11 to under 14 must be accompanied from 10 p.m. to 6 a.m.",
+    "sections": [
+     645,
+     646
+    ],
+    "cites": [
+     {
+      "n": 645,
+      "name": "§ 7.44.050",
+      "file": "07-offenses-and-public-safety-1.md"
+     },
+     {
+      "n": 646,
+      "name": "§ 7.44.060",
+      "file": "07-offenses-and-public-safety-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping or sleeping in a vehicle on public property is unlawful unless at a designated campground or with a police overnight permit. On private property, the limit is 7 days a year.",
+    "sections": [
+     1168,
+     760,
+     764
+    ],
+    "cites": [
+     {
+      "n": 1168,
+      "name": "§ 12.08.050",
+      "file": "12-parks-and-recreation.md"
+     },
+     {
+      "n": 760,
+      "name": "§ 8.20.010",
+      "file": "08-traffic-and-parking.md"
+     },
+     {
+      "n": 764,
+      "name": "§ 8.20.050",
+      "file": "08-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves, brush or other refuse inside city limits needs a written permit from the city fire inspector first. Cooking fires are exempt. An annual burn permit costs $10.",
+    "sections": [
+     615,
+     614,
+     120
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 7.20.030",
+      "file": "07-offenses-and-public-safety-1.md"
+     },
+     {
+      "n": 614,
+      "name": "§ 7.20.020",
+      "file": "07-offenses-and-public-safety-1.md"
+     },
+     {
+      "n": 120,
+      "name": "A. Emergency Medical Services",
+      "file": "02-city-government-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling firecrackers or powder fireworks in city limits is unlawful. Fireworks displays need a $250 fire permit. This does not cover when fireworks may be set off.",
+    "sections": [
+     630,
+     120
+    ],
+    "cites": [
+     {
+      "n": 630,
+      "name": "§ 7.32.030",
+      "file": "07-offenses-and-public-safety-1.md"
+     },
+     {
+      "n": 120,
+      "name": "A. Emergency Medical Services",
+      "file": "02-city-government-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners of unsafe, fire-damaged or dilapidated buildings must repair or remove the hazard within 30 days of written notice. Then the council may declare a nuisance and seek condemnation.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 5.04.060",
+      "file": "05-nuisance-properties-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations are misdemeanors. Each day a violation continues is a separate offense, fined up to $500 per day. General penalty: up to $500, or $250 a day for continuing acts.",
+    "sections": [
+     1061,
+     44
+    ],
+    "cites": [
+     {
+      "n": 1061,
+      "name": "§ 11.12.070",
+      "file": "11-building-and-construction.md"
+     },
+     {
+      "n": 44,
+      "name": "§ 1.32.010",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is vicious by conduct: unprovoked biting or attacking, animal fighting, or a known tendency to attack, not by breed. Declared dogs need a $250 permit and a $50 yearly renewal.",
+    "sections": [
+     469,
+     483
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "Dogs",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 483,
+      "name": "Dogs",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A vehicle or other personal property left unattended on a public street for over 72 hours is unlawful in residential, agricultural or industrial zones. In commercial zones the limit is 24 hours.",
+    "sections": [
+     758
+    ],
+    "cites": [
+     {
+      "n": 758,
+      "name": "§ 8.16.050",
+      "file": "08-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard, garage, porch and sidewalk sales on private property need a city permit with a fee. Sales by established businesses and court-ordered sales are exempt.",
+    "sections": [
+     393,
+     392
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 4.44.011",
+      "file": "04-business-licenses-and-franchises-2.md"
+     },
+     {
+      "n": 392,
+      "name": "§ 4.44.010",
+      "file": "04-business-licenses-and-franchises-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, with a business license if the public visits. Indoors only, in no more than one-third of one floor, with at most one non-resident employee. Restaurants, kennels and wedding establishments are excluded.",
+    "sections": [
+     1244
+    ],
+    "cites": [
+     {
+      "n": 1244,
+      "name": "I. Home occupations",
+      "file": "14-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "If your sales trade is named in chapter 4.36, you need an annual city occupational license, due January 1. Unpaid after 30 days, a 10 percent penalty is added.",
+    "sections": [
+     367
+    ],
+    "cites": [
+     {
+      "n": 367,
+      "name": "§ 4.36.010",
+      "file": "04-business-licenses-and-franchises-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Electrical wiring: the National Electrical Code, as the state adopted it (§ 11.16.010).",
+   "Mechanical systems: the Arkansas Mechanical Code (§ 11.24.010).",
+   "Gas piping: the Arkansas State Gas Code (§ 11.20.010).",
+   "Plumbing: the state plumbing code (§ 11.28.010).",
+   "Building upkeep: the CABO one and two family dwelling code and the International Property Maintenance Code (§ 11.40.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 59,
+   "yards-and-weeds": 25,
+   "fences": 2,
+   "noise": 17,
+   "trash-and-burning": 30,
+   "parking-and-vehicles": 55,
+   "traffic": 78,
+   "streets-and-sidewalks": 46,
+   "building-and-permits": 109,
+   "zoning": 128,
+   "housing-and-rentals": 20,
+   "nuisances": 40,
+   "home-business": 11,
+   "business-licenses": 112,
+   "alcohol-and-tobacco": 43,
+   "fire-and-fireworks": 36,
+   "signs": 32,
+   "utilities": 222,
+   "taxes-and-fees": 127,
+   "parks-and-public-property": 55,
+   "public-offenses": 44,
+   "health": 28,
+   "emergencies": 38,
+   "enforcement": 166,
+   "government": 178
+  }
+ }
+}

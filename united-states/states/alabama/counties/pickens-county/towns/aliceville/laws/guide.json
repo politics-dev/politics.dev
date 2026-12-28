@@ -1,0 +1,572 @@
+{
+ "us-al-aliceville/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 269,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Copyright notice for the code's editorial enhancements",
+    "first": 11,
+    "last": 11,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code designation, rules of construction, police jurisdiction, severability, amendments, general penalty",
+    "first": 20,
+    "last": 31,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Chapter 2. City government",
+    "name": "City government",
+    "about": "Mayor, council, city manager, clerk, attorney, police and fire chiefs, budget, audits",
+    "first": 41,
+    "last": 67,
+    "sections": 23
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Stray and barking dogs, vicious and dangerous animals, bird rules, enforcement, penalties",
+    "first": 72,
+    "last": 87,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-municipal-airport-rules.md",
+    "label": "Chapter 10. Municipal airport rules",
+    "name": "Municipal airport rules",
+    "about": "Airport property definitions and restrictions",
+    "first": 90,
+    "last": 91,
+    "sections": 2
+   },
+   {
+    "key": "14",
+    "file": "14-building-codes-and-permits.md",
+    "label": "Chapter 14. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "International codes adopted, permit fees, inspections, abatement hearings, council decisions, emergency action",
+    "first": 95,
+    "last": 106,
+    "sections": 11
+   },
+   {
+    "key": "18",
+    "file": "18-elections-and-voting-places.md",
+    "label": "Chapter 18. Elections and voting places",
+    "name": "Elections and voting places",
+    "about": "Voting places, election officials, absentee ballot officers, qualification fees",
+    "first": 109,
+    "last": 113,
+    "sections": 5
+   },
+   {
+    "key": "19",
+    "file": "19-alcohol-sales-and-licenses.md",
+    "label": "Chapter 19. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Business locations, intoxicated sales, advertising, license fees, applications, public notice",
+    "first": 116,
+    "last": 148,
+    "sections": 33
+   },
+   {
+    "key": "22",
+    "file": "22-states-of-emergency.md",
+    "label": "Chapter 22. States of emergency",
+    "name": "States of emergency",
+    "about": "Emergency declarations, disaster definitions, emergency powers",
+    "first": 150,
+    "last": 150,
+    "sections": 1
+   },
+   {
+    "key": "26",
+    "file": "26-open-burning.md",
+    "label": "Chapter 26. Open burning",
+    "name": "Open burning",
+    "about": "Open burning definitions, maintenance bans, abatement by city, public nuisances, notice, penalties",
+    "first": 154,
+    "last": 167,
+    "sections": 13
+   },
+   {
+    "key": "30",
+    "file": "30-flood-damage-prevention.md",
+    "label": "Chapter 30. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, variances, floodways, penalties",
+    "first": 173,
+    "last": 195,
+    "sections": 23
+   },
+   {
+    "key": "34",
+    "file": "34-public-library.md",
+    "label": "Chapter 34. Public library",
+    "name": "Public library",
+    "about": "Library board, trustees, trust fund, overdue books",
+    "first": 198,
+    "last": 203,
+    "sections": 6
+   },
+   {
+    "key": "38",
+    "file": "38-business-licenses-and-taxes.md",
+    "label": "Chapter 38. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Gas tax, license classes, peddlers, amusement devices, residential solicitation",
+    "first": 212,
+    "last": 266,
+    "sections": 46
+   },
+   {
+    "key": "42",
+    "file": "42-municipal-court.md",
+    "label": "Chapter 42. Municipal court",
+    "name": "Municipal court",
+    "about": "Court hours, judge, summons, failure to appear, court costs",
+    "first": 269,
+    "last": 274,
+    "sections": 6
+   },
+   {
+    "key": "46",
+    "file": "46-public-offenses.md",
+    "label": "Chapter 46. Public offenses",
+    "name": "Public offenses",
+    "about": "Firearms, gangs, noise, unsafe conditions, curfew, abandoned property",
+    "first": 276,
+    "last": 282,
+    "sections": 7
+   },
+   {
+    "key": "50",
+    "file": "50-parks-and-recreation.md",
+    "label": "Chapter 50. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park swimming, boating, fishing, hunting, picnics, pets, enforcement",
+    "first": 284,
+    "last": 307,
+    "sections": 24
+   },
+   {
+    "key": "54",
+    "file": "54-garbage-and-trash.md",
+    "label": "Chapter 54. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Garbage containers, collection rules, construction debris, dead animals",
+    "first": 310,
+    "last": 324,
+    "sections": 15
+   },
+   {
+    "key": "58",
+    "file": "58-parades.md",
+    "label": "Chapter 58. Parades",
+    "name": "Parades",
+    "about": "Parade permit applications, fees, conditions, public conduct, revocation",
+    "first": 327,
+    "last": 346,
+    "sections": 19
+   },
+   {
+    "key": "62",
+    "file": "62-speed-limits-and-parking.md",
+    "label": "Chapter 62. Speed limits and parking",
+    "name": "Speed limits and parking",
+    "about": "Speed limits, parking spaces, loading zones, penalties",
+    "first": 349,
+    "last": 355,
+    "sections": 6
+   },
+   {
+    "key": "66",
+    "file": "66-water-and-sewer-board-rules.md",
+    "label": "Chapter 66. Water and sewer board rules",
+    "name": "Water and sewer board rules",
+    "about": "Violating water works and sewer board rules",
+    "first": 357,
+    "last": 357,
+    "sections": 1
+   },
+   {
+    "key": "70",
+    "file": "70-ordinances-saved-from-repeal.md",
+    "label": "Chapter 70. Ordinances saved from repeal",
+    "name": "Ordinances saved from repeal",
+    "about": "Zoning, site plan and mobile home rules kept in force",
+    "first": 359,
+    "last": 359,
+    "sections": 1
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. It is unlawful to keep chickens or other fowl within city limits.",
+    "sections": [
+     79
+    ],
+    "cites": [
+     {
+      "n": 79,
+      "name": "§ 6-52",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large in the city. In park areas where dogs are allowed, they must be on leashes five feet or shorter.",
+    "sections": [
+     75,
+     303
+    ],
+    "cites": [
+     {
+      "n": 75,
+      "name": "§ 6-22",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 303,
+      "name": "§ 50-5",
+      "file": "50-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An animal that violates the animal article may be classed potentially dangerous or dangerous/vicious. Owners must confine it and muzzle it off property. No breed ban is shown.",
+    "sections": [
+     87,
+     82
+    ],
+    "cites": [
+     {
+      "n": 87,
+      "name": "§ 6-74",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 82,
+      "name": "§ 6-69",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound devices may not be audible to neighbors beyond 25 feet, or louder than the listener needs. Dogs may not bark loudly or often enough to annoy people.",
+    "sections": [
+     279,
+     76
+    ],
+    "cites": [
+     {
+      "n": 279,
+      "name": "§ 46-4",
+      "file": "46-public-offenses.md"
+     },
+     {
+      "n": 76,
+      "name": "§ 6-23",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not remain in public or in establishments during curfew: 10 p.m. to 6 a.m. Sunday through Thursday, and midnight to 6 a.m. Friday or Saturday.",
+    "sections": [
+     281
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 46-6",
+      "file": "46-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential garbage containers go within ten feet of the alley, driveway or street line for pickup. Rubbish needs a separate container, and leaves go in plastic bags.",
+    "sections": [
+     318,
+     319
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "§ 54-9",
+      "file": "54-garbage-and-trash.md"
+     },
+     {
+      "n": 319,
+      "name": "§ 54-10",
+      "file": "54-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits are required for construction or alterations inside city limits, and within 1.5 miles outside them in police jurisdiction. Residential: $45 filing fee plus $3.50 per $1,000 of value.",
+    "sections": [
+     98,
+     99
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "§ 14-22",
+      "file": "14-building-codes-and-permits.md"
+     },
+     {
+      "n": 99,
+      "name": "Schedule of Permit Fees",
+      "file": "14-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting out residential property counts as a business, so the annual city business license covers it.",
+    "sections": [
+     228
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 38-115",
+      "file": "38-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Any trade, profession or enterprise done in the city is a business, and the city issues an annual business license for it.",
+    "sections": [
+     228
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 38-115",
+      "file": "38-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A disabled or wrecked vehicle left where children can reach it is a public nuisance. After notice, the owner has seven days to abate it.",
+    "sections": [
+     160,
+     162,
+     280
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "§ 26-51",
+      "file": "26-open-burning.md"
+     },
+     {
+      "n": 162,
+      "name": "§ 26-53",
+      "file": "26-open-burning.md"
+     },
+     {
+      "n": 280,
+      "name": "§ 46-5",
+      "file": "46-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles with more than six wheels may not park on streets or private land in residential zones.",
+    "sections": [
+     280,
+     352
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 46-5",
+      "file": "46-public-offenses.md"
+     },
+     {
+      "n": 352,
+      "name": "§ 62-22",
+      "file": "62-speed-limits-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open fires are banned unless an exception applies, such as cooking food in personal barbecues with clean fuel. The mayor or governor can order a no-burn order.",
+    "sections": [
+     154
+    ],
+    "cites": [
+     {
+      "n": 154,
+      "name": "§ 26-1",
+      "file": "26-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in city parks, and a fireworks display there needs a permit from the director.",
+    "sections": [
+     303
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 50-5",
+      "file": "50-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dilapidated, hazardous or burned-out structures that are public nuisances are unlawful. Owners get 45 days to repair or demolish after notice, or the city does it and bills the owner.",
+    "sections": [
+     280,
+     102
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 46-5",
+      "file": "46-public-offenses.md"
+     },
+     {
+      "n": 102,
+      "name": "§ 14-50",
+      "file": "14-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Each day a continuing violation lasts is a separate offense. Fines and jail terms cannot exceed the state maximum for a similar offense.",
+    "sections": [
+     28
+    ],
+    "cites": [
+     {
+      "n": 28,
+      "name": "§ 1-9",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Local and itinerant peddler licenses are bought at City Hall. A 90-day license costs $60.",
+    "sections": [
+     251
+    ],
+    "cites": [
+     {
+      "n": 251,
+      "name": "Schedule \"i\"-peddlers, local and itinerant",
+      "file": "38-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No height limit appears in these sections. Weeds, grass and other vegetation can be declared a public nuisance.",
+    "sections": [
+     160
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "§ 26-51",
+      "file": "26-open-burning.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Building, fire, plumbing and property maintenance codes (International Building, Fire, Plumbing and others): adopted by reference, § 14-21.",
+   "Flood insurance study and floodplain maps: adopted by reference, § 30-24."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 3,
+   "noise": 2,
+   "trash-and-burning": 17,
+   "parking-and-vehicles": 13,
+   "traffic": 10,
+   "streets-and-sidewalks": 21,
+   "building-and-permits": 12,
+   "zoning": 7,
+   "housing-and-rentals": 2,
+   "nuisances": 24,
+   "business-licenses": 38,
+   "alcohol-and-tobacco": 36,
+   "fire-and-fireworks": 3,
+   "signs": 2,
+   "utilities": 5,
+   "taxes-and-fees": 37,
+   "parks-and-public-property": 32,
+   "public-offenses": 17,
+   "health": 4,
+   "emergencies": 25,
+   "enforcement": 42,
+   "government": 64
+  }
+ }
+}

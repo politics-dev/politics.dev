@@ -1,0 +1,674 @@
+{
+ "us-ak-wrangell-city-and-borough/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1582,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter preamble, interpretation, mayor and assembly, borough clerk, ordinances, public records, bonds",
+    "first": 12,
+    "last": 65,
+    "sections": 48
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Title 1. General code rules",
+    "name": "General code rules",
+    "about": "Code adoption, repeals, definitions, computation of time, ordinance process, fines, boundaries",
+    "first": 69,
+    "last": 115,
+    "sections": 39
+   },
+   {
+    "key": "2",
+    "file": "02-elections.md",
+    "label": "Title 2. Elections",
+    "name": "Elections",
+    "about": "Election notices, voter qualifications, ballots, absentee voting, canvass, recall petitions",
+    "first": 122,
+    "last": 225,
+    "sections": 100
+   },
+   {
+    "key": "3",
+    "file": "03-borough-government-1.md",
+    "label": "Title 3. Borough government (part 1 of 2)",
+    "name": "Borough government",
+    "about": "Assembly meetings, rules of order, vacancies, manager duties, quarantine and disinfection powers",
+    "part": 1,
+    "parts": 2,
+    "first": 227,
+    "last": 278,
+    "sections": 49
+   },
+   {
+    "key": "3",
+    "file": "03-borough-government-2.md",
+    "label": "Title 3. Borough government (part 2 of 2)",
+    "name": "Borough government",
+    "about": "Fire department management, fire district, board meetings, personnel rules, annual reports",
+    "part": 2,
+    "parts": 2,
+    "first": 279,
+    "last": 365,
+    "sections": 81
+   },
+   {
+    "key": "4",
+    "file": "04-economic-development.md",
+    "label": "Title 4. Economic development",
+    "name": "Economic development",
+    "about": "Economic development powers, taxes and expenditures for development",
+    "first": 368,
+    "last": 368,
+    "sections": 1
+   },
+   {
+    "key": "5",
+    "file": "05-taxes-assessments-and-purchasing-1.md",
+    "label": "Title 5. Taxes, assessments and purchasing (part 1 of 3)",
+    "name": "Taxes, assessments and purchasing",
+    "about": "Investments, assessment rolls, tax zones, tax rate, delinquent property taxes, liens",
+    "part": 1,
+    "parts": 3,
+    "first": 381,
+    "last": 477,
+    "sections": 86
+   },
+   {
+    "key": "5",
+    "file": "05-taxes-assessments-and-purchasing-2.md",
+    "label": "Title 5. Taxes, assessments and purchasing (part 2 of 3)",
+    "name": "Taxes, assessments and purchasing",
+    "about": "Purchasing rules, surplus property, local hiring, sales tax returns, audits, penalties",
+    "part": 2,
+    "parts": 3,
+    "first": 478,
+    "last": 535,
+    "sections": 57
+   },
+   {
+    "key": "5",
+    "file": "05-taxes-assessments-and-purchasing-3.md",
+    "label": "Title 5. Taxes, assessments and purchasing (part 3 of 3)",
+    "name": "Taxes, assessments and purchasing",
+    "about": "Local improvement districts, assessment bonds, revolving fund, investment guidelines, asset allocation",
+    "part": 3,
+    "parts": 3,
+    "first": 536,
+    "last": 636,
+    "sections": 100
+   },
+   {
+    "key": "6",
+    "file": "06-liquor-licenses-and-vending.md",
+    "label": "Title 6. Liquor licenses and vending",
+    "name": "Liquor licenses and vending",
+    "about": "Liquor license applications, fees, issuance standards, election-day sales, street vending permits",
+    "first": 638,
+    "last": 680,
+    "sections": 41
+   },
+   {
+    "key": "7",
+    "file": "07-animal-control.md",
+    "label": "Title 7. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, dog licensing, vaccination, off-leash areas, impoundment, dangerous dogs",
+    "first": 682,
+    "last": 708,
+    "sections": 26
+   },
+   {
+    "key": "8",
+    "file": "08-museum-and-civic-center-fees.md",
+    "label": "Title 8. Museum and civic center fees",
+    "name": "Museum and civic center fees",
+    "about": "Museum and civic center fees and rates, public hearing on fee resolution",
+    "first": 711,
+    "last": 711,
+    "sections": 1
+   },
+   {
+    "key": "9",
+    "file": "09-nuisances-and-litter.md",
+    "label": "Title 9. Nuisances and litter",
+    "name": "Nuisances and litter",
+    "about": "Rubbish, noise, water pollution, burial, gutters, sidewalk litter, handbills, abatement",
+    "first": 714,
+    "last": 749,
+    "sections": 35
+   },
+   {
+    "key": "10",
+    "file": "10-public-peace-and-conduct.md",
+    "label": "Title 10. Public peace and conduct",
+    "name": "Public peace and conduct",
+    "about": "Resisting arrest, trespassing, weapons, alcohol and marijuana in public, minors and tobacco",
+    "first": 753,
+    "last": 778,
+    "sections": 23
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking.md",
+    "label": "Title 11. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "State traffic laws, parking limits, helmets, e-scooters, snowmobiles, impoundment",
+    "first": 784,
+    "last": 878,
+    "sections": 76
+   },
+   {
+    "key": "13",
+    "file": "13-parks-streets-and-trees.md",
+    "label": "Title 13. Parks, streets and trees",
+    "name": "Parks, streets and trees",
+    "about": "Snow and refuse, encroachments, tree trimming, park camping, numbering, park rules, littering",
+    "first": 881,
+    "last": 921,
+    "sections": 40
+   },
+   {
+    "key": "14",
+    "file": "14-harbor-and-moorage.md",
+    "label": "Title 14. Harbor and moorage",
+    "name": "Harbor and moorage",
+    "about": "Transient moorage, harbormaster duties, fees, idle vessel removal, impoundment, hoists",
+    "first": 932,
+    "last": 1032,
+    "sections": 98
+   },
+   {
+    "key": "15",
+    "file": "15-utilities-1.md",
+    "label": "Title 15. Utilities (part 1 of 2)",
+    "name": "Utilities",
+    "about": "Water service terms, meters, deposits, bills, turnoffs, service connections, sewer rules",
+    "part": 1,
+    "parts": 2,
+    "first": 1035,
+    "last": 1137,
+    "sections": 99
+   },
+   {
+    "key": "15",
+    "file": "15-utilities-2.md",
+    "label": "Title 15. Utilities (part 2 of 2)",
+    "name": "Utilities",
+    "about": "Electric power plant rates, cemetery graves, refuse containers, disposal fees",
+    "part": 2,
+    "parts": 2,
+    "first": 1138,
+    "last": 1205,
+    "sections": 64
+   },
+   {
+    "key": "16",
+    "file": "16-public-lands-and-leases.md",
+    "label": "Title 16. Public lands and leases",
+    "name": "Public lands and leases",
+    "about": "Lease approvals, appraisals, applications, tidelands sales, exchanges, rights-of-way, construction conditions",
+    "first": 1210,
+    "last": 1291,
+    "sections": 77
+   },
+   {
+    "key": "18",
+    "file": "18-building-and-fire-codes.md",
+    "label": "Title 18. Building and fire codes",
+    "name": "Building and fire codes",
+    "about": "Building code adoption, permit fees, appeals, fire systems, trailer spaces, dangerous buildings",
+    "first": 1294,
+    "last": 1357,
+    "sections": 63
+   },
+   {
+    "key": "19",
+    "file": "19-subdivisions-and-plats.md",
+    "label": "Title 19. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat requirements, preliminary plats, filing fees, design criteria, lots, easements, sanitary sewer",
+    "first": 1366,
+    "last": 1435,
+    "sections": 69
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-1.md",
+    "label": "Title 20. Zoning (part 1 of 3)",
+    "name": "Zoning",
+    "about": "Zoning definitions, annexed land zoning, lot width, mobile home parks, home occupations",
+    "part": 1,
+    "parts": 3,
+    "first": 1448,
+    "last": 1606,
+    "sections": 141
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-2.md",
+    "label": "Title 20. Zoning (part 2 of 3)",
+    "name": "Zoning",
+    "about": "Conditional uses, accessory uses, building height, coverage, shoreline rules, signs, firewood",
+    "part": 2,
+    "parts": 3,
+    "first": 1609,
+    "last": 1701,
+    "sections": 79
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-3.md",
+    "label": "Title 20. Zoning (part 3 of 3)",
+    "name": "Zoning",
+    "about": "Permits, hearings, nonconforming uses, master plan, zoning administrator, permit expiration, amendments",
+    "part": 3,
+    "parts": 3,
+    "first": 1702,
+    "last": 1797,
+    "sections": 89
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dog owners in the borough must register each dog with police by Feb. 1 yearly: $5 if neutered or spayed, $15 if intact. Dogs must be leashed except in off-leash areas.",
+    "sections": [
+     688,
+     692
+    ],
+    "cites": [
+     {
+      "n": 688,
+      "name": "§ 7.08.010",
+      "file": "07-animal-control.md"
+     },
+     {
+      "n": 692,
+      "name": "§ 7.08.040",
+      "file": "07-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Each home in the borough's collection area needs enough containers for refuse between pickups, and pays the set fee for weekly pickup. Dumping offensive refuse on public places is unlawful.",
+    "sections": [
+     1192,
+     1200,
+     1195
+    ],
+    "cites": [
+     {
+      "n": 1192,
+      "name": "§ 15.18.030",
+      "file": "15-utilities-2.md"
+     },
+     {
+      "n": 1200,
+      "name": "§ 15.18.070",
+      "file": "15-utilities-2.md"
+     },
+     {
+      "n": 1195,
+      "name": "§ 15.18.050",
+      "file": "15-utilities-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise above 95 decibels at the property line is excessive from 7 a.m. to 8 p.m. Monday-Saturday and 9 a.m. to 8 p.m. Sunday; above 60 decibels at other hours.",
+    "sections": [
+     723
+    ],
+    "cites": [
+     {
+      "n": 723,
+      "name": "§ 9.08.085",
+      "file": "09-nuisances-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junk vehicle, such as an unregistered or inoperable one, may not stay in public view more than 10 days. The borough manager may allow 30 days for repairs.",
+    "sections": [
+     871,
+     872
+    ],
+    "cites": [
+     {
+      "n": 871,
+      "name": "§ 11.76.010",
+      "file": "11-traffic-and-parking.md"
+     },
+     {
+      "n": 872,
+      "name": "§ 11.76.020",
+      "file": "11-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or occupant of the property fronting the sidewalk must keep it clear of snow, obstructions and refuse. Dumping refuse on sidewalks or streets is unlawful.",
+    "sections": [
+     881
+    ],
+    "cites": [
+     {
+      "n": 881,
+      "name": "§ 13.04.010",
+      "file": "13-parks-streets-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Paper, cardboard, wood and yard trimmings may be burned in a burn barrel, wood stove, outdoor boiler or open pit; rubber, plastic or garbage producing black or offensive smoke is banned.",
+    "sections": [
+     1196
+    ],
+    "cites": [
+     {
+      "n": 1196,
+      "name": "§ 15.18.052",
+      "file": "15-utilities-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks that make a loud report or rise into the air are banned in the borough. Displays need written permission from the police and fire chiefs.",
+    "sections": [
+     730,
+     732,
+     729
+    ],
+    "cites": [
+     {
+      "n": 730,
+      "name": "§ 9.12.020",
+      "file": "09-nuisances-and-litter.md"
+     },
+     {
+      "n": 732,
+      "name": "§ 9.12.040",
+      "file": "09-nuisances-and-litter.md"
+     },
+     {
+      "n": 729,
+      "name": "§ 9.12.010",
+      "file": "09-nuisances-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in public places 10 p.m. to 5 a.m. Sunday-Thursday, or midnight to 5 a.m. Friday, Saturday and school holidays, unless with a parent or on errands.",
+    "sections": [
+     768
+    ],
+    "cites": [
+     {
+      "n": 768,
+      "name": "§ 10.28.010",
+      "file": "10-public-peace-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless an ordinance says otherwise, violations are infractions, fined up to $500. The borough may also seek civil penalties up to $1,000 per violation, each day separately.",
+    "sections": [
+     109
+    ],
+    "cites": [
+     {
+      "n": 109,
+      "name": "§ 1.20.010",
+      "file": "01-general-code-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that bites a person, or kills a domestic animal off its keeper's premises, without provocation, is dangerous. Dogs provoked or defending people or themselves are exempt.",
+    "sections": [
+     702,
+     703
+    ],
+    "cites": [
+     {
+      "n": 702,
+      "name": "§ 7.08.110",
+      "file": "07-animal-control.md"
+     },
+     {
+      "n": 703,
+      "name": "§ 7.08.115",
+      "file": "07-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a planning and zoning commission permit, except in the Zimovia Highway and remote residential mixed-use districts. Animal hospitals, kennels and restaurants are excluded, except in rural residential-1.",
+    "sections": [
+     1684,
+     1507
+    ],
+    "cites": [
+     {
+      "n": 1684,
+      "name": "§ 20.52.170",
+      "file": "20-zoning-2.md"
+     },
+     {
+      "n": 1507,
+      "name": "§ 20.08.380",
+      "file": "20-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Single-family: 20-foot front and back setbacks, 5-foot sides. Medium-density sheds up to 200 square feet, unanchored and in the back quarter, may be 5 feet from rear and side lines.",
+    "sections": [
+     1677,
+     1666
+    ],
+    "cites": [
+     {
+      "n": 1677,
+      "name": "§ 20.52.110",
+      "file": "20-zoning-2.md"
+     },
+     {
+      "n": 1666,
+      "name": "§ 20.52.030",
+      "file": "20-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. A license is required before selling goods in the borough as a canvasser, peddler, hawker or itinerant merchant. Licenses do not cover the port's dock facilities.",
+    "sections": [
+     648,
+     655
+    ],
+    "cites": [
+     {
+      "n": 648,
+      "name": "§ 6.08.030",
+      "file": "06-liquor-licenses-and-vending.md"
+     },
+     {
+      "n": 655,
+      "name": "§ 6.08.090",
+      "file": "06-liquor-licenses-and-vending.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Rank grass or weeds that are, or are likely to be, breeding places for flies, mosquitoes, vermin or disease germs are public nuisances. The sections here set no height figure.",
+    "sections": [
+     725
+    ],
+    "cites": [
+     {
+      "n": 725,
+      "name": "§ 9.08.090",
+      "file": "09-nuisances-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Electrical installs and alterations need a permit from the electrical superintendent, except minor repairs and lamp replacement. New buildings need a recorded lot for a building permit.",
+    "sections": [
+     1142,
+     1434
+    ],
+    "cites": [
+     {
+      "n": 1142,
+      "name": "§ 15.12.040",
+      "file": "15-utilities-2.md"
+     },
+     {
+      "n": 1434,
+      "name": "§ 19.44.010",
+      "file": "19-subdivisions-and-plats.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping in borough parks is limited to 48 hours, once every two weeks. Overnight vehicle parking there is barred unless tent campers are present. Shoemaker Park has longer limits.",
+    "sections": [
+     902
+    ],
+    "cites": [
+     {
+      "n": 902,
+      "name": "§ 13.12.030",
+      "file": "13-parks-streets-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Marijuana may not be consumed in public places, such as streets, parks and schools. Under-19s may not use tobacco in public places.",
+    "sections": [
+     777,
+     778
+    ],
+    "cites": [
+     {
+      "n": 777,
+      "name": "§ 10.46.010",
+      "file": "10-public-peace-and-conduct.md"
+     },
+     {
+      "n": 778,
+      "name": "§ 10.48.010",
+      "file": "10-public-peace-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dwellings with unconnected, unsanitary or broken toilets are nuisances the police chief can close after notice. Other chapter violations get written notice; continuing past 14 days is unlawful.",
+    "sections": [
+     1113,
+     1136
+    ],
+    "cites": [
+     {
+      "n": 1113,
+      "name": "§ 15.08.030",
+      "file": "15-utilities-1.md"
+     },
+     {
+      "n": 1136,
+      "name": "§ 15.08.230",
+      "file": "15-utilities-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "National Electrical Code for wiring and devices: adopted by reference in § 18.12.010.",
+   "Zoning districts map, which sets each lot's zone and so its setbacks: adopted by reference in § 20.12.010.",
+   "State vehicle and traffic statutes and regulations: adopted by reference in § 11.04.010.",
+   "Water Shortage Management Plan: adopted by reference in § 15.04.650."
+  ],
+  "topics": {
+   "pets-and-animals": 39,
+   "yards-and-weeds": 2,
+   "fences": 4,
+   "noise": 10,
+   "trash-and-burning": 36,
+   "parking-and-vehicles": 43,
+   "traffic": 68,
+   "streets-and-sidewalks": 90,
+   "building-and-permits": 76,
+   "zoning": 371,
+   "housing-and-rentals": 61,
+   "nuisances": 57,
+   "home-business": 8,
+   "business-licenses": 56,
+   "alcohol-and-tobacco": 25,
+   "fire-and-fireworks": 28,
+   "signs": 8,
+   "utilities": 161,
+   "taxes-and-fees": 242,
+   "parks-and-public-property": 235,
+   "public-offenses": 43,
+   "health": 41,
+   "emergencies": 16,
+   "enforcement": 128,
+   "government": 449
+  }
+ }
+}

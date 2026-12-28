@@ -1,0 +1,608 @@
+{
+ "us-ar-van-buren/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 648,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, construction rules, amendments, severability, general penalty, referendum petitions",
+    "first": 14,
+    "last": 32,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration.md",
+    "label": "Title 2. City administration",
+    "name": "City administration",
+    "about": "Council rules, officer appointments, fire marshal, probation policy, property tax, safety-sensitive jobs",
+    "first": 35,
+    "last": 137,
+    "sections": 82
+   },
+   {
+    "key": "3",
+    "file": "03-hotel-restaurant-and-sales-taxes.md",
+    "label": "Title 3. Hotel, restaurant and sales taxes",
+    "name": "Hotel, restaurant and sales taxes",
+    "about": "Hotel, motel and restaurant tax, sales tax, grants, electric franchise",
+    "first": 138,
+    "last": 166,
+    "sections": 23
+   },
+   {
+    "key": "4",
+    "file": "04-licenses-and-right-of-way-use-1.md",
+    "label": "Title 4. Licenses and right-of-way use (part 1 of 2)",
+    "name": "Licenses and right-of-way use",
+    "about": "Gas franchise, occupational licenses, door-to-door soliciting, cab company, privilege tax",
+    "part": 1,
+    "parts": 2,
+    "first": 167,
+    "last": 232,
+    "sections": 60
+   },
+   {
+    "key": "4",
+    "file": "04-licenses-and-right-of-way-use-2.md",
+    "label": "Title 4. Licenses and right-of-way use (part 2 of 2)",
+    "name": "Licenses and right-of-way use",
+    "about": "Small wireless facilities, collocation, aesthetics, fencing, indemnification, maintenance",
+    "part": 2,
+    "parts": 2,
+    "first": 234,
+    "last": 255,
+    "sections": 21
+   },
+   {
+    "key": "5",
+    "file": "05-garbage-recycling-and-litter.md",
+    "label": "Title 5. Garbage, recycling and litter",
+    "name": "Garbage, recycling and litter",
+    "about": "Debris removal, dangerous trees, littering, containers, recycling, collection rates, fines",
+    "first": 256,
+    "last": 279,
+    "sections": 20
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-pets.md",
+    "label": "Title 6. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog registration, rabies vaccination, impoundment, tethering, dog fighting, dangerous dog insurance",
+    "first": 282,
+    "last": 323,
+    "sections": 41
+   },
+   {
+    "key": "7",
+    "file": "07-public-safety-and-businesses-1.md",
+    "label": "Title 7. Public safety and businesses (part 1 of 2)",
+    "name": "Public safety and businesses",
+    "about": "State crimes, civil emergencies, fireworks, tobacco, sign design, licenses and fees",
+    "part": 1,
+    "parts": 2,
+    "first": 326,
+    "last": 403,
+    "sections": 59
+   },
+   {
+    "key": "7",
+    "file": "07-public-safety-and-businesses-2.md",
+    "label": "Title 7. Public safety and businesses (part 2 of 2)",
+    "name": "Public safety and businesses",
+    "about": "Adult business rules, nonconforming uses, drought water use, nicotine sales to minors, entertainment districts",
+    "part": 2,
+    "parts": 2,
+    "first": 404,
+    "last": 429,
+    "sections": 21
+   },
+   {
+    "key": "8",
+    "file": "08-traffic-and-parking.md",
+    "label": "Title 8. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Truck routes, street parking, disabled parking, abandoned vehicles, street vacating",
+    "first": 432,
+    "last": 475,
+    "sections": 27
+   },
+   {
+    "key": "9",
+    "file": "09-streets-sidewalks-and-utilities.md",
+    "label": "Title 9. Streets, sidewalks and utilities",
+    "name": "Streets, sidewalks and utilities",
+    "about": "Right-of-way licenses, excavations, street closings, driveway specs, access control, sidewalk fund",
+    "first": 478,
+    "last": 508,
+    "sections": 25
+   },
+   {
+    "key": "10",
+    "file": "10-water-and-sewer-regulations-1.md",
+    "label": "Title 10. Water and sewer regulations (part 1 of 2)",
+    "name": "Water and sewer regulations",
+    "about": "Sewer use permits, wastewater limits, monitoring fees, tap and connection fees, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 509,
+    "last": 539,
+    "sections": 30
+   },
+   {
+    "key": "10",
+    "file": "10-water-and-sewer-regulations-2.md",
+    "label": "Title 10. Water and sewer regulations (part 2 of 2)",
+    "name": "Water and sewer regulations",
+    "about": "Backflow preventers, periodic testing, inspector powers, variances, utility assistance, identity theft program",
+    "part": 2,
+    "parts": 2,
+    "first": 540,
+    "last": 557,
+    "sections": 15
+   },
+   {
+    "key": "11",
+    "file": "11-building-codes-and-permits.md",
+    "label": "Title 11. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building and electrical codes, inspector citations, street openings, licenses, house numbers",
+    "first": 558,
+    "last": 627,
+    "sections": 60
+   },
+   {
+    "key": "12",
+    "file": "12-lake-and-swimming-pools.md",
+    "label": "Title 12. Lake and swimming pools",
+    "name": "Lake and swimming pools",
+    "about": "Lake Cap Bedell board members, swimming pool code, pool signage, revenues, expenditures",
+    "first": 628,
+    "last": 643,
+    "sections": 13
+   },
+   {
+    "key": "13",
+    "file": "13-planning-area.md",
+    "label": "Title 13. Planning area",
+    "name": "Planning area",
+    "about": "Planning area map, planning commission creation and authorization",
+    "first": 645,
+    "last": 651,
+    "sections": 5
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-1.md",
+    "label": "Title 14. Zoning code (part 1 of 2)",
+    "name": "Zoning code",
+    "about": "Residential, commercial and mobile home district rules, lot area, heights, parking, salvage",
+    "part": 1,
+    "parts": 2,
+    "first": 666,
+    "last": 739,
+    "sections": 68
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-2.md",
+    "label": "Title 14. Zoning code (part 2 of 2)",
+    "name": "Zoning code",
+    "about": "Zone districts, yards, parking, conditional uses, rezoning, board appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 740,
+    "last": 796,
+    "sections": 46
+   },
+   {
+    "key": "15",
+    "file": "15-subdivision-regulations.md",
+    "label": "Title 15. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Minor and major plat approval, improvements, water and sewer, enforcement",
+    "first": 797,
+    "last": 817,
+    "sections": 21
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Dogs six months or older must be registered with the City within 60 days. Off your property, a dog must be leashed or tethered, except assistance and police dogs.",
+    "sections": [
+     285,
+     299
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 6.04.03",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 299,
+      "name": "§ 6.04.17",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds on most property may not exceed six inches. Undeveloped, never-cleared land, such as grazing meadows, may stay natural unless growth blocks sight or traffic.",
+    "sections": [
+     592
+    ],
+    "cites": [
+     {
+      "n": 592,
+      "name": "§ 11.28.02",
+      "file": "11-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers go curbside or beside alleys as appropriate, never blocking right-of-way or creating a hazard. Residential containers over 45 gallons aren't approved unless the collection contract says otherwise.",
+    "sections": [
+     271,
+     265
+    ],
+    "cites": [
+     {
+      "n": 271,
+      "name": "§ 5.12.08",
+      "file": "05-garbage-recycling-and-litter.md"
+     },
+     {
+      "n": 265,
+      "name": "§ 5.12.02",
+      "file": "05-garbage-recycling-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. A permit is required before any building, including accessory buildings, is excavated, moved or altered. Historic district work also needs a certificate of appropriateness.",
+    "sections": [
+     765,
+     105
+    ],
+    "cites": [
+     {
+      "n": 765,
+      "name": "§ 14.04.102",
+      "file": "14-zoning-code-2.md"
+     },
+     {
+      "n": 105,
+      "name": "§ 2.64.08.5",
+      "file": "02-city-administration.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages need a building permit. In residential areas, they can't be taller than the house, must be 10 feet from other buildings, and can't sit in easements.",
+    "sections": [
+     682
+    ],
+    "cites": [
+     {
+      "n": 682,
+      "name": "§ 14.04.19",
+      "file": "14-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Animal Control declares a dog dangerous after investigation, for biting or attacking a person or animal. Declared owners must carry $1,000,000 liability insurance.",
+    "sections": [
+     283,
+     305,
+     306
+    ],
+    "cites": [
+     {
+      "n": 283,
+      "name": "§ 6.04.01",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 305,
+      "name": "§ 6.04.23",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 306,
+      "name": "§ 6.04.24",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 18s may not be on streets 10:30 p.m. to 6 a.m. Sunday through Thursday, or 12:30 to 6 a.m. Friday and Saturday, unless with an adult or for work.",
+    "sections": [
+     330
+    ],
+    "cites": [
+     {
+      "n": 330,
+      "name": "§ 7.08.01",
+      "file": "07-public-safety-and-businesses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no fine is set, violations carry up to $500, or $250 per day if continuing. For offenses with a similar state law, the state penalty sets the amount.",
+    "sections": [
+     29,
+     327
+    ],
+    "cites": [
+     {
+      "n": 29,
+      "name": "§ 1.32.01",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 327,
+      "name": "§ 7.04.02",
+      "file": "07-public-safety-and-businesses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In residential areas trash burning is unlawful. Leaves, brush and limbs may burn on the ground in daylight, with no wind, at least 25 feet from any structure.",
+    "sections": [
+     347
+    ],
+    "cites": [
+     {
+      "n": 347,
+      "name": "Unlawful burning",
+      "file": "07-public-safety-and-businesses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off any fireworks is unlawful in the City, on private or public property. Permitted displays by civic or fair groups, under Fire or Police supervision, are exempt.",
+    "sections": [
+     348
+    ],
+    "cites": [
+     {
+      "n": 348,
+      "name": "Fireworks",
+      "file": "07-public-safety-and-businesses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Between home and a golf course, golf carts may use city streets, not state or county highways. Drivers must be 16 or older with a valid license, driving by day.",
+    "sections": [
+     470
+    ],
+    "cites": [
+     {
+      "n": 470,
+      "name": "§ 8.60.03",
+      "file": "08-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales need a City Clerk permit, $5 per day. Two sales per residence each calendar year, max three consecutive days. Church and charity sales are free and unlimited.",
+    "sections": [
+     198
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 4.20.10",
+      "file": "04-licenses-and-right-of-way-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Do I need a license to run a business from home?",
+    "a": "Any business needs a City occupational license first. Fees run $25 per non-professional and $50 per professional person, owner included.",
+    "sections": [
+     191,
+     192,
+     193
+    ],
+    "cites": [
+     {
+      "n": 191,
+      "name": "Occupational licenses",
+      "file": "04-licenses-and-right-of-way-use-1.md"
+     },
+     {
+      "n": 192,
+      "name": "Professional occupations",
+      "file": "04-licenses-and-right-of-way-use-1.md"
+     },
+     {
+      "n": 193,
+      "name": "Non-professional occupations",
+      "file": "04-licenses-and-right-of-way-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "The company you sell for must register with the City revenue collector before selling door to door. Activity by religious members and newspaper sellers is excluded from the definition.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "Door-to-door selling or soliciting",
+      "file": "04-licenses-and-right-of-way-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After a hazard inspection, owners may be ordered to repair or remove unsafe buildings. Noncompliance can lead to City cleanup, a lien, and fines.",
+    "sections": [
+     591,
+     594,
+     596
+    ],
+    "cites": [
+     {
+      "n": 591,
+      "name": "Condemned structures",
+      "file": "11-building-codes-and-permits.md"
+     },
+     {
+      "n": 594,
+      "name": "§ 11.28.05",
+      "file": "11-building-codes-and-permits.md"
+     },
+     {
+      "n": 596,
+      "name": "Civil enforcement",
+      "file": "11-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, vaping and all tobacco use are banned in all City parks. Minors, generally under 21, may not possess or buy tobacco or vapor products within City limits.",
+    "sections": [
+     637,
+     635,
+     428
+    ],
+    "cites": [
+     {
+      "n": 637,
+      "name": "§ 12.17.03",
+      "file": "12-lake-and-swimming-pools.md"
+     },
+     {
+      "n": 635,
+      "name": "§ 12.17.01",
+      "file": "12-lake-and-swimming-pools.md"
+     },
+     {
+      "n": 428,
+      "name": "Prohibition of the possession of nicotine by…",
+      "file": "07-public-safety-and-businesses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Near private business or church parking lots, racing motors, sudden acceleration and unnecessary horns or loud sounds are unlawful. Barking dogs disturbing neighbors are also barred.",
+    "sections": [
+     452,
+     301
+    ],
+    "cites": [
+     {
+      "n": 452,
+      "name": "§ 8.32.08",
+      "file": "08-traffic-and-parking.md"
+     },
+     {
+      "n": 301,
+      "name": "§ 6.04.19",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools are governed by the 1994 Standard Swimming Pool Code, adopted by the City, as amended, for design, construction, installation, repair and alterations.",
+    "sections": [
+     632
+    ],
+    "cites": [
+     {
+      "n": 632,
+      "name": "Swimming pool code",
+      "file": "12-lake-and-swimming-pools.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "rv-parking",
+   "junk-cars",
+   "snow",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "The 2002 International Building Code, the construction rulebook (§ 11.32.01).",
+   "The electrical code, which covers wiring and electrician licenses (§ 11.16.01).",
+   "The 1994 Standard Swimming Pool Code's full text, which is not set out here (§ 12.16.01)."
+  ],
+  "topics": {
+   "pets-and-animals": 41,
+   "yards-and-weeds": 8,
+   "fences": 3,
+   "noise": 3,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 31,
+   "traffic": 21,
+   "streets-and-sidewalks": 69,
+   "building-and-permits": 66,
+   "zoning": 163,
+   "housing-and-rentals": 21,
+   "nuisances": 27,
+   "business-licenses": 82,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 18,
+   "signs": 19,
+   "utilities": 112,
+   "taxes-and-fees": 61,
+   "parks-and-public-property": 33,
+   "public-offenses": 46,
+   "health": 23,
+   "emergencies": 17,
+   "enforcement": 72,
+   "government": 152
+  }
+ }
+}

@@ -1,0 +1,1121 @@
+{
+ "us-ca-stockton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 4560,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "Council elections, redistricting, vacancies, qualifications, fire chief, police chief",
+    "part": 1,
+    "parts": 2,
+    "first": 25,
+    "last": 133,
+    "sections": 91
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "City powers, taxes, budget, contracts, franchises, civil service, retirement, strikes",
+    "part": 2,
+    "parts": 2,
+    "first": 135,
+    "last": 211,
+    "sections": 68
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-and-enforcement.md",
+    "label": "Title 1. General code and enforcement",
+    "name": "General code and enforcement",
+    "about": "Code adoption, administrative citations, abatement notices, reinspection fees, judicial review",
+    "first": 213,
+    "last": 324,
+    "sections": 110
+   },
+   {
+    "key": "2",
+    "file": "02-city-employees-and-personnel-1.md",
+    "label": "Title 2. City employees and personnel (part 1 of 2)",
+    "name": "City employees and personnel",
+    "about": "Council pay, ethics filings, departments, civil service rules, hiring, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 338,
+    "last": 442,
+    "sections": 104
+   },
+   {
+    "key": "2",
+    "file": "02-city-employees-and-personnel-2.md",
+    "label": "Title 2. City employees and personnel (part 2 of 2)",
+    "name": "City employees and personnel",
+    "about": "Labor negotiations, grievances, dues, emergency plan, public art funding",
+    "part": 2,
+    "parts": 2,
+    "first": 443,
+    "last": 537,
+    "sections": 91
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-fees-and-assessments-1.md",
+    "label": "Title 3. Taxes, fees and assessments (part 1 of 7)",
+    "name": "Taxes, fees and assessments",
+    "about": "Property tax roll, assessor, tax collector, tax deeds, cancelled taxes",
+    "part": 1,
+    "parts": 7,
+    "first": 564,
+    "last": 717,
+    "sections": 150
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-fees-and-assessments-2.md",
+    "label": "Title 3. Taxes, fees and assessments (part 2 of 7)",
+    "name": "Taxes, fees and assessments",
+    "about": "Business license fees, sales tax, electricity user tax, energy tax rebates",
+    "part": 2,
+    "parts": 7,
+    "first": 719,
+    "last": 823,
+    "sections": 100
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-fees-and-assessments-3.md",
+    "label": "Title 3. Taxes, fees and assessments (part 3 of 7)",
+    "name": "Taxes, fees and assessments",
+    "about": "Transactions tax, school district fees, fire cost recovery, appeals, registration",
+    "part": 3,
+    "parts": 7,
+    "first": 824,
+    "last": 912,
+    "sections": 88
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-fees-and-assessments-4.md",
+    "label": "Title 3. Taxes, fees and assessments (part 4 of 7)",
+    "name": "Taxes, fees and assessments",
+    "about": "Public works contracts, bid protests, bonds, assessment formulas, reassessments, liens",
+    "part": 4,
+    "parts": 7,
+    "first": 913,
+    "last": 1031,
+    "sections": 117
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-fees-and-assessments-5.md",
+    "label": "Title 3. Taxes, fees and assessments (part 5 of 7)",
+    "name": "Taxes, fees and assessments",
+    "about": "Assessment district bonds, redemption funds, bond forms, callable bonds",
+    "part": 5,
+    "parts": 7,
+    "first": 1032,
+    "last": 1208,
+    "sections": 175
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-fees-and-assessments-6.md",
+    "label": "Title 3. Taxes, fees and assessments (part 6 of 7)",
+    "name": "Taxes, fees and assessments",
+    "about": "Assessment hearings, bond notes, grant anticipation funds, special taxes",
+    "part": 6,
+    "parts": 7,
+    "first": 1209,
+    "last": 1340,
+    "sections": 128
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-fees-and-assessments-7.md",
+    "label": "Title 3. Taxes, fees and assessments (part 7 of 7)",
+    "name": "Taxes, fees and assessments",
+    "about": "Service supplier tax, exemptions, collection penalties, records, appeals",
+    "part": 7,
+    "parts": 7,
+    "first": 1341,
+    "last": 1400,
+    "sections": 60
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-1.md",
+    "label": "Title 5. Business licenses and permits (part 1 of 8)",
+    "name": "Business licenses and permits",
+    "about": "License taxes, peddlers, pawnbrokers, auctions, card rooms, loudspeakers",
+    "part": 1,
+    "parts": 8,
+    "first": 1415,
+    "last": 1512,
+    "sections": 95
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-2.md",
+    "label": "Title 5. Business licenses and permits (part 2 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Junk dealer permits, card room licenses, appeals, suspensions, revocations",
+    "part": 2,
+    "parts": 8,
+    "first": 1514,
+    "last": 1588,
+    "sections": 74
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-3.md",
+    "label": "Title 5. Business licenses and permits (part 3 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Card room employee permits, massage licenses, guest registers, game conduct",
+    "part": 3,
+    "parts": 8,
+    "first": 1589,
+    "last": 1701,
+    "sections": 113
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-4.md",
+    "label": "Title 5. Business licenses and permits (part 4 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Adult business and escort permits, employee permits, pay phone approvals, alcohol ban",
+    "part": 4,
+    "parts": 8,
+    "first": 1702,
+    "last": 1800,
+    "sections": 97
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-5.md",
+    "label": "Title 5. Business licenses and permits (part 5 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Camp and lodging permits, managers permits, fire protection, drainage, showers",
+    "part": 5,
+    "parts": 8,
+    "first": 1801,
+    "last": 1908,
+    "sections": 106
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-6.md",
+    "label": "Title 5. Business licenses and permits (part 6 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Taxicab and pedicab permits, fares, insurance, placards, accident reports",
+    "part": 6,
+    "parts": 8,
+    "first": 1910,
+    "last": 2030,
+    "sections": 120
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-7.md",
+    "label": "Title 5. Business licenses and permits (part 7 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Ambulance permits, cannabis operator permits, employee background checks, retail limits",
+    "part": 7,
+    "parts": 8,
+    "first": 2032,
+    "last": 2122,
+    "sections": 86
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-8.md",
+    "label": "Title 5. Business licenses and permits (part 8 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Tobacco retail licenses, flavored tobacco ban, license penalties, tenant protection act",
+    "part": 8,
+    "parts": 8,
+    "first": 2123,
+    "last": 2148,
+    "sections": 26
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, rabies shots, impounds, kennels, number of dogs, vicious dogs",
+    "first": 2151,
+    "last": 2236,
+    "sections": 85
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-nuisances-and-health-1.md",
+    "label": "Title 8. Garbage, nuisances and health (part 1 of 4)",
+    "name": "Garbage, nuisances and health",
+    "about": "Garbage collection, recycling permits, weed and rubbish nuisances, abatement costs",
+    "part": 1,
+    "parts": 4,
+    "first": 2260,
+    "last": 2317,
+    "sections": 57
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-nuisances-and-health-2.md",
+    "label": "Title 8. Garbage, nuisances and health (part 2 of 4)",
+    "name": "Garbage, nuisances and health",
+    "about": "Nuisance vehicles, graffiti removal, animal noise, construction debris, property maintenance",
+    "part": 2,
+    "parts": 4,
+    "first": 2318,
+    "last": 2393,
+    "sections": 74
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-nuisances-and-health-3.md",
+    "label": "Title 8. Garbage, nuisances and health (part 3 of 4)",
+    "name": "Garbage, nuisances and health",
+    "about": "Shopping carts, alarm permits, food vending, property maintenance standards",
+    "part": 3,
+    "parts": 4,
+    "first": 2394,
+    "last": 2482,
+    "sections": 89
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-nuisances-and-health-4.md",
+    "label": "Title 8. Garbage, nuisances and health (part 4 of 4)",
+    "name": "Garbage, nuisances and health",
+    "about": "Well permits, well destruction, drone rules in port zones, health permits",
+    "part": 4,
+    "parts": 4,
+    "first": 2483,
+    "last": 2587,
+    "sections": 102
+   },
+   {
+    "key": "9",
+    "file": "09-public-peace-and-conduct.md",
+    "label": "Title 9. Public peace and conduct",
+    "name": "Public peace and conduct",
+    "about": "Noise, loitering, trespassing, knives, handbills, gambling devices, moving trains",
+    "first": 2590,
+    "last": 2682,
+    "sections": 90
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-1.md",
+    "label": "Title 10. Traffic and parking (part 1 of 3)",
+    "name": "Traffic and parking",
+    "about": "Traffic signs, speed limits, parking and loading zones, crosswalks, skateboard limits",
+    "part": 1,
+    "parts": 3,
+    "first": 2688,
+    "last": 2795,
+    "sections": 108
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-2.md",
+    "label": "Title 10. Traffic and parking (part 2 of 3)",
+    "name": "Traffic and parking",
+    "about": "Truck routes, oversize loads, towing rules, emergency parking permits, bicycles",
+    "part": 2,
+    "parts": 3,
+    "first": 2796,
+    "last": 2914,
+    "sections": 115
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-3.md",
+    "label": "Title 10. Traffic and parking (part 3 of 3)",
+    "name": "Traffic and parking",
+    "about": "Cruising bans, funeral escorts, parking meters, parking fines, vehicle forfeiture",
+    "part": 3,
+    "parts": 3,
+    "first": 2915,
+    "last": 3024,
+    "sections": 110
+   },
+   {
+    "key": "11",
+    "file": "11-franchises-and-towing.md",
+    "label": "Title 11. Franchises and towing",
+    "name": "Franchises and towing",
+    "about": "Franchise fees, bonds, terms, public access channel, police tow franchises, indemnity",
+    "first": 3032,
+    "last": 3126,
+    "sections": 89
+   },
+   {
+    "key": "12",
+    "file": "12-sidewalks-and-special-events.md",
+    "label": "Title 12. Sidewalks and special events",
+    "name": "Sidewalks and special events",
+    "about": "Sidewalk repairs and assessments, dirt hauling, skate park, event permits, trees",
+    "first": 3136,
+    "last": 3258,
+    "sections": 121
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-stormwater-1.md",
+    "label": "Title 13. Water, sewer and stormwater (part 1 of 4)",
+    "name": "Water, sewer and stormwater",
+    "about": "Utility rates, billing, disconnection, pretreatment, wastewater permits, service refusal",
+    "part": 1,
+    "parts": 4,
+    "first": 3270,
+    "last": 3337,
+    "sections": 67
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-stormwater-2.md",
+    "label": "Title 13. Water, sewer and stormwater (part 2 of 4)",
+    "name": "Water, sewer and stormwater",
+    "about": "Sewer and stormwater charges, penalties, vacant parcels, civil actions, appeals",
+    "part": 2,
+    "parts": 4,
+    "first": 3338,
+    "last": 3427,
+    "sections": 89
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-stormwater-3.md",
+    "label": "Title 13. Water, sewer and stormwater (part 3 of 4)",
+    "name": "Water, sewer and stormwater",
+    "about": "Stormwater rules, water shortage stages, kitchen grease practices, undergrounding, appeals",
+    "part": 3,
+    "parts": 4,
+    "first": 3429,
+    "last": 3506,
+    "sections": 77
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-stormwater-4.md",
+    "label": "Title 13. Water, sewer and stormwater (part 4 of 4)",
+    "name": "Water, sewer and stormwater",
+    "about": "Sewer lateral maintenance, lateral certificates, nuisance repairs, violations, charges",
+    "part": 4,
+    "parts": 4,
+    "first": 3508,
+    "last": 3521,
+    "sections": 14
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-1.md",
+    "label": "Title 15. Buildings and construction (part 1 of 3)",
+    "name": "Buildings and construction",
+    "about": "Building permits, appeals board, inspections, occupancy certificates, fire code, flammable gases",
+    "part": 1,
+    "parts": 3,
+    "first": 3545,
+    "last": 3612,
+    "sections": 67
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-2.md",
+    "label": "Title 15. Buildings and construction (part 2 of 3)",
+    "name": "Buildings and construction",
+    "about": "Plumbing, mechanical and electrical codes, securing buildings, flood rules, liability insurance",
+    "part": 2,
+    "parts": 3,
+    "first": 3613,
+    "last": 3681,
+    "sections": 66
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-3.md",
+    "label": "Title 15. Buildings and construction (part 3 of 3)",
+    "name": "Buildings and construction",
+    "about": "Flood standards, permit fees, inspections, site safety, building numbers",
+    "part": 3,
+    "parts": 3,
+    "first": 3682,
+    "last": 3768,
+    "sections": 85
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-1.md",
+    "label": "Title 16. Development code and civil service (part 1 of 17)",
+    "name": "Development code and civil service",
+    "about": "Zoning districts, land use permits, overlay zones, mixed-use standards, design review",
+    "part": 1,
+    "parts": 17,
+    "first": 3789,
+    "last": 3842,
+    "sections": 52
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-2.md",
+    "label": "Title 16. Development code and civil service (part 2 of 17)",
+    "name": "Development code and civil service",
+    "about": "Accessory structures, height and setbacks, graffiti, open space, mixed-use buildings, incentives",
+    "part": 2,
+    "parts": 17,
+    "first": 3844,
+    "last": 3909,
+    "sections": 64
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-3.md",
+    "label": "Title 16. Development code and civil service (part 3 of 17)",
+    "name": "Development code and civil service",
+    "about": "Fence and wall heights, landscaping, water waste, noise limits, acoustical studies",
+    "part": 3,
+    "parts": 17,
+    "first": 3911,
+    "last": 3950,
+    "sections": 40
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-4.md",
+    "label": "Title 16. Development code and civil service (part 4 of 17)",
+    "name": "Development code and civil service",
+    "about": "Parking requirements, loading spaces, parking reductions, parkland dedication",
+    "part": 4,
+    "parts": 17,
+    "first": 3951,
+    "last": 3992,
+    "sections": 42
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-5.md",
+    "label": "Title 16. Development code and civil service (part 5 of 17)",
+    "name": "Development code and civil service",
+    "about": "Subdivision improvements, streets, drainage, utilities, street trees, heritage trees",
+    "part": 5,
+    "parts": 17,
+    "first": 3993,
+    "last": 4020,
+    "sections": 28
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-6.md",
+    "label": "Title 16. Development code and civil service (part 6 of 17)",
+    "name": "Development code and civil service",
+    "about": "Sign permits and standards, alcohol outlet distances, accessory uses",
+    "part": 6,
+    "parts": 17,
+    "first": 4021,
+    "last": 4047,
+    "sections": 26
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-7.md",
+    "label": "Title 16. Development code and civil service (part 7 of 17)",
+    "name": "Development code and civil service",
+    "about": "Animal rules, child care, home businesses, cannabis, massage, mini-storage, problem uses",
+    "part": 7,
+    "parts": 17,
+    "first": 4048,
+    "last": 4071,
+    "sections": 24
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-8.md",
+    "label": "Title 16. Development code and civil service (part 8 of 17)",
+    "name": "Development code and civil service",
+    "about": "Produce stands, urban farms, ADUs, service stations, tow yards, supportive housing, fees",
+    "part": 8,
+    "parts": 17,
+    "first": 4072,
+    "last": 4107,
+    "sections": 35
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-9.md",
+    "label": "Title 16. Development code and civil service (part 9 of 17)",
+    "name": "Development code and civil service",
+    "about": "Permit appeals, extensions, approval changes, development agreements, fines",
+    "part": 9,
+    "parts": 17,
+    "first": 4108,
+    "last": 4205,
+    "sections": 95
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-10.md",
+    "label": "Title 16. Development code and civil service (part 10 of 17)",
+    "name": "Development code and civil service",
+    "about": "Home occupations, approval conditions, specific plans, precise road plans, fines",
+    "part": 10,
+    "parts": 17,
+    "first": 4206,
+    "last": 4309,
+    "sections": 103
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-11.md",
+    "label": "Title 16. Development code and civil service (part 11 of 17)",
+    "name": "Development code and civil service",
+    "about": "Tentative and parcel maps, vesting maps, extensions, condominium rules",
+    "part": 11,
+    "parts": 17,
+    "first": 4310,
+    "last": 4373,
+    "sections": 62
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-12.md",
+    "label": "Title 16. Development code and civil service (part 12 of 17)",
+    "name": "Development code and civil service",
+    "about": "Lot mergers, surveys, annexations, landmarks, historic sites, violation penalties",
+    "part": 12,
+    "parts": 17,
+    "first": 4374,
+    "last": 4445,
+    "sections": 70
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-13.md",
+    "label": "Title 16. Development code and civil service (part 13 of 17)",
+    "name": "Development code and civil service",
+    "about": "Nonconforming uses and structures, redevelopment projects, Williamson Act contracts",
+    "part": 13,
+    "parts": 17,
+    "first": 4446,
+    "last": 4464,
+    "sections": 19
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-14.md",
+    "label": "Title 16. Development code and civil service (part 14 of 17)",
+    "name": "Development code and civil service",
+    "about": "Definitions of agriculture and other development terms",
+    "part": 14,
+    "parts": 17,
+    "first": 4465,
+    "last": 4465,
+    "sections": 1
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-15.md",
+    "label": "Title 16. Development code and civil service (part 15 of 17)",
+    "name": "Development code and civil service",
+    "about": "Use definitions, civil service classification, eligible lists, appeals",
+    "part": 15,
+    "parts": 17,
+    "first": 4466,
+    "last": 4531,
+    "sections": 44
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-16.md",
+    "label": "Title 16. Development code and civil service (part 16 of 17)",
+    "name": "Development code and civil service",
+    "about": "Hiring, probation, layoffs, performance reviews, sick leave, dismissals, police recruits",
+    "part": 16,
+    "parts": 17,
+    "first": 4533,
+    "last": 4649,
+    "sections": 100
+   },
+   {
+    "key": "16",
+    "file": "16-development-code-and-civil-service-17.md",
+    "label": "Title 16. Development code and civil service (part 17 of 17)",
+    "name": "Development code and civil service",
+    "about": "Promotional exams, eligible lists, police ranks, suspensions, investigations, roster cards",
+    "part": 17,
+    "parts": 17,
+    "first": 4650,
+    "last": 4752,
+    "sections": 79
+   },
+   {
+    "key": "b1",
+    "file": "b01-city-council-policy.md",
+    "label": "Title 1 (second numbering). City council policy",
+    "name": "City council policy",
+    "about": "Council policy purpose, procedures, responsibilities, relevant authority",
+    "first": 4771,
+    "last": 4774,
+    "sections": 4
+   },
+   {
+    "key": "b2",
+    "file": "b02-city-council-policy.md",
+    "label": "Title 2 (second numbering). City council policy",
+    "name": "City council policy",
+    "about": "Mayor duties, certificates, city flags and flagpoles, administrative approvals",
+    "first": 4781,
+    "last": 4883,
+    "sections": 44
+   },
+   {
+    "key": "b3",
+    "file": "b03-city-council-policy.md",
+    "label": "Title 3 (second numbering). City council policy",
+    "name": "City council policy",
+    "about": "Internal audit, compliance, member conduct, governance policies",
+    "first": 4884,
+    "last": 5009,
+    "sections": 61
+   },
+   {
+    "key": "b4",
+    "file": "b04-city-council-policy.md",
+    "label": "Title 4 (second numbering). City council policy",
+    "name": "City council policy",
+    "about": "Council meetings, public comment rules, councilmember conduct, enforcement",
+    "first": 5016,
+    "last": 5076,
+    "sections": 27
+   },
+   {
+    "key": "b5",
+    "file": "b05-city-council-policy.md",
+    "label": "Title 5 (second numbering). City council policy",
+    "name": "City council policy",
+    "about": "Financial management, internal controls, capital financing, community applications",
+    "first": 5084,
+    "last": 5146,
+    "sections": 36
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats four months or older need a city license, renewed when the rabies vaccine expires. Dogs in public places must be leashed, except service and police dogs.",
+    "sections": [
+     2160,
+     2164
+    ],
+    "cites": [
+     {
+      "n": 2160,
+      "name": "§ 6.04.090",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 2164,
+      "name": "§ 6.04.120",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set containers out after 6 p.m. the day before collection. Return them, out of view, by 11 p.m. on collection day. Hazardous waste and bulky items are excluded.",
+    "sections": [
+     2267,
+     2268
+    ],
+    "cites": [
+     {
+      "n": 2267,
+      "name": "§ 8.04.060",
+      "file": "08-garbage-nuisances-and-health-1.md"
+     },
+     {
+      "n": 2268,
+      "name": "§ 8.04.070",
+      "file": "08-garbage-nuisances-and-health-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unlawful to make loud, unnecessary or unusual noise that unreasonably disturbs a neighborhood. Time of day and nearness to sleeping homes count. Emergency work is exempt.",
+    "sections": [
+     2343,
+     2643
+    ],
+    "cites": [
+     {
+      "n": 2343,
+      "name": "§ 8.20.030",
+      "file": "08-garbage-nuisances-and-health-2.md"
+     },
+     {
+      "n": 2643,
+      "name": "§ 9.40.050",
+      "file": "09-public-peace-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Within front and street-side setbacks: 3 feet, or 4 feet if at least 33% open; decorative open iron or steel 5 feet (6 in Magnolia overlay). Elsewhere: 8 feet.",
+    "sections": [
+     3922,
+     3924
+    ],
+    "cites": [
+     {
+      "n": 3922,
+      "name": "§ 16.48.040",
+      "file": "16-development-code-and-civil-service-3.md"
+     },
+     {
+      "n": 3924,
+      "name": "A. Front and Street-Side Setbacks",
+      "file": "16-development-code-and-civil-service-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No height limit appears here. Council can declare weeds and wild grass a nuisance; the city may cut them and bill the cost as a lien on the land.",
+    "sections": [
+     2308
+    ],
+    "cites": [
+     {
+      "n": 2308,
+      "name": "Notice to destroy weeds and remove rubbish,…",
+      "file": "08-garbage-nuisances-and-health-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles may not be stored on public or private property under Chapter 8.12. Vehicles under $200 can be removed after 12 days' notice on farm or non-home land.",
+    "sections": [
+     3969,
+     2330
+    ],
+    "cites": [
+     {
+      "n": 3969,
+      "name": "§ 16.64.090",
+      "file": "16-development-code-and-civil-service-4.md"
+     },
+     {
+      "n": 2330,
+      "name": "§ 8.12.130",
+      "file": "08-garbage-nuisances-and-health-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, with a home occupation permit. Use up to 10 percent of your home; no on-site sales; client visits limited. Auto repair, massage and medical offices are banned.",
+    "sections": [
+     4060,
+     4211
+    ],
+    "cites": [
+     {
+      "n": 4060,
+      "name": "§ 16.80.160",
+      "file": "16-development-code-and-civil-service-7.md"
+     },
+     {
+      "n": 4211,
+      "name": "§ 16.132.060",
+      "file": "16-development-code-and-civil-service-10.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes, for solicitors and peddlers: $50 a year, $15 a quarter or $5 a day, plus an application. Solicitors must wear an ID card.",
+    "sections": [
+     1470,
+     1469
+    ],
+    "cites": [
+     {
+      "n": 1470,
+      "name": "§ 5.08.270",
+      "file": "05-business-licenses-and-permits-1.md"
+     },
+     {
+      "n": 1469,
+      "name": "§ 5.08.260",
+      "file": "05-business-licenses-and-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "No pools in front yards. In-ground pools: at least 3 feet from property lines. Drain to sanitary sewer, not storm drains. Pools over 24 inches deep: fencing on permit plans.",
+    "sections": [
+     3881,
+     3748,
+     3311
+    ],
+    "cites": [
+     {
+      "n": 3881,
+      "name": "A. Required Setbacks. All setbacks are measured…",
+      "file": "16-development-code-and-civil-service-2.md"
+     },
+     {
+      "n": 3748,
+      "name": "§ 15.64.030",
+      "file": "15-buildings-and-construction-3.md"
+     },
+     {
+      "n": 3311,
+      "name": "§ 13.08.180",
+      "file": "13-water-sewer-and-stormwater-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds, garages and other detached accessory structures need a permitted main building on the lot and must meet zoning setbacks and height limits. Attached ones follow the main building's rules.",
+    "sections": [
+     3859,
+     3877
+    ],
+    "cites": [
+     {
+      "n": 3859,
+      "name": "§ 16.36.035",
+      "file": "16-development-code-and-civil-service-2.md"
+     },
+     {
+      "n": 3877,
+      "name": "§ 16.36.110",
+      "file": "16-development-code-and-civil-service-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Sleeping in an RV on public streets is unlawful 10 p.m. to 6 a.m. Residential zones bar RVs and boats in front or side yards.",
+    "sections": [
+     1860,
+     3969
+    ],
+    "cites": [
+     {
+      "n": 1860,
+      "name": "§ 5.76.230",
+      "file": "05-business-licenses-and-permits-5.md"
+     },
+     {
+      "n": 3969,
+      "name": "§ 16.64.090",
+      "file": "16-development-code-and-civil-service-4.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Car-sleeping on public streets is unlawful 10 p.m. to 6 a.m. No camping near critical infrastructure, in wildfire risk areas, or on City land not designated for camping.",
+    "sections": [
+     2574,
+     1860
+    ],
+    "cites": [
+     {
+      "n": 2574,
+      "name": "§ 8.100.030",
+      "file": "08-garbage-nuisances-and-health-4.md"
+     },
+     {
+      "n": 1860,
+      "name": "§ 5.76.230",
+      "file": "05-business-licenses-and-permits-5.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes. Minors under 18 may not be in public places 11 p.m. to 6 a.m. (or school hours for some), unless with an adult or going to a legitimate activity.",
+    "sections": [
+     2615,
+     2613
+    ],
+    "cites": [
+     {
+      "n": 2615,
+      "name": "§ 9.24.030",
+      "file": "09-public-peace-and-conduct.md"
+     },
+     {
+      "n": 2613,
+      "name": "§ 9.24.020",
+      "file": "09-public-peace-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is unlawful where posted No Smoking signs appear at City, park or school sites such as libraries and recreation facilities. The text does not mention vaping.",
+    "sections": [
+     2641
+    ],
+    "cites": [
+     {
+      "n": 2641,
+      "name": "§ 9.40.030",
+      "file": "09-public-peace-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Adults caring for minors and social hosts are strictly liable for unlawful fireworks use they allow.",
+    "sections": [
+     2556
+    ],
+    "cites": [
+     {
+      "n": 2556,
+      "name": "§ 8.92.140",
+      "file": "08-garbage-nuisances-and-health-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs declared potentially dangerous or vicious under Chapter 6.08 need a city tag and yearly fee. Fines up to $500, or $1,000 if vicious. No breed rule appears here.",
+    "sections": [
+     2160,
+     2231
+    ],
+    "cites": [
+     {
+      "n": 2160,
+      "name": "§ 6.04.090",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 2231,
+      "name": "§ 6.08.230",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by chapter. Under 5.84, fines are $50, $100, then $250 in a year; a fourth violation is a misdemeanor up to $1,000 or six months.",
+    "sections": [
+     1911
+    ],
+    "cites": [
+     {
+      "n": 1911,
+      "name": "§ 5.84.020",
+      "file": "05-business-licenses-and-permits-6.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe or abandoned buildings are public nuisances. Owners get written notice and must repair, rehabilitate, demolish or remove them under the Dangerous Buildings Code. Unsafe buildings can be posted.",
+    "sections": [
+     3557
+    ],
+    "cites": [
+     {
+      "n": 3557,
+      "name": "§ 15.04.130",
+      "file": "15-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Roosters and cockerels are banned in city limits. Hens are governed by Table 3-14's per-site limits and lot sizes; the poultry row is cut off here.",
+    "sections": [
+     4049
+    ],
+    "cites": [
+     {
+      "n": 4049,
+      "name": "A. Pre-Existing Uses",
+      "file": "16-development-code-and-civil-service-7.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "garage-sales",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The California Building and Fire Codes, as amended locally, are adopted by reference in § 15.24.030."
+  ],
+  "topics": {
+   "pets-and-animals": 93,
+   "yards-and-weeds": 54,
+   "fences": 19,
+   "noise": 35,
+   "trash-and-burning": 69,
+   "parking-and-vehicles": 239,
+   "traffic": 251,
+   "streets-and-sidewalks": 241,
+   "building-and-permits": 208,
+   "zoning": 596,
+   "housing-and-rentals": 128,
+   "nuisances": 206,
+   "home-business": 12,
+   "business-licenses": 828,
+   "alcohol-and-tobacco": 41,
+   "fire-and-fireworks": 52,
+   "signs": 47,
+   "utilities": 413,
+   "taxes-and-fees": 803,
+   "parks-and-public-property": 118,
+   "public-offenses": 280,
+   "health": 172,
+   "emergencies": 80,
+   "enforcement": 620,
+   "government": 1232
+  }
+ }
+}

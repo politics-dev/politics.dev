@@ -1,0 +1,390 @@
+{
+ "us-ak-denali-borough/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 731,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter preamble stating home rule and local government purposes",
+    "first": 11,
+    "last": 11,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-borough-name-and-powers.md",
+    "label": "Title 1. Borough name and powers",
+    "name": "Borough name and powers",
+    "about": "Borough name, boundaries, powers, intergovernmental relations, publish definition",
+    "first": 12,
+    "last": 16,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-borough-assembly.md",
+    "label": "Title 2. Borough assembly",
+    "name": "Borough assembly",
+    "about": "Assembly composition, member qualifications, vacancies, meetings, prohibitions, investigations, clerk",
+    "first": 18,
+    "last": 27,
+    "sections": 10
+   },
+   {
+    "key": "3",
+    "file": "03-ordinances-and-resolutions.md",
+    "label": "Title 3. Ordinances and resolutions",
+    "name": "Ordinances and resolutions",
+    "about": "Ordinance form and procedure, emergency ordinances, codes of regulation, resolutions, rules",
+    "first": 29,
+    "last": 36,
+    "sections": 8
+   },
+   {
+    "key": "4",
+    "file": "04-mayor.md",
+    "label": "Title 4. Mayor",
+    "name": "Mayor",
+    "about": "Mayor as executive, veto power, election and term, vacancies, pro tempore, salary",
+    "first": 37,
+    "last": 43,
+    "sections": 7
+   },
+   {
+    "key": "5",
+    "file": "05-elections.md",
+    "label": "Title 5. Elections",
+    "name": "Elections",
+    "about": "Regular and special elections, notice of elections, election requirements",
+    "first": 45,
+    "last": 45,
+    "sections": 1
+   },
+   {
+    "key": "6",
+    "file": "06-initiative-referendum-and-recall.md",
+    "label": "Title 6. Initiative, referendum and recall",
+    "name": "Initiative, referendum and recall",
+    "about": "Initiative and referendum powers, recall procedures",
+    "first": 47,
+    "last": 49,
+    "sections": 3
+   },
+   {
+    "key": "8",
+    "file": "08-public-schools.md",
+    "label": "Title 8. Public schools",
+    "name": "Public schools",
+    "about": "School system, school board of nine members, school budget, joint conference",
+    "first": 51,
+    "last": 54,
+    "sections": 4
+   },
+   {
+    "key": "9",
+    "file": "09-borough-budget.md",
+    "label": "Title 9. Borough budget",
+    "name": "Borough budget",
+    "about": "Fiscal year, budget submission, capital program, purchasing, audits, investment fund",
+    "first": 56,
+    "last": 65,
+    "sections": 10
+   },
+   {
+    "key": "10",
+    "file": "10-borrowing-and-bonds.md",
+    "label": "Title 10. Borrowing and bonds",
+    "name": "Borrowing and bonds",
+    "about": "Borrowing limits, bond elections, bond sales, challenges, investment profits",
+    "first": 67,
+    "last": 73,
+    "sections": 7
+   },
+   {
+    "key": "11",
+    "file": "11-taxes-and-tax-procedures.md",
+    "label": "Title 11. Taxes and tax procedures",
+    "name": "Taxes and tax procedures",
+    "about": "Tax procedures, private interests taxable, property tax, severance tax on resources",
+    "first": 75,
+    "last": 77,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-service-areas.md",
+    "label": "Title 12. Service areas",
+    "name": "Service areas",
+    "about": "Service area creation, criteria, financing, higher service levels",
+    "first": 79,
+    "last": 82,
+    "sections": 4
+   },
+   {
+    "key": "13",
+    "file": "13-local-improvements-and-assessments.md",
+    "label": "Title 13. Local improvements and assessments",
+    "name": "Local improvements and assessments",
+    "about": "Local improvement procedure, benefit assessments, liens, protests, property liable, receipts",
+    "first": 84,
+    "last": 91,
+    "sections": 8
+   },
+   {
+    "key": "14",
+    "file": "14-charter-amendments.md",
+    "label": "Title 14. Charter amendments",
+    "name": "Charter amendments",
+    "about": "Charter amendment proposals, elections, effective dates",
+    "first": 93,
+    "last": 95,
+    "sections": 3
+   },
+   {
+    "key": "15",
+    "file": "15-conflicts-of-interest.md",
+    "label": "Title 15. Conflicts of interest",
+    "name": "Conflicts of interest",
+    "about": "Personal financial interests, prohibitions, surety bonds",
+    "first": 97,
+    "last": 100,
+    "sections": 4
+   },
+   {
+    "key": "17",
+    "file": "17-school-board-transition.md",
+    "label": "Title 17. School board transition",
+    "name": "School board transition",
+    "about": "Transition to school board, continued employment, assets and liabilities, pending actions",
+    "first": 102,
+    "last": 106,
+    "sections": 5
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-general-rules-and-records.md",
+    "label": "Title 1 (second numbering). Code general rules and records",
+    "name": "Code general rules and records",
+    "about": "Code adoption, penalties, ordinance rules, public records, petitions, service areas",
+    "first": 109,
+    "last": 180,
+    "sections": 71
+   },
+   {
+    "key": "b2",
+    "file": "b02-assembly-rules-and-ethics.md",
+    "label": "Title 2 (second numbering). Assembly rules and ethics",
+    "name": "Assembly rules and ethics",
+    "about": "Assembly composition, oath, financial disclosure, mayor duties, meetings, motions, personal interests",
+    "first": 188,
+    "last": 285,
+    "sections": 93
+   },
+   {
+    "key": "b3",
+    "file": "b03-budget-taxes-and-purchasing-1.md",
+    "label": "Title 3 (second numbering). Budget, taxes and purchasing (part 1 of 2)",
+    "name": "Budget, taxes and purchasing",
+    "about": "Budget revenues, reserve funds, grants, road improvement program, sales tax",
+    "part": 1,
+    "parts": 2,
+    "first": 291,
+    "last": 360,
+    "sections": 67
+   },
+   {
+    "key": "b3",
+    "file": "b03-budget-taxes-and-purchasing-2.md",
+    "label": "Title 3 (second numbering). Budget, taxes and purchasing (part 2 of 2)",
+    "name": "Budget, taxes and purchasing",
+    "about": "Tax penalties, liens, appeals, bid procedures, bidder lists, contract provisions",
+    "part": 2,
+    "parts": 2,
+    "first": 361,
+    "last": 440,
+    "sections": 76
+   },
+   {
+    "key": "b4",
+    "file": "b04-land-management.md",
+    "label": "Title 4 (second numbering). Land management",
+    "name": "Land management",
+    "about": "Land management fund, inventory, buffers, eminent domain, permits, land sales and leases",
+    "first": 442,
+    "last": 519,
+    "sections": 78
+   },
+   {
+    "key": "b5",
+    "file": "b05-school-board.md",
+    "label": "Title 5 (second numbering). School board",
+    "name": "School board",
+    "about": "School board composition, vacancies, powers, terms, funds, appeals",
+    "first": 522,
+    "last": 594,
+    "sections": 67
+   },
+   {
+    "key": "b6",
+    "file": "b06-solid-waste-and-landfill.md",
+    "label": "Title 6 (second numbering). Solid waste and landfill",
+    "name": "Solid waste and landfill",
+    "about": "Solid waste purpose, permits, fees, inspections, landfill operations, waste separation, fund",
+    "first": 597,
+    "last": 617,
+    "sections": 21
+   },
+   {
+    "key": "b7",
+    "file": "b07-alcohol-sales.md",
+    "label": "Title 7 (second numbering). Alcohol sales",
+    "name": "Alcohol sales",
+    "about": "Alcohol sales hours, clearing licensed premises, presence during closing hours",
+    "first": 620,
+    "last": 624,
+    "sections": 5
+   },
+   {
+    "key": "b8",
+    "file": "b08-elections-and-ballots.md",
+    "label": "Title 8 (second numbering). Elections and ballots",
+    "name": "Elections and ballots",
+    "about": "Voter residence, election judges, mail ballots, early voting, canvass, election contests",
+    "first": 629,
+    "last": 716,
+    "sections": 87
+   },
+   {
+    "key": "b9",
+    "file": "b09-subdivisions-and-addresses.md",
+    "label": "Title 9 (second numbering). Subdivisions and addresses",
+    "name": "Subdivisions and addresses",
+    "about": "Plat standards, road design, variances, street names, addresses, zoning districts, violations",
+    "first": 719,
+    "last": 801,
+    "sections": 81
+   },
+   {
+    "key": "b10",
+    "file": "b10-motor-vehicle-registration.md",
+    "label": "Title 10 (second numbering). Motor vehicle registration",
+    "name": "Motor vehicle registration",
+    "about": "Permanent registration of vehicles older than eight years, noncommercial trailers",
+    "first": 804,
+    "last": 806,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a house or room for paying overnight stays makes you an operator. Register before renting, then by January 1 yearly (April 1 if seasonal). Collect the overnight tax from guests.",
+    "sections": [
+     346,
+     348,
+     341
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 3.25.060",
+      "file": "b03-budget-taxes-and-purchasing-1.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 3.25.080",
+      "file": "b03-budget-taxes-and-purchasing-1.md"
+     },
+     {
+      "n": 341,
+      "name": "§ 3.25.010",
+      "file": "b03-budget-taxes-and-purchasing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "On borough-owned land, camping for 14 days or less is an allowed low-impact use. The borough can restrict it for safety.",
+    "sections": [
+     450
+    ],
+    "cites": [
+     {
+      "n": 450,
+      "name": "§ 4.01.040",
+      "file": "b04-land-management.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a code section is a noncriminal offense with a fine up to $300, unless that section sets its own penalty. No jury trial or appointed lawyer.",
+    "sections": [
+     117
+    ],
+    "cites": [
+     {
+      "n": 117,
+      "name": "§ 1.05.060",
+      "file": "b01-code-general-rules-and-records.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "door-to-door",
+   "curfew",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "trash-and-burning": 23,
+   "parking-and-vehicles": 2,
+   "streets-and-sidewalks": 50,
+   "building-and-permits": 5,
+   "zoning": 67,
+   "housing-and-rentals": 2,
+   "nuisances": 2,
+   "business-licenses": 10,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 4,
+   "utilities": 5,
+   "taxes-and-fees": 105,
+   "parks-and-public-property": 47,
+   "public-offenses": 2,
+   "health": 3,
+   "emergencies": 5,
+   "enforcement": 79,
+   "government": 489
+  }
+ }
+}

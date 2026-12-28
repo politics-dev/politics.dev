@@ -1,0 +1,661 @@
+{
+ "us-al-union-springs/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 855,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance 268 adopting the code, council resolution text",
+    "first": 13,
+    "last": 13,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, rules of construction, saving clause, general penalty, amendments",
+    "first": 23,
+    "last": 34,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-council-rules-and-alcohol-sales.md",
+    "label": "Chapter 2. Council rules and alcohol sales",
+    "name": "Council rules and alcohol sales",
+    "about": "Council meetings and pay, electronic votes, alcohol sales, minimum drinking age, Sunday sales",
+    "first": 38,
+    "last": 88,
+    "sections": 48
+   },
+   {
+    "key": "3",
+    "file": "03-animals.md",
+    "label": "Chapter 3. Animals",
+    "name": "Animals",
+    "about": "Animals at large, vaccination, rabies, animal tags, humane shelter, impounding",
+    "first": 92,
+    "last": 104,
+    "sections": 13
+   },
+   {
+    "key": "4",
+    "file": "04-building-code.md",
+    "label": "Chapter 4. Building code",
+    "name": "Building code",
+    "about": "Building code adoption, building inspector, signs on poles, flood protection, fees",
+    "first": 107,
+    "last": 115,
+    "sections": 9
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-taxes.md",
+    "label": "Chapter 5. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Business license tax, sales tax, wholesale beer, wine licenses, refunds, penalties",
+    "first": 125,
+    "last": 215,
+    "sections": 87
+   },
+   {
+    "key": "6",
+    "file": "06-civil-defense.md",
+    "label": "Chapter 6. Civil defense",
+    "name": "Civil defense",
+    "about": "Civil defense organization, director, survival plans, volunteer compensation",
+    "first": 217,
+    "last": 222,
+    "sections": 6
+   },
+   {
+    "key": "7",
+    "file": "07-municipal-court.md",
+    "label": "Chapter 7. Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, judge, prosecutor, indigent defense, warrants, appeals, fees",
+    "first": 226,
+    "last": 253,
+    "sections": 27
+   },
+   {
+    "key": "8",
+    "file": "08-fire-and-flood-prevention.md",
+    "label": "Chapter 8. Fire and flood prevention",
+    "name": "Fire and flood prevention",
+    "about": "Fire prevention code, flood hazard permits, floodways, variances, penalties",
+    "first": 256,
+    "last": 286,
+    "sections": 28
+   },
+   {
+    "key": "9",
+    "file": "09-inspections-and-nuisances.md",
+    "label": "Chapter 9. Inspections and nuisances",
+    "name": "Inspections and nuisances",
+    "about": "Property inspections, weeds, refuse dumping, abandoned vehicles, unsafe buildings, toilets",
+    "first": 294,
+    "last": 346,
+    "sections": 50
+   },
+   {
+    "key": "10",
+    "file": "10-mobile-homes-and-housing.md",
+    "label": "Chapter 10. Mobile homes and housing",
+    "name": "Mobile homes and housing",
+    "about": "Housing code, mobile home permits, mobile home parks, licenses, animals",
+    "first": 352,
+    "last": 391,
+    "sections": 40
+   },
+   {
+    "key": "11",
+    "file": "11-utilities-and-garbage.md",
+    "label": "Chapter 11. Utilities and garbage",
+    "name": "Utilities and garbage",
+    "about": "Utility board franchise, sewer use and connections, garbage service, sewer charges",
+    "first": 396,
+    "last": 430,
+    "sections": 33
+   },
+   {
+    "key": "12",
+    "file": "12-crimes-housing-and-cemeteries.md",
+    "label": "Chapter 12. Crimes, housing and cemeteries",
+    "name": "Crimes, housing and cemeteries",
+    "about": "Misdemeanors, housing discrimination, firearms, stalking, burials, cemetery lots",
+    "first": 435,
+    "last": 463,
+    "sections": 29
+   },
+   {
+    "key": "13",
+    "file": "13-city-employee-retirement.md",
+    "label": "Chapter 13. City employee retirement",
+    "name": "City employee retirement",
+    "about": "Personnel policy, state retirement system, social security coverage",
+    "first": 466,
+    "last": 474,
+    "sections": 8
+   },
+   {
+    "key": "14",
+    "file": "14-planning-commission.md",
+    "label": "Chapter 14. Planning commission",
+    "name": "Planning commission",
+    "about": "Planning commission powers, master plan, council authority",
+    "first": 477,
+    "last": 480,
+    "sections": 4
+   },
+   {
+    "key": "15",
+    "file": "15-building-numbers-and-signs.md",
+    "label": "Chapter 15. Building numbers and signs",
+    "name": "Building numbers and signs",
+    "about": "Building numbering, utility placement, signs on poles and trees, satellite dishes",
+    "first": 483,
+    "last": 486,
+    "sections": 4
+   },
+   {
+    "key": "16",
+    "file": "16-traffic-and-speed-limits.md",
+    "label": "Chapter 16. Traffic and speed limits",
+    "name": "Traffic and speed limits",
+    "about": "State traffic law, speed limits, truck routes, sidewalk skating, parking, impounding vehicles",
+    "first": 489,
+    "last": 509,
+    "sections": 21
+   },
+   {
+    "key": "17",
+    "file": "17-trees-and-tree-committee.md",
+    "label": "Chapter 17. Trees and tree committee",
+    "name": "Trees and tree committee",
+    "about": "City tree committee, planting species and spacing, tree topping, removal, arborist licenses",
+    "first": 513,
+    "last": 533,
+    "sections": 21
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-1.md",
+    "label": "Chapter 18. Zoning code (part 1 of 4)",
+    "name": "Zoning code",
+    "about": "Zoning districts, lot sizes, accessory buildings, animals, use table, building height",
+    "part": 1,
+    "parts": 4,
+    "first": 540,
+    "last": 672,
+    "sections": 116
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-2.md",
+    "label": "Chapter 18. Zoning code (part 2 of 4)",
+    "name": "Zoning code",
+    "about": "Historic and flood overlays, landscaping, fencing, drainage, RV parks, design guidelines",
+    "part": 2,
+    "parts": 4,
+    "first": 673,
+    "last": 765,
+    "sections": 92
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-3.md",
+    "label": "Chapter 18. Zoning code (part 3 of 4)",
+    "name": "Zoning code",
+    "about": "Signs, home occupations, tree protection, communication towers, parking, nonconforming uses",
+    "part": 3,
+    "parts": 4,
+    "first": 766,
+    "last": 846,
+    "sections": 81
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-4.md",
+    "label": "Chapter 18. Zoning code (part 4 of 4)",
+    "name": "Zoning code",
+    "about": "Site plans, occupancy certificates, board of appeals, variances, special exceptions, fees",
+    "part": 4,
+    "parts": 4,
+    "first": 847,
+    "last": 877,
+    "sections": 31
+   },
+   {
+    "key": "b1",
+    "file": "b01-subdivision-regulations.md",
+    "label": "Chapter 1 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Planning commission authority and title of subdivision regulations",
+    "first": 880,
+    "last": 881,
+    "sections": 2
+   },
+   {
+    "key": "b2",
+    "file": "b02-subdivision-regulations.md",
+    "label": "Chapter 2 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Purpose, policy and jurisdiction of subdivision rules",
+    "first": 882,
+    "last": 884,
+    "sections": 3
+   },
+   {
+    "key": "b3",
+    "file": "b03-subdivision-regulations.md",
+    "label": "Chapter 3 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Definitions, word usage, what counts as a subdivision",
+    "first": 885,
+    "last": 888,
+    "sections": 4
+   },
+   {
+    "key": "b4",
+    "file": "b04-subdivision-regulations.md",
+    "label": "Chapter 4 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat approval, sketch, preliminary and final plat submissions",
+    "first": 889,
+    "last": 900,
+    "sections": 12
+   },
+   {
+    "key": "b5",
+    "file": "b05-subdivision-regulations.md",
+    "label": "Chapter 5 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat standards, street plan, blocks, lots, easements, population density",
+    "first": 901,
+    "last": 914,
+    "sections": 14
+   },
+   {
+    "key": "b6",
+    "file": "b06-subdivision-regulations.md",
+    "label": "Chapter 6 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Streets, curbs, sidewalks, pedestrian access, water facilities, reference points",
+    "first": 915,
+    "last": 922,
+    "sections": 8
+   },
+   {
+    "key": "b7",
+    "file": "b07-subdivision-regulations.md",
+    "label": "Chapter 7 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Completing improvements, guarantees, time limits before final plat",
+    "first": 923,
+    "last": 925,
+    "sections": 3
+   },
+   {
+    "key": "b8",
+    "file": "b08-subdivision-regulations.md",
+    "label": "Chapter 8 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Interpretation, conflicts, severability, amendments, plat vacation, violations, penalties",
+    "first": 926,
+    "last": 937,
+    "sections": 12
+   },
+   {
+    "key": "b9",
+    "file": "b09-subdivision-regulations.md",
+    "label": "Chapter 9 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Procedures, conditions, experimental subdivisions, planned unit developments",
+    "first": 938,
+    "last": 944,
+    "sections": 7
+   },
+   {
+    "key": "b10",
+    "file": "b10-subdivision-regulations.md",
+    "label": "Chapter 10 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plan forms, dedication and certificate forms, extraterritorial jurisdiction appendix",
+    "first": 945,
+    "last": 966,
+    "sections": 21
+   },
+   {
+    "key": "b11",
+    "file": "b11-subdivision-regulations.md",
+    "label": "Chapter 11 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Planning jurisdiction outside city, plat approval procedure, penalties, building permits",
+    "first": 968,
+    "last": 975,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage goes only in containers the solid waste contractor provides; putting it elsewhere violates the code. Refuse may not be swept or thrown onto streets, sidewalks or others' property.",
+    "sections": [
+     411,
+     303
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "§ 11-42",
+      "file": "11-utilities-and-garbage.md"
+     },
+     {
+      "n": 303,
+      "name": "§ 9-22",
+      "file": "09-inspections-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs within city limits must be vaccinated under state law. A dog found at large without a collar, harness or tags may be seized, and impounded if not redeemed within ten days.",
+    "sections": [
+     95,
+     96
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "§ 3-22",
+      "file": "03-animals.md"
+     },
+     {
+      "n": 96,
+      "name": "§ 3-23",
+      "file": "03-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable, loud or disturbing noise that harms health, comfort or repose is a nuisance in the city and police jurisdiction. Horns, pile drivers and noisy blowers are listed examples.",
+    "sections": [
+     297,
+     298
+    ],
+    "cites": [
+     {
+      "n": 297,
+      "name": "§ 9-4",
+      "file": "09-inspections-and-nuisances.md"
+     },
+     {
+      "n": 298,
+      "name": "§ 9-5",
+      "file": "09-inspections-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Off-premises advertising signs need a building permit from the zoning administrator. Foundations and accessory structures also need one when the city building code requires it.",
+    "sections": [
+     802,
+     367
+    ],
+    "cites": [
+     {
+      "n": 802,
+      "name": "§ 11.9.8",
+      "file": "18-zoning-code-3.md"
+     },
+     {
+      "n": 367,
+      "name": "§ 10-35",
+      "file": "10-mobile-homes-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A partly dismantled, non-operating, wrecked or junked vehicle may not stay on a property more than 72 hours. Enclosed buildings, lawful businesses and city storage are exempt.",
+    "sections": [
+     318
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "§ 9-43",
+      "file": "09-inspections-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not loiter or play in public places from 11 p.m. to 6 a.m. unless with a parent or on school, work, or other listed errands. Parents may not allow it.",
+    "sections": [
+     456
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 12-38",
+      "file": "12-crimes-housing-and-cemeteries.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations carry a fine of $1 to $500 and up to six months in jail, at the court's discretion.",
+    "sections": [
+     31
+    ],
+    "cites": [
+     {
+      "n": 31,
+      "name": "§ 1-8",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Bonfires and outdoor rubbish fires are banned in the city and police jurisdiction. A written permit to burn from the mayor or fire chief is the exception.",
+    "sections": [
+     315
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 9-40",
+      "file": "09-inspections-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and yard sales need a city yard sale permit. Exempt: court-ordered sales, nonprofit crafts shows, licensed merchants, and up to five named items not displayed in a yard.",
+    "sections": [
+     449,
+     452,
+     448
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 12-27",
+      "file": "12-crimes-housing-and-cemeteries.md"
+     },
+     {
+      "n": 452,
+      "name": "§ 12-30",
+      "file": "12-crimes-housing-and-cemeteries.md"
+     },
+     {
+      "n": 448,
+      "name": "§ 12-26",
+      "file": "12-crimes-housing-and-cemeteries.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed where the use table permits. Only resident family may work there, using up to 25 percent of heated floor area (500 sq ft cap), with no outside sign.",
+    "sections": [
+     742,
+     791
+    ],
+    "cites": [
+     {
+      "n": 742,
+      "name": "§ 8.5.3",
+      "file": "18-zoning-code-2.md"
+     },
+     {
+      "n": 791,
+      "name": "§ 11.6",
+      "file": "18-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Major recreational vehicles and trailers may not park in a required front yard in residential districts. On a residential lot, living or sleeping in one is limited to 21 days.",
+    "sections": [
+     602
+    ],
+    "cites": [
+     {
+      "n": 602,
+      "name": "§ 4.12",
+      "file": "18-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Licensed peddlers and transient merchants may sell only at the locations listed in § 5-78, which names one vacant lot on East Conecuh Street.",
+    "sections": [
+     196
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 5-78",
+      "file": "05-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In flood hazard areas, a shed or garage worth $3,000 or less must be anchored and not used for living, sleeping or cooking. Accessory structures may need a building permit.",
+    "sections": [
+     723,
+     367
+    ],
+    "cites": [
+     {
+      "n": 723,
+      "name": "Zoning",
+      "file": "18-zoning-code-2.md"
+     },
+     {
+      "n": 367,
+      "name": "§ 10-35",
+      "file": "10-mobile-homes-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds the council finds a public nuisance may be cut by the city after a hearing, with notice by certified mail 30 days ahead.",
+    "sections": [
+     311,
+     313
+    ],
+    "cites": [
+     {
+      "n": 311,
+      "name": "§ 9-32",
+      "file": "09-inspections-and-nuisances.md"
+     },
+     {
+      "n": 313,
+      "name": "§ 9-34",
+      "file": "09-inspections-and-nuisances.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Building, electrical, plumbing, mechanical, gas, swimming pool and fire codes, editions from 1976 to 1979, adopted by Ordinance No. 268: § 4-1(1).",
+   "Alabama traffic laws and state Department of Public Safety rules on vehicle operation, adopted by reference: § 16-1.",
+   "FEMA Flood Insurance Study (dated Nov. 3, 2008) and flood maps for flood hazard areas: § 8.5-7."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 47,
+   "fences": 7,
+   "noise": 3,
+   "trash-and-burning": 23,
+   "parking-and-vehicles": 37,
+   "traffic": 22,
+   "streets-and-sidewalks": 40,
+   "building-and-permits": 55,
+   "zoning": 316,
+   "housing-and-rentals": 71,
+   "nuisances": 18,
+   "home-business": 11,
+   "business-licenses": 63,
+   "alcohol-and-tobacco": 28,
+   "fire-and-fireworks": 6,
+   "signs": 34,
+   "utilities": 64,
+   "taxes-and-fees": 59,
+   "parks-and-public-property": 10,
+   "public-offenses": 20,
+   "health": 36,
+   "emergencies": 43,
+   "enforcement": 81,
+   "government": 151
+  }
+ }
+}

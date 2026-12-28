@@ -1,0 +1,1000 @@
+{
+ "us-ar-little-rock/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 2032,
+  "filter": false,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adopting the city's new code, repeals, penalties, amendment process, effective date",
+    "first": 51,
+    "last": 51,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Rules of construction, amendments, severability, penalties for violations, continued ordinances",
+    "first": 61,
+    "last": 73,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-1.md",
+    "label": "Chapter 2. City government (part 1 of 2)",
+    "name": "City government",
+    "about": "Board rules, civil service, director pay, budgets, bids, financial reports",
+    "part": 1,
+    "parts": 2,
+    "first": 111,
+    "last": 204,
+    "sections": 91
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-2.md",
+    "label": "Chapter 2. City government (part 2 of 2)",
+    "name": "City government",
+    "about": "Appropriation limits, capital and cash management, commission powers, utility relocation, gifts",
+    "part": 2,
+    "parts": 2,
+    "first": 205,
+    "last": 290,
+    "sections": 79
+   },
+   {
+    "key": "3",
+    "file": "03-alarm-systems.md",
+    "label": "Chapter 3. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Alarm permits, user and installer duties, monitoring companies, civil penalties, appeals",
+    "first": 293,
+    "last": 311,
+    "sections": 18
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-and-licenses.md",
+    "label": "Chapter 4. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Alcohol permits, private clubs, sale hours, sales near schools, minors",
+    "first": 329,
+    "last": 361,
+    "sections": 29
+   },
+   {
+    "key": "5",
+    "file": "05-ambulance-service.md",
+    "label": "Chapter 5. Ambulance service",
+    "name": "Ambulance service",
+    "about": "Ambulance authority, board control, medical oversight, first responders, dispatch certification, fees",
+    "first": 367,
+    "last": 403,
+    "sections": 34
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal cruelty, rabies control, dangerous dogs, livestock and fowl, kennels, pet shops",
+    "first": 408,
+    "last": 440,
+    "sections": 31
+   },
+   {
+    "key": "7",
+    "file": "07-airport.md",
+    "label": "Chapter 7. Airport",
+    "name": "Airport",
+    "about": "Airport commission, zone height limits, business licenses, vehicle permits, penalties",
+    "first": 443,
+    "last": 477,
+    "sections": 34
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-housing-codes-1.md",
+    "label": "Chapter 8. Building and housing codes (part 1 of 3)",
+    "name": "Building and housing codes",
+    "about": "Residential code, homeowner permits, contractor licenses, inspections, license suspension",
+    "part": 1,
+    "parts": 3,
+    "first": 507,
+    "last": 578,
+    "sections": 61
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-housing-codes-2.md",
+    "label": "Chapter 8. Building and housing codes (part 2 of 3)",
+    "name": "Building and housing codes",
+    "about": "Housing maintenance standards, sanitation, windows and screens, plumbing inspectors, contractor licenses",
+    "part": 2,
+    "parts": 3,
+    "first": 581,
+    "last": 652,
+    "sections": 69
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-housing-codes-3.md",
+    "label": "Chapter 8. Building and housing codes (part 3 of 3)",
+    "name": "Building and housing codes",
+    "about": "Rental inspections and certificates, permit fees, pool drainage, duct testing",
+    "part": 3,
+    "parts": 3,
+    "first": 653,
+    "last": 719,
+    "sections": 63
+   },
+   {
+    "key": "9",
+    "file": "09-cemeteries.md",
+    "label": "Chapter 9. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Cemetery permits, lot prices and sales, trespass and desecration, cemetery sections, records",
+    "first": 729,
+    "last": 770,
+    "sections": 36
+   },
+   {
+    "key": "11",
+    "file": "11-emergency-management.md",
+    "label": "Chapter 11. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency services director, emergency powers, contracts and grants, emergency vehicles, oaths",
+    "first": 773,
+    "last": 789,
+    "sections": 17
+   },
+   {
+    "key": "12",
+    "file": "12-fire-prevention.md",
+    "label": "Chapter 12. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Open burning permits, trash burning, fire hydrants, flammable tanks, alarm fees, inspections",
+    "first": 795,
+    "last": 820,
+    "sections": 23
+   },
+   {
+    "key": "13",
+    "file": "13-flood-damage-prevention.md",
+    "label": "Chapter 13. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain administrator, development permits, variances, appeal board, flood zone standards",
+    "first": 827,
+    "last": 837,
+    "sections": 11
+   },
+   {
+    "key": "14",
+    "file": "14-smoking-and-tobacco.md",
+    "label": "Chapter 14. Smoking and tobacco",
+    "name": "Smoking and tobacco",
+    "about": "Smoke-free public places, business duties, tobacco sales to minors, penalties",
+    "first": 840,
+    "last": 846,
+    "sections": 7
+   },
+   {
+    "key": "15",
+    "file": "15-trees-and-landscaping.md",
+    "label": "Chapter 15. Trees and landscaping",
+    "name": "Trees and landscaping",
+    "about": "Tree protection, landscape permits, tree species lists, screening, interior landscaping, hillside cuts",
+    "first": 852,
+    "last": 903,
+    "sections": 50
+   },
+   {
+    "key": "16",
+    "file": "16-library-fund.md",
+    "label": "Chapter 16. Library fund",
+    "name": "Library fund",
+    "about": "Library fund disbursements, donations, participating agencies, director seats",
+    "first": 905,
+    "last": 910,
+    "sections": 5
+   },
+   {
+    "key": "17",
+    "file": "17-business-licenses-and-taxes-1.md",
+    "label": "Chapter 17. Business licenses and taxes (part 1 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Business license fees, tobacco license fee, delinquent penalties, advertising and promotion tax",
+    "part": 1,
+    "parts": 2,
+    "first": 924,
+    "last": 998,
+    "sections": 63
+   },
+   {
+    "key": "17",
+    "file": "17-business-licenses-and-taxes-2.md",
+    "label": "Chapter 17. Business licenses and taxes (part 2 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Charitable solicitor permits, promotion fund, altered-goods police notices, minors' curfews",
+    "part": 2,
+    "parts": 2,
+    "first": 999,
+    "last": 1043,
+    "sections": 40
+   },
+   {
+    "key": "18",
+    "file": "18-offenses-and-penalties.md",
+    "label": "Chapter 18. Offenses and penalties",
+    "name": "Offenses and penalties",
+    "about": "Bad checks, graffiti, noise, fireworks, firearm discharge, grocery carts, hate offenses",
+    "first": 1050,
+    "last": 1081,
+    "sections": 28
+   },
+   {
+    "key": "19",
+    "file": "19-bail-bonds.md",
+    "label": "Chapter 19. Bail bonds",
+    "name": "Bail bonds",
+    "about": "Bail bondsman licenses, fees, solicitation limits, surety bonds, probation fees",
+    "first": 1083,
+    "last": 1113,
+    "sections": 30
+   },
+   {
+    "key": "20",
+    "file": "20-nuisance-properties.md",
+    "label": "Chapter 20. Nuisance properties",
+    "name": "Nuisance properties",
+    "about": "Trash and weeds, abatement notices, drug lab nuisances, mobile home inspections",
+    "first": 1118,
+    "last": 1158,
+    "sections": 41
+   },
+   {
+    "key": "21",
+    "file": "21-parking-authority.md",
+    "label": "Chapter 21. Parking authority",
+    "name": "Parking authority",
+    "about": "Parking authority created, members, financing, property acquisition, construction, records",
+    "first": 1160,
+    "last": 1172,
+    "sections": 13
+   },
+   {
+    "key": "22",
+    "file": "22-parks-and-recreation.md",
+    "label": "Chapter 22. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park fees and rules, animals, zoo department, public tree removal",
+    "first": 1175,
+    "last": 1264,
+    "sections": 81
+   },
+   {
+    "key": "23",
+    "file": "23-planning-and-historic-districts.md",
+    "label": "Chapter 23. Planning and historic districts",
+    "name": "Planning and historic districts",
+    "about": "Planning commission, planning fees, certificates of appropriateness, demolition alternatives, historic districts",
+    "first": 1266,
+    "last": 1304,
+    "sections": 36
+   },
+   {
+    "key": "24",
+    "file": "24-accident-reports.md",
+    "label": "Chapter 24. Accident reports",
+    "name": "Accident reports",
+    "about": "Accident report fees, record sales and proceeds",
+    "first": 1307,
+    "last": 1311,
+    "sections": 5
+   },
+   {
+    "key": "25",
+    "file": "25.md",
+    "label": "Chapter 25",
+    "name": "",
+    "about": "Board created, members, meetings, officers, powers, fiscal limits, annual budget, reports",
+    "first": 1313,
+    "last": 1321,
+    "sections": 9
+   },
+   {
+    "key": "28",
+    "file": "28-solid-waste-and-recycling.md",
+    "label": "Chapter 28. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Trash containers, landfill surcharges, illegal dumping, composting, recycling programs, penalties",
+    "first": 1326,
+    "last": 1372,
+    "sections": 45
+   },
+   {
+    "key": "29",
+    "file": "29-stormwater-and-drainage.md",
+    "label": "Chapter 29. Stormwater and drainage",
+    "name": "Stormwater and drainage",
+    "about": "Stormwater plans, runoff calculations, detention alternatives, drainage maintenance agreements, industrial inspections",
+    "first": 1375,
+    "last": 1460,
+    "sections": 79
+   },
+   {
+    "key": "30",
+    "file": "30-streets-and-sidewalks-1.md",
+    "label": "Chapter 30. Streets and sidewalks (part 1 of 2)",
+    "name": "Streets and sidewalks",
+    "about": "Driveways, concrete and asphalt standards, curb and gutter, bonds, disabled access",
+    "part": 1,
+    "parts": 2,
+    "first": 1478,
+    "last": 1556,
+    "sections": 77
+   },
+   {
+    "key": "30",
+    "file": "30-streets-and-sidewalks-2.md",
+    "label": "Chapter 30. Streets and sidewalks (part 2 of 2)",
+    "name": "Streets and sidewalks",
+    "about": "Barricade plans, permit fees, restoration, in-lieu requirements, street name changes",
+    "part": 2,
+    "parts": 2,
+    "first": 1560,
+    "last": 1600,
+    "sections": 38
+   },
+   {
+    "key": "31",
+    "file": "31-subdivision-regulations-1.md",
+    "label": "Chapter 31. Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Plat approval, preliminary plats, certificates, lot splits, easements, bills of assurance, fees",
+    "part": 1,
+    "parts": 2,
+    "first": 1611,
+    "last": 1662,
+    "sections": 48
+   },
+   {
+    "key": "31",
+    "file": "31-subdivision-regulations-2.md",
+    "label": "Chapter 31. Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Street grades and intersections, lot size, sidewalks, utilities, recreation space, inspections",
+    "part": 2,
+    "parts": 2,
+    "first": 1664,
+    "last": 1735,
+    "sections": 67
+   },
+   {
+    "key": "32",
+    "file": "32-traffic-and-parking-1.md",
+    "label": "Chapter 32. Traffic and parking (part 1 of 2)",
+    "name": "Traffic and parking",
+    "about": "Stop intersections, truck routes, no-parking zones, bus stops, vehicle impoundment",
+    "part": 1,
+    "parts": 2,
+    "first": 1742,
+    "last": 1915,
+    "sections": 92
+   },
+   {
+    "key": "32",
+    "file": "32-traffic-and-parking-2.md",
+    "label": "Chapter 32. Traffic and parking (part 2 of 2)",
+    "name": "Traffic and parking",
+    "about": "Parking meters and time limits, bicycles, shared scooter permits, drag racing, processions",
+    "part": 2,
+    "parts": 2,
+    "first": 1916,
+    "last": 1985,
+    "sections": 65
+   },
+   {
+    "key": "34",
+    "file": "34-taxis-and-ground-transport-1.md",
+    "label": "Chapter 34. Taxis and ground transport (part 1 of 2)",
+    "name": "Taxis and ground transport",
+    "about": "Ground transportation permits, drivers and vehicle licenses, insurance, fare rates, tour vehicles",
+    "part": 1,
+    "parts": 2,
+    "first": 1999,
+    "last": 2040,
+    "sections": 40
+   },
+   {
+    "key": "34",
+    "file": "34-taxis-and-ground-transport-2.md",
+    "label": "Chapter 34. Taxis and ground transport (part 2 of 2)",
+    "name": "Taxis and ground transport",
+    "about": "Pedicab certificates and inspections, pedicab drivers, tour guides, business licenses",
+    "part": 2,
+    "parts": 2,
+    "first": 2041,
+    "last": 2117,
+    "sections": 75
+   },
+   {
+    "key": "35",
+    "file": "35-sewer-service-1.md",
+    "label": "Chapter 35. Sewer service (part 1 of 2)",
+    "name": "Sewer service",
+    "about": "Sewer billing, service shutoffs, use of public sewers, surcharges, prohibited discharges, pretreatment",
+    "part": 1,
+    "parts": 2,
+    "first": 2124,
+    "last": 2167,
+    "sections": 38
+   },
+   {
+    "key": "35",
+    "file": "35-sewer-service-2.md",
+    "label": "Chapter 35. Sewer service (part 2 of 2)",
+    "name": "Sewer service",
+    "about": "Industrial wastewater permits, monitoring reports, cease-and-desist orders, civil penalties, insurance",
+    "part": 2,
+    "parts": 2,
+    "first": 2168,
+    "last": 2222,
+    "sections": 54
+   },
+   {
+    "key": "36",
+    "file": "36-zoning-1.md",
+    "label": "Chapter 36. Zoning (part 1 of 6)",
+    "name": "Zoning",
+    "about": "Special use and accessory use permits, occupancy certificates, planning commission, appeals",
+    "part": 1,
+    "parts": 6,
+    "first": 2227,
+    "last": 2254,
+    "sections": 27
+   },
+   {
+    "key": "36",
+    "file": "36-zoning-2.md",
+    "label": "Chapter 36. Zoning (part 2 of 6)",
+    "name": "Zoning",
+    "about": "Conditional uses, nonconforming structures, residential district rules, annexation, temporary buildings",
+    "part": 2,
+    "parts": 6,
+    "first": 2255,
+    "last": 2300,
+    "sections": 44
+   },
+   {
+    "key": "36",
+    "file": "36-zoning-3.md",
+    "label": "Chapter 36. Zoning (part 3 of 6)",
+    "name": "Zoning",
+    "about": "Manufactured home, office, commercial, light industrial, park, agriculture and open space districts",
+    "part": 3,
+    "parts": 6,
+    "first": 2301,
+    "last": 2344,
+    "sections": 43
+   },
+   {
+    "key": "36",
+    "file": "36-zoning-4.md",
+    "label": "Chapter 36. Zoning (part 4 of 6)",
+    "name": "Zoning",
+    "about": "River Market design overlay, signs, building form, parking, fences, sidewalks, landscaping",
+    "part": 4,
+    "parts": 6,
+    "first": 2345,
+    "last": 2411,
+    "sections": 67
+   },
+   {
+    "key": "36",
+    "file": "36-zoning-5.md",
+    "label": "Chapter 36. Zoning (part 5 of 6)",
+    "name": "Zoning",
+    "about": "Development review, loading and pavement rules, landscaping, fences, planned development eligibility, signs",
+    "part": 5,
+    "parts": 6,
+    "first": 2412,
+    "last": 2468,
+    "sections": 53
+   },
+   {
+    "key": "36",
+    "file": "36-zoning-6.md",
+    "label": "Chapter 36. Zoning (part 6 of 6)",
+    "name": "Zoning",
+    "about": "Variances, sign permits by zone, wireless facilities, short-term rentals, lighting, violation penalties",
+    "part": 6,
+    "parts": 6,
+    "first": 2469,
+    "last": 2589,
+    "sections": 62
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may be kept. Each needs 3 square feet of housing, pens sit 25 feet from neighbors' homes and businesses and 5 feet from your own home. Chickens may not run loose.",
+    "sections": [
+     434,
+     438
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "§ 6-44",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 438,
+      "name": "§ 6-48",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to license my dog or cat?",
+    "a": "Dogs and cats over five months need a rabies vaccination and a city license tag worn on a collar or harness. Some owners are exempt from the annual fee. Untagged animals running loose count as strays.",
+    "sections": [
+     415
+    ],
+    "cites": [
+     {
+      "n": 415,
+      "name": "§ 6-8",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No outright ban. Listed breeds, such as pit bulls, may be kept only with an annual city permit and registration. Dogs that attack without provocation can be declared dangerous. Vicious dogs may not be kept.",
+    "sections": [
+     423,
+     424,
+     425
+    ],
+    "cites": [
+     {
+      "n": 423,
+      "name": "§ 6-19",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 424,
+      "name": "§ 6-20",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 425,
+      "name": "§ 6-21",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds and other uncultivated plants may not grow taller than 10 inches on a lot, or grow in rank profusion along the abutting sidewalk, parkway or alley.",
+    "sections": [
+     1119,
+     1118
+    ],
+    "cites": [
+     {
+      "n": 1119,
+      "name": "§ 20-2",
+      "file": "20-nuisance-properties.md"
+     },
+     {
+      "n": 1118,
+      "name": "§ 20-1",
+      "file": "20-nuisance-properties.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences may be 8 feet tall, but only 4 feet between the required building setback and the street right-of-way. Fences meeting setback rules may follow the district height.",
+    "sections": [
+     2464
+    ],
+    "cites": [
+     {
+      "n": 2464,
+      "name": "§ 36-516",
+      "file": "36-zoning-5.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is banned. Construction is allowed 6 a.m. to 6 p.m. Monday through Saturday and 1 to 6 p.m. Sunday. Vehicle loudspeakers used for advertising are unlawful.",
+    "sections": [
+     1062
+    ],
+    "cites": [
+     {
+      "n": 1062,
+      "name": "§ 18-52",
+      "file": "18-offenses-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs a fire department permit, and only clean fuel is allowed, never garbage, plastics, rubber or tires. Burning trash is banned in the downtown congested district.",
+    "sections": [
+     801,
+     796,
+     800
+    ],
+    "cites": [
+     {
+      "n": 801,
+      "name": "§ 12-8",
+      "file": "12-fire-prevention.md"
+     },
+     {
+      "n": 796,
+      "name": "§ 12-3",
+      "file": "12-fire-prevention.md"
+     },
+     {
+      "n": 800,
+      "name": "§ 12-7",
+      "file": "12-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Possessing, selling or using fireworks must follow the fire prevention code. Discharging fireworks or firearms in city parks is banned.",
+    "sections": [
+     1070,
+     1204
+    ],
+    "cites": [
+     {
+      "n": 1070,
+      "name": "§ 18-103",
+      "file": "18-offenses-and-penalties.md"
+     },
+     {
+      "n": 1204,
+      "name": "§ 22-40",
+      "file": "22-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On residential lots, boats, RVs, trailers and other vehicles may not park in the front or corner side yard, except on a paved or designated driveway. Violations can draw an immediate citation.",
+    "sections": [
+     2461,
+     1118
+    ],
+    "cites": [
+     {
+      "n": 2461,
+      "name": "§ 36-513",
+      "file": "36-zoning-5.md"
+     },
+     {
+      "n": 1118,
+      "name": "§ 20-1",
+      "file": "20-nuisance-properties.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Residential owners may not keep an abandoned vehicle in the open. It counts as abandoned if it cannot move under its own power, or lacks a current safety inspection and license plate.",
+    "sections": [
+     616,
+     1119
+    ],
+    "cites": [
+     {
+      "n": 616,
+      "name": "§ 8-407",
+      "file": "08-building-and-housing-codes-2.md"
+     },
+     {
+      "n": 1119,
+      "name": "§ 20-2",
+      "file": "20-nuisance-properties.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits for new one- to four-unit homes need the builder's state contractor registration, unless the home is the builder's own primary residence. Permits expire after one year.",
+    "sections": [
+     521
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 8-31",
+      "file": "08-building-and-housing-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pool and wading-pool water must drain to the city storm sewer if one is available, otherwise to the sanitary sewer. This covers drainage only.",
+    "sections": [
+     658
+    ],
+    "cites": [
+     {
+      "n": 658,
+      "name": "§ 8-534",
+      "file": "08-building-and-housing-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "In R-1 single-family districts, garage sales are allowed up to two times a year, lasting two days each.",
+    "sections": [
+     2292
+    ],
+    "cites": [
+     {
+      "n": 2292,
+      "name": "§ 36-253",
+      "file": "36-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed in R-1 districts if they cause no objectionable effects. Some uses are prohibited, and unlisted ones need an accessory use permit from planning.",
+    "sections": [
+     2292
+    ],
+    "cites": [
+     {
+      "n": 2292,
+      "name": "§ 36-253",
+      "file": "36-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Owner-occupied rentals need a planning commission special use permit. Non-owner-occupied rentals are allowed only in an approved planned zoning district. Guests may stay 29 consecutive days or less.",
+    "sections": [
+     2532,
+     2529
+    ],
+    "cites": [
+     {
+      "n": 2532,
+      "name": "§ 36-601",
+      "file": "36-zoning-6.md"
+     },
+     {
+      "n": 2529,
+      "name": "§ 36-599",
+      "file": "36-zoning-6.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers with no permanent local business must sign a bond of at least $500 payable to the city, plus a $5 fee.",
+    "sections": [
+     1002
+    ],
+    "cites": [
+     {
+      "n": 1002,
+      "name": "§ 17-127",
+      "file": "17-business-licenses-and-taxes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places 10 p.m. to 5 a.m. Sunday through Thursday, midnight to 5 a.m. Friday and Saturday, or during school hours. Parent-accompanied minors are exempt.",
+    "sections": [
+     1033,
+     1034
+    ],
+    "cites": [
+     {
+      "n": 1033,
+      "name": "§ 17.5-24",
+      "file": "17-business-licenses-and-taxes-2.md"
+     },
+     {
+      "n": 1034,
+      "name": "§ 17.5-25",
+      "file": "17-business-licenses-and-taxes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No camping, sleeping or lodging in a city park without written permission from the parks department. Violators can be removed from the park immediately.",
+    "sections": [
+     1194
+    ],
+    "cites": [
+     {
+      "n": 1194,
+      "name": "§ 22-30",
+      "file": "22-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed places open to the public, such as theaters and public meeting rooms. Smoking is defined as lit pipes, cigars and cigarettes.",
+    "sections": [
+     840
+    ],
+    "cites": [
+     {
+      "n": 840,
+      "name": "§ 14-2",
+      "file": "14-smoking-and-tobacco.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unsafe or dangerous building may be razed or secured by the building official if the owner does not start repairs within 24 hours of notice, or finish within 72 hours.",
+    "sections": [
+     1130,
+     1124
+    ],
+    "cites": [
+     {
+      "n": 1130,
+      "name": "§ 20-32",
+      "file": "20-nuisance-properties.md"
+     },
+     {
+      "n": 1124,
+      "name": "§ 20-26",
+      "file": "20-nuisance-properties.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The city collects garbage from single dwellings and apartments under five units, in city carts, plus curbside recycling and four bulky pickups a year, for a monthly fee.",
+    "sections": [
+     1345,
+     1357
+    ],
+    "cites": [
+     {
+      "n": 1345,
+      "name": "§ 28-17",
+      "file": "28-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 1357,
+      "name": "§ 28-28",
+      "file": "28-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most code violations carry a fine up to $1,000, doubled for each repeat. Continuing violations can cost up to $500 a day. Zoning violations are $50 to $500 each.",
+    "sections": [
+     69,
+     2230
+    ],
+    "cites": [
+     {
+      "n": 69,
+      "name": "§ 1-9",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 2230,
+      "name": "§ 36-4",
+      "file": "36-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In residential districts, a shed must be a permanent, purpose-built structure. Cargo containers, truck boxes, trailers, mobile homes and RVs do not count as accessory buildings.",
+    "sections": [
+     2291,
+     582
+    ],
+    "cites": [
+     {
+      "n": 2291,
+      "name": "§ 36-252",
+      "file": "36-zoning-2.md"
+     },
+     {
+      "n": 582,
+      "name": "§ 8-327",
+      "file": "08-building-and-housing-codes-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow"
+  ],
+  "missing": [
+   "The building and residential codes: adopted by reference in § 8-2(a), § 8-3 and § 8-28, so the detailed construction standards are not here.",
+   "The 2021 Arkansas Fire Prevention Code, which governs fireworks and open burning: adopted in § 8-2(a)(1)."
+  ],
+  "topics": {
+   "pets-and-animals": 38,
+   "yards-and-weeds": 79,
+   "fences": 8,
+   "noise": 8,
+   "trash-and-burning": 48,
+   "parking-and-vehicles": 107,
+   "traffic": 151,
+   "streets-and-sidewalks": 179,
+   "building-and-permits": 180,
+   "zoning": 459,
+   "housing-and-rentals": 143,
+   "nuisances": 56,
+   "home-business": 3,
+   "business-licenses": 275,
+   "alcohol-and-tobacco": 50,
+   "fire-and-fireworks": 52,
+   "signs": 47,
+   "utilities": 212,
+   "taxes-and-fees": 143,
+   "parks-and-public-property": 130,
+   "public-offenses": 88,
+   "health": 85,
+   "emergencies": 47,
+   "enforcement": 236,
+   "government": 422
+  }
+ }
+}

@@ -1,0 +1,2211 @@
+{
+ "us-ca-ventura-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 2852,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "0000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code title, statutory references, general provisions",
+    "first": 76,
+    "last": 94,
+    "sections": 3
+   },
+   {
+    "key": "13",
+    "file": "0013-unpaid-fines.md",
+    "label": "Title 13. Unpaid fines",
+    "name": "Unpaid fines",
+    "about": "Jail for unpaid misdemeanor fines, failure to pay, notices",
+    "first": 95,
+    "last": 97,
+    "sections": 3
+   },
+   {
+    "key": "14",
+    "file": "0014-county-offices-and-officers.md",
+    "label": "Title 14. County offices and officers",
+    "name": "County offices and officers",
+    "about": "County officer bonding, retirement system, health officer, surveyor, treasurer",
+    "first": 98,
+    "last": 121,
+    "sections": 9
+   },
+   {
+    "key": "1342",
+    "file": "1342-civil-service-commission.md",
+    "label": "Title 1342. Civil service commission",
+    "name": "Civil service commission",
+    "about": "Commissioner pay, removal, disqualification, records, appeals board duties",
+    "first": 122,
+    "last": 129,
+    "sections": 8
+   },
+   {
+    "key": "1345",
+    "file": "1345-civil-service-rules.md",
+    "label": "Title 1345. Civil service rules",
+    "name": "Civil service rules",
+    "about": "Civil service positions, promotions, probation, hearings, written rules, executive duties",
+    "first": 130,
+    "last": 137,
+    "sections": 7
+   },
+   {
+    "key": "1352",
+    "file": "1352.md",
+    "label": "Title 1352",
+    "name": "",
+    "about": "Discipline orders, appeal deadlines, involuntary resignations, hearings, judicial review",
+    "first": 138,
+    "last": 148,
+    "sections": 11
+   },
+   {
+    "key": "1364",
+    "file": "1364-cultural-heritage-board.md",
+    "label": "Title 1364. Cultural heritage board",
+    "name": "Cultural heritage board",
+    "about": "Board member appointments, terms, functions and powers",
+    "first": 149,
+    "last": 152,
+    "sections": 4
+   },
+   {
+    "key": "1365",
+    "file": "1365-cultural-heritage-sites.md",
+    "label": "Title 1365. Cultural heritage sites",
+    "name": "Cultural heritage sites",
+    "about": "Designating historic sites, markers, certificates of appropriateness, surveys, reviews",
+    "first": 153,
+    "last": 163,
+    "sections": 11
+   },
+   {
+    "key": "1367",
+    "file": "1367-cultural-heritage-sites.md",
+    "label": "Title 1367. Cultural heritage sites",
+    "name": "Cultural heritage sites",
+    "about": "Standards for designating historic sites, removing designations",
+    "first": 164,
+    "last": 165,
+    "sections": 2
+   },
+   {
+    "key": "1369",
+    "file": "1369-historic-sites-register.md",
+    "label": "Title 1369. Historic sites register",
+    "name": "Historic sites register",
+    "about": "Eligible property list, survey results, local register, pending designations, preservation incentives",
+    "first": 167,
+    "last": 174,
+    "sections": 8
+   },
+   {
+    "key": "1370",
+    "file": "1370-historic-property-tax-contracts.md",
+    "label": "Title 1370. Historic property tax contracts",
+    "name": "Historic property tax contracts",
+    "about": "Mills Act contracts for historic properties, certificate of appropriateness process",
+    "first": 175,
+    "last": 176,
+    "sections": 2
+   },
+   {
+    "key": "1371",
+    "file": "1371-county-claims-and-taxes.md",
+    "label": "Title 1371. County claims and taxes",
+    "name": "County claims and taxes",
+    "about": "County health system, auditor claims, assessment rolls, documentary transfer tax",
+    "first": 177,
+    "last": 189,
+    "sections": 9
+   },
+   {
+    "key": "1557",
+    "file": "1557-documentary-transfer-tax.md",
+    "label": "Title 1557. Documentary transfer tax",
+    "name": "Documentary transfer tax",
+    "about": "Tax payments, declarations, refunds, parcel numbers, exemptions",
+    "first": 190,
+    "last": 215,
+    "sections": 11
+   },
+   {
+    "key": "2007",
+    "file": "2007-business-license-tax.md",
+    "label": "Title 2007. Business license tax",
+    "name": "Business license tax",
+    "about": "Gross receipts and payroll taxes, business classes, certificates, refunds, appeals",
+    "first": 216,
+    "last": 237,
+    "sections": 21
+   },
+   {
+    "key": "2029",
+    "file": "2029-business-tax-appeals.md",
+    "label": "Title 2029. Business tax appeals",
+    "name": "Business tax appeals",
+    "about": "Hearing officers, administrative procedure, mandatory compliance",
+    "first": 238,
+    "last": 239,
+    "sections": 2
+   },
+   {
+    "key": "2030",
+    "file": "2030-business-tax-appeals.md",
+    "label": "Title 2030. Business tax appeals",
+    "name": "Business tax appeals",
+    "about": "Filing appeals, hearing notices, decisions, enforcement, tax collector powers",
+    "first": 240,
+    "last": 251,
+    "sections": 9
+   },
+   {
+    "key": "2111",
+    "file": "2111-business-licenses.md",
+    "label": "Title 2111. Business licenses",
+    "name": "Business licenses",
+    "about": "Business and person definitions, separate violations, license forms",
+    "first": 252,
+    "last": 255,
+    "sections": 4
+   },
+   {
+    "key": "2113",
+    "file": "2113-business-licenses.md",
+    "label": "Title 2113. Business licenses",
+    "name": "Business licenses",
+    "about": "License issuance place, required information, signatures, filing, fees",
+    "first": 256,
+    "last": 260,
+    "sections": 5
+   },
+   {
+    "key": "2114",
+    "file": "2114-business-licenses.md",
+    "label": "Title 2114. Business licenses",
+    "name": "Business licenses",
+    "about": "Tax collector, annual license fees, proration, termination",
+    "first": 261,
+    "last": 264,
+    "sections": 4
+   },
+   {
+    "key": "2115",
+    "file": "2115-business-licenses.md",
+    "label": "Title 2115. Business licenses",
+    "name": "Business licenses",
+    "about": "Annual renewal, illegible licenses, address changes, collection suits, revocation",
+    "first": 265,
+    "last": 270,
+    "sections": 6
+   },
+   {
+    "key": "2120",
+    "file": "2120-business-license-hearings.md",
+    "label": "Title 2120. Business license hearings",
+    "name": "Business license hearings",
+    "about": "Statements of charges, hearing notices, waivers, hearing officers, appeals",
+    "first": 271,
+    "last": 283,
+    "sections": 12
+   },
+   {
+    "key": "2131",
+    "file": "2131-entertainment-and-dealer-licenses.md",
+    "label": "Title 2131. Entertainment and dealer licenses",
+    "name": "Entertainment and dealer licenses",
+    "about": "Temporary shows, dance halls, billiard and card rooms, auctioneers, secondhand dealers",
+    "first": 284,
+    "last": 311,
+    "sections": 17
+   },
+   {
+    "key": "2334",
+    "file": "2334-secondhand-dealer-rules.md",
+    "label": "Title 2334. Secondhand dealer rules",
+    "name": "Secondhand dealer rules",
+    "about": "Dealer exceptions, signs, separate businesses, holding periods for articles",
+    "first": 312,
+    "last": 314,
+    "sections": 3
+   },
+   {
+    "key": "2336",
+    "file": "2336-secondhand-dealer-rules.md",
+    "label": "Title 2336. Secondhand dealer rules",
+    "name": "Secondhand dealer rules",
+    "about": "Separate licenses for each location of junk or secondhand dealers",
+    "first": 315,
+    "last": 316,
+    "sections": 2
+   },
+   {
+    "key": "2341",
+    "file": "2341-secondhand-dealer-rules.md",
+    "label": "Title 2341. Secondhand dealer rules",
+    "name": "Secondhand dealer rules",
+    "about": "Exemptions from dealer rules, such as employee vehicle operators",
+    "first": 317,
+    "last": 317,
+    "sections": 1
+   },
+   {
+    "key": "2342",
+    "file": "2342-peddlers-and-solicitors.md",
+    "label": "Title 2342. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddler and solicitor rules, telephone solicitors, nonprofit organizations, rubbish collection",
+    "first": 318,
+    "last": 333,
+    "sections": 8
+   },
+   {
+    "key": "2423",
+    "file": "2423-ambulance-company-licenses.md",
+    "label": "Title 2423. Ambulance company licenses",
+    "name": "Ambulance company licenses",
+    "about": "Ambulance licenses, EMT certification, operations, rates, revocation",
+    "first": 335,
+    "last": 343,
+    "sections": 9
+   },
+   {
+    "key": "2424",
+    "file": "2424-patrol-operator-licenses.md",
+    "label": "Title 2424. Patrol operator licenses",
+    "name": "Patrol operator licenses",
+    "about": "License denial and revocation, patrolmen ID cards, fingerprints, equipment, reporting",
+    "first": 344,
+    "last": 364,
+    "sections": 21
+   },
+   {
+    "key": "2463",
+    "file": "2463-taxi-and-massage-licenses.md",
+    "label": "Title 2463. Taxi and massage licenses",
+    "name": "Taxi and massage licenses",
+    "about": "Taxi licenses, vehicle insurance, inspections, fares, revocation, massage businesses",
+    "first": 365,
+    "last": 383,
+    "sections": 19
+   },
+   {
+    "key": "2491",
+    "file": "2491-massage-licenses.md",
+    "label": "Title 2491. Massage licenses",
+    "name": "Massage licenses",
+    "about": "Massage technician licenses and sheriff inspections",
+    "first": 384,
+    "last": 385,
+    "sections": 2
+   },
+   {
+    "key": "2492",
+    "file": "2492-licenses-and-cannabis-rules-1.md",
+    "label": "Title 2492. Licenses and cannabis rules (part 1 of 2)",
+    "name": "Licenses and cannabis rules",
+    "about": "Massage and kennel licenses, marriage solemnization, cannabis business licenses and fees",
+    "part": 1,
+    "parts": 2,
+    "first": 386,
+    "last": 414,
+    "sections": 26
+   },
+   {
+    "key": "2492",
+    "file": "2492-licenses-and-cannabis-rules-2.md",
+    "label": "Title 2492. Licenses and cannabis rules (part 2 of 2)",
+    "name": "Licenses and cannabis rules",
+    "about": "Cannabis tax, vending, sheriff and fire facility fees, nuisance, sewage, caretakers",
+    "part": 2,
+    "parts": 2,
+    "first": 415,
+    "last": 461,
+    "sections": 38
+   },
+   {
+    "key": "4233",
+    "file": "4233-tent-camps-and-house-courts.md",
+    "label": "Title 4233. Tent camps and house courts",
+    "name": "Tent camps and house courts",
+    "about": "Cooking room separation, water supply, partitions, doors, sanitation",
+    "first": 462,
+    "last": 466,
+    "sections": 5
+   },
+   {
+    "key": "4234",
+    "file": "4234-tent-camps-and-house-courts.md",
+    "label": "Title 4234. Tent camps and house courts",
+    "name": "Tent camps and house courts",
+    "about": "Mattresses, garbage disposal, sewage, camp space upkeep",
+    "first": 467,
+    "last": 471,
+    "sections": 5
+   },
+   {
+    "key": "4235",
+    "file": "4235-tent-camps-and-house-courts.md",
+    "label": "Title 4235. Tent camps and house courts",
+    "name": "Tent camps and house courts",
+    "about": "Shelter materials, water supply, plumbing in camps",
+    "first": 472,
+    "last": 474,
+    "sections": 3
+   },
+   {
+    "key": "4237",
+    "file": "4237-tent-camps-and-house-courts.md",
+    "label": "Title 4237. Tent camps and house courts",
+    "name": "Tent camps and house courts",
+    "about": "Toilet distance, vents and traps, public sinks, minimum requirements",
+    "first": 475,
+    "last": 478,
+    "sections": 4
+   },
+   {
+    "key": "4238",
+    "file": "4238-tent-camps-and-house-courts.md",
+    "label": "Title 4238. Tent camps and house courts",
+    "name": "Tent camps and house courts",
+    "about": "Floors, walls, windows, floor area, ceiling height, toilet rooms, camping ban",
+    "first": 479,
+    "last": 490,
+    "sections": 9
+   },
+   {
+    "key": "4312",
+    "file": "4312-surfboard-licenses.md",
+    "label": "Title 4312. Surfboard licenses",
+    "name": "Surfboard licenses",
+    "about": "Surfboard license tags and fees, beach hours, camp fires, exemptions",
+    "first": 491,
+    "last": 507,
+    "sections": 10
+   },
+   {
+    "key": "4414",
+    "file": "4414.md",
+    "label": "Title 4414",
+    "name": "",
+    "about": "License fee exemptions, due dates and penalties, lost tags, license transfers, inspectors",
+    "first": 508,
+    "last": 513,
+    "sections": 6
+   },
+   {
+    "key": "4421",
+    "file": "4421-dog-and-cat-rules.md",
+    "label": "Title 4421. Dog and cat rules",
+    "name": "Dog and cat rules",
+    "about": "Unaltered dog and cat prohibition, exceptions, animal shelter",
+    "first": 515,
+    "last": 519,
+    "sections": 4
+   },
+   {
+    "key": "4435",
+    "file": "4435-animal-control-rules.md",
+    "label": "Title 4435. Animal control rules",
+    "name": "Animal control rules",
+    "about": "Stallions, impounded livestock, rabies vaccines, animal isolation, leash law, strays",
+    "first": 520,
+    "last": 535,
+    "sections": 16
+   },
+   {
+    "key": "4462",
+    "file": "4462-animal-control-rules.md",
+    "label": "Title 4462. Animal control rules",
+    "name": "Animal control rules",
+    "about": "Animal neglect, impounding, impoundment notices, entry, animals in public places, nuisances",
+    "first": 536,
+    "last": 541,
+    "sections": 6
+   },
+   {
+    "key": "4467",
+    "file": "4467-animal-control-rules.md",
+    "label": "Title 4467. Animal control rules",
+    "name": "Animal control rules",
+    "about": "Barking dog complaints, hearings, impoundment, orders, appeals, nuisance citations",
+    "first": 542,
+    "last": 553,
+    "sections": 12
+   },
+   {
+    "key": "4470",
+    "file": "4470-dangerous-dogs-and-wild-animals.md",
+    "label": "Title 4470. Dangerous dogs and wild animals",
+    "name": "Dangerous dogs and wild animals",
+    "about": "Dangerous and vicious dog hearings, seizures, wild animal licenses, fees, revocation",
+    "first": 554,
+    "last": 573,
+    "sections": 18
+   },
+   {
+    "key": "4493",
+    "file": "4493-administrative-citations-and-fines.md",
+    "label": "Title 4493. Administrative citations and fines",
+    "name": "Administrative citations and fines",
+    "about": "Civil penalty citations, payments, collection fees, hearings, deposits, hardship waivers",
+    "first": 574,
+    "last": 589,
+    "sections": 16
+   },
+   {
+    "key": "4494",
+    "file": "4494-hazardous-materials-and-roosters.md",
+    "label": "Title 4494. Hazardous materials and roosters",
+    "name": "Hazardous materials and roosters",
+    "about": "Rooster keeping, tethering, hazardous waste permits, storage, business plans, penalties",
+    "first": 590,
+    "last": 629,
+    "sections": 27
+   },
+   {
+    "key": "4550",
+    "file": "4550-hazardous-waste-liability.md",
+    "label": "Title 4550. Hazardous waste liability",
+    "name": "Hazardous waste liability",
+    "about": "Hazardous waste cleanup liability, agency fees, cost recovery, medical waste program",
+    "first": 630,
+    "last": 641,
+    "sections": 11
+   },
+   {
+    "key": "4567",
+    "file": "4567-medical-waste-rules.md",
+    "label": "Title 4567. Medical waste rules",
+    "name": "Medical waste rules",
+    "about": "Medical waste program scope, permits and registration requirements",
+    "first": 642,
+    "last": 643,
+    "sections": 2
+   },
+   {
+    "key": "4568",
+    "file": "4568-medical-waste-rules.md",
+    "label": "Title 4568. Medical waste rules",
+    "name": "Medical waste rules",
+    "about": "Medical waste permit renewals, registration, information documents, records, enforcement",
+    "first": 644,
+    "last": 650,
+    "sections": 6
+   },
+   {
+    "key": "4574",
+    "file": "4574-medical-waste-rules.md",
+    "label": "Title 4574. Medical waste rules",
+    "name": "Medical waste rules",
+    "about": "Medical waste penalties, permit eligibility, denials, notices, hearings",
+    "first": 651,
+    "last": 655,
+    "sections": 5
+   },
+   {
+    "key": "4578",
+    "file": "4578-medical-waste-rules.md",
+    "label": "Title 4578. Medical waste rules",
+    "name": "Medical waste rules",
+    "about": "Medical waste permit hearings, hearing officers, evidence, subpoenas, fees",
+    "first": 656,
+    "last": 665,
+    "sections": 10
+   },
+   {
+    "key": "4579",
+    "file": "4579.md",
+    "label": "Title 4579",
+    "name": "",
+    "about": "Business plan fees, RMP fees, late surcharges, stop orders, operating permits",
+    "first": 666,
+    "last": 686,
+    "sections": 15
+   },
+   {
+    "key": "4700",
+    "file": "4700-solid-waste-and-recycling.md",
+    "label": "Title 4700. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Procedures, remedies and definitions for solid waste rules",
+    "first": 687,
+    "last": 688,
+    "sections": 2
+   },
+   {
+    "key": "4701",
+    "file": "4701-solid-waste-and-recycling.md",
+    "label": "Title 4701. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Waste management act definition, agricultural land",
+    "first": 689,
+    "last": 690,
+    "sections": 2
+   },
+   {
+    "key": "4703",
+    "file": "4703-solid-waste-and-recycling.md",
+    "label": "Title 4703. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Solid waste fee enforcement, mulch land application and storage",
+    "first": 691,
+    "last": 692,
+    "sections": 2
+   },
+   {
+    "key": "4704",
+    "file": "4704-solid-waste-and-recycling.md",
+    "label": "Title 4704. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Compost application, illegal dumping, nuisances, criminal sanctions, abatement orders",
+    "first": 693,
+    "last": 701,
+    "sections": 9
+   },
+   {
+    "key": "4724",
+    "file": "4724-solid-waste-and-recycling.md",
+    "label": "Title 4724. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Solid waste cleanup orders, remediation plans, appeals, division abatement",
+    "first": 702,
+    "last": 706,
+    "sections": 5
+   },
+   {
+    "key": "4725",
+    "file": "4725-solid-waste-and-recycling.md",
+    "label": "Title 4725. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "General abatement and solid waste programs for unincorporated areas",
+    "first": 707,
+    "last": 708,
+    "sections": 2
+   },
+   {
+    "key": "4741",
+    "file": "4741-solid-waste-and-recycling.md",
+    "label": "Title 4741. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Definitions for composting, organic waste, food generators, construction debris, diversion",
+    "first": 709,
+    "last": 742,
+    "sections": 34
+   },
+   {
+    "key": "4750",
+    "file": "4750-solid-waste-and-recycling.md",
+    "label": "Title 4750. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Trash collection contracts, franchises, and facility operation contracts",
+    "first": 743,
+    "last": 745,
+    "sections": 3
+   },
+   {
+    "key": "4760",
+    "file": "4760-solid-waste-and-recycling.md",
+    "label": "Title 4760. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Solid waste facility franchises, contract terms, compliance with state act",
+    "first": 746,
+    "last": 748,
+    "sections": 3
+   },
+   {
+    "key": "4770",
+    "file": "4770-solid-waste-and-recycling.md",
+    "label": "Title 4770. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Recyclable lists, organic waste rules, food recovery, self-haulers, waivers, reporting",
+    "first": 750,
+    "last": 762,
+    "sections": 13
+   },
+   {
+    "key": "4773",
+    "file": "4773-solid-waste-and-recycling.md",
+    "label": "Title 4773. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Construction debris recycling plans, diversion rates, approvals, final reports, fees",
+    "first": 763,
+    "last": 773,
+    "sections": 11
+   },
+   {
+    "key": "4780",
+    "file": "4780-solid-waste-and-recycling.md",
+    "label": "Title 4780. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Solid waste accounting, records, fee payments, audits, penalties, customer disclosure",
+    "first": 774,
+    "last": 780,
+    "sections": 7
+   },
+   {
+    "key": "4785",
+    "file": "4785-solid-waste-and-recycling.md",
+    "label": "Title 4785. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Abatement orders, penalty notices, hearings, hearing officer decisions, countywide fees",
+    "first": 781,
+    "last": 789,
+    "sections": 9
+   },
+   {
+    "key": "4790",
+    "file": "4790.md",
+    "label": "Title 4790",
+    "name": "",
+    "about": "Authorization, administration, applicability, definitions of terms",
+    "first": 790,
+    "last": 793,
+    "sections": 4
+   },
+   {
+    "key": "4791",
+    "file": "4791-1.md",
+    "label": "Title 4791 (part 1 of 2)",
+    "name": "",
+    "about": "Waste hauler permits, green and recyclable waste, groundwater well permits",
+    "part": 1,
+    "parts": 2,
+    "first": 794,
+    "last": 830,
+    "sections": 32
+   },
+   {
+    "key": "4791",
+    "file": "4791-2.md",
+    "label": "Title 4791 (part 2 of 2)",
+    "name": "",
+    "about": "Small water system permits, inspections, warning signs, living wage, contract rules",
+    "part": 2,
+    "parts": 2,
+    "first": 831,
+    "last": 877,
+    "sections": 41
+   },
+   {
+    "key": "5311",
+    "file": "5311-emergency-management.md",
+    "label": "Title 5311. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency spending and mutual aid expenditures",
+    "first": 878,
+    "last": 878,
+    "sections": 1
+   },
+   {
+    "key": "5312",
+    "file": "5312-emergency-management.md",
+    "label": "Title 5312. Emergency management",
+    "name": "Emergency management",
+    "about": "Local emergencies, operational area, courthouse security, arrest powers, violations",
+    "first": 879,
+    "last": 888,
+    "sections": 9
+   },
+   {
+    "key": "5601",
+    "file": "5601-flood-damage-prevention.md",
+    "label": "Title 5601. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood loss findings, purpose and methods of reducing losses",
+    "first": 895,
+    "last": 899,
+    "sections": 5
+   },
+   {
+    "key": "5602",
+    "file": "5602-flood-damage-prevention.md",
+    "label": "Title 5602. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood definitions, such as A zone and accessory structures",
+    "first": 900,
+    "last": 900,
+    "sections": 1
+   },
+   {
+    "key": "5603",
+    "file": "5603-flood-damage-prevention.md",
+    "label": "Title 5603. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard lands, hazard area maps, enforcement, disclaimers, permit fees",
+    "first": 901,
+    "last": 906,
+    "sections": 6
+   },
+   {
+    "key": "5604",
+    "file": "5604-flood-damage-prevention.md",
+    "label": "Title 5604. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain administrator duties, development permits, permit expiration, appeals",
+    "first": 907,
+    "last": 911,
+    "sections": 5
+   },
+   {
+    "key": "5605",
+    "file": "5605-flood-damage-prevention.md",
+    "label": "Title 5605. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood construction standards for homes, recreational vehicles, floodways, coastal areas",
+    "first": 912,
+    "last": 917,
+    "sections": 6
+   },
+   {
+    "key": "5606",
+    "file": "5606-flood-damage-prevention.md",
+    "label": "Title 5606. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood variances, prohibited activities, exclusions, compliance and property storage",
+    "first": 918,
+    "last": 936,
+    "sections": 8
+   },
+   {
+    "key": "6112",
+    "file": "6112-public-drinking-rules.md",
+    "label": "Title 6112. Public drinking rules",
+    "name": "Public drinking rules",
+    "about": "Alcohol in public parks, exclusions for organized gatherings",
+    "first": 937,
+    "last": 938,
+    "sections": 2
+   },
+   {
+    "key": "6113",
+    "file": "6113-nudism-and-adult-businesses.md",
+    "label": "Title 6113. Nudism and adult businesses",
+    "name": "Nudism and adult businesses",
+    "about": "Nudism, pimping, visiting, entertainer and waiter rules, findings",
+    "first": 939,
+    "last": 944,
+    "sections": 6
+   },
+   {
+    "key": "6140",
+    "file": "6140.md",
+    "label": "Title 6140",
+    "name": "",
+    "about": "Performer exposure, harmful substances, drug paraphernalia sales, trusty system, prison labor",
+    "first": 945,
+    "last": 964,
+    "sections": 11
+   },
+   {
+    "key": "6221",
+    "file": "6221-juvenile-hall-schools.md",
+    "label": "Title 6221. Juvenile hall schools",
+    "name": "Juvenile hall schools",
+    "about": "Juvenile hall elementary and secondary schools, superintendent, forestry camp",
+    "first": 965,
+    "last": 968,
+    "sections": 4
+   },
+   {
+    "key": "6223",
+    "file": "6223.md",
+    "label": "Title 6223",
+    "name": "",
+    "about": "Joint operation board, hotel guest registration, bingo licenses, bicycle registration, abandoned vehicles",
+    "first": 969,
+    "last": 976,
+    "sections": 7
+   },
+   {
+    "key": "6282",
+    "file": "6282-abandoned-vehicles.md",
+    "label": "Title 6282. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Abandoned vehicle hearing requests, notices, nonresponsibility statements",
+    "first": 977,
+    "last": 980,
+    "sections": 4
+   },
+   {
+    "key": "6284",
+    "file": "6284-abandoned-vehicles.md",
+    "label": "Title 6284. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Abandoned vehicle hearings, removal, DMV notices, cost assessments, appeals",
+    "first": 981,
+    "last": 988,
+    "sections": 8
+   },
+   {
+    "key": "6288",
+    "file": "6288-abandoned-vehicles.md",
+    "label": "Title 6288. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Alternative abandoned vehicle removal, notices to CHP and DMV, costs, exemptions",
+    "first": 989,
+    "last": 1000,
+    "sections": 12
+   },
+   {
+    "key": "6296",
+    "file": "6296.md",
+    "label": "Title 6296",
+    "name": "",
+    "about": "Certificate transfers, posting, violations, fee deposits",
+    "first": 1001,
+    "last": 1004,
+    "sections": 4
+   },
+   {
+    "key": "6297",
+    "file": "6297.md",
+    "label": "Title 6297",
+    "name": "",
+    "about": "Permit requirement, permit duration and transfer, fees, violations, penalties",
+    "first": 1005,
+    "last": 1011,
+    "sections": 7
+   },
+   {
+    "key": "6298",
+    "file": "6298-graffiti-control.md",
+    "label": "Title 6298. Graffiti control",
+    "name": "Graffiti control",
+    "about": "Graffiti nuisance, paint sales to minors, parental liability, removal, penalties",
+    "first": 1012,
+    "last": 1025,
+    "sections": 14
+   },
+   {
+    "key": "6299",
+    "file": "6299-loud-noise-rules.md",
+    "label": "Title 6299. Loud noise rules",
+    "name": "Loud noise rules",
+    "about": "Loud or raucous noise ban, definitions, penalties, director powers",
+    "first": 1026,
+    "last": 1042,
+    "sections": 7
+   },
+   {
+    "key": "6303",
+    "file": "6303-county-parks.md",
+    "label": "Title 6303. County parks",
+    "name": "County parks",
+    "about": "Park parking violations, disabled parking citations, permits",
+    "first": 1043,
+    "last": 1046,
+    "sections": 4
+   },
+   {
+    "key": "6304",
+    "file": "6304-county-parks.md",
+    "label": "Title 6304. County parks",
+    "name": "County parks",
+    "about": "Park permit applications, standards and general regulations",
+    "first": 1047,
+    "last": 1049,
+    "sections": 3
+   },
+   {
+    "key": "6305",
+    "file": "6305-county-parks.md",
+    "label": "Title 6305. County parks",
+    "name": "County parks",
+    "about": "Memorials in county parks and rights-of-way, unlawful conduct",
+    "first": 1050,
+    "last": 1051,
+    "sections": 2
+   },
+   {
+    "key": "6306",
+    "file": "6306-county-parks.md",
+    "label": "Title 6306. County parks",
+    "name": "County parks",
+    "about": "Park toilets, litter, car washing, animals and dogs, polystyrene containers",
+    "first": 1052,
+    "last": 1062,
+    "sections": 10
+   },
+   {
+    "key": "6307",
+    "file": "6307-county-parks.md",
+    "label": "Title 6307. County parks",
+    "name": "County parks",
+    "about": "Park vehicle operation, park preservation, overnight camping",
+    "first": 1063,
+    "last": 1065,
+    "sections": 3
+   },
+   {
+    "key": "6309",
+    "file": "6309-county-parks-and-harbor.md",
+    "label": "Title 6309. County parks and harbor",
+    "name": "County parks and harbor",
+    "about": "Harbor navigation, speed, mooring, floats, sanitation, overnight camping limits",
+    "first": 1066,
+    "last": 1087,
+    "sections": 11
+   },
+   {
+    "key": "6408",
+    "file": "6408.md",
+    "label": "Title 6408",
+    "name": "",
+    "about": "Petroleum and paint discharges, refuse removal, registrations, permits, parking control",
+    "first": 1088,
+    "last": 1095,
+    "sections": 8
+   },
+   {
+    "key": "6410",
+    "file": "6410.md",
+    "label": "Title 6410",
+    "name": "",
+    "about": "Overnight vehicle parking by permit, parking fees, fire regulations, definitions",
+    "first": 1096,
+    "last": 1115,
+    "sections": 6
+   },
+   {
+    "key": "6504",
+    "file": "6504-airport-rules.md",
+    "label": "Title 6504. Airport rules",
+    "name": "Airport rules",
+    "about": "Smoking, open fires, fire extinguishers, fueling, aviation privileges",
+    "first": 1116,
+    "last": 1122,
+    "sections": 6
+   },
+   {
+    "key": "6505",
+    "file": "6505-airport-rules.md",
+    "label": "Title 6505. Airport rules",
+    "name": "Airport rules",
+    "about": "Aircraft fuel handling, fuel operators, training, traffic and airport regulations",
+    "first": 1123,
+    "last": 1141,
+    "sections": 19
+   },
+   {
+    "key": "6511",
+    "file": "6511-wastewater-discharge-rules.md",
+    "label": "Title 6511. Wastewater discharge rules",
+    "name": "Wastewater discharge rules",
+    "about": "Clean Water Act definitions, wastewater system administration",
+    "first": 1143,
+    "last": 1144,
+    "sections": 2
+   },
+   {
+    "key": "6512",
+    "file": "6512-wastewater-discharge-rules.md",
+    "label": "Title 6512. Wastewater discharge rules",
+    "name": "Wastewater discharge rules",
+    "about": "Annual public notice of significant industrial pretreatment violations",
+    "first": 1145,
+    "last": 1145,
+    "sections": 1
+   },
+   {
+    "key": "6513",
+    "file": "6513-wastewater-discharge-rules.md",
+    "label": "Title 6513. Wastewater discharge rules",
+    "name": "Wastewater discharge rules",
+    "about": "Discharge policy, prohibited discharges, pretreatment, industrial discharge permits",
+    "first": 1146,
+    "last": 1149,
+    "sections": 4
+   },
+   {
+    "key": "6515",
+    "file": "6515-wastewater-discharge-rules.md",
+    "label": "Title 6515. Wastewater discharge rules",
+    "name": "Wastewater discharge rules",
+    "about": "Industrial discharge permit applications, conditions, transfers, suspension, revocation",
+    "first": 1150,
+    "last": 1157,
+    "sections": 8
+   },
+   {
+    "key": "6516",
+    "file": "6516-wastewater-discharge-rules.md",
+    "label": "Title 6516. Wastewater discharge rules",
+    "name": "Wastewater discharge rules",
+    "about": "Discharge records, sampling, lab analysis, self-monitoring reports",
+    "first": 1158,
+    "last": 1161,
+    "sections": 4
+   },
+   {
+    "key": "6517",
+    "file": "6517-wastewater-discharge-rules.md",
+    "label": "Title 6517. Wastewater discharge rules",
+    "name": "Wastewater discharge rules",
+    "about": "Wastewater fees, due dates, flow measurement, strength surcharges",
+    "first": 1162,
+    "last": 1168,
+    "sections": 7
+   },
+   {
+    "key": "6518",
+    "file": "6518-wastewater-discharge-rules.md",
+    "label": "Title 6518. Wastewater discharge rules",
+    "name": "Wastewater discharge rules",
+    "about": "Wastewater enforcement remedies, nuisance declarations, miscellaneous provisions",
+    "first": 1169,
+    "last": 1173,
+    "sections": 4
+   },
+   {
+    "key": "6601",
+    "file": "6601-stormwater-and-runoff-rules.md",
+    "label": "Title 6601. Stormwater and runoff rules",
+    "name": "Stormwater and runoff rules",
+    "about": "Stormwater pollution reduction, urban runoff, enforcement, fines, public safety",
+    "first": 1174,
+    "last": 1230,
+    "sections": 37
+   },
+   {
+    "key": "61003",
+    "file": "61003-county-parks.md",
+    "label": "Title 61003. County parks",
+    "name": "County parks",
+    "about": "Disabled parking citations reduced to $25 with proof of placard",
+    "first": 1231,
+    "last": 1232,
+    "sections": 2
+   },
+   {
+    "key": "61004",
+    "file": "61004-county-parks.md",
+    "label": "Title 61004. County parks",
+    "name": "County parks",
+    "about": "Permit display duties and personal conduct in county parks",
+    "first": 1233,
+    "last": 1234,
+    "sections": 2
+   },
+   {
+    "key": "61005",
+    "file": "61005-county-parks.md",
+    "label": "Title 61005. County parks",
+    "name": "County parks",
+    "about": "Park entertainment, quiet hours, sound amplifiers, health and safety",
+    "first": 1235,
+    "last": 1239,
+    "sections": 5
+   },
+   {
+    "key": "61007",
+    "file": "61007-county-parks.md",
+    "label": "Title 61007. County parks",
+    "name": "County parks",
+    "about": "Park fires, weapons, children, drones and model aircraft, RV parking zone",
+    "first": 1240,
+    "last": 1244,
+    "sections": 5
+   },
+   {
+    "key": "61008",
+    "file": "61008-county-parks.md",
+    "label": "Title 61008. County parks",
+    "name": "County parks",
+    "about": "RV parking meter fees and limits, tent camping, structures, Rincon Parkway preservation",
+    "first": 1245,
+    "last": 1253,
+    "sections": 9
+   },
+   {
+    "key": "61009",
+    "file": "61009-county-parks-and-traffic.md",
+    "label": "Title 61009. County parks and traffic",
+    "name": "County parks and traffic",
+    "about": "Park features, plants, special permits, traffic signs, road closures",
+    "first": 1254,
+    "last": 1265,
+    "sections": 11
+   },
+   {
+    "key": "7046",
+    "file": "7046-traffic-and-vehicle-rules.md",
+    "label": "Title 7046. Traffic and vehicle rules",
+    "name": "Traffic and vehicle rules",
+    "about": "Traffic signs, bicycles, skateboards, regulated vehicles, route applications",
+    "first": 1266,
+    "last": 1282,
+    "sections": 15
+   },
+   {
+    "key": "8101",
+    "file": "8101-zoning-code.md",
+    "label": "Title 8101. Zoning code",
+    "name": "Zoning code",
+    "about": "Zoning ordinance scope, coastal zone, Saticoy area, interpretation rules",
+    "first": 1299,
+    "last": 1323,
+    "sections": 25
+   },
+   {
+    "key": "8102",
+    "file": "8102-zoning-code.md",
+    "label": "Title 8102. Zoning code",
+    "name": "Zoning code",
+    "about": "Zoning definitions, lot line types, lighting and wireless facility examples",
+    "first": 1324,
+    "last": 1332,
+    "sections": 9
+   },
+   {
+    "key": "8103",
+    "file": "8103-zoning-code.md",
+    "label": "Title 8103. Zoning code",
+    "name": "Zoning code",
+    "about": "Zone establishment, minimum lot sizes, density, zone boundaries, farmworker housing",
+    "first": 1334,
+    "last": 1350,
+    "sections": 17
+   },
+   {
+    "key": "8104",
+    "file": "8104-zoning-code.md",
+    "label": "Title 8104. Zoning code",
+    "name": "Zoning code",
+    "about": "Zone list: open space, agricultural, rural, residential, commercial and overlay zones",
+    "first": 1351,
+    "last": 1374,
+    "sections": 23
+   },
+   {
+    "key": "8105",
+    "file": "8105-zoning-code.md",
+    "label": "Title 8105. Zoning code",
+    "name": "Zoning code",
+    "about": "Old Town development code, allowed uses, use matrices, exemptions",
+    "first": 1375,
+    "last": 1387,
+    "sections": 13
+   },
+   {
+    "key": "8106",
+    "file": "8106-zoning-code.md",
+    "label": "Title 8106. Zoning code",
+    "name": "Zoning code",
+    "about": "Building height and lot coverage, setbacks, fences, retaining walls, garages, area plans",
+    "first": 1388,
+    "last": 1449,
+    "sections": 62
+   },
+   {
+    "key": "8107",
+    "file": "8107-zoning-code-1.md",
+    "label": "Title 8107. Zoning code (part 1 of 4)",
+    "name": "Zoning code",
+    "about": "Accessory dwellings, pet and animal keeping rules, sales lots, waste, noise",
+    "part": 1,
+    "parts": 4,
+    "first": 1450,
+    "last": 1527,
+    "sections": 76
+   },
+   {
+    "key": "8107",
+    "file": "8107-zoning-code-2.md",
+    "label": "Title 8107. Zoning code (part 2 of 4)",
+    "name": "Zoning code",
+    "about": "Mining standards, runoff control, noise, lighting, habitat and tree protection",
+    "part": 2,
+    "parts": 4,
+    "first": 1528,
+    "last": 1585,
+    "sections": 58
+   },
+   {
+    "key": "8107",
+    "file": "8107-zoning-code-3.md",
+    "label": "Title 8107. Zoning code (part 3 of 4)",
+    "name": "Zoning code",
+    "about": "Farmworker housing, radio stations, fences, parking, recycling and hazardous waste facilities",
+    "part": 3,
+    "parts": 4,
+    "first": 1586,
+    "last": 1654,
+    "sections": 69
+   },
+   {
+    "key": "8107",
+    "file": "8107-zoning-code-4.md",
+    "label": "Title 8107. Zoning code (part 4 of 4)",
+    "name": "Zoning code",
+    "about": "Emergency shelters, wireless facilities, outdoor events, urban parks, renewable energy",
+    "part": 4,
+    "parts": 4,
+    "first": 1655,
+    "last": 1715,
+    "sections": 61
+   },
+   {
+    "key": "8108",
+    "file": "8108-parking-rules.md",
+    "label": "Title 8108. Parking rules",
+    "name": "Parking rules",
+    "about": "Parking rules: off-site and shared parking, design, compact spaces, bicycle parking",
+    "first": 1716,
+    "last": 1788,
+    "sections": 72
+   },
+   {
+    "key": "8109",
+    "file": "8109-zoning-code-1.md",
+    "label": "Title 8109. Zoning code (part 1 of 2)",
+    "name": "Zoning code",
+    "about": "Commercial and industrial performance standards, landscaping, mixed-use, noise, enforcement",
+    "part": 1,
+    "parts": 2,
+    "first": 1790,
+    "last": 1856,
+    "sections": 67
+   },
+   {
+    "key": "8109",
+    "file": "8109-zoning-code-2.md",
+    "label": "Title 8109. Zoning code (part 2 of 2)",
+    "name": "Zoning code",
+    "about": "Property manager duties, complaints, dark sky lighting, wildlife fencing, age verification",
+    "part": 2,
+    "parts": 2,
+    "first": 1857,
+    "last": 1893,
+    "sections": 36
+   },
+   {
+    "key": "8110",
+    "file": "8110-sign-rules.md",
+    "label": "Title 8110. Sign rules",
+    "name": "Sign rules",
+    "about": "Sign standards, locations, height, bench and canopy signs, abatement",
+    "first": 1894,
+    "last": 1914,
+    "sections": 21
+   },
+   {
+    "key": "8111",
+    "file": "8111-zoning-permits-and-variances.md",
+    "label": "Title 8111. Zoning permits and variances",
+    "name": "Zoning permits and variances",
+    "about": "Permits and variances, film permits, hearings, expirations, appeals, reasonable accommodation",
+    "first": 1916,
+    "last": 1981,
+    "sections": 64
+   },
+   {
+    "key": "8112",
+    "file": "8112-water-permit-waiting-lists.md",
+    "label": "Title 8112. Water permit waiting lists",
+    "name": "Water permit waiting lists",
+    "about": "Water waiting lists, moratorium relisting, residential permits, annual review",
+    "first": 1982,
+    "last": 1994,
+    "sections": 13
+   },
+   {
+    "key": "8113",
+    "file": "8113-nonconforming-uses.md",
+    "label": "Title 8113. Nonconforming uses",
+    "name": "Nonconforming uses",
+    "about": "Nonconforming structures and uses, amortization, expansion, discontinuance, penalties",
+    "first": 1995,
+    "last": 2015,
+    "sections": 20
+   },
+   {
+    "key": "8114",
+    "file": "8114-zoning-enforcement-and-penalties.md",
+    "label": "Title 8114. Zoning enforcement and penalties",
+    "name": "Zoning enforcement and penalties",
+    "about": "Public nuisance, civil penalties, violation notices, permit revocation, appeals",
+    "first": 2016,
+    "last": 2037,
+    "sections": 22
+   },
+   {
+    "key": "8115",
+    "file": "8115-zoning-amendments.md",
+    "label": "Title 8115. Zoning amendments",
+    "name": "Zoning amendments",
+    "about": "Zoning change process, hearings, planning commission and supervisor decisions",
+    "first": 2038,
+    "last": 2049,
+    "sections": 12
+   },
+   {
+    "key": "8116",
+    "file": "8116-affordable-housing-density-bonus.md",
+    "label": "Title 8116. Affordable housing density bonus",
+    "name": "Affordable housing density bonus",
+    "about": "Density bonus rules and affordable housing incentives",
+    "first": 2050,
+    "last": 2051,
+    "sections": 2
+   },
+   {
+    "key": "8117",
+    "file": "8117-mobilehome-park-closures.md",
+    "label": "Title 8117. Mobilehome park closures",
+    "name": "Mobilehome park closures",
+    "about": "Mobilehome park closure permits, resident notices, relocation assistance, hearings",
+    "first": 2052,
+    "last": 2066,
+    "sections": 15
+   },
+   {
+    "key": "8119",
+    "file": "8119-old-town-development-code-1.md",
+    "label": "Title 8119. Old Town development code (part 1 of 2)",
+    "name": "Old Town development code",
+    "about": "Building types, placement, residential zones, purpose, definitions, park types",
+    "part": 1,
+    "parts": 2,
+    "first": 2067,
+    "last": 2100,
+    "sections": 33
+   },
+   {
+    "key": "8119",
+    "file": "8119-old-town-development-code-2.md",
+    "label": "Title 8119. Old Town development code (part 2 of 2)",
+    "name": "Old Town development code",
+    "about": "Porches, front yards, signs, park standards, fences, parking, open storage",
+    "part": 2,
+    "parts": 2,
+    "first": 2101,
+    "last": 2121,
+    "sections": 19
+   },
+   {
+    "key": "8171",
+    "file": "8171-coastal-zoning-code-1.md",
+    "label": "Title 8171. Coastal zoning code (part 1 of 2)",
+    "name": "Coastal zoning code",
+    "about": "Coastal zoning adoption, lot sizes, zoning maps, boundaries, definitions",
+    "part": 1,
+    "parts": 2,
+    "first": 2129,
+    "last": 2147,
+    "sections": 19
+   },
+   {
+    "key": "8171",
+    "file": "8171-coastal-zoning-code-2.md",
+    "label": "Title 8171. Coastal zoning code (part 2 of 2)",
+    "name": "Coastal zoning code",
+    "about": "Lot line types, more definitions, landscape planters, wireless facility examples",
+    "part": 2,
+    "parts": 2,
+    "first": 2148,
+    "last": 2159,
+    "sections": 10
+   },
+   {
+    "key": "8173",
+    "file": "8173-coastal-zoning-code.md",
+    "label": "Title 8173. Coastal zoning code",
+    "name": "Coastal zoning code",
+    "about": "Coastal zone list: open space, agriculture, rural, residential, commercial, industrial",
+    "first": 2160,
+    "last": 2171,
+    "sections": 12
+   },
+   {
+    "key": "8174",
+    "file": "8174-coastal-zoning-code.md",
+    "label": "Title 8174. Coastal zoning code",
+    "name": "Coastal zoning code",
+    "about": "Coastal permit exclusions for habitat areas, dwellings, utilities and disaster rebuilds",
+    "first": 2172,
+    "last": 2186,
+    "sections": 14
+   },
+   {
+    "key": "8175",
+    "file": "8175-coastal-zoning-code-1.md",
+    "label": "Title 8175. Coastal zoning code (part 1 of 3)",
+    "name": "Coastal zoning code",
+    "about": "Setbacks, fences, building height, pools, kennels, apiculture, film permits, dwellings",
+    "part": 1,
+    "parts": 3,
+    "first": 2187,
+    "last": 2242,
+    "sections": 56
+   },
+   {
+    "key": "8175",
+    "file": "8175-coastal-zoning-code-2.md",
+    "label": "Title 8175. Coastal zoning code (part 2 of 3)",
+    "name": "Coastal zoning code",
+    "about": "Oil development guidelines, sign permits and types, flags, temporary buildings",
+    "part": 2,
+    "parts": 3,
+    "first": 2243,
+    "last": 2279,
+    "sections": 36
+   },
+   {
+    "key": "8175",
+    "file": "8175-coastal-zoning-code-3.md",
+    "label": "Title 8175. Coastal zoning code (part 3 of 3)",
+    "name": "Coastal zoning code",
+    "about": "Wireless facilities on public buildings, short-term rental permits, occupancy, insurance",
+    "part": 3,
+    "parts": 3,
+    "first": 2280,
+    "last": 2326,
+    "sections": 47
+   },
+   {
+    "key": "8176",
+    "file": "8176-parking-rules.md",
+    "label": "Title 8176. Parking rules",
+    "name": "Parking rules",
+    "about": "Required parking counts, accessible spaces, bicycle parking, EV charging, shared driveways",
+    "first": 2327,
+    "last": 2423,
+    "sections": 91
+   },
+   {
+    "key": "8177",
+    "file": "8177-coastal-zoning-code.md",
+    "label": "Title 8177. Coastal zoning code",
+    "name": "Coastal zoning code",
+    "about": "Subzones and density, setbacks, lighting, building coverage, utilities, private streets",
+    "first": 2425,
+    "last": 2460,
+    "sections": 35
+   },
+   {
+    "key": "8178",
+    "file": "8178-habitat-protection-rules-1.md",
+    "label": "Title 8178. Habitat protection rules (part 1 of 3)",
+    "name": "Habitat protection rules",
+    "about": "Sensitive habitat buffers, fuel modification, fences, lighting, wetlands, bluffs",
+    "part": 1,
+    "parts": 3,
+    "first": 2461,
+    "last": 2516,
+    "sections": 56
+   },
+   {
+    "key": "8178",
+    "file": "8178-habitat-protection-rules-2.md",
+    "label": "Title 8178. Habitat protection rules (part 2 of 3)",
+    "name": "Habitat protection rules",
+    "about": "Bird and marine habitats, pesticides, mitigation ratios and plans, archaeological resources",
+    "part": 2,
+    "parts": 3,
+    "first": 2517,
+    "last": 2544,
+    "sections": 28
+   },
+   {
+    "key": "8178",
+    "file": "8178-habitat-protection-rules-3.md",
+    "label": "Title 8178. Habitat protection rules (part 3 of 3)",
+    "name": "Habitat protection rules",
+    "about": "Protected and historic trees, tree removal, landscaping, irrigation, parking lot landscaping",
+    "part": 3,
+    "parts": 3,
+    "first": 2545,
+    "last": 2600,
+    "sections": 55
+   },
+   {
+    "key": "8181",
+    "file": "8181-coastal-permits-and-variances.md",
+    "label": "Title 8181. Coastal permits and variances",
+    "name": "Coastal permits and variances",
+    "about": "Conditional use and public works permits, variances, applications, conditions, appeals",
+    "first": 2601,
+    "last": 2640,
+    "sections": 40
+   },
+   {
+    "key": "8182",
+    "file": "8182-coastal-nonconforming-uses.md",
+    "label": "Title 8182. Coastal nonconforming uses",
+    "name": "Coastal nonconforming uses",
+    "about": "Nonconforming structures and carports, amortization, expansion limits, discontinuance, enforcement",
+    "first": 2641,
+    "last": 2663,
+    "sections": 22
+   },
+   {
+    "key": "8183",
+    "file": "8183-coastal-zoning-enforcement.md",
+    "label": "Title 8183. Coastal zoning enforcement",
+    "name": "Coastal zoning enforcement",
+    "about": "Nuisance, civil penalties, temporary rental violations, permit revocation, appeals",
+    "first": 2664,
+    "last": 2687,
+    "sections": 24
+   },
+   {
+    "key": "8184",
+    "file": "8184-coastal-zoning-amendments-1.md",
+    "label": "Title 8184. Coastal zoning amendments (part 1 of 2)",
+    "name": "Coastal zoning amendments",
+    "about": "Local coastal program amendments, tree pruning rules, water budgets, invasive plants",
+    "part": 1,
+    "parts": 2,
+    "first": 2688,
+    "last": 2743,
+    "sections": 49
+   },
+   {
+    "key": "8184",
+    "file": "8184-coastal-zoning-amendments-2.md",
+    "label": "Title 8184. Coastal zoning amendments (part 2 of 2)",
+    "name": "Coastal zoning amendments",
+    "about": "Habitat mitigation and restoration plans, conservation easements, vegetation management",
+    "part": 2,
+    "parts": 2,
+    "first": 2744,
+    "last": 2767,
+    "sections": 12
+   },
+   {
+    "key": "8201",
+    "file": "8201-planning-applications.md",
+    "label": "Title 8201. Planning applications",
+    "name": "Planning applications",
+    "about": "Environmental review and exclusions from this chapter",
+    "first": 2768,
+    "last": 2769,
+    "sections": 2
+   },
+   {
+    "key": "8202",
+    "file": "8202-planning-applications.md",
+    "label": "Title 8202. Planning applications",
+    "name": "Planning applications",
+    "about": "Definitions and references to other laws",
+    "first": 2770,
+    "last": 2780,
+    "sections": 11
+   },
+   {
+    "key": "8203",
+    "file": "8203-planning-applications.md",
+    "label": "Title 8203. Planning applications",
+    "name": "Planning applications",
+    "about": "Application fees, outstanding charges, improvement fees",
+    "first": 2781,
+    "last": 2782,
+    "sections": 2
+   },
+   {
+    "key": "8204",
+    "file": "8204-subdivisions.md",
+    "label": "Title 8204. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Mobilehome park conversions, environmental subdivisions, approvals, expirations, recordation",
+    "first": 2783,
+    "last": 2793,
+    "sections": 11
+   },
+   {
+    "key": "8205",
+    "file": "8205-subdivisions.md",
+    "label": "Title 8205. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Tentative and final map rules, lot design, access, drainage, street lighting, expirations",
+    "first": 2795,
+    "last": 2838,
+    "sections": 44
+   },
+   {
+    "key": "8206",
+    "file": "8206-subdivisions.md",
+    "label": "Title 8206. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Final map format, survey, signatures, dedications, improvement plans and securities, tax letters",
+    "first": 2839,
+    "last": 2861,
+    "sections": 23
+   },
+   {
+    "key": "8207",
+    "file": "8207-subdivisions.md",
+    "label": "Title 8207. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Advisory agency role, approval findings, recordation, changes to map conditions",
+    "first": 2862,
+    "last": 2864,
+    "sections": 3
+   },
+   {
+    "key": "8208",
+    "file": "8208-subdivisions.md",
+    "label": "Title 8208. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision improvements, security bonds, drainage, fire protection, park land fees",
+    "first": 2865,
+    "last": 2922,
+    "sections": 58
+   },
+   {
+    "key": "8209",
+    "file": "8209-subdivisions.md",
+    "label": "Title 8209. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Lot merger and application processing, surveyor review, approval standards",
+    "first": 2923,
+    "last": 2931,
+    "sections": 9
+   },
+   {
+    "key": "8210",
+    "file": "8210-subdivisions.md",
+    "label": "Title 8210. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Voluntary merger certificates, surveyor review, conditional approvals",
+    "first": 2932,
+    "last": 2939,
+    "sections": 8
+   },
+   {
+    "key": "8211",
+    "file": "8211-subdivisions.md",
+    "label": "Title 8211. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Conservation parcels: purpose, applicability, application, recording",
+    "first": 2940,
+    "last": 2944,
+    "sections": 4
+   },
+   {
+    "key": "8212",
+    "file": "8212-subdivisions.md",
+    "label": "Title 8212. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Reverting subdivided land to acreage, lots under common ownership",
+    "first": 2945,
+    "last": 2945,
+    "sections": 1
+   },
+   {
+    "key": "8213",
+    "file": "8213-subdivisions.md",
+    "label": "Title 8213. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Mobilehome park conversions to resident ownership, subdivision applications",
+    "first": 2946,
+    "last": 2946,
+    "sections": 1
+   },
+   {
+    "key": "8214",
+    "file": "8214-subdivisions.md",
+    "label": "Title 8214. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Certificates of compliance for lots, conditional certificates, illegal lots, appeals",
+    "first": 2947,
+    "last": 2976,
+    "sections": 29
+   },
+   {
+    "key": "8215",
+    "file": "8215-subdivisions.md",
+    "label": "Title 8215. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision hearings, notices, map decisions, deferrals, appeals, final decision notices",
+    "first": 2977,
+    "last": 2990,
+    "sections": 14
+   },
+   {
+    "key": "8216",
+    "file": "8216-subdivisions.md",
+    "label": "Title 8216. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Appealable subdivision actions, appeal deadlines, boards, deferrals",
+    "first": 2991,
+    "last": 2997,
+    "sections": 7
+   },
+   {
+    "key": "8217",
+    "file": "8217-illegal-subdivisions.md",
+    "label": "Title 8217. Illegal subdivisions",
+    "name": "Illegal subdivisions",
+    "about": "Illegal lot enforcement, nuisance, violation notices, hearings, permit bans",
+    "first": 2998,
+    "last": 3012,
+    "sections": 15
+   },
+   {
+    "key": "8218",
+    "file": "8218-subdivisions.md",
+    "label": "Title 8218. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Standards for approving subdivision rule changes, hearings, Board action",
+    "first": 3013,
+    "last": 3018,
+    "sections": 6
+   },
+   {
+    "key": "8601",
+    "file": "8601-miscellaneous-county-rules-1.md",
+    "label": "Title 8601. Miscellaneous county rules (part 1 of 3)",
+    "name": "Miscellaneous county rules",
+    "about": "Traffic impact fees, mobile home park rent review, mediation, hemp transport",
+    "part": 1,
+    "parts": 3,
+    "first": 3020,
+    "last": 3105,
+    "sections": 70
+   },
+   {
+    "key": "8601",
+    "file": "8601-miscellaneous-county-rules-2.md",
+    "label": "Title 8601. Miscellaneous county rules (part 2 of 3)",
+    "name": "Miscellaneous county rules",
+    "about": "Transient tax, operator registration, right-of-way permits and excavations",
+    "part": 2,
+    "parts": 3,
+    "first": 3109,
+    "last": 3203,
+    "sections": 81
+   },
+   {
+    "key": "8601",
+    "file": "8601-miscellaneous-county-rules-3.md",
+    "label": "Title 8601. Miscellaneous county rules (part 3 of 3)",
+    "name": "Miscellaneous county rules",
+    "about": "Oversize and convoy load permits, encroachment permit fees, revocations, liability",
+    "part": 3,
+    "parts": 3,
+    "first": 3205,
+    "last": 3267,
+    "sections": 57
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to four pet fowl of any mix, no roosters, in zones COS, CA, CR, CRE and CR1. Larger flocks follow an animal-unit table by lot size. Roosters are barred in R-1 zones.",
+    "sections": [
+     1484,
+     2228
+    ],
+    "cites": [
+     {
+      "n": 1484,
+      "name": "Table 2",
+      "file": "8107-zoning-code-1.md"
+     },
+     {
+      "n": 2228,
+      "name": "§ 8175-5.2.4",
+      "file": "8175-coastal-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A county license is required, fee set by resolution and at most half for spayed or neutered dogs. Service and military dogs are free. Leash dogs on public streets and parks in unincorporated areas.",
+    "sections": [
+     507,
+     508,
+     534
+    ],
+    "cites": [
+     {
+      "n": 507,
+      "name": "§ 4414",
+      "file": "4312-surfboard-licenses.md"
+     },
+     {
+      "n": 508,
+      "name": "§ 4414-1",
+      "file": "4414.md"
+     },
+     {
+      "n": 534,
+      "name": "§ 4461",
+      "file": "4435-animal-control-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Needs a county land-use permit, and where required a business license and transient tax registration. Quiet hours 10 p.m. to 7 a.m. A property manager within 40 miles applies inland.",
+    "sections": [
+     2310,
+     2312,
+     1858
+    ],
+    "cites": [
+     {
+      "n": 2310,
+      "name": "§ 8175-5.21.9.3",
+      "file": "8175-coastal-zoning-code-3.md"
+     },
+     {
+      "n": 2312,
+      "name": "§ 8175-5.21.9.5",
+      "file": "8175-coastal-zoning-code-3.md"
+     },
+     {
+      "n": 1858,
+      "name": "§ 8109-4.6.9.1",
+      "file": "8109-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Old Town Saticoy: 3 ft solid or 5 ft see-through in front and street-side setbacks, 6 ft in side or rear yards. Coastal zone: 3 ft in street setbacks, 6 ft elsewhere. Heights measured from grade.",
+    "sections": [
+     1439,
+     2115,
+     2200
+    ],
+    "cites": [
+     {
+      "n": 1439,
+      "name": "§ 8106-8.1.4",
+      "file": "8106-zoning-code.md"
+     },
+     {
+      "n": 2115,
+      "name": "§ 8119-1.8.3",
+      "file": "8119-old-town-development-code-2.md"
+     },
+     {
+      "n": 2200,
+      "name": "§ 8175-3.11",
+      "file": "8175-coastal-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "No loud or raucous noise audible 50 feet away in residential zones, 9 p.m. to 7 a.m. Responders can bill hosts for repeat calls to a loud gathering within 12 months.",
+    "sections": [
+     1026,
+     940
+    ],
+    "cites": [
+     {
+      "n": 1026,
+      "name": "§ 6299-1",
+      "file": "6299-loud-noise-rules.md"
+     },
+     {
+      "n": 940,
+      "name": "§ 6113-2",
+      "file": "6113-nudism-and-adult-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Misdemeanor: up to $1,000 and/or six months. Infraction: up to $100, then $200 for a repeat within a year, then $500. Zoning civil penalties up to $1,000 a day.",
+    "sections": [
+     94,
+     2677
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "General Provisions",
+      "file": "0000-front-matter.md"
+     },
+     {
+      "n": 2677,
+      "name": "§ 8183-5.7.4",
+      "file": "8183-coastal-zoning-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a county license, except invited guests, certain employees and nonprofit volunteers. Fees: $10 a day or $25 a month; principals $350 a year.",
+    "sections": [
+     316,
+     317,
+     221
+    ],
+    "cites": [
+     {
+      "n": 316,
+      "name": "§ 2341",
+      "file": "2336-secondhand-dealer-rules.md"
+     },
+     {
+      "n": 317,
+      "name": "§ 2341-1",
+      "file": "2341-secondhand-dealer-rules.md"
+     },
+     {
+      "n": 221,
+      "name": "Ventura County Business License Tax…",
+      "file": "2007-business-license-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping only at designated County Park sites with a paid permit. Under-18s need a parent or guardian. On publicly owned Red Line channel land, a 72-hour notice to vacate comes first.",
+    "sections": [
+     1065,
+     925
+    ],
+    "cites": [
+     {
+      "n": 1065,
+      "name": "Article 9 Overnight Camping",
+      "file": "6307-county-parks.md"
+     },
+     {
+      "n": 925,
+      "name": "§ 5704",
+      "file": "5606-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle declared a nuisance can be removed by a County-contracted tower. Once removed, it can't be made operable unless it has horseless carriage or historical plates.",
+    "sections": [
+     976
+    ],
+    "cites": [
+     {
+      "n": 976,
+      "name": "Article 7. Abandoned or Inoperative Motor…",
+      "file": "6223.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Only as a home occupation: no displayed merchandise, no business signs, no extra traffic. In the coastal zone, only residents may do the work.",
+    "sections": [
+     1449,
+     2222
+    ],
+    "cites": [
+     {
+      "n": 1449,
+      "name": "Article 7. Standards for Specific Uses",
+      "file": "8106-zoning-code.md"
+     },
+     {
+      "n": 2222,
+      "name": "§ 8175-5.1",
+      "file": "8175-coastal-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "An accessory dwelling unit (ADU) that meets the standards is approved by building permit. A detached garage replaced by an ADU needs a demolition permit too.",
+    "sections": [
+     1463
+    ],
+    "cites": [
+     {
+      "n": 1463,
+      "name": "§ 8107-1.7.4",
+      "file": "8107-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners of lots next to a sidewalk must maintain and repair it, including removing weeds and debris, and pay the cost. Snow removal is not named in this section.",
+    "sections": [
+     3226
+    ],
+    "cites": [
+     {
+      "n": 3226,
+      "name": "§ 12701",
+      "file": "8601-miscellaneous-county-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Short-term rentals and homeshares must keep trash and recycling bins out of public view except on collection day, and post the collection schedule in the rental.",
+    "sections": [
+     1856,
+     2306
+    ],
+    "cites": [
+     {
+      "n": 1856,
+      "name": "§ 8109-4.6.8.5",
+      "file": "8109-zoning-code-1.md"
+     },
+     {
+      "n": 2306,
+      "name": "§ 8175-5.21.8.5",
+      "file": "8175-coastal-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In the coastal zone, pools and spas may sit within 3 feet of rear and side lot lines, but not in front or street-side setbacks.",
+    "sections": [
+     2220
+    ],
+    "cites": [
+     {
+      "n": 2220,
+      "name": "§ 8175-4.16",
+      "file": "8175-coastal-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In Old Town Saticoy, sheds and garages must be one story, at the rear of the lot, and smaller than the main house.",
+    "sections": [
+     2094
+    ],
+    "cites": [
+     {
+      "n": 2094,
+      "name": "§ 8119-1.4.11",
+      "file": "8119-old-town-development-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks, firecrackers and explosives are banned in County Parks and on Rincon Parkway. These sections don't cover other places.",
+    "sections": [
+     1063,
+     1241
+    ],
+    "cites": [
+     {
+      "n": 1063,
+      "name": "§ 6307-1",
+      "file": "6307-county-parks.md"
+     },
+     {
+      "n": 1241,
+      "name": "§ 61007-3",
+      "file": "61007-county-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Only in Rincon Parkway's RV meter zone: register and pay for the space, park parallel to traffic, and allow one RV or trailer per site.",
+    "sections": [
+     1244
+    ],
+    "cites": [
+     {
+      "n": 1244,
+      "name": "§ 61008",
+      "file": "61007-county-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is declared potentially dangerous or vicious only after a hearing, on probable cause found by an animal control or peace officer. The sections give no breed ban.",
+    "sections": [
+     555,
+     562
+    ],
+    "cites": [
+     {
+      "n": 555,
+      "name": "§ 4470-5",
+      "file": "4470-dangerous-dogs-and-wild-animals.md"
+     },
+     {
+      "n": 562,
+      "name": "§ 4470-12",
+      "file": "4470-dangerous-dogs-and-wild-animals.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "burning",
+   "golf-carts",
+   "garage-sales",
+   "curfew",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "California Fire Code (2022), with parts of the 2021 International Fire Code, adopted in § 5111.",
+   "California Vehicle Code, applied to traffic on county parking facilities in § 6605.",
+   "A Health and Safety Code chapter (Part 14, Division 104, Chapter 10), incorporated in § 4574."
+  ],
+  "topics": {
+   "pets-and-animals": 113,
+   "yards-and-weeds": 122,
+   "fences": 36,
+   "noise": 31,
+   "trash-and-burning": 123,
+   "parking-and-vehicles": 232,
+   "traffic": 99,
+   "streets-and-sidewalks": 169,
+   "building-and-permits": 138,
+   "zoning": 1257,
+   "housing-and-rentals": 242,
+   "nuisances": 95,
+   "home-business": 4,
+   "business-licenses": 220,
+   "alcohol-and-tobacco": 43,
+   "fire-and-fireworks": 39,
+   "signs": 59,
+   "utilities": 195,
+   "taxes-and-fees": 199,
+   "parks-and-public-property": 201,
+   "public-offenses": 74,
+   "health": 165,
+   "emergencies": 79,
+   "enforcement": 387,
+   "government": 221
+  }
+ }
+}

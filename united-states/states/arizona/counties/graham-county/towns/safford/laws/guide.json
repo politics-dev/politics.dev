@@ -1,0 +1,621 @@
+{
+ "us-az-safford/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 829,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system and ordinance number",
+    "first": 9,
+    "last": 14,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Title 1. General code rules",
+    "name": "General code rules",
+    "about": "Code citation, construction of ordinances, definitions, severability, elections, general penalty",
+    "first": 28,
+    "last": 49,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-officers-and-departments.md",
+    "label": "Title 2. Officers and departments",
+    "name": "Officers and departments",
+    "about": "Elected officers, pay, committees, vacancies, police and fire departments, reserve officers",
+    "first": 52,
+    "last": 162,
+    "sections": 88
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "License rules, revocations, health and sanitary requirements, infections, advertising, location limits",
+    "first": 167,
+    "last": 249,
+    "sections": 74
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous animals, dog licenses, impoundment, vaccinations, kennels, unredeemed animal sales, fees",
+    "first": 252,
+    "last": 294,
+    "sections": 37
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-and-refuse.md",
+    "label": "Title 8. Garbage and refuse",
+    "name": "Garbage and refuse",
+    "about": "Collection service rates, containers, bulky trash, spill-proof vehicles, dumping, graffiti, litter removal",
+    "first": 298,
+    "last": 346,
+    "sections": 47
+   },
+   {
+    "key": "9",
+    "file": "09-public-order-and-nuisances.md",
+    "label": "Title 9. Public order and nuisances",
+    "name": "Public order and nuisances",
+    "about": "Loitering, curfews, fireworks, signs, excavations, weapons, offensive businesses, parking trailers",
+    "first": 350,
+    "last": 385,
+    "sections": 29
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic directions, accident reports, crosswalks, one-way streets, parking, abandoned vehicles, skateboards",
+    "first": 388,
+    "last": 425,
+    "sections": 34
+   },
+   {
+    "key": "12",
+    "file": "12-public-property-use.md",
+    "label": "Title 12. Public property use",
+    "name": "Public property use",
+    "about": "Property exchanges, right-of-way permits, property leases, unlawful acts, penalties",
+    "first": 429,
+    "last": 438,
+    "sections": 8
+   },
+   {
+    "key": "13",
+    "file": "13-utility-service-and-billing.md",
+    "label": "Title 13. Utility service and billing",
+    "name": "Utility service and billing",
+    "about": "Electric, gas, water and sewer service, meters, deposits, billing, tampering, sewage disposal",
+    "first": 441,
+    "last": 499,
+    "sections": 49
+   },
+   {
+    "key": "15",
+    "file": "15-building-codes.md",
+    "label": "Title 15. Building codes",
+    "name": "Building codes",
+    "about": "Building official, permit fees, adopted codes, outdoor lighting limits, special uses, penalties",
+    "first": 503,
+    "last": 549,
+    "sections": 35
+   },
+   {
+    "key": "16",
+    "file": "16-subdivision-rules.md",
+    "label": "Title 16. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Preliminary and final plats, blocks, utilities, monuments, street names, plat revocation",
+    "first": 552,
+    "last": 603,
+    "sections": 45
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-1.md",
+    "label": "Title 17. Zoning code (part 1 of 3)",
+    "name": "Zoning code",
+    "about": "Zoning rules, setbacks, landscaping, temporary uses, intersection views, parking",
+    "part": 1,
+    "parts": 3,
+    "first": 606,
+    "last": 662,
+    "sections": 51
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-2.md",
+    "label": "Title 17. Zoning code (part 2 of 3)",
+    "name": "Zoning code",
+    "about": "Telecommunications towers, zone map amendments, public hearings, zones, use permits, design standards",
+    "part": 2,
+    "parts": 3,
+    "first": 663,
+    "last": 777,
+    "sections": 92
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-code-3.md",
+    "label": "Title 17. Zoning code (part 3 of 3)",
+    "name": "Zoning code",
+    "about": "Department review, planned unit developments, travel trailer parks, site plans, signs, variances",
+    "part": 3,
+    "parts": 3,
+    "first": 778,
+    "last": 873,
+    "sections": 89
+   },
+   {
+    "key": "18",
+    "file": "18-drainage-and-floodplains.md",
+    "label": "Title 18. Drainage and floodplains",
+    "name": "Drainage and floodplains",
+    "about": "Drainage standards, irrigation canals, floodplain areas, assurances, flood variances, violation abatement",
+    "first": 879,
+    "last": 939,
+    "sections": 58
+   },
+   {
+    "key": "19",
+    "file": "19.md",
+    "label": "Title 19",
+    "name": "",
+    "about": "Permits, denial and revocation, appeals, civil violations, notices to abate",
+    "first": 942,
+    "last": 1027,
+    "sections": 70
+   },
+   {
+    "key": "20",
+    "file": "20-park-and-facility-rules.md",
+    "label": "Title 20. Park and facility rules",
+    "name": "Park and facility rules",
+    "about": "Prohibited park uses, permitted activities, dog rules in parks",
+    "first": 1030,
+    "last": 1033,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs four months or older need a city license, expiring January 1, with a tag worn on the collar. In parks, dogs must be leashed at six feet or less.",
+    "sections": [
+     262,
+     264,
+     1033
+    ],
+    "cites": [
+     {
+      "n": 262,
+      "name": "§ 6.08.020",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 264,
+      "name": "§ 6.08.040",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 1033,
+      "name": "A. Dogs in general",
+      "file": "20-park-and-facility-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front and side yards: solid fences 3 feet, open fences 4 feet. Side yards behind the main building, and rear lots, allow 6 feet. Lots over 100 feet wide differ.",
+    "sections": [
+     638
+    ],
+    "cites": [
+     {
+      "n": 638,
+      "name": "§ 17.12.090",
+      "file": "17-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be used only June 24 through July 6 and December 24 through January 3, from 8 a.m. to 11 p.m. Some New Year's and July 4 hours are extended. Fire restrictions can ban them.",
+    "sections": [
+     382
+    ],
+    "cites": [
+     {
+      "n": 382,
+      "name": "§ 9.16.020",
+      "file": "09-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for building, remodeling or moving a structure, or building certain signs. Apply to the building inspector before starting. Work must begin within 120 days of the permit date.",
+    "sections": [
+     851,
+     855
+    ],
+    "cites": [
+     {
+      "n": 851,
+      "name": "§ 17.84.040",
+      "file": "17-zoning-code-3.md"
+     },
+     {
+      "n": 855,
+      "name": "§ 17.84.080",
+      "file": "17-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term and vacation rental owners need a City of Safford business license and an emergency contact. Unlicensed rentals must stop if not applied for within 30 days. A first verified violation can bring a fine up to $500.",
+    "sections": [
+     181,
+     182
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "§ 5.05.020",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 182,
+      "name": "§ 5.05.030",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Roofs over 120 sq ft: rear yard, up to 30 percent of it, 10 feet from the house. Metal sheds up to 120 sq ft may abut the property line.",
+    "sections": [
+     627,
+     762
+    ],
+    "cites": [
+     {
+      "n": 627,
+      "name": "B. Accessory buildings",
+      "file": "17-zoning-code-1.md"
+     },
+     {
+      "n": 762,
+      "name": "§ 17.68.010",
+      "file": "17-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations must be clearly incidental to the home, with no nonresident employees, no outdoor storage, and no overnight parking of customers' vehicles. A home occupation sign is limited to two square feet.",
+    "sections": [
+     688,
+     832
+    ],
+    "cites": [
+     {
+      "n": 688,
+      "name": "§ 17.28.020",
+      "file": "17-zoning-code-2.md"
+     },
+     {
+      "n": 832,
+      "name": "Zoning",
+      "file": "17-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private and semipublic swimming pools must be at least five feet from the nearest property line. Pool safety follows state law and the swimming pool safety code adopted in the city code.",
+    "sections": [
+     628,
+     530
+    ],
+    "cites": [
+     {
+      "n": 628,
+      "name": "C. Swimming pool protection",
+      "file": "17-zoning-code-1.md"
+     },
+     {
+      "n": 530,
+      "name": "§ 15.30.010",
+      "file": "15-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set trash and brush out by 6 a.m. on pickup day. Bundles and bags are 40 pounds maximum. In alley-served homes, trash goes in the alley, not at the curb. Trash set out after 8 a.m. may wait.",
+    "sections": [
+     304,
+     305
+    ],
+    "cites": [
+     {
+      "n": 304,
+      "name": "§ 8.04.070",
+      "file": "08-garbage-and-refuse.md"
+     },
+     {
+      "n": 305,
+      "name": "§ 8.04.080",
+      "file": "08-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over six inches are litter under the code. Owners must keep private property free of litter and blight, and untrimmed grass may not accumulate on residential parcels.",
+    "sections": [
+     326,
+     328,
+     632
+    ],
+    "cites": [
+     {
+      "n": 326,
+      "name": "§ 8.08.010",
+      "file": "08-garbage-and-refuse.md"
+     },
+     {
+      "n": 328,
+      "name": "§ 8.08.030",
+      "file": "08-garbage-and-refuse.md"
+     },
+     {
+      "n": 632,
+      "name": "§ 17.12.055",
+      "file": "17-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous or vicious animals may not run at large and are impounded by police. The sections shown name no banned breed, and do not define dangerous dog.",
+    "sections": [
+     252
+    ],
+    "cites": [
+     {
+      "n": 252,
+      "name": "§ 6.04.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes. Anyone under 18 may not be on city streets, sidewalks or public places from 10 p.m. to 6 a.m. Exceptions include errands, work, emergencies, and supervised school or city activities.",
+    "sections": [
+     373
+    ],
+    "cites": [
+     {
+      "n": 373,
+      "name": "§ 9.12.010",
+      "file": "09-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping or parking in city parks, facilities or city parking lots needs a city permit. Sitting, lying or sleeping on streets, sidewalks or other rights-of-way is a civil violation.",
+    "sections": [
+     1032,
+     369
+    ],
+    "cites": [
+     {
+      "n": 1032,
+      "name": "§ 20.01.030",
+      "file": "20-park-and-facility-rules.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 9.08.140",
+      "file": "09-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Keeping animals that disturb the peace with loud noise is unlawful at any time. Amplified sound in city parks needs a permit and must not disturb neighbors or other park users.",
+    "sections": [
+     254,
+     1032
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 6.04.030",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 1032,
+      "name": "§ 20.01.030",
+      "file": "20-park-and-facility-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "In residential zones, unenclosed storage of unlicensed or inoperable vehicles is prohibited unless a listed exception applies. The exception for household storage has conditions, including an area limit.",
+    "sections": [
+     632
+    ],
+    "cites": [
+     {
+      "n": 632,
+      "name": "§ 17.12.055",
+      "file": "17-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and transient merchants count as temporary businesses. Any business license must be applied for at the city clerk's office and the fee paid before issue.",
+    "sections": [
+     228,
+     169
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 5.24.010",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 169,
+      "name": "§ 5.04.030",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A vacant structure not secured against entry is deemed unsafe. The building official can have an unsafe structure taken down or made safe, and owners must keep premises free of blight.",
+    "sections": [
+     328,
+     326
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "§ 8.08.030",
+      "file": "08-garbage-and-refuse.md"
+     },
+     {
+      "n": 326,
+      "name": "§ 8.08.010",
+      "file": "08-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations are civil infractions, fined up to $2,500. Refuse and blight violations are misdemeanors, fined up to $300 or 20 days in jail, with each day a separate offense.",
+    "sections": [
+     46,
+     324,
+     336
+    ],
+    "cites": [
+     {
+      "n": 46,
+      "name": "§ 1.12.010",
+      "file": "01-general-code-rules.md"
+     },
+     {
+      "n": 324,
+      "name": "§ 8.04.250",
+      "file": "08-garbage-and-refuse.md"
+     },
+     {
+      "n": 336,
+      "name": "§ 8.08.110",
+      "file": "08-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry and livestock kept in the city must be in a pen or enclosure so they do not roam at large. Loose poultry may be impounded by the police department.",
+    "sections": [
+     255
+    ],
+    "cites": [
+     {
+      "n": 255,
+      "name": "§ 6.04.040",
+      "file": "06-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "smoking"
+  ],
+  "missing": [
+   "Building construction: the 2015 International Building Code, as amended, is adopted by reference (§ 15.10.010).",
+   "Fire safety: the 2015 International Fire Code, as amended, is adopted by reference (§ 15.14.010).",
+   "Electrical wiring: the 2014 National Electrical Code, as amended, is adopted by reference (§ 15.20.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 44,
+   "yards-and-weeds": 7,
+   "fences": 8,
+   "noise": 3,
+   "trash-and-burning": 27,
+   "parking-and-vehicles": 25,
+   "traffic": 31,
+   "streets-and-sidewalks": 47,
+   "building-and-permits": 52,
+   "zoning": 232,
+   "housing-and-rentals": 26,
+   "nuisances": 68,
+   "home-business": 1,
+   "business-licenses": 80,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 20,
+   "signs": 32,
+   "utilities": 90,
+   "taxes-and-fees": 37,
+   "parks-and-public-property": 44,
+   "public-offenses": 37,
+   "health": 28,
+   "emergencies": 45,
+   "enforcement": 98,
+   "government": 141
+  }
+ }
+}

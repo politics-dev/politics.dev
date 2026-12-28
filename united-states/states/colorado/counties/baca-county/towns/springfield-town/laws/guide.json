@@ -1,0 +1,531 @@
+{
+ "us-co-springfield-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 447,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, how section numbers work",
+    "first": 7,
+    "last": 7,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code scope, definitions, repeals, amendments, violation penalties, entry authority, official seal",
+    "first": 26,
+    "last": 56,
+    "sections": 28
+   },
+   {
+    "key": "2",
+    "file": "02-town-government.md",
+    "label": "Chapter 2. Town government",
+    "name": "Town government",
+    "about": "Fee schedule, board meetings, officers, salaries, municipal judge, clerk, treasurer, master plan",
+    "first": 65,
+    "last": 120,
+    "sections": 53
+   },
+   {
+    "key": "4",
+    "file": "04-taxes-and-funds.md",
+    "label": "Chapter 4. Taxes and funds",
+    "name": "Taxes and funds",
+    "about": "Sales tax rates, exemptions, returns, collection, penalties, utility funds",
+    "first": 128,
+    "last": 157,
+    "sections": 28
+   },
+   {
+    "key": "5",
+    "file": "05-utility-franchises.md",
+    "label": "Chapter 5. Utility franchises",
+    "name": "Utility franchises",
+    "about": "Franchise grants and fees, company facilities, billing, bonds, reimbursement of town costs",
+    "first": 162,
+    "last": 179,
+    "sections": 18
+   },
+   {
+    "key": "6",
+    "file": "06-peddlers-and-traveling-merchants.md",
+    "label": "Chapter 6. Peddlers and traveling merchants",
+    "name": "Peddlers and traveling merchants",
+    "about": "Peddler licenses, fees, inspections, disorderly conduct, fireworks sale periods",
+    "first": 187,
+    "last": 216,
+    "sections": 29
+   },
+   {
+    "key": "7",
+    "file": "07-nuisances-and-animals.md",
+    "label": "Chapter 7. Nuisances and animals",
+    "name": "Nuisances and animals",
+    "about": "Dumping and littering, nuisance abatement, dog licenses, dangerous dogs, impoundment, livestock",
+    "first": 222,
+    "last": 274,
+    "sections": 52
+   },
+   {
+    "key": "8",
+    "file": "08-junk-vehicles.md",
+    "label": "Chapter 8. Junk vehicles",
+    "name": "Junk vehicles",
+    "about": "Junk vehicles, impounded vehicle notices, hobby repair exemptions, disposal",
+    "first": 278,
+    "last": 305,
+    "sections": 27
+   },
+   {
+    "key": "10",
+    "file": "10-crimes-and-offenses.md",
+    "label": "Chapter 10. Crimes and offenses",
+    "name": "Crimes and offenses",
+    "about": "Theft, criminal mischief, noise, air guns, drug paraphernalia, utility tampering, abandoned refrigerators",
+    "first": 309,
+    "last": 326,
+    "sections": 18
+   },
+   {
+    "key": "11",
+    "file": "11-sidewalks-and-trees.md",
+    "label": "Chapter 11. Sidewalks and trees",
+    "name": "Sidewalks and trees",
+    "about": "Sidewalk snow removal, encroachments, curb permits, tree board, tree planting, pruning",
+    "first": 330,
+    "last": 360,
+    "sections": 30
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer.md",
+    "label": "Chapter 13. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water waste penalties, sewer use, wastewater charges, meters, enterprise fees, billing",
+    "first": 378,
+    "last": 456,
+    "sections": 73
+   },
+   {
+    "key": "16",
+    "file": "16-zoning.md",
+    "label": "Chapter 16. Zoning",
+    "name": "Zoning",
+    "about": "Zoning rules, special exceptions, light manufacturing, nonconforming uses, poultry licenses, tiny homes",
+    "first": 464,
+    "last": 518,
+    "sections": 54
+   },
+   {
+    "key": "17",
+    "file": "17-subdivision-of-land.md",
+    "label": "Chapter 17. Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Plats, streets, alleys, lots, water and sewer lines, variances",
+    "first": 525,
+    "last": 552,
+    "sections": 27
+   },
+   {
+    "key": "18",
+    "file": "18-electrical-code.md",
+    "label": "Chapter 18. Electrical code",
+    "name": "Electrical code",
+    "about": "Electrical code adoption, service permits, inspections, equipment rules, penalties",
+    "first": 561,
+    "last": 572,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Dogs need an annual town license and a tag worn on the collar. Dogs may not run at large; a leash must be ten feet or shorter.",
+    "sections": [
+     258,
+     261
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 7-140",
+      "file": "07-nuisances-and-animals.md"
+     },
+     {
+      "n": 261,
+      "name": "§ 7-143",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, with a yearly license in R-1 and R-2 zones on single-family lots. No roosters over six months. Birds stay fenced by day and in a covered enclosure at night.",
+    "sections": [
+     498
+    ],
+    "cites": [
+     {
+      "n": 498,
+      "name": "§ 16-63",
+      "file": "16-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash that won't decompose goes in an ash pit or suitable receptacle, hauled to the town dump by the owner. Garbage goes only to designated sites open during posted hours.",
+    "sections": [
+     230,
+     231
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 7-33",
+      "file": "07-nuisances-and-animals.md"
+     },
+     {
+      "n": 231,
+      "name": "§ 7-34",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not grow past eight inches on any property; ornamental grasses are exempt. Brush piles and un-mowed grass accumulation are also prohibited.",
+    "sections": [
+     239
+    ],
+    "cites": [
+     {
+      "n": 239,
+      "name": "§ 7-70",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants must clear snow and ice from adjacent sidewalks within 24 hours after each snowfall. Snow may not be shoveled or dragged onto streets, gutters or sidewalks.",
+    "sections": [
+     338
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "§ 11-9",
+      "file": "11-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk vehicles and their parts may not be kept on any property in town. Junk vehicles on streets get a notice and 15 days to fix or remove them.",
+    "sections": [
+     286,
+     287
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 8-32",
+      "file": "08-junk-vehicles.md"
+     },
+     {
+      "n": 287,
+      "name": "§ 8-33",
+      "file": "08-junk-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-16s may not loiter in public places or vacant lots 10 p.m. to 5 a.m. unless accompanied by an adult or on an errand. Parents may not knowingly allow it.",
+    "sections": [
+     316,
+     317
+    ],
+    "cites": [
+     {
+      "n": 316,
+      "name": "§ 10-8",
+      "file": "10-crimes-and-offenses.md"
+     },
+     {
+      "n": 317,
+      "name": "§ 10-9",
+      "file": "10-crimes-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned except for cooking food, fire department training fires, and clearing leaves or plant material during seasons the town manager opens by published general permit.",
+    "sections": [
+     237
+    ],
+    "cites": [
+     {
+      "n": 237,
+      "name": "§ 7-40",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "The board may ban the sale, use and possession of fireworks at certain times by resolution. Only state-authorized types may be sold, by licensed vendors.",
+    "sections": [
+     209,
+     206
+    ],
+    "cites": [
+     {
+      "n": 209,
+      "name": "§ 6-94",
+      "file": "06-peddlers-and-traveling-merchants.md"
+     },
+     {
+      "n": 206,
+      "name": "§ 6-91",
+      "file": "06-peddlers-and-traveling-merchants.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV on my property?",
+    "a": "RVs may park in a single-family driveway or off-street spot with a town permit, requested within one business day. Fee $150; two-week permits, renewable twice. No generator power.",
+    "sections": [
+     478
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "Zoning",
+      "file": "16-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Licensed drivers 16 or older may use registered golf carts, ATVs and UTVs on town streets, except Main Street (Highway 287). Registration runs January 1 to December 31.",
+    "sections": [
+     300,
+     301
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 8-74",
+      "file": "08-junk-vehicles.md"
+     },
+     {
+      "n": 301,
+      "name": "§ 8-75",
+      "file": "08-junk-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Register each yard sale with the town clerk 7 days ahead. Sales may run up to three consecutive days, six per year per property, in daylight only.",
+    "sections": [
+     212
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 6-118",
+      "file": "06-peddlers-and-traveling-merchants.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant merchants need a town license, with the fee in the master fee schedule. Sellers of vegetables, fruits or any food are exempt.",
+    "sections": [
+     187
+    ],
+    "cites": [
+     {
+      "n": 187,
+      "name": "§ 6-19",
+      "file": "06-peddlers-and-traveling-merchants.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are secondary uses: at most a quarter of the home's floor area, one nonresident employee, and no retail sales or public display of stock.",
+    "sections": [
+     469
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "Zoning",
+      "file": "16-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Electrical work needs a permit from the electrical inspector, except minor repairs like replacing fuses or switches. Sewer connections need a written town clerk permit.",
+    "sections": [
+     564,
+     395
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 18-108",
+      "file": "18-electrical-code.md"
+     },
+     {
+      "n": 395,
+      "name": "§ 13-70",
+      "file": "13-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Structures other than walls and fences need 5-foot interior side and 10-foot rear setbacks and a 30-foot height cap. The zone is not named in the text.",
+    "sections": [
+     482
+    ],
+    "cites": [
+     {
+      "n": 482,
+      "name": "(d) Area, height and setback regulations",
+      "file": "16-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Owning a dangerous dog in violation of C.R.S. 18-9-204.5 breaks town code; the term follows state law. A vicious dog may be destroyed when needed for public safety.",
+    "sections": [
+     249,
+     245
+    ],
+    "cites": [
+     {
+      "n": 249,
+      "name": "§ 7-131",
+      "file": "07-nuisances-and-animals.md"
+     },
+     {
+      "n": 245,
+      "name": "§ 7-106",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise is unlawful, and police can decide that a noise is unreasonable. Animals that bark loudly or persistently can be impounded.",
+    "sections": [
+     318,
+     244
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "§ 10-10",
+      "file": "10-crimes-and-offenses.md"
+     },
+     {
+      "n": 244,
+      "name": "§ 7-105",
+      "file": "07-nuisances-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where a section sets no penalty, a violation can bring a fine up to $300, up to 90 days' imprisonment, or public service. Each day counts as a separate offense.",
+    "sections": [
+     49
+    ],
+    "cites": [
+     {
+      "n": 49,
+      "name": "§ 1-103",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "pools",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Traffic rules: the Model Traffic Code (2003 edition) is adopted by reference in § 8-1, and its text is not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 36,
+   "yards-and-weeds": 20,
+   "fences": 1,
+   "noise": 3,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 18,
+   "traffic": 15,
+   "streets-and-sidewalks": 32,
+   "building-and-permits": 15,
+   "zoning": 79,
+   "housing-and-rentals": 4,
+   "nuisances": 11,
+   "home-business": 5,
+   "business-licenses": 21,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 21,
+   "signs": 4,
+   "utilities": 97,
+   "taxes-and-fees": 60,
+   "parks-and-public-property": 9,
+   "public-offenses": 28,
+   "health": 11,
+   "emergencies": 5,
+   "enforcement": 53,
+   "government": 112
+  }
+ }
+}

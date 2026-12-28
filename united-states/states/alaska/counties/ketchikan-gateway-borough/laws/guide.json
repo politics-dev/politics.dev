@@ -1,0 +1,603 @@
+{
+ "us-ak-ketchikan-gateway-borough/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1340,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-general-rules.md",
+    "label": "Title 1. Code adoption and general rules",
+    "name": "Code adoption and general rules",
+    "about": "Code citation, borough name and boundaries, ordinance procedure, amendments, general penalty",
+    "first": 3,
+    "last": 49,
+    "sections": 39
+   },
+   {
+    "key": "2",
+    "file": "02-borough-government-and-records-1.md",
+    "label": "Title 2. Borough government and records (part 1 of 3)",
+    "name": "Borough government and records",
+    "about": "Assembly office, vacancies, pay, meetings, open meetings enforcement, marijuana licensing",
+    "part": 1,
+    "parts": 3,
+    "first": 52,
+    "last": 136,
+    "sections": 75
+   },
+   {
+    "key": "2",
+    "file": "02-borough-government-and-records-2.md",
+    "label": "Title 2. Borough government and records (part 2 of 3)",
+    "name": "Borough government and records",
+    "about": "Ethics board, centralized treasury, manager and clerk offices, public works, attorney",
+    "part": 2,
+    "parts": 3,
+    "first": 138,
+    "last": 251,
+    "sections": 93
+   },
+   {
+    "key": "2",
+    "file": "02-borough-government-and-records-3.md",
+    "label": "Title 2. Borough government and records (part 3 of 3)",
+    "name": "Borough government and records",
+    "about": "Administrative hearings, conflicts of interest, open records, copying charges, records retention, micrographics",
+    "part": 3,
+    "parts": 3,
+    "first": 254,
+    "last": 292,
+    "sections": 38
+   },
+   {
+    "key": "3",
+    "file": "03-borough-personnel-and-ethics-1.md",
+    "label": "Title 3. Borough personnel and ethics (part 1 of 2)",
+    "name": "Borough personnel and ethics",
+    "about": "Hiring, nepotism, discipline and appeals, overtime, paid leave, health benefits",
+    "part": 1,
+    "parts": 2,
+    "first": 295,
+    "last": 365,
+    "sections": 63
+   },
+   {
+    "key": "3",
+    "file": "03-borough-personnel-and-ethics-2.md",
+    "label": "Title 3. Borough personnel and ethics (part 2 of 2)",
+    "name": "Borough personnel and ethics",
+    "about": "Substance abuse, fitness for duty, conflicts, surplus property, post-employment limits, sanctions",
+    "part": 2,
+    "parts": 2,
+    "first": 368,
+    "last": 389,
+    "sections": 21
+   },
+   {
+    "key": "4",
+    "file": "04-finances-taxes-and-economic-development-1.md",
+    "label": "Title 4. Finances, taxes and economic development (part 1 of 4)",
+    "name": "Finances, taxes and economic development",
+    "about": "Budget, investments, economic development, grants, property tax exemptions, vehicle registration",
+    "part": 1,
+    "parts": 4,
+    "first": 392,
+    "last": 464,
+    "sections": 62
+   },
+   {
+    "key": "4",
+    "file": "04-finances-taxes-and-economic-development-2.md",
+    "label": "Title 4. Finances, taxes and economic development (part 2 of 4)",
+    "name": "Finances, taxes and economic development",
+    "about": "Assessment roll, property tax appeals, tax levy, foreclosure, sales tax registration",
+    "part": 2,
+    "parts": 4,
+    "first": 465,
+    "last": 534,
+    "sections": 66
+   },
+   {
+    "key": "4",
+    "file": "04-finances-taxes-and-economic-development-3.md",
+    "label": "Title 4. Finances, taxes and economic development (part 3 of 4)",
+    "name": "Finances, taxes and economic development",
+    "about": "Sales tax exemptions, amended returns, remote sellers, penalties, special assessment districts, bonds",
+    "part": 3,
+    "parts": 4,
+    "first": 535,
+    "last": 600,
+    "sections": 64
+   },
+   {
+    "key": "4",
+    "file": "04-finances-taxes-and-economic-development-4.md",
+    "label": "Title 4. Finances, taxes and economic development (part 4 of 4)",
+    "name": "Finances, taxes and economic development",
+    "about": "Cigarette tax, tobacco licenses, sales tax returns, remote sellers, civil fraud penalties",
+    "part": 4,
+    "parts": 4,
+    "first": 602,
+    "last": 659,
+    "sections": 54
+   },
+   {
+    "key": "5",
+    "file": "05-borough-elections.md",
+    "label": "Title 5. Borough elections",
+    "name": "Borough elections",
+    "about": "Election times, voter qualifications, ballots, absentee voting, canvass, recounts",
+    "first": 662,
+    "last": 755,
+    "sections": 82
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal protection officers, licenses, permits, impoundment, rabies, dangerous dogs, leash areas",
+    "first": 759,
+    "last": 820,
+    "sections": 50
+   },
+   {
+    "key": "8",
+    "file": "08-solid-waste-and-nuisances.md",
+    "label": "Title 8. Solid waste and nuisances",
+    "name": "Solid waste and nuisances",
+    "about": "Solid waste disposal, abandoned and junk vehicles, derelict vessels, littering, nuisances",
+    "first": 824,
+    "last": 891,
+    "sections": 59
+   },
+   {
+    "key": "10",
+    "file": "10-airport-rules.md",
+    "label": "Title 10. Airport rules",
+    "name": "Airport rules",
+    "about": "Aircraft parking fees, parking violations, ground safety, fire hazards, insurance, airport agreements",
+    "first": 895,
+    "last": 957,
+    "sections": 54
+   },
+   {
+    "key": "11",
+    "file": "11-contracts-borough-land-and-parking-1.md",
+    "label": "Title 11. Contracts, borough land and parking (part 1 of 2)",
+    "name": "Contracts, borough land and parking",
+    "about": "Bids, contract awards, bonds, local hire preference, borough land sales and trusts",
+    "part": 1,
+    "parts": 2,
+    "first": 961,
+    "last": 1030,
+    "sections": 59
+   },
+   {
+    "key": "11",
+    "file": "11-contracts-borough-land-and-parking-2.md",
+    "label": "Title 11. Contracts, borough land and parking (part 2 of 2)",
+    "name": "Contracts, borough land and parking",
+    "about": "Recreation land leases, parking violations, impoundment, fines, administrative appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 1032,
+    "last": 1055,
+    "sections": 20
+   },
+   {
+    "key": "12",
+    "file": "12-right-of-way-permits.md",
+    "label": "Title 12. Right-of-way permits",
+    "name": "Right-of-way permits",
+    "about": "Encroachments, utility installation permits, road naming, rural addressing, underground facilities, tree rules",
+    "first": 1058,
+    "last": 1155,
+    "sections": 87
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer.md",
+    "label": "Title 13. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water and sewer permits, septic inspections, sewer repairs, water fee liens",
+    "first": 1160,
+    "last": 1224,
+    "sections": 61
+   },
+   {
+    "key": "14",
+    "file": "14-water-service-areas.md",
+    "label": "Title 14. Water service areas",
+    "name": "Water service areas",
+    "about": "Service area petitions, elections, officers, water connections, fees, liens",
+    "first": 1228,
+    "last": 1360,
+    "sections": 114
+   },
+   {
+    "key": "16",
+    "file": "16-dangerous-buildings.md",
+    "label": "Title 16. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Repair or demolition of unsafe buildings, hearings, assessments, appeals",
+    "first": 1365,
+    "last": 1415,
+    "sections": 41
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions-and-plats-1.md",
+    "label": "Title 17. Subdivisions and plats (part 1 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Definitions, lot standards, variances, required improvements, application review",
+    "part": 1,
+    "parts": 2,
+    "first": 1419,
+    "last": 1471,
+    "sections": 42
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions-and-plats-2.md",
+    "label": "Title 17. Subdivisions and plats (part 2 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Plat alterations, lot consolidations, plat procedures, street naming, vacations",
+    "part": 2,
+    "parts": 2,
+    "first": 1473,
+    "last": 1494,
+    "sections": 18
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-1.md",
+    "label": "Title 18. Zoning and land use (part 1 of 3)",
+    "name": "Zoning and land use",
+    "about": "Zoning definitions, districts, official map, zoning official",
+    "part": 1,
+    "parts": 3,
+    "first": 1497,
+    "last": 1550,
+    "sections": 45
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-2.md",
+    "label": "Title 18. Zoning and land use (part 2 of 3)",
+    "name": "Zoning and land use",
+    "about": "Permitted land uses, use standards, special circumstances, conditional use standards",
+    "part": 2,
+    "parts": 3,
+    "first": 1552,
+    "last": 1555,
+    "sections": 4
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-3.md",
+    "label": "Title 18. Zoning and land use (part 3 of 3)",
+    "name": "Zoning and land use",
+    "about": "Development rules, parking, signs, nonconforming uses, variances, permits, enforcement",
+    "part": 3,
+    "parts": 3,
+    "first": 1557,
+    "last": 1589,
+    "sections": 29
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over four months in the borough need a one-to-three-year license. Nonresidents keeping one under 30 days are exempt. Leashing is required only in listed districts.",
+    "sections": [
+     769,
+     810
+    ],
+    "cites": [
+     {
+      "n": 769,
+      "name": "§ 6.10.010",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 810,
+      "name": "§ 6.35.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junk vehicle may not stay in public view on any property for more than five days; the manager may allow up to 30 days for repairs.",
+    "sections": [
+     848,
+     846
+    ],
+    "cites": [
+     {
+      "n": 848,
+      "name": "§ 8.20.040",
+      "file": "08-solid-waste-and-nuisances.md"
+     },
+     {
+      "n": 846,
+      "name": "§ 8.20.020",
+      "file": "08-solid-waste-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and litter may be left on property only in a receptacle, with contents not openly exposed to the elements.",
+    "sections": [
+     889
+    ],
+    "cites": [
+     {
+      "n": 889,
+      "name": "§ 8.40.050",
+      "file": "08-solid-waste-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Zoning permits check that a development meets borough zoning rules. A sewer permit with approved plans is needed to connect a side sewer.",
+    "sections": [
+     1582,
+     1203
+    ],
+    "cites": [
+     {
+      "n": 1582,
+      "name": "§ 18.90.020",
+      "file": "18-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 1203,
+      "name": "§ 13.15.040",
+      "file": "13-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most code violations carry a fine up to $1,000 unless a section sets another penalty; each day counts separately. Animal-title violations are fined $10 to $300.",
+    "sections": [
+     49,
+     765
+    ],
+    "cites": [
+     {
+      "n": 49,
+      "name": "§ 1.25.070",
+      "file": "01-code-adoption-and-general-rules.md"
+     },
+     {
+      "n": 765,
+      "name": "§ 6.05.070",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Travel trailers and mobile buildings may not stand in the open on any property over 10 days. Unoccupied trailers on residential lots are exempt.",
+    "sections": [
+     1543
+    ],
+    "cites": [
+     {
+      "n": 1543,
+      "name": "§ 18.30.020",
+      "file": "18-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Careless open burning carries a $50 fee, and out-of-control burning needing a fire engine a $100 fee.",
+    "sections": [
+     1278
+    ],
+    "cites": [
+     {
+      "n": 1278,
+      "name": "§ 14.25.060",
+      "file": "14-water-service-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "For animals only: an animal whose excessive noise unreasonably disturbs nearby people is a public nuisance.",
+    "sections": [
+     817
+    ],
+    "cites": [
+     {
+      "n": 817,
+      "name": "§ 6.40.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In the CI overlay zone, a cottage industry must be run by the family living on site, with one nonresident worker allowed.",
+    "sections": [
+     1562,
+     1552
+    ],
+    "cites": [
+     {
+      "n": 1562,
+      "name": "§ 18.60.060",
+      "file": "18-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 1552,
+      "name": "§ 18.50.010",
+      "file": "18-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Travel trailers and mobile buildings may not be used as a home or business without permits or an approved park. Airport overnight camping is $100 per violation.",
+    "sections": [
+     1543,
+     915
+    ],
+    "cites": [
+     {
+      "n": 1543,
+      "name": "§ 18.30.020",
+      "file": "18-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 915,
+      "name": "§ 10.10.130",
+      "file": "10-airport-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Persons and businesses must register with the borough finance department by the earlier of getting a state license or conducting business here.",
+    "sections": [
+     520
+    ],
+    "cites": [
+     {
+      "n": 520,
+      "name": "§ 4.50.080",
+      "file": "04-finances-taxes-and-economic-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed ban appears here. A potentially dangerous dog may seek reclassification after 18 months without violations and a good citizenship certificate; dangerous dogs cannot.",
+    "sections": [
+     804,
+     765
+    ],
+    "cites": [
+     {
+      "n": 804,
+      "name": "§ 6.25.100",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 765,
+      "name": "§ 6.05.070",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Garages, sheds and decks are accessory uses, allowed in most zoning districts if on the same parcel as the main use.",
+    "sections": [
+     1552
+    ],
+    "cites": [
+     {
+      "n": 1552,
+      "name": "§ 18.50.010",
+      "file": "18-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building is dangerous if it is unsafe or a public nuisance, or if abandoned over six months as a hazard.",
+    "sections": [
+     1369
+    ],
+    "cites": [
+     {
+      "n": 1369,
+      "name": "§ 16.10.020",
+      "file": "16-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Public fireworks displays need a borough manager permit after fire approval, and a bond of at least $1,000 or equivalent insurance.",
+    "sections": [
+     873
+    ],
+    "cites": [
+     {
+      "n": 873,
+      "name": "§ 8.30.030",
+      "file": "08-solid-waste-and-nuisances.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 56,
+   "yards-and-weeds": 5,
+   "fences": 4,
+   "noise": 1,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 38,
+   "traffic": 11,
+   "streets-and-sidewalks": 113,
+   "building-and-permits": 63,
+   "zoning": 152,
+   "housing-and-rentals": 9,
+   "nuisances": 63,
+   "home-business": 3,
+   "business-licenses": 36,
+   "alcohol-and-tobacco": 42,
+   "fire-and-fireworks": 9,
+   "signs": 10,
+   "utilities": 99,
+   "taxes-and-fees": 273,
+   "parks-and-public-property": 64,
+   "public-offenses": 11,
+   "health": 24,
+   "emergencies": 22,
+   "enforcement": 136,
+   "government": 589
+  }
+ }
+}

@@ -1,0 +1,592 @@
+{
+ "us-ak-cordova/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1254,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter preamble, council, city clerk, officers, taxation, borrowing, utilities, elections",
+    "first": 64,
+    "last": 109,
+    "sections": 45
+   },
+   {
+    "key": "1",
+    "file": "01-code-definitions-and-rules.md",
+    "label": "Title 1. Code definitions and rules",
+    "name": "Code definitions and rules",
+    "about": "Definitions of city terms, rules of construction, resolutions, solid waste authority",
+    "first": 111,
+    "last": 181,
+    "sections": 56
+   },
+   {
+    "key": "2",
+    "file": "02-elections-and-recalls.md",
+    "label": "Title 2. Elections and recalls",
+    "name": "Elections and recalls",
+    "about": "Voter residence, ballots, absentee voting, recounts, certification, petitions, recall rules",
+    "first": 185,
+    "last": 291,
+    "sections": 88
+   },
+   {
+    "key": "3",
+    "file": "03-city-council-and-boards.md",
+    "label": "Title 3. City council and boards",
+    "name": "City council and boards",
+    "about": "Council meetings, conflicts of interest, planning and parks commissions, emergencies",
+    "first": 295,
+    "last": 411,
+    "sections": 98
+   },
+   {
+    "key": "4",
+    "file": "04-city-employee-personnel-rules.md",
+    "label": "Title 4. City employee personnel rules",
+    "name": "City employee personnel rules",
+    "about": "Job announcements, probation, grievances, discipline, pay, hours, holidays, leave, retirement",
+    "first": 415,
+    "last": 496,
+    "sections": 67
+   },
+   {
+    "key": "5",
+    "file": "05-city-finances-and-taxes-1.md",
+    "label": "Title 5. City finances and taxes (part 1 of 2)",
+    "name": "City finances and taxes",
+    "about": "Fund disbursement, procurement and bidder preference, property valuation, assessment appeals, exemptions",
+    "part": 1,
+    "parts": 2,
+    "first": 499,
+    "last": 607,
+    "sections": 95
+   },
+   {
+    "key": "5",
+    "file": "05-city-finances-and-taxes-2.md",
+    "label": "Title 5. City finances and taxes (part 2 of 2)",
+    "name": "City finances and taxes",
+    "about": "Sales tax, raw fish tax, penalties, refunds, special assessment districts",
+    "part": 2,
+    "parts": 2,
+    "first": 608,
+    "last": 693,
+    "sections": 80
+   },
+   {
+    "key": "6",
+    "file": "06-business-licenses.md",
+    "label": "Title 6. Business licenses",
+    "name": "Business licenses",
+    "about": "Business license rules, fees, suspensions, operating hours, taxicabs, for-hire vehicles",
+    "first": 696,
+    "last": 718,
+    "sections": 20
+   },
+   {
+    "key": "7",
+    "file": "07-city-contracts-and-property-sales.md",
+    "label": "Title 7. City contracts and property sales",
+    "name": "City contracts and property sales",
+    "about": "Contract approval, bid awards, sole-source buys, property leases, easements, land sales",
+    "first": 722,
+    "last": 820,
+    "sections": 90
+   },
+   {
+    "key": "8",
+    "file": "08-animals-nuisances-and-litter.md",
+    "label": "Title 8. Animals, nuisances and litter",
+    "name": "Animals, nuisances and litter",
+    "about": "Animal control, garbage, nuisance abatement, littering, plastic bags",
+    "first": 824,
+    "last": 909,
+    "sections": 64
+   },
+   {
+    "key": "9",
+    "file": "09-crimes-and-public-order.md",
+    "label": "Title 9. Crimes and public order",
+    "name": "Crimes and public order",
+    "about": "Assault, indecency, gambling, disorderly conduct, radio interference, youth curfew, fine surcharges",
+    "first": 911,
+    "last": 938,
+    "sections": 17
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signs, parking limits, impoundment, abandoned vehicles, loading zones, crosswalks, riding rules",
+    "first": 941,
+    "last": 1025,
+    "sections": 61
+   },
+   {
+    "key": "11",
+    "file": "11-port-and-harbor.md",
+    "label": "Title 11. Port and harbor",
+    "name": "Port and harbor",
+    "about": "Harbor commission, vessel charges and liens, moorage, safe vessels, nuisances, impoundment",
+    "first": 1028,
+    "last": 1096,
+    "sections": 56
+   },
+   {
+    "key": "13",
+    "file": "13-streets-and-road-naming.md",
+    "label": "Title 13. Streets and road naming",
+    "name": "Streets and road naming",
+    "about": "Road grades, road naming, maintenance, snow removal, excavation backfill, vacations",
+    "first": 1100,
+    "last": 1155,
+    "sections": 45
+   },
+   {
+    "key": "14",
+    "file": "14-utilities-garbage-and-cemeteries.md",
+    "label": "Title 14. Utilities, garbage and cemeteries",
+    "name": "Utilities, garbage and cemeteries",
+    "about": "Utility billing, water and sewer lines, refuse containers, cemetery burials, grave markers",
+    "first": 1158,
+    "last": 1230,
+    "sections": 65
+   },
+   {
+    "key": "15",
+    "file": "15-community-medical-center.md",
+    "label": "Title 15. Community medical center",
+    "name": "Community medical center",
+    "about": "Hospital board, legal counsel, sale or dissolution, budgets, audits, tax exemptions",
+    "first": 1233,
+    "last": 1251,
+    "sections": 14
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-permits.md",
+    "label": "Title 16. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building codes, permits, inspections, fire code, housing, licenses, site plans",
+    "first": 1255,
+    "last": 1300,
+    "sections": 39
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions-and-plats.md",
+    "label": "Title 17. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat requirements, street and lot standards, drainage, variances, plat amendments, enforcement",
+    "first": 1303,
+    "last": 1334,
+    "sections": 27
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-1.md",
+    "label": "Title 18. Zoning and land use (part 1 of 3)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, lot area, setbacks, conditional uses, building height, waterfront industrial, parking",
+    "part": 1,
+    "parts": 3,
+    "first": 1338,
+    "last": 1427,
+    "sections": 72
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-2.md",
+    "label": "Title 18. Zoning and land use (part 2 of 3)",
+    "name": "Zoning and land use",
+    "about": "Permitted uses, height, off-street parking, signs, site plan review, coastal zone uses",
+    "part": 2,
+    "parts": 3,
+    "first": 1429,
+    "last": 1502,
+    "sections": 58
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-3.md",
+    "label": "Title 18. Zoning and land use (part 3 of 3)",
+    "name": "Zoning and land use",
+    "about": "Nonconforming lots and uses, variances, conditional uses, appeals, historic commission, violations",
+    "part": 3,
+    "parts": 3,
+    "first": 1503,
+    "last": 1574,
+    "sections": 57
+   },
+   {
+    "key": "19",
+    "file": "19-floodplain-building-rules.md",
+    "label": "Title 19. Floodplain building rules",
+    "name": "Floodplain building rules",
+    "about": "Flood hazard areas, development permits, construction standards, floodways, variances, appeals",
+    "first": 1578,
+    "last": 1618,
+    "sections": 40
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs six months or older need a city license and collar tag. Rabies vaccination is required. Renewals are due before December 31. Visiting dogs licensed elsewhere for under 30 days are exempt.",
+    "sections": [
+     827,
+     828
+    ],
+    "cites": [
+     {
+      "n": 827,
+      "name": "§ 8.04.040",
+      "file": "08-animals-nuisances-and-litter.md"
+     },
+     {
+      "n": 828,
+      "name": "§ 8.04.050",
+      "file": "08-animals-nuisances-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set refuse containers out no earlier than 6 a.m. on pickup day, in plain view, at ground level or on a platform up to four feet high.",
+    "sections": [
+     1211
+    ],
+    "cites": [
+     {
+      "n": 1211,
+      "name": "§ 14.20.090",
+      "file": "14-utilities-garbage-and-cemeteries.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners, tenants or agents must keep abutting sidewalks clear of snow. If they don't, the city may clear it and add the cost to the property tax bill.",
+    "sections": [
+     1125,
+     1122
+    ],
+    "cites": [
+     {
+      "n": 1125,
+      "name": "§ 13.08.070",
+      "file": "13-streets-and-road-naming.md"
+     },
+     {
+      "n": 1122,
+      "name": "§ 13.08.040",
+      "file": "13-streets-and-road-naming.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places during curfew: September to May, 11 p.m. to 5 a.m. Sunday-Thursday and midnight to 5 a.m. Friday-Saturday; June to August, midnight to 5 a.m. daily.",
+    "sections": [
+     931
+    ],
+    "cites": [
+     {
+      "n": 931,
+      "name": "§ 9.32.010",
+      "file": "09-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An unregistered vehicle (over 30 days), or one wrecked or inoperable, is a junk vehicle. Junk may stay on your property only if it's a junk or salvage yard.",
+    "sections": [
+     1011,
+     843
+    ],
+    "cites": [
+     {
+      "n": 1011,
+      "name": "§ 10.54.010",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 843,
+      "name": "§ 8.08.024",
+      "file": "08-animals-nuisances-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit from the City Planner is required before constructing, structurally changing, or enlarging any building or structure in the city.",
+    "sections": [
+     1265
+    ],
+    "cites": [
+     {
+      "n": 1265,
+      "name": "§ 16.30.010",
+      "file": "16-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Only yard debris, cardboard, paper and wood stripped of other materials may be burned outdoors. Smoke that keeps a neighbor from enjoying their property is a nuisance.",
+    "sections": [
+     864,
+     842
+    ],
+    "cites": [
+     {
+      "n": 864,
+      "name": "§ 8.24.010",
+      "file": "08-animals-nuisances-and-litter.md"
+     },
+     {
+      "n": 842,
+      "name": "§ 8.08.020",
+      "file": "08-animals-nuisances-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Repeatedly or continuously making loud noise in public, such as shouting or amplified music, is disorderly conduct when done to disturb others or after being told it disturbs them.",
+    "sections": [
+     926
+    ],
+    "cites": [
+     {
+      "n": 926,
+      "name": "§ 9.24.010",
+      "file": "09-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging fireworks inside the zoned city limits is unlawful, except sparklers, caps, and public displays approved in writing by the city manager a week ahead.",
+    "sections": [
+     718
+    ],
+    "cites": [
+     {
+      "n": 718,
+      "name": "Sections",
+      "file": "06-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations can bring a fine up to one thousand dollars and up to 90 days in jail, unless a chapter sets its own penalty. Each day a violation continues is a separate violation.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "§ 1.28.080",
+      "file": "01-code-definitions-and-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No one may park on public property mainly to sleep or live in a vehicle, except in an area the public may use for camping.",
+    "sections": [
+     965
+    ],
+    "cites": [
+     {
+      "n": 965,
+      "name": "§ 10.24.070",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant, unoccupied or abandoned buildings must be boarded at all doors and windows or otherwise secured. Leaving one unsecured is a public nuisance.",
+    "sections": [
+     842
+    ],
+    "cites": [
+     {
+      "n": 842,
+      "name": "§ 8.08.020",
+      "file": "08-animals-nuisances-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A swimming pool or other excavation more than three feet deep may not be left uncovered, unprotected or dangerous.",
+    "sections": [
+     842
+    ],
+    "cites": [
+     {
+      "n": 842,
+      "name": "§ 8.08.020",
+      "file": "08-animals-nuisances-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the WCP district, accessory buildings are capped at 20 feet. In flood zones, a garage or shed below flood level may only park or store items.",
+    "sections": [
+     1458,
+     1604
+    ],
+    "cites": [
+     {
+      "n": 1458,
+      "name": "§ 18.39.080",
+      "file": "18-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 1604,
+      "name": "§ 19.04.265",
+      "file": "19-floodplain-building-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Occasional garage sales are exempt from sales tax, unless they run more than ten days a calendar year, go through a dealer, or are made under a business license.",
+    "sections": [
+     622
+    ],
+    "cites": [
+     {
+      "n": 622,
+      "name": "A. Casual and isolated sales, services or…",
+      "file": "05-city-finances-and-taxes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Each separate line of business in the city needs a city business license. Its fee is set by council resolution.",
+    "sections": [
+     698,
+     699
+    ],
+    "cites": [
+     {
+      "n": 698,
+      "name": "§ 6.05.030",
+      "file": "06-business-licenses.md"
+     },
+     {
+      "n": 699,
+      "name": "§ 6.05.040",
+      "file": "06-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "In the avalanche district's Red Zone, units rented daily or for under 90 days must state the Red Zone location in ads from December 1 to May 1.",
+    "sections": [
+     1435
+    ],
+    "cites": [
+     {
+      "n": 1435,
+      "name": "§ 18.35.060",
+      "file": "18-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A 'vicious dog' is one that bites or attacks a person or animal without provocation.",
+    "sections": [
+     824
+    ],
+    "cites": [
+     {
+      "n": 824,
+      "name": "§ 8.04.010",
+      "file": "08-animals-nuisances-and-litter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "Building codes, including the 2018 International Residential Code as amended, are adopted by reference (§ 16.20.030).",
+   "State air quality rules, Alaska Administrative Code chapter 50, are adopted by reference (§ 8.12.010).",
+   "State water quality rules, Alaska Administrative Code chapter 70, are adopted by reference (§ 8.16.010).",
+   "State traffic bail forfeiture and fine schedules are adopted by reference (§ 10.12.012)."
+  ],
+  "topics": {
+   "pets-and-animals": 19,
+   "yards-and-weeds": 4,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 37,
+   "parking-and-vehicles": 55,
+   "traffic": 48,
+   "streets-and-sidewalks": 82,
+   "building-and-permits": 78,
+   "zoning": 215,
+   "housing-and-rentals": 24,
+   "nuisances": 40,
+   "home-business": 2,
+   "business-licenses": 33,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 15,
+   "signs": 14,
+   "utilities": 66,
+   "taxes-and-fees": 167,
+   "parks-and-public-property": 123,
+   "public-offenses": 29,
+   "health": 41,
+   "emergencies": 71,
+   "enforcement": 95,
+   "government": 438
+  }
+ }
+}

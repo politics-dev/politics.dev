@@ -1,0 +1,1055 @@
+---
+code: us-ca-trinity-county/code
+place: us-ca-trinity-county
+chapter: "Title 1. General provisions"
+sections: "125-169"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_1fbbad0865aa74895c6b51df"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Title 1. General provisions
+
+[United States](../../../../../../README.md) › [California](../../../../README.md) › [Trinity County, CA](../../README.md) › [All chapters](README.md) › **Title 1. General provisions**
+
+Code adoption, citation, interpretation, definitions, supervisorial districts, meeting times, compensation
+
+36 sections. The law starts [below the list](#125): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 1.01.010 Adoption](#125) | Adopts the published Trinity County Code, plus secondary codes the state lets the county adopt by reference. |
+| [§ 1.01.020 Title-Citation-Reference](#126) | Says the code may be cited as the Trinity County Code in prosecutions and proceedings. |
+| [§ 1.01.030 Codification authority](#127) | Says the code gathers the county's regulatory, penal and some administrative ordinances under state law. |
+| [§ 1.01.050 Reference applies to all amendments](#129) | References to the code or county ordinances apply to all later amendments, corrections and additions. |
+| [§ 1.01.060 Title, chapter and section headings](#130) | Headings do not limit or change the meaning of any title, chapter or section of the code. |
+| [§ 1.01.070 Reference to specific ordinances](#131) | Code provisions don't affect records that cite ordinances by number; those references apply to matching code provisions. |
+| [§ 1.01.080 Effect of code on past actions and obligations](#132) | Adopting the code doesn't stop prosecution of violations from before its effective date or waive unpaid fees and penalties. |
+| [§ 1.01.090 Effective date](#133) | The code takes effect on the date of the ordinance adopting it. |
+| [§ 1.01.100 Constitutionality](#134) | Invalid parts of the code don't void the rest; if the whole code fails, the original ordinances return. |
+| [§ 1.04.010 Title](#136) | Names chapter 1.04 the general provisions ordinance. |
+| [§ 1.04.020 Definitions](#137) | Defines city, town, council and board as used in county ordinances; the town means Weaverville. |
+| [§ 1.04.030 Title of office](#138) | Using an officer's title means that officer, department or board of the county of Trinity. |
+| [§ 1.04.040 Interpretation of language](#139) | Words are read by common usage, and technical legal terms by their special meaning. |
+| [§ 1.04.050 Grammatical interpretation](#140) | Ordinance grammar: each gender includes the others, singular includes plural, and present tense includes past and future. |
+| [§ 1.04.060 Acts by agents](#141) | An act an ordinance requires may be done by an authorized agent instead of the principal. |
+| [§ 1.04.070 Prohibited acts include causing and permitting](#142) | Making an act unlawful also covers causing, allowing, aiding, abetting, or concealing it. |
+| [§ 1.04.080 Computation of time](#143) | Deadlines exclude the first day and count the last, unless the last day is a Sunday or holiday. |
+| [§ 1.04.090 Construction](#144) | County ordinances are construed to achieve their objects and promote justice. |
+| [§ 1.04.100 Repeal shall not revive any ordinances](#145) | Repealing an ordinance does not revive ordinances it previously repealed. |
+| [§ 1.08.010 Title](#148) | Names this chapter the Trinity County Board of Supervisors Ordinance. |
+| [§ 1.08.020 Established](#149) | The county has five supervisorial districts. |
+| [§ 1.08.030 Supervisorial District No. 1](#150) | Defines Supervisorial District No. 1 by listing whole 2020 census blocks, adjusted so parcels are not split. |
+| [§ 1.08.040 Supervisiorial District No. 2](#151) | Defines Supervisorial District No. 2 by listing whole 2020 census blocks, adjusted so parcels are not split. |
+| [§ 1.08.050 Supervisiorial District No. 3](#152) | Defines Supervisorial District No. 3 by listing whole 2020 census blocks, adjusted so parcels are not split. |
+| [§ 1.08.060 Supervisorial District No. 4](#153) | Defines Supervisorial District No. 4 by listing whole 2020 census blocks, adjusted so parcels are not split. |
+| [§ 1.08.070 Supervisorial District No. 5](#154) | Defines Supervisorial District No. 5 by listing whole 2020 census blocks, adjusted so parcels are not split. |
+| [§ 1.08.075 Administrative adjustments to supervisorial district boundary lines](#155) | County administrative officer and elections official may adjust district lines so parcels aren't split, after counsel review. |
+| [§ 1.08.080 Time and place of supervisorial meetings](#156) | Board meets at the Trinity County Free Library on the first Tuesday and Wednesday and the third Tuesday monthly. |
+| [§ 1.08.090 Compensation](#157) | Supervisors' monthly pay is two thousand nine hundred seventeen dollars and forty-nine cents, plus longevity raises. |
+| [§ 1.12.010 Title](#160) | Names the chapter the Trinity County judicial district ordinance. |
+| [§ 1.12.020 Boundaries](#161) | Trinity County's judicial district has the same boundaries as the county. |
+| [§ 1.12.030 Sessions](#162) | Judicial district sessions are held in Weaverville, Hayfork and Mad River, at places the judge designates. |
+| [§ 1.16.010 Definitions](#164) | Defines labor on public works, including clerical and manual work in county or Shasta correctional institutions. |
+| [§ 1.16.020 Labor](#165) | Physically able people serving a final jail judgment must perform labor on public works. |
+| [§ 1.16.030 Responsible authority](#166) | Sheriff appoints a responsible person to supervise inmate labor, serving at the sheriff's pleasure. |
+| [§ 1.20.010 Designated](#169) | County ordinance violations are misdemeanors, fined up to five hundred dollars or jailed up to six months. |
+
+<!-- section us-ca-trinity-county/code/125 -->
+<a name="125"></a>
+
+## 1.01.010 Adoption.
+
+<sub>[us-ca-trinity-county/code/125](#125)</sub>
+
+Pursuant to the provisions of Sections 50022.1 through 50022.8 and 50022.10 of the Government Code, there is hereby adopted the "Trinity County Code" as published by Book Publishing Company, Seattle, Washington, together with those secondary codes adopted by reference as authorized by the California State Legislature, save and except those portions of the secondary codes as are deleted or modified by the provisions of the "Trinity County Code." (Ord. 1.01 §1, 1982)
+
+<!-- section us-ca-trinity-county/code/126 -->
+<a name="126"></a>
+
+## 1.01.020 Title-Citation-Reference.
+
+<sub>[us-ca-trinity-county/code/126](#126)</sub>
+
+This code shall be known as the "Trinity County Code" and it shall be sufficient to refer to this code as the "Trinity County Code" in any prosecution for the violation of any provision thereof or in any proceeding at law or equity. It shall be sufficient to designate any ordinance adding to, amending, correcting or repealing all or any part or portion thereof as an addition to, amendment to, correction or repeal of the "Trinity County Code." Further, reference may be had to the titles, chapters, sections and subsections of the "Trinity County Code" and such references shall apply to that numbered title, chapter, section or subsection as it appears in the code. (Ord. 1.01 §2, 1982)
+
+<!-- section us-ca-trinity-county/code/127 -->
+<a name="127"></a>
+
+## 1.01.030 Codification authority.
+
+<sub>[us-ca-trinity-county/code/127](#127)</sub>
+
+This code consists of all the regulatory and penal ordinances and certain of the administrative ordinances of the county of Trinity, California, codified pursuant to the provisions of Sections 50022.1 through 50022.8 and 50022.10 of the Government Code. (Ord. 1.01 §3, 1982)
+
+<!-- section us-ca-trinity-county/code/129 -->
+<a name="129"></a>
+
+## 1.01.050 Reference applies to all amendments.
+
+<sub>[us-ca-trinity-county/code/129](#129)</sub>
+
+Whenever a reference is made to this code as the "Trinity County Code" or to any portion thereof, or to any ordinance of the county of Trinity, California, the reference shall apply to all amendments, corrections and additions heretofore, now or hereafter made. (Ord. 1.01 §5, 1982)
+
+<!-- section us-ca-trinity-county/code/130 -->
+<a name="130"></a>
+
+## 1.01.060 Title, chapter and section headings.
+
+<sub>[us-ca-trinity-county/code/130](#130)</sub>
+
+Title, chapter and section headings contained in this code shall not be deemed to govern, limit, modify or in any manner affect the scope, meaning or intent of the provisions of any title, chapter or section of this code. (Ord. 1.01 §6, 1982)
+
+---
+
+<!-- section us-ca-trinity-county/code/131 -->
+<a name="131"></a>
+
+## 1.01.070 Reference to specific ordinances.
+
+<sub>[us-ca-trinity-county/code/131](#131)</sub>
+
+The provisions of this code shall not in any manner affect matters of record which refer to, or are otherwise connected with ordinances which are therein specifically designated by number or otherwise and which are included within the code, but such reference shall be constructed to apply to the corresponding provisions contained within this code. (Ord. 1.01 §7, 1982)
+
+---
+
+<!-- section us-ca-trinity-county/code/132 -->
+<a name="132"></a>
+
+## 1.01.080 Effect of code on past actions and obligations.
+
+<sub>[us-ca-trinity-county/code/132](#132)</sub>
+
+Neither the adoption of this code nor the repeal or amendment hereby of any ordinance or part or portion of any ordinance of the county of Trinity shall in any manner affect the prosecution for violations or ordinances, which violations were committed prior to the effective date hereof, nor be construed as a waiver of any license, fee or penalty at said effective date due and unpaid under such ordinances, nor be construed as affecting any of the provisions of such ordinances relating to the collection of any such license, fee or penalty, or the penal validity of any bond or cash deposit in lieu thereof required to be posted, filed or deposited pursuant to any ordinance and all rights and obligations thereunder appertaining shall continue in full force and effect. (Ord. 1.01 §8, 1982)
+
+---
+
+<!-- section us-ca-trinity-county/code/133 -->
+<a name="133"></a>
+
+## 1.01.090 Effective date.
+
+<sub>[us-ca-trinity-county/code/133](#133)</sub>
+
+This code shall become effective on the date the ordinance adopting this code as the "Trinity County Code" shall become effective. (Ord. 1.01 §9, 1982)
+
+---
+
+<!-- section us-ca-trinity-county/code/134 -->
+<a name="134"></a>
+
+## 1.01.100 Constitutionality.
+
+<sub>[us-ca-trinity-county/code/134](#134)</sub>
+
+If any section, subsection, sentence, clause or phrase of this code is for any reason held to be invalid or unconstitutional, such decision shall not affect the validity of the remaining portions of this code. The board hereby declares that it would have passed this code, and each section, subsection, sentence, clause or phrase thereof, irrespective of the fact that any one or more sections, subsections, sentences, clauses or phrases had been declared invalid or unconstitutional, and if for any reason this code should be declared invalid or unconstitutional, then the original ordinance or ordinances shall be in full force and effect. (Ord. 1.01 §10, 1982)
+
+<!-- section us-ca-trinity-county/code/136 -->
+<a name="136"></a>
+
+## 1.04.010 Title.
+
+<sub>[us-ca-trinity-county/code/136](#136)</sub>
+
+This chapter shall be known as the "general provisions ordinance." (Ord. 1.04 §1, 1981)
+
+<!-- section us-ca-trinity-county/code/137 -->
+<a name="137"></a>
+
+## 1.04.020 Definitions.
+
+<sub>[us-ca-trinity-county/code/137](#137)</sub>
+
+The following words and phrases, whenever used in the ordinances of the county of Trinity, California, shall be construed as defined in this section unless from the context a different meaning is intended or unless a different meaning is specifically defined and more particularly directed to the use of such words or phrases:
+
+A. "City" and "town" each mean the town of Weaverville, California, or the area within the territorial limits of the town of Weaverville, and such territory outside of the town over which the town has jurisdiction or control by virtue of any constitutional or statutory provision.
+
+B. "Council" and "board" mean the board of supervisors of the county of Trinity. "All its members" or "all supervisors" means the total number of supervisors holding office.
+C. "County" means the county of Trinity.
+
+D. "Law" denotes applicable federal law, the Constitution and statutes of the state of California, the ordinances of the county of Trinity, and, when appropriate, any and all rules and regulations which may be promulgated thereunder.
+
+E. "May" is permissive.
+
+F. "Month" means a calendar month.
+
+G. "Must" and "shall" are each mandatory.
+
+H. "Oath" includes an affirmation or declaration in all cases in which, by law, an affirmation may be substituted for an oath, and in such cases the words "swear" and "sworn" shall be equivalent to the words "affirm" and "affirmed."
+
+I. "Owner," applied to a building or land, includes any part owner, joint owner, tenant in common, joint tenant, tenant by the entirety, of the whole or a part of such building or land.
+
+J. "Person" includes a natural person, joint venture, joint stock company, partnership, association, club, company, corporation, business, trust, organization, or the manager, lessee, agent, servant, officer or employee of any of them.
+
+K. "Personal property" includes money, goods, chattels, things in action and evidences of debt.
+
+L. "Preceding" and "following" mean next before and next after, respectively.
+
+M. "Property" includes real and personal property.
+
+N. "Real property" includes lands, tenements and hereditaments.
+
+O. "Sidewalk" means that portion of a street between the curbline and the adjacent property line intended for the use of pedestrians.
+
+P. "State" means the state of California.
+
+Q. "Street" includes all streets, highways, avenues, lanes, alleys, courts, places, squares, curbs, or other public ways in the county which have been or may hereafter be dedicated and open to public use, or such other public property so designated in any law of the state.
+R. "Tenant" and "occupant," applied to a building or land, include any person who occupies the whole or a part of such building or land, whether alone or with others.
+
+S. "Written" includes printed, typewritten, mimeographed, multigraphed, or otherwise reproduced in permanent visible form.
+
+T. "Year" means the calendar year. (Ord. 1.04 §2, 1981)
+
+<!-- section us-ca-trinity-county/code/138 -->
+<a name="138"></a>
+
+## 1.04.030 Title of office.
+
+<sub>[us-ca-trinity-county/code/138](#138)</sub>
+
+Use of the title of any officer, employee, department, board or commission means that officer, employee, department, board or commission of the county of Trinity. (Ord. 1.04 §3, 1981)
+
+<!-- section us-ca-trinity-county/code/139 -->
+<a name="139"></a>
+
+## 1.04.040 Interpretation of language.
+
+<sub>[us-ca-trinity-county/code/139](#139)</sub>
+
+All words and phrases shall be construed according to the common and approved usage of the language, but technical words and phrases and such others as may have acquired a peculiar and appropriate meaning in the law shall be construed and understood according to such peculiar and appropriate meaning. (Ord. 1.04 §4, 1981)
+
+<!-- section us-ca-trinity-county/code/140 -->
+<a name="140"></a>
+
+## 1.04.050 Grammatical interpretation.
+
+<sub>[us-ca-trinity-county/code/140](#140)</sub>
+
+The following grammatical rules shall apply in the ordinances of the county unless it is apparent from the context that a different construction is intended:
+
+A. Gender. Each gender includes the masculine, feminine and neuter genders.
+
+B. Singular and Plural. The singular number includes the plural and the plural includes the singular.
+
+C. Tenses. Words used in the present tense include the past and the future tenses and vice versa, unless manifestly inapplicable. (Ord. 1.04 §5, 1981)
+
+<!-- section us-ca-trinity-county/code/141 -->
+<a name="141"></a>
+
+## 1.04.060 Acts by agents.
+
+<sub>[us-ca-trinity-county/code/141](#141)</sub>
+
+When an act is required by an ordinance, the same being such that it may be done as well by an agent as by the principal, such requirement shall be construed to include all such acts performed by an authorized agent. (Ord. 1.04 §6, 1981)
+
+<!-- section us-ca-trinity-county/code/142 -->
+<a name="142"></a>
+
+## 1.04.070 Prohibited acts include causing and permitting.
+
+<sub>[us-ca-trinity-county/code/142](#142)</sub>
+
+Whenever in the ordinances of the county any act or omission is made unlawful, it shall include causing, allowing, permitting, aiding, abetting, suffering, or concealing the fact of such act or omission. (Ord. 1.04 §7, 1981)
+
+<!-- section us-ca-trinity-county/code/143 -->
+<a name="143"></a>
+
+## 1.04.080 Computation of time.
+
+<sub>[us-ca-trinity-county/code/143](#143)</sub>
+
+Except when otherwise provided, the time within which an act is required to be done shall be computed by excluding the first day and including the last day, unless the last day is Sunday or a holiday, in which case it shall also be excluded. (Ord. 1.04 §8, 1981)
+
+<!-- section us-ca-trinity-county/code/144 -->
+<a name="144"></a>
+
+## 1.04.090 Construction.
+
+<sub>[us-ca-trinity-county/code/144](#144)</sub>
+
+The provisions of the ordinances of the county and all proceedings under them are to be construed with a view to effect their objects and to promote justice. (Ord. 1.04 §9, 1981)
+
+<!-- section us-ca-trinity-county/code/145 -->
+<a name="145"></a>
+
+## 1.04.100 Repeal shall not revive any ordinances.
+
+<sub>[us-ca-trinity-county/code/145](#145)</sub>
+
+The repeal of an ordinance shall not repeal the repealing clause of an ordinance or revive any ordinance which has been repealed thereby. (Ord. 1.04 §11, 1981)
+
+<!-- section us-ca-trinity-county/code/148 -->
+<a name="148"></a>
+
+## 1.08.010 Title.
+
+<sub>[us-ca-trinity-county/code/148](#148)</sub>
+
+This chapter shall be known as the "Trinity County Board of Supervisors Ordinance." (Ord. 1.08 §1, 1981) (Ord. No. 1345, § 1, 12-4-18)
+
+<!-- section us-ca-trinity-county/code/149 -->
+<a name="149"></a>
+
+## 1.08.020 Established.
+
+<sub>[us-ca-trinity-county/code/149](#149)</sub>
+
+There shall be five supervisorial districts located in the county. (Ord. 1.08 §2, 1981)
+
+<!-- section us-ca-trinity-county/code/150 -->
+<a name="150"></a>
+
+## 1.08.030 Supervisorial District No. 1.
+
+<sub>[us-ca-trinity-county/code/150](#150)</sub>
+
+Supervisorial District No. 1 shall be comprised of the portion of Trinity County made up by the following, whole 2020 U.S. Census blocks, except where administratively adjusted to allow each county parcel to not be split between districts:
+
+061050001011000, 061050001011001, 061050001011002,
+061050001011003, 061050001011004, 061050001011005,
+061050001011006, 061050001011007, 061050001011008,
+061050001011009, 061050001011010, 061050001011011,
+061050001011012, 061050001011013, 061050001011014,
+061050001011015, 061050001011016, 061050001011017,
+061050001011018, 061050001011019, 061050001011020,
+061050001011021, 061050001011022, 061050001011023,
+061050001011024, 061050001011025, 061050001011026,
+061050001011027, 061050001011028, 061050001011029,
+061050001011030, 061050001011031, 061050001011032,
+061050001011033, 061050001011034, 061050001011035,
+061050001011036, 061050001011037, 061050001011038,
+061050001011039, 061050001011040, 061050001011041,
+061050001011042, 061050001011043, 061050001011044,
+061050001011045, 061050001011046, 061050001011047,
+061050001011048, 061050001011049, 061050001011050,
+061050001011051, 061050001011052, 061050001011053,
+061050001011054, 061050001011055, 061050001011056,
+061050001011057, 061050001011058, 061050001011059,
+061050001011060, 061050001011061, 061050001011062,
+061050001011063, 061050001011064, 061050001011065,
+061050001011066, 061050001011067, 061050001011068,
+061050001011069, 061050001011070, 061050001011071,
+061050001011072, 061050001011073, 061050001011074,
+061050001011075, 061050001011076, 061050001011077,
+061050001011078, 061050001011079, 061050001011080,
+061050001011081, 061050001011082, 061050001011083,
+061050001011084, 061050001011085, 061050001011086,
+061050001011087, 061050001011088, 061050001011089,
+061050001011090, 061050001011091, 061050001011092,
+061050001011093, 061050001011094, 061050001011095,
+061050001011096, 061050001011097, 061050001011098,
+061050001011099, 061050001011100, 061050001011101,
+061050001011102, 061050001011103, 061050001011104,
+061050001011105, 061050001011106, 061050001011107,
+061050001011108, 061050001011109, 061050001011110,
+061050001011111, 061050001011112, 061050001011113,
+061050001011114, 061050001011115, 061050001011116,
+061050001011117, 061050001011118, 061050001011119,
+061050001011120, 061050001011121, 061050001011122,
+061050001011123, 061050001011124, 061050001011125,
+061050001011126, 061050001011127, 061050001011128,
+061050001011129, 061050001011130, 061050001011131,
+061050001011132, 061050001011133, 061050001011134,
+061050001011135, 061050001011136, 061050001011137,
+061050001011138, 061050001011139, 061050001011140,
+061050001011141, 061050001011142, 061050001011143,
+061050001011144, 061050001011145, 061050001011146,
+061050001011147, 061050001011148, 061050001011149,
+061050001011150, 061050001011151, 061050001011152,
+061050001011153, 061050001011154, 061050001011155,
+061050001011156, 061050001011157, 061050001011158,
+061050001011159, 061050001011160, 061050001011161,
+061050001011162, 061050001011163, 061050001011164,
+061050001011165, 061050001011166, 061050001011167,
+061050001011168, 061050001011169, 061050001011170,
+061050001011171, 061050001011172, 061050001011173,
+061050001011174, 061050001011175, 061050001011176,
+061050001011177, 061050001011178, 061050001011179,
+061050001011180, 061050001011181, 061050001011182,
+061050001011183, 061050001011184, 061050001011185,
+061050001011186, 061050001011187, 061050001011188,
+061050001011189, 061050001011190, 061050001011191,
+061050001011192, 061050001012000, 061050001012001,
+061050001012002, 061050001012003, 061050001012004,
+061050001012005, 061050001012006, 061050001012007,
+061050001012008, 061050001012009, 061050001012010,
+061050001012011, 061050001012012, 061050001012013,
+061050001012014, 061050001012015, 061050001012016,
+061050001012017, 061050001012018, 061050001012019,
+061050001012020, 061050001012021, 061050001012022,
+061050001012023, 061050001012024, 061050001012025,
+061050001012026, 061050001012027, 061050001012028,
+061050001012029, 061050001012030, 061050001012031,
+061050001012032, 061050001012033, 061050001012034,
+061050001012035, 061050001012036, 061050001012037,
+061050001012038, 061050001012039, 061050001012040,
+061050001012041, 061050001012042, 061050001012043,
+061050001012044, 061050001012045, 061050001012046,
+061050001012047, 061050001012049, 061050001012050,
+061050001012051, 061050001012052, 061050001012053,
+061050001012054, 061050001012055, 061050001012057,
+061050001012058, 061050001012059, 061050001012060,
+061050001012061, 061050001012062, 061050001012063,
+061050001012064, 061050001012067, 061050001012104,
+061050001012105, 061050001012108, 061050001012112,
+061050001012113, 061050001012118, 061050001012119,
+061050001012120, 061050001012121, 061050001012122,
+061050001012123, 061050001012124, 061050001012125,
+061050001012126, 061050001012127, 061050001013000,
+061050001013001, 061050001013002, 061050001013003,
+061050001013012, 061050001013013, 061050001013014,
+061050001013015, 061050001013016, 061050001013017,
+061050001013018, 061050001013019, 061050001021000,
+061050001021001, 061050001021002, 061050001021003,
+061050001021004, 061050001021005, 061050001021006,
+061050001021007, 061050001021008, 061050001021009,
+061050001021010, 061050001021011, 061050001021012,
+061050001021013, 061050001021014, 061050001021015,
+061050001021016, 061050001021017, 061050001021018,
+061050001021019, 061050001021020, 061050001021021,
+061050001021022, 061050001021023, 061050001021024,
+061050001021025, 061050001021026, 061050001021027,
+061050001021028, 061050001021029, 061050001021030,
+061050001021031, 061050001021032, 061050001021033,
+061050001021034, 061050001021035, 061050001021036,
+061050001021037, 061050001021038, 061050001021039,
+061050001021040, 061050001021041, 061050001021042,
+061050001021043, 061050001021044, 061050001021045,
+061050001021046, 061050001021047, 061050001021048,
+061050001021049, 061050001021050, 061050001021051,
+061050001021052, 061050001021053, 061050001021054,
+061050001021055, 061050001021056, 061050001021057,
+061050001021058, 061050001021059, 061050001021060,
+061050001021061, 061050001021062, 061050001021063,
+061050001021064, 061050001021065, 061050001021066,
+061050001021067, 061050001021068, 061050001021069,
+061050001021070, 061050001021071, 061050001021072,
+061050001021073, 061050001021074, 061050001021075,
+061050001021076, 061050001021077, 061050001021079,
+061050001021080, 061050001021081, 061050001021082,
+061050001021083, 061050001021084, 061050001021085,
+061050001021086, 061050001021087, 061050001021088,
+061050001021089, 061050001021090, 061050001021091,
+061050001021092, 061050001021093, 061050001021094,
+061050001021095, 061050001021096, 061050001021097,
+061050001021098, 061050001021099, 061050001021100,
+061050001021101, 061050001021103, 061050001021104,
+061050001021105, 061050001021106, 061050001021107,
+061050001021108, 061050001021109, 061050001021110,
+061050001021111, 061050001021112, 061050001021113,
+061050001021114, 061050001021115, 061050001021116,
+061050001021117, 061050001021118, 061050001021119,
+061050001021120, 061050001021121, 061050001021122,
+061050001021123, 061050001021124, 061050001021125,
+061050001021126, 061050001021127, 061050001021128,
+061050001021129, 061050001021130, 061050001021131,
+061050001021132, 061050001021133, 061050001021134,
+061050001021135, 061050001021136, 061050001021137,
+061050001021138, 061050001021139, 061050001021140,
+061050001021141, 061050001021142, 061050001021143,
+061050001021144, 061050001021145, 061050001021146,
+061050001021147, 061050001021148, 061050001022000,
+061050001022001, 061050001022002, 061050001022004,
+061050001022024, 061050001023000, 061050001023001,
+061050001023002, 061050001023005, 061050001023010,
+061050001023011, 061050002001044, 061050002001049,
+061050002001052, and 061050002001152. (Ord. 1253
+§1 (part),2001)
+(Ord. No. 1324, § 1, 11-1-11; Ord. No. 1361, § 1, 12-21-21)
+
+<!-- section us-ca-trinity-county/code/151 -->
+<a name="151"></a>
+
+## 1.08.040 Supervisiorial District No. 2.
+
+<sub>[us-ca-trinity-county/code/151](#151)</sub>
+
+Supervisiorial District No. 2 shall be comprised of the portion of Trinity County made up by the following, whole 2020 U.S. Census blocks, except where administratively adjusted to allow each county parcel to not be split between districts:
+
+061050001013004, 061050001013005, 061050001013006,
+061050001013007, 061050001013008, 061050001013009,
+061050001013010, 061050001013011, 061050001013023,
+061050001013024, 061050001013025, 061050001013026,
+061050001013029, 061050001013030, 061050001022003,
+061050001022005, 061050001022006, 061050001022007,
+061050001022008, 061050001022009, 061050001022010,
+061050001022011, 061050001022012, 061050001022013,
+061050001022014, 061050001022015, 061050001022016,
+061050001022017, 061050001022018, 061050001022019,
+061050001022020, 061050001022021, 061050001022022,
+061050001022023, 061050001023003, 061050001023004,
+061050001023006, 061050001023007, 061050001023008,
+061050001023009, 061050001023012, 061050001023013,
+061050001023014, 061050001023015, 061050001023016,
+061050001023017, 061050001023018, 061050001023019,
+061050001023020, 061050001023021, 061050001023022,
+061050001023023, 061050001023024, 061050001023025,
+061050001023026, 061050001023027, 061050001023028,
+061050001023029, 061050001023030, 061050001023031,
+061050001023032, 061050001023033, 061050002001111,
+061050002001113, 061050002001118, 061050002001119,
+061050002001120, 061050002001124, and 061050002001125.
+(Ord. 1253 §1 (part), 2001)
+(Ord. No. 1324, § 2, 11-1-11; Ord. No. 1361, § 1, 12-21-21)
+
+<!-- section us-ca-trinity-county/code/152 -->
+<a name="152"></a>
+
+## 1.08.050 Supervisiorial District No. 3.
+
+<sub>[us-ca-trinity-county/code/152](#152)</sub>
+
+Supervisiorial District No. 3 shall be comprised of the portion of Trinity County made up by the following, whole 2020 U.S. Census blocks, except where administratively adjusted to allow each county parcel to not be split between districts:
+
+061050001012048, 061050001012056, 061050001012065,
+061050001012066, 061050001012068, 061050001012069,
+061050001012070, 061050001012071, 061050001012072,
+061050001012073, 061050001012074, 061050001012075,
+061050001012076, 061050001012077, 061050001012078,
+061050001012079, 061050001012080, 061050001012081,
+061050001012082, 061050001012083, 061050001012084,
+061050001012085, 061050001012086, 061050001012087,
+061050001012088, 061050001012089, 061050001012090,
+061050001012091, 061050001012092, 061050001012093,
+061050001012094, 061050001012095, 061050001012096,
+061050001012097, 061050001012098, 061050001012099,
+061050001012100, 061050001012101, 061050001012102,
+061050001012103, 061050001012106, 061050001012107,
+061050001012109, 061050001012110, 061050001012111,
+061050001012114, 061050001012115, 061050001012116,
+061050001012117, 061050001013020, 061050001013021,
+061050001013022, 061050001013027, 061050001013028,
+061050001013036, 061050001013037, 061050001013038,
+061050001013039, 061050001013040, 061050001013041,
+061050001013042, 061050001013043, 061050001013044,
+061050001013045, 061050001013046, 061050001013047,
+061050001013048, 061050001013049, 061050001013051,
+061050001013052, 061050001013053, 061050001013054,
+061050002001095, 061050002001099, 061050002001137,
+061050002001139, 061050002001140, 061050005001000,
+061050005001001, 061050005001002, 061050005001003,
+061050005001004, 061050005001005, 061050005001006,
+061050005001007, 061050005001008, 061050005001009,
+061050005001010, 061050005001011, 061050005001012,
+061050005001013, 061050005001014, 061050005001015,
+061050005001016, 061050005001017, 061050005001018,
+061050005001019, 061050005001020, 061050005001021,
+061050005001022, 061050005001023, 061050005001024,
+061050005001025, 061050005001026, 061050005001027,
+061050005001028, 061050005001029, 061050005001030,
+061050005001031, 061050005001032, 061050005001033,
+061050005001034, 061050005001035, 061050005001036,
+061050005001037, 061050005001038, 061050005001039,
+061050005001040, 061050005001041, 061050005001042,
+061050005001043, 061050005001044, 061050005001045,
+061050005001046, 061050005001047, 061050005001048,
+061050005001049, 061050005001050, 061050005001051,
+061050005001052, 061050005001053, 061050005001054,
+061050005001055, 061050005001056, 061050005001057,
+061050005001058, 061050005001059, 061050005001060,
+061050005001061, 061050005001062, 061050005001068,
+061050005001072, 061050005001073, 061050005001074,
+061050005001126, 061050005001127, 061050005001128,
+061050005001129, 061050005001156, 061050005001164,
+061050005001166, 061050005001167, 061050005001168,
+061050005001169, 061050005001189, 061050005001191,
+061050005001192, 061050005001193, 061050005001194,
+061050005001195, 061050005001199, 061050005001200,
+061050005001201, 061050005001202, 061050005001203,
+061050005001215, 061050005001216, 061050005001218,
+061050005001219, 061050005001220, 061050005001221,
+061050005001222, 061050005001223, 061050005001224,
+061050005001225, 061050005001226, 061050005001227,
+061050005001228, 061050005001229, 061050005001230,
+061050005001231, 061050005002003, 061050005002004,
+061050005002005, 061050005002006, 061050005002007,
+061050005002008, 061050005002011, 061050005002012,
+061050005002013, 061050005002015, 061050005002016,
+061050005002017, 061050005002018, 061050005002019,
+061050005002020, 061050005002021, 061050005002022,
+061050005002024, 061050005002025, 061050005002026,
+061050005002027, 061050005002028, 061050005002029,
+061050005002030, 061050005002031, 061050005002033,
+061050005002034, 061050005002035, 061050005002036,
+061050005002037, 061050005002038, 061050005002039,
+061050005002040, 061050005002041, 061050005002042,
+061050005002043, 061050005002044, 061050005002045,
+061050005002046, 061050005002047, 061050005002048,
+061050005002049, 061050005002050, 061050005002051,
+061050005002052, 061050005002053, 061050005002054,
+061050005002055, 061050005002056, 061050005002057,
+061050005002058, 061050005002059, 061050005002060,
+061050005002061, 061050005002062, 061050005002063,
+061050005002064, 061050005002065, 061050005002066,
+061050005002067, 061050005002068, 061050005002069,
+061050005002070, 061050005002071, 061050005002072,
+061050005002073, 061050005002074, 061050005002091,
+061050005002253, 061050005002254, 061050005002255,
+061050005002259, 061050005002260, 061050005002261,
+061050005002262, 061050005002263, 061050005002264,
+061050005002268, 061050005003000, 061050005003001,
+061050005003002, 061050005003003, 061050005003004,
+061050005003005, 061050005003006, 061050005003007,
+061050005003008, 061050005003009, 061050005003012,
+061050005003013, 061050005003014, 061050005003015,
+061050005003019, 061050005003020, 061050005003021,
+061050005003022, 061050005003023, 061050005003024,
+061050005003025, 061050005003026, 061050005003027,
+061050005003028, 061050005003029, 061050005003030,
+061050005003031, 061050005003032, 061050005003033,
+061050005003034, 061050005003035, 061050005003036, and
+061050005003037. (Ord. 1253 §1 (part), 2001)
+(Ord. No. 1324, § 3, 11-1-11; Ord. No. 1361, § 1, 12-21-21)
+
+<!-- section us-ca-trinity-county/code/153 -->
+<a name="153"></a>
+
+## 1.08.060 Supervisorial District No. 4.
+
+<sub>[us-ca-trinity-county/code/153](#153)</sub>
+
+Supervisorial District No. 4 shall be comprised of the portion of Trinity County made up by the following, whole
+2020 U.S. Census blocks, except where administratively adjusted to allow each county parcel to not be split between districts:
+
+061050001013031, 061050001013032, 061050001013033,
+061050001013034, 061050001013035, 061050001013050,
+061050001021078, 061050001021102, 061050002001000,
+061050002001001, 061050002001002, 061050002001003,
+061050002001004, 061050002001005, 061050002001006,
+061050002001007, 061050002001008, 061050002001009,
+061050002001010, 061050002001011, 061050002001012,
+061050002001013, 061050002001014, 061050002001015,
+061050002001016, 061050002001017, 061050002001018,
+061050002001019, 061050002001020, 061050002001021,
+061050002001022, 061050002001023, 061050002001024,
+061050002001025, 061050002001026, 061050002001027,
+061050002001028, 061050002001029, 061050002001030,
+061050002001031, 061050002001032, 061050002001033,
+061050002001034, 061050002001035, 061050002001036,
+061050002001037, 061050002001038, 061050002001039,
+061050002001040, 061050002001041, 061050002001042,
+061050002001043, 061050002001045, 061050002001046,
+061050002001047, 061050002001048, 061050002001050,
+061050002001051, 061050002001053, 061050002001054,
+061050002001055, 061050002001056, 061050002001057,
+061050002001058, 061050002001059, 061050002001060,
+061050002001061, 061050002001062, 061050002001063,
+061050002001064, 061050002001065, 061050002001066,
+061050002001067, 061050002001068, 061050002001069,
+061050002001070, 061050002001071, 061050002001072,
+061050002001073, 061050002001074, 061050002001075,
+061050002001076, 061050002001077, 061050002001078,
+061050002001079, 061050002001080, 061050002001081,
+061050002001082, 061050002001083, 061050002001084,
+061050002001085, 061050002001086, 061050002001087,
+061050002001088, 061050002001089, 061050002001090,
+061050002001091, 061050002001092, 061050002001093,
+061050002001094, 061050002001096, 061050002001097,
+061050002001098, 061050002001100, 061050002001101,
+061050002001102, 061050002001103, 061050002001104,
+061050002001105, 061050002001106, 061050002001107,
+061050002001108, 061050002001109, 061050002001110,
+061050002001112, 061050002001114, 061050002001115,
+061050002001116, 061050002001117, 061050002001121,
+061050002001122, 061050002001123, 061050002001126,
+061050002001127, 061050002001128, 061050002001129,
+061050002001130, 061050002001131, 061050002001132,
+061050002001133, 061050002001134, 061050002001135,
+061050002001136, 061050002001138, 061050002001141,
+061050002001142, 061050002001143, 061050002001144,
+061050002001145, 061050002001146, 061050002001147,
+061050002001148, 061050002001149, 061050002001150,
+061050002001151, 061050002001153, 061050002001154,
+061050002001155, 061050002001156, 061050002001157,
+061050002001158, 061050002001159, 061050002001160,
+061050002001161, 061050002001162, 061050002001163,
+061050002001164, 061050002001165, 061050002001166,
+061050002001167, 061050002001168, 061050002001169,
+061050002001170, 061050002001171, 061050002001172,
+061050002001173, 061050002001174, 061050002001175,
+061050002001176, 061050002001177, 061050002001178,
+061050002001179, 061050002001180, 061050002001181,
+061050002001182, 061050002001183, 061050002001184,
+061050002001185, 061050002001186, 061050002001187,
+061050002001188, 061050002001189, 061050002001190,
+061050002001191, 061050002001192, 061050002001193,
+061050002001194, 061050002001195, 061050002001196,
+061050002001197, 061050002001198, 061050002001199,
+061050002001200, 061050002001201, 061050002001202,
+061050002001203, 061050002001204, 061050002001205,
+061050002001206, 061050002001207, 061050002001208,
+061050002001209, 061050002001210, 061050002001211,
+061050002001212, 061050002001213, 061050002001214,
+061050002001215, 061050002001216, 061050002001217,
+061050002001218, 061050002001219, 061050002001220,
+061050002001221, 061050002001222, 061050002001223,
+061050002001224, 061050002001225, 061050002001226,
+061050002001227, 061050002001228, 061050002001229,
+061050002001230, 061050002001231, 061050002001232,
+061050002001233, 061050002001234, 061050002001235,
+061050002001236, 061050002001237, 061050002001238,
+061050002001239, 061050002001240, 061050002001241,
+061050002001242, 061050002001243, 061050002001244,
+061050002001245, 061050002001246, 061050002001247,
+061050002001248, 061050002001249, 061050002002000,
+061050002002001, 061050002002002, 061050002002003,
+061050002002004, 061050002002005, 061050002002006,
+061050002002007, 061050002002008, 061050002002009,
+061050002002010, 061050002002011, 061050002002012,
+061050002002013, 061050002002014, 061050002002015,
+061050002002016, 061050002002017, 061050002002018,
+061050002002019, 061050002002020, 061050002002021,
+061050002002022, 061050002002023, 061050002002024,
+061050002002025, 061050002002026, 061050002002027,
+061050002002028, 061050002002029, 061050002002030,
+061050002002031, 061050002002032, 061050002002033,
+061050002002034, 061050002002035, 061050002002036,
+061050002002037, 061050002002038, 061050002002039,
+061050002002040, 061050002002041, 061050002002042,
+061050002002043, 061050002002044, 061050002002045,
+061050002002046, 061050002002047, 061050002002048,
+061050002002049, 061050002002050, 061050002002051,
+061050002002052, 061050002002053, 061050002002054,
+061050002002055, 061050002002056, 061050002002057,
+061050002002058, 061050002002059, 061050005001063,
+061050005001064, 061050005001065, 061050005001066,
+061050005001067, 061050005001069, 061050005001070,
+061050005001071, 061050005001075, 061050005001076,
+061050005001077, 061050005001078, 061050005001079,
+061050005001080, 061050005001081, 061050005001082,
+061050005001083, 061050005001084, 061050005001085,
+061050005001086, 061050005001087, 061050005001088,
+061050005001089, 061050005001090, 061050005001091,
+061050005001092, 061050005001093, 061050005001094,
+061050005001095, 061050005001096, 061050005001097,
+061050005001098, 061050005001099, 061050005001100,
+061050005001102, 061050005001103, 061050005001104,
+061050005001105, 061050005001106, 061050005001107,
+061050005001108, 061050005001109, 061050005001110,
+061050005001111, 061050005001112, 061050005001113,
+061050005001114, 061050005001146, 061050005001147,
+061050005001148, 061050005001149, 061050005001150,
+061050005001151, 061050005001152, 061050005001173,
+061050005001174, 061050005001175, 061050005001179,
+061050005001180, 061050005001181, 061050005001184,
+061050005001185, 061050005001210, 061050005001211,
+061050005001212, 061050005001214, 061050005001217,
+061050005002000, 061050005002001, 061050005002002,
+061050005002009, 061050005002010, 061050005002014,
+061050005002023, 061050005002032, 061050005002075,
+061050005002076, 061050005002077, 061050005002078,
+061050005002079, 061050005002080, 061050005002081,
+061050005002082, 061050005002083, 061050005002084,
+061050005002085, 061050005002086, 061050005002087,
+061050005002088, 061050005002089, 061050005002090,
+061050005002092, 061050005002093, 061050005002094,
+061050005002095, 061050005002096, 061050005002097,
+061050005002098, 061050005002099, 061050005002100,
+061050005002101, 061050005002102, 061050005002103,
+061050005002104, 061050005002105, 061050005002106,
+061050005002107, 061050005002108, 061050005002109,
+061050005002110, 061050005002111, 061050005002112,
+061050005002113, 061050005002114, 061050005002115,
+061050005002116, 061050005002117, 061050005002118,
+061050005002119, 061050005002120, 061050005002121,
+061050005002122, 061050005002123, 061050005002124,
+061050005002125, 061050005002126, 061050005002127,
+061050005002128, 061050005002129, 061050005002130,
+061050005002131, 061050005002132, 061050005002133,
+061050005002134, 061050005002135, 061050005002136,
+061050005002137, 061050005002138, 061050005002139,
+061050005002140, 061050005002141, 061050005002142,
+061050005002143, 061050005002144, 061050005002145,
+061050005002146, 061050005002147, 061050005002148,
+061050005002149, 061050005002150, 061050005002151,
+061050005002152, 061050005002153, 061050005002154,
+061050005002155, 061050005002156, 061050005002157,
+061050005002158, 061050005002159, 061050005002160,
+061050005002161, 061050005002162, 061050005002163,
+061050005002164, 061050005002165, 061050005002166,
+061050005002167, 061050005002168, 061050005002169,
+061050005002170, 061050005002171, 061050005002172,
+061050005002173, 061050005002174, 061050005002175,
+061050005002176, 061050005002177, 061050005002178,
+061050005002179, 061050005002180, 061050005002181,
+061050005002182, 061050005002183, 061050005002184,
+061050005002185, 061050005002186, 061050005002187,
+061050005002188, 061050005002189, 061050005002190,
+061050005002191, 061050005002192, 061050005002193,
+061050005002194, 061050005002195, 061050005002196,
+061050005002197, 061050005002198, 061050005002199,
+061050005002200, 061050005002201, 061050005002202,
+061050005002203, 061050005002204, 061050005002205,
+061050005002206, 061050005002207, 061050005002208,
+061050005002209, 061050005002210, 061050005002211,
+061050005002212, 061050005002213, 061050005002214,
+061050005002215, 061050005002217, 061050005002218,
+061050005002219, 061050005002220, 061050005002221,
+061050005002223, 061050005002224, 061050005002228,
+061050005002229, 061050005002230, 061050005002231,
+061050005002232, 061050005002233, 061050005002234,
+061050005002235, 061050005002236, 061050005002237,
+061050005002238, 061050005002239, 061050005002240,
+061050005002242, 061050005002244, 061050005002245,
+061050005002246, 061050005002247, 061050005002248,
+061050005002251, 061050005002252, 061050005002256,
+061050005002257, 061050005002258, 061050005002265,
+061050005002266, 061050005002267, 061050005003010,
+061050005003011, 061050005003016, 061050005003017,
+061050005003018, 061050005004000, 061050005004001,
+061050005004006, 061050005004007, 061050005004010,
+061050005004017, 061050005004026, 061050005004040,
+061050005004041, 061050005004042, 061050005004046,
+061050005004047, 061050005004071, 061050005004073,
+061050005004074, and 061050005004076. (Ord. 1253
+§1 (part), 2001)
+(Ord. No. 1324, § 4, 11-1-11; Ord. No. 1361, § 1, 12-21-21)
+
+<!-- section us-ca-trinity-county/code/154 -->
+<a name="154"></a>
+
+## 1.08.070 Supervisorial District No. 5.
+
+<sub>[us-ca-trinity-county/code/154](#154)</sub>
+
+Supervisorial District No. 5 shall be comprised of the portion of Trinity County made up by the following, whole 2020 U.S. Census blocks, except where administratively adjusted to allow each county parcel to not be split between districts:
+
+061050005001101, 061050005001115, 061050005001116,
+061050005001117, 061050005001118, 061050005001119,
+061050005001120, 061050005001121, 061050005001122,
+061050005001123, 061050005001124, 061050005001125,
+061050005001130, 061050005001131, 061050005001132,
+061050005001133, 061050005001134, 061050005001135,
+061050005001136, 061050005001137, 061050005001138,
+061050005001139, 061050005001140, 061050005001141,
+061050005001142, 061050005001143, 061050005001144,
+061050005001145, 061050005001153, 061050005001154,
+061050005001155, 061050005001157, 061050005001158,
+061050005001159, 061050005001160, 061050005001161,
+061050005001162, 061050005001163, 061050005001165,
+061050005001170, 061050005001171, 061050005001172,
+061050005001176, 061050005001177, 061050005001178,
+061050005001182, 061050005001183, 061050005001186,
+061050005001187, 061050005001188, 061050005001190,
+061050005001196, 061050005001197, 061050005001198,
+061050005001204, 061050005001205, 061050005001206,
+061050005001207, 061050005001208, 061050005001209,
+061050005001213, 061050005002216, 061050005002222,
+061050005002225, 061050005002226, 061050005002227,
+061050005002241, 061050005002243, 061050005002249,
+061050005002250, 061050005004002, 061050005004003,
+061050005004004, 061050005004005, 061050005004008,
+061050005004009, 061050005004011, 061050005004012,
+061050005004013, 061050005004014, 061050005004015,
+061050005004016, 061050005004018, 061050005004019,
+061050005004020, 061050005004021, 061050005004022,
+061050005004023, 061050005004024, 061050005004025,
+061050005004027, 061050005004028, 061050005004029,
+061050005004030, 061050005004031, 061050005004032,
+061050005004033, 061050005004034, 061050005004035,
+061050005004036, 061050005004037, 061050005004038,
+061050005004039, 061050005004043, 061050005004044,
+061050005004045, 061050005004048, 061050005004049,
+061050005004050, 061050005004051, 061050005004052,
+061050005004053, 061050005004054, 061050005004055,
+061050005004056, 061050005004057, 061050005004058,
+061050005004059, 061050005004060, 061050005004061,
+061050005004062, 061050005004063, 061050005004064,
+061050005004065, 061050005004066, 061050005004067,
+061050005004068, 061050005004069, 061050005004070,
+061050005004072, 061050005004075, 061050005004077,
+061050005004078, 061050005004079, 061050005004080,
+061050005004081, 061050005004082, 061050005004083,
+061050005004084, 061050005004085, 061050005004086,
+061050005004087, 061050005004088, 061050005004089,
+061050005004090, 061050005004091, 061050005004092,
+061050005004093, 061050005004094, 061050005004095,
+061050005004096, 061050005004097, 061050005004098,
+061050005004099, 061050005004100, 061050005004101,
+061050005004102, 061050005004103, 061050005004104,
+061050005004105, 061050005004106, 061050005004107,
+061050005004108, 061050005004109, 061050005004110,
+061050005004111, 061050005004112, 061050005004113,
+061050005004114, 061050005004115, 061050005004116,
+061050005004117, 061050005004118, 061050005004119,
+061050005004120, 061050005004121, 061050005004122,
+061050005004123, 061050005004124, 061050005004125,
+061050005004126, 061050005004127, 061050005004128,
+061050005004129, 061050005004130, 061050005004131,
+061050005004132, 061050005004133, 061050005004134,
+061050005004135, 061050005004136, 061050005004137,
+061050005004138, 061050005004139, 061050005004140,
+061050005004141, 061050005004142, 061050005004143,
+061050005004144, 061050005004145, 061050005004146,
+061050005004147, 061050005004148, 061050005004149,
+061050005004150, 061050005004151, 061050005004152,
+061050005004153, 061050005004154, 061050005004155,
+061050005004156, 061050005004157, 061050005004158,
+061050005004159, 061050005004160, 061050005004161,
+061050005004162, 061050005004163, 061050005004164,
+061050005004165, 061050005004166, 061050005004167,
+061050005004168, 061050005004169, 061050005004170,
+061050005004171, 061050005004172, 061050005004173,
+061050005004174, 061050005004175, 061050005004176,
+061050005004177, 061050005004178, 061050005004179,
+061050005004180, 061050005004181, 061050005004182,
+061050005004183, 061050005004184, 061050005004185,
+061050005004186, 061050005004187, 061050005004188,
+061050005004189, 061050005004190, 061050005004191,
+061050005004192, 061050005004193, 061050005004194,
+061050005004195, 061050005004196, 061050005004197,
+061050005004198, 061050005004199, 061050005004200,
+061050005004201, 061050005004202, 061050005004203,
+061050005004204, 061050005004205, 061050005004206,
+061050005004207, 061050005004208, 061050005004209,
+061050005004210, 061050005004211, 061050005004212,
+061050005004213, 061050005004214, 061050005004215,
+061050005004216, 061050005004217, 061050005004218,
+061050005004219, 061050005004220, 061050005004221,
+061050005004222, 061050005004223, 061050005004224,
+061050005004225, 061050005004226, 061050005004227,
+061050005004228, 061050005004229, 061050005004230,
+061050005004231, 061050005004232, 061050005004233,
+061050005004234, 061050005004235, 061050005004236,
+061050005004237, 061050005004238, 061050005004239,
+061050005004240, 061050005004241, 061050005004242,
+061050005004243, 061050005004244, 061050005004245,
+061050005004246, 061050005004247, 061050005004248,
+061050005004249, 061050005004250, 061050005004251,
+061050005004252, 061050005004253, 061050005004254,
+061050005004255, 061050005004256, 061050005004257,
+061050005004258, 061050005004259, 061050005004260,
+061050005004261, 061050005004262, 061050005004263,
+061050005004264, 061050005004265, 061050005004266,
+061050005004267, and 061050005004268. (Ord. 1253
+§1 (part), 2001)
+(Ord. No. 1324, § 5, 11-1-11; Ord. No. 1361, § 1, 12-21-21)
+
+<!-- section us-ca-trinity-county/code/155 -->
+<a name="155"></a>
+
+## 1.08.075 Administrative adjustments to supervisorial district boundary lines.
+
+<sub>[us-ca-trinity-county/code/155](#155)</sub>
+
+Administrative adjustments to supervisorial district boundary lines may be made to keep a parcel from being split between districts. These administrative adjustments shall be made by the county administrative officer and the elections official after review by county counsel.
+(Ord. No. 1361, § 2, 12-21-21)
+
+<!-- section us-ca-trinity-county/code/156 -->
+<a name="156"></a>
+
+## 1.08.080 Time and place of supervisorial meetings.
+
+<sub>[us-ca-trinity-county/code/156](#156)</sub>
+
+A. Designated. Beginning January 1, 2015, regular meetings of the board of supervisors of the county shall be held in the Trinity County Free Library in Weaverville on the first Tuesday and Wednesday of each month and the third Tuesday of each month. When a regular meeting outlined in this section falls on a county holiday, the board of supervisors shall meet on the next business day thereafter.
+
+B. Adjournment. At such regular meeting times, if a quorum of the board of supervisors does not assemble before the hour of two p.m. of any of the days fixed as the time for regular meeting of the board, or before two p.m. of any day to which a regular meeting has been adjourned, it shall be the duty of the clerk of the board of supervisors to adjourn the meeting until the next business day at the hour of ten a.m.; provided, that when the clerk of the board has adjourned such meeting for three consecutive days, he shall thereupon, at the fourth adjournment, adjourn such meeting until the next regular meeting day.
+(Ord. No. 1345, § 1, 12-4-18)
+
+<!-- section us-ca-trinity-county/code/157 -->
+<a name="157"></a>
+
+## 1.08.090 Compensation.
+
+<sub>[us-ca-trinity-county/code/157](#157)</sub>
+
+A. Pursuant to California Constitution Article XI: Local Government the board of supervisors sets salary for its members at two thousand nine hundred seventeen dollars and forty-nine cents per month.
+B. The chairman of the board shall receive an additional one hundred dollars per month during the time he/she is chairman.
+
+C. Each member shall receive five percent longevity increases for each five years of service on the board, up to their twentieth year. Years of service must be consecutive to be eligible for longevity increases.
+
+D. Effective with January 2023 payroll, members of the board of supervisors shall receive COLAs equal to that of a sitting superior court judge so long as the total of the COLAs does not exceed three percent in any three-year period.
+
+(Ord. No. 1345, § 1, 12-4-18; Ord. No. 1356, § 1, 12-28-2020)
+
+<!-- section us-ca-trinity-county/code/160 -->
+<a name="160"></a>
+
+## 1.12.010 Title.
+
+<sub>[us-ca-trinity-county/code/160](#160)</sub>
+
+This chapter shall be known as the "Trinity County judicial district ordinance." (Ord. 372 §1, 1979)
+
+---
+
+<!-- section us-ca-trinity-county/code/161 -->
+<a name="161"></a>
+
+## 1.12.020 Boundaries.
+
+<sub>[us-ca-trinity-county/code/161](#161)</sub>
+
+The boundaries of the Trinity County judicial district shall be identical to the boundaries of the county. (Ord. 372 §2, 1979)
+
+---
+
+<!-- section us-ca-trinity-county/code/162 -->
+<a name="162"></a>
+
+## 1.12.030 Sessions.
+
+<sub>[us-ca-trinity-county/code/162](#162)</sub>
+
+A. Pursuant to Section 71341 of the California Government Code, Sessions of the Trinity County judicial district shall be in the following designated places:
+
+1. Weaverville;
+
+2. Hayfork;
+
+3. Mad River.
+
+B. Each session shall be held at such times and at such facilities as designated by the judge of the Trinity County judicial district. (Ord. 372 §3, 1979)
+
+<!-- section us-ca-trinity-county/code/164 -->
+<a name="164"></a>
+
+## 1.16.010 Definitions.
+
+<sub>[us-ca-trinity-county/code/164](#164)</sub>
+
+"Labor and work on the public works," as used in this chapter, includes, among other things, clerical and manual labor within the county correctional institution of the county of Trinity or the county of Shasta, as may be deemed advisable. (Ord. 1.24 §1, 1981: Ord. 334 §2, 1972)
+
+<!-- section us-ca-trinity-county/code/165 -->
+<a name="165"></a>
+
+## 1.16.020 Labor.
+
+<sub>[us-ca-trinity-county/code/165](#165)</sub>
+
+It is provided, ordered, and directed that all persons physically able, confined in the county jail of the county of Trinity, or in the Crystal Creek Conservation Camp, Shasta County, under a final judgment of imprisonment rendered in a criminal action or proceeding, shall perform labor and work on public works, such as public grounds, buildings, or in such other places as may be deemed advisable for the benefit of the county or the state. (Ord. 334 §1, 1972)
+
+<!-- section us-ca-trinity-county/code/166 -->
+<a name="166"></a>
+
+## 1.16.030 Responsible authority.
+
+<sub>[us-ca-trinity-county/code/166](#166)</sub>
+
+Such labor and work shall be under the direction of some responsible person. That such responsible person shall be appointed for such work by the sheriff of the county, and shall hold such position subject to the will and pleasure of the sheriff of the county. (Ord. 334 § 3, 1972)
+
+<!-- section us-ca-trinity-county/code/169 -->
+<a name="169"></a>
+
+## 1.20.010 Designated.
+
+<sub>[us-ca-trinity-county/code/169](#169)</sub>
+
+A. Any person violating any of the provisions or failing to comply with any of the mandatory requirements of the ordinances of the county shall be guilty of a misdemeanor, unless the violation is made an infraction by ordinance.
+
+B. Except in cases where a different punishment is prescribed by any ordinance of the county, any person convicted of a misdemeanor for violation of an ordinance of the county is punishable by a fine of not more than five hundred dollars or by imprisonment not to exceed six months, or by both such fine and imprisonment.
+
+C. Any person convicted of an infraction for violation of an ordinance of the county is punishable by:
+
+1. A fine not exceeding fifty dollars for a first violation;
+
+2. A fine not exceeding one hundred dollars for a second violation of the same ordinance within one year;
+3. A fine not exceeding two hundred dollars for each additional violation of the same ordinance within one year.
+
+D. Each such person shall be guilty of a separate offense for each and every day during any portion of which any violation of any provision of the ordinances of the county is committed, continued or permitted by any such person and shall be punishable accordingly. (Ord. 1.04 §10, 1981)
+
+20 [The next page is 35]

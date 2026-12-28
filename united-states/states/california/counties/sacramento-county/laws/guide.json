@@ -1,0 +1,1193 @@
+{
+ "us-ca-sacramento-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 5392,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Foreword, county elections, appointed officers, civil service, pay rules",
+    "first": 5,
+    "last": 143,
+    "sections": 119
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, definitions, severability, citations, notices, bail, promises to appear",
+    "first": 147,
+    "last": 183,
+    "sections": 36
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-1.md",
+    "label": "Title 2. County administration and personnel (part 1 of 9)",
+    "name": "County administration and personnel",
+    "about": "Recorder fees, juror pay, petitions, county departments and agencies, health officer powers",
+    "part": 1,
+    "parts": 9,
+    "first": 218,
+    "last": 323,
+    "sections": 98
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-2.md",
+    "label": "Title 2. County administration and personnel (part 2 of 9)",
+    "name": "County administration and personnel",
+    "about": "Commission duties and membership, agricultural advisory committee, financial disclosure, emergency coordinator",
+    "part": 2,
+    "parts": 9,
+    "first": 324,
+    "last": 490,
+    "sections": 157
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-3.md",
+    "label": "Title 2. County administration and personnel (part 3 of 9)",
+    "name": "County administration and personnel",
+    "about": "Hearing officers, assessment appeals, emergency plan, coroner, competitive bidding, suggestions",
+    "part": 3,
+    "parts": 9,
+    "first": 491,
+    "last": 603,
+    "sections": 104
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-4.md",
+    "label": "Title 2. County administration and personnel (part 4 of 9)",
+    "name": "County administration and personnel",
+    "about": "Property acquisition, relocation aid, emergency contracts, leases, airport, minor purchases",
+    "part": 4,
+    "parts": 9,
+    "first": 604,
+    "last": 694,
+    "sections": 90
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-5.md",
+    "label": "Title 2. County administration and personnel (part 5 of 9)",
+    "name": "County administration and personnel",
+    "about": "Employee leave, probation, hiring, salary and promotion, overtime, reemployment lists",
+    "part": 5,
+    "parts": 9,
+    "first": 696,
+    "last": 833,
+    "sections": 136
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-6.md",
+    "label": "Title 2. County administration and personnel (part 6 of 9)",
+    "name": "County administration and personnel",
+    "about": "Part-time staff, time off, sick leave, layoffs, family death and disability leave",
+    "part": 6,
+    "parts": 9,
+    "first": 834,
+    "last": 897,
+    "sections": 62
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-7.md",
+    "label": "Title 2. County administration and personnel (part 7 of 9)",
+    "name": "County administration and personnel",
+    "about": "Employee bargaining units, unemployment benefits, prevailing wage hearings, home detention program",
+    "part": 7,
+    "parts": 9,
+    "first": 898,
+    "last": 1024,
+    "sections": 120
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-8.md",
+    "label": "Title 2. County administration and personnel (part 8 of 9)",
+    "name": "County administration and personnel",
+    "about": "Management pay and leave, campaign statements, contribution limits, expenditure limits, matching funds",
+    "part": 8,
+    "parts": 9,
+    "first": 1025,
+    "last": 1166,
+    "sections": 138
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-9.md",
+    "label": "Title 2. County administration and personnel (part 9 of 9)",
+    "name": "County administration and personnel",
+    "about": "Campaign audits, health authority commission, charity applications, informal bids, public works contracts",
+    "part": 9,
+    "parts": 9,
+    "first": 1167,
+    "last": 1279,
+    "sections": 112
+   },
+   {
+    "key": "3",
+    "file": "03-county-taxes-and-fees-1.md",
+    "label": "Title 3. County taxes and fees (part 1 of 2)",
+    "name": "County taxes and fees",
+    "about": "Operator's duties, credits, calamity relief, special taxes, collection fees, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 1294,
+    "last": 1400,
+    "sections": 101
+   },
+   {
+    "key": "3",
+    "file": "03-county-taxes-and-fees-2.md",
+    "label": "Title 3. County taxes and fees (part 2 of 2)",
+    "name": "County taxes and fees",
+    "about": "Gas and cable user taxes, criminal justice fee, penalties, refunds",
+    "part": 2,
+    "parts": 2,
+    "first": 1401,
+    "last": 1448,
+    "sections": 47
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-rules-1.md",
+    "label": "Title 4. Business licenses and rules (part 1 of 8)",
+    "name": "Business licenses and rules",
+    "about": "General and special business licenses, fees, transfers, exemptions, denials, suspensions, revocations",
+    "part": 1,
+    "parts": 8,
+    "first": 1457,
+    "last": 1527,
+    "sections": 69
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-rules-2.md",
+    "label": "Title 4. Business licenses and rules (part 2 of 8)",
+    "name": "Business licenses and rules",
+    "about": "License issuance and renewal, permits, operating standards, revocations, appeals, investigations",
+    "part": 2,
+    "parts": 8,
+    "first": 1528,
+    "last": 1608,
+    "sections": 79
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-rules-3.md",
+    "label": "Title 4. Business licenses and rules (part 3 of 8)",
+    "name": "Business licenses and rules",
+    "about": "Taxicab and ambulance licenses, driver permits, cardroom rules, rates, staffing",
+    "part": 3,
+    "parts": 8,
+    "first": 1609,
+    "last": 1695,
+    "sections": 86
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-rules-4.md",
+    "label": "Title 4. Business licenses and rules (part 4 of 8)",
+    "name": "Business licenses and rules",
+    "about": "Raft rental licenses, bingo licenses, bingo proceeds, employee permits, operation limits",
+    "part": 4,
+    "parts": 8,
+    "first": 1696,
+    "last": 1779,
+    "sections": 81
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-rules-5.md",
+    "label": "Title 4. Business licenses and rules (part 5 of 8)",
+    "name": "Business licenses and rules",
+    "about": "Bingo records, junk tire storage, sexual encounter centers, escort services, minors employment",
+    "part": 5,
+    "parts": 8,
+    "first": 1780,
+    "last": 1866,
+    "sections": 82
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-rules-6.md",
+    "label": "Title 4. Business licenses and rules (part 6 of 8)",
+    "name": "Business licenses and rules",
+    "about": "Massage businesses and providers, certification, fines, distance rules, denials, appeals",
+    "part": 6,
+    "parts": 8,
+    "first": 1867,
+    "last": 1908,
+    "sections": 42
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-rules-7.md",
+    "label": "Title 4. Business licenses and rules (part 7 of 8)",
+    "name": "Business licenses and rules",
+    "about": "Hauling licenses, fingerprints, sponsor duties, lighting, drug paraphernalia displays",
+    "part": 7,
+    "parts": 8,
+    "first": 1910,
+    "last": 2033,
+    "sections": 117
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-rules-8.md",
+    "label": "Title 4. Business licenses and rules (part 8 of 8)",
+    "name": "Business licenses and rules",
+    "about": "License denials, licensee duties, host liability, mediation, tobacco displays, cart identification",
+    "part": 8,
+    "parts": 8,
+    "first": 2034,
+    "last": 2114,
+    "sections": 76
+   },
+   {
+    "key": "5",
+    "file": "05-cable-franchises-and-permits-1.md",
+    "label": "Title 5. Cable franchises and permits (part 1 of 5)",
+    "name": "Cable franchises and permits",
+    "about": "Solicitor permits, charitable solicitations, cable franchise terms, public hearings, franchise areas",
+    "part": 1,
+    "parts": 5,
+    "first": 2115,
+    "last": 2198,
+    "sections": 82
+   },
+   {
+    "key": "5",
+    "file": "05-cable-franchises-and-permits-2.md",
+    "label": "Title 5. Cable franchises and permits (part 2 of 5)",
+    "name": "Cable franchises and permits",
+    "about": "Cable system capacity, coverage, valuation, technical standards, community use",
+    "part": 2,
+    "parts": 5,
+    "first": 2199,
+    "last": 2261,
+    "sections": 62
+   },
+   {
+    "key": "5",
+    "file": "05-cable-franchises-and-permits-3.md",
+    "label": "Title 5. Cable franchises and permits (part 3 of 5)",
+    "name": "Cable franchises and permits",
+    "about": "Cable enforcement, street restoration, undergrounding, privacy, service quality, franchise fees",
+    "part": 3,
+    "parts": 5,
+    "first": 2262,
+    "last": 2320,
+    "sections": 59
+   },
+   {
+    "key": "5",
+    "file": "05-cable-franchises-and-permits-4.md",
+    "label": "Title 5. Cable franchises and permits (part 4 of 5)",
+    "name": "Cable franchises and permits",
+    "about": "Security deposits, insurance, franchise transfers, termination, charitable solicitation permits",
+    "part": 4,
+    "parts": 5,
+    "first": 2321,
+    "last": 2393,
+    "sections": 71
+   },
+   {
+    "key": "5",
+    "file": "05-cable-franchises-and-permits-5.md",
+    "label": "Title 5. Cable franchises and permits (part 5 of 5)",
+    "name": "Cable franchises and permits",
+    "about": "Cable licenses, license fees, subscriber antennas, street relocation, transfers prohibited",
+    "part": 5,
+    "parts": 5,
+    "first": 2394,
+    "last": 2473,
+    "sections": 78
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-1.md",
+    "label": "Title 6. Health, sanitation and waste (part 1 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Toilet facilities, food purity, communicable disease, discharge bans, waste containers, franchise terms",
+    "part": 1,
+    "parts": 10,
+    "first": 2489,
+    "last": 2571,
+    "sections": 82
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-2.md",
+    "label": "Title 6. Health, sanitation and waste (part 2 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Waste franchise fees, recycling and organic programs, inspections, notices, administrative hearings",
+    "part": 2,
+    "parts": 10,
+    "first": 2572,
+    "last": 2650,
+    "sections": 77
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-3.md",
+    "label": "Title 6. Health, sanitation and waste (part 3 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Recycling and food waste penalties, construction debris, scavenging, nuisances, well screening",
+    "part": 3,
+    "parts": 10,
+    "first": 2651,
+    "last": 2681,
+    "sections": 31
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-4.md",
+    "label": "Title 6. Health, sanitation and waste (part 4 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Water, monitoring, cathodic protection and geothermal well standards, inspections",
+    "part": 4,
+    "parts": 10,
+    "first": 2682,
+    "last": 2689,
+    "sections": 8
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-5.md",
+    "label": "Title 6. Health, sanitation and waste (part 5 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Well reports, backflow prevention tests, sewage disposal, enforcement orders, civil penalties, fees",
+    "part": 5,
+    "parts": 10,
+    "first": 2690,
+    "last": 2746,
+    "sections": 56
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-6.md",
+    "label": "Title 6. Health, sanitation and waste (part 6 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Onsite sewage licenses, permits, site evaluation, holding tanks, vault privies, hauling vehicles",
+    "part": 6,
+    "parts": 10,
+    "first": 2747,
+    "last": 2823,
+    "sections": 74
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-7.md",
+    "label": "Title 6. Health, sanitation and waste (part 7 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Abandoned vehicle removal, notices, hearings, registration certificates, Delta slough services",
+    "part": 7,
+    "parts": 10,
+    "first": 2824,
+    "last": 2943,
+    "sections": 116
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-8.md",
+    "label": "Title 6. Health, sanitation and waste (part 8 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Noise standards, smoking bans, hearing board, tobacco vending, day care facilities",
+    "part": 8,
+    "parts": 10,
+    "first": 2944,
+    "last": 3037,
+    "sections": 93
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-9.md",
+    "label": "Title 6. Health, sanitation and waste (part 9 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Hemp crop destruction, operations permits, methamphetamine cleanup fees, kennels, auto shops",
+    "part": 9,
+    "parts": 10,
+    "first": 3038,
+    "last": 3150,
+    "sections": 110
+   },
+   {
+    "key": "6",
+    "file": "06-health-sanitation-and-waste-10.md",
+    "label": "Title 6. Health, sanitation and waste (part 10 of 10)",
+    "name": "Health, sanitation and waste",
+    "about": "Pool permits, employee housing, smoking control, plastic bag ban, EMS fund",
+    "part": 10,
+    "parts": 10,
+    "first": 3151,
+    "last": 3261,
+    "sections": 107
+   },
+   {
+    "key": "7",
+    "file": "07-reparation-claims-and-memorials.md",
+    "label": "Title 7. Reparation claims and memorials",
+    "name": "Reparation claims and memorials",
+    "about": "Claim eligibility and procedure, reparation amounts, memorial ceremonies and plaques",
+    "first": 3263,
+    "last": 3271,
+    "sections": 9
+   },
+   {
+    "key": "8",
+    "file": "08-animal-control-and-licensing-1.md",
+    "label": "Title 8. Animal control and licensing (part 1 of 2)",
+    "name": "Animal control and licensing",
+    "about": "Animal care department, dog and cat licenses, vaccinations, vicious animals, kennel permits",
+    "part": 1,
+    "parts": 2,
+    "first": 3274,
+    "last": 3385,
+    "sections": 112
+   },
+   {
+    "key": "8",
+    "file": "08-animal-control-and-licensing-2.md",
+    "label": "Title 8. Animal control and licensing (part 2 of 2)",
+    "name": "Animal control and licensing",
+    "about": "Owner duties, quarantine, impoundment, dangerous animal hearings, registration, compliance orders",
+    "part": 2,
+    "parts": 2,
+    "first": 3386,
+    "last": 3412,
+    "sections": 27
+   },
+   {
+    "key": "9",
+    "file": "09-public-safety-and-parks-1.md",
+    "label": "Title 9. Public safety and parks (part 1 of 3)",
+    "name": "Public safety and parks",
+    "about": "Defacing property, loitering, park rules, fireworks, motorized vehicles, boats, concessions",
+    "part": 1,
+    "parts": 3,
+    "first": 3423,
+    "last": 3503,
+    "sections": 79
+   },
+   {
+    "key": "9",
+    "file": "09-public-safety-and-parks-2.md",
+    "label": "Title 9. Public safety and parks (part 2 of 3)",
+    "name": "Public safety and parks",
+    "about": "Firearms, hunting permits, arrows, professional strikebreakers, minors, penalties",
+    "part": 2,
+    "parts": 3,
+    "first": 3504,
+    "last": 3619,
+    "sections": 116
+   },
+   {
+    "key": "9",
+    "file": "09-public-safety-and-parks-3.md",
+    "label": "Title 9. Public safety and parks (part 3 of 3)",
+    "name": "Public safety and parks",
+    "about": "Public alcohol, false alarms, alarm company duties, minors and display windows, camping",
+    "part": 3,
+    "parts": 3,
+    "first": 3620,
+    "last": 3717,
+    "sections": 97
+   },
+   {
+    "key": "10",
+    "file": "10-vehicles-parking-and-traffic-1.md",
+    "label": "Title 10. Vehicles, parking and traffic (part 1 of 2)",
+    "name": "Vehicles, parking and traffic",
+    "about": "Traffic devices, stop signs, time-limited parking, parkway rules, citations, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 3719,
+    "last": 3830,
+    "sections": 108
+   },
+   {
+    "key": "10",
+    "file": "10-vehicles-parking-and-traffic-2.md",
+    "label": "Title 10. Vehicles, parking and traffic (part 2 of 2)",
+    "name": "Vehicles, parking and traffic",
+    "about": "Prohibited acts, railway gates, speed zones, special parking permits, airport citations, nuisances",
+    "part": 2,
+    "parts": 2,
+    "first": 3831,
+    "last": 3912,
+    "sections": 77
+   },
+   {
+    "key": "11",
+    "file": "11-airports-and-aviation-1.md",
+    "label": "Title 11. Airports and aviation (part 1 of 3)",
+    "name": "Airports and aviation",
+    "about": "Airport definitions, ground transportation permits, vehicle equipment rules, fines, permit suspensions",
+    "part": 1,
+    "parts": 3,
+    "first": 3922,
+    "last": 4003,
+    "sections": 77
+   },
+   {
+    "key": "11",
+    "file": "11-airports-and-aviation-2.md",
+    "label": "Title 11. Airports and aviation (part 2 of 3)",
+    "name": "Airports and aviation",
+    "about": "Aircraft parking and security, taxiing, landings, gates, demonstrations, landing fees, penalties",
+    "part": 2,
+    "parts": 3,
+    "first": 4004,
+    "last": 4113,
+    "sections": 104
+   },
+   {
+    "key": "11",
+    "file": "11-airports-and-aviation-3.md",
+    "label": "Title 11. Airports and aviation (part 3 of 3)",
+    "name": "Airports and aviation",
+    "about": "Aviation fuel rules, fueling permits, insurance, appeals, enforcement notices, injunctions",
+    "part": 3,
+    "parts": 3,
+    "first": 4114,
+    "last": 4229,
+    "sections": 111
+   },
+   {
+    "key": "12",
+    "file": "12-streets-sidewalks-and-permits.md",
+    "label": "Title 12. Streets, sidewalks and permits",
+    "name": "Streets, sidewalks and permits",
+    "about": "Street excavation permits, security deposits, obstructions, underground utility districts, numbering",
+    "first": 4238,
+    "last": 4347,
+    "sections": 110
+   },
+   {
+    "key": "13",
+    "file": "13-drainage-waterways-and-boating.md",
+    "label": "Title 13. Drainage, waterways and boating",
+    "name": "Drainage, waterways and boating",
+    "about": "Drainage permits, watercourse obstructions, restricted waterways, life preservers, boat speed limits",
+    "first": 4356,
+    "last": 4404,
+    "sections": 46
+   },
+   {
+    "key": "14",
+    "file": "14-farming-and-landscape-rules.md",
+    "label": "Title 14. Farming and landscape rules",
+    "name": "Farming and landscape rules",
+    "about": "Agricultural complaints, hearings, irrigation design, plant selection, model home landscapes",
+    "first": 4407,
+    "last": 4433,
+    "sections": 27
+   },
+   {
+    "key": "15",
+    "file": "15-sewers-and-stormwater-1.md",
+    "label": "Title 15. Sewers and stormwater (part 1 of 2)",
+    "name": "Sewers and stormwater",
+    "about": "Sewer connections, private sewage systems, sewer use charges, storm drainage charges, liens",
+    "part": 1,
+    "parts": 2,
+    "first": 4435,
+    "last": 4469,
+    "sections": 35
+   },
+   {
+    "key": "15",
+    "file": "15-sewers-and-stormwater-2.md",
+    "label": "Title 15. Sewers and stormwater (part 2 of 2)",
+    "name": "Sewers and stormwater",
+    "about": "Stormwater discharge bans, industrial runoff rules, construction runoff, fees, penalties, hearings",
+    "part": 2,
+    "parts": 2,
+    "first": 4471,
+    "last": 4529,
+    "sections": 58
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-1.md",
+    "label": "Title 16. Building codes and fees (part 1 of 10)",
+    "name": "Building codes and fees",
+    "about": "Building code adoption, property maintenance, penalties, hearings, abandoned vehicles, dangerous conditions",
+    "part": 1,
+    "parts": 10,
+    "first": 4546,
+    "last": 4625,
+    "sections": 76
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-2.md",
+    "label": "Title 16. Building codes and fees (part 2 of 10)",
+    "name": "Building codes and fees",
+    "about": "Abatement costs, nuisance hearings, citations, repair or demolition, vacating dangerous dwellings",
+    "part": 2,
+    "parts": 10,
+    "first": 4626,
+    "last": 4714,
+    "sections": 86
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-3.md",
+    "label": "Title 16. Building codes and fees (part 3 of 10)",
+    "name": "Building codes and fees",
+    "about": "Problem properties, tenant relocation benefits, rental housing fees, illegal occupancy, abatement costs",
+    "part": 3,
+    "parts": 10,
+    "first": 4715,
+    "last": 4827,
+    "sections": 108
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-4.md",
+    "label": "Title 16. Building codes and fees (part 4 of 10)",
+    "name": "Building codes and fees",
+    "about": "Property maintenance code, building permits, highway moving, historical building code",
+    "part": 4,
+    "parts": 10,
+    "first": 4828,
+    "last": 4949,
+    "sections": 120
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-5.md",
+    "label": "Title 16. Building codes and fees (part 5 of 10)",
+    "name": "Building codes and fees",
+    "about": "Mechanical gates, development impact fees, park fees, fund accounts, refunds",
+    "part": 5,
+    "parts": 10,
+    "first": 4950,
+    "last": 5013,
+    "sections": 62
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-6.md",
+    "label": "Title 16. Building codes and fees (part 6 of 10)",
+    "name": "Building codes and fees",
+    "about": "Park and transit fees, assessment districts, fee credits, annual fee adjustments",
+    "part": 6,
+    "parts": 10,
+    "first": 5015,
+    "last": 5084,
+    "sections": 67
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-7.md",
+    "label": "Title 16. Building codes and fees (part 7 of 10)",
+    "name": "Building codes and fees",
+    "about": "Transportation and transit impact fees, affordable housing reductions, fee credits, refunds",
+    "part": 7,
+    "parts": 10,
+    "first": 5085,
+    "last": 5128,
+    "sections": 44
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-8.md",
+    "label": "Title 16. Building codes and fees (part 8 of 10)",
+    "name": "Building codes and fees",
+    "about": "Commerce center fees, non-residential construction fees, interior remodels, fund use, solar exemption",
+    "part": 8,
+    "parts": 10,
+    "first": 5130,
+    "last": 5200,
+    "sections": 70
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-9.md",
+    "label": "Title 16. Building codes and fees (part 9 of 10)",
+    "name": "Building codes and fees",
+    "about": "Fee deferrals and offsets, fee increases, aquatic resource permits, setbacks, enforcement",
+    "part": 9,
+    "parts": 10,
+    "first": 5201,
+    "last": 5254,
+    "sections": 50
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-fees-10.md",
+    "label": "Title 16. Building codes and fees (part 10 of 10)",
+    "name": "Building codes and fees",
+    "about": "Fire facility fees, park development fees, library fees, phasing, land dedication credits",
+    "part": 10,
+    "parts": 10,
+    "first": 5255,
+    "last": 5325,
+    "sections": 70
+   },
+   {
+    "key": "17",
+    "file": "17-fire-code-and-weed-abatement.md",
+    "label": "Title 17. Fire code and weed abatement",
+    "name": "Fire code and weed abatement",
+    "about": "California fire code adoption, firebreaks, hazardous weed removal, abatement costs, inspections",
+    "first": 5327,
+    "last": 5354,
+    "sections": 26
+   },
+   {
+    "key": "19",
+    "file": "19-trees-and-public-nuisances.md",
+    "label": "Title 19. Trees and public nuisances",
+    "name": "Trees and public nuisances",
+    "about": "Tree permits, elm wood removal, public nuisance declarations, fees, exemptions",
+    "first": 5359,
+    "last": 5431,
+    "sections": 68
+   },
+   {
+    "key": "20",
+    "file": "20-environmental-review-and-mining.md",
+    "label": "Title 20. Environmental review and mining",
+    "name": "Environmental review and mining",
+    "about": "Environmental documents, mitigation monitoring, reclamation plans, financial assurances, inspections, fees",
+    "first": 5436,
+    "last": 5470,
+    "sections": 34
+   },
+   {
+    "key": "21",
+    "file": "21-community-plans-and-planning.md",
+    "label": "Title 21. Community plans and planning",
+    "name": "Community plans and planning",
+    "about": "Capital improvement program, community plans, specific plans, planning fees, appeals",
+    "first": 5472,
+    "last": 5530,
+    "sections": 57
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-and-land-division-1.md",
+    "label": "Title 22. Subdivision and land division (part 1 of 2)",
+    "name": "Subdivision and land division",
+    "about": "Tentative and final maps, boundary line adjustments, subdivision fees, street easements",
+    "part": 1,
+    "parts": 2,
+    "first": 5546,
+    "last": 5658,
+    "sections": 112
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-and-land-division-2.md",
+    "label": "Title 22. Subdivision and land division (part 2 of 2)",
+    "name": "Subdivision and land division",
+    "about": "In-lieu fees, SSHCP mitigation fees, sewer facilities, soil reports, reversions, school notices",
+    "part": 2,
+    "parts": 2,
+    "first": 5659,
+    "last": 5753,
+    "sections": 91
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over four months need a yearly license, due within 30 days of acquiring one. Dogs off their owner's property need a leash of eight feet or less, with some exceptions.",
+    "sections": [
+     3354,
+     3317
+    ],
+    "cites": [
+     {
+      "n": 3354,
+      "name": "§ 8.24.030",
+      "file": "08-animal-control-and-licensing-1.md"
+     },
+     {
+      "n": 3317,
+      "name": "§ 8.08.056",
+      "file": "08-animal-control-and-licensing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "In residential districts, motor homes and trailer coaches may park on a highway only 72 hours in any 72-hour period. Trailers on streets must stay hitched to a vehicle able to move them.",
+    "sections": [
+     3787
+    ],
+    "cites": [
+     {
+      "n": 3787,
+      "name": "§ 10.24.070",
+      "file": "10-vehicles-parking-and-traffic-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnecessary noise that disturbs a neighborhood is unlawful, judged partly by time of day. In listed residential zones, outdoor limits are 55 dBA, 7 a.m. to 10 p.m., and 50 dBA overnight.",
+    "sections": [
+     2960,
+     2951
+    ],
+    "cites": [
+     {
+      "n": 2960,
+      "name": "§ 6.68.150",
+      "file": "06-health-sanitation-and-waste-8.md"
+     },
+     {
+      "n": 2951,
+      "name": "§ 6.68.070",
+      "file": "06-health-sanitation-and-waste-8.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Vegetation overgrown at least 12 inches onto a public right-of-way is a public nuisance, as are weeds that are a fire hazard. Owners get a notice giving at least 15 days to clear them.",
+    "sections": [
+     4583,
+     5340,
+     5348
+    ],
+    "cites": [
+     {
+      "n": 4583,
+      "name": "§ 16.18.401",
+      "file": "16-building-codes-and-fees-1.md"
+     },
+     {
+      "n": 5340,
+      "name": "§ 17.12.020",
+      "file": "17-fire-code-and-weed-abatement.md"
+     },
+     {
+      "n": 5348,
+      "name": "§ 17.12.080",
+      "file": "17-fire-code-and-weed-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A non-running car in view of neighbors or the street can be a public nuisance as blight. Cars fully enclosed in a building and out of sight are exempt.",
+    "sections": [
+     4583,
+     4609
+    ],
+    "cites": [
+     {
+      "n": 4583,
+      "name": "§ 16.18.401",
+      "file": "16-building-codes-and-fees-1.md"
+     },
+     {
+      "n": 4609,
+      "name": "§ 16.18.609",
+      "file": "16-building-codes-and-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "In the unincorporated county, safe and sane fireworks may be set off from noon June 28 to 10 p.m. July 4, not 10 p.m. to 9 a.m. Other fireworks are banned except at permitted public displays.",
+    "sections": [
+     2030,
+     3475
+    ],
+    "cites": [
+     {
+      "n": 2030,
+      "name": "§ 4.54.320",
+      "file": "04-business-licenses-and-rules-7.md"
+     },
+     {
+      "n": 3475,
+      "name": "§ 9.36.059",
+      "file": "09-public-safety-and-parks-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous animal, unprovoked, twice in 12 months killed, bit or injured a domestic animal off its owner's property, one causing severe injury. A vicious animal has severely injured or killed a person without provocation.",
+    "sections": [
+     3303,
+     3304
+    ],
+    "cites": [
+     {
+      "n": 3303,
+      "name": "§ 8.04.260",
+      "file": "08-animal-control-and-licensing-1.md"
+     },
+     {
+      "n": 3304,
+      "name": "§ 8.04.265",
+      "file": "08-animal-control-and-licensing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home business needs a General Business License, and so does a family contractor's business run from home.",
+    "sections": [
+     1495,
+     1485
+    ],
+    "cites": [
+     {
+      "n": 1495,
+      "name": "§ 4.06.055",
+      "file": "04-business-licenses-and-rules-1.md"
+     },
+     {
+      "n": 1485,
+      "name": "§ 4.06.005",
+      "file": "04-business-licenses-and-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales of surplus goods used in the home are not temporary concessions, so they need no General Business License. Other outdoor retail sales need one.",
+    "sections": [
+     1486
+    ],
+    "cites": [
+     {
+      "n": 1486,
+      "name": "§ 4.06.006",
+      "file": "04-business-licenses-and-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers in the county need a written solicitor permit and must pay a $36 yearly license fee, which a firm may cover for its agents.",
+    "sections": [
+     2132,
+     2131
+    ],
+    "cites": [
+     {
+      "n": 2132,
+      "name": "§ 5.04.390",
+      "file": "05-cable-franchises-and-permits-1.md"
+     },
+     {
+      "n": 2131,
+      "name": "§ 5.04.300",
+      "file": "05-cable-franchises-and-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places during curfew hours unless with a parent, on a direct errand, or going to or from work or supervised events.",
+    "sections": [
+     3440
+    ],
+    "cites": [
+     {
+      "n": 3440,
+      "name": "§ 9.28.010",
+      "file": "09-public-safety-and-parks-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on public property is unlawful, and so is maintaining an encampment there.",
+    "sections": [
+     3710
+    ],
+    "cites": [
+     {
+      "n": 3710,
+      "name": "§ 9.120.040",
+      "file": "09-public-safety-and-parks-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residents may haul their own rubbish, but not garbage, to a lawful disposal site without a county franchise.",
+    "sections": [
+     2556
+    ],
+    "cites": [
+     {
+      "n": 2556,
+      "name": "§ 6.20.110",
+      "file": "06-health-sanitation-and-waste-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations are infractions: fines up to $100 for a first conviction, $200 for a second and $500 for a third within a year. Each day may count as a separate offense.",
+    "sections": [
+     4574
+    ],
+    "cites": [
+     {
+      "n": 4574,
+      "name": "§ 16.18.205",
+      "file": "16-building-codes-and-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Farm buildings up to 10,000 square feet on AG-20 or 20-plus-acre farmland can qualify for an Exempt Building Permit if 30 feet or less tall. Building permits expire two years after issuance unless extended.",
+    "sections": [
+     4554
+    ],
+    "cites": [
+     {
+      "n": 4554,
+      "name": "§ 16.02.080",
+      "file": "16-building-codes-and-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A new or remodeled pool or spa at a private single-family home needs a barrier at least 60 inches tall, plus other drowning-prevention features, when a building permit is issued.",
+    "sections": [
+     4564
+    ],
+    "cites": [
+     {
+      "n": 4564,
+      "name": "§ 16.10.050",
+      "file": "16-building-codes-and-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building abandoned over six months, or left vacant and unsecured, can be declared a public nuisance and dangerous building. Signs of abandonment include broken windows and overgrown vegetation.",
+    "sections": [
+     4763,
+     4765,
+     4582
+    ],
+    "cites": [
+     {
+      "n": 4763,
+      "name": "§ 16.22.301",
+      "file": "16-building-codes-and-fees-3.md"
+     },
+     {
+      "n": 4765,
+      "name": "§ 16.22.301",
+      "file": "16-building-codes-and-fees-3.md"
+     },
+     {
+      "n": 4582,
+      "name": "§ 16.18.301",
+      "file": "16-building-codes-and-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed public places such as lobbies, restrooms, elevators, hallways and waiting rooms. Private homes, bars and tobacco stores are among places where smoking may be permitted.",
+    "sections": [
+     3000,
+     3017
+    ],
+    "cites": [
+     {
+      "n": 3000,
+      "name": "§ 6.84.060",
+      "file": "06-health-sanitation-and-waste-8.md"
+     },
+     {
+      "n": 3017,
+      "name": "§ 6.84.145",
+      "file": "06-health-sanitation-and-waste-8.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The zoning rules (districts, setbacks, what each lot allows): the Sacramento County Zoning Code is adopted by reference, § 6.20.030.",
+   "The building code: the California Building Code and residential code are amended here, § 16.02.080 and § 16.10.050.",
+   "The fire code: fire prevention rules are amended here, § 17.04.050."
+  ],
+  "topics": {
+   "pets-and-animals": 139,
+   "yards-and-weeds": 90,
+   "fences": 5,
+   "noise": 51,
+   "trash-and-burning": 122,
+   "parking-and-vehicles": 135,
+   "traffic": 235,
+   "streets-and-sidewalks": 237,
+   "building-and-permits": 292,
+   "zoning": 434,
+   "housing-and-rentals": 174,
+   "nuisances": 250,
+   "home-business": 5,
+   "business-licenses": 958,
+   "alcohol-and-tobacco": 136,
+   "fire-and-fireworks": 55,
+   "signs": 18,
+   "utilities": 408,
+   "taxes-and-fees": 798,
+   "parks-and-public-property": 411,
+   "public-offenses": 403,
+   "health": 348,
+   "emergencies": 102,
+   "enforcement": 817,
+   "government": 1399
+  }
+ }
+}

@@ -1,0 +1,939 @@
+{
+ "us-co-pagosa-springs-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1335,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Prefatory synopsis, code title, preamble",
+    "first": 37,
+    "last": 39,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-town-name-and-powers.md",
+    "label": "Title 1. Town name and powers",
+    "name": "Town name and powers",
+    "about": "Town name and boundaries, form of government, powers, rights and liabilities",
+    "first": 40,
+    "last": 44,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-town-council.md",
+    "label": "Title 2. Town council",
+    "name": "Town council",
+    "about": "Council powers, mayor duties, terms, term limits, qualifications, vacancies",
+    "first": 45,
+    "last": 52,
+    "sections": 8
+   },
+   {
+    "key": "3",
+    "file": "03-council-meetings-and-ordinances.md",
+    "label": "Title 3. Council meetings and ordinances",
+    "name": "Council meetings and ordinances",
+    "about": "Regular and special meetings, open meetings, executive sessions, voting, ordinance procedure",
+    "first": 53,
+    "last": 66,
+    "sections": 14
+   },
+   {
+    "key": "4",
+    "file": "04-elections.md",
+    "label": "Title 4. Elections",
+    "name": "Elections",
+    "about": "Elector qualifications, election timing, nonpartisan races, nominations, precincts",
+    "first": 67,
+    "last": 73,
+    "sections": 7
+   },
+   {
+    "key": "5",
+    "file": "05-initiative-referendum-and-recall.md",
+    "label": "Title 5. Initiative, referendum and recall",
+    "name": "Initiative, referendum and recall",
+    "about": "Initiative and referendum petitions, ballot titles, recall petitions, council restrictions",
+    "first": 75,
+    "last": 87,
+    "sections": 13
+   },
+   {
+    "key": "6",
+    "file": "06-municipal-court.md",
+    "label": "Title 6. Municipal court",
+    "name": "Municipal court",
+    "about": "Municipal judge powers, court administrator, penalties",
+    "first": 88,
+    "last": 91,
+    "sections": 4
+   },
+   {
+    "key": "7",
+    "file": "07-town-administration.md",
+    "label": "Title 7. Town administration",
+    "name": "Town administration",
+    "about": "Town manager duties, clerk, finance director, police chief, departments, council relations",
+    "first": 92,
+    "last": 100,
+    "sections": 9
+   },
+   {
+    "key": "8",
+    "file": "08-boards-and-commissions.md",
+    "label": "Title 8. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Existing boards and commissions, general provisions, open public meetings",
+    "first": 101,
+    "last": 103,
+    "sections": 3
+   },
+   {
+    "key": "9",
+    "file": "09-budget-and-finance.md",
+    "label": "Title 9. Budget and finance",
+    "name": "Budget and finance",
+    "about": "Budget, property tax levy, appropriations, municipal borrowing, investments, audit, workforce housing fee",
+    "first": 104,
+    "last": 123,
+    "sections": 20
+   },
+   {
+    "key": "10",
+    "file": "10-utilities-and-franchises.md",
+    "label": "Title 10. Utilities and franchises",
+    "name": "Utilities and franchises",
+    "about": "Utility rates, separate utility accounts, water rights, town streets, franchises, revocable permits",
+    "first": 124,
+    "last": 136,
+    "sections": 13
+   },
+   {
+    "key": "11",
+    "file": "11-land-use-and-zoning.md",
+    "label": "Title 11. Land use and zoning",
+    "name": "Land use and zoning",
+    "about": "Comprehensive plan, land use administration, creating zoning districts",
+    "first": 137,
+    "last": 139,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-charter-ethics-and-bidding.md",
+    "label": "Title 12. Charter, ethics and bidding",
+    "name": "Charter, ethics and bidding",
+    "about": "Eminent domain, emergency powers, competitive bidding, ethics code, conflicts, bonding",
+    "first": 140,
+    "last": 159,
+    "sections": 20
+   },
+   {
+    "key": "14",
+    "file": "14-charter-transition.md",
+    "label": "Title 14. Charter transition",
+    "name": "Charter transition",
+    "about": "Effective date, continuing officers and boards, prior legislation, saving clause",
+    "first": 161,
+    "last": 167,
+    "sections": 7
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-general-provisions.md",
+    "label": "Title 1 (second numbering). Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code adoption, repealed ordinances, violations, fines, incarceration, enforcement, fees",
+    "first": 173,
+    "last": 190,
+    "sections": 18
+   },
+   {
+    "key": "b2",
+    "file": "b02-town-officers-and-contracts.md",
+    "label": "Title 2 (second numbering). Town officers and contracts",
+    "name": "Town officers and contracts",
+    "about": "Town manager, department heads, conduct rules, informal bidding, emergency purchases, claims",
+    "first": 197,
+    "last": 253,
+    "sections": 54
+   },
+   {
+    "key": "b3",
+    "file": "b03-licenses-and-underage-possession.md",
+    "label": "Title 3 (second numbering). Licenses and underage possession",
+    "name": "Licenses and underage possession",
+    "about": "Licenses and fees, application process, revocation, underage possession, parental responsibility",
+    "first": 257,
+    "last": 268,
+    "sections": 12
+   },
+   {
+    "key": "b4",
+    "file": "b04-animals-and-pets.md",
+    "label": "Title 4 (second numbering). Animals and pets",
+    "name": "Animals and pets",
+    "about": "Pet limits, cruelty, animals at large, vicious animals, rabies vaccination, impoundment, redemption",
+    "first": 273,
+    "last": 298,
+    "sections": 26
+   },
+   {
+    "key": "b6",
+    "file": "b06-business-and-marijuana-licenses-1.md",
+    "label": "Title 6 (second numbering). Business and marijuana licenses (part 1 of 2)",
+    "name": "Business and marijuana licenses",
+    "about": "Business license fees, inspections, hearings, bonds, minors, Colorado marijuana code adoption",
+    "part": 1,
+    "parts": 2,
+    "first": 317,
+    "last": 370,
+    "sections": 53
+   },
+   {
+    "key": "b6",
+    "file": "b06-business-and-marijuana-licenses-2.md",
+    "label": "Title 6 (second numbering). Business and marijuana licenses (part 2 of 2)",
+    "name": "Business and marijuana licenses",
+    "about": "Marijuana license criteria, operating fees, inspections, nuisance penalties, density limits",
+    "part": 2,
+    "parts": 2,
+    "first": 371,
+    "last": 437,
+    "sections": 66
+   },
+   {
+    "key": "b7",
+    "file": "b07-cemetery.md",
+    "label": "Title 7 (second numbering). Cemetery",
+    "name": "Cemetery",
+    "about": "Cemetery establishment, supervision, regulation, record keeping",
+    "first": 441,
+    "last": 443,
+    "sections": 3
+   },
+   {
+    "key": "b9",
+    "file": "b09.md",
+    "label": "Title 9 (second numbering)",
+    "name": "",
+    "about": "Establishment, committee, boundaries, mill levy, budget, ownership of materials",
+    "first": 449,
+    "last": 454,
+    "sections": 6
+   },
+   {
+    "key": "b10",
+    "file": "b10-municipal-court.md",
+    "label": "Title 10 (second numbering). Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, judges, juvenile diversion, probation, fines and costs, bench warrants",
+    "first": 459,
+    "last": 499,
+    "sections": 39
+   },
+   {
+    "key": "b11",
+    "file": "b11-nuisances.md",
+    "label": "Title 11 (second numbering). Nuisances",
+    "name": "Nuisances",
+    "about": "Declared nuisances, graffiti abatement, cost assessment, criminal nuisance property closures, civil penalties",
+    "first": 503,
+    "last": 528,
+    "sections": 26
+   },
+   {
+    "key": "b12",
+    "file": "b12-criminal-offenses.md",
+    "label": "Title 12 (second numbering). Criminal offenses",
+    "name": "Criminal offenses",
+    "about": "Menacing, shoplifting, curfew, tobacco to minors, gambling, weapons, fireworks, disorderly conduct",
+    "first": 537,
+    "last": 613,
+    "sections": 77
+   },
+   {
+    "key": "b13",
+    "file": "b13-noise-rules.md",
+    "label": "Title 13 (second numbering). Noise rules",
+    "name": "Noise rules",
+    "about": "Permissible noise levels, engine brake ban, sound amplification, construction, quiet zones, permits",
+    "first": 620,
+    "last": 638,
+    "sections": 19
+   },
+   {
+    "key": "b14",
+    "file": "b14-parks-and-trees.md",
+    "label": "Title 14 (second numbering). Parks and trees",
+    "name": "Parks and trees",
+    "about": "Park permits, Reservoir Hill rentals, prohibited park acts, tree care rules",
+    "first": 643,
+    "last": 661,
+    "sections": 19
+   },
+   {
+    "key": "b15",
+    "file": "b15-police-and-lost-property.md",
+    "label": "Title 15 (second numbering). Police and lost property",
+    "name": "Police and lost property",
+    "about": "Police chief and officers, unclaimed property sales, dangerous items, evidence, finders' rights",
+    "first": 664,
+    "last": 682,
+    "sections": 19
+   },
+   {
+    "key": "b16",
+    "file": "b16-sales-tax-and-investments.md",
+    "label": "Title 16 (second numbering). Sales tax and investments",
+    "name": "Sales tax and investments",
+    "about": "Sales tax imposition, vendor records, tourism board, investment policy, infrastructure account",
+    "first": 688,
+    "last": 740,
+    "sections": 53
+   },
+   {
+    "key": "b17",
+    "file": "b17-house-numbering-and-streets.md",
+    "label": "Title 17 (second numbering). House numbering and streets",
+    "name": "House numbering and streets",
+    "about": "House numbering system, unauthorized numbers, right-of-way permits, obstructions, snow in streets",
+    "first": 746,
+    "last": 779,
+    "sections": 33
+   },
+   {
+    "key": "b18",
+    "file": "b18-traffic-code.md",
+    "label": "Title 18 (second numbering). Traffic code",
+    "name": "Traffic code",
+    "about": "Traffic code adoption, surcharges, abandoned vehicles, accident reporting, skateboards, school zones",
+    "first": 783,
+    "last": 797,
+    "sections": 14
+   },
+   {
+    "key": "b19",
+    "file": "b19-town-enterprises.md",
+    "label": "Title 19 (second numbering). Town enterprises",
+    "name": "Town enterprises",
+    "about": "Enterprise rates and fees, geothermal heating utility, public swimming pool, watershed rules",
+    "first": 802,
+    "last": 828,
+    "sections": 27
+   },
+   {
+    "key": "c1",
+    "file": "c01-land-use-code.md",
+    "label": "Title 1 (third numbering). Land use code",
+    "name": "Land use code",
+    "about": "Land use code purpose, violations, penalties, stop-work orders, nonconforming uses and lots",
+    "first": 844,
+    "last": 872,
+    "sections": 29
+   },
+   {
+    "key": "c2",
+    "file": "c02-land-use-procedures-1.md",
+    "label": "Title 2 (third numbering). Land use procedures (part 1 of 2)",
+    "name": "Land use procedures",
+    "about": "Application steps, public hearings, rezoning procedure, subdivision plats, conditional use permits",
+    "part": 1,
+    "parts": 2,
+    "first": 873,
+    "last": 935,
+    "sections": 62
+   },
+   {
+    "key": "c2",
+    "file": "c02-land-use-procedures-2.md",
+    "label": "Title 2 (third numbering). Land use procedures (part 2 of 2)",
+    "name": "Land use procedures",
+    "about": "Redevelopment permits, floodplain and sign permits, variances, temporary uses, vested rights, boards",
+    "part": 2,
+    "parts": 2,
+    "first": 936,
+    "last": 978,
+    "sections": 43
+   },
+   {
+    "key": "c3",
+    "file": "c03-zoning-districts.md",
+    "label": "Title 3 (third numbering). Zoning districts",
+    "name": "Zoning districts",
+    "about": "Residential, mixed-use, commercial and industrial districts, open space, overlays, zoning map",
+    "first": 979,
+    "last": 1004,
+    "sections": 26
+   },
+   {
+    "key": "c4",
+    "file": "c04-allowed-uses.md",
+    "label": "Title 4 (third numbering). Allowed uses",
+    "name": "Allowed uses",
+    "about": "Table of allowed uses, accessory buildings, temporary uses, outdoor commercial establishments",
+    "first": 1005,
+    "last": 1034,
+    "sections": 30
+   },
+   {
+    "key": "c5",
+    "file": "c05-dimensional-standards.md",
+    "label": "Title 5 (third numbering). Dimensional standards",
+    "name": "Dimensional standards",
+    "about": "Density, lot size, setbacks, building height, landscaping in residential and mixed-use districts",
+    "first": 1035,
+    "last": 1047,
+    "sections": 11
+   },
+   {
+    "key": "c6",
+    "file": "c06-development-standards-1.md",
+    "label": "Title 6 (third numbering). Development standards (part 1 of 2)",
+    "name": "Development standards",
+    "about": "Flood hazard rules, erosion control, snow storage, wildfire areas, riparian setbacks, roads",
+    "part": 1,
+    "parts": 2,
+    "first": 1048,
+    "last": 1094,
+    "sections": 46
+   },
+   {
+    "key": "c6",
+    "file": "c06-development-standards-2.md",
+    "label": "Title 6 (third numbering). Development standards (part 2 of 2)",
+    "name": "Development standards",
+    "about": "Parking, vehicle access, building materials, four-sided design, garages, pedestrian connections, vegetation",
+    "part": 2,
+    "parts": 2,
+    "first": 1095,
+    "last": 1158,
+    "sections": 64
+   },
+   {
+    "key": "c406",
+    "file": "c406-building-occupancy-classes.md",
+    "label": "Title 406 (third numbering). Building occupancy classes",
+    "name": "Building occupancy classes",
+    "about": "Group U occupancy size and story limits",
+    "first": 1159,
+    "last": 1159,
+    "sections": 1
+   },
+   {
+    "key": "c907",
+    "file": "c907-construction-site-rules.md",
+    "label": "Title 907 (third numbering). Construction site rules",
+    "name": "Construction site rules",
+    "about": "Construction site management, pedestrian protection, environmental controls, temporary facilities",
+    "first": 1161,
+    "last": 1165,
+    "sections": 5
+   },
+   {
+    "key": "d6",
+    "file": "d06-building-and-fire-codes.md",
+    "label": "Title 6 (numbering 4). Building and fire codes",
+    "name": "Building and fire codes",
+    "about": "Energy, residential, fire, fuel gas and pool codes, snow loads, foundations",
+    "first": 1166,
+    "last": 1194,
+    "sections": 27
+   },
+   {
+    "key": "d7",
+    "file": "d07-subdivisions.md",
+    "label": "Title 7 (numbering 4). Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision purpose, blocks, streets, sidewalks, utilities, survey monuments, cluster development, open space",
+    "first": 1196,
+    "last": 1229,
+    "sections": 34
+   },
+   {
+    "key": "d8",
+    "file": "d08-historic-preservation.md",
+    "label": "Title 8 (numbering 4). Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic landmark and district designation, alteration certificates, demolition limits, incentives",
+    "first": 1230,
+    "last": 1248,
+    "sections": 19
+   },
+   {
+    "key": "d9",
+    "file": "d09-nonconforming-uses.md",
+    "label": "Title 9 (numbering 4). Nonconforming uses",
+    "name": "Nonconforming uses",
+    "about": "Nonconforming uses, structures, lots and signs, repairs, damage, abandonment, termination",
+    "first": 1249,
+    "last": 1269,
+    "sections": 21
+   },
+   {
+    "key": "d10",
+    "file": "d10-impact-fees.md",
+    "label": "Title 10 (numbering 4). Impact fees",
+    "name": "Impact fees",
+    "about": "Administration and spending of impact fees, accounting rules",
+    "first": 1271,
+    "last": 1275,
+    "sections": 5
+   },
+   {
+    "key": "d11",
+    "file": "d11-annexation.md",
+    "label": "Title 11 (numbering 4). Annexation",
+    "name": "Annexation",
+    "about": "Annexation methods, petitions, council determination, approval criteria, election procedures, maps",
+    "first": 1276,
+    "last": 1329,
+    "sections": 54
+   },
+   {
+    "key": "d12",
+    "file": "d12-land-use-definitions-and-forms-1.md",
+    "label": "Title 12 (numbering 4). Land use definitions and forms (part 1 of 2)",
+    "name": "Land use definitions and forms",
+    "about": "Rules of construction, land use definitions, manufactured home parks, plat technical standards",
+    "part": 1,
+    "parts": 2,
+    "first": 1330,
+    "last": 1393,
+    "sections": 64
+   },
+   {
+    "key": "d12",
+    "file": "d12-land-use-definitions-and-forms-2.md",
+    "label": "Title 12 (numbering 4). Land use definitions and forms (part 2 of 2)",
+    "name": "Land use definitions and forms",
+    "about": "Application forms, final plats, condominium plats, design review, easements, drainage reports",
+    "part": 2,
+    "parts": 2,
+    "first": 1394,
+    "last": 1501,
+    "sections": 101
+   }
+  ],
+  "answers": [
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear snow and ice from abutting sidewalks. Snow or ice left over 24 hours after a 1-inch snowfall, or a drift, is a nuisance.",
+    "sections": [
+     776
+    ],
+    "cites": [
+     {
+      "n": 776,
+      "name": "§ 17.5.1",
+      "file": "b17-house-numbering-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not loiter in public places after 10:30 p.m. Sunday to Thursday, after 11:59 p.m. Friday or Saturday, or before 5 a.m. Exempt if accompanied by an adult.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 12.7.1",
+      "file": "b12-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Litter, trash, garbage and junk may not build up on property, alleys or sidewalks. Garbage properly put in containers for pickup is exempt.",
+    "sections": [
+     506,
+     579
+    ],
+    "cites": [
+     {
+      "n": 506,
+      "name": "§ 11.1.3",
+      "file": "b11-nuisances.md"
+     },
+     {
+      "n": 579,
+      "name": "§ 12.8.10",
+      "file": "b12-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, discordant sounds that annoy the public are a nuisance. No unreasonable noise within 50 feet of a designated quiet zone. Police can grant hardship relief permits.",
+    "sections": [
+     507,
+     632,
+     634
+    ],
+    "cites": [
+     {
+      "n": 507,
+      "name": "Nuisances",
+      "file": "b11-nuisances.md"
+     },
+     {
+      "n": 632,
+      "name": "§ 13.4.3",
+      "file": "b13-noise-rules.md"
+     },
+     {
+      "n": 634,
+      "name": "§ 13.5.1",
+      "file": "b13-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences may sit in setbacks within height limits. A solid fence over 6 feet along a lot line beside a public right-of-way counts as a building for setbacks.",
+    "sections": [
+     1044
+    ],
+    "cites": [
+     {
+      "n": 1044,
+      "name": "A. Required setbacks",
+      "file": "c05-dimensional-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings may be up to 1,000 square feet, except in R-A and R-T. Setbacks apply, and they may fill no more than half of side and rear setbacks.",
+    "sections": [
+     1044,
+     1018
+    ],
+    "cites": [
+     {
+      "n": 1044,
+      "name": "A. Required setbacks",
+      "file": "c05-dimensional-standards.md"
+     },
+     {
+      "n": 1018,
+      "name": "B. Dimensional standards for accessory…",
+      "file": "c04-allowed-uses.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Vacation rentals need an online Town license from the owner, with a local agent within 60 vehicle minutes. A 2022 housing fee on them is marked unenforceable.",
+    "sections": [
+     428,
+     123
+    ],
+    "cites": [
+     {
+      "n": 428,
+      "name": "§ 6.7.5",
+      "file": "b06-business-and-marijuana-licenses-2.md"
+     },
+     {
+      "n": 123,
+      "name": "§ 9.20",
+      "file": "09-budget-and-finance.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses in residential zones may not change the home's outside look, show signs, or have outdoor displays. No retail or wholesale sales on site.",
+    "sections": [
+     1019,
+     1361
+    ],
+    "cites": [
+     {
+      "n": 1019,
+      "name": "§ 4.3.4",
+      "file": "c04-allowed-uses.md"
+     },
+     {
+      "n": 1361,
+      "name": "§ 12.3.5",
+      "file": "d12-land-use-definitions-and-forms-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs a fire permit from the Pagosa Springs Fire Protection District. Fires must be at least 50 feet from structures, with exceptions for containers and small piles.",
+    "sections": [
+     585
+    ],
+    "cites": [
+     {
+      "n": 585,
+      "name": "§ 12.8.15",
+      "file": "b12-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "No one may possess, use or set off fireworks without a Town display permit. Selling fireworks is banned within town limits.",
+    "sections": [
+     607,
+     606
+    ],
+    "cites": [
+     {
+      "n": 607,
+      "name": "§ 12.11.10",
+      "file": "b12-criminal-offenses.md"
+     },
+     {
+      "n": 606,
+      "name": "§ 12.11.9",
+      "file": "b12-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools, spas and hot tubs must follow the 2015 International Swimming Pool and Spa Code, which the Town adopts for design, construction and upkeep.",
+    "sections": [
+     1183
+    ],
+    "cites": [
+     {
+      "n": 1183,
+      "name": "§ 6.13.10",
+      "file": "d06-building-and-fire-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "The Town adopts the 2015 International Building Code for construction and occupancy. Swings and playground equipment are exempt from permit.",
+    "sections": [
+     1157
+    ],
+    "cites": [
+     {
+      "n": 1157,
+      "name": "§ 6.13.3",
+      "file": "c06-development-standards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No one may keep or harbor a vicious animal, meaning one acting dangerously aggressive or violent. Police may impound it and it may be declared a nuisance. No breed is named.",
+    "sections": [
+     279,
+     504
+    ],
+    "cites": [
+     {
+      "n": 279,
+      "name": "§ 4.1.5",
+      "file": "b04-animals-and-pets.md"
+     },
+     {
+      "n": 504,
+      "name": "§ 11.1.1",
+      "file": "b11-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle left unattended 24 hours or more on public property, or on private property without consent, counts as abandoned. Junk properly stored out of view is not a nuisance.",
+    "sections": [
+     582,
+     506
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "§ 12.8.13",
+      "file": "b12-criminal-offenses.md"
+     },
+     {
+      "n": 506,
+      "name": "§ 11.1.3",
+      "file": "b11-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, litter and junk may not accumulate on public or private property, alleys, sidewalks or parking areas. No height limit appears in these sections.",
+    "sections": [
+     506,
+     504
+    ],
+    "cites": [
+     {
+      "n": 506,
+      "name": "§ 11.1.3",
+      "file": "b11-nuisances.md"
+     },
+     {
+      "n": 504,
+      "name": "§ 11.1.1",
+      "file": "b11-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors, vendors and transient merchants need a Town specialty license first. Any business in town also needs a business license, which lasts one year.",
+    "sections": [
+     351,
+     319
+    ],
+    "cites": [
+     {
+      "n": 351,
+      "name": "§ 6.3.2",
+      "file": "b06-business-and-marijuana-licenses-1.md"
+     },
+     {
+      "n": 319,
+      "name": "§ 6.1.3",
+      "file": "b06-business-and-marijuana-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard or garage sale signs up to 6 square feet and 2 feet tall are exempt from sign permits. Remove them within 3 days after the sale.",
+    "sections": [
+     1144
+    ],
+    "cites": [
+     {
+      "n": 1144,
+      "name": "§ 6.12.2",
+      "file": "c06-development-standards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Willful violation of the Charter is a misdemeanor. Violating the land use code can bring a civil fine, and the Director can withhold or revoke permits and licenses.",
+    "sections": [
+     151,
+     861
+    ],
+    "cites": [
+     {
+      "n": 151,
+      "name": "§ 12.12",
+      "file": "12-charter-ethics-and-bidding.md"
+     },
+     {
+      "n": 861,
+      "name": "§ 1.6.4",
+      "file": "c01-land-use-code.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping is barred in Reservoir Hill Recreation Area unless a valid lease allows it. This covers that area only.",
+    "sections": [
+     648
+    ],
+    "cites": [
+     {
+      "n": 648,
+      "name": "§ 14.2.3",
+      "file": "b14-parks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building, fence, structure or land that presents a substantial danger to public health or safety is a public nuisance.",
+    "sections": [
+     507
+    ],
+    "cites": [
+     {
+      "n": 507,
+      "name": "Nuisances",
+      "file": "b11-nuisances.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "rv-parking",
+   "golf-carts",
+   "smoking"
+  ],
+  "missing": [
+   "Traffic rules: the 2003 Model Traffic Code for Colorado Municipalities, adopted in § 18.1.1."
+  ],
+  "topics": {
+   "pets-and-animals": 30,
+   "yards-and-weeds": 20,
+   "fences": 1,
+   "noise": 22,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 22,
+   "traffic": 18,
+   "streets-and-sidewalks": 96,
+   "building-and-permits": 77,
+   "zoning": 469,
+   "housing-and-rentals": 56,
+   "nuisances": 40,
+   "home-business": 3,
+   "business-licenses": 74,
+   "alcohol-and-tobacco": 78,
+   "fire-and-fireworks": 13,
+   "signs": 28,
+   "utilities": 58,
+   "taxes-and-fees": 89,
+   "parks-and-public-property": 29,
+   "public-offenses": 89,
+   "health": 8,
+   "emergencies": 48,
+   "enforcement": 107,
+   "government": 328
+  }
+ }
+}

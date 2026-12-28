@@ -1,0 +1,828 @@
+{
+ "us-co-eagle-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1326,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, ordinance number 15, preamble",
+    "first": 27,
+    "last": 53,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-town-name-and-boundaries.md",
+    "label": "Title 1. Town name and boundaries",
+    "name": "Town name and boundaries",
+    "about": "Town boundaries, form of government, authority, rights and liabilities, charter",
+    "first": 54,
+    "last": 58,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-elections.md",
+    "label": "Title 2. Elections",
+    "name": "Elections",
+    "about": "Election types, nonpartisan elections, recall, state election laws",
+    "first": 59,
+    "last": 62,
+    "sections": 4
+   },
+   {
+    "key": "3",
+    "file": "03-town-council.md",
+    "label": "Title 3. Town council",
+    "name": "Town council",
+    "about": "Council authority, qualifications, meetings, oath of office, mayor pro tem, executive sessions",
+    "first": 63,
+    "last": 73,
+    "sections": 11
+   },
+   {
+    "key": "4",
+    "file": "04-town-officers-and-departments.md",
+    "label": "Title 4. Town officers and departments",
+    "name": "Town officers and departments",
+    "about": "Mayor duties, municipal judge, town clerk, town departments",
+    "first": 74,
+    "last": 77,
+    "sections": 4
+   },
+   {
+    "key": "5",
+    "file": "05-boards-and-commissions.md",
+    "label": "Title 5. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Existing boards and commissions, power to create, amend and abolish",
+    "first": 78,
+    "last": 80,
+    "sections": 3
+   },
+   {
+    "key": "6",
+    "file": "06-ordinances-and-penalties.md",
+    "label": "Title 6. Ordinances and penalties",
+    "name": "Ordinances and penalties",
+    "about": "Ordinance form, adoption procedure, public records, fines and penalties",
+    "first": 81,
+    "last": 85,
+    "sections": 5
+   },
+   {
+    "key": "7",
+    "file": "07-town-powers-and-finances.md",
+    "label": "Title 7. Town powers and finances",
+    "name": "Town powers and finances",
+    "about": "Town creation and powers, finances and borrowing, charter provisions",
+    "first": 86,
+    "last": 89,
+    "sections": 4
+   },
+   {
+    "key": "8",
+    "file": "08-budget-and-finances.md",
+    "label": "Title 8. Budget and finances",
+    "name": "Budget and finances",
+    "about": "Budget adoption, town funds, capital program, fund transfers, audits, borrowing, investments",
+    "first": 90,
+    "last": 103,
+    "sections": 14
+   },
+   {
+    "key": "9",
+    "file": "09-utilities-and-franchises.md",
+    "label": "Title 9. Utilities and franchises",
+    "name": "Utilities and franchises",
+    "about": "Utility franchises, water rights, utility rates, outside-town service, taxation, initiative",
+    "first": 104,
+    "last": 115,
+    "sections": 12
+   },
+   {
+    "key": "11",
+    "file": "11-referendum.md",
+    "label": "Title 11. Referendum",
+    "name": "Referendum",
+    "about": "Referendum petitions, procedure after filing, council action, election results",
+    "first": 116,
+    "last": 121,
+    "sections": 6
+   },
+   {
+    "key": "12",
+    "file": "12-property-and-contracts.md",
+    "label": "Title 12. Property and contracts",
+    "name": "Property and contracts",
+    "about": "Buying and selling property, eminent domain, contracts, gifts, public works, indemnity",
+    "first": 122,
+    "last": 132,
+    "sections": 11
+   },
+   {
+    "key": "13",
+    "file": "13-charter-transition.md",
+    "label": "Title 13. Charter transition",
+    "name": "Charter transition",
+    "about": "Charter effective date, appointed officers, prior legislation, savings clause, trustee terms",
+    "first": 133,
+    "last": 139,
+    "sections": 7
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-general-provisions.md",
+    "label": "Title 1 (second numbering). Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, amendments, supplements, definitions, general penalties, right of entry",
+    "first": 146,
+    "last": 161,
+    "sections": 16
+   },
+   {
+    "key": "b2",
+    "file": "b02-town-officers-and-boards.md",
+    "label": "Title 2 (second numbering). Town officers and boards",
+    "name": "Town officers and boards",
+    "about": "Appointed officers, municipal judge, prosecutor, hearing officers, planning commission, park rules",
+    "first": 174,
+    "last": 248,
+    "sections": 75
+   },
+   {
+    "key": "b3",
+    "file": "b03-sales-and-use-tax.md",
+    "label": "Title 3 (second numbering). Sales and use tax",
+    "name": "Sales and use tax",
+    "about": "Sales tax rates, marijuana sales tax, use tax, licensing, audits, penalties, fire impact fee",
+    "first": 256,
+    "last": 310,
+    "sections": 55
+   },
+   {
+    "key": "b4",
+    "file": "b04-land-use-code-1.md",
+    "label": "Title 4 (second numbering). Land use code (part 1 of 8)",
+    "name": "Land use code",
+    "about": "Setback encroachments, residential and mixed-use districts, PUD concept plans, fees, complete applications",
+    "part": 1,
+    "parts": 8,
+    "first": 332,
+    "last": 416,
+    "sections": 76
+   },
+   {
+    "key": "b4",
+    "file": "b04-land-use-code-2.md",
+    "label": "Title 4 (second numbering). Land use code (part 2 of 8)",
+    "name": "Land use code",
+    "about": "Uses permitted by district, use-specific standards, group homes, accessory dwellings, utilities, towers",
+    "part": 2,
+    "parts": 8,
+    "first": 417,
+    "last": 480,
+    "sections": 64
+   },
+   {
+    "key": "b4",
+    "file": "b04-land-use-code-3.md",
+    "label": "Title 4 (second numbering). Land use code (part 3 of 8)",
+    "name": "Land use code",
+    "about": "Mixed-use and commercial site design, parking location, landscaping, screening, off-street parking, lighting",
+    "part": 3,
+    "parts": 8,
+    "first": 481,
+    "last": 532,
+    "sections": 51
+   },
+   {
+    "key": "b4",
+    "file": "b04-land-use-code-4.md",
+    "label": "Title 4 (second numbering). Land use code (part 4 of 8)",
+    "name": "Land use code",
+    "about": "Natural hazards, geologic hazards, wildlife plans, subdivision standards, survey monuments, dedication",
+    "part": 4,
+    "parts": 8,
+    "first": 533,
+    "last": 587,
+    "sections": 55
+   },
+   {
+    "key": "b4",
+    "file": "b04-land-use-code-5.md",
+    "label": "Title 4 (second numbering). Land use code (part 5 of 8)",
+    "name": "Land use code",
+    "about": "Sign permits, illumination, temporary signs, nonconformities, application review, appeals",
+    "part": 5,
+    "parts": 8,
+    "first": 588,
+    "last": 645,
+    "sections": 57
+   },
+   {
+    "key": "b4",
+    "file": "b04-land-use-code-6.md",
+    "label": "Title 4 (second numbering). Land use code (part 6 of 8)",
+    "name": "Land use code",
+    "about": "Historic districts, subdivision plats, PUD plans, text amendments, nonconforming status",
+    "part": 6,
+    "parts": 8,
+    "first": 646,
+    "last": 688,
+    "sections": 43
+   },
+   {
+    "key": "b4",
+    "file": "b04-land-use-code-7.md",
+    "label": "Title 4 (second numbering). Land use code (part 7 of 8)",
+    "name": "Land use code",
+    "about": "Compliance, permits, revoking approvals, inspections, build-to zones, definitions",
+    "part": 7,
+    "parts": 8,
+    "first": 689,
+    "last": 702,
+    "sections": 13
+   },
+   {
+    "key": "b4",
+    "file": "b04-land-use-code-8.md",
+    "label": "Title 4 (second numbering). Land use code (part 8 of 8)",
+    "name": "Land use code",
+    "about": "Definitions for flood damage, signs, residential and civic uses, agriculture",
+    "part": 8,
+    "parts": 8,
+    "first": 703,
+    "last": 712,
+    "sections": 8
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-taxes-1.md",
+    "label": "Title 5 (second numbering). Business licenses and taxes (part 1 of 3)",
+    "name": "Business licenses and taxes",
+    "about": "Business marketing fee, franchise fees, lodging occupation tax, tax collection, alcohol tastings",
+    "part": 1,
+    "parts": 3,
+    "first": 726,
+    "last": 796,
+    "sections": 70
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-taxes-2.md",
+    "label": "Title 5 (second numbering). Business licenses and taxes (part 2 of 3)",
+    "name": "Business licenses and taxes",
+    "about": "Festival permits, sexually oriented business licenses, marijuana center rules, license inspections",
+    "part": 2,
+    "parts": 3,
+    "first": 797,
+    "last": 841,
+    "sections": 44
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-taxes-3.md",
+    "label": "Title 5 (second numbering). Business licenses and taxes (part 3 of 3)",
+    "name": "Business licenses and taxes",
+    "about": "Local licensing authority, business registration, signage, taxes, liability, permit appeals",
+    "part": 3,
+    "parts": 3,
+    "first": 842,
+    "last": 899,
+    "sections": 58
+   },
+   {
+    "key": "b6",
+    "file": "b06-parks-and-open-space.md",
+    "label": "Title 6 (second numbering). Parks and open space",
+    "name": "Parks and open space",
+    "about": "Open space rules, sanitation, vehicles, mountain bikes, horses, trails, permits",
+    "first": 905,
+    "last": 928,
+    "sections": 24
+   },
+   {
+    "key": "b7",
+    "file": "b07-refuse-and-trees.md",
+    "label": "Title 7 (second numbering). Refuse and trees",
+    "name": "Refuse and trees",
+    "about": "Refuse haulers, collection rules, fees, tree pruning, tree removal, tree permits",
+    "first": 931,
+    "last": 951,
+    "sections": 21
+   },
+   {
+    "key": "b8",
+    "file": "b08-animal-control.md",
+    "label": "Title 8 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Pet vaccination, dangerous animals, impound fees, abandonment, nuisance noise, feeding wildlife",
+    "first": 955,
+    "last": 1012,
+    "sections": 58
+   },
+   {
+    "key": "b9",
+    "file": "b09-criminal-code-1.md",
+    "label": "Title 9 (second numbering). Criminal code (part 1 of 2)",
+    "name": "Criminal code",
+    "about": "Criminal responsibility, defenses, weapons, fire limits, theft, criminal mischief, littering, marijuana clubs",
+    "part": 1,
+    "parts": 2,
+    "first": 1028,
+    "last": 1089,
+    "sections": 62
+   },
+   {
+    "key": "b9",
+    "file": "b09-criminal-code-2.md",
+    "label": "Title 9 (second numbering). Criminal code (part 2 of 2)",
+    "name": "Criminal code",
+    "about": "Prostitution, indecent exposure, false reports, escapes, public nuisances, ditches, snow dumping",
+    "part": 2,
+    "parts": 2,
+    "first": 1090,
+    "last": 1151,
+    "sections": 62
+   },
+   {
+    "key": "b11",
+    "file": "b11-abandoned-and-off-road-vehicles.md",
+    "label": "Title 11 (second numbering). Abandoned and off-road vehicles",
+    "name": "Abandoned and off-road vehicles",
+    "about": "Off-highway vehicle locations and rules, abandoned and junked vehicles, towing, post-storage hearings",
+    "first": 1160,
+    "last": 1195,
+    "sections": 36
+   },
+   {
+    "key": "b12",
+    "file": "b12-water-and-wastewater-1.md",
+    "label": "Title 12 (second numbering). Water and wastewater (part 1 of 2)",
+    "name": "Water and wastewater",
+    "about": "Water main extensions, pipe standards, fire hydrants, water service, meter testing, shutoffs",
+    "part": 1,
+    "parts": 2,
+    "first": 1212,
+    "last": 1285,
+    "sections": 74
+   },
+   {
+    "key": "b12",
+    "file": "b12-water-and-wastewater-2.md",
+    "label": "Title 12 (second numbering). Water and wastewater (part 2 of 2)",
+    "name": "Water and wastewater",
+    "about": "Water quality rules, discharge permits, wastewater collection, inspections, enforcement, cost recovery",
+    "part": 2,
+    "parts": 2,
+    "first": 1286,
+    "last": 1336,
+    "sections": 51
+   },
+   {
+    "key": "b13",
+    "file": "b13-building-codes-1.md",
+    "label": "Title 13 (second numbering). Building codes (part 1 of 3)",
+    "name": "Building codes",
+    "about": "Building code adoption, violation penalties, unlawful acts, international existing building code",
+    "part": 1,
+    "parts": 3,
+    "first": 1358,
+    "last": 1406,
+    "sections": 48
+   },
+   {
+    "key": "b13",
+    "file": "b13-building-codes-2.md",
+    "label": "Title 13 (second numbering). Building codes (part 2 of 3)",
+    "name": "Building codes",
+    "about": "Electric vehicle readiness, energy offset program, solar water heating, exterior pools, appeal fees",
+    "part": 2,
+    "parts": 3,
+    "first": 1407,
+    "last": 1451,
+    "sections": 45
+   },
+   {
+    "key": "b13",
+    "file": "b13-building-codes-3.md",
+    "label": "Title 13 (second numbering). Building codes (part 3 of 3)",
+    "name": "Building codes",
+    "about": "Building appeals, refuse burning ban, excavation permits, street restoration, plumbing contractors, insurance",
+    "part": 3,
+    "parts": 3,
+    "first": 1452,
+    "last": 1522,
+    "sections": 71
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Curbside residents: set containers out on or after 6 a.m. on pickup day, and bring them in by 7 p.m. Containers need address numbers at least 2 inches tall.",
+    "sections": [
+     1009
+    ],
+    "cites": [
+     {
+      "n": 1009,
+      "name": "§ 8.14.100",
+      "file": "b08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off your property, a dog needs a leash of 10 feet or less held by you, or voice control in a designated dog park. Impounded dogs need a Town license.",
+    "sections": [
+     963,
+     957,
+     980
+    ],
+    "cites": [
+     {
+      "n": 963,
+      "name": "§ 8.12.060",
+      "file": "b08-animal-control.md"
+     },
+     {
+      "n": 957,
+      "name": "Animals",
+      "file": "b08-animal-control.md"
+     },
+     {
+      "n": 980,
+      "name": "§ 8.12.220",
+      "file": "b08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential: 42 inches in front, 6 feet on sides and back (42 inches at through lots' rears). Permit needed for over 6 feet, or over 3 feet in front.",
+    "sections": [
+     510,
+     1450
+    ],
+    "cites": [
+     {
+      "n": 510,
+      "name": "§ 4.11.070",
+      "file": "b04-land-use-code-3.md"
+     },
+     {
+      "n": 1450,
+      "name": "Eagle municipal code",
+      "file": "b13-building-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making loud, unusual or unreasonable noise in public or near a home disturbs the peace, a Class B offense. Weekday construction is limited to 7 a.m. to 7 p.m.",
+    "sections": [
+     1058,
+     1365
+    ],
+    "cites": [
+     {
+      "n": 1058,
+      "name": "§ 9.12.060",
+      "file": "b09-criminal-code-1.md"
+     },
+     {
+      "n": 1365,
+      "name": "Building contractor",
+      "file": "b13-building-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must not let snow or ice stay on the public sidewalk beside their property longer than 24 hours. Snow may not be shoveled onto public property.",
+    "sections": [
+     1141,
+     1142
+    ],
+    "cites": [
+     {
+      "n": 1141,
+      "name": "A. Shoveling of public sidewalks required",
+      "file": "b09-criminal-code-2.md"
+     },
+     {
+      "n": 1142,
+      "name": "B. Depositing snow in right-of-way prohibited",
+      "file": "b09-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for sheds over 120 square feet, garages, additions, carports, decks over 20 square feet or 30 inches above grade, and gas appliances or wood stoves.",
+    "sections": [
+     1449,
+     1450,
+     1464
+    ],
+    "cites": [
+     {
+      "n": 1449,
+      "name": "§ 13.15.010",
+      "file": "b13-building-codes-2.md"
+     },
+     {
+      "n": 1450,
+      "name": "Eagle municipal code",
+      "file": "b13-building-codes-2.md"
+     },
+     {
+      "n": 1464,
+      "name": "§ 13.17.070",
+      "file": "b13-building-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Non-dwelling buildings in a rear yard stay seven and one-half feet off lot lines, or two feet rear and two and one-half feet side in the Grand/McIntire/7th/Church area, unless a zone district says otherwise.",
+    "sections": [
+     456
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "C. Accessory buildings, not habitable",
+      "file": "b04-land-use-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 18s may not knowingly loiter in public or unsupervised places from 11 p.m. to 5 a.m., unless working, on a parent's errand, or with an adult 21+ the parent allowed.",
+    "sections": [
+     1115
+    ],
+    "cites": [
+     {
+      "n": 1115,
+      "name": "§ 9.22.010",
+      "file": "b09-criminal-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Maximums: Class A, $2,650 and 364 days; Class B, $500 and 6 months; non-criminal, $500. Each day a violation continues is a separate offense.",
+    "sections": [
+     159
+    ],
+    "cites": [
+     {
+      "n": 159,
+      "name": "§ 1.12.010",
+      "file": "b01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Wrecked, junked, unlicensed or discarded vehicles may not stay on private property over 30 days unless in an enclosed building or needed for a lawful business. Leaving one on public property is barred.",
+    "sections": [
+     1181,
+     1179
+    ],
+    "cites": [
+     {
+      "n": 1181,
+      "name": "§ 11.10.030",
+      "file": "b11-abandoned-and-off-road-vehicles.md"
+     },
+     {
+      "n": 1179,
+      "name": "§ 11.10.010",
+      "file": "b11-abandoned-and-off-road-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses must be run by residents inside the home or an accessory building, with no outdoor storage, no extra signs, and no noise or glare past the property line.",
+    "sections": [
+     458
+    ],
+    "cites": [
+     {
+      "n": 458,
+      "name": "F. Home occupation standards",
+      "file": "b04-land-use-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door solicitation needs a Town Clerk permit, valid one year. No solicitation before 8 a.m. or after the later of 8 p.m. or sunset.",
+    "sections": [
+     766,
+     763
+    ],
+    "cites": [
+     {
+      "n": 766,
+      "name": "C. Grounds for denial",
+      "file": "b05-business-licenses-and-taxes-1.md"
+     },
+     {
+      "n": 763,
+      "name": "§ 5.04.020",
+      "file": "b05-business-licenses-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf cars may run only in designated recreation areas. Low-speed electric vehicles may use roads posted 35 mph or less. OHVs, which may include ATVs, follow the OHV guidelines.",
+    "sections": [
+     1169
+    ],
+    "cites": [
+     {
+      "n": 1169,
+      "name": "C. Usage regulations",
+      "file": "b11-abandoned-and-off-road-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage or yard sale signs may go up 7 days before the sale and must come down 2 days after, without a permit.",
+    "sections": [
+     592
+    ],
+    "cites": [
+     {
+      "n": 592,
+      "name": "A. Temporary signs allowed without a permit",
+      "file": "b04-land-use-code-5.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs a permit from the fire code official. Without one, or if it creates a hazard, the official can order the fire put out.",
+    "sections": [
+     1430
+    ],
+    "cites": [
+     {
+      "n": 1430,
+      "name": "§ 111.10.2",
+      "file": "b13-building-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Above-ground prefab pools under 24 inches deep and 250 square feet need no permit. Exterior pools at new homes and commercial buildings fall under the Exterior Energy Offset Program.",
+    "sections": [
+     1450,
+     1412
+    ],
+    "cites": [
+     {
+      "n": 1450,
+      "name": "Eagle municipal code",
+      "file": "b13-building-codes-2.md"
+     },
+     {
+      "n": 1412,
+      "name": "Exterior energy offset program",
+      "file": "b13-building-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs that bite or attack without provocation are a Class A offense. An animal control officer or the municipal court can classify a dog as dangerous or potentially dangerous.",
+    "sections": [
+     968,
+     969
+    ],
+    "cites": [
+     {
+      "n": 968,
+      "name": "§ 8.12.100",
+      "file": "b08-animal-control.md"
+     },
+     {
+      "n": 969,
+      "name": "§ 8.12.110",
+      "file": "b08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in Town parks, recreation areas and open space. These sections set no days or hours for fireworks elsewhere.",
+    "sections": [
+     907,
+     916
+    ],
+    "cites": [
+     {
+      "n": 907,
+      "name": "§ 6.02.030",
+      "file": "b06-parks-and-open-space.md"
+     },
+     {
+      "n": 916,
+      "name": "§ 6.03.110",
+      "file": "b06-parks-and-open-space.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping, pitching tents and parking camping trailers are prohibited in Town open space areas.",
+    "sections": [
+     916
+    ],
+    "cites": [
+     {
+      "n": 916,
+      "name": "§ 6.03.110",
+      "file": "b06-parks-and-open-space.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "rv-parking",
+   "short-term-rentals",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The International Building Code, 2021 edition, sets construction rules (§ 13.03.010).",
+   "The International Residential Code, 2021 edition, covers houses (§ 13.04.010).",
+   "The International Mechanical Code, 2021 edition, covers heating and ventilation (§ 13.05.010).",
+   "The Model Traffic Code for Colorado, 2010 edition, sets road rules (§ 11.04.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 56,
+   "yards-and-weeds": 25,
+   "fences": 5,
+   "noise": 6,
+   "trash-and-burning": 32,
+   "parking-and-vehicles": 46,
+   "traffic": 47,
+   "streets-and-sidewalks": 92,
+   "building-and-permits": 163,
+   "zoning": 306,
+   "housing-and-rentals": 51,
+   "nuisances": 29,
+   "home-business": 2,
+   "business-licenses": 105,
+   "alcohol-and-tobacco": 94,
+   "fire-and-fireworks": 23,
+   "signs": 37,
+   "utilities": 220,
+   "taxes-and-fees": 110,
+   "parks-and-public-property": 64,
+   "public-offenses": 90,
+   "health": 33,
+   "emergencies": 24,
+   "enforcement": 176,
+   "government": 187
+  }
+ }
+}

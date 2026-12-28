@@ -1,0 +1,621 @@
+{
+ "us-al-oneonta/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 786,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system for code sections",
+    "first": 9,
+    "last": 9,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-basics.md",
+    "label": "Chapter 1. Code basics",
+    "name": "Code basics",
+    "about": "Code citation, definitions, penalties, amendments, supplements, special ordinances",
+    "first": 20,
+    "last": 30,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-city-council-and-police.md",
+    "label": "Chapter 2. City council and police",
+    "name": "City council and police",
+    "about": "Council elections, meeting rules, quorum, open meetings, police establishment, officer duties, vacancies",
+    "first": 51,
+    "last": 132,
+    "sections": 77
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control.md",
+    "label": "Chapter 3. Animal control",
+    "name": "Animal control",
+    "about": "Bird sanctuary, pig keeping, dog licenses, rabies shots, impoundment, vicious animal rules",
+    "first": 137,
+    "last": 168,
+    "sections": 31
+   },
+   {
+    "key": "4",
+    "file": "04-gas-fitters-codes-and-murals.md",
+    "label": "Chapter 4. Gas fitters, codes and murals",
+    "name": "Gas fitters, codes and murals",
+    "about": "Gas fitter licenses, code amendments, design review, mural permits and maintenance",
+    "first": 175,
+    "last": 189,
+    "sections": 13
+   },
+   {
+    "key": "5",
+    "file": "05-municipal-court.md",
+    "label": "Chapter 5. Municipal court",
+    "name": "Municipal court",
+    "about": "Judges, magistrates, acting judges, warrants, appeals, mayor's powers, court sessions, no jury",
+    "first": 190,
+    "last": 201,
+    "sections": 12
+   },
+   {
+    "key": "6",
+    "file": "06-floodplain-rules.md",
+    "label": "Chapter 6. Floodplain rules",
+    "name": "Floodplain rules",
+    "about": "Flood hazard areas, floodplain permits, floodways, shallow flooding zones, variances, administrator duties",
+    "first": 214,
+    "last": 244,
+    "sections": 29
+   },
+   {
+    "key": "9",
+    "file": "09-fire-regulations-and-alarms.md",
+    "label": "Chapter 9. Fire regulations and alarms",
+    "name": "Fire regulations and alarms",
+    "about": "Fire prohibitions, false alarms, alarm system permits, alarm notices, penalties",
+    "first": 247,
+    "last": 259,
+    "sections": 12
+   },
+   {
+    "key": "11",
+    "file": "11-weeds-and-nuisances.md",
+    "label": "Chapter 11. Weeds and nuisances",
+    "name": "Weeds and nuisances",
+    "about": "Weed height limits, violation notices, city cleanup costs, cost assessments, drainage",
+    "first": 263,
+    "last": 275,
+    "sections": 12
+   },
+   {
+    "key": "13",
+    "file": "13-business-license-taxes-1.md",
+    "label": "Chapter 13. Business license taxes (part 1 of 2)",
+    "name": "Business license taxes",
+    "about": "Taxes on beer, wine and liquor, itinerant sellers, metered pumps, sales records",
+    "part": 1,
+    "parts": 2,
+    "first": 293,
+    "last": 359,
+    "sections": 58
+   },
+   {
+    "key": "13",
+    "file": "13-business-license-taxes-2.md",
+    "label": "Chapter 13. Business license taxes (part 2 of 2)",
+    "name": "Business license taxes",
+    "about": "Lodging and sales taxes, tax records, sweepstakes rules, tax holidays",
+    "part": 2,
+    "parts": 2,
+    "first": 361,
+    "last": 383,
+    "sections": 21
+   },
+   {
+    "key": "14",
+    "file": "14-alcohol-licenses-and-sales.md",
+    "label": "Chapter 14. Alcohol licenses and sales",
+    "name": "Alcohol licenses and sales",
+    "about": "Alcohol license applications, sale hours, minors, open containers, zoning, draft beer",
+    "first": 385,
+    "last": 426,
+    "sections": 41
+   },
+   {
+    "key": "16",
+    "file": "16-adopted-state-misdemeanors.md",
+    "label": "Chapter 16. Adopted state misdemeanors",
+    "name": "Adopted state misdemeanors",
+    "about": "Disorderly conduct, firearm discharge, noise, library theft, smoking, minors loitering, poolrooms",
+    "first": 429,
+    "last": 444,
+    "sections": 16
+   },
+   {
+    "key": "18",
+    "file": "18-planning-commission.md",
+    "label": "Chapter 18. Planning commission",
+    "name": "Planning commission",
+    "about": "Commission creation, nine members, appointments and terms",
+    "first": 449,
+    "last": 450,
+    "sections": 2
+   },
+   {
+    "key": "20",
+    "file": "20-pawnbrokers-and-secondhand-dealers.md",
+    "label": "Chapter 20. Pawnbrokers and secondhand dealers",
+    "name": "Pawnbrokers and secondhand dealers",
+    "about": "Dealer records, registration, investigations, licenses and taxes, holding periods, penalties",
+    "first": 455,
+    "last": 463,
+    "sections": 9
+   },
+   {
+    "key": "21",
+    "file": "21-street-obstruction-permits.md",
+    "label": "Chapter 21. Street obstruction permits",
+    "name": "Street obstruction permits",
+    "about": "Utility work standards, permit fees, parade conduct, permit revocation, appeals to council",
+    "first": 466,
+    "last": 487,
+    "sections": 21
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-rules.md",
+    "label": "Chapter 22. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Subdivision ordinance status and street specifications",
+    "first": 489,
+    "last": 490,
+    "sections": 2
+   },
+   {
+    "key": "23",
+    "file": "23-traffic-parking-and-ambulances.md",
+    "label": "Chapter 23. Traffic, parking and ambulances",
+    "name": "Traffic, parking and ambulances",
+    "about": "Traffic laws, truck routes, two-hour parking, bicycle helmets, ambulance permits, insurance",
+    "first": 493,
+    "last": 558,
+    "sections": 62
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-sewer-and-waste-1.md",
+    "label": "Chapter 24. Zoning, sewer and waste (part 1 of 4)",
+    "name": "Zoning, sewer and waste",
+    "about": "Garbage pickup, sewer permits and charges, water failure stages, billboards, district signs",
+    "part": 1,
+    "parts": 4,
+    "first": 561,
+    "last": 647,
+    "sections": 79
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-sewer-and-waste-2.md",
+    "label": "Chapter 24. Zoning, sewer and waste (part 2 of 4)",
+    "name": "Zoning, sewer and waste",
+    "about": "Sign permits and inspections, abandoned signs, zoning definitions, plot plans, appeals",
+    "part": 2,
+    "parts": 4,
+    "first": 648,
+    "last": 735,
+    "sections": 84
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-sewer-and-waste-3.md",
+    "label": "Chapter 24. Zoning, sewer and waste (part 3 of 4)",
+    "name": "Zoning, sewer and waste",
+    "about": "Industrial uses, dimensional rules, buffers, PUD districts, lighting and site standards",
+    "part": 3,
+    "parts": 4,
+    "first": 736,
+    "last": 859,
+    "sections": 102
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-sewer-and-waste-4.md",
+    "label": "Chapter 24. Zoning, sewer and waste (part 4 of 4)",
+    "name": "Zoning, sewer and waste",
+    "about": "Special exception uses, hobby farms, mini-warehouses, satellite dishes, pools, parking, subdivision design",
+    "part": 4,
+    "parts": 4,
+    "first": 860,
+    "last": 962,
+    "sections": 91
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Leash or restraint is required off your property for any dog 3 months or older, at all times. Registration is shown only for dogs declared dangerous.",
+    "sections": [
+     146,
+     150,
+     141
+    ],
+    "cites": [
+     {
+      "n": 146,
+      "name": "§ 3-34",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 150,
+      "name": "§ 3-38",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 141,
+      "name": "§ 3-5",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is unlawful. Radios and instruments may not be audible 50 feet from a home or business. Fines up to $500.",
+    "sections": [
+     434
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "§ 16-6",
+      "file": "16-adopted-state-misdemeanors.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential containers go within 20 feet of the driveway, alley or street line, lids tightly closed. Pickup is at least twice a week in residential areas.",
+    "sections": [
+     582,
+     567,
+     578
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "§ 24-55",
+      "file": "24-zoning-sewer-and-waste-1.md"
+     },
+     {
+      "n": 567,
+      "name": "§ 24-34",
+      "file": "24-zoning-sewer-and-waste-1.md"
+     },
+     {
+      "n": 578,
+      "name": "§ 24-51",
+      "file": "24-zoning-sewer-and-waste-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds over one foot tall, or rank, unsightly uncultivated growth, are deemed favorable to harboring insects. Police give written notice to appear before the municipal judge.",
+    "sections": [
+     268,
+     269
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 11-13",
+      "file": "11-weeds-and-nuisances.md"
+     },
+     {
+      "n": 269,
+      "name": "§ 11-14",
+      "file": "11-weeds-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential: 48 inches in front yards, 6½ feet in side and rear yards. Corner lots: decorative fences to 6½ feet in all but one front yard.",
+    "sections": [
+     907
+    ],
+    "cites": [
+     {
+      "n": 907,
+      "name": "§ 14.0",
+      "file": "24-zoning-sewer-and-waste-4.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Residential sheds and garages: at least 5 feet from property lines, 18 feet maximum height, combined footprint no larger than the house, and not built before the house.",
+    "sections": [
+     899,
+     725
+    ],
+    "cites": [
+     {
+      "n": 899,
+      "name": "§ 8.0",
+      "file": "24-zoning-sewer-and-waste-4.md"
+     },
+     {
+      "n": 725,
+      "name": "§ 4.0",
+      "file": "24-zoning-sewer-and-waste-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, before excavating, building, altering or moving any structure, including accessory structures. Exempt: repairs not changing the structure's character and costing $100 or less, and painting or wallpapering.",
+    "sections": [
+     687
+    ],
+    "cites": [
+     {
+      "n": 687,
+      "name": "§ 2.0",
+      "file": "24-zoning-sewer-and-waste-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home business: 25% of home at most, no outside storage, family staff only, 7 a.m. to 10 p.m., one wall sign of 2 square feet or less.",
+    "sections": [
+     896,
+     734
+    ],
+    "cites": [
+     {
+      "n": 896,
+      "name": "§ 5.0",
+      "file": "24-zoning-sewer-and-waste-4.md"
+     },
+     {
+      "n": 734,
+      "name": "Zoning",
+      "file": "24-zoning-sewer-and-waste-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Sales on the same lot may run no more than three days in any 90-day period, with a permit. Remove posters and signs right after.",
+    "sections": [
+     898
+    ],
+    "cites": [
+     {
+      "n": 898,
+      "name": "§ 7.0",
+      "file": "24-zoning-sewer-and-waste-4.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, on a one-acre or larger hobby farm: poultry up to 20 birds per 8,000 sq ft of lot, housed 100 ft from non-AG lots. No swine.",
+    "sections": [
+     894,
+     730
+    ],
+    "cites": [
+     {
+      "n": 894,
+      "name": "§ 3.0",
+      "file": "24-zoning-sewer-and-waste-4.md"
+     },
+     {
+      "n": 730,
+      "name": "§ 5.1",
+      "file": "24-zoning-sewer-and-waste-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Above-ground pools (single or two-family): rear yard, 25 feet from property lines. In-ground (single or two-family): rear yard, 10 feet from lines. Fence at least 5 feet.",
+    "sections": [
+     905
+    ],
+    "cites": [
+     {
+      "n": 905,
+      "name": "§ 12.0",
+      "file": "24-zoning-sewer-and-waste-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "In a residential district, an inoperative vehicle must be kept in a fully enclosed building or fully screened from public view, and may not park on a public street.",
+    "sections": [
+     927
+    ],
+    "cites": [
+     {
+      "n": 927,
+      "name": "§ 6.0",
+      "file": "24-zoning-sewer-and-waste-4.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Residential lots: boats, trailers, RVs, campers and vehicles over 7,500 lb must be kept in a garage, carport or enclosed building. Inoperative vehicles may not park on streets.",
+    "sections": [
+     927
+    ],
+    "cites": [
+     {
+      "n": 927,
+      "name": "§ 6.0",
+      "file": "24-zoning-sewer-and-waste-4.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and smokeless tobacco are banned inside city buildings, including City Hall, police, fire, library, the city pool, and city vehicles. Vaping is not named.",
+    "sections": [
+     432
+    ],
+    "cites": [
+     {
+      "n": 432,
+      "name": "§ 16-4",
+      "file": "16-adopted-state-misdemeanors.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation can bring a fine up to $500 and up to six months in jail. Each day a continuing violation lasts is a separate offense.",
+    "sections": [
+     27
+    ],
+    "cites": [
+     {
+      "n": 27,
+      "name": "§ 1-8",
+      "file": "01-code-basics.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not loiter in public places or vacant lots 12:00 p.m. to 5:30 a.m. Accompanied minors are exempt. Parents may not knowingly allow it.",
+    "sections": [
+     440,
+     442
+    ],
+    "cites": [
+     {
+      "n": 440,
+      "name": "§ 16-71",
+      "file": "16-adopted-state-misdemeanors.md"
+     },
+     {
+      "n": 442,
+      "name": "§ 16-73",
+      "file": "16-adopted-state-misdemeanors.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "After a hearing, a municipal judge may declare an animal potentially dangerous or vicious, ordering registration and confinement in a locked pen. Provoked or defending animals are exempt.",
+    "sections": [
+     160,
+     159
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "§ 3-48",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 159,
+      "name": "§ 3-47",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers are listed in the city's license classes (§ 13-53, fee class I). Uninvited door-to-door selling is a misdemeanor nuisance.",
+    "sections": [
+     315,
+     439
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 13-53",
+      "file": "13-business-license-taxes-1.md"
+     },
+     {
+      "n": 439,
+      "name": "§ 16-54",
+      "file": "16-adopted-state-misdemeanors.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The FEMA flood insurance study dated March 21, 2019, and its maps, which set the flood hazard areas: adopted by § 6-42."
+  ],
+  "topics": {
+   "pets-and-animals": 39,
+   "yards-and-weeds": 13,
+   "fences": 5,
+   "noise": 2,
+   "trash-and-burning": 28,
+   "parking-and-vehicles": 41,
+   "traffic": 38,
+   "streets-and-sidewalks": 49,
+   "building-and-permits": 38,
+   "zoning": 247,
+   "housing-and-rentals": 30,
+   "nuisances": 16,
+   "home-business": 13,
+   "business-licenses": 82,
+   "alcohol-and-tobacco": 51,
+   "fire-and-fireworks": 16,
+   "signs": 32,
+   "utilities": 60,
+   "taxes-and-fees": 76,
+   "parks-and-public-property": 5,
+   "public-offenses": 43,
+   "health": 24,
+   "emergencies": 35,
+   "enforcement": 89,
+   "government": 141
+  }
+ }
+}

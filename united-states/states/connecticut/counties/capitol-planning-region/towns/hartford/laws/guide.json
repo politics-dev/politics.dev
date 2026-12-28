@@ -1,0 +1,1008 @@
+{
+ "us-ct-hartford/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1884,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 6)",
+    "name": "Front matter",
+    "about": "Numbering, incorporation, charter, council powers, mayor, treasurer, appointive boards",
+    "part": 1,
+    "parts": 6,
+    "first": 107,
+    "last": 171,
+    "sections": 38
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 6)",
+    "name": "Front matter",
+    "about": "Department heads, police, fire, budget process, park property, teacher tenure, retirement credit",
+    "part": 2,
+    "parts": 6,
+    "first": 172,
+    "last": 220,
+    "sections": 48
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-3.md",
+    "label": "Front matter (part 3 of 6)",
+    "name": "Front matter",
+    "about": "Retirement allowances for current city employees, police and firefighter pension rights",
+    "part": 3,
+    "parts": 6,
+    "first": 221,
+    "last": 221,
+    "sections": 1
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-4.md",
+    "label": "Front matter (part 4 of 6)",
+    "name": "Front matter",
+    "about": "Pension commission and retirement rules",
+    "part": 4,
+    "parts": 6,
+    "first": 222,
+    "last": 222,
+    "sections": 1
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-5.md",
+    "label": "Front matter (part 5 of 6)",
+    "name": "Front matter",
+    "about": "Municipal employees' retirement fund and membership",
+    "part": 5,
+    "parts": 6,
+    "first": 223,
+    "last": 223,
+    "sections": 1
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-6.md",
+    "label": "Front matter (part 6 of 6)",
+    "name": "Front matter",
+    "about": "Disability retirement earnings, Social Security coverage, teacher retirement, flood control",
+    "part": 6,
+    "parts": 6,
+    "first": 224,
+    "last": 259,
+    "sections": 35
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Chapter 1. General provisions",
+    "name": "General provisions",
+    "about": "Code citation, definitions, hearings, catchlines, supplements, severability, repeal effects",
+    "first": 268,
+    "last": 282,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-operations-1.md",
+    "label": "Chapter 2. City government operations (part 1 of 8)",
+    "name": "City government operations",
+    "about": "Council meetings, audit unit, personnel department, records, economic development, marketing",
+    "part": 1,
+    "parts": 8,
+    "first": 377,
+    "last": 477,
+    "sections": 89
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-operations-2.md",
+    "label": "Chapter 2. City government operations (part 2 of 8)",
+    "name": "City government operations",
+    "about": "Board and commission memberships, terms, functions, appropriations, staff",
+    "part": 2,
+    "parts": 8,
+    "first": 478,
+    "last": 551,
+    "sections": 72
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-operations-3.md",
+    "label": "Chapter 2. City government operations (part 3 of 8)",
+    "name": "City government operations",
+    "about": "Commissions, rent fairness, rent payment suspension, hiring rules, criminal record checks",
+    "part": 3,
+    "parts": 8,
+    "first": 552,
+    "last": 629,
+    "sections": 74
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-operations-4.md",
+    "label": "Chapter 2. City government operations (part 4 of 8)",
+    "name": "City government operations",
+    "about": "Employee leave, holidays, suspensions, budget, trust funds, self-insurance reserve",
+    "part": 4,
+    "parts": 8,
+    "first": 630,
+    "last": 685,
+    "sections": 49
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-operations-5.md",
+    "label": "Chapter 2. City government operations (part 5 of 8)",
+    "name": "City government operations",
+    "about": "Purchasing rules, bids, contracts, minority business certification, debarment, bonds",
+    "part": 5,
+    "parts": 8,
+    "first": 686,
+    "last": 761,
+    "sections": 74
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-operations-6.md",
+    "label": "Chapter 2. City government operations (part 6 of 8)",
+    "name": "City government operations",
+    "about": "Contractor hiring, local hiring, worker retention, diversity programs, vendor background checks",
+    "part": 6,
+    "parts": 8,
+    "first": 762,
+    "last": 813,
+    "sections": 44
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-operations-7.md",
+    "label": "Chapter 2. City government operations (part 7 of 8)",
+    "name": "City government operations",
+    "about": "Retirement incentives, layoff benefits, residency, moonlighting, vehicles, settlements",
+    "part": 7,
+    "parts": 8,
+    "first": 814,
+    "last": 836,
+    "sections": 22
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-operations-8.md",
+    "label": "Chapter 2. City government operations (part 8 of 8)",
+    "name": "City government operations",
+    "about": "Ethics code, conflicts of interest, ethics commission, disclosures, privacy, confidentiality",
+    "part": 8,
+    "parts": 8,
+    "first": 837,
+    "last": 872,
+    "sections": 35
+   },
+   {
+    "key": "2A",
+    "file": "02a-employee-retirement-plans-1.md",
+    "label": "Chapter 2A. Employee retirement plans (part 1 of 3)",
+    "name": "Employee retirement plans",
+    "about": "Retirement allowances, pension commission, fund membership, contributions, benefits, transfers",
+    "part": 1,
+    "parts": 3,
+    "first": 878,
+    "last": 897,
+    "sections": 20
+   },
+   {
+    "key": "2A",
+    "file": "02a-employee-retirement-plans-2.md",
+    "label": "Chapter 2A. Employee retirement plans (part 2 of 3)",
+    "name": "Employee retirement plans",
+    "about": "Retirement terms for named employee unions and groups",
+    "part": 2,
+    "parts": 3,
+    "first": 898,
+    "last": 905,
+    "sections": 8
+   },
+   {
+    "key": "2A",
+    "file": "02a-employee-retirement-plans-3.md",
+    "label": "Chapter 2A. Employee retirement plans (part 3 of 3)",
+    "name": "Employee retirement plans",
+    "about": "Union-specific retirement terms, 401(a) plan, contributions, vesting, administration",
+    "part": 3,
+    "parts": 3,
+    "first": 906,
+    "last": 924,
+    "sections": 18
+   },
+   {
+    "key": "3",
+    "file": "03-placing-and-distributing-materials.md",
+    "label": "Chapter 3. Placing and distributing materials",
+    "name": "Placing and distributing materials",
+    "about": "Placing items without authorization, distributing on private premises",
+    "first": 926,
+    "last": 927,
+    "sections": 2
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-and-drinking.md",
+    "label": "Chapter 4. Alcohol sales and drinking",
+    "name": "Alcohol sales and drinking",
+    "about": "Bottle clubs, Sunday liquor sales, alcohol possession and consumption",
+    "first": 930,
+    "last": 932,
+    "sections": 3
+   },
+   {
+    "key": "5",
+    "file": "05-amusements-and-gaming-machines.md",
+    "label": "Chapter 5. Amusements and gaming machines",
+    "name": "Amusements and gaming machines",
+    "about": "Business licenses, carnivals, gambling devices, betting admission tax, inspections, insurance",
+    "first": 938,
+    "last": 977,
+    "sections": 40
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-pets.md",
+    "label": "Chapter 6. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Stray animals, dangerous dogs, poultry, swine, dead animals, dog litter",
+    "first": 979,
+    "last": 1003,
+    "sections": 18
+   },
+   {
+    "key": "7",
+    "file": "07-festival-and-parade-permits.md",
+    "label": "Chapter 7. Festival and parade permits",
+    "name": "Festival and parade permits",
+    "about": "Festival and carnival permits, city services, race conduct, late applications",
+    "first": 1004,
+    "last": 1070,
+    "sections": 59
+   },
+   {
+    "key": "8",
+    "file": "08-auctions-and-jewelry-sales.md",
+    "label": "Chapter 8. Auctions and jewelry sales",
+    "name": "Auctions and jewelry sales",
+    "about": "Auctioneer licenses, jewelry auction fees, sale hours, false claims, mock bids",
+    "first": 1073,
+    "last": 1080,
+    "sections": 8
+   },
+   {
+    "key": "9",
+    "file": "09-blight-demolition-and-encroachments.md",
+    "label": "Chapter 9. Blight, demolition and encroachments",
+    "name": "Blight, demolition and encroachments",
+    "about": "Encroachments, moving buildings, demolition permits, blight, property maintenance, securing openings",
+    "first": 1087,
+    "last": 1133,
+    "sections": 36
+   },
+   {
+    "key": "10",
+    "file": "10-parking-authority-and-valet-parking.md",
+    "label": "Chapter 10. Parking authority and valet parking",
+    "name": "Parking authority and valet parking",
+    "about": "Parking authority board, valet parking rules, resident permits, fines",
+    "first": 1138,
+    "last": 1175,
+    "sections": 36
+   },
+   {
+    "key": "11",
+    "file": "11-going-out-of-business-sales.md",
+    "label": "Chapter 11. Going-out-of-business sales",
+    "name": "Going-out-of-business sales",
+    "about": "Going-out-of-business sales, inventory checks, sale periods, licenses, fees",
+    "first": 1177,
+    "last": 1191,
+    "sections": 15
+   },
+   {
+    "key": "12",
+    "file": "12-elections-and-voting.md",
+    "label": "Chapter 12. Elections and voting",
+    "name": "Elections and voting",
+    "about": "Election warnings, voting districts, polling places, poll hours, canvassers, election officers",
+    "first": 1194,
+    "last": 1205,
+    "sections": 12
+   },
+   {
+    "key": "13",
+    "file": "13-fire-safety-and-fuel-storage-1.md",
+    "label": "Chapter 13. Fire safety and fuel storage (part 1 of 2)",
+    "name": "Fire safety and fuel storage",
+    "about": "Fire alarm systems, key boxes, building inspections, egress, fuel oil tanks, smoking",
+    "part": 1,
+    "parts": 2,
+    "first": 1222,
+    "last": 1329,
+    "sections": 106
+   },
+   {
+    "key": "13",
+    "file": "13-fire-safety-and-fuel-storage-2.md",
+    "label": "Chapter 13. Fire safety and fuel storage (part 2 of 2)",
+    "name": "Fire safety and fuel storage",
+    "about": "Burners, explosives, fireworks, solvents, spray booths, sprinklers, permits",
+    "part": 2,
+    "parts": 2,
+    "first": 1330,
+    "last": 1359,
+    "sections": 30
+   },
+   {
+    "key": "14",
+    "file": "14-food-vendors-and-inspections.md",
+    "label": "Chapter 14. Food vendors and inspections",
+    "name": "Food vendors and inspections",
+    "about": "Food licenses, vending, trans fat, operator training, slaughterhouse inspections",
+    "first": 1364,
+    "last": 1407,
+    "sections": 43
+   },
+   {
+    "key": "15",
+    "file": "15-solid-waste-and-recycling.md",
+    "label": "Chapter 15. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Trash collection, recycling, bulky waste, collector permits, containers, dumping, landfills",
+    "first": 1411,
+    "last": 1447,
+    "sections": 36
+   },
+   {
+    "key": "16",
+    "file": "16-gasoline-pumps-and-meters.md",
+    "label": "Chapter 16. Gasoline pumps and meters",
+    "name": "Gasoline pumps and meters",
+    "about": "Gas pump testing, price signs, pump location, sale of gasoline for illegal purposes",
+    "first": 1450,
+    "last": 1457,
+    "sections": 8
+   },
+   {
+    "key": "17",
+    "file": "17-health-department-rules-1.md",
+    "label": "Chapter 17. Health department rules (part 1 of 2)",
+    "name": "Health department rules",
+    "about": "Health department, public pools, body art, tattoo and ear piercing, smoking rules",
+    "part": 1,
+    "parts": 2,
+    "first": 1469,
+    "last": 1518,
+    "sections": 48
+   },
+   {
+    "key": "17",
+    "file": "17-health-department-rules-2.md",
+    "label": "Chapter 17. Health department rules (part 2 of 2)",
+    "name": "Health department rules",
+    "about": "Penalties, appeals, establishment licenses, inspections, first aid, plastic bag limits",
+    "part": 2,
+    "parts": 2,
+    "first": 1519,
+    "last": 1567,
+    "sections": 49
+   },
+   {
+    "key": "18",
+    "file": "18.md",
+    "label": "Chapter 18",
+    "name": "",
+    "about": "Application fees, inspections, occupant duties, space, cooking, bathrooms, penalties, appeals",
+    "first": 1579,
+    "last": 1637,
+    "sections": 57
+   },
+   {
+    "key": "19",
+    "file": "19.md",
+    "label": "Chapter 19",
+    "name": "",
+    "about": "License and badge rules, working hours, fees, rubbish removal, expiration",
+    "first": 1639,
+    "last": 1645,
+    "sections": 7
+   },
+   {
+    "key": "20",
+    "file": "20.md",
+    "label": "Chapter 20",
+    "name": "",
+    "about": "Licenses, applications, display, suspension, renewal, safety rules, fees",
+    "first": 1649,
+    "last": 1665,
+    "sections": 17
+   },
+   {
+    "key": "21",
+    "file": "21-firearm-dealer-licenses.md",
+    "label": "Chapter 21. Firearm dealer licenses",
+    "name": "Firearm dealer licenses",
+    "about": "Dealer licenses, store security, required records, theft reports, purchase applications",
+    "first": 1672,
+    "last": 1712,
+    "sections": 41
+   },
+   {
+    "key": "22",
+    "file": "22-parking-and-traffic-rules.md",
+    "label": "Chapter 22. Parking and traffic rules",
+    "name": "Parking and traffic rules",
+    "about": "Parking meters, handicapped spaces, impoundment, traffic signs, permits, vendor rules",
+    "first": 1724,
+    "last": 1795,
+    "sections": 68
+   },
+   {
+    "key": "23",
+    "file": "23-noise-rules.md",
+    "label": "Chapter 23. Noise rules",
+    "name": "Noise rules",
+    "about": "Noise levels, measurement, prohibited noise, vehicle noise, inspections, penalties",
+    "first": 1798,
+    "last": 1805,
+    "sections": 8
+   },
+   {
+    "key": "24",
+    "file": "24-nuisance-abatement.md",
+    "label": "Chapter 24. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Health director orders, abatement, hearings, nuisance vehicle removal",
+    "first": 1808,
+    "last": 1817,
+    "sections": 9
+   },
+   {
+    "key": "25",
+    "file": "25-public-order-and-offenses.md",
+    "label": "Chapter 25. Public order and offenses",
+    "name": "Public order and offenses",
+    "about": "Curfew for minors, graffiti, loitering, public indecency, lead pipe sales, alarms",
+    "first": 1820,
+    "last": 1838,
+    "sections": 19
+   },
+   {
+    "key": "26",
+    "file": "26-parks-and-recreation.md",
+    "label": "Chapter 26. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park and facility fees, tree care, park hours, alcohol, dogs, swimming, boating",
+    "first": 1842,
+    "last": 1873,
+    "sections": 32
+   },
+   {
+    "key": "27",
+    "file": "27-street-vendors.md",
+    "label": "Chapter 27. Street vendors",
+    "name": "Street vendors",
+    "about": "Vendor licenses, badges, vehicles, stands, designated zones, inspections, waste containers",
+    "first": 1886,
+    "last": 1965,
+    "sections": 76
+   },
+   {
+    "key": "28",
+    "file": "28-planning-zoning-and-districts-1.md",
+    "label": "Chapter 28. Planning, zoning and districts (part 1 of 2)",
+    "name": "Planning, zoning and districts",
+    "about": "Planning and zoning commission, tree advisory commission, tree protection, historic districts",
+    "part": 1,
+    "parts": 2,
+    "first": 1984,
+    "last": 2052,
+    "sections": 63
+   },
+   {
+    "key": "28",
+    "file": "28-planning-zoning-and-districts-2.md",
+    "label": "Chapter 28. Planning, zoning and districts (part 2 of 2)",
+    "name": "Planning, zoning and districts",
+    "about": "Special services district budget, tax levy, boundaries, members, dissolution",
+    "part": 2,
+    "parts": 2,
+    "first": 2053,
+    "last": 2118,
+    "sections": 66
+   },
+   {
+    "key": "29",
+    "file": "29-police-department.md",
+    "label": "Chapter 29. Police department",
+    "name": "Police department",
+    "about": "Police duties, uniforms, special details, bicycle registration, used bicycle sales reports",
+    "first": 2121,
+    "last": 2158,
+    "sections": 37
+   },
+   {
+    "key": "31",
+    "file": "31-streets-sidewalks-and-newsracks.md",
+    "label": "Chapter 31. Streets, sidewalks and newsracks",
+    "name": "Streets, sidewalks and newsracks",
+    "about": "Street obstructions, excavation, snow and ice, street lighting poles, newsracks, vault security",
+    "first": 2178,
+    "last": 2288,
+    "sections": 105
+   },
+   {
+    "key": "32",
+    "file": "32-property-assessment-and-taxes.md",
+    "label": "Chapter 32. Property assessment and taxes",
+    "name": "Property assessment and taxes",
+    "about": "Property assessments, tax relief for elderly, tax liens, refunds, deferrals, unpaid assessments",
+    "first": 2294,
+    "last": 2338,
+    "sections": 43
+   },
+   {
+    "key": "33",
+    "file": "33-pedal-cab-licenses.md",
+    "label": "Chapter 33. Pedal cab licenses",
+    "name": "Pedal cab licenses",
+    "about": "Pedal cab licenses, registration, driver's license, stands, equipment, penalties",
+    "first": 2344,
+    "last": 2358,
+    "sections": 15
+   },
+   {
+    "key": "34",
+    "file": "34-weights-and-measures.md",
+    "label": "Chapter 34. Weights and measures",
+    "name": "Weights and measures",
+    "about": "Sealer appointment, powers, special constable authority, standards, penalties",
+    "first": 2360,
+    "last": 2365,
+    "sections": 5
+   },
+   {
+    "key": "35",
+    "file": "35-zoning-regulations.md",
+    "label": "Chapter 35. Zoning regulations",
+    "name": "Zoning regulations",
+    "about": "Zoning regulations, land use fees, copy availability",
+    "first": 2368,
+    "last": 2369,
+    "sections": 2
+   },
+   {
+    "key": "36",
+    "file": "36-public-art.md",
+    "label": "Chapter 36. Public art",
+    "name": "Public art",
+    "about": "Public art committee, cultural affairs commission, recommendations, council authority",
+    "first": 2373,
+    "last": 2379,
+    "sections": 7
+   },
+   {
+    "key": "37",
+    "file": "37-ballpark-authority.md",
+    "label": "Chapter 37. Ballpark authority",
+    "name": "Ballpark authority",
+    "about": "Ballpark authority creation, powers, membership, bonds, ballpark property leaseback",
+    "first": 2381,
+    "last": 2394,
+    "sections": 14
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not grow over one foot on any premises, including the planting strip. Untrimmed bushes on land facing paved streets are also barred.",
+    "sections": [
+     1125,
+     1446
+    ],
+    "cites": [
+     {
+      "n": 1125,
+      "name": "§ 9-93B",
+      "file": "09-blight-demolition-and-encroachments.md"
+     },
+     {
+      "n": 1446,
+      "name": "§ 15-61",
+      "file": "15-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog may not leave its owner's property unless on a proper leash or chain; fine $50. Registration shown here covers only dangerous dogs.",
+    "sections": [
+     980,
+     991
+    ],
+    "cites": [
+     {
+      "n": 980,
+      "name": "§ 6-2",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 991,
+      "name": "§ 6-13",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs are defined by behavior, not named breeds: a tendency to attack, or an unprovoked attack. Unregistered ones may be impounded and destroyed.",
+    "sections": [
+     991
+    ],
+    "cites": [
+     {
+      "n": 991,
+      "name": "§ 6-13",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear the sidewalk in front of their property: within six hours after daytime snow ends, or by 9 a.m. after night snow.",
+    "sections": [
+     2244
+    ],
+    "cites": [
+     {
+      "n": 2244,
+      "name": "§ 31-142",
+      "file": "31-streets-sidewalks-and-newsracks.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Buildings with one to six residential units get city refuse and recycling containers; a refuse container costs $35. Public Works sets collection rules and schedules.",
+    "sections": [
+     1421,
+     1417
+    ],
+    "cites": [
+     {
+      "n": 1421,
+      "name": "§ 15-11",
+      "file": "15-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 1417,
+      "name": "§ 15-7",
+      "file": "15-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise past your property line may not exceed zone limits, such as 55 dBA by day and 45 dBA at night in residential areas. Ice cream trucks face sound limits when parked.",
+    "sections": [
+     1800,
+     1958
+    ],
+    "cites": [
+     {
+      "n": 1800,
+      "name": "§ 23-3",
+      "file": "23-noise-rules.md"
+     },
+     {
+      "n": 1958,
+      "name": "§ 27-175",
+      "file": "27-street-vendors.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable or abandoned vehicles may not stay on property unless in an enclosed building. One vehicle being restored is exempt, plus a parts vehicle for up to 30 days.",
+    "sections": [
+     1747
+    ],
+    "cites": [
+     {
+      "n": 1747,
+      "name": "§ 22-47",
+      "file": "22-parking-and-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Demolition needs a permit. Listed historic buildings and new structures in historic districts need commission approval before applying.",
+    "sections": [
+     1098,
+     2072
+    ],
+    "cites": [
+     {
+      "n": 1098,
+      "name": "§ 9-12",
+      "file": "09-blight-demolition-and-encroachments.md"
+     },
+     {
+      "n": 2072,
+      "name": "§ 28-219",
+      "file": "28-planning-zoning-and-districts-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "No building, such as a shed or garage, may sit between a lawfully set building line and the street, or on public property or streets.",
+    "sections": [
+     1088,
+     1087
+    ],
+    "cites": [
+     {
+      "n": 1088,
+      "name": "§ 9-2",
+      "file": "09-blight-demolition-and-encroachments.md"
+     },
+     {
+      "n": 1087,
+      "name": "§ 9-1",
+      "file": "09-blight-demolition-and-encroachments.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A public pool needs a Director of Health permit, costing $100, applied for at least ten days before opening. This covers public pools only.",
+    "sections": [
+     1474
+    ],
+    "cites": [
+     {
+      "n": 1474,
+      "name": "§ 17-6",
+      "file": "17-health-department-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Anyone under 18 may not loiter on streets or in public places after 9 p.m. unless with a parent, guardian or adult caregiver.",
+    "sections": [
+     1823
+    ],
+    "cites": [
+     {
+      "n": 1823,
+      "name": "§ 25-4",
+      "file": "25-public-order-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in every enclosed workplace area and in theaters or amusement places seating 100 or more while occupied.",
+    "sections": [
+     943,
+     1498
+    ],
+    "cites": [
+     {
+      "n": 943,
+      "name": "§ 5-6",
+      "file": "05-amusements-and-gaming-machines.md"
+     },
+     {
+      "n": 1498,
+      "name": "§ 17-74",
+      "file": "17-health-department-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging or having fireworks in any park is unlawful, except municipal displays. Selling or storing consumer fireworks needs a yearly Fire Marshal permit, $250.",
+    "sections": [
+     1865,
+     1348
+    ],
+    "cites": [
+     {
+      "n": 1865,
+      "name": "§ 26-39",
+      "file": "26-parks-and-recreation.md"
+     },
+     {
+      "n": 1348,
+      "name": "§ 13-244",
+      "file": "13-fire-safety-and-fuel-storage-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No vehicle may park on a sidewalk or in the strip between the street and the road. Parking over 12 inches from the curb is a $30 fine.",
+    "sections": [
+     1733,
+     1735
+    ],
+    "cites": [
+     {
+      "n": 1733,
+      "name": "§ 22-24",
+      "file": "22-parking-and-traffic-rules.md"
+     },
+     {
+      "n": 1735,
+      "name": "§ 22-26",
+      "file": "22-parking-and-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "A golf cart is a motor vehicle on a highway, except when crossing from one part of a golf course to another. ATVs and dirt bikes are defined as unsuited to public roads.",
+    "sections": [
+     2265,
+     1775
+    ],
+    "cites": [
+     {
+      "n": 2265,
+      "name": "§ 31-261",
+      "file": "31-streets-sidewalks-and-newsracks.md"
+     },
+     {
+      "n": 1775,
+      "name": "§ 22-119",
+      "file": "22-parking-and-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners of vacant or abandoned buildings may be ordered to secure doors and windows, with plywood painted to match. If they fail, the city may do it and bill them.",
+    "sections": [
+     1130
+    ],
+    "cites": [
+     {
+      "n": 1130,
+      "name": "§ 9-98",
+      "file": "09-blight-demolition-and-encroachments.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Itinerant vendors selling goods in the city need a business license from the development services director, approved by police, unless state law exempts them.",
+    "sections": [
+     1889
+    ],
+    "cites": [
+     {
+      "n": 1889,
+      "name": "§ 27-28",
+      "file": "27-street-vendors.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard, tag and similar sales held at a home are excluded from the retail-facility definition in the checkout bag rules.",
+    "sections": [
+     1563
+    ],
+    "cites": [
+     {
+      "n": 1563,
+      "name": "§ 17-205",
+      "file": "17-health-department-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A code violation with no set penalty can draw a fine up to $90, up to 30 days in jail, or both. Each day it continues is a separate offense.",
+    "sections": [
+     271
+    ],
+    "cites": [
+     {
+      "n": 271,
+      "name": "§ 1-4",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping poultry or pigeons is unlawful where the health director finds it harms public health or offends the neighborhood. This section sets no flock size or permit.",
+    "sections": [
+     982
+    ],
+    "cites": [
+     {
+      "n": 982,
+      "name": "§ 6-4",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Hartford Zoning Regulations, including the fence rules in section 6.13 (§ 9-4).",
+   "State Building Code, which permit work must meet (§ 9-12).",
+   "Connecticut Fire Prevention Code, which the city applies to fireworks sales (§ 13-244)."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 25,
+   "fences": 2,
+   "noise": 12,
+   "trash-and-burning": 45,
+   "parking-and-vehicles": 74,
+   "traffic": 66,
+   "streets-and-sidewalks": 139,
+   "building-and-permits": 57,
+   "zoning": 39,
+   "housing-and-rentals": 93,
+   "nuisances": 33,
+   "business-licenses": 367,
+   "alcohol-and-tobacco": 39,
+   "fire-and-fireworks": 139,
+   "signs": 8,
+   "utilities": 28,
+   "taxes-and-fees": 136,
+   "parks-and-public-property": 134,
+   "public-offenses": 95,
+   "health": 135,
+   "emergencies": 34,
+   "enforcement": 170,
+   "government": 855
+  }
+ }
+}

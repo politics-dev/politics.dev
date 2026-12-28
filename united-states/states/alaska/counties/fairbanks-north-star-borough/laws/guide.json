@@ -1,0 +1,629 @@
+{
+ "us-ak-fairbanks-north-star-borough/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1281,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-definitions-and-general-rules.md",
+    "label": "Title 1. Code definitions and general rules",
+    "name": "Code definitions and general rules",
+    "about": "Code citation, borough powers, borough incorporation, disclosure policy, penalties, training requirements",
+    "first": 3,
+    "last": 47,
+    "sections": 39
+   },
+   {
+    "key": "2",
+    "file": "02-borough-administration-and-staff-1.md",
+    "label": "Title 2. Borough administration and staff (part 1 of 2)",
+    "name": "Borough administration and staff",
+    "about": "Mayor's powers, emergency operations, disaster response, risk management, internet filters, park memorials",
+    "part": 1,
+    "parts": 2,
+    "first": 50,
+    "last": 109,
+    "sections": 52
+   },
+   {
+    "key": "2",
+    "file": "02-borough-administration-and-staff-2.md",
+    "label": "Title 2. Borough administration and staff (part 2 of 2)",
+    "name": "Borough administration and staff",
+    "about": "Employee pay, hours, leave, conduct, discipline, training and benefits",
+    "part": 2,
+    "parts": 2,
+    "first": 110,
+    "last": 152,
+    "sections": 43
+   },
+   {
+    "key": "3",
+    "file": "03-assembly-rules-and-procedures.md",
+    "label": "Title 3. Assembly rules and procedures",
+    "name": "Assembly rules and procedures",
+    "about": "Assembly composition, ordinance procedure, emergency ordinances, resolutions, voting, public testimony, teleconferencing, committees",
+    "first": 155,
+    "last": 195,
+    "sections": 36
+   },
+   {
+    "key": "4",
+    "file": "04-boards-and-commissions-1.md",
+    "label": "Title 4. Boards and commissions (part 1 of 2)",
+    "name": "Boards and commissions",
+    "about": "Board appointments, compensation, officers, conflicts, terms, vacancies, meetings, responsibilities",
+    "part": 1,
+    "parts": 2,
+    "first": 199,
+    "last": 272,
+    "sections": 66
+   },
+   {
+    "key": "4",
+    "file": "04-boards-and-commissions-2.md",
+    "label": "Title 4. Boards and commissions (part 2 of 2)",
+    "name": "Boards and commissions",
+    "about": "Investment advisory commission, commission powers, member fees, meeting rules, compensation review",
+    "part": 2,
+    "parts": 2,
+    "first": 274,
+    "last": 328,
+    "sections": 44
+   },
+   {
+    "key": "5",
+    "file": "05-borough-elections.md",
+    "label": "Title 5. Borough elections",
+    "name": "Borough elections",
+    "about": "Election administration, votes required, voter qualifications, ballots, early voting, recounts, certification",
+    "first": 331,
+    "last": 421,
+    "sections": 79
+   },
+   {
+    "key": "6",
+    "file": "06-ethics-and-conflicts-of-interest.md",
+    "label": "Title 6. Ethics and conflicts of interest",
+    "name": "Ethics and conflicts of interest",
+    "about": "Ethics complaints, hearings, gifts and disclosures, penalties, ethics code for boards",
+    "first": 426,
+    "last": 480,
+    "sections": 45
+   },
+   {
+    "key": "7",
+    "file": "07-borough-budget-and-investments.md",
+    "label": "Title 7. Borough budget and investments",
+    "name": "Borough budget and investments",
+    "about": "Appropriations, service area funds, budget transfers, annual audit, investments, collateral, emergency powers",
+    "first": 484,
+    "last": 543,
+    "sections": 56
+   },
+   {
+    "key": "8",
+    "file": "08-property-and-room-taxes-1.md",
+    "label": "Title 8. Property and room taxes (part 1 of 3)",
+    "name": "Property and room taxes",
+    "about": "Taxable property, tax roll, exemptions, assessment roll, tax rates, tax credits",
+    "part": 1,
+    "parts": 3,
+    "first": 549,
+    "last": 597,
+    "sections": 47
+   },
+   {
+    "key": "8",
+    "file": "08-property-and-room-taxes-2.md",
+    "label": "Title 8. Property and room taxes (part 2 of 3)",
+    "name": "Property and room taxes",
+    "about": "Delinquent taxes, penalties, foreclosure, tax sales, exemptions, appeals",
+    "part": 2,
+    "parts": 3,
+    "first": 600,
+    "last": 677,
+    "sections": 67
+   },
+   {
+    "key": "8",
+    "file": "08-property-and-room-taxes-3.md",
+    "label": "Title 8. Property and room taxes (part 3 of 3)",
+    "name": "Property and room taxes",
+    "about": "Room tax registration, reporting, exemptions, refunds, liens, monthly reports",
+    "part": 3,
+    "parts": 3,
+    "first": 679,
+    "last": 739,
+    "sections": 56
+   },
+   {
+    "key": "9",
+    "file": "09-alcohol-marijuana-and-parks.md",
+    "label": "Title 9. Alcohol, marijuana and parks",
+    "name": "Alcohol, marijuana and parks",
+    "about": "Alcohol licenses and hours, marijuana businesses, park smoking and drinking, library property",
+    "first": 742,
+    "last": 769,
+    "sections": 22
+   },
+   {
+    "key": "10",
+    "file": "10-abandoned-vehicles-and-registration.md",
+    "label": "Title 10. Abandoned vehicles and registration",
+    "name": "Abandoned vehicles and registration",
+    "about": "Abandoned vehicle removal, impoundment, sale, motor vehicle and trailer registration",
+    "first": 774,
+    "last": 785,
+    "sections": 11
+   },
+   {
+    "key": "11",
+    "file": "11-natural-gas-utility.md",
+    "label": "Title 11. Natural gas utility",
+    "name": "Natural gas utility",
+    "about": "Interior Alaska Natural Gas Utility, its purpose, management, and laws that apply",
+    "first": 788,
+    "last": 790,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-encroachments-and-road-permits.md",
+    "label": "Title 12. Encroachments and road permits",
+    "name": "Encroachments and road permits",
+    "about": "Encroachment removal, road reconstruction, traffic safety permits, security deposits, waivers",
+    "first": 794,
+    "last": 819,
+    "sections": 23
+   },
+   {
+    "key": "13",
+    "file": "13-discharge-and-spill-rules.md",
+    "label": "Title 13. Discharge and spill rules",
+    "name": "Discharge and spill rules",
+    "about": "Prohibited discharges, spill notices, discharge permits, inspections, plan submittals, maintenance",
+    "first": 822,
+    "last": 842,
+    "sections": 17
+   },
+   {
+    "key": "14",
+    "file": "14-service-areas-1.md",
+    "label": "Title 14. Service areas (part 1 of 2)",
+    "name": "Service areas",
+    "about": "Service area ordinances, boundaries, and creation of road service areas",
+    "part": 1,
+    "parts": 2,
+    "first": 850,
+    "last": 991,
+    "sections": 134
+   },
+   {
+    "key": "14",
+    "file": "14-service-areas-2.md",
+    "label": "Title 14. Service areas (part 2 of 2)",
+    "name": "Service areas",
+    "about": "Fire service areas, volunteer fire districts, and street light service area",
+    "part": 2,
+    "parts": 2,
+    "first": 993,
+    "last": 1000,
+    "sections": 7
+   },
+   {
+    "key": "15",
+    "file": "15-floodplain-development.md",
+    "label": "Title 15. Floodplain development",
+    "name": "Floodplain development",
+    "about": "Flood hazard areas, permits, base flood elevations, manufactured homes, floodways, variances, enforcement",
+    "first": 1003,
+    "last": 1022,
+    "sections": 20
+   },
+   {
+    "key": "16",
+    "file": "16-purchasing-and-contracts.md",
+    "label": "Title 16. Purchasing and contracts",
+    "name": "Purchasing and contracts",
+    "about": "Competitive bids, small purchases, bid security, local bidder preference, debarment",
+    "first": 1025,
+    "last": 1096,
+    "sections": 61
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions-plats-and-roads-1.md",
+    "label": "Title 17. Subdivisions, plats and roads (part 1 of 2)",
+    "name": "Subdivisions, plats and roads",
+    "about": "Plat applications, quick plats, vacations, street naming, monuments, final plats",
+    "part": 1,
+    "parts": 2,
+    "first": 1106,
+    "last": 1168,
+    "sections": 49
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions-plats-and-roads-2.md",
+    "label": "Title 17. Subdivisions, plats and roads (part 2 of 2)",
+    "name": "Subdivisions, plats and roads",
+    "about": "Lot configuration, legal access, easements, road design and construction, drainage, monuments",
+    "part": 2,
+    "parts": 2,
+    "first": 1169,
+    "last": 1200,
+    "sections": 26
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-1.md",
+    "label": "Title 18. Zoning and land use (part 1 of 3)",
+    "name": "Zoning and land use",
+    "about": "Comprehensive plan, zoning map, district use rules, conditional uses, standards",
+    "part": 1,
+    "parts": 3,
+    "first": 1204,
+    "last": 1261,
+    "sections": 44
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-2.md",
+    "label": "Title 18. Zoning and land use (part 2 of 3)",
+    "name": "Zoning and land use",
+    "about": "Zoning overlays, yards, parking and loading, home occupations, lighting",
+    "part": 2,
+    "parts": 3,
+    "first": 1263,
+    "last": 1332,
+    "sections": 57
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-3.md",
+    "label": "Title 18. Zoning and land use (part 3 of 3)",
+    "name": "Zoning and land use",
+    "about": "Tower, adult business and cannabis standards, rezoning, variances, historic districts, enforcement",
+    "part": 3,
+    "parts": 3,
+    "first": 1333,
+    "last": 1382,
+    "sections": 43
+   },
+   {
+    "key": "19",
+    "file": "19-mobile-homes-and-parks.md",
+    "label": "Title 19. Mobile homes and parks",
+    "name": "Mobile homes and parks",
+    "about": "Mobile home registration, decals, park permits, spacing, water and sewer, garbage, campers",
+    "first": 1386,
+    "last": 1416,
+    "sections": 27
+   },
+   {
+    "key": "20",
+    "file": "20-borough-land-sales-and-leases.md",
+    "label": "Title 20. Borough land sales and leases",
+    "name": "Borough land sales and leases",
+    "about": "Land acquisition, leases, easements, temporary use, mining use, auction and lottery sales",
+    "first": 1419,
+    "last": 1459,
+    "sections": 35
+   },
+   {
+    "key": "21",
+    "file": "21-air-quality-and-solid-waste.md",
+    "label": "Title 21. Air quality and solid waste",
+    "name": "Air quality and solid waste",
+    "about": "Air quality, recycling, solid waste fees, appliance programs, 911 addressing",
+    "first": 1463,
+    "last": 1515,
+    "sections": 44
+   },
+   {
+    "key": "22",
+    "file": "22-animal-control.md",
+    "label": "Title 22. Animal control",
+    "name": "Animal control",
+    "about": "Animal impoundment, adoptions, fees, dangerous animals, rabies, animal waste, cruelty",
+    "first": 1518,
+    "last": 1555,
+    "sections": 28
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Rural residential lots under 80,000 sq. ft. may keep up to 20 chickens or ducks (beehives not counted). Lots of 80,000 sq. ft. or more may keep domestic livestock with no number limit.",
+    "sections": [
+     1346,
+     1204
+    ],
+    "cites": [
+     {
+      "n": 1346,
+      "name": "Urban Livestock Limitations in Rural…",
+      "file": "18-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 1204,
+      "name": "§ 18.04.010",
+      "file": "18-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts from SF-20 through MFO, fences and walls may not exceed 8 feet. On corner lots, none may stand between two and one-half feet and 8 feet high in the 30-foot sight triangle.",
+    "sections": [
+     1325,
+     1326
+    ],
+    "cites": [
+     {
+      "n": 1325,
+      "name": "§ 18.96.090",
+      "file": "18-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 1326,
+      "name": "§ 18.96.100",
+      "file": "18-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "An animal must be under restraint, not running at large. Failure to restrain carries a $200 fine.",
+    "sections": [
+     1518,
+     47
+    ],
+    "cites": [
+     {
+      "n": 1518,
+      "name": "§ 22.04.010",
+      "file": "22-animal-control.md"
+     },
+     {
+      "n": 47,
+      "name": "§ 1.20.070",
+      "file": "01-code-definitions-and-general-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous animal bit or tried to bite a person, or killed or seriously hurt a domestic animal while unrestrained. Teasing or self-defense may exempt it.",
+    "sections": [
+     1534
+    ],
+    "cites": [
+     {
+      "n": 1534,
+      "name": "§ 22.20.010",
+      "file": "22-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "This zoning permit is needed before excavation, construction, relocation or installation for a new use. Clearing, grading, utility lines and small wireless sites are exempt.",
+    "sections": [
+     1357
+    ],
+    "cites": [
+     {
+      "n": 1357,
+      "name": "§ 18.104.080",
+      "file": "18-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners must haul solid waste to an approved facility in covered, leakproof containers without spills. Uncovered or unsecured loads at Borough sites violate this.",
+    "sections": [
+     1500
+    ],
+    "cites": [
+     {
+      "n": 1500,
+      "name": "§ 21.20.100",
+      "file": "21-air-quality-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Under 10.04.010, a vehicle is junk if it is unregistered, inoperable, or not repaired because fixing it costs more than it is worth.",
+    "sections": [
+     774,
+     1499
+    ],
+    "cites": [
+     {
+      "n": 774,
+      "name": "§ 10.04.010",
+      "file": "10-abandoned-vehicles-and-registration.md"
+     },
+     {
+      "n": 1499,
+      "name": "§ 21.20.090",
+      "file": "21-air-quality-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses must stay indoors, use at most 50% of the home's floor area, show one sign only, and have no outside storage or nuisances. Four or more customer vehicles at once makes it commercial.",
+    "sections": [
+     1323
+    ],
+    "cites": [
+     {
+      "n": 1323,
+      "name": "§ 18.96.080",
+      "file": "18-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Operators renting rooms must hold a current business license, then a Borough certificate of registration for tax collection.",
+    "sections": [
+     683
+    ],
+    "cites": [
+     {
+      "n": 683,
+      "name": "§ 8.48.050",
+      "file": "08-property-and-room-taxes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places during curfew: 11 p.m.-5 a.m. Sun-Thu; 1-5 a.m. Fri-Sat Sept-May, and 1-5 a.m. daily June-Aug. Parents and establishments can also be liable.",
+    "sections": [
+     767,
+     768,
+     769
+    ],
+    "cites": [
+     {
+      "n": 767,
+      "name": "§ 9.20.010",
+      "file": "09-alcohol-marijuana-and-parks.md"
+     },
+     {
+      "n": 768,
+      "name": "§ 9.20.020",
+      "file": "09-alcohol-marijuana-and-parks.md"
+     },
+     {
+      "n": 769,
+      "name": "§ 9.20.030",
+      "file": "09-alcohol-marijuana-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, including vaping, is banned in Borough parks or park areas posted as smoking prohibited by law, with a $50 fine.",
+    "sections": [
+     745
+    ],
+    "cites": [
+     {
+      "n": 745,
+      "name": "§ 9.04.040",
+      "file": "09-alcohol-marijuana-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Displays with dangerous fireworks, or over 250 gross pounds of salable ones, need a Borough permit, applied for five business days ahead.",
+    "sections": [
+     1488,
+     1485
+    ],
+    "cites": [
+     {
+      "n": 1488,
+      "name": "§ 21.16.040",
+      "file": "21-air-quality-and-solid-waste.md"
+     },
+     {
+      "n": 1485,
+      "name": "§ 21.16.010",
+      "file": "21-air-quality-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Certain violations are fined under the schedule in 1.20.070, e.g. $200 for an unrestrained animal. A violation is fine-only, with no jury trial.",
+    "sections": [
+     3,
+     47
+    ],
+    "cites": [
+     {
+      "n": 3,
+      "name": "§ 1.04.010",
+      "file": "01-code-definitions-and-general-rules.md"
+     },
+     {
+      "n": 47,
+      "name": "§ 1.20.070",
+      "file": "01-code-definitions-and-general-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "noise",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The 2021 International Building Code, the building rules that the zoning permit section refers to (§ 18.104.080)."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 2,
+   "fences": 2,
+   "noise": 5,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 20,
+   "traffic": 7,
+   "streets-and-sidewalks": 183,
+   "building-and-permits": 21,
+   "zoning": 238,
+   "housing-and-rentals": 45,
+   "nuisances": 5,
+   "home-business": 5,
+   "business-licenses": 23,
+   "alcohol-and-tobacco": 62,
+   "fire-and-fireworks": 14,
+   "signs": 3,
+   "utilities": 50,
+   "taxes-and-fees": 199,
+   "parks-and-public-property": 35,
+   "public-offenses": 19,
+   "health": 39,
+   "emergencies": 47,
+   "enforcement": 92,
+   "government": 666
+  }
+ }
+}

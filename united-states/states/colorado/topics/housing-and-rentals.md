@@ -1,0 +1,107 @@
+# Housing and rentals across Colorado
+
+[United States](../../../README.md) › [Colorado](../README.md) › **Housing and rentals**
+
+55 places in this repo have sections about rental homes, landlords, mobile homes, fair housing. Compare how each one handles it, or find an idea worth adapting. Topics and answers are an AI-written guide, not the law, and a place that isn't listed can still have a rule.
+
+## Can I rent out my home short term?
+
+| Place | Answer | Law |
+| --- | --- | --- |
+| Akron Town, CO | In A residence areas, a single-family home may host up to two roomers, boarders or tourists for pay. | [§ 11-5B-1](../counties/washington-county/towns/akron-town/laws/city-code-locus/11-zoning.md#316) |
+| Alamosa, CO | Stays under 30 days need a city license for each unit. Single-family homes and duplexes may be rented whole. Multifamily buildings over four units are barred. A 5 percent cap applies. | [§ 21-2-405](../counties/alamosa-county/towns/alamosa/laws/city-code-locus/21-zoning-and-land-use-1.md#1232) |
+| Arvada, CO | A short-term rental needs a city license and is limited to one per lot and 240 guest-occupied days in any 365. Weddings and large commercial events are barred. | [E. Licensing Requirements](../counties/jefferson-county/towns/arvada/laws/city-code-locus/b03-permitted-land-uses.md#2881) |
+| Aspen, CO | A city permit, issued to one owner and shown in all ads, is required. Owner-occupied rentals are capped at 120 nights a year; other permit types have no night cap. | [§ 26.530.030](../counties/pitkin-county/towns/aspen/laws/city-code-locus/d26-land-use-code-9.md#2004), [(b) Annual rental night limits](../counties/pitkin-county/towns/aspen/laws/city-code-locus/d26-land-use-code-9.md#2008) |
+| Aurora, CO | To advertise, you need a city business and lodger's license and must use the home as your primary residence. Whole-home rentals are capped at 180 days in any 365. | [§ 26-219](../counties/arapahoe-county/towns/aurora/laws/city-code-locus/26-business-licenses-and-registration.md#777) |
+| Black Hawk, CO | Short-term rentals are prohibited. Only properties with a valid short-term-rental license on February 14, 2024 may continue as legal nonconforming uses. | [§ 6-703](../counties/gilpin-county/towns/black-hawk/laws/city-code-locus/06-business-and-liquor-licenses-4.md#972) |
+| Broomfield, CO | Short-term rentals need a city license, and its number goes in ads. Only your principal residence may be rented short term, by a person or trust on the deed. | [§ 5-39-020](../towns/broomfield/laws/city-code-locus/05-franchises-and-business-licenses-3.md#790), [§ 5-39-050](../towns/broomfield/laws/city-code-locus/05-franchises-and-business-licenses-4.md#794) |
+| Buena Vista Town, CO | Short-term rentals need a Town license, paid taxes, a snow removal plan, and occupancy capped at 30 days. Applicants need at least 50% ownership shown on a deed. | [I. Short-Term Rentals](../counties/chaffee-county/towns/buena-vista-town/laws/city-code-locus/15-zoning-and-development-code-2.md#1112), [§ 6-124](../counties/chaffee-county/towns/buena-vista-town/laws/city-code-locus/06-business-licenses-2.md#460) |
+| Crested Butte Town, CO | Vacation rentals need a valid license. Unlimited licenses work only in listed residential and some business zones. Primary-occupant licenses work in any zone. | [§ 16-14-90](../counties/gunnison-county/towns/crested-butte-town/laws/city-code-locus/16-zoning-and-land-use-4.md#1510) |
+| Denver, CO | Short-term rentals need a yearly license: $50 to apply, $100 a year. Applicants must prove the home is their primary residence with two documents and hold a lodger's tax account. | [§ 32-110](../towns/denver/laws/city-code-locus/32-business-licenses.md#2879), [§ 33-48](../towns/denver/laws/city-code-locus/33.md#2914) |
+| Dolores Town, CO | You need a valid short-term rental permit issued to you as owner; it cannot be transferred. Permits are capped for some rental types. Quiet hours run 10 p.m. to 7 a.m. | [§ 3](../counties/montezuma-county/towns/dolores-town/laws/city-code-locus/b04-zoning-use-rules.md#570) |
+| Dove Creek Town, CO | Short-term room rentals, such as bed and breakfasts, do not qualify as a home occupation under § 26-535. The sections shown do not address renting out a whole home. | [§ 26-535](../counties/dolores-county/towns/dove-creek-town/laws/city-code-locus/26-floodplain-and-land-use-2.md#572), [§ 26-526](../counties/dolores-county/towns/dove-creek-town/laws/city-code-locus/26-floodplain-and-land-use-2.md#560) |
+| Durango, CO | Vacation rentals, hotels, motels and bed and breakfasts must keep a guest register for one year and hold a lodgers tax license. Boardinghouses are exempt. | [§ 13-47](../counties/la-plata-county/towns/durango/laws/city-code-locus/13-business-licenses-1.md#641) |
+| Fairplay Town, CO | Yes, with a Town short-term rental license from the Clerk, held by a person, a trust with a person as beneficiary, or a registered entity. Rentals under 30 consecutive days count. | [§ 10-11-30](../counties/park-county/towns/fairplay-town/laws/city-code-locus/10-general-offenses-2.md#611), [§ 6-5-10](../counties/park-county/towns/fairplay-town/laws/city-code-locus/06-business-licenses.md#322) |
+| Fort Collins, CO | Short-term rentals in banned zones can get a license only if rented before March 31, 2017 and applied for by October 31, 2017. Those licenses expire when ownership changes. | [§ 15-646](../counties/larimer-county/towns/fort-collins/laws/city-code-locus/15-business-licenses-3.md#1768) |
+| Fountain, CO | Short-term rentals need a non-transferable permit. Each dwelling may have one rental unit, up to four per property; condo owners get two. Owners must carry $500,000 liability insurance. | [§ 17.29.020](../counties/el-paso-county/towns/fountain/laws/city-code-locus/b17-zoning-4.md#1831), [§ 17.29.040](../counties/el-paso-county/towns/fountain/laws/city-code-locus/b17-zoning-4.md#1833) |
+| Fraser Town, CO | Each short-term rental needs a yearly Town registration: a $150 application fee per unit plus a per-bedroom permit fee. A local contact must respond within 1.5 hours. Permits cannot be transferred. | [Business License & Regulations - Short-Term…](../counties/grand-county/towns/fraser-town/laws/city-code-locus/06-business-licenses.md#258), [§ 6-8-30](../counties/grand-county/towns/fraser-town/laws/city-code-locus/06-business-licenses.md#257) |
+| Frisco Town, CO | A Town license is required. Overnight occupancy is capped at two per bedroom plus four, adjustable by the Town Manager after inspection. Vehicles must park on site. | [§ 110-39](../counties/summit-county/towns/frisco-town/laws/city-code-locus/110-business-licenses-1.md#542), [§ 110-40](../counties/summit-county/towns/frisco-town/laws/city-code-locus/110-business-licenses-1.md#543) |
+| Glenwood Springs, CO | Short-term rentals must be owner-occupied or run by a resident manager, with stays of 30 days or less. Caps apply: 5% of units outside the General Improvement District, 15% inside it. | [c. Operation](../counties/garfield-county/towns/glenwood-springs/laws/city-code-locus/j070-zoning-and-land-use-1.md#850), [d. Use and Occupancy Restrictions](../counties/garfield-county/towns/glenwood-springs/laws/city-code-locus/j070-zoning-and-land-use-2.md#851) |
+| Holyoke, CO | Short stays by visitors fall under the city lodging tax, which the rental provider must collect. Bed and breakfasts need an owner on site and four or fewer guestrooms. | [§ 17.24.040](../counties/phillips-county/towns/holyoke/laws/city-code-locus/b17-zoning.md#681), [Zoning](../counties/phillips-county/towns/holyoke/laws/city-code-locus/b17-zoning.md#661) |
+| Idaho Springs, CO | Short term rentals need a City license, and at most 15 can be licensed at once. The rental must be in the applicant's primary residence. | [§ 21-33](../counties/clear-creek-county/towns/idaho-springs/laws/city-code-locus/21-land-use-and-zoning-1.md#925) |
+| La Jara Town, CO | A short-term rental needs a town license, applied for at least 30 days before advertising. The application includes a parking plan, a trash plan and a responsible agent. | [§ 116.03](../counties/conejos-county/towns/la-jara-town/laws/city-code-locus/116.md#323), [§ 116.04](../counties/conejos-county/towns/la-jara-town/laws/city-code-locus/116.md#324) |
+| Lake City Town, CO | Renting a unit for under 30 consecutive days needs a permit issued to the owner, who needs $500,000 liability insurance and a fire inspection. Hotels, motels, lodges are exempt. | [(a) Permit requirement](../counties/hinsdale-county/towns/lake-city-town/laws/city-code-locus/23-zoning.md#560), [Zoning](../counties/hinsdale-county/towns/lake-city-town/laws/city-code-locus/23-zoning.md#561), [Zoning](../counties/hinsdale-county/towns/lake-city-town/laws/city-code-locus/23-zoning.md#562) |
+| Leadville, CO | Only with a city license. Leasing or advertising a short-term rental without one is unlawful. Accessory dwelling units may be rented for under 30 days with a license, which runs May 1 to April 30. | [§ 5.12.040](../counties/lake-county/towns/leadville/laws/city-code-locus/05-liquor-licenses-1.md#269), [§ 17.60.040](../counties/lake-county/towns/leadville/laws/city-code-locus/d17-zoning-3.md#969), [§ 5.12.080](../counties/lake-county/towns/leadville/laws/city-code-locus/05-liquor-licenses-1.md#273) |
+| Longmont, CO | A short-term rental needs a city license first. In R-RU and R-SF zones, generally one per block segment; more need conditional use approval. | [D. Short-term rentals](../counties/boulder-county/towns/longmont/laws/city-code-locus/c15-zoning-and-land-use-2.md#2210) |
+| Monte Vista, CO | Renting a room to one unrelated person is an accessory use, and unrelated roomers in a dwelling may not exceed three. This covers rooms, not renting out a whole home. | [§ 12-17-10](../counties/rio-grande-county/towns/monte-vista/laws/city-code-locus/12-zoning-3.md#1220) |
+| Montrose, CO | Rentals of fewer than 30 consecutive days are short-term rentals. Accessory dwelling units can't get a short-term license after January 1, 2025, but existing licenses renew. | [S](../counties/montrose-county/towns/montrose/laws/city-code-locus/11-zoning-permits-and-franchises-5.md#907), [§ 11-11-5](../counties/montrose-county/towns/montrose/laws/city-code-locus/11-zoning-permits-and-franchises-3.md#863) |
+| Ouray, CO | Renting a home or unit for less than 30 days pays a 15% excise tax on the nightly base price. Half goes to water and wastewater plant debt, half to housing programs. | [C. Short-Term Rental Excise Tax Levied](../counties/ouray-county/towns/ouray/laws/city-code-locus/03-taxes-and-business-licenses.md#46) |
+| Pagosa Springs Town, CO | Vacation rentals need an online Town license from the owner, with a local agent within 60 vehicle minutes. A 2022 housing fee on them is marked unenforceable. | [§ 6.7.5](../counties/archuleta-county/towns/pagosa-springs-town/laws/city-code-locus/b06-business-and-marijuana-licenses-2.md#428), [§ 9.20](../counties/archuleta-county/towns/pagosa-springs-town/laws/city-code-locus/09-budget-and-finance.md#123) |
+| Pueblo, CO | Only bed-and-breakfast homes are covered: owner-occupied, up to three guest bedrooms, breakfast for guests, stays of 30 days at most, and a guest register kept. | [(20) Bed and breakfast](../counties/pueblo-county/towns/pueblo/laws/city-code-locus/b17-zoning-and-land-use-1.md#2573), [§ 17-4-10](../counties/pueblo-county/towns/pueblo/laws/city-code-locus/b17-zoning-and-land-use-2.md#2603) |
+| Saguache Town, CO | Short-term rentals need a Town license: two per person at most, eight Town-wide, permanent structures only, not transferable. Fees: $100 application, $25 yearly. | [Land Use Regulations - Short-Term Rentals](../counties/saguache-county/towns/saguache-town/laws/city-code-locus/15-land-use-and-short-term-rentals.md#780), [§ 15-3-30](../counties/saguache-county/towns/saguache-town/laws/city-code-locus/15-land-use-and-short-term-rentals.md#781) |
+| Silver Cliff Town, CO | Short-term rentals need off-street parking for at most two vehicles, plus smoke detectors and extinguishers on each level. Full-time rentals must be 150 feet from other licensed rentals. | [§ 6-7-50](../counties/custer-county/towns/silver-cliff-town/laws/city-code-locus/06-business-licenses.md#236), [§ 6-7-70](../counties/custer-county/towns/silver-cliff-town/laws/city-code-locus/06-business-licenses.md#238) |
+| Silverton Town, CO | Vacation rentals need a Vacation Rental Permit, business license and sales tax license before opening; one permit per owner. C-1 and P zones prohibit them. | [b. Planning and Zoning](../counties/san-juan-county/towns/silverton-town/laws/city-code-locus/15-land-use-code-1.md#893), [(o) Vacation Rental Permit](../counties/san-juan-county/towns/silverton-town/laws/city-code-locus/15-land-use-code-4.md#1032) |
+| Steamboat Springs, CO | Yes, with a city license. Unrestricted licenses are uncapped, but restricted ones face subzone caps. Licenses expire yearly, and a local responsible party must answer complaints within one hour. | [§ 12-574](../counties/routt-county/towns/steamboat-springs/laws/city-code-locus/12-business-licenses-2.md#875), [§ 12-576](../counties/routt-county/towns/steamboat-springs/laws/city-code-locus/12-business-licenses-2.md#877), [§ 12-542](../counties/routt-county/towns/steamboat-springs/laws/city-code-locus/12-business-licenses-2.md#870) |
+| Sterling, CO | Lodging rented for fewer than 30 consecutive days is subject to the city hotel tax, and the person furnishing it must collect the tax. | [§ 19-239](../counties/logan-county/towns/sterling/laws/city-code-locus/b19-sales-and-use-tax-2.md#1088) |
+| Thornton, CO | Short-term rentals need a city license, one per property, held by the person on the deed or a trust beneficiary. Overnight guests: two per legal bedroom plus two. Smoke and carbon monoxide detectors and an extinguisher are required. | [§ 18-54](../counties/adams-county/towns/thornton/laws/city-code-locus/b18-zoning-and-development-2.md#834), [§ 18-174](../counties/adams-county/towns/thornton/laws/city-code-locus/b18-zoning-and-development-3.md#894) |
+| Woodland Park, CO | Short-term rentals need a business license and zoning compliance. Not allowed in rental apartments. Guests: two per bedroom plus two, max 12. Primary homes need a resident on site. | [§ 18.78.050](../counties/teller-county/towns/woodland-park/laws/city-code-locus/b18-zoning-and-land-use-5.md#1920), [§ 18.06.480](../counties/teller-county/towns/woodland-park/laws/city-code-locus/b18-zoning-and-land-use-1.md#1486) |
+
+## All sections on this topic
+
+| Place | Sections |
+| --- | ---: |
+| [Akron Town, CO](../counties/washington-county/towns/akron-town/laws/city-code-locus/topics/housing-and-rentals.md) | 27 |
+| [Alamosa, CO](../counties/alamosa-county/towns/alamosa/laws/city-code-locus/topics/housing-and-rentals.md) | 50 |
+| [Arvada, CO](../counties/jefferson-county/towns/arvada/laws/city-code-locus/topics/housing-and-rentals.md) | 134 |
+| [Aspen, CO](../counties/pitkin-county/towns/aspen/laws/city-code-locus/topics/housing-and-rentals.md) | 128 |
+| [Aurora, CO](../counties/arapahoe-county/towns/aurora/laws/city-code-locus/topics/housing-and-rentals.md) | 87 |
+| [Black Hawk, CO](../counties/gilpin-county/towns/black-hawk/laws/city-code-locus/topics/housing-and-rentals.md) | 49 |
+| [Broomfield, CO](../towns/broomfield/laws/city-code-locus/topics/housing-and-rentals.md) | 126 |
+| [Buena Vista Town, CO](../counties/chaffee-county/towns/buena-vista-town/laws/city-code-locus/topics/housing-and-rentals.md) | 47 |
+| [Burlington, CO](../counties/kit-carson-county/towns/burlington/laws/city-code-locus/topics/housing-and-rentals.md) | 6 |
+| [Cañon City, CO](../counties/fremont-county/towns/canon-city/laws/city-code-locus/topics/housing-and-rentals.md) | 28 |
+| [City of Creede Town, CO](../counties/mineral-county/towns/city-of-creede-town/laws/city-code-locus/topics/housing-and-rentals.md) | 6 |
+| [Craig, CO](../counties/moffat-county/towns/craig/laws/city-code-locus/topics/housing-and-rentals.md) | 43 |
+| [Crested Butte Town, CO](../counties/gunnison-county/towns/crested-butte-town/laws/city-code-locus/topics/housing-and-rentals.md) | 99 |
+| [Denver, CO](../towns/denver/laws/city-code-locus/topics/housing-and-rentals.md) | 176 |
+| [Dolores Town, CO](../counties/montezuma-county/towns/dolores-town/laws/city-code-locus/topics/housing-and-rentals.md) | 15 |
+| [Dove Creek Town, CO](../counties/dolores-county/towns/dove-creek-town/laws/city-code-locus/topics/housing-and-rentals.md) | 22 |
+| [Durango, CO](../counties/la-plata-county/towns/durango/laws/city-code-locus/topics/housing-and-rentals.md) | 19 |
+| [Eagle Town, CO](../counties/eagle-county/towns/eagle-town/laws/city-code-locus/topics/housing-and-rentals.md) | 51 |
+| [Elizabeth Town, CO](../counties/elbert-county/towns/elizabeth-town/laws/city-code-locus/topics/housing-and-rentals.md) | 12 |
+| [Fairplay Town, CO](../counties/park-county/towns/fairplay-town/laws/city-code-locus/topics/housing-and-rentals.md) | 37 |
+| [Fort Collins, CO](../counties/larimer-county/towns/fort-collins/laws/city-code-locus/topics/housing-and-rentals.md) | 124 |
+| [Fort Morgan, CO](../counties/morgan-county/towns/fort-morgan/laws/city-code-locus/topics/housing-and-rentals.md) | 27 |
+| [Fountain, CO](../counties/el-paso-county/towns/fountain/laws/city-code-locus/topics/housing-and-rentals.md) | 69 |
+| [Fowler Town, CO](../counties/otero-county/towns/fowler-town/laws/city-code-locus/topics/housing-and-rentals.md) | 16 |
+| [Fraser Town, CO](../counties/grand-county/towns/fraser-town/laws/city-code-locus/topics/housing-and-rentals.md) | 21 |
+| [Frisco Town, CO](../counties/summit-county/towns/frisco-town/laws/city-code-locus/topics/housing-and-rentals.md) | 51 |
+| [Glenwood Springs, CO](../counties/garfield-county/towns/glenwood-springs/laws/city-code-locus/topics/housing-and-rentals.md) | 37 |
+| [Grand Junction, CO](../counties/mesa-county/towns/grand-junction/laws/city-code-locus/topics/housing-and-rentals.md) | 44 |
+| [Greeley, CO](../counties/weld-county/towns/greeley/laws/city-code-locus/topics/housing-and-rentals.md) | 65 |
+| [Holyoke, CO](../counties/phillips-county/towns/holyoke/laws/city-code-locus/topics/housing-and-rentals.md) | 33 |
+| [Idaho Springs, CO](../counties/clear-creek-county/towns/idaho-springs/laws/city-code-locus/topics/housing-and-rentals.md) | 9 |
+| [La Jara Town, CO](../counties/conejos-county/towns/la-jara-town/laws/city-code-locus/topics/housing-and-rentals.md) | 11 |
+| [Lake City Town, CO](../counties/hinsdale-county/towns/lake-city-town/laws/city-code-locus/topics/housing-and-rentals.md) | 22 |
+| [Lamar, CO](../counties/prowers-county/towns/lamar/laws/city-code-locus/topics/housing-and-rentals.md) | 24 |
+| [Las Animas, CO](../counties/bent-county/towns/las-animas/laws/city-code-locus/topics/housing-and-rentals.md) | 30 |
+| [Leadville, CO](../counties/lake-county/towns/leadville/laws/city-code-locus/topics/housing-and-rentals.md) | 33 |
+| [Limon Town, CO](../counties/lincoln-county/towns/limon-town/laws/city-code-locus/topics/housing-and-rentals.md) | 14 |
+| [Longmont, CO](../counties/boulder-county/towns/longmont/laws/city-code-locus/topics/housing-and-rentals.md) | 130 |
+| [Monte Vista, CO](../counties/rio-grande-county/towns/monte-vista/laws/city-code-locus/topics/housing-and-rentals.md) | 34 |
+| [Montrose, CO](../counties/montrose-county/towns/montrose/laws/city-code-locus/topics/housing-and-rentals.md) | 40 |
+| [Mountain Village Town, CO](../counties/san-miguel-county/towns/mountain-village-town/laws/city-code-locus/topics/housing-and-rentals.md) | 48 |
+| [Ouray, CO](../counties/ouray-county/towns/ouray/laws/city-code-locus/topics/housing-and-rentals.md) | 11 |
+| [Pagosa Springs Town, CO](../counties/archuleta-county/towns/pagosa-springs-town/laws/city-code-locus/topics/housing-and-rentals.md) | 56 |
+| [Paonia Town, CO](../counties/delta-county/towns/paonia-town/laws/city-code-locus/topics/housing-and-rentals.md) | 57 |
+| [Pueblo, CO](../counties/pueblo-county/towns/pueblo/laws/city-code-locus/topics/housing-and-rentals.md) | 57 |
+| [Saguache Town, CO](../counties/saguache-county/towns/saguache-town/laws/city-code-locus/topics/housing-and-rentals.md) | 21 |
+| [Silver Cliff Town, CO](../counties/custer-county/towns/silver-cliff-town/laws/city-code-locus/topics/housing-and-rentals.md) | 34 |
+| [Silverton Town, CO](../counties/san-juan-county/towns/silverton-town/laws/city-code-locus/topics/housing-and-rentals.md) | 27 |
+| [Springfield Town, CO](../counties/baca-county/towns/springfield-town/laws/city-code-locus/topics/housing-and-rentals.md) | 4 |
+| [Steamboat Springs, CO](../counties/routt-county/towns/steamboat-springs/laws/city-code-locus/topics/housing-and-rentals.md) | 20 |
+| [Sterling, CO](../counties/logan-county/towns/sterling/laws/city-code-locus/topics/housing-and-rentals.md) | 52 |
+| [Thornton, CO](../counties/adams-county/towns/thornton/laws/city-code-locus/topics/housing-and-rentals.md) | 72 |
+| [Walsenburg, CO](../counties/huerfano-county/towns/walsenburg/laws/city-code-locus/topics/housing-and-rentals.md) | 71 |
+| [Woodland Park, CO](../counties/teller-county/towns/woodland-park/laws/city-code-locus/topics/housing-and-rentals.md) | 91 |
+| [Yuma, CO](../counties/yuma-county/towns/yuma/laws/city-code-locus/topics/housing-and-rentals.md) | 14 |

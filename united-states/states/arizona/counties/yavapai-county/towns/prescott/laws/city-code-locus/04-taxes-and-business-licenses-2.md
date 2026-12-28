@@ -1,0 +1,1060 @@
+---
+code: us-az-prescott/code
+place: us-az-prescott
+chapter: "Title 4. Taxes and business licenses (part 2 of 4)"
+sections: "484-501"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_d73490580bac14eb0f01528f"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Title 4. Taxes and business licenses (part 2 of 4)
+
+[United States](../../../../../../../../README.md) › [Arizona](../../../../../../README.md) › [Yavapai County, AZ](../../../../README.md) › [Prescott, AZ](../../README.md) › [All chapters](README.md) › **Title 4. Taxes and business licenses (part 2 of 4)**
+
+Retail and utility taxes, use tax, exemptions, tax collection
+
+18 sections. The law starts [below the list](#484): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 4-1-435 Publishing and periodicals distribution](#484) | Newspaper and magazine publishers in the city pay 2.95% of income from subscriptions, notices and local advertising. |
+| [§ 4-1-450 Rental, leasing, and licensing for use of tangible personal property](#485) | Renting or leasing personal property, including items installed in the city, is taxed at 2.95% of gross income. |
+| [§ 4-1-460 Retail sales: measure of tax; burden of proof; exclusions](#486) | Retail sales of goods are taxed at 2.95% of gross income, with exclusions for stocks, bonds and lottery tickets. |
+| [§ 4-1-462 Retail sales: food for home consumption](#487) | Grocery stores and other food sellers pay 2.95% of gross income from food sold for home consumption. |
+| [§ 4-1-465 Retail sales: exemptions](#488) | Sales to resellers, out-of-state sales, prosthetics and separately charged delivery or repairs are exempt. |
+| [§ 4-1-470 Telecommunication services](#489) | Telecom providers pay 2.95% of gross income from voice, video and fax services, but not internet access. |
+| [§ 4-1-480 Utility services](#490) | Utilities selling electricity, natural or artificial gas, or water to city residents pay 2.95% of gross income. |
+| [§ 4-1-485 Wastewater removal services](#491) | The tax on sewer and wastewater removal service to city residents is set at 0%. |
+| [§ 4-1-500 Administration of this chapter; rulemaking](#492) | Prescott runs the transaction tax and may contract with the state Department of Revenue to collect it. |
+| [§ 4-1-510 Divulging of information prohibited; exceptions allowing disclosure](#493) | City officials may not disclose a business's financial information, with exceptions for audits and sharing with other governments. |
+| [§ 4-1-565 Payment of tax by the incorrect taxpayer or to the incorrect Arizona city or town](#494) | Tax paid to Prescott by the wrong business can be moved to the right one with a signed waiver. |
+| [§ 4-1-590 Civil actions](#495) | Unpaid city taxes, penalties and interest can become a lien on property once the city records a claim. |
+| [§ 4-1-595 Collection of taxes when there is succession in and/or cessation of business](#496) | Business taxes become a lien if a seller quits without a final return and payment within 15 days. |
+| [Article vi - use tax](#497) | Defines use-tax terms, and taxes jet fuel stored or used in the city at $0.015 per gallon. |
+| [§ 4-1-620 Use tax: liability for tax](#498) | Buyers who store or use goods in the city owe use tax unless the seller already charged it. |
+| [§ 4-1-630 Use tax: recordkeeping requirements](#499) | Use tax exemptions and credits require adequate proof and documentation under the city's recordkeeping rules. |
+| [§ 4-1-640 Use tax: credit for equivalent excise taxes paid another jurisdiction](#500) | Excise taxes already paid to another jurisdiction on goods get full credit against the city use tax owed. |
+| [§ 4-1-650 Use tax: exclusion when acquisition subject to use tax is taxed or taxable elsewhere in this chapter; limitation](#501) | Goods already taxed by the city when bought here are not taxed again for use, unless the claim was invalid. |
+
+<!-- section us-az-prescott/code/484 -->
+<a name="484"></a>
+
+## 4-1-435 PUBLISHING AND PERIODICALS DISTRIBUTION:
+
+<sub>[us-az-prescott/code/484](#484)</sub>
+
+(A) The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business activity of:
+
+1. Publication of newspapers, magazines, or other periodicals when published within the City, measured by the gross income derived from notices, subscriptions, and local advertising as defined in Section 4-1-405. In cases where the location of publication is both within and without this state, gross income subject to the tax shall refer only to gross income derived from residents of this state or generated by permanent business locations within this state.
+
+2. Distribution or delivery within the City of newspapers, magazines, or other periodicals not published within the City, measured by the gross income derived from subscriptions.
+
+(B) "Location of publication" is determined by:
+1. Location of the editorial offices of the publisher, when the physical printing is not performed by the publisher; or
+
+2. Location of either the editorial offices or the printing facilities, if the publisher performs his own physical printing.
+
+(C) "Subscription income" shall include all circulation revenue of the publisher except amounts retained by or credited to carriers or other vendors as compensation for delivery within the state by such carriers or vendors, and further except sales of published items, directly or through distributors, for the purpose of resale, to retailers subject to the privilege tax on such resale.
+
+(D) "Circulation," for the purpose of measurement of gross income subject to the tax, shall be considered to occur at the place of delivery of the published items to the subscriber or intended reader irrespective of the location of the physical facilities or personnel of the publisher. However, delivery by the United States mail shall be considered to have occurred at the location of publication.
+
+(E) Allocation of Taxes between Cities and Towns. In cases where publication or distribution occurs in more than one (1) city or town, the measurement of gross income subject to tax by the City shall include:
+
+1. That portion of the gross income from publication which reflects the ratio of circulation within this City to circulation in all incorporated cities and towns in this state having substantially similar provisions; plus
+
+2. Only when publication occurs within the City, that portion of the remaining gross income from publication which reflects the ratio of circulation within this City to the total circulation of all incorporated cities or towns in this state within which cities the taxpayer maintains a location of publication.
+
+(F) The tax imposed by this section shall not apply to sales of newspapers, magazines or other periodicals to a qualifying hospital, qualifying community health center or a qualifying health care organization, except when the property sold is for use in activities resulting in gross income from unrelated business income as that term is defined in 26 U.S.C. § 512. (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+4-1-440 RESERVED:
+
+(Ord. 2019-1679, 7-9-2019)
+
+4-1-444 HOTELS:
+
+The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business of operating a hotel charging for lodging and/or lodging space furnished to any:
+
+(A) Person.
+(B) Exclusions. The tax imposed by this section shall not include:
+
+1. Income derived from incarcerating or detaining prisoners who are under the jurisdiction of the United States, this state or any other state or a political subdivision of this state or of any other state in a privately operated prison, jail or detention facility.
+
+2. Gross proceeds of sales or gross income that is properly included in another business activity under this article and that is taxable to the person engaged in that business activity, but the gross proceeds of sales or gross income to be deducted shall not exceed the consideration paid to the person conducting the activity.
+
+3. Gross proceeds of sales or gross income from transactions or activities that are not limited to transients and that would not be taxable if engaged in by a person not subject to tax under this article.
+
+4. Gross proceeds of sales or gross income from transactions or activities that are not limited to transients and that would not be taxable if engaged in by a person subject to taxation under Section 4-1-410 or 4-1-475 due to an exclusion, exemption or deduction.
+
+5. Gross proceeds of sales or gross income from commissions received from a person providing services or property to the customers of the hotel. However, such commissions may be subject to tax under Section 4-1-445 or 4-1-450 as rental, leasing or licensing for use of real or tangible personal property.
+
+6. Income from providing telephone, fax or internet services to customers at an additional charge, that is separately stated to the customer and is separately maintained in the hotel’s books and records. However, such gross proceeds of sales or gross income may be subject to tax under Section 4-1-470 as telecommunication services. (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+4-1-445 RENTAL, LEASING, AND LICENSING FOR USE OF REAL PROPERTY:
+
+(A) The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business of leasing or renting real property located within the City for a consideration, to the tenant in actual possession, or the licensing for use of real property to the final licensee located within the City for a consideration including any improvements, rights, or interest in such property; provided further, that:
+
+1. Payments made by the lessee to, or on behalf of, the lessor for property taxes, repairs, or improvements are considered to be part of the taxable gross income.
+
+2. Charges for such items as telecommunications, utilities, pet fees, or maintenance are considered to be part of the taxable gross income.
+
+3. However, if the lessor engages in telecommunication activity, as evidenced by installing individual
+metering equipment and by billing each tenant based upon actual usage, such activity is taxable under Section 4-1-470.
+
+(B) If individual utility meters have been installed for each tenant and the lessor separately charges each single tenant for the exact billing from the utility company, such charges are exempt.
+
+(C) Charges by a qualifying hospital, qualifying community health center or a qualifying health care organization to patients of such facilities for use of rooms or other real property during the course of their treatment by such facilities are exempt.
+
+(D) Charges for joint pole usage by a person engaged in the business of providing or furnishing utility or telecommunication services to another person engaged in the business of providing or furnishing utility or telecommunication services are exempt from the tax imposed by this section.
+
+(E) (Reserved).
+
+(F) (Reserved).
+
+(G) (Reserved).
+
+(H) (Reserved).
+
+(I) (Reserved).
+
+(J) Exempt from the tax imposed by this section is gross income derived from the activities taxable under Section 4-1-444.
+
+(K) (Reserved).
+
+(L) (Reserved).
+
+(M) (Reserved).
+
+(N) Notwithstanding the provisions of Section 4-1-200(B), the fair market value of one (1) apartment in an apartment complex provided rent free to an employee of the apartment complex, is not subject to the tax imposed by this section. For an apartment complex with more than fifty (50) units, an additional apartment provided rent free to an employee for every additional fifty (50) units is not subject to the tax imposed by this section.
+
+(O) Income derived from incarcerating or detaining prisoners who are under the jurisdiction of the United States, this state or any other state or a political subdivision of this state or of any other state in a privately operated prison, jail or detention facility is exempt from the tax imposed by this section.
+(P) Charges by any hospital, any licensed nursing care institution, or any kidney dialysis facility to patients of such facilities for the use of rooms or other real property during the course of their treatment by such facilities are exempt.
+
+(Q) Charges to patients receiving "personal care" or "directed care," by any licensed assisted living facility, licensed assisted living center or licensed assisted living home as defined and licensed pursuant to Chapter 4 Title 36 Arizona Revised Statutes and Title 9 of the Arizona Administrative Code are exempt.
+
+(R) Income received from the rental of any "low-income unit" as established under Section 42 of the Internal Revenue Code, including the low-income housing credit provided by IRC Section 42, to the extent that the collection of tax on rental income causes the "gross rent" defined by IRC Section 42 to exceed the income limitation for the low-income unit is exempt. This exemption also applies to income received from the rental of individual rental units subject to statutory or regulatory "low-income unit" rent restrictions similar to IRC Section 42 to the extent that the collection of tax from the tenant causes the rental receipts to exceed a rent restriction for the low-income unit. This subsection also applies to rent received by a person other than the owner or lessor of the low-income unit, including a broker. This subsection does not apply unless a taxpayer maintains the documentation to support the qualification of a unit as a low-income unit, the "gross rent" limitation for the unit and the rent received from that unit.
+
+(S) The gross proceeds of a commercial lease of real property between affiliated companies, businesses, persons, or reciprocal insurers are exempt. For the purposes of this subsection:
+
+1. "Affiliated companies, business, persons or reciprocal insurers" means the lessor holds a controlling interest in the lessee, the lessee hold a controlling interest in the lessor, an affiliated entity holds a controlling interest in both the lessor and the lessee or an unrelated person holds a controlling interest in both the lessor and lessee.
+
+2. "Controlling interest" means direct or indirect ownership of at least eighty percent (80%) of the voting shares of a corporation or of the interests in a company, business or person other than a corporation.
+
+3. "Reciprocal insurer" has the same meaning as prescribed in A.R.S. § 20-762. (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+4-1-446 RESERVED:
+
+(Ord. 2019-1679, 7-9-2019)
+
+4-1-447 RENTAL, LEASING, AND LICENSING FOR USE OF REAL PROPERTY: ADDITIONAL TAX UPON TRANSIENT LODGING:
+
+In addition to the taxes levied as provided in Section 4-1-444, there is hereby levied and shall be collected an
+additional tax in an amount equal to three percent (3%) of the gross income from the business activity of any hotel engaging or continuing within the City in the business of charging for lodging and/or lodging space furnished to any transient. (Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/485 -->
+<a name="485"></a>
+
+## 4-1-450 RENTAL, LEASING, AND LICENSING FOR USE OF TANGIBLE PERSONAL PROPERTY:
+
+<sub>[us-az-prescott/code/485](#485)</sub>
+
+(A) The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business of leasing, licensing for use, or renting tangible personal property for a consideration, including that which is semi-permanently or permanently installed within the City as provided by regulation.
+
+(B) Special Provisions Relating to Long-Term Motor Vehicle Leases. A lease transaction involving a motor vehicle for a minimum period of twenty-four (24) months shall be considered to have occurred at the location of the motor vehicle dealership, rather than the location of the place of business of the lessor, even if the lessor’s interest in the lease and its proceeds are sold, transferred, or otherwise assigned to a lease financing institution; provided further, that the city or town where such motor vehicle dealership is located levies a privilege tax or an equivalent excise tax upon the transaction.
+
+(C) Gross income derived from the following transactions shall be exempt from privilege taxes imposed by this section:
+
+1. Rental, leasing, or licensing for use of tangible personal property to persons engaged or continuing in the business of leasing, licensing for use, or rental of such property.
+
+2. Rental, leasing, or licensing for use of tangible personal property that is semipermanently or permanently installed within another city or town that levies an equivalent excise tax on the transaction.
+
+3. Rental, leasing, or licensing for use of film, tape, or slides to a theater or other person taxed under Section 4-1-410, or to a radio station, television station, or subscription television system.
+
+4. Rental, leasing, or licensing for use of the following:
+
+(a) Prosthetics.
+
+(b) Income-producing capital equipment.
+
+(c) Mining and metallurgical supplies.
+
+These exemptions include the rental, leasing, or licensing for use of tangible personal property which, if it had been purchased instead of leased, rented, or licensed by the lessee or licensee, would qualify as income-producing capital equipment or mining and metallurgical supplies.
+5. Rental, leasing, or licensing for use of tangible personal property to a qualifying hospital, qualifying community health center or a qualifying health care organization, except when the property so rented, leased, or licensed is for use in activities resulting in gross income from unrelated business income as that term is defined in 26 U.S.C. § 512 or rental, leasing, or licensing for use of tangible personal property in this state by a nonprofit charitable organization that has qualified under Section 501(c)(3) of the United States Internal Revenue Code and that engages in and uses such property exclusively for training, job placement or rehabilitation programs or testing for mentally or physically handicapped persons.
+
+6. Separately billed charges for delivery, installation, repair, and/or maintenance as provided by regulation.
+
+7. Charges for joint pole usage by a person engaged in the business of providing or furnishing utility or telecommunication services to another person engaged in the business of providing or furnishing utility or telecommunication services.
+
+8. (Reserved).
+
+9. Rental, leasing, or licensing of aircraft that would qualify as aircraft acquired for use outside the state, as prescribed by regulation, if such rental, leasing, or licensing had been a sale.
+
+10. Rental, leasing and licensing for use of an alternative fuel vehicle if such vehicle was manufactured as a diesel fuel vehicle and converted to operate on alternative fuel and equipment that is installed in a conventional diesel fuel motor vehicle to convert the vehicle to operate on an alternative fuel, as defined in A.R.S. § 1-215.
+
+11. Rental, leasing, and licensing for use of solar energy devices, for taxable periods beginning from and after July 1, 2008. The lessor shall register with the Department of Revenue as a solar energy retailer. By registering, the lessor acknowledges that it will make its books and records relating to leases of solar energy devices available to the Department of Revenue and City, as applicable, for examination.
+
+12. Leasing or renting certified ignition interlock devices installed pursuant to the requirements prescribed by A.R.S. § 24-1-1461. For the purposes of this subsection, "certified ignition interlock device" has the same meaning prescribed in A.R.S. § 24-1-1301. (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+**4-1-452 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-455 RESTAURANTS AND BARS:**
+
+(A) The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business of preparing or serving food or beverage in a bar, cocktail lounge, restaurant, or similar establishment where articles of food or drink are prepared or served for consumption on or off the premises, including also the activity of catering.
+Cover charges and minimum charges must be included in the gross income of this business activity.
+
+(B) Caterers and other taxpayers subject to the tax who deliver food and/or serve such food off premises shall also be allowed to exclude separately charged delivery, set-up, and clean-up charges; provided, that the charges are also maintained separately in the books and records. When a taxpayer delivers food and/or serves such food off premises, his regular business location shall still be deemed the location of the transaction for the purposes of the tax imposed by this section.
+
+(C) The tax imposed by this section shall not apply to sales to a qualifying hospital, qualifying community health center or a qualifying health care organization, except when sold for use in activities resulting in gross income from unrelated business income as that term is defined in 26 U.S.C. § 512.
+
+(D) The tax imposed by this section shall not apply to sales of food, beverages, condiments and accessories used for serving food and beverages to a commercial airline, as defined in A.R.S. § 42-5061(A)49, that serves the food and beverages to its passengers, without additional charge, for consumption in flight.
+
+(E) The tax imposed by this section shall not apply to sales of prepared food, beverages, condiments or accessories to a public educational entity, pursuant to any of the provisions of Title 15, Arizona Revised Statutes, to the extent such items are to be prepared or served to individuals for consumption on the premises of a public educational entity during school hours.
+
+(F) For the purposes of this section, "accessories" means paper plates, plastic eating utensils, napkins, paper cups, drinking straws, paper sacks or other disposable containers, or other items which facilitate the consumption of the food. (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+<!-- section us-az-prescott/code/486 -->
+<a name="486"></a>
+
+## 4-1-460 RETAIL SALES: MEASURE OF TAX; BURDEN OF PROOF; EXCLUSIONS:
+
+<sub>[us-az-prescott/code/486](#486)</sub>
+
+(A) The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business of selling tangible personal property at retail.
+
+(B) The burden of proving that a sale of tangible personal property is not a taxable retail sale shall be upon the person who made the sale.
+
+(C) Exclusions. For the purposes of this chapter, sales of tangible personal property shall not include:
+
+1. Sales of stocks, bonds, options, or other similar materials.
+
+2. Sales of lottery tickets or shares pursuant to Article I, Chapter 5, Title 5, Arizona Revised Statutes.
+
+3. Sales of platinum, bullion, or monetized bullion, except minted or manufactured coins transferred or acquired primarily for their numismatic value as prescribed by regulation.
+4. Gross income derived from the transfer of tangible personal property which is specifically included as the gross income of a business activity upon which another section of this article imposes a tax shall be considered gross income of that business activity, and is not includable as gross income subject to the tax imposed by this section.
+
+5. Sales by professional or personal service occupations where such sales are inconsequential elements of the service provided.
+
+6. Sales of Cash Equivalents. The gross proceeds of sales or gross income derived from the redemption of any cash equivalent by the holder as a means of payment for goods or services that are taxable under this article is subject to the tax. "Cash equivalents" means items or intangibles, whether or not negotiable, that are sold to one (1) or more persons, through which a value denominated in money is purchased in advance and may be redeemed in full or in part for tangible personal property, intangibles or services. Cash equivalents include gift cards, stored value cards, gift certificates, vouchers, traveler’s checks, money orders or other instruments, orders or electronic mechanisms, such as an electronic code, personal identification number or digital payment mechanism, or any other prepaid intangible right to acquire tangible personal property, intangibles or services in the future, whether from the seller of the cash equivalent or from another person. Cash equivalents do not include either of the following:
+
+(a) Items or intangibles that are sold to one (1) or more persons, through which a value is not denominated in money.
+
+(b) Prepaid calling cards or prepaid authorization numbers for telecommunications services made taxable by subsection (G) of this section.
+
+(D) (Reserved).
+
+(E) When this City and another Arizona city or town with an equivalent excise tax could claim nexus for taxing a retail sale, the city or town where the permanent business location of the seller at which the order was received shall be deemed to have precedence, and for the purposes of this chapter such city or town has sole and exclusive right to such tax.
+
+(F) The appropriate tax liability for any retail sale where the order is received at a permanent business location of the seller located in this City or in an Arizona city or town that levies an equivalent excise tax shall be at the tax rate of the city or town of such seller’s location.
+
+(G) Retail sales of prepaid calling cards or prepaid authorization numbers for telecommunications services, including sales of reauthorization of a prepaid card or authorization number, are subject to tax under this section.
+
+(Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+<!-- section us-az-prescott/code/487 -->
+<a name="487"></a>
+
+## 4-1-462 RETAIL SALES: FOOD FOR HOME CONSUMPTION:
+
+<sub>[us-az-prescott/code/487](#487)</sub>
+
+(A) Tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business of selling food for home consumption at retail.
+
+(B) For the purposes of this section only, the following definitions shall be applicable:
+
+1. "Eligible grocery business" means an establishment whose sales of food are such that it is eligible to participate in the food stamp program established by the Food Stamp Act of 1977 (P.L. 95-113; 91 Stat. 958; 7 U.S.C. § 2011 et seq.), according to regulations in effect on January 1, 1979. An establishment is deemed eligible to participate in the food stamp program if it is authorized to participate in the program by the United States Department of Agriculture Food and Nutrition Service Field Office on the effective date of this section, or if, prior to a reporting period for which the return is filed, such retailer proves to the satisfaction of the tax collector that the establishment, based on the nature of the retailer’s food sales, could be eligible to participate in the food stamp program established by the Food Stamp Act of 1977 according to regulations in effect on January 1, 1979.
+
+2. "Facilities for the consumption of food" means tables, chairs, benches, booths, stools, counters, and similar conveniences, trays, glasses, dishes, or other tableware and parking areas for the convenience of in-car consumption of food in or on the premises on which the retailer conducts business.
+
+3. "Food for consumption on the premises" means any of the following:
+
+(a) "Hot prepared food" as defined below.
+
+(b) Hot or cold sandwiches.
+
+(c) Food served by an attendant to be eaten at tables, chairs, benches, booths, stools, counters, and similar conveniences and within parking areas for the convenience of in-car consumption of food.
+
+(d) Food served with trays, glasses, dishes, or other tableware.
+
+(e) Beverages sold in cups, glasses, or open containers.
+
+(f) Food sold by caterers.
+
+(g) Food sold within the premises of theatres, movies, operas, shows of any type or nature, exhibitions, concerts, carnivals, circuses, amusement parks, fairs, races, contests, games, athletic events, rodeos, billiard and pool parlors, bowling alleys, public dances, dance halls, boxing, wrestling and other matches, and any business which charges admission, entrance, or cover fees for exhibition, amusement, entertainment, or instruction.
+(h) Any items contained in subsections (B)3(a) through (g) of this section even though they are sold on a "take-out" or "to go" basis, and whether or not the item is packaged, wrapped, or is actually taken from the premises.
+
+4. "Hot prepared food" means those products, items, or ingredients of food which are prepared and intended for consumption in a heated condition. "Hot prepared food" includes a combination of hot and cold food items or ingredients if a single price has been established.
+
+5. "Premises" means the total space and facilities in or on which a vendor conducts business and which are owned or controlled, in whole or in part, by a vendor or which are made available for the use of customers of the vendor or group of vendors, including any building or part of a building, parking lot, or grounds.
+
+6. "Food for home consumption" means all food, except food for consumption on the premises, if sold by any of the following:
+
+(a) An eligible grocery business.
+
+(b) A person who conducts a business whose primary business is not the sale of food but who sells food which is displayed, packaged, and sold in a similar manner as an eligible grocery business.
+
+(c) A person who sells food and does not provide or make available any facilities for the consumption of food on the premises.
+
+(d) A person who conducts a delicatessen business either from a counter which is separate from the place and cash register where taxable sales are made or from a counter which has two (2) cash registers and which are used to record taxable and tax exempt sales, or a retailer who conducts a delicatessen business who uses a cash register which has at least two (2) tax computing keys which are used to record taxable and tax exempt sales.
+
+(e) Vending machines and other types of automatic retailers.
+
+(f) A person’s sales of food, drink and condiment for consumption within the premises of any prison, jail or other institution under the jurisdiction of the State Department of Corrections, the Department of Public Safety, the Department of Juvenile Corrections or a county sheriff.
+
+(C) Income derived from the following sources is exempt from the tax imposed by this section:
+
+1. Sales of food for home consumption to a person regularly engaged in the business of selling such property.
+
+2. Out-of-City sales or out-of-state sales.
+3. Charges for delivery or other "direct customer services" as prescribed by regulation.
+
+4. Food purchased with food stamps provided through the food stamp program established by the Food Stamp Act of 1977 (P.L. 95-113; 91 Stat. 958; 7 U.S.C. § 2011 et seq.) or purchased with food instruments issued under Section 17 of the Child Nutrition Act (P.L. 95-627; 92 Stat. 3603; and P.L. 99-669 Section 4302; 42 U.S.C. § 1786) but only to the extent that food stamps or food instruments were actually used to purchase such food.
+
+5. Sales of food products by producers as provided for by A.R.S. §§ 3-561, 3-562 and 3-563.
+
+6. Sales of food, beverages, condiments and accessories to a public educational entity, pursuant to any of the provisions of Title 15, Arizona Revised Statutes, including a regularly organized private or parochial school that offers an educational program for grade twelve (12) or under which may be attended in substitution for a public school pursuant to A.R.S. § 15-802; to the extent such items are to be prepared or served to individuals for consumption on the premises of a public educational entity during school hours. For the purposes of this subsection, "accessories" means paper plates, plastic eating utensils, napkins, paper cups, drinking straws, paper sacks or other disposable containers, or other items which facilitate the consumption of the food.
+
+7. Sales of food, beverages, condiments and accessories to a nonprofit charitable organization that has qualified as an exempt organization under 26 U.S.C. § 501(c)(3) and regularly serves meals to the needy and indigent on a continuing basis at no cost. For the purposes of this subsection, "accessories" means paper plates, plastic eating utensils, napkins, paper cups, drinking straws, paper sacks or other disposable containers, or other items which facilitate the consumption of the food.
+
+(D) Reporting. Such persons who sell food for home consumption shall, in conjunction with the return required pursuant to Section 4-1-520, report to the tax collector in a manner prescribed by the tax collector all sales of food for home consumption exempted from taxes imposed by this chapter.
+
+(E) Recordkeeping.
+
+1. Retailers shall maintain accurate, verifiable, and complete records of all purchases and sales of tangible personal property in order to verify exemptions from taxes imposed by this chapter. A retailer may use any method of reporting that properly reflects all purchases and sales of food for home consumption, as well as all purchases and sales of items subject to taxes imposed by this chapter; provided, that such records are maintained in accordance with Article III of this chapter, and regulations of the tax collector.
+
+2. Any person who fails to maintain records as provided herein shall be deemed to have had no sales of food for home consumption, and if upon request by the tax collector, a person cannot demonstrate to the
+tax collector that such records and reports do properly reflect all sales of food for home consumption, the tax collector may recompute the amount of tax to be paid as provided in Sections 4-1-370 and 4-1-545(B). (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+<!-- section us-az-prescott/code/488 -->
+<a name="488"></a>
+
+## 4-1-465 RETAIL SALES: EXEMPTIONS:
+
+<sub>[us-az-prescott/code/488](#488)</sub>
+
+Income derived from the following sources is exempt from the tax imposed by Section 4-1-460:
+
+(A) Sales of tangible personal property to a person regularly engaged in the business of selling such property.
+
+(B) Out-of-City sales or out-of-state sales.
+
+(C) Charges for delivery, installation, or other direct customer services as prescribed by regulation.
+
+(D) Charges for repair services as prescribed by regulation, when separately charged and separately maintained in the books and records of the taxpayer.
+
+(E) Sales of warranty, maintenance, and service contracts, when separately charged and separately maintained in the books and records of the taxpayer.
+
+(F) Sales of prosthetics.
+
+(G) Sales of income-producing capital equipment.
+
+(H) Sales of rental equipment and rental supplies.
+
+(I) Sales of mining and metallurgical supplies.
+
+(J) Sales of motor vehicle fuel and use fuel which are subject to a tax imposed under the provisions of Article I or II, Chapter 16, Title 28, Arizona Revised Statutes; or sales of use fuel to a holder of a valid single trip use fuel tax permit issued under A.R.S. § 28-5739, or sales of natural gas or liquefied petroleum gas used to propel a motor vehicle.
+
+(K) Sales of tangible personal property to a construction contractor who holds a valid privilege tax license for engaging or continuing in the business of construction contracting where the tangible personal property sold is incorporated into any structure or improvement to real property as part of construction contracting activity.
+
+(L) Sales of motor vehicles to nonresidents of this state for use outside this state if the vendor ships or delivers the motor vehicle to a destination outside this state.
+
+(M) Sales of tangible personal property which directly enters into and becomes an ingredient or component part of a product sold in the regular course of the business of job printing, manufacturing, or publication of newspapers, magazines, or other periodicals. Tangible personal property which is consumed or used up in a
+manufacturing, job printing, publishing, or production process is not an ingredient nor component part of a product.
+
+(N) Sales made directly to the federal government to the extent of:
+
+1. One hundred percent (100%) of the gross income derived from retail sales made by a manufacturer, modifier, assembler, or repairer.
+
+2. Fifty percent (50%) of the gross income derived from retail sales made by any other person.
+
+(O) Sales to hotels, bars, restaurants, dining cars, lunchrooms, boarding houses, or similar establishments of articles consumed as food, drink, or condiment, whether simple, mixed, or compounded, where such articles are customarily prepared or served to patrons for consumption on or off the premises, where the purchaser is properly licensed and paying a tax under Section 4-1-455 or the equivalent excise tax upon such income.
+
+(P) Sales of tangible personal property to a qualifying hospital, qualifying community health center or a qualifying health care organization, except when the property sold is for use in activities resulting in gross income from unrelated business income as that term is defined in 26 U.S.C. § 512 or sales of tangible personal property purchased in this state by a nonprofit charitable organization that has qualified under Section 501(c)(3) of the United States Internal Revenue Code and that engages in and uses such property exclusively for training, job placement or rehabilitation programs or testing for mentally or physically handicapped persons.
+
+(Q) (Reserved).
+
+(R) (Reserved).
+
+(S) Sales of groundwater measuring devices required by A.R.S. § 45-604.
+
+(T) Sales of paintings, sculptures or similar works of fine art; provided, that such works of fine art are sold by the original artist; and provided further, that sales of "art creations," such as jewelry, macrame, glasswork, pottery, woodwork, metalwork, furniture, and clothing, when such "art creations" have a dual purpose, both aesthetic and utilitarian, are not exempt, whether sold by the artist or by another.
+
+(U) Sales of aircraft acquired for use outside the state, as prescribed by regulation.
+
+(V) Sales of food products by producers as provided for by A.R.S. §§ 3-561, 3-562 and 3-563.
+
+(W) (Reserved).
+
+(X) (Reserved).
+(Y) (Reserved).
+
+(Z) (Reserved).
+
+(AA) The sale of tangible personal property used in remediation contracting as defined in Section 4-1-100 and Regulation 4-1-100.5.
+
+(BB) Sales of materials that are purchased by or for publicly funded libraries including school district libraries, charter school libraries, community college libraries, state university libraries or federal, state, county or municipal libraries for use by the public as follows:
+
+1. Printed or photographic materials.
+
+2. Electronic or digital media materials.
+
+(CC) Sales of food, beverages, condiments and accessories used for serving food and beverages to a commercial airline, as defined in A.R.S. § 42-5061(A)(48), that serves the food and beverages to its passengers, without additional charge, for consumption in flight. For the purposes of this subsection, "accessories" means paper plates, plastic eating utensils, napkins, paper cups, drinking straws, paper sacks or other disposable containers, or other items which facilitate the consumption of the food.
+
+(DD) In computing the tax base in the case of the sale or transfer of wireless telecommunication equipment as an inducement to a customer to enter into or continue a contract for telecommunication services that are taxable under Section 4-1-470, gross proceeds of sales or gross income does not include any sales commissions or other compensation received by the retailer as a result of the customer entering into or continuing a contract for the telecommunications services.
+
+(EE) For the purposes of this section, a sale of wireless telecommunication equipment to a person who holds the equipment for sale or transfer to a customer as an inducement to enter into or continue a contract for telecommunication services that are taxable under Section 4-1-470 is considered to be a sale for resale in the regular course of business.
+
+(FF) Sales of alternative fuel, as defined in A.R.S. § 1-215, to a used oil fuel burner who has received a Department of Environmental Quality permit to burn used oil or used oil fuel under A.R.S. § 49-426 or 49-480.
+
+(GG) Sales of food, beverages, condiments and accessories to a public educational entity, pursuant to any of the provisions of Title 15, Arizona Revised Statutes, including a regularly organized private or parochial school that offers an educational program for grade twelve (12) or under which may be attended in substitution for a public school pursuant to A.R.S. § 15-802; to the extent such items are to be prepared or served to individuals for consumption on the premises of a public educational entity during school hours. For the purposes of this subsection, "accessories" means paper plates, plastic eating utensils, napkins, paper cups, drinking straws,
+paper sacks or other disposable containers, or other items which facilitate the consumption of the food.
+
+(HH) Sales of personal hygiene items to a person engaged in the business of and subject to tax under Section 4-1-444 if the tangible personal property is furnished without additional charge to and intended to be consumed by the person during his occupancy.
+
+(II) For the purposes of this section, the diversion of gas from a pipeline by a person engaged in the business of operating a natural or artificial gas pipeline, for the sole purpose of fueling compressor equipment to pressurize the pipeline, is not a sale of the gas to the operator of the pipeline.
+
+(JJ) Sales of food, beverages, condiments and accessories to a nonprofit charitable organization that has qualified as an exempt organization under 26 U.S.C. § 501(c)(3) and regularly serves meals to the needy and indigent on a continuing basis at no cost. For the purposes of this subsection, "accessories" means paper plates, plastic eating utensils, napkins, paper cups, drinking straws, paper sacks or other disposable containers, or other items which facilitate the consumption of the food.
+
+(KK) Sales of motor vehicles that use alternative fuel if such vehicle was manufactured as a diesel fuel vehicle and converted to operate on alternative fuel and sales of equipment that is installed in a conventional diesel fuel motor vehicle to convert the vehicle to operate on an alternative fuel, as defined in A.R.S. § 1-215.
+
+(LL) Sales of solar energy devices, for taxable periods beginning from and after July 1, 2008. The retailer shall register with the Department of Revenue as a solar energy retailer. By registering, the retailer acknowledges that it will make its books and records relating to sales of solar energy devices available to the Department of Revenue and City, as applicable, for examination.
+
+(MM) Sales or other transfers of renewable energy credits or any other unit created to track energy derived from renewable energy resources. For the purposes of this subsection, "renewable energy credit" means a unit created administratively by the corporation commission or governing body of a public power utility to track kilowatt hours of electricity derived from a renewable energy resource or the kilowatt hour equivalent of conventional energy resources displaced by distributed renewable energy resources.
+
+(NN) Sales of magazines or other periodicals or other publications by this state to encourage tourist travel.
+
+(OO) Sales of paper machine clothing, such as forming fabrics and dryer felts, sold to a paper manufacturer and directly used or consumed in paper manufacturing.
+
+(PP) Sales of overhead materials or other tangible personal property that is used in performing a contract between the United States government and a manufacturer, modifier, assembler or repairer, including property used in performing a subcontract with a government contractor who is a manufacturer, modifier, assembler or repairer, to which title passes to the government under the terms of the contract or subcontract.
+(QQ) Sales of coal, petroleum, coke, natural gas, virgin fuel oil and electricity sold to a qualified environmental technology manufacturer, producer or processor as defined in A.R.S. § 41-1514.02 and directly used or consumed in the generation or provision of on-site power or energy solely for environmental technology manufacturing, producing or processing or environmental protection. This subsection shall apply for twenty (20) full consecutive calendar or fiscal years from the date the first paper manufacturing machine is placed in service. In the case of an environmental technology manufacturer, producer or processor who does not manufacture paper, the time period shall begin with the date the first manufacturing, processing or production equipment is placed in service.
+
+(RR) Sales or gross income derived from sales of machinery, equipment, materials and other tangible personal property used directly and predominantly to construct a qualified environmental technology manufacturing, producing or processing facility as described in A.R.S. § 41-1514.02. This subsection applies for ten (10) full consecutive calendar or fiscal years after the start of initial construction. (Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/489 -->
+<a name="489"></a>
+
+## 4-1-470 TELECOMMUNICATION SERVICES:
+
+<sub>[us-az-prescott/code/489](#489)</sub>
+
+(A) The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business of providing telecommunication services to consumers within this City.
+
+1. Telecommunication services shall include:
+
+(a) Two (2) way voice, sound, and/or video communication over a communications channel.
+
+(b) One (1) way voice, sound, and/or video transmission or relay over a communications channel.
+
+(c) Facsimile transmissions.
+
+(d) Providing relay or repeater service.
+
+(e) Providing computer interface services over a communications channel.
+
+(f) Time-sharing activities with a computer accomplished through the use of a communications channel.
+
+2. Gross income from the business activity of providing telecommunication services to consumers within this City shall include:
+
+(a) All fees for connection to a telecommunication system.
+
+(b) Toll charges, charges for transmissions, and charges for other telecommunications services; provided, that such charges relate to transmissions originating in the City and terminating in this state.
+(c) Fees charged for access to or subscription to or membership in a telecommunication system or network.
+
+(d) Charges for monitoring services relating to a security or burglar alarm system located within the City where such system transmits or receives signals or data over a communications channel.
+
+(e) Charges for telephone, fax or internet access services provided at an additional charge by a hotel business subject to taxation under Section 4-1-444.
+
+(B) Resale Telecommunication Services. Gross income from sales of telecommunication services to another provider of telecommunication services for the purpose of providing the purchaser’s customers with such service shall be exempt from the tax imposed by this section; provided, however, that such purchaser is properly licensed by the City to engage in such business.
+
+(C) Interstate Transmissions. Charges by a provider of telecommunication services for transmissions originating in the City and terminating outside the state are exempt from the tax imposed by this section.
+
+(D) (Reserved).
+
+(E) (Reserved).
+
+(F) Prepaid Calling Cards. Telecommunications services purchased with a prepaid calling card that are taxable under Section 4-1-460 are exempt from the tax imposed under this section.
+
+(G) Internet Access Services. The gross income subject to tax under this section shall not include sales of internet access services to the person’s subscribers and customers. For the purposes of this subsection:
+
+1. "Internet" means the computer and telecommunications facilities that comprise the interconnected worldwide network of networks that employ the transmission control protocol or internet protocol, or any predecessor or successor protocol, to communicate information of all kinds by wire or radio.
+
+2. "Internet access" means a service that enables users to access content, information, electronic mail or other services over the internet. Internet access does not include telecommunication services provided by a common carrier. (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+**4-1-475 TRANSPORTING FOR HIRE:**
+
+The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business of providing the following forms of transportation for hire from this City to another point within the state:
+
+(A) Transporting of persons or property by railroad; provided, however, that the tax imposed by this subsection
+shall not apply to transporting freight or property for hire by a railroad operating exclusively in this state if the transportation comprises a portion of a single shipment of freight or property, involving more than one (1) railroad, either from a point in this state to a point outside this state or from a point outside this state to a point in this state. For purposes of this subsection, "a single shipment" means the transportation that begins at the point at which one (1) of the railroads first takes possession of the freight or property and continues until the point at which one (1) of the railroads relinquishes possession of the freight or property to a party other than one (1) of the railroads.
+
+(B) Transporting of oil or natural or artificial gas through pipe or conduit.
+
+(C) Transporting of property by aircraft.
+
+(D) Transporting of persons or property by motor vehicle, including towing and the operation of private car lines, as such are defined in Article VII, Chapter 14, Title 42, Arizona Revised Statutes; provided, however, that the tax imposed by this subsection shall not apply to:
+
+1. Gross income subject to the tax imposed by Article IV, Chapter 16, Title 28, Arizona Revised Statutes.
+
+2. Gross income derived from the operation of a governmentally adopted and controlled program to provide urban mass transportation.
+
+3. (Reserved).
+
+4. (Reserved).
+
+(E) (Reserved).
+
+(F) Deductions or Exemptions. The gross proceeds of sales or gross income derived from the following sources is exempt from the tax imposed by this section:
+
+1. Income that is specifically included as the gross income of a business activity upon which another section of this article imposes a tax, that is separately stated to the customer and is taxable to the person engaged in that classification not to exceed consideration paid to the person conducting the activity.
+
+2. Income from arranging amusement or transportation when the amusement or transportation is conducted by another person not to exceed consideration paid to the amusement or transportation business.
+
+(G) The tax imposed by this section shall not include arranging transportation as a convenience to a person’s customers if that person is not otherwise engaged in the business of transporting persons, freight or property for hire. This exception does not apply to businesses that dispatch vehicles pursuant to customer orders and send the billings and receive the payments associated with that activity, including when the transportation is
+performed by third-party independent contractors. For the purposes of this subsection, "arranging" includes billing for or collecting transportation charges from a person’s customers on behalf of the persons providing the transportation. (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+<!-- section us-az-prescott/code/490 -->
+<a name="490"></a>
+
+## 4-1-480 UTILITY SERVICES:
+
+<sub>[us-az-prescott/code/490](#490)</sub>
+
+(A) The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the gross income from the business activity upon every person engaging or continuing in the business of producing, providing, or furnishing utility services, including electricity, electric lights, current, power, gas (natural or artificial), or water to:
+
+1. Consumers or ratepayers who reside within the City.
+
+2. (Reserved).
+
+(B) Exclusion of Certain Sales of Natural Gas to a Public Utility. Notwithstanding the provisions of subsection (A) of this section, the gross income derived from the sale of natural gas to a public utility for the purpose of generation of power to be transferred by the utility to its ratepayers shall be considered a retail sale of tangible personal property subject to Sections 4-1-460 and 4-1-465, and not considered gross income taxable under this section.
+
+(C) Resale Utility Services. Sales of utility services to another provider of the same utility services for the purpose of providing such utility services either to another properly licensed utility provider or directly to such purchaser’s customers or ratepayers shall be exempt and deductible from the gross income subject to the tax imposed by this section; provided, that the purchaser is properly licensed by all applicable taxing jurisdictions to engage or continue in the business of providing utility services; and further provided, that the seller maintains proper documentation, in a manner similar to that for sales for resale, of such transactions.
+
+(D) (Reserved).
+
+(E) The tax imposed by this section shall not apply to sales of utility services to a qualifying hospital, qualifying community health center or a qualifying health care organization, except when sold for use in activities resulting in gross income from unrelated business income as that term is defined in 26 U.S.C. § 512.
+
+(F) The tax imposed by this section shall not apply to sales of natural gas or liquefied petroleum gas used to propel a motor vehicle.
+
+(G) The tax imposed by this section shall not apply to:
+
+1. Revenues received by a municipally owned utility in the form of fees charged to persons constructing residential, commercial or industrial developments or connecting residential, commercial or industrial developments to a municipal utility system or systems if the fees are segregated and used only for capital
+expansion, system enlargement or debt service of the utility system or systems.
+
+2. Revenues received by any person or persons owning a utility system in the form of reimbursement or contribution compensation for property and equipment installed to provide utility access to, on or across the land of an actual utility consumer if the property and equipment become the property of the utility. This exclusion shall not exceed the value of such property and equipment.
+
+(H) The tax imposed by this section shall not apply to sales of alternative fuel, as defined in A.R.S. § 1-215, to a used oil fuel burner who has received a Department of Environmental Quality permit to burn used oil or used oil fuel under A.R.S. § 49-426 or 49-480.
+
+(I) The tax imposed by this section shall not apply to sales or other transfer of renewal energy credits or any other unit created to track energy derived from renewable energy resources. For the purposes of this subsection, "renewable energy credit" means a unit created administratively by the corporation commission or governing body of a public power utility to track kilowatt hours of electricity derived from a renewable energy resource or the kilowatt hour equivalent of conventional energy resources displaced by distributed renewable energy resources.
+
+(J) The tax imposed by this section shall not apply to the portion of gross proceeds of sales or gross income attributable to transfers of electricity by any retail electric customer owning a solar photovoltaic energy generating system to an electric distribution system, if the electricity transferred is generated by the customer’s system.
+
+(K) (Reserved). (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+<!-- section us-az-prescott/code/491 -->
+<a name="491"></a>
+
+## 4-1-485 WASTEWATER REMOVAL SERVICES:
+
+<sub>[us-az-prescott/code/491](#491)</sub>
+
+(A) The tax rate shall be an amount equal to zero percent (0%) of the gross income from the business activity upon every person engaging or continuing in the business of providing wastewater removal services by means of sewer lines or similar pipelines to:
+
+1. Consumers or rate payers who reside within the City.
+
+2. Consumers or ratepayers of this City, whether within the City or without, to the extent that this City provides such persons wastewater removal services, excluding consumers or ratepayers who are residents of another city or town which levies an equivalent excise tax upon this City for providing such wastewater removal services to such persons.
+
+(B) The tax imposed by this section shall not apply to gross income relating to the providing of wastewater removal services from a qualifying hospital, qualifying community health center or a qualifying health care organization. (Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/492 -->
+<a name="492"></a>
+
+## 4-1-500 ADMINISTRATION OF THIS CHAPTER; RULEMAKING:
+
+<sub>[us-az-prescott/code/492](#492)</sub>
+
+(A) The administration of this chapter is vested in and exercised by the City of Prescott, and except as otherwise provided, and all payments shall be made to the City of Prescott. The City may, pursuant to an intergovernmental agreement, contract with the state of Arizona Department of Revenue for the administration of the tax. In such cases, "tax collector" shall also mean the Arizona Department of Revenue, when acting as agent in administering this tax.
+
+(B) The tax collector shall prescribe the forms and procedures necessary for the administration of the taxes imposed by this chapter.
+
+(C) Except where such regulations would conflict with administrative regulations adopted by the City Council or with provisions of this chapter, all regulations on the transaction privilege tax adopted by the Arizona Department of Revenue under the authority of A.R.S. § 42-1005 shall be considered regulations of this chapter and enforceable as such.
+
+(D) Taxpayers shall be subject to the state taxpayer bill of rights (A.R.S. § 42-2051 et seq.).
+
+(E) The Unified Audit Committee shall publish uniform guidelines that interpret the model city tax code and that apply to all cities and towns that have adopted the model city tax code as provided by A.R.S. § 42-6005.
+
+1. Prior to finalization of uniform guidelines that interpret the model city tax code, the Unified Audit Committee shall disseminate draft guidelines for public comment.
+
+2. Pursuant to A.R.S. § 42-6005(D), when the state statutes and the model city tax code are the same and where the Arizona Department of Revenue has issued written guidance, the Department’s interpretation is binding on cities and towns. (Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/493 -->
+<a name="493"></a>
+
+## 4-1-510 DIVULGING OF INFORMATION PROHIBITED; EXCEPTIONS ALLOWING DISCLOSURE:
+
+<sub>[us-az-prescott/code/493](#493)</sub>
+
+(A) Except as specifically provided, it shall be unlawful for any official or employee of the City to make known information obtained pursuant to this chapter concerning the business financial affairs or operations of any person.
+
+(B) The City Council may authorize an examination of any return or audit of a specific taxpayer made pursuant to this chapter by authorized agents of the federal government, the state of Arizona, or any political subdivisions.
+
+(C) The tax collector may provide to an Arizona county, city, or town any information concerning any taxes imposed in this chapter relative to the taxing ordinances of that county, city, or town.
+
+(D) Successors, receivers, trustees, personal representatives, executors, guardians, administrators, and
+assignees, if directly interested, may be given information by the tax collector as to the items included in the measure and amounts of any unpaid tax, interest, and penalties required to be paid.
+
+(E) Upon a written direction by the City Attorney or other legal advisor to the City designated by the City Council, officials or employees of the City may divulge the amount and source of income, profits, leases, or expenditures disclosed in any return or report, and the amount of such delinquent and unpaid tax, penalty, or interest, to a private collection agency having a written collection agreement with the City.
+
+(F) The tax collector shall provide information to appropriate representatives of any Arizona city or City to comply with the provisions of A.R.S. §§ 42-6003, 42-6005, and 42-6056.
+
+(G) The tax collector may provide information to authorized agents of any other Arizona governmental agency involving the allocation of taxes imposed by Section 4-1-435 upon publishing and distribution of periodicals.
+
+(H) The tax collector may provide information regarding the enforcement and collection of taxes imposed by this chapter to any governmental agency with which the City has an agreement. (Ord. 2019-1679, 7-9-2019)
+
+**4-1-515 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-516 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-517 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-520 REPORTING AND PAYMENT OF TAX:**
+
+(A) The taxpayer shall be required to use the report form authorized by the tax collector and shall mail or deliver the same, together with remittance for the amount of tax due, payable to the City of Prescott, to the tax collector or any City representative or agent authorized to receive such payment. The tax return shall be signed by the taxpayer or his authorized agent, and such signature shall be evidence that the person signing the return verifies the accuracy of the information supplied in the return.
+
+(B) Payment. If payment is made in any form other than United States legal tender, the tax obligation shall not be satisfied until the payment has been honored in funds.
+
+(C) Requirement of Security. If a taxpayer has remitted payment in the form of a check or other form of draw upon a bank or third party and such remittance has not been honored in funds, the tax collector may demand security for future payments.
+
+(D) Method of Reporting. Each taxpayer shall elect to report on either a cash receipts basis or an accrual basis
+and shall indicate the choice on the privilege license application. A taxpayer shall not change his reporting method without receiving prior written approval by the tax collector.
+
+1. Taxpayers must report all gross income subject to the tax using the same basis of reporting.
+
+2. Taxes imposed upon construction contracting shall be reported as follows:
+
+(a) Construction contractors shall report on either a progressive billing ("accrual") basis or cash receipts basis.
+
+(b) Speculative builders shall report the gross income derived from sale of improved real property at close of escrow or at transfer of title or possession, whichever occurs earlier.
+
+(c) Owner-builders who are not speculative builders shall report taxable amounts as provided in Section 4-1-417. (Ord. 2019-1679, 7-9-2019)
+
+**4-1-530 WHEN TAX DUE; WHEN DELINQUENT; VERIFICATION OF RETURN; EXTENSIONS:**
+
+(A) Except as otherwise specified in this section, the taxes levied under this chapter shall be due, payable, and delinquent on the dates specified for the state transaction privilege taxes in A.R.S. § 42-5014. The taxpayer shall report on the taxes imposed by this chapter at such frequency to be identical to the taxpayer’s reporting frequency for the reporting of state transaction privilege taxes.
+
+(B) (Reserved).
+
+(C) (Reserved).
+
+(D) (Reserved).
+
+(E) The tax collector may for good cause extend the date for making any return required under the provisions of this section as prescribed by A.R.S. § 42-1107. (Ord. 2019-1679, 7-9-2019)
+
+**4-1-540 INTEREST AND CIVIL PENALTIES:**
+
+Any taxpayer who shall have failed to timely pay any taxes imposed by this chapter, or file a report for the same in a timely manner, or fail or refuse to allow examination of records by the tax collector, shall be subject to any interest or civil penalties on such tax in like manner as such interest and penalties are provided in A.R.S. §§ 42-1123 and 42-1125 for the state transaction privilege tax.
+
+(A) (Reserved).
+
+(B) (Reserved).
+
+(C) (Reserved).
+(D) (Reserved).
+
+(E) (Reserved).
+
+(F) (Reserved).
+
+(G) (Reserved).
+
+(H) (Reserved).
+
+(I) (Reserved). (Ord. 2019-1679, 7-9-2019)
+
+**4-1-541 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-542 PROSPECTIVE APPLICATION OF NEW LAW OR INTERPRETATION OR APPLICATION OF LAW:**
+
+(A) Unless expressly authorized by law, the tax collector shall not apply any newly enacted legislation retroactively or in a manner that will penalize a taxpayer for complying with prior law.
+
+(B) If the tax collector adopts a new interpretation or application of any provision of this chapter or determines that any provision applies to a new or additional category or type of business and the change in interpretation or application is not due to a change in the law:
+
+1. The change in interpretation or application applies prospectively only unless it is favorable to taxpayers.
+
+2. The tax collector shall not assess any tax, penalty or interest retroactively based on the change in interpretation or application.
+
+(C) For purposes of subsection (B) of this section, "new interpretation or application" includes policies and procedures which differ from established interpretations of this chapter.
+
+(D) (Reserved). (Ord. 2019-1679, 7-9-2019)
+
+**4-1-545 DEFICIENCIES; WHEN INACCURATE RETURN IS FILED; WHEN NO RETURN IS FILED; ESTIMATES:**
+
+(A) If a taxpayer has failed to file a return or if the tax collector is not satisfied with the return or payment of tax required, the tax collector may redetermine the tax due, plus penalties and interest, and notify the taxpayer, as provided and prescribed by A.R.S. §§ 42-1108 and 42-1109.
+
+1. (Reserved).
+2. (Reserved).
+
+(B) Estimates by the Tax Collector. Any estimate made by the tax collector is to be made on a reasonable basis. The existence of another reasonable basis of estimation does not, in any way, invalidate the tax collector’s estimate. It is the responsibility of the taxpayer to prove that the tax collector’s estimate is not reasonable and correct, by providing sufficient documentation of the type and form required by this chapter or satisfactory to the tax collector. (Ord. 2019-1679, 7-9-2019)
+
+4-1-546 RESERVED:
+
+(Ord. 2019-1679, 7-9-2019)
+
+4-1-550 LIMITATION PERIODS:
+
+(A) Except as provided elsewhere in this chapter, deficiency assessments for the taxes imposed by this chapter must be issued within the limitation periods prescribed in A.R.S. § 42-1104, and must meet the provisions of A.R.S. § 42-1108.
+
+(B) (Reserved).
+
+(C) In cases of failure to file a return or a false or fraudulent return, the limitation period shall be as prescribed in A.R.S. § 42-1109.
+
+(D) Special Provisions Relating to Owner-Builders. The limitation for an owner-builder subject to the tax as prescribed in Section 4-1-417 shall be based upon the date such tax liability is reportable or was reported, as provided in Section 4-1-417. (Ord. 2019-1679, 7-9-2019)
+
+4-1-553 RESERVED:
+
+(Ord. 2019-1679, 7-9-2019)
+
+4-1-555 TAX COLLECTOR MAY EXAMINE BOOKS AND OTHER RECORDS; FAILURE TO PROVIDE RECORDS:
+
+(A) The tax collector may require the taxpayer to provide and may examine any books, records, or other documents of any person who, in the opinion of the tax collector, might be liable for any tax under this chapter, for any periods available to him under Section 4-1-550.
+
+(B) (Reserved).
+
+(C) (Reserved).
+
+(D) The tax collector may use any generally accepted auditing procedures, including sampling techniques, to determine the correct tax liability of any taxpayer. The tax collector shall ensure that the procedures used are in accordance with generally accepted auditing standards.
+(E) The fact that the taxpayer has not maintained or provided such books and records which the tax collector considers necessary to determine the tax liability of any person does not preclude the tax collector from making any assessment. In such cases, the tax collector is authorized to use estimates, projections, or samplings, to determine the correct tax. The provisions of Section 4-1-545(B), concerning estimates, shall apply.
+
+(F) (Reserved). (Ord. 2019-1679, 7-9-2019)
+
+**4-1-556 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-560 ERRONEOUS PAYMENT OF TAX; CREDITS AND REFUNDS; LIMITATIONS:**
+
+(A) Except as provided in Section 4-1-565, the period within which a claim, meeting the requirements of subsection (C) of this section, for credit may be filed, or refund allowed or made if no claim is filed, shall be as provided in A.R.S. §§ 42-1106 and 42-1118. For purposes of this section, "claimant" means a taxpayer that has paid a tax imposed under this article and has submitted a credit or refund claim under this section. Except where the taxpayer has granted a customer a power of attorney to pursue a credit or refund claim on the taxpayer’s behalf, claimant does not include any customer of such taxpayer, whether or not the claimant collected the tax from customers by separately stated itemization.
+
+(B) (Reserved).
+
+(C) A credit or refund claim submitted by a claimant for credit or refund of any taxes, penalties, or interest paid must be in writing and:
+
+1. Identify the name, address and City tax identification number of the taxpayer; and
+
+2. Identify the dollar amount of the credit or refund requested; and
+
+3. Identify the specific tax period involved; and
+
+4. Identify the specific grounds upon which the claim is based.
+
+(D) (Reserved).
+
+(E) (Reserved).
+
+(F) Interest shall be allowed on the overpayment of tax for any credit or refund authorized pursuant to this section at the rate and in the manner set forth in Section 4-1-540. Interest shall be calculated from the date the tax collector receives the claimant’s written claim meeting the requirements of subsection (C) of this section.
+
+(G) The denial of a refund by the tax collector is subject to the provisions of A.R.S. § 42-1119.
+(H) Claimants shall be subject to the state taxpayer bill of rights (A.R.S. § 42-2051 et seq.), except that reasonable fees and other costs may be awarded and are not subject to the monetary limitations of A.R.S. § 42-2064 if the tax collector’s position was not substantially justified or was brought for the purpose of harassing the claimant, frustrating the credit or refund process or delaying the credit or refund. For the purposes of this section, "reasonable fees and other costs" means fees and other costs that are based on prevailing market rates for the kind and quality of the furnished services, not to exceed the amounts actually paid for expert witnesses, the cost of any study, analysis, report, test, project or computer program that is found to be necessary to prepare the claimant’s case and necessary fees for attorneys or other representatives.
+
+(I) (Reserved).
+
+(J) Any refund paid under the provisions of this section shall be paid from the privilege tax revenue accounts. (Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/494 -->
+<a name="494"></a>
+
+## 4-1-565 PAYMENT OF TAX BY THE INCORRECT TAXPAYER OR TO THE INCORRECT ARIZONA CITY OR TOWN:
+
+<sub>[us-az-prescott/code/494](#494)</sub>
+
+(A) When it is determined that taxes have been reported and paid to the City by the wrong taxpayer, any taxes erroneously paid shall be transferred by the City to the privilege tax account of the person who actually owes and should have paid such taxes; provided, that the City receives an assignment and waiver signed by both the person who actually paid the tax and the person who should have paid the tax.
+
+(B) An assignment and waiver provided under this section must:
+
+1. Identify the name and City privilege license number of the person who erroneously paid the tax and the person who should have paid the tax.
+
+2. Provide that the person who erroneously paid the tax waives any right such person may have to a refund of the taxes erroneously paid.
+
+3. Authorize the City Treasurer to transfer the erroneously paid tax to the privilege tax account of the person who should have paid the tax.
+
+(C) When it is determined that taxes have been reported and paid to the wrong Arizona city or town, such taxes shall be remitted to the correct city or town; provided, that the city or town to whom the taxes were erroneously paid receives an assignment and waiver signed by both the person who actually paid the tax and the person who should have paid the tax. Where the person who actually paid the tax and the person who should have paid the tax are one and the same, no assignment and waiver need be provided. The City shall neither pay nor charge any interest or penalty on any overpayment or underpayment except such interest and penalty actually paid by the taxpayer relating to such tax.
+(D) This section in no way limits or restricts the applicability of any remedies which may otherwise be available under A.R.S. § 42-6003. The limitations and procedures set forth in A.R.S. § 42-6003 shall apply to all payments under this section.
+
+(E) When reference is made in this section to this City or an Arizona city or town, and payments made to or requested from this City or an Arizona city or town, the provisions shall be applicable to the Arizona Department of Revenue when it is acting for or on behalf of this City or an Arizona city or town. (Ord. 2019-1679, 7-9-2019)
+
+4-1-567 RESERVED:
+
+(Ord. 2019-1679, 7-9-2019)
+
+4-1-570 ADMINISTRATIVE REVIEW; PETITION FOR HEARING OR FOR REDETERMINATION; FINALITY OF ORDER:
+
+(A) Closing agreements between the tax collector and a taxpayer have no force of law unless made in accordance with the provisions of A.R.S. § 42-1113.
+
+(B) Administrative Review.
+
+1. Petitions of appeal shall be made to, and hearings shall be conducted by, the Arizona Department of Revenue, in accordance with the provisions of A.R.S. § 42-1251, as modified by Section 4-1-571.
+
+2. (Reserved).
+
+3. (Reserved).
+
+4. (Reserved).
+
+5. Hearings shall be held by the Arizona Department of Revenue in accordance with the provisions of A.R.S. § 42-1251. The Department’s decision may be appealed to the state Board of Tax Appeals, in accordance with the provisions of A.R.S. § 42-1253.
+
+6. (Reserved).
+
+7. (Reserved).
+
+8. (Reserved).
+
+(C) (Reserved).
+
+(D) (Reserved).
+
+(E) Taxpayers shall be subject to the state taxpayer bill of rights (A.R.S. § 42-2051 et seq.). (Ord. 2019-1679, 7-
+**4-1-571 JEOPARDY ASSESSMENTS:**
+
+(A) If the tax collector believes that collection of any amounts imposed by this chapter will be jeopardized by delay, he shall issue notice to the taxpayer in accordance with the provisions of A.R.S. § 42-1111.
+
+(B) In cases where such jeopardy notice has been issued, the taxpayer must meet the provisions of A.R.S. § 42-1111, concerning appeals of jeopardy assessments, before any request for administrative review shall be honored. Any bond or collateral that may be required shall meet the provisions of A.R.S. § 42-1102.
+
+(C) (Reserved).
+
+(D) (Reserved).
+
+(E) (Reserved). (Ord. 2019-1679, 7-9-2019)
+
+**4-1-572 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-575 JUDICIAL REVIEW:**
+
+(A) Appeal of a State Board of Tax Appeals decision to the courts is valid only if all the provisions of A.R.S. § 42-1254 are met.
+
+(B) (Reserved).
+
+(C) (Reserved).
+
+(D) (Reserved).
+
+(E) The City has the burden of proof by a preponderance of the evidence in any court proceeding regarding any factual issue relevant to ascertaining the tax liability of a taxpayer. This subsection does not abrogate any requirement of this chapter that requires a taxpayer to substantiate an item of gross income, exclusion, exemption, deduction, or credit. This subsection applies to a factual issue if a preponderance of the evidence demonstrates that:
+
+1. The taxpayer asserts a reasonable dispute regarding the issue.
+
+2. The taxpayer has fully cooperated with the tax collector regarding the issue, including providing within a reasonable period of time access to and inspection of all witnesses, information and documents within the taxpayer’s control, as reasonably requested by the tax collector.
+
+3. The taxpayer has kept and maintained records as required by the town.
+(F) The issuance of an adjusted or corrected assessment or notice of refund due to the taxpayer, where made by the tax collector pursuant to the decision of the hearing officer, shall not be deemed an acquiescence by the town or the tax collector in said decision, nor shall it constitute a bar or estoppel to the institution of an action or counterclaim by the town to recover any amounts claimed to be due to it by virtue of the original assessment.
+
+(G) After the initiation of any action in the appropriate court by either party, the opposite party may file such counterclaim as would be allowed pursuant to the Arizona Rules of Civil Procedure. (Ord. 2019-1679, 7-9-2019)
+
+**4-1-577 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-578 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-580 CRIMINAL PENALTIES:**
+
+(A) It is unlawful for any person to knowingly or willfully:
+
+1. Fail or refuse to make any return required by this chapter.
+
+2. Fail to remit as and when due the full amount of any tax or additional tax or penalty and interest thereon.
+
+3. Make or cause to be made a false or fraudulent return.
+
+4. Make or cause to be made a false or fraudulent statement in a return, in written support of a return, or to demonstrate or support entitlement to a deduction, exclusion, or credit or to entitle the person to an allocation or apportionment or receipts subject to tax.
+
+5. Fail or refuse to permit any lawful examination of any book, account, record, or other memorandum by the tax collector.
+
+6. Fail or refuse to remit any tax collected by such person from his customer to the tax collector before the delinquency date next following such collection.
+
+7. Advertise or hold out to the public in any manner, directly or indirectly, that any tax imposed by this chapter, as provided in this chapter, is not considered as an element in the price to the consumer.
+
+8. Fail or refuse to obtain a privilege license or to aid or abet another in any attempt to intentionally refuse to obtain such a license or evade the license fee.
+
+9. Reproduce, forge, falsify, fraudulently obtain or secure, or aid or abet another in any attempt to
+reproduce, forge, falsify, or fraudulently obtain or secure, an exemption from taxes imposed by this chapter.
+
+(B) The violation of any provision of subsection (A) of this section shall constitute a Class One misdemeanor.
+
+(C) In addition to the foregoing penalties, any person who shall knowingly swear to or verify any false or fraudulent statement, with the intent aforesaid, shall be guilty of the offense of perjury and on conviction thereof shall be punished in the manner provided by law. (Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/495 -->
+<a name="495"></a>
+
+## 4-1-590 CIVIL ACTIONS:
+
+<sub>[us-az-prescott/code/495](#495)</sub>
+
+(A) Liens.
+
+1. Any tax, penalty, or interest imposed under this chapter which has become final, as provided in this chapter, shall become a lien when the City perfects a notice and claim of lien setting forth the name of the taxpayer, the amount of the tax, penalty, and interest, the period or periods for which the same is due, and the date of accrual thereof, the amount of the recording costs by the county recorder in any county in which the taxpayer owns real property and the documentation and lien processing fees imposed by the City Council and further, stating that the City claims a lien therefor.
+
+2. The notice of claim of lien shall be signed by the tax collector under his official seal or the official seal of the City, and, with respect to real property, shall be recorded in the office of the county recorder of any county in which the taxpayer owns real property, and, with respect to personal property shall be filed in the office of the Secretary of State. After the notice and claim of lien is recorded or filed, the taxes, penalties, interest and recording costs and lien processing fees referred to above in the amounts specified therein shall be a lien on all real property of the taxpayer located in such county where recorded, and all tangible personal property of the taxpayer within the state, superior to all other liens and assessments recorded or filed subsequent to the recording or filing of the notice and claim of lien.
+
+3. Every tax and any increases, interest, penalties, and recording costs and lien processing fees referred to above shall become from the time the same is due and payable a personal debt from the person liable to the City, but shall be payable to and recoverable by the tax collector and which may be collected in the manner set forth in subsection (B) of this section.
+
+4. Any lien perfected pursuant to this section shall, upon payment of the taxes, penalties, interest, recording costs and lien processing fees referred to above and lien release fees imposed by the county recorder in any county in which the lien was recorded, thereby, be released by the tax collector in the same manner as mortgages and judgments are released. The tax collector may, at his sole discretion, release a lien in part, that is, against only specified property, for partial payment of monies due the City.
+
+(B) Actions to Recover Tax. The Arizona Department of Revenue, or any agent or representative authorized by
+that Department, may bring action, in the name of the City, to recover taxes as provided in A.R.S. § 42-1114.
+(Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/496 -->
+<a name="496"></a>
+
+## 4-1-595 COLLECTION OF TAXES WHEN THERE IS SUCCESSION IN AND/OR CESSATION OF BUSINESS:
+
+<sub>[us-az-prescott/code/496](#496)</sub>
+
+(A) In addition to any remedy provided elsewhere in this City Code that may apply, the tax collector may apply the provisions of subsections (B) through (D) of this section concerning the collection of taxes when there is succession in and/or cessation of business.
+
+(B) The taxes imposed by this chapter are a lien on the property of any person subject to this chapter who sells his business or stock of goods, or quits his business, if the person fails to make a final return and payment of the tax within fifteen (15) days after selling or quitting his business.
+
+(C) Any person who purchases, or who acquires by foreclosure, by sale under trust deed or warranty deed in lieu of foreclosure, or by any other method, improved real property or a portion of improved real property for which the privilege tax imposed by this chapter has not been paid shall be responsible for payment of such tax as a speculative builder or owner-builder, as provided in Sections 4-1-416 and 4-1-417.
+
+1. Any person who is a creditor or an affiliate of creditor, who acquires improved real property directly or indirectly from the creditor’s debtor by any means set forth in this subsection, shall pay the tax based on the amount received by the creditor or its affiliate in a subsequent sale of such improved real property to a party unrelated to the creditor, regardless of when such subsequent sale takes place. Such tax shall be due in the month following the month in which the sale of the improved real property by the creditor or its affiliate occurs. Notwithstanding the foregoing, if the real property meets the definition of partially improved residential real property in Section 4-1-416(A)4 and all of the requirements of Section 4-1-416(B)4 are met by the parties to the subsequent sale transaction, then the tax shall not apply to the subsequent sale.
+
+2. In the event a creditor or its affiliate uses the acquired improved real property for any business purpose, other than operating the property in the manner in which it was operated, or was intended to be operated, before the acquisition or in any other manner unrelated to selling the property, the tax shall be due. The gross income upon which the tax shall be determined pursuant to Sections 4-1-416 and 4-1-417 shall be the fair market value of the improved real property as of the date of acquisition. The tax shall be due in the month following the month in which such first business use occurs. When applicable, the credit bid shall be deemed to be the fair market value of the property as of the date of acquisition.
+
+3. Once the subsequent sale by the creditor or its affiliate has occurred and the creditor or its affiliate has paid the tax due from it pursuant to this subsection, neither the creditor nor its affiliate, nor any future owner, shall be liable for any outstanding tax, penalties or interest that may continue to be due from the debtor based on the transfer from the debtor to the creditor or its affiliate.
+
+4. If the tax liability imposed by either Section 4-1-416 or 4-1-417 on the transfer of the improved real
+property to the creditor or its affiliate, or any part thereof, is paid to the tax collector by the debtor subsequent to payment of the tax by the creditor or its affiliate, the amount so paid may constitute a credit, as equitably determined by the tax collector in good faith, against the tax imposed on the creditor or its affiliate by either subsection (C)1 or 2 of this section.
+
+5. Notwithstanding anything in this chapter to the contrary, if a creditor or its affiliate is subject to tax as described in subsection (C)1 or 2 of this section and such creditor or affiliate has not previously been required to be licensed, such creditor or affiliate shall become licensed no later than the date on which the tax is due.
+
+(D) A person’s successors or assignees shall withhold from the purchase money an amount sufficient to cover the taxes required to be paid, and interest or penalties due and payable, until the former owner produces a receipt from the tax collector showing that all City tax has been paid or a certificate stating that no amount is due as then shown by the records of the tax collector. The tax collector shall respond to a request from the seller for a certificate within fifteen (15) days by either providing the certificate or a written notice stating why the certificate cannot be issued.
+
+1. If a subsequent audit shows a deficiency arising before the sale of the business, the deficiency is an obligation of the seller and does not constitute a liability against a buyer who has received a certificate from the tax collector.
+
+2. If the purchaser of a business or stock of goods fails to obtain a certificate as provided by this section, he is personally liable for payment of the amount of taxes required to be paid by the former owner on account of the business so purchased, with interest and penalties accrued by the former owner or assignees. (Ord. 2019-1679, 7-9-2019)
+
+4-1-596 RESERVED:
+
+(Ord. 2019-1679, 7-9-2019)
+
+4-1-597 RESERVED:
+
+(Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/497 -->
+<a name="497"></a>
+
+## ARTICLE VI – USE TAX
+
+<sub>[us-az-prescott/code/497](#497)</sub>
+
+4-1-600 USE TAX: DEFINITIONS:
+
+For the purposes of this article only, the following definitions shall apply, in addition to the definitions provided in Article I of this chapter:
+
+"Acquire (for storage or use)" means purchase, rent, lease, or license for storage or use.
+
+"Retailer" also means any person selling, renting, licensing for use, or leasing tangible personal property under
+circumstances which would render such transactions subject to the taxes imposed in Article IV of this chapter, if such transactions had occurred within this City.
+
+"Storage (within the City)" means the keeping or retaining of tangible personal property at a place within the City for any purpose, except for those items acquired specifically and solely for the purpose of sale, rental, lease, or license for use in the regular course of business or for the purpose of subsequent use solely outside the City.
+
+"Use (of tangible personal property)" means consumption or exercise of any other right or power over tangible personal property incident to the ownership thereof except the holding for the sale, rental, lease, or license for use of such property in the regular course of business. (Ord. 2019-1679, 7-9-2019)
+
+**4-1-601 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-602 RESERVED:**
+
+(Ord. 2019-1679, 7-9-2019)
+
+**4-1-610 USE TAX: IMPOSITION OF TAX; PRESUMPTION:**
+
+(A) There is hereby levied and imposed, subject to all other provisions of this chapter, an excise tax on the storage or use in the City of tangible personal property, for the purpose of raising revenue to be used in defraying the necessary expenses of the City, such taxes to be collected by the tax collector.
+
+(B) The tax rate shall be at an amount equal to two and ninety-five hundredths percent (2.95%) of the:
+
+1. Cost of tangible personal property except jet fuel acquired from a retailer, upon every person storing or using such property in this City.
+
+2. Gross income from the business activity upon every person meeting the requirements of Section 4-1-620(B) or (C) who is engaged or continuing in the business activity of sales, rentals, leases, or licenses of tangible personal property to persons within the City for storage or use within the City, to the extent that tax has been collected upon such transaction.
+
+3. Cost of the tangible personal property provided under the conditions of a warranty, maintenance, or service contract.
+
+4. Cost of complimentary items provided to patrons without itemized charge by a restaurant, hotel, or other business.
+
+5. Cost of food consumed by the owner or by employees or agents of the owner of a restaurant or bar subject to the provisions of Section 4-1-455.
+(C) It shall be presumed that all tangible personal property acquired by any person who at the time of such acquisition resides in the City is acquired for storage or use in this City, until the contrary is established by the taxpayer.
+
+(D) Exclusions. For the purposes of this article, the acquisition of the following shall not be deemed to be the purchase, rental, lease, or license of tangible personal property for storage or use within the City:
+
+1. Stocks, bonds, options, or other similar materials.
+
+2. Lottery tickets or shares sold pursuant to Article I, Chapter 5, Title 5, Arizona Revised Statutes.
+
+3. Platinum, bullion, or monetized bullion, except minted or manufactured coins transferred or acquired primarily for their numismatic value as prescribed by regulation.
+
+(E) (Reserved).
+
+(F) Additional Imposition. The tax rate shall be at an amount equal to one and one-half cents ($0.015) per gallon of jet fuel upon every person storing or using such property in this City. (Ord. 2019-1679, 7-9-2019; Ord. 2025-1882, 1-14-2025)
+
+<!-- section us-az-prescott/code/498 -->
+<a name="498"></a>
+
+## 4-1-620 USE TAX: LIABILITY FOR TAX:
+
+<sub>[us-az-prescott/code/498](#498)</sub>
+
+The following persons shall be deemed liable for the tax imposed by this article; and such liability shall not be extinguished until the tax has been paid to this City, except that a receipt from a retailer separately charging the tax imposed by this chapter is sufficient to relieve the person acquiring such property from further liability for the tax to which the receipt refers:
+
+(A) Any person who acquires tangible personal property from a retailer, whether or not such retailer is located in this City, when such person stores or uses said property within the City.
+
+(B) Any retailer not located within the City, selling, renting, leasing, or licensing tangible personal property for storage or use of such property within the City, may obtain a license from the tax collector and collect the use tax on such transactions. Such retailer shall be liable for the use tax to the extent such use tax is collected from his customers.
+
+(C) Every agent within the City of any retailer not maintaining an office or place of business in this City, when such person sells, rents, leases, or licenses tangible personal property for storage or use in this City shall, at the time of such transaction, collect and be liable for the tax imposed by this article upon the storage or use of the property so transferred, unless such retailer or agent is liable for an equivalent excise tax upon the transaction.
+
+(D) Any person who acquires tangible personal property from a retailer located in the City and such person
+claims to be exempt from the City privilege or use tax at the time of the transaction, and upon which no City privilege tax was charged or paid, when such claim is not sustainable.
+
+(E) Every person storing or using tangible personal property under the conditions of a warranty, maintenance, or service contract. (Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/499 -->
+<a name="499"></a>
+
+## 4-1-630 USE TAX: RECORDKEEPING REQUIREMENTS:
+
+<sub>[us-az-prescott/code/499](#499)</sub>
+
+All deductions, exclusions, exemptions, and credits provided in this article are conditional upon adequate proof of documentation as required by Article III of this chapter or elsewhere in this chapter. (Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/500 -->
+<a name="500"></a>
+
+## 4-1-640 USE TAX: CREDIT FOR EQUIVALENT EXCISE TAXES PAID ANOTHER JURISDICTION:
+
+<sub>[us-az-prescott/code/500](#500)</sub>
+
+In the event that an equivalent excise tax has been levied and paid upon tangible personal property which is acquired to be stored or used within this City, full credit for any and all such taxes so paid shall be allowed by the tax collector but only to the extent use tax is imposed upon that transaction by this article. (Ord. 2019-1679, 7-9-2019)
+
+<!-- section us-az-prescott/code/501 -->
+<a name="501"></a>
+
+## 4-1-650 USE TAX: EXCLUSION WHEN ACQUISITION SUBJECT TO USE TAX IS TAXED OR TAXABLE ELSEWHERE IN THIS CHAPTER; LIMITATION:
+
+<sub>[us-az-prescott/code/501](#501)</sub>
+
+The tax levied by this article does not apply to the storage or use in this City of tangible personal property acquired in this City, the gross income from the sale, rental, lease, or license of which were included in the measure of the tax imposed by Article IV of this chapter; provided, however, that any person who has acquired tangible personal property from a vendor in this City without paying the City privilege tax because of a representation to the vendor that the property was not subject to such tax, when such claim is not sustainable, may not claim the exclusion from such use tax provided by this section. (Ord. 2019-1679, 7-9-2019)

@@ -1,0 +1,679 @@
+{
+ "us-ca-plumas-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1751,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code amendment guidelines, numbering, repeals, savings clauses, effective date",
+    "first": 26,
+    "last": 43,
+    "sections": 12
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code construction, prohibited acts, prisoner labor, notices to appear, cannabis abatement, administrative hearings",
+    "first": 55,
+    "last": 143,
+    "sections": 89
+   },
+   {
+    "key": "2",
+    "file": "02-county-officers-and-boards.md",
+    "label": "Title 2. County officers and boards",
+    "name": "County officers and boards",
+    "about": "Officer terms, meeting times, retirement contributions, planning agency, grand jurors",
+    "first": 177,
+    "last": 280,
+    "sections": 97
+   },
+   {
+    "key": "3",
+    "file": "03-purchasing-and-sales-tax.md",
+    "label": "Title 3. Purchasing and sales tax",
+    "name": "Purchasing and sales tax",
+    "about": "Purchasing rules, informal bids, sales tax, tax reporting, property tax reassessments",
+    "first": 295,
+    "last": 399,
+    "sections": 105
+   },
+   {
+    "key": "4",
+    "file": "04-emergencies-roads-and-parks-1.md",
+    "label": "Title 4. Emergencies, roads and parks (part 1 of 2)",
+    "name": "Emergencies, roads and parks",
+    "about": "Fire hazards, emergency plans, road encroachments, parking limits, speed limits, off-road vehicles",
+    "part": 1,
+    "parts": 2,
+    "first": 424,
+    "last": 513,
+    "sections": 86
+   },
+   {
+    "key": "4",
+    "file": "04-emergencies-roads-and-parks-2.md",
+    "label": "Title 4. Emergencies, roads and parks (part 2 of 2)",
+    "name": "Emergencies, roads and parks",
+    "about": "Park rules, alcohol bans, alarm permits, fire debris removal, hazard tree removal",
+    "part": 2,
+    "parts": 2,
+    "first": 514,
+    "last": 556,
+    "sections": 42
+   },
+   {
+    "key": "5",
+    "file": "05-licenses-permits-and-taxes-1.md",
+    "label": "Title 5. Licenses, permits and taxes (part 1 of 2)",
+    "name": "Licenses, permits and taxes",
+    "about": "Licenses and permits, foster home care, transient occupancy tax, firearm areas, tree-cutting notices",
+    "part": 1,
+    "parts": 2,
+    "first": 571,
+    "last": 668,
+    "sections": 96
+   },
+   {
+    "key": "5",
+    "file": "05-licenses-permits-and-taxes-2.md",
+    "label": "Title 5. Licenses, permits and taxes (part 2 of 2)",
+    "name": "Licenses, permits and taxes",
+    "about": "Bingo, public authority, strategic plan, children and families trust fund, tobacco licenses",
+    "part": 2,
+    "parts": 2,
+    "first": 669,
+    "last": 722,
+    "sections": 54
+   },
+   {
+    "key": "6",
+    "file": "06-animals-sewage-and-waste-1.md",
+    "label": "Title 6. Animals, sewage and waste (part 1 of 3)",
+    "name": "Animals, sewage and waste",
+    "about": "Animal licenses, quarantine, wild animal permits, impounds, onsite septic systems",
+    "part": 1,
+    "parts": 3,
+    "first": 737,
+    "last": 823,
+    "sections": 85
+   },
+   {
+    "key": "6",
+    "file": "06-animals-sewage-and-waste-2.md",
+    "label": "Title 6. Animals, sewage and waste (part 2 of 3)",
+    "name": "Animals, sewage and waste",
+    "about": "Solid waste permits, garbage collection, recycling services, hazardous materials, camping at Lake Davis",
+    "part": 2,
+    "parts": 3,
+    "first": 824,
+    "last": 894,
+    "sections": 67
+   },
+   {
+    "key": "6",
+    "file": "06-animals-sewage-and-waste-3.md",
+    "label": "Title 6. Animals, sewage and waste (part 3 of 3)",
+    "name": "Animals, sewage and waste",
+    "about": "Septic and sewage areas, water supply, shared water supply, inspections, permit revocation",
+    "part": 3,
+    "parts": 3,
+    "first": 895,
+    "last": 941,
+    "sections": 46
+   },
+   {
+    "key": "7",
+    "file": "07-franchises-and-public-property.md",
+    "label": "Title 7. Franchises and public property",
+    "name": "Franchises and public property",
+    "about": "Use of roads, airport rules, property damage, underground utilities, utility franchises, indemnification",
+    "first": 946,
+    "last": 1016,
+    "sections": 70
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-flood-codes-1.md",
+    "label": "Title 8. Building and flood codes (part 1 of 2)",
+    "name": "Building and flood codes",
+    "about": "California building standards, dangerous buildings, flammable vegetation, flood maps, notices, enforcement",
+    "part": 1,
+    "parts": 2,
+    "first": 1031,
+    "last": 1134,
+    "sections": 95
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-flood-codes-2.md",
+    "label": "Title 8. Building and flood codes (part 2 of 2)",
+    "name": "Building and flood codes",
+    "about": "Nuisance abatement hearings and costs, flood zone regulations, construction rules, fees",
+    "part": 2,
+    "parts": 2,
+    "first": 1135,
+    "last": 1154,
+    "sections": 20
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-land-use-1.md",
+    "label": "Title 9. Zoning and land use (part 1 of 8)",
+    "name": "Zoning and land use",
+    "about": "Zoning definitions, accessory dwellings, cannabis, manufactured homes, schools, streets, zoning plan maps",
+    "part": 1,
+    "parts": 8,
+    "first": 1210,
+    "last": 1389,
+    "sections": 169
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-land-use-2.md",
+    "label": "Title 9. Zoning and land use (part 2 of 8)",
+    "name": "Zoning and land use",
+    "about": "Temporary occupancy, nonconforming uses, zoning hearings, public nuisance abatement, height and sign standards",
+    "part": 2,
+    "parts": 8,
+    "first": 1390,
+    "last": 1494,
+    "sections": 103
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-land-use-3.md",
+    "label": "Title 9. Zoning and land use (part 3 of 8)",
+    "name": "Zoning and land use",
+    "about": "Zone rules for parking, uses, signs, yards and height in commercial and industrial zones",
+    "part": 3,
+    "parts": 8,
+    "first": 1495,
+    "last": 1629,
+    "sections": 132
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-land-use-4.md",
+    "label": "Title 9. Zoning and land use (part 4 of 8)",
+    "name": "Zoning and land use",
+    "about": "Mobile home and business zones, wireless facility rules, permits, design standards",
+    "part": 4,
+    "parts": 8,
+    "first": 1630,
+    "last": 1652,
+    "sections": 23
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-land-use-5.md",
+    "label": "Title 9. Zoning and land use (part 5 of 8)",
+    "name": "Zoning and land use",
+    "about": "Backyard chicken limits, irrigation, event permits, Williamson Act land, subdivision maps",
+    "part": 5,
+    "parts": 8,
+    "first": 1653,
+    "last": 1750,
+    "sections": 93
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-land-use-6.md",
+    "label": "Title 9. Zoning and land use (part 6 of 8)",
+    "name": "Zoning and land use",
+    "about": "Road standards, pavement, subbase, culverts, turnarounds, road classes, traffic volume, rights-of-way",
+    "part": 6,
+    "parts": 8,
+    "first": 1752,
+    "last": 1872,
+    "sections": 120
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-land-use-7.md",
+    "label": "Title 9. Zoning and land use (part 7 of 8)",
+    "name": "Zoning and land use",
+    "about": "Vested rights, development agreements, fire code, lawful fences, road standards, hearings",
+    "part": 7,
+    "parts": 8,
+    "first": 1873,
+    "last": 1978,
+    "sections": 101
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-land-use-8.md",
+    "label": "Title 9. Zoning and land use (part 8 of 8)",
+    "name": "Zoning and land use",
+    "about": "Development impact fees, fee refunds, enforcement, covenants, easements, covenant releases",
+    "part": 8,
+    "parts": 8,
+    "first": 1979,
+    "last": 2002,
+    "sections": 24
+   },
+   {
+    "key": "10",
+    "file": "10-lakes-and-boating.md",
+    "label": "Title 10. Lakes and boating",
+    "name": "Lakes and boating",
+    "about": "Boat speed and mooring rules, water skiing, littering, swimming, Lake Davis rules",
+    "first": 2005,
+    "last": 2028,
+    "sections": 22
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Backyard chickens are allowed only on single-family lots with a fenced rear yard, in zones 2-R, 3-R or 7-R. Keepers need a covered coop and an enclosed run.",
+    "sections": [
+     1659,
+     1661
+    ],
+    "cites": [
+     {
+      "n": 1659,
+      "name": "§ 9-2.4303",
+      "file": "09-zoning-and-land-use-5.md"
+     },
+     {
+      "n": 1661,
+      "name": "§ 9-2.4305",
+      "file": "09-zoning-and-land-use-5.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs six months or older need a license, valid one year or until rabies shots expire. Younger dogs need a leash off property. No dog may run at large.",
+    "sections": [
+     759,
+     766
+    ],
+    "cites": [
+     {
+      "n": 759,
+      "name": "§ 6-1.203",
+      "file": "06-animals-sewage-and-waste-1.md"
+     },
+     {
+      "n": 766,
+      "name": "§ 6-1.210",
+      "file": "06-animals-sewage-and-waste-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to 7 feet are allowed, but within 10 feet of a front line in zones 2-R, 3-R, 7-R or M-R, only 4 feet. Taller fences need building permits.",
+    "sections": [
+     1374
+    ],
+    "cites": [
+     {
+      "n": 1374,
+      "name": "§ 9-2.407",
+      "file": "09-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "In unincorporated areas, under-18s may not be in public places from 11 p.m. to daylight unless with an adult or heading straight home from an event.",
+    "sections": [
+     621
+    ],
+    "cites": [
+     {
+      "n": 621,
+      "name": "§ 5-5.01",
+      "file": "05-licenses-permits-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Sheds over 120 up to 200 square feet can get a no-fee building permit. Septic systems need an Environmental Health permit. Fences over 7 feet need a building permit.",
+    "sections": [
+     1032,
+     809,
+     1374
+    ],
+    "cites": [
+     {
+      "n": 1032,
+      "name": "§ 8-1.02",
+      "file": "08-building-and-flood-codes-1.md"
+     },
+     {
+      "n": 809,
+      "name": "§ 6-6.06",
+      "file": "06-animals-sewage-and-waste-1.md"
+     },
+     {
+      "n": 1374,
+      "name": "§ 9-2.407",
+      "file": "09-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Garage setbacks depend on road class and zone. Sheds over 120 up to 200 square feet may get a no-fee permit, not covering electrical, plumbing or mechanical work.",
+    "sections": [
+     1376,
+     1032
+    ],
+    "cites": [
+     {
+      "n": 1376,
+      "name": "§ 9-2.408",
+      "file": "09-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 1032,
+      "name": "§ 8-1.02",
+      "file": "08-building-and-flood-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools and spas must meet the 2006 Uniform Swimming Pool, Spa and Hot Tub Code and the state building standards. Pool fencing and setbacks are not set out here.",
+    "sections": [
+     1031
+    ],
+    "cites": [
+     {
+      "n": 1031,
+      "name": "§ 8-1.01",
+      "file": "08-building-and-flood-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home business: a resident-run use allowed in commercial zones, with up to two extra employees, 600 square feet or less, and nothing visible or audible off-site except a sign.",
+    "sections": [
+     1283,
+     1284
+    ],
+    "cites": [
+     {
+      "n": 1283,
+      "name": "§ 9-2.246",
+      "file": "09-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 1284,
+      "name": "§ 9-2.247",
+      "file": "09-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "New uses may not raise off-site noise above ambient levels. Limited commercial events near residential zones run 10 a.m. to 10 p.m. unless held indoors or over 300 feet away.",
+    "sections": [
+     1381,
+     1667
+    ],
+    "cites": [
+     {
+      "n": 1381,
+      "name": "§ 9-2.413",
+      "file": "09-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 1667,
+      "name": "§ 9-2.4405",
+      "file": "09-zoning-and-land-use-5.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on private land outside Prime Opportunity Areas is allowed with owner consent, up to 120 days a year, if county health rules are met. Inside those areas, only campgrounds.",
+    "sections": [
+     1370,
+     1243
+    ],
+    "cites": [
+     {
+      "n": 1370,
+      "name": "§ 9-2.405",
+      "file": "09-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 1243,
+      "name": "§ 9-2.220",
+      "file": "09-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned, wrecked, dismantled or inoperable vehicles left on any property are a public nuisance. Keeping one fully enclosed in a building, out of view, is allowed.",
+    "sections": [
+     652,
+     666
+    ],
+    "cites": [
+     {
+      "n": 652,
+      "name": "§ 5-8.01",
+      "file": "05-licenses-permits-and-taxes-1.md"
+     },
+     {
+      "n": 666,
+      "name": "§ 5-8.15",
+      "file": "05-licenses-permits-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use collector-owned carts for curbside pickup: 32 or 35 gallon, 64 gallon, or 96 gallon. Private containers can't be set out for collection. Containers must stay closed against animals.",
+    "sections": [
+     863
+    ],
+    "cites": [
+     {
+      "n": 863,
+      "name": "§ 6-10.108",
+      "file": "06-animals-sewage-and-waste-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling, delivering or dealing in fireworks or firecrackers in the County is unlawful, as is setting them off, unless the Board authorizes it.",
+    "sections": [
+     435
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "§ 4-2.201",
+      "file": "04-emergencies-roads-and-parks-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in all County buildings and County vehicles, owned or leased. The Board may designate outdoor smoking areas by resolution.",
+    "sections": [
+     683
+    ],
+    "cites": [
+     {
+      "n": 683,
+      "name": "§ 5-12.04",
+      "file": "05-licenses-permits-and-taxes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Itinerant vendors or peddlers pay a $200 yearly license tax. No license is needed at certain events, such as county-recognized farmers markets, art fairs or fairground activities.",
+    "sections": [
+     585,
+     588
+    ],
+    "cites": [
+     {
+      "n": 585,
+      "name": "§ 5-1.202",
+      "file": "05-licenses-permits-and-taxes-1.md"
+     },
+     {
+      "n": 588,
+      "name": "§ 5-1.205",
+      "file": "05-licenses-permits-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Chapter 6-1 (animals) violations are infractions: $25, then $50, then $75 for repeats within three years. Other chapters set their own penalties.",
+    "sections": [
+     753,
+     640
+    ],
+    "cites": [
+     {
+      "n": 753,
+      "name": "§ 6-1.117",
+      "file": "06-animals-sewage-and-waste-1.md"
+     },
+     {
+      "n": 640,
+      "name": "§ 5-6.14",
+      "file": "05-licenses-permits-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings may be abated under the 1997 Uniform Code for Abatement of Dangerous Buildings, excluding housing. Housing violations go under Title 8, Chapter 4.",
+    "sections": [
+     1040,
+     1139
+    ],
+    "cites": [
+     {
+      "n": 1040,
+      "name": "§ 8-2.01",
+      "file": "08-building-and-flood-codes-1.md"
+     },
+     {
+      "n": 1139,
+      "name": "§ 8-19.01",
+      "file": "08-building-and-flood-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "A vicious dog attacks or bites people or animals without provocation; more than one such bite is evidence of it. Vicious dogs must be kept in a substantial pen.",
+    "sections": [
+     769
+    ],
+    "cites": [
+     {
+      "n": 769,
+      "name": "§ 6-1.213",
+      "file": "06-animals-sewage-and-waste-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs, UTVs and similar off-highway vehicles may run at the operator's own risk only on unpaved parts of listed County roads in rural recreation areas.",
+    "sections": [
+     506,
+     504
+    ],
+    "cites": [
+     {
+      "n": 506,
+      "name": "§ 4-3.1003",
+      "file": "04-emergencies-roads-and-parks-1.md"
+     },
+     {
+      "n": 504,
+      "name": "§ 4-3.1001",
+      "file": "04-emergencies-roads-and-parks-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "burning",
+   "rv-parking",
+   "snow",
+   "garage-sales",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "California Building Standards Code (Title 24), the state building, electrical and plumbing rules, adopted by reference in § 8-1.01."
+  ],
+  "topics": {
+   "pets-and-animals": 87,
+   "yards-and-weeds": 27,
+   "fences": 4,
+   "noise": 6,
+   "trash-and-burning": 59,
+   "parking-and-vehicles": 49,
+   "traffic": 55,
+   "streets-and-sidewalks": 141,
+   "building-and-permits": 112,
+   "zoning": 606,
+   "housing-and-rentals": 68,
+   "nuisances": 82,
+   "home-business": 8,
+   "business-licenses": 135,
+   "alcohol-and-tobacco": 34,
+   "fire-and-fireworks": 26,
+   "signs": 29,
+   "utilities": 118,
+   "taxes-and-fees": 120,
+   "parks-and-public-property": 94,
+   "public-offenses": 37,
+   "health": 123,
+   "emergencies": 136,
+   "enforcement": 186,
+   "government": 293
+  }
+ }
+}

@@ -1,0 +1,120 @@
+# Fences across California
+
+[United States](../../../README.md) › [California](../README.md) › **Fences**
+
+55 places in this repo have sections about fence height, hedges, walls. Compare how each one handles it, or find an idea worth adapting. Topics and answers are an AI-written guide, not the law, and a place that isn't listed can still have a rule.
+
+## How tall can a fence be?
+
+| Place | Answer | Law |
+| --- | --- | --- |
+| Alpine County, CA | In RE and RN zones, side and rear fences may not exceed six feet; front fences, four and one-half feet. | [§ 18.68.140](../counties/alpine-county/laws/county-code-locus/18-zoning-rules-2.md#1664) |
+| Bakersfield, CA | In R-1 to R-6 and MX zones, rear and side fences reach 6 feet, front yard fences 4 feet, with exceptions. Barbed or electrified wire is barred along lot lines. | [§ 17.08.180](../counties/kern-county/towns/bakersfield/laws/city-code-locus/17-zoning-and-land-use-2.md#2713) |
+| Berkeley, CA | Fences up to 6 feet need no permit (4 feet in ES-R districts). Taller fences on a lot line or in required setbacks need an AUP (BMC 23.304.080). | [§ 23.304.080](../counties/alameda-county/towns/berkeley/laws/city-code-locus/e23-zoning-rules-4.md#5303) |
+| Brisbane, CA | Fences up to six feet may stand in setbacks, or three feet where visibility is blocked. Some R zones add two feet of wooden lattice in side and rear setbacks. | [§ 17.32.050](../counties/san-mateo-county/towns/brisbane/laws/city-code-locus/17-zoning-rules-5.md#2094), [§ 17.02.400](../counties/san-mateo-county/towns/brisbane/laws/city-code-locus/17-zoning-rules-1.md#1790) |
+| Butte County, CA | Most zones: 42 inches within front and street-side setbacks, 6 feet elsewhere. Agriculture, industrial and airport zones: 8 feet. Height runs from the finished grade. | [§ 24-58](../counties/butte-county/laws/county-code-locus/b24-zoning-rules-2.md#1344) |
+| Chowchilla, CA | Max 7 feet; 4 feet in a required front or corner side yard. No new front-yard chain link in R-L or R-M. Masonry over 3 feet needs a building permit. | [§ 18.50.120](../counties/madera-county/towns/chowchilla/laws/city-code-locus/18-zoning-code-3.md#1928), [§ 18.50.110](../counties/madera-county/towns/chowchilla/laws/city-code-locus/18-zoning-code-3.md#1927) |
+| Colusa, CA | In residential (R) districts, side and rear yard fences may be up to six feet, measured from natural grade. Front yard fences must be open to view, at least 30% of surface. | [§ 32.07](../counties/colusa-county/towns/colusa/laws/city-code-locus/30-zoning-1.md#1311) |
+| Crescent City, CA | Front yards 36 inches, or 48 if one-third open. Sides 6 feet. Rear 6 or 8 feet. Fence permit required. | [§ 17.40.020](../counties/del-norte-county/towns/crescent-city/laws/city-code-locus/17-zoning-code-3.md#1805), [§ 17.75.020](../counties/del-norte-county/towns/crescent-city/laws/city-code-locus/17-zoning-code-7.md#2214), [§ 17.40.010](../counties/del-norte-county/towns/crescent-city/laws/city-code-locus/17-zoning-code-3.md#1804) |
+| Davis, CA | Fences and hedges may reach seven feet behind the front setback. Stricter limits apply in front yards and on corner lots, including a 25-foot sight triangle. | [(b) Fences, walls and hedges may be located…](../counties/yolo-county/towns/davis/laws/city-code-locus/40-zoning-code-7.md#2888) |
+| Dinuba, CA | Front setback: 4 ft max, half see-through. Behind it: 7 ft max, 4 ft on a corner's street side. Corner and driveway sight triangles: 3 ft. Some residential zones differ. | [§ 17.15.090](../counties/tulare-county/towns/dinuba/laws/city-code-locus/17-zoning-and-land-use-1.md#2007), [§ 17.17.060](../counties/tulare-county/towns/dinuba/laws/city-code-locus/17-zoning-and-land-use-1.md#2016) |
+| El Dorado County, CA | Fences over seven feet need a building permit, and fences above the allowed height need a Minor Use Permit. | [Figure 130.30.070.C Example: Retaining…](../counties/el-dorado-county/laws/county-code-locus/130-zoning-and-land-use-3.md#2857) |
+| Fresno, CA | Front yard: up to 3 feet, or 4 feet if open wrought iron or tubular steel. Side-street and other yards: up to 6 feet. Subdivision conditions can set stricter limits. | [B. Fence and Height Locations for All Districts](../counties/fresno-county/towns/fresno/laws/city-code-locus/15-development-code-and-charter-4.md#3376), [§ 3](../counties/fresno-county/towns/fresno/laws/city-code-locus/15-development-code-and-charter-4.md#3358) |
+| Grand Terrace, CA | Solid fences up to 3 feet in front yards, open ones up to 6. Side and rear yards: between 6 and 8 feet. | [§ 18.73.070](../counties/san-bernardino-county/towns/grand-terrace/laws/city-code-locus/18-zoning-and-land-use-5.md#2153) |
+| Hanford, CA | Residential fences: up to seven feet at rear and sides, three feet in front (four if the top foot is half open). Over seven feet needs a building permit. | [§ 17.50.120](../counties/kings-county/towns/hanford/laws/city-code-locus/17-zoning-and-land-use-3.md#2188), [§ 17.50.110](../counties/kings-county/towns/hanford/laws/city-code-locus/17-zoning-and-land-use-3.md#2187) |
+| Hollister, CA | Fences or walls over six feet outside residential districts need an Administrative Permit. Height is measured from the lowest grade within six feet. | [C. Fence Height Limits](../counties/san-benito-county/towns/hollister/laws/city-code-locus/b17-zoning-and-land-use-2.md#2269), [D. Measurement of Fence and Wall Height](../counties/san-benito-county/towns/hollister/laws/city-code-locus/b17-zoning-and-land-use-2.md#2270) |
+| Humboldt County, CA | In residential RS, R-1, R-2 and R2 zones, front-yard solid fences max 3 feet; open fences max 7 feet and at least 70% open. | [§ 74.1](../counties/humboldt-county/laws/county-code-locus/313-zoning-and-land-use-6.md#1208), [§ 73.1](../counties/humboldt-county/laws/county-code-locus/314-zoning-and-land-use-5.md#1918) |
+| Imperial County, CA | In R zones, front-yard fences max 30 inches if solid, 48 if see-through; corner lots 30 inches near traffic sight lines. Fences over 84 inches need a permit. | [§ 90403.06](../counties/imperial-county/laws/county-code-locus/90403.md#1328), [§ 90403.05](../counties/imperial-county/laws/county-code-locus/90403.md#1327) |
+| Inyo County, CA | Fences, walls and hedges: up to six feet, or three and one-half feet in a required front yard or a corner lot's street side yard. A variance can allow more. | [§ 18.78.160](../counties/inyo-county/laws/county-code-locus/18-zoning-definitions-5.md#2273), [§ 18.78.170](../counties/inyo-county/laws/county-code-locus/18-zoning-definitions-5.md#2275) |
+| Ione, CA | Front yard fences: 4 feet max. Key-lot fences between a front yard and a neighbor's rear yard: 6 feet. | [§ 17.36.030](../counties/amador-county/towns/ione/laws/city-code-locus/17-zoning-and-planning-2.md#1184) |
+| Lake County, CA | Front fences up to four feet are allowed on interior lots. Taller front fences, up to six feet, need a minor use permit. Corner lots have view limits. | [§ 21-42](../counties/lake-county/laws/county-code-locus/21-zoning-code-5.md#1488) |
+| Lassen County, CA | Residential (R) zones: fences max 3 feet in front yards, 6 feet where adjoining lots differ in ground height, and up to 8 feet between side or rear yards if permitted. | [§ 18.102.040](../counties/lassen-county/laws/county-code-locus/18-zoning-code-4.md#1972) |
+| Long Beach, CA | Height depends on zone and yard; these tables cover NI, multifamily and mixed-use zones only. Barbed wire is barred on fences and walls. | [§ 5](../counties/los-angeles-county/towns/long-beach/laws/city-code-locus/22-zoning-code-2.md#7000), [B. Prohibited fence and wall materials](../counties/los-angeles-county/towns/long-beach/laws/city-code-locus/22-zoning-code-2.md#6987) |
+| Mammoth Lakes Town, CA | 3 feet in front or street-side setbacks, 6 feet elsewhere in most zones. Industrial zones: 8 feet, none within ten feet of Commerce Drive. Specific or master plans may differ. | [(1) Fence height limitations](../counties/mono-county/towns/mammoth-lakes-town/laws/city-code-locus/17-zoning-code-2.md#1302), [(2) Fence height measurement](../counties/mono-county/towns/mammoth-lakes-town/laws/city-code-locus/17-zoning-code-2.md#1303) |
+| Mendocino County, CA | Front and street-side yards: view-blocking fences up to 3½ ft. Other yards: up to 8 ft. Fences over 6 or 7 ft need a building permit, depending on the chapter. Open wire fences are unlimited. | [§ 20.152.020](../counties/mendocino-county/laws/county-code-locus/20-zoning-code-4.md#2377), [§ 20.692.015](../counties/mendocino-county/laws/county-code-locus/20-zoning-code-15.md#3475) |
+| Merced, CA | Residential zones: 4 feet in required exterior yards, 2.5 feet in driveway vision triangles, 7 feet elsewhere. Non-solid fences up to 6 feet with a minor use permit. | [§ 20.30.020](../counties/merced-county/towns/merced/laws/city-code-locus/20-zoning-2.md#3236), [§ 20.30.010](../counties/merced-county/towns/merced/laws/city-code-locus/20-zoning-2.md#3235), [Figure 20.30-2 Height Limits for Fences, Walls,…](../counties/merced-county/towns/merced/laws/city-code-locus/20-zoning-2.md#3237) |
+| Modesto, CA | Fences may be up to 8 feet (more with a permit), but only 42 inches in front and street-side yards. In R-1, taller street-side fences need a 10-foot setback. | [§ 10-4.406](../counties/stanislaus-county/towns/modesto/laws/city-code-locus/10-zoning-3.md#3233), [§ 10-7.408](../counties/stanislaus-county/towns/modesto/laws/city-code-locus/10-zoning-4.md#3282) |
+| Monterey County, CA | In coastal areas between the sea and the first public road, within 300 feet of a beach, or on scenic roads, fences over six feet need a coastal permit. | [§ 20.70.120](../counties/monterey-county/laws/county-code-locus/b20-coastal-zoning-6.md#3427) |
+| Napa County, CA | Most zones: front yards 4 feet; side and rear yards 8 feet, see-through above 6 feet without a permit. Solid fences at corners and driveways: 42 inches within 55 feet. | [§ 18.104.270](../counties/napa-county/laws/county-code-locus/18-zoning-5.md#3160), [§ 18.08.297](../counties/napa-county/laws/county-code-locus/18-zoning-1.md#2775) |
+| Nevada County, CA | Fences in a county road right-of-way need a permit and may not block sidewalks or sight distance. | [§ 16.05.360](../counties/nevada-county/laws/county-code-locus/16-roads-traffic-and-parking-2.md#1895), [§ 2](../counties/nevada-county/laws/county-code-locus/12-zoning-and-land-use-1.md#998) |
+| Novato, CA | Front yard: 3 ft within 15 ft of the curb or sidewalk, 6 ft elsewhere. Side and rear: 6 ft, or 8 ft if solid and set back over 3 ft. | [§ 19.20.040](../counties/marin-county/towns/novato/laws/city-code-locus/18-zoning-and-land-use-3.md#700) |
+| Orland, CA | Fences in R-1, R-2 and R-3 zones: 6 feet max outside front, side and street-side setbacks; 3 feet max inside them, decorative posts 42 inches. | [§ 17.76.190](../counties/glenn-county/towns/orland/laws/city-code-locus/17-zoning-and-land-use-4.md#1948), [§ 17.08.690](../counties/glenn-county/towns/orland/laws/city-code-locus/17-zoning-and-land-use-1.md#1600) |
+| Placer County, CA | RA, RF, RM, RS: 3 feet in front (6 for open-style in RA or RF; 4 in RS or RM on acre-plus lots). 7 feet at sides and rear. | [§ 17.54.030](../counties/placer-county/laws/county-code-locus/17-zoning-and-land-use-5.md#2601), [§ 17.54.020](../counties/placer-county/laws/county-code-locus/17-zoning-and-land-use-5.md#2599) |
+| Plumas County, CA | Fences up to 7 feet are allowed, but within 10 feet of a front line in zones 2-R, 3-R, 7-R or M-R, only 4 feet. Taller fences need building permits. | [§ 9-2.407](../counties/plumas-county/laws/county-code-locus/09-zoning-and-land-use-1.md#1374) |
+| Redding, CA | Residential fences: 3 feet in front yards, 6 feet elsewhere, 7 feet in side or back yards not facing a street. Nonresidential: 6 feet unless the director allows more. | [A. Residential Districts](../counties/shasta-county/towns/redding/laws/city-code-locus/18-zoning-and-land-use-3.md#2443), [B. Nonresidential Districts](../counties/shasta-county/towns/redding/laws/city-code-locus/18-zoning-and-land-use-3.md#2444) |
+| San Clemente, CA | In residential zones, fences, walls and hedges may reach 3 ft 6 in. in front yards and 6 ft in side and rear yards. Street-side limits are stricter at corners. Barbed and razor wire are banned. | [B. Standards for Fences, Walls, and Hedges in…](../counties/orange-county/towns/san-clemente/laws/city-code-locus/c17-zoning-and-land-use-3.md#2444) |
+| San Diego, CA | Fences under 7 feet need no permit; 7 feet or taller need a building permit. Visibility areas: 3 feet max. | [§ 142.0305](../counties/san-diego-county/towns/san-diego/laws/city-code-locus/142-site-development-standards-1.md#4796), [(b) Fence Height in Visibility Areas](../counties/san-diego-county/towns/san-diego/laws/city-code-locus/142-site-development-standards-1.md#4798), [§ 142.0330](../counties/san-diego-county/towns/san-diego/laws/city-code-locus/142-site-development-standards-1.md#4807) |
+| San Jose, CA | Fences may not exceed seven feet. On residential lots, front setback fences are capped at three feet, and buildable-area fences at six feet on interior lots. | [§ 17.24.050](../counties/santa-clara-county/towns/san-jose/laws/city-code-locus/c17-buildings-and-housing-4.md#10434), [§ 17.24.030](../counties/santa-clara-county/towns/san-jose/laws/city-code-locus/c17-buildings-and-housing-4.md#10432) |
+| San Luis Obispo County, CA | Outside setbacks, solid fences up to 6 feet 6 inches need no permit; up to 12 feet need Zoning Clearance. Within a front setback, solid fences max 3 feet. | [§ 22.10.080](../counties/san-luis-obispo-county/laws/county-code-locus/22-zoning-and-land-use-1.md#2031) |
+| Santa Barbara County, CA | Up to 6 feet in front setbacks is exempt from a planning permit. Side and rear limits differ between tables (6 or 8 feet), and taller fences need a permit. Zone height limits also apply. | [Table 3-2 - Fence, Gate, Gatepost, and Wall…](../counties/santa-barbara-county/laws/county-code-locus/51-land-use-and-zoning-code-6.md#4404), [Table 3-2 - Fence Height and Permit Requirements](../counties/santa-barbara-county/laws/county-code-locus/51-land-use-and-zoning-code-21.md#5713), [§ 35.30.070](../counties/santa-barbara-county/laws/county-code-locus/51-land-use-and-zoning-code-6.md#4403) |
+| Santa Cruz, CA | Front setbacks: 3 ft 6 in. Other areas: 8 ft. Exterior side yards: 6 ft if set back 3 ft from the line, else 3 ft 6 in. | [§ 24.12.160](../counties/santa-cruz-county/towns/santa-cruz/laws/city-code-locus/b24-zoning-code-7.md#4367) |
+| Santa Rosa, CA | In residential zones, fences may be 36 inches tall in front yards and 6 feet in side and rear yards. Multifamily and nonresidential fences need Design Review instead of these limits. | [§ 20-30.060](../counties/sonoma-county/towns/santa-rosa/laws/city-code-locus/20-zoning-code-3.md#3136), [§ 20-22.050](../counties/sonoma-county/towns/santa-rosa/laws/city-code-locus/20-zoning-code-1.md#3076) |
+| Sonora, CA | Fences, walls or hedges up to six feet may sit in required yards; on residential corner lots, three feet near the intersection. Fences up to seven feet need no permit. | [§ 17.40.040](../counties/tuolumne-county/towns/sonora/laws/city-code-locus/17-zoning-code-3.md#1731), [§ 15.10.020](../counties/tuolumne-county/towns/sonora/laws/city-code-locus/15-buildings-and-construction-1.md#1249) |
+| Stockton, CA | Within front and street-side setbacks: 3 feet, or 4 feet if at least 33% open; decorative open iron or steel 5 feet (6 in Magnolia overlay). Elsewhere: 8 feet. | [§ 16.48.040](../counties/san-joaquin-county/towns/stockton/laws/city-code-locus/16-development-code-and-civil-service-3.md#3922), [A. Front and Street-Side Setbacks](../counties/san-joaquin-county/towns/stockton/laws/city-code-locus/16-development-code-and-civil-service-3.md#3924) |
+| Sutter County, CA | Front and street-side yards: 3 feet 6 inches max. Outside them, commercial, industrial and agricultural tables allow 7 feet, or 9 feet with a building permit. Residential districts differ. | [Building Height Exceptions](../counties/sutter-county/laws/county-code-locus/b1500-zoning-code-3.md#1856), [Zoning](../counties/sutter-county/laws/county-code-locus/b1500-zoning-code-2.md#1808) |
+| Tehama County, CA | In R districts, side and rear yard fences may not exceed six feet, and fences and hedges in the front yard setback may not exceed three feet. | [§ 17.08.030](../counties/tehama-county/laws/county-code-locus/17-zoning-1.md#1733) |
+| Trinity County, CA | Set by zone. In an R-O district, fences may not exceed six feet. In industrial zones, six-foot-plus fences need a building permit and none may exceed eight feet. | [§ 17.18A.030](../counties/trinity-county/laws/county-code-locus/17-zoning-1.md#1251), [§ 17.23.160](../counties/trinity-county/laws/county-code-locus/17-zoning-2.md#1314) |
+| Vallejo, CA | Front yard: 3 ft (4 ft with traffic engineer approval, 5 ft by exception). Beyond it, side and rear: 6 ft (7 ft with lattice top). Sight triangles: not permitted. | [§ 16.505.04](../counties/solano-county/towns/vallejo/laws/city-code-locus/16-zoning-code-6.md#4043) |
+| Ventura County, CA | Old Town Saticoy: 3 ft solid or 5 ft see-through in front and street-side setbacks, 6 ft in side or rear yards. Coastal zone: 3 ft in street setbacks, 6 ft elsewhere. Heights measured from grade. | [§ 8106-8.1.4](../counties/ventura-county/laws/county-code-locus/8106-zoning-code.md#1439), [§ 8119-1.8.3](../counties/ventura-county/laws/county-code-locus/8119-old-town-development-code-2.md#2115), [§ 8175-3.11](../counties/ventura-county/laws/county-code-locus/8175-coastal-zoning-code-1.md#2200) |
+| Yreka, CA | Fences, walls and hedges: up to 4 feet in the front yard setback, 6 feet in rear and side yards, and 3 feet within 35 feet of a corner. | [§ 16.46.050](../counties/siskiyou-county/towns/yreka/laws/city-code-locus/16-zoning-code-2.md#1374) |
+| Yuba County, CA | In the valley growth boundary, front and street-side yard fences max 3 feet, or 4 feet at the sidewalk if the top foot is open. Elsewhere up to 8 feet may be allowed. | [§ 11.19.040](../counties/yuba-county/laws/county-code-locus/11-zoning-and-land-use-2.md#2323), [§ 10.05.410](../counties/yuba-county/laws/county-code-locus/10-building-code-and-permits-1.md#2068) |
+
+## All sections on this topic
+
+| Place | Sections |
+| --- | ---: |
+| [Alpine County, CA](../counties/alpine-county/laws/county-code-locus/topics/fences.md) | 2 |
+| [Bakersfield, CA](../counties/kern-county/towns/bakersfield/laws/city-code-locus/topics/fences.md) | 17 |
+| [Berkeley, CA](../counties/alameda-county/towns/berkeley/laws/city-code-locus/topics/fences.md) | 3 |
+| [Brisbane, CA](../counties/san-mateo-county/towns/brisbane/laws/city-code-locus/topics/fences.md) | 10 |
+| [Butte County, CA](../counties/butte-county/laws/county-code-locus/topics/fences.md) | 3 |
+| [Calaveras County, CA](../counties/calaveras-county/laws/county-code-locus/topics/fences.md) | 3 |
+| [Chowchilla, CA](../counties/madera-county/towns/chowchilla/laws/city-code-locus/topics/fences.md) | 21 |
+| [Colusa, CA](../counties/colusa-county/towns/colusa/laws/city-code-locus/topics/fences.md) | 1 |
+| [Crescent City, CA](../counties/del-norte-county/towns/crescent-city/laws/city-code-locus/topics/fences.md) | 29 |
+| [Davis, CA](../counties/yolo-county/towns/davis/laws/city-code-locus/topics/fences.md) | 12 |
+| [Dinuba, CA](../counties/tulare-county/towns/dinuba/laws/city-code-locus/topics/fences.md) | 17 |
+| [El Dorado County, CA](../counties/el-dorado-county/laws/county-code-locus/topics/fences.md) | 16 |
+| [Fresno, CA](../counties/fresno-county/towns/fresno/laws/city-code-locus/topics/fences.md) | 39 |
+| [Grand Terrace, CA](../counties/san-bernardino-county/towns/grand-terrace/laws/city-code-locus/topics/fences.md) | 9 |
+| [Hanford, CA](../counties/kings-county/towns/hanford/laws/city-code-locus/topics/fences.md) | 22 |
+| [Hollister, CA](../counties/san-benito-county/towns/hollister/laws/city-code-locus/topics/fences.md) | 10 |
+| [Humboldt County, CA](../counties/humboldt-county/laws/county-code-locus/topics/fences.md) | 15 |
+| [Imperial County, CA](../counties/imperial-county/laws/county-code-locus/topics/fences.md) | 8 |
+| [Inyo County, CA](../counties/inyo-county/laws/county-code-locus/topics/fences.md) | 7 |
+| [Ione, CA](../counties/amador-county/towns/ione/laws/city-code-locus/topics/fences.md) | 6 |
+| [Lake County, CA](../counties/lake-county/laws/county-code-locus/topics/fences.md) | 5 |
+| [Lassen County, CA](../counties/lassen-county/laws/county-code-locus/topics/fences.md) | 5 |
+| [Long Beach, CA](../counties/los-angeles-county/towns/long-beach/laws/city-code-locus/topics/fences.md) | 43 |
+| [Mammoth Lakes Town, CA](../counties/mono-county/towns/mammoth-lakes-town/laws/city-code-locus/topics/fences.md) | 6 |
+| [Mendocino County, CA](../counties/mendocino-county/laws/county-code-locus/topics/fences.md) | 7 |
+| [Merced, CA](../counties/merced-county/towns/merced/laws/city-code-locus/topics/fences.md) | 12 |
+| [Modesto, CA](../counties/stanislaus-county/towns/modesto/laws/city-code-locus/topics/fences.md) | 11 |
+| [Monterey County, CA](../counties/monterey-county/laws/county-code-locus/topics/fences.md) | 5 |
+| [Napa County, CA](../counties/napa-county/laws/county-code-locus/topics/fences.md) | 15 |
+| [Nevada County, CA](../counties/nevada-county/laws/county-code-locus/topics/fences.md) | 5 |
+| [Novato, CA](../counties/marin-county/towns/novato/laws/city-code-locus/topics/fences.md) | 6 |
+| [Orland, CA](../counties/glenn-county/towns/orland/laws/city-code-locus/topics/fences.md) | 6 |
+| [Placer County, CA](../counties/placer-county/laws/county-code-locus/topics/fences.md) | 7 |
+| [Plumas County, CA](../counties/plumas-county/laws/county-code-locus/topics/fences.md) | 4 |
+| [Redding, CA](../counties/shasta-county/towns/redding/laws/city-code-locus/topics/fences.md) | 15 |
+| [Richmond, CA](../counties/contra-costa-county/towns/richmond/laws/city-code-locus/topics/fences.md) | 21 |
+| [Riverside County, CA](../counties/riverside-county/laws/county-code-locus/topics/fences.md) | 10 |
+| [Sacramento County, CA](../counties/sacramento-county/laws/county-code-locus/topics/fences.md) | 5 |
+| [San Clemente, CA](../counties/orange-county/towns/san-clemente/laws/city-code-locus/topics/fences.md) | 14 |
+| [San Diego, CA](../counties/san-diego-county/towns/san-diego/laws/city-code-locus/topics/fences.md) | 38 |
+| [San Jose, CA](../counties/santa-clara-county/towns/san-jose/laws/city-code-locus/topics/fences.md) | 41 |
+| [San Luis Obispo County, CA](../counties/san-luis-obispo-county/laws/county-code-locus/topics/fences.md) | 10 |
+| [Santa Barbara County, CA](../counties/santa-barbara-county/laws/county-code-locus/topics/fences.md) | 36 |
+| [Santa Cruz, CA](../counties/santa-cruz-county/towns/santa-cruz/laws/city-code-locus/topics/fences.md) | 11 |
+| [Santa Rosa, CA](../counties/sonoma-county/towns/santa-rosa/laws/city-code-locus/topics/fences.md) | 6 |
+| [Sierra County, CA](../counties/sierra-county/laws/county-code-locus/topics/fences.md) | 1 |
+| [Sonora, CA](../counties/tuolumne-county/towns/sonora/laws/city-code-locus/topics/fences.md) | 5 |
+| [Stockton, CA](../counties/san-joaquin-county/towns/stockton/laws/city-code-locus/topics/fences.md) | 19 |
+| [Sutter County, CA](../counties/sutter-county/laws/county-code-locus/topics/fences.md) | 7 |
+| [Tehama County, CA](../counties/tehama-county/laws/county-code-locus/topics/fences.md) | 1 |
+| [Trinity County, CA](../counties/trinity-county/laws/county-code-locus/topics/fences.md) | 3 |
+| [Vallejo, CA](../counties/solano-county/towns/vallejo/laws/city-code-locus/topics/fences.md) | 14 |
+| [Ventura County, CA](../counties/ventura-county/laws/county-code-locus/topics/fences.md) | 36 |
+| [Yreka, CA](../counties/siskiyou-county/towns/yreka/laws/city-code-locus/topics/fences.md) | 6 |
+| [Yuba County, CA](../counties/yuba-county/laws/county-code-locus/topics/fences.md) | 5 |

@@ -1,0 +1,648 @@
+{
+ "us-ak-kodiak-island-borough/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1210,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Title 1. General code rules",
+    "name": "General code rules",
+    "about": "Code adoption, definitions, severability, fine schedule, enforcement officer",
+    "first": 3,
+    "last": 29,
+    "sections": 22
+   },
+   {
+    "key": "2",
+    "file": "02-borough-government-1.md",
+    "label": "Title 2. Borough government (part 1 of 2)",
+    "name": "Borough government",
+    "about": "Assembly powers, veto, ordinances, meetings, public records access, record copies",
+    "part": 1,
+    "parts": 2,
+    "first": 33,
+    "last": 109,
+    "sections": 68
+   },
+   {
+    "key": "2",
+    "file": "02-borough-government-2.md",
+    "label": "Title 2. Borough government (part 2 of 2)",
+    "name": "Borough government",
+    "about": "Borough manager duties, finance director, treasury, fire protection, emergency services, boards",
+    "part": 2,
+    "parts": 2,
+    "first": 111,
+    "last": 227,
+    "sections": 88
+   },
+   {
+    "key": "3",
+    "file": "03-finance-taxes-and-contracts-1.md",
+    "label": "Title 3. Finance, taxes and contracts (part 1 of 3)",
+    "name": "Finance, taxes and contracts",
+    "about": "Debt and investment policies, funds, budget adoption, bids, local preference",
+    "part": 1,
+    "parts": 3,
+    "first": 231,
+    "last": 304,
+    "sections": 61
+   },
+   {
+    "key": "3",
+    "file": "03-finance-taxes-and-contracts-2.md",
+    "label": "Title 3. Finance, taxes and contracts (part 2 of 3)",
+    "name": "Finance, taxes and contracts",
+    "about": "Property assessment, property tax billing, sales tax, severance tax, foreclosure, liens",
+    "part": 2,
+    "parts": 3,
+    "first": 305,
+    "last": 387,
+    "sections": 62
+   },
+   {
+    "key": "3",
+    "file": "03-finance-taxes-and-contracts-3.md",
+    "label": "Title 3. Finance, taxes and contracts (part 3 of 3)",
+    "name": "Finance, taxes and contracts",
+    "about": "Vehicle taxes, marijuana excise tax, contractor bonds, tax remedies, civil fraud",
+    "part": 3,
+    "parts": 3,
+    "first": 389,
+    "last": 435,
+    "sections": 43
+   },
+   {
+    "key": "4",
+    "file": "04-service-areas.md",
+    "label": "Title 4. Service areas",
+    "name": "Service areas",
+    "about": "Creating service areas, board members, assessments, reassessments, street construction",
+    "first": 439,
+    "last": 526,
+    "sections": 70
+   },
+   {
+    "key": "5",
+    "file": "05-alcohol-and-marijuana-licenses.md",
+    "label": "Title 5. Alcohol and marijuana licenses",
+    "name": "Alcohol and marijuana licenses",
+    "about": "State alcohol license renewals, borough marijuana and tobacco licenses, fees, suspensions",
+    "first": 529,
+    "last": 549,
+    "sections": 17
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal cruelty, rabies control, tags, impoundment, control officers, vicious animals",
+    "first": 554,
+    "last": 582,
+    "sections": 29
+   },
+   {
+    "key": "7",
+    "file": "07-elections.md",
+    "label": "Title 7. Elections",
+    "name": "Elections",
+    "about": "Election administration, ballots, precincts, candidate declarations, absentee voting, recounts",
+    "first": 585,
+    "last": 642,
+    "sections": 50
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-and-solid-waste.md",
+    "label": "Title 8. Garbage and solid waste",
+    "name": "Garbage and solid waste",
+    "about": "Solid waste billing, collection, burning ban, scavenging, landfill, incinerators, open burning",
+    "first": 646,
+    "last": 714,
+    "sections": 56
+   },
+   {
+    "key": "9",
+    "file": "09.md",
+    "label": "Title 9",
+    "name": "",
+    "about": "Applicability, sales and use prohibited, permissible uses, penalty, code enforcement interference",
+    "first": 717,
+    "last": 726,
+    "sections": 9
+   },
+   {
+    "key": "10",
+    "file": "10-junk-and-abandoned-vehicles.md",
+    "label": "Title 10. Junk and abandoned vehicles",
+    "name": "Junk and abandoned vehicles",
+    "about": "Junk vehicle disposal, recovery costs, penalties, right-of-way obstructions",
+    "first": 730,
+    "last": 743,
+    "sections": 13
+   },
+   {
+    "key": "12",
+    "file": "12-naming-places-and-facilities.md",
+    "label": "Title 12. Naming places and facilities",
+    "name": "Naming places and facilities",
+    "about": "Name change hearings, naming facilities, naming procedures, appeals",
+    "first": 747,
+    "last": 759,
+    "sections": 12
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-connections.md",
+    "label": "Title 13. Water and sewer connections",
+    "name": "Water and sewer connections",
+    "about": "Connection permits, excavation permits, rates, meters, shutoffs, septic tanks, appeals",
+    "first": 763,
+    "last": 814,
+    "sections": 49
+   },
+   {
+    "key": "15",
+    "file": "15-building-code-and-permits.md",
+    "label": "Title 15. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building code, permit fees, inspections, address numbering, fire safety, appeals",
+    "first": 820,
+    "last": 902,
+    "sections": 62
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-roads-1.md",
+    "label": "Title 16. Subdivisions and roads (part 1 of 2)",
+    "name": "Subdivisions and roads",
+    "about": "Plat scope, waivers, definitions, final plat requirements, dedications, approval criteria",
+    "part": 1,
+    "parts": 2,
+    "first": 905,
+    "last": 970,
+    "sections": 59
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-roads-2.md",
+    "label": "Title 16. Subdivisions and roads (part 2 of 2)",
+    "name": "Subdivisions and roads",
+    "about": "Road standards, improvements, drainage, inspections, appeals, hearing examiner",
+    "part": 2,
+    "parts": 2,
+    "first": 972,
+    "last": 1008,
+    "sections": 32
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-1.md",
+    "label": "Title 17. Zoning (part 1 of 3)",
+    "name": "Zoning",
+    "about": "Zoning map, district boundaries, setbacks, conditional uses, accessory uses, nonconformities",
+    "part": 1,
+    "parts": 3,
+    "first": 1012,
+    "last": 1146,
+    "sections": 114
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-2.md",
+    "label": "Title 17. Zoning (part 2 of 3)",
+    "name": "Zoning",
+    "about": "Building height, prohibited lot designs, group housing, performance standards, signs, fences",
+    "part": 2,
+    "parts": 3,
+    "first": 1148,
+    "last": 1302,
+    "sections": 136
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-3.md",
+    "label": "Title 17. Zoning (part 3 of 3)",
+    "name": "Zoning",
+    "about": "Height limits, setbacks, accessory dwelling units, RV parks, parking, hearings, appeals",
+    "part": 3,
+    "parts": 3,
+    "first": 1304,
+    "last": 1422,
+    "sections": 93
+   },
+   {
+    "key": "18",
+    "file": "18-land-sales-and-leases.md",
+    "label": "Title 18. Land sales and leases",
+    "name": "Land sales and leases",
+    "about": "Land acquisition, tax-foreclosed property sales, bidding, leases, appraisals, performance bonds",
+    "first": 1425,
+    "last": 1502,
+    "sections": 65
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set carts at the roadside, in an alley, or within 3 feet of the road the hauler can drive, with lids closed. Trash left outside a container is barred, except bulky items collected then.",
+    "sections": [
+     673,
+     674
+    ],
+    "cites": [
+     {
+      "n": 673,
+      "name": "§ 8.25.070",
+      "file": "08-garbage-and-solid-waste.md"
+     },
+     {
+      "n": 674,
+      "name": "§ 8.25.080",
+      "file": "08-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A code violation is an offense fined up to $1,000 unless a fine schedule sets another amount. Zoning limit violations cost $300 per day.",
+    "sections": [
+     25,
+     29
+    ],
+    "cites": [
+     {
+      "n": 25,
+      "name": "§ 1.20.010",
+      "file": "01-general-code-rules.md"
+     },
+     {
+      "n": 29,
+      "name": "§ 1.20.050",
+      "file": "01-general-code-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "A dog not under its owner's immediate control is impounded when found loose on public streets or places, or on private property if the occupant allows it.",
+    "sections": [
+     563,
+     576
+    ],
+    "cites": [
+     {
+      "n": 563,
+      "name": "§ 6.04.100",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 576,
+      "name": "§ 6.04.230",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens kept in residential zones must be fully enclosed in a fence that can contain them. The code's urban farming definition covers domestic fowl but not roosters.",
+    "sections": [
+     563,
+     1039
+    ],
+    "cites": [
+     {
+      "n": 563,
+      "name": "§ 6.04.100",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 1039,
+      "name": "§ 17.25.020",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences, walls and hedges up to six feet are allowed in residential zones. Neighborhood commercial lots next to homes need a solid four-foot fence when developed.",
+    "sections": [
+     1338,
+     1217
+    ],
+    "cites": [
+     {
+      "n": 1338,
+      "name": "§ 17.170.020",
+      "file": "17-zoning-3.md"
+     },
+     {
+      "n": 1217,
+      "name": "§ 17.100.100",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Industrial noise must not be objectionable, and at a residential boundary it may not exceed 90 decibels. This covers industrial uses only.",
+    "sections": [
+     1226
+    ],
+    "cites": [
+     {
+      "n": 1226,
+      "name": "§ 17.105.060",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning of branches, grass or scrap lumber needs an annual permit and an adult present. Burning garbage, plastics or rubber in an incinerator is barred.",
+    "sections": [
+     701,
+     700
+    ],
+    "cites": [
+     {
+      "n": 701,
+      "name": "§ 8.35.050",
+      "file": "08-garbage-and-solid-waste.md"
+     },
+     {
+      "n": 700,
+      "name": "§ 8.35.040",
+      "file": "08-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are barred within the borough except saleable ones, which need no permit June 15 to July 15 and December 26 to January 1. Not during a state open-burning ban.",
+    "sections": [
+     720,
+     718
+    ],
+    "cites": [
+     {
+      "n": 720,
+      "name": "§ 9.10.040",
+      "file": "09.md"
+     },
+     {
+      "n": 718,
+      "name": "§ 9.10.020",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV on the street or my lot?",
+    "a": "Outside an RV park, an RV may be lived in only on a residential lot, up to 120 days in 12 months, one per lot, and never in a right-of-way.",
+    "sections": [
+     1335
+    ],
+    "cites": [
+     {
+      "n": 1335,
+      "name": "§ 17.165.050",
+      "file": "17-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junk vehicle, including an unregistered or inoperable one, may not sit in public view on any property for more than five days. The manager may allow up to 30 days for repairs.",
+    "sections": [
+     733,
+     730
+    ],
+    "cites": [
+     {
+      "n": 733,
+      "name": "§ 10.10.030",
+      "file": "10-junk-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 730,
+      "name": "§ 10.10.005",
+      "file": "10-junk-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In residential zones an accessory building needs a house on the lot, except tool storage during construction. Accessory buildings may be up to 50 feet tall.",
+    "sections": [
+     1323,
+     1101
+    ],
+    "cites": [
+     {
+      "n": 1323,
+      "name": "§ 17.160.030",
+      "file": "17-zoning-3.md"
+     },
+     {
+      "n": 1101,
+      "name": "§ 17.50.070",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Zoning compliance is verified before a building permit issues for structures built, enlarged, altered or moved. Minor structures under 200 square feet that need no building permit skip zoning compliance.",
+    "sections": [
+     1027
+    ],
+    "cites": [
+     {
+      "n": 1027,
+      "name": "§ 17.15.060",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations must stay within the home or an accessory building, use no more than 25% of the floor area, show one unlit sign up to 6 square feet, and have at most one nonresident worker.",
+    "sections": [
+     1045,
+     1124
+    ],
+    "cites": [
+     {
+      "n": 1045,
+      "name": "§ 17.25.090",
+      "file": "17-zoning-1.md"
+     },
+     {
+      "n": 1124,
+      "name": "§ 17.60.020",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a home for under 30 consecutive days needs a transient tax registration and an approved zoning compliance permit before you start. Long-term leases are not affected.",
+    "sections": [
+     1032,
+     364,
+     1054
+    ],
+    "cites": [
+     {
+      "n": 1032,
+      "name": "§ 17.15.110",
+      "file": "17-zoning-1.md"
+     },
+     {
+      "n": 364,
+      "name": "§ 3.55.085",
+      "file": "03-finance-taxes-and-contracts-2.md"
+     },
+     {
+      "n": 1054,
+      "name": "§ 17.25.200",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Swimming pools are permitted only in the public lands district, after the commission approves a detailed site plan.",
+    "sections": [
+     1274
+    ],
+    "cites": [
+     {
+      "n": 1274,
+      "name": "§ 17.130.020",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping in an RV park's camping area needs 600 square feet per site, and stays may last up to 180 days in 12 months.",
+    "sections": [
+     1334,
+     1335
+    ],
+    "cites": [
+     {
+      "n": 1334,
+      "name": "§ 17.165.045",
+      "file": "17-zoning-3.md"
+     },
+     {
+      "n": 1335,
+      "name": "§ 17.165.050",
+      "file": "17-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is barred in borough-owned or leased buildings, and within 50 feet outside their entrances, windows and vents.",
+    "sections": [
+     693
+    ],
+    "cites": [
+     {
+      "n": 693,
+      "name": "§ 8.30.010",
+      "file": "08-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners must confine fierce or vicious animals and muzzle them outdoors. A court may order destroyed a dog that bit someone unprovoked while running at large.",
+    "sections": [
+     563,
+     581
+    ],
+    "cites": [
+     {
+      "n": 563,
+      "name": "§ 6.04.100",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 581,
+      "name": "§ 6.04.280",
+      "file": "06-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The building codes (2009 International Building Code and 2012 International Residential Code) set construction and permit rules: adopted by reference in § 15.10.010.",
+   "The fire code (2009 International Fire Code): adopted by reference in § 15.30.010."
+  ],
+  "topics": {
+   "pets-and-animals": 37,
+   "yards-and-weeds": 6,
+   "fences": 13,
+   "noise": 3,
+   "trash-and-burning": 38,
+   "parking-and-vehicles": 46,
+   "traffic": 5,
+   "streets-and-sidewalks": 73,
+   "building-and-permits": 79,
+   "zoning": 396,
+   "housing-and-rentals": 54,
+   "nuisances": 15,
+   "home-business": 10,
+   "business-licenses": 46,
+   "alcohol-and-tobacco": 48,
+   "fire-and-fireworks": 30,
+   "signs": 8,
+   "utilities": 67,
+   "taxes-and-fees": 195,
+   "parks-and-public-property": 35,
+   "public-offenses": 10,
+   "health": 26,
+   "emergencies": 21,
+   "enforcement": 121,
+   "government": 417
+  }
+ }
+}

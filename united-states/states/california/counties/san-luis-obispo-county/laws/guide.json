@@ -1,0 +1,1265 @@
+{
+ "us-ca-san-luis-obispo-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 2764,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the code, title and chapter layout",
+    "first": 31,
+    "last": 34,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions-and-fines.md",
+    "label": "Title 1. General provisions and fines",
+    "name": "General provisions and fines",
+    "about": "Code adoption, penalties, administrative fines, fine appeals, hearing officers, fine collection",
+    "first": 54,
+    "last": 102,
+    "sections": 41
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-1.md",
+    "label": "Title 2. County administration and personnel (part 1 of 3)",
+    "name": "County administration and personnel",
+    "about": "Department creation, film permits, surveyor, planning director duties, unclaimed property sales",
+    "part": 1,
+    "parts": 3,
+    "first": 105,
+    "last": 229,
+    "sections": 104
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-2.md",
+    "label": "Title 2. County administration and personnel (part 2 of 3)",
+    "name": "County administration and personnel",
+    "about": "Employee pay, vacations, sick leave, holidays, rest breaks, contractor lists, veterans preference",
+    "part": 2,
+    "parts": 3,
+    "first": 231,
+    "last": 293,
+    "sections": 58
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-personnel-3.md",
+    "label": "Title 2. County administration and personnel (part 3 of 3)",
+    "name": "County administration and personnel",
+    "about": "Sheriff pay, prevailing wage, pension trust, emergency services, county vehicles, travel",
+    "part": 3,
+    "parts": 3,
+    "first": 294,
+    "last": 377,
+    "sections": 63
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-assessments-1.md",
+    "label": "Title 3. Taxes and assessments (part 1 of 2)",
+    "name": "Taxes and assessments",
+    "about": "Tax definitions, remittance and refunds, audits, deficiency determinations, violations",
+    "part": 1,
+    "parts": 2,
+    "first": 383,
+    "last": 457,
+    "sections": 69
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-assessments-2.md",
+    "label": "Title 3. Taxes and assessments (part 2 of 2)",
+    "name": "Taxes and assessments",
+    "about": "Reassessments after misfortune, appeals, survey monument fund, supplemental assessment cancellations",
+    "part": 2,
+    "parts": 2,
+    "first": 459,
+    "last": 532,
+    "sections": 64
+   },
+   {
+    "key": "5",
+    "file": "05-agriculture-and-plant-pests.md",
+    "label": "Title 5. Agriculture and plant pests",
+    "name": "Agriculture and plant pests",
+    "about": "Right-to-farm notices, seed planting permits, plant pest hosts, inspections, fees",
+    "first": 536,
+    "last": 577,
+    "sections": 38
+   },
+   {
+    "key": "6",
+    "file": "06-business-licenses-1.md",
+    "label": "Title 6. Business licenses (part 1 of 2)",
+    "name": "Business licenses",
+    "about": "Business license rules, vending units, billiard rooms, renewals, revocations, fees",
+    "part": 1,
+    "parts": 2,
+    "first": 580,
+    "last": 695,
+    "sections": 105
+   },
+   {
+    "key": "6",
+    "file": "06-business-licenses-2.md",
+    "label": "Title 6. Business licenses (part 2 of 2)",
+    "name": "Business licenses",
+    "about": "Video franchises, massage and body art licenses, taxicabs, dust control, parking",
+    "part": 2,
+    "parts": 2,
+    "first": 698,
+    "last": 813,
+    "sections": 102
+   },
+   {
+    "key": "7",
+    "file": "07-public-conduct-rules.md",
+    "label": "Title 7. Public conduct rules",
+    "name": "Public conduct rules",
+    "about": "Consumption in Avila Beach, sitting on public ways, dance halls, drug paraphernalia",
+    "first": 816,
+    "last": 907,
+    "sections": 77
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-1.md",
+    "label": "Title 8. Health and sanitation (part 1 of 5)",
+    "name": "Health and sanitation",
+    "about": "Garbage hauling permits, roll-off boxes, disposal frequency, hazardous waste",
+    "part": 1,
+    "parts": 5,
+    "first": 910,
+    "last": 1024,
+    "sections": 100
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-2.md",
+    "label": "Title 8. Health and sanitation (part 2 of 5)",
+    "name": "Health and sanitation",
+    "about": "Tobacco retailer licenses, septic waste, vehicle abatement, air district notices, moratoriums",
+    "part": 2,
+    "parts": 5,
+    "first": 1026,
+    "last": 1117,
+    "sections": 71
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-3.md",
+    "label": "Title 8. Health and sanitation (part 3 of 5)",
+    "name": "Health and sanitation",
+    "about": "Water system protection, well permits, discharges, nuisances, watercourse protection",
+    "part": 3,
+    "parts": 5,
+    "first": 1119,
+    "last": 1202,
+    "sections": 72
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-4.md",
+    "label": "Title 8. Health and sanitation (part 4 of 5)",
+    "name": "Health and sanitation",
+    "about": "Clean Water Act violations, lawn watering, pools and spas, wineries, sewer connections",
+    "part": 4,
+    "parts": 5,
+    "first": 1203,
+    "last": 1278,
+    "sections": 67
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-5.md",
+    "label": "Title 8. Health and sanitation (part 5 of 5)",
+    "name": "Health and sanitation",
+    "about": "Recycling rules, waste export permits, prescription drug disposal, food recovery, penalties",
+    "part": 5,
+    "parts": 5,
+    "first": 1280,
+    "last": 1324,
+    "sections": 41
+   },
+   {
+    "key": "9",
+    "file": "09-animal-control-and-licenses.md",
+    "label": "Title 9. Animal control and licenses",
+    "name": "Animal control and licenses",
+    "about": "Animal services, dog licenses, breeder permits, impounds, rabies vaccines, biting animals",
+    "first": 1327,
+    "last": 1406,
+    "sections": 73
+   },
+   {
+    "key": "11",
+    "file": "11-parks-and-recreation.md",
+    "label": "Title 11. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park camping, vessels, fishing, fireworks, pets, vehicle permits, firearms, park closures",
+    "first": 1410,
+    "last": 1466,
+    "sections": 50
+   },
+   {
+    "key": "12",
+    "file": "12-harbor-and-waterfront-rules.md",
+    "label": "Title 12. Harbor and waterfront rules",
+    "name": "Harbor and waterfront rules",
+    "about": "Mooring and fishing licenses, power hoists, wharfinger duties, gasoline storage, use permits",
+    "first": 1471,
+    "last": 1480,
+    "sections": 10
+   },
+   {
+    "key": "13",
+    "file": "13-roads-and-sidewalk-permits.md",
+    "label": "Title 13. Roads and sidewalk permits",
+    "name": "Roads and sidewalk permits",
+    "about": "Road districts, transportation permits, sidewalk cafes, improvement agreements, liens",
+    "first": 1483,
+    "last": 1563,
+    "sections": 74
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking-rules.md",
+    "label": "Title 15. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Traffic regulations code, road closures, parking enforcement, civil parking penalties, appeals",
+    "first": 1568,
+    "last": 1582,
+    "sections": 13
+   },
+   {
+    "key": "16",
+    "file": "16-fire-safety-and-hazards.md",
+    "label": "Title 16. Fire safety and hazards",
+    "name": "Fire safety and hazards",
+    "about": "Burn and blasting permits, campgrounds, explosives, defensible space, abatement liens",
+    "first": 1585,
+    "last": 1645,
+    "sections": 57
+   },
+   {
+    "key": "18",
+    "file": "18-public-facilities-fees.md",
+    "label": "Title 18. Public facilities fees",
+    "name": "Public facilities fees",
+    "about": "Exemptions, payment, refunds, appeals, residential fee protests",
+    "first": 1650,
+    "last": 1667,
+    "sections": 13
+   },
+   {
+    "key": "19",
+    "file": "19-building-and-construction-codes-1.md",
+    "label": "Title 19. Building and construction codes (part 1 of 3)",
+    "name": "Building and construction codes",
+    "about": "Building code adoption, grading and drainage, demolitions, cargo containers, utilities, electrical",
+    "part": 1,
+    "parts": 3,
+    "first": 1671,
+    "last": 1697,
+    "sections": 24
+   },
+   {
+    "key": "19",
+    "file": "19-building-and-construction-codes-2.md",
+    "label": "Title 19. Building and construction codes (part 2 of 3)",
+    "name": "Building and construction codes",
+    "about": "Plumbing code, septic tanks, water supply, water conservation, grading, fills, erosion control",
+    "part": 2,
+    "parts": 3,
+    "first": 1699,
+    "last": 1761,
+    "sections": 55
+   },
+   {
+    "key": "19",
+    "file": "19-building-and-construction-codes-3.md",
+    "label": "Title 19. Building and construction codes (part 3 of 3)",
+    "name": "Building and construction codes",
+    "about": "Marine docks and structures, mobilehome standards, substandard mobilehome abatement, placards",
+    "part": 3,
+    "parts": 3,
+    "first": 1763,
+    "last": 1837,
+    "sections": 66
+   },
+   {
+    "key": "20",
+    "file": "20-road-names-and-addresses.md",
+    "label": "Title 20. Road names and addresses",
+    "name": "Road names and addresses",
+    "about": "Road naming procedures, address numbers, display rules, road name signs, penalties",
+    "first": 1840,
+    "last": 1877,
+    "sections": 34
+   },
+   {
+    "key": "21",
+    "file": "21-subdivision-and-land-division-1.md",
+    "label": "Title 21. Subdivision and land division (part 1 of 2)",
+    "name": "Subdivision and land division",
+    "about": "Parcel and tract maps, lot line adjustments, condominium conversions, subdivision review, improvements",
+    "part": 1,
+    "parts": 2,
+    "first": 1880,
+    "last": 1913,
+    "sections": 30
+   },
+   {
+    "key": "21",
+    "file": "21-subdivision-and-land-division-2.md",
+    "label": "Title 21. Subdivision and land division (part 2 of 2)",
+    "name": "Subdivision and land division",
+    "about": "Map content and form, park land dedication, parkland fees, voluntary mergers, coastal permits",
+    "part": 2,
+    "parts": 2,
+    "first": 1915,
+    "last": 1963,
+    "sections": 45
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-1.md",
+    "label": "Title 22. Zoning and land use (part 1 of 22)",
+    "name": "Zoning and land use",
+    "about": "Land use permits, allowable uses, penalties, air quality, explosives and flammable storage",
+    "part": 1,
+    "parts": 22,
+    "first": 1976,
+    "last": 2031,
+    "sections": 47
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-2.md",
+    "label": "Title 22. Zoning and land use (part 2 of 22)",
+    "name": "Zoning and land use",
+    "about": "Height limits, noise, setbacks, residential density, solid waste, stormwater, density bonuses",
+    "part": 2,
+    "parts": 22,
+    "first": 2032,
+    "last": 2059,
+    "sections": 27
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-3.md",
+    "label": "Title 22. Zoning and land use (part 3 of 22)",
+    "name": "Zoning and land use",
+    "about": "Parking lot standards, landscape plans, historic sites, mineral and energy overlay areas",
+    "part": 3,
+    "parts": 22,
+    "first": 2062,
+    "last": 2094,
+    "sections": 31
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-4.md",
+    "label": "Title 22. Zoning and land use (part 4 of 22)",
+    "name": "Zoning and land use",
+    "about": "Off-street parking, loading, drive-through facilities, signs, cluster divisions, planned developments",
+    "part": 4,
+    "parts": 22,
+    "first": 2095,
+    "last": 2137,
+    "sections": 41
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-5.md",
+    "label": "Title 22. Zoning and land use (part 5 of 22)",
+    "name": "Zoning and land use",
+    "about": "Development credit transfers, accessory uses, adult businesses, agricultural processing",
+    "part": 5,
+    "parts": 22,
+    "first": 2139,
+    "last": 2162,
+    "sections": 23
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-6.md",
+    "label": "Title 22. Zoning and land use (part 6 of 22)",
+    "name": "Zoning and land use",
+    "about": "Animal keeping, auto repair, gas stations, cemeteries, libraries, bed and breakfasts",
+    "part": 6,
+    "parts": 22,
+    "first": 2163,
+    "last": 2201,
+    "sections": 37
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-7.md",
+    "label": "Title 22. Zoning and land use (part 7 of 22)",
+    "name": "Zoning and land use",
+    "about": "Mobilehome parks, small-lot housing, caretaker units, care facilities, religious facilities, recycling",
+    "part": 7,
+    "parts": 22,
+    "first": 2202,
+    "last": 2231,
+    "sections": 29
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-8.md",
+    "label": "Title 22. Zoning and land use (part 8 of 22)",
+    "name": "Zoning and land use",
+    "about": "Schools, temporary uses, storage yards, vehicle storage, solar and wind facilities, exploratory wells",
+    "part": 8,
+    "parts": 22,
+    "first": 2232,
+    "last": 2288,
+    "sections": 53
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-9.md",
+    "label": "Title 22. Zoning and land use (part 9 of 22)",
+    "name": "Zoning and land use",
+    "about": "Surface mining permits, reclamation, nuisance abatement, cannabis cultivation, dispensaries, testing, transport",
+    "part": 9,
+    "parts": 22,
+    "first": 2290,
+    "last": 2332,
+    "sections": 42
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-10.md",
+    "label": "Title 22. Zoning and land use (part 10 of 22)",
+    "name": "Zoning and land use",
+    "about": "Fire safety plans, grading permits, erosion control, stormwater pollution plans",
+    "part": 10,
+    "parts": 22,
+    "first": 2334,
+    "last": 2356,
+    "sections": 22
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-11.md",
+    "label": "Title 22. Zoning and land use (part 11 of 22)",
+    "name": "Zoning and land use",
+    "about": "Excavation rules, inspections, stop-work orders, driveways, curbs and sidewalks, oak tree removal",
+    "part": 11,
+    "parts": 22,
+    "first": 2357,
+    "last": 2398,
+    "sections": 38
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-12.md",
+    "label": "Title 22. Zoning and land use (part 12 of 22)",
+    "name": "Zoning and land use",
+    "about": "Permit procedures, nonconforming uses and buildings, reasonable accommodations, hearing notices, penalties",
+    "part": 12,
+    "parts": 22,
+    "first": 2400,
+    "last": 2470,
+    "sections": 67
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-13.md",
+    "label": "Title 22. Zoning and land use (part 13 of 22)",
+    "name": "Zoning and land use",
+    "about": "Abandoned vehicle abatement, citations, bond forfeiture, injunctions, nuisance abatement, permit revocation",
+    "part": 13,
+    "parts": 22,
+    "first": 2471,
+    "last": 2480,
+    "sections": 9
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-14.md",
+    "label": "Title 22. Zoning and land use (part 14 of 22)",
+    "name": "Zoning and land use",
+    "about": "Land use definitions starting with A, such as A-weighted sound and accelerated erosion",
+    "part": 14,
+    "parts": 22,
+    "first": 2481,
+    "last": 2481,
+    "sections": 1
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-15.md",
+    "label": "Title 22. Zoning and land use (part 15 of 22)",
+    "name": "Zoning and land use",
+    "about": "Land use definitions starting with C, including cannabis",
+    "part": 15,
+    "parts": 22,
+    "first": 2482,
+    "last": 2482,
+    "sections": 1
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-16.md",
+    "label": "Title 22. Zoning and land use (part 16 of 22)",
+    "name": "Zoning and land use",
+    "about": "Sensitive resource areas, Paso Robles groundwater basin, Nacimiento and Salinas sub-areas",
+    "part": 16,
+    "parts": 22,
+    "first": 2484,
+    "last": 2506,
+    "sections": 21
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-17.md",
+    "label": "Title 22. Zoning and land use (part 17 of 22)",
+    "name": "Zoning and land use",
+    "about": "Area standards for San Luis Bay, San Luis Obispo, Huasna-Lopez, Arroyo Grande",
+    "part": 17,
+    "parts": 22,
+    "first": 2508,
+    "last": 2532,
+    "sections": 22
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-18.md",
+    "label": "Title 22. Zoning and land use (part 18 of 22)",
+    "name": "Zoning and land use",
+    "about": "Community standards for Pismo Beach, South County, Creston and Garden Farms villages",
+    "part": 18,
+    "parts": 22,
+    "first": 2533,
+    "last": 2549,
+    "sections": 15
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-19.md",
+    "label": "Title 22. Zoning and land use (part 19 of 22)",
+    "name": "Zoning and land use",
+    "about": "Community standards for Heritage Ranch, Lake Nacimiento, Oak Shores, Pozo, San Miguel",
+    "part": 19,
+    "parts": 22,
+    "first": 2550,
+    "last": 2555,
+    "sections": 6
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-20.md",
+    "label": "Title 22. Zoning and land use (part 20 of 22)",
+    "name": "Zoning and land use",
+    "about": "Standards for Santa Margarita, Templeton, Shandon, Avila Beach, Los Ranchos, Black Lake",
+    "part": 20,
+    "parts": 22,
+    "first": 2556,
+    "last": 2572,
+    "sections": 15
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-21.md",
+    "label": "Title 22. Zoning and land use (part 21 of 22)",
+    "name": "Zoning and land use",
+    "about": "Standards for Los Berros, Nipomo, Oceano, Palo Mesa and Dalidio sites",
+    "part": 21,
+    "parts": 22,
+    "first": 2573,
+    "last": 2592,
+    "sections": 19
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-22.md",
+    "label": "Title 22. Zoning and land use (part 22 of 22)",
+    "name": "Zoning and land use",
+    "about": "Dalidio open space, recreation and facility zones, streets, Calle Joaquin extension",
+    "part": 22,
+    "parts": 22,
+    "first": 2593,
+    "last": 2599,
+    "sections": 7
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-1.md",
+    "label": "Title 23. Coastal zoning rules (part 1 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Coastal permits, appeals, variances, plot plans, minor use permits, permit time limits",
+    "part": 1,
+    "parts": 11,
+    "first": 2602,
+    "last": 2649,
+    "sections": 47
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-2.md",
+    "label": "Title 23. Coastal zoning rules (part 2 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Permit lapse, emergency permits, land use categories, minimum site area, residential density",
+    "part": 2,
+    "parts": 11,
+    "first": 2650,
+    "last": 2692,
+    "sections": 36
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-3.md",
+    "label": "Title 23. Coastal zoning rules (part 3 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Setbacks, building heights, parking and loading, landscaping, fencing, viewsheds, solid waste",
+    "part": 3,
+    "parts": 11,
+    "first": 2694,
+    "last": 2730,
+    "sections": 35
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-4.md",
+    "label": "Title 23. Coastal zoning rules (part 4 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Signs, outdoor lights, grading and drainage plans, erosion control, coastal access",
+    "part": 4,
+    "parts": 11,
+    "first": 2731,
+    "last": 2774,
+    "sections": 40
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-5.md",
+    "label": "Title 23. Coastal zoning rules (part 5 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Road design, noise standards, hazardous materials, flood hazards, habitats, streams, riparian vegetation",
+    "part": 5,
+    "parts": 11,
+    "first": 2775,
+    "last": 2837,
+    "sections": 59
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-6.md",
+    "label": "Title 23. Coastal zoning rules (part 6 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Accessory uses, animal keeping, roadside stands, churches, schools, camping, cemeteries, fuel dealers",
+    "part": 6,
+    "parts": 11,
+    "first": 2842,
+    "last": 2884,
+    "sections": 36
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-7.md",
+    "label": "Title 23. Coastal zoning rules (part 7 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Recycling collection, care facilities, outdoor sales, swap meets, mobilehome parks, vacation rentals",
+    "part": 7,
+    "parts": 11,
+    "first": 2885,
+    "last": 2913,
+    "sections": 28
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-8.md",
+    "label": "Title 23. Coastal zoning rules (part 8 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Accessory dwellings, water wells, surface mining, reclamation, temporary events, transient lodgings, homestays",
+    "part": 8,
+    "parts": 11,
+    "first": 2914,
+    "last": 2952,
+    "sections": 34
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-9.md",
+    "label": "Title 23. Coastal zoning rules (part 9 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Emergency shelters, communication facilities, pipelines, electric generating plants, cannabis activities",
+    "part": 9,
+    "parts": 11,
+    "first": 2953,
+    "last": 2987,
+    "sections": 30
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-10.md",
+    "label": "Title 23. Coastal zoning rules (part 10 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Cannabis nurseries, testing, dispensaries and transport, enforcement, citations, nuisance abatement, penalties",
+    "part": 10,
+    "parts": 11,
+    "first": 2988,
+    "last": 3027,
+    "sections": 37
+   },
+   {
+    "key": "23",
+    "file": "23-coastal-zoning-rules-11.md",
+    "label": "Title 23. Coastal zoning rules (part 11 of 11)",
+    "name": "Coastal zoning rules",
+    "about": "Permit revocation procedures, notices, hearings, and coastal zone definitions",
+    "part": 11,
+    "parts": 11,
+    "first": 3028,
+    "last": 3037,
+    "sections": 9
+   },
+   {
+    "key": "24",
+    "file": "24-airports-and-aircraft.md",
+    "label": "Title 24. Airports and aircraft",
+    "name": "Airports and aircraft",
+    "about": "Airport permits, aircraft parking and repairs, airport speed limits, parking, commercial photography",
+    "first": 3040,
+    "last": 3140,
+    "sections": 94
+   },
+   {
+    "key": "25",
+    "file": "25-mobilehome-rent-control.md",
+    "label": "Title 25. Mobilehome rent control",
+    "name": "Mobilehome rent control",
+    "about": "Mobilehome rent review board, base rent, allowable increases, hardship exceptions, eviction protections",
+    "first": 3144,
+    "last": 3184,
+    "sections": 16
+   },
+   {
+    "key": "26",
+    "file": "26-growth-management.md",
+    "label": "Title 26. Growth management",
+    "name": "Growth management",
+    "about": "Growth allocations, appeals, exemptions, and general hospital initiative",
+    "first": 3187,
+    "last": 3207,
+    "sections": 20
+   },
+   {
+    "key": "27",
+    "file": "27-county-hospital-rules.md",
+    "label": "Title 27. County hospital rules",
+    "name": "County hospital rules",
+    "about": "Hospital quality assurance, voter approval of sales, service changes, employee relations",
+    "first": 3208,
+    "last": 3214,
+    "sections": 7
+   },
+   {
+    "key": "28",
+    "file": "28-hospital-authority.md",
+    "label": "Title 28. Hospital authority",
+    "name": "Hospital authority",
+    "about": "Hospital authority creation, board composition, bylaws, agreements, duty transfers, termination",
+    "first": 3217,
+    "last": 3237,
+    "sections": 16
+   },
+   {
+    "key": "29",
+    "file": "29-housing-impact-fees.md",
+    "label": "Title 29. Housing impact fees",
+    "name": "Housing impact fees",
+    "about": "In-lieu fees, affordable housing fund, fee collection, five-year updates, annual reports",
+    "first": 3240,
+    "last": 3265,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-campaign-filings-and-bingo.md",
+    "label": "Title 30. Campaign filings and bingo",
+    "name": "Campaign filings and bingo",
+    "about": "Electronic campaign disclosure filing, bingo games, roll-off box service standards",
+    "first": 3268,
+    "last": 3983,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Coastal zone: 20 or fewer fowl or poultry need no permit; 21 to 99 need Plot Plan approval. Inland, one per 500 square feet. Males only on two-acre residential parcels.",
+    "sections": [
+     2854,
+     2164
+    ],
+    "cites": [
+     {
+      "n": 2854,
+      "name": "§ 23.08.046",
+      "file": "23-coastal-zoning-rules-6.md"
+     },
+     {
+      "n": 2164,
+      "name": "§ 22.30.090",
+      "file": "22-zoning-and-land-use-6.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a county license tag, issued after proof of vaccination and payment of the fee, worn at all times. In county parks, leash six feet or less unless in an off-leash area.",
+    "sections": [
+     1393,
+     1424
+    ],
+    "cites": [
+     {
+      "n": 1393,
+      "name": "§ 9.07.006",
+      "file": "09-animal-control-and-licenses.md"
+     },
+     {
+      "n": 1424,
+      "name": "§ 11.04.150",
+      "file": "11-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must go in watertight containers with close-fitting lids. Containers max 35 gallons and 75 pounds, unless mechanically dumped bins. Recyclables need containers big enough to avoid spills.",
+    "sections": [
+     955
+    ],
+    "cites": [
+     {
+      "n": 955,
+      "name": "§ 8.12.250",
+      "file": "08-health-and-sanitation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "From 10 p.m. to 7 a.m., amplified music, loudspeakers, yelling, shouting or singing clearly audible 100 feet from the property line is unlawful in unincorporated areas.",
+    "sections": [
+     839
+    ],
+    "cites": [
+     {
+      "n": 839,
+      "name": "§ 7.18.010",
+      "file": "07-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Vacation rentals need Zoning Clearance, a business license and occupancy tax registration. Inland, one tenancy per seven days at most. Coastal-zone rules differ.",
+    "sections": [
+     2231,
+     2906
+    ],
+    "cites": [
+     {
+      "n": 2231,
+      "name": "§ 22.30.510",
+      "file": "22-zoning-and-land-use-7.md"
+     },
+     {
+      "n": 2906,
+      "name": "§ 23.08.165",
+      "file": "23-coastal-zoning-rules-7.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Outside setbacks, solid fences up to 6 feet 6 inches need no permit; up to 12 feet need Zoning Clearance. Within a front setback, solid fences max 3 feet.",
+    "sections": [
+     2031
+    ],
+    "cites": [
+     {
+      "n": 2031,
+      "name": "§ 22.10.080",
+      "file": "22-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Coastal zone: residential accessory structures need Plot Plan approval unless the home's land use permit covers them. Detached garages over 1,000 square feet per home need a Minor Use Permit.",
+    "sections": [
+     2849
+    ],
+    "cites": [
+     {
+      "n": 2849,
+      "name": "§ 23.08.032",
+      "file": "23-coastal-zoning-rules-6.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Constructing, enlarging, altering, repairing, moving or demolishing a building needs a permit. Installing or moving a mobilehome needs a planning department permit.",
+    "sections": [
+     1679,
+     1799,
+     1808
+    ],
+    "cites": [
+     {
+      "n": 1679,
+      "name": "§ 19.02.020",
+      "file": "19-building-and-construction-codes-1.md"
+     },
+     {
+      "n": 1799,
+      "name": "§ 19.60.040",
+      "file": "19-building-and-construction-codes-3.md"
+     },
+     {
+      "n": 1808,
+      "name": "§ 19.65.010",
+      "file": "19-building-and-construction-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Code enforcement can remove inoperable vehicles from private land. Exempt: a vehicle fully enclosed in a building, or one behind a six-foot solid fence not visible from the street.",
+    "sections": [
+     2471,
+     1108
+    ],
+    "cites": [
+     {
+      "n": 2471,
+      "name": "§ 22.74.110",
+      "file": "22-zoning-and-land-use-13.md"
+     },
+     {
+      "n": 1108,
+      "name": "§ 8.24.030",
+      "file": "08-health-and-sanitation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not remain in public places from 11 p.m. to 5 a.m. Sunday through Thursday, and 12:01 to 5 a.m. weekends. Adult escort, work and emergencies are exceptions.",
+    "sections": [
+     848,
+     849
+    ],
+    "cites": [
+     {
+      "n": 848,
+      "name": "§ 7.22.010",
+      "file": "07-public-conduct-rules.md"
+     },
+     {
+      "n": 849,
+      "name": "§ 7.22.020",
+      "file": "07-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, including vaping, is banned on county property, in parks, beaches, streets, sidewalks, parking lots and public places, and within 20 feet of outdoor dining or entrances.",
+    "sections": [
+     1085,
+     1084
+    ],
+    "cites": [
+     {
+      "n": 1085,
+      "name": "§ 8.22.030",
+      "file": "08-health-and-sanitation-2.md"
+     },
+     {
+      "n": 1084,
+      "name": "§ 8.22.020",
+      "file": "08-health-and-sanitation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outside cities, burning papers or leaves is unlawful within thirty feet of a building or grassland, or unattended. Brush burning within five hundred feet of brush or forest land needs a written permit.",
+    "sections": [
+     1588,
+     1585
+    ],
+    "cites": [
+     {
+      "n": 1588,
+      "name": "§ 16.04.040",
+      "file": "16-fire-safety-and-hazards.md"
+     },
+     {
+      "n": 1585,
+      "name": "§ 16.04.010",
+      "file": "16-fire-safety-and-hazards.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Nacimiento recreation area bans fireworks, except listed types approved in writing by fire officials. Fire districts may regulate safe and sane fireworks. Chapter 6.32 violations carry a one thousand dollar fine.",
+    "sections": [
+     1459,
+     671,
+     680
+    ],
+    "cites": [
+     {
+      "n": 1459,
+      "name": "§ 11.20.220",
+      "file": "11-parks-and-recreation.md"
+     },
+     {
+      "n": 671,
+      "name": "§ 6.32.015",
+      "file": "06-business-licenses-1.md"
+     },
+     {
+      "n": 680,
+      "name": "§ 6.32.082",
+      "file": "06-business-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "County park camping only in designated sites; no sleeping in parked vehicles from an hour after sunset to an hour before sunrise. Nacimiento bans camping on public roads and land 6 p.m. to 6 a.m.",
+    "sections": [
+     1418,
+     1447
+    ],
+    "cites": [
+     {
+      "n": 1418,
+      "name": "§ 11.04.090",
+      "file": "11-parks-and-recreation.md"
+     },
+     {
+      "n": 1447,
+      "name": "§ 11.20.100",
+      "file": "11-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need Zoning Clearance. Only household members may work on site. On-site sales are barred except garage sales, twice a year, two days each.",
+    "sections": [
+     2848,
+     2193
+    ],
+    "cites": [
+     {
+      "n": 2848,
+      "name": "§ 23.08.030",
+      "file": "23-coastal-zoning-rules-6.md"
+     },
+     {
+      "n": 2193,
+      "name": "B. Appearance, visibility and location",
+      "file": "22-zoning-and-land-use-6.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Inland: garage sales allowed up to twice a year, two days per sale. Coastal zone: no land use permit needed, though a business license may apply.",
+    "sections": [
+     2193,
+     2848
+    ],
+    "cites": [
+     {
+      "n": 2193,
+      "name": "B. Appearance, visibility and location",
+      "file": "22-zoning-and-land-use-6.md"
+     },
+     {
+      "n": 2848,
+      "name": "§ 23.08.030",
+      "file": "23-coastal-zoning-rules-6.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Coastal zone: private pool yards need fencing under the building code. The health officer enforces state pool rules. Draining and refilling pools is barred in certain severe groundwater basins.",
+    "sections": [
+     2720,
+     1145,
+     1217
+    ],
+    "cites": [
+     {
+      "n": 2720,
+      "name": "§ 23.04.190",
+      "file": "23-coastal-zoning-rules-3.md"
+     },
+     {
+      "n": 1145,
+      "name": "§ 8.60.010",
+      "file": "08-health-and-sanitation-3.md"
+     },
+     {
+      "n": 1217,
+      "name": "§ 8.69.060",
+      "file": "08-health-and-sanitation-4.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors need a license under chapter 6.24, renewed yearly with a new ID card. Peddlers and solicitors may not enter county buildings or grounds without invitation.",
+    "sections": [
+     665,
+     341
+    ],
+    "cites": [
+     {
+      "n": 665,
+      "name": "§ 6.24.100",
+      "file": "06-business-licenses-1.md"
+     },
+     {
+      "n": 341,
+      "name": "§ 2.72.010",
+      "file": "02-county-administration-and-personnel-3.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An animal designated potentially dangerous or vicious under another city, county or state law is designated here too, with its keeping, confinement and care terms.",
+    "sections": [
+     1347
+    ],
+    "cites": [
+     {
+      "n": 1347,
+      "name": "§ 9.02.008",
+      "file": "09-animal-control-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings are abated under the property maintenance code. Unsafe includes buildings likely to collapse, clearly unsafe for use, or neglected or unsecured so children can enter.",
+    "sections": [
+     1817,
+     1818
+    ],
+    "cites": [
+     {
+      "n": 1817,
+      "name": "§ 19.80.010",
+      "file": "19-building-and-construction-codes-3.md"
+     },
+     {
+      "n": 1818,
+      "name": "§ 19.80.020",
+      "file": "19-building-and-construction-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Grading violations are infractions (up to $100, then $200, then $500) or misdemeanors ($500 to $1,000, or six months jail). Each day is a separate offense.",
+    "sections": [
+     2365
+    ],
+    "cites": [
+     {
+      "n": 2365,
+      "name": "C. Violations and penalties",
+      "file": "22-zoning-and-land-use-11.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "snow"
+  ],
+  "missing": [
+   "Zoning: the Land Use Element of the General Plan and its maps are adopted by reference (§ 22.01.030), so districts and setbacks depend on it.",
+   "Building code: the California Building Code is adopted and modified locally (§ 19.01.040).",
+   "Fire code: the 2022 California Fire Code and its appendices are adopted (§ 16.10.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 93,
+   "yards-and-weeds": 46,
+   "fences": 10,
+   "noise": 26,
+   "trash-and-burning": 117,
+   "parking-and-vehicles": 92,
+   "traffic": 59,
+   "streets-and-sidewalks": 146,
+   "building-and-permits": 254,
+   "zoning": 856,
+   "housing-and-rentals": 149,
+   "nuisances": 77,
+   "home-business": 9,
+   "business-licenses": 243,
+   "alcohol-and-tobacco": 107,
+   "fire-and-fireworks": 89,
+   "signs": 24,
+   "utilities": 294,
+   "taxes-and-fees": 284,
+   "parks-and-public-property": 219,
+   "public-offenses": 106,
+   "health": 209,
+   "emergencies": 53,
+   "enforcement": 313,
+   "government": 511
+  }
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "us-ak-utqia-vik/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 554,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Title 1. General code rules",
+    "name": "General code rules",
+    "about": "Code adoption, definitions, records retention, duties of departments, fines, penalty surcharge",
+    "first": 3,
+    "last": 36,
+    "sections": 33
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-1.md",
+    "label": "Title 2. City government (part 1 of 2)",
+    "name": "City government",
+    "about": "Council duties, pay, vacancies, agenda, emergency ordinances, clerk, boards and commissions",
+    "part": 1,
+    "parts": 2,
+    "first": 42,
+    "last": 123,
+    "sections": 79
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-2.md",
+    "label": "Title 2. City government (part 2 of 2)",
+    "name": "City government",
+    "about": "Election procedures, ballots, voter rules, recounts, initiatives, referendums, special elections",
+    "part": 2,
+    "parts": 2,
+    "first": 124,
+    "last": 186,
+    "sections": 60
+   },
+   {
+    "key": "3",
+    "file": "03-employment-policies.md",
+    "label": "Title 3. Employment policies",
+    "name": "Employment policies",
+    "about": "Personnel system, confidential positions, rejection of public employment relations act",
+    "first": 188,
+    "last": 191,
+    "sections": 4
+   },
+   {
+    "key": "4",
+    "file": "04-finance-purchasing-and-taxes-1.md",
+    "label": "Title 4. Finance, purchasing and taxes (part 1 of 2)",
+    "name": "Finance, purchasing and taxes",
+    "about": "Fiscal year, investments, competitive bidding, professional contracts, tax returns, contractor registration",
+    "part": 1,
+    "parts": 2,
+    "first": 195,
+    "last": 277,
+    "sections": 82
+   },
+   {
+    "key": "4",
+    "file": "04-finance-purchasing-and-taxes-2.md",
+    "label": "Title 4. Finance, purchasing and taxes (part 2 of 2)",
+    "name": "Finance, purchasing and taxes",
+    "about": "Hotel room tax, tobacco tax, tax liens, scholarship fund, permanent fund",
+    "part": 2,
+    "parts": 2,
+    "first": 278,
+    "last": 309,
+    "sections": 31
+   },
+   {
+    "key": "6",
+    "file": "06-business-licenses.md",
+    "label": "Title 6. Business licenses",
+    "name": "Business licenses",
+    "about": "License application, fees, business transfers, inspections, suspension, revocation",
+    "first": 312,
+    "last": 322,
+    "sections": 11
+   },
+   {
+    "key": "7",
+    "file": "07-taxicabs-and-chauffeurs.md",
+    "label": "Title 7. Taxicabs and chauffeurs",
+    "name": "Taxicabs and chauffeurs",
+    "about": "Taxicab commission, rates, permits, chauffeur records, suspensions, vehicle equipment, voucher program",
+    "first": 325,
+    "last": 398,
+    "sections": 73
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-delivery-and-smoking.md",
+    "label": "Title 8. Nuisances, delivery and smoking",
+    "name": "Nuisances, delivery and smoking",
+    "about": "Nuisance removal, alcohol delivery permits, delivery operations, smoking rules, marijuana sales ban",
+    "first": 401,
+    "last": 483,
+    "sections": 80
+   },
+   {
+    "key": "9",
+    "file": "09-public-peace-and-conduct.md",
+    "label": "Title 9. Public peace and conduct",
+    "name": "Public peace and conduct",
+    "about": "Vandalism, trespassing, minors and alcohol, card rooms, pulltabs, public intoxication, forfeiture",
+    "first": 489,
+    "last": 536,
+    "sections": 46
+   },
+   {
+    "key": "12",
+    "file": "12-streets-parks-and-cemeteries.md",
+    "label": "Title 12. Streets, parks and cemeteries",
+    "name": "Streets, parks and cemeteries",
+    "about": "Street obstructions, littering, drainage, cemetery burials, grave registry, permits, fines",
+    "first": 541,
+    "last": 564,
+    "sections": 23
+   },
+   {
+    "key": "13",
+    "file": "13-city-land-sales-and-leases.md",
+    "label": "Title 13. City land sales and leases",
+    "name": "City land sales and leases",
+    "about": "Land acquisition, inventory, minimum bids, auctions, negotiated sales, leases, lease auctions",
+    "first": 569,
+    "last": 601,
+    "sections": 32
+   }
+  ],
+  "answers": [
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be on public streets or businesses midnight to 6 a.m. in summer, or 10 p.m. to 6 a.m. in school year, unless with a parent.",
+    "sections": [
+     513,
+     514,
+     519
+    ],
+    "cites": [
+     {
+      "n": 513,
+      "name": "§ 9.12.020",
+      "file": "09-public-peace-and-conduct.md"
+     },
+     {
+      "n": 514,
+      "name": "§ 9.12.030",
+      "file": "09-public-peace-and-conduct.md"
+     },
+     {
+      "n": 519,
+      "name": "§ 9.12.070",
+      "file": "09-public-peace-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud vehicles, power shovels, pneumatic hammers or amplified devices need the mayor's written permission from 10 p.m. to 7 a.m. Amplified noise disturbing someone at home is barred.",
+    "sections": [
+     530
+    ],
+    "cites": [
+     {
+      "n": 530,
+      "name": "§ 9.18.010",
+      "file": "09-public-peace-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is barred in enclosed public places and workplaces, city-owned vehicles and enclosed areas, and city-regulated taxis. Vaping is not named.",
+    "sections": [
+     459,
+     458
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 8.17.030",
+      "file": "08-nuisances-delivery-and-smoking.md"
+     },
+     {
+      "n": 458,
+      "name": "§ 8.17.020",
+      "file": "08-nuisances-delivery-and-smoking.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs approval under chapter 8.18. Bonfires need a free permit filed three days ahead, max 10 feet wide and four hours, dry fuel only, no waste disposal.",
+    "sections": [
+     469,
+     470,
+     474
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "§ 8.18.010",
+      "file": "08-nuisances-delivery-and-smoking.md"
+     },
+     {
+      "n": 470,
+      "name": "§ 8.18.020",
+      "file": "08-nuisances-delivery-and-smoking.md"
+     },
+     {
+      "n": 474,
+      "name": "§ 8.18.060",
+      "file": "08-nuisances-delivery-and-smoking.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling, exposing for sale, using or exploding fireworks is barred within city limits. Community displays need a city council permit.",
+    "sections": [
+     410
+    ],
+    "cites": [
+     {
+      "n": 410,
+      "name": "§ 8.08.010",
+      "file": "08-nuisances-delivery-and-smoking.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Doing business in the city requires a current business license, issued per calendar year, expiring December 31 and not transferable.",
+    "sections": [
+     313
+    ],
+    "cites": [
+     {
+      "n": 313,
+      "name": "§ 6.04.015",
+      "file": "06-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Doing business in the city requires a current business license, issued per calendar year and not transferable. Door-to-door sales are not named.",
+    "sections": [
+     313
+    ],
+    "cites": [
+     {
+      "n": 313,
+      "name": "§ 6.04.015",
+      "file": "06-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On municipal property, a vehicle left four or more days after a removal notice is abandoned and may be removed. Violations cost up to three hundred dollars plus impound charges.",
+    "sections": [
+     401,
+     409
+    ],
+    "cites": [
+     {
+      "n": 401,
+      "name": "§ 8.04.010",
+      "file": "08-nuisances-delivery-and-smoking.md"
+     },
+     {
+      "n": 409,
+      "name": "§ 8.04.080",
+      "file": "08-nuisances-delivery-and-smoking.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Under the hotel chapter, a guest staying fewer than 60 consecutive days is transient, and bed and breakfasts count as hotels.",
+    "sections": [
+     278
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "§ 4.21.010",
+      "file": "04-finance-purchasing-and-taxes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and solid waste collection and disposal were transferred from the city to the North Slope Borough.",
+    "sections": [
+     21
+    ],
+    "cites": [
+     {
+      "n": 21,
+      "name": "§ 1.20.020",
+      "file": "01-general-code-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A city ordinance violation with no set penalty is an infraction fined up to three hundred dollars, or less if state law sets a lower fine for a comparable offense.",
+    "sections": [
+     30
+    ],
+    "cites": [
+     {
+      "n": 30,
+      "name": "§ 1.28.010",
+      "file": "01-general-code-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 3,
+   "noise": 2,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 5,
+   "traffic": 30,
+   "streets-and-sidewalks": 8,
+   "building-and-permits": 3,
+   "zoning": 2,
+   "housing-and-rentals": 4,
+   "nuisances": 25,
+   "business-licenses": 100,
+   "alcohol-and-tobacco": 66,
+   "fire-and-fireworks": 11,
+   "signs": 1,
+   "utilities": 2,
+   "taxes-and-fees": 96,
+   "parks-and-public-property": 33,
+   "public-offenses": 42,
+   "health": 3,
+   "emergencies": 6,
+   "enforcement": 71,
+   "government": 280
+  }
+ }
+}

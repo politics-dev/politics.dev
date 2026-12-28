@@ -1,0 +1,23 @@
+# Health across Arizona
+
+[United States](../../../README.md) › [Arizona](../README.md) › **Health**
+
+15 places in this repo have sections about sanitation, food, disease. Compare how each one handles it, or find an idea worth adapting. Topics and answers are an AI-written guide, not the law, and a place that isn't listed can still have a rule.
+
+| Place | Sections |
+| --- | ---: |
+| [Bullhead City, AZ](../counties/mohave-county/towns/bullhead-city/laws/city-code-locus/topics/health.md) | 36 |
+| [Clifton Town, AZ](../counties/greenlee-county/towns/clifton-town/laws/city-code-locus/topics/health.md) | 17 |
+| [Eagar Town, AZ](../counties/apache-county/towns/eagar-town/laws/city-code-locus/topics/health.md) | 13 |
+| [Flagstaff, AZ](../counties/coconino-county/towns/flagstaff/laws/city-code-locus/topics/health.md) | 17 |
+| [Globe, AZ](../counties/gila-county/towns/globe/laws/city-code-locus/topics/health.md) | 22 |
+| [Huachuca City Town, AZ](../counties/cochise-county/towns/huachuca-city-town/laws/city-code-locus/topics/health.md) | 20 |
+| [Maricopa, AZ](../counties/pinal-county/towns/maricopa/laws/city-code-locus/topics/health.md) | 12 |
+| [Nogales, AZ](../counties/santa-cruz-county/towns/nogales/laws/city-code-locus/topics/health.md) | 21 |
+| [Phoenix, AZ](../counties/maricopa-county/towns/phoenix/laws/city-code-locus/topics/health.md) | 46 |
+| [Pima County, AZ](../counties/pima-county/laws/county-code-locus/topics/health.md) | 378 |
+| [Prescott, AZ](../counties/yavapai-county/towns/prescott/laws/city-code-locus/topics/health.md) | 29 |
+| [Quartzsite Town, AZ](../counties/la-paz-county/towns/quartzsite-town/laws/city-code-locus/topics/health.md) | 35 |
+| [Safford, AZ](../counties/graham-county/towns/safford/laws/city-code-locus/topics/health.md) | 28 |
+| [San Luis, AZ](../counties/yuma-county/towns/san-luis/laws/city-code-locus/topics/health.md) | 22 |
+| [Show Low, AZ](../counties/navajo-county/towns/show-low/laws/city-code-locus/topics/health.md) | 20 |

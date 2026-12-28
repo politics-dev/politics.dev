@@ -1,0 +1,117 @@
+# Fire and fireworks across California
+
+[United States](../../../README.md) › [California](../README.md) › **Fire and fireworks**
+
+57 places in this repo have sections about fire code, fireworks, alarms, fire department. Compare how each one handles it, or find an idea worth adapting. Topics and answers are an AI-written guide, not the law, and a place that isn't listed can still have a rule.
+
+## When can I set off fireworks?
+
+| Place | Answer | Law |
+| --- | --- | --- |
+| Bakersfield, CA | Safe and sane fireworks may be used only July 2 and 3 (9 a.m. to 12:01 a.m.), July 4 (9 a.m. to 12:30 a.m.) and December 31 (noon to 12:30 a.m.). | [§ 8.44.040](../counties/kern-county/towns/bakersfield/laws/city-code-locus/08-2.md#1222) |
+| Berkeley, CA | Possessing, selling or using fireworks is prohibited in Berkeley, including Safe and Sane types. Permitted displays are exempt (BMC 19.48.100). | [§ 19.48.100](../counties/alameda-county/towns/berkeley/laws/city-code-locus/c19-2.md#4593), [§ 5601](../counties/alameda-county/towns/berkeley/laws/city-code-locus/c19-2.md#4594) |
+| Brisbane, CA | No fireworks, including safe-and-sane types, may be possessed, stored, sold, used or discharged in Brisbane. | [§ 15.44.090](../counties/san-mateo-county/towns/brisbane/laws/city-code-locus/15-buildings-and-construction-2.md#1369) |
+| Butte County, CA | In unincorporated areas, setting off fireworks is unlawful except at permitted displays, applied for at least ten days ahead. Railroad signals and theater blanks are exempt. | [§ 38-4](../counties/butte-county/laws/county-code-locus/b38-fireworks.md#1877), [§ 38-6](../counties/butte-county/laws/county-code-locus/b38-fireworks.md#1879) |
+| Calaveras County, CA | Fireworks may not be sold, used, discharged, displayed, possessed, stored or transported in the unincorporated county, except as this chapter otherwise provides. | [§ 8.09.050](../counties/calaveras-county/laws/county-code-locus/08-nuisances-waste-and-wells-1.md#786), [§ 8.09.030](../counties/calaveras-county/laws/county-code-locus/08-nuisances-waste-and-wells-1.md#784) |
+| Chowchilla, CA | Safe and sane fireworks may be set off only in the seven days before July 4, including July 4. Other fireworks need a city council permit. | [§ 8.24.040](../counties/madera-county/towns/chowchilla/laws/city-code-locus/08-nuisances-and-garbage-2.md#628), [§ 8.24.030](../counties/madera-county/towns/chowchilla/laws/city-code-locus/08-nuisances-and-garbage-2.md#627) |
+| Colusa, CA | Fireworks may be discharged only while sales are allowed: noon June 28 to midnight July 5. Explosive fireworks may not be sold. Public displays need a fire chief permit. | [§ 9-28](../counties/colusa-county/towns/colusa/laws/city-code-locus/09-fire-code-and-fireworks.md#460), [§ 9-21](../counties/colusa-county/towns/colusa/laws/city-code-locus/09-fire-code-and-fireworks.md#453) |
+| Crescent City, CA | Dangerous fireworks may not be possessed, used, stored, sold or displayed in city limits without a state license or permit. This covers dangerous fireworks only. | [§ 8.22.025](../counties/del-norte-county/towns/crescent-city/laws/city-code-locus/08-nuisances-and-garbage-2.md#557) |
+| Davis, CA | Using or setting off fireworks is banned in the city, except council-approved displays approved by the fire chief. Making or selling fireworks is also banned. | [§ 13.02.030](../counties/yolo-county/towns/davis/laws/city-code-locus/13-fire-code-and-fireworks.md#638), [§ 13.02.020](../counties/yolo-county/towns/davis/laws/city-code-locus/13-fire-code-and-fireworks.md#637) |
+| Dinuba, CA | Only safe and sane fireworks, and only from noon on June twenty-eighth until just before midnight on July fourth each year. | [§ 5.34.010](../counties/tulare-county/towns/dinuba/laws/city-code-locus/05-business-licenses-and-permits-1.md#511) |
+| El Dorado County, CA | Using, discharging or possessing fireworks in unincorporated areas is punishable, except for county-approved public displays. Fireworks are also barred in county parks. | [§ 8.08.050](../counties/el-dorado-county/laws/county-code-locus/08-health-and-waste-rules-1.md#1014), [§ 9.46.710](../counties/el-dorado-county/laws/county-code-locus/09-nuisances-and-public-safety-2.md#1805) |
+| Fresno, CA | Only Safe and Sane fireworks may be used, 7 a.m. to 10 p.m. daily, and until midnight June 28 to July 6. Possessing or using other fireworks is banned. | [§ 10-55602.4](../counties/fresno-county/towns/fresno/laws/city-code-locus/10-nuisances-and-public-health-2.md#2095) |
+| Grand Terrace, CA | Safe and sane fireworks discharge only July 4, noon to 11 p.m.. Dangerous fireworks are banned except as 8.112.030 allows. | [§ 8.112.010](../counties/san-bernardino-county/towns/grand-terrace/laws/city-code-locus/08-nuisances-waste-and-health-3.md#846), [§ 8.112.020](../counties/san-bernardino-county/towns/grand-terrace/laws/city-code-locus/08-nuisances-waste-and-health-3.md#847) |
+| Hollister, CA | No dates shown. Only state-defined 'safe and sane' fireworks may be possessed or ignited. Sales need a fire chief permit, issued only to qualified nonprofits. | [§ 8.08.010](../counties/san-benito-county/towns/hollister/laws/city-code-locus/08-hazards-waste-and-nuisances-1.md#842), [§ 8.08.020](../counties/san-benito-county/towns/hollister/laws/city-code-locus/08-hazards-waste-and-nuisances-1.md#843) |
+| Humboldt County, CA | In county parks, bringing or setting off fireworks needs a Director's permit. Section 915-7 exempts fireworks not otherwise banned by law from its shooting ban. | [§ 271-7](../counties/humboldt-county/laws/county-code-locus/271-county-park-rules.md#409), [§ 915-7](../counties/humboldt-county/laws/county-code-locus/915-shooting-rules.md#3886) |
+| Imperial County, CA | Fireworks are banned in county parks unless a director's permit covers a display. Commercial storage in A-2 zones needs a conditional use permit. | [§ 93001.15](../counties/imperial-county/laws/county-code-locus/93001-park-rules.md#2317), [§ 90501.17](../counties/imperial-county/laws/county-code-locus/90501-general-zoning-regulations.md#1372) |
+| Inyo County, CA | Fireworks, firecrackers and explosives are banned in county parks and campgrounds unless the parks director gives permission. | [§ 12.16.290](../counties/inyo-county/laws/county-code-locus/12-streets-and-county-parks.md#1266), [§ 12.16.010](../counties/inyo-county/laws/county-code-locus/12-streets-and-county-parks.md#1238) |
+| Lassen County, CA | Possessing, selling or setting off fireworks is unlawful in unincorporated Lassen County, except supervised displays the emergency services director permits. | [§ 9.70.020](../counties/lassen-county/laws/county-code-locus/09-public-safety-rules-2.md#832), [§ 9.70.010](../counties/lassen-county/laws/county-code-locus/09-public-safety-rules-2.md#831) |
+| Long Beach, CA | All fireworks are banned, including possession, sale and use. Exceptions are supervised public displays under a Fire Code Official permit, with the permittee carrying $1 million insurance. | [§ 8.81.020](../counties/los-angeles-county/towns/long-beach/laws/city-code-locus/08-health-nuisance-and-tenant-rules-6.md#2594), [§ 18.48.720](../counties/los-angeles-county/towns/long-beach/laws/city-code-locus/18-building-code-and-permits-7.md#4789) |
+| Mammoth Lakes Town, CA | Possessing or firing fireworks, firecrackers or rockets is prohibited on park property. | [§ 12.32.450](../counties/mono-county/towns/mammoth-lakes-town/laws/city-code-locus/12-public-property-and-rights-of-way-2.md#1025) |
+| Mendocino County, CA | Fireworks, including safe and sane types, may not be possessed, used, sold or transported in the county, except at a permitted public display. | [§ 8.40.020](../counties/mendocino-county/laws/county-code-locus/08-nuisances-and-public-safety-1.md#793), [§ 8.40.010](../counties/mendocino-county/laws/county-code-locus/08-nuisances-and-public-safety-1.md#792) |
+| Modesto, CA | Dangerous fireworks need a permit from the Fire Code Official and a state pyrotechnic operator's license. | [§ 3-1.215](../counties/stanislaus-county/towns/modesto/laws/city-code-locus/03-public-safety-and-traffic-1.md#596) |
+| Monterey County, CA | Fireworks are banned in unincorporated Monterey County, including safe and sane types. Using, discharging or possessing them for sale or use is banned. | [§ 10.68.020](../counties/monterey-county/laws/county-code-locus/10-health-and-sanitation-3.md#1289), [§ 10.68.010](../counties/monterey-county/laws/county-code-locus/10-health-and-sanitation-3.md#1288) |
+| Napa County, CA | Only with a county permit, for displays the public can attend. They run after dusk and before 11 p.m. (1 a.m. on New Year's Day), on New Year's Day, July 4, a presidential holiday or a community event day. | [§ 8.28.030](../counties/napa-county/laws/county-code-locus/08-health-and-safety-2.md#1094), [§ 8.28.040](../counties/napa-county/laws/county-code-locus/08-health-and-safety-2.md#1095), [§ 8.28.050](../counties/napa-county/laws/county-code-locus/08-health-and-safety-2.md#1096), [§ 8.28.070](../counties/napa-county/laws/county-code-locus/08-health-and-safety-2.md#1098) |
+| Nevada County, CA | Fireworks are banned in unincorporated areas: no using, discharging or possessing, except under a pyrotechnic operator's direction. Special events using fireworks need 30 days' written notice. | [§ 11.01.150](../counties/nevada-county/laws/county-code-locus/11-curfew-and-public-order.md#958), [§ 6.02.290](../counties/nevada-county/laws/county-code-locus/06-permits-and-licenses-1.md#564) |
+| Novato, CA | Storing, making, selling, or setting off fireworks or firecrackers is banned citywide, except public displays with the city council's written consent. Violations are misdemeanors. | [§ 14-1](../counties/marin-county/towns/novato/laws/city-code-locus/14-public-order-and-permits-1.md#506) |
+| Placer County, CA | Fireworks may not be used, discharged or possessed in unincorporated Placer County. Only a licensed pyrotechnic operator with local permits may run a public display. Violations are misdemeanors. | [§ 9.32.100](../counties/placer-county/laws/county-code-locus/09-public-peace-and-safety-1.md#1199), [§ 9.33.050](../counties/placer-county/laws/county-code-locus/09-public-peace-and-safety-1.md#1221) |
+| Plumas County, CA | Selling, delivering or dealing in fireworks or firecrackers in the County is unlawful, as is setting them off, unless the Board authorizes it. | [§ 4-2.201](../counties/plumas-county/laws/county-code-locus/04-emergencies-roads-and-parks-1.md#435) |
+| Redding, CA | Fireworks are banned without a city permit to possess, discharge or ignite them. Only licensed pyrotechnic technicians may display them, and only at approved city events or park reservations. | [§ 10.20.110](../counties/shasta-county/towns/redding/laws/city-code-locus/10-parks-and-public-places.md#1234), [§ 9.20.180](../counties/shasta-county/towns/redding/laws/city-code-locus/09-public-health-and-safety-1.md#1130) |
+| Richmond, CA | Fireworks are illegal unless you hold a valid exempt-fireworks or special event permit, valid only on its event date. | [§ 11.05.020](../counties/contra-costa-county/towns/richmond/laws/city-code-locus/11-public-order-and-permits-1.md#1789) |
+| Riverside County, CA | Personal use and sale of fireworks are barred in unincorporated areas. Owners are strictly liable if anyone possesses, sets off or sells fireworks on their land. Violations are misdemeanors. | [§ 9.22.070](../counties/riverside-county/laws/county-code-locus/c09-public-safety-and-nuisances-1.md#1956), [§ 9.22.010](../counties/riverside-county/laws/county-code-locus/c09-public-safety-and-nuisances-1.md#1950) |
+| Sacramento County, CA | In the unincorporated county, safe and sane fireworks may be set off from noon June 28 to 10 p.m. July 4, not 10 p.m. to 9 a.m. Other fireworks are banned except at permitted public displays. | [§ 4.54.320](../counties/sacramento-county/laws/county-code-locus/04-business-licenses-and-rules-7.md#2030), [§ 9.36.059](../counties/sacramento-county/laws/county-code-locus/09-public-safety-and-parks-1.md#3475) |
+| San Clemente, CA | Fireworks displays need a permit and electric firing (fire code Ch. 56). Exhibits need City Council approval or a special event permit (Ch. 8.72). Backyard use isn't addressed. | [Chapter 56 Explosives and Fireworks is adopted…](../counties/orange-county/towns/san-clemente/laws/city-code-locus/b2808-fire-safety-and-emergency-services.md#832), [C. Certain Businesses Requiring City Council…](../counties/orange-county/towns/san-clemente/laws/city-code-locus/05-business-licenses-and-permits-1.md#396) |
+| San Luis Obispo County, CA | Nacimiento recreation area bans fireworks, except listed types approved in writing by fire officials. Fire districts may regulate safe and sane fireworks. Chapter 6.32 violations carry a one thousand dollar fine. | [§ 11.20.220](../counties/san-luis-obispo-county/laws/county-code-locus/11-parks-and-recreation.md#1459), [§ 6.32.015](../counties/san-luis-obispo-county/laws/county-code-locus/06-business-licenses-1.md#671), [§ 6.32.082](../counties/san-luis-obispo-county/laws/county-code-locus/06-business-licenses-1.md#680) |
+| Santa Barbara County, CA | In county recreation areas, setting off fireworks, firecrackers or rockets is banned (sec. 26-19). These sections do not cover other places. | [§ 26-19](../counties/santa-barbara-county/laws/county-code-locus/26-parks-and-lake-rules-1.md#2130) |
+| Santa Cruz, CA | One listed text bans fireworks use outright, but the replacement chapter defers to state rules. | [§ 5601.1.2](../counties/santa-cruz-county/towns/santa-cruz/laws/city-code-locus/b19-fire-prevention-code.md#3433), [§ 19.05.300](../counties/santa-cruz-county/towns/santa-cruz/laws/city-code-locus/b19-fire-prevention-code.md#3432) |
+| Sierra County, CA | Discharging, selling, making or possessing any fireworks is a misdemeanor in Sierra County (SCC 31.05.030). | [§ 31.05.030](../counties/sierra-county/laws/county-code-locus/31-fire-hazards-and-fireworks.md#1536) |
+| Sonora, CA | Fireworks are banned in city limits. It is unlawful to possess, store, sell or set off any fireworks, including those legal under state law. | [§ 8.08.020](../counties/tuolumne-county/towns/sonora/laws/city-code-locus/08-public-safety-and-nuisances.md#736), [§ 8.08.050](../counties/tuolumne-county/towns/sonora/laws/city-code-locus/08-public-safety-and-nuisances.md#739) |
+| Stockton, CA | Adults caring for minors and social hosts are strictly liable for unlawful fireworks use they allow. | [§ 8.92.140](../counties/san-joaquin-county/towns/stockton/laws/city-code-locus/08-garbage-nuisances-and-health-4.md#2556) |
+| Sutter County, CA | Possession, sale, use and discharge of dangerous fireworks in unincorporated areas are regulated, with fines up to $2,000 per violation. The sections shown give no set-off dates or hours. | [Chapter 485 DANGEROUS FIREWORKS](../counties/sutter-county/laws/county-code-locus/480.md#751), [§ 485-040](../counties/sutter-county/laws/county-code-locus/485-dangerous-fireworks.md#754) |
+| Trinity County, CA | Fireworks are banned in unincorporated areas, both dangerous and safe-and-sane types, including sale, use and storage. Authorized public displays and some devices with written fire approval are exempt. | [§ 8.68.041](../counties/trinity-county/laws/county-code-locus/08-nuisances-and-abatement-2.md#718), [§ 8.64.060](../counties/trinity-county/laws/county-code-locus/08-nuisances-and-abatement-2.md#699) |
+| Vallejo, CA | Possessing, storing, selling or discharging fireworks needs a city permit, applied for at least 10 days ahead. Displays need a state-licensed operator and a bond or insurance. | [§ 12.28.110](../counties/solano-county/towns/vallejo/laws/city-code-locus/12-building-and-construction-codes-1.md#2847) |
+| Ventura County, CA | Fireworks, firecrackers and explosives are banned in County Parks and on Rincon Parkway. These sections don't cover other places. | [§ 6307-1](../counties/ventura-county/laws/county-code-locus/6307-county-parks.md#1063), [§ 61007-3](../counties/ventura-county/laws/county-code-locus/61007-county-parks.md#1241) |
+| Yreka, CA | Fireworks are banned citywide except as this article allows, such as a permitted public display. Displays need a fire chief permit, applied for two months ahead. | [§ 9.70.020](../counties/siskiyou-county/towns/yreka/laws/city-code-locus/09-public-safety-rules-3.md#551), [§ 9.70.030](../counties/siskiyou-county/towns/yreka/laws/city-code-locus/09-public-safety-rules-3.md#552) |
+| Yuba County, CA | Fireworks may not be possessed, used, or discharged in county or OPUD parks and recreation areas. The rule covers parks only. | [§ 8.76.050](../counties/yuba-county/laws/county-code-locus/08-animals-parks-and-public-order-3.md#1619) |
+
+## All sections on this topic
+
+| Place | Sections |
+| --- | ---: |
+| [Alpine County, CA](../counties/alpine-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 45 |
+| [Bakersfield, CA](../counties/kern-county/towns/bakersfield/laws/city-code-locus/topics/fire-and-fireworks.md) | 88 |
+| [Berkeley, CA](../counties/alameda-county/towns/berkeley/laws/city-code-locus/topics/fire-and-fireworks.md) | 110 |
+| [Brisbane, CA](../counties/san-mateo-county/towns/brisbane/laws/city-code-locus/topics/fire-and-fireworks.md) | 19 |
+| [Butte County, CA](../counties/butte-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 42 |
+| [Calaveras County, CA](../counties/calaveras-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 21 |
+| [Chowchilla, CA](../counties/madera-county/towns/chowchilla/laws/city-code-locus/topics/fire-and-fireworks.md) | 29 |
+| [Colusa, CA](../counties/colusa-county/towns/colusa/laws/city-code-locus/topics/fire-and-fireworks.md) | 28 |
+| [Crescent City, CA](../counties/del-norte-county/towns/crescent-city/laws/city-code-locus/topics/fire-and-fireworks.md) | 28 |
+| [Davis, CA](../counties/yolo-county/towns/davis/laws/city-code-locus/topics/fire-and-fireworks.md) | 24 |
+| [Dinuba, CA](../counties/tulare-county/towns/dinuba/laws/city-code-locus/topics/fire-and-fireworks.md) | 42 |
+| [El Dorado County, CA](../counties/el-dorado-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 42 |
+| [Fresno, CA](../counties/fresno-county/towns/fresno/laws/city-code-locus/topics/fire-and-fireworks.md) | 123 |
+| [Grand Terrace, CA](../counties/san-bernardino-county/towns/grand-terrace/laws/city-code-locus/topics/fire-and-fireworks.md) | 45 |
+| [Hanford, CA](../counties/kings-county/towns/hanford/laws/city-code-locus/topics/fire-and-fireworks.md) | 48 |
+| [Hollister, CA](../counties/san-benito-county/towns/hollister/laws/city-code-locus/topics/fire-and-fireworks.md) | 192 |
+| [Humboldt County, CA](../counties/humboldt-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 33 |
+| [Imperial County, CA](../counties/imperial-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 20 |
+| [Inyo County, CA](../counties/inyo-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 24 |
+| [Ione, CA](../counties/amador-county/towns/ione/laws/city-code-locus/topics/fire-and-fireworks.md) | 22 |
+| [Lake County, CA](../counties/lake-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 41 |
+| [Lassen County, CA](../counties/lassen-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 85 |
+| [Long Beach, CA](../counties/los-angeles-county/towns/long-beach/laws/city-code-locus/topics/fire-and-fireworks.md) | 132 |
+| [Mammoth Lakes Town, CA](../counties/mono-county/towns/mammoth-lakes-town/laws/city-code-locus/topics/fire-and-fireworks.md) | 19 |
+| [Mendocino County, CA](../counties/mendocino-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 29 |
+| [Merced, CA](../counties/merced-county/towns/merced/laws/city-code-locus/topics/fire-and-fireworks.md) | 53 |
+| [Modesto, CA](../counties/stanislaus-county/towns/modesto/laws/city-code-locus/topics/fire-and-fireworks.md) | 55 |
+| [Modoc County, CA](../counties/modoc-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 4 |
+| [Monterey County, CA](../counties/monterey-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 32 |
+| [Napa County, CA](../counties/napa-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 73 |
+| [Nevada County, CA](../counties/nevada-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 84 |
+| [Novato, CA](../counties/marin-county/towns/novato/laws/city-code-locus/topics/fire-and-fireworks.md) | 3 |
+| [Orland, CA](../counties/glenn-county/towns/orland/laws/city-code-locus/topics/fire-and-fireworks.md) | 17 |
+| [Placer County, CA](../counties/placer-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 63 |
+| [Plumas County, CA](../counties/plumas-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 26 |
+| [Redding, CA](../counties/shasta-county/towns/redding/laws/city-code-locus/topics/fire-and-fireworks.md) | 58 |
+| [Richmond, CA](../counties/contra-costa-county/towns/richmond/laws/city-code-locus/topics/fire-and-fireworks.md) | 50 |
+| [Riverside County, CA](../counties/riverside-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 69 |
+| [Sacramento County, CA](../counties/sacramento-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 55 |
+| [San Clemente, CA](../counties/orange-county/towns/san-clemente/laws/city-code-locus/topics/fire-and-fireworks.md) | 58 |
+| [San Diego, CA](../counties/san-diego-county/towns/san-diego/laws/city-code-locus/topics/fire-and-fireworks.md) | 33 |
+| [San Francisco, CA](../towns/san-francisco/laws/city-code-locus/topics/fire-and-fireworks.md) | 17 |
+| [San Jose, CA](../counties/santa-clara-county/towns/san-jose/laws/city-code-locus/topics/fire-and-fireworks.md) | 237 |
+| [San Luis Obispo County, CA](../counties/san-luis-obispo-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 89 |
+| [Santa Barbara County, CA](../counties/santa-barbara-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 54 |
+| [Santa Cruz, CA](../counties/santa-cruz-county/towns/santa-cruz/laws/city-code-locus/topics/fire-and-fireworks.md) | 75 |
+| [Santa Rosa, CA](../counties/sonoma-county/towns/santa-rosa/laws/city-code-locus/topics/fire-and-fireworks.md) | 51 |
+| [Sierra County, CA](../counties/sierra-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 19 |
+| [Sonora, CA](../counties/tuolumne-county/towns/sonora/laws/city-code-locus/topics/fire-and-fireworks.md) | 39 |
+| [Stockton, CA](../counties/san-joaquin-county/towns/stockton/laws/city-code-locus/topics/fire-and-fireworks.md) | 52 |
+| [Sutter County, CA](../counties/sutter-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 39 |
+| [Tehama County, CA](../counties/tehama-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 63 |
+| [Trinity County, CA](../counties/trinity-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 21 |
+| [Vallejo, CA](../counties/solano-county/towns/vallejo/laws/city-code-locus/topics/fire-and-fireworks.md) | 31 |
+| [Ventura County, CA](../counties/ventura-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 39 |
+| [Yreka, CA](../counties/siskiyou-county/towns/yreka/laws/city-code-locus/topics/fire-and-fireworks.md) | 33 |
+| [Yuba County, CA](../counties/yuba-county/laws/county-code-locus/topics/fire-and-fireworks.md) | 17 |

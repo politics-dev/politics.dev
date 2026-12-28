@@ -1,0 +1,687 @@
+{
+ "us-ar-charleston/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 323,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "001-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, amendments, notice and publication, severability, repealer, penalties",
+    "first": 3,
+    "last": 12,
+    "sections": 10
+   },
+   {
+    "key": "16",
+    "file": "016.md",
+    "label": "Chapter 16",
+    "name": "",
+    "about": "Limited services by agreement, general duties, emergency effective date",
+    "first": 15,
+    "last": 17,
+    "sections": 3
+   },
+   {
+    "key": "27",
+    "file": "027.md",
+    "label": "Chapter 27",
+    "name": "",
+    "about": "Committee established, membership, terms, duties and responsibilities",
+    "first": 20,
+    "last": 24,
+    "sections": 5
+   },
+   {
+    "key": "43",
+    "file": "043-city-council-meetings.md",
+    "label": "Chapter 43. City council meetings",
+    "name": "City council meetings",
+    "about": "Council meetings, amended at code adoption, effective date",
+    "first": 29,
+    "last": 30,
+    "sections": 2
+   },
+   {
+    "key": "55",
+    "file": "055-collection-of-fines.md",
+    "label": "Chapter 55. Collection of fines",
+    "name": "Collection of fines",
+    "about": "District court clerk collects fines, repealer",
+    "first": 35,
+    "last": 36,
+    "sections": 2
+   },
+   {
+    "key": "91",
+    "file": "091-city-property-and-personnel.md",
+    "label": "Chapter 91. City property and personnel",
+    "name": "City property and personnel",
+    "about": "Documenting city property and assets, personnel policies",
+    "first": 39,
+    "last": 42,
+    "sections": 3
+   },
+   {
+    "key": "168",
+    "file": "168-purchasing-and-surplus-sales.md",
+    "label": "Chapter 168. Purchasing and surplus sales",
+    "name": "Purchasing and surplus sales",
+    "about": "Surplus sales, purchase procedures, competitive bidding, council approvals",
+    "first": 45,
+    "last": 54,
+    "sections": 9
+   },
+   {
+    "key": "180",
+    "file": "180-city-records.md",
+    "label": "Chapter 180. City records",
+    "name": "City records",
+    "about": "Permanent, police department and historical records",
+    "first": 57,
+    "last": 65,
+    "sections": 9
+   },
+   {
+    "key": "186",
+    "file": "186-initiative-and-referendum.md",
+    "label": "Chapter 186. Initiative and referendum",
+    "name": "Initiative and referendum",
+    "about": "Petition filing, publication notice, special elections, ordinances defeated at polls",
+    "first": 67,
+    "last": 73,
+    "sections": 7
+   },
+   {
+    "key": "220",
+    "file": "220-city-ward-boundaries.md",
+    "label": "Chapter 220. City ward boundaries",
+    "name": "City ward boundaries",
+    "about": "Wards one, two and three, amended in 1968",
+    "first": 75,
+    "last": 78,
+    "sections": 4
+   },
+   {
+    "key": "253",
+    "file": "253-alcohol-sales.md",
+    "label": "Chapter 253. Alcohol sales",
+    "name": "Alcohol sales",
+    "about": "Alcohol sales authority, state law, annual seller license fees",
+    "first": 81,
+    "last": 88,
+    "sections": 7
+   },
+   {
+    "key": "259",
+    "file": "259-animals-and-dogs.md",
+    "label": "Chapter 259. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Vicious animals, running at large, vaccination, impounding, confinement, excessive barking",
+    "first": 91,
+    "last": 119,
+    "sections": 27
+   },
+   {
+    "key": "286",
+    "file": "286-yard-and-setback-rules.md",
+    "label": "Chapter 286. Yard and setback rules",
+    "name": "Yard and setback rules",
+    "about": "Setback limits, dwelling definition, violations, separate offenses",
+    "first": 121,
+    "last": 126,
+    "sections": 6
+   },
+   {
+    "key": "291",
+    "file": "291-moving-buildings.md",
+    "label": "Chapter 291. Moving buildings",
+    "name": "Moving buildings",
+    "about": "Permits to move buildings within a lot, inspector rules, violations",
+    "first": 129,
+    "last": 135,
+    "sections": 7
+   },
+   {
+    "key": "300",
+    "file": "300-building-codes-and-permits.md",
+    "label": "Chapter 300. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Mechanical, energy, electrical, plumbing codes, building permit fees, inspections",
+    "first": 140,
+    "last": 182,
+    "sections": 27
+   },
+   {
+    "key": "366",
+    "file": "366-unlawful-discharges.md",
+    "label": "Chapter 366. Unlawful discharges",
+    "name": "Unlawful discharges",
+    "about": "Unlawful discharges, violations and penalties",
+    "first": 188,
+    "last": 189,
+    "sections": 2
+   },
+   {
+    "key": "395",
+    "file": "395-flood-damage-prevention.md",
+    "label": "Chapter 395. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood loss reduction methods, flood code adoption, compliance, violations and penalties",
+    "first": 191,
+    "last": 203,
+    "sections": 13
+   },
+   {
+    "key": "413",
+    "file": "413-hunting-restrictions.md",
+    "label": "Chapter 413. Hunting restrictions",
+    "name": "Hunting restrictions",
+    "about": "Hunting within city limits and on city property, violations and penalties",
+    "first": 205,
+    "last": 207,
+    "sections": 3
+   },
+   {
+    "key": "422",
+    "file": "422-industrial-areas.md",
+    "label": "Chapter 422. Industrial areas",
+    "name": "Industrial areas",
+    "about": "Designation of industrial areas, establishment, development in other areas, amendments",
+    "first": 209,
+    "last": 213,
+    "sections": 5
+   },
+   {
+    "key": "461",
+    "file": "461-mobile-homes-and-trailers.md",
+    "label": "Chapter 461. Mobile homes and trailers",
+    "name": "Mobile homes and trailers",
+    "about": "Mobile home and trailer parking, park development plans, violations",
+    "first": 215,
+    "last": 222,
+    "sections": 8
+   },
+   {
+    "key": "472",
+    "file": "472-noise-rules.md",
+    "label": "Chapter 472. Noise rules",
+    "name": "Noise rules",
+    "about": "Unnecessary loud or annoying noise, definitions, unlawful acts, violations",
+    "first": 225,
+    "last": 234,
+    "sections": 9
+   },
+   {
+    "key": "485",
+    "file": "485.md",
+    "label": "Chapter 485",
+    "name": "",
+    "about": "Permits and fees, bonds and insurance, entering public or private property",
+    "first": 236,
+    "last": 243,
+    "sections": 8
+   },
+   {
+    "key": "494",
+    "file": "494-park-and-fishing-rules.md",
+    "label": "Chapter 494. Park and fishing rules",
+    "name": "Park and fishing rules",
+    "about": "Fishing device bans, smoking areas, park bans, rental fees and deposits",
+    "first": 246,
+    "last": 266,
+    "sections": 18
+   },
+   {
+    "key": "510",
+    "file": "510-religious-organization-licensing.md",
+    "label": "Chapter 510. Religious organization licensing",
+    "name": "Religious organization licensing",
+    "about": "Repeal of church licensing rules, license application, granting, compliance, violations",
+    "first": 269,
+    "last": 277,
+    "sections": 8
+   },
+   {
+    "key": "525",
+    "file": "525-unsanitary-and-hazardous-property.md",
+    "label": "Chapter 525. Unsanitary and hazardous property",
+    "name": "Unsanitary and hazardous property",
+    "about": "Inspections, repair or removal orders, abatement and costs, complaints, violations",
+    "first": 280,
+    "last": 292,
+    "sections": 13
+   },
+   {
+    "key": "550",
+    "file": "550-water-and-sewer-service.md",
+    "label": "Chapter 550. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Line damage penalties, deposits, backflow prevention, sewer rates",
+    "first": 295,
+    "last": 331,
+    "sections": 32
+   },
+   {
+    "key": "557",
+    "file": "557-sign-rules.md",
+    "label": "Chapter 557. Sign rules",
+    "name": "Sign rules",
+    "about": "Temporary signs, canopies, property types, violations and penalties",
+    "first": 334,
+    "last": 342,
+    "sections": 8
+   },
+   {
+    "key": "565",
+    "file": "565-garbage-and-trash-collection.md",
+    "label": "Chapter 565. Garbage and trash collection",
+    "name": "Garbage and trash collection",
+    "about": "Residential and commercial solid waste, container packaging, waste placement, rates",
+    "first": 345,
+    "last": 354,
+    "sections": 9
+   },
+   {
+    "key": "572",
+    "file": "572-house-numbers-and-street-names.md",
+    "label": "Chapter 572. House numbers and street names",
+    "name": "House numbers and street names",
+    "about": "Address map, property numbering, defacing numbers, street signs, violations",
+    "first": 356,
+    "last": 366,
+    "sections": 11
+   },
+   {
+    "key": "580",
+    "file": "580-subdivision-design-standards.md",
+    "label": "Chapter 580. Subdivision design standards",
+    "name": "Subdivision design standards",
+    "about": "Purpose, definitions, design and construction standards, conflicts, copies on file",
+    "first": 369,
+    "last": 372,
+    "sections": 4
+   },
+   {
+    "key": "595",
+    "file": "595-tax-levy.md",
+    "label": "Chapter 595. Tax levy",
+    "name": "Tax levy",
+    "about": "Amount levied, payments, levy and collection, transactions, voter approval",
+    "first": 375,
+    "last": 387,
+    "sections": 10
+   },
+   {
+    "key": "616",
+    "file": "616-developer-utility-costs.md",
+    "label": "Chapter 616. Developer utility costs",
+    "name": "Developer utility costs",
+    "about": "Developers pay utility installation costs for new subdivisions",
+    "first": 391,
+    "last": 391,
+    "sections": 1
+   },
+   {
+    "key": "623",
+    "file": "623-utility-accounts.md",
+    "label": "Chapter 623. Utility accounts",
+    "name": "Utility accounts",
+    "about": "Utilities required, city account requirement, violations and penalties",
+    "first": 393,
+    "last": 396,
+    "sections": 4
+   },
+   {
+    "key": "640",
+    "file": "640-parking-and-traffic.md",
+    "label": "Chapter 640. Parking and traffic",
+    "name": "Parking and traffic",
+    "about": "Parking prohibitions, fire lanes, prohibited streets, road damage permits, bonds",
+    "first": 399,
+    "last": 428,
+    "sections": 26
+   },
+   {
+    "key": "652",
+    "file": "652.md",
+    "label": "Chapter 652",
+    "name": "",
+    "about": "Phase one and phase two measures, violations and penalties",
+    "first": 431,
+    "last": 433,
+    "sections": 3
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash must be bagged in plastic and kept only in City-issued cans. Cans go at the curb in front of each unit, or where and when the City designates.",
+    "sections": [
+     347,
+     348
+    ],
+    "cites": [
+     {
+      "n": 347,
+      "name": "§ 565-3",
+      "file": "565-garbage-and-trash-collection.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 565-4",
+      "file": "565-garbage-and-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Must I leash or confine my dog or cat?",
+    "a": "Dogs and cats may not run at large. Keep them in a fence, enclosure, house or garage, or tethered to a fixed object. Impounded pets cost $5 a day.",
+    "sections": [
+     105,
+     107,
+     109
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "§ 259-13",
+      "file": "259-animals-and-dogs.md"
+     },
+     {
+      "n": 107,
+      "name": "§ 259-15",
+      "file": "259-animals-and-dogs.md"
+     },
+     {
+      "n": 109,
+      "name": "§ 259-17",
+      "file": "259-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary loud, obnoxious or annoying sound from anything you control is unlawful, including loud stereos and unnecessary horn honking. Dog barking that disturbs neighbors is unlawful after a complaint.",
+    "sections": [
+     225,
+     226,
+     112
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 472-1",
+      "file": "472-noise-rules.md"
+     },
+     {
+      "n": 226,
+      "name": "§ 472-2",
+      "file": "472-noise-rules.md"
+     },
+     {
+      "n": 112,
+      "name": "§ 259-20",
+      "file": "259-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "After inspection, the mayor or a designee may order owners to cut weeds and grass. Owners must also keep adjacent gutters and ditches clear of weeds.",
+    "sections": [
+     280
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 525-1",
+      "file": "525-unsanitary-and-hazardous-property.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "After inspection, the mayor or a designee may order owners to remove abandoned or inoperable motor vehicles and inoperative appliances.",
+    "sections": [
+     280
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 525-1",
+      "file": "525-unsanitary-and-hazardous-property.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After inspection, the mayor or a designee may order owners to repair, remove or raze buildings that are unsafe, unsanitary, obnoxious or a fire hazard.",
+    "sections": [
+     282,
+     280
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 525-3",
+      "file": "525-unsanitary-and-hazardous-property.md"
+     },
+     {
+      "n": 280,
+      "name": "§ 525-1",
+      "file": "525-unsanitary-and-hazardous-property.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles and trailers can't park where signs ban it or past time limits. Mobile homes and travel trailers are barred from private land outside licensed parks, except units in place.",
+    "sections": [
+     414,
+     415,
+     216
+    ],
+    "cites": [
+     {
+      "n": 414,
+      "name": "§ 640-13",
+      "file": "640-parking-and-traffic.md"
+     },
+     {
+      "n": 415,
+      "name": "§ 640-14",
+      "file": "640-parking-and-traffic.md"
+     },
+     {
+      "n": 216,
+      "name": "§ 461-2",
+      "file": "461-mobile-homes-and-trailers.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permit fees are $1,000 for a new noncommercial building and $250 for an addition or structural change. Permits expire if substantial construction hasn't begun within one year.",
+    "sections": [
+     159,
+     162
+    ],
+    "cites": [
+     {
+      "n": 159,
+      "name": "§ 300-14",
+      "file": "300-building-codes-and-permits.md"
+     },
+     {
+      "n": 162,
+      "name": "§ 300-17",
+      "file": "300-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and peddlers need a license from the City Clerk. Applicants submit a sworn written application with a photo, address, and description of goods or business.",
+    "sections": [
+     273,
+     272
+    ],
+    "cites": [
+     {
+      "n": 273,
+      "name": "§ 510-4",
+      "file": "510-religious-organization-licensing.md"
+     },
+     {
+      "n": 272,
+      "name": "§ 510-3",
+      "file": "510-religious-organization-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious means a disposition to bite, or a bite or attempted bite within six months. Vicious animals need a metal enclosure with a metal top and concrete floor.",
+    "sections": [
+     102,
+     93,
+     103
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "§ 259-10",
+      "file": "259-animals-and-dogs.md"
+     },
+     {
+      "n": 93,
+      "name": "§ 259-3",
+      "file": "259-animals-and-dogs.md"
+     },
+     {
+      "n": 103,
+      "name": "§ 259-11",
+      "file": "259-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties depend on the article. Noise violations are misdemeanors fined $25 to $100, doubled for repeats. Flood-code violations can draw fines up to $500 per day.",
+    "sections": [
+     227,
+     201
+    ],
+    "cites": [
+     {
+      "n": 227,
+      "name": "§ 472-3",
+      "file": "472-noise-rules.md"
+     },
+     {
+      "n": 201,
+      "name": "§ 395-11",
+      "file": "395-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Igniting fireworks counts as unnecessary loud noise, which the noise ban makes unlawful.",
+    "sections": [
+     226,
+     225
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 472-2",
+      "file": "472-noise-rules.md"
+     },
+     {
+      "n": 225,
+      "name": "§ 472-1",
+      "file": "472-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sale signs need the property owner's permission to go on any property, and may not be tied to utility poles or government signs.",
+    "sections": [
+     334
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "§ 557-1",
+      "file": "557-sign-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Flood Damage Prevention Code for Charleston, dated August 2, 2011, which sets flood-hazard construction rules: adopted by reference in § 395-6.",
+   "Water Utility's Cross-Connection Control Program handbook, which sets backflow rules for facilities: adopted by reference in § 550-19.",
+   "Arkansas Code Annotated Title 3, which governs beer, light wine and liquor sales: adopted by reference in § 253-3."
+  ],
+  "topics": {
+   "pets-and-animals": 25,
+   "yards-and-weeds": 3,
+   "noise": 11,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 6,
+   "traffic": 26,
+   "streets-and-sidewalks": 21,
+   "building-and-permits": 26,
+   "zoning": 20,
+   "housing-and-rentals": 8,
+   "nuisances": 12,
+   "business-licenses": 9,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 2,
+   "signs": 8,
+   "utilities": 48,
+   "taxes-and-fees": 22,
+   "parks-and-public-property": 16,
+   "public-offenses": 5,
+   "health": 9,
+   "emergencies": 10,
+   "enforcement": 49,
+   "government": 132
+  }
+ }
+}
