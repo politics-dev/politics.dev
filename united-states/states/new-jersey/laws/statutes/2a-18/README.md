@@ -1,0 +1,120 @@
+# N.J.S.A. 2A:18
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 18. Code id: `us-nj/statutes`. 116 sections, 22,378 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:18-27. Life of execution and return](2A-18-27.md) · 84 words
+- [N.J.S.A. 2A:18-29. Liability of officer to judgment creditor for neglect or default in making execution](2A-18-29.md) · 74 words
+- [N.J.S.A. 2A:18-32. Docketing judgments of the Special Civil Part](2A-18-32.md) · 142 words
+- [N.J.S.A. 2A:18-33. Docketing of judgment pending determination of motion for new trial or appeal](2A-18-33.md) · 37 words
+- [N.J.S.A. 2A:18-34. Statement and affidavit filed with clerk; transcript entry of judgment](2A-18-34.md) · 235 words
+- [N.J.S.A. 2A:18-35. Issue and return of execution not necessary](2A-18-35.md) · 81 words
+- [N.J.S.A. 2A:18-36. Clerks' dockets](2A-18-36.md) · 56 words
+- [N.J.S.A. 2A:18-37. Indexes to dockets; dockets and indexes public records](2A-18-37.md) · 47 words
+- [N.J.S.A. 2A:18-38. Operation and effect of docketed judgment in general](2A-18-38.md) · 44 words
+- [N.J.S.A. 2A:18-39. Satisfaction of docketed judgment; entry](2A-18-39.md) · 39 words
+- [N.J.S.A. 2A:18-40. Execution out of Superior Court on docketed judgment](2A-18-40.md) · 50 words
+- [N.J.S.A. 2A:18-41. Jurisdiction of Special Civil Part over docketed judgments](2A-18-41.md) · 76 words
+- [N.J.S.A. 2A:18-42. No execution on docketed judgments pending application for new trial or appeal](2A-18-42.md) · 30 words
+- [N.J.S.A. 2A:18-43. New trial notwithstanding judgment docketed and execution issued](2A-18-43.md) · 52 words
+- [N.J.S.A. 2A:18-44. Revival of docketed judgment](2A-18-44.md) · 53 words
+- [N.J.S.A. 2A:18-45. Entry in docket of determination on appeal](2A-18-45.md) · 75 words
+- [N.J.S.A. 2A:18-51. Tenancy created by agent; termination by owner; recovery of possession or rentals](2A-18-51.md) · 91 words
+- [N.J.S.A. 2A:18-52. Dismissal of action involving title of land](2A-18-52.md) · 112 words
+- [N.J.S.A. 2A:18-53. Removal of tenant in certain cases; jurisdiction](2A-18-53.md) · 428 words
+- [N.J.S.A. 2A:18-54. Notices and summons; substituted service; service by posting](2A-18-54.md) · 140 words
+- [N.J.S.A. 2A:18-55. Discontinuance upon payment into court of rent in arrears; receipt](2A-18-55.md) · 88 words
+- [N.J.S.A. 2A:18-56. Proof of notice to quit prerequisite to judgment](2A-18-56.md) · 148 words
+- [N.J.S.A. 2A:18-57. Judgment for possession; warrant for removal; issuance](2A-18-57.md) · 92 words
+- [N.J.S.A. 2A:18-58. Execution of warrant; use of force](2A-18-58.md) · 38 words
+- [N.J.S.A. 2A:18-59. Review; landlord liable for unlawful proceedings](2A-18-59.md) · 35 words
+- [N.J.S.A. 2A:18-59.1. Terminally ill tenants](2A-18-59.1.md) · 202 words
+- [N.J.S.A. 2A:18-59.2. Inapplicability of act to hotel, motel or guest house rented to transient guest or seasonal tenant or to residential health care facility](2A-18-59.2.md) · 40 words
+- [N.J.S.A. 2A:18-59.3. Eviction, foreclosure prohibited during certain emergency circumstances](2A-18-59.3.md) · 637 words
+- [N.J.S.A. 2A:18-60. Removal of proceedings into Law Division](2A-18-60.md) · 52 words
+- [N.J.S.A. 2A:18-61. Trial by jury in Law Division](2A-18-61.md) · 33 words
+- [N.J.S.A. 2A:18-61.1. Grounds for removal of tenants](2A-18-61.1.md) · 2,506 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.1a. Findings](2A-18-61.1a.md) · 401 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.1b. Permanent retirement from residential use](2A-18-61.1b.md) · 202 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.1c. 5-year restriction](2A-18-61.1c.md) · 145 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.1d. Maximum authorized rent](2A-18-61.1d.md) · 332 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.1e. Rights of former tenants](2A-18-61.1e.md) · 583 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.1f. Local ordinances permitted](2A-18-61.1f.md) · 209 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.1g. Relocation of displaced tenant; violations, penalty](2A-18-61.1g.md) · 541 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.1h. Reimbursement to displaced tenant](2A-18-61.1h.md) · 396 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.2. Removal of residential tenants; required notice; contents; service](2A-18-61.2.md) · 471 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.3. Causes for eviction or nonrenewal of lease](2A-18-61.3.md) · 217 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.3a. Mobile home parks; restrictions on "for sale" signs; prohibition](2A-18-61.3a.md) · 83 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.4. Waiver of rights by provision in lease; unenforceability](2A-18-61.4.md) · 54 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.5. Severability](2A-18-61.5.md) · 62 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.6. Owner liability for wrongful evictions](2A-18-61.6.md) · 1,003 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.7. Definitions](2A-18-61.7.md) · 282 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.8. Conversion of multiple dwelling into condominium, cooperative or fee simple ownership; notice to and rights to tenants](2A-18-61.8.md) · 240 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.9. Notice to tenant after master deed or agreement to establish cooperative](2A-18-61.9.md) · 162 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.10. Removal of tenant to allow conversion to cooperative or condominium; moving expense compensation](2A-18-61.10.md) · 44 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.11. Comparable housing; offer of rental; stay of eviction; alternative compensation; senior citizens and disabled protected tenancy period](2A-18-61.11.md) · 563 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.12. Rules and regulations](2A-18-61.12.md) · 162 words · featured: Anti-Eviction Act
+- [N.J.S.A. 2A:18-61.16a. Rent defined](2A-18-61.16a.md) · 33 words
+- [N.J.S.A. 2A:18-61.22. Short title](2A-18-61.22.md) · 21 words
+- [N.J.S.A. 2A:18-61.23. Legislative findings and declarations](2A-18-61.23.md) · 397 words
+- [N.J.S.A. 2A:18-61.24. Definitions](2A-18-61.24.md) · 664 words
+- [N.J.S.A. 2A:18-61.25. Protected tenancy status; conversion of dwelling unit of eligible senior citizen or disabled tenant](2A-18-61.25.md) · 57 words
+- [N.J.S.A. 2A:18-61.26. Administrative agency](2A-18-61.26.md) · 100 words
+- [N.J.S.A. 2A:18-61.27. Notice to tenants](2A-18-61.27.md) · 416 words
+- [N.J.S.A. 2A:18-61.28. Eligibility for protected tenancy status](2A-18-61.28.md) · 401 words
+- [N.J.S.A. 2A:18-61.29. Registration of conversion; approval after proof of notice of eligibility to tenants](2A-18-61.29.md) · 117 words
+- [N.J.S.A. 2A:18-61.30. Protected tenancy status; applicability after notice of eligibility and filing of conversion recording](2A-18-61.30.md) · 58 words
+- [N.J.S.A. 2A:18-61.31. Rent increase restrictions](2A-18-61.31.md) · 221 words
+- [N.J.S.A. 2A:18-61.32. Termination of protected tenancy](2A-18-61.32.md) · 443 words
+- [N.J.S.A. 2A:18-61.33. Termination upon purchase of unit by senior citizen or disabled tenant](2A-18-61.33.md) · 26 words
+- [N.J.S.A. 2A:18-61.34. Informing prospective purchaser of act; contract or agreement for sale; clause informing of application of act and acknowledgment by purchaser](2A-18-61.34.md) · 104 words
+- [N.J.S.A. 2A:18-61.35. Fee](2A-18-61.35.md) · 35 words
+- [N.J.S.A. 2A:18-61.36. Agreement by tenant to waive rights; deemed against public policy and unenforceable](2A-18-61.36.md) · 37 words
+- [N.J.S.A. 2A:18-61.37. Severability](2A-18-61.37.md) · 65 words
+- [N.J.S.A. 2A:18-61.38. Rules and regulations](2A-18-61.38.md) · 27 words
+- [N.J.S.A. 2A:18-61.39. Liberal construction of act](2A-18-61.39.md) · 14 words
+- [N.J.S.A. 2A:18-61.40. Short title](2A-18-61.40.md) · 17 words
+- [N.J.S.A. 2A:18-61.41. Findings, declarations](2A-18-61.41.md) · 332 words
+- [N.J.S.A. 2A:18-61.42. Definitions](2A-18-61.42.md) · 696 words
+- [N.J.S.A. 2A:18-61.43. Maximum qualifying income, adjustment](2A-18-61.43.md) · 144 words
+- [N.J.S.A. 2A:18-61.44. Protected tenancy, qualification, duration](2A-18-61.44.md) · 100 words
+- [N.J.S.A. 2A:18-61.45. Designation of administrative agency](2A-18-61.45.md) · 91 words
+- [N.J.S.A. 2A:18-61.46. Notice, etc. required of owner seeking to convert, notice to tenants](2A-18-61.46.md) · 392 words
+- [N.J.S.A. 2A:18-61.47. Determining tenants' qualifications](2A-18-61.47.md) · 336 words
+- [N.J.S.A. 2A:18-61.48. Requirements for registration of conversion for building, structure](2A-18-61.48.md) · 111 words
+- [N.J.S.A. 2A:18-61.48a. Prohibition of conversion of affordable rental housing unit to condominium, cooperative form of ownership](2A-18-61.48a.md) · 446 words
+- [N.J.S.A. 2A:18-61.49. Applicability of protected tenancy](2A-18-61.49.md) · 67 words
+- [N.J.S.A. 2A:18-61.50. Termination of protected tenancy](2A-18-61.50.md) · 332 words
+- [N.J.S.A. 2A:18-61.51. Tenancy protection terminated by tenant purchase](2A-18-61.51.md) · 30 words
+- [N.J.S.A. 2A:18-61.52. Costs of conversion no basis for rent increases](2A-18-61.52.md) · 213 words
+- [N.J.S.A. 2A:18-61.53. Public offering statements, requisites](2A-18-61.53.md) · 109 words
+- [N.J.S.A. 2A:18-61.54. Municipal fees](2A-18-61.54.md) · 38 words
+- [N.J.S.A. 2A:18-61.55. Tenant waivers, unenforceable](2A-18-61.55.md) · 22 words
+- [N.J.S.A. 2A:18-61.56. Actions against qualified tenants, limitations](2A-18-61.56.md) · 181 words
+- [N.J.S.A. 2A:18-61.57. Removal for good cause](2A-18-61.57.md) · 54 words
+- [N.J.S.A. 2A:18-61.58. Severability](2A-18-61.58.md) · 63 words
+- [N.J.S.A. 2A:18-61.59. Rules, regulations](2A-18-61.59.md) · 75 words
+- [N.J.S.A. 2A:18-61.60. Tenants' organization permitted to accept billing for utility](2A-18-61.60.md) · 117 words
+- [N.J.S.A. 2A:18-61.61. Deduction of certain utility costs from rental payment](2A-18-61.61.md) · 98 words
+- [N.J.S.A. 2A:18-61.62. Issuance of "Notice of Rent Protection Emergency."](2A-18-61.62.md) · 81 words
+- [N.J.S.A. 2A:18-61.63. Effect of issuance of "Notice of Rent Protection Emergency."](2A-18-61.63.md) · 665 words
+- [N.J.S.A. 2A:18-61.64. Report of violation, investigation, penalties](2A-18-61.64.md) · 166 words
+- [N.J.S.A. 2A:18-61.65. Violations considered as consumer fraud](2A-18-61.65.md) · 26 words
+- [N.J.S.A. 2A:18-61.66. Payment of certain fees, expenses incurred in landlord-tenant disputes](2A-18-61.66.md) · 438 words
+- [N.J.S.A. 2A:18-61.67. Notice provided in lease](2A-18-61.67.md) · 136 words
+- [N.J.S.A. 2A:18-66. Judgment; orders as to payment; stay of execution](2A-18-66.md) · 59 words
+- [N.J.S.A. 2A:18-67. Docketing small claims judgments](2A-18-67.md) · 31 words
+- [N.J.S.A. 2A:18-69. Costs](2A-18-69.md) · 25 words
+- [N.J.S.A. 2A:18-71. Costs on vacation of judgment](2A-18-71.md) · 28 words
+- [N.J.S.A. 2A:18-72. Disposal of remaining personal property abandoned by tenant](2A-18-72.md) · 174 words
+- [N.J.S.A. 2A:18-73. Notice to tenant prior to disposition](2A-18-73.md) · 159 words
+- [N.J.S.A. 2A:18-74. Contents of notice](2A-18-74.md) · 269 words
+- [N.J.S.A. 2A:18-75. Storing abandoned property](2A-18-75.md) · 154 words
+- [N.J.S.A. 2A:18-76. Conditions under which the property is considered abandoned](2A-18-76.md) · 216 words
+- [N.J.S.A. 2A:18-77. Tenant's reimbursement for storage costs](2A-18-77.md) · 109 words
+- [N.J.S.A. 2A:18-78. Disposal of property, options](2A-18-78.md) · 133 words
+- [N.J.S.A. 2A:18-79. Immunity](2A-18-79.md) · 26 words
+- [N.J.S.A. 2A:18-80. Deductions from sale proceeds](2A-18-80.md) · 83 words
+- [N.J.S.A. 2A:18-81. Compliance with act constitutes complete defense](2A-18-81.md) · 40 words
+- [N.J.S.A. 2A:18-82. Noncompliance with act; tenant's recovery](2A-18-82.md) · 50 words
+- [N.J.S.A. 2A:18-83. Applicability of act](2A-18-83.md) · 30 words
+- [N.J.S.A. 2A:18-84. Nonapplicability to motor vehicles](2A-18-84.md) · 11 words

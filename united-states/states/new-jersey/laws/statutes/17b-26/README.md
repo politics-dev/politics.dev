@@ -1,0 +1,114 @@
+# N.J.S.A. 17B:26
+
+New Jersey Statutes, Title 17B. Insurance, chapter 26. Code id: `us-nj/statutes`. 110 sections, 28,297 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17B:26-1. Filing of forms](17B-26-1.md) · 501 words
+- [N.J.S.A. 17B:26-2. Form of policy; requirements](17B-26-2.md) · 1,424 words
+- [N.J.S.A. 17B:26-2.1a. Reconstructive breast surgery; benefits](17B-26-2.1a.md) · 154 words
+- [N.J.S.A. 17B:26-2.1b. Health insurance policies](17B-26-2.1b.md) · 135 words
+- [N.J.S.A. 17B:26-2.1c. Benefits for equipment for home treatment of hemophilia](17B-26-2.1c.md) · 186 words
+- [N.J.S.A. 17B:26-2.1d. Individual health insurance policy to pay benefits for treatment of Wilm's tumor](17B-26-2.1d.md) · 71 words
+- [N.J.S.A. 17B:26-2.1e. Individual health insurance policy, mammogram examination benefits](17B-26-2.1e.md) · 327 words
+- [N.J.S.A. 17B:26-2.1f. Individual health insurance benefits for certain nursing services](17B-26-2.1f.md) · 203 words
+- [N.J.S.A. 17B:26-2.1g. Individual health insurance policy, benefits for "off-label" drugs required](17B-26-2.1g.md) · 289 words
+- [N.J.S.A. 17B:26-2.1h. Individual health insurer, benefits for health promotion](17B-26-2.1h.md) · 720 words
+- [N.J.S.A. 17B:26-2.1i. Requirements for individual health insurer providing benefits for pharmacy services](17B-26-2.1i.md) · 606 words
+- [N.J.S.A. 17B:26-2.1j. Benefits for certain cancer treatments](17B-26-2.1j.md) · 180 words
+- [N.J.S.A. 17B:26-2.1k. Coverage for birth and natal care; health insurance policy](17B-26-2.1k.md) · 292 words
+- [N.J.S.A. 17B:26-2.1l. Coverage, diabetes treatment, individual health insurance policy](17B-26-2.1l.md) · 627 words
+- [N.J.S.A. 17B:26-2.1m. Coverage for minimum inpatient care following mastectomy by individual hospital, medical expense benefits policy](17B-26-2.1m.md) · 244 words
+- [N.J.S.A. 17B:26-2.1n. Applicability of Health Care Quality Act](17B-26-2.1n.md) · 74 words
+- [N.J.S.A. 17B:26-2.1o. Coverage for treatment of inherited metabolic diseases by individual health insurance policy](17B-26-2.1o.md) · 263 words
+- [N.J.S.A. 17B:26-2.1p. Health insurance policy to cover certain audiology, speech-language pathology services](17B-26-2.1p.md) · 137 words
+- [N.J.S.A. 17B:26-2.1q. Coverage for treatment of domestic violence injuries by individual health insurance policy](17B-26-2.1q.md) · 103 words
+- [N.J.S.A. 17B:26-2.1r. Coverage for certain dental procedures for the severely disabled or child age five or under by individual health insurance policy](17B-26-2.1r.md) · 180 words
+- [N.J.S.A. 17B:26-2.1s. Individual health insurers to provide coverage for mental health conditions, substance use disorders; collaborative care model](17B-26-2.1s.md) · 436 words
+- [N.J.S.A. 17B:26-2.1t. Coverage for hemophilia services by individual health insurers](17B-26-2.1t.md) · 83 words
+- [N.J.S.A. 17B:26-2.1u. Individual policy to provide coverage for colorectal cancer screening](17B-26-2.1u.md) · 208 words
+- [N.J.S.A. 17B:26-2.1v. Individual health insurer prescription drug plans to cover certain infant formulas](17B-26-2.1v.md) · 179 words
+- [N.J.S.A. 17B:26-2.1w. Policy issued under Chapter 26 of Title 17B required to cover certain out-of-network services](17B-26-2.1w.md) · 70 words
+- [N.J.S.A. 17B:26-2.1x. Individual health insurer to offer coverage for domestic partner](17B-26-2.1x.md) · 113 words
+- [N.J.S.A. 17B:26-2.1y. Individual health insurer, coverage for contraceptives](17B-26-2.1y.md) · 505 words
+- [N.J.S.A. 17B:26-2.1z. Individual health insurance policies to provide benefits for orthotic and prosthetic appliances](17B-26-2.1z.md) · 296 words
+- [N.J.S.A. 17B:26-2.1aa. Individual health insurance policy to provide coverage for hearing aids, cochlear implant for covered persons](17B-26-2.1aa.md) · 223 words
+- [N.J.S.A. 17B:26-2.1bb. Individual health insurance policy to provide installment payments to obstetrical provider for maternity services](17B-26-2.1bb.md) · 144 words
+- [N.J.S.A. 17B:26-2.1cc. Individual health insurance policy to provide benefits for treatment of autism or other developmental disability](17B-26-2.1cc.md) · 723 words
+- [N.J.S.A. 17B:26-2.1dd. Individual health insurance policy to provide coverage for oral anticancer medications](17B-26-2.1dd.md) · 220 words
+- [N.J.S.A. 17B:26-2.1ee. Individual health insurance policy to provide coverage for sickle cell anemia](17B-26-2.1ee.md) · 153 words
+- [N.J.S.A. 17B:26-2.1ff. Individual health insurer to provide coverage for prescription eye drops](17B-26-2.1ff.md) · 181 words
+- [N.J.S.A. 17B:26-2.1gg. Individual health insurance policy, contract, coverage for synchronization of prescribed medications](17B-26-2.1gg.md) · 269 words
+- [N.J.S.A. 17B:26-2.1hh. Individual health insurance policy to provide benefits for treatment of substance use disorder](17B-26-2.1hh.md) · 1,258 words
+- [N.J.S.A. 17B:26-2.1ii. Individual health insurance policy to provide coverage regardless of gender identity, expression](17B-26-2.1ii.md) · 515 words
+- [N.J.S.A. 17B:26-2.1jj. Individual health insurance policy to cover digital tomosynthesis of the breast](17B-26-2.1jj.md) · 179 words
+- [N.J.S.A. 17B:26-2.1kk. Individual health insurance policy to provide coverage for donated human breast milk](17B-26-2.1kk.md) · 348 words
+- [N.J.S.A. 17B:26-2.1ll. Individual health insurer to provide coverage for breastfeeding support](17B-26-2.1ll.md) · 1,224 words
+- [N.J.S.A. 17B:26-2.1mm. Individual health insurer policy to cover preventive services](17B-26-2.1mm.md) · 560 words
+- [N.J.S.A. 17B:26-2.1nn. Individual health insurance policy to provide certain coverage for prescription drugs](17B-26-2.1nn.md) · 404 words
+- [N.J.S.A. 17B:26-2.1oo. Individual health insurance policy to cover adolescent depression screenings](17B-26-2.1oo.md) · 195 words
+- [N.J.S.A. 17B:26-2.1pp. Individual policy to cover newborn home nurse visitation](17B-26-2.1pp.md) · 587 words
+- [N.J.S.A. 17B:26-2.1qq. Individual health insurance policy, coverage, epinephrine auto-injector device](17B-26-2.1qq.md) · 285 words
+- [N.J.S.A. 17B:26-2.1rr. Individual health insurance policy, coverage, prescription asthma inhaler](17B-26-2.1rr.md) · 293 words
+- [N.J.S.A. 17B:26-2.1ss. Biomarker precision medical testing coverage, individual health insurance policies](17B-26-2.1ss.md) · 531 words
+- [N.J.S.A. 17B:26-2.1tt. Individual health insurance policy, HIV preexposure prophylaxis, HIV postexposure prophylaxis](17B-26-2.1tt.md) · 527 words
+- [N.J.S.A. 17B:26-2.1uu. Benefits provided under individual policies](17B-26-2.1uu.md) · 306 words
+- [N.J.S.A. 17B:26-2.2. Second surgical opinions; definitions](17B-26-2.2.md) · 147 words
+- [N.J.S.A. 17B:26-2.3. Policy benefits for second surgical opinion](17B-26-2.3.md) · 62 words
+- [N.J.S.A. 17B:26-2.4. Benefit payments](17B-26-2.4.md) · 96 words
+- [N.J.S.A. 17B:26-2.5. Third surgical opinion](17B-26-2.5.md) · 38 words
+- [N.J.S.A. 17B:26-2.6. Excluded surgical procedures](17B-26-2.6.md) · 45 words
+- [N.J.S.A. 17B:26-2.7. Payment for opinion services of physician](17B-26-2.7.md) · 32 words
+- [N.J.S.A. 17B:26-2.8. Application of act](17B-26-2.8.md) · 19 words
+- [N.J.S.A. 17B:26-3. Required provisions](17B-26-3.md) · 127 words
+- [N.J.S.A. 17B:26-3.1. Cancellation of policy within 10 days after receipt](17B-26-3.1.md) · 102 words
+- [N.J.S.A. 17B:26-3.2. Individual health insurance policy, exclusion, rates, terms based on genetic information prohibited](17B-26-3.2.md) · 143 words
+- [N.J.S.A. 17B:26-4. Entire contract; changes](17B-26-4.md) · 69 words
+- [N.J.S.A. 17B:26-5. Time limit on certain defenses](17B-26-5.md) · 312 words
+- [N.J.S.A. 17B:26-6. Grace period](17B-26-6.md) · 171 words
+- [N.J.S.A. 17B:26-7. Reinstatement](17B-26-7.md) · 302 words
+- [N.J.S.A. 17B:26-8. Notice of claim](17B-26-8.md) · 272 words
+- [N.J.S.A. 17B:26-9. Claim forms](17B-26-9.md) · 102 words
+- [N.J.S.A. 17B:26-9.1. Health insurer to receive, transmit transactions relative to individual policies electronically; standards](17B-26-9.1.md) · 3,192 words
+- [N.J.S.A. 17B:26-10. Proofs of loss](17B-26-10.md) · 135 words
+- [N.J.S.A. 17B:26-11. Time of payment of claims](17B-26-11.md) · 98 words
+- [N.J.S.A. 17B:26-12. Payment of claims](17B-26-12.md) · 307 words
+- [N.J.S.A. 17B:26-13. Physical examinations and autopsy](17B-26-13.md) · 62 words
+- [N.J.S.A. 17B:26-14. Legal actions](17B-26-14.md) · 71 words
+- [N.J.S.A. 17B:26-15. Change of beneficiary](17B-26-15.md) · 85 words
+- [N.J.S.A. 17B:26-16. Optional policy provisions](17B-26-16.md) · 137 words
+- [N.J.S.A. 17B:26-17. Change of occupation](17B-26-17.md) · 274 words
+- [N.J.S.A. 17B:26-18. Misstatement of age](17B-26-18.md) · 39 words
+- [N.J.S.A. 17B:26-19. Other insurance in this insurer](17B-26-19.md) · 138 words
+- [N.J.S.A. 17B:26-20. Insurance with other insurers](17B-26-20.md) · 423 words
+- [N.J.S.A. 17B:26-21. Insurance with other insurers](17B-26-21.md) · 343 words
+- [N.J.S.A. 17B:26-22. Relation of earnings to insurance](17B-26-22.md) · 418 words
+- [N.J.S.A. 17B:26-23. Unpaid premium](17B-26-23.md) · 36 words
+- [N.J.S.A. 17B:26-24. Cancellation](17B-26-24.md) · 178 words
+- [N.J.S.A. 17B:26-25. Conformity with State statutes](17B-26-25.md) · 50 words
+- [N.J.S.A. 17B:26-26. Illegal occupation](17B-26-26.md) · 49 words
+- [N.J.S.A. 17B:26-27. Intoxicants and narcotics](17B-26-27.md) · 44 words
+- [N.J.S.A. 17B:26-28. Inapplicable or inconsistent provisions](17B-26-28.md) · 82 words
+- [N.J.S.A. 17B:26-29. Order of certain policy provisions](17B-26-29.md) · 102 words
+- [N.J.S.A. 17B:26-30. Third party ownership](17B-26-30.md) · 52 words
+- [N.J.S.A. 17B:26-31. Requirements of other jurisdictions](17B-26-31.md) · 98 words
+- [N.J.S.A. 17B:26-32. Other policy provisions](17B-26-32.md) · 50 words
+- [N.J.S.A. 17B:26-33. Policy conflicting with this chapter](17B-26-33.md) · 77 words
+- [N.J.S.A. 17B:26-34. Time limit on certain defenses with respect to reinstatement](17B-26-34.md) · 54 words
+- [N.J.S.A. 17B:26-35. Waiver of rights of insurer](17B-26-35.md) · 64 words
+- [N.J.S.A. 17B:26-36. Age limit](17B-26-36.md) · 152 words
+- [N.J.S.A. 17B:26-37. Scope of chapter](17B-26-37.md) · 130 words
+- [N.J.S.A. 17B:26-38. Penalty](17B-26-38.md) · 64 words
+- [N.J.S.A. 17B:26-39. Legislative findings and declarations](17B-26-39.md) · 89 words
+- [N.J.S.A. 17B:26-40. Definitions](17B-26-40.md) · 307 words
+- [N.J.S.A. 17B:26-41. Home health care; requirement for provisions for coverage](17B-26-41.md) · 41 words
+- [N.J.S.A. 17B:26-42. Benefits](17B-26-42.md) · 92 words
+- [N.J.S.A. 17B:26-43. Direct reimbursement to home health care providers](17B-26-43.md) · 33 words
+- [N.J.S.A. 17B:26-44. Regulations](17B-26-44.md) · 29 words
+- [N.J.S.A. 17B:26-44.1. Policy provision for reimbursement of dental services; payment regardless of discipline of provider](17B-26-44.1.md) · 106 words
+- [N.J.S.A. 17B:26-44.2. Application to policy or contract not limited to reimbursement of specific types of duly licensed health care professionals other than dentists](17B-26-44.2.md) · 50 words
+- [N.J.S.A. 17B:26-44.3. Renewal date; policy with reservation of right to change premium](17B-26-44.3.md) · 41 words
+- [N.J.S.A. 17B:26-44.4. Alternative dental coverage; original coverage restricted to limited number of providers](17B-26-44.4.md) · 94 words
+- [N.J.S.A. 17B:26-44.5. Employer contribution](17B-26-44.5.md) · 49 words
+- [N.J.S.A. 17B:26-44.6. Rules and regulations](17B-26-44.6.md) · 47 words
+- [N.J.S.A. 17B:26-45. Minimum standards for form, content and sale of individual health insurance; regulations](17B-26-45.md) · 393 words
+- [N.J.S.A. 17B:26-46. Violations; penalty; collection and enforcement](17B-26-46.md) · 67 words
+- [N.J.S.A. 17B:26-47. Injunction](17B-26-47.md) · 85 words

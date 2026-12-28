@@ -1,0 +1,64 @@
+# N.J.S.A. 18A:33
+
+New Jersey Statutes, Title 18A. Education, chapter 33. Code id: `us-nj/statutes`. 60 sections, 16,592 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:33-1. District to furnish suitable facilities; adoption of courses of study](18A-33-1.md) · 134 words
+- [N.J.S.A. 18A:33-1.1. Substandard facility; approval; inspection; abandonment](18A-33-1.1.md) · 71 words
+- [N.J.S.A. 18A:33-1.2. Rules and regulations](18A-33-1.2.md) · 51 words
+- [N.J.S.A. 18A:33-2. Penalty for failure to provide proper facilities](18A-33-2.md) · 121 words
+- [N.J.S.A. 18A:33-2.1. Closing high school; contracting with another district; referendum](18A-33-2.1.md) · 87 words
+- [N.J.S.A. 18A:33-3. Food service bidding exemption](18A-33-3.md) · 62 words
+- [N.J.S.A. 18A:33-3.1. Establishment of prepaid school lunch program](18A-33-3.1.md) · 30 words
+- [N.J.S.A. 18A:33-3.2. Definitions](18A-33-3.2.md) · 1,626 words
+- [N.J.S.A. 18A:33-4. School lunch, availability to all children; report to the Governor, Legislature; rules, regulations](18A-33-4.md) · 643 words
+- [N.J.S.A. 18A:33-5. Exemptions](18A-33-5.md) · 33 words
+- [N.J.S.A. 18A:33-6. Display of poster illustrating choke prevention techniques](18A-33-6.md) · 84 words
+- [N.J.S.A. 18A:33-7. Posting of drinking water test reports by public schools](18A-33-7.md) · 262 words
+- [N.J.S.A. 18A:33-8. Posting of drinking water test reports by nonpublic schools](18A-33-8.md) · 266 words
+- [N.J.S.A. 18A:33-8.1. Definitions](18A-33-8.1.md) · 161 words
+- [N.J.S.A. 18A:33-8.2. School Lead Filters program](18A-33-8.2.md) · 161 words
+- [N.J.S.A. 18A:33-8.3. Guidance relative to installing point-of-use filtered bottle-filling stations, filtered faucets](18A-33-8.3.md) · 69 words
+- [N.J.S.A. 18A:33-8.4. Report to Governor, Legislature](18A-33-8.4.md) · 80 words
+- [N.J.S.A. 18A:33-9. Findings, declarations relative to school breakfast programs](18A-33-9.md) · 197 words
+- [N.J.S.A. 18A:33-10. Establishment of School Breakfast Program in certain schools](18A-33-10.md) · 796 words
+- [N.J.S.A. 18A:33-10.1. Breakfast program established in schools, certain; plan, form submission](18A-33-10.1.md) · 1,011 words
+- [N.J.S.A. 18A:33-11. Implementation of school breakfast program by district](18A-33-11.md) · 343 words
+- [N.J.S.A. 18A:33-11.1. "Breakfast after the bell" program; report to Governor, Legislature](18A-33-11.1.md) · 138 words
+- [N.J.S.A. 18A:33-11.2. Findings, declarations relative to the "breakfast after the bell" program](18A-33-11.2.md) · 491 words
+- [N.J.S.A. 18A:33-11.3. Establishment of "breakfast after the bell" program in certain public schools](18A-33-11.3.md) · 518 words
+- [N.J.S.A. 18A:33-11.5. Guidelines](18A-33-11.5.md) · 103 words
+- [N.J.S.A. 18A:33-11.6. Rules, regulations](18A-33-11.6.md) · 40 words
+- [N.J.S.A. 18A:33-11.7. Department of Agriculture, provision of "breakfast after the bell" per meal financial supplement; annual report; funds appropriation](18A-33-11.7.md) · 152 words
+- [N.J.S.A. 18A:33-13. Construction of act](18A-33-13.md) · 31 words
+- [N.J.S.A. 18A:33-14. Rules, regulations](18A-33-14.md) · 71 words
+- [N.J.S.A. 18A:33-14a. School breakfast, minimum nutritional standards, eligibility](18A-33-14a.md) · 590 words
+- [N.J.S.A. 18A:33-14b. Findings, declarations](18A-33-14b.md) · 565 words
+- [N.J.S.A. 18A:33-14c. National School Lunch Program, School Breakfast Program nutrition standards, compliance for participants](18A-33-14c.md) · 213 words
+- [N.J.S.A. 18A:33-14.1. Report of nonparticipation in school meal programs](18A-33-14.1.md) · 418 words
+- [N.J.S.A. 18A:33-14.2. Annual review of costs, school meal programs; rules, regulations](18A-33-14.2.md) · 463 words
+- [N.J.S.A. 18A:33-14.3. Working Group on School Food Security](18A-33-14.3.md) · 659 words
+- [N.J.S.A. 18A:33-15. Findings, declarations relative to food, beverages sold to certain school pupils](18A-33-15.md) · 202 words
+- [N.J.S.A. 18A:33-16. Regulation of items sold, served, given away on school property](18A-33-16.md) · 400 words
+- [N.J.S.A. 18A:33-17. Applicability to certain nonpublic schools](18A-33-17.md) · 27 words
+- [N.J.S.A. 18A:33-18. Rules, regulations; compliance monitoring](18A-33-18.md) · 38 words
+- [N.J.S.A. 18A:33-19. Nonpreemption of more stringent policies](18A-33-19.md) · 39 words
+- [N.J.S.A. 18A:33-20. Public schools authorized to serve certain produce grown in community gardens](18A-33-20.md) · 210 words
+- [N.J.S.A. 18A:33-21. Provision of school meals](18A-33-21.md) · 824 words
+- [N.J.S.A. 18A:33-21a. Short title](18A-33-21a.md) · 29 words
+- [N.J.S.A. 18A:33-21b1. Information provided to parent, guardian](18A-33-21b1.md) · 751 words
+- [N.J.S.A. 18A:33-21b2. Link to subsidized school meals application, informational video](18A-33-21b2.md) · 67 words
+- [N.J.S.A. 18A:33-21c. Provision of meals to homeless students](18A-33-21c.md) · 36 words
+- [N.J.S.A. 18A:33-21.1. State required to pay difference between federal allocation and total cost of reduced price breakfast, lunch](18A-33-21.1.md) · 189 words
+- [N.J.S.A. 18A:33-22. "Nourishing Young Minds Initiative Fund."](18A-33-22.md) · 291 words
+- [N.J.S.A. 18A:33-23. Notification relative to summer meals program](18A-33-23.md) · 248 words
+- [N.J.S.A. 18A:33-24. Implementation of Summer Food Service Program](18A-33-24.md) · 215 words
+- [N.J.S.A. 18A:33-25. Application](18A-33-25.md) · 98 words
+- [N.J.S.A. 18A:33-26. Waiver](18A-33-26.md) · 180 words
+- [N.J.S.A. 18A:33-27. Rules, regulations](18A-33-27.md) · 33 words
+- [N.J.S.A. 18A:33-27.1. "School Meal Program," development of promotional materials](18A-33-27.1.md) · 733 words
+- [N.J.S.A. 18A:33-27.2. Provision of school meals during period of school closure](18A-33-27.2.md) · 541 words
+- [N.J.S.A. 18A:33-27.4. Costs borne by State](18A-33-27.4.md) · 54 words
+- [N.J.S.A. 18A:33-27.5. Department of Agriculture, provision of summer per meal financial supplement; annual report; funds appropriation](18A-33-27.5.md) · 155 words
+- [N.J.S.A. 18A:33-28. Posting of information about child abuse hotline](18A-33-28.md) · 113 words
+- [N.J.S.A. 18A:33-29. Findings, declarations](18A-33-29.md) · 229 words
+- [N.J.S.A. 18A:33-30. Schools, grades six through 12, direct access, menstrual products, free of charge; Department of Education, Department of Health, review, assess, recommendations](18A-33-30.md) · 150 words

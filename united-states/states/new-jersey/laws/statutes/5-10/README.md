@@ -1,0 +1,70 @@
+# N.J.S.A. 5:10
+
+New Jersey Statutes, Title 5. Amusements, Public Exhibitions And Meetings, chapter 10. Code id: `us-nj/statutes`. 66 sections, 27,511 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 5:10-1. Short title](5-10-1.md) · 19 words
+- [N.J.S.A. 5:10-2. Declaration of policy](5-10-2.md) · 293 words
+- [N.J.S.A. 5:10-3. Definitions](5-10-3.md) · 336 words
+- [N.J.S.A. 5:10-4. "New Jersey Sports and Exposition Authority."](5-10-4.md) · 1,050 words
+- [N.J.S.A. 5:10-4.1. New Jersey Sports and Exposition Authority transferred to the Department of State](5-10-4.1.md) · 77 words
+- [N.J.S.A. 5:10-5. Powers of authority](5-10-5.md) · 1,309 words
+- [N.J.S.A. 5:10-5.1. Annual operating budget submission to State; recordation in minutes](5-10-5.1.md) · 123 words
+- [N.J.S.A. 5:10-5.2. Audit contract](5-10-5.2.md) · 90 words
+- [N.J.S.A. 5:10-6. Authority projects](5-10-6.md) · 5,118 words
+- [N.J.S.A. 5:10-6.1. Establishment of New Jersey Hall of Fame](5-10-6.1.md) · 159 words
+- [N.J.S.A. 5:10-6.2. Consultation with local officials](5-10-6.2.md) · 96 words
+- [N.J.S.A. 5:10-6.3. Sports authority's operation of Wildwood convention center facility](5-10-6.3.md) · 95 words
+- [N.J.S.A. 5:10-6.4. Short title](5-10-6.4.md) · 18 words
+- [N.J.S.A. 5:10-6.5. Findings, determinations relative to establishment of New Jersey Hall of Fame](5-10-6.5.md) · 261 words
+- [N.J.S.A. 5:10-6.6a. Dissolution, transfer of certain entities to the Foundation for the New Jersey Hall of Fame](5-10-6.6a.md) · 131 words
+- [N.J.S.A. 5:10-6.7. Duties, authority of foundation](5-10-6.7.md) · 355 words
+- [N.J.S.A. 5:10-6.8. Foundation for the New Jersey Hall of Fame](5-10-6.8.md) · 240 words
+- [N.J.S.A. 5:10-6.9. Board of trustees to govern foundation](5-10-6.9.md) · 130 words
+- [N.J.S.A. 5:10-6.10. Adoption of bylaws](5-10-6.10.md) · 112 words
+- [N.J.S.A. 5:10-6.11. Annual report to Governor, Legislature, public](5-10-6.11.md) · 47 words
+- [N.J.S.A. 5:10-6.12. Use of funds](5-10-6.12.md) · 40 words
+- [N.J.S.A. 5:10-6.13. Expenses payable from funds raised by foundation](5-10-6.13.md) · 75 words
+- [N.J.S.A. 5:10-6.14. Annual audit](5-10-6.14.md) · 52 words
+- [N.J.S.A. 5:10-6.15. References to New Jersey Sports Hall of Fame deemed to mean New Jersey Hall of Fame](5-10-6.15.md) · 40 words
+- [N.J.S.A. 5:10-7. Application for permit](5-10-7.md) · 2,893 words
+- [N.J.S.A. 5:10-7.1. Proposals to lease horse racetrack facilities; notification](5-10-7.1.md) · 191 words
+- [N.J.S.A. 5:10-8. Relocation of public highways; entry on lands, waters or premises; regulations for public utility facilities](5-10-8.md) · 568 words
+- [N.J.S.A. 5:10-9. Eminent domain](5-10-9.md) · 1,352 words
+- [N.J.S.A. 5:10-10. Bonds or notes; issuance; terms](5-10-10.md) · 1,306 words
+- [N.J.S.A. 5:10-11. Covenants to secure payment](5-10-11.md) · 978 words
+- [N.J.S.A. 5:10-12. Pledge of revenues, funds or other property; lien](5-10-12.md) · 126 words
+- [N.J.S.A. 5:10-13. Personal liability](5-10-13.md) · 33 words
+- [N.J.S.A. 5:10-14. Reserves, funds or accounts; establishment](5-10-14.md) · 45 words
+- [N.J.S.A. 5:10-14.1. Debt service reserve fund; limitation on issuance of bonds; accumulation of moneys; nonliability of state or its political subdivisions](5-10-14.1.md) · 1,124 words
+- [N.J.S.A. 5:10-14.2. Right of state to require redemption prior to maturity](5-10-14.2.md) · 73 words
+- [N.J.S.A. 5:10-14.3. Sports Authority Fund](5-10-14.3.md) · 1,346 words
+- [N.J.S.A. 5:10-14.4. Luxury tax revenues](5-10-14.4.md) · 1,028 words
+- [N.J.S.A. 5:10-15. Guarantee by state not to limit or alter rights or powers vested in authority](5-10-15.md) · 178 words
+- [N.J.S.A. 5:10-16. Authorization as legal investment or security for public deposits](5-10-16.md) · 101 words
+- [N.J.S.A. 5:10-17. Lease or conveyance of land by state or governmental subdivision](5-10-17.md) · 274 words
+- [N.J.S.A. 5:10-18. Tax exemption; projects and property of authority; bonds or notes; payments in-lieu-of property taxes](5-10-18.md) · 552 words
+- [N.J.S.A. 5:10-19. Annual report; annual audit](5-10-19.md) · 100 words
+- [N.J.S.A. 5:10-20. Services by state officers, departments, boards, agencies, divisions and commissions](5-10-20.md) · 69 words
+- [N.J.S.A. 5:10-21.1. Purchases, contracts, or agreements over threshold amount](5-10-21.1.md) · 325 words
+- [N.J.S.A. 5:10-21.1a. Set-aside contract goals](5-10-21.1a.md) · 63 words
+- [N.J.S.A. 5:10-21.2. Exemptions](5-10-21.2.md) · 142 words
+- [N.J.S.A. 5:10-21.3. Exemptions; subject matter](5-10-21.3.md) · 304 words
+- [N.J.S.A. 5:10-21.4. Exemptions; circumstances](5-10-21.4.md) · 336 words
+- [N.J.S.A. 5:10-21.5. Award without public advertisement; resolution; specification of subject matter or circumstances](5-10-21.5.md) · 66 words
+- [N.J.S.A. 5:10-21.6. Work by employees of authority](5-10-21.6.md) · 15 words
+- [N.J.S.A. 5:10-23. Ecological factors](5-10-23.md) · 55 words
+- [N.J.S.A. 5:10-24. Effect on inconsistent acts and rules and regulations adopted thereunder](5-10-24.md) · 91 words
+- [N.J.S.A. 5:10-25. Partial invalidity](5-10-25.md) · 63 words
+- [N.J.S.A. 5:10-26. Construction of act](5-10-26.md) · 56 words
+- [N.J.S.A. 5:10-27. Legislative findings and declarations](5-10-27.md) · 245 words
+- [N.J.S.A. 5:10-28. Definitions](5-10-28.md) · 93 words
+- [N.J.S.A. 5:10-29. Garden State Racetrack; acquisition, operation, maintenance, repair, reconstruction and improvement; feasibility study; additional projects; approval by legislature](5-10-29.md) · 446 words
+- [N.J.S.A. 5:10-30. Conduct of horse race meetings and parimutuel betting](5-10-30.md) · 1,148 words
+- [N.J.S.A. 5:10-31. Application of New Jersey Sports and Exposition Authority Law](5-10-31.md) · 220 words
+- [N.J.S.A. 5:10-32. Application of revenues, moneys or other funds derived from operation or ownership of additional projects](5-10-32.md) · 208 words
+- [N.J.S.A. 5:10-33. Pledge to and covenant with holders of bonds or notes by state to not limit or alter rights or powers of authority](5-10-33.md) · 183 words
+- [N.J.S.A. 5:10-34. Bonds or notes as legal investments and authorized security for public deposits](5-10-34.md) · 101 words
+- [N.J.S.A. 5:10-35. Tax exemption; property and bonds or notes; payments in-lieu-of-taxes to municipalities](5-10-35.md) · 538 words
+- [N.J.S.A. 5:10-36. Enforcement of provisions of or rules and regulations under this act over conflicting or inconsistent acts and regulations](5-10-36.md) · 91 words
+- [N.J.S.A. 5:10-37. Severability](5-10-37.md) · 63 words
+- [N.J.S.A. 5:10-38. Liberal construction](5-10-38.md) · 56 words

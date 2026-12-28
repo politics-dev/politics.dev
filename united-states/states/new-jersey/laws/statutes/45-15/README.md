@@ -1,0 +1,162 @@
+# N.J.S.A. 45:15
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 15. Code id: `us-nj/statutes`. 158 sections, 45,772 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:15-1. License required](45-15-1.md) · 77 words
+- [N.J.S.A. 45:15-1.1. Role of housing referral aide](45-15-1.1.md) · 74 words
+- [N.J.S.A. 45:15-1.2. License required for acceptance of compensation for providing assistance in locating rental housing](45-15-1.2.md) · 174 words
+- [N.J.S.A. 45:15-2. "Engaging in business" defined](45-15-2.md) · 17 words
+- [N.J.S.A. 45:15-3. Terms defined, license required for bringing action for compensation](45-15-3.md) · 1,114 words
+- [N.J.S.A. 45:15-3.1. Payment of referral fee, commission to person licensed in another jurisdiction](45-15-3.1.md) · 138 words
+- [N.J.S.A. 45:15-3.2. Written agreement](45-15-3.2.md) · 163 words
+- [N.J.S.A. 45:15-4. Application of provisions of article limited](45-15-4.md) · 101 words
+- [N.J.S.A. 45:15-5. New Jersey Real Estate Commission continued](45-15-5.md) · 255 words
+- [N.J.S.A. 45:15-6. Commission salaries](45-15-6.md) · 105 words
+- [N.J.S.A. 45:15-7. Provision, duties of personnel](45-15-7.md) · 99 words
+- [N.J.S.A. 45:15-8. Seal; certified copies of records as evidence; public inspection of records](45-15-8.md) · 74 words
+- [N.J.S.A. 45:15-9. Real estate licenses](45-15-9.md) · 2,102 words
+- [N.J.S.A. 45:15-10. Examination required for initial licensure; term, renewal](45-15-10.md) · 290 words
+- [N.J.S.A. 45:15-10.1. Educational requirements](45-15-10.1.md) · 261 words
+- [N.J.S.A. 45:15-10.2. Waiver of educational requirements for licensure](45-15-10.2.md) · 76 words
+- [N.J.S.A. 45:15-10.3. Bureau of Real Estate Education](45-15-10.3.md) · 39 words
+- [N.J.S.A. 45:15-10.4. Licensure of real estate school](45-15-10.4.md) · 162 words
+- [N.J.S.A. 45:15-10.5. Licensure as real estate instructor](45-15-10.5.md) · 116 words
+- [N.J.S.A. 45:15-10.6. Application for, issuance of license as real estate school, fees](45-15-10.6.md) · 432 words
+- [N.J.S.A. 45:15-10.7. Application for, issuance of license as real estate instructor; fees](45-15-10.7.md) · 357 words
+- [N.J.S.A. 45:15-10.8. Director of real estate school](45-15-10.8.md) · 221 words
+- [N.J.S.A. 45:15-10.9. Director of public adult education program](45-15-10.9.md) · 262 words
+- [N.J.S.A. 45:15-10.10. Real estate school, instructor license](45-15-10.10.md) · 60 words
+- [N.J.S.A. 45:15-10.11. Grounds for suspension, revocation of real estate school instructor license](45-15-10.11.md) · 256 words
+- [N.J.S.A. 45:15-10.12. Restrictions on persons with revoked license](45-15-10.12.md) · 80 words
+- [N.J.S.A. 45:15-10.13. Revocation of license of school; exceptions](45-15-10.13.md) · 224 words
+- [N.J.S.A. 45:15-10.14. Power, authority of commission](45-15-10.14.md) · 46 words
+- [N.J.S.A. 45:15-11. Disabled war veterans; granting of license](45-15-11.md) · 212 words
+- [N.J.S.A. 45:15-11.3. Issuance of temporary broker's license](45-15-11.3.md) · 280 words
+- [N.J.S.A. 45:15-12. Broker to maintain office](45-15-12.md) · 258 words
+- [N.J.S.A. 45:15-12.1. Bars to issuance of license](45-15-12.1.md) · 137 words
+- [N.J.S.A. 45:15-12.2. Repeal](45-15-12.2.md) · 11 words
+- [N.J.S.A. 45:15-12.3. Revoked license, disability to act](45-15-12.3.md) · 85 words
+- [N.J.S.A. 45:15-12.4. Revocation of partnership, corporate license](45-15-12.4.md) · 224 words
+- [N.J.S.A. 45:15-12.5. Maintenance of special account required](45-15-12.5.md) · 241 words
+- [N.J.S.A. 45:15-12.6. Approval of depository institution](45-15-12.6.md) · 68 words
+- [N.J.S.A. 45:15-12.7. Agent, custodian may not use interest on escrow funds](45-15-12.7.md) · 48 words
+- [N.J.S.A. 45:15-12.8. Acceptance of monies](45-15-12.8.md) · 140 words
+- [N.J.S.A. 45:15-13. Form of license; change of broker's address](45-15-13.md) · 133 words
+- [N.J.S.A. 45:15-14. License kept by employing broker](45-15-14.md) · 421 words
+- [N.J.S.A. 45:15-15. License fees](45-15-15.md) · 607 words
+- [N.J.S.A. 45:15-16. Acceptance of commission, valuable consideration](45-15-16.md) · 231 words
+- [N.J.S.A. 45:15-16a. Rebate paid by broker to purchaser](45-15-16a.md) · 158 words
+- [N.J.S.A. 45:15-16b. Advertisement for rebate](45-15-16b.md) · 105 words
+- [N.J.S.A. 45:15-16c. Regulations](45-15-16c.md) · 29 words
+- [N.J.S.A. 45:15-16.2. Educational and information programs](45-15-16.2.md) · 95 words
+- [N.J.S.A. 45:15-16.2a. Continuing education required; exceptions](45-15-16.2a.md) · 1,338 words
+- [N.J.S.A. 45:15-16.2b. Delivery of continuing education courses](45-15-16.2b.md) · 162 words
+- [N.J.S.A. 45:15-16.2c. Completion of continuing education requirements](45-15-16.2c.md) · 75 words
+- [N.J.S.A. 45:15-16.2d. Fulfillment of continuing education requirement](45-15-16.2d.md) · 135 words
+- [N.J.S.A. 45:15-16.2e. Core topics for continuing education courses](45-15-16.2e.md) · 351 words
+- [N.J.S.A. 45:15-16.2f. Maintenance of records by course providers](45-15-16.2f.md) · 39 words
+- [N.J.S.A. 45:15-16.2g. Rules, regulations](45-15-16.2g.md) · 31 words
+- [N.J.S.A. 45:15-16.27. Short title](45-15-16.27.md) · 17 words
+- [N.J.S.A. 45:15-16.28. Definitions](45-15-16.28.md) · 726 words
+- [N.J.S.A. 45:15-16.29. Bureau of Subdivided Land Sales Control continued](45-15-16.29.md) · 33 words
+- [N.J.S.A. 45:15-16.30. Conditions for disposition of subdivided lands](45-15-16.30.md) · 105 words
+- [N.J.S.A. 45:15-16.30a. Registration as secondary registration subdivider](45-15-16.30a.md) · 1,081 words
+- [N.J.S.A. 45:15-16.31. Subdivisions, subdivided lands subject to this act](45-15-16.31.md) · 52 words
+- [N.J.S.A. 45:15-16.32. Inapplicability to offers, dispositions of an interest in a subdivision](45-15-16.32.md) · 409 words
+- [N.J.S.A. 45:15-16.33. Notice of filing; registration; rejection](45-15-16.33.md) · 291 words
+- [N.J.S.A. 45:15-16.34. Initial registration fee; inspection fee; consolidated filing fee](45-15-16.34.md) · 287 words
+- [N.J.S.A. 45:15-16.35. Examination by commission](45-15-16.35.md) · 223 words
+- [N.J.S.A. 45:15-16.36. Contents of statement of record](45-15-16.36.md) · 676 words
+- [N.J.S.A. 45:15-16.37. Information available to public](45-15-16.37.md) · 53 words
+- [N.J.S.A. 45:15-16.38. Public offering statement; not to be used for promotional purposes; amendments to; right to cancel](45-15-16.38.md) · 667 words
+- [N.J.S.A. 45:15-16.39. Consolidated filing](45-15-16.39.md) · 45 words
+- [N.J.S.A. 45:15-16.40. Report by subdivider](45-15-16.40.md) · 239 words
+- [N.J.S.A. 45:15-16.41. Powers of commission](45-15-16.41.md) · 316 words
+- [N.J.S.A. 45:15-16.42. Commission empowered to issue cease and desist orders](45-15-16.42.md) · 229 words
+- [N.J.S.A. 45:15-16.43. Conditions for revocation of registration](45-15-16.43.md) · 279 words
+- [N.J.S.A. 45:15-16.44. Commission empowered to bring action in Superior Court; intervene in suits](45-15-16.44.md) · 137 words
+- [N.J.S.A. 45:15-16.45. Submission of applicant to the courts; methods of service](45-15-16.45.md) · 254 words
+- [N.J.S.A. 45:15-16.46. Violations by brokers, salespeople; fines, penalties](45-15-16.46.md) · 225 words
+- [N.J.S.A. 45:15-16.47. Actions, counterclaims permitted against non-compliers](45-15-16.47.md) · 558 words
+- [N.J.S.A. 45:15-16.48. Existing registrations deemed in force and effect](45-15-16.48.md) · 59 words
+- [N.J.S.A. 45:15-16.49. Rules and regulations](45-15-16.49.md) · 291 words
+- [N.J.S.A. 45:15-16.50. Short title](45-15-16.50.md) · 23 words
+- [N.J.S.A. 45:15-16.51. Definitions relative to timeshares](45-15-16.51.md) · 1,531 words
+- [N.J.S.A. 45:15-16.52. Applicability of act](45-15-16.52.md) · 638 words
+- [N.J.S.A. 45:15-16.54. Administration by Real Estate Commission](45-15-16.54.md) · 20 words
+- [N.J.S.A. 45:15-16.55. Nonpreemption of local codes; supersedure of other regulation of timeshares](45-15-16.55.md) · 75 words
+- [N.J.S.A. 45:15-16.56. Creation of timeshare plan](45-15-16.56.md) · 170 words
+- [N.J.S.A. 45:15-16.57. Requirements for developers of timeshares; application, registration](45-15-16.57.md) · 2,300 words
+- [N.J.S.A. 45:15-16.58. Responsibilities of timeshare developer for offering, marketing violations](45-15-16.58.md) · 108 words
+- [N.J.S.A. 45:15-16.59. Public offering, disclosure statements; requirements](45-15-16.59.md) · 2,923 words
+- [N.J.S.A. 45:15-16.60. Filing of annual reports by developer of timeshare](45-15-16.60.md) · 458 words
+- [N.J.S.A. 45:15-16.61. Issuance of notice of filing of registration](45-15-16.61.md) · 53 words
+- [N.J.S.A. 45:15-16.62. Review of registration; orders, schedule](45-15-16.62.md) · 302 words
+- [N.J.S.A. 45:15-16.63. Deficiency notice, appeal](45-15-16.63.md) · 282 words
+- [N.J.S.A. 45:15-16.64. Fee for initial registration](45-15-16.64.md) · 86 words
+- [N.J.S.A. 45:15-16.65. Registrations required for sale](45-15-16.65.md) · 49 words
+- [N.J.S.A. 45:15-16.66. Creation of provision for managing entity, duties](45-15-16.66.md) · 315 words
+- [N.J.S.A. 45:15-16.67. Voidability of purchase contract](45-15-16.67.md) · 209 words
+- [N.J.S.A. 45:15-16.68. Conditions for release of escrow funds to the developer](45-15-16.68.md) · 473 words
+- [N.J.S.A. 45:15-16.69. Compliance by sales agents; non-monetary compensation](45-15-16.69.md) · 240 words
+- [N.J.S.A. 45:15-16.70. Prohibitions relative to developers of timeshares](45-15-16.70.md) · 440 words
+- [N.J.S.A. 45:15-16.71. Detailed financial records](45-15-16.71.md) · 59 words
+- [N.J.S.A. 45:15-16.72. Maintenance of employee records](45-15-16.72.md) · 55 words
+- [N.J.S.A. 45:15-16.73. Permitted action for partition](45-15-16.73.md) · 19 words
+- [N.J.S.A. 45:15-16.74. Refusal to issue, renew, revoke, suspension of registration, penalties](45-15-16.74.md) · 645 words
+- [N.J.S.A. 45:15-16.75. Powers of commission](45-15-16.75.md) · 315 words
+- [N.J.S.A. 45:15-16.76. Determinations by commission; cease and desist order](45-15-16.76.md) · 219 words
+- [N.J.S.A. 45:15-16.77. Violations](45-15-16.77.md) · 156 words
+- [N.J.S.A. 45:15-16.78. Application for registration deemed submission to jurisdiction of courts](45-15-16.78.md) · 245 words
+- [N.J.S.A. 45:15-16.79. Additional penalties](45-15-16.79.md) · 229 words
+- [N.J.S.A. 45:15-16.80. Actions, counterclaims, remedies](45-15-16.80.md) · 357 words
+- [N.J.S.A. 45:15-16.81. Valid registration required for action](45-15-16.81.md) · 134 words
+- [N.J.S.A. 45:15-16.82. Rules](45-15-16.82.md) · 26 words
+- [N.J.S.A. 45:15-16.83. Forms, procedures](45-15-16.83.md) · 14 words
+- [N.J.S.A. 45:15-16.84. Investigation of matters relative to application for registration](45-15-16.84.md) · 72 words
+- [N.J.S.A. 45:15-16.85. Existing timeshare plans remain in full force and effect](45-15-16.85.md) · 354 words
+- [N.J.S.A. 45:15-16.86. Definitions](45-15-16.86.md) · 995 words
+- [N.J.S.A. 45:15-16.87. Brokerage firm acting as buyer's, seller's, dual disclosed, designated agent, duties owed to principal, all parties in a transaction](45-15-16.87.md) · 691 words
+- [N.J.S.A. 45:15-16.88. Brokerage firms, real estate brokerage services, buyer's agent, conditions, exceptions](45-15-16.88.md) · 678 words
+- [N.J.S.A. 45:15-16.89. Buyer's agent duties, exceptions](45-15-16.89.md) · 322 words
+- [N.J.S.A. 45:15-16.90. Brokerage firms, real estate brokerage services, seller's agent, conditions, exceptions](45-15-16.90.md) · 733 words
+- [N.J.S.A. 45:15-16.91. Seller's agent duties, exceptions](45-15-16.91.md) · 329 words
+- [N.J.S.A. 45:15-16.92. Brokerage firms acting as a disclosed dual agent, informed consent of both parties, residential, commercial real estate transaction; duties, exceptions](45-15-16.92.md) · 670 words
+- [N.J.S.A. 45:15-16.93. Different broker, broker-salesperson, salesperson, designated agent, fiduciary duties owed, respective principals](45-15-16.93.md) · 269 words
+- [N.J.S.A. 45:15-16.94. Brokerage firm engaged as transaction broker shall not act as an agent or represent any party in the transaction; transaction broker duties](45-15-16.94.md) · 472 words
+- [N.J.S.A. 45:15-16.95. Established agency, transaction broker relationships, completion, expiration of terms, termination, conditions](45-15-16.95.md) · 303 words
+- [N.J.S.A. 45:15-16.96. Real estate transaction, brokerage firm compensation](45-15-16.96.md) · 574 words
+- [N.J.S.A. 45:15-16.97. Liability, brokerage firm, principal, agent, transaction broker](45-15-16.97.md) · 224 words
+- [N.J.S.A. 45:15-16.98. Principal not to be charged, knowledge, notice of facts known by brokerage firm, not actually known by principal](45-15-16.98.md) · 143 words
+- [N.J.S.A. 45:15-16.99. Residential property showing, generally open to public, sign advising prospective buyers, brokerage firm representing seller only; exceptions, sign text](45-15-16.99.md) · 288 words
+- [N.J.S.A. 45:15-16.100. Regulations, relationships, real estate brokerage firms](45-15-16.100.md) · 47 words
+- [N.J.S.A. 45:15-16.101. Rights, remedies, prohibitions declared additional, cumulative](45-15-16.101.md) · 69 words
+- [N.J.S.A. 45:15-17. Investigation of actions of licensees; suspension or revocation of licenses and causes therefor](45-15-17.md) · 1,695 words
+- [N.J.S.A. 45:15-17.1. Temporary suspension of license](45-15-17.1.md) · 159 words
+- [N.J.S.A. 45:15-17.2. Freezing accounts during suspension of broker's license](45-15-17.2.md) · 231 words
+- [N.J.S.A. 45:15-17.3. Sanctions for noncomplying sales of mobile homes](45-15-17.3.md) · 75 words
+- [N.J.S.A. 45:15-17.4. Rules, regulations](45-15-17.4.md) · 44 words
+- [N.J.S.A. 45:15-18. Notification to licensee of charges made in licenses suspension, revocation](45-15-18.md) · 211 words
+- [N.J.S.A. 45:15-19. Cause for revocation of license](45-15-19.md) · 70 words
+- [N.J.S.A. 45:15-19.1. License revoked upon conviction](45-15-19.1.md) · 153 words
+- [N.J.S.A. 45:15-19.2. License suspended when licensee is indicted](45-15-19.2.md) · 155 words
+- [N.J.S.A. 45:15-19.3. No supercedure](45-15-19.3.md) · 23 words
+- [N.J.S.A. 45:15-20. Nonresident licenses](45-15-20.md) · 253 words
+- [N.J.S.A. 45:15-21. Filing of irrevocable consent to service](45-15-21.md) · 362 words
+- [N.J.S.A. 45:15-24. Commitment for nonpayment of judgment](45-15-24.md) · 66 words
+- [N.J.S.A. 45:15-27. Disposition of penalties](45-15-27.md) · 34 words
+- [N.J.S.A. 45:15-29. Payment of fines, penalties; funding of commission's expenses](45-15-29.md) · 180 words
+- [N.J.S.A. 45:15-29.1. Employees transferred](45-15-29.1.md) · 65 words
+- [N.J.S.A. 45:15-29.2. Rights under Title 11 and under pension laws not affected](45-15-29.2.md) · 35 words
+- [N.J.S.A. 45:15-29.3. Orders, rules, regulations continued](45-15-29.3.md) · 52 words
+- [N.J.S.A. 45:15-29.4. "New Jersey Real Estate Commission," reference](45-15-29.4.md) · 55 words
+- [N.J.S.A. 45:15-29.5. Actions, proceedings not affected](45-15-29.5.md) · 157 words
+- [N.J.S.A. 45:15-34. Real estate guaranty fund established](45-15-34.md) · 163 words
+- [N.J.S.A. 45:15-35. Additional amount payable upon initial issuance of license](45-15-35.md) · 76 words
+- [N.J.S.A. 45:15-36. Management and investment of funds](45-15-36.md) · 80 words
+- [N.J.S.A. 45:15-37. Payments from real estate guaranty fund](45-15-37.md) · 350 words
+- [N.J.S.A. 45:15-38. Civil action which may result in court order for payment; limitations of action; joinder of commission](45-15-38.md) · 72 words
+- [N.J.S.A. 45:15-39. Secretary of commission constituted as agent](45-15-39.md) · 56 words
+- [N.J.S.A. 45:15-40. Insufficiency of funds; replenishment; excess amounts](45-15-40.md) · 171 words
+- [N.J.S.A. 45:15-41. Revocation of license upon issuance of court order for payment from fund](45-15-41.md) · 69 words
+- [N.J.S.A. 45:15-42. Rules and regulations](45-15-42.md) · 18 words

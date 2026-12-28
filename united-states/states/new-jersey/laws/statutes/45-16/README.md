@@ -1,0 +1,42 @@
+# N.J.S.A. 45:16
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 16. Code id: `us-nj/statutes`. 38 sections, 5,617 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:16-1. Board of Veterinary Medical Examiners](45-16-1.md) · 198 words
+- [N.J.S.A. 45:16-1.1. Definitions](45-16-1.1.md) · 183 words
+- [N.J.S.A. 45:16-1.2. Application of act](45-16-1.2.md) · 19 words
+- [N.J.S.A. 45:16-2. Oath of office; vacancies; removals](45-16-2.md) · 87 words
+- [N.J.S.A. 45:16-3. Officers; seal; subpoenas; rules and regulations](45-16-3.md) · 77 words
+- [N.J.S.A. 45:16-4. Meetings; examinations; quorum](45-16-4.md) · 114 words
+- [N.J.S.A. 45:16-5. Issuance and recording of licenses](45-16-5.md) · 128 words
+- [N.J.S.A. 45:16-6.1. Pharmacists informed of veterinarian's license and medical status](45-16-6.1.md) · 127 words
+- [N.J.S.A. 45:16-7. Application for examination; fee; qualifications of applicants](45-16-7.md) · 130 words
+- [N.J.S.A. 45:16-7.2. Conditions for waiver of portions of examination](45-16-7.2.md) · 465 words
+- [N.J.S.A. 45:16-8. Issuance of order for examination; re-examination](45-16-8.md) · 76 words
+- [N.J.S.A. 45:16-8.1. Practice defined](45-16-8.1.md) · 492 words
+- [N.J.S.A. 45:16-8.2. Facilities; clean and sanitary](45-16-8.2.md) · 17 words
+- [N.J.S.A. 45:16-8.3. Veterinary facilities to post notice regarding supervision after normal business hours; terms defined](45-16-8.3.md) · 388 words
+- [N.J.S.A. 45:16-9. License required](45-16-9.md) · 208 words
+- [N.J.S.A. 45:16-9.1. Short title](45-16-9.1.md) · 14 words
+- [N.J.S.A. 45:16-9.2. Practice of veterinary medicine, surgery and dentistry declared a profession](45-16-9.2.md) · 43 words
+- [N.J.S.A. 45:16-9.3a. False or misleading advertising](45-16-9.3a.md) · 33 words
+- [N.J.S.A. 45:16-9.3b. Name or title of facility](45-16-9.3b.md) · 237 words
+- [N.J.S.A. 45:16-9.4. Issuance of certificate of registration; renewal; suspension](45-16-9.4.md) · 761 words
+- [N.J.S.A. 45:16-9.4a. Required courses, topics for continuing veterinary education](45-16-9.4a.md) · 411 words
+- [N.J.S.A. 45:16-9.4b. Rules, regulations](45-16-9.4b.md) · 32 words
+- [N.J.S.A. 45:16-9.4c. Continuing veterinary education](45-16-9.4c.md) · 111 words
+- [N.J.S.A. 45:16-9.5. Name of licensee; use after death or relinquishment of interest](45-16-9.5.md) · 48 words
+- [N.J.S.A. 45:16-9.6. Partners, shareholders restricted](45-16-9.6.md) · 36 words
+- [N.J.S.A. 45:16-9.7. Qualified veterinary graduates; temporary permit; qualifications](45-16-9.7.md) · 412 words
+- [N.J.S.A. 45:16-9.8. Prohibited acts, engaging in](45-16-9.8.md) · 30 words
+- [N.J.S.A. 45:16-9.9. Rules and regulations](45-16-9.9.md) · 80 words
+- [N.J.S.A. 45:16-9.10. Short title](45-16-9.10.md) · 17 words
+- [N.J.S.A. 45:16-9.11. Nonliability for civil damages for rendering emergency care](45-16-9.11.md) · 84 words
+- [N.J.S.A. 45:16-11. Application of chapter limited](45-16-11.md) · 142 words
+- [N.J.S.A. 45:16-12.1. Enforcement of act](45-16-12.1.md) · 28 words
+- [N.J.S.A. 45:16-13. Title of act](45-16-13.md) · 16 words
+- [N.J.S.A. 45:16-14. Definitions](45-16-14.md) · 156 words
+- [N.J.S.A. 45:16-15. Humane disposal of unretrieved animals; notice to owner](45-16-15.md) · 135 words
+- [N.J.S.A. 45:16-16. Financial liability of owner for treatment of animal](45-16-16.md) · 31 words
+- [N.J.S.A. 45:16-17. Liability of veterinarian or boarding kennel](45-16-17.md) · 27 words
+- [N.J.S.A. 45:16-18. Posting of humane disposal requirements of act in hospital or kennel](45-16-18.md) · 24 words

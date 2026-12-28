@@ -1,0 +1,55 @@
+# N.J.S.A. 20:3
+
+New Jersey Statutes, Title 20. Eminent Domain, chapter 3. Code id: `us-nj/statutes`. 51 sections, 6,823 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 20:3-1. Short title](20-3-1.md) · 16 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-2. Definitions](20-3-2.md) · 534 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-3. Severability](20-3-3.md) · 59 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-4. Effective date](20-3-4.md) · 63 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-5. Jurisdiction](20-3-5.md) · 71 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-6. Application of act](20-3-6.md) · 342 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-7. Procedure in actions](20-3-7.md) · 76 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-8. Commencement of action](20-3-8.md) · 55 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-9. Process](20-3-9.md) · 45 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-10. Lis pendens](20-3-10.md) · 163 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-11. Denial of authority to condemn](20-3-11.md) · 48 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-12. Appointment of commissioners and hearings](20-3-12.md) · 801 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-13. Appeal](20-3-13.md) · 293 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-14. Agreement as to compensation](20-3-14.md) · 81 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-15. Exclusion](20-3-15.md) · 19 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-16. Preliminary entry](20-3-16.md) · 172 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-17. Possession of property and declaration of taking](20-3-17.md) · 280 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-18. Deposit of estimated compensation](20-3-18.md) · 101 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-19. Right to possession and vesting of title](20-3-19.md) · 343 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-20. Nature of title condemned](20-3-20.md) · 71 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-21. Date of vesting of title](20-3-21.md) · 101 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-22. Appeal not to affect right to possession and vesting of title](20-3-22.md) · 30 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-23. Withdrawal of funds](20-3-23.md) · 201 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-24. Revesting of title and restoration of possession](20-3-24.md) · 85 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-25. Compelling condemnor to file declaration of taking](20-3-25.md) · 96 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-26. Owner reimbursement by condemnor](20-3-26.md) · 309 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-27. Deposit and withdrawal of funds not prejudicial](20-3-27.md) · 48 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-28. Fees of clerk of the court](20-3-28.md) · 39 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-29. Compensation](20-3-29.md) · 35 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-29.1. Compensation for loss of income](20-3-29.1.md) · 150 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-30. Determination date of just compensation](20-3-30.md) · 162 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-31. Payment of interest](20-3-31.md) · 115 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-32. Disputes as to interest](20-3-32.md) · 45 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-33. Possession by individuals or private corporations](20-3-33.md) · 116 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-34. Deposit of funds where ownership in dispute](20-3-34.md) · 117 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-35. Abandonment of proceedings](20-3-35.md) · 153 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-36. Method of abandonment](20-3-36.md) · 12 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-37. Uneconomic remnants](20-3-37.md) · 45 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-38. Blighted areas](20-3-38.md) · 47 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-39. Housing authority or redevelopment agency; declaration of taking](20-3-39.md) · 58 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-40. Acquisitions by State colleges; declaration of taking](20-3-40.md) · 44 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-41. Lands etc. needed for defense or for airports; declaration of taking](20-3-41.md) · 120 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-42. Recovery of taxes or other municipal liens or charges](20-3-42.md) · 52 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-43. Right of owner to recover amount awarded; lien](20-3-43.md) · 108 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-44. Payment of amount of judgment on appeal; right to possession; lien, other remedies](20-3-44.md) · 128 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-45. Condemnation of public utility property by municipality; after acquired property and improvements](20-3-45.md) · 258 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-46. Sidewalks; lands condemned for highways to include; condemnation of lands for sidewalks](20-3-46.md) · 253 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-47. Improvement with payment for property taken by assessments against improvement; election to proceed under separate statute](20-3-47.md) · 90 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-48. Reference to prior law as reference to this act](20-3-48.md) · 54 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-49. Repeal of chapter 1 of Title 20 and P.L.1942, chapter 14](20-3-49.md) · 59 words · featured: Eminent Domain Act
+- [N.J.S.A. 20:3-50. Repeal of inconsistent acts; application of act to agencies, utilities, etc. with power of eminent domain](20-3-50.md) · 60 words · featured: Eminent Domain Act

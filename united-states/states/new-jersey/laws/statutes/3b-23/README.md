@@ -1,0 +1,46 @@
+# N.J.S.A. 3B:23
+
+New Jersey Statutes, Title 3B. Administration Of Estates--Decedents And Others, chapter 23. Code id: `us-nj/statutes`. 42 sections, 3,623 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 3B:23-1. Distribution of assets in kind](3B-23-1.md) · 125 words
+- [N.J.S.A. 3B:23-2. Valuation of assets](3B-23-2.md) · 175 words
+- [N.J.S.A. 3B:23-3. Method of distribution](3B-23-3.md) · 76 words
+- [N.J.S.A. 3B:23-4. Proposal of distribution; contents; time to object](3B-23-4.md) · 132 words
+- [N.J.S.A. 3B:23-5. Instrument of distribution](3B-23-5.md) · 39 words
+- [N.J.S.A. 3B:23-6. Proof of delivery of instrument of distribution conclusive evidence of distributee's receipt of assets; exception](3B-23-6.md) · 67 words
+- [N.J.S.A. 3B:23-7. Protection of purchaser from or lender to distributee](3B-23-7.md) · 234 words
+- [N.J.S.A. 3B:23-8. Partition for purpose of distribution](3B-23-8.md) · 108 words
+- [N.J.S.A. 3B:23-9. Agreement among successors binding on personal representative](3B-23-9.md) · 167 words
+- [N.J.S.A. 3B:23-10. Distribution to guardian](3B-23-10.md) · 23 words
+- [N.J.S.A. 3B:23-11. Interest on general pecuniary devise](3B-23-11.md) · 102 words
+- [N.J.S.A. 3B:23-12. Abatement generally](3B-23-12.md) · 97 words
+- [N.J.S.A. 3B:23-13. General devise charged upon specific property or fund](3B-23-13.md) · 57 words
+- [N.J.S.A. 3B:23-14. Where will expresses order of abatement](3B-23-14.md) · 53 words
+- [N.J.S.A. 3B:23-15. Abatement where subject of specific devise sold](3B-23-15.md) · 31 words
+- [N.J.S.A. 3B:23-16. Distribution by order of court](3B-23-16.md) · 52 words
+- [N.J.S.A. 3B:23-17. Judgment for distribution](3B-23-17.md) · 54 words
+- [N.J.S.A. 3B:23-18. Distribution; when made](3B-23-18.md) · 39 words
+- [N.J.S.A. 3B:23-19. Order for filing claims of unknown distributees](3B-23-19.md) · 213 words
+- [N.J.S.A. 3B:23-21. Unclaimed estate assets](3B-23-21.md) · 119 words
+- [N.J.S.A. 3B:23-22. Deposit in court of money or other property of devisee, heir or beneficiary of trust in certain cases](3B-23-22.md) · 142 words
+- [N.J.S.A. 3B:23-23. Letters of trusteeship required before transfer to trustee](3B-23-23.md) · 58 words
+- [N.J.S.A. 3B:23-24. Refunding bond of devisee or distributee](3B-23-24.md) · 64 words
+- [N.J.S.A. 3B:23-25. Amount of bond; form](3B-23-25.md) · 46 words
+- [N.J.S.A. 3B:23-26. Condition of devisee's bond](3B-23-26.md) · 80 words
+- [N.J.S.A. 3B:23-27. Condition of distributee's bond](3B-23-27.md) · 71 words
+- [N.J.S.A. 3B:23-28. Bonds required of holders of determinable interests; in general](3B-23-28.md) · 72 words
+- [N.J.S.A. 3B:23-29. Bond when remainderman is lineal descendant of holder of determinable estate](3B-23-29.md) · 40 words
+- [N.J.S.A. 3B:23-30. Bond when the personal representative is holder of a determinable estate](3B-23-30.md) · 140 words
+- [N.J.S.A. 3B:23-31. Actions for distributive shares](3B-23-31.md) · 38 words
+- [N.J.S.A. 3B:23-32. Limitations on enforcement of devise](3B-23-32.md) · 38 words
+- [N.J.S.A. 3B:23-33. Action for devise](3B-23-33.md) · 13 words
+- [N.J.S.A. 3B:23-34. Conditions precedent to suit for devise](3B-23-34.md) · 101 words
+- [N.J.S.A. 3B:23-35. Extent of recovery](3B-23-35.md) · 61 words
+- [N.J.S.A. 3B:23-36. Plea of want of assets; procedure](3B-23-36.md) · 83 words
+- [N.J.S.A. 3B:23-37. Apportionment of certain real estate to pay devise](3B-23-37.md) · 74 words
+- [N.J.S.A. 3B:23-38. Effect of apportionment; filing and recording papers](3B-23-38.md) · 107 words
+- [N.J.S.A. 3B:23-39. Deposit with court; effect](3B-23-39.md) · 135 words
+- [N.J.S.A. 3B:23-40. Payment of interest on moneys deposited](3B-23-40.md) · 79 words
+- [N.J.S.A. 3B:23-41. Return of devise pro rata](3B-23-41.md) · 40 words
+- [N.J.S.A. 3B:23-42. Distribution of nonresident decedent's estate](3B-23-42.md) · 126 words
+- [N.J.S.A. 3B:23-43. Right of retainer](3B-23-43.md) · 52 words

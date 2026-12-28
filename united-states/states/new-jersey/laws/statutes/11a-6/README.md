@@ -1,0 +1,46 @@
+# N.J.S.A. 11A:6
+
+New Jersey Statutes, Title 11A. Civil Service, chapter 6. Code id: `us-nj/statutes`. 42 sections, 5,460 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 11A:6-1. Leaves](11A-6-1.md) · 98 words
+- [N.J.S.A. 11A:6-1.1. Establishment of voluntary furlough program](11A-6-1.1.md) · 51 words
+- [N.J.S.A. 11A:6-2. is Vacation leave; full-time State employees](11A-6-2.md) · 307 words
+- [N.J.S.A. 11A:6-3. Vacation leave; full-time political subdivision employees](11A-6-3.md) · 169 words
+- [N.J.S.A. 11A:6-4. Death of employee having vacation credit](11A-6-4.md) · 36 words
+- [N.J.S.A. 11A:6-5. Sick leave](11A-6-5.md) · 53 words
+- [N.J.S.A. 11A:6-5.1. Donated leave for State employees](11A-6-5.1.md) · 1,058 words
+- [N.J.S.A. 11A:6-5.2. Leave of absence for State employee for purpose of donating organ, bone marrow](11A-6-5.2.md) · 122 words
+- [N.J.S.A. 11A:6-6. State administrative leave](11A-6-6.md) · 99 words
+- [N.J.S.A. 11A:6-7. Leaves for part-time employees](11A-6-7.md) · 15 words
+- [N.J.S.A. 11A:6-8. Sick leave injury in State service](11A-6-8.md) · 219 words
+- [N.J.S.A. 11A:6-9. Leaves of absence for police officers and fire fighters](11A-6-9.md) · 38 words
+- [N.J.S.A. 11A:6-10. Leaves of absence for convention attendance](11A-6-10.md) · 223 words
+- [N.J.S.A. 11A:6-11. Leave for athletic competition](11A-6-11.md) · 121 words
+- [N.J.S.A. 11A:6-11.1. Certain State employees permitted leave of absence to participate in certain disaster relief services](11A-6-11.1.md) · 174 words
+- [N.J.S.A. 11A:6-12. Leaves of absence for elected and appointed union officials](11A-6-12.md) · 132 words
+- [N.J.S.A. 11A:6-13. Appointment by governor; leave of absence without pay](11A-6-13.md) · 96 words
+- [N.J.S.A. 11A:6-14. Elective office; leave of absence without pay; appointments to position; reemployment list](11A-6-14.md) · 257 words
+- [N.J.S.A. 11A:6-15. Eligibility for promotions during leave of absence](11A-6-15.md) · 21 words
+- [N.J.S.A. 11A:6-16. Supplemental compensation upon retirement in state employment](11A-6-16.md) · 74 words
+- [N.J.S.A. 11A:6-17. Supplemental compensation; employees of Rutgers, The State University, New Jersey Institute of Technology, Rowan University, Montclair State University, and Kean University](11A-6-17.md) · 118 words
+- [N.J.S.A. 11A:6-18. Supplemental compensation; deferred retirement](11A-6-18.md) · 24 words
+- [N.J.S.A. 11A:6-19. Supplemental compensation; computation; limitation](11A-6-19.md) · 78 words
+- [N.J.S.A. 11A:6-19.1. Payment of accumulated sick leave by political subdivision under civil service](11A-6-19.1.md) · 460 words
+- [N.J.S.A. 11A:6-19.2. Cap on compensation for unused sick leave under Title 11A](11A-6-19.2.md) · 146 words
+- [N.J.S.A. 11A:6-20. Supplemental compensation; certification of accumulated sick leave](11A-6-20.md) · 52 words
+- [N.J.S.A. 11A:6-21. Supplemental compensation; break in service](11A-6-21.md) · 67 words
+- [N.J.S.A. 11A:6-22. Supplemental compensation; inapplicability to other pension retirement benefits](11A-6-22.md) · 34 words
+- [N.J.S.A. 11A:6-23. Supplemental compensation; rules](11A-6-23.md) · 30 words
+- [N.J.S.A. 11A:6-24. Hours of work, overtime and holiday pay](11A-6-24.md) · 117 words
+- [N.J.S.A. 11A:6-24.1. Paid holidays granted to State government employees](11A-6-24.1.md) · 214 words
+- [N.J.S.A. 11A:6-24.2. Furlough days taken on paid holiday](11A-6-24.2.md) · 120 words
+- [N.J.S.A. 11A:6-24.3. Inapplicability of chapter 8 of Title 11A](11A-6-24.3.md) · 109 words
+- [N.J.S.A. 11A:6-25. State training programs](11A-6-25.md) · 64 words
+- [N.J.S.A. 11A:6-25.1. Programs to improve efficiency, effectiveness of public service](11A-6-25.1.md) · 46 words
+- [N.J.S.A. 11A:6-26. Employee career development](11A-6-26.md) · 63 words
+- [N.J.S.A. 11A:6-27. Political subdivisions](11A-6-27.md) · 51 words
+- [N.J.S.A. 11A:6-28. Employee performance evaluations](11A-6-28.md) · 71 words
+- [N.J.S.A. 11A:6-29. Awards committee](11A-6-29.md) · 103 words
+- [N.J.S.A. 11A:6-30. Awards](11A-6-30.md) · 44 words
+- [N.J.S.A. 11A:6-31. Powers and duties of the committee](11A-6-31.md) · 70 words
+- [N.J.S.A. 11A:6-32. Payment of awards](11A-6-32.md) · 16 words

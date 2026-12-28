@@ -1,0 +1,56 @@
+# N.J.S.A. 12A:8
+
+New Jersey Statutes, Title 12A. Commercial Transactions, chapter 8. Code id: `us-nj/statutes`. 52 sections, 11,314 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 12A:8-101. Short Title](12A-8-101.md) · 10 words
+- [N.J.S.A. 12A:8-102. Definitions](12A-8-102.md) · 930 words
+- [N.J.S.A. 12A:8-103. Rule for determining whether certain obligations and interests are securities or financial assets](12A-8-103.md) · 286 words
+- [N.J.S.A. 12A:8-104. Acquisition of Security or Financial Asset or Interest Therein](12A-8-104.md) · 190 words
+- [N.J.S.A. 12A:8-105. Notice of Adverse Claim](12A-8-105.md) · 369 words
+- [N.J.S.A. 12A:8-106. Control](12A-8-106.md) · 407 words
+- [N.J.S.A. 12A:8-107. Whether Indorsement, Instruction, or Entitlement Order is Effective](12A-8-107.md) · 402 words
+- [N.J.S.A. 12A:8-108. Warranties in Direct Holding](12A-8-108.md) · 708 words
+- [N.J.S.A. 12A:8-109. Warranties in Indirect Holding](12A-8-109.md) · 161 words
+- [N.J.S.A. 12A:8-110. Applicability; choice of law](12A-8-110.md) · 573 words
+- [N.J.S.A. 12A:8-111. Clearing Corporation Rules](12A-8-111.md) · 43 words
+- [N.J.S.A. 12A:8-112. Creditor's Legal Process](12A-8-112.md) · 279 words
+- [N.J.S.A. 12A:8-113. Statute of Frauds Inapplicable](12A-8-113.md) · 53 words
+- [N.J.S.A. 12A:8-114. Evidentiary Rules Concerning Certificated Securities](12A-8-114.md) · 147 words
+- [N.J.S.A. 12A:8-115. Securities Intermediary and Others Not Liable to Adverse Claimant](12A-8-115.md) · 145 words
+- [N.J.S.A. 12A:8-116. Securities Intermediary as Purchaser for Value](12A-8-116.md) · 76 words
+- [N.J.S.A. 12A:8-201. Issuer](12A-8-201.md) · 190 words
+- [N.J.S.A. 12A:8-202. Issuer's Responsibility and Defenses; Notice of Defect or Defense](12A-8-202.md) · 487 words
+- [N.J.S.A. 12A:8-203. Staleness as Notice of Defect or Defense](12A-8-203.md) · 166 words
+- [N.J.S.A. 12A:8-204. Effect of Issuer's Restriction on Transfer](12A-8-204.md) · 57 words
+- [N.J.S.A. 12A:8-205. Effect of Unauthorized Signature on Security Certificate](12A-8-205.md) · 115 words
+- [N.J.S.A. 12A:8-206. Completion or Alteration of Security Certificate](12A-8-206.md) · 87 words
+- [N.J.S.A. 12A:8-207. Rights and Duties of Issuer with Respect to Registered Owners](12A-8-207.md) · 79 words
+- [N.J.S.A. 12A:8-208. Effect of Signature of Authenticating Trustee, Registrar, or Transfer Agent](12A-8-208.md) · 125 words
+- [N.J.S.A. 12A:8-209. Issuer's Lien](12A-8-209.md) · 33 words
+- [N.J.S.A. 12A:8-210. Overissue](12A-8-210.md) · 171 words
+- [N.J.S.A. 12A:8-301. Delivery](12A-8-301.md) · 188 words
+- [N.J.S.A. 12A:8-302. Rights of purchaser](12A-8-302.md) · 86 words
+- [N.J.S.A. 12A:8-303. Protected Purchaser](12A-8-303.md) · 68 words
+- [N.J.S.A. 12A:8-304. Indorsement](12A-8-304.md) · 237 words
+- [N.J.S.A. 12A:8-305. Instruction](12A-8-305.md) · 70 words
+- [N.J.S.A. 12A:8-306. Effect of Guaranteeing Signature, Indorsement, or Instruction](12A-8-306.md) · 460 words
+- [N.J.S.A. 12A:8-307. Purchaser's Right to Requisites for Registration of Transfer](12A-8-307.md) · 77 words
+- [N.J.S.A. 12A:8-401. Duty of Issuer to Register Transfer](12A-8-401.md) · 250 words
+- [N.J.S.A. 12A:8-402. Assurance that Indorsement or Instruction is Effective](12A-8-402.md) · 318 words
+- [N.J.S.A. 12A:8-403. Demand That Issuer Not Register Transfer](12A-8-403.md) · 446 words
+- [N.J.S.A. 12A:8-404. Wrongful Registration](12A-8-404.md) · 261 words
+- [N.J.S.A. 12A:8-405. Replacement of Lost, Destroyed, or Wrongfully Taken Security](12A-8-405.md) · 151 words
+- [N.J.S.A. 12A:8-406. Obligation to Notify Issuer of Lost, Destroyed, or Wrongfully Taken Security Certificate](12A-8-406.md) · 72 words
+- [N.J.S.A. 12A:8-407. Authenticating Trustee, Transfer Agent, and Registrar](12A-8-407.md) · 73 words
+- [N.J.S.A. 12A:8-501. Securities Account; Acquisition of Security Entitlement from Securities Intermediary](12A-8-501.md) · 252 words
+- [N.J.S.A. 12A:8-502. Assertion of Adverse Claim Against Entitlement Holder](12A-8-502.md) · 46 words
+- [N.J.S.A. 12A:8-503. Property Interest of Entitlement Holder in Financial Asset held by Securities Intermediary](12A-8-503.md) · 410 words
+- [N.J.S.A. 12A:8-504. Duty of Securities Intermediary to Maintain Financial Asset](12A-8-504.md) · 182 words
+- [N.J.S.A. 12A:8-505. Duty of Securities Intermediary with Respect to Payments and Distributions](12A-8-505.md) · 110 words
+- [N.J.S.A. 12A:8-506. Duty of Securities Intermediary to Exercise Rights as Directed by Entitlement Holder](12A-8-506.md) · 90 words
+- [N.J.S.A. 12A:8-507. Duty of Securities Intermediary to Comply with Entitlement Order](12A-8-507.md) · 178 words
+- [N.J.S.A. 12A:8-508. Duty of Securities Intermediary to Change Entitlement Holder's Position to Other Form of Security Holding](12A-8-508.md) · 101 words
+- [N.J.S.A. 12A:8-509. Specification of Duties of Securities Intermediary by Other Statute or Regulation; Manner of Performance of Duties of Securities Intermediary and Exercise of Rights of Entitlement Holder](12A-8-509.md) · 202 words
+- [N.J.S.A. 12A:8-510. Rights of purchaser of security entitlement from entitlement holder](12A-8-510.md) · 324 words
+- [N.J.S.A. 12A:8-511. Priority among Security Interests and Entitlement Holders](12A-8-511.md) · 193 words
+- [N.J.S.A. 12A:8-601. Savings Clause](12A-8-601.md) · 180 words

@@ -1,0 +1,79 @@
+---
+code: us-ms/statutes/27
+place: us-ms
+title: "Title 27. Taxation and Finance"
+chapter: "Chapter 49.. Ad Valorem Taxes—Insolvencies"
+sections: 5
+words: 624
+as_of: "Release 78, July 2020"
+source: "https://www.sos.ms.gov/"
+---
+
+# Chapter 49.. Ad Valorem Taxes—Insolvencies
+
+[United States](../../../../../README.md) › [Mississippi](../../../README.md) › [Mississippi Code of 1972](../README.md) › [Title 27. Taxation and Finance](README.md) › **Chapter 49.. Ad Valorem Taxes—Insolvencies**
+
+5 sections, word for word from the Mississippi Legislature, by way of Public.Resource.Org and UniCourt. Release 78, July 2020.
+
+- [Miss. Code § 27-49-1. Report by tax collector of insolvent and delinquent taxpayers; lists of delinquent taxpayers.](#27-49-1)
+- [Miss. Code § 27-49-3. Preparation of insolvent list by board of supervisors.](#27-49-3)
+- [Miss. Code § 27-49-5. Allowance of credits.](#27-49-5)
+- [Miss. Code § 27-49-7. Examination of report by board of supervisors.](#27-49-7)
+- [Miss. Code § 27-49-9. Collection of taxes.](#27-49-9)
+
+<!-- section us-ms/statutes/27/27-49-1 -->
+<a name="27-49-1"></a>
+
+## Miss. Code § 27-49-1. Report by tax collector of insolvent and delinquent taxpayers; lists of delinquent taxpayers.
+
+<sub>[us-ms/statutes/27/27-49-1](#27-49-1)</sub>
+
+The tax collector shall present to the board of supervisors, at its meeting on the first Monday of October in each year, a report of all insolvent and delinquent taxpayers in his county, with the amount due from each. Such report shall be verified by the affidavit of the collector, that he has made, in person or by deputy, a legal demand for taxes of all delinquent taxpayers found in his county by going to their place of abode or business and searching for something to seize and sell for taxes; that the taxpayers mentioned in the report have failed to pay their taxes; that such taxpayers have no effects known to him which can be seized and sold for such taxes; that he has made diligent inquiry after such of said delinquents as have not been found and cannot find them in his county; and that they have no effects known to him which can be seized and sold to pay their taxes. The tax collector shall also include in his report any checks, drafts or orders for the payment of money which he has received in payment of ad valorem taxes and which have been returned to him because of insufficient funds in the account on which such checks, drafts or orders were drawn. Such checks, drafts or orders shall be accompanied by the affidavit of the collector that he has exhausted all legal means of collecting such instruments, including the filing of a civil suit.
+
+Separate lists of delinquents shall be made for each election district and for each city, town and village.
+
+*History:* Codes, 1942, § 9983; Laws, 1934, ch. 188; Laws, 1988, ch. 376, eff from and after July 1, 1988.
+
+<!-- section us-ms/statutes/27/27-49-3 -->
+<a name="27-49-3"></a>
+
+## Miss. Code § 27-49-3. Preparation of insolvent list by board of supervisors.
+
+<sub>[us-ms/statutes/27/27-49-3](#27-49-3)</sub>
+
+If the board of supervisors fails to meet on the first Monday in October, its duties with regard to the insolvent list shall be performed at its next meeting thereafter.
+
+*History:* Codes, 1942, § 9984; Laws, 1934, ch. 188.
+
+<!-- section us-ms/statutes/27/27-49-5 -->
+<a name="27-49-5"></a>
+
+## Miss. Code § 27-49-5. Allowance of credits.
+
+<sub>[us-ms/statutes/27/27-49-5](#27-49-5)</sub>
+
+The board shall proceed to examine the report and shall allow the collector a credit for such of the taxes so reported insolvent or delinquent, as it may be satisfied remain uncollected without the default of the collector, and no more. A list of the allowances shall be made out and certified by the clerk and transmitted to the auditor of public accounts, on or before the first day of September following, and shall be credited to the collector in his settlement with the auditor and chancery clerk.
+
+*History:* Codes, Hutchinson’s 1848, ch. 8, art. 17 (38); 1857, ch. 3, art. 56; 1871, § 1721; 1880, § 541; 1892, § 3833; 1906, § 4351; Hemingway’s 1917, § 6985; 1930, § 3280; 1942, § 9985.
+
+<!-- section us-ms/statutes/27/27-49-7 -->
+<a name="27-49-7"></a>
+
+## Miss. Code § 27-49-7. Examination of report by board of supervisors.
+
+<sub>[us-ms/statutes/27/27-49-7](#27-49-7)</sub>
+
+The board of supervisors shall not allow to the collector a credit for the insolvent list he reports, merely because he presents it duly sworn to, but the board shall examine carefully each election district and city, town, or village list as reported, and shall scrutinize each name and amount reported insolvent, and shall use any knowledge had by any member of the board, and avail of any information by witnesses to test the accuracy of the report. The board shall not allow the collector credit for the taxes of any delinquent who may be ascertained to have anything in possession or in action by a sale of which the collector would be able to make the taxes; and all of the list for which the board shall not allow a credit shall be charged against the collector.
+
+*History:* Codes, 1880, § 542; 1892, § 3834; 1906, § 4352; Hemingway’s 1917, § 6986; 1930, § 3281; 1942, § 9986.
+
+<!-- section us-ms/statutes/27/27-49-9 -->
+<a name="27-49-9"></a>
+
+## Miss. Code § 27-49-9. Collection of taxes.
+
+<sub>[us-ms/statutes/27/27-49-9](#27-49-9)</sub>
+
+Notwithstanding the allowance of insolvencies, the tax collector shall, if possible, collect the taxes of all insolvent and delinquent taxpayers. He shall retain a copy of the list reported by him, and whenever he can find any property, real or personal, belonging to the defendant, he shall distrain and sell the same, on five (5) days’ notice, to the highest bidder, for cash, and shall pay over the same as other taxes collected. The auditor, on settlement with a tax collector, shall require of him to report, on oath, whether he has collected taxes from any, and which, of the delinquent taxpayers.
+
+*History:* Codes, Hutchinson’s 1848, ch. 8, art. 17 (44); 1857, ch. 3, art. 58; 1871, § 1723; 1880, § 544; 1892, § 3836; 1906, § 4354; Hemingway’s 1917, § 6988; 1930, § 3283; 1942, § 9987.

@@ -1,0 +1,98 @@
+# N.J.S.A. 26:2D
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 2D. Code id: `us-nj/statutes`. 94 sections, 13,446 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:2D-1. Short title](26-2D-1.md) · 14 words
+- [N.J.S.A. 26:2D-2. Definitions](26-2D-2.md) · 115 words
+- [N.J.S.A. 26:2D-3. Commission on Radiation Protection](26-2D-3.md) · 86 words
+- [N.J.S.A. 26:2D-4. Commissioners' terms](26-2D-4.md) · 142 words
+- [N.J.S.A. 26:2D-5. Compensation of commissioners](26-2D-5.md) · 22 words
+- [N.J.S.A. 26:2D-6. Organization, officers](26-2D-6.md) · 57 words
+- [N.J.S.A. 26:2D-7. Promulgation of codes, rules or regulations](26-2D-7.md) · 44 words
+- [N.J.S.A. 26:2D-8. Review of policies and program of department of health](26-2D-8.md) · 48 words
+- [N.J.S.A. 26:2D-9. Duties of department](26-2D-9.md) · 502 words
+- [N.J.S.A. 26:2D-9.1. Agreements with federal government; assumption of regulatory authority by state](26-2D-9.1.md) · 115 words
+- [N.J.S.A. 26:2D-9.2. Agreements with federal government or other states or agencies; performance of functions on co-operative basis](26-2D-9.2.md) · 81 words
+- [N.J.S.A. 26:2D-10. Prevention of exposure to unnecessary radiation](26-2D-10.md) · 34 words
+- [N.J.S.A. 26:2D-11.1. Embargo of articles with radiation hazards; tagging; prohibition of use, sale or disposal, or impoundment; disposal or return; conditions](26-2D-11.1.md) · 292 words
+- [N.J.S.A. 26:2D-11.2. Embargo; hearing; stay; conditions](26-2D-11.2.md) · 67 words
+- [N.J.S.A. 26:2D-12. Emergency orders; hearing](26-2D-12.md) · 98 words
+- [N.J.S.A. 26:2D-13. Actions to prevent violations; injunctions; penalties](26-2D-13.md) · 224 words
+- [N.J.S.A. 26:2D-14. Service of notice](26-2D-14.md) · 32 words
+- [N.J.S.A. 26:2D-15. Existing remedies not impaired](26-2D-15.md) · 30 words
+- [N.J.S.A. 26:2D-16. Review](26-2D-16.md) · 31 words
+- [N.J.S.A. 26:2D-17. Approval of local regulations](26-2D-17.md) · 70 words
+- [N.J.S.A. 26:2D-18. Radioactive materials; transportation or storage or detention pending transit; certificate of handling](26-2D-18.md) · 143 words
+- [N.J.S.A. 26:2D-19. Submission of information and issuance of certificate](26-2D-19.md) · 167 words
+- [N.J.S.A. 26:2D-20. Discharge or threat of discharge of radioactivity; prevention or abatement; recovery of costs](26-2D-20.md) · 68 words
+- [N.J.S.A. 26:2D-21. Rules and regulations](26-2D-21.md) · 59 words
+- [N.J.S.A. 26:2D-22. Violations; penalties; crime of fourth degree; enforcement](26-2D-22.md) · 60 words
+- [N.J.S.A. 26:2D-23. Obstruction, hindrance, delay or interference of personnel of department in performance of duties](26-2D-23.md) · 68 words
+- [N.J.S.A. 26:2D-23.1. Radioactive materials prohibited from transportation or storage in transit](26-2D-23.1.md) · 159 words
+- [N.J.S.A. 26:2D-23.2. Designation or definition of additional categories or subcategories](26-2D-23.2.md) · 94 words
+- [N.J.S.A. 26:2D-23.3. Certificates of handling](26-2D-23.3.md) · 265 words
+- [N.J.S.A. 26:2D-23.4. Violations; penalties](26-2D-23.4.md) · 51 words
+- [N.J.S.A. 26:2D-24. Legislative findings and declarations](26-2D-24.md) · 96 words
+- [N.J.S.A. 26:2D-25. Short title](26-2D-25.md) · 14 words
+- [N.J.S.A. 26:2D-26. Definitions](26-2D-26.md) · 430 words
+- [N.J.S.A. 26:2D-27. X-ray technologist licenses](26-2D-27.md) · 896 words
+- [N.J.S.A. 26:2D-27.1. Additional license required to operate hybrid fusion imaging technology; terms defined](26-2D-27.1.md) · 203 words
+- [N.J.S.A. 26:2D-27.2. Rules, regulations](26-2D-27.2.md) · 56 words
+- [N.J.S.A. 26:2D-28. Radiologic Technology Board of Examiners](26-2D-28.md) · 449 words
+- [N.J.S.A. 26:2D-29. Qualifications](26-2D-29.md) · 427 words
+- [N.J.S.A. 26:2D-30. Training programs](26-2D-30.md) · 199 words
+- [N.J.S.A. 26:2D-31. License examination; in lieu certificate, registration or license](26-2D-31.md) · 238 words
+- [N.J.S.A. 26:2D-32. Issuance of licenses](26-2D-32.md) · 345 words
+- [N.J.S.A. 26:2D-33. Licenses; renewal; duration; fee; radiologic technologist; renewal within 5 years; existing certificates; CXT certification; limited certificate](26-2D-33.md) · 293 words
+- [N.J.S.A. 26:2D-34. Suspension, revocation, censure, or other discipline](26-2D-34.md) · 734 words
+- [N.J.S.A. 26:2D-35. Employment of unlicensed radiologic technologist, assistant](26-2D-35.md) · 64 words
+- [N.J.S.A. 26:2D-36. Violations; sanctions](26-2D-36.md) · 47 words
+- [N.J.S.A. 26:2D-37. Short title](26-2D-37.md) · 15 words
+- [N.J.S.A. 26:2D-38. Legislative findings and determinations](26-2D-38.md) · 116 words
+- [N.J.S.A. 26:2D-39. Definitions](26-2D-39.md) · 233 words
+- [N.J.S.A. 26:2D-40. State radiation emergency response plan; preparation and adoption; revision and update](26-2D-40.md) · 405 words
+- [N.J.S.A. 26:2D-41. Municipality with nuclear facilities or designation as affected municipality; local radiation emergency response plan](26-2D-41.md) · 124 words
+- [N.J.S.A. 26:2D-42. County emergency response plans](26-2D-42.md) · 81 words
+- [N.J.S.A. 26:2D-43. Powers and duties of department](26-2D-43.md) · 240 words
+- [N.J.S.A. 26:2D-44. Powers and duties of division](26-2D-44.md) · 114 words
+- [N.J.S.A. 26:2D-45. Duties of department of health](26-2D-45.md) · 292 words
+- [N.J.S.A. 26:2D-46. Duties of department of transportation](26-2D-46.md) · 167 words
+- [N.J.S.A. 26:2D-47. Duties of department of energy](26-2D-47.md) · 139 words
+- [N.J.S.A. 26:2D-48. Assessment against operator of nuclear electric generating facility; levy and payment](26-2D-48.md) · 451 words
+- [N.J.S.A. 26:2D-48.1. Additional assessment for provision of supplemental security](26-2D-48.1.md) · 180 words
+- [N.J.S.A. 26:2D-48.2. Operator not liable for assessment under certain circumstances](26-2D-48.2.md) · 82 words
+- [N.J.S.A. 26:2D-49. Objections; hearing](26-2D-49.md) · 65 words
+- [N.J.S.A. 26:2D-50. Determination by state treasurer; amended, invalid or valid statement](26-2D-50.md) · 134 words
+- [N.J.S.A. 26:2D-51. Prohibition of action to restrain or delay payment; refund after payment](26-2D-51.md) · 114 words
+- [N.J.S.A. 26:2D-52. Failure to pay or file objections](26-2D-52.md) · 102 words
+- [N.J.S.A. 26:2D-53. Rules and regulations](26-2D-53.md) · 47 words
+- [N.J.S.A. 26:2D-54. Inspection of buildings and places](26-2D-54.md) · 41 words
+- [N.J.S.A. 26:2D-55. Continuance and expiration of existing state radiation emergency plan](26-2D-55.md) · 49 words
+- [N.J.S.A. 26:2D-56. Severability](26-2D-56.md) · 77 words
+- [N.J.S.A. 26:2D-57. Violations; penalty; injunction](26-2D-57.md) · 127 words
+- [N.J.S.A. 26:2D-58. Advice of Governor's advisory council for emergency services](26-2D-58.md) · 30 words
+- [N.J.S.A. 26:2D-59. Radon gas, progeny study](26-2D-59.md) · 165 words
+- [N.J.S.A. 26:2D-60. Voluntary registry](26-2D-60.md) · 57 words
+- [N.J.S.A. 26:2D-61. Monitoring](26-2D-61.md) · 42 words
+- [N.J.S.A. 26:2D-62. Public information and education program](26-2D-62.md) · 203 words
+- [N.J.S.A. 26:2D-70. Radon tester certification](26-2D-70.md) · 36 words
+- [N.J.S.A. 26:2D-71. Radon mitigator certification](26-2D-71.md) · 37 words
+- [N.J.S.A. 26:2D-72. Mandatory programs](26-2D-72.md) · 93 words
+- [N.J.S.A. 26:2D-73. Confidentiality](26-2D-73.md) · 181 words
+- [N.J.S.A. 26:2D-74. Disclosure to Department of Environmental Protection](26-2D-74.md) · 84 words
+- [N.J.S.A. 26:2D-75. Fee schedule](26-2D-75.md) · 25 words
+- [N.J.S.A. 26:2D-76. Rules, regulations](26-2D-76.md) · 28 words
+- [N.J.S.A. 26:2D-77. 3rd degree crimes](26-2D-77.md) · 32 words
+- [N.J.S.A. 26:2D-78. Not public records](26-2D-78.md) · 113 words
+- [N.J.S.A. 26:2D-79. Specialized scientific personnel](26-2D-79.md) · 42 words
+- [N.J.S.A. 26:2D-80. New-house testing](26-2D-80.md) · 76 words
+- [N.J.S.A. 26:2D-81. Findings, declarations](26-2D-81.md) · 155 words
+- [N.J.S.A. 26:2D-82. "Tanning facility" defined](26-2D-82.md) · 58 words
+- [N.J.S.A. 26:2D-82.1. Restrictions on use of tanning facilities by minors](26-2D-82.1.md) · 167 words
+- [N.J.S.A. 26:2D-83. Minimum safety standards for tanning facilities established](26-2D-83.md) · 203 words
+- [N.J.S.A. 26:2D-84. Compliance with safety standards; certification, periodic inspections](26-2D-84.md) · 48 words
+- [N.J.S.A. 26:2D-85. "Non-Ionizing Radiation Fund."](26-2D-85.md) · 58 words
+- [N.J.S.A. 26:2D-86. Tanning facility; annual registration, fee](26-2D-86.md) · 69 words
+- [N.J.S.A. 26:2D-87. Violations, penalties](26-2D-87.md) · 224 words
+- [N.J.S.A. 26:2D-88. Rules, regulations](26-2D-88.md) · 39 words
+- [N.J.S.A. 26:2D-89. Report to Governor, Legislature](26-2D-89.md) · 57 words

@@ -1,0 +1,42 @@
+# N.J.S.A. 13:1F
+
+New Jersey Statutes, Title 13. Conservation And Development--Parks And Reservations, chapter 1F. Code id: `us-nj/statutes`. 38 sections, 9,406 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 13:1F-1. Short title](13-1F-1.md) · 16 words
+- [N.J.S.A. 13:1F-1a. Inapplicability of pesticide control act to certain insect inspections](13-1F-1a.md) · 69 words
+- [N.J.S.A. 13:1F-2. Legislative findings](13-1F-2.md) · 144 words
+- [N.J.S.A. 13:1F-3. Definitions](13-1F-3.md) · 159 words
+- [N.J.S.A. 13:1F-4. Powers of commissioner relative to use of pesticides under certain circumstances](13-1F-4.md) · 182 words
+- [N.J.S.A. 13:1F-4.1. Rules, regulations relative to application of pesticide products near beehives and beeyards; registration](13-1F-4.1.md) · 155 words
+- [N.J.S.A. 13:1F-4.2. Definitions](13-1F-4.2.md) · 271 words
+- [N.J.S.A. 13:1F-4.3. Rules and regulations, neonicotinoid pesticides](13-1F-4.3.md) · 350 words
+- [N.J.S.A. 13:1F-4.4. Restrictions on neonicotinoid pesticide use](13-1F-4.4.md) · 418 words
+- [N.J.S.A. 13:1F-5. Adoption, amendment or repeal of rule or regulation; notice to interested party of determination](13-1F-5.md) · 127 words
+- [N.J.S.A. 13:1F-6. Pesticide control council; creation; members; term of office; compensation](13-1F-6.md) · 253 words
+- [N.J.S.A. 13:1F-7. Powers and duties](13-1F-7.md) · 260 words
+- [N.J.S.A. 13:1F-8. Advice to commissioner on proposed regulations](13-1F-8.md) · 29 words
+- [N.J.S.A. 13:1F-9. Additional powers](13-1F-9.md) · 477 words
+- [N.J.S.A. 13:1F-10. Violations, enforcement, remedies](13-1F-10.md) · 1,472 words
+- [N.J.S.A. 13:1F-11. Detained or embargoed pesticide; illegal sale, label, use or application; tag; permission to use](13-1F-11.md) · 110 words
+- [N.J.S.A. 13:1F-12. Powers, duties and functions of department under other laws; effect of act](13-1F-12.md) · 47 words
+- [N.J.S.A. 13:1F-13. Ordinances, rules or regulations of municipality, county or board of health; effect of act](13-1F-13.md) · 89 words
+- [N.J.S.A. 13:1F-14. Construction of act; severability](13-1F-14.md) · 75 words
+- [N.J.S.A. 13:1F-15. Pesticide held, used, distributed, sold or offered for sale or delivered for transportation or transported in intrastate commerce; annual registration; renewal; denial, refusal to register or cancellation; grounds](13-1F-15.md) · 423 words
+- [N.J.S.A. 13:1F-16. Violations; securement or impoundment; hearing; disposition](13-1F-16.md) · 284 words
+- [N.J.S.A. 13:1F-17. Registration fee exemption](13-1F-17.md) · 59 words
+- [N.J.S.A. 13:1F-18. Definition](13-1F-18.md) · 191 words
+- [N.J.S.A. 13:1F-19. Short title](13-1F-19.md) · 17 words
+- [N.J.S.A. 13:1F-20. Findings, declarations relative to the "School Integrated Pest Management Act."](13-1F-20.md) · 433 words
+- [N.J.S.A. 13:1F-21. Definitions relative to the "School Integrated Pest Management Act"](13-1F-21.md) · 554 words
+- [N.J.S.A. 13:1F-22. Development of model school integrated pest management policy](13-1F-22.md) · 170 words
+- [N.J.S.A. 13:1F-23. Designation of integrated pest management coordinator](13-1F-23.md) · 145 words
+- [N.J.S.A. 13:1F-24. Maintenance of records of pesticide application; notices of policy](13-1F-24.md) · 486 words
+- [N.J.S.A. 13:1F-25. Permitted use of certain pesticides; notice](13-1F-25.md) · 430 words
+- [N.J.S.A. 13:1F-26. Posting of sign prior to use of certain pesticides](13-1F-26.md) · 242 words
+- [N.J.S.A. 13:1F-27. Applicability of notice and posting requirements](13-1F-27.md) · 94 words
+- [N.J.S.A. 13:1F-28. Emergency use of certain pesticides](13-1F-28.md) · 385 words
+- [N.J.S.A. 13:1F-29. Prohibited use of certain pesticides](13-1F-29.md) · 253 words
+- [N.J.S.A. 13:1F-30. Immunity from liability of commercial pesticide applicator](13-1F-30.md) · 89 words
+- [N.J.S.A. 13:1F-31. Development, availability of form for certifying compliance](13-1F-31.md) · 138 words
+- [N.J.S.A. 13:1F-32. Issuance of administrative order; notice of violation](13-1F-32.md) · 277 words
+- [N.J.S.A. 13:1F-33. Rules, regulations](13-1F-33.md) · 33 words

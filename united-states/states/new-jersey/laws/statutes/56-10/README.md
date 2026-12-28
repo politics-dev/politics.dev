@@ -1,0 +1,55 @@
+# N.J.S.A. 56:10
+
+New Jersey Statutes, Title 56. Trade Names, Trade-Marks And Unfair Trade Practices, chapter 10. Code id: `us-nj/statutes`. 51 sections, 16,919 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 56:10-1. Short title](56-10-1.md) · 14 words
+- [N.J.S.A. 56:10-2. Legislative findings](56-10-2.md) · 140 words
+- [N.J.S.A. 56:10-3. Definitions](56-10-3.md) · 301 words
+- [N.J.S.A. 56:10-4. Application of act](56-10-4.md) · 128 words
+- [N.J.S.A. 56:10-5. Termination of franchise; notice; grounds](56-10-5.md) · 228 words
+- [N.J.S.A. 56:10-6. Transfer of franchise; notice; approval; agreement of compliance](56-10-6.md) · 160 words
+- [N.J.S.A. 56:10-6.1. Violations of the "Franchise Practices Act."](56-10-6.1.md) · 810 words
+- [N.J.S.A. 56:10-6.2. Inapplicability of act to certain distributors](56-10-6.2.md) · 92 words
+- [N.J.S.A. 56:10-6.3. Inapplicability of act relative to family members](56-10-6.3.md) · 77 words
+- [N.J.S.A. 56:10-6.4. Severability](56-10-6.4.md) · 68 words
+- [N.J.S.A. 56:10-7. Prohibited practices](56-10-7.md) · 287 words
+- [N.J.S.A. 56:10-7.1. Prohibition of purchase of alternate motor fuel by franchisee; violation](56-10-7.1.md) · 234 words
+- [N.J.S.A. 56:10-7.2. Findings, declarations](56-10-7.2.md) · 619 words
+- [N.J.S.A. 56:10-7.3. Prohibited conditions, terms of franchise](56-10-7.3.md) · 381 words
+- [N.J.S.A. 56:10-7.4. Additional practices prohibited](56-10-7.4.md) · 2,174 words
+- [N.J.S.A. 56:10-8. Application of act to prior grants of franchises](56-10-8.md) · 42 words
+- [N.J.S.A. 56:10-9. Action against franchisor; defenses](56-10-9.md) · 43 words
+- [N.J.S.A. 56:10-10. Action against franchisor; damages; injunction; costs](56-10-10.md) · 67 words
+- [N.J.S.A. 56:10-11. Severability](56-10-11.md) · 52 words
+- [N.J.S.A. 56:10-12. Limitation of liability of franchisor, its officers, agents or employees for furnishing information](56-10-12.md) · 81 words
+- [N.J.S.A. 56:10-13. Definitions](56-10-13.md) · 157 words
+- [N.J.S.A. 56:10-13.1. Violations concerning relocations](56-10-13.1.md) · 131 words
+- [N.J.S.A. 56:10-13.2. Repurchase of certain vehicles and equipment on termination, cancellation or nonrenewal](56-10-13.2.md) · 473 words
+- [N.J.S.A. 56:10-13.3. Violations related to termination, cancellation or nonrenewal](56-10-13.3.md) · 520 words
+- [N.J.S.A. 56:10-13.4. Discontinuation of a series or line, effective termination](56-10-13.4.md) · 180 words
+- [N.J.S.A. 56:10-13.5. Interest on overdue payments](56-10-13.5.md) · 45 words
+- [N.J.S.A. 56:10-13.6. Violations by franchisor](56-10-13.6.md) · 89 words
+- [N.J.S.A. 56:10-13.7. Exceptions to violations by franchisor, "acquiring transferee" defined](56-10-13.7.md) · 417 words
+- [N.J.S.A. 56:10-14. Indemnification and holding harmless franchisees by franchisors for claims and damages due third parties](56-10-14.md) · 213 words
+- [N.J.S.A. 56:10-15. Reimbursement for services or parts under warranty or law](56-10-15.md) · 3,489 words
+- [N.J.S.A. 56:10-16. Definitions](56-10-16.md) · 369 words
+- [N.J.S.A. 56:10-17. Motor vehicle franchise committee](56-10-17.md) · 178 words
+- [N.J.S.A. 56:10-18. Conditions for franchise](56-10-18.md) · 51 words
+- [N.J.S.A. 56:10-19. Notice to existing franchisee, protest, appeal](56-10-19.md) · 336 words
+- [N.J.S.A. 56:10-20. Rights of franchisor](56-10-20.md) · 182 words
+- [N.J.S.A. 56:10-21. Hearing on protest](56-10-21.md) · 190 words
+- [N.J.S.A. 56:10-22. Motion for determination that final determination will favor franchisee; prohibition of action by franchisor](56-10-22.md) · 86 words
+- [N.J.S.A. 56:10-23. Factors for consideration if proposed franchise will harm public interest](56-10-23.md) · 700 words
+- [N.J.S.A. 56:10-24. Parties responsible for own costs](56-10-24.md) · 81 words
+- [N.J.S.A. 56:10-25. Rules and regulations](56-10-25.md) · 18 words
+- [N.J.S.A. 56:10-26. Definitions](56-10-26.md) · 386 words
+- [N.J.S.A. 56:10-27. Sales through franchises only](56-10-27.md) · 501 words
+- [N.J.S.A. 56:10-27.1. Sale of zero emission vehicle](56-10-27.1.md) · 140 words
+- [N.J.S.A. 56:10-28. Prohibition of ownership by franchisor](56-10-28.md) · 227 words
+- [N.J.S.A. 56:10-29. Action by franchisee](56-10-29.md) · 74 words
+- [N.J.S.A. 56:10-30. Actions, alternate dispute resolution proceedings relative to franchise termination](56-10-30.md) · 387 words
+- [N.J.S.A. 56:10-31. Request for additional information by franchisor](56-10-31.md) · 162 words
+- [N.J.S.A. 56:10-32. Short title](56-10-32.md) · 31 words
+- [N.J.S.A. 56:10-33. Definitions](56-10-33.md) · 406 words
+- [N.J.S.A. 56:10-34. Standing, motor vehicle franchisees, corporation, association](56-10-34.md) · 148 words
+- [N.J.S.A. 56:10-35. Recall service, repair, insufficient part or parts necessary, compensation](56-10-35.md) · 554 words

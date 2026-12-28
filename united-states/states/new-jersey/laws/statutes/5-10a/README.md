@@ -1,0 +1,89 @@
+# N.J.S.A. 5:10A
+
+New Jersey Statutes, Title 5. Amusements, Public Exhibitions And Meetings, chapter 10A. Code id: `us-nj/statutes`. 85 sections, 22,080 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 5:10A-1. Short title](5-10A-1.md) · 25 words
+- [N.J.S.A. 5:10A-2. Findings, declarations relative to the "Hackensack Meadowlands Agency Consolidation Act."](5-10A-2.md) · 696 words
+- [N.J.S.A. 5:10A-3. Definitions relative to the "Hackensack Meadowlands Agency Consolidation Act."](5-10A-3.md) · 1,684 words
+- [N.J.S.A. 5:10A-4. References mean and refer to the New Jersey Sports and Exposition Authority](5-10A-4.md) · 72 words
+- [N.J.S.A. 5:10A-5. Districts delineated](5-10A-5.md) · 1,167 words
+- [N.J.S.A. 5:10A-6. New Jersey Meadowlands Commission dissolved](5-10A-6.md) · 162 words
+- [N.J.S.A. 5:10A-7. Additional powers of commission](5-10A-7.md) · 846 words
+- [N.J.S.A. 5:10A-8. Notification to municipalities of plans of the commission](5-10A-8.md) · 140 words
+- [N.J.S.A. 5:10A-9. Submission to the committee prior to final action](5-10A-9.md) · 221 words
+- [N.J.S.A. 5:10A-10. Master plan](5-10A-10.md) · 804 words
+- [N.J.S.A. 5:10A-11. Municipality; authority to approve, reject applications](5-10A-11.md) · 416 words
+- [N.J.S.A. 5:10A-12. Municipalities not adopting commission's master plan](5-10A-12.md) · 227 words
+- [N.J.S.A. 5:10A-13. Submission of applications for subdivision, site plan, or building permit](5-10A-13.md) · 258 words
+- [N.J.S.A. 5:10A-14. Notification by commission to certain municipalities](5-10A-14.md) · 120 words
+- [N.J.S.A. 5:10A-15. Certification of approval of commission required](5-10A-15.md) · 102 words
+- [N.J.S.A. 5:10A-16. Written notice of hearing to commission](5-10A-16.md) · 358 words
+- [N.J.S.A. 5:10A-17. Establishment of waiver of strict compliance to alleviate hardship](5-10A-17.md) · 59 words
+- [N.J.S.A. 5:10A-18. Approval required prior to construction, alteration of building or structure; violations, fines, civil action](5-10A-18.md) · 346 words
+- [N.J.S.A. 5:10A-19. Safeguarding of environmental resources of district](5-10A-19.md) · 502 words
+- [N.J.S.A. 5:10A-20. Strategies, funding for flood control in infrastructure](5-10A-20.md) · 66 words
+- [N.J.S.A. 5:10A-21. Provision of solid waste and recycling disposal facilities](5-10A-21.md) · 532 words
+- [N.J.S.A. 5:10A-22. Municipal Assistance Program Fund](5-10A-22.md) · 146 words
+- [N.J.S.A. 5:10A-23. Declaration of area in need](5-10A-23.md) · 648 words
+- [N.J.S.A. 5:10A-24. Preparation, adoption of redevelopment plans](5-10A-24.md) · 498 words
+- [N.J.S.A. 5:10A-25. Provisions of agreements, leases, deeds, other instruments](5-10A-25.md) · 129 words
+- [N.J.S.A. 5:10A-26. Issuance of negotiable bonds and notes](5-10A-26.md) · 32 words
+- [N.J.S.A. 5:10A-27. Bonds, notes not deemed debt or liability of State](5-10A-27.md) · 109 words
+- [N.J.S.A. 5:10A-28. Collaboration; establishment of not-for-profit organization](5-10A-28.md) · 223 words
+- [N.J.S.A. 5:10A-29. Acquisition of real property](5-10A-29.md) · 97 words
+- [N.J.S.A. 5:10A-30. Projects, lands, property declared public property](5-10A-30.md) · 56 words
+- [N.J.S.A. 5:10A-31. Flood improvement zones](5-10A-31.md) · 31 words
+- [N.J.S.A. 5:10A-32. Division of land into classes](5-10A-32.md) · 306 words
+- [N.J.S.A. 5:10A-33. Procedure for construction of improvements](5-10A-33.md) · 150 words
+- [N.J.S.A. 5:10A-34. Statement showing cost of improvement](5-10A-34.md) · 78 words
+- [N.J.S.A. 5:10A-35. Hearing relative to improvement](5-10A-35.md) · 173 words
+- [N.J.S.A. 5:10A-36. Assessments levied](5-10A-36.md) · 56 words
+- [N.J.S.A. 5:10A-37. Damage deducted from amount of benefits assessed](5-10A-37.md) · 173 words
+- [N.J.S.A. 5:10A-38. Award for damages](5-10A-38.md) · 179 words
+- [N.J.S.A. 5:10A-39. Certification of benefits, awards](5-10A-39.md) · 77 words
+- [N.J.S.A. 5:10A-40. Consideration of report, map; adoption](5-10A-40.md) · 211 words
+- [N.J.S.A. 5:10A-41. Bills for assessment](5-10A-41.md) · 97 words
+- [N.J.S.A. 5:10A-42. Special assessments](5-10A-42.md) · 99 words
+- [N.J.S.A. 5:10A-43. Assessment for improvement first lien on land](5-10A-43.md) · 199 words
+- [N.J.S.A. 5:10A-44. New assessment](5-10A-44.md) · 107 words
+- [N.J.S.A. 5:10A-45. Refund of illegally made assessment](5-10A-45.md) · 55 words
+- [N.J.S.A. 5:10A-46. Payment of assessment in installments](5-10A-46.md) · 133 words
+- [N.J.S.A. 5:10A-47. Sale of property to enforce lien](5-10A-47.md) · 56 words
+- [N.J.S.A. 5:10A-48. Appeal](5-10A-48.md) · 165 words
+- [N.J.S.A. 5:10A-49. Report to Governor, Legislature](5-10A-49.md) · 70 words
+- [N.J.S.A. 5:10A-50. Laws applicable](5-10A-50.md) · 34 words
+- [N.J.S.A. 5:10A-51. List of owners of taxable property; locations](5-10A-51.md) · 78 words
+- [N.J.S.A. 5:10A-52. School district to certify resident enrollment](5-10A-52.md) · 95 words
+- [N.J.S.A. 5:10A-53. Establishment of intermunicipal account](5-10A-53.md) · 583 words
+- [N.J.S.A. 5:10A-54. Conditions for nonpayment of adjustment](5-10A-54.md) · 66 words
+- [N.J.S.A. 5:10A-55. Computation of guarantee payment](5-10A-55.md) · 428 words
+- [N.J.S.A. 5:10A-56. Service payment for school district services](5-10A-56.md) · 102 words
+- [N.J.S.A. 5:10A-57. Apportionment of balance of payments](5-10A-57.md) · 104 words
+- [N.J.S.A. 5:10A-58. Reduction of total service payment](5-10A-58.md) · 83 words
+- [N.J.S.A. 5:10A-59. Meadowlands adjustment payment](5-10A-59.md) · 247 words
+- [N.J.S.A. 5:10A-60. Hackensack Meadowlands Tax Sharing Stabilization Fund](5-10A-60.md) · 175 words
+- [N.J.S.A. 5:10A-61. Adoption of annual budget](5-10A-61.md) · 201 words
+- [N.J.S.A. 5:10A-62. Actions by public bodies to aid, cooperate](5-10A-62.md) · 385 words
+- [N.J.S.A. 5:10A-63. Contracts, apportionment of costs and expenses](5-10A-63.md) · 159 words
+- [N.J.S.A. 5:10A-64. Examination by State Auditor](5-10A-64.md) · 38 words
+- [N.J.S.A. 5:10A-65. Additional powers of commission](5-10A-65.md) · 70 words
+- [N.J.S.A. 5:10A-66. Addition, alternate method](5-10A-66.md) · 54 words
+- [N.J.S.A. 5:10A-67. Severability](5-10A-67.md) · 120 words
+- [N.J.S.A. 5:10A-68. Payment of expenses](5-10A-68.md) · 52 words
+- [N.J.S.A. 5:10A-69. Short title](5-10A-69.md) · 28 words
+- [N.J.S.A. 5:10A-70. Findings, declarations relative to the "Hackensack Meadowlands Transportation Planning District Act of 2015."](5-10A-70.md) · 524 words
+- [N.J.S.A. 5:10A-71. Definitions relative to the transportation planning district](5-10A-71.md) · 515 words
+- [N.J.S.A. 5:10A-72. Establishment of transportation planning district](5-10A-72.md) · 277 words
+- [N.J.S.A. 5:10A-73. District transportation plan goals, policies, needs, improvement priorities](5-10A-73.md) · 448 words
+- [N.J.S.A. 5:10A-74. Assessment, collection of development fees](5-10A-74.md) · 614 words
+- [N.J.S.A. 5:10A-75. Assessment of development fee at time of issuance of zoning approval](5-10A-75.md) · 211 words
+- [N.J.S.A. 5:10A-76. Enforcement of payments due](5-10A-76.md) · 216 words
+- [N.J.S.A. 5:10A-77. Transportation planning district fund](5-10A-77.md) · 163 words
+- [N.J.S.A. 5:10A-78. Refund of certain fees](5-10A-78.md) · 216 words
+- [N.J.S.A. 5:10A-79. Appeal](5-10A-79.md) · 94 words
+- [N.J.S.A. 5:10A-80. Acceptance of loans](5-10A-80.md) · 96 words
+- [N.J.S.A. 5:10A-81. Rules, regulations](5-10A-81.md) · 108 words
+- [N.J.S.A. 5:10A-82. Short title](5-10A-82.md) · 26 words
+- [N.J.S.A. 5:10A-83. Findings, declarations relative to the "New Jersey Meadowlands Tax Relief Act."](5-10A-83.md) · 482 words
+- [N.J.S.A. 5:10A-84. Definitions relative to the "New Jersey Meadowlands Tax Relief Act."](5-10A-84.md) · 637 words
+- [N.J.S.A. 5:10A-85. Meadowlands regional accommodation use assessment](5-10A-85.md) · 1,195 words

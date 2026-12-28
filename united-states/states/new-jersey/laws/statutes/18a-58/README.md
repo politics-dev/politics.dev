@@ -1,0 +1,71 @@
+# N.J.S.A. 18A:58
+
+New Jersey Statutes, Title 18A. Education, chapter 58. Code id: `us-nj/statutes`. 67 sections, 12,064 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:58-7.1. School lunch program](18A-58-7.1.md) · 111 words
+- [N.J.S.A. 18A:58-7.1a. Nonprofit nonpublic school defined](18A-58-7.1a.md) · 66 words
+- [N.J.S.A. 18A:58-7.2. School lunch program; additional state aid](18A-58-7.2.md) · 84 words
+- [N.J.S.A. 18A:58-11. Emergency aid](18A-58-11.md) · 67 words
+- [N.J.S.A. 18A:58-11.1. Loss of tuition to district due to establishment of regional district; state aid for one year](18A-58-11.1.md) · 71 words
+- [N.J.S.A. 18A:58-11.2. Rules and regulations](18A-58-11.2.md) · 17 words
+- [N.J.S.A. 18A:58-19. Certain repealers saved](18A-58-19.md) · 54 words
+- [N.J.S.A. 18A:58-33.2. Application for additional state building aid; investigation](18A-58-33.2.md) · 149 words
+- [N.J.S.A. 18A:58-33.3. Additional state school building aid; maximum amount](18A-58-33.3.md) · 529 words
+- [N.J.S.A. 18A:58-33.4. Approval of additional aid and proposal authorizing bonds by state treasurer and local finance board; bonds entitled to benefits of this act](18A-58-33.4.md) · 1,989 words
+- [N.J.S.A. 18A:58-33.5. Inclusion in annual budget; payment of debt service on bonds](18A-58-33.5.md) · 218 words
+- [N.J.S.A. 18A:58-33.6. Short title](18A-58-33.6.md) · 15 words
+- [N.J.S.A. 18A:58-33.7. Additional aid for payment of debt service on bonds and notes; limitations](18A-58-33.7.md) · 99 words
+- [N.J.S.A. 18A:58-33.8. Resolution of need; application by board of education; investigation; report](18A-58-33.8.md) · 294 words
+- [N.J.S.A. 18A:58-33.9. Resolution by state board of education; submission of ordinance or proposal authorizing issuance of bonds; endorsement](18A-58-33.9.md) · 284 words
+- [N.J.S.A. 18A:58-33.10. Approval by local finance board; endorsement](18A-58-33.10.md) · 322 words
+- [N.J.S.A. 18A:58-33.11. Change in maturity schedule for bonds; resolution; approval; endorsement](18A-58-33.11.md) · 276 words
+- [N.J.S.A. 18A:58-33.12. Deduction of bonds from school debt and gross debt of municipality](18A-58-33.12.md) · 78 words
+- [N.J.S.A. 18A:58-33.13. Issuance of bonds; contents; limitation on maturity](18A-58-33.13.md) · 179 words
+- [N.J.S.A. 18A:58-33.14. Temporary notes or loan bonds; issuance](18A-58-33.14.md) · 116 words
+- [N.J.S.A. 18A:58-33.15. Certification of annual debt service; conclusiveness of entitlement to benefits of act](18A-58-33.15.md) · 232 words
+- [N.J.S.A. 18A:58-33.16. Entitlement of school district to aid under act; additional aid](18A-58-33.16.md) · 172 words
+- [N.J.S.A. 18A:58-33.17. Authorization for commissioner of education, state board of education and local finance board to consider application for aid; annual review](18A-58-33.17.md) · 129 words
+- [N.J.S.A. 18A:58-33.18. Payment of moneys on behalf of school districts to paying agent](18A-58-33.18.md) · 150 words
+- [N.J.S.A. 18A:58-33.19. Annual payments to school districts and municipalities; use](18A-58-33.19.md) · 84 words
+- [N.J.S.A. 18A:58-33.20. Investment or deposit of proceeds; disposition of income](18A-58-33.20.md) · 130 words
+- [N.J.S.A. 18A:58-33.21. Designation of paying agent](18A-58-33.21.md) · 43 words
+- [N.J.S.A. 18A:58-33.22. Short title](18A-58-33.22.md) · 13 words
+- [N.J.S.A. 18A:58-33.23. Legislative findings](18A-58-33.23.md) · 133 words
+- [N.J.S.A. 18A:58-33.24. Additional State school building aid](18A-58-33.24.md) · 375 words
+- [N.J.S.A. 18A:58-33.25. Resolution of need; application by board of education; investigation; report](18A-58-33.25.md) · 901 words
+- [N.J.S.A. 18A:58-33.26. Resolution by state board of education; submission of ordinance or proposal authorizing issuance of bonds by local board; endorsement](18A-58-33.26.md) · 404 words
+- [N.J.S.A. 18A:58-33.27. Additional aid if proration or approval of less than full entitlement](18A-58-33.27.md) · 64 words
+- [N.J.S.A. 18A:58-33.28. Submission to local finance board; endorsement of consent or disapproval](18A-58-33.28.md) · 332 words
+- [N.J.S.A. 18A:58-33.29. Change in maturity schedule for bonds; resolution; approval; endorsement](18A-58-33.29.md) · 285 words
+- [N.J.S.A. 18A:58-33.30. Deduction of bonds from school debt and gross debt of county or municipality](18A-58-33.30.md) · 70 words
+- [N.J.S.A. 18A:58-33.31. Issuance of bonds; contents; limitation on maturity](18A-58-33.31.md) · 175 words
+- [N.J.S.A. 18A:58-33.32. Temporary notes or loan bonds; issuance](18A-58-33.32.md) · 117 words
+- [N.J.S.A. 18A:58-33.33. Certification of annual debt service; conclusiveness of entitlement to benefits of act](18A-58-33.33.md) · 233 words
+- [N.J.S.A. 18A:58-33.34. Entitlement of school district to aid under act; additional aid](18A-58-33.34.md) · 172 words
+- [N.J.S.A. 18A:58-33.35. Authorization for commissioner of education, state board of education and local finance board to consider application for additional aid; annual review](18A-58-33.35.md) · 126 words
+- [N.J.S.A. 18A:58-33.36. Payment on behalf of school districts to paying agent; use](18A-58-33.36.md) · 151 words
+- [N.J.S.A. 18A:58-33.37. Annual payments to school districts and municipalities; use](18A-58-33.37.md) · 84 words
+- [N.J.S.A. 18A:58-33.38. Investment or deposit of proceeds; disposition of income](18A-58-33.38.md) · 136 words
+- [N.J.S.A. 18A:58-33.39. Regulations; determination of compliance by district](18A-58-33.39.md) · 109 words
+- [N.J.S.A. 18A:58-33.40. Designation of paying agent](18A-58-33.40.md) · 43 words
+- [N.J.S.A. 18A:58-33.41. Entitlement of $25,000.00 or less; plan for expenditure](18A-58-33.41.md) · 77 words
+- [N.J.S.A. 18A:58-34. Funds appropriated, etc., for cost of state aid to local districts for vocational education; expenditure](18A-58-34.md) · 33 words
+- [N.J.S.A. 18A:58-35. Additional state aid to vocational education](18A-58-35.md) · 78 words
+- [N.J.S.A. 18A:58-36. State appropriation for construction of area vocational school facilities](18A-58-36.md) · 156 words
+- [N.J.S.A. 18A:58-37. Allocation and distribution of federal and state funds](18A-58-37.md) · 106 words
+- [N.J.S.A. 18A:58-37.1. Legislative findings](18A-58-37.1.md) · 84 words
+- [N.J.S.A. 18A:58-37.2. Definitions](18A-58-37.2.md) · 219 words
+- [N.J.S.A. 18A:58-37.3. Purchase and loan of textbooks](18A-58-37.3.md) · 87 words
+- [N.J.S.A. 18A:58-37.4. Textbooks loaned to students in nonpublic schools; free rental; length of use of designated textbook](18A-58-37.4.md) · 114 words
+- [N.J.S.A. 18A:58-37.5. Appropriation of aid](18A-58-37.5.md) · 193 words
+- [N.J.S.A. 18A:58-37.6. Expenditure of aid for textbooks](18A-58-37.6.md) · 72 words
+- [N.J.S.A. 18A:58-37.6a. Increase in amount of state aid; determination of state average budgeted textbook expenditures](18A-58-37.6a.md) · 59 words
+- [N.J.S.A. 18A:58-37.7. State aid to school districts](18A-58-37.7.md) · 104 words
+- [N.J.S.A. 18A:58-37.8. Short title](18A-58-37.8.md) · 18 words
+- [N.J.S.A. 18A:58-37.9. Definitions relative to security aid for nonpublic school students](18A-58-37.9.md) · 95 words
+- [N.J.S.A. 18A:58-37.10. Provision of security services](18A-58-37.10.md) · 58 words
+- [N.J.S.A. 18A:58-37.11. Annual conference](18A-58-37.11.md) · 174 words
+- [N.J.S.A. 18A:58-37.12. Support limit](18A-58-37.12.md) · 308 words
+- [N.J.S.A. 18A:58-37.13. Immunity from civil liability](18A-58-37.13.md) · 43 words
+- [N.J.S.A. 18A:58-37.14. Rules](18A-58-37.14.md) · 65 words
+- [N.J.S.A. 18A:58-19 (the second section 18A:58-19). 1954, c. 85, s. 18 (C. 18:10-29.47)](18A-58-19-second.md) · 40 words

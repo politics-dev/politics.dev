@@ -1,0 +1,52 @@
+# N.J.S.A. 49:3
+
+New Jersey Statutes, Title 49. Sale Of Securities, chapter 3. Code id: `us-nj/statutes`. 48 sections, 27,682 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 49:3-47. Title amended; "act" defined](49-3-47.md) · 42 words
+- [N.J.S.A. 49:3-49. Definitions relative to Uniform Securities Law](49-3-49.md) · 3,010 words
+- [N.J.S.A. 49:3-50. Exemptions of certain securities](49-3-50.md) · 2,654 words
+- [N.J.S.A. 49:3-51. Applicability of act](49-3-51.md) · 363 words
+- [N.J.S.A. 49:3-52. Unlawful activities](49-3-52.md) · 128 words
+- [N.J.S.A. 49:3-52.1. Prohibitions relative to securities](49-3-52.1.md) · 282 words
+- [N.J.S.A. 49:3-52.2. Sales of securities, misleading use of senior-specific certifications](49-3-52.2.md) · 622 words
+- [N.J.S.A. 49:3-53. Prohibited practices relative to investment adviser](49-3-53.md) · 582 words
+- [N.J.S.A. 49:3-54. False, misleading statements](49-3-54.md) · 58 words
+- [N.J.S.A. 49:3-55. Determination of validity of filed document](49-3-55.md) · 130 words
+- [N.J.S.A. 49:3-56. Registration required](49-3-56.md) · 1,589 words
+- [N.J.S.A. 49:3-57. Obtaining initial, renewal registration](49-3-57.md) · 1,137 words
+- [N.J.S.A. 49:3-58. Denial, suspension, revocation of registration](49-3-58.md) · 1,555 words
+- [N.J.S.A. 49:3-59. Maintenance of records, examination](49-3-59.md) · 364 words
+- [N.J.S.A. 49:3-60. Offer or sale of securities, lawful; conditions](49-3-60.md) · 86 words
+- [N.J.S.A. 49:3-60.1. Documents required to be filed](49-3-60.1.md) · 658 words
+- [N.J.S.A. 49:3-61. Registration of security by qualification](49-3-61.md) · 1,774 words
+- [N.J.S.A. 49:3-61.1. Coordination with federal registration](49-3-61.1.md) · 835 words
+- [N.J.S.A. 49:3-61.2. Registration by notification](49-3-61.2.md) · 715 words
+- [N.J.S.A. 49:3-62. Filing of registration statement, fee](49-3-62.md) · 749 words
+- [N.J.S.A. 49:3-63. Filing of materials distributed to prospective investors](49-3-63.md) · 65 words
+- [N.J.S.A. 49:3-64. Issuance of stop order](49-3-64.md) · 1,165 words
+- [N.J.S.A. 49:3-65. Handling of filed documents](49-3-65.md) · 177 words
+- [N.J.S.A. 49:3-66. Administration of act](49-3-66.md) · 191 words
+- [N.J.S.A. 49:3-66.1. Continuation of "Securities Enforcement Fund," fees, annual accounting of transactions](49-3-66.1.md) · 250 words
+- [N.J.S.A. 49:3-67. Rules, forms, orders from bureau chief](49-3-67.md) · 309 words
+- [N.J.S.A. 49:3-68. Powers of bureau chief](49-3-68.md) · 832 words
+- [N.J.S.A. 49:3-68.1. Restraints ordered by bureau chief](49-3-68.1.md) · 502 words
+- [N.J.S.A. 49:3-69. Enforcement actions by bureau chief](49-3-69.md) · 1,187 words
+- [N.J.S.A. 49:3-70. Violations, penalties](49-3-70.md) · 366 words
+- [N.J.S.A. 49:3-70.1. Violations, civil penalties](49-3-70.1.md) · 127 words
+- [N.J.S.A. 49:3-71. Action for deceit; liability](49-3-71.md) · 1,191 words
+- [N.J.S.A. 49:3-72. Nonapplicability of act](49-3-72.md) · 58 words
+- [N.J.S.A. 49:3-73. Consent to bureau chief as attorney for service of process](49-3-73.md) · 469 words
+- [N.J.S.A. 49:3-75. Construction of act](49-3-75.md) · 76 words
+- [N.J.S.A. 49:3-76. Severability of provisions](49-3-76.md) · 52 words
+- [N.J.S.A. 49:3-77. Information provided to prospective investors](49-3-77.md) · 719 words
+- [N.J.S.A. 49:3-78. Agreements relative to exempted transaction](49-3-78.md) · 170 words
+- [N.J.S.A. 49:3-79. Promulgation of legend, investor certification](49-3-79.md) · 222 words
+- [N.J.S.A. 49:3-80. Requirements for Internet site](49-3-80.md) · 811 words
+- [N.J.S.A. 49:3-81. Quarterly report to investors](49-3-81.md) · 159 words
+- [N.J.S.A. 49:3-82. Criteria for disqualifying issuers from claiming exemption](49-3-82.md) · 150 words
+- [N.J.S.A. 49:3-83. Regulations](49-3-83.md) · 124 words
+- [N.J.S.A. 49:3-84. Short title](49-3-84.md) · 17 words
+- [N.J.S.A. 49:3-85. Definitions relative to financial exploitation of vulnerable adults](49-3-85.md) · 219 words
+- [N.J.S.A. 49:3-86. Notification to bureau, county adult protective services provider](49-3-86.md) · 91 words
+- [N.J.S.A. 49:3-87. Notification of certain third party](49-3-87.md) · 109 words
+- [N.J.S.A. 49:3-88. Delay of transaction, disbursement](49-3-88.md) · 541 words

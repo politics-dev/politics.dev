@@ -1,0 +1,53 @@
+# N.J.S.A. 18A:7A
+
+New Jersey Statutes, Title 18A. Education, chapter 7A. Code id: `us-nj/statutes`. 49 sections, 13,951 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:7A-3. Definitions](18A-7A-3.md) · 159 words
+- [N.J.S.A. 18A:7A-10. New Jersey Quality Single Accountability Continuum for evaluating school performance](18A-7A-10.md) · 224 words
+- [N.J.S.A. 18A:7A-11. Reports by school districts, commissioner; interim review](18A-7A-11.md) · 212 words
+- [N.J.S.A. 18A:7A-11.1. Postponement of comprehensive review](18A-7A-11.1.md) · 363 words
+- [N.J.S.A. 18A:7A-13. Biennial message of Governor to legislature](18A-7A-13.md) · 31 words
+- [N.J.S.A. 18A:7A-14. Review, evaluation of reports, performance continuum placement, procedure](18A-7A-14.md) · 2,571 words
+- [N.J.S.A. 18A:7A-14a. Findings, declarations relative to school district evaluation and monitoring](18A-7A-14a.md) · 233 words
+- [N.J.S.A. 18A:7A-15. Hearing on State intervention, corrective action; full State intervention; withdrawal](18A-7A-15.md) · 831 words
+- [N.J.S.A. 18A:7A-15.1. Authority of State board](18A-7A-15.1.md) · 83 words
+- [N.J.S.A. 18A:7A-16. Failure or refusal to comply with administrative order; application to court for order directing compliance](18A-7A-16.md) · 54 words
+- [N.J.S.A. 18A:7A-29. Powers of state board, commissioner or local boards; effect of act](18A-7A-29.md) · 36 words
+- [N.J.S.A. 18A:7A-30. State board of education; powers and duties](18A-7A-30.md) · 43 words
+- [N.J.S.A. 18A:7A-31.2. Report on order to establish school district under full State intervention](18A-7A-31.2.md) · 66 words
+- [N.J.S.A. 18A:7A-31.3. Improvement plan; report on progress; monitoring](18A-7A-31.3.md) · 119 words
+- [N.J.S.A. 18A:7A-32. Severability](18A-7A-32.md) · 60 words
+- [N.J.S.A. 18A:7A-33. Repeals](18A-7A-33.md) · 111 words
+- [N.J.S.A. 18A:7A-34. Creation of school district under full State intervention](18A-7A-34.md) · 82 words
+- [N.J.S.A. 18A:7A-35. State district superintendent](18A-7A-35.md) · 531 words
+- [N.J.S.A. 18A:7A-36. Certificate required](18A-7A-36.md) · 31 words
+- [N.J.S.A. 18A:7A-37. Corporate entity](18A-7A-37.md) · 16 words
+- [N.J.S.A. 18A:7A-38. Permissive powers of State district superintendent](18A-7A-38.md) · 73 words
+- [N.J.S.A. 18A:7A-39. Authority of State district superintendent](18A-7A-39.md) · 408 words
+- [N.J.S.A. 18A:7A-40. Collective bargaining agreements](18A-7A-40.md) · 131 words
+- [N.J.S.A. 18A:7A-41. Internal audit team](18A-7A-41.md) · 56 words
+- [N.J.S.A. 18A:7A-42. Officers, employees, consultants](18A-7A-42.md) · 227 words
+- [N.J.S.A. 18A:7A-43. Tenure rights](18A-7A-43.md) · 71 words
+- [N.J.S.A. 18A:7A-44. Abolition of administrative positions; reorganization](18A-7A-44.md) · 534 words
+- [N.J.S.A. 18A:7A-45. Evaluation of principals, vice-principals](18A-7A-45.md) · 515 words
+- [N.J.S.A. 18A:7A-46. Procedure for creation, conduct](18A-7A-46.md) · 54 words
+- [N.J.S.A. 18A:7A-46.1. Capital Project Control Board](18A-7A-46.1.md) · 490 words
+- [N.J.S.A. 18A:7A-46.2. Board to hear recommendations concerning proposed capital projects](18A-7A-46.2.md) · 493 words
+- [N.J.S.A. 18A:7A-46.3. Capital projects financed by issuance of bonds, notes](18A-7A-46.3.md) · 136 words
+- [N.J.S.A. 18A:7A-46.4. Issuance of authorization of notes, bonds](18A-7A-46.4.md) · 35 words
+- [N.J.S.A. 18A:7A-46.5. Cessation of existence of board](18A-7A-46.5.md) · 24 words
+- [N.J.S.A. 18A:7A-46.6. Debt service part of municipal budget](18A-7A-46.6.md) · 84 words
+- [N.J.S.A. 18A:7A-47. Board of Education](18A-7A-47.md) · 475 words
+- [N.J.S.A. 18A:7A-49. Reports of progress under full State intervention; transition to local control](18A-7A-49.md) · 943 words
+- [N.J.S.A. 18A:7A-50. Budget development, presentation](18A-7A-50.md) · 81 words
+- [N.J.S.A. 18A:7A-51. Public hearing](18A-7A-51.md) · 99 words
+- [N.J.S.A. 18A:7A-52. Determination of amount of appropriation for following school year](18A-7A-52.md) · 130 words
+- [N.J.S.A. 18A:7A-53. Evaluation of Level I district, Level II or III districts, methodology; transition to local control](18A-7A-53.md) · 962 words
+- [N.J.S.A. 18A:7A-53.1. Rules, regulations; procedure for 36 months following enactment](18A-7A-53.1.md) · 219 words
+- [N.J.S.A. 18A:7A-54. Short title](18A-7A-54.md) · 17 words
+- [N.J.S.A. 18A:7A-55. Appointment of State monitor in certain school districts; duties](18A-7A-55.md) · 824 words
+- [N.J.S.A. 18A:7A-56. Recommendation of advance State aid payment to school district; repayment](18A-7A-56.md) · 279 words
+- [N.J.S.A. 18A:7A-57. Forensic audit of certain school districts; presentation](18A-7A-57.md) · 268 words
+- [N.J.S.A. 18A:7A-58. "School District Deficit Relief Account."](18A-7A-58.md) · 111 words
+- [N.J.S.A. 18A:7A-59. Rules](18A-7A-59.md) · 141 words
+- [N.J.S.A. 18A:7A-60. Additional powers of Commissioner of Education relative to performance of compliance audit report](18A-7A-60.md) · 215 words

@@ -1,0 +1,101 @@
+# N.J.S.A. 34:6
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 6. Code id: `us-nj/statutes`. 97 sections, 18,407 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:6-21.1. Reports of fires in industrial establishments](34-6-21.1.md) · 64 words
+- [N.J.S.A. 34:6-21.2. Form of report](34-6-21.2.md) · 81 words
+- [N.J.S.A. 34:6-21.3. Effective date](34-6-21.3.md) · 13 words
+- [N.J.S.A. 34:6-47.1. Definitions](34-6-47.1.md) · 86 words
+- [N.J.S.A. 34:6-47.2. Prohibited activity](34-6-47.2.md) · 295 words
+- [N.J.S.A. 34:6-47.4. Warning sign required](34-6-47.4.md) · 144 words
+- [N.J.S.A. 34:6-47.5. Notification to power company and responsibility for safeguards](34-6-47.5.md) · 75 words
+- [N.J.S.A. 34:6-47.6. Enforcement](34-6-47.6.md) · 25 words
+- [N.J.S.A. 34:6-47.7a. Penalty for violation](34-6-47.7a.md) · 183 words
+- [N.J.S.A. 34:6-47.8. Exceptions](34-6-47.8.md) · 287 words
+- [N.J.S.A. 34:6-47.9. Partial invalidity](34-6-47.9.md) · 29 words
+- [N.J.S.A. 34:6-67.2. Application of chapter](34-6-67.2.md) · 166 words
+- [N.J.S.A. 34:6-98.1. Short title](34-6-98.1.md) · 14 words
+- [N.J.S.A. 34:6-98.2. Definitions relative to mine safety](34-6-98.2.md) · 224 words
+- [N.J.S.A. 34:6-98.3. Mine safety section, powers, duties](34-6-98.3.md) · 502 words
+- [N.J.S.A. 34:6-98.4. Authority and duties of the commissioner](34-6-98.4.md) · 922 words
+- [N.J.S.A. 34:6-98.5. Annual report to Governor](34-6-98.5.md) · 149 words
+- [N.J.S.A. 34:6-98.6. General requirements](34-6-98.6.md) · 1,368 words
+- [N.J.S.A. 34:6-98.7. Safety](34-6-98.7.md) · 733 words
+- [N.J.S.A. 34:6-98.8. Explosives](34-6-98.8.md) · 170 words
+- [N.J.S.A. 34:6-98.9. Complaints; serious accidents](34-6-98.9.md) · 450 words
+- [N.J.S.A. 34:6-98.10. Limitation of municipal ordinances](34-6-98.10.md) · 76 words
+- [N.J.S.A. 34:6-98.11. Hearing of aggrieved persons](34-6-98.11.md) · 122 words
+- [N.J.S.A. 34:6-98.12. Appropriation](34-6-98.12.md) · 30 words
+- [N.J.S.A. 34:6-98.13. Enforcement of act](34-6-98.13.md) · 42 words
+- [N.J.S.A. 34:6-98.14. Violations, penalties](34-6-98.14.md) · 251 words
+- [N.J.S.A. 34:6-98.15. Provisions severable](34-6-98.15.md) · 29 words
+- [N.J.S.A. 34:6-98.16. Inconsistent acts superseded](34-6-98.16.md) · 13 words
+- [N.J.S.A. 34:6-98.17. Repeals](34-6-98.17.md) · 28 words
+- [N.J.S.A. 34:6-98.18. Effective date](34-6-98.18.md) · 22 words
+- [N.J.S.A. 34:6-119.1. Company defined](34-6-119.1.md) · 18 words
+- [N.J.S.A. 34:6-119.2. Facilities for employees; rest rooms, lunch rooms, etc](34-6-119.2.md) · 222 words
+- [N.J.S.A. 34:6-119.3. Determination of adequacy by commissioner; rules and regulations](34-6-119.3.md) · 92 words
+- [N.J.S.A. 34:6-119.4. Compliance with act](34-6-119.4.md) · 49 words
+- [N.J.S.A. 34:6-119.5. Investigations and inquiries by Department of Health](34-6-119.5.md) · 25 words
+- [N.J.S.A. 34:6-119.6. Violation of act; penalty](34-6-119.6.md) · 148 words
+- [N.J.S.A. 34:6-120. Short title of article](34-6-120.md) · 15 words
+- [N.J.S.A. 34:6-121. Tenement defined](34-6-121.md) · 52 words
+- [N.J.S.A. 34:6-122. License required](34-6-122.md) · 50 words
+- [N.J.S.A. 34:6-123. Application for license](34-6-123.md) · 113 words
+- [N.J.S.A. 34:6-124. Investigation before granting license](34-6-124.md) · 81 words
+- [N.J.S.A. 34:6-125. Number of employees](34-6-125.md) · 127 words
+- [N.J.S.A. 34:6-126. License to be posted; revocation](34-6-126.md) · 132 words
+- [N.J.S.A. 34:6-127. Diseases to be reported](34-6-127.md) · 82 words
+- [N.J.S.A. 34:6-128. Contracts to manufacture in unlicensed place unlawful](34-6-128.md) · 105 words
+- [N.J.S.A. 34:6-129. Separate living quarters; toilets](34-6-129.md) · 117 words
+- [N.J.S.A. 34:6-130. Contract record](34-6-130.md) · 97 words
+- [N.J.S.A. 34:6-130.1. Records of and payment for homework in hand knitting industry](34-6-130.1.md) · 80 words
+- [N.J.S.A. 34:6-130.2. Violations of section 34:6-130.1; penalties](34-6-130.2.md) · 64 words
+- [N.J.S.A. 34:6-131. Manufacture of infants' clothing, dolls and dolls' clothing prohibited in tenement houses](34-6-131.md) · 45 words
+- [N.J.S.A. 34:6-132. Infants' and dolls' clothing and dolls; manufacture in dwelling](34-6-132.md) · 52 words
+- [N.J.S.A. 34:6-133. Tailors and seamstresses exempted](34-6-133.md) · 48 words
+- [N.J.S.A. 34:6-134. Penalty](34-6-134.md) · 49 words
+- [N.J.S.A. 34:6-135. Disorderly house](34-6-135.md) · 98 words
+- [N.J.S.A. 34:6-136. Recovery of penalties; disposition](34-6-136.md) · 63 words
+- [N.J.S.A. 34:6-136.1. Declaration of policy](34-6-136.1.md) · 201 words
+- [N.J.S.A. 34:6-136.2. Definitions](34-6-136.2.md) · 545 words
+- [N.J.S.A. 34:6-136.3. Prohibited homework](34-6-136.3.md) · 137 words
+- [N.J.S.A. 34:6-136.4. Power to prohibit](34-6-136.4.md) · 266 words
+- [N.J.S.A. 34:6-136.5. Hearings](34-6-136.5.md) · 116 words
+- [N.J.S.A. 34:6-136.6. Orders](34-6-136.6.md) · 355 words
+- [N.J.S.A. 34:6-136.7. Permit required](34-6-136.7.md) · 698 words
+- [N.J.S.A. 34:6-136.8. Fees](34-6-136.8.md) · 90 words
+- [N.J.S.A. 34:6-136.9. Revocation of permit](34-6-136.9.md) · 170 words
+- [N.J.S.A. 34:6-136.10. Home worker's certificate](34-6-136.10.md) · 631 words
+- [N.J.S.A. 34:6-136.11. Records to be kept](34-6-136.11.md) · 160 words
+- [N.J.S.A. 34:6-136.12. Conditions of manufacture](34-6-136.12.md) · 199 words
+- [N.J.S.A. 34:6-136.13. Labels required](34-6-136.13.md) · 84 words
+- [N.J.S.A. 34:6-136.14. Unlawfully manufactured or distributed articles or materials](34-6-136.14.md) · 191 words
+- [N.J.S.A. 34:6-136.15. Agreements to contributions by employees void](34-6-136.15.md) · 31 words
+- [N.J.S.A. 34:6-136.16. Enforcement; administration, oaths, affidavits, subpoenas, witnesses](34-6-136.16.md) · 229 words
+- [N.J.S.A. 34:6-136.17. Rules and regulations](34-6-136.17.md) · 50 words
+- [N.J.S.A. 34:6-136.18. Injunctive relief against violations](34-6-136.18.md) · 51 words
+- [N.J.S.A. 34:6-136.19. Penalties](34-6-136.19.md) · 655 words
+- [N.J.S.A. 34:6-136.20. Construction](34-6-136.20.md) · 39 words
+- [N.J.S.A. 34:6-136.21. Exemptions](34-6-136.21.md) · 45 words
+- [N.J.S.A. 34:6-136.22. Disorderly house](34-6-136.22.md) · 109 words
+- [N.J.S.A. 34:6-136.23. Time of taking effect](34-6-136.23.md) · 85 words
+- [N.J.S.A. 34:6-144. Findings, declarations](34-6-144.md) · 124 words
+- [N.J.S.A. 34:6-145. Definitions](34-6-145.md) · 357 words
+- [N.J.S.A. 34:6-146. Registration of manufacturers, contractors](34-6-146.md) · 391 words
+- [N.J.S.A. 34:6-147. Special Task Force on the Apparel Industry reestablished as apparel industry unit](34-6-147.md) · 112 words
+- [N.J.S.A. 34:6-148. Duties of apparel industry unit](34-6-148.md) · 111 words
+- [N.J.S.A. 34:6-149. Powers of apparel industry unit](34-6-149.md) · 408 words
+- [N.J.S.A. 34:6-150. Violations, penalties](34-6-150.md) · 1,011 words
+- [N.J.S.A. 34:6-151. Additional penalties](34-6-151.md) · 336 words
+- [N.J.S.A. 34:6-152. List of violators made public](34-6-152.md) · 107 words
+- [N.J.S.A. 34:6-153. Manufacturer, contractor to keep records on production employees](34-6-153.md) · 105 words
+- [N.J.S.A. 34:6-154. Information confidential, use by apparel industry unit](34-6-154.md) · 38 words
+- [N.J.S.A. 34:6-155. Report](34-6-155.md) · 36 words
+- [N.J.S.A. 34:6-156. Training for apparel industry unit](34-6-156.md) · 46 words
+- [N.J.S.A. 34:6-157. Appropriation](34-6-157.md) · 71 words
+- [N.J.S.A. 34:6-158. Findings, declarations relative to procurement of apparel](34-6-158.md) · 157 words
+- [N.J.S.A. 34:6-159. Definitions relative to procurement of apparel](34-6-159.md) · 231 words
+- [N.J.S.A. 34:6-160. Apparel production in compliance with certain requirements](34-6-160.md) · 397 words
+- [N.J.S.A. 34:6-161. Information provided to public body by bidder for apparel contract](34-6-161.md) · 164 words
+- [N.J.S.A. 34:6-162. Apparel Procurement Board](34-6-162.md) · 451 words

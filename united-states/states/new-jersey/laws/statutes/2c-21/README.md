@@ -1,0 +1,89 @@
+# N.J.S.A. 2C:21
+
+New Jersey Statutes, Title 2C. The New Jersey Code Of Criminal Justice, chapter 21. Code id: `us-nj/statutes`. 85 sections, 26,285 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2C:21-1. Forgery and Related Offenses](2C-21-1.md) · 416 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-2. Criminal simulation](2C-21-2.md) · 55 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-2.1. Offenses involving false government documents](2C-21-2.1.md) · 1,120 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-2.2. Ban on police badge transfers](2C-21-2.2.md) · 165 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-2.3. Producing, selling, offering, displaying, possessing, fraudulent motor vehicle insurance ID cards; penalties](2C-21-2.3.md) · 168 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-2.4. Possession of certain fraudulent receipts, universal product code (UPC) labels and checks](2C-21-2.4.md) · 97 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-2.5. “New Jersey Prevailing Wage Act” violations, penalties](2C-21-2.5.md) · 191 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-3. Frauds relating to public records and recordable instruments](2C-21-3.md) · 117 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4. Falsifying or tampering with records](2C-21-4.md) · 175 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4.1. Destruction, alteration, falsification of records, crime of fourth degree](2C-21-4.1.md) · 61 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4.2. Definitions relative to health care claims fraud](2C-21-4.2.md) · 143 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4.3. Health care claims fraud, degree of crime; prosecution guidelines](2C-21-4.3.md) · 787 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4.4. Findings, declarations relative to insurance fraud](2C-21-4.4.md) · 347 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4.5. Definitions relative to insurance fraud](2C-21-4.5.md) · 409 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4.6. Crime of insurance fraud](2C-21-4.6.md) · 707 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4.7. Insurance Fraud Detection Reward Program](2C-21-4.7.md) · 452 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4.8. Motor vehicle title offenses, grading](2C-21-4.8.md) · 193 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-4.9. Violations, penalties; temporary registration certificate, temporary license plate](2C-21-4.9.md) · 350 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-5. Bad checks, money orders, electronic funds transfers](2C-21-5.md) · 328 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-6. Credit cards](2C-21-6.md) · 1,564 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-6.1. Definitions relative to scanning devices, reencoders; criminal use, degree of crime](2C-21-6.1.md) · 354 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-7. Deceptive business practices](2C-21-7.md) · 302 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-7.2. Definitions](2C-21-7.2.md) · 166 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-7.3. False representation](2C-21-7.3.md) · 160 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-7.4. Disorderly persons offense](2C-21-7.4.md) · 843 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-7.5. Definitions relative to air bags](2C-21-7.5.md) · 366 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-8. Misrepresentation of mileage of motor vehicle](2C-21-8.md) · 149 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-8.1. Definition; determination of degree of offense](2C-21-8.1.md) · 122 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-9. Misconduct by corporate official](2C-21-9.md) · 395 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-10. Commercial bribery and breach of duty to act disinterestedly](2C-21-10.md) · 280 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-11. Rigging publicly exhibited contest](2C-21-11.md) · 498 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-12. Defrauding secured creditors](2C-21-12.md) · 36 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-13. Fraud in insolvency](2C-21-13.md) · 236 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-14. Receiving deposits in a failing financial institution](2C-21-14.md) · 80 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-15. Misapplication of entrusted property and property of government or financial institution](2C-21-15.md) · 221 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-16. Securing execution of documents by deception](2C-21-16.md) · 42 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-17. Impersonation; theft of identity; crime](2C-21-17.md) · 726 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-17.1. Restitution to victim of unlawful use of personal identifying information](2C-21-17.1.md) · 88 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-17.2. Use of personal identifying information of another; certain; degree of crime](2C-21-17.2.md) · 269 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-17.3. Trafficking in personal identifying information pertaining to another person, certain; crime degrees; terms defined](2C-21-17.3.md) · 371 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-17.4. Action by person defrauded by unauthorized use of personal identifying information](2C-21-17.4.md) · 534 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-17.5. Deletion of certain items from victim's consumer reporting files](2C-21-17.5.md) · 181 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-17.6. Report of identity theft to local law enforcement agency](2C-21-17.6.md) · 161 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-17.7. Findings, declarations](2C-21-17.7.md) · 571 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-17.8. Definitions, "deepfake", deceptive audio, visual media, crimes, penalties](2C-21-17.8.md) · 1,414 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-18. Slugs](2C-21-18.md) · 149 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-19. Wrongful credit practices and related offenses](2C-21-19.md) · 576 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-20. Unlicensed practice of medicine, surgery, podiatric medicine, crime of third degree](2C-21-20.md) · 149 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-20.1. Unlicensed practice of acupuncture, third degree crime](2C-21-20.1.md) · 110 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-20.2. Unauthorized practice of psychology; third degree crime](2C-21-20.2.md) · 171 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-20.3. Unauthorized practice of chiropractic; third degree crime](2C-21-20.3.md) · 191 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-20.4. Unauthorized practice of social work; third degree crime](2C-21-20.4.md) · 190 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-20.5. Unauthorized practice of psychoanalysis; third degree crime](2C-21-20.5.md) · 112 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-21. Short title; definitions; offenses; penalties](2C-21-21.md) · 1,158 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-22. Unauthorized practice of law, penalties](2C-21-22.md) · 158 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-22a. Civil actions resulting from the unauthorized practice of law](2C-21-22a.md) · 241 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-22.1. Definitions relative to use of runners; crime; sentencing](2C-21-22.1.md) · 372 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-23. Findings, declarations](2C-21-23.md) · 400 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-24. Definitions](2C-21-24.md) · 131 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-25. Money laundering, illegal investment, crime](2C-21-25.md) · 718 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-26. Knowledge inferred](2C-21-26.md) · 63 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-27. Degrees of offense; penalties; nonmerger](2C-21-27.md) · 411 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-27.1. Criteria for imposition of anti-money laundering profiteering penalty](2C-21-27.1.md) · 131 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-27.2. Calculation of anti-money laundering profiteering penalty](2C-21-27.2.md) · 248 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-27.3. Revocation or reduction of penalty assessment](2C-21-27.3.md) · 49 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-27.4. Payment schedule](2C-21-27.4.md) · 230 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-27.5. Relation to other dispositions](2C-21-27.5.md) · 162 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-27.6. Collection and distribution](2C-21-27.6.md) · 115 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-28. Civil action for treble damages; allocation](2C-21-28.md) · 377 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-29. Investigative interrogatives](2C-21-29.md) · 118 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-30. Unlawful practice of dentistry; third degree crime](2C-21-30.md) · 134 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-31. Unauthorized practice of immigration law; penalties](2C-21-31.md) · 376 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-31.1. Civil actions resulting from unauthorized practice of immigration law](2C-21-31.1.md) · 241 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-32. Short title; definitions relative to counterfeit marks; offenses](2C-21-32.md) · 699 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-33. Electrical contracting without business permit, fourth degree crime](2C-21-33.md) · 95 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-34. Penalty for false contract payment claims, representation, for a government contract; prevailing wage violations; grading](2C-21-34.md) · 351 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-35. False public utility employee identification badge, violations, degree of crime](2C-21-35.md) · 272 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-36. Sale of secondhand jewelry](2C-21-36.md) · 342 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-37. Requirements for reselling of secondhand jewelry](2C-21-37.md) · 113 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-38. Requisite knowledge, belief for violation](2C-21-38.md) · 63 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-39. Report by purchaser](2C-21-39.md) · 48 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-40. Immunity](2C-21-40.md) · 53 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-41. Regulations](2C-21-41.md) · 26 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-42. Second degree crime](2C-21-42.md) · 192 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:21-43. Sale of certain alarm business signs, decals; prohibited](2C-21-43.md) · 140 words · featured: New Jersey Code of Criminal Justice

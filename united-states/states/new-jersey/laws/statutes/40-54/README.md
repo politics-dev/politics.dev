@@ -1,0 +1,70 @@
+# N.J.S.A. 40:54
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 54. Code id: `us-nj/statutes`. 66 sections, 9,852 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:54-1. Establishment; chapter applicable to libraries established under other laws](40-54-1.md) · 43 words
+- [N.J.S.A. 40:54-2. Referendum](40-54-2.md) · 49 words
+- [N.J.S.A. 40:54-3. Referendum; notice](40-54-3.md) · 58 words
+- [N.J.S.A. 40:54-4. Ballot; form and content](40-54-4.md) · 119 words
+- [N.J.S.A. 40:54-5. Election returns](40-54-5.md) · 39 words
+- [N.J.S.A. 40:54-6. Vote required for adoption](40-54-6.md) · 29 words
+- [N.J.S.A. 40:54-7. Rejection of proposition; second election](40-54-7.md) · 39 words
+- [N.J.S.A. 40:54-7.1. Dissolution of free public libraries](40-54-7.1.md) · 1,056 words
+- [N.J.S.A. 40:54-8. Library tax](40-54-8.md) · 686 words
+- [N.J.S.A. 40:54-8.1. Limitation on increase in amount raised by taxation](40-54-8.1.md) · 78 words
+- [N.J.S.A. 40:54-8.2. Preparation of ballots](40-54-8.2.md) · 399 words
+- [N.J.S.A. 40:54-9. Trustees; number, appointment and term; alternates](40-54-9.md) · 244 words
+- [N.J.S.A. 40:54-10. Vacancies; how filled](40-54-10.md) · 66 words
+- [N.J.S.A. 40:54-11. Trustees; corporate name; organization; officers; certificate; recording and filing](40-54-11.md) · 222 words
+- [N.J.S.A. 40:54-12. Powers of board](40-54-12.md) · 109 words
+- [N.J.S.A. 40:54-12.1. Purchases not requiring advertisements for bids](40-54-12.1.md) · 98 words
+- [N.J.S.A. 40:54-12.2. Free public library administrators, duties](40-54-12.2.md) · 161 words
+- [N.J.S.A. 40:54-13. Trustees; treasurer; bond and duties](40-54-13.md) · 83 words
+- [N.J.S.A. 40:54-14. Trustees; compensation; limitation on amount of indebtedness](40-54-14.md) · 38 words
+- [N.J.S.A. 40:54-15. Annual report, identification of excess funds to municipality, transfer procedure](40-54-15.md) · 663 words
+- [N.J.S.A. 40:54-16. Appropriation for furnishing](40-54-16.md) · 193 words
+- [N.J.S.A. 40:54-17. Fines expended for library purposes](40-54-17.md) · 53 words
+- [N.J.S.A. 40:54-17.1. Moneys from operation of photocopy machines](40-54-17.1.md) · 58 words
+- [N.J.S.A. 40:54-18. Use of money paid by library to municipal treasury](40-54-18.md) · 97 words
+- [N.J.S.A. 40:54-19. Devises and bequests to trustees](40-54-19.md) · 73 words
+- [N.J.S.A. 40:54-19.1. Loan of funds received as gift or bequest](40-54-19.1.md) · 111 words
+- [N.J.S.A. 40:54-19.2. Strict compliance with law in making loans required](40-54-19.2.md) · 39 words
+- [N.J.S.A. 40:54-19.3. Investment of funds; regulation of bonds or securities](40-54-19.3.md) · 149 words
+- [N.J.S.A. 40:54-19.4. Custody of securities; report; minutes](40-54-19.4.md) · 167 words
+- [N.J.S.A. 40:54-19.5. Income from investments](40-54-19.5.md) · 76 words
+- [N.J.S.A. 40:54-20. Gifts of works of art; acceptance and maintenance](40-54-20.md) · 34 words
+- [N.J.S.A. 40:54-21. Acceptance of conditional gifts generally](40-54-21.md) · 137 words
+- [N.J.S.A. 40:54-22. Custodian of gifts; expenditure](40-54-22.md) · 66 words
+- [N.J.S.A. 40:54-23. Municipalities may furnish site where buildings are offered; amount](40-54-23.md) · 187 words
+- [N.J.S.A. 40:54-24. Purchase of site; title](40-54-24.md) · 92 words
+- [N.J.S.A. 40:54-25. Lands and buildings; purchase and alteration; financing; title](40-54-25.md) · 469 words
+- [N.J.S.A. 40:54-26. Bond issues](40-54-26.md) · 78 words
+- [N.J.S.A. 40:54-27. Redemption of bonds](40-54-27.md) · 42 words
+- [N.J.S.A. 40:54-28. Acquisition of lands by condemnation](40-54-28.md) · 117 words
+- [N.J.S.A. 40:54-29. Transfer of books to library](40-54-29.md) · 114 words
+- [N.J.S.A. 40:54-29.3. Joint free public libraries](40-54-29.3.md) · 142 words
+- [N.J.S.A. 40:54-29.4. Apportionment of appropriations](40-54-29.4.md) · 173 words
+- [N.J.S.A. 40:54-29.5. Joint library agreement, filing](40-54-29.5.md) · 91 words
+- [N.J.S.A. 40:54-29.6. Notification of governing bodies after adoption of ordinance; submission of question to voters](40-54-29.6.md) · 88 words
+- [N.J.S.A. 40:54-29.7. Form of ballot](40-54-29.7.md) · 67 words
+- [N.J.S.A. 40:54-29.8. Approval of resolution](40-54-29.8.md) · 64 words
+- [N.J.S.A. 40:54-29.9. Procedure for amendment of joint library agreement](40-54-29.9.md) · 672 words
+- [N.J.S.A. 40:54-29.10. Joint library trustees](40-54-29.10.md) · 269 words
+- [N.J.S.A. 40:54-29.11. Termination of boards of trustees of free public libraries of participating municipalities; assets and obligations](40-54-29.11.md) · 53 words
+- [N.J.S.A. 40:54-29.12. Board of trustees as body corporate; name](40-54-29.12.md) · 38 words
+- [N.J.S.A. 40:54-29.13. Board of trustees](40-54-29.13.md) · 81 words
+- [N.J.S.A. 40:54-29.13a. Joint free public library administrators, duties](40-54-29.13a.md) · 164 words
+- [N.J.S.A. 40:54-29.14. Disbursing officer](40-54-29.14.md) · 28 words
+- [N.J.S.A. 40:54-29.15. Employees](40-54-29.15.md) · 35 words
+- [N.J.S.A. 40:54-29.16. Certification of sum needed for operation of joint library; apportionment](40-54-29.16.md) · 141 words
+- [N.J.S.A. 40:54-29.17. Raising of sum needed, quarterly payments](40-54-29.17.md) · 103 words
+- [N.J.S.A. 40:54-29.18. Capital improvements; certification of sums needed; apportionment of costs](40-54-29.18.md) · 193 words
+- [N.J.S.A. 40:54-29.19. Appropriation for capital improvements; borrowing](40-54-29.19.md) · 116 words
+- [N.J.S.A. 40:54-29.20. Consent to capital improvements; expenditures](40-54-29.20.md) · 52 words
+- [N.J.S.A. 40:54-29.21. Title to realty](40-54-29.21.md) · 52 words
+- [N.J.S.A. 40:54-29.22. Discontinuance of participation in joint library; notice; joint meeting of governing bodies](40-54-29.22.md) · 161 words
+- [N.J.S.A. 40:54-29.23. Discontinuance](40-54-29.23.md) · 185 words
+- [N.J.S.A. 40:54-29.24. Discontinuance; form of ballot](40-54-29.24.md) · 62 words
+- [N.J.S.A. 40:54-29.25. Discontinuance; effect of majority approval; participation in joint library by remaining municipalities](40-54-29.25.md) · 86 words
+- [N.J.S.A. 40:54-29.26. Repeal](40-54-29.26.md) · 11 words
+- [N.J.S.A. 40:54-35. Library funds](40-54-35.md) · 94 words

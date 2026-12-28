@@ -1,0 +1,55 @@
+# N.J.S.A. 58:11B
+
+New Jersey Statutes, Title 58. Waters And Water Supply, chapter 11B. Code id: `us-nj/statutes`. 51 sections, 29,673 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 58:11B-1. Title amended](58-11B-1.md) · 17 words
+- [N.J.S.A. 58:11B-2. Findings, determinations](58-11B-2.md) · 1,072 words
+- [N.J.S.A. 58:11B-3. Definitions](58-11B-3.md) · 2,006 words
+- [N.J.S.A. 58:11B-4. "New Jersey Infrastructure Bank."](58-11B-4.md) · 1,483 words
+- [N.J.S.A. 58:11B-5. Powers](58-11B-5.md) · 1,452 words
+- [N.J.S.A. 58:11B-5a. Community Hazard Assistance Mitigation Program, New Jersey Infrastructure Bank; compliance, powers, duties](58-11B-5a.md) · 590 words
+- [N.J.S.A. 58:11B-5.1. Request by local government for financing of environmental infrastructure projects](58-11B-5.1.md) · 172 words
+- [N.J.S.A. 58:11B-5.2. Financing cost estimate](58-11B-5.2.md) · 325 words
+- [N.J.S.A. 58:11B-6. Issuance of bonds, notes, other obligations](58-11B-6.md) · 2,298 words
+- [N.J.S.A. 58:11B-7. Covenants](58-11B-7.md) · 886 words
+- [N.J.S.A. 58:11B-8. Pledges binding](58-11B-8.md) · 127 words
+- [N.J.S.A. 58:11B-9. Loans to local governments](58-11B-9.md) · 3,132 words
+- [N.J.S.A. 58:11B-9.5. "Disaster Relief Emergency Financing Program Fund."](58-11B-9.5.md) · 1,872 words
+- [N.J.S.A. 58:11B-10. "Wastewater treatment system general loan fund."](58-11B-10.md) · 295 words
+- [N.J.S.A. 58:11B-10.1. "Water supply facilities general loan fund."](58-11B-10.1.md) · 316 words
+- [N.J.S.A. 58:11B-10.2. Department of Environmental Protection Loan Origination Fee Fund](58-11B-10.2.md) · 343 words
+- [N.J.S.A. 58:11B-10.3. Transportation Loan Origination Fee Fund](58-11B-10.3.md) · 297 words
+- [N.J.S.A. 58:11B-10.4. State Transportation Infrastructure Bank Fund](58-11B-10.4.md) · 1,166 words
+- [N.J.S.A. 58:11B-10.5. Maintenance of administrative responsibilities](58-11B-10.5.md) · 284 words
+- [N.J.S.A. 58:11B-10.6. "Community Hazard Assistance Mitigation Program Revolving Loan Fund" established](58-11B-10.6.md) · 664 words
+- [N.J.S.A. 58:11B-10.7. "Community Hazard Assistance Mitigation Program Loan Origination Fee" subaccount established](58-11B-10.7.md) · 202 words
+- [N.J.S.A. 58:11B-10.8. Monies, use, hazard mitigation, resilience projects](58-11B-10.8.md) · 708 words
+- [N.J.S.A. 58:11B-11. Reserve, guarantee funds](58-11B-11.md) · 131 words
+- [N.J.S.A. 58:11B-12. Unpaid obligations of local government units](58-11B-12.md) · 891 words
+- [N.J.S.A. 58:11B-13. No personal liability](58-11B-13.md) · 66 words
+- [N.J.S.A. 58:11B-14. Pledge to bondholders](58-11B-14.md) · 248 words
+- [N.J.S.A. 58:11B-15. Authorized investment](58-11B-15.md) · 131 words
+- [N.J.S.A. 58:11B-16. Conveyance of government property](58-11B-16.md) · 94 words
+- [N.J.S.A. 58:11B-17. Tax exemption](58-11B-17.md) · 150 words
+- [N.J.S.A. 58:11B-18. Default](58-11B-18.md) · 647 words
+- [N.J.S.A. 58:11B-19. Application of trust funds](58-11B-19.md) · 152 words
+- [N.J.S.A. 58:11B-19.1. Receipt of federal funds by trust](58-11B-19.1.md) · 296 words
+- [N.J.S.A. 58:11B-20. "Clean water project priority list."](58-11B-20.md) · 883 words
+- [N.J.S.A. 58:11B-20.1. "Drinking water project priority list."](58-11B-20.1.md) · 826 words
+- [N.J.S.A. 58:11B-20.2. "Transportation project priority list."](58-11B-20.2.md) · 897 words
+- [N.J.S.A. 58:11B-20.3. Short title](58-11B-20.3.md) · 29 words
+- [N.J.S.A. 58:11B-20.4. Definitions](58-11B-20.4.md) · 400 words
+- [N.J.S.A. 58:11B-20.5. Priority system, hazard mitigation, resilience projects, ranking, State Office of Emergency Management](58-11B-20.5.md) · 1,046 words
+- [N.J.S.A. 58:11B-21. Financial plan](58-11B-21.md) · 285 words
+- [N.J.S.A. 58:11B-21.1. Submission of financial plan to Legislature](58-11B-21.1.md) · 297 words
+- [N.J.S.A. 58:11B-22. Submission of financial plan, details; approval](58-11B-22.md) · 173 words
+- [N.J.S.A. 58:11B-22.1. Submission of financial plan, details; approval](58-11B-22.1.md) · 173 words
+- [N.J.S.A. 58:11B-22.2. Submission of consolidated financial plan](58-11B-22.2.md) · 159 words
+- [N.J.S.A. 58:11B-22.3. Submission of financial plan to Legislature](58-11B-22.3.md) · 402 words
+- [N.J.S.A. 58:11B-22.4. Certain allocations unaffected](58-11B-22.4.md) · 53 words
+- [N.J.S.A. 58:11B-22.5. Financial plan submitted to Legislature](58-11B-22.5.md) · 318 words
+- [N.J.S.A. 58:11B-23. Expenditure of funds](58-11B-23.md) · 546 words
+- [N.J.S.A. 58:11B-24. Annual audit](58-11B-24.md) · 152 words
+- [N.J.S.A. 58:11B-25. Rules, regulations for loans, guarantees](58-11B-25.md) · 151 words
+- [N.J.S.A. 58:11B-26. Affirmative action programs; payment of prevailing wages](58-11B-26.md) · 297 words
+- [N.J.S.A. 58:11B-27. Rules, regulations, adoption procedure](58-11B-27.md) · 73 words

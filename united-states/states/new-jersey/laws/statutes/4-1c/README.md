@@ -1,0 +1,99 @@
+# N.J.S.A. 4:1C
+
+New Jersey Statutes, Title 4. Agriculture And Domestic Animals, chapter 1C. Code id: `us-nj/statutes`. 95 sections, 31,159 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 4:1C-1. Short title](4-1C-1.md) · 15 words
+- [N.J.S.A. 4:1C-2. Legislative findings](4-1C-2.md) · 177 words
+- [N.J.S.A. 4:1C-3. Definitions](4-1C-3.md) · 747 words
+- [N.J.S.A. 4:1C-3.1. Certain beekeeping operations protected by "Right to Farm Act."](4-1C-3.1.md) · 130 words
+- [N.J.S.A. 4:1C-3.2. Shellfish aquaculture management unit, commercial farm, protections, entitled](4-1C-3.2.md) · 507 words
+- [N.J.S.A. 4:1C-4. State agriculture development committee; establishment; membership; terms; vacancies; meetings; minutes; staff](4-1C-4.md) · 825 words
+- [N.J.S.A. 4:1C-5. Powers of committee](4-1C-5.md) · 159 words
+- [N.J.S.A. 4:1C-6. Duties of committee](4-1C-6.md) · 251 words
+- [N.J.S.A. 4:1C-7. Additional duties of committee](4-1C-7.md) · 249 words
+- [N.J.S.A. 4:1C-8. Use of appropriations](4-1C-8.md) · 149 words
+- [N.J.S.A. 4:1C-9. Commercial farm owners, operators; permissible activities](4-1C-9.md) · 471 words
+- [N.J.S.A. 4:1C-9a. Farmstand, agricultural operations, sale of firewood](4-1C-9a.md) · 106 words
+- [N.J.S.A. 4:1C-9.1. Rules, regulations adopted by State Agriculture Development Committee](4-1C-9.1.md) · 257 words
+- [N.J.S.A. 4:1C-9.2. Committee to develop rules, regulations; BPU to provide technical assistance](4-1C-9.2.md) · 231 words
+- [N.J.S.A. 4:1C-9.3. Rules, regulations relative to housing of equine-related farm employees](4-1C-9.3.md) · 633 words
+- [N.J.S.A. 4:1C-9.4. Agricultural management practice adoption, housing, resident farm employee](4-1C-9.4.md) · 198 words
+- [N.J.S.A. 4:1C-10. Commercial agricultural operation not a nuisance, compliance with practices](4-1C-10.md) · 151 words
+- [N.J.S.A. 4:1C-10a. Shellfish commercial farm, public health, safety, nuisance, presumption against](4-1C-10a.md) · 156 words
+- [N.J.S.A. 4:1C-10.1. Filing of complaint; process](4-1C-10.1.md) · 283 words
+- [N.J.S.A. 4:1C-10.1a. Farmers to recover reasonable costs, attorney fees, bad faith complaints](4-1C-10.1a.md) · 164 words
+- [N.J.S.A. 4:1C-10.2. Appeal of decision](4-1C-10.2.md) · 60 words
+- [N.J.S.A. 4:1C-10.3. New rule adoption process](4-1C-10.3.md) · 148 words
+- [N.J.S.A. 4:1C-10.4. Rules, regulations, standards](4-1C-10.4.md) · 151 words
+- [N.J.S.A. 4:1C-11. Short title](4-1C-11.md) · 16 words
+- [N.J.S.A. 4:1C-12. Legislative findings and declarations](4-1C-12.md) · 145 words
+- [N.J.S.A. 4:1C-13. Definitions](4-1C-13.md) · 601 words
+- [N.J.S.A. 4:1C-14. County boards](4-1C-14.md) · 625 words
+- [N.J.S.A. 4:1C-15. Duties](4-1C-15.md) · 220 words
+- [N.J.S.A. 4:1C-16. Powers](4-1C-16.md) · 56 words
+- [N.J.S.A. 4:1C-17. Subregional agricultural retention board; membership; dissolution](4-1C-17.md) · 224 words
+- [N.J.S.A. 4:1C-18. Agricultural development area; recommendation and approval](4-1C-18.md) · 184 words
+- [N.J.S.A. 4:1C-19. Land acquisition or construction in agriculture development area; notice of intent; review; hearing](4-1C-19.md) · 340 words
+- [N.J.S.A. 4:1C-20. Petition for farmland preservation program; approval; agreement between board and landowner](4-1C-20.md) · 141 words
+- [N.J.S.A. 4:1C-21. Municipally approved program](4-1C-21.md) · 676 words
+- [N.J.S.A. 4:1C-22. Documentation of municipally approved program](4-1C-22.md) · 147 words
+- [N.J.S.A. 4:1C-23. Zoning of land in program](4-1C-23.md) · 124 words
+- [N.J.S.A. 4:1C-24. Development easement, soil, water conservation project; application by landowners in farmland preservation program](4-1C-24.md) · 478 words
+- [N.J.S.A. 4:1C-25. Public body may not exercise right of eminent domain; begin construction](4-1C-25.md) · 145 words
+- [N.J.S.A. 4:1C-26. Filing of complaint against agricultural operation](4-1C-26.md) · 249 words
+- [N.J.S.A. 4:1C-27. Agricultural activities exempt from emergency restrictions](4-1C-27.md) · 69 words
+- [N.J.S.A. 4:1C-28. Acceptable construction standard for farm structure](4-1C-28.md) · 133 words
+- [N.J.S.A. 4:1C-29. Length of program; termination; inclusion of additional landowners](4-1C-29.md) · 246 words
+- [N.J.S.A. 4:1C-30. Withdrawal of land; taxation](4-1C-30.md) · 267 words
+- [N.J.S.A. 4:1C-31. Development easement purchases](4-1C-31.md) · 1,006 words
+- [N.J.S.A. 4:1C-31.1. Fee simple absolute purchases](4-1C-31.1.md) · 654 words
+- [N.J.S.A. 4:1C-31.2. Rules, regulations](4-1C-31.2.md) · 33 words
+- [N.J.S.A. 4:1C-32. Conveyance of easement following purchase; conditions, restrictions; payment](4-1C-32.md) · 346 words
+- [N.J.S.A. 4:1C-32.1. Special permit to allow rural microenterprise activity on land; terms defined](4-1C-32.1.md) · 1,922 words
+- [N.J.S.A. 4:1C-32.2. Special permit to allow a personal wireless service facility on certain land; conditions; definitions](4-1C-32.2.md) · 1,149 words
+- [N.J.S.A. 4:1C-32.3. Application fee for special permit; suspension, revocation; report](4-1C-32.3.md) · 764 words
+- [N.J.S.A. 4:1C-32.4. Certain generation facilities, structures, equipment permitted on preserved farmland](4-1C-32.4.md) · 906 words
+- [N.J.S.A. 4:1C-32.5. Approval required](4-1C-32.5.md) · 315 words
+- [N.J.S.A. 4:1C-32.6. Report to Governor, Legislature, committees](4-1C-32.6.md) · 204 words
+- [N.J.S.A. 4:1C-32.7. Definitions relative to special occasion events conducted at certain wineries](4-1C-32.7.md) · 170 words
+- [N.J.S.A. 4:1C-32.8. Pilot program permitting special occasion events](4-1C-32.8.md) · 476 words
+- [N.J.S.A. 4:1C-32.9. Audit to determine compliance; certification of annual gross income](4-1C-32.9.md) · 306 words
+- [N.J.S.A. 4:1C-32.10. Violations, penalties](4-1C-32.10.md) · 244 words
+- [N.J.S.A. 4:1C-32.11. Rules, regulations](4-1C-32.11.md) · 57 words
+- [N.J.S.A. 4:1C-32.12. Certain provisions remain effective](4-1C-32.12.md) · 47 words
+- [N.J.S.A. 4:1C-32.13. Reports relative to pilot program](4-1C-32.13.md) · 200 words
+- [N.J.S.A. 4:1C-32.14. Inapplicability of pilot program](4-1C-32.14.md) · 87 words
+- [N.J.S.A. 4:1C-32.15. Findings, declarations](4-1C-32.15.md) · 187 words
+- [N.J.S.A. 4:1C-32.16. Definitions](4-1C-32.16.md) · 624 words
+- [N.J.S.A. 4:1C-32.17. Special occasion event, preserved farmland, compliance, Farmland Preservation Program](4-1C-32.17.md) · 2,432 words
+- [N.J.S.A. 4:1C-32.18. Inspection, preserved farm, grantee, committee, compliance determination, appropriate credentials, rights, limitations](4-1C-32.18.md) · 102 words
+- [N.J.S.A. 4:1C-32.19. Violations, penalties; notification, hearing, rights](4-1C-32.19.md) · 538 words
+- [N.J.S.A. 4:1C-32.20. Rules, regulations](4-1C-32.20.md) · 197 words
+- [N.J.S.A. 4:1C-32.21. Report to Governor, Legislature](4-1C-32.21.md) · 252 words
+- [N.J.S.A. 4:1C-32.22. Transmission, distribution wires crossing preserved farmland, application, parameters](4-1C-32.22.md) · 725 words
+- [N.J.S.A. 4:1C-33. Enforcement of conditions or restrictions](4-1C-33.md) · 43 words
+- [N.J.S.A. 4:1C-34. Persons acquiring developmental easement; sale to board](4-1C-34.md) · 70 words
+- [N.J.S.A. 4:1C-35. Appraisal of value of donation](4-1C-35.md) · 114 words
+- [N.J.S.A. 4:1C-36. Pinelands area, Highlands Region, farmland preservation](4-1C-36.md) · 72 words
+- [N.J.S.A. 4:1C-37. Joint legislative oversight committee; duties](4-1C-37.md) · 151 words
+- [N.J.S.A. 4:1C-37a. Definitions; establishment of program restricting development of privately owned woodland](4-1C-37a.md) · 542 words
+- [N.J.S.A. 4:1C-37.1. Acquisition of property for farmland preservation purposes](4-1C-37.1.md) · 54 words
+- [N.J.S.A. 4:1C-38. Acquisition of land in name of State](4-1C-38.md) · 63 words
+- [N.J.S.A. 4:1C-39. Sale of fee simple absolute interest in land; notice](4-1C-39.md) · 554 words
+- [N.J.S.A. 4:1C-40. Certificate acknowledging landowner compliance](4-1C-40.md) · 81 words
+- [N.J.S.A. 4:1C-41. Priority](4-1C-41.md) · 72 words
+- [N.J.S.A. 4:1C-42. Acquired land held in name of State; sale, conditions](4-1C-42.md) · 70 words
+- [N.J.S.A. 4:1C-43. Appropriation](4-1C-43.md) · 40 words
+- [N.J.S.A. 4:1C-43.1. Farmland preservation planning incentive grant program](4-1C-43.1.md) · 939 words
+- [N.J.S.A. 4:1C-44. Findings, declaration](4-1C-44.md) · 144 words
+- [N.J.S.A. 4:1C-45. Inventory of land suitable for agricultural production](4-1C-45.md) · 220 words
+- [N.J.S.A. 4:1C-46. Priority](4-1C-46.md) · 56 words
+- [N.J.S.A. 4:1C-47. Rules, regulations](4-1C-47.md) · 91 words
+- [N.J.S.A. 4:1C-48. Competitive bid; covenant](4-1C-48.md) · 115 words
+- [N.J.S.A. 4:1C-49. Short title](4-1C-49.md) · 19 words
+- [N.J.S.A. 4:1C-50. Definitions](4-1C-50.md) · 163 words
+- [N.J.S.A. 4:1C-51. State Transfer of Development Rights Bank established](4-1C-51.md) · 526 words
+- [N.J.S.A. 4:1C-52. Powers of board](4-1C-52.md) · 1,085 words
+- [N.J.S.A. 4:1C-53. Establishment, maintenance of Development Potential Transfer Registry](4-1C-53.md) · 209 words
+- [N.J.S.A. 4:1C-54. Sale, exchange, conveyance of development potential](4-1C-54.md) · 348 words
+- [N.J.S.A. 4:1C-55. Report to Governor, Legislature](4-1C-55.md) · 71 words

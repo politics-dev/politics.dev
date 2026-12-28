@@ -1,0 +1,136 @@
+# N.J.S.A. 52:16A
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 16A. Code id: `us-nj/statutes`. 132 sections, 25,255 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:16A-1. Department established](52-16A-1.md) · 24 words
+- [N.J.S.A. 52:16A-2. Secretary of State; appointment; salary; term; vacancy](52-16A-2.md) · 133 words
+- [N.J.S.A. 52:16A-3. Powers, duties and property of existing Secretary of State transferred to Department of State](52-16A-3.md) · 58 words
+- [N.J.S.A. 52:16A-10. Board of State Canvassers](52-16A-10.md) · 43 words
+- [N.J.S.A. 52:16A-11. Powers and duties of Secretary of State](52-16A-11.md) · 93 words
+- [N.J.S.A. 52:16A-11.1. Payment of fees in advance of performance by Department of State](52-16A-11.1.md) · 62 words
+- [N.J.S.A. 52:16A-12. Request officer, Secretary of State as](52-16A-12.md) · 37 words
+- [N.J.S.A. 52:16A-13. Employees of existing office of Secretary of State transferred](52-16A-13.md) · 57 words
+- [N.J.S.A. 52:16A-14. Appropriations transferred](52-16A-14.md) · 47 words
+- [N.J.S.A. 52:16A-15. Civil Service, pension or retirement rights not affected](52-16A-15.md) · 35 words
+- [N.J.S.A. 52:16A-16. Orders, rules and regulations of Secretary of State continued](52-16A-16.md) · 41 words
+- [N.J.S.A. 52:16A-17. Orders, rules and regulations of Athletic Commissioner continued](52-16A-17.md) · 41 words
+- [N.J.S.A. 52:16A-20. Pending actions or proceedings by or against officers whose powers and duties are transferred](52-16A-20.md) · 193 words
+- [N.J.S.A. 52:16A-21. Professional or occupational licenses not affected](52-16A-21.md) · 111 words
+- [N.J.S.A. 52:16A-22. Repeal](52-16A-22.md) · 24 words
+- [N.J.S.A. 52:16A-23. Short title](52-16A-23.md) · 18 words
+- [N.J.S.A. 52:16A-24. Effective date](52-16A-24.md) · 38 words
+- [N.J.S.A. 52:16A-25. State council on the arts; members; appointment; term; vacancies; compensation](52-16A-25.md) · 377 words
+- [N.J.S.A. 52:16A-25.1. Transfer of council on the arts to department of state](52-16A-25.1.md) · 27 words
+- [N.J.S.A. 52:16A-25.2. Transfer in accordance with State Agency Transfer Act](52-16A-25.2.md) · 23 words
+- [N.J.S.A. 52:16A-26. Duties of council](52-16A-26.md) · 163 words
+- [N.J.S.A. 52:16A-26.1. Short title](52-16A-26.1.md) · 19 words
+- [N.J.S.A. 52:16A-26.2. Definitions](52-16A-26.2.md) · 309 words
+- [N.J.S.A. 52:16A-26.3. Powers, responsibilities](52-16A-26.3.md) · 148 words
+- [N.J.S.A. 52:16A-26.4. Application for center designation](52-16A-26.4.md) · 136 words
+- [N.J.S.A. 52:16A-26.5. State cultural center](52-16A-26.5.md) · 243 words
+- [N.J.S.A. 52:16A-26.6. Regional cultural center](52-16A-26.6.md) · 234 words
+- [N.J.S.A. 52:16A-26.7. Continued grant eligibility](52-16A-26.7.md) · 56 words
+- [N.J.S.A. 52:16A-26.8. Eligibility for certain Council on the Arts funding](52-16A-26.8.md) · 76 words
+- [N.J.S.A. 52:16A-26.10. New Jersey State Council on the Arts, best practice guidelines distribution, arts program for at-risk youth, delinquency](52-16A-26.10.md) · 664 words
+- [N.J.S.A. 52:16A-26.11. "Artist District."](52-16A-26.11.md) · 263 words
+- [N.J.S.A. 52:16A-27. Executive director and other personnel; election of chairman and vice chairman; rules and regulations; hearings; annual report](52-16A-27.md) · 297 words
+- [N.J.S.A. 52:16A-28. Council as official agency of state](52-16A-28.md) · 34 words
+- [N.J.S.A. 52:16A-29. Short title](52-16A-29.md) · 16 words
+- [N.J.S.A. 52:16A-30. Definitions](52-16A-30.md) · 472 words
+- [N.J.S.A. 52:16A-31. Fine arts element; inclusion in new public buildings; approval and limitation of expenditures](52-16A-31.md) · 161 words
+- [N.J.S.A. 52:16A-32. Contracts; criteria for selection of artists; register of competent artists](52-16A-32.md) · 186 words
+- [N.J.S.A. 52:16A-33. Selection by public competition](52-16A-33.md) · 343 words
+- [N.J.S.A. 52:16A-34. Consultation by council with relevant arts institutions and organizations](52-16A-34.md) · 112 words
+- [N.J.S.A. 52:16A-35. Commercial recording division; establishment](52-16A-35.md) · 20 words
+- [N.J.S.A. 52:16A-36. Director; personnel; transfer of powers and functions of bureau of commercial recording](52-16A-36.md) · 174 words
+- [N.J.S.A. 52:16A-37. Telephone service](52-16A-37.md) · 160 words
+- [N.J.S.A. 52:16A-38. Expedited over the counter corporate service](52-16A-38.md) · 348 words
+- [N.J.S.A. 52:16A-39. Payment for services; prepaid deposit account](52-16A-39.md) · 35 words
+- [N.J.S.A. 52:16A-40. Additional fees](52-16A-40.md) · 62 words
+- [N.J.S.A. 52:16A-41. Rules, regulations; data processing service fees](52-16A-41.md) · 90 words
+- [N.J.S.A. 52:16A-42. Additional fees dedicated and pledged](52-16A-42.md) · 135 words
+- [N.J.S.A. 52:16A-53. New Jersey Commission on American Indian Affairs; members](52-16A-53.md) · 239 words
+- [N.J.S.A. 52:16A-54. Terms; vacancies](52-16A-54.md) · 106 words
+- [N.J.S.A. 52:16A-55. Election of chairperson](52-16A-55.md) · 102 words
+- [N.J.S.A. 52:16A-56. Commission duties](52-16A-56.md) · 266 words
+- [N.J.S.A. 52:16A-57. Expenses incurred](52-16A-57.md) · 49 words
+- [N.J.S.A. 52:16A-58. Authority of commission](52-16A-58.md) · 206 words
+- [N.J.S.A. 52:16A-59. Annual report](52-16A-59.md) · 17 words
+- [N.J.S.A. 52:16A-72. Short title](52-16A-72.md) · 17 words
+- [N.J.S.A. 52:16A-73. Findings, declarations relative to the New Jersey Cultural Trust](52-16A-73.md) · 202 words
+- [N.J.S.A. 52:16A-74. Definitions relative to the New Jersey Cultural Trust](52-16A-74.md) · 534 words
+- [N.J.S.A. 52:16A-75. "New Jersey Cultural Trust"](52-16A-75.md) · 216 words
+- [N.J.S.A. 52:16A-76. Board of Trustees](52-16A-76.md) · 861 words
+- [N.J.S.A. 52:16A-77. Authority, powers of board](52-16A-77.md) · 876 words
+- [N.J.S.A. 52:16A-78. Annual report on activities of the Cultural Trust](52-16A-78.md) · 187 words
+- [N.J.S.A. 52:16A-79. "New Jersey Cultural Trust Account;" "New Jersey Cultural Trust Fund"](52-16A-79.md) · 892 words
+- [N.J.S.A. 52:16A-80. Donations to Cultural Trust, matching State appropriation](52-16A-80.md) · 386 words
+- [N.J.S.A. 52:16A-81. Council's recommendations for funding](52-16A-81.md) · 147 words
+- [N.J.S.A. 52:16A-82. Historic Trust's recommendations for funding](52-16A-82.md) · 146 words
+- [N.J.S.A. 52:16A-83. Commission's recommendations for funding](52-16A-83.md) · 142 words
+- [N.J.S.A. 52:16A-84. Obligations of recipients](52-16A-84.md) · 88 words
+- [N.J.S.A. 52:16A-85. Regulations, annual funding request](52-16A-85.md) · 150 words
+- [N.J.S.A. 52:16A-86. Findings, declarations relative to Amistad Commission](52-16A-86.md) · 421 words
+- [N.J.S.A. 52:16A-86.1. Definition of "African American"](52-16A-86.1.md) · 27 words
+- [N.J.S.A. 52:16A-87. Amistad Commission established](52-16A-87.md) · 1,000 words
+- [N.J.S.A. 52:16A-88. Responsibilities, duties of Amistad Commission](52-16A-88.md) · 495 words
+- [N.J.S.A. 52:16A-88.1. "Amistad Commission Exemplary Award Program."](52-16A-88.1.md) · 481 words
+- [N.J.S.A. 52:16A-89. Assistance to Amistad Commission](52-16A-89.md) · 101 words
+- [N.J.S.A. 52:16A-90. New Jersey Black Cultural and Heritage Initiative Foundation](52-16A-90.md) · 130 words
+- [N.J.S.A. 52:16A-91. Board of Trustees; terms, vacancies](52-16A-91.md) · 366 words
+- [N.J.S.A. 52:16A-92. Executive Director, employees](52-16A-92.md) · 86 words
+- [N.J.S.A. 52:16A-93. Secretary of State, incorporator of foundation](52-16A-93.md) · 58 words
+- [N.J.S.A. 52:16A-94. Use of funds received by foundation for the initiative](52-16A-94.md) · 346 words
+- [N.J.S.A. 52:16A-95. Provision of financial, service support by Department of State](52-16A-95.md) · 80 words
+- [N.J.S.A. 52:16A-96. Payment of expenses by foundation; private counsel](52-16A-96.md) · 60 words
+- [N.J.S.A. 52:16A-97. Annual audit](52-16A-97.md) · 54 words
+- [N.J.S.A. 52:16A-98. Division of Elections transferred to Department of State](52-16A-98.md) · 209 words
+- [N.J.S.A. 52:16A-99. Findings, declarations relative to Ellis Island](52-16A-99.md) · 427 words
+- [N.J.S.A. 52:16A-100. Ellis Island Advisory Commission](52-16A-100.md) · 578 words
+- [N.J.S.A. 52:16A-101. Responsibilities, duties of Ellis Island Advisory Commission](52-16A-101.md) · 193 words
+- [N.J.S.A. 52:16A-102. Report to Governor, Legislature](52-16A-102.md) · 50 words
+- [N.J.S.A. 52:16A-103. Authority of commission to request information, assistance](52-16A-103.md) · 42 words
+- [N.J.S.A. 52:16A-104. Findings, declarations relative to establishing the "New Jersey-Israel Commission" as permanent](52-16A-104.md) · 259 words
+- [N.J.S.A. 52:16A-105. New Jersey-Israel Commission deemed permanent; membership, vacancies, compensation, meetings](52-16A-105.md) · 524 words
+- [N.J.S.A. 52:16A-106. Designation of chairpersons, subcommittee chairpersons; quorum](52-16A-106.md) · 146 words
+- [N.J.S.A. 52:16A-107. Purpose of New Jersey-Israel Commission](52-16A-107.md) · 85 words
+- [N.J.S.A. 52:16A-108. Authority of New Jersey-Israel Commission](52-16A-108.md) · 104 words
+- [N.J.S.A. 52:16A-109. Consistent provisions of Executive Orders remain in force, effect](52-16A-109.md) · 68 words
+- [N.J.S.A. 52:16A-110. Information for nonprofit organizations provided on the Internet](52-16A-110.md) · 259 words
+- [N.J.S.A. 52:16A-111. Establishment of formats, icons](52-16A-111.md) · 34 words
+- [N.J.S.A. 52:16A-112. Cooperation by State departments, agencies](52-16A-112.md) · 28 words
+- [N.J.S.A. 52:16A-113. Division of the State Museum](52-16A-113.md) · 100 words
+- [N.J.S.A. 52:16A-114. Powers, functions, duties continued; board of trustees abolished](52-16A-114.md) · 196 words
+- [N.J.S.A. 52:16A-115. Authority, powers of division](52-16A-115.md) · 412 words
+- [N.J.S.A. 52:16A-116. Executive director](52-16A-116.md) · 105 words
+- [N.J.S.A. 52:16A-117. Appointment of employees](52-16A-117.md) · 30 words
+- [N.J.S.A. 52:16A-118. Annual reports](52-16A-118.md) · 66 words
+- [N.J.S.A. 52:16A-119. Examination of accounts, books, records](52-16A-119.md) · 71 words
+- [N.J.S.A. 52:16A-120. Duties of military and defense economic ombudsman](52-16A-120.md) · 103 words
+- [N.J.S.A. 52:16A-121. "New Jersey-Made," "NJ-Made" logo](52-16A-121.md) · 189 words
+- [N.J.S.A. 52:16A-122. Designation of Major Event Coordinator](52-16A-122.md) · 168 words
+- [N.J.S.A. 52:16A-123. Findings, declaration relative to the New Jersey Puerto Rico Commission](52-16A-123.md) · 406 words
+- [N.J.S.A. 52:16A-124. New Jersey Puerto Rico Commission established](52-16A-124.md) · 304 words
+- [N.J.S.A. 52:16A-125. Designation of chairpersons, appointment of members](52-16A-125.md) · 129 words
+- [N.J.S.A. 52:16A-126. Purpose of the New Jersey Puerto Rico Commission](52-16A-126.md) · 377 words
+- [N.J.S.A. 52:16A-127. Authority to raise funds](52-16A-127.md) · 109 words
+- [N.J.S.A. 52:16A-128. New Jersey Asian American Pacific Islander Commission; creation, establishment](52-16A-128.md) · 73 words
+- [N.J.S.A. 52:16A-129. Commission membership](52-16A-129.md) · 103 words
+- [N.J.S.A. 52:16A-130. Terms of membership](52-16A-130.md) · 133 words
+- [N.J.S.A. 52:16A-131. Conducting official business; annual report](52-16A-131.md) · 72 words
+- [N.J.S.A. 52:16A-133. Assistance from state governmental entities](52-16A-133.md) · 99 words
+- [N.J.S.A. 52:16A-134. Responsibilities and duties](52-16A-134.md) · 102 words
+- [N.J.S.A. 52:16A-135. Business Action Center, Department of State, customer assistance metrics program; report to Governor, Legislature](52-16A-135.md) · 289 words
+- [N.J.S.A. 52:16A-136. New Jersey Business Action Center, small business manual, established, maintained](52-16A-136.md) · 291 words
+- [N.J.S.A. 52:16A-136a. New Jersey Business Action Center, publicly available information, guidance, small businesses, Internet presence, establish, maintain](52-16A-136a.md) · 141 words
+- [N.J.S.A. 52:16A-136b. New Jersey Business Action Center, outreach, assistance](52-16A-136b.md) · 52 words
+- [N.J.S.A. 52:16A-136.1. Mentorship program, Business Action Center](52-16A-136.1.md) · 226 words
+- [N.J.S.A. 52:16A-136.2. Business Action Center liaison, State, manufacturing businesses; duties, responsibilities](52-16A-136.2.md) · 174 words
+- [N.J.S.A. 52:16A-136.3. Secretary of State, resources, incentives, provide technological, financial, workforce development, manufacturing businesses](52-16A-136.3.md) · 200 words
+- [N.J.S.A. 52:16A-137. "New Jersey Ireland Trade Commission" established; membership requirements](52-16A-137.md) · 417 words
+- [N.J.S.A. 52:16A-138. Commission chairs, quorum](52-16A-138.md) · 68 words
+- [N.J.S.A. 52:16A-139. Commission purpose, duties; report, Governor, Legislature](52-16A-139.md) · 156 words
+- [N.J.S.A. 52:16A-140. Commission, funds, gifts, grants, bequests; Department of the Treasury](52-16A-140.md) · 109 words
+- [N.J.S.A. 52:16A-141. Findings, declarations](52-16A-141.md) · 93 words
+- [N.J.S.A. 52:16A-142. The New Jersey-Haiti Commission established](52-16A-142.md) · 406 words
+- [N.J.S.A. 52:16A-143. New Jersey-Haiti Commission, duties, objectives; report to Governor, Legislature](52-16A-143.md) · 308 words

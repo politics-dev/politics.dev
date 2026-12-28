@@ -1,0 +1,61 @@
+# N.J.S.A. 55:13A
+
+New Jersey Statutes, Title 55. Tenement Houses And Public Housing, chapter 13A. Code id: `us-nj/statutes`. 57 sections, 16,231 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 55:13A-1. Short title](55-13A-1.md) · 17 words
+- [N.J.S.A. 55:13A-2. Declaration of policy; liberal construction](55-13A-2.md) · 51 words
+- [N.J.S.A. 55:13A-3. Definitions](55-13A-3.md) · 1,373 words
+- [N.J.S.A. 55:13A-4. Supervisor of bureau of housing inspection; administration and enforcement of act](55-13A-4.md) · 112 words
+- [N.J.S.A. 55:13A-5. Board of Housing Inspection abolished; powers, functions, duties transferred](55-13A-5.md) · 129 words
+- [N.J.S.A. 55:13A-6. Powers of commissioner](55-13A-6.md) · 668 words
+- [N.J.S.A. 55:13A-7. Rules, regulations](55-13A-7.md) · 412 words
+- [N.J.S.A. 55:13A-7.1. Equipment with smoke detectors or alarms; rules and regulations](55-13A-7.1.md) · 80 words
+- [N.J.S.A. 55:13A-7.2. No code or standard to exceed standards under "State Uniform Construction Code Act"](55-13A-7.2.md) · 33 words
+- [N.J.S.A. 55:13A-7.3. Parking for persons with physical disabilities](55-13A-7.3.md) · 306 words
+- [N.J.S.A. 55:13A-7.4. 5-unit minimum](55-13A-7.4.md) · 14 words
+- [N.J.S.A. 55:13A-7.5. Internal security exemption](55-13A-7.5.md) · 41 words
+- [N.J.S.A. 55:13A-7.6. Applicable provisions](55-13A-7.6.md) · 55 words
+- [N.J.S.A. 55:13A-7.7. Hotel room notices, procedures followed in event of fire or smoke](55-13A-7.7.md) · 87 words
+- [N.J.S.A. 55:13A-7.8. Indirect apportionment of heating costs](55-13A-7.8.md) · 76 words
+- [N.J.S.A. 55:13A-7.9. Method or device, approval, requirements](55-13A-7.9.md) · 326 words
+- [N.J.S.A. 55:13A-7.10. Rules, regulations](55-13A-7.10.md) · 41 words
+- [N.J.S.A. 55:13A-7.11. Existing systems, use](55-13A-7.11.md) · 59 words
+- [N.J.S.A. 55:13A-7.12. Definitions relative to child-protection window guards](55-13A-7.12.md) · 301 words
+- [N.J.S.A. 55:13A-7.12a. Short title](55-13A-7.12a.md) · 29 words
+- [N.J.S.A. 55:13A-7.13. Installation of window guards, maintenance, violations, penalties](55-13A-7.13.md) · 1,123 words
+- [N.J.S.A. 55:13A-7.14. Leases, required notices advising of availability; delivery, posting](55-13A-7.14.md) · 595 words
+- [N.J.S.A. 55:13A-7.15. Noninterference with window guards; removal, certain](55-13A-7.15.md) · 121 words
+- [N.J.S.A. 55:13A-7.16. Rules, regulations; guidelines for use, orientation programs](55-13A-7.16.md) · 230 words
+- [N.J.S.A. 55:13A-7.17. Carbon monoxide sensor devices required in hotel, multiple dwelling](55-13A-7.17.md) · 86 words
+- [N.J.S.A. 55:13A-7.18. Posting of drinking water test reports in multiple dwellings](55-13A-7.18.md) · 403 words
+- [N.J.S.A. 55:13A-7.19. Posting of emergency contact information, instructions on accessing comprehensive social services information in tenant-occupied multiple dwelling](55-13A-7.19.md) · 229 words
+- [N.J.S.A. 55:13A-8. Transmittal of copies of regulations to board; publication; hearing; effective date](55-13A-8.md) · 308 words
+- [N.J.S.A. 55:13A-9. Effect of regulations; revision, repeal or amendment](55-13A-9.md) · 95 words
+- [N.J.S.A. 55:13A-10. Construction of hotels or multiple dwellings; conversion or alteration; compliance with regulations](55-13A-10.md) · 179 words
+- [N.J.S.A. 55:13A-11. Conversion or alteration of existing buildings; exception from regulations; written notice to occupants of exceptions which affect safety](55-13A-11.md) · 469 words
+- [N.J.S.A. 55:13A-12. Certificate or registration; application; fee; annual certification; appointment of agent; notice of violation](55-13A-12.md) · 836 words
+- [N.J.S.A. 55:13A-12.1. Retreat lodging facilities](55-13A-12.1.md) · 41 words
+- [N.J.S.A. 55:13A-13. Inspection; fees](55-13A-13.md) · 2,833 words
+- [N.J.S.A. 55:13A-13a. Conduct of inspections](55-13A-13a.md) · 485 words
+- [N.J.S.A. 55:13A-13.1. Retirement community; exclusion from definition of multiple dwelling; compliance with fire safety standards; self-inspection; filing checklist; certification; failure to comply; notice](55-13A-13.1.md) · 487 words
+- [N.J.S.A. 55:13A-13.2. Fee exemption](55-13A-13.2.md) · 27 words
+- [N.J.S.A. 55:13A-16. Violations; order to terminate; injunctive relief](55-13A-16.md) · 216 words
+- [N.J.S.A. 55:13A-17. Order to vacate; reinspection; hearing; injunctive relief](55-13A-17.md) · 544 words
+- [N.J.S.A. 55:13A-18. Aggrieved persons; hearing; notice](55-13A-18.md) · 274 words
+- [N.J.S.A. 55:13A-19. Violations, penalties](55-13A-19.md) · 603 words
+- [N.J.S.A. 55:13A-20. Service of notices, rules, decisions, orders](55-13A-20.md) · 289 words
+- [N.J.S.A. 55:13A-20.1. Short title](55-13A-20.1.md) · 14 words
+- [N.J.S.A. 55:13A-20.2. Mortgage holder of record; notice of failure by owner to abate violations](55-13A-20.2.md) · 179 words
+- [N.J.S.A. 55:13A-21. Enforcement of provisions](55-13A-21.md) · 94 words
+- [N.J.S.A. 55:13A-22. Offenses](55-13A-22.md) · 128 words
+- [N.J.S.A. 55:13A-23. Actions or proceedings; records](55-13A-23.md) · 51 words
+- [N.J.S.A. 55:13A-24. Hearings; rules of evidence](55-13A-24.md) · 37 words
+- [N.J.S.A. 55:13A-25. Powers and duties of local boards of health not impaired](55-13A-25.md) · 80 words
+- [N.J.S.A. 55:13A-26. Fees and penalties; deposit](55-13A-26.md) · 37 words
+- [N.J.S.A. 55:13A-26.1. Deposit of 50% of penalty moneys in Revolving Housing Development and Demonstration Grant Fund](55-13A-26.1.md) · 38 words
+- [N.J.S.A. 55:13A-26.2. Appropriation for Revolving Housing Development and Demonstration Grant Fund](55-13A-26.2.md) · 75 words
+- [N.J.S.A. 55:13A-27. Partial invalidity](55-13A-27.md) · 62 words
+- [N.J.S.A. 55:13A-28. Repeal](55-13A-28.md) · 185 words
+- [N.J.S.A. 55:13A-29. Definitions relative to hotel sanitation](55-13A-29.md) · 173 words
+- [N.J.S.A. 55:13A-30. Protocols for hotel sanitation](55-13A-30.md) · 358 words
+- [N.J.S.A. 55:13A-31. Rules, regulations](55-13A-31.md) · 37 words

@@ -1,0 +1,76 @@
+# N.J.S.A. 2C:35
+
+New Jersey Statutes, Title 2C. The New Jersey Code Of Criminal Justice, chapter 35. Code id: `us-nj/statutes`. 72 sections, 36,566 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2C:35-1. Short Title](2C-35-1.md) · 17 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-1.1. Declaration of policy and legislative findings](2C-35-1.1.md) · 688 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-1.2. Reference to Code of Criminal Justice](2C-35-1.2.md) · 87 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-2. Definitions](2C-35-2.md) · 2,131 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-3. Leader of Narcotics Trafficking Network](2C-35-3.md) · 535 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-4. Maintaining or operating a controlled dangerous substance production facility](2C-35-4.md) · 191 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-4.1. Booby traps in manufacturing or distribution facilities; fortified premises](2C-35-4.1.md) · 607 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5. Manufacturing, distributing or dispensing](2C-35-5.md) · 1,814 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.2. Manufacturing, etc. gamma hydroxybutyrate; penalties](2C-35-5.2.md) · 74 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.3. Manufacturing, etc. flunitrazepam; penalties](2C-35-5.3.md) · 147 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.3a. Criminalization, degree of crime](2C-35-5.3a.md) · 110 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.3b. Crimes relative to synthetic cannabinoid; degree](2C-35-5.3b.md) · 791 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.3c. Obtaining, possessing synthetic cannabinoid; degree of crime](2C-35-5.3c.md) · 98 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.4. Short title](2C-35-5.4.md) · 19 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.5. Findings, declarations relative to removal, restraint of certain drug offenders](2C-35-5.5.md) · 213 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.6. Definitions relative to removal, restraint of certain offenders](2C-35-5.6.md) · 164 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.7. Issuance of order by court](2C-35-5.7.md) · 1,982 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.8. Violations, penalties](2C-35-5.8.md) · 82 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.9. Certification of offense location](2C-35-5.9.md) · 93 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.10. Discretion to not seek restraining order](2C-35-5.10.md) · 74 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-5.11. Drug enforcement and demand reduction penalty doubled for certain offenses](2C-35-5.11.md) · 62 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-6. Employing a juvenile in a drug distribution scheme](2C-35-6.md) · 281 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-7. Distribution on or within 1,000 feet of school property](2C-35-7.md) · 1,139 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-7a. Review of sentence by court](2C-35-7a.md) · 174 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-7.1. Violations of N.J.S.2C:35-5, certain locations; degree of crime; terms defined](2C-35-7.1.md) · 709 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-8. Distribution to persons under age 18; enhanced punishment](2C-35-8.md) · 401 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-9. Strict Liability for Drug-Induced Deaths](2C-35-9.md) · 318 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10. Possession, use or being under the influence, or failure to make lawful disposition](2C-35-10.md) · 1,293 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10a. Personal use of cannabis items](2C-35-10a.md) · 1,108 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10b. Lawful operation of cannabis establishments, distributors, and delivery services](2C-35-10b.md) · 475 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10b1. Enforcement program, unlicensed manufacture, distribution, sale of purported cannabis, cannabis items](2C-35-10b1.md) · 211 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10c. Criminal investigation](2C-35-10c.md) · 144 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10d. Prohibition of persons under the legal age purchasing cannabis or cannabis resin](2C-35-10d.md) · 877 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10e. Age-based restrictions on sale of tetrahydrocannabinol products](2C-35-10e.md) · 104 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10f. Prohibited business actions, cannabis, hemp-derived products, cannabinoids](2C-35-10f.md) · 827 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10g. Sale of intoxicating hemp beverages, certificate of analysis](2C-35-10g.md) · 384 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10h. Construction of act, transportation, shipment of hemp, hemp-derived cannabinoid products](2C-35-10h.md) · 137 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10i. Enforcement, sale regulations, intoxicating hemp beverage, cannabis item, cannabis product](2C-35-10i.md) · 580 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10j. Attorney General to develop, issue guidelines for law enforcement, sale of hemp-derived, intoxicating hemp products](2C-35-10j.md) · 66 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10.2. Possession, etc. of gamma hydroxybutyrate; penalties](2C-35-10.2.md) · 87 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10.3. Possession, etc. of flunitrazepam; penalties](2C-35-10.3.md) · 86 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10.3a. Criminalization, degree of crime](2C-35-10.3a.md) · 95 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10.4. Toxic chemicals](2C-35-10.4.md) · 288 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-10.5. Prescription legend drugs](2C-35-10.5.md) · 896 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-11. Imitation controlled dangerous substances; distribution, possession, manufacture, etc.; penalties](2C-35-11.md) · 439 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-11.1. Counterfeit drugs, medical devices; degree of crime; definitions](2C-35-11.1.md) · 523 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-11.2. Restrictions upon conviction](2C-35-11.2.md) · 239 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-12. Waiver of Mandatory Minimum and Extended Terms](2C-35-12.md) · 191 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-13. Obtaining by fraud](2C-35-13.md) · 111 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-14. Rehabilitation program for persons with a substance use disorder](2C-35-14.md) · 5,686 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-14.1. Defendant required to submit to professional diagnostic assessment, exceptions](2C-35-14.1.md) · 452 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-14.2. Sentence of special probation for certain defendants](2C-35-14.2.md) · 557 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-14.3. Phase-in of implementation of provisions of law relative to special probation](2C-35-14.3.md) · 148 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-15. Mandatory drug enforcement and demand reduction penalties; collection; disposition; suspension](2C-35-15.md) · 1,306 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-16. Forfeiture or postponement of driving privileges](2C-35-16.md) · 986 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-16.1. Notification to landlord of offenses committed by tenant under "Comprehensive Drug Reform Act of 1987"](2C-35-16.1.md) · 137 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-17. Exception to physician-patient privilege](2C-35-17.md) · 30 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-18. Exemption; burden of proof](2C-35-18.md) · 253 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-19. Laboratory certificates; use; admission into evidence; objections](2C-35-19.md) · 543 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-20. Forensic laboratory fees](2C-35-20.md) · 685 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-21. Seizure in violation of chapter; pretrial destruction of bulk seizures of controlled dangerous substances](2C-35-21.md) · 348 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-22. Severability](2C-35-22.md) · 57 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-23. Pending Cases](2C-35-23.md) · 247 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-23.1. Prosecutor shall not pursue certain charges](2C-35-23.1.md) · 591 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-24. Possession of certain prescription drugs](2C-35-24.md) · 89 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-25. Sale restrictions for ephedrine products; disorderly persons offense](2C-35-25.md) · 173 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-26. Reporting requirement for ephedrine products](2C-35-26.md) · 85 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-27. Permissive inference concerning possession of ephedrine products](2C-35-27.md) · 96 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-28. Unlawful possession of precursors; manufacturing methamphetamine; crime of second degree](2C-35-28.md) · 371 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-29. Definitions relative to industrial use of certain chemicals; not deemed a CDS, certain; inferences](2C-35-29.md) · 615 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-30. Immunity from liability, certain circumstances, for persons seeking medical assistance for someone experiencing a drug overdose](2C-35-30.md) · 478 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:35-31. Protections for certain persons experiencing a drug overdose](2C-35-31.md) · 471 words · featured: New Jersey Code of Criminal Justice

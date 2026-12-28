@@ -1,0 +1,52 @@
+# N.J.S.A. 34:6A
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 6A. Code id: `us-nj/statutes`. 48 sections, 10,007 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:6A-1. Short title](34-6A-1.md) · 16 words
+- [N.J.S.A. 34:6A-2. Definitions](34-6A-2.md) · 264 words
+- [N.J.S.A. 34:6A-3. Safe and healthful place of employment](34-6A-3.md) · 91 words
+- [N.J.S.A. 34:6A-4. Structural adequacy; fire prevention; ventilation and lighting; elevators](34-6A-4.md) · 51 words
+- [N.J.S.A. 34:6A-5. Protective devices or safeguards; rendering ineffective](34-6A-5.md) · 33 words
+- [N.J.S.A. 34:6A-6. Enforcement of act; entry and inspection](34-6A-6.md) · 108 words
+- [N.J.S.A. 34:6A-7. Written orders as to violations; imminent physical hazards](34-6A-7.md) · 328 words
+- [N.J.S.A. 34:6A-8. Aggrieved persons; hearings](34-6A-8.md) · 133 words
+- [N.J.S.A. 34:6A-9. Rules and regulations](34-6A-9.md) · 504 words
+- [N.J.S.A. 34:6A-10. Submission of plans and specifications](34-6A-10.md) · 119 words
+- [N.J.S.A. 34:6A-11. Certificate of registration; duration; renewal; display; fee](34-6A-11.md) · 182 words
+- [N.J.S.A. 34:6A-12. Report of accidental deaths, fines, etc](34-6A-12.md) · 36 words
+- [N.J.S.A. 34:6A-13. Service and assistance to employers](34-6A-13.md) · 43 words
+- [N.J.S.A. 34:6A-14. Bureau of Engineering and Safety](34-6A-14.md) · 113 words
+- [N.J.S.A. 34:6A-15. New Jersey State Industrial Safety Committee](34-6A-15.md) · 153 words
+- [N.J.S.A. 34:6A-16. Industrial Safety Board](34-6A-16.md) · 514 words
+- [N.J.S.A. 34:6A-17. Existing rights or remedies unaffected; burden of care](34-6A-17.md) · 48 words
+- [N.J.S.A. 34:6A-18. Appeals](34-6A-18.md) · 37 words
+- [N.J.S.A. 34:6A-19. Penalties; compromise of claims](34-6A-19.md) · 266 words
+- [N.J.S.A. 34:6A-20. Repealer; savings clause](34-6A-20.md) · 71 words
+- [N.J.S.A. 34:6A-21. Severability](34-6A-21.md) · 25 words
+- [N.J.S.A. 34:6A-22. Exemptions](34-6A-22.md) · 385 words
+- [N.J.S.A. 34:6A-23. Exceptions from literal requirements of rules and regulations](34-6A-23.md) · 185 words
+- [N.J.S.A. 34:6A-24. Duties of Health Department not abrogated](34-6A-24.md) · 23 words
+- [N.J.S.A. 34:6A-25. Short title](34-6A-25.md) · 29 words
+- [N.J.S.A. 34:6A-26. Legislative findings](34-6A-26.md) · 132 words
+- [N.J.S.A. 34:6A-27. Definition](34-6A-27.md) · 270 words
+- [N.J.S.A. 34:6A-28. Advisory board](34-6A-28.md) · 304 words
+- [N.J.S.A. 34:6A-29. Plan for health and safety standards](34-6A-29.md) · 319 words
+- [N.J.S.A. 34:6A-30. Adoption of standards](34-6A-30.md) · 537 words
+- [N.J.S.A. 34:6A-31. Promotion of goals of the act](34-6A-31.md) · 172 words
+- [N.J.S.A. 34:6A-32. Promulgation of regulations](34-6A-32.md) · 279 words
+- [N.J.S.A. 34:6A-33. Responsibilities of employers](34-6A-33.md) · 48 words
+- [N.J.S.A. 34:6A-34. Duty of compliance by public employees](34-6A-34.md) · 27 words
+- [N.J.S.A. 34:6A-35. Inspections; compliance](34-6A-35.md) · 399 words
+- [N.J.S.A. 34:6A-36. Notice of safety violation](34-6A-36.md) · 264 words
+- [N.J.S.A. 34:6A-38. Notice of health standard violation](34-6A-38.md) · 302 words
+- [N.J.S.A. 34:6A-39. Variances](34-6A-39.md) · 895 words
+- [N.J.S.A. 34:6A-40. Employer records; reports](34-6A-40.md) · 384 words
+- [N.J.S.A. 34:6A-41. Compliance orders; violations; penalties](34-6A-41.md) · 700 words
+- [N.J.S.A. 34:6A-42. Occupational Safety and Health Review Commission](34-6A-42.md) · 311 words
+- [N.J.S.A. 34:6A-43. Appeals from decision of review commission](34-6A-43.md) · 19 words
+- [N.J.S.A. 34:6A-44. Restraining orders](34-6A-44.md) · 104 words
+- [N.J.S.A. 34:6A-45. Retaliatory discrimination prohibited](34-6A-45.md) · 337 words
+- [N.J.S.A. 34:6A-47. Advisors to commission of capital budgeting and planning on workplace safety and health](34-6A-47.md) · 49 words
+- [N.J.S.A. 34:6A-48. Act inapplicable to right to strike](34-6A-48.md) · 21 words
+- [N.J.S.A. 34:6A-49. Uniform codes not superseded, permits required](34-6A-49.md) · 219 words
+- [N.J.S.A. 34:6A-50. Annual report](34-6A-50.md) · 158 words

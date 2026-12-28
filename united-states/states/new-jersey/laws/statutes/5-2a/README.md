@@ -1,0 +1,42 @@
+# N.J.S.A. 5:2A
+
+New Jersey Statutes, Title 5. Amusements, Public Exhibitions And Meetings, chapter 2A. Code id: `us-nj/statutes`. 38 sections, 8,386 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 5:2A-1. Definitions](5-2A-1.md) · 446 words
+- [N.J.S.A. 5:2A-2. Findings, declarations](5-2A-2.md) · 374 words
+- [N.J.S.A. 5:2A-3. State Athletic Control Board](5-2A-3.md) · 407 words
+- [N.J.S.A. 5:2A-4. Authority of State Athletic Control Board](5-2A-4.md) · 149 words
+- [N.J.S.A. 5:2A-5. Commissioner, other personnel](5-2A-5.md) · 222 words
+- [N.J.S.A. 5:2A-6. Restrictions on board members, employees, agents](5-2A-6.md) · 281 words
+- [N.J.S.A. 5:2A-6.1. Prohibited officeholding](5-2A-6.1.md) · 53 words
+- [N.J.S.A. 5:2A-7. Responsibilities of board](5-2A-7.md) · 159 words
+- [N.J.S.A. 5:2A-8. Medical advisory council](5-2A-8.md) · 593 words
+- [N.J.S.A. 5:2A-8.1. Temporary bans](5-2A-8.1.md) · 157 words
+- [N.J.S.A. 5:2A-9. Investigations](5-2A-9.md) · 361 words
+- [N.J.S.A. 5:2A-10. Immunity](5-2A-10.md) · 438 words
+- [N.J.S.A. 5:2A-11. Violations, penalties](5-2A-11.md) · 167 words
+- [N.J.S.A. 5:2A-12. Docketing as judgment](5-2A-12.md) · 193 words
+- [N.J.S.A. 5:2A-13. Injunction](5-2A-13.md) · 104 words
+- [N.J.S.A. 5:2A-14. Licensure](5-2A-14.md) · 216 words
+- [N.J.S.A. 5:2A-14.1. Events at casino hotels; licensure of promoter required](5-2A-14.1.md) · 373 words
+- [N.J.S.A. 5:2A-14.2. Medical insurance required](5-2A-14.2.md) · 167 words
+- [N.J.S.A. 5:2A-14.3. Professional wrestling events, exhibitions in casino hotels, requirements](5-2A-14.3.md) · 122 words
+- [N.J.S.A. 5:2A-15. Licensure of boxers](5-2A-15.md) · 341 words
+- [N.J.S.A. 5:2A-16. Bond required](5-2A-16.md) · 98 words
+- [N.J.S.A. 5:2A-17. Authority of board to discipline licenses](5-2A-17.md) · 388 words
+- [N.J.S.A. 5:2A-18. Permit required by promoter](5-2A-18.md) · 749 words
+- [N.J.S.A. 5:2A-18.1. Ringside physicians, ambulance required](5-2A-18.1.md) · 110 words
+- [N.J.S.A. 5:2A-18.2. Ophthalmological, neurological examination](5-2A-18.2.md) · 128 words
+- [N.J.S.A. 5:2A-19. State Athletic Control Board Account](5-2A-19.md) · 147 words
+- [N.J.S.A. 5:2A-20. Tax on complimentary tickets, receipts](5-2A-20.md) · 632 words
+- [N.J.S.A. 5:2A-21. Approval of printers](5-2A-21.md) · 65 words
+- [N.J.S.A. 5:2A-22. Authority of Attorney General relative to casino licensee](5-2A-22.md) · 298 words
+- [N.J.S.A. 5:2A-23. $1,000 penalty](5-2A-23.md) · 40 words
+- [N.J.S.A. 5:2A-24. School exemption](5-2A-24.md) · 118 words
+- [N.J.S.A. 5:2A-25. Study, report](5-2A-25.md) · 65 words
+- [N.J.S.A. 5:2A-26. Scoring in writing](5-2A-26.md) · 28 words
+- [N.J.S.A. 5:2A-27. Restrictions on promoters](5-2A-27.md) · 79 words
+- [N.J.S.A. 5:2A-28. No cash payments](5-2A-28.md) · 41 words
+- [N.J.S.A. 5:2A-29. Inspection of training facilities](5-2A-29.md) · 12 words
+- [N.J.S.A. 5:2A-30. Agency transfer act applicable](5-2A-30.md) · 25 words
+- [N.J.S.A. 5:2A-31. Existing licenses](5-2A-31.md) · 40 words

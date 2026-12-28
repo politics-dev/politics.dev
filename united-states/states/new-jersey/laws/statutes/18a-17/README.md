@@ -1,0 +1,85 @@
+# N.J.S.A. 18A:17
+
+New Jersey Statutes, Title 18A. Education, chapter 17. Code id: `us-nj/statutes`. 81 sections, 9,863 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:17-1. Removal, etc., of secretaries, assistant secretaries, school business administrators and business managers during terms of office](18A-17-1.md) · 51 words
+- [N.J.S.A. 18A:17-2. Tenure of secretaries, assistant secretaries, school business administrators, business managers and secretarial and clerical employees](18A-17-2.md) · 254 words
+- [N.J.S.A. 18A:17-3. Tenure of janitorial employees](18A-17-3.md) · 91 words
+- [N.J.S.A. 18A:17-4. Reduction in number of janitorial employees](18A-17-4.md) · 134 words
+- [N.J.S.A. 18A:17-5. Appointment of secretary of board of education; terms; compensation; vacancy](18A-17-5.md) · 215 words
+- [N.J.S.A. 18A:17-6. Bond of secretary](18A-17-6.md) · 195 words
+- [N.J.S.A. 18A:17-7. Notices, minutes, special meetings](18A-17-7.md) · 43 words
+- [N.J.S.A. 18A:17-8. Duties of secretary as general accountant of board](18A-17-8.md) · 205 words
+- [N.J.S.A. 18A:17-9. Monthly reconciliation of bank account statements; report by secretary](18A-17-9.md) · 197 words
+- [N.J.S.A. 18A:17-9.1. Board secretary to receive, hold moneys in certain districts](18A-17-9.1.md) · 170 words
+- [N.J.S.A. 18A:17-9.2. Board secretary to keep records in certain districts](18A-17-9.2.md) · 69 words
+- [N.J.S.A. 18A:17-10. Secretary; annual report](18A-17-10.md) · 69 words
+- [N.J.S.A. 18A:17-11. Secretary; taking oaths](18A-17-11.md) · 21 words
+- [N.J.S.A. 18A:17-12. Secretary; annual financial report to commissioner](18A-17-12.md) · 92 words
+- [N.J.S.A. 18A:17-12.1. Secretary; retirement on pension; amount](18A-17-12.1.md) · 148 words
+- [N.J.S.A. 18A:17-12.2. Secretary; pension funds](18A-17-12.2.md) · 32 words
+- [N.J.S.A. 18A:17-13. Assistant and acting secretaries; appointment, powers and duties](18A-17-13.md) · 200 words
+- [N.J.S.A. 18A:17-14. Clerks in secretary's office](18A-17-14.md) · 41 words
+- [N.J.S.A. 18A:17-14.1. Appointment of school business administrator; duties; subcontracting; tenure acquisition](18A-17-14.1.md) · 144 words
+- [N.J.S.A. 18A:17-14.2. Qualifications](18A-17-14.2.md) · 65 words
+- [N.J.S.A. 18A:17-14.3. Secretary or business manager appointed school administrator; tenure](18A-17-14.3.md) · 36 words
+- [N.J.S.A. 18A:17-14.4. Compliance with requirements for income tax on compensation of administrators](18A-17-14.4.md) · 69 words
+- [N.J.S.A. 18A:17-15. Appointment of superintendents; terms; apportionment of expense](18A-17-15.md) · 222 words
+- [N.J.S.A. 18A:17-15.1. Required provision of superintendent's employment contract](18A-17-15.1.md) · 48 words
+- [N.J.S.A. 18A:17-16. Appointment and removal of assistant superintendents](18A-17-16.md) · 79 words
+- [N.J.S.A. 18A:17-17. Certificate required](18A-17-17.md) · 31 words
+- [N.J.S.A. 18A:17-18. Full time required of superintendents; when](18A-17-18.md) · 31 words
+- [N.J.S.A. 18A:17-19. Salaries](18A-17-19.md) · 41 words
+- [N.J.S.A. 18A:17-19.1. Bonus in employment contract of superintendent prohibited under certain circumstances](18A-17-19.1.md) · 87 words
+- [N.J.S.A. 18A:17-19.2. DOE not to regulate maximum salary of superintendent](18A-17-19.2.md) · 28 words
+- [N.J.S.A. 18A:17-20. Superintendent; general powers and duties](18A-17-20.md) · 308 words
+- [N.J.S.A. 18A:17-20.1. Reappointment of superintendent](18A-17-20.1.md) · 154 words
+- [N.J.S.A. 18A:17-20.2. Dismissal of superintendent](18A-17-20.2.md) · 46 words
+- [N.J.S.A. 18A:17-20.2a. Required actions relative to early termination of superintendent's employment contract](18A-17-20.2a.md) · 201 words
+- [N.J.S.A. 18A:17-20.3. Evaluation of superintendent's performance](18A-17-20.3.md) · 169 words
+- [N.J.S.A. 18A:17-20.4. Tenure rights not affected](18A-17-20.4.md) · 61 words
+- [N.J.S.A. 18A:17-20.5. Appointment of administrative principal](18A-17-20.5.md) · 222 words
+- [N.J.S.A. 18A:17-21. Annual report to commissioner](18A-17-21.md) · 57 words
+- [N.J.S.A. 18A:17-22. Assistant superintendent; duties](18A-17-22.md) · 31 words
+- [N.J.S.A. 18A:17-23. Suspension of assistant superintendent](18A-17-23.md) · 20 words
+- [N.J.S.A. 18A:17-24. Clerks in superintendent's office](18A-17-24.md) · 41 words
+- [N.J.S.A. 18A:17-24.1. Sharing of superintendent, school business administrator; procedure](18A-17-24.1.md) · 272 words
+- [N.J.S.A. 18A:17-24.2. Contract for sharing superintendent, school business administrator](18A-17-24.2.md) · 319 words
+- [N.J.S.A. 18A:17-24.3. Appointment of shared superintendent, school business administrator; terms](18A-17-24.3.md) · 302 words
+- [N.J.S.A. 18A:17-24.4. Grounds for dismissal of shared superintendent, school business administrator](18A-17-24.4.md) · 48 words
+- [N.J.S.A. 18A:17-24.5. Position of shared superintendent, business administrator not tenurable](18A-17-24.5.md) · 81 words
+- [N.J.S.A. 18A:17-24.6. Determination of initial terms, conditions of employment contract](18A-17-24.6.md) · 107 words
+- [N.J.S.A. 18A:17-24.7. Individual evaluation of shared superintendent, school business administrator](18A-17-24.7.md) · 25 words
+- [N.J.S.A. 18A:17-24.8. Mediation of contract disputes](18A-17-24.8.md) · 41 words
+- [N.J.S.A. 18A:17-24.9. Law supersedes "Interlocal Services Act"](18A-17-24.9.md) · 55 words
+- [N.J.S.A. 18A:17-25. Appointment; salary; removal](18A-17-25.md) · 56 words
+- [N.J.S.A. 18A:17-26. Bond of business manager](18A-17-26.md) · 57 words
+- [N.J.S.A. 18A:17-27. Attendance upon meetings of the board](18A-17-27.md) · 31 words
+- [N.J.S.A. 18A:17-28. Duties of business manager](18A-17-28.md) · 198 words
+- [N.J.S.A. 18A:17-29. Appointment of clerks](18A-17-29.md) · 27 words
+- [N.J.S.A. 18A:17-30. Business assistants; appointments, etc](18A-17-30.md) · 32 words
+- [N.J.S.A. 18A:17-31. Treasurer of school moneys](18A-17-31.md) · 64 words
+- [N.J.S.A. 18A:17-32. Bond of treasurer](18A-17-32.md) · 151 words
+- [N.J.S.A. 18A:17-33. Compensation](18A-17-33.md) · 16 words
+- [N.J.S.A. 18A:17-34. Receipt and disposition of moneys](18A-17-34.md) · 176 words
+- [N.J.S.A. 18A:17-35. Records of receipts and payments](18A-17-35.md) · 60 words
+- [N.J.S.A. 18A:17-36. Accounting; monthly and annual reports](18A-17-36.md) · 130 words
+- [N.J.S.A. 18A:17-41. Rules and regulations governing janitorial employees](18A-17-41.md) · 43 words
+- [N.J.S.A. 18A:17-42. Preamble; purpose of article](18A-17-42.md) · 125 words
+- [N.J.S.A. 18A:17-43. Employment of law enforcement officers](18A-17-43.md) · 113 words
+- [N.J.S.A. 18A:17-43.1. Training course required for service as safe schools resource officer, liaison to law enforcement](18A-17-43.1.md) · 202 words
+- [N.J.S.A. 18A:17-43.2. New Jersey School Safety Specialist Academy, Certification programs](18A-17-43.2.md) · 217 words
+- [N.J.S.A. 18A:17-43.3. Designation of school safety specialist](18A-17-43.3.md) · 121 words
+- [N.J.S.A. 18A:17-43.4. Threat assessment team, establishment, policy; school district, charter school, renaissance school project](18A-17-43.4.md) · 314 words
+- [N.J.S.A. 18A:17-43.5. Alignment of threat assessment team policy](18A-17-43.5.md) · 444 words
+- [N.J.S.A. 18A:17-43.6. Guidelines developed; training provided](18A-17-43.6.md) · 100 words
+- [N.J.S.A. 18A:17-45. Rules and regulations to be established by commissioner](18A-17-45.md) · 23 words
+- [N.J.S.A. 18A:17-46. Reporting of certain acts by school employee; report; public hearing](18A-17-46.md) · 595 words
+- [N.J.S.A. 18A:17-47. Discharge of, or discrimination against, school employee who files report](18A-17-47.md) · 93 words
+- [N.J.S.A. 18A:17-48. Annual report to Legislature](18A-17-48.md) · 163 words
+- [N.J.S.A. 18A:17-49. Definitions relative to public school facilities](18A-17-49.md) · 241 words
+- [N.J.S.A. 18A:17-50. Conditions of employing building and grounds supervisor](18A-17-50.md) · 98 words
+- [N.J.S.A. 18A:17-51. Applicant to provide certification documentation](18A-17-51.md) · 48 words
+- [N.J.S.A. 18A:17-52. Rules, regulations](18A-17-52.md) · 32 words
+- [N.J.S.A. 18A:17-53. Issuance of authorization to serve as educational facilities manager](18A-17-53.md) · 107 words
+- [N.J.S.A. 18A:17-54. Application for renewal of authorization](18A-17-54.md) · 118 words

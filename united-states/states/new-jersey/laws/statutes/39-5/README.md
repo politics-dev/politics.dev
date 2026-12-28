@@ -1,0 +1,63 @@
+# N.J.S.A. 39:5
+
+New Jersey Statutes, Title 39. Motor Vehicles And Traffic Regulation, chapter 5. Code id: `us-nj/statutes`. 59 sections, 10,993 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 39:5-1. Enforcement](39-5-1.md) · 68 words
+- [N.J.S.A. 39:5-2. Judicial powers of director](39-5-2.md) · 108 words
+- [N.J.S.A. 39:5-3. Appearance, arrest process; complaint; venue](39-5-3.md) · 348 words
+- [N.J.S.A. 39:5-5. Entitling proceedings; bond to secure costs](39-5-5.md) · 75 words
+- [N.J.S.A. 39:5-6. Performance of ministerial acts](39-5-6.md) · 84 words
+- [N.J.S.A. 39:5-7. Suspension of sentence; probation](39-5-7.md) · 83 words
+- [N.J.S.A. 39:5-9. Forfeiture of bond or cash deposit; disposition of moneys](39-5-9.md) · 184 words
+- [N.J.S.A. 39:5-11. Appeal to Superior Court; procedure](39-5-11.md) · 86 words
+- [N.J.S.A. 39:5-20. Complaint represented on trial on appeal by county prosecutor, attorney general or municipal attorney; aid in prosecution](39-5-20.md) · 131 words
+- [N.J.S.A. 39:5-22. Revoked license not restored by appeal](39-5-22.md) · 59 words
+- [N.J.S.A. 39:5-24. Proceedings on Sunday](39-5-24.md) · 49 words
+- [N.J.S.A. 39:5-25. Arrest without warrant](39-5-25.md) · 323 words
+- [N.J.S.A. 39:5-25.1. Summons, identification of motorist as holder of commercial driver license](39-5-25.1.md) · 51 words
+- [N.J.S.A. 39:5-27. License exhibited to magistrate upon arrest](39-5-27.md) · 66 words
+- [N.J.S.A. 39:5-28. Validity, service and effect of summons or warrant and arrest thereon in county other than where issued](39-5-28.md) · 59 words
+- [N.J.S.A. 39:5-30. Suspension, revocation of registration, license certificates](39-5-30.md) · 1,962 words
+- [N.J.S.A. 39:5-30a. Habitual offender defined](39-5-30a.md) · 29 words
+- [N.J.S.A. 39:5-30b. Suspension of license; period of time; notice; hearing](39-5-30b.md) · 305 words
+- [N.J.S.A. 39:5-30c. Maximum suspension period; circumstances determining](39-5-30c.md) · 112 words
+- [N.J.S.A. 39:5-30d. Concurrent suspension; application for reinstatement](39-5-30d.md) · 37 words
+- [N.J.S.A. 39:5-30e. Operation of motor vehicle during suspension; fine and imprisonment](39-5-30e.md) · 92 words
+- [N.J.S.A. 39:5-30.1. Suspension or revocation of driver's license where reciprocity driving privilege is suspended or revoked in another state](39-5-30.1.md) · 145 words
+- [N.J.S.A. 39:5-30.2. Review by chief administrator, alternatives to suspension, revocation](39-5-30.2.md) · 210 words
+- [N.J.S.A. 39:5-30.4. Driver Improvement Program; fee](39-5-30.4.md) · 66 words
+- [N.J.S.A. 39:5-30.5. Penalty points; rules and regulations; authority to adopt](39-5-30.5.md) · 89 words
+- [N.J.S.A. 39:5-30.5a. Assessment of points](39-5-30.5a.md) · 152 words
+- [N.J.S.A. 39:5-30.6. Penalty points; assessment; record](39-5-30.6.md) · 107 words
+- [N.J.S.A. 39:5-30.7. Accumulated points; notification](39-5-30.7.md) · 45 words
+- [N.J.S.A. 39:5-30.8. Suspension of license; accumulated points; notice; effective date; hearing; failure to appear](39-5-30.8.md) · 368 words
+- [N.J.S.A. 39:5-30.9. Reduction of points](39-5-30.9.md) · 204 words
+- [N.J.S.A. 39:5-30.10. Subsequent violations; suspension; notice; hearing; failure to appear](39-5-30.10.md) · 350 words
+- [N.J.S.A. 39:5-30.11. Initial notification; defense; accumulated points](39-5-30.11.md) · 121 words
+- [N.J.S.A. 39:5-30.12. Definitions](39-5-30.12.md) · 225 words
+- [N.J.S.A. 39:5-30.14. Notice of suspension, revocation, postponement; hearing request](39-5-30.14.md) · 102 words
+- [N.J.S.A. 39:5-30.15. Responsibility of director](39-5-30.15.md) · 41 words
+- [N.J.S.A. 39:5-30.16. Rules, regulations](39-5-30.16.md) · 34 words
+- [N.J.S.A. 39:5-31. Revocation of driver's license by director or magistrate](39-5-31.md) · 56 words
+- [N.J.S.A. 39:5-32. Validation, granting of new license](39-5-32.md) · 38 words
+- [N.J.S.A. 39:5-33. Validity of new license](39-5-33.md) · 36 words
+- [N.J.S.A. 39:5-34. Granting of new registration](39-5-34.md) · 45 words
+- [N.J.S.A. 39:5-35. Return or surrender of suspended or revoked driver's license or registration certificate and registration plates](39-5-35.md) · 93 words
+- [N.J.S.A. 39:5-36. Incarceration for default on certain penalties, surcharges; other actions by court](39-5-36.md) · 397 words
+- [N.J.S.A. 39:5-36.1. Fee for dishonored check or payment](39-5-36.1.md) · 116 words
+- [N.J.S.A. 39:5-39. Physician's fee in certain cases](39-5-39.md) · 108 words
+- [N.J.S.A. 39:5-40. Disposition of moneys received under motor vehicle law](39-5-40.md) · 77 words
+- [N.J.S.A. 39:5-41. Fines, penalties, forfeitures, disposition of; exceptions](39-5-41.md) · 1,552 words
+- [N.J.S.A. 39:5-42. Reports by judges to chief administrator on violations, crimes and offenses; removal of certain information](39-5-42.md) · 340 words
+- [N.J.S.A. 39:5-42.1. Refund of additional insurance premiums](39-5-42.1.md) · 64 words
+- [N.J.S.A. 39:5-43. Failure to pay over fines collected; penalty](39-5-43.md) · 75 words
+- [N.J.S.A. 39:5-44. Record of fines payable to county; inspection](39-5-44.md) · 82 words
+- [N.J.S.A. 39:5-45. Itemized receipt](39-5-45.md) · 257 words
+- [N.J.S.A. 39:5-46. Report to commission of stolen produce](39-5-46.md) · 108 words
+- [N.J.S.A. 39:5-47. Seizure, sale of stolen motor vehicles](39-5-47.md) · 197 words
+- [N.J.S.A. 39:5-51. Information to municipal court judges](39-5-51.md) · 115 words
+- [N.J.S.A. 39:5-52. Information to victim](39-5-52.md) · 295 words
+- [N.J.S.A. 39:5-53. Definitions relative to diplomatic immunity for certain offenses](39-5-53.md) · 84 words
+- [N.J.S.A. 39:5-54. Procedure for law enforcement officer stopping person with diplomatic immunity](39-5-54.md) · 180 words
+- [N.J.S.A. 39:5-55. Records kept, forwarded by DMV](39-5-55.md) · 69 words
+- [N.J.S.A. 39:5-56. Other laws unaffected](39-5-56.md) · 39 words

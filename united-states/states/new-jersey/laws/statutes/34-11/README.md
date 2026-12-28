@@ -1,0 +1,228 @@
+# N.J.S.A. 34:11
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 11. Code id: `us-nj/statutes`. 224 sections, 57,949 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:11-2. Weekly payment of wages by railroad, express, car-loading and car-forwarding companies; agreements to contrary; action by employee](34-11-2.md) · 288 words
+- [N.J.S.A. 34:11-3. Penalty for violation; suit; limitation of action; disposition of penalties](34-11-3.md) · 88 words
+- [N.J.S.A. 34:11-4.1. Definitions](34-11-4.1.md) · 158 words
+- [N.J.S.A. 34:11-4.2. Time and mode of payment; paydays](34-11-4.2.md) · 208 words
+- [N.J.S.A. 34:11-4.2a. Payment by deposit in financial institution; consent by employee; cancellation; notice](34-11-4.2a.md) · 153 words
+- [N.J.S.A. 34:11-4.3. Termination or suspension of employment](34-11-4.3.md) · 180 words
+- [N.J.S.A. 34:11-4.4. Withholding from wages](34-11-4.4.md) · 705 words
+- [N.J.S.A. 34:11-4.4a. Contributions withheld, diverted; conditions](34-11-4.4a.md) · 453 words
+- [N.J.S.A. 34:11-4.5. Death of employee](34-11-4.5.md) · 126 words
+- [N.J.S.A. 34:11-4.6. Dissemination of information; records](34-11-4.6.md) · 342 words
+- [N.J.S.A. 34:11-4.7. Agreements by employer with employee](34-11-4.7.md) · 133 words
+- [N.J.S.A. 34:11-4.8. Dispute over amount of wages](34-11-4.8.md) · 109 words
+- [N.J.S.A. 34:11-4.9. Duties of commissioner](34-11-4.9.md) · 606 words
+- [N.J.S.A. 34:11-4.10. Violations, penalties](34-11-4.10.md) · 1,641 words
+- [N.J.S.A. 34:11-4.11. Rules and regulations](34-11-4.11.md) · 134 words
+- [N.J.S.A. 34:11-4.12. Construction of act](34-11-4.12.md) · 35 words
+- [N.J.S.A. 34:11-4.13. Repeal](34-11-4.13.md) · 19 words
+- [N.J.S.A. 34:11-4.14. Unlawful diverting of wages](34-11-4.14.md) · 160 words
+- [N.J.S.A. 34:11-4.15. Disclosure of employee information, certain; change in control, health care entity employer](34-11-4.15.md) · 1,421 words
+- [N.J.S.A. 34:11-10. Commitment for failure to pay judgment](34-11-10.md) · 71 words
+- [N.J.S.A. 34:11-16. Enforcement of act by department of labor](34-11-16.md) · 29 words
+- [N.J.S.A. 34:11-17. Negotiable orders](34-11-17.md) · 96 words
+- [N.J.S.A. 34:11-18. Forfeiture on issuing orders in payment for labor; no offset; limitations](34-11-18.md) · 104 words
+- [N.J.S.A. 34:11-19. Punishment for issuing orders in payment for labor](34-11-19.md) · 34 words
+- [N.J.S.A. 34:11-21. Attempting to control employees in purchase of store goods unlawful](34-11-21.md) · 77 words
+- [N.J.S.A. 34:11-22. Penalty for attempting to control employees in purchase of store goods](34-11-22.md) · 52 words
+- [N.J.S.A. 34:11-24.1. Medical examinations requested by employers; imposition of cost on employees prohibited](34-11-24.1.md) · 118 words
+- [N.J.S.A. 34:11-24.2. Penalty for violation](34-11-24.2.md) · 44 words
+- [N.J.S.A. 34:11-24.3. Effective date](34-11-24.3.md) · 13 words
+- [N.J.S.A. 34:11-31. Payment of wages condition precedent to removal of employer's personal property on levy of execution or other process](34-11-31.md) · 166 words
+- [N.J.S.A. 34:11-32. Procedure where personal property is removed under process without payment of wages of debtor's employees](34-11-32.md) · 162 words
+- [N.J.S.A. 34:11-33. Wages for services bestowed on property of manufacturers in hands of receivers](34-11-33.md) · 115 words
+- [N.J.S.A. 34:11-33.1. Income or wage tax advantages for New Jersey residents with income from other jurisdictions; legislative findings](34-11-33.1.md) · 269 words
+- [N.J.S.A. 34:11-33.2. Definitions](34-11-33.2.md) · 100 words
+- [N.J.S.A. 34:11-33.3. Authority to enter into agreement with other jurisdiction; declaration of determination](34-11-33.3.md) · 175 words
+- [N.J.S.A. 34:11-33.4. Furnishing of required information to other jurisdiction; powers and duties of division of taxation](34-11-33.4.md) · 231 words
+- [N.J.S.A. 34:11-33.5. Reimbursement for expenses incurred or paid by New Jersey; termination of agreement](34-11-33.5.md) · 57 words
+- [N.J.S.A. 34:11-33.6. Withholding of tax from salary or wages of employees subject to tax of other jurisdiction](34-11-33.6.md) · 271 words
+- [N.J.S.A. 34:11-56a. Minimum wage level; establishment](34-11-56a.md) · 57 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a1. Definitions relative to minimum wages](34-11-56a1.md) · 976 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a2. Bureau for administration of act; director and assistants](34-11-56a2.md) · 49 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a3. Employment at unreasonable wage declared contrary to public policy; contract or agreement void](34-11-56a3.md) · 42 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4. Minimum wage rate; exceptions](34-11-56a4.md) · 2,547 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.1. Summer camps, conferences and retreats; exception](34-11-56a4.1.md) · 53 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.2. Application of act to wages under wage orders](34-11-56a4.2.md) · 25 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.3. Date of application of act](34-11-56a4.3.md) · 25 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.4. Date of application of L.1976, c. 88](34-11-56a4.4.md) · 25 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.5. Application of L.1979, c. 32](34-11-56a4.5.md) · 25 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.6. Application of L.1980, c. 182](34-11-56a4.6.md) · 25 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.7. "New Jersey Minimum Wage Advisory Commission."](34-11-56a4.7.md) · 292 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.8. Annual evaluation of adequacy of minimum wage](34-11-56a4.8.md) · 367 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.9. "Task Force on Wages and State Benefits"](34-11-56a4.9.md) · 734 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a4.10. Impact reports in 2019-2023 calendar years](34-11-56a4.10.md) · 178 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a5. Administrative regulations; publication; duration](34-11-56a5.md) · 212 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a6. Authority of commissioner and director](34-11-56a6.md) · 193 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a7. Investigation of occupation](34-11-56a7.md) · 50 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a8. Appointment of wage board; report upon establishment of minimum fair wage rates](34-11-56a8.md) · 56 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a9. Wage board; membership; quorum; rules and regulations; compensation](34-11-56a9.md) · 171 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a10. Powers of wage board](34-11-56a10.md) · 99 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a11. Presentation of evidence and information to wage board; witnesses](34-11-56a11.md) · 108 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a12. Rules of evidence and procedure](34-11-56a12.md) · 102 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a13. Recommendations of wage board](34-11-56a13.md) · 207 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a14. Submission of report of wage board](34-11-56a14.md) · 62 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a15. Acceptance or rejection of report by commissioner](34-11-56a15.md) · 153 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a16. Approval or disapproval of report following public hearing; effective date of wage order](34-11-56a16.md) · 269 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a17. Special certificates or licenses for employment at wages less than minimum](34-11-56a17.md) · 163 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a18. Modification of wage order](34-11-56a18.md) · 100 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a19. Additions or modifications to administrative regulations; hearing; notice](34-11-56a19.md) · 134 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a20. Records of wages and hours](34-11-56a20.md) · 188 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a21. Summary of act, orders, and regulations; posting](34-11-56a21.md) · 89 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a22. Violations; penalties](34-11-56a22.md) · 601 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a23. Payment of amounts due employees](34-11-56a23.md) · 177 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a24. Penalties for violations](34-11-56a24.md) · 756 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a25. Civil action by employee to recover wages, additional amount](34-11-56a25.md) · 709 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a25.1. Limitations; commencement of action](34-11-56a25.1.md) · 170 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a25.2. Defense to action](34-11-56a25.2.md) · 195 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a26. Protection of right to collective bargaining](34-11-56a26.md) · 43 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a27. Partial invalidity](34-11-56a27.md) · 37 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a28. Supplementation of provisions of Minimum Wage Standards Act](34-11-56a28.md) · 101 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a29. Short title](34-11-56a29.md) · 14 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a30. Application of act to minors](34-11-56a30.md) · 78 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a31. Establishment of maximum work week for certain health care facility employees](34-11-56a31.md) · 64 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a32. Definitions relative to work hours for certain health care facility employees](34-11-56a32.md) · 274 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a33. Excessive work shift contrary to public policy](34-11-56a33.md) · 106 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a34. Health care facility employee work shift determined; exceptions voluntary](34-11-56a34.md) · 293 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a35. Violations, sanctions](34-11-56a35.md) · 35 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a36. Construction, applicability of act](34-11-56a36.md) · 114 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a37. Collection of data relative to mandatory overtime prohibition, report](34-11-56a37.md) · 73 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a38. Rules, regulations](34-11-56a38.md) · 57 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a39. Definitions relative to C.34:11-56a39 et al](34-11-56a39.md) · 170 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a40. Tax credit program to employers of employees with impairments](34-11-56a40.md) · 1,365 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a41. Regulations](34-11-56a41.md) · 349 words · featured: Wage and Hour Law (minimum wage)
+- [N.J.S.A. 34:11-56a42. Findings, declarations](34-11-56a42.md) · 134 words
+- [N.J.S.A. 34:11-56a43. Minor League Baseball players exempt from certain State wage laws, circumstances](34-11-56a43.md) · 189 words
+- [N.J.S.A. 34:11-56.1. Definitions](34-11-56.1.md) · 135 words
+- [N.J.S.A. 34:11-56.2. Discrimination in pay based on sex prohibited](34-11-56.2.md) · 51 words
+- [N.J.S.A. 34:11-56.3. Enforcement of act](34-11-56.3.md) · 26 words
+- [N.J.S.A. 34:11-56.4. Inspection of records; obtaining of information](34-11-56.4.md) · 70 words
+- [N.J.S.A. 34:11-56.5. Regulations, power to make](34-11-56.5.md) · 31 words
+- [N.J.S.A. 34:11-56.6. Violations of act](34-11-56.6.md) · 116 words
+- [N.J.S.A. 34:11-56.7. Failure to furnish records; interference with commissioner in performance of duties](34-11-56.7.md) · 94 words
+- [N.J.S.A. 34:11-56.8. Actions by or on behalf of employees; damages](34-11-56.8.md) · 223 words
+- [N.J.S.A. 34:11-56.9. Notice of alleged violation; hearing](34-11-56.9.md) · 148 words
+- [N.J.S.A. 34:11-56.10. Partial invalidity](34-11-56.10.md) · 31 words
+- [N.J.S.A. 34:11-56.11. Effective date](34-11-56.11.md) · 13 words
+- [N.J.S.A. 34:11-56.12. Notification to certain employees](34-11-56.12.md) · 459 words
+- [N.J.S.A. 34:11-56.13. Short title](34-11-56.13.md) · 18 words
+- [N.J.S.A. 34:11-56.14. Report to commissioner; terms defined](34-11-56.14.md) · 465 words
+- [N.J.S.A. 34:11-56.25. Public policy](34-11-56.25.md) · 59 words
+- [N.J.S.A. 34:11-56.26. Definitions](34-11-56.26.md) · 907 words
+- [N.J.S.A. 34:11-56.27. Prevailing wage rate required in contract](34-11-56.27.md) · 307 words
+- [N.J.S.A. 34:11-56.27a. Lowest bidder of public work contract, proof of prevailing wage rates payment; rules, regulations](34-11-56.27a.md) · 165 words
+- [N.J.S.A. 34:11-56.28. Specification of prevailing wage rate by craft in contract](34-11-56.28.md) · 138 words
+- [N.J.S.A. 34:11-56.29. Record of wages paid by contractor and subcontractor](34-11-56.29.md) · 474 words
+- [N.J.S.A. 34:11-56.30. Establishment of prevailing wage rate by commissioner](34-11-56.30.md) · 204 words
+- [N.J.S.A. 34:11-56.31. Powers of commissioner](34-11-56.31.md) · 824 words
+- [N.J.S.A. 34:11-56.32. Posting of prevailing wage rates; mandatory orientation meeting](34-11-56.32.md) · 275 words
+- [N.J.S.A. 34:11-56.33. Filing of written statements of amounts due workers; database of certified payroll information](34-11-56.33.md) · 543 words
+- [N.J.S.A. 34:11-56.34. Notice of failure to pay prevailing wages; protest by worker](34-11-56.34.md) · 206 words
+- [N.J.S.A. 34:11-56.35. Penalties, stop-work orders](34-11-56.35.md) · 1,070 words
+- [N.J.S.A. 34:11-56.36. Alternative sanction for payment of wages due](34-11-56.36.md) · 166 words
+- [N.J.S.A. 34:11-56.37. List relative to contractors performing prevailing wage public work; database of certified statements](34-11-56.37.md) · 466 words
+- [N.J.S.A. 34:11-56.38. Prohibition against award of contract to non-complying contractors; definition; presumption](34-11-56.38.md) · 661 words
+- [N.J.S.A. 34:11-56.39. Penalty for discrimination](34-11-56.39.md) · 430 words
+- [N.J.S.A. 34:11-56.40. Action for recovery of full amount of prevailing wage](34-11-56.40.md) · 208 words
+- [N.J.S.A. 34:11-56.41. Collective bargaining; effect of act](34-11-56.41.md) · 43 words
+- [N.J.S.A. 34:11-56.42. Partial invalidity](34-11-56.42.md) · 37 words
+- [N.J.S.A. 34:11-56.43. Rules and regulations](34-11-56.43.md) · 32 words
+- [N.J.S.A. 34:11-56.44. Short title](34-11-56.44.md) · 12 words
+- [N.J.S.A. 34:11-56.45. Repeal of inconsistent acts](34-11-56.45.md) · 14 words
+- [N.J.S.A. 34:11-56.46. Effective date](34-11-56.46.md) · 8 words
+- [N.J.S.A. 34:11-56.47. Action for damages permitted by certain persons bidding on public contracts; conditions; definitions](34-11-56.47.md) · 1,132 words
+- [N.J.S.A. 34:11-56.48. Short title](34-11-56.48.md) · 17 words
+- [N.J.S.A. 34:11-56.49. Findings, declarations relative to public works contractors](34-11-56.49.md) · 120 words
+- [N.J.S.A. 34:11-56.50. Definitions relative to public works contractors](34-11-56.50.md) · 617 words
+- [N.J.S.A. 34:11-56.51. Registration required for contractors, subcontractors](34-11-56.51.md) · 299 words
+- [N.J.S.A. 34:11-56.51a. Subcontractor duties](34-11-56.51a.md) · 35 words
+- [N.J.S.A. 34:11-56.52. Contractor, register, electronically, form, requisites](34-11-56.52.md) · 881 words
+- [N.J.S.A. 34:11-56.53. Nonrefundable registration fees](34-11-56.53.md) · 130 words
+- [N.J.S.A. 34:11-56.54. Issuance of certificate of registration](34-11-56.54.md) · 87 words
+- [N.J.S.A. 34:11-56.54a. Contractor, sponsor obligations, registration certificate renewal cycles; compliance](34-11-56.54a.md) · 368 words
+- [N.J.S.A. 34:11-56.55. Submission of all subcontractor registration certificates by contractor](34-11-56.55.md) · 66 words
+- [N.J.S.A. 34:11-56.55a. Registered apprenticeship program requisites](34-11-56.55a.md) · 258 words
+- [N.J.S.A. 34:11-56.56. Violation; disorderly persons offense; other penalties; suspension; hearing](34-11-56.56.md) · 957 words
+- [N.J.S.A. 34:11-56.57. Regulations](34-11-56.57.md) · 25 words
+- [N.J.S.A. 34:11-56.58. Prevailing wage levels for certain employees](34-11-56.58.md) · 204 words
+- [N.J.S.A. 34:11-56.59. Definitions relative to prevailing wage levels for certain employees](34-11-56.59.md) · 717 words
+- [N.J.S.A. 34:11-56.60. Contract to contain provision for prevailing wage, building services rates](34-11-56.60.md) · 151 words
+- [N.J.S.A. 34:11-56.61. Record of employee wages, benefits](34-11-56.61.md) · 125 words
+- [N.J.S.A. 34:11-56.62. Civil action to recover prevailing wage](34-11-56.62.md) · 236 words
+- [N.J.S.A. 34:11-56.63. Authority of commissioner](34-11-56.63.md) · 392 words
+- [N.J.S.A. 34:11-56.64. Violations; fines, penalties](34-11-56.64.md) · 564 words
+- [N.J.S.A. 34:11-56.65. Alternative, additional sanctions, penalties](34-11-56.65.md) · 187 words
+- [N.J.S.A. 34:11-56.66. Retaliation against complaining worker; offense, other sanctions, fines, penalties](34-11-56.66.md) · 482 words
+- [N.J.S.A. 34:11-56.67. Collective bargaining rights unaffected](34-11-56.67.md) · 44 words
+- [N.J.S.A. 34:11-56.68. Severability](34-11-56.68.md) · 38 words
+- [N.J.S.A. 34:11-56.69. Rules, regulations](34-11-56.69.md) · 33 words
+- [N.J.S.A. 34:11-56.70. Special license authorizing employment at less than prevailing wage for building services rates](34-11-56.70.md) · 119 words
+- [N.J.S.A. 34:11-56.70a. Covered airport, related location workers paid prevailing rate](34-11-56.70a.md) · 94 words
+- [N.J.S.A. 34:11-56.70b. Designation of supplemental benefits rate, paid leave requirements](34-11-56.70b.md) · 61 words
+- [N.J.S.A. 34:11-56.70c. Rules, regulations](34-11-56.70c.md) · 48 words
+- [N.J.S.A. 34:11-56.72. Findings, declarations relative to a skilled and trained workforce in certain construction work](34-11-56.72.md) · 270 words
+- [N.J.S.A. 34:11-56.73. Definitions relative to a skilled and trained workforce in certain construction work](34-11-56.73.md) · 796 words
+- [N.J.S.A. 34:11-56.74. Use of skilled and trained workforce by owner, operator; exemptions](34-11-56.74.md) · 310 words
+- [N.J.S.A. 34:11-56.75. Curriculum for approved advanced safety training](34-11-56.75.md) · 122 words
+- [N.J.S.A. 34:11-56.76. Rights, powers, duties](34-11-56.76.md) · 72 words
+- [N.J.S.A. 34:11-56.77. Definitions relative to waterfront prevailing wage standards](34-11-56.77.md) · 1,192 words
+- [N.J.S.A. 34:11-56.78. Longshoreman's rate of wages](34-11-56.78.md) · 130 words
+- [N.J.S.A. 34:11-56.79. Determination, establishment, publicizing of waterfront prevailing wage rates](34-11-56.79.md) · 57 words
+- [N.J.S.A. 34:11-56.80. Authority of commissioner](34-11-56.80.md) · 473 words
+- [N.J.S.A. 34:11-56.81. Posting of waterfront prevailing wage rates](34-11-56.81.md) · 60 words
+- [N.J.S.A. 34:11-56.82. Filing complaint with commissioner](34-11-56.82.md) · 82 words
+- [N.J.S.A. 34:11-56.83. Violations relative to performance of duties by the commissioner](34-11-56.83.md) · 667 words
+- [N.J.S.A. 34:11-56.84. Waterfront employer's payment to commissioner](34-11-56.84.md) · 167 words
+- [N.J.S.A. 34:11-56.85. Debarment list](34-11-56.85.md) · 191 words
+- [N.J.S.A. 34:11-56.86. Financial assistance, contract restrictions by public body](34-11-56.86.md) · 435 words
+- [N.J.S.A. 34:11-56.87. Penalty for discharging complaining longshoreman](34-11-56.87.md) · 152 words
+- [N.J.S.A. 34:11-56.88. Recovery of funds by longshoreman](34-11-56.88.md) · 248 words
+- [N.J.S.A. 34:11-56.89. Immunity](34-11-56.89.md) · 46 words
+- [N.J.S.A. 34:11-56.90. Registration form for waterfront employer](34-11-56.90.md) · 265 words
+- [N.J.S.A. 34:11-56.91. Registration fee](34-11-56.91.md) · 57 words
+- [N.J.S.A. 34:11-56.92. Registration of contractor operating on the effective date of this act](34-11-56.92.md) · 34 words
+- [N.J.S.A. 34:11-56.93. Use of registration fees](34-11-56.93.md) · 20 words
+- [N.J.S.A. 34:11-56.94. Certificate of registration issuance](34-11-56.94.md) · 64 words
+- [N.J.S.A. 34:11-56.95. Submission of waterfront employer's certificate to public body](34-11-56.95.md) · 65 words
+- [N.J.S.A. 34:11-56.96. Commissioner's authorization of sanctions](34-11-56.96.md) · 320 words
+- [N.J.S.A. 34:11-56.97. Rules, regulations](34-11-56.97.md) · 32 words
+- [N.J.S.A. 34:11-56.98. Severability](34-11-56.98.md) · 63 words
+- [N.J.S.A. 34:11-56.99. Definitions relative to data center construction](34-11-56.99.md) · 92 words
+- [N.J.S.A. 34:11-56.100. Prevailing wage rates](34-11-56.100.md) · 68 words
+- [N.J.S.A. 34:11-56.101. Contractor requirements](34-11-56.101.md) · 568 words
+- [N.J.S.A. 34:11-56.102. Project labor agreement; State and local community interests](34-11-56.102.md) · 80 words
+- [N.J.S.A. 34:11-57. Definitions](34-11-57.md) · 329 words
+- [N.J.S.A. 34:11-58. Claims; investigation; judgment](34-11-58.md) · 665 words
+- [N.J.S.A. 34:11-58.1. Failure of employer to comply](34-11-58.1.md) · 521 words
+- [N.J.S.A. 34:11-58.2. Joint and several liability for client employer and labor contractor; definitions](34-11-58.2.md) · 598 words
+- [N.J.S.A. 34:11-58.3. Provision of written copy of statement to employees](34-11-58.3.md) · 74 words
+- [N.J.S.A. 34:11-58.4. Actions of department supporting enforcement; statement of employee rights](34-11-58.4.md) · 295 words
+- [N.J.S.A. 34:11-58.5. Annual report; posting of information](34-11-58.5.md) · 319 words
+- [N.J.S.A. 34:11-58.6. Crime of pattern of wage nonpayment](34-11-58.6.md) · 306 words
+- [N.J.S.A. 34:11-59. Claim docketed; summons; service](34-11-59.md) · 225 words
+- [N.J.S.A. 34:11-60. Process to run throughout State; by whom served](34-11-60.md) · 30 words
+- [N.J.S.A. 34:11-61. Commissioner may administer oaths, take testimony, etc.; process in name of commissioner](34-11-61.md) · 60 words
+- [N.J.S.A. 34:11-62. Set-off; dismissal where balance due defendant exceeds $1,000.00](34-11-62.md) · 82 words
+- [N.J.S.A. 34:11-63. Appeals, procedure](34-11-63.md) · 185 words
+- [N.J.S.A. 34:11-65. Evidence on appeal](34-11-65.md) · 43 words
+- [N.J.S.A. 34:11-66. Jury trial, procedure](34-11-66.md) · 153 words
+- [N.J.S.A. 34:11-67. Fees and costs](34-11-67.md) · 146 words
+- [N.J.S.A. 34:11-67.1. Owners' responsibility for wage claims against subcontractors](34-11-67.1.md) · 1,154 words
+- [N.J.S.A. 34:11-67.2. Severability](34-11-67.2.md) · 82 words
+- [N.J.S.A. 34:11-68. Records required relative to collection, transportation of solid waste](34-11-68.md) · 1,011 words
+- [N.J.S.A. 34:11-69. Findings, declarations](34-11-69.md) · 233 words
+- [N.J.S.A. 34:11-70. Definitions](34-11-70.md) · 705 words
+- [N.J.S.A. 34:11-71. Domestic worker, casual work, work less than five hours per month, prohibited unless governed by written contract](34-11-71.md) · 349 words
+- [N.J.S.A. 34:11-72. Domestic worker, uninterrupted paid rest period](34-11-72.md) · 390 words
+- [N.J.S.A. 34:11-73. Live-in domestic worker, work more than six consecutive days, same employer, without 24-hour rest, prohibited](34-11-73.md) · 30 words
+- [N.J.S.A. 34:11-74. Domestic worker employer, minimum two-week notification before termination; live-in domestic worker employer, minimum four-week notification before termination](34-11-74.md) · 342 words
+- [N.J.S.A. 34:11-75. Domestic worker, personal records, information, monitoring](34-11-75.md) · 79 words
+- [N.J.S.A. 34:11-76. Hiring entity, domestic worker, notification of rights, information, complaint, violation of rights](34-11-76.md) · 153 words
+- [N.J.S.A. 34:11-77. Hiring entity, domestic worker, interfere, restrain, deny exercise of, attempt, rights, prohibited; actions considered retaliation](34-11-77.md) · 553 words
+- [N.J.S.A. 34:11-78. Guidelines, regulations promulgated](34-11-78.md) · 19 words
+- [N.J.S.A. 34:11-79. Overlapping employment relationship, domestic worker, subject to joint, several liability, concurrent fines, penalties](34-11-79.md) · 562 words
+- [N.J.S.A. 34:11-80. "Domestic Work Enforcement Program" established](34-11-80.md) · 332 words
+- [N.J.S.A. 34:11-81. Construction of act; severability](34-11-81.md) · 87 words

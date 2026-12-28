@@ -1,0 +1,61 @@
+# N.J.S.A. 46:38A
+
+New Jersey Statutes, Title 46. Property, chapter 38A. Code id: `us-nj/statutes`. 57 sections, 4,294 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 46:38A-1. Short title](46-38A-1.md) · 18 words
+- [N.J.S.A. 46:38A-2. Definitions](46-38A-2.md) · 306 words
+- [N.J.S.A. 46:38A-3. Scope of chapter](46-38A-3.md) · 82 words
+- [N.J.S.A. 46:38A-4. Jurisdiction over custodian](46-38A-4.md) · 25 words
+- [N.J.S.A. 46:38A-5. Choice of law](46-38A-5.md) · 82 words
+- [N.J.S.A. 46:38A-6. Revocable nomination of custodian based upon happening of future event](46-38A-6.md) · 175 words
+- [N.J.S.A. 46:38A-7. When custodianship becomes effective under revocable nomination of custodian](46-38A-7.md) · 66 words
+- [N.J.S.A. 46:38A-8. Transfer by gift or exercise of power of appointment](46-38A-8.md) · 34 words
+- [N.J.S.A. 46:38A-9. Transfer authorized by will or trust](46-38A-9.md) · 31 words
+- [N.J.S.A. 46:38A-10. Transfer under will or trust; transfer to be made to nominated custodian](46-38A-10.md) · 29 words
+- [N.J.S.A. 46:38A-11. Transfer under will or trust; custodian not nominated or dead, etc](46-38A-11.md) · 68 words
+- [N.J.S.A. 46:38A-12. Other transfers by personal representative or trustee](46-38A-12.md) · 55 words
+- [N.J.S.A. 46:38A-13. Transfers by a guardian](46-38A-13.md) · 32 words
+- [N.J.S.A. 46:38A-14. Conditions under which certain transfers may be made by a personal representative, trustee or guardian](46-38A-14.md) · 69 words
+- [N.J.S.A. 46:38A-15. Transfer by obligor](46-38A-15.md) · 57 words
+- [N.J.S.A. 46:38A-16. Transfer by obligor; custodian nominated](46-38A-16.md) · 34 words
+- [N.J.S.A. 46:38A-17. Transfer by obligor; custodian not nominated or dead, etc](46-38A-17.md) · 65 words
+- [N.J.S.A. 46:38A-18. Receipt for custodial property](46-38A-18.md) · 25 words
+- [N.J.S.A. 46:38A-19. Manner of creating custodial property and effecting transfer; designation of initial custodian](46-38A-19.md) · 559 words
+- [N.J.S.A. 46:38A-20. Form of instrument to make certain transfers](46-38A-20.md) · 124 words
+- [N.J.S.A. 46:38A-21. Control of custodial property](46-38A-21.md) · 16 words
+- [N.J.S.A. 46:38A-22. Single custodianship](46-38A-22.md) · 39 words
+- [N.J.S.A. 46:38A-23. Validity of transfer](46-38A-23.md) · 91 words
+- [N.J.S.A. 46:38A-24. Transfer deemed irrevocable and vested in minor subject to rights, powers, duties and authority of custodian](46-38A-24.md) · 62 words
+- [N.J.S.A. 46:38A-25. Transfer incorporates all provisions of chapter](46-38A-25.md) · 43 words
+- [N.J.S.A. 46:38A-26. Care of custodial property](46-38A-26.md) · 29 words
+- [N.J.S.A. 46:38A-27. Duty of care owed by custodian](46-38A-27.md) · 95 words
+- [N.J.S.A. 46:38A-28. Investment or payment of premiums on life insurance or endowment policies by custodian](46-38A-28.md) · 75 words
+- [N.J.S.A. 46:38A-29. Custodial property to be kept separate and distinct](46-38A-29.md) · 115 words
+- [N.J.S.A. 46:38A-30. Records to be kept by custodian](46-38A-30.md) · 57 words
+- [N.J.S.A. 46:38A-31. Powers of custodian](46-38A-31.md) · 107 words
+- [N.J.S.A. 46:38A-32. Use of custodial property by custodian for benefit of minor](46-38A-32.md) · 83 words
+- [N.J.S.A. 46:38A-33. Application to court for use of custodial property for benefit of minor](46-38A-33.md) · 57 words
+- [N.J.S.A. 46:38A-34. Use of custodial property for benefit of minor not to affect obligation to support minor](46-38A-34.md) · 32 words
+- [N.J.S.A. 46:38A-35. Custodian's expenses](46-38A-35.md) · 20 words
+- [N.J.S.A. 46:38A-36. Custodian's compensation](46-38A-36.md) · 30 words
+- [N.J.S.A. 46:38A-37. Custodian's bond](46-38A-37.md) · 13 words
+- [N.J.S.A. 46:38A-38. Exemption of third person from liability](46-38A-38.md) · 121 words
+- [N.J.S.A. 46:38A-39. Liability to third persons generally](46-38A-39.md) · 62 words
+- [N.J.S.A. 46:38A-40. Liability of custodian to third persons](46-38A-40.md) · 59 words
+- [N.J.S.A. 46:38A-41. Liability of minor to third persons](46-38A-41.md) · 30 words
+- [N.J.S.A. 46:38A-42. Custodian declining to serve, designation of successor custodian](46-38A-42.md) · 130 words
+- [N.J.S.A. 46:38A-43. Designation of successor custodian by custodian](46-38A-43.md) · 75 words
+- [N.J.S.A. 46:38A-44. Resignation of custodian; notice; delivery of custodial property](46-38A-44.md) · 39 words
+- [N.J.S.A. 46:38A-45. Designation successor custodian when custodian is ineligible, dies or becomes incapacitated](46-38A-45.md) · 152 words
+- [N.J.S.A. 46:38A-46. Delivery of custodial property to successor custodian](46-38A-46.md) · 70 words
+- [N.J.S.A. 46:38A-47. Removal of custodian; bond](46-38A-47.md) · 71 words
+- [N.J.S.A. 46:38A-48. Accounting by and determination of liability of custodian](46-38A-48.md) · 105 words
+- [N.J.S.A. 46:38A-49. Accounting by predecessor custodian](46-38A-49.md) · 15 words
+- [N.J.S.A. 46:38A-50. Accounting required or permitted by the court](46-38A-50.md) · 26 words
+- [N.J.S.A. 46:38A-51. Accounting and order for delivery of custodial property upon removal of custodian](46-38A-51.md) · 40 words
+- [N.J.S.A. 46:38A-52. Termination of custodianship](46-38A-52.md) · 118 words
+- [N.J.S.A. 46:38A-53. Applicability of chapter](46-38A-53.md) · 101 words
+- [N.J.S.A. 46:38A-54. Validation of certain transfers](46-38A-54.md) · 75 words
+- [N.J.S.A. 46:38A-55. Construction](46-38A-55.md) · 29 words
+- [N.J.S.A. 46:38A-56. Reservation of power](46-38A-56.md) · 12 words
+- [N.J.S.A. 46:38A-57. Laws repealed](46-38A-57.md) · 64 words

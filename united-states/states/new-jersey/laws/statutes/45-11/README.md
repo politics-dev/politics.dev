@@ -1,0 +1,78 @@
+# N.J.S.A. 45:11
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 11. Code id: `us-nj/statutes`. 74 sections, 18,930 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:11-23. Definitions](45-11-23.md) · 1,234 words
+- [N.J.S.A. 45:11-24. The board; appointment; terms](45-11-24.md) · 1,719 words
+- [N.J.S.A. 45:11-24a. Standards, curricula for homemaker-home health aide education and training programs relative to Alzheimer's disease and related disorders](45-11-24a.md) · 226 words
+- [N.J.S.A. 45:11-24b. Member of New Jersey Board of Nursing required to complete bias training](45-11-24b.md) · 92 words
+- [N.J.S.A. 45:11-24.1. Application fee](45-11-24.1.md) · 31 words
+- [N.J.S.A. 45:11-24.2. Oral competency test for certification as homemaker-home health aide](45-11-24.2.md) · 29 words
+- [N.J.S.A. 45:11-24.3. Background checks for homemaker-home health aide certification applicant](45-11-24.3.md) · 853 words
+- [N.J.S.A. 45:11-24.4. Qualification, disqualification for certification; petition for hearing](45-11-24.4.md) · 1,223 words
+- [N.J.S.A. 45:11-24.5. Assumption of cost of background checks](45-11-24.5.md) · 72 words
+- [N.J.S.A. 45:11-24.6. Conditions for issuance of biennial recertification](45-11-24.6.md) · 53 words
+- [N.J.S.A. 45:11-24.7. Required language on certificate](45-11-24.7.md) · 65 words
+- [N.J.S.A. 45:11-24.8. Rules, regulations](45-11-24.8.md) · 51 words
+- [N.J.S.A. 45:11-24.9. False sworn statement; fine](45-11-24.9.md) · 38 words
+- [N.J.S.A. 45:11-24.10. Alternative to Discipline Program for nurses; definitions](45-11-24.10.md) · 949 words
+- [N.J.S.A. 45:11-24.11. Review of program after five years](45-11-24.11.md) · 60 words
+- [N.J.S.A. 45:11-24.12. Revision of fees; construction of act](45-11-24.12.md) · 76 words
+- [N.J.S.A. 45:11-24.13. Rules, regulations](45-11-24.13.md) · 27 words
+- [N.J.S.A. 45:11-24.14. Academic credit to nursing students for prior military training](45-11-24.14.md) · 50 words
+- [N.J.S.A. 45:11-25. Secretary-treasurer and executive secretary; bond; accounts; reports](45-11-25.md) · 130 words
+- [N.J.S.A. 45:11-26. Professional nurses](45-11-26.md) · 719 words
+- [N.J.S.A. 45:11-26.1. Requirements for professional nurse training relative to organ, tissue donation, and recovery](45-11-26.1.md) · 330 words
+- [N.J.S.A. 45:11-26.2. Temporary nursing licenses for qualified nonresident military spouses; qualifications](45-11-26.2.md) · 561 words
+- [N.J.S.A. 45:11-26.3. Continuing education for nurses relative to opiods](45-11-26.3.md) · 160 words
+- [N.J.S.A. 45:11-26.4. Certain nurses required to complete bias training](45-11-26.4.md) · 84 words
+- [N.J.S.A. 45:11-26.5. Continuing medical education credits, New Jersey Board of Nursing, study of menopause](45-11-26.5.md) · 317 words
+- [N.J.S.A. 45:11-27. Practical nursing](45-11-27.md) · 723 words
+- [N.J.S.A. 45:11-27a. Rules, regulations](45-11-27a.md) · 293 words
+- [N.J.S.A. 45:11-27.1. Portion of fee dedicated to funding](45-11-27.1.md) · 93 words
+- [N.J.S.A. 45:11-33. School of professional nursing](45-11-33.md) · 332 words
+- [N.J.S.A. 45:11-34. Renewal of certificates of accreditation](45-11-34.md) · 30 words
+- [N.J.S.A. 45:11-37. Violations of the act](45-11-37.md) · 480 words
+- [N.J.S.A. 45:11-44. Repeals](45-11-44.md) · 163 words
+- [N.J.S.A. 45:11-45. Short title](45-11-45.md) · 22 words
+- [N.J.S.A. 45:11-46. Certification required](45-11-46.md) · 197 words
+- [N.J.S.A. 45:11-47. Certification requirements](45-11-47.md) · 173 words
+- [N.J.S.A. 45:11-47.1. Educational requirements for APNs; rules, regulations](45-11-47.1.md) · 119 words
+- [N.J.S.A. 45:11-48. Interim certification](45-11-48.md) · 116 words
+- [N.J.S.A. 45:11-48.1. Findings, declarations](45-11-48.1.md) · 436 words
+- [N.J.S.A. 45:11-49. Permitted duties of advanced practice nurse](45-11-49.md) · 2,095 words
+- [N.J.S.A. 45:11-49.1. Provision, administration of certain noncontrolled drugs to home health patients](45-11-49.1.md) · 179 words
+- [N.J.S.A. 45:11-49.2. Standards for joint protocols applicable to ordering, prescription of controlled dangerous substances](45-11-49.2.md) · 105 words
+- [N.J.S.A. 45:11-49.3. Advanced practice nurse may dispense certain narcotics](45-11-49.3.md) · 209 words
+- [N.J.S.A. 45:11-50. New Jersey Board of Nursing; additional powers and duties](45-11-50.md) · 355 words
+- [N.J.S.A. 45:11-51. Adoption of standards](45-11-51.md) · 103 words
+- [N.J.S.A. 45:11-52. Review of charts, records of patients treated by advanced practice nurse](45-11-52.md) · 90 words
+- [N.J.S.A. 45:11-52.1. Adoption of regulations to effectuate exemption from joint protocol requirements, advanced practice nurses](45-11-52.1.md) · 165 words
+- [N.J.S.A. 45:11-52.2. Exceptions, requirements, certain advanced practice nurses practicing without joint protocol](45-11-52.2.md) · 204 words
+- [N.J.S.A. 45:11-53. Short title](45-11-53.md) · 18 words
+- [N.J.S.A. 45:11-54. Findings, declarations relative to practice of massage and bodywork therapies](45-11-54.md) · 95 words
+- [N.J.S.A. 45:11-55. Definitions relative to practice of massage and bodywork therapies](45-11-55.md) · 241 words
+- [N.J.S.A. 45:11-59. Duties, responsibilities of board](45-11-59.md) · 140 words
+- [N.J.S.A. 45:11-60. Eligibility for licensure](45-11-60.md) · 107 words
+- [N.J.S.A. 45:11-61. Current practitioners, eligibility for certification](45-11-61.md) · 122 words
+- [N.J.S.A. 45:11-62. Application; fee; renewal](45-11-62.md) · 123 words
+- [N.J.S.A. 45:11-63. Issuance of license](45-11-63.md) · 59 words
+- [N.J.S.A. 45:11-64. Licensure without examination based on out-of-State license or certification](45-11-64.md) · 80 words
+- [N.J.S.A. 45:11-67. Rules, regulations](45-11-67.md) · 32 words
+- [N.J.S.A. 45:11-68. Construction of act](45-11-68.md) · 328 words
+- [N.J.S.A. 45:11-69. New Jersey Board of Massage and Bodywork Therapy](45-11-69.md) · 277 words
+- [N.J.S.A. 45:11-70. Compensation for board members](45-11-70.md) · 27 words
+- [N.J.S.A. 45:11-71. Election of officers, meetings](45-11-71.md) · 50 words
+- [N.J.S.A. 45:11-72. Continuing education requirements](45-11-72.md) · 268 words
+- [N.J.S.A. 45:11-73. Licensure required for use of certain titles](45-11-73.md) · 138 words
+- [N.J.S.A. 45:11-74. Certain certified practitioners considered licensed](45-11-74.md) · 60 words
+- [N.J.S.A. 45:11-75. Certain practitioners eligible for licensure without satisfying education examination requirements](45-11-75.md) · 133 words
+- [N.J.S.A. 45:11-76. Registration required for advertising as massage, bodywork therapist; application fee; insurance](45-11-76.md) · 194 words
+- [N.J.S.A. 45:11-77. Suspension, revocation of registration](45-11-77.md) · 79 words
+- [N.J.S.A. 45:11-78. Supersedure of municipal ordinance, regulation](45-11-78.md) · 23 words
+- [N.J.S.A. 45:11-79. Effective date; rules required](45-11-79.md) · 52 words
+- [N.J.S.A. 45:11-80. Criminal history record background check for licensure as massage, bodywork therapist or employer](45-11-80.md) · 111 words
+- [N.J.S.A. 45:11-81. Review of current nursing curriculum, education, clinical experience requirements; modifications](45-11-81.md) · 101 words
+- [N.J.S.A. 45:11-82. Review of current nursing education, clinical experience requirements, certification, professional advancement for nurse aides; modifications](45-11-82.md) · 106 words
+- [N.J.S.A. 45:11-83. Pilot program for standards development for certified nurse aide professional advancement](45-11-83.md) · 103 words
+- [N.J.S.A. 45:11-84. Rules, regulations](45-11-84.md) · 32 words

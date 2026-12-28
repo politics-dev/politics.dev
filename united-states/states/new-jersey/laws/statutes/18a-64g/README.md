@@ -1,0 +1,44 @@
+# N.J.S.A. 18A:64G
+
+New Jersey Statutes, Title 18A. Education, chapter 64G. Code id: `us-nj/statutes`. 40 sections, 7,996 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:64G-6.1. Board members of University Hospital; appointment; organization; powers](18A-64G-6.1.md) · 577 words
+- [N.J.S.A. 18A:64G-6.1a. Powers of University Hospital](18A-64G-6.1a.md) · 280 words
+- [N.J.S.A. 18A:64G-6.1b. University Hospital Community Oversight Board](18A-64G-6.1b.md) · 419 words
+- [N.J.S.A. 18A:64G-6.1c. Rights of transferred employees](18A-64G-6.1c.md) · 574 words
+- [N.J.S.A. 18A:64G-6.1d. Approval of Superior Court required for acquisition of University Hospital](18A-64G-6.1d.md) · 574 words
+- [N.J.S.A. 18A:64G-6.1e. Review, approval of management contracts](18A-64G-6.1e.md) · 563 words
+- [N.J.S.A. 18A:64G-6.1f. Internet website for board of directors](18A-64G-6.1f.md) · 121 words
+- [N.J.S.A. 18A:64G-6.1g. Five-year period for review of substantive changes](18A-64G-6.1g.md) · 170 words
+- [N.J.S.A. 18A:64G-6.1h. Disposition of medical malpractice claims](18A-64G-6.1h.md) · 109 words
+- [N.J.S.A. 18A:64G-6.1i. Liberal construction relative to certain contracts, agreements](18A-64G-6.1i.md) · 399 words
+- [N.J.S.A. 18A:64G-7. Additional powers](18A-64G-7.md) · 80 words
+- [N.J.S.A. 18A:64G-8. Investment of funds; finance committee of board](18A-64G-8.md) · 313 words
+- [N.J.S.A. 18A:64G-9. Authorized investments](18A-64G-9.md) · 106 words
+- [N.J.S.A. 18A:64G-10. Depositories and custodians](18A-64G-10.md) · 36 words
+- [N.J.S.A. 18A:64G-11. President of university; powers and duties](18A-64G-11.md) · 59 words
+- [N.J.S.A. 18A:64G-12. Employee retirement rights](18A-64G-12.md) · 109 words
+- [N.J.S.A. 18A:64G-14. Personal liability of trustees and officers](18A-64G-14.md) · 35 words
+- [N.J.S.A. 18A:64G-15. Debts and liabilities; pledge of credit](18A-64G-15.md) · 32 words
+- [N.J.S.A. 18A:64G-16. Acquisition of university site by municipality; sale to university; municipal bond ordinance; gross debt reduction](18A-64G-16.md) · 376 words
+- [N.J.S.A. 18A:64G-17. Sale of municipal hospital to university](18A-64G-17.md) · 104 words
+- [N.J.S.A. 18A:64G-18. Retirement rights of former municipal hospital employees](18A-64G-18.md) · 272 words
+- [N.J.S.A. 18A:64G-19. Municipal hospital pension obligations; budget request; payment](18A-64G-19.md) · 48 words
+- [N.J.S.A. 18A:64G-20. Payment of retirement, death or other benefits to former municipal hospital employees](18A-64G-20.md) · 500 words
+- [N.J.S.A. 18A:64G-21. Continuance as university employees](18A-64G-21.md) · 66 words
+- [N.J.S.A. 18A:64G-22. Transfer of appropriations and other moneys](18A-64G-22.md) · 67 words
+- [N.J.S.A. 18A:64G-23. Transfer of employees](18A-64G-23.md) · 61 words
+- [N.J.S.A. 18A:64G-24. Transfer of files, records, etc](18A-64G-24.md) · 31 words
+- [N.J.S.A. 18A:64G-25. Effect of former orders, rules, regulations](18A-64G-25.md) · 59 words
+- [N.J.S.A. 18A:64G-26. Effect upon pending actions or proceedings](18A-64G-26.md) · 134 words
+- [N.J.S.A. 18A:64G-27. Reports, certifications, etc.; filing](18A-64G-27.md) · 59 words
+- [N.J.S.A. 18A:64G-28. Reference in law, rule, document, etc., to former college](18A-64G-28.md) · 42 words
+- [N.J.S.A. 18A:64G-29. Rights of state in former medical school; transfer](18A-64G-29.md) · 144 words
+- [N.J.S.A. 18A:64G-30. Acquisition of interest in Rutgers Medical School facilities; transfers to University of Medicine and Dentistry](18A-64G-30.md) · 308 words
+- [N.J.S.A. 18A:64G-31. Repealer](18A-64G-31.md) · 42 words
+- [N.J.S.A. 18A:64G-35. "Physician-Dentist Fellowship and Education Program to Provide Health Care to Persons with Developmental Disabilities."](18A-64G-35.md) · 87 words
+- [N.J.S.A. 18A:64G-36. Establishment of consortium to advise director](18A-64G-36.md) · 517 words
+- [N.J.S.A. 18A:64G-37. Purpose of program](18A-64G-37.md) · 178 words
+- [N.J.S.A. 18A:64G-38. Qualifications for fellowship applicants](18A-64G-38.md) · 163 words
+- [N.J.S.A. 18A:64G-39. Appointment of director](18A-64G-39.md) · 77 words
+- [N.J.S.A. 18A:64G-40. Annual report to legislative committees](18A-64G-40.md) · 105 words

@@ -1,0 +1,139 @@
+# N.J.S.A. 44:4
+
+New Jersey Statutes, Title 44. Poor, chapter 4. Code id: `us-nj/statutes`. 135 sections, 13,425 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 44:4-1. Definitions](44-4-1.md) · 404 words
+- [N.J.S.A. 44:4-2. Chapter inoperative until adopted upon referendum](44-4-2.md) · 35 words
+- [N.J.S.A. 44:4-3. Construction in general](44-4-3.md) · 36 words
+- [N.J.S.A. 44:4-4. Establishment of welfare-house or provision for poor by contract](44-4-4.md) · 177 words
+- [N.J.S.A. 44:4-5. Action on resolution to establish welfare-house or to contract](44-4-5.md) · 146 words
+- [N.J.S.A. 44:4-6. Acquisition of real estate for welfare-house](44-4-6.md) · 49 words
+- [N.J.S.A. 44:4-7. Erection, alteration or repair of buildings](44-4-7.md) · 47 words
+- [N.J.S.A. 44:4-8. Necessary money charge upon municipalities of county](44-4-8.md) · 85 words
+- [N.J.S.A. 44:4-9. Raising of money for buildings and maintenance](44-4-9.md) · 117 words
+- [N.J.S.A. 44:4-10. Bonds for buildings, repairs or fittings](44-4-10.md) · 84 words
+- [N.J.S.A. 44:4-11. Maintenance expense charge upon county](44-4-11.md) · 19 words
+- [N.J.S.A. 44:4-12. Acceptance of gifts, devises and bequests](44-4-12.md) · 60 words
+- [N.J.S.A. 44:4-13. Inspection of welfare-house](44-4-13.md) · 84 words
+- [N.J.S.A. 44:4-14. Abolition of almshouses](44-4-14.md) · 116 words
+- [N.J.S.A. 44:4-15. Sale of property formerly used for municipal almshouses](44-4-15.md) · 74 words
+- [N.J.S.A. 44:4-16. Contract with another county for maintenance of permanent poor](44-4-16.md) · 82 words
+- [N.J.S.A. 44:4-17. Contract authorized by resolution](44-4-17.md) · 49 words
+- [N.J.S.A. 44:4-18. Terms of contract](44-4-18.md) · 61 words
+- [N.J.S.A. 44:4-19. Expense under contract; payment by proper county](44-4-19.md) · 53 words
+- [N.J.S.A. 44:4-20. Membership](44-4-20.md) · 80 words
+- [N.J.S.A. 44:4-21. Terms of members; vacancies](44-4-21.md) · 52 words
+- [N.J.S.A. 44:4-22. Compensation and expenses of members](44-4-22.md) · 51 words
+- [N.J.S.A. 44:4-23. Organization of board](44-4-23.md) · 32 words
+- [N.J.S.A. 44:4-24. Supervision of relief and settlement of poor; complaints for prevention of cruelty](44-4-24.md) · 54 words
+- [N.J.S.A. 44:4-25. Supervision of old age relief](44-4-25.md) · 63 words
+- [N.J.S.A. 44:4-26. Board as manager of welfare-house](44-4-26.md) · 117 words
+- [N.J.S.A. 44:4-27. Equipment and maintenance of welfare-house](44-4-27.md) · 37 words
+- [N.J.S.A. 44:4-28. Meetings of board](44-4-28.md) · 94 words
+- [N.J.S.A. 44:4-29. Approval of appropriations](44-4-29.md) · 25 words
+- [N.J.S.A. 44:4-30. Certification of bills to board of freeholders](44-4-30.md) · 45 words
+- [N.J.S.A. 44:4-31. Working expense fund](44-4-31.md) · 55 words
+- [N.J.S.A. 44:4-32. Appointment of director; qualifications](44-4-32.md) · 140 words
+- [N.J.S.A. 44:4-33. Director of welfare, classification for civil service; working test period](44-4-33.md) · 103 words
+- [N.J.S.A. 44:4-34. Appointment and tenure of other officers and employees](44-4-34.md) · 69 words
+- [N.J.S.A. 44:4-35. Salaries](44-4-35.md) · 46 words
+- [N.J.S.A. 44:4-36. Regulations governing officers and employees](44-4-36.md) · 33 words
+- [N.J.S.A. 44:4-37. Functions and duties of director](44-4-37.md) · 86 words
+- [N.J.S.A. 44:4-38. Functions and duties formerly performed by overseers of poor](44-4-38.md) · 60 words
+- [N.J.S.A. 44:4-39. Persons receivable in welfare-house](44-4-39.md) · 45 words
+- [N.J.S.A. 44:4-40. Determination by director of relief to be granted](44-4-40.md) · 86 words
+- [N.J.S.A. 44:4-41. Deputy director of welfare](44-4-41.md) · 88 words
+- [N.J.S.A. 44:4-42. Assistant directors for municipalities](44-4-42.md) · 106 words
+- [N.J.S.A. 44:4-43. Resident helpers and municipal advisory committees](44-4-43.md) · 225 words
+- [N.J.S.A. 44:4-44. Use of all agencies for relief](44-4-44.md) · 130 words
+- [N.J.S.A. 44:4-45. Records of proceedings and of relief furnished](44-4-45.md) · 38 words
+- [N.J.S.A. 44:4-46. Books showing receipts; record of orders for relief](44-4-46.md) · 78 words
+- [N.J.S.A. 44:4-47. Periodical reports to chosen freeholders](44-4-47.md) · 81 words
+- [N.J.S.A. 44:4-48. Annual report as to welfare-house](44-4-48.md) · 38 words
+- [N.J.S.A. 44:4-49. Director's record of receipts and expenditures](44-4-49.md) · 20 words
+- [N.J.S.A. 44:4-50. Director's record of applicants for relief](44-4-50.md) · 186 words
+- [N.J.S.A. 44:4-51. Filing of record on admission to institution](44-4-51.md) · 112 words
+- [N.J.S.A. 44:4-52. Annual report of director to chosen freeholders](44-4-52.md) · 57 words
+- [N.J.S.A. 44:4-53. Material, stationery and forms of records](44-4-53.md) · 58 words
+- [N.J.S.A. 44:4-54. Inspection of records and reports](44-4-54.md) · 20 words
+- [N.J.S.A. 44:4-55. Book kept in every institution; required entries](44-4-55.md) · 134 words
+- [N.J.S.A. 44:4-56. Penalty for failure to keep book](44-4-56.md) · 82 words
+- [N.J.S.A. 44:4-57. Place of settlement in general](44-4-57.md) · 102 words
+- [N.J.S.A. 44:4-58. Married woman and children](44-4-58.md) · 70 words
+- [N.J.S.A. 44:4-59. Legitimate minor children](44-4-59.md) · 44 words
+- [N.J.S.A. 44:4-60. Illegitimate minor children](44-4-60.md) · 128 words
+- [N.J.S.A. 44:4-61. Minors from outside of state](44-4-61.md) · 39 words
+- [N.J.S.A. 44:4-62. Persons from outside of United States](44-4-62.md) · 95 words
+- [N.J.S.A. 44:4-63. Permanent relief in place of settlement](44-4-63.md) · 86 words
+- [N.J.S.A. 44:4-64. Permanent relief in county other than that of settlement](44-4-64.md) · 116 words
+- [N.J.S.A. 44:4-65. Temporary provision for persons having no settlement in county](44-4-65.md) · 82 words
+- [N.J.S.A. 44:4-66. Procedure where relief sought by person having no settlement anywhere](44-4-66.md) · 104 words
+- [N.J.S.A. 44:4-67. Temporary relief in county other than that of settlement](44-4-67.md) · 44 words
+- [N.J.S.A. 44:4-68. Temporary relief by person having settlement outside of state](44-4-68.md) · 88 words
+- [N.J.S.A. 44:4-69. County chargeable with relief of all persons having settlement](44-4-69.md) · 51 words
+- [N.J.S.A. 44:4-70. Settlement; determination; effect of temporary removal](44-4-70.md) · 134 words
+- [N.J.S.A. 44:4-71. Temporary relief for person having legal settlement elsewhere](44-4-71.md) · 86 words
+- [N.J.S.A. 44:4-72. Removal of poor person to place of legal settlement; procedure](44-4-72.md) · 493 words
+- [N.J.S.A. 44:4-73. Duties of director of welfare and county adjuster](44-4-73.md) · 117 words
+- [N.J.S.A. 44:4-74. Written notice of removal](44-4-74.md) · 139 words
+- [N.J.S.A. 44:4-75. Removal in absence of contest](44-4-75.md) · 154 words
+- [N.J.S.A. 44:4-76. Contest; how made](44-4-76.md) · 82 words
+- [N.J.S.A. 44:4-77. Failure to resist removal; review when failure explained](44-4-77.md) · 129 words
+- [N.J.S.A. 44:4-78. Liability of county or municipality failing to receive or remove poor person](44-4-78.md) · 175 words
+- [N.J.S.A. 44:4-79. Bringing poor person into county unlawfully; misdemeanor](44-4-79.md) · 132 words
+- [N.J.S.A. 44:4-80. Suspension of sentence or fine upon certain conditions](44-4-80.md) · 129 words
+- [N.J.S.A. 44:4-81. Furnishing transportation to nonresidents](44-4-81.md) · 87 words
+- [N.J.S.A. 44:4-82. Inquiry into case by director](44-4-82.md) · 126 words
+- [N.J.S.A. 44:4-83. Rendition of aid](44-4-83.md) · 51 words
+- [N.J.S.A. 44:4-84. Temporary relief in suitable home](44-4-84.md) · 87 words
+- [N.J.S.A. 44:4-85. Relief order and commitment; contents](44-4-85.md) · 74 words
+- [N.J.S.A. 44:4-86. Investigation and supervision by welfare board](44-4-86.md) · 49 words
+- [N.J.S.A. 44:4-87. Obtaining employment for poor persons and families](44-4-87.md) · 255 words
+- [N.J.S.A. 44:4-88. Length of stay of poor person in welfare-house](44-4-88.md) · 71 words
+- [N.J.S.A. 44:4-89. Classification and care of inmates of welfare-houses](44-4-89.md) · 39 words
+- [N.J.S.A. 44:4-90. Separation of sexes; exception](44-4-90.md) · 83 words
+- [N.J.S.A. 44:4-91. Expenses recoverable from poor person or estate; insurance](44-4-91.md) · 266 words
+- [N.J.S.A. 44:4-91.1. Pledge of property as guaranty for reimbursement; agreement to reimburse](44-4-91.1.md) · 271 words
+- [N.J.S.A. 44:4-91.2. Filing certificate of costs of care furnished; legal claim, enforcement](44-4-91.2.md) · 208 words
+- [N.J.S.A. 44:4-91.3. Record of welfare house and outdoor liens](44-4-91.3.md) · 78 words
+- [N.J.S.A. 44:4-92. When relief may be provided in home](44-4-92.md) · 80 words
+- [N.J.S.A. 44:4-93. Permanent relief; amount to be adequate; payable monthly](44-4-93.md) · 67 words
+- [N.J.S.A. 44:4-94. Semiannual report relative to continuance of relief](44-4-94.md) · 117 words
+- [N.J.S.A. 44:4-95. Notice to board of children's guardians of commitment of minors to welfare-house](44-4-95.md) · 42 words
+- [N.J.S.A. 44:4-96. Supervision of minors committed to welfare-house](44-4-96.md) · 42 words
+- [N.J.S.A. 44:4-97. Temporary commitment of poor minor by director to institution or home](44-4-97.md) · 124 words
+- [N.J.S.A. 44:4-98. Notice of placement to boards of freeholders and children's guardians](44-4-98.md) · 109 words
+- [N.J.S.A. 44:4-99. Transfer of children from welfare-house to charitable society; maintenance](44-4-99.md) · 148 words
+- [N.J.S.A. 44:4-100. Ascertaining and obtaining or compelling assistance of relatives](44-4-100.md) · 43 words
+- [N.J.S.A. 44:4-101. Relatives chargeable](44-4-101.md) · 183 words
+- [N.J.S.A. 44:4-102. Compelling support by relatives](44-4-102.md) · 299 words
+- [N.J.S.A. 44:4-103. Contracts between welfare board and relatives or others](44-4-103.md) · 75 words
+- [N.J.S.A. 44:4-104. Compelling support by husband or wife](44-4-104.md) · 145 words
+- [N.J.S.A. 44:4-105. Sequestration of estate](44-4-105.md) · 98 words
+- [N.J.S.A. 44:4-107. Recovery of expenses of support](44-4-107.md) · 168 words
+- [N.J.S.A. 44:4-108. Willful deserter as disorderly person; punishment](44-4-108.md) · 122 words
+- [N.J.S.A. 44:4-109. Complaint by director of welfare](44-4-109.md) · 73 words
+- [N.J.S.A. 44:4-112. Visitation of sick poor by official physicians and nurses](44-4-112.md) · 77 words
+- [N.J.S.A. 44:4-113. Contract for visiting nursing care](44-4-113.md) · 44 words
+- [N.J.S.A. 44:4-114. Further medical or other relief](44-4-114.md) · 67 words
+- [N.J.S.A. 44:4-115. Hospitalization and other relief where treatment is urgent](44-4-115.md) · 186 words
+- [N.J.S.A. 44:4-116. Bond for maintenance from master or commander](44-4-116.md) · 134 words
+- [N.J.S.A. 44:4-117. Liability of master or commander for landing persons wrongfully](44-4-117.md) · 170 words
+- [N.J.S.A. 44:4-118. Burial of poor](44-4-118.md) · 89 words
+- [N.J.S.A. 44:4-119. Acquisition of cemetery by county; issuance of bonds](44-4-119.md) · 104 words
+- [N.J.S.A. 44:4-120. Appropriations for year following adoption of chapter](44-4-120.md) · 159 words
+- [N.J.S.A. 44:4-121. Estimates for ensuing calendar or fiscal years](44-4-121.md) · 72 words
+- [N.J.S.A. 44:4-122. Appropriation by freeholders for relief of permanent or indoor poor](44-4-122.md) · 68 words
+- [N.J.S.A. 44:4-123. Additional county appropriation when original appropriation inadequate](44-4-123.md) · 108 words
+- [N.J.S.A. 44:4-124. Raising or borrowing of additional sums](44-4-124.md) · 93 words
+- [N.J.S.A. 44:4-125. Appropriations by municipalities for temporary or outdoor poor](44-4-125.md) · 148 words
+- [N.J.S.A. 44:4-126. Additional municipal appropriations](44-4-126.md) · 91 words
+- [N.J.S.A. 44:4-127. Emergency county appropriation when municipality fails to appropriate additional sum](44-4-127.md) · 90 words
+- [N.J.S.A. 44:4-128. Unexpended balances of municipal appropriations](44-4-128.md) · 31 words
+- [N.J.S.A. 44:4-129. Proposal by resolution to adopt chapter](44-4-129.md) · 38 words
+- [N.J.S.A. 44:4-130. Time for final action on resolution](44-4-130.md) · 49 words
+- [N.J.S.A. 44:4-131. Notice of time and place of final action; adjournment](44-4-131.md) · 67 words
+- [N.J.S.A. 44:4-132. Submission of question to voters of county; notice](44-4-132.md) · 94 words
+- [N.J.S.A. 44:4-133. Ballot; form and content](44-4-133.md) · 130 words
+- [N.J.S.A. 44:4-134. Voting](44-4-134.md) · 110 words
+- [N.J.S.A. 44:4-135. Canvass and return of votes; when chapter becomes operative](44-4-135.md) · 103 words

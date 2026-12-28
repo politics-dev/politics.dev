@@ -1,0 +1,52 @@
+# N.J.S.A. 32:8
+
+New Jersey Statutes, Title 32. Interstate And Port Authorities And Commissions, chapter 8. Code id: `us-nj/statutes`. 48 sections, 11,240 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 32:8-1. Preamble; agreement](32-8-1.md) · 286 words
+- [N.J.S.A. 32:8-2. Delaware River Joint Toll Bridge Commission](32-8-2.md) · 874 words
+- [N.J.S.A. 32:8-3. Powers of commission](32-8-3.md) · 1,271 words
+- [N.J.S.A. 32:8-3.1. Supplemental compact to have force of statute upon its signature](32-8-3.1.md) · 126 words
+- [N.J.S.A. 32:8-3.2. Consent and approval of Congress](32-8-3.2.md) · 33 words
+- [N.J.S.A. 32:8-3.3. Partial invalidity](32-8-3.3.md) · 55 words
+- [N.J.S.A. 32:8-3.4. Effective date](32-8-3.4.md) · 51 words
+- [N.J.S.A. 32:8-3.5. Findings, declarations](32-8-3.5.md) · 205 words
+- [N.J.S.A. 32:8-3.6. Equal opportunity employment; awarding of contracts](32-8-3.6.md) · 195 words
+- [N.J.S.A. 32:8-3.7. Hiring practice policy](32-8-3.7.md) · 72 words
+- [N.J.S.A. 32:8-3.8. Findings, declarations](32-8-3.8.md) · 177 words
+- [N.J.S.A. 32:8-3.9. Operating rules, procedures; competitive purchasing](32-8-3.9.md) · 363 words
+- [N.J.S.A. 32:8-4. Condemnation of real property; entry upon lands; municipal consents and conveyances; "real property" defined](32-8-4.md) · 771 words
+- [N.J.S.A. 32:8-5. Pledging credit of states, counties or municipalities prohibited](32-8-5.md) · 60 words
+- [N.J.S.A. 32:8-6. Rules and regulations; tolls; pledging revenues](32-8-6.md) · 176 words
+- [N.J.S.A. 32:8-7. Powers of commission not to be impaired; restriction on additional bridge or tunnel](32-8-7.md) · 235 words
+- [N.J.S.A. 32:8-8. Bonds of commission as legal investments](32-8-8.md) · 214 words
+- [N.J.S.A. 32:8-9. Property and securities of commission tax-exempt](32-8-9.md) · 126 words
+- [N.J.S.A. 32:8-10. Annual reports, audits](32-8-10.md) · 102 words
+- [N.J.S.A. 32:8-11. Amendment of agreement authorized; preamble; power of commission](32-8-11.md) · 2,010 words
+- [N.J.S.A. 32:8-11.1. Effect of supplemental compact upon signature; filing of copy](32-8-11.1.md) · 126 words
+- [N.J.S.A. 32:8-11.2. Consent of Congress](32-8-11.2.md) · 33 words
+- [N.J.S.A. 32:8-11.3. State Highway Department defined](32-8-11.3.md) · 26 words
+- [N.J.S.A. 32:8-11.4. Act not repealed; compact pursuant thereto not affected](32-8-11.4.md) · 170 words
+- [N.J.S.A. 32:8-11.5. Partial invalidity; severability](32-8-11.5.md) · 55 words
+- [N.J.S.A. 32:8-11.6. Effective date](32-8-11.6.md) · 51 words
+- [N.J.S.A. 32:8-12. Compact to have force and effect of statute](32-8-12.md) · 189 words
+- [N.J.S.A. 32:8-13. Appropriation; return; disbursement](32-8-13.md) · 155 words
+- [N.J.S.A. 32:8-14. Concurrent legislation by Pennsylvania](32-8-14.md) · 40 words
+- [N.J.S.A. 32:8-15. Tolls on free bridges not authorized](32-8-15.md) · 30 words
+- [N.J.S.A. 32:8-15.6. Minutes delivery; actions taking effect](32-8-15.6.md) · 137 words
+- [N.J.S.A. 32:8-15.7. Return of minutes](32-8-15.7.md) · 93 words
+- [N.J.S.A. 32:8-15.8. Governor's veto of minutes](32-8-15.8.md) · 58 words
+- [N.J.S.A. 32:8-16. Repeal of certain laws](32-8-16.md) · 173 words
+- [N.J.S.A. 32:8-17. New Delaware River bridge authorized](32-8-17.md) · 1,156 words
+- [N.J.S.A. 32:8-18. Agreement binding](32-8-18.md) · 133 words
+- [N.J.S.A. 32:8-19. Congressional consent](32-8-19.md) · 32 words
+- [N.J.S.A. 32:8-20. Easton - Phillipsburg bridge](32-8-20.md) · 183 words
+- [N.J.S.A. 32:8-21. Financial assistance](32-8-21.md) · 42 words
+- [N.J.S.A. 32:8-22. Powers of commission](32-8-22.md) · 76 words
+- [N.J.S.A. 32:8-23. Toll authorization required](32-8-23.md) · 106 words
+- [N.J.S.A. 32:8-24. Findings, declarations](32-8-24.md) · 139 words
+- [N.J.S.A. 32:8-25. Definitions](32-8-25.md) · 179 words
+- [N.J.S.A. 32:8-26. Public meetings; notice](32-8-26.md) · 236 words
+- [N.J.S.A. 32:8-27. Minutes; public meeting information officer, appointed](32-8-27.md) · 76 words
+- [N.J.S.A. 32:8-28. Rules, regulations in minutes](32-8-28.md) · 57 words
+- [N.J.S.A. 32:8-29. Appeals](32-8-29.md) · 54 words
+- [N.J.S.A. 32:8-30. Violations; removal from office](32-8-30.md) · 33 words

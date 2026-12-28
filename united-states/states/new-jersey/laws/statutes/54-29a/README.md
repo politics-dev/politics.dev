@@ -1,0 +1,80 @@
+# N.J.S.A. 54:29A
+
+New Jersey Statutes, Title 54. Taxation, chapter 29A. Code id: `us-nj/statutes`. 76 sections, 8,485 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 54:29A-1. Short title](54-29A-1.md) · 12 words
+- [N.J.S.A. 54:29A-2. Definitions](54-29A-2.md) · 389 words
+- [N.J.S.A. 54:29A-4. Property not used for railroad purposes](54-29A-4.md) · 42 words
+- [N.J.S.A. 54:29A-5. Municipal assessment of benefits; delegation of powers by commissioner](54-29A-5.md) · 144 words
+- [N.J.S.A. 54:29A-6. General powers of commissioner](54-29A-6.md) · 47 words
+- [N.J.S.A. 54:29A-7. Property taxable; rate](54-29A-7.md) · 68 words
+- [N.J.S.A. 54:29A-7.1. Real property deemed to be in railroad use regardless of ownership or possession](54-29A-7.1.md) · 48 words
+- [N.J.S.A. 54:29A-8. Leased property](54-29A-8.md) · 40 words
+- [N.J.S.A. 54:29A-10. Grade crossing improvements exempt](54-29A-10.md) · 180 words
+- [N.J.S.A. 54:29A-11. Assessment in lieu](54-29A-11.md) · 44 words
+- [N.J.S.A. 54:29A-12. Assessment procedure](54-29A-12.md) · 42 words
+- [N.J.S.A. 54:29A-13. Franchise excise](54-29A-13.md) · 96 words
+- [N.J.S.A. 54:29A-14. Measure of franchise tax](54-29A-14.md) · 248 words
+- [N.J.S.A. 54:29A-15. Assessment; franchise tax](54-29A-15.md) · 43 words
+- [N.J.S.A. 54:29A-16. Local assessors; information returns](54-29A-16.md) · 118 words
+- [N.J.S.A. 54:29A-17. Classification of railroad property; valuation of class II property; statement](54-29A-17.md) · 250 words
+- [N.J.S.A. 54:29A-17.1. Valuation; improvements to capital facilities](54-29A-17.1.md) · 132 words
+- [N.J.S.A. 54:29A-18.1. Inspection of classifications and valuations; informal conference; delivery of statement](54-29A-18.1.md) · 97 words
+- [N.J.S.A. 54:29A-21. Tax statements](54-29A-21.md) · 77 words
+- [N.J.S.A. 54:29A-22. Certification to Comptroller](54-29A-22.md) · 54 words
+- [N.J.S.A. 54:29A-23. Tax for State use](54-29A-23.md) · 31 words
+- [N.J.S.A. 54:29A-24.1. Replacement revenue to municipalities](54-29A-24.1.md) · 125 words
+- [N.J.S.A. 54:29A-24.2. Definitions](54-29A-24.2.md) · 116 words
+- [N.J.S.A. 54:29A-24.3. Appropriation and payment of state aid; amount; adjustments](54-29A-24.3.md) · 985 words
+- [N.J.S.A. 54:29A-24.4. Payment to collector or other proper officer; time; manner](54-29A-24.4.md) · 49 words
+- [N.J.S.A. 54:29A-24.5. Delivery of statement to municipality concerning state aid payable in following year](54-29A-24.5.md) · 36 words
+- [N.J.S.A. 54:29A-24.6. Adjustments in valuation](54-29A-24.6.md) · 116 words
+- [N.J.S.A. 54:29A-25. Reassessment; property omitted](54-29A-25.md) · 108 words
+- [N.J.S.A. 54:29A-26. Review of assessments; notice](54-29A-26.md) · 110 words
+- [N.J.S.A. 54:29A-27. Period of limitations](54-29A-27.md) · 34 words
+- [N.J.S.A. 54:29A-28. Certification to Comptroller](54-29A-28.md) · 58 words
+- [N.J.S.A. 54:29A-29. Credit for taxes paid locally](54-29A-29.md) · 83 words
+- [N.J.S.A. 54:29A-30. Disposition of receipts](54-29A-30.md) · 59 words
+- [N.J.S.A. 54:29A-31. Appeal to tax court](54-29A-31.md) · 53 words
+- [N.J.S.A. 54:29A-32. Complaint and notice](54-29A-32.md) · 39 words
+- [N.J.S.A. 54:29A-33. Hearing upon complaint](54-29A-33.md) · 188 words
+- [N.J.S.A. 54:29A-34. Conclusion of hearings](54-29A-34.md) · 53 words
+- [N.J.S.A. 54:29A-35. Certifications](54-29A-35.md) · 87 words
+- [N.J.S.A. 54:29A-43.1. Dual assessment; appeal to tax court](54-29A-43.1.md) · 140 words
+- [N.J.S.A. 54:29A-43.6. Repeals](54-29A-43.6.md) · 22 words
+- [N.J.S.A. 54:29A-44. Returns of information](54-29A-44.md) · 85 words
+- [N.J.S.A. 54:29A-45. Returns; form and content](54-29A-45.md) · 112 words
+- [N.J.S.A. 54:29A-46. Payments; due dates](54-29A-46.md) · 54 words
+- [N.J.S.A. 54:29A-46.1. Payment of franchise tax assessed for 1941](54-29A-46.1.md) · 114 words
+- [N.J.S.A. 54:29A-48. Payment by person interested](54-29A-48.md) · 219 words
+- [N.J.S.A. 54:29A-49. Payment pending litigation; credits](54-29A-49.md) · 91 words
+- [N.J.S.A. 54:29A-50. Payments pending litigation; distribution](54-29A-50.md) · 72 words
+- [N.J.S.A. 54:29A-51. Extension of time](54-29A-51.md) · 30 words
+- [N.J.S.A. 54:29A-52. Penalties](54-29A-52.md) · 82 words
+- [N.J.S.A. 54:29A-53. Interest](54-29A-53.md) · 85 words
+- [N.J.S.A. 54:29A-54. Lien of taxes](54-29A-54.md) · 74 words
+- [N.J.S.A. 54:29A-55. Tax a debt; preference](54-29A-55.md) · 39 words
+- [N.J.S.A. 54:29A-56. Collection not to be stayed](54-29A-56.md) · 35 words
+- [N.J.S.A. 54:29A-57. Additional remedy; certificate that taxpayer is indebted, under act for taxation of railroads; entry](54-29A-57.md) · 168 words
+- [N.J.S.A. 54:29A-58. Action to enforce lien](54-29A-58.md) · 119 words
+- [N.J.S.A. 54:29A-59. Parties to proceedings](54-29A-59.md) · 34 words
+- [N.J.S.A. 54:29A-60. Determination of rights; direction of sale](54-29A-60.md) · 86 words
+- [N.J.S.A. 54:29A-61. Receivership](54-29A-61.md) · 53 words
+- [N.J.S.A. 54:29A-62. Rules and regulations](54-29A-62.md) · 35 words
+- [N.J.S.A. 54:29A-63. Audits and investigations](54-29A-63.md) · 215 words
+- [N.J.S.A. 54:29A-64. Hearings; oaths](54-29A-64.md) · 58 words
+- [N.J.S.A. 54:29A-65. Subpoenas](54-29A-65.md) · 83 words
+- [N.J.S.A. 54:29A-66. Employment of technical assistants](54-29A-66.md) · 91 words
+- [N.J.S.A. 54:29A-67. Personal knowledge of commissioner](54-29A-67.md) · 46 words
+- [N.J.S.A. 54:29A-68. Attendance of Attorney-General](54-29A-68.md) · 24 words
+- [N.J.S.A. 54:29A-69. Employment of assistant counsel](54-29A-69.md) · 79 words
+- [N.J.S.A. 54:29A-70. Criminal penalties](54-29A-70.md) · 126 words
+- [N.J.S.A. 54:29A-71. False swearing](54-29A-71.md) · 47 words
+- [N.J.S.A. 54:29A-72. Offenses committed at Trenton](54-29A-72.md) · 73 words
+- [N.J.S.A. 54:29A-73. Payment and returns for 1941](54-29A-73.md) · 695 words
+- [N.J.S.A. 54:29A-74. Construction; other taxes](54-29A-74.md) · 229 words
+- [N.J.S.A. 54:29A-74.1. Construction; in lieu of all other taxes](54-29A-74.1.md) · 141 words
+- [N.J.S.A. 54:29A-74.2. Repeal](54-29A-74.2.md) · 33 words
+- [N.J.S.A. 54:29A-75. Repealers](54-29A-75.md) · 47 words
+- [N.J.S.A. 54:29A-76. Warrants for distribution of railroad franchise tax](54-29A-76.md) · 53 words
+- [N.J.S.A. 54:29A-77. Release of property from lien](54-29A-77.md) · 195 words

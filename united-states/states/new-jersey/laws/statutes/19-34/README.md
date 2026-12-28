@@ -1,0 +1,68 @@
+# N.J.S.A. 19:34
+
+New Jersey Statutes, Title 19. Elections, chapter 34. Code id: `us-nj/statutes`. 64 sections, 9,566 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 19:34-1. False registration or transfer; penalties](19-34-1.md) · 289 words
+- [N.J.S.A. 19:34-1.1. Crimes; election official defined](19-34-1.1.md) · 412 words
+- [N.J.S.A. 19:34-2. Offenses concerning nomination certificates or petitions](19-34-2.md) · 125 words
+- [N.J.S.A. 19:34-3. Ballots; offenses concerning printing, distribution, possession and forgery thereof](19-34-3.md) · 218 words
+- [N.J.S.A. 19:34-4. Voting by incarcerated person, fourth degree crime](19-34-4.md) · 55 words
+- [N.J.S.A. 19:34-5. Interference with conduct of election](19-34-5.md) · 72 words
+- [N.J.S.A. 19:34-6. Prohibited actions in polling place on election day; exception for simulated voting](19-34-6.md) · 193 words
+- [N.J.S.A. 19:34-7. Violation of ballot regulations](19-34-7.md) · 189 words
+- [N.J.S.A. 19:34-8. Sample ballot not to be accepted](19-34-8.md) · 18 words
+- [N.J.S.A. 19:34-9. Prompting voter](19-34-9.md) · 24 words
+- [N.J.S.A. 19:34-10. Identifying or distinguishing marks on ballots](19-34-10.md) · 163 words
+- [N.J.S.A. 19:34-11. Fraudulent voting; interference with election or canvass; third degree crime](19-34-11.md) · 213 words
+- [N.J.S.A. 19:34-12. Attempt to cast illegal vote; third degree crime](19-34-12.md) · 50 words
+- [N.J.S.A. 19:34-13. Attempts to examine marked ballot, disclose content of mail-in ballot, third degree crime](19-34-13.md) · 169 words
+- [N.J.S.A. 19:34-14. Member of district board revealing knowledge of how voter voted](19-34-14.md) · 70 words
+- [N.J.S.A. 19:34-15. Electioneering within or about polling place; disorderly persons offense](19-34-15.md) · 204 words
+- [N.J.S.A. 19:34-16. Removal, destruction, mutilation of registry, voters' lists](19-34-16.md) · 46 words
+- [N.J.S.A. 19:34-17. Unlawfully taking ballot box or removing contents; destroying ballots; willfully suppressing records](19-34-17.md) · 152 words
+- [N.J.S.A. 19:34-18. Interfering with return of ballot boxes](19-34-18.md) · 37 words
+- [N.J.S.A. 19:34-19. Insignia at polls](19-34-19.md) · 79 words
+- [N.J.S.A. 19:34-20. Soliciting or procuring or assisting unlawful registration and other violations of election law](19-34-20.md) · 360 words
+- [N.J.S.A. 19:34-21. Voting in wrong party ballot box](19-34-21.md) · 39 words
+- [N.J.S.A. 19:34-22. False voting at primary](19-34-22.md) · 147 words
+- [N.J.S.A. 19:34-23. Primary election officials acting before taking oath; willfully disregarding or violating rules](19-34-23.md) · 182 words
+- [N.J.S.A. 19:34-24. Betting on election](19-34-24.md) · 275 words
+- [N.J.S.A. 19:34-25. Bribery](19-34-25.md) · 1,749 words
+- [N.J.S.A. 19:34-26. Perjury; subornation of perjury](19-34-26.md) · 82 words
+- [N.J.S.A. 19:34-27. Improperly influencing or intimidating employees](19-34-27.md) · 186 words
+- [N.J.S.A. 19:34-28. Threatening or intimidating voters](19-34-28.md) · 110 words
+- [N.J.S.A. 19:34-29. Obstructing or interfering with voter](19-34-29.md) · 65 words
+- [N.J.S.A. 19:34-30. Influencing of vote by employer; placards for such purpose](19-34-30.md) · 161 words
+- [N.J.S.A. 19:34-31. Violation by person or corporation; misdemeanor; forfeiture of charter](19-34-31.md) · 40 words
+- [N.J.S.A. 19:34-32. Contributions by insurance corporations](19-34-32.md) · 137 words
+- [N.J.S.A. 19:34-33. Contributions by state, county or municipal committees](19-34-33.md) · 52 words
+- [N.J.S.A. 19:34-34. Expenditures by party committee or organization or petitioners](19-34-34.md) · 35 words
+- [N.J.S.A. 19:34-35. Other contributions and expenditures](19-34-35.md) · 46 words
+- [N.J.S.A. 19:34-38. Certain expenditures prohibited](19-34-38.md) · 304 words
+- [N.J.S.A. 19:34-39. Other expenditures prohibited](19-34-39.md) · 587 words
+- [N.J.S.A. 19:34-40. Receipts for certain purposes prohibited](19-34-40.md) · 295 words
+- [N.J.S.A. 19:34-41. Payments and bank deposits in name of another](19-34-41.md) · 80 words
+- [N.J.S.A. 19:34-42. Demand of contributions by office holders from other office holders](19-34-42.md) · 37 words
+- [N.J.S.A. 19:34-42.1. Annual notice](19-34-42.1.md) · 46 words
+- [N.J.S.A. 19:34-42.2. Violations; penalty](19-34-42.2.md) · 40 words
+- [N.J.S.A. 19:34-43. Soliciting for religious and charitable organizations](19-34-43.md) · 36 words
+- [N.J.S.A. 19:34-44. Solicitation of candidates for contributions](19-34-44.md) · 122 words
+- [N.J.S.A. 19:34-45. Contributions by certain corporations](19-34-45.md) · 197 words
+- [N.J.S.A. 19:34-46. Disenfranchisement as additional penalty](19-34-46.md) · 67 words
+- [N.J.S.A. 19:34-47. Second offense; punishment](19-34-47.md) · 104 words
+- [N.J.S.A. 19:34-48. Neglect of duties](19-34-48.md) · 62 words
+- [N.J.S.A. 19:34-49. Abetting violations of title](19-34-49.md) · 28 words
+- [N.J.S.A. 19:34-50. Committeemen acting after their election voided](19-34-50.md) · 85 words
+- [N.J.S.A. 19:34-51. Failure of delegate to national convention to surrender void certificate](19-34-51.md) · 98 words
+- [N.J.S.A. 19:34-53. Failure to supply information](19-34-53.md) · 47 words
+- [N.J.S.A. 19:34-54. Failure to obey subpoena or refusal to testify](19-34-54.md) · 55 words
+- [N.J.S.A. 19:34-55. False statements under oath](19-34-55.md) · 29 words
+- [N.J.S.A. 19:34-56. Disobedience of subpoena, penalty](19-34-56.md) · 188 words
+- [N.J.S.A. 19:34-57. Subpoena to issue, expenses](19-34-57.md) · 118 words
+- [N.J.S.A. 19:34-62. Prosecutor of pleas to present violations to grand jury](19-34-62.md) · 92 words
+- [N.J.S.A. 19:34-63. Assistant for prosecutor; employment by citizens](19-34-63.md) · 113 words
+- [N.J.S.A. 19:34-64. Short title](19-34-64.md) · 15 words
+- [N.J.S.A. 19:34-65. Person performing function in campaign of candidate for purpose of impeding campaign](19-34-65.md) · 54 words
+- [N.J.S.A. 19:34-66. Knowing production, transmittal or dissemination of mass communication which appears to originate from or be on behalf of campaign of candidate for purpose of impeding campaign](19-34-66.md) · 150 words
+- [N.J.S.A. 19:34-67. Payment of or lending money or other valuable consideration to person to induce violation of act](19-34-67.md) · 56 words
+- [N.J.S.A. 19:34-68. Violators; disorderly persons](19-34-68.md) · 17 words

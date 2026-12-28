@@ -1,0 +1,85 @@
+# N.J.S.A. 54A:9
+
+New Jersey Statutes, Title 54A. New Jersey Gross Income Tax Act, chapter 9. Code id: `us-nj/statutes`. 81 sections, 24,372 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 54A:9-1. Applicability of State Tax Uniform Procedure Law](54A-9-1.md) · 48 words
+- [N.J.S.A. 54A:9-2. Notice of deficiency](54A-9-2.md) · 1,139 words
+- [N.J.S.A. 54A:9-3. Assessment](54A-9-3.md) · 429 words
+- [N.J.S.A. 54A:9-4. Limitations on assessment](54A-9-4.md) · 919 words
+- [N.J.S.A. 54A:9-5. Interest on underpayment](54A-9-5.md) · 550 words
+- [N.J.S.A. 54A:9-6. Additions to tax and civil penalties](54A-9-6.md) · 1,937 words
+- [N.J.S.A. 54A:9-7. Overpayment](54A-9-7.md) · 484 words
+- [N.J.S.A. 54A:9-8. Limitations on credit or refund](54A-9-8.md) · 1,268 words
+- [N.J.S.A. 54A:9-8.1. Setoff of indebtedness to State agencies; precedence of child support indebtedness](54A-9-8.1.md) · 341 words
+- [N.J.S.A. 54A:9-8.2. Regulations for procedures and methods](54A-9-8.2.md) · 127 words
+- [N.J.S.A. 54A:9-8.3. Appropriation of sums collected](54A-9-8.3.md) · 35 words
+- [N.J.S.A. 54A:9-8.4. Definitions relative to multistate personal income tax refund setoff program; authorization, procedure](54A-9-8.4.md) · 1,094 words
+- [N.J.S.A. 54A:9-9. Petition to director](54A-9-9.md) · 929 words
+- [N.J.S.A. 54A:9-10. Appeal to tax court, claim for refund](54A-9-10.md) · 307 words
+- [N.J.S.A. 54A:9-11. Mailing rules; holidays](54A-9-11.md) · 378 words
+- [N.J.S.A. 54A:9-12. Collection, levy and liens](54A-9-12.md) · 953 words
+- [N.J.S.A. 54A:9-13. Transferees](54A-9-13.md) · 514 words
+- [N.J.S.A. 54A:9-14. Jeopardy assessment](54A-9-14.md) · 1,532 words
+- [N.J.S.A. 54A:9-16. Armed forces relief provisions](54A-9-16.md) · 670 words
+- [N.J.S.A. 54A:9-17. General powers of the director](54A-9-17.md) · 518 words
+- [N.J.S.A. 54A:9-17.1. Identifying numbers](54A-9-17.1.md) · 306 words
+- [N.J.S.A. 54A:9-17.2. Filing of tax returns for domestic service workers](54A-9-17.2.md) · 534 words
+- [N.J.S.A. 54A:9-18. Order to compel compliance](54A-9-18.md) · 201 words
+- [N.J.S.A. 54A:9-19. Exercise of powers and duties of Division of Taxation by director](54A-9-19.md) · 27 words
+- [N.J.S.A. 54A:9-20. Appropriation](54A-9-20.md) · 48 words
+- [N.J.S.A. 54A:9-21. Severability clause](54A-9-21.md) · 40 words
+- [N.J.S.A. 54A:9-24. Repeal of Tax on Capital Gains and Other Unearned Income](54A-9-24.md) · 215 words
+- [N.J.S.A. 54A:9-25. Property Tax Relief Fund](54A-9-25.md) · 138 words
+- [N.J.S.A. 54A:9-25.1. Gubernatorial Election Fund checkoff](54A-9-25.1.md) · 178 words
+- [N.J.S.A. 54A:9-25.2. "Endangered and Nongame Species of Wildlife Conservation Fund."](54A-9-25.2.md) · 130 words
+- [N.J.S.A. 54A:9-25.3. Appropriation of deposited moneys](54A-9-25.3.md) · 39 words
+- [N.J.S.A. 54A:9-25.4. "Children's Trust Fund."](54A-9-25.4.md) · 127 words
+- [N.J.S.A. 54A:9-25.5. All funds to commission](54A-9-25.5.md) · 35 words
+- [N.J.S.A. 54A:9-25.6. Contribution to Vietnam Veterans' Memorial Fund; indication on income tax return](54A-9-25.6.md) · 161 words
+- [N.J.S.A. 54A:9-25.7. "New Jersey Breast Cancer Research Fund."](54A-9-25.7.md) · 173 words
+- [N.J.S.A. 54A:9-25.8. Legislative appropriations; breast cancer research project defined](54A-9-25.8.md) · 94 words
+- [N.J.S.A. 54A:9-25.9. U.S.S. New Jersey Educational Museum Fund; tax return contribution](54A-9-25.9.md) · 98 words
+- [N.J.S.A. 54A:9-25.10. U.S.S. New Jersey Educational Museum Fund established](54A-9-25.10.md) · 75 words
+- [N.J.S.A. 54A:9-25.11. Cost incurred, deducted from receipts](54A-9-25.11.md) · 48 words
+- [N.J.S.A. 54A:9-25.12. "Drug Abuse Education Fund."](54A-9-25.12.md) · 116 words
+- [N.J.S.A. 54A:9-25.13. Appropriation of all funds deposited in "Drug Abuse Education Fund."](54A-9-25.13.md) · 97 words
+- [N.J.S.A. 54A:9-25.14. Taxpayer options to contribute portion of refund to certain funds, methodology](54A-9-25.14.md) · 180 words
+- [N.J.S.A. 54A:9-25.15. Option to contribute portion of tax refund to Korean Veterans' Memorial Fund](54A-9-25.15.md) · 104 words
+- [N.J.S.A. 54A:9-25.16. Appropriation of funds deposited](54A-9-25.16.md) · 23 words
+- [N.J.S.A. 54A:9-25.17. "Organ and Tissue Donor Awareness Education Fund."](54A-9-25.17.md) · 166 words
+- [N.J.S.A. 54A:9-25.18. Appropriation of funds in Organ and Tissue Donor Awareness Education Fund](54A-9-25.18.md) · 102 words
+- [N.J.S.A. 54A:9-25.19. NJ-AIDS Services Fund; tax return contribution](54A-9-25.19.md) · 183 words
+- [N.J.S.A. 54A:9-25.20. "Literacy Volunteers of America - New Jersey Fund;" tax return contribution](54A-9-25.20.md) · 170 words
+- [N.J.S.A. 54A:9-25.21. "New Jersey Prostate Cancer Research Fund"; tax return contribution](54A-9-25.21.md) · 121 words
+- [N.J.S.A. 54A:9-25.22. Appropriation of monies deposited](54A-9-25.22.md) · 94 words
+- [N.J.S.A. 54A:9-25.23. Income tax returns, option for contribution to NJ World Trade Center Scholarship Fund](54A-9-25.23.md) · 160 words
+- [N.J.S.A. 54A:9-25.24. "New Jersey Veterans Haven Support Fund," tax return contribution](54A-9-25.24.md) · 167 words
+- [N.J.S.A. 54A:9-25.25. "Community Food Pantry Fund."](54A-9-25.25.md) · 199 words
+- [N.J.S.A. 54A:9-25.26. "Cat and Dog Spay/Neuter Fund."](54A-9-25.26.md) · 157 words
+- [N.J.S.A. 54A:9-25.27. "New Jersey Lung Cancer Research Fund."](54A-9-25.27.md) · 218 words
+- [N.J.S.A. 54A:9-25.28. "Boys and Girls Clubs in New Jersey Fund."](54A-9-25.28.md) · 179 words
+- [N.J.S.A. 54A:9-25.29. "NJ National Guard State Family Readiness Council Fund."](54A-9-25.29.md) · 185 words
+- [N.J.S.A. 54A:9-25.30. "American Red Cross-NJ Fund."](54A-9-25.30.md) · 176 words
+- [N.J.S.A. 54A:9-25.31. "Girl Scouts Councils in New Jersey Fund."](54A-9-25.31.md) · 189 words
+- [N.J.S.A. 54A:9-25.32. "2014 NJ Special Olympics Home Team Fund."](54A-9-25.32.md) · 308 words
+- [N.J.S.A. 54A:9-25.33. "Homeless Veterans Grant Fund."](54A-9-25.33.md) · 218 words
+- [N.J.S.A. 54A:9-25.34. "The Leukemia & Lymphoma Society - New Jersey Fund."](54A-9-25.34.md) · 188 words
+- [N.J.S.A. 54A:9-25.35. "Northern New Jersey Veterans Memorial Cemetery Development Fund."](54A-9-25.35.md) · 174 words
+- [N.J.S.A. 54A:9-25.36. "New Jersey Farm to School and School Garden Fund."](54A-9-25.36.md) · 190 words
+- [N.J.S.A. 54A:9-25.37. "Local Library Support Fund," contributions through gross income tax returns permitted](54A-9-25.37.md) · 256 words
+- [N.J.S.A. 54A:9-25.38. "ALS Association Support Fund."](54A-9-25.38.md) · 232 words
+- [N.J.S.A. 54A:9-25.39. "Fund for the Support of New Jersey Nonprofit Veterans Organizations."](54A-9-25.39.md) · 220 words
+- [N.J.S.A. 54A:9-25.40. "New Jersey Yellow Ribbon Fund."](54A-9-25.40.md) · 214 words
+- [N.J.S.A. 54A:9-25.41. "Autism Programs Fund."](54A-9-25.41.md) · 175 words
+- [N.J.S.A. 54A:9-25.42. "Boy Scouts of America Councils in New Jersey Fund."](54A-9-25.42.md) · 333 words
+- [N.J.S.A. 54A:9-25.43. "NJ Memorials to War Veterans Maintenance Fund."](54A-9-25.43.md) · 178 words
+- [N.J.S.A. 54A:9-25.44. "Jersey Fresh Program Fund."](54A-9-25.44.md) · 232 words
+- [N.J.S.A. 54A:9-25.45. NJ World War II Veterans' Memorial Fund](54A-9-25.45.md) · 118 words
+- [N.J.S.A. 54A:9-25.46. "Meals on Wheels in New Jersey Fund."](54A-9-25.46.md) · 197 words
+- [N.J.S.A. 54A:9-25.47. "New Jersey Pediatric Cancer Research Fund."](54A-9-25.47.md) · 247 words
+- [N.J.S.A. 54A:9-25.48. "Special Olympics New Jersey Fund"](54A-9-25.48.md) · 158 words
+- [N.J.S.A. 54A:9-25.49. "New Jersey Ovarian Cancer Research Fund"](54A-9-25.49.md) · 213 words
+- [N.J.S.A. 54A:9-26. Property Tax Relief Fund saved harmless](54A-9-26.md) · 90 words
+- [N.J.S.A. 54A:9-27. Effective date](54A-9-27.md) · 196 words
+- [N.J.S.A. 54A:9-29. Certain revenue appropriated for direct real property taxpayer relief](54A-9-29.md) · 33 words
+- [N.J.S.A. 54A:9-30. Eligibility for tax rebates](54A-9-30.md) · 377 words

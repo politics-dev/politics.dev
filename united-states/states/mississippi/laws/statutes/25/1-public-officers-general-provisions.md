@@ -1,0 +1,941 @@
+---
+code: us-ms/statutes/25
+place: us-ms
+title: "Title 25. Public Officers and Employees; Public Records"
+chapter: "Chapter 1.. Public Officers; General Provisions"
+sections: 65
+words: 12740
+as_of: "Release 78, July 2020"
+source: "https://www.sos.ms.gov/"
+---
+
+# Chapter 1.. Public Officers; General Provisions
+
+[United States](../../../../../README.md) › [Mississippi](../../../README.md) › [Mississippi Code of 1972](../README.md) › [Title 25. Public Officers and Employees; Public Records](README.md) › **Chapter 1.. Public Officers; General Provisions**
+
+65 sections, word for word from the Mississippi Legislature, by way of Public.Resource.Org and UniCourt. Release 78, July 2020.
+
+- [Miss. Code § 25-1-1. Length of terms.](#25-1-1)
+- [Miss. Code § 25-1-3. Date terms begin for state officers, except the governor.](#25-1-3)
+- [Miss. Code § 25-1-5. Date terms begin for district, county, and beat officers.](#25-1-5)
+- [Miss. Code § 25-1-7. Vacancy in office.](#25-1-7)
+- [Miss. Code § 25-1-9. Oath of office taken.](#25-1-9)
+- [Miss. Code § 25-1-11. Oath of office filed.](#25-1-11)
+- [Miss. Code § 25-1-13. State officials to make guaranty or surety bonds.](#25-1-13)
+- [Miss. Code § 25-1-15. Conditions of official bonds; new bonds to be secured every four years.](#25-1-15)
+- [Miss. Code § 25-1-17. Official bonds payable to state.](#25-1-17)
+- [Miss. Code § 25-1-19. Approval of bonds of county and beat officers.](#25-1-19)
+- [Miss. Code § 25-1-21. Affidavit of worth.](#25-1-21)
+- [Miss. Code § 25-1-23. Procedure for determining sufficiency of doubtful bond.](#25-1-23)
+- [Miss. Code § 25-1-25. New bond required in certain cases.](#25-1-25)
+- [Miss. Code § 25-1-27. Release of surety on bond of local officer or employee.](#25-1-27)
+- [Miss. Code § 25-1-29. Release of surety on bond of state officer.](#25-1-29)
+- [Miss. Code § 25-1-31. Personal bonds.](#25-1-31)
+- [Miss. Code § 25-1-33. Premiums on official bonds.](#25-1-33)
+- [Miss. Code § 25-1-35. Commission not necessary.](#25-1-35)
+- [Miss. Code § 25-1-37. Acts of de facto officer valid.](#25-1-37)
+- [Miss. Code § 25-1-39. Deputy to discharge duty after death of officer.](#25-1-39)
+- [Miss. Code § 25-1-41. Informal bonds valid.](#25-1-41)
+- [Miss. Code § 25-1-43. Officer not to make contract without authority.](#25-1-43)
+- [Miss. Code § 25-1-45. Civil liability for failure to perform duty.](#25-1-45)
+- [Miss. Code § 25-1-47. Defense of public employees and satisfaction of judgment.](#25-1-47)
+- [Miss. Code § 25-1-49. Seller may recover claim unlawfully brought by an officer.](#25-1-49)
+- [Miss. Code § 25-1-51. Confiscated property: prohibited acquisition; disposition by sheriff; subsequent recovery.](#25-1-51)
+- [Miss. Code § 25-1-53. Nepotism prohibited.](#25-1-53)
+- [Miss. Code § 25-1-55. Penalty for nepotism.](#25-1-55)
+- [Miss. Code § 25-1-57. Undated or postdated resignations.](#25-1-57)
+- [Miss. Code § 25-1-59. Vacancy by removal or default.](#25-1-59)
+- [Miss. Code § 25-1-61. Legal residence of state officers.](#25-1-61)
+- [Miss. Code § 25-1-63. Defaulting officers published.](#25-1-63)
+- [Miss. Code § 25-1-65. Expense of publication.](#25-1-65)
+- [Miss. Code § 25-1-67. Public moneys to be promptly paid by legal representatives.](#25-1-67)
+- [Miss. Code § 25-1-69. Officer not to carry or deposit public funds outside state.](#25-1-69)
+- [Miss. Code § 25-1-71. Public moneys are trust funds.](#25-1-71)
+- [Miss. Code § 25-1-72. Duty to deposit funds into county depository.](#25-1-72)
+- [Miss. Code § 25-1-73. Officers liable for costs of collection of public funds improperly withheld.](#25-1-73)
+- [Miss. Code § 25-1-75. Duplicate receipt books upon transfer of funds.](#25-1-75)
+- [Miss. Code § 25-1-77. Bureau of Fleet Management created; purpose; duties; purchase, rent, lease or acquisition of motor vehicle for state use; certain documentation required; bureau may seize and dispose of certain state agency vehicles; reports; retention of vehicles seized under forfeiture laws; exemption of state institution of higher learning.](#25-1-77)
+- [Miss. Code § 25-1-78. Moratorium on acquisition of motor vehicles by state agencies; reduction in total number of motor vehicles by certain agencies; exemptions.](#25-1-78)
+- [Miss. Code § 25-1-79. Use of state-owned automobiles.](#25-1-79)
+- [Miss. Code § 25-1-81. Expense accounts and reports as to state-owned automobiles.](#25-1-81)
+- [Miss. Code § 25-1-83. Attending conventions, associations, or meetings.](#25-1-83)
+- [Miss. Code § 25-1-85. Repealed.](#25-1-85)
+- [Miss. Code § 25-1-87. Marking publicly owned or leased vehicle; exceptions; effect of noncompliance.](#25-1-87)
+- [Miss. Code § 25-1-89. Donated automobiles.](#25-1-89)
+- [Miss. Code § 25-1-91. Penalties regarding state-owned automobiles.](#25-1-91)
+- [Miss. Code § 25-1-93. Provisions inapplicable to Governor.](#25-1-93)
+- [Miss. Code § 25-1-95. Signature machines.](#25-1-95)
+- [Miss. Code § 25-1-97. State office hours.](#25-1-97)
+- [Miss. Code § 25-1-98. Opening and staffing of state offices; legal holidays, construction of “workday.”](#25-1-98)
+- [Miss. Code § 25-1-99. County office hours.](#25-1-99)
+- [Miss. Code § 25-1-100. Certain personnel records exempt from public access requirements; exceptions.](#25-1-100)
+- [Miss. Code § 25-1-101. State-furnished books.](#25-1-101)
+- [Miss. Code § 25-1-102. Certain attorneys’ work product exempt from public access requirements.](#25-1-102)
+- [Miss. Code § 25-1-103. Certain offices held by same person.](#25-1-103)
+- [Miss. Code § 25-1-105. Application of prohibition against striking to public employees and employers.](#25-1-105)
+- [Miss. Code § 25-1-107. Date of postmark as proof of date of payment or report.](#25-1-107)
+- [Miss. Code § 25-1-109. Law enforcement officers prohibited from disclosing identity of person arrested, issued a citation, or being held for misdemeanor.](#25-1-109)
+- [Miss. Code § 25-1-111. Prevention of disclosure by state agencies of social security numbers.](#25-1-111)
+- [Miss. Code § 25-1-113. Public employment of persons convicted of embezzlement of public funds prohibited.](#25-1-113)
+- [Miss. Code § 25-1-115. Certain persons prohibited from serving on executive committees.](#25-1-115)
+- [Miss. Code § 25-1-117. State agencies and public officials providing information about the agency or office to the public on a website are required to regularly review and update that information.](#25-1-117)
+- [Miss. Code § 25-1-119. Public bodies, employees, and officers prohibited from creating, planning, participating in, enabling, etc., sanctuary policies.](#25-1-119)
+
+<!-- section us-ms/statutes/25/25-1-1 -->
+<a name="25-1-1"></a>
+
+## Miss. Code § 25-1-1. Length of terms.
+
+<sub>[us-ms/statutes/25/25-1-1](#25-1-1)</sub>
+
+The term of office of all officers, not otherwise provided for by law, shall be four (4) years and until their successors shall be duly qualified.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 11; 1857, ch. 6, art § 183; 1871, § 307; 1880, § 396; 1892, § 3049; 1906, § 3456; Hemingway’s 1917, § 2794; 1930, § 2881; 1942, § 4026.
+
+<!-- section us-ms/statutes/25/25-1-3 -->
+<a name="25-1-3"></a>
+
+## Miss. Code § 25-1-3. Date terms begin for state officers, except the governor.
+
+<sub>[us-ms/statutes/25/25-1-3](#25-1-3)</sub>
+
+The term of office of all state officers elected at a general election for that purpose, except the Governor, shall commence on the Thursday next after it shall be ascertained and determined by the House of Representatives who shall have been elected to the respective offices, as provided in Sections 140 and 143 of the Constitution.
+
+*History:* Codes, 1880, § 398; 1892, § 3050; 1906, § 3457; Hemingway’s 1917, § 2795; 1930, § 2882; 1942, § 4027; Laws, 1973, ch. 352, § 1; Laws, 1982, ch. 387, eff from and after November 2, 1982 (date of approval by the state electorate of amendment to section 140, Mississippi Constitution of 1890, as proposed by Senate Concurrent Resolution No. 517 [ch. 621, Laws, 1982]).
+
+<!-- section us-ms/statutes/25/25-1-5 -->
+<a name="25-1-5"></a>
+
+## Miss. Code § 25-1-5. Date terms begin for district, county, and beat officers.
+
+<sub>[us-ms/statutes/25/25-1-5](#25-1-5)</sub>
+
+The term of office of all officers elected at such election for any district office, in a district composed of more than one county, or any county office, or any office of a subdivision of a county shall commence on the first Monday of January next succeeding the election.
+
+*History:* Codes, 1880, § 396; 1892, § 3051; 1906, § 3458; Hemingway’s 1917, § 2796; 1930, § 2883; 1942, § 4028.
+
+<!-- section us-ms/statutes/25/25-1-7 -->
+<a name="25-1-7"></a>
+
+## Miss. Code § 25-1-7. Vacancy in office.
+
+<sub>[us-ms/statutes/25/25-1-7](#25-1-7)</sub>
+
+If any person elected or appointed to any state, state district, levee board, county, county district, or municipal office shall fail to qualify as required by law on or before the day of the commencement of his term of office, or for any cause any such officer shall hold over after his regular term of office expires under the authority given him to hold over until his successor is appointed or elected and qualified, a vacancy in such office shall occur thereby and it shall be filled in the manner prescribed by law, as provided by Section 103 of the Constitution for filling vacancies in such offices, unless the failure to qualify arises from there being no officer to approve the bond of such officer-elect, and except the Governor-elect when the Legislature fixes by resolution the time of his installation. This section shall not be applicable to any coroner who fails to qualify as provided in Section 19-21-105.
+
+*History:* Codes, 1857, ch. 6, art. 196; 1871, § 319; 1880, § 400; 1892, § 3052; 1906, § 3459; Hemingway’s 1917, § 2797; 1930, § 2884; 1942, § 4029; Laws, 1924, ch. 230; Laws, 1986, ch. 459, § 29, eff from and after July 1, 1986.
+
+<!-- section us-ms/statutes/25/25-1-9 -->
+<a name="25-1-9"></a>
+
+## Miss. Code § 25-1-9. Oath of office taken.
+
+<sub>[us-ms/statutes/25/25-1-9](#25-1-9)</sub>
+
+The oath of office may be taken by all officers before any person authorized by law to administer an oath.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 27 (2); 1857, ch. 6, arts 184, 185; 1871, § 308; 1880, § 401; 1892, § 3053; 1906, § 3460; Hemingway’s 1917, § 2798; 1930, § 2885; 1942, § 4030.
+
+<!-- section us-ms/statutes/25/25-1-11 -->
+<a name="25-1-11"></a>
+
+## Miss. Code § 25-1-11. Oath of office filed.
+
+<sub>[us-ms/statutes/25/25-1-11](#25-1-11)</sub>
+
+The oath of office of all state officers, and of all officers elected or appointed for any district composed of more than one county, shall be filed in the office of the secretary of state; but the oath of office of the circuit judges, chancellors, and district attorneys may be filed in the office of the clerk of the court where such officer shall first attend to discharge the duties of his office. The oath of office of all officers whose duties are confined within the limits of the county in which they are elected shall be filed in the office of the clerk of the chancery court of the county.
+
+*History:* Codes, 1857, ch. 6, arts 184, 185; 1871, § 308; 1880, § 402; 1892, § 3054; 1906, § 3461; Hemingway’s 1917, § 2799; 1930, § 2886; 1942, § 4031.
+
+<!-- section us-ms/statutes/25/25-1-13 -->
+<a name="25-1-13"></a>
+
+## Miss. Code § 25-1-13. State officials to make guaranty or surety bonds.
+
+<sub>[us-ms/statutes/25/25-1-13](#25-1-13)</sub>
+
+The state officials hereinafter named shall give bond in the penalty specified for each, with surety by one or more guaranty or surety companies authorized to do business in the state. Said bonds shall be approved by the Governor and commissioner of insurance and, when so approved, shall be filed and recorded in the office of the secretary of state.
+
+The bond of the auditor of public accounts shall be for Thirty Thousand Dollars ($30,000.00); the state treasurer, One Hundred Thousand Dollars ($100,000.00); the land commissioner, Fifteen Thousand Dollars ($15,000.00); each of the public service commissioners, Ten Thousand Dollars ($10,000.00); director of the feed and fertilizer division, department of agriculture and commerce, Ten Thousand Dollars ($10,000.00); assistant secretary of state, Five Thousand Dollars ($5,000.00); state forester, Five Thousand Dollars ($5,000.00); sergeant of the guard of penitentiary, One Thousand Dollars ($1,000.00); dispatch sergeant of the state penitentiary, One Thousand Dollars ($1,000.00).
+
+The official bonds of all other state officers shall continue and remain as to amounts thereof as now fixed elsewhere by law, but said bonds shall be subject to the provisions stated herein for sureties, approval, filing, and premium payment unless otherwise specifically provided.
+
+Premiums paid on all bonds under the provisions of this section shall be paid out of the state treasury upon warrant of the auditor, which shall be issued upon the approval of the bonds as herein provided; provided, however, that the said premiums shall be at the lowest rate obtainable. If from any cause such guaranty or surety bond or bonds cannot be obtained in whole or in part because of refusal of said guaranty or surety companies, at a reasonable rate in the judgment of the insurance commissioner or for other cause, to make such bond or bonds, upon certificate of the commissioner of insurance to that effect, the officer or officers having thus been unable to make a bond or bonds may make such bond with personal or individual surety in the required penalty, to be approved by the Governor and filed and recorded as directed herein, together with the certificate of the commissioner of insurance attached to the bond.
+
+*History:* Codes, 1906, § 3462; Hemingway’s 1917, § 2800; 1930, § 2887; 1942, § 4032; Laws, 1902, ch. 53; Laws, 1908, ch. 191.
+
+<!-- section us-ms/statutes/25/25-1-15 -->
+<a name="25-1-15"></a>
+
+## Miss. Code § 25-1-15. Conditions of official bonds; new bonds to be secured every four years.
+
+<sub>[us-ms/statutes/25/25-1-15](#25-1-15)</sub>
+
+(1) The bonds of all public officers required to give individual bond shall be conditioned in the following form, to wit:
+
+“Whereas, the above bound A B was duly elected (or appointed) to the office of_______________on the_______________day of_______________, for the term of_______________years from the_______________day of_______________; therefore, if he shall faithfully perform all the duties of said office during his continuance therein, then the above obligation to be void.”
+
+A new bond in the amount required by law shall be secured at the beginning of each new term of office or every four (4) years, whichever is less.
+
+(2) The bonds of all public employees required to give individual bond shall be conditioned in the following form, to wit:
+
+“Whereas, the above bound A B was duly employed (or appointed) to the position of_______________on the_______________day of_______________; therefore, if he shall faithfully perform all the duties of said position during his continuance therein, then the above obligation to be void.”
+
+A new bondin an amount not less than that required by law shall be secured uponemployment and coverage shall continue by the securing of a new bondevery four (4) years concurrent with the normal election cycle ofthe Governor or with the normal election cycle of the local governmentapplicable to the employee.
+
+(3) A failure to observe the form herein prescribed shall not vitiate any official bond; and all official bonds shall be valid and binding in whatever form they may be taken, except so far as they may be conditioned for the performance of acts in violation of the laws or policy of the state. Whether in the proper penalty or without any penalty, whether correct or incorrect in its recitals as to the term of office or otherwise, whether properly payable, whether approved by the proper officer or not approved by any, or if irregular in any other respect, such bond, if delivered as the official bond of the officer or employee and serving as such, shall be obligatory on everyone who subscribed it for the purpose of making the official bond of such officer or employee to the full penalty or, if it has no penalty, to the full penalty of the bond which might have been required.
+
+(4) All blanket bonds given on positions of public employment shall be conditioned upon the faithful performance of all the duties of the positions covered and insured by said blanket bond. A new bond in an amount not less than that required by law for public employees shall be secured at the beginning of each new term of office of the public or appointed official by whom they are employed, if applicable, or at least every four (4) years concurrent with the normal election cycle of the Governor.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 12 (3); 1857, ch. 6, art 186; 1871, § 309; 1880, § 403; 1892, § 3055; 1906, § 3463; Hemingway’s 1917, § 2801; 1930, § 2888; 1942, § 4033; Laws, 1986, ch. 458, § 1; Laws, 2000, ch. 426, § 1, eff from and after July 1, 2000.
+
+<!-- section us-ms/statutes/25/25-1-17 -->
+<a name="25-1-17"></a>
+
+## Miss. Code § 25-1-17. Official bonds payable to state.
+
+<sub>[us-ms/statutes/25/25-1-17](#25-1-17)</sub>
+
+The bonds of all public officers and public employees required to give bond shall be made payable to the state, and shall be put in suit in the name of the state for the use and benefit of any person injured by the breach thereof. Such bonds shall not be void on the first recovery, but may be put in suit from time to time by any party injured by the breach thereof, until the whole penalty shall be recovered.
+
+*History:* Codes, 1857, ch. 6, art 188; 1871, § 311; 1880, § 404; 1892, § 3056; 1906, § 3464; Hemingway’s 1917, § 2802; 1930, § 2889; 1942, § 4034; Laws, 1986, ch. 458, § 2, eff from and after October 1, 1986.
+
+<!-- section us-ms/statutes/25/25-1-19 -->
+<a name="25-1-19"></a>
+
+## Miss. Code § 25-1-19. Approval of bonds of county and beat officers.
+
+<sub>[us-ms/statutes/25/25-1-19](#25-1-19)</sub>
+
+(1) The bond of the chancery clerk and circuit clerk of each county shall be approved by the board of supervisors of the county. The bond of the members of the board of supervisors of the county shall be approved by the chancery clerk of such county. The bonds of all other county officers and employees, or officers and employees for any district, subdivision, board or commission of a county, including public school districts, shall be approved by the board of supervisors of such county. All the bonds shall be filed and recorded in the office of the clerk of the chancery court of the county, except that the original of the chancery clerk’s bond, after it is recorded, shall be deposited and filed in the office of the clerk of the circuit court.
+
+(2) The bond of any municipal officer or employee required to give bond shall be approved by the governing authority of such municipality. All said bonds shall be filed and recorded in the office of the municipal clerk of said municipality.
+
+(3) The bonds of all other officers and employees, unless otherwise provided by law, shall be approved by and filed with the appointing authority of such officer or employee.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 22 (2); 1857, ch. 6, art 187; 1871, § 310; 1880, §§ 405, 406; 1892, § 3057; 1906, § 3465; Hemingway’s 1917, § 2803; 1930, § 2890; 1942, § 4035; Laws, 1986, ch. 458, § 3; Laws, 1988, ch. 471; Laws, 1988, ch. 488, § 1, eff from and after passage (approved April 30, 1988).
+
+<!-- section us-ms/statutes/25/25-1-21 -->
+<a name="25-1-21"></a>
+
+## Miss. Code § 25-1-21. Affidavit of worth.
+
+<sub>[us-ms/statutes/25/25-1-21](#25-1-21)</sub>
+
+Each surety, other than a surety company, on the official bond of any public officer or employee shall make affidavit before some officer competent to administer oaths that he is worth a certain sum, to be specified, in land owned and held by him in his own name and right in fee simple, or for life or a term of not less than twenty (20) years, and situated in the county, over and above all legal exemptions and all his debts and liabilities, including the amount of his liability on any other official bond where the term of office for which the same was given has not expired or where it has expired within a period of five (5) years from the date of such affidavit; and such affidavit shall be endorsed on or annexed to the bond.
+
+Said surety shall set forth in such affidavit a full and clear description of the land, the actual cash value thereof, and the amount of any encumbrance thereon, if any.
+
+*History:* Codes, 1857, ch. 6, art 187; 1871, § 310; 1880, §§ 407, 408; 1892, §§ 3058, 3059; 1906, §§ 3466, 3467; Hemingway’s 1917, §§ 2804, 2805; 1930, §§ 2891, 2892; 1942, §§ 4036, 4037; Laws, 1942, ch. 222; Laws, 1986, ch. 458, § 4, eff from and after October 1, 1986.
+
+<!-- section us-ms/statutes/25/25-1-23 -->
+<a name="25-1-23"></a>
+
+## Miss. Code § 25-1-23. Procedure for determining sufficiency of doubtful bond.
+
+<sub>[us-ms/statutes/25/25-1-23](#25-1-23)</sub>
+
+The officers by whom official bonds of public officials and employees are to be approved shall have the right to inspect the land described in the affidavit made by a surety on any such bond, and shall have the right to orally examine the surety and others touching the description and value of such land. If the approving officers shall fail or refuse to approve any such official bond within fifteen (15) days after it is presented to them by any duly elected or appointed officer or employee and such officer or employee is debarred of his office or position by reason of such failure or refusal, the officer or employee thus debarred may, within ten (10) days after the expiration of the said fifteen-day period, appeal to the chancery court of the county, upon giving bond with sufficient sureties in a penalty of One Hundred Dollars ($100.00), payable to the state and conditioned that he will perform the decree of the chancery court. The appeal bond, if sufficient, shall be approved by the clerk of the chancery court and forthwith delivered to the officers who have failed or refused to approve the official bond.
+
+When the appeal bond has been approved and delivered to the approving officers, they shall immediately file it, together with the official bond and the affidavits by the sureties that are annexed to it, in the office of the clerk of the chancery court; and the cause shall be immediately entered on the issue docket of the chancery court as a suit in equity in the name of the aggrieved officer or employee, as complainant, and in the names of the approving officers, as defendants, which cause shall then be at issue and shall be a preference case. The controversy shall be tried de novo, either in term or in vacation, at a time to be fixed by an order made by the chancellor, and no other or further notice of the trial shall be necessary. The issue shall be the sufficiency vel non of the official bond, and the burden of proof shall be upon the appealing officer or employee.
+
+If the bond be adjudged to be sufficient and the approving officers are still unwilling to approve it, the appealing officer or employee may deliver to the approving officers certified copies of the bond, the affidavits of the sureties annexed to it, and the decree of the chancery court; and he shall thereupon be entitled to have the oath of office administered to him and to occupy the office to which he was theretofore elected or appointed.
+
+If the bond be adjudged to be insufficient, a decree shall be rendered against the appealing officer or employee and the sureties on the appeal bond, requiring them to pay the costs of the proceeding in the chancery court; but such adjudication shall not preclude the appealing officer or employee from furnishing a sufficient bond, and the approval thereof by the approving officers, at any time before another person has been duly elected or appointed to the office or position.
+
+*History:* Codes, 1880, § 409; 1892, § 3060; 1906, § 3468; Hemingway’s 1917, § 2806; 1930, § 2893; 1942, § 4038; Laws, 1942, ch. 222; Laws, 1986, ch. 458, § 5, eff from and after October 1, 1986.
+
+<!-- section us-ms/statutes/25/25-1-25 -->
+<a name="25-1-25"></a>
+
+## Miss. Code § 25-1-25. New bond required in certain cases.
+
+<sub>[us-ms/statutes/25/25-1-25](#25-1-25)</sub>
+
+In case the sureties or any of them, of any public officer or employee shall permanently remove out of the state or become insolvent, or if from any cause an official bond shall be found insufficient, the Governor in the case of a state officer or employee, and the appropriate governing authority in the case of a local officer or employee, shall notify such officer or employee to appear at a day and place to be named within ten (10) days thereafter, to give a new bond with other sufficient sureties in a penalty equal to that of the former bond and with the like condition, or to show cause why the same should not be required. If such officer or employee shall fail or neglect so to do within a time to be designated, his office or position shall thereby become vacant and he shall cease to discharge any of the duties thereof. If a state officer or employee, the Governor shall cause the vacancy to be filled as in other cases; and, if a local office or employee, the vacancy shall be filled as in other cases of vacancy in local offices. From proceedings under this section there shall be no appeal; and if the officer or employee to be notified be without the state or abscond, he may be notified by publication as defendants in chancery are so notified.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 3 (6); 1857, ch. 6, art 192; 1871, § 315; 1880, § 411; 1892, § 3062; 1906, § 3469; Hemingway’s 1917, § 2807; 1930, § 2894; 1942, § 4039; Laws, 1986, ch. 458, § 6, eff from and after October 1, 1986.
+
+<!-- section us-ms/statutes/25/25-1-27 -->
+<a name="25-1-27"></a>
+
+## Miss. Code § 25-1-27. Release of surety on bond of local officer or employee.
+
+<sub>[us-ms/statutes/25/25-1-27](#25-1-27)</sub>
+
+In case a surety on any bond of any local officer or employee shall conceive himself to be in danger of suffering by being such surety and shall desire to be relieved therefrom, he may petition the board of supervisors or the municipal governing authority, as the case may be, for relief in the premises. The appropriate local governing authority shall thereupon order that the officer or employee give a new bond with sufficient sureties in a penalty not less than the first bond and conditioned according to law, and notice of such order shall forthwith be given to such officer or employee. Said new bond shall be furnished within such reasonable time as the governing authority may direct, not exceeding thirty (30) days from the date of said order; and on the giving of such bond and the approval thereof by the governing authority, the petitioner shall be discharged from further liability on the bond as to the performances of all official duties after the giving of such new bond. If such officer or employee shall fail or refuse to comply with the order to give a new bond, his office or position shall thereby become vacant and the vacancy shall be filled as in other cases of vacancies in local offices or positions.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 9 (1); 1857, ch. 6, art 193; 1871, § 316; 1880, § 412; 1892, § 3063; 1906, § 3470; Hemingway’s 1917, § 2808; 1930, § 2895; 1942, § 4040; Laws, 1922, ch. 237; Laws, 1986, ch. 458, § 7, eff from and after October 1, 1986.
+
+<!-- section us-ms/statutes/25/25-1-29 -->
+<a name="25-1-29"></a>
+
+## Miss. Code § 25-1-29. Release of surety on bond of state officer.
+
+<sub>[us-ms/statutes/25/25-1-29](#25-1-29)</sub>
+
+In case a surety on any bond of any state officer shall desire to be relieved therefrom, he may petition to the Governor to that purpose and give notice thereof to the officer from whose bond he wishes to be relieved; and the Governor shall also communicate and give notice to such officer. If said officer shall not within such reasonable time as the Governor shall direct, not exceeding thirty (30) days, present a new bond in a penalty not less than the first and conditioned according to law, such office shall be declared vacant by the Governor. On the giving of such new bond and the approval as required by law, the petitioner shall be discharged from further liability on the bond as to the performance of all official duties after the giving of such new bond. In the event such surety shall be relieved, he shall refund to the state the unearned premium on such bond.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 9 (1); 1857, ch. 6, art 193; 1871, § 316; 1880, § 412; 1892, § 3063; 1906, §§ 2385, 3471; Hemingway’s 1917, §§ 2809, 4777; 1930, §§ 2896, 4831; 1942, §§ 3989, 4041; Laws, 1896, ch. 51.
+
+<!-- section us-ms/statutes/25/25-1-31 -->
+<a name="25-1-31"></a>
+
+## Miss. Code § 25-1-31. Personal bonds.
+
+<sub>[us-ms/statutes/25/25-1-31](#25-1-31)</sub>
+
+All bonds required by law to be made by all public officers and employees shall be made in a surety company, authorized to do business in this state.
+
+Any such officer or employee may make affidavit, such affidavit to include two (2) letters of refusal of such bond by bonding companies licensed to do business in the State of Mississippi, that he has made diligent effort to obtain the surety bond required by this section and was unable to do so. In such event, such officer or employee may make his official bond with two (2) or more personal sureties, qualified as provided by law.
+
+*History:* Codes, 1930, § 2897; 1942, § 4042; Laws, 1924, ch. 233; Laws, 1962, ch. 495; Laws, 1981, ch. 471, § 45; Laws, 1982, ch. 423, § 9; Laws, 1986, ch. 458, § 8, eff from and after October 1, 1986.
+
+<!-- section us-ms/statutes/25/25-1-33 -->
+<a name="25-1-33"></a>
+
+## Miss. Code § 25-1-33. Premiums on official bonds.
+
+<sub>[us-ms/statutes/25/25-1-33](#25-1-33)</sub>
+
+(1) The premiums on all bonds given by public officers and employees shall be paid out of any funds available for such expenditure.
+
+(2) Any authority, board, commission or other public entity created by state law is hereby authorized and empowered to expend such portion of its funds as may be found necessary to pay all premiums on surety bonds drawn in favor of the State of Mississippi, which such public entity may require its employees to furnish for the faithful performance of their duties.
+
+(3) This section is to apply only to the payment of such surety bond premiums as are not now otherwise provided for by law.
+
+*History:* Codes, 1942, § 4043; Laws, 1940, ch. 148; Laws, 1986, ch. 458, § 9, eff from and after October 1, 1986.
+
+<!-- section us-ms/statutes/25/25-1-35 -->
+<a name="25-1-35"></a>
+
+## Miss. Code § 25-1-35. Commission not necessary.
+
+<sub>[us-ms/statutes/25/25-1-35](#25-1-35)</sub>
+
+All county officers and officers chosen for any portion or district of a county and all municipal officers and officers chosen for any portion or ward of a municipality, shall be authorized to exercise the duties and functions of the office to which they are elected, after they have received certificates of their election, as provided by law, whether they have received their commissions or not; but such officers shall first give bond, if any, required by law or ordinance, and take the oath of office prescribed by the constitution.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 12 (3); 1857, ch. 6, art 189; 1871, § 312; 1880, § 414; 1892, § 3064; 1906, § 3472; Hemingway’s 1917, § 2810; 1930, § 2898; 1942, § 4044; Laws, 1972, ch. 342, § 1, eff from and after passage (approved April 19, 1972).
+
+<!-- section us-ms/statutes/25/25-1-37 -->
+<a name="25-1-37"></a>
+
+## Miss. Code § 25-1-37. Acts of de facto officer valid.
+
+<sub>[us-ms/statutes/25/25-1-37](#25-1-37)</sub>
+
+The official acts of any person in possession of a public office and exercising the functions thereof shall be valid and binding as official acts in regard to all persons interested or affected thereby, whether such person be lawfully entitled to hold the office or not and whether such person be lawfully qualified or not; but such person shall be liable to all the penalties imposed by law for usurping or unlawfully holding office, or for exercising the functions thereof without lawful right or without being qualified according to law.
+
+*History:* Codes, 1857, ch. 6, art 194; 1871, § 317; 1880, § 415; 1892, § 3065; 1906, § 3473; Hemingway’s 1917, § 2811; 1930, § 2899; 1942, § 4045.
+
+<!-- section us-ms/statutes/25/25-1-39 -->
+<a name="25-1-39"></a>
+
+## Miss. Code § 25-1-39. Deputy to discharge duty after death of officer.
+
+<sub>[us-ms/statutes/25/25-1-39](#25-1-39)</sub>
+
+If any state or county officer shall die having a deputy, the deputy may continue to discharge the duties of the office in the name of the deceased officer as if he had not died, until the vacancy in the office shall be filled according to law. The official bond of the deceased officer and his estate shall be a security for the faithful performance of the duties of the office by the deputy, who shall be subject to all the provisions of law applicable to his principal in his lifetime; and the personal representative of the decedent shall have like remedy against the deputy as the decedent would have if living. Where there are two judicial districts in a county and there be a deputy in each, the deputy of the first district shall discharge the duties of the office under the provisions of this section.
+
+*History:* Codes, 1857, ch. 4, art 26; 1871, § 394; 1880, § 423; 1892, § 3079; 1906, § 3487; Hemingway’s 1917, § 2825; 1930, § 2900; 1942, § 4046.
+
+<!-- section us-ms/statutes/25/25-1-41 -->
+<a name="25-1-41"></a>
+
+## Miss. Code § 25-1-41. Informal bonds valid.
+
+<sub>[us-ms/statutes/25/25-1-41](#25-1-41)</sub>
+
+All bonds or recognizances taken by any officer in the discharge of his duty shall be valid and binding on the obligors therein, whether taken in the form prescribed or not, so that the substantial matters required be contained therein; and such bonds shall only be void so far as they may be conditioned for the performance of acts in violation of the law or policy of the state. It shall be lawful to show by parol that any bond or recognizance was taken by an officer in the discharge of his duty, although such fact ought to appear upon the bond or recognizance, or in writing or of record, and do not so appear; and if an officer take a recognizance in a case where he should have taken a bond, it shall bind the parties in the same manner as if it had been authorized.
+
+*History:* Codes, 1857, ch. 6, art 201; 1871, § 324; 1880, § 422; 1892, § 3076; 1906, § 3484; Hemingway’s 1917, § 2822; 1930, § 2901; 1942, § 4047.
+
+<!-- section us-ms/statutes/25/25-1-43 -->
+<a name="25-1-43"></a>
+
+## Miss. Code § 25-1-43. Officer not to make contract without authority.
+
+<sub>[us-ms/statutes/25/25-1-43](#25-1-43)</sub>
+
+An officer shall not enter into any contract on behalf of the state, or of any county, city, town, or village thereof, without being specially authorized thereto by law or by an order of the board of supervisors or municipal authorities.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 23; 1857, ch. 6, art 195; 1871, § 318; 1880, § 416; 1892, § 3066; 1906, § 3474; Hemingway’s 1917, § 2812; 1930, § 2902; 1942, § 4048.
+
+<!-- section us-ms/statutes/25/25-1-45 -->
+<a name="25-1-45"></a>
+
+## Miss. Code § 25-1-45. Civil liability for failure to perform duty.
+
+<sub>[us-ms/statutes/25/25-1-45](#25-1-45)</sub>
+
+If any county, county district, or municipal officer who has executed bond for the faithful performance of duty shall knowingly or wilfully fail, neglect, or refuse to perform any duty required of him by law or shall violate his official obligations in any respect, the president or, in the absence or disability or default of the president, the vice-president of the board of supervisors in case of a county or county district officer, and the mayor in case of a municipal officer, or any person interested in either case shall cause suit to be brought on the bond of such officer for the recovery of the damages that may have been sustained thereby.
+
+*History:* Codes, 1857, ch. 64, art 62; 1871, § 2890; 1880, § 2757; 1892, § 3067; 1906, § 3475; Hemingway’s 1917, § 2813; 1930, § 2903; 1942, § 4049; Laws, 1886, p 156; Laws, 1959, Ex Sess ch. 22, § 8.
+
+<!-- section us-ms/statutes/25/25-1-47 -->
+<a name="25-1-47"></a>
+
+## Miss. Code § 25-1-47. Defense of public employees and satisfaction of judgment.
+
+<sub>[us-ms/statutes/25/25-1-47](#25-1-47)</sub>
+
+(1) Any municipality of the State of Mississippi is hereby authorized and empowered, within the discretion of its governing authorities, to investigate and provide legal counsel for the defense of any claim, demand, or action, whether civil or criminal, made or brought against any state, county, school district, or municipal officer, agent, servant, employee, or appointee as a result of his actions while acting in the capacity of such officer, agent, servant, employee, or appointee; and such municipality is hereby authorized to pay for all costs and expenses incident to such investigation and defense.
+
+(2) Any municipality of this state is hereby authorized and empowered, within the discretion of its governing authorities, to pay and satisfy any negotiated settlement of a claim or any judgment, fine, or penalty which may be made, assessed, or levied by any court against any municipal agent, officer, servant, employee, or appointee as a result of any actions of such municipal agent, officer, servant, employee, or appointee while acting as such.
+
+*History:* Codes, 1942, § 4049.5; Laws, 1962, 1st Ex Sess ch. 5, §§ 1-3; Laws, 1971, ch. 447, § 1, eff from and after passage (approved March 25, 1971).
+
+<!-- section us-ms/statutes/25/25-1-49 -->
+<a name="25-1-49"></a>
+
+## Miss. Code § 25-1-49. Seller may recover claim unlawfully brought by an officer.
+
+<sub>[us-ms/statutes/25/25-1-49](#25-1-49)</sub>
+
+If any county officer or his deputy shall unlawfully purchase or become interested in any certificate or claim of any kind payable out of the county treasury or in any witness certificate issued in a civil case, the person selling any such claim or certificate may recover the face value thereof of such officer on his official bond; and he shall not be required to account for what he received when he sold.
+
+*History:* Codes, 1880, §§ 1825, 2759; 1892, § 3068; 1906, § 3476; Hemingway’s 1917, § 2814; 1930, § 2904; 1942, § 4050.
+
+<!-- section us-ms/statutes/25/25-1-51 -->
+<a name="25-1-51"></a>
+
+## Miss. Code § 25-1-51. Confiscated property: prohibited acquisition; disposition by sheriff; subsequent recovery.
+
+<sub>[us-ms/statutes/25/25-1-51](#25-1-51)</sub>
+
+(1) No law enforcement officer, conservation officer, or other person charged with the duty and responsibility of enforcing the statutory laws of this state or any municipality herein, whether employed full time or part time in such capacity, or any member of his or her household can knowingly own, acquire, bid upon, or otherwise participate as a purchaser or prospective purchaser, either directly or indirectly, at a sale concerning any real, personal, or mixed property which has been confiscated and is being sold, or has been sold, or is subject to being sold pursuant to the laws and statutes of this state. All officers seizing any property shall turn the same over to the sheriff of the county in which said property was seized. All real, personal, or mixed properties confiscated under authority of law and subject to sale as contraband properties shall be sold by the sheriff of the county in which said property was confiscated or is stored, after the sheriff shall first have given public notice by publication for not less than one (1) week in a newspaper published in said county or, if no newspaper is published in said county, said notice shall be published not less than one (1) time in a newspaper having general circulation in said county. The published notice shall contain a description of the property and other pertinent data which the sheriff may deem necessary and proper in compliance with this section. The cost of public notice shall be charged against and added to the cost of the property advertised and sold by virtue of said notice. The net proceeds of all such property sold shall be deposited in the county general fund within the manner provided by law. The sheriff shall keep a public record of all property seized, the disposition thereof, and the proceeds from the sale thereof.
+
+(2) The failure of the sheriff to sell any property seized by him or turned over to him within ninety (90) days and any violation of the above paragraph by such prohibited person, or any other person acting for or in behalf of such prohibited person, shall be deemed to be a misdemeanor and shall be punishable by a fine of not less than One Hundred Dollars ($100.00) nor more than Five Hundred Dollars ($500.00), which fine shall be subject to collection from such prohibited person’s bondsmen if such prohibited person be under bond and fails to pay said assessed fine when it shall have become final and collectible.
+
+In addition thereto, upon a showing in an action begun not later than one (1) year from the date of the legal sale of the confiscated property that such prohibited person has knowingly acquired title to such confiscated property in violation of paragraph (1) hereof, the owner of such property at the time it was confiscated, or his or her heirs, legatees, administrator, or executor shall be immediately entitled to the return of such property; and the sum paid therefor by such prohibited person, or in his or her behalf, shall be forfeited. The sum so forfeited shall be applied in the same manner as it would be applied had the confiscated property been sold to or acquired by other than such prohibited person.
+
+*History:* Codes, 1942, § 4050.5; Laws, 1962, ch. 614, §§ 1, 2; Laws, 2000, ch. 516, § 2, eff from and after passage (approved Apr. 30, 2000.).
+
+<!-- section us-ms/statutes/25/25-1-53 -->
+<a name="25-1-53"></a>
+
+## Miss. Code § 25-1-53. Nepotism prohibited.
+
+<sub>[us-ms/statutes/25/25-1-53](#25-1-53)</sub>
+
+It shall be unlawful for any person elected, appointed or selected in any manner whatsoever to any state, county, district or municipal office, or for any board of trustees of any state institution, to appoint or employ, as an officer, clerk, stenographer, deputy or assistant who is to be paid out of the public funds, any person related by blood or marriage within the third degree, computed by the rule of the civil law, to the person or any member of the board of trustees having the authority to make such appointment or contract such employment as employer. This section shall not apply to any employee who shall have been in said department or institution prior to the time his or her kinsman, within the third degree, became the head of said department or institution or member of said board of trustees; and this section shall not apply to any person seeking appointment as an election worker who has served as an election worker in the election immediately preceding the commencement of a term of office as an election commissioner by his kinsman within the third degree. The provision herein contained shall not apply in the instance of the employment of physicians, nurses or medical technicians by governing boards of charity hospitals or other public hospitals.
+
+*History:* Codes, 1930, § 2905; 1942, § 4051; Laws, 1926, ch. 170; Laws, 1975, ch. 333; Laws, 1994, ch. 627, § 1, eff from and after passage (approved April 8, 1994).
+
+<!-- section us-ms/statutes/25/25-1-55 -->
+<a name="25-1-55"></a>
+
+## Miss. Code § 25-1-55. Penalty for nepotism.
+
+<sub>[us-ms/statutes/25/25-1-55](#25-1-55)</sub>
+
+Any person violating the provisions of Section 25-1-53 shall forfeit to the State of Mississippi, and shall be liable on his official bond for, an amount equal to the sum of all moneys paid to any person appointed or employed in violation of the provisions aforesaid.
+
+*History:* Codes, 1930, § 2906; 1942, § 4052; Laws, 1926, ch. 170.
+
+<!-- section us-ms/statutes/25/25-1-57 -->
+<a name="25-1-57"></a>
+
+## Miss. Code § 25-1-57. Undated or postdated resignations.
+
+<sub>[us-ms/statutes/25/25-1-57](#25-1-57)</sub>
+
+Whenever any appointment or employment of an officer or employee of the State of Mississippi or any agency, department, or institution thereof, shall by law require confirmation by the Mississippi State Senate, no officer or employee of the state, or any other person, shall take, require, accept, or otherwise obtain as a condition of appointment or employment an undated or postdated resignation from a person to be appointed as an officer or employee of the state or any agency, department, or institution thereof. Any such resignation accepted, taken, or obtained contrary to the provisions hereof shall be null and void and of no effect, unless the Mississippi State Senate shall have been advised of the existence and content of any undated or postdated resignation and consented thereto at the time of its confirmation of the appointment or employment.
+
+*History:* Codes, 1942, § 4052.5; Laws, 1960, ch. 385.
+
+<!-- section us-ms/statutes/25/25-1-59 -->
+<a name="25-1-59"></a>
+
+## Miss. Code § 25-1-59. Vacancy by removal or default.
+
+<sub>[us-ms/statutes/25/25-1-59](#25-1-59)</sub>
+
+If any state, district, county, county district, or municipal officer during the term of his office shall remove out of the state, district, county, or municipality for which he was elected or appointed, such office shall thereby become vacant and the vacancy be supplied as by law directed. If any person who has been or shall be a collector or holder of public money is elected to either branch of the Legislature or to any office of profit or trust, and shall not have accounted for and paid into the treasury all sums for which he may be accountable on or before the day of the meeting of the Legislature to which he shall be chosen or the time for the commencement of his term of office, the seat of such person in the Legislature or the office to which he was elected shall be forthwith vacated thereby.
+
+*History:* Codes, 1857, ch. 4, art. 25; 1871, § 393; 1880, § 153; 1892, § 3070; 1906, § 3478; Hemingway’s 1917, § 2816; 1930, § 2908; 1942, § 4054.
+
+<!-- section us-ms/statutes/25/25-1-61 -->
+<a name="25-1-61"></a>
+
+## Miss. Code § 25-1-61. Legal residence of state officers.
+
+<sub>[us-ms/statutes/25/25-1-61](#25-1-61)</sub>
+
+All public officers of this state who are required to, or who for official reasons, remove from the county of their actual household and residence to another county of this state for the purpose of performing the duties of their office shall be deemed in law in all respects to be householders and residents of the county from which they so remove, unless such officer elects to become an actual householder and resident of the county to which he removed for official causes.
+
+*History:* Codes, 1930, § 2909; 1942, § 4055; Laws, 1926, ch. 175.
+
+<!-- section us-ms/statutes/25/25-1-63 -->
+<a name="25-1-63"></a>
+
+## Miss. Code § 25-1-63. Defaulting officers published.
+
+<sub>[us-ms/statutes/25/25-1-63](#25-1-63)</sub>
+
+If any state, state district, county, county district, or other public officer who is required by law to make any report to or settlement with another officer, or in any manner to account with such officer, shall fail to make the report or settlement or to account within ten (10) days after the date on which such report, settlement, or accounting should be made or had or within such reasonable extended time, not exceeding thirty (30) days, as such other officer in a proper case may allow, the fact of such default shall be published by the officer to or with whom the report, settlement, or accounting should be made or had in a newspaper published in the county of the defaulter’s residence, if there be one so published willing to make the publication, and, if not, then in one published at the capital. If any officer to or with whom any such defaulter should report, settle, or account shall fail to make such publication within fifty (50) days after the date of the original default, any citizen who is not a surety of the defaulter may bring an action against the officer so failing to publish the defaulter, personally or on his bond, and shall recover all damages to such citizen and a penalty of Five Hundred Dollars ($500.00); and, to recover the penalty, it shall not be necessary to show any damages, provided that only one (1) penalty shall be recovered. Two Hundred and Fifty Dollars ($250.00) of the penalty, in the case of a state or state district officer, shall be paid into the state treasury, and in case of a county or county district officer, into the county treasury, and the other half to the person suing. It shall be the duty of the district attorney to bring all such suits.
+
+*History:* Codes, 1892, § 3071; 1906, § 3479; Hemingway’s 1917, § 2817; 1930, § 2910; 1942, § 4056; Laws, 1916, ch. 226.
+
+<!-- section us-ms/statutes/25/25-1-65 -->
+<a name="25-1-65"></a>
+
+## Miss. Code § 25-1-65. Expense of publication.
+
+<sub>[us-ms/statutes/25/25-1-65](#25-1-65)</sub>
+
+The expense of publishing such defaulters shall be paid out of the county treasury on the allowance of the board of supervisors in the case of a county or county district officer, and in the case of a state or state district officer, out of the state treasury, as other contingent expenses are paid.
+
+*History:* Codes, 1892, § 3072; 1906, § 3480; Hemingway’s 1917, § 2818; 1930, § 2911; 1942, § 4057.
+
+<!-- section us-ms/statutes/25/25-1-67 -->
+<a name="25-1-67"></a>
+
+## Miss. Code § 25-1-67. Public moneys to be promptly paid by legal representatives.
+
+<sub>[us-ms/statutes/25/25-1-67](#25-1-67)</sub>
+
+It is the duty of the legal representative of every tax collector or other officer who shall die having public money in his hands to promptly pay the same over to the proper authorities. Nothing herein contained shall in any manner vary or affect the liability of such officer or his bondsmen.
+
+*History:* Codes, 1892, § 3078; 1906, § 3486; Hemingway’s 1917, § 2824; 1930, § 2912; 1942, § 4058.
+
+<!-- section us-ms/statutes/25/25-1-69 -->
+<a name="25-1-69"></a>
+
+## Miss. Code § 25-1-69. Officer not to carry or deposit public funds outside state.
+
+<sub>[us-ms/statutes/25/25-1-69](#25-1-69)</sub>
+
+It shall be unlawful for any officer of this state, or for any officer of any county or any levee board in this state, to deposit, carry, send, or to permit to be deposited, carried, or sent to any point beyond the confines of this state any part of any fund, money, bonds, or securities of any kind whatever belonging to the State of Mississippi, or to any county or subdivision of any county within this state, which may have come into his possession or custody by virtue of his office, unless paid out by due and legal authority. Any state or county officer violating the provisions of this section shall, upon conviction, be fined not less than Two Hundred Dollars ($200.00) and not more than One Thousand Dollars ($1,000.00), or be imprisoned in the state penitentiary for a term not exceeding five (5) years, or both, at the discretion of the court.
+
+*History:* Codes, 1906, § 3488; Hemingway’s 1917, § 2826; 1930, § 2913; 1942, § 4059; Laws, 1904, ch. 107.
+
+<!-- section us-ms/statutes/25/25-1-71 -->
+<a name="25-1-71"></a>
+
+## Miss. Code § 25-1-71. Public moneys are trust funds.
+
+<sub>[us-ms/statutes/25/25-1-71](#25-1-71)</sub>
+
+All money deposited in a bank or with any depository by or for a tax collector or other officer having the custody of public funds, state, county, municipal, levee board, road districts, drainage districts, or school districts, whether the same be deposited in the name of the officer as an individual or as an officer or in the name of any other person, is prima facie public money and a trust fund, and is not liable to be taken by the general creditors of the officer or by the creditors of the depository. Whenever any corporation doing a banking business of whose property and banking business the banking examiner has taken possession as provided by law, it shall be the duty of such banking examiner, or his agent in charge, out of the first money coming into his hands to immediately pay to the tax collector or other officer having the custody of such funds the full amount thereof, as far as possible. On failure so to do, the chancery court of the county where said corporation was doing business, or the chancellor thereof in vacation, shall on ten (10) days’ notice require the payment of all, or such part thereof as is on hand, until the full amount due is paid. Nothing herein contained shall in any manner vary or affect the liability of such officer or his bondsmen.
+
+*History:* Codes, 1892, § 3077; 1906, § 3485; Hemingway’s 1917, § 2823; 1930, § 2914; 1942, § 4060; Laws, 1922, ch. 177.
+
+<!-- section us-ms/statutes/25/25-1-72 -->
+<a name="25-1-72"></a>
+
+## Miss. Code § 25-1-72. Duty to deposit funds into county depository.
+
+<sub>[us-ms/statutes/25/25-1-72](#25-1-72)</sub>
+
+All county officers who receive funds payable into the county treasury shall deposit such funds into the county depository on the day when they are collected or on the next business day thereafter.
+
+*History:* Laws, 1985, ch. 514, § 13; Laws, 1986, ch. 305, § 2, eff from and after passage (approved February 27, 1986).
+
+<!-- section us-ms/statutes/25/25-1-73 -->
+<a name="25-1-73"></a>
+
+## Miss. Code § 25-1-73. Officers liable for costs of collection of public funds improperly withheld.
+
+<sub>[us-ms/statutes/25/25-1-73](#25-1-73)</sub>
+
+Any officer, state, county, municipal, or district, or any other custodian of public funds or property who shall improperly withhold same from the state or county treasury or other authority whose duty it is to receive same, or who shall fail to turn property over to the proper custodian, or who shall in anywise be in default as to any money or property held by him as a public official in this state or in any other capacity as custodian of such funds or property which may come into his hands by virtue of his official position, whether in the proper performance of his official duties or otherwise, shall be liable on his bond for all costs of collection or recovery of money or property, including in such costs the commissions, if any, of the state tax commission or the attorney general, and all other costs connected therewith, including interest on funds improperly withheld for such time as such funds have been withheld, and reasonable rental and damages where property belonging to the public is so withheld. Any such public official who shall unlawfully pay any public funds to himself, or who shall knowingly and designedly pay such funds to any other person not entitled thereto without allowance regularly made by the proper authority, shall be liable on his official bond for all costs of recovery of such funds, including the commissions, if any, which may be due to the officer making the collection.
+
+It is the purpose of this section to preserve in its entirety the public funds and property in this state; and it shall be so construed that the commissions, if any, and fees of the attorney general and the state tax commission, and all other costs of collection must be borne by such derelict official or custodian.
+
+*History:* Codes, 1930, § 2915; 1942, § 4061; Laws, 1924, ch. 328; Laws, 1928, Ex ch. 90; Laws, 1962, ch. 588, § 18, eff from and after Jan. 1, 1964.
+
+<!-- section us-ms/statutes/25/25-1-75 -->
+<a name="25-1-75"></a>
+
+## Miss. Code § 25-1-75. Duplicate receipt books upon transfer of funds.
+
+<sub>[us-ms/statutes/25/25-1-75](#25-1-75)</sub>
+
+All state boards, commissions, agencies, bureaus, and other departments of the State of Mississippi, and the governing authorities of all counties, municipalities, and other political subdivisions shall maintain duplicate receipt books, showing the date and the amount of money received by said department or political subdivision from any other state department or political subdivision. Upon the distribution of any funds to any state department, agency, or political subdivision of the state, the distributing department or agency shall demand a receipt for said funds. The recipient of said funds shall execute said receipt and give to the disbursing agency or political subdivision the original thereof, and shall retain in a receipt book kept for that purpose a duplicate of said receipt, showing the amount received by said agency or political subdivision.
+
+The receipt books provided in this section shall be of permanent type, shall be approved by the state auditor, and shall be a public record available for inspection during office hours by any citizen.
+
+Any official, authorized to disburse or receive funds as contemplated hereby, who does not demand a receipt or keep a duplicate receipt as so contemplated shall be guilty of a misdemeanor.
+
+*History:* Codes, 1942, § 4061-21; Laws, 1954, ch 386, §§ 1-3 [¶¶ 1-3]
+
+<!-- section us-ms/statutes/25/25-1-77 -->
+<a name="25-1-77"></a>
+
+## Miss. Code § 25-1-77. Bureau of Fleet Management created; purpose; duties; purchase, rent, lease or acquisition of motor vehicle for state use; certain documentation required; bureau may seize and dispose of certain state agency vehicles; reports; retention of vehicles seized under forfeiture laws; exemption of state institution of higher learning.
+
+<sub>[us-ms/statutes/25/25-1-77](#25-1-77)</sub>
+
+(1) There is created the Bureau of Fleet Management within the Office of Purchasing, Travel and Fleet Management, Department of Finance and Administration, for the purposes of coordinating and promoting efficiency and economy in the purchase, lease, rental, acquisition, use, maintenance and disposal of vehicles by state agencies. The Executive Director of the Department of Finance and Administration may employ a Fleet Management Officer to manage the bureau and carry out its purposes. The bureau may employ other suitable and competent personnel as necessary. The bureau shall encourage the use of fuel efficient or hybrid vehicles appropriate for the state agency’s intended purpose and, when feasible, the use of alternative fuels or energy sources, including, but not limited to, ethanol, biodiesel, natural gas or electric power. The bureau shall prepare a fiscal analysis of the cost-effectiveness of using alternative fuel or energy source vehicles by state agencies, and submit a report of that fiscal analysis to the Legislature by December 15, 2009. Not later than July 1, 2014, at least seventy-five percent (75%) of all vehicles to which the bureau holds title in the name of the state must have a fuel economy estimate by the United States Environmental Protection Agency of forty (40) miles per gallon or higher for highway driving.
+
+(2) The Bureau of Fleet Management shall perform the following duties:
+
+(a) To hold title in the name of the State of Mississippi to all vehicles currently in possession of state agencies as defined in Section 25-9-107(d) and to assign vehicles to such agencies for use; however, the bureau shall exempt any agency or agency vehicles from the provisions of this paragraph (a) if it determines that state or federal law requires that title be vested only in the agency;
+
+(b) To establish rules and regulations for state agency use of vehicles;
+
+(c) To gather information and specify proper fleet management practices for state agencies;
+
+(d) To acquire fleet management software and require agencies to provide necessary information for the bureau to properly monitor the size, use, maintenance and disposal of the state’s fleet of vehicles; the bureau shall communicate regularly with the fleet managers of each state agency to determine strengths and weaknesses of the various fleet operations; the bureau shall disseminate information to the agencies so that each can take advantage of any beneficial practices being incorporated at other entities; the bureau shall promulgate rules and regulations concerning the mileage reimbursement practices of each state agency;
+
+(e) To carry out responsibilities relative to budget recommendations as provided in Section 27-103-129;
+
+(f) To reassign vehicles in the possession of any state agency if the bureau believes that another state agency can make more efficient use of a vehicle; however, except as otherwise provided in Section 51–11–101, the state agency receiving the reassigned vehicle shall pay to the previous agency’s special fund, or if no special fund exists to the State General Fund, the National Automobile Dealers Association (NADA) wholesale value for the vehicle or the estimated amount for which the vehicle would have sold at auction, as shall be determined by the bureau, whichever is less;
+
+(g) To investigate at any time the vehicle usage practices of any state agency; and
+
+(h) To require each agency to submit to the bureau a vehicle acquisition/use/disposal plan on an annual basis. From the plans received, the bureau shall evaluate the proposed plans and shall submit a recommendation to the Legislature prior to January 1 of each year.
+
+(3) No state department, institution or agency shall purchase, rent, lease or acquire any motor vehicle, regardless of the source of funds from which the motor vehicle is to be purchased, except under authority granted by the Department of Finance and Administration. The Bureau of Fleet Management, Department of Finance and Administration, shall promulgate rules and regulations governing the purchase, rental, lease or acquisition of any motor vehicle by a state department, institution or agency with regard to the appropriateness of the vehicle to its intended use. The Bureau of Fleet Management, Department of Finance and Administration, shall only grant authority to purchase, rent, lease or acquire a motor vehicle which is the lowest cost vehicle to carry out its intended use. Before the disposal or sale of any vehicle, the Bureau of Fleet Management shall make a determination that the lifetime use and mileage of the vehicle has been maximized and that it would not be feasible for another state agency to use the vehicle.
+
+(4) The department, institution or agency shall maintain proper documentation which provides the intended use of the vehicle and the basis for choosing the vehicle. Such documentation shall show that the department, institution or agency made diligent efforts to purchase, rent, lease or acquire a vehicle that is the lowest cost vehicle for its intended use. Such documentation shall be updated as needed when the intended use of the vehicle or any other facts concerning the vehicle are changed. All such documentation shall be approved by the State Fleet Officer prior to purchase, rental, lease or acquisition or change in use of any vehicle and shall be maintained and made available for review by the State Auditor, any other reviewing agency and the Legislature. The Bureau of Fleet Management shall immediately notify the department head of any agency that has a vehicle found to be in violation of the bureau’s rules and regulations. At the same time, the bureau shall notify the Speaker of the House of Representatives and the Lieutenant Governor of its findings regarding any such vehicle. If the violation is not rectified within five (5) days of the notice, then the bureau may seize the vehicle and dispose of it as the bureau deems to be in the best interest of the State of Mississippi.
+
+(5) On or before September 1 of each year, the Bureau of Fleet Management shall prepare and deliver to the Senate and House Appropriations Committees and the Joint Legislative Budget Committee a report containing any irregularities that it finds concerning purchases of state-owned vehicles.
+
+(6) The Department of Public Safety and the Department of Wildlife, Fisheries and Parks may retain any vehicle seized pursuant to the forfeiture laws of this state, and the total number of vehicles assigned to each such agency shall not be reduced by the number of seized vehicles which the agency retains.
+
+(7) The Bureau of Fleet Management, upon request, shall grant an exemption from the provisions of this section for only any vehicle assigned to a sworn officer of the Department of Public Safety and used in undercover operations when the bureau determines that compliance could jeopardize the life, health or safety of the sworn officer.
+
+(8) The provisions of this section shall not apply to any state institution of higher learning.
+
+(9) When making requests for authority to purchase, rent, lease or acquire vehicles as provided in subsection (3) of this section, agencies shall submit the lowest cost vehicle possible to carry out its intended use. Any such request shall be in writing from the agency head, certifying the vehicle requested is the lowest cost option available and acknowledging that any request contrary to this provision shall subject the agency head to penalties as provided in Sections 25-1-91, 31-7-55 and 31-7-57, where applicable. The Bureau of Fleet Management shall only approve the lowest cost vehicle, which in its estimation, will carry out the intended use. No agency may purchase any vehicle that the Bureau of Fleet Management has disapproved as being a higher cost option.
+
+(10) No requests authorized under subsections (3) and (9) of this section shall be approved by the Bureau of Fleet Management if the requesting agency has not properly maintained in the fleet/asset reporting system all information required by the Bureau of Fleet Management. Agencies shall correct any inadequacies or discrepancies in the system noted by the Bureau of Fleet Management before the bureau may approve any requests.
+
+*History:* Codes, 1942, § 4061-02; Laws, 1950, ch. 448, § 2; Laws, 1952, ch. 347; Laws, 1962, ch. 497, § 12; Laws, 1984, ch. 488, § 166; Laws, 2001, ch. 561, § 1; Laws, 2003, ch. 317, § 1; Laws, 2006, ch. 537, § 1; Laws, 2009, ch. 458, § 1; Laws, 2009, ch. 546, § 5; Laws, 2017, ch. 409, § 3, eff from and after July 1, 2017; Laws, 2018, ch. 356, § 6, eff from and after passage (March 15, 2018).
+
+<!-- section us-ms/statutes/25/25-1-78 -->
+<a name="25-1-78"></a>
+
+## Miss. Code § 25-1-78. Moratorium on acquisition of motor vehicles by state agencies; reduction in total number of motor vehicles by certain agencies; exemptions.
+
+<sub>[us-ms/statutes/25/25-1-78](#25-1-78)</sub>
+
+(1) For purposes of this section, the term “state agency” means any agency that is subject to oversight by the Bureau of Fleet Management of the Department of Finance and Administration under Section 25-1-77.
+
+(2) Except as otherwise provided in this section, beginning on July 1, 2017, through June 30, 2018, the Bureau of Fleet Management, Department of Finance and Administration, shall not approve the purchase, lease or acquisition of any motor vehicle by a state agency, regardless of the source of funds used. However, any agency that has a fleet of not more than fifty (50) vehicles may replace a vehicle that has been wrecked and deemed a total loss or any vehicle whose repair cost exceeds the cash value of the vehicle as determined by the Bureau of Fleet Management. Documentation of such loss or repair costs must be submitted to the Bureau of Fleet Management prior to replacement of the vehicle.
+
+(3) Beginning July 1, 2012, any state agency with a fleet of more than fifty (50) motor vehicles shall reduce the total number of its motor vehicles by two percent (2%) each fiscal year until June 30, 2016. The Bureau of Fleet Management and the State Auditor shall work together to enforce the provisions of this subsection.
+
+(4) The provisions of subsections (2) and (3) of this section, with regard to the purchase, lease or acquisition of vehicles and to the mandatory reduction of the agency’s fleet of vehicles, shall not apply to:
+
+(a) A state agency’s law enforcement or emergency vehicles, upon demonstrating to the Bureau of Fleet Management a justifiable need to be excluded from the provisions of subsections (2) and (3) of this section.
+
+(b) A state agency’s vehicles that are acquired by the use of grant monies that are specified to be used for that purpose and for which no state matching funds from the State General Fund are required, expended or used.
+
+(c) Vehicles of the Department of Child Protection Services.
+
+*History:* Laws, 2012, ch. 559, § 1; Laws, 2014, ch. 534, § 1; Laws, 2017, ch. 409, § 1, eff from and after July 1, 2017.
+
+<!-- section us-ms/statutes/25/25-1-79 -->
+<a name="25-1-79"></a>
+
+## Miss. Code § 25-1-79. Use of state-owned automobiles.
+
+<sub>[us-ms/statutes/25/25-1-79](#25-1-79)</sub>
+
+It shall be unlawful for any officer, employee or other person whatsoever to use or permit or authorize the use of any automobile or any other motor vehicle owned by the State of Mississippi or any department, agency or institution thereof for any purpose other than upon the official business of the State of Mississippi or any agency, department or institution thereof. Further, it shall be unlawful for any such officer or employee to be paid or to receive any sums whatsoever for travel expense until the expenses for which payment is made, and each item thereof, have been actually incurred by such officer or employee, and then only upon the presentation of an itemized expense account which shall be approved in writing by the head of the department, agency or institution on whose behalf such travel is performed. However, it is expressly provided that any such officer or employee traveling on business for and in behalf of the State of Mississippi may, strictly in the discretion of an agency, institution or department head, receive in advance from state funds for the purpose of such travel expense a sum to be specified by such aforementioned superior. Further, strict account of any sum so advanced must be kept in accord with Section 25-1-81.
+
+*History:* Codes, 1942, § 4061-03; Laws, 1950, ch. 448, § 3; Laws, 2006, ch. 537, § 2, eff from and after July 1, 2006.
+
+<!-- section us-ms/statutes/25/25-1-81 -->
+<a name="25-1-81"></a>
+
+## Miss. Code § 25-1-81. Expense accounts and reports as to state-owned automobiles.
+
+<sub>[us-ms/statutes/25/25-1-81](#25-1-81)</sub>
+
+The Department of Finance and Administration shall refuse to issue warrants upon requisitions drawn in violation of the provisions hereof, and where any expense account is allowed and paid in violation of the provisions of Sections 25-1-77 through 25-1-93, it shall be the duty of the Department of Finance and Administration to withhold the payment of any further expense accounts for the department, agency or institution involved until the amount of the account or accounts illegally paid shall be refunded and repaid to the State of Mississippi by the person receiving or approving same. It is further provided that the Department of Finance and Administration shall prescribe and deliver to each agency, department or institution a uniform system of expense accounts herein allowed, including a uniform system of depreciation allowance. All expense accounts for lodging shall be supported by receipted bills showing the payment thereof by such officer or employee. It is incumbent upon each agency, department or institution to abide by and utilize the method of uniform system of expense accounts so prescribed and delivered by the Department of Finance and Administration. Each agency, department or institution, in rendering its annual report to the Bureau of Fleet Management and the Legislature, shall show the number of state-owned automobiles purchased and operated during the year, the number purchased and operated out of funds appropriated by the Legislature, the number purchased and operated out of any other public funds, the miles traveled per automobile, the total miles traveled, the average cost per mile, and depreciation estimate on each automobile. The report shall also show the cost per mile and total number of miles traveled in privately-owned automobiles for which reimbursement is made out of state funds and any other information requested by the Bureau of Fleet Management.
+
+*History:* Codes, 1942, § 4061-04; Laws, 1950, ch. 448, § 4; Laws, 1970, ch. 519, § 1; Laws, 2006, ch. 537, § 5, eff from and after July 1, 2006.
+
+<!-- section us-ms/statutes/25/25-1-83 -->
+<a name="25-1-83"></a>
+
+## Miss. Code § 25-1-83. Attending conventions, associations, or meetings.
+
+<sub>[us-ms/statutes/25/25-1-83](#25-1-83)</sub>
+
+It is further provided that no funds appropriated by the Legislature or received by any agency, department, or institution from any source whatever shall be used in defraying the expenses of any state employee, other than an officer or department head, in attending a convention, association, or meeting, unless such employee be duly authorized by prior approval in writing of the departmental head or officer in charge of such department, agency, or institution in strict accord with Sections 25-1-79 and 25-1-81. Each department, agency, or institution in its annual report to the Legislature shall separately show each association, convention, or meeting attended by any of its employees, the purposes thereof, the names of the employees attending, and the total cost to the state of such convention, association, or meeting.
+
+*History:* Codes, 1942, § 4061-06; Laws, 1950, ch. 448, § 6; Laws, 1970, ch. 470, § 1, eff from and after July 1, 1970.
+
+<!-- section us-ms/statutes/25/25-1-85 -->
+<a name="25-1-85"></a>
+
+## Miss. Code § 25-1-85. Repealed.
+
+<sub>[us-ms/statutes/25/25-1-85](#25-1-85)</sub>
+
+Repealed by Laws, 2001, ch. 561, § 2, eff from and after passage (approved April 7, 2001).
+
+[Codes, 1942, § 4061-07; Laws, 1950, ch. 448, § 7; Laws, 1952, ch. 358; Laws, 1956, ch. 370; Laws, 1958, ch. 467; Laws, 1962, chs. 497, 498, § 10; Laws, 1964, ch. 567, § 1; Laws, 1966, ch. 649, § 17, 1968, ch. 500, § 1; Laws, 1970, ch. 479, § 1; Laws, 1972, ch. 438, § 1; Laws, 1973, ch. 480, § 1; Laws, 1974, ch. 559 § 1; Laws, 1976, ch. 472; Laws, 1979, ch. 448; Laws, 1980, ch. 436; Laws, 1981, ch. 327, § 1; Laws, 1981, ch. 366, § 7; Laws, 1983, ch. 392, § 1; Laws, 1984, ch. 354, § 3; Laws, 1984, ch. 475; Laws, 1984, ch. 488, § 167; Laws, 1985, ch. 485, § 1; Laws, 1987, ch. 496; Laws, 1988, ch. 378; Laws, 1989, ch. 512, § 1; Laws, 1990, ch. 515, § 1; Laws, 1991, ch. 530, § 7; Laws, 1991, ch. 595, § 1; Laws, 1992, ch. 496, § 24; Laws, 1993, ch. 555, § 1; Laws, 1994, ch. 651, § 1; Laws, 1995, ch. 543, § 1; Laws, 1996, ch. 531, § 1; Laws, 1997, ch. 592, § 1; Laws, 1998, ch. 302, § 1; Laws, 1998, ch. 547, § 1; Laws, 2000, ch. 599, § 1, eff from and after passage (approved May 20, 2000).]
+
+<!-- section us-ms/statutes/25/25-1-87 -->
+<a name="25-1-87"></a>
+
+## Miss. Code § 25-1-87. Marking publicly owned or leased vehicle; exceptions; effect of noncompliance.
+
+<sub>[us-ms/statutes/25/25-1-87](#25-1-87)</sub>
+
+All motor vehicles owned or leased by the State of Mississippi or any agency, department or political subdivision thereof, which shall include counties and municipalities, when such agency or department or political subdivision, which shall include counties and municipalities, is supported wholly or in part by public taxes or by appropriations from public funds, shall have painted on both sides in letters at least three (3) inches in height, and on the rear in letters not less than one and one-half (11/2) inches in height, the name of the state agency or department, or political subdivision, which shall include counties and municipalities, in a color which is in contrast with the color of the vehicle; provided, however, that a permanent decal may be used in lieu of paint, and provided further, that any municipality may affix a permanent decal or design at least twelve (12) inches in height and twelve (12) inches in width on both sides of the vehicle with the name of the municipality within or across the permanent decal or design, and the permanent design or decal shall be in a color or colors which are in contrast with the color of the vehicle. No privilege license tag shall be issued for such vehicle until the name has been painted thereon or a permanent design or decal affixed thereto as required by this section. A permanent decal may be used in lieu of paint. The provisions of this paragraph shall not apply to vehicles used by the Chief Executive of the State of Mississippi, to vehicles owned or leased by the Department of Economic and Community Development, to vehicles owned or leased by the Office of the Attorney General, to not more than one (1) vehicle owned or leased by the Department of Finance and Administration for use by the Capitol Police, to vehicles owned or leased by the Mississippi State Board of Medical Licensure and used only by the Investigative Division of the board, to one (1) vehicle owned or leased by the Executive Director of the Department of Mental Health, to not more than one (1) vehicle owned or leased by the Mississippi Division of Medicaid, to one (1) vehicle owned or leased by the State Department of Rehabilitation Services, to one (1) vehicle owned or leased by the Mississippi Department of Transportation, to one (1) vehicle owned or leased by the Commissioner of the Mississippi Department of Corrections, to not more than three (3) vehicles owned or leased by the Department of Corrections and used only by Community Services Division officers, to not more than one (1) vehicle owned or leased by the Mississippi Department of Transportation and used only by an investigator employed by the Mississippi Department of Transportation, to not more than two (2) vehicles owned or leased by the Mississippi Department of Marine Resources, or to not more than one (1) vehicle owned or leased by the Mississippi State Tax Commission; and upon receipt of a written request from the State Adjutant General, the Commissioner of Public Safety, the Director of the Alcoholic Beverage Control Division of the Mississippi State Tax Commission, the Executive Director of the Mississippi Department of Wildlife, Fisheries and Parks, the Director of the Bureau of Narcotics, the Executive Officer of the Board of Pharmacy, the Executive Director of the Mississippi Gaming Commission, the State Auditor or a president or chancellor of a state institution of higher learning, the Governor may authorize the use of specified unmarked vehicles only in instances where such identifying marks will hinder official investigations, and the governing authorities of any municipality may authorize the use of specified, unmarked police vehicles when identifying marks would hinder official criminal investigations by the police. The written request or the order or resolution authorizing such shall contain the manufacturer’s serial number, the state inventory number, where applicable, and shall set forth why the vehicle should be exempt from the provisions of this paragraph. In the event the request is granted, the Governor shall furnish the State Department of Audit with a copy of his written authority for the use of the unmarked vehicles, or the governing authority, as the case may be, shall enter its order or resolution on the minutes and shall furnish the State Department of Audit with a certified copy of its order or resolution for the use of the unmarked police vehicle. The state property auditors of the State Department of Audit shall personally examine vehicles owned or leased by the State of Mississippi or any agency, department or commission thereof and report violations of the provisions of this paragraph to the State Auditor and the Chairman of the Joint Legislative Committee on Performance Evaluation and Expenditure Review. Any vehicle found to be in violation of this paragraph shall be reported immediately to the department head charged with such vehicle, and five (5) days shall be given for compliance; and if not complied with, such vehicles shall be impounded by the State Auditor until properly marked or exempted.
+
+Upon notification to the State Tax Commission by the State Auditor that any municipality or political subdivision is not in compliance with this section, the State Tax Commission shall withhold any sales tax due for distribution to any such municipality and any excise tax on gasoline, diesel fuel, kerosene and oil due any such county and for any months thereafter, and shall continue to withhold such funds until compliance with this section is certified to the State Tax Commission by the State Department of Audit.
+
+County-owned motor vehicles operated by the sheriff’s department shall not be subject to the provisions of this section, but shall be subject to the provisions of Section 19-25-15. County-owned motor vehicles operated by a family court established pursuant to Section 43-23-1 et seq., shall not be subject to the provisions of this section.
+
+State-owned or leased motor vehicles operated by the Department of Mental Health or by facilities operated by the Department of Mental Health and used for transporting patients living in group homes or alternative living arrangements shall not be subject to the provisions of this section.
+
+Up to four (4) passenger automobiles owned or leased by economic development districts or economic development authorities shall not be subject to the provisions of this section.
+
+State-owned or leased motor vehicles operated by the Agricultural and Livestock Theft Bureau of the Department of Agriculture and Commerce and used to investigate livestock theft shall not be subject to the provisions of this section.
+
+Up to three (3) motor vehicles owned or leased by the Pascagoula Municipal Separate School District for use by district security officers shall not be subject to the provisions of this section.
+
+Up to three (3) motor vehicles owned or leased by the Department of Human Services for use only by the Program Integrity Division and the executive director shall not be subject to the provisions of this section.
+
+Up to three (3) motor vehicles owned or leased by the Department of Insurance for use by the State Fire Marshal’s Office shall not be subject to the provisions of this section.
+
+The motor vehicles of a public airport shall not be subject to the provisions of this section upon a finding by the governing authority of such airport that marking a motor vehicle as required in this section will compromise security at such airport.
+
+*History:* Codes, 1942, § 4061-07; Laws, 1950, ch. 448, § 7; Laws, 1952, ch. 358; Laws, 1956, ch. 370; Laws, 1958, ch. 467; Laws, 1962, chs. 497, 498, § 10; Laws, 1964, ch. 567, § 1; Laws, 1966, ch. 649, § 17; Laws, 1968, ch. 500, § 1; Laws, 1970, ch. 479, § 1; Laws, 1972, ch. 438, § 1; Laws, 1973, ch. 480, § 1; Laws, 1974, ch. 559, § 2; Laws, 1975, ch. 489, § 2; Laws, 1983, ch. 392, § 2; Laws, 1985, ch. 519, § 8; Laws, 1988, ch. 321; Laws, 1989, ch. 411, § 1; Laws, 1989, ch. 524, § 14; Laws, 1994, ch. 470, § 1; Laws, 1994, ch. 608, § 1; Laws, 1995, ch. 543, § 2; Laws, 1996, ch. 404, § 1; Laws, 1996, ch. 501, § 1; Laws, 1997, ch. 592, § 2; Laws, 1998, ch. 547, § 2; Laws, 1999, ch. 398, § 1; Laws, 2000, ch. 516, § 3; Laws, 2000, ch. 588, § 1; Laws, 2003, ch. 471, § 1, eff from and after July 1, 2003.
+
+<!-- section us-ms/statutes/25/25-1-89 -->
+<a name="25-1-89"></a>
+
+## Miss. Code § 25-1-89. Donated automobiles.
+
+<sub>[us-ms/statutes/25/25-1-89](#25-1-89)</sub>
+
+Any institution of higher learning may own and operate a passenger automobile donated to it for use in the work of such institution by an individual or individuals.
+
+*History:* Codes, 1942, § 4061-09; Laws, 1950, ch. 448, § 9; Laws, 1962, ch. 497, § 11, eff from and after July 1, 1962.
+
+<!-- section us-ms/statutes/25/25-1-91 -->
+<a name="25-1-91"></a>
+
+## Miss. Code § 25-1-91. Penalties regarding state-owned automobiles.
+
+<sub>[us-ms/statutes/25/25-1-91](#25-1-91)</sub>
+
+If any person shall knowingly and wilfully violate any of the provisions of Sections 25-1-77 through 25-1-93, such person shall be guilty of a misdemeanor and, upon conviction, shall be punished by a fine of not more than two hundred fifty dollars and, in addition, shall be removed from the office or position which he holds.
+
+*History:* Codes, 1942, § 4061-10; Laws, 1950, ch. 448, § 10.
+
+<!-- section us-ms/statutes/25/25-1-93 -->
+<a name="25-1-93"></a>
+
+## Miss. Code § 25-1-93. Provisions inapplicable to Governor.
+
+<sub>[us-ms/statutes/25/25-1-93](#25-1-93)</sub>
+
+It is herein expressly provided that no section, portion, or part of Sections 25-1-77 through 25-1-91 shall in any way be construed to apply to the Governor or to the governor’s office of the State of Mississippi.
+
+*History:* Codes, 1942, § 4061-11; Laws, 1950, ch. 448, § 11.
+
+<!-- section us-ms/statutes/25/25-1-95 -->
+<a name="25-1-95"></a>
+
+## Miss. Code § 25-1-95. Signature machines.
+
+<sub>[us-ms/statutes/25/25-1-95](#25-1-95)</sub>
+
+The Governor, Secretary of State, State Auditor, and Treasurer, who, in performing their respective official duties, sign their official names as such officers to various and divers documents and instruments, are hereby authorized to use in signing said instruments and documents a standard signature machine that will reproduce a facsimile signature of each such officer which, under modern methods, gives more protection than using pen and ink. The signature machine to be used by the aforesaid officers under the provisions of this section shall be selected by the Governor, Attorney General and Secretary of State.
+
+The instrument signed by the aforesaid officers of the State of Mississippi, who shall sign official instruments and documents with a signature machine under and by virtue of the provisions herein contained, shall be taken and accepted in all courts and otherwise with the same force, effect, and validity as though the said officer who signed same with said signature machine had signed such instrument or document with his own hand.
+
+Each officer authorized by this section to use a signature machine shall safely keep his facsimile signature in such a way as to prevent the use thereof by persons not authorized so to do.
+
+The Governor is hereby authorized to permit any other official of the state to use a signature machine of the kind selected by the Governor, Attorney General and Secretary of State, if the necessity therefor should arise. It shall be the duty of each of the officials authorized to use said signature machine to keep his facsimile signature secure, and such officer shall be liable personally and on his official bond for any loss caused by his negligence in failing to keep secure his said facsimile signature.
+
+Any person unlawfully using any signature machine provided for in this section, without the consent or direction of the officer whose facsimile signature is being so used, shall be guilty of forgery and punishable upon conviction thereof as provided by law in such cases.
+
+*History:* Codes, 1942, § 4065; Laws, 1938, ch. 160.
+
+<!-- section us-ms/statutes/25/25-1-97 -->
+<a name="25-1-97"></a>
+
+## Miss. Code § 25-1-97. State office hours.
+
+<sub>[us-ms/statutes/25/25-1-97](#25-1-97)</sub>
+
+The capitol commission of the state is hereby authorized and empowered to fix the hours for the opening and closing of public offices of the state commensurate with the seasons of the year. The business hours of all of the state public offices, departments, boards, commissions, and agencies shall be uniform, and said offices shall be open for business eight (8) hours per day Monday through Friday of each week except state holidays, with the capitol commission to set the opening and closing hours by its order from time to time. Nothing contained in this section shall be construed to prohibit any office, department, board, commission, or agency to conduct essential business outside of the regular business day hours where the executive head or governing body deems it necessary. For any state holiday fixed under Section 3-3-7, Mississippi Code of 1972, falling on a Saturday or Sunday, the following Monday may, in the discretion of the executive head or governing body of a state agency, be utilized in lieu of the legal holiday.
+
+*History:* Codes, 1942, § 8952.5; Laws, 1964, ch. 542, § 9, eff from and after 10 days after passage (approved June 11, 1964).
+
+<!-- section us-ms/statutes/25/25-1-98 -->
+<a name="25-1-98"></a>
+
+## Miss. Code § 25-1-98. Opening and staffing of state offices; legal holidays, construction of “workday.”
+
+<sub>[us-ms/statutes/25/25-1-98](#25-1-98)</sub>
+
+In addition to any other times required by statute, all state offices shall be open and staffed for the normal conduct of business from 8:00 a.m. until 5:00 p.m., Monday through Friday, except on legal holidays as set forth in Section 3-3-7. The Governor may designate certain state offices and institutions as providers of essential services and require that they be open and staffed on legal holidays. The Board of Directors of the Mississippi Industries for the Blind may, in its discretion, require that its offices and operations be open and staffed on legal holidays. Employees required to work on legal holidays shall earn compensatory leave under the provisions of Section 25-3-92. No employee shall receive additional vacation or sick leave benefits for working on a legal holiday, nor shall this section be construed to authorize any additional compensation as an alternative to the accrual of compensatory leave except as specifically provided for in a legislative appropriation. The provisions of this section shall not be construed to limit the hours of operation of any agency or to abrogate any action taken during hours other than those stated, nor shall these provisions apply to any offices that do not customarily stay open five (5) days a week. The provisions of this section shall not apply to the military department of the State of Mississippi or to the armories, field training sites, air bases or other installations of the Mississippi National Guard.
+
+A workday for a state employee in a full-time employment position shall be eight (8) hours in duration at a minimum exclusive of time off for meals. The appointing authority shall develop work schedules which ensure that each full-time employee works a full workday and shall provide the State Auditor with a copy of the regular work schedule of the appointing authority.
+
+*History:* Laws, 1975, ch. 486, § 2; Laws, 1981, ch. 504, § 1; Laws, 1983, ch. 500, § 1; Laws, 1998, ch. 574, § 3, eff from and after July 1, 1998.
+
+<!-- section us-ms/statutes/25/25-1-99 -->
+<a name="25-1-99"></a>
+
+## Miss. Code § 25-1-99. County office hours.
+
+<sub>[us-ms/statutes/25/25-1-99](#25-1-99)</sub>
+
+The clerks of the circuit and chancery courts, the county superintendents of education, the county tax assessors, and the sheriffs shall keep their offices at the courthouses of their respective counties if offices shall be there provided for them. If offices shall not be there provided for them, they shall keep their offices within one-half (1/2) mile of the courthouses of their respective counties; except that the office of the county superintendent of education may be placed in the county in any other place determined by the county board of education to be most feasible, regardless of the distance from the courthouse. The offices of all circuit and chancery clerks and sheriffs shall be open for business on all business days from 8:00 a.m. to 5:00 p.m., except that within the discretion of the board of supervisors of said county, the above county offices may be closed at 12:00 noon one (1) business day of each week, or may be closed all day Saturday of each week, or may be closed at 12:00 noon on Saturday and at 12:00 noon on one (1) additional business day of each week. Such courthouse hours decided upon within the discretion of the board of supervisors must be duly entered at large on the minutes of said board, and such action by the board shall be published in a newspaper having general circulation in the county once each week for four (4) consecutive weeks.
+
+Provided, however, the courthouse shall be closed on all state holidays as set forth in Section 3-3-7, and when any state holiday set forth in Section 3-3-7 falls on a Saturday, the courthouse may be closed on the Friday immediately preceding such Saturday and when such holiday falls on a Sunday, the courthouse may be closed on the Monday immediately succeeding such Sunday. The board of supervisors, in its discretion, may close the county offices on those holidays created by executive order of the Governor.
+
+*History:* Codes, Hutchinson’s 1848, ch. 33, art 10 (1); 1857, ch. 6, art 190; 1871, § 313; 1880, § 419; 1892, § 3074; 1906, § 3482; Hemingway’s 1917, § 2820; 1930, § 2916; 1942, § 4062; Laws, 1926, ch. 143; Laws, 1942, ch. 209; Laws, 1950, ch. 285; Laws, 1958, ch. 215, § 3; Laws, 1960, ch. 198; Laws, 1962, ch. 252; Laws, 1964, ch. 284; Laws, 1966, ch. 299, § 1; Laws, 1968, ch. 286, § 1; Laws, 1972, ch. 428, § 1; Laws, 1974, ch. 345; Laws, 1976, ch. 304; Laws, 1988, ch 350, § 6; Laws, 1988, ch. 386, eff from and after July 1, 1988.
+
+<!-- section us-ms/statutes/25/25-1-100 -->
+<a name="25-1-100"></a>
+
+## Miss. Code § 25-1-100. Certain personnel records exempt from public access requirements; exceptions.
+
+<sub>[us-ms/statutes/25/25-1-100](#25-1-100)</sub>
+
+(1) Personnel records and applications for employment in the possession of a public body, as defined by paragraph (a) of Section 25-61-3, except those which may be released to the person who made the application or with the prior written consent of the person who made the application, shall be exempt from the provisions of the Mississippi Public Records Act of 1983.
+
+(2) Test questions and answers in the possession of a public body, as defined by paragraph (a) of Section 25-61-3, which are to be used in employment examinations, shall be exempt from the provisions of the Mississippi Public Records Act of 1983.
+
+(3) Letters of recommendation in the possession of a public body, as defined by paragraph (a) of Section 25-61-3, respecting any application for employment, shall be exempt from the provisions of the Mississippi Public Records Act of 1983.
+
+(4) Documents relating to contract authorization under Section 25-9-120 shall not be exempt from the provisions of Mississippi Public Records Act of 1983.
+
+(5) Contracts for personal and professional services that are awarded or executed by any state agency, including, but not limited to, the Department of Information Technology Services and the Department of Transportation, shall not be exempt from the Mississippi Public Records Act of 1983.
+
+*History:* Laws, 1983, ch. 424, § 12; Laws, 1994, ch. 401, § 2; Laws, 2015, ch. 431, § 3, eff from and after July 1, 2015.
+
+<!-- section us-ms/statutes/25/25-1-101 -->
+<a name="25-1-101"></a>
+
+## Miss. Code § 25-1-101. State-furnished books.
+
+<sub>[us-ms/statutes/25/25-1-101](#25-1-101)</sub>
+
+Every justice of the peace, or other officer to whom the statute laws or other books may be furnished by the state, shall carefully preserve the same and, at the expiration of his term, deliver them to his successor, take his receipt therefor, and file the same in the office of the clerk of the circuit court. In default thereof, the said court, on motion of the clerk or of the successor in office, whose duty it shall be to make such motion, shall enter judgment in favor of the state against the justice or other officer in default for the sum of Ten Dollars ($10.00) for each volume missing and not satisfactorily accounted for, five (5) days’ notice being given of such motion.
+
+*History:* Codes, 1857, ch. 6, art 203; 1871, § 326; 1880, § 421; 1892, § 3075; 1906, § 3483; Hemingway’s 1917, § 2821; 1930, § 2917; 1942, § 4063.
+
+<!-- section us-ms/statutes/25/25-1-102 -->
+<a name="25-1-102"></a>
+
+## Miss. Code § 25-1-102. Certain attorneys’ work product exempt from public access requirements.
+
+<sub>[us-ms/statutes/25/25-1-102](#25-1-102)</sub>
+
+Records in the possession of a public body, as defined by paragraph (a) of Section 25-61-3, which represent and constitute the work product of any attorney, district attorney or county prosecuting attorney representing a public body and which are related to litigation made by or against such public body, or in anticipation of prospective litigation, including all communications between such attorney made in the course of an attorney-client relationship, shall be exempt from the provisions of the Mississippi Public Records Act of 1983.
+
+*History:* Laws, 1983, ch. 424, § 13, eff from and after July 1, 1983.
+
+<!-- section us-ms/statutes/25/25-1-103 -->
+<a name="25-1-103"></a>
+
+## Miss. Code § 25-1-103. Certain offices held by same person.
+
+<sub>[us-ms/statutes/25/25-1-103](#25-1-103)</sub>
+
+The offices of the clerk of the circuit and chancery courts may be held by the same person, in the discretion of the board of supervisors, in a county of not exceeding fifteen thousand (15,000) inhabitants.
+
+*History:* Codes, 1857, ch. 6, art 199; 1871, § 322; 1880, § 418; 1892, § 3073; 1906, § 3481; Hemingway’s 1917, § 2819; 1930, § 2918; 1942, § 4064; Laws, 1968, ch. 361, § 4, eff from and after January 1, 1972.
+
+<!-- section us-ms/statutes/25/25-1-105 -->
+<a name="25-1-105"></a>
+
+## Miss. Code § 25-1-105. Application of prohibition against striking to public employees and employers.
+
+<sub>[us-ms/statutes/25/25-1-105](#25-1-105)</sub>
+
+All provisions of Section 37-9-75 prohibiting strikes by teachers and teacher organizations and providing penalties therefor, and providing certain responsibilities for members of local school governing boards and school administrators shall likewise apply as far as is practicable to all public employees and public employers respectively.
+
+For purposes of this section, “public employee” means any person holding a position by employment, contract or appointment with a public employer; and
+
+“Public employer” means any governmental entity in this state whose employees are paid in whole or in part by funds appropriated or otherwise provided by the state.
+
+*History:* Laws, 1985, ch. 351, § 32, eff from and after May 1, 1985.
+
+<!-- section us-ms/statutes/25/25-1-107 -->
+<a name="25-1-107"></a>
+
+## Miss. Code § 25-1-107. Date of postmark as proof of date of payment or report.
+
+<sub>[us-ms/statutes/25/25-1-107](#25-1-107)</sub>
+
+Except as otherwise specifically provided by law, whenever any check, money order or other form of payment or reports is required to be made to any state agency or any county, municipality or other political subdivision of the state by or before a certain date and the mailing is made by United States mail, then the date that the mail containing the payment or report is postmarked by the United States Post Office shall be considered as the date the payment or report is made. The date of the United States Post Office postmark is proof of the date of payment or report if the payment or report was mailed with postage paid and was correctly addressed.
+
+*History:* Laws, 1995, ch. 305, § 1, eff from and after July 1, 1995.
+
+<!-- section us-ms/statutes/25/25-1-109 -->
+<a name="25-1-109"></a>
+
+## Miss. Code § 25-1-109. Law enforcement officers prohibited from disclosing identity of person arrested, issued a citation, or being held for misdemeanor.
+
+<sub>[us-ms/statutes/25/25-1-109](#25-1-109)</sub>
+
+No law enforcement agency shall disclose the name of any person arrested for any misdemeanor, issued a citation, or being held for any misdemeanor unless such person shall be formally charged and arrested for the offense, except to other law enforcement agencies or to the Mississippi Department of Human Services or child day care providers where such information is used to help determine suitability of persons to serve as child care providers or child service workers. No political subdivision nor any employee thereof shall be held liable for the disclosure of any information prohibited by this section.
+
+*History:* Laws, 1997, ch. 550, § 5, eff from and after July 1, 1997.
+
+<!-- section us-ms/statutes/25/25-1-111 -->
+<a name="25-1-111"></a>
+
+## Miss. Code § 25-1-111. Prevention of disclosure by state agencies of social security numbers.
+
+<sub>[us-ms/statutes/25/25-1-111](#25-1-111)</sub>
+
+When any state agency mails, delivers, circulates, publishes, distributes, transmits, or otherwise disseminates, in any form or manner, information or material that contains the social security number of an individual, the agency shall take such steps as may be reasonably necessary to prevent the inadvertent disclosure of the individual’s social security number to members of the general public or to persons other than those persons who, in the performance of their duties and responsibilities, have a lawful and legitimate need to know the individual’s social security number. State agencies shall be in compliance with this section on or before July 1, 2003.
+
+*History:* Laws, 2002, ch. 609, § 1, eff from and after July 1, 2002.
+
+<!-- section us-ms/statutes/25/25-1-113 -->
+<a name="25-1-113"></a>
+
+## Miss. Code § 25-1-113. Public employment of persons convicted of embezzlement of public funds prohibited.
+
+<sub>[us-ms/statutes/25/25-1-113](#25-1-113)</sub>
+
+(1) From and after July 1, 2013, the state and any county, municipality or any other political subdivision shall not employ a person who has been convicted or pled guilty in any court of this state, another state, or in federal court of any felony in which public funds were unlawfully taken, obtained or misappropriated in the abuse or misuse of the person’s office or employment or money coming into the person’s hands by virtue of the person’s office or employment.
+
+(2) From and after July 1, 2014, the state and any county, municipality or any other political subdivision shall not employ or continue to employ a person who has been convicted or pled guilty in any court of this state, another state, or in federal court of any felony in which public funds were unlawfully taken, obtained or misappropriated in the abuse or misuse of the person’s office or employment or money coming into the person’s hands by virtue of the person’s office or employment.
+
+*History:* Laws, 2013, ch. 528, § 1; Laws, 2014, ch. 343, § 1, eff from and after passage (approved March 14, 2014).
+
+<!-- section us-ms/statutes/25/25-1-115 -->
+<a name="25-1-115"></a>
+
+## Miss. Code § 25-1-115. Certain persons prohibited from serving on executive committees.
+
+<sub>[us-ms/statutes/25/25-1-115](#25-1-115)</sub>
+
+(1) No person shall serve on any temporary municipal executive committee, municipal executive committee, temporary county executive committee, county executive committee or state executive committee if the person has been convicted of any criminal violation of the Mississippi Election Code, has been convicted of an election crime in this state or any other state, has been convicted of any felony in this state or any other state, has been convicted of an election crime under federal law, has been removed from public office pursuant to Section 25-5-1, or who has resigned from office as part of a plea agreement.
+
+(2) Any person who violates this section shall be guilty of a misdemeanor and, upon conviction, shall be punished as provided in Section 99-19-31 and removed from the committee.
+
+*History:* Laws, 2013, ch. 391, § 1; Laws, 2014, ch. 378, § 1, eff from and after July 1, 2014.
+
+<!-- section us-ms/statutes/25/25-1-117 -->
+<a name="25-1-117"></a>
+
+## Miss. Code § 25-1-117. State agencies and public officials providing information about the agency or office to the public on a website are required to regularly review and update that information.
+
+<sub>[us-ms/statutes/25/25-1-117](#25-1-117)</sub>
+
+Each state agency and each statewide elected official that provides information to the public about the agency or office on a website on the Internet shall review and update the information on the website on a regular basis, not less frequently than once a month, to ensure that the information appearing on the website is current and that outdated information has been removed or placed in a separate section of archived information.
+
+*History:* Laws, 2013, ch. 369, § 1, eff from and after July 1, 2013.
+
+<!-- section us-ms/statutes/25/25-1-119 -->
+<a name="25-1-119"></a>
+
+## Miss. Code § 25-1-119. Public bodies, employees, and officers prohibited from creating, planning, participating in, enabling, etc., sanctuary policies.
+
+<sub>[us-ms/statutes/25/25-1-119](#25-1-119)</sub>
+
+(1) No state agency, department, political subdivision of this state, county, municipality, university, college, community college or junior college, or any agent, employee or officer thereof shall adopt, or implement a policy, order or ordinance that (a) limits or prohibits any person from communicating or cooperating with federal agencies or officials to verify or report the immigration status of any person; or (b) grants to any person the right to lawful presence or status within the state, a county or municipality, or the campus of a university, college, community college or junior college in violation of state or federal law.
+
+(2) Any policy, order or ordinance adopted in violation of this section shall be invalid and void from the date of its adoption or enactment and shall have no force or effect.
+
+*History:* Laws, 2017, ch. 383, § 1, eff from and after passage (approved Mar. 27, 2017).

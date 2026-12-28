@@ -1,0 +1,42 @@
+# N.J.S.A. 39:3C
+
+New Jersey Statutes, Title 39. Motor Vehicles And Traffic Regulation, chapter 3C. Code id: `us-nj/statutes`. 38 sections, 7,484 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 39:3C-1. Definitions](39-3C-1.md) · 451 words
+- [N.J.S.A. 39:3C-2. Jurisdiction divided](39-3C-2.md) · 218 words
+- [N.J.S.A. 39:3C-3. Registration required; fees](39-3C-3.md) · 270 words
+- [N.J.S.A. 39:3C-3.1. "Off-Road Vehicle Recreational Fund."](39-3C-3.1.md) · 187 words
+- [N.J.S.A. 39:3C-4. Permanent registration number](39-3C-4.md) · 45 words
+- [N.J.S.A. 39:3C-5. Registration required; transfer of ownership](39-3C-5.md) · 214 words
+- [N.J.S.A. 39:3C-6. Farm, government exemptions](39-3C-6.md) · 60 words
+- [N.J.S.A. 39:3C-7. Reciprocity](39-3C-7.md) · 98 words
+- [N.J.S.A. 39:3C-8. Display of registration number](39-3C-8.md) · 121 words
+- [N.J.S.A. 39:3C-9. Production of certificate](39-3C-9.md) · 284 words
+- [N.J.S.A. 39:3C-10. Change of address, public awareness campaign](39-3C-10.md) · 62 words
+- [N.J.S.A. 39:3C-11. Transfer of ownership](39-3C-11.md) · 108 words
+- [N.J.S.A. 39:3C-12. Notification of destruction, theft, permanent removal](39-3C-12.md) · 79 words
+- [N.J.S.A. 39:3C-13. Permit for park use](39-3C-13.md) · 98 words
+- [N.J.S.A. 39:3C-14. Environmental regulations](39-3C-14.md) · 217 words
+- [N.J.S.A. 39:3C-15. Commissioner's rules, regulations](39-3C-15.md) · 181 words
+- [N.J.S.A. 39:3C-16. Age requirements](39-3C-16.md) · 159 words
+- [N.J.S.A. 39:3C-17. Operational limitations](39-3C-17.md) · 334 words
+- [N.J.S.A. 39:3C-18. Operation on property of others; limitations of liability](39-3C-18.md) · 213 words
+- [N.J.S.A. 39:3C-19. Unlawful activities](39-3C-19.md) · 271 words
+- [N.J.S.A. 39:3C-20. Mandatory insurance](39-3C-20.md) · 442 words
+- [N.J.S.A. 39:3C-21. Post-accident procedures](39-3C-21.md) · 35 words
+- [N.J.S.A. 39:3C-22. Special events](39-3C-22.md) · 198 words
+- [N.J.S.A. 39:3C-23. Limited exemptions](39-3C-23.md) · 108 words
+- [N.J.S.A. 39:3C-24. Mandatory equipment](39-3C-24.md) · 149 words
+- [N.J.S.A. 39:3C-25. Inspection and testing](39-3C-25.md) · 29 words
+- [N.J.S.A. 39:3C-26. Restrictions on sales](39-3C-26.md) · 157 words
+- [N.J.S.A. 39:3C-27. Law enforcement officers; duties](39-3C-27.md) · 67 words
+- [N.J.S.A. 39:3C-28. Violations, penalties](39-3C-28.md) · 76 words
+- [N.J.S.A. 39:3C-29. Deposit of moneys](39-3C-29.md) · 61 words
+- [N.J.S.A. 39:3C-30. Chapter 4 provisions applicable](39-3C-30.md) · 58 words
+- [N.J.S.A. 39:3C-30.1. Golf course, form, exemptions](39-3C-30.1.md) · 207 words
+- [N.J.S.A. 39:3C-31. Severability](39-3C-31.md) · 64 words
+- [N.J.S.A. 39:3C-32. Definitions](39-3C-32.md) · 204 words
+- [N.J.S.A. 39:3C-33. Violations, penalties](39-3C-33.md) · 209 words
+- [N.J.S.A. 39:3C-34. Additional fines, impoundment](39-3C-34.md) · 935 words
+- [N.J.S.A. 39:3C-35. Impoundment of certain vehicles, disposition](39-3C-35.md) · 670 words
+- [N.J.S.A. 39:3C-36. Violations, penalties](39-3C-36.md) · 145 words

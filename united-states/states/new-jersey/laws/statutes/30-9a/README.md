@@ -1,0 +1,42 @@
+# N.J.S.A. 30:9A
+
+New Jersey Statutes, Title 30. Institutions And Agencies, chapter 9A. Code id: `us-nj/statutes`. 38 sections, 6,963 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 30:9A-1. Declaration of policy](30-9A-1.md) · 243 words
+- [N.J.S.A. 30:9A-2. Definitions](30-9A-2.md) · 663 words
+- [N.J.S.A. 30:9A-3. Establishment of service; board; members; meetings; mental health administrator](30-9A-3.md) · 299 words
+- [N.J.S.A. 30:9A-4. Term of members](30-9A-4.md) · 116 words
+- [N.J.S.A. 30:9A-5. Powers and duties](30-9A-5.md) · 150 words
+- [N.J.S.A. 30:9A-6. Community projects](30-9A-6.md) · 134 words
+- [N.J.S.A. 30:9A-7. Project application](30-9A-7.md) · 49 words
+- [N.J.S.A. 30:9A-8. Approval of project](30-9A-8.md) · 95 words
+- [N.J.S.A. 30:9A-9. Grants and expenditures](30-9A-9.md) · 289 words
+- [N.J.S.A. 30:9A-9.1. Distribution of appropriated money; considerations](30-9A-9.1.md) · 67 words
+- [N.J.S.A. 30:9A-9.2. Target populations; initiation or expansion of services](30-9A-9.2.md) · 213 words
+- [N.J.S.A. 30:9A-10. Rules and regulations](30-9A-10.md) · 49 words
+- [N.J.S.A. 30:9A-11. Financial grant-in-aid for capital expenditures](30-9A-11.md) · 92 words
+- [N.J.S.A. 30:9A-12. Findings, declarations](30-9A-12.md) · 189 words
+- [N.J.S.A. 30:9A-13. Youth suicide prevention program](30-9A-13.md) · 151 words
+- [N.J.S.A. 30:9A-14. Guidelines](30-9A-14.md) · 50 words
+- [N.J.S.A. 30:9A-15. Proposals](30-9A-15.md) · 103 words
+- [N.J.S.A. 30:9A-16. Cooperation with school boards](30-9A-16.md) · 65 words
+- [N.J.S.A. 30:9A-18. Definitions relative to mental health programs](30-9A-18.md) · 55 words
+- [N.J.S.A. 30:9A-19. License required for conducting, maintaining, operating mental health program; fees](30-9A-19.md) · 198 words
+- [N.J.S.A. 30:9A-20. Construction of act](30-9A-20.md) · 157 words
+- [N.J.S.A. 30:9A-21. Rules, regulations](30-9A-21.md) · 35 words
+- [N.J.S.A. 30:9A-22. Findings, declarations relative to youth suicide](30-9A-22.md) · 357 words
+- [N.J.S.A. 30:9A-23. Definitions relative to youth suicide](30-9A-23.md) · 252 words
+- [N.J.S.A. 30:9A-24. Report by teacher of attempted, completed suicide by student; other reporting requirements](30-9A-24.md) · 610 words
+- [N.J.S.A. 30:9A-25. New Jersey Youth Suicide Prevention Advisory Council](30-9A-25.md) · 601 words
+- [N.J.S.A. 30:9A-26. Public awareness campaign on youth suicide prevention and intervention](30-9A-26.md) · 133 words
+- [N.J.S.A. 30:9A-27. Compilation of data, annual report](30-9A-27.md) · 134 words
+- [N.J.S.A. 30:9A-28. Regulations](30-9A-28.md) · 28 words
+- [N.J.S.A. 30:9A-29. Statewide youth suicide prevention plan; development, adoption](30-9A-29.md) · 162 words
+- [N.J.S.A. 30:9A-30. Preparation of report](30-9A-30.md) · 76 words
+- [N.J.S.A. 30:9A-31. Review of grant application procedures; applications](30-9A-31.md) · 80 words
+- [N.J.S.A. 30:9A-32. Report to Governor, Legislature](30-9A-32.md) · 69 words
+- [N.J.S.A. 30:9A-33. Rules, regulations](30-9A-33.md) · 34 words
+- [N.J.S.A. 30:9A-33.1. Follow-up communication to minors](30-9A-33.1.md) · 217 words
+- [N.J.S.A. 30:9A-33.2. Follow-up communication to minors without parental consent, authorization](30-9A-33.2.md) · 142 words
+- [N.J.S.A. 30:9A-34. Grant to study mental health care resources for children](30-9A-34.md) · 514 words
+- [N.J.S.A. 30:9A-35. Documents prepared relating to mental health care resources for children, submit to Governor, Legislature, made available on website, Department of Children and Families](30-9A-35.md) · 92 words

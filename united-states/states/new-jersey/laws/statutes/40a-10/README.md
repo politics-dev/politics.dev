@@ -1,0 +1,95 @@
+# N.J.S.A. 40A:10
+
+New Jersey Statutes, Title 40A. Municipalities And Counties, chapter 10. Code id: `us-nj/statutes`. 91 sections, 16,977 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40A:10-1. Power to insure](40A-10-1.md) · 154 words
+- [N.J.S.A. 40A:10-1.1. "Local unit" for purposes of Article 1, chapter 10 of Title 40A](40A-10-1.1.md) · 40 words
+- [N.J.S.A. 40A:10-2. Providing insurance for certain volunteer organizations](40A-10-2.md) · 165 words
+- [N.J.S.A. 40A:10-3. Insurance for operators](40A-10-3.md) · 118 words
+- [N.J.S.A. 40A:10-4. Liability for failure to insure](40A-10-4.md) · 90 words
+- [N.J.S.A. 40A:10-5. Operator to give prompt notice of claim or demand](40A-10-5.md) · 125 words
+- [N.J.S.A. 40A:10-6. Establishment of insurance fund; purposes; appropriations](40A-10-6.md) · 270 words
+- [N.J.S.A. 40A:10-6.1. "Local unit" for purposes of Article 3, chapter 10 of Title 40A](40A-10-6.1.md) · 40 words
+- [N.J.S.A. 40A:10-7. Maximum and minimum amount of fund](40A-10-7.md) · 53 words
+- [N.J.S.A. 40A:10-8. Insurance fund commissioners; secretary; appointment; term; compensation; vacancies](40A-10-8.md) · 169 words
+- [N.J.S.A. 40A:10-9. Organization of commissioners](40A-10-9.md) · 26 words
+- [N.J.S.A. 40A:10-10. Powers and authority of the commissioners](40A-10-10.md) · 349 words
+- [N.J.S.A. 40A:10-11. Sinking fund commissioners may act as insurance fund commissioners](40A-10-11.md) · 49 words
+- [N.J.S.A. 40A:10-12. Payment of workers' compensation](40A-10-12.md) · 76 words
+- [N.J.S.A. 40A:10-12.1. "Local unit" for purposes of Article 4, chapter 10 of Title 40A](40A-10-12.1.md) · 43 words
+- [N.J.S.A. 40A:10-13. Workers' compensation insurance fund](40A-10-13.md) · 87 words
+- [N.J.S.A. 40A:10-14. Annual appropriation to fund](40A-10-14.md) · 31 words
+- [N.J.S.A. 40A:10-15. Discontinuance of fund](40A-10-15.md) · 30 words
+- [N.J.S.A. 40A:10-16. Definitions](40A-10-16.md) · 207 words
+- [N.J.S.A. 40A:10-17. Contracts for group insurance, individual retirement annuity programs or individual retirement accounts](40A-10-17.md) · 297 words
+- [N.J.S.A. 40A:10-17.1. County, municipal, contracting unit employee permitted to waive healthcare coverage](40A-10-17.1.md) · 361 words
+- [N.J.S.A. 40A:10-18. Exclusions from coverage](40A-10-18.md) · 67 words
+- [N.J.S.A. 40A:10-19. Limitations, exclusions, exceptions to be contained in contract](40A-10-19.md) · 118 words
+- [N.J.S.A. 40A:10-20. Discontinuance of coverage; exception](40A-10-20.md) · 73 words
+- [N.J.S.A. 40A:10-21. Payment of premiums; deduction of employee contributions](40A-10-21.md) · 251 words
+- [N.J.S.A. 40A:10-21.1. Contributions of employees of local unit, agency toward health care benefits](40A-10-21.1.md) · 1,629 words
+- [N.J.S.A. 40A:10-21.2. Negotiations for next collective agreement](40A-10-21.2.md) · 281 words
+- [N.J.S.A. 40A:10-22. Continuance of coverage after retirement](40A-10-22.md) · 65 words
+- [N.J.S.A. 40A:10-23. Payments of premiums after retirement](40A-10-23.md) · 535 words
+- [N.J.S.A. 40A:10-23.1. Payments by county of second class for benefits for certain retirees](40A-10-23.1.md) · 183 words
+- [N.J.S.A. 40A:10-23.2. Liability of certain townships for health benefits for certain retirees](40A-10-23.2.md) · 313 words
+- [N.J.S.A. 40A:10-23.3. Payment of health benefit premiums for certain local government retirees](40A-10-23.3.md) · 162 words
+- [N.J.S.A. 40A:10-23.4. Paid health benefits for certain local government retirees](40A-10-23.4.md) · 106 words
+- [N.J.S.A. 40A:10-23.5. Establishment of cafeteria plan for health benefits by local unit](40A-10-23.5.md) · 223 words
+- [N.J.S.A. 40A:10-24. Summary of coverage cost to be furnished employer](40A-10-24.md) · 48 words
+- [N.J.S.A. 40A:10-25. Filing copy of contract with State Employees Health Benefit Commission; report to Governor and Legislature](40A-10-25.md) · 92 words
+- [N.J.S.A. 40A:10-26. Group life insurance plans](40A-10-26.md) · 117 words
+- [N.J.S.A. 40A:10-27. Other group insurance plans](40A-10-27.md) · 208 words
+- [N.J.S.A. 40A:10-28. Eligibility](40A-10-28.md) · 42 words
+- [N.J.S.A. 40A:10-29. Group life insurance plans](40A-10-29.md) · 117 words
+- [N.J.S.A. 40A:10-30. Other group insurance plans](40A-10-30.md) · 205 words
+- [N.J.S.A. 40A:10-31. Eligibility](40A-10-31.md) · 32 words
+- [N.J.S.A. 40A:10-32. Coverage for members of Junior Firemen's Auxiliary](40A-10-32.md) · 45 words
+- [N.J.S.A. 40A:10-33. Group life insurance](40A-10-33.md) · 66 words
+- [N.J.S.A. 40A:10-34. Eligibility](40A-10-34.md) · 31 words
+- [N.J.S.A. 40A:10-34.1. Contract; coverage](40A-10-34.1.md) · 362 words
+- [N.J.S.A. 40A:10-34.2. Premiums or charges; employee contribution; retired employees](40A-10-34.2.md) · 179 words
+- [N.J.S.A. 40A:10-34.3. Retired employees with 25 years or more service; premiums](40A-10-34.3.md) · 81 words
+- [N.J.S.A. 40A:10-35. Statutes repealed](40A-10-35.md) · 53 words
+- [N.J.S.A. 40A:10-36. Joint insurance fund; definitions](40A-10-36.md) · 405 words
+- [N.J.S.A. 40A:10-36.1. "Local unit" for purposes of C.40A:10-36 et seq](40A-10-36.1.md) · 32 words
+- [N.J.S.A. 40A:10-36.2. Establishment of joint insurance revolving fund, use of appropriated moneys](40A-10-36.2.md) · 133 words
+- [N.J.S.A. 40A:10-36.3. Definitions relative to non-profit housing entities and joint insurance funds](40A-10-36.3.md) · 353 words
+- [N.J.S.A. 40A:10-37. Insurance fund commissioners; appointment, terms, compensation](40A-10-37.md) · 401 words
+- [N.J.S.A. 40A:10-38. Powers, authority](40A-10-38.md) · 848 words
+- [N.J.S.A. 40A:10-38.1. Commissioners; additional powers, environmental insurance](40A-10-38.1.md) · 150 words
+- [N.J.S.A. 40A:10-38.2. Definitions](40A-10-38.2.md) · 79 words
+- [N.J.S.A. 40A:10-38.3. Bylaws, plan of risk management; filing proof of approval](40A-10-38.3.md) · 152 words
+- [N.J.S.A. 40A:10-38.4. Issuance of bonds; adoption of bond resolution](40A-10-38.4.md) · 255 words
+- [N.J.S.A. 40A:10-38.5. Bonds](40A-10-38.5.md) · 169 words
+- [N.J.S.A. 40A:10-38.6. Sale of bonds](40A-10-38.6.md) · 28 words
+- [N.J.S.A. 40A:10-38.7. Bond resolution adoption; publication](40A-10-38.7.md) · 333 words
+- [N.J.S.A. 40A:10-38.8. Negotiability of bonds](40A-10-38.8.md) · 83 words
+- [N.J.S.A. 40A:10-38.9. Payment of bonds; powers of joint insurance fund](40A-10-38.9.md) · 557 words
+- [N.J.S.A. 40A:10-38.10. Appointment of trustee, duties, powers, fees](40A-10-38.10.md) · 568 words
+- [N.J.S.A. 40A:10-38.11. Appointment of receiver](40A-10-38.11.md) · 194 words
+- [N.J.S.A. 40A:10-38.12. Immunity of commissioners; nonliability of State](40A-10-38.12.md) · 207 words
+- [N.J.S.A. 40A:10-38.13. Insurance producers](40A-10-38.13.md) · 190 words
+- [N.J.S.A. 40A:10-38.14. Joint insurance fund to maintain Internet website; contents](40A-10-38.14.md) · 430 words
+- [N.J.S.A. 40A:10-38.15. Claims experience information provided by joint insurance fund](40A-10-38.15.md) · 163 words
+- [N.J.S.A. 40A:10-39. Bylaws for joint insurance fund](40A-10-39.md) · 253 words
+- [N.J.S.A. 40A:10-40. Plan of risk management](40A-10-40.md) · 136 words
+- [N.J.S.A. 40A:10-40.1. Participation in joint cash management and investment program](40A-10-40.1.md) · 144 words
+- [N.J.S.A. 40A:10-41. Approval of bylaws and plan of risk management](40A-10-41.md) · 450 words
+- [N.J.S.A. 40A:10-42. Provision of insurance coverage after approval](40A-10-42.md) · 47 words
+- [N.J.S.A. 40A:10-43. Commissioners may amend bylaws, approval by Commissioner of Insurance](40A-10-43.md) · 445 words
+- [N.J.S.A. 40A:10-44. Suspension, termination, assumption of control or other action by Commissioner; grounds](40A-10-44.md) · 145 words
+- [N.J.S.A. 40A:10-45. Filing of agreements or contracts](40A-10-45.md) · 40 words
+- [N.J.S.A. 40A:10-46. Annual audit; submission of copies](40A-10-46.md) · 81 words
+- [N.J.S.A. 40A:10-47. Examinations of funds by commissioner of insurance; payment of expenses](40A-10-47.md) · 30 words
+- [N.J.S.A. 40A:10-48. Joint insurance fund not insurance company or insurer and activities not transaction of insurance nor doing insurance business; inapplicability of insurance laws](40A-10-48.md) · 69 words
+- [N.J.S.A. 40A:10-49. Rules and regulations](40A-10-49.md) · 88 words
+- [N.J.S.A. 40A:10-50. "Local unit" includes county vocational school](40A-10-50.md) · 26 words
+- [N.J.S.A. 40A:10-51. "Local unit" includes county college](40A-10-51.md) · 25 words
+- [N.J.S.A. 40A:10-52. Joint insurance for municipality, school district](40A-10-52.md) · 146 words
+- [N.J.S.A. 40A:10-53. Joint insurance for municipality, all purpose regional, consolidated school district](40A-10-53.md) · 131 words
+- [N.J.S.A. 40A:10-54. Joint insurance for municipality, limited purpose regional school district](40A-10-54.md) · 130 words
+- [N.J.S.A. 40A:10-55. Additional joint insurance for municipality, limited purpose regional school district, other district](40A-10-55.md) · 124 words
+- [N.J.S.A. 40A:10-56. Joint insurance for municipality, county vocational school district](40A-10-56.md) · 125 words
+- [N.J.S.A. 40A:10-57. Additional joint insurance for municipality, county vocational school district, other district](40A-10-57.md) · 119 words
+- [N.J.S.A. 40A:10-58. Contracts for insurance](40A-10-58.md) · 29 words

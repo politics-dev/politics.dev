@@ -1,0 +1,138 @@
+# N.J.S.A. 13:1D
+
+New Jersey Statutes, Title 13. Conservation And Development--Parks And Reservations, chapter 1D. Code id: `us-nj/statutes`. 134 sections, 43,612 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 13:1D-1. Reorganization of department of conservation and economic development](13-1D-1.md) · 57 words
+- [N.J.S.A. 13:1D-2. Continuation of functions](13-1D-2.md) · 45 words
+- [N.J.S.A. 13:1D-3. Division of marine services; natural resource council](13-1D-3.md) · 87 words
+- [N.J.S.A. 13:1D-4. Division of fish, game and shell fisheries; fish and game council; shell fisheries council](13-1D-4.md) · 221 words
+- [N.J.S.A. 13:1D-5. Division of environmental quality](13-1D-5.md) · 108 words
+- [N.J.S.A. 13:1D-6. Director of division of environmental quality](13-1D-6.md) · 73 words
+- [N.J.S.A. 13:1D-7. Department of health, transfer of certain functions; clean air council; clean water council; commission on radiation protection](13-1D-7.md) · 472 words
+- [N.J.S.A. 13:1D-8. Department of agriculture; transfer of certain functions](13-1D-8.md) · 62 words
+- [N.J.S.A. 13:1D-9. Powers of department](13-1D-9.md) · 1,512 words
+- [N.J.S.A. 13:1D-9.1. Definitions](13-1D-9.1.md) · 104 words
+- [N.J.S.A. 13:1D-9.2. Report on department fees, requirements](13-1D-9.2.md) · 418 words
+- [N.J.S.A. 13:1D-9.3. Environmental Program Fee Fund](13-1D-9.3.md) · 218 words
+- [N.J.S.A. 13:1D-9.4. New Jersey "Landowner of the Year" award program](13-1D-9.4.md) · 174 words
+- [N.J.S.A. 13:1D-9.5. Community garden grant program established](13-1D-9.5.md) · 408 words
+- [N.J.S.A. 13:1D-9.6. Findings, declarations](13-1D-9.6.md) · 146 words
+- [N.J.S.A. 13:1D-9.7. "Sustainable New Jersey Fund" established; definition](13-1D-9.7.md) · 245 words
+- [N.J.S.A. 13:1D-9.8. Sustainable New Jersey Fund, annually credited, appropriations](13-1D-9.8.md) · 136 words
+- [N.J.S.A. 13:1D-10. Division of economic development; economic development council; New Jersey Area Redevelopment Authority; department of institutions and agencies; veterans' services council](13-1D-10.md) · 336 words
+- [N.J.S.A. 13:1D-11. Transfer of appropriations, grants and other moneys](13-1D-11.md) · 175 words
+- [N.J.S.A. 13:1D-12. Transfer of employees](13-1D-12.md) · 162 words
+- [N.J.S.A. 13:1D-13. Employee's tenure rights](13-1D-13.md) · 40 words
+- [N.J.S.A. 13:1D-13.1. Unclassified titles](13-1D-13.1.md) · 184 words
+- [N.J.S.A. 13:1D-13.2. Reinstatement to classified service](13-1D-13.2.md) · 176 words
+- [N.J.S.A. 13:1D-13.3. Classified and senior executive service](13-1D-13.3.md) · 400 words
+- [N.J.S.A. 13:1D-14. Transfer of records and equipment](13-1D-14.md) · 147 words
+- [N.J.S.A. 13:1D-15. Orders, rules, regulations](13-1D-15.md) · 145 words
+- [N.J.S.A. 13:1D-16. Actions and proceedings](13-1D-16.md) · 225 words
+- [N.J.S.A. 13:1D-17. Reports and certifications](13-1D-17.md) · 85 words
+- [N.J.S.A. 13:1D-18. References in laws, regulations, contracts, etc.; to other agencies](13-1D-18.md) · 1,008 words
+- [N.J.S.A. 13:1D-18.1. Use of terms](13-1D-18.1.md) · 193 words
+- [N.J.S.A. 13:1D-18.2. References deemed to refer to Tidelands Resource Council](13-1D-18.2.md) · 121 words
+- [N.J.S.A. 13:1D-18.3. Office of Recycling](13-1D-18.3.md) · 219 words
+- [N.J.S.A. 13:1D-19. Repealer](13-1D-19.md) · 25 words
+- [N.J.S.A. 13:1D-29. Definitions](13-1D-29.md) · 228 words
+- [N.J.S.A. 13:1D-30. Application for construction permits; review; request for additional information](13-1D-30.md) · 92 words
+- [N.J.S.A. 13:1D-31. Application for construction permit; approval conditioning or disapproval; time period](13-1D-31.md) · 76 words
+- [N.J.S.A. 13:1D-32. Failure to take action within time period; application deemed approved](13-1D-32.md) · 67 words
+- [N.J.S.A. 13:1D-33. Rules, regulations; "Environmental Services Fund;" fees](13-1D-33.md) · 216 words
+- [N.J.S.A. 13:1D-34. Monthly bulletin](13-1D-34.md) · 29 words
+- [N.J.S.A. 13:1D-35. Short title](13-1D-35.md) · 20 words
+- [N.J.S.A. 13:1D-36. Findings, declarations](13-1D-36.md) · 608 words
+- [N.J.S.A. 13:1D-37. Definitions](13-1D-37.md) · 1,188 words
+- [N.J.S.A. 13:1D-38. Office of Pollution Prevention established; programs; reports](13-1D-38.md) · 271 words
+- [N.J.S.A. 13:1D-40. Rules, regulations](13-1D-40.md) · 999 words
+- [N.J.S.A. 13:1D-41. Information required in pollution prevention plan](13-1D-41.md) · 2,343 words
+- [N.J.S.A. 13:1D-42. Preparation of pollution prevention plan, submission of summary; progress reports](13-1D-42.md) · 647 words
+- [N.J.S.A. 13:1D-43. Department authorized to require submission of pollution prevention plan, summary, progress report](13-1D-43.md) · 559 words
+- [N.J.S.A. 13:1D-44. Department may direct owner of non-priority industrial facility to submit pollution prevention plan, summary, progress report](13-1D-44.md) · 617 words
+- [N.J.S.A. 13:1D-45. Department research on pollution prevention trends](13-1D-45.md) · 141 words
+- [N.J.S.A. 13:1D-46. Department may enter industrial facility to obtain information about pollution prevention practices](13-1D-46.md) · 117 words
+- [N.J.S.A. 13:1D-47. Omission of trade secrets from pollution plan, summary](13-1D-47.md) · 1,232 words
+- [N.J.S.A. 13:1D-48. Designation of priority industrial facilities to receive permit](13-1D-48.md) · 322 words
+- [N.J.S.A. 13:1D-49. Violations, penalties](13-1D-49.md) · 863 words
+- [N.J.S.A. 13:1D-50. "Pollution Prevention Fund" established](13-1D-50.md) · 111 words
+- [N.J.S.A. 13:1D-51. Definitions](13-1D-51.md) · 279 words
+- [N.J.S.A. 13:1D-52. Conditions for conveyance of lands; fees](13-1D-52.md) · 669 words
+- [N.J.S.A. 13:1D-53. Notice of public hearing](13-1D-53.md) · 163 words
+- [N.J.S.A. 13:1D-54. Information included in notices](13-1D-54.md) · 224 words
+- [N.J.S.A. 13:1D-55. Submission of summary, transcripts of public hearing](13-1D-55.md) · 113 words
+- [N.J.S.A. 13:1D-56. Valuation of lands; terms as covenants running with the land](13-1D-56.md) · 785 words
+- [N.J.S.A. 13:1D-57. Disposition of proceeds; management of lands](13-1D-57.md) · 174 words
+- [N.J.S.A. 13:1D-58. Nonapplicability of C.13:1D-51 et seq.; hearing, determination](13-1D-58.md) · 590 words
+- [N.J.S.A. 13:1D-64. "Antifreeze" defined](13-1D-64.md) · 46 words
+- [N.J.S.A. 13:1D-65. Addition of bittering agent required](13-1D-65.md) · 120 words
+- [N.J.S.A. 13:1D-66. Immunity from liability](13-1D-66.md) · 109 words
+- [N.J.S.A. 13:1D-67. Inapplicability](13-1D-67.md) · 47 words
+- [N.J.S.A. 13:1D-68. Violations, penalties relative to violations of C.13:1D-65](13-1D-68.md) · 125 words
+- [N.J.S.A. 13:1D-69. Construction of act relative to C.13:1D-65](13-1D-69.md) · 48 words
+- [N.J.S.A. 13:1D-70. Tax credits, low embodied carbon concrete, Department of Environmental Protection, Division of Taxation, Department of the Treasury; report to Governor, Legislature; definitions](13-1D-70.md) · 693 words
+- [N.J.S.A. 13:1D-71. Definitions](13-1D-71.md) · 45 words
+- [N.J.S.A. 13:1D-72. Management of PFAS, education, and reporting to the Governor and Legislature](13-1D-72.md) · 260 words
+- [N.J.S.A. 13:1D-73. PFAS-related research, monitoring, and environmental testing](13-1D-73.md) · 325 words
+- [N.J.S.A. 13:1D-101. Checklist of requirements; permit defined](13-1D-101.md) · 429 words
+- [N.J.S.A. 13:1D-102. Reliance on checklists; applications deemed complete; construction of section](13-1D-102.md) · 413 words
+- [N.J.S.A. 13:1D-103. Applicants advised and informed by department](13-1D-103.md) · 88 words
+- [N.J.S.A. 13:1D-104. Guidance provided, pre-application conference](13-1D-104.md) · 238 words
+- [N.J.S.A. 13:1D-105. Classification system for permits](13-1D-105.md) · 98 words
+- [N.J.S.A. 13:1D-106. Review schedules for classes of permits](13-1D-106.md) · 301 words
+- [N.J.S.A. 13:1D-107. Level of review, identification](13-1D-107.md) · 84 words
+- [N.J.S.A. 13:1D-108. Publication of information on classes and review](13-1D-108.md) · 183 words
+- [N.J.S.A. 13:1D-108.1. Biotechnology Permit Acceleration Task Force](13-1D-108.1.md) · 361 words
+- [N.J.S.A. 13:1D-109. Reports on application dispositions](13-1D-109.md) · 432 words
+- [N.J.S.A. 13:1D-110. Evaluation of applications, notice of deficiencies; definitions](13-1D-110.md) · 158 words
+- [N.J.S.A. 13:1D-111. Technical manual for each class of permit, requirements](13-1D-111.md) · 247 words
+- [N.J.S.A. 13:1D-112. Effect of technical manual on filed applications; revisions](13-1D-112.md) · 215 words
+- [N.J.S.A. 13:1D-113. Availability of copies; fees](13-1D-113.md) · 40 words
+- [N.J.S.A. 13:1D-114. Information on permit applications](13-1D-114.md) · 288 words
+- [N.J.S.A. 13:1D-114.1. Use of permit fee revenues to fund permit management staff](13-1D-114.1.md) · 80 words
+- [N.J.S.A. 13:1D-115. Semi-annual informational reports](13-1D-115.md) · 297 words
+- [N.J.S.A. 13:1D-115.1. Annual report to Legislature](13-1D-115.1.md) · 64 words
+- [N.J.S.A. 13:1D-116. Continuing education seminars; fees; definitions](13-1D-116.md) · 401 words
+- [N.J.S.A. 13:1D-117. Record of attendees; conduct by qualified entity](13-1D-117.md) · 103 words
+- [N.J.S.A. 13:1D-118. Cooperation of professional licensing boards](13-1D-118.md) · 17 words
+- [N.J.S.A. 13:1D-119. Reports on backlogs of review of permit applications](13-1D-119.md) · 268 words
+- [N.J.S.A. 13:1D-120. Findings, declarations](13-1D-120.md) · 289 words
+- [N.J.S.A. 13:1D-121. Definitions](13-1D-121.md) · 395 words
+- [N.J.S.A. 13:1D-122. Schedule for payment of fees](13-1D-122.md) · 335 words
+- [N.J.S.A. 13:1D-123. Inapplicability of act](13-1D-123.md) · 28 words
+- [N.J.S.A. 13:1D-124. Rules, regulations](13-1D-124.md) · 51 words
+- [N.J.S.A. 13:1D-125. Findings, declarations relative to enforcement of environmental laws](13-1D-125.md) · 489 words
+- [N.J.S.A. 13:1D-126. Definitions](13-1D-126.md) · 390 words
+- [N.J.S.A. 13:1D-127. Minor violations](13-1D-127.md) · 528 words
+- [N.J.S.A. 13:1D-128. Failure to correct violation](13-1D-128.md) · 73 words
+- [N.J.S.A. 13:1D-129. Rules, regulations; violation designation](13-1D-129.md) · 494 words
+- [N.J.S.A. 13:1D-130. Voluntary disclosure; nonimposition of penalty](13-1D-130.md) · 109 words
+- [N.J.S.A. 13:1D-131. Violation procedures prior to adopted rules, regulations](13-1D-131.md) · 184 words
+- [N.J.S.A. 13:1D-132. Report, contents; recommendations](13-1D-132.md) · 167 words
+- [N.J.S.A. 13:1D-133. Rules, regulations; submission to Legislature](13-1D-133.md) · 142 words
+- [N.J.S.A. 13:1D-134. Findings, declarations relative to development, promotion of energy, environmental technology](13-1D-134.md) · 638 words
+- [N.J.S.A. 13:1D-135. Definitions relative to development, promotion of energy, environmental technology](13-1D-135.md) · 130 words
+- [N.J.S.A. 13:1D-136. Performance partnership agreement](13-1D-136.md) · 830 words
+- [N.J.S.A. 13:1D-137. Reciprocal environmental technology agreements](13-1D-137.md) · 178 words
+- [N.J.S.A. 13:1D-138. Rules, regulations adopted by DEP](13-1D-138.md) · 131 words
+- [N.J.S.A. 13:1D-139. Regulated universe of business entities](13-1D-139.md) · 210 words
+- [N.J.S.A. 13:1D-140. Regulation prior to operative date](13-1D-140.md) · 102 words
+- [N.J.S.A. 13:1D-141. Temporary regulations](13-1D-141.md) · 252 words
+- [N.J.S.A. 13:1D-144. Definitions relative to smart growth in DEP and expedited permits](13-1D-144.md) · 318 words
+- [N.J.S.A. 13:1D-145. Division of Smart Growth established in DEP](13-1D-145.md) · 1,728 words
+- [N.J.S.A. 13:1D-146. Additional provisions concerning expedited permit mechanisms](13-1D-146.md) · 1,286 words
+- [N.J.S.A. 13:1D-147. Construction of act relative to preservation area of Highlands Region](13-1D-147.md) · 51 words
+- [N.J.S.A. 13:1D-148. "Environmental Stewardship Program."](13-1D-148.md) · 648 words
+- [N.J.S.A. 13:1D-149. Study of availability and efficiency of blue and green roofs as stormwater management tools](13-1D-149.md) · 48 words
+- [N.J.S.A. 13:1D-150. Findings, declarations relative to public access](13-1D-150.md) · 581 words
+- [N.J.S.A. 13:1D-151. Regulations to be consistent with the public trust doctrine](13-1D-151.md) · 143 words
+- [N.J.S.A. 13:1D-152. On-site public access may be restricted](13-1D-152.md) · 350 words
+- [N.J.S.A. 13:1D-153. Criteria for departmental approval](13-1D-153.md) · 406 words
+- [N.J.S.A. 13:1D-154. Public access to marinas](13-1D-154.md) · 896 words
+- [N.J.S.A. 13:1D-155. Reasons for restriction of public access](13-1D-155.md) · 54 words
+- [N.J.S.A. 13:1D-156. Rules, regulations](13-1D-156.md) · 30 words
+- [N.J.S.A. 13:1D-157. Findings, declarations relative to impact of pollution on overburdened communities](13-1D-157.md) · 293 words · featured: Environmental justice law
+- [N.J.S.A. 13:1D-158. Definitions relative to impact of pollution on overburdened communities](13-1D-158.md) · 669 words · featured: Environmental justice law
+- [N.J.S.A. 13:1D-159. List of overburdened communities on website](13-1D-159.md) · 68 words · featured: Environmental justice law
+- [N.J.S.A. 13:1D-160. Requirements for permit applicants](13-1D-160.md) · 1,356 words · featured: Environmental justice law
+- [N.J.S.A. 13:1D-161. Rules, regulations](13-1D-161.md) · 49 words · featured: Environmental justice law

@@ -1,0 +1,69 @@
+# N.J.S.A. 2A:4A
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 4A. Code id: `us-nj/statutes`. 65 sections, 25,482 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:4A-20. Short title](2A-4A-20.md) · 18 words
+- [N.J.S.A. 2A:4A-21. Purposes](2A-4A-21.md) · 608 words
+- [N.J.S.A. 2A:4A-22. General definitions](2A-4A-22.md) · 333 words
+- [N.J.S.A. 2A:4A-23. Definition of delinquency](2A-4A-23.md) · 409 words
+- [N.J.S.A. 2A:4A-24. Exclusive jurisdiction of the court and nature of jurisdiction](2A-4A-24.md) · 238 words
+- [N.J.S.A. 2A:4A-25. Transfer from other courts](2A-4A-25.md) · 106 words
+- [N.J.S.A. 2A:4A-26.1. Filing motion seeking waiver of jurisdiction; hearing](2A-4A-26.1.md) · 1,349 words
+- [N.J.S.A. 2A:4A-27. Referral to other court at election of juvenile](2A-4A-27.md) · 430 words
+- [N.J.S.A. 2A:4A-28. Effect of referral to other court](2A-4A-28.md) · 54 words
+- [N.J.S.A. 2A:4A-29. Use of juvenile's testimony at referral hearing](2A-4A-29.md) · 48 words
+- [N.J.S.A. 2A:4A-30. Complaints and petitions](2A-4A-30.md) · 247 words
+- [N.J.S.A. 2A:4A-31. Taking into custody](2A-4A-31.md) · 241 words
+- [N.J.S.A. 2A:4A-32. Short-term custody](2A-4A-32.md) · 380 words
+- [N.J.S.A. 2A:4A-33. Taking into custody; notice to parents](2A-4A-33.md) · 27 words
+- [N.J.S.A. 2A:4A-34. Criteria for placing juvenile in detention](2A-4A-34.md) · 774 words
+- [N.J.S.A. 2A:4A-35. Release of juvenile on own recognizance](2A-4A-35.md) · 145 words
+- [N.J.S.A. 2A:4A-36. Detention of waiver cases](2A-4A-36.md) · 263 words
+- [N.J.S.A. 2A:4A-37. Place of detention or shelter](2A-4A-37.md) · 1,161 words
+- [N.J.S.A. 2A:4A-38. Detention hearing](2A-4A-38.md) · 551 words
+- [N.J.S.A. 2A:4A-39. Right to counsel](2A-4A-39.md) · 300 words
+- [N.J.S.A. 2A:4A-40. Rights of juveniles](2A-4A-40.md) · 70 words
+- [N.J.S.A. 2A:4A-41. Dispositional hearing](2A-4A-41.md) · 146 words
+- [N.J.S.A. 2A:4A-42. Predispositional evaluation](2A-4A-42.md) · 465 words
+- [N.J.S.A. 2A:4A-43. Disposition of delinquency cases](2A-4A-43.md) · 2,225 words
+- [N.J.S.A. 2A:4A-43.1. Certain juveniles to submit to serological tests](2A-4A-43.1.md) · 93 words
+- [N.J.S.A. 2A:4A-43.2. Additional penalty for juvenile adjudicated delinquent](2A-4A-43.2.md) · 140 words
+- [N.J.S.A. 2A:4A-43.4. Orders for certain serological testing of juveniles required under certain circumstances](2A-4A-43.4.md) · 732 words
+- [N.J.S.A. 2A:4A-44. Incarceration - Aggravating and mitigating factors](2A-4A-44.md) · 2,767 words
+- [N.J.S.A. 2A:4A-44.1. State incarceration of juveniles in county juvenile detention facilities](2A-4A-44.1.md) · 170 words
+- [N.J.S.A. 2A:4A-44.2. Application of public health emergency credits to juvenile](2A-4A-44.2.md) · 510 words
+- [N.J.S.A. 2A:4A-44.3. Identification of juveniles scheduled for release](2A-4A-44.3.md) · 299 words
+- [N.J.S.A. 2A:4A-44.4. Actions of prosecutor, Attorney General](2A-4A-44.4.md) · 253 words
+- [N.J.S.A. 2A:4A-45. Retention of jurisdiction](2A-4A-45.md) · 157 words
+- [N.J.S.A. 2A:4A-46. Disposition of juvenile-family crisis](2A-4A-46.md) · 110 words
+- [N.J.S.A. 2A:4A-47. Termination of orders of disposition](2A-4A-47.md) · 333 words
+- [N.J.S.A. 2A:4A-48. Effect of disposition](2A-4A-48.md) · 73 words
+- [N.J.S.A. 2A:4A-60. Disclosure of juvenile information; penalties for disclosure](2A-4A-60.md) · 1,942 words
+- [N.J.S.A. 2A:4A-60.1. Juvenile information, records; rules governing disclosure adoption](2A-4A-60.1.md) · 53 words
+- [N.J.S.A. 2A:4A-60.2. Disclosure, use of juvenile's statement made in course of screening](2A-4A-60.2.md) · 90 words
+- [N.J.S.A. 2A:4A-60.3. Disclosure of juvenile's information to court; conditions](2A-4A-60.3.md) · 119 words
+- [N.J.S.A. 2A:4A-61. Fingerprint records; photographs of juveniles](2A-4A-61.md) · 390 words
+- [N.J.S.A. 2A:4A-62. Sealing of records](2A-4A-62.md) · 534 words
+- [N.J.S.A. 2A:4A-70. County court intake services](2A-4A-70.md) · 386 words
+- [N.J.S.A. 2A:4A-71. Review and processing of complaints](2A-4A-71.md) · 387 words
+- [N.J.S.A. 2A:4A-71.1. Diversionary programs for certain juveniles](2A-4A-71.1.md) · 323 words
+- [N.J.S.A. 2A:4A-72. Recommendation of diversion](2A-4A-72.md) · 263 words
+- [N.J.S.A. 2A:4A-73. Diverting complaints](2A-4A-73.md) · 105 words
+- [N.J.S.A. 2A:4A-74. Court intake service conference](2A-4A-74.md) · 962 words
+- [N.J.S.A. 2A:4A-75. Juvenile conference committees](2A-4A-75.md) · 319 words
+- [N.J.S.A. 2A:4A-76. Juvenile-family crisis intervention units established](2A-4A-76.md) · 140 words
+- [N.J.S.A. 2A:4A-77. Call service to attend and stabilize juvenile-family crises; referrals; information; form](2A-4A-77.md) · 204 words
+- [N.J.S.A. 2A:4A-78. Intervention unit response](2A-4A-78.md) · 129 words
+- [N.J.S.A. 2A:4A-79. Intervention unit training and skills](2A-4A-79.md) · 163 words
+- [N.J.S.A. 2A:4A-80. Law enforcement referral](2A-4A-80.md) · 179 words
+- [N.J.S.A. 2A:4A-81. Other referrals](2A-4A-81.md) · 153 words
+- [N.J.S.A. 2A:4A-82. Juvenile-family crisis stabilized](2A-4A-82.md) · 73 words
+- [N.J.S.A. 2A:4A-83. Juvenile-family crisis referral to the court; continuing crisis](2A-4A-83.md) · 108 words
+- [N.J.S.A. 2A:4A-84. Juvenile-family crisis recommendations](2A-4A-84.md) · 39 words
+- [N.J.S.A. 2A:4A-85. Parent with a substance use disorder](2A-4A-85.md) · 320 words
+- [N.J.S.A. 2A:4A-86. Juvenile-family crisis hearing; disposition](2A-4A-86.md) · 248 words
+- [N.J.S.A. 2A:4A-87. Juvenile-family crisis referral to courts; out of home placement](2A-4A-87.md) · 289 words
+- [N.J.S.A. 2A:4A-88. Temporary placement](2A-4A-88.md) · 93 words
+- [N.J.S.A. 2A:4A-89. Out-of-home placement hearing](2A-4A-89.md) · 555 words
+- [N.J.S.A. 2A:4A-90. Long-term placement](2A-4A-90.md) · 96 words
+- [N.J.S.A. 2A:4A-92. "Court Appointed Special Advocate" (CASA) program](2A-4A-92.md) · 595 words

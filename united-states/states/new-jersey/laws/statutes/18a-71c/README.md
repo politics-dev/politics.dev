@@ -1,0 +1,117 @@
+# N.J.S.A. 18A:71C
+
+New Jersey Statutes, Title 18A. Education, chapter 71C. Code id: `us-nj/statutes`. 113 sections, 19,504 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:71C-1. Administration by the authority](18A-71C-1.md) · 159 words
+- [N.J.S.A. 18A:71C-2. Application; grounds for approval](18A-71C-2.md) · 80 words
+- [N.J.S.A. 18A:71C-3. Approval and granting of federal loan](18A-71C-3.md) · 199 words
+- [N.J.S.A. 18A:71C-4. Federal loan evidenced by note; interest rate; method of payment; security](18A-71C-4.md) · 116 words
+- [N.J.S.A. 18A:71C-5. Extension and refinancing of federal loans](18A-71C-5.md) · 66 words
+- [N.J.S.A. 18A:71C-6. Purchase of notes](18A-71C-6.md) · 127 words
+- [N.J.S.A. 18A:71C-7. Falsely securing federal loan a misdemeanor; penalty](18A-71C-7.md) · 75 words
+- [N.J.S.A. 18A:71C-8. Repayment Compromises, modifications and other determinations made by authority](18A-71C-8.md) · 269 words
+- [N.J.S.A. 18A:71C-9. Contracts, promissory notes, made by minor, valid and binding](18A-71C-9.md) · 168 words
+- [N.J.S.A. 18A:71C-10. Deduction of overdue student loan payments from wages of employees of the state, institution of higher education and public authorities](18A-71C-10.md) · 270 words
+- [N.J.S.A. 18A:71C-11. Regulations](18A-71C-11.md) · 81 words
+- [N.J.S.A. 18A:71C-12. Deduction of overdue student loan payments from wages of county and municipal employees](18A-71C-12.md) · 98 words
+- [N.J.S.A. 18A:71C-13. Guidelines for payment of arrearages](18A-71C-13.md) · 77 words
+- [N.J.S.A. 18A:71C-14. Deduction of overdue student loan payments from wages of certain boards or authorities](18A-71C-14.md) · 157 words
+- [N.J.S.A. 18A:71C-15. Guidelines for payment of arrearages](18A-71C-15.md) · 91 words
+- [N.J.S.A. 18A:71C-16. Deduction of overdue student loan payments from wages of employees of the private sector](18A-71C-16.md) · 236 words
+- [N.J.S.A. 18A:71C-17. Lien not treated as wage execution](18A-71C-17.md) · 54 words
+- [N.J.S.A. 18A:71C-18. Exchange of information with other State departments and agencies](18A-71C-18.md) · 260 words
+- [N.J.S.A. 18A:71C-19. Professional or occupational misconduct](18A-71C-19.md) · 176 words
+- [N.J.S.A. 18A:71C-20. Deductions of overdue payments from State lottery winnings](18A-71C-20.md) · 467 words
+- [N.J.S.A. 18A:71C-21. College loans to assist state students loan program](18A-71C-21.md) · 86 words
+- [N.J.S.A. 18A:71C-21.1. Annual report on NJCLASS Loan Program](18A-71C-21.1.md) · 300 words
+- [N.J.S.A. 18A:71C-21.2. Development of student loan comparison information document](18A-71C-21.2.md) · 312 words
+- [N.J.S.A. 18A:71C-22. College loans to assist State Students Loan Fund](18A-71C-22.md) · 275 words
+- [N.J.S.A. 18A:71C-23. Eligible borrower](18A-71C-23.md) · 157 words
+- [N.J.S.A. 18A:71C-24. Eligible institution](18A-71C-24.md) · 70 words
+- [N.J.S.A. 18A:71C-25. Maximum loan amounts](18A-71C-25.md) · 220 words
+- [N.J.S.A. 18A:71C-26. Accrual of interest; payment](18A-71C-26.md) · 59 words
+- [N.J.S.A. 18A:71C-27. Student eligibility](18A-71C-27.md) · 203 words
+- [N.J.S.A. 18A:71C-28. Limitations on program; fees](18A-71C-28.md) · 123 words
+- [N.J.S.A. 18A:71C-29. Certain actions prohibited concerning NJCLASS loans](18A-71C-29.md) · 210 words
+- [N.J.S.A. 18A:71C-30. Act not to affect higher education student assistance fund](18A-71C-30.md) · 49 words
+- [N.J.S.A. 18A:71C-31. Falsely securing State loan; crime](18A-71C-31.md) · 73 words
+- [N.J.S.A. 18A:71C-31.1. Discharge of student loan in case of death of borrower](18A-71C-31.1.md) · 81 words
+- [N.J.S.A. 18A:71C-31.2. Discharge of student loan in case of total, permanent disability of borrower](18A-71C-31.2.md) · 174 words
+- [N.J.S.A. 18A:71C-31.3. Deferment of student loan payments due to temporary total disability](18A-71C-31.3.md) · 202 words
+- [N.J.S.A. 18A:71C-31.4. Repayment Assistance Program](18A-71C-31.4.md) · 270 words
+- [N.J.S.A. 18A:71C-31.5. Household Income Affordable Repayment Plan](18A-71C-31.5.md) · 370 words
+- [N.J.S.A. 18A:71C-31.6. Funding for programs included in bond indentures](18A-71C-31.6.md) · 128 words
+- [N.J.S.A. 18A:71C-31.7. Regulations](18A-71C-31.7.md) · 29 words
+- [N.J.S.A. 18A:71C-31.8. NJCLASS loan determined to be in default; settlement agreement](18A-71C-31.8.md) · 411 words
+- [N.J.S.A. 18A:71C-32. Definitions](18A-71C-32.md) · 671 words
+- [N.J.S.A. 18A:71C-33. Primary care practitioner loan redemption program established](18A-71C-33.md) · 46 words
+- [N.J.S.A. 18A:71C-34. Eligibility for participation in program](18A-71C-34.md) · 88 words
+- [N.J.S.A. 18A:71C-34.1. Designation of additional health care fields](18A-71C-34.1.md) · 40 words
+- [N.J.S.A. 18A:71C-35. Ranking of State designated underserved areas](18A-71C-35.md) · 310 words
+- [N.J.S.A. 18A:71C-35.1. Criteria for an approved site](18A-71C-35.1.md) · 314 words
+- [N.J.S.A. 18A:71C-35.2. Information for publication on authority website](18A-71C-35.2.md) · 105 words
+- [N.J.S.A. 18A:71C-36. Entry into program; agreements](18A-71C-36.md) · 267 words
+- [N.J.S.A. 18A:71C-36.1. Performance standards for program participants](18A-71C-36.1.md) · 182 words
+- [N.J.S.A. 18A:71C-37. Redemption limits; service](18A-71C-37.md) · 372 words
+- [N.J.S.A. 18A:71C-37.1. Reimbursement payments for tax liability of participant](18A-71C-37.1.md) · 86 words
+- [N.J.S.A. 18A:71C-38. Probationary period](18A-71C-38.md) · 243 words
+- [N.J.S.A. 18A:71C-39. Matching of participants with areas](18A-71C-39.md) · 81 words
+- [N.J.S.A. 18A:71C-40. Selection of participants; priority](18A-71C-40.md) · 270 words
+- [N.J.S.A. 18A:71C-41. Nullification of agreement](18A-71C-41.md) · 104 words
+- [N.J.S.A. 18A:71C-42. Death or permanent disability of participant](18A-71C-42.md) · 100 words
+- [N.J.S.A. 18A:71C-43. Conviction of crime; gross negligence; breach of performance standards; failure to repay; penalties](18A-71C-43.md) · 245 words
+- [N.J.S.A. 18A:71C-43.1. False, misleading information, fourth degree crime](18A-71C-43.1.md) · 33 words
+- [N.J.S.A. 18A:71C-44. National Health Service Corps Loan Repayment Program participants ineligible](18A-71C-44.md) · 43 words
+- [N.J.S.A. 18A:71C-46. Recruitment](18A-71C-46.md) · 67 words
+- [N.J.S.A. 18A:71C-46.1. Availability of information](18A-71C-46.1.md) · 36 words
+- [N.J.S.A. 18A:71C-47. Federal funds](18A-71C-47.md) · 23 words
+- [N.J.S.A. 18A:71C-48. Rules and regulations](18A-71C-48.md) · 33 words
+- [N.J.S.A. 18A:71C-48.1. Annual report requirements](18A-71C-48.1.md) · 216 words
+- [N.J.S.A. 18A:71C-49. OB/GYN student loan expense reimbursement program](18A-71C-49.md) · 243 words
+- [N.J.S.A. 18A:71C-50. Short title](18A-71C-50.md) · 18 words
+- [N.J.S.A. 18A:71C-51. Findings, declarations relative to the Nursing Faculty Loan Redemption Program](18A-71C-51.md) · 426 words
+- [N.J.S.A. 18A:71C-52. Definitions relative to the Nursing Faculty Loan Redemption Program](18A-71C-52.md) · 153 words
+- [N.J.S.A. 18A:71C-53. Nursing Faculty Loan Redemption Program established](18A-71C-53.md) · 171 words
+- [N.J.S.A. 18A:71C-54. Eligibility for participation in program](18A-71C-54.md) · 109 words
+- [N.J.S.A. 18A:71C-55. Application to authority for loan redemption](18A-71C-55.md) · 177 words
+- [N.J.S.A. 18A:71C-55.1. Nursing Faculty Loan Redemption Program, shall not exceed $50,000 per program participant](18A-71C-55.1.md) · 132 words
+- [N.J.S.A. 18A:71C-55.2. Higher Education Student Assistance Authority, Nursing Faculty Loan Redemption Program, information, awareness promotion](18A-71C-55.2.md) · 80 words
+- [N.J.S.A. 18A:71C-56. Annual report on the program](18A-71C-56.md) · 145 words
+- [N.J.S.A. 18A:71C-57. Rules, regulations](18A-71C-57.md) · 35 words
+- [N.J.S.A. 18A:71C-59. Definitions relative to tuition reimbursement for certain psychiatrists](18A-71C-59.md) · 154 words
+- [N.J.S.A. 18A:71C-60. Tuition reimbursement for certain psychiatrists](18A-71C-60.md) · 231 words
+- [N.J.S.A. 18A:71C-61. Eligibility for program](18A-71C-61.md) · 108 words
+- [N.J.S.A. 18A:71C-62. Designation of underserved areas, list of available positions in State psychiatric hospitals](18A-71C-62.md) · 122 words
+- [N.J.S.A. 18A:71C-63. Contract for program participant](18A-71C-63.md) · 140 words
+- [N.J.S.A. 18A:71C-64. Performance standards](18A-71C-64.md) · 111 words
+- [N.J.S.A. 18A:71C-65. Ineligibility](18A-71C-65.md) · 63 words
+- [N.J.S.A. 18A:71C-66. Definitions relative to the STEM Loan Redemption Program](18A-71C-66.md) · 224 words
+- [N.J.S.A. 18A:71C-67. STEM Loan Redemption Program](18A-71C-67.md) · 215 words
+- [N.J.S.A. 18A:71C-68. Eligibility for participation](18A-71C-68.md) · 159 words
+- [N.J.S.A. 18A:71C-69. Selection of participants](18A-71C-69.md) · 33 words
+- [N.J.S.A. 18A:71C-70. Written contract between authority and participant; conditions for redemption of loan indebtedness](18A-71C-70.md) · 246 words
+- [N.J.S.A. 18A:71C-71. Conditions for nullification of agreement](18A-71C-71.md) · 178 words
+- [N.J.S.A. 18A:71C-72. False, misleading information supplied, fourth degree crime](18A-71C-72.md) · 33 words
+- [N.J.S.A. 18A:71C-73. Rules, regulations](18A-71C-73.md) · 27 words
+- [N.J.S.A. 18A:71C-74. Definitions](18A-71C-74.md) · 417 words
+- [N.J.S.A. 18A:71C-75. Loan redemption program for public school STEM teachers](18A-71C-75.md) · 487 words
+- [N.J.S.A. 18A:71C-76. Annual report to Governor, Legislature](18A-71C-76.md) · 167 words
+- [N.J.S.A. 18A:71C-77. Definitions](18A-71C-77.md) · 195 words
+- [N.J.S.A. 18A:71C-78. Tuition reimbursement program for certain STEM teachers in public schools](18A-71C-78.md) · 312 words
+- [N.J.S.A. 18A:71C-79. Eligibility for tuition reimbursement program](18A-71C-79.md) · 131 words
+- [N.J.S.A. 18A:71C-80. Adherence to performance standards](18A-71C-80.md) · 95 words
+- [N.J.S.A. 18A:71C-81. Annual report to Governor, Legislature](18A-71C-81.md) · 156 words
+- [N.J.S.A. 18A:71C-82. Rules, regulations](18A-71C-82.md) · 37 words
+- [N.J.S.A. 18A:71C-83. Definitions](18A-71C-83.md) · 342 words
+- [N.J.S.A. 18A:71C-84. Loan redemption program established, Higher Education Student Assistance Authority](18A-71C-84.md) · 532 words
+- [N.J.S.A. 18A:71C-85. Program report submission to Governor, Legislature](18A-71C-85.md) · 203 words
+- [N.J.S.A. 18A:71C-86. General Fund appropriations](18A-71C-86.md) · 33 words
+- [N.J.S.A. 18A:71C-87. Definitions](18A-71C-87.md) · 422 words
+- [N.J.S.A. 18A:71C-88. "Behavioral Healthcare Provider Loan Redemption Program" established](18A-71C-88.md) · 46 words
+- [N.J.S.A. 18A:71C-89. Program eligibility](18A-71C-89.md) · 263 words
+- [N.J.S.A. 18A:71C-90. Redemption contract, service obligation, nullification; circumstances, certain](18A-71C-90.md) · 152 words
+- [N.J.S.A. 18A:71C-91. Simultaneous tuition, loan redemption participation, certain, prohibited](18A-71C-91.md) · 54 words
+- [N.J.S.A. 18A:71C-92. Incentive grants](18A-71C-92.md) · 53 words
+- [N.J.S.A. 18A:71C-93. Definitions](18A-71C-93.md) · 279 words
+- [N.J.S.A. 18A:71C-94. Air Traffic Controller Loan Redemption Program](18A-71C-94.md) · 293 words
+- [N.J.S.A. 18A:71C-95. Air Traffic Controller Loan Redemption contract nullification](18A-71C-95.md) · 99 words

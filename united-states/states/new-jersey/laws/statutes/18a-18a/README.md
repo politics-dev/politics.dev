@@ -1,0 +1,100 @@
+# N.J.S.A. 18A:18A
+
+New Jersey Statutes, Title 18A. Education, chapter 18A. Code id: `us-nj/statutes`. 96 sections, 29,996 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:18A-1. Short title; citation](18A-18A-1.md) · 15 words
+- [N.J.S.A. 18A:18A-2. Definitions](18A-18A-2.md) · 1,362 words
+- [N.J.S.A. 18A:18A-3. Bid threshold](18A-18A-3.md) · 397 words
+- [N.J.S.A. 18A:18A-3.1. Private driver education schools](18A-18A-3.1.md) · 127 words
+- [N.J.S.A. 18A:18A-3.2. Group legal insurance](18A-18A-3.2.md) · 404 words
+- [N.J.S.A. 18A:18A-3.3. Payment of premiums](18A-18A-3.3.md) · 173 words
+- [N.J.S.A. 18A:18A-3.4. Employment payment for retirees](18A-18A-3.4.md) · 81 words
+- [N.J.S.A. 18A:18A-4. Contract awarded by board of education resolution; disqualification conditions](18A-18A-4.md) · 1,007 words
+- [N.J.S.A. 18A:18A-4.1. Use of competitive contracting by boards of education; purposes](18A-18A-4.1.md) · 330 words
+- [N.J.S.A. 18A:18A-4.2. Five-year contract term limit; exceptions](18A-18A-4.2.md) · 34 words
+- [N.J.S.A. 18A:18A-4.3. Competitive contracting initiated by board of education resolution; process administration](18A-18A-4.3.md) · 142 words
+- [N.J.S.A. 18A:18A-4.4. Request for proposals; documentation; provisions](18A-18A-4.4.md) · 366 words
+- [N.J.S.A. 18A:18A-4.5. Competitive contracting proposal solicitation](18A-18A-4.5.md) · 776 words
+- [N.J.S.A. 18A:18A-4.6. Implementation of energy savings improvements program by board of education; definitions](18A-18A-4.6.md) · 3,486 words
+- [N.J.S.A. 18A:18A-5. Exceptions to requirement for advertising](18A-18A-5.md) · 1,452 words
+- [N.J.S.A. 18A:18A-6. Standards for purchase of fresh milk; penalties; rules and regulations](18A-18A-6.md) · 297 words
+- [N.J.S.A. 18A:18A-7. Emergency contracts](18A-18A-7.md) · 300 words
+- [N.J.S.A. 18A:18A-8. Contracts not to be divided](18A-18A-8.md) · 137 words
+- [N.J.S.A. 18A:18A-8.1. Rules](18A-18A-8.1.md) · 102 words
+- [N.J.S.A. 18A:18A-9. Periodic solicitation of bids](18A-18A-9.md) · 84 words
+- [N.J.S.A. 18A:18A-10. Board of education purchases through State agency; procedure](18A-18A-10.md) · 383 words
+- [N.J.S.A. 18A:18A-10.1. Payment of interest by board of education; definitions](18A-18A-10.1.md) · 308 words
+- [N.J.S.A. 18A:18A-11. Joint purchases by districts, municipalities, counties; authority](18A-18A-11.md) · 163 words
+- [N.J.S.A. 18A:18A-12. Contents of agreement](18A-18A-12.md) · 112 words
+- [N.J.S.A. 18A:18A-13. Purchases and contracts subject to law and rules and regulations](18A-18A-13.md) · 36 words
+- [N.J.S.A. 18A:18A-14. Controversies or disputes; determination; appeal](18A-18A-14.md) · 124 words
+- [N.J.S.A. 18A:18A-14.1. Electronic data processing defined](18A-18A-14.1.md) · 39 words
+- [N.J.S.A. 18A:18A-14.2. Contract or lease for electronic data processing for another school district; combination of records and information](18A-18A-14.2.md) · 137 words
+- [N.J.S.A. 18A:18A-14.3. Contract or lease; contents](18A-18A-14.3.md) · 73 words
+- [N.J.S.A. 18A:18A-14.4. Party to contract as agent](18A-18A-14.4.md) · 73 words
+- [N.J.S.A. 18A:18A-15. Specifications generally](18A-18A-15.md) · 517 words
+- [N.J.S.A. 18A:18A-15.1. Payment from bequest, legacy or gift; conditions](18A-18A-15.1.md) · 70 words
+- [N.J.S.A. 18A:18A-16. Preparation and approval of plans and specifications for public schoolhouses](18A-18A-16.md) · 256 words
+- [N.J.S.A. 18A:18A-16.1. Regulation, policy adoption, restriction](18A-18A-16.1.md) · 53 words
+- [N.J.S.A. 18A:18A-17. Facilities for persons with physical disabilities](18A-18A-17.md) · 293 words
+- [N.J.S.A. 18A:18A-17.1. Commissioner of Education authorized to withhold State aid](18A-18A-17.1.md) · 60 words
+- [N.J.S.A. 18A:18A-18. Preparation of separate plans, specifications for certain construction work, goods and services; bidding; awarding of contracts](18A-18A-18.md) · 808 words
+- [N.J.S.A. 18A:18A-19. Number of working days specified](18A-18A-19.md) · 86 words
+- [N.J.S.A. 18A:18A-20. American goods and products to be used where possible](18A-18A-20.md) · 62 words
+- [N.J.S.A. 18A:18A-21. Advertisement for bids; bids; general requirements; notice of revisions](18A-18A-21.md) · 549 words
+- [N.J.S.A. 18A:18A-22. Rejection of bids](18A-18A-22.md) · 113 words
+- [N.J.S.A. 18A:18A-23. Certificate of bidder showing ability to perform contract](18A-18A-23.md) · 128 words
+- [N.J.S.A. 18A:18A-24. Security to accompany bid; amount](18A-18A-24.md) · 180 words
+- [N.J.S.A. 18A:18A-25. Guarantee certificate](18A-18A-25.md) · 268 words
+- [N.J.S.A. 18A:18A-26. Classification of bidders as requisite to bidding](18A-18A-26.md) · 88 words
+- [N.J.S.A. 18A:18A-26.1. Board of education may use electronic procurement processes](18A-18A-26.1.md) · 41 words
+- [N.J.S.A. 18A:18A-27. Regulations for qualifications of prospective bidders](18A-18A-27.md) · 210 words
+- [N.J.S.A. 18A:18A-27.1. Prequalification of certain persons performing school construction management services](18A-18A-27.1.md) · 82 words
+- [N.J.S.A. 18A:18A-28. Application for classification; fee](18A-18A-28.md) · 70 words
+- [N.J.S.A. 18A:18A-29. Classification by classes; notice to applicants](18A-18A-29.md) · 126 words
+- [N.J.S.A. 18A:18A-30. Appeal from determination as to classification; hearings; change](18A-18A-30.md) · 146 words
+- [N.J.S.A. 18A:18A-31. Change in classification as affecting bids; review and reconsideration of classification](18A-18A-31.md) · 87 words
+- [N.J.S.A. 18A:18A-32. Bidders not submitting statements within one year ineligible to bid; affidavit of no change in status to accompany bid; reports as to performance, etc](18A-18A-32.md) · 89 words
+- [N.J.S.A. 18A:18A-33. Penalties for false statements](18A-18A-33.md) · 218 words
+- [N.J.S.A. 18A:18A-36. Time for making awards, deposits returned](18A-18A-36.md) · 328 words
+- [N.J.S.A. 18A:18A-37. Award of purchases, contracts or agreements](18A-18A-37.md) · 309 words
+- [N.J.S.A. 18A:18A-40. Form and execution of contracts and bonds](18A-18A-40.md) · 65 words
+- [N.J.S.A. 18A:18A-40.1. Partial payments](18A-18A-40.1.md) · 74 words
+- [N.J.S.A. 18A:18A-40.2. Withholding, deposit of negotiable bearer bonds, notes](18A-18A-40.2.md) · 263 words
+- [N.J.S.A. 18A:18A-40.3. Withholding of partial payments](18A-18A-40.3.md) · 134 words
+- [N.J.S.A. 18A:18A-41. Liquidated damages; void provisions as to contractor's remedies](18A-18A-41.md) · 166 words
+- [N.J.S.A. 18A:18A-41.1. Regulations promulgated, school districts, encourage completion of construction projects on schedule](18A-18A-41.1.md) · 122 words
+- [N.J.S.A. 18A:18A-42. Multiyear contracts](18A-18A-42.md) · 1,498 words
+- [N.J.S.A. 18A:18A-42.2. Report to board on school district contracts](18A-18A-42.2.md) · 121 words
+- [N.J.S.A. 18A:18A-43. Supervision of school building repairs](18A-18A-43.md) · 50 words
+- [N.J.S.A. 18A:18A-44. Inspection, condemnation and rejection of work and materials](18A-18A-44.md) · 101 words
+- [N.J.S.A. 18A:18A-45. Manner and method of sale](18A-18A-45.md) · 489 words
+- [N.J.S.A. 18A:18A-46. No action for damages for action by officials](18A-18A-46.md) · 36 words
+- [N.J.S.A. 18A:18A-46.1. Limitation on withholding of State funds from school districts for certain violations of public school contracts law](18A-18A-46.1.md) · 417 words
+- [N.J.S.A. 18A:18A-47. Indemnity agreement with the United States, etc](18A-18A-47.md) · 71 words
+- [N.J.S.A. 18A:18A-48. Contracts, etc.; validated and confirmed](18A-18A-48.md) · 74 words
+- [N.J.S.A. 18A:18A-49. Approval required for school building](18A-18A-49.md) · 66 words
+- [N.J.S.A. 18A:18A-49.1. Transportation of pupils to and from schools](18A-18A-49.1.md) · 29 words
+- [N.J.S.A. 18A:18A-49.2. Rules](18A-18A-49.2.md) · 49 words
+- [N.J.S.A. 18A:18A-49.3. Contract for taking yearbook pictures, use of other photographers' photos permitted](18A-18A-49.3.md) · 61 words
+- [N.J.S.A. 18A:18A-49.4. Civil action brought on behalf of board of education](18A-18A-49.4.md) · 184 words
+- [N.J.S.A. 18A:18A-49.5. Board of education, compliance; report of false certification](18A-18A-49.5.md) · 185 words
+- [N.J.S.A. 18A:18A-50. Statutes repealed](18A-18A-50.md) · 44 words
+- [N.J.S.A. 18A:18A-51. Definitions](18A-18A-51.md) · 514 words
+- [N.J.S.A. 18A:18A-52. Set-aside programs](18A-18A-52.md) · 161 words
+- [N.J.S.A. 18A:18A-53. Attainment of goals](18A-18A-53.md) · 70 words
+- [N.J.S.A. 18A:18A-54. "Public School Contracts Law" applicable](18A-18A-54.md) · 37 words
+- [N.J.S.A. 18A:18A-55. Designation of contracts](18A-18A-55.md) · 218 words
+- [N.J.S.A. 18A:18A-56. Withdrawal of designation](18A-18A-56.md) · 189 words
+- [N.J.S.A. 18A:18A-57. Annual report](18A-18A-57.md) · 97 words
+- [N.J.S.A. 18A:18A-58. Rules, regulations](18A-18A-58.md) · 50 words
+- [N.J.S.A. 18A:18A-59. False information; penalties](18A-18A-59.md) · 203 words
+- [N.J.S.A. 18A:18A-60. Definitions relative to school district partnership with private entities](18A-18A-60.md) · 3,631 words
+- [N.J.S.A. 18A:18A-61. Definitions](18A-18A-61.md) · 435 words
+- [N.J.S.A. 18A:18A-62. Entry into design-build contracts permitted](18A-18A-62.md) · 315 words
+- [N.J.S.A. 18A:18A-63. Procedures for awarding design-build contracts](18A-18A-63.md) · 673 words
+- [N.J.S.A. 18A:18A-64. Evaluation factors contained in proposals](18A-18A-64.md) · 195 words
+- [N.J.S.A. 18A:18A-65. Inclusions in solicitations for design-build contracts](18A-18A-65.md) · 334 words
+- [N.J.S.A. 18A:18A-66. Inclusions on design-build team](18A-18A-66.md) · 288 words
+- [N.J.S.A. 18A:18A-67. Submission of received proposals](18A-18A-67.md) · 409 words
+- [N.J.S.A. 18A:18A-68. Regulations](18A-18A-68.md) · 121 words

@@ -1,0 +1,112 @@
+# N.J.S.A. 40:56
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 56. Code id: `us-nj/statutes`. 108 sections, 20,026 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:56-1. Local improvements; definition and enumeration, doing work as general improvement](40-56-1.md) · 1,475 words
+- [N.J.S.A. 40:56-1.1. Parking facilities](40-56-1.1.md) · 71 words
+- [N.J.S.A. 40:56-1.2. Parking facilities as distinct work or in connection with parking authority](40-56-1.2.md) · 56 words
+- [N.J.S.A. 40:56-1.3. Laws applicable](40-56-1.3.md) · 22 words
+- [N.J.S.A. 40:56-1.4. Clean energy special assessment, financing by municipality](40-56-1.4.md) · 342 words
+- [N.J.S.A. 40:56-2. Connecting streets with streets in adjoining municipality; considered a local improvement](40-56-2.md) · 122 words
+- [N.J.S.A. 40:56-3. Improvement at request and expense of petitioners; improvement by owners; cash deposit](40-56-3.md) · 437 words
+- [N.J.S.A. 40:56-4. Rejection of ordinance; new ordinance](40-56-4.md) · 44 words
+- [N.J.S.A. 40:56-5. Single ordinance for several improvements; advertisement](40-56-5.md) · 33 words
+- [N.J.S.A. 40:56-6. Further proceedings by resolution](40-56-6.md) · 39 words
+- [N.J.S.A. 40:56-7. Acquisition of lands; condemnation; engineers, officers and employees](40-56-7.md) · 105 words
+- [N.J.S.A. 40:56-8. Acquisition of private works and property; condemnation; assessment for benefits](40-56-8.md) · 46 words
+- [N.J.S.A. 40:56-9. Condemnation; ordinance and map; abandonment of improvement; payment into Superior Court](40-56-9.md) · 470 words
+- [N.J.S.A. 40:56-10. Copy of award filed; title vested; right of entry](40-56-10.md) · 189 words
+- [N.J.S.A. 40:56-11. Work done by municipality or by contract](40-56-11.md) · 71 words
+- [N.J.S.A. 40:56-12. Part of cost paid by municipality; ordinance](40-56-12.md) · 32 words
+- [N.J.S.A. 40:56-13. Appropriations for local improvements; amount; bonds and notes; fund](40-56-13.md) · 128 words
+- [N.J.S.A. 40:56-13.1. Clean energy special assessment, financing](40-56-13.1.md) · 680 words
+- [N.J.S.A. 40:56-13.2. Amounts of money to be expended for improvements established](40-56-13.2.md) · 302 words
+- [N.J.S.A. 40:56-14. General appropriations; contents of ordinance or resolution](40-56-14.md) · 105 words
+- [N.J.S.A. 40:56-15. Completion of improvements already begun](40-56-15.md) · 99 words
+- [N.J.S.A. 40:56-16. Choice of paving materials; advertisement for bids; hearing](40-56-16.md) · 92 words
+- [N.J.S.A. 40:56-17. Joint municipal improvements; agreement; contracts with county](40-56-17.md) · 88 words
+- [N.J.S.A. 40:56-18. Notice of intention to make contract](40-56-18.md) · 70 words
+- [N.J.S.A. 40:56-19. Apportionment of cost; assessments for benefits; procedure](40-56-19.md) · 134 words
+- [N.J.S.A. 40:56-20. Abandonment of improvement; reimbursement of costs to participants](40-56-20.md) · 45 words
+- [N.J.S.A. 40:56-20.1. Limitation on proceedings to review or restrain ordinance](40-56-20.1.md) · 29 words
+- [N.J.S.A. 40:56-21. Assessments; by whom made; board of assessments](40-56-21.md) · 102 words
+- [N.J.S.A. 40:56-22. Assessment commissioners; when necessary; appointment](40-56-22.md) · 95 words
+- [N.J.S.A. 40:56-23. Assessment officer or members of board or commission; oath; vacancies; compensation](40-56-23.md) · 106 words
+- [N.J.S.A. 40:56-24. Costs certified to assessors; contents of statement; contributions; total assessment](40-56-24.md) · 172 words
+- [N.J.S.A. 40:56-25. Assessors to view improvement; notice of hearing](40-56-25.md) · 142 words
+- [N.J.S.A. 40:56-26. Hearing; quorum; amount of assessments determined](40-56-26.md) · 150 words
+- [N.J.S.A. 40:56-27. Assessments proportionate to benefits; not to exceed benefits](40-56-27.md) · 55 words
+- [N.J.S.A. 40:56-28. Incidental damages; amount determined and deducted; damages exceeding benefits; appeal](40-56-28.md) · 202 words
+- [N.J.S.A. 40:56-29. Incidental damages; award tendered; payment into court in certain cases](40-56-29.md) · 178 words
+- [N.J.S.A. 40:56-30. Report of assessors; hearing; final report; confirmation; appeal](40-56-30.md) · 378 words
+- [N.J.S.A. 40:56-31. Duty of collector; books and records](40-56-31.md) · 217 words
+- [N.J.S.A. 40:56-32. Interest on unpaid assessments](40-56-32.md) · 40 words
+- [N.J.S.A. 40:56-33. Assessment as continuous lien; informalities not to invalidate proceedings](40-56-33.md) · 218 words
+- [N.J.S.A. 40:56-34. Assessment set aside; new assessment a lien; refund](40-56-34.md) · 189 words
+- [N.J.S.A. 40:56-35. Assessments, payment in installments; delinquent installments](40-56-35.md) · 590 words
+- [N.J.S.A. 40:56-36. Separate account for assessments; sinking fund](40-56-36.md) · 80 words
+- [N.J.S.A. 40:56-37. Municipality to pay excess over assessments; taxation to meet excess; report to auditor](40-56-37.md) · 192 words
+- [N.J.S.A. 40:56-38. Assessments for benefits not affected by annexation or consolidation](40-56-38.md) · 151 words
+- [N.J.S.A. 40:56-39. Mortgaged lands officially held treated as other property](40-56-39.md) · 200 words
+- [N.J.S.A. 40:56-40. Limitation on proceedings to restrain or review assessment or award](40-56-40.md) · 41 words
+- [N.J.S.A. 40:56-41. Former actions not impaired](40-56-41.md) · 71 words
+- [N.J.S.A. 40:56-41.1. Farmland or other open space defined](40-56-41.1.md) · 35 words
+- [N.J.S.A. 40:56-41.2. Deferral of payment of assessment against farmland or other open space; exception; duration of deferral; interest](40-56-41.2.md) · 236 words
+- [N.J.S.A. 40:56-41.3. Lien; filing of record](40-56-41.3.md) · 43 words
+- [N.J.S.A. 40:56-41.4. Nonenlargement of time of appeal due to deferral](40-56-41.4.md) · 32 words
+- [N.J.S.A. 40:56-41.5. Burden of cost of local improvement subject to deferral by municipality](40-56-41.5.md) · 38 words
+- [N.J.S.A. 40:56-42. Power of assessment](40-56-42.md) · 184 words
+- [N.J.S.A. 40:56-43. Proceedings deemed a local improvement; procedure in certain cases](40-56-43.md) · 192 words
+- [N.J.S.A. 40:56-44. Benefits exceeding award and vice versa; excess a lien](40-56-44.md) · 225 words
+- [N.J.S.A. 40:56-45. Payment of award; payment into court in certain cases](40-56-45.md) · 124 words
+- [N.J.S.A. 40:56-46. Title to vest in municipality upon payment; copy of award recorded; map filed](40-56-46.md) · 181 words
+- [N.J.S.A. 40:56-47. Appeal from award; procedure](40-56-47.md) · 79 words
+- [N.J.S.A. 40:56-48. Contracts with county for road improvements; assessments for benefits](40-56-48.md) · 132 words
+- [N.J.S.A. 40:56-49. Improvement of streets part of highway](40-56-49.md) · 58 words
+- [N.J.S.A. 40:56-50. Contract with state and county for road improvement](40-56-50.md) · 153 words
+- [N.J.S.A. 40:56-51. Payment of cost; assessments for benefits](40-56-51.md) · 61 words
+- [N.J.S.A. 40:56-52. Power to assess](40-56-52.md) · 263 words
+- [N.J.S.A. 40:56-53. House connections; cost assessed](40-56-53.md) · 84 words
+- [N.J.S.A. 40:56-54. Appeals from assessments and awards of incidental damages; procedure](40-56-54.md) · 270 words
+- [N.J.S.A. 40:56-55. Correction without appeal](40-56-55.md) · 153 words
+- [N.J.S.A. 40:56-56. Appeal from award in condemnation proceedings; notice](40-56-56.md) · 156 words
+- [N.J.S.A. 40:56-57. Condemnation appeal; procedure; further appeal](40-56-57.md) · 215 words
+- [N.J.S.A. 40:56-58. Condemnation; ordinance and map; abandonment of improvement; payment of award into court](40-56-58.md) · 418 words
+- [N.J.S.A. 40:56-59. Copy of award recorded; title vested; right of entry](40-56-59.md) · 181 words
+- [N.J.S.A. 40:56-60. Award; collection](40-56-60.md) · 133 words
+- [N.J.S.A. 40:56-61. Incidental damages ascertained and certified; payment into court](40-56-61.md) · 188 words
+- [N.J.S.A. 40:56-62. Assessments and awards certified to Superior Court; confirmation of report](40-56-62.md) · 268 words
+- [N.J.S.A. 40:56-63. Collection of assessments](40-56-63.md) · 183 words
+- [N.J.S.A. 40:56-64. Assessments a lien](40-56-64.md) · 193 words
+- [N.J.S.A. 40:56-65. Legislative findings; public policy](40-56-65.md) · 296 words
+- [N.J.S.A. 40:56-66. Definitions](40-56-66.md) · 279 words
+- [N.J.S.A. 40:56-67. Pedestrian mall or special improvement district as local improvement](40-56-67.md) · 58 words
+- [N.J.S.A. 40:56-68. Findings necessary for adoption of ordinance](40-56-68.md) · 399 words
+- [N.J.S.A. 40:56-69. Ordinance; provisions; limitations](40-56-69.md) · 356 words
+- [N.J.S.A. 40:56-70. Resolution of governing body of municipality; feasibility study](40-56-70.md) · 90 words
+- [N.J.S.A. 40:56-71. Adoption of ordinances](40-56-71.md) · 271 words
+- [N.J.S.A. 40:56-71.1. Definitions relative to downtown business improvement zones](40-56-71.1.md) · 209 words
+- [N.J.S.A. 40:56-71.2. "Downtown business improvement zone" designation](40-56-71.2.md) · 64 words
+- [N.J.S.A. 40:56-71.3. Loan fund created](40-56-71.3.md) · 117 words
+- [N.J.S.A. 40:56-71.4. Loan purposes, application, requirements, review](40-56-71.4.md) · 241 words
+- [N.J.S.A. 40:56-71.5. Assessments to repay loan](40-56-71.5.md) · 138 words
+- [N.J.S.A. 40:56-71.6. Rules, regulations](40-56-71.6.md) · 36 words
+- [N.J.S.A. 40:56-71.7. Study of effects](40-56-71.7.md) · 103 words
+- [N.J.S.A. 40:56-72. Financing and assessment to properties especially benefited; list](40-56-72.md) · 92 words
+- [N.J.S.A. 40:56-73. Operation and maintenance; assessment or taxation of costs to benefited properties; name as improvement district](40-56-73.md) · 299 words
+- [N.J.S.A. 40:56-74. Specifications for construction](40-56-74.md) · 168 words
+- [N.J.S.A. 40:56-75. Police powers and other rights and powers of municipality over pedestrian mall or special improvement district](40-56-75.md) · 222 words
+- [N.J.S.A. 40:56-76. Condemnation; procedures incident to development and maintenance](40-56-76.md) · 91 words
+- [N.J.S.A. 40:56-77. Uses of mall or special improvement district; control and regulation](40-56-77.md) · 274 words
+- [N.J.S.A. 40:56-78. Limitation on liability for injury to person or property due to movable structures, appurtenances, etc](40-56-78.md) · 94 words
+- [N.J.S.A. 40:56-79. Advisory board; members; duties; district management corporation](40-56-79.md) · 175 words
+- [N.J.S.A. 40:56-80. Annual report; costs of operation and maintenance and annual improvements; hearing on and approval of estimates; assessments; disposition of funds](40-56-80.md) · 895 words
+- [N.J.S.A. 40:56-81. Additional powers](40-56-81.md) · 16 words
+- [N.J.S.A. 40:56-82. Severability](40-56-82.md) · 41 words
+- [N.J.S.A. 40:56-83. District management corporation; powers](40-56-83.md) · 413 words
+- [N.J.S.A. 40:56-84. Annual budget; public hearing; amendment; adoption by municipal governing body](40-56-84.md) · 662 words
+- [N.J.S.A. 40:56-85. Annual licenses for business within special improvement district; fees; special account](40-56-85.md) · 233 words
+- [N.J.S.A. 40:56-86. Delegation of work by municipality; approval of work](40-56-86.md) · 89 words
+- [N.J.S.A. 40:56-87. Inclusion of pedestrian mall or special improvement district in other improvement or rehabilitation district](40-56-87.md) · 129 words
+- [N.J.S.A. 40:56-88. District management corporation; annual audit](40-56-88.md) · 69 words
+- [N.J.S.A. 40:56-89. Annual report to municipal governing body](40-56-89.md) · 34 words

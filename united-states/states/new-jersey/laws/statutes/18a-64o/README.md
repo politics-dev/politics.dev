@@ -1,0 +1,47 @@
+# N.J.S.A. 18A:64O
+
+New Jersey Statutes, Title 18A. Education, chapter 64O. Code id: `us-nj/statutes`. 43 sections, 11,029 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:64O-1. Short title](18A-64O-1.md) · 15 words
+- [N.J.S.A. 18A:64O-2. Findings, declarations relative to urban research universities](18A-64O-2.md) · 1,063 words
+- [N.J.S.A. 18A:64O-3. Designation as public research university](18A-64O-3.md) · 76 words
+- [N.J.S.A. 18A:64O-4. Body corporate and politic](18A-64O-4.md) · 51 words
+- [N.J.S.A. 18A:64O-5. Public policy](18A-64O-5.md) · 37 words
+- [N.J.S.A. 18A:64O-6. Board of trustees](18A-64O-6.md) · 36 words
+- [N.J.S.A. 18A:64O-7. Composition, size of board; terms](18A-64O-7.md) · 429 words
+- [N.J.S.A. 18A:64O-8. Election of student representatives](18A-64O-8.md) · 408 words
+- [N.J.S.A. 18A:64O-9. Powers, duties](18A-64O-9.md) · 3,108 words
+- [N.J.S.A. 18A:64O-10. Public-private partnership agreements](18A-64O-10.md) · 31 words
+- [N.J.S.A. 18A:64O-11. Participating contracting unit in competitive pricing system](18A-64O-11.md) · 118 words
+- [N.J.S.A. 18A:64O-12. Functions, powers, duties relative to investment, reinvestment of certain funds, purchase, sale](18A-64O-12.md) · 290 words
+- [N.J.S.A. 18A:64O-13. Internet website for board of trustees](18A-64O-13.md) · 118 words
+- [N.J.S.A. 18A:64O-14. Additional powers, duties](18A-64O-14.md) · 91 words
+- [N.J.S.A. 18A:64O-15. Appointment, compensation of president](18A-64O-15.md) · 72 words
+- [N.J.S.A. 18A:64O-16. Immunity from personal liability](18A-64O-16.md) · 40 words
+- [N.J.S.A. 18A:64O-17. Advice to Governor, Legislature](18A-64O-17.md) · 103 words
+- [N.J.S.A. 18A:64O-18. University deemed employer for certain purposes](18A-64O-18.md) · 110 words
+- [N.J.S.A. 18A:64O-19. Construction of act](18A-64O-19.md) · 123 words
+- [N.J.S.A. 18A:64O-20. Current officers unaffected; expectations](18A-64O-20.md) · 71 words
+- [N.J.S.A. 18A:64O-21. Effect of establishment of body corporate and politic known as Kean University](18A-64O-21.md) · 678 words
+- [N.J.S.A. 18A:64O-22. Certain actions unaffected](18A-64O-22.md) · 103 words
+- [N.J.S.A. 18A:64O-23. Reference to public research university](18A-64O-23.md) · 49 words
+- [N.J.S.A. 18A:64O-24. Powers of Secretary of Higher Education](18A-64O-24.md) · 191 words
+- [N.J.S.A. 18A:64O-25. Governance of contract claims and suits](18A-64O-25.md) · 32 words
+- [N.J.S.A. 18A:64O-26. Warranty by contractor](18A-64O-26.md) · 116 words
+- [N.J.S.A. 18A:64O-27. Violation, misdemeanor](18A-64O-27.md) · 54 words
+- [N.J.S.A. 18A:64O-28. Prohibitions relative to purchase, acquisitions of property or services](18A-64O-28.md) · 127 words
+- [N.J.S.A. 18A:64O-29. Terms of present board members](18A-64O-29.md) · 37 words
+- [N.J.S.A. 18A:64O-30. Construction](18A-64O-30.md) · 32 words
+- [N.J.S.A. 18A:64O-31. Liberal construction](18A-64O-31.md) · 63 words
+- [N.J.S.A. 18A:64O-32. Allocation to the Department of State](18A-64O-32.md) · 90 words
+- [N.J.S.A. 18A:64O-33. Rights, obligations of employers, employees unaffected](18A-64O-33.md) · 35 words
+- [N.J.S.A. 18A:64O-34. Short title](18A-64O-34.md) · 29 words
+- [N.J.S.A. 18A:64O-35. Findings, declarations](18A-64O-35.md) · 1,023 words
+- [N.J.S.A. 18A:64O-36. Merger authorized, New Jersey City University, Kean University](18A-64O-36.md) · 109 words
+- [N.J.S.A. 18A:64O-37. New Jersey City University functions, powers, duties, rights transferred, assigned to Kean University](18A-64O-37.md) · 313 words
+- [N.J.S.A. 18A:64O-38. New Jersey City University Foundation, status, merger](18A-64O-38.md) · 71 words
+- [N.J.S.A. 18A:64O-39. Transfer of New Jesey City University financials, employees, properties](18A-64O-39.md) · 431 words
+- [N.J.S.A. 18A:64O-40. Kean University – New Jersey City University merger, actions, proceedings](18A-64O-40.md) · 127 words
+- [N.J.S.A. 18A:64O-41. New Jersey City University debts transferred to Kean University](18A-64O-41.md) · 144 words
+- [N.J.S.A. 18A:64O-42. New Jersey City University employees, merger with Kean University](18A-64O-42.md) · 728 words
+- [N.J.S.A. 18A:64O-43. New Jersey City University – Kean University merger, no further approval required](18A-64O-43.md) · 57 words

@@ -1,0 +1,69 @@
+# N.J.S.A. 18A:4
+
+New Jersey Statutes, Title 18A. Education, chapter 4. Code id: `us-nj/statutes`. 65 sections, 10,971 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:4-1. State department of education continued; composition](18A-4-1.md) · 80 words
+- [N.J.S.A. 18A:4-1.1. Findings, declarations](18A-4-1.1.md) · 183 words
+- [N.J.S.A. 18A:4-1.2. Disconnected youth, defined](18A-4-1.2.md) · 30 words
+- [N.J.S.A. 18A:4-1.3. "Youth Disconnection Prevention and Recovery Ombudsperson" established](18A-4-1.3.md) · 258 words
+- [N.J.S.A. 18A:4-1.4. Youth Disconnection Prevention and Recovery Ombudsperson, duties](18A-4-1.4.md) · 230 words
+- [N.J.S.A. 18A:4-1.5. Youth Disconnection Prevention and Recovery Ombudsperson, written report, Governor, Legislature](18A-4-1.5.md) · 104 words
+- [N.J.S.A. 18A:4-1.6. "Office of Learning Equity and Academic Recovery" established; duties](18A-4-1.6.md) · 399 words
+- [N.J.S.A. 18A:4-2. Offices](18A-4-2.md) · 14 words
+- [N.J.S.A. 18A:4-2.1. Longitudinal Data System Governing Body established](18A-4-2.1.md) · 1,185 words
+- [N.J.S.A. 18A:4-3. Membership qualifications](18A-4-3.md) · 58 words
+- [N.J.S.A. 18A:4-4. Appointment of members; terms; vacancies](18A-4-4.md) · 82 words
+- [N.J.S.A. 18A:4-5. Continuation of present state board; appointment of successors](18A-4-5.md) · 73 words
+- [N.J.S.A. 18A:4-6. Expenses of members; no compensation](18A-4-6.md) · 24 words
+- [N.J.S.A. 18A:4-7. Meetings](18A-4-7.md) · 48 words
+- [N.J.S.A. 18A:4-8. Organization of board; officers; vacancies](18A-4-8.md) · 60 words
+- [N.J.S.A. 18A:4-9. Secretary of state board](18A-4-9.md) · 51 words
+- [N.J.S.A. 18A:4-10. General supervision of public education except higher education vested in state board](18A-4-10.md) · 57 words
+- [N.J.S.A. 18A:4-11. Acquisition of land and other property by condemnation](18A-4-11.md) · 39 words
+- [N.J.S.A. 18A:4-12. Use of lands controlled by state board for recreation purposes](18A-4-12.md) · 58 words
+- [N.J.S.A. 18A:4-13. Building operations](18A-4-13.md) · 90 words
+- [N.J.S.A. 18A:4-14. Uniform system of bookkeeping for school districts](18A-4-14.md) · 63 words
+- [N.J.S.A. 18A:4-14.1. Conformity to uniform system](18A-4-14.1.md) · 28 words
+- [N.J.S.A. 18A:4-15. General rule-making power](18A-4-15.md) · 34 words
+- [N.J.S.A. 18A:4-16. Incidental powers conferred](18A-4-16.md) · 22 words
+- [N.J.S.A. 18A:4-17. Right to administer oaths and examine witnesses; false swearing](18A-4-17.md) · 92 words
+- [N.J.S.A. 18A:4-18. Compelling attendance of school personnel](18A-4-18.md) · 124 words
+- [N.J.S.A. 18A:4-19. Subpoenas; penalty](18A-4-19.md) · 121 words
+- [N.J.S.A. 18A:4-20. Annual report to legislature](18A-4-20.md) · 18 words
+- [N.J.S.A. 18A:4-21. Appointment; term; qualifications; salary](18A-4-21.md) · 77 words
+- [N.J.S.A. 18A:4-22. Chief officer of the department](18A-4-22.md) · 118 words
+- [N.J.S.A. 18A:4-23. Supervision of schools; enforcement of rules](18A-4-23.md) · 34 words
+- [N.J.S.A. 18A:4-24. Determining efficiency of schools; report to state board](18A-4-24.md) · 99 words
+- [N.J.S.A. 18A:4-25. Prescribing minimum courses of study for public schools; approval of courses of study](18A-4-25.md) · 46 words
+- [N.J.S.A. 18A:4-26. Acceptance of grants and donations](18A-4-26.md) · 93 words
+- [N.J.S.A. 18A:4-27. Notice and hearing](18A-4-27.md) · 42 words
+- [N.J.S.A. 18A:4-28. Materials for guidance of teachers](18A-4-28.md) · 24 words
+- [N.J.S.A. 18A:4-29. Instruction of county superintendents and superintendents of schools; meetings](18A-4-29.md) · 80 words
+- [N.J.S.A. 18A:4-30. Annual report of comparative financial statistics of school districts](18A-4-30.md) · 60 words
+- [N.J.S.A. 18A:4-31. Right to administer oaths, take affidavits and examine witnesses; false swearing](18A-4-31.md) · 82 words
+- [N.J.S.A. 18A:4-32. Assistant commissioners; appointment; compensation](18A-4-32.md) · 45 words
+- [N.J.S.A. 18A:4-33. Deputy commissioner](18A-4-33.md) · 55 words
+- [N.J.S.A. 18A:4-34. Duties of assistant commissioner](18A-4-34.md) · 94 words
+- [N.J.S.A. 18A:4-35. Directors, inspectors, and assistants](18A-4-35.md) · 113 words
+- [N.J.S.A. 18A:4-35.1. State School Nurse Consultant](18A-4-35.1.md) · 352 words
+- [N.J.S.A. 18A:4-35.2. Annual report to Governor, Legislature](18A-4-35.2.md) · 60 words
+- [N.J.S.A. 18A:4-35.3. State School Counselor Liaison, report to Governor, Legislature](18A-4-35.3.md) · 331 words
+- [N.J.S.A. 18A:4-36. Helping teachers, salaries and expense allowance](18A-4-36.md) · 80 words
+- [N.J.S.A. 18A:4-37. Payment of salaries and expenses](18A-4-37.md) · 118 words
+- [N.J.S.A. 18A:4-38. Employment of clerks and other employees; compensation](18A-4-38.md) · 69 words
+- [N.J.S.A. 18A:4-39. Record of official acts; seal; copies of papers](18A-4-39.md) · 67 words
+- [N.J.S.A. 18A:4-40. Monthly, annual and other reports to state board](18A-4-40.md) · 126 words
+- [N.J.S.A. 18A:4-41. Waiving of certain requirements](18A-4-41.md) · 64 words
+- [N.J.S.A. 18A:4-42. Findings, declarations relative to Italian heritage and cultural and educational programs](18A-4-42.md) · 445 words
+- [N.J.S.A. 18A:4-43. New Jersey Commission on Italian and Americans of Italian Heritage Cultural and Educational Programs](18A-4-43.md) · 603 words
+- [N.J.S.A. 18A:4-44. Responsibilities, duties of commission](18A-4-44.md) · 527 words
+- [N.J.S.A. 18A:4-45. Assistance to commission](18A-4-45.md) · 101 words
+- [N.J.S.A. 18A:4-46. Duties of commission relative to Institute of Italian and Italian American Heritage Studies](18A-4-46.md) · 262 words
+- [N.J.S.A. 18A:4-47. Findings, declarations relative to Latino and Hispanic heritage cultural and educational programs](18A-4-47.md) · 311 words
+- [N.J.S.A. 18A:4-48. Commission on Latino and Hispanic Heritage](18A-4-48.md) · 496 words
+- [N.J.S.A. 18A:4-49. Responsibilities, duties of commission](18A-4-49.md) · 504 words
+- [N.J.S.A. 18A:4-50. Authority of commission](18A-4-50.md) · 101 words
+- [N.J.S.A. 18A:4-51. Findings, declarations](18A-4-51.md) · 393 words
+- [N.J.S.A. 18A:4-52. Commission on Asian American Heritage established; membership criteria, terms](18A-4-52.md) · 610 words
+- [N.J.S.A. 18A:4-53. Commission responsibilities, duties](18A-4-53.md) · 563 words
+- [N.J.S.A. 18A:4-54. Commission authority, data access](18A-4-54.md) · 101 words

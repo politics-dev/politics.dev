@@ -1,0 +1,57 @@
+# N.J.S.A. 48:13A
+
+New Jersey Statutes, Title 48. Public Utilities, chapter 13A. Code id: `us-nj/statutes`. 53 sections, 11,959 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 48:13A-1. Short title](48-13A-1.md) · 17 words
+- [N.J.S.A. 48:13A-2. Findings, declarations](48-13A-2.md) · 121 words
+- [N.J.S.A. 48:13A-3. Definitions](48-13A-3.md) · 456 words
+- [N.J.S.A. 48:13A-4. Rules, regulations for utility aspects](48-13A-4.md) · 71 words
+- [N.J.S.A. 48:13A-4.1. Septic waste disposal; charges or rates; jurisdiction](48-13A-4.1.md) · 44 words
+- [N.J.S.A. 48:13A-5. Award of franchises](48-13A-5.md) · 263 words
+- [N.J.S.A. 48:13A-5.1. Tonnage charge](48-13A-5.1.md) · 145 words
+- [N.J.S.A. 48:13A-6. Qualifications](48-13A-6.md) · 300 words
+- [N.J.S.A. 48:13A-6.1. Sanitary landfill facility; operation after filing of and under conditions in tariff](48-13A-6.1.md) · 189 words
+- [N.J.S.A. 48:13A-6.2. Regulation of transfer stations](48-13A-6.2.md) · 310 words
+- [N.J.S.A. 48:13A-6.3. Increase of tariffs for solid waste facilities](48-13A-6.3.md) · 315 words
+- [N.J.S.A. 48:13A-7. Proof of reasonable rates; adjustments](48-13A-7.md) · 95 words
+- [N.J.S.A. 48:13A-7.1. Short title](48-13A-7.1.md) · 27 words
+- [N.J.S.A. 48:13A-7.2. Findings, declarations](48-13A-7.2.md) · 342 words
+- [N.J.S.A. 48:13A-7.3. Definitions](48-13A-7.3.md) · 512 words
+- [N.J.S.A. 48:13A-7.4. Fees](48-13A-7.4.md) · 111 words
+- [N.J.S.A. 48:13A-7.5. Just and reasonable rates and charges](48-13A-7.5.md) · 97 words
+- [N.J.S.A. 48:13A-7.6. Review of rate and charges](48-13A-7.6.md) · 239 words
+- [N.J.S.A. 48:13A-7.7. Filing revised tariff sheets](48-13A-7.7.md) · 189 words
+- [N.J.S.A. 48:13A-7.8. Conditions for the adjustment of rates](48-13A-7.8.md) · 355 words
+- [N.J.S.A. 48:13A-7.9. Rules, regulations; schedule of rate bands in transition](48-13A-7.9.md) · 584 words
+- [N.J.S.A. 48:13A-7.10. Rate adjustments by collector; report filing; customer notice](48-13A-7.10.md) · 447 words
+- [N.J.S.A. 48:13A-7.11. Customer notices and bill of rights](48-13A-7.11.md) · 59 words
+- [N.J.S.A. 48:13A-7.12. Uniform tariff rates; exigent](48-13A-7.12.md) · 59 words
+- [N.J.S.A. 48:13A-7.13. Publication of rate schedules by the Board](48-13A-7.13.md) · 124 words
+- [N.J.S.A. 48:13A-7.14. Board of Public Utilities reports; contents](48-13A-7.14.md) · 311 words
+- [N.J.S.A. 48:13A-7.15. Deregulation or rates by Board of Public Utilities; conditions](48-13A-7.15.md) · 81 words
+- [N.J.S.A. 48:13A-7.16. Provision of annual report; failure to comply](48-13A-7.16.md) · 112 words
+- [N.J.S.A. 48:13A-7.17. Provision of records and other documents; failure to comply](48-13A-7.17.md) · 215 words
+- [N.J.S.A. 48:13A-7.18. Extension of services; failure to comply](48-13A-7.18.md) · 304 words
+- [N.J.S.A. 48:13A-7.19. Criteria for determining effective competition](48-13A-7.19.md) · 348 words
+- [N.J.S.A. 48:13A-7.20. Review of collector's excessive rates; time; orders](48-13A-7.20.md) · 934 words
+- [N.J.S.A. 48:13A-7.21. Solid Waste Enforcement Fund](48-13A-7.21.md) · 98 words
+- [N.J.S.A. 48:13A-7.22. Rules, regulations](48-13A-7.22.md) · 36 words
+- [N.J.S.A. 48:13A-7.23. Procedures for review of charges per container under municipal contracts](48-13A-7.23.md) · 419 words
+- [N.J.S.A. 48:13A-7.24. Short title](48-13A-7.24.md) · 25 words
+- [N.J.S.A. 48:13A-7.25. Findings, declarations relative to solid waste disposal services](48-13A-7.25.md) · 300 words
+- [N.J.S.A. 48:13A-7.26. Definitions relative to solid waste disposal services](48-13A-7.26.md) · 166 words
+- [N.J.S.A. 48:13A-7.27. Certificate of public convenience and necessity required for operation](48-13A-7.27.md) · 84 words
+- [N.J.S.A. 48:13A-7.28. Adjustment of rates](48-13A-7.28.md) · 104 words
+- [N.J.S.A. 48:13A-7.29. Annual fee](48-13A-7.29.md) · 115 words
+- [N.J.S.A. 48:13A-7.30. Solid waste disposal rates deemed just and reasonable](48-13A-7.30.md) · 229 words
+- [N.J.S.A. 48:13A-7.31. Contested case proceedings](48-13A-7.31.md) · 490 words
+- [N.J.S.A. 48:13A-7.32. Jurisdiction of department](48-13A-7.32.md) · 214 words
+- [N.J.S.A. 48:13A-7.33. Rules, regulations by department for regulatory reform](48-13A-7.33.md) · 50 words
+- [N.J.S.A. 48:13A-8. Failure to perform; department orders](48-13A-8.md) · 154 words
+- [N.J.S.A. 48:13A-9. Revocation or suspension of certificate of public convenience and necessity](48-13A-9.md) · 153 words
+- [N.J.S.A. 48:13A-10. Monopoly prohibited; recovery of damages; prequalification test](48-13A-10.md) · 191 words
+- [N.J.S.A. 48:13A-11. Attendance of witnesses; production of tariffs, accounts and documents](48-13A-11.md) · 306 words
+- [N.J.S.A. 48:13A-12. Penalties; injunctive relief; payment to fund](48-13A-12.md) · 492 words
+- [N.J.S.A. 48:13A-12.1. Solid waste vehicles not to transport food, rules and regulations](48-13A-12.1.md) · 334 words
+- [N.J.S.A. 48:13A-12.2. Violations, penalties](48-13A-12.2.md) · 191 words
+- [N.J.S.A. 48:13A-13. Derogation of rights](48-13A-13.md) · 32 words

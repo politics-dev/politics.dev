@@ -1,0 +1,467 @@
+# N.J.S.A. 13:1E
+
+New Jersey Statutes, Title 13. Conservation And Development--Parks And Reservations, chapter 1E. Code id: `us-nj/statutes`. 463 sections, 140,574 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 13:1E-1. Short title](13-1E-1.md) · 15 words
+- [N.J.S.A. 13:1E-2. Legislative findings and declaration of policy](13-1E-2.md) · 885 words
+- [N.J.S.A. 13:1E-3. Definitions](13-1E-3.md) · 745 words
+- [N.J.S.A. 13:1E-4. Supervision of solid waste collection activities, facilities, disposal operations](13-1E-4.md) · 182 words
+- [N.J.S.A. 13:1E-5. Registration statement, engineering design; approval](13-1E-5.md) · 237 words
+- [N.J.S.A. 13:1E-5a. Registration renewal of solid waste collection and disposal vehicles](13-1E-5a.md) · 65 words
+- [N.J.S.A. 13:1E-5.1. Application; notice to municipality; rejection or grant of tentative approval; transmittal with fact sheet; public hearing; recommendations of administrative law judge; approval or denial by department](13-1E-5.1.md) · 296 words
+- [N.J.S.A. 13:1E-5.2. Facility on site in more than one municipality; notices; affected municipalities as single party](13-1E-5.2.md) · 74 words
+- [N.J.S.A. 13:1E-5.3. Sanitary landfill facility on property of state college; prohibition of approval; termination of contractual right or regulatory approval; reimbursement](13-1E-5.3.md) · 609 words
+- [N.J.S.A. 13:1E-6. Powers and duties of department](13-1E-6.md) · 951 words
+- [N.J.S.A. 13:1E-7. Advisory Council on Solid Waste Management](13-1E-7.md) · 311 words
+- [N.J.S.A. 13:1E-8. Council powers](13-1E-8.md) · 308 words
+- [N.J.S.A. 13:1E-9. Codes, rules and regulations; enforcement; penalties](13-1E-9.md) · 2,035 words
+- [N.J.S.A. 13:1E-9.1. Surcharges](13-1E-9.1.md) · 51 words
+- [N.J.S.A. 13:1E-9.2. Reward for information](13-1E-9.2.md) · 166 words
+- [N.J.S.A. 13:1E-9.3. Disposal, transportation of solid waste; authorization](13-1E-9.3.md) · 236 words
+- [N.J.S.A. 13:1E-9.4. Penalties](13-1E-9.4.md) · 484 words
+- [N.J.S.A. 13:1E-9.5. Issuance of emergency order](13-1E-9.5.md) · 364 words
+- [N.J.S.A. 13:1E-9.6. Solid waste disposal offenses, degree of crime, penalties](13-1E-9.6.md) · 1,002 words
+- [N.J.S.A. 13:1E-11. Temporary approval of registration](13-1E-11.md) · 289 words
+- [N.J.S.A. 13:1E-12. Revocation or suspension of registration](13-1E-12.md) · 84 words
+- [N.J.S.A. 13:1E-13. Tax exemption](13-1E-13.md) · 24 words
+- [N.J.S.A. 13:1E-14. Liberal construction](13-1E-14.md) · 13 words
+- [N.J.S.A. 13:1E-15. Severability](13-1E-15.md) · 47 words
+- [N.J.S.A. 13:1E-15.1. Hours of operation; facility within 1000 feet of residential zone](13-1E-15.1.md) · 101 words
+- [N.J.S.A. 13:1E-18. Fees](13-1E-18.md) · 73 words
+- [N.J.S.A. 13:1E-19. Solid waste management districts; designation](13-1E-19.md) · 21 words
+- [N.J.S.A. 13:1E-20. Solid waste management plans](13-1E-20.md) · 820 words
+- [N.J.S.A. 13:1E-21. Solid waste management plan; report; contents](13-1E-21.md) · 1,394 words
+- [N.J.S.A. 13:1E-22. Prohibition of solid waste facilities competitive with facilities of public authority; agreements or contracts; authorization](13-1E-22.md) · 294 words
+- [N.J.S.A. 13:1E-23. Adoption of solid waste management plan; procedure; review](13-1E-23.md) · 1,707 words
+- [N.J.S.A. 13:1E-24. Submission to commissioner; approval, modification or rejection; certification; adoption of modification by district; filing](13-1E-24.md) · 1,027 words
+- [N.J.S.A. 13:1E-25. Payment of costs; adoption of County Solid Waste Disposal Financing Law](13-1E-25.md) · 145 words
+- [N.J.S.A. 13:1E-26. Approval by commissioner prior to construction, acquisition, or operation of facility](13-1E-26.md) · 368 words
+- [N.J.S.A. 13:1E-27. Solid waste facility deemed public utility](13-1E-27.md) · 72 words
+- [N.J.S.A. 13:1E-28. Annual payment to host municipality](13-1E-28.md) · 345 words
+- [N.J.S.A. 13:1E-28.1. Transfer station payment to host municipality](13-1E-28.1.md) · 375 words
+- [N.J.S.A. 13:1E-28.2. Nonapplicability](13-1E-28.2.md) · 58 words
+- [N.J.S.A. 13:1E-28.3. Annual economic benefit for certain neighboring municipalities](13-1E-28.3.md) · 536 words
+- [N.J.S.A. 13:1E-29. Issuance of bonds or modification or renewal of contracts involving solid waste facility after effective date of act](13-1E-29.md) · 375 words
+- [N.J.S.A. 13:1E-30. State grant for experiental, landfill mining projects; application; evaluation](13-1E-30.md) · 363 words
+- [N.J.S.A. 13:1E-31. Commitments and grants; approval; findings](13-1E-31.md) · 161 words
+- [N.J.S.A. 13:1E-32. Change in experimental project; written approval of commissioner](13-1E-32.md) · 50 words
+- [N.J.S.A. 13:1E-33. Inspections of experimental projects](13-1E-33.md) · 88 words
+- [N.J.S.A. 13:1E-34. Solid Waste Management Research and Development Fund; creation](13-1E-34.md) · 259 words
+- [N.J.S.A. 13:1E-34.1. Development of landfill mining demonstration project](13-1E-34.1.md) · 488 words
+- [N.J.S.A. 13:1E-34.2. Provisions of "Pinelands Protection Act" not modified](13-1E-34.2.md) · 53 words
+- [N.J.S.A. 13:1E-35. Liberal construction; severability](13-1E-35.md) · 149 words
+- [N.J.S.A. 13:1E-36. Exemption of construction and operation of planned disposal facility from provisions of act](13-1E-36.md) · 73 words
+- [N.J.S.A. 13:1E-37. Formulation and development of plan; state aid to districts](13-1E-37.md) · 102 words
+- [N.J.S.A. 13:1E-38. Definitions](13-1E-38.md) · 346 words
+- [N.J.S.A. 13:1E-39. Commercial solid waste facility near river flood hazard area; prohibition of disposal of certain waste materials](13-1E-39.md) · 55 words
+- [N.J.S.A. 13:1E-40. Hazardous wastes; list; transmittal to department and municipality](13-1E-40.md) · 89 words
+- [N.J.S.A. 13:1E-41. Monitoring wells; samples; analyses; order to discontinue acceptance of wastes; reacceptance; conditions](13-1E-41.md) · 225 words
+- [N.J.S.A. 13:1E-42. System for interception, collection and treatment of leachates; installation by 1980; approval; temporary disposal of septage and sewage sludge at designated solid waste facilities](13-1E-42.md) · 273 words
+- [N.J.S.A. 13:1E-42.1. Weekly inspection of major hazardous waste facilities](13-1E-42.1.md) · 177 words
+- [N.J.S.A. 13:1E-42.2. Assessment for inspection of major hazardous waste facility; schedule](13-1E-42.2.md) · 85 words
+- [N.J.S.A. 13:1E-43. Legislative findings and declarations](13-1E-43.md) · 266 words
+- [N.J.S.A. 13:1E-44. Definitions](13-1E-44.md) · 189 words
+- [N.J.S.A. 13:1E-45. District solid waste management plans; sludge; inventory and plans for disposal](13-1E-45.md) · 332 words
+- [N.J.S.A. 13:1E-46. Statewide solid waste management plan; sludge management strategy; directions to solid waste management district by department](13-1E-46.md) · 148 words
+- [N.J.S.A. 13:1E-47. Disposal of sludge in solid waste management district](13-1E-47.md) · 45 words
+- [N.J.S.A. 13:1E-48. Pursuit and coordination of federal, state or private aid](13-1E-48.md) · 46 words
+- [N.J.S.A. 13:1E-48.1. Short title](13-1E-48.1.md) · 22 words
+- [N.J.S.A. 13:1E-48.2. Findings, declarations](13-1E-48.2.md) · 450 words
+- [N.J.S.A. 13:1E-48.3. Definitions](13-1E-48.3.md) · 663 words
+- [N.J.S.A. 13:1E-48.4. Regulated medical waste management system](13-1E-48.4.md) · 177 words
+- [N.J.S.A. 13:1E-48.5. Interim regulation](13-1E-48.5.md) · 301 words
+- [N.J.S.A. 13:1E-48.6. Requirements; certification](13-1E-48.6.md) · 351 words
+- [N.J.S.A. 13:1E-48.7. Generator registration, fees](13-1E-48.7.md) · 140 words
+- [N.J.S.A. 13:1E-48.8. Transporter requirements](13-1E-48.8.md) · 220 words
+- [N.J.S.A. 13:1E-48.9. Transporter application, fees](13-1E-48.9.md) · 67 words
+- [N.J.S.A. 13:1E-48.10. Acceptance for disposal](13-1E-48.10.md) · 64 words
+- [N.J.S.A. 13:1E-48.11. Instruction](13-1E-48.11.md) · 80 words
+- [N.J.S.A. 13:1E-48.12. Regulation of flow](13-1E-48.12.md) · 435 words
+- [N.J.S.A. 13:1E-48.13. State regulated medical waste management plan](13-1E-48.13.md) · 509 words
+- [N.J.S.A. 13:1E-48.14. Commercial facilities](13-1E-48.14.md) · 425 words
+- [N.J.S.A. 13:1E-48.15. County shortfall determination](13-1E-48.15.md) · 231 words
+- [N.J.S.A. 13:1E-48.16. County options](13-1E-48.16.md) · 310 words
+- [N.J.S.A. 13:1E-48.16a. Preparation, adoption of sharps disposal component for district solid waste management plan](13-1E-48.16a.md) · 249 words
+- [N.J.S.A. 13:1E-48.16b. Rules, regulations](13-1E-48.16b.md) · 136 words
+- [N.J.S.A. 13:1E-48.17. Noncompliance determination](13-1E-48.17.md) · 298 words
+- [N.J.S.A. 13:1E-48.18. Payments to county; surcharges](13-1E-48.18.md) · 298 words
+- [N.J.S.A. 13:1E-48.19. Regional procedures](13-1E-48.19.md) · 68 words
+- [N.J.S.A. 13:1E-48.20. Enforcement](13-1E-48.20.md) · 2,106 words
+- [N.J.S.A. 13:1E-48.21. Strict liability](13-1E-48.21.md) · 60 words
+- [N.J.S.A. 13:1E-48.22. Temporary approval](13-1E-48.22.md) · 91 words
+- [N.J.S.A. 13:1E-48.23. Revocation; suspension of registration; reissuance, reinstatement](13-1E-48.23.md) · 285 words
+- [N.J.S.A. 13:1E-48.23a. Violations, revocation of generator's registration; application for reissuance](13-1E-48.23a.md) · 247 words
+- [N.J.S.A. 13:1E-48.23b. Violations, revocation of health care professionals' license; application for reissuance](13-1E-48.23b.md) · 272 words
+- [N.J.S.A. 13:1E-48.24. Reward to informant](13-1E-48.24.md) · 174 words
+- [N.J.S.A. 13:1E-48.25. State agencies included](13-1E-48.25.md) · 24 words
+- [N.J.S.A. 13:1E-48.26. Allocation of fees](13-1E-48.26.md) · 49 words
+- [N.J.S.A. 13:1E-48.27. Rules, regulations](13-1E-48.27.md) · 18 words
+- [N.J.S.A. 13:1E-48.28. Local regulation superseded](13-1E-48.28.md) · 39 words
+- [N.J.S.A. 13:1E-49. Short title](13-1E-49.md) · 23 words
+- [N.J.S.A. 13:1E-50. Legislative findings and declarations](13-1E-50.md) · 296 words
+- [N.J.S.A. 13:1E-51. Definitions](13-1E-51.md) · 659 words
+- [N.J.S.A. 13:1E-52. Hazardous waste facilities siting commission](13-1E-52.md) · 917 words
+- [N.J.S.A. 13:1E-53. Powers](13-1E-53.md) · 329 words
+- [N.J.S.A. 13:1E-55.1. Annual program analysis required](13-1E-55.1.md) · 107 words
+- [N.J.S.A. 13:1E-57. Criteria for siting of new major hazardous waste facilities; preparation and adoption](13-1E-57.md) · 587 words
+- [N.J.S.A. 13:1E-58. Major hazardous waste facilities plan; preparation and adoption; contents; public information program](13-1E-58.md) · 581 words
+- [N.J.S.A. 13:1E-59. Site designations; proposal and adoption](13-1E-59.md) · 708 words
+- [N.J.S.A. 13:1E-60. Construction of major hazardous waste facility; registration statement and engineering design; review; approval; findings; fees; exemptions](13-1E-60.md) · 1,162 words
+- [N.J.S.A. 13:1E-61. Criteria for new major hazardous waste facilities; failure to meet requirements; approval; findings](13-1E-61.md) · 167 words
+- [N.J.S.A. 13:1E-62. Joint and severally strict liability of owners and operators](13-1E-62.md) · 113 words
+- [N.J.S.A. 13:1E-63. Construction and operation; inapplicability of local government approval or zoning ordinance; compliance with state law; inspections](13-1E-63.md) · 113 words
+- [N.J.S.A. 13:1E-64. Weekly inspections by local health board or department; violations; injunction or other relief; disposition of penalties](13-1E-64.md) · 345 words
+- [N.J.S.A. 13:1E-65. Right of entry of local inspector](13-1E-65.md) · 59 words
+- [N.J.S.A. 13:1E-66. Failure to comply with laws or rules and regulations; enforcement and closure actions](13-1E-66.md) · 49 words
+- [N.J.S.A. 13:1E-67. Award for information on violations](13-1E-67.md) · 71 words
+- [N.J.S.A. 13:1E-68. Evidence of financial responsibility; mechanism to defray closing costs and post-closure monitoring expenses](13-1E-68.md) · 85 words
+- [N.J.S.A. 13:1E-69. Conservatorship](13-1E-69.md) · 441 words
+- [N.J.S.A. 13:1E-70. Conservator; powers and duties](13-1E-70.md) · 564 words
+- [N.J.S.A. 13:1E-71. Compensation for services, costs and expenses in conservatorship action](13-1E-71.md) · 56 words
+- [N.J.S.A. 13:1E-72. Assumption of outstanding debts of former registrant by purchaser](13-1E-72.md) · 85 words
+- [N.J.S.A. 13:1E-73. Payment of net earnings during conservatorship; approval](13-1E-73.md) · 67 words
+- [N.J.S.A. 13:1E-74. Disposition in bulk of all property; net proceeds to former or suspended registrant](13-1E-74.md) · 65 words
+- [N.J.S.A. 13:1E-75. Conservator; subjection to laws, rules and regulations and conditions and restrictions in statement or design](13-1E-75.md) · 52 words
+- [N.J.S.A. 13:1E-76. Discontinuation of conservatorship action; disposition of securities issued by former or suspended registrant; inapplicability to powers of conservator](13-1E-76.md) · 184 words
+- [N.J.S.A. 13:1E-77. Reports of conservator; availability and distribution; publication](13-1E-77.md) · 99 words
+- [N.J.S.A. 13:1E-78. Creditor or party in interest aggrieved by alleged breach of fiduciary obligation; review](13-1E-78.md) · 43 words
+- [N.J.S.A. 13:1E-79. Qualifications of conservator; investigation and report](13-1E-79.md) · 33 words
+- [N.J.S.A. 13:1E-80. Taxation of hazardous waste facilities; collection of excess amounts; lower payments directed by commission](13-1E-80.md) · 483 words
+- [N.J.S.A. 13:1E-81. Eminent domain](13-1E-81.md) · 476 words
+- [N.J.S.A. 13:1E-82. Conflict of interest of member, officer, employee or agent of commission](13-1E-82.md) · 70 words
+- [N.J.S.A. 13:1E-83. Annual audit of commission](13-1E-83.md) · 26 words
+- [N.J.S.A. 13:1E-84. Annual report](13-1E-84.md) · 47 words
+- [N.J.S.A. 13:1E-85. Rules and regulations](13-1E-85.md) · 42 words
+- [N.J.S.A. 13:1E-86. Report; need for State construction and operation of major hazardous waste facilities or exchange](13-1E-86.md) · 91 words
+- [N.J.S.A. 13:1E-87. Criteria for siting of new facility; resumption of activity by existing facility](13-1E-87.md) · 401 words
+- [N.J.S.A. 13:1E-88. Commission or department; prohibited acts; prohibition of regulation of rates, fees or charges by certain governmental agencies](13-1E-88.md) · 122 words
+- [N.J.S.A. 13:1E-89. Precedence of act over laws, rules and regulations in conflict or inconsistent with act](13-1E-89.md) · 98 words
+- [N.J.S.A. 13:1E-90. Severability](13-1E-90.md) · 77 words
+- [N.J.S.A. 13:1E-91. Liberal construction of act](13-1E-91.md) · 53 words
+- [N.J.S.A. 13:1E-96. State Recycling Fund; allocation of moneys](13-1E-96.md) · 995 words
+- [N.J.S.A. 13:1E-96.1. Functions, etc. transferred to Department of Environmental Protection](13-1E-96.1.md) · 94 words
+- [N.J.S.A. 13:1E-96.2. Short title](13-1E-96.2.md) · 15 words
+- [N.J.S.A. 13:1E-96.3. Findings, declarations relative to recycling goals and recycling of solid waste](13-1E-96.3.md) · 446 words
+- [N.J.S.A. 13:1E-96.4. Definitions relative to recycling of solid waste](13-1E-96.4.md) · 694 words
+- [N.J.S.A. 13:1E-96.5. Recycling tax on owner, operator of solid waste facility; applicability; rate](13-1E-96.5.md) · 1,390 words
+- [N.J.S.A. 13:1E-96.6. Recycling tax suspended when beverage containers are refundable](13-1E-96.6.md) · 57 words
+- [N.J.S.A. 13:1E-96.7. Annual appropriations; conditions](13-1E-96.7.md) · 216 words
+- [N.J.S.A. 13:1E-96.8. "New Jersey Recycling Awards Program."](13-1E-96.8.md) · 384 words
+- [N.J.S.A. 13:1E-99.3. Penalties for littering](13-1E-99.3.md) · 303 words
+- [N.J.S.A. 13:1E-99.4. Banned containers](13-1E-99.4.md) · 109 words
+- [N.J.S.A. 13:1E-99.11. Findings, declarations](13-1E-99.11.md) · 294 words
+- [N.J.S.A. 13:1E-99.12. Definitions](13-1E-99.12.md) · 1,130 words
+- [N.J.S.A. 13:1E-99.13. District recycling plan](13-1E-99.13.md) · 557 words
+- [N.J.S.A. 13:1E-99.13a. Adoption of model ordinance on recycling in multifamily housing](13-1E-99.13a.md) · 191 words
+- [N.J.S.A. 13:1E-99.13b. Written cooperative marketing agreement](13-1E-99.13b.md) · 46 words
+- [N.J.S.A. 13:1E-99.14. Contracts for recycling services](13-1E-99.14.md) · 269 words
+- [N.J.S.A. 13:1E-99.15. Exemption](13-1E-99.15.md) · 120 words
+- [N.J.S.A. 13:1E-99.16. Municipal recycling system](13-1E-99.16.md) · 646 words
+- [N.J.S.A. 13:1E-99.17. Bidding for collection, disposal of recyclable materials](13-1E-99.17.md) · 92 words
+- [N.J.S.A. 13:1E-99.18. Identification as recyclable container](13-1E-99.18.md) · 73 words
+- [N.J.S.A. 13:1E-99.19. Written determination](13-1E-99.19.md) · 212 words
+- [N.J.S.A. 13:1E-99.20. Disposition, recycling of automobile tires](13-1E-99.20.md) · 107 words
+- [N.J.S.A. 13:1E-99.20a. Definitions](13-1E-99.20a.md) · 257 words
+- [N.J.S.A. 13:1E-99.20b. Scrap tire collection, hauler license](13-1E-99.20b.md) · 493 words
+- [N.J.S.A. 13:1E-99.20c. Scrap tire management system](13-1E-99.20c.md) · 421 words
+- [N.J.S.A. 13:1E-99.20d. Valid permit needed for scrap tire storage, collection, disposal site, exemptions](13-1E-99.20d.md) · 722 words
+- [N.J.S.A. 13:1E-99.20e. Violations, penalties](13-1E-99.20e.md) · 831 words
+- [N.J.S.A. 13:1E-99.21. Use of leaf composting, vegetative waste composting facilities or recycling center](13-1E-99.21.md) · 291 words
+- [N.J.S.A. 13:1E-99.21a. Authorization to own or operate leaf composting facility](13-1E-99.21a.md) · 104 words
+- [N.J.S.A. 13:1E-99.21b. Requirements for licensing for owner, operator of leaf composting facility](13-1E-99.21b.md) · 118 words
+- [N.J.S.A. 13:1E-99.21c. Leaf composting demonstration projects](13-1E-99.21c.md) · 100 words
+- [N.J.S.A. 13:1E-99.21d. Vehicles for transporting leaves to facility, registration not required](13-1E-99.21d.md) · 67 words
+- [N.J.S.A. 13:1E-99.21e. Jurisdiction over charges, rates; revenue not included in tariff computation](13-1E-99.21e.md) · 111 words
+- [N.J.S.A. 13:1E-99.21f. Rules, regulations](13-1E-99.21f.md) · 32 words
+- [N.J.S.A. 13:1E-99.22. Municipal leaf collection](13-1E-99.22.md) · 152 words
+- [N.J.S.A. 13:1E-99.23. Preference to materials paid with public funds](13-1E-99.23.md) · 48 words
+- [N.J.S.A. 13:1E-99.24. Purchase of recycled paper, products; review of bid specs](13-1E-99.24.md) · 192 words
+- [N.J.S.A. 13:1E-99.25. Contracts for recycled paper, products](13-1E-99.25.md) · 252 words
+- [N.J.S.A. 13:1E-99.26. Cooperative purchase, marketing](13-1E-99.26.md) · 125 words
+- [N.J.S.A. 13:1E-99.27. Increasing percentage of recycled paper](13-1E-99.27.md) · 440 words
+- [N.J.S.A. 13:1E-99.27a. Contracts for purchase of recycled nonpaper products](13-1E-99.27a.md) · 128 words
+- [N.J.S.A. 13:1E-99.28. Recyclable paving materials](13-1E-99.28.md) · 95 words
+- [N.J.S.A. 13:1E-99.28a. Use of recycled asphalt pavement](13-1E-99.28a.md) · 386 words
+- [N.J.S.A. 13:1E-99.28b. Steel slag use, aggregate; definitions](13-1E-99.28b.md) · 730 words
+- [N.J.S.A. 13:1E-99.29. Fuel from waste oil](13-1E-99.29.md) · 75 words
+- [N.J.S.A. 13:1E-99.30. Compliance with district recycling plan](13-1E-99.30.md) · 144 words
+- [N.J.S.A. 13:1E-99.31. Resource recovery facility to comply with district recycling plan](13-1E-99.31.md) · 140 words
+- [N.J.S.A. 13:1E-99.32. Short title](13-1E-99.32.md) · 30 words
+- [N.J.S.A. 13:1E-99.33. Recycling activities outside BPU jurisdiction](13-1E-99.33.md) · 88 words
+- [N.J.S.A. 13:1E-99.34. Recycling centers](13-1E-99.34.md) · 156 words
+- [N.J.S.A. 13:1E-99.34a. Mobile electronic waste destruction units, operation without DEP permit](13-1E-99.34a.md) · 188 words
+- [N.J.S.A. 13:1E-99.35. Sale of motor oil; rules, regulations](13-1E-99.35.md) · 201 words
+- [N.J.S.A. 13:1E-99.36. Sign posted "used oil collection center" defined; rules, regulations](13-1E-99.36.md) · 145 words
+- [N.J.S.A. 13:1E-99.37. Statewide Mandatory Source Separation and Recycling Program Fund](13-1E-99.37.md) · 287 words
+- [N.J.S.A. 13:1E-99.38. Marketing studies](13-1E-99.38.md) · 257 words
+- [N.J.S.A. 13:1E-99.39. Report to Legislature](13-1E-99.39.md) · 110 words
+- [N.J.S.A. 13:1E-99.40. Definitions](13-1E-99.40.md) · 184 words
+- [N.J.S.A. 13:1E-99.41. Material code labels on bottles, containers; required](13-1E-99.41.md) · 326 words
+- [N.J.S.A. 13:1E-99.42. Violations, penalties](13-1E-99.42.md) · 145 words
+- [N.J.S.A. 13:1E-99.43. Rules, regulations](13-1E-99.43.md) · 34 words
+- [N.J.S.A. 13:1E-99.44. Short title](13-1E-99.44.md) · 16 words
+- [N.J.S.A. 13:1E-99.45. Findings, declarations, determinations](13-1E-99.45.md) · 248 words
+- [N.J.S.A. 13:1E-99.46. Definitions](13-1E-99.46.md) · 350 words
+- [N.J.S.A. 13:1E-99.47. Sale of certain packages, components, packaged products, restricted; terms defined](13-1E-99.47.md) · 391 words
+- [N.J.S.A. 13:1E-99.48. Exemptions, criteria](13-1E-99.48.md) · 1,273 words
+- [N.J.S.A. 13:1E-99.49. Request for information by department](13-1E-99.49.md) · 111 words
+- [N.J.S.A. 13:1E-99.50. Fees](13-1E-99.50.md) · 80 words
+- [N.J.S.A. 13:1E-99.51. Certification of compliance](13-1E-99.51.md) · 218 words
+- [N.J.S.A. 13:1E-99.52. Determination of compliance by department](13-1E-99.52.md) · 275 words
+- [N.J.S.A. 13:1E-99.53. Noncompliance](13-1E-99.53.md) · 262 words
+- [N.J.S.A. 13:1E-99.54. Violations, penalties, remedies](13-1E-99.54.md) · 1,343 words
+- [N.J.S.A. 13:1E-99.55. "Toxic Packaging Reduction Fund" created](13-1E-99.55.md) · 101 words
+- [N.J.S.A. 13:1E-99.56. Review, report](13-1E-99.56.md) · 284 words
+- [N.J.S.A. 13:1E-99.57. Request for copy of declaration of exemption, certificate of compliance](13-1E-99.57.md) · 79 words
+- [N.J.S.A. 13:1E-99.58. Rules, regulations](13-1E-99.58.md) · 26 words
+- [N.J.S.A. 13:1E-99.59. Short title](13-1E-99.59.md) · 22 words
+- [N.J.S.A. 13:1E-99.60. Findings, declarations](13-1E-99.60.md) · 548 words
+- [N.J.S.A. 13:1E-99.61. Definitions relative to dry cell batteries](13-1E-99.61.md) · 907 words
+- [N.J.S.A. 13:1E-99.62. Restricted sales of certain batteries](13-1E-99.62.md) · 176 words
+- [N.J.S.A. 13:1E-99.63. Restricted sale of consumer mercuric oxide battery](13-1E-99.63.md) · 118 words
+- [N.J.S.A. 13:1E-99.64. Sale of rechargeable consumer products restricted, exemptions](13-1E-99.64.md) · 664 words
+- [N.J.S.A. 13:1E-99.65. Sale of certain batteries dependent on battery management plan](13-1E-99.65.md) · 180 words
+- [N.J.S.A. 13:1E-99.66. Submission of battery management plan](13-1E-99.66.md) · 923 words
+- [N.J.S.A. 13:1E-99.67. Submission of dry cell battery collection plan](13-1E-99.67.md) · 282 words
+- [N.J.S.A. 13:1E-99.68. Disposal of mercuric oxide batteries as solid waste, prohibited](13-1E-99.68.md) · 145 words
+- [N.J.S.A. 13:1E-99.69. Disposal of used nickel-cadmium rechargeable batteries as solid waste, prohibited](13-1E-99.69.md) · 186 words
+- [N.J.S.A. 13:1E-99.70. Solid waste collector not to collect certain used batteries](13-1E-99.70.md) · 76 words
+- [N.J.S.A. 13:1E-99.71. Solid waste facility not to accept certain used batteries for disposal](13-1E-99.71.md) · 81 words
+- [N.J.S.A. 13:1E-99.72. Retailers, distributors, manufacturers to accept used batteries](13-1E-99.72.md) · 374 words
+- [N.J.S.A. 13:1E-99.73. Institutional generator to provide for disposal of certain batteries](13-1E-99.73.md) · 139 words
+- [N.J.S.A. 13:1E-99.74. Adoption of district household hazardous waste management plan](13-1E-99.74.md) · 309 words
+- [N.J.S.A. 13:1E-99.75. Implementation of countywide used dry cell battery source separation and collection program](13-1E-99.75.md) · 154 words
+- [N.J.S.A. 13:1E-99.76. Order issued by commissioner to manufacturers](13-1E-99.76.md) · 503 words
+- [N.J.S.A. 13:1E-99.77. Addressing consumer complaints, establishment of public education program, determination of compliance](13-1E-99.77.md) · 87 words
+- [N.J.S.A. 13:1E-99.78. Violations, penalties](13-1E-99.78.md) · 146 words
+- [N.J.S.A. 13:1E-99.79. Rules, regulations](13-1E-99.79.md) · 24 words
+- [N.J.S.A. 13:1E-99.80. Report by commissioner to the Legislature](13-1E-99.80.md) · 217 words
+- [N.J.S.A. 13:1E-99.81. Collector, transporter exemptions](13-1E-99.81.md) · 46 words
+- [N.J.S.A. 13:1E-99.81a. Short title](13-1E-99.81a.md) · 19 words
+- [N.J.S.A. 13:1E-99.81b. Definitions](13-1E-99.81b.md) · 576 words
+- [N.J.S.A. 13:1E-99.81c. Propulsion battery, permanent label, information](13-1E-99.81c.md) · 79 words
+- [N.J.S.A. 13:1E-99.81d. Needs assessment, availability, authorize propulsion battery recyclers, infrastructure, related, implementation; report, Governor, Legislature](13-1E-99.81d.md) · 164 words
+- [N.J.S.A. 13:1E-99.81e. Disposal, propulsion battery, module, cell, restrictions](13-1E-99.81e.md) · 240 words
+- [N.J.S.A. 13:1E-99.81f. Rules, regulations; battery management plan; end-of-life management, propulsion battery, responsibility](13-1E-99.81f.md) · 1,013 words
+- [N.J.S.A. 13:1E-99.81g. Complete battery management plan, approval, disapproval, timeline](13-1E-99.81g.md) · 545 words
+- [N.J.S.A. 13:1E-99.81h. Locations to deliver unwanted propulsion battery](13-1E-99.81h.md) · 288 words
+- [N.J.S.A. 13:1E-99.81i. Battery management plan, collection services, educational materials for consumers](13-1E-99.81i.md) · 110 words
+- [N.J.S.A. 13:1E-99.81j. Violations, recourse](13-1E-99.81j.md) · 100 words
+- [N.J.S.A. 13:1E-99.81k. Propulsion battery producer, register, Department of Environmental Protection](13-1E-99.81k.md) · 56 words
+- [N.J.S.A. 13:1E-99.81l. Propulsion battery producer, report, number sold, offered for sale, distributed in New Jersey, Department of Environmental Protection](13-1E-99.81l.md) · 85 words
+- [N.J.S.A. 13:1E-99.82. Short title](13-1E-99.82.md) · 18 words
+- [N.J.S.A. 13:1E-99.83. Findings, declarations relative to mercury pollution from switches in scrap vehicles](13-1E-99.83.md) · 545 words
+- [N.J.S.A. 13:1E-99.84. Definitions relative to mercury switches in scrap vehicles](13-1E-99.84.md) · 291 words
+- [N.J.S.A. 13:1E-99.85. Development of mercury minimization plan for vehicles by manufacturers](13-1E-99.85.md) · 747 words
+- [N.J.S.A. 13:1E-99.86. Approval, disapproval, conditional approval of mercury minimization plan](13-1E-99.86.md) · 377 words
+- [N.J.S.A. 13:1E-99.87. Removal of mercury switches](13-1E-99.87.md) · 415 words
+- [N.J.S.A. 13:1E-99.88. Manufacturer's report to commissioner relative to implementation of mercury minimization plan](13-1E-99.88.md) · 253 words
+- [N.J.S.A. 13:1E-99.89. Violations, civil action, penalty](13-1E-99.89.md) · 976 words
+- [N.J.S.A. 13:1E-99.90. Revision of policies of Department of the Treasury relative to purchase of vehicles](13-1E-99.90.md) · 60 words
+- [N.J.S.A. 13:1E-99.91. Sale of certain mercury thermometers prohibited](13-1E-99.91.md) · 78 words
+- [N.J.S.A. 13:1E-99.92. DEP responsible for compliance, public education program](13-1E-99.92.md) · 83 words
+- [N.J.S.A. 13:1E-99.93. Violations, penalties](13-1E-99.93.md) · 135 words
+- [N.J.S.A. 13:1E-99.94. Short title](13-1E-99.94.md) · 19 words
+- [N.J.S.A. 13:1E-99.95. Definitions relative to electronic waste management](13-1E-99.95.md) · 1,406 words
+- [N.J.S.A. 13:1E-99.99. Noncompliance by manufacturer, prohibition from sales](13-1E-99.99.md) · 184 words
+- [N.J.S.A. 13:1E-99.100. Labeling of electronic device required](13-1E-99.100.md) · 44 words
+- [N.J.S.A. 13:1E-99.101. Compliance with Directive 2002/94/EC](13-1E-99.101.md) · 159 words
+- [N.J.S.A. 13:1E-99.102. Duties of department, registration fee](13-1E-99.102.md) · 231 words
+- [N.J.S.A. 13:1E-99.103. Requirements for certain manufacturers; plans](13-1E-99.103.md) · 995 words
+- [N.J.S.A. 13:1E-99.104. Information provided by retailer relative to recycling](13-1E-99.104.md) · 187 words
+- [N.J.S.A. 13:1E-99.105. Determination of market share; annual report](13-1E-99.105.md) · 498 words
+- [N.J.S.A. 13:1E-99.105a. Standard program for collection, transportation, recycling of covered electronic devices from consumers](13-1E-99.105a.md) · 400 words
+- [N.J.S.A. 13:1E-99.105b. Registration of authorized recycler; fee](13-1E-99.105b.md) · 253 words
+- [N.J.S.A. 13:1E-99.105c. Information required from operator of collection location](13-1E-99.105c.md) · 398 words
+- [N.J.S.A. 13:1E-99.105d. Noncompliance; fee](13-1E-99.105d.md) · 96 words
+- [N.J.S.A. 13:1E-99.105e. "Electronic Waste Management Fund."](13-1E-99.105e.md) · 281 words
+- [N.J.S.A. 13:1E-99.106. Maintenance of Internet website, toll-free number listing recycling sites](13-1E-99.106.md) · 121 words
+- [N.J.S.A. 13:1E-99.108. Recycling of covered electronic devices; compliance with laws; performance requirements](13-1E-99.108.md) · 161 words
+- [N.J.S.A. 13:1E-99.109. Used covered electronic device, disposal as solid waste prohibited](13-1E-99.109.md) · 247 words
+- [N.J.S.A. 13:1E-99.110. Enforcement; violations, penalties](13-1E-99.110.md) · 1,430 words
+- [N.J.S.A. 13:1E-99.111. Rules, regulations; use of fees](13-1E-99.111.md) · 353 words
+- [N.J.S.A. 13:1E-99.112. Establishment of organizations, compacts](13-1E-99.112.md) · 31 words
+- [N.J.S.A. 13:1E-99.113. Intent of act; implementation of national program](13-1E-99.113.md) · 167 words
+- [N.J.S.A. 13:1E-99.114. Report posted on website, submitted to Legislature](13-1E-99.114.md) · 101 words
+- [N.J.S.A. 13:1E-99.115. Guidelines for handling food waste for certain institutions](13-1E-99.115.md) · 291 words
+- [N.J.S.A. 13:1E-99.115a. Schools, delivery, process, compostable, anaerobically digestible food waste, parameters; Department of Environmental Protection, guidance, rules, regulations](13-1E-99.115a.md) · 683 words
+- [N.J.S.A. 13:1E-99.116. Certain wheel weights prohibited; terms defined](13-1E-99.116.md) · 177 words
+- [N.J.S.A. 13:1E-99.117. Public education program](13-1E-99.117.md) · 86 words
+- [N.J.S.A. 13:1E-99.118. Violations, penalties](13-1E-99.118.md) · 109 words
+- [N.J.S.A. 13:1E-99.119. Sale, distribution of products containing asbestos prohibited](13-1E-99.119.md) · 75 words
+- [N.J.S.A. 13:1E-99.120. Public education program; enforcement](13-1E-99.120.md) · 66 words
+- [N.J.S.A. 13:1E-99.121. Violations, penalties](13-1E-99.121.md) · 113 words
+- [N.J.S.A. 13:1E-99.122. Definitions relative to food waste](13-1E-99.122.md) · 340 words
+- [N.J.S.A. 13:1E-99.123. Requirements for large food waste generator; violations, penalties](13-1E-99.123.md) · 780 words
+- [N.J.S.A. 13:1E-99.124. Economic benefit for municipality](13-1E-99.124.md) · 256 words
+- [N.J.S.A. 13:1E-99.125. Food Waste Recycling Market Development Council](13-1E-99.125.md) · 368 words
+- [N.J.S.A. 13:1E-99.126. Findings, declarations relative to certain single-use products](13-1E-99.126.md) · 610 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.127. Definitions relative to certain single-use products](13-1E-99.127.md) · 583 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.128. Dispensing of single-use plastic carryout bags prohibited](13-1E-99.128.md) · 243 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.129. Dispensing of polystyrene form food service products prohibited](13-1E-99.129.md) · 459 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.130. Dispensing of single-use plastic straws](13-1E-99.130.md) · 292 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.131. Violations, penalties](13-1E-99.131.md) · 313 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.132. Plastics Advisory Council](13-1E-99.132.md) · 634 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.133. Program to assist businesses with compliance](13-1E-99.133.md) · 213 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.134. Rules, regulations](13-1E-99.134.md) · 31 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.134a. Definitions](13-1E-99.134a.md) · 424 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.134b. Single-use utensils, condiments prohibited, full-service restaurants, parameters, exceptions](13-1E-99.134b.md) · 577 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.134c. Violation against single-use utensil, condiment prohibition, penalties, exceptions](13-1E-99.134c.md) · 417 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.134d. Education campaign, benefits of reducing single-use utensils, condiments](13-1E-99.134d.md) · 56 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.134e. Superseding State regulation of single-use utensils, condiments, over municipality, county](13-1E-99.134e.md) · 83 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.135. Definitions](13-1E-99.135.md) · 808 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.136. Calculation of postconsumer recycled content](13-1E-99.136.md) · 268 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.137. Rigid plastic containers, percentage of postconsumer recycled content increase; certain exemptions](13-1E-99.137.md) · 345 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.138. Plastic beverage containers, percentage of postconsumer recycled content increase](13-1E-99.138.md) · 151 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.139. Glass containers, percentage of postconsumer recycled content increase](13-1E-99.139.md) · 124 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.140. Paper carryout bags, percentage of postconsumer recycled content increase](13-1E-99.140.md) · 64 words · featured: Single-use plastic and paper bag law
+- [N.J.S.A. 13:1E-99.141. Plastic carryout bags, percentage of postconsumer recycled content increase](13-1E-99.141.md) · 60 words
+- [N.J.S.A. 13:1E-99.142. Plastic trash bags, percentage of postconsumer recycled content increase](13-1E-99.142.md) · 249 words
+- [N.J.S.A. 13:1E-99.143. Adjustment of postconsumer recycled content requirements, authority](13-1E-99.143.md) · 190 words
+- [N.J.S.A. 13:1E-99.144. Certain exemptions for postconsumer recycled content requirements](13-1E-99.144.md) · 234 words
+- [N.J.S.A. 13:1E-99.145. Waivers, criteria](13-1E-99.145.md) · 357 words
+- [N.J.S.A. 13:1E-99.146. Alternative compliance plan, requirements](13-1E-99.146.md) · 303 words
+- [N.J.S.A. 13:1E-99.147. Registration, fees, certain exemptions](13-1E-99.147.md) · 283 words
+- [N.J.S.A. 13:1E-99.148. Compliance, certification, proof of exemption](13-1E-99.148.md) · 558 words
+- [N.J.S.A. 13:1E-99.149. Restriction on polystyrene loose fill packaging](13-1E-99.149.md) · 107 words
+- [N.J.S.A. 13:1E-99.150. Violations, penalties](13-1E-99.150.md) · 1,122 words
+- [N.J.S.A. 13:1E-99.151. Protection of proprietary information, trade secrets](13-1E-99.151.md) · 54 words
+- [N.J.S.A. 13:1E-99.152. "Recycling Enhancement Penalty Account" established, Department of the Treasury](13-1E-99.152.md) · 197 words
+- [N.J.S.A. 13:1E-99.153. Act supersedes local laws](13-1E-99.153.md) · 97 words
+- [N.J.S.A. 13:1E-99.154. Liability on news media](13-1E-99.154.md) · 34 words
+- [N.J.S.A. 13:1E-99.155. P.L.2020, c.117 not affected](13-1E-99.155.md) · 24 words
+- [N.J.S.A. 13:1E-99.156. Rules and regulations, incentives to collect, reuse polyethylene film](13-1E-99.156.md) · 103 words
+- [N.J.S.A. 13:1E-99.157. Assessment of implementation, report to the Governor, Legislature, Senate Environment and Energy Committee, Assembly Environment and Solid Waste Committee](13-1E-99.157.md) · 110 words
+- [N.J.S.A. 13:1E-99.158. Definitions; postconsumer recycled content requirements for plastic construction materials; exceptions](13-1E-99.158.md) · 566 words
+- [N.J.S.A. 13:1E-100. Short title](13-1E-100.md) · 19 words
+- [N.J.S.A. 13:1E-101. Legislative findings and declarations](13-1E-101.md) · 139 words
+- [N.J.S.A. 13:1E-102. Definitions](13-1E-102.md) · 314 words
+- [N.J.S.A. 13:1E-103. Joint and several liability of owner or operator for proper operation and closure](13-1E-103.md) · 44 words
+- [N.J.S.A. 13:1E-104. Sanitary landfill facility tax](13-1E-104.md) · 603 words
+- [N.J.S.A. 13:1E-105. Sanitary landfill facility contingency fund](13-1E-105.md) · 67 words
+- [N.J.S.A. 13:1E-106. Strict liability of fund for damages due to operations or closure of sanitary landfill; payment](13-1E-106.md) · 262 words
+- [N.J.S.A. 13:1E-107. Limitations on claims](13-1E-107.md) · 28 words
+- [N.J.S.A. 13:1E-108. Disbursement of fund](13-1E-108.md) · 192 words
+- [N.J.S.A. 13:1E-109. Monthly deposits in escrow account; violation crime of third degree; increased tariffs](13-1E-109.md) · 351 words
+- [N.J.S.A. 13:1E-109.1. Meadowlands Commission payment to certain solid waste debt defeasance fund](13-1E-109.1.md) · 129 words
+- [N.J.S.A. 13:1E-109.2. Payments into escrow accounts of Meadowlands Commission, certain, authorized](13-1E-109.2.md) · 145 words
+- [N.J.S.A. 13:1E-110. Landfill closure account audits](13-1E-110.md) · 124 words
+- [N.J.S.A. 13:1E-111. Rights of subrogation of fund](13-1E-111.md) · 36 words
+- [N.J.S.A. 13:1E-112. Tax and escrow collected as surcharge; adjustments](13-1E-112.md) · 156 words
+- [N.J.S.A. 13:1E-114. Rules and regulations](13-1E-114.md) · 29 words
+- [N.J.S.A. 13:1E-115. Availability of other remedies; remedies additional to existing law](13-1E-115.md) · 74 words
+- [N.J.S.A. 13:1E-116. Contract for sale of land; statement of use as sanitary landfill facility; violation; voidability](13-1E-116.md) · 98 words
+- [N.J.S.A. 13:1E-116.1. Short title](13-1E-116.1.md) · 20 words
+- [N.J.S.A. 13:1E-116.2. Definitions regarding municipal landfill sites](13-1E-116.2.md) · 874 words
+- [N.J.S.A. 13:1E-116.3. Redevelopment agreement, negotiation](13-1E-116.3.md) · 188 words
+- [N.J.S.A. 13:1E-116.4. Reimbursement of costs of closure and remediation](13-1E-116.4.md) · 346 words
+- [N.J.S.A. 13:1E-116.5. Memorandum of agreement to qualify for reimbursement certification](13-1E-116.5.md) · 214 words
+- [N.J.S.A. 13:1E-116.6. Municipal Landfill Closure and Remediation Fund](13-1E-116.6.md) · 232 words
+- [N.J.S.A. 13:1E-116.7. Reimbursement of developer](13-1E-116.7.md) · 332 words
+- [N.J.S.A. 13:1E-117. Scales to determine weight of vehicles disposing of waste; record; exemption](13-1E-117.md) · 303 words
+- [N.J.S.A. 13:1E-118. Rate schedule; amendment of tariff](13-1E-118.md) · 108 words
+- [N.J.S.A. 13:1E-119. Increase in tariffs](13-1E-119.md) · 94 words
+- [N.J.S.A. 13:1E-120. Regulations or guidelines](13-1E-120.md) · 38 words
+- [N.J.S.A. 13:1E-122. Waste generated by federal government; exemption from tariffs](13-1E-122.md) · 138 words
+- [N.J.S.A. 13:1E-123. Disposal of solid waste generated by agency of federal government; exemption from taxes and fees](13-1E-123.md) · 132 words
+- [N.J.S.A. 13:1E-124. Exemption applicable only to contracts signed prior to Jan. 1, 1982](13-1E-124.md) · 114 words
+- [N.J.S.A. 13:1E-125. Construction of act; refunds; tax liability incurred prior to effective date](13-1E-125.md) · 28 words
+- [N.J.S.A. 13:1E-125.1. Definitions relative to certain landfills](13-1E-125.1.md) · 521 words
+- [N.J.S.A. 13:1E-125.2. Voidable causes; closure](13-1E-125.2.md) · 809 words
+- [N.J.S.A. 13:1E-125.3. Site plan approval required](13-1E-125.3.md) · 82 words
+- [N.J.S.A. 13:1E-125.4. Hydrogen sulfide levels, odors; violations; adoption of standards](13-1E-125.4.md) · 755 words
+- [N.J.S.A. 13:1E-125.5. Financial assurance to pay for closure costs](13-1E-125.5.md) · 482 words
+- [N.J.S.A. 13:1E-125.6. Monthly deposit of costs of post-closure monitoring](13-1E-125.6.md) · 227 words
+- [N.J.S.A. 13:1E-125.7. New Jersey licensed professional engineer to perform closure](13-1E-125.7.md) · 146 words
+- [N.J.S.A. 13:1E-125.8. Violations, penalties](13-1E-125.8.md) · 383 words
+- [N.J.S.A. 13:1E-125.9. Emergency orders](13-1E-125.9.md) · 71 words
+- [N.J.S.A. 13:1E-126. Legislative findings and declarations](13-1E-126.md) · 359 words
+- [N.J.S.A. 13:1E-127. Definitions](13-1E-127.md) · 4,432 words
+- [N.J.S.A. 13:1E-127.1. Soil and fill recycling registration](13-1E-127.1.md) · 505 words
+- [N.J.S.A. 13:1E-127.2. Registration required to engage in soil and fill recycling services](13-1E-127.2.md) · 70 words
+- [N.J.S.A. 13:1E-128. Disclosure](13-1E-128.md) · 1,846 words
+- [N.J.S.A. 13:1E-128.1. Priority schedule for investigative reports](13-1E-128.1.md) · 234 words
+- [N.J.S.A. 13:1E-128.2. Disclosure, submission requirements](13-1E-128.2.md) · 141 words
+- [N.J.S.A. 13:1E-129. Investigative interrogatory](13-1E-129.md) · 1,084 words
+- [N.J.S.A. 13:1E-130. Subpoena power](13-1E-130.md) · 469 words
+- [N.J.S.A. 13:1E-131. Disclosure of information by public officer or employee; penalty](13-1E-131.md) · 75 words
+- [N.J.S.A. 13:1E-132. Grant of immunity after disclosure of evidence; failure to obey subpena; penalties](13-1E-132.md) · 288 words
+- [N.J.S.A. 13:1E-133. Disqualification criteria](13-1E-133.md) · 1,545 words
+- [N.J.S.A. 13:1E-133.1. Rehabilitated ex-offenders, licensing](13-1E-133.1.md) · 1,185 words
+- [N.J.S.A. 13:1E-133.2. Reestablished good character, honesty, integrity; licensing](13-1E-133.2.md) · 1,224 words
+- [N.J.S.A. 13:1E-133.3. Resource recovery permits; completion of investigation, licensing required](13-1E-133.3.md) · 146 words
+- [N.J.S.A. 13:1E-133.4. Rules, regulations](13-1E-133.4.md) · 42 words
+- [N.J.S.A. 13:1E-134. Causes for revocation](13-1E-134.md) · 251 words
+- [N.J.S.A. 13:1E-135. Licensing after removal of disqualification; temporary licenses](13-1E-135.md) · 302 words
+- [N.J.S.A. 13:1E-135.1. Application, license fees](13-1E-135.1.md) · 277 words
+- [N.J.S.A. 13:1E-135.2. Memorandum of agreement](13-1E-135.2.md) · 98 words
+- [N.J.S.A. 13:1E-135.3. List of individuals, businesses that have been debarred, had license revoked or denied](13-1E-135.3.md) · 114 words
+- [N.J.S.A. 13:1E-135.4. Reciprocal information exchange](13-1E-135.4.md) · 96 words
+- [N.J.S.A. 13:1E-135.5. Rules, regulations; violations, penalties](13-1E-135.5.md) · 1,438 words
+- [N.J.S.A. 13:1E-135.6. Right to enter, take samples](13-1E-135.6.md) · 86 words
+- [N.J.S.A. 13:1E-136. Findings, declarations](13-1E-136.md) · 354 words
+- [N.J.S.A. 13:1E-137. Definitions](13-1E-137.md) · 644 words
+- [N.J.S.A. 13:1E-138. Solid waste services, tax; obligation to pay](13-1E-138.md) · 452 words
+- [N.J.S.A. 13:1E-147. Solid Waste Services Tax Fund](13-1E-147.md) · 101 words
+- [N.J.S.A. 13:1E-153. 40-year contracts authorized](13-1E-153.md) · 150 words
+- [N.J.S.A. 13:1E-154. Request for qualifications; selection of qualified vendors](13-1E-154.md) · 288 words
+- [N.J.S.A. 13:1E-155. Request for proposals](13-1E-155.md) · 162 words
+- [N.J.S.A. 13:1E-156. Review of proposals; revisions](13-1E-156.md) · 179 words
+- [N.J.S.A. 13:1E-157. Vendor designation; contract negotiations](13-1E-157.md) · 97 words
+- [N.J.S.A. 13:1E-158. Approvals required](13-1E-158.md) · 65 words
+- [N.J.S.A. 13:1E-159. Notification of proposed contract](13-1E-159.md) · 79 words
+- [N.J.S.A. 13:1E-160. Request for additional information](13-1E-160.md) · 163 words
+- [N.J.S.A. 13:1E-161. Notice of public hearing](13-1E-161.md) · 338 words
+- [N.J.S.A. 13:1E-162. Hearing; report](13-1E-162.md) · 254 words
+- [N.J.S.A. 13:1E-163. Approval; conditional approval](13-1E-163.md) · 800 words
+- [N.J.S.A. 13:1E-164. Mandatory contract provisions](13-1E-164.md) · 430 words
+- [N.J.S.A. 13:1E-167. Lease or sale to vendor](13-1E-167.md) · 83 words
+- [N.J.S.A. 13:1E-168. Rules, regulations](13-1E-168.md) · 182 words
+- [N.J.S.A. 13:1E-169. Findings, declarations](13-1E-169.md) · 293 words
+- [N.J.S.A. 13:1E-170. Definitions](13-1E-170.md) · 476 words
+- [N.J.S.A. 13:1E-171. Sanitary Landfill Closure and Rate Relief Fund](13-1E-171.md) · 337 words
+- [N.J.S.A. 13:1E-172. Project priority list](13-1E-172.md) · 225 words
+- [N.J.S.A. 13:1E-173. Eligibility for grants, loans](13-1E-173.md) · 623 words
+- [N.J.S.A. 13:1E-174. Project appropriations](13-1E-174.md) · 76 words
+- [N.J.S.A. 13:1E-175. Rules](13-1E-175.md) · 79 words
+- [N.J.S.A. 13:1E-176. Financial plan for closure](13-1E-176.md) · 292 words
+- [N.J.S.A. 13:1E-177. Short title](13-1E-177.md) · 19 words
+- [N.J.S.A. 13:1E-179. Definitions](13-1E-179.md) · 340 words
+- [N.J.S.A. 13:1E-181.3. Low-Level Radioactive Waste Disposal Facility Fund](13-1E-181.3.md) · 307 words
+- [N.J.S.A. 13:1E-186. Low-Level Radioactive Waste Disposal Plan](13-1E-186.md) · 260 words
+- [N.J.S.A. 13:1E-191. Reward for information](13-1E-191.md) · 73 words
+- [N.J.S.A. 13:1E-198. Rules, regulations](13-1E-198.md) · 37 words
+- [N.J.S.A. 13:1E-199. Definitions](13-1E-199.md) · 229 words
+- [N.J.S.A. 13:1E-200. Disposal of used lead acid battery](13-1E-200.md) · 101 words
+- [N.J.S.A. 13:1E-201. Retailers to accept used lead acid battery](13-1E-201.md) · 151 words
+- [N.J.S.A. 13:1E-202. Distributor to accept used lead acid battery from retailer](13-1E-202.md) · 181 words
+- [N.J.S.A. 13:1E-203. Manufacturer to accept used lead acid battery from distributor](13-1E-203.md) · 83 words
+- [N.J.S.A. 13:1E-204. Retailer to display notice that lead acid batteries may be recycled](13-1E-204.md) · 98 words
+- [N.J.S.A. 13:1E-205. Solid waste collector not to collect used lead acid batteries](13-1E-205.md) · 71 words
+- [N.J.S.A. 13:1E-206. Solid waste facility not to accept used lead acid batteries](13-1E-206.md) · 55 words
+- [N.J.S.A. 13:1E-207. Consumer complaints, dissemination of information](13-1E-207.md) · 102 words
+- [N.J.S.A. 13:1E-208. Findings, declarations relative to recycling, reuse of used computers](13-1E-208.md) · 504 words
+- [N.J.S.A. 13:1E-209. DEP educational materials on computer recycling and reuse](13-1E-209.md) · 108 words
+- [N.J.S.A. 13:1E-210. Distribution of educational materials by DOE](13-1E-210.md) · 66 words
+- [N.J.S.A. 13:1E-211. DEP evaluation demonstration project; report](13-1E-211.md) · 193 words
+- [N.J.S.A. 13:1E-212. Rules, regulations](13-1E-212.md) · 27 words
+- [N.J.S.A. 13:1E-213. Title amended](13-1E-213.md) · 27 words
+- [N.J.S.A. 13:1E-214. Findings, declarations relative to the Clean Communities Program](13-1E-214.md) · 126 words
+- [N.J.S.A. 13:1E-215. Definitions relative to the Clean Communities Program](13-1E-215.md) · 543 words
+- [N.J.S.A. 13:1E-216. User fee imposed on sales by manufacturer, wholesaler, distributor, retailer of litter-generating products](13-1E-216.md) · 895 words
+- [N.J.S.A. 13:1E-217. Clean Communities Program Fund](13-1E-217.md) · 1,038 words
+- [N.J.S.A. 13:1E-218. Statewide public information and education program](13-1E-218.md) · 439 words
+- [N.J.S.A. 13:1E-219. Contract not required for receipt of State aid](13-1E-219.md) · 192 words
+- [N.J.S.A. 13:1E-220. Additional duties, responsibilities of department](13-1E-220.md) · 177 words
+- [N.J.S.A. 13:1E-221. Violations, penalties](13-1E-221.md) · 56 words
+- [N.J.S.A. 13:1E-222. Rules, regulations](13-1E-222.md) · 64 words
+- [N.J.S.A. 13:1E-223. Annual appropriations; conditions](13-1E-223.md) · 246 words
+- [N.J.S.A. 13:1E-224. Tire Management and Cleanup Fund](13-1E-224.md) · 52 words
+- [N.J.S.A. 13:1E-225. Local Tire Management Program](13-1E-225.md) · 304 words
+- [N.J.S.A. 13:1E-226. Findings, declarations relative to food waste](13-1E-226.md) · 357 words
+- [N.J.S.A. 13:1E-227. Goal of reducing amount of food waste established](13-1E-227.md) · 256 words
+- [N.J.S.A. 13:1E-227.1. Strategy; measures for solid waste management districts; rules and regulations](13-1E-227.1.md) · 450 words
+- [N.J.S.A. 13:1E-228. Public awareness campaign relative to food waste](13-1E-228.md) · 125 words
+- [N.J.S.A. 13:1E-229. "New Jersey Solar Panel Recycling Commission."](13-1E-229.md) · 522 words
+- [N.J.S.A. 13:1E-230. Rules, regulations](13-1E-230.md) · 60 words
+- [N.J.S.A. 13:1E-231. Solar, photovoltaic energy generation facilities, actions after termination of use](13-1E-231.md) · 402 words

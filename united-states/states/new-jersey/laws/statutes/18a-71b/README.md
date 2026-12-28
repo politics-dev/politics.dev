@@ -1,0 +1,147 @@
+# N.J.S.A. 18A:71B
+
+New Jersey Statutes, Title 18A. Education, chapter 71B. Code id: `us-nj/statutes`. 143 sections, 22,938 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:71B-1. Eligible institution defined](18A-71B-1.md) · 68 words
+- [N.J.S.A. 18A:71B-2. Student eligibility](18A-71B-2.md) · 255 words
+- [N.J.S.A. 18A:71B-2.1. Eligibility for State student financial assistance programs](18A-71B-2.1.md) · 346 words
+- [N.J.S.A. 18A:71B-2.2. Short title](18A-71B-2.2.md) · 17 words
+- [N.J.S.A. 18A:71B-2.3. Criteria for determining eligibility for State student grant, scholarship](18A-71B-2.3.md) · 202 words
+- [N.J.S.A. 18A:71B-2.4. HESSA to exclude spring 2020 semester for lifetime eligibility of financial aid](18A-71B-2.4.md) · 63 words
+- [N.J.S.A. 18A:71B-2.5. Parents of dependent students required to submit financial information](18A-71B-2.5.md) · 310 words
+- [N.J.S.A. 18A:71B-2.6. Certain students qualified for student financial aid, grant, scholarship program](18A-71B-2.6.md) · 91 words
+- [N.J.S.A. 18A:71B-3. Discrimination forbidden](18A-71B-3.md) · 21 words
+- [N.J.S.A. 18A:71B-4. Academic year defined](18A-71B-4.md) · 113 words
+- [N.J.S.A. 18A:71B-5. Notification of authority in the case of withdrawal or change in status](18A-71B-5.md) · 93 words
+- [N.J.S.A. 18A:71B-5.1. Waiver of amounts student required to return to HESAA](18A-71B-5.1.md) · 81 words
+- [N.J.S.A. 18A:71B-7. Rules and regulations](18A-71B-7.md) · 36 words
+- [N.J.S.A. 18A:71B-8. Compliance with terms and conditions of financial aid](18A-71B-8.md) · 49 words
+- [N.J.S.A. 18A:71B-9. False information; penalty](18A-71B-9.md) · 81 words
+- [N.J.S.A. 18A:71B-10. Collection of overpayments and ineligible payments of financial aid](18A-71B-10.md) · 146 words
+- [N.J.S.A. 18A:71B-11. Scholarships created](18A-71B-11.md) · 59 words
+- [N.J.S.A. 18A:71B-12. Administration by the authority](18A-71B-12.md) · 40 words
+- [N.J.S.A. 18A:71B-13. Criteria, methodology and guidelines; revisions](18A-71B-13.md) · 138 words
+- [N.J.S.A. 18A:71B-14. Award of scholarships](18A-71B-14.md) · 50 words
+- [N.J.S.A. 18A:71B-15. Renewal of scholarships](18A-71B-15.md) · 113 words
+- [N.J.S.A. 18A:71B-16. Amount of scholarship; payments](18A-71B-16.md) · 62 words
+- [N.J.S.A. 18A:71B-17. Limitation](18A-71B-17.md) · 39 words
+- [N.J.S.A. 18A:71B-18. Grants created; use](18A-71B-18.md) · 38 words
+- [N.J.S.A. 18A:71B-19. Administration of provisions](18A-71B-19.md) · 30 words
+- [N.J.S.A. 18A:71B-19.1. Provision of certain information by certain institutions](18A-71B-19.1.md) · 88 words
+- [N.J.S.A. 18A:71B-20. Eligibility, prerequisite](18A-71B-20.md) · 592 words
+- [N.J.S.A. 18A:71B-20a. Summer tuition aid grants](18A-71B-20a.md) · 359 words
+- [N.J.S.A. 18A:71B-20.1. Tuition aid grant eligibility for children of persons transferred to a military installation in New Jersey](18A-71B-20.1.md) · 62 words
+- [N.J.S.A. 18A:71B-20.2. Certain information solicited from financial aid applicant](18A-71B-20.2.md) · 136 words
+- [N.J.S.A. 18A:71B-21. Amount of grant; reduction of award](18A-71B-21.md) · 369 words
+- [N.J.S.A. 18A:71B-22. Construction of article](18A-71B-22.md) · 51 words
+- [N.J.S.A. 18A:71B-23. Scholarships for undergraduate education; eligibility](18A-71B-23.md) · 367 words
+- [N.J.S.A. 18A:71B-23.1. Short title](18A-71B-23.1.md) · 20 words
+- [N.J.S.A. 18A:71B-23.2. Definitions relative to "New Jersey World Trade Center Scholarship Program Act."](18A-71B-23.2.md) · 80 words
+- [N.J.S.A. 18A:71B-23.3. New Jersey World Trade Center Scholarship Fund](18A-71B-23.3.md) · 110 words
+- [N.J.S.A. 18A:71B-23.4. Board of Trustees; membership; duties; responsibilities](18A-71B-23.4.md) · 327 words
+- [N.J.S.A. 18A:71B-23.5. Awarding of scholarships](18A-71B-23.5.md) · 198 words
+- [N.J.S.A. 18A:71B-23.6. Conditions for awarding of scholarship](18A-71B-23.6.md) · 138 words
+- [N.J.S.A. 18A:71B-23.7. Rules, regulations](18A-71B-23.7.md) · 30 words
+- [N.J.S.A. 18A:71B-24. Appropriation of funds](18A-71B-24.md) · 31 words
+- [N.J.S.A. 18A:71B-24.1. Short title](18A-71B-24.1.md) · 20 words
+- [N.J.S.A. 18A:71B-24.2. Law Enforcement Officer Memorial Scholarships Program](18A-71B-24.2.md) · 369 words
+- [N.J.S.A. 18A:71B-24.3. Rules, regulations](18A-71B-24.3.md) · 32 words
+- [N.J.S.A. 18A:71B-24.4. Annual appropriation](18A-71B-24.4.md) · 34 words
+- [N.J.S.A. 18A:71B-25. Scholarship program established](18A-71B-25.md) · 34 words
+- [N.J.S.A. 18A:71B-26. Scholarship eligibility](18A-71B-26.md) · 106 words
+- [N.J.S.A. 18A:71B-27. Scholarship conditions](18A-71B-27.md) · 117 words
+- [N.J.S.A. 18A:71B-28. Definitions](18A-71B-28.md) · 95 words
+- [N.J.S.A. 18A:71B-29. Issue of bonds](18A-71B-29.md) · 240 words
+- [N.J.S.A. 18A:71B-30. Participation by institutions of higher education](18A-71B-30.md) · 306 words
+- [N.J.S.A. 18A:71B-31. Dollar Amount not to be considered in determining eligibility for monetary assistance](18A-71B-31.md) · 160 words
+- [N.J.S.A. 18A:71B-32. Report on results of sale](18A-71B-32.md) · 38 words
+- [N.J.S.A. 18A:71B-33. Duties of the State Treasurer](18A-71B-33.md) · 113 words
+- [N.J.S.A. 18A:71B-34. Assessment of effectiveness of program](18A-71B-34.md) · 41 words
+- [N.J.S.A. 18A:71B-35. Legislative findings and declarations](18A-71B-35.md) · 136 words
+- [N.J.S.A. 18A:71B-36. Definitions](18A-71B-36.md) · 688 words
+- [N.J.S.A. 18A:71B-37. New Jersey Better Educational Savings Trust created](18A-71B-37.md) · 59 words
+- [N.J.S.A. 18A:71B-38. Administration of the program; powers of the authority](18A-71B-38.md) · 175 words
+- [N.J.S.A. 18A:71B-39. Immunity](18A-71B-39.md) · 34 words
+- [N.J.S.A. 18A:71B-40. Selection of investment manager](18A-71B-40.md) · 396 words
+- [N.J.S.A. 18A:71B-41. Operation of program; fees](18A-71B-41.md) · 838 words
+- [N.J.S.A. 18A:71B-41.1. Exemption from claims of creditors for NJBEST accounts](18A-71B-41.1.md) · 49 words
+- [N.J.S.A. 18A:71B-42. NJBEST scholarship; conditions](18A-71B-42.md) · 203 words
+- [N.J.S.A. 18A:71B-42.1. One-time grant; rules](18A-71B-42.1.md) · 156 words
+- [N.J.S.A. 18A:71B-43. Determination of dollar amount of account](18A-71B-43.md) · 130 words
+- [N.J.S.A. 18A:71B-44. Assurance of availability of principal](18A-71B-44.md) · 169 words
+- [N.J.S.A. 18A:71B-45. Construction](18A-71B-45.md) · 220 words
+- [N.J.S.A. 18A:71B-46. Federal income tax consequences](18A-71B-46.md) · 66 words
+- [N.J.S.A. 18A:71B-47. Contracts with accredited schools of veterinary medicine](18A-71B-47.md) · 72 words
+- [N.J.S.A. 18A:71B-48. Contracts with consent of advisory committee; members](18A-71B-48.md) · 84 words
+- [N.J.S.A. 18A:71B-49. Organization of committee; expenses](18A-71B-49.md) · 38 words
+- [N.J.S.A. 18A:71B-50. Definitions](18A-71B-50.md) · 149 words
+- [N.J.S.A. 18A:71B-51. Application for State support; form of application; certificate of accreditation by New Jersey Board of Nursing](18A-71B-51.md) · 91 words
+- [N.J.S.A. 18A:71B-52. Operational support by State; limitation](18A-71B-52.md) · 68 words
+- [N.J.S.A. 18A:71B-53. Short title](18A-71B-53.md) · 19 words
+- [N.J.S.A. 18A:71B-54. Findings, declarations about crime victims](18A-71B-54.md) · 118 words
+- [N.J.S.A. 18A:71B-55. Definitions regarding scholarship](18A-71B-55.md) · 175 words
+- [N.J.S.A. 18A:71B-56. "Tony Pompelio Commemorative Scholarship Fund"](18A-71B-56.md) · 271 words
+- [N.J.S.A. 18A:71B-57. Board duties](18A-71B-57.md) · 218 words
+- [N.J.S.A. 18A:71B-58. Awarding scholarships](18A-71B-58.md) · 72 words
+- [N.J.S.A. 18A:71B-59. Qualifications of applicant](18A-71B-59.md) · 137 words
+- [N.J.S.A. 18A:71B-60. Recipients paid by State Treasurer](18A-71B-60.md) · 26 words
+- [N.J.S.A. 18A:71B-61. Eligibility restrictions](18A-71B-61.md) · 77 words
+- [N.J.S.A. 18A:71B-62. Nondiscrimination in awards](18A-71B-62.md) · 39 words
+- [N.J.S.A. 18A:71B-63. Rules, regulations](18A-71B-63.md) · 30 words
+- [N.J.S.A. 18A:71B-81. Short title](18A-71B-81.md) · 23 words
+- [N.J.S.A. 18A:71B-82. Findings relative to NJ STARS Program](18A-71B-82.md) · 78 words
+- [N.J.S.A. 18A:71B-83. Definitions relative to NJ STARS Program](18A-71B-83.md) · 75 words
+- [N.J.S.A. 18A:71B-84. NJ STARS Program](18A-71B-84.md) · 36 words
+- [N.J.S.A. 18A:71B-85. NJ STARS scholarships; eligibility](18A-71B-85.md) · 909 words
+- [N.J.S.A. 18A:71B-85a. County college students remain eligible for NJ STARS program](18A-71B-85a.md) · 88 words
+- [N.J.S.A. 18A:71B-85.1. College placement test to determine eligibility for program](18A-71B-85.1.md) · 315 words
+- [N.J.S.A. 18A:71B-85.2. Option to take fewer credits; eligibility for NJ STARS scholarship](18A-71B-85.2.md) · 301 words
+- [N.J.S.A. 18A:71B-85.3. Application of college credits earned in high school](18A-71B-85.3.md) · 77 words
+- [N.J.S.A. 18A:71B-85.4. Current recipients unaffected; exceptions](18A-71B-85.4.md) · 256 words
+- [N.J.S.A. 18A:71B-85.5. Provision of information to students relative to eligibility for NJ STARS](18A-71B-85.5.md) · 238 words
+- [N.J.S.A. 18A:71B-85.5a. Requirements for scholarship](18A-71B-85.5a.md) · 134 words
+- [N.J.S.A. 18A:71B-85.6. Annual recruitment day](18A-71B-85.6.md) · 41 words
+- [N.J.S.A. 18A:71B-85.7. Current NJ STARS recipients unaffected](18A-71B-85.7.md) · 69 words
+- [N.J.S.A. 18A:71B-86. Report to Legislature, Governor on NJSTARS Program; guidelines rules, regulations](18A-71B-86.md) · 191 words
+- [N.J.S.A. 18A:71B-86.1. Short title](18A-71B-86.1.md) · 25 words
+- [N.J.S.A. 18A:71B-86.2. Definitions relative to NJ STARS II Program](18A-71B-86.2.md) · 80 words
+- [N.J.S.A. 18A:71B-86.3. NJ STARS II Program created](18A-71B-86.3.md) · 34 words
+- [N.J.S.A. 18A:71B-86.4. Eligibility for NJ STARS II; scholarship amounts](18A-71B-86.4.md) · 1,236 words
+- [N.J.S.A. 18A:71B-86.4a. Eligibility of certain NJ STARS II recipients](18A-71B-86.4a.md) · 83 words
+- [N.J.S.A. 18A:71B-86.4b. Current NJ STARS II recipients unaffected](18A-71B-86.4b.md) · 128 words
+- [N.J.S.A. 18A:71B-86.4c. County college student to maintain certain cumulative average for eligibility for NJ STARS II program](18A-71B-86.4c.md) · 154 words
+- [N.J.S.A. 18A:71B-86.5. Transfer of academic credits](18A-71B-86.5.md) · 60 words
+- [N.J.S.A. 18A:71B-86.6. Report to Governor, Legislature; authority regulations](18A-71B-86.6.md) · 216 words
+- [N.J.S.A. 18A:71B-86.7. Construction of act relative to application, admissions procedures](18A-71B-86.7.md) · 60 words
+- [N.J.S.A. 18A:71B-87. Short title](18A-71B-87.md) · 19 words
+- [N.J.S.A. 18A:71B-88. Findings, declarations relative to social services student loan redemption](18A-71B-88.md) · 294 words
+- [N.J.S.A. 18A:71B-89. Definitions relative to social sciences student loan redemption](18A-71B-89.md) · 341 words
+- [N.J.S.A. 18A:71B-90. Social Services Student Loan Redemption Program](18A-71B-90.md) · 141 words
+- [N.J.S.A. 18A:71B-91. Eligibility for participation in program](18A-71B-91.md) · 107 words
+- [N.J.S.A. 18A:71B-92. Application for loan redemption](18A-71B-92.md) · 167 words
+- [N.J.S.A. 18A:71B-93. Nullification of redemption contract](18A-71B-93.md) · 114 words
+- [N.J.S.A. 18A:71B-94. Loan forgiveness awards](18A-71B-94.md) · 54 words
+- [N.J.S.A. 18A:71B-95. Annual report](18A-71B-95.md) · 115 words
+- [N.J.S.A. 18A:71B-96. Rules, regulations](18A-71B-96.md) · 77 words
+- [N.J.S.A. 18A:71B-97. Filling of direct care professional position with persons having degrees](18A-71B-97.md) · 100 words
+- [N.J.S.A. 18A:71B-98. Short title](18A-71B-98.md) · 17 words
+- [N.J.S.A. 18A:71B-99. Military Dependents Scholarship Fund](18A-71B-99.md) · 108 words
+- [N.J.S.A. 18A:71B-100. Board of trustees](18A-71B-100.md) · 349 words
+- [N.J.S.A. 18A:71B-101. Awarding of scholarships](18A-71B-101.md) · 114 words
+- [N.J.S.A. 18A:71B-102. Qualifications for award of scholarship](18A-71B-102.md) · 167 words
+- [N.J.S.A. 18A:71B-103. Rules, regulations](18A-71B-103.md) · 60 words
+- [N.J.S.A. 18A:71B-104. Definitions relative to engineering and science careers](18A-71B-104.md) · 103 words
+- [N.J.S.A. 18A:71B-105. "Accessing Careers in Engineering and Science (ACES) Program."](18A-71B-105.md) · 211 words
+- [N.J.S.A. 18A:71B-106. Residential pre-college summer program](18A-71B-106.md) · 312 words
+- [N.J.S.A. 18A:71B-107. Undergraduate ACES Scholar program](18A-71B-107.md) · 273 words
+- [N.J.S.A. 18A:71B-108. Funding](18A-71B-108.md) · 94 words
+- [N.J.S.A. 18A:71B-109. Annual report](18A-71B-109.md) · 193 words
+- [N.J.S.A. 18A:71B-110. Rules, regulations](18A-71B-110.md) · 30 words
+- [N.J.S.A. 18A:71B-111. Definitions relative to financial aid for county college students](18A-71B-111.md) · 219 words
+- [N.J.S.A. 18A:71B-112. Community College Opportunity Grant Program](18A-71B-112.md) · 117 words
+- [N.J.S.A. 18A:71B-113. Eligibility for financial aid grant](18A-71B-113.md) · 709 words
+- [N.J.S.A. 18A:71B-114. Amount of grant distributed](18A-71B-114.md) · 274 words
+- [N.J.S.A. 18A:71B-115. Annual appropriation](18A-71B-115.md) · 225 words
+- [N.J.S.A. 18A:71B-116. Rules, regulations](18A-71B-116.md) · 75 words
+- [N.J.S.A. 18A:71B-117. Findings, declarations relative to eligibility for certain programs](18A-71B-117.md) · 231 words
+- [N.J.S.A. 18A:71B-118. Eligibility contingent on actions of institution, school](18A-71B-118.md) · 414 words

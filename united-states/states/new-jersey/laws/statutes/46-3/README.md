@@ -1,0 +1,42 @@
+# N.J.S.A. 46:3
+
+New Jersey Statutes, Title 46. Property, chapter 3. Code id: `us-nj/statutes`. 38 sections, 5,180 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 46:3-1. Feudal tenures abolished](46-3-1.md) · 72 words
+- [N.J.S.A. 46:3-2. Certain tenures and holdings turned into free and common socage](46-3-2.md) · 111 words
+- [N.J.S.A. 46:3-3. Certain conveyances to operate in free and common socage](46-3-3.md) · 56 words
+- [N.J.S.A. 46:3-4. Rents certain or rights and incidents to common socage not discharged](46-3-4.md) · 58 words
+- [N.J.S.A. 46:3-5. Alienation of freeholds (statute quia emptores terrarum)](46-3-5.md) · 63 words
+- [N.J.S.A. 46:3-6. Gifts, grants and conveyances by state allodial](46-3-6.md) · 99 words
+- [N.J.S.A. 46:3-7. Transferability of estates of expectancy](46-3-7.md) · 322 words
+- [N.J.S.A. 46:3-8. Grants of real estate, rents, reversions or remainders without attornment of tenant](46-3-8.md) · 60 words
+- [N.J.S.A. 46:3-9. Conveyance of uses (statute of uses)](46-3-9.md) · 97 words
+- [N.J.S.A. 46:3-10. Fines and common recoveries abolished](46-3-10.md) · 79 words
+- [N.J.S.A. 46:3-11. Collateral warranties by ancestor abolished](46-3-11.md) · 32 words
+- [N.J.S.A. 46:3-12. Warranties by life tenant void as to reversioners or remaindermen](46-3-12.md) · 32 words
+- [N.J.S.A. 46:3-13. Fee simple; creation by deed; construction favorable to creation](46-3-13.md) · 237 words
+- [N.J.S.A. 46:3-14. Rule in Shelley's Case abolished](46-3-14.md) · 212 words
+- [N.J.S.A. 46:3-15. Estates tail abolished](46-3-15.md) · 82 words
+- [N.J.S.A. 46:3-16. Buildings and other things included in deeds to land](46-3-16.md) · 60 words
+- [N.J.S.A. 46:3-17. Tenancies in common; joint tenancies](46-3-17.md) · 75 words
+- [N.J.S.A. 46:3-17.1. Joint tenancies; creation](46-3-17.1.md) · 70 words
+- [N.J.S.A. 46:3-17.2. Tenancy by entirety](46-3-17.2.md) · 132 words
+- [N.J.S.A. 46:3-17.3. Property interest](46-3-17.3.md) · 54 words
+- [N.J.S.A. 46:3-17.4. Written consent of both spouses](46-3-17.4.md) · 28 words
+- [N.J.S.A. 46:3-17.5. Surviving spouse sole owner](46-3-17.5.md) · 32 words
+- [N.J.S.A. 46:3-18. Aliens; "alien friend" defined; right to acquire, hold and transfer real estate](46-3-18.md) · 255 words
+- [N.J.S.A. 46:3-19. Estates, rights and interests in areas above surface of ground](46-3-19.md) · 49 words
+- [N.J.S.A. 46:3-20. Enjoyment, alienation, demise, etc., of areas above surface of ground](46-3-20.md) · 85 words
+- [N.J.S.A. 46:3-21. Rights, burdens, restrictions, etc., pertaining to lands applicable](46-3-21.md) · 40 words
+- [N.J.S.A. 46:3-22. Application of existing laws to estates, etc., in areas above surface of ground](46-3-22.md) · 72 words
+- [N.J.S.A. 46:3-23. Discrimination prohibited in promise, covenant, restriction](46-3-23.md) · 357 words
+- [N.J.S.A. 46:3-24. Short title](46-3-24.md) · 14 words
+- [N.J.S.A. 46:3-25. Solar easements; creation in writing; recording](46-3-25.md) · 33 words
+- [N.J.S.A. 46:3-26. Contents](46-3-26.md) · 104 words
+- [N.J.S.A. 46:3-27. Conveyance or reservation of mineral rights; exclusion of water rights](46-3-27.md) · 40 words
+- [N.J.S.A. 46:3-28. Declarations, findings relative to private transfer fees](46-3-28.md) · 119 words
+- [N.J.S.A. 46:3-29. Definitions relative to private transfer fees](46-3-29.md) · 774 words
+- [N.J.S.A. 46:3-30. Private transfer fee obligation shall not run with title to real property; exceptions](46-3-30.md) · 158 words
+- [N.J.S.A. 46:3-31. Liability for damages](46-3-31.md) · 139 words
+- [N.J.S.A. 46:3-32. Disclosure of existence of private transfer fee obligation](46-3-32.md) · 61 words
+- [N.J.S.A. 46:3-33. Recording of notice of private transfer fee; requirements](46-3-33.md) · 817 words

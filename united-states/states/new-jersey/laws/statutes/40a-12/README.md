@@ -1,0 +1,55 @@
+# N.J.S.A. 40A:12
+
+New Jersey Statutes, Title 40A. Municipalities And Counties, chapter 12. Code id: `us-nj/statutes`. 51 sections, 13,445 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40A:12-1. Short title](40A-12-1.md) · 15 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-2. Definitions](40A-12-2.md) · 400 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-3. Acquisition of lands and buildings](40A-12-3.md) · 188 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-4. Further acquisitions authorized](40A-12-4.md) · 196 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-5. Additional powers](40A-12-5.md) · 613 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-6. Authorization to incur indebtedness and make appropriations](40A-12-6.md) · 201 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-7. Subsequent acquisition of outstanding interests](40A-12-7.md) · 106 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-8. Acquisition of interests in lieu of enforcement of claims](40A-12-8.md) · 335 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-9. Joint departmental acquisitions and joint use of buildings](40A-12-9.md) · 128 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-10. Joint purchase of lands and construction of buildings or other capital improvements for joint use](40A-12-10.md) · 94 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-10.1. Contracts for joint acquisition of land for recreation, conservation purposes](40A-12-10.1.md) · 185 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-11. Early land acquisition](40A-12-11.md) · 365 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-12. Acquisition of property in other States; necessity for and manner of acquisition](40A-12-12.md) · 174 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13. Sales of real property, capital improvements or personal property; exceptions; procedure](40A-12-13.md) · 2,051 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13.1. Sales of real property, capital improvements or personal property; authorization by resolution](40A-12-13.1.md) · 53 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13.2. Sales of real property; right of first refusal of contiguous owners](40A-12-13.2.md) · 63 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13.3. Sale of county property to municipality for public purposes](40A-12-13.3.md) · 140 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13.4. Conveyance to county](40A-12-13.4.md) · 135 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13.5. Sale, lease or exchange of real property of capital improvement by counties; conditions; fees](40A-12-13.5.md) · 451 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13.6. Notice of public hearing](40A-12-13.6.md) · 195 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13.7. Contents of notice of public hearing](40A-12-13.7.md) · 242 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13.8. Bid acceptance by county; conditions](40A-12-13.8.md) · 85 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-13.9. Public acquisition, sale of real property, municipality, certain; authority of mayor](40A-12-13.9.md) · 259 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-14. Leasing of county or municipal real property, capital improvements or personal property](40A-12-14.md) · 669 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-14.1. Lease of certain farmland to prior lessee](40A-12-14.1.md) · 94 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-15. Purposes for which leases for a public purpose may be made](40A-12-15.md) · 587 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-15.1. Findings, declarations relative to lease, sale of certain property to nonprofits for certain purposes](40A-12-15.1.md) · 336 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-16. Exchanges of certain lands; exceptions](40A-12-16.md) · 507 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-17. Application of proceeds of disposition of lands](40A-12-17.md) · 79 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-17.1. Lease of land for provision of water supply, wastewater treatment services in city of](40A-12-17.1.md) · 797 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-18. Federal aid](40A-12-18.md) · 82 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-19. Conveyance of lands for educational purposes](40A-12-19.md) · 222 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-20. Acquisition on behalf of another public body](40A-12-20.md) · 77 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-21. Private sales to certain organizations upon nominal consideration](40A-12-21.md) · 1,083 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-21.1. Private sale of personal property authorized](40A-12-21.1.md) · 183 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-22. Establishment, maintenance of central registry](40A-12-22.md) · 119 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-23. Display of flags on county and municipal buildings](40A-12-23.md) · 56 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-24. Rental of lands and buildings or portions thereof not needed for public use; portions of buildings; rental](40A-12-24.md) · 76 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-25. Use of public building by counties and municipalities](40A-12-25.md) · 77 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-27. Construction](40A-12-27.md) · 69 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-28. Saving clause](40A-12-28.md) · 50 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-29. Statutes repealed](40A-12-29.md) · 214 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-30. Effective date](40A-12-30.md) · 8 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-31. Short title](40A-12-31.md) · 14 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-32. Findings, declarations](40A-12-32.md) · 315 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-33. Definitions](40A-12-33.md) · 250 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-34. Urban homesteading program](40A-12-34.md) · 363 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-35. Certified list](40A-12-35.md) · 70 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-36. Notice; procedures](40A-12-36.md) · 193 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-37. Contract provisions](40A-12-37.md) · 131 words · featured: Local Lands and Buildings Law
+- [N.J.S.A. 40A:12-38. Filing of ordinance](40A-12-38.md) · 50 words · featured: Local Lands and Buildings Law

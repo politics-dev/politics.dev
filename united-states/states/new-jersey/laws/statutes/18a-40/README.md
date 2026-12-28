@@ -1,0 +1,142 @@
+# N.J.S.A. 18A:40
+
+New Jersey Statutes, Title 18A. Education, chapter 40. Code id: `us-nj/statutes`. 138 sections, 21,368 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:40-1. Employment of medical inspectors, optometrists and nurses; salaries; terms; rules](18A-40-1.md) · 110 words
+- [N.J.S.A. 18A:40-1.1. School physician to complete Student-Athlete Cardiac Screening professional development module](18A-40-1.1.md) · 57 words
+- [N.J.S.A. 18A:40-1.2. Regulations](18A-40-1.2.md) · 28 words
+- [N.J.S.A. 18A:40-2. Appointment of county medical inspector](18A-40-2.md) · 151 words
+- [N.J.S.A. 18A:40-3. Lectures to teachers](18A-40-3.md) · 50 words
+- [N.J.S.A. 18A:40-3.1. Appointment and salary, school nurses, etc](18A-40-3.1.md) · 148 words
+- [N.J.S.A. 18A:40-3.2. Findings, declarations relative to school nursing, clinical nursing services](18A-40-3.2.md) · 273 words
+- [N.J.S.A. 18A:40-3.3. Employment of nursing, non-nursing personnel; definitions](18A-40-3.3.md) · 416 words
+- [N.J.S.A. 18A:40-3.4. Employment of person to assist school nurse by providing secretarial, clerical duties](18A-40-3.4.md) · 56 words
+- [N.J.S.A. 18A:40-3.5. Issuance of county substitute certificate, emergency certificates](18A-40-3.5.md) · 41 words
+- [N.J.S.A. 18A:40-3.6. Rules, regulations](18A-40-3.6.md) · 30 words
+- [N.J.S.A. 18A:40-3.7. Requirements for school nurse endorsement](18A-40-3.7.md) · 165 words
+- [N.J.S.A. 18A:40-3.8. Requirements for school nurse/non-instructional endorsement](18A-40-3.8.md) · 121 words
+- [N.J.S.A. 18A:40-3.9. Construction of act](18A-40-3.9.md) · 33 words
+- [N.J.S.A. 18A:40-4. Health records; examinations for physical defects, hearing](18A-40-4.md) · 281 words
+- [N.J.S.A. 18A:40-4.3. Biennial examination for scoliosis](18A-40-4.3.md) · 121 words
+- [N.J.S.A. 18A:40-4.4. Exemption](18A-40-4.4.md) · 16 words
+- [N.J.S.A. 18A:40-4.5. Immunity from action of any kind due to provisions of act](18A-40-4.5.md) · 33 words
+- [N.J.S.A. 18A:40-5. Method of examination; notice to parent or guardian](18A-40-5.md) · 150 words
+- [N.J.S.A. 18A:40-5.1. Definitions relative to reading disabilities](18A-40-5.1.md) · 80 words
+- [N.J.S.A. 18A:40-5.2. Distribution of information on screening instruments](18A-40-5.2.md) · 116 words
+- [N.J.S.A. 18A:40-5.3. Screening for dyslexia, other reading disabilities](18A-40-5.3.md) · 228 words
+- [N.J.S.A. 18A:40-5.4. Comprehensive assessment for the learning disorder](18A-40-5.4.md) · 94 words
+- [N.J.S.A. 18A:40-5.5. Findings, declaration relative to mental health](18A-40-5.5.md) · 256 words
+- [N.J.S.A. 18A:40-5.6. Mental Health Screening in Schools Grant Program; purposes of program](18A-40-5.6.md) · 1,169 words
+- [N.J.S.A. 18A:40-5.7. Mental Health Screening in Schools Grant Program Fund established](18A-40-5.7.md) · 150 words
+- [N.J.S.A. 18A:40-5.8. Depression screening programs; report and evaluation](18A-40-5.8.md) · 359 words
+- [N.J.S.A. 18A:40-5.9. Referral to professional counseling for students](18A-40-5.9.md) · 325 words
+- [N.J.S.A. 18A:40-6. In general](18A-40-6.md) · 38 words
+- [N.J.S.A. 18A:40-7. Exclusion of pupils who are ill](18A-40-7.md) · 70 words
+- [N.J.S.A. 18A:40-8. Exclusion of pupils whose presence is detrimental to health and cleanliness](18A-40-8.md) · 127 words
+- [N.J.S.A. 18A:40-9. Failure of parent to remove cause for exclusion; penalty](18A-40-9.md) · 61 words
+- [N.J.S.A. 18A:40-10. Exclusion of teachers and pupils exposed to disease](18A-40-10.md) · 107 words
+- [N.J.S.A. 18A:40-11. Exclusion of pupils having communicable tuberculosis](18A-40-11.md) · 65 words
+- [N.J.S.A. 18A:40-11.1. Request for home instruction](18A-40-11.1.md) · 119 words
+- [N.J.S.A. 18A:40-12. Closing schools during epidemic](18A-40-12.md) · 127 words
+- [N.J.S.A. 18A:40-12.1. Protective eye devices required for teachers, pupils and visitors in certain cases](18A-40-12.1.md) · 119 words
+- [N.J.S.A. 18A:40-12.2. Rules prescribing kinds, types and quality of devices](18A-40-12.2.md) · 40 words
+- [N.J.S.A. 18A:40-12.3. Self-administration of medication by pupil permitted](18A-40-12.3.md) · 421 words
+- [N.J.S.A. 18A:40-12.4. Rules, regulations](18A-40-12.4.md) · 77 words
+- [N.J.S.A. 18A:40-12.5. Development of policy for emergency administration of epinephrine to students](18A-40-12.5.md) · 608 words
+- [N.J.S.A. 18A:40-12.6. Policy for administration of epinephrine to pupil](18A-40-12.6.md) · 504 words
+- [N.J.S.A. 18A:40-12.6a. Guidelines for schools for management of food allergies, administration of epinephrine](18A-40-12.6a.md) · 79 words
+- [N.J.S.A. 18A:40-12.6b. Implementation of established guidelines](18A-40-12.6b.md) · 38 words
+- [N.J.S.A. 18A:40-12.6c. Training protocols for volunteer designees to administer epinephrine](18A-40-12.6c.md) · 124 words
+- [N.J.S.A. 18A:40-12.6d. Immunity from liability](18A-40-12.6d.md) · 124 words
+- [N.J.S.A. 18A:40-12.6e. Funds used for compliance in nonpublic schools](18A-40-12.6e.md) · 41 words
+- [N.J.S.A. 18A:40-12.7. Nebulizer required in schools](18A-40-12.7.md) · 34 words
+- [N.J.S.A. 18A:40-12.8. Regulations for use of nebulizer in schools](18A-40-12.8.md) · 165 words
+- [N.J.S.A. 18A:40-12.9. Annual asthma education opportunities](18A-40-12.9.md) · 25 words
+- [N.J.S.A. 18A:40-12.10. Reimbursement to school](18A-40-12.10.md) · 44 words
+- [N.J.S.A. 18A:40-12.11. Findings, declarations relative to the care of students with diabetes](18A-40-12.11.md) · 234 words
+- [N.J.S.A. 18A:40-12.12. Definitions relative to the care of students with diabetes](18A-40-12.12.md) · 178 words
+- [N.J.S.A. 18A:40-12.13. Development of health care plans for students with diabetes](18A-40-12.13.md) · 475 words
+- [N.J.S.A. 18A:40-12.14. Authorized employees for administration of glucagon](18A-40-12.14.md) · 182 words
+- [N.J.S.A. 18A:40-12.15. Management, care of diabetes by student permitted; authorization](18A-40-12.15.md) · 173 words
+- [N.J.S.A. 18A:40-12.16. Notification to school bus driver](18A-40-12.16.md) · 40 words
+- [N.J.S.A. 18A:40-12.17. Posting of reference sheet](18A-40-12.17.md) · 26 words
+- [N.J.S.A. 18A:40-12.18. Release for sharing of certain medical information](18A-40-12.18.md) · 59 words
+- [N.J.S.A. 18A:40-12.19. Immunity from liability](18A-40-12.19.md) · 93 words
+- [N.J.S.A. 18A:40-12.20. Possession of syringes authorized](18A-40-12.20.md) · 36 words
+- [N.J.S.A. 18A:40-12.21. School choice not restricted](18A-40-12.21.md) · 18 words
+- [N.J.S.A. 18A:40-12.21a. Type 1 diabetes, informational materials, available to parents, guardians of enrolled students](18A-40-12.21a.md) · 207 words
+- [N.J.S.A. 18A:40-12.22. Policy for administration of medical cannabis to student](18A-40-12.22.md) · 275 words
+- [N.J.S.A. 18A:40-12.23. Definitions relative to the emergency administration of opioid antidotes in schools](18A-40-12.23.md) · 150 words
+- [N.J.S.A. 18A:40-12.24. Development of school policy for emergency administration of opioid antidotes](18A-40-12.24.md) · 518 words
+- [N.J.S.A. 18A:40-12.25. Guidelines for development of policy](18A-40-12.25.md) · 187 words
+- [N.J.S.A. 18A:40-12.26. Immunity from liability](18A-40-12.26.md) · 66 words
+- [N.J.S.A. 18A:40-12.27. Shared services arrangement](18A-40-12.27.md) · 39 words
+- [N.J.S.A. 18A:40-12.28. Funds used for compliance by nonpublic schools](18A-40-12.28.md) · 37 words
+- [N.J.S.A. 18A:40-12.29. Policy for emergency administration of hydrocortisone sodium succinate](18A-40-12.29.md) · 459 words
+- [N.J.S.A. 18A:40-12.30. School nurse to have primary responsibility](18A-40-12.30.md) · 401 words
+- [N.J.S.A. 18A:40-12.31. Guidelines for development of policy relative to emergency administration of hydrocodone sodium succinate](18A-40-12.31.md) · 106 words
+- [N.J.S.A. 18A:40-12.32. Training protocols](18A-40-12.32.md) · 126 words
+- [N.J.S.A. 18A:40-12.33. Immunity from liability](18A-40-12.33.md) · 94 words
+- [N.J.S.A. 18A:40-12.34. Definitions relative to epilepsy and seizure disorders](18A-40-12.34.md) · 225 words
+- [N.J.S.A. 18A:40-12.35. Annual submission of student's seizure action plan](18A-40-12.35.md) · 408 words
+- [N.J.S.A. 18A:40-12.36. Information provided to bus driver](18A-40-12.36.md) · 58 words
+- [N.J.S.A. 18A:40-12.37. Release to share medical information](18A-40-12.37.md) · 64 words
+- [N.J.S.A. 18A:40-12.38. Immunity from liability](18A-40-12.38.md) · 93 words
+- [N.J.S.A. 18A:40-12.39. Student sun protection policy](18A-40-12.39.md) · 158 words
+- [N.J.S.A. 18A:40-12.40. Water safety educational fact sheet](18A-40-12.40.md) · 224 words
+- [N.J.S.A. 18A:40-12.41. School district to publish list of locations offering swimming lessons, age-appropriate water safety courses](18A-40-12.41.md) · 100 words
+- [N.J.S.A. 18A:40-16. Tuberculosis infection; determination of presence](18A-40-16.md) · 50 words
+- [N.J.S.A. 18A:40-17. Equipment, materials and services for tuberculosis test](18A-40-17.md) · 51 words
+- [N.J.S.A. 18A:40-18. Exclusion of pupils failing to comply with rules and orders](18A-40-18.md) · 39 words
+- [N.J.S.A. 18A:40-19. Records and reports of tuberculosis testing; disposition; inspection](18A-40-19.md) · 80 words
+- [N.J.S.A. 18A:40-20. Immunization at public expense](18A-40-20.md) · 49 words
+- [N.J.S.A. 18A:40-21.1. Hepatitis B vaccination required for public, private school students in grades nine through twelve](18A-40-21.1.md) · 124 words
+- [N.J.S.A. 18A:40-21.2. Distribution of fact sheet on meningitis](18A-40-21.2.md) · 146 words
+- [N.J.S.A. 18A:40-23. Findings, declarations](18A-40-23.md) · 60 words
+- [N.J.S.A. 18A:40-24. Definitions](18A-40-24.md) · 102 words
+- [N.J.S.A. 18A:40-25. Provision of nursing services to pupils in nonpublic schools](18A-40-25.md) · 134 words
+- [N.J.S.A. 18A:40-26. Provision of additional medical services to nonpublic school pupils](18A-40-26.md) · 108 words
+- [N.J.S.A. 18A:40-27. Instructional services not included](18A-40-27.md) · 21 words
+- [N.J.S.A. 18A:40-27.1. Provision of nursing services to preschool pupil in nonpublic schools, certain circumstances](18A-40-27.1.md) · 35 words
+- [N.J.S.A. 18A:40-28. Provision of nursing services through collaboration contracts](18A-40-28.md) · 66 words
+- [N.J.S.A. 18A:40-29. Nonpublic school may decline nursing services](18A-40-29.md) · 39 words
+- [N.J.S.A. 18A:40-30. Pupils of nonpublic schools not compelled to receive services](18A-40-30.md) · 54 words
+- [N.J.S.A. 18A:40-31. Determination of support limit for school year](18A-40-31.md) · 317 words
+- [N.J.S.A. 18A:40-32. "Cancer Awareness Week" designated](18A-40-32.md) · 20 words
+- [N.J.S.A. 18A:40-33. School program development](18A-40-33.md) · 22 words
+- [N.J.S.A. 18A:40-34. Regulations adopted by Commissioner of Education relative to children's health care coverage](18A-40-34.md) · 105 words
+- [N.J.S.A. 18A:40-35. Findings, declarations relative to comprehensive eye examinations for certain students](18A-40-35.md) · 188 words
+- [N.J.S.A. 18A:40-36. "Comprehensive eye examination", defined](18A-40-36.md) · 41 words
+- [N.J.S.A. 18A:40-37. Three-year comprehensive eye examination pilot program for second grade students](18A-40-37.md) · 301 words
+- [N.J.S.A. 18A:40-38. Collection of data on pilot program from school districts](18A-40-38.md) · 155 words
+- [N.J.S.A. 18A:40-39. "Comprehensive Eye Examination Fund," use](18A-40-39.md) · 127 words
+- [N.J.S.A. 18A:40-40. Report to Governor, Legislature](18A-40-40.md) · 81 words
+- [N.J.S.A. 18A:40-41. Sudden cardiac arrest pamphlet; development, distribution](18A-40-41.md) · 319 words
+- [N.J.S.A. 18A:40-41a. Schools required to have automated external defibrillator](18A-40-41a.md) · 314 words
+- [N.J.S.A. 18A:40-41b. Emergency action plan](18A-40-41b.md) · 220 words
+- [N.J.S.A. 18A:40-41c. Rules, regulations](18A-40-41c.md) · 45 words
+- [N.J.S.A. 18A:40-41d. Student-Athlete Cardiac Screening professional development module](18A-40-41d.md) · 431 words
+- [N.J.S.A. 18A:40-41e. Short title](18A-40-41e.md) · 29 words
+- [N.J.S.A. 18A:40-41f. Definition](18A-40-41f.md) · 58 words
+- [N.J.S.A. 18A:40-41g. Informational meeting](18A-40-41g.md) · 54 words
+- [N.J.S.A. 18A:40-41h. Removal of athlete showing warning signs from activity; violations, penalties](18A-40-41h.md) · 252 words
+- [N.J.S.A. 18A:40-41i. Certification required for coaches](18A-40-41i.md) · 39 words
+- [N.J.S.A. 18A:40-41j. Nonprofit youth-serving organizations encouraged to promulgate information protocol](18A-40-41j.md) · 142 words
+- [N.J.S.A. 18A:40-41.1. Findings, declarations relative to head injuries of student athletes](18A-40-41.1.md) · 214 words
+- [N.J.S.A. 18A:40-41.2. Athletic head injury safety training program](18A-40-41.2.md) · 284 words
+- [N.J.S.A. 18A:40-41.2a. Athletic head injury safety training program revision](18A-40-41.2a.md) · 94 words
+- [N.J.S.A. 18A:40-41.3. Written policy for school district concerning prevention, treatment of sports-related head injuries](18A-40-41.3.md) · 245 words
+- [N.J.S.A. 18A:40-41.3a. School district revision of written policy about prevention, treatment of sports-related head injuries](18A-40-41.3a.md) · 93 words
+- [N.J.S.A. 18A:40-41.4. Removal of student-athlete from competition, practice; return](18A-40-41.4.md) · 180 words
+- [N.J.S.A. 18A:40-41.5. Immunity from liability](18A-40-41.5.md) · 162 words
+- [N.J.S.A. 18A:40-41.6. Short title](18A-40-41.6.md) · 21 words
+- [N.J.S.A. 18A:40-41.7. Preparticipation Physical Evaluation Form required for student-athletes; certification statement](18A-40-41.7.md) · 490 words
+- [N.J.S.A. 18A:40-41.8. Findings, declarations relative to protective eyeware for children participating in sports](18A-40-41.8.md) · 104 words
+- [N.J.S.A. 18A:40-41.9. Development of educational fact sheet providing information relative to sports-related eye injuries](18A-40-41.9.md) · 151 words
+- [N.J.S.A. 18A:40-41.10. Educational fact sheet relative to use, misuse of opioid drugs for sports-related injuries](18A-40-41.10.md) · 112 words
+- [N.J.S.A. 18A:40-41.11. Emergency action plan for responding to a serious or potentially life-threatening sport-related injury](18A-40-41.11.md) · 291 words
+- [N.J.S.A. 18A:40-41.12. Rules, regulations](18A-40-41.12.md) · 40 words
+- [N.J.S.A. 18A:40-42. Educational fact sheet about HPV](18A-40-42.md) · 177 words
+- [N.J.S.A. 18A:40-43. Information available to certain public school students about "New Jersey Safe Haven Infant Protection Act."](18A-40-43.md) · 133 words
+- [N.J.S.A. 18A:40-44. Information relative to child's exposure to violence on electronic devices](18A-40-44.md) · 408 words
+- [N.J.S.A. 18A:40-45. Rules, regulations](18A-40-45.md) · 28 words

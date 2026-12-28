@@ -1,0 +1,73 @@
+# N.J.S.A. 6:1
+
+New Jersey Statutes, Title 6. Aviation, chapter 1. Code id: `us-nj/statutes`. 69 sections, 11,956 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 6:1-1. Purpose](6-1-1.md) · 79 words
+- [N.J.S.A. 6:1-2. Definitions](6-1-2.md) · 138 words
+- [N.J.S.A. 6:1-9. Powers and duties of commission; traffic and field rules; aircraft standards; commission's records and reports](6-1-9.md) · 168 words
+- [N.J.S.A. 6:1-11. Power to subpoena; penalty for failure to obey](6-1-11.md) · 167 words
+- [N.J.S.A. 6:1-12. Pilots to have federal license; certificate to be carried and shown on demand](6-1-12.md) · 114 words
+- [N.J.S.A. 6:1-13. Aircraft to be licensed and registered by department of commerce](6-1-13.md) · 41 words
+- [N.J.S.A. 6:1-14. Exceptions to preceding sections](6-1-14.md) · 61 words
+- [N.J.S.A. 6:1-15. Licensing of airports and landing fields](6-1-15.md) · 125 words
+- [N.J.S.A. 6:1-16. Display of circle or cross markers on airports or landing fields](6-1-16.md) · 57 words
+- [N.J.S.A. 6:1-17. Exhibitions to be licensed](6-1-17.md) · 54 words
+- [N.J.S.A. 6:1-18. Flying aircraft while under influence of liquors or drugs; passengers](6-1-18.md) · 43 words
+- [N.J.S.A. 6:1-19. Violations; penalty](6-1-19.md) · 16 words
+- [N.J.S.A. 6:1-20. Purpose](6-1-20.md) · 97 words
+- [N.J.S.A. 6:1-21. Definitions](6-1-21.md) · 503 words
+- [N.J.S.A. 6:1-29. Powers and duties of the commissioner; adoption of rules, regulations and orders](6-1-29.md) · 320 words
+- [N.J.S.A. 6:1-30. Powers and duties of director](6-1-30.md) · 240 words
+- [N.J.S.A. 6:1-31. Commission: hearings; information; records; reports](6-1-31.md) · 181 words
+- [N.J.S.A. 6:1-32. Commission: safety devices and facilities; markings; hazards to avigation](6-1-32.md) · 162 words
+- [N.J.S.A. 6:1-33. Police and departmental co-operation](6-1-33.md) · 108 words
+- [N.J.S.A. 6:1-34. Licenses: aircraft; requirement for](6-1-34.md) · 48 words
+- [N.J.S.A. 6:1-35. Licenses: aircraft; provisions for](6-1-35.md) · 91 words
+- [N.J.S.A. 6:1-37. Identification of aircraft](6-1-37.md) · 34 words
+- [N.J.S.A. 6:1-38. Licenses: pilots, requirement for](6-1-38.md) · 43 words
+- [N.J.S.A. 6:1-40. Licenses: possession; inspection](6-1-40.md) · 39 words
+- [N.J.S.A. 6:1-42. Licenses: air meets, exhibitions, et cetera](6-1-42.md) · 24 words
+- [N.J.S.A. 6:1-43. Use of emergency facility or facility operated exclusively by and for government; license for aeronautical activity; fixed base operation](6-1-43.md) · 164 words
+- [N.J.S.A. 6:1-44. Licenses; aviation facilities and temporary landing areas](6-1-44.md) · 248 words
+- [N.J.S.A. 6:1-44.1. Licenses or certificates for operation of aeronautical facilities and fixed base operations; expiration; fee](6-1-44.1.md) · 232 words
+- [N.J.S.A. 6:1-44.2. Effective date](6-1-44.2.md) · 13 words
+- [N.J.S.A. 6:1-44.3. Directory of airports in New Jersey](6-1-44.3.md) · 106 words
+- [N.J.S.A. 6:1-45. Licenses: modification; suspension; revocation](6-1-45.md) · 109 words
+- [N.J.S.A. 6:1-46. Examination and inspection; pilots and aircraft](6-1-46.md) · 159 words
+- [N.J.S.A. 6:1-47. Licenses: burden of proof](6-1-47.md) · 44 words
+- [N.J.S.A. 6:1-48. Periodical inspection: aircraft, airports, avigation facilities, et cetera](6-1-48.md) · 90 words
+- [N.J.S.A. 6:1-50. Rules, regulations and orders; posting; service; filing](6-1-50.md) · 117 words
+- [N.J.S.A. 6:1-50.1. Verification of identity of pilots renting aircraft](6-1-50.1.md) · 77 words
+- [N.J.S.A. 6:1-50.2. Regulations](6-1-50.2.md) · 28 words
+- [N.J.S.A. 6:1-51. Investigation of aircraft accidents, hearings](6-1-51.md) · 191 words
+- [N.J.S.A. 6:1-52. Depositions: records; findings, witness fees and expenses; testimony of commissioners or director](6-1-52.md) · 187 words
+- [N.J.S.A. 6:1-53. Review](6-1-53.md) · 21 words
+- [N.J.S.A. 6:1-59. Penalties](6-1-59.md) · 86 words
+- [N.J.S.A. 6:1-59.1. Violations or failure to have license; penalties and costs](6-1-59.1.md) · 180 words
+- [N.J.S.A. 6:1-60. Constitutionality](6-1-60.md) · 57 words
+- [N.J.S.A. 6:1-61. Evidence regarding safety of methods of operation of aircraft and airports, duty to furnish; notice](6-1-61.md) · 211 words
+- [N.J.S.A. 6:1-62. Refusal to furnish evidence; injunction against using airports](6-1-62.md) · 128 words
+- [N.J.S.A. 6:1-80. Findings, declarations](6-1-80.md) · 173 words
+- [N.J.S.A. 6:1-81. Short title](6-1-81.md) · 24 words
+- [N.J.S.A. 6:1-82. Definitions](6-1-82.md) · 287 words
+- [N.J.S.A. 6:1-83. Airport safety zones, delineation](6-1-83.md) · 61 words
+- [N.J.S.A. 6:1-84. Uses within airport safety zones, standards](6-1-84.md) · 135 words
+- [N.J.S.A. 6:1-85. Municipal ordinance to meet State standards](6-1-85.md) · 73 words
+- [N.J.S.A. 6:1-85.1. Municipal notice to owners](6-1-85.1.md) · 126 words
+- [N.J.S.A. 6:1-85.2. Sellers' notice to buyers](6-1-85.2.md) · 132 words
+- [N.J.S.A. 6:1-86. Nonconforming use; permits; fees](6-1-86.md) · 88 words
+- [N.J.S.A. 6:1-87. Injunctions](6-1-87.md) · 68 words
+- [N.J.S.A. 6:1-88. Acquisition of interest in property or nonconforming structure](6-1-88.md) · 115 words
+- [N.J.S.A. 6:1-89. Short title](6-1-89.md) · 20 words
+- [N.J.S.A. 6:1-90. Findings, declarations](6-1-90.md) · 380 words
+- [N.J.S.A. 6:1-91. Definitions](6-1-91.md) · 206 words
+- [N.J.S.A. 6:1-92. "Airport Safety Fund."](6-1-92.md) · 335 words
+- [N.J.S.A. 6:1-93. Permitted uses of Airport Safety Fund](6-1-93.md) · 608 words
+- [N.J.S.A. 6:1-94. Qualifications for assistance from airport safety fund; factors considered in granting application for assistance; certification requirements](6-1-94.md) · 415 words
+- [N.J.S.A. 6:1-94.1. Airport Safety Fund, Airport Improvement Program, grants, airports, carry over, future fiscal years; rules, regulations](6-1-94.1.md) · 190 words
+- [N.J.S.A. 6:1-95. Powers of commissioner](6-1-95.md) · 543 words
+- [N.J.S.A. 6:1-95.1. Submission of summary of terms, conditions to Legislature](6-1-95.1.md) · 194 words
+- [N.J.S.A. 6:1-96. Rules and regulations](6-1-96.md) · 36 words
+- [N.J.S.A. 6:1-97. Aircraft exempt from taxation](6-1-97.md) · 48 words
+- [N.J.S.A. 6:1-98. Governor's Air and Space Medal](6-1-98.md) · 129 words
+- [N.J.S.A. 6:1-100. Definitions relative to airport employment restrictions; criminal history record checks](6-1-100.md) · 2,169 words

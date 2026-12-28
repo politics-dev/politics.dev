@@ -1,0 +1,43 @@
+# N.J.S.A. 48:16
+
+New Jersey Statutes, Title 48. Public Utilities, chapter 16. Code id: `us-nj/statutes`. 39 sections, 7,546 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 48:16-1. Definitions](48-16-1.md) · 117 words
+- [N.J.S.A. 48:16-2. Necessity of municipal consent before operating autocab; limitation on license fee](48-16-2.md) · 113 words
+- [N.J.S.A. 48:16-2.1. Determination of number of taxi licenses available for issuance](48-16-2.1.md) · 132 words
+- [N.J.S.A. 48:16-2.2. Construction of C.48:16-2.1 relative to issuance of license](48-16-2.2.md) · 91 words
+- [N.J.S.A. 48:16-2.3. Issuance, qualification for license; reimbursement to municipality](48-16-2.3.md) · 210 words
+- [N.J.S.A. 48:16-2.4. Display of tax license number](48-16-2.4.md) · 92 words
+- [N.J.S.A. 48:16-3. Insurance; amount; criminal history record background check](48-16-3.md) · 636 words
+- [N.J.S.A. 48:16-4. Blanket bond or insurance policy](48-16-4.md) · 117 words
+- [N.J.S.A. 48:16-5. Power of attorney](48-16-5.md) · 92 words
+- [N.J.S.A. 48:16-6. Certificate of compliance; contents; filing and posting](48-16-6.md) · 107 words
+- [N.J.S.A. 48:16-7. Operation in more than one municipality; filing of insurance policy](48-16-7.md) · 93 words
+- [N.J.S.A. 48:16-8. Exemption from insurance](48-16-8.md) · 193 words
+- [N.J.S.A. 48:16-9. Revocation of order of exemption](48-16-9.md) · 95 words
+- [N.J.S.A. 48:16-10. Revocation of municipal consent](48-16-10.md) · 83 words
+- [N.J.S.A. 48:16-11. Other automobile laws applicable](48-16-11.md) · 31 words
+- [N.J.S.A. 48:16-12. Penalty](48-16-12.md) · 27 words
+- [N.J.S.A. 48:16-13. Definitions](48-16-13.md) · 411 words
+- [N.J.S.A. 48:16-13.1. Limousine defined; county, certain](48-16-13.1.md) · 182 words
+- [N.J.S.A. 48:16-14. Insurance policy on limousine](48-16-14.md) · 347 words
+- [N.J.S.A. 48:16-16. Power of attorney executed by owner of limousine](48-16-16.md) · 84 words
+- [N.J.S.A. 48:16-17. Issuance of license to operate limousine; fee](48-16-17.md) · 303 words
+- [N.J.S.A. 48:16-18. Insurance policy filed where owner has principal place of business](48-16-18.md) · 36 words
+- [N.J.S.A. 48:16-18.1. Municipal licensing requirements for limousine service; fee](48-16-18.1.md) · 91 words
+- [N.J.S.A. 48:16-21. Compliance with other laws](48-16-21.md) · 33 words
+- [N.J.S.A. 48:16-22. License required to operate limousine](48-16-22.md) · 43 words
+- [N.J.S.A. 48:16-22.1. Requirements for operation of limousine](48-16-22.1.md) · 132 words
+- [N.J.S.A. 48:16-22.2. General examination of condition of limousine](48-16-22.2.md) · 288 words
+- [N.J.S.A. 48:16-22.3. Limousine service owner, one license, etc. required](48-16-22.3.md) · 92 words
+- [N.J.S.A. 48:16-22.3a. Requirements for applicants as driver of limousine, certain passenger vehicles](48-16-22.3a.md) · 1,388 words
+- [N.J.S.A. 48:16-22.3b. Applicants to be tested for controlled dangerous substances; regulations](48-16-22.3b.md) · 113 words
+- [N.J.S.A. 48:16-22.4. Regulations applicable to out-of State limousines, black cars; definition](48-16-22.4.md) · 530 words
+- [N.J.S.A. 48:16-22.5. Construction of act in regard to taxis, limousine fares](48-16-22.5.md) · 40 words
+- [N.J.S.A. 48:16-22.6. Construction of act in regard to filing complaint for consumer fraud](48-16-22.6.md) · 49 words
+- [N.J.S.A. 48:16-23. Definitions](48-16-23.md) · 169 words
+- [N.J.S.A. 48:16-24. Municipal consent to operation; insurance; power of attorney; revocation of consent](48-16-24.md) · 480 words
+- [N.J.S.A. 48:16-25. Franchise tax; monthly statement of gross receipts; penalty for nonpayment; perjury](48-16-25.md) · 292 words
+- [N.J.S.A. 48:16-26. Other automobile laws applicable](48-16-26.md) · 36 words
+- [N.J.S.A. 48:16-27. Penalty](48-16-27.md) · 35 words
+- [N.J.S.A. 48:16-28. License fee in fourth-class cities](48-16-28.md) · 143 words

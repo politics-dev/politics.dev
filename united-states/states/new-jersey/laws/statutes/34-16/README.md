@@ -1,0 +1,41 @@
+# N.J.S.A. 34:16
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 16. Code id: `us-nj/statutes`. 37 sections, 5,376 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:16-20. Definitions](34-16-20.md) · 1,072 words
+- [N.J.S.A. 34:16-21. Rehabilitation commission; membership](34-16-21.md) · 184 words
+- [N.J.S.A. 34:16-22. Chairman](34-16-22.md) · 19 words
+- [N.J.S.A. 34:16-23. Terms of office; vacancies](34-16-23.md) · 64 words
+- [N.J.S.A. 34:16-24. Compensation; expenses](34-16-24.md) · 32 words
+- [N.J.S.A. 34:16-25. Removal of members](34-16-25.md) · 32 words
+- [N.J.S.A. 34:16-26. Report to Governor; recommendations](34-16-26.md) · 43 words
+- [N.J.S.A. 34:16-27. Powers of division](34-16-27.md) · 375 words
+- [N.J.S.A. 34:16-28. Director; employees and special assistants](34-16-28.md) · 114 words
+- [N.J.S.A. 34:16-29. Cooperation with other agencies; administration; services and facilities](34-16-29.md) · 275 words
+- [N.J.S.A. 34:16-29.1. Division of Vocational Rehabilitation Services administrators, duties](34-16-29.1.md) · 648 words
+- [N.J.S.A. 34:16-30. State treasurer as custodian of funds](34-16-30.md) · 69 words
+- [N.J.S.A. 34:16-31. Hearings](34-16-31.md) · 36 words
+- [N.J.S.A. 34:16-32. Prohibited activities](34-16-32.md) · 102 words
+- [N.J.S.A. 34:16-33. Confidential character of records](34-16-33.md) · 185 words
+- [N.J.S.A. 34:16-34. Amendment or repeal of act](34-16-34.md) · 69 words
+- [N.J.S.A. 34:16-35. Severability](34-16-35.md) · 39 words
+- [N.J.S.A. 34:16-36. Liberal construction](34-16-36.md) · 20 words
+- [N.J.S.A. 34:16-37. Repeals](34-16-37.md) · 76 words
+- [N.J.S.A. 34:16-38. Short title](34-16-38.md) · 16 words
+- [N.J.S.A. 34:16-39. Short title](34-16-39.md) · 14 words
+- [N.J.S.A. 34:16-40. Definitions](34-16-40.md) · 260 words
+- [N.J.S.A. 34:16-41. Programs of vocational rehabilitation or extended employment](34-16-41.md) · 39 words
+- [N.J.S.A. 34:16-42. Contracts with approved sheltered workshops; amount payable](34-16-42.md) · 110 words
+- [N.J.S.A. 34:16-43. Authority of division and commission](34-16-43.md) · 194 words
+- [N.J.S.A. 34:16-44. Inapplicability of requirement for employer's permit relating to ratio of employees in home work to those in factory for extended employment program of sheltered workshop](34-16-44.md) · 45 words
+- [N.J.S.A. 34:16-45. State policy relative to persons with disabilities](34-16-45.md) · 69 words
+- [N.J.S.A. 34:16-46. Definitions](34-16-46.md) · 102 words
+- [N.J.S.A. 34:16-47. Registration, authorization to identify goods, articles made by persons with disabilities](34-16-47.md) · 290 words
+- [N.J.S.A. 34:16-48. Sale of goods by persons with disabilities; identification](34-16-48.md) · 98 words
+- [N.J.S.A. 34:16-49. Labels or stamps; contents](34-16-49.md) · 96 words
+- [N.J.S.A. 34:16-50. Violations](34-16-50.md) · 137 words
+- [N.J.S.A. 34:16-51. Findings, declarations](34-16-51.md) · 105 words
+- [N.J.S.A. 34:16-52. Definitions](34-16-52.md) · 223 words
+- [N.J.S.A. 34:16-53. Transportation expense program](34-16-53.md) · 78 words
+- [N.J.S.A. 34:16-54. Annual survey](34-16-54.md) · 16 words
+- [N.J.S.A. 34:16-55. Rules, regulations](34-16-55.md) · 30 words

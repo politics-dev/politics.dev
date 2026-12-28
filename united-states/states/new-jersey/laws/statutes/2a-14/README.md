@@ -1,0 +1,48 @@
+# N.J.S.A. 2A:14
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 14. Code id: `us-nj/statutes`. 44 sections, 6,388 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:14-1. 6 years](2A-14-1.md) · 262 words
+- [N.J.S.A. 2A:14-1.1. Damages for injury from unsafe condition of improvement to real property; statute of limitations; exceptions; terms defined](2A-14-1.1.md) · 391 words
+- [N.J.S.A. 2A:14-1.2. Civil actions commenced by the State, 10 years; "State" defined; exceptions](2A-14-1.2.md) · 216 words
+- [N.J.S.A. 2A:14-1.3. Prohibition of certain actions after 10 years](2A-14-1.3.md) · 59 words
+- [N.J.S.A. 2A:14-1.4. Inapplicability of time limitation for adverse possession cases](2A-14-1.4.md) · 55 words
+- [N.J.S.A. 2A:14-2. Actions for injury caused by wrongful act, appointment of guardian ad litem](2A-14-2.md) · 179 words
+- [N.J.S.A. 2A:14-2a. Statute of limitations for action at law resulting from certain sexual crimes against a minor](2A-14-2a.md) · 498 words
+- [N.J.S.A. 2A:14-2b. Commencement of actions regardless of statute of limitations](2A-14-2b.md) · 297 words
+- [N.J.S.A. 2A:14-2c. Effective date](2A-14-2c.md) · 40 words
+- [N.J.S.A. 2A:14-2.1. 2 years; action by parent or other person for injury to minor child; joinder with action on behalf of minor child](2A-14-2.1.md) · 144 words
+- [N.J.S.A. 2A:14-3. 1 year; libel or slander](2A-14-3.md) · 24 words
+- [N.J.S.A. 2A:14-4. Actions on lease, specialty, recognizance or award; 16 years; effect of payments; action on instrument under seal brought by merchant or financial institution; 6 years](2A-14-4.md) · 187 words
+- [N.J.S.A. 2A:14-5. 20 years; judgments](2A-14-5.md) · 84 words
+- [N.J.S.A. 2A:14-6. 20 years; right of entry into real estate](2A-14-6.md) · 35 words
+- [N.J.S.A. 2A:14-7. 20 years; real actions](2A-14-7.md) · 28 words
+- [N.J.S.A. 2A:14-8. 20 years; actions by state for real estate or rents](2A-14-8.md) · 50 words
+- [N.J.S.A. 2A:14-9. 2 months; actions against sheriffs by claimants of personal property attached or levied upon under execution](2A-14-9.md) · 287 words
+- [N.J.S.A. 2A:14-10. 2 years and 1 year; actions on penal statutes](2A-14-10.md) · 319 words
+- [N.J.S.A. 2A:14-11. 1 year; action on vacation of public rights by ordinance; park lands accepted by municipality](2A-14-11.md) · 207 words
+- [N.J.S.A. 2A:14-12. 2 years; persons claiming interest in park lands not accepted by municipality](2A-14-12.md) · 194 words
+- [N.J.S.A. 2A:14-13. Enforcement of mortgage judgment or lien](2A-14-13.md) · 33 words
+- [N.J.S.A. 2A:14-14. 60 years; claims to real estate by devisees under invalid will as heirs to other real estate mentioned therein](2A-14-14.md) · 172 words
+- [N.J.S.A. 2A:14-15. Actions by public officers or employees whose compensation was reduced to be brought prior to November 18, 1938](2A-14-15.md) · 90 words
+- [N.J.S.A. 2A:14-16. 20 years; actions on bonds of fiduciaries](2A-14-16.md) · 76 words
+- [N.J.S.A. 2A:14-17. 9 years; actions on bonds of sheriffs, county treasurers and municipal collectors or treasurers](2A-14-17.md) · 105 words
+- [N.J.S.A. 2A:14-19. 10 years; actions on bonds of municipal magistrates](2A-14-19.md) · 60 words
+- [N.J.S.A. 2A:14-20. 16 years; actions on prison limits bonds](2A-14-20.md) · 64 words
+- [N.J.S.A. 2A:14-21. Disabilities affecting limitation; action on behalf of minor](2A-14-21.md) · 152 words
+- [N.J.S.A. 2A:14-22. Tolling of statute of limitations](2A-14-22.md) · 390 words
+- [N.J.S.A. 2A:14-23. Death of person liable](2A-14-23.md) · 91 words
+- [N.J.S.A. 2A:14-23.1. Cause of action belonging to decedent](2A-14-23.1.md) · 71 words
+- [N.J.S.A. 2A:14-24. Acknowledgment or new promise](2A-14-24.md) · 251 words
+- [N.J.S.A. 2A:14-25. Indorsement or memorandum of payment on written obligation; effect](2A-14-25.md) · 54 words
+- [N.J.S.A. 2A:14-26. Military or naval service during war; effect on limitations](2A-14-26.md) · 118 words
+- [N.J.S.A. 2A:14-26.1. Findings, declarations relative to statute of limitations regarding hemophiliacs infected with HIV, AIDS; accrual of actions](2A-14-26.1.md) · 379 words
+- [N.J.S.A. 2A:14-26.2. Inapplicability of act](2A-14-26.2.md) · 22 words
+- [N.J.S.A. 2A:14-27. Set-off](2A-14-27.md) · 24 words
+- [N.J.S.A. 2A:14-28. New action after judgment reversed or relief granted](2A-14-28.md) · 113 words
+- [N.J.S.A. 2A:14-29. Limitation of lien of civil recognizance](2A-14-29.md) · 100 words
+- [N.J.S.A. 2A:14-30. 30 years' possession of real estate, except woodlands or uncultivated tracts, and 60 years' possession of woodlands or uncultivated tracts however commenced or continued](2A-14-30.md) · 102 words
+- [N.J.S.A. 2A:14-31. 30 years' actual possession of any real estate under claim or color of title](2A-14-31.md) · 142 words
+- [N.J.S.A. 2A:14-32. Disabilities affecting right to enforce right or title to real estate](2A-14-32.md) · 103 words
+- [N.J.S.A. 2A:14-33. Prescriptive right to maintain wires or cables](2A-14-33.md) · 60 words
+- [N.J.S.A. 2A:14-34. Immateriality of descent cast](2A-14-34.md) · 60 words

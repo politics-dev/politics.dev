@@ -1,0 +1,86 @@
+# N.J.S.A. 10:5
+
+New Jersey Statutes, Title 10. Civil Rights, chapter 5. Code id: `us-nj/statutes`. 82 sections, 23,723 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 10:5-1. Short title](10-5-1.md) · 9 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-2. Police power, enactment deemed exercise of](10-5-2.md) · 46 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-2.1. Other laws unaffected](10-5-2.1.md) · 224 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-3. Findings, declarations](10-5-3.md) · 392 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-3.1. Findings, declarations relative to discrimination based on pregnancy, childbirth, related medical conditions](10-5-3.1.md) · 155 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-4. Obtaining employment and privileges without discrimination; civil right](10-5-4.md) · 126 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-4.1. Construction of act](10-5-4.1.md) · 118 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-5. Definitions relative to discrimination](10-5-5.md) · 3,275 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-5.1. Division to be known as "Division on Civil Rights"](10-5-5.1.md) · 13 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-6. Division on Civil Rights created; powers](10-5-6.md) · 187 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-7. Composition of division; commission; membership; appointment; term; vacancies; compensation](10-5-7.md) · 153 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-8. Attorney General's powers and duties](10-5-8.md) · 725 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-8.1. Preparation of statement by Attorney General](10-5-8.1.md) · 97 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-8.2. Investigation, enforcement actions, communications privileged](10-5-8.2.md) · 238 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-9.1. Enforcement of laws against discrimination in public housing and real property](10-5-9.1.md) · 125 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-9.2. Division on Civil Rights qualified as "certified agency."](10-5-9.2.md) · 100 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-10. Commission's powers and duties; local commissions](10-5-10.md) · 194 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-11. Evidence in obedience to summons; immunity of witnesses](10-5-11.md) · 167 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12. Unlawful employment practices, discrimination](10-5-12.md) · 6,605 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.1. Reinstatement, back pay](10-5-12.1.md) · 154 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.2. Unlawful discrimination against Medicaid applicants, recipients of public assistance](10-5-12.2.md) · 581 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.3. Report of admission denial](10-5-12.3.md) · 52 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.4. Failure to use barrier free housing standards, unlawful discrimination](10-5-12.4.md) · 224 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.5. Regulation of land use, housing, unlawful discrimination](10-5-12.5.md) · 161 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.6. Liability imposed on employers who discharge, discriminate against employee who displays the American flag](10-5-12.6.md) · 120 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.7. Certain waivers in employment contract deemed against public policy and unenforceable](10-5-12.7.md) · 85 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.8. Certain provisions in employment contract, settlement agreement deemed against public policy and unenforceable](10-5-12.8.md) · 230 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.9. Liability for enforcing, attempting to enforce provision deemed against public policy, unenforceable](10-5-12.9.md) · 35 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.10. Retaliatory actions prohibited](10-5-12.10.md) · 65 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.11. Grievances, actions](10-5-12.11.md) · 88 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-12.12. Unlawful employment practice; member of protected class](10-5-12.12.md) · 111 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-13. Filing complaints, prosecution; jury trial; remedies; damages](10-5-13.md) · 813 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-14. Investigation of complaint; Attorney General's duties](10-5-14.md) · 138 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-14.1. Enforcement of act; summary proceedings; injunction](10-5-14.1.md) · 135 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-14.1a. Penalties; disposition](10-5-14.1a.md) · 224 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-14.2. Counties and municipalities over 200,000; office of civil rights; creation and establishment; officers; organization; powers](10-5-14.2.md) · 198 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-14.3. Delegation of powers by Attorney General; review of findings and conclusions](10-5-14.3.md) · 199 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-15. Notice requiring respondent to answer charges; place of hearing](10-5-15.md) · 127 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-16. Practice, procedure, remedies](10-5-16.md) · 293 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-17. Findings and conclusions of director; actions; remedies or dismissal](10-5-17.md) · 445 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-18. Rules of practice; limitations](10-5-18.md) · 49 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-19. Enforcement of orders](10-5-19.md) · 54 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-21. Appeals](10-5-21.md) · 29 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-24. Transcript of hearing](10-5-24.md) · 15 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-25. Attorney for division; compensation](10-5-25.md) · 45 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-26. Resisting or impeding performance of duties; violation of orders; punishment](10-5-26.md) · 88 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-27. Construction of act; other laws not affected; exception; other remedies](10-5-27.md) · 208 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-27.1. Attorney fees](10-5-27.1.md) · 179 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-28. Partial invalidity](10-5-28.md) · 53 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29. Person with a disability; accompaniment by service or guide dog; use of public facilities; liabilities](10-5-29.md) · 142 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.1. Person with a disability; unlawful employment practice](10-5-29.1.md) · 73 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.2. Housing accommodations](10-5-29.2.md) · 213 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.3. Service, guide dog trainer; access to public facilities; responsibilities](10-5-29.3.md) · 49 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.4. Right-of-way for person accompanied by or instructing a guide dog](10-5-29.4.md) · 45 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.5. Violations, misrepresentation, interference with disabled persons, guide or service dogs; fine](10-5-29.5.md) · 114 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.6. Rights and privileges relative to service dogs](10-5-29.6.md) · 72 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.7. Definitions relative to access for certain working dogs](10-5-29.7.md) · 92 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.8. Law enforcement, emergency service workers with working dog entitled to full access](10-5-29.8.md) · 165 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.9. Possessors of working dog, certain, entitlement to housing, business accommodations](10-5-29.9.md) · 173 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.10. Violations; fine](10-5-29.10.md) · 21 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-29.11. Civil penalty concerning person with a disability accompanied by guide or service dogs; complaint, action with Division on Civil Rights](10-5-29.11.md) · 399 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-30. Administration and enforcement](10-5-30.md) · 40 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-31. Definitions](10-5-31.md) · 152 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-32. Public works contract not awarded without agreement and guarantee of equal opportunity](10-5-32.md) · 88 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-33. Contents of bid specs, contract provisions](10-5-33.md) · 409 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-34. Affirmative action program, submission to State Treasurer; fee; approval](10-5-34.md) · 170 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-35. Failure to include affirmative action program; nullity of contract; violations; fine](10-5-35.md) · 157 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-36. State treasurer; enforcement; powers](10-5-36.md) · 457 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-37. Costs of project; inclusion of expenses furthering equal employment opportunities](10-5-37.md) · 103 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-38. Persons entitled to bring enforcement actions](10-5-38.md) · 61 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-39. Definitions](10-5-39.md) · 301 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-40. Equal employment opportunities for veterans](10-5-40.md) · 74 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-41. Affirmative action program for veterans; investigations](10-5-41.md) · 38 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-42. Penalties](10-5-42.md) · 30 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-43. Short title](10-5-43.md) · 20 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-44. Findings, declarations relative to genetic information](10-5-44.md) · 222 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-45. Informed consent required to obtain genetic information](10-5-45.md) · 215 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-46. Authorization to retain genetic information](10-5-46.md) · 391 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-47. Conditions for disclosure of genetic information](10-5-47.md) · 279 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-48. Notice to persons receiving genetic testing](10-5-48.md) · 221 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-49. Violations, penalties for unlawful disclosure of genetic information](10-5-49.md) · 115 words · featured: Law Against Discrimination
+- [N.J.S.A. 10:5-50. Discrimination in housing for certain offenses; violations, fines, penalties](10-5-50.md) · 475 words · featured: Law Against Discrimination

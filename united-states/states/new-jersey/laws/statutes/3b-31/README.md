@@ -1,0 +1,88 @@
+# N.J.S.A. 3B:31
+
+New Jersey Statutes, Title 3B. Administration Of Estates--Decedents And Others, chapter 31. Code id: `us-nj/statutes`. 84 sections, 12,510 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 3B:31-1. Short Title](3B-31-1.md) · 17 words
+- [N.J.S.A. 3B:31-2. Scope](3B-31-2.md) · 35 words
+- [N.J.S.A. 3B:31-3. Definitions](3B-31-3.md) · 520 words
+- [N.J.S.A. 3B:31-4. Knowledge](3B-31-4.md) · 180 words
+- [N.J.S.A. 3B:31-5. Default and mandatory rules](3B-31-5.md) · 282 words
+- [N.J.S.A. 3B:31-6. Common Law of Trusts; Principles of Equity](3B-31-6.md) · 34 words
+- [N.J.S.A. 3B:31-7. Governing law](3B-31-7.md) · 83 words
+- [N.J.S.A. 3B:31-8. Principal place of administration](3B-31-8.md) · 397 words
+- [N.J.S.A. 3B:31-9. Methods and waiver of notice](3B-31-9.md) · 167 words
+- [N.J.S.A. 3B:31-10. Others treated as qualified beneficiaries](3B-31-10.md) · 119 words
+- [N.J.S.A. 3B:31-11. Nonjudicial settlement agreements](3B-31-11.md) · 287 words
+- [N.J.S.A. 3B:31-12. Rules of construction](3B-31-12.md) · 43 words
+- [N.J.S.A. 3B:31-13. Representation: basic effect](3B-31-13.md) · 133 words
+- [N.J.S.A. 3B:31-14. Representation by holder of general testamentary power of appointment](3B-31-14.md) · 96 words
+- [N.J.S.A. 3B:31-15. Representation by fiduciaries and parents](3B-31-15.md) · 149 words
+- [N.J.S.A. 3B:31-16. Representation by person having substantially identical interest](3B-31-16.md) · 69 words
+- [N.J.S.A. 3B:31-17. Appointment of representative](3B-31-17.md) · 142 words
+- [N.J.S.A. 3B:31-18. Methods of creating trust](3B-31-18.md) · 71 words
+- [N.J.S.A. 3B:31-19. Requirements for creation](3B-31-19.md) · 233 words
+- [N.J.S.A. 3B:31-20. Written trusts created in other jurisdictions](3B-31-20.md) · 88 words
+- [N.J.S.A. 3B:31-21. Trust purposes](3B-31-21.md) · 38 words
+- [N.J.S.A. 3B:31-22. Charitable purposes, enforcement](3B-31-22.md) · 141 words
+- [N.J.S.A. 3B:31-23. Creation of trust induced by fraud, duress, or undue influence](3B-31-23.md) · 28 words
+- [N.J.S.A. 3B:31-24. Trust for care of animal](3B-31-24.md) · 200 words
+- [N.J.S.A. 3B:31-25. Noncharitable trust without ascertainable beneficiary](3B-31-25.md) · 162 words
+- [N.J.S.A. 3B:31-26. Modification or termination of trust; proceedings for approval or disapproval](3B-31-26.md) · 116 words
+- [N.J.S.A. 3B:31-27. Modification or termination of noncharitable irrevocable trust by consent](3B-31-27.md) · 230 words
+- [N.J.S.A. 3B:31-28. Modification or termination because of unanticipated circumstances or inability to administer trust effectively](3B-31-28.md) · 122 words
+- [N.J.S.A. 3B:31-29. Modification or termination of charitable trust (Cy Pres)](3B-31-29.md) · 128 words
+- [N.J.S.A. 3B:31-30. Modification or termination of uneconomic trust](3B-31-30.md) · 128 words
+- [N.J.S.A. 3B:31-31. Reformation to correct mistakes](3B-31-31.md) · 49 words
+- [N.J.S.A. 3B:31-32. Construction to conform trust terms to probably intent of settlor](3B-31-32.md) · 36 words
+- [N.J.S.A. 3B:31-33. Modification to achieve settlor's tax objectives](3B-31-33.md) · 44 words
+- [N.J.S.A. 3B:31-34. Combination and division of trusts](3B-31-34.md) · 132 words
+- [N.J.S.A. 3B:31-35. Rights of beneficiary's creditor or assignee](3B-31-35.md) · 88 words
+- [N.J.S.A. 3B:31-36. Spendthrift provision](3B-31-36.md) · 153 words
+- [N.J.S.A. 3B:31-37. Special needs trusts](3B-31-37.md) · 425 words
+- [N.J.S.A. 3B:31-38. Discretionary trusts; effect of standard](3B-31-38.md) · 125 words
+- [N.J.S.A. 3B:31-39. Creditor's claim against settlor](3B-31-39.md) · 337 words
+- [N.J.S.A. 3B:31-40. Overdue distribution](3B-31-40.md) · 165 words
+- [N.J.S.A. 3B:31-41. Personal obligations of trustee](3B-31-41.md) · 22 words
+- [N.J.S.A. 3B:31-42. Capacity of settlor of revocable trust](3B-31-42.md) · 43 words
+- [N.J.S.A. 3B:31-43. Revocation or amendment of revocable trust](3B-31-43.md) · 390 words
+- [N.J.S.A. 3B:31-44. Settlor's powers](3B-31-44.md) · 30 words
+- [N.J.S.A. 3B:31-45. Limitation on action contesting validity of revocable trust; distribution of trust property](3B-31-45.md) · 226 words
+- [N.J.S.A. 3B:31-46. Accepting or declining trusteeship](3B-31-46.md) · 229 words
+- [N.J.S.A. 3B:31-47. Trustee's bond](3B-31-47.md) · 74 words
+- [N.J.S.A. 3B:31-48. Co-trustees](3B-31-48.md) · 283 words
+- [N.J.S.A. 3B:31-49. Vacancy in trusteeship; appointment of successor](3B-31-49.md) · 300 words
+- [N.J.S.A. 3B:31-50. Resignation of trustee](3B-31-50.md) · 107 words
+- [N.J.S.A. 3B:31-51. Removal of trustee](3B-31-51.md) · 93 words
+- [N.J.S.A. 3B:31-52. Delivery of property by former trustee](3B-31-52.md) · 111 words
+- [N.J.S.A. 3B:31-53. Reimbursement of expenses](3B-31-53.md) · 93 words
+- [N.J.S.A. 3B:31-54. Duty to administer trust](3B-31-54.md) · 42 words
+- [N.J.S.A. 3B:31-55. Duty of loyalty](3B-31-55.md) · 569 words
+- [N.J.S.A. 3B:31-56. Duty of impartiality](3B-31-56.md) · 33 words
+- [N.J.S.A. 3B:31-57. Duty of prudent administration](3B-31-57.md) · 42 words
+- [N.J.S.A. 3B:31-58. Costs of administration](3B-31-58.md) · 36 words
+- [N.J.S.A. 3B:31-59. Duty to use special skills](3B-31-59.md) · 42 words
+- [N.J.S.A. 3B:31-60. Delegation by trustee](3B-31-60.md) · 228 words
+- [N.J.S.A. 3B:31-61. Powers to direct](3B-31-61.md) · 191 words
+- [N.J.S.A. 3B:31-62. Powers to direct investment functions](3B-31-62.md) · 459 words
+- [N.J.S.A. 3B:31-63. Control and protection of trust property](3B-31-63.md) · 22 words
+- [N.J.S.A. 3B:31-64. Recordkeeping and identification of trust property](3B-31-64.md) · 109 words
+- [N.J.S.A. 3B:31-65. Duty to enforce and defend claims](3B-31-65.md) · 26 words
+- [N.J.S.A. 3B:31-66. Duty to collect trust property and redress breaches of trust](3B-31-66.md) · 58 words
+- [N.J.S.A. 3B:31-67. Duty to disclose and discretion to periodically report](3B-31-67.md) · 128 words
+- [N.J.S.A. 3B:31-68. Discretionary powers](3B-31-68.md) · 56 words
+- [N.J.S.A. 3B:31-69. General powers of trustee](3B-31-69.md) · 127 words
+- [N.J.S.A. 3B:31-70. Distribution upon termination](3B-31-70.md) · 187 words
+- [N.J.S.A. 3B:31-71. Remedies for breach of trust](3B-31-71.md) · 162 words
+- [N.J.S.A. 3B:31-72. Damages for breach of trust](3B-31-72.md) · 175 words
+- [N.J.S.A. 3B:31-73. Damages in absence of breach](3B-31-73.md) · 86 words
+- [N.J.S.A. 3B:31-74. Limitation of action against trustee](3B-31-74.md) · 297 words
+- [N.J.S.A. 3B:31-75. Reliance on trust instrument](3B-31-75.md) · 44 words
+- [N.J.S.A. 3B:31-76. Event affecting administration or distribution](3B-31-76.md) · 56 words
+- [N.J.S.A. 3B:31-77. Exculpation of trustee](3B-31-77.md) · 127 words
+- [N.J.S.A. 3B:31-78. Beneficiary's consent, release, or ratification](3B-31-78.md) · 93 words
+- [N.J.S.A. 3B:31-79. Limitation on personal liability of trustee](3B-31-79.md) · 157 words
+- [N.J.S.A. 3B:31-80. Interest as general partner](3B-31-80.md) · 250 words
+- [N.J.S.A. 3B:31-81. Certification of trust](3B-31-81.md) · 383 words
+- [N.J.S.A. 3B:31-82. Electronic records and signatures](3B-31-82.md) · 67 words
+- [N.J.S.A. 3B:31-83. Severability clause](3B-31-83.md) · 54 words
+- [N.J.S.A. 3B:31-84. Application to existing relationships](3B-31-84.md) · 211 words

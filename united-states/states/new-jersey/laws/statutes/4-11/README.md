@@ -1,0 +1,53 @@
+# N.J.S.A. 4:11
+
+New Jersey Statutes, Title 4. Agriculture And Domestic Animals, chapter 11. Code id: `us-nj/statutes`. 49 sections, 6,720 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 4:11-1. Definitions](4-11-1.md) · 132 words
+- [N.J.S.A. 4:11-2. Inapplicability of article](4-11-2.md) · 71 words
+- [N.J.S.A. 4:11-3. Necessity of license; mode of designating agents](4-11-3.md) · 111 words
+- [N.J.S.A. 4:11-4. Application for license; fee](4-11-4.md) · 179 words
+- [N.J.S.A. 4:11-5. Issuance of license](4-11-5.md) · 107 words
+- [N.J.S.A. 4:11-6. Investigation of record of applicant or licensee](4-11-6.md) · 106 words
+- [N.J.S.A. 4:11-7. Hearing by secretary when verified complaint filed](4-11-7.md) · 182 words
+- [N.J.S.A. 4:11-8. Hearing before revocation of license](4-11-8.md) · 97 words
+- [N.J.S.A. 4:11-9. Refusal, revocation of license](4-11-9.md) · 296 words
+- [N.J.S.A. 4:11-10. Review of refusal or revocation of license](4-11-10.md) · 75 words
+- [N.J.S.A. 4:11-11. Keeping of records by dealer or broker](4-11-11.md) · 33 words
+- [N.J.S.A. 4:11-12. Posting by dealer or broker of copy of license](4-11-12.md) · 50 words
+- [N.J.S.A. 4:11-13. Agent's card](4-11-13.md) · 76 words
+- [N.J.S.A. 4:11-13.1. Rules, regulations](4-11-13.1.md) · 44 words
+- [N.J.S.A. 4:11-14. Violations, penalties](4-11-14.md) · 219 words
+- [N.J.S.A. 4:11-14.1. Disclosure of identifying information prior to sale of horse at auction; violations, penalties](4-11-14.1.md) · 233 words
+- [N.J.S.A. 4:11-15. Definitions](4-11-15.md) · 327 words
+- [N.J.S.A. 4:11-16. Article inapplicable to certain transactions](4-11-16.md) · 40 words
+- [N.J.S.A. 4:11-17. Cooperative agricultural associations; inapplicability of article; registration; exempt agent identification cards; issuance](4-11-17.md) · 88 words
+- [N.J.S.A. 4:11-18. Necessity of license](4-11-18.md) · 26 words
+- [N.J.S.A. 4:11-19. Application for license; fee](4-11-19.md) · 196 words
+- [N.J.S.A. 4:11-20. Bond accompanying application; securities or letter of credit in lieu of bonds; Perishable Agricultural Commodity Surety Fund](4-11-20.md) · 687 words
+- [N.J.S.A. 4:11-21. Agricultural commodity agent licensure](4-11-21.md) · 88 words
+- [N.J.S.A. 4:11-22. Designation and licensing of agent](4-11-22.md) · 82 words
+- [N.J.S.A. 4:11-23. Investigation of record of applicant or licensee](4-11-23.md) · 128 words
+- [N.J.S.A. 4:11-24. Hearing by secretary when verified complaint filed](4-11-24.md) · 180 words
+- [N.J.S.A. 4:11-25. Hearing before revocation of license](4-11-25.md) · 93 words
+- [N.J.S.A. 4:11-26. Grounds for refusing or revoking license](4-11-26.md) · 245 words
+- [N.J.S.A. 4:11-27. Review of refusal or revocation of license](4-11-27.md) · 77 words
+- [N.J.S.A. 4:11-28. Filing with secretary of claims against licensee](4-11-28.md) · 85 words
+- [N.J.S.A. 4:11-28.1. Claim by grower; time of filing; contents](4-11-28.1.md) · 69 words
+- [N.J.S.A. 4:11-29. Audit of claims; demand upon surety; publication of nonpayment; necessity of filing claims; action](4-11-29.md) · 393 words
+- [N.J.S.A. 4:11-29.1. Request to producer to sign statement relieving dealer or surety unlawful](4-11-29.1.md) · 49 words
+- [N.J.S.A. 4:11-30. Keeping of records](4-11-30.md) · 37 words
+- [N.J.S.A. 4:11-31. Posting of copy of license](4-11-31.md) · 51 words
+- [N.J.S.A. 4:11-32. Carrying and exhibiting agent's license](4-11-32.md) · 80 words
+- [N.J.S.A. 4:11-33. Certification by secretary as to license](4-11-33.md) · 73 words
+- [N.J.S.A. 4:11-33.1. Rules and regulations](4-11-33.1.md) · 22 words
+- [N.J.S.A. 4:11-34. Penalty for violations; jail for nonpayment](4-11-34.md) · 241 words
+- [N.J.S.A. 4:11-34.1. Termination of unlicensed operations](4-11-34.1.md) · 112 words
+- [N.J.S.A. 4:11-35. Definitions](4-11-35.md) · 183 words
+- [N.J.S.A. 4:11-36. Purchase by weight required](4-11-36.md) · 137 words
+- [N.J.S.A. 4:11-37. Weight tickets](4-11-37.md) · 200 words
+- [N.J.S.A. 4:11-43. Subpenas; issuance; failure to obey](4-11-43.md) · 96 words
+- [N.J.S.A. 4:11-44. Enforcement; rules and regulations](4-11-44.md) · 67 words
+- [N.J.S.A. 4:11-45. Weight tickets for crates being transported; tags on crates; removal of poultry in transit](4-11-45.md) · 252 words
+- [N.J.S.A. 4:11-46. Article inapplicable to certain associations, storekeepers, restaurants, etc](4-11-46.md) · 61 words
+- [N.J.S.A. 4:11-47. Fines; jurisdiction; process; arrest](4-11-47.md) · 208 words
+- [N.J.S.A. 4:11-49. Partial invalidity](4-11-49.md) · 36 words

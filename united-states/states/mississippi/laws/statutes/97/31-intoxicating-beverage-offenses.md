@@ -1,0 +1,409 @@
+---
+code: us-ms/statutes/97
+place: us-ms
+title: "Title 97. Crimes"
+chapter: "Chapter 31.. Intoxicating Beverage Offenses"
+sections: 27
+words: 4486
+as_of: "Release 78, July 2020"
+source: "https://www.sos.ms.gov/"
+---
+
+# Chapter 31.. Intoxicating Beverage Offenses
+
+[United States](../../../../../README.md) › [Mississippi](../../../README.md) › [Mississippi Code of 1972](../README.md) › [Title 97. Crimes](README.md) › **Chapter 31.. Intoxicating Beverage Offenses**
+
+27 sections, word for word from the Mississippi Legislature, by way of Public.Resource.Org and UniCourt. Release 78, July 2020.
+
+- [Miss. Code § 97-31-1. and 97-31-3. Repealed.](#97-31-1)
+- [Miss. Code § 97-31-5. Alcoholic preparations; unlawful to sell or keep certain preparations; exceptions.](#97-31-5)
+- [Miss. Code § 97-31-7. Alcoholic preparations; permit to solicit or take orders.](#97-31-7)
+- [Miss. Code § 97-31-9. Alcoholic preparations; record of purchases required.](#97-31-9)
+- [Miss. Code § 97-31-11. Ginger preparations; extracts.](#97-31-11)
+- [Miss. Code § 97-31-13. Repealed.](#97-31-13)
+- [Miss. Code § 97-31-15. Delivery of alcohol or wine to person other than consignee; affidavit required; penalty for false affidavit.](#97-31-15)
+- [Miss. Code § 97-31-17. Denatured alcohol.](#97-31-17)
+- [Miss. Code § 97-31-19. Law officers may store confiscated liquors, stills, etc.; consumption of liquor prohibited.](#97-31-19)
+- [Miss. Code § 97-31-21. Manufacturing or distilling unlawful; making wine at home permitted; penalties.](#97-31-21)
+- [Miss. Code § 97-31-23. Manufacturing or distilling unlawful; possession of still.](#97-31-23)
+- [Miss. Code § 97-31-25. Patent medicines.](#97-31-25)
+- [Miss. Code § 97-31-27. Sale, possession, etc. of intoxicating beverages prohibited; penalties.](#97-31-27)
+- [Miss. Code § 97-31-29. Sale, possession, etc. of intoxicating beverages prohibited; agent or assistant of seller or buyer punished.](#97-31-29)
+- [Miss. Code § 97-31-31. Sale, possession, etc. of intoxicating beverages prohibited; connivance by owner, occupant, etc. of house or boat where liquor kept.](#97-31-31)
+- [Miss. Code § 97-31-33. Sale, possession, etc. of intoxicating beverages prohibited; exceptions; records to be kept by carrier; exceptions may be relied upon as defense.](#97-31-33)
+- [Miss. Code § 97-31-35. Sale, possession, or use of alcoholic beverages within facilities; employee knowledge; punishment for violations.](#97-31-35)
+- [Miss. Code § 97-31-37. Sale of alcohol by druggists; certain sales by retail and wholesale druggists permitted.](#97-31-37)
+- [Miss. Code § 97-31-39. Sale of alcohol by druggists; medicinal purposes; physician’s certificate.](#97-31-39)
+- [Miss. Code § 97-31-41. Sale of alcohol by druggists; wine for sacramental purposes.](#97-31-41)
+- [Miss. Code § 97-31-43. Sale of alcohol by druggists; statement of sales or prescriptions to be filed with circuit clerk; filing fee.](#97-31-43)
+- [Miss. Code § 97-31-45. Sale of alcohol by druggists; penalties for certain violations.](#97-31-45)
+- [Miss. Code § 97-31-47. Transportation of intoxicating liquors into or within state unlawful.](#97-31-47)
+- [Miss. Code § 97-31-49. Solicitation of orders for liquors, etc. unlawful.](#97-31-49)
+- [Miss. Code § 97-31-51. Witnesses; immunity from prosecution granted; penalty for refusing to testify.](#97-31-51)
+- [Miss. Code § 97-31-53. Penalty for violations where punishment not specifically prescribed.](#97-31-53)
+- [Miss. Code § 97-31-55. Immunity for certain persons who request emergency medical assistance for individuals appearing to need medical assistance due to alcohol consumption; immunity for peace officer for complying or failing to comply with this section.](#97-31-55)
+
+<!-- section us-ms/statutes/97/97-31-1 -->
+<a name="97-31-1"></a>
+
+## Miss. Code § 97-31-1. and 97-31-3. Repealed.
+
+<sub>[us-ms/statutes/97/97-31-1](#97-31-1)</sub>
+
+Repealed by Laws, 1988, ch. 562, § 3, eff from and after July 1, 1988.
+
+§97-31-1. [Codes, Hemingway’s 1917, §§ 2160, 2161; 1930, § 2025; Laws, 1942, § 2664; Laws, 1916, ch. 104; Laws, 1934, ch. 172]
+
+§97-31-3. [Codes, Hemingway’s 1917, §§ 2162, 2163; 1930, § 2026; Laws, 1942, § 2665; Laws, 1916, ch. 104]
+
+<!-- section us-ms/statutes/97/97-31-5 -->
+<a name="97-31-5"></a>
+
+## Miss. Code § 97-31-5. Alcoholic preparations; unlawful to sell or keep certain preparations; exceptions.
+
+<sub>[us-ms/statutes/97/97-31-5](#97-31-5)</sub>
+
+It shall be unlawful for any person, firm, corporation or association, to sell, barter, or give away, or keep for such purposes any sweet spirits of nitre, liquid ginger preparation, elixir of orange peel, pear extract, or any like drug, compound, bitters, elixir or preparation of any kind whatsoever, except where otherwise legalized under the laws of this state, which when drunk to excess, in the form sold, will produce intoxication, except when the same is kept, sold, bartered or given away for either medicinal, or household purposes, or for uses in cooking, baking, and purposes incidental to the treatment of disease.
+
+This section shall have no effect whatsoever on the sections appearing in Chapter 1 of Title 67, Mississippi Code of 1972, cited as the “Local Option Alcoholic Beverage Control Law” of the State of Mississippi. If there is any conflict whatsoever between this section and the Local Option Alcoholic Beverage Control Law cited hereinabove, the provisions of the Local Option Alcoholic Beverage Control Law shall be paramount.
+
+*History:* Codes, 1930, § 2021; 1942, § 2660; Laws, 1926, ch. 201; Laws, 1928, ch. 213; Laws, 1968, ch. 356, § 1, eff from and after passage (approved May 27, 1968).
+
+<!-- section us-ms/statutes/97/97-31-7 -->
+<a name="97-31-7"></a>
+
+## Miss. Code § 97-31-7. Alcoholic preparations; permit to solicit or take orders.
+
+<sub>[us-ms/statutes/97/97-31-7](#97-31-7)</sub>
+
+No person, firm or corporation, or any association whatsoever, except traveling salesmen engaged in selling exclusively to wholesale and retail merchants shall sell, barter or give away or keep for such purposes, or solicit or take orders therefor, any of the preparations, compounds, bitters, elixirs or extracts mentioned in Section 97-31-5, until a permit so to do shall be granted by the mayor and board of aldermen or mayor and councilmen of any incorporated city, town or village within which said business is or may be proposed to be carried on, or the board of supervisors of the county if the same is or proposed to be carried on without corporate limits of any city, town or village. Such permits may be granted by said authorities upon written application of the person, firm or corporation desiring to deal in such preparation, and the permit, if granted, shall be in writing, shall be spread at large upon the minutes of the proceedings of the mayor and board of aldermen or councilmen or the board of supervisors, as the case may be, giving the name of the dealer, or dealers, the preparation or commodities which it covers, and shall be for a period of one year from the date of its being granted. The granting of a permit to any person, firm or corporation, to barter, sell, give away, keep for sale, or solicit orders for the sale of same shall be in the discretion of the mayor and board of aldermen or councilmen or the board of supervisors, as the case may be, and they shall likewise have full authority and power, in their discretion, to revoke the same.
+
+*History:* Codes, 1930, § 2022; 1942, § 2661; Laws, 1926, ch. 201.
+
+<!-- section us-ms/statutes/97/97-31-9 -->
+<a name="97-31-9"></a>
+
+## Miss. Code § 97-31-9. Alcoholic preparations; record of purchases required.
+
+<sub>[us-ms/statutes/97/97-31-9](#97-31-9)</sub>
+
+Every person, firm, or corporation, selling, bartering or giving away, keeping for sale or soliciting orders for any of the preparations mentioned in Sections 97-31-5 and 97-31-7 shall keep a complete record of such preparations so purchased, including invoice or freight bill, which record shall be open to the inspection of any member of the mayor and board of aldermen or councilmen or the board of supervisors, as the case may be, or any peace officer of the state.
+
+*History:* Codes, 1930, § 2023; 1942, § 2662; Laws, 1926, ch. 201.
+
+<!-- section us-ms/statutes/97/97-31-11 -->
+<a name="97-31-11"></a>
+
+## Miss. Code § 97-31-11. Ginger preparations; extracts.
+
+<sub>[us-ms/statutes/97/97-31-11](#97-31-11)</sub>
+
+It shall be unlawful for any person, firm, corporation or association to have, control or possess in this state, or to transport from place to place in the state, or to bring into the state, any liquid ginger preparation, which might be used as an intoxicating beverage, elixir of orange peel, or pear extract by whatever name designated, whether intended for personal use or otherwise.
+
+Any person, firm, corporation or association, violating any of the provisions of this section shall be guilty of a misdemeanor and on conviction shall be punished by a fine of not more than three hundred dollars, or by imprisonment in the county jail for a period of ninety days, or both such fine and imprisonment in the discretion of the court, for each violation.
+
+*History:* Codes, 1930, § 2024; 1942, § 2663; Laws, 1930, ch. 39.
+
+<!-- section us-ms/statutes/97/97-31-13 -->
+<a name="97-31-13"></a>
+
+## Miss. Code § 97-31-13. Repealed.
+
+<sub>[us-ms/statutes/97/97-31-13](#97-31-13)</sub>
+
+Repealed by Laws, 1980, ch. 453, eff from and after passage (approved May 1, 1980).
+
+§97-31-13. [Codes, Hemingway’s 1921 Supp. § 2163d; 1930, § 2004; 1942, § 2643; Laws, 1918, ch. 189]
+
+<!-- section us-ms/statutes/97/97-31-15 -->
+<a name="97-31-15"></a>
+
+## Miss. Code § 97-31-15. Delivery of alcohol or wine to person other than consignee; affidavit required; penalty for false affidavit.
+
+<sub>[us-ms/statutes/97/97-31-15](#97-31-15)</sub>
+
+It shall be unlawful for any railroad company, express company, corporation or other common carrier, or any officer, agent or employee of any of them, or any other person, to deliver any of the alcohol or wine mentioned in this chapter, when transported into or delivered into this state other than to consignees, provided that in any case where the consignee is unable on account of sickness of himself or family, to appear in person and sign for such liquor, the consignee may by written order or authority, authorize some reputable person to sign and receive same for him. In no case shall any delivery be made of a consignment or package of such alcohol or wine as aforesaid without first having such consignee or his lawful agent as aforesaid, sign and deliver to the person in whose charge such consignment or package may be for delivery, a written statement in substance as follows:
+
+“I hereby state that my name is; that my postoffice address is Mississippi; that I am more than twenty-one years of age; that I am the consignee to whom the package containing of alcohol or wine (as it may be) was consigned at on the day of 2 to be used for (set out the use for which they are to be used). I will not use this liquor in violation of any law of this state. Signed and dated at, Miss., this day of 2. Consignee. By, Agent of the consignee.”
+
+Click to view
+
+In no case shall any railroad company, express company, corporation or common carrier or person, or agent of such railroad company, express company, corporation or other common carrier, or person, be liable for damages for not delivering such alcohol or wine or package containing the same until such statement is executed and delivered as herein provided.
+
+Any person who shall make the statement provided in this section, knowing the same to be false, shall be deemed guilty of a misdemeanor, and, on conviction, shall be fined not less than one hundred dollars nor more than five hundred dollars, and be imprisoned in the county jail not less than thirty days nor more than ninety days, in the discretion of the court.
+
+*History:* Codes, Hemingway’s 1921 Supp. § 2163o; 1930, § 2015; 1942, § 2654; Laws, 1918, ch. 189.
+
+<!-- section us-ms/statutes/97/97-31-17 -->
+<a name="97-31-17"></a>
+
+## Miss. Code § 97-31-17. Denatured alcohol.
+
+<sub>[us-ms/statutes/97/97-31-17](#97-31-17)</sub>
+
+Nothing in this chapter shall affect or limit the manufacturing or shipping or receiving of wood or denatured alcohol which cannot be used for beverage purposes, and which can only be used for scientific or mechanical purposes.
+
+*History:* Codes, Hemingway’s 1921 Supp. § 2163n; 1930, § 2014; 1942, § 2653; Laws, 1918, ch. 189.
+
+<!-- section us-ms/statutes/97/97-31-19 -->
+<a name="97-31-19"></a>
+
+## Miss. Code § 97-31-19. Law officers may store confiscated liquors, stills, etc.; consumption of liquor prohibited.
+
+<sub>[us-ms/statutes/97/97-31-19](#97-31-19)</sub>
+
+It shall be lawful under this chapter for any officer of the law to store in a public building where appropriate any liquors, stills, vehicles, or other appliances used for violating this chapter and taken by him or by authority of law and placed in his keeping, until such time as the court may order the same to be sold or destroyed, or until such time as the law requires the sale or destruction of them, or any of them. But such officer in charge or possession of such liquors shall not drink or consume any of them, nor shall he permit any other person to drink or consume them, or any of them, nor shall it be permissible for any person to use, consume, or give away or allow any of said liquors to be given away or used or consumed for any purpose, and any officer, or other person violating the provisions of this section shall be guilty of a misdemeanor, and punished as provided herein, and any officer convicted of violating the provisions of this section shall be removed from his office in addition.
+
+*History:* Codes, Hemingway’s 1921 Supp. § 2163f; 1930, § 2005; Laws, 1942, § 2644; Laws, 1918, ch. 189.
+
+<!-- section us-ms/statutes/97/97-31-21 -->
+<a name="97-31-21"></a>
+
+## Miss. Code § 97-31-21. Manufacturing or distilling unlawful; making wine at home permitted; penalties.
+
+<sub>[us-ms/statutes/97/97-31-21](#97-31-21)</sub>
+
+It shall be unlawful for any person, firm or corporation to manufacture, or distill any vinous, malt, spirituous, or intoxicating liquor or drink which if drunk to excess will produce intoxication. But this statute shall not prohibit citizens of this state from making wine from grapes or berries grown in this state, at their respective homes and using and consuming the same in the home where made, by the family residing therein and dispensing same to guests within said home. Any person convicted of violating this section shall be guilty of a felony and on conviction thereof shall serve a term in the state penitentiary of not less than one year, nor more than three years for the first offense under this section, and for the second or any subsequent conviction under this section such person shall serve a term of not less than five years, nor more than ten years in the state penitentiary.
+
+*History:* Codes, Hemingway’s 1917, § 2113; Hemingway’s 1921 Supp. § 2163t; 1930, § 1992; 1942, § 2631; Laws, 1908, ch. 113; Laws, 1918, ch. 189.
+
+<!-- section us-ms/statutes/97/97-31-23 -->
+<a name="97-31-23"></a>
+
+## Miss. Code § 97-31-23. Manufacturing or distilling unlawful; possession of still.
+
+<sub>[us-ms/statutes/97/97-31-23](#97-31-23)</sub>
+
+It shall be unlawful for any person, firm or corporation to own or control or have in his or its possession any distillery commonly called a still or any integral part thereof. But it shall not be unlawful to own or have in possession a distillery or still in the following circumstances:
+
+Where the same is used exclusively for the distillation of rosin products;
+
+Where the same is used exclusively for the distillation of water;
+
+Where the same is kept and lawfully used in any laboratory;
+
+Where the same is in the possession of any officers of the law, to be disposed of according to law;
+
+Where the person or corporation can prove that the same is in his or its possession for the purpose of being delivered up to an officer of the law to be disposed of according to law;
+
+Where the same is used exclusively for the distillation of ethyl alcohol to be used solely for fuel purposes.
+
+Any person guilty of violating this section shall be guilty of a felony and on conviction shall be confined in the state penitentiary not less than one (1) year, nor more than three (3) years for his first offense, and for his second offense he shall be confined in the state penitentiary not less than five (5), nor more than ten (10) years.
+
+*History:* Codes, 1930, §§ 1993, 1994; 1942, §§ 2632, 2633; Laws, 1924, ch. 245; Laws, 1980, ch. 348, § 2, eff from and after passage (approved April 23, 1980).
+
+<!-- section us-ms/statutes/97/97-31-25 -->
+<a name="97-31-25"></a>
+
+## Miss. Code § 97-31-25. Patent medicines.
+
+<sub>[us-ms/statutes/97/97-31-25](#97-31-25)</sub>
+
+The sale or giving away of any proprietary or patent medicine by whatsoever name called, which, if drunk to excess, will produce intoxication, shall be deemed and held to be a sale of intoxicating liquors, unless there shall be a printed label attached to each bottle or other receptacle containing the same, a facsimile of a certificate issued by the commissioner of internal revenue of the United States to the effect that such medicine has been examined by him or under his direction and that it does not contain such percentage of alcohol as to make the sale of same unlawful without an internal revenue license for the sale of liquors.
+
+*History:* Codes, 1906, § 1767; Hemingway’s 1917, § 2102; 1930, § 1989; 1942, § 2628; Laws, 1908, ch. 115.
+
+<!-- section us-ms/statutes/97/97-31-27 -->
+<a name="97-31-27"></a>
+
+## Miss. Code § 97-31-27. Sale, possession, etc. of intoxicating beverages prohibited; penalties.
+
+<sub>[us-ms/statutes/97/97-31-27](#97-31-27)</sub>
+
+If any person shall sell or barter, or give away or keep or have in his possession, except as authorized in this chapter, any vinous, alcoholic, malt, intoxicating or spirituous liquor, or intoxicating bitters or drinks, which if drunk to excess will produce intoxication, such person, and all others who may have owned or had any interest at the time in the liquors, bitters or drinks sold or bartered, or kept or in possession contrary to law, shall on conviction, be punished as follows:
+
+By a fine of not less than one hundred dollars, nor more than five hundred dollars, or by imprisonment in the county jail not less than one week nor more than three months, or both, for the first conviction under this section.
+
+By a fine of not less than one hundred dollars and by imprisonment in the county jail not less than sixty days, nor more than six months, for the second conviction for violating this section.
+
+By imprisonment in the state penitentiary not less than one year nor more than five years for conviction the third time under this section for the violation thereof after having been twice convicted of its violation.
+
+*History:* Codes, Hutchinson’s 1848, ch. 11, art. 8(3); 1857, ch. 20, art. 9; 1871, § 2690; 1880, § 1112; 1892, § 1592; 1906, § 1746; Hemingway’s 1917, § 2086; 1930, § 1974; 1942, § 2613; Laws, 1908, ch. 115; Laws, 1912, ch. 214.
+
+<!-- section us-ms/statutes/97/97-31-29 -->
+<a name="97-31-29"></a>
+
+## Miss. Code § 97-31-29. Sale, possession, etc. of intoxicating beverages prohibited; agent or assistant of seller or buyer punished.
+
+<sub>[us-ms/statutes/97/97-31-29](#97-31-29)</sub>
+
+If any person shall act as agent or assistant of either the seller or purchaser, in effecting the sale of any liquor, bitters or drinks, the sale of which is forbidden under this chapter, he shall be guilty of a misdemeanor and on conviction shall be fined not less than one hundred dollars, or be imprisoned in the county jail not less than thirty days, or both.
+
+*History:* Codes, 1892, § 1604; 1906, § 1771; Hemingway’s 1917, § 2103; 1930, § 1990; 1942, § 2629; Laws, 1890, p. 71; Laws, 1908, ch. 115.
+
+<!-- section us-ms/statutes/97/97-31-31 -->
+<a name="97-31-31"></a>
+
+## Miss. Code § 97-31-31. Sale, possession, etc. of intoxicating beverages prohibited; connivance by owner, occupant, etc. of house or boat where liquor kept.
+
+<sub>[us-ms/statutes/97/97-31-31](#97-31-31)</sub>
+
+Every owner, lessee, sub-lessee, or occupant of any boat, house, outhouse, or other building, or tenement in which the liquors described in Section 97-31-27 are unlawfully kept, sold, bartered, or given away, shall be guilty of a misdemeanor, if he shall connive therein, directly or indirectly, in any manner, or shall fail to give information thereof when he knows of the same, or of circumstances indicating the same, to some conservator of the peace. Proof of an unlawful keeping of such liquors, or of an unlawful sale, barter, or giving away thereof, in such building, shall constitute presumptive evidence of a violation of this section by any owner, lessee, sub-lessee, or occupant who has not given the information herein required. Any person convicted of violating the provisions of this section shall be fined not less than one hundred dollars, nor more than five hundred dollars, or be imprisoned in the county jail not less than one week nor more than three months, or by both such fine and imprisonment.
+
+*History:* Codes, 1857, ch. 20, art. 21; 1871, § 2694; 1880, § 1117; 1892, § 1598; 1906, § 1764; Hemingway’s 1917, § 2100; 1930, § 1987; 1942, § 2626.
+
+<!-- section us-ms/statutes/97/97-31-33 -->
+<a name="97-31-33"></a>
+
+## Miss. Code § 97-31-33. Sale, possession, etc. of intoxicating beverages prohibited; exceptions; records to be kept by carrier; exceptions may be relied upon as defense.
+
+<sub>[us-ms/statutes/97/97-31-33](#97-31-33)</sub>
+
+Nothing in this chapter shall make it unlawful:
+
+For any minister or priest of any religious sect or denomination in actual charge of a church, religious order or congregation to order, purchase, and have shipped, transported and delivered, wine for sacramental purposes, nor for any common carrier to ship, transport, carry or deliver wine for said purposes to any such minister or priest, nor for any such minister or priest to have, receive, control or possess wine for sacramental purposes, but the said wine shall remain in the possession of such minister or priest save when the wine is being administered in the sacramental service or in the service in commemoration of the Lord’s Supper.
+
+For any practicing physician, who is the sole proprietor of a drugstore, any licensed druggist, wholesale druggist, pharmacist, manufacturer, college, medical or pharmaceutical college, public or charity hospital, or state institution or chemists or bacteriologists, to order, purchase and have shipped and delivered, or to have, receive and possess, nor for any common carrier to transport, ship and deliver to any of said persons, firms, corporations or institutions grain or pure alcohol for any purpose now permitted by the laws of the state, to any such person, college, hospital, or institution, and to be used only for medicinal, mechanical, and scientific purposes not contravening in any way the prohibition laws of this state. Nor for any dentist to order, purchase, nor for any dentist to have, control, receive and possess alcohol as is herein provided in the case of a physician.
+
+But, records shall be kept by the carrier, or delivering party, of such wines for sacramental purposes, and of all such alcohol and statement thereof shall be filed with the clerk of the circuit court as provided by law.
+
+The exceptions defined in this section may be relied upon as a defense and the burden of establishing the same shall be upon the person claiming the benefits thereof.
+
+*History:* Codes, Hemingway’s 1921 Supp. §§ 2163m, 2163n; 1930, §§ 2012, 2013; 1942, §§ 2651, 2652; Laws, 1918, ch. 189.
+
+<!-- section us-ms/statutes/97/97-31-35 -->
+<a name="97-31-35"></a>
+
+## Miss. Code § 97-31-35. Sale, possession, or use of alcoholic beverages within facilities; employee knowledge; punishment for violations.
+
+<sub>[us-ms/statutes/97/97-31-35](#97-31-35)</sub>
+
+(1) It is unlawful for any person to sell within, bring to, or be in possession of, in any correctional facility or convict camp within the state or any county, municipal or other jail within the state, except as authorized by this chapter, any alcoholic beverage including any vinous, spirituous, malt or intoxicating liquor, or intoxicating drinks which if drunk to excess will produce intoxication.
+
+(2) It is unlawful for any person who is the keeper or officer in charge of the facility, camp or jail, or who is employed in or about the facility, camp or jail to knowingly permit any alcoholic beverage to be sold, possessed or used therein contrary to law.
+
+(3) Any person who violates the provisions of this section and is convicted shall be fined up to Ten Thousand Dollars ($10,000.00) and be punished by imprisonment for not less than two (2) years, nor more than five (5) years; and that person will not be eligible for probation, parole, suspension of sentence, earned time allowance or other reduction of sentence.
+
+*History:* Codes, 1857, ch. 20, art. 22; 1871, § 2695; 1880, § 1118; 1892, § 1599; 1906, § 1765; Hemingway’s 1917, § 2101; 1930, § 1988; 1942, § 2627; Laws, 1998, ch. 391, § 4, eff from and after July 1, 1998.
+
+<!-- section us-ms/statutes/97/97-31-37 -->
+<a name="97-31-37"></a>
+
+## Miss. Code § 97-31-37. Sale of alcohol by druggists; certain sales by retail and wholesale druggists permitted.
+
+<sub>[us-ms/statutes/97/97-31-37](#97-31-37)</sub>
+
+Any licensed retail druggist in this state may sell in the manner herein set out pure alcohol for medicinal purposes only; grain alcohol to chemists and bacteriologists actually engaged in scientific work and for the purpose of being used only in such work; and wine to be used for sacramental purposes only; provided that the wholesale druggists domiciled and doing business in this state may sell pure alcohol in quantities not less than one gallon to licensed retail druggists, and to licensed and practicing physicians, and to public or charity hospitals, and to medical or pharmaceutical colleges, but all wholesale druggists shall make and preserve for two years after such sales a complete record of sales of alcohol which shall at all times be open for inspection to any conservator of the peace of the county; and provided further, that nothing in this chapter shall be construed to prohibit the manufacture or sale of wood and denatured alcohol for art, scientific and mechanical purposes. A person shall not be deemed a licensed retail druggist within the meaning of this section by reason of being a licensed physician or pharmacist.
+
+*History:* Codes, Hemingway’s 1917, § 2114; 1930, § 1995; 1942, § 2634; Laws, 1908, ch. 113.
+
+<!-- section us-ms/statutes/97/97-31-39 -->
+<a name="97-31-39"></a>
+
+## Miss. Code § 97-31-39. Sale of alcohol by druggists; medicinal purposes; physician’s certificate.
+
+<sub>[us-ms/statutes/97/97-31-39](#97-31-39)</sub>
+
+No sale of pure alcohol for medicinal purposes shall be made except upon the written prescription of a licensed and practicing physician of this state, who, before writing such prescription shall have made an actual examination of the patient for whom the prescription is issued, which prescription shall be dated and signed by the physician and shall be in substantially the following form:
+
+“State of Mississippi, County, I a regularly licensed and practicing physician under the laws of this state, do hereby certify that I have examined a patient in my charge, and hereby prescribe for the use of said patient of pure alcohol, and I certify that the use thereof is necessary to alleviate or cure the illness or disease from which such patient is suffering. Dated ”, M. D.
+
+Click to view
+
+No prescription shall be filled hereunder except upon the day upon which it is issued or the following day, and no more than half a pint of alcohol shall be furnished on any one prescription, and when such prescription is filled it shall not be refilled, but shall be delivered to the druggist filling the same, and at the end of the month in which the same is filed shall be filed by such druggist in the office of the circuit clerk of the county. In towns having a population of 1,000 or more the physician’s prescription shall not be filled at any drug store of which he is the proprietor, or in which he has a financial interest, either as partner, stockholder, or otherwise.
+
+Any person purchasing alcohol for any purpose set out in this section, for which a prescription is not required herein, shall first sign a written or printed statement properly dated and deliver the same to the druggist, stating his name, residence and occupation, and the purpose for which he intends to use said alcohol.
+
+*History:* Codes, Hemingway’s 1917, § 2115; 1930, § 1996; 1942, § 2635; Laws, 1908, ch. 113.
+
+<!-- section us-ms/statutes/97/97-31-41 -->
+<a name="97-31-41"></a>
+
+## Miss. Code § 97-31-41. Sale of alcohol by druggists; wine for sacramental purposes.
+
+<sub>[us-ms/statutes/97/97-31-41](#97-31-41)</sub>
+
+It shall be unlawful to sell wine for sacramental purposes except to a minister, pastor, priest, or officer of a regularly organized church or religious congregation, and before such a sale is made, the person desiring to make such purchase shall sign and deliver to the druggist a written or printed statement giving his name, residence, and the name and location of the church for which the wine is purchased, and shall certify that it is purchased in good faith to be used only for sacramental purposes.
+
+*History:* Codes, Hemingway’s 1917, § 2116; 1930, § 1997; 1942, § 2636; Laws, 1908, ch. 113.
+
+<!-- section us-ms/statutes/97/97-31-43 -->
+<a name="97-31-43"></a>
+
+## Miss. Code § 97-31-43. Sale of alcohol by druggists; statement of sales or prescriptions to be filed with circuit clerk; filing fee.
+
+<sub>[us-ms/statutes/97/97-31-43](#97-31-43)</sub>
+
+All statements or prescriptions required by this chapter shall be delivered at the end of the month in which they were given or within five days thereafter to the circuit clerk of the county in which the sale was made and shall be filed and preserved by the circuit clerk in his office for a period of not less than two years, and shall moreover be promptly listed and indexed in a book kept for that purpose, which shall show the name of the druggist making the sale, the name of the purchaser, the date of the statement or prescription and the quantity of alcohol purchased. The original statement or prescription with the certificate of the circuit clerk endorsed thereon, showing that it has been registered, or a certified copy of such record, shall be prima facie evidence in any prosecution, suit or proceeding of the facts recited therein. The circuit clerk for filing and registering each statement or prescription, shall be entitled to a fee of ten cents, which shall be paid by the druggist filing the same.
+
+*History:* Codes, Hemingway’s 1917, § 2117; 1930, § 1998; 1942, § 2637; Laws, 1908, ch. 113.
+
+<!-- section us-ms/statutes/97/97-31-45 -->
+<a name="97-31-45"></a>
+
+## Miss. Code § 97-31-45. Sale of alcohol by druggists; penalties for certain violations.
+
+<sub>[us-ms/statutes/97/97-31-45](#97-31-45)</sub>
+
+Any physician who signs or issues any prescription containing any false statement; any druggist who shall sell any alcohol or shall fill any prescription for alcohol in anywise other than herein allowed, or shall refill any prescription for alcohol or who shall fail to file a prescription filled by him in the office of the circuit clerk within the time prescribed; any person who shall obtain alcohol or wine for any purpose authorized herein and who shall convert the same to any other use; shall be guilty of a misdemeanor and shall, on conviction, be fined not less than fifty dollars, nor more than five hundred dollars, or be imprisoned in the county jail not less than one week, or more than three months, or both. But in no case of a conviction of any person for an offense under this section committed after a conviction and punishment for a former offense hereunder, shall the punishment be less than a fine of one hundred dollars nor more than provided in this section, or imprisonment in the county jail for not less than sixty days nor more than six months, or both, in the discretion of the court.
+
+*History:* Codes, Hemingway’s 1917, § 2118; 1930, § 1999; 1942, § 2638; Laws, 1908, ch. 113.
+
+<!-- section us-ms/statutes/97/97-31-47 -->
+<a name="97-31-47"></a>
+
+## Miss. Code § 97-31-47. Transportation of intoxicating liquors into or within state unlawful.
+
+<sub>[us-ms/statutes/97/97-31-47](#97-31-47)</sub>
+
+It shall be unlawful for any transportation company, or any agent, employee, or officer of such company, or any other person, or corporation to transport into or deliver in this state in any manner or by any means any spirituous, vinous, malt, or other intoxicating liquors or drinks, or for any such person, company, or corporation to transport any spirituous, malt, vinous, or intoxicating liquors or drinks from one place within this state to another place within the state, or from one (1) point within this state to any point without the state, except in cases where this chapter or Section 67-9-1 authorizes the transportation.
+
+*History:* Codes, Hemingway’s 1921 Supp. § 2163a; 1930, § 2003; 1942, § 2642; Laws, 1918, ch. 189; Laws, 1996, ch. 417, § 13, eff from and after July 1, 1996.
+
+<!-- section us-ms/statutes/97/97-31-49 -->
+<a name="97-31-49"></a>
+
+## Miss. Code § 97-31-49. Solicitation of orders for liquors, etc. unlawful.
+
+<sub>[us-ms/statutes/97/97-31-49](#97-31-49)</sub>
+
+It shall be unlawful for any person, firm or corporation in this state, in person, by letter, circular, or other printed or written matter, or in any other manner, to solicit or take order in this state for any liquors, bitters or drinks prohibited by the laws of this state to be sold, bartered, or otherwise disposed of. The inhibition of this section shall apply to such liquors, bitters and drinks, whether the parties intend that the same shall be shipped into this state from outside of the state, or from one point in this state to another point in this state. If such order be in writing, parol evidence thereof is admissible without producing or accounting for the absence of the original; and the taking or soliciting of such orders is within the inhibition of this section, although the orders are subject to approval by some other person, and no part of the price is paid, nor any part of the goods is delivered when the order is taken.
+
+*History:* Codes, Hemingway’s 1921 Supp. § 2163g; 1930, § 2006; 1942, § 2645; Laws, 1918, ch. 189.
+
+<!-- section us-ms/statutes/97/97-31-51 -->
+<a name="97-31-51"></a>
+
+## Miss. Code § 97-31-51. Witnesses; immunity from prosecution granted; penalty for refusing to testify.
+
+<sub>[us-ms/statutes/97/97-31-51](#97-31-51)</sub>
+
+No person shall be excused from attending and testifying before a grand jury, or before any court, or in any cause or proceeding, criminal or otherwise, based upon or growing out of any alleged violation of this chapter, or any amendment thereof, on the ground and for the reason that the testimony or evidence, documentary or otherwise, required of him, may tend to criminate him or subject him to a penalty or forfeiture. But no person shall be prosecuted or subject to any penalty or forfeiture for or on account of any transaction, matter or thing, concerning which he may testify, or produce evidence, documentary or otherwise, before the grand jury, or any court; provided, that no person so testifying shall be exempt from prosecution or punishment for perjury in so testifying. Any person who shall neglect or refuse to so attend or testify, or to answer any lawful inquiry, or to produce books or other documentary evidence, if in his power to do so, shall be guilty of a misdemeanor, and, upon conviction thereof, shall be punished by a fine of not less than one hundred dollars or more than five hundred dollars, or by imprisonment for not more than ninety days, or by both such fines and imprisonment.
+
+*History:* Codes, 1906, § 1792; Hemingway’s 1917, § 2106; 1930, § 1991; 1942, § 2630.
+
+<!-- section us-ms/statutes/97/97-31-53 -->
+<a name="97-31-53"></a>
+
+## Miss. Code § 97-31-53. Penalty for violations where punishment not specifically prescribed.
+
+<sub>[us-ms/statutes/97/97-31-53](#97-31-53)</sub>
+
+Any person, firm or corporation convicted of violating any part of this chapter for which there is not prescribed specifically the punishment for such violation, shall be guilty of a misdemeanor and shall be fined not less than one hundred dollars, nor more than five hundred dollars, or be imprisoned in the county jail not longer than six months, or both.
+
+*History:* Codes, Hemingway’s 1921 Supp. § 2163s; 1930, § 2019; 1942, § 2658; Laws, 1918, ch. 189.
+
+<!-- section us-ms/statutes/97/97-31-55 -->
+<a name="97-31-55"></a>
+
+## Miss. Code § 97-31-55. Immunity for certain persons who request emergency medical assistance for individuals appearing to need medical assistance due to alcohol consumption; immunity for peace officer for complying or failing to comply with this section.
+
+<sub>[us-ms/statutes/97/97-31-55](#97-31-55)</sub>
+
+(1) A peace officer shall not take a person into custody based solely on the commission of an offense involving alcohol if the peace officer, after making a reasonable determination and considering the facts and surrounding circumstances, reasonably believes that all of the following apply:
+
+(a) The peace officer has contact with the person because the person acting in good faith requested emergency medical assistance for an individual who reasonably appeared to be in need of medical assistance due to alcohol consumption and the person did not illegally provide alcohol to the individual.
+
+(b) The person:
+
+(i) Provided his full name and any other relevant information requested by the peace officer;
+
+(ii) Remained at the scene with the individual who reasonably appeared to be in need of medical assistance due to alcohol consumption until emergency medical assistance arrived; and
+
+(iii) Cooperated with emergency medical assistance personnel and peace officers at the scene.
+
+(2) A person who meets the criteria of subsection (1) of this section shall be immune from criminal prosecution for any offense related solely to the possession and consumption of alcohol.
+
+(3) A person shall not initiate or maintain an action against a peace officer or the employing state agency or political subdivision based on the officer’s compliance or failure to comply with this section.
+
+*History:* Laws, 2018, ch. 443, § 1, eff from and after July 1, 2018.

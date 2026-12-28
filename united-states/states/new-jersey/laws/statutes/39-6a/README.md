@@ -1,0 +1,62 @@
+# N.J.S.A. 39:6A
+
+New Jersey Statutes, Title 39. Motor Vehicles And Traffic Regulation, chapter 6A. Code id: `us-nj/statutes`. 58 sections, 20,709 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 39:6A-1. Short title](39-6A-1.md) · 15 words
+- [N.J.S.A. 39:6A-1.1. Short title; findings, declarations](39-6A-1.1.md) · 730 words
+- [N.J.S.A. 39:6A-1.2. Rules, regulations](39-6A-1.2.md) · 30 words
+- [N.J.S.A. 39:6A-2. Definitions](39-6A-2.md) · 1,022 words
+- [N.J.S.A. 39:6A-3. Compulsory automobile insurance coverage; limits](39-6A-3.md) · 320 words
+- [N.J.S.A. 39:6A-3.1. Election of basic automobile insurance policy; coverage provided](39-6A-3.1.md) · 1,371 words
+- [N.J.S.A. 39:6A-3.2. Issuance, renewal of automobile insurance policies, required coverage](39-6A-3.2.md) · 584 words
+- [N.J.S.A. 39:6A-3.3. Establishment of special automobile insurance policy](39-6A-3.3.md) · 807 words
+- [N.J.S.A. 39:6A-4. Personal injury protection coverage, regardless of fault](39-6A-4.md) · 1,420 words
+- [N.J.S.A. 39:6A-4.1. Additional automobiles; reduced personal injury protection premium](39-6A-4.1.md) · 114 words
+- [N.J.S.A. 39:6A-4.2. Primacy of coverages](39-6A-4.2.md) · 79 words
+- [N.J.S.A. 39:6A-4.3. Personal injury protection coverage options](39-6A-4.3.md) · 757 words
+- [N.J.S.A. 39:6A-4.4. Application of amendment of s. 39:6A-4.3 by L.1984, c. 40](39-6A-4.4.md) · 123 words
+- [N.J.S.A. 39:6A-4.5. Loss of right to sue for failure to insure, for DWI, for intentional acts](39-6A-4.5.md) · 178 words
+- [N.J.S.A. 39:6A-4.6. Medical fee schedules](39-6A-4.6.md) · 389 words
+- [N.J.S.A. 39:6A-4.7. Compilation of list of valid diagnostic tests used in treatment of persons sustaining bodily injury](39-6A-4.7.md) · 743 words
+- [N.J.S.A. 39:6A-4.8. Definition of pedestrian; accident involving a pedestrian](39-6A-4.8.md) · 96 words
+- [N.J.S.A. 39:6A-5. Payment of personal injury protection coverage benefits](39-6A-5.md) · 1,174 words
+- [N.J.S.A. 39:6A-5.1. Dispute resolution provided regarding recovery of personal injury protection benefits](39-6A-5.1.md) · 1,188 words
+- [N.J.S.A. 39:6A-5.2. Establishment of standards for certification of medical review organizations](39-6A-5.2.md) · 834 words
+- [N.J.S.A. 39:6A-5.3. Definitions relative to electronic submission of certain automobile insurance claims](39-6A-5.3.md) · 209 words
+- [N.J.S.A. 39:6A-5.4. Electronic bills](39-6A-5.4.md) · 164 words
+- [N.J.S.A. 39:6A-5.5. Inapplicability](39-6A-5.5.md) · 64 words
+- [N.J.S.A. 39:6A-6. Collateral source](39-6A-6.md) · 221 words
+- [N.J.S.A. 39:6A-7. Exclusion from certain insurance benefits](39-6A-7.md) · 331 words
+- [N.J.S.A. 39:6A-8. Tort exemption, limitation on the right to noneconomic loss](39-6A-8.md) · 1,105 words
+- [N.J.S.A. 39:6A-8.1. Election of tort option](39-6A-8.1.md) · 532 words
+- [N.J.S.A. 39:6A-9.1. Recovery from tortfeasor](39-6A-9.1.md) · 301 words
+- [N.J.S.A. 39:6A-10. Additional personal injury protection coverage](39-6A-10.md) · 404 words
+- [N.J.S.A. 39:6A-11. Contribution among insurers](39-6A-11.md) · 114 words
+- [N.J.S.A. 39:6A-12. Inadmissibility of evidence of losses collectible under personal injury protection coverage](39-6A-12.md) · 433 words
+- [N.J.S.A. 39:6A-13. Discovery of facts as to personal injury protection coverage](39-6A-13.md) · 1,004 words
+- [N.J.S.A. 39:6A-13.1. Two-year limitation on action for payment of benefits](39-6A-13.1.md) · 315 words
+- [N.J.S.A. 39:6A-13.2. Disclosure of policy limits to attorney](39-6A-13.2.md) · 339 words
+- [N.J.S.A. 39:6A-14. Compulsory uninsured motorist coverage](39-6A-14.md) · 28 words
+- [N.J.S.A. 39:6A-15. Penalties for false and fraudulent representation](39-6A-15.md) · 305 words
+- [N.J.S.A. 39:6A-16. Construction and severability](39-6A-16.md) · 86 words
+- [N.J.S.A. 39:6A-17. General repeal of inconsistent statutory provisions](39-6A-17.md) · 25 words
+- [N.J.S.A. 39:6A-18. Mandatory reduction of bodily injury insurance rates](39-6A-18.md) · 28 words
+- [N.J.S.A. 39:6A-19. Rules and regulations](39-6A-19.md) · 32 words
+- [N.J.S.A. 39:6A-20. Powers of commissioner of insurance](39-6A-20.md) · 29 words
+- [N.J.S.A. 39:6A-21. The New Jersey Automobile Insurance Risk Exchange; membership, board of directors](39-6A-21.md) · 459 words
+- [N.J.S.A. 39:6A-22. Powers of exchange](39-6A-22.md) · 320 words
+- [N.J.S.A. 39:6A-22.1. Preference to New Jersey investments](39-6A-22.1.md) · 162 words
+- [N.J.S.A. 39:6A-23. Written notice - buyer's guide and coverage selection form](39-6A-23.md) · 434 words
+- [N.J.S.A. 39:6A-23.1. Comparative premium data](39-6A-23.1.md) · 66 words
+- [N.J.S.A. 39:6A-24. Purpose and intent of act](39-6A-24.md) · 40 words
+- [N.J.S.A. 39:6A-25. Actions to be submitted to arbitration](39-6A-25.md) · 292 words
+- [N.J.S.A. 39:6A-26. Tolling statute of limitations](39-6A-26.md) · 31 words
+- [N.J.S.A. 39:6A-27. Selection of arbitrators](39-6A-27.md) · 166 words
+- [N.J.S.A. 39:6A-28. Compensation and fees; rules governing offers of judgment](39-6A-28.md) · 123 words
+- [N.J.S.A. 39:6A-29. Subpoenas](39-6A-29.md) · 47 words
+- [N.J.S.A. 39:6A-30. Award; decision of arbitrator](39-6A-30.md) · 50 words
+- [N.J.S.A. 39:6A-31. Confirming arbitration decision](39-6A-31.md) · 106 words
+- [N.J.S.A. 39:6A-32. Trial de novo; fee](39-6A-32.md) · 71 words
+- [N.J.S.A. 39:6A-33. Admissibility of evidence at trial de novo](39-6A-33.md) · 64 words
+- [N.J.S.A. 39:6A-34. Assessment of costs for trial de novo](39-6A-34.md) · 169 words
+- [N.J.S.A. 39:6A-35. Rules; report](39-6A-35.md) · 66 words

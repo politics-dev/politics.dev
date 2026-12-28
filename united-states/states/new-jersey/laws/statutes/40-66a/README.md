@@ -1,0 +1,86 @@
+# N.J.S.A. 40:66A
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 66A. Code id: `us-nj/statutes`. 82 sections, 23,537 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:66A-1. Short title](40-66A-1.md) · 18 words
+- [N.J.S.A. 40:66A-2. Public interest and policy declared](40-66A-2.md) · 74 words
+- [N.J.S.A. 40:66A-3. Definitions](40-66A-3.md) · 615 words
+- [N.J.S.A. 40:66A-4. Creation of incinerator or environmental services authority](40-66A-4.md) · 1,438 words
+- [N.J.S.A. 40:66A-5. Incinerator, environmental services authority; powers to be vested in members; membership; reimbursement for expenses; election](40-66A-5.md) · 571 words
+- [N.J.S.A. 40:66A-6. Acquisition of facilities](40-66A-6.md) · 108 words
+- [N.J.S.A. 40:66A-7. Incinerator, environmental services authority as political subdivision; powers](40-66A-7.md) · 460 words
+- [N.J.S.A. 40:66A-7.1. Audit of accounts annually; filing](40-66A-7.1.md) · 127 words
+- [N.J.S.A. 40:66A-7.2. Certified copy of bond resolution proceedings; filing](40-66A-7.2.md) · 52 words
+- [N.J.S.A. 40:66A-8. Incinerator, environmental services authority charges](40-66A-8.md) · 423 words
+- [N.J.S.A. 40:66A-9. Local unit may appropriate moneys](40-66A-9.md) · 64 words
+- [N.J.S.A. 40:66A-10. Revenue bonds authorized, purpose, issuing details](40-66A-10.md) · 388 words
+- [N.J.S.A. 40:66A-11. Rights of holders of temporary bonds](40-66A-11.md) · 89 words
+- [N.J.S.A. 40:66A-12. Publication of bond proceedings](40-66A-12.md) · 243 words
+- [N.J.S.A. 40:66A-13. Negotiability of bonds or obligations](40-66A-13.md) · 99 words
+- [N.J.S.A. 40:66A-14. Provisions of bond resolutions](40-66A-14.md) · 814 words
+- [N.J.S.A. 40:66A-15. Default in payment of bonds; trustee; appointment; powers; receiver](40-66A-15.md) · 756 words
+- [N.J.S.A. 40:66A-16. Personal liability on bonds; not debt or liability of State or local unit](40-66A-16.md) · 87 words
+- [N.J.S.A. 40:66A-17. Real property, acquisition of; condemnation](40-66A-17.md) · 148 words
+- [N.J.S.A. 40:66A-18. Service charge with regard to real property; interest; liens, enforcement of; collection](40-66A-18.md) · 474 words
+- [N.J.S.A. 40:66A-19. Sale, lease, loan, grant or conveyance to incinerator, environmental services authority; permit](40-66A-19.md) · 248 words
+- [N.J.S.A. 40:66A-20. Contracts](40-66A-20.md) · 763 words
+- [N.J.S.A. 40:66A-21. Public bodies to pay service charge](40-66A-21.md) · 61 words
+- [N.J.S.A. 40:66A-22. Mortgage, pledge or disposal of garbage disposal system; exemptions](40-66A-22.md) · 177 words
+- [N.J.S.A. 40:66A-23. Bonds as legal investments](40-66A-23.md) · 111 words
+- [N.J.S.A. 40:66A-24. Property as public property; bonds declared issued by political subdivision; bonds exempt from taxation](40-66A-24.md) · 142 words
+- [N.J.S.A. 40:66A-25. Competitive systems; State's pledge and agreement with bondholders](40-66A-25.md) · 185 words
+- [N.J.S.A. 40:66A-26. Banks authorized to give undertaking; deposits](40-66A-26.md) · 278 words
+- [N.J.S.A. 40:66A-27. Municipalities' powers respecting garbage disposal limited after creation of incinerator, environmental services authority; use of services](40-66A-27.md) · 224 words
+- [N.J.S.A. 40:66A-28. Liberal construction](40-66A-28.md) · 27 words
+- [N.J.S.A. 40:66A-29. Municipalities not prohibited from operating garbage disposal plants](40-66A-29.md) · 53 words
+- [N.J.S.A. 40:66A-30. Partial invalidity](40-66A-30.md) · 114 words
+- [N.J.S.A. 40:66A-31. Disposal of trash and garbage by sanitary landfill or incinerator method in accordance with state sanitary code](40-66A-31.md) · 143 words
+- [N.J.S.A. 40:66A-31.1. Short title](40-66A-31.1.md) · 18 words
+- [N.J.S.A. 40:66A-31.2. Public policy](40-66A-31.2.md) · 54 words
+- [N.J.S.A. 40:66A-31.3. Definitions](40-66A-31.3.md) · 500 words
+- [N.J.S.A. 40:66A-31.4. Powers of county](40-66A-31.4.md) · 716 words
+- [N.J.S.A. 40:66A-31.4a. Condemnation; declaration of taking; deposit in court; vesting title; transfer of possession; service of notice of filing; determination of compensation](40-66A-31.4a.md) · 1,117 words
+- [N.J.S.A. 40:66A-31.5. Resolution to exercise powers by board of chosen freeholders; approval by commissioner; replacement or repair of damaged property](40-66A-31.5.md) · 301 words
+- [N.J.S.A. 40:66A-31.6. Bonds; ordinance; issuance; use of proceeds; pledge of revenue for repayment](40-66A-31.6.md) · 164 words
+- [N.J.S.A. 40:66A-31.7. Contracts](40-66A-31.7.md) · 140 words
+- [N.J.S.A. 40:66A-31.8. Rates or rentals](40-66A-31.8.md) · 102 words
+- [N.J.S.A. 40:66A-31.9. Financing by county pursuant to agreement with municipality, joint meeting or authority](40-66A-31.9.md) · 548 words
+- [N.J.S.A. 40:66A-31.10. Power of municipality, joint meeting or authority or private company to enter contract with county](40-66A-31.10.md) · 227 words
+- [N.J.S.A. 40:66A-31.11. Bonds as legal investment; tax exemption](40-66A-31.11.md) · 126 words
+- [N.J.S.A. 40:66A-31.12. Payments to county and ad valorem tax by municipality, joint meeting or authority](40-66A-31.12.md) · 231 words
+- [N.J.S.A. 40:66A-31.13. Payments to county by private companies; lien of unpaid amount; priority](40-66A-31.13.md) · 187 words
+- [N.J.S.A. 40:66A-31.14. Construction of act; severability](40-66A-31.14.md) · 100 words
+- [N.J.S.A. 40:66A-31.15. Preemption of solid waste disposal system by incinerator authority](40-66A-31.15.md) · 58 words
+- [N.J.S.A. 40:66A-32. Short title](40-66A-32.md) · 16 words
+- [N.J.S.A. 40:66A-33. Public interest and policy declared](40-66A-33.md) · 48 words
+- [N.J.S.A. 40:66A-34. Definitions](40-66A-34.md) · 545 words
+- [N.J.S.A. 40:66A-35. Solid waste management authority may be created by municipalities; filing of ordinance or resolution](40-66A-35.md) · 959 words
+- [N.J.S.A. 40:66A-36. Solid waste management authority; powers to be vested in members; membership; reimbursement for expenses; election](40-66A-36.md) · 620 words
+- [N.J.S.A. 40:66A-37. Acquisition of incinerators; treatment plants or works](40-66A-37.md) · 104 words
+- [N.J.S.A. 40:66A-38. Solid waste management authority as political subdivision; powers](40-66A-38.md) · 454 words
+- [N.J.S.A. 40:66A-39. Audit of accounts of solid waste management authority annually; filing](40-66A-39.md) · 117 words
+- [N.J.S.A. 40:66A-40. Certified copy of bond resolution and bond proceedings; filing](40-66A-40.md) · 49 words
+- [N.J.S.A. 40:66A-41. Rents, rates, fees or other charges](40-66A-41.md) · 508 words
+- [N.J.S.A. 40:66A-42. Appropriation of moneys for purpose of solid waste management authority](40-66A-42.md) · 60 words
+- [N.J.S.A. 40:66A-43. Revenue bonds](40-66A-43.md) · 386 words
+- [N.J.S.A. 40:66A-44. Interim certificates; temporary bonds or other instruments](40-66A-44.md) · 87 words
+- [N.J.S.A. 40:66A-45. Notice of adoption of bond resolution; limitation of actions questioning validity](40-66A-45.md) · 242 words
+- [N.J.S.A. 40:66A-46. Negotiability of bonds or obligations](40-66A-46.md) · 99 words
+- [N.J.S.A. 40:66A-47. Provisions of bond resolutions](40-66A-47.md) · 831 words
+- [N.J.S.A. 40:66A-48. Default in payment of bonds; trustee; appointment; powers; receiver](40-66A-48.md) · 727 words
+- [N.J.S.A. 40:66A-49. Personal liability on bonds; not debt or liability of State or local unit](40-66A-49.md) · 90 words
+- [N.J.S.A. 40:66A-50. Real property, acquisition of; condemnation](40-66A-50.md) · 142 words
+- [N.J.S.A. 40:66A-51. Service charge with regard to real property; interest; liens, enforcement of; collection](40-66A-51.md) · 462 words
+- [N.J.S.A. 40:66A-52. Sale, lease, loan, grant or conveyance to solid waste management authority; permit](40-66A-52.md) · 247 words
+- [N.J.S.A. 40:66A-53. Contracts](40-66A-53.md) · 823 words
+- [N.J.S.A. 40:66A-54. Public bodies to pay service charges](40-66A-54.md) · 58 words
+- [N.J.S.A. 40:66A-55. Mortgage, pledge or disposal of garbage and solid wastes disposal system; exemptions](40-66A-55.md) · 173 words
+- [N.J.S.A. 40:66A-56. Bonds as legal investments](40-66A-56.md) · 111 words
+- [N.J.S.A. 40:66A-57. Property as public property; bonds declared issued by political subdivision; bonds exempt from taxation](40-66A-57.md) · 350 words
+- [N.J.S.A. 40:66A-58. Competitive systems; State's pledge and agreement with bondholders](40-66A-58.md) · 191 words
+- [N.J.S.A. 40:66A-59. Banks authorized to give undertaking; deposits](40-66A-59.md) · 268 words
+- [N.J.S.A. 40:66A-60. Municipalities' powers respecting garbage and solid wastes disposal limited after creation of solid waste management authority; use of services](40-66A-60.md) · 254 words
+- [N.J.S.A. 40:66A-61. Liberal construction; regulation of solid waste management authorities](40-66A-61.md) · 27 words
+- [N.J.S.A. 40:66A-62. Municipalities not prohibited from operating garbage and solid wastes disposal plants](40-66A-62.md) · 59 words
+- [N.J.S.A. 40:66A-63. Partial invalidity](40-66A-63.md) · 114 words
+- [N.J.S.A. 40:66A-64. Dissolution](40-66A-64.md) · 153 words

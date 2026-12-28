@@ -1,0 +1,157 @@
+# N.J.S.A. 43:16A
+
+New Jersey Statutes, Title 43. Pensions And Retirement And Unemployment Compensation, chapter 16A. Code id: `us-nj/statutes`. 153 sections, 45,385 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 43:16A-1. Definitions relative to Police and Firemen's Retirement System](43-16A-1.md) · 1,932 words
+- [N.J.S.A. 43:16A-1.1. Reclassified members](43-16A-1.1.md) · 74 words
+- [N.J.S.A. 43:16A-1.2. Review of positions of all members; eligibility, enrollment](43-16A-1.2.md) · 543 words
+- [N.J.S.A. 43:16A-1.3. Report on titles covered, number of members affected, actuarial status](43-16A-1.3.md) · 153 words
+- [N.J.S.A. 43:16A-1.4. Enrollment of parole officers](43-16A-1.4.md) · 83 words
+- [N.J.S.A. 43:16A-1.5. Membership in PFRS for certain jail wardens](43-16A-1.5.md) · 147 words
+- [N.J.S.A. 43:16A-1.6. Inapplicability of C.43:16A-1](43-16A-1.6.md) · 132 words
+- [N.J.S.A. 43:16A-2. Retirement system established](43-16A-2.md) · 91 words
+- [N.J.S.A. 43:16A-3. Membership; termination; return of contributions; continuance on return](43-16A-3.md) · 506 words
+- [N.J.S.A. 43:16A-3.1. Service defined](43-16A-3.1.md) · 107 words
+- [N.J.S.A. 43:16A-3.2. Purchase of prior service credit](43-16A-3.2.md) · 116 words
+- [N.J.S.A. 43:16A-3.3. Payment by employer](43-16A-3.3.md) · 31 words
+- [N.J.S.A. 43:16A-3.4. Election to public office; contributions](43-16A-3.4.md) · 285 words
+- [N.J.S.A. 43:16A-3.5. Member who becomes sheriff or undersheriff; election to remain member](43-16A-3.5.md) · 134 words
+- [N.J.S.A. 43:16A-3.6. County sheriff; ineligibility for benefits of L.1983, c. 439, if 37 or older](43-16A-3.6.md) · 70 words
+- [N.J.S.A. 43:16A-3.7. Transfer of membership for eligible officers](43-16A-3.7.md) · 266 words
+- [N.J.S.A. 43:16A-3.8. Eligibility for membership in PFRS, transfers from PERS](43-16A-3.8.md) · 879 words
+- [N.J.S.A. 43:16A-3.9. Enrollment required](43-16A-3.9.md) · 91 words
+- [N.J.S.A. 43:16A-3.10. Credit for transferred service](43-16A-3.10.md) · 240 words
+- [N.J.S.A. 43:16A-3.11. Liability of State, municipality for certain employer contributions](43-16A-3.11.md) · 97 words
+- [N.J.S.A. 43:16A-3.12. Noneligibility for additional benefits](43-16A-3.12.md) · 47 words
+- [N.J.S.A. 43:16A-3.13. Liability of State for contributions on members for PFRS adopted after 1991 and before August 9, 1993](43-16A-3.13.md) · 169 words
+- [N.J.S.A. 43:16A-3.14. Full credit toward PFRS benefits for transferred PERS service](43-16A-3.14.md) · 133 words
+- [N.J.S.A. 43:16A-3.15. Certain firemen eligible for enrollment in PFRS; credit for PERS service, certain](43-16A-3.15.md) · 680 words
+- [N.J.S.A. 43:16A-4. Creditable service within act](43-16A-4.md) · 259 words
+- [N.J.S.A. 43:16A-4.1. Borough of Barrington; contributions](43-16A-4.1.md) · 117 words
+- [N.J.S.A. 43:16A-4.2. Policeman member of retirement system; credit for service as chanceman application](43-16A-4.2.md) · 222 words
+- [N.J.S.A. 43:16A-4.3. Disposition of application by board; credit for service; liability of employer](43-16A-4.3.md) · 228 words
+- [N.J.S.A. 43:16A-5. Retirement benefits for members of PFRS](43-16A-5.md) · 466 words
+- [N.J.S.A. 43:16A-5.2. Volunteer services by certain retirees under PFRS permitted](43-16A-5.2.md) · 248 words
+- [N.J.S.A. 43:16A-5.3. Certain PFRS members may remain within system until specified deadline](43-16A-5.3.md) · 303 words
+- [N.J.S.A. 43:16A-6. Members with four years of service, ordinary disability allowance, death benefits](43-16A-6.md) · 406 words
+- [N.J.S.A. 43:16A-6.1. Special disability retirement allowance](43-16A-6.1.md) · 222 words
+- [N.J.S.A. 43:16A-7. Accidental disability retirement allowance; definitions](43-16A-7.md) · 1,387 words
+- [N.J.S.A. 43:16A-7.1. Applicability of increases](43-16A-7.1.md) · 45 words
+- [N.J.S.A. 43:16A-7.2. Benefits provided to police officer who performs duties in another department](43-16A-7.2.md) · 66 words
+- [N.J.S.A. 43:16A-7.3. Applicability of increased accidental disability retirement](43-16A-7.3.md) · 53 words
+- [N.J.S.A. 43:16A-7.4. Permanent and total disability](43-16A-7.4.md) · 373 words
+- [N.J.S.A. 43:16A-8. Medical exam; report of medical board; restoration to active service](43-16A-8.md) · 444 words
+- [N.J.S.A. 43:16A-9. Death of member in active service](43-16A-9.md) · 658 words
+- [N.J.S.A. 43:16A-9.4. Deeming of retirement before death of terminally ill member](43-16A-9.4.md) · 110 words
+- [N.J.S.A. 43:16A-9.5. Certain PFRS members deemed retirees at time of death](43-16A-9.5.md) · 142 words
+- [N.J.S.A. 43:16A-9.6. PFRS members, certain, deemed retired, certain circumstances](43-16A-9.6.md) · 173 words
+- [N.J.S.A. 43:16A-9.7. Applicability of adjustment in benefit](43-16A-9.7.md) · 179 words
+- [N.J.S.A. 43:16A-10. Accidental death benefits](43-16A-10.md) · 588 words
+- [N.J.S.A. 43:16A-10.2. Adjustment to benefit](43-16A-10.2.md) · 178 words
+- [N.J.S.A. 43:16A-10.3. Attribution of death to COVID-19](43-16A-10.3.md) · 388 words
+- [N.J.S.A. 43:16A-11. Members ceasing to be firemen or policemen otherwise than by death or retirement; payment](43-16A-11.md) · 107 words
+- [N.J.S.A. 43:16A-11.1. Special retirement; allowance; death benefits](43-16A-11.1.md) · 474 words
+- [N.J.S.A. 43:16A-11.2. Separation from service before 55 with 10 years of creditable service; election of retirement allowance, restoration to service](43-16A-11.2.md) · 425 words
+- [N.J.S.A. 43:16A-11.3. Members of police and firemen's retirement system; coverage of death benefits; evidence of insurability](43-16A-11.3.md) · 330 words
+- [N.J.S.A. 43:16A-11.4. Reenrollment; purchase of credit for previous membership service](43-16A-11.4.md) · 221 words
+- [N.J.S.A. 43:16A-11.5. Application of act](43-16A-11.5.md) · 19 words
+- [N.J.S.A. 43:16A-11.6. Transfer or purchase of credit for service in other systems](43-16A-11.6.md) · 136 words
+- [N.J.S.A. 43:16A-11.7. Definition of veteran](43-16A-11.7.md) · 2,062 words
+- [N.J.S.A. 43:16A-11.7a. Veteran status determined for military service credit](43-16A-11.7a.md) · 67 words
+- [N.J.S.A. 43:16A-11.9. Purchase of retirement system credit](43-16A-11.9.md) · 419 words
+- [N.J.S.A. 43:16A-11.10. Purchase of credit during official leave without pay](43-16A-11.10.md) · 131 words
+- [N.J.S.A. 43:16A-11.11. Members of Police and Firemen's Retirement System may purchase credit](43-16A-11.11.md) · 633 words
+- [N.J.S.A. 43:16A-11.12. Service credit in PFRS for local service; purchase](43-16A-11.12.md) · 384 words
+- [N.J.S.A. 43:16A-11.13. Purchase of credit in PFRS](43-16A-11.13.md) · 308 words
+- [N.J.S.A. 43:16A-11.14. Purchase of credit in PFRS after member is laid off then rehired](43-16A-11.14.md) · 312 words
+- [N.J.S.A. 43:16A-12.1. Survivors' benefits](43-16A-12.1.md) · 404 words
+- [N.J.S.A. 43:16A-12.2. Pension, annuity or retirement allowance effective date; amount limitations; payment of unpaid benefits upon death of retirant](43-16A-12.2.md) · 173 words
+- [N.J.S.A. 43:16A-12.3. Designation of beneficiary; payment of benefits](43-16A-12.3.md) · 465 words
+- [N.J.S.A. 43:16A-12.4. Requirements for receipt of death benefits; minimum amount of benefit payable](43-16A-12.4.md) · 127 words
+- [N.J.S.A. 43:16A-13. PFRS, trustees, committees](43-16A-13.md) · 5,281 words
+- [N.J.S.A. 43:16A-13a. Transfer of certain powers, functions, duties](43-16A-13a.md) · 186 words
+- [N.J.S.A. 43:16A-13.2. Removal of certain limitation on receipt of retirement, death benefits, PFRS](43-16A-13.2.md) · 171 words
+- [N.J.S.A. 43:16A-14. Management of funds](43-16A-14.md) · 493 words
+- [N.J.S.A. 43:16A-15. Contributions, expenses of administration](43-16A-15.md) · 3,950 words
+- [N.J.S.A. 43:16A-15a. State liable for increased cost to government employers for veterans of operations Restore Hope, Joint Endeavor and Joint Guard](43-16A-15a.md) · 41 words
+- [N.J.S.A. 43:16A-15.1. Compulsory enrollment in retirement system; purchase of membership credit; contributions](43-16A-15.1.md) · 410 words
+- [N.J.S.A. 43:16A-15.2. Periodic benefits payable under Workers' Compensation Law; salary deductions paid by employer; retirement benefits application](43-16A-15.2.md) · 399 words
+- [N.J.S.A. 43:16A-15.3. Reemployment of retiree; cancellation of benefits; reenrollment](43-16A-15.3.md) · 292 words
+- [N.J.S.A. 43:16A-15.4. Accrued liability contribution of employer; payment](43-16A-15.4.md) · 64 words
+- [N.J.S.A. 43:16A-15.6. Pension adjustment benefits; funding](43-16A-15.6.md) · 208 words
+- [N.J.S.A. 43:16A-15.7. Liability for increased pension and adjustments](43-16A-15.7.md) · 169 words
+- [N.J.S.A. 43:16A-16. Funds to be established](43-16A-16.md) · 501 words
+- [N.J.S.A. 43:16A-16.1. Loans to members, interest rates, repayment](43-16A-16.1.md) · 367 words
+- [N.J.S.A. 43:16A-16.2. Repayment of loans after retirement of member of PFRS](43-16A-16.2.md) · 123 words
+- [N.J.S.A. 43:16A-16.9. Definitions](43-16A-16.9.md) · 98 words
+- [N.J.S.A. 43:16A-16.10. Authority of board of trustees](43-16A-16.10.md) · 40 words
+- [N.J.S.A. 43:16A-16.11. Eligibility for mortgage loans, conditions of repayment](43-16A-16.11.md) · 540 words
+- [N.J.S.A. 43:16A-16.12. Administration of mortgage loan program](43-16A-16.12.md) · 123 words
+- [N.J.S.A. 43:16A-16.13. Mortgage loan standards, guidelines](43-16A-16.13.md) · 64 words
+- [N.J.S.A. 43:16A-16.14. Loan recipients to occupy residence](43-16A-16.14.md) · 89 words
+- [N.J.S.A. 43:16A-16.15. Availability of funds for mortgage loans](43-16A-16.15.md) · 401 words
+- [N.J.S.A. 43:16A-16.16. Rules, regulations](43-16A-16.16.md) · 48 words
+- [N.J.S.A. 43:16A-17. Exemption from taxes, garnishment, etc.; assignment of group insurance policy rights and benefits](43-16A-17.md) · 207 words
+- [N.J.S.A. 43:16A-17.1. Deductions for health insurance from SHBP](43-16A-17.1.md) · 79 words
+- [N.J.S.A. 43:16A-18. False statements or records; punishment; correction of errors](43-16A-18.md) · 166 words
+- [N.J.S.A. 43:16A-19. Other laws inapplicable](43-16A-19.md) · 68 words
+- [N.J.S.A. 43:16A-20. Application of act](43-16A-20.md) · 142 words
+- [N.J.S.A. 43:16A-22. Other laws not affected](43-16A-22.md) · 61 words
+- [N.J.S.A. 43:16A-23. Violation of departmental regulations; convictions](43-16A-23.md) · 82 words
+- [N.J.S.A. 43:16A-24. Partial invalidity](43-16A-24.md) · 45 words
+- [N.J.S.A. 43:16A-25. Effective date of act](43-16A-25.md) · 13 words
+- [N.J.S.A. 43:16A-26. Referendum; notice of adoption](43-16A-26.md) · 204 words
+- [N.J.S.A. 43:16A-27. Duties of chief financial officer and of board of trustees as to referendum; fiscal statement](43-16A-27.md) · 298 words
+- [N.J.S.A. 43:16A-28. Publication of fiscal statement; notice; hearing; resolution as to method of payment](43-16A-28.md) · 223 words
+- [N.J.S.A. 43:16A-29. Election to become member; prior service certificate](43-16A-29.md) · 259 words
+- [N.J.S.A. 43:16A-30. Costs for accrued liability on prior service certificates](43-16A-30.md) · 42 words
+- [N.J.S.A. 43:16A-31. Certification of normal contribution and contribution for accrued liability for prior service credits](43-16A-31.md) · 80 words
+- [N.J.S.A. 43:16A-32. Information transmitted to board](43-16A-32.md) · 37 words
+- [N.J.S.A. 43:16A-33. County police departments; application for membership](43-16A-33.md) · 242 words
+- [N.J.S.A. 43:16A-34. Fiscal statement; publication; hearing on application](43-16A-34.md) · 236 words
+- [N.J.S.A. 43:16A-35. Election to become member; statement and certificate of prior service](43-16A-35.md) · 215 words
+- [N.J.S.A. 43:16A-36. Liability of county on prior service certificates](43-16A-36.md) · 40 words
+- [N.J.S.A. 43:16A-37. Contributions certified to county](43-16A-37.md) · 63 words
+- [N.J.S.A. 43:16A-38. Chief financial officer of county; information to board of trustees](43-16A-38.md) · 33 words
+- [N.J.S.A. 43:16A-39. First or second class counties--Police employees of county park commission; admission](43-16A-39.md) · 91 words
+- [N.J.S.A. 43:16A-40. First or second class counties over 300,000; admission of park police as members; fiscal statement](43-16A-40.md) · 271 words
+- [N.J.S.A. 43:16A-41. Publication of fiscal statement; hearing](43-16A-41.md) · 236 words
+- [N.J.S.A. 43:16A-42. Election to become member; statement; prior service certificate](43-16A-42.md) · 170 words
+- [N.J.S.A. 43:16A-43. Accrued liability for service credited on prior service certificates, costs for](43-16A-43.md) · 40 words
+- [N.J.S.A. 43:16A-44. Certification to secretary of park commission of its contributions](43-16A-44.md) · 67 words
+- [N.J.S.A. 43:16A-45. Information, secretary to transmit](43-16A-45.md) · 34 words
+- [N.J.S.A. 43:16A-46. Transfer from State Employees' Retirement System to Police and Firemen's Retirement System in certain counties](43-16A-46.md) · 226 words
+- [N.J.S.A. 43:16A-47. Adoption of act by county or municipality; notice to boards of trustees; certification of names of persons to be transferred](43-16A-47.md) · 123 words
+- [N.J.S.A. 43:16A-47.1. Retirement system for fire fighters](43-16A-47.1.md) · 212 words
+- [N.J.S.A. 43:16A-48. Procedure to effect transfer of membership; accumulated deductions; deductions thereafter](43-16A-48.md) · 202 words
+- [N.J.S.A. 43:16A-48.1. Officers of county police department, county park police department, or county park commission; membership](43-16A-48.1.md) · 49 words
+- [N.J.S.A. 43:16A-48.2. Transfer of membership by eligible officer](43-16A-48.2.md) · 413 words
+- [N.J.S.A. 43:16A-48.3. Remission of prior credits to police and firemen's retirement system by former funds; credits to employee and employer](43-16A-48.3.md) · 162 words
+- [N.J.S.A. 43:16A-48.4. Transferred employees; deduction; contributions; rate; rights and benefits; credits](43-16A-48.4.md) · 179 words
+- [N.J.S.A. 43:16A-48.5. Transferred employees; group life insurance benefits; qualifications](43-16A-48.5.md) · 231 words
+- [N.J.S.A. 43:16A-48.6. Liability of employers; calculation; certification; contributions](43-16A-48.6.md) · 174 words
+- [N.J.S.A. 43:16A-48.7. Transmittal of information by chief fiscal officer](43-16A-48.7.md) · 36 words
+- [N.J.S.A. 43:16A-48.8. Police officers in municipalities establishing police departments; transfer of membership and contributions in retirement systems](43-16A-48.8.md) · 146 words
+- [N.J.S.A. 43:16A-48.9. Police officers in municipalities establishing police departments; contributions, credits, rights and benefits](43-16A-48.9.md) · 135 words
+- [N.J.S.A. 43:16A-50. Waiver of portion of benefits by written request](43-16A-50.md) · 70 words
+- [N.J.S.A. 43:16A-51. Payment of reduced benefits until waiver withdrawn or revoked by subsequent request](43-16A-51.md) · 43 words
+- [N.J.S.A. 43:16A-52. No refund or credit of waived moneys](43-16A-52.md) · 39 words
+- [N.J.S.A. 43:16A-53. Purchase of group life insurance coverage for death benefits](43-16A-53.md) · 195 words
+- [N.J.S.A. 43:16A-54. Qualifications of life insurance companies](43-16A-54.md) · 87 words
+- [N.J.S.A. 43:16A-55. Purchase of group insurance coverage for death benefits](43-16A-55.md) · 77 words
+- [N.J.S.A. 43:16A-56. "Group Insurance Premium Fund."](43-16A-56.md) · 158 words
+- [N.J.S.A. 43:16A-57. Transfer, merger of certain reserves, moneys](43-16A-57.md) · 48 words
+- [N.J.S.A. 43:16A-58. Group policies; conversion privileges](43-16A-58.md) · 341 words
+- [N.J.S.A. 43:16A-59. Payment of benefits under group policies](43-16A-59.md) · 83 words
+- [N.J.S.A. 43:16A-60. Settlement arrangements](43-16A-60.md) · 251 words
+- [N.J.S.A. 43:16A-61. Credits for savings by companies](43-16A-61.md) · 57 words
+- [N.J.S.A. 43:16A-62. State firemen and police; membership](43-16A-62.md) · 61 words
+- [N.J.S.A. 43:16A-62.1. Industrial trade instructors and identification officers; Essex County; transfer of membership; membership as requirement for employment](43-16A-62.1.md) · 224 words
+- [N.J.S.A. 43:16A-62.2. Transfer to police and firemen's retirement system; employment requirement of new officer](43-16A-62.2.md) · 221 words
+- [N.J.S.A. 43:16A-62.3. County approval; transfer procedure](43-16A-62.3.md) · 735 words
+- [N.J.S.A. 43:16A-63. Transfer of membership to PFRS under certain circumstances](43-16A-63.md) · 338 words
+- [N.J.S.A. 43:16A-64. Transfer of funds and credits from public employees' retirement system or county pension fund](43-16A-64.md) · 139 words
+- [N.J.S.A. 43:16A-65. Deductions; contributions; credits](43-16A-65.md) · 215 words
+- [N.J.S.A. 43:16A-66. Group life insurance benefits for employee over 55](43-16A-66.md) · 245 words
+- [N.J.S.A. 43:16A-67. Liability of employer; computation; contributions](43-16A-67.md) · 174 words
+- [N.J.S.A. 43:16A-68. Transmittal of information by chief fiscal officer](43-16A-68.md) · 36 words

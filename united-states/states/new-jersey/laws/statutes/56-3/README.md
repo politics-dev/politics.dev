@@ -1,0 +1,76 @@
+# N.J.S.A. 56:3
+
+New Jersey Statutes, Title 56. Trade Names, Trade-Marks And Unfair Trade Practices, chapter 3. Code id: `us-nj/statutes`. 72 sections, 17,375 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 56:3-13a. Purpose of act, construction](56-3-13a.md) · 71 words
+- [N.J.S.A. 56:3-13.1a. Definitions relative to trademarks](56-3-13.1a.md) · 574 words
+- [N.J.S.A. 56:3-13.2. Registrability](56-3-13.2.md) · 336 words
+- [N.J.S.A. 56:3-13.3. Application for registration](56-3-13.3.md) · 500 words
+- [N.J.S.A. 56:3-13.3a. Examination of applications, procedures](56-3-13.3a.md) · 437 words
+- [N.J.S.A. 56:3-13.3b. Review of registration decisions, procedure](56-3-13.3b.md) · 616 words
+- [N.J.S.A. 56:3-13.4. Certificate of registration](56-3-13.4.md) · 227 words
+- [N.J.S.A. 56:3-13.5. Duration and renewal](56-3-13.5.md) · 220 words
+- [N.J.S.A. 56:3-13.6. Assignment, other instruments](56-3-13.6.md) · 314 words
+- [N.J.S.A. 56:3-13.7. Records](56-3-13.7.md) · 68 words
+- [N.J.S.A. 56:3-13.7a. Certificate of availability](56-3-13.7a.md) · 30 words
+- [N.J.S.A. 56:3-13.8. Cancellation](56-3-13.8.md) · 300 words
+- [N.J.S.A. 56:3-13.9a. Establishment of classification of goods, services](56-3-13.9a.md) · 120 words
+- [N.J.S.A. 56:3-13.10. Fraudulent registration](56-3-13.10.md) · 92 words
+- [N.J.S.A. 56:3-13.13. Common law rights](56-3-13.13.md) · 24 words
+- [N.J.S.A. 56:3-13.14. Severability](56-3-13.14.md) · 28 words
+- [N.J.S.A. 56:3-13.15. Repeal](56-3-13.15.md) · 51 words
+- [N.J.S.A. 56:3-13.16. Action for trafficking in counterfeit marks; remedies](56-3-13.16.md) · 1,659 words
+- [N.J.S.A. 56:3-13.17. Destruction order](56-3-13.17.md) · 100 words
+- [N.J.S.A. 56:3-13.18. Not exclusive remedy](56-3-13.18.md) · 75 words
+- [N.J.S.A. 56:3-13.19. Estoppel](56-3-13.19.md) · 66 words
+- [N.J.S.A. 56:3-13.20. Remedies for dilution of famous marks](56-3-13.20.md) · 269 words
+- [N.J.S.A. 56:3-13.21. Regulations, fees](56-3-13.21.md) · 62 words
+- [N.J.S.A. 56:3-13.22. Additional enforcement action for certain trademark violations](56-3-13.22.md) · 983 words
+- [N.J.S.A. 56:3-14. Citation of article](56-3-14.md) · 36 words
+- [N.J.S.A. 56:3-15. Registration of names, marks or devices authorized](56-3-15.md) · 194 words
+- [N.J.S.A. 56:3-16. Descriptions of names, marks or devices filed with county clerk and secretary of state](56-3-16.md) · 127 words
+- [N.J.S.A. 56:3-17. Descriptions published in newspaper](56-3-17.md) · 60 words
+- [N.J.S.A. 56:3-19. Affidavit of publication as evidence of publication and matters therein stated](56-3-19.md) · 79 words
+- [N.J.S.A. 56:3-20. Unlawful use or disposition of containers marked with registered name, mark or device](56-3-20.md) · 243 words
+- [N.J.S.A. 56:3-21. Violations of article; imprisonment or fine](56-3-21.md) · 154 words
+- [N.J.S.A. 56:3-22. Taking possession of unlawfully used containers marked with registered name, mark or device](56-3-22.md) · 121 words
+- [N.J.S.A. 56:3-23. Collection and enforcement of penalties, jurisdiction](56-3-23.md) · 82 words
+- [N.J.S.A. 56:3-25. Search warrant for unlawfully used containers marked with registered name, mark or device; procedure thereon](56-3-25.md) · 185 words
+- [N.J.S.A. 56:3-26. Presumptive evidence of ownership of containers](56-3-26.md) · 69 words
+- [N.J.S.A. 56:3-27. Disposition of fines and costs imposed and collected](56-3-27.md) · 67 words
+- [N.J.S.A. 56:3-28. Deposit made on delivery of containers not sale thereof](56-3-28.md) · 63 words
+- [N.J.S.A. 56:3-29. Civil penalties for violations of article; action at law](56-3-29.md) · 100 words
+- [N.J.S.A. 56:3-32. Rights of registrants under prior laws](56-3-32.md) · 126 words
+- [N.J.S.A. 56:3-33. Proceedings pending under prior laws](56-3-33.md) · 98 words
+- [N.J.S.A. 56:3-34. Laws concerning shippers of milk and milk cans not affected](56-3-34.md) · 40 words
+- [N.J.S.A. 56:3-35. Filing names, marks or devices; fee](56-3-35.md) · 167 words
+- [N.J.S.A. 56:3-36. Effect of filing](56-3-36.md) · 58 words
+- [N.J.S.A. 56:3-37. Assignment of business; procedure](56-3-37.md) · 139 words
+- [N.J.S.A. 56:3-38. Use or possession of supplies; defacing names, etc.; leases](56-3-38.md) · 276 words
+- [N.J.S.A. 56:3-39. Washing marked articles](56-3-39.md) · 72 words
+- [N.J.S.A. 56:3-40. Deposit for safe-keeping or return of articles not sale thereof](56-3-40.md) · 62 words
+- [N.J.S.A. 56:3-41. Penalty; recovery; jurisdiction; procedure](56-3-41.md) · 138 words
+- [N.J.S.A. 56:3-42. Unlawful use or other disposition of milk or cream cans](56-3-42.md) · 116 words
+- [N.J.S.A. 56:3-43. Agent of railroad for protection of cans](56-3-43.md) · 62 words
+- [N.J.S.A. 56:3-44. Presumptive evidence of unlawful use](56-3-44.md) · 68 words
+- [N.J.S.A. 56:3-45. Emptying and taking possession of cans unlawfully used](56-3-45.md) · 78 words
+- [N.J.S.A. 56:3-46. Penalty for violations of article; amount; recovery; procedure](56-3-46.md) · 193 words
+- [N.J.S.A. 56:3-47. Complaint for unlawful use of cans; jurisdiction; search warrant; procedure](56-3-47.md) · 324 words
+- [N.J.S.A. 56:3-48. Deposit for return of marked baskets or packages](56-3-48.md) · 125 words
+- [N.J.S.A. 56:3-49. Penalty for violation of article](56-3-49.md) · 101 words
+- [N.J.S.A. 56:3-50. Definitions](56-3-50.md) · 810 words
+- [N.J.S.A. 56:3-51. Non-flushable disposable wipe product, packaging display, Do Not Flush symbol](56-3-51.md) · 1,043 words
+- [N.J.S.A. 56:3-52. Violations, penalties](56-3-52.md) · 105 words
+- [N.J.S.A. 56:3-52.1. Definitions, label information requirements](56-3-52.1.md) · 663 words
+- [N.J.S.A. 56:3-53. Short title](56-3-53.md) · 17 words
+- [N.J.S.A. 56:3-54. Findings, declarations](56-3-54.md) · 392 words
+- [N.J.S.A. 56:3-55. Definitions](56-3-55.md) · 798 words
+- [N.J.S.A. 56:3-56. Cosmetic products containing intentionally added PFAS](56-3-56.md) · 111 words
+- [N.J.S.A. 56:3-57. Carpet or fabric treatment containing intentionally added PFAS](56-3-57.md) · 104 words
+- [N.J.S.A. 56:3-58. Food packaging containing intentionally added PFAS](56-3-58.md) · 84 words
+- [N.J.S.A. 56:3-59. Manufacturers of cookware containing intentionally added PFAS](56-3-59.md) · 321 words
+- [N.J.S.A. 56:3-60. Cookware containing intentionally added PFAS](56-3-60.md) · 102 words
+- [N.J.S.A. 56:3-60.1. Prohibition on sale, manufacture, distribution of apparel or diaper product containing intentionally added PFAS](56-3-60.1.md) · 265 words
+- [N.J.S.A. 56:3-61. Audits and investigations to assess manufacturer compliance](56-3-61.md) · 97 words
+- [N.J.S.A. 56:3-62. Violations](56-3-62.md) · 941 words
+- [N.J.S.A. 56:3-63. Confidentiality of proprietary information or trade secrets](56-3-63.md) · 477 words

@@ -1,0 +1,781 @@
+---
+code: us-mn/statutes/256R
+place: us-mn
+title: "Chapter 256R"
+chapter: "Chapter 256R (part 1 of 2)"
+sections: 35
+words: 20383
+as_of: "From the September 2026 release of Open US Law"
+source: "https://www.revisor.mn.gov/statutes/"
+---
+
+# Chapter 256R (part 1 of 2)
+
+[United States](../../../../../README.md) › [Minnesota](../../../README.md) › [Minnesota Statutes](../README.md) › [Chapter 256R](README.md) › **Chapter 256R (part 1 of 2)**
+
+35 sections, word for word from the Minnesota Revisor of Statutes, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Minn. Stat. § 256R.01. GENERAL.](#256R.01)
+- [Minn. Stat. § 256R.02. DEFINITIONS.](#256R.02)
+- [Minn. Stat. § 256R.03. CONDITIONS FOR FUNDING.](#256R.03)
+- [Minn. Stat. § 256R.04. PROHIBITED PRACTICES.](#256R.04)
+- [Minn. Stat. § 256R.05. REQUIRED PRACTICES.](#256R.05)
+- [Minn. Stat. § 256R.06. PRIVATE PAY RESIDENTS; REQUIRED PRACTICES.](#256R.06)
+- [Minn. Stat. § 256R.07. ADEQUATE DOCUMENTATION.](#256R.07)
+- [Minn. Stat. § 256R.08. REPORTING OF FINANCIAL STATEMENTS.](#256R.08)
+- [Minn. Stat. § 256R.09. REPORTING OF STATISTICAL AND COST REPORTS.](#256R.09)
+- [Minn. Stat. § 256R.10. ALLOWED COSTS.](#256R.10)
+- [Minn. Stat. § 256R.11. NONALLOWED COSTS.](#256R.11)
+- [Minn. Stat. § 256R.12. COST ALLOCATION.](#256R.12)
+- [Minn. Stat. § 256R.13. AUDITING REQUIREMENTS.](#256R.13)
+- [Minn. Stat. § 256R.16. QUALITY OF CARE.](#256R.16)
+- [Minn. Stat. § 256R.17. CASE MIX.](#256R.17)
+- [Minn. Stat. § 256R.21. TOTAL PAYMENT RATE.](#256R.21)
+- [Minn. Stat. § 256R.22. CASE MIX ADJUSTED TOTAL PAYMENT RATE.](#256R.22)
+- [Minn. Stat. § 256R.23. TOTAL CARE-RELATED PAYMENT RATES.](#256R.23)
+- [Minn. Stat. § 256R.24. OTHER OPERATING PAYMENT RATE.](#256R.24)
+- [Minn. Stat. § 256R.25. EXTERNAL FIXED COSTS PAYMENT RATE.](#256R.25)
+- [Minn. Stat. § 256R.26. PROPERTY PAYMENT RATE.](#256R.26)
+- [Minn. Stat. § 256R.27. INTERIM AND SETTLE-UP PAYMENT RATES.](#256R.27)
+- [Minn. Stat. § 256R.32. APPEALS.](#256R.32)
+- [Minn. Stat. § 256R.37. SCHOLARSHIPS.](#256R.37)
+- [Minn. Stat. § 256R.38. PERFORMANCE-BASED INCENTIVE PAYMENTS.](#256R.38)
+- [Minn. Stat. § 256R.39. QUALITY IMPROVEMENT INCENTIVE PROGRAM.](#256R.39)
+- [Minn. Stat. § 256R.40. NURSING FACILITY VOLUNTARY CLOSURE; ALTERNATIVES.](#256R.40)
+- [Minn. Stat. § 256R.41. SINGLE-BED ROOM INCENTIVE.](#256R.41)
+- [Minn. Stat. § 256R.42. RATE ADJUSTMENT FOR THE FIRST 30 DAYS.](#256R.42)
+- [Minn. Stat. § 256R.43. BED HOLDS.](#256R.43)
+- [Minn. Stat. § 256R.44. RATE ADJUSTMENT FOR PRIVATE ROOMS FOR MEDICAL NECESSITY.](#256R.44)
+- [Minn. Stat. § 256R.45. RATE ADJUSTMENT FOR VENTILATOR-DEPENDENT PERSONS.](#256R.45)
+- [Minn. Stat. § 256R.46. SPECIALIZED CARE FACILITIES.](#256R.46)
+- [Minn. Stat. § 256R.47. RATE ADJUSTMENT FOR CRITICAL ACCESS NURSING FACILITIES.](#256R.47)
+- [Minn. Stat. § 256R.48. PUBLICLY OWNED FACILITIES.](#256R.48)
+
+<!-- section us-mn/statutes/256R/256R.01 -->
+<a name="256R.01"></a>
+
+## Minn. Stat. § 256R.01. GENERAL.
+
+<sub>[us-mn/statutes/256R/256R.01](#256R.01) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.01)</sub>
+
+Subdivision 1. Payment rates. Payment rates paid to any nursing facility receiving medical assistance payments must be those rates established pursuant to this chapter and rules adopted under it.
+
+Subd. 1a. Payment rates for nursing care provided to a patient in a swing bed. Payment rates paid to any hospital for nursing care provided to a patient in a swing bed must be those rates established pursuant section 256B.0625, subdivision 2b . [See Note.]
+
+Subd. 2. Authority of commissioner. The commissioner shall establish, by rule, procedures for determining rates for care of residents of nursing facilities which qualify as vendors of medical assistance, and for implementing the provisions of this chapter and section 256B.50 . The procedures shall specify the costs that are allowable for establishing payment rates through medical assistance.
+
+Subd. 3. Compliance with federal requirements. If any provision of this chapter and section 256B.50 is determined by the United States government to be in conflict with existing or future requirements of the United States government with respect to federal participation in medical assistance, the federal requirements shall prevail.
+
+<!-- section us-mn/statutes/256R/256R.02 -->
+<a name="256R.02"></a>
+
+## Minn. Stat. § 256R.02. DEFINITIONS.
+
+<sub>[us-mn/statutes/256R/256R.02](#256R.02) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.02)</sub>
+
+Subdivision 1. Application. For purposes of this chapter, the terms in this section have the meanings given unless otherwise provided for in this chapter.
+
+Subd. 2. Active beds. "Active beds" means licensed beds that are not currently in layaway status.
+
+Subd. 3. Activities costs. "Activities costs" means the costs for the salaries and wages of the supervisor and other activities workers, associated fringe benefits and payroll taxes, supplies, services, and consultants.
+
+Subd. 4. Administrative costs. "Administrative costs" means the identifiable costs for administering the overall activities of the nursing home. These costs include salaries and wages of the administrator, assistant administrator, business office employees, security guards, purchasing and inventory employees, and associated fringe benefits and payroll taxes, fees, contracts, or purchases related to business office functions, licenses, permits except as provided in the external fixed costs category, employee recognition, travel including meals and lodging, all training except as specified in subdivision 17, voice and data communication or transmission, office supplies, property and liability insurance and other forms of insurance except insurance that is a fringe benefit under subdivision 22, personnel recruitment, legal services, accounting services, management or business consultants, data processing, information technology, website, central or home office costs, business meetings and seminars, postage, fees for professional organizations, subscriptions, security services, nonpromotional advertising, board of directors fees, working capital interest expense, bad debts, bad debt collection fees, and costs incurred for travel and lodging for persons employed by a Minnesota-registered supplemental nursing services agency as defined in section 144A.70, subdivision 6 .
+
+Subd. 5. Allowed costs. "Allowed costs" means the amounts reported by the facility which are necessary for the operation of the facility and the care of residents and which are reviewed by the Department of Human Services for accuracy; reasonableness, in accordance with the requirements set forth in title XVIII of the federal Social Security Act and the interpretations in the provider reimbursement manual; and compliance with this chapter and generally accepted accounting principles. All references to costs in this chapter shall be assumed to refer to allowed costs, unless otherwise specified.
+
+Subd. 6. Applicable credit. "Applicable credit" means a receipt or expense reduction as a result of a purchase discount, rebate, refund, allowance, public grant, beauty shop income, guest meals income, adjustment for overcharges, insurance claims settlement, recovered bad debts, or any other adjustment or income reducing the costs claimed by a nursing facility.
+
+Subd. 7. Assessment reference date. "Assessment reference date" has the meaning given in section 144.0724, subdivision 2 , paragraph (a).
+
+Subd. 8. Capital assets. "Capital assets" means a nursing facility's buildings, fixed equipment, land improvements, leasehold improvements, and all additions to or replacements of those assets used directly for resident care.
+
+Subd. 9. Case mix classification. "Case mix classification" refers to resident reimbursement case mix classifications described in section 144.0724 .
+
+Subd. 10. Case mix index. "Case mix index" has the meaning given in section 144.0724, subdivision 2 , paragraph (b).
+
+Subd. 11. Centers for Medicare and Medicaid Services. "Centers for Medicare and Medicaid Services" means the federal agency, in the United States Department of Health and Human Services that administers Medicaid, also referred to as "CMS."
+
+Subd. 12. Commissioner. "Commissioner" means the commissioner of human services unless specified otherwise.
+
+Subd. 13. Consulting agreement. "Consulting agreement" means any agreement the purpose of which is for a central, affiliated, or corporate office to advise, counsel, recommend, or suggest to the owner or operator of the nonrelated nursing facility measures and methods for improving the operations of the nursing facility.
+
+Subd. 14. Cost to limit ratio. "Cost to limit ratio" means a facility's total care-related cost per day divided by its total care-related payment rate limit.
+
+Subd. 14a. CPI-U inflation. "CPI-U inflation" means the percentage change in the Consumer Price Index-All Items (United States City average) (CPI-U) provided by the Reports and Forecasts Division of the Department of Human Services in the fourth quarter of the calendar year preceding the rate year based on the 12-month period ending with the midpoint of the reporting period for which CPI-U inflation is being applied to determine the rates and beginning with the midpoint of the previous reporting period.
+
+Subd. 15. Desk audit. "Desk audit" means the establishment of the payment rate based on the commissioner's review and analysis of required reports, supporting documentation, and work sheets submitted by the nursing facility.
+
+Subd. 16. Dietary costs. "Dietary costs" means the costs for the salaries and wages of the dietary supervisor, dietitians, chefs, cooks, dishwashers, and other employees assigned to the kitchen and dining room, and associated fringe benefits and payroll taxes. Dietary costs also includes the salaries or fees of dietary consultants, dietary supplies, and food preparation and serving.
+
+Subd. 17. Direct care costs. "Direct care costs" means costs for the wages of nursing administration, direct care registered nurses, licensed practical nurses, certified nursing assistants, trained medication aides, employees conducting training in resident care topics and associated fringe benefits and payroll taxes; services from a Minnesota-registered supplemental nursing services agency up to the maximum allowable charges under section 144A.74 , excluding associated lodging and travel costs; supplies that are stocked at nursing stations or on the floor and distributed or used individually, including, but not limited to: rubbing alcohol or alcohol swabs, applicators, cotton balls, incontinence pads, disposable ice bags, dressings, bandages, water pitchers, tongue depressors, disposable gloves, enemas, enema equipment, personal hygiene soap, medication cups, diapers, sanitary products, disposable thermometers, hypodermic needles and syringes, drugs not payable on a separate fee schedule by the medical assistance program or any other payer, and clinical software costs specific to the provision of nursing care to residents, such as electronic charting systems; costs of materials used for resident care training, and training courses outside of the facility attended by direct care staff on resident care topics; and costs for nurse consultants, pharmacy consultants, and medical directors. Salaries and payroll taxes for nurse consultants who work out of a central office must be allocated proportionately by total resident days or by direct identification to the nursing facilities served by those consultants.
+
+Subd. 18. Employer health insurance costs. "Employer health insurance costs" means: (1) premium expenses for group coverage; (2) actual expenses incurred for self-insured plans, including actual claims paid, stop-loss premiums, and plan fees. Actual expenses incurred for self-insured plans does not include allowances for future funding unless the plan meets the provider reimbursement manual requirements for reporting on a premium basis when the provider reimbursement manual regulations define the actual costs; and (3) employer contributions to employer-sponsored individual coverage health reimbursement arrangements as provided by Code of Federal Regulations, title 45, section 146.123, employee health reimbursement accounts, and health savings accounts.
+
+Subd. 19. External fixed costs. "External fixed costs" means the items described in section 256R.25 . [See Note.]
+
+Subd. 20. Facility average case mix index. "Facility average case mix index" or "CMI" means a numerical score that describes the relative resource use for all residents within the case mix classification system prescribed by the commissioner based on an assessment of each resident. The facility average CMI shall be computed as the standardized days divided by the sum of the facility's resident days. The case mix indices used shall be based on the system prescribed in section 256R.17 .
+
+Subd. 21. Field audit. "Field audit" means the examination, verification, and review of the financial records, statistical records, and related supporting documentation on the nursing home and any related organization.
+
+Subd. 22. Fringe benefit costs. "Fringe benefit costs" means the costs for group life; dental; workers' compensation; short- and long-term disability; long-term care insurance; accident insurance; supplemental insurance; legal assistance insurance; profit sharing; child care costs; health insurance costs not covered under subdivision 18, including costs associated with eligible part-time employee family members or retirees; and pension and retirement plan contributions, except for the Public Employees Retirement Association costs.
+
+Subd. 23. Generally accepted accounting principles. "Generally accepted accounting principles" means the body of pronouncements adopted by the American Institute of Certified Public Accountants regarding proper accounting procedures, guidelines, and rules.
+
+Subd. 24. Housekeeping costs. "Housekeeping costs" means the costs for the salaries and wages of the housekeeping supervisor, housekeepers, and other cleaning employees and associated fringe benefits and payroll taxes. It also includes the cost of housekeeping supplies, including, but not limited to, cleaning and lavatory supplies and contract services.
+
+Subd. 25. Identifiable cost. "Identifiable cost" means a cost that can be directly identified with a specific nursing facility or can be directly identified with an activity or function.
+
+Subd. 25a. Interim payment rates. "Interim payment rates" means the total operating and external fixed costs payment rates determined by anticipated costs and resident days reported on an interim cost report as described in section 256R.27 .
+
+Subd. 26. Laundry costs. "Laundry costs" means the costs for the salaries and wages of the laundry supervisor and other laundry employees, associated fringe benefits, and payroll taxes. It also includes the costs of linen and bedding, the laundering of resident clothing, laundry supplies, and contract services.
+
+Subd. 27. Leave day. "Leave day" means any calendar day during which the recipient leaves the facility and is absent overnight, and all subsequent, consecutive calendar days. An overnight absence from the facility of less than 23 hours does not constitute a leave day. Nevertheless, if the recipient is absent from the facility to participate in active programming of the facility under the personal direction and observation of facility staff, the day shall not be considered a leave day regardless of the number of hours of the recipient's absence. For purposes of this subdivision, "calendar day" means the 24-hour period ending at midnight.
+
+Subd. 28. Licensee. "Licensee" means the individual or organization listed on the form issued by the Minnesota Department of Health under chapter 144A or sections 144.50 to 144.56 .
+
+Subd. 29. Maintenance and plant operations costs. "Maintenance and plant operations costs" means the costs for the salaries and wages of the maintenance supervisor, engineers, heating-plant employees, and other maintenance employees and associated fringe benefits and payroll taxes. It also includes identifiable costs for maintenance and operation of the building and grounds, including, but not limited to, fuel, electricity, plastic waste bags, medical waste and garbage removal, water, sewer, supplies, tools, repairs, and minor equipment not requiring capitalization under Medicare guidelines.
+
+Subd. 30. Management agreement. "Management agreement" means an agreement in which one or more of the following criteria exist: (1) the central, affiliated, or corporate office has or is authorized to assume day-to-day operational control of the nursing facility for any six-month period within a 24-month period. "Day-to-day operational control" means that the central, affiliated, or corporate office has the authority to require, mandate, direct, or compel the employees of the nursing facility to perform or refrain from performing certain acts, or to supplant or take the place of the top management of the nursing facility. "Day-to-day operational control" includes the authority to hire or terminate employees or to provide an employee of the central, affiliated, or corporate office to serve as administrator of the nursing facility; (2) the central, affiliated, or corporate office performs or is authorized to perform two or more of the following: the execution of contracts; authorization of purchase orders; signature authority for checks, notes, or other financial instruments; requiring the nursing facility to use the group or volume purchasing services of the central, affiliated, or corporate office; or the authority to make annual capital expenditures for the nursing facility exceeding $50,000, or $500 per licensed bed, whichever is less, without first securing the approval of the nursing facility board of directors; (3) the central, affiliated, or corporate office becomes or is required to become the licensee under applicable state law; (4) the agreement provides that the compensation for services provided under the agreement is directly related to any profits made by the nursing facility; or (5) the nursing facility entering into the agreement is governed by a governing body that meets fewer than four times per year, that does not publish notice of its meetings, or that does not keep formal records of its proceedings.
+
+Subd. 31. Medical assistance program. "Medical assistance program" means the program which reimburses the cost of health care provided to eligible recipients pursuant to chapters 256B and 256R, and United States Code, title 42, section 1396, et seq.
+
+Subd. 32. Minimum data set. "Minimum data set" has the meaning given in section 144.0724, subdivision 2 , paragraph (d).
+
+Subd. 32a. Minor equipment. "Minor equipment" means equipment that does not qualify as either fixed equipment or depreciable movable equipment as defined in section 256R.261 .
+
+Subd. 33. Nursing facility. "Nursing facility" or "facility" means a facility with a medical assistance provider agreement that is licensed as a nursing home under chapter 144A or as a boarding care home under sections 144.50 to 144.56 .
+
+Subd. 34. Other care-related costs. "Other care-related costs" means the sum of activities costs, other direct care costs, raw food costs, therapy costs, and social services costs.
+
+Subd. 35. Other direct care costs. "Other direct care costs" means the costs for the salaries and wages and associated fringe benefits and payroll taxes of mental health workers, religious personnel, and other direct care employees not specified in the definition of direct care costs.
+
+Subd. 36. Other operating costs. "Other operating costs" means the sum of administrative costs, dietary costs, housekeeping costs, laundry costs, and maintenance and plant operation costs.
+
+Subd. 36a. Patient driven payment model or PDPM. "Patient driven payment model" or "PDPM" has the meaning given in section 144.0724, subdivision 2 .
+
+Subd. 37. Payroll taxes. "Payroll taxes" means the costs for the employer's share of the FICA and Medicare withholding tax, and state and federal unemployment compensation taxes.
+
+Subd. 38. MS 2024 [Repealed, 1Sp2025 c 9 art 1 s 32 ] [See Note.]
+
+Subd. 39. Private paying resident. "Private paying resident" means a nursing facility resident who is not a medical assistance recipient and whose payment rate is not established by another third party, including the veterans administration or Medicare.
+
+Subd. 40. Public accountant. "Public accountant" means a certified public accountant or certified public accounting firm licensed in accordance with chapter 326A.
+
+Subd. 41. Rate year. "Rate year" means the 12-month period beginning on January 1.
+
+Subd. 42. Raw food costs. "Raw food costs" means the cost of food provided to nursing facility residents and the allocation of dietary credits. Also included are special dietary supplements used for tube feeding or oral feeding, such as elemental high nitrogen diet.
+
+Subd. 42a. Real estate taxes. "Real estate taxes" means the real estate tax liability shown on the annual property tax statements of the nursing facility for the reporting period. The term does not include personnel costs or fees for late payment.
+
+Subd. 43. Related organization. (a) "Related organization" means a person that furnishes goods or services to a nursing facility and that is a close relative of a nursing facility, an affiliate of a nursing facility, a close relative of an affiliate of a nursing facility, or an affiliate of a close relative of an affiliate of a nursing facility. As used in this subdivision, paragraphs (b) to (e) apply. (b) "Affiliate" means a person that directly, or indirectly through one or more intermediaries, controls or is controlled by, or is under common control with another person. (c) "Person" means an individual, a corporation, a partnership, an association, a trust, an unincorporated organization, or a government or political subdivision. (d) "Close relative of an affiliate of a nursing facility" means an individual whose relationship by blood, marriage, or adoption to an individual who is an affiliate of a nursing facility is no more remote than first cousin. (e) "Control" including the terms "controlling," "controlled by," and "under common control with" means the possession, direct or indirect, of the power to direct or cause the direction of the management, operations, or policies of a person, whether through the ownership of voting securities, by contract, or otherwise.
+
+Subd. 44. Reporting period. "Reporting period" means the one-year period beginning on October 1 and ending on the following September 30 during which incurred costs are accumulated and then reported on the statistical and cost report. If a facility is reporting for an interim or settle-up period, the reporting period beginning date may be a date other than October 1. An interim or settle-up report must cover at least five months, but no more than 17 months, and must always end on September 30.
+
+Subd. 45. Resident day. "Resident day" means a day for which nursing services are rendered and billable, or a day for which a bed is held and billed. The day of admission is considered a resident day, regardless of the time of admission. The day of discharge is not considered a resident day, regardless of the time of discharge.
+
+Subd. 45a. Resource utilization group or RUG. "Resource utilization group" or "RUG" has the meaning given in section 144.0724, subdivision 2 .
+
+Subd. 46. MS 2022 [Repealed, 2024 c 127 art 59 s 57 ]
+
+Subd. 47. Salaries and wages. "Salaries and wages" means amounts earned by and paid to employees or on behalf of employees to compensate for necessary services provided. Salaries and wages include accrued vested vacation and accrued vested sick leave pay.
+
+Subd. 47a. Settle-up payment rates. "Settle-up payment rates" means the total operating and external fixed costs payment rates determined by actual allowable costs and resident days reported on a settle-up cost report as described under section 256R.27 .
+
+Subd. 48. Social services costs. "Social services costs" means the costs for the salaries and wages of the supervisor and other social work employees, associated fringe benefits and payroll taxes, supplies, services, and consultants. This category includes the cost of those employees who manage and process admission to the nursing facility.
+
+Subd. 48a. Special assessments. "Special assessments" means the actual special assessments and related interest paid during the reporting period that are not voluntary costs. The term does not include personnel costs, fees for late payment, or special assessments for projects that are reimbursed in the property rate.
+
+Subd. 49. Stakeholders. "Stakeholders" means individuals and representatives of organizations interested in long-term care, including nursing homes, consumers, and labor unions.
+
+Subd. 50. Standardized days. "Standardized days" means the sum of resident days by case mix classification multiplied by the case mix index for each classification. When a facility has resident days at a penalty classification, these days shall be reported as resident days at the case mix classification established immediately after the penalty period, if available, and otherwise, at the case mix classification in effect before the penalty began.
+
+Subd. 51. Statistical and cost report. "Statistical and cost report" means the forms supplied by the commissioner for annual reporting of nursing facility expenses and statistics, including instructions and definitions of items in the report.
+
+Subd. 52. Therapy costs. "Therapy costs" means any costs related to therapy services provided to residents that are not separately billable from the daily operating rate.
+
+Subd. 52a. Vested. "Vested" means the existence of a legally fixed unconditional right to a present or future benefit.
+
+Subd. 53. Working capital debt. "Working capital debt" means debt incurred to finance nursing facility operating costs. Working capital debt does not include debt incurred to acquire or refinance a capital asset.
+
+Subd. 54. Working capital interest expense. "Working capital interest expense" means the interest expense incurred on working capital debt during the reporting period.
+
+<!-- section us-mn/statutes/256R/256R.03 -->
+<a name="256R.03"></a>
+
+## Minn. Stat. § 256R.03. CONDITIONS FOR FUNDING.
+
+<sub>[us-mn/statutes/256R/256R.03](#256R.03) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.03)</sub>
+
+Subdivision 1. Requirements for funding. (a) No medical assistance payments shall be made to any nursing facility unless the nursing facility is certified to participate in the medical assistance program under title XIX of the federal Social Security Act and has in effect a provider agreement with the commissioner meeting the requirements of state and federal statutes and rules. (b) No medical assistance payments shall be made to any nursing facility unless the nursing facility complies with all requirements of Minnesota Statutes including, but not limited to, this chapter and chapter 256B and rules adopted under them that govern participation in the program. (c) Subject to exceptions in section 256B.25, subdivision 3 , no nursing facility may receive any state or local payment for providing care to a person eligible for medical assistance, except under the medical assistance program.
+
+Subd. 2. Payment during suspended admissions. A nursing home or boarding care home that has received a notice to suspend admissions under section 144A.105 shall be ineligible to receive payment for admissions that occur during the effective dates of the suspension. Upon termination of the suspension by the commissioner of health, payments may be made for eligible persons, beginning with the day after the suspension ends.
+
+Subd. 3. Payments to facilities withdrawing from medical assistance. This section applies whether the nursing facility participates fully in the medical assistance program or is withdrawing from the medical assistance program. No medical assistance payments may be made to any nursing facility which has withdrawn or is withdrawing from the medical assistance program except as provided in subdivision 4, or federal law.
+
+Subd. 4. Termination. If a nursing facility terminates its participation in the medical assistance program, whether voluntarily or involuntarily, the commissioner may authorize the nursing facility to receive continued medical assistance reimbursement until medical assistance residents can be relocated to nursing facilities participating in the medical assistance program.
+
+Subd. 5. Contractual agreements. A nursing facility located in Minnesota electing to enroll as a medical assistance provider must enter into a contract with the commissioner. Payment rates and procedures are determined and governed by this section and by the terms of the contract. The commissioner may negotiate different contract terms for different nursing facilities.
+
+Subd. 6. Duration and termination of contracts. (a) All contracts entered into under this section are for a term not to exceed four years. Either party may terminate a contract at any time without cause by providing 90 calendar days advance written notice to the other party. The decision to terminate a contract is not appealable. The provisions of the contract shall be renegotiated at a minimum of every four years by the parties prior to the expiration date of the contract. The parties may voluntarily amend the terms of the contract at any time by mutual agreement. (b) If a nursing facility fails to comply with the terms of a contract, the commissioner shall provide reasonable notice regarding the breach of contract and a reasonable opportunity for the facility to come into compliance. If the facility fails to come into compliance or to remain in compliance, the commissioner may terminate the contract.
+
+<!-- section us-mn/statutes/256R/256R.04 -->
+<a name="256R.04"></a>
+
+## Minn. Stat. § 256R.04. PROHIBITED PRACTICES.
+
+<sub>[us-mn/statutes/256R/256R.04](#256R.04) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.04)</sub>
+
+Subdivision 1. Financial exploitation. A nursing facility is not eligible to receive medical assistance payments unless it refrains from all of the following: (1) charging, soliciting, accepting, or receiving from an applicant for admission to the facility, or from anyone acting on behalf of the applicant, as a condition of admission, expediting the admission, or as a requirement for the individual's continued stay, any fee, deposit, gift, money, donation, or other consideration not otherwise required as payment under the Medicaid state plan; (2) requiring an individual, or anyone acting on behalf of the individual, to loan any money to the nursing facility; (3) requiring an individual, or anyone acting on behalf of the individual, to promise to leave all or part of the individual's estate to the facility; or (4) requiring a third-party guarantee of payment to the facility as a condition of admission, expedited admission, or continued stay in the facility. Nothing in this subdivision prohibits discharge for nonpayment of services in accordance with state and federal regulations.
+
+Subd. 2. Restricting resident choice of vendors of medical services. (a) A nursing facility is not eligible to receive medical assistance payments unless it refrains from requiring any resident of the nursing facility to utilize a vendor of health care services chosen by the nursing facility. (b) A nursing facility may require a resident to use pharmacies that utilize unit dose packing systems approved by the Minnesota Board of Pharmacy, and may require a resident to use pharmacies that are able to meet the federal regulations for safe and timely administration of medications such as systems with specific number of doses, prompt delivery of medications, or access to medications on a 24-hour basis. Notwithstanding the provisions of this subdivision, nursing facilities shall not restrict a resident's choice of pharmacy because the pharmacy utilizes a specific system of unit dose drug packing.
+
+Subd. 3. Differential treatment. A nursing facility is not eligible to receive medical assistance payments unless it refrains from providing differential treatment on the basis of status with regard to public assistance.
+
+Subd. 4. Discrimination. A nursing facility is not eligible to receive medical assistance payments unless it refrains from discriminating in admissions, services offered, or room assignment on the basis of status with regard to public assistance or refusal to purchase special services. Admissions discrimination shall include, but is not limited to: (1) basing admissions decisions upon assurance by the applicant to the nursing facility, or the applicant's guardian or conservator, that the applicant is neither eligible for nor will seek public assistance for payment of nursing facility care costs; and (2) engaging in preferential selection from waiting lists based on an applicant's ability to pay privately or an applicant's refusal to pay for a special service. The collection and use by a nursing facility of financial information of any applicant pursuant to a preadmission screening program established by law shall not raise an inference that the nursing facility is utilizing that information for any purpose prohibited by this subdivision.
+
+Subd. 5. Kickbacks. A nursing facility is not eligible to receive medical assistance payments unless it refrains from requiring any vendor of medical care as defined by section 256B.02, subdivision 7 , who is reimbursed by medical assistance under a separate fee schedule, to pay any amount based on utilization or service levels or any portion of the vendor's fee to the nursing facility except as payment for renting or leasing space or equipment or purchasing support services from the nursing facility as limited by section 256R.54 . All agreements must be disclosed to the commissioner upon request of the commissioner. Nursing facilities and vendors of ancillary services that are found to be in violation of this subdivision shall each be subject to an action by the state of Minnesota or any of its subdivisions or agencies for treble civil damages on the portion of the fee in excess of that allowed by this subdivision and section 256R.54 . Damages awarded must include three times the excess payments together with costs and disbursements including reasonable attorney fees or their equivalent.
+
+Subd. 6. Refusing readmissions. A nursing facility is not eligible to receive medical assistance payments unless it refrains from refusing, for more than 24 hours, to accept a resident returning to the same bed or a bed certified for the same level of care, in accordance with a physician's order authorizing transfer, after receiving inpatient hospital services.
+
+Subd. 7. Violations and penalties. For a period not to exceed 180 days, the commissioner may continue to make medical assistance payments to a nursing facility which is in violation of this section if extreme hardship to the residents would result. In these cases the commissioner shall issue an order requiring the nursing facility to correct the violation. The nursing facility shall have 20 days from its receipt of the order to correct the violation. If the violation is not corrected within the 20-day period the commissioner may reduce the payment rate to the nursing facility by up to 20 percent. The amount of the payment rate reduction shall be related to the severity of the violation and shall remain in effect until the violation is corrected. The nursing facility may appeal the commissioner's action pursuant to the provisions of chapter 14 pertaining to contested cases. An appeal shall be considered timely if written notice of appeal is received by the commissioner within 20 days of notice of the commissioner's proposed action.
+
+Subd. 8. Temporary reimbursement to facilities in violation of this section. In the event that the commissioner determines that, due to a violation of this section, a nursing facility is not eligible for reimbursement for a resident who is eligible for medical assistance, the commissioner may authorize the nursing facility to receive reimbursement on a temporary basis until the resident can be relocated to a participating nursing facility.
+
+<!-- section us-mn/statutes/256R/256R.05 -->
+<a name="256R.05"></a>
+
+## Minn. Stat. § 256R.05. REQUIRED PRACTICES.
+
+<sub>[us-mn/statutes/256R/256R.05](#256R.05) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.05)</sub>
+
+Subdivision 1. Preadmission screening. (a) Medical assistance reimbursement for nursing facilities shall be authorized for a medical assistance recipient only if a preadmission screening has been conducted prior to admission or the county has authorized an exemption. Medical assistance reimbursement for nursing facilities shall not be provided for any recipient who the local screener has determined does not meet the level of care criteria for nursing facility placement in section 144.0724, subdivision 11 , or, if indicated, has not had a level II OBRA evaluation as required under the federal Omnibus Budget Reconciliation Act of 1987, unless an admission for a recipient with mental illness is approved by the local mental health authority or an admission for a recipient with developmental disability is approved by the state developmental disability authority. (b) The nursing facility must not bill a person who is not a medical assistance recipient for resident days that preceded the date of completion of screening activities as required under section 256.975, subdivisions 7a to 7c. The nursing facility must include unreimbursed resident days in the nursing facility resident day totals reported to the commissioner.
+
+Subd. 2. Referrals to Medicare providers. (a) Notwithstanding sections 256R.04 and 256R.06, subdivisions 2 and 4, nursing facility providers that do not participate in or accept Medicare assignment must refer and document the referral of dual eligible recipients for whom placement is requested and for whom the resident would be qualified for a Medicare-covered stay to Medicare providers. The commissioner shall audit nursing facilities that do not accept Medicare and determine if dual eligible individuals with Medicare qualifying stays have been admitted. If such a determination is made, the commissioner shall deny Medicaid payment for the first 20 days of that resident's stay. (b) A nursing facility that violates this subdivision is subject to section 256R.04 , subdivisions 7 and 8.
+
+<!-- section us-mn/statutes/256R/256R.06 -->
+<a name="256R.06"></a>
+
+## Minn. Stat. § 256R.06. PRIVATE PAY RESIDENTS; REQUIRED PRACTICES.
+
+<sub>[us-mn/statutes/256R/256R.06](#256R.06) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.06)</sub>
+
+Subdivision 1. Medical assistance rates not to exceed private pay residents' rates. (a) The total payment rate must not exceed the rate paid by private paying residents for similar services for the same period. (b) The medical assistance rate limitation in paragraph (a) shall not apply to retroactive adjustments to the total payment rate established under this chapter unless the facility was in violation of paragraph (a) prior to the retroactive rate adjustment.
+
+Subd. 2. Private pay rates not to exceed medical assistance residents' rates. (a) A nursing facility is not eligible to receive medical assistance payments unless it refrains from charging private paying residents rates for similar services which exceed those which are approved by the state agency for medical assistance recipients as determined by the prospective desk audit rate. The nursing facility may (1) charge private paying residents a higher rate for a private room, and (2) charge for special services which are not included in the daily rate if medical assistance residents are charged separately at the same rate for the same services in addition to the daily rate paid by the commissioner. (b) Services covered by the payment rate must be the same regardless of payment source. (c) Special services, if offered, must: (1) be available to all residents in all areas of the nursing facility; (2) be charged separately at the same rate; and (3) not include services which must be provided by the nursing facility in order to comply with licensure or certification standards and that if not provided would result in a deficiency or violation by the nursing facility. Services beyond those required to comply with licensure or certification standards must not be charged separately as a special service if they were included in the payment rate for the previous reporting period. (d) Residents must be free to select or decline special services.
+
+Subd. 3. Violations and penalties. A nursing facility that violates subdivision 2, 6, or 7 is subject to section 256R.04, subdivisions 7 and 8.
+
+Subd. 4. Civil penalties and procedures. A nursing facility that charges a private paying resident a rate in violation of subdivision 2 is subject to an action by the state of Minnesota or any of its subdivisions or agencies for civil damages. A private paying resident or the resident's legal representative has a cause of action for civil damages against a nursing facility that charges the resident rates in violation of subdivision 2. The damages awarded shall include three times the payments that result from the violation, together with costs and disbursements, including reasonable attorney fees or their equivalent. A private paying resident or the resident's legal representative, the state, subdivision or agency, or a nursing facility may request a hearing to determine the allowed rate or rates at issue in the cause of action. Within 15 calendar days after receiving a request for such a hearing, the commissioner shall request assignment of an administrative law judge under sections 14.48 to 14.56 to conduct the hearing as soon as possible or according to agreement by the parties. The administrative law judge shall issue a report within 15 calendar days following the close of the hearing. The prohibition set forth in subdivision 2 shall not apply to facilities licensed as boarding care facilities which are not certified as skilled or intermediate care facilities level I or II for reimbursement through medical assistance.
+
+Subd. 5. Notice to residents. (a) No increase in nursing facility rates for private paying residents shall be effective unless the nursing facility notifies the resident or person responsible for payment of the increase in writing 30 days before the increase takes effect. The notice must include the amount of the rate increase, the new payment rate, and the date the rate increase takes effect. A nursing facility may adjust its rates without giving the notice required by this subdivision when the purpose of the rate adjustment is to reflect a change in the case mix classification of the resident. The nursing facility shall notify private pay residents of any rate increase related to a change in case mix classifications in a timely manner after confirmation of the case mix classification change is received from the Department of Health. If the state fails to set rates as required by section 256R.09, subdivision 1 , the time required for giving notice is decreased by the number of days by which the state was late in setting the rates. (b) If the state does not set rates by the date required in section 256R.09, subdivision 1, or otherwise provides nursing facilities with retroactive notification of the amount of a rate increase, nursing facilities shall meet the requirement for advance notice by informing the resident or person responsible for payments, on or before the effective date of the increase, that a rate increase will be effective on that date. The requirements of paragraph (a) do not apply to situations described in this paragraph. If the exact amount has not yet been determined, the nursing facility may raise the rates by the amount anticipated to be allowed. Any amounts collected from private pay residents in excess of the allowable rate must be repaid to private pay residents with interest at the rate used by the commissioner of revenue for the late payment of taxes and in effect on the date the rate increase is effective.
+
+Subd. 6. Refund of excess charges. Any nursing facility which has charged a resident a rate for a case mix classification upon admission which is in excess of the rate for the case mix classification established by the commissioner of health and effective on the date of admission, must refund the amount charged in excess of that rate. Refunds must be credited to the next monthly billing or refunded within 15 days of receipt of the case mix classification notice from the Department of Health. Failure to refund the excess charge is a violation of this section.
+
+Subd. 7. Notification to a spouse or health care agent. (a) When a private pay resident who has not yet been screened by the preadmission screening team is admitted to a nursing facility or boarding care facility, the nursing facility or boarding care facility must notify the resident and the resident's spouse or health care agent of the following: (1) their right to retain certain resources under sections 256B.0575 , 256B.058 , 256B.059 , 256B.0595 , and 256B.14, subdivision 2 ; and (2) that the federal Medicare hospital insurance benefits program covers posthospital extended care services in a qualified skilled nursing facility for up to 100 days and that there are several limitations on this benefit. The resident and the resident's family or health care agent must be informed about all mechanisms to appeal limitations imposed under this federal benefit program. (b) This notice may be included in the nursing facility's or boarding care facility's admission agreement and must clearly explain what resources the resident and spouse may retain if the resident applies for medical assistance. The Department of Human Services must notify nursing facilities and boarding care facilities of changes in the determination of medical assistance eligibility that relate to resources retained by a resident and the resident's spouse. (c) The preadmission screening team has primary responsibility for informing all private pay applicants to a nursing facility or boarding care facility of the resources the resident and spouse may retain.
+
+<!-- section us-mn/statutes/256R/256R.07 -->
+<a name="256R.07"></a>
+
+## Minn. Stat. § 256R.07. ADEQUATE DOCUMENTATION.
+
+<sub>[us-mn/statutes/256R/256R.07](#256R.07) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.07)</sub>
+
+Subdivision 1. Criteria. A nursing facility must keep adequate documentation. In order to be adequate, documentation must: (1) be maintained in orderly, well-organized files; (2) not include documentation of more than one nursing facility in one set of files unless transactions may be traced by the commissioner to the nursing facility's annual cost report; (3) include a paid invoice or copy of a paid invoice with date of purchase, vendor name and address, purchaser name and delivery destination address, listing of items or services purchased, cost of items purchased, account number to which the cost is posted, and a breakdown of any allocation of costs between accounts or nursing facilities. If any of the information is not available, the nursing facility must document its good faith attempt to obtain the information; (4) include contracts, agreements, amortization schedules, mortgages, other debt instruments, and all other documents necessary to explain the nursing facility's costs or revenues; (5) include signed and dated position descriptions; and (6) be retained by the nursing facility to support the five most recent annual cost reports. The commissioner may extend the period of retention if the field audit was postponed because of inadequate record keeping or accounting practices as in section 256R.13, subdivisions 2 and 4, the records are necessary to resolve a pending appeal, or the records are required for the enforcement of sections 256R.04 ; 256R.05, subdivision 2; 256R.06, subdivisions 2 , 6, and 7; 256R.08, subdivisions 1 and 3; and 256R.09 , subdivisions 3 and 4.
+
+Subd. 2. Documentation of compensation. Compensation for personal services, regardless of whether treated as identifiable costs or costs that are not identifiable, must be documented on payroll records. Payrolls must be supported by time and attendance or equivalent records for individual employees. Salaries and wages of employees which are allocated to more than one cost category must be supported by time distribution records. Salary allocations are allowable using the Medicare-approved allocation basis and methodology only if the salary costs cannot be directly determined, including when employees provide shared services to noncovered operations.
+
+Subd. 3. Adequate documentation supporting nursing facility payrolls. Payroll records supporting compensation costs claimed by nursing facilities must be supported by affirmative time and attendance records prepared by each individual at intervals of not more than one month. The requirements of this subdivision are met when documentation is provided under either clause (1) or (2): (1) the affirmative time and attendance record must identify the individual's name; the days worked during each pay period; the number of hours worked each day; and the number of hours taken each day by the individual for vacation, sick, and other leave. The affirmative time and attendance record must include a signed verification by the individual and the individual's supervisor, if any, that the entries reported on the record are correct; or (2) if the affirmative time and attendance records identifying the individual's name, the days worked each pay period, the number of hours worked each day, and the number of hours taken each day by the individual for vacation, sick, and other leave are stored electronically, equipment must be made available for viewing and printing the records.
+
+Subd. 4. Documentation of mileage. Except for vehicles used exclusively for nursing facility business, the nursing facility or related organization must maintain a motor vehicle log that shows nursing facility mileage for the reporting period. Mileage paid for the use of a personal vehicle must be documented.
+
+Subd. 5. Records for cost allocations. Complete and orderly records must be maintained for cost allocations made to cost categories.
+
+Subd. 6. Electronic signature. For documentation requiring a signature under this chapter or section 256B.431 or 256B.434 , use of an electronic signature as defined under section 325L.02 , paragraph (h), is allowed.
+
+<!-- section us-mn/statutes/256R/256R.08 -->
+<a name="256R.08"></a>
+
+## Minn. Stat. § 256R.08. REPORTING OF FINANCIAL STATEMENTS.
+
+<sub>[us-mn/statutes/256R/256R.08](#256R.08) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.08)</sub>
+
+Subdivision 1. Reporting of financial statements. (a) No later than February 1 of each year, a nursing facility must: (1) provide the state agency with a copy of its working trial balance; (2) provide the state agency with a copy of its audited financial statements for each year an audit is conducted; (3) provide the state agency with a statement of ownership for the facility; (4) provide the state agency with separate, audited financial statements and working trial balances for every other facility owned in whole or in part by an individual or entity that has an ownership interest in the facility; (5) provide the state agency with information regarding whether the licensee or a general partner, director, or officer of the licensee controls or has an ownership interest of five percent or more in a related organization that provides any services, facilities, or supplies to the nursing facility; (6) upon request, provide the state agency with separate, audited financial statements and working trial balances for every organization with which the facility conducts business and which is owned in whole or in part by an individual or entity which has an ownership interest in the facility; (7) provide the state agency with copies of leases, purchase agreements, and other documents related to the lease or purchase of the nursing facility; and (8) upon request, provide the state agency with copies of leases, purchase agreements, and other documents related to the acquisition of equipment, goods, and services which are claimed as allowable costs. (b) If the licensee or the general partner, director, or officer of the licensee controls or has an interest as described in paragraph (a), clause (5), the licensee must disclose all services, facilities, or supplies provided to the nursing facility; the number of individuals who provide services, facilities, or supplies at the nursing facility; and any other information requested by the state agency. (c) Audited financial statements submitted under paragraphs (a) and (b) must include a balance sheet, income statement, statement of the rate or rates charged to private paying residents, statement of retained earnings, statement of cash flows, notes to the financial statements, audited applicable supplemental information, and the public accountant's report. Public accountants must conduct audits in accordance with chapter 326A. The cost of an audit must not be an allowable cost unless the nursing facility submits its audited financial statements in the manner otherwise specified in this subdivision. A nursing facility must permit access by the state agency to the public accountant's audit work papers that support the audited financial statements submitted under paragraphs (a) and (b). (d) Documents or information provided to the state agency pursuant to this subdivision must be public unless prohibited by the Health Insurance Portability and Accountability Act or any other federal or state regulation. Data, notes, and preliminary drafts of reports created, collected, and maintained by the audit offices of government entities, or persons performing audits for government entities, and relating to an audit or investigation are confidential data on individuals or protected nonpublic data until the final report has been published or the audit or investigation is no longer being pursued actively, except that the data must be disclosed as required to comply with section 6.67 or 609.456 . (e) If the requirements of paragraphs (a), (b), and (c) are not met, the reimbursement rate may be reduced to 80 percent of the rate in effect on the first day of the fourth calendar month after the close of the reporting period and the reduction must continue until the requirements are met. (f) Licensees must provide the information required in this section to the commissioner in a manner prescribed by the commissioner. (g) For purposes of this section, "related organization" and "control" have the meanings given in section 256R.02, subdivision 43 .
+
+Subd. 2. MS 2020 [Repealed, 2022 c 98 art 7 s 32 ]
+
+Subd. 3. False reports. If a nursing facility knowingly supplies inaccurate or false information in a required report that results in an overpayment, the commissioner shall: (1) immediately adjust the nursing facility's payment rate to recover the entire overpayment within the rate year; (2) terminate the commissioner's agreement with the nursing facility; (3) prosecute under applicable state or federal law; or (4) use any combination of the foregoing actions.
+
+Subd. 4. Violations and penalties. A nursing facility that violates this section is subject to section 256R.04, subdivisions 7 and 8.
+
+Subd. 5. Notice of costs associated with leases, rent, and use of land or other real property by nursing homes. (a) Nursing homes must annually report to the commissioner, in a manner determined by the commissioner, their cost associated with leases, rent, and use of land or other real property and any other related information requested by the state agency. (b) A nursing facility that violates this subdivision is subject to the penalties and procedures under section 256R.04, subdivision 7 .
+
+<!-- section us-mn/statutes/256R/256R.09 -->
+<a name="256R.09"></a>
+
+## Minn. Stat. § 256R.09. REPORTING OF STATISTICAL AND COST REPORTS.
+
+<sub>[us-mn/statutes/256R/256R.09](#256R.09) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.09)</sub>
+
+Subdivision 1. Reporting timeline. Each nursing facility shall file a statistical and cost report for the prior reporting period by February 1 in a form and manner specified by the commissioner. Notice of rates shall be distributed by November 15.
+
+Subd. 2. Reporting of statistical and cost information. All nursing facilities must provide information annually to the commissioner on a form and in a manner determined by the commissioner. The commissioner may separately require facilities to submit in a manner specified by the commissioner documentation of statistical and cost information included in the report to ensure accuracy in establishing payment rates and to perform audit and appeal review functions under this chapter. The commissioner may also require nursing facilities to provide statistical and cost information for a subset of the items in the annual report on a semiannual basis. Nursing facilities must report only costs directly related to the operation of the nursing facility. The facility must not include costs which are separately reimbursed or reimbursable by residents, medical assistance, or other payors. Allocations of costs from central, affiliated, or corporate office and related organization transactions shall be reported according to sections 256R.07, subdivision 3 , and 256R.12, subdivisions 1 to 7. The commissioner shall not grant facilities extensions to the filing deadline.
+
+Subd. 3. Record retention. Facilities shall retain all records necessary to document statistical and cost information on the report for a period of no less than seven years. The commissioner may amend information in the report according to section 256R.13 , subdivision 2. For computerized accounting systems, the records must include copies of electronically generated media and technology to enable access to the records.
+
+Subd. 4. Incomplete or inaccurate reports; reports not submitted in a timely manner. The commissioner may reject a report filed by a nursing facility under this section if the commissioner determines that the report has been filed in a form that is incomplete or inaccurate and the information is insufficient to establish accurate payment rates. In the event that a complete report is not submitted in a timely manner, the commissioner shall reduce the reimbursement payments to a nursing facility to 85 percent of amounts due until the information is filed. The release of withheld payments shall be retroactive for no more than 90 days. A nursing facility that does not submit a report or whose report is filed in a timely manner but determined to be incomplete shall be given written notice that a payment reduction is to be implemented and allowed ten days to complete the report prior to any payment reduction. The commissioner may delay the payment withhold under exceptional circumstances to be determined at the sole discretion of the commissioner.
+
+Subd. 5. Method of accounting. (a) The accrual method of accounting in accordance with generally accepted accounting principles is the only method acceptable for purposes of satisfying the reporting requirements of this chapter. If a governmentally owned nursing facility demonstrates that the accrual method of accounting is not applicable to its accounts and that a cash or modified accrual method of accounting more accurately reports the nursing facility's financial operations, the commissioner shall permit the governmentally owned nursing facility to use a cash or modified accrual method of accounting. (b) For reimbursement purposes, a provider must pay an accrued nonpayroll expense within 180 days following the end of the reporting period. A provider must not report on a subsequent cost report an expense disallowed by the commissioner under this paragraph for nonpayment unless the commissioner grants a specific exception to the 180-day rule for a documented contractual arrangement such as receivership, property tax installment payments, or pension contributions.
+
+Subd. 6. Amending statistical and cost information. (a) Nursing facilities may, within 12 months of the due date of a statistical and cost report, file an amendment when errors or omissions in the annual statistical and cost report are discovered and an amendment would result in a rate increase of at least 0.15 percent of the statewide weighted average operating payment rate and shall, at any time, file an amendment which would result in a rate reduction of at least 0.15 percent of the statewide weighted average operating payment rate. (b) The commissioner must calculate the statewide average operating payment rate as follows: (1) for each nursing facility reimbursed under this chapter, multiply the number of resident days in each case mix classification the facility has billed to the commissioner under this chapter during the previous reporting year by the facility's corresponding case mix adjusted total payment rates; (2) sum the results of clause (1) for all facilities reimbursed under this chapter; (3) calculate the total number of resident days billed by all nursing facilities reimbursed under this chapter during the previous reporting year; and (4) divide the result of clause (2) by the result of clause (3). (c) The commissioner shall make retroactive adjustments to the total payment rate of a nursing facility if an amendment is accepted. When a retroactive adjustment is made as a result of an amended report, audit findings, or other determination of an incorrect payment rate, the commissioner may settle the payment error through a negotiated agreement with the facility and a gross adjustment of the payments to the facility. Retroactive adjustments shall not be applied to private pay residents. An error or omission for purposes of this subdivision does not include a nursing facility's determination that an election between permissible alternatives was not advantageous and should be changed.
+
+Subd. 7. Reporting of false statistical and cost information. If the commissioner determines that a nursing facility knowingly supplied inaccurate or false information or failed to file an amendment to a statistical and cost report that resulted in or would result in an overpayment, the commissioner shall immediately adjust the nursing facility's payment rate and recover the entire overpayment. The commissioner may also terminate the commissioner's agreement with the nursing facility and prosecute under applicable state or federal law.
+
+<!-- section us-mn/statutes/256R/256R.10 -->
+<a name="256R.10"></a>
+
+## Minn. Stat. § 256R.10. ALLOWED COSTS.
+
+<sub>[us-mn/statutes/256R/256R.10](#256R.10) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.10)</sub>
+
+Subdivision 1. General cost principles. Only costs determined to be allowable shall be used to compute the total payment rate for nursing facilities participating in the medical assistance program. To be considered an allowable cost for rate-setting purposes, a cost must satisfy the following criteria: (1) the cost is ordinary, necessary, and related to resident care; (2) the cost is what a prudent and cost-conscious business person would pay for the specific good or service in the open market in an arm's-length transaction; (3) the cost is for goods or services actually provided in the nursing facility; (4) the cost effects of transactions that have the effect of circumventing this chapter are not allowable under the principle that the substance of the transaction shall prevail over form; and (5) costs that are incurred due to management inefficiency, unnecessary care or facilities, agreements not to compete, or activities not commonly accepted in the nursing facility care field are not allowable.
+
+Subd. 2. Employees represented by a collective bargaining agent. (a) For facilities where employees are represented by collective bargaining agents, costs related to the salaries and wages, payroll taxes, and employer's share of fringe benefit costs, except employer health insurance costs, for facility employees who are members of the bargaining unit are allowed costs only if: (1) these costs are incurred pursuant to a collective bargaining agreement. The commissioner shall allow a collective bargaining agent until March 1 following the date on which the cost report was required to be submitted to notify the commissioner if a collective bargaining agreement, effective on the last day of the reporting period, was not in effect; or (2) the collective bargaining agent notifies the commissioner by October 1 following the date on which the cost report was required to be submitted that these costs are incurred pursuant to an agreement or understanding between the facility and the collective bargaining agent. (b) In any year when a portion of a facility's reported costs are not allowed costs under paragraph (a), when calculating the operating payment rate for the facility, the commissioner shall use the facility's allowed costs from the facility's second most recent cost report in place of the nonallowed costs. For the purpose of setting the other operating payment rate under section 256R.24, subdivision 3 , the commissioner shall reduce the other operating payment rate by the difference between the nonallowed costs and the allowed costs from the facility's second most recent cost report.
+
+Subd. 3. Employer sponsored retirement plans. In addition to the approved pension or profit-sharing plans allowed by Minnesota Rules, parts 9549.0010 to 9549.0080 , the commissioner shall allow those plans specified in Internal Revenue Code, sections 403(b) and 408(k).
+
+Subd. 4. Workers' compensation insurance costs. The commissioner shall allow as workers' compensation insurance costs under section 256R.02, subdivision 22 , the costs of workers' compensation coverage obtained under the following conditions: (1) a plan approved by the commissioner of commerce as a Minnesota group or individual self-insurance plan as provided in section 79A.03 ; (2) a plan in which: (i) the nursing facility, directly or indirectly, purchases workers' compensation coverage in compliance with section 176.181, subdivision 2 , from an authorized insurance carrier; (ii) a related organization to the nursing facility reinsures the workers' compensation coverage purchased, directly or indirectly, by the nursing facility; and (iii) all of the conditions in clause (4) are met; (3) a plan in which: (i) the nursing facility, directly or indirectly, purchases workers' compensation coverage in compliance with section 176.181, subdivision 2 , from an authorized insurance carrier; (ii) the insurance premium is calculated retrospectively, including a maximum premium limit, and paid using the paid loss retro method; and (iii) all of the conditions in clause (4) are met; (4) additional conditions are: (i) the costs of the plan are allowable under the federal Medicare program; (ii) the reserves for the plan are maintained in an account controlled and administered by a person which is not a related organization to the nursing facility; (iii) the reserves for the plan cannot be used, directly or indirectly, as collateral for debts incurred or other obligations of the nursing facility or related organizations to the nursing facility; (iv) if the plan provides workers' compensation coverage for non-Minnesota nursing facilities, the plan's cost methodology must be consistent among all nursing facilities covered by the plan, and if reasonable, is allowed notwithstanding any reimbursement laws regarding cost allocation to the contrary; (v) central, affiliated, corporate, or nursing facility costs related to their administration of the plan are costs which must remain in the nursing facility's administrative cost category and must not be allocated to other cost categories; (vi) required security deposits, whether in the form of cash, investments, securities, assets, letters of credit, or in any other form are not allowable costs for purposes of establishing the facility's payment rate; and (vii) a group of nursing facilities related by common ownership that self-insures workers' compensation may allocate its directly identified costs of self-insuring its Minnesota nursing facility workers among those nursing facilities in the group that are reimbursed under this chapter. The method of cost allocation shall be based on the ratio of each nursing facility's total allowable salaries and wages to that of the nursing facility group's total allowable salaries and wages, then similarly allocated within each nursing facility's operating cost categories. The costs associated with the administration of the group's self-insurance plan must remain classified in the nursing facility's administrative cost category. A written request of the nursing facility group's election to use this alternate method of allocation of self-insurance costs must be received by the commissioner no later than May 1, 1998, to take effect July 1, 1998, or such costs shall continue to be allocated under the existing cost allocation methods. Once a nursing facility group elects this method of cost allocation for its workers' compensation self-insurance costs, it shall remain in effect until such time as the group no longer self-insures these costs; (5) any costs allowed pursuant to clauses (1) to (3) are subject to the following requirements: (i) if the nursing facility is sold or otherwise ceases operations, the plan's reserves must be subject to an actuarially based settle up after 36 months from the date of sale or the date on which operations ceased. The facility's medical assistance portion of the total excess plan reserves must be paid to the state within 30 days following the date on which excess plan reserves are determined; (ii) any distribution of excess plan reserves made to or withdrawals made by the nursing facility or a related organization are applicable credits and must be used to reduce the nursing facility's workers' compensation insurance costs in the reporting period in which a distribution or withdrawal is received; (iii) if reimbursement for the plan is sought under the federal Medicare program, and is audited pursuant to the Medicare program, the nursing facility must provide a copy of Medicare's final audit report, including attachments and exhibits, to the commissioner within 30 days of receipt by the nursing facility or any related organization. The commissioner shall implement the audit findings associated with the plan upon receipt of Medicare's final audit report. The department's authority to implement the audit findings is independent of its authority to conduct a field audit.
+
+Subd. 5. Salaries and wages. Salaries and wages must be paid within 30 days of the end of the reporting period in order to be allowable costs of the reporting period.
+
+Subd. 6. Applicable credits. Applicable credits must be used to offset or reduce the expenses of the nursing facility to the extent that the cost to which the credits apply was claimed as a nursing facility cost. Interest income, dividend income, and other investment income of the nursing facility or related organization are not applicable credits except to the extent that the interest expense on working capital debt is incurred and claimed as a reimbursable expense by the nursing facility or related organization.
+
+Subd. 7. Not specified allowed costs. When the cost category for allowed cost items or services is not specified in this chapter or the provider reimbursement manual, the commissioner, in consultation with stakeholders, shall determine the cost category for the allowed cost item or service.
+
+Subd. 8. Employer health insurance costs. (a) Employer health insurance costs are allowable for (1) all employees and (2) the spouse and dependents of those employees who are employed on average at least 30 hours per week. (b) The commissioner must not treat employer contributions to employer-sponsored individual coverage health reimbursement arrangements as allowable costs if the facility does not provide the commissioner copies of the employer-sponsored individual coverage health reimbursement arrangement plan documents and documentation of any health insurance premiums and associated co-payments reimbursed under the arrangement. Documentation of reimbursements must denote any reimbursements for health insurance premiums or associated co-payments incurred by the spouses or dependents of employees who work on average less than 30 hours per week.
+
+<!-- section us-mn/statutes/256R/256R.11 -->
+<a name="256R.11"></a>
+
+## Minn. Stat. § 256R.11. NONALLOWED COSTS.
+
+<sub>[us-mn/statutes/256R/256R.11](#256R.11) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.11)</sub>
+
+Subdivision 1. Generally. (a) The following costs shall not be recognized as allowable: (1) political contributions; (2) salaries or expenses of a lobbyist, as defined in section 10A.01, subdivision 21, for lobbying activities; (3) advertising designed to encourage potential residents to select a particular nursing facility; (4) assessments levied by the commissioner of health for uncorrected violations; (5) legal and related expenses for unsuccessful challenges to decisions by governmental agencies; (6) memberships in sports, health or similar social clubs or organizations; (7) costs incurred for activities directly related to influencing employees with respect to unionization; and (8) costs of providing services which are billed separately from the nursing facility's payment rate or pursuant to Minnesota Rules, parts 9505.0170 to 9505.0475 . (b) The commissioner shall by rule exclude the costs of any other items not directly related to the provision of resident care.
+
+Subd. 2. Collective bargaining. Costs incurred for any activities which are directed at or are intended to influence or dissuade employees in the exercise of their legal rights to freely engage in the process of selecting an exclusive representative for the purpose of collective bargaining with their employer shall not be allowable for purposes of setting payment rates.
+
+<!-- section us-mn/statutes/256R/256R.12 -->
+<a name="256R.12"></a>
+
+## Minn. Stat. § 256R.12. COST ALLOCATION.
+
+<sub>[us-mn/statutes/256R/256R.12](#256R.12) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.12)</sub>
+
+Subdivision 1. Allocation; direct identification of costs; management agreement. All costs that can be directly identified with a specific nursing facility that is a related organization to the central, affiliated, or corporate office, or that is controlled by the central, affiliated, or corporate office under a management agreement, must be allocated to that nursing facility.
+
+Subd. 2. Allocation; direct identification of costs to other activities. All costs that can be directly identified with any other activity or function not described in subdivision 1 must be allocated to that activity or function.
+
+Subd. 3. Cost allocation on a functional basis. (a) Costs that have not been directly identified must be allocated to nursing facilities on a basis designed to equitably allocate the costs to the nursing facilities or activities receiving the benefits of the costs. This allocation must be made in a manner reasonably related to the services received by the nursing facilities. Where practical and the amounts are material, these costs must be allocated on a functional basis. The functions, or cost centers used to allocate central office costs, and the unit bases used to allocate the costs, including those central office costs allocated according to subdivision 4, must be used consistently from one central office accounting period to another. (b) If the central office wishes to change its allocation bases and believes the change will result in more appropriate and more accurate allocations, the central office must make a written request, with its justification, to the commissioner for approval of the change no later than 120 days after the beginning of the central office accounting period to which the change is to apply. The commissioner's approval of a central office request must be furnished to the central office in writing. Where the commissioner approves the central office request, the change must be applied to the accounting period for which the request was made, and to all subsequent central office accounting periods unless the commissioner approves a subsequent request for change by the central office. The effective date of the change will be the beginning of the accounting period for which the request was made.
+
+Subd. 4. Allocation of remaining costs; allocation ratio. (a) After the costs that can be directly identified according to subdivisions 1 and 2 have been allocated, the remaining central, affiliated, or corporate office costs must be allocated between the nursing facility operations and the other activities or facilities unrelated to the nursing facility operations based on the ratio of total operating costs. However, in the event that these remaining costs are partially attributable to the start-up of home and community-based services intended to fill a gap identified by the local agency, the facility may assign these remaining costs to the appropriate cost category of the facility for a period not to exceed two years. (b) For purposes of allocating these remaining central, affiliated, or corporate office costs, the numerator for the allocation ratio is determined as follows: (1) for nursing facilities that are related organizations or are controlled by a central, affiliated, or corporate office under a management agreement, the numerator of the allocation ratio is equal to the sum of the total operating costs incurred by each related organization or controlled nursing facility; (2) for a central, affiliated, or corporate office providing goods or services to related organizations that are not nursing facilities, the numerator of the allocation ratio is equal to the sum of the total operating costs incurred by the nonnursing facility related organizations; (3) for a central, affiliated, or corporate office providing goods or services to unrelated nursing facilities under a consulting agreement, the numerator of the allocation ratio is equal to the greater of directly identified central, affiliated, or corporate costs or the contracted amount; or (4) for business activities that involve the providing of goods or services to unrelated parties which are not nursing facilities, the numerator of the allocation ratio is equal to the greater of directly identified costs or revenues generated by the activity or function. (c) The denominator for the allocation ratio is the sum of the numerators in paragraph (b), clauses (1) to (4).
+
+Subd. 5. Cost allocation between nursing facilities. (a) Nursing operations that have nursing facilities in Minnesota and comparable facilities outside of Minnesota must allocate the nursing operation's central, affiliated, or corporate office costs identified in subdivision 4 to Minnesota, based on the ratio of the sum of the nursing operation's resident days in Minnesota nursing facilities to the sum of the nursing operation's resident days in all its facilities. (b) The Minnesota nursing operation's central, affiliated, or corporate office costs identified in paragraph (a) must be allocated to each Minnesota nursing facility on the basis of resident days.
+
+Subd. 6. Related organization costs. (a) Costs applicable to services, capital assets, and supplies directly or indirectly furnished to the nursing facility by any related organization are includable in the allowable cost of the nursing facility at the purchase price paid by the related organization for capital assets or supplies and at the cost incurred by the related organization for the provision of services to the nursing facility if these prices or costs do not exceed the price of comparable services, capital assets, or supplies that could be purchased elsewhere. For this purpose, the related organization's costs must not include an amount for markup or profit. (b) If the related organization in the normal course of business sells services, capital assets, or supplies to nonrelated organizations, the cost to the nursing facility is the nonrelated organization's price provided that sales to nonrelated organizations constitute at least 50 percent of total annual sales of similar services, capital assets, or supplies. (c) The cost of ownership of a capital asset used by the nursing facility must be included in the allowable cost of the nursing facility even though it is owned by a related organization.
+
+Subd. 7. Receiverships. This section does not apply to payment rates determined under sections 245A.12 , 245A.13 , and 256R.52 , except that any additional directly identified costs associated with the Department of Human Services' or the Department of Health's managing agent under a receivership agreement must be allocated to the facility under receivership, and are nonallowable costs to the managing agent on the facility's cost reports.
+
+Subd. 8. Allocation of costs for therapy services; non-hospital-attached facilities. (a) To ensure the avoidance of double payments as required by section 256R.54 , the direct and indirect reporting period costs of providing residents of nursing facilities that are not hospital attached with therapy services that are billed separately from the nursing facility payment rate or according to Minnesota Rules, parts 9505.0170 to 9505.0475 , must be determined and deducted from the appropriate cost categories of the annual cost report according to paragraphs (b) to (g). (b) The costs of wages and salaries for employees providing or participating in providing and consultants providing services shall be allocated to the therapy service based on direct identification. (c) The costs of fringe benefits and payroll taxes relating to the costs in paragraph (b) must be allocated to the therapy service based on direct identification or the ratio of total costs in paragraph (b) to the sum of total allowable salaries and the costs in paragraph (b). (d) The costs of housekeeping, plant operations and maintenance, real estate taxes, special assessments, and insurance, other than the amounts classified as a fringe benefit, must be allocated to the therapy service based on the ratio of service area square footage to total facility square footage. (e) The costs of bookkeeping and medical records must be allocated to the therapy service either by the method in paragraph (f) or based on direct identification. Direct identification may be used if adequate documentation is provided to, and accepted by, the commissioner. (f) The costs of administrators, bookkeeping, and medical records salaries, except as provided in paragraph (e), must be allocated to the therapy service based on the ratio of the total costs in paragraphs (b) to (e) to the sum of total allowable nursing facility costs and the costs in paragraphs (b) to (e). (g) The cost of property must be allocated to the therapy service and removed from the nursing facility's property-related payment rate, based on the ratio of service area square footage to total facility square footage multiplied by the property-related payment rate.
+
+Subd. 9. Allocation of costs for therapy services; hospital-attached facilities. To ensure the avoidance of double payments as required by section 256R.54 , the direct and indirect reporting period costs of providing therapy services to residents of a hospital-attached nursing facility, when the services are billed separately from the nursing facility's payment rate or according to Minnesota Rules, parts 9505.0170 to 9505.0475 , must be determined and deducted from the appropriate cost categories of the annual cost report based on the Medicare step-down as prepared in accordance with instructions provided by the commissioner.
+
+Subd. 10. MS 2024 [Repealed, 1Sp2025 c 9 art 1 s 32 ]
+
+<!-- section us-mn/statutes/256R/256R.13 -->
+<a name="256R.13"></a>
+
+## Minn. Stat. § 256R.13. AUDITING REQUIREMENTS.
+
+<sub>[us-mn/statutes/256R/256R.13](#256R.13) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.13)</sub>
+
+Subdivision 1. Audit authority. (a) The commissioner shall provide for an audit of the cost and statistical data of nursing facilities participating as vendors of medical assistance. The commissioner shall select for audit at least 15 percent of the nursing facilities' data reported at random or using factors including, but not limited to: data reported to the public as criteria for rating nursing facilities; data used to set limits for other medical assistance programs or vendors of services to nursing facilities; change in ownership; frequent changes in administration in excess of normal turnover rates; complaints to the commissioner of health about care, safety, or rights; where previous inspections or reinspections under section 144A.10 have resulted in correction orders related to care, safety, or rights; or where persons involved in ownership or administration of the facility have been indicted for alleged criminal activity. (b) The commissioner shall meet the 15 percent requirement by either conducting an audit focused on an individual nursing facility, a group of facilities, or targeting specific data categories in multiple nursing facilities. These audits may be conducted on site at the nursing facility, at office space used by a nursing facility or a nursing facility's parent organization, or at the commissioner's office. Data being audited may be collected electronically, in person, or by any other means the commissioner finds acceptable.
+
+Subd. 2. Desk and field audits of statistical and cost reports. (a) The commissioner may subject reports and supporting documentation to desk and field audits to determine compliance with this chapter. Retroactive adjustments shall be made as a result of desk or field audit findings if the cumulative impact of the finding would result in a rate adjustment of at least 0.15 percent of the statewide weighted average operating payment rate as determined in section 256R.09, subdivision 6 . If a field audit reveals inadequacies in a nursing facility's record keeping or accounting practices, the commissioner may require the nursing facility to engage competent professional assistance to correct those inadequacies within 90 days so that the field audit may proceed. (b) Field audits may cover the four most recent annual statistical and cost reports for which desk audits have been completed and payment rates have been established. The field audit must be an independent review of the nursing facility's statistical and cost report. All transactions, invoices, or other documentation that support or relate to the statistics and costs claimed on the annual statistical and cost reports are subject to review by the field auditor. If the provider fails to provide the field auditor access to supporting documentation related to the information reported on the statistical and cost report within the time period specified by the commissioner, the commissioner shall calculate the total payment rate by disallowing the cost of the items for which access to the supporting documentation is not provided. (c) Changes in the total payment rate which result from desk or field audit adjustments to statistical and cost reports for reporting periods earlier than the four most recent annual cost reports must be made to the four most recent annual statistical and cost reports, the current statistical and cost report, and future statistical and cost reports to the extent that those adjustments affect the total payment rate established by those reporting years.
+
+Subd. 3. Audit adjustments. If the commissioner requests supporting documentation during an audit for an item of cost reported by a nursing facility, and the nursing facility's response does not adequately document the item of cost, the commissioner may make reasoned assumptions considered appropriate in the absence of the requested documentation to reasonably establish a payment rate rather than disallow the entire item of cost. This subdivision shall not diminish the nursing facility's appeal rights.
+
+Subd. 4. Extended record retention requirements. The commissioner shall extend the period for retention of records under section 256R.09, subdivision 3 , for purposes of performing field audits as necessary to enforce sections 256R.04 ; 256R.05, subdivision 2; 256R.06, subdivisions 2 , 6, and 7; 256R.08, subdivisions 1 and 3; and 256R.09 , subdivisions 3 and 4, with written notice to the facility postmarked no later than 90 days prior to the expiration of the record retention requirement.
+
+<!-- section us-mn/statutes/256R/256R.16 -->
+<a name="256R.16"></a>
+
+## Minn. Stat. § 256R.16. QUALITY OF CARE.
+
+<sub>[us-mn/statutes/256R/256R.16](#256R.16) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.16)</sub>
+
+Subdivision 1. Calculation of a quality score. (a) The commissioner shall determine a quality score for each nursing facility using quality measures established in section 256B.439 , according to methods determined by the commissioner in consultation with stakeholders and experts, and using the most recently available data as provided in the Minnesota Nursing Home Report Card. These methods must be exempt from the rulemaking requirements under chapter 14. (b) For each quality measure, a score must be determined with the number of points assigned as determined by the commissioner using the methodology established according to this subdivision. The determination of the quality measures to be used and the methods of calculating scores may be revised annually by the commissioner. (c) The quality score must include up to 50 points related to the Minnesota quality indicators score derived from the minimum data set, up to 40 points related to the resident quality of life score derived from the consumer survey conducted under section 256B.439 , subdivision 3, and up to ten points related to the state inspection results score. (d) The commissioner, in cooperation with the commissioner of health, may adjust the formula in paragraph (c), or the methodology for computing the total quality score, with five months advance public notice. In changing the formula, the commissioner shall consider quality measure priorities registered by report card users, advice of stakeholders, and available research.
+
+Subd. 2. Monitoring quality of care. If an annual cost report or field audit indicates that expenditures for direct resident care have been reduced in amounts large enough to indicate a possible detrimental effect on the quality of care, the commissioner shall notify the commissioner of health.
+
+<!-- section us-mn/statutes/256R/256R.17 -->
+<a name="256R.17"></a>
+
+## Minn. Stat. § 256R.17. CASE MIX.
+
+<sub>[us-mn/statutes/256R/256R.17](#256R.17) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.17)</sub>
+
+Subdivision 1. Case mix classifications. The case mix classifications shall be those established under section 144.0724 .
+
+Subd. 2. Case mix indices. (a) The commissioner shall assign a case mix index to each case mix classification as determined by the commissioner of health under section 144.0724 . (b) An index maximization approach shall be used to classify residents. "Index maximization" has the meaning given in section 144.0724, subdivision 2 , paragraph (c).
+
+Subd. 3. Resident assessment schedule. (a) Nursing facilities must conduct and submit case mix classification assessments according to the schedule established by the commissioner of health under section 144.0724, subdivisions 4 and 5. (b) The case mix classifications established under section 144.0724, subdivision 3a , are effective the day of admission for new admission assessments. The effective date for significant change assessments is the assessment reference date. The effective date for annual and quarterly assessments and significant corrections assessments is the first day of the month following assessment reference date.
+
+Subd. 4. Notice of resident reimbursement case mix classification. Nursing facilities shall provide notice to a resident of the resident's case mix classification according to procedures established by the commissioner of health under section 144.0724, subdivision 7 .
+
+Subd. 5. Reconsideration of resident case mix classification. Any request for reconsideration of a resident case mix classification must be made under section 144.0724 , subdivision 8.
+
+<!-- section us-mn/statutes/256R/256R.21 -->
+<a name="256R.21"></a>
+
+## Minn. Stat. § 256R.21. TOTAL PAYMENT RATE.
+
+<sub>[us-mn/statutes/256R/256R.21](#256R.21) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.21)</sub>
+
+Subdivision 1. Total payment rates. For each facility, the commissioner shall calculate a total payment rate using the statistical and cost report filed by each nursing facility for the reporting period ending 15 months prior to the rate year. The total payment rates are the total payment rates in effect on the first day of the rate year, unless another date is specified.
+
+Subd. 2. Determination of total care-related payment rates. A facility's total care-related payment rate is the sum of: (1) its direct care payment rate as determined in section 256R.23, subdivision 7 ; and (2) its other care-related payment rate as determined in section 256R.23, subdivision 8. A facility's total care-related payment rate is its total care-related payment rate associated with a case mix index of 1.00.
+
+Subd. 3. Determination of operating payment rates. A facility's operating payment rate is the sum of: (1) its total care-related payment rate as determined in subdivision 2; and (2) its other operating payment rate as determined in section 256R.24 . A facility's operating payment rate is its operating payment rate associated with a case mix index of 1.00.
+
+Subd. 4. Determination of total payment rates. A facility's total payment rate is the sum of: (1) its operating payment rate as determined in subdivision 3; (2) its external fixed costs payment rate as determined in section 256R.25 ; and (3) its property payment rate as determined in section 256R.26 . A facility's total payment rate is its total payment rate associated with a case mix index of 1.00.
+
+Subd. 5. Total payment rate for new facilities. For a new nursing facility created under section 144A.071, subdivisions 2 and 3, the total payment rate must be determined according to section 256R.27 .
+
+<!-- section us-mn/statutes/256R/256R.22 -->
+<a name="256R.22"></a>
+
+## Minn. Stat. § 256R.22. CASE MIX ADJUSTED TOTAL PAYMENT RATE.
+
+<sub>[us-mn/statutes/256R/256R.22](#256R.22) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.22)</sub>
+
+Subdivision 1. Case mix adjusted payment rates generally. For each facility, the commissioner shall calculate case mix adjusted payment rates for each case mix classification.
+
+Subd. 2. Determination of case mix adjusted total care-related payment rates. A facility's case mix adjusted total care-related payment rate for each case mix classification is the sum of: (1) its direct care payment rate as determined in section 256R.23, subdivision 7 , multiplied by the case mix index; and (2) its other care-related payment rate as determined in section 256R.23, subdivision 8.
+
+Subd. 3. Determination of case mix adjusted operating payment rates. A facility's case mix adjusted operating payment rate for each case mix classification is the sum of: (1) its case mix adjusted total care-related payment rate as determined in subdivision 2; and (2) its other operating payment rate as determined in section 256R.24 .
+
+Subd. 4. Determination of case mix adjusted total payment rates. A facility's case mix adjusted total payment rate for each case mix classification is the sum of: (1) its case mix adjusted operating payment rate as determined in subdivision 3; (2) its external fixed costs payment rate as determined in section 256R.25 ; and (3) its property payment rate as determined in section 256R.26 .
+
+<!-- section us-mn/statutes/256R/256R.23 -->
+<a name="256R.23"></a>
+
+## Minn. Stat. § 256R.23. TOTAL CARE-RELATED PAYMENT RATES.
+
+<sub>[us-mn/statutes/256R/256R.23](#256R.23) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.23)</sub>
+
+Subdivision 1. Determination of total care-related cost per day. Each facility's total care-related cost per day is the sum of its direct care cost per standardized day and its other care-related cost per resident day.
+
+Subd. 2. Calculation of direct care cost per standardized day. Each facility's direct care cost per standardized day is the facility's direct care costs divided by the sum of the facility's standardized days. A facility's direct care cost per standardized day is the facility's cost per day for direct care services associated with a case mix index of 1.00 .
+
+Subd. 3. Calculation of other care-related cost per resident day. Each facility's other care-related cost per resident day is its other care-related costs, divided by the sum of the facility's resident days.
+
+Subd. 4. Determination of the median total care-related cost per day. The commissioner must determine the median total care-related cost per day using the cost reports from nursing facilities in Anoka, Carver, Dakota, Hennepin, Ramsey, Scott, and Washington Counties.
+
+Subd. 5. Determination of total care-related payment rate limits. The commissioner must determine each facility's total care-related payment rate limit by: (1) multiplying the facility's quality score, as determined under section 256R.16 , subdivision 1, by 0.5625; (2) adding 89.375 to the amount determined in clause (1), and dividing the total by 100; and (3) multiplying the amount determined in clause (2) by the median total care-related cost per day.
+
+Subd. 6. MS 2024 [Repealed, 1Sp2025 c 9 art 1 s 32 ]
+
+Subd. 7. Determination of direct care payment rates. A facility's direct care payment rate equals the lesser of (1) the facility's direct care costs per standardized day, (2) the facility's direct care costs per standardized day divided by its cost to limit ratio, (3) the previous year's direct care payment rate times one plus CPI-U inflation, or (4) 104 percent of the previous year's direct care payment rate.
+
+Subd. 8. Determination of other care-related payment rates. A facility's other care-related payment rate equals the lesser of (1) the facility's other care-related cost per resident day, (2) the facility's other care-related cost per resident day divided by its cost to limit ratio, (3) the previous year's other care-related rate times one plus CPI-U inflation, or (4) 104 percent of the previous year's other care-related payment rate.
+
+Subd. 9. Determination of total care-related payment rates. A facility's total care-related payment rate is the sum of its direct care payment rate as determined in subdivision 7 and its other care-related payment rate as determined in subdivision 8.
+
+<!-- section us-mn/statutes/256R/256R.24 -->
+<a name="256R.24"></a>
+
+## Minn. Stat. § 256R.24. OTHER OPERATING PAYMENT RATE.
+
+<sub>[us-mn/statutes/256R/256R.24](#256R.24) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.24)</sub>
+
+Subdivision 1. Determination of other operating cost per day. Each facility's other operating cost per day is its other operating costs divided by the sum of the facility's resident days.
+
+Subd. 2. Determination of the median other operating cost per day. The commissioner must determine the median other operating cost per day using the cost reports from nursing facilities in Anoka, Carver, Dakota, Hennepin, Ramsey, Scott, and Washington Counties.
+
+Subd. 3. Determination of the other operating payment rate. A facility's other operating payment rate equals the lesser of (1) 105 percent of the median other operating cost per day, (2) the previous year's other operating payment rate times one plus CPI-U inflation, or (3) 104 percent of the previous year's other operating payment rate.
+
+<!-- section us-mn/statutes/256R/256R.25 -->
+<a name="256R.25"></a>
+
+## Minn. Stat. § 256R.25. EXTERNAL FIXED COSTS PAYMENT RATE.
+
+<sub>[us-mn/statutes/256R/256R.25](#256R.25) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.25)</sub>
+
+Subdivision 1. Determination of external fixed cost payment rate. The payment rate for external fixed costs is the sum of the amounts in subdivisions 2 to 17. [See Note.]
+
+Subd. 2. Provider surcharges. (a) For a facility licensed as a nursing home, the portion related to the provider surcharge under section 256.9657 is equal to $19.02 per resident day. For a facility licensed as both a nursing home and a boarding care home, the portion related to the provider surcharge under section 256.9657 is equal to $19.02 per resident day multiplied by the result of its number of nursing home beds divided by its total number of licensed beds. (b) The commissioner must decrease the portion related to the provider surcharge as necessary to conform to decreases in the nursing home license surcharge fee under section 256.9657 . (c) The commissioner must reduce the portion related to the provider surcharge on January 1 for each rate year the surcharge revenue received under section 256.9657, subdivision 1 , in the previous state fiscal year is less than the forecasted amount by 15 percent or more. The commissioner's computation must be based on the forecast published most immediately prior to the beginning of the state fiscal year. A reduction of the portion related to the provider surcharge under this paragraph is equal to the difference between the forecasted amount and actual collections divided by total resident days from the most recent cost reports, not to exceed a ten dollar reduction per resident day.
+
+Subd. 3. Licensure fees. The portion related to the licensure fee under section 144.122 , paragraph (d), is the amount of the fee divided by the sum of the facility's resident days.
+
+Subd. 4. Advisory councils. The portion related to development and education of resident and family advisory councils under section 144A.33 is $5 per resident day divided by 365.
+
+Subd. 5. Scholarships. The portion related to scholarships is determined under section 256R.37 .
+
+Subd. 6. Planned closures. The portion related to planned closure rate adjustments is as determined under section 256R.40, subdivision 5 , and Minnesota Statutes 2010, section 256B.436.
+
+Subd. 7. Consolidations. The portion related to consolidation rate adjustments shall be as determined under section 256R.405 .
+
+Subd. 8. Single-bed rooms. The portion related to single-bed room incentives is as determined under section 256R.41 .
+
+Subd. 9. Taxes. The portions related to real estate taxes, special assessments, and payments made in lieu of real estate taxes directly identified or allocated to the nursing facility are the allowable amounts divided by the sum of the facility's resident days. Allowable costs under this paragraph for payments made by a nonprofit nursing facility that are in lieu of real estate taxes shall not exceed the amount which the nursing facility would have paid to a city or township and county for fire, police, sanitation services, and road maintenance costs had real estate taxes been levied on that property for those purposes.
+
+Subd. 10. Health insurance. The portion related to employer health insurance costs is the allowable costs divided by the sum of the facility's resident days.
+
+Subd. 11. Public employees retirement. The portion related to the Public Employees Retirement Association is the allowable costs divided by the sum of the facility's resident days.
+
+Subd. 12. Quality improvement incentives. The portion related to quality improvement incentive payment rate adjustments is the amount determined under section 256R.39 .
+
+Subd. 13. Performance-based incentives. The portion related to performance-based incentive payments is the amount determined under section 256R.38 .
+
+Subd. 14. Special diets. The portion related to special dietary needs is the amount determined under section 256R.51 .
+
+Subd. 15. Border city facilities. The portion related to the rate adjustments for border city facilities is the amount determined under section 256R.481 .
+
+Subd. 16. Critical access facilities. The portion related to the rate adjustment for critical access nursing facilities is the amount determined under section 256R.47 .
+
+Subd. 17. Nursing home employment standards. The portion related to the rate adjustment for nursing home employment standards is the amount determined under section 256R.495 . [See Note.]
+
+<!-- section us-mn/statutes/256R/256R.26 -->
+<a name="256R.26"></a>
+
+## Minn. Stat. § 256R.26. PROPERTY PAYMENT RATE.
+
+<sub>[us-mn/statutes/256R/256R.26](#256R.26) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.26)</sub>
+
+Subdivision 1. Determination of limited undepreciated replacement cost. A facility's limited URC is the lesser of: (1) the facility's recognized URC from the appraisal; or (2) the product of (i) the number of the facility's licensed beds three months prior to the beginning of the rate year, (ii) the construction cost per square foot value, and (iii) 1,000 square feet.
+
+Subd. 2. Determination of limited undepreciated replacement cost ratio. A facility's limited URC ratio is the facility's limited URC as determined in subdivision 1 divided by the facility's URC.
+
+Subd. 3. Determination of limited depreciated replacement cost. A facility's limited DRC is the product of the facility's DRC and the facility's limited URC ratio as determined in subdivision 2.
+
+Subd. 4. Determination of land and land improvement value. A facility's land and land improvement value is the facility's limited URC as determined in subdivision 1 multiplied by 0.05.
+
+Subd. 5. Determination of annual fair rental value. A facility's annual fair rental value is the product of: (1) the sum of the facility's limited DRC as determined in subdivision 3 and the land and land improvement value as determined in subdivision 4; multiplied by (2) the rental rate.
+
+Subd. 6. Determination of fair rental value property rate. A facility's fair rental value property rate is the quotient of: (1) the facility's annual fair rental value as determined in subdivision 5; divided by (2) the product of the facility's capacity days and 0.88.
+
+Subd. 7. Determination of equipment allowance rate. A facility's equipment allowance rate is the quotient of: (1) the product of (i) the equipment allowance per bed value, (ii) the facility's number of licensed beds, and (iii) the rental rate; divided by (2) the product of the facility's capacity days and 0.88.
+
+Subd. 8. Determination of total property payment rate. Except as provided in subdivision 9, paragraph (a), a facility's total property payment rate is the sum of the facility's fair rental value property rate as determined in subdivision 6 and the facility's equipment allowance rate as determined in subdivision 7.
+
+Subd. 9. Transition period. (a) A facility's property payment rate is the property rate established for the facility under sections 256B.431 and 256B.434 until the facility's property rate is transitioned upon completion of any project authorized under section 144A.071, subdivision 3 or 4d ; or 144A.073, subdivision 3 , to the fair rental value property rate calculated under this chapter. (b) Effective the first day of the first month of the calendar quarter after the completion of the project described in paragraph (a), the commissioner shall transition a facility to the property payment rate calculated under this chapter. The initial rate year ends on December 31 and may be less than a full 12-month period. The commissioner shall schedule an appraisal within 90 days of the commissioner receiving notification from the facility that the project is completed. The commissioner shall apply the property payment rate determined after the appraisal retroactively to the first day of the first month of the calendar quarter after the completion of the project. (c) Upon a facility's transition to the fair rental value property rates calculated under this chapter, the facility's total property payment rate under subdivision 8 shall be the only payment for costs related to capital assets, including depreciation, interest and lease expenses for all depreciable assets, including movable equipment, land improvements, and land. Facilities with property payment rates established under subdivisions 1 to 8 are not eligible for planned closure rate adjustments under section 256R.40 ; consolidation rate adjustments under section 256R.405 ; single-bed room incentives under section 256R.41 ; and the property rate inflation adjustment under Minnesota Statutes 2024, section 256B.434, subdivision 4 . The commissioner shall remove any of these incentives from the facility's existing rate upon the facility transitioning to the fair rental value property rates calculated under this chapter.
+
+Subd. 10. New nursing facilities. A nursing facility new to the medical assistance program must, upon completion of construction of the nursing facility, have the building and fixed equipment appraised by a property appraisal firm selected by the commissioner or, if not newly constructed, upon entering the medical assistance program. The commissioner shall schedule an appraisal within 90 days of notification from the facility that the facility has become Medicaid certified. The commissioner shall apply the property payment rate determined after the initial appraisal retroactively to the Medicaid certification date.
+
+<!-- section us-mn/statutes/256R/256R.27 -->
+<a name="256R.27"></a>
+
+## Minn. Stat. § 256R.27. INTERIM AND SETTLE-UP PAYMENT RATES.
+
+<sub>[us-mn/statutes/256R/256R.27](#256R.27) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.27)</sub>
+
+Subdivision 1. Generally. (a) The commissioner shall determine the interim payment rates and settle-up payment rates for a newly constructed nursing facility, or a nursing facility with an increase in licensed capacity of 50 percent or more, according to subdivisions 2 and 3. (b) The nursing facility must submit a written application to the commissioner to receive interim payment rates. In its application, the nursing facility must state any reasons for noncompliance with this chapter. (c) The effective date of the interim payment rates is the date the nursing facility is certified for the medical assistance program. (d) The nursing facility must continue to receive the interim payment rates until the settle-up payment rates are determined under subdivision 3. (e) For the 15-month period following the settle-up reporting period, the settle-up payment rates must be determined according to subdivision 3, paragraph (c). (f) The settle-up payment rates are effective retroactively to the beginning of the interim payment rates and are effective until the end of the interim rate period. (g) The total operating and external fixed costs payment rate for the rate year beginning January 1 following the 15-month period in paragraph (e) must be determined under this chapter.
+
+Subd. 2. Determination of interim payment rates. (a) The nursing facility shall submit an interim cost report in a format similar to the Minnesota Statistical and Cost Report and other supporting information as required by this chapter for the reporting year in which the nursing facility plans to begin operation at least 60 days before the first day a resident is admitted to the newly constructed nursing facility bed. The interim cost report must include the nursing facility's anticipated interim costs and anticipated interim resident days for each resident class in the interim cost report. The anticipated interim resident days for each resident class is multiplied by the weight for that resident class to determine the anticipated interim standardized days as defined in section 256R.02, subdivision 50 , and resident days as defined in section 256R.02, subdivision 45 , for the reporting period. (b) The interim payment rates are determined according to sections 256R.21 to 256R.25 , except that: (1) the anticipated interim costs and anticipated interim resident days reported on the interim cost report and the anticipated interim standardized days as defined by section 256R.02, subdivision 50 , must be used for the interim; (2) the commissioner shall use anticipated interim costs and anticipated interim standardized days in determining the allowable historical direct care cost per standardized day as determined under section 256R.23, subdivision 2 ; (3) the commissioner shall use anticipated interim costs and anticipated interim resident days in determining the allowable historical other care-related cost per resident day as determined under section 256R.23, subdivision 3 ; (4) the commissioner shall use anticipated interim costs and anticipated interim resident days to determine the allowable historical external fixed costs per day under section 256R.25, subdivisions 2 to 11 ; (5) the total care-related payment rate limits established in section 256R.23, subdivision 5 , and in effect at the beginning of the interim period must be increased by ten percent; and (6) the other operating payment rate as determined under section 256R.24 in effect for the rate year must be used for the other operating cost per day.
+
+Subd. 3. Determination of settle-up payment rates. (a) When the interim payment rates begin between May 1 and September 30, the nursing facility shall file settle-up cost reports for the period from the beginning of the interim payment rates through September 30 of the following year. (b) When the interim payment rates begin between October 1 and April 30, the nursing facility shall file settle-up cost reports for the period from the beginning of the interim payment rates to the first September 30 following the beginning of the interim payment rates. (c) The settle-up payment rates are determined according to sections 256R.21 to 256R.25 , except that: (1) the allowable costs and resident days reported on the settle-up cost report and the standardized days as defined by section 256R.02, subdivision 50 , must be used for the interim and settle-up period; (2) the commissioner shall use the allowable costs and standardized days in clause (1) to determine the allowable historical direct care cost per standardized day as determined under section 256R.23, subdivision 2 ; (3) the commissioner shall use the allowable costs and the allowable resident days to determine both the allowable historical other care-related cost per resident day as determined under section 256R.23, subdivision 3 ; (4) the commissioner shall use the allowable costs and the allowable resident days to determine the allowable historical external fixed costs per day under section 256R.25, subdivisions 2 to 11 ; (5) the total care-related payment limits established in section 256R.23, subdivision 5 , are the limits for the settle-up reporting periods. If the interim period includes more than one July 1 date, the commissioner shall use the total care-related payment rate limit established in section 256R.23, subdivision 5 , increased by ten percent for the second July 1 date; and (6) the other operating payment rate as determined under section 256R.24 in effect for the rate year must be used for the other operating cost per day.
+
+<!-- section us-mn/statutes/256R/256R.32 -->
+<a name="256R.32"></a>
+
+## Minn. Stat. § 256R.32. APPEALS.
+
+<sub>[us-mn/statutes/256R/256R.32](#256R.32) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.32)</sub>
+
+Nursing facilities may appeal, as described under section 256B.50 , the determination of a payment rate established under this chapter.
+
+<!-- section us-mn/statutes/256R/256R.37 -->
+<a name="256R.37"></a>
+
+## Minn. Stat. § 256R.37. SCHOLARSHIPS.
+
+<sub>[us-mn/statutes/256R/256R.37](#256R.37) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.37)</sub>
+
+(a) The commissioner shall provide a scholarship per diem rate calculated using the criteria in paragraphs (b) to (d). The per diem rate must be based on the allowable costs the facility paid for employee scholarships for any eligible employee, except the facility administrator, who works an average of at least ten hours per week in the licensed nursing facility building when the facility has paid expenses related to:
+
+(1) an employee's course of study that is expected to lead to career advancement with the facility or in the field of long-term care;
+
+(2) an employee's job-related training in English as a second language;
+
+(3) the reimbursement of student loan expenses for newly hired registered nurses and licensed practical nurses; and
+
+(4) the reimbursement of training, testing, and associated expenses for newly hired nursing assistants as specified in section 144A.611, subdivisions 2 and 4. The reimbursement of nursing assistant expenses under this clause is not subject to the ten-hour minimum work requirement under this paragraph.
+
+(b) Allowable scholarship costs include: tuition, student loan reimbursement, other direct educational expenses, and reasonable costs for child care and transportation expenses directly related to education, as defined by the commissioner.
+
+(c) The commissioner shall provide a scholarship per diem rate equal to the allowable scholarship costs divided by resident days. The commissioner shall compute the scholarship per diem rate annually and include the scholarship per diem rate in the external fixed costs payment rate.
+
+(d) When the resulting scholarship per diem rate is 15 cents or more, nursing facilities that close beds during a rate year may request to have the scholarship rate recalculated. This recalculation is effective from the date of the bed closure through the remainder of the rate year and reflects the estimated reduction in resident days compared to the previous cost report year.
+
+(e) Facilities seeking to have the facility's scholarship expenses recognized for the payment rate computation in section 256R.25 may apply annually by submitting information to the commissioner on a schedule and in a form supplied by the commissioner.
+
+<!-- section us-mn/statutes/256R/256R.38 -->
+<a name="256R.38"></a>
+
+## Minn. Stat. § 256R.38. PERFORMANCE-BASED INCENTIVE PAYMENTS.
+
+<sub>[us-mn/statutes/256R/256R.38](#256R.38) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.38)</sub>
+
+The commissioner shall develop additional incentive-based payments of up to five percent above a facility's operating payment rate for achieving outcomes specified in a contract. The commissioner may solicit proposals and select those which, on a competitive basis, best meet the state's policy objectives. The commissioner shall limit the amount of any incentive payment and the number of contract amendments under this section to operate the incentive payments within funds appropriated for this purpose. The commissioner shall approve proposals through a memorandum of understanding which shall specify various levels of payment for various levels of performance. Incentive payments to facilities under this section shall be in the form of time-limited rate adjustments which shall be included in the external fixed costs payment rate under section 256R.25 . In establishing the specified outcomes and related criteria, the commissioner shall consider the following state policy objectives:
+
+(1) successful diversion or discharge of residents to the residents' prior home or other community-based alternatives;
+
+(2) adoption of new technology to improve quality or efficiency;
+
+(3) improved quality as measured in the Minnesota Nursing Home Report Card;
+
+(4) reduced acute care costs; and
+
+(5) any additional outcomes proposed by a nursing facility that the commissioner finds desirable.
+
+<!-- section us-mn/statutes/256R/256R.39 -->
+<a name="256R.39"></a>
+
+## Minn. Stat. § 256R.39. QUALITY IMPROVEMENT INCENTIVE PROGRAM.
+
+<sub>[us-mn/statutes/256R/256R.39](#256R.39) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.39)</sub>
+
+The commissioner shall develop a quality improvement incentive program in consultation with stakeholders. The annual funding pool available for quality improvement incentive payments must be equal to 0.8 percent of all operating payments, not including any rate components resulting from equitable cost-sharing for publicly owned nursing facility program participation under section 256R.48 , critical access nursing facility program participation under section 256R.47 , or performance-based incentive payment program participation under section 256R.38 . An annual rate adjustment provided under this section must be effective for one rate year.
+
+<!-- section us-mn/statutes/256R/256R.40 -->
+<a name="256R.40"></a>
+
+## Minn. Stat. § 256R.40. NURSING FACILITY VOLUNTARY CLOSURE; ALTERNATIVES.
+
+<sub>[us-mn/statutes/256R/256R.40](#256R.40) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.40)</sub>
+
+Subdivision 1. Definitions. (a) The definitions in this subdivision apply to this section. (b) "Closure" means the cessation of operations of a nursing facility and delicensure and decertification of all beds within the facility. (c) "Closure plan" means a plan to close a nursing facility and reallocate a portion of the resulting savings to provide planned closure rate adjustments at other facilities. (d) "Commencement of closure" means the date on which residents and designated representatives are notified of a planned closure as provided in section 144A.161 , subdivision 5a, as part of an approved closure plan. (e) "Completion of closure" means the date on which the final resident of the nursing facility designated for closure in an approved closure plan is discharged from the facility or the date that beds from a partial closure are delicensed and decertified. (f) "Partial closure" means the delicensure and decertification of a portion of the beds within the facility. (g) "Planned closure rate adjustment" means an increase in a nursing facility's operating rates resulting from a planned closure or a planned partial closure of another facility.
+
+Subd. 2. Applications for planned closure rate. (a) To be considered for approval of a planned closure, an application must include: (1) a description of the proposed closure plan, which must include identification of the facility or facilities to receive a planned closure rate adjustment; (2) the proposed timetable for any proposed closure, including the proposed dates for announcement to residents, commencement of closure, and completion of closure; (3) if available, the proposed relocation plan for current residents of any facility designated for closure. If a relocation plan is not available, the application must include a statement agreeing to develop a relocation plan designed to comply with section 144A.161 ; (4) a description of the relationship between the nursing facility that is proposed for closure and the nursing facility or facilities proposed to receive the planned closure rate adjustment. If these facilities are not under common ownership, copies of any contracts, purchase agreements, or other documents establishing a relationship or proposed relationship must be provided; and (5) documentation, in a format approved by the commissioner, that all the nursing facilities receiving a planned closure rate adjustment under the plan have accepted joint and several liability for recovery of overpayments under section 256B.0641, subdivision 2, for the facilities designated for closure under the plan. (b) The application must also address the criteria listed in subdivision 3.
+
+Subd. 3. Criteria for review of application. In reviewing and approving closure proposals, the commissioner shall consider, but not be limited to, the following criteria: (1) improved quality of care and quality of life for consumers; (2) closure of a nursing facility that has a poor physical plant; (3) the existence of excess nursing facility beds, measured in terms of beds per thousand persons aged 85 or older. The excess must be measured in reference to: (i) the county in which the facility is located. A facility in a county that is in the lowest quartile of counties with reference to beds per thousand persons aged 85 or older is not in an area of excess capacity; (ii) the county and all contiguous counties; (iii) the region in which the facility is located; or (iv) the facility's service area. The facility shall indicate in its application the service area it believes is appropriate for this measurement; (4) low-occupancy rates, provided that the unoccupied beds are not the result of a personnel shortage. In analyzing occupancy rates, the commissioner shall examine waiting lists in the applicant facility and at facilities in the surrounding area, as determined under clause (3); (5) evidence of coordination between the community planning process and the facility application. If the planning group does not support a level of nursing facility closures that the commissioner considers to be reasonable, the commissioner may approve a planned closure proposal without its support; (6) proposed usage of funds available from a planned closure rate adjustment for care-related purposes; (7) innovative use planned for the closed facility's physical plant; (8) evidence that the proposal serves the interests of the state; and (9) evidence of other factors that affect the viability of the facility, including excessive nursing pool costs.
+
+Subd. 4. Review and approval of applications. (a) The commissioner, in consultation with the commissioner of health, shall approve or deny an application within 30 days after receiving it. The commissioner may appoint an advisory review panel composed of representatives of counties, consumers, and providers to review proposals and provide comments and recommendations to the committee. The commissioners of human services and health shall provide staff and technical assistance to the committee for the review and analysis of proposals. (b) Approval of a planned closure expires 18 months after approval by the commissioner unless commencement of closure has begun. (c) The commissioner may change any provision of the application to which the applicant, the regional planning group, and the commissioner agree.
+
+Subd. 5. Planned closure rate adjustment. (a) The commissioner shall calculate the amount of the planned closure rate adjustment available under subdivision 6 according to clauses (1) to (4): (1) the amount available is the net reduction of nursing facility beds multiplied by $2,080; (2) the total number of beds in the nursing facility or facilities receiving the planned closure rate adjustment must be identified; (3) capacity days are determined by multiplying the number determined under clause (2) by 365; and (4) the planned closure rate adjustment is the amount available in clause (1), divided by capacity days determined under clause (3). (b) A planned closure rate adjustment under this section is effective on the first day of the month of January or July, whichever occurs immediately following completion of closure of the facility designated for closure in the application and becomes part of the nursing facility's external fixed costs payment rate. (c) Upon the request of a closing facility, the commissioner must allow the facility a closure rate adjustment as provided under section 144A.161, subdivision 10 . (d) A facility that has received a planned closure rate adjustment may reassign it to another facility that is under the same ownership at any time within three years of its effective date. The amount of the adjustment is computed according to paragraph (a). (e) If the per bed dollar amount specified in paragraph (a), clause (1), is increased, the commissioner shall recalculate planned closure rate adjustments for facilities that delicense beds under this section on or after July 1, 2001, to reflect the increase in the per bed dollar amount. The recalculated planned closure rate adjustment is effective from the date the per bed dollar amount is increased.
+
+Subd. 6. Assignment of closure rate to another facility. A facility or facilities reimbursed under this chapter with a closure plan approved by the commissioner under subdivision 4 may assign a planned closure rate adjustment to another facility or facilities that are not closing or in the case of a partial closure, to the facility undertaking the partial closure. A facility may also elect to have a planned closure rate adjustment shared equally by the five nursing facilities with the lowest total operating payment rates in the state development region designated under section 462.385 , in which the facility that is closing is located. The planned closure rate adjustment must be calculated under subdivision 5. Facilities that delicense beds without a closure plan, or whose closure plan is not approved by the commissioner, are not eligible to assign a planned closure rate adjustment under subdivision 5, unless they: (1) are delicensing five or fewer beds, or less than six percent of their total licensed bed capacity, whichever is greater; (2) are located in a county in the top three quartiles of beds per 1,000 persons aged 65 or older; and (3) have not delicensed beds in the prior three months. Facilities meeting these criteria are eligible to assign the amount calculated under subdivision 5 to themselves. If a facility is delicensing the greater of six or more beds, or six percent or more of its total licensed bed capacity, and does not have an approved closure plan or is not eligible for the adjustment under subdivision 5, the commissioner shall calculate the amount the facility would have been eligible to assign under subdivision 5, and shall use this amount to provide equal rate adjustments to the five nursing facilities with the lowest total operating payment rates in the state development region designated under section 462.385 , in which the facility that delicensed beds is located.
+
+Subd. 7. Other rate adjustments. Facilities receiving planned closure rate adjustments remain eligible for any applicable rate adjustments provided under this chapter.
+
+<!-- section us-mn/statutes/256R/256R.41 -->
+<a name="256R.41"></a>
+
+## Minn. Stat. § 256R.41. SINGLE-BED ROOM INCENTIVE.
+
+<sub>[us-mn/statutes/256R/256R.41](#256R.41) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.41)</sub>
+
+Subdivision 1. Single-bed incentive. The operating payment rate for nursing facilities reimbursed under this chapter shall be increased by 20 percent multiplied by the ratio of the number of new single-bed rooms created divided by the number of active beds on July 1, 2005, for each bed closure that results in the creation of a single-bed room after July 1, 2005. The commissioner may implement rate adjustments for up to 3,000 new single-bed rooms each year through June 30, 2030. For eligible bed closures for which the commissioner receives a notice from a facility that a bed has been delicensed and a new single-bed room has been established, the rate adjustment in this paragraph shall be effective on either the first day of the month of January or July, whichever occurs first following the date of the bed delicensure.
+
+Subd. 2. Single-bed incentive phase-out. (a) Beginning January 1, 2027, the commissioner shall reduce the value of the single-bed incentive calculated under subdivision 1 as follows: (1) January 1, 2027, through December 31, 2027, the single-bed incentive is 80 percent of the value calculated under subdivision 1; (2) January 1, 2028, through December 31, 2028, the single-bed incentive is 60 percent of the value calculated under subdivision 1; (3) January 1, 2029, through December 31, 2029, the single-bed incentive is 40 percent of the value calculated under subdivision 1; (4) January 1, 2030, through December 31, 2030, the single-bed incentive is 20 percent of the value calculated under subdivision 1; and (5) on or after January 1, 2031, the single-bed incentive is zero. (b) The phase-out schedule in this subdivision applies to all existing and new rate adjustment amounts determined under subdivision 1.
+
+Subd. 3. Discharge prohibition. A nursing facility is prohibited from discharging residents for purposes of establishing single-bed rooms. A nursing facility must submit documentation to the commissioner in a form prescribed by the commissioner, certifying the occupancy status of beds closed to create single-bed rooms. In the event that the commissioner determines that a facility has discharged a resident for purposes of establishing a single-bed room, the commissioner shall not provide a rate adjustment under this section.
+
+<!-- section us-mn/statutes/256R/256R.42 -->
+<a name="256R.42"></a>
+
+## Minn. Stat. § 256R.42. RATE ADJUSTMENT FOR THE FIRST 30 DAYS.
+
+<sub>[us-mn/statutes/256R/256R.42](#256R.42) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.42)</sub>
+
+(a) During the first 30 calendar days after admission, the total payment rate for a case mix classification must be increased by 20 percent. Beginning with the 31st calendar day after admission, the total payment rate is the rate otherwise determined under this chapter.
+
+(b) The enhanced rates under this section shall not be allowed if a resident has resided during the previous 30 calendar days in:
+
+(1) the same nursing facility;
+
+(2) a nursing facility owned or operated by a related party; or
+
+(3) a nursing facility or part of a facility that closed or was in the process of closing.
+
+<!-- section us-mn/statutes/256R/256R.43 -->
+<a name="256R.43"></a>
+
+## Minn. Stat. § 256R.43. BED HOLDS.
+
+<sub>[us-mn/statutes/256R/256R.43](#256R.43) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.43)</sub>
+
+The commissioner shall limit payment for leave days in a nursing facility to 30 percent of that nursing facility's total payment rate for the involved resident, and shall allow this payment only when the occupancy of the nursing facility, inclusive of bed hold days, is equal to or greater than 96 percent, notwithstanding Minnesota Rules, part 9505.0415 . For the purpose of establishing leave day payments, the commissioner shall determine occupancy based on the number of licensed and certified beds in the facility that are not in layaway status.
+
+<!-- section us-mn/statutes/256R/256R.44 -->
+<a name="256R.44"></a>
+
+## Minn. Stat. § 256R.44. RATE ADJUSTMENT FOR PRIVATE ROOMS FOR MEDICAL NECESSITY.
+
+<sub>[us-mn/statutes/256R/256R.44](#256R.44) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.44)</sub>
+
+(a) The amount paid for a private room is 111.5 percent of the established total payment rate for a resident if the resident is a medical assistance recipient and the private room is considered a medical necessity for the resident or others who are affected by the resident's condition, except as provided in Minnesota Rules, part 9549.0060 , subpart 11, item C. Conditions requiring a private room must be determined by the resident's attending physician, advanced practice registered nurse, or physician assistant and submitted to the commissioner for approval or denial by the commissioner on the basis of medical necessity.
+
+(b) For a nursing facility with a total property payment rate determined under section 256R.26, subdivision 8 , the amount paid for a private room is 111.5 percent of the established total payment rate for a resident if the resident is a medical assistance recipient and the private room is considered a medical necessity for the resident or others who are affected by the resident's condition. Conditions requiring a private room must be determined by the resident's attending physician and submitted to the commissioner for approval or denial by the commissioner on the basis of medical necessity.
+
+<!-- section us-mn/statutes/256R/256R.45 -->
+<a name="256R.45"></a>
+
+## Minn. Stat. § 256R.45. RATE ADJUSTMENT FOR VENTILATOR-DEPENDENT PERSONS.
+
+<sub>[us-mn/statutes/256R/256R.45](#256R.45) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.45)</sub>
+
+The commissioner may negotiate with a nursing facility eligible to receive medical assistance payments to provide services to a ventilator-dependent person identified by the commissioner according to criteria developed by the commissioner, including:
+
+(1) nursing facility care has been recommended for the person by a preadmission screening team;
+
+(2) the person has been hospitalized and no longer requires inpatient acute care hospital services; and
+
+(3) the commissioner has determined that necessary services for the person cannot be provided under existing nursing facility rates.
+
+The commissioner may negotiate an adjustment to the operating payment rate for a nursing facility with a resident who is ventilator-dependent, for that resident. The negotiated adjustment must reflect only the actual additional cost of meeting the specialized care needs of a ventilator-dependent person identified by the commissioner for whom necessary services cannot be provided under existing nursing facility rates and which are not otherwise covered under Minnesota Rules, parts 9549.0010 to 9549.0080 or 9505.0170 to 9505.0475 . The negotiated payment rate must not exceed 300 percent of the case mix adjusted operating payment rate for the highest case mix classification. The negotiated adjustment shall not affect the payment rate charged to private paying residents under the provisions of section 256R.06, subdivision 2 .
+
+<!-- section us-mn/statutes/256R/256R.46 -->
+<a name="256R.46"></a>
+
+## Minn. Stat. § 256R.46. SPECIALIZED CARE FACILITIES.
+
+<sub>[us-mn/statutes/256R/256R.46](#256R.46) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.46)</sub>
+
+(a) The total care-related payment rate limit for specialized care facilities shall be increased by 50 percent.
+
+(b) "Specialized care facilities" are defined as a facility having a program licensed under chapter 245A and Minnesota Rules, chapter 9570, or a facility with 96 beds on January 1, 2015, located in Robbinsdale that specializes in the treatment of Huntington's Disease.
+
+<!-- section us-mn/statutes/256R/256R.47 -->
+<a name="256R.47"></a>
+
+## Minn. Stat. § 256R.47. RATE ADJUSTMENT FOR CRITICAL ACCESS NURSING FACILITIES.
+
+<sub>[us-mn/statutes/256R/256R.47](#256R.47) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.47)</sub>
+
+(a) The commissioner, in consultation with the commissioner of health, may designate certain nursing facilities as critical access nursing facilities. The designation shall be granted on a competitive basis, within the limits of funds appropriated for this purpose.
+
+(b) The commissioner shall request proposals from nursing facilities every two years. Proposals must be submitted in the form and according to the timelines established by the commissioner. In selecting applicants to designate, the commissioner, in consultation with the commissioner of health, and with input from stakeholders, shall develop criteria designed to preserve access to nursing facility services in isolated areas, rebalance long-term care, and improve quality. To the extent practicable, the commissioner shall ensure an even distribution of designations across the state.
+
+(c) For nursing facilities designated as critical access nursing facilities, the commissioner shall allow a supplemental payment above a facility's operating payment rate as determined to be necessary by the commissioner to maintain access to nursing facility services in isolated areas identified in paragraph (b). The commissioner must approve the amounts of supplemental payments through a memorandum of understanding. Supplemental payments to facilities under this section must be in the form of time-limited rate adjustments included in the external fixed costs payment rate under section 256R.25 .
+
+(d) Designation of a critical access nursing facility is for a maximum period of up to two years, after which the benefit allowed under paragraph (c) shall be removed. Designated facilities may apply for continued designation.
+
+(e) The memorandum of understanding required by paragraph (c) must state that the designation of a critical access nursing facility must be removed if the facility undergoes a change of ownership as defined in section 144A.06, subdivision 2 .
+
+<!-- section us-mn/statutes/256R/256R.48 -->
+<a name="256R.48"></a>
+
+## Minn. Stat. § 256R.48. PUBLICLY OWNED FACILITIES.
+
+<sub>[us-mn/statutes/256R/256R.48](#256R.48) · [official page](https://www.revisor.mn.gov/statutes/cite/256R.48)</sub>
+
+(a) The commissioner shall allow nursing facilities whose physical plant is owned or whose license is held by a city, county, or hospital district to apply for a higher payment rate under this section if the local governmental entity agrees to pay a specified portion of the nonfederal share of medical assistance costs. Nursing facilities that apply are eligible to select an operating payment rate with a case mix index of 1.0, up to an amount determined by the commissioner to be allowable under the Medicare upper payment limit test. The case mix adjusted rates shall be computed under section 256R.22 . The rate increase allowed in this paragraph shall take effect only upon federal approval.
+
+(b) Rates determined under this section shall take effect in accordance with the rate year in section 256R.02, subdivision 41 , based on the most recent available cost report.
+
+(c) Eligible nursing facilities that wish to participate under this section shall make an application to the commissioner by September 30 to be allowed participation on the following January 1.
+
+(d) For each participating nursing facility, the public entity that owns the physical plant or is the license holder of the nursing facility shall pay to the state the entire nonfederal share of medical assistance payments received as a result of the difference between the nursing facility's payment rate under this section, and the rates that the nursing facility would otherwise be paid without application of this section under section 256R.21 as determined by the commissioner.
+
+(e) The commissioner may, at any time, reduce the payments under this section based on the commissioner's determination that the payments shall cause nursing facility rates to exceed the state's Medicare upper payment limit or any other federal limitation. If the commissioner determines a reduction is necessary, the commissioner shall reduce all payment rates for participating nursing facilities by a percentage applied to the amount of increase they would otherwise receive under this section and shall notify participating facilities of the reductions. If payments to a nursing facility are reduced, payments under section 256B.19, subdivision 1e , shall be reduced accordingly.

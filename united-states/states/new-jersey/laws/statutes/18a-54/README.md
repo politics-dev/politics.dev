@@ -1,0 +1,75 @@
+# N.J.S.A. 18A:54
+
+New Jersey Statutes, Title 18A. Education, chapter 54. Code id: `us-nj/statutes`. 71 sections, 9,063 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:54-1. Definitions](18A-54-1.md) · 52 words
+- [N.J.S.A. 18A:54-2. Investigation and approval of establishment by commissioner](18A-54-2.md) · 65 words
+- [N.J.S.A. 18A:54-3. Day, part-time and evening classes](18A-54-3.md) · 25 words
+- [N.J.S.A. 18A:54-4. Discontinuance of vocational schools](18A-54-4.md) · 112 words
+- [N.J.S.A. 18A:54-4.1. Findings, declarations](18A-54-4.1.md) · 120 words
+- [N.J.S.A. 18A:54-4.2. "Career and Technical Education Scholar Awards" established](18A-54-4.2.md) · 239 words
+- [N.J.S.A. 18A:54-5. Establishment by district or regional boards of education](18A-54-5.md) · 18 words
+- [N.J.S.A. 18A:54-6. Approval of location, management and course of study](18A-54-6.md) · 49 words
+- [N.J.S.A. 18A:54-7. Receiving pupils from other districts](18A-54-7.md) · 60 words
+- [N.J.S.A. 18A:54-8. Raising of moneys by district for buildings and maintenance](18A-54-8.md) · 67 words
+- [N.J.S.A. 18A:54-9. State aid for schools other than day schools](18A-54-9.md) · 158 words
+- [N.J.S.A. 18A:54-10. Apportionment of sums appropriated](18A-54-10.md) · 117 words
+- [N.J.S.A. 18A:54-10.1. Private vocational schools; contracts to provide vocational education courses; qualifications](18A-54-10.1.md) · 138 words
+- [N.J.S.A. 18A:54-10.2. Rules for qualifications for eligibility to enter contracts](18A-54-10.2.md) · 26 words
+- [N.J.S.A. 18A:54-10.3. Inspection of records](18A-54-10.3.md) · 29 words
+- [N.J.S.A. 18A:54-10.4. Contracts; terms; approval](18A-54-10.4.md) · 29 words
+- [N.J.S.A. 18A:54-11. County vocational school not to include certain cities](18A-54-11.md) · 70 words
+- [N.J.S.A. 18A:54-11.1. County vocational school districts, when to include cities](18A-54-11.1.md) · 173 words
+- [N.J.S.A. 18A:54-11.2. County vocational school districts, assumption, etc., of city vocational education system](18A-54-11.2.md) · 154 words
+- [N.J.S.A. 18A:54-11.3. Transfer of teaching staff members and employees to new district](18A-54-11.3.md) · 102 words
+- [N.J.S.A. 18A:54-12. Establishment by board of chosen freeholders on recommendation of state board](18A-54-12.md) · 125 words
+- [N.J.S.A. 18A:54-12.1. Establishment of one board of education](18A-54-12.1.md) · 73 words
+- [N.J.S.A. 18A:54-12.2. Reference to consolidated board](18A-54-12.2.md) · 61 words
+- [N.J.S.A. 18A:54-13. Establishment by election on request of voters](18A-54-13.md) · 251 words
+- [N.J.S.A. 18A:54-14. Establishment in second-class counties by board of chosen freeholders](18A-54-14.md) · 68 words
+- [N.J.S.A. 18A:54-16. Boards of education of county vocational schools](18A-54-16.md) · 859 words
+- [N.J.S.A. 18A:54-16.8. Counties of third class of 110,000 to 125,000; board of education; members; appointment](18A-54-16.8.md) · 63 words
+- [N.J.S.A. 18A:54-16.9. Third class counties of 70,000 to 105,000; board members; term of office](18A-54-16.9.md) · 108 words
+- [N.J.S.A. 18A:54-16.11. Third class counties of 80,000 to 105,000; board members](18A-54-16.11.md) · 67 words
+- [N.J.S.A. 18A:54-16.12. Third class counties of 70,000 to 105,000; board members; successors; terms; vacancies](18A-54-16.12.md) · 135 words
+- [N.J.S.A. 18A:54-16.14. Appointment of additional board members, county vocational schools, certain](18A-54-16.14.md) · 100 words
+- [N.J.S.A. 18A:54-17. Qualifications of board members](18A-54-17.md) · 61 words
+- [N.J.S.A. 18A:54-18. Organization of boards of education](18A-54-18.md) · 75 words
+- [N.J.S.A. 18A:54-19. Board body corporate; name](18A-54-19.md) · 44 words
+- [N.J.S.A. 18A:54-20. Powers of board](18A-54-20.md) · 376 words
+- [N.J.S.A. 18A:54-20.1. Enrollment of pupils in county vocational schools, funding](18A-54-20.1.md) · 400 words
+- [N.J.S.A. 18A:54-20.3. Pupil directory information provided to county vocational school district](18A-54-20.3.md) · 181 words
+- [N.J.S.A. 18A:54-21. Rules for organization and management of county vocational schools](18A-54-21.md) · 15 words
+- [N.J.S.A. 18A:54-22. Teachers, principals, superintendents, assistant superintendents; directors and assistant directors; rights and privileges](18A-54-22.md) · 34 words
+- [N.J.S.A. 18A:54-23.1. Receiving pupils from other counties; county vocational school districts with post secondary vocational-technical education](18A-54-23.1.md) · 51 words
+- [N.J.S.A. 18A:54-23.2. Application for issuance of certificate of residence; grant or denial; appeal; hearing; determination](18A-54-23.2.md) · 227 words
+- [N.J.S.A. 18A:54-23.3. Certificate of residence; filing; duration](18A-54-23.3.md) · 57 words
+- [N.J.S.A. 18A:54-23.4. Payments by county of residence for each student](18A-54-23.4.md) · 91 words
+- [N.J.S.A. 18A:54-23.5. List of nonresident students, courses and programs; notice to department of education](18A-54-23.5.md) · 60 words
+- [N.J.S.A. 18A:54-24. Approval of courses of study](18A-54-24.md) · 31 words
+- [N.J.S.A. 18A:54-24.1. "Green job" defined, certification program](18A-54-24.1.md) · 170 words
+- [N.J.S.A. 18A:54-25. School year](18A-54-25.md) · 17 words
+- [N.J.S.A. 18A:54-26. Contracts; payment of bills](18A-54-26.md) · 108 words
+- [N.J.S.A. 18A:54-27. Boards of school estimate](18A-54-27.md) · 163 words
+- [N.J.S.A. 18A:54-28. Estimate by board of education of general fund expenses](18A-54-28.md) · 79 words
+- [N.J.S.A. 18A:54-29. Fixing, determining amounts necessary to be raised](18A-54-29.md) · 97 words
+- [N.J.S.A. 18A:54-29.1. Certification of amounts to be raised](18A-54-29.1.md) · 63 words
+- [N.J.S.A. 18A:54-29.2. Appropriation and raising of amounts required](18A-54-29.2.md) · 68 words
+- [N.J.S.A. 18A:54-29.3. County vocational school districts including cities, annual or special appropriations, apportionment](18A-54-29.3.md) · 525 words
+- [N.J.S.A. 18A:54-29.4. County tax levy adjusted for establishment of county vocational school](18A-54-29.4.md) · 73 words
+- [N.J.S.A. 18A:54-30. Contracts for supplies, and construction, alteration and repair of buildings; municipal permits](18A-54-30.md) · 112 words
+- [N.J.S.A. 18A:54-31. Raising of moneys for lands or buildings; bond issued](18A-54-31.md) · 418 words
+- [N.J.S.A. 18A:54-31.1. Findings, declarations relative to certain programs of a school district](18A-54-31.1.md) · 266 words
+- [N.J.S.A. 18A:54-31.2. Career, technical education programs exempt from certain regulations](18A-54-31.2.md) · 161 words
+- [N.J.S.A. 18A:54-33. Establishment of emergency vocational schools; commissions; cost per pupil](18A-54-33.md) · 191 words
+- [N.J.S.A. 18A:54-34. Commissioners; terms; reports; vacancies; residence](18A-54-34.md) · 96 words
+- [N.J.S.A. 18A:54-35. Duty of commission](18A-54-35.md) · 30 words
+- [N.J.S.A. 18A:54-36. Appropriations for schools](18A-54-36.md) · 32 words
+- [N.J.S.A. 18A:54-37. Municipalities in counties of first class under 700,000; exemption from tax for county vocational school district](18A-54-37.md) · 110 words
+- [N.J.S.A. 18A:54-38. Establishment of New Jersey Council of County Vocational Schools](18A-54-38.md) · 56 words
+- [N.J.S.A. 18A:54-39. Membership of the council](18A-54-39.md) · 74 words
+- [N.J.S.A. 18A:54-40. Responsibilities of council](18A-54-40.md) · 60 words
+- [N.J.S.A. 18A:54-41. Powers, duties of council](18A-54-41.md) · 152 words
+- [N.J.S.A. 18A:54-42. Definitions relative to Work and Learn Consortiums](18A-54-42.md) · 123 words
+- [N.J.S.A. 18A:54-43. Work and Learn Consortium](18A-54-43.md) · 150 words
+- [N.J.S.A. 18A:54-44. Components of Work and Learn Consortium](18A-54-44.md) · 253 words

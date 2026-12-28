@@ -1,0 +1,41 @@
+# N.J.S.A. 26:13
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 13. Code id: `us-nj/statutes`. 37 sections, 13,851 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:13-1. Short title](26-13-1.md) · 16 words
+- [N.J.S.A. 26:13-2. Definitions relative to emergency health powers](26-13-2.md) · 1,102 words
+- [N.J.S.A. 26:13-3. Declaration of public health emergency](26-13-3.md) · 521 words
+- [N.J.S.A. 26:13-4. Investigation of incident, imminent threat; reporting requirements](26-13-4.md) · 674 words
+- [N.J.S.A. 26:13-5. Duties of commissioner relative to public health emergency](26-13-5.md) · 178 words
+- [N.J.S.A. 26:13-6. Emergency Health Care Provider Registry](26-13-6.md) · 503 words
+- [N.J.S.A. 26:13-7. Actions during state of public health emergency, coordination](26-13-7.md) · 513 words
+- [N.J.S.A. 26:13-8. Powers of commissioner relative to facilities, property; hearing](26-13-8.md) · 410 words
+- [N.J.S.A. 26:13-9. Powers of commissioner relative to health care, other facilities, property, roads, public areas](26-13-9.md) · 845 words
+- [N.J.S.A. 26:13-10. Powers of commissioner relative to safe disposal of infectious waste](26-13-10.md) · 369 words
+- [N.J.S.A. 26:13-11. Powers of commissioner relative to medications, medical supplies; rationing](26-13-11.md) · 175 words
+- [N.J.S.A. 26:13-12. Measures to prevent transmission, exposure](26-13-12.md) · 48 words
+- [N.J.S.A. 26:13-13. Orders to submit specimen for diagnostic purposes](26-13-13.md) · 252 words
+- [N.J.S.A. 26:13-14. Powers of commissioner during public health emergency](26-13-14.md) · 268 words
+- [N.J.S.A. 26:13-15. Isolation, quarantine procedures](26-13-15.md) · 1,612 words
+- [N.J.S.A. 26:13-16. Reinstatement of employment after isolation, quarantine](26-13-16.md) · 385 words
+- [N.J.S.A. 26:13-17. Access to medical information](26-13-17.md) · 378 words
+- [N.J.S.A. 26:13-17.1. Information disseminated during times of public health emergencies](26-13-17.1.md) · 93 words
+- [N.J.S.A. 26:13-18. Emergency powers regarding health care personnel](26-13-18.md) · 502 words
+- [N.J.S.A. 26:13-19. Definitions relative to, and immunity from liability](26-13-19.md) · 773 words
+- [N.J.S.A. 26:13-20. Protective action relative to radiological emergency, conditions](26-13-20.md) · 111 words
+- [N.J.S.A. 26:13-21. LINCS agencies to serve as planning, coordinating agency for local government entity](26-13-21.md) · 331 words
+- [N.J.S.A. 26:13-22. Definitions relative to biological agents, Biological Agent Registry](26-13-22.md) · 984 words
+- [N.J.S.A. 26:13-23. New Jersey Vaccine Education and Prioritization Plan](26-13-23.md) · 332 words
+- [N.J.S.A. 26:13-24. State Public Health Emergency Claim Reimbursement Board](26-13-24.md) · 362 words
+- [N.J.S.A. 26:13-25. Claims for reimbursement](26-13-25.md) · 448 words
+- [N.J.S.A. 26:13-26. Material not considered public, government record](26-13-26.md) · 39 words
+- [N.J.S.A. 26:13-27. Power of enforcement](26-13-27.md) · 28 words
+- [N.J.S.A. 26:13-28. Laws, regulations not preempted by act](26-13-28.md) · 52 words
+- [N.J.S.A. 26:13-29. Additional powers of Chief State Medical Examiner](26-13-29.md) · 27 words
+- [N.J.S.A. 26:13-30. Construction of act relative to Highway Traffic Safety Act](26-13-30.md) · 31 words
+- [N.J.S.A. 26:13-31. Guidelines for health care, social services resources offered at emergency warming centers during a Code Blue alert](26-13-31.md) · 270 words
+- [N.J.S.A. 26:13-32. Expiration of certain executive orders](26-13-32.md) · 266 words
+- [N.J.S.A. 26:13-33. Civil, criminal liability; expiration](26-13-33.md) · 202 words
+- [N.J.S.A. 26:13-34. Expiration of orders, directives, waivers issued due to public health emergency](26-13-34.md) · 355 words
+- [N.J.S.A. 26:13-35. Certain powers undiminished, impaired by termination of public health emergency](26-13-35.md) · 171 words
+- [N.J.S.A. 26:13-36. Authority relative to termination of public health emergency](26-13-36.md) · 225 words

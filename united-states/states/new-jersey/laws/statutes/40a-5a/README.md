@@ -1,0 +1,42 @@
+# N.J.S.A. 40A:5A
+
+New Jersey Statutes, Title 40A. Municipalities And Counties, chapter 5A. Code id: `us-nj/statutes`. 38 sections, 8,939 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40A:5A-1. Short title](40A-5A-1.md) · 16 words
+- [N.J.S.A. 40A:5A-2. Legislative findings and declarations](40A-5A-2.md) · 250 words
+- [N.J.S.A. 40A:5A-3. Definitions](40A-5A-3.md) · 333 words
+- [N.J.S.A. 40A:5A-4. Local authorities; creation; application for approval](40A-5A-4.md) · 272 words
+- [N.J.S.A. 40A:5A-5. Approval or disapproval of application](40A-5A-5.md) · 210 words
+- [N.J.S.A. 40A:5A-6. Review of financing](40A-5A-6.md) · 401 words
+- [N.J.S.A. 40A:5A-6.1. Financing cost estimate submitted by authority](40A-5A-6.1.md) · 100 words
+- [N.J.S.A. 40A:5A-7. Hearings; findings](40A-5A-7.md) · 384 words
+- [N.J.S.A. 40A:5A-8. Recommendations](40A-5A-8.md) · 218 words
+- [N.J.S.A. 40A:5A-9. Authorization for local units to incur indebtedness and issue obligations](40A-5A-9.md) · 148 words
+- [N.J.S.A. 40A:5A-10. Submission of budget](40A-5A-10.md) · 645 words
+- [N.J.S.A. 40A:5A-10.1. Periodic study of adequacy, reasonableness for certain charges](40A-5A-10.1.md) · 267 words
+- [N.J.S.A. 40A:5A-11. Approval of budget](40A-5A-11.md) · 378 words
+- [N.J.S.A. 40A:5A-11.1. "Local authority."](40A-5A-11.1.md) · 254 words
+- [N.J.S.A. 40A:5A-12. Funding of deficit](40A-5A-12.md) · 216 words
+- [N.J.S.A. 40A:5A-12.1. Local authorities, certain, appropriation, transfer of surplus funds to local units](40A-5A-12.1.md) · 96 words
+- [N.J.S.A. 40A:5A-13. Authority temporary funding notes](40A-5A-13.md) · 256 words
+- [N.J.S.A. 40A:5A-14. Deficit funding notes](40A-5A-14.md) · 218 words
+- [N.J.S.A. 40A:5A-15. Annual audit](40A-5A-15.md) · 183 words
+- [N.J.S.A. 40A:5A-16. Synopsis of audit; publication](40A-5A-16.md) · 46 words
+- [N.J.S.A. 40A:5A-17. Certification of review of audit](40A-5A-17.md) · 110 words
+- [N.J.S.A. 40A:5A-17.1. Authority, certain, maintenance of Internet website, webpage; contents](40A-5A-17.1.md) · 379 words
+- [N.J.S.A. 40A:5A-18. Financial difficulty of authority; hearing; audit or investigation](40A-5A-18.md) · 93 words
+- [N.J.S.A. 40A:5A-19. Order implementing financial plan to alleviate financial difficulties](40A-5A-19.md) · 209 words
+- [N.J.S.A. 40A:5A-20. Dissolution of authority by local unit](40A-5A-20.md) · 1,042 words
+- [N.J.S.A. 40A:5A-20.1. Appropriation of certain funds](40A-5A-20.1.md) · 137 words
+- [N.J.S.A. 40A:5A-21. Ordering of dissolution](40A-5A-21.md) · 174 words
+- [N.J.S.A. 40A:5A-22. Papers connected with, used or filed with authority considered public records](40A-5A-22.md) · 59 words
+- [N.J.S.A. 40A:5A-23. Examination of accounts and books by state auditor](40A-5A-23.md) · 33 words
+- [N.J.S.A. 40A:5A-24. Temporary obligations](40A-5A-24.md) · 255 words
+- [N.J.S.A. 40A:5A-25. Increases in charges of utility when faced with financial difficulties; hearing](40A-5A-25.md) · 158 words
+- [N.J.S.A. 40A:5A-26. Rules and regulations; inapplicability of act to powers of local finance board under P.L.1947, c. 151](40A-5A-26.md) · 57 words
+- [N.J.S.A. 40A:5A-27. Actions to be consistent with bond resolution, service contract](40A-5A-27.md) · 37 words
+- [N.J.S.A. 40A:5A-28. Definitions relative to public utilities](40A-5A-28.md) · 204 words
+- [N.J.S.A. 40A:5A-29. Winter Termination Program, established](40A-5A-29.md) · 380 words
+- [N.J.S.A. 40A:5A-30. Rules, regulations](40A-5A-30.md) · 42 words
+- [N.J.S.A. 40A:5A-31. Summer Termination Program, Department of Community Affairs, definitions](40A-5A-31.md) · 638 words
+- [N.J.S.A. 40A:5A-32. Rules, regulations](40A-5A-32.md) · 41 words

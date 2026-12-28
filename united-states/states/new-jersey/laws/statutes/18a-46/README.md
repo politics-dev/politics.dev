@@ -1,0 +1,103 @@
+# N.J.S.A. 18A:46
+
+New Jersey Statutes, Title 18A. Education, chapter 46. Code id: `us-nj/statutes`. 99 sections, 16,886 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:46-1. Definitions](18A-46-1.md) · 87 words
+- [N.J.S.A. 18A:46-1.1. Burden of proof, production on school district relative to special education due process hearings](18A-46-1.1.md) · 77 words
+- [N.J.S.A. 18A:46-1.2. Database relative to legal decisions concerning special education to be available on website](18A-46-1.2.md) · 201 words
+- [N.J.S.A. 18A:46-1.3. Due process hearing request, filing deadline](18A-46-1.3.md) · 610 words
+- [N.J.S.A. 18A:46-1.4. Written statement regarding review of Individualized Education Program](18A-46-1.4.md) · 221 words
+- [N.J.S.A. 18A:46-2. Coordination, administration of special educational services](18A-46-2.md) · 213 words
+- [N.J.S.A. 18A:46-2.1. Legislative findings](18A-46-2.1.md) · 106 words
+- [N.J.S.A. 18A:46-2.2. Coordinator for persons who are deaf or have a hearing impairment](18A-46-2.2.md) · 21 words
+- [N.J.S.A. 18A:46-2.3. Duties](18A-46-2.3.md) · 43 words
+- [N.J.S.A. 18A:46-2.4. Office of the Special Education Ombudsman](18A-46-2.4.md) · 123 words
+- [N.J.S.A. 18A:46-2.5. Duties](18A-46-2.5.md) · 335 words
+- [N.J.S.A. 18A:46-2.6. Annual report](18A-46-2.6.md) · 54 words
+- [N.J.S.A. 18A:46-2.7. Short title](18A-46-2.7.md) · 18 words
+- [N.J.S.A. 18A:46-2.8. "Deaf Student's Bill of Rights."](18A-46-2.8.md) · 667 words
+- [N.J.S.A. 18A:46-2.9. Construction of act](18A-46-2.9.md) · 49 words
+- [N.J.S.A. 18A:46-2.10. Working Group on Deaf Education](18A-46-2.10.md) · 443 words
+- [N.J.S.A. 18A:46-2.11. Duty of the working group](18A-46-2.11.md) · 143 words
+- [N.J.S.A. 18A:46-2.12. Development of parent resource guide](18A-46-2.12.md) · 267 words
+- [N.J.S.A. 18A:46-2.13. Development of guidance regarding early intervention assessments](18A-46-2.13.md) · 119 words
+- [N.J.S.A. 18A:46-2.14. Implementation of methods, collection, reporting of data](18A-46-2.14.md) · 59 words
+- [N.J.S.A. 18A:46-2.15. Unique needs, students, documentation maintained in student records, safe participation in school fire, security drills; written plan, accommodations](18A-46-2.15.md) · 286 words
+- [N.J.S.A. 18A:46-3. Establishment of department of child study](18A-46-3.md) · 214 words
+- [N.J.S.A. 18A:46-3.1. Regional consultants for children who are deaf or have a hearing impairment](18A-46-3.1.md) · 66 words
+- [N.J.S.A. 18A:46-4. Terms; salaries; supervisor's expense; state aid](18A-46-4.md) · 139 words
+- [N.J.S.A. 18A:46-5. Functions of child study teams](18A-46-5.md) · 141 words
+- [N.J.S.A. 18A:46-5.1. Basic child study team services; provision by boards of education and state operated programs](18A-46-5.1.md) · 117 words
+- [N.J.S.A. 18A:46-5.2. Participation by parent or guardian](18A-46-5.2.md) · 35 words
+- [N.J.S.A. 18A:46-6. Identification of children with disabilities](18A-46-6.md) · 219 words
+- [N.J.S.A. 18A:46-6.1. Providers of services for children with disabilities aged 3 through 5](18A-46-6.1.md) · 101 words
+- [N.J.S.A. 18A:46-6.3. Provision of education, related services to students with disabilities](18A-46-6.3.md) · 1,068 words
+- [N.J.S.A. 18A:46-7. Reports of children with disabilities](18A-46-7.md) · 114 words
+- [N.J.S.A. 18A:46-7.1. Copies of chapter 46 of title 18A, guidelines, distributed annually to parents of children with disabilities](18A-46-7.1.md) · 112 words
+- [N.J.S.A. 18A:46-7.2. DOE to disseminate information on adult services to parents of special education recipients](18A-46-7.2.md) · 113 words
+- [N.J.S.A. 18A:46-7.3. Designation of disability services resource in high school for parents](18A-46-7.3.md) · 125 words
+- [N.J.S.A. 18A:46-7.4. Posting of timeline](18A-46-7.4.md) · 27 words
+- [N.J.S.A. 18A:46-8. Examination, classification of children residing in the district](18A-46-8.md) · 270 words
+- [N.J.S.A. 18A:46-9. Classification of children having an intellectual disability](18A-46-9.md) · 185 words
+- [N.J.S.A. 18A:46-10. Classification of children needing special education services](18A-46-10.md) · 140 words
+- [N.J.S.A. 18A:46-11. Psychological and other examinations](18A-46-11.md) · 76 words
+- [N.J.S.A. 18A:46-12. Approval of clinics](18A-46-12.md) · 43 words
+- [N.J.S.A. 18A:46-13. Types of facilities and programs](18A-46-13.md) · 220 words
+- [N.J.S.A. 18A:46-13.1. Disabled students, certain, participation in interscholastic athletic programs](18A-46-13.1.md) · 89 words
+- [N.J.S.A. 18A:46-13.2. Findings, declarations relative to the use of service animals by certain students](18A-46-13.2.md) · 122 words
+- [N.J.S.A. 18A:46-13.3. Permitted access for service animals](18A-46-13.3.md) · 204 words
+- [N.J.S.A. 18A:46-13.4. Definitions relative to use of physical restraint, seclusion techniques on students with disabilities](18A-46-13.4.md) · 91 words
+- [N.J.S.A. 18A:46-13.5. Use of physical restraint on students with disabilities](18A-46-13.5.md) · 324 words
+- [N.J.S.A. 18A:46-13.6. Use of seclusion techniques on students with disabilities](18A-46-13.6.md) · 207 words
+- [N.J.S.A. 18A:46-13.7. Guidelines, review process](18A-46-13.7.md) · 123 words
+- [N.J.S.A. 18A:46-14. Enumeration of facilities and programs](18A-46-14.md) · 620 words
+- [N.J.S.A. 18A:46-15. Approval of special facilities and education programs](18A-46-15.md) · 310 words
+- [N.J.S.A. 18A:46-18.2. Definitions](18A-46-18.2.md) · 105 words
+- [N.J.S.A. 18A:46-18.3. Notice to parents, guardians](18A-46-18.3.md) · 382 words
+- [N.J.S.A. 18A:46-18.4. Recommendation for adult educational services](18A-46-18.4.md) · 269 words
+- [N.J.S.A. 18A:46-18.5. Annual report](18A-46-18.5.md) · 100 words
+- [N.J.S.A. 18A:46-18.6. Rules, regulations](18A-46-18.6.md) · 55 words
+- [N.J.S.A. 18A:46-19. Additional reports](18A-46-19.md) · 36 words
+- [N.J.S.A. 18A:46-19.1. Legislative findings and determinations](18A-46-19.1.md) · 138 words
+- [N.J.S.A. 18A:46-19.2. Definitions](18A-46-19.2.md) · 70 words
+- [N.J.S.A. 18A:46-19.3. Provision of facilities and programs pursuant to chapter 46; application only to public school pupils; exception](18A-46-19.3.md) · 37 words
+- [N.J.S.A. 18A:46-19.4. Provision for speech language specialist](18A-46-19.4.md) · 40 words
+- [N.J.S.A. 18A:46-19.5. Services to students in nonpublic schools](18A-46-19.5.md) · 41 words
+- [N.J.S.A. 18A:46-19.6. Transportation to location or maintenance of vehicular classrooms to obtain services; payment of cost](18A-46-19.6.md) · 70 words
+- [N.J.S.A. 18A:46-19.7. Contracting for examination, classification, speech correction services](18A-46-19.7.md) · 72 words
+- [N.J.S.A. 18A:46-19.8. Estimated cost of services; inclusion in budget; State aid](18A-46-19.8.md) · 710 words
+- [N.J.S.A. 18A:46-19.8a. Process for reimbursement](18A-46-19.8a.md) · 388 words
+- [N.J.S.A. 18A:46-19.9. Severability](18A-46-19.9.md) · 51 words
+- [N.J.S.A. 18A:46-19.10. Certain state funds excluded from minimum funding requirement calculation under IDEA](18A-46-19.10.md) · 57 words
+- [N.J.S.A. 18A:46-20. Receiving pupils from outside district; establishment of facilities](18A-46-20.md) · 79 words
+- [N.J.S.A. 18A:46-21. Tuition for pupils with disabilities](18A-46-21.md) · 74 words
+- [N.J.S.A. 18A:46-21.1. Private school for students with disabilities, eligibility for aid](18A-46-21.1.md) · 495 words
+- [N.J.S.A. 18A:46-22. Withdrawal of pupils by sending districts](18A-46-22.md) · 102 words
+- [N.J.S.A. 18A:46-23. Transportation of children with disabilities, State aid](18A-46-23.md) · 221 words
+- [N.J.S.A. 18A:46-24. Agreements for joint facilities, etc.; approval by commissioner](18A-46-24.md) · 96 words
+- [N.J.S.A. 18A:46-29. County special services school district](18A-46-29.md) · 142 words
+- [N.J.S.A. 18A:46-30. Rules and regulations](18A-46-30.md) · 21 words
+- [N.J.S.A. 18A:46-31. Powers, duties of special services school district board of education](18A-46-31.md) · 712 words
+- [N.J.S.A. 18A:46-32. Approval of program and courses of study](18A-46-32.md) · 37 words
+- [N.J.S.A. 18A:46-33. Priority of types of courses of study](18A-46-33.md) · 88 words
+- [N.J.S.A. 18A:46-34. School year](18A-46-34.md) · 19 words
+- [N.J.S.A. 18A:46-35. Board of education; composition; terms; vacancies](18A-46-35.md) · 224 words
+- [N.J.S.A. 18A:46-36. Qualifications of board members](18A-46-36.md) · 64 words
+- [N.J.S.A. 18A:46-37. Organization](18A-46-37.md) · 35 words
+- [N.J.S.A. 18A:46-38. Designation and powers of board of education](18A-46-38.md) · 141 words
+- [N.J.S.A. 18A:46-39. Board of school estimate](18A-46-39.md) · 142 words
+- [N.J.S.A. 18A:46-40. Estimate of general fund expenses](18A-46-40.md) · 65 words
+- [N.J.S.A. 18A:46-41. Appropriation for current expenses](18A-46-41.md) · 185 words
+- [N.J.S.A. 18A:46-42. Bonds, appropriation for land or buildings](18A-46-42.md) · 294 words
+- [N.J.S.A. 18A:46-43. Rights and privileges of teachers, principals and employees](18A-46-43.md) · 51 words
+- [N.J.S.A. 18A:46-45. Advisory committee](18A-46-45.md) · 99 words
+- [N.J.S.A. 18A:46-46. Treasurer of board of education](18A-46-46.md) · 51 words
+- [N.J.S.A. 18A:46-47. Establishment of one board of education for county special services, vocational school district](18A-46-47.md) · 468 words
+- [N.J.S.A. 18A:46-48. Existing boards dissolved](18A-46-48.md) · 51 words
+- [N.J.S.A. 18A:46-49. Annual organization](18A-46-49.md) · 82 words
+- [N.J.S.A. 18A:46-50. Certain school districts remain independent](18A-46-50.md) · 71 words
+- [N.J.S.A. 18A:46-51. Employees transferred to consolidated school board](18A-46-51.md) · 122 words
+- [N.J.S.A. 18A:46-52. Maintenance of collective bargaining unit, representatives](18A-46-52.md) · 73 words
+- [N.J.S.A. 18A:46-53. Reference to consolidated board](18A-46-53.md) · 61 words
+- [N.J.S.A. 18A:46-54. Regulations requiring plan to establish stability in special education programming](18A-46-54.md) · 113 words
+- [N.J.S.A. 18A:46-55. Regulations incorporating definition of dyslexia](18A-46-55.md) · 30 words

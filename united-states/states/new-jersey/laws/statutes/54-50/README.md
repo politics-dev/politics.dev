@@ -1,0 +1,63 @@
+# N.J.S.A. 54:50
+
+New Jersey Statutes, Title 54. Taxation, chapter 50. Code id: `us-nj/statutes`. 59 sections, 16,995 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 54:50-1. General powers of commissioner](54-50-1.md) · 33 words
+- [N.J.S.A. 54:50-2. Examination, investigation](54-50-2.md) · 284 words
+- [N.J.S.A. 54:50-2.1. Agent of taxpayer; written authorization; display to representative of division of taxation](54-50-2.1.md) · 93 words
+- [N.J.S.A. 54:50-2.2. Taxpayer interview](54-50-2.2.md) · 209 words
+- [N.J.S.A. 54:50-3. Hearings](54-50-3.md) · 66 words
+- [N.J.S.A. 54:50-4. Issuance of subpoenas; fees](54-50-4.md) · 123 words
+- [N.J.S.A. 54:50-5. Procedure to compel witnesses to attend and to testify](54-50-5.md) · 61 words
+- [N.J.S.A. 54:50-6. Service of notice](54-50-6.md) · 363 words
+- [N.J.S.A. 54:50-6.1. Notices of assessment, rights of taxpayers](54-50-6.1.md) · 126 words
+- [N.J.S.A. 54:50-7. Commissioner's records; authentication; fee](54-50-7.md) · 105 words
+- [N.J.S.A. 54:50-8. Confidentiality](54-50-8.md) · 546 words
+- [N.J.S.A. 54:50-9. Certain officers entitled to examine records](54-50-9.md) · 1,311 words
+- [N.J.S.A. 54:50-9.1. Report to aid study of past, present discrimination in State employment and contracting, tax information, certain](54-50-9.1.md) · 574 words
+- [N.J.S.A. 54:50-10. Reports preserved for two years](54-50-10.md) · 26 words
+- [N.J.S.A. 54:50-12. Definitions](54-50-12.md) · 85 words
+- [N.J.S.A. 54:50-13. Merger, consolidations; dissolutions; conditions](54-50-13.md) · 244 words
+- [N.J.S.A. 54:50-14. Certificates, various; Secretary of State's duties](54-50-14.md) · 167 words
+- [N.J.S.A. 54:50-15. Issuance of tax certificate](54-50-15.md) · 277 words
+- [N.J.S.A. 54:50-16. Required evidence](54-50-16.md) · 72 words
+- [N.J.S.A. 54:50-17. Undertaking, certification executed under oath](54-50-17.md) · 47 words
+- [N.J.S.A. 54:50-18. Personal liability for violations or false certification](54-50-18.md) · 136 words
+- [N.J.S.A. 54:50-19. Repeals](54-50-19.md) · 15 words
+- [N.J.S.A. 54:50-20. Tax preparer to sign return, provide tax identification number](54-50-20.md) · 170 words
+- [N.J.S.A. 54:50-21. Failure to follow provisions of State Tax Uniform Procedure Law](54-50-21.md) · 90 words
+- [N.J.S.A. 54:50-22. Reproduction admissible in evidence](54-50-22.md) · 203 words
+- [N.J.S.A. 54:50-23. Write off of debts classified uncollectible](54-50-23.md) · 74 words
+- [N.J.S.A. 54:50-24. Definitions relative to State agency information](54-50-24.md) · 306 words
+- [N.J.S.A. 54:50-25. Information required by State agency](54-50-25.md) · 317 words
+- [N.J.S.A. 54:50-26. Information furnished by State agency](54-50-26.md) · 211 words
+- [N.J.S.A. 54:50-26.1. Preliminary notice to business entity](54-50-26.1.md) · 230 words
+- [N.J.S.A. 54:50-26.2. Responsibility of State agency concerning identification of licensees](54-50-26.2.md) · 86 words
+- [N.J.S.A. 54:50-26.3. Review, verification of tax compliance status](54-50-26.3.md) · 572 words
+- [N.J.S.A. 54:50-27. Information, report not government record, confidentiality](54-50-27.md) · 88 words
+- [N.J.S.A. 54:50-28. Issuance of alcoholic beverage retail licensee clearance certificate, conditions](54-50-28.md) · 681 words
+- [N.J.S.A. 54:50-29. Authority to sell, transfer, assign right, title, interest in State tax indebtedness, taxpayer rights](54-50-29.md) · 374 words
+- [N.J.S.A. 54:50-30. Sale, transfer, assignment to highest bidder](54-50-30.md) · 140 words
+- [N.J.S.A. 54:50-31. Entitlement to remedies](54-50-31.md) · 88 words
+- [N.J.S.A. 54:50-32. Provision of taxpayer information, confidentiality](54-50-32.md) · 176 words
+- [N.J.S.A. 54:50-33. Warrant of satisfaction](54-50-33.md) · 49 words
+- [N.J.S.A. 54:50-34. Deposit of proceeds](54-50-34.md) · 112 words
+- [N.J.S.A. 54:50-35. Authority of director](54-50-35.md) · 53 words
+- [N.J.S.A. 54:50-36. Immunity from damages](54-50-36.md) · 66 words
+- [N.J.S.A. 54:50-37. Definitions relative to reporting of certain account information by financial institutions; report requirements](54-50-37.md) · 573 words
+- [N.J.S.A. 54:50-38. Notification to director of proposed sale, transfer, assignment of assets; claim for State taxes; exemptions](54-50-38.md) · 1,292 words
+- [N.J.S.A. 54:50-39. Tax clearance certificate required for certain awards; incentive](54-50-39.md) · 1,007 words
+- [N.J.S.A. 54:50-40. Definitions regarding certain tax, fee, and business registration requirement exclusions](54-50-40.md) · 410 words
+- [N.J.S.A. 54:50-41. Out-of-State businesses and employees performing disaster or emergency related work; taxation, registration, licensing](54-50-41.md) · 329 words
+- [N.J.S.A. 54:50-42. Payment of State and local transaction taxes, fees; exception](54-50-42.md) · 100 words
+- [N.J.S.A. 54:50-43. Out-of-State business and employees remaining after disaster period; taxes](54-50-43.md) · 62 words
+- [N.J.S.A. 54:50-44. Written statement of out-of-State business](54-50-44.md) · 304 words
+- [N.J.S.A. 54:50-45. Compliance with registration, licensing, and filing requirements](54-50-45.md) · 59 words
+- [N.J.S.A. 54:50-46. Rules, regulations](54-50-46.md) · 100 words
+- [N.J.S.A. 54:50-47. Definitions](54-50-47.md) · 1,119 words
+- [N.J.S.A. 54:50-48. Adjustment reports, federal taxable income, general](54-50-48.md) · 182 words
+- [N.J.S.A. 54:50-49. Adjustment reports, partnership-level audit, administrative adjustment request](54-50-49.md) · 1,598 words
+- [N.J.S.A. 54:50-50. Assessment, additional tax, interest, penalties](54-50-50.md) · 329 words
+- [N.J.S.A. 54:50-51. Estimated payments, pending audit](54-50-51.md) · 161 words
+- [N.J.S.A. 54:50-52. Tax refund, credit claims, federal adjustments](54-50-52.md) · 171 words
+- [N.J.S.A. 54:50-53. Adjustments after expiration, time extension](54-50-53.md) · 150 words

@@ -1,0 +1,53 @@
+# N.J.S.A. 2C:20
+
+New Jersey Statutes, Title 2C. The New Jersey Code Of Criminal Justice, chapter 20. Code id: `us-nj/statutes`. 49 sections, 17,158 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2C:20-1. Definitions](2C-20-1.md) · 1,534 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-1.1. Offense involving access device; presumption of unlawful purpose](2C-20-1.1.md) · 67 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-2. Consolidation of theft and computer criminal activity offenses](2C-20-2.md) · 976 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-2.1. Additional penalties for theft or unlawful taking of motor vehicle](2C-20-2.1.md) · 766 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-2.2. Additional fine for auto theft](2C-20-2.2.md) · 44 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-2.3. Theft from grave sites, certain; penalty](2C-20-2.3.md) · 169 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-2.4. Leader of cargo theft network](2C-20-2.4.md) · 618 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-2.5. Additional disposition for certain offenses; degree of crime, penalties](2C-20-2.5.md) · 229 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-2.6. Crimes involving theft from cargo carrier; degree of crime, penalties](2C-20-2.6.md) · 232 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-3. Theft by unlawful taking or disposition](2C-20-3.md) · 58 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-4. Theft by deception](2C-20-4.md) · 171 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-5. Theft by extortion](2C-20-5.md) · 225 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-6. Theft of property lost, mislaid, or delivered by mistake](2C-20-6.md) · 257 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-7. Receiving stolen property](2C-20-7.md) · 226 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-7.1. Fencing](2C-20-7.1.md) · 585 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-7.2. Notification of theft of scrap metal](2C-20-7.2.md) · 49 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-7.3. Fostering the sale of stolen property, parameters; definitions](2C-20-7.3.md) · 295 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-8. Theft of services](2C-20-8.md) · 1,524 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-9. Theft by failure to make required disposition of property received](2C-20-9.md) · 224 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-10. Unlawful taking of means of conveyance](2C-20-10.md) · 271 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-10.1. Theft of a motor vehicle](2C-20-10.1.md) · 166 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-10.2. Receiving a stolen motor vehicle](2C-20-10.2.md) · 241 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-10.3. Persistent stolen motor vehicle offender sentencing](2C-20-10.3.md) · 277 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-11. Shoplifting](2C-20-11.md) · 1,384 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-11.1. Guidelines for prosecution of shoplifting offenses](2C-20-11.1.md) · 37 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-11.2. Leader of organized retail theft enterprise](2C-20-11.2.md) · 314 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-11.3. Extended imprisonment if previously convicted on two or more separate offenses, retail theft](2C-20-11.3.md) · 311 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-12. Definitions for sections 2-4](2C-20-12.md) · 73 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-13. Concealment of material](2C-20-13.md) · 57 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-14. Detention on probable cause](2C-20-14.md) · 175 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-15. Sign required](2C-20-15.md) · 54 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-16. Operation of facility for sale of stolen automobile parts; penalties](2C-20-16.md) · 109 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-17. Use of juvenile in theft of automobiles, penalty](2C-20-17.md) · 160 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-18. Leader, auto theft trafficking network, penalty](2C-20-18.md) · 423 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-20. Civil actions](2C-20-20.md) · 180 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-21. Injunctive relief by state; other persons](2C-20-21.md) · 357 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-22. Estoppel](2C-20-22.md) · 81 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-23. Definitions](2C-20-23.md) · 689 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-24. Value of property or services; additional measures](2C-20-24.md) · 120 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-25. Computer criminal activity; degree of crime; sentencing](2C-20-25.md) · 821 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-31. Wrongful access, disclosure of information; degree of crime; sentencing](2C-20-31.md) · 187 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-31.1. Posting, information, certain, Internet; degree of crime](2C-20-31.1.md) · 755 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-33. Obtaining, copying, accessing program, software valued at $1,000 or less](2C-20-33.md) · 67 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-34. Situs of offense, determination](2C-20-34.md) · 91 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-35. Definitions](2C-20-35.md) · 161 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-36. Misuse of food stamp coupons, ATP card, benefit card, value equal or greater than $150](2C-20-36.md) · 171 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-37. Misuse of food stamp coupons, ATP card, benefit card, value less than $150](2C-20-37.md) · 166 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-38. Penalty for theft of electronic vehicle identification system transponder](2C-20-38.md) · 64 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:20-39. Participation in pyramid promotional scheme, crime, penalties](2C-20-39.md) · 947 words · featured: New Jersey Code of Criminal Justice

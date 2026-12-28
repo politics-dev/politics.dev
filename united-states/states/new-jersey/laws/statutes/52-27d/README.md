@@ -1,0 +1,908 @@
+# N.J.S.A. 52:27D
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 27D. Code id: `us-nj/statutes`. 904 sections, 238,341 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:27D-1. Establishment](52-27D-1.md) · 47 words
+- [N.J.S.A. 52:27D-2. Commissioner of community affairs; appointment; term; salary](52-27D-2.md) · 93 words
+- [N.J.S.A. 52:27D-3. Powers and duties of commissioner](52-27D-3.md) · 322 words
+- [N.J.S.A. 52:27D-3.1. Commissioner of Community Affairs to provide written notice of funding](52-27D-3.1.md) · 205 words
+- [N.J.S.A. 52:27D-3.2. Written notice of request for grant](52-27D-3.2.md) · 246 words
+- [N.J.S.A. 52:27D-3.3. Annual reports on local housing authorities](52-27D-3.3.md) · 336 words
+- [N.J.S.A. 52:27D-3.4. Report on violent crimes in certain types of housing](52-27D-3.4.md) · 313 words
+- [N.J.S.A. 52:27D-3.5. Notification of availability of earned income tax credit for recipients of certain rental assistance](52-27D-3.5.md) · 245 words
+- [N.J.S.A. 52:27D-3.6. Model notice](52-27D-3.6.md) · 49 words
+- [N.J.S.A. 52:27D-4. Assistant commissioners; appointment; salary; powers and duties](52-27D-4.md) · 128 words
+- [N.J.S.A. 52:27D-5. Designation of person to perform duties during absence, disability, death or resignation of commissioner; approval by governor](52-27D-5.md) · 125 words
+- [N.J.S.A. 52:27D-6. Organization of department](52-27D-6.md) · 128 words
+- [N.J.S.A. 52:27D-7. New Jersey office of economic opportunity continued in department of community affairs](52-27D-7.md) · 191 words
+- [N.J.S.A. 52:27D-8. Transfer of powers and duties exercised by commissioner of conservation and economic development](52-27D-8.md) · 83 words
+- [N.J.S.A. 52:27D-9. Additional powers and duties](52-27D-9.md) · 269 words
+- [N.J.S.A. 52:27D-9a. Preference to be established for municipalities that amended development regulations, Community Affairs; definitions](52-27D-9a.md) · 666 words
+- [N.J.S.A. 52:27D-9b. Report to the Legislature, Governor, Community Affairs, Transportation Commissioners](52-27D-9b.md) · 87 words
+- [N.J.S.A. 52:27D-9.1. Educational program concerning rights of grandparents](52-27D-9.1.md) · 62 words
+- [N.J.S.A. 52:27D-9.2. Development of program; consultation with courts and bar association](52-27D-9.2.md) · 52 words
+- [N.J.S.A. 52:27D-9.3. Regulations](52-27D-9.3.md) · 33 words
+- [N.J.S.A. 52:27D-9.4. Schedule, toll-free telephone number, online application, established, Low Income Home Energy Assistance Program, receipt of benefits](52-27D-9.4.md) · 562 words
+- [N.J.S.A. 52:27D-9.5. Memorandum of understanding, utility assistance program, Division of Housing and Community Resources, consolidated application portal](52-27D-9.5.md) · 295 words
+- [N.J.S.A. 52:27D-10. Grants; approval; expenditures](52-27D-10.md) · 133 words
+- [N.J.S.A. 52:27D-10.1. Computerized communication network fees, exceptions](52-27D-10.1.md) · 161 words
+- [N.J.S.A. 52:27D-10.2. Definitions relative to Smart Growth Ombudsman](52-27D-10.2.md) · 376 words
+- [N.J.S.A. 52:27D-10.3. Smart Growth Ombudsman in DCA](52-27D-10.3.md) · 163 words
+- [N.J.S.A. 52:27D-10.4. Duties of Smart Growth Ombudsman](52-27D-10.4.md) · 548 words
+- [N.J.S.A. 52:27D-10.5. Definitions relative to smart growth in DCA and expedited permits](52-27D-10.5.md) · 260 words
+- [N.J.S.A. 52:27D-10.6. Division of Smart Growth established in DCA](52-27D-10.6.md) · 1,251 words
+- [N.J.S.A. 52:27D-12. Compensation of council members](52-27D-12.md) · 32 words
+- [N.J.S.A. 52:27D-13. Duties of council](52-27D-13.md) · 50 words
+- [N.J.S.A. 52:27D-14. Meetings](52-27D-14.md) · 40 words
+- [N.J.S.A. 52:27D-15. Furnishing equipment and staff for council](52-27D-15.md) · 32 words
+- [N.J.S.A. 52:27D-16. Office of community services; director; appointment; salary; duties](52-27D-16.md) · 100 words
+- [N.J.S.A. 52:27D-17. Powers and duties of office of community services](52-27D-17.md) · 224 words
+- [N.J.S.A. 52:27D-18. Division of local government continued as division of local finance](52-27D-18.md) · 181 words
+- [N.J.S.A. 52:27D-18.1. Local finance board; members](52-27D-18.1.md) · 86 words
+- [N.J.S.A. 52:27D-18.2. Rules, regulations promulgated by Local Finance Board; efficiency benchmarks](52-27D-18.2.md) · 342 words
+- [N.J.S.A. 52:27D-18.3. Posting of certain property tax, budget data on Internet web page](52-27D-18.3.md) · 449 words
+- [N.J.S.A. 52:27D-18.4. Extension of certain interest free periods relative to payment of taxes](52-27D-18.4.md) · 768 words
+- [N.J.S.A. 52:27D-18.5. Extension of certification renewal periods](52-27D-18.5.md) · 264 words
+- [N.J.S.A. 52:27D-18.6. Extension of term of acting municipal clerk](52-27D-18.6.md) · 148 words
+- [N.J.S.A. 52:27D-18.7. Extension of term as temporary chief financial officer](52-27D-18.7.md) · 159 words
+- [N.J.S.A. 52:27D-18.8. Extension of term as county temporary chief financial officer](52-27D-18.8.md) · 159 words
+- [N.J.S.A. 52:27D-18.9. Extension of term as municipal temporary principal public works manager](52-27D-18.9.md) · 136 words
+- [N.J.S.A. 52:27D-18.10. Extension of term as temporary purchasing agent for contracting unit](52-27D-18.10.md) · 157 words
+- [N.J.S.A. 52:27D-18.11. Conducting public meeting remotely under certain circumstances](52-27D-18.11.md) · 245 words
+- [N.J.S.A. 52:27D-19. Director of division of local finance; appointment; salary; duties](52-27D-19.md) · 184 words
+- [N.J.S.A. 52:27D-20. Chairman of local finance board](52-27D-20.md) · 23 words
+- [N.J.S.A. 52:27D-20.1. Contracts for third-party disbursement services, permitted](52-27D-20.1.md) · 77 words
+- [N.J.S.A. 52:27D-21. Transfer of powers and duties relating to housing and urban renewal of division of resource development and of commissioner of conservation and economic development](52-27D-21.md) · 138 words
+- [N.J.S.A. 52:27D-22. Transfer of public housing and development authority and state housing council](52-27D-22.md) · 179 words
+- [N.J.S.A. 52:27D-23. Bureau and board of tenement house supervision continued as board of housing inspection](52-27D-23.md) · 260 words
+- [N.J.S.A. 52:27D-24. Transfer of office of supervisor of hotel fire safety; appointment of supervisor; compensation](52-27D-24.md) · 196 words
+- [N.J.S.A. 52:27D-25. Director of division of housing and urban renewal; appointment; salary; duties](52-27D-25.md) · 102 words
+- [N.J.S.A. 52:27D-25a. Definitions](52-27D-25a.md) · 54 words
+- [N.J.S.A. 52:27D-25b. Division of Fire Safety](52-27D-25b.md) · 56 words
+- [N.J.S.A. 52:27D-25b1. Thermal imaging camera grant program](52-27D-25b1.md) · 186 words
+- [N.J.S.A. 52:27D-25c. Director](52-27D-25c.md) · 86 words
+- [N.J.S.A. 52:27D-25d. Powers, duties](52-27D-25d.md) · 246 words
+- [N.J.S.A. 52:27D-25d1. Public school fire data](52-27D-25d1.md) · 41 words
+- [N.J.S.A. 52:27D-25d2. Annual report on school fires](52-27D-25d2.md) · 27 words
+- [N.J.S.A. 52:27D-25d3. Burn patient arson registry, establishment; review](52-27D-25d3.md) · 242 words
+- [N.J.S.A. 52:27D-25d4. Rules, regulations](52-27D-25d4.md) · 168 words
+- [N.J.S.A. 52:27D-25d5. Information in registry, protected](52-27D-25d5.md) · 40 words
+- [N.J.S.A. 52:27D-25e. Fire safety commission](52-27D-25e.md) · 762 words
+- [N.J.S.A. 52:27D-25f. Personnel transferred](52-27D-25f.md) · 83 words
+- [N.J.S.A. 52:27D-25g. Report on inclusion of bureau as division in department](52-27D-25g.md) · 50 words
+- [N.J.S.A. 52:27D-25h. Transfer of bureau, functions, powers, duties to Division of Fire Safety](52-27D-25h.md) · 115 words
+- [N.J.S.A. 52:27D-25i. Definitions relative to fire service training](52-27D-25i.md) · 142 words
+- [N.J.S.A. 52:27D-25j. Fire service instructor; training programs; certification](52-27D-25j.md) · 125 words
+- [N.J.S.A. 52:27D-25k. Rules, regulations on incident management](52-27D-25k.md) · 24 words
+- [N.J.S.A. 52:27D-25l. Fire training activities; permit program, regulations](52-27D-25l.md) · 239 words
+- [N.J.S.A. 52:27D-25m. Compliance orders; violations](52-27D-25m.md) · 107 words
+- [N.J.S.A. 52:27D-25n. Definitions relative to fire protection equipment](52-27D-25n.md) · 1,014 words
+- [N.J.S.A. 52:27D-25o. "Fire Protection Equipment Advisory Committee"](52-27D-25o.md) · 452 words
+- [N.J.S.A. 52:27D-25p. Powers, duties of commissioner](52-27D-25p.md) · 265 words
+- [N.J.S.A. 52:27D-25q. Certification required for fire protection contractors](52-27D-25q.md) · 1,308 words
+- [N.J.S.A. 52:27D-25r. Requirements to engage in fire protection equipment business](52-27D-25r.md) · 43 words
+- [N.J.S.A. 52:27D-25s. Application for certificate](52-27D-25s.md) · 143 words
+- [N.J.S.A. 52:27D-25t. Qualifications for applicants](52-27D-25t.md) · 101 words
+- [N.J.S.A. 52:27D-25u. Issuance of certificates](52-27D-25u.md) · 172 words
+- [N.J.S.A. 52:27D-25v. Requirements for certificate holder to do business](52-27D-25v.md) · 209 words
+- [N.J.S.A. 52:27D-25w. Responsibility for employees](52-27D-25w.md) · 43 words
+- [N.J.S.A. 52:27D-25x. Liability for employee](52-27D-25x.md) · 60 words
+- [N.J.S.A. 52:27D-25y. Licensure from other jurisdiction valid](52-27D-25y.md) · 64 words
+- [N.J.S.A. 52:27D-25z. Commercial general liability insurance](52-27D-25z.md) · 46 words
+- [N.J.S.A. 52:27D-25aa. Refusal to admit person to examination, suspension, revocation of certificate, grounds](52-27D-25aa.md) · 564 words
+- [N.J.S.A. 52:27D-25bb. After revocation, application for new certificate](52-27D-25bb.md) · 89 words
+- [N.J.S.A. 52:27D-25cc. Dispute settlement hearing](52-27D-25cc.md) · 116 words
+- [N.J.S.A. 52:27D-25dd. Arbitration, review by commissioner on disputed work](52-27D-25dd.md) · 326 words
+- [N.J.S.A. 52:27D-25ee. Valid license, certain, required for certification](52-27D-25ee.md) · 56 words
+- [N.J.S.A. 52:27D-25ff. Exemption, certain](52-27D-25ff.md) · 67 words
+- [N.J.S.A. 52:27D-25gg. Rules, regulations](52-27D-25gg.md) · 28 words
+- [N.J.S.A. 52:27D-25hh. Emblem on residential dwelling to identify persons with disabilities](52-27D-25hh.md) · 361 words
+- [N.J.S.A. 52:27D-25ii. Demonstration, operation of firefighting equipment](52-27D-25ii.md) · 83 words
+- [N.J.S.A. 52:27D-25jj. Adoption of training course by Division of Fire Safety](52-27D-25jj.md) · 170 words
+- [N.J.S.A. 52:27D-25kk. Accreditation of certain recruit firefighter training programs; rules, regulations](52-27D-25kk.md) · 132 words
+- [N.J.S.A. 52:27D-25ll. Definitions relative to a "New Jersey Fire and EMS Crisis Intervention Services" telephone hotline](52-27D-25ll.md) · 31 words
+- [N.J.S.A. 52:27D-25mm. Establishment, maintenance of "New Jersey Fire and EMS Crisis Intervention Services" telephone hotline](52-27D-25mm.md) · 250 words
+- [N.J.S.A. 52:27D-25nn. List of qualified persons to accept referrals](52-27D-25nn.md) · 56 words
+- [N.J.S.A. 52:27D-25oo. Consultation with representatives](52-27D-25oo.md) · 93 words
+- [N.J.S.A. 52:27D-25pp. Minimum annual appropriation](52-27D-25pp.md) · 76 words
+- [N.J.S.A. 52:27D-28.1. Legislative findings](52-27D-28.1.md) · 126 words
+- [N.J.S.A. 52:27D-28.3. Statewide master plan; annual review and report to governor and legislature](52-27D-28.3.md) · 216 words
+- [N.J.S.A. 52:27D-28.4. Master plan and annual reports; formulation; proceedings](52-27D-28.4.md) · 154 words
+- [N.J.S.A. 52:27D-29.1. Short title](52-27D-29.1.md) · 14 words
+- [N.J.S.A. 52:27D-29.2. Public policy](52-27D-29.2.md) · 53 words
+- [N.J.S.A. 52:27D-29.3. Definitions](52-27D-29.3.md) · 47 words
+- [N.J.S.A. 52:27D-29.4. Program furnishing recreation for adults 60 years and over; rules and regulations](52-27D-29.4.md) · 78 words
+- [N.J.S.A. 52:27D-29.5. Furnishing of recreation by local governmental unit](52-27D-29.5.md) · 86 words
+- [N.J.S.A. 52:27D-29.6. Application for approval of plans for recreation project](52-27D-29.6.md) · 187 words
+- [N.J.S.A. 52:27D-29.7. State aid; amount](52-27D-29.7.md) · 128 words
+- [N.J.S.A. 52:27D-29.8. Failure to comply with rules and regulations; withholding of state aid](52-27D-29.8.md) · 61 words
+- [N.J.S.A. 52:27D-29.9. Gifts, grants and moneys; acceptance by commissioner](52-27D-29.9.md) · 39 words
+- [N.J.S.A. 52:27D-29.10. Purpose; intent](52-27D-29.10.md) · 87 words
+- [N.J.S.A. 52:27D-29.11. Demonstration programs; establishment](52-27D-29.11.md) · 130 words
+- [N.J.S.A. 52:27D-29.12. Rules and regulations](52-27D-29.12.md) · 16 words
+- [N.J.S.A. 52:27D-29.13. Annual report](52-27D-29.13.md) · 23 words
+- [N.J.S.A. 52:27D-29.14. Legislative findings and declarations](52-27D-29.14.md) · 130 words
+- [N.J.S.A. 52:27D-29.15. Intergenerational Child Care Demonstration Matching Program](52-27D-29.15.md) · 96 words
+- [N.J.S.A. 52:27D-29.16. Standards relative to program; regulations](52-27D-29.16.md) · 113 words
+- [N.J.S.A. 52:27D-29.17. Definitions](52-27D-29.17.md) · 93 words
+- [N.J.S.A. 52:27D-29.18. Home Delivered Meals Expansion Program](52-27D-29.18.md) · 36 words
+- [N.J.S.A. 52:27D-29.19. Guidelines](52-27D-29.19.md) · 91 words
+- [N.J.S.A. 52:27D-29.20. Confidential donation](52-27D-29.20.md) · 33 words
+- [N.J.S.A. 52:27D-29.21. Rules, regulations](52-27D-29.21.md) · 30 words
+- [N.J.S.A. 52:27D-29.22. Allocation of appropriation](52-27D-29.22.md) · 131 words
+- [N.J.S.A. 52:27D-29.23. Findings, declarations](52-27D-29.23.md) · 256 words
+- [N.J.S.A. 52:27D-29.24. Policy Center on Aging](52-27D-29.24.md) · 187 words
+- [N.J.S.A. 52:27D-29.25. Policy Center on Aging Advisory Committee](52-27D-29.25.md) · 148 words
+- [N.J.S.A. 52:27D-29.26. Powers](52-27D-29.26.md) · 67 words
+- [N.J.S.A. 52:27D-29.27. Funds for research](52-27D-29.27.md) · 37 words
+- [N.J.S.A. 52:27D-29.28. Rules, regulations](52-27D-29.28.md) · 51 words
+- [N.J.S.A. 52:27D-29.29. Report](52-27D-29.29.md) · 117 words
+- [N.J.S.A. 52:27D-29.32. Findings, declarations](52-27D-29.32.md) · 110 words
+- [N.J.S.A. 52:27D-29.33. Definitions](52-27D-29.33.md) · 68 words
+- [N.J.S.A. 52:27D-29.34. Senior Health Insurance Counseling Program](52-27D-29.34.md) · 70 words
+- [N.J.S.A. 52:27D-29.35. Findings, declarations](52-27D-29.35.md) · 150 words
+- [N.J.S.A. 52:27D-29.36. Legal representation program to assist Medicare beneficiaries](52-27D-29.36.md) · 146 words
+- [N.J.S.A. 52:27D-29.37. Guidelines; contracts](52-27D-29.37.md) · 28 words
+- [N.J.S.A. 52:27D-29.38. Rules, regulations](52-27D-29.38.md) · 28 words
+- [N.J.S.A. 52:27D-32. Transfer of appropriations and moneys to department of community affairs](52-27D-32.md) · 75 words
+- [N.J.S.A. 52:27D-33. Directors in unclassified service of state civil service; removal; vacancy](52-27D-33.md) · 69 words
+- [N.J.S.A. 52:27D-34. Employees; transfer; powers and duties](52-27D-34.md) · 100 words
+- [N.J.S.A. 52:27D-35. Tenure rights and rights or protection under pension law or retirement system](52-27D-35.md) · 40 words
+- [N.J.S.A. 52:27D-36. Transfer of files, books, papers, etc., of transferred agencies to department of community affairs](52-27D-36.md) · 78 words
+- [N.J.S.A. 52:27D-37. Orders, rules and regulations enacted prior to effective date of act](52-27D-37.md) · 76 words
+- [N.J.S.A. 52:27D-38. Actions or proceedings pending on effective date of act](52-27D-38.md) · 224 words
+- [N.J.S.A. 52:27D-39. Reports, certifications, applications or requests; filing](52-27D-39.md) · 84 words
+- [N.J.S.A. 52:27D-40. Definitions](52-27D-40.md) · 824 words
+- [N.J.S.A. 52:27D-41. Repeal of inconsistent acts and parts of acts](52-27D-41.md) · 24 words
+- [N.J.S.A. 52:27D-42. Appropriation](52-27D-42.md) · 115 words
+- [N.J.S.A. 52:27D-43. Short title](52-27D-43.md) · 19 words
+- [N.J.S.A. 52:27D-43.8. Short title](52-27D-43.8.md) · 17 words
+- [N.J.S.A. 52:27D-43.9. Division on Women](52-27D-43.9.md) · 34 words
+- [N.J.S.A. 52:27D-43.9a. Division on Women transferred to DCF](52-27D-43.9a.md) · 228 words
+- [N.J.S.A. 52:27D-43.10. Director of Division on Women](52-27D-43.10.md) · 109 words
+- [N.J.S.A. 52:27D-43.11. Deputy director](52-27D-43.11.md) · 36 words
+- [N.J.S.A. 52:27D-43.12. Duties of director](52-27D-43.12.md) · 167 words
+- [N.J.S.A. 52:27D-43.13. Duties of division](52-27D-43.13.md) · 296 words
+- [N.J.S.A. 52:27D-43.14. Advisory commission on the status of women](52-27D-43.14.md) · 158 words
+- [N.J.S.A. 52:27D-43.15. Powers and duties](52-27D-43.15.md) · 77 words
+- [N.J.S.A. 52:27D-43.16. Meetings](52-27D-43.16.md) · 58 words
+- [N.J.S.A. 52:27D-43.17. Compensation of members](52-27D-43.17.md) · 26 words
+- [N.J.S.A. 52:27D-43.17a. Definitions relative to domestic violence](52-27D-43.17a.md) · 100 words
+- [N.J.S.A. 52:27D-43.17b. Domestic Violence Fatality and Near Fatality Review Board](52-27D-43.17b.md) · 194 words
+- [N.J.S.A. 52:27D-43.17c. Membership of board, terms, compensation](52-27D-43.17c.md) · 461 words
+- [N.J.S.A. 52:27D-43.17d. Duties of board](52-27D-43.17d.md) · 653 words
+- [N.J.S.A. 52:27D-43.17e. Authority of board](52-27D-43.17e.md) · 104 words
+- [N.J.S.A. 52:27D-43.17f. Determination of which incidents receive full review; annual report to Governor, Legislature](52-27D-43.17f.md) · 261 words
+- [N.J.S.A. 52:27D-43.17g. Accessibility, confidentiality of records](52-27D-43.17g.md) · 203 words
+- [N.J.S.A. 52:27D-43.17h. Immunity from civil liability](52-27D-43.17h.md) · 53 words
+- [N.J.S.A. 52:27D-43.17i. Panel to Study Domestic Violence in the Law Enforcement Community](52-27D-43.17i.md) · 392 words
+- [N.J.S.A. 52:27D-43.17j. Regulations](52-27D-43.17j.md) · 59 words
+- [N.J.S.A. 52:27D-43.18. Short title](52-27D-43.18.md) · 14 words
+- [N.J.S.A. 52:27D-43.19. Definitions](52-27D-43.19.md) · 159 words
+- [N.J.S.A. 52:27D-43.20. Displaced homemaker programs, duties of division](52-27D-43.20.md) · 279 words
+- [N.J.S.A. 52:27D-43.21. Purpose of programs](52-27D-43.21.md) · 50 words
+- [N.J.S.A. 52:27D-43.22. Continuous study of needs of displaced homemakers](52-27D-43.22.md) · 157 words
+- [N.J.S.A. 52:27D-43.23. Compilation, maintenance of description, assessment of programs; report](52-27D-43.23.md) · 89 words
+- [N.J.S.A. 52:27D-43.24. Receipt and use of federal or other funds](52-27D-43.24.md) · 46 words
+- [N.J.S.A. 52:27D-43.24a. Forwarding of filing fee](52-27D-43.24a.md) · 43 words
+- [N.J.S.A. 52:27D-43.24b. Establishment of trust fund](52-27D-43.24b.md) · 70 words
+- [N.J.S.A. 52:27D-43.24c. Rules, regulations](52-27D-43.24c.md) · 47 words
+- [N.J.S.A. 52:27D-43.25. Short title](52-27D-43.25.md) · 17 words
+- [N.J.S.A. 52:27D-43.26. Findings, declarations](52-27D-43.26.md) · 176 words
+- [N.J.S.A. 52:27D-43.27. Definitions](52-27D-43.27.md) · 99 words
+- [N.J.S.A. 52:27D-43.28. Hispanic women's demonstration resource centers](52-27D-43.28.md) · 143 words
+- [N.J.S.A. 52:27D-43.29. Purpose of centers](52-27D-43.29.md) · 430 words
+- [N.J.S.A. 52:27D-43.30. Goals of center](52-27D-43.30.md) · 70 words
+- [N.J.S.A. 52:27D-43.31. Coordination of services](52-27D-43.31.md) · 150 words
+- [N.J.S.A. 52:27D-43.32. Assessment information](52-27D-43.32.md) · 156 words
+- [N.J.S.A. 52:27D-43.33. Powers of director](52-27D-43.33.md) · 103 words
+- [N.J.S.A. 52:27D-43.34. Annual report](52-27D-43.34.md) · 17 words
+- [N.J.S.A. 52:27D-43.35. Definitions relative to domestic violence](52-27D-43.35.md) · 54 words
+- [N.J.S.A. 52:27D-43.36. Domestic violence public awareness campaign](52-27D-43.36.md) · 331 words
+- [N.J.S.A. 52:27D-43.37. Audit of effectiveness of response to domestic violence](52-27D-43.37.md) · 99 words
+- [N.J.S.A. 52:27D-44. Short title](52-27D-44.md) · 21 words
+- [N.J.S.A. 52:27D-45. Declaration of necessity; liberal construction](52-27D-45.md) · 53 words
+- [N.J.S.A. 52:27D-46. Legislative findings](52-27D-46.md) · 145 words
+- [N.J.S.A. 52:27D-47. Definitions](52-27D-47.md) · 402 words
+- [N.J.S.A. 52:27D-48. Application for capital grant; factors considered](52-27D-48.md) · 373 words
+- [N.J.S.A. 52:27D-49. Approval of applications](52-27D-49.md) · 345 words
+- [N.J.S.A. 52:27D-50. Temporary advances; repayment](52-27D-50.md) · 338 words
+- [N.J.S.A. 52:27D-51. Commitments by commissioner; requirements](52-27D-51.md) · 680 words
+- [N.J.S.A. 52:27D-52. Inspections by commissioner; examination of books, records and other documents](52-27D-52.md) · 95 words
+- [N.J.S.A. 52:27D-53. State renewal assistance fund; creation](52-27D-53.md) · 158 words
+- [N.J.S.A. 52:27D-54. Administration of act by commissioner](52-27D-54.md) · 175 words
+- [N.J.S.A. 52:27D-55. Prohibited interest in projects](52-27D-55.md) · 283 words
+- [N.J.S.A. 52:27D-56. Rules and regulations; filing](52-27D-56.md) · 62 words
+- [N.J.S.A. 52:27D-57. Partial invalidity](52-27D-57.md) · 62 words
+- [N.J.S.A. 52:27D-58. Inconsistent acts](52-27D-58.md) · 11 words
+- [N.J.S.A. 52:27D-59. Short title](52-27D-59.md) · 21 words
+- [N.J.S.A. 52:27D-60. Declaration of necessity; liberal construction](52-27D-60.md) · 52 words
+- [N.J.S.A. 52:27D-61. Legislative findings](52-27D-61.md) · 292 words
+- [N.J.S.A. 52:27D-62. Definitions](52-27D-62.md) · 692 words
+- [N.J.S.A. 52:27D-63. Revolving housing development and demonstration grant fund](52-27D-63.md) · 173 words
+- [N.J.S.A. 52:27D-64. Advances to nonprofit and mutual housing sponsors; repayment](52-27D-64.md) · 600 words
+- [N.J.S.A. 52:27D-64.1. Legislative findings; importance of housing finance agency to revolving housing development and demonstration grant fund](52-27D-64.1.md) · 420 words
+- [N.J.S.A. 52:27D-64.2. New Jersey housing finance agency; purchase of notes, bonds and other obligations by fund](52-27D-64.2.md) · 61 words
+- [N.J.S.A. 52:27D-65. Advisory, consultative, training and educational services to assist nonprofit or mutual housing sponsors](52-27D-65.md) · 70 words
+- [N.J.S.A. 52:27D-66. Demonstration programs; grants; preference to certain programs; reports](52-27D-66.md) · 321 words
+- [N.J.S.A. 52:27D-67. Rules and regulations](52-27D-67.md) · 62 words
+- [N.J.S.A. 52:27D-68. Examination of books and accounts](52-27D-68.md) · 25 words
+- [N.J.S.A. 52:27D-69. Inconsistent acts](52-27D-69.md) · 11 words
+- [N.J.S.A. 52:27D-70. Partial invalidity](52-27D-70.md) · 62 words
+- [N.J.S.A. 52:27D-99. Transfer of functions, powers and duties of bureau of recreation and board of recreation examiners to department of community affairs](52-27D-99.md) · 113 words
+- [N.J.S.A. 52:27D-100. Transfer of appropriations, grants and other moneys available to bureau and board](52-27D-100.md) · 72 words
+- [N.J.S.A. 52:27D-101. Transfer of employees of bureau and board](52-27D-101.md) · 99 words
+- [N.J.S.A. 52:27D-102. Transfer of files, property, etc](52-27D-102.md) · 57 words
+- [N.J.S.A. 52:27D-103. Effect of transfer on prior orders, rules and regulations of bureau or board](52-27D-103.md) · 59 words
+- [N.J.S.A. 52:27D-104. Civil or criminal actions or proceedings brought by or against bureau or board; effect of transfer](52-27D-104.md) · 181 words
+- [N.J.S.A. 52:27D-105. Reports, certifications, applications or requests required to be made to bureau or board; effect of transfer](52-27D-105.md) · 80 words
+- [N.J.S.A. 52:27D-106. Reference to bureau of recreation in department of environmental protection to mean in department of community affairs](52-27D-106.md) · 61 words
+- [N.J.S.A. 52:27D-117. Transfer of New Jersey mortgage finance agency to department of community affairs](52-27D-117.md) · 31 words
+- [N.J.S.A. 52:27D-118. Application of State Agency Transfer Act](52-27D-118.md) · 23 words
+- [N.J.S.A. 52:27D-118.1. Definitions](52-27D-118.1.md) · 67 words
+- [N.J.S.A. 52:27D-118.2. Short title](52-27D-118.2.md) · 18 words
+- [N.J.S.A. 52:27D-118.3. Funds; apportionment; uses; application; qualifications](52-27D-118.3.md) · 350 words
+- [N.J.S.A. 52:27D-118.4. Annual appropriation](52-27D-118.4.md) · 24 words
+- [N.J.S.A. 52:27D-118.5. Additional apportionment](52-27D-118.5.md) · 72 words
+- [N.J.S.A. 52:27D-118.6. Distribution of funds](52-27D-118.6.md) · 185 words
+- [N.J.S.A. 52:27D-118.7. Appropriation of funds by municipality; anticipation of receipt in budget](52-27D-118.7.md) · 95 words
+- [N.J.S.A. 52:27D-118.8. Rules and regulations; accountability of municipality](52-27D-118.8.md) · 92 words
+- [N.J.S.A. 52:27D-118.9. Employees](52-27D-118.9.md) · 48 words
+- [N.J.S.A. 52:27D-118.10. Conclusiveness of allocation by director](52-27D-118.10.md) · 55 words
+- [N.J.S.A. 52:27D-118.11. Apportionment of funds to municipalities](52-27D-118.11.md) · 680 words
+- [N.J.S.A. 52:27D-118.12. Discretionary fund](52-27D-118.12.md) · 129 words
+- [N.J.S.A. 52:27D-118.13. Indicia of State support](52-27D-118.13.md) · 48 words
+- [N.J.S.A. 52:27D-118.14. Regulations governing assistance](52-27D-118.14.md) · 306 words
+- [N.J.S.A. 52:27D-118.15. Additional appropriation](52-27D-118.15.md) · 38 words
+- [N.J.S.A. 52:27D-118.16. Anticipation of State aid](52-27D-118.16.md) · 85 words
+- [N.J.S.A. 52:27D-118.17. Definitions](52-27D-118.17.md) · 93 words
+- [N.J.S.A. 52:27D-118.18. Additional appropriations](52-27D-118.18.md) · 756 words
+- [N.J.S.A. 52:27D-118.19. Discretionary fund;](52-27D-118.19.md) · 78 words
+- [N.J.S.A. 52:27D-118.20. Indicia of State support](52-27D-118.20.md) · 45 words
+- [N.J.S.A. 52:27D-118.21. Regulations](52-27D-118.21.md) · 213 words
+- [N.J.S.A. 52:27D-118.22. Anticipation of State aid](52-27D-118.22.md) · 94 words
+- [N.J.S.A. 52:27D-118.23. Restriction on fund use](52-27D-118.23.md) · 14 words
+- [N.J.S.A. 52:27D-118.24. Short title](52-27D-118.24.md) · 15 words
+- [N.J.S.A. 52:27D-118.25. Findings, declarations](52-27D-118.25.md) · 176 words
+- [N.J.S.A. 52:27D-118.26. Definitions](52-27D-118.26.md) · 120 words
+- [N.J.S.A. 52:27D-118.27. Short-term financial assistance](52-27D-118.27.md) · 127 words
+- [N.J.S.A. 52:27D-118.28. Finding of fiscal distress; notification; review](52-27D-118.28.md) · 310 words
+- [N.J.S.A. 52:27D-118.29. Determination of amount of grants, loans; withholding; hearing](52-27D-118.29.md) · 505 words
+- [N.J.S.A. 52:27D-118.30. Notice](52-27D-118.30.md) · 181 words
+- [N.J.S.A. 52:27D-118.30a. Creation of financial review board for municipality](52-27D-118.30a.md) · 608 words
+- [N.J.S.A. 52:27D-118.30c. Transfers authorized to provide loan](52-27D-118.30c.md) · 97 words
+- [N.J.S.A. 52:27D-118.31. Appropriation by municipality; anticipation in budget](52-27D-118.31.md) · 102 words
+- [N.J.S.A. 52:27D-118.32. Short title](52-27D-118.32.md) · 22 words
+- [N.J.S.A. 52:27D-118.33. Definitions](52-27D-118.33.md) · 275 words
+- [N.J.S.A. 52:27D-118.34. Distributions of aid](52-27D-118.34.md) · 209 words
+- [N.J.S.A. 52:27D-118.35. Distributions of extraordinary aid](52-27D-118.35.md) · 116 words
+- [N.J.S.A. 52:27D-118.36. Selection of recipients of extraordinary aid](52-27D-118.36.md) · 158 words
+- [N.J.S.A. 52:27D-118.37. Change in municipal budget, required documentation](52-27D-118.37.md) · 54 words
+- [N.J.S.A. 52:27D-118.38. Remedial orders issued to recipient of discretionary aid](52-27D-118.38.md) · 128 words
+- [N.J.S.A. 52:27D-118.39. General fiscal oversight over recipient of discretionary aid](52-27D-118.39.md) · 78 words
+- [N.J.S.A. 52:27D-118.40. Use of State aid to reduce tax levy](52-27D-118.40.md) · 172 words
+- [N.J.S.A. 52:27D-118.41. Fund recipients may anticipate State aid](52-27D-118.41.md) · 60 words
+- [N.J.S.A. 52:27D-118.42. Rules, regulations](52-27D-118.42.md) · 31 words
+- [N.J.S.A. 52:27D-118.42a. State oversight of municipalities in the Transitional Aid to Localities program](52-27D-118.42a.md) · 238 words
+- [N.J.S.A. 52:27D-118.43. "Adopt a Municipality Program."](52-27D-118.43.md) · 260 words
+- [N.J.S.A. 52:27D-118.44. Trenton Capital City Aid Program](52-27D-118.44.md) · 176 words
+- [N.J.S.A. 52:27D-119. Short title](52-27D-119.md) · 19 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-120. Purpose](52-27D-120.md) · 187 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-121. Definitions](52-27D-121.md) · 892 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-122. Legislative findings](52-27D-122.md) · 261 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-122.1. Findings, declarations relative to building construction codes](52-27D-122.1.md) · 186 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-122.2. Findings, declarations relative to energy efficiency in buildings](52-27D-122.2.md) · 107 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123. State Uniform Construction Code; adoption](52-27D-123.md) · 1,582 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123a. Adoption of radon hazard code](52-27D-123a.md) · 298 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123b. Construction to be in accordance with radon hazard code standards](52-27D-123b.md) · 54 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123c. Certificate of occupancy contingent on conformity with radon hazard code standards](52-27D-123c.md) · 54 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123d. Testing of building sites for presence of radon hazards](52-27D-123d.md) · 57 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123e. Training of construction officials](52-27D-123e.md) · 22 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123f. Carbon monoxide detectors required in certain structures](52-27D-123f.md) · 234 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.1. Applicability over law or regulation to contrary](52-27D-123.1.md) · 58 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.2. Agricultural construction criteria](52-27D-123.2.md) · 247 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.3. High hazard uses](52-27D-123.3.md) · 44 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.4. Public assembly permit](52-27D-123.4.md) · 69 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.5. Building code, development](52-27D-123.5.md) · 108 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.6. Code conditions](52-27D-123.6.md) · 120 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.7. Findings, determinations, declarations](52-27D-123.7.md) · 245 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.8. Development of building code to foster housing rehabilitation](52-27D-123.8.md) · 392 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.9. Definitions relative to playground safety](52-27D-123.9.md) · 348 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.10. Rules, regulations pertinent to playgrounds](52-27D-123.10.md) · 857 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.11. Upgrading of playgrounds](52-27D-123.11.md) · 299 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.12. Conformity to rules, regulations required for receipt of State funding](52-27D-123.12.md) · 198 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.13. Automatic rain sensor, sprinkler, override irrigation cycle after adequate rainfall, required](52-27D-123.13.md) · 86 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.13a. Definitions](52-27D-123.13a.md) · 111 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.13b. Real property, contract of sale, automatic lawn sprinkler system, operational automatic rain sensor, smart sprinkler, monies in escrow, required](52-27D-123.13b.md) · 337 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.13c. Compliance, violations, fines](52-27D-123.13c.md) · 105 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.13d. Automatic lawn sprinkler system, common interest community, retrofitting, rain sensor, smart sprinkler](52-27D-123.13d.md) · 45 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.13e. Automatic lawn sprinkler system, commercial, retail, industrial property, retrofitting, rain sensor, smart sprinkler](52-27D-123.13e.md) · 47 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.14. Dimensional requirements for certain elevators](52-27D-123.14.md) · 140 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.15. Adaptability requirement; design standards](52-27D-123.15.md) · 618 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.16. Rules, regulations relative to home elevations](52-27D-123.16.md) · 290 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.17. Rules, regulations](52-27D-123.17.md) · 184 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.18. Rules, regulations](52-27D-123.18.md) · 259 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.19. Solar-ready building, warehouses](52-27D-123.19.md) · 232 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-123.20. Newly constructed townhouses, automatic fire sprinkling system installation; rules, regulations](52-27D-123.20.md) · 416 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124. Powers of the commissioner](52-27D-124.md) · 965 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124a. Federal manufactured home safety and construction standards; administration and enforcement; reports](52-27D-124a.md) · 117 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124b. Standards where no federal standard established; enforcement](52-27D-124b.md) · 70 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124c. Inspection of factory, warehouse, or place of sale; monitoring inspection fee](52-27D-124c.md) · 88 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124d. Manufacturers, distributors and dealers; records, reports and provision of information; inspection](52-27D-124d.md) · 95 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124e. Violations; penalties; enforcement](52-27D-124e.md) · 608 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124f. Rules and regulations](52-27D-124f.md) · 24 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124g. Person aggrieved by ruling, action, order or notice; right to hearing](52-27D-124g.md) · 65 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124.1. Uniform construction code revolving fund](52-27D-124.1.md) · 161 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124.2. Functions, etc. relating to energy subcode continued and transferred](52-27D-124.2.md) · 77 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124.3. Submittal of bid, proposal by private agency under local public contracts law](52-27D-124.3.md) · 173 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124.4. "Electronic Permit Processing Review System."](52-27D-124.4.md) · 961 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124.5. Findings, declarations](52-27D-124.5.md) · 424 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-124.6. State Smart Solar Permitting Platform, definitions](52-27D-124.6.md) · 1,862 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-125. Code advisory board](52-27D-125.md) · 464 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126. Appointment of construction official, subcode officials](52-27D-126.md) · 1,772 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126a. Enforcing agency fees, surcharges](52-27D-126a.md) · 155 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126b. Municipality; waiver of enforcing agency fees; ordinance](52-27D-126b.md) · 49 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126c. Public building fee exemptions](52-27D-126c.md) · 153 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126d. Waiver of enforcing agency fees](52-27D-126d.md) · 147 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126e. Waiving of construction permit, enforcing agency fees for certain construction projects to benefit persons with disabilities](52-27D-126e.md) · 534 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126f. Definitions relative to testing, inspecting elevator devices; alternative testing; rules, regulations; review, analysis](52-27D-126f.md) · 967 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126.1. Fire prevention subcode officials; appointment; qualifications; removal](52-27D-126.1.md) · 346 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126.2. Persons appointed as construction officials or subcode officials; licenses](52-27D-126.2.md) · 174 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126.3. Establishment of emergency building inspection program](52-27D-126.3.md) · 196 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126.4. Intermunicipal agreements for mutual construction code enforcement aid](52-27D-126.4.md) · 104 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126.5. Powers, duties of persons deployed under emergency deployment program](52-27D-126.5.md) · 79 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126.6. Injury, death benefits for officials, inspectors deployed](52-27D-126.6.md) · 95 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126.7. Municipal participation voluntary; resolution of non-participation](52-27D-126.7.md) · 143 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-126.8. "County Code Enforcement Pilot Program"; definitions](52-27D-126.8.md) · 397 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-127. Construction board of appeals](52-27D-127.md) · 580 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-128. Substitute administration and enforcement](52-27D-128.md) · 138 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-129. State buildings and buildings of interstate agencies; outdoor advertising signs on public property](52-27D-129.md) · 377 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130. Permit required; application; contents; issuance; transfer](52-27D-130.md) · 685 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.1. Construction permit surcharge fee; construction contracted for or conducted by municipality; prohibition](52-27D-130.1.md) · 58 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.2. Construction permit for installation or alteration of solar energy heating or cooling system; municipal fee or charge; prohibition](52-27D-130.2.md) · 79 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.3. State department or agency; fee; prohibition](52-27D-130.3.md) · 45 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.4. Rules, regulations adopted by DHSS relative to contaminated property; certification; definitions; enforcement](52-27D-130.4.md) · 562 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.5. Issuance of construction permit for child care, educational center for certain locations; certification required; remediation](52-27D-130.5.md) · 1,014 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.5a. Protection from mercury exposure; schools, community centers, child care centers](52-27D-130.5a.md) · 1,132 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.5b. Rules, regulations; protection against mercury exposure](52-27D-130.5b.md) · 382 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.5c. Standards, site inspections, removal, disposal of mercury in flooring material](52-27D-130.5c.md) · 48 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.5d. Public list of flooring materials, known, potential sources of mercury vapor emissions](52-27D-130.5d.md) · 101 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.5e. Air quality assessment, retesting, reevaluation, submitting results](52-27D-130.5e.md) · 143 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.5f. Public online database, entities testing for mercury-containing flooring](52-27D-130.5f.md) · 128 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.5g. Entities required to test, report mercury-containing flooring required to submit results](52-27D-130.5g.md) · 45 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.6. Green building manual, preparation, availability](52-27D-130.6.md) · 141 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.7. Grants to owner of licensed child care center; rules, regulations](52-27D-130.7.md) · 236 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-130.8. Adoption of ordinance requiring replacement for performance guarantee](52-27D-130.8.md) · 84 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-131. Construction permits; application, approval, expiration, cancellation, extension](52-27D-131.md) · 770 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-131.1. Removal, demolition of certain building, structure](52-27D-131.1.md) · 223 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-131.2. Short title](52-27D-131.2.md) · 21 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-131.3. Definitions](52-27D-131.3.md) · 370 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-131.4. Self-certification program established, design professionals](52-27D-131.4.md) · 773 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-131.5. Design professional, self-certification form, established; contents, website](52-27D-131.5.md) · 981 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-131.6. Community Affairs Department, enforcing agency, reasonable oversight](52-27D-131.6.md) · 1,048 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-131.7. Study, construction activity, self-certification program; report to Governor, Legislature](52-27D-131.7.md) · 130 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-132. Inspection of construction by enforcing agency; right of entry; stop construction orders; violations, reinspection](52-27D-132.md) · 2,158 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-132.1. Rules, regulations](52-27D-132.1.md) · 192 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-132.2. Findings, declarations](52-27D-132.2.md) · 78 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-132.3. Definitions](52-27D-132.3.md) · 528 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-132.4. Initial structural inspection, building components, primary load bearing system, covered building, timelines; reports](52-27D-132.4.md) · 857 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-132.5. Post-occupancy structural inspector, American Society of Civil Engineers protocols, similar, good faith performance of duties, civil liability, injury, prohibited](52-27D-132.5.md) · 61 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-133. Certificates of occupancy](52-27D-133.md) · 370 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-133.1. Definitions relative to certain swimming pools](52-27D-133.1.md) · 123 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-133.2. Valid bonding, grounding certificate; electrical certificate of compliance required](52-27D-133.2.md) · 224 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-133.3. Carbon monoxide sensor device required for issuance of certificate of occupancy; terms defined](52-27D-133.3.md) · 476 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-133.4. Rules, regulations](52-27D-133.4.md) · 70 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-133.5. Rules, regulations](52-27D-133.5.md) · 52 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-134. Appeal not automatic stay of order to stop construction](52-27D-134.md) · 259 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-135. Premanufactured systems](52-27D-135.md) · 403 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-136. Extension of reciprocity](52-27D-136.md) · 149 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-137. Review of plans and specifications and inspection of construction by the department](52-27D-137.md) · 117 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-138. Penalties](52-27D-138.md) · 761 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-138.1. Surcharge for violation of State Uniform Construction Code](52-27D-138.1.md) · 135 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-139. Effect of the promulgation of the code](52-27D-139.md) · 179 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-139.1. Fire safety maintenance code; municipalities or fire districts; adoption; enforcement](52-27D-139.1.md) · 181 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-140. Partial invalidity; severability](52-27D-140.md) · 58 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-141. Interpretation of powers](52-27D-141.md) · 15 words · featured: Uniform Construction Code Act
+- [N.J.S.A. 52:27D-141.1. Short title](52-27D-141.1.md) · 18 words
+- [N.J.S.A. 52:27D-141.2. Findings, declarations relative to solar energy systems](52-27D-141.2.md) · 240 words
+- [N.J.S.A. 52:27D-141.3. Definitions relative to solar energy systems](52-27D-141.3.md) · 173 words
+- [N.J.S.A. 52:27D-141.4. Developer to offer to install solar energy system](52-27D-141.4.md) · 186 words
+- [N.J.S.A. 52:27D-141.5. Installation of solar energy system](52-27D-141.5.md) · 60 words
+- [N.J.S.A. 52:27D-141.6. Rights of homeowner association](52-27D-141.6.md) · 192 words
+- [N.J.S.A. 52:27D-141.7. Adoption of standards relative to solar energy systems](52-27D-141.7.md) · 400 words
+- [N.J.S.A. 52:27D-141.8. Enforcement, penalties](52-27D-141.8.md) · 31 words
+- [N.J.S.A. 52:27D-141.9. Orders, rules, regulations](52-27D-141.9.md) · 52 words
+- [N.J.S.A. 52:27D-141.10. Definitions relative to installation of electric vehicle charging stations in certain new residential construction](52-27D-141.10.md) · 234 words
+- [N.J.S.A. 52:27D-141.11. Developer to offer to install, provide for installation of electric vehicle charging station](52-27D-141.11.md) · 339 words
+- [N.J.S.A. 52:27D-141.12. Installation prior to closing of title](52-27D-141.12.md) · 88 words
+- [N.J.S.A. 52:27D-141.13. Rights of homeowner association](52-27D-141.13.md) · 198 words
+- [N.J.S.A. 52:27D-141.14. Violations, penalties](52-27D-141.14.md) · 31 words
+- [N.J.S.A. 52:27D-141.15. Findings, declarations relative to fossil fuels](52-27D-141.15.md) · 313 words
+- [N.J.S.A. 52:27D-141.16. Use of unit concrete products that utilize carbon footprint-reducing technology](52-27D-141.16.md) · 869 words
+- [N.J.S.A. 52:27D-141.17. Standards, procedures, implementation](52-27D-141.17.md) · 270 words
+- [N.J.S.A. 52:27D-141.18. Findings, declarations](52-27D-141.18.md) · 185 words
+- [N.J.S.A. 52:27D-141.19. Definitions](52-27D-141.19.md) · 1,049 words
+- [N.J.S.A. 52:27D-141.20. Efficiency standards established for certain products](52-27D-141.20.md) · 291 words
+- [N.J.S.A. 52:27D-141.21. Criteria established for efficiency standards of certain products](52-27D-141.21.md) · 1,179 words
+- [N.J.S.A. 52:27D-141.22. Exceptions](52-27D-141.22.md) · 73 words
+- [N.J.S.A. 52:27D-141.23. Liability not imposed, news media](52-27D-141.23.md) · 32 words
+- [N.J.S.A. 52:27D-141.24. Manufacturer to test product samples for compliance](52-27D-141.24.md) · 501 words
+- [N.J.S.A. 52:27D-142. Short title](52-27D-142.md) · 16 words
+- [N.J.S.A. 52:27D-143. Legislative findings and declarations](52-27D-143.md) · 257 words
+- [N.J.S.A. 52:27D-144. Public policy](52-27D-144.md) · 139 words
+- [N.J.S.A. 52:27D-145. Commissioner and political subdivision defined](52-27D-145.md) · 58 words
+- [N.J.S.A. 52:27D-146. Grants to political subdivisions to finance activities for restoration of threatened but still viable neighborhoods](52-27D-146.md) · 315 words
+- [N.J.S.A. 52:27D-147. Participation by and hearings with citizens of neighborhoods](52-27D-147.md) · 79 words
+- [N.J.S.A. 52:27D-148. Applications; evaluation; priorities; approval](52-27D-148.md) · 68 words
+- [N.J.S.A. 52:27D-149. Powers of commissioner](52-27D-149.md) · 104 words
+- [N.J.S.A. 52:27D-150. Plan for expenditure of funds; submission to legislature](52-27D-150.md) · 124 words
+- [N.J.S.A. 52:27D-151. Liberal construction of act](52-27D-151.md) · 39 words
+- [N.J.S.A. 52:27D-152. Short title](52-27D-152.md) · 21 words
+- [N.J.S.A. 52:27D-153. Legislative findings and determination](52-27D-153.md) · 462 words
+- [N.J.S.A. 52:27D-154. Definitions](52-27D-154.md) · 400 words
+- [N.J.S.A. 52:27D-155. Department of community affairs' neighborhood preservation loan and grant fund](52-27D-155.md) · 351 words
+- [N.J.S.A. 52:27D-156. Plan for expenditures from fund; contents; submission to legislature](52-27D-156.md) · 142 words
+- [N.J.S.A. 52:27D-157. Powers of department](52-27D-157.md) · 656 words
+- [N.J.S.A. 52:27D-158. Powers and duties of municipalities](52-27D-158.md) · 374 words
+- [N.J.S.A. 52:27D-159. Determination of need and feasibility of preservation project; findings; neighborhood preservation plan; formulation; contents; citizen participation; modification; alternative plans](52-27D-159.md) · 631 words
+- [N.J.S.A. 52:27D-160. Private enterprise; participation](52-27D-160.md) · 21 words
+- [N.J.S.A. 52:27D-161. Liberal construction of act](52-27D-161.md) · 39 words
+- [N.J.S.A. 52:27D-161.1. "Resilient Home Construction Pilot Program" established](52-27D-161.1.md) · 520 words
+- [N.J.S.A. 52:27D-161.2. Application, eligibility criteria, guidelines](52-27D-161.2.md) · 49 words
+- [N.J.S.A. 52:27D-162. Legislative findings and declaration](52-27D-162.md) · 170 words
+- [N.J.S.A. 52:27D-163. Short title](52-27D-163.md) · 16 words
+- [N.J.S.A. 52:27D-164. Definitions](52-27D-164.md) · 392 words
+- [N.J.S.A. 52:27D-165. Qualifications of municipality](52-27D-165.md) · 169 words
+- [N.J.S.A. 52:27D-166. Determination of amount of distribution](52-27D-166.md) · 37 words
+- [N.J.S.A. 52:27D-167. Certification of municipalities entitled to aid and amounts; payment and distribution](52-27D-167.md) · 81 words
+- [N.J.S.A. 52:27D-168. Annual reports; municipality; director](52-27D-168.md) · 136 words
+- [N.J.S.A. 52:27D-169. Conclusiveness of decision of director](52-27D-169.md) · 55 words
+- [N.J.S.A. 52:27D-170. Short title](52-27D-170.md) · 18 words
+- [N.J.S.A. 52:27D-171. Public policy](52-27D-171.md) · 43 words
+- [N.J.S.A. 52:27D-172. Definitions](52-27D-172.md) · 66 words
+- [N.J.S.A. 52:27D-173. Comprehensive program; development; rules and regulations](52-27D-173.md) · 48 words
+- [N.J.S.A. 52:27D-174. Application by municipality or county, payment upon approval](52-27D-174.md) · 101 words
+- [N.J.S.A. 52:27D-175. Special events for participation by people with disabilities](52-27D-175.md) · 172 words
+- [N.J.S.A. 52:27D-176. Failure to comply with act or alteration or discontinuance of approved service; withholding state aid](52-27D-176.md) · 61 words
+- [N.J.S.A. 52:27D-177. Acceptance of gift or grant](52-27D-177.md) · 39 words
+- [N.J.S.A. 52:27D-178. Definitions](52-27D-178.md) · 839 words
+- [N.J.S.A. 52:27D-179. Annual appropriation to be apportioned among qualified municipalities; additional amount](52-27D-179.md) · 339 words
+- [N.J.S.A. 52:27D-180. Determination and certification of amount; payment and distribution](52-27D-180.md) · 140 words
+- [N.J.S.A. 52:27D-181. Finality and conclusiveness of determination by director; anticipation of state aid by municipality](52-27D-181.md) · 99 words
+- [N.J.S.A. 52:27D-181.1. Municipal Efficiency Promotion Aid Program](52-27D-181.1.md) · 241 words
+- [N.J.S.A. 52:27D-182. Short title](52-27D-182.md) · 15 words
+- [N.J.S.A. 52:27D-183. Legislative findings and declarations](52-27D-183.md) · 315 words
+- [N.J.S.A. 52:27D-184. Definitions](52-27D-184.md) · 362 words
+- [N.J.S.A. 52:27D-185. Contracts to provide service subsidies and to establish congregate housing facilities; actions to implement act](52-27D-185.md) · 83 words
+- [N.J.S.A. 52:27D-186. Application by qualified housing agency for assistance](52-27D-186.md) · 149 words
+- [N.J.S.A. 52:27D-187. Evaluation of applications](52-27D-187.md) · 95 words
+- [N.J.S.A. 52:27D-188. Rules and regulations](52-27D-188.md) · 189 words
+- [N.J.S.A. 52:27D-188.1. Congregate housing, power-assisted door opener, required](52-27D-188.1.md) · 61 words
+- [N.J.S.A. 52:27D-188.2. Congregate housing, unlocking by remote device, staff required, certain circumstances](52-27D-188.2.md) · 59 words
+- [N.J.S.A. 52:27D-188.3. Enforcement, regulations](52-27D-188.3.md) · 35 words
+- [N.J.S.A. 52:27D-189. Personnel to assist commissioner; appropriation to administer act](52-27D-189.md) · 90 words
+- [N.J.S.A. 52:27D-190. Employment of project residents to provide supportive services](52-27D-190.md) · 105 words
+- [N.J.S.A. 52:27D-191. Annual report; actions by legislature](52-27D-191.md) · 59 words
+- [N.J.S.A. 52:27D-191.1. Bill of rights for recipients of Congregate Housing Services Program](52-27D-191.1.md) · 236 words
+- [N.J.S.A. 52:27D-192. Short title](52-27D-192.md) · 15 words
+- [N.J.S.A. 52:27D-193. Liberal construction](52-27D-193.md) · 32 words
+- [N.J.S.A. 52:27D-194. Findings and declarations](52-27D-194.md) · 274 words
+- [N.J.S.A. 52:27D-195. Purpose](52-27D-195.md) · 74 words
+- [N.J.S.A. 52:27D-196. Definitions](52-27D-196.md) · 291 words
+- [N.J.S.A. 52:27D-197. Powers of commissioner](52-27D-197.md) · 177 words
+- [N.J.S.A. 52:27D-198. Regulations to provide reasonable degree of safety from fire, explosion](52-27D-198.md) · 526 words
+- [N.J.S.A. 52:27D-198.1. Residential structures to have smoke-sensitive alarm devices, portable fire extinguishers](52-27D-198.1.md) · 139 words
+- [N.J.S.A. 52:27D-198.2. Municipal officer, agency to determine compliance](52-27D-198.2.md) · 341 words
+- [N.J.S.A. 52:27D-198.3. Fine for noncompliance](52-27D-198.3.md) · 110 words
+- [N.J.S.A. 52:27D-198.4. Identifying emblem to be affixed to front of structures with truss construction](52-27D-198.4.md) · 277 words
+- [N.J.S.A. 52:27D-198.5. Regulations to designate time to correct violations, range of penalties](52-27D-198.5.md) · 177 words
+- [N.J.S.A. 52:27D-198.6. Conditions for display of certain holiday vegetation](52-27D-198.6.md) · 228 words
+- [N.J.S.A. 52:27D-198.7. Short title](52-27D-198.7.md) · 17 words
+- [N.J.S.A. 52:27D-198.8. Findings, declarations relative to installation of fire suppression systems in student dormitories](52-27D-198.8.md) · 121 words
+- [N.J.S.A. 52:27D-198.9. Definitions relative to installation of fire suppression systems in student dormitories; requirements](52-27D-198.9.md) · 514 words
+- [N.J.S.A. 52:27D-198.10. Rules; exemptions](52-27D-198.10.md) · 78 words
+- [N.J.S.A. 52:27D-198.11. Application of funds to secure compliance](52-27D-198.11.md) · 96 words
+- [N.J.S.A. 52:27D-198.12. Standby fees waived](52-27D-198.12.md) · 33 words
+- [N.J.S.A. 52:27D-198.13. Regulations concerning elevator fire recall keys](52-27D-198.13.md) · 43 words
+- [N.J.S.A. 52:27D-198.14. Installation of lock box in elevator buildings to hold fire recall keys](52-27D-198.14.md) · 119 words
+- [N.J.S.A. 52:27D-198.15. Findings, declarations relative to flammability standards for mattresses and bedding](52-27D-198.15.md) · 490 words
+- [N.J.S.A. 52:27D-198.16. Adoption, enforcement of federal mattress flammability standard; rules, regulations](52-27D-198.16.md) · 90 words
+- [N.J.S.A. 52:27D-198.17. Definitions relative to fire safety](52-27D-198.17.md) · 626 words
+- [N.J.S.A. 52:27D-198.18. Certain existing structures required to be equipped with carbon monoxide detectors](52-27D-198.18.md) · 237 words
+- [N.J.S.A. 52:27D-198.19. Inspection, violations, penalties](52-27D-198.19.md) · 219 words
+- [N.J.S.A. 52:27D-198.20. Steam radiator cover installation by residential rental property owner](52-27D-198.20.md) · 253 words
+- [N.J.S.A. 52:27D-198.21. Short title](52-27D-198.21.md) · 26 words
+- [N.J.S.A. 52:27D-198.22. Findings, declarations](52-27D-198.22.md) · 246 words
+- [N.J.S.A. 52:27D-198.23. Building owner, responsible, fire dampers, smoke dampers, combination fire and smoke dampers, inspected, tested](52-27D-198.23.md) · 111 words
+- [N.J.S.A. 52:27D-198.24. Building owner, routine maintenance, periodic testing schedule, adherence, smoke dampers, fire dampers, combination fire and smoke dampers, smoke control systems](52-27D-198.24.md) · 111 words
+- [N.J.S.A. 52:27D-198.25. Rules, regulations](52-27D-198.25.md) · 124 words
+- [N.J.S.A. 52:27D-198.26. Requirements for scrap metal businesses to reduce likelihood of fire](52-27D-198.26.md) · 161 words
+- [N.J.S.A. 52:27D-198.27. Fire suppression system; annual certification](52-27D-198.27.md) · 153 words
+- [N.J.S.A. 52:27D-198.28. Review and confirmation by local enforcing agency](52-27D-198.28.md) · 59 words
+- [N.J.S.A. 52:27D-199. Building in use on effective date of regulations; compliance; fire safety improvement as capital improvement under rent control](52-27D-199.md) · 131 words
+- [N.J.S.A. 52:27D-200. Variances from regulations](52-27D-200.md) · 289 words
+- [N.J.S.A. 52:27D-201. Life hazard use or high-rise structure; certificate of registration](52-27D-201.md) · 840 words
+- [N.J.S.A. 52:27D-202. Enforcement of act by municipality; ordinance; restrictive regulation by municipality](52-27D-202.md) · 110 words
+- [N.J.S.A. 52:27D-203. Enforcement of act by enforcing agencies; reports, data and information; fees; inspections; certification of fire inspectors](52-27D-203.md) · 525 words
+- [N.J.S.A. 52:27D-204. Local enforcing agencies; concurrent jurisdiction with department; failure to properly enforce act; assumption of duties by department](52-27D-204.md) · 128 words
+- [N.J.S.A. 52:27D-205. Life hazard use and high-rise structures; inspection cycles; application for certificate of inspection](52-27D-205.md) · 122 words
+- [N.J.S.A. 52:27D-206. Person aggrieved by ruling, action, order or notice of commissioner or local enforcement agency; administrative hearing; application; conduct](52-27D-206.md) · 192 words
+- [N.J.S.A. 52:27D-207. Violations; written order to terminate and correct; injunction](52-27D-207.md) · 183 words
+- [N.J.S.A. 52:27D-208. Violation constituting imminent hazard to health, safety or welfare; written order to vacate, close or remove; service; reinspection; reconsideration hearing](52-27D-208.md) · 378 words
+- [N.J.S.A. 52:27D-209. Violations in life hazard use as willful or grossly negligent or of previously issued order and constituting clear danger to human life; order for continued vacation and closing; reconsideration hearing](52-27D-209.md) · 201 words
+- [N.J.S.A. 52:27D-210. Additional violations; penalties](52-27D-210.md) · 1,248 words
+- [N.J.S.A. 52:27D-211. Method of service of notices, rules, decisions and orders](52-27D-211.md) · 354 words
+- [N.J.S.A. 52:27D-212. Records; public inspection](52-27D-212.md) · 49 words
+- [N.J.S.A. 52:27D-213. Applicability of act; inspection of government owned buildings](52-27D-213.md) · 289 words
+- [N.J.S.A. 52:27D-214. Definitions](52-27D-214.md) · 218 words
+- [N.J.S.A. 52:27D-215. Terminal with tank filled by pipeline; requirements; high level alarm system; fire and emergency plan](52-27D-215.md) · 384 words
+- [N.J.S.A. 52:27D-216. Attended terminal; additional requirements](52-27D-216.md) · 329 words
+- [N.J.S.A. 52:27D-217. Unattended terminal; additional requirements](52-27D-217.md) · 125 words
+- [N.J.S.A. 52:27D-218. Variations from requirements; procedure](52-27D-218.md) · 69 words
+- [N.J.S.A. 52:27D-219. Rules and regulations](52-27D-219.md) · 29 words
+- [N.J.S.A. 52:27D-220. Application of s.s. 52:27D-208, 52:27D-210 to this act](52-27D-220.md) · 27 words
+- [N.J.S.A. 52:27D-221. Ordinance more restrictive than requirements of this act; prohibition](52-27D-221.md) · 17 words
+- [N.J.S.A. 52:27D-222. Definitions](52-27D-222.md) · 531 words
+- [N.J.S.A. 52:27D-223. List of unusually hazardous substances](52-27D-223.md) · 292 words
+- [N.J.S.A. 52:27D-224. Emergency response plan](52-27D-224.md) · 265 words
+- [N.J.S.A. 52:27D-224.1. Evacuation, emergency building operations plan for certain multiple dwellings, filing with municipality](52-27D-224.1.md) · 218 words
+- [N.J.S.A. 52:27D-224.2. Notification relative to disruption of services, "essential services" defined](52-27D-224.2.md) · 81 words
+- [N.J.S.A. 52:27D-224.3. Emergency operations plan for venues, facilities, certain](52-27D-224.3.md) · 414 words
+- [N.J.S.A. 52:27D-225. Penalty](52-27D-225.md) · 81 words
+- [N.J.S.A. 52:27D-226. Breathing apparatus](52-27D-226.md) · 35 words
+- [N.J.S.A. 52:27D-227. Fact sheet transmittal](52-27D-227.md) · 90 words
+- [N.J.S.A. 52:27D-228. Revision of list, fact sheets](52-27D-228.md) · 43 words
+- [N.J.S.A. 52:27D-280. Short title](52-27D-280.md) · 26 words
+- [N.J.S.A. 52:27D-281. Findings, declarations](52-27D-281.md) · 172 words
+- [N.J.S.A. 52:27D-281a. Information on homeless prevention programs, services made available on Internet website, Department of Community Affairs](52-27D-281a.md) · 610 words
+- [N.J.S.A. 52:27D-281b. Non-Internet application method for housing, shelter, or rental assistance programs](52-27D-281b.md) · 101 words
+- [N.J.S.A. 52:27D-282. Temporary rental or housing assistance; eligibility](52-27D-282.md) · 79 words
+- [N.J.S.A. 52:27D-283. Alternative sources of rental assistance; priority of housing to assistance applicants](52-27D-283.md) · 107 words
+- [N.J.S.A. 52:27D-284. Benefits not income for eligibility and tax purposes](52-27D-284.md) · 35 words
+- [N.J.S.A. 52:27D-285. Standards of habitability for housing units](52-27D-285.md) · 43 words
+- [N.J.S.A. 52:27D-286. Fund; appropriation; housing demonstration fund moneys](52-27D-286.md) · 200 words
+- [N.J.S.A. 52:27D-287. Maximum lengths of terms of eligibility; conversion of loans to grants](52-27D-287.md) · 46 words
+- [N.J.S.A. 52:27D-287a. Short title](52-27D-287a.md) · 17 words
+- [N.J.S.A. 52:27D-287b. Findings, declarations relative to county homelessness trust funds](52-27D-287b.md) · 290 words
+- [N.J.S.A. 52:27D-287c. Definitions relative to county homelessness trust funds](52-27D-287c.md) · 450 words
+- [N.J.S.A. 52:27D-287d. Adoption of homeless housing plan by local government](52-27D-287d.md) · 123 words
+- [N.J.S.A. 52:27D-287e. "County Homelessness Trust Fund."](52-27D-287e.md) · 210 words
+- [N.J.S.A. 52:27D-287f. Utilization of County Homelessness Trust Fund](52-27D-287f.md) · 347 words
+- [N.J.S.A. 52:27D-287g. Intercounty collaboration](52-27D-287g.md) · 30 words
+- [N.J.S.A. 52:27D-287h. Short title](52-27D-287h.md) · 17 words
+- [N.J.S.A. 52:27D-287i. Findings, declarations](52-27D-287i.md) · 141 words
+- [N.J.S.A. 52:27D-287j. Definitions](52-27D-287j.md) · 249 words
+- [N.J.S.A. 52:27D-287k. Homeless housing plan, resolution adopted by municipalities](52-27D-287k.md) · 152 words
+- [N.J.S.A. 52:27D-287l. Municipal homelessness trust fund](52-27D-287l.md) · 346 words
+- [N.J.S.A. 52:27D-287m. Homeless housing grant program](52-27D-287m.md) · 307 words
+- [N.J.S.A. 52:27D-287.1. Rental assistance program for low income households, senior citizens, veterans](52-27D-287.1.md) · 389 words
+- [N.J.S.A. 52:27D-287.2. Regulations](52-27D-287.2.md) · 22 words
+- [N.J.S.A. 52:27D-287.3. Annual RTF allocation to fund rental assistance grants](52-27D-287.3.md) · 111 words
+- [N.J.S.A. 52:27D-287.4. Requirements for certain recipients of rental assistance grants](52-27D-287.4.md) · 418 words
+- [N.J.S.A. 52:27D-287.5. Office of Homelessness Prevention](52-27D-287.5.md) · 558 words
+- [N.J.S.A. 52:27D-287.6. Findings, declarations; "Interagency Council on Homelessness."](52-27D-287.6.md) · 712 words
+- [N.J.S.A. 52:27D-287.6a. Commissioner of Community Affairs, notification, New Jersey Homelessness Prevention Task Force termination, transfer to Interagency Council on Homelessness](52-27D-287.6a.md) · 63 words
+- [N.J.S.A. 52:27D-287.7. Findings, declarations](52-27D-287.7.md) · 723 words
+- [N.J.S.A. 52:27D-287.8. Definitions](52-27D-287.8.md) · 447 words
+- [N.J.S.A. 52:27D-287.9. Eviction under certain circumstances prohibited](52-27D-287.9.md) · 1,428 words
+- [N.J.S.A. 52:27D-287.10. "Eviction Prevention Program."](52-27D-287.10.md) · 1,637 words
+- [N.J.S.A. 52:27D-287.11. "Office of Eviction Prevention."](52-27D-287.11.md) · 188 words
+- [N.J.S.A. 52:27D-287.12. Definitions](52-27D-287.12.md) · 450 words
+- [N.J.S.A. 52:27D-287.13. Rent increases limited, covered dwelling sites](52-27D-287.13.md) · 1,085 words
+- [N.J.S.A. 52:27D-287.14. Effect on other measures regarding rent control, leveling, stabilization](52-27D-287.14.md) · 418 words
+- [N.J.S.A. 52:27D-288. Short title](52-27D-288.md) · 18 words
+- [N.J.S.A. 52:27D-289. Findings, declarations](52-27D-289.md) · 99 words
+- [N.J.S.A. 52:27D-290. Definitions](52-27D-290.md) · 99 words
+- [N.J.S.A. 52:27D-291. Demonstration training and resource center](52-27D-291.md) · 97 words
+- [N.J.S.A. 52:27D-292. Services and programs offered](52-27D-292.md) · 555 words
+- [N.J.S.A. 52:27D-293. Purposes](52-27D-293.md) · 69 words
+- [N.J.S.A. 52:27D-294. Coordination](52-27D-294.md) · 139 words
+- [N.J.S.A. 52:27D-295. Description and assessment of programs](52-27D-295.md) · 98 words
+- [N.J.S.A. 52:27D-296. Funding sources](52-27D-296.md) · 87 words
+- [N.J.S.A. 52:27D-297. Conformity to standards](52-27D-297.md) · 62 words
+- [N.J.S.A. 52:27D-298. Child care](52-27D-298.md) · 61 words
+- [N.J.S.A. 52:27D-299. Expense allowance](52-27D-299.md) · 138 words
+- [N.J.S.A. 52:27D-300. Study of child care lack](52-27D-300.md) · 64 words
+- [N.J.S.A. 52:27D-301. Short title](52-27D-301.md) · 14 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-302. Findings](52-27D-302.md) · 1,224 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-303. Declarations](52-27D-303.md) · 110 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-304. Definitions](52-27D-304.md) · 1,429 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-304.1. Council on Affordable Housing abolished; report to Governor, Legislature, municipalities](52-27D-304.1.md) · 4,084 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-304.1a. Municipal clerk, authority, written statement, support of affordable housing programs, projects, indication of need](52-27D-304.1a.md) · 126 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-304.2. Municipal present need, 10-year round, determination of affordable housing obligations](52-27D-304.2.md) · 339 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-304.3. Present, prospective fair share obligation, low- and moderate-income housing, methodologies](52-27D-304.3.md) · 1,184 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-304.4. Priority consideration, municipalities in compliance, fair share housing](52-27D-304.4.md) · 431 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-310. Essential components of municipality's housing element](52-27D-310.md) · 493 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-310.1. Computing municipal adjustment, exclusions](52-27D-310.1.md) · 510 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-310.2. Reservation of park land](52-27D-310.2.md) · 83 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-311. Provision of fair share by municipality](52-27D-311.md) · 2,323 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-311a. Adaptability requirement; "new construction" defined](52-27D-311a.md) · 65 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-311b. Assurance of adaptability requirements; council measures](52-27D-311b.md) · 263 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-311.1. Demolition invalidated](52-27D-311.1.md) · 141 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-311.2. Purchase of privately owned land by municipality for fair share housing](52-27D-311.2.md) · 165 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-312. Regional contribution agreements](52-27D-312.md) · 1,381 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-313. Petition for substantive certification](52-27D-313.md) · 421 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-313.2. "Affordable Housing Dispute Resolution Program" established](52-27D-313.2.md) · 623 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-313.3. Adoption of transitional rules, regulations, implementation, affordable housing, timeline; Uniform Housing Affordability Controls, update](52-27D-313.3.md) · 546 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-320. "New Jersey Affordable Housing Trust Fund."](52-27D-320.md) · 2,072 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-320.1. Appropriation to the "New Jersey Affordable Housing Trust Fund."](52-27D-320.1.md) · 200 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-321. Affordable housing assistance](52-27D-321.md) · 1,420 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-321.1. Allocation of low-income tax credits](52-27D-321.1.md) · 154 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-321.2. Maintenance, publishing of annual report by NJHMFA](52-27D-321.2.md) · 88 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-321.3. Findings, declarations relative to online marketing of affordable housing units](52-27D-321.3.md) · 340 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-321.4. Definitions relative to online marketing of affordable housing units](52-27D-321.4.md) · 142 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-321.5. Administration of online portal](52-27D-321.5.md) · 23 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-321.6. Requirements for implementing marketing plan](52-27D-321.6.md) · 1,028 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-321.7. Municipalities to submit information, affordable, veteran, senior citizen housing; definitions](52-27D-321.7.md) · 415 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-324. Agency administration of controls, agreements to provide services](52-27D-324.md) · 209 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-325. Municipal powers](52-27D-325.md) · 200 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329. Prior law applicable](52-27D-329.md) · 43 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329.1. Coordination, review of housing elements](52-27D-329.1.md) · 215 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329.2. Authorization of municipality to impose, collect development fees](52-27D-329.2.md) · 2,024 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329.4. Maintenance, publication of up-to-date municipal status report](52-27D-329.4.md) · 245 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329.5. Short title](52-27D-329.5.md) · 26 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329.6. Findings, declarations relative to housing rehabilitation and assistance](52-27D-329.6.md) · 248 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329.7. Urban Housing Assistance Program, "Urban Housing Assistance Fund"; rules, regulations](52-27D-329.7.md) · 354 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329.8. Annual appropriation](52-27D-329.8.md) · 205 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329.9. Developments, certain, in certain regional planning entities](52-27D-329.9.md) · 419 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-329.20. Multigenerational Family Housing Continuity Commission](52-27D-329.20.md) · 618 words · featured: Fair Housing Act (affordable housing, Mount Laurel)
+- [N.J.S.A. 52:27D-330. Short title](52-27D-330.md) · 20 words
+- [N.J.S.A. 52:27D-331. Findings, declarations](52-27D-331.md) · 143 words
+- [N.J.S.A. 52:27D-332. Definitions](52-27D-332.md) · 435 words
+- [N.J.S.A. 52:27D-333. Certificate of authority](52-27D-333.md) · 605 words
+- [N.J.S.A. 52:27D-334. Revocation of certificates](52-27D-334.md) · 291 words
+- [N.J.S.A. 52:27D-335. Acquisition of ownership interest](52-27D-335.md) · 215 words
+- [N.J.S.A. 52:27D-336. Initial disclosure statement](52-27D-336.md) · 1,330 words
+- [N.J.S.A. 52:27D-337. Annual disclosure statement](52-27D-337.md) · 266 words
+- [N.J.S.A. 52:27D-338. False, misleading statements](52-27D-338.md) · 183 words
+- [N.J.S.A. 52:27D-339. Liquid reserves](52-27D-339.md) · 207 words
+- [N.J.S.A. 52:27D-340. Escrow account](52-27D-340.md) · 205 words
+- [N.J.S.A. 52:27D-341. Filing of lien](52-27D-341.md) · 213 words
+- [N.J.S.A. 52:27D-342. Release from escrow](52-27D-342.md) · 713 words
+- [N.J.S.A. 52:27D-343. Collateral](52-27D-343.md) · 30 words
+- [N.J.S.A. 52:27D-344. Continuing care agreement](52-27D-344.md) · 1,348 words
+- [N.J.S.A. 52:27D-345. Residents' organizations; quarterly meeting](52-27D-345.md) · 403 words
+- [N.J.S.A. 52:27D-346. Bankruptcy proceedings](52-27D-346.md) · 683 words
+- [N.J.S.A. 52:27D-347. Liability for damages](52-27D-347.md) · 520 words
+- [N.J.S.A. 52:27D-348. Investigatory powers](52-27D-348.md) · 107 words
+- [N.J.S.A. 52:27D-349. Examination of records](52-27D-349.md) · 27 words
+- [N.J.S.A. 52:27D-350. Consumers' guide; residents' rights booklet](52-27D-350.md) · 61 words
+- [N.J.S.A. 52:27D-351. Violations, enforcement; penalties](52-27D-351.md) · 683 words
+- [N.J.S.A. 52:27D-352. Criminal violations](52-27D-352.md) · 76 words
+- [N.J.S.A. 52:27D-353. Fees](52-27D-353.md) · 51 words
+- [N.J.S.A. 52:27D-354. One year to comply](52-27D-354.md) · 52 words
+- [N.J.S.A. 52:27D-355. Exclusion](52-27D-355.md) · 54 words
+- [N.J.S.A. 52:27D-356. Fewer than 50 residents](52-27D-356.md) · 62 words
+- [N.J.S.A. 52:27D-357. Continuing Care Advisory Council](52-27D-357.md) · 559 words
+- [N.J.S.A. 52:27D-358. Rules, regulations](52-27D-358.md) · 46 words
+- [N.J.S.A. 52:27D-359. Health Department authority](52-27D-359.md) · 41 words
+- [N.J.S.A. 52:27D-360. Community Affairs authority](52-27D-360.md) · 33 words
+- [N.J.S.A. 52:27D-360.1. Short title](52-27D-360.1.md) · 29 words
+- [N.J.S.A. 52:27D-360.2. Receipt of disclosure statement, explanation by prospective resident](52-27D-360.2.md) · 139 words
+- [N.J.S.A. 52:27D-360.3. Rights of residents of community](52-27D-360.3.md) · 1,106 words
+- [N.J.S.A. 52:27D-360.4. Transfer, reassignment of resident](52-27D-360.4.md) · 134 words
+- [N.J.S.A. 52:27D-360.5. "Bill of Rights for Continuing Care Retirement Community Residents in Independent Living."](52-27D-360.5.md) · 195 words
+- [N.J.S.A. 52:27D-360.6. Information provided to resident](52-27D-360.6.md) · 276 words
+- [N.J.S.A. 52:27D-360.7. Cancellation of agreement, returning of refundable entrance fee limited, disposition of personal property](52-27D-360.7.md) · 639 words
+- [N.J.S.A. 52:27D-360.8. Provision of information relative to the influenza vaccine for older adults](52-27D-360.8.md) · 243 words
+- [N.J.S.A. 52:27D-360.9. Posting of information](52-27D-360.9.md) · 51 words
+- [N.J.S.A. 52:27D-360.10. Rules, regulations](52-27D-360.10.md) · 34 words
+- [N.J.S.A. 52:27D-361. Findings, declarations](52-27D-361.md) · 122 words
+- [N.J.S.A. 52:27D-362. Definitions](52-27D-362.md) · 143 words
+- [N.J.S.A. 52:27D-363. Loans authorized](52-27D-363.md) · 837 words
+- [N.J.S.A. 52:27D-364. Volunteer Emergency Service Organization Loan Fund](52-27D-364.md) · 123 words
+- [N.J.S.A. 52:27D-365. Rules, regulations](52-27D-365.md) · 51 words
+- [N.J.S.A. 52:27D-366. Short title](52-27D-366.md) · 17 words
+- [N.J.S.A. 52:27D-367. Findings](52-27D-367.md) · 338 words
+- [N.J.S.A. 52:27D-368. Determinations](52-27D-368.md) · 130 words
+- [N.J.S.A. 52:27D-369. Definitions](52-27D-369.md) · 226 words
+- [N.J.S.A. 52:27D-370. Neighborhood Housing Services Grant Fund](52-27D-370.md) · 139 words
+- [N.J.S.A. 52:27D-371. Grants from fund](52-27D-371.md) · 77 words
+- [N.J.S.A. 52:27D-372. Revolving loan fund](52-27D-372.md) · 72 words
+- [N.J.S.A. 52:27D-373. Qualifications for grants](52-27D-373.md) · 377 words
+- [N.J.S.A. 52:27D-374. Limitation on grants](52-27D-374.md) · 48 words
+- [N.J.S.A. 52:27D-375. Commissioner as member of board of directors](52-27D-375.md) · 33 words
+- [N.J.S.A. 52:27D-376. Reduction of grants](52-27D-376.md) · 52 words
+- [N.J.S.A. 52:27D-377. Inspections by commissioner](52-27D-377.md) · 99 words
+- [N.J.S.A. 52:27D-378. Default](52-27D-378.md) · 116 words
+- [N.J.S.A. 52:27D-379. Additional funding](52-27D-379.md) · 46 words
+- [N.J.S.A. 52:27D-380. Rules, regulations](52-27D-380.md) · 35 words
+- [N.J.S.A. 52:27D-381. Local Government Education Program](52-27D-381.md) · 24 words
+- [N.J.S.A. 52:27D-382. Purpose](52-27D-382.md) · 35 words
+- [N.J.S.A. 52:27D-383. Duties of commissioner](52-27D-383.md) · 84 words
+- [N.J.S.A. 52:27D-384. Short title](52-27D-384.md) · 18 words
+- [N.J.S.A. 52:27D-385. Findings, declarations](52-27D-385.md) · 118 words
+- [N.J.S.A. 52:27D-386. Definitions](52-27D-386.md) · 147 words
+- [N.J.S.A. 52:27D-387. Levels of qualifying municipalities](52-27D-387.md) · 67 words
+- [N.J.S.A. 52:27D-388. Allocation to qualifying municipalities](52-27D-388.md) · 90 words
+- [N.J.S.A. 52:27D-389. Formula for allocation](52-27D-389.md) · 147 words
+- [N.J.S.A. 52:27D-390. Determination](52-27D-390.md) · 72 words
+- [N.J.S.A. 52:27D-391. Payment](52-27D-391.md) · 25 words
+- [N.J.S.A. 52:27D-392. Reduction in property tax level](52-27D-392.md) · 172 words
+- [N.J.S.A. 52:27D-393. Approval of budget](52-27D-393.md) · 41 words
+- [N.J.S.A. 52:27D-394. Appropriation](52-27D-394.md) · 28 words
+- [N.J.S.A. 52:27D-395. Short title](52-27D-395.md) · 15 words
+- [N.J.S.A. 52:27D-396. Findings, declarations](52-27D-396.md) · 237 words
+- [N.J.S.A. 52:27D-397. Definitions](52-27D-397.md) · 551 words
+- [N.J.S.A. 52:27D-398. Establishment of community action board](52-27D-398.md) · 216 words
+- [N.J.S.A. 52:27D-399. Purposes of community action agency](52-27D-399.md) · 176 words
+- [N.J.S.A. 52:27D-400. Goals of community action programs](52-27D-400.md) · 102 words
+- [N.J.S.A. 52:27D-401. Powers of community action agency](52-27D-401.md) · 129 words
+- [N.J.S.A. 52:27D-402. Assurances of present or future funding](52-27D-402.md) · 484 words
+- [N.J.S.A. 52:27D-403. Approval of allocation of federal funds](52-27D-403.md) · 20 words
+- [N.J.S.A. 52:27D-404. Distribution of State Funds](52-27D-404.md) · 59 words
+- [N.J.S.A. 52:27D-405. Rules, regulations](52-27D-405.md) · 60 words
+- [N.J.S.A. 52:27D-406. Short title](52-27D-406.md) · 16 words
+- [N.J.S.A. 52:27D-407. Definitions](52-27D-407.md) · 732 words
+- [N.J.S.A. 52:27D-408. Comprehensive public awareness program; task force](52-27D-408.md) · 206 words
+- [N.J.S.A. 52:27D-409. Report of suspected abuse, neglect, exploitation](52-27D-409.md) · 319 words
+- [N.J.S.A. 52:27D-410. Access for reporting abuse, neglect, exploitation; evaluation](52-27D-410.md) · 230 words
+- [N.J.S.A. 52:27D-411. Determination of need for protective services; referrals](52-27D-411.md) · 229 words
+- [N.J.S.A. 52:27D-412. Petition for order enjoining caretaker from interfering with provision of services](52-27D-412.md) · 179 words
+- [N.J.S.A. 52:27D-413. Petition for authorization to provide emergency protective services; hearing](52-27D-413.md) · 543 words
+- [N.J.S.A. 52:27D-414. Petition for order authorizing provision of protective services](52-27D-414.md) · 545 words
+- [N.J.S.A. 52:27D-415. Permanent changes in living situation not authorized](52-27D-415.md) · 61 words
+- [N.J.S.A. 52:27D-416. Legal action](52-27D-416.md) · 29 words
+- [N.J.S.A. 52:27D-417. Motion for review of court order](52-27D-417.md) · 54 words
+- [N.J.S.A. 52:27D-418. Payments](52-27D-418.md) · 24 words
+- [N.J.S.A. 52:27D-419. Report of alleged criminal act](52-27D-419.md) · 76 words
+- [N.J.S.A. 52:27D-420. Confidentiality of records, communications](52-27D-420.md) · 76 words
+- [N.J.S.A. 52:27D-421. Central registry](52-27D-421.md) · 58 words
+- [N.J.S.A. 52:27D-422. Training program](52-27D-422.md) · 50 words
+- [N.J.S.A. 52:27D-423. Rules, regulations](52-27D-423.md) · 162 words
+- [N.J.S.A. 52:27D-424. Annual report](52-27D-424.md) · 35 words
+- [N.J.S.A. 52:27D-425. Nonapplicability of act](52-27D-425.md) · 26 words
+- [N.J.S.A. 52:27D-426. Transfer of funding, programs, positions](52-27D-426.md) · 78 words
+- [N.J.S.A. 52:27D-427. Definitions](52-27D-427.md) · 462 words
+- [N.J.S.A. 52:27D-428. Certification of business firms performing lead evaluation, abatement work](52-27D-428.md) · 514 words
+- [N.J.S.A. 52:27D-429. Certification regulations](52-27D-429.md) · 225 words
+- [N.J.S.A. 52:27D-430. Regulations, requirements, guidelines](52-27D-430.md) · 66 words
+- [N.J.S.A. 52:27D-431. Enforcement by commissioner, representative](52-27D-431.md) · 89 words
+- [N.J.S.A. 52:27D-432. Denial, suspension, conditions upon, revocation, refusal to renew certification](52-27D-432.md) · 246 words
+- [N.J.S.A. 52:27D-433. Civil actions for injunctive relief to enforce, prevent violations](52-27D-433.md) · 68 words
+- [N.J.S.A. 52:27D-434. Violators guilty of disorderly persons offense, corporate liability](52-27D-434.md) · 112 words
+- [N.J.S.A. 52:27D-435. Imposition of administrative civil penalty, violation defined](52-27D-435.md) · 368 words
+- [N.J.S.A. 52:27D-436. Regulations, requirements, guidelines](52-27D-436.md) · 102 words
+- [N.J.S.A. 52:27D-437. Delegation of administrative, enforcement duties, functions](52-27D-437.md) · 196 words
+- [N.J.S.A. 52:27D-437.1. Short title](52-27D-437.1.md) · 17 words
+- [N.J.S.A. 52:27D-437.2. Findings, declarations relative to lead hazard control](52-27D-437.2.md) · 312 words
+- [N.J.S.A. 52:27D-437.3. Definitions relative to lead hazard control](52-27D-437.3.md) · 521 words
+- [N.J.S.A. 52:27D-437.4. "Lead Hazard Control Assistance Fund."](52-27D-437.4.md) · 263 words
+- [N.J.S.A. 52:27D-437.5. Grants, loans](52-27D-437.5.md) · 509 words
+- [N.J.S.A. 52:27D-437.6. Rules, regulations](52-27D-437.6.md) · 176 words
+- [N.J.S.A. 52:27D-437.7. Registry of loan, grant projects](52-27D-437.7.md) · 178 words
+- [N.J.S.A. 52:27D-437.8. Review of cases of immediate risk by commissioner; liability for relocation costs](52-27D-437.8.md) · 626 words
+- [N.J.S.A. 52:27D-437.9. Emergency Lead Poisoning Relocation Fund](52-27D-437.9.md) · 289 words
+- [N.J.S.A. 52:27D-437.10. Additional fee per unit inspected](52-27D-437.10.md) · 134 words
+- [N.J.S.A. 52:27D-437.11. Credit to fund of certain sales tax on paint, etc](52-27D-437.11.md) · 205 words
+- [N.J.S.A. 52:27D-437.12. Exemptions from inspection](52-27D-437.12.md) · 125 words
+- [N.J.S.A. 52:27D-437.13. Inapplicability of payment limitations](52-27D-437.13.md) · 56 words
+- [N.J.S.A. 52:27D-437.14. Report to Legislature](52-27D-437.14.md) · 128 words
+- [N.J.S.A. 52:27D-437.15. Modification of regulations concerning lead hazards](52-27D-437.15.md) · 58 words
+- [N.J.S.A. 52:27D-437.16. Definitions relative to lead-based paint hazards](52-27D-437.16.md) · 2,053 words
+- [N.J.S.A. 52:27D-437.17. Statewide multifaceted, ongoing educational program relative to lead-based paint hazards](52-27D-437.17.md) · 206 words
+- [N.J.S.A. 52:27D-437.18. Disclosure requirement prohibition for application for lead remediation funding](52-27D-437.18.md) · 98 words
+- [N.J.S.A. 52:27D-437.19. Investigations of complaint; penalties](52-27D-437.19.md) · 196 words
+- [N.J.S.A. 52:27D-437.20. Rules, regulations](52-27D-437.20.md) · 170 words
+- [N.J.S.A. 52:27D-438. Short title](52-27D-438.md) · 19 words
+- [N.J.S.A. 52:27D-439. "Energy Tax Receipts Property Tax Relief Fund."](52-27D-439.md) · 1,261 words
+- [N.J.S.A. 52:27D-440. Excess of net tax payments credited to fund, additional aid](52-27D-440.md) · 188 words
+- [N.J.S.A. 52:27D-441. Appropriation, distribution of amounts from fund, requirement; consequences of failure](52-27D-441.md) · 357 words
+- [N.J.S.A. 52:27D-442. Distribution of Consolidated Municipal Property Tax Relief Aid](52-27D-442.md) · 446 words
+- [N.J.S.A. 52:27D-443. Short title](52-27D-443.md) · 18 words
+- [N.J.S.A. 52:27D-444. Findings, declarations relative to financial assistance to certain women's businesses](52-27D-444.md) · 369 words
+- [N.J.S.A. 52:27D-445. Definitions relative to financial assistance to certain women's businesses](52-27D-445.md) · 294 words
+- [N.J.S.A. 52:27D-446. "New Jersey Women's Micro-Business Credit Program."](52-27D-446.md) · 667 words
+- [N.J.S.A. 52:27D-447. Use of program moneys](52-27D-447.md) · 779 words
+- [N.J.S.A. 52:27D-448. Certification of nonprofit community development corporation or Statewide organization](52-27D-448.md) · 92 words
+- [N.J.S.A. 52:27D-449. Additional powers of department](52-27D-449.md) · 129 words
+- [N.J.S.A. 52:27D-450. Preparation of reports on program](52-27D-450.md) · 152 words
+- [N.J.S.A. 52:27D-451. Rules, regulations](52-27D-451.md) · 145 words
+- [N.J.S.A. 52:27D-452. "Main Street New Jersey" program; duties of DCA](52-27D-452.md) · 277 words
+- [N.J.S.A. 52:27D-453. Rules, regulations](52-27D-453.md) · 43 words
+- [N.J.S.A. 52:27D-454. Assistance provided to certain municipalities](52-27D-454.md) · 133 words
+- [N.J.S.A. 52:27D-454.1. UEZ funding assistance included for eligibility for "Main Street New Jersey" program](52-27D-454.1.md) · 162 words
+- [N.J.S.A. 52:27D-455. Services provided to municipality selected for program](52-27D-455.md) · 137 words
+- [N.J.S.A. 52:27D-456. Main Street New Jersey Advisory Board](52-27D-456.md) · 332 words
+- [N.J.S.A. 52:27D-457. "Main Street New Jersey Program Fund."](52-27D-457.md) · 105 words
+- [N.J.S.A. 52:27D-458. Continued provision of assistance to municipalities selected prior to law](52-27D-458.md) · 41 words
+- [N.J.S.A. 52:27D-459. Short title](52-27D-459.md) · 25 words
+- [N.J.S.A. 52:27D-460. Findings, declaration relative to "Revenue Allocation District Financing Act"](52-27D-460.md) · 290 words
+- [N.J.S.A. 52:27D-461. Definitions relative to the "Revenue Allocation District Financing Act."](52-27D-461.md) · 946 words
+- [N.J.S.A. 52:27D-462. Establishment of districts](52-27D-462.md) · 519 words
+- [N.J.S.A. 52:27D-463. Proposed preliminary revenue allocation plan](52-27D-463.md) · 323 words
+- [N.J.S.A. 52:27D-464. Submission of ordinance as application](52-27D-464.md) · 305 words
+- [N.J.S.A. 52:27D-465. Written recommendations by board](52-27D-465.md) · 173 words
+- [N.J.S.A. 52:27D-466. No alteration of established district without amending ordinance](52-27D-466.md) · 55 words
+- [N.J.S.A. 52:27D-467. Property tax increment base for altered districts](52-27D-467.md) · 168 words
+- [N.J.S.A. 52:27D-468. Powers, responsibilities of district agent](52-27D-468.md) · 470 words
+- [N.J.S.A. 52:27D-469. Eligible revenues](52-27D-469.md) · 325 words
+- [N.J.S.A. 52:27D-470. Adoption of final revenue allocation plan](52-27D-470.md) · 341 words
+- [N.J.S.A. 52:27D-471. Submissions of final revenue allocation plan](52-27D-471.md) · 305 words
+- [N.J.S.A. 52:27D-472. Written recommendations by board](52-27D-472.md) · 239 words
+- [N.J.S.A. 52:27D-473. Calculation of property tax increment](52-27D-473.md) · 606 words
+- [N.J.S.A. 52:27D-474. Deposit of pledged revenues](52-27D-474.md) · 172 words
+- [N.J.S.A. 52:27D-475. Submission of operating budget](52-27D-475.md) · 135 words
+- [N.J.S.A. 52:27D-476. Revenue allocation fund for district](52-27D-476.md) · 176 words
+- [N.J.S.A. 52:27D-477. Payment of project costs; distribution of moneys](52-27D-477.md) · 308 words
+- [N.J.S.A. 52:27D-478. Termination, dissolution of district](52-27D-478.md) · 161 words
+- [N.J.S.A. 52:27D-479. Calculation of general tax rate](52-27D-479.md) · 123 words
+- [N.J.S.A. 52:27D-480. Powers of district agent following adoption of ordinance](52-27D-480.md) · 373 words
+- [N.J.S.A. 52:27D-481. Issuance of bonds, notes](52-27D-481.md) · 318 words
+- [N.J.S.A. 52:27D-482. Bonds, notes considered general obligations](52-27D-482.md) · 192 words
+- [N.J.S.A. 52:27D-483. Guarantee of bonds](52-27D-483.md) · 632 words
+- [N.J.S.A. 52:27D-484. Power of district agent to secure payment](52-27D-484.md) · 963 words
+- [N.J.S.A. 52:27D-485. Pledge of district agent valid, binding](52-27D-485.md) · 140 words
+- [N.J.S.A. 52:27D-486. Immunity from personal liability](52-27D-486.md) · 44 words
+- [N.J.S.A. 52:27D-487. Establishment of reserves, funds, account](52-27D-487.md) · 159 words
+- [N.J.S.A. 52:27D-488. Bonds exempt from taxation](52-27D-488.md) · 113 words
+- [N.J.S.A. 52:27D-489. Severability](52-27D-489.md) · 101 words
+- [N.J.S.A. 52:27D-489a. Short title](52-27D-489a.md) · 19 words
+- [N.J.S.A. 52:27D-489b. Findings, declarations relative to economic stimulus](52-27D-489b.md) · 579 words
+- [N.J.S.A. 52:27D-489c. Definitions relative to economic stimulus](52-27D-489c.md) · 3,953 words
+- [N.J.S.A. 52:27D-489d. Establishment of local Economic Development and Growth Grant program](52-27D-489d.md) · 493 words
+- [N.J.S.A. 52:27D-489e. Economic Redevelopment and Growth Grant Program](52-27D-489e.md) · 628 words
+- [N.J.S.A. 52:27D-489f. Payment to developer from State](52-27D-489f.md) · 3,140 words
+- [N.J.S.A. 52:27D-489g. Payment to developers from municipalities](52-27D-489g.md) · 119 words
+- [N.J.S.A. 52:27D-489h. Incentive grant application form, procedures](52-27D-489h.md) · 687 words
+- [N.J.S.A. 52:27D-489i. Certain grant agreements permitted](52-27D-489i.md) · 1,518 words
+- [N.J.S.A. 52:27D-489i1. Provisions applied to mixed-use parking project](52-27D-489i1.md) · 457 words
+- [N.J.S.A. 52:27D-489j. Assistance to developer to enhance credit](52-27D-489j.md) · 36 words
+- [N.J.S.A. 52:27D-489k. Agreement between developer and municipality](52-27D-489k.md) · 1,149 words
+- [N.J.S.A. 52:27D-489k1. Short title](52-27D-489k1.md) · 25 words
+- [N.J.S.A. 52:27D-489k2. Definitions](52-27D-489k2.md) · 817 words
+- [N.J.S.A. 52:27D-489k3. Issuance of bonds by municipality](52-27D-489k3.md) · 2,163 words
+- [N.J.S.A. 52:27D-489k4. Payments continuous lien](52-27D-489k4.md) · 720 words
+- [N.J.S.A. 52:27D-489k5. Incentive grant pledge may be secured by a mortgage](52-27D-489k5.md) · 138 words
+- [N.J.S.A. 52:27D-489k6. Bonds exempt from taxation](52-27D-489k6.md) · 87 words
+- [N.J.S.A. 52:27D-489k7. Pledge, covenant, agreement by State with bondholders](52-27D-489k7.md) · 144 words
+- [N.J.S.A. 52:27D-489k8. Severability](52-27D-489k8.md) · 166 words
+- [N.J.S.A. 52:27D-489k9. Filing of bond resolution, ordinance for public inspection](52-27D-489k9.md) · 358 words
+- [N.J.S.A. 52:27D-489k10. Powers of municipality relative to local improvements](52-27D-489k10.md) · 140 words
+- [N.J.S.A. 52:27D-489k11. Municipality may undertake local improvements on behalf of a redeveloper](52-27D-489k11.md) · 84 words
+- [N.J.S.A. 52:27D-489l. Creation of municipal redevelopment utility permitted](52-27D-489l.md) · 151 words
+- [N.J.S.A. 52:27D-489m. Certain laws inoperative, without effect relative to certain applications](52-27D-489m.md) · 97 words
+- [N.J.S.A. 52:27D-489n. Implementation guidelines, directives, rules, regulations](52-27D-489n.md) · 154 words
+- [N.J.S.A. 52:27D-489o. Ordinance for payment to municipal redeveloper for certain projects](52-27D-489o.md) · 227 words
+- [N.J.S.A. 52:27D-489p. Short title](52-27D-489p.md) · 19 words
+- [N.J.S.A. 52:27D-489q. Findings, declarations relative to the "New Jersey Economic Opportunity Act of 2013."](52-27D-489q.md) · 210 words
+- [N.J.S.A. 52:27D-489r. Definitions relative to the "New Jersey Economic Opportunity Act of 2013."](52-27D-489r.md) · 819 words
+- [N.J.S.A. 52:27D-489s. Authority of development entity](52-27D-489s.md) · 1,679 words
+- [N.J.S.A. 52:27D-489t. Severability](52-27D-489t.md) · 41 words
+- [N.J.S.A. 52:27D-489u. Appeal after property tax exemption terminated](52-27D-489u.md) · 52 words
+- [N.J.S.A. 52:27D-490. Short title](52-27D-490.md) · 18 words
+- [N.J.S.A. 52:27D-491. Definitions relative to the "Neighborhood Revitalization State Tax Credit Act."](52-27D-491.md) · 796 words
+- [N.J.S.A. 52:27D-492. Eligibility of business entity for certificate for neighborhood revitalization tax credits](52-27D-492.md) · 522 words
+- [N.J.S.A. 52:27D-493. Neighborhood preservation and revitalization plan required for eligibility](52-27D-493.md) · 97 words
+- [N.J.S.A. 52:27D-494. Approval of plan by department; standards](52-27D-494.md) · 434 words
+- [N.J.S.A. 52:27D-495. Project proposed by nonprofit organization, determination as to qualification](52-27D-495.md) · 455 words
+- [N.J.S.A. 52:27D-495.1. Microenterprise programs, certain, emphasis on project applications](52-27D-495.1.md) · 80 words
+- [N.J.S.A. 52:27D-496. Issuance of certificate](52-27D-496.md) · 662 words
+- [N.J.S.A. 52:27D-497. Monitoring of projects carried out by nonprofit organizations](52-27D-497.md) · 300 words
+- [N.J.S.A. 52:27D-498. Forms, procedures, rules; reports](52-27D-498.md) · 301 words
+- [N.J.S.A. 52:27D-499. Copy of certificate to taxpayers of the entity](52-27D-499.md) · 72 words
+- [N.J.S.A. 52:27D-500. Neighborhood Revitalization Non-lapsing Trust Fund](52-27D-500.md) · 94 words
+- [N.J.S.A. 52:27D-501. Findings, declarations relative to municipal consolidation and efficiency](52-27D-501.md) · 343 words
+- [N.J.S.A. 52:27D-502. "Commission," "local unit" defined](52-27D-502.md) · 46 words
+- [N.J.S.A. 52:27D-503. "Local Unit Alignment, Reorganization, and Consolidation Commission."](52-27D-503.md) · 375 words
+- [N.J.S.A. 52:27D-504. Organization of commission, executive director and staff, meetings](52-27D-504.md) · 129 words
+- [N.J.S.A. 52:27D-505. Duties of commission](52-27D-505.md) · 647 words
+- [N.J.S.A. 52:27D-506. Local entities to cooperate with commission](52-27D-506.md) · 121 words
+- [N.J.S.A. 52:27D-507. Annual report to Governor, Legislature; consolidation proposals](52-27D-507.md) · 229 words
+- [N.J.S.A. 52:27D-508. Recommendations put before voters; adoption](52-27D-508.md) · 363 words
+- [N.J.S.A. 52:27D-508.1. Definitions](52-27D-508.1.md) · 59 words
+- [N.J.S.A. 52:27D-508.2. Local government unit management enhancement review grant program established](52-27D-508.2.md) · 417 words
+- [N.J.S.A. 52:27D-508.3. Submission of reports to the director, Governor, Legislature](52-27D-508.3.md) · 284 words
+- [N.J.S.A. 52:27D-509. Short title](52-27D-509.md) · 17 words
+- [N.J.S.A. 52:27D-510. Definitions relative to propane gas service contracts](52-27D-510.md) · 159 words
+- [N.J.S.A. 52:27D-511. Rules, regulations; information provided to customers, required contents](52-27D-511.md) · 1,373 words
+- [N.J.S.A. 52:27D-512. Violations, penalties](52-27D-512.md) · 80 words
+- [N.J.S.A. 52:27D-513. Severability](52-27D-513.md) · 41 words
+- [N.J.S.A. 52:27D-514. Board of Landscape Irrigation Contractors, continued, transferred to DCI](52-27D-514.md) · 130 words
+- [N.J.S.A. 52:27D-515. Provisions of C.52:14D-1 et seq. applicable](52-27D-515.md) · 49 words
+- [N.J.S.A. 52:27D-516. Short title](52-27D-516.md) · 19 words
+- [N.J.S.A. 52:27D-517. Definitions relative to housing for certain veterans](52-27D-517.md) · 429 words
+- [N.J.S.A. 52:27D-518. Pilot program](52-27D-518.md) · 916 words
+- [N.J.S.A. 52:27D-519. Rules, regulations](52-27D-519.md) · 56 words
+- [N.J.S.A. 52:27D-520. "Recovery Infrastructure Fund."](52-27D-520.md) · 486 words
+- [N.J.S.A. 52:27D-521. "Boardwalk Preservation Fund" established, functions; annual report, Governor, Legislature](52-27D-521.md) · 388 words

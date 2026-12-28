@@ -1,0 +1,76 @@
+# N.J.S.A. 54:40A
+
+New Jersey Statutes, Title 54. Taxation, chapter 40A. Code id: `us-nj/statutes`. 72 sections, 14,676 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 54:40A-1. Short title](54-40A-1.md) · 14 words
+- [N.J.S.A. 54:40A-2. Cigarette tax definitions](54-40A-2.md) · 713 words
+- [N.J.S.A. 54:40A-3. Licenses required](54-40A-3.md) · 57 words
+- [N.J.S.A. 54:40A-4. License; issuance, fees](54-40A-4.md) · 2,102 words
+- [N.J.S.A. 54:40A-4.1. Sign required; violations, penalties](54-40A-4.1.md) · 133 words
+- [N.J.S.A. 54:40A-4.2. Sale of single, less than packs of 20; violations, fine](54-40A-4.2.md) · 158 words
+- [N.J.S.A. 54:40A-4.3. Enforcement of single, less than packs of 20 sale violations](54-40A-4.3.md) · 141 words
+- [N.J.S.A. 54:40A-5. Revocation of license](54-40A-5.md) · 160 words
+- [N.J.S.A. 54:40A-6. License required in addition to other license](54-40A-6.md) · 22 words
+- [N.J.S.A. 54:40A-7. Reports required; penalty required for not filing reports](54-40A-7.md) · 411 words
+- [N.J.S.A. 54:40A-7.1. Monthly report produced by director](54-40A-7.1.md) · 71 words
+- [N.J.S.A. 54:40A-8. Tax imposed; rate](54-40A-8.md) · 33 words
+- [N.J.S.A. 54:40A-9. Sales to the State and political subdivisions of the State](54-40A-9.md) · 40 words
+- [N.J.S.A. 54:40A-9.1. Sales by licensed manufacturers to licensed distributors](54-40A-9.1.md) · 37 words
+- [N.J.S.A. 54:40A-10. Sales exempt from taxes](54-40A-10.md) · 62 words
+- [N.J.S.A. 54:40A-11. Director to provide revenue stamps](54-40A-11.md) · 722 words
+- [N.J.S.A. 54:40A-11.1. Cost study](54-40A-11.1.md) · 175 words
+- [N.J.S.A. 54:40A-12. Distributors shall not sell stamps; exceptions](54-40A-12.md) · 31 words
+- [N.J.S.A. 54:40A-13. Credit sales of revenue stamps](54-40A-13.md) · 105 words
+- [N.J.S.A. 54:40A-14. Manner of affixing stamps](54-40A-14.md) · 13 words
+- [N.J.S.A. 54:40A-15. Distributors to affix stamps](54-40A-15.md) · 349 words
+- [N.J.S.A. 54:40A-16. Nonacceptance of unstamped, illegally stamped cigarettes](54-40A-16.md) · 171 words
+- [N.J.S.A. 54:40A-17. Use of stamp metering machine](54-40A-17.md) · 181 words
+- [N.J.S.A. 54:40A-18. Sale of stamps to out-of-State distributors](54-40A-18.md) · 338 words
+- [N.J.S.A. 54:40A-19. Redemption and refund of stamps](54-40A-19.md) · 152 words
+- [N.J.S.A. 54:40A-20. Power of director to administer act](54-40A-20.md) · 33 words
+- [N.J.S.A. 54:40A-21. State Tax Uniform Procedure Law applicable](54-40A-21.md) · 61 words
+- [N.J.S.A. 54:40A-22. Power to appoint assistants; special agents; powers](54-40A-22.md) · 163 words
+- [N.J.S.A. 54:40A-23. Records to be kept by taxpayer; inventories](54-40A-23.md) · 139 words
+- [N.J.S.A. 54:40A-24. Penalties; jurisdiction; disposition; costs; expenses](54-40A-24.md) · 472 words
+- [N.J.S.A. 54:40A-24.1. Penalty for selling cigarettes not of employer's manufacture](54-40A-24.1.md) · 36 words
+- [N.J.S.A. 54:40A-25. Possessing cigarettes not bearing required revenue stamps](54-40A-25.md) · 99 words
+- [N.J.S.A. 54:40A-26. Refusal or failure to produce records](54-40A-26.md) · 79 words
+- [N.J.S.A. 54:40A-27. Interfering with administration of the act](54-40A-27.md) · 60 words
+- [N.J.S.A. 54:40A-28. Sale of cigarettes without required stamp, violations](54-40A-28.md) · 43 words
+- [N.J.S.A. 54:40A-28.1. Possession of cigarettes without proper stamp, violations](54-40A-28.1.md) · 102 words
+- [N.J.S.A. 54:40A-29. Forging or counterfeiting revenue stamps](54-40A-29.md) · 297 words
+- [N.J.S.A. 54:40A-29.1. Offenses involving counterfeit cigarettes](54-40A-29.1.md) · 460 words
+- [N.J.S.A. 54:40A-30. Unstamped cigarettes subject to confiscation](54-40A-30.md) · 369 words
+- [N.J.S.A. 54:40A-32. Records; possession and transportation of unstamped cigarettes; seizure and confiscation of vessel or vehicles](54-40A-32.md) · 675 words
+- [N.J.S.A. 54:40A-32.1. Cigarette vending machines, certain circumstances, seized, sealed](54-40A-32.1.md) · 114 words
+- [N.J.S.A. 54:40A-37. Proceeds of the collection of taxes and license fees to be paid to State Treasurer](54-40A-37.md) · 26 words
+- [N.J.S.A. 54:40A-37.1. Cancer Research Fund](54-40A-37.1.md) · 88 words
+- [N.J.S.A. 54:40A-38. Appropriation for enforcement of act](54-40A-38.md) · 39 words
+- [N.J.S.A. 54:40A-39. Appropriation for refund claims](54-40A-39.md) · 100 words
+- [N.J.S.A. 54:40A-40. Powers of director upon approval of act](54-40A-40.md) · 61 words
+- [N.J.S.A. 54:40A-41. Constitutionality](54-40A-41.md) · 41 words
+- [N.J.S.A. 54:40A-42. Repealer](54-40A-42.md) · 95 words
+- [N.J.S.A. 54:40A-43. Effective date](54-40A-43.md) · 17 words
+- [N.J.S.A. 54:40A-44. Advertisements; penalties therefor](54-40A-44.md) · 99 words
+- [N.J.S.A. 54:40A-45. Tobacco industry advisory council; membership; report](54-40A-45.md) · 154 words
+- [N.J.S.A. 54:40A-46. Short title](54-40A-46.md) · 15 words
+- [N.J.S.A. 54:40A-47. Findings, declarations relative to out-of-State cigarette sales](54-40A-47.md) · 162 words
+- [N.J.S.A. 54:40A-48. "Face-to-face sale" defined](54-40A-48.md) · 83 words
+- [N.J.S.A. 54:40A-49. Conditions for non-face-to-face sale of cigarettes](54-40A-49.md) · 301 words
+- [N.J.S.A. 54:40A-50. Additional penalties, schedule](54-40A-50.md) · 133 words
+- [N.J.S.A. 54:40A-51. Annual report](54-40A-51.md) · 56 words
+- [N.J.S.A. 54:40A-52. Vending machine sales unaffected](54-40A-52.md) · 21 words
+- [N.J.S.A. 54:40A-53. Other laws applicable](54-40A-53.md) · 24 words
+- [N.J.S.A. 54:40A-54. Short title](54-40A-54.md) · 21 words
+- [N.J.S.A. 54:40A-55. Findings, declarations relative to reduced cigarette ignition propensity](54-40A-55.md) · 301 words
+- [N.J.S.A. 54:40A-56. Definitions relative to reduced cigarette ignition propensity](54-40A-56.md) · 438 words
+- [N.J.S.A. 54:40A-57. Testing, certification required for sale of cigarettes; exceptions](54-40A-57.md) · 994 words
+- [N.J.S.A. 54:40A-58. Certification submitted to director by manufacturer; "Reduced Cigarette Ignition Propensity and Firefighter Protection Act Enforcement Fund."](54-40A-58.md) · 429 words
+- [N.J.S.A. 54:40A-59. Marking of cigarettes as certified](54-40A-59.md) · 407 words
+- [N.J.S.A. 54:40A-60. Violations, penalties](54-40A-60.md) · 519 words
+- [N.J.S.A. 54:40A-61. Rules, regulations](54-40A-61.md) · 108 words
+- [N.J.S.A. 54:40A-62. Procedures for enforcement](54-40A-62.md) · 102 words
+- [N.J.S.A. 54:40A-63. "Fire Prevention and Public Safety Fund."](54-40A-63.md) · 76 words
+- [N.J.S.A. 54:40A-64. Construction of act as to foreign sales](54-40A-64.md) · 81 words
+- [N.J.S.A. 54:40A-65. Preemption by adoption of federal standard](54-40A-65.md) · 23 words
+- [N.J.S.A. 54:40A-66. Conflicting local ordinances, preemption](54-40A-66.md) · 69 words

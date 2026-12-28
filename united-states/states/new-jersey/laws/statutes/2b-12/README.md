@@ -1,0 +1,45 @@
+# N.J.S.A. 2B:12
+
+New Jersey Statutes, Title 2B. Court Organization And Civil Code, chapter 12. Code id: `us-nj/statutes`. 41 sections, 6,879 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2B:12-1. Establishment of municipal courts](2B-12-1.md) · 447 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-2. Name of court](2B-12-2.md) · 71 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-3. Place of court](2B-12-3.md) · 45 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-4. Judge of municipal court; term of office appointment](2B-12-4.md) · 260 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-5. Additional municipal judges](2B-12-5.md) · 91 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-6. Designation of acting judges](2B-12-6.md) · 101 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-7. Qualifications of judges; compensation](2B-12-7.md) · 93 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-8. Chief judge](2B-12-8.md) · 54 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-9. Presiding judge of the municipal courts](2B-12-9.md) · 129 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-10. Municipal court administrator and personnel](2B-12-10.md) · 129 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-11. Certification of municipal court administrators](2B-12-11.md) · 666 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-12. Bond or insurance](2B-12-12.md) · 64 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-13. Powers of administrator](2B-12-13.md) · 59 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-14. Officers empowered to execute process](2B-12-14.md) · 36 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-15. Courtrooms and equipment](2B-12-15.md) · 39 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-16. Territorial jurisdiction](2B-12-16.md) · 172 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-17. Jurisdiction of specified offenses](2B-12-17.md) · 96 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-17.1. Responsibility for notification](2B-12-17.1.md) · 104 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-17.2. Motor vehicle offenses involving death, bodily injury, Superior Court exclusive jurisdiction; prosecution guidelines](2B-12-17.2.md) · 144 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-18. Jurisdiction of specified offenses where indictment and trial by jury are waived](2B-12-18.md) · 88 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-18.1. Complaints, county, State Police, Statewide, county law enforcement agency, heard in municipal court](2B-12-18.1.md) · 132 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-19. Authority of municipal court judge prior to indictment; notice to county prosecutor](2B-12-19.md) · 69 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-20. Municipal housing court; jurisdiction](2B-12-20.md) · 60 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-21. Officials authorized to act for court](2B-12-21.md) · 291 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-22. Periodic service of imprisonment](2B-12-22.md) · 44 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-23. Default in payment of fine; community service](2B-12-23.md) · 107 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-23.1. Penalties payable in installments; alternative penalties](2B-12-23.1.md) · 248 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-24. Costs charged to complainant in certain cases](2B-12-24.md) · 53 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-25. Records and standards for municipal courts](2B-12-25.md) · 36 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-26. Docketing judgment](2B-12-26.md) · 129 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-27. Employment of prosecutor by county, municipality](2B-12-27.md) · 61 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-30. Automated Traffic System Fund](2B-12-30.md) · 1,281 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-30.1. Automated Traffic System Statewide Modernization Fund](2B-12-30.1.md) · 94 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-31. Suspension of driving privileges](2B-12-31.md) · 418 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-32. Purging of records for violators of certain municipal ordinances](2B-12-32.md) · 297 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-33. Application of act](2B-12-33.md) · 73 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-34. Regional municipal court pilot program](2B-12-34.md) · 229 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-35. Jurisdiction of regional municipal court](2B-12-35.md) · 68 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-36. Disposition of fines, costs collected](2B-12-36.md) · 122 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-37. Judicial appointments](2B-12-37.md) · 73 words · featured: Municipal courts
+- [N.J.S.A. 2B:12-38. Certain regional municipal courts to begin hearing cases](2B-12-38.md) · 106 words · featured: Municipal courts

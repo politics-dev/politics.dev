@@ -1,0 +1,62 @@
+# N.J.S.A. 18A:8
+
+New Jersey Statutes, Title 18A. Education, chapter 8. Code id: `us-nj/statutes`. 58 sections, 5,615 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:8-1. Municipalities as separate school districts; exceptions](18A-8-1.md) · 40 words
+- [N.J.S.A. 18A:8-2. Certain new municipalities as type II districts](18A-8-2.md) · 42 words
+- [N.J.S.A. 18A:8-3. First board of education; first elected board](18A-8-3.md) · 135 words
+- [N.J.S.A. 18A:8-3.1. Assumption of indebtedness for money or property upon annexation](18A-8-3.1.md) · 86 words
+- [N.J.S.A. 18A:8-3.2. Repayment of indebtedness paid by original district notwithstanding its assumption](18A-8-3.2.md) · 84 words
+- [N.J.S.A. 18A:8-3.3. Apportionment of school tax on annexation; action by commissioner](18A-8-3.3.md) · 291 words
+- [N.J.S.A. 18A:8-4. Single school district in certain divided municipalities](18A-8-4.md) · 33 words
+- [N.J.S.A. 18A:8-5. Application for investigation of advisability of separate school districts in divided municipalities](18A-8-5.md) · 31 words
+- [N.J.S.A. 18A:8-6. Report of county superintendent](18A-8-6.md) · 105 words
+- [N.J.S.A. 18A:8-7. Amount of indebtedness to be assumed by proposed new district](18A-8-7.md) · 82 words
+- [N.J.S.A. 18A:8-8. Calculation of amount of indebtedness to be assumed](18A-8-8.md) · 84 words
+- [N.J.S.A. 18A:8-9. Petition by municipality for permission to submit question of separate school district](18A-8-9.md) · 102 words
+- [N.J.S.A. 18A:8-10. Answer to petition by other municipalities and board of education](18A-8-10.md) · 63 words
+- [N.J.S.A. 18A:8-11. Contents of answer to petition](18A-8-11.md) · 229 words
+- [N.J.S.A. 18A:8-12. Petition, hearing relative to effect of proposed separations](18A-8-12.md) · 82 words
+- [N.J.S.A. 18A:8-13. Grant or denial of petition](18A-8-13.md) · 46 words
+- [N.J.S.A. 18A:8-14. Submission of question at special election](18A-8-14.md) · 77 words
+- [N.J.S.A. 18A:8-15. Notices, advertisements and conduct of election; certification of results](18A-8-15.md) · 99 words
+- [N.J.S.A. 18A:8-16. Effective date of creation of new district after adoption of question](18A-8-16.md) · 31 words
+- [N.J.S.A. 18A:8-17. Name of new and remaining districts](18A-8-17.md) · 42 words
+- [N.J.S.A. 18A:8-17.1. Board may adopt new title for district](18A-8-17.1.md) · 80 words
+- [N.J.S.A. 18A:8-18. Board of new district](18A-8-18.md) · 220 words
+- [N.J.S.A. 18A:8-19. Date of constitution of first boards of education of new and remaining districts](18A-8-19.md) · 24 words
+- [N.J.S.A. 18A:8-20. Powers, duties of first boards of education of new, remaining districts](18A-8-20.md) · 142 words
+- [N.J.S.A. 18A:8-21. Boards of education of new and remaining districts with elected members; powers, etc](18A-8-21.md) · 153 words
+- [N.J.S.A. 18A:8-22. Title to vest in district board of education](18A-8-22.md) · 120 words
+- [N.J.S.A. 18A:8-23. Books, documents and records of original district](18A-8-23.md) · 70 words
+- [N.J.S.A. 18A:8-24. Division of assets and liabilities of original district](18A-8-24.md) · 150 words
+- [N.J.S.A. 18A:8-25. Application of chapter](18A-8-25.md) · 16 words
+- [N.J.S.A. 18A:8-26. Name of consolidated district board](18A-8-26.md) · 63 words
+- [N.J.S.A. 18A:8-27. Adoption of different name for board](18A-8-27.md) · 75 words
+- [N.J.S.A. 18A:8-28. Powers, duties and succession to property and obligations by board](18A-8-28.md) · 118 words
+- [N.J.S.A. 18A:8-29. Apportionment of membership of board](18A-8-29.md) · 110 words
+- [N.J.S.A. 18A:8-30. Apportionment of members of boards in unapportioned districts](18A-8-30.md) · 189 words
+- [N.J.S.A. 18A:8-31. Number and annual election of members of boards; terms](18A-8-31.md) · 60 words
+- [N.J.S.A. 18A:8-32. Organization of board](18A-8-32.md) · 14 words
+- [N.J.S.A. 18A:8-33. Treasurer of school moneys](18A-8-33.md) · 88 words
+- [N.J.S.A. 18A:8-34. Principals, teachers and employees of constituent districts; tenure, etc](18A-8-34.md) · 75 words
+- [N.J.S.A. 18A:8-35. Supervision of consolidated districts](18A-8-35.md) · 55 words
+- [N.J.S.A. 18A:8-36. Appropriations authorized by majority of votes cast](18A-8-36.md) · 42 words
+- [N.J.S.A. 18A:8-37. Apportionment; collection and payment of appropriations](18A-8-37.md) · 239 words
+- [N.J.S.A. 18A:8-38. Certification of apportionment to county boards of taxation](18A-8-38.md) · 31 words
+- [N.J.S.A. 18A:8-39. Continuation of certain consolidated school districts saved](18A-8-39.md) · 47 words
+- [N.J.S.A. 18A:8-40. Continuation as liens of certain bonds issued, saved](18A-8-40.md) · 76 words
+- [N.J.S.A. 18A:8-41. Repealers as to consolidated school districts saved](18A-8-41.md) · 24 words
+- [N.J.S.A. 18A:8-42. Composition of regional school districts](18A-8-42.md) · 16 words
+- [N.J.S.A. 18A:8-43. "Non-operating district" defined](18A-8-43.md) · 17 words
+- [N.J.S.A. 18A:8-44. Elimination of non-operating district through merger](18A-8-44.md) · 163 words
+- [N.J.S.A. 18A:8-45. Apportioning of annual or special appropriations](18A-8-45.md) · 167 words
+- [N.J.S.A. 18A:8-46. Calculation of State aid](18A-8-46.md) · 52 words
+- [N.J.S.A. 18A:8-47. Board of education of newly-formed district; membership](18A-8-47.md) · 408 words
+- [N.J.S.A. 18A:8-48. Eligibility of nonpublic school students for transportation](18A-8-48.md) · 64 words
+- [N.J.S.A. 18A:8-49. Final audit of non-operating district's accounts](18A-8-49.md) · 226 words
+- [N.J.S.A. 18A:8-50. Governing of new district](18A-8-50.md) · 35 words
+- [N.J.S.A. 18A:8-51. Construction of act](18A-8-51.md) · 39 words
+- [N.J.S.A. 18A:8-39 (the second section 18A:8-39). R.S. 18:5-18](18A-8-39-second.md) · 154 words
+- [N.J.S.A. 18A:8-40 (the second section 18A:8-40). R.S. 18:5-19](18A-8-40-second.md) · 165 words
+- [N.J.S.A. 18A:8-41 (the second section 18A:8-41). 1947, c. 86, s. 29 (C. 18:5-17.29)](18A-8-41-second.md) · 44 words

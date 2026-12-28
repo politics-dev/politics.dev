@@ -1,0 +1,72 @@
+# N.J.S.A. 12A:3
+
+New Jersey Statutes, Title 12A. Commercial Transactions, chapter 3. Code id: `us-nj/statutes`. 68 sections, 16,460 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 12A:3-101. Short title](12A-3-101.md) · 12 words
+- [N.J.S.A. 12A:3-102. Subject matter](12A-3-102.md) · 78 words
+- [N.J.S.A. 12A:3-103. Definitions](12A-3-103.md) · 463 words
+- [N.J.S.A. 12A:3-104. Negotiable instrument](12A-3-104.md) · 490 words
+- [N.J.S.A. 12A:3-105. Issue of instrument](12A-3-105.md) · 107 words
+- [N.J.S.A. 12A:3-106. Unconditional promise or order](12A-3-106.md) · 297 words
+- [N.J.S.A. 12A:3-107. Instrument payable in foreign money](12A-3-107.md) · 56 words
+- [N.J.S.A. 12A:3-108. Payable on demand or at definite time](12A-3-108.md) · 181 words
+- [N.J.S.A. 12A:3-109. Payable to bearer or to order](12A-3-109.md) · 170 words
+- [N.J.S.A. 12A:3-110. Identification of person to whom instrument is payable](12A-3-110.md) · 506 words
+- [N.J.S.A. 12A:3-111. Place of payment](12A-3-111.md) · 121 words
+- [N.J.S.A. 12A:3-112. Interest](12A-3-112.md) · 127 words
+- [N.J.S.A. 12A:3-113. Date of instrument](12A-3-113.md) · 81 words
+- [N.J.S.A. 12A:3-114. Contradictory terms of instrument](12A-3-114.md) · 22 words
+- [N.J.S.A. 12A:3-115. Incomplete instrument](12A-3-115.md) · 170 words
+- [N.J.S.A. 12A:3-116. Joint and several liability; contribution](12A-3-116.md) · 138 words
+- [N.J.S.A. 12A:3-117. Other agreements affecting instrument](12A-3-117.md) · 97 words
+- [N.J.S.A. 12A:3-118. Statute of limitations](12A-3-118.md) · 448 words
+- [N.J.S.A. 12A:3-119. Notice of right to defend action](12A-3-119.md) · 127 words
+- [N.J.S.A. 12A:3-201. Negotiation](12A-3-201.md) · 75 words
+- [N.J.S.A. 12A:3-202. Negotiation subject to rescission](12A-3-202.md) · 93 words
+- [N.J.S.A. 12A:3-203. Transfer of instrument; rights acquired by transfer](12A-3-203.md) · 192 words
+- [N.J.S.A. 12A:3-204. Indorsement](12A-3-204.md) · 221 words
+- [N.J.S.A. 12A:3-205. Special indorsement; blank indorsement; anomalous indorsement](12A-3-205.md) · 187 words
+- [N.J.S.A. 12A:3-206. Restrictive indorsement](12A-3-206.md) · 581 words
+- [N.J.S.A. 12A:3-207. Reacquisition](12A-3-207.md) · 76 words
+- [N.J.S.A. 12A:3-301. Person entitled to enforce instrument](12A-3-301.md) · 80 words
+- [N.J.S.A. 12A:3-302. Holder in due course](12A-3-302.md) · 497 words
+- [N.J.S.A. 12A:3-303. Value and consideration](12A-3-303.md) · 199 words
+- [N.J.S.A. 12A:3-304. Overdue instrument](12A-3-304.md) · 225 words
+- [N.J.S.A. 12A:3-305. Defenses and claims in recoupment](12A-3-305.md) · 477 words
+- [N.J.S.A. 12A:3-306. Claims to an instrument](12A-3-306.md) · 67 words
+- [N.J.S.A. 12A:3-307. Notice of breach of fiduciary duty](12A-3-307.md) · 358 words
+- [N.J.S.A. 12A:3-308. Proof of signatures and status as holder in due course](12A-3-308.md) · 251 words
+- [N.J.S.A. 12A:3-309. Enforcement of lost, destroyed, or stolen instrument](12A-3-309.md) · 200 words
+- [N.J.S.A. 12A:3-310. Effect of instrument on obligation for which taken](12A-3-310.md) · 441 words
+- [N.J.S.A. 12A:3-311. Accord and satisfaction by use of instrument](12A-3-311.md) · 317 words
+- [N.J.S.A. 12A:3-312. Lost, destroyed, or stolen cashier's check, teller's check or certified check](12A-3-312.md) · 680 words
+- [N.J.S.A. 12A:3-401. Signature](12A-3-401.md) · 88 words
+- [N.J.S.A. 12A:3-402. Signature by representative](12A-3-402.md) · 311 words
+- [N.J.S.A. 12A:3-403. Unauthorized signature](12A-3-403.md) · 129 words
+- [N.J.S.A. 12A:3-404. Impostors; fictitious payees](12A-3-404.md) · 347 words
+- [N.J.S.A. 12A:3-405. Employer's responsibility for fraudulent indorsement by employee](12A-3-405.md) · 421 words
+- [N.J.S.A. 12A:3-406. Negligence contributing to forged signature or alteration of instrument](12A-3-406.md) · 161 words
+- [N.J.S.A. 12A:3-407. Alteration](12A-3-407.md) · 153 words
+- [N.J.S.A. 12A:3-408. Drawee not liable on unaccepted draft](12A-3-408.md) · 39 words
+- [N.J.S.A. 12A:3-409. Acceptance of draft; certified check](12A-3-409.md) · 183 words
+- [N.J.S.A. 12A:3-410. Acceptance varying draft](12A-3-410.md) · 110 words
+- [N.J.S.A. 12A:3-411. Refusal to pay cashier's checks, teller's checks, and certified checks](12A-3-411.md) · 187 words
+- [N.J.S.A. 12A:3-412. Obligation of issuer of note or cashier's check](12A-3-412.md) · 90 words
+- [N.J.S.A. 12A:3-413. Obligation of acceptor](12A-3-413.md) · 190 words
+- [N.J.S.A. 12A:3-414. Obligation of drawer](12A-3-414.md) · 332 words
+- [N.J.S.A. 12A:3-415. Obligation of indorser](12A-3-415.md) · 250 words
+- [N.J.S.A. 12A:3-416. Transfer warranties](12A-3-416.md) · 273 words
+- [N.J.S.A. 12A:3-417. Presentment warranties](12A-3-417.md) · 556 words
+- [N.J.S.A. 12A:3-418. Payment or acceptance by mistake](12A-3-418.md) · 301 words
+- [N.J.S.A. 12A:3-419. Instruments signed for accommodation](12A-3-419.md) · 377 words
+- [N.J.S.A. 12A:3-420. Conversion of instrument](12A-3-420.md) · 195 words
+- [N.J.S.A. 12A:3-501. Presentment](12A-3-501.md) · 336 words
+- [N.J.S.A. 12A:3-502. Dishonor](12A-3-502.md) · 575 words
+- [N.J.S.A. 12A:3-503. Notice of dishonor](12A-3-503.md) · 211 words
+- [N.J.S.A. 12A:3-504. Excused presentment and notice of dishonor](12A-3-504.md) · 216 words
+- [N.J.S.A. 12A:3-505. Evidence of dishonor](12A-3-505.md) · 216 words
+- [N.J.S.A. 12A:3-601. Discharge and effect of discharge](12A-3-601.md) · 68 words
+- [N.J.S.A. 12A:3-602. Payment](12A-3-602.md) · 207 words
+- [N.J.S.A. 12A:3-603. Tender of payment](12A-3-603.md) · 197 words
+- [N.J.S.A. 12A:3-604. Discharge by cancellation or renunciation](12A-3-604.md) · 108 words
+- [N.J.S.A. 12A:3-605. Discharge of indorsers and accommodation parties](12A-3-605.md) · 725 words

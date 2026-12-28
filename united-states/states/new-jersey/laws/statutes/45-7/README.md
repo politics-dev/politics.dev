@@ -1,0 +1,61 @@
+# N.J.S.A. 45:7
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 7. Code id: `us-nj/statutes`. 57 sections, 11,063 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:7-32. Mortuary Science Act; short title](45-7-32.md) · 10 words
+- [N.J.S.A. 45:7-32.1. Findings, declarations related to the Mortuary Science Act](45-7-32.1.md) · 358 words
+- [N.J.S.A. 45:7-33. Practice of embalming and funeral directing declared occupation subject to strict regulation](45-7-33.md) · 62 words
+- [N.J.S.A. 45:7-34. Definitions](45-7-34.md) · 709 words
+- [N.J.S.A. 45:7-35. State Board of Mortuary Science of New Jersey created](45-7-35.md) · 423 words
+- [N.J.S.A. 45:7-37. Oath of members of board; president and secretary; rules and regulations](45-7-37.md) · 142 words
+- [N.J.S.A. 45:7-38. Rules and regulations](45-7-38.md) · 215 words
+- [N.J.S.A. 45:7-39. Seal](45-7-39.md) · 29 words
+- [N.J.S.A. 45:7-40. President's duties](45-7-40.md) · 29 words
+- [N.J.S.A. 45:7-41. Secretary's duties; compensation; bond](45-7-41.md) · 331 words
+- [N.J.S.A. 45:7-43. Assistants and employees of board; executive secretary](45-7-43.md) · 184 words
+- [N.J.S.A. 45:7-45. Compensation; expenses](45-7-45.md) · 33 words
+- [N.J.S.A. 45:7-46. Fees, penalties and other moneys; disposition](45-7-46.md) · 50 words
+- [N.J.S.A. 45:7-47. License required](45-7-47.md) · 104 words
+- [N.J.S.A. 45:7-48. Only a single license to be issued to any applicant](45-7-48.md) · 66 words
+- [N.J.S.A. 45:7-49. Examination; qualifications of applicants; training and experience](45-7-49.md) · 1,141 words
+- [N.J.S.A. 45:7-49.1. Issuance of license to out-of-State practitioners of mortuary science; conditions](45-7-49.1.md) · 234 words
+- [N.J.S.A. 45:7-50. Examination fees; evidence of qualifications](45-7-50.md) · 329 words
+- [N.J.S.A. 45:7-51. Additional examinations](45-7-51.md) · 20 words
+- [N.J.S.A. 45:7-53. Licenses; signing by board members; expiration](45-7-53.md) · 55 words
+- [N.J.S.A. 45:7-54. Prior laws, licenses issued under; renewal](45-7-54.md) · 88 words
+- [N.J.S.A. 45:7-55. Certificate of registration for each mortuary operated, maintained or used; fee](45-7-55.md) · 189 words
+- [N.J.S.A. 45:7-56. Persons entitled to practice under prior laws](45-7-56.md) · 92 words
+- [N.J.S.A. 45:7-59. Death of licensee](45-7-59.md) · 21 words
+- [N.J.S.A. 45:7-61. Operating and maintaining mortuary; conditions](45-7-61.md) · 260 words
+- [N.J.S.A. 45:7-61.1. Natural organic reduction facility, requirements](45-7-61.1.md) · 319 words
+- [N.J.S.A. 45:7-63. Permission to inject fluid into body required, when; arsenical or other poisonous agents](45-7-63.md) · 150 words
+- [N.J.S.A. 45:7-64. Embalming compounds](45-7-64.md) · 170 words
+- [N.J.S.A. 45:7-65. Contagious diseases; report to local health officer](45-7-65.md) · 43 words
+- [N.J.S.A. 45:7-65.1. Service of food or beverages on mortuary premises](45-7-65.1.md) · 116 words
+- [N.J.S.A. 45:7-65.2. Branch mortuaries](45-7-65.2.md) · 42 words
+- [N.J.S.A. 45:7-65.3. Solicitation forbidden](45-7-65.3.md) · 501 words
+- [N.J.S.A. 45:7-65.4. Placement of remains in coffin, casket or other container of more than one deceased person; exception](45-7-65.4.md) · 128 words
+- [N.J.S.A. 45:7-65.5. Violations; penalty](45-7-65.5.md) · 29 words
+- [N.J.S.A. 45:7-65.6. Natural organic reduction, list of cemeteries to receive remains](45-7-65.6.md) · 130 words
+- [N.J.S.A. 45:7-72.1. Continuing education requirements](45-7-72.1.md) · 57 words
+- [N.J.S.A. 45:7-72.2. Regulation of continuing education](45-7-72.2.md) · 145 words
+- [N.J.S.A. 45:7-73. Report of names of licensees to State Department of Health; identification cards](45-7-73.md) · 25 words
+- [N.J.S.A. 45:7-73.1. Agreements with other states for purpose of removing, transporting and burying bodies](45-7-73.1.md) · 131 words
+- [N.J.S.A. 45:7-74. Rules and regulations; distribution; statements on licenses](45-7-74.md) · 131 words
+- [N.J.S.A. 45:7-79. Partial invalidity](45-7-79.md) · 59 words
+- [N.J.S.A. 45:7-80. Repeal](45-7-80.md) · 22 words
+- [N.J.S.A. 45:7-81. Effective date](45-7-81.md) · 13 words
+- [N.J.S.A. 45:7-82. Definitions used in C.45:7-32 et seq., C.45:7-65.3 and C.45:7-82 et al](45-7-82.md) · 1,383 words
+- [N.J.S.A. 45:7-83. Requirements for seller of certain funeral arrangements, agreements](45-7-83.md) · 177 words
+- [N.J.S.A. 45:7-84. Requirements for provider of certain funeral arrangements, agreements](45-7-84.md) · 132 words
+- [N.J.S.A. 45:7-85. Requirements for prepaid funeral agreements](45-7-85.md) · 846 words
+- [N.J.S.A. 45:7-86. Additional provisions](45-7-86.md) · 99 words
+- [N.J.S.A. 45:7-87. Additional requirements](45-7-87.md) · 189 words
+- [N.J.S.A. 45:7-88. Naming of provider as beneficiary prohibited](45-7-88.md) · 79 words
+- [N.J.S.A. 45:7-89. Written statement to purchaser of new arrangements](45-7-89.md) · 83 words
+- [N.J.S.A. 45:7-90. Prohibitions for providers](45-7-90.md) · 150 words
+- [N.J.S.A. 45:7-91. Certain acts, fourth degree crimes](45-7-91.md) · 147 words
+- [N.J.S.A. 45:7-92. Laws governing prepaid funeral agreements](45-7-92.md) · 41 words
+- [N.J.S.A. 45:7-93. Applicability of act](45-7-93.md) · 56 words
+- [N.J.S.A. 45:7-94. Rules, regulations](45-7-94.md) · 52 words
+- [N.J.S.A. 45:7-95. Funeral, disinterment, disposition of remains; written authorization](45-7-95.md) · 244 words

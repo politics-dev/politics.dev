@@ -1,0 +1,104 @@
+# N.J.S.A. 17:14A
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 14A. Code id: `us-nj/statutes`. 100 sections, 9,651 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:14A-1. Definitions](17-14A-1.md) · 126 words
+- [N.J.S.A. 17:14A-2. Applicability of chapter](17-14A-2.md) · 18 words
+- [N.J.S.A. 17:14A-3. Carrying on safe deposit business](17-14A-3.md) · 42 words
+- [N.J.S.A. 17:14A-4. Use of words "safe deposit"](17-14A-4.md) · 22 words
+- [N.J.S.A. 17:14A-5. Reservation of power](17-14A-5.md) · 24 words
+- [N.J.S.A. 17:14A-6. Incorporators](17-14A-6.md) · 40 words
+- [N.J.S.A. 17:14A-7. Certificate of incorporation](17-14A-7.md) · 219 words
+- [N.J.S.A. 17:14A-8. Original bylaws](17-14A-8.md) · 12 words
+- [N.J.S.A. 17:14A-9. Application to commissioner for approval; notice of hearing](17-14A-9.md) · 86 words
+- [N.J.S.A. 17:14A-10. Publishing notice of application and hearing by incorporators](17-14A-10.md) · 142 words
+- [N.J.S.A. 17:14A-11. Mailing copy of notice to other companies; request to commissioner to furnish names](17-14A-11.md) · 83 words
+- [N.J.S.A. 17:14A-12. Hearing; examination or investigation by commissioner](17-14A-12.md) · 68 words
+- [N.J.S.A. 17:14A-13. Commissioner's findings](17-14A-13.md) · 162 words
+- [N.J.S.A. 17:14A-14. Commissioner's decision](17-14A-14.md) · 49 words
+- [N.J.S.A. 17:14A-15. Filing certificate of incorporation as evidence](17-14A-15.md) · 53 words
+- [N.J.S.A. 17:14A-16. Beginning of corporate existence; transaction of business](17-14A-16.md) · 74 words
+- [N.J.S.A. 17:14A-17. Payment of capital; filing proof with commissioner](17-14A-17.md) · 41 words
+- [N.J.S.A. 17:14A-18. Certificate of authority to transact business](17-14A-18.md) · 182 words
+- [N.J.S.A. 17:14A-19. Time within which to issue certificate or notify company of refusal](17-14A-19.md) · 47 words
+- [N.J.S.A. 17:14A-20. Review of refusal to issue certificate of authority](17-14A-20.md) · 49 words
+- [N.J.S.A. 17:14A-21. Dissolution for failure to obtain certificate of authority or commence business](17-14A-21.md) · 165 words
+- [N.J.S.A. 17:14A-22. Tolling of time to obtain certificate of authority or commence business](17-14A-22.md) · 71 words
+- [N.J.S.A. 17:14A-23. Powers](17-14A-23.md) · 127 words
+- [N.J.S.A. 17:14A-24. Directors; number; election; term](17-14A-24.md) · 57 words
+- [N.J.S.A. 17:14A-25. Directors; voting rights of stockholders](17-14A-25.md) · 36 words
+- [N.J.S.A. 17:14A-26. Directors; oath](17-14A-26.md) · 87 words
+- [N.J.S.A. 17:14A-27. Bonding of directors, officers and employees](17-14A-27.md) · 160 words
+- [N.J.S.A. 17:14A-28. Bonding of directors, officers and employees; waiver](17-14A-28.md) · 62 words
+- [N.J.S.A. 17:14A-29. Branch offices; capital requirements; location](17-14A-29.md) · 55 words
+- [N.J.S.A. 17:14A-30. Branch offices; application, approval](17-14A-30.md) · 98 words
+- [N.J.S.A. 17:14A-31. Branch offices; failure to open and operate](17-14A-31.md) · 133 words
+- [N.J.S.A. 17:14A-32. Branch offices; discontinuance](17-14A-32.md) · 52 words
+- [N.J.S.A. 17:14A-33. Change of principal or branch office; application](17-14A-33.md) · 27 words
+- [N.J.S.A. 17:14A-34. Change of principal or branch office; approval](17-14A-34.md) · 65 words
+- [N.J.S.A. 17:14A-35. Merger](17-14A-35.md) · 74 words
+- [N.J.S.A. 17:14A-36. Merger agreement; authorization](17-14A-36.md) · 270 words
+- [N.J.S.A. 17:14A-37. Consolidation](17-14A-37.md) · 22 words
+- [N.J.S.A. 17:14A-38. Consolidation plan; authorization](17-14A-38.md) · 255 words
+- [N.J.S.A. 17:14A-39. Approval or disapproval of merger agreement or consolidation plan by commissioner](17-14A-39.md) · 122 words
+- [N.J.S.A. 17:14A-40. Review of commissioner's disapproval of merger agreement or consolidation plan](17-14A-40.md) · 30 words
+- [N.J.S.A. 17:14A-41. Submission of merger agreement or consolidation plan to stockholders](17-14A-41.md) · 139 words
+- [N.J.S.A. 17:14A-42. Approval by stockholders; filing agreement or plan](17-14A-42.md) · 62 words
+- [N.J.S.A. 17:14A-43. Merger agreement or consolidation plan as evidence](17-14A-43.md) · 21 words
+- [N.J.S.A. 17:14A-44. Recording copy of merger agreement or consolidation plan with county recording officer](17-14A-44.md) · 99 words
+- [N.J.S.A. 17:14A-45. Effect of merger or consolidation](17-14A-45.md) · 419 words
+- [N.J.S.A. 17:14A-46. Merger or consolidation; issuance of new stock certificates](17-14A-46.md) · 113 words
+- [N.J.S.A. 17:14A-47. Liability of stockholders](17-14A-47.md) · 34 words
+- [N.J.S.A. 17:14A-48. Language in rental agreement](17-14A-48.md) · 42 words
+- [N.J.S.A. 17:14A-49. Notice to lessee as to insurance and contents of vaults, etc](17-14A-49.md) · 163 words
+- [N.J.S.A. 17:14A-50. Books and records](17-14A-50.md) · 70 words
+- [N.J.S.A. 17:14A-51. Proceedings for unpaid rental](17-14A-51.md) · 586 words
+- [N.J.S.A. 17:14A-52. Accessibility to vault, safe deposit box or receptacle](17-14A-52.md) · 43 words
+- [N.J.S.A. 17:14A-53. Control of safe deposit company](17-14A-53.md) · 28 words
+- [N.J.S.A. 17:14A-54. Control of safe deposit company; "control" defined](17-14A-54.md) · 141 words
+- [N.J.S.A. 17:14A-55. Control of safe deposit company; "company" defined](17-14A-55.md) · 73 words
+- [N.J.S.A. 17:14A-56. Control of safe deposit company; application to commissioner](17-14A-56.md) · 37 words
+- [N.J.S.A. 17:14A-57. Control of safe deposit company; investigation by commissioner](17-14A-57.md) · 153 words
+- [N.J.S.A. 17:14A-58. Control of safe deposit company; approval or disapproval of application](17-14A-58.md) · 72 words
+- [N.J.S.A. 17:14A-59. Control of safe deposit company; review of commissioner's disapproval](17-14A-59.md) · 29 words
+- [N.J.S.A. 17:14A-60. Communications received from the commissioner](17-14A-60.md) · 42 words
+- [N.J.S.A. 17:14A-61. Examination of safe deposit company affairs; by whom made](17-14A-61.md) · 99 words
+- [N.J.S.A. 17:14A-62. Examination of safe deposit company affairs; scope](17-14A-62.md) · 33 words
+- [N.J.S.A. 17:14A-63. Examination of safe deposit company affairs; when made](17-14A-63.md) · 84 words
+- [N.J.S.A. 17:14A-64. Examination of safe deposit company affairs; report; statement by directors; filing](17-14A-64.md) · 100 words
+- [N.J.S.A. 17:14A-65. Examination of safe deposit company affairs; curtailment or extension of time by commissioner](17-14A-65.md) · 82 words
+- [N.J.S.A. 17:14A-66. Reports to commissioner as to assets and liabilities](17-14A-66.md) · 123 words
+- [N.J.S.A. 17:14A-67. Special reports as to condition of company](17-14A-67.md) · 54 words
+- [N.J.S.A. 17:14A-68. Penalty for failure to make and file report](17-14A-68.md) · 52 words
+- [N.J.S.A. 17:14A-69. Publication of report](17-14A-69.md) · 85 words
+- [N.J.S.A. 17:14A-70. Examination of safe deposit companies by commissioner](17-14A-70.md) · 94 words
+- [N.J.S.A. 17:14A-71. Examination of safe deposit companies by commissioner; examination of witnesses](17-14A-71.md) · 75 words
+- [N.J.S.A. 17:14A-71.1. Examinations confidential](17-14A-71.1.md) · 43 words
+- [N.J.S.A. 17:14A-71.2. Examinations confidential; evidence; subpenas](17-14A-71.2.md) · 151 words
+- [N.J.S.A. 17:14A-72. Commissioner's powers on ultra vires, unlawful and unsafe practices](17-14A-72.md) · 57 words
+- [N.J.S.A. 17:14A-73. Review of commissioner's order to cease ultra vires, unlawful or unsafe practices](17-14A-73.md) · 50 words
+- [N.J.S.A. 17:14A-74. Penalty for failure to comply with commissioner's order as to ultra vires, unlawful and unsafe practices](17-14A-74.md) · 135 words
+- [N.J.S.A. 17:14A-75. Removal of director or officer](17-14A-75.md) · 250 words
+- [N.J.S.A. 17:14A-76. Participation in management of company after removal from office](17-14A-76.md) · 38 words
+- [N.J.S.A. 17:14A-77. Record of proceedings to remove director or officer not to be made public; exception](17-14A-77.md) · 45 words
+- [N.J.S.A. 17:14A-77.1. Review of commissioner's order to remove director or officer](17-14A-77.1.md) · 25 words
+- [N.J.S.A. 17:14A-78. Costs of examination of safe deposit company](17-14A-78.md) · 66 words
+- [N.J.S.A. 17:14A-79. Filing documents and reports](17-14A-79.md) · 41 words
+- [N.J.S.A. 17:14A-80. Custodial possession by commissioner; causes](17-14A-80.md) · 217 words
+- [N.J.S.A. 17:14A-81. Custodial possession by commissioner; purpose](17-14A-81.md) · 55 words
+- [N.J.S.A. 17:14A-82. Custodial possession by commissioner; return of property to management of safe deposit company](17-14A-82.md) · 46 words
+- [N.J.S.A. 17:14A-83. Custodial possession by commissioner; corporate title and existence](17-14A-83.md) · 108 words
+- [N.J.S.A. 17:14A-84. Custodial possession by commissioner; notice to commissioner](17-14A-84.md) · 36 words
+- [N.J.S.A. 17:14A-85. Custodial possession by commissioner; surety bond](17-14A-85.md) · 106 words
+- [N.J.S.A. 17:14A-86. Standards for vaults](17-14A-86.md) · 229 words
+- [N.J.S.A. 17:14A-87. Standards for vault doors](17-14A-87.md) · 38 words
+- [N.J.S.A. 17:14A-88. Standards for safes](17-14A-88.md) · 172 words
+- [N.J.S.A. 17:14A-89. Safe deposit box standards](17-14A-89.md) · 36 words
+- [N.J.S.A. 17:14A-90. Surveillance systems](17-14A-90.md) · 188 words
+- [N.J.S.A. 17:14A-91. Robbery alarm systems](17-14A-91.md) · 144 words
+- [N.J.S.A. 17:14A-92. Burglary alarm systems](17-14A-92.md) · 198 words
+- [N.J.S.A. 17:14A-93. Notice of crime](17-14A-93.md) · 44 words
+- [N.J.S.A. 17:14A-94. Rules and regulations](17-14A-94.md) · 111 words
+- [N.J.S.A. 17:14A-95. Dissolution](17-14A-95.md) · 34 words
+- [N.J.S.A. 17:14A-96. Filing fees](17-14A-96.md) · 224 words
+- [N.J.S.A. 17:14A-97. Statutes repealed](17-14A-97.md) · 10 words

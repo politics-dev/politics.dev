@@ -1,0 +1,43 @@
+# N.J.S.A. 40A:65
+
+New Jersey Statutes, Title 40A. Municipalities And Counties, chapter 65. Code id: `us-nj/statutes`. 39 sections, 12,242 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40A:65-1. Short title](40A-65-1.md) · 27 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-2. Findings, declarations relative to shared services and consolidation](40A-65-2.md) · 226 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-3. Definitions relative to shared services and consolidation](40A-65-3.md) · 537 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-3.1. "Joint meeting" deemed to refer to a "regional service agency."](40A-65-3.1.md) · 92 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-4. Agreements for shared services](40A-65-4.md) · 700 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-4.1. Short title](40A-65-4.1.md) · 19 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-4.2. Definitions relative to shared services agreements; pilot program established](40A-65-4.2.md) · 568 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-5. Adoption of resolution to enter into agreement](40A-65-5.md) · 265 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-6. Local units sharing services, designation of primary employer; rules, regulations](40A-65-6.md) · 164 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-6.1. Information technology, cybersecurity professionals, hiring, shared services](40A-65-6.1.md) · 122 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-7. Specific services delineated in agreement; conditions](40A-65-7.md) · 686 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-8. Preservation of seniority, tenure, pension rights for law enforcement officers](40A-65-8.md) · 408 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-9. Awarding of public contracts](40A-65-9.md) · 83 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-10. Approval of award of contract](40A-65-10.md) · 114 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-11. Employment reconciliation plan included in agreement; conditions](40A-65-11.md) · 990 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-12. Provision of technical advice by Public Employment Relations Commission](40A-65-12.md) · 55 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-13. Construction of power to share services](40A-65-13.md) · 44 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-14. Joint contract for joint meeting, regional services agency for public services](40A-65-14.md) · 246 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-15. Joint meeting, regional service agency deemed body corporate and politic; local unit; powers](40A-65-15.md) · 595 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-16. Provisions of joint contract](40A-65-16.md) · 265 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-17. Preservation of seniority, tenure, pension rights of law enforcement officers](40A-65-17.md) · 412 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-18. Applicability of terms of existing contracts](40A-65-18.md) · 133 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-19. Employment reconciliation plan; provisions](40A-65-19.md) · 1,070 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-20. Constitution, appointment of management committee](40A-65-20.md) · 429 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-21. Apportionment of operating costs by management committee](40A-65-21.md) · 130 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-22. Certification of costs and expenses by management committee](40A-65-22.md) · 223 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-23. Termination of joint contract](40A-65-23.md) · 87 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-24. Existing joint meeting, public school jointure unaffected](40A-65-24.md) · 34 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-25. Findings, declarations relative to municipal consolidation](40A-65-25.md) · 1,033 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-26. Required information included in Municipal Consolidation Study Commission reports](40A-65-26.md) · 741 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-27. Creation of task force to facilitate consolidation](40A-65-27.md) · 215 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-28. Equalization of property assessments for apportionment of taxes](40A-65-28.md) · 393 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-29. Construction of law on consolidation appeals](40A-65-29.md) · 76 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-30. "Sharing Available Resources Efficiently (SHARE)" program established](40A-65-30.md) · 374 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-31. "Sharing Available Resources Efficiently" account](40A-65-31.md) · 81 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-32. Adoption of resolution authorizing certain referenda for citizen's commission](40A-65-32.md) · 165 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-33. Existing agreements, contracts continued](40A-65-33.md) · 77 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-34. PERC rules, regulations, fee schedule, grievances, appeals](40A-65-34.md) · 232 words · featured: Uniform Shared Services and Consolidation Act
+- [N.J.S.A. 40A:65-35. Repealer](40A-65-35.md) · 131 words · featured: Uniform Shared Services and Consolidation Act

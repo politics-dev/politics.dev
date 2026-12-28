@@ -1,0 +1,56 @@
+# N.J.S.A. 18A:22
+
+New Jersey Statutes, Title 18A. Education, chapter 22. Code id: `us-nj/statutes`. 52 sections, 8,210 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:22-1. Number of members; appointments; vacancies](18A-22-1.md) · 92 words
+- [N.J.S.A. 18A:22-2. Secretary](18A-22-2.md) · 20 words
+- [N.J.S.A. 18A:22-3. Application of subarticle](18A-22-3.md) · 40 words
+- [N.J.S.A. 18A:22-4. Membership; terms; vacancies](18A-22-4.md) · 108 words
+- [N.J.S.A. 18A:22-5. Majority of all members](18A-22-5.md) · 49 words
+- [N.J.S.A. 18A:22-6. Secretary](18A-22-6.md) · 24 words
+- [N.J.S.A. 18A:22-7. Budgets; preparation](18A-22-7.md) · 162 words
+- [N.J.S.A. 18A:22-8. Contents of budget; format](18A-22-8.md) · 464 words
+- [N.J.S.A. 18A:22-8a. "User-friendly" plain language budget summary forms for school districts; information; submission; availability](18A-22-8a.md) · 269 words
+- [N.J.S.A. 18A:22-8b. Required promulgation of forms, procedures](18A-22-8b.md) · 46 words
+- [N.J.S.A. 18A:22-8c. Rules, regulations to effectuate certain budgeting, fiscal procedures](18A-22-8c.md) · 149 words
+- [N.J.S.A. 18A:22-8.1. Transfer of funds, conditions](18A-22-8.1.md) · 303 words
+- [N.J.S.A. 18A:22-8.2. Certain transfers not allowed](18A-22-8.2.md) · 89 words
+- [N.J.S.A. 18A:22-9. Categories of expenditures; fixing](18A-22-9.md) · 52 words
+- [N.J.S.A. 18A:22-10. Fixing date, etc. for public hearing](18A-22-10.md) · 188 words
+- [N.J.S.A. 18A:22-11. Notice of public hearing](18A-22-11.md) · 65 words
+- [N.J.S.A. 18A:22-12. Contents of notice](18A-22-12.md) · 171 words
+- [N.J.S.A. 18A:22-13. Public hearing; objections; heard, etc](18A-22-13.md) · 93 words
+- [N.J.S.A. 18A:22-14. Board of school estimate of type I district to determine appropriation amount](18A-22-14.md) · 196 words
+- [N.J.S.A. 18A:22-15. Appropriations, how made](18A-22-15.md) · 122 words
+- [N.J.S.A. 18A:22-16. Resumption of school year appropriations](18A-22-16.md) · 75 words
+- [N.J.S.A. 18A:22-17. Tax ordinance; assessment, levy and collection of appropriations; notice of intent to appeal amount of appropriation](18A-22-17.md) · 130 words
+- [N.J.S.A. 18A:22-18. Capital projects; appropriations; estimation](18A-22-18.md) · 133 words
+- [N.J.S.A. 18A:22-19. Determination of local share amount](18A-22-19.md) · 37 words
+- [N.J.S.A. 18A:22-20. Capital projects; appropriations; how raised](18A-22-20.md) · 113 words
+- [N.J.S.A. 18A:22-21. Additional appropriations; purposes; estimation](18A-22-21.md) · 114 words
+- [N.J.S.A. 18A:22-22. Additional appropriations; fixing and certifying](18A-22-22.md) · 48 words
+- [N.J.S.A. 18A:22-23. Additional appropriations; raising](18A-22-23.md) · 103 words
+- [N.J.S.A. 18A:22-24. Charter limitations on tax rate, etc., inapplicable](18A-22-24.md) · 32 words
+- [N.J.S.A. 18A:22-25. Borrowing against appropriation on notes](18A-22-25.md) · 64 words
+- [N.J.S.A. 18A:22-26. Board of school estimate, board of education of type II district to determine appropriation amount](18A-22-26.md) · 688 words
+- [N.J.S.A. 18A:22-27. Type II districts with boards of school estimate; estimate by board of education; certification of estimate](18A-22-27.md) · 179 words
+- [N.J.S.A. 18A:22-28. Public hearing by board of school estimate; notice](18A-22-28.md) · 225 words
+- [N.J.S.A. 18A:22-29. Public hearing, public participation](18A-22-29.md) · 75 words
+- [N.J.S.A. 18A:22-30. Determination of amount to be raised locally](18A-22-30.md) · 139 words
+- [N.J.S.A. 18A:22-31. Determination of amounts by board of school estimate](18A-22-31.md) · 171 words
+- [N.J.S.A. 18A:22-32. Appropriation determination for certain type II districts](18A-22-32.md) · 267 words
+- [N.J.S.A. 18A:22-33. Submission of budget and authorization of tax](18A-22-33.md) · 292 words
+- [N.J.S.A. 18A:22-34. Appropriations; how assessed, levied and raised](18A-22-34.md) · 322 words
+- [N.J.S.A. 18A:22-35. Resumption of school year appropriations](18A-22-35.md) · 73 words
+- [N.J.S.A. 18A:22-39. Type II districts without board of school estimate; submission of capital projects](18A-22-39.md) · 478 words
+- [N.J.S.A. 18A:22-40. Raising additional sums by taxes](18A-22-40.md) · 95 words
+- [N.J.S.A. 18A:22-41. Submission of question to voters](18A-22-41.md) · 115 words
+- [N.J.S.A. 18A:22-42. Borrowing upon notes in anticipation of taxes](18A-22-42.md) · 98 words
+- [N.J.S.A. 18A:22-43. Year in which amount certified is to be raised](18A-22-43.md) · 32 words
+- [N.J.S.A. 18A:22-44. Payment of amounts raised to custodian; use](18A-22-44.md) · 67 words
+- [N.J.S.A. 18A:22-44.1. Borrowing by Type II district for current expenses and repairs; payment](18A-22-44.1.md) · 68 words
+- [N.J.S.A. 18A:22-44.2. State school aid payments not made until following school budget year; borrowing](18A-22-44.2.md) · 739 words
+- [N.J.S.A. 18A:22-45. Moneys transferred from municipality to district; application thereof](18A-22-45.md) · 237 words
+- [N.J.S.A. 18A:22-46. Amounts to be used in reduction of taxes; when required](18A-22-46.md) · 105 words
+- [N.J.S.A. 18A:22-47. Reduction of local taxes by sums received](18A-22-47.md) · 143 words
+- [N.J.S.A. 18A:22-48. Balance credited to general fund](18A-22-48.md) · 51 words

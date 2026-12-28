@@ -1,0 +1,45 @@
+# N.J.S.A. 12A:4
+
+New Jersey Statutes, Title 12A. Commercial Transactions, chapter 4. Code id: `us-nj/statutes`. 41 sections, 7,837 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 12A:4-101. Short title](12A-4-101.md) · 14 words
+- [N.J.S.A. 12A:4-102. Applicability](12A-4-102.md) · 111 words
+- [N.J.S.A. 12A:4-103. Variation by agreement; measure of damages; action constituting ordinary care](12A-4-103.md) · 247 words
+- [N.J.S.A. 12A:4-104. Definitions and index of definitions](12A-4-104.md) · 500 words
+- [N.J.S.A. 12A:4-105. "Bank"; "depositary bank"; "payor bank"; "intermediary bank"; "collecting bank"; "presenting bank"](12A-4-105.md) · 122 words
+- [N.J.S.A. 12A:4-106. Payable through or payable at bank; collecting bank](12A-4-106.md) · 110 words
+- [N.J.S.A. 12A:4-107. Separate office of bank](12A-4-107.md) · 47 words
+- [N.J.S.A. 12A:4-108. Time of receipt of items](12A-4-108.md) · 97 words
+- [N.J.S.A. 12A:4-109. Delays](12A-4-109.md) · 140 words
+- [N.J.S.A. 12A:4-110. Electronic presentment](12A-4-110.md) · 113 words
+- [N.J.S.A. 12A:4-111. Statute of limitations](12A-4-111.md) · 25 words
+- [N.J.S.A. 12A:4-201. Status of collecting bank as agent and provisional status of credits; applicability of chapter; item indorsed "pay any bank"](12A-4-201.md) · 230 words
+- [N.J.S.A. 12A:4-202. Responsibility for collection or return; when action is timely](12A-4-202.md) · 182 words
+- [N.J.S.A. 12A:4-203. Effect of instructions](12A-4-203.md) · 60 words
+- [N.J.S.A. 12A:4-204. Methods of sending and presenting; sending directly to payor bank](12A-4-204.md) · 124 words
+- [N.J.S.A. 12A:4-205. Depositary bank holder of unindorsed item](12A-4-205.md) · 105 words
+- [N.J.S.A. 12A:4-206. Transfer between banks](12A-4-206.md) · 18 words
+- [N.J.S.A. 12A:4-207. Transfer warranties](12A-4-207.md) · 382 words
+- [N.J.S.A. 12A:4-208. Presentment warranties](12A-4-208.md) · 542 words
+- [N.J.S.A. 12A:4-209. Encoding and retention warranties](12A-4-209.md) · 164 words
+- [N.J.S.A. 12A:4-210. Security interest of collecting bank in items, accompanying documents and proceeds](12A-4-210.md) · 276 words
+- [N.J.S.A. 12A:4-211. When bank gives value for purposes of holder in due course](12A-4-211.md) · 46 words
+- [N.J.S.A. 12A:4-212. Presentment by notice of item not payable by, through, or at bank; liability of drawer or indorser](12A-4-212.md) · 166 words
+- [N.J.S.A. 12A:4-213. Medium and time of settlement by bank](12A-4-213.md) · 350 words
+- [N.J.S.A. 12A:4-214. Right of charge-back or refund; liability of collecting bank; return of item](12A-4-214.md) · 382 words
+- [N.J.S.A. 12A:4-215. Final payment of item by payor bank; when provisional debits and credits become final; when certain credits become available for withdrawal](12A-4-215.md) · 382 words
+- [N.J.S.A. 12A:4-216. Insolvency and preference](12A-4-216.md) · 204 words
+- [N.J.S.A. 12A:4-301. Deferred posting; recovery of payment by return of items; time of dishonor; return of items by payor bank](12A-4-301.md) · 232 words
+- [N.J.S.A. 12A:4-302. Payor bank's responsibility for late return of item](12A-4-302.md) · 178 words
+- [N.J.S.A. 12A:4-303. When items are subject to notice, stop-payment order, legal process, or setoff; order in which items may be charged or certified](12A-4-303.md) · 237 words
+- [N.J.S.A. 12A:4-401. When bank may charge customer's account](12A-4-401.md) · 285 words
+- [N.J.S.A. 12A:4-402. Bank's liability to customer for wrongful dishonor; time of determining insufficiency of account](12A-4-402.md) · 220 words
+- [N.J.S.A. 12A:4-403. Customer's right to stop payment; burden of proof of loss](12A-4-403.md) · 225 words
+- [N.J.S.A. 12A:4-404. Bank not obliged to pay check more than six months old](12A-4-404.md) · 47 words
+- [N.J.S.A. 12A:4-405. Death or incompetence of customer](12A-4-405.md) · 139 words
+- [N.J.S.A. 12A:4-406. Customer's duty to discover and report unauthorized signature or alteration](12A-4-406.md) · 595 words
+- [N.J.S.A. 12A:4-407. Payor bank's right to subrogation on improper payment](12A-4-407.md) · 145 words
+- [N.J.S.A. 12A:4-501. Handling of documentary drafts; duty to send for presentment and to notify customer of dishonor](12A-4-501.md) · 62 words
+- [N.J.S.A. 12A:4-502. Presentment of "on arrival" drafts](12A-4-502.md) · 82 words
+- [N.J.S.A. 12A:4-503. Responsibility of presenting bank for documents and goods; report of reasons for dishonor; referee in case of need](12A-4-503.md) · 174 words
+- [N.J.S.A. 12A:4-504. Privilege of presenting bank to deal with goods; security interest for expenses](12A-4-504.md) · 77 words

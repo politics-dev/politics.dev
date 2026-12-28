@@ -1,0 +1,51 @@
+# N.J.S.A. 18A:64M
+
+New Jersey Statutes, Title 18A. Education, chapter 64M. Code id: `us-nj/statutes`. 47 sections, 12,618 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:64M-1. Short title](18A-64M-1.md) · 21 words
+- [N.J.S.A. 18A:64M-2. Findings, declarations relative to the public system of higher education](18A-64M-2.md) · 3,438 words
+- [N.J.S.A. 18A:64M-3. "Rowan University" defined](18A-64M-3.md) · 98 words
+- [N.J.S.A. 18A:64M-4. Rowan University established](18A-64M-4.md) · 62 words
+- [N.J.S.A. 18A:64M-5. Governance, conduct of university](18A-64M-5.md) · 37 words
+- [N.J.S.A. 18A:64M-6. Board of trustees continued](18A-64M-6.md) · 36 words
+- [N.J.S.A. 18A:64M-7. Determination of composition, size of board of trustees](18A-64M-7.md) · 445 words
+- [N.J.S.A. 18A:64M-8. Election of student representatives](18A-64M-8.md) · 367 words
+- [N.J.S.A. 18A:64M-9. Powers, duties of board of trustees](18A-64M-9.md) · 2,705 words
+- [N.J.S.A. 18A:64M-9.1. Public - private partnership agreement](18A-64M-9.1.md) · 31 words
+- [N.J.S.A. 18A:64M-9.2. Rowan University authorized to participate in cooperative pricing system](18A-64M-9.2.md) · 112 words
+- [N.J.S.A. 18A:64M-10. Certain functions, powers, duties exercised, performed by Director of Division of Investment](18A-64M-10.md) · 290 words
+- [N.J.S.A. 18A:64M-11. Maintenance of Internet website for board of trustees](18A-64M-11.md) · 126 words
+- [N.J.S.A. 18A:64M-12. Additional rights of board of trustees](18A-64M-12.md) · 91 words
+- [N.J.S.A. 18A:64M-13. Appointment, compensation of president of the university](18A-64M-13.md) · 72 words
+- [N.J.S.A. 18A:64M-14. Immunity from personal liability](18A-64M-14.md) · 36 words
+- [N.J.S.A. 18A:64M-15. Advice to Governor, Legislature](18A-64M-15.md) · 103 words
+- [N.J.S.A. 18A:64M-16. University personnel eligible for participation in certain public retirement plans](18A-64M-16.md) · 108 words
+- [N.J.S.A. 18A:64M-17. Construction of act](18A-64M-17.md) · 123 words
+- [N.J.S.A. 18A:64M-18. Officers, agents, employees unaffected](18A-64M-18.md) · 71 words
+- [N.J.S.A. 18A:64M-19. Certain funds, property, employees transferred to Rowan University](18A-64M-19.md) · 576 words
+- [N.J.S.A. 18A:64M-20. Certain actions unaffected](18A-64M-20.md) · 103 words
+- [N.J.S.A. 18A:64M-21. References refer to Rowan University](18A-64M-21.md) · 48 words
+- [N.J.S.A. 18A:64M-22. Powers of Secretary of Higher Education](18A-64M-22.md) · 55 words
+- [N.J.S.A. 18A:64M-23. Governor of contract claims, suits](18A-64M-23.md) · 32 words
+- [N.J.S.A. 18A:64M-24. Warranty by contractor](18A-64M-24.md) · 116 words
+- [N.J.S.A. 18A:64M-25. Violations deemed misdemeanor](18A-64M-25.md) · 53 words
+- [N.J.S.A. 18A:64M-26. Certain transactions prohibited](18A-64M-26.md) · 127 words
+- [N.J.S.A. 18A:64M-27. Terms of board members unaltered](18A-64M-27.md) · 37 words
+- [N.J.S.A. 18A:64M-28. Construction of act](18A-64M-28.md) · 32 words
+- [N.J.S.A. 18A:64M-29. Liberal construction](18A-64M-29.md) · 63 words
+- [N.J.S.A. 18A:64M-30. Allocation to Department of State](18A-64M-30.md) · 90 words
+- [N.J.S.A. 18A:64M-31. Certain functions, powers, duties, rights transferred to Rowan](18A-64M-31.md) · 386 words
+- [N.J.S.A. 18A:64M-31.1. Intention of the Legislature to protect Rowan University; reimbursement](18A-64M-31.1.md) · 149 words
+- [N.J.S.A. 18A:64M-32. Transfer of appropriations, grants, moneys, employees, property to Rowan](18A-64M-32.md) · 445 words
+- [N.J.S.A. 18A:64M-33. Disposition of certain medical malpractice claims](18A-64M-33.md) · 217 words
+- [N.J.S.A. 18A:64M-34. Certain debts transferred to Rowan](18A-64M-34.md) · 106 words
+- [N.J.S.A. 18A:64M-35. Employee status unaffected](18A-64M-35.md) · 327 words
+- [N.J.S.A. 18A:64M-36. Certain properties transferred](18A-64M-36.md) · 48 words
+- [N.J.S.A. 18A:64M-37. Rowan University - Rutgers Camden Board of Governors](18A-64M-37.md) · 226 words
+- [N.J.S.A. 18A:64M-38. Authority, responsibilities of Rowan University - Rutgers Camden Board of Governors](18A-64M-38.md) · 335 words
+- [N.J.S.A. 18A:64M-38.1. Additional powers, duties](18A-64M-38.1.md) · 270 words
+- [N.J.S.A. 18A:64M-39. Layoffs of certain employees prohibited](18A-64M-39.md) · 107 words
+- [N.J.S.A. 18A:64M-40. Construction of act](18A-64M-40.md) · 35 words
+- [N.J.S.A. 18A:64M-41. Pledge, covenant with bond holders](18A-64M-41.md) · 90 words
+- [N.J.S.A. 18A:64M-42. Transition committee](18A-64M-42.md) · 111 words
+- [N.J.S.A. 18A:64M-43. Transfer provisions interdependent, essential](18A-64M-43.md) · 62 words

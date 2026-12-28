@@ -1,0 +1,41 @@
+# N.J.S.A. 39:3B
+
+New Jersey Statutes, Title 39. Motor Vehicles And Traffic Regulation, chapter 3B. Code id: `us-nj/statutes`. 37 sections, 4,896 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 39:3B-1. Electric identification and warning lamps](39-3B-1.md) · 239 words
+- [N.J.S.A. 39:3B-1.1. School buses to be equipped with crossing control arm](39-3B-1.1.md) · 173 words
+- [N.J.S.A. 39:3B-1.2. Reimbursement for retrofitting school buses with crossing control arm](39-3B-1.2.md) · 172 words
+- [N.J.S.A. 39:3B-1.3. Submission of list of vehicles, application for reimbursement](39-3B-1.3.md) · 146 words
+- [N.J.S.A. 39:3B-2. Signs, legends displayed on bus](39-3B-2.md) · 190 words
+- [N.J.S.A. 39:3B-2.1. Regulations](39-3B-2.1.md) · 137 words
+- [N.J.S.A. 39:3B-3. Information on back of certificates of approval](39-3B-3.md) · 89 words
+- [N.J.S.A. 39:3B-4. Convex mirror or other device for observing road condition in front of bus](39-3B-4.md) · 120 words
+- [N.J.S.A. 39:3B-5. Rules and regulations](39-3B-5.md) · 130 words
+- [N.J.S.A. 39:3B-5.1. Duration, use, school buses](39-3B-5.1.md) · 420 words
+- [N.J.S.A. 39:3B-5.2. Duration of use of school buses with gross vehicle weight over 25,000 pounds](39-3B-5.2.md) · 56 words
+- [N.J.S.A. 39:3B-5.3. Inspection of school buses](39-3B-5.3.md) · 48 words
+- [N.J.S.A. 39:3B-5.4. Bus safety standards](39-3B-5.4.md) · 160 words
+- [N.J.S.A. 39:3B-6. Violations](39-3B-6.md) · 40 words
+- [N.J.S.A. 39:3B-7. Repeal](39-3B-7.md) · 27 words
+- [N.J.S.A. 39:3B-8. Van type II school vehicle](39-3B-8.md) · 41 words
+- [N.J.S.A. 39:3B-9. Identification lettering, color and warning lights](39-3B-9.md) · 66 words
+- [N.J.S.A. 39:3B-10. School bus safety equipment required](39-3B-10.md) · 185 words
+- [N.J.S.A. 39:3B-10.1. Securement systems for wheelchairs in school buses](39-3B-10.1.md) · 98 words
+- [N.J.S.A. 39:3B-11. Seat belts, child restraint systems, wheelchair securement systems, use required; liability](39-3B-11.md) · 210 words
+- [N.J.S.A. 39:3B-12. School bus emergency exits](39-3B-12.md) · 63 words
+- [N.J.S.A. 39:3B-13. Definitions relative to school buses fueled by liquified petroleum gas](39-3B-13.md) · 108 words
+- [N.J.S.A. 39:3B-14. Use of liquified petroleum gas](39-3B-14.md) · 58 words
+- [N.J.S.A. 39:3B-15. Equipping, conversion of school bus for operation using liquified petroleum gas](39-3B-15.md) · 108 words
+- [N.J.S.A. 39:3B-16. Immunity from liability](39-3B-16.md) · 182 words
+- [N.J.S.A. 39:3B-17. Rules, regulations](39-3B-17.md) · 50 words
+- [N.J.S.A. 39:3B-18. Short title](39-3B-18.md) · 18 words
+- [N.J.S.A. 39:3B-19. Findings, declarations relative to school bus safety](39-3B-19.md) · 199 words
+- [N.J.S.A. 39:3B-20. Definitions relative to school bus safety](39-3B-20.md) · 141 words
+- [N.J.S.A. 39:3B-21. Establishment of school bus enhanced safety inspection program](39-3B-21.md) · 291 words
+- [N.J.S.A. 39:3B-22. Violations, penalties](39-3B-22.md) · 436 words
+- [N.J.S.A. 39:3B-23. Removal from service upon failure of inspection](39-3B-23.md) · 23 words
+- [N.J.S.A. 39:3B-24. Rules, regulations](39-3B-24.md) · 53 words
+- [N.J.S.A. 39:3B-25. Use of cell phone prohibited while driving school bus, exception; fines](39-3B-25.md) · 106 words
+- [N.J.S.A. 39:3B-26. School buses equipped with certain sensors](39-3B-26.md) · 77 words
+- [N.J.S.A. 39:3B-27. Compliance with certain federal regulations required for school bus operations](39-3B-27.md) · 179 words
+- [N.J.S.A. 39:3B-28. Use of electric school buses](39-3B-28.md) · 57 words

@@ -1,0 +1,46 @@
+# N.J.S.A. 26:9
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 9. Code id: `us-nj/statutes`. 42 sections, 2,493 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:9-1. Definitions](26-9-1.md) · 27 words
+- [N.J.S.A. 26:9-2. Duty of director of state experiment station](26-9-2.md) · 116 words
+- [N.J.S.A. 26:9-3. Survey by request](26-9-3.md) · 36 words
+- [N.J.S.A. 26:9-4. Map of breeding area](26-9-4.md) · 39 words
+- [N.J.S.A. 26:9-5. Petition for survey](26-9-5.md) · 43 words
+- [N.J.S.A. 26:9-6. Notice to local authorities of breeding place](26-9-6.md) · 70 words
+- [N.J.S.A. 26:9-7. Notice to landowner to abate](26-9-7.md) · 63 words
+- [N.J.S.A. 26:9-8. Contents of notice](26-9-8.md) · 90 words
+- [N.J.S.A. 26:9-9. Abatement by local authorities](26-9-9.md) · 37 words
+- [N.J.S.A. 26:9-10. Powers of commission](26-9-10.md) · 78 words
+- [N.J.S.A. 26:9-11. Extermination budget; payment of bills](26-9-11.md) · 87 words
+- [N.J.S.A. 26:9-12. Appropriation to municipalities](26-9-12.md) · 83 words
+- [N.J.S.A. 26:9-12.1. Airplane spraying for mosquito extermination; use of State aid appropriation](26-9-12.1.md) · 81 words
+- [N.J.S.A. 26:9-12.2. Effective date](26-9-12.2.md) · 13 words
+- [N.J.S.A. 26:9-12.3. State Mosquito Control Commission; membership; appointment](26-9-12.3.md) · 87 words
+- [N.J.S.A. 26:9-12.4. Tenure; vacancies; compensation](26-9-12.4.md) · 95 words
+- [N.J.S.A. 26:9-12.5. Meeting and organization](26-9-12.5.md) · 53 words
+- [N.J.S.A. 26:9-12.6. Duties of commission](26-9-12.6.md) · 161 words
+- [N.J.S.A. 26:9-12.7. Enforcement of recommendations](26-9-12.7.md) · 93 words
+- [N.J.S.A. 26:9-12.8. Cooperation](26-9-12.8.md) · 49 words
+- [N.J.S.A. 26:9-12.9. Hearings; annual reports](26-9-12.9.md) · 52 words
+- [N.J.S.A. 26:9-13. Extermination commission; appointment](26-9-13.md) · 31 words
+- [N.J.S.A. 26:9-13.1. Incumbents to continue in office](26-9-13.1.md) · 32 words
+- [N.J.S.A. 26:9-14. Composition of commission](26-9-14.md) · 86 words
+- [N.J.S.A. 26:9-14.1. Additional member](26-9-14.1.md) · 34 words
+- [N.J.S.A. 26:9-15. Term of office](26-9-15.md) · 44 words
+- [N.J.S.A. 26:9-16. Vacancy](26-9-16.md) · 26 words
+- [N.J.S.A. 26:9-17. Oath](26-9-17.md) · 48 words
+- [N.J.S.A. 26:9-18. Compensation](26-9-18.md) · 22 words
+- [N.J.S.A. 26:9-19. Officers and employees](26-9-19.md) · 55 words
+- [N.J.S.A. 26:9-20. Office of commission](26-9-20.md) · 43 words
+- [N.J.S.A. 26:9-21. Powers of commission](26-9-21.md) · 55 words
+- [N.J.S.A. 26:9-22. Plans and estimates; filing and approval](26-9-22.md) · 73 words
+- [N.J.S.A. 26:9-23. Tax levy; limitations](26-9-23.md) · 125 words
+- [N.J.S.A. 26:9-24. Withdrawal of funds](26-9-24.md) · 19 words
+- [N.J.S.A. 26:9-25. Annual report](26-9-25.md) · 53 words
+- [N.J.S.A. 26:9-26. Other laws not affected](26-9-26.md) · 68 words
+- [N.J.S.A. 26:9-27. Powers of board of freeholders](26-9-27.md) · 49 words
+- [N.J.S.A. 26:9-28. Funds provided by bond issue](26-9-28.md) · 70 words
+- [N.J.S.A. 26:9-29. Method of issue](26-9-29.md) · 29 words
+- [N.J.S.A. 26:9-30. Delegation of work to commission](26-9-30.md) · 50 words
+- [N.J.S.A. 26:9-31. Other laws not affected](26-9-31.md) · 28 words

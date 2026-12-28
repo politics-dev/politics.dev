@@ -1,0 +1,544 @@
+# N.J.S.A. 34:1B
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 1B. Code id: `us-nj/statutes`. 540 sections, 231,076 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:1B-1. Short title](34-1B-1.md) · 17 words
+- [N.J.S.A. 34:1B-2. Legislative findings, determinations](34-1B-2.md) · 1,076 words
+- [N.J.S.A. 34:1B-3. Definitions](34-1B-3.md) · 2,428 words
+- [N.J.S.A. 34:1B-4. "New Jersey Economic Development Authority."](34-1B-4.md) · 1,735 words
+- [N.J.S.A. 34:1B-4a. NJEDA building designated in memory of Caren S. Franzini](34-1B-4a.md) · 44 words
+- [N.J.S.A. 34:1B-4b. Funding for signage](34-1B-4b.md) · 153 words
+- [N.J.S.A. 34:1B-4.1. Contracts to secure bonds, other obligations](34-1B-4.1.md) · 509 words
+- [N.J.S.A. 34:1B-4.2. Motion Picture and Television Development Commission, transfer, Business Action Center, Department of State](34-1B-4.2.md) · 264 words
+- [N.J.S.A. 34:1B-4.3. Regulations](34-1B-4.3.md) · 105 words
+- [N.J.S.A. 34:1B-5. Powers](34-1B-5.md) · 2,710 words
+- [N.J.S.A. 34:1B-5.1. Rules, regulations](34-1B-5.1.md) · 856 words
+- [N.J.S.A. 34:1B-5.2. Administration and enforcement of rules and regulations](34-1B-5.2.md) · 25 words
+- [N.J.S.A. 34:1B-5.3. Violation of rules and regulations](34-1B-5.3.md) · 68 words
+- [N.J.S.A. 34:1B-5.4. Rules, regulations relative to establishment of affirmative action program](34-1B-5.4.md) · 99 words
+- [N.J.S.A. 34:1B-5.5. Limitation of claims, damages, losses, liabilities, costs for school facilities projects](34-1B-5.5.md) · 121 words
+- [N.J.S.A. 34:1B-5.9. Bonds deemed fully negotiable](34-1B-5.9.md) · 103 words
+- [N.J.S.A. 34:1B-6. Determinations prior to commitment for assistance](34-1B-6.md) · 209 words
+- [N.J.S.A. 34:1B-6.1. Priority consideration, municipalities in compliance, New Jersey Economic Development Authority](34-1B-6.1.md) · 93 words
+- [N.J.S.A. 34:1B-7. Economic development fund](34-1B-7.md) · 297 words
+- [N.J.S.A. 34:1B-7.1. Legislative findings and declarations](34-1B-7.1.md) · 408 words
+- [N.J.S.A. 34:1B-7.2. Fund for community development purposes](34-1B-7.2.md) · 99 words
+- [N.J.S.A. 34:1B-7.3. Appropriations to economic development fund; use](34-1B-7.3.md) · 99 words
+- [N.J.S.A. 34:1B-7.4. Financing of projects; economic feasibility and recovery of costs](34-1B-7.4.md) · 105 words
+- [N.J.S.A. 34:1B-7.5. Projects; factors for consideration for financial assistance](34-1B-7.5.md) · 177 words
+- [N.J.S.A. 34:1B-7.6. Annual report](34-1B-7.6.md) · 76 words
+- [N.J.S.A. 34:1B-7.7. Repayment by Economic Development Authority](34-1B-7.7.md) · 156 words
+- [N.J.S.A. 34:1B-7.8. Funds transferred](34-1B-7.8.md) · 59 words
+- [N.J.S.A. 34:1B-7.9. Prepayment at discount](34-1B-7.9.md) · 54 words
+- [N.J.S.A. 34:1B-7.10. Short title](34-1B-7.10.md) · 21 words
+- [N.J.S.A. 34:1B-7.11. Findings, determinations](34-1B-7.11.md) · 137 words
+- [N.J.S.A. 34:1B-7.12. "Economic Recovery Fund" established](34-1B-7.12.md) · 340 words
+- [N.J.S.A. 34:1B-7.13. Use of moneys in fund](34-1B-7.13.md) · 1,273 words
+- [N.J.S.A. 34:1B-7.13a. Purchasing properties, certain, maximize development potential](34-1B-7.13a.md) · 811 words
+- [N.J.S.A. 34:1B-7.14. Determination of projects to be financed](34-1B-7.14.md) · 107 words
+- [N.J.S.A. 34:1B-7.15. Payments to Economic Recovery Fund](34-1B-7.15.md) · 118 words
+- [N.J.S.A. 34:1B-7.16. Contracts for implementation of payment arrangement](34-1B-7.16.md) · 159 words
+- [N.J.S.A. 34:1B-7.17. Report to Governor, Legislature](34-1B-7.17.md) · 113 words
+- [N.J.S.A. 34:1B-7.18. Legislative approval of certain transactions](34-1B-7.18.md) · 123 words
+- [N.J.S.A. 34:1B-7.19. Definitions; program authorized](34-1B-7.19.md) · 214 words
+- [N.J.S.A. 34:1B-7.20. Short title](34-1B-7.20.md) · 27 words
+- [N.J.S.A. 34:1B-7.21. Findings, declarations](34-1B-7.21.md) · 206 words
+- [N.J.S.A. 34:1B-7.22. Definitions](34-1B-7.22.md) · 387 words
+- [N.J.S.A. 34:1B-7.23. "Public School Facilities Code Compliance Loan Fund"](34-1B-7.23.md) · 1,043 words
+- [N.J.S.A. 34:1B-7.24. "Public School Facilities Loan Assistance Fund"](34-1B-7.24.md) · 857 words
+- [N.J.S.A. 34:1B-7.25. Issuance of bonds; "Public Schools Small Projects Loan Assistance Fund"](34-1B-7.25.md) · 540 words
+- [N.J.S.A. 34:1B-7.26. Preliminary approval of loan application](34-1B-7.26.md) · 160 words
+- [N.J.S.A. 34:1B-7.27. Adoption of rules, taking administrative action](34-1B-7.27.md) · 83 words
+- [N.J.S.A. 34:1B-7.28. Short title](34-1B-7.28.md) · 20 words
+- [N.J.S.A. 34:1B-7.29. Findings, declarations](34-1B-7.29.md) · 289 words
+- [N.J.S.A. 34:1B-7.30. Definitions](34-1B-7.30.md) · 360 words
+- [N.J.S.A. 34:1B-7.31. "New Jersey Boat Industry Loan Guarantee Program" established](34-1B-7.31.md) · 29 words
+- [N.J.S.A. 34:1B-7.32. "New Jersey Boat Industry Loan Guarantee Fund"](34-1B-7.32.md) · 666 words
+- [N.J.S.A. 34:1B-7.33. Establishment of reserves](34-1B-7.33.md) · 33 words
+- [N.J.S.A. 34:1B-7.34. Agreements](34-1B-7.34.md) · 128 words
+- [N.J.S.A. 34:1B-7.35. Report to Governor, Legislature](34-1B-7.35.md) · 163 words
+- [N.J.S.A. 34:1B-7.36. Rules, regulations](34-1B-7.36.md) · 68 words
+- [N.J.S.A. 34:1B-7.37. Short title](34-1B-7.37.md) · 21 words
+- [N.J.S.A. 34:1B-7.38. Findings, declarations](34-1B-7.38.md) · 314 words
+- [N.J.S.A. 34:1B-7.39. Definitions relative to emerging technology, biotechnology](34-1B-7.39.md) · 404 words
+- [N.J.S.A. 34:1B-7.40. "New Jersey Emerging Technology and Biotechnology Financial Assistance Program" established](34-1B-7.40.md) · 37 words
+- [N.J.S.A. 34:1B-7.41. "New Jersey Emerging Technology and Biotechnology Financial Assistance Fund"](34-1B-7.41.md) · 399 words
+- [N.J.S.A. 34:1B-7.42. Applications for money from fund; criteria; agreements](34-1B-7.42.md) · 325 words
+- [N.J.S.A. 34:1B-7.42a. Corporation business tax benefit certificate transfer program](34-1B-7.42a.md) · 2,089 words
+- [N.J.S.A. 34:1B-7.42b. Definitions relative to certain corporation tax benefit programs](34-1B-7.42b.md) · 713 words
+- [N.J.S.A. 34:1B-7.42c. Authorization to approve certain transfers of tax benefits](34-1B-7.42c.md) · 149 words
+- [N.J.S.A. 34:1B-7.43. Report](34-1B-7.43.md) · 133 words
+- [N.J.S.A. 34:1B-7.44. Rules, regulations](34-1B-7.44.md) · 168 words
+- [N.J.S.A. 34:1B-7.45. Short title](34-1B-7.45.md) · 18 words
+- [N.J.S.A. 34:1B-7.46. Findings, declarations relative to issuance of bonds, notes, other obligations to fund accrued pension liability](34-1B-7.46.md) · 391 words
+- [N.J.S.A. 34:1B-7.47. Definitions relative to issuance of bonds, notes, other obligations to fund accrued pension liability](34-1B-7.47.md) · 226 words
+- [N.J.S.A. 34:1B-7.48. Powers of authority concerning bonds](34-1B-7.48.md) · 1,518 words
+- [N.J.S.A. 34:1B-7.49. Payments of debt service to authority; schedule](34-1B-7.49.md) · 436 words
+- [N.J.S.A. 34:1B-7.50. State, authority contracts authorized; terms, conditions](34-1B-7.50.md) · 205 words
+- [N.J.S.A. 34:1B-7.51. Annual report, contents](34-1B-7.51.md) · 138 words
+- [N.J.S.A. 34:1B-7.52. Supersedure by act](34-1B-7.52.md) · 62 words
+- [N.J.S.A. 34:1B-7.53. Severability of act](34-1B-7.53.md) · 64 words
+- [N.J.S.A. 34:1B-8. Public utility facilities; definition; powers](34-1B-8.md) · 284 words
+- [N.J.S.A. 34:1B-9. Power to authorize issuance of bonds](34-1B-9.md) · 81 words
+- [N.J.S.A. 34:1B-10. Powers of authority by resolution](34-1B-10.md) · 225 words
+- [N.J.S.A. 34:1B-11. Bonds; negotiability](34-1B-11.md) · 94 words
+- [N.J.S.A. 34:1B-12. Covenants with bondholders](34-1B-12.md) · 510 words
+- [N.J.S.A. 34:1B-13. Pledge of revenues; lien](34-1B-13.md) · 117 words
+- [N.J.S.A. 34:1B-14. Nonliability of members of authority, or of state or political subdivision](34-1B-14.md) · 131 words
+- [N.J.S.A. 34:1B-15. Powers constitute essential governmental function; tax exempt status](34-1B-15.md) · 440 words
+- [N.J.S.A. 34:1B-15.1. Contiguous municipalities with project; agreements to share revenues; reciprocal ordinances](34-1B-15.1.md) · 76 words
+- [N.J.S.A. 34:1B-15.2. Agreement; apportionment of costs of services and services to be supplied](34-1B-15.2.md) · 77 words
+- [N.J.S.A. 34:1B-16. Legal investments](34-1B-16.md) · 189 words
+- [N.J.S.A. 34:1B-17. Sureties or collateral for deposits of authority](34-1B-17.md) · 173 words
+- [N.J.S.A. 34:1B-18. Inapplicability of other laws](34-1B-18.md) · 74 words
+- [N.J.S.A. 34:1B-19. Severability](34-1B-19.md) · 82 words
+- [N.J.S.A. 34:1B-20. Counties; contracts with authority; resolution; powers for financial aid](34-1B-20.md) · 699 words
+- [N.J.S.A. 34:1B-21. Property of authority; exemption from execution or other judicial process](34-1B-21.md) · 91 words
+- [N.J.S.A. 34:1B-21.1. Short title](34-1B-21.1.md) · 18 words
+- [N.J.S.A. 34:1B-21.2. Findings, declarations](34-1B-21.2.md) · 402 words
+- [N.J.S.A. 34:1B-21.3. Definitions](34-1B-21.3.md) · 101 words
+- [N.J.S.A. 34:1B-21.4. Issuance of Market Transition Facility, Motor Vehicle Commission bonds, notes](34-1B-21.4.md) · 583 words
+- [N.J.S.A. 34:1B-21.5. Powers of authority](34-1B-21.5.md) · 504 words
+- [N.J.S.A. 34:1B-21.5a. Applicability of P.L.2004, c.83 to prior bond proceeds](34-1B-21.5a.md) · 51 words
+- [N.J.S.A. 34:1B-21.6. Payment of redemption of bonds, notes](34-1B-21.6.md) · 211 words
+- [N.J.S.A. 34:1B-21.7. "Market Transition Facility Revenue Fund."](34-1B-21.7.md) · 342 words
+- [N.J.S.A. 34:1B-21.8. Use of monies, agreements, exemption from taxation](34-1B-21.8.md) · 413 words
+- [N.J.S.A. 34:1B-21.9. Bonds, notes as special, limited obligations](34-1B-21.9.md) · 251 words
+- [N.J.S.A. 34:1B-21.10. State pledge regarding bonds, notes, other obligations](34-1B-21.10.md) · 221 words
+- [N.J.S.A. 34:1B-21.11. Statement from Department of the Treasury, authority](34-1B-21.11.md) · 179 words
+- [N.J.S.A. 34:1B-21.12. "Division of Motor Vehicles Surcharge Fund."](34-1B-21.12.md) · 391 words
+- [N.J.S.A. 34:1B-21.13. Agreements between EDA and State; EDA and Motor Vehicle Commission](34-1B-21.13.md) · 367 words
+- [N.J.S.A. 34:1B-21.14. Transfer of monies to Facility Revenue Fund](34-1B-21.14.md) · 46 words
+- [N.J.S.A. 34:1B-21.15. Semi-annual reports](34-1B-21.15.md) · 118 words
+- [N.J.S.A. 34:1B-21.16. Short title](34-1B-21.16.md) · 18 words
+- [N.J.S.A. 34:1B-21.17. Definitions relative to issuance of cigarette tax securitization bonds](34-1B-21.17.md) · 228 words
+- [N.J.S.A. 34:1B-21.18. "Cigarette Tax Securitization Proceeds Fund."](34-1B-21.18.md) · 455 words
+- [N.J.S.A. 34:1B-21.19. Powers of authority](34-1B-21.19.md) · 1,609 words
+- [N.J.S.A. 34:1B-21.20. "Dedicated Cigarette Tax Revenue Fund."](34-1B-21.20.md) · 870 words
+- [N.J.S.A. 34:1B-21.21. Contracts to implement payment arrangement](34-1B-21.21.md) · 246 words
+- [N.J.S.A. 34:1B-21.22. "Cigarette Tax Securitization Fund."](34-1B-21.22.md) · 60 words
+- [N.J.S.A. 34:1B-21.23. Short title](34-1B-21.23.md) · 19 words
+- [N.J.S.A. 34:1B-21.24. Definitions relative to motor vehicle surcharges securitization bonds](34-1B-21.24.md) · 873 words
+- [N.J.S.A. 34:1B-21.25. "Motor Vehicle Surcharges Securitization Proceeds Fund."](34-1B-21.25.md) · 559 words
+- [N.J.S.A. 34:1B-21.25a. Findings, declarations relative to special needs housing; trust fund, established; use](34-1B-21.25a.md) · 683 words
+- [N.J.S.A. 34:1B-21.26. Powers of authority](34-1B-21.26.md) · 1,606 words
+- [N.J.S.A. 34:1B-21.27. "Unsafe Driving Surcharges Fund."](34-1B-21.27.md) · 123 words
+- [N.J.S.A. 34:1B-21.28. "Motor Vehicle Surcharges Revenue Fund."](34-1B-21.28.md) · 545 words
+- [N.J.S.A. 34:1B-21.29. Contracts to implement payment arrangement](34-1B-21.29.md) · 229 words
+- [N.J.S.A. 34:1B-21.30. Motor Vehicle Surcharges Securitization Fund](34-1B-21.30.md) · 64 words
+- [N.J.S.A. 34:1B-21.31. Definitions relative to financing of certain stem cell, life sciences, and biomedical research facilities](34-1B-21.31.md) · 566 words
+- [N.J.S.A. 34:1B-21.32. Findings, declarations relative to certain stem cell, life sciences, and biomedical research](34-1B-21.32.md) · 204 words
+- [N.J.S.A. 34:1B-21.33. Powers of authority](34-1B-21.33.md) · 1,561 words
+- [N.J.S.A. 34:1B-21.34. Appropriations for payment of obligations incurred](34-1B-21.34.md) · 246 words
+- [N.J.S.A. 34:1B-21.35. Contracts to implement payment arrangement](34-1B-21.35.md) · 242 words
+- [N.J.S.A. 34:1B-21.36. Amounts provided by authority; projects, amounts, certain](34-1B-21.36.md) · 334 words
+- [N.J.S.A. 34:1B-21.37. Definitions](34-1B-21.37.md) · 491 words
+- [N.J.S.A. 34:1B-21.38. School facilities projects, charter school, renaissance school project, eligible borrower, subject to public bidding requirements](34-1B-21.38.md) · 259 words
+- [N.J.S.A. 34:1B-21.39. "Charter School and Renaissance School Project Facilities Loan Program" established](34-1B-21.39.md) · 1,998 words
+- [N.J.S.A. 34:1B-21.40. "Charter School and Renaissance School Project Facilities Loan Fund" established, maintained, non-lapsing, revolving fund](34-1B-21.40.md) · 83 words
+- [N.J.S.A. 34:1B-21.41. Annual appropriations, New Jersey Economic Development Authority](34-1B-21.41.md) · 84 words
+- [N.J.S.A. 34:1B-21.42. Charter school, SDA district, construction of facility with public funds other than federal](34-1B-21.42.md) · 95 words
+- [N.J.S.A. 34:1B-22. Short title](34-1B-22.md) · 14 words
+- [N.J.S.A. 34:1B-23. Legislative findings and determinations](34-1B-23.md) · 133 words
+- [N.J.S.A. 34:1B-24. Motion Picture and Television Development Commission](34-1B-24.md) · 348 words
+- [N.J.S.A. 34:1B-25. Organization; vote required; executive director and other employees](34-1B-25.md) · 83 words
+- [N.J.S.A. 34:1B-26. Annual report](34-1B-26.md) · 29 words
+- [N.J.S.A. 34:1B-27. Powers](34-1B-27.md) · 275 words
+- [N.J.S.A. 34:1B-28. Programs to promote motion picture and television industry](34-1B-28.md) · 116 words
+- [N.J.S.A. 34:1B-29. Severability](34-1B-29.md) · 82 words
+- [N.J.S.A. 34:1B-30. Legislative findings](34-1B-30.md) · 321 words
+- [N.J.S.A. 34:1B-31. Short title](34-1B-31.md) · 17 words
+- [N.J.S.A. 34:1B-32. Study of best means to encourage employee stock ownership plans](34-1B-32.md) · 109 words
+- [N.J.S.A. 34:1B-33. Conduct of study; considerations, consultations and investigations](34-1B-33.md) · 219 words
+- [N.J.S.A. 34:1B-34. Development of plan](34-1B-34.md) · 74 words
+- [N.J.S.A. 34:1B-35. Annual reports to legislature](34-1B-35.md) · 106 words
+- [N.J.S.A. 34:1B-35.1. Definitions](34-1B-35.1.md) · 387 words
+- [N.J.S.A. 34:1B-35.2. “Employee Ownership Transition Program” established](34-1B-35.2.md) · 329 words
+- [N.J.S.A. 34:1B-35.3. Employee ownership feasibility study services for eligible businesses](34-1B-35.3.md) · 450 words
+- [N.J.S.A. 34:1B-35.4. Contractor eligibility to provide employee ownership feasibility study services](34-1B-35.4.md) · 347 words
+- [N.J.S.A. 34:1B-35.5. Advisory Committee on Employee Ownership established](34-1B-35.5.md) · 239 words
+- [N.J.S.A. 34:1B-35.6. “Employee Ownership Assistance Fund” established](34-1B-35.6.md) · 120 words
+- [N.J.S.A. 34:1B-35.7. “Employee Ownership Revolving Loan Fund” established](34-1B-35.7.md) · 406 words
+- [N.J.S.A. 34:1B-35.8. Adoption of rules and regulations](34-1B-35.8.md) · 92 words
+- [N.J.S.A. 34:1B-36. Short title](34-1B-36.md) · 18 words
+- [N.J.S.A. 34:1B-37. Legislative findings and declaration](34-1B-37.md) · 500 words
+- [N.J.S.A. 34:1B-38. Definitions](34-1B-38.md) · 485 words
+- [N.J.S.A. 34:1B-39. Establishment of fund; source of deposits; use of funds](34-1B-39.md) · 352 words
+- [N.J.S.A. 34:1B-40. Form, amount and terms of financial assistance; repayment](34-1B-40.md) · 126 words
+- [N.J.S.A. 34:1B-41. Criteria for evaluating and ranking applications for financial assistance](34-1B-41.md) · 291 words
+- [N.J.S.A. 34:1B-42. Schedule of application periods; ranking of applications; finding of feasibility](34-1B-42.md) · 165 words
+- [N.J.S.A. 34:1B-43. Project plan; contents; determinations prior to final approval](34-1B-43.md) · 426 words
+- [N.J.S.A. 34:1B-44. Approval or disapproval of application; notice](34-1B-44.md) · 163 words
+- [N.J.S.A. 34:1B-45. Arrangement for financial assistance; repayment](34-1B-45.md) · 79 words
+- [N.J.S.A. 34:1B-46. Report](34-1B-46.md) · 45 words
+- [N.J.S.A. 34:1B-47. Findings, declarations](34-1B-47.md) · 366 words
+- [N.J.S.A. 34:1B-48. Definitions](34-1B-48.md) · 343 words
+- [N.J.S.A. 34:1B-49. Development Authority for Small Businesses, Minorities and Women's Enterprises](34-1B-49.md) · 677 words
+- [N.J.S.A. 34:1B-50. Powers of authority](34-1B-50.md) · 908 words
+- [N.J.S.A. 34:1B-51. Loans, other extensions of credit](34-1B-51.md) · 209 words
+- [N.J.S.A. 34:1B-52. Waiver of bonding requirements](34-1B-52.md) · 213 words
+- [N.J.S.A. 34:1B-53. Issuance of bonds](34-1B-53.md) · 178 words
+- [N.J.S.A. 34:1B-54. No State liability](34-1B-54.md) · 178 words
+- [N.J.S.A. 34:1B-55. Bonds fully negotiable](34-1B-55.md) · 81 words
+- [N.J.S.A. 34:1B-56. Power to covenant](34-1B-56.md) · 419 words
+- [N.J.S.A. 34:1B-57. Casino authority investments](34-1B-57.md) · 101 words
+- [N.J.S.A. 34:1B-58. Contracts binding](34-1B-58.md) · 61 words
+- [N.J.S.A. 34:1B-59. No personal interest](34-1B-59.md) · 34 words
+- [N.J.S.A. 34:1B-60. Expenses from revenues](34-1B-60.md) · 61 words
+- [N.J.S.A. 34:1B-61. Authorized investment](34-1B-61.md) · 147 words
+- [N.J.S.A. 34:1B-62. Short title](34-1B-62.md) · 18 words
+- [N.J.S.A. 34:1B-63. Findings, determinations](34-1B-63.md) · 548 words
+- [N.J.S.A. 34:1B-64. Definitions](34-1B-64.md) · 164 words
+- [N.J.S.A. 34:1B-65. "New Jersey Global Export Network Program"](34-1B-65.md) · 131 words
+- [N.J.S.A. 34:1B-66. "Global Export Network Assistance Fund"](34-1B-66.md) · 414 words
+- [N.J.S.A. 34:1B-67. Establishment of reserves, liquid reserves](34-1B-67.md) · 42 words
+- [N.J.S.A. 34:1B-68. Agreements with participating banks](34-1B-68.md) · 174 words
+- [N.J.S.A. 34:1B-69. Rules, regulations](34-1B-69.md) · 36 words
+- [N.J.S.A. 34:1B-70. Short title](34-1B-70.md) · 17 words
+- [N.J.S.A. 34:1B-71. Findings, declarations relative to microlending](34-1B-71.md) · 177 words
+- [N.J.S.A. 34:1B-72. Definitions](34-1B-72.md) · 215 words
+- [N.J.S.A. 34:1B-73. New Jersey Micro-Business Assistance Program](34-1B-73.md) · 283 words
+- [N.J.S.A. 34:1B-74. "New Jersey Micro-Business Assistance Fund"](34-1B-74.md) · 362 words
+- [N.J.S.A. 34:1B-75. Development loans to micro-business development corporations](34-1B-75.md) · 847 words
+- [N.J.S.A. 34:1B-76. Certification of micro-business development corporation](34-1B-76.md) · 84 words
+- [N.J.S.A. 34:1B-77. Additional powers of authority](34-1B-77.md) · 162 words
+- [N.J.S.A. 34:1B-78. Additional duties of authority](34-1B-78.md) · 181 words
+- [N.J.S.A. 34:1B-79. Rules, regulations](34-1B-79.md) · 117 words
+- [N.J.S.A. 34:1B-80. Short title](34-1B-80.md) · 19 words
+- [N.J.S.A. 34:1B-81. Findings, declarations relative to strategies promoting businesses](34-1B-81.md) · 121 words
+- [N.J.S.A. 34:1B-82. Definitions](34-1B-82.md) · 122 words
+- [N.J.S.A. 34:1B-83. Assistance to key industries](34-1B-83.md) · 137 words
+- [N.J.S.A. 34:1B-84. Coordination, cooperation with programs, organizations](34-1B-84.md) · 86 words
+- [N.J.S.A. 34:1B-85. Private industry membership fees for sector networks](34-1B-85.md) · 69 words
+- [N.J.S.A. 34:1B-86. Allocation of matching funds](34-1B-86.md) · 30 words
+- [N.J.S.A. 34:1B-87. Rules, regulations](34-1B-87.md) · 28 words
+- [N.J.S.A. 34:1B-88. Short title](34-1B-88.md) · 20 words
+- [N.J.S.A. 34:1B-89. Findings, declarations relative to business relocations](34-1B-89.md) · 180 words
+- [N.J.S.A. 34:1B-90. Establishment of State Relocation Missions, terms defined](34-1B-90.md) · 235 words
+- [N.J.S.A. 34:1B-91. Establishment of Foreign Relocation Missions](34-1B-91.md) · 224 words
+- [N.J.S.A. 34:1B-92. Report to Governor, Legislature](34-1B-92.md) · 66 words
+- [N.J.S.A. 34:1B-93. Short title](34-1B-93.md) · 16 words
+- [N.J.S.A. 34:1B-94. Findings, declarations relative to export financing](34-1B-94.md) · 232 words
+- [N.J.S.A. 34:1B-95. Definitions](34-1B-95.md) · 140 words
+- [N.J.S.A. 34:1B-96. Investment of moneys in export financing company](34-1B-96.md) · 410 words
+- [N.J.S.A. 34:1B-97. Qualification as export financing company](34-1B-97.md) · 255 words
+- [N.J.S.A. 34:1B-98. Purpose of company](34-1B-98.md) · 194 words
+- [N.J.S.A. 34:1B-101. Short title](34-1B-101.md) · 21 words
+- [N.J.S.A. 34:1B-102. Findings, declarations relative to business directories, public-private cooperation](34-1B-102.md) · 214 words
+- [N.J.S.A. 34:1B-103. New Jersey Purchase First Program](34-1B-103.md) · 112 words
+- [N.J.S.A. 34:1B-104. Development, distribution of directories; "industry sector network" defined](34-1B-104.md) · 358 words
+- [N.J.S.A. 34:1B-105. Report to Governor, Legislature](34-1B-105.md) · 48 words
+- [N.J.S.A. 34:1B-106. Rules, regulations](34-1B-106.md) · 33 words
+- [N.J.S.A. 34:1B-112. Short title](34-1B-112.md) · 18 words
+- [N.J.S.A. 34:1B-113. Definitions relative to business retention and relocation assistance](34-1B-113.md) · 1,574 words
+- [N.J.S.A. 34:1B-114. Business Retention and Relocation Assistance Grant Program](34-1B-114.md) · 445 words
+- [N.J.S.A. 34:1B-115. Grant of tax credits; qualifications](34-1B-115.md) · 163 words
+- [N.J.S.A. 34:1B-115.1. Bonus awards to certain businesses](34-1B-115.1.md) · 345 words
+- [N.J.S.A. 34:1B-115.2. Qualification for grant of tax credits](34-1B-115.2.md) · 158 words
+- [N.J.S.A. 34:1B-115.3. Limit on total value of grants of tax credits; approval schedule](34-1B-115.3.md) · 759 words
+- [N.J.S.A. 34:1B-116. Grant application](34-1B-116.md) · 435 words
+- [N.J.S.A. 34:1B-118. Grant limitations](34-1B-118.md) · 248 words
+- [N.J.S.A. 34:1B-118.1. Award, amount of grant; factors](34-1B-118.1.md) · 209 words
+- [N.J.S.A. 34:1B-119. Rules, regulations relative to program](34-1B-119.md) · 160 words
+- [N.J.S.A. 34:1B-120. Certificate of compliance indicating amount of tax credits; elect to waive requirement, minimum employee time, criteria](34-1B-120.md) · 1,137 words
+- [N.J.S.A. 34:1B-120.1. Rules for recapture of tax credits](34-1B-120.1.md) · 137 words
+- [N.J.S.A. 34:1B-120.2. Corporation business tax, insurance premiums tax credits](34-1B-120.2.md) · 390 words
+- [N.J.S.A. 34:1B-121. Annual report on program](34-1B-121.md) · 43 words
+- [N.J.S.A. 34:1B-123. Appropriation capped by retained tax revenue](34-1B-123.md) · 76 words
+- [N.J.S.A. 34:1B-124. Short title](34-1B-124.md) · 22 words
+- [N.J.S.A. 34:1B-125. Definitions relative to business employment incentives](34-1B-125.md) · 2,441 words
+- [N.J.S.A. 34:1B-126. Business Employment Incentive Program established](34-1B-126.md) · 155 words
+- [N.J.S.A. 34:1B-127. Project requirements](34-1B-127.md) · 454 words
+- [N.J.S.A. 34:1B-128. Grant application](34-1B-128.md) · 107 words
+- [N.J.S.A. 34:1B-129. Employment incentive grant criteria; tax credit transfer certificate; elect to waive requirement, minimum employee time, criteria](34-1B-129.md) · 2,602 words
+- [N.J.S.A. 34:1B-130. Incentive agreement](34-1B-130.md) · 332 words
+- [N.J.S.A. 34:1B-131. Submission of NJ tax return, other information; audit](34-1B-131.md) · 206 words
+- [N.J.S.A. 34:1B-132. Failure of business to comply, circumstances](34-1B-132.md) · 118 words
+- [N.J.S.A. 34:1B-133. Disbursement conditions](34-1B-133.md) · 63 words
+- [N.J.S.A. 34:1B-134. Grant limitations](34-1B-134.md) · 272 words
+- [N.J.S.A. 34:1B-135. Implementation, study](34-1B-135.md) · 44 words
+- [N.J.S.A. 34:1B-136. Fees](34-1B-136.md) · 34 words
+- [N.J.S.A. 34:1B-137. Rules](34-1B-137.md) · 113 words
+- [N.J.S.A. 34:1B-137.1. Rules, regulations](34-1B-137.1.md) · 111 words
+- [N.J.S.A. 34:1B-138. Annual report](34-1B-138.md) · 92 words
+- [N.J.S.A. 34:1B-139. Appropriation capped by new revenues](34-1B-139.md) · 75 words
+- [N.J.S.A. 34:1B-139.1. Powers of authority relative to bonds](34-1B-139.1.md) · 1,862 words
+- [N.J.S.A. 34:1B-139.2. Contract payments to authority for debt service](34-1B-139.2.md) · 175 words
+- [N.J.S.A. 34:1B-139.3. Contracts between State Treasurer and authority authorized](34-1B-139.3.md) · 207 words
+- [N.J.S.A. 34:1B-139.4. Pilot program established, New Jersey Economic Development Authority, grants, businesses, employees, residents assigned to New Jersey locations](34-1B-139.4.md) · 422 words
+- [N.J.S.A. 34:1B-141. Project application procedure; priority list; appropriations](34-1B-141.md) · 379 words
+- [N.J.S.A. 34:1B-142. Eligibility for economic development site funds](34-1B-142.md) · 250 words
+- [N.J.S.A. 34:1B-143. Appropriation from fund](34-1B-143.md) · 64 words
+- [N.J.S.A. 34:1B-144. Short title](34-1B-144.md) · 22 words
+- [N.J.S.A. 34:1B-145. Findings, declarations relative to unification of ports](34-1B-145.md) · 230 words
+- [N.J.S.A. 34:1B-146. Definitions relative to unification of ports](34-1B-146.md) · 564 words
+- [N.J.S.A. 34:1B-147. Powers of authority](34-1B-147.md) · 898 words
+- [N.J.S.A. 34:1B-148. Payment of, redemption of bonds, notes](34-1B-148.md) · 195 words
+- [N.J.S.A. 34:1B-149. "Port Facility Revenue Fund"](34-1B-149.md) · 170 words
+- [N.J.S.A. 34:1B-150. Use of moneys in Port Facility Revenue Fund](34-1B-150.md) · 322 words
+- [N.J.S.A. 34:1B-151. Bonds, notes considered special, limited obligations](34-1B-151.md) · 163 words
+- [N.J.S.A. 34:1B-152. Pledges, covenants with holders of bonds, notes, obligations](34-1B-152.md) · 203 words
+- [N.J.S.A. 34:1B-153. Immunity for authority, members, employees](34-1B-153.md) · 191 words
+- [N.J.S.A. 34:1B-154. Immunity for South Jersey Port Corporation, members, employees](34-1B-154.md) · 164 words
+- [N.J.S.A. 34:1B-155. Limited immunity for Delaware River Port Authority](34-1B-155.md) · 138 words
+- [N.J.S.A. 34:1B-156. Agreements authorized](34-1B-156.md) · 188 words
+- [N.J.S.A. 34:1B-157. Cooperation of South Jersey Port Corporation with authority to effect transfer](34-1B-157.md) · 781 words
+- [N.J.S.A. 34:1B-158. Authority not to acquire certain port facilities](34-1B-158.md) · 366 words
+- [N.J.S.A. 34:1B-159. Additional powers of authority to form subsidiary](34-1B-159.md) · 513 words
+- [N.J.S.A. 34:1B-160. Joint ventures](34-1B-160.md) · 78 words
+- [N.J.S.A. 34:1B-161. Written summary of developments in Camden](34-1B-161.md) · 66 words
+- [N.J.S.A. 34:1B-162. Authority's activities, tax exempt; in lieu of taxes on commercial activities](34-1B-162.md) · 849 words
+- [N.J.S.A. 34:1B-163. Eligibility of employees for State Health Benefits Program](34-1B-163.md) · 60 words
+- [N.J.S.A. 34:1B-164. Concurrent resolution expressing disapproval of Legislature](34-1B-164.md) · 135 words
+- [N.J.S.A. 34:1B-165. Short title](34-1B-165.md) · 17 words
+- [N.J.S.A. 34:1B-166. Definitions relative to local-State business incentive promotion](34-1B-166.md) · 158 words
+- [N.J.S.A. 34:1B-167. "Local-State Business Incentive Promotion Program" created](34-1B-167.md) · 189 words
+- [N.J.S.A. 34:1B-168. Use of moneys; sources](34-1B-168.md) · 329 words
+- [N.J.S.A. 34:1B-169. Loan criteria](34-1B-169.md) · 425 words
+- [N.J.S.A. 34:1B-170. Investment of moneys](34-1B-170.md) · 115 words
+- [N.J.S.A. 34:1B-171. Coordination of efforts, activities](34-1B-171.md) · 55 words
+- [N.J.S.A. 34:1B-172. Report, contents](34-1B-172.md) · 146 words
+- [N.J.S.A. 34:1B-173. Agreement, cancelled, rescinded](34-1B-173.md) · 57 words
+- [N.J.S.A. 34:1B-174. Rules, regulations](34-1B-174.md) · 30 words
+- [N.J.S.A. 34:1B-175. Findings, determinations relative to informational sessions for veterans](34-1B-175.md) · 80 words
+- [N.J.S.A. 34:1B-176. Development of informational sessions by EDA](34-1B-176.md) · 170 words
+- [N.J.S.A. 34:1B-177. Preparation of report to Governor, Legislature](34-1B-177.md) · 96 words
+- [N.J.S.A. 34:1B-178. Short title](34-1B-178.md) · 23 words
+- [N.J.S.A. 34:1B-179. Findings, declarations relative to film production assistance](34-1B-179.md) · 93 words
+- [N.J.S.A. 34:1B-180. Definitions relative to film production assistance](34-1B-180.md) · 297 words
+- [N.J.S.A. 34:1B-181. New Jersey Film Production Assistance Program](34-1B-181.md) · 411 words
+- [N.J.S.A. 34:1B-182. Establishment, maintenance of program; funding; use](34-1B-182.md) · 590 words
+- [N.J.S.A. 34:1B-183. Report to Governor, Legislature](34-1B-183.md) · 79 words
+- [N.J.S.A. 34:1B-184. Rules, regulations](34-1B-184.md) · 28 words
+- [N.J.S.A. 34:1B-185. Definitions relative to sales tax exemption program](34-1B-185.md) · 261 words
+- [N.J.S.A. 34:1B-186. Program to approve issuance of certificates to qualifying businesses](34-1B-186.md) · 99 words
+- [N.J.S.A. 34:1B-187. Submission of project application; eligibility](34-1B-187.md) · 866 words
+- [N.J.S.A. 34:1B-188. Rules, regulations](34-1B-188.md) · 64 words
+- [N.J.S.A. 34:1B-189. Low-interest loans for medical offices in Health Enterprise Zones, definitions](34-1B-189.md) · 256 words
+- [N.J.S.A. 34:1B-190. Short title](34-1B-190.md) · 19 words
+- [N.J.S.A. 34:1B-191. Findings, declarations relative to sports and entertainment districts](34-1B-191.md) · 252 words
+- [N.J.S.A. 34:1B-192. Definitions relative to sports and entertainment districts](34-1B-192.md) · 878 words
+- [N.J.S.A. 34:1B-193. Establishment of a sports and entertainment district](34-1B-193.md) · 235 words
+- [N.J.S.A. 34:1B-194. Tax revenues dedicated to sports and entertainment district; imposition of taxes](34-1B-194.md) · 521 words
+- [N.J.S.A. 34:1B-195. Provisions of ordinance imposing tax](34-1B-195.md) · 163 words
+- [N.J.S.A. 34:1B-196. Collection of tax](34-1B-196.md) · 408 words
+- [N.J.S.A. 34:1B-197. Forwarding of tax collected to Director of Taxation](34-1B-197.md) · 226 words
+- [N.J.S.A. 34:1B-198. Submission of ordinance as application to State Treasurer; criteria for approval](34-1B-198.md) · 160 words
+- [N.J.S.A. 34:1B-199. Treasurer's recommendations; approval; adoption of ordinance](34-1B-199.md) · 169 words
+- [N.J.S.A. 34:1B-200. Amending ordinance required for changing district boundaries, pledged revenues](34-1B-200.md) · 52 words
+- [N.J.S.A. 34:1B-201. Preparation of final financial plan by developer](34-1B-201.md) · 193 words
+- [N.J.S.A. 34:1B-202. Submission of final financial plan to municipality, approval by treasurer](34-1B-202.md) · 270 words
+- [N.J.S.A. 34:1B-203. Treasurer's recommendations relative to final financial plan](34-1B-203.md) · 211 words
+- [N.J.S.A. 34:1B-204. Collection, administration of tax](34-1B-204.md) · 186 words
+- [N.J.S.A. 34:1B-205. Use of revenues; fund, uses](34-1B-205.md) · 344 words
+- [N.J.S.A. 34:1B-206. Bonds not considered debt, liability of State](34-1B-206.md) · 58 words
+- [N.J.S.A. 34:1B-207. Short title](34-1B-207.md) · 18 words
+- [N.J.S.A. 34:1B-208. Definitions relative to the "Urban Transit Hub Tax Credit Act."](34-1B-208.md) · 1,305 words
+- [N.J.S.A. 34:1B-209. Credit for qualified business facilities, conditions for eligibility; allowance](34-1B-209.md) · 4,111 words
+- [N.J.S.A. 34:1B-209.1. Application for tax credit transfer certificate](34-1B-209.1.md) · 268 words
+- [N.J.S.A. 34:1B-209.2. Definitions](34-1B-209.2.md) · 216 words
+- [N.J.S.A. 34:1B-209.3. Developers allowed certain tax credits](34-1B-209.3.md) · 1,145 words
+- [N.J.S.A. 34:1B-209.4. Credit to business for wind energy facility; eligibility](34-1B-209.4.md) · 1,656 words
+- [N.J.S.A. 34:1B-210. Findings, declarations relative to abolishing the New Jersey Commerce Commission](34-1B-210.md) · 334 words
+- [N.J.S.A. 34:1B-211. Definitions relative to C.34:1B-210 et seq](34-1B-211.md) · 88 words
+- [N.J.S.A. 34:1B-212. New Jersey Commerce Commission abolished](34-1B-212.md) · 207 words
+- [N.J.S.A. 34:1B-213. Disposition of Executive Director, employees of New Jersey Commerce Commission](34-1B-213.md) · 225 words
+- [N.J.S.A. 34:1B-214. Regulations continued](34-1B-214.md) · 26 words
+- [N.J.S.A. 34:1B-215. Division of Business Assistance, Marketing, and International Trade established](34-1B-215.md) · 163 words
+- [N.J.S.A. 34:1B-216. Transfer of functions, powers, duties of Executive Director](34-1B-216.md) · 88 words
+- [N.J.S.A. 34:1B-217. Transfer of functions, powers, duties of Office of Marketing and Communications](34-1B-217.md) · 76 words
+- [N.J.S.A. 34:1B-218. Transfer of functions, powers, duties of Office of Business Advocacy](34-1B-218.md) · 74 words
+- [N.J.S.A. 34:1B-219. Transfer of certain functions, powers, duties of New Jersey Commerce Commission](34-1B-219.md) · 186 words
+- [N.J.S.A. 34:1B-220. Transfer of Energy Sales Tax Exemption Program for certain counties](34-1B-220.md) · 108 words
+- [N.J.S.A. 34:1B-221. Transfer of Brownfields Reimbursement Program](34-1B-221.md) · 142 words
+- [N.J.S.A. 34:1B-222. Transfer of Municipal Landfill Closure and Remediation Reimbursement Program](34-1B-222.md) · 145 words
+- [N.J.S.A. 34:1B-223. Transfer of New Jersey Economic Development Site Program](34-1B-223.md) · 101 words
+- [N.J.S.A. 34:1B-224. Transfer of Urban Transit Hub Tax Credit Program](34-1B-224.md) · 101 words
+- [N.J.S.A. 34:1B-225. Transfer of New Jersey Urban Enterprise Zone Authority, Office of Urban Enterprise Zone Authority](34-1B-225.md) · 165 words
+- [N.J.S.A. 34:1B-226. Transfer of Division of International Trade and Protocol](34-1B-226.md) · 180 words
+- [N.J.S.A. 34:1B-227. Transfer of Division of Development for Small Businesses and Women's and Minority Businesses](34-1B-227.md) · 207 words
+- [N.J.S.A. 34:1B-228. Transfer of authority to appoint certain executive directors](34-1B-228.md) · 488 words
+- [N.J.S.A. 34:1B-229. Transfer of tourism-related functions to Department of State](34-1B-229.md) · 171 words
+- [N.J.S.A. 34:1B-232. Export Finance Company Advisory Council abolished](34-1B-232.md) · 103 words
+- [N.J.S.A. 34:1B-233. Transfer of Motion Picture and Television Development Commission](34-1B-233.md) · 143 words
+- [N.J.S.A. 34:1B-234. New Jersey Development Authority for Small Businesses, Minorities and Women's Enterprises abolished](34-1B-234.md) · 122 words
+- [N.J.S.A. 34:1B-236. Authorization, procedure for transfers](34-1B-236.md) · 29 words
+- [N.J.S.A. 34:1B-237. Short title](34-1B-237.md) · 17 words
+- [N.J.S.A. 34:1B-238. Definitions relative to the "InvestNJ Business Grant Program Act."](34-1B-238.md) · 380 words
+- [N.J.S.A. 34:1B-239. Invest in New Jersey Business Grant Program](34-1B-239.md) · 502 words
+- [N.J.S.A. 34:1B-240. Employment grant component for eligible businesses](34-1B-240.md) · 422 words
+- [N.J.S.A. 34:1B-241. Rules, regulations](34-1B-241.md) · 159 words
+- [N.J.S.A. 34:1B-241.1. Definitions relative to small business loan program including certain dairy farms, operations](34-1B-241.1.md) · 353 words
+- [N.J.S.A. 34:1B-241.2. Maintenance, administration of loan program](34-1B-241.2.md) · 788 words
+- [N.J.S.A. 34:1B-241.3. Rules, regulations](34-1B-241.3.md) · 34 words
+- [N.J.S.A. 34:1B-242. Short title](34-1B-242.md) · 22 words
+- [N.J.S.A. 34:1B-243. Definitions relative to the "Grow New Jersey Act."](34-1B-243.md) · 4,764 words
+- [N.J.S.A. 34:1B-244. Grow New Jersey Assistance Program](34-1B-244.md) · 2,160 words
+- [N.J.S.A. 34:1B-245. Incentive agreement required prior to issuance of tax credits](34-1B-245.md) · 340 words
+- [N.J.S.A. 34:1B-246. Total amount of tax credit for eligible business](34-1B-246.md) · 2,998 words
+- [N.J.S.A. 34:1B-247. Limits on combined value of approved credits](34-1B-247.md) · 3,526 words
+- [N.J.S.A. 34:1B-248. Application for tax credit transfer certificate](34-1B-248.md) · 310 words
+- [N.J.S.A. 34:1B-249. Rules, regulations adopted by chief executive officer, authority](34-1B-249.md) · 238 words
+- [N.J.S.A. 34:1B-250. Certain sales, conveyances authorized](34-1B-250.md) · 426 words
+- [N.J.S.A. 34:1B-251. Definitions relative to certain economic development projects](34-1B-251.md) · 947 words
+- [N.J.S.A. 34:1B-252. Definitions relative to certain small business funding](34-1B-252.md) · 205 words
+- [N.J.S.A. 34:1B-253. "Small Business Bonding Readiness Assistance Program," "Small Business Bonding Readiness Assistance Fund."](34-1B-253.md) · 428 words
+- [N.J.S.A. 34:1B-254. Definitions relative to financing of certain businesses](34-1B-254.md) · 110 words
+- [N.J.S.A. 34:1B-255. Certain businesses included](34-1B-255.md) · 70 words
+- [N.J.S.A. 34:1B-256. Findings, declarations relative to tax credits for certain business headquarters](34-1B-256.md) · 307 words
+- [N.J.S.A. 34:1B-257. Definitions relative to tax credits for certain business headquarters](34-1B-257.md) · 1,345 words
+- [N.J.S.A. 34:1B-258. Transformative Headquarters Economic Assistance Program](34-1B-258.md) · 666 words
+- [N.J.S.A. 34:1B-259. Incentive agreement prior to issuance of tax credits](34-1B-259.md) · 577 words
+- [N.J.S.A. 34:1B-260. Total amount of tax credit](34-1B-260.md) · 90 words
+- [N.J.S.A. 34:1B-261. Application for tax credits](34-1B-261.md) · 161 words
+- [N.J.S.A. 34:1B-262. Application of tax credit against tax liability](34-1B-262.md) · 549 words
+- [N.J.S.A. 34:1B-263. Forfeiture, reduction of tax credit](34-1B-263.md) · 342 words
+- [N.J.S.A. 34:1B-264. Rules, regulations](34-1B-264.md) · 174 words
+- [N.J.S.A. 34:1B-265. Employee rights to certain inventions](34-1B-265.md) · 281 words
+- [N.J.S.A. 34:1B-266. Definitions relative to vineyards and wineries](34-1B-266.md) · 264 words
+- [N.J.S.A. 34:1B-267. Maintenance, administration of loan program and application process](34-1B-267.md) · 240 words
+- [N.J.S.A. 34:1B-268. Rules, regulations](34-1B-268.md) · 38 words
+- [N.J.S.A. 34:1B-268.1. Definitions](34-1B-268.1.md) · 260 words
+- [N.J.S.A. 34:1B-268.2. Loan program established; funding workplace accomodations](34-1B-268.2.md) · 607 words
+- [N.J.S.A. 34:1B-268.3. Short title](34-1B-268.3.md) · 17 words
+- [N.J.S.A. 34:1B-268.4. Definitions](34-1B-268.4.md) · 188 words
+- [N.J.S.A. 34:1B-268.5. Social innovation loan pilot program established; effectiveness, scope determined](34-1B-268.5.md) · 950 words
+- [N.J.S.A. 34:1B-268.6. "New Jersey Social Innovation Study Commission" established; duties; membership criteria](34-1B-268.6.md) · 997 words
+- [N.J.S.A. 34:1B-268.7. "Social innovation loan fund" established; funds appropriated](34-1B-268.7.md) · 326 words
+- [N.J.S.A. 34:1B-268.8. Director to manage "social innovation loan fund."](34-1B-268.8.md) · 67 words
+- [N.J.S.A. 34:1B-268.9. Report issued to Governor, Legislature; detailing financing, loan guarantee recipients](34-1B-268.9.md) · 151 words
+- [N.J.S.A. 34:1B-269. Short title](34-1B-269.md) · 22 words
+- [N.J.S.A. 34:1B-270. Short title](34-1B-270.md) · 24 words
+- [N.J.S.A. 34:1B-271. Definitions](34-1B-271.md) · 1,730 words
+- [N.J.S.A. 34:1B-272. Tax credit](34-1B-272.md) · 1,241 words
+- [N.J.S.A. 34:1B-273. Corporation business tax credit transfer certificate program, insurance premiums tax credit transfer certificate program](34-1B-273.md) · 483 words
+- [N.J.S.A. 34:1B-274. Rules, regulations](34-1B-274.md) · 1,088 words
+- [N.J.S.A. 34:1B-275. Rules for recapture of tax credit amount](34-1B-275.md) · 276 words
+- [N.J.S.A. 34:1B-276. Written report](34-1B-276.md) · 173 words
+- [N.J.S.A. 34:1B-277. Short title](34-1B-277.md) · 25 words
+- [N.J.S.A. 34:1B-278. Definitions](34-1B-278.md) · 1,463 words
+- [N.J.S.A. 34:1B-279. Brownfields Redevelopment Incentive Program](34-1B-279.md) · 189 words
+- [N.J.S.A. 34:1B-280. Application for tax credit](34-1B-280.md) · 1,395 words
+- [N.J.S.A. 34:1B-281. Redevelopment agreement](34-1B-281.md) · 1,080 words
+- [N.J.S.A. 34:1B-282. Qualification for tax credit](34-1B-282.md) · 146 words
+- [N.J.S.A. 34:1B-283. Update of status of redevelopment project](34-1B-283.md) · 132 words
+- [N.J.S.A. 34:1B-284. Certification upon completion of redevelopment project](34-1B-284.md) · 658 words
+- [N.J.S.A. 34:1B-285. Application for tax credit transfer certificate](34-1B-285.md) · 446 words
+- [N.J.S.A. 34:1B-286. Report by State colleges, universities](34-1B-286.md) · 200 words
+- [N.J.S.A. 34:1B-287. Regulations](34-1B-287.md) · 460 words
+- [N.J.S.A. 34:1B-288. Short title](34-1B-288.md) · 25 words
+- [N.J.S.A. 34:1B-289. Definitions](34-1B-289.md) · 852 words
+- [N.J.S.A. 34:1B-290. New Jersey Innovation Evergreen Program](34-1B-290.md) · 152 words
+- [N.J.S.A. 34:1B-291. "New Jersey Innovation Evergreen Fund."](34-1B-291.md) · 339 words
+- [N.J.S.A. 34:1B-292. Sale, tax credits](34-1B-292.md) · 336 words
+- [N.J.S.A. 34:1B-293. Contract between purchaser and authority](34-1B-293.md) · 298 words
+- [N.J.S.A. 34:1B-294. Application, credit, State tax liability](34-1B-294.md) · 208 words
+- [N.J.S.A. 34:1B-295. Application, tax credit transfer certificate](34-1B-295.md) · 350 words
+- [N.J.S.A. 34:1B-296. Application process](34-1B-296.md) · 371 words
+- [N.J.S.A. 34:1B-297. Criteria for qualified venture firm](34-1B-297.md) · 388 words
+- [N.J.S.A. 34:1B-298. Allocation of money to venture firms](34-1B-298.md) · 842 words
+- [N.J.S.A. 34:1B-299. Report by venture firm](34-1B-299.md) · 521 words
+- [N.J.S.A. 34:1B-300. New Jersey Innovation Evergreen Advisory Board](34-1B-300.md) · 97 words
+- [N.J.S.A. 34:1B-301. Report on implementation of program](34-1B-301.md) · 209 words
+- [N.J.S.A. 34:1B-302. Regulations](34-1B-302.md) · 194 words
+- [N.J.S.A. 34:1B-303. Short title](34-1B-303.md) · 24 words
+- [N.J.S.A. 34:1B-304. Findings, declarations](34-1B-304.md) · 227 words
+- [N.J.S.A. 34:1B-305. Definitions](34-1B-305.md) · 823 words
+- [N.J.S.A. 34:1B-306. Food Desert Relief Program](34-1B-306.md) · 2,314 words
+- [N.J.S.A. 34:1B-307. Award of credit against tax due](34-1B-307.md) · 761 words
+- [N.J.S.A. 34:1B-308.1. Tax credit transfer certificate, application](34-1B-308.1.md) · 373 words
+- [N.J.S.A. 34:1B-308.2. Tax credit award agreement; taxpayer ability to pledge, assign, transfer, sell right, title, interest](34-1B-308.2.md) · 360 words
+- [N.J.S.A. 34:1B-309. Rules, regulations](34-1B-309.md) · 120 words
+- [N.J.S.A. 34:1B-310. Annual report](34-1B-310.md) · 59 words
+- [N.J.S.A. 34:1B-322. Short title](34-1B-322.md) · 25 words
+- [N.J.S.A. 34:1B-323. Definitions](34-1B-323.md) · 4,117 words
+- [N.J.S.A. 34:1B-324. New Jersey Aspire Program; rules, regulations](34-1B-324.md) · 308 words
+- [N.J.S.A. 34:1B-325. Eligibility, incentive award, redevelopment project](34-1B-325.md) · 1,714 words
+- [N.J.S.A. 34:1B-326. Application, incentive award](34-1B-326.md) · 1,089 words
+- [N.J.S.A. 34:1B-327. Awarding of incentive awards](34-1B-327.md) · 373 words
+- [N.J.S.A. 34:1B-328. Incentive award agreement](34-1B-328.md) · 2,383 words
+- [N.J.S.A. 34:1B-329. Total tax credit](34-1B-329.md) · 344 words
+- [N.J.S.A. 34:1B-330. Report by developer](34-1B-330.md) · 688 words
+- [N.J.S.A. 34:1B-331. Tax credit transfer certificate](34-1B-331.md) · 801 words
+- [N.J.S.A. 34:1B-332. Assignment of rights of incentive award agreement](34-1B-332.md) · 371 words
+- [N.J.S.A. 34:1B-333. "Transformative project."](34-1B-333.md) · 2,308 words
+- [N.J.S.A. 34:1B-334. Report by State college, university](34-1B-334.md) · 271 words
+- [N.J.S.A. 34:1B-335. Regulations](34-1B-335.md) · 244 words
+- [N.J.S.A. 34:1B-335.1. Program applications, "New Jersey Aspire Program Act"](34-1B-335.1.md) · 476 words
+- [N.J.S.A. 34:1B-335.2. Completed program application, pending approval, withdrawal, timeline](34-1B-335.2.md) · 80 words
+- [N.J.S.A. 34:1B-335.3. Approved projects, certain requirements](34-1B-335.3.md) · 359 words
+- [N.J.S.A. 34:1B-335.4. Findings and declarations](34-1B-335.4.md) · 394 words
+- [N.J.S.A. 34:1B-335.5. Definitions](34-1B-335.5.md) · 588 words
+- [N.J.S.A. 34:1B-335.6. Sports and entertainment project requirements](34-1B-335.6.md) · 1,779 words
+- [N.J.S.A. 34:1B-335.7. Tax credits awarded and administered to developers](34-1B-335.7.md) · 207 words
+- [N.J.S.A. 34:1B-336. Short title](34-1B-336.md) · 23 words
+- [N.J.S.A. 34:1B-337. Definitions](34-1B-337.md) · 4,584 words
+- [N.J.S.A. 34:1B-338. Emerge Program](34-1B-338.md) · 134 words
+- [N.J.S.A. 34:1B-339. Application, tax credits](34-1B-339.md) · 1,832 words
+- [N.J.S.A. 34:1B-340. Application for approval of project](34-1B-340.md) · 872 words
+- [N.J.S.A. 34:1B-341. Project agreement](34-1B-341.md) · 1,174 words
+- [N.J.S.A. 34:1B-342. Site plan approval, financing, site control for qualified business facility](34-1B-342.md) · 664 words
+- [N.J.S.A. 34:1B-343. Total amount of tax credit](34-1B-343.md) · 1,956 words
+- [N.J.S.A. 34:1B-344. Forfeit of credit](34-1B-344.md) · 1,530 words
+- [N.J.S.A. 34:1B-345. Annual report](34-1B-345.md) · 1,047 words
+- [N.J.S.A. 34:1B-346. Application for tax credit transfer certificate](34-1B-346.md) · 596 words
+- [N.J.S.A. 34:1B-347. Report by State college, university](34-1B-347.md) · 185 words
+- [N.J.S.A. 34:1B-348. Regulations](34-1B-348.md) · 133 words
+- [N.J.S.A. 34:1B-349. Short title](34-1B-349.md) · 26 words
+- [N.J.S.A. 34:1B-350. Definitions](34-1B-350.md) · 197 words
+- [N.J.S.A. 34:1B-351. Main Street Recovery Finance Program](34-1B-351.md) · 128 words
+- [N.J.S.A. 34:1B-352. Grants to eligible small businesses](34-1B-352.md) · 760 words
+- [N.J.S.A. 34:1B-353. Moneys available to eligible lenders](34-1B-353.md) · 645 words
+- [N.J.S.A. 34:1B-354. Regulations](34-1B-354.md) · 100 words
+- [N.J.S.A. 34:1B-355. Working Group on Entrepreneur Zones](34-1B-355.md) · 202 words
+- [N.J.S.A. 34:1B-362. Combined value, all tax credits](34-1B-362.md) · 3,161 words
+- [N.J.S.A. 34:1B-363. Short title](34-1B-363.md) · 27 words
+- [N.J.S.A. 34:1B-364. Definitions](34-1B-364.md) · 173 words
+- [N.J.S.A. 34:1B-365. Chief Compliance Officer](34-1B-365.md) · 487 words
+- [N.J.S.A. 34:1B-366. Office of the Economic Development Inspector General](34-1B-366.md) · 1,651 words
+- [N.J.S.A. 34:1B-367. Powers of Economic Development Inspector General](34-1B-367.md) · 127 words
+- [N.J.S.A. 34:1B-368. Report by Economic Development Inspector General](34-1B-368.md) · 59 words
+- [N.J.S.A. 34:1B-369. Rules, regulations](34-1B-369.md) · 87 words
+- [N.J.S.A. 34:1B-370. Short title](34-1B-370.md) · 26 words
+- [N.J.S.A. 34:1B-371. Findings, declarations relative to entrepreneurs](34-1B-371.md) · 156 words
+- [N.J.S.A. 34:1B-372. Definitions relative to the New Jersey Innovation Fellows Program](34-1B-372.md) · 249 words
+- [N.J.S.A. 34:1B-373. "New Jersey Innovation Fellows Program."](34-1B-373.md) · 582 words
+- [N.J.S.A. 34:1B-374. Findings, declarations](34-1B-374.md) · 304 words
+- [N.J.S.A. 34:1B-375. Definitions](34-1B-375.md) · 1,898 words
+- [N.J.S.A. 34:1B-376. Report to Governor, Legislature](34-1B-376.md) · 434 words
+- [N.J.S.A. 34:1B-377. Garden State C-PACE program](34-1B-377.md) · 340 words
+- [N.J.S.A. 34:1B-378. Information published on Internet website](34-1B-378.md) · 2,205 words
+- [N.J.S.A. 34:1B-379. Local C-PACE program](34-1B-379.md) · 679 words
+- [N.J.S.A. 34:1B-380. Application to establish local C-PACE program](34-1B-380.md) · 598 words
+- [N.J.S.A. 34:1B-381. Fee charged to county, municipality](34-1B-381.md) · 179 words
+- [N.J.S.A. 34:1B-382. Financing, assessment on property](34-1B-382.md) · 904 words
+- [N.J.S.A. 34:1B-383. Short title](34-1B-383.md) · 20 words
+- [N.J.S.A. 34:1B-384. Findings, declarations](34-1B-384.md) · 221 words
+- [N.J.S.A. 34:1B-385. Definitions](34-1B-385.md) · 1,211 words
+- [N.J.S.A. 34:1B-386. "Cultural Arts Incentives Program" established, New Jersey Economic Development Authority](34-1B-386.md) · 515 words
+- [N.J.S.A. 34:1B-387. Cultural arts institution, tax credit eligibility](34-1B-387.md) · 1,005 words
+- [N.J.S.A. 34:1B-388. Cultural arts institution seeking tax credit, application, New Jersey State Council on the Arts, consultation](34-1B-388.md) · 319 words
+- [N.J.S.A. 34:1B-389. New Jersey Economic Development Authority, awarding tax credits, competitive application process, at least one award round each year](34-1B-389.md) · 649 words
+- [N.J.S.A. 34:1B-390. New Jersey Economic Development Authority, cultural arts institution, tax credit agreement](34-1B-390.md) · 738 words
+- [N.J.S.A. 34:1B-391. Cultural arts institution, approved cultural arts project, tax credit, awarded](34-1B-391.md) · 464 words
+- [N.J.S.A. 34:1B-392. Cultural arts institution, tax credit transfer certificate, selling, assigning](34-1B-392.md) · 520 words
+- [N.J.S.A. 34:1B-393. Rules, regulations](34-1B-393.md) · 268 words
+- [N.J.S.A. 34:1B-394. Short title](34-1B-394.md) · 20 words
+- [N.J.S.A. 34:1B-395. Definitions](34-1B-395.md) · 1,737 words
+- [N.J.S.A. 34:1B-396. "Next New Jersey Program" established](34-1B-396.md) · 138 words
+- [N.J.S.A. 34:1B-397. Tax credit eligibility requirements, artificial intelligence](34-1B-397.md) · 622 words
+- [N.J.S.A. 34:1B-398. Tax credit eligibility, application, artificial intelligence](34-1B-398.md) · 414 words
+- [N.J.S.A. 34:1B-399. Eligible business, tax credits, site plan approval, committed financing, control, facility](34-1B-399.md) · 1,173 words
+- [N.J.S.A. 34:1B-400. Tax credit eligibility, certifications, capital investment, employment requirements](34-1B-400.md) · 1,019 words
+- [N.J.S.A. 34:1B-401. Eligible business, tax credit transfer certificate](34-1B-401.md) · 413 words
+- [N.J.S.A. 34:1B-402. Rules, regulations](34-1B-402.md) · 114 words
+- [N.J.S.A. 34:1B-403. Short title](34-1B-403.md) · 21 words
+- [N.J.S.A. 34:1B-404. Findings, declarations](34-1B-404.md) · 232 words
+- [N.J.S.A. 34:1B-405. Definitions](34-1B-405.md) · 2,131 words
+- [N.J.S.A. 34:1B-406. Next New Jersey Manufacturing Program under the New Jersey Economic Development Authority](34-1B-406.md) · 131 words
+- [N.J.S.A. 34:1B-407. Tax credit eligibility, Next New Jersey Manufacturing Program](34-1B-407.md) · 646 words
+- [N.J.S.A. 34:1B-408. Tax credit application form, requirements, Next New Jersey Manufacturing Program](34-1B-408.md) · 393 words
+- [N.J.S.A. 34:1B-409. Site plan approval, committed financing, site control requirements, Next New Jersey Manufacturing Program](34-1B-409.md) · 1,346 words
+- [N.J.S.A. 34:1B-410. Certifications evidencing capital investment, employment requirements were met, Next New Jersey Manufacturing Program](34-1B-410.md) · 1,346 words
+- [N.J.S.A. 34:1B-411. Tax credit transfer certificate application, substitution, limitations](34-1B-411.md) · 386 words
+- [N.J.S.A. 34:1B-412. Rules, regulations](34-1B-412.md) · 113 words

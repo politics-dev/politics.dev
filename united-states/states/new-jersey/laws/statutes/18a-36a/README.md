@@ -1,0 +1,45 @@
+# N.J.S.A. 18A:36A
+
+New Jersey Statutes, Title 18A. Education, chapter 36A. Code id: `us-nj/statutes`. 41 sections, 9,387 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:36A-1. Short title](18A-36A-1.md) · 18 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-2. Findings, declarations relative to establishment of charter schools](18A-36A-2.md) · 164 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-2.1. Definitions](18A-36A-2.1.md) · 175 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-3. Charter school program established](18A-36A-3.md) · 157 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-3.1. Application, renaissance school projects](18A-36A-3.1.md) · 40 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-3.2. Charter school transparency website maintained by the Department of Education](18A-36A-3.2.md) · 311 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-4. Establishment of charter school](18A-36A-4.md) · 672 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-4.1. Conversion to charter school by certain nonpublic schools](18A-36A-4.1.md) · 431 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-5. Application for charter school](18A-36A-5.md) · 400 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-5.1. Review of charter school application, factors involved](18A-36A-5.1.md) · 112 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-6. Powers of charter school](18A-36A-6.md) · 200 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-6a. Website maintained by charter school](18A-36A-6a.md) · 161 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-6b. Copy of meeting notices, dates, minutes, charter schools](18A-36A-6b.md) · 118 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-6.1. Charter schools with interscholastic athletics to join voluntary associations regulating student activities conduct](18A-36A-6.1.md) · 233 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-7. Student admissions to charter school](18A-36A-7.md) · 184 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-8. Enrollment preference](18A-36A-8.md) · 210 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-8.1. Non-resident student, charter schools, requirements for interscholastic athletics](18A-36A-8.1.md) · 156 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-9. Withdrawal, expulsion from charter school](18A-36A-9.md) · 185 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-9.1. Exit interviews, charter schools](18A-36A-9.1.md) · 69 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-10. Location of charter school](18A-36A-10.md) · 343 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-11. Operation of charter school](18A-36A-11.md) · 209 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-11a. Compliance with ownership disclosure provisions, management organization, charter schools](18A-36A-11a.md) · 42 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-11.1. Requirements for member of board of trustees of a charter school](18A-36A-11.1.md) · 631 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-11.2. Requiring student representative as nonvoting member of charter school board that includes grades nine through 12; procedure; duties](18A-36A-11.2.md) · 179 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-11.3. Experience necessary for charter school trustees](18A-36A-11.3.md) · 49 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-11.4. Residency requirements for charter school trustees](18A-36A-11.4.md) · 175 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-12. Per pupil payments to charter schools](18A-36A-12.md) · 249 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-13. Transportation for students](18A-36A-13.md) · 56 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-14. Authority of board of trustees; employees](18A-36A-14.md) · 682 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-14a. Non-disclosure agreements, charter schools, employees](18A-36A-14a.md) · 248 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-14.1. Charter school budget to be posted on school’s website](18A-36A-14.1.md) · 532 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-14.2. Timeline of submission, compensation study, charter schools](18A-36A-14.2.md) · 106 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-14.3. Public notice of amending, altering contract terms, lead person, business administrator, charter schools](18A-36A-14.3.md) · 88 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-14.4. Public notice of amending, altering contract terms, management organizations, charter schools](18A-36A-14.4.md) · 97 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-15. Complaints to board of trustees](18A-36A-15.md) · 107 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-16. Annual assessment, review of charter schools, independent study, report, recommendations](18A-36A-16.md) · 759 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-16.1. Annual report to include student exit numbers, charter schools](18A-36A-16.1.md) · 119 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-17. Granting, renewal of charter](18A-36A-17.md) · 505 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-17a. Compensation study, charter school, renewal application review](18A-36A-17a.md) · 56 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-17.1. Commissioner's actions relative to possible loss, not granting of charter](18A-36A-17.1.md) · 129 words · featured: Charter School Program Act
+- [N.J.S.A. 18A:36A-18. Rules, regulations](18A-36A-18.md) · 30 words · featured: Charter School Program Act

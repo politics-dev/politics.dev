@@ -1,0 +1,43 @@
+# N.J.S.A. 9:3
+
+New Jersey Statutes, Title 9. Children--Juvenile And Domestic Relations Courts, chapter 3. Code id: `us-nj/statutes`. 39 sections, 11,638 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 9:3-37. Liberal construction; rights of affected persons](9-3-37.md) · 43 words
+- [N.J.S.A. 9:3-38. Definitions](9-3-38.md) · 517 words
+- [N.J.S.A. 9:3-39.1. Offering, assisting in the placement of child for adoption, conditions](9-3-39.1.md) · 808 words
+- [N.J.S.A. 9:3-39.2. Provision of certain information](9-3-39.2.md) · 98 words
+- [N.J.S.A. 9:3-39.3. Request for certain information](9-3-39.3.md) · 147 words
+- [N.J.S.A. 9:3-40. Qualification of agencies for approval](9-3-40.md) · 203 words
+- [N.J.S.A. 9:3-40.1. Denial, suspension, revocation, refusal to renew agency's certificate on character requisites](9-3-40.1.md) · 57 words
+- [N.J.S.A. 9:3-40.2. Definitions relative to adoption agencies](9-3-40.2.md) · 81 words
+- [N.J.S.A. 9:3-40.3. Criminal history record background check for staff members of adoption agency](9-3-40.3.md) · 146 words
+- [N.J.S.A. 9:3-40.4. Request for criminal history record background check by agency](9-3-40.4.md) · 262 words
+- [N.J.S.A. 9:3-40.5. Disqualification of staff member for employment](9-3-40.5.md) · 601 words
+- [N.J.S.A. 9:3-40.6. Convincing evidence of rehabilitation](9-3-40.6.md) · 292 words
+- [N.J.S.A. 9:3-40.7. Immunity from liability relative to disclosure of information by agency](9-3-40.7.md) · 178 words
+- [N.J.S.A. 9:3-40.8. Child abuse record information check by agency](9-3-40.8.md) · 235 words
+- [N.J.S.A. 9:3-40.9. Agency established after effective date, request for child abuse record information check for all staff members](9-3-40.9.md) · 371 words
+- [N.J.S.A. 9:3-40.10. Adoption agencies located out-of-State](9-3-40.10.md) · 126 words
+- [N.J.S.A. 9:3-40.11. Regulations unaffected](9-3-40.11.md) · 79 words
+- [N.J.S.A. 9:3-41. Surrender of child](9-3-41.md) · 550 words
+- [N.J.S.A. 9:3-41.1. Provision of available information on child's development to prospective parent](9-3-41.1.md) · 175 words
+- [N.J.S.A. 9:3-42. Jurisdiction in Chancery, venue](9-3-42.md) · 104 words
+- [N.J.S.A. 9:3-43. Instituting adoption actions; qualifications](9-3-43.md) · 101 words
+- [N.J.S.A. 9:3-43.1. Conditions for recognizing foreign adoptions, certain circumstances](9-3-43.1.md) · 176 words
+- [N.J.S.A. 9:3-43.2. Force of final judgment of adoption in a foreign jurisdiction, certain circumstances](9-3-43.2.md) · 97 words
+- [N.J.S.A. 9:3-44. Filing of complaint](9-3-44.md) · 256 words
+- [N.J.S.A. 9:3-45. Notice of complaint to parents](9-3-45.md) · 951 words
+- [N.J.S.A. 9:3-45.1. Rules, regulations](9-3-45.1.md) · 128 words
+- [N.J.S.A. 9:3-45.2. Resource family relative, parent, notice, right to be heard](9-3-45.2.md) · 89 words
+- [N.J.S.A. 9:3-46. Objection to adoption](9-3-46.md) · 781 words
+- [N.J.S.A. 9:3-47. Action on complaint for adoption of child received from approved agency](9-3-47.md) · 847 words
+- [N.J.S.A. 9:3-48. Action on complaint for adoption of child not received from approved agency](9-3-48.md) · 1,623 words
+- [N.J.S.A. 9:3-49. Age 10 or older, hearing appearance, child's wishes](9-3-49.md) · 70 words
+- [N.J.S.A. 9:3-50. Entry of judgment of adoption, effect; inheritance rights](9-3-50.md) · 208 words
+- [N.J.S.A. 9:3-51. Judgments of adoption; records](9-3-51.md) · 62 words
+- [N.J.S.A. 9:3-52. Court records of proceedings](9-3-52.md) · 180 words
+- [N.J.S.A. 9:3-53. Costs of proceedings](9-3-53.md) · 88 words
+- [N.J.S.A. 9:3-54.1. Rules, regulations](9-3-54.1.md) · 31 words
+- [N.J.S.A. 9:3-54.2. Home study, fingerprint and criminal data](9-3-54.2.md) · 540 words
+- [N.J.S.A. 9:3-55. Report of prospective parents](9-3-55.md) · 286 words
+- [N.J.S.A. 9:3-56. Severability](9-3-56.md) · 51 words

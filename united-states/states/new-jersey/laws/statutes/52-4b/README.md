@@ -1,0 +1,104 @@
+# N.J.S.A. 52:4B
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 4B. Code id: `us-nj/statutes`. 100 sections, 24,674 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:4B-1. Short title](52-4B-1.md) · 17 words
+- [N.J.S.A. 52:4B-2. Definitions](52-4B-2.md) · 438 words
+- [N.J.S.A. 52:4B-3.2. Victims of Crime Compensation Office](52-4B-3.2.md) · 505 words
+- [N.J.S.A. 52:4B-3.3. Violent Crimes Compensation Board abolished](52-4B-3.3.md) · 48 words
+- [N.J.S.A. 52:4B-3.4. Victims of Crime Compensation Review Board, members, terms, no compensation](52-4B-3.4.md) · 115 words
+- [N.J.S.A. 52:4B-5. Duties, compensation, employees](52-4B-5.md) · 104 words
+- [N.J.S.A. 52:4B-5.1. Access to criminal history records](52-4B-5.1.md) · 42 words
+- [N.J.S.A. 52:4B-6. Principal office; place to conduct affairs](52-4B-6.md) · 29 words
+- [N.J.S.A. 52:4B-7. Hearings by review board](52-4B-7.md) · 405 words
+- [N.J.S.A. 52:4B-8. Attorney fees and costs](52-4B-8.md) · 287 words
+- [N.J.S.A. 52:4B-8.1. Development of an informational tracking system](52-4B-8.1.md) · 279 words
+- [N.J.S.A. 52:4B-9. Rules and regulations; determination of compensation](52-4B-9.md) · 242 words
+- [N.J.S.A. 52:4B-10. Persons entitled to compensation; order](52-4B-10.md) · 342 words
+- [N.J.S.A. 52:4B-10.1. Emergency award](52-4B-10.1.md) · 426 words
+- [N.J.S.A. 52:4B-10.2. Additional compensation](52-4B-10.2.md) · 82 words
+- [N.J.S.A. 52:4B-11. Victim compensation](52-4B-11.md) · 310 words
+- [N.J.S.A. 52:4B-12. Losses or expenses reimbursable](52-4B-12.md) · 113 words
+- [N.J.S.A. 52:4B-12.1. Payment for relocation of certain witnesses of crimes](52-4B-12.1.md) · 79 words
+- [N.J.S.A. 52:4B-13. Directory of impartial medical experts](52-4B-13.md) · 33 words
+- [N.J.S.A. 52:4B-18. Compensation for criminal injuries; statute of limitations for claims](52-4B-18.md) · 847 words
+- [N.J.S.A. 52:4B-18.1. Increased compensation; applicability](52-4B-18.1.md) · 34 words
+- [N.J.S.A. 52:4B-18.2. Supplemental awards for rehabilitative assistance to certain crime victims](52-4B-18.2.md) · 400 words
+- [N.J.S.A. 52:4B-19. Determination of amount of compensation](52-4B-19.md) · 114 words
+- [N.J.S.A. 52:4B-19.1. Victims of Crime Compensation Office, annual report to Governor, Legislature](52-4B-19.1.md) · 150 words
+- [N.J.S.A. 52:4B-20. Subrogation of agency to cause of action of victim against person responsible for personal injury or death; liens](52-4B-20.md) · 551 words
+- [N.J.S.A. 52:4B-21. Severability](52-4B-21.md) · 68 words
+- [N.J.S.A. 52:4B-22. Information booklets, pamphlets](52-4B-22.md) · 350 words
+- [N.J.S.A. 52:4B-23. Failure to give notice; immunity from liability; nonalteration of requirements](52-4B-23.md) · 67 words
+- [N.J.S.A. 52:4B-24. Senior citizens' public awareness program](52-4B-24.md) · 24 words
+- [N.J.S.A. 52:4B-25. Victim counseling service](52-4B-25.md) · 167 words
+- [N.J.S.A. 52:4B-25.1. Child and family counseling unit](52-4B-25.1.md) · 144 words
+- [N.J.S.A. 52:4B-25.2. Payment for certain victim counseling services](52-4B-25.2.md) · 401 words
+- [N.J.S.A. 52:4B-25.3. Rules, regulations](52-4B-25.3.md) · 35 words
+- [N.J.S.A. 52:4B-34. Short title](52-4B-34.md) · 16 words
+- [N.J.S.A. 52:4B-35. Findings, declarations](52-4B-35.md) · 95 words
+- [N.J.S.A. 52:4B-36. Findings, declarations relative to rights of crime victims, witnesses](52-4B-36.md) · 540 words
+- [N.J.S.A. 52:4B-36.1. Rights of victim's survivor relative to a homicide prosecution](52-4B-36.1.md) · 214 words
+- [N.J.S.A. 52:4B-36.2. Crime victims not required to pay certain costs](52-4B-36.2.md) · 106 words
+- [N.J.S.A. 52:4B-37. "Victim" defined](52-4B-37.md) · 102 words
+- [N.J.S.A. 52:4B-38. "Tort Claims Act" rights](52-4B-38.md) · 26 words
+- [N.J.S.A. 52:4B-39. Definitions](52-4B-39.md) · 56 words
+- [N.J.S.A. 52:4B-40. Office of Victim-Witness Assistance](52-4B-40.md) · 37 words
+- [N.J.S.A. 52:4B-40.1. Director of the Office of Victim-Witness Assistance](52-4B-40.1.md) · 81 words
+- [N.J.S.A. 52:4B-42. Victim-witness rights information program](52-4B-42.md) · 286 words
+- [N.J.S.A. 52:4B-43. Office of Victim-Witness Advocacy](52-4B-43.md) · 34 words
+- [N.J.S.A. 52:4B-43.1. Continuation of The Victim and Witness Advocacy Fund](52-4B-43.1.md) · 668 words
+- [N.J.S.A. 52:4B-43.2. "Sex Crime Victim Treatment Fund."](52-4B-43.2.md) · 159 words
+- [N.J.S.A. 52:4B-44. Standards, law enforcement agencies, ensure rights of crime victims](52-4B-44.md) · 1,538 words
+- [N.J.S.A. 52:4B-44.1. Establishment of standard protocols for provision of information and services to victims of human trafficking, minors charged with prostitution](52-4B-44.1.md) · 107 words
+- [N.J.S.A. 52:4B-44.1a. Attorney General, community outreach, victims of human trafficking; pilot program, grants](52-4B-44.1a.md) · 254 words
+- [N.J.S.A. 52:4B-44.2. Law enforcement training concerning needs of crime victims](52-4B-44.2.md) · 121 words
+- [N.J.S.A. 52:4B-44.3. Information available to victims of sexual assault](52-4B-44.3.md) · 222 words
+- [N.J.S.A. 52:4B-44.3a. Required timeframe to submit sexual assault forensic evidence kits to appropriate forensic laboratories; retention of certain kits](52-4B-44.3a.md) · 314 words
+- [N.J.S.A. 52:4B-44.4. Reporting of sexual assault, criminal sexual contact cases](52-4B-44.4.md) · 234 words
+- [N.J.S.A. 52:4B-45. County victim-witness coordinators](52-4B-45.md) · 70 words
+- [N.J.S.A. 52:4B-46. Coordination with law enforcement agencies](52-4B-46.md) · 45 words
+- [N.J.S.A. 52:4B-47. Training](52-4B-47.md) · 102 words
+- [N.J.S.A. 52:4B-48. Criminal Justice assistance](52-4B-48.md) · 25 words
+- [N.J.S.A. 52:4B-49. Annual reports](52-4B-49.md) · 89 words
+- [N.J.S.A. 52:4B-50. Findings, declarations relative to Sexual Assault Nurse Examiner program](52-4B-50.md) · 62 words
+- [N.J.S.A. 52:4B-51. Statewide Sexual Assault Nurse Examiner program](52-4B-51.md) · 203 words
+- [N.J.S.A. 52:4B-52. Duties of program coordinator; "rape care advocate" defined](52-4B-52.md) · 504 words
+- [N.J.S.A. 52:4B-53. Certification process for forensic sexual assault nurse examiners; qualifications](52-4B-53.md) · 162 words
+- [N.J.S.A. 52:4B-54. Sexual Assault Response Team in each county](52-4B-54.md) · 192 words
+- [N.J.S.A. 52:4B-54.1. Sexual assault training course for law enforcement officers](52-4B-54.1.md) · 94 words
+- [N.J.S.A. 52:4B-54.2. In-service training course on how to handle, investigate, and respond to reports of sexual assault](52-4B-54.2.md) · 320 words
+- [N.J.S.A. 52:4B-55. Sexual Assault Nurse Examiner Program Coordinating Council](52-4B-55.md) · 193 words
+- [N.J.S.A. 52:4B-56. Sexual assault unit, Department of Law and Public Safety](52-4B-56.md) · 163 words
+- [N.J.S.A. 52:4B-57. Immunity from liability for authorized forensic sexual assault examinations](52-4B-57.md) · 168 words
+- [N.J.S.A. 52:4B-58. Continuation of existing program](52-4B-58.md) · 86 words
+- [N.J.S.A. 52:4B-59. "Statewide Sexual Assault Nurse Examiner Program Fund."](52-4B-59.md) · 103 words
+- [N.J.S.A. 52:4B-60. Rules, regulations, guidelines](52-4B-60.md) · 58 words
+- [N.J.S.A. 52:4B-60.1. Short title](52-4B-60.1.md) · 18 words
+- [N.J.S.A. 52:4B-60.2. Findings, declarations relative to the rights of victims of sexual violence](52-4B-60.2.md) · 650 words
+- [N.J.S.A. 52:4B-60.2a. Sexual assault victim, right to be informed, certain details](52-4B-60.2a.md) · 468 words
+- [N.J.S.A. 52:4B-60.3. Publication of notice of rights on Internet website, posting at certain locations](52-4B-60.3.md) · 168 words
+- [N.J.S.A. 52:4B-60.4. Division of Violence Intervention and Victim Assistance established, Department of Law and Public Safety](52-4B-60.4.md) · 82 words
+- [N.J.S.A. 52:4B-60.5. Division of Violence Intervention and Victim Assistance, work organized, Attorney General](52-4B-60.5.md) · 84 words
+- [N.J.S.A. 52:4B-60.6. Division of Violence Intervention and Victim Assistance, services](52-4B-60.6.md) · 848 words
+- [N.J.S.A. 52:4B-60.7. Victims of Crime Compensation Office, functions, powers, duties transferred employees, certain, unclassified, Civil Service](52-4B-60.7.md) · 108 words
+- [N.J.S.A. 52:4B-60.8. Office of Violence Intervention and Prevention, responsibilities, duties](52-4B-60.8.md) · 520 words
+- [N.J.S.A. 52:4B-60.9. Office of Victim Support and Assistance, responsibilities, duties](52-4B-60.9.md) · 515 words
+- [N.J.S.A. 52:4B-60.10. Office of Trial and Criminal Justice Process, responsibilities, duties](52-4B-60.10.md) · 238 words
+- [N.J.S.A. 52:4B-60.11. Rules, regulations](52-4B-60.11.md) · 40 words
+- [N.J.S.A. 52:4B-61. Findings, declarations relative to profits related to crime](52-4B-61.md) · 104 words
+- [N.J.S.A. 52:4B-62. Definitions relative to profits related to crime](52-4B-62.md) · 690 words
+- [N.J.S.A. 52:4B-63. Requirement for written notice of payment to board](52-4B-63.md) · 398 words
+- [N.J.S.A. 52:4B-64. Crime victim right to bring civil action for damages; statute of limitations](52-4B-64.md) · 246 words
+- [N.J.S.A. 52:4B-65. Notice of filing of action to board](52-4B-65.md) · 79 words
+- [N.J.S.A. 52:4B-66. Actions of board upon receipt of notice from crime victim](52-4B-66.md) · 193 words
+- [N.J.S.A. 52:4B-67. Provisional remedies available to board, plaintiff](52-4B-67.md) · 118 words
+- [N.J.S.A. 52:4B-68. Failure to give notice of payment; notice of hearing, proceedings; findings, penalties](52-4B-68.md) · 1,321 words
+- [N.J.S.A. 52:4B-69. Cause of action by crime victim for enhanced value of memorabilia gained from crime](52-4B-69.md) · 153 words
+- [N.J.S.A. 52:4B-70. Severability](52-4B-70.md) · 53 words
+- [N.J.S.A. 52:4B-71. Automatic notification system relative to offender release, relocation](52-4B-71.md) · 186 words
+- [N.J.S.A. 52:4B-72. Establishment of family justice centers](52-4B-72.md) · 879 words
+- [N.J.S.A. 52:4B-73. Availability of services](52-4B-73.md) · 161 words
+- [N.J.S.A. 52:4B-74. Consultation, development of policies and procedures](52-4B-74.md) · 245 words
+- [N.J.S.A. 52:4B-75. Compliance with privacy laws](52-4B-75.md) · 667 words
+- [N.J.S.A. 52:4B-76. Authorization to share certain information](52-4B-76.md) · 345 words

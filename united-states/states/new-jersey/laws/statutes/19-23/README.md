@@ -1,0 +1,70 @@
+# N.J.S.A. 19:23
+
+New Jersey Statutes, Title 19. Elections, chapter 23. Code id: `us-nj/statutes`. 66 sections, 14,655 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 19:23-1. Notice, State committee to county committee; county committee to municipal clerks](19-23-1.md) · 192 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-5. Party candidates for primary nominated by members of same party by petition](19-23-5.md) · 32 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-6. Address of petitions](19-23-6.md) · 112 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-7. Signers; certificates of candidates](19-23-7.md) · 426 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-7.1. Promulgation, publication, candidate nomination petitions](19-23-7.1.md) · 142 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-8. Numbers of signers to petitions](19-23-8.md) · 606 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-10. Single or several petitions; signing rules and regulations](19-23-10.md) · 168 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-11. Verification of petition](19-23-11.md) · 191 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-12. Committee on vacancies](19-23-12.md) · 529 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-13. Vacancies caused by death or declining the office; new petition; oath of allegiance](19-23-13.md) · 231 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-14. Certification by municipal clerk](19-23-14.md) · 175 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-15. Acceptance, statement by candidates to accompany petitions](19-23-15.md) · 417 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-16. Person nominated by petition; filing of certificate](19-23-16.md) · 370 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-17. Designation on primary ticket of policy or faction](19-23-17.md) · 640 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-18. Grouping of candidates](19-23-18.md) · 349 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-19. Defective petition; notice to candidates](19-23-19.md) · 54 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-20. Amendment of defective petition; time specified](19-23-20.md) · 49 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-20.1. Deadline for objection to nomination petition](19-23-20.1.md) · 97 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-20.2. Duties, responsibilities of officer with whom original petition was filed](19-23-20.2.md) · 93 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-21. Certification by Secretary of State](19-23-21.md) · 129 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-22. Certification by county clerk](19-23-22.md) · 172 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-22.1. Certification by municipal clerks of nominees to county clerks in certain counties](19-23-22.1.md) · 132 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-22.4. Printing ballots in counties](19-23-22.4.md) · 151 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-22.5. Cost of printing ballots in certain counties](19-23-22.5.md) · 113 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-23. Separate ballot for each party](19-23-23.md) · 20 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-23.1. Findings, declarations](19-23-23.1.md) · 749 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-23.2. Design standards, primary election ballots](19-23-23.2.md) · 545 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-23.3. Severability](19-23-23.3.md) · 43 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-24. Primary election ballots; position](19-23-24.md) · 975 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-25. Make up and printing ballot](19-23-25.md) · 989 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-25.1. Designation or slogan on primary ballots](19-23-25.1.md) · 68 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-26.3. Data collection, ballot design changes; report, recommendations to Governor, Legislature](19-23-26.3.md) · 234 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-27. Printing of ballots; number; cost paid by municipalities](19-23-27.md) · 153 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-28. Style of ballot; paper and type](19-23-28.md) · 52 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-29. Error in ballots; correction](19-23-29.md) · 108 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-30. Number of ballots and envelopes; printing; delivery; cost paid by municipalities](19-23-30.md) · 388 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-30.1. Information sent to newly-registered voters for primary election](19-23-30.1.md) · 94 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-31. Sample ballot facsimile of official ballot](19-23-31.md) · 154 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-32. Words on envelopes](19-23-32.md) · 99 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-33. Sample ballots and envelopes furnished to district boards or commissioner of registration](19-23-33.md) · 306 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-34. Mailing sample ballots](19-23-34.md) · 111 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-35. Posting sample ballots](19-23-35.md) · 144 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-36. Return of unused sample ballots and envelopes](19-23-36.md) · 174 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-37. Public display of returned envelopes](19-23-37.md) · 48 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-38. Municipal clerk to members of district boards; receipt](19-23-38.md) · 94 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-39. Members of district boards to board; receipts](19-23-39.md) · 64 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-40. Primary elections, dates, time](19-23-40.md) · 97 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-41. Officers in charge](19-23-41.md) · 23 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-42. Method of conducting primary elections](19-23-42.md) · 118 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-45. Requirements for voting in primary elections; affiliation](19-23-45.md) · 867 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-45.1. Notice of requirements for voting in primary elections, publication](19-23-45.1.md) · 582 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-45.2. Cost of publication; payment by counties](19-23-45.2.md) · 28 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-45.3. Rules and regulations](19-23-45.3.md) · 40 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-46. Determination of right to vote](19-23-46.md) · 114 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-47. Preparation and casting of ballots](19-23-47.md) · 78 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-48. Challenges; procedure](19-23-48.md) · 179 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-49. Counting of votes](19-23-49.md) · 84 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-50. Statements of result; contents](19-23-50.md) · 92 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-51. Form of statement](19-23-51.md) · 133 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-52. Certification of statement](19-23-52.md) · 140 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-53. Statements transmitted to clerks and superintendent of elections; access to office of municipal clerk](19-23-53.md) · 166 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-54. Canvass of votes by municipal clerks; certificates of election to county board](19-23-54.md) · 306 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-55. Canvass of votes by county clerks; statement](19-23-55.md) · 170 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-56. Certificates of election of members of state committee](19-23-56.md) · 131 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-57. Canvass of votes by secretary of state; certificates of election issued](19-23-57.md) · 69 words · featured: Ballots and primary elections
+- [N.J.S.A. 19:23-58. Provisions of title applicable](19-23-58.md) · 56 words · featured: Ballots and primary elections

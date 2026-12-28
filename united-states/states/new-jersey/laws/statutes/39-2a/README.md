@@ -1,0 +1,48 @@
+# N.J.S.A. 39:2A
+
+New Jersey Statutes, Title 39. Motor Vehicles And Traffic Regulation, chapter 2A. Code id: `us-nj/statutes`. 44 sections, 9,851 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 39:2A-1. Short title](39-2A-1.md) · 36 words
+- [N.J.S.A. 39:2A-2. Findings, declarations relative to the New Jersey Motor Vehicle Commission](39-2A-2.md) · 956 words
+- [N.J.S.A. 39:2A-3. Definitions relative to New Jersey Motor Vehicle Commission](39-2A-3.md) · 247 words
+- [N.J.S.A. 39:2A-4. "New Jersey Motor Vehicle Commission" established; division abolished](39-2A-4.md) · 425 words
+- [N.J.S.A. 39:2A-5. Transfer of employees; retirement system, health benefits](39-2A-5.md) · 293 words
+- [N.J.S.A. 39:2A-6. Employee seniority, benefits transferred, continued](39-2A-6.md) · 231 words
+- [N.J.S.A. 39:2A-7. Probationary period for certain employees](39-2A-7.md) · 246 words
+- [N.J.S.A. 39:2A-8. Determination of employee salaries](39-2A-8.md) · 77 words
+- [N.J.S.A. 39:2A-9. Testing of provisional employees](39-2A-9.md) · 122 words
+- [N.J.S.A. 39:2A-10. Powers of deputy chief administrator](39-2A-10.md) · 160 words
+- [N.J.S.A. 39:2A-11. Administrator considered "appointing authority."](39-2A-11.md) · 46 words
+- [N.J.S.A. 39:2A-12. Board; membership; appointment; terms, vacancies](39-2A-12.md) · 600 words
+- [N.J.S.A. 39:2A-13. Powers, duties of board](39-2A-13.md) · 595 words
+- [N.J.S.A. 39:2A-14. Election of vice-chair](39-2A-14.md) · 73 words
+- [N.J.S.A. 39:2A-15. Member compensation](39-2A-15.md) · 30 words
+- [N.J.S.A. 39:2A-16. Meetings of board](39-2A-16.md) · 196 words
+- [N.J.S.A. 39:2A-17. Minutes delivered to Governor, effect of veto](39-2A-17.md) · 113 words
+- [N.J.S.A. 39:2A-18. Members subject to Conflicts of Interest Law](39-2A-18.md) · 24 words
+- [N.J.S.A. 39:2A-19. Removal of member](39-2A-19.md) · 83 words
+- [N.J.S.A. 39:2A-20. Authorization of payment methods including electronic](39-2A-20.md) · 34 words
+- [N.J.S.A. 39:2A-21. Rules, regulations](39-2A-21.md) · 86 words
+- [N.J.S.A. 39:2A-22. Annual report to Governor, Legislature](39-2A-22.md) · 204 words
+- [N.J.S.A. 39:2A-23. Immunity from liability](39-2A-23.md) · 108 words
+- [N.J.S.A. 39:2A-24. Absolute, qualified immunities](39-2A-24.md) · 68 words
+- [N.J.S.A. 39:2A-25. Legal representation](39-2A-25.md) · 29 words
+- [N.J.S.A. 39:2A-26. Advisory council](39-2A-26.md) · 322 words
+- [N.J.S.A. 39:2A-27. Study on location, adequacy of agency facilities](39-2A-27.md) · 83 words
+- [N.J.S.A. 39:2A-28. Powers, duties of chief administrator](39-2A-28.md) · 429 words
+- [N.J.S.A. 39:2A-29. Goals of administrator, deputy administrator](39-2A-29.md) · 249 words
+- [N.J.S.A. 39:2A-31. Exercise of powers by commission for people; tax exemption](39-2A-31.md) · 129 words
+- [N.J.S.A. 39:2A-32. Fingerprinting, criminal history checks of employees; use](39-2A-32.md) · 614 words
+- [N.J.S.A. 39:2A-33. Contracts for ancillary services; use of revenues; rules, regulations](39-2A-33.md) · 312 words
+- [N.J.S.A. 39:2A-34. Reorganization plans superseded](39-2A-34.md) · 52 words
+- [N.J.S.A. 39:2A-35. Transfer of Commercial Bus Unit](39-2A-35.md) · 123 words
+- [N.J.S.A. 39:2A-36. Revenues to be remitted to commission, General Fund](39-2A-36.md) · 721 words
+- [N.J.S.A. 39:2A-36.1. Increase in fees, surcharges](39-2A-36.1.md) · 699 words
+- [N.J.S.A. 39:2A-37. Fees concerning licenses, effective date, revenue of the commission, certain](39-2A-37.md) · 158 words
+- [N.J.S.A. 39:2A-38. Additional fees as security surcharge; commission revenue](39-2A-38.md) · 215 words
+- [N.J.S.A. 39:2A-39. Monies considered revenues of commission](39-2A-39.md) · 43 words
+- [N.J.S.A. 39:2A-40. Prior law superseded](39-2A-40.md) · 24 words
+- [N.J.S.A. 39:2A-41. Severability; liberal construction](39-2A-41.md) · 68 words
+- [N.J.S.A. 39:2A-42. Promotional payment incentives](39-2A-42.md) · 248 words
+- [N.J.S.A. 39:2A-43. "Mainland Memoriam Act."](39-2A-43.md) · 154 words
+- [N.J.S.A. 39:2A-44. Provision of language translation services](39-2A-44.md) · 126 words

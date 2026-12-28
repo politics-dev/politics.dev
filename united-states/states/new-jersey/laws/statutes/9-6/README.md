@@ -1,0 +1,134 @@
+# N.J.S.A. 9:6
+
+New Jersey Statutes, Title 9. Children--Juvenile And Domestic Relations Courts, chapter 6. Code id: `us-nj/statutes`. 130 sections, 23,975 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 9:6-1. Abuse, abandonment, cruelty and neglect of child; what constitutes](9-6-1.md) · 565 words
+- [N.J.S.A. 9:6-1.1. Treatment of ill children according to religious tenets of church](9-6-1.1.md) · 76 words
+- [N.J.S.A. 9:6-2. "Parent" and "custodian" defined](9-6-2.md) · 166 words
+- [N.J.S.A. 9:6-3. Cruelty and neglect of children; crime of fourth degree; remedies](9-6-3.md) · 285 words
+- [N.J.S.A. 9:6-3.1. Suspension; due process rights; remedial plan](9-6-3.1.md) · 561 words
+- [N.J.S.A. 9:6-4. Jurisdiction of complaints](9-6-4.md) · 135 words
+- [N.J.S.A. 9:6-5. Complaints, who may prefer](9-6-5.md) · 83 words
+- [N.J.S.A. 9:6-6. Disposition of fines, penalties and forfeitures](9-6-6.md) · 103 words
+- [N.J.S.A. 9:6-7. Agents of societies commissioned as police officers and constables](9-6-7.md) · 282 words
+- [N.J.S.A. 9:6-8. Warrants to enter place of supposed violation, arrest](9-6-8.md) · 93 words
+- [N.J.S.A. 9:6-8.8. Health, safety, best interest of child paramount concern](9-6-8.8.md) · 282 words
+- [N.J.S.A. 9:6-8.9. "Abused child" defined](9-6-8.9.md) · 423 words
+- [N.J.S.A. 9:6-8.10. Report of abuse](9-6-8.10.md) · 119 words
+- [N.J.S.A. 9:6-8.10a. Records of child abuse reports; confidentiality; disclosure](9-6-8.10a.md) · 1,827 words
+- [N.J.S.A. 9:6-8.10b. Permitting or encouraging release of record or report; penalty](9-6-8.10b.md) · 49 words
+- [N.J.S.A. 9:6-8.10c. Child abuse record information check on designated caretaker](9-6-8.10c.md) · 181 words
+- [N.J.S.A. 9:6-8.10d. Rules, regulations](9-6-8.10d.md) · 36 words
+- [N.J.S.A. 9:6-8.10e. Check of child abuse registry for guardians](9-6-8.10e.md) · 141 words
+- [N.J.S.A. 9:6-8.10f. Check of abuse registry relative to individuals seeking employment](9-6-8.10f.md) · 246 words
+- [N.J.S.A. 9:6-8.11. Actions to ensure safety of child; investigation; report](9-6-8.11.md) · 200 words
+- [N.J.S.A. 9:6-8.12. Emergency telephone services for child abuse and neglect calls](9-6-8.12.md) · 33 words
+- [N.J.S.A. 9:6-8.13. Immunity](9-6-8.13.md) · 191 words
+- [N.J.S.A. 9:6-8.14. Violations, degree of crime](9-6-8.14.md) · 89 words
+- [N.J.S.A. 9:6-8.15. Rules and regulations](9-6-8.15.md) · 32 words
+- [N.J.S.A. 9:6-8.16. Child taken to physician or hospital for treatment of serious physical injury; protective custody](9-6-8.16.md) · 111 words
+- [N.J.S.A. 9:6-8.17. Report of action of taking protective custody of child](9-6-8.17.md) · 50 words
+- [N.J.S.A. 9:6-8.18. Division of Child Protection and Permanency, actions upon receipt of report](9-6-8.18.md) · 92 words
+- [N.J.S.A. 9:6-8.19. Notice to parents or guardian; visitation rights; limitation on period](9-6-8.19.md) · 176 words
+- [N.J.S.A. 9:6-8.19a. Resource family parent, notice, opportunity to be heard](9-6-8.19a.md) · 87 words
+- [N.J.S.A. 9:6-8.20. Physicians or directors of hospitals acting under this law; immunity from liability](9-6-8.20.md) · 56 words
+- [N.J.S.A. 9:6-8.21. Definitions](9-6-8.21.md) · 905 words
+- [N.J.S.A. 9:6-8.22. Jurisdiction of Superior Court, Chancery Division, Family Part](9-6-8.22.md) · 94 words
+- [N.J.S.A. 9:6-8.23. Law guardian; appointment](9-6-8.23.md) · 78 words
+- [N.J.S.A. 9:6-8.24. Jurisdiction](9-6-8.24.md) · 205 words
+- [N.J.S.A. 9:6-8.25. Transfer to and from the Superior Court](9-6-8.25.md) · 238 words
+- [N.J.S.A. 9:6-8.26. Venue](9-6-8.26.md) · 14 words
+- [N.J.S.A. 9:6-8.27. Temporary removal with consent](9-6-8.27.md) · 87 words
+- [N.J.S.A. 9:6-8.28. Preliminary order of court before preliminary hearing held](9-6-8.28.md) · 317 words
+- [N.J.S.A. 9:6-8.29. Removal of child without court order](9-6-8.29.md) · 335 words
+- [N.J.S.A. 9:6-8.30. Action by the division upon emergency removal](9-6-8.30.md) · 488 words
+- [N.J.S.A. 9:6-8.31. Preliminary orders after filing of complaint](9-6-8.31.md) · 533 words
+- [N.J.S.A. 9:6-8.32. Hearing to determine if child to be returned](9-6-8.32.md) · 121 words
+- [N.J.S.A. 9:6-8.33. Originating proceeding to determine abuse or neglect](9-6-8.33.md) · 105 words
+- [N.J.S.A. 9:6-8.34. Persons who may originate proceedings](9-6-8.34.md) · 93 words
+- [N.J.S.A. 9:6-8.35. Preliminary procedure](9-6-8.35.md) · 216 words
+- [N.J.S.A. 9:6-8.36. Admissibility of statements made during a preliminary conference](9-6-8.36.md) · 42 words
+- [N.J.S.A. 9:6-8.36a. Report to prosecutor of all instances of suspected child abuse, neglect](9-6-8.36a.md) · 61 words
+- [N.J.S.A. 9:6-8.37. Issuance of summons](9-6-8.37.md) · 88 words
+- [N.J.S.A. 9:6-8.38. Service of summons](9-6-8.38.md) · 159 words
+- [N.J.S.A. 9:6-8.39. Issuance of warrant and reports](9-6-8.39.md) · 138 words
+- [N.J.S.A. 9:6-8.40. Records involving abuse or neglect](9-6-8.40.md) · 189 words
+- [N.J.S.A. 9:6-8.40a. Expungement of unfounded allegations](9-6-8.40a.md) · 131 words
+- [N.J.S.A. 9:6-8.41. Required findings concerning notice](9-6-8.41.md) · 60 words
+- [N.J.S.A. 9:6-8.42. Effect of absence of parent or guardian](9-6-8.42.md) · 91 words
+- [N.J.S.A. 9:6-8.43. Notice of rights](9-6-8.43.md) · 155 words
+- [N.J.S.A. 9:6-8.44. Definition of "fact-finding hearing"](9-6-8.44.md) · 26 words
+- [N.J.S.A. 9:6-8.45. Definition of "dispositional hearing"](9-6-8.45.md) · 19 words
+- [N.J.S.A. 9:6-8.46. Evidence](9-6-8.46.md) · 439 words
+- [N.J.S.A. 9:6-8.47. Sequence of hearings](9-6-8.47.md) · 108 words
+- [N.J.S.A. 9:6-8.48. Adjournments](9-6-8.48.md) · 131 words
+- [N.J.S.A. 9:6-8.49. Priority to certain proceedings](9-6-8.49.md) · 68 words
+- [N.J.S.A. 9:6-8.50. Sustaining or dismissing complaint](9-6-8.50.md) · 381 words
+- [N.J.S.A. 9:6-8.51. Disposition of adjudication](9-6-8.51.md) · 125 words
+- [N.J.S.A. 9:6-8.52. Suspended judgment](9-6-8.52.md) · 72 words
+- [N.J.S.A. 9:6-8.53. Release to custody of parent or guardian](9-6-8.53.md) · 110 words
+- [N.J.S.A. 9:6-8.54. Placement of child](9-6-8.54.md) · 428 words
+- [N.J.S.A. 9:6-8.55. Order of protection](9-6-8.55.md) · 252 words
+- [N.J.S.A. 9:6-8.56. Probation supervision](9-6-8.56.md) · 63 words
+- [N.J.S.A. 9:6-8.57. Abandoned child](9-6-8.57.md) · 42 words
+- [N.J.S.A. 9:6-8.58. Provision for therapeutic services](9-6-8.58.md) · 227 words
+- [N.J.S.A. 9:6-8.58a. Substance use disorder assessment of parent of placed child](9-6-8.58a.md) · 121 words
+- [N.J.S.A. 9:6-8.58b. Regulations](9-6-8.58b.md) · 28 words
+- [N.J.S.A. 9:6-8.59. Staying, modifying, setting aside or vacating orders](9-6-8.59.md) · 60 words
+- [N.J.S.A. 9:6-8.60. Petition to terminate placement](9-6-8.60.md) · 94 words
+- [N.J.S.A. 9:6-8.61. Service of petition; answer](9-6-8.61.md) · 48 words
+- [N.J.S.A. 9:6-8.62. Examination of petition and answer; hearing](9-6-8.62.md) · 64 words
+- [N.J.S.A. 9:6-8.63. Orders on hearing](9-6-8.63.md) · 106 words
+- [N.J.S.A. 9:6-8.64. Successive petitions](9-6-8.64.md) · 38 words
+- [N.J.S.A. 9:6-8.65. Substitution for original placement](9-6-8.65.md) · 51 words
+- [N.J.S.A. 9:6-8.66. Failure to comply with terms and conditions of suspended judgment](9-6-8.66.md) · 74 words
+- [N.J.S.A. 9:6-8.67. Failure to comply with terms and conditions of probation](9-6-8.67.md) · 95 words
+- [N.J.S.A. 9:6-8.68. Effect of running away from place of placement](9-6-8.68.md) · 70 words
+- [N.J.S.A. 9:6-8.69. Release from responsibility under order of placement](9-6-8.69.md) · 77 words
+- [N.J.S.A. 9:6-8.70. Appealable orders](9-6-8.70.md) · 117 words
+- [N.J.S.A. 9:6-8.71. Appropriations](9-6-8.71.md) · 36 words
+- [N.J.S.A. 9:6-8.72. Rules and regulations](9-6-8.72.md) · 15 words
+- [N.J.S.A. 9:6-8.72a. Rules, regulations](9-6-8.72a.md) · 59 words
+- [N.J.S.A. 9:6-8.73. Severability](9-6-8.73.md) · 40 words
+- [N.J.S.A. 9:6-8.74. Short title](9-6-8.74.md) · 22 words
+- [N.J.S.A. 9:6-8.75. "New Jersey Task Force on Child Abuse and Neglect."](9-6-8.75.md) · 2,007 words
+- [N.J.S.A. 9:6-8.76. Task force membership](9-6-8.76.md) · 376 words
+- [N.J.S.A. 9:6-8.77. Vacancies; compensation](9-6-8.77.md) · 60 words
+- [N.J.S.A. 9:6-8.78. Providing staff](9-6-8.78.md) · 26 words
+- [N.J.S.A. 9:6-8.79. Task force's use of services and consultants](9-6-8.79.md) · 152 words
+- [N.J.S.A. 9:6-8.80. Meetings; hearings](9-6-8.80.md) · 24 words
+- [N.J.S.A. 9:6-8.81. Funds, solicitation, use](9-6-8.81.md) · 38 words
+- [N.J.S.A. 9:6-8.82. Report](9-6-8.82.md) · 31 words
+- [N.J.S.A. 9:6-8.83. Short title](9-6-8.83.md) · 20 words
+- [N.J.S.A. 9:6-8.84. Definitions relative to child abuse, neglect](9-6-8.84.md) · 444 words
+- [N.J.S.A. 9:6-8.85. Procedures for responding to reports of medical neglect](9-6-8.85.md) · 70 words
+- [N.J.S.A. 9:6-8.86. Pursuit of legal remedies for medical care](9-6-8.86.md) · 80 words
+- [N.J.S.A. 9:6-8.87. Exception to requirement to provide reasonable efforts to reunify child with parent](9-6-8.87.md) · 56 words
+- [N.J.S.A. 9:6-8.88. Child Fatality and Near Fatality Review Board](9-6-8.88.md) · 203 words
+- [N.J.S.A. 9:6-8.89. Membership, terms of board members](9-6-8.89.md) · 413 words
+- [N.J.S.A. 9:6-8.90. Duties of board](9-6-8.90.md) · 129 words
+- [N.J.S.A. 9:6-8.91. Determinations of board; composition of team; report](9-6-8.91.md) · 197 words
+- [N.J.S.A. 9:6-8.92. Confidential master file](9-6-8.92.md) · 272 words
+- [N.J.S.A. 9:6-8.93. Subpoena, review of records](9-6-8.93.md) · 185 words
+- [N.J.S.A. 9:6-8.94. Immunity from liability for civil damages](9-6-8.94.md) · 35 words
+- [N.J.S.A. 9:6-8.95. Solicitation of grants, other funds](9-6-8.95.md) · 35 words
+- [N.J.S.A. 9:6-8.96. Regulations by board](9-6-8.96.md) · 46 words
+- [N.J.S.A. 9:6-8.97. Citizen review panels](9-6-8.97.md) · 366 words
+- [N.J.S.A. 9:6-8.98. Rules, regulations by department](9-6-8.98.md) · 30 words
+- [N.J.S.A. 9:6-8.98.1. Study of effects of racial, ethnic disparities on infant mortality](9-6-8.98.1.md) · 361 words
+- [N.J.S.A. 9:6-8.98.2. Regulations](9-6-8.98.2.md) · 25 words
+- [N.J.S.A. 9:6-8.99. Regional diagnostic and treatment centers for child abuse and neglect established](9-6-8.99.md) · 97 words
+- [N.J.S.A. 9:6-8.100. Function of center, staffing](9-6-8.100.md) · 155 words
+- [N.J.S.A. 9:6-8.101. Purpose of center](9-6-8.101.md) · 84 words
+- [N.J.S.A. 9:6-8.102. Services provided by staff of center](9-6-8.102.md) · 166 words
+- [N.J.S.A. 9:6-8.103. Safety of child undergoing treatment assured](9-6-8.103.md) · 51 words
+- [N.J.S.A. 9:6-8.104. Establishment, maintenance of county-based multidisciplinary teams; "child advocacy center" defined](9-6-8.104.md) · 251 words
+- [N.J.S.A. 9:6-8.106. Rules, regulations](9-6-8.106.md) · 31 words
+- [N.J.S.A. 9:6-8.107. Findings, declarations relative to child advocacy centers and multidisciplinary teams](9-6-8.107.md) · 315 words
+- [N.J.S.A. 9:6-8.108. Definitions relative to child advocacy centers and multidisciplinary teams](9-6-8.108.md) · 37 words
+- [N.J.S.A. 9:6-8.109. Child Advocacy Center-Multidisciplinary Team Advisory Board](9-6-8.109.md) · 507 words
+- [N.J.S.A. 9:6-8.110. Duties of board](9-6-8.110.md) · 113 words
+- [N.J.S.A. 9:6-8.111. Certification program; goal](9-6-8.111.md) · 742 words
+- [N.J.S.A. 9:6-8.112. "Child Advocacy Center-Multidisciplinary Team Fund."](9-6-8.112.md) · 53 words
+- [N.J.S.A. 9:6-8.113. Distribution of grants](9-6-8.113.md) · 238 words
+- [N.J.S.A. 9:6-8.114. Rules, regulations](9-6-8.114.md) · 35 words

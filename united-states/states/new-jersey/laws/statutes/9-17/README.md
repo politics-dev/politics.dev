@@ -1,0 +1,41 @@
+# N.J.S.A. 9:17
+
+New Jersey Statutes, Title 9. Children--Juvenile And Domestic Relations Courts, chapter 17. Code id: `us-nj/statutes`. 37 sections, 8,968 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 9:17-4. Warrants directed to whom](9-17-4.md) · 15 words
+- [N.J.S.A. 9:17-5. Reputed father out of county; serving warrant upon](9-17-5.md) · 65 words
+- [N.J.S.A. 9:17-6. Bond to be taken; discharge thereon; proceedings when no bond is taken](9-17-6.md) · 140 words
+- [N.J.S.A. 9:17-38. Short title](9-17-38.md) · 16 words
+- [N.J.S.A. 9:17-39. Parent and child relationship defined](9-17-39.md) · 98 words
+- [N.J.S.A. 9:17-40. Extent of parent and child relationship](9-17-40.md) · 23 words
+- [N.J.S.A. 9:17-41. Parent-child relationship established](9-17-41.md) · 652 words
+- [N.J.S.A. 9:17-42. Closed court; confidentiality of records](9-17-42.md) · 138 words
+- [N.J.S.A. 9:17-43. Presumptions](9-17-43.md) · 733 words
+- [N.J.S.A. 9:17-44. Artificial insemination](9-17-44.md) · 336 words
+- [N.J.S.A. 9:17-45. Action to determine existence of parent-child relationship](9-17-45.md) · 408 words
+- [N.J.S.A. 9:17-46. Jurisdiction](9-17-46.md) · 139 words
+- [N.J.S.A. 9:17-47. Parties; guardian ad litem](9-17-47.md) · 160 words
+- [N.J.S.A. 9:17-48. Consent conference; settlement; contested cases, testing; presumptions](9-17-48.md) · 806 words
+- [N.J.S.A. 9:17-49. Civil action under act; trial by court](9-17-49.md) · 35 words
+- [N.J.S.A. 9:17-50. Witnesses; compelling to testify; immunity; contempt; physician's testimony; admissibility of evidence](9-17-50.md) · 377 words
+- [N.J.S.A. 9:17-52. Evidence relating to paternity](9-17-52.md) · 158 words
+- [N.J.S.A. 9:17-52.1. Default order, effect](9-17-52.1.md) · 97 words
+- [N.J.S.A. 9:17-53. Judgment, order of court, certificate of parentage, amendment of birth record; amount of support](9-17-53.md) · 691 words
+- [N.J.S.A. 9:17-54. Costs and fees](9-17-54.md) · 45 words
+- [N.J.S.A. 9:17-55. Enforcing parties](9-17-55.md) · 161 words
+- [N.J.S.A. 9:17-56. Continuing jurisdiction](9-17-56.md) · 14 words
+- [N.J.S.A. 9:17-57. Parties](9-17-57.md) · 116 words
+- [N.J.S.A. 9:17-58. Support agreement](9-17-58.md) · 98 words
+- [N.J.S.A. 9:17-59. Amended birth record](9-17-59.md) · 131 words
+- [N.J.S.A. 9:17-60. Title](9-17-60.md) · 15 words
+- [N.J.S.A. 9:17-61. Purpose](9-17-61.md) · 122 words
+- [N.J.S.A. 9:17-62. Definitions](9-17-62.md) · 677 words
+- [N.J.S.A. 9:17-63. Rights of parentage](9-17-63.md) · 201 words
+- [N.J.S.A. 9:17-64. Eligibility](9-17-64.md) · 204 words
+- [N.J.S.A. 9:17-65. Requirements for a gestational carrier agreement](9-17-65.md) · 532 words
+- [N.J.S.A. 9:17-66. Duty to support](9-17-66.md) · 143 words
+- [N.J.S.A. 9:17-67. Establishment of parent-child relationship](9-17-67.md) · 441 words
+- [N.J.S.A. 9:17-68. Certain provisions of law not applicable to gestational carrier agreements](9-17-68.md) · 87 words
+- [N.J.S.A. 9:17-69. Findings, declarations relative to establishing legal parentage](9-17-69.md) · 260 words
+- [N.J.S.A. 9:17-70. Definitions relative to establishing legal parentage](9-17-70.md) · 238 words
+- [N.J.S.A. 9:17-71. Eligibility to file for adoption](9-17-71.md) · 396 words

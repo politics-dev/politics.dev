@@ -1,0 +1,213 @@
+# N.J.S.A. 18A:66
+
+New Jersey Statutes, Title 18A. Education, chapter 66. Code id: `us-nj/statutes`. 209 sections, 58,926 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:66-1. Short title](18A-66-1.md) · 13 words
+- [N.J.S.A. 18A:66-2. Definitions](18A-66-2.md) · 4,220 words
+- [N.J.S.A. 18A:66-2.1. Teachers; membership in Teachers' Pension and Annuity Fund](18A-66-2.1.md) · 39 words
+- [N.J.S.A. 18A:66-2.2. Veteran status determined for retirement allowance](18A-66-2.2.md) · 66 words
+- [N.J.S.A. 18A:66-3. Teachers' pension and annuity fund continued](18A-66-3.md) · 166 words
+- [N.J.S.A. 18A:66-4. Membership](18A-66-4.md) · 579 words
+- [N.J.S.A. 18A:66-4.1. Appeal for person denied membership in TPAF](18A-66-4.1.md) · 59 words
+- [N.J.S.A. 18A:66-4.2. Inapplicability of certain statutes relative to certain transferred service credit](18A-66-4.2.md) · 127 words
+- [N.J.S.A. 18A:66-5. Classes of members](18A-66-5.md) · 394 words
+- [N.J.S.A. 18A:66-5.1. Increase in TPAF retirement allowance](18A-66-5.1.md) · 89 words
+- [N.J.S.A. 18A:66-6. New members placed in class B](18A-66-6.md) · 49 words
+- [N.J.S.A. 18A:66-6.1. Membership required as condition of employment; delayed filing; contribution; payment](18A-66-6.1.md) · 427 words
+- [N.J.S.A. 18A:66-7. Cessation of membership](18A-66-7.md) · 119 words
+- [N.J.S.A. 18A:66-8. Continuance of membership](18A-66-8.md) · 525 words
+- [N.J.S.A. 18A:66-8a. Return to service, eligibility, enrollment in the fund](18A-66-8a.md) · 180 words
+- [N.J.S.A. 18A:66-8.1. Discontinuance from teaching service through voluntary service in Peace Corps; continuance of membership; conditions](18A-66-8.1.md) · 145 words
+- [N.J.S.A. 18A:66-9. Resumption of discontinued membership](18A-66-9.md) · 212 words
+- [N.J.S.A. 18A:66-10. Nonmembers may join](18A-66-10.md) · 136 words
+- [N.J.S.A. 18A:66-11. Teachers in military service may enroll](18A-66-11.md) · 98 words
+- [N.J.S.A. 18A:66-13. Prior service credit](18A-66-13.md) · 604 words
+- [N.J.S.A. 18A:66-14. Credit for temporary service](18A-66-14.md) · 68 words
+- [N.J.S.A. 18A:66-14.1. Credit for military service](18A-66-14.1.md) · 197 words
+- [N.J.S.A. 18A:66-14.2. Retirement system credit to member on leave of absence](18A-66-14.2.md) · 320 words
+- [N.J.S.A. 18A:66-15. Service credit for retirement](18A-66-15.md) · 241 words
+- [N.J.S.A. 18A:66-15.1. Transfer or purchase of credit for service in other systems](18A-66-15.1.md) · 444 words
+- [N.J.S.A. 18A:66-16. Creation of funds](18A-66-16.md) · 34 words
+- [N.J.S.A. 18A:66-17. Expenses paid by State, reimbursement](18A-66-17.md) · 221 words
+- [N.J.S.A. 18A:66-18. Contingent reserve fund](18A-66-18.md) · 1,791 words
+- [N.J.S.A. 18A:66-18.1. Payment of pension adjustment benefits](18A-66-18.1.md) · 64 words
+- [N.J.S.A. 18A:66-19. Annuity savings fund](18A-66-19.md) · 71 words
+- [N.J.S.A. 18A:66-19.1. TPAF members, eligibility based on one position](18A-66-19.1.md) · 416 words
+- [N.J.S.A. 18A:66-20. Excess contributions returned](18A-66-20.md) · 174 words
+- [N.J.S.A. 18A:66-21. Retirement reserve fund](18A-66-21.md) · 150 words
+- [N.J.S.A. 18A:66-22. Pension fund](18A-66-22.md) · 195 words
+- [N.J.S.A. 18A:66-24. Interest fund](18A-66-24.md) · 101 words
+- [N.J.S.A. 18A:66-25. Interest allowed on funds](18A-66-25.md) · 90 words
+- [N.J.S.A. 18A:66-26. Death benefit fund](18A-66-26.md) · 58 words
+- [N.J.S.A. 18A:66-27. Special reserve fund](18A-66-27.md) · 112 words
+- [N.J.S.A. 18A:66-29. Members' contribution rate](18A-66-29.md) · 246 words
+- [N.J.S.A. 18A:66-29.1. Shortage in reserves or contributions; non-liability or deduction for retirement allowance](18A-66-29.1.md) · 90 words
+- [N.J.S.A. 18A:66-30. Employee's consent to deductions](18A-66-30.md) · 110 words
+- [N.J.S.A. 18A:66-31. System to certify contributions](18A-66-31.md) · 83 words
+- [N.J.S.A. 18A:66-32. Employer's duties](18A-66-32.md) · 273 words
+- [N.J.S.A. 18A:66-32.1. Periodic benefits payable under Workers' Compensation Law; salary deductions paid by employer; retirement benefits application](18A-66-32.1.md) · 390 words
+- [N.J.S.A. 18A:66-33. State contributions](18A-66-33.md) · 246 words
+- [N.J.S.A. 18A:66-34. Withdrawals](18A-66-34.md) · 226 words
+- [N.J.S.A. 18A:66-35. Loans, interest rates, administrative fees](18A-66-35.md) · 361 words
+- [N.J.S.A. 18A:66-35.1. Repayment of loans after retirement of members of TPAF](18A-66-35.1.md) · 125 words
+- [N.J.S.A. 18A:66-36. Vesting of TPAF members](18A-66-36.md) · 600 words
+- [N.J.S.A. 18A:66-37. Early retirement](18A-66-37.md) · 614 words
+- [N.J.S.A. 18A:66-38. Death benefits; contribution not required when leave is due to illness](18A-66-38.md) · 532 words
+- [N.J.S.A. 18A:66-38.1. Limitation on death benefits](18A-66-38.1.md) · 319 words
+- [N.J.S.A. 18A:66-39. Teachers' disability retirement](18A-66-39.md) · 691 words
+- [N.J.S.A. 18A:66-39.1. Disability insurance for certain TPAF members; "Teachers Group Disability Insurance Premium Fund."](18A-66-39.1.md) · 1,568 words
+- [N.J.S.A. 18A:66-39.2. Inapplicability relative to certain transferred service credit](18A-66-39.2.md) · 136 words
+- [N.J.S.A. 18A:66-40. Medical examination; reemployment; subsequent retirement](18A-66-40.md) · 503 words
+- [N.J.S.A. 18A:66-41. Ordinary disability allowances](18A-66-41.md) · 215 words
+- [N.J.S.A. 18A:66-41.1. Increase in retirement allowance for retiree, beneficiary under N.J.S.18A:66-41 or N.J.S.18A:66-47](18A-66-41.1.md) · 86 words
+- [N.J.S.A. 18A:66-42. Accidental disability allowances](18A-66-42.md) · 211 words
+- [N.J.S.A. 18A:66-42.1. Increase in retirement allowance under N.J.S.18A:66-42 or N.J.S.18A:66-47](18A-66-42.1.md) · 73 words
+- [N.J.S.A. 18A:66-42.2. Payment of normal contribution for increased benefits under N.J.S.18A:66-41 and N.J.S.18A:66-42 for active members](18A-66-42.2.md) · 196 words
+- [N.J.S.A. 18A:66-43. Retirement for service age limits](18A-66-43.md) · 278 words
+- [N.J.S.A. 18A:66-44. Service retirement allowances](18A-66-44.md) · 209 words
+- [N.J.S.A. 18A:66-45. Thirty-five year present-entrant allowances](18A-66-45.md) · 56 words
+- [N.J.S.A. 18A:66-46. Accidental death benefits](18A-66-46.md) · 481 words
+- [N.J.S.A. 18A:66-47. Teachers' retirement allowance options](18A-66-47.md) · 676 words
+- [N.J.S.A. 18A:66-47.1. Spouse's benefit elimination by teacher](18A-66-47.1.md) · 223 words
+- [N.J.S.A. 18A:66-47.2. Election of death benefit or retirement allowance](18A-66-47.2.md) · 83 words
+- [N.J.S.A. 18A:66-47.3. Applicability of N.J.S.18A:66-47](18A-66-47.3.md) · 195 words
+- [N.J.S.A. 18A:66-48. Monthly payments; payment upon death of retirant](18A-66-48.md) · 174 words
+- [N.J.S.A. 18A:66-49. Benefits of TRF retirants](18A-66-49.md) · 104 words
+- [N.J.S.A. 18A:66-51. Allowances exempt from taxes; assignment of group insurance policy rights and benefits](18A-66-51.md) · 215 words
+- [N.J.S.A. 18A:66-52. Veterans not covered under R.S. 43:4-1.3](18A-66-52.md) · 30 words
+- [N.J.S.A. 18A:66-53. Additional death benefit coverage](18A-66-53.md) · 1,355 words
+- [N.J.S.A. 18A:66-53.1. Beneficiary of member or retirant; designation; change; payments; options](18A-66-53.1.md) · 438 words
+- [N.J.S.A. 18A:66-53.2. Reemployment of retireant, reenrollment; subsequent retirement](18A-66-53.2.md) · 681 words
+- [N.J.S.A. 18A:66-53.3. Limitation on additional death benefit coverage](18A-66-53.3.md) · 50 words
+- [N.J.S.A. 18A:66-54. Deductions from retirement allowance for TPAF members](18A-66-54.md) · 125 words
+- [N.J.S.A. 18A:66-55. Powers and privileges of a public corporation](18A-66-55.md) · 63 words
+- [N.J.S.A. 18A:66-56. Board of trustees, committee duties, appointment or election, terms, vacancies, oaths, voting, expenses](18A-66-56.md) · 1,846 words
+- [N.J.S.A. 18A:66-56.1. Board of trustees, terms staggered](18A-66-56.1.md) · 120 words
+- [N.J.S.A. 18A:66-57. Officers, actuary, legal adviser, secretary](18A-66-57.md) · 308 words
+- [N.J.S.A. 18A:66-58. Actuary's report](18A-66-58.md) · 144 words
+- [N.J.S.A. 18A:66-58.1. Annuity values; determination without reference to sex](18A-66-58.1.md) · 53 words
+- [N.J.S.A. 18A:66-59. Annual reports](18A-66-59.md) · 66 words
+- [N.J.S.A. 18A:66-60. No interest in fund by trustees or employees](18A-66-60.md) · 108 words
+- [N.J.S.A. 18A:66-61. Trustees to control funds, investment council member, finance committee](18A-66-61.md) · 254 words
+- [N.J.S.A. 18A:66-62. Treasurer custodian of funds](18A-66-62.md) · 86 words
+- [N.J.S.A. 18A:66-63. Correction of errors by trustees](18A-66-63.md) · 75 words
+- [N.J.S.A. 18A:66-64. False statements to defraud, misdemeanors](18A-66-64.md) · 40 words
+- [N.J.S.A. 18A:66-65. Agreement on social security](18A-66-65.md) · 240 words
+- [N.J.S.A. 18A:66-66. State, employer share of social security obligations](18A-66-66.md) · 74 words
+- [N.J.S.A. 18A:66-68. Effect of abolition of social security offset](18A-66-68.md) · 134 words
+- [N.J.S.A. 18A:66-69. Limitations on death benefits or other benefits](18A-66-69.md) · 163 words
+- [N.J.S.A. 18A:66-70. Veterans' free membership in fund](18A-66-70.md) · 491 words
+- [N.J.S.A. 18A:66-70.1. Permission for member to cancel purchase of credit](18A-66-70.1.md) · 207 words
+- [N.J.S.A. 18A:66-71. Retirement allowance for veterans](18A-66-71.md) · 493 words
+- [N.J.S.A. 18A:66-71.1. Veterans' retirement allowance](18A-66-71.1.md) · 269 words
+- [N.J.S.A. 18A:66-71.2. Increase in retirement allowance under subsection a. of N.J.S.18A:66-71 and N.J.S.18A:66-47](18A-66-71.2.md) · 82 words
+- [N.J.S.A. 18A:66-71.3. Payment of normal contribution for increased benefits under subsection a. of N.J.S.18A:66-71](18A-66-71.3.md) · 194 words
+- [N.J.S.A. 18A:66-73. Adoption of social security act, etc., continued](18A-66-73.md) · 94 words
+- [N.J.S.A. 18A:66-74. Authorization to purchase group life insurance](18A-66-74.md) · 182 words
+- [N.J.S.A. 18A:66-75. Requirements for insurance company to qualify](18A-66-75.md) · 84 words
+- [N.J.S.A. 18A:66-76. Discretion in purchase of coverage](18A-66-76.md) · 98 words
+- [N.J.S.A. 18A:66-77. Premiums paid from special funds](18A-66-77.md) · 240 words
+- [N.J.S.A. 18A:66-78. Additional death benefits; contributions; adjustment](18A-66-78.md) · 129 words
+- [N.J.S.A. 18A:66-79. Policy to include conversion privilege; proof of insurability after conversion](18A-66-79.md) · 300 words
+- [N.J.S.A. 18A:66-80. Payment of benefits](18A-66-80.md) · 82 words
+- [N.J.S.A. 18A:66-81. Arrangements for payment of benefits](18A-66-81.md) · 233 words
+- [N.J.S.A. 18A:66-82. Policyholder credited in form of reduced premiums](18A-66-82.md) · 57 words
+- [N.J.S.A. 18A:66-83. Investment in and acquisition of real property](18A-66-83.md) · 117 words
+- [N.J.S.A. 18A:66-84. Limit on investment](18A-66-84.md) · 40 words
+- [N.J.S.A. 18A:66-85. Carried as an asset of the fund](18A-66-85.md) · 27 words
+- [N.J.S.A. 18A:66-86. Terms of rental or lease; transfer of land to fund](18A-66-86.md) · 264 words
+- [N.J.S.A. 18A:66-87. Purchase provisions during occupancy](18A-66-87.md) · 83 words
+- [N.J.S.A. 18A:66-88. Rental or lease arrangements; trustees to execute and deliver, etc](18A-66-88.md) · 178 words
+- [N.J.S.A. 18A:66-89. Selection of site, and acquisition of land](18A-66-89.md) · 94 words
+- [N.J.S.A. 18A:66-90. Federal funds; state to be reimbursed; ascertainment of amount](18A-66-90.md) · 206 words
+- [N.J.S.A. 18A:66-91. Repealer of sections 24 through 110 of chapter 13 of Title 18 of the Revised Statutes, with amendments and supplements, but continuing the teachers' pension and annuity fund, saved](18A-66-91.md) · 72 words
+- [N.J.S.A. 18A:66-92. Social security offset repealer saved](18A-66-92.md) · 141 words
+- [N.J.S.A. 18A:66-93. Liabilities created by certain statutes, apportionment and payment saved](18A-66-93.md) · 353 words
+- [N.J.S.A. 18A:66-94. Existing pension funds continued](18A-66-94.md) · 30 words
+- [N.J.S.A. 18A:66-95. Employees may organize pension fund](18A-66-95.md) · 35 words
+- [N.J.S.A. 18A:66-96. Forming corporation to provide and obtain fund](18A-66-96.md) · 266 words
+- [N.J.S.A. 18A:66-97. Board of trustees, membership, terms, vacancies](18A-66-97.md) · 1,344 words
+- [N.J.S.A. 18A:66-98. Trustees to elect officers; compensation, reimbursement](18A-66-98.md) · 97 words
+- [N.J.S.A. 18A:66-99. Trustees and officers bonded](18A-66-99.md) · 36 words
+- [N.J.S.A. 18A:66-100. Annual report by trustees to boards of education](18A-66-100.md) · 66 words
+- [N.J.S.A. 18A:66-101. Eligibility as members of fund](18A-66-101.md) · 58 words
+- [N.J.S.A. 18A:66-102. Certain veterans not members of system to become members](18A-66-102.md) · 139 words
+- [N.J.S.A. 18A:66-103. Withdrawal of contributions by veteran members; service credits required; liquidation of certain service credits](18A-66-103.md) · 449 words
+- [N.J.S.A. 18A:66-104. Definition of "veteran"](18A-66-104.md) · 836 words
+- [N.J.S.A. 18A:66-105. Membership in fund on or subsequent to March 25, 1935; conditions](18A-66-105.md) · 260 words
+- [N.J.S.A. 18A:66-106. Credit purchase for employment in other governmental units in this or other states; certain leaves of absence](18A-66-106.md) · 736 words
+- [N.J.S.A. 18A:66-107. Contributions to pension fund](18A-66-107.md) · 307 words
+- [N.J.S.A. 18A:66-108. Salary deductions; death benefits](18A-66-108.md) · 859 words
+- [N.J.S.A. 18A:66-109. Disbursements; deposits and investments](18A-66-109.md) · 292 words
+- [N.J.S.A. 18A:66-109.1. Loans from retirement system](18A-66-109.1.md) · 418 words
+- [N.J.S.A. 18A:66-110. Manner of payment of pensions; options](18A-66-110.md) · 2,019 words
+- [N.J.S.A. 18A:66-110.2. Increase in certain retirement benefits](18A-66-110.2.md) · 245 words
+- [N.J.S.A. 18A:66-111. Option to retire after referendum; amount of pension](18A-66-111.md) · 203 words
+- [N.J.S.A. 18A:66-113. Deferred retirement allowance](18A-66-113.md) · 340 words
+- [N.J.S.A. 18A:66-113.1. Early retirement](18A-66-113.1.md) · 116 words
+- [N.J.S.A. 18A:66-114. Public employee veterans, retirement benefits, certain](18A-66-114.md) · 388 words
+- [N.J.S.A. 18A:66-114.1. Veteran retirees, allowance increased](18A-66-114.1.md) · 130 words
+- [N.J.S.A. 18A:66-115. Payment of pensions in semimonthly installments](18A-66-115.md) · 45 words
+- [N.J.S.A. 18A:66-116. Exemptions](18A-66-116.md) · 200 words
+- [N.J.S.A. 18A:66-117. Contributory death benefits](18A-66-117.md) · 1,242 words
+- [N.J.S.A. 18A:66-118. Purchase of group life insurance policies for death benefits](18A-66-118.md) · 44 words
+- [N.J.S.A. 18A:66-119. Qualifications of life insurance companies to issue group insurance policies](18A-66-119.md) · 89 words
+- [N.J.S.A. 18A:66-120. Payment of premiums for group life insurance](18A-66-120.md) · 245 words
+- [N.J.S.A. 18A:66-121. Provision of conversion privileges in group life insurance policies](18A-66-121.md) · 167 words
+- [N.J.S.A. 18A:66-122. Benefits under group life insurance policies; to whom paid](18A-66-122.md) · 82 words
+- [N.J.S.A. 18A:66-123. Options as to payment of death benefits](18A-66-123.md) · 155 words
+- [N.J.S.A. 18A:66-124. Leave of absence for illness deemed to be service](18A-66-124.md) · 199 words
+- [N.J.S.A. 18A:66-125. Perjury to obtain pension](18A-66-125.md) · 37 words
+- [N.J.S.A. 18A:66-126. Retention of moneys bars member](18A-66-126.md) · 35 words
+- [N.J.S.A. 18A:66-126.1. Definitions](18A-66-126.1.md) · 202 words
+- [N.J.S.A. 18A:66-126.2. Increase in pension](18A-66-126.2.md) · 100 words
+- [N.J.S.A. 18A:66-126.3. Ratio of increase](18A-66-126.3.md) · 121 words
+- [N.J.S.A. 18A:66-126.4. Appropriations to pay increase](18A-66-126.4.md) · 242 words
+- [N.J.S.A. 18A:66-126.5. Waiver; withdrawal](18A-66-126.5.md) · 117 words
+- [N.J.S.A. 18A:66-126.6. Adjustment of retirement allowances](18A-66-126.6.md) · 300 words
+- [N.J.S.A. 18A:66-126.7. Blanket increase in original or minimum pensions; adjustment of payments under this act](18A-66-126.7.md) · 171 words
+- [N.J.S.A. 18A:66-126.8. Director of division of pensions; rules and regulations; reports](18A-66-126.8.md) · 106 words
+- [N.J.S.A. 18A:66-126.9. Definitions](18A-66-126.9.md) · 71 words
+- [N.J.S.A. 18A:66-126.10. Social security; coverage; referendum](18A-66-126.10.md) · 134 words
+- [N.J.S.A. 18A:66-126.11. Application of L.1956, c. 169 upon extension of social security coverage to members of pension fund](18A-66-126.11.md) · 460 words
+- [N.J.S.A. 18A:66-126.12. Effect of termination of pension fund on article](18A-66-126.12.md) · 40 words
+- [N.J.S.A. 18A:66-127. Employees of board of education, agreement to reduce salary for purchase of annuity](18A-66-127.md) · 370 words
+- [N.J.S.A. 18A:66-128. Reduction of salary for obtaining certain benefits](18A-66-128.md) · 94 words
+- [N.J.S.A. 18A:66-129. Agreements validated, confirmed](18A-66-129.md) · 163 words
+- [N.J.S.A. 18A:66-167. Repeals](18A-66-167.md) · 72 words
+- [N.J.S.A. 18A:66-168. Repeal subject to certain provisos](18A-66-168.md) · 249 words
+- [N.J.S.A. 18A:66-168.1. Termination of portion of alternate benefit program](18A-66-168.1.md) · 59 words
+- [N.J.S.A. 18A:66-169. Definitions](18A-66-169.md) · 627 words
+- [N.J.S.A. 18A:66-170. Alternate benefit program](18A-66-170.md) · 559 words
+- [N.J.S.A. 18A:66-170.1. Commissioner of education; enrollment](18A-66-170.1.md) · 37 words
+- [N.J.S.A. 18A:66-170.2. Employee subsequently deemed eligible for enrollment pursuant to L.1984, c. 200 to continue participation from date of original enrollment](18A-66-170.2.md) · 43 words
+- [N.J.S.A. 18A:66-170.3. Continuation in alternate benefit program](18A-66-170.3.md) · 98 words
+- [N.J.S.A. 18A:66-170.4. Former employee of auxiliary organization may participate in alternate benefit program](18A-66-170.4.md) · 94 words
+- [N.J.S.A. 18A:66-171. Ineligibility for participation in alternate benefit program; enrollment in public employees' retirement system](18A-66-171.md) · 85 words
+- [N.J.S.A. 18A:66-172. Allocation of contributions; mobility of pension credit](18A-66-172.md) · 198 words
+- [N.J.S.A. 18A:66-172.1. Pension Provider Selection Board](18A-66-172.1.md) · 604 words
+- [N.J.S.A. 18A:66-173. Transfer to alternate benefit program](18A-66-173.md) · 901 words
+- [N.J.S.A. 18A:66-173.1. Present or former members of police and firemen's retirement system; transfer of contributions](18A-66-173.1.md) · 164 words
+- [N.J.S.A. 18A:66-174. Reduction of payments from compensation of participants; employer contributions](18A-66-174.md) · 602 words
+- [N.J.S.A. 18A:66-175. Termination of membership or participation](18A-66-175.md) · 81 words
+- [N.J.S.A. 18A:66-175.1. Distribution under alternative benefit program](18A-66-175.1.md) · 87 words
+- [N.J.S.A. 18A:66-176. Group life insurance and disability benefits; noncontributory; coverage](18A-66-176.md) · 480 words
+- [N.J.S.A. 18A:66-177. Purchase of group life insurance and disability benefit coverage; alternate benefit group insurance premium fund](18A-66-177.md) · 368 words
+- [N.J.S.A. 18A:66-178. Life insurance companies eligible to sell life and accidental death insurance](18A-66-178.md) · 105 words
+- [N.J.S.A. 18A:66-179. Conversion privilege upon termination of employment or death](18A-66-179.md) · 286 words
+- [N.J.S.A. 18A:66-180. Designation of payee for death benefits](18A-66-180.md) · 84 words
+- [N.J.S.A. 18A:66-181. Payment of death benefits](18A-66-181.md) · 124 words
+- [N.J.S.A. 18A:66-182. Evidence of insurability](18A-66-182.md) · 326 words
+- [N.J.S.A. 18A:66-183. Designation of beneficiary; form; payment](18A-66-183.md) · 448 words
+- [N.J.S.A. 18A:66-184. Disability benefits; payment; total disability; exceptions](18A-66-184.md) · 499 words
+- [N.J.S.A. 18A:66-185. Amount of disability benefits](18A-66-185.md) · 253 words
+- [N.J.S.A. 18A:66-186. Credit by insurer; savings on commissions](18A-66-186.md) · 60 words
+- [N.J.S.A. 18A:66-187. Certain employer obligations prohibited](18A-66-187.md) · 65 words
+- [N.J.S.A. 18A:66-188. Cash surrender option; policy loans; conditions for annuity repurchase; affect on past and future contributions](18A-66-188.md) · 279 words
+- [N.J.S.A. 18A:66-189. Vesting of contributions; qualification under federal tax law](18A-66-189.md) · 271 words
+- [N.J.S.A. 18A:66-190. Authority to enter into agreements for annuity purchases; method of payment; limitations](18A-66-190.md) · 339 words
+- [N.J.S.A. 18A:66-191. Prohibited payments; authorized payments](18A-66-191.md) · 65 words
+- [N.J.S.A. 18A:66-192. Rules and regulations; operation of programs](18A-66-192.md) · 40 words
+- [N.J.S.A. 18A:66-91 (the second section 18A:66-91). 1955, c. 37, s. 3 (C. 18:13-112.5)](18A-66-91-second.md) · 121 words
+- [N.J.S.A. 18A:66-92 (the second section 18A:66-92). 1966, c. 66, s. 11 (C. 18:13-112.70f)](18A-66-92-second.md) · 113 words
+- [N.J.S.A. 18A:66-93 (the second section 18A:66-93). 1966, c. 66, s. 12 (C. 18:13-112.35a)](18A-66-93-second.md) · 295 words

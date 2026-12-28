@@ -1,0 +1,46 @@
+# N.J.S.A. 2A:49A
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 49A. Code id: `us-nj/statutes`. 42 sections, 5,225 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:49A-1. Short title](2A-49A-1.md) · 16 words
+- [N.J.S.A. 2A:49A-2. Definitions](2A-49A-2.md) · 446 words
+- [N.J.S.A. 2A:49A-3. Applicability of act](2A-49A-3.md) · 46 words
+- [N.J.S.A. 2A:49A-4. Agreements by parties to transaction](2A-49A-4.md) · 94 words
+- [N.J.S.A. 2A:49A-5. Proper money](2A-49A-5.md) · 116 words
+- [N.J.S.A. 2A:49A-6. Determination of amount to be paid](2A-49A-6.md) · 191 words
+- [N.J.S.A. 2A:49A-7. Claim assertion; opposition; set-off](2A-49A-7.md) · 93 words
+- [N.J.S.A. 2A:49A-8. Judgment, award on foreign-money claim; payment](2A-49A-8.md) · 445 words
+- [N.J.S.A. 2A:49A-9. Governing rate of exchange](2A-49A-9.md) · 67 words
+- [N.J.S.A. 2A:49A-10. Pre-judgment, pre-award interest payable](2A-49A-10.md) · 140 words
+- [N.J.S.A. 2A:49A-11. Entering, enforcing foreign judgment](2A-49A-11.md) · 149 words
+- [N.J.S.A. 2A:49A-12. Computations of value of assets, amount of foreign money claimed under legal process](2A-49A-12.md) · 280 words
+- [N.J.S.A. 2A:49A-13. Substitution of new foreign money](2A-49A-13.md) · 110 words
+- [N.J.S.A. 2A:49A-14. Principles of law supplement provisions of act](2A-49A-14.md) · 46 words
+- [N.J.S.A. 2A:49A-15. Uniform construction of act](2A-49A-15.md) · 30 words
+- [N.J.S.A. 2A:49A-16.1. Short title](2A-49A-16.1.md) · 19 words
+- [N.J.S.A. 2A:49A-16.2. Definitions relative to foreign country money-judgments](2A-49A-16.2.md) · 85 words
+- [N.J.S.A. 2A:49A-16.3. Applicability](2A-49A-16.3.md) · 134 words
+- [N.J.S.A. 2A:49A-16.4. Recognition by courts; exceptions](2A-49A-16.4.md) · 475 words
+- [N.J.S.A. 2A:49A-16.5. Conditions for non-refusal of recognition](2A-49A-16.5.md) · 288 words
+- [N.J.S.A. 2A:49A-16.6. Recognition as original matter, pending matter](2A-49A-16.6.md) · 146 words
+- [N.J.S.A. 2A:49A-16.7. Entitlement to recognition](2A-49A-16.7.md) · 88 words
+- [N.J.S.A. 2A:49A-16.8. Appeal](2A-49A-16.8.md) · 57 words
+- [N.J.S.A. 2A:49A-16.9. Commencement of action](2A-49A-16.9.md) · 39 words
+- [N.J.S.A. 2A:49A-16.10. Application, construction](2A-49A-16.10.md) · 32 words
+- [N.J.S.A. 2A:49A-16.11. Recognition of judgment outside of scope of act](2A-49A-16.11.md) · 25 words
+- [N.J.S.A. 2A:49A-25. Short title](2A-49A-25.md) · 18 words
+- [N.J.S.A. 2A:49A-26. "Foreign judgment" defined](2A-49A-26.md) · 35 words
+- [N.J.S.A. 2A:49A-27. Filing of copy of foreign judgment](2A-49A-27.md) · 99 words
+- [N.J.S.A. 2A:49A-28. Filing of affidavit; mailing of notice to judgment debtor](2A-49A-28.md) · 261 words
+- [N.J.S.A. 2A:49A-29. Appeal, stay of execution, enforcement](2A-49A-29.md) · 138 words
+- [N.J.S.A. 2A:49A-30. Fees for filing foreign judgment](2A-49A-30.md) · 51 words
+- [N.J.S.A. 2A:49A-31. Right unimpaired](2A-49A-31.md) · 23 words
+- [N.J.S.A. 2A:49A-32. Construction of act relative to consumer loans](2A-49A-32.md) · 48 words
+- [N.J.S.A. 2A:49A-33. Uniformity of interpretation, construction](2A-49A-33.md) · 26 words
+- [N.J.S.A. 2A:49A-34. Findings, declarations relative to Euro as medium of payment](2A-49A-34.md) · 191 words
+- [N.J.S.A. 2A:49A-35. Definitions relative to Euro as medium of payment](2A-49A-35.md) · 66 words
+- [N.J.S.A. 2A:49A-36. Replacement of ECU by Euro in contract, security, or instrument references](2A-49A-36.md) · 91 words
+- [N.J.S.A. 2A:49A-37. Euro considered equivalent substitute for replaced currency](2A-49A-37.md) · 240 words
+- [N.J.S.A. 2A:49A-38. Existing contracts, securities, instruments unaffected by introduction of Euro](2A-49A-38.md) · 136 words
+- [N.J.S.A. 2A:49A-39. Existing specific agreements unaffected by introduction of Euro](2A-49A-39.md) · 33 words
+- [N.J.S.A. 2A:49A-40. Applicability of act](2A-49A-40.md) · 112 words

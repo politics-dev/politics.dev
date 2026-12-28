@@ -1,0 +1,526 @@
+# N.J.S.A. 26:2H
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 2H. Code id: `us-nj/statutes`. 522 sections, 138,567 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:2H-1. Declaration of public policy](26-2H-1.md) · 193 words
+- [N.J.S.A. 26:2H-2. Definitions](26-2H-2.md) · 1,047 words
+- [N.J.S.A. 26:2H-4. Health Care Administration Board; membership; appointment; terms; vacancies; meetings; compensation](26-2H-4.md) · 357 words
+- [N.J.S.A. 26:2H-5. Commissioner's powers](26-2H-5.md) · 445 words
+- [N.J.S.A. 26:2H-5a. Coordination of hospital inspections](26-2H-5a.md) · 52 words
+- [N.J.S.A. 26:2H-5b. Routine monitoring of pain as fifth vital sign required](26-2H-5b.md) · 141 words
+- [N.J.S.A. 26:2H-5c. Rules, regulations](26-2H-5c.md) · 105 words
+- [N.J.S.A. 26:2H-5d. Provision of information by home health agency to patient](26-2H-5d.md) · 305 words
+- [N.J.S.A. 26:2H-5d1. Home health agency to comply with standards for treatment of hemophilia](26-2H-5d1.md) · 117 words
+- [N.J.S.A. 26:2H-5e. Adoption of policies for notifying family members of patient deaths by health care facilities](26-2H-5e.md) · 83 words
+- [N.J.S.A. 26:2H-5f. Findings, declarations relative to staffing in certain health care facilities](26-2H-5f.md) · 73 words
+- [N.J.S.A. 26:2H-5g. Compilation, posting of certain staffing information by health care facilities](26-2H-5g.md) · 453 words
+- [N.J.S.A. 26:2H-5h. Rules, regulations](26-2H-5h.md) · 75 words
+- [N.J.S.A. 26:2H-5i. New Jersey Report Card of Hospital Maternity Care](26-2H-5i.md) · 86 words
+- [N.J.S.A. 26:2H-5j. Information included on report card](26-2H-5j.md) · 88 words
+- [N.J.S.A. 26:2H-5k. Revision, addition of complications](26-2H-5k.md) · 47 words
+- [N.J.S.A. 26:2H-5l. Contract for provision of home health care](26-2H-5l.md) · 129 words
+- [N.J.S.A. 26:2H-5m. Rules, regulations](26-2H-5m.md) · 36 words
+- [N.J.S.A. 26:2H-5n. Hospital to provide medical, billing records; fees; price limits](26-2H-5n.md) · 1,366 words
+- [N.J.S.A. 26:2H-5o. Definitions relative to palliative, hospice care](26-2H-5o.md) · 357 words
+- [N.J.S.A. 26:2H-5p. "Palliative Care and Hospice Care Consumer and Professional Information and Education Program."](26-2H-5p.md) · 136 words
+- [N.J.S.A. 26:2H-5q. Provision of information to certain patients, residents and family members](26-2H-5q.md) · 236 words
+- [N.J.S.A. 26:2H-5r. Palliative Care and Hospice Care Advisory Council](26-2H-5r.md) · 591 words
+- [N.J.S.A. 26:2H-5s. Provision of palliative care services for patients treated in the emergency department](26-2H-5s.md) · 176 words
+- [N.J.S.A. 26:2H-5.1. Collection of information on costs and revenues; report to legislature](26-2H-5.1.md) · 199 words
+- [N.J.S.A. 26:2H-5.1a. Regulations for oversight of hospitals](26-2H-5.1a.md) · 481 words
+- [N.J.S.A. 26:2H-5.1b. Conditions for licensure of general hospital](26-2H-5.1b.md) · 814 words
+- [N.J.S.A. 26:2H-5.1c. Ambulatory care facility to use common billing form](26-2H-5.1c.md) · 58 words
+- [N.J.S.A. 26:2H-5.1d. Identification numbers of physicians publicly available](26-2H-5.1d.md) · 54 words
+- [N.J.S.A. 26:2H-5.1e. Quarterly report from ambulatory care facility; required information](26-2H-5.1e.md) · 325 words
+- [N.J.S.A. 26:2H-5.1f. Rules, regulations](26-2H-5.1f.md) · 28 words
+- [N.J.S.A. 26:2H-5.1g. Regulations](26-2H-5.1g.md) · 489 words
+- [N.J.S.A. 26:2H-5.7. State Health Planning Board established](26-2H-5.7.md) · 424 words
+- [N.J.S.A. 26:2H-5.8. Review of application for certificate of need](26-2H-5.8.md) · 260 words
+- [N.J.S.A. 26:2H-5.10. Findings, declarations relative to use of needles, sharp devices in health care facilities](26-2H-5.10.md) · 95 words
+- [N.J.S.A. 26:2H-5.11. Definitions relative to use of needles, sharp devices in health care facilities](26-2H-5.11.md) · 60 words
+- [N.J.S.A. 26:2H-5.12. Integrated safety features required on needles, etc.; dentists, exempt, certain circumstances](26-2H-5.12.md) · 426 words
+- [N.J.S.A. 26:2H-5.13. Responsibilities of health care facility](26-2H-5.13.md) · 470 words
+- [N.J.S.A. 26:2H-5.14. Review of health care facilities reports, recommendations](26-2H-5.14.md) · 43 words
+- [N.J.S.A. 26:2H-5.15. Annual report to Legislature](26-2H-5.15.md) · 93 words
+- [N.J.S.A. 26:2H-5.16. Rules, regulations](26-2H-5.16.md) · 26 words
+- [N.J.S.A. 26:2H-5.17. Short title](26-2H-5.17.md) · 19 words
+- [N.J.S.A. 26:2H-5.18. Findings, declarations relative to prevention of violence against health care workers](26-2H-5.18.md) · 210 words
+- [N.J.S.A. 26:2H-5.19. Definitions relative to prevention of violence against health care workers](26-2H-5.19.md) · 85 words
+- [N.J.S.A. 26:2H-5.20. Establishment of violence prevention program in covered health care facility](26-2H-5.20.md) · 847 words
+- [N.J.S.A. 26:2H-5.21. Retaliatory action prohibited](26-2H-5.21.md) · 42 words
+- [N.J.S.A. 26:2H-5.22. Violations, penalties](26-2H-5.22.md) · 49 words
+- [N.J.S.A. 26:2H-5.23. Rules, regulations](26-2H-5.23.md) · 32 words
+- [N.J.S.A. 26:2H-5.23a. Health care facility, written notice, display, assault, health care professional, health care facility volunteer, employee](26-2H-5.23a.md) · 193 words
+- [N.J.S.A. 26:2H-5.24. Findings, declarations relative to designated caregivers](26-2H-5.24.md) · 396 words
+- [N.J.S.A. 26:2H-5.25. Definitions relative to designated caregivers](26-2H-5.25.md) · 227 words
+- [N.J.S.A. 26:2H-5.26. Designation of caregiver](26-2H-5.26.md) · 467 words
+- [N.J.S.A. 26:2H-5.27. Notification to designated caregiver of discharge, transfer](26-2H-5.27.md) · 87 words
+- [N.J.S.A. 26:2H-5.28. Hospital to consult with designated caregiver](26-2H-5.28.md) · 416 words
+- [N.J.S.A. 26:2H-5.29. Construction of act relative to advance care directive](26-2H-5.29.md) · 81 words
+- [N.J.S.A. 26:2H-5.30. Construction of act relative to private right of action against hospital](26-2H-5.30.md) · 191 words
+- [N.J.S.A. 26:2H-5.31. Discharge, transfer of patient unaffected](26-2H-5.31.md) · 24 words
+- [N.J.S.A. 26:2H-5.32. Rules, regulations](26-2H-5.32.md) · 47 words
+- [N.J.S.A. 26:2H-5.33. Definitions relative to actions by health care facilities](26-2H-5.33.md) · 293 words
+- [N.J.S.A. 26:2H-5.34. Notation in medical record of increased risk of symptoms caused by a dementia related disorder; definitions](26-2H-5.34.md) · 257 words
+- [N.J.S.A. 26:2H-5.35. Determination by general acute care hospital if patient is homeless or a military veteran](26-2H-5.35.md) · 110 words
+- [N.J.S.A. 26:2H-5.36. Evidence-based cultural competency training program for general acute care hospital staff, direct contact with patients](26-2H-5.36.md) · 286 words
+- [N.J.S.A. 26:2H-5.37. Limit on health care facilities requesting, collecting information from a patient](26-2H-5.37.md) · 676 words
+- [N.J.S.A. 26:2H-6.1. Findings, declarations relative to certificate of need](26-2H-6.1.md) · 569 words
+- [N.J.S.A. 26:2H-7. Certificate of need required for construction, expansion of health care facility](26-2H-7.md) · 837 words
+- [N.J.S.A. 26:2H-7a. Exemptions from certificate of need requirement](26-2H-7a.md) · 312 words
+- [N.J.S.A. 26:2H-7c. Exemptions from certificate of need requirement](26-2H-7c.md) · 317 words
+- [N.J.S.A. 26:2H-7d. Certain health care equipment exempt](26-2H-7d.md) · 266 words
+- [N.J.S.A. 26:2H-7.1. Exemption; land acquired prior to effective date of act](26-2H-7.1.md) · 118 words
+- [N.J.S.A. 26:2H-7.2. Exemption from certificate of need](26-2H-7.2.md) · 167 words
+- [N.J.S.A. 26:2H-7.3. Nursing homes exempt from certificate of need requirement](26-2H-7.3.md) · 128 words
+- [N.J.S.A. 26:2H-7.4. Findings, declarations](26-2H-7.4.md) · 87 words
+- [N.J.S.A. 26:2H-7.5. Definitions regarding subacute care units](26-2H-7.5.md) · 142 words
+- [N.J.S.A. 26:2H-7.6. Requirements for subacute care unit](26-2H-7.6.md) · 340 words
+- [N.J.S.A. 26:2H-7.7. Patient diagnostic categories; inpatient rehabilitation criteria; admission to subacute care, requirements](26-2H-7.7.md) · 783 words
+- [N.J.S.A. 26:2H-7.8. Licensure requirements; quarterly reports](26-2H-7.8.md) · 76 words
+- [N.J.S.A. 26:2H-7.10. Short title](26-2H-7.10.md) · 18 words
+- [N.J.S.A. 26:2H-7.11. Additional requirements for nonprofit hospitals relative to acquisitions; exemptions; procedures](26-2H-7.11.md) · 3,107 words
+- [N.J.S.A. 26:2H-7.12. Exemption](26-2H-7.12.md) · 17 words
+- [N.J.S.A. 26:2H-7.13. Applicability of act](26-2H-7.13.md) · 26 words
+- [N.J.S.A. 26:2H-7.14. Construction of act](26-2H-7.14.md) · 47 words
+- [N.J.S.A. 26:2H-7.15. Definitions relative to assisted living](26-2H-7.15.md) · 172 words
+- [N.J.S.A. 26:2H-7.16. Evaluation of applicant prior to approval of certificate of need](26-2H-7.16.md) · 184 words
+- [N.J.S.A. 26:2H-7.17. Issuance of assisted living administrator certification; criminal history record check](26-2H-7.17.md) · 659 words
+- [N.J.S.A. 26:2H-7.18. Information provided for criminal history record background check; procedure](26-2H-7.18.md) · 1,007 words
+- [N.J.S.A. 26:2H-7.19. Applicant to assume cost of criminal history record background check](26-2H-7.19.md) · 37 words
+- [N.J.S.A. 26:2H-7.20. Fine for false sworn statement](26-2H-7.20.md) · 33 words
+- [N.J.S.A. 26:2H-7.21. Rules, regulations](26-2H-7.21.md) · 28 words
+- [N.J.S.A. 26:2H-7.22. Definitions relative to hospital licensure to perform certain cardiac procedures](26-2H-7.22.md) · 261 words
+- [N.J.S.A. 26:2H-7.23. Application, issuance of license as cardiac surgery center](26-2H-7.23.md) · 988 words
+- [N.J.S.A. 26:2H-7.24. Information furnished to patient by hospital](26-2H-7.24.md) · 166 words
+- [N.J.S.A. 26:2H-7.25. Application prior to transferring ownership of a nursing home](26-2H-7.25.md) · 1,318 words
+- [N.J.S.A. 26:2H-7.26. Requirements of transfer of ownership application](26-2H-7.26.md) · 1,015 words
+- [N.J.S.A. 26:2H-7.27. Notice to departments prior to selling, transferring ownership](26-2H-7.27.md) · 349 words
+- [N.J.S.A. 26:2H-8. Requirements for certificate of need](26-2H-8.md) · 230 words
+- [N.J.S.A. 26:2H-9. Issuance of certificate of need](26-2H-9.md) · 150 words
+- [N.J.S.A. 26:2H-10. Application for certificate of need; fee](26-2H-10.md) · 251 words
+- [N.J.S.A. 26:2H-11.1. Requirements for applicants for certificate of need, initial licensure for certain facilities](26-2H-11.1.md) · 199 words
+- [N.J.S.A. 26:2H-11.2. Certificate of need call, "community perinatal center – intensive"](26-2H-11.2.md) · 75 words
+- [N.J.S.A. 26:2H-11.3. Construction of act](26-2H-11.3.md) · 32 words
+- [N.J.S.A. 26:2H-12. Operation, requirements for certain health care facilities; application for license; fee](26-2H-12.md) · 2,316 words
+- [N.J.S.A. 26:2H-12a. Requirements for licensure of mental health programs](26-2H-12a.md) · 72 words
+- [N.J.S.A. 26:2H-12b. Religious accommodation regarding admission procedures at licensed health care facilities](26-2H-12b.md) · 53 words
+- [N.J.S.A. 26:2H-12.1. Health care facility to provide privileges for podiatrists, psychologists](26-2H-12.1.md) · 138 words
+- [N.J.S.A. 26:2H-12.2. Repealed by L.2005,c.83,s.20, amended by L.2005,c.259,s.34 to change "podiatry" to "podiatric medicine."](26-2H-12.2.md) · 0 words
+- [N.J.S.A. 26:2H-12.2a. Maintenance of records of complaints, disciplinary actions](26-2H-12.2a.md) · 251 words
+- [N.J.S.A. 26:2H-12.2b. Notification relative to certain impairments of health care professionals; definitions](26-2H-12.2b.md) · 1,399 words
+- [N.J.S.A. 26:2H-12.2c. Disclosure of information by health care entity](26-2H-12.2c.md) · 453 words
+- [N.J.S.A. 26:2H-12.2d. Provision of information by health care professional, immunity from civil liability](26-2H-12.2d.md) · 148 words
+- [N.J.S.A. 26:2H-12.3. Hospital respite care program](26-2H-12.3.md) · 160 words
+- [N.J.S.A. 26:2H-12.4. Application procedure for hospital respite care program](26-2H-12.4.md) · 61 words
+- [N.J.S.A. 26:2H-12.5. Rules, regulations](26-2H-12.5.md) · 35 words
+- [N.J.S.A. 26:2H-12.6. Care of newborn children](26-2H-12.6.md) · 92 words
+- [N.J.S.A. 26:2H-12.6a. Preparation, distribution of resource guide providing information on child abuse, neglect](26-2H-12.6a.md) · 305 words
+- [N.J.S.A. 26:2H-12.6b. Definitions relative to emergency contraception for sexual assault victims](26-2H-12.6b.md) · 312 words
+- [N.J.S.A. 26:2H-12.6c. Provision of emergency care to sexual assault victim](26-2H-12.6c.md) · 162 words
+- [N.J.S.A. 26:2H-12.6d. Policies, procedures concerning personnel training](26-2H-12.6d.md) · 61 words
+- [N.J.S.A. 26:2H-12.6e. Written information relative to emergency contraception for sexual assault victims](26-2H-12.6e.md) · 178 words
+- [N.J.S.A. 26:2H-12.6f. Responsibilities of commissioner concerning compliance](26-2H-12.6f.md) · 282 words
+- [N.J.S.A. 26:2H-12.6g. Rules, regulations](26-2H-12.6g.md) · 115 words
+- [N.J.S.A. 26:2H-12.6h. Pregnant woman permitted to be accompanied in hospital room during period of labor and delivery](26-2H-12.6h.md) · 50 words
+- [N.J.S.A. 26:2H-12.6i. Hospital, birthing center, policies, procedures, patient choice, doula; definitions](26-2H-12.6i.md) · 268 words
+- [N.J.S.A. 26:2H-12.7. Legislative findings and declarations](26-2H-12.7.md) · 62 words
+- [N.J.S.A. 26:2H-12.8. Rights of persons admitted to a general hospital](26-2H-12.8.md) · 784 words
+- [N.J.S.A. 26:2H-12.8a. Identification of staff member to patient](26-2H-12.8a.md) · 67 words
+- [N.J.S.A. 26:2H-12.9. Summary of rights given to all patients, posted in general hospital rooms](26-2H-12.9.md) · 73 words
+- [N.J.S.A. 26:2H-12.9a. Revision of written summary, notice](26-2H-12.9a.md) · 47 words
+- [N.J.S.A. 26:2H-12.9b. Short title](26-2H-12.9b.md) · 14 words
+- [N.J.S.A. 26:2H-12.9c. Discharge summary required for transfer of patients](26-2H-12.9c.md) · 42 words
+- [N.J.S.A. 26:2H-12.9d. Noncompliance, penalties](26-2H-12.9d.md) · 44 words
+- [N.J.S.A. 26:2H-12.10. Filing of complaint](26-2H-12.10.md) · 80 words
+- [N.J.S.A. 26:2H-12.11. Rules, regulations](26-2H-12.11.md) · 33 words
+- [N.J.S.A. 26:2H-12.12. Responsibility of health care facilities for filing claims](26-2H-12.12.md) · 579 words
+- [N.J.S.A. 26:2H-12.13. Posting of drinking water test reports by general hospitals](26-2H-12.13.md) · 294 words
+- [N.J.S.A. 26:2H-12.14. Posting of drinking water test reports by rehabilitation centers, extended care facilities, nursing homes](26-2H-12.14.md) · 346 words
+- [N.J.S.A. 26:2H-12.15. Regulations on use of unlicensed assistive personnel](26-2H-12.15.md) · 384 words
+- [N.J.S.A. 26:2H-12.16. Definitions relative to residential facilities for Medicaid recipients; 10 percent utilization requirement](26-2H-12.16.md) · 269 words
+- [N.J.S.A. 26:2H-12.17. Waiver of utilization requirement](26-2H-12.17.md) · 65 words
+- [N.J.S.A. 26:2H-12.18. Reserve requirement as fulfillment of utilization requirements](26-2H-12.18.md) · 69 words
+- [N.J.S.A. 26:2H-12.19. Construction of act](26-2H-12.19.md) · 58 words
+- [N.J.S.A. 26:2H-12.20. Applicability of act](26-2H-12.20.md) · 43 words
+- [N.J.S.A. 26:2H-12.21. Rules, regulations](26-2H-12.21.md) · 28 words
+- [N.J.S.A. 26:2H-12.22. Domestic partner permitted visitation in health care facility](26-2H-12.22.md) · 165 words
+- [N.J.S.A. 26:2H-12.23. Short title](26-2H-12.23.md) · 15 words
+- [N.J.S.A. 26:2H-12.24. Findings, declarations relative to patient safety](26-2H-12.24.md) · 317 words
+- [N.J.S.A. 26:2H-12.25. Definitions relative to patient safety; plans; reports; documentation, notification of adverse effects, etc](26-2H-12.25.md) · 1,991 words
+- [N.J.S.A. 26:2H-12.25a. Compilation of findings on patient safety; annual reports](26-2H-12.25a.md) · 88 words
+- [N.J.S.A. 26:2H-12.25b. Certain data included in New Jersey Hospital Performance Report; rules, regulations](26-2H-12.25b.md) · 318 words
+- [N.J.S.A. 26:2H-12.25c. General hospital prohibited from seeking payment for certain conditions; notification to patients](26-2H-12.25c.md) · 254 words
+- [N.J.S.A. 26:2H-12.26. Nursing homes, assisted living facilities, defibrillator, trained personnel; required](26-2H-12.26.md) · 242 words
+- [N.J.S.A. 26:2H-12.27. Findings, declarations relative to designation of stroke centers](26-2H-12.27.md) · 360 words
+- [N.J.S.A. 26:2H-12.28. Designation of hospitals as stroke centers](26-2H-12.28.md) · 950 words
+- [N.J.S.A. 26:2H-12.28a. Stroke Care Advisory Panel](26-2H-12.28a.md) · 956 words
+- [N.J.S.A. 26:2H-12.31. Awarding of matching grants to designated stroke centers](26-2H-12.31.md) · 274 words
+- [N.J.S.A. 26:2H-12.32. Report to Governor, Legislature](26-2H-12.32.md) · 108 words
+- [N.J.S.A. 26:2H-12.33. Availability of certain information on departmental website](26-2H-12.33.md) · 344 words
+- [N.J.S.A. 26:2H-12.34. Training required for service as trustee of general hospital, conditions](26-2H-12.34.md) · 329 words
+- [N.J.S.A. 26:2H-12.35. Findings, declarations relative to prevention of health care facility-acquired infections](26-2H-12.35.md) · 395 words
+- [N.J.S.A. 26:2H-12.36. Hospitals required to implement an infection program, reporting of cases of MRSA](26-2H-12.36.md) · 299 words
+- [N.J.S.A. 26:2H-12.37. Violations, penalties](26-2H-12.37.md) · 39 words
+- [N.J.S.A. 26:2H-12.38. Report to the Governor, Legislature](26-2H-12.38.md) · 58 words
+- [N.J.S.A. 26:2H-12.39. Short title](26-2H-12.39.md) · 25 words
+- [N.J.S.A. 26:2H-12.40. Findings, declarations relative to reporting of infection rates by hospitals](26-2H-12.40.md) · 354 words
+- [N.J.S.A. 26:2H-12.41. Quarterly reports by general hospital to Department of Health](26-2H-12.41.md) · 135 words
+- [N.J.S.A. 26:2H-12.42. Prompt advice to hospital from commissioner to improve performance](26-2H-12.42.md) · 50 words
+- [N.J.S.A. 26:2H-12.43. Information available to public on Internet website](26-2H-12.43.md) · 86 words
+- [N.J.S.A. 26:2H-12.44. Expansion of reporting requirements](26-2H-12.44.md) · 29 words
+- [N.J.S.A. 26:2H-12.45. Rules, regulations](26-2H-12.45.md) · 112 words
+- [N.J.S.A. 26:2H-12.46. Hospital to inform pregnant patients of option to donate umbilical cord blood, placental tissue](26-2H-12.46.md) · 396 words
+- [N.J.S.A. 26:2H-12.47. Information provided to patients](26-2H-12.47.md) · 183 words
+- [N.J.S.A. 26:2H-12.48. Provision of copy of brochure to pregnant patients](26-2H-12.48.md) · 122 words
+- [N.J.S.A. 26:2H-12.49. Construction of act](26-2H-12.49.md) · 41 words
+- [N.J.S.A. 26:2H-12.50. General hospital to conduct public meetings](26-2H-12.50.md) · 254 words
+- [N.J.S.A. 26:2H-12.51. Notice of meeting on department's website](26-2H-12.51.md) · 19 words
+- [N.J.S.A. 26:2H-12.52. Limitation on charges for certain uninsured patients](26-2H-12.52.md) · 96 words
+- [N.J.S.A. 26:2H-12.53. Sliding scale for certain hospital charges](26-2H-12.53.md) · 53 words
+- [N.J.S.A. 26:2H-12.54. Findings, declarations relative to pressure ulcers in nursing home residents](26-2H-12.54.md) · 184 words
+- [N.J.S.A. 26:2H-12.55. Replacement of mattresses with pressure redistribution mattresses](26-2H-12.55.md) · 92 words
+- [N.J.S.A. 26:2H-12.56. Definitions relative to certain health care facilities](26-2H-12.56.md) · 410 words
+- [N.J.S.A. 26:2H-12.57. Written informational sheet for assisted living facilities](26-2H-12.57.md) · 84 words
+- [N.J.S.A. 26:2H-12.58. Distribution of informational sheets](26-2H-12.58.md) · 30 words
+- [N.J.S.A. 26:2H-12.59. Online brochure relative to bone marrow donation](26-2H-12.59.md) · 298 words
+- [N.J.S.A. 26:2H-12.60. Submission of bill to Medicare beneficiary by health care facility; reporting of nonpayment](26-2H-12.60.md) · 234 words
+- [N.J.S.A. 26:2H-12.61. Discharge of patients from certain residences; provision for care in alternate facility](26-2H-12.61.md) · 221 words
+- [N.J.S.A. 26:2H-12.62. Definitions relative to qualifications for employment as surgical technologist](26-2H-12.62.md) · 222 words
+- [N.J.S.A. 26:2H-12.63. Requirements for practicing surgical technology](26-2H-12.63.md) · 183 words
+- [N.J.S.A. 26:2H-12.64. Requirements for employment](26-2H-12.64.md) · 33 words
+- [N.J.S.A. 26:2H-12.65. Continuing education requirement](26-2H-12.65.md) · 40 words
+- [N.J.S.A. 26:2H-12.66. Verification of eligibility to practice](26-2H-12.66.md) · 43 words
+- [N.J.S.A. 26:2H-12.67. Person permitted to act within scope of practice of license](26-2H-12.67.md) · 31 words
+- [N.J.S.A. 26:2H-12.68. Definitions relative to disposal of prescription medications by health care facilities](26-2H-12.68.md) · 118 words
+- [N.J.S.A. 26:2H-12.69. Health care facilities prohibited from discharging prescription medication into public wastewater collection or septic system; exceptions](26-2H-12.69.md) · 278 words
+- [N.J.S.A. 26:2H-12.70. Department to ensure compliance](26-2H-12.70.md) · 53 words
+- [N.J.S.A. 26:2H-12.71. Violations, penalties](26-2H-12.71.md) · 166 words
+- [N.J.S.A. 26:2H-12.72. Rules, regulations](26-2H-12.72.md) · 42 words
+- [N.J.S.A. 26:2H-12.73. Protocols established by general hospitals relative to SCTUs](26-2H-12.73.md) · 148 words
+- [N.J.S.A. 26:2H-12.74. Rules, regulations](26-2H-12.74.md) · 32 words
+- [N.J.S.A. 26:2H-12.75. Findings, declarations relative to pediatric respite care facilities](26-2H-12.75.md) · 185 words
+- [N.J.S.A. 26:2H-12.76. "Pediatric respite care facility" defined](26-2H-12.76.md) · 130 words
+- [N.J.S.A. 26:2H-12.77. Application for licensure](26-2H-12.77.md) · 132 words
+- [N.J.S.A. 26:2H-12.78. Rules, regulations](26-2H-12.78.md) · 47 words
+- [N.J.S.A. 26:2H-12.79. Definitions relative to certain health care facilities required to be equipped with generators](26-2H-12.79.md) · 995 words
+- [N.J.S.A. 26:2H-12.80. Hospital and physician incentive plan](26-2H-12.80.md) · 205 words
+- [N.J.S.A. 26:2H-12.81. Applicability of plan](26-2H-12.81.md) · 369 words
+- [N.J.S.A. 26:2H-12.82. Institutional and specialty specific goals](26-2H-12.82.md) · 390 words
+- [N.J.S.A. 26:2H-12.83. Review of plans, authority of department](26-2H-12.83.md) · 154 words
+- [N.J.S.A. 26:2H-12.84. Shared clinical space for primary health care and behavioral health care services](26-2H-12.84.md) · 847 words
+- [N.J.S.A. 26:2H-12.85. Rules, regulations](26-2H-12.85.md) · 50 words
+- [N.J.S.A. 26:2H-12.86. Facility offering behavioral health care services, policy for use of medical cannabis by qualifying patient](26-2H-12.86.md) · 357 words
+- [N.J.S.A. 26:2H-12.87. Definitions, requirements for certain facilities relative to outbreak response plans](26-2H-12.87.md) · 1,383 words
+- [N.J.S.A. 26:2H-12.87a. Statewide nursing home infection control, prevention infrastructure assessment](26-2H-12.87a.md) · 495 words
+- [N.J.S.A. 26:2H-12.87b. Definitions; conditions for licensure](26-2H-12.87b.md) · 1,354 words
+- [N.J.S.A. 26:2H-12.88. Hospital emergency department to inquire about pregnancy history of certain patients](26-2H-12.88.md) · 152 words
+- [N.J.S.A. 26:2H-12.89. Rules, regulations](26-2H-12.89.md) · 32 words
+- [N.J.S.A. 26:2H-12.90. Long-Term Care Emergency Operations Center (LTCEOC)](26-2H-12.90.md) · 725 words
+- [N.J.S.A. 26:2H-12.91. Regional medical coordination center model for disaster response](26-2H-12.91.md) · 238 words
+- [N.J.S.A. 26:2H-12.92. Duties of long-term care facility during infectious disease outbreak](26-2H-12.92.md) · 180 words
+- [N.J.S.A. 26:2H-12.93. Available, appropriate sources of federal funding](26-2H-12.93.md) · 150 words
+- [N.J.S.A. 26:2H-12.94. Report to National Healthcare Safety Network database](26-2H-12.94.md) · 400 words
+- [N.J.S.A. 26:2H-12.95. Electronic health record system](26-2H-12.95.md) · 175 words
+- [N.J.S.A. 26:2H-12.96. Employment of certain homemaker-home health aides](26-2H-12.96.md) · 50 words
+- [N.J.S.A. 26:2H-12.97. Definitions relative to the prevention of social isolation in certain facilities](26-2H-12.97.md) · 161 words
+- [N.J.S.A. 26:2H-12.98. Social isolation prevention policies required](26-2H-12.98.md) · 853 words
+- [N.J.S.A. 26:2H-12.99. Inspections; violations, penalties](26-2H-12.99.md) · 235 words
+- [N.J.S.A. 26:2H-12.100. Stockpiling of personal protective equipment in long-term care facilities, hospitals](26-2H-12.100.md) · 787 words
+- [N.J.S.A. 26:2H-12.101. Definitions concerning resident rights in long-term care facilities](26-2H-12.101.md) · 320 words
+- [N.J.S.A. 26:2H-12.102. Prohibited actions by staff](26-2H-12.102.md) · 533 words
+- [N.J.S.A. 26:2H-12.103. Information included in resident records](26-2H-12.103.md) · 35 words
+- [N.J.S.A. 26:2H-12.104. Confidentiality of certain resident information](26-2H-12.104.md) · 251 words
+- [N.J.S.A. 26:2H-12.105. Violations, civil penalties, administrative action](26-2H-12.105.md) · 74 words
+- [N.J.S.A. 26:2H-12.106. Training for administrators, staff](26-2H-12.106.md) · 567 words
+- [N.J.S.A. 26:2H-12.107. Rules, regulations](26-2H-12.107.md) · 38 words
+- [N.J.S.A. 26:2H-12.107a. Definitions; long-term care facility pharmacists, pharmaceutical services](26-2H-12.107a.md) · 301 words
+- [N.J.S.A. 26:2H-12.108. Hospital, birthing center to provide bias training](26-2H-12.108.md) · 800 words
+- [N.J.S.A. 26:2H-12.109. Licensed general acute care hospital addressing homelessness, housing insecurity](26-2H-12.109.md) · 775 words
+- [N.J.S.A. 26:2H-12.109a. Behavioral health care provider, services, emergency homeless shelters, authorized; definitions](26-2H-12.109a.md) · 452 words
+- [N.J.S.A. 26:2H-12.110. Definitions](26-2H-12.110.md) · 255 words
+- [N.J.S.A. 26:2H-12.111. Definitions](26-2H-12.111.md) · 229 words
+- [N.J.S.A. 26:2H-12.112. “Continued Access in Underserved Communities Pilot Program” established](26-2H-12.112.md) · 244 words
+- [N.J.S.A. 26:2H-12.113. Requirements to receive financial assistance from the Department of Health](26-2H-12.113.md) · 199 words
+- [N.J.S.A. 26:2H-12.114. Pilot program to expire; maintaining inpatient and outpatient psychiatric services](26-2H-12.114.md) · 141 words
+- [N.J.S.A. 26:2H-13. Violations; penalties; notice; hearing](26-2H-13.md) · 399 words
+- [N.J.S.A. 26:2H-13.1. Revocation](26-2H-13.1.md) · 101 words
+- [N.J.S.A. 26:2H-14. Unlicensed health care facility; rules; violations; penalties](26-2H-14.md) · 499 words
+- [N.J.S.A. 26:2H-14.1. Definitions](26-2H-14.1.md) · 36 words
+- [N.J.S.A. 26:2H-14.2. Heat emergency action plan](26-2H-14.2.md) · 151 words
+- [N.J.S.A. 26:2H-14.3. Rules, regulations relative to air conditioning, adequate ventilation](26-2H-14.3.md) · 719 words
+- [N.J.S.A. 26:2H-14.4. Air conditioning, heating required in certain facilities](26-2H-14.4.md) · 236 words
+- [N.J.S.A. 26:2H-14.4a. Grant of waiver due to unusual events beyond control of facility](26-2H-14.4a.md) · 88 words
+- [N.J.S.A. 26:2H-14.5. Requirements for handling of security deposits paid to residential health care facility](26-2H-14.5.md) · 864 words
+- [N.J.S.A. 26:2H-14.6. Commingling of security deposits, conditions](26-2H-14.6.md) · 533 words
+- [N.J.S.A. 26:2H-14.7. Violations; cause of action](26-2H-14.7.md) · 89 words
+- [N.J.S.A. 26:2H-14.8. Short title](26-2H-14.8.md) · 16 words
+- [N.J.S.A. 26:2H-14.9. Findings, declarations relative to health care worker, patient safety](26-2H-14.9.md) · 175 words
+- [N.J.S.A. 26:2H-14.10. Definitions relative to health care worker, patient safety](26-2H-14.10.md) · 177 words
+- [N.J.S.A. 26:2H-14.11. Establishment of safe patient handling program; requirements](26-2H-14.11.md) · 527 words
+- [N.J.S.A. 26:2H-14.12. Safe patient handling committee](26-2H-14.12.md) · 258 words
+- [N.J.S.A. 26:2H-14.13. Certain retaliatory actions against health care worker prohibited](26-2H-14.13.md) · 102 words
+- [N.J.S.A. 26:2H-14.14. Violations, penalties](26-2H-14.14.md) · 49 words
+- [N.J.S.A. 26:2H-14.15. Rules, regulations](26-2H-14.15.md) · 40 words
+- [N.J.S.A. 26:2H-15. Representation as health care facility by unlicensed facility; inspection; penalties; cease and desist order](26-2H-15.md) · 252 words
+- [N.J.S.A. 26:2H-16. Health Care Facilities Improvement Fund](26-2H-16.md) · 322 words
+- [N.J.S.A. 26:2H-17. Review by court](26-2H-17.md) · 25 words
+- [N.J.S.A. 26:2H-18. License, authorization required for receipt of reimbursement, grant-in-aid](26-2H-18.md) · 255 words
+- [N.J.S.A. 26:2H-18a. Designation of specialty acute care children's hospital for northern New Jersey](26-2H-18a.md) · 31 words
+- [N.J.S.A. 26:2H-18c. Designation of specialty acute care children's hospital for southern New Jersey](26-2H-18c.md) · 160 words
+- [N.J.S.A. 26:2H-18d. Designation of specialty acute care children's hospital for central New Jersey](26-2H-18d.md) · 177 words
+- [N.J.S.A. 26:2H-18e. Designation of specialty acute care children's hospital for Bergen, Passaic, Sussex, and Warren counties](26-2H-18e.md) · 164 words
+- [N.J.S.A. 26:2H-18f. Designation of specialty acute care children's hospital for Morris and Union counties](26-2H-18f.md) · 133 words
+- [N.J.S.A. 26:2H-18g. Designation of acute care children's hospitals for Monmouth and Ocean counties](26-2H-18g.md) · 271 words
+- [N.J.S.A. 26:2H-18h. Specialized care facilities for Huntington's Disease; rules, regulations](26-2H-18h.md) · 47 words
+- [N.J.S.A. 26:2H-18.2. Annual fees](26-2H-18.2.md) · 40 words
+- [N.J.S.A. 26:2H-18.24. Findings, declarations](26-2H-18.24.md) · 302 words
+- [N.J.S.A. 26:2H-18.25. Definitions](26-2H-18.25.md) · 236 words
+- [N.J.S.A. 26:2H-18.26. Approval of hospital's rates by commission authorized](26-2H-18.26.md) · 34 words
+- [N.J.S.A. 26:2H-18.27. "New Jersey Health Care Trust Fund" established](26-2H-18.27.md) · 308 words
+- [N.J.S.A. 26:2H-18.28. Determination of uniform Statewide uncompensated care add-on](26-2H-18.28.md) · 358 words
+- [N.J.S.A. 26:2H-18.29. Approval of hospital's reasonable uncompensated care costs](26-2H-18.29.md) · 437 words
+- [N.J.S.A. 26:2H-18.30. Remission of mandatory assessment to fund by hospital](26-2H-18.30.md) · 187 words
+- [N.J.S.A. 26:2H-18.31. Reimbursement to hospital of uncompensated care cost](26-2H-18.31.md) · 922 words
+- [N.J.S.A. 26:2H-18.32. Designation of hospitals where county welfare agency employee will be stationed to determine Medicaid eligibility](26-2H-18.32.md) · 112 words
+- [N.J.S.A. 26:2H-18.33. Collection procedure followed by hospital after discharge of patient](26-2H-18.33.md) · 847 words
+- [N.J.S.A. 26:2H-18.34. Annual audit of hospital's uncompensated care](26-2H-18.34.md) · 114 words
+- [N.J.S.A. 26:2H-18.35. Reporting by hospitals of patient accounts referred to collection agency](26-2H-18.35.md) · 252 words
+- [N.J.S.A. 26:2H-18.36. Submission of information about income of persons whose income tax refund, homestead rebate was applied to patient account](26-2H-18.36.md) · 108 words
+- [N.J.S.A. 26:2H-18.37. Quality control reviews of audits of hospital uncompensated care](26-2H-18.37.md) · 173 words
+- [N.J.S.A. 26:2H-18.38. Adjustment of hospital's rate schedule to reflect services provided to certain emergency room patients](26-2H-18.38.md) · 131 words
+- [N.J.S.A. 26:2H-18.39. Employers not providing health insurance required to provide employer assistance](26-2H-18.39.md) · 126 words
+- [N.J.S.A. 26:2H-18.40. Monies remaining in "Uncompensated Care Reduction - Pilot Program" account to subsidize pilot program for small business employees](26-2H-18.40.md) · 91 words
+- [N.J.S.A. 26:2H-18.41. Hospital shall not advertise availability of uncompensated care](26-2H-18.41.md) · 55 words
+- [N.J.S.A. 26:2H-18.42. Hospital not claiming deduction for bad debt eligible for reimbursement for charity care](26-2H-18.42.md) · 87 words
+- [N.J.S.A. 26:2H-18.43. Compensation provided for cost of advanced life support services](26-2H-18.43.md) · 186 words
+- [N.J.S.A. 26:2H-18.44. Determination of eligibility for uncompensated care not applicable to patient found indigent](26-2H-18.44.md) · 98 words
+- [N.J.S.A. 26:2H-18.45. Pilot program to create partnership between urban hospitals and community health centers](26-2H-18.45.md) · 242 words
+- [N.J.S.A. 26:2H-18.46. Report on status of fund](26-2H-18.46.md) · 173 words
+- [N.J.S.A. 26:2H-18.47. "Health Care Cost Reduction Fund" established](26-2H-18.47.md) · 458 words
+- [N.J.S.A. 26:2H-18.48. Transfer of employees, appropriations etc. to the "New Jersey Health Care Trust Fund"](26-2H-18.48.md) · 78 words
+- [N.J.S.A. 26:2H-18.50. Short title](26-2H-18.50.md) · 19 words
+- [N.J.S.A. 26:2H-18.51. Findings, declarations](26-2H-18.51.md) · 389 words
+- [N.J.S.A. 26:2H-18.52. Definitions relative to provision of health care services to low income persons](26-2H-18.52.md) · 297 words
+- [N.J.S.A. 26:2H-18.53. Revenue cap](26-2H-18.53.md) · 850 words
+- [N.J.S.A. 26:2H-18.54a. New Jersey Essential Health Services Commission abolished](26-2H-18.54a.md) · 111 words
+- [N.J.S.A. 26:2H-18.55. Duties of commissioner](26-2H-18.55.md) · 443 words
+- [N.J.S.A. 26:2H-18.55a. Compilation of information relative to employed recipients of charity care](26-2H-18.55a.md) · 193 words
+- [N.J.S.A. 26:2H-18.57. Assessment of per adjusted admission charge; use of funds](26-2H-18.57.md) · 2,194 words
+- [N.J.S.A. 26:2H-18.57a. Federal Medicaid plan amendment or waiver requirement](26-2H-18.57a.md) · 84 words
+- [N.J.S.A. 26:2H-18.58. Health Care Subsidy Fund](26-2H-18.58.md) · 458 words
+- [N.J.S.A. 26:2H-18.58a. Funding of community-based drug abuse treatment programs](26-2H-18.58a.md) · 98 words
+- [N.J.S.A. 26:2H-18.58b. Health Care Subsidy Fund payer of last resort; exemptions](26-2H-18.58b.md) · 138 words
+- [N.J.S.A. 26:2H-18.58c. Funding of Health Care Subsidy Fund](26-2H-18.58c.md) · 99 words
+- [N.J.S.A. 26:2H-18.58d. Appropriations to Health Care Subsidy Fund](26-2H-18.58d.md) · 65 words
+- [N.J.S.A. 26:2H-18.58e. Transfer of funds to Hospital Relief Fund](26-2H-18.58e.md) · 174 words
+- [N.J.S.A. 26:2H-18.58f. Transfer of funds to Division of Medical Assistance and Health Services](26-2H-18.58f.md) · 186 words
+- [N.J.S.A. 26:2H-18.58g. Disposition of revenues collected from certain cigarette, other tobacco products tax revenues](26-2H-18.58g.md) · 589 words
+- [N.J.S.A. 26:2H-18.58h. Annual deposit into Health Care Subsidy Fund from revenue from sale of alcoholic beverages](26-2H-18.58h.md) · 51 words
+- [N.J.S.A. 26:2H-18.58i. Deposits into Health Care Subsidy Fund from revenue collected from taxation of certain insurance policies](26-2H-18.58i.md) · 69 words
+- [N.J.S.A. 26:2H-18.59. Allocation of funds](26-2H-18.59.md) · 986 words
+- [N.J.S.A. 26:2H-18.59a. Disproportionate share payments; formulation](26-2H-18.59a.md) · 503 words
+- [N.J.S.A. 26:2H-18.59b. Determination of charity care subsidy; formulation](26-2H-18.59b.md) · 569 words
+- [N.J.S.A. 26:2H-18.59c. Submission of financial and demographic data](26-2H-18.59c.md) · 236 words
+- [N.J.S.A. 26:2H-18.59d. Continuation of provided services](26-2H-18.59d.md) · 84 words
+- [N.J.S.A. 26:2H-18.59e. Determination of charity care subsidy](26-2H-18.59e.md) · 720 words
+- [N.J.S.A. 26:2H-18.59f. Implementation of demonstration health care program for low income residents](26-2H-18.59f.md) · 782 words
+- [N.J.S.A. 26:2H-18.59g. Establishment of technology infrastructure to support the provision of charity care](26-2H-18.59g.md) · 116 words
+- [N.J.S.A. 26:2H-18.59h. Transferred employees guaranteed equivalent health insurance coverage](26-2H-18.59h.md) · 106 words
+- [N.J.S.A. 26:2H-18.59i. Reimbursed documented charity care; charity care subsidy formula after July 1, 2004](26-2H-18.59i.md) · 677 words
+- [N.J.S.A. 26:2H-18.59j. Charity claims by hospital, eligibility](26-2H-18.59j.md) · 76 words
+- [N.J.S.A. 26:2H-18.60. Uniform charity care eligibility and reimbursement claim form](26-2H-18.60.md) · 138 words
+- [N.J.S.A. 26:2H-18.60a. Short title](26-2H-18.60a.md) · 19 words
+- [N.J.S.A. 26:2H-18.60b. Findings, declarations relative to oversight of the hospital charity care subsidy program](26-2H-18.60b.md) · 98 words
+- [N.J.S.A. 26:2H-18.60c. Required procedures by hospitals for charity care](26-2H-18.60c.md) · 87 words
+- [N.J.S.A. 26:2H-18.60d. Interagency agreement with Medicaid Inspector General](26-2H-18.60d.md) · 154 words
+- [N.J.S.A. 26:2H-18.60e. Inter-agency agreement with State Treasurer](26-2H-18.60e.md) · 97 words
+- [N.J.S.A. 26:2H-18.60f. Reporting system established](26-2H-18.60f.md) · 37 words
+- [N.J.S.A. 26:2H-18.60g. Recovery for fraudulent claim](26-2H-18.60g.md) · 59 words
+- [N.J.S.A. 26:2H-18.61. Distribution of monies for other uncompensated care](26-2H-18.61.md) · 496 words
+- [N.J.S.A. 26:2H-18.62. Monies designated for Health Care Subsidy Fund; allocation of monies](26-2H-18.62.md) · 445 words
+- [N.J.S.A. 26:2H-18.63. Civil penalties for false statement, misrepresentation](26-2H-18.63.md) · 769 words
+- [N.J.S.A. 26:2H-18.64. Denial of admission on ability to pay; penalty](26-2H-18.64.md) · 68 words
+- [N.J.S.A. 26:2H-18.65. Establishment of Health Access New Jersey program; regulations; administration](26-2H-18.65.md) · 120 words
+- [N.J.S.A. 26:2H-18.66. Allocation to Health Access New Jersey subsidy account](26-2H-18.66.md) · 48 words
+- [N.J.S.A. 26:2H-18.68. Appropriation from "Uncompensated Care Reduction - Pilot Program" account](26-2H-18.68.md) · 54 words
+- [N.J.S.A. 26:2H-18.69. Appropriation of remaining monies](26-2H-18.69.md) · 38 words
+- [N.J.S.A. 26:2H-18.70. Short title](26-2H-18.70.md) · 18 words
+- [N.J.S.A. 26:2H-18.71. Funding of health care treatment for lead poisoned children](26-2H-18.71.md) · 652 words
+- [N.J.S.A. 26:2H-18.72. Provision of renal dialysis treatment services, medication to uninsured low-income persons](26-2H-18.72.md) · 179 words
+- [N.J.S.A. 26:2H-18.73. Annual report to Legislature](26-2H-18.73.md) · 61 words
+- [N.J.S.A. 26:2H-18.74. Short title](26-2H-18.74.md) · 17 words
+- [N.J.S.A. 26:2H-18.75. Findings, declarations relative to health care facilities](26-2H-18.75.md) · 298 words
+- [N.J.S.A. 26:2H-18.76. Health Care Stabilization Fund](26-2H-18.76.md) · 103 words
+- [N.J.S.A. 26:2H-18.77. Awarding of grant to health care facility; factors considered](26-2H-18.77.md) · 220 words
+- [N.J.S.A. 26:2H-18.78. Conditions for receipt of grant; rules, regulations; annual report](26-2H-18.78.md) · 471 words
+- [N.J.S.A. 26:2H-18.79. Influenza vaccination in health care facilities](26-2H-18.79.md) · 784 words
+- [N.J.S.A. 26:2H-18.80. Report to Governor, Legislature](26-2H-18.80.md) · 42 words
+- [N.J.S.A. 26:2H-18.81. Rules, regulations](26-2H-18.81.md) · 30 words
+- [N.J.S.A. 26:2H-19. Transfer of certain powers, functions and duties of state board of control, commissioner and department of institutions and agencies and its hospital licensing board](26-2H-19.md) · 244 words
+- [N.J.S.A. 26:2H-20. Transfer of certain employees of bureau of community institutions](26-2H-20.md) · 63 words
+- [N.J.S.A. 26:2H-21. Transfer of certain functions of department of institutions and agencies and certain personnel of bureau of medical facilities construction and planning](26-2H-21.md) · 101 words
+- [N.J.S.A. 26:2H-22. Abolition of hospital licensing board; transfer of powers, functions and duties to health care administration board](26-2H-22.md) · 101 words
+- [N.J.S.A. 26:2H-23. Reference to state board of control, or department or commissioner of institutions and agencies deemed reference to department or commissioner of health](26-2H-23.md) · 102 words
+- [N.J.S.A. 26:2H-24. Partial invalidity](26-2H-24.md) · 63 words
+- [N.J.S.A. 26:2H-25. Effect of act on rights under civil service, pension law or retirement system](26-2H-25.md) · 40 words
+- [N.J.S.A. 26:2H-26. Short title](26-2H-26.md) · 16 words
+- [N.J.S.A. 26:2H-27. Transfer of powers, functions and duties of state board of control of department of institutions and agencies pursuant to nursing home administrator's licensing to department of health](26-2H-27.md) · 47 words
+- [N.J.S.A. 26:2H-28. Transfer of nursing home administrator's licensing board to state department of health](26-2H-28.md) · 42 words
+- [N.J.S.A. 26:2H-29. Nursing home or convalescent home defined](26-2H-29.md) · 35 words
+- [N.J.S.A. 26:2H-30. Patient or resident; charges for drugs](26-2H-30.md) · 44 words
+- [N.J.S.A. 26:2H-31. Violations; penalty; collection](26-2H-31.md) · 47 words
+- [N.J.S.A. 26:2H-32. Definitions](26-2H-32.md) · 306 words
+- [N.J.S.A. 26:2H-33. Nursing homes, annual report; operating and financial interests](26-2H-33.md) · 538 words
+- [N.J.S.A. 26:2H-34. Verification of report](26-2H-34.md) · 56 words
+- [N.J.S.A. 26:2H-35. Violations; penalty; recovery](26-2H-35.md) · 89 words
+- [N.J.S.A. 26:2H-35.1. Report of comparative evaluative profiles of nursing homes; compilation and periodical update; furnishing to public](26-2H-35.1.md) · 112 words
+- [N.J.S.A. 26:2H-35.2. Existence of life threatening condition at nursing home; public notice](26-2H-35.2.md) · 78 words
+- [N.J.S.A. 26:2H-36. Legislative findings](26-2H-36.md) · 117 words
+- [N.J.S.A. 26:2H-37. Definitions](26-2H-37.md) · 175 words
+- [N.J.S.A. 26:2H-38. Remedy of condition of home in substantial violation of standards of health, safety or resident care; action to appoint receiver; parties](26-2H-38.md) · 132 words
+- [N.J.S.A. 26:2H-39. Complaint; contents](26-2H-39.md) · 176 words
+- [N.J.S.A. 26:2H-40. Defenses](26-2H-40.md) · 57 words
+- [N.J.S.A. 26:2H-41. Nursing home violations](26-2H-41.md) · 111 words
+- [N.J.S.A. 26:2H-42. Receivership authorized](26-2H-42.md) · 286 words
+- [N.J.S.A. 26:2H-42.1. Identification of nursing homes in financial distress, risk of bankruptcy](26-2H-42.1.md) · 423 words
+- [N.J.S.A. 26:2H-43. Order to remove or remedy conditions in lieu of judgment; bond; failure to comply; hearing; judgment](26-2H-43.md) · 281 words
+- [N.J.S.A. 26:2H-44. Reports and accounts of receiver; filing; inspection; presentation or settlement of accounts](26-2H-44.md) · 101 words
+- [N.J.S.A. 26:2H-45. Termination of receivership](26-2H-45.md) · 57 words
+- [N.J.S.A. 26:2H-46. Receiver; compensation; bond](26-2H-46.md) · 65 words
+- [N.J.S.A. 26:2H-46.1. Increase in penalties for deficiencies outlined in federal Centers for Medicare and Medicaid Services guidance](26-2H-46.1.md) · 175 words
+- [N.J.S.A. 26:2H-46.2. Enforcement of department rules, requirements; request, consolidate data regarding nursing homes reported to other State, federal authorities](26-2H-46.2.md) · 102 words
+- [N.J.S.A. 26:2H-46.3. Review of reporting requirements; standardization, consolidation of reporting requirements](26-2H-46.3.md) · 1,265 words
+- [N.J.S.A. 26:2H-46.4. Regulations adopted; authorization](26-2H-46.4.md) · 64 words
+- [N.J.S.A. 26:2H-47. Skilled or intermediate care nursing facility; assistance to residents in application for financial assistance](26-2H-47.md) · 50 words
+- [N.J.S.A. 26:2H-47.1. Notification of fund exhaustion](26-2H-47.1.md) · 119 words
+- [N.J.S.A. 26:2H-48. Assessment of availability of financial assistance](26-2H-48.md) · 56 words
+- [N.J.S.A. 26:2H-49. Assistance to residents to obtain medically necessary post-discharge care](26-2H-49.md) · 57 words
+- [N.J.S.A. 26:2H-50. Duties of state department of health](26-2H-50.md) · 54 words
+- [N.J.S.A. 26:2H-51. Inapplicability of act to facility operated by and for those who rely exclusively upon treatment by spiritual means](26-2H-51.md) · 49 words
+- [N.J.S.A. 26:2H-52. Rules and regulations](26-2H-52.md) · 45 words
+- [N.J.S.A. 26:2H-53. Short title](26-2H-53.md) · 20 words
+- [N.J.S.A. 26:2H-54. Findings, declarations](26-2H-54.md) · 626 words
+- [N.J.S.A. 26:2H-55. Definitions](26-2H-55.md) · 726 words
+- [N.J.S.A. 26:2H-56. Advance directive for health care; execution](26-2H-56.md) · 149 words
+- [N.J.S.A. 26:2H-57. Proxy, instruction directive; reaffirmed, modified, revoked](26-2H-57.md) · 325 words
+- [N.J.S.A. 26:2H-58. Designation of health care representative; limitations](26-2H-58.md) · 397 words
+- [N.J.S.A. 26:2H-59. Conditions under which advance directive becomes operative](26-2H-59.md) · 81 words
+- [N.J.S.A. 26:2H-60. Determination of patient's capacity to make a health care decision](26-2H-60.md) · 489 words
+- [N.J.S.A. 26:2H-61. Authority to make health care decisions](26-2H-61.md) · 246 words
+- [N.J.S.A. 26:2H-62. Rights, responsibilities of health care professionals](26-2H-62.md) · 388 words
+- [N.J.S.A. 26:2H-63. Decision making under an advance directive](26-2H-63.md) · 542 words
+- [N.J.S.A. 26:2H-64. Effect of instruction directive](26-2H-64.md) · 225 words
+- [N.J.S.A. 26:2H-65. Additional rights, responsibilities of health care institution](26-2H-65.md) · 593 words
+- [N.J.S.A. 26:2H-66. Resolution of disagreements](26-2H-66.md) · 156 words
+- [N.J.S.A. 26:2H-67. Circumstances under which life-sustaining treatment may be withheld or withdrawn](26-2H-67.md) · 294 words
+- [N.J.S.A. 26:2H-68. Issuance of do not resuscitate order](26-2H-68.md) · 78 words
+- [N.J.S.A. 26:2H-69. Consultation with institutional or regional reviewing body](26-2H-69.md) · 310 words
+- [N.J.S.A. 26:2H-70. Existing law preserved; emergency care](26-2H-70.md) · 106 words
+- [N.J.S.A. 26:2H-71. Rules, regulations](26-2H-71.md) · 225 words
+- [N.J.S.A. 26:2H-73. Immunities](26-2H-73.md) · 153 words
+- [N.J.S.A. 26:2H-74. Absence of advance directive, act not applicable](26-2H-74.md) · 46 words
+- [N.J.S.A. 26:2H-75. Advance directive shall not affect insurance, benefits coverage](26-2H-75.md) · 115 words
+- [N.J.S.A. 26:2H-76. Advance directive executed in other jurisdictions, validity](26-2H-76.md) · 73 words
+- [N.J.S.A. 26:2H-77. Applicability of other law](26-2H-77.md) · 153 words
+- [N.J.S.A. 26:2H-78. Violations, penalties](26-2H-78.md) · 308 words
+- [N.J.S.A. 26:2H-78.1. Definitions; voluntary nonopioid directives; immunity for health care professionals, facilities, and employees](26-2H-78.1.md) · 453 words
+- [N.J.S.A. 26:2H-79. Definitions relative to hospices](26-2H-79.md) · 212 words
+- [N.J.S.A. 26:2H-80. Licensing of hospice care program](26-2H-80.md) · 292 words
+- [N.J.S.A. 26:2H-81. Rules, regulations](26-2H-81.md) · 30 words
+- [N.J.S.A. 26:2H-81.1. Definitions relative to hospice care, disposal of unused prescription medications](26-2H-81.1.md) · 1,347 words
+- [N.J.S.A. 26:2H-81.2. Rules, regulations](26-2H-81.2.md) · 28 words
+- [N.J.S.A. 26:2H-83. Background checks for nurse aid, personal care assistant certification](26-2H-83.md) · 847 words
+- [N.J.S.A. 26:2H-84. Qualification, disqualification for certification; petition for hearing](26-2H-84.md) · 1,459 words
+- [N.J.S.A. 26:2H-85. Assumption of cost of background checks](26-2H-85.md) · 59 words
+- [N.J.S.A. 26:2H-86. Rules, regulations](26-2H-86.md) · 43 words
+- [N.J.S.A. 26:2H-87. False statement; fine](26-2H-87.md) · 36 words
+- [N.J.S.A. 26:2H-87.1. Certification application requirements of a nurse aide from another state or United States territory](26-2H-87.1.md) · 255 words
+- [N.J.S.A. 26:2H-87.2. Rules, regulations](26-2H-87.2.md) · 29 words
+- [N.J.S.A. 26:2H-88. Definitions relative to PACE program](26-2H-88.md) · 104 words
+- [N.J.S.A. 26:2H-89. PACE program operation](26-2H-89.md) · 122 words
+- [N.J.S.A. 26:2H-90. Cash reserves, demonstration](26-2H-90.md) · 90 words
+- [N.J.S.A. 26:2H-91. Enrollment, disenrollment terms](26-2H-91.md) · 36 words
+- [N.J.S.A. 26:2H-91.1. Participation eligibility for PACE program](26-2H-91.1.md) · 122 words
+- [N.J.S.A. 26:2H-91.2. Rules, regulations](26-2H-91.2.md) · 30 words
+- [N.J.S.A. 26:2H-92. Short title](26-2H-92.md) · 20 words
+- [N.J.S.A. 26:2H-93. Findings, declarations relative to nursing home quality of care](26-2H-93.md) · 215 words
+- [N.J.S.A. 26:2H-94. Definitions relative to nursing home quality of care](26-2H-94.md) · 196 words
+- [N.J.S.A. 26:2H-95. "Nursing Home Quality of Care Improvement Fund."](26-2H-95.md) · 358 words
+- [N.J.S.A. 26:2H-96. Payment of annual assessment by nursing homes](26-2H-96.md) · 443 words
+- [N.J.S.A. 26:2H-97. Dedicated purposes for monies collected from assessment](26-2H-97.md) · 526 words
+- [N.J.S.A. 26:2H-98. Duties of commissioner](26-2H-98.md) · 99 words
+- [N.J.S.A. 26:2H-99. Noncompliance with mechanism for distribution of moneys](26-2H-99.md) · 271 words
+- [N.J.S.A. 26:2H-100. Payment of assessment not passed through as cost, charge to payers](26-2H-100.md) · 139 words
+- [N.J.S.A. 26:2H-101. Rules, regulations](26-2H-101.md) · 290 words
+- [N.J.S.A. 26:2H-102. Short title](26-2H-102.md) · 21 words
+- [N.J.S.A. 26:2H-103. Findings, declarations relative to advance directives for mental health care](26-2H-103.md) · 328 words
+- [N.J.S.A. 26:2H-104. Definitions relative to advance directives for mental health care](26-2H-104.md) · 530 words
+- [N.J.S.A. 26:2H-105. Execution, reaffirmation, modification, revocation, suspension of advance directive for](26-2H-105.md) · 247 words
+- [N.J.S.A. 26:2H-106. Validity of advance directive for mental health care, reaffirmation, modification, revocation](26-2H-106.md) · 599 words
+- [N.J.S.A. 26:2H-107. Execution of proxy directive](26-2H-107.md) · 577 words
+- [N.J.S.A. 26:2H-108. Operative date of advance directive for mental health care](26-2H-108.md) · 106 words
+- [N.J.S.A. 26:2H-109. Determination of patient's decision-making capacity](26-2H-109.md) · 409 words
+- [N.J.S.A. 26:2H-110. Authority of mental health care representative](26-2H-110.md) · 399 words
+- [N.J.S.A. 26:2H-111. Additional responsibilities of responsible mental health care professional](26-2H-111.md) · 229 words
+- [N.J.S.A. 26:2H-112. Discussion of patient's mental health condition](26-2H-112.md) · 595 words
+- [N.J.S.A. 26:2H-113. Instruction directive legally operative, conditions](26-2H-113.md) · 286 words
+- [N.J.S.A. 26:2H-114. Additional rights, responsibilities of psychiatric facility](26-2H-114.md) · 312 words
+- [N.J.S.A. 26:2H-115. Procedures, practices for resolving disagreements](26-2H-115.md) · 166 words
+- [N.J.S.A. 26:2H-116. Construction of act; severability](26-2H-116.md) · 104 words
+- [N.J.S.A. 26:2H-117. Rules, regulations relative to psychiatric facilities operated by the Department of Health](26-2H-117.md) · 277 words
+- [N.J.S.A. 26:2H-118. Joint evaluation, report to Governor, Legislature](26-2H-118.md) · 44 words
+- [N.J.S.A. 26:2H-119. Immunity from criminal, civil liability](26-2H-119.md) · 171 words
+- [N.J.S.A. 26:2H-120. Construction of act with advance directive for health care](26-2H-120.md) · 40 words
+- [N.J.S.A. 26:2H-121. Absence of directive, no presumption created](26-2H-121.md) · 54 words
+- [N.J.S.A. 26:2H-122. Existing rights, obligations unaffected under health insurance programs](26-2H-122.md) · 122 words
+- [N.J.S.A. 26:2H-123. Validity of directive executed out-of-State](26-2H-123.md) · 83 words
+- [N.J.S.A. 26:2H-124. Priority of provisions of act](26-2H-124.md) · 105 words
+- [N.J.S.A. 26:2H-125. Intentional disregard for act, professional misconduct; fines; fourth degree crime for certain acts relative to advance directives](26-2H-125.md) · 275 words
+- [N.J.S.A. 26:2H-126. Notification to residents of closing, relocation of nursing home, assisted living facility; exceptions](26-2H-126.md) · 224 words
+- [N.J.S.A. 26:2H-127. Assisted living facility, refund of deposit, certain circumstances](26-2H-127.md) · 131 words
+- [N.J.S.A. 26:2H-128. Rights of residents of assisted living facilities, comprehensive personal care homes](26-2H-128.md) · 1,106 words
+- [N.J.S.A. 26:2H-129. Short title](26-2H-129.md) · 23 words
+- [N.J.S.A. 26:2H-130. Findings, declarations relative to practitioner orders for life-sustaining treatment (POLST) forms](26-2H-130.md) · 527 words
+- [N.J.S.A. 26:2H-131. Definitions relative to POLST forms](26-2H-131.md) · 665 words
+- [N.J.S.A. 26:2H-132. Encouragement of public awareness, understanding of POLST form](26-2H-132.md) · 83 words
+- [N.J.S.A. 26:2H-132.1. End-of-life care public awareness campaign](26-2H-132.1.md) · 334 words
+- [N.J.S.A. 26:2H-132.2. Requirements for certain facilities concerning end-of-life care](26-2H-132.2.md) · 228 words
+- [N.J.S.A. 26:2H-133. Designation of Patient safety organization; responsibilities](26-2H-133.md) · 244 words
+- [N.J.S.A. 26:2H-134. Treatment of patient in accordance with POLST form](26-2H-134.md) · 177 words
+- [N.J.S.A. 26:2H-135. Modification, supersedure of POLST form](26-2H-135.md) · 376 words
+- [N.J.S.A. 26:2H-136. Procedure in event of disagreement](26-2H-136.md) · 176 words
+- [N.J.S.A. 26:2H-137. Construction of act](26-2H-137.md) · 350 words
+- [N.J.S.A. 26:2H-138. Immunity from liability](26-2H-138.md) · 262 words
+- [N.J.S.A. 26:2H-139. Intentional failure to act, penalties, degree of crime](26-2H-139.md) · 342 words
+- [N.J.S.A. 26:2H-140. Ensurance of compliance](26-2H-140.md) · 76 words
+- [N.J.S.A. 26:2H-141. Short title](26-2H-141.md) · 18 words
+- [N.J.S.A. 26:2H-142. Findings, declarations relative to children's sudden cardiac events](26-2H-142.md) · 130 words
+- [N.J.S.A. 26:2H-143. Definitions relative to children's sudden cardiac events](26-2H-143.md) · 92 words
+- [N.J.S.A. 26:2H-144. Report to department](26-2H-144.md) · 193 words
+- [N.J.S.A. 26:2H-145. Children's Sudden Cardiac Events Registry](26-2H-145.md) · 178 words
+- [N.J.S.A. 26:2H-146. Children's Sudden Cardiac Events Review Board](26-2H-146.md) · 482 words
+- [N.J.S.A. 26:2H-147. Rules, regulations](26-2H-147.md) · 26 words
+- [N.J.S.A. 26:2H-148. Definitions relative to dementia care homes](26-2H-148.md) · 164 words
+- [N.J.S.A. 26:2H-149. DOH responsible for licensure, inspections, standards relative to dementia homes](26-2H-149.md) · 435 words
+- [N.J.S.A. 26:2H-150. Dementia care home](26-2H-150.md) · 393 words
+- [N.J.S.A. 26:2H-151. Licensure required for dementia care home; violations, civil penalty](26-2H-151.md) · 201 words
+- [N.J.S.A. 26:2H-152. Standards for dementia care homes](26-2H-152.md) · 450 words
+- [N.J.S.A. 26:2H-153. Waiver of certain requirements for certain facilities](26-2H-153.md) · 193 words
+- [N.J.S.A. 26:2H-154. Rights of dementia care home residents](26-2H-154.md) · 480 words
+- [N.J.S.A. 26:2H-155. Provision of health care services](26-2H-155.md) · 67 words
+- [N.J.S.A. 26:2H-156. Violations, penalties](26-2H-156.md) · 60 words
+- [N.J.S.A. 26:2H-157. Rules, regulations](26-2H-157.md) · 122 words
+- [N.J.S.A. 26:2H-158. Findings, declarations relative to a newborn home nurse visitation program](26-2H-158.md) · 348 words
+- [N.J.S.A. 26:2H-159. Statewide voluntary universal newborn home nurse visitation program](26-2H-159.md) · 812 words
+- [N.J.S.A. 26:2H-160. Resource guide](26-2H-160.md) · 97 words
+- [N.J.S.A. 26:2H-161. Collection, analysis of data](26-2H-161.md) · 203 words
+- [N.J.S.A. 26:2H-162. Rules, regulations](26-2H-162.md) · 124 words
+- [N.J.S.A. 26:2H-163. Short title](26-2H-163.md) · 16 words
+- [N.J.S.A. 26:2H-164. Definitions](26-2H-164.md) · 122 words
+- [N.J.S.A. 26:2H-165. Hospital at Home, hospital, permitted, acute care services, Department of Health](26-2H-165.md) · 136 words
+- [N.J.S.A. 26:2H-166. NJ FamilyCare, Medicaid, coverage, acute hospital care services, same basis as within hospital](26-2H-166.md) · 142 words
+- [N.J.S.A. 26:2H-167. Acute care services, person outside hospital, private residence, carrier credentialed](26-2H-167.md) · 46 words
+- [N.J.S.A. 26:2H-168. Commissioner, Human Services, State plan amendments, waivers, implementation](26-2H-168.md) · 41 words
+- [N.J.S.A. 26:2H-169. Rules, regulations, Commissioners, Health, Human Services](26-2H-169.md) · 62 words
+- [N.J.S.A. 26:2H-170. Health care provider, medical home, public employees, dependents, management](26-2H-170.md) · 479 words

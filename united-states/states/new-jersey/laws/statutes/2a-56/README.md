@@ -1,0 +1,60 @@
+# N.J.S.A. 2A:56
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 56. Code id: `us-nj/statutes`. 56 sections, 7,972 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:56-1. "Cotenant" ; executor or administrator with will annexed; definition and construction](2A-56-1.md) · 113 words
+- [N.J.S.A. 2A:56-2. Partition through sale](2A-56-2.md) · 37 words
+- [N.J.S.A. 2A:56-3. Division of part of real estate and sale of residue](2A-56-3.md) · 75 words
+- [N.J.S.A. 2A:56-4. Set-off of undivided shares without partition between shareholders to be held in common](2A-56-4.md) · 75 words
+- [N.J.S.A. 2A:56-5. Set-off of undivided shares without partition between minor and others consenting to be held in common](2A-56-5.md) · 81 words
+- [N.J.S.A. 2A:56-6. Title of some parties disputed; partition or sale as to undisputed parts not delayed](2A-56-6.md) · 225 words
+- [N.J.S.A. 2A:56-7. Conclusive effect of proceedings and sale in partition](2A-56-7.md) · 98 words
+- [N.J.S.A. 2A:56-8. Conveyance to be recorded; effect](2A-56-8.md) · 71 words
+- [N.J.S.A. 2A:56-9. Rights by paramount title saved](2A-56-9.md) · 62 words
+- [N.J.S.A. 2A:56-10. General proprietors not affected](2A-56-10.md) · 30 words
+- [N.J.S.A. 2A:56-11. Proceeds of sale; disposition](2A-56-11.md) · 156 words
+- [N.J.S.A. 2A:56-12. Trusts or limitations created by foreign will; disposition of proceeds of partition sale](2A-56-12.md) · 205 words
+- [N.J.S.A. 2A:56-13. Receipts and discharges; record by surrogate; evidence](2A-56-13.md) · 194 words
+- [N.J.S.A. 2A:56-14. Fees and costs](2A-56-14.md) · 41 words
+- [N.J.S.A. 2A:56-15. Lienor not necessary party; effect of partition on lienor](2A-56-15.md) · 68 words
+- [N.J.S.A. 2A:56-16. Effect of partition on lienor on undivided interest](2A-56-16.md) · 68 words
+- [N.J.S.A. 2A:56-17. Lienors may be made parties](2A-56-17.md) · 38 words
+- [N.J.S.A. 2A:56-18. Lienors on undivided interests made parties when sale ordered](2A-56-18.md) · 98 words
+- [N.J.S.A. 2A:56-19. Proceeds of sale of share subject to liens paid into court](2A-56-19.md) · 105 words
+- [N.J.S.A. 2A:56-20. Proceedings to obtain moneys deposited pursuant to section 2A:56-19](2A-56-20.md) · 69 words
+- [N.J.S.A. 2A:56-21. Discharge of encumbrances](2A-56-21.md) · 83 words
+- [N.J.S.A. 2A:56-22. Parties having unencumbered shares not affected by proceedings](2A-56-22.md) · 53 words
+- [N.J.S.A. 2A:56-23. Payment of judgments out of proceeds of sale; order](2A-56-23.md) · 89 words
+- [N.J.S.A. 2A:56-24. Sale free of unpaid debts of ancestor; disposition of proceeds](2A-56-24.md) · 86 words
+- [N.J.S.A. 2A:56-25. Sale free from dower or curtesy; order of court; deed to purchaser](2A-56-25.md) · 133 words
+- [N.J.S.A. 2A:56-26. Compensation to dower or curtesy holder by lump sum or investment](2A-56-26.md) · 88 words
+- [N.J.S.A. 2A:56-27. Real estate subject to inchoate dower or curtesy; sale; compensation](2A-56-27.md) · 361 words
+- [N.J.S.A. 2A:56-28. Death of commissioner after sale; deeds by survivors](2A-56-28.md) · 70 words
+- [N.J.S.A. 2A:56-29. Death of commissioner after sale but before deed executed; appointment of administrator to execute and deliver deed](2A-56-29.md) · 120 words
+- [N.J.S.A. 2A:56-30. Death of purchaser; deed to successors in interest](2A-56-30.md) · 183 words
+- [N.J.S.A. 2A:56-31. Effect of deed made pursuant to section 2A:56-30](2A-56-31.md) · 55 words
+- [N.J.S.A. 2A:56-32. Existing rights, liens or encumbrances not affected by deed made pursuant to section 2A:56-30](2A-56-32.md) · 49 words
+- [N.J.S.A. 2A:56-33. Absentee cotenant; right of cotenants to partition](2A-56-33.md) · 95 words
+- [N.J.S.A. 2A:56-34. Order; deed](2A-56-34.md) · 138 words
+- [N.J.S.A. 2A:56-35. Disposition of proceeds where person is unknown or absent; refunding bond](2A-56-35.md) · 341 words
+- [N.J.S.A. 2A:56-36. Action on refunding bond; disposition of proceeds](2A-56-36.md) · 141 words
+- [N.J.S.A. 2A:56-37. Partition of real estate limited over](2A-56-37.md) · 133 words
+- [N.J.S.A. 2A:56-38. Sale of share without recourse to sale of tract](2A-56-38.md) · 73 words
+- [N.J.S.A. 2A:56-39. Partition or sale of remainders and reversions; consent of particular tenant required](2A-56-39.md) · 184 words
+- [N.J.S.A. 2A:56-40. Deed to purchaser](2A-56-40.md) · 43 words
+- [N.J.S.A. 2A:56-41. Proceeds of sale; payment or investment; how invested; income](2A-56-41.md) · 118 words
+- [N.J.S.A. 2A:56-42. Payments on principal of mortgage; disposition; discharge](2A-56-42.md) · 83 words
+- [N.J.S.A. 2A:56-43. Final disposition of proceeds](2A-56-43.md) · 106 words
+- [N.J.S.A. 2A:56-44. Disposition of proceeds of sale of real estate held in trust](2A-56-44.md) · 246 words
+- [N.J.S.A. 2A:56-45. Short title](2A-56-45.md) · 18 words
+- [N.J.S.A. 2A:56-46. Definitions](2A-56-46.md) · 323 words
+- [N.J.S.A. 2A:56-47. Court determination of heirs property, partition of real property](2A-56-47.md) · 139 words
+- [N.J.S.A. 2A:56-48. Plaintiff seeking order of notice by publication, heirs property, conspicuous notice](2A-56-48.md) · 110 words
+- [N.J.S.A. 2A:56-49. Commissioners appointed, impartiality, partition action](2A-56-49.md) · 37 words
+- [N.J.S.A. 2A:56-50. Heirs property in partition action, fair market value determination](2A-56-50.md) · 183 words
+- [N.J.S.A. 2A:56-51. Partition by sale, written notice sent to parties, special master](2A-56-51.md) · 1,030 words
+- [N.J.S.A. 2A:56-52. Partition in kind recommended, certain circumstances, special master report](2A-56-52.md) · 292 words
+- [N.J.S.A. 2A:56-53. Factors in determining great prejudice, cotenants, partition in kind,](2A-56-53.md) · 282 words
+- [N.J.S.A. 2A:56-54. Sale of heirs property, circumstances, methods](2A-56-54.md) · 368 words
+- [N.J.S.A. 2A:56-55. Appointed broker, sale of heirs property, open-market sale](2A-56-55.md) · 151 words
+- [N.J.S.A. 2A:56-56. Relation to "Electronic Signatures in Global and National Commerce Act."](2A-56-56.md) · 59 words

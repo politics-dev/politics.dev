@@ -1,0 +1,95 @@
+# N.J.S.A. 2A:50
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 50. Code id: `us-nj/statutes`. 91 sections, 24,108 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:50-1. No personal deficiency judgment in foreclosure actions or execution thereon for balance due](2A-50-1.md) · 45 words
+- [N.J.S.A. 2A:50-2. Order of proceedings; foreclosure; action on bond; limitations; parties](2A-50-2.md) · 153 words
+- [N.J.S.A. 2A:50-2.1. Time for bringing action on note for deficiency](2A-50-2.1.md) · 60 words
+- [N.J.S.A. 2A:50-2.2. Agreement to waive rights; invalidity](2A-50-2.2.md) · 63 words
+- [N.J.S.A. 2A:50-2.3. Application of act](2A-50-2.3.md) · 256 words
+- [N.J.S.A. 2A:50-2.4. Severability](2A-50-2.4.md) · 62 words
+- [N.J.S.A. 2A:50-3. Answer disputing amount of deficiency; determination of amount](2A-50-3.md) · 171 words
+- [N.J.S.A. 2A:50-4. Judgment in action on bond as opening foreclosure and sale; right of redemption; time for bringing action to redeem](2A-50-4.md) · 175 words
+- [N.J.S.A. 2A:50-5. Answer in action on bond disputing amount of deficiency as termination of right to redeem; foreclosure and sale not to be opened](2A-50-5.md) · 90 words
+- [N.J.S.A. 2A:50-6. Bonds; notice of proposed judgment by confession or action on](2A-50-6.md) · 159 words
+- [N.J.S.A. 2A:50-7. Record of notice of proposed judgment by confession or action on bond; fees](2A-50-7.md) · 97 words
+- [N.J.S.A. 2A:50-8. Action on bond where lien or mortgage has been extinguished by foreclosure of prior mortgage](2A-50-8.md) · 131 words
+- [N.J.S.A. 2A:50-9. Judgment on bond not to open foreclosure and sale; right of redemption](2A-50-9.md) · 30 words
+- [N.J.S.A. 2A:50-10. Record of notice](2A-50-10.md) · 106 words
+- [N.J.S.A. 2A:50-11. Penal sum of bond may be expressed in sum of debt; recovery for true amount](2A-50-11.md) · 104 words
+- [N.J.S.A. 2A:50-12. Prior judgments by confession validated](2A-50-12.md) · 82 words
+- [N.J.S.A. 2A:50-13. Parties to foreclosure action by trustee or fiduciary](2A-50-13.md) · 107 words
+- [N.J.S.A. 2A:50-14. Validation of sales where cestuis que trustent not made parties to foreclosure proceedings](2A-50-14.md) · 67 words
+- [N.J.S.A. 2A:50-15. Parties to foreclosure action against trustee or fiduciary](2A-50-15.md) · 112 words
+- [N.J.S.A. 2A:50-16. Action on bond secured by mortgage or by ejectment by mortgagee for possession; redemption by mortgagor; satisfaction and discharge of mortgage by court](2A-50-16.md) · 37 words
+- [N.J.S.A. 2A:50-17. Suit to compel payment of amount due mortgagee or to foreclose equity of redemption; order or decree before hearing of cause](2A-50-17.md) · 37 words
+- [N.J.S.A. 2A:50-18. Exceptions to sections 2A:50-16 and 2A:50-17](2A-50-18.md) · 37 words
+- [N.J.S.A. 2A:50-19. Sale of mortgaged premises by sheriff or other officer](2A-50-19.md) · 32 words
+- [N.J.S.A. 2A:50-20. Title conveyed by sheriff's deed notwithstanding misnomer of certain defendants](2A-50-20.md) · 63 words
+- [N.J.S.A. 2A:50-21. Bar of equity of redemption](2A-50-21.md) · 48 words
+- [N.J.S.A. 2A:50-22. Action against person assuming payment of mortgage debt](2A-50-22.md) · 357 words
+- [N.J.S.A. 2A:50-23. Retroactive effect](2A-50-23.md) · 70 words
+- [N.J.S.A. 2A:50-24. Determination of fair value as prima facie evidence](2A-50-24.md) · 45 words
+- [N.J.S.A. 2A:50-25. Determination of rights and interests of parties](2A-50-25.md) · 65 words
+- [N.J.S.A. 2A:50-26. When provisions of sections 2A:50-6 and 2A:50-7 applicable to action](2A-50-26.md) · 55 words
+- [N.J.S.A. 2A:50-27. No provisions of chapter repealed or superseded by article](2A-50-27.md) · 19 words
+- [N.J.S.A. 2A:50-28. Actions commenced before July 3, 1947](2A-50-28.md) · 14 words
+- [N.J.S.A. 2A:50-29. Allowance of set-offs](2A-50-29.md) · 26 words
+- [N.J.S.A. 2A:50-30. Persons having unrecorded liens or claims not recorded or filed against property; effect of foreclosure judgment; coming in as parties](2A-50-30.md) · 169 words
+- [N.J.S.A. 2A:50-31. Sale pending foreclosure](2A-50-31.md) · 141 words
+- [N.J.S.A. 2A:50-32. Satisfaction of judgment for foreclosure and sale](2A-50-32.md) · 53 words
+- [N.J.S.A. 2A:50-33. Sale of entire premises when whole amount not due; disposition of proceeds](2A-50-33.md) · 302 words
+- [N.J.S.A. 2A:50-34. Gross sum in lieu of dower, curtesy, life estate or estate for years](2A-50-34.md) · 239 words
+- [N.J.S.A. 2A:50-35. Payment of surplus from sale to executor or administrator](2A-50-35.md) · 102 words
+- [N.J.S.A. 2A:50-36. When sale under execution authorized; issue and record of writ](2A-50-36.md) · 83 words
+- [N.J.S.A. 2A:50-37. Sale and conveyance of premises; estate conveyed; disposition of proceeds; application for surplus](2A-50-37.md) · 184 words
+- [N.J.S.A. 2A:50-38. Charges where amount due not in excess of $300](2A-50-38.md) · 39 words
+- [N.J.S.A. 2A:50-39. Mortgages to which article applies](2A-50-39.md) · 30 words
+- [N.J.S.A. 2A:50-40. Foreclosure for unpaid interest authorized](2A-50-40.md) · 151 words
+- [N.J.S.A. 2A:50-41. Judgment on foreclosure for unpaid interest; no merger; lien of mortgage continued](2A-50-41.md) · 95 words
+- [N.J.S.A. 2A:50-42. Sale on foreclosure for unpaid interest subject to lien of mortgage](2A-50-42.md) · 52 words
+- [N.J.S.A. 2A:50-43. Foreclosure for unpaid installment of principal authorized](2A-50-43.md) · 130 words
+- [N.J.S.A. 2A:50-44. Judgment on foreclosure for unpaid installment of principal; no merger; lien of mortgage continued](2A-50-44.md) · 121 words
+- [N.J.S.A. 2A:50-45. Sale on foreclosure for unpaid installment of principal subject to lien of mortgage](2A-50-45.md) · 56 words
+- [N.J.S.A. 2A:50-46. Foreclosure for unpaid municipal liens authorized](2A-50-46.md) · 87 words
+- [N.J.S.A. 2A:50-47. Judgment on foreclosure for unpaid municipal liens; no merger; lien of mortgage continued](2A-50-47.md) · 99 words
+- [N.J.S.A. 2A:50-48. Foreclosure for either unpaid interest or installment of principal and unpaid municipal liens](2A-50-48.md) · 114 words
+- [N.J.S.A. 2A:50-49. Foreclosure for failure to procure insurance or pay insurance premiums authorized](2A-50-49.md) · 189 words
+- [N.J.S.A. 2A:50-50. Judgment on foreclosure for failure to procure insurance or pay insurance premiums; no merger; lien of mortgage continued](2A-50-50.md) · 46 words
+- [N.J.S.A. 2A:50-51. No merger of fee and mortgage interest on purchase at sale by holder of mortgage; conveyance by purchaser; assignment of mortgage](2A-50-51.md) · 80 words
+- [N.J.S.A. 2A:50-52. No deficiency judgment](2A-50-52.md) · 14 words
+- [N.J.S.A. 2A:50-53. Short title](2A-50-53.md) · 15 words
+- [N.J.S.A. 2A:50-54. Findings, declarations on payment of home mortgages](2A-50-54.md) · 55 words
+- [N.J.S.A. 2A:50-55. Definitions](2A-50-55.md) · 480 words
+- [N.J.S.A. 2A:50-56. Notice of intention to foreclose](2A-50-56.md) · 1,422 words
+- [N.J.S.A. 2A:50-56a. Creditor, foreclosure proceeding, agent, responsible, property, vacant, abandoned, immunity, liability](2A-50-56a.md) · 111 words
+- [N.J.S.A. 2A:50-56.1. Statute of limitations relative to residential mortgage foreclosures](2A-50-56.1.md) · 263 words
+- [N.J.S.A. 2A:50-56.2. Response by servicers to offer relative to short sale](2A-50-56.2.md) · 168 words
+- [N.J.S.A. 2A:50-56.3. Dismissal of action, reinstatement](2A-50-56.3.md) · 230 words
+- [N.J.S.A. 2A:50-56.4. Certification of diligent inquiry](2A-50-56.4.md) · 342 words
+- [N.J.S.A. 2A:50-57. Curing of default](2A-50-57.md) · 531 words
+- [N.J.S.A. 2A:50-58. Application for entry of final judgment; entry of order of redemption](2A-50-58.md) · 807 words
+- [N.J.S.A. 2A:50-59. Reinstatement of mortgage relationship](2A-50-59.md) · 45 words
+- [N.J.S.A. 2A:50-60. Federal law not limited, modified](2A-50-60.md) · 22 words
+- [N.J.S.A. 2A:50-61. Waivers against public policy, unlawful, void](2A-50-61.md) · 37 words
+- [N.J.S.A. 2A:50-62. Nonapplicability of act](2A-50-62.md) · 62 words
+- [N.J.S.A. 2A:50-63. Optional foreclosure procedure](2A-50-63.md) · 1,783 words
+- [N.J.S.A. 2A:50-64. Procedures for sale](2A-50-64.md) · 6,960 words
+- [N.J.S.A. 2A:50-65. Provision of judgment creditor's address for service](2A-50-65.md) · 153 words
+- [N.J.S.A. 2A:50-66. Letter in lieu of appearance by Attorney General](2A-50-66.md) · 197 words
+- [N.J.S.A. 2A:50-67. Partial payment](2A-50-67.md) · 37 words
+- [N.J.S.A. 2A:50-68. Regulations](2A-50-68.md) · 47 words
+- [N.J.S.A. 2A:50-69. Short title](2A-50-69.md) · 17 words
+- [N.J.S.A. 2A:50-70. Notice to tenants, protection from eviction](2A-50-70.md) · 975 words
+- [N.J.S.A. 2A:50-71. Inducing tenant to vacate property prohibited](2A-50-71.md) · 522 words
+- [N.J.S.A. 2A:50-72. Supersedure](2A-50-72.md) · 86 words
+- [N.J.S.A. 2A:50-73. Summary action to foreclose mortgages on certain properties](2A-50-73.md) · 1,397 words
+- [N.J.S.A. 2A:50-74. Short title](2A-50-74.md) · 17 words
+- [N.J.S.A. 2A:50-75. Findings, declarations relative to foreclosure mediation; definitions](2A-50-75.md) · 250 words
+- [N.J.S.A. 2A:50-76. Written notice of eligibility to participate](2A-50-76.md) · 182 words
+- [N.J.S.A. 2A:50-77. Participation in mediation](2A-50-77.md) · 115 words
+- [N.J.S.A. 2A:50-78. Certification document; attendance; sanctions, penalties](2A-50-78.md) · 267 words
+- [N.J.S.A. 2A:50-79. Recording of results, publication on website](2A-50-79.md) · 160 words
+- [N.J.S.A. 2A:50-80. "Foreclosure Mediation Fund."](2A-50-80.md) · 222 words
+- [N.J.S.A. 2A:50-81. Findings, declarations](2A-50-81.md) · 286 words
+- [N.J.S.A. 2A:50-82. "New Jersey Foreclosure Counseling Fund" established](2A-50-82.md) · 294 words

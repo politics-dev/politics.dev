@@ -1,0 +1,100 @@
+# N.J.S.A. 56:12
+
+New Jersey Statutes, Title 56. Trade Names, Trade-Marks And Unfair Trade Practices, chapter 12. Code id: `us-nj/statutes`. 96 sections, 21,798 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 56:12-1. Definitions](56-12-1.md) · 153 words
+- [N.J.S.A. 56:12-2. Contracts to be written in simple, clear, understandable and easily readable way](56-12-2.md) · 113 words
+- [N.J.S.A. 56:12-2a. Consumer contracts for services, definition](56-12-2a.md) · 140 words
+- [N.J.S.A. 56:12-2.1. Cost of residential construction permits, disclosure by contractor; violations, penalties](56-12-2.1.md) · 210 words
+- [N.J.S.A. 56:12-3. Failure to comply; liability](56-12-3.md) · 84 words
+- [N.J.S.A. 56:12-4. Class actions; limitation on punitive damages](56-12-4.md) · 40 words
+- [N.J.S.A. 56:12-4.1. Reform or limit of provision of consumer contract by court; findings](56-12-4.1.md) · 149 words
+- [N.J.S.A. 56:12-5. Nonliability conditions](56-12-5.md) · 106 words
+- [N.J.S.A. 56:12-6. Use of specific language](56-12-6.md) · 32 words
+- [N.J.S.A. 56:12-7. Other claims not precluded](56-12-7.md) · 29 words
+- [N.J.S.A. 56:12-8. Opinions on compliance of consumer contracts; review by attorney general; certification; fee](56-12-8.md) · 388 words
+- [N.J.S.A. 56:12-8.2. Power of commissioner of insurance to review and certify insurance contracts; effect on prior certification by Attorney General](56-12-8.2.md) · 51 words
+- [N.J.S.A. 56:12-9. Application to dollar limitation on consumer contracts; nonapplication to real estate or insurance contracts](56-12-9.md) · 28 words
+- [N.J.S.A. 56:12-10. Guidelines](56-12-10.md) · 247 words
+- [N.J.S.A. 56:12-11. Waiver of rights under act; effect of violation of act](56-12-11.md) · 43 words
+- [N.J.S.A. 56:12-12. Injunctions; attorney fees, court costs](56-12-12.md) · 76 words
+- [N.J.S.A. 56:12-13. Severability](56-12-13.md) · 34 words
+- [N.J.S.A. 56:12-14. Short title](56-12-14.md) · 17 words
+- [N.J.S.A. 56:12-15. Consumer contract, warranty, notice or sign; violation of legal right of consumer or responsibility of seller, lessor, etc.; prohibition; exemptions](56-12-15.md) · 170 words
+- [N.J.S.A. 56:12-16. Provision for waiver of rights under act; nullity; statement of provisions void, unenforceable or inapplicable in New Jersey](56-12-16.md) · 86 words
+- [N.J.S.A. 56:12-16.1. Consumer contract relative to motor vehicle; right of consumer to make statements; violations, penalties](56-12-16.1.md) · 215 words
+- [N.J.S.A. 56:12-17. Violations; civil liability to aggrieved consumer; action; termination of contract](56-12-17.md) · 124 words
+- [N.J.S.A. 56:12-18. Act as additional to other rights, remedies and prohibitions](56-12-18.md) · 62 words
+- [N.J.S.A. 56:12-18.1. Motor vehicle dealer, possession, consumer, resale, lease, delete consumer's personal information; violations, penalties; definitions](56-12-18.1.md) · 273 words
+- [N.J.S.A. 56:12-29. Findings, intentions](56-12-29.md) · 155 words
+- [N.J.S.A. 56:12-30. Definitions](56-12-30.md) · 652 words
+- [N.J.S.A. 56:12-31. Report of nonconformity; repairs](56-12-31.md) · 269 words
+- [N.J.S.A. 56:12-32. Refunds](56-12-32.md) · 666 words
+- [N.J.S.A. 56:12-33. Presumption of inability to correct nonconformity; written notification](56-12-33.md) · 670 words
+- [N.J.S.A. 56:12-34. Statement to consumers](56-12-34.md) · 401 words
+- [N.J.S.A. 56:12-34.1. Provision of notice relative to vehicle warranty](56-12-34.1.md) · 371 words
+- [N.J.S.A. 56:12-35. Sale, leasing of returned motor vehicle](56-12-35.md) · 355 words
+- [N.J.S.A. 56:12-36. Informal dispute settlement procedure](56-12-36.md) · 740 words
+- [N.J.S.A. 56:12-37. Dispute resolution](56-12-37.md) · 839 words
+- [N.J.S.A. 56:12-38. Statistics](56-12-38.md) · 133 words
+- [N.J.S.A. 56:12-39. Decision binding](56-12-39.md) · 107 words
+- [N.J.S.A. 56:12-40. Affirmative defense](56-12-40.md) · 76 words
+- [N.J.S.A. 56:12-41. Pleading](56-12-41.md) · 79 words
+- [N.J.S.A. 56:12-42. Attorney, expert fees; cost](56-12-42.md) · 55 words
+- [N.J.S.A. 56:12-43. Use of funds](56-12-43.md) · 31 words
+- [N.J.S.A. 56:12-44. Inherent design defect](56-12-44.md) · 63 words
+- [N.J.S.A. 56:12-45. Proceedings](56-12-45.md) · 36 words
+- [N.J.S.A. 56:12-46. No liability, cause of action](56-12-46.md) · 153 words
+- [N.J.S.A. 56:12-47. No limitation on rights](56-12-47.md) · 24 words
+- [N.J.S.A. 56:12-48. Agreements void](56-12-48.md) · 94 words
+- [N.J.S.A. 56:12-49. Rules, regulations](56-12-49.md) · 45 words
+- [N.J.S.A. 56:12-49.1. Consumer's right to make certain statements; violations, penalties](56-12-49.1.md) · 223 words
+- [N.J.S.A. 56:12-60. Short title](56-12-60.md) · 26 words
+- [N.J.S.A. 56:12-61. Definitions](56-12-61.md) · 825 words
+- [N.J.S.A. 56:12-62. Lease requirements](56-12-62.md) · 1,152 words
+- [N.J.S.A. 56:12-63. Disclosures, addendum](56-12-63.md) · 60 words
+- [N.J.S.A. 56:12-64. Compliance with federal requirements as disclosure](56-12-64.md) · 68 words
+- [N.J.S.A. 56:12-65. Default; death of lessee](56-12-65.md) · 315 words
+- [N.J.S.A. 56:12-66. Appraisal for repair or replacement of parts, or reduced value](56-12-66.md) · 356 words
+- [N.J.S.A. 56:12-67. Credit check on lessee; right to review contract](56-12-67.md) · 235 words
+- [N.J.S.A. 56:12-68. Consumer awareness program](56-12-68.md) · 23 words
+- [N.J.S.A. 56:12-69. Rules and regulations](56-12-69.md) · 30 words
+- [N.J.S.A. 56:12-70. Violations as unlawful practices](56-12-70.md) · 22 words
+- [N.J.S.A. 56:12-71. Definitions](56-12-71.md) · 287 words
+- [N.J.S.A. 56:12-72. Restrictions on subleasing](56-12-72.md) · 79 words
+- [N.J.S.A. 56:12-73. Enforceability of agreements](56-12-73.md) · 25 words
+- [N.J.S.A. 56:12-74. Violations](56-12-74.md) · 22 words
+- [N.J.S.A. 56:12-75. Definitions relative to motorized wheelchairs](56-12-75.md) · 674 words
+- [N.J.S.A. 56:12-76. Manufacturer warranty](56-12-76.md) · 119 words
+- [N.J.S.A. 56:12-77. Repair of nonconformity](56-12-77.md) · 71 words
+- [N.J.S.A. 56:12-78. Manufacturer's responsibility if nonconformity is irreparable](56-12-78.md) · 343 words
+- [N.J.S.A. 56:12-79. Transfer of possession of motorized wheelchair](56-12-79.md) · 100 words
+- [N.J.S.A. 56:12-80. Obtaining a refund](56-12-80.md) · 129 words
+- [N.J.S.A. 56:12-81. Lease not enforced after refund](56-12-81.md) · 35 words
+- [N.J.S.A. 56:12-82. Disclosure of reasons for return](56-12-82.md) · 65 words
+- [N.J.S.A. 56:12-83. Dispute resolution; application, hearing, procedure](56-12-83.md) · 866 words
+- [N.J.S.A. 56:12-84. Consumer's rights not limited; waivers, void, unenforceable](56-12-84.md) · 34 words
+- [N.J.S.A. 56:12-85. Consumer's recovery for damages](56-12-85.md) · 68 words
+- [N.J.S.A. 56:12-86. Rules, regulations](56-12-86.md) · 36 words
+- [N.J.S.A. 56:12-87. Definitions](56-12-87.md) · 1,013 words
+- [N.J.S.A. 56:12-88. Provisions for issuance of service contracts; exemptions](56-12-88.md) · 346 words
+- [N.J.S.A. 56:12-89. Permitted names for service contract providers](56-12-89.md) · 447 words
+- [N.J.S.A. 56:12-90. Assurance of faithful performance required to sell service contracts](56-12-90.md) · 662 words
+- [N.J.S.A. 56:12-91. Appointment of administrator](56-12-91.md) · 97 words
+- [N.J.S.A. 56:12-92. Requirements for issuance of reimbursement insurance policy](56-12-92.md) · 246 words
+- [N.J.S.A. 56:12-93. Contents of service contract](56-12-93.md) · 765 words
+- [N.J.S.A. 56:12-93.1. Service contract for certain leased motor vehicle, maintenance not to exceed cost of vehicle](56-12-93.1.md) · 46 words
+- [N.J.S.A. 56:12-94. Receipt, copy of service contract](56-12-94.md) · 84 words
+- [N.J.S.A. 56:12-95. Records kept by provider; contents](56-12-95.md) · 269 words
+- [N.J.S.A. 56:12-95.1. Regulated entity, disclosure of information, certain](56-12-95.1.md) · 119 words
+- [N.J.S.A. 56:12-95.2. Service contract not offered by public entity, disclosure of information, certain](56-12-95.2.md) · 230 words
+- [N.J.S.A. 56:12-95.3. Service contract, requirement for registering with division, renewal](56-12-95.3.md) · 272 words
+- [N.J.S.A. 56:12-95.4. Publication of non-confidential information, regulated entity registered, required to register](56-12-95.4.md) · 34 words
+- [N.J.S.A. 56:12-95.5. Written, electronic notification of automatic renewal provision](56-12-95.5.md) · 419 words
+- [N.J.S.A. 56:12-96. Violations deemed unlawful practice](56-12-96.md) · 108 words
+- [N.J.S.A. 56:12-97. Definitions relative to direct broadcast satellite and telecommunications service](56-12-97.md) · 117 words
+- [N.J.S.A. 56:12-98. Opting out of contracts without penalty for victims of domestic violence](56-12-98.md) · 168 words
+- [N.J.S.A. 56:12-99. Definitions relative to certain service contracts](56-12-99.md) · 255 words
+- [N.J.S.A. 56:12-100. Opting out of contract under certain circumstances with no fee](56-12-100.md) · 158 words
+- [N.J.S.A. 56:12-101. Violations, penalties](56-12-101.md) · 128 words
+- [N.J.S.A. 56:12-102. Allowing service contracts to be paused, canceled upon service recipients' admission to certain long-term care facilities](56-12-102.md) · 643 words

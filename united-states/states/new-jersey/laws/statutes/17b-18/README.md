@@ -1,0 +1,74 @@
+# N.J.S.A. 17B:18
+
+New Jersey Statutes, Title 17B. Insurance, chapter 18. Code id: `us-nj/statutes`. 70 sections, 13,768 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17B:18-1. Scope of chapter](17B-18-1.md) · 38 words
+- [N.J.S.A. 17B:18-2. Stock insurer defined](17B-18-2.md) · 27 words
+- [N.J.S.A. 17B:18-3. Mutual insurer defined](17B-18-3.md) · 49 words
+- [N.J.S.A. 17B:18-4. Organization of stock or mutual insurer](17B-18-4.md) · 471 words
+- [N.J.S.A. 17B:18-5. Approval of certificate by commissioner; recording and filing](17B-18-5.md) · 170 words
+- [N.J.S.A. 17B:18-6. Stipulations in stock subscriptions and applications](17B-18-6.md) · 123 words
+- [N.J.S.A. 17B:18-7. Certificate of incorporation of mutual insurer; election of directors](17B-18-7.md) · 206 words
+- [N.J.S.A. 17B:18-8. Loan to mutual insurer for organizational expenses](17B-18-8.md) · 133 words
+- [N.J.S.A. 17B:18-10. Election of directors of mutual insurer pursuant to provision in certificate of incorporation](17B-18-10.md) · 83 words
+- [N.J.S.A. 17B:18-11. Nomination of candidates for director](17B-18-11.md) · 227 words
+- [N.J.S.A. 17B:18-12. Death, withdrawal or incapacity of candidates for director](17B-18-12.md) · 125 words
+- [N.J.S.A. 17B:18-13. Qualified voters; "policyholder" defined](17B-18-13.md) · 153 words
+- [N.J.S.A. 17B:18-14. Elections of directors of mutual insurers; procedure, ballots](17B-18-14.md) · 165 words
+- [N.J.S.A. 17B:18-15. Nominations by others than board of directors; notice of election](17B-18-15.md) · 219 words
+- [N.J.S.A. 17B:18-16. Canvass of votes; tie vote](17B-18-16.md) · 153 words
+- [N.J.S.A. 17B:18-17. Report of result of election](17B-18-17.md) · 51 words
+- [N.J.S.A. 17B:18-18. Choosing of directors for mutual life insurers having in excess of ten million policies in force](17B-18-18.md) · 95 words
+- [N.J.S.A. 17B:18-19. Number of directors; appointment of public directors; ex officio directors](17B-18-19.md) · 217 words
+- [N.J.S.A. 17B:18-20. Public directors; carry-overs; appointments; terms; vacancies; powers](17B-18-20.md) · 287 words
+- [N.J.S.A. 17B:18-21. Elected directors; carry-overs; terms; vacancies](17B-18-21.md) · 257 words
+- [N.J.S.A. 17B:18-22. Elected directors; manner of electing](17B-18-22.md) · 51 words
+- [N.J.S.A. 17B:18-23. Qualified voters; "policyholder" for purpose of election defined](17B-18-23.md) · 153 words
+- [N.J.S.A. 17B:18-24. Nomination of candidates; demand by public directors](17B-18-24.md) · 200 words
+- [N.J.S.A. 17B:18-25. Method of electing when no demand is made by public directors](17B-18-25.md) · 699 words
+- [N.J.S.A. 17B:18-26. Method of election when demand is made by public directors that other candidates be nominated](17B-18-26.md) · 1,803 words
+- [N.J.S.A. 17B:18-27. Mailing of ballot; effect](17B-18-27.md) · 53 words
+- [N.J.S.A. 17B:18-28. Filing certificate on number of policies; copy delivered to Chief Justice](17B-18-28.md) · 173 words
+- [N.J.S.A. 17B:18-29. Election of directors in mutual insurer issuing temporary stock](17B-18-29.md) · 76 words
+- [N.J.S.A. 17B:18-30. Proxy voting permitted at elections](17B-18-30.md) · 58 words
+- [N.J.S.A. 17B:18-31. Emergency by-laws](17B-18-31.md) · 133 words
+- [N.J.S.A. 17B:18-32. Failure to adopt emergency by-laws; procedure](17B-18-32.md) · 206 words
+- [N.J.S.A. 17B:18-33. National emergency; succession](17B-18-33.md) · 115 words
+- [N.J.S.A. 17B:18-34. National emergency; relocation of principal place of business](17B-18-34.md) · 67 words
+- [N.J.S.A. 17B:18-37. Definitions; deposit prerequisite to authorization](17B-18-37.md) · 416 words
+- [N.J.S.A. 17B:18-38. Deposits; interest on; substitution of](17B-18-38.md) · 97 words
+- [N.J.S.A. 17B:18-39. Deposits to do business in other jurisdictions](17B-18-39.md) · 166 words
+- [N.J.S.A. 17B:18-39.1. Fees for services of custodian required pursuant to N.J.S.17B:18-37 et seq](17B-18-39.1.md) · 29 words
+- [N.J.S.A. 17B:18-41. Examination before commencing business](17B-18-41.md) · 120 words
+- [N.J.S.A. 17B:18-42. Certificate of authority; when issuable](17B-18-42.md) · 388 words
+- [N.J.S.A. 17B:18-43. Domestic insurers, powers, duties--general corporation law](17B-18-43.md) · 171 words
+- [N.J.S.A. 17B:18-44. Stock of other insurance company](17B-18-44.md) · 111 words
+- [N.J.S.A. 17B:18-45. Authority to acquire, hold and convey real estate](17B-18-45.md) · 90 words
+- [N.J.S.A. 17B:18-46. Limitation on dividends to stockholders](17B-18-46.md) · 146 words
+- [N.J.S.A. 17B:18-47. Increase or decrease of capital stock](17B-18-47.md) · 165 words
+- [N.J.S.A. 17B:18-48. Advertisement of assets to include liabilities](17B-18-48.md) · 146 words
+- [N.J.S.A. 17B:18-49. Cash disbursements to be evidenced by voucher](17B-18-49.md) · 94 words
+- [N.J.S.A. 17B:18-50. Payment of taxes, charges and fees prior to determination of invalidity](17B-18-50.md) · 100 words
+- [N.J.S.A. 17B:18-51. Compensation of directors](17B-18-51.md) · 45 words
+- [N.J.S.A. 17B:18-52. Insurer payments to senior officers restricted](17B-18-52.md) · 365 words
+- [N.J.S.A. 17B:18-53. Reporting amount of stock owned and changes therein by director, officer, and principal stockholders of domestic stock insurers](17B-18-53.md) · 145 words
+- [N.J.S.A. 17B:18-54. Suit for profits realized by director, officer, and principal stockholders](17B-18-54.md) · 262 words
+- [N.J.S.A. 17B:18-55. Limitation on sale of stock by director, officer and principal stockholders](17B-18-55.md) · 119 words
+- [N.J.S.A. 17B:18-56. Stock insurers; change of name, extension of corporate existence or amendment of charter or certificate of incorporation](17B-18-56.md) · 175 words
+- [N.J.S.A. 17B:18-57. Mutual insurers; change of name, extension of corporate existence or amendment of charter or certificate of incorporation](17B-18-57.md) · 294 words
+- [N.J.S.A. 17B:18-58. Mutual insurers; adoption of amended charter or certificate of incorporation](17B-18-58.md) · 98 words
+- [N.J.S.A. 17B:18-59. Mutualization of stock insurers](17B-18-59.md) · 295 words
+- [N.J.S.A. 17B:18-60. Merger and consolidation of stock insurers](17B-18-60.md) · 652 words
+- [N.J.S.A. 17B:18-61. Merger and consolidation of mutual insurers](17B-18-61.md) · 443 words
+- [N.J.S.A. 17B:18-62. "Reinsurance" defined](17B-18-62.md) · 39 words
+- [N.J.S.A. 17B:18-63. Reinsurance of risks](17B-18-63.md) · 19 words
+- [N.J.S.A. 17B:18-64. Prerequisites to reinsurance](17B-18-64.md) · 347 words
+- [N.J.S.A. 17B:18-65. Extended reinsurance](17B-18-65.md) · 53 words
+- [N.J.S.A. 17B:18-65.1. Rules and regulations](17B-18-65.1.md) · 23 words
+- [N.J.S.A. 17B:18-66. Reinsurance pooling](17B-18-66.md) · 43 words
+- [N.J.S.A. 17B:18-67. Short title](17B-18-67.md) · 24 words
+- [N.J.S.A. 17B:18-68. Surplus, capital required](17B-18-68.md) · 176 words
+- [N.J.S.A. 17B:18-69. Temporary waiver of capital, surplus requirements](17B-18-69.md) · 153 words
+- [N.J.S.A. 17B:18-70. Increase in amount of required capital, surplus](17B-18-70.md) · 468 words
+- [N.J.S.A. 17B:18-71. Factors for determination of increase, revision, redetermination](17B-18-71.md) · 227 words
+- [N.J.S.A. 17B:18-72. Suspension, revocation of authority to do business](17B-18-72.md) · 28 words

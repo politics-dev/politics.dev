@@ -1,0 +1,138 @@
+# N.J.S.A. 17B:27
+
+New Jersey Statutes, Title 17B. Insurance, chapter 27. Code id: `us-nj/statutes`. 134 sections, 38,592 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17B:27-26. Definitions and requirements](17B-27-26.md) · 66 words
+- [N.J.S.A. 17B:27-27. Employer, trustee, labor union, association groups](17B-27-27.md) · 74 words
+- [N.J.S.A. 17B:27-28. Other groups as permitted under group life insurance](17B-27-28.md) · 24 words
+- [N.J.S.A. 17B:27-29. Discretionary groups](17B-27-29.md) · 28 words
+- [N.J.S.A. 17B:27-30. Dependents](17B-27-30.md) · 670 words
+- [N.J.S.A. 17B:27-30.1. Benefits provided by group policy to subscriber's child](17B-27-30.1.md) · 426 words
+- [N.J.S.A. 17B:27-30.2. Requirements applicable to State Medicaid](17B-27-30.2.md) · 57 words
+- [N.J.S.A. 17B:27-30.3. Coverage provided by group health plan to subscriber's child](17B-27-30.3.md) · 456 words
+- [N.J.S.A. 17B:27-30.4. Requirements applicable to State Medicaid](17B-27-30.4.md) · 76 words
+- [N.J.S.A. 17B:27-30.5. Coverage for certain dependents until age 31 by group health insurance policy](17B-27-30.5.md) · 1,020 words
+- [N.J.S.A. 17B:27-31. "Employees" defined](17B-27-31.md) · 153 words
+- [N.J.S.A. 17B:27-32. Blanket insurance](17B-27-32.md) · 535 words
+- [N.J.S.A. 17B:27-33. Standard provisions](17B-27-33.md) · 38 words
+- [N.J.S.A. 17B:27-34. Application; statements](17B-27-34.md) · 71 words
+- [N.J.S.A. 17B:27-35. Policy changes](17B-27-35.md) · 59 words
+- [N.J.S.A. 17B:27-36. New entrants](17B-27-36.md) · 35 words
+- [N.J.S.A. 17B:27-36.1. Eligibility for enrollment under policy providing hospital, medical expense benefits](17B-27-36.1.md) · 76 words
+- [N.J.S.A. 17B:27-36.2. Group health insurance, policy, exclusion, rates, terms based on genetic information prohibited](17B-27-36.2.md) · 143 words
+- [N.J.S.A. 17B:27-37. Payment of premiums](17B-27-37.md) · 62 words
+- [N.J.S.A. 17B:27-38. Certificate](17B-27-38.md) · 151 words
+- [N.J.S.A. 17B:27-39. Age limits](17B-27-39.md) · 47 words
+- [N.J.S.A. 17B:27-40. Notice of loss](17B-27-40.md) · 71 words
+- [N.J.S.A. 17B:27-41. Proof of loss](17B-27-41.md) · 142 words
+- [N.J.S.A. 17B:27-42. Forms for proof](17B-27-42.md) · 116 words
+- [N.J.S.A. 17B:27-43. Examination, autopsy](17B-27-43.md) · 59 words
+- [N.J.S.A. 17B:27-44. Time of benefit payment](17B-27-44.md) · 98 words
+- [N.J.S.A. 17B:27-44.2. Health insurer to receive, transmit transactions relative to group policies electronically; standards](17B-27-44.2.md) · 3,191 words
+- [N.J.S.A. 17B:27-45. Beneficiary; direct payment to hospitals and other purveyors of services](17B-27-45.md) · 239 words
+- [N.J.S.A. 17B:27-46. Time limits, suits](17B-27-46.md) · 74 words
+- [N.J.S.A. 17B:27-46.1a. Reconstructive breast surgery; benefits](17B-27-46.1a.md) · 155 words
+- [N.J.S.A. 17B:27-46.1b. Group health insurance policies](17B-27-46.1b.md) · 136 words
+- [N.J.S.A. 17B:27-46.1c. Benefits for purchase of blood products, infusion equipment](17B-27-46.1c.md) · 187 words
+- [N.J.S.A. 17B:27-46.1d. Commercial health insurer benefits for preexisting condition](17B-27-46.1d.md) · 159 words
+- [N.J.S.A. 17B:27-46.1e. Group health insurance policy to pay benefits for treatment of Wilm's tumor](17B-27-46.1e.md) · 71 words
+- [N.J.S.A. 17B:27-46.1f. Group health insurance policy, mammogram examination benefits](17B-27-46.1f.md) · 327 words
+- [N.J.S.A. 17B:27-46.1g. .Group health insurance policy, benefits for "off-label" drugs required](17B-27-46.1g.md) · 286 words
+- [N.J.S.A. 17B:27-46.1h. Group health insurer, benefits for health promotion](17B-27-46.1h.md) · 725 words
+- [N.J.S.A. 17B:27-46.1i. Requirements for group health insurer providing benefits for pharmacy services](17B-27-46.1i.md) · 606 words
+- [N.J.S.A. 17B:27-46.1j. Benefits for certain cancer treatments](17B-27-46.1j.md) · 180 words
+- [N.J.S.A. 17B:27-46.1k. Coverage for birth and natal care; group insurance policy](17B-27-46.1k.md) · 292 words
+- [N.J.S.A. 17B:27-46.1l. Group health insurance policy, child screening, blood lead, hearing loss; immunizations](17B-27-46.1l.md) · 439 words
+- [N.J.S.A. 17B:27-46.1m. Coverage, diabetes treatment, group health insurance policy](17B-27-46.1m.md) · 627 words
+- [N.J.S.A. 17B:27-46.1n. Group health insurance policy, Pap smear benefits](17B-27-46.1n.md) · 170 words
+- [N.J.S.A. 17B:27-46.1o. Group health insurance policy, prostate cancer testing](17B-27-46.1o.md) · 161 words
+- [N.J.S.A. 17B:27-46.1p. Coverage for minimum inpatient care following mastectomy by group policy](17B-27-46.1p.md) · 244 words
+- [N.J.S.A. 17B:27-46.1q. Applicability of Health Care Quality Act](17B-27-46.1q.md) · 74 words
+- [N.J.S.A. 17B:27-46.1r. Coverage for treatment of inherited metabolic diseases by group health insurance policy](17B-27-46.1r.md) · 263 words
+- [N.J.S.A. 17B:27-46.1s. Group health insurer to cover certain audiology, speech-language pathology services](17B-27-46.1s.md) · 137 words
+- [N.J.S.A. 17B:27-46.1t. Coverage for treatment of domestic violence injuries by group health insurance policy](17B-27-46.1t.md) · 103 words
+- [N.J.S.A. 17B:27-46.1u. Coverage for certain dental procedures for the severely disabled or child age five or under by group health insurance policy](17B-27-46.1u.md) · 180 words
+- [N.J.S.A. 17B:27-46.1v. Group health insurers to provide coverage for mental health conditions, substance use disorders; collaborative care model](17B-27-46.1v.md) · 436 words
+- [N.J.S.A. 17B:27-46.1w. Coverage for hemophilia services by group health insurers](17B-27-46.1w.md) · 83 words
+- [N.J.S.A. 17B:27-46.1x. Group health insurance policy to provide coverage for treatment of infertility](17B-27-46.1x.md) · 913 words
+- [N.J.S.A. 17B:27-46.1y. Group policy to provide coverage for colorectal cancer screening](17B-27-46.1y.md) · 207 words
+- [N.J.S.A. 17B:27-46.1z. Group health insurer prescription drug plans to cover certain infant formulas](17B-27-46.1z.md) · 179 words
+- [N.J.S.A. 17B:27-46.1aa. Policy issued under Chapter 27 of Title 17B required to cover certain out-of-network services](17B-27-46.1aa.md) · 70 words
+- [N.J.S.A. 17B:27-46.1bb. Group health insurer to offer coverage for domestic partner](17B-27-46.1bb.md) · 113 words
+- [N.J.S.A. 17B:27-46.1cc. Group health insurance policy, high deductible, coverage for preventive care](17B-27-46.1cc.md) · 190 words
+- [N.J.S.A. 17B:27-46.1dd. Group health insurance policy, high deductible, deductible inapplicable, certain circumstances](17B-27-46.1dd.md) · 165 words
+- [N.J.S.A. 17B:27-46.1ee. Group health insurers, coverage for contraceptives](17B-27-46.1ee.md) · 505 words
+- [N.J.S.A. 17B:27-46.1ff. Group health insurance policies to provide benefits for orthotic and prosthetic appliances](17B-27-46.1ff.md) · 296 words
+- [N.J.S.A. 17B:27-46.1gg. Group health insurance policy to provide coverage for hearing aids, cochlear implant for covered persons](17B-27-46.1gg.md) · 223 words
+- [N.J.S.A. 17B:27-46.1hh. Group health insurance policy to provide installment payments to obstetrical provider for maternity services](17B-27-46.1hh.md) · 144 words
+- [N.J.S.A. 17B:27-46.1ii. Group health insurance policy to provide benefits for treatment of autism or other developmental disability](17B-27-46.1ii.md) · 723 words
+- [N.J.S.A. 17B:27-46.1jj. Group health insurance policy to provide coverage for oral anticancer medications](17B-27-46.1jj.md) · 220 words
+- [N.J.S.A. 17B:27-46.1kk. Group health insurance policy to provide coverage for sickle cell anemia](17B-27-46.1kk.md) · 153 words
+- [N.J.S.A. 17B:27-46.1ll. Group health insurer to provide coverage for prescription eye drops](17B-27-46.1ll.md) · 181 words
+- [N.J.S.A. 17B:27-46.1mm. Group health insurance policy, contract, coverage for synchronization of prescribed medications](17B-27-46.1mm.md) · 269 words
+- [N.J.S.A. 17B:27-46.1nn. Group health insurance to provide benefits for treatment of substance use disorder](17B-27-46.1nn.md) · 1,259 words
+- [N.J.S.A. 17B:27-46.1oo. Group health insurance policy to provide coverage regardless of gender identity, expression](17B-27-46.1oo.md) · 515 words
+- [N.J.S.A. 17B:27-46.1pp. Group health insurance policy to cover digital tomosynthesis of the breast](17B-27-46.1pp.md) · 179 words
+- [N.J.S.A. 17B:27-46.1qq. Group health insurance policy to provide coverage for donated human breast milk](17B-27-46.1qq.md) · 348 words
+- [N.J.S.A. 17B:27-46.1rr. Group health insurance policy to provide coverage for standard fertility preservation services](17B-27-46.1rr.md) · 327 words
+- [N.J.S.A. 17B:27-46.1ss. Group health insurer to provide coverage for breastfeeding support](17B-27-46.1ss.md) · 1,224 words
+- [N.J.S.A. 17B:27-46.1tt. Group health insurer policy to cover preventive services](17B-27-46.1tt.md) · 560 words
+- [N.J.S.A. 17B:27-46.1uu. Group health insurance policy to provide certain coverage for prescription drugs](17B-27-46.1uu.md) · 85 words
+- [N.J.S.A. 17B:27-46.1vv. Group health insurance policy to cover adolescent depression screenings](17B-27-46.1vv.md) · 195 words
+- [N.J.S.A. 17B:27-46.1ww. Group health insurance policy, coverage, epinephrine auto-injector device](17B-27-46.1ww.md) · 285 words
+- [N.J.S.A. 17B:27-46.1xx. Group health insurance policy, coverage, prescription asthma inhaler](17B-27-46.1xx.md) · 293 words
+- [N.J.S.A. 17B:27-46.1yy. Biomarker precision medical testing coverage, group health insurance policies](17B-27-46.1yy.md) · 529 words
+- [N.J.S.A. 17B:27-46.1zz. Group health insurance policy, HIV preexposure prophylaxis, HIV postexposure prophylaxis](17B-27-46.1zz.md) · 523 words
+- [N.J.S.A. 17B:27-46.1aaa. Benefits provided under group health policies](17B-27-46.1aaa.md) · 304 words
+- [N.J.S.A. 17B:27-46.2. Second surgical opinions; definitions](17B-27-46.2.md) · 147 words
+- [N.J.S.A. 17B:27-46.3. Group insurance policies; provision of program on request](17B-27-46.3.md) · 77 words
+- [N.J.S.A. 17B:27-46.4. Payment for second surgical opinion services](17B-27-46.4.md) · 96 words
+- [N.J.S.A. 17B:27-46.5. Third surgical opinion](17B-27-46.5.md) · 33 words
+- [N.J.S.A. 17B:27-46.6. Reduction of benefits where no second opinion obtained](17B-27-46.6.md) · 83 words
+- [N.J.S.A. 17B:27-46.7. Permissible benefit exclusions](17B-27-46.7.md) · 43 words
+- [N.J.S.A. 17B:27-46.8. Payment for opinion services of physician](17B-27-46.8.md) · 35 words
+- [N.J.S.A. 17B:27-46.9. Application of act](17B-27-46.9.md) · 19 words
+- [N.J.S.A. 17B:27-46.10. Group health insurance policy to cover newborn home care visitation](17B-27-46.10.md) · 584 words
+- [N.J.S.A. 17B:27-47. Group health or blanket insurance--provisions as favorable; policies issued outside State](17B-27-47.md) · 114 words
+- [N.J.S.A. 17B:27-48. Exceptions in same type as benefits](17B-27-48.md) · 25 words
+- [N.J.S.A. 17B:27-49. Filing of forms](17B-27-49.md) · 305 words
+- [N.J.S.A. 17B:27-50. Reimbursement for service of physician or practicing psychologist](17B-27-50.md) · 513 words
+- [N.J.S.A. 17B:27-50.1. Severability](17B-27-50.1.md) · 56 words
+- [N.J.S.A. 17B:27-51. Reimbursement for optometric service](17B-27-51.md) · 78 words
+- [N.J.S.A. 17B:27-51.1. Reimbursement for service of chiropractor](17B-27-51.1.md) · 92 words
+- [N.J.S.A. 17B:27-51.1a. Group health insurance benefits for certain nursing services](17B-27-51.1a.md) · 202 words
+- [N.J.S.A. 17B:27-51.2. Legislative findings and declarations](17B-27-51.2.md) · 89 words
+- [N.J.S.A. 17B:27-51.3. Definitions](17B-27-51.3.md) · 307 words
+- [N.J.S.A. 17B:27-51.4. Home health care; requirement for coverage](17B-27-51.4.md) · 42 words
+- [N.J.S.A. 17B:27-51.5. Benefits](17B-27-51.5.md) · 92 words
+- [N.J.S.A. 17B:27-51.6. Direct reimbursement to home health care providers](17B-27-51.6.md) · 33 words
+- [N.J.S.A. 17B:27-51.7. Regulations](17B-27-51.7.md) · 29 words
+- [N.J.S.A. 17B:27-51.8. Policy provision for reimbursement of dental services; payment regardless of discipline of provider](17B-27-51.8.md) · 109 words
+- [N.J.S.A. 17B:27-51.9. Application to policy or contract not limited to reimbursement of specific types of duly licensed health care professionals other than dentists](17B-27-51.9.md) · 50 words
+- [N.J.S.A. 17B:27-51.10. Renewal date; policy with reservation of right to change premium](17B-27-51.10.md) · 41 words
+- [N.J.S.A. 17B:27-51.10a. Alternative dental coverage; original coverage restricted to limited number of providers](17B-27-51.10a.md) · 94 words
+- [N.J.S.A. 17B:27-51.10b. Employer contribution](17B-27-51.10b.md) · 49 words
+- [N.J.S.A. 17B:27-51.10c. Rules and regulations](17B-27-51.10c.md) · 47 words
+- [N.J.S.A. 17B:27-51.11. Definitions](17B-27-51.11.md) · 148 words
+- [N.J.S.A. 17B:27-51.12. Total disability of employee or member; continuation under group policy; conditions](17B-27-51.12.md) · 559 words
+- [N.J.S.A. 17B:27-51.13. Inapplicability to policy without right of insurer to terminate without consent of insured](17B-27-51.13.md) · 30 words
+- [N.J.S.A. 17B:27-51.14. Insurer provide health benefits plan, aggregate benefits](17B-27-51.14.md) · 306 words
+- [N.J.S.A. 17B:27-52. Group life and health--package policies](17B-27-52.md) · 96 words
+- [N.J.S.A. 17B:27-53. Group life and health--rate reductions and application of dividends; excess over employer's cost](17B-27-53.md) · 136 words
+- [N.J.S.A. 17B:27-54. Application of provisions; definitions](17B-27-54.md) · 1,059 words
+- [N.J.S.A. 17B:27-60. Written certification of creditable coverage under COBRA](17B-27-60.md) · 122 words
+- [N.J.S.A. 17B:27-61. Affiliation period imposed by HMO](17B-27-61.md) · 56 words
+- [N.J.S.A. 17B:27-62. Permission to enroll for group coverage](17B-27-62.md) · 206 words
+- [N.J.S.A. 17B:27-63. Dependent special enrollment period](17B-27-63.md) · 204 words
+- [N.J.S.A. 17B:27-64. Rules for eligibility, health status-related factors prohibited](17B-27-64.md) · 105 words
+- [N.J.S.A. 17B:27-65. Premiums, contributions regulated](17B-27-65.md) · 130 words
+- [N.J.S.A. 17B:27-66. Renewal of coverage; exceptions](17B-27-66.md) · 513 words
+- [N.J.S.A. 17B:27-67. Modification of coverage](17B-27-67.md) · 25 words
+- [N.J.S.A. 17B:27-68. Conditions for issuance, delivery of group life insurance](17B-27-68.md) · 2,146 words
+- [N.J.S.A. 17B:27-69. Conditions for issuance, delivery of group life insurance to groups not included in C.17B:27-68](17B-27-69.md) · 217 words
+- [N.J.S.A. 17B:27-70. Written notice to prospective insureds of noncompliance with C.17B:27-68; definitions](17B-27-70.md) · 257 words
+- [N.J.S.A. 17B:27-71. Extension to dependents of group life insurance policy](17B-27-71.md) · 254 words
+- [N.J.S.A. 17B:27-72. Required provisions for delivery, issuance of group life insurance policy](17B-27-72.md) · 2,073 words
+- [N.J.S.A. 17B:27-73. Issuance, delivery of individual policy of life insurance](17B-27-73.md) · 197 words
+- [N.J.S.A. 17B:27-74. Filing of form required for delivery, issuance of group life insurance](17B-27-74.md) · 285 words
+- [N.J.S.A. 17B:27-75. Payment of benefits](17B-27-75.md) · 509 words

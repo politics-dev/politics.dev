@@ -1,0 +1,42 @@
+# N.J.S.A. 52:27EE
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 27EE. Code id: `us-nj/statutes`. 38 sections, 8,710 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:27EE-12. Definitions](52-27EE-12.md) · 333 words
+- [N.J.S.A. 52:27EE-21. Dispute settlement office; established](52-27EE-21.md) · 20 words
+- [N.J.S.A. 52:27EE-22. Dispute settlement office; services](52-27EE-22.md) · 321 words
+- [N.J.S.A. 52:27EE-23. Dispute settlement office; transfer of functions](52-27EE-23.md) · 103 words
+- [N.J.S.A. 52:27EE-26. Office of Corrections Ombudsperson; transfer of functions](52-27EE-26.md) · 662 words
+- [N.J.S.A. 52:27EE-27. Corrections Ombudsperson; jurisdiction](52-27EE-27.md) · 64 words
+- [N.J.S.A. 52:27EE-28. Corrections Ombudsperson; duties](52-27EE-28.md) · 485 words
+- [N.J.S.A. 52:27EE-28.1. Investigations of inmate complaints](52-27EE-28.1.md) · 648 words
+- [N.J.S.A. 52:27EE-28.2. Inspections of State correctional facilities](52-27EE-28.2.md) · 485 words
+- [N.J.S.A. 52:27EE-28.3. Access to facilities, records](52-27EE-28.3.md) · 692 words
+- [N.J.S.A. 52:27EE-28.4. Correspondence, communication confidential, protected](52-27EE-28.4.md) · 319 words
+- [N.J.S.A. 52:27EE-28.5. Prohibited actions](52-27EE-28.5.md) · 113 words
+- [N.J.S.A. 52:27EE-28.6. Advisory board](52-27EE-28.6.md) · 97 words
+- [N.J.S.A. 52:27EE-29. Division of Mental Health Advocacy; established](52-27EE-29.md) · 82 words
+- [N.J.S.A. 52:27EE-30. Division of Mental Health Advocacy; objective; duties](52-27EE-30.md) · 137 words
+- [N.J.S.A. 52:27EE-31. Division of Mental Health Advocacy; class actions](52-27EE-31.md) · 90 words
+- [N.J.S.A. 52:27EE-32. Division of Mental Health Advocacy; legal representation; medical consultation](52-27EE-32.md) · 57 words
+- [N.J.S.A. 52:27EE-33. Division of Mental Health Advocacy; eligibility for services](52-27EE-33.md) · 206 words
+- [N.J.S.A. 52:27EE-34. Division of Mental Health Advocacy; financial status of client; investigation](52-27EE-34.md) · 82 words
+- [N.J.S.A. 52:27EE-35. Division of Mental Health Advocacy; staff](52-27EE-35.md) · 246 words
+- [N.J.S.A. 52:27EE-36. Division of Mental Health Advocacy; status of staff](52-27EE-36.md) · 70 words
+- [N.J.S.A. 52:27EE-37. Division of Mental Health Advocacy; transfer of functions](52-27EE-37.md) · 106 words
+- [N.J.S.A. 52:27EE-46. Division of Rate Counsel; established](52-27EE-46.md) · 93 words
+- [N.J.S.A. 52:27EE-47. Director of the Division of Rate Counsel; staff](52-27EE-47.md) · 125 words
+- [N.J.S.A. 52:27EE-48. Division of Rate Counsel; jurisdiction](52-27EE-48.md) · 461 words
+- [N.J.S.A. 52:27EE-49. Division of Rate Counsel; intent](52-27EE-49.md) · 141 words
+- [N.J.S.A. 52:27EE-50. Division of Rate Counsel; required notices to the division](52-27EE-50.md) · 152 words
+- [N.J.S.A. 52:27EE-51. Division of Rate Counsel; public notices of certain consumer insurance rate increases](52-27EE-51.md) · 320 words
+- [N.J.S.A. 52:27EE-52. Division of Rate Counsel; payment of expenses of division; annual utility assessment](52-27EE-52.md) · 276 words
+- [N.J.S.A. 52:27EE-53. Division of Rate Counsel; payment of expenses of division; annual insurance assessment](52-27EE-53.md) · 225 words
+- [N.J.S.A. 52:27EE-54. Division of Rate Counsel; transfer of powers and duties](52-27EE-54.md) · 107 words
+- [N.J.S.A. 52:27EE-55. Division of Rate Counsel; right to intervene in federal proceedings](52-27EE-55.md) · 50 words
+- [N.J.S.A. 52:27EE-61. Division of Elder Advocacy; established](52-27EE-61.md) · 97 words
+- [N.J.S.A. 52:27EE-62. Division of Elder Advocacy; jurisdiction](52-27EE-62.md) · 34 words
+- [N.J.S.A. 52:27EE-63. Division of Elder Advocacy; powers and duties](52-27EE-63.md) · 93 words
+- [N.J.S.A. 52:27EE-64. Division of Elder Advocacy; additional powers and duties](52-27EE-64.md) · 228 words
+- [N.J.S.A. 52:27EE-65. Ombudsperson for the Institutionalized Elderly; transfer to Department of the Treasury](52-27EE-65.md) · 207 words
+- [N.J.S.A. 52:27EE-86. Department of the Public Advocate abolished](52-27EE-86.md) · 683 words

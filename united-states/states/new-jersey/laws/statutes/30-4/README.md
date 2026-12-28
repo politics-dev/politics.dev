@@ -1,0 +1,478 @@
+# N.J.S.A. 30:4
+
+New Jersey Statutes, Title 30. Institutions And Agencies, chapter 4. Code id: `us-nj/statutes`. 474 sections, 100,791 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 30:4-1. Boards of trustees; appointment; terms; vacancies; removal; compensation; organization](30-4-1.md) · 556 words
+- [N.J.S.A. 30:4-1.1. Boards of trustees; powers and duties](30-4-1.1.md) · 506 words
+- [N.J.S.A. 30:4-2. Principal office of each board](30-4-2.md) · 41 words
+- [N.J.S.A. 30:4-3. Institutional officers and employees](30-4-3.md) · 104 words
+- [N.J.S.A. 30:4-3.1. Residency requirement](30-4-3.1.md) · 152 words
+- [N.J.S.A. 30:4-3.2. Working test period and job training program](30-4-3.2.md) · 67 words
+- [N.J.S.A. 30:4-3.3. Qualified residents; insufficient number](30-4-3.3.md) · 47 words
+- [N.J.S.A. 30:4-3.4. Definitions](30-4-3.4.md) · 98 words
+- [N.J.S.A. 30:4-3.5. Criminal history record checks](30-4-3.5.md) · 755 words
+- [N.J.S.A. 30:4-3.6. Fingerprinting](30-4-3.6.md) · 101 words
+- [N.J.S.A. 30:4-3.7. Written notice; hearing](30-4-3.7.md) · 226 words
+- [N.J.S.A. 30:4-3.8. Report](30-4-3.8.md) · 77 words
+- [N.J.S.A. 30:4-3.9. Rules, regulations](30-4-3.9.md) · 39 words
+- [N.J.S.A. 30:4-3.10. Cost-bearing by Department of Human Services](30-4-3.10.md) · 28 words
+- [N.J.S.A. 30:4-3.11. Requirements for corrections officer](30-4-3.11.md) · 105 words
+- [N.J.S.A. 30:4-3.11a. Applicability of "45-day" rule for violation of internal rules to State corrections officers](30-4-3.11a.md) · 196 words
+- [N.J.S.A. 30:4-3.12. Definitions relative to employees of State psychiatric hospitals](30-4-3.12.md) · 97 words
+- [N.J.S.A. 30:4-3.13. Staff member not to supervise immediate family member](30-4-3.13.md) · 30 words
+- [N.J.S.A. 30:4-3.14. Notification of outside employment of staff member](30-4-3.14.md) · 189 words
+- [N.J.S.A. 30:4-3.15. Definitions relative to reporting patient abuse, professional misconduct](30-4-3.15.md) · 113 words
+- [N.J.S.A. 30:4-3.16. Report of abuse of patient](30-4-3.16.md) · 179 words
+- [N.J.S.A. 30:4-3.17. Report of professional misconduct](30-4-3.17.md) · 121 words
+- [N.J.S.A. 30:4-3.18. Patient abuse, professional misconduct reporting program](30-4-3.18.md) · 477 words
+- [N.J.S.A. 30:4-3.19. Disclosure of name of person reporting patient abuse, professional misconduct; prohibited; immunity](30-4-3.19.md) · 101 words
+- [N.J.S.A. 30:4-3.20. Failure to report, penalty](30-4-3.20.md) · 99 words
+- [N.J.S.A. 30:4-3.21. Regulations](30-4-3.21.md) · 28 words
+- [N.J.S.A. 30:4-3.22. State psychiatric hospital to conduct public meetings](30-4-3.22.md) · 299 words
+- [N.J.S.A. 30:4-3.23. Definitions relative to State psychiatric hospitals](30-4-3.23.md) · 163 words
+- [N.J.S.A. 30:4-3.24. Reporting system for physical assaults, unexpected deaths at State psychiatric hospitals](30-4-3.24.md) · 131 words
+- [N.J.S.A. 30:4-3.25. Notification relative to certain deaths](30-4-3.25.md) · 65 words
+- [N.J.S.A. 30:4-3.26. Rules, regulations](30-4-3.26.md) · 27 words
+- [N.J.S.A. 30:4-3.27. Drug testing required for certain State employees at psychiatric hospitals, developmental centers](30-4-3.27.md) · 600 words
+- [N.J.S.A. 30:4-4. Management and authority vested in chief executive officers](30-4-4.md) · 39 words
+- [N.J.S.A. 30:4-4a. Reference to board of managers as reference to chief executive officer](30-4-4a.md) · 39 words
+- [N.J.S.A. 30:4-4.1. Requirements for internship in public hospital](30-4-4.1.md) · 75 words
+- [N.J.S.A. 30:4-5. Responsibility of executive officer](30-4-5.md) · 76 words
+- [N.J.S.A. 30:4-6. Duties of chief executive officer](30-4-6.md) · 103 words
+- [N.J.S.A. 30:4-6.1. Prosecutor notified by institution or parole board of inmate release; process](30-4-6.1.md) · 221 words
+- [N.J.S.A. 30:4-6.2. "Prisoner Reentry Commission."](30-4-6.2.md) · 666 words
+- [N.J.S.A. 30:4-7. Hospitalization of inmates](30-4-7.md) · 44 words
+- [N.J.S.A. 30:4-7.1. Provision for health, safety, and welfare of patients who are incapacitated, residents](30-4-7.1.md) · 138 words
+- [N.J.S.A. 30:4-7.2. Consent for treatment for certain patients, inmates, residents or juveniles](30-4-7.2.md) · 270 words
+- [N.J.S.A. 30:4-7.3. Authority to consent to emergency treatment](30-4-7.3.md) · 77 words
+- [N.J.S.A. 30:4-7.4. Notice of required treatment to parent, guardian](30-4-7.4.md) · 119 words
+- [N.J.S.A. 30:4-7.5. Exemption from personal liability for chief executive officer, regional administrator](30-4-7.5.md) · 48 words
+- [N.J.S.A. 30:4-7.6. Construction of act relative to healing by prayer](30-4-7.6.md) · 78 words
+- [N.J.S.A. 30:4-7.7. Definitions relative to testing of blood of patients at State psychiatric facilities](30-4-7.7.md) · 53 words
+- [N.J.S.A. 30:4-7.8. Blood testing required upon admission; information; guidelines for treatment](30-4-7.8.md) · 176 words
+- [N.J.S.A. 30:4-7.9. Rules, regulations](30-4-7.9.md) · 31 words
+- [N.J.S.A. 30:4-7.10. Actions to ensure compliance](30-4-7.10.md) · 55 words
+- [N.J.S.A. 30:4-8. Isolation or quarantine of inmates having communicable disease](30-4-8.md) · 145 words
+- [N.J.S.A. 30:4-8.1. Attendance of prisoners at bedside or funeral of dying or deceased relative](30-4-8.1.md) · 132 words
+- [N.J.S.A. 30:4-8.2. Rules and regulations concerning attendance at bedside or funeral](30-4-8.2.md) · 101 words
+- [N.J.S.A. 30:4-8.3. Correspondence of inmates of state and county penal and correctional institutions; language](30-4-8.3.md) · 41 words
+- [N.J.S.A. 30:4-8.4. Rules and regulations for each penal and correctional institution; promulgation and publication](30-4-8.4.md) · 101 words
+- [N.J.S.A. 30:4-8.5. Furnishing to new arrivals; explanation to non-English speaking prisoners](30-4-8.5.md) · 92 words
+- [N.J.S.A. 30:4-8.6. Assignment of inmates in proximity to family](30-4-8.6.md) · 29 words
+- [N.J.S.A. 30:4-8.7. Incarceration of female inmates](30-4-8.7.md) · 39 words
+- [N.J.S.A. 30:4-8.9. Defendant advised of child support orders, judgments](30-4-8.9.md) · 94 words
+- [N.J.S.A. 30:4-8.10. Posting of change in visitation privileges on website](30-4-8.10.md) · 122 words
+- [N.J.S.A. 30:4-8.11. "Private correctional facility" defined](30-4-8.11.md) · 58 words
+- [N.J.S.A. 30:4-8.12. Telephone service contracts for inmates](30-4-8.12.md) · 308 words
+- [N.J.S.A. 30:4-8.13. Availability of collect call system for inmates](30-4-8.13.md) · 150 words
+- [N.J.S.A. 30:4-8.14. Rules, regulations](30-4-8.14.md) · 53 words
+- [N.J.S.A. 30:4-8.15. Findings, declarations](30-4-8.15.md) · 140 words
+- [N.J.S.A. 30:4-8.16. Definitions](30-4-8.16.md) · 184 words
+- [N.J.S.A. 30:4-9. Residence at institution; maintenance](30-4-9.md) · 52 words
+- [N.J.S.A. 30:4-10. Maintenance of personnel](30-4-10.md) · 45 words
+- [N.J.S.A. 30:4-11. Offices may be changed or abolished](30-4-11.md) · 64 words
+- [N.J.S.A. 30:4-12. Bond may be required](30-4-12.md) · 67 words
+- [N.J.S.A. 30:4-13. Discharge of unclassified employees](30-4-13.md) · 81 words
+- [N.J.S.A. 30:4-14. Police officers for Department of Human Services; powers; appointment](30-4-14.md) · 260 words
+- [N.J.S.A. 30:4-14.1. Authorization required to carry firearm](30-4-14.1.md) · 37 words
+- [N.J.S.A. 30:4-14.2. Training requirements for Human Services police officers](30-4-14.2.md) · 342 words
+- [N.J.S.A. 30:4-15. Commissaries for sale of commodities to inmates, visitors and personnel](30-4-15.md) · 86 words
+- [N.J.S.A. 30:4-15.1. Collection of "VCCB Surcharge" by commissary in correctional facility](30-4-15.1.md) · 134 words
+- [N.J.S.A. 30:4-16. Liability in law action](30-4-16.md) · 127 words
+- [N.J.S.A. 30:4-16.1. Acceptance and use of gifts, legacies and bequests authorized; refunding bond by chief executive officer](30-4-16.1.md) · 147 words
+- [N.J.S.A. 30:4-16.2. Frivolous lawsuits filed by inmates; determination, recovery of costs, fees; forfeiture of time credits](30-4-16.2.md) · 108 words
+- [N.J.S.A. 30:4-16.3. Waiver of filing fee; part payment](30-4-16.3.md) · 332 words
+- [N.J.S.A. 30:4-16.4. Disposition of monies derived from judgment](30-4-16.4.md) · 90 words
+- [N.J.S.A. 30:4-16.5. Definitions relative to civil actions by inmates](30-4-16.5.md) · 33 words
+- [N.J.S.A. 30:4-16.6. Provision of prescription medications to certain incarcerated persons](30-4-16.6.md) · 507 words
+- [N.J.S.A. 30:4-17. Acquisition of lands for state institutions](30-4-17.md) · 100 words
+- [N.J.S.A. 30:4-19. Acquisition of additional real estate for certain juvenile institutions not owned by state](30-4-19.md) · 133 words
+- [N.J.S.A. 30:4-20. Sale of surplus state hospital lands](30-4-20.md) · 220 words
+- [N.J.S.A. 30:4-21. Sale of old deaf school](30-4-21.md) · 95 words
+- [N.J.S.A. 30:4-22. Sale of Kearny home for disabled soldiers](30-4-22.md) · 150 words
+- [N.J.S.A. 30:4-24. General principles, applicability](30-4-24.md) · 443 words
+- [N.J.S.A. 30:4-24.1. Civil rights and medical care for mentally ill](30-4-24.1.md) · 82 words
+- [N.J.S.A. 30:4-24.2. Rights of patients](30-4-24.2.md) · 1,358 words
+- [N.J.S.A. 30:4-24.3. Confidentiality; exceptions](30-4-24.3.md) · 343 words
+- [N.J.S.A. 30:4-24.3a. Submission of certain mental health records required](30-4-24.3a.md) · 99 words
+- [N.J.S.A. 30:4-24.4. Written reports accounting for expenditures](30-4-24.4.md) · 54 words
+- [N.J.S.A. 30:4-24.5. Study of management and handling of moneys; regulations](30-4-24.5.md) · 40 words
+- [N.J.S.A. 30:4-25.1. Definitions; classes for application for admission to functional services](30-4-25.1.md) · 526 words
+- [N.J.S.A. 30:4-25.2. Application for determination of eligibility](30-4-25.2.md) · 187 words
+- [N.J.S.A. 30:4-25.3. Determination of eligibility](30-4-25.3.md) · 102 words
+- [N.J.S.A. 30:4-25.4. Issuance of statement of eligibility](30-4-25.4.md) · 143 words
+- [N.J.S.A. 30:4-25.5. Court order for care and custody of eligible minors](30-4-25.5.md) · 79 words
+- [N.J.S.A. 30:4-25.6. Admission to functional services; alternative services](30-4-25.6.md) · 81 words
+- [N.J.S.A. 30:4-25.7. Provision for health, safety, welfare, etc., of persons admitted](30-4-25.7.md) · 59 words
+- [N.J.S.A. 30:4-25.8. Maintenance of contact and consultation with parents or guardians of persons admitted](30-4-25.8.md) · 166 words
+- [N.J.S.A. 30:4-25.9. Conditions of eligibility for functional services participation](30-4-25.9.md) · 328 words
+- [N.J.S.A. 30:4-25.9a. Required notifications](30-4-25.9a.md) · 253 words
+- [N.J.S.A. 30:4-25.10. Short title](30-4-25.10.md) · 17 words
+- [N.J.S.A. 30:4-25.11. Application for determination of eligibility for services to developmentally disabled](30-4-25.11.md) · 312 words
+- [N.J.S.A. 30:4-25.12. Entry into cooperative agreements by departments](30-4-25.12.md) · 77 words
+- [N.J.S.A. 30:4-25.13. Definitions relative to certain Division of Developmental Disabilities facilities](30-4-25.13.md) · 108 words
+- [N.J.S.A. 30:4-25.14. Admission to MSU by court orders](30-4-25.14.md) · 38 words
+- [N.J.S.A. 30:4-25.15. Procedures prior to admission to MSU](30-4-25.15.md) · 273 words
+- [N.J.S.A. 30:4-25.16. Actions of the court relative to admission to MSU](30-4-25.16.md) · 151 words
+- [N.J.S.A. 30:4-25.17. Court review of order every six months, possible actions](30-4-25.17.md) · 199 words
+- [N.J.S.A. 30:4-25.18. Release from MSU](30-4-25.18.md) · 128 words
+- [N.J.S.A. 30:4-25.19. Construction of act relative to commitment to functional services](30-4-25.19.md) · 57 words
+- [N.J.S.A. 30:4-25.20. Single process for determining eligibility for services for individuals with developmental disabilities](30-4-25.20.md) · 201 words
+- [N.J.S.A. 30:4-25.21. Cooperative agreements](30-4-25.21.md) · 30 words
+- [N.J.S.A. 30:4-25.22. Construction of act relative to P.L.2012, c.16](30-4-25.22.md) · 15 words
+- [N.J.S.A. 30:4-25.23. Construction of act](30-4-25.23.md) · 64 words
+- [N.J.S.A. 30:4-25.24. Maximum respite care service hours, Department of Children and Families](30-4-25.24.md) · 302 words
+- [N.J.S.A. 30:4-27.1. Findings, declarations](30-4-27.1.md) · 558 words
+- [N.J.S.A. 30:4-27.2. Definitions](30-4-27.2.md) · 1,727 words
+- [N.J.S.A. 30:4-27.3. Involuntary commitment to treatment](30-4-27.3.md) · 92 words
+- [N.J.S.A. 30:4-27.3a. Joint study, Human Services, Health, appropriate treatment settings placement, challenges, supply, demand, involuntary, voluntary commitment beds](30-4-27.3a.md) · 761 words
+- [N.J.S.A. 30:4-27.4. Screening services](30-4-27.4.md) · 204 words
+- [N.J.S.A. 30:4-27.4a. Duties of department](30-4-27.4a.md) · 121 words
+- [N.J.S.A. 30:4-27.5. Screening service procedures](30-4-27.5.md) · 726 words
+- [N.J.S.A. 30:4-27.6. Custody](30-4-27.6.md) · 216 words
+- [N.J.S.A. 30:4-27.7. Immunity from liability](30-4-27.7.md) · 164 words
+- [N.J.S.A. 30:4-27.8. Short-term care facilities designated](30-4-27.8.md) · 116 words
+- [N.J.S.A. 30:4-27.8a. Plan of outpatient treatment developed by provider](30-4-27.8a.md) · 454 words
+- [N.J.S.A. 30:4-27.9. Purposes, procedures](30-4-27.9.md) · 538 words
+- [N.J.S.A. 30:4-27.9a. Short-term care, psychiatric facility, special psychiatric hospital, detainment, limitations; temporary licenses, beds, involuntary commitment; study, reports](30-4-27.9a.md) · 1,725 words
+- [N.J.S.A. 30:4-27.9b. Educational committee, short-term care facilities, legal obligations](30-4-27.9b.md) · 92 words
+- [N.J.S.A. 30:4-27.10. Court proceedings](30-4-27.10.md) · 955 words
+- [N.J.S.A. 30:4-27.11. Patient rights](30-4-27.11.md) · 225 words
+- [N.J.S.A. 30:4-27.11a. Findings, declarations](30-4-27.11a.md) · 302 words
+- [N.J.S.A. 30:4-27.11b. Definitions](30-4-27.11b.md) · 110 words
+- [N.J.S.A. 30:4-27.11c. Patient not deprived of rights through receiving assessment, treatment](30-4-27.11c.md) · 222 words
+- [N.J.S.A. 30:4-27.11d. Rights of patient in short-term care facility](30-4-27.11d.md) · 1,924 words
+- [N.J.S.A. 30:4-27.11e. Rights of patient in screening service](30-4-27.11e.md) · 1,154 words
+- [N.J.S.A. 30:4-27.12. Court hearing](30-4-27.12.md) · 335 words
+- [N.J.S.A. 30:4-27.13. Notice of hearing](30-4-27.13.md) · 276 words
+- [N.J.S.A. 30:4-27.14. Patient rights at hearing](30-4-27.14.md) · 93 words
+- [N.J.S.A. 30:4-27.15. Court findings relative to involuntary commitment to treatment](30-4-27.15.md) · 701 words
+- [N.J.S.A. 30:4-27.15a. Court determination of assignment of patient to involuntary commitment to treatment](30-4-27.15a.md) · 361 words
+- [N.J.S.A. 30:4-27.16. Court review hearings](30-4-27.16.md) · 351 words
+- [N.J.S.A. 30:4-27.17. Discharge determination](30-4-27.17.md) · 370 words
+- [N.J.S.A. 30:4-27.18. Discharge plan](30-4-27.18.md) · 181 words
+- [N.J.S.A. 30:4-27.18a. Reference to mean "in need of involuntary commitment to treatment."](30-4-27.18a.md) · 44 words
+- [N.J.S.A. 30:4-27.19. Interim financial assistance](30-4-27.19.md) · 67 words
+- [N.J.S.A. 30:4-27.20. Discharge of voluntary patients](30-4-27.20.md) · 140 words
+- [N.J.S.A. 30:4-27.21. Transfer of patients](30-4-27.21.md) · 253 words
+- [N.J.S.A. 30:4-27.22. Uniform detainer form](30-4-27.22.md) · 140 words
+- [N.J.S.A. 30:4-27.23. Allowable costs](30-4-27.23.md) · 28 words
+- [N.J.S.A. 30:4-27.24. Short title](30-4-27.24.md) · 18 words
+- [N.J.S.A. 30:4-27.25. Findings, declarations relative to sexually violent predators](30-4-27.25.md) · 236 words
+- [N.J.S.A. 30:4-27.26. Definitions relative to sexually violent predators](30-4-27.26.md) · 562 words
+- [N.J.S.A. 30:4-27.27. Written notice to Attorney General of anticipated release, discharge](30-4-27.27.md) · 495 words
+- [N.J.S.A. 30:4-27.28. Initiation of court proceeding for involuntary commitment](30-4-27.28.md) · 652 words
+- [N.J.S.A. 30:4-27.29. Court hearing](30-4-27.29.md) · 96 words
+- [N.J.S.A. 30:4-27.30. Notice of court hearing](30-4-27.30.md) · 240 words
+- [N.J.S.A. 30:4-27.31. Rights at court hearing](30-4-27.31.md) · 99 words
+- [N.J.S.A. 30:4-27.32. Order authorizing continued involuntary commitment](30-4-27.32.md) · 708 words
+- [N.J.S.A. 30:4-27.33. Involuntary commitment of person lacking mental competence to stand trial](30-4-27.33.md) · 236 words
+- [N.J.S.A. 30:4-27.34. Operation of facility for sexually violent predators; regulations](30-4-27.34.md) · 317 words
+- [N.J.S.A. 30:4-27.35. Annual court review hearing](30-4-27.35.md) · 110 words
+- [N.J.S.A. 30:4-27.36. Recommendation for discharge](30-4-27.36.md) · 512 words
+- [N.J.S.A. 30:4-27.37. Discharge plan](30-4-27.37.md) · 53 words
+- [N.J.S.A. 30:4-27.38. Written notice of release](30-4-27.38.md) · 275 words
+- [N.J.S.A. 30:4-31. Commitment of nonresidents](30-4-31.md) · 26 words
+- [N.J.S.A. 30:4-34. County adjuster for commitment of persons with mental illness](30-4-34.md) · 411 words
+- [N.J.S.A. 30:4-34.1. Tenure after 5 years of service](30-4-34.1.md) · 86 words
+- [N.J.S.A. 30:4-35. County adjuster to file certificate of appointment with commissioner](30-4-35.md) · 37 words
+- [N.J.S.A. 30:4-49. Legal settlement in county; aliens](30-4-49.md) · 124 words
+- [N.J.S.A. 30:4-49.1. Settlement of married woman](30-4-49.1.md) · 142 words
+- [N.J.S.A. 30:4-49.2. Settlement of minor born in wedlock](30-4-49.2.md) · 112 words
+- [N.J.S.A. 30:4-49.3. Settlement of minor born out of wedlock](30-4-49.3.md) · 35 words
+- [N.J.S.A. 30:4-49.4. Minors; capability of separate settlement](30-4-49.4.md) · 141 words
+- [N.J.S.A. 30:4-49.5. Settlement of child of widow, divorced woman or unmarried mother who gains new settlement by marriage](30-4-49.5.md) · 79 words
+- [N.J.S.A. 30:4-49.6. Loss of settlement](30-4-49.6.md) · 88 words
+- [N.J.S.A. 30:4-50. Continuance of settlement; abandonment](30-4-50.md) · 51 words
+- [N.J.S.A. 30:4-51. Legal settlement in State](30-4-51.md) · 60 words
+- [N.J.S.A. 30:4-52. State to bear costs of nonresident](30-4-52.md) · 116 words
+- [N.J.S.A. 30:4-53. Returning patient to proper residence](30-4-53.md) · 51 words
+- [N.J.S.A. 30:4-54. Legal settlement of inmates of foreign institutions](30-4-54.md) · 70 words
+- [N.J.S.A. 30:4-55. Bringing inmates of foreign institutions into state; misdemeanor](30-4-55.md) · 113 words
+- [N.J.S.A. 30:4-56. Judgment of commitment; expense; filing fee](30-4-56.md) · 261 words
+- [N.J.S.A. 30:4-57. If no settlement in any county](30-4-57.md) · 35 words
+- [N.J.S.A. 30:4-60. Payments, determination of amount, liability therefor](30-4-60.md) · 1,115 words
+- [N.J.S.A. 30:4-60a. Regulations concerning sliding scale fee and patient liability](30-4-60a.md) · 46 words
+- [N.J.S.A. 30:4-60.1. Transcript of evidence of indigency furnished institution](30-4-60.1.md) · 123 words
+- [N.J.S.A. 30:4-60.2. "Estate," "patient" defined](30-4-60.2.md) · 208 words
+- [N.J.S.A. 30:4-63. Commitment of person with mental illness, payment](30-4-63.md) · 306 words
+- [N.J.S.A. 30:4-65. Guardian of estate, bond, discharge](30-4-65.md) · 214 words
+- [N.J.S.A. 30:4-66. Liability for support](30-4-66.md) · 181 words
+- [N.J.S.A. 30:4-67. Rate for maintenance of patient](30-4-67.md) · 89 words
+- [N.J.S.A. 30:4-67.1. Deposit, maintenance of funds; use of funds and interest](30-4-67.1.md) · 175 words
+- [N.J.S.A. 30:4-68. Patients unable to pay cost of hospitalization supported by county of legal settlement](30-4-68.md) · 79 words
+- [N.J.S.A. 30:4-68.1. Medicaid and Medicare eligible patients](30-4-68.1.md) · 76 words
+- [N.J.S.A. 30:4-68.2. Monthly personal needs allowance, $35](30-4-68.2.md) · 65 words
+- [N.J.S.A. 30:4-69. Patients unable to pay cost of hospitalization supported by state](30-4-69.md) · 57 words
+- [N.J.S.A. 30:4-70. Collection of arrearages; modification of order of commitment](30-4-70.md) · 196 words
+- [N.J.S.A. 30:4-71. Change of status from contributing patient; change of rate of payment](30-4-71.md) · 349 words
+- [N.J.S.A. 30:4-72. Notice of change of status](30-4-72.md) · 57 words
+- [N.J.S.A. 30:4-73. Primary liability of county from which patient is committed; findings as to legal settlement, etc](30-4-73.md) · 257 words
+- [N.J.S.A. 30:4-74. Continuing liability of patient's estate or persons chargeable](30-4-74.md) · 60 words
+- [N.J.S.A. 30:4-75. Amount of recovery](30-4-75.md) · 68 words
+- [N.J.S.A. 30:4-75.1. Authority to collect moneys due the State](30-4-75.1.md) · 128 words
+- [N.J.S.A. 30:4-75.2. Rules and regulations](30-4-75.2.md) · 55 words
+- [N.J.S.A. 30:4-75.3. Repeal of inconsistent laws](30-4-75.3.md) · 21 words
+- [N.J.S.A. 30:4-76. Statement of settlement and financial ability furnished](30-4-76.md) · 55 words
+- [N.J.S.A. 30:4-77. Settlement of claims; funds for rehabilitation](30-4-77.md) · 247 words
+- [N.J.S.A. 30:4-78. Rates for maintenance of State patients and convict and criminal mentally ill and payment thereof](30-4-78.md) · 1,085 words
+- [N.J.S.A. 30:4-78.1. County to submit financial and management plan for psychiatric facility](30-4-78.1.md) · 68 words
+- [N.J.S.A. 30:4-78.2. State assumption of management and operation of psychiatric facility](30-4-78.2.md) · 201 words
+- [N.J.S.A. 30:4-78.3. Determination of eligibility for State reimbursement for costs](30-4-78.3.md) · 51 words
+- [N.J.S.A. 30:4-78.4. State authority over county psychiatric facility to replace certain administrators](30-4-78.4.md) · 85 words
+- [N.J.S.A. 30:4-78.5. Deduction of State services from county appropriation](30-4-78.5.md) · 79 words
+- [N.J.S.A. 30:4-79. Payments by county treasurer; statement furnished](30-4-79.md) · 190 words
+- [N.J.S.A. 30:4-80. Tax levy; repayment by those legally liable](30-4-80.md) · 121 words
+- [N.J.S.A. 30:4-80.1. Lien against property of persons confined, receiving services](30-4-80.1.md) · 238 words
+- [N.J.S.A. 30:4-80.2. Form and execution of lien; maintenance not covered by lien](30-4-80.2.md) · 100 words
+- [N.J.S.A. 30:4-80.3. Filing of lien; effect](30-4-80.3.md) · 124 words
+- [N.J.S.A. 30:4-80.4. Lien against goods, rights, credits, etc., held by another for use of patient or persons chargeable](30-4-80.4.md) · 195 words
+- [N.J.S.A. 30:4-80.5. Books for entry and indexing of liens; no fees required](30-4-80.5.md) · 102 words
+- [N.J.S.A. 30:4-80.6. Discharge of liens, certain](30-4-80.6.md) · 250 words
+- [N.J.S.A. 30:4-80.6a. Liens, certain; extinguished](30-4-80.6a.md) · 64 words
+- [N.J.S.A. 30:4-80.6b. Public access to certain liens limited](30-4-80.6b.md) · 877 words
+- [N.J.S.A. 30:4-80.7. Review of validity of lien; discharge](30-4-80.7.md) · 183 words
+- [N.J.S.A. 30:4-80.8. Application for relief](30-4-80.8.md) · 117 words
+- [N.J.S.A. 30:4-80.9. Hearing; order](30-4-80.9.md) · 213 words
+- [N.J.S.A. 30:4-80.10. Inapplicability of act, exception](30-4-80.10.md) · 75 words
+- [N.J.S.A. 30:4-80.11. Effect of order of expungement](30-4-80.11.md) · 29 words
+- [N.J.S.A. 30:4-82.1. Findings, declarations](30-4-82.1.md) · 233 words
+- [N.J.S.A. 30:4-82.2. Provision of mental health, substance abuse disorder services to inmates](30-4-82.2.md) · 510 words
+- [N.J.S.A. 30:4-82.3. Deadline; regulations](30-4-82.3.md) · 70 words
+- [N.J.S.A. 30:4-82.4. Procedures for inmates "in need of involuntary commitment"](30-4-82.4.md) · 827 words
+- [N.J.S.A. 30:4-82.5. Short title](30-4-82.5.md) · 16 words
+- [N.J.S.A. 30:4-82.6. Findings, declarations relative to the use of isolated confinement](30-4-82.6.md) · 210 words
+- [N.J.S.A. 30:4-82.7. Definitions relative to the use of isolated confinement](30-4-82.7.md) · 586 words
+- [N.J.S.A. 30:4-82.8. Limitations on use of isolated confinement in correctional facilities](30-4-82.8.md) · 1,636 words
+- [N.J.S.A. 30:4-82.9. Placement in isolated confinement pending investigation of disciplinary offense](30-4-82.9.md) · 119 words
+- [N.J.S.A. 30:4-82.10. Duties of commissioner prior to effective date](30-4-82.10.md) · 144 words
+- [N.J.S.A. 30:4-82.11. Regulations](30-4-82.11.md) · 393 words
+- [N.J.S.A. 30:4-83.1. Notice of transfer](30-4-83.1.md) · 67 words
+- [N.J.S.A. 30:4-84.3. Temporary or indefinite transfers](30-4-84.3.md) · 119 words
+- [N.J.S.A. 30:4-85. Transfers between correctional institutions; transfer to State prison; authority of commissioner; contracts with county institutions](30-4-85.md) · 416 words
+- [N.J.S.A. 30:4-85.1. Transfer of inmates](30-4-85.1.md) · 354 words
+- [N.J.S.A. 30:4-86. Custody of transferred persons; retransfer](30-4-86.md) · 129 words
+- [N.J.S.A. 30:4-87. Settlement of persons transferred; copies of records, etc., transferred; notice of transfers to freeholders](30-4-87.md) · 203 words
+- [N.J.S.A. 30:4-88. Prisoners conveyed by sheriffs; bills of costs](30-4-88.md) · 103 words
+- [N.J.S.A. 30:4-89. Expenses for transfer](30-4-89.md) · 17 words
+- [N.J.S.A. 30:4-90. Age and sex](30-4-90.md) · 14 words
+- [N.J.S.A. 30:4-91. Transfer of indigent nonresident patients](30-4-91.md) · 120 words
+- [N.J.S.A. 30:4-91.1. Transfer to more appropriate institution or facility; authority of commissioner](30-4-91.1.md) · 102 words
+- [N.J.S.A. 30:4-91.2. Designation by commissioner or agent; facility defined](30-4-91.2.md) · 92 words
+- [N.J.S.A. 30:4-91.3. Extension of limits of place of confinement](30-4-91.3.md) · 300 words
+- [N.J.S.A. 30:4-91.3a. State or county prisoners; release on interim basis; notice to local police department](30-4-91.3a.md) · 71 words
+- [N.J.S.A. 30:4-91.3b. Furlough prohibited, prisoners, certain](30-4-91.3b.md) · 54 words
+- [N.J.S.A. 30:4-91.3c. Definitions relative to wanted person checks](30-4-91.3c.md) · 102 words
+- [N.J.S.A. 30:4-91.3d. Conducting wanted person check on inmates or suspects](30-4-91.3d.md) · 335 words
+- [N.J.S.A. 30:4-91.3e. Definitions relative to correctional facility security; regulations](30-4-91.3e.md) · 340 words
+- [N.J.S.A. 30:4-91.4. Withdrawals from inmate's account](30-4-91.4.md) · 270 words
+- [N.J.S.A. 30:4-91.5. Escape from confinement](30-4-91.5.md) · 52 words
+- [N.J.S.A. 30:4-91.6. Rules and regulations](30-4-91.6.md) · 39 words
+- [N.J.S.A. 30:4-91.7. Authority of state parole board](30-4-91.7.md) · 25 words
+- [N.J.S.A. 30:4-91.8. Notice of review for community release of certain inmates](30-4-91.8.md) · 628 words
+- [N.J.S.A. 30:4-91.9. Definitions relative to certain private corrections facilities](30-4-91.9.md) · 270 words
+- [N.J.S.A. 30:4-91.10. Confinement of eligible inmates in private facilities](30-4-91.10.md) · 27 words
+- [N.J.S.A. 30:4-91.11. Preparation, transmittal of information regarding background of inmate](30-4-91.11.md) · 133 words
+- [N.J.S.A. 30:4-91.12. Establishment of community relations advisory board](30-4-91.12.md) · 252 words
+- [N.J.S.A. 30:4-91.13. Escape of inmate from private facility, notices required](30-4-91.13.md) · 104 words
+- [N.J.S.A. 30:4-91.14. Rules, regulations](30-4-91.14.md) · 32 words
+- [N.J.S.A. 30:4-91.15. Program to record and analyze recidivism](30-4-91.15.md) · 350 words
+- [N.J.S.A. 30:4-91.16. Transfer of account balance to inmate upon release](30-4-91.16.md) · 305 words
+- [N.J.S.A. 30:4-91.17. Reinstatement of inmate into Medicaid program upon release](30-4-91.17.md) · 89 words
+- [N.J.S.A. 30:4-91.18. Establishment of mentoring program](30-4-91.18.md) · 99 words
+- [N.J.S.A. 30:4-91.19. Report on status of Residential Community Release Program beds](30-4-91.19.md) · 79 words
+- [N.J.S.A. 30:4-91.20. Inventory, review of vocational training programs](30-4-91.20.md) · 112 words
+- [N.J.S.A. 30:4-91.21. Actions relative to revising, terminating inmate vocational training program](30-4-91.21.md) · 153 words
+- [N.J.S.A. 30:4-91.22. Attorneys, representatives permitted to visit halfway houses](30-4-91.22.md) · 88 words
+- [N.J.S.A. 30:4-91.23. Rules, regulations](30-4-91.23.md) · 29 words
+- [N.J.S.A. 30:4-92. Compensation for inmates](30-4-92.md) · 301 words
+- [N.J.S.A. 30:4-92a. Special credits](30-4-92a.md) · 34 words
+- [N.J.S.A. 30:4-92.1. Mandatory workforce skills training program](30-4-92.1.md) · 315 words
+- [N.J.S.A. 30:4-92.2. Program of mandatory education](30-4-92.2.md) · 818 words
+- [N.J.S.A. 30:4-92.3. Vocational Training Pilot Program](30-4-92.3.md) · 609 words
+- [N.J.S.A. 30:4-93. Contracts for labor and products](30-4-93.md) · 54 words
+- [N.J.S.A. 30:4-93.1. Interstate sale of articles, goods manufactured by inmates](30-4-93.1.md) · 163 words
+- [N.J.S.A. 30:4-94. Catalogue of articles and prices](30-4-94.md) · 128 words
+- [N.J.S.A. 30:4-95. Purchases of articles manufactured by institutional labor](30-4-95.md) · 86 words
+- [N.J.S.A. 30:4-96. Estimates for ensuing year; no technical evasion](30-4-96.md) · 124 words
+- [N.J.S.A. 30:4-97. Sale of surplus; goods stamped](30-4-97.md) · 161 words
+- [N.J.S.A. 30:4-98. Powers of state board](30-4-98.md) · 641 words
+- [N.J.S.A. 30:4-99. Limitations on employment; marching prisoners in irons; armed guards; free labor](30-4-99.md) · 91 words
+- [N.J.S.A. 30:4-100. Cash operating fund; settlements; monthly statement; delivery; disposition of receipts; examination of accounts; transfer of moneys; annual statement](30-4-100.md) · 517 words
+- [N.J.S.A. 30:4-101. Couples not to be maintained in separate quarters, exceptions](30-4-101.md) · 77 words
+- [N.J.S.A. 30:4-102. Female patients to be accompanied](30-4-102.md) · 66 words
+- [N.J.S.A. 30:4-103. County physician to certify cause of death in institution](30-4-103.md) · 67 words
+- [N.J.S.A. 30:4-104. Post-mortem examinations](30-4-104.md) · 83 words
+- [N.J.S.A. 30:4-105. Certificate of death or discharge; record](30-4-105.md) · 103 words
+- [N.J.S.A. 30:4-107.1. Release of person; provision of functional services](30-4-107.1.md) · 121 words
+- [N.J.S.A. 30:4-107.2. Continuation of functional services after attainment by minor of majority](30-4-107.2.md) · 75 words
+- [N.J.S.A. 30:4-107.3. Discharge of persons receiving functional services without court order](30-4-107.3.md) · 162 words
+- [N.J.S.A. 30:4-107.4. Discharge of persons admitted to and receiving functional services as result of court order](30-4-107.4.md) · 112 words
+- [N.J.S.A. 30:4-107.5. Discharge of persons admitted under Class I](30-4-107.5.md) · 47 words
+- [N.J.S.A. 30:4-114. Payment on parole or discharge; return of personal property](30-4-114.md) · 90 words
+- [N.J.S.A. 30:4-116. Retaking persons leaving without discharge](30-4-116.md) · 90 words
+- [N.J.S.A. 30:4-116.1. Notification of escape](30-4-116.1.md) · 69 words
+- [N.J.S.A. 30:4-117. Retaking of patients of county mental hospital](30-4-117.md) · 55 words
+- [N.J.S.A. 30:4-118. Warrant for arrest](30-4-118.md) · 174 words
+- [N.J.S.A. 30:4-119. Assist return to institution](30-4-119.md) · 31 words
+- [N.J.S.A. 30:4-121. Expenses of parole](30-4-121.md) · 20 words
+- [N.J.S.A. 30:4-122. Money advanced for the return of inmates](30-4-122.md) · 111 words
+- [N.J.S.A. 30:4-123. Use of fund for traveling expenses of paroled inmates and parole officers](30-4-123.md) · 82 words
+- [N.J.S.A. 30:4-123.45. Short title, definitions relative to parole](30-4-123.45.md) · 340 words
+- [N.J.S.A. 30:4-123.46. Application of act](30-4-123.46.md) · 93 words
+- [N.J.S.A. 30:4-123.47. State Parole Board](30-4-123.47.md) · 727 words
+- [N.J.S.A. 30:4-123.47a. Parole Advisory Board established](30-4-123.47a.md) · 508 words
+- [N.J.S.A. 30:4-123.47b. Duties of advisory board](30-4-123.47b.md) · 262 words
+- [N.J.S.A. 30:4-123.47c. Division of Parole in State Parole Board, constituted](30-4-123.47c.md) · 283 words
+- [N.J.S.A. 30:4-123.48. Policies, determinations of parole board](30-4-123.48.md) · 653 words
+- [N.J.S.A. 30:4-123.49. Assignment of cases, hearing officer](30-4-123.49.md) · 177 words
+- [N.J.S.A. 30:4-123.50. Office facilities and clerical assistance; cooperation in furnishing information and data to board; power of subpena; failure to respond; penalty](30-4-123.50.md) · 211 words
+- [N.J.S.A. 30:4-123.51. Eligibility for parole](30-4-123.51.md) · 1,344 words
+- [N.J.S.A. 30:4-123.51a. Inmate of county penal institution; revocation of parole; denial of credits and ineligibility for parole](30-4-123.51a.md) · 57 words
+- [N.J.S.A. 30:4-123.51b. Released status under term of parole supervision; rules, regulations; conditions applicable to parole supervision for life](30-4-123.51b.md) · 635 words
+- [N.J.S.A. 30:4-123.51e. Compassionate release for certain inmates](30-4-123.51e.md) · 2,108 words
+- [N.J.S.A. 30:4-123.51f. Study to determine cost savings due to reduction of prison population; "Corrections Rehabilitation and Crime Prevention Fund."](30-4-123.51f.md) · 163 words
+- [N.J.S.A. 30:4-123.52. Increase or decrease of parole eligibility date, written statement to inmate, psychological evaluation](30-4-123.52.md) · 394 words
+- [N.J.S.A. 30:4-123.53. Release of inmate](30-4-123.53.md) · 221 words
+- [N.J.S.A. 30:4-123.53a. Definitions; notice to prosecutor](30-4-123.53a.md) · 429 words
+- [N.J.S.A. 30:4-123.53b. Immunity](30-4-123.53b.md) · 65 words
+- [N.J.S.A. 30:4-123.54. Report prior to parole eligibility date](30-4-123.54.md) · 959 words
+- [N.J.S.A. 30:4-123.54a. Inmate liable for cost of psychological evaluation; rules, regulations](30-4-123.54a.md) · 253 words
+- [N.J.S.A. 30:4-123.55. Review, determination by hearing officer](30-4-123.55.md) · 1,284 words
+- [N.J.S.A. 30:4-123.55a. State Parole Board notification to prosecutor](30-4-123.55a.md) · 82 words
+- [N.J.S.A. 30:4-123.55b. Short title](30-4-123.55b.md) · 17 words
+- [N.J.S.A. 30:4-123.55c. Definitions relative to prisoner reentry](30-4-123.55c.md) · 111 words
+- [N.J.S.A. 30:4-123.55d. Administrative parole release](30-4-123.55d.md) · 528 words
+- [N.J.S.A. 30:4-123.55e. Parole compliance credits](30-4-123.55e.md) · 196 words
+- [N.J.S.A. 30:4-123.55f. Reduction of term of supervision of parolee during public health emergency](30-4-123.55f.md) · 262 words
+- [N.J.S.A. 30:4-123.56. Schedule of future parole eligibility date; statement of denial](30-4-123.56.md) · 356 words
+- [N.J.S.A. 30:4-123.58. Appeal of denial; review of decision of hearing officer on initiative and for good cause by board; suspension of parole release date; rescission hearing](30-4-123.58.md) · 218 words
+- [N.J.S.A. 30:4-123.59. Legal custody and supervision; conditions](30-4-123.59.md) · 1,300 words
+- [N.J.S.A. 30:4-123.60. Violation of parole conditions](30-4-123.60.md) · 457 words
+- [N.J.S.A. 30:4-123.61. Violation of conditions of parole; review; appeal](30-4-123.61.md) · 206 words
+- [N.J.S.A. 30:4-123.62. Parole violation; apprehension; hearing](30-4-123.62.md) · 747 words
+- [N.J.S.A. 30:4-123.63. Revocation of parole; hearing](30-4-123.63.md) · 403 words
+- [N.J.S.A. 30:4-123.64. Schedule of future parole eligibility dates after revocation of parole](30-4-123.64.md) · 191 words
+- [N.J.S.A. 30:4-123.65. Term limited by sentence](30-4-123.65.md) · 65 words
+- [N.J.S.A. 30:4-123.66. Discharge from parole prior to maximum term](30-4-123.66.md) · 80 words
+- [N.J.S.A. 30:4-123.67. Parole contract agreements resulting in reduction of term of parole](30-4-123.67.md) · 319 words
+- [N.J.S.A. 30:4-123.68. Transfer of records, files and documents of former state parole board; continuance of rules, regulations and functions](30-4-123.68.md) · 58 words
+- [N.J.S.A. 30:4-123.69. Supersedure of inconsistent acts; inapplicability to Code of Criminal Justice](30-4-123.69.md) · 40 words
+- [N.J.S.A. 30:4-123.76. Violation of conditions of parole](30-4-123.76.md) · 107 words
+- [N.J.S.A. 30:4-123.88. Polygraph exams of offenders, conditions, use, cost](30-4-123.88.md) · 125 words
+- [N.J.S.A. 30:4-123.89. Short title](30-4-123.89.md) · 16 words
+- [N.J.S.A. 30:4-123.90. Findings, declarations relative to monitoring of sex offenders](30-4-123.90.md) · 216 words
+- [N.J.S.A. 30:4-123.91. Definitions relative to monitoring of sex offenders](30-4-123.91.md) · 376 words
+- [N.J.S.A. 30:4-123.92. Program for continuous, satellite-based monitoring of sex offenders](30-4-123.92.md) · 176 words
+- [N.J.S.A. 30:4-123.93. Sharing of criminal incident information](30-4-123.93.md) · 83 words
+- [N.J.S.A. 30:4-123.94. Noncompliance, third degree crime](30-4-123.94.md) · 142 words
+- [N.J.S.A. 30:4-123.95. Interference with monitoring device, third degree crime](30-4-123.95.md) · 31 words
+- [N.J.S.A. 30:4-123.97. Additional penalty for certain sex offenders](30-4-123.97.md) · 133 words
+- [N.J.S.A. 30:4-123.98. "Sex Offender Supervision Fund."](30-4-123.98.md) · 141 words
+- [N.J.S.A. 30:4-123.99. Development of program, training for certain parole officers](30-4-123.99.md) · 186 words
+- [N.J.S.A. 30:4-123.100. Public health emergency credits](30-4-123.100.md) · 812 words
+- [N.J.S.A. 30:4-123.101. Identification of inmates scheduled to be released; notification](30-4-123.101.md) · 271 words
+- [N.J.S.A. 30:4-123.102. Actions of prosecutor, Attorney General](30-4-123.102.md) · 307 words
+- [N.J.S.A. 30:4-123.103. Prohibition against making contact with victim](30-4-123.103.md) · 295 words
+- [N.J.S.A. 30:4-124. Records; recommendations to courts](30-4-124.md) · 58 words
+- [N.J.S.A. 30:4-125. Case records of patients](30-4-125.md) · 100 words
+- [N.J.S.A. 30:4-126. Reports; by boards of managers to commissioner; by state board to governor; requisitions for appropriations](30-4-126.md) · 217 words
+- [N.J.S.A. 30:4-127. Visitation of certain institutions; application to Superior Court judge](30-4-127.md) · 328 words
+- [N.J.S.A. 30:4-128. Keepers to permit investigation](30-4-128.md) · 94 words
+- [N.J.S.A. 30:4-129. Power to summon witnesses; resolution designating division chief](30-4-129.md) · 145 words
+- [N.J.S.A. 30:4-130. Witnesses' fees and mileage](30-4-130.md) · 54 words
+- [N.J.S.A. 30:4-131. Contempt](30-4-131.md) · 71 words
+- [N.J.S.A. 30:4-132. Sale of unclaimed property; proceeds; disposition](30-4-132.md) · 105 words
+- [N.J.S.A. 30:4-133. Unclaimed wages; disposition](30-4-133.md) · 59 words
+- [N.J.S.A. 30:4-134. Institutions supported by county funds; proceeds of unclaimed property](30-4-134.md) · 91 words
+- [N.J.S.A. 30:4-135. Institutions supported by municipal funds; proceeds of unclaimed property](30-4-135.md) · 102 words
+- [N.J.S.A. 30:4-136. State prison defined](30-4-136.md) · 47 words
+- [N.J.S.A. 30:4-139. United States prisoners](30-4-139.md) · 41 words
+- [N.J.S.A. 30:4-140. Reduction schedule for minimum-maximum sentences](30-4-140.md) · 355 words
+- [N.J.S.A. 30:4-140.1. Attempt by inmate to obtain certain information; forfeiture of good time](30-4-140.1.md) · 84 words
+- [N.J.S.A. 30:4-141. Record of prisoners](30-4-141.md) · 86 words
+- [N.J.S.A. 30:4-144. Eight hours a day's service](30-4-144.md) · 53 words
+- [N.J.S.A. 30:4-145. Advances for transporting guards and prisoners; accounting](30-4-145.md) · 92 words
+- [N.J.S.A. 30:4-146. Youth correctional institution complex defined](30-4-146.md) · 59 words
+- [N.J.S.A. 30:4-147. Commitment of males to Youth Correctional Institution Complex](30-4-147.md) · 59 words
+- [N.J.S.A. 30:4-148. Sentences to correctional institutions of person under 26](30-4-148.md) · 110 words
+- [N.J.S.A. 30:4-153. Correctional institution for women defined](30-4-153.md) · 34 words
+- [N.J.S.A. 30:4-154. Commitment of females to Correctional Institution for Women](30-4-154.md) · 41 words
+- [N.J.S.A. 30:4-157.2. Warrant of commitment, records](30-4-157.2.md) · 181 words
+- [N.J.S.A. 30:4-157.4. Expenses for commitment proceedings, board of juvenile](30-4-157.4.md) · 186 words
+- [N.J.S.A. 30:4-157.5. Fees allowable](30-4-157.5.md) · 120 words
+- [N.J.S.A. 30:4-157.7. Juvenile not indentured, bound out to service](30-4-157.7.md) · 27 words
+- [N.J.S.A. 30:4-157.8. Placement of paroled juvenile](30-4-157.8.md) · 113 words
+- [N.J.S.A. 30:4-160. State hospitals](30-4-160.md) · 77 words
+- [N.J.S.A. 30:4-162. Geographic districts; designation of hospitals to receive persons from the districts](30-4-162.md) · 94 words
+- [N.J.S.A. 30:4-165.1. Provision of comprehensive evaluation, functional and guardianship services](30-4-165.1.md) · 99 words
+- [N.J.S.A. 30:4-165.2. Residential and nonresidential functional services](30-4-165.2.md) · 126 words
+- [N.J.S.A. 30:4-165.3. Investigation of residency, ability to pay; records maintained by county](30-4-165.3.md) · 215 words
+- [N.J.S.A. 30:4-165.4. "Guardianship services" defined](30-4-165.4.md) · 38 words
+- [N.J.S.A. 30:4-165.5. Application for appointment of guardian](30-4-165.5.md) · 268 words
+- [N.J.S.A. 30:4-165.6. Person with developmental disability to continue receipt of residential functional services; exceptions](30-4-165.6.md) · 250 words
+- [N.J.S.A. 30:4-165.7. Filing of complaint for guardianship](30-4-165.7.md) · 332 words
+- [N.J.S.A. 30:4-165.8. Necessary affidavits, documents relative to appointment of certain guardians; definitions](30-4-165.8.md) · 444 words
+- [N.J.S.A. 30:4-165.11. "Incapacitated person" defined](30-4-165.11.md) · 21 words
+- [N.J.S.A. 30:4-165.12. Appointment of guardian](30-4-165.12.md) · 124 words
+- [N.J.S.A. 30:4-165.13. Review of prior guardianships](30-4-165.13.md) · 450 words
+- [N.J.S.A. 30:4-165.13a. Annual report to the Legislature](30-4-165.13a.md) · 119 words
+- [N.J.S.A. 30:4-165.14. Public Defender as counsel](30-4-165.14.md) · 94 words
+- [N.J.S.A. 30:4-165.15. Modification, termination, review](30-4-165.15.md) · 161 words
+- [N.J.S.A. 30:4-165.16. Rules](30-4-165.16.md) · 33 words
+- [N.J.S.A. 30:4-177.12. Establishment of institution](30-4-177.12.md) · 81 words
+- [N.J.S.A. 30:4-177.13. Declaration of public policy](30-4-177.13.md) · 72 words
+- [N.J.S.A. 30:4-177.14. Persons admitted and treated](30-4-177.14.md) · 70 words
+- [N.J.S.A. 30:4-177.15. Manner of admission](30-4-177.15.md) · 85 words
+- [N.J.S.A. 30:4-177.16. Application for admission other than by transfer or voluntary request](30-4-177.16.md) · 164 words
+- [N.J.S.A. 30:4-177.17. Application for voluntary admission](30-4-177.17.md) · 51 words
+- [N.J.S.A. 30:4-177.18. Management, operation and administration](30-4-177.18.md) · 74 words
+- [N.J.S.A. 30:4-177.19. Equipment; staff](30-4-177.19.md) · 55 words
+- [N.J.S.A. 30:4-177.19a. Neuro-Psychiatric Institute; construction; transfer of funds](30-4-177.19a.md) · 53 words
+- [N.J.S.A. 30:4-177.19b. Contract with Rutgers for administration, management and supervision of operation](30-4-177.19b.md) · 39 words
+- [N.J.S.A. 30:4-177.19c. Powers and duties](30-4-177.19c.md) · 27 words
+- [N.J.S.A. 30:4-177.19d. Agreements authorized by resolution of board of control](30-4-177.19d.md) · 51 words
+- [N.J.S.A. 30:4-177.19e. Agreements subject to approval of state house commission](30-4-177.19e.md) · 20 words
+- [N.J.S.A. 30:4-177.31. Public policy](30-4-177.31.md) · 50 words
+- [N.J.S.A. 30:4-177.32. Establishment, equipment and maintenance](30-4-177.32.md) · 75 words
+- [N.J.S.A. 30:4-177.33. Establishment; areas; programs and procedures](30-4-177.33.md) · 55 words
+- [N.J.S.A. 30:4-177.34. Management, operation and administration in conformity with this title; rules and regulations](30-4-177.34.md) · 54 words
+- [N.J.S.A. 30:4-177.35. Management, direction and control](30-4-177.35.md) · 45 words
+- [N.J.S.A. 30:4-177.36. Appropriation](30-4-177.36.md) · 37 words
+- [N.J.S.A. 30:4-177.37. Establishment](30-4-177.37.md) · 40 words
+- [N.J.S.A. 30:4-177.38. Programs](30-4-177.38.md) · 26 words
+- [N.J.S.A. 30:4-177.39. Findings, declarations](30-4-177.39.md) · 204 words
+- [N.J.S.A. 30:4-177.40. Development Center at Ancora](30-4-177.40.md) · 167 words
+- [N.J.S.A. 30:4-177.41. Community placement](30-4-177.41.md) · 48 words
+- [N.J.S.A. 30:4-177.42. Report, evaluation](30-4-177.42.md) · 42 words
+- [N.J.S.A. 30:4-177.43. Short title](30-4-177.43.md) · 22 words
+- [N.J.S.A. 30:4-177.44. Findings, declarations](30-4-177.44.md) · 366 words
+- [N.J.S.A. 30:4-177.45. Definitions relative to family support services for persons with a serious mental illness](30-4-177.45.md) · 146 words
+- [N.J.S.A. 30:4-177.46. Program of family support services established](30-4-177.46.md) · 161 words
+- [N.J.S.A. 30:4-177.47. Monitoring, administering the program; State Family Support Services Plan](30-4-177.47.md) · 214 words
+- [N.J.S.A. 30:4-177.48. Family working groups established](30-4-177.48.md) · 175 words
+- [N.J.S.A. 30:4-177.49. Duties of coordinator](30-4-177.49.md) · 62 words
+- [N.J.S.A. 30:4-177.50. Allocation of monies](30-4-177.50.md) · 91 words
+- [N.J.S.A. 30:4-177.51. Family support services considered State benefit](30-4-177.51.md) · 44 words
+- [N.J.S.A. 30:4-177.52. Rules, regulations](30-4-177.52.md) · 27 words
+- [N.J.S.A. 30:4-177.53. Short title](30-4-177.53.md) · 21 words
+- [N.J.S.A. 30:4-177.54. Findings, declarations relative to funding for community mental health, developmental disability services](30-4-177.54.md) · 171 words
+- [N.J.S.A. 30:4-177.55. Definitions relative to funding for community mental health, developmental disability services](30-4-177.55.md) · 406 words
+- [N.J.S.A. 30:4-177.56. Powers of commissioner](30-4-177.56.md) · 142 words
+- [N.J.S.A. 30:4-177.57. Use of certain monies received by State](30-4-177.57.md) · 47 words
+- [N.J.S.A. 30:4-177.58. Rules, regulations](30-4-177.58.md) · 26 words
+- [N.J.S.A. 30:4-177.59. Rules, regulations relative to psychiatric facilities operated by DHS](30-4-177.59.md) · 347 words
+- [N.J.S.A. 30:4-177.60. DHS to develop procedures for transfer of certain patients to appropriate treatment setting](30-4-177.60.md) · 379 words
+- [N.J.S.A. 30:4-177.61. Standardized admission protocols, medical clearance criteria for transfer of patients to psychiatric facilities](30-4-177.61.md) · 473 words
+- [N.J.S.A. 30:4-177.62. DHS rules, regulations](30-4-177.62.md) · 37 words
+- [N.J.S.A. 30:4-177.63. Duties of commissioners relative to identification of available mental health services, needs assessment](30-4-177.63.md) · 361 words
+- [N.J.S.A. 30:4-177.64. Follow-up studies](30-4-177.64.md) · 721 words
+- [N.J.S.A. 30:4-177.65. Compilation of results of follow-up studies; reports](30-4-177.65.md) · 440 words
+- [N.J.S.A. 30:4-177.66. Information relative to open beds in certain residential facilities](30-4-177.66.md) · 439 words
+- [N.J.S.A. 30:4-177.67. Submission of information by facility](30-4-177.67.md) · 71 words
+- [N.J.S.A. 30:4-177.68. Workgroup](30-4-177.68.md) · 150 words
+- [N.J.S.A. 30:4-178. Expenses and compensation of persons designated to attend conventions](30-4-178.md) · 50 words
+- [N.J.S.A. 30:4-179. Annual compensation fixed](30-4-179.md) · 40 words
+- [N.J.S.A. 30:4-180. Minimum compensation; yearly increase; maximum compensation](30-4-180.md) · 86 words
+- [N.J.S.A. 30:4-181. Limitation on annual increase](30-4-181.md) · 69 words
+- [N.J.S.A. 30:4-182. Compensation not reduced; payment](30-4-182.md) · 65 words

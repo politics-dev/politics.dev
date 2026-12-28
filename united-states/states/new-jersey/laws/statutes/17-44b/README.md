@@ -1,0 +1,41 @@
+# N.J.S.A. 17:44B
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 44B. Code id: `us-nj/statutes`. 37 sections, 8,817 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:44B-1. Definitions relative to fraternal benefit societies](17-44B-1.md) · 178 words
+- [N.J.S.A. 17:44B-2. Fraternal benefit society](17-44B-2.md) · 73 words
+- [N.J.S.A. 17:44B-3. Lodge system](17-44B-3.md) · 111 words
+- [N.J.S.A. 17:44B-4. Representative form of government for society](17-44B-4.md) · 339 words
+- [N.J.S.A. 17:44B-5. Purposes of society](17-44B-5.md) · 141 words
+- [N.J.S.A. 17:44B-6. Specification of eligibility, admission, rights, etc](17-44B-6.md) · 135 words
+- [N.J.S.A. 17:44B-7. Location of principal office; reports](17-44B-7.md) · 260 words
+- [N.J.S.A. 17:44B-8. Immunity of officers, members from personal liability](17-44B-8.md) · 550 words
+- [N.J.S.A. 17:44B-9. Waiver of society's laws by subordinates prohibited](17-44B-9.md) · 54 words
+- [N.J.S.A. 17:44B-10. Formation of domestic society](17-44B-10.md) · 949 words
+- [N.J.S.A. 17:44B-11. Amendment of laws of domestic society](17-44B-11.md) · 410 words
+- [N.J.S.A. 17:44B-12. Establishment of not-for-profit institutions](17-44B-12.md) · 91 words
+- [N.J.S.A. 17:44B-13. Reinsurance agreement to cede risks](17-44B-13.md) · 163 words
+- [N.J.S.A. 17:44B-14. Consolidation, merger](17-44B-14.md) · 559 words
+- [N.J.S.A. 17:44B-15. Conversion to domestic mutual insurer](17-44B-15.md) · 624 words
+- [N.J.S.A. 17:44B-16. Provision of contractual benefits](17-44B-16.md) · 129 words
+- [N.J.S.A. 17:44B-17. Right to change beneficiary](17-44B-17.md) · 238 words
+- [N.J.S.A. 17:44B-18. Issuance of certificate specifying amount of benefits](17-44B-18.md) · 826 words
+- [N.J.S.A. 17:44B-19. Certificates issued in 1998, compliance with prior law; after 1998 requirements](17-44B-19.md) · 125 words
+- [N.J.S.A. 17:44B-20. Investment of funds of society](17-44B-20.md) · 85 words
+- [N.J.S.A. 17:44B-21. Holding, investment, disbursement of assets](17-44B-21.md) · 271 words
+- [N.J.S.A. 17:44B-22. Societies governed by act](17-44B-22.md) · 106 words
+- [N.J.S.A. 17:44B-23. Society declared charitable, benevolent institution](17-44B-23.md) · 81 words
+- [N.J.S.A. 17:44B-24. Standards of valuation for certificates](17-44B-24.md) · 73 words
+- [N.J.S.A. 17:44B-25. Filing of annual statement](17-44B-25.md) · 260 words
+- [N.J.S.A. 17:44B-26. Authority to transact business, compliance with requirements of this act](17-44B-26.md) · 152 words
+- [N.J.S.A. 17:44B-27. Societies subject to examination](17-44B-27.md) · 126 words
+- [N.J.S.A. 17:44B-28. Licensing of foreign, alien society](17-44B-28.md) · 219 words
+- [N.J.S.A. 17:44B-29. Domestic societies subject to C.17B:32-31 et seq](17-44B-29.md) · 15 words
+- [N.J.S.A. 17:44B-30. Deficiencies, notice of; corrections; remedies](17-44B-30.md) · 292 words
+- [N.J.S.A. 17:44B-31. Application, petition for injunction by State](17-44B-31.md) · 37 words
+- [N.J.S.A. 17:44B-32. Licensure of individual insurance producers; exemption for certain agents, member of fraternal benefits societies, conditions](17-44B-32.md) · 266 words
+- [N.J.S.A. 17:44B-33. Societies, agents subject to N.J.S.17B:30-1 et seq](17-44B-33.md) · 86 words
+- [N.J.S.A. 17:44B-34. Appointment of commissioner as attorney for foreign society](17-44B-34.md) · 227 words
+- [N.J.S.A. 17:44B-35. Nonapplicability of act](17-44B-35.md) · 416 words
+- [N.J.S.A. 17:44B-36. Violations, penalties](17-44B-36.md) · 118 words
+- [N.J.S.A. 17:44B-37. Decisions, findings subject to review](17-44B-37.md) · 32 words

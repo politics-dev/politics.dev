@@ -1,0 +1,54 @@
+# N.J.S.A. 2A:19
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 19. Code id: `us-nj/statutes`. 50 sections, 3,608 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:19-1. Definitions](2A-19-1.md) · 137 words
+- [N.J.S.A. 2A:19-2. Assignments must be for equal benefit; preferences void](2A-19-2.md) · 91 words
+- [N.J.S.A. 2A:19-3. Transfer of property within 4 months of assignment to give preference void; recovery of property](2A-19-3.md) · 110 words
+- [N.J.S.A. 2A:19-4. Assignor to acknowledge assignment for recording as deed](2A-19-4.md) · 29 words
+- [N.J.S.A. 2A:19-5. Assignor to annex inventory and list of creditors with their claims, to assignment](2A-19-5.md) · 76 words
+- [N.J.S.A. 2A:19-6. Legality of assignments](2A-19-6.md) · 19 words
+- [N.J.S.A. 2A:19-7. Assignee to record and file assignment](2A-19-7.md) · 116 words
+- [N.J.S.A. 2A:19-8. Publication and mailing of notice; extension of time](2A-19-8.md) · 198 words
+- [N.J.S.A. 2A:19-9. Assignee to file inventory and valuation](2A-19-9.md) · 31 words
+- [N.J.S.A. 2A:19-10. Bond of assignee; additional security](2A-19-10.md) · 86 words
+- [N.J.S.A. 2A:19-11. Assignee not to proceed until bond, etc., filed](2A-19-11.md) · 80 words
+- [N.J.S.A. 2A:19-12. Exemption to assignor](2A-19-12.md) · 145 words
+- [N.J.S.A. 2A:19-13. Assignee's general powers as successor to assignor](2A-19-13.md) · 99 words
+- [N.J.S.A. 2A:19-14. Assignee's powers as representative of creditors; setting aside conveyances and transfers](2A-19-14.md) · 117 words
+- [N.J.S.A. 2A:19-15. Subpoena; commitment for failure to testify](2A-19-15.md) · 110 words
+- [N.J.S.A. 2A:19-16. Continuing assignor's business](2A-19-16.md) · 45 words
+- [N.J.S.A. 2A:19-17. Action to compel assignee to perform duties](2A-19-17.md) · 18 words
+- [N.J.S.A. 2A:19-18. Assignee to sell real estate; manner of sale](2A-19-18.md) · 56 words
+- [N.J.S.A. 2A:19-19. Assignee to submit sales of personalty for confirmation](2A-19-19.md) · 25 words
+- [N.J.S.A. 2A:19-20. Limitation of actions against assignee for taking or disposing of property](2A-19-20.md) · 54 words
+- [N.J.S.A. 2A:19-21. Reconveyance to assignor upon composition with creditors; proceedings](2A-19-21.md) · 56 words
+- [N.J.S.A. 2A:19-22. Claims due or to become due are presentable](2A-19-22.md) · 30 words
+- [N.J.S.A. 2A:19-23. Claims filed after time share only in subsequent dividends](2A-19-23.md) · 78 words
+- [N.J.S.A. 2A:19-24. Claims filed after time; notice; exceptions; adjudication](2A-19-24.md) · 82 words
+- [N.J.S.A. 2A:19-25. Assignee to file list of creditors, statement of claims, and proof of notice](2A-19-25.md) · 102 words
+- [N.J.S.A. 2A:19-26. Notice of filing such list and statement; proof of mailing](2A-19-26.md) · 71 words
+- [N.J.S.A. 2A:19-27. Extending time for compliance with sections 2A:19-25 and 2A:19-26](2A-19-27.md) · 40 words
+- [N.J.S.A. 2A:19-28. Assignee's inventory, list of creditors and statement of claims to be proved and recorded](2A-19-28.md) · 48 words
+- [N.J.S.A. 2A:19-29. Exceptions to claims](2A-19-29.md) · 70 words
+- [N.J.S.A. 2A:19-30. Wages of clerks, mechanics, and laborers, preferred](2A-19-30.md) · 144 words
+- [N.J.S.A. 2A:19-31. Landlord's lien on assignor's goods](2A-19-31.md) · 77 words
+- [N.J.S.A. 2A:19-32. Landlord's rights where assignor's goods removed](2A-19-32.md) · 103 words
+- [N.J.S.A. 2A:19-33. Assignee to proceed to make dividends](2A-19-33.md) · 55 words
+- [N.J.S.A. 2A:19-34. Partial distribution](2A-19-34.md) · 75 words
+- [N.J.S.A. 2A:19-35. Directions as to dividends](2A-19-35.md) · 39 words
+- [N.J.S.A. 2A:19-36. Death or incapacity of assignee; successor](2A-19-36.md) · 32 words
+- [N.J.S.A. 2A:19-37. Removal for maladministration, neglect, or other cause; successor](2A-19-37.md) · 90 words
+- [N.J.S.A. 2A:19-38. Estate vests in new assignee; accounting and delivery by predecessor](2A-19-38.md) · 91 words
+- [N.J.S.A. 2A:19-39. Powers and duties of new assignee](2A-19-39.md) · 31 words
+- [N.J.S.A. 2A:19-40. Bond of new assignee](2A-19-40.md) · 30 words
+- [N.J.S.A. 2A:19-41. Final and intermediate accounts](2A-19-41.md) · 95 words
+- [N.J.S.A. 2A:19-42. Disposition of unclaimed money](2A-19-42.md) · 91 words
+- [N.J.S.A. 2A:19-43. Compensation of assignee](2A-19-43.md) · 83 words
+- [N.J.S.A. 2A:19-44. Any corporation may assign](2A-19-44.md) · 20 words
+- [N.J.S.A. 2A:19-45. Corporation deemed resident of what county](2A-19-45.md) · 28 words
+- [N.J.S.A. 2A:19-46. Assignee as party to receivership suit](2A-19-46.md) · 59 words
+- [N.J.S.A. 2A:19-47. Removal of assignee and transfer of estate to receiver](2A-19-47.md) · 91 words
+- [N.J.S.A. 2A:19-48. Inclusion of individual estate](2A-19-48.md) · 44 words
+- [N.J.S.A. 2A:19-49. Partnership and individual estates to be kept separate](2A-19-49.md) · 80 words
+- [N.J.S.A. 2A:19-50. One partner to reside in State](2A-19-50.md) · 31 words

@@ -1,0 +1,131 @@
+# N.J.S.A. 45:8B
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 8B. Code id: `us-nj/statutes`. 127 sections, 29,578 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:8B-1. Declaration relative to practice of marriage and family therapy](45-8B-1.md) · 81 words
+- [N.J.S.A. 45:8B-2. Definitions](45-8B-2.md) · 330 words
+- [N.J.S.A. 45:8B-2.1. Terms refer to "State Board of Marriage and Family Therapy Examiners," marriage and family therapist"](45-8B-2.1.md) · 49 words
+- [N.J.S.A. 45:8B-3. Recognition of educational institutions](45-8B-3.md) · 75 words
+- [N.J.S.A. 45:8B-4. Practice of medicine and surgery not authorized by act](45-8B-4.md) · 31 words
+- [N.J.S.A. 45:8B-5. Licensure required for advertising, use of titles](45-8B-5.md) · 361 words
+- [N.J.S.A. 45:8B-6. Unlicensed persons, certain activities permitted](45-8B-6.md) · 367 words
+- [N.J.S.A. 45:8B-7. Persons not entitled to assert exceptions](45-8B-7.md) · 141 words
+- [N.J.S.A. 45:8B-8. Construction of act](45-8B-8.md) · 94 words
+- [N.J.S.A. 45:8B-9. State Board of Marriage and Family Therapy Examiners created](45-8B-9.md) · 141 words
+- [N.J.S.A. 45:8B-10. Qualifications of board members](45-8B-10.md) · 161 words
+- [N.J.S.A. 45:8B-11. Appointment, terms of board members](45-8B-11.md) · 192 words
+- [N.J.S.A. 45:8B-12. Removal; grounds; hearing](45-8B-12.md) · 67 words
+- [N.J.S.A. 45:8B-13. Powers, duties of board](45-8B-13.md) · 520 words
+- [N.J.S.A. 45:8B-14. Application for license](45-8B-14.md) · 117 words
+- [N.J.S.A. 45:8B-15. Issuance of license without examination; educational and experience requirements](45-8B-15.md) · 160 words
+- [N.J.S.A. 45:8B-16. Persons already licensed or certified in certain professional disciplines deemed qualified](45-8B-16.md) · 35 words
+- [N.J.S.A. 45:8B-18. Qualifications for admission to examination](45-8B-18.md) · 363 words
+- [N.J.S.A. 45:8B-18.1. License; fee](45-8B-18.1.md) · 84 words
+- [N.J.S.A. 45:8B-18.2. Direct supervision for associate marriage and family therapist](45-8B-18.2.md) · 60 words
+- [N.J.S.A. 45:8B-19. Examinations](45-8B-19.md) · 115 words
+- [N.J.S.A. 45:8B-20. Failure of examination; waiting period for admission to subsequent examinations](45-8B-20.md) · 28 words
+- [N.J.S.A. 45:8B-21. Licensing of person licensed out-of-State](45-8B-21.md) · 66 words
+- [N.J.S.A. 45:8B-24. Application for renewal; issuance of new license; fees for renewal of expired licenses](45-8B-24.md) · 90 words
+- [N.J.S.A. 45:8B-24.1. Continuing education requirements](45-8B-24.1.md) · 290 words
+- [N.J.S.A. 45:8B-24.2. Waiver of continuing education requirement](45-8B-24.2.md) · 27 words
+- [N.J.S.A. 45:8B-24.3. Continuing education credits not required for initial registration](45-8B-24.3.md) · 73 words
+- [N.J.S.A. 45:8B-26. Application for reinstatement](45-8B-26.md) · 84 words
+- [N.J.S.A. 45:8B-29. Communication privileged, waiver](45-8B-29.md) · 71 words
+- [N.J.S.A. 45:8B-30. Remission of fees, fines and penalties](45-8B-30.md) · 28 words
+- [N.J.S.A. 45:8B-31. Severability](45-8B-31.md) · 56 words
+- [N.J.S.A. 45:8B-33. Short title](45-8B-33.md) · 18 words
+- [N.J.S.A. 45:8B-34. Short title](45-8B-34.md) · 16 words
+- [N.J.S.A. 45:8B-35. Determinations](45-8B-35.md) · 67 words
+- [N.J.S.A. 45:8B-36. Definitions relative to counseling](45-8B-36.md) · 247 words
+- [N.J.S.A. 45:8B-37. Professional Counselor Examiners Committee](45-8B-37.md) · 302 words
+- [N.J.S.A. 45:8B-38. Powers, duties of committee](45-8B-38.md) · 182 words
+- [N.J.S.A. 45:8B-39. License required](45-8B-39.md) · 138 words
+- [N.J.S.A. 45:8B-40. Requirements, application for licensure as professional counselor](45-8B-40.md) · 291 words
+- [N.J.S.A. 45:8B-41. Requirements, application, for licensure as associate counselor](45-8B-41.md) · 176 words
+- [N.J.S.A. 45:8B-41.1. Requirements, application for licensure as rehabilitation counselor](45-8B-41.1.md) · 231 words
+- [N.J.S.A. 45:8B-41.2. Professional counselor, rehabilitation counselor, license issuance; alternate requirements](45-8B-41.2.md) · 371 words
+- [N.J.S.A. 45:8B-42. Review by committee of applicants](45-8B-42.md) · 172 words
+- [N.J.S.A. 45:8B-43. Addition of professional specialty designation to credentials](45-8B-43.md) · 99 words
+- [N.J.S.A. 45:8B-44. Clinical mental health counselor](45-8B-44.md) · 211 words
+- [N.J.S.A. 45:8B-45. Renewal of license, continuing education](45-8B-45.md) · 35 words
+- [N.J.S.A. 45:8B-45.1. Continuing education for certain professional counselors](45-8B-45.1.md) · 54 words
+- [N.J.S.A. 45:8B-46. Granting of license to practitioner licensed, certified out-of-State](45-8B-46.md) · 59 words
+- [N.J.S.A. 45:8B-47. Fees](45-8B-47.md) · 34 words
+- [N.J.S.A. 45:8B-48. Construction of act](45-8B-48.md) · 419 words
+- [N.J.S.A. 45:8B-49. Confidentiality of communications](45-8B-49.md) · 99 words
+- [N.J.S.A. 45:8B-50. Supervision for associate counselor required](45-8B-50.md) · 49 words
+- [N.J.S.A. 45:8B-51. Short title](45-8B-51.md) · 16 words
+- [N.J.S.A. 45:8B-52. Regulation, control of profession of art therapy](45-8B-52.md) · 56 words
+- [N.J.S.A. 45:8B-53. Definitions relative to art therapy](45-8B-53.md) · 293 words
+- [N.J.S.A. 45:8B-54. Art Therapists Advisory Committee](45-8B-54.md) · 209 words
+- [N.J.S.A. 45:8B-55. Committee members reimbursed, provided with facilities, personnel](45-8B-55.md) · 30 words
+- [N.J.S.A. 45:8B-56. Organization, officers, meetings](45-8B-56.md) · 70 words
+- [N.J.S.A. 45:8B-57. Powers, duties of committee](45-8B-57.md) · 139 words
+- [N.J.S.A. 45:8B-58. Licensure required](45-8B-58.md) · 77 words
+- [N.J.S.A. 45:8B-59. Construction of act](45-8B-59.md) · 168 words
+- [N.J.S.A. 45:8B-60. Eligibility for licensure as professional art therapist](45-8B-60.md) · 582 words
+- [N.J.S.A. 45:8B-61. Eligibility for licensure as associate art therapist](45-8B-61.md) · 388 words
+- [N.J.S.A. 45:8B-62. Issuance of license; fee](45-8B-62.md) · 93 words
+- [N.J.S.A. 45:8B-63. Issuance of license to out-of-State applicant](45-8B-63.md) · 66 words
+- [N.J.S.A. 45:8B-64. Qualification of existing art therapist](45-8B-64.md) · 139 words
+- [N.J.S.A. 45:8B-65. Continuing education](45-8B-65.md) · 203 words
+- [N.J.S.A. 45:8B-66. Confidentiality](45-8B-66.md) · 94 words
+- [N.J.S.A. 45:8B-67. Supervision of art therapy students](45-8B-67.md) · 82 words
+- [N.J.S.A. 45:8B-68. Short title](45-8B-68.md) · 17 words
+- [N.J.S.A. 45:8B-69. Regulation of creative arts therapy professions](45-8B-69.md) · 58 words
+- [N.J.S.A. 45:8B-70. Definitions relative to creative arts and activities therapy professions](45-8B-70.md) · 743 words
+- [N.J.S.A. 45:8B-71. State Board of Creative Arts and Activities Therapies](45-8B-71.md) · 339 words
+- [N.J.S.A. 45:8B-72. Reimbursement, office, meeting facilities, personnel](45-8B-72.md) · 30 words
+- [N.J.S.A. 45:8B-73. Organization of board, meetings, quorum](45-8B-73.md) · 70 words
+- [N.J.S.A. 45:8B-74. Powers, duties of board](45-8B-74.md) · 134 words
+- [N.J.S.A. 45:8B-75. Licensure required to practice drama, dance/movement therapy](45-8B-75.md) · 138 words
+- [N.J.S.A. 45:8B-76. Construction of act](45-8B-76.md) · 264 words
+- [N.J.S.A. 45:8B-77. Eligibility for licensure as clinical drama therapist](45-8B-77.md) · 939 words
+- [N.J.S.A. 45:8B-78. Eligibility for licensure as clinical dance/movement therapist](45-8B-78.md) · 978 words
+- [N.J.S.A. 45:8B-79. Eligibility for licensure as associate drama therapist](45-8B-79.md) · 625 words
+- [N.J.S.A. 45:8B-80. Eligibility for licensure as associate dance/movement therapist](45-8B-80.md) · 841 words
+- [N.J.S.A. 45:8B-81. Issuance of license to applicant by board](45-8B-81.md) · 93 words
+- [N.J.S.A. 45:8B-82. Issuance of license for creative arts therapy](45-8B-82.md) · 74 words
+- [N.J.S.A. 45:8B-83. Current practitioners may qualify as a licensed clinical drama therapist](45-8B-83.md) · 96 words
+- [N.J.S.A. 45:8B-84. Current practitioners may qualify for licensure as a clinical dance/movement therapist](45-8B-84.md) · 96 words
+- [N.J.S.A. 45:8B-85. Current practitioners may qualify as a licensed associate drama therapist](45-8B-85.md) · 113 words
+- [N.J.S.A. 45:8B-86. Current practitioners may qualify as a licensed associate dance/movement therapist](45-8B-86.md) · 95 words
+- [N.J.S.A. 45:8B-87. Continuing education required for license renewal](45-8B-87.md) · 234 words
+- [N.J.S.A. 45:8B-88. Communications confidential, privacy preserved](45-8B-88.md) · 141 words
+- [N.J.S.A. 45:8B-89. Standards for supervision of creative-arts therapy students](45-8B-89.md) · 33 words
+- [N.J.S.A. 45:8B-90. Art Therapists Advisory Committee abolished and replaced by the State Board of Creative Arts and Activities Therapies](45-8B-90.md) · 166 words
+- [N.J.S.A. 45:8B-90.1. Short title](45-8B-90.1.md) · 16 words
+- [N.J.S.A. 45:8B-90.2. Profession of music therapy subject to regulation, control](45-8B-90.2.md) · 51 words
+- [N.J.S.A. 45:8B-90.3. Definitions relative to music therapy](45-8B-90.3.md) · 657 words
+- [N.J.S.A. 45:8B-90.4. Responsibilities of State Board of Creative Arts Therapies](45-8B-90.4.md) · 128 words
+- [N.J.S.A. 45:8B-90.5. Licensure required](45-8B-90.5.md) · 66 words
+- [N.J.S.A. 45:8B-90.6. Construction of act](45-8B-90.6.md) · 204 words
+- [N.J.S.A. 45:8B-90.7. Eligibility for licensure](45-8B-90.7.md) · 162 words
+- [N.J.S.A. 45:8B-90.8. Issuance of license by board](45-8B-90.8.md) · 87 words
+- [N.J.S.A. 45:8B-90.9. Licensure of out-of-State practitioner](45-8B-90.9.md) · 66 words
+- [N.J.S.A. 45:8B-90.10. Qualification of current practitioners](45-8B-90.10.md) · 88 words
+- [N.J.S.A. 45:8B-90.11. Requirements for license renewal](45-8B-90.11.md) · 119 words
+- [N.J.S.A. 45:8B-91. Short title](45-8B-91.md) · 17 words
+- [N.J.S.A. 45:8B-92. Practice of applied behavior analysis](45-8B-92.md) · 66 words
+- [N.J.S.A. 45:8B-93. Definitions relative to the practice of applied behavior analysis](45-8B-93.md) · 220 words
+- [N.J.S.A. 45:8B-94. State Board of Applied Behavior Analyst Examiners](45-8B-94.md) · 256 words
+- [N.J.S.A. 45:8B-95. Organization of board, meetings, officers, quorum](45-8B-95.md) · 68 words
+- [N.J.S.A. 45:8B-96. Duties, responsibilities of board](45-8B-96.md) · 213 words
+- [N.J.S.A. 45:8B-97. Executive director, compensation](45-8B-97.md) · 58 words
+- [N.J.S.A. 45:8B-98. Licensure required to practice applied behavior analysis](45-8B-98.md) · 101 words
+- [N.J.S.A. 45:8B-99. Eligibility for licensure as applied behavior analyst](45-8B-99.md) · 108 words
+- [N.J.S.A. 45:8B-100. Eligibility for licensure as an assistant applied behavior analyst](45-8B-100.md) · 131 words
+- [N.J.S.A. 45:8B-101. Issuance, renewal of license; fee](45-8B-101.md) · 94 words
+- [N.J.S.A. 45:8B-102. Licensure of out-of-State practitioner](45-8B-102.md) · 64 words
+- [N.J.S.A. 45:8B-103. Construction of act](45-8B-103.md) · 806 words
+- [N.J.S.A. 45:8B-104. Short title](45-8B-104.md) · 16 words
+- [N.J.S.A. 45:8B-105. Findings, declarations relative to licensure of recreational therapists](45-8B-105.md) · 103 words
+- [N.J.S.A. 45:8B-106. Definitions relative to licensure of recreational therapists](45-8B-106.md) · 494 words
+- [N.J.S.A. 45:8B-107. Duties of State Board of Creative Arts and Activities Therapies](45-8B-107.md) · 173 words
+- [N.J.S.A. 45:8B-108. Licensure required to practice](45-8B-108.md) · 124 words
+- [N.J.S.A. 45:8B-109. Construction of act](45-8B-109.md) · 188 words
+- [N.J.S.A. 45:8B-110. Eligibility for licensure](45-8B-110.md) · 114 words
+- [N.J.S.A. 45:8B-111. Issuance of license](45-8B-111.md) · 90 words
+- [N.J.S.A. 45:8B-112. Granting of license to out-of-State practitioner](45-8B-112.md) · 57 words
+- [N.J.S.A. 45:8B-113. Client confidentiality](45-8B-113.md) · 50 words
+- [N.J.S.A. 45:8B-114. State enters Counseling Compact; counseling services](45-8B-114.md) · 7,674 words

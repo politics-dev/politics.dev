@@ -1,0 +1,251 @@
+---
+code: us-ms/statutes/61
+place: us-ms
+title: "Title 61. Aviation"
+chapter: "Chapter 7.. Airport Zoning"
+sections: 15
+words: 3208
+as_of: "Release 78, July 2020"
+source: "https://www.sos.ms.gov/"
+---
+
+# Chapter 7.. Airport Zoning
+
+[United States](../../../../../README.md) › [Mississippi](../../../README.md) › [Mississippi Code of 1972](../README.md) › [Title 61. Aviation](README.md) › **Chapter 7.. Airport Zoning**
+
+15 sections, word for word from the Mississippi Legislature, by way of Public.Resource.Org and UniCourt. Release 78, July 2020.
+
+- [Miss. Code § 61-7-1. Short title.](#61-7-1)
+- [Miss. Code § 61-7-3. Definitions.](#61-7-3)
+- [Miss. Code § 61-7-5. Airport hazards declared contrary to public interest.](#61-7-5)
+- [Miss. Code § 61-7-7. Power to adopt airport zoning regulations.](#61-7-7)
+- [Miss. Code § 61-7-9. Relationship of airport regulations to comprehensive zoning ordinance.](#61-7-9)
+- [Miss. Code § 61-7-11. Procedure for adoption of zoning regulations.](#61-7-11)
+- [Miss. Code § 61-7-13. Airport zoning commission.](#61-7-13)
+- [Miss. Code § 61-7-15. Requirements of airport zoning regulations generally.](#61-7-15)
+- [Miss. Code § 61-7-17. Permits and variances.](#61-7-17)
+- [Miss. Code § 61-7-19. Administration of airport zoning regulations.](#61-7-19)
+- [Miss. Code § 61-7-21. Board of adjustment.](#61-7-21)
+- [Miss. Code § 61-7-23. Appeals of administrative decisions to board of adjustment.](#61-7-23)
+- [Miss. Code § 61-7-25. Judicial review of administrative decisions.](#61-7-25)
+- [Miss. Code § 61-7-27. Penalties for violations of chapter and rules, regulations, orders, etc.; enforcement.](#61-7-27)
+- [Miss. Code § 61-7-29. Acquisition of air rights.](#61-7-29)
+
+<!-- section us-ms/statutes/61/61-7-1 -->
+<a name="61-7-1"></a>
+
+## Miss. Code § 61-7-1. Short title.
+
+<sub>[us-ms/statutes/61/61-7-1](#61-7-1)</sub>
+
+This chapter shall be known and may be cited as the “Airport Zoning Law.”
+
+*History:* Codes, 1942, § 7544-15; Laws, 1950, ch. 284, § 15, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-3 -->
+<a name="61-7-3"></a>
+
+## Miss. Code § 61-7-3. Definitions.
+
+<sub>[us-ms/statutes/61/61-7-3](#61-7-3)</sub>
+
+As used in this chapter, unless the context otherwise requires:
+
+(1) “Airport” means any area of land or water designed and set aside for the landing and taking-off of aircraft and utilized or to be utilized in the interest of the public for such purposes, including airports and airport facilities owned, operated or controlled by the United States Government for use by military aircraft. However, none of the provisions of this chapter shall be construed as granting to a political subdivision any power or authority that is prohibited by or that is in conflict with any law of the United States or any rule or regulation of any department, board, commission or agency of the United States.
+
+(2) “Airport hazard” means any structure or tree or use of land which obstructs the airspace required for the flight of aircraft in landing or taking-off at any airport or is otherwise hazardous to such landing or taking-off of aircraft.
+
+(3) “Airport hazard area” means any area of land or water upon which an airport hazard might be established if not prevented as provided in this chapter.
+
+(4) “Political subdivision” means any municipality, city, town, village or county.
+
+(5) “Person” means any individual, firm, copartnership, corporation, company, association, joint-stock association, or body politic, and includes any trustee, receiver, assignee or other similar representative thereof.
+
+(6) “Structure” means any object constructed or installed by man, including but without limitation, buildings, towers, smokestacks and overhead transmission lines.
+
+(7) “Tree” means any object of natural growth.
+
+*History:* Codes, 1942, § 7544-01; Laws, 1950, ch. 284, § 1; Laws, 1994, ch. 301, § 1, eff from and after passage (approved February 14, 1994).
+
+<!-- section us-ms/statutes/61/61-7-5 -->
+<a name="61-7-5"></a>
+
+## Miss. Code § 61-7-5. Airport hazards declared contrary to public interest.
+
+<sub>[us-ms/statutes/61/61-7-5](#61-7-5)</sub>
+
+It is hereby found that an airport hazard endangers the lives and property of users of the airport and of occupants of land in its vicinity, and also, if of the obstruction type, in effect reduces the size of the area available for the landing, taking-off and maneuvering of aircraft, thus tending to destroy or impair the utility of the airport and the public investment therein. Accordingly, it is hereby declared: (a) that the creation or establishment of an airport hazard is a public nuisance and an injury to the community served by the airport in question; (b) that it is therefore necessary in the interest of the public health, public safety, and general welfare that the creation or establishment of airport hazards be prevented; and (c) that this should be accomplished, to the extent legally possible, by exercise of the police power, without compensation. It is further declared that both the prevention of the creation or establishment of airport hazards and the elimination, removal, alteration, mitigation, or making and lighting of existing airport hazards are public purposes for which political subdivisions may raise and expend public funds and acquire land or property interest therein.
+
+*History:* Codes, 1942, § 7544-02; Laws, 1950, ch. 284, § 2, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-7 -->
+<a name="61-7-7"></a>
+
+## Miss. Code § 61-7-7. Power to adopt airport zoning regulations.
+
+<sub>[us-ms/statutes/61/61-7-7](#61-7-7)</sub>
+
+(1) In order to prevent the creation or establishment of airport hazards, every political subdivision having an airport hazard within its territorial limits may adopt, administer, and enforce under the police power and in the manner and upon the conditions prescribed in this chapter, airport zoning regulations for such airport hazard area. Such regulations may divide such area into zones, and, within such zones, specify the land uses permitted and regulate and restrict the height to which structures and trees be erected or allowed to grow.
+
+(2) Where an airport is owned or controlled by a political subdivision or by any state institution and any airport hazard area appertaining to such airport is located outside the territorial limits of said political subdivision, within or without the state, the political subdivision owning and controlling the airport or within which the airport owned and controlled by a state institution is located and the political subdivisions within which the airport hazard area is located may, by ordinance or resolution duly adopted, create a joint airport zoning board. Said board shall have the same power to adopt, administer and enforce airport zoning regulations applicable to the airport hazard in question as that vested by subsection (1) in the political subdivisions within which such area is located. Each such joint board shall have as members two representatives appointed by each political subdivision participating in its creation and, in addition, a chairman elected by a majority of the members so appointed.
+
+*History:* Codes, 1942, § 7544-03; Laws, 1950, ch. 284, § 3; Laws, 1956, ch. 362.
+
+<!-- section us-ms/statutes/61/61-7-9 -->
+<a name="61-7-9"></a>
+
+## Miss. Code § 61-7-9. Relationship of airport regulations to comprehensive zoning ordinance.
+
+<sub>[us-ms/statutes/61/61-7-9](#61-7-9)</sub>
+
+In the event that a political subdivision has adopted, or hereafter adopts, a comprehensive zoning ordinance regulating, among other things, the height of buildings, any airport zoning regulations applicable to the same area or portion thereof, may be incorporated in and made a part of such comprehensive zoning regulations, and be administered and enforced in connection therewith.
+
+In the event of conflict between any airport zoning regulations adopted under this chapter and any other regulations applicable to the same area, whether the conflict be with respect to the height of structures or trees, the use of land, or any other matter, and whether such other regulations were adopted by the airport zoning regulations or by some other political subdivision, the more stringent limitation or requirement shall govern and prevail.
+
+*History:* Codes, 1942, § 7544-04; Laws, 1950, ch. 284, § 4, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-11 -->
+<a name="61-7-11"></a>
+
+## Miss. Code § 61-7-11. Procedure for adoption of zoning regulations.
+
+<sub>[us-ms/statutes/61/61-7-11](#61-7-11)</sub>
+
+No airport zoning regulations shall be adopted, amended, or changed under this chapter except by action of the legislative body of the political subdivision in question, or the joint board provided for in subsection (2) of Section 61-7-7, after a public hearing in relation thereto, at which parties in interest and citizens shall have an opportunity to be heard. At least 15 days’ notice of the hearing shall be published in an official paper, or a paper of general circulation, in the political subdivision or subdivisions in which is located the airport hazard to be zoned.
+
+*History:* Codes, 1942, § 7544-05; Laws, 1950, ch. 284, § 5, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-13 -->
+<a name="61-7-13"></a>
+
+## Miss. Code § 61-7-13. Airport zoning commission.
+
+<sub>[us-ms/statutes/61/61-7-13](#61-7-13)</sub>
+
+Prior to the initial zoning of any airport hazard area under this chapter, the political subdivision or joint airport zoning board which is to adopt the regulations shall appoint a commission, to be known as the airport zoning commission, to recommend the boundaries of the various zones to be established and the regulations to be adopted therefor. Such commission shall make a preliminary report and hold public hearings thereon before submitting its final report, and the legislative body of the political subdivision or the joint airport zoning board shall not hold its public hearings or take other action until it has received the final report of such commission. Where a city plan commission or comprehensive zoning commission already exists, it may be appointed as the airport zoning commission.
+
+*History:* Codes, 1942, § 7544-05; Laws, 1950, ch. 284, § 5, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-15 -->
+<a name="61-7-15"></a>
+
+## Miss. Code § 61-7-15. Requirements of airport zoning regulations generally.
+
+<sub>[us-ms/statutes/61/61-7-15](#61-7-15)</sub>
+
+All airport zoning regulations adopted under this chapter shall be reasonable and none shall impose any requirements or restriction which is not reasonably necessary to effectuate the purposes of this chapter. In determining what regulations it may adopt, each political subdivision and joint airport zoning board shall consider, among other things, the character of the flying operations expected to be conducted at the airport, the nature of the terrain within the airport hazard area, the character of the neighborhood, and the uses to which the property to be zoned is put and adaptable.
+
+No airport zoning regulations adopted under this chapter shall require the removal, lowering or other change or alteration of any structure or tree not conforming to the regulations when adopted or amended, or otherwise interfere with the continuance of any non-conforming use, except as provided in subsection (3) of Section 61-7-17.
+
+*History:* Codes, 1942, § 7544-06; Laws, 1950, ch. 284, § 6, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-17 -->
+<a name="61-7-17"></a>
+
+## Miss. Code § 61-7-17. Permits and variances.
+
+<sub>[us-ms/statutes/61/61-7-17](#61-7-17)</sub>
+
+(1) Any airport zoning regulations adopted under this chapter may require that a permit be obtained before any new structure or use may be constructed or established and before any existing use or structure may be substantially changed or substantially altered or repaired. In any event, however, all such regulations shall provide that before any non-conforming structure or tree may be replaced, substantially altered or repaired, rebuilt, allowed to grow higher, or replanted, a permit must be secured from the administrative agency authorized to administer and enforce the regulations, authorizing such replacement, change or repair. No permit shall be granted that would allow the establishment or creation of an airport hazard or permit a non-conforming structure or tree or non-conforming use to be made or become higher or become a greater hazard to air navigation than it was when the applicable regulation was adopted or than it is when the application for a permit is made. Except as provided herein, all applications for permits shall be granted.
+
+(2) Any person desiring to erect any structure, or increase the height of any structure, or permit the growth of any tree, or otherwise use his property in violation of airport zoning regulations adopted under this chapter, may apply to the board of adjustment for a variance from the zoning regulations in question. Such variances shall be allowed where a literal application or enforcement of the regulations would result in practical difficulty or unnecessary hardship and the relief granted would not be contrary to the public interest but do substantial justice and be in accordance with the spirit of the regulations and this chapter. Any variance may be allowed subject to any reasonable conditions that the board of adjustment may deem necessary to effectuate the purposes of this chapter.
+
+(3) In granting any permit or variance under this section, the administrative agency or board of adjustment may, if it deems such action advisable to effectuate the purposes of this chapter and reasonable in the circumstances, so condition such permit or variance as to require the owner of the structure or tree in question to permit the political subdivision, at its own expense, to install, operate and maintain thereon such markers and lights as may be necessary to indicate to flyers the presence of an airport hazard.
+
+*History:* Codes, 1942, § 7544-07; Laws, 1950, ch. 284, § 7, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-19 -->
+<a name="61-7-19"></a>
+
+## Miss. Code § 61-7-19. Administration of airport zoning regulations.
+
+<sub>[us-ms/statutes/61/61-7-19](#61-7-19)</sub>
+
+All airport zoning regulations adopted under this chapter shall provide for the administration and enforcement of such regulations by an administrative agency which may be an agency created by such regulations or any official, board, or other existing agency of the political subdivision adopting the regulations or of one of the political subdivisions which participated in the creation of the joint airport zoning board adopting the regulations, if satisfactory to that political subdivision, but in no case shall such administrative agency be or include any member of the board of adjustment. The duties of any administrative agency designated pursuant to this section shall include that of hearing and deciding all permits under subsection (1) of Section 61-7-17. Such agency shall not have or exercise any of the powers delegated in this chapter to the board of adjustment.
+
+*History:* Codes, 1942, § 7544-09; Laws, 1950, ch. 284, § 9, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-21 -->
+<a name="61-7-21"></a>
+
+## Miss. Code § 61-7-21. Board of adjustment.
+
+<sub>[us-ms/statutes/61/61-7-21](#61-7-21)</sub>
+
+(1) All airport zoning regulations adopted under this chapter shall provide for a board of adjustment to be composed of not less than three members, to have and exercise the following powers:
+
+(a) To hear and decide appeals from any order, requirement, decision, or determination made by the administrative agency in the enforcement of the airport zoning regulations, as provided in Section 61-7-23.
+
+(b) To hear and decide any special exceptions to the terms of the airport zoning regulations upon which such board may be required to pass under such regulations.
+
+(c) To hear and decide specific variances under subsection (2) of section 61-7-17.
+
+(2) Where a zoning board of appeals or adjustment already exists, it may be appointed as the board of adjustment. Otherwise, the board of adjustment shall consist of five members, each to be appointed for a term of three years by the authority adopting the regulations and to be removable by the appointing authority for cause, upon written charges and after public hearing.
+
+(3) The concurring vote of a majority of the members of the board of adjustment shall be sufficient to reverse any order, requirement, decision, or determination, of the administrative agency, or to decide in favor of the applicant on any matter upon which it is required to pass under the airport zoning regulations, or to effect any variation in such regulations.
+
+(4) The board shall adopt rules in accordance with the provisions of the ordinances or resolution by which it was created. Meetings of the board shall be held at the call of the chairman and at such other times as the board may determine. The chairman, or in his absence, the acting chairman, may administer oaths and compel the attendance of witnesses. All hearings of the board shall be public. The board shall keep minutes of its proceedings, showing the vote of each member upon each question, or, if absent or failing to vote, indicating such fact. The board shall keep records of its examinations and other official actions, all of which shall immediately be filed in the office of the board and shall be a public record.
+
+*History:* Codes, 1942, § 7544-10; Laws, 1950, ch. 284, § 10, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-23 -->
+<a name="61-7-23"></a>
+
+## Miss. Code § 61-7-23. Appeals of administrative decisions to board of adjustment.
+
+<sub>[us-ms/statutes/61/61-7-23](#61-7-23)</sub>
+
+Any person aggrieved by any decision of an administrative agency made in its administration of airport zoning regulations adopted under this chapter, or any governing body of a political subdivision, or any joint airport zoning board, which is of the opinion that a decision of such an administrative agency is an improper application of airport zoning regulations of concern to such governing body or board, may appeal to the board of adjustment authorized to hear and decide appeals from the decisions of such administrative agency.
+
+All appeals taken under this section must be taken within a reasonable time, as provided by the rules of the board, by filing with the agency from which the appeal is taken and with the board, a notice of appeal specifying the grounds thereof. The agency from which the appeal is taken shall forthwith transmit to the board all the papers constituting the record upon which the action appealed from was taken.
+
+An appeal shall stay all proceedings in furtherance of the action appealed from, unless the agency from which the appeal is taken certifies to the board, after the notice of appeal has been filed with it, that by reason of the facts stated in the certificate a stay would, in its opinion, cause imminent peril to life or property. In such cases proceedings shall not be stayed otherwise than by order of the board on notice to the agency from which the appeal is taken and on due cause shown.
+
+The board shall fix a reasonable time for the hearing of appeals, give public notice and due notice to the parties in interest, and decide the same within a reasonable time. Upon the hearing any party may appear in person or by agent or by attorney.
+
+The board may, in conformity with the provisions of this chapter, reverse, affirm, wholly or partly, or modify, the order, requirement, decision, or determination appealed from and may make such order, requirement, decision, or determination as ought to be made, and to that end shall have all the powers of the administrative agency from which the appeal is taken.
+
+*History:* Codes, 1942, § 7544-08; Laws, 1950, ch. 284, § 8, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-25 -->
+<a name="61-7-25"></a>
+
+## Miss. Code § 61-7-25. Judicial review of administrative decisions.
+
+<sub>[us-ms/statutes/61/61-7-25](#61-7-25)</sub>
+
+Any person aggrieved, or taxpayer affected, by any decision of a board of adjustment, or any governing body of a political subdivision or any joint airport zoning board which is of the opinion that a decision of a board of adjustment is illegal, may present to the circuit court of the county wherein such decision was rendered a verified petition setting forth that the decision is illegal, in whole or in part, and specifying the grounds of illegality. Such petition shall be presented to the court within 30 days after the decision is filed in the office of the board.
+
+Upon presentation of such petition the court may allow a writ of certiorari directed to the board of adjustment to review such decision of the board. The allowance of the writ shall not stay proceedings upon the decision appealed from, but the court may, on application, on notice to the board and on due cause shown, grant a restraining order.
+
+The board of adjustment shall not be required to return the original papers acted upon by it, but it shall be sufficient to return certified or sworn copies thereof or of such portions thereof as may be called for by the writ. The return shall concisely set forth such other facts as may be pertinent and material to show the grounds of the decision appealed from and shall be verified.
+
+The court shall have exclusive jurisdiction to affirm, modify, or set aside the decision brought up for review, in whole or in part, and if need be, to order further proceedings by the board of adjustment. The findings of fact of the board, if supported by substantial evidence, shall be accepted by the court as conclusive. No objection to a decision of the board shall be considered by the court unless such objection shall have been urged before the board, or, if it was not so urged, unless there were reasonable grounds for failure to do so.
+
+Cost shall not be allowed against the board of adjustment unless it appears to the court that it acted with gross negligence, in bad faith, or with malice, in making the decision appealed from.
+
+In any case in which airport zoning regulations adopted under this chapter, although generally reasonable, are held by a court to interfere with the use or enjoyment of a particular structure or parcel of land to such an extent, or to be so onerous in their application to such a structure or parcel of land, as to constitute a taking or deprivation of that property in violation of the constitution of this state or the Constitution of the United States, such holding shall not affect the application of such regulations to other structures and parcels of land.
+
+*History:* Codes, 1942, § 7544-11; Laws, 1950, ch. 284, § 11, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-27 -->
+<a name="61-7-27"></a>
+
+## Miss. Code § 61-7-27. Penalties for violations of chapter and rules, regulations, orders, etc.; enforcement.
+
+<sub>[us-ms/statutes/61/61-7-27](#61-7-27)</sub>
+
+Each violation of this chapter or of any regulations, orders, or rulings promulgated or made pursuant to this chapter, shall constitute a misdemeanor and shall be punishable by a fine of not more than five hundred dollars ($500.00) or imprisonment for not more than 30 days or by both such fine and imprisonment. Each day a violation continues to exist shall constitute a separate offense. In addition, the political subdivision or agency adopting zoning regulations under this chapter may institute in any court of competent jurisdiction, an action to prevent, restrain, correct, or abate any violation of this chapter, or of airport zoning regulations adopted under this chapter, or of any order or ruling made in connection with their administration or enforcement. The court shall adjudge to the plaintiff such relief, by way of injunction (which may be mandatory) or otherwise, as may be proper under all the facts and circumstances of the case, in order fully to effectuate the purposes of this chapter and of the regulations adopted and orders and rulings made pursuant thereto.
+
+*History:* Codes, 1942, § 7544-12; Laws, 1950, ch. 284, § 12, eff from and after passage (approved March 21, 1950).
+
+<!-- section us-ms/statutes/61/61-7-29 -->
+<a name="61-7-29"></a>
+
+## Miss. Code § 61-7-29. Acquisition of air rights.
+
+<sub>[us-ms/statutes/61/61-7-29](#61-7-29)</sub>
+
+In any case in which: (1) it is desired to remove, lower, or otherwise terminate a nonconforming structure or use; or (2) the approach protection necessary cannot, because of constitutional limitations, be provided by airport zoning regulations under this chapter; or (3) it appears advisable that the necessary approach protection be provided by acquisition of property rights rather than by airport zoning regulations, then the political subdivision within which the property or non-conforming use is located or the political subdivision owning the airport or served by it may acquire, by purchase, grant, or condemnation in the manner provided by the law under which political subdivisions are authorized to acquire real property for public purposes, such air right, aviation easement, or other estate or interest in the property or non-conforming structure or use in question as may be necessary to effectuate the purposes of this chapter.
+
+*History:* Codes, 1942, § 7544-13; Laws, 1950, ch. 284, § 13, eff from and after passage (approved March 21, 1950).

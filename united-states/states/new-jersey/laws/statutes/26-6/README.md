@@ -1,0 +1,91 @@
+# N.J.S.A. 26:6
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 6. Code id: `us-nj/statutes`. 87 sections, 14,395 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:6-1. Definitions](26-6-1.md) · 370 words
+- [N.J.S.A. 26:6-2. Power of local board](26-6-2.md) · 29 words
+- [N.J.S.A. 26:6-3. Prohibition of public funerals; penalty](26-6-3.md) · 115 words
+- [N.J.S.A. 26:6-4. Computation of death rate](26-6-4.md) · 178 words
+- [N.J.S.A. 26:6-4.1. Certificate of death](26-6-4.1.md) · 130 words
+- [N.J.S.A. 26:6-4.2. Undertaker to make inquiry, report, penalty for failure to report](26-6-4.2.md) · 297 words
+- [N.J.S.A. 26:6-5. Cemeteries dangerous to public health; action for relief; costs](26-6-5.md) · 169 words
+- [N.J.S.A. 26:6-5.1. Necessity of death certificate and burial or removal permit](26-6-5.1.md) · 37 words
+- [N.J.S.A. 26:6-5.2. Recording of deaths](26-6-5.2.md) · 107 words
+- [N.J.S.A. 26:6-5.3. Certifying deaths](26-6-5.3.md) · 25 words
+- [N.J.S.A. 26:6-5.4. Fees](26-6-5.4.md) · 51 words
+- [N.J.S.A. 26:6-6. Execution of death certificate](26-6-6.md) · 405 words
+- [N.J.S.A. 26:6-7. Contents of death certificate](26-6-7.md) · 517 words
+- [N.J.S.A. 26:6-8. Duty to furnish particulars; verification](26-6-8.md) · 399 words
+- [N.J.S.A. 26:6-8.1. Determination, pronouncement of death](26-6-8.1.md) · 119 words
+- [N.J.S.A. 26:6-8.2. Notification](26-6-8.2.md) · 153 words
+- [N.J.S.A. 26:6-8.3. List of contagious, infectious, communicable diseases](26-6-8.3.md) · 69 words
+- [N.J.S.A. 26:6-8.4. Penalty for violation](26-6-8.4.md) · 107 words
+- [N.J.S.A. 26:6-8.5. Alzheimer's disease, related disorders, listing as secondary cause of death](26-6-8.5.md) · 182 words
+- [N.J.S.A. 26:6-8.6. Professionals certifying death to provide testing, related actions necessary for survivors to claim certain benefits](26-6-8.6.md) · 83 words
+- [N.J.S.A. 26:6-9. Death occurring without medical attendance](26-6-9.md) · 116 words
+- [N.J.S.A. 26:6-10. Unavailability of attending physician, advanced practice nurse](26-6-10.md) · 111 words
+- [N.J.S.A. 26:6-11. Certificate of fetal death](26-6-11.md) · 179 words
+- [N.J.S.A. 26:6-13. Incomplete certificate of death](26-6-13.md) · 31 words
+- [N.J.S.A. 26:6-14. Issuance of burial, removal permit; correction of death certificate; completion](26-6-14.md) · 133 words
+- [N.J.S.A. 26:6-16. Contents of burial, removal permit](26-6-16.md) · 79 words
+- [N.J.S.A. 26:6-17. Fee for burial, removal or transit permit](26-6-17.md) · 115 words
+- [N.J.S.A. 26:6-20. Burial in district other than place of death](26-6-20.md) · 45 words
+- [N.J.S.A. 26:6-21. Emergency burial or removal permit](26-6-21.md) · 83 words
+- [N.J.S.A. 26:6-22. Form of emergency permit](26-6-22.md) · 129 words
+- [N.J.S.A. 26:6-23. Transportation of certain bodies in sealed casket; license](26-6-23.md) · 81 words
+- [N.J.S.A. 26:6-24. Rules for transportation of body](26-6-24.md) · 57 words
+- [N.J.S.A. 26:6-25. Necessity of transit permit](26-6-25.md) · 44 words
+- [N.J.S.A. 26:6-26. Contents of transit permit](26-6-26.md) · 76 words
+- [N.J.S.A. 26:6-27. Disposition of transit permit](26-6-27.md) · 67 words
+- [N.J.S.A. 26:6-28. Burial or removal permit for imported bodies](26-6-28.md) · 55 words
+- [N.J.S.A. 26:6-29. Acceptance for shipment](26-6-29.md) · 54 words
+- [N.J.S.A. 26:6-31. Delivery of burial or removal papers](26-6-31.md) · 42 words
+- [N.J.S.A. 26:6-32. Require compliance with laws](26-6-32.md) · 47 words
+- [N.J.S.A. 26:6-33. Indorsement and return of burial or removal papers](26-6-33.md) · 72 words
+- [N.J.S.A. 26:6-34. Record of burial](26-6-34.md) · 70 words
+- [N.J.S.A. 26:6-35. Procedure when no person in charge of cemetery](26-6-35.md) · 75 words
+- [N.J.S.A. 26:6-36. Depth of burials; bodies in private vaults](26-6-36.md) · 143 words
+- [N.J.S.A. 26:6-37. Disinterments; when allowed; permits](26-6-37.md) · 54 words
+- [N.J.S.A. 26:6-38. Disinterment of bodies of persons dying of communicable disease](26-6-38.md) · 109 words
+- [N.J.S.A. 26:6-39. Bodies in receiving vaults](26-6-39.md) · 55 words
+- [N.J.S.A. 26:6-40. Powers of municipal authorities and local board](26-6-40.md) · 44 words
+- [N.J.S.A. 26:6-41. Violations; punishment](26-6-41.md) · 52 words
+- [N.J.S.A. 26:6-49. Amount; recovery](26-6-49.md) · 85 words
+- [N.J.S.A. 26:6-50. Persons who may consent to examination](26-6-50.md) · 145 words
+- [N.J.S.A. 26:6-58.4. Findings, declarations](26-6-58.4.md) · 111 words
+- [N.J.S.A. 26:6-58.5. Transplant recovery technician's recovery of human body part](26-6-58.5.md) · 66 words
+- [N.J.S.A. 26:6-58.6. Medical record reviews by procurement organization](26-6-58.6.md) · 39 words
+- [N.J.S.A. 26:6-60.2. Maintenance of records by hospital relative to anatomical gifts](26-6-60.2.md) · 43 words
+- [N.J.S.A. 26:6-66. Short title](26-6-66.md) · 27 words
+- [N.J.S.A. 26:6-67. Findings, declarations relative to organ and tissue donation initiatives](26-6-67.md) · 411 words
+- [N.J.S.A. 26:6-68. Short title](26-6-68.md) · 17 words
+- [N.J.S.A. 26:6-69. Standards for anatomical research recovery organization](26-6-69.md) · 85 words
+- [N.J.S.A. 26:6-70. Definitions relative to anatomical gifts for educational and research use](26-6-70.md) · 342 words
+- [N.J.S.A. 26:6-71. Registration as anatomical research recovery organization](26-6-71.md) · 176 words
+- [N.J.S.A. 26:6-72. Requirements for operating as an anatomical research recovery organization](26-6-72.md) · 253 words
+- [N.J.S.A. 26:6-73. Violation](26-6-73.md) · 37 words
+- [N.J.S.A. 26:6-74. Powers of commissioner relative to violations](26-6-74.md) · 126 words
+- [N.J.S.A. 26:6-75. Violations, penalties](26-6-75.md) · 344 words
+- [N.J.S.A. 26:6-76. Rules, regulations](26-6-76.md) · 55 words
+- [N.J.S.A. 26:6-77. Short title](26-6-77.md) · 55 words
+- [N.J.S.A. 26:6-78. Definitions relative to anatomical gifts](26-6-78.md) · 971 words
+- [N.J.S.A. 26:6-79. Applicability of act](26-6-79.md) · 27 words
+- [N.J.S.A. 26:6-80. Anatomical gift by living donor](26-6-80.md) · 141 words
+- [N.J.S.A. 26:6-81. Procedure for donor to make anatomical gift](26-6-81.md) · 289 words
+- [N.J.S.A. 26:6-82. Amendment, revocation of anatomical gift by donor](26-6-82.md) · 321 words
+- [N.J.S.A. 26:6-83. Refusal to make anatomical gift](26-6-83.md) · 301 words
+- [N.J.S.A. 26:6-84. Person other than donor prohibited from making anatomical gift, exceptions](26-6-84.md) · 422 words
+- [N.J.S.A. 26:6-85. Person authorized to make anatomical gift of a decedent's body](26-6-85.md) · 644 words
+- [N.J.S.A. 26:6-86. Recipients of anatomical gift](26-6-86.md) · 594 words
+- [N.J.S.A. 26:6-86.1. Findings, declarations relative to anatomical gifts](26-6-86.1.md) · 170 words
+- [N.J.S.A. 26:6-86.2. Eligibility to receive anatomical gift](26-6-86.2.md) · 205 words
+- [N.J.S.A. 26:6-87. Search for potential donor, document of refusal; permitted entities](26-6-87.md) · 174 words
+- [N.J.S.A. 26:6-88. Delivery of document of gift or a refusal](26-6-88.md) · 95 words
+- [N.J.S.A. 26:6-89. Notification by hospital relative to donor status](26-6-89.md) · 920 words
+- [N.J.S.A. 26:6-90. Notification of death to procurement organization](26-6-90.md) · 69 words
+- [N.J.S.A. 26:6-91. Immunity from liability](26-6-91.md) · 129 words
+- [N.J.S.A. 26:6-92. Valid document of gift](26-6-92.md) · 126 words
+- [N.J.S.A. 26:6-93. Requirements relative to donations from individuals having an advance directive](26-6-93.md) · 326 words
+- [N.J.S.A. 26:6-94. Cooperation of medical examiner with procurement organization](26-6-94.md) · 201 words
+- [N.J.S.A. 26:6-95. Application, construction](26-6-95.md) · 33 words
+- [N.J.S.A. 26:6-96. Acts modified, limited, superseded](26-6-96.md) · 60 words

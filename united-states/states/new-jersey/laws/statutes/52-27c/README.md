@@ -1,0 +1,100 @@
+# N.J.S.A. 52:27C
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 27C. Code id: `us-nj/statutes`. 96 sections, 12,181 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:27C-1. Department of Economic Development](52-27C-1.md) · 23 words
+- [N.J.S.A. 52:27C-2. Commissioner; appointment; term of office; compensation](52-27C-2.md) · 63 words
+- [N.J.S.A. 52:27C-3. Economic Council; membership; terms; chairman](52-27C-3.md) · 103 words
+- [N.J.S.A. 52:27C-4. Divisions; directors; terms; compensation](52-27C-4.md) · 188 words
+- [N.J.S.A. 52:27C-5. Transfer of powers and duties of various agencies](52-27C-5.md) · 46 words
+- [N.J.S.A. 52:27C-6. Transfer of functions, etc., of Municipal Aid Administration](52-27C-6.md) · 36 words
+- [N.J.S.A. 52:27C-7. Additional powers and duties of commissioner](52-27C-7.md) · 202 words
+- [N.J.S.A. 52:27C-8. Coordination of post-war planning](52-27C-8.md) · 41 words
+- [N.J.S.A. 52:27C-9. Services of other departments or agencies; delegation of powers](52-27C-9.md) · 76 words
+- [N.J.S.A. 52:27C-10. Additional powers and duties of council](52-27C-10.md) · 113 words
+- [N.J.S.A. 52:27C-11. Federal grants](52-27C-11.md) · 74 words
+- [N.J.S.A. 52:27C-12. Policies and programs](52-27C-12.md) · 91 words
+- [N.J.S.A. 52:27C-13. Private work reserves](52-27C-13.md) · 49 words
+- [N.J.S.A. 52:27C-14. Direction and use of private work reserves](52-27C-14.md) · 58 words
+- [N.J.S.A. 52:27C-15. Public informational material](52-27C-15.md) · 32 words
+- [N.J.S.A. 52:27C-16. Study of transportation; harbor, etc., facilities](52-27C-16.md) · 97 words
+- [N.J.S.A. 52:27C-17. Adoption of improved methods, etc., of transportation](52-27C-17.md) · 112 words
+- [N.J.S.A. 52:27C-18. Plans for physical development of state; coordination; housing](52-27C-18.md) · 325 words
+- [N.J.S.A. 52:27C-19. Notice to commissioner of public improvements](52-27C-19.md) · 74 words
+- [N.J.S.A. 52:27C-20. Maps and surveys](52-27C-20.md) · 48 words
+- [N.J.S.A. 52:27C-21. Co-operation with other planning boards](52-27C-21.md) · 26 words
+- [N.J.S.A. 52:27C-22. Public housing and development authority](52-27C-22.md) · 57 words
+- [N.J.S.A. 52:27C-23. Powers of authority](52-27C-23.md) · 31 words
+- [N.J.S.A. 52:27C-24. Additional powers of authority](52-27C-24.md) · 484 words
+- [N.J.S.A. 52:27C-24.1. Fund for assistance to homeless](52-27C-24.1.md) · 154 words
+- [N.J.S.A. 52:27C-25. Housing projects; rentals](52-27C-25.md) · 97 words
+- [N.J.S.A. 52:27C-26. Taxation of property of authority](52-27C-26.md) · 70 words
+- [N.J.S.A. 52:27C-27. Approval of housing project by municipality](52-27C-27.md) · 44 words
+- [N.J.S.A. 52:27C-28. Public work reserve to be maintained; duties of department](52-27C-28.md) · 168 words
+- [N.J.S.A. 52:27C-29. Description of projects to be furnished department](52-27C-29.md) · 57 words
+- [N.J.S.A. 52:27C-30. Copies of plans, etc., of improvements receiving federal aid to be filed with department](52-27C-30.md) · 50 words
+- [N.J.S.A. 52:27C-31. No Federal aid unless commissioner has opportunity to recommend](52-27C-31.md) · 80 words
+- [N.J.S.A. 52:27C-32. Recommendations to be published](52-27C-32.md) · 30 words
+- [N.J.S.A. 52:27C-33. Surveys and plans](52-27C-33.md) · 59 words
+- [N.J.S.A. 52:27C-34. Allotments toward cost of plans and specifications](52-27C-34.md) · 55 words
+- [N.J.S.A. 52:27C-35. Application for allotments](52-27C-35.md) · 80 words
+- [N.J.S.A. 52:27C-36. Total cost of allotments limited](52-27C-36.md) · 62 words
+- [N.J.S.A. 52:27C-37. Effect of grant of state aid; limitation of allotments](52-27C-37.md) · 122 words
+- [N.J.S.A. 52:27C-38. Assistance and data to be furnished](52-27C-38.md) · 47 words
+- [N.J.S.A. 52:27C-39. Termination of authority to allot funds for plans](52-27C-39.md) · 26 words
+- [N.J.S.A. 52:27C-47. Quarters for department](52-27C-47.md) · 25 words
+- [N.J.S.A. 52:27C-48. Employees, etc., of abolished agencies](52-27C-48.md) · 23 words
+- [N.J.S.A. 52:27C-49. Appropriations of abolished agencies transferred; appropriation for administrative expenses](52-27C-49.md) · 58 words
+- [N.J.S.A. 52:27C-50. Appropriation for local purpose plans](52-27C-50.md) · 41 words
+- [N.J.S.A. 52:27C-51. Appropriation for state project plans](52-27C-51.md) · 40 words
+- [N.J.S.A. 52:27C-52. Repeals](52-27C-52.md) · 32 words
+- [N.J.S.A. 52:27C-53. Effective date](52-27C-53.md) · 63 words
+- [N.J.S.A. 52:27C-54. Standard building code](52-27C-54.md) · 38 words
+- [N.J.S.A. 52:27C-55. Scope of code](52-27C-55.md) · 70 words
+- [N.J.S.A. 52:27C-56. Adoption of code by reference](52-27C-56.md) · 74 words
+- [N.J.S.A. 52:27C-57. Interpreting and administering code](52-27C-57.md) · 86 words
+- [N.J.S.A. 52:27C-58. Costs of tests](52-27C-58.md) · 45 words
+- [N.J.S.A. 52:27C-59. Printed copies of code, etc](52-27C-59.md) · 76 words
+- [N.J.S.A. 52:27C-60. Advisory committee](52-27C-60.md) · 121 words
+- [N.J.S.A. 52:27C-61. Short title](52-27C-61.md) · 17 words
+- [N.J.S.A. 52:27C-62. Findings, declarations relative to the New Jersey Commerce Commission](52-27C-62.md) · 533 words
+- [N.J.S.A. 52:27C-63. "New Jersey Commerce Commission."](52-27C-63.md) · 95 words
+- [N.J.S.A. 52:27C-64. Department of Commerce and Economic Development abolished](52-27C-64.md) · 57 words
+- [N.J.S.A. 52:27C-65. Appropriations, moneys continued](52-27C-65.md) · 162 words
+- [N.J.S.A. 52:27C-66. Termination of employment, officers and employees](52-27C-66.md) · 148 words
+- [N.J.S.A. 52:27C-67. Powers of commission](52-27C-67.md) · 237 words
+- [N.J.S.A. 52:27C-68. Board of Directors](52-27C-68.md) · 457 words
+- [N.J.S.A. 52:27C-69. Powers, quorum, action by commission](52-27C-69.md) · 130 words
+- [N.J.S.A. 52:27C-70. Delivery of copy of minutes to Governor, approval, veto](52-27C-70.md) · 127 words
+- [N.J.S.A. 52:27C-71. Duties of Executive Director](52-27C-71.md) · 309 words
+- [N.J.S.A. 52:27C-71.1. Executive Director](52-27C-71.1.md) · 93 words
+- [N.J.S.A. 52:27C-73. Powers of commission](52-27C-73.md) · 665 words
+- [N.J.S.A. 52:27C-73.1. Rules, regulations relative to payment of prevailing wage rate; "commission financial](52-27C-73.1.md) · 163 words
+- [N.J.S.A. 52:27C-74. Legal representation](52-27C-74.md) · 11 words
+- [N.J.S.A. 52:27C-75. Examination of accounts, books, records](52-27C-75.md) · 67 words
+- [N.J.S.A. 52:27C-76. Awarding of purchases, contracts, agreements](52-27C-76.md) · 303 words
+- [N.J.S.A. 52:27C-77. Exceptions to requirement of advertising for bids](52-27C-77.md) · 510 words
+- [N.J.S.A. 52:27C-78. Submission of budget request](52-27C-78.md) · 51 words
+- [N.J.S.A. 52:27C-79. Annual report](52-27C-79.md) · 206 words
+- [N.J.S.A. 52:27C-80. Organization of commission](52-27C-80.md) · 33 words
+- [N.J.S.A. 52:27C-81. Status of New Jersey Development Authority for Small Businesses, Minorities and Women's Enterprises](52-27C-81.md) · 247 words
+- [N.J.S.A. 52:27C-82. Status of New Jersey Economic Development Authority](52-27C-82.md) · 245 words
+- [N.J.S.A. 52:27C-83. Status of South Jersey Port Corporation](52-27C-83.md) · 143 words
+- [N.J.S.A. 52:27C-84. Status of New Jersey Public Broadcasting Authority](52-27C-84.md) · 220 words
+- [N.J.S.A. 52:27C-85. Status of New Jersey Commission on Science, Innovation and Technology](52-27C-85.md) · 263 words
+- [N.J.S.A. 52:27C-86. Status of Motion Picture and Television Development Commission](52-27C-86.md) · 223 words
+- [N.J.S.A. 52:27C-87. Status of New Jersey Council of Economic Advisors](52-27C-87.md) · 180 words
+- [N.J.S.A. 52:27C-88. Status of New Jersey Urban Enterprise Zone Authority](52-27C-88.md) · 262 words
+- [N.J.S.A. 52:27C-89. Status of Atlantic City Convention Center Authority](52-27C-89.md) · 123 words
+- [N.J.S.A. 52:27C-94. Definitions relative to certain set-aside decisions of the New Jersey Commerce and Economic Growth Commission](52-27C-94.md) · 125 words
+- [N.J.S.A. 52:27C-95. Decisions issued in writing, required contents](52-27C-95.md) · 166 words
+- [N.J.S.A. 52:27C-96. Foundation for Technology Advancement; purpose](52-27C-96.md) · 235 words
+- [N.J.S.A. 52:27C-97. Foundation's board of trustees](52-27C-97.md) · 325 words
+- [N.J.S.A. 52:27C-98. Executive director, personnel; contracts](52-27C-98.md) · 92 words
+- [N.J.S.A. 52:27C-99. Commission as incorporator of foundation](52-27C-99.md) · 19 words
+- [N.J.S.A. 52:27C-100. Adoption of bylaws](52-27C-100.md) · 185 words
+- [N.J.S.A. 52:27C-101. Bi-annual report to Governor, Legislature](52-27C-101.md) · 47 words
+- [N.J.S.A. 52:27C-102. Use of funds by foundation; receipt of gifts](52-27C-102.md) · 65 words
+- [N.J.S.A. 52:27C-103. Assistance, services by Department of the Treasury](52-27C-103.md) · 82 words
+- [N.J.S.A. 52:27C-104. Payment of expenses](52-27C-104.md) · 63 words
+- [N.J.S.A. 52:27C-105. Annual audit](52-27C-105.md) · 55 words

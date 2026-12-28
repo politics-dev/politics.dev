@@ -1,0 +1,46 @@
+# N.J.S.A. 17:48H
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 48H. Code id: `us-nj/statutes`. 42 sections, 9,534 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:48H-1. Definitions relative to organized delivery systems for health care services benefits](17-48H-1.md) · 1,057 words
+- [N.J.S.A. 17:48H-2. Certification, licensure, required](17-48H-2.md) · 101 words
+- [N.J.S.A. 17:48H-3. Application for certification](17-48H-3.md) · 179 words
+- [N.J.S.A. 17:48H-4. Form, contents of application](17-48H-4.md) · 655 words
+- [N.J.S.A. 17:48H-5. Review of application](17-48H-5.md) · 288 words
+- [N.J.S.A. 17:48H-6. Notice of change, modification](17-48H-6.md) · 231 words
+- [N.J.S.A. 17:48H-7. Suspension, revocation of certification, grounds](17-48H-7.md) · 224 words
+- [N.J.S.A. 17:48H-8. Notification of grounds for suspension, revocation of certification](17-48H-8.md) · 172 words
+- [N.J.S.A. 17:48H-9. Fees](17-48H-9.md) · 28 words
+- [N.J.S.A. 17:48H-10. Civil administrative penalty](17-48H-10.md) · 93 words
+- [N.J.S.A. 17:48H-11. Application for licensure](17-48H-11.md) · 377 words
+- [N.J.S.A. 17:48H-12. Form, contents of application](17-48H-12.md) · 887 words
+- [N.J.S.A. 17:48H-13. Review of application](17-48H-13.md) · 399 words
+- [N.J.S.A. 17:48H-14. Notice of change, modification](17-48H-14.md) · 229 words
+- [N.J.S.A. 17:48H-15. Services provided by licensed organized delivery system](17-48H-15.md) · 122 words
+- [N.J.S.A. 17:48H-16. Treatment of organized delivery system as domestic insurer](17-48H-16.md) · 105 words
+- [N.J.S.A. 17:48H-17. Examination of licensed organized delivery system](17-48H-17.md) · 112 words
+- [N.J.S.A. 17:48H-18. Contracts with providers, mandatory terms](17-48H-18.md) · 140 words
+- [N.J.S.A. 17:48H-19. Minimum net worth](17-48H-19.md) · 149 words
+- [N.J.S.A. 17:48H-20. Deposit of cash, securities](17-48H-20.md) · 180 words
+- [N.J.S.A. 17:48H-21. Maintenance of fidelity bond](17-48H-21.md) · 35 words
+- [N.J.S.A. 17:48H-22. Annual report](17-48H-22.md) · 223 words
+- [N.J.S.A. 17:48H-22.1. Definitions](17-48H-22.1.md) · 49 words
+- [N.J.S.A. 17:48H-22.2. Increase in amount of capital or surplus required of licensed organized delivery system](17-48H-22.2.md) · 469 words
+- [N.J.S.A. 17:48H-22.3. Determination of increase, revision or redetermination; factors](17-48H-22.3.md) · 226 words
+- [N.J.S.A. 17:48H-22.4. Suspension, revocation of authority to do business](17-48H-22.4.md) · 39 words
+- [N.J.S.A. 17:48H-22.5. Rules, regulations](17-48H-22.5.md) · 58 words
+- [N.J.S.A. 17:48H-23. Suspension, revocation of license, grounds](17-48H-23.md) · 276 words
+- [N.J.S.A. 17:48H-24. Notification of grounds for suspension, revocation of license](17-48H-24.md) · 168 words
+- [N.J.S.A. 17:48H-25. Plan for insolvency, insurance](17-48H-25.md) · 71 words
+- [N.J.S.A. 17:48H-26. Rehabilitation, liquidation, conservation of licensed organized delivery system](17-48H-26.md) · 149 words
+- [N.J.S.A. 17:48H-27. Licensed organized delivery system exempt from guaranty association act, C.17B:32A-1 et seq](17-48H-27.md) · 60 words
+- [N.J.S.A. 17:48H-28. Fees](17-48H-28.md) · 49 words
+- [N.J.S.A. 17:48H-29. Civil administrative penalty](17-48H-29.md) · 93 words
+- [N.J.S.A. 17:48H-30. Confidentiality of data, information; exceptions](17-48H-30.md) · 306 words
+- [N.J.S.A. 17:48H-31. Notification of change of means for receipt of compensation](17-48H-31.md) · 49 words
+- [N.J.S.A. 17:48H-32. Rules, regulations](17-48H-32.md) · 49 words
+- [N.J.S.A. 17:48H-33. Applicability of health care quality act](17-48H-33.md) · 34 words
+- [N.J.S.A. 17:48H-33.1. Adoption, implementation of standards by organized delivery system for electronic transactions](17-48H-33.1.md) · 1,205 words
+- [N.J.S.A. 17:48H-33.2. Organized delivery system subject to regulations under C.17B:30-26 et seq](17-48H-33.2.md) · 35 words
+- [N.J.S.A. 17:48H-34. Provision of data, reports](17-48H-34.md) · 115 words
+- [N.J.S.A. 17:48H-35. Documents deemed proprietary, confidential](17-48H-35.md) · 48 words

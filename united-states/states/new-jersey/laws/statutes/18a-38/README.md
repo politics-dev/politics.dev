@@ -1,0 +1,64 @@
+# N.J.S.A. 18A:38
+
+New Jersey Statutes, Title 18A. Education, chapter 38. Code id: `us-nj/statutes`. 60 sections, 9,368 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:38-1. Attendance at school free of charge](18A-38-1.md) · 1,403 words
+- [N.J.S.A. 18A:38-1.1. Certain students permitted to remain enrolled in current school district](18A-38-1.1.md) · 136 words
+- [N.J.S.A. 18A:38-1.2. Rules](18A-38-1.2.md) · 56 words
+- [N.J.S.A. 18A:38-1.3. Verification of eligibility for enrollment in district](18A-38-1.3.md) · 142 words
+- [N.J.S.A. 18A:38-2. Free attendance at school by nonresidents placed in district under court order](18A-38-2.md) · 152 words
+- [N.J.S.A. 18A:38-3. Admission for nonresident of school district; parent on active duty](18A-38-3.md) · 291 words
+- [N.J.S.A. 18A:38-3.1. Children of certain military members permitted to remain in prior school district](18A-38-3.1.md) · 190 words
+- [N.J.S.A. 18A:38-3.2. School district registration, member of United States armed forces, National Guard, reserves](18A-38-3.2.md) · 141 words
+- [N.J.S.A. 18A:38-4. Free attendance to persons over age](18A-38-4.md) · 42 words
+- [N.J.S.A. 18A:38-4.1. Issuance of notice relative to obligation to enroll resident students](18A-38-4.1.md) · 81 words
+- [N.J.S.A. 18A:38-5. Admission of pupils under age](18A-38-5.md) · 94 words
+- [N.J.S.A. 18A:38-5.1. No child to be excluded from school because of race, etc](18A-38-5.1.md) · 98 words
+- [N.J.S.A. 18A:38-6. Time of admission of pupils; first school year](18A-38-6.md) · 60 words
+- [N.J.S.A. 18A:38-7. Pupils receiving free education subject to provisions of chapter](18A-38-7.md) · 23 words
+- [N.J.S.A. 18A:38-7.7. Finding, declaration](18A-38-7.7.md) · 38 words
+- [N.J.S.A. 18A:38-7.8. Designated district](18A-38-7.8.md) · 386 words
+- [N.J.S.A. 18A:38-7.8a. Enrollment schedule, exceptions](18A-38-7.8a.md) · 204 words
+- [N.J.S.A. 18A:38-7.9. Apportionment of State aid, taxes](18A-38-7.9.md) · 171 words
+- [N.J.S.A. 18A:38-7.10. Findings, declarations](18A-38-7.10.md) · 38 words
+- [N.J.S.A. 18A:38-7.11. Definition](18A-38-7.11.md) · 64 words
+- [N.J.S.A. 18A:38-7.12. Multi-district federal enclave](18A-38-7.12.md) · 111 words
+- [N.J.S.A. 18A:38-7.13. Designation of district for pupils residing in multi-district federal enclave](18A-38-7.13.md) · 164 words
+- [N.J.S.A. 18A:38-7.14. Boundaries, eligibility unaltered](18A-38-7.14.md) · 39 words
+- [N.J.S.A. 18A:38-8. Duty to receive pupils from other districts](18A-38-8.md) · 44 words
+- [N.J.S.A. 18A:38-8.1. Representation of board of education of sending district; matters covered](18A-38-8.1.md) · 327 words
+- [N.J.S.A. 18A:38-8.2. Representation from sending school district to board of receiving district](18A-38-8.2.md) · 460 words
+- [N.J.S.A. 18A:38-8.3. Nonapplicability of act](18A-38-8.3.md) · 24 words
+- [N.J.S.A. 18A:38-8.4. Board of Education representation of sixth class county school district; certain](18A-38-8.4.md) · 429 words
+- [N.J.S.A. 18A:38-9. Attendance in adjoining district because of remoteness from school](18A-38-9.md) · 97 words
+- [N.J.S.A. 18A:38-10. Attendance outside of state](18A-38-10.md) · 158 words
+- [N.J.S.A. 18A:38-11. Designation of high school of another district for attendance by pupils](18A-38-11.md) · 54 words
+- [N.J.S.A. 18A:38-12. Allocation and apportionment of pupils among two or more high schools](18A-38-12.md) · 161 words
+- [N.J.S.A. 18A:38-13. Change in designation, allocation](18A-38-13.md) · 191 words
+- [N.J.S.A. 18A:38-13.1. 5-year minimum](18A-38-13.1.md) · 63 words
+- [N.J.S.A. 18A:38-14. Appeal from determination of commissioner](18A-38-14.md) · 48 words
+- [N.J.S.A. 18A:38-15. Attendance at special high school courses of study in another district](18A-38-15.md) · 61 words
+- [N.J.S.A. 18A:38-16. Attendance at evening high school in another district](18A-38-16.md) · 42 words
+- [N.J.S.A. 18A:38-17. Attendance outside district for instruction beyond twelfth grade](18A-38-17.md) · 60 words
+- [N.J.S.A. 18A:38-18. High school education in another district; tuition](18A-38-18.md) · 69 words
+- [N.J.S.A. 18A:38-19. Tuition of pupils attending schools in another district](18A-38-19.md) · 154 words
+- [N.J.S.A. 18A:38-20. Additional school facilities; agreement as to tuition](18A-38-20.md) · 154 words
+- [N.J.S.A. 18A:38-21. Termination of agreement concerning tuition as to pupils](18A-38-21.md) · 133 words
+- [N.J.S.A. 18A:38-21.1. Termination of sending-receiving relationship](18A-38-21.1.md) · 638 words
+- [N.J.S.A. 18A:38-22. Hearing on application for termination of agreement](18A-38-22.md) · 88 words
+- [N.J.S.A. 18A:38-23. Pupils not excluded for nonpayment of tuition; withdrawal of pupils](18A-38-23.md) · 99 words
+- [N.J.S.A. 18A:38-24. Attendance of pupils at demonstration schools](18A-38-24.md) · 141 words
+- [N.J.S.A. 18A:38-25. Attendance required of children between six and 16; exceptions](18A-38-25.md) · 68 words
+- [N.J.S.A. 18A:38-25.1. "Chronically absent" students, corrective action plan](18A-38-25.1.md) · 313 words
+- [N.J.S.A. 18A:38-25.2. Annual review](18A-38-25.2.md) · 45 words
+- [N.J.S.A. 18A:38-26. Days when attendance required; exceptions](18A-38-26.md) · 111 words
+- [N.J.S.A. 18A:38-27. Truancy and juvenile delinquency defined](18A-38-27.md) · 79 words
+- [N.J.S.A. 18A:38-28. Truants; return to parents or school](18A-38-28.md) · 57 words
+- [N.J.S.A. 18A:38-29. Warning and arrest of vagrants or habitual truants](18A-38-29.md) · 120 words
+- [N.J.S.A. 18A:38-30. Assistance of sheriffs, police officers, etc](18A-38-30.md) · 21 words
+- [N.J.S.A. 18A:38-31. Failure to comply with provisions of article; fine](18A-38-31.md) · 102 words
+- [N.J.S.A. 18A:38-32. District and county vocational school attendance officers](18A-38-32.md) · 117 words
+- [N.J.S.A. 18A:38-33. Tenure of attendance officers in city districts](18A-38-33.md) · 70 words
+- [N.J.S.A. 18A:38-34. Attendance officers in counties other than counties of first class; duties; terms; salaries](18A-38-34.md) · 245 words
+- [N.J.S.A. 18A:38-35. Salaries and expenses of county attendance officers](18A-38-35.md) · 91 words
+- [N.J.S.A. 18A:38-36. Employment certificates to part-time pupils; revocation](18A-38-36.md) · 110 words

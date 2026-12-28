@@ -1,0 +1,42 @@
+# N.J.S.A. 2A:156A
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 156A. Code id: `us-nj/statutes`. 38 sections, 11,806 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:156A-1. Short title](2A-156A-1.md) · 19 words
+- [N.J.S.A. 2A:156A-2. Definitions](2A-156A-2.md) · 1,136 words
+- [N.J.S.A. 2A:156A-3. Interception, disclosure, use of wire, electronic, oral communication; violation](2A-156A-3.md) · 165 words
+- [N.J.S.A. 2A:156A-4. Lawful interception activities; exceptions](2A-156A-4.md) · 683 words
+- [N.J.S.A. 2A:156A-4.1. Interception of wire, electronic communications, certain; permitted](2A-156A-4.1.md) · 508 words
+- [N.J.S.A. 2A:156A-5. Possession, sale, distribution, manufacture, or advertisement of intercepting devices; violation](2A-156A-5.md) · 266 words
+- [N.J.S.A. 2A:156A-6. Lawful activities concerning devices](2A-156A-6.md) · 128 words
+- [N.J.S.A. 2A:156A-7. Seizure, forfeiture of unlawful device](2A-156A-7.md) · 39 words
+- [N.J.S.A. 2A:156A-8. Authorization for application for order to intercept communications](2A-156A-8.md) · 355 words
+- [N.J.S.A. 2A:156A-9. Contents of application](2A-156A-9.md) · 757 words
+- [N.J.S.A. 2A:156A-10. Consideration of application; basis of order](2A-156A-10.md) · 400 words
+- [N.J.S.A. 2A:156A-11. Orders affecting public and certain private communication facilities; privileged communications](2A-156A-11.md) · 331 words
+- [N.J.S.A. 2A:156A-12. Order; contents; limitations; extensions; renewals; progress reports; assistance of providers; point of execution](2A-156A-12.md) · 820 words
+- [N.J.S.A. 2A:156A-13. Verbal approval for emergency interception](2A-156A-13.md) · 344 words
+- [N.J.S.A. 2A:156A-14. Recording, transfer, custody of tapes](2A-156A-14.md) · 183 words
+- [N.J.S.A. 2A:156A-15. Sealing of applications, orders and supporting papers; destruction; disclosure of contents; violations](2A-156A-15.md) · 86 words
+- [N.J.S.A. 2A:156A-16. Service, contents of inventory](2A-156A-16.md) · 276 words
+- [N.J.S.A. 2A:156A-17. Disclosure of intercepted communications](2A-156A-17.md) · 238 words
+- [N.J.S.A. 2A:156A-18. Disclosure of intercepted communications relating to other offenses](2A-156A-18.md) · 124 words
+- [N.J.S.A. 2A:156A-19. Unlawful use, disclosure, third degree crime](2A-156A-19.md) · 57 words
+- [N.J.S.A. 2A:156A-20. Disclosure of contents of intercepted communications at trial, proceeding](2A-156A-20.md) · 115 words
+- [N.J.S.A. 2A:156A-21. Action to suppress contents of intercepted communications](2A-156A-21.md) · 306 words
+- [N.J.S.A. 2A:156A-22. Report by issuing or denying judge to Administrative Director of courts; contents](2A-156A-22.md) · 157 words
+- [N.J.S.A. 2A:156A-23. Annual reports of Superior Court, Supreme Court and attorney general; records of attorney general and county prosecutors](2A-156A-23.md) · 526 words
+- [N.J.S.A. 2A:156A-24. Civil action for damages, attorney's fee by persons whose communications are intercepted unlawfully](2A-156A-24.md) · 98 words
+- [N.J.S.A. 2A:156A-25. Good faith reliance on court order as defense](2A-156A-25.md) · 36 words
+- [N.J.S.A. 2A:156A-26. Partial invalidity](2A-156A-26.md) · 58 words
+- [N.J.S.A. 2A:156A-27. Unlawful access to stored communications](2A-156A-27.md) · 206 words
+- [N.J.S.A. 2A:156A-28. Disclosure of contents](2A-156A-28.md) · 331 words
+- [N.J.S.A. 2A:156A-29. Requirements for access](2A-156A-29.md) · 684 words
+- [N.J.S.A. 2A:156A-30. Backup preservation](2A-156A-30.md) · 694 words
+- [N.J.S.A. 2A:156A-31. Cost reimbursement](2A-156A-31.md) · 255 words
+- [N.J.S.A. 2A:156A-32. Civil action](2A-156A-32.md) · 201 words
+- [N.J.S.A. 2A:156A-33. Defense to civil, criminal action](2A-156A-33.md) · 93 words
+- [N.J.S.A. 2A:156A-34. Exclusivity of remedies](2A-156A-34.md) · 45 words
+- [N.J.S.A. 2A:156A-35. Definitions relative to certain counter-terrorism investigations](2A-156A-35.md) · 611 words
+- [N.J.S.A. 2A:156A-36. Notification required relative to certain counter-terrorism activities](2A-156A-36.md) · 321 words
+- [N.J.S.A. 2A:156A-37. Violation of notification requirement; injunction](2A-156A-37.md) · 154 words

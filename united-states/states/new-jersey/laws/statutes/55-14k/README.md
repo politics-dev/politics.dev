@@ -1,0 +1,127 @@
+# N.J.S.A. 55:14K
+
+New Jersey Statutes, Title 55. Tenement Houses And Public Housing, chapter 14K. Code id: `us-nj/statutes`. 123 sections, 41,332 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 55:14K-1. Short title](55-14K-1.md) · 22 words
+- [N.J.S.A. 55:14K-2. Legislative findings and declarations](55-14K-2.md) · 446 words
+- [N.J.S.A. 55:14K-3. Definitions](55-14K-3.md) · 1,887 words
+- [N.J.S.A. 55:14K-4. New Jersey Housing and Mortgage Finance Agency](55-14K-4.md) · 1,267 words
+- [N.J.S.A. 55:14K-5. Powers of agency](55-14K-5.md) · 1,903 words
+- [N.J.S.A. 55:14K-5.1. New Jersey Housing and Mortgage Finance Agency to provide written notice of funding](55-14K-5.1.md) · 212 words
+- [N.J.S.A. 55:14K-5.2. Additional powers of New Jersey Housing and Mortgage Finance Agency](55-14K-5.2.md) · 166 words
+- [N.J.S.A. 55:14K-5.3. Transfer of certain reserves to State for housing needs](55-14K-5.3.md) · 103 words
+- [N.J.S.A. 55:14K-5.4. Eligible loans during states of emergency; conditions](55-14K-5.4.md) · 324 words
+- [N.J.S.A. 55:14K-5.5. Occupancy status, information access; shelter operator duties](55-14K-5.5.md) · 121 words
+- [N.J.S.A. 55:14K-5.6. Criteria for receiving funding; compliance](55-14K-5.6.md) · 86 words
+- [N.J.S.A. 55:14K-6. Financing of construction, improvement or rehabilitation of housing projects; loans; application; priorities](55-14K-6.md) · 429 words
+- [N.J.S.A. 55:14K-7. Terms and conditions of loans](55-14K-7.md) · 2,162 words
+- [N.J.S.A. 55:14K-7.1. Shower, bathtub safety rails required in certain senior rental projects](55-14K-7.1.md) · 106 words
+- [N.J.S.A. 55:14K-7.2. Powers of agency as condition of loan, grant, investment for special needs housing projects](55-14K-7.2.md) · 354 words
+- [N.J.S.A. 55:14K-7.3. Tenants forum; State-subsidized rental housing, complaints](55-14K-7.3.md) · 195 words
+- [N.J.S.A. 55:14K-8. Eligibility for admission to certain housing projects](55-14K-8.md) · 1,152 words
+- [N.J.S.A. 55:14K-9. Housing sponsors; action or proceeding by agency to enforce rights; appointment of receiver; reorganizations](55-14K-9.md) · 187 words
+- [N.J.S.A. 55:14K-10. Foreclosure action; parties defendant; entry of judgment; conditions; orders; qualification of buyers; other judgments; notices prior to sale](55-14K-10.md) · 421 words
+- [N.J.S.A. 55:14K-11. Loans to institutional lenders](55-14K-11.md) · 1,002 words
+- [N.J.S.A. 55:14K-12. Purchase and sale of eligible loans by agency](55-14K-12.md) · 1,512 words
+- [N.J.S.A. 55:14K-13. Life safety improvement loans](55-14K-13.md) · 847 words
+- [N.J.S.A. 55:14K-14. Boarding house rental assistance fund](55-14K-14.md) · 392 words
+- [N.J.S.A. 55:14K-15. Rental assistance agreements](55-14K-15.md) · 271 words
+- [N.J.S.A. 55:14K-16. Boarding house rental assistance fund annual report](55-14K-16.md) · 262 words
+- [N.J.S.A. 55:14K-17. Annual appropriations to boarding house rental assistance fund](55-14K-17.md) · 570 words
+- [N.J.S.A. 55:14K-18. Subsidiary corporations of agency](55-14K-18.md) · 545 words
+- [N.J.S.A. 55:14K-19. New Jersey housing development corporation](55-14K-19.md) · 210 words
+- [N.J.S.A. 55:14K-20. Bonds of agency](55-14K-20.md) · 1,004 words
+- [N.J.S.A. 55:14K-21. Resolutions of authorization for issuance of bonds; contents](55-14K-21.md) · 1,086 words
+- [N.J.S.A. 55:14K-22. Default in payment of principal or interest on bonds](55-14K-22.md) · 535 words
+- [N.J.S.A. 55:14K-23. Pledges of income, revenues or other property](55-14K-23.md) · 114 words
+- [N.J.S.A. 55:14K-24. Allocation of state ceiling on aggregate amount of qualified mortgage bonds under I.R.C. s. 103A(g) to agency](55-14K-24.md) · 43 words
+- [N.J.S.A. 55:14K-25. Reservation of funds for use in municipalities eligible for state aid for services and to offset property taxes](55-14K-25.md) · 96 words
+- [N.J.S.A. 55:14K-26. Inclusion of interest on bonds in gross income for purposes of federal income tax](55-14K-26.md) · 162 words
+- [N.J.S.A. 55:14K-27. No personal liability on bonds](55-14K-27.md) · 29 words
+- [N.J.S.A. 55:14K-28. Purchase of bonds of agency by agency](55-14K-28.md) · 38 words
+- [N.J.S.A. 55:14K-29. Housing finance funds](55-14K-29.md) · 688 words
+- [N.J.S.A. 55:14K-30. Housing development fund](55-14K-30.md) · 494 words
+- [N.J.S.A. 55:14K-30.1. Definitions; affordable housing insurance pilot program established, Affordable Housing Insurance Fund established; report to Governor, Legislature](55-14K-30.1.md) · 774 words
+- [N.J.S.A. 55:14K-31. General fund of agency](55-14K-31.md) · 164 words
+- [N.J.S.A. 55:14K-32. Pledge, covenant and agreement of state with bondholders](55-14K-32.md) · 136 words
+- [N.J.S.A. 55:14K-33. Bonds as legal investment](55-14K-33.md) · 96 words
+- [N.J.S.A. 55:14K-34. Tax exemptions](55-14K-34.md) · 170 words
+- [N.J.S.A. 55:14K-35. Exemption of property from levy and sale by execution, judicial process or charge or lien of judgment](55-14K-35.md) · 89 words
+- [N.J.S.A. 55:14K-36. Insurance or guarantee of payment of interest or principal of loans or bonds; obtaining from federal department or agency or other person](55-14K-36.md) · 233 words
+- [N.J.S.A. 55:14K-37. Intent relative to enforcement](55-14K-37.md) · 485 words
+- [N.J.S.A. 55:14K-38. Violations; penalty](55-14K-38.md) · 81 words
+- [N.J.S.A. 55:14K-39. Conflicts of interest; violations; penalties](55-14K-39.md) · 236 words
+- [N.J.S.A. 55:14K-40. Annual report and audit of agency](55-14K-40.md) · 97 words
+- [N.J.S.A. 55:14K-41. Agency financial strategy; biannual revision; annual review of housing program content](55-14K-41.md) · 185 words
+- [N.J.S.A. 55:14K-42. Wage rate of workmen employed by qualified housing sponsors; determination](55-14K-42.md) · 282 words
+- [N.J.S.A. 55:14K-43. Services to agency by state units or officers; payment of costs and expenses](55-14K-43.md) · 65 words
+- [N.J.S.A. 55:14K-44. Discrimination; prohibition; violations; penalty](55-14K-44.md) · 147 words
+- [N.J.S.A. 55:14K-45. Short title](55-14K-45.md) · 16 words
+- [N.J.S.A. 55:14K-46. Findings, determinations, declarations](55-14K-46.md) · 284 words
+- [N.J.S.A. 55:14K-47. Definitions](55-14K-47.md) · 272 words
+- [N.J.S.A. 55:14K-48. Issuance of Housing Incentive Bonds](55-14K-48.md) · 258 words
+- [N.J.S.A. 55:14K-49. Housing Incentive Finance Fund established](55-14K-49.md) · 304 words
+- [N.J.S.A. 55:14K-50. Guarantee of construction loans](55-14K-50.md) · 565 words
+- [N.J.S.A. 55:14K-51. Loan guarantees](55-14K-51.md) · 290 words
+- [N.J.S.A. 55:14K-52. Insurance against defaults](55-14K-52.md) · 82 words
+- [N.J.S.A. 55:14K-53. Rules, regulations](55-14K-53.md) · 41 words
+- [N.J.S.A. 55:14K-54. Short title](55-14K-54.md) · 19 words
+- [N.J.S.A. 55:14K-55. Findings, etc. relative to housing for low and moderate income families](55-14K-55.md) · 98 words
+- [N.J.S.A. 55:14K-56. Definitions](55-14K-56.md) · 519 words
+- [N.J.S.A. 55:14K-57. Amount set aside to provide mortgage loans](55-14K-57.md) · 127 words
+- [N.J.S.A. 55:14K-58. Affordable Home Ownership Opportunities Fund established](55-14K-58.md) · 270 words
+- [N.J.S.A. 55:14K-59. Loans by agency authorized](55-14K-59.md) · 378 words
+- [N.J.S.A. 55:14K-60. Eligibility for loans](55-14K-60.md) · 163 words
+- [N.J.S.A. 55:14K-61. Selection of eligible projects](55-14K-61.md) · 274 words
+- [N.J.S.A. 55:14K-62. Eligible project declared public work](55-14K-62.md) · 71 words
+- [N.J.S.A. 55:14K-63. Rules, regulations](55-14K-63.md) · 92 words
+- [N.J.S.A. 55:14K-64. Short title](55-14K-64.md) · 17 words
+- [N.J.S.A. 55:14K-65. Findings, declarations relative to Rental Housing Incentive Guarantee Program](55-14K-65.md) · 336 words
+- [N.J.S.A. 55:14K-66. Definitions](55-14K-66.md) · 486 words
+- [N.J.S.A. 55:14K-67. Rental Housing Incentive Guarantee Fund established](55-14K-67.md) · 196 words
+- [N.J.S.A. 55:14K-68. Powers, duties of agency](55-14K-68.md) · 552 words
+- [N.J.S.A. 55:14K-69. Agreements between agency and authority](55-14K-69.md) · 65 words
+- [N.J.S.A. 55:14K-70. Funding provided by New Jersey Economic Development Authority](55-14K-70.md) · 119 words
+- [N.J.S.A. 55:14K-71. Rules, regulations](55-14K-71.md) · 35 words
+- [N.J.S.A. 55:14K-72. Short title](55-14K-72.md) · 20 words
+- [N.J.S.A. 55:14K-73. Findings, declarations relative to cooperative housing for certain purchasers](55-14K-73.md) · 261 words
+- [N.J.S.A. 55:14K-74. Definitions relative to cooperative housing for certain purchasers](55-14K-74.md) · 519 words
+- [N.J.S.A. 55:14K-75. "New Jersey Senior and Disabled Cooperative Housing Finance Incentive Program"](55-14K-75.md) · 445 words
+- [N.J.S.A. 55:14K-76. Amount from bonds set aside for certain mortgage loans, projects](55-14K-76.md) · 149 words
+- [N.J.S.A. 55:14K-77. "Senior and Disabled Cooperative Housing Incentive Fund"](55-14K-77.md) · 274 words
+- [N.J.S.A. 55:14K-78. Eligibility for loan](55-14K-78.md) · 106 words
+- [N.J.S.A. 55:14K-79. Selection of projects; priority](55-14K-79.md) · 273 words
+- [N.J.S.A. 55:14K-80. Project declared public work](55-14K-80.md) · 74 words
+- [N.J.S.A. 55:14K-81. Rules, regulations](55-14K-81.md) · 95 words
+- [N.J.S.A. 55:14K-82. Short title](55-14K-82.md) · 17 words
+- [N.J.S.A. 55:14K-83. Findings, declarations relative to residential mortgage assistance](55-14K-83.md) · 316 words
+- [N.J.S.A. 55:14K-84. Short title](55-14K-84.md) · 39 words
+- [N.J.S.A. 55:14K-85. Definitions relative to "Mortgage and Neighborhood Stabilization Financing Assistance Program."](55-14K-85.md) · 525 words
+- [N.J.S.A. 55:14K-86. Mortgage and Neighborhood Stabilization Assistance Program, Fund](55-14K-86.md) · 142 words
+- [N.J.S.A. 55:14K-86.1. Certain funds used for acquisition, rehabilitation of certain properties](55-14K-86.1.md) · 390 words
+- [N.J.S.A. 55:14K-86.2. Regulations](55-14K-86.2.md) · 80 words
+- [N.J.S.A. 55:14K-86.3. Additional uses for funds](55-14K-86.3.md) · 53 words
+- [N.J.S.A. 55:14K-87. Rules, regulations](55-14K-87.md) · 28 words
+- [N.J.S.A. 55:14K-88. Short title](55-14K-88.md) · 28 words
+- [N.J.S.A. 55:14K-89. Definitions relative to "New Jersey Housing Assistance and Recovery Program."](55-14K-89.md) · 430 words
+- [N.J.S.A. 55:14K-90. Housing Assistance and Recovery Program Support Fund](55-14K-90.md) · 522 words
+- [N.J.S.A. 55:14K-91. Execution of lease-purchase agreement](55-14K-91.md) · 128 words
+- [N.J.S.A. 55:14K-92. Notification relative to noncompliance of sponsor](55-14K-92.md) · 24 words
+- [N.J.S.A. 55:14K-93. Rules, regulations](55-14K-93.md) · 31 words
+- [N.J.S.A. 55:14K-94. Short title](55-14K-94.md) · 17 words
+- [N.J.S.A. 55:14K-95. Findings, declarations relative to foreclosure prevention](55-14K-95.md) · 151 words
+- [N.J.S.A. 55:14K-96. Definitions relative to foreclosure prevention](55-14K-96.md) · 394 words
+- [N.J.S.A. 55:14K-97. "New Jersey Residential Foreclosure Prevention Program."](55-14K-97.md) · 415 words
+- [N.J.S.A. 55:14K-98. Entry into contracts, loans](55-14K-98.md) · 229 words
+- [N.J.S.A. 55:14K-99. Foreclosure Intervention Fund](55-14K-99.md) · 183 words
+- [N.J.S.A. 55:14K-100. Grants to eligible applicants](55-14K-100.md) · 105 words
+- [N.J.S.A. 55:14K-101. Authority of agency](55-14K-101.md) · 349 words
+- [N.J.S.A. 55:14K-102. Prospective homebuyer, enrolled, home buying assistance program, priority consideration](55-14K-102.md) · 49 words
+- [N.J.S.A. 55:14K-103. "Urban Preservation Program," "Urban Preservation Fund" established, definitions](55-14K-103.md) · 812 words
+- [N.J.S.A. 55:14K-104. Definitions](55-14K-104.md) · 355 words
+- [N.J.S.A. 55:14K-105. Zero-interest, forgivable loan program, down payment assistance; rules, regulations; report to Governor, Legislature](55-14K-105.md) · 830 words
+- [N.J.S.A. 55:14K-106. Definitions](55-14K-106.md) · 370 words
+- [N.J.S.A. 55:14K-107. Tax credits to be sold by the New Jersey Housing and Mortgage Finance Agency, competitive auctions](55-14K-107.md) · 771 words
+- [N.J.S.A. 55:14K-108. Tax credit purchaser, contract, New Jersey Housing and Mortgage Finance Agency](55-14K-108.md) · 173 words
+- [N.J.S.A. 55:14K-109. Tax credit purchaser, application, State tax liability, privilege period](55-14K-109.md) · 198 words
+- [N.J.S.A. 55:14K-110. Tax credit transfer certificate, selling, assigning abilities, limitations](55-14K-110.md) · 350 words

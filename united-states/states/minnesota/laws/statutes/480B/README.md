@@ -1,0 +1,9 @@
+# Chapter 480B
+
+[United States](../../../../../README.md) › [Minnesota](../../../README.md) › [Minnesota Statutes](../README.md) › **Chapter 480B**
+
+1 sections, 1,022 words. Code id: `us-mn/statutes/480B`. From the September 2026 release of Open US Law. [toc.tsv](toc.tsv) lists every section with its id and file.
+
+| Chapter | From and to | Sections | Words |
+| --- | --- | ---: | ---: |
+| [Chapter 480B](480b.md) | 480B.01 | 1 | 1,022 |

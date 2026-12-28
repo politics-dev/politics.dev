@@ -1,0 +1,68 @@
+# N.J.S.A. 18A:7G
+
+New Jersey Statutes, Title 18A. Education, chapter 7G. Code id: `us-nj/statutes`. 64 sections, 30,270 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:7G-1. Short title](18A-7G-1.md) · 51 words
+- [N.J.S.A. 18A:7G-2. Findings, declarations relative to construction, financing of public school facilities](18A-7G-2.md) · 388 words
+- [N.J.S.A. 18A:7G-3. Definitions relative to construction, financing of public school facilities](18A-7G-3.md) · 2,875 words
+- [N.J.S.A. 18A:7G-4. Long-range facilities plan; facilities efficiency standards; time lines](18A-7G-4.md) · 1,456 words
+- [N.J.S.A. 18A:7G-5. Undertaking and financing of school facilities in certain districts](18A-7G-5.md) · 4,155 words
+- [N.J.S.A. 18A:7G-5a. County vocational school district, construction, issuance of bonds by county improvement authority to finance school facilities project](18A-7G-5a.md) · 578 words
+- [N.J.S.A. 18A:7G-5b. County improvement authority, agreement, school facilities project construction, issue bonds, financing](18A-7G-5b.md) · 519 words
+- [N.J.S.A. 18A:7G-5.1. No construction of school within 1,000 feet of an existing entry, exit ramp of a highway; exceptions](18A-7G-5.1.md) · 453 words
+- [N.J.S.A. 18A:7G-5.2. Public school facilities, certain, security measures required](18A-7G-5.2.md) · 853 words
+- [N.J.S.A. 18A:7G-6. Applicability of C.18A:7G-5 to demonstration projects; exceptions](18A-7G-6.md) · 1,193 words
+- [N.J.S.A. 18A:7G-7. Approval of preliminary eligible costs](18A-7G-7.md) · 672 words
+- [N.J.S.A. 18A:7G-8. Calculation of number of unhoused students](18A-7G-8.md) · 429 words
+- [N.J.S.A. 18A:7G-9. Distribution of State debt service aid](18A-7G-9.md) · 1,027 words
+- [N.J.S.A. 18A:7G-10. Issuance of school bonds, certificates of participation, determination of aid](18A-7G-10.md) · 117 words
+- [N.J.S.A. 18A:7G-11. Approval of local share of project](18A-7G-11.md) · 50 words
+- [N.J.S.A. 18A:7G-12. Submission of project to commissioner for approval of local share](18A-7G-12.md) · 315 words
+- [N.J.S.A. 18A:7G-13. Responsibilities of financing authority, development authority](18A-7G-13.md) · 1,039 words
+- [N.J.S.A. 18A:7G-13.1. Audits conducted of certain projects](18A-7G-13.1.md) · 68 words
+- [N.J.S.A. 18A:7G-14. Powers of financing authority; powers of development authority](18A-7G-14.md) · 3,297 words
+- [N.J.S.A. 18A:7G-14.1. Priority for projects of certain county vocational school districts](18A-7G-14.1.md) · 96 words
+- [N.J.S.A. 18A:7G-15. Election by district to receive one-time grant for State share](18A-7G-15.md) · 719 words
+- [N.J.S.A. 18A:7G-15.1. Rules, regulations](18A-7G-15.1.md) · 96 words
+- [N.J.S.A. 18A:7G-15.1a. School facilities projects, sell bonds, without voter approval, requirements](18A-7G-15.1a.md) · 660 words
+- [N.J.S.A. 18A:7G-15.2. Use of certain funds to improve school security](18A-7G-15.2.md) · 76 words
+- [N.J.S.A. 18A:7G-16. Additional powers, duties of financing authority](18A-7G-16.md) · 337 words
+- [N.J.S.A. 18A:7G-17. Annual payment to financing authority by State](18A-7G-17.md) · 263 words
+- [N.J.S.A. 18A:7G-18. Financing authority to enter into contracts for State payments](18A-7G-18.md) · 190 words
+- [N.J.S.A. 18A:7G-19. Loans to local units](18A-7G-19.md) · 270 words
+- [N.J.S.A. 18A:7G-20. Acquisition of school facilities by local unit](18A-7G-20.md) · 83 words
+- [N.J.S.A. 18A:7G-21. Payment to financing, development authority to cover deficiency](18A-7G-21.md) · 505 words
+- [N.J.S.A. 18A:7G-22. Powers of financing and development authorities relative to acceptance and use of funds](18A-7G-22.md) · 395 words
+- [N.J.S.A. 18A:7G-23. Prevailing wage rates on construction contracts](18A-7G-23.md) · 158 words
+- [N.J.S.A. 18A:7G-23.1. "Office of Contracting Accountability" established](18A-7G-23.1.md) · 224 words
+- [N.J.S.A. 18A:7G-24. Biannual report on school facilities construction program](18A-7G-24.md) · 331 words
+- [N.J.S.A. 18A:7G-24.1. Information submitted by the New Jersey Schools Development Authority](18A-7G-24.1.md) · 118 words
+- [N.J.S.A. 18A:7G-25. Appropriation of unexpended balance](18A-7G-25.md) · 175 words
+- [N.J.S.A. 18A:7G-26. Rules, regulations](18A-7G-26.md) · 377 words
+- [N.J.S.A. 18A:7G-27. Development or financing authority property exempt from levy, sale](18A-7G-27.md) · 114 words
+- [N.J.S.A. 18A:7G-28. Severability](18A-7G-28.md) · 64 words
+- [N.J.S.A. 18A:7G-29. Liberal construction](18A-7G-29.md) · 55 words
+- [N.J.S.A. 18A:7G-30. Annual appropriation from tobacco settlement](18A-7G-30.md) · 69 words
+- [N.J.S.A. 18A:7G-31. Establishment of capital reserve account](18A-7G-31.md) · 323 words
+- [N.J.S.A. 18A:7G-32. "County Vocational School District Facilities Rehabilitation Fund."](18A-7G-32.md) · 283 words
+- [N.J.S.A. 18A:7G-33. Process for prequalification of contractors](18A-7G-33.md) · 154 words
+- [N.J.S.A. 18A:7G-34. Prequalification process, submission requirements](18A-7G-34.md) · 987 words
+- [N.J.S.A. 18A:7G-34.1. Contractor, good standing, school facilities projects, corrective action plan](18A-7G-34.1.md) · 305 words
+- [N.J.S.A. 18A:7G-35. Validity of contractor's prequalification classification](18A-7G-35.md) · 97 words
+- [N.J.S.A. 18A:7G-36. Mandatory uniform performance evaluation of contractors](18A-7G-36.md) · 121 words
+- [N.J.S.A. 18A:7G-37. Submission of sworn contractor certification; requirements](18A-7G-37.md) · 278 words
+- [N.J.S.A. 18A:7G-38. Program to provide additional funding for apprenticeship programs](18A-7G-38.md) · 190 words
+- [N.J.S.A. 18A:7G-39. False, deceptive, fraudulent statement by contractor in certifications, penalty](18A-7G-39.md) · 84 words
+- [N.J.S.A. 18A:7G-40. Prequalified contractors exempt from other prequalifying process](18A-7G-40.md) · 49 words
+- [N.J.S.A. 18A:7G-41. Procedure for obtaining prequalified status; short-form application](18A-7G-41.md) · 145 words
+- [N.J.S.A. 18A:7G-41.1. Definitions relative to construction of school facilities projects; competition for contracts](18A-7G-41.1.md) · 227 words
+- [N.J.S.A. 18A:7G-42. Registration of apprentices](18A-7G-42.md) · 16 words
+- [N.J.S.A. 18A:7G-43. Office of Fiscal Integrity in School Construction](18A-7G-43.md) · 191 words
+- [N.J.S.A. 18A:7G-44. Requirement for "wrap-up insurance coverage."](18A-7G-44.md) · 185 words
+- [N.J.S.A. 18A:7G-45. Conveyance of certain school buildings and land to New Jersey Schools Development Authority; conditions](18A-7G-45.md) · 257 words
+- [N.J.S.A. 18A:7G-46. Acquisition of land in SDA district; submission of land inventory](18A-7G-46.md) · 146 words
+- [N.J.S.A. 18A:7G-47. Approval of site plan in SDA district; procedure](18A-7G-47.md) · 466 words
+- [N.J.S.A. 18A:7G-47.1. "Emergent Condition Remediation Program" established](18A-7G-47.1.md) · 267 words
+- [N.J.S.A. 18A:7G-47.2. SDA district, school facilities project management, contracts, limitations, scope](18A-7G-47.2.md) · 426 words
+- [N.J.S.A. 18A:7G-47.3. SDA district, school facilities project management, cooperative pricing system, agreement, prohibited](18A-7G-47.3.md) · 46 words
+- [N.J.S.A. 18A:7G-48. Projects in certain districts with prior approval; construction, financing under prior law](18A-7G-48.md) · 117 words

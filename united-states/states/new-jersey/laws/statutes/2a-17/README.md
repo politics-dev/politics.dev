@@ -1,0 +1,164 @@
+# N.J.S.A. 2A:17
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 17. Code id: `us-nj/statutes`. 160 sections, 27,910 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:17-1. Sequence of execution; against goods and chattels and real estate](2A-17-1.md) · 150 words
+- [N.J.S.A. 2A:17-2. Record of execution against real estate](2A-17-2.md) · 59 words
+- [N.J.S.A. 2A:17-3. Issue of execution without revival of judgment](2A-17-3.md) · 18 words
+- [N.J.S.A. 2A:17-4. Several executions to different counties on judgment rendered or docketed in superior court](2A-17-4.md) · 20 words
+- [N.J.S.A. 2A:17-5. One sale under executions issued out of superior court levied at same time; liability as trespasser](2A-17-5.md) · 139 words
+- [N.J.S.A. 2A:17-6. Dispute as to application of proceeds of executions out of different courts](2A-17-6.md) · 44 words
+- [N.J.S.A. 2A:17-7. Execution on judgment of Superior Court on appeal from municipal court](2A-17-7.md) · 24 words
+- [N.J.S.A. 2A:17-8. No execution on judgment in action on judgment appealed from pending determination of appeal](2A-17-8.md) · 49 words
+- [N.J.S.A. 2A:17-9. Statement of money collected, etc., returned and filed with execution](2A-17-9.md) · 107 words
+- [N.J.S.A. 2A:17-10. Time when execution effective](2A-17-10.md) · 46 words
+- [N.J.S.A. 2A:17-11. Indorsement on writs of year and day of receipt thereof by officer](2A-17-11.md) · 76 words
+- [N.J.S.A. 2A:17-12. Priorities between executions against goods and chattels of same person issued on same day](2A-17-12.md) · 80 words
+- [N.J.S.A. 2A:17-13. Priorities among executions against real estate of same person](2A-17-13.md) · 74 words
+- [N.J.S.A. 2A:17-14. Title of purchaser of personalty prior to actual levy but after delivery of writ to officer](2A-17-14.md) · 49 words
+- [N.J.S.A. 2A:17-15. Money](2A-17-15.md) · 29 words
+- [N.J.S.A. 2A:17-16. Shares of stock](2A-17-16.md) · 69 words
+- [N.J.S.A. 2A:17-17. Real estate liable to execution](2A-17-17.md) · 105 words
+- [N.J.S.A. 2A:17-17.1. Short title](2A-17-17.1.md) · 21 words
+- [N.J.S.A. 2A:17-17.2. Findings, declarations](2A-17-17.2.md) · 136 words
+- [N.J.S.A. 2A:17-17.3. Definitions](2A-17-17.3.md) · 117 words
+- [N.J.S.A. 2A:17-17.4. Exemptions for primary, secondary residences of veterans, service members, military spouses](2A-17-17.4.md) · 187 words
+- [N.J.S.A. 2A:17-17.5. Benefits, retirement, pensions protections for veterans, service members, military spouses](2A-17-17.5.md) · 118 words
+- [N.J.S.A. 2A:17-17.6. Violations](2A-17-17.6.md) · 45 words
+- [N.J.S.A. 2A:17-18. Proprietary rights and shares](2A-17-18.md) · 106 words
+- [N.J.S.A. 2A:17-19. Amount; exceptions](2A-17-19.md) · 141 words
+- [N.J.S.A. 2A:17-20. Inventory of personal property subject to levy](2A-17-20.md) · 47 words
+- [N.J.S.A. 2A:17-21. Appraisers; appointment](2A-17-21.md) · 44 words
+- [N.J.S.A. 2A:17-22. Oath of appraisers](2A-17-22.md) · 97 words
+- [N.J.S.A. 2A:17-23. Appraisement made](2A-17-23.md) · 85 words
+- [N.J.S.A. 2A:17-24. Procedure after valuation; selection by execution defendant; sale of residue](2A-17-24.md) · 112 words
+- [N.J.S.A. 2A:17-25. Inventory, appraisement and selection annexed to and returned with writ](2A-17-25.md) · 48 words
+- [N.J.S.A. 2A:17-26. Claim and set-off of exemption when executions issue to several counties](2A-17-26.md) · 70 words
+- [N.J.S.A. 2A:17-27. Selection of exemption by wife or family or appraisers](2A-17-27.md) · 73 words
+- [N.J.S.A. 2A:17-28. Selection of exemption on death of execution defendant](2A-17-28.md) · 94 words
+- [N.J.S.A. 2A:17-28.1. Holocaust reparations payments, exemption from claims, levy, execution, attachment](2A-17-28.1.md) · 64 words
+- [N.J.S.A. 2A:17-29. Notice to levying officer; stay of sale; jury to try claim](2A-17-29.md) · 107 words
+- [N.J.S.A. 2A:17-30. Verdict of jury; effect](2A-17-30.md) · 33 words
+- [N.J.S.A. 2A:17-31. Disposal of property claimed according to judgment](2A-17-31.md) · 48 words
+- [N.J.S.A. 2A:17-32. Indemnity to sheriff by creditor against demand of claimant](2A-17-32.md) · 35 words
+- [N.J.S.A. 2A:17-33. Advertisement of sale of goods and chattels; posting](2A-17-33.md) · 78 words
+- [N.J.S.A. 2A:17-34. Advertisement of sale of real estate to state amount of judgment or order and street numbers of real estate](2A-17-34.md) · 53 words
+- [N.J.S.A. 2A:17-35. Notice of time and place of sale of proprietary rights](2A-17-35.md) · 72 words
+- [N.J.S.A. 2A:17-36. Adjournments of sale of real estate](2A-17-36.md) · 97 words
+- [N.J.S.A. 2A:17-37. Unauthorized adjournments; amercement of officer](2A-17-37.md) · 175 words
+- [N.J.S.A. 2A:17-38. Statement of execution sales, disposition of revenues](2A-17-38.md) · 267 words
+- [N.J.S.A. 2A:17-39. Sale of real estate free of lien of judgments or recognizances on which executions not issued](2A-17-39.md) · 131 words
+- [N.J.S.A. 2A:17-40. Deed to purchaser of real estate; recital of execution](2A-17-40.md) · 45 words
+- [N.J.S.A. 2A:17-41. Title of purchaser](2A-17-41.md) · 80 words
+- [N.J.S.A. 2A:17-42. Variances between deed and execution or execution and judgment](2A-17-42.md) · 65 words
+- [N.J.S.A. 2A:17-43. Amendments to cure variances considered made](2A-17-43.md) · 105 words
+- [N.J.S.A. 2A:17-44. Reversal of judgment or execution; effect as to purchaser of real estate sold](2A-17-44.md) · 112 words
+- [N.J.S.A. 2A:17-45. Sale by sheriff or coroner for time being of property levied upon but not sold; special order](2A-17-45.md) · 206 words
+- [N.J.S.A. 2A:17-46. Effect of sales under execution and conveyances by sheriffs or coroners for the time being](2A-17-46.md) · 79 words
+- [N.J.S.A. 2A:17-47. Sales made prior to May 14, 1938, under execution, decree, order or judgment, validated](2A-17-47.md) · 51 words
+- [N.J.S.A. 2A:17-48. Deed by sheriff after expiration of term of office to real estate sold under execution during term of office](2A-17-48.md) · 187 words
+- [N.J.S.A. 2A:17-49. Deed to real estate sold under execution on death or disability of master of the superior court, sheriff or coroner](2A-17-49.md) · 217 words
+- [N.J.S.A. 2A:17-50. Order to issue wage execution; application; jurisdiction](2A-17-50.md) · 193 words
+- [N.J.S.A. 2A:17-51. Effect of execution](2A-17-51.md) · 88 words
+- [N.J.S.A. 2A:17-52. Number of executions issued and levied at same time; priority](2A-17-52.md) · 296 words
+- [N.J.S.A. 2A:17-53. Payments by persons indebted to debtor](2A-17-53.md) · 182 words
+- [N.J.S.A. 2A:17-54. Failure to make payments](2A-17-54.md) · 58 words
+- [N.J.S.A. 2A:17-55. Modification of execution](2A-17-55.md) · 101 words
+- [N.J.S.A. 2A:17-56. Limitation on amount specified in execution](2A-17-56.md) · 186 words
+- [N.J.S.A. 2A:17-56.1a. Docketing of order in any court; force and effect](2A-17-56.1a.md) · 54 words
+- [N.J.S.A. 2A:17-56.6. Time of remission of wages by employer](2A-17-56.6.md) · 29 words
+- [N.J.S.A. 2A:17-56.7a. Short title](2A-17-56.7a.md) · 19 words
+- [N.J.S.A. 2A:17-56.7b. Findings, declarations relative to child support reform](2A-17-56.7b.md) · 245 words
+- [N.J.S.A. 2A:17-56.8. Enforcement of child support orders](2A-17-56.8.md) · 446 words
+- [N.J.S.A. 2A:17-56.9. Income withholding](2A-17-56.9.md) · 386 words
+- [N.J.S.A. 2A:17-56.9a. Review of child support payments; adjustment or determination; challenge](2A-17-56.9a.md) · 297 words
+- [N.J.S.A. 2A:17-56.9b. Rules, regulations](2A-17-56.9b.md) · 61 words
+- [N.J.S.A. 2A:17-56.10. Notice to obligor; contest of withholding](2A-17-56.10.md) · 501 words
+- [N.J.S.A. 2A:17-56.11. Notice to payor; binding](2A-17-56.11.md) · 978 words
+- [N.J.S.A. 2A:17-56.11a. Responsibilities of employer relative to medical support of employee's child](2A-17-56.11a.md) · 279 words
+- [N.J.S.A. 2A:17-56.11b. Income withholding provisions extended to cover medical support coverage](2A-17-56.11b.md) · 265 words
+- [N.J.S.A. 2A:17-56.12. No discharge or discipline; suit by obligor](2A-17-56.12.md) · 211 words
+- [N.J.S.A. 2A:17-56.13. Payments made through probation division](2A-17-56.13.md) · 438 words
+- [N.J.S.A. 2A:17-56.13a. Alimony, maintenance, child support payments; electronic funds transfer, credit card](2A-17-56.13a.md) · 56 words
+- [N.J.S.A. 2A:17-56.14. Filing of affidavit; application for payments](2A-17-56.14.md) · 204 words
+- [N.J.S.A. 2A:17-56.16. Tax setoff for support, indebtedness cases](2A-17-56.16.md) · 85 words
+- [N.J.S.A. 2A:17-56.20. Late fees, interest](2A-17-56.20.md) · 185 words
+- [N.J.S.A. 2A:17-56.21. Information provided to credit reporting agencies](2A-17-56.21.md) · 222 words
+- [N.J.S.A. 2A:17-56.22. Fees for application, collection of child support](2A-17-56.22.md) · 205 words
+- [N.J.S.A. 2A:17-56.23. Expedition of child support cases](2A-17-56.23.md) · 26 words
+- [N.J.S.A. 2A:17-56.23a. Enforcement of child support orders as judgments; prospective modification of orders](2A-17-56.23a.md) · 412 words
+- [N.J.S.A. 2A:17-56.23b. Judgment for child support lien against net proceeds of settlement; priority](2A-17-56.23b.md) · 1,672 words
+- [N.J.S.A. 2A:17-56.24. Monitoring program; report](2A-17-56.24.md) · 145 words
+- [N.J.S.A. 2A:17-56.25. Rules, regulations](2A-17-56.25.md) · 37 words
+- [N.J.S.A. 2A:17-56.27. Short title](2A-17-56.27.md) · 17 words
+- [N.J.S.A. 2A:17-56.28. Findings, declarations](2A-17-56.28.md) · 148 words
+- [N.J.S.A. 2A:17-56.29. Pilot project for collection of child support arrearages by private collection agency](2A-17-56.29.md) · 248 words
+- [N.J.S.A. 2A:17-56.30. Establishment, monitoring, evaluation of pilot project](2A-17-56.30.md) · 75 words
+- [N.J.S.A. 2A:17-56.31. Adoption of standards](2A-17-56.31.md) · 57 words
+- [N.J.S.A. 2A:17-56.32. Application for waivers](2A-17-56.32.md) · 25 words
+- [N.J.S.A. 2A:17-56.33. Annual report to Governor, Legislature](2A-17-56.33.md) · 120 words
+- [N.J.S.A. 2A:17-56.34. Information about putative fathers, child support obligors](2A-17-56.34.md) · 290 words
+- [N.J.S.A. 2A:17-56.35. Public utility, cable television companies as source; exemption for long distance carriers](2A-17-56.35.md) · 122 words
+- [N.J.S.A. 2A:17-56.36. Rules, regulations](2A-17-56.36.md) · 118 words
+- [N.J.S.A. 2A:17-56.41. Consequences of obligor's noncompliance; revocation hearing](2A-17-56.41.md) · 717 words
+- [N.J.S.A. 2A:17-56.42. Payments made through Probation Division](2A-17-56.42.md) · 36 words
+- [N.J.S.A. 2A:17-56.43. Suspension, revocation of license](2A-17-56.43.md) · 503 words
+- [N.J.S.A. 2A:17-56.44. Suspension, revocation procedures](2A-17-56.44.md) · 822 words
+- [N.J.S.A. 2A:17-56.45. Payment of fees](2A-17-56.45.md) · 53 words
+- [N.J.S.A. 2A:17-56.46. Information on driver's license suspension to insurers](2A-17-56.46.md) · 59 words
+- [N.J.S.A. 2A:17-56.47. Due process, service](2A-17-56.47.md) · 79 words
+- [N.J.S.A. 2A:17-56.48. Cooperative agreements](2A-17-56.48.md) · 75 words
+- [N.J.S.A. 2A:17-56.49. Applicability of act](2A-17-56.49.md) · 142 words
+- [N.J.S.A. 2A:17-56.50. Annual report](2A-17-56.50.md) · 52 words
+- [N.J.S.A. 2A:17-56.51. Rules, procedures, regulations](2A-17-56.51.md) · 48 words
+- [N.J.S.A. 2A:17-56.52. Definitions relative to child support reform](2A-17-56.52.md) · 1,744 words
+- [N.J.S.A. 2A:17-56.53. Actions permitted by department to establish paternity, support orders; imposition of civil penalty](2A-17-56.53.md) · 934 words
+- [N.J.S.A. 2A:17-56.54. Procedural due process requirements for enforcement of support provision](2A-17-56.54.md) · 170 words
+- [N.J.S.A. 2A:17-56.55. Determination of cooperation; notification](2A-17-56.55.md) · 147 words
+- [N.J.S.A. 2A:17-56.56. Payment of past-due support for child receiving TANF assistance](2A-17-56.56.md) · 106 words
+- [N.J.S.A. 2A:17-56.57. Information provided by financial institutions on non-custodial parents](2A-17-56.57.md) · 944 words
+- [N.J.S.A. 2A:17-56.58. Establishment, maintenance of State case registry](2A-17-56.58.md) · 175 words
+- [N.J.S.A. 2A:17-56.59. Availability of information to federal, state agencies](2A-17-56.59.md) · 63 words
+- [N.J.S.A. 2A:17-56.60. Access to, use of social security numbers](2A-17-56.60.md) · 313 words
+- [N.J.S.A. 2A:17-56.61. Reports from employers, labor organizations; noncompliance; penalties](2A-17-56.61.md) · 435 words
+- [N.J.S.A. 2A:17-56.62. Voidable transfers by child support judgment debtors](2A-17-56.62.md) · 59 words
+- [N.J.S.A. 2A:17-56.63. Establishment of State disbursement unit](2A-17-56.63.md) · 153 words
+- [N.J.S.A. 2A:17-56.64. Use of administrative enforcement](2A-17-56.64.md) · 243 words
+- [N.J.S.A. 2A:17-56.65. Transfer of case between local county welfare agency and probation division](2A-17-56.65.md) · 55 words
+- [N.J.S.A. 2A:17-56.66. Regulations](2A-17-56.66.md) · 253 words
+- [N.J.S.A. 2A:17-56.67. Termination of obligation to pay child support, medical support](2A-17-56.67.md) · 1,220 words
+- [N.J.S.A. 2A:17-56.68. Child support order to remain in effect for other children; adjustment](2A-17-56.68.md) · 242 words
+- [N.J.S.A. 2A:17-56.69. Arrearages due and enforceable](2A-17-56.69.md) · 186 words
+- [N.J.S.A. 2A:17-56.70. Inapplicability of act relative to provisions of foreign jurisdictions](2A-17-56.70.md) · 109 words
+- [N.J.S.A. 2A:17-56.71. Inapplicability of act](2A-17-56.71.md) · 301 words
+- [N.J.S.A. 2A:17-56.72. Construction of act](2A-17-56.72.md) · 77 words
+- [N.J.S.A. 2A:17-56.73. Preparation, availability of information](2A-17-56.73.md) · 83 words
+- [N.J.S.A. 2A:17-56.74. Rules of Court](2A-17-56.74.md) · 19 words
+- [N.J.S.A. 2A:17-56.75. Rules, regulations](2A-17-56.75.md) · 29 words
+- [N.J.S.A. 2A:17-57. Definition; construction of article](2A-17-57.md) · 193 words
+- [N.J.S.A. 2A:17-58. Manner of levying and taking](2A-17-58.md) · 20 words
+- [N.J.S.A. 2A:17-59. Rights and credits taken and sold](2A-17-59.md) · 51 words
+- [N.J.S.A. 2A:17-60. Sales; leave of court](2A-17-60.md) · 62 words
+- [N.J.S.A. 2A:17-61. Liquidation of rights and credits by levying officer](2A-17-61.md) · 45 words
+- [N.J.S.A. 2A:17-62. Action or other proceeding to liquidate by levying officer](2A-17-62.md) · 48 words
+- [N.J.S.A. 2A:17-63. Order to garnishee to pay debt](2A-17-63.md) · 85 words
+- [N.J.S.A. 2A:17-64. Order to debtor to pay in installments; modification](2A-17-64.md) · 134 words
+- [N.J.S.A. 2A:17-65. Order forbidding transfer or other disposition of property or money](2A-17-65.md) · 127 words
+- [N.J.S.A. 2A:17-66. Receiver; appointment](2A-17-66.md) · 100 words
+- [N.J.S.A. 2A:17-67. Powers and duties of receiver](2A-17-67.md) · 160 words
+- [N.J.S.A. 2A:17-68. Receiver subject to authority and orders of court](2A-17-68.md) · 53 words
+- [N.J.S.A. 2A:17-69. Execution against survivors on death of some](2A-17-69.md) · 42 words
+- [N.J.S.A. 2A:17-70. Execution against executor, administrator, heir, devisee or terre tenant](2A-17-70.md) · 129 words
+- [N.J.S.A. 2A:17-71. Execution against estate of decedent without administration](2A-17-71.md) · 116 words
+- [N.J.S.A. 2A:17-72. Execution against taxing district](2A-17-72.md) · 78 words
+- [N.J.S.A. 2A:17-73. Execution against school district or regional school board](2A-17-73.md) · 131 words
+- [N.J.S.A. 2A:17-74. Execution against corporation; names of directors and officers and schedule of property for execution officer](2A-17-74.md) · 103 words
+- [N.J.S.A. 2A:17-75. Application of debts due to corporation in satisfaction of execution; delivery and assignment to execution officer](2A-17-75.md) · 141 words
+- [N.J.S.A. 2A:17-76. Collection of and action on assigned debts by execution creditor](2A-17-76.md) · 59 words
+- [N.J.S.A. 2A:17-77. Against whom writ not to issue](2A-17-77.md) · 132 words
+- [N.J.S.A. 2A:17-78. Issue of writ on judgments founded on contract](2A-17-78.md) · 112 words
+- [N.J.S.A. 2A:17-79. Issue of writ on judgments in tort actions](2A-17-79.md) · 72 words
+- [N.J.S.A. 2A:17-80. Capias or other execution against prisoner escaping from prison](2A-17-80.md) · 68 words
+- [N.J.S.A. 2A:17-81. Execution against estate of execution debtor whose person was taken in execution](2A-17-81.md) · 159 words
+- [N.J.S.A. 2A:17-82. Contempt proceedings not affected](2A-17-82.md) · 18 words
+- [N.J.S.A. 2A:17-83. Writ when defendant has made deposit in lieu of bail](2A-17-83.md) · 58 words

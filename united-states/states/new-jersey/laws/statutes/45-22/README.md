@@ -1,0 +1,44 @@
+# N.J.S.A. 45:22
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 22. Code id: `us-nj/statutes`. 40 sections, 4,162 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:22-1. Short title; definitions](45-22-1.md) · 133 words
+- [N.J.S.A. 45:22-2. License required](45-22-2.md) · 131 words
+- [N.J.S.A. 45:22-3. Application for license; contents, criminal history record background check](45-22-3.md) · 240 words
+- [N.J.S.A. 45:22-4. License; issuance, term](45-22-4.md) · 96 words
+- [N.J.S.A. 45:22-5. Pawnbroker must be insured](45-22-5.md) · 55 words
+- [N.J.S.A. 45:22-6. Disposition of license fees](45-22-6.md) · 23 words
+- [N.J.S.A. 45:22-7. Pawnbroker's bond; actions on](45-22-7.md) · 188 words
+- [N.J.S.A. 45:22-8. Revocation of license](45-22-8.md) · 43 words
+- [N.J.S.A. 45:22-9. License must be conspicuously displayed](45-22-9.md) · 53 words
+- [N.J.S.A. 45:22-10. Investigation by commissioner; other investigations](45-22-10.md) · 177 words
+- [N.J.S.A. 45:22-11. Commissioner to have general supervision; cooperation with police](45-22-11.md) · 128 words
+- [N.J.S.A. 45:22-12. Pawnbroker's annual report; contents; violations, penalties](45-22-12.md) · 153 words
+- [N.J.S.A. 45:22-13. Pawnbroker's records; details of](45-22-13.md) · 192 words
+- [N.J.S.A. 45:22-14. Pawnbroker to keep identification cards](45-22-14.md) · 90 words
+- [N.J.S.A. 45:22-15. Pledgor's ticket; contents](45-22-15.md) · 129 words
+- [N.J.S.A. 45:22-16. Redemption by holder of ticket](45-22-16.md) · 41 words
+- [N.J.S.A. 45:22-17. Redemption by mail or express; if sum insufficient](45-22-17.md) · 123 words
+- [N.J.S.A. 45:22-18. Payment by installments](45-22-18.md) · 40 words
+- [N.J.S.A. 45:22-19. Lost or destroyed ticket; new ticket on affidavit](45-22-19.md) · 132 words
+- [N.J.S.A. 45:22-20. Alteration of ticket; not to affect liability](45-22-20.md) · 45 words
+- [N.J.S.A. 45:22-21. Spurious tickets](45-22-21.md) · 53 words
+- [N.J.S.A. 45:22-22. Interest chargeable; exceptions](45-22-22.md) · 77 words
+- [N.J.S.A. 45:22-23. Receipts on redemption, renewal or reduction of loan](45-22-23.md) · 67 words
+- [N.J.S.A. 45:22-24. Pawnbroker's liability; degree of care required; burden of proof](45-22-24.md) · 92 words
+- [N.J.S.A. 45:22-25. Period of redemption; sale of unredeemed pledges](45-22-25.md) · 51 words
+- [N.J.S.A. 45:22-26. Sale by auction or private sale; notice of proposed sale](45-22-26.md) · 57 words
+- [N.J.S.A. 45:22-27. Disposition of proceeds, surplus](45-22-27.md) · 148 words
+- [N.J.S.A. 45:22-28. Surplus belongs to pawnbroker after five years](45-22-28.md) · 58 words
+- [N.J.S.A. 45:22-29. Pledge delivered on surrender of ticket or ticket impounded](45-22-29.md) · 43 words
+- [N.J.S.A. 45:22-30. If rival claimants; interpleading parties in actions against pawnbroker](45-22-30.md) · 119 words
+- [N.J.S.A. 45:22-31. Pawnbrowker not to accept pledge for persons under 16](45-22-31.md) · 26 words
+- [N.J.S.A. 45:22-32. Violations of article misdemeanors](45-22-32.md) · 35 words
+- [N.J.S.A. 45:22-33. Affidavit of ownership of mechanic's tools pledged or pawned](45-22-33.md) · 163 words
+- [N.J.S.A. 45:22-34. Daily report to police of pledges and redemptions; penalty](45-22-34.md) · 221 words
+- [N.J.S.A. 45:22-35. Marking "secondhand" watches](45-22-35.md) · 108 words
+- [N.J.S.A. 45:22-36. Special invoice required](45-22-36.md) · 204 words
+- [N.J.S.A. 45:22-37. Advertising "secondhand" watches](45-22-37.md) · 52 words
+- [N.J.S.A. 45:22-38. Definition of "secondhand" watch](45-22-38.md) · 295 words
+- [N.J.S.A. 45:22-39. Penalty](45-22-39.md) · 66 words
+- [N.J.S.A. 45:22-40. Pawnbroker's auction sales excepted](45-22-40.md) · 15 words

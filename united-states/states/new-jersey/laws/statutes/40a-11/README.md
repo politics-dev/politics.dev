@@ -1,0 +1,109 @@
+# N.J.S.A. 40A:11
+
+New Jersey Statutes, Title 40A. Municipalities And Counties, chapter 11. Code id: `us-nj/statutes`. 105 sections, 44,618 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40A:11-1. Short title; citation](40A-11-1.md) · 15 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-2. Definitions](40A-11-2.md) · 2,208 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-2.1. Civil action brought on behalf of local contracting unit](40A-11-2.1.md) · 202 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-2.2. Local contracting unit, compliance; report of false certification](40A-11-2.2.md) · 202 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-3. Bid threshold; period of contracts](40A-11-3.md) · 432 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4. Contracts required to be advertised, disqualification of bidder](40A-11-4.md) · 673 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.1. Purposes for which competitive contracting may be used by local units](40A-11-4.1.md) · 450 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.2. Term of contract; exceptions](40A-11-4.2.md) · 39 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.3. Competitive contracting process; resolution, administration](40A-11-4.3.md) · 139 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.4. Request for proposals; documentation; provisions](40A-11-4.4.md) · 414 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.5. Competitive contracting proposal solicitation](40A-11-4.5.md) · 800 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.6. Implementation of energy savings improvement program by contracting unit; definitions](40A-11-4.6.md) · 3,453 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.7. Short title](40A-11-4.7.md) · 17 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.8. Findings, declarations relative to electronic purchase of certain commodities](40A-11-4.8.md) · 107 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.9. Definitions relative to electronic purchase of certain commodities](40A-11-4.9.md) · 291 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.10. Authorization for local units to use electronic purchase of certain commodities](40A-11-4.10.md) · 36 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.11. Authorization for local unit, joint purchasing unit, or cooperative pricing system to use electronic purchase of certain commodities](40A-11-4.11.md) · 143 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.12. Rules, regulations](40A-11-4.12.md) · 334 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-4.14. Payment by card payment system or electronic funds transfer system](40A-11-4.14.md) · 63 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-5. Exceptions](40A-11-5.md) · 2,590 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-5.1. Authority of city of first class to contract for water supply, wastewater treatment services](40A-11-5.1.md) · 385 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-5.2. Applicability of C.40A:11-1 et seq. to certain contracts by city of first class](40A-11-5.2.md) · 141 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-6. Emergency contracts](40A-11-6.md) · 313 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-6.1. Award of contracts](40A-11-6.1.md) · 307 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-7. Contracts not to be divided](40A-11-7.md) · 137 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-7.1. Rules concerning determinations of aggregation](40A-11-7.1.md) · 101 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-8. Bids for provision or performance of goods or services](40A-11-8.md) · 79 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-9. Designation of purchasing agent; qualifications; certification](40A-11-9.md) · 1,728 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-9a. Current purchasing agent, lower bid threshold](40A-11-9a.md) · 82 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-9.1. List of sources for green product purchasing](40A-11-9.1.md) · 78 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-10. Joint agreements for provision and performance of goods and services; cooperative marketing; authorization](40A-11-10.md) · 414 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-11. Additional matters regarding contracts for the provision and performance of goods and services](40A-11-11.md) · 675 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-12. Contracting unit purchases through State agency; procedure](40A-11-12.md) · 368 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-12.7. Contracting unit may use electronic procurement processes](40A-11-12.7.md) · 42 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-13. Specifications](40A-11-13.md) · 1,227 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-13a. Contracts, low-volume road, reclaimed asphalt pavement, maximum percentage, total pavement mixtures](40A-11-13a.md) · 355 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-13b. Online parking payment service fees](40A-11-13b.md) · 60 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-13c. Required use of unit concrete products that utilize carbon footprint-reducing technology](40A-11-13c.md) · 744 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-13.1. Payment from bequest, legacy or gift; conditions](40A-11-13.1.md) · 86 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-13.2. Rejection of bids; reasons](40A-11-13.2.md) · 119 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-14. Form of contracts](40A-11-14.md) · 60 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-15. Duration of certain contracts](40A-11-15.md) · 4,278 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-15.1. Insurance contract to fund actuarial liability](40A-11-15.1.md) · 84 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-15.2. Contracts for purchase of electricity for new county correction facility](40A-11-15.2.md) · 40 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-15.3. Contract for marketing of recyclable materials](40A-11-15.3.md) · 203 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-16. Separate plans, specifications; contracts](40A-11-16.md) · 808 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-16.1. $100,000 contracts for improvements to real property; retainage, security](40A-11-16.1.md) · 269 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-16.2. Partial payments; deposit bonds](40A-11-16.2.md) · 69 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-16.3. Withholding of payments](40A-11-16.3.md) · 191 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-16.4. Partial payments for materials](40A-11-16.4.md) · 95 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-16.5. Renegotiation of contract to reflect increase in solid waste disposal costs](40A-11-16.5.md) · 150 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-16.6. Definitions relative to value engineering change orders; requirement for certain contracts](40A-11-16.6.md) · 699 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-16.7. Changed conditions clauses for certain local public contracts](40A-11-16.7.md) · 1,527 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-16.8. Rules, regulations](40A-11-16.8.md) · 57 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-17. Number of working days specified](40A-11-17.md) · 85 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-18. American goods and products to be used where possible](40A-11-18.md) · 59 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-19. Liquidated damages; void provisions as to contractor's remedies](40A-11-19.md) · 149 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-19.1. Payment of interest by contracting unit; definitions](40A-11-19.1.md) · 308 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-20. Certificate of bidder showing ability to perform contract](40A-11-20.md) · 127 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-21. Guarantee to be furnished with bid](40A-11-21.md) · 219 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-22. Surety company certificate](40A-11-22.md) · 315 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-23. Advertisements for bids; bids; general requirements](40A-11-23.md) · 734 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-23.1. Plans, specifications, bid proposal documents; required contents](40A-11-23.1.md) · 842 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-23.1a. Approval of change order under certain circumstances](40A-11-23.1a.md) · 194 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-23.2. Mandatory items for bid plans, specifications](40A-11-23.2.md) · 167 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-23.3. Withdrawal of public works bid](40A-11-23.3.md) · 438 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-23.4. "Bulletin NJ."](40A-11-23.4.md) · 290 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-23.5. Rules, regulations](40A-11-23.5.md) · 36 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-24. Time for making awards; deposits returned](40A-11-24.md) · 324 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-25. General power to provide qualification for bidders](40A-11-25.md) · 561 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-26. Standard questionnaire; effect of unsatisfactory answers](40A-11-26.md) · 84 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-27. Standard statements and questionnaires; prospective bidders; responses](40A-11-27.md) · 65 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-28. Classification of prospective bidders; notice](40A-11-28.md) · 73 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-29. Reclassification of prospective bidders; request for; time limit](40A-11-29.md) · 269 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-30. Board of review upon classification; membership, et cetera](40A-11-30.md) · 104 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-31. Reconsideration by board of review; request for; time limit](40A-11-31.md) · 212 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-32. Rejection of bids after qualification of bidder; hearing](40A-11-32.md) · 196 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-33. Forfeiture of deposit in certain cases](40A-11-33.md) · 49 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-34. Penalties for false statements](40A-11-34.md) · 119 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-35. Indemnity agreements; Federal projects for benefit of municipality](40A-11-35.md) · 69 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-36. Sale or other disposition of personal property](40A-11-36.md) · 481 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-37. Division of Local Government Services to assist contracting units](40A-11-37.md) · 29 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-37.1. Rules](40A-11-37.1.md) · 54 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-38. Statutes repealed](40A-11-38.md) · 106 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-39. Effective date](40A-11-39.md) · 74 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-40. Authorization to purchase specific materials at auction; procedure](40A-11-40.md) · 313 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-41. Definitions](40A-11-41.md) · 568 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-42. Set-aside programs authorized](40A-11-42.md) · 277 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-43. Attainment of goals](40A-11-43.md) · 151 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-44. "Local Public Contracts Law" applicable](40A-11-44.md) · 41 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-45. Designation as set-aside](40A-11-45.md) · 256 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-46. Set-aside cancellation](40A-11-46.md) · 199 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-47. False information; penalties](40A-11-47.md) · 212 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-48. Annual agency report](40A-11-48.md) · 129 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-49. Rules, regulations](40A-11-49.md) · 49 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-50. Process of resolution for construction contract disputes](40A-11-50.md) · 287 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-52. Definitions relative to public-private projects](40A-11-52.md) · 3,990 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-53. Definitions](40A-11-53.md) · 437 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-54. Entry into design-build contracts permitted](40A-11-54.md) · 308 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-55. Procedures for awarding design-build contracts](40A-11-55.md) · 666 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-56. Evaluation factors contained in proposals](40A-11-56.md) · 195 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-57. Inclusions in solicitations for design-build contracts](40A-11-57.md) · 334 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-58. Inclusions on design-build team](40A-11-58.md) · 284 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-59. Submission of received proposals](40A-11-59.md) · 411 words · featured: Local Public Contracts Law
+- [N.J.S.A. 40A:11-60. Regulations](40A-11-60.md) · 100 words · featured: Local Public Contracts Law

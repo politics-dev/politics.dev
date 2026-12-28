@@ -1,0 +1,136 @@
+# N.J.S.A. 2A:44
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 44. Code id: `us-nj/statutes`. 132 sections, 17,252 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:44-1. Definitions](2A-44-1.md) · 125 words
+- [N.J.S.A. 2A:44-2. Right of lien; detention; priorities; statement verified by oath](2A-44-2.md) · 321 words
+- [N.J.S.A. 2A:44-3. Removal of aircraft; seizure; costs of seizure](2A-44-3.md) · 98 words
+- [N.J.S.A. 2A:44-4. Statement of amount; offer by owner and demand for possession; deposit of amount claimed with court; action for possession; costs](2A-44-4.md) · 192 words
+- [N.J.S.A. 2A:44-5. Process out of court; aircraft delivered to owner](2A-44-5.md) · 46 words
+- [N.J.S.A. 2A:44-6. Bond in lieu of cash deposit](2A-44-6.md) · 82 words
+- [N.J.S.A. 2A:44-7. Claim by keeper of hangar; trial; judgment](2A-44-7.md) · 66 words
+- [N.J.S.A. 2A:44-8. Failure to bring action; damages; judgment; return of balance of deposit](2A-44-8.md) · 89 words
+- [N.J.S.A. 2A:44-9. Entry of appearance by owner of aircraft](2A-44-9.md) · 44 words
+- [N.J.S.A. 2A:44-10. Sale of aircraft if proceedings not taken by owner](2A-44-10.md) · 65 words
+- [N.J.S.A. 2A:44-11. Notice of sale; advertisement](2A-44-11.md) · 63 words
+- [N.J.S.A. 2A:44-12. Disposition of proceeds of sale](2A-44-12.md) · 75 words
+- [N.J.S.A. 2A:44-13. Sale of perishable goods; application to court; procedure](2A-44-13.md) · 130 words
+- [N.J.S.A. 2A:44-14. Sale of unclaimed property; when authorized](2A-44-14.md) · 78 words
+- [N.J.S.A. 2A:44-15. Notice of sale](2A-44-15.md) · 154 words
+- [N.J.S.A. 2A:44-16. Sale of perishable property; notice](2A-44-16.md) · 70 words
+- [N.J.S.A. 2A:44-17. Proceeds of sale; disposition](2A-44-17.md) · 83 words
+- [N.J.S.A. 2A:44-18. Report of person making sale](2A-44-18.md) · 75 words
+- [N.J.S.A. 2A:44-19. Refund to owner of proceeds of sale; petition](2A-44-19.md) · 99 words
+- [N.J.S.A. 2A:44-19.1. Customer defined](2A-44-19.1.md) · 27 words
+- [N.J.S.A. 2A:44-19.2. Lien for charges or services](2A-44-19.2.md) · 90 words
+- [N.J.S.A. 2A:44-19.3. Nonpayment after 90 days; public or private sale; notice to customer](2A-44-19.3.md) · 159 words
+- [N.J.S.A. 2A:44-19.4. Proceeds of sale; disposition](2A-44-19.4.md) · 164 words
+- [N.J.S.A. 2A:44-19.5. Inability to sell goods; other disposition](2A-44-19.5.md) · 29 words
+- [N.J.S.A. 2A:44-19.6. Action for debt](2A-44-19.6.md) · 72 words
+- [N.J.S.A. 2A:44-19.7. Persons to whom act applicable; notice; posting](2A-44-19.7.md) · 86 words
+- [N.J.S.A. 2A:44-19.8. Assignment of lien and indebtedness](2A-44-19.8.md) · 26 words
+- [N.J.S.A. 2A:44-19.9. Immunity from liability on conformance with act](2A-44-19.9.md) · 25 words
+- [N.J.S.A. 2A:44-20. Definitions](2A-44-20.md) · 58 words
+- [N.J.S.A. 2A:44-21. Garage keeper liens; detention of vehicles; notice; priority](2A-44-21.md) · 352 words
+- [N.J.S.A. 2A:44-22. Removal of vehicle from keeper's control; seizure](2A-44-22.md) · 79 words
+- [N.J.S.A. 2A:44-23. Statement of amount claimed; offer by owner of reasonable amount and demand for possession; fees](2A-44-23.md) · 212 words
+- [N.J.S.A. 2A:44-24. Entitlement to possession upon payment to garage keeper](2A-44-24.md) · 76 words
+- [N.J.S.A. 2A:44-26. Action brought for possession; assertion of claim by garage keeper; procedure](2A-44-26.md) · 87 words
+- [N.J.S.A. 2A:44-27. Determination of amount of damages](2A-44-27.md) · 67 words
+- [N.J.S.A. 2A:44-29. Sale of motor vehicle by garage keeper](2A-44-29.md) · 197 words
+- [N.J.S.A. 2A:44-30. Notice of sale](2A-44-30.md) · 60 words
+- [N.J.S.A. 2A:44-31. Application of proceeds of sale](2A-44-31.md) · 82 words
+- [N.J.S.A. 2A:44-32. Lien not impaired by taking judgment for money due; enforcement by levy and sale under execution](2A-44-32.md) · 59 words
+- [N.J.S.A. 2A:44-33. Sale by public auction to enforce lien](2A-44-33.md) · 169 words
+- [N.J.S.A. 2A:44-34. Proceeds of sale; balance](2A-44-34.md) · 42 words
+- [N.J.S.A. 2A:44-35. Definitions](2A-44-35.md) · 49 words
+- [N.J.S.A. 2A:44-36. Hospital, nursing home and physician entitled to lien for services rendered to injured person as a result of accident](2A-44-36.md) · 66 words
+- [N.J.S.A. 2A:44-37. To what lien attaches](2A-44-37.md) · 82 words
+- [N.J.S.A. 2A:44-38. Amount of hospital lien](2A-44-38.md) · 39 words
+- [N.J.S.A. 2A:44-39. Amount of physician's or dentist's lien](2A-44-39.md) · 53 words
+- [N.J.S.A. 2A:44-39.1. Amount of nursing home lien](2A-44-39.1.md) · 49 words
+- [N.J.S.A. 2A:44-40. Accidents or injuries under workmen's compensation law excepted](2A-44-40.md) · 36 words
+- [N.J.S.A. 2A:44-41. Notice of lien; filing; contents; fees](2A-44-41.md) · 284 words
+- [N.J.S.A. 2A:44-42. Notice to person injured and person liable for damages](2A-44-42.md) · 113 words
+- [N.J.S.A. 2A:44-43. Release of claims; enforcement of lien by action](2A-44-43.md) · 136 words
+- [N.J.S.A. 2A:44-44. Statement by physician or dentist of injuries and amount of charges](2A-44-44.md) · 85 words
+- [N.J.S.A. 2A:44-45. Statement of charges; examination of records](2A-44-45.md) · 105 words
+- [N.J.S.A. 2A:44-46. Discharge of lien; procedure; fees](2A-44-46.md) · 89 words
+- [N.J.S.A. 2A:44-47. "Hotel" and "guest" defined](2A-44-47.md) · 18 words
+- [N.J.S.A. 2A:44-48. Lien of hotel, apartment hotel, inn and boarding house proprietor](2A-44-48.md) · 93 words
+- [N.J.S.A. 2A:44-49. Sale of retained property; notice; disposition of proceeds](2A-44-49.md) · 114 words
+- [N.J.S.A. 2A:44-51. Right of lien; retention of property when amount due unpaid; "keeper of a livery stable" defined](2A-44-51.md) · 129 words
+- [N.J.S.A. 2A:44-52. Sale of retained property; disposition of proceeds](2A-44-52.md) · 153 words
+- [N.J.S.A. 2A:44-53. Compensation to persons taking up and securing drift lumber or boats](2A-44-53.md) · 174 words
+- [N.J.S.A. 2A:44-54. Drift lumber or boats taken up to be secured and kept; advertisement thereof; sale and disposition of proceeds](2A-44-54.md) · 321 words
+- [N.J.S.A. 2A:44-55. Affidavit of claimant](2A-44-55.md) · 35 words
+- [N.J.S.A. 2A:44-56. Rights and title of owners of lumber or boats taken up](2A-44-56.md) · 90 words
+- [N.J.S.A. 2A:44-57. Definitions](2A-44-57.md) · 33 words
+- [N.J.S.A. 2A:44-58. Application of article](2A-44-58.md) · 14 words
+- [N.J.S.A. 2A:44-59. Debt continuing lien upon vessel; preferences](2A-44-59.md) · 131 words
+- [N.J.S.A. 2A:44-60. Action to enforce lien](2A-44-60.md) · 20 words
+- [N.J.S.A. 2A:44-61. Process of attachment; bond; sale of vessel; creditors](2A-44-61.md) · 100 words
+- [N.J.S.A. 2A:44-62. Lien not enforceable against vessel seized under process of United States courts](2A-44-62.md) · 91 words
+- [N.J.S.A. 2A:44-63. Lien on vessel causing damage to another; enforcement](2A-44-63.md) · 83 words
+- [N.J.S.A. 2A:44-125. Short title](2A-44-125.md) · 12 words
+- [N.J.S.A. 2A:44-126. Definitions](2A-44-126.md) · 108 words
+- [N.J.S.A. 2A:44-127. Action to recover debt not barred](2A-44-127.md) · 33 words
+- [N.J.S.A. 2A:44-128. Debts for labor and materials; funds liable; asserting lien; forfeiture of lien](2A-44-128.md) · 911 words
+- [N.J.S.A. 2A:44-129. Commencement and extent of lien; exception](2A-44-129.md) · 70 words
+- [N.J.S.A. 2A:44-130. Release of funds from lien; bond](2A-44-130.md) · 118 words
+- [N.J.S.A. 2A:44-131. Priority of lien over assignments](2A-44-131.md) · 86 words
+- [N.J.S.A. 2A:44-132. Filing notice of lien claim](2A-44-132.md) · 69 words
+- [N.J.S.A. 2A:44-133. Contents of notice; variance of names not to affect validity of lien](2A-44-133.md) · 184 words
+- [N.J.S.A. 2A:44-134. Lien docket; entries; validity of claim not affected by failure to make entry](2A-44-134.md) · 131 words
+- [N.J.S.A. 2A:44-135. Notice by public agency to contractor or person in interest](2A-44-135.md) · 93 words
+- [N.J.S.A. 2A:44-136. Payment of claim by public agency if statement not filed; credit for amount paid; priority of claim of laborer](2A-44-136.md) · 150 words
+- [N.J.S.A. 2A:44-137. Actions in superior court](2A-44-137.md) · 60 words
+- [N.J.S.A. 2A:44-138. Commencement of action; lien of other claimants preserved](2A-44-138.md) · 104 words
+- [N.J.S.A. 2A:44-139. Parties to action; county or municipality when public agency not corporation](2A-44-139.md) · 75 words
+- [N.J.S.A. 2A:44-140. Determination of validity of liens and amount due; judgment; ratable distribution; priority of laborer's lien; claim of subcontractor chargeable with amount paid to claimants](2A-44-140.md) · 195 words
+- [N.J.S.A. 2A:44-141. Payment by public agency into court](2A-44-141.md) · 48 words
+- [N.J.S.A. 2A:44-142. How discharged](2A-44-142.md) · 164 words
+- [N.J.S.A. 2A:44-143. Additional bond for payment of claims for labor, material, etc.; waiver, surety's obligation](2A-44-143.md) · 1,712 words
+- [N.J.S.A. 2A:44-144. Sureties on and amount of bond; condition for payment of claims; bond deposited, held for use of interested parties](2A-44-144.md) · 172 words
+- [N.J.S.A. 2A:44-145. Statements of claimants filed with sureties on bond; time for action on bond](2A-44-145.md) · 273 words
+- [N.J.S.A. 2A:44-146. Action on bond; limitation](2A-44-146.md) · 78 words
+- [N.J.S.A. 2A:44-147. Bond form; conditions](2A-44-147.md) · 353 words
+- [N.J.S.A. 2A:44-148. Money paid to contractor trust fund for payment of claims](2A-44-148.md) · 104 words
+- [N.J.S.A. 2A:44-149. Definitions](2A-44-149.md) · 18 words
+- [N.J.S.A. 2A:44-150. Right of lien](2A-44-150.md) · 50 words
+- [N.J.S.A. 2A:44-151. Notice of lien; contents; filing](2A-44-151.md) · 123 words
+- [N.J.S.A. 2A:44-152. Service of notice of lien](2A-44-152.md) · 65 words
+- [N.J.S.A. 2A:44-153. Enforcement of lien by action and sale](2A-44-153.md) · 83 words
+- [N.J.S.A. 2A:44-154. Sale under judgment](2A-44-154.md) · 52 words
+- [N.J.S.A. 2A:44-155. Proceeds of sale; disposition](2A-44-155.md) · 78 words
+- [N.J.S.A. 2A:44-156. Removal of monument after notice of lien filed; exception](2A-44-156.md) · 87 words
+- [N.J.S.A. 2A:44-157. Definitions](2A-44-157.md) · 210 words
+- [N.J.S.A. 2A:44-158. Property subject to lien](2A-44-158.md) · 175 words
+- [N.J.S.A. 2A:44-159. Waiver or impairment of lien; assignment](2A-44-159.md) · 177 words
+- [N.J.S.A. 2A:44-160. Sale of property](2A-44-160.md) · 48 words
+- [N.J.S.A. 2A:44-161. Notice of sale](2A-44-161.md) · 114 words
+- [N.J.S.A. 2A:44-162. Disposition of proceeds of sale](2A-44-162.md) · 58 words
+- [N.J.S.A. 2A:44-163. Lien enforceable by other procedure](2A-44-163.md) · 28 words
+- [N.J.S.A. 2A:44-164. Paramount claim of lien; surrender of right; exception](2A-44-164.md) · 87 words
+- [N.J.S.A. 2A:44-165. Definitions](2A-44-165.md) · 75 words
+- [N.J.S.A. 2A:44-166. Right of lien for unpaid rent; priority](2A-44-166.md) · 84 words
+- [N.J.S.A. 2A:44-167. Sale to meet lien; notice; publication](2A-44-167.md) · 188 words
+- [N.J.S.A. 2A:44-168. Disposition of proceeds of sale](2A-44-168.md) · 92 words
+- [N.J.S.A. 2A:44-169. Definitions](2A-44-169.md) · 372 words
+- [N.J.S.A. 2A:44-170. Property subject to lien; right to detain](2A-44-170.md) · 214 words
+- [N.J.S.A. 2A:44-171. Waiver or impairment of lien](2A-44-171.md) · 64 words
+- [N.J.S.A. 2A:44-172. Sale of property subject to lien; notice](2A-44-172.md) · 166 words
+- [N.J.S.A. 2A:44-173. Disposition of proceeds of sale](2A-44-173.md) · 102 words
+- [N.J.S.A. 2A:44-174. Right of lien; retention](2A-44-174.md) · 116 words
+- [N.J.S.A. 2A:44-175. Public sale and notice thereof; disposition of proceeds](2A-44-175.md) · 157 words
+- [N.J.S.A. 2A:44-176. Service or posting of notices](2A-44-176.md) · 74 words
+- [N.J.S.A. 2A:44-177. Action for debt; proceeds of sale applied on judgment](2A-44-177.md) · 116 words
+- [N.J.S.A. 2A:44-187. Short title](2A-44-187.md) · 15 words
+- [N.J.S.A. 2A:44-188. Definitions](2A-44-188.md) · 307 words
+- [N.J.S.A. 2A:44-189. Lien on personal property; priority](2A-44-189.md) · 141 words
+- [N.J.S.A. 2A:44-189.1. Charging of late fee](2A-44-189.1.md) · 76 words
+- [N.J.S.A. 2A:44-190. Issuance of warehouse receipt, bill of lading, or other document of title; application of act](2A-44-190.md) · 57 words
+- [N.J.S.A. 2A:44-191. Satisfaction of lien](2A-44-191.md) · 927 words
+- [N.J.S.A. 2A:44-191.1. Public sale](2A-44-191.1.md) · 43 words
+- [N.J.S.A. 2A:44-192. Existing rental agreements; validity and enforcement](2A-44-192.md) · 41 words
+- [N.J.S.A. 2A:44-193. Maximum value of stored property; civil actions](2A-44-193.md) · 111 words

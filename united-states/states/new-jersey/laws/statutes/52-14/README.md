@@ -1,0 +1,301 @@
+# N.J.S.A. 52:14
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 14. Code id: `us-nj/statutes`. 297 sections, 85,080 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:14-1. "Department" and "head of department" defined](52-14-1.md) · 46 words
+- [N.J.S.A. 52:14-2. Requests for services or apparatus; agreement between departments](52-14-2.md) · 115 words
+- [N.J.S.A. 52:14-3. Accountings for sums paid or received](52-14-3.md) · 130 words
+- [N.J.S.A. 52:14-4. Division of expenses](52-14-4.md) · 104 words
+- [N.J.S.A. 52:14-5. Monthly meeting of certain departments for promoting efficiency in engineering work](52-14-5.md) · 149 words
+- [N.J.S.A. 52:14-6. Organization; conduct of meetings; recommendations](52-14-6.md) · 163 words
+- [N.J.S.A. 52:14-6.10. Short title](52-14-6.10.md) · 18 words
+- [N.J.S.A. 52:14-6.11. Declaration of necessity; liberal construction](52-14-6.11.md) · 47 words
+- [N.J.S.A. 52:14-6.12. Definitions](52-14-6.12.md) · 284 words
+- [N.J.S.A. 52:14-6.13. Participation as sending or receiving agency; government employee interchange](52-14-6.13.md) · 53 words
+- [N.J.S.A. 52:14-6.14. Program of government employee interchange; terms, conditions and requirements](52-14-6.14.md) · 844 words
+- [N.J.S.A. 52:14-6.15. Prerequisites to employee participation](52-14-6.15.md) · 145 words
+- [N.J.S.A. 52:14-6.16. Rules and regulations](52-14-6.16.md) · 89 words
+- [N.J.S.A. 52:14-6.17. Inconsistent acts](52-14-6.17.md) · 11 words
+- [N.J.S.A. 52:14-6.18. Partial invalidity](52-14-6.18.md) · 62 words
+- [N.J.S.A. 52:14-7. Residency requirements for State officers, employees; exceptions](52-14-7.md) · 1,339 words
+- [N.J.S.A. 52:14-8. Appointment of certain officers by legislature in joint meeting](52-14-8.md) · 57 words
+- [N.J.S.A. 52:14-9. Election to office by joint meeting void upon failure to qualify within two months](52-14-9.md) · 65 words
+- [N.J.S.A. 52:14-10. Methods of resigning from office](52-14-10.md) · 88 words
+- [N.J.S.A. 52:14-11. Discrimination by reason of age prohibited; exception](52-14-11.md) · 73 words
+- [N.J.S.A. 52:14-12. Notice of death of certain State officers](52-14-12.md) · 180 words
+- [N.J.S.A. 52:14-13. Mental incapacity of State officer to vacate office](52-14-13.md) · 70 words
+- [N.J.S.A. 52:14-14. When terms of members of boards and commissions created by joint resolution shall terminate](52-14-14.md) · 144 words
+- [N.J.S.A. 52:14-14.1. Commission established by act, terms of members](52-14-14.1.md) · 48 words
+- [N.J.S.A. 52:14-14.2. Badge which may be mistaken for law enforcement badge not to be issued to elected State official](52-14-14.2.md) · 34 words
+- [N.J.S.A. 52:14-15. Salaries payable biweekly](52-14-15.md) · 95 words
+- [N.J.S.A. 52:14-15a. Direct deposit; required, exemptions, information available to employees](52-14-15a.md) · 265 words
+- [N.J.S.A. 52:14-15b. Total amount for all employees](52-14-15b.md) · 90 words
+- [N.J.S.A. 52:14-15c. Definitions](52-14-15c.md) · 62 words
+- [N.J.S.A. 52:14-15d. Withdrawal of designation prohibited; exemptions](52-14-15d.md) · 84 words
+- [N.J.S.A. 52:14-15e. Rules and regulations](52-14-15e.md) · 27 words
+- [N.J.S.A. 52:14-15f. Deposit of net pay; information available to employees](52-14-15f.md) · 424 words
+- [N.J.S.A. 52:14-15g. Dissemination of organ and tissue donation information during April](52-14-15g.md) · 62 words
+- [N.J.S.A. 52:14-15h. Direct deposit of net pay for board of education employees; exemptions; information available to employees](52-14-15h.md) · 191 words
+- [N.J.S.A. 52:14-15i. Direct deposit of net pay for county college employees; exemptions; information available to employees](52-14-15i.md) · 195 words
+- [N.J.S.A. 52:14-15.1. Deductions from compensation of officials and employees under Federal or State statutes](52-14-15.1.md) · 120 words
+- [N.J.S.A. 52:14-15.1a. Establishment of cafeteria plan; payroll deductions](52-14-15.1a.md) · 232 words
+- [N.J.S.A. 52:14-15.1b. Qualified transportation fringe benefits, payroll deductions](52-14-15.1b.md) · 169 words
+- [N.J.S.A. 52:14-15.2. Payments on account of deductions under Federal or State statutes](52-14-15.2.md) · 36 words
+- [N.J.S.A. 52:14-15.3. Statements as to deductions](52-14-15.3.md) · 35 words
+- [N.J.S.A. 52:14-15.4. Officials and employees deemed to consent to deductions from pay required by Federal or State statutes](52-14-15.4.md) · 131 words
+- [N.J.S.A. 52:14-15.5. Deductions for purchase of war bonds](52-14-15.5.md) · 146 words
+- [N.J.S.A. 52:14-15.6. Termination of deductions for war bonds](52-14-15.6.md) · 75 words
+- [N.J.S.A. 52:14-15.7. Statement showing deductions for war bonds](52-14-15.7.md) · 92 words
+- [N.J.S.A. 52:14-15.8. Form of application for deductions; rules and regulations](52-14-15.8.md) · 50 words
+- [N.J.S.A. 52:14-15.9. Deductions construed as voluntary payments](52-14-15.9.md) · 51 words
+- [N.J.S.A. 52:14-15.9a. Deductions for group insurance premiums; authorization; withdrawal](52-14-15.9a.md) · 198 words
+- [N.J.S.A. 52:14-15.9a1. Deduction from compensation of certain local public employees for long term care insurance](52-14-15.9a1.md) · 169 words
+- [N.J.S.A. 52:14-15.9b. Deductions construed as voluntary](52-14-15.9b.md) · 51 words
+- [N.J.S.A. 52:14-15.9c1. Short title](52-14-15.9c1.md) · 16 words
+- [N.J.S.A. 52:14-15.9c2. Findings](52-14-15.9c2.md) · 113 words
+- [N.J.S.A. 52:14-15.9c3. Definitions](52-14-15.9c3.md) · 187 words
+- [N.J.S.A. 52:14-15.9c4. Steering committees](52-14-15.9c4.md) · 322 words
+- [N.J.S.A. 52:14-15.9c5. Duties of committees](52-14-15.9c5.md) · 122 words
+- [N.J.S.A. 52:14-15.9c6. Duties of campaign manager](52-14-15.9c6.md) · 76 words
+- [N.J.S.A. 52:14-15.9c7. Eligibility criteria](52-14-15.9c7.md) · 229 words
+- [N.J.S.A. 52:14-15.9c8. Eligibility of charitable agency](52-14-15.9c8.md) · 39 words
+- [N.J.S.A. 52:14-15.9c9. Payroll deduction system](52-14-15.9c9.md) · 59 words
+- [N.J.S.A. 52:14-15.9c10. Authorization for deductions](52-14-15.9c10.md) · 64 words
+- [N.J.S.A. 52:14-15.9c11. Final distribution](52-14-15.9c11.md) · 50 words
+- [N.J.S.A. 52:14-15.9c12. Administrative costs; undesignated contributions](52-14-15.9c12.md) · 157 words
+- [N.J.S.A. 52:14-15.9c13. Rules, regulations](52-14-15.9c13.md) · 50 words
+- [N.J.S.A. 52:14-15.9d. Deductions for payment to credit union; authorization; withdrawal](52-14-15.9d.md) · 148 words
+- [N.J.S.A. 52:14-15.9e. Deduction from compensation to pay dues to certain employee organizations](52-14-15.9e.md) · 551 words
+- [N.J.S.A. 52:14-15.27. Statutory maximum and minimum for salaries abolished; Civil Service Commission to establish salary ranges](52-14-15.27.md) · 122 words
+- [N.J.S.A. 52:14-15.28. Statutory increases in salaries abolished; Civil Service Commission to establish automatic salary increases](52-14-15.28.md) · 104 words
+- [N.J.S.A. 52:14-15.29. Exceptions from Act](52-14-15.29.md) · 49 words
+- [N.J.S.A. 52:14-15.30. Minimum salary or compensation of persons holding office or employment in service of state](52-14-15.30.md) · 78 words
+- [N.J.S.A. 52:14-15.31. Effective date](52-14-15.31.md) · 13 words
+- [N.J.S.A. 52:14-15.104c. Annual salary of Governor](52-14-15.104c.md) · 78 words
+- [N.J.S.A. 52:14-15.107. Department officers; annual salaries](52-14-15.107.md) · 179 words
+- [N.J.S.A. 52:14-15.107a. Lieutenant Governor, salary adjustment](52-14-15.107a.md) · 60 words
+- [N.J.S.A. 52:14-15.107b. Amounts received, Emergency Management Performance Grant Program, Superintendent of the State Police, salary costs](52-14-15.107b.md) · 71 words
+- [N.J.S.A. 52:14-15.108. Salary ranges for departmental officers, directors](52-14-15.108.md) · 304 words
+- [N.J.S.A. 52:14-15.109. Rules and regulations](52-14-15.109.md) · 29 words
+- [N.J.S.A. 52:14-15.110. Salaries of departmental officers; provision for in annual appropriations act](52-14-15.110.md) · 39 words
+- [N.J.S.A. 52:14-15.115. "Public Officers Salary Review Commission."](52-14-15.115.md) · 517 words
+- [N.J.S.A. 52:14-16. De facto officers and employees; right to compensation](52-14-16.md) · 80 words
+- [N.J.S.A. 52:14-16.1. State officer or employee under civil service appointed to another office by Governor; salary and rights under civil service continued](52-14-16.1.md) · 228 words
+- [N.J.S.A. 52:14-16.2. State officer or employee under civil service appointed to another office by governor; leave of absence without pay](52-14-16.2.md) · 226 words
+- [N.J.S.A. 52:14-17. Clerks receiving rewards for giving information; penalty](52-14-17.md) · 76 words
+- [N.J.S.A. 52:14-17.1. Mileage reimbursement allowance](52-14-17.1.md) · 49 words
+- [N.J.S.A. 52:14-17.1a. Computation to determine adjustment of rate; formula](52-14-17.1a.md) · 122 words
+- [N.J.S.A. 52:14-17.2. Appeal](52-14-17.2.md) · 61 words
+- [N.J.S.A. 52:14-17.3. Time for appeal](52-14-17.3.md) · 34 words
+- [N.J.S.A. 52:14-17.4. Governor as respondent; representation; record; depositions](52-14-17.4.md) · 89 words
+- [N.J.S.A. 52:14-17.10. Disposition of case](52-14-17.10.md) · 79 words
+- [N.J.S.A. 52:14-17.12. Fees](52-14-17.12.md) · 81 words
+- [N.J.S.A. 52:14-17.13. Work-week for State service; compensation for overtime services](52-14-17.13.md) · 187 words
+- [N.J.S.A. 52:14-17.13a. Employees on approved paid leave on day state offices officially closed; denial of compensatory time off](52-14-17.13a.md) · 84 words
+- [N.J.S.A. 52:14-17.14. Designation of positions to which act applies; rules and regulations](52-14-17.14.md) · 165 words
+- [N.J.S.A. 52:14-17.15. Effective date](52-14-17.15.md) · 13 words
+- [N.J.S.A. 52:14-17.16. Establishment of committee](52-14-17.16.md) · 31 words
+- [N.J.S.A. 52:14-17.17. Setting of type and amount of bonds; giving of bonds by officers required to be bonded](52-14-17.17.md) · 80 words
+- [N.J.S.A. 52:14-17.18. Other officers and employees; type and amount of bonds](52-14-17.18.md) · 48 words
+- [N.J.S.A. 52:14-17.19. Purchase of bonds; cancellation or termination](52-14-17.19.md) · 76 words
+- [N.J.S.A. 52:14-17.20. Approval of bonds; filing; record](52-14-17.20.md) · 89 words
+- [N.J.S.A. 52:14-17.21. Repeal](52-14-17.21.md) · 23 words
+- [N.J.S.A. 52:14-17.25. Short title](52-14-17.25.md) · 18 words
+- [N.J.S.A. 52:14-17.26. Definitions relative to health care benefits for public employees](52-14-17.26.md) · 1,803 words
+- [N.J.S.A. 52:14-17.26a. Fraudulent obtaining, attempt to obtain benefits, fourth degree crime](52-14-17.26a.md) · 62 words
+- [N.J.S.A. 52:14-17.27. State Health Benefits Commission, State Health Benefits Plan Design Committee](52-14-17.27.md) · 757 words
+- [N.J.S.A. 52:14-17.27a. Audit programs for SHBP](52-14-17.27a.md) · 200 words
+- [N.J.S.A. 52:14-17.27b. Utilization of super conciliator](52-14-17.27b.md) · 292 words
+- [N.J.S.A. 52:14-17.28. Purchase of contracts; conditions](52-14-17.28.md) · 1,009 words
+- [N.J.S.A. 52:14-17.28b. Determination of obligation of State agencies to pay premium; periodic charges; cost sharing](52-14-17.28b.md) · 1,959 words
+- [N.J.S.A. 52:14-17.28c. Amount of contribution to be paid](52-14-17.28c.md) · 1,174 words
+- [N.J.S.A. 52:14-17.28d. Contribution toward cost of health care benefits](52-14-17.28d.md) · 1,826 words
+- [N.J.S.A. 52:14-17.28e. Negotiations concerning contributions for health care benefits](52-14-17.28e.md) · 284 words
+- [N.J.S.A. 52:14-17.28f. Definitions](52-14-17.28f.md) · 337 words
+- [N.J.S.A. 52:14-17.28g. State Health Benefits Commission, third-party administrators, responsive proposals, advantageous to the State](52-14-17.28g.md) · 318 words
+- [N.J.S.A. 52:14-17.28h. Definitions](52-14-17.28h.md) · 280 words
+- [N.J.S.A. 52:14-17.28i. Clinical review criteria, guidelines, step therapy protocol, State Health Benefits Commission, School Employees' Health Benefits Commission](52-14-17.28i.md) · 341 words
+- [N.J.S.A. 52:14-17.28j. Prescription drug coverage restriction, step therapy protocol, exception process, vendor, utilization review organization](52-14-17.28j.md) · 539 words
+- [N.J.S.A. 52:14-17.28k. Statistics made available, step therapy exception request approvals, denials, vendor, utilization review organization](52-14-17.28k.md) · 57 words
+- [N.J.S.A. 52:14-17.29. State health benefits program, coverages, options](52-14-17.29.md) · 2,168 words
+- [N.J.S.A. 52:14-17.29a. Employee drug prescription program; extension to retirees under state police retirement system](52-14-17.29a.md) · 104 words
+- [N.J.S.A. 52:14-17.29b. Provision of inpatient care following mastectomy](52-14-17.29b.md) · 163 words
+- [N.J.S.A. 52:14-17.29c. Coverage for treatment of inherited metabolic diseases by State Health Benefits Program](52-14-17.29c.md) · 202 words
+- [N.J.S.A. 52:14-17.29d. Definitions](52-14-17.29d.md) · 258 words
+- [N.J.S.A. 52:14-17.29e. SHBC to provide benefits for mental health conditions, substance use disorders; collaborative care model](52-14-17.29e.md) · 273 words
+- [N.J.S.A. 52:14-17.29f. Pap smear benefits in State health benefits contracts](52-14-17.29f.md) · 98 words
+- [N.J.S.A. 52:14-17.29g. Notice to enrollees in State Health Benefits Program managed care plans if primary care physician is terminated from plan](52-14-17.29g.md) · 210 words
+- [N.J.S.A. 52:14-17.29h. State Health Benefits Commission contracts to cover certain out-of-network services](52-14-17.29h.md) · 61 words
+- [N.J.S.A. 52:14-17.29i. State Health Benefits Program, coverage for mammograms](52-14-17.29i.md) · 263 words
+- [N.J.S.A. 52:14-17.29j. SHBC, coverage for contraceptives](52-14-17.29j.md) · 448 words
+- [N.J.S.A. 52:14-17.29k. Coverage for certain dependents until age 31 by insurers covered by SHBP](52-14-17.29k.md) · 958 words
+- [N.J.S.A. 52:14-17.29l. Disease and chronic care management plan](52-14-17.29l.md) · 65 words
+- [N.J.S.A. 52:14-17.29m. State health benefits plan to provide benefits for orthotic and prosthetic appliances](52-14-17.29m.md) · 249 words
+- [N.J.S.A. 52:14-17.29n. State Health Benefits Commission to provide coverage for hearing aids, cochlear implant for covered persons](52-14-17.29n.md) · 141 words
+- [N.J.S.A. 52:14-17.29o. SHBC to provide for installment payments to obstetrical provider for maternity services](52-14-17.29o.md) · 99 words
+- [N.J.S.A. 52:14-17.29p. SHBP contracts to provide benefits for treatment of autism or other developmental disability](52-14-17.29p.md) · 678 words
+- [N.J.S.A. 52:14-17.29r. SHBC to provide coverage for oral anticancer medications](52-14-17.29r.md) · 176 words
+- [N.J.S.A. 52:14-17.29s. SHBC to provide coverage for prescription eye drops](52-14-17.29s.md) · 138 words
+- [N.J.S.A. 52:14-17.29t. State Health Benefits Program, coverage for synchronization of prescribed medications](52-14-17.29t.md) · 240 words
+- [N.J.S.A. 52:14-17.29u. SHBP to provide benefits for treatment of substance use disorder](52-14-17.29u.md) · 1,066 words
+- [N.J.S.A. 52:14-17.29v. State Health Benefits Program to provide coverage for treatment of infertility](52-14-17.29v.md) · 611 words
+- [N.J.S.A. 52:14-17.29w. State Health Benefits Commission to provide coverage, payment](52-14-17.29w.md) · 692 words
+- [N.J.S.A. 52:14-17.29x. State Health Benefits Commission contracts to provide coverage regardless of gender identity, expression](52-14-17.29x.md) · 470 words
+- [N.J.S.A. 52:14-17.29y. SHBC to cover digital tomosynthesis of the breast](52-14-17.29y.md) · 134 words
+- [N.J.S.A. 52:14-17.29z. SHBC to provide coverage for donated human breast milk](52-14-17.29z.md) · 308 words
+- [N.J.S.A. 52:14-17.29aa. SHBC not to provide coverage for certain early elective deliveries](52-14-17.29aa.md) · 133 words
+- [N.J.S.A. 52:14-17.29bb. State Health Benefits Commission to provide coverage for standard fertility preservation services](52-14-17.29bb.md) · 283 words
+- [N.J.S.A. 52:14-17.29cc. SHBC to provide coverage for breastfeeding support](52-14-17.29cc.md) · 1,179 words
+- [N.J.S.A. 52:14-17.29dd. SHBC to cover preventive services](52-14-17.29dd.md) · 523 words
+- [N.J.S.A. 52:14-17.29ee. State Health Benefit Commission to cover adolescent depression screenings](52-14-17.29ee.md) · 147 words
+- [N.J.S.A. 52:14-17.29ff. State Health Benefits Program, opioid antidote coverage](52-14-17.29ff.md) · 215 words
+- [N.J.S.A. 52:14-17.29gg. SHBC to cover newborn home nurse visitation](52-14-17.29gg.md) · 530 words
+- [N.J.S.A. 52:14-17.29hh. SHBC, coverage for abortion, certain religious employers exemption](52-14-17.29hh.md) · 74 words
+- [N.J.S.A. 52:14-17.29ii. Full-time firefighters to be screened for cancer](52-14-17.29ii.md) · 546 words
+- [N.J.S.A. 52:14-17.29jj. State Health Benefits Commission, contract, provide coverage for colorectal cancer screening](52-14-17.29jj.md) · 158 words
+- [N.J.S.A. 52:14-17.29kk. State Health Benefits Commission, ensure, contract purchased, renewed, coverage, insulin for diabetes treatment](52-14-17.29kk.md) · 257 words
+- [N.J.S.A. 52:14-17.29ll. State Health Benefits Commission, ensure, contract purchased, renewed, coverage, epinephrine auto-injector device](52-14-17.29ll.md) · 250 words
+- [N.J.S.A. 52:14-17.29mm. State Health Benefits Commission, ensure, contract purchased, renewed, coverage, prescription asthma inhaler](52-14-17.29mm.md) · 257 words
+- [N.J.S.A. 52:14-17.29nn. Biomarker precision medical testing coverage, State Health Benefits Commission contracts](52-14-17.29nn.md) · 440 words
+- [N.J.S.A. 52:14-17.29oo. State Health Benefits Commission, HIV preexposure prophylaxis, HIV postexposure prophylaxis](52-14-17.29oo.md) · 340 words
+- [N.J.S.A. 52:14-17.29pp. Benefits provided under contracts purchased by the State Health Benefits Commission](52-14-17.29pp.md) · 263 words
+- [N.J.S.A. 52:14-17.29qq. Contracts purchased by the State Health Benefits Commission, behavioral health, children](52-14-17.29qq.md) · 258 words
+- [N.J.S.A. 52:14-17.30. State payment of premium, periodic charges](52-14-17.30.md) · 784 words
+- [N.J.S.A. 52:14-17.30a. Findings, declarations relative to health care costs](52-14-17.30a.md) · 320 words
+- [N.J.S.A. 52:14-17.30b. Contract for services of a third-party medical claims reviewer](52-14-17.30b.md) · 674 words
+- [N.J.S.A. 52:14-17.30c. Contract entered, State Health Benefits Commission, School Employees' Health Benefits Commission, vendor, compliance, time frames](52-14-17.30c.md) · 151 words
+- [N.J.S.A. 52:14-17.31. Effective date of coverage; rules, regulations; information provided to division](52-14-17.31.md) · 500 words
+- [N.J.S.A. 52:14-17.31a. Employee permitted to waive benefits coverage under SHBP](52-14-17.31a.md) · 515 words
+- [N.J.S.A. 52:14-17.31.1. Effective dates of coverage, State Health Benefits Program, Rutgers, The State University of New Jersey](52-14-17.31.1.md) · 124 words
+- [N.J.S.A. 52:14-17.32. Health care benefits for retirees](52-14-17.32.md) · 1,048 words
+- [N.J.S.A. 52:14-17.32a1. Funding of health care benefits for retired State employees under C.52:14-17.25 et seq](52-14-17.32a1.md) · 200 words
+- [N.J.S.A. 52:14-17.32b. Cessation of active full-time employment; payment of premiums](52-14-17.32b.md) · 44 words
+- [N.J.S.A. 52:14-17.32c. Coverage for employee paid on 10-month basis pursuant to annual contract](52-14-17.32c.md) · 107 words
+- [N.J.S.A. 52:14-17.32d. Leave of absence for illness without pay; continuance of coverage; payment of premium](52-14-17.32d.md) · 112 words
+- [N.J.S.A. 52:14-17.32e. Termination of coverage; continuance upon payment of premium by employee](52-14-17.32e.md) · 126 words
+- [N.J.S.A. 52:14-17.32f. Retired teachers' eligibility, limitation](52-14-17.32f.md) · 362 words
+- [N.J.S.A. 52:14-17.32f1. Applicability of C.52:14-17.32f](52-14-17.32f1.md) · 471 words
+- [N.J.S.A. 52:14-17.32f2. Applicability of C.52:14-17.32f; coverage](52-14-17.32f2.md) · 269 words
+- [N.J.S.A. 52:14-17.32g. Benefits program continued](52-14-17.32g.md) · 136 words
+- [N.J.S.A. 52:14-17.32h. Enrollment in State Health Benefits Program by former employee of local board of education](52-14-17.32h.md) · 153 words
+- [N.J.S.A. 52:14-17.32i. Health benefits, certain; law enforcement retirants, certain](52-14-17.32i.md) · 459 words
+- [N.J.S.A. 52:14-17.32j. Eligibility for benefits](52-14-17.32j.md) · 54 words
+- [N.J.S.A. 52:14-17.32k. Existing retiree health care benefits remain intact](52-14-17.32k.md) · 28 words
+- [N.J.S.A. 52:14-17.32l. Enrollment of certain retirees in SHBP](52-14-17.32l.md) · 109 words
+- [N.J.S.A. 52:14-17.32m. Enrollment of certain PFRS retirees in SHBP](52-14-17.32m.md) · 103 words
+- [N.J.S.A. 52:14-17.32n. National Guard on State active duty, certain; SHBP coverage](52-14-17.32n.md) · 847 words
+- [N.J.S.A. 52:14-17.32o. Payment of premium, periodic changes; deferral of certain benefits](52-14-17.32o.md) · 249 words
+- [N.J.S.A. 52:14-17.32p. Certain disabled members of the Public Employees’ Retirement System, coverage under New Jersey State Health Benefits Program Act](52-14-17.32p.md) · 340 words
+- [N.J.S.A. 52:14-17.32q. Public Employees' Retirement System of New Jersey member, coverage under PPO plan, Tiered Network plan, parameters](52-14-17.32q.md) · 535 words
+- [N.J.S.A. 52:14-17.33. Annual appropriations; limitation upon obligation of state; remission of premiums](52-14-17.33.md) · 73 words
+- [N.J.S.A. 52:14-17.33a. Participation in SHBP for certain part-time faculty, adjuncts](52-14-17.33a.md) · 513 words
+- [N.J.S.A. 52:14-17.34. Extension of New Jersey State Health Benefits Program, certain](52-14-17.34.md) · 115 words
+- [N.J.S.A. 52:14-17.34a. "Independent state authority."](52-14-17.34a.md) · 302 words
+- [N.J.S.A. 52:14-17.35. Definitions](52-14-17.35.md) · 203 words
+- [N.J.S.A. 52:14-17.36. Participation in health benefits program; rules, regulations](52-14-17.36.md) · 187 words
+- [N.J.S.A. 52:14-17.36a. Certain majority representative of State employees, participation in SHBP permitted](52-14-17.36a.md) · 303 words
+- [N.J.S.A. 52:14-17.36b. Limitation on participation of private sector employees](52-14-17.36b.md) · 105 words
+- [N.J.S.A. 52:14-17.36c. Determination letter confirming status of SHBP](52-14-17.36c.md) · 177 words
+- [N.J.S.A. 52:14-17.37. Election to participate, plan availability](52-14-17.37.md) · 225 words
+- [N.J.S.A. 52:14-17.37a. Claims experience information provided by SHBP](52-14-17.37a.md) · 143 words
+- [N.J.S.A. 52:14-17.37b. Department of the Treasury, standard report, use of benefits, State Health Benefits Program, School Employees Health Benefits Program](52-14-17.37b.md) · 547 words
+- [N.J.S.A. 52:14-17.38. Certification of premium rates, charges; Medicare premiums; employer obligations](52-14-17.38.md) · 1,093 words
+- [N.J.S.A. 52:14-17.38a. Continuation of coverage](52-14-17.38a.md) · 78 words
+- [N.J.S.A. 52:14-17.38b. Participation in State Health Benefits Program by local board of education, limitation](52-14-17.38b.md) · 180 words
+- [N.J.S.A. 52:14-17.38c. Company surcharge payable to State Health Benefits Program](52-14-17.38c.md) · 680 words
+- [N.J.S.A. 52:14-17.39. Establishment of rates](52-14-17.39.md) · 68 words
+- [N.J.S.A. 52:14-17.40. Coverage, withholding of employee contribution, payment of remainder](52-14-17.40.md) · 71 words
+- [N.J.S.A. 52:14-17.41. Dependents premium fund; establishment; use](52-14-17.41.md) · 55 words
+- [N.J.S.A. 52:14-17.42. Employer health benefits fund; establishment; use](52-14-17.42.md) · 69 words
+- [N.J.S.A. 52:14-17.42a. Temporary transfer of available funds, health benefit funds, conditions](52-14-17.42a.md) · 381 words
+- [N.J.S.A. 52:14-17.43. Duties of certifying agent of participating employer](52-14-17.43.md) · 79 words
+- [N.J.S.A. 52:14-17.44. Payment of administrative expenses](52-14-17.44.md) · 76 words
+- [N.J.S.A. 52:14-17.45. Apportionment of dividend or retrospective rate credit](52-14-17.45.md) · 111 words
+- [N.J.S.A. 52:14-17.46a. Funding of health care benefits for retirees from certain educational employment](52-14-17.46a.md) · 197 words
+- [N.J.S.A. 52:14-17.46.1. Short title](52-14-17.46.1.md) · 26 words
+- [N.J.S.A. 52:14-17.46.2. Definitions relative to school employees' health benefits program](52-14-17.46.2.md) · 1,233 words
+- [N.J.S.A. 52:14-17.46.3. School Employees' Health Benefits Commission, School Employees' Health Benefits Plan Design Committee](52-14-17.46.3.md) · 941 words
+- [N.J.S.A. 52:14-17.46.4. Administration of School Employees' Health Benefits Program](52-14-17.46.4.md) · 270 words
+- [N.J.S.A. 52:14-17.46.5. Purchase of contracts providing benefits](52-14-17.46.5.md) · 925 words
+- [N.J.S.A. 52:14-17.46.5a. Definitions](52-14-17.46.5a.md) · 337 words
+- [N.J.S.A. 52:14-17.46.5b. School Employees' Health Benefits Commission, third-party administrators, responsive proposals, advantageous to the State](52-14-17.46.5b.md) · 319 words
+- [N.J.S.A. 52:14-17.46.6. Benefits required for coverage under contract; terms defined](52-14-17.46.6.md) · 1,653 words
+- [N.J.S.A. 52:14-17.46.6a. School Employees' Health Benefits Commission to provide for installment payments to obstetrical provider for maternity services](52-14-17.46.6a.md) · 99 words
+- [N.J.S.A. 52:14-17.46.6b. School Employees' Health Benefits program to provide benefits for treatment of autism or other developmental disability](52-14-17.46.6b.md) · 679 words
+- [N.J.S.A. 52:14-17.46.6c. School Employees' Health Benefits Commission to provide coverage for oral anticancer medications](52-14-17.46.6c.md) · 178 words
+- [N.J.S.A. 52:14-17.46.6d. School Employees' Health Benefits Commission to provide coverage for prescription eye drops](52-14-17.46.6d.md) · 139 words
+- [N.J.S.A. 52:14-17.46.6e. School Employees' Health Benefits Commission, coverage for synchronization of prescribed medications](52-14-17.46.6e.md) · 242 words
+- [N.J.S.A. 52:14-17.46.6f. School Employees' Health Benefit Commission to provide benefits for treatment of substance use disorder](52-14-17.46.6f.md) · 1,067 words
+- [N.J.S.A. 52:14-17.46.6g. School Employees Health Benefits Program to provide coverage for treatment of infertility](52-14-17.46.6g.md) · 619 words
+- [N.J.S.A. 52:14-17.46.6h. School Employees Health Benefits Commission to provide coverage, payment](52-14-17.46.6h.md) · 697 words
+- [N.J.S.A. 52:14-17.46.6i. School Employees' Health Benefits Commission to provide coverage regardless of gender identity, expression](52-14-17.46.6i.md) · 471 words
+- [N.J.S.A. 52:14-17.46.6j. School Employees' Health Benefits Commission to cover digital tomosynthesis of the breast](52-14-17.46.6j.md) · 135 words
+- [N.J.S.A. 52:14-17.46.6k. School Employees' Health Benefits Commission to provide coverage for donated human breast milk](52-14-17.46.6k.md) · 309 words
+- [N.J.S.A. 52:14-17.46.6l. School Employees' Health Benefits Commission not to provide coverage for certain early elective deliveries](52-14-17.46.6l.md) · 134 words
+- [N.J.S.A. 52:14-17.46.6m. School Employees' Health Benefits Commission to provide coverage for standard fertility preservation services](52-14-17.46.6m.md) · 285 words
+- [N.J.S.A. 52:14-17.46.6n. School Employees' Health Benefits Commission to provide coverage for breastfeeding support](52-14-17.46.6n.md) · 1,180 words
+- [N.J.S.A. 52:14-17.46.6o. School Employee's Health Benefits Commission to cover preventive services](52-14-17.46.6o.md) · 524 words
+- [N.J.S.A. 52:14-17.46.6p. School Employees' Health Benefits Commission to cover adolescent depression screenings](52-14-17.46.6p.md) · 148 words
+- [N.J.S.A. 52:14-17.46.6q. School Employees' Health Benefits Commission, coverage for abortion, certain religious employers exemption](52-14-17.46.6q.md) · 75 words
+- [N.J.S.A. 52:14-17.46.6r. The School Employees' Health Benefits Commission, contract, provide coverage for colorectal cancer screening](52-14-17.46.6r.md) · 159 words
+- [N.J.S.A. 52:14-17.46.6s. School Employees' Health Benefits Commission, ensure, contract purchased, health care services, insulin for diabetes treatment](52-14-17.46.6s.md) · 262 words
+- [N.J.S.A. 52:14-17.46.6t. School Employees' Health Benefits Commission, ensure, contract purchased, renewed, coverage, epinephrine auto-injector device](52-14-17.46.6t.md) · 251 words
+- [N.J.S.A. 52:14-17.46.6u. School Employees' Health Benefits Commission, ensure, contract purchased, renewed, benefits, covered, expenses, prescription asthma inhaler](52-14-17.46.6u.md) · 261 words
+- [N.J.S.A. 52:14-17.46.6v. School Employees' Health Benefits Commission, coverage, hearing aid, cochlear implant purchase, covered persons](52-14-17.46.6v.md) · 144 words
+- [N.J.S.A. 52:14-17.46.6w. Biomarker precision medical testing coverage, School Employees' Health Benefits Commission contracts](52-14-17.46.6w.md) · 441 words
+- [N.J.S.A. 52:14-17.46.6x. Benefits provided under contracts purchased by the School Employee’s Health Benefits Commission](52-14-17.46.6x.md) · 265 words
+- [N.J.S.A. 52:14-17.46.6y. Contracts purchased by the School Employees' Health Benefits Commission, behavioral health, children](52-14-17.46.6y.md) · 259 words
+- [N.J.S.A. 52:14-17.46.7. Offer of managed care plan, terms](52-14-17.46.7.md) · 475 words
+- [N.J.S.A. 52:14-17.46.8. Participation in School Retiree Prescription Drug Plan, terms](52-14-17.46.8.md) · 399 words
+- [N.J.S.A. 52:14-17.46.9. Obligations of employer for charges for benefits; funds; subaccount](52-14-17.46.9.md) · 1,117 words
+- [N.J.S.A. 52:14-17.46.9a. Temporary transfer of available funds](52-14-17.46.9a.md) · 370 words
+- [N.J.S.A. 52:14-17.46.10. Annual report, audit to Governor, Legislature](52-14-17.46.10.md) · 501 words
+- [N.J.S.A. 52:14-17.46.11. Applicability of State Health Benefits Program Act](52-14-17.46.11.md) · 62 words
+- [N.J.S.A. 52:14-17.46.12. School Employees' Health Benefits Commission to establish audit program](52-14-17.46.12.md) · 99 words
+- [N.J.S.A. 52:14-17.46.13. Health care benefit plans offered](52-14-17.46.13.md) · 1,855 words
+- [N.J.S.A. 52:14-17.46.14. Annual contribution from employee, retiree](52-14-17.46.14.md) · 1,724 words
+- [N.J.S.A. 52:14-17.46.15. Guidance tool](52-14-17.46.15.md) · 342 words
+- [N.J.S.A. 52:14-17.46.16. Calculation of contribution](52-14-17.46.16.md) · 1,357 words
+- [N.J.S.A. 52:14-17.46.17. Certain disabled members of the Teachers’ Pension and Annuity Fund, Public Employees’ Retirement System, coverage under School Employees’ Health Benefits Program Act](52-14-17.46.17.md) · 250 words
+- [N.J.S.A. 52:14-17.46.18. Disabled member of Teachers' Pension and Annuity Fund, coverage under New Jersey Educators Health Plan, Garden State Health Plan, parameters](52-14-17.46.18.md) · 927 words
+- [N.J.S.A. 52:14-17.50. Management, consulting contracts; purpose](52-14-17.50.md) · 141 words
+- [N.J.S.A. 52:14-18. Annual reports of State departments, boards and officers; time for making; penalty](52-14-18.md) · 130 words
+- [N.J.S.A. 52:14-18.1. Time for making annual reports](52-14-18.1.md) · 44 words
+- [N.J.S.A. 52:14-19. Reports other than annual reports; time for making](52-14-19.md) · 106 words
+- [N.J.S.A. 52:14-19.1. Submission of reports to the Legislature](52-14-19.1.md) · 262 words
+- [N.J.S.A. 52:14-20. Editing and printing of official reports; duties of state librarian; approval of governor](52-14-20.md) · 86 words
+- [N.J.S.A. 52:14-20.1. Reports, publications made available, notice](52-14-20.1.md) · 163 words
+- [N.J.S.A. 52:14-23. Filing of reports](52-14-23.md) · 22 words
+- [N.J.S.A. 52:14-24. Distribution of official reports](52-14-24.md) · 69 words
+- [N.J.S.A. 52:14-25.1. Annual or special reports, publications; copies filed in State Library](52-14-25.1.md) · 132 words
+- [N.J.S.A. 52:14-25.3. Court decisions, pamphlet laws, etc., excepted](52-14-25.3.md) · 91 words
+- [N.J.S.A. 52:14-26. Establishing fund](52-14-26.md) · 42 words
+- [N.J.S.A. 52:14-27. Amount of fund](52-14-27.md) · 69 words
+- [N.J.S.A. 52:14-28. Monthly account of disbursement of fund](52-14-28.md) · 71 words
+- [N.J.S.A. 52:14-29. Annual repayment of fund](52-14-29.md) · 43 words
+- [N.J.S.A. 52:14-30. Comptroller to decide question respecting fund](52-14-30.md) · 40 words
+- [N.J.S.A. 52:14-31. Federal and state bonds; bonds or notes secured by property within State; limitations](52-14-31.md) · 129 words
+- [N.J.S.A. 52:14-32. Notes and bonds of certain municipalities; "local government board" defined; powers conferred as additional](52-14-32.md) · 292 words
+- [N.J.S.A. 52:14-33. Acceptance of preferred bank stock to extent of money on deposit; exercise of rights incidental to ownership](52-14-33.md) · 254 words
+- [N.J.S.A. 52:14-34. Filing and preservation of records, accounts and papers of departments](52-14-34.md) · 52 words
+- [N.J.S.A. 52:14-34.1. Participation in grants of federal funds; notice](52-14-34.1.md) · 97 words
+- [N.J.S.A. 52:14-34.2. Notice of amendment of application, contract, agreement or state plan](52-14-34.2.md) · 35 words
+- [N.J.S.A. 52:14-34.3. Progress report; final report](52-14-34.3.md) · 69 words
+- [N.J.S.A. 52:14-34.4. Notice of fund availability](52-14-34.4.md) · 180 words
+- [N.J.S.A. 52:14-34.5. Publication of notice](52-14-34.5.md) · 84 words
+- [N.J.S.A. 52:14-34.6. Rules, regulations](52-14-34.6.md) · 36 words
+- [N.J.S.A. 52:14-34.7. State license, permit establishments, administrators, duties](52-14-34.7.md) · 193 words
+- [N.J.S.A. 52:14-35. Sale of certain Port of New York Authority bonds authorized; proceeds for emergency relief purposes](52-14-35.md) · 88 words
+- [N.J.S.A. 52:14-35.1. Resolutions of State House Commission and political subdivisions' governing bodies in connection with rationing authorized](52-14-35.1.md) · 123 words
+- [N.J.S.A. 52:14-36. Account authorized](52-14-36.md) · 24 words
+- [N.J.S.A. 52:14-37. Transfers to account](52-14-37.md) · 90 words
+- [N.J.S.A. 52:14-38. Investments](52-14-38.md) · 33 words
+- [N.J.S.A. 52:14-39. Interest](52-14-39.md) · 19 words
+- [N.J.S.A. 52:14-40. Findings, declarations](52-14-40.md) · 161 words
+- [N.J.S.A. 52:14-41. Executive Branch, State government entity, direct services to the public, translate vital documents, information; definitions](52-14-41.md) · 554 words
+- [N.J.S.A. 52:14-42. Executive Branch, interpretation services, individual's primary language; language access plan](52-14-42.md) · 191 words
+- [N.J.S.A. 52:14-43. State government entity, Executive Branch, direct services to public, develop, publish language access plan, compliance, documentation of progress](52-14-43.md) · 599 words
+- [N.J.S.A. 52:14-44. Commissioner of Human Services, Attorney General, Chief Technology Officer, guidance, heads of State government entities, language access coordinators; report, Governor, Legislature](52-14-44.md) · 334 words
+- [N.J.S.A. 52:14-45. State government entity, community-based organizations, other agencies, partnering, translation, interpretation services](52-14-45.md) · 94 words
+- [N.J.S.A. 52:14-46. State government entity, in-person translation services, requirements unaffected; construction of act](52-14-46.md) · 162 words
+- [N.J.S.A. 52:14-47. State government entity, benefits, services applicant, information strictly necessary, eligibility determination](52-14-47.md) · 83 words

@@ -1,0 +1,45 @@
+# N.J.S.A. 26:2G
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 2G. Code id: `us-nj/statutes`. 41 sections, 7,838 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:2G-1. Short title; purpose](26-2G-1.md) · 68 words
+- [N.J.S.A. 26:2G-2. Division of narcotic and drug abuse control; establishment; division defined](26-2G-2.md) · 49 words
+- [N.J.S.A. 26:2G-3. Certain functions, powers, duties transferred](26-2G-3.md) · 114 words
+- [N.J.S.A. 26:2G-4. Director of narcotic and drug abuse control; appointment](26-2G-4.md) · 95 words
+- [N.J.S.A. 26:2G-5. Additional powers of director](26-2G-5.md) · 838 words
+- [N.J.S.A. 26:2G-6. Organization of division; rules and regulations](26-2G-6.md) · 214 words
+- [N.J.S.A. 26:2G-7. Federal grants](26-2G-7.md) · 131 words
+- [N.J.S.A. 26:2G-8. Appropriations](26-2G-8.md) · 81 words
+- [N.J.S.A. 26:2G-9. Transfer of certain employees to division of narcotic and drug abuse control](26-2G-9.md) · 110 words
+- [N.J.S.A. 26:2G-10. Civil service, pension and retirement protected](26-2G-10.md) · 40 words
+- [N.J.S.A. 26:2G-11. Transfer of certain files, books, papers, records and equipment to division of narcotic and drug abuse control](26-2G-11.md) · 82 words
+- [N.J.S.A. 26:2G-12. Orders, rules and regulations heretofore made not affected by this act](26-2G-12.md) · 79 words
+- [N.J.S.A. 26:2G-13. Actions or proceedings not affected by this act](26-2G-13.md) · 232 words
+- [N.J.S.A. 26:2G-14. Applications or requests; filing](26-2G-14.md) · 85 words
+- [N.J.S.A. 26:2G-15. Repeal of inconsistent acts](26-2G-15.md) · 24 words
+- [N.J.S.A. 26:2G-16. Partial invalidity](26-2G-16.md) · 83 words
+- [N.J.S.A. 26:2G-21. Narcotic and drug abuse treatment centers; public policy](26-2G-21.md) · 41 words
+- [N.J.S.A. 26:2G-22. Definitions](26-2G-22.md) · 143 words
+- [N.J.S.A. 26:2G-23. Certificate of approval; application](26-2G-23.md) · 135 words
+- [N.J.S.A. 26:2G-24. Investigation of applicant, facilities; issuance of certificate](26-2G-24.md) · 108 words
+- [N.J.S.A. 26:2G-25. Rules, regulations, minimum standards for treatment](26-2G-25.md) · 352 words
+- [N.J.S.A. 26:2G-25.1. Database relative to availability of beds in residential substance use disorders treatment facilities](26-2G-25.1.md) · 247 words
+- [N.J.S.A. 26:2G-25.2. Submission of information for publication on database](26-2G-25.2.md) · 54 words
+- [N.J.S.A. 26:2G-26. Inspection](26-2G-26.md) · 64 words
+- [N.J.S.A. 26:2G-27. Denial, revocation or suspension of certificate of approval; notice; hearing; order; appeal](26-2G-27.md) · 235 words
+- [N.J.S.A. 26:2G-28. Unauthorized operation of treatment center; penalties; action to recover penalty](26-2G-28.md) · 138 words
+- [N.J.S.A. 26:2G-29. Unauthorized operation of treatment center; injunction](26-2G-29.md) · 61 words
+- [N.J.S.A. 26:2G-30. Date of compliance for treatment center in operation at time of promulgation of rules and regulations](26-2G-30.md) · 46 words
+- [N.J.S.A. 26:2G-31. Public policy](26-2G-31.md) · 123 words
+- [N.J.S.A. 26:2G-32. Definitions](26-2G-32.md) · 50 words
+- [N.J.S.A. 26:2G-33. Establishment; administration; outreach offices](26-2G-33.md) · 76 words
+- [N.J.S.A. 26:2G-34. Program of medical and community services](26-2G-34.md) · 111 words
+- [N.J.S.A. 26:2G-35. Employees, advisers and consultants; appointment](26-2G-35.md) · 71 words
+- [N.J.S.A. 26:2G-36. Rules and regulations; state and other clinics](26-2G-36.md) · 53 words
+- [N.J.S.A. 26:2G-37. Acceptance of gifts, grants, etc](26-2G-37.md) · 91 words
+- [N.J.S.A. 26:2G-38. Annual preparation of Substance Use Treatment Provider Performance Report](26-2G-38.md) · 282 words
+- [N.J.S.A. 26:2G-39. "Opioid Recovery and Remediation Fund" established; Department of the Treasury](26-2G-39.md) · 1,753 words
+- [N.J.S.A. 26:2G-40. "Opioid Recovery and Remediation Advisory Council" established, Department of Human Services](26-2G-40.md) · 793 words
+- [N.J.S.A. 26:2G-41. Attorney General, agreements, allocated moneys, national opioid litigation resolutions](26-2G-41.md) · 45 words
+- [N.J.S.A. 26:2G-42. County advisory councils, national opioid litigation resolution, disbursement, received moneys](26-2G-42.md) · 151 words
+- [N.J.S.A. 26:2G-43. Report to Governor, Legislature; State expenditure, opioid litigation resolution proceeds](26-2G-43.md) · 290 words

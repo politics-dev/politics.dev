@@ -1,0 +1,71 @@
+# N.J.S.A. 24:6I
+
+New Jersey Statutes, Title 24. Food And Drugs, chapter 6I. Code id: `us-nj/statutes`. 67 sections, 79,337 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 24:6I-1. Short title](24-6I-1.md) · 19 words
+- [N.J.S.A. 24:6I-2. Findings, declarations relative to the medical use of cannabis](24-6I-2.md) · 294 words
+- [N.J.S.A. 24:6I-3. Definitions relative to the medical use of cannabis](24-6I-3.md) · 2,376 words
+- [N.J.S.A. 24:6I-4. Registry of qualifying patients, designated, institutional caregivers](24-6I-4.md) · 2,391 words
+- [N.J.S.A. 24:6I-5.1. Authorization process for dispensation](24-6I-5.1.md) · 328 words
+- [N.J.S.A. 24:6I-5.2. Health care practitioner, regulations affecting](24-6I-5.2.md) · 353 words
+- [N.J.S.A. 24:6I-5.3. Qualifying patient from another state, jurisdiction](24-6I-5.3.md) · 557 words
+- [N.J.S.A. 24:6I-6. Applicability of N.J.S.2C:35-18](24-6I-6.md) · 1,339 words
+- [N.J.S.A. 24:6I-6.1. Adverse employment action unlawful](24-6I-6.1.md) · 300 words
+- [N.J.S.A. 24:6I-7. Applications for permits](24-6I-7.md) · 5,933 words
+- [N.J.S.A. 24:6I-7.1. Acceptance, processing of applications](24-6I-7.1.md) · 2,024 words
+- [N.J.S.A. 24:6I-7.2. Submission of applications to commission](24-6I-7.2.md) · 4,038 words
+- [N.J.S.A. 24:6I-7.3. Clinical registrant permits](24-6I-7.3.md) · 965 words
+- [N.J.S.A. 24:6I-7.4. Feasibility study for establishing a cannabis research and development permit type](24-6I-7.4.md) · 445 words
+- [N.J.S.A. 24:6I-7.5. Medical advisory board](24-6I-7.5.md) · 183 words
+- [N.J.S.A. 24:6I-7.6. Ineligibility for certain economic incentives](24-6I-7.6.md) · 521 words
+- [N.J.S.A. 24:6I-8. Inapplicability](24-6I-8.md) · 126 words
+- [N.J.S.A. 24:6I-9. Falsification of registration card, degree of crime](24-6I-9.md) · 137 words
+- [N.J.S.A. 24:6I-10. Written instructions to registered qualifying patient, designated, institutional caregiver](24-6I-10.md) · 1,138 words
+- [N.J.S.A. 24:6I-11. Grants, contributions, use of fees](24-6I-11.md) · 100 words
+- [N.J.S.A. 24:6I-12. Reports to Governor, Legislature](24-6I-12.md) · 1,091 words
+- [N.J.S.A. 24:6I-13. Exchange of data, information](24-6I-13.md) · 284 words
+- [N.J.S.A. 24:6I-14. Construction of act](24-6I-14.md) · 75 words
+- [N.J.S.A. 24:6I-15. Additional immunity](24-6I-15.md) · 51 words
+- [N.J.S.A. 24:6I-16. Rules, regulations](24-6I-16.md) · 346 words
+- [N.J.S.A. 24:6I-17. Testing of cannabis](24-6I-17.md) · 333 words
+- [N.J.S.A. 24:6I-18. Licensing of testing laboratories](24-6I-18.md) · 1,473 words
+- [N.J.S.A. 24:6I-19. Standardized requirements, procedures for testing](24-6I-19.md) · 200 words
+- [N.J.S.A. 24:6I-20. Medical cannabis handler certification](24-6I-20.md) · 3,107 words
+- [N.J.S.A. 24:6I-21. Municipalities may authorize consumption areas](24-6I-21.md) · 2,151 words
+- [N.J.S.A. 24:6I-22. System for tracking, cultivating, manufacturing, transfer, dispensing, delivery](24-6I-22.md) · 1,021 words
+- [N.J.S.A. 24:6I-23. Requirements waived by commission](24-6I-23.md) · 70 words
+- [N.J.S.A. 24:6I-24. Cannabis Regulatory Commission](24-6I-24.md) · 2,041 words
+- [N.J.S.A. 24:6I-25. Office of Minority, Disabled Veterans, and Women Cannabis Business Development](24-6I-25.md) · 973 words
+- [N.J.S.A. 24:6I-26. Criteria for eligibility as employee](24-6I-26.md) · 652 words
+- [N.J.S.A. 24:6I-27. Applicability of C.52:13D-12 et seq.; Code of Ethics](24-6I-27.md) · 1,584 words
+- [N.J.S.A. 24:6I-28. Restrictions for commission members, employees](24-6I-28.md) · 744 words
+- [N.J.S.A. 24:6I-29. Certain persons prohibited from association with medical cannabis](24-6I-29.md) · 429 words
+- [N.J.S.A. 24:6I-30. Severability](24-6I-30.md) · 79 words
+- [N.J.S.A. 24:6I-31. Short title](24-6I-31.md) · 22 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-32. Findings, declarations relative to the regulation and use of cannabis](24-6I-32.md) · 418 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-33. Definitions relative to the regulation and use of cannabis](24-6I-33.md) · 3,422 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-34. Commission activities associated with the personal use of cannabis](24-6I-34.md) · 1,064 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-35. Regulation of cannabis](24-6I-35.md) · 4,403 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-36. Application for license or conditional license](24-6I-36.md) · 7,300 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-37. Class I Cannabis Cultivator license](24-6I-37.md) · 1,613 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-38. Grow canopies for licensed cannabis cultivators](24-6I-38.md) · 397 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-39. Class 2 cannabis manufacturer license](24-6I-39.md) · 1,432 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-40. Class 3 cannabis wholesaler license](24-6I-40.md) · 1,411 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-41. Class 4 cannabis distributor license](24-6I-41.md) · 1,418 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-42. Class 5 cannabis retailer license](24-6I-42.md) · 1,759 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-43. Class 6 cannabis delivery license](24-6I-43.md) · 1,502 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-44. Personal use cannabis handlers, transportation and delivery of cannabis and cannabis items](24-6I-44.md) · 2,603 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-45. Municipal regulations or ordinances](24-6I-45.md) · 1,126 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-46. Marketplace regulation](24-6I-46.md) · 3,523 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-47. Medical cannabis provisions](24-6I-47.md) · 622 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-48. Medical cannabis - additional regulatory requirements](24-6I-48.md) · 159 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-48.5. Sale of intoxicating hemp beverages, licensing](24-6I-48.5.md) · 498 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-48.6. Sale of intoxicating hemp beverages, excise tax](24-6I-48.6.md) · 71 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-49. Business treatment of cannabis establishments, distributors, and delivery services](24-6I-49.md) · 786 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-50. Cannabis regulatory, enforcement assistance, and marketplace modernization fund](24-6I-50.md) · 1,407 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-51. Licensee and consumer protections](24-6I-51.md) · 307 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-52. Employers, driving, minors and control of property](24-6I-52.md) · 1,210 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-53. Contract enforceability](24-6I-53.md) · 101 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-54. Federal and interstate relations](24-6I-54.md) · 224 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-55. Limitations](24-6I-55.md) · 195 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+- [N.J.S.A. 24:6I-56. Severability](24-6I-56.md) · 73 words · featured: Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act

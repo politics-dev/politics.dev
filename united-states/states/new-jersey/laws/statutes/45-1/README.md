@@ -1,0 +1,119 @@
+# N.J.S.A. 45:1
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 1. Code id: `us-nj/statutes`. 115 sections, 35,643 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:1-1. Persons entitled to practice, etc. under former laws unaffected](45-1-1.md) · 116 words
+- [N.J.S.A. 45:1-2.1. Applicability of act](45-1-2.1.md) · 283 words
+- [N.J.S.A. 45:1-2.2. Membership of certain boards and commissions; appointment, removal, quorum](45-1-2.2.md) · 717 words
+- [N.J.S.A. 45:1-2.3. Qualifications; rights and duties](45-1-2.3.md) · 53 words
+- [N.J.S.A. 45:1-2.4. Effect of act on term of member in office](45-1-2.4.md) · 35 words
+- [N.J.S.A. 45:1-2.5. Compensation and reimbursement of expenses of members; executive secretaries; compensation and terms; office and meeting places](45-1-2.5.md) · 297 words
+- [N.J.S.A. 45:1-2.6. Inapplicability of act to rights under civil service or any pension law or retirement system](45-1-2.6.md) · 36 words
+- [N.J.S.A. 45:1-3. Expenses of boards paid from income; surplus paid to state treasurer; accounts](45-1-3.md) · 274 words
+- [N.J.S.A. 45:1-3.1. Applicability of act](45-1-3.1.md) · 265 words
+- [N.J.S.A. 45:1-3.2. Charges for examinations, licensures and other services; establishment or change by rule; standards](45-1-3.2.md) · 152 words
+- [N.J.S.A. 45:1-3.3. Administrative fees](45-1-3.3.md) · 104 words
+- [N.J.S.A. 45:1-4. Salary of secretary](45-1-4.md) · 74 words
+- [N.J.S.A. 45:1-7. Issuance of certain licenses or certificates of registration](45-1-7.md) · 254 words
+- [N.J.S.A. 45:1-7.1. Applicability; renewals; reinstatements](45-1-7.1.md) · 431 words
+- [N.J.S.A. 45:1-7.4. Submissions by applicant seeking reinstatement](45-1-7.4.md) · 622 words
+- [N.J.S.A. 45:1-7.5. Issuance of professional or occupational license, certificate of registration, or certification](45-1-7.5.md) · 1,193 words
+- [N.J.S.A. 45:1-7.6. Granting of professional, occupational licenses during certain emergencies](45-1-7.6.md) · 322 words
+- [N.J.S.A. 45:1-7.7. Reactivation of license, certificate of registration, certification](45-1-7.7.md) · 372 words
+- [N.J.S.A. 45:1-7.8. Lawful presence in United States prohibited as qualification for professional, occupational license](45-1-7.8.md) · 38 words
+- [N.J.S.A. 45:1-7.9. Applications for professional, occupational licensure; names required](45-1-7.9.md) · 172 words
+- [N.J.S.A. 45:1-7.10. Expedited licensure in mental health professions, certain, during state of emergency, public health emergency](45-1-7.10.md) · 696 words
+- [N.J.S.A. 45:1-8. Contractors; application of s. 45:1-9](45-1-8.md) · 91 words
+- [N.J.S.A. 45:1-9. Indication of license, certificate number](45-1-9.md) · 29 words
+- [N.J.S.A. 45:1-10. Agreement by practitioner for payments to laboratory for tests without disclosure to patient, third party payor; prohibited](45-1-10.md) · 97 words
+- [N.J.S.A. 45:1-10.1. Responsibility of health care professionals for filing claims](45-1-10.1.md) · 556 words
+- [N.J.S.A. 45:1-11. Violations; penalty](45-1-11.md) · 11 words
+- [N.J.S.A. 45:1-12. Extra fee for completion of medical claim form, certain practitioners, penalty](45-1-12.md) · 154 words
+- [N.J.S.A. 45:1-14. Legislative findings and declarations; liberal construction of act](45-1-14.md) · 68 words
+- [N.J.S.A. 45:1-15. Application of act](45-1-15.md) · 345 words
+- [N.J.S.A. 45:1-15.1. Rules, regulations](45-1-15.1.md) · 49 words
+- [N.J.S.A. 45:1-15.2. Professional, occupational licenses, registrations, expiration date for individuals with certain types of military service; delayed](45-1-15.2.md) · 244 words
+- [N.J.S.A. 45:1-15.3. Issuance of certain professional, occupational licenses to veterans with equivalent training](45-1-15.3.md) · 402 words
+- [N.J.S.A. 45:1-15.4. Rules, regulations](45-1-15.4.md) · 45 words
+- [N.J.S.A. 45:1-15.5. Definitions relative to professional, occupational licenses for certain military spouses](45-1-15.5.md) · 979 words
+- [N.J.S.A. 45:1-15.6. Charge for professional, occupations license under certain circumstances; prohibited](45-1-15.6.md) · 84 words
+- [N.J.S.A. 45:1-15.7. Internet to provide secure process for obtaining, renewing professional, occupational licenses, certificates of registration](45-1-15.7.md) · 77 words
+- [N.J.S.A. 45:1-15.8. Rules, regulations](45-1-15.8.md) · 38 words
+- [N.J.S.A. 45:1-15.9. Issuance of license, certification, registration](45-1-15.9.md) · 269 words
+- [N.J.S.A. 45:1-16. Definitions](45-1-16.md) · 88 words
+- [N.J.S.A. 45:1-17. Powers of Attorney General to implement act and administer law enforcement activities of boards](45-1-17.md) · 466 words
+- [N.J.S.A. 45:1-17.1. Supervision of certain professional, occupational licensing boards; definitions](45-1-17.1.md) · 879 words
+- [N.J.S.A. 45:1-18. Investigative powers of board, director, or attorney general](45-1-18.md) · 729 words
+- [N.J.S.A. 45:1-18.1. Findings, declarations relative to unauthorized practice of certain occupations, professions](45-1-18.1.md) · 211 words
+- [N.J.S.A. 45:1-18.2. Exercise of investigative power](45-1-18.2.md) · 267 words
+- [N.J.S.A. 45:1-18.3. Regulations](45-1-18.3.md) · 38 words
+- [N.J.S.A. 45:1-19. Failure or refusal to file statement or report, refuse access to premises or failure to obey subpena; penalty](45-1-19.md) · 96 words
+- [N.J.S.A. 45:1-20. Compelling testimony or production of book, paper or document; immunity from prosecution](45-1-20.md) · 164 words
+- [N.J.S.A. 45:1-21. Refusal to license or renew, grounds](45-1-21.md) · 917 words
+- [N.J.S.A. 45:1-21a. Automated system for tracking continuing education credits or hours for required professions and occupations](45-1-21a.md) · 73 words
+- [N.J.S.A. 45:1-21.1. Information on DEP application compliance, seminar attendance](45-1-21.1.md) · 146 words
+- [N.J.S.A. 45:1-21.3. Violation of the responsibility to make 911 call, forfeiture of license, authorization to practice](45-1-21.3.md) · 99 words
+- [N.J.S.A. 45:1-21.4. Certain information relative to address of certain applicants, licensees; nondisclosure](45-1-21.4.md) · 66 words
+- [N.J.S.A. 45:1-21.5. Certain disqualifications prohibited](45-1-21.5.md) · 684 words
+- [N.J.S.A. 45:1-21.6. Data concerning disqualifications, report to Legislature](45-1-21.6.md) · 77 words
+- [N.J.S.A. 45:1-22. Additional, alternative penalties](45-1-22.md) · 687 words
+- [N.J.S.A. 45:1-23. Summary proceeding in Superior Court; injunction; orders necessary to prevent unlawful practice or remedy past unlawful activity](45-1-23.md) · 165 words
+- [N.J.S.A. 45:1-24. Failure to pay penalties; enforcement](45-1-24.md) · 313 words
+- [N.J.S.A. 45:1-25. Violations, penalties](45-1-25.md) · 625 words
+- [N.J.S.A. 45:1-26. Repeal of inconsistent acts and parts of acts](45-1-26.md) · 15 words
+- [N.J.S.A. 45:1-27. Severability](45-1-27.md) · 52 words
+- [N.J.S.A. 45:1-28. Definitions relative to criminal history background checks for health care professionals](45-1-28.md) · 352 words
+- [N.J.S.A. 45:1-29. Criminal history record background check required for licensure of health care professional](45-1-29.md) · 323 words
+- [N.J.S.A. 45:1-30. Submission of information by applicant or licensee](45-1-30.md) · 363 words
+- [N.J.S.A. 45:1-31. Applicant or licensee to assume cost](45-1-31.md) · 49 words
+- [N.J.S.A. 45:1-32. Rules, regulations](45-1-32.md) · 40 words
+- [N.J.S.A. 45:1-32.1. Health care professional licensing boards, use of National Practitioner Data Bank](45-1-32.1.md) · 253 words
+- [N.J.S.A. 45:1-33. Short title](45-1-33.md) · 20 words
+- [N.J.S.A. 45:1-34. Definitions relative to healthcare professionals](45-1-34.md) · 350 words
+- [N.J.S.A. 45:1-35. Immunity from civil liability](45-1-35.md) · 116 words
+- [N.J.S.A. 45:1-36. Confidentiality of information](45-1-36.md) · 152 words
+- [N.J.S.A. 45:1-37. Notification to division of impairment of health care professional](45-1-37.md) · 354 words
+- [N.J.S.A. 45:1-38. Notification to board relative to impairment, misconduct of health care professional](45-1-38.md) · 242 words
+- [N.J.S.A. 45:1-39. Fraud, misrepresentation, deception; disciplinary proceedings](45-1-39.md) · 71 words
+- [N.J.S.A. 45:1-40. Health Care Professional Information Clearinghouse Coordinator](45-1-40.md) · 117 words
+- [N.J.S.A. 45:1-41. Rules, regulations](45-1-41.md) · 74 words
+- [N.J.S.A. 45:1-42. Definitions relative to establishment of alternate testing dates for certain license applicants](45-1-42.md) · 143 words
+- [N.J.S.A. 45:1-43. Offering of alternate testing dates for examination](45-1-43.md) · 67 words
+- [N.J.S.A. 45:1-43.1. Report of passage and failure rates of examinations for licensure](45-1-43.1.md) · 79 words
+- [N.J.S.A. 45:1-44. Definitions](45-1-44.md) · 735 words
+- [N.J.S.A. 45:1-45. Prescription Monitoring Program; requirements](45-1-45.md) · 478 words
+- [N.J.S.A. 45:1-45.1. Information required for monitoring; rules, regulations](45-1-45.1.md) · 295 words
+- [N.J.S.A. 45:1-46. Access to prescription information](45-1-46.md) · 2,429 words
+- [N.J.S.A. 45:1-46.1. Proper time to access prescription monitoring information; restrictions in dispensing certain controlled dangerous substances; exceptions](45-1-46.1.md) · 1,039 words
+- [N.J.S.A. 45:1-47. Prescription monitoring program; provisions for expansion](45-1-47.md) · 201 words
+- [N.J.S.A. 45:1-48. Immunity from liability](45-1-48.md) · 71 words
+- [N.J.S.A. 45:1-49. Penalties](45-1-49.md) · 466 words
+- [N.J.S.A. 45:1-50. Authority to contract](45-1-50.md) · 28 words
+- [N.J.S.A. 45:1-50.1. Annual report](45-1-50.1.md) · 44 words
+- [N.J.S.A. 45:1-50.2. Completion of assessment](45-1-50.2.md) · 53 words
+- [N.J.S.A. 45:1-51. Rules, regulations](45-1-51.md) · 41 words
+- [N.J.S.A. 45:1-52. Continuation of regulations](45-1-52.md) · 62 words
+- [N.J.S.A. 45:1-53. Submission of bill to Medicare beneficiary by health care professional; reporting of nonpayment](45-1-53.md) · 241 words
+- [N.J.S.A. 45:1-53.1. Violations, notice to licensing board; license revocation; definitions](45-1-53.1.md) · 319 words
+- [N.J.S.A. 45:1-54. Findings, declarations relative to sexual orientation change efforts](45-1-54.md) · 1,334 words
+- [N.J.S.A. 45:1-55. Sexual orientation change efforts prohibited for persons under 18 years old](45-1-55.md) · 200 words
+- [N.J.S.A. 45:1-56. Short title](45-1-56.md) · 17 words
+- [N.J.S.A. 45:1-57. Findings, declarations relative to safe handling of hazardous drugs](45-1-57.md) · 251 words
+- [N.J.S.A. 45:1-58. Definitions relative to safe handling of hazardous drugs](45-1-58.md) · 335 words
+- [N.J.S.A. 45:1-59. Adoption of standards, regulations](45-1-59.md) · 411 words
+- [N.J.S.A. 45:1-60. Hazardous drugs training](45-1-60.md) · 68 words
+- [N.J.S.A. 45:1-61. Definitions relative to telemedicine and telehealth](45-1-61.md) · 471 words
+- [N.J.S.A. 45:1-62. Provision of health care through use of telemedicine, telehealth; requirements for provider](45-1-62.md) · 2,024 words
+- [N.J.S.A. 45:1-63. Establishment of proper provider-patient relationship; exceptions](45-1-63.md) · 375 words
+- [N.J.S.A. 45:1-64. Annual registration, report](45-1-64.md) · 475 words
+- [N.J.S.A. 45:1-65. Telemedicine and Telehealth Review Commission](45-1-65.md) · 417 words
+- [N.J.S.A. 45:1-67. Short title](45-1-67.md) · 18 words
+- [N.J.S.A. 45:1-68. Findings, declarations relative to identification of health care professionals](45-1-68.md) · 259 words
+- [N.J.S.A. 45:1-69. Definitions relative to identification of health care professionals](45-1-69.md) · 475 words
+- [N.J.S.A. 45:1-70. Identification as to type of licensure required for advertisement for health care services](45-1-70.md) · 617 words
+- [N.J.S.A. 45:1-71. Additional unlawful practices for health care professionals; violations, penalties](45-1-71.md) · 73 words
+- [N.J.S.A. 45:1-72. Severability](45-1-72.md) · 66 words
+- [N.J.S.A. 45:1-73. Construction of act](45-1-73.md) · 65 words
+- [N.J.S.A. 45:1-73.1. Definitions](45-1-73.1.md) · 270 words
+- [N.J.S.A. 45:1-73.2. Rules, regulations](45-1-73.2.md) · 70 words
+- [N.J.S.A. 45:1-74. Restrictions on invasive examination; informed written consent](45-1-74.md) · 784 words

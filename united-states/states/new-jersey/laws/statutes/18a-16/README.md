@@ -1,0 +1,41 @@
+# N.J.S.A. 18A:16
+
+New Jersey Statutes, Title 18A. Education, chapter 16. Code id: `us-nj/statutes`. 37 sections, 8,445 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:16-1. Officers and employees in general](18A-16-1.md) · 83 words
+- [N.J.S.A. 18A:16-1.1. May appoint temporary officers and employees](18A-16-1.1.md) · 95 words
+- [N.J.S.A. 18A:16-1.1a. Filling of vacancy, absent teaching position; time limit](18A-16-1.1a.md) · 190 words
+- [N.J.S.A. 18A:16-1.1b. Time limit for substitute teacher working in area authorized by credentials](18A-16-1.1b.md) · 153 words
+- [N.J.S.A. 18A:16-1.1c. Filling of vacancy, absent teaching position](18A-16-1.1c.md) · 230 words
+- [N.J.S.A. 18A:16-1.1d. Limit of time for substitute teacher holding standard instructional certificate](18A-16-1.1d.md) · 55 words
+- [N.J.S.A. 18A:16-1.2. Delegation of powers of business manager in district having no business manager](18A-16-1.2.md) · 42 words
+- [N.J.S.A. 18A:16-1.3. Dismissal of nontenured, certificated employee for cause, notice to State board](18A-16-1.3.md) · 569 words
+- [N.J.S.A. 18A:16-1.4. Removal from list](18A-16-1.4.md) · 32 words
+- [N.J.S.A. 18A:16-1.5. Employee rights unaffected](18A-16-1.5.md) · 16 words
+- [N.J.S.A. 18A:16-2. Physical examinations; drug testing; requirements](18A-16-2.md) · 203 words
+- [N.J.S.A. 18A:16-3. Character of examinations](18A-16-3.md) · 73 words
+- [N.J.S.A. 18A:16-4. Sick leave; dismissal](18A-16-4.md) · 103 words
+- [N.J.S.A. 18A:16-5. Records of examinations](18A-16-5.md) · 47 words
+- [N.J.S.A. 18A:16-6. Indemnity of officers and employees against action, proceeding; exceptions](18A-16-6.md) · 201 words
+- [N.J.S.A. 18A:16-6.1. Indemnity of officers and employees in certain criminal, quasi-criminal actions](18A-16-6.1.md) · 121 words
+- [N.J.S.A. 18A:16-7. Salaries in first-class cities; payment](18A-16-7.md) · 32 words
+- [N.J.S.A. 18A:16-8. Salary deductions for government bonds](18A-16-8.md) · 122 words
+- [N.J.S.A. 18A:16-9. Responsibility of board](18A-16-9.md) · 44 words
+- [N.J.S.A. 18A:16-11. Compensation of de facto officer or employee](18A-16-11.md) · 51 words
+- [N.J.S.A. 18A:16-12. Definitions relative to group insurance](18A-16-12.md) · 225 words
+- [N.J.S.A. 18A:16-13. Entering into group life, hospitalization, health and accident insurance contracts](18A-16-13.md) · 283 words
+- [N.J.S.A. 18A:16-13.1. Provision of group insurance, certain, by board of education for employees, dependents](18A-16-13.1.md) · 145 words
+- [N.J.S.A. 18A:16-13.2. Applicability to local boards of education, certain employers; enrollment period](18A-16-13.2.md) · 2,409 words
+- [N.J.S.A. 18A:16-13.3. Use of actual savings realized by school district](18A-16-13.3.md) · 311 words
+- [N.J.S.A. 18A:16-14. Exclusions from eligibility](18A-16-14.md) · 67 words
+- [N.J.S.A. 18A:16-15. Limitations, exclusions to avoid duplication of benefits](18A-16-15.md) · 121 words
+- [N.J.S.A. 18A:16-16. Termination of coverage](18A-16-16.md) · 75 words
+- [N.J.S.A. 18A:16-17. Premiums; payment by board of education](18A-16-17.md) · 248 words
+- [N.J.S.A. 18A:16-17.1. Contributions by employees of a local board of education toward cost of health care benefits coverage](18A-16-17.1.md) · 1,058 words
+- [N.J.S.A. 18A:16-17.2. Negotiations for benefits as if full premium share included in prior contract](18A-16-17.2.md) · 216 words
+- [N.J.S.A. 18A:16-18. Coverage after retirement](18A-16-18.md) · 86 words
+- [N.J.S.A. 18A:16-19. Payment for coverage](18A-16-19.md) · 268 words
+- [N.J.S.A. 18A:16-19.1. Establishment of cafeteria plan for health benefits by board of education](18A-16-19.1.md) · 219 words
+- [N.J.S.A. 18A:16-20. Multiple coverage; summary of cost of each coverage to be furnished to board](18A-16-20.md) · 56 words
+- [N.J.S.A. 18A:16-21. Copy of insurance contract to be filed with State Employees Health Benefits Commission](18A-16-21.md) · 96 words
+- [N.J.S.A. 18A:16-22. Validation of contracts executed prior to act](18A-16-22.md) · 100 words

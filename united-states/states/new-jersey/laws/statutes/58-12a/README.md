@@ -1,0 +1,78 @@
+# N.J.S.A. 58:12A
+
+New Jersey Statutes, Title 58. Waters And Water Supply, chapter 12A. Code id: `us-nj/statutes`. 74 sections, 22,110 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 58:12A-1. Short title](58-12A-1.md) · 15 words
+- [N.J.S.A. 58:12A-2. Legislative findings and declarations](58-12A-2.md) · 166 words
+- [N.J.S.A. 58:12A-3. Definitions](58-12A-3.md) · 776 words
+- [N.J.S.A. 58:12A-4. Powers, duties of commissioner relative to drinking water regulations](58-12A-4.md) · 728 words
+- [N.J.S.A. 58:12A-4.1. Limitation on construction of new or extension of public water systems](58-12A-4.1.md) · 136 words
+- [N.J.S.A. 58:12A-5. Regulations; variances or exemptions; duration](58-12A-5.md) · 97 words
+- [N.J.S.A. 58:12A-6. Knowledge of contaminant in or likely to enter water system; actions by commissioner](58-12A-6.md) · 104 words
+- [N.J.S.A. 58:12A-7. Emergency circumstances; provision of safe drinking water](58-12A-7.md) · 67 words
+- [N.J.S.A. 58:12A-8. Failure of public water supply system to comply with regulations or requirements; notice requirements](58-12A-8.md) · 227 words
+- [N.J.S.A. 58:12A-8.2. Provision of boil water notices](58-12A-8.2.md) · 399 words
+- [N.J.S.A. 58:12A-8.3. Notifying municipalities and educational institutions of violations requiring Tier 2 Public Notice](58-12A-8.3.md) · 200 words
+- [N.J.S.A. 58:12A-9. General powers and duties of commissioner](58-12A-9.md) · 650 words
+- [N.J.S.A. 58:12A-10. Violations; remedies](58-12A-10.md) · 1,462 words
+- [N.J.S.A. 58:12A-11. Severability; liberal construction; continuation of rules and regulations promulgated pursuant to repealed statutes](58-12A-11.md) · 93 words
+- [N.J.S.A. 58:12A-12. Public community water system; periodic tests for hazardous contaminants](58-12A-12.md) · 241 words
+- [N.J.S.A. 58:12A-12.1. Additional information included in Consumer Confidence Report by public community water systems](58-12A-12.1.md) · 131 words
+- [N.J.S.A. 58:12A-12.2. Rules, regulations](58-12A-12.2.md) · 156 words
+- [N.J.S.A. 58:12A-12.3. Certain notice exemption not exercised](58-12A-12.3.md) · 45 words
+- [N.J.S.A. 58:12A-12.3a. Definitions](58-12A-12.3a.md) · 253 words
+- [N.J.S.A. 58:12A-12.3b. Notice, health risks associated with lead in drinking water](58-12A-12.3b.md) · 201 words
+- [N.J.S.A. 58:12A-12.3c. Lead In Drinking Water Disclosure statement provided by landlord](58-12A-12.3c.md) · 699 words
+- [N.J.S.A. 58:12A-12.4. Definitions](58-12A-12.4.md) · 83 words
+- [N.J.S.A. 58:12A-12.5. Written notice provided by public water system](58-12A-12.5.md) · 280 words
+- [N.J.S.A. 58:12A-12.6. Required actions of landlord](58-12A-12.6.md) · 242 words
+- [N.J.S.A. 58:12A-12.7. Definitions relative to drinking water testing](58-12A-12.7.md) · 330 words
+- [N.J.S.A. 58:12A-12.8. Water testing request by customer](58-12A-12.8.md) · 527 words
+- [N.J.S.A. 58:12A-12.9. Drinking water test following replacement of lead service line](58-12A-12.9.md) · 268 words
+- [N.J.S.A. 58:12A-12.9a. Public water systems, testing for lead upon request](58-12A-12.9a.md) · 347 words
+- [N.J.S.A. 58:12A-12.9b. Entities, persons in violation of Lead In Drinking Water Disclosure statement provision](58-12A-12.9b.md) · 287 words
+- [N.J.S.A. 58:12A-12.10. Definitions](58-12A-12.10.md) · 136 words
+- [N.J.S.A. 58:12A-12.11. Minimum detectable disinfectant residuals, public water systems; developing, publishing best management practices](58-12A-12.11.md) · 410 words
+- [N.J.S.A. 58:12A-12.12. Public community water system disruption, reporting, data management system, records receipts](58-12A-12.12.md) · 201 words
+- [N.J.S.A. 58:12A-12.13. Public community water systems with over 100 service connections, requirements, protect against Legionella bacteria](58-12A-12.13.md) · 305 words
+- [N.J.S.A. 58:12A-13. Maximum contaminant levels of certain organic compounds; list of contaminants; rules and regulations](58-12A-13.md) · 416 words
+- [N.J.S.A. 58:12A-14. Test results; submission to department; spot checks](58-12A-14.md) · 79 words
+- [N.J.S.A. 58:12A-15. Excessive contaminant in system; compliance within one year or earlier; extension; failure to comply; remedies](58-12A-15.md) · 213 words
+- [N.J.S.A. 58:12A-16. Voluntary procedures for testing for homeowners with well](58-12A-16.md) · 66 words
+- [N.J.S.A. 58:12A-17. Tariffs; increase by order to equal service costs of tests](58-12A-17.md) · 107 words
+- [N.J.S.A. 58:12A-18. Budget certification; cost of treatment technique](58-12A-18.md) · 95 words
+- [N.J.S.A. 58:12A-19. Annual report](58-12A-19.md) · 78 words
+- [N.J.S.A. 58:12A-20. Drinking water quality institute](58-12A-20.md) · 489 words
+- [N.J.S.A. 58:12A-21. Water tax](58-12A-21.md) · 631 words
+- [N.J.S.A. 58:12A-22. Water Supply Replacement Trust Fund](58-12A-22.md) · 372 words
+- [N.J.S.A. 58:12A-22.1. Radium-contaminated water supply sub-account; indication of radium; confirmatory test; loans](58-12A-22.1.md) · 455 words
+- [N.J.S.A. 58:12A-22.2. Water Supply Remediation sub-account](58-12A-22.2.md) · 161 words
+- [N.J.S.A. 58:12A-22.3. NJHMFA loans to homeowners](58-12A-22.3.md) · 442 words
+- [N.J.S.A. 58:12A-22.4. DEP water standards; priority system for NJHMFA loans](58-12A-22.4.md) · 123 words
+- [N.J.S.A. 58:12A-22.5. Homeowner loans repaid by spill compensation claims](58-12A-22.5.md) · 103 words
+- [N.J.S.A. 58:12A-23. Funding of study to determine extent water supplies contaminated with hazardous substances; allocation for loans to municipalities to provide alternate water supply for persons with contaminated water supply](58-12A-23.md) · 203 words
+- [N.J.S.A. 58:12A-24. 5% limit on administration costs](58-12A-24.md) · 151 words
+- [N.J.S.A. 58:12A-24.1. Definitions](58-12A-24.1.md) · 108 words
+- [N.J.S.A. 58:12A-24.2. Department of Environmental Protection, Plastics Advisory Council, comprehensive, collaborative study, current feasibility, benefits, microplastics removal technologies, removing microplastics from drinking water; report to Governor, Legislature](58-12A-24.2.md) · 1,046 words
+- [N.J.S.A. 58:12A-25. Loans to qualifying municipality or municipally-owned or privately-owned public water supply system for extension of public water supply system to residential area](58-12A-25.md) · 313 words
+- [N.J.S.A. 58:12A-26. Short title](58-12A-26.md) · 16 words
+- [N.J.S.A. 58:12A-27. Water testing of private well as provision of contract of sale; reviewing water testing results](58-12A-27.md) · 153 words
+- [N.J.S.A. 58:12A-28. Water test parameters](58-12A-28.md) · 103 words
+- [N.J.S.A. 58:12A-29. Rules, regulations; additional parameters](58-12A-29.md) · 556 words
+- [N.J.S.A. 58:12A-30. Water testing by laboratories; conditions](58-12A-30.md) · 468 words
+- [N.J.S.A. 58:12A-31. Actions on water testing results; information for public record](58-12A-31.md) · 342 words
+- [N.J.S.A. 58:12A-32. Lessor's water testing responsibilities for private wells](58-12A-32.md) · 203 words
+- [N.J.S.A. 58:12A-33. Public information, education program, established](58-12A-33.md) · 182 words
+- [N.J.S.A. 58:12A-34. Local health authority not preempted](58-12A-34.md) · 57 words
+- [N.J.S.A. 58:12A-35. Report to Legislature, Governor](58-12A-35.md) · 85 words
+- [N.J.S.A. 58:12A-36. Staffing for DEP](58-12A-36.md) · 37 words
+- [N.J.S.A. 58:12A-37. Annual budget request by DEP for implementation and staffing](58-12A-37.md) · 185 words
+- [N.J.S.A. 58:12A-38. Findings, declarations relative to entry onto property to perform lead service line replacements](58-12A-38.md) · 133 words
+- [N.J.S.A. 58:12A-39. Adoption of ordinance to enter property to perform a lead service line replacement](58-12A-39.md) · 429 words
+- [N.J.S.A. 58:12A-40. Findings relative to presence of lead in drinking water](58-12A-40.md) · 180 words
+- [N.J.S.A. 58:12A-41. Definitions relative to presence of lead in drinking water](58-12A-41.md) · 559 words
+- [N.J.S.A. 58:12A-42. Service line inventory](58-12A-42.md) · 791 words
+- [N.J.S.A. 58:12A-43. Written notice of composition of service line](58-12A-43.md) · 746 words
+- [N.J.S.A. 58:12A-45. Bearing of project costs](58-12A-45.md) · 734 words
+- [N.J.S.A. 58:12A-46. Report detailing progress in replacing lead service lines](58-12A-46.md) · 135 words
+- [N.J.S.A. 58:12A-47. Rules, regulations](58-12A-47.md) · 103 words

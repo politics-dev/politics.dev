@@ -1,0 +1,85 @@
+# N.J.S.A. 2A:84A
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 84A. Code id: `us-nj/statutes`. 81 sections, 13,862 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:84A-16.1. Dolls as testimonial aids](2A-84A-16.1.md) · 53 words
+- [N.J.S.A. 2A:84A-17. Privilege of accused](2A-84A-17.md) · 170 words
+- [N.J.S.A. 2A:84A-18. Definition of incrimination](2A-84A-18.md) · 155 words
+- [N.J.S.A. 2A:84A-19. Self-incrimination; exceptions](2A-84A-19.md) · 268 words
+- [N.J.S.A. 2A:84A-20. Lawyer-client privilege](2A-84A-20.md) · 483 words
+- [N.J.S.A. 2A:84A-21. Newspaperman's privilege](2A-84A-21.md) · 196 words
+- [N.J.S.A. 2A:84A-21a. Definitions](2A-84A-21a.md) · 330 words
+- [N.J.S.A. 2A:84A-21.1. Criminal proceeding; Subpena; disclosure of information; application of act](2A-84A-21.1.md) · 62 words
+- [N.J.S.A. 2A:84A-21.2. Time of proceedings](2A-84A-21.2.md) · 55 words
+- [N.J.S.A. 2A:84A-21.3. Prima facie showing subpenaed materials obtained during professional activities; waiver of privilege or other grounds for disclosure; hearing](2A-84A-21.3.md) · 292 words
+- [N.J.S.A. 2A:84A-21.4. In camera inspection; hearing; determination of admissibility; order for production](2A-84A-21.4.md) · 144 words
+- [N.J.S.A. 2A:84A-21.5. Hearings; findings of fact and conclusions of law](2A-84A-21.5.md) · 43 words
+- [N.J.S.A. 2A:84A-21.6. Appeals; stay of penalty; sealing of record; return of privileged material](2A-84A-21.6.md) · 102 words
+- [N.J.S.A. 2A:84A-21.7. Co-defendants; notice of proceedings; right to intervene](2A-84A-21.7.md) · 91 words
+- [N.J.S.A. 2A:84A-21.8. Assessment of costs or counsel fee](2A-84A-21.8.md) · 51 words
+- [N.J.S.A. 2A:84A-21.9. News media person or entity; freedom from searches and seizures of documentary materials; exceptions](2A-84A-21.9.md) · 323 words
+- [N.J.S.A. 2A:84A-21.10. Applications for search warrant; approval](2A-84A-21.10.md) · 50 words
+- [N.J.S.A. 2A:84A-21.11. Civil cause of action for damages due to violations](2A-84A-21.11.md) · 486 words
+- [N.J.S.A. 2A:84A-21.12. Definitions](2A-84A-21.12.md) · 144 words
+- [N.J.S.A. 2A:84A-21.13. Inapplicability of act to rights of department of corrections](2A-84A-21.13.md) · 38 words
+- [N.J.S.A. 2A:84A-22. Marital privilege - confidential communications](2A-84A-22.md) · 211 words
+- [N.J.S.A. 2A:84A-22.1. Definitions](2A-84A-22.1.md) · 184 words
+- [N.J.S.A. 2A:84A-22.2. Patient and physician privilege](2A-84A-22.2.md) · 219 words
+- [N.J.S.A. 2A:84A-22.3. No privilege relative to certain communications between patient, physician](2A-84A-22.3.md) · 119 words
+- [N.J.S.A. 2A:84A-22.4. Contract of patient; condition of patient is element of claim; nonprivileged communications](2A-84A-22.4.md) · 69 words
+- [N.J.S.A. 2A:84A-22.5. Information reported to public official; nonprivileged communications](2A-84A-22.5.md) · 53 words
+- [N.J.S.A. 2A:84A-22.6. Obtaining physician to aid commission of crime or tort, or to escape detection or apprehension; nonprivileged communications](2A-84A-22.6.md) · 68 words
+- [N.J.S.A. 2A:84A-22.7. Testimony by physician on request of holder of privilege; termination of privilege](2A-84A-22.7.md) · 58 words
+- [N.J.S.A. 2A:84A-22.8. Utilization review committees of certified hospital or extended care facility; exceptions](2A-84A-22.8.md) · 150 words
+- [N.J.S.A. 2A:84A-22.9. Liability of member of utilization review committee for disclosure of information](2A-84A-22.9.md) · 58 words
+- [N.J.S.A. 2A:84A-22.10. Hospital or long-term health care facility committees; professional review committees; liability of members](2A-84A-22.10.md) · 443 words
+- [N.J.S.A. 2A:84A-22.13. Findings, declarations](2A-84A-22.13.md) · 177 words
+- [N.J.S.A. 2A:84A-22.14. Definitions](2A-84A-22.14.md) · 258 words
+- [N.J.S.A. 2A:84A-22.15. Victim counselor confidentiality privilege](2A-84A-22.15.md) · 244 words
+- [N.J.S.A. 2A:84A-22.16. Where disclosure required](2A-84A-22.16.md) · 52 words
+- [N.J.S.A. 2A:84A-22.17. Trauma counseling for emergency services personnel](2A-84A-22.17.md) · 709 words
+- [N.J.S.A. 2A:84A-22.18. Definitions](2A-84A-22.18.md) · 556 words
+- [N.J.S.A. 2A:84A-22.19. Disclosure of certain information, expending of certain resources, prohibited](2A-84A-22.19.md) · 175 words
+- [N.J.S.A. 2A:84A-22.20. Certain actions against persons relating to reproductive health care activity prohibited](2A-84A-22.20.md) · 467 words
+- [N.J.S.A. 2A:84A-22.21. Certain laws relating to persons engaging in reproductive health care activity deemed against public policy](2A-84A-22.21.md) · 187 words
+- [N.J.S.A. 2A:84A-22.22. Construction of act, severability](2A-84A-22.22.md) · 68 words
+- [N.J.S.A. 2A:84A-23. Cleric-penitent privilege](2A-84A-23.md) · 186 words
+- [N.J.S.A. 2A:84A-24. Religious belief](2A-84A-24.md) · 45 words
+- [N.J.S.A. 2A:84A-25. Political vote](2A-84A-25.md) · 30 words
+- [N.J.S.A. 2A:84A-26. Trade secret](2A-84A-26.md) · 56 words
+- [N.J.S.A. 2A:84A-27. Official information](2A-84A-27.md) · 56 words
+- [N.J.S.A. 2A:84A-28. Identity of informer](2A-84A-28.md) · 102 words
+- [N.J.S.A. 2A:84A-29. Waiver of privilege by contract or previous disclosure; limitations](2A-84A-29.md) · 135 words
+- [N.J.S.A. 2A:84A-30. Admissibility of disclosure wrongfully compelled](2A-84A-30.md) · 26 words
+- [N.J.S.A. 2A:84A-31. Reference to exercise of privileges](2A-84A-31.md) · 125 words
+- [N.J.S.A. 2A:84A-32. Effect of error in overruling claim of privilege](2A-84A-32.md) · 86 words
+- [N.J.S.A. 2A:84A-32a. Motion for performance of forensic DNA testing, certain circumstances](2A-84A-32a.md) · 1,414 words
+- [N.J.S.A. 2A:84A-32b. Rules](2A-84A-32b.md) · 20 words
+- [N.J.S.A. 2A:84A-32c. Procedures for DNA testing at accredited non-NDIS participating laboratory](2A-84A-32c.md) · 676 words
+- [N.J.S.A. 2A:84A-32d. Construction of act](2A-84A-32d.md) · 90 words
+- [N.J.S.A. 2A:84A-32e. Findings, declarations relative to preservation of biological evidence](2A-84A-32e.md) · 174 words
+- [N.J.S.A. 2A:84A-32f. Definitions relative to the preservation of biological evidence](2A-84A-32f.md) · 208 words
+- [N.J.S.A. 2A:84A-32g. Preservation of biological evidence](2A-84A-32g.md) · 526 words
+- [N.J.S.A. 2A:84A-32h. Responsibilities of the director](2A-84A-32h.md) · 73 words
+- [N.J.S.A. 2A:84A-32i. Violations, disorderly persons offense](2A-84A-32i.md) · 38 words
+- [N.J.S.A. 2A:84A-32j. Guidelines, procedures](2A-84A-32j.md) · 20 words
+- [N.J.S.A. 2A:84A-32.1. Prosecutions involving rape; evidence of complaining witness' previous sexual conduct](2A-84A-32.1.md) · 192 words
+- [N.J.S.A. 2A:84A-32.2. Conduct one year or more prior to date of offense; presumption of inadmissibility](2A-84A-32.2.md) · 38 words
+- [N.J.S.A. 2A:84A-32.3. Complaining witness defined](2A-84A-32.3.md) · 24 words
+- [N.J.S.A. 2A:84A-32.4. Prosecutions, certain actions, closed circuit testimony](2A-84A-32.4.md) · 703 words
+- [N.J.S.A. 2A:84A-33. Authority of Supreme Court](2A-84A-33.md) · 24 words
+- [N.J.S.A. 2A:84A-34. Presentation of proposed rules at Judicial Conference](2A-84A-34.md) · 94 words
+- [N.J.S.A. 2A:84A-35. Public announcement of proposed rules; delivery of copies](2A-84A-35.md) · 70 words
+- [N.J.S.A. 2A:84A-36. Effective date of rules; rules subject to cancellation by joint resolution](2A-84A-36.md) · 53 words
+- [N.J.S.A. 2A:84A-37. Change or cancellation of rules by statute or adoption of subsequent rules](2A-84A-37.md) · 30 words
+- [N.J.S.A. 2A:84A-38. Adoption of rules at such time, or with such effective date, or without presentation at Judicial Conference, as may be provided in joint resolution](2A-84A-38.md) · 59 words
+- [N.J.S.A. 2A:84A-39. Reduction or elimination of time during which rules may be canceled by joint resolution](2A-84A-39.md) · 48 words
+- [N.J.S.A. 2A:84A-40. Effect of rules on conflicting laws](2A-84A-40.md) · 65 words
+- [N.J.S.A. 2A:84A-41. Rules not to abridge, enlarge or modify substantive rights or eliminate right of trial by jury](2A-84A-41.md) · 23 words
+- [N.J.S.A. 2A:84A-42. Applicability of rules to pending proceedings or existing rights or remedies](2A-84A-42.md) · 57 words
+- [N.J.S.A. 2A:84A-43. Publication of compilations and restatements of rules](2A-84A-43.md) · 91 words
+- [N.J.S.A. 2A:84A-44. Force and effect of existing rules dealing with admission or rejection of evidence](2A-84A-44.md) · 37 words
+- [N.J.S.A. 2A:84A-45. Repeals](2A-84A-45.md) · 31 words
+- [N.J.S.A. 2A:84A-47. Effect of repeals](2A-84A-47.md) · 46 words
+- [N.J.S.A. 2A:84A-48. Short title](2A-84A-48.md) · 14 words
+- [N.J.S.A. 2A:84A-49. Effective date](2A-84A-49.md) · 16 words

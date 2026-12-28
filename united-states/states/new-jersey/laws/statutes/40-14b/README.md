@@ -1,0 +1,92 @@
+# N.J.S.A. 40:14B
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 14B. Code id: `us-nj/statutes`. 88 sections, 29,627 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:14B-1. Citation](40-14B-1.md) · 17 words
+- [N.J.S.A. 40:14B-2. Policy](40-14B-2.md) · 374 words
+- [N.J.S.A. 40:14B-3. Definitions](40-14B-3.md) · 2,250 words
+- [N.J.S.A. 40:14B-4. Utilities authorities](40-14B-4.md) · 1,313 words
+- [N.J.S.A. 40:14B-4.1. Name change to water reclamation authority, permitted](40-14B-4.1.md) · 81 words
+- [N.J.S.A. 40:14B-5. Membership of joint municipal utilities authorities; staggered terms; vacancies](40-14B-5.md) · 527 words
+- [N.J.S.A. 40:14B-6. Reorganization of sewerage authority](40-14B-6.md) · 499 words
+- [N.J.S.A. 40:14B-7. Filing of recognition ordinance or resolution](40-14B-7.md) · 220 words
+- [N.J.S.A. 40:14B-8. Filing of resolution appointing authority member](40-14B-8.md) · 95 words
+- [N.J.S.A. 40:14B-9. Single authority](40-14B-9.md) · 300 words
+- [N.J.S.A. 40:14B-10. Limited area](40-14B-10.md) · 64 words
+- [N.J.S.A. 40:14B-11. Election of municipalities within county to become part of county district](40-14B-11.md) · 266 words
+- [N.J.S.A. 40:14B-12. Separations from districts](40-14B-12.md) · 135 words
+- [N.J.S.A. 40:14B-13. Dissolution of authority](40-14B-13.md) · 389 words
+- [N.J.S.A. 40:14B-13.1. New sewerage system authorized](40-14B-13.1.md) · 249 words
+- [N.J.S.A. 40:14B-14. Powers vested in members, quorum; minutes, approval](40-14B-14.md) · 940 words
+- [N.J.S.A. 40:14B-15. Conflicting interests](40-14B-15.md) · 130 words
+- [N.J.S.A. 40:14B-16. Term of member; removal; hearing](40-14B-16.md) · 94 words
+- [N.J.S.A. 40:14B-17. Compensation to members](40-14B-17.md) · 186 words
+- [N.J.S.A. 40:14B-18. Employees of municipal authorities](40-14B-18.md) · 261 words
+- [N.J.S.A. 40:14B-18.1. Residency requirements for employees of municipal authority operating certain water system](40-14B-18.1.md) · 152 words
+- [N.J.S.A. 40:14B-19. Purposes, acquisition of facilities; alternative electrical energy](40-14B-19.md) · 550 words
+- [N.J.S.A. 40:14B-20. Powers](40-14B-20.md) · 1,210 words
+- [N.J.S.A. 40:14B-20.1. Interest on deposits with municipal authorities](40-14B-20.1.md) · 323 words
+- [N.J.S.A. 40:14B-20.2. Service charge by utility authority for returned check](40-14B-20.2.md) · 147 words
+- [N.J.S.A. 40:14B-20.3. Use of municipal utilities authority funds for joint acquisition of land for recreation, conservation purposes](40-14B-20.3.md) · 147 words
+- [N.J.S.A. 40:14B-21. Water service charges](40-14B-21.md) · 1,163 words
+- [N.J.S.A. 40:14B-21.1. Hydroelectric power; sale at wholesale; authority to charge and collect rents, rates, fees or other charges](40-14B-21.1.md) · 23 words
+- [N.J.S.A. 40:14B-22. Sewerage service charges](40-14B-22.md) · 842 words
+- [N.J.S.A. 40:14B-22a. Municipal authority may charge certain additional fees](40-14B-22a.md) · 300 words
+- [N.J.S.A. 40:14B-22.1. Solid waste service charges](40-14B-22.1.md) · 244 words
+- [N.J.S.A. 40:14B-22.2. Reduced, abated rents, rates, fees by municipal authority providing electricity](40-14B-22.2.md) · 416 words
+- [N.J.S.A. 40:14B-22.3. Utilities authority, reduced fees for certain affordable housing projects](40-14B-22.3.md) · 368 words
+- [N.J.S.A. 40:14B-22.4. Credit provided by utilities authority for damage caused by catastrophic event](40-14B-22.4.md) · 351 words
+- [N.J.S.A. 40:14B-22.5. Credit toward certain fees provided by municipal authority](40-14B-22.5.md) · 526 words
+- [N.J.S.A. 40:14B-23. Municipal authorities; public notice, utility charges, adjustments](40-14B-23.md) · 460 words
+- [N.J.S.A. 40:14B-23.1. Definitions; host community benefit](40-14B-23.1.md) · 614 words
+- [N.J.S.A. 40:14B-24. Appropriation of funds by local unit; construction, financing and operation of facilities by local unit](40-14B-24.md) · 237 words
+- [N.J.S.A. 40:14B-25. Bond resolution](40-14B-25.md) · 136 words
+- [N.J.S.A. 40:14B-26. Issuance of bonds](40-14B-26.md) · 160 words
+- [N.J.S.A. 40:14B-27. Sale of bonds](40-14B-27.md) · 59 words
+- [N.J.S.A. 40:14B-28. Publication of bond resolution; limitation on actions](40-14B-28.md) · 361 words
+- [N.J.S.A. 40:14B-29. Negotiability of bonds](40-14B-29.md) · 93 words
+- [N.J.S.A. 40:14B-30. Agreements with holders of bonds](40-14B-30.md) · 803 words
+- [N.J.S.A. 40:14B-31. Bond provisions](40-14B-31.md) · 582 words
+- [N.J.S.A. 40:14B-32. Receivers](40-14B-32.md) · 255 words
+- [N.J.S.A. 40:14B-33. Liability on bonds](40-14B-33.md) · 152 words
+- [N.J.S.A. 40:14B-34. Eminent domain](40-14B-34.md) · 360 words
+- [N.J.S.A. 40:14B-40. Additional powers](40-14B-40.md) · 489 words
+- [N.J.S.A. 40:14B-40.1. Findings, declarations relative to infrastructure maintenance](40-14B-40.1.md) · 121 words
+- [N.J.S.A. 40:14B-40.2. Pilot program to allow county utilities authorities to fund infrastructure improvements](40-14B-40.2.md) · 154 words
+- [N.J.S.A. 40:14B-41. Interest on unpaid service charges](40-14B-41.md) · 221 words
+- [N.J.S.A. 40:14B-42. Lien for service charge](40-14B-42.md) · 457 words
+- [N.J.S.A. 40:14B-43. Failure to pay service charge; shut off of service](40-14B-43.md) · 88 words
+- [N.J.S.A. 40:14B-44. Failure to pay sewer service charge; shut off of water](40-14B-44.md) · 219 words
+- [N.J.S.A. 40:14B-45. Enforcement of service charges](40-14B-45.md) · 98 words
+- [N.J.S.A. 40:14B-46. Civil action to recover unpaid service charge](40-14B-46.md) · 86 words
+- [N.J.S.A. 40:14B-47. Cumulative and concurrent rights and remedies](40-14B-47.md) · 21 words
+- [N.J.S.A. 40:14B-48. Grant of utilities to authority](40-14B-48.md) · 242 words
+- [N.J.S.A. 40:14B-49. Contracts for treatment and disposal of sewage or solid waste](40-14B-49.md) · 1,021 words
+- [N.J.S.A. 40:14B-50. Effectuating terms of contracts](40-14B-50.md) · 141 words
+- [N.J.S.A. 40:14B-51. Connections with or closing off other public facilities](40-14B-51.md) · 91 words
+- [N.J.S.A. 40:14B-52. Use of public places](40-14B-52.md) · 75 words
+- [N.J.S.A. 40:14B-53. Availability of maps, plans, specifications, records, books and accounts](40-14B-53.md) · 75 words
+- [N.J.S.A. 40:14B-54. Payment of service charges owed by public bodies](40-14B-54.md) · 65 words
+- [N.J.S.A. 40:14B-55. Connections with sewerage system required](40-14B-55.md) · 100 words
+- [N.J.S.A. 40:14B-56. Reports by water distributors within district](40-14B-56.md) · 107 words
+- [N.J.S.A. 40:14B-57. Stoppage of water by water distributor](40-14B-57.md) · 216 words
+- [N.J.S.A. 40:14B-58. Disposal or encumbrance of utility](40-14B-58.md) · 72 words
+- [N.J.S.A. 40:14B-59. Exemption from levy](40-14B-59.md) · 88 words
+- [N.J.S.A. 40:14B-60. Discharge of sewage; discharges into sewage, solid waste or water systems; violations; injunction](40-14B-60.md) · 375 words
+- [N.J.S.A. 40:14B-61. Approval of sewage disposal plants within district](40-14B-61.md) · 267 words
+- [N.J.S.A. 40:14B-62. Investment in bonds of authority](40-14B-62.md) · 106 words
+- [N.J.S.A. 40:14B-63. Tax exemptions](40-14B-63.md) · 155 words
+- [N.J.S.A. 40:14B-64. Guarantee of vested rights of bondholders](40-14B-64.md) · 152 words
+- [N.J.S.A. 40:14B-65. Undertakings for deposits of municipal authority](40-14B-65.md) · 182 words
+- [N.J.S.A. 40:14B-66. Annual audit](40-14B-66.md) · 98 words
+- [N.J.S.A. 40:14B-67. Filing of copy of bond resolution](40-14B-67.md) · 47 words
+- [N.J.S.A. 40:14B-68. Construction of act](40-14B-68.md) · 217 words
+- [N.J.S.A. 40:14B-69. Severability](40-14B-69.md) · 114 words
+- [N.J.S.A. 40:14B-71. Findings, declarations relative to municipal review, approval of plans for utility improvements](40-14B-71.md) · 136 words
+- [N.J.S.A. 40:14B-72. Definitions relative to municipal review, approval of plans for utility improvements](40-14B-72.md) · 176 words
+- [N.J.S.A. 40:14B-73. Conditions of final site plan approval](40-14B-73.md) · 1,547 words
+- [N.J.S.A. 40:14B-74. Payments to professionals for services rendered to municipal authority](40-14B-74.md) · 1,303 words
+- [N.J.S.A. 40:14B-75. Maintenance, performance guarantee; cash requirement](40-14B-75.md) · 66 words
+- [N.J.S.A. 40:14B-76. Disputes by applicant of charges made by professional; appeal](40-14B-76.md) · 768 words
+- [N.J.S.A. 40:14B-77. Estimate of cost of installation of improvements](40-14B-77.md) · 91 words
+- [N.J.S.A. 40:14B-78. Acceptance of performance, maintenance guarantee which is irrevocable letter of credit](40-14B-78.md) · 156 words

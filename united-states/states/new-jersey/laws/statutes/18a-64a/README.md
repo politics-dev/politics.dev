@@ -1,0 +1,160 @@
+# N.J.S.A. 18A:64A
+
+New Jersey Statutes, Title 18A. Education, chapter 64A. Code id: `us-nj/statutes`. 156 sections, 29,935 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:64A-1. Definitions](18A-64A-1.md) · 281 words
+- [N.J.S.A. 18A:64A-2. Petition to establish a college](18A-64A-2.md) · 168 words
+- [N.J.S.A. 18A:64A-3. Upon approval, establishment of college by resolution; publication; public hearing; referendum petition](18A-64A-3.md) · 407 words
+- [N.J.S.A. 18A:64A-4. Referendum; how conducted](18A-64A-4.md) · 269 words
+- [N.J.S.A. 18A:64A-5. Upon approval, establishment of college in several counties](18A-64A-5.md) · 132 words
+- [N.J.S.A. 18A:64A-6. Upon unfavorable vote, limitations on resubmission](18A-64A-6.md) · 126 words
+- [N.J.S.A. 18A:64A-8. Boards of trustees; apportionment of membership where established in more than one county](18A-64A-8.md) · 449 words
+- [N.J.S.A. 18A:64A-9. Qualifications of appointed members of boards, terms of office, etc.; filling vacancies; no compensation of members](18A-64A-9.md) · 424 words
+- [N.J.S.A. 18A:64A-10. County college board officers](18A-64A-10.md) · 30 words
+- [N.J.S.A. 18A:64A-11. Boards of trustees bodies corporate; designation, custody and responsibility for property and management and control of college; annual report](18A-64A-11.md) · 82 words
+- [N.J.S.A. 18A:64A-12. General powers of board](18A-64A-12.md) · 549 words
+- [N.J.S.A. 18A:64A-13. Teaching staff, employees and administrative officers other than president; rights and privileges](18A-64A-13.md) · 77 words
+- [N.J.S.A. 18A:64A-13.1. County college employee permitted to waive health care coverage](18A-64A-13.1.md) · 313 words
+- [N.J.S.A. 18A:64A-13.1a. Premiums paid by county college employees](18A-64A-13.1a.md) · 106 words
+- [N.J.S.A. 18A:64A-13.2. County college board of trustees, notices of certain layoffs; required](18A-64A-13.2.md) · 127 words
+- [N.J.S.A. 18A:64A-14. Selling, giving or leasing property to boards](18A-64A-14.md) · 31 words
+- [N.J.S.A. 18A:64A-15. Boards of school estimate](18A-64A-15.md) · 120 words
+- [N.J.S.A. 18A:64A-16. Appointments to boards of school estimate; filling vacancies; secretary; powers](18A-64A-16.md) · 128 words
+- [N.J.S.A. 18A:64A-17. Method of fixing amounts necessary for operation and capital outlay expenses of college; certification; apportionment between participating counties](18A-64A-17.md) · 692 words
+- [N.J.S.A. 18A:64A-18. Appropriation of amounts to be raised by boards of chosen freeholders and raising by taxation](18A-64A-18.md) · 59 words
+- [N.J.S.A. 18A:64A-19. Issuance of bonds](18A-64A-19.md) · 855 words
+- [N.J.S.A. 18A:64A-20. Emergency appropriation for college purposes](18A-64A-20.md) · 302 words
+- [N.J.S.A. 18A:64A-21. First year's estimates of expenses, etc.; preparation, delivery](18A-64A-21.md) · 178 words
+- [N.J.S.A. 18A:64A-22. Annual budget requests for State support of colleges](18A-64A-22.md) · 365 words
+- [N.J.S.A. 18A:64A-22.1. County college capital project aid](18A-64A-22.1.md) · 126 words
+- [N.J.S.A. 18A:64A-22.2. Action by State Treasurer](18A-64A-22.2.md) · 219 words
+- [N.J.S.A. 18A:64A-22.3. Issuance of bonds, notes](18A-64A-22.3.md) · 339 words
+- [N.J.S.A. 18A:64A-22.4. Deduction from gross debt](18A-64A-22.4.md) · 35 words
+- [N.J.S.A. 18A:64A-22.5. Issuance of temporary notes](18A-64A-22.5.md) · 36 words
+- [N.J.S.A. 18A:64A-22.6. Debt service certification; appropriation, payment of funds](18A-64A-22.6.md) · 181 words
+- [N.J.S.A. 18A:64A-22.6a. Designation of paying agent; payments of state aid](18A-64A-22.6a.md) · 177 words
+- [N.J.S.A. 18A:64A-22.7. Investments of proceeds; disposition of earnings](18A-64A-22.7.md) · 117 words
+- [N.J.S.A. 18A:64A-22.8. Bonds or notes not debt or liability of state](18A-64A-22.8.md) · 48 words
+- [N.J.S.A. 18A:64A-23. Acceptance of students residing in other counties; required certificates; charges to home counties](18A-64A-23.md) · 514 words
+- [N.J.S.A. 18A:64A-23.1. Job training course](18A-64A-23.1.md) · 87 words
+- [N.J.S.A. 18A:64A-23.2. County college courses](18A-64A-23.2.md) · 103 words
+- [N.J.S.A. 18A:64A-23.3. Eligibility for continued participation in program](18A-64A-23.3.md) · 31 words
+- [N.J.S.A. 18A:64A-23.4. Rules, regulations](18A-64A-23.4.md) · 45 words
+- [N.J.S.A. 18A:64A-23.5. Direct assistance to students; access to social service supports](18A-64A-23.5.md) · 43 words
+- [N.J.S.A. 18A:64A-24. Joinder in operation of county colleges by other counties](18A-64A-24.md) · 84 words
+- [N.J.S.A. 18A:64A-25. Referenda for other purposes permitted](18A-64A-25.md) · 25 words
+- [N.J.S.A. 18A:64A-25.1. Short title; citation](18A-64A-25.1.md) · 16 words
+- [N.J.S.A. 18A:64A-25.2. Definitions](18A-64A-25.2.md) · 406 words
+- [N.J.S.A. 18A:64A-25.3. Purchases, contracts and agreements not requiring advertising](18A-64A-25.3.md) · 247 words
+- [N.J.S.A. 18A:64A-25.4. Contracts and agreements requiring advertising](18A-64A-25.4.md) · 124 words
+- [N.J.S.A. 18A:64A-25.5. Exceptions to requirement for advertising](18A-64A-25.5.md) · 1,126 words
+- [N.J.S.A. 18A:64A-25.6. Emergency purchases and contracts](18A-64A-25.6.md) · 248 words
+- [N.J.S.A. 18A:64A-25.7. Contracts not to be divided](18A-64A-25.7.md) · 169 words
+- [N.J.S.A. 18A:64A-25.8. Periodic solicitation of bids](18A-64A-25.8.md) · 68 words
+- [N.J.S.A. 18A:64A-25.9. County college purchases through State agency; procedure](18A-64A-25.9.md) · 172 words
+- [N.J.S.A. 18A:64A-25.10. Joint purchases by county colleges, municipalities or counties; authority](18A-64A-25.10.md) · 96 words
+- [N.J.S.A. 18A:64A-25.11. Contents of agreement](18A-64A-25.11.md) · 94 words
+- [N.J.S.A. 18A:64A-25.11a. County college authorized to participate in cooperative pricing system](18A-64A-25.11a.md) · 114 words
+- [N.J.S.A. 18A:64A-25.13. Specifications generally](18A-64A-25.13.md) · 410 words
+- [N.J.S.A. 18A:64A-25.14. Advertisements for bids; bids; general requirements; notice of revisions](18A-64A-25.14.md) · 363 words
+- [N.J.S.A. 18A:64A-25.15. Bids to conform to specifications; rejection of bids](18A-64A-25.15.md) · 34 words
+- [N.J.S.A. 18A:64A-25.16. Guaranty to accompany bids; amount](18A-64A-25.16.md) · 211 words
+- [N.J.S.A. 18A:64A-25.17. Performance, guaranty and certificate](18A-64A-25.17.md) · 1,312 words
+- [N.J.S.A. 18A:64A-25.18. Time for making awards; deposits returned](18A-64A-25.18.md) · 151 words
+- [N.J.S.A. 18A:64A-25.19. Award of purchases, contracts or agreements](18A-64A-25.19.md) · 186 words
+- [N.J.S.A. 18A:64A-25.20. Award of contracts when bids are equal](18A-64A-25.20.md) · 40 words
+- [N.J.S.A. 18A:64A-25.22. Liquidated damages](18A-64A-25.22.md) · 49 words
+- [N.J.S.A. 18A:64A-25.23. Application of article and subdivision](18A-64A-25.23.md) · 34 words
+- [N.J.S.A. 18A:64A-25.24. Plans and specifications, drawn or supervised by appropriate officer](18A-64A-25.24.md) · 43 words
+- [N.J.S.A. 18A:64A-25.24a. Definitions](18A-64A-25.24a.md) · 437 words
+- [N.J.S.A. 18A:64A-25.24b. Entry into design-build contracts permitted](18A-64A-25.24b.md) · 266 words
+- [N.J.S.A. 18A:64A-25.24c. Procedures for awarding design-build contracts](18A-64A-25.24c.md) · 666 words
+- [N.J.S.A. 18A:64A-25.24d. Evaluation factors contained in proposals](18A-64A-25.24d.md) · 195 words
+- [N.J.S.A. 18A:64A-25.24e. Inclusions in solicitations for design-build contract](18A-64A-25.24e.md) · 334 words
+- [N.J.S.A. 18A:64A-25.24f. Inclusions on design-build team](18A-64A-25.24f.md) · 284 words
+- [N.J.S.A. 18A:64A-25.24g. Submission of received proposals](18A-64A-25.24g.md) · 409 words
+- [N.J.S.A. 18A:64A-25.24h. Regulations](18A-64A-25.24h.md) · 100 words
+- [N.J.S.A. 18A:64A-25.25. Cost over threshold level; separate plans and specifications; bids; advertisement; award of contract; payment to subcontractor](18A-64A-25.25.md) · 598 words
+- [N.J.S.A. 18A:64A-25.26. Specifications](18A-64A-25.26.md) · 86 words
+- [N.J.S.A. 18A:64A-25.26a. County colleges may use electronic procurement processes](18A-64A-25.26a.md) · 42 words
+- [N.J.S.A. 18A:64A-25.27. Authorization; resolution; method](18A-64A-25.27.md) · 477 words
+- [N.J.S.A. 18A:64A-25.28. Duration of certain contracts](18A-64A-25.28.md) · 967 words
+- [N.J.S.A. 18A:64A-25.30. No action for damages for action by officials](18A-64A-25.30.md) · 50 words
+- [N.J.S.A. 18A:64A-25.31. Indemnity agreement with the United States, etc](18A-64A-25.31.md) · 75 words
+- [N.J.S.A. 18A:64A-25.32. Contracts, etc.; validated and confirmed](18A-64A-25.32.md) · 60 words
+- [N.J.S.A. 18A:64A-25.33. Definitions](18A-64A-25.33.md) · 337 words
+- [N.J.S.A. 18A:64A-25.34. Insurance authorized](18A-64A-25.34.md) · 192 words
+- [N.J.S.A. 18A:64A-25.35. County college insurance group](18A-64A-25.35.md) · 312 words
+- [N.J.S.A. 18A:64A-25.36. Bylaws of the group; trustees; powers](18A-64A-25.36.md) · 500 words
+- [N.J.S.A. 18A:64A-25.37. Trustees; number and qualifications](18A-64A-25.37.md) · 95 words
+- [N.J.S.A. 18A:64A-25.38. Trustees; compensation](18A-64A-25.38.md) · 93 words
+- [N.J.S.A. 18A:64A-25.39. Review of bylaws; investigations by the Commissioner of Insurance](18A-64A-25.39.md) · 306 words
+- [N.J.S.A. 18A:64A-25.40. Insurance fund participation authorized](18A-64A-25.40.md) · 80 words
+- [N.J.S.A. 18A:64A-25.41. Contract requirements](18A-64A-25.41.md) · 56 words
+- [N.J.S.A. 18A:64A-25.42. Appropriation of funds](18A-64A-25.42.md) · 45 words
+- [N.J.S.A. 18A:64A-25.43. Civil action brought on behalf of county college](18A-64A-25.43.md) · 190 words
+- [N.J.S.A. 18A:64A-25.44. County college compliance; report of false certification](18A-64A-25.44.md) · 190 words
+- [N.J.S.A. 18A:64A-26. Council of County Colleges established](18A-64A-26.md) · 36 words
+- [N.J.S.A. 18A:64A-27. Membership; alternates; compensation](18A-64A-27.md) · 71 words
+- [N.J.S.A. 18A:64A-28. Annual organization meeting](18A-64A-28.md) · 78 words
+- [N.J.S.A. 18A:64A-28.1. Officers; rules](18A-64A-28.1.md) · 19 words
+- [N.J.S.A. 18A:64A-28.2. Perpetual succession; powers, responsibilities](18A-64A-28.2.md) · 812 words
+- [N.J.S.A. 18A:64A-28.2a. Council of County Colleges to act as lead agency](18A-64A-28.2a.md) · 35 words
+- [N.J.S.A. 18A:64A-28.3. Executive director](18A-64A-28.3.md) · 62 words
+- [N.J.S.A. 18A:64A-28.4. Improvement of county college education](18A-64A-28.4.md) · 55 words
+- [N.J.S.A. 18A:64A-28.5. Expenses; assessment for dues](18A-64A-28.5.md) · 110 words
+- [N.J.S.A. 18A:64A-29. Purpose of council](18A-64A-29.md) · 117 words
+- [N.J.S.A. 18A:64A-29.1. Social services supports for county college students in need; partnerships to increase enrollment](18A-64A-29.1.md) · 88 words
+- [N.J.S.A. 18A:64A-30. Community college agency; establishment](18A-64A-30.md) · 31 words
+- [N.J.S.A. 18A:64A-31. Definition](18A-64A-31.md) · 49 words
+- [N.J.S.A. 18A:64A-32. Community college commission; membership; vacancies; compensation](18A-64A-32.md) · 457 words
+- [N.J.S.A. 18A:64A-33. Additional members; establishment by more than one county](18A-64A-33.md) · 39 words
+- [N.J.S.A. 18A:64A-34. Body corporate; name](18A-64A-34.md) · 27 words
+- [N.J.S.A. 18A:64A-35. Powers, duties and responsibilities](18A-64A-35.md) · 32 words
+- [N.J.S.A. 18A:64A-36. Annual report](18A-64A-36.md) · 72 words
+- [N.J.S.A. 18A:64A-37. Eligibility for State and federal support](18A-64A-37.md) · 66 words
+- [N.J.S.A. 18A:64A-38. Law applicable to faculty and staff](18A-64A-38.md) · 27 words
+- [N.J.S.A. 18A:64A-50. Referendum unnecessary](18A-64A-50.md) · 53 words
+- [N.J.S.A. 18A:64A-51. Conduct of college](18A-64A-51.md) · 50 words
+- [N.J.S.A. 18A:64A-52. Board of governors; powers and duties](18A-64A-52.md) · 69 words
+- [N.J.S.A. 18A:64A-53. Board of trustees; powers and duties](18A-64A-53.md) · 40 words
+- [N.J.S.A. 18A:64A-54. Board of governors; members; terms; reimbursement for expenses](18A-64A-54.md) · 223 words
+- [N.J.S.A. 18A:64A-55. Membership of board of trustees](18A-64A-55.md) · 382 words
+- [N.J.S.A. 18A:64A-56. Governing body; allocation of powers between boards of trustees and governors](18A-64A-56.md) · 30 words
+- [N.J.S.A. 18A:64A-57. Authority of board of trustees](18A-64A-57.md) · 543 words
+- [N.J.S.A. 18A:64A-58. Board of governors; authority and responsibility](18A-64A-58.md) · 204 words
+- [N.J.S.A. 18A:64A-59. Utilization of privately donated properties and funds](18A-64A-59.md) · 243 words
+- [N.J.S.A. 18A:64A-60. Joint session of boards](18A-64A-60.md) · 27 words
+- [N.J.S.A. 18A:64A-61. Annual report](18A-64A-61.md) · 23 words
+- [N.J.S.A. 18A:64A-62. Board of trustees; laws conferring powers and duties](18A-64A-62.md) · 31 words
+- [N.J.S.A. 18A:64A-63. County coordinating agencies; abolishment](18A-64A-63.md) · 44 words
+- [N.J.S.A. 18A:64A-64. Post-secondary institute; part of county college](18A-64A-64.md) · 20 words
+- [N.J.S.A. 18A:64A-65. Post-secondary institute; general supervision](18A-64A-65.md) · 20 words
+- [N.J.S.A. 18A:64A-66. Assets purchased for post-secondary institute; transfer to county college](18A-64A-66.md) · 93 words
+- [N.J.S.A. 18A:64A-67. Transfers; compliance with laws](18A-64A-67.md) · 52 words
+- [N.J.S.A. 18A:64A-68. Debt owed to state; satisfaction upon transfer](18A-64A-68.md) · 88 words
+- [N.J.S.A. 18A:64A-69. Initial appointment; boards of governors and trustees](18A-64A-69.md) · 22 words
+- [N.J.S.A. 18A:64A-70. Current governing bodies; continuance](18A-64A-70.md) · 21 words
+- [N.J.S.A. 18A:64A-71. Employees; rights; tenure](18A-64A-71.md) · 423 words
+- [N.J.S.A. 18A:64A-72. Employee benefit programs](18A-64A-72.md) · 164 words
+- [N.J.S.A. 18A:64A-73. Administrative officers and teaching personnel; rights and benefits](18A-64A-73.md) · 19 words
+- [N.J.S.A. 18A:64A-74. Vested rights and privileges; effect of act](18A-64A-74.md) · 94 words
+- [N.J.S.A. 18A:64A-75. Status of or authorization to take action by officer; effect of act](18A-64A-75.md) · 52 words
+- [N.J.S.A. 18A:64A-76. Powers of Governor](18A-64A-76.md) · 22 words
+- [N.J.S.A. 18A:64A-77. Vested rights inuring to benefit of college](18A-64A-77.md) · 193 words
+- [N.J.S.A. 18A:64A-78. Adoption of act; resolution](18A-64A-78.md) · 79 words
+- [N.J.S.A. 18A:64A-79. Findings, declarations relative to award of county college credit to certain firefighters](18A-64A-79.md) · 102 words
+- [N.J.S.A. 18A:64A-80. Conditions for receipt of county college credit for course at fire academy](18A-64A-80.md) · 129 words
+- [N.J.S.A. 18A:64A-81. County colleges to establish green job certification programs](18A-64A-81.md) · 160 words
+- [N.J.S.A. 18A:64A-82. Findings, declarations](18A-64A-82.md) · 516 words
+- [N.J.S.A. 18A:64A-83. Direct Support Professional Career Development Program established; purpose, duties](18A-64A-83.md) · 431 words
+- [N.J.S.A. 18A:64A-84. Career counseling services](18A-64A-84.md) · 88 words
+- [N.J.S.A. 18A:64A-85. Direct Support Professional Career Development Pathway created, special attention to people with disabilities](18A-64A-85.md) · 156 words
+- [N.J.S.A. 18A:64A-86. Appropriations; New Jersey Community College Consortium for Workforce and Economic Development grant distribution](18A-64A-86.md) · 137 words
+- [N.J.S.A. 18A:64A-87. Findings, declarations](18A-64A-87.md) · 179 words
+- [N.J.S.A. 18A:64A-88. County college-based adult center for transition established; purpose, services provided](18A-64A-88.md) · 244 words
+- [N.J.S.A. 18A:64A-89. Short title](18A-64A-89.md) · 17 words
+- [N.J.S.A. 18A:64A-90. New Jersey Pathways to Career Opportunities Initiative, promotion, support, manufacturing career pathway, higher education; rules, regulations](18A-64A-90.md) · 167 words
+- [N.J.S.A. 18A:64A-91. Identification of unemployed and underemployed residents to benefit from county college enrollment](18A-64A-91.md) · 76 words
+- [N.J.S.A. 18A:64A-92. Short title](18A-64A-92.md) · 20 words
+- [N.J.S.A. 18A:64A-93. New Jersey Pathways to Career Opportunities Initiative](18A-64A-93.md) · 271 words

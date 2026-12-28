@@ -1,0 +1,57 @@
+# N.J.S.A. 30:1
+
+New Jersey Statutes, Title 30. Institutions And Agencies, chapter 1. Code id: `us-nj/statutes`. 53 sections, 10,440 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 30:1-1. Definitions](30-1-1.md) · 30 words
+- [N.J.S.A. 30:1-1.1. Comprehensive social services information toll-free hotline service established](30-1-1.1.md) · 343 words
+- [N.J.S.A. 30:1-1.2. Establishment of contracts, licensing for social services providers](30-1-1.2.md) · 247 words
+- [N.J.S.A. 30:1-1.2a. Findings, declarations relative to State contracts for social services](30-1-1.2a.md) · 419 words
+- [N.J.S.A. 30:1-1.2b. Certain conditions for maintaining contract](30-1-1.2b.md) · 774 words
+- [N.J.S.A. 30:1-1.2c. Definitions relative to State contracts for social services](30-1-1.2c.md) · 228 words
+- [N.J.S.A. 30:1-1.3. DHS to receive death record notification, incarceration information electronically](30-1-1.3.md) · 153 words
+- [N.J.S.A. 30:1-1.4. Individuals with developmental disabilities, provision of timeline listing activities appropriate for receipt of benefits](30-1-1.4.md) · 291 words
+- [N.J.S.A. 30:1-2. Department of Human Services](30-1-2.md) · 156 words
+- [N.J.S.A. 30:1-2.1. Reference to state board of control as reference to commissioner of institutions and agencies](30-1-2.1.md) · 36 words
+- [N.J.S.A. 30:1-2.3a. State Board of Human Services; abolished, functions, powers, duties; transferred](30-1-2.3a.md) · 185 words
+- [N.J.S.A. 30:1-2.4. Designation of hospital to admit persons involuntarily committed](30-1-2.4.md) · 283 words
+- [N.J.S.A. 30:1-2.5. Notification of availability of earned income tax credit, recipients of certain public assistance](30-1-2.5.md) · 335 words
+- [N.J.S.A. 30:1-7. Institutions, facilities covered by Title 30](30-1-7.md) · 117 words
+- [N.J.S.A. 30:1-7.1. References to neuropsychiatric institute, training school and certain state schools to mean and refer to certain developmental centers](30-1-7.1.md) · 72 words
+- [N.J.S.A. 30:1-7.2. References to Senator Garrett W. Hagedorn Gero-Psychiatric Hospital](30-1-7.2.md) · 34 words
+- [N.J.S.A. 30:1-7.3. Definitions](30-1-7.3.md) · 35 words
+- [N.J.S.A. 30:1-7.4. Conditions of closing facilities, privatizing services](30-1-7.4.md) · 372 words
+- [N.J.S.A. 30:1-7.5. Ann Klein Forensic Center designated](30-1-7.5.md) · 29 words
+- [N.J.S.A. 30:1-8. Commissioner; appointment; salary, tenure](30-1-8.md) · 84 words
+- [N.J.S.A. 30:1-8.1. Deputy commissioners; appointment, powers and duties; compensation, acting commissioner](30-1-8.1.md) · 119 words
+- [N.J.S.A. 30:1-9. Divisions; directors, assistant commissioners, powers and duties](30-1-9.md) · 105 words
+- [N.J.S.A. 30:1-10. Secretary and assistants](30-1-10.md) · 36 words
+- [N.J.S.A. 30:1-10.1. Schools under control of department; teacher's certificate](30-1-10.1.md) · 90 words
+- [N.J.S.A. 30:1-10.2. Teacher's certificate; issuance by State Board of Examiners](30-1-10.2.md) · 53 words
+- [N.J.S.A. 30:1-11. Powers of commissioner; "appointing authority"](30-1-11.md) · 76 words
+- [N.J.S.A. 30:1-12. Findings; general policy; commissioner's power](30-1-12.md) · 988 words
+- [N.J.S.A. 30:1-12a. Definitions relative to psychiatric facilities](30-1-12a.md) · 65 words
+- [N.J.S.A. 30:1-12b. Unannounced site visits to State psychiatric facilities](30-1-12b.md) · 207 words
+- [N.J.S.A. 30:1-12.1. Investigations by commissioner; witnesses; subpena](30-1-12.1.md) · 118 words
+- [N.J.S.A. 30:1-12.2. Commissioner's authority to assure compliance](30-1-12.2.md) · 209 words
+- [N.J.S.A. 30:1-12.3. Report of violation; license suspension](30-1-12.3.md) · 210 words
+- [N.J.S.A. 30:1-12.4. No placement of individuals in facilities which were suspended or in violation of license](30-1-12.4.md) · 125 words
+- [N.J.S.A. 30:1-13. Personal attention by board and commissioner; inspections](30-1-13.md) · 120 words
+- [N.J.S.A. 30:1-14. Local and private institutions and organizations; supervision; inspections; reports](30-1-14.md) · 273 words
+- [N.J.S.A. 30:1-15. Inspection of local and private institutions; reports](30-1-15.md) · 229 words
+- [N.J.S.A. 30:1-15.1. Residential facilities for persons with mental illness, developmental disabilities; duty to inspect; report](30-1-15.1.md) · 230 words
+- [N.J.S.A. 30:1-15.2. Inspection of premises, books, records, accounts](30-1-15.2.md) · 154 words
+- [N.J.S.A. 30:1-15.3. Rules, regulations prescribed by the Commissioner of Human Services concerning out-of-State placements for children](30-1-15.3.md) · 362 words
+- [N.J.S.A. 30:1-15.4. Definitions](30-1-15.4.md) · 238 words
+- [N.J.S.A. 30:1-15.5. Provision violations; penalties](30-1-15.5.md) · 977 words
+- [N.J.S.A. 30:1-15.6. Establishing a Residential Facility Quality of Care Improvement Fund](30-1-15.6.md) · 127 words
+- [N.J.S.A. 30:1-16. Order of court to remedy improper conditions](30-1-16.md) · 185 words
+- [N.J.S.A. 30:1-17. Action against officials in charge of institutions; notice; county prosecutor's duties](30-1-17.md) · 192 words
+- [N.J.S.A. 30:1-18. Jurisdiction of Superior Court over persons who are mentally ill or incapacitated not affected](30-1-18.md) · 41 words
+- [N.J.S.A. 30:1-19. Federal aid for hospitals; State agency designated to receive moneys](30-1-19.md) · 135 words
+- [N.J.S.A. 30:1-20. Governor to designate State administrative agency](30-1-20.md) · 118 words
+- [N.J.S.A. 30:1-21. Applications for Federal funds authorized](30-1-21.md) · 51 words
+- [N.J.S.A. 30:1-22. Deposit and disposition of Federal moneys received](30-1-22.md) · 129 words
+- [N.J.S.A. 30:1-23. Surplus or unsuitable lands; sale to municipality; conveyance of title by department](30-1-23.md) · 153 words
+- [N.J.S.A. 30:1-24. Deposit of proceeds of sale](30-1-24.md) · 20 words
+- [N.J.S.A. 30:1-25. Transfer of functions, powers and duties of department of education and state board of education pursuant to child care centers and child development centers to department of institutions and agencies](30-1-25.md) · 58 words
+- [N.J.S.A. 30:1-26. Method of transfer](30-1-26.md) · 24 words

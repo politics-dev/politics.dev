@@ -1,0 +1,9 @@
+# Chapter 430
+
+[United States](../../../../../README.md) › [Michigan](../../../README.md) › [Michigan Compiled Laws](../README.md) › **Chapter 430**
+
+19 sections, 2,350 words. Code id: `us-mi/statutes/430`. From the September 2026 release of Open US Law. [toc.tsv](toc.tsv) lists every section with its id and file.
+
+| Chapter | From and to | Sections | Words |
+| --- | --- | ---: | ---: |
+| [Chapter 430](430.md) | 430.1 to 430.202 | 19 | 2,350 |

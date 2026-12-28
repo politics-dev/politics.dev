@@ -1,0 +1,89 @@
+# N.J.S.A. 30:5B
+
+New Jersey Statutes, Title 30. Institutions And Agencies, chapter 5B. Code id: `us-nj/statutes`. 85 sections, 15,502 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 30:5B-1. Short title](30-5B-1.md) · 16 words
+- [N.J.S.A. 30:5B-2. Findings](30-5B-2.md) · 190 words
+- [N.J.S.A. 30:5B-3. Definitions](30-5B-3.md) · 648 words
+- [N.J.S.A. 30:5B-4. Licensing of child care centers](30-5B-4.md) · 92 words
+- [N.J.S.A. 30:5B-5. Rules, regulations](30-5B-5.md) · 484 words
+- [N.J.S.A. 30:5B-5.1. Issuance of certificate of approval](30-5B-5.1.md) · 175 words
+- [N.J.S.A. 30:5B-5.2. Radon testing in child care centers, requirements, exceptions](30-5B-5.2.md) · 280 words
+- [N.J.S.A. 30:5B-5.4. Regulations adopted by Commissioner of Children and Families relative to children's health care coverage](30-5B-5.4.md) · 63 words
+- [N.J.S.A. 30:5B-5.5. Posting of drinking water test reports by child care centers](30-5B-5.5.md) · 302 words
+- [N.J.S.A. 30:5B-6. License application; contents; issuance; expiration; renewal](30-5B-6.md) · 178 words
+- [N.J.S.A. 30:5B-6.1. Definitions relative to child abuse record information checks](30-5B-6.1.md) · 138 words
+- [N.J.S.A. 30:5B-6.2. License conditional upon check of child abuse records](30-5B-6.2.md) · 134 words
+- [N.J.S.A. 30:5B-6.3. Written consent for check of records](30-5B-6.3.md) · 107 words
+- [N.J.S.A. 30:5B-6.4. Notification to division to conduct check of records; results](30-5B-6.4.md) · 139 words
+- [N.J.S.A. 30:5B-6.5. Completion of check](30-5B-6.5.md) · 21 words
+- [N.J.S.A. 30:5B-6.6. Incidents considered](30-5B-6.6.md) · 113 words
+- [N.J.S.A. 30:5B-6.7. Rules, regulations pertaining to child abuse record information checks](30-5B-6.7.md) · 109 words
+- [N.J.S.A. 30:5B-6.8. Report to Governor, Legislature](30-5B-6.8.md) · 69 words
+- [N.J.S.A. 30:5B-6.9. Fee charged to staff member; disposition](30-5B-6.9.md) · 110 words
+- [N.J.S.A. 30:5B-6.10. Definitions relative to criminal history record background checks for child care center staff](30-5B-6.10.md) · 152 words
+- [N.J.S.A. 30:5B-6.11. Criminal history record background check required for licensure](30-5B-6.11.md) · 38 words
+- [N.J.S.A. 30:5B-6.12. Noncompliance; penalties](30-5B-6.12.md) · 89 words
+- [N.J.S.A. 30:5B-6.13. Request for criminal history record background check, time limits, restrictions upon employees](30-5B-6.13.md) · 352 words
+- [N.J.S.A. 30:5B-6.14. Record of conviction for certain offenses, disqualification from employment; challenge](30-5B-6.14.md) · 524 words
+- [N.J.S.A. 30:5B-6.15. Termination of current staff member; exceptions](30-5B-6.15.md) · 282 words
+- [N.J.S.A. 30:5B-6.16. Pending criminal charges notification](30-5B-6.16.md) · 56 words
+- [N.J.S.A. 30:5B-6.17. Immunity from liability for child care center](30-5B-6.17.md) · 190 words
+- [N.J.S.A. 30:5B-6.18. Inapplicability of C.18A:6-7.1 et seq](30-5B-6.18.md) · 61 words
+- [N.J.S.A. 30:5B-6.19. Report to Governor, Legislature](30-5B-6.19.md) · 72 words
+- [N.J.S.A. 30:5B-6.20. Responsibilities of department](30-5B-6.20.md) · 66 words
+- [N.J.S.A. 30:5B-6.21. Rules, regulations](30-5B-6.21.md) · 28 words
+- [N.J.S.A. 30:5B-7. Temporary license; renewal; expiration](30-5B-7.md) · 110 words
+- [N.J.S.A. 30:5B-8. Fees](30-5B-8.md) · 30 words
+- [N.J.S.A. 30:5B-9. Denial, suspension, revocation or refusal to renew licenses](30-5B-9.md) · 222 words
+- [N.J.S.A. 30:5B-10. Notice; hearing](30-5B-10.md) · 116 words
+- [N.J.S.A. 30:5B-11. Injunctions](30-5B-11.md) · 113 words
+- [N.J.S.A. 30:5B-12. Review](30-5B-12.md) · 39 words
+- [N.J.S.A. 30:5B-13. Violations; crimes of fourth degree](30-5B-13.md) · 75 words
+- [N.J.S.A. 30:5B-14. Child Care Advisory Council](30-5B-14.md) · 240 words
+- [N.J.S.A. 30:5B-15. Annual report](30-5B-15.md) · 24 words
+- [N.J.S.A. 30:5B-15.1. Children's products deemed unsafe prohibited in certain child care centers; duties of Department of Children and Families](30-5B-15.1.md) · 316 words
+- [N.J.S.A. 30:5B-15.2. Child care center communication with parent, guardian regarding child's absence](30-5B-15.2.md) · 126 words
+- [N.J.S.A. 30:5B-16. Short title](30-5B-16.md) · 17 words
+- [N.J.S.A. 30:5B-17. Findings](30-5B-17.md) · 44 words
+- [N.J.S.A. 30:5B-18. Definitions](30-5B-18.md) · 256 words
+- [N.J.S.A. 30:5B-19. Responsibility; authority; contractual terms](30-5B-19.md) · 228 words
+- [N.J.S.A. 30:5B-20. Contracting organizations; responsibilities, duties](30-5B-20.md) · 139 words
+- [N.J.S.A. 30:5B-21. Evaluation; registration; monitoring](30-5B-21.md) · 285 words
+- [N.J.S.A. 30:5B-22. Providers; standards](30-5B-22.md) · 89 words
+- [N.J.S.A. 30:5B-22.1. Findings, declarations relative to family child care providers](30-5B-22.1.md) · 270 words
+- [N.J.S.A. 30:5B-22.2. Meeting of departments, representative; agreement](30-5B-22.2.md) · 450 words
+- [N.J.S.A. 30:5B-22.3. Construction of act](30-5B-22.3.md) · 156 words
+- [N.J.S.A. 30:5B-22.4. Limitations of act](30-5B-22.4.md) · 84 words
+- [N.J.S.A. 30:5B-23. Certificate of registration, standards, violations](30-5B-23.md) · 323 words
+- [N.J.S.A. 30:5B-24. Report](30-5B-24.md) · 103 words
+- [N.J.S.A. 30:5B-25. Regulations](30-5B-25.md) · 32 words
+- [N.J.S.A. 30:5B-25.1. Findings, declarations](30-5B-25.1.md) · 296 words
+- [N.J.S.A. 30:5B-25.2. Definitions](30-5B-25.2.md) · 141 words
+- [N.J.S.A. 30:5B-25.3. Child abuse registry search](30-5B-25.3.md) · 208 words
+- [N.J.S.A. 30:5B-25.4. Rules, regulations](30-5B-25.4.md) · 108 words
+- [N.J.S.A. 30:5B-25.5. Definitions relative to family day care homes](30-5B-25.5.md) · 101 words
+- [N.J.S.A. 30:5B-25.6. Criminal history background checks for certain family day care providers](30-5B-25.6.md) · 206 words
+- [N.J.S.A. 30:5B-25.7. Denial, revocation of registration](30-5B-25.7.md) · 550 words
+- [N.J.S.A. 30:5B-25.8. Payment](30-5B-25.8.md) · 38 words
+- [N.J.S.A. 30:5B-25.9. Exchange of fingerprint data; notification](30-5B-25.9.md) · 461 words
+- [N.J.S.A. 30:5B-25.10. Rules, regulations](30-5B-25.10.md) · 93 words
+- [N.J.S.A. 30:5B-26. Findings, declarations](30-5B-26.md) · 142 words
+- [N.J.S.A. 30:5B-27. Child care grant program](30-5B-27.md) · 76 words
+- [N.J.S.A. 30:5B-28. Applicant requirements](30-5B-28.md) · 276 words
+- [N.J.S.A. 30:5B-29. Rules, regulations](30-5B-29.md) · 32 words
+- [N.J.S.A. 30:5B-30. Findings, declarations on child care services](30-5B-30.md) · 50 words
+- [N.J.S.A. 30:5B-31. Authority of commissioner; rules, regulations](30-5B-31.md) · 148 words
+- [N.J.S.A. 30:5B-31.1. Child care assistance program, work, school, training eligibility requirements expanded, definitions](30-5B-31.1.md) · 179 words
+- [N.J.S.A. 30:5B-31.2. State plan amendments, waivers application](30-5B-31.2.md) · 35 words
+- [N.J.S.A. 30:5B-32. Child abuse record information check for prospective approved home providers](30-5B-32.md) · 447 words
+- [N.J.S.A. 30:5B-33. Rules, regulations; procedures](30-5B-33.md) · 135 words
+- [N.J.S.A. 30:5B-34. School district child care services pilot program](30-5B-34.md) · 650 words
+- [N.J.S.A. 30:5B-35. School-Linked Services, contract awarding; priority given to applicants expanding mental health counseling student services](30-5B-35.md) · 432 words
+- [N.J.S.A. 30:5B-36. Short title](30-5B-36.md) · 16 words
+- [N.J.S.A. 30:5B-37. Incentivize capacity increase for infant, toddler care](30-5B-37.md) · 58 words
+- [N.J.S.A. 30:5B-38. Grants; requirements, eligibility](30-5B-38.md) · 323 words
+- [N.J.S.A. 30:5B-39. Department of Human Services, Economic Development Agency, awarding of grants](30-5B-39.md) · 812 words
+- [N.J.S.A. 30:5B-40. Publicizing grant programs, encouraging application, assistance](30-5B-40.md) · 61 words
+- [N.J.S.A. 30:5B-41. Report submitted to grant-awarding agency](30-5B-41.md) · 135 words
+- [N.J.S.A. 30:5B-42. Report submitted to Governor, Legislature](30-5B-42.md) · 128 words

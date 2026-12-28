@@ -1,0 +1,85 @@
+# N.J.S.A. 18A:26
+
+New Jersey Statutes, Title 18A. Education, chapter 26. Code id: `us-nj/statutes`. 81 sections, 11,337 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:26-1. Citizenship requirement for teachers, exceptions](18A-26-1.md) · 149 words
+- [N.J.S.A. 18A:26-1.1. Residence requirements prohibited](18A-26-1.1.md) · 25 words
+- [N.J.S.A. 18A:26-2. Certificates required; exception](18A-26-2.md) · 163 words
+- [N.J.S.A. 18A:26-2a. Definitions relative to employment of novice teachers; registration with DOE](18A-26-2a.md) · 317 words
+- [N.J.S.A. 18A:26-2b. Definitions relative to teacher certification](18A-26-2b.md) · 74 words
+- [N.J.S.A. 18A:26-2c. Limited certificate of eligibility pilot program](18A-26-2c.md) · 53 words
+- [N.J.S.A. 18A:26-2d. Issuance of limited certificate of eligibility, advanced standing](18A-26-2d.md) · 173 words
+- [N.J.S.A. 18A:26-2e. Issuance of limited certificate of eligibility](18A-26-2e.md) · 235 words
+- [N.J.S.A. 18A:26-2f. Approval of schools hiring individuals issued limited certificates of eligibility; qualifications](18A-26-2f.md) · 468 words
+- [N.J.S.A. 18A:26-2g. Receipt of standard instructional certificate, requirements](18A-26-2g.md) · 146 words
+- [N.J.S.A. 18A:26-2h. Rules, regulations](18A-26-2h.md) · 30 words
+- [N.J.S.A. 18A:26-2.1. Certification for director of athletics](18A-26-2.1.md) · 29 words
+- [N.J.S.A. 18A:26-2.2. Current director of athletics, continuance of employment](18A-26-2.2.md) · 46 words
+- [N.J.S.A. 18A:26-2.3. Rules, regulations relative to certification of swimming teachers in public schools](18A-26-2.3.md) · 73 words
+- [N.J.S.A. 18A:26-2.4. Certification required for appointment as school athletic trainer; exceptions](18A-26-2.4.md) · 78 words
+- [N.J.S.A. 18A:26-2.5. Rules relative to athletic trainer licensure](18A-26-2.5.md) · 69 words
+- [N.J.S.A. 18A:26-2.6. Instructional certificate; technology education endorsement; industrial arts endorsement](18A-26-2.6.md) · 254 words
+- [N.J.S.A. 18A:26-2.7. Rules](18A-26-2.7.md) · 49 words
+- [N.J.S.A. 18A:26-2.8. Instruction in autism, developmental disabilities awareness, teaching methods, required for N.J. instructional certificate](18A-26-2.8.md) · 62 words
+- [N.J.S.A. 18A:26-2.9. Recommendations for autism, developmental disabilities awareness instruction, teaching methods](18A-26-2.9.md) · 375 words
+- [N.J.S.A. 18A:26-2.10. Regulations](18A-26-2.10.md) · 45 words
+- [N.J.S.A. 18A:26-2.11. Findings, declarations relative to shortages of mathematics, science teachers](18A-26-2.11.md) · 69 words
+- [N.J.S.A. 18A:26-2.12. Program to issue subject area endorsements in certain areas](18A-26-2.12.md) · 297 words
+- [N.J.S.A. 18A:26-2.13. Rules, regulations](18A-26-2.13.md) · 91 words
+- [N.J.S.A. 18A:26-2.14. Teaching certification for certain military spouses](18A-26-2.14.md) · 399 words
+- [N.J.S.A. 18A:26-2.15. Programming to improve student career readiness](18A-26-2.15.md) · 118 words
+- [N.J.S.A. 18A:26-2.16. Eligibility for standard educational services certificate with school counselor endorsement](18A-26-2.16.md) · 54 words
+- [N.J.S.A. 18A:26-2.17. Rules, regulations](18A-26-2.17.md) · 28 words
+- [N.J.S.A. 18A:26-2.17a. School counseling program, standard educational services certificate requirements](18A-26-2.17a.md) · 85 words
+- [N.J.S.A. 18A:26-2.18. Teacher leader endorsement](18A-26-2.18.md) · 41 words
+- [N.J.S.A. 18A:26-2.19. Teacher Leader Endorsement Advisory Board](18A-26-2.19.md) · 963 words
+- [N.J.S.A. 18A:26-2.20. Application to offer program of study for the teacher leader endorsement](18A-26-2.20.md) · 132 words
+- [N.J.S.A. 18A:26-2.21. Construction of act](18A-26-2.21.md) · 48 words
+- [N.J.S.A. 18A:26-2.22. Rules, regulations](18A-26-2.22.md) · 53 words
+- [N.J.S.A. 18A:26-2.23. Special education requirements for instructional certificate](18A-26-2.23.md) · 57 words
+- [N.J.S.A. 18A:26-2.24. Credit hours in autism spectrum disorder required](18A-26-2.24.md) · 65 words
+- [N.J.S.A. 18A:26-2.25. Rules, regulations](18A-26-2.25.md) · 32 words
+- [N.J.S.A. 18A:26-2.26. Computer science education endorsement to the instructional certificate](18A-26-2.26.md) · 198 words
+- [N.J.S.A. 18A:26-2.27. Rules, regulations](18A-26-2.27.md) · 32 words
+- [N.J.S.A. 18A:26-2.28. Health and physical education endorsement](18A-26-2.28.md) · 277 words
+- [N.J.S.A. 18A:26-2.29. Criteria for employment of substitute teacher](18A-26-2.29.md) · 213 words
+- [N.J.S.A. 18A:26-2.30. Alternate route program and certification for grades 7 to 12 at early college high school program](18A-26-2.30.md) · 353 words
+- [N.J.S.A. 18A:26-2.31. Mandatory culturally responsive teaching training for certification](18A-26-2.31.md) · 122 words
+- [N.J.S.A. 18A:26-2.32. Paraprofessional educator preparation pathway](18A-26-2.32.md) · 415 words
+- [N.J.S.A. 18A:26-3. City school district examiners](18A-26-3.md) · 50 words
+- [N.J.S.A. 18A:26-4. Qualifications of city district examiners](18A-26-4.md) · 35 words
+- [N.J.S.A. 18A:26-5. Certificates granted by city district examiners](18A-26-5.md) · 46 words
+- [N.J.S.A. 18A:26-6. Certificates required for employment of teaching staff members in districts having city district examiners](18A-26-6.md) · 52 words
+- [N.J.S.A. 18A:26-7. Certificate fee](18A-26-7.md) · 27 words
+- [N.J.S.A. 18A:26-8.1. Issuance of teacher's certificate to noncitizen](18A-26-8.1.md) · 159 words
+- [N.J.S.A. 18A:26-8.2. "School leader" defined; training as part of professional development](18A-26-8.2.md) · 112 words
+- [N.J.S.A. 18A:26-9. Oath of allegiance and office; executed, etc., prerequisite to issuance of certificate](18A-26-9.md) · 126 words
+- [N.J.S.A. 18A:26-10. Suspension of certificate for wrongful cessation of performance of duties; "approved private school for the disabled" defined](18A-26-10.md) · 135 words
+- [N.J.S.A. 18A:26-11. Interstate agreement on qualification of educational personnel; enactment](18A-26-11.md) · 66 words
+- [N.J.S.A. 18A:26-12. Declaration of policy; purpose of agreement; findings](18A-26-12.md) · 242 words
+- [N.J.S.A. 18A:26-13. Definitions](18A-26-13.md) · 210 words
+- [N.J.S.A. 18A:26-14. Contracts for acceptance of personnel; provisions; term; annual report](18A-26-14.md) · 427 words
+- [N.J.S.A. 18A:26-15. Educational preparation programs](18A-26-15.md) · 90 words
+- [N.J.S.A. 18A:26-16. Multilateral contracts; co-operation of States](18A-26-16.md) · 71 words
+- [N.J.S.A. 18A:26-17. Evaluation of progress; recommendations](18A-26-17.md) · 29 words
+- [N.J.S.A. 18A:26-18. Other arrangements or practices](18A-26-18.md) · 29 words
+- [N.J.S.A. 18A:26-19. Effective date; withdrawal](18A-26-19.md) · 119 words
+- [N.J.S.A. 18A:26-20. Liberal construction; severability of provisions](18A-26-20.md) · 125 words
+- [N.J.S.A. 18A:26-21. Designated state official](18A-26-21.md) · 60 words
+- [N.J.S.A. 18A:26-22. Copies of contracts; filing; publication](18A-26-22.md) · 56 words
+- [N.J.S.A. 18A:26-23. Short title](18A-26-23.md) · 17 words
+- [N.J.S.A. 18A:26-24. Course or training for prospective teachers relative to child abuse](18A-26-24.md) · 83 words
+- [N.J.S.A. 18A:26-25. Alternate Route Interstate Reciprocity Pilot Program](18A-26-25.md) · 130 words
+- [N.J.S.A. 18A:26-26. Issuance of instructional certificate of eligibility](18A-26-26.md) · 204 words
+- [N.J.S.A. 18A:26-27. Requirements for out-of-State candidate](18A-26-27.md) · 42 words
+- [N.J.S.A. 18A:26-28. Eligibility for standard certificate](18A-26-28.md) · 104 words
+- [N.J.S.A. 18A:26-29. Report at conclusion of pilot program](18A-26-29.md) · 69 words
+- [N.J.S.A. 18A:26-30. Report to the Department of Education, first-time, overall test pass rates, instructional certificate](18A-26-30.md) · 150 words
+- [N.J.S.A. 18A:26-31. Annual compilation of test pass rates](18A-26-31.md) · 49 words
+- [N.J.S.A. 18A:26-32. Test pass rates required for educator preparation program review](18A-26-32.md) · 37 words
+- [N.J.S.A. 18A:26-33. Test fee waivers for low-income students](18A-26-33.md) · 140 words
+- [N.J.S.A. 18A:26-34. Exemption from basic reading, writing, mathematics test; definitions](18A-26-34.md) · 278 words
+- [N.J.S.A. 18A:26-34.4. Commissioner of Education-approved test, basic skills, requirement, instructional certificate, admission, prohibited; exceptions](18A-26-34.4.md) · 151 words
+- [N.J.S.A. 18A:26-35. Performance-based assessment, condition of eligibility, certificate of eligibility, prohibited](18A-26-35.md) · 394 words
+- [N.J.S.A. 18A:26-36. Restriction, semester-hour credits, educator preparation program, accredited county college, meeting teacher certification requirements, prohibited; definition](18A-26-36.md) · 85 words
+- [N.J.S.A. 18A:26-37. State Board of Education, regulation, policy restricting semester-hour credits, accredited county college, meeting teacher certification requirements, prohibited; definition](18A-26-37.md) · 83 words

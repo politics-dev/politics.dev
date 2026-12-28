@@ -1,0 +1,133 @@
+# N.J.S.A. 18A:64
+
+New Jersey Statutes, Title 18A. Education, chapter 64. Code id: `us-nj/statutes`. 129 sections, 27,243 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:64-1. Decentralization of authority](18A-64-1.md) · 159 words
+- [N.J.S.A. 18A:64-2. Control and management](18A-64-2.md) · 23 words
+- [N.J.S.A. 18A:64-3. Board of trustees](18A-64-3.md) · 146 words
+- [N.J.S.A. 18A:64-3.1. Student representatives](18A-64-3.1.md) · 542 words
+- [N.J.S.A. 18A:64-4. Meeting and organization](18A-64-4.md) · 85 words
+- [N.J.S.A. 18A:64-5. Expenses; no compensation](18A-64-5.md) · 22 words
+- [N.J.S.A. 18A:64-6. Powers, duties of boards](18A-64-6.md) · 1,110 words
+- [N.J.S.A. 18A:64-6.1. Contracts; warranty; violation](18A-64-6.1.md) · 116 words
+- [N.J.S.A. 18A:64-6.2. Payments in violation of act; misdemeanor](18A-64-6.2.md) · 53 words
+- [N.J.S.A. 18A:64-6.3. Payment or gift by person dealing with State college prohibited; misdemeanor](18A-64-6.3.md) · 129 words
+- [N.J.S.A. 18A:64-7. Additional powers and duties](18A-64-7.md) · 87 words
+- [N.J.S.A. 18A:64-8. President; powers and duties](18A-64-8.md) · 60 words
+- [N.J.S.A. 18A:64-9. Existing state colleges continued](18A-64-9.md) · 46 words
+- [N.J.S.A. 18A:64-10. Maintenance of demonstration schools](18A-64-10.md) · 36 words
+- [N.J.S.A. 18A:64-11. Conduct of extension courses, fees, etc](18A-64-11.md) · 67 words
+- [N.J.S.A. 18A:64-12. Rights of counties as to number of pupils](18A-64-12.md) · 48 words
+- [N.J.S.A. 18A:64-13. Tuition fees](18A-64-13.md) · 72 words
+- [N.J.S.A. 18A:64-13.1. Definitions](18A-64-13.1.md) · 116 words
+- [N.J.S.A. 18A:64-13.2. Tuition-free job training courses](18A-64-13.2.md) · 109 words
+- [N.J.S.A. 18A:64-13.3. Eligibility for continued participation](18A-64-13.3.md) · 31 words
+- [N.J.S.A. 18A:64-13.4. Rules, regulations](18A-64-13.4.md) · 51 words
+- [N.J.S.A. 18A:64-14. Supplies; school fees](18A-64-14.md) · 55 words
+- [N.J.S.A. 18A:64-17. Work for students](18A-64-17.md) · 101 words
+- [N.J.S.A. 18A:64-18. Retention of revenue](18A-64-18.md) · 314 words
+- [N.J.S.A. 18A:64-18.1. Monthly installments](18A-64-18.1.md) · 77 words
+- [N.J.S.A. 18A:64-18.2. Investment procedure](18A-64-18.2.md) · 306 words
+- [N.J.S.A. 18A:64-18.3. Authorized investments](18A-64-18.3.md) · 110 words
+- [N.J.S.A. 18A:64-18.4. State Treasurer as custodian](18A-64-18.4.md) · 37 words
+- [N.J.S.A. 18A:64-18.5. Bank deposits made by State colleges, security](18A-64-18.5.md) · 325 words
+- [N.J.S.A. 18A:64-19. Repairs to buildings and furniture](18A-64-19.md) · 41 words
+- [N.J.S.A. 18A:64-20. Employment of professors, etc., continued; tenure rights, etc., preserved](18A-64-20.md) · 97 words
+- [N.J.S.A. 18A:64-21. Future professors, etc., to have similar tenure rights, etc](18A-64-21.md) · 68 words
+- [N.J.S.A. 18A:64-21.1. Negotiation authority unaffected](18A-64-21.1.md) · 74 words
+- [N.J.S.A. 18A:64-21.2. Professional positions](18A-64-21.2.md) · 122 words
+- [N.J.S.A. 18A:64-21.3. Jurisdiction removed](18A-64-21.3.md) · 26 words
+- [N.J.S.A. 18A:64-21.4. Employer-Employee Relations Act unaffected](18A-64-21.4.md) · 48 words
+- [N.J.S.A. 18A:64-21.5. Tenure, pension rights](18A-64-21.5.md) · 40 words
+- [N.J.S.A. 18A:64-21.6. Findings, declarations](18A-64-21.6.md) · 145 words
+- [N.J.S.A. 18A:64-21.7. Use of Kelsey building by Thomas A. Edison State College](18A-64-21.7.md) · 81 words
+- [N.J.S.A. 18A:64-21.8. Center for Career Relevant Education and Talent Evaluation of New Jersey, CreateNJ, Thomas Edison State University](18A-64-21.8.md) · 575 words
+- [N.J.S.A. 18A:64-26. Short title](18A-64-26.md) · 16 words
+- [N.J.S.A. 18A:64-27. Definitions](18A-64-27.md) · 45 words
+- [N.J.S.A. 18A:64-28. Number of organizations](18A-64-28.md) · 19 words
+- [N.J.S.A. 18A:64-29. Functions and operations](18A-64-29.md) · 66 words
+- [N.J.S.A. 18A:64-30. Powers](18A-64-30.md) · 55 words
+- [N.J.S.A. 18A:64-31. Board of directors; composition; terms; vacancies](18A-64-31.md) · 125 words
+- [N.J.S.A. 18A:64-32. Board of directors; conflict of interest; expenses](18A-64-32.md) · 71 words
+- [N.J.S.A. 18A:64-33. Board as public body; provisions governing](18A-64-33.md) · 37 words
+- [N.J.S.A. 18A:64-34. Bank accounts, purchases](18A-64-34.md) · 41 words
+- [N.J.S.A. 18A:64-35. Legal counsel](18A-64-35.md) · 17 words
+- [N.J.S.A. 18A:64-36. Acceptance of gifts](18A-64-36.md) · 34 words
+- [N.J.S.A. 18A:64-37. Annual budget; approval](18A-64-37.md) · 18 words
+- [N.J.S.A. 18A:64-38. Officers and employees; civil service](18A-64-38.md) · 61 words
+- [N.J.S.A. 18A:64-39. Colleges; leasing or renting of facilities](18A-64-39.md) · 31 words
+- [N.J.S.A. 18A:64-40. Commercial services on college campuses; self support; surplus funds](18A-64-40.md) · 57 words
+- [N.J.S.A. 18A:64-41. Expenses; liability in tort or contract](18A-64-41.md) · 37 words
+- [N.J.S.A. 18A:64-42. Financial standards](18A-64-42.md) · 167 words
+- [N.J.S.A. 18A:64-43. Certified public accountant](18A-64-43.md) · 57 words
+- [N.J.S.A. 18A:64-44. College student government association; compliance with act](18A-64-44.md) · 41 words
+- [N.J.S.A. 18A:64-45. New Jersey Association of State Colleges and Universities](18A-64-45.md) · 58 words
+- [N.J.S.A. 18A:64-46. Membership of association](18A-64-46.md) · 61 words
+- [N.J.S.A. 18A:64-47. Officers; rules](18A-64-47.md) · 19 words
+- [N.J.S.A. 18A:64-48. Powers, responsibilities of association](18A-64-48.md) · 164 words
+- [N.J.S.A. 18A:64-49. Executive director; duties, compensation](18A-64-49.md) · 52 words
+- [N.J.S.A. 18A:64-50. Purposes of association](18A-64-50.md) · 47 words
+- [N.J.S.A. 18A:64-51. Dues from member institutions](18A-64-51.md) · 98 words
+- [N.J.S.A. 18A:64-52. Short title](18A-64-52.md) · 15 words
+- [N.J.S.A. 18A:64-53. Definitions](18A-64-53.md) · 389 words
+- [N.J.S.A. 18A:64-54. Bid threshold](18A-64-54.md) · 425 words
+- [N.J.S.A. 18A:64-55. Public bidding required](18A-64-55.md) · 310 words
+- [N.J.S.A. 18A:64-56. Exceptions](18A-64-56.md) · 1,321 words
+- [N.J.S.A. 18A:64-57. Emergency procedures](18A-64-57.md) · 240 words
+- [N.J.S.A. 18A:64-58. Contract subdivision prohibited](18A-64-58.md) · 162 words
+- [N.J.S.A. 18A:64-59. Annual solicitation](18A-64-59.md) · 62 words
+- [N.J.S.A. 18A:64-60. State college purchases through State agency; procedure](18A-64-60.md) · 277 words
+- [N.J.S.A. 18A:64-60.1. State colleges may use electronic procurement processes](18A-64-60.1.md) · 48 words
+- [N.J.S.A. 18A:64-61. Joint action authorized](18A-64-61.md) · 65 words
+- [N.J.S.A. 18A:64-62. Contents of agreements](18A-64-62.md) · 95 words
+- [N.J.S.A. 18A:64-63. Subject to laws](18A-64-63.md) · 16 words
+- [N.J.S.A. 18A:64-63.1. State college, university authorized to participate in cooperative pricing system](18A-64-63.1.md) · 118 words
+- [N.J.S.A. 18A:64-64. Specification](18A-64-64.md) · 336 words
+- [N.J.S.A. 18A:64-65. Advertisement for bids; notice of revisions](18A-64-65.md) · 398 words
+- [N.J.S.A. 18A:64-66. Conformance to specifications](18A-64-66.md) · 34 words
+- [N.J.S.A. 18A:64-67. Guaranty](18A-64-67.md) · 195 words
+- [N.J.S.A. 18A:64-68. Provision of surety company bond, other security](18A-64-68.md) · 1,280 words
+- [N.J.S.A. 18A:64-69. Time limit, return of bid guaranty](18A-64-69.md) · 111 words
+- [N.J.S.A. 18A:64-70. Awards to responsible bidder whose bid is most advantageous](18A-64-70.md) · 256 words
+- [N.J.S.A. 18A:64-70.1. Disqualification of bidder, criteria](18A-64-70.1.md) · 635 words
+- [N.J.S.A. 18A:64-73. Liquidated damages](18A-64-73.md) · 48 words
+- [N.J.S.A. 18A:64-74. Building construction](18A-64-74.md) · 34 words
+- [N.J.S.A. 18A:64-75. Plans, specifications](18A-64-75.md) · 44 words
+- [N.J.S.A. 18A:64-76.1. Advertisements by contracting agent for bids; award of contracts](18A-64-76.1.md) · 412 words
+- [N.J.S.A. 18A:64-76.2. Methods of withholding of payment](18A-64-76.2.md) · 269 words
+- [N.J.S.A. 18A:64-76.3. Provision for partial payments](18A-64-76.3.md) · 72 words
+- [N.J.S.A. 18A:64-76.4. Withholding by State college pending completion of contract](18A-64-76.4.md) · 194 words
+- [N.J.S.A. 18A:64-76.5. Definitions](18A-64-76.5.md) · 437 words
+- [N.J.S.A. 18A:64-76.6. Entry into design-build contracts permitted](18A-64-76.6.md) · 266 words
+- [N.J.S.A. 18A:64-76.7. Procedures for awarding design-build contracts](18A-64-76.7.md) · 666 words
+- [N.J.S.A. 18A:64-76.8. Evaluation factors included in request for proposals](18A-64-76.8.md) · 195 words
+- [N.J.S.A. 18A:64-76.9. Inclusions in solicitations for design-build contract](18A-64-76.9.md) · 334 words
+- [N.J.S.A. 18A:64-76.10. Inclusions in design-build team](18A-64-76.10.md) · 284 words
+- [N.J.S.A. 18A:64-76.11. Submission of received proposals](18A-64-76.11.md) · 409 words
+- [N.J.S.A. 18A:64-76.12. Regulations](18A-64-76.12.md) · 100 words
+- [N.J.S.A. 18A:64-77. Deduction for costs of completion](18A-64-77.md) · 113 words
+- [N.J.S.A. 18A:64-78. Sale of surplus personal property](18A-64-78.md) · 421 words
+- [N.J.S.A. 18A:64-79. Multi-year contracts](18A-64-79.md) · 495 words
+- [N.J.S.A. 18A:64-81. Immunity](18A-64-81.md) · 50 words
+- [N.J.S.A. 18A:64-82. Indemnification agreement](18A-64-82.md) · 104 words
+- [N.J.S.A. 18A:64-83. Validation](18A-64-83.md) · 59 words
+- [N.J.S.A. 18A:64-84. Consultation with employee representatives](18A-64-84.md) · 79 words
+- [N.J.S.A. 18A:64-85. State, county college may enter into certain contracts with a private entity](18A-64-85.md) · 3,913 words
+- [N.J.S.A. 18A:64-85.1. State college, compliance; report of false certification](18A-64-85.1.md) · 188 words
+- [N.J.S.A. 18A:64-86. Definitions, State college risk management groups, joint liability funds](18A-64-86.md) · 377 words
+- [N.J.S.A. 18A:64-87. State college authorized, insure, contract, provide, certain insurable interests](18A-64-87.md) · 151 words
+- [N.J.S.A. 18A:64-88. State college risk management group, formation, membership](18A-64-88.md) · 354 words
+- [N.J.S.A. 18A:64-89. State college risk management group, bylaws](18A-64-89.md) · 503 words
+- [N.J.S.A. 18A:64-90. State college risk management group, board of trustees](18A-64-90.md) · 193 words
+- [N.J.S.A. 18A:64-91. Bylaws required, functioning; annual report](18A-64-91.md) · 304 words
+- [N.J.S.A. 18A:64-92. Appropriation, payment, funds, premiums](18A-64-92.md) · 62 words
+- [N.J.S.A. 18A:64-93. Rules, regulations](18A-64-93.md) · 66 words
+- [N.J.S.A. 18A:64-94. Findings, declarations relative to the New Jersey Civic Information Consortium](18A-64-94.md) · 291 words
+- [N.J.S.A. 18A:64-95. Definitions relative to the New Jersey Civic Information Consortium](18A-64-95.md) · 137 words
+- [N.J.S.A. 18A:64-96. New Jersey Civic Information Consortium](18A-64-96.md) · 232 words
+- [N.J.S.A. 18A:64-97. Board of directors](18A-64-97.md) · 421 words
+- [N.J.S.A. 18A:64-98. Executive director](18A-64-98.md) · 143 words
+- [N.J.S.A. 18A:64-99. Collaboration among member universities](18A-64-99.md) · 78 words
+- [N.J.S.A. 18A:64-100. Eligibility for grants; project goals](18A-64-100.md) · 338 words
+- [N.J.S.A. 18A:64-101. Grant agreement](18A-64-101.md) · 170 words
+- [N.J.S.A. 18A:64-102. Annual report to Governor, Legislature; public hearings](18A-64-102.md) · 205 words

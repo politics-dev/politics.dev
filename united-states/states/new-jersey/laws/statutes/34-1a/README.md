@@ -1,0 +1,115 @@
+# N.J.S.A. 34:1A
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 1A. Code id: `us-nj/statutes`. 111 sections, 23,597 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:1A-1. Department of Labor and Industry established; "department" defined](34-1A-1.md) · 49 words
+- [N.J.S.A. 34:1A-1.1. Change of name of department of labor and industry to department of labor](34-1A-1.1.md) · 70 words
+- [N.J.S.A. 34:1A-1.2. Department of Labor and Workforce Development; reference](34-1A-1.2.md) · 69 words
+- [N.J.S.A. 34:1A-1.3. Transfer of workforce development programs from DHS](34-1A-1.3.md) · 319 words
+- [N.J.S.A. 34:1A-1.4. New Jersey Youth Corps transferred](34-1A-1.4.md) · 117 words
+- [N.J.S.A. 34:1A-1.5. Certain powers, functions, duties of DOE transferred](34-1A-1.5.md) · 180 words
+- [N.J.S.A. 34:1A-1.6. Construction of act relative to Civil Service tenure, rights, protection](34-1A-1.6.md) · 361 words
+- [N.J.S.A. 34:1A-1.7. Short title](34-1A-1.7.md) · 15 words
+- [N.J.S.A. 34:1A-1.8. Requirements for job training counselors for victims of domestic violence](34-1A-1.8.md) · 493 words
+- [N.J.S.A. 34:1A-1.9. Rules, regulations](34-1A-1.9.md) · 60 words
+- [N.J.S.A. 34:1A-1.10. Credentials Review Board established](34-1A-1.10.md) · 128 words
+- [N.J.S.A. 34:1A-1.11. Definitions relative to suspension, revocation of certain employer licenses](34-1A-1.11.md) · 351 words
+- [N.J.S.A. 34:1A-1.12. Commissioner; actions relative to employer violations](34-1A-1.12.md) · 1,652 words
+- [N.J.S.A. 34:1A-1.13. Presumption of successor firm](34-1A-1.13.md) · 106 words
+- [N.J.S.A. 34:1A-1.14. Notification of employer responsibility relative to record maintenance](34-1A-1.14.md) · 472 words
+- [N.J.S.A. 34:1A-1.15. Provision of information relative to certain employee leave and benefit rights](34-1A-1.15.md) · 351 words
+- [N.J.S.A. 34:1A-1.16. Definitions, publishing of violators of State wage, benefit, and tax laws](34-1A-1.16.md) · 858 words
+- [N.J.S.A. 34:1A-1.17. Entrance into place of business, employment; stop-work order](34-1A-1.17.md) · 1,398 words
+- [N.J.S.A. 34:1A-1.18. Violations concerning misclassification of employees; penalties](34-1A-1.18.md) · 604 words
+- [N.J.S.A. 34:1A-1.19. Post notices about misclassification](34-1A-1.19.md) · 371 words
+- [N.J.S.A. 34:1A-1.20. Information regarding worker misclassification](34-1A-1.20.md) · 131 words
+- [N.J.S.A. 34:1A-1.20a. Employer disclosure of immigration status to conceal violation of State wage, benefit, tax laws, prohibited; penalties](34-1A-1.20a.md) · 572 words
+- [N.J.S.A. 34:1A-1.21. Findings, declarations](34-1A-1.21.md) · 307 words
+- [N.J.S.A. 34:1A-1.22. Task Force to Promote the Employment by State Agencies of People with Disabilities](34-1A-1.22.md) · 329 words
+- [N.J.S.A. 34:1A-1.23. Purpose of task force](34-1A-1.23.md) · 222 words
+- [N.J.S.A. 34:1A-2. Commissioner of Labor and Industry; head of department; appointment; term; salary](34-1A-2.md) · 92 words
+- [N.J.S.A. 34:1A-3. Duties of Commissioner](34-1A-3.md) · 293 words
+- [N.J.S.A. 34:1A-3.1. Job training programs](34-1A-3.1.md) · 48 words
+- [N.J.S.A. 34:1A-4. Delegation of powers by commissioner](34-1A-4.md) · 69 words
+- [N.J.S.A. 34:1A-5. Divisions in Department](34-1A-5.md) · 26 words
+- [N.J.S.A. 34:1A-5.1. Reference to division of workmen's compensation to mean and refer to division of workers' compensation](34-1A-5.1.md) · 61 words
+- [N.J.S.A. 34:1A-6. Powers and duties of existing Department of Labor, of Commissioner of Labor and of Unemployment Compensation Commission transferred](34-1A-6.md) · 68 words
+- [N.J.S.A. 34:1A-7. Division of Labor to perform duties transferred exclusive of those administered through workmen's compensation bureau and those performed under chapter fifteen of Title 34](34-1A-7.md) · 96 words
+- [N.J.S.A. 34:1A-7.1. Orientation program to educate employers about wage and hour laws, etc](34-1A-7.1.md) · 56 words
+- [N.J.S.A. 34:1A-8. Director of Division of Labor](34-1A-8.md) · 114 words
+- [N.J.S.A. 34:1A-9. Bureau of migrant labor; transfer of functions, powers and duties to](34-1A-9.md) · 55 words
+- [N.J.S.A. 34:1A-10. Organization of existing Department of Labor continued; divisions constituted bureaus; deputy directors](34-1A-10.md) · 87 words
+- [N.J.S.A. 34:1A-11. Division of Workmen's Compensation; powers and duties](34-1A-11.md) · 119 words
+- [N.J.S.A. 34:1A-12. Division of Workmen's Compensation; officials and employees in Division; director; powers and duties](34-1A-12.md) · 294 words
+- [N.J.S.A. 34:1A-12.1. Director and each judge of compensation to be attorneys](34-1A-12.1.md) · 23 words
+- [N.J.S.A. 34:1A-12.2. Referee, qualifications of](34-1A-12.2.md) · 86 words
+- [N.J.S.A. 34:1A-12.3. Continuation of deputy directors as judges of compensation](34-1A-12.3.md) · 25 words
+- [N.J.S.A. 34:1A-12.4. Director of Division of Worker's Compensation; duties](34-1A-12.4.md) · 276 words
+- [N.J.S.A. 34:1A-13. Organization of existing workmen's compensation bureau continued](34-1A-13.md) · 46 words
+- [N.J.S.A. 34:1A-14. Powers and duties of the Unemployment Compensation Commission assigned to Division of Employment Security](34-1A-14.md) · 52 words
+- [N.J.S.A. 34:1A-15. Director of division of Employment Security](34-1A-15.md) · 115 words
+- [N.J.S.A. 34:1A-15.1. Director of Division of Employment Services; duties](34-1A-15.1.md) · 329 words
+- [N.J.S.A. 34:1A-15.2. Director of the Division of Unemployment and Temporary Disability Insurance; duties](34-1A-15.2.md) · 332 words
+- [N.J.S.A. 34:1A-17. Powers and duties of Employment Security Council](34-1A-17.md) · 189 words
+- [N.J.S.A. 34:1A-18. Advisory Council on Disability Benefits in Division of Employment Security; powers](34-1A-18.md) · 108 words
+- [N.J.S.A. 34:1A-19. Board of Review in Division of Employment Security](34-1A-19.md) · 318 words
+- [N.J.S.A. 34:1A-20. Appeal tribunals; membership; compensation; disqualification for interest; alternates; disputed benefit claims](34-1A-20.md) · 249 words
+- [N.J.S.A. 34:1A-21. Organization of existing Unemployment Compensation Commission continued; divisions constituted bureaus](34-1A-21.md) · 68 words
+- [N.J.S.A. 34:1A-23. New Jersey State Board of Mediation transferred to Department of Labor and Industry; removal of members](34-1A-23.md) · 110 words
+- [N.J.S.A. 34:1A-24. Directors of divisions; unclassified service of civil service; removal; vacancies](34-1A-24.md) · 70 words
+- [N.J.S.A. 34:1A-25. Appropriations transferred](34-1A-25.md) · 88 words
+- [N.J.S.A. 34:1A-26. Employees; transfer](34-1A-26.md) · 98 words
+- [N.J.S.A. 34:1A-27. Civil service, pension and retirement rights not affected](34-1A-27.md) · 71 words
+- [N.J.S.A. 34:1A-28. Files, books, records and property transferred](34-1A-28.md) · 75 words
+- [N.J.S.A. 34:1A-29. Orders, rules and regulations continued](34-1A-29.md) · 74 words
+- [N.J.S.A. 34:1A-30. Pending actions or proceedings; orders or recommendations not affected](34-1A-30.md) · 216 words
+- [N.J.S.A. 34:1A-31. Commissions and offices abolished](34-1A-31.md) · 60 words
+- [N.J.S.A. 34:1A-32. Definition of terms referred to in laws, contracts or documents](34-1A-32.md) · 557 words
+- [N.J.S.A. 34:1A-33. Repeal](34-1A-33.md) · 24 words
+- [N.J.S.A. 34:1A-34. Short title](34-1A-34.md) · 20 words
+- [N.J.S.A. 34:1A-35. Effective date](34-1A-35.md) · 40 words
+- [N.J.S.A. 34:1A-36. State Apprenticeship Council](34-1A-36.md) · 259 words
+- [N.J.S.A. 34:1A-37. Personnel](34-1A-37.md) · 244 words
+- [N.J.S.A. 34:1A-38. Related and supplemental instruction](34-1A-38.md) · 91 words
+- [N.J.S.A. 34:1A-39. Local, regional and State joint apprenticeship committees](34-1A-39.md) · 213 words
+- [N.J.S.A. 34:1A-40. Standards for apprenticeship agreements](34-1A-40.md) · 303 words
+- [N.J.S.A. 34:1A-41. Apprenticeship agreements](34-1A-41.md) · 71 words
+- [N.J.S.A. 34:1A-42. Limitation](34-1A-42.md) · 30 words
+- [N.J.S.A. 34:1A-43. Separability](34-1A-43.md) · 39 words
+- [N.J.S.A. 34:1A-44. Effective date](34-1A-44.md) · 13 words
+- [N.J.S.A. 34:1A-45. Short title](34-1A-45.md) · 17 words
+- [N.J.S.A. 34:1A-46. Legislative findings and declarations](34-1A-46.md) · 424 words
+- [N.J.S.A. 34:1A-47. Definitions](34-1A-47.md) · 150 words
+- [N.J.S.A. 34:1A-48. Division of Travel and Tourism; establishment; director; appointment](34-1A-48.md) · 146 words
+- [N.J.S.A. 34:1A-48.1. Division of Travel and Tourism transferred to the Department of State](34-1A-48.1.md) · 138 words
+- [N.J.S.A. 34:1A-49. Transfer of functions, power and duties of office of tourism and promotion to division of travel and tourism](34-1A-49.md) · 37 words
+- [N.J.S.A. 34:1A-50. Transfer made in accordance with State Agency Transfer Act](34-1A-50.md) · 24 words
+- [N.J.S.A. 34:1A-51. New Jersey Tourism Policy Council](34-1A-51.md) · 789 words
+- [N.J.S.A. 34:1A-52. Master plan; contents](34-1A-52.md) · 230 words
+- [N.J.S.A. 34:1A-52.1. New Jersey Governor's Cup Hydrofest Series; designated](34-1A-52.1.md) · 20 words
+- [N.J.S.A. 34:1A-52.2. Designation of trophy, commendation](34-1A-52.2.md) · 36 words
+- [N.J.S.A. 34:1A-52.3. Annual award](34-1A-52.3.md) · 24 words
+- [N.J.S.A. 34:1A-53. Powers and duties of division](34-1A-53.md) · 423 words
+- [N.J.S.A. 34:1A-53.1. Reports required from division](34-1A-53.1.md) · 448 words
+- [N.J.S.A. 34:1A-53.2. Statewide 9/11 Memorial Registry](34-1A-53.2.md) · 285 words
+- [N.J.S.A. 34:1A-53.3. Publication of information on farm-to-table restaurants on Division of Travel and Tourism website](34-1A-53.3.md) · 143 words
+- [N.J.S.A. 34:1A-53.4. "Agritourism Fund" established; definition](34-1A-53.4.md) · 188 words
+- [N.J.S.A. 34:1A-53.5. Division of Travel and Tourism, re-draw State tourism map, Central Jersey region](34-1A-53.5.md) · 85 words
+- [N.J.S.A. 34:1A-53.6. New Jersey Film Trail established](34-1A-53.6.md) · 184 words
+- [N.J.S.A. 34:1A-53.7. Internet website to be developed and maintained](34-1A-53.7.md) · 294 words
+- [N.J.S.A. 34:1A-54. Duties of council](34-1A-54.md) · 315 words
+- [N.J.S.A. 34:1A-55. Severability](34-1A-55.md) · 62 words
+- [N.J.S.A. 34:1A-56. Repealer](34-1A-56.md) · 20 words
+- [N.J.S.A. 34:1A-69.1. Immunity from liability for injury caused by product or invention fostered or advanced by L.1977, c. 429](34-1A-69.1.md) · 62 words
+- [N.J.S.A. 34:1A-69.2. Nonliability for debts, claims, obligations or judgments incurred by or asserted against party to agreements under L.1977, c. 429](34-1A-69.2.md) · 50 words
+- [N.J.S.A. 34:1A-69.3. Short title](34-1A-69.3.md) · 18 words
+- [N.J.S.A. 34:1A-70. Legislative findings and declarations](34-1A-70.md) · 125 words
+- [N.J.S.A. 34:1A-71. Short title](34-1A-71.md) · 17 words
+- [N.J.S.A. 34:1A-72. Demonstration projects to transport persons to job sites, interviews and training; funding](34-1A-72.md) · 67 words
+- [N.J.S.A. 34:1A-73. Standards for allocation of funds](34-1A-73.md) · 56 words
+- [N.J.S.A. 34:1A-74. Authorized intra-state services](34-1A-74.md) · 84 words
+- [N.J.S.A. 34:1A-75. Rules and regulations](34-1A-75.md) · 15 words
+- [N.J.S.A. 34:1A-85. Definitions relative to State's workforce investment system](34-1A-85.md) · 839 words
+- [N.J.S.A. 34:1A-86. Center for Occupational Employment Information](34-1A-86.md) · 1,014 words
+- [N.J.S.A. 34:1A-87. Steering committee to manage center](34-1A-87.md) · 142 words
+- [N.J.S.A. 34:1A-88. Authority to access files, records](34-1A-88.md) · 581 words

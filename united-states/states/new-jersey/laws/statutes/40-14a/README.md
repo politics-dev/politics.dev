@@ -1,0 +1,64 @@
+# N.J.S.A. 40:14A
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 14A. Code id: `us-nj/statutes`. 60 sections, 28,600 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:14A-1. Citation of act](40-14A-1.md) · 14 words
+- [N.J.S.A. 40:14A-2. Declaration of policy; purpose](40-14A-2.md) · 309 words
+- [N.J.S.A. 40:14A-3. Definitions](40-14A-3.md) · 1,024 words
+- [N.J.S.A. 40:14A-4. Creation of sewerage authorities](40-14A-4.md) · 4,602 words
+- [N.J.S.A. 40:14A-4.1. Name change to water reclamation authority, permitted](40-14A-4.1.md) · 73 words
+- [N.J.S.A. 40:14A-4.2. Provisions relative to budget of certain regional sewerage authorities](40-14A-4.2.md) · 871 words
+- [N.J.S.A. 40:14A-5. Powers of sewerage authority](40-14A-5.md) · 1,463 words
+- [N.J.S.A. 40:14A-6. Sewers; acquisition; operation](40-14A-6.md) · 231 words
+- [N.J.S.A. 40:14A-7. Sewerage authority a public body corporate; powers](40-14A-7.md) · 878 words
+- [N.J.S.A. 40:14A-7.1. Audit of accounts of sewerage authority annually; filing](40-14A-7.1.md) · 122 words
+- [N.J.S.A. 40:14A-7.2. Certified copies of bond resolutions and proceedings; filing](40-14A-7.2.md) · 47 words
+- [N.J.S.A. 40:14A-7.3. Interest on deposits with sewerage authorities](40-14A-7.3.md) · 322 words
+- [N.J.S.A. 40:14A-7.4. Service charge by sewerage authority for returned check](40-14A-7.4.md) · 147 words
+- [N.J.S.A. 40:14A-8. Service charges authorized; public notice, adjustments](40-14A-8.md) · 1,367 words
+- [N.J.S.A. 40:14A-8a. Sewerage authority may charge additional fees under certain circumstances](40-14A-8a.md) · 282 words
+- [N.J.S.A. 40:14A-8.1. Definitions; host community benefit](40-14A-8.1.md) · 568 words
+- [N.J.S.A. 40:14A-8.2. Rates or schedules established by sewerage authority](40-14A-8.2.md) · 417 words
+- [N.J.S.A. 40:14A-8.3. Reduction in fees by sewerage authority for certain affordable housing projects](40-14A-8.3.md) · 334 words
+- [N.J.S.A. 40:14A-8.4. Credit provided by sewerage authority for damage caused by catastrophic event](40-14A-8.4.md) · 285 words
+- [N.J.S.A. 40:14A-8.5. Sewerage authority may provide a credit for certain fees](40-14A-8.5.md) · 506 words
+- [N.J.S.A. 40:14A-9. Appropriations by local unit to sewerage authority; construction, financing and operation of sewage facilities by local unit](40-14A-9.md) · 211 words
+- [N.J.S.A. 40:14A-10. Bonds; issuance authorized](40-14A-10.md) · 115 words
+- [N.J.S.A. 40:14A-11. Resolution for issuance of bonds; ordinance; sale of bonds](40-14A-11.md) · 675 words
+- [N.J.S.A. 40:14A-12. Funding or refunding bonds](40-14A-12.md) · 307 words
+- [N.J.S.A. 40:14A-13. Interim certificates or bonds](40-14A-13.md) · 90 words
+- [N.J.S.A. 40:14A-14. Filing copy of bond resolution; publication of notice; objections](40-14A-14.md) · 284 words
+- [N.J.S.A. 40:14A-15. Negotiability of bonds](40-14A-15.md) · 93 words
+- [N.J.S.A. 40:14A-16. Provisions authorized in bond resolution](40-14A-16.md) · 797 words
+- [N.J.S.A. 40:14A-17. Series of bonds; default; trustee for holders](40-14A-17.md) · 615 words
+- [N.J.S.A. 40:14A-18. Receiver; powers](40-14A-18.md) · 236 words
+- [N.J.S.A. 40:14A-19. Liability on bonds; exemptions](40-14A-19.md) · 152 words
+- [N.J.S.A. 40:14A-20. Real property; acquisition](40-14A-20.md) · 1,691 words
+- [N.J.S.A. 40:14A-21. Interest on service charges; liens; enforcement](40-14A-21.md) · 1,046 words
+- [N.J.S.A. 40:14A-22. Sale or lease of property by county or municipality to sewerage authority](40-14A-22.md) · 263 words
+- [N.J.S.A. 40:14A-23. Contracts for collection, treatment or disposal of sewage; powers of sewage authority](40-14A-23.md) · 1,053 words
+- [N.J.S.A. 40:14A-24. Sewage and industrial wastes](40-14A-24.md) · 206 words
+- [N.J.S.A. 40:14A-25. Connections with existing drains and pumping stations](40-14A-25.md) · 169 words
+- [N.J.S.A. 40:14A-26. Connections with drains serving county and other property; service charges](40-14A-26.md) · 558 words
+- [N.J.S.A. 40:14A-27. Mortgage or sale of property of authority; limitations; exemption](40-14A-27.md) · 157 words
+- [N.J.S.A. 40:14A-28. Pollution prohibited; prevention of violations](40-14A-28.md) · 288 words
+- [N.J.S.A. 40:14A-29. Construction of other disposal plants prohibited](40-14A-29.md) · 65 words
+- [N.J.S.A. 40:14A-30. Investments in sewerage authority bonds authorized](40-14A-30.md) · 106 words
+- [N.J.S.A. 40:14A-31. Taxation exemption](40-14A-31.md) · 142 words
+- [N.J.S.A. 40:14A-31.1. Eligibility for annual host municipality benefit; calculation](40-14A-31.1.md) · 166 words
+- [N.J.S.A. 40:14A-31.2. Payment of benefit](40-14A-31.2.md) · 253 words
+- [N.J.S.A. 40:14A-31.3. Benefit constitutes personal obligation of authority](40-14A-31.3.md) · 33 words
+- [N.J.S.A. 40:14A-32. Pledge of State to bondholders](40-14A-32.md) · 183 words
+- [N.J.S.A. 40:14A-33. Depositary bonds required of banking institutions](40-14A-33.md) · 250 words
+- [N.J.S.A. 40:14A-34. Repeal section](40-14A-34.md) · 23 words
+- [N.J.S.A. 40:14A-35. Liberal construction, independent authority; exceptions](40-14A-35.md) · 77 words
+- [N.J.S.A. 40:14A-36. Jurisdiction, rights of State agencies unaffected](40-14A-36.md) · 76 words
+- [N.J.S.A. 40:14A-37. Severability clause](40-14A-37.md) · 114 words
+- [N.J.S.A. 40:14A-38. Findings, declarations relative to utility improvements for sewers](40-14A-38.md) · 136 words
+- [N.J.S.A. 40:14A-39. Definitions relative to utility improvements for sewers](40-14A-39.md) · 176 words
+- [N.J.S.A. 40:14A-40. Conditions of final site plan approval](40-14A-40.md) · 1,548 words
+- [N.J.S.A. 40:14A-41. Payments to professionals for services rendered to sewerage authority](40-14A-41.md) · 1,303 words
+- [N.J.S.A. 40:14A-42. Maintenance, performance guarantee; cash requirement](40-14A-42.md) · 66 words
+- [N.J.S.A. 40:14A-43. Disputes by applicant of charges made by professional; appeal](40-14A-43.md) · 768 words
+- [N.J.S.A. 40:14A-44. Estimate of cost of installation of improvements](40-14A-44.md) · 91 words
+- [N.J.S.A. 40:14A-45. Acceptance of performance, maintenance guarantee which is irrevocable letter of credit](40-14A-45.md) · 156 words

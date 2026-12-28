@@ -1,0 +1,41 @@
+# N.J.S.A. 26:2B
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 2B. Code id: `us-nj/statutes`. 37 sections, 10,390 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:2B-6. Commission on Alcoholism and Promotion of Temperance abolished](26-2B-6.md) · 76 words
+- [N.J.S.A. 26:2B-7. Public policy](26-2B-7.md) · 56 words
+- [N.J.S.A. 26:2B-8. Definitions](26-2B-8.md) · 416 words
+- [N.J.S.A. 26:2B-9. Division of alcoholism](26-2B-9.md) · 332 words
+- [N.J.S.A. 26:2B-9.1. Transfer of bureau of alcohol countermeasures in division of motor vehicles in department of law and public safety to division of alcoholism](26-2B-9.1.md) · 43 words
+- [N.J.S.A. 26:2B-9.2. "Alcohol Treatment Programs Fund."](26-2B-9.2.md) · 209 words
+- [N.J.S.A. 26:2B-9.3. Regulations](26-2B-9.3.md) · 89 words
+- [N.J.S.A. 26:2B-11. Comprehensive State plan for treatment](26-2B-11.md) · 170 words
+- [N.J.S.A. 26:2B-12. Program for treatment; facilities; services; annual list; publication](26-2B-12.md) · 399 words
+- [N.J.S.A. 26:2B-13. Powers of department](26-2B-13.md) · 682 words
+- [N.J.S.A. 26:2B-14. Facilities; license; rules and regulations; filing information; refusal to grant, suspension, revocation, limitation or restriction; hearing; grounds; violations; penalties; inspection; admission of patients](26-2B-14.md) · 1,117 words
+- [N.J.S.A. 26:2B-15. Procedures for admission, treatment at a facility](26-2B-15.md) · 813 words
+- [N.J.S.A. 26:2B-16. Person intoxicated in public place; assistance to facility; determination of intoxication](26-2B-16.md) · 327 words
+- [N.J.S.A. 26:2B-17. Procedure for individuals arrested for violation of municipal ordinance, disorderly persons offense](26-2B-17.md) · 1,592 words
+- [N.J.S.A. 26:2B-18. Person under treatment at facility; subjection to supervisory powers of administrator](26-2B-18.md) · 28 words
+- [N.J.S.A. 26:2B-19. Rights of juveniles](26-2B-19.md) · 23 words
+- [N.J.S.A. 26:2B-20. Records; confidentiality; rights of patients](26-2B-20.md) · 197 words
+- [N.J.S.A. 26:2B-21. Rights of person who received treatment at facility; person with an alcohol use disorder](26-2B-21.md) · 74 words
+- [N.J.S.A. 26:2B-22. Service forces to assist police](26-2B-22.md) · 82 words
+- [N.J.S.A. 26:2B-23. Program of education; services of division](26-2B-23.md) · 124 words
+- [N.J.S.A. 26:2B-24. Tests for alcohol; written manual; collection of data](26-2B-24.md) · 293 words
+- [N.J.S.A. 26:2B-25. Review of laws and regulations on manufacture, sale and consumption of alcoholic beverages; report](26-2B-25.md) · 134 words
+- [N.J.S.A. 26:2B-26. Laws, ordinances or regulations of local government on public intoxication or inconsistent with act; prohibition; exemptions](26-2B-26.md) · 104 words
+- [N.J.S.A. 26:2B-27. Department of Health designated](26-2B-27.md) · 74 words
+- [N.J.S.A. 26:2B-28. Transfer of property, moneys, obligations, and officers and employees under prior law to division; retention of supervisory powers by department](26-2B-28.md) · 531 words
+- [N.J.S.A. 26:2B-29. Repeal and prohibition of ordinance, resolution or other legislation on offense of public intoxication](26-2B-29.md) · 48 words
+- [N.J.S.A. 26:2B-30. Severability](26-2B-30.md) · 56 words
+- [N.J.S.A. 26:2B-31. Short title](26-2B-31.md) · 19 words
+- [N.J.S.A. 26:2B-32. Fund established](26-2B-32.md) · 210 words
+- [N.J.S.A. 26:2B-33. Plan for community services](26-2B-33.md) · 897 words
+- [N.J.S.A. 26:2B-34. Allotment formula](26-2B-34.md) · 272 words
+- [N.J.S.A. 26:2B-35. Distribution of enforcement moneys](26-2B-35.md) · 406 words
+- [N.J.S.A. 26:2B-36. Findings, declarations relative to alcoholism, drug abuse among the deaf, hard of hearing, disabled](26-2B-36.md) · 158 words
+- [N.J.S.A. 26:2B-37. "Substance Use Disorder Program for the Deaf, Hard of Hearing and Disabled."](26-2B-37.md) · 72 words
+- [N.J.S.A. 26:2B-38. Program contents](26-2B-38.md) · 71 words
+- [N.J.S.A. 26:2B-39. Rules, regulations](26-2B-39.md) · 28 words
+- [N.J.S.A. 26:2B-40. Licensing for certain residential drug treatment programs; rules, regulations](26-2B-40.md) · 168 words

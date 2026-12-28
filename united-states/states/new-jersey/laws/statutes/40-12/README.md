@@ -1,0 +1,41 @@
+# N.J.S.A. 40:12
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 12. Code id: `us-nj/statutes`. 37 sections, 9,114 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:12-1. Board of recreation commissioners; appointment, terms](40-12-1.md) · 565 words
+- [N.J.S.A. 40:12-1.1. Appointment of alternate members to local boards of recreation commissioners](40-12-1.1.md) · 246 words
+- [N.J.S.A. 40:12-2. Additional commissioners in certain municipalities](40-12-2.md) · 106 words
+- [N.J.S.A. 40:12-3. Acquisition of property; costs estimated and determined](40-12-3.md) · 210 words
+- [N.J.S.A. 40:12-4. Acquisition of property; authorization; condemnation](40-12-4.md) · 260 words
+- [N.J.S.A. 40:12-5. Games and exhibitions; admission fee; no charge for children](40-12-5.md) · 237 words
+- [N.J.S.A. 40:12-6. Powers of board of recreation commissioners](40-12-6.md) · 182 words
+- [N.J.S.A. 40:12-7. Appropriation for current expenses; office](40-12-7.md) · 86 words
+- [N.J.S.A. 40:12-8. Costs and expenses; bonds; special fund](40-12-8.md) · 157 words
+- [N.J.S.A. 40:12-9. Joint actions](40-12-9.md) · 136 words
+- [N.J.S.A. 40:12-14. Joint municipal action](40-12-14.md) · 29 words
+- [N.J.S.A. 40:12-15. Forest reserve as public park](40-12-15.md) · 77 words
+- [N.J.S.A. 40:12-15.1. Definitions relative to recreation, conservation, floodplain protection, farmland, and historic preservation](40-12-15.1.md) · 547 words · featured: Municipal and county open space trust funds
+- [N.J.S.A. 40:12-15.2. Submission by county of proposition authorizing annual levy](40-12-15.2.md) · 855 words · featured: Municipal and county open space trust funds
+- [N.J.S.A. 40:12-15.3. Propositions deemed approved by voters of county](40-12-15.3.md) · 794 words · featured: Municipal and county open space trust funds
+- [N.J.S.A. 40:12-15.4. Lands acquired by county held in trust](40-12-15.4.md) · 270 words · featured: Municipal and county open space trust funds
+- [N.J.S.A. 40:12-15.5. Apportionment by county of amounts raised by taxation](40-12-15.5.md) · 81 words · featured: Municipal and county open space trust funds
+- [N.J.S.A. 40:12-15.6. Adoption by county of resolution authorizing distribution of monies](40-12-15.6.md) · 451 words · featured: Municipal and county open space trust funds
+- [N.J.S.A. 40:12-15.7. Submission by municipality of proposition authorizing annual levy](40-12-15.7.md) · 681 words · featured: Municipal and county open space trust funds
+- [N.J.S.A. 40:12-15.8. Propositions deemed approved by voters of municipality](40-12-15.8.md) · 168 words · featured: Municipal and county open space trust funds
+- [N.J.S.A. 40:12-15.9. Lands acquired by municipality held in trust](40-12-15.9.md) · 263 words · featured: Municipal and county open space trust funds
+- [N.J.S.A. 40:12-15.10. Agreement with charitable conservancy, non-profit organization](40-12-15.10.md) · 186 words
+- [N.J.S.A. 40:12-15.11. Definitions](40-12-15.11.md) · 170 words
+- [N.J.S.A. 40:12-15.12. Proposition authorizing levy to support arts and culture](40-12-15.12.md) · 469 words
+- [N.J.S.A. 40:12-15.13. Local arts council](40-12-15.13.md) · 123 words
+- [N.J.S.A. 40:12-16.1. Adoption of prioritized list of eligible farmland](40-12-16.1.md) · 160 words
+- [N.J.S.A. 40:12-20. Findings, declarations relative to county, municipal parks](40-12-20.md) · 240 words
+- [N.J.S.A. 40:12-21. Definitions relative to county, municipal parks](40-12-21.md) · 188 words
+- [N.J.S.A. 40:12-22. Agreements to provide for maintenance, operation or improvement](40-12-22.md) · 217 words
+- [N.J.S.A. 40:12-23. Provision of equipment, materials, supplies, services](40-12-23.md) · 57 words
+- [N.J.S.A. 40:12-24. Advertising, promotion](40-12-24.md) · 27 words
+- [N.J.S.A. 40:12-25. Public recognition of participating entity](40-12-25.md) · 141 words
+- [N.J.S.A. 40:12-26. No liability in civil actions, insurance](40-12-26.md) · 288 words
+- [N.J.S.A. 40:12-27. Participating entity, not public, State employees](40-12-27.md) · 68 words
+- [N.J.S.A. 40:12-28. Applicable laws, regulations](40-12-28.md) · 90 words
+- [N.J.S.A. 40:12-29. Donations, solicitation authorized](40-12-29.md) · 143 words
+- [N.J.S.A. 40:12-30. County receiving funding required to create completely inclusive playground](40-12-30.md) · 146 words

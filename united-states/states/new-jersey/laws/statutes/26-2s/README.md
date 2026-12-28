@@ -1,0 +1,72 @@
+# N.J.S.A. 26:2S
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 2S. Code id: `us-nj/statutes`. 68 sections, 17,218 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:2S-1. Short title](26-2S-1.md) · 16 words
+- [N.J.S.A. 26:2S-2. Definitions relative to health care quality](26-2S-2.md) · 765 words
+- [N.J.S.A. 26:2S-3. Form to be filed by carrier; minimum information required](26-2S-3.md) · 369 words
+- [N.J.S.A. 26:2S-3.1. Short title](26-2S-3.1.md) · 20 words
+- [N.J.S.A. 26:2S-3.2. Definitions](26-2S-3.2.md) · 343 words
+- [N.J.S.A. 26:2S-3.3. Requirements for carriers and third-party administrators](26-2S-3.3.md) · 398 words
+- [N.J.S.A. 26:2S-4. Disclosure of terms and conditions in writing to subscriber](26-2S-4.md) · 445 words
+- [N.J.S.A. 26:2S-5. Additional disclosure requirements](26-2S-5.md) · 462 words
+- [N.J.S.A. 26:2S-5.1. Health insurance carriers to provide organ, tissue donation information to subscribers](26-2S-5.1.md) · 93 words
+- [N.J.S.A. 26:2S-6. Designation of licensed physician as medical director for managed care](26-2S-6.md) · 390 words
+- [N.J.S.A. 26:2S-6.1. Managed care plan to pay full contractual rate to out-of-network provider, direct payments, certain circumstances](26-2S-6.1.md) · 369 words
+- [N.J.S.A. 26:2S-6.2. Waiver of health insurance copayments for certain active duty military and their families](26-2S-6.2.md) · 160 words
+- [N.J.S.A. 26:2S-7. Review of application for participation](26-2S-7.md) · 49 words
+- [N.J.S.A. 26:2S-7.1. Universal application for credentialing physicians for a carrier's provider network](26-2S-7.1.md) · 269 words
+- [N.J.S.A. 26:2S-7.2. Acceptance of application by carriers](26-2S-7.2.md) · 128 words
+- [N.J.S.A. 26:2S-7.3. Rules, regulations](26-2S-7.3.md) · 41 words
+- [N.J.S.A. 26:2S-8. Establishment of policy governing removal of health care providers](26-2S-8.md) · 384 words
+- [N.J.S.A. 26:2S-9. Contract terms concerning appropriate medical care](26-2S-9.md) · 138 words
+- [N.J.S.A. 26:2S-9.1. Managed care plan, continuing treatment of certain patients by physician no longer employed by plan; required](26-2S-9.1.md) · 553 words
+- [N.J.S.A. 26:2S-9.2. Written fee schedule information furnished to health care providers, proprietary information](26-2S-9.2.md) · 360 words
+- [N.J.S.A. 26:2S-9.3. Violations, penalty](26-2S-9.3.md) · 81 words
+- [N.J.S.A. 26:2S-10. Offer of point-of-service plan, terms](26-2S-10.md) · 322 words
+- [N.J.S.A. 26:2S-10.1. Home treatment for bleeding episodes associated with hemophilia, required coverage](26-2S-10.1.md) · 412 words
+- [N.J.S.A. 26:2S-10.2. Clinical laboratory services at outpatient regional hemophilia care center, required coverage](26-2S-10.2.md) · 160 words
+- [N.J.S.A. 26:2S-10.3. Regulations by department](26-2S-10.3.md) · 34 words
+- [N.J.S.A. 26:2S-10.4. Optometrist not required to participate in certain plans](26-2S-10.4.md) · 65 words
+- [N.J.S.A. 26:2S-10.5. Contract between carrier and vision care provider, fees permissible](26-2S-10.5.md) · 102 words
+- [N.J.S.A. 26:2S-10.6. Vision care provider, choice of sources, providers](26-2S-10.6.md) · 50 words
+- [N.J.S.A. 26:2S-10.7. Definitions relative to optometrists, vision care plans](26-2S-10.7.md) · 274 words
+- [N.J.S.A. 26:2S-10.8. Definitions relative to insurance coverage for mental health conditions and substance use disorders](26-2S-10.8.md) · 1,792 words
+- [N.J.S.A. 26:2S-10.9. Regulations for benefits carrier relative to prescription drug benefits](26-2S-10.9.md) · 202 words
+- [N.J.S.A. 26:2S-11. Independent Health Care Appeals Program](26-2S-11.md) · 472 words
+- [N.J.S.A. 26:2S-12. Contract to conduct appeal reviews; procedures](26-2S-12.md) · 606 words
+- [N.J.S.A. 26:2S-13. Immunity from civil liability for participants in Independent Health Care Appeals Program](26-2S-13.md) · 106 words
+- [N.J.S.A. 26:2S-14. Report to Legislature, Governor](26-2S-14.md) · 95 words
+- [N.J.S.A. 26:2S-14.1. General hospital to provide information concerning the Independent Health Care Appeals Program](26-2S-14.1.md) · 152 words
+- [N.J.S.A. 26:2S-14.2. Size, content, format of notice](26-2S-14.2.md) · 97 words
+- [N.J.S.A. 26:2S-14.3. Rules, regulations](26-2S-14.3.md) · 48 words
+- [N.J.S.A. 26:2S-15. Compliance with department reporting requirements](26-2S-15.md) · 76 words
+- [N.J.S.A. 26:2S-15.1. Annual report to carrier by managed behavioral health care organization](26-2S-15.1.md) · 308 words
+- [N.J.S.A. 26:2S-16. Violations, penalties](26-2S-16.md) · 289 words
+- [N.J.S.A. 26:2S-17. Recommendations for legislative action](26-2S-17.md) · 160 words
+- [N.J.S.A. 26:2S-18. Enforcement; rules, regulations](26-2S-18.md) · 190 words
+- [N.J.S.A. 26:2S-18.1. Publication of annual financial statements](26-2S-18.1.md) · 54 words
+- [N.J.S.A. 26:2S-19. Findings, declarations relative to Managed Health Care Consumer Assistance Program](26-2S-19.md) · 197 words
+- [N.J.S.A. 26:2S-20. Definitions relative to Managed Health Care Consumer Assistance Program](26-2S-20.md) · 115 words
+- [N.J.S.A. 26:2S-21. Managed Health Care Consumer Assistance Program](26-2S-21.md) · 755 words
+- [N.J.S.A. 26:2S-22. Report to Governor, Legislature](26-2S-22.md) · 67 words
+- [N.J.S.A. 26:2S-23. Immunity from liability](26-2S-23.md) · 46 words
+- [N.J.S.A. 26:2S-24. Appropriations; fees, use](26-2S-24.md) · 192 words
+- [N.J.S.A. 26:2S-25. Rules, regulations](26-2S-25.md) · 30 words
+- [N.J.S.A. 26:2S-26. Definitions relative to certain dental benefit plans](26-2S-26.md) · 197 words
+- [N.J.S.A. 26:2S-27. Covered services](26-2S-27.md) · 73 words
+- [N.J.S.A. 26:2S-28. Rules, regulations](26-2S-28.md) · 31 words
+- [N.J.S.A. 26:2S-29. Carrier offering a health benefits plan to provide coverage, payment](26-2S-29.md) · 708 words
+- [N.J.S.A. 26:2S-30. Definitions regarding dental plan application forms](26-2S-30.md) · 94 words
+- [N.J.S.A. 26:2S-31. Adoption of dental plan application forms](26-2S-31.md) · 194 words
+- [N.J.S.A. 26:2S-32. Acceptance of universal dentist application](26-2S-32.md) · 131 words
+- [N.J.S.A. 26:2S-33. Adoption of regulations](26-2S-33.md) · 41 words
+- [N.J.S.A. 26:2S-33.1. Carrier, participating dentist, agreement, collecting, covered procedures, services; refund, difference](26-2S-33.1.md) · 1,088 words
+- [N.J.S.A. 26:2S-34. Preexisting condition provision prohibited in health benefits plan](26-2S-34.md) · 49 words
+- [N.J.S.A. 26:2S-35. Imposition of limits prohibited](26-2S-35.md) · 45 words
+- [N.J.S.A. 26:2S-36. Provision of emergency, urgent services](26-2S-36.md) · 70 words
+- [N.J.S.A. 26:2S-37. Insurance plans to cover prescription refills during state of emergency](26-2S-37.md) · 383 words
+- [N.J.S.A. 26:2S-38. Prescription drug benefit carrier contracts, opioid antidote coverage](26-2S-38.md) · 197 words
+- [N.J.S.A. 26:2S-39. Health benefit plans, coverage for abortion, certain religious employers exempt](26-2S-39.md) · 256 words
+- [N.J.S.A. 26:2S-40. Carrier to ensure provision of comprehensive behavioral health crisis intervention services coverage](26-2S-40.md) · 99 words
+- [N.J.S.A. 26:2S-41. Coverage for screening, prevention, treatment services of behavioral health issues in children](26-2S-41.md) · 261 words

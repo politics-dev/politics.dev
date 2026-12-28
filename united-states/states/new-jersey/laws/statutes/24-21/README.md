@@ -1,0 +1,49 @@
+# N.J.S.A. 24:21
+
+New Jersey Statutes, Title 24. Food And Drugs, chapter 21. Code id: `us-nj/statutes`. 45 sections, 13,709 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 24:21-1. Short title](24-21-1.md) · 17 words
+- [N.J.S.A. 24:21-2. Definitions](24-21-2.md) · 1,748 words
+- [N.J.S.A. 24:21-3. Authority to control](24-21-3.md) · 470 words
+- [N.J.S.A. 24:21-4. Schedules of controlled substances](24-21-4.md) · 35 words
+- [N.J.S.A. 24:21-5. Schedule I](24-21-5.md) · 525 words
+- [N.J.S.A. 24:21-6. Schedule II](24-21-6.md) · 376 words
+- [N.J.S.A. 24:21-7. Schedule III](24-21-7.md) · 667 words
+- [N.J.S.A. 24:21-8. Schedule IV](24-21-8.md) · 219 words
+- [N.J.S.A. 24:21-8.1. Schedule V](24-21-8.1.md) · 227 words
+- [N.J.S.A. 24:21-9. Rules and regulations](24-21-9.md) · 37 words
+- [N.J.S.A. 24:21-10. Registration requirements](24-21-10.md) · 406 words
+- [N.J.S.A. 24:21-11. Registration](24-21-11.md) · 643 words
+- [N.J.S.A. 24:21-12. Denial, revocation, or suspension of registration](24-21-12.md) · 631 words
+- [N.J.S.A. 24:21-13. Records of registrants](24-21-13.md) · 53 words
+- [N.J.S.A. 24:21-14. Order forms](24-21-14.md) · 271 words
+- [N.J.S.A. 24:21-15. Prescriptions](24-21-15.md) · 439 words
+- [N.J.S.A. 24:21-15.1. Prescriber to discuss risks of dependence on certain drugs with certain patients](24-21-15.1.md) · 156 words
+- [N.J.S.A. 24:21-15.2. Limitation on amount of opioid initially prescribed under certain circumstances](24-21-15.2.md) · 1,703 words
+- [N.J.S.A. 24:21-15.3. Rules, regulations](24-21-15.3.md) · 154 words
+- [N.J.S.A. 24:21-16. Form of label on containers of manufacturers and wholesalers; altering or removing label](24-21-16.md) · 137 words
+- [N.J.S.A. 24:21-17. Form of label to be used by pharmacists; altering or removing label](24-21-17.md) · 352 words
+- [N.J.S.A. 24:21-21. Prohibited acts C.--Records and order forms of registered manufacturers and distributors--Penalties](24-21-21.md) · 254 words
+- [N.J.S.A. 24:21-22. Prohibited acts D.--Fraud or misrepresentation by registered manufacturers or distributors--penalties](24-21-22.md) · 226 words
+- [N.J.S.A. 24:21-23. General penalty](24-21-23.md) · 26 words
+- [N.J.S.A. 24:21-24. Attempt, endeavor and conspiracy](24-21-24.md) · 59 words
+- [N.J.S.A. 24:21-25. Additional penalties](24-21-25.md) · 74 words
+- [N.J.S.A. 24:21-29. Second or subsequent offenses](24-21-29.md) · 111 words
+- [N.J.S.A. 24:21-31. Powers of enforcement personnel](24-21-31.md) · 801 words
+- [N.J.S.A. 24:21-32. Administrative inspections and warrants](24-21-32.md) · 972 words
+- [N.J.S.A. 24:21-33. Injunctions](24-21-33.md) · 19 words
+- [N.J.S.A. 24:21-34. Cooperative arrangements](24-21-34.md) · 248 words
+- [N.J.S.A. 24:21-35. Nuisances](24-21-35.md) · 36 words
+- [N.J.S.A. 24:21-36. Reports of convictions of manufacturers and practitioners](24-21-36.md) · 95 words
+- [N.J.S.A. 24:21-37. Burden of proof; liabilities; immunity](24-21-37.md) · 152 words
+- [N.J.S.A. 24:21-38. Judicial review](24-21-38.md) · 45 words
+- [N.J.S.A. 24:21-40. Pending proceedings](24-21-40.md) · 165 words
+- [N.J.S.A. 24:21-42. Uniformity of interpretation](24-21-42.md) · 23 words
+- [N.J.S.A. 24:21-43. Severability](24-21-43.md) · 60 words
+- [N.J.S.A. 24:21-44. Study of penalties relating to use and possession of marihuana](24-21-44.md) · 51 words
+- [N.J.S.A. 24:21-45. Repealer](24-21-45.md) · 63 words
+- [N.J.S.A. 24:21-52. Seizure in violation of act](24-21-52.md) · 30 words
+- [N.J.S.A. 24:21-53. Severability](24-21-53.md) · 64 words
+- [N.J.S.A. 24:21-54. "Controlled Dangerous Substances Administration and Enforcement Fund."](24-21-54.md) · 141 words
+- [N.J.S.A. 24:21-55. "Project Medicine Drop" program](24-21-55.md) · 614 words
+- [N.J.S.A. 24:21-56. Rules, regulations](24-21-56.md) · 114 words

@@ -1,0 +1,46 @@
+# N.J.S.A. 46:8B
+
+New Jersey Statutes, Title 46. Property, chapter 8B. Code id: `us-nj/statutes`. 42 sections, 10,403 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 46:8B-1. Short title](46-8B-1.md) · 13 words
+- [N.J.S.A. 46:8B-2. Saving clause](46-8B-2.md) · 81 words
+- [N.J.S.A. 46:8B-3. Definitions](46-8B-3.md) · 805 words
+- [N.J.S.A. 46:8B-4. Status of units](46-8B-4.md) · 36 words
+- [N.J.S.A. 46:8B-5. Types of ownership](46-8B-5.md) · 29 words
+- [N.J.S.A. 46:8B-6. Common elements](46-8B-6.md) · 142 words
+- [N.J.S.A. 46:8B-7. Invalidity of contrary agreements](46-8B-7.md) · 12 words
+- [N.J.S.A. 46:8B-8. Creation, establishment of condominium](46-8B-8.md) · 92 words
+- [N.J.S.A. 46:8B-8.1. Establishment of condominium upon land held under lease](46-8B-8.1.md) · 78 words
+- [N.J.S.A. 46:8B-9. Master deed, contents](46-8B-9.md) · 366 words
+- [N.J.S.A. 46:8B-10. Unit deeds and other instruments](46-8B-10.md) · 168 words
+- [N.J.S.A. 46:8B-11. Amendments to master deed](46-8B-11.md) · 103 words
+- [N.J.S.A. 46:8B-12. The association](46-8B-12.md) · 64 words
+- [N.J.S.A. 46:8B-12.1. Members of governing board; elections; written approval of actions by developer; control by board; delivery of items](46-8B-12.1.md) · 1,015 words
+- [N.J.S.A. 46:8B-12.2. Management, employment, service or maintenance contract or contract for equipment or materials; 2 year limitation; termination](46-8B-12.2.md) · 162 words
+- [N.J.S.A. 46:8B-13. Bylaws](46-8B-13.md) · 504 words
+- [N.J.S.A. 46:8B-13.1. Explanatory materials, guidelines for condominium associations, administrators](46-8B-13.1.md) · 98 words
+- [N.J.S.A. 46:8B-14. Responsibilities of association](46-8B-14.md) · 597 words
+- [N.J.S.A. 46:8B-15. Powers of association](46-8B-15.md) · 1,036 words
+- [N.J.S.A. 46:8B-16. Authority, rights of unit owner](46-8B-16.md) · 302 words
+- [N.J.S.A. 46:8B-17. Common expenses](46-8B-17.md) · 213 words
+- [N.J.S.A. 46:8B-18. Prohibited work](46-8B-18.md) · 107 words
+- [N.J.S.A. 46:8B-19. Taxes, assessments and charges; valuation of units; exemptions or deductions](46-8B-19.md) · 87 words
+- [N.J.S.A. 46:8B-20. Liens for labor or materials](46-8B-20.md) · 445 words
+- [N.J.S.A. 46:8B-21. Liens in favor of association; priority](46-8B-21.md) · 1,212 words
+- [N.J.S.A. 46:8B-22. Effect of sheriff's sale](46-8B-22.md) · 265 words
+- [N.J.S.A. 46:8B-23. Blanket mortgage](46-8B-23.md) · 235 words
+- [N.J.S.A. 46:8B-24. Fire or other casualty](46-8B-24.md) · 360 words
+- [N.J.S.A. 46:8B-25. Eminent domain](46-8B-25.md) · 106 words
+- [N.J.S.A. 46:8B-26. Condominium termination](46-8B-26.md) · 107 words
+- [N.J.S.A. 46:8B-27. Effect of deed of revocation](46-8B-27.md) · 98 words
+- [N.J.S.A. 46:8B-28. Resubmission](46-8B-28.md) · 30 words
+- [N.J.S.A. 46:8B-29. Zoning](46-8B-29.md) · 173 words
+- [N.J.S.A. 46:8B-30. Partial invalidity](46-8B-30.md) · 31 words
+- [N.J.S.A. 46:8B-31. Legislative findings and declarations](46-8B-31.md) · 320 words
+- [N.J.S.A. 46:8B-32. Unconscionability of leases; rebuttable presumption; elements of lease](46-8B-32.md) · 428 words
+- [N.J.S.A. 46:8B-33. Severability](46-8B-33.md) · 53 words
+- [N.J.S.A. 46:8B-34. Selling price; inclusion of statement of membership fees](46-8B-34.md) · 28 words
+- [N.J.S.A. 46:8B-35. Lease of parking, recreational or other common facility or area for over 20 years; option to renew or purchase](46-8B-35.md) · 69 words
+- [N.J.S.A. 46:8B-36. Master deeds or bylaws of association; rebuttable presumption of unconscionability](46-8B-36.md) · 121 words
+- [N.J.S.A. 46:8B-37. Application of act](46-8B-37.md) · 73 words
+- [N.J.S.A. 46:8B-38. Right of first refusal clause in contract for sale of condominium, master deed or association bylaws; applicability to state or any political subdivision](46-8B-38.md) · 139 words

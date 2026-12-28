@@ -1,0 +1,58 @@
+# N.J.S.A. 2A:16
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 16. Code id: `us-nj/statutes`. 54 sections, 6,064 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:16-1. Effective from time of entry](2A-16-1.md) · 33 words
+- [N.J.S.A. 2A:16-2. Minute entry of verdict or judgment as record of judgment](2A-16-2.md) · 76 words
+- [N.J.S.A. 2A:16-3. Security for payment of judgment; order discharging real estate from lien](2A-16-3.md) · 194 words
+- [N.J.S.A. 2A:16-4. Cash deposit in lieu of supersedeas bond](2A-16-4.md) · 49 words
+- [N.J.S.A. 2A:16-5. Interest of purchasers and mortgagees, etc., saved](2A-16-5.md) · 67 words
+- [N.J.S.A. 2A:16-6. Setting aside fraudulent judgment on motion of judgment creditor](2A-16-6.md) · 56 words
+- [N.J.S.A. 2A:16-7. Judgment for conveyance of land; effect](2A-16-7.md) · 116 words
+- [N.J.S.A. 2A:16-8. Offset against judgment of taxes, etc., due municipality](2A-16-8.md) · 101 words
+- [N.J.S.A. 2A:16-9. Warrant of attorney to confess judgment not revocable; ineffectual if found in instrument](2A-16-9.md) · 46 words
+- [N.J.S.A. 2A:16-9.1. Business financing not extended to concern containing a judgment by confession](2A-16-9.1.md) · 187 words
+- [N.J.S.A. 2A:16-9.2. Violations, civil action](2A-16-9.2.md) · 105 words
+- [N.J.S.A. 2A:16-11. Civil judgment and order docket](2A-16-11.md) · 224 words
+- [N.J.S.A. 2A:16-11.1. Issuance of certificate of debt; definitions](2A-16-11.1.md) · 376 words
+- [N.J.S.A. 2A:16-12. Recording of judgments, orders and proceedings](2A-16-12.md) · 182 words
+- [N.J.S.A. 2A:16-13. Judgments by confession](2A-16-13.md) · 57 words
+- [N.J.S.A. 2A:16-15. Assignments of, postponement of lien of or warrant to satisfy judgments; recording; entry of satisfaction](2A-16-15.md) · 148 words
+- [N.J.S.A. 2A:16-16. Indices](2A-16-16.md) · 56 words
+- [N.J.S.A. 2A:16-17. Notation of filing or lodging for record](2A-16-17.md) · 61 words
+- [N.J.S.A. 2A:16-18. Judgments or orders for payment of money; operation and effect](2A-16-18.md) · 76 words
+- [N.J.S.A. 2A:16-28. Statement and affidavit](2A-16-28.md) · 100 words
+- [N.J.S.A. 2A:16-29. Liens and priorities of judgments or orders on filing statement in superior court clerk's office](2A-16-29.md) · 84 words
+- [N.J.S.A. 2A:16-31. Fees and costs](2A-16-31.md) · 28 words
+- [N.J.S.A. 2A:16-32. Remedy against principal or surety](2A-16-32.md) · 31 words
+- [N.J.S.A. 2A:16-33. Judgment; effect on real estate](2A-16-33.md) · 103 words
+- [N.J.S.A. 2A:16-36. Effect of docketing in superior court](2A-16-36.md) · 24 words
+- [N.J.S.A. 2A:16-41. Requisites of assignment to entitle it to record](2A-16-41.md) · 35 words
+- [N.J.S.A. 2A:16-42. Record of assignment as notice](2A-16-42.md) · 93 words
+- [N.J.S.A. 2A:16-44. Postponement of lien of judgment](2A-16-44.md) · 55 words
+- [N.J.S.A. 2A:16-45. Court order of satisfaction; moneys paid into court in satisfaction](2A-16-45.md) · 121 words
+- [N.J.S.A. 2A:16-46. Acknowledgment of satisfaction or warrant to satisfy required](2A-16-46.md) · 113 words
+- [N.J.S.A. 2A:16-47. Entry of satisfaction by clerk](2A-16-47.md) · 34 words
+- [N.J.S.A. 2A:16-48. Acknowledgement of satisfaction on record when execution is returned satisfied](2A-16-48.md) · 56 words
+- [N.J.S.A. 2A:16-49. Effect of entry of satisfaction on lien of attorney](2A-16-49.md) · 34 words
+- [N.J.S.A. 2A:16-49.1. Application; hearing; order; cancellation and discharge; effect on lien; notice of application; set-off](2A-16-49.1.md) · 339 words
+- [N.J.S.A. 2A:16-50. "Person" defined](2A-16-50.md) · 25 words
+- [N.J.S.A. 2A:16-51. Construction and citation of article](2A-16-51.md) · 88 words
+- [N.J.S.A. 2A:16-52. Declaration of rights, status and other legal relations](2A-16-52.md) · 109 words
+- [N.J.S.A. 2A:16-53. Questions determinable and rights declarable](2A-16-53.md) · 63 words
+- [N.J.S.A. 2A:16-54. Contract construed](2A-16-54.md) · 12 words
+- [N.J.S.A. 2A:16-55. Declaration of rights or legal relations of interested parties in relation to estate, wills and other writings](2A-16-55.md) · 146 words
+- [N.J.S.A. 2A:16-56. Parties interested as parties to proceedings](2A-16-56.md) · 26 words
+- [N.J.S.A. 2A:16-57. Persons not parties not prejudiced by declaration](2A-16-57.md) · 14 words
+- [N.J.S.A. 2A:16-58. Determination of issues of fact](2A-16-58.md) · 43 words
+- [N.J.S.A. 2A:16-59. Declaratory judgment; form and effect](2A-16-59.md) · 24 words
+- [N.J.S.A. 2A:16-60. Further relief](2A-16-60.md) · 61 words
+- [N.J.S.A. 2A:16-61. Declaratory judgment refused](2A-16-61.md) · 29 words
+- [N.J.S.A. 2A:16-62. Review of orders and judgments](2A-16-62.md) · 18 words
+- [N.J.S.A. 2A:16-63. Short title](2A-16-63.md) · 16 words
+- [N.J.S.A. 2A:16-64. Definitions relative to structured settlements](2A-16-64.md) · 754 words
+- [N.J.S.A. 2A:16-65. Provision of separate disclosure statement to payee, contents](2A-16-65.md) · 224 words
+- [N.J.S.A. 2A:16-66. Approval required for payment](2A-16-66.md) · 150 words
+- [N.J.S.A. 2A:16-67. Procedures following transfer](2A-16-67.md) · 185 words
+- [N.J.S.A. 2A:16-68. Application for approval of transfer, procedure](2A-16-68.md) · 280 words
+- [N.J.S.A. 2A:16-69. Provisions of act not waivable; controlling law; prohibitions](2A-16-69.md) · 337 words

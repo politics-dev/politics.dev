@@ -1,0 +1,41 @@
+# N.J.S.A. 30:6
+
+New Jersey Statutes, Title 30. Institutions And Agencies, chapter 6. Code id: `us-nj/statutes`. 37 sections, 5,008 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 30:6-1. Commission for the Blind and Visually Impaired](30-6-1.md) · 86 words
+- [N.J.S.A. 30:6-1.1. Definitions](30-6-1.1.md) · 111 words
+- [N.J.S.A. 30:6-1.2. Confidential report](30-6-1.2.md) · 191 words
+- [N.J.S.A. 30:6-1.3. Use of report](30-6-1.3.md) · 136 words
+- [N.J.S.A. 30:6-1.4. No liability](30-6-1.4.md) · 30 words
+- [N.J.S.A. 30:6-1.5. Voluntary use of services](30-6-1.5.md) · 17 words
+- [N.J.S.A. 30:6-1.6. Commission for the Blind and Visually Impaired administrators, duties](30-6-1.6.md) · 650 words
+- [N.J.S.A. 30:6-2. Aiding the blind; loans, stock, tools furnished; repayment](30-6-2.md) · 104 words
+- [N.J.S.A. 30:6-11. Funds for training of blind; contributions from federal government](30-6-11.md) · 238 words
+- [N.J.S.A. 30:6-13. Surgical or medical treatment](30-6-13.md) · 61 words
+- [N.J.S.A. 30:6-15. Inquiries; annual report](30-6-15.md) · 69 words
+- [N.J.S.A. 30:6-15.1. Permit for operation of stand in public building, grounds and premises by blind person](30-6-15.1.md) · 215 words
+- [N.J.S.A. 30:6-15.2. Exemption from license fee, rental or other charge](30-6-15.2.md) · 27 words
+- [N.J.S.A. 30:6-15.3. Administration of State's vending machine program; use of revenues](30-6-15.3.md) · 196 words
+- [N.J.S.A. 30:6-15.4. Appropriation of excess revenues](30-6-15.4.md) · 108 words
+- [N.J.S.A. 30:6-15.5. Appropriation of unexpended balance](30-6-15.5.md) · 38 words
+- [N.J.S.A. 30:6-16. Instruction of certain persons; children; rates](30-6-16.md) · 197 words
+- [N.J.S.A. 30:6-16.1. Language Instruction Program](30-6-16.1.md) · 447 words
+- [N.J.S.A. 30:6-16.2. Annual report](30-6-16.2.md) · 38 words
+- [N.J.S.A. 30:6-17. Policy of state](30-6-17.md) · 62 words
+- [N.J.S.A. 30:6-18. Definitions](30-6-18.md) · 147 words
+- [N.J.S.A. 30:6-19. Identification of goods; registration; fees](30-6-19.md) · 274 words
+- [N.J.S.A. 30:6-20. Necessity for identification; prerequisites](30-6-20.md) · 84 words
+- [N.J.S.A. 30:6-21. Labeling](30-6-21.md) · 93 words
+- [N.J.S.A. 30:6-22. Violations; penalties](30-6-22.md) · 157 words
+- [N.J.S.A. 30:6-23. Purpose](30-6-23.md) · 68 words
+- [N.J.S.A. 30:6-24. Definitions](30-6-24.md) · 304 words
+- [N.J.S.A. 30:6-25. Commodities and Services Council established](30-6-25.md) · 186 words
+- [N.J.S.A. 30:6-26. Annual organization; chairman; expenses](30-6-26.md) · 40 words
+- [N.J.S.A. 30:6-27. Duties of the council](30-6-27.md) · 83 words
+- [N.J.S.A. 30:6-28. Designation of central nonprofit agency](30-6-28.md) · 41 words
+- [N.J.S.A. 30:6-29. Functions, operations of central nonprofit agency](30-6-29.md) · 112 words
+- [N.J.S.A. 30:6-30. Procurement of commodities, services through central nonprofit agency](30-6-30.md) · 53 words
+- [N.J.S.A. 30:6-30.1. Purchase of goods and services from central nonprofit agency](30-6-30.1.md) · 276 words
+- [N.J.S.A. 30:6-31. Inapplicability of act if commodities manufactured by institutional labor available](30-6-31.md) · 34 words
+- [N.J.S.A. 30:6-32. Rules and regulations](30-6-32.md) · 20 words
+- [N.J.S.A. 30:6-33. Short title](30-6-33.md) · 15 words

@@ -1,0 +1,309 @@
+---
+code: us-ms/statutes/73
+place: us-ms
+title: "Title 73. Professions and Vocations"
+chapter: "Chapter 36.. Registered Foresters"
+sections: 20
+words: 3559
+as_of: "Release 78, July 2020"
+source: "https://www.sos.ms.gov/"
+---
+
+# Chapter 36.. Registered Foresters
+
+[United States](../../../../../README.md) › [Mississippi](../../../README.md) › [Mississippi Code of 1972](../README.md) › [Title 73. Professions and Vocations](README.md) › **Chapter 36.. Registered Foresters**
+
+20 sections, word for word from the Mississippi Legislature, by way of Public.Resource.Org and UniCourt. Release 78, July 2020.
+
+- [Miss. Code § 73-36-1. Short title.](#73-36-1)
+- [Miss. Code § 73-36-3. Definitions.](#73-36-3)
+- [Miss. Code § 73-36-5. Practice of forestry without complying with registration requirements prohibited.](#73-36-5)
+- [Miss. Code § 73-36-7. Exemption as to acts not performed for compensation.](#73-36-7)
+- [Miss. Code § 73-36-9. Board of registration for foresters; appointment of members; terms; filling of vacancies; removal of members.](#73-36-9)
+- [Miss. Code § 73-36-11. Board members must have been licensed as registered foresters for 5 years.](#73-36-11)
+- [Miss. Code § 73-36-13. Election of officers; seal; quorum.](#73-36-13)
+- [Miss. Code § 73-36-15. Board meetings; notice of meetings.](#73-36-15)
+- [Miss. Code § 73-36-17. Compensation of board members; operating fund; bonding of secretary.](#73-36-17)
+- [Miss. Code § 73-36-19. Powers and duties of board.](#73-36-19)
+- [Miss. Code § 73-36-21. Eligibility for registration as registered forester; board authorized to review and investigate certain appeals.](#73-36-21)
+- [Miss. Code § 73-36-23. Application for registration; fees.](#73-36-23)
+- [Miss. Code § 73-36-25. Written examinations.](#73-36-25)
+- [Miss. Code § 73-36-27. Licenses.](#73-36-27)
+- [Miss. Code § 73-36-29. Expiration of license; notice; renewal fee.](#73-36-29)
+- [Miss. Code § 73-36-31. Reciprocity.](#73-36-31)
+- [Miss. Code § 73-36-33. Suspension or revocation of license; review; hiring services of investigator; inspections.](#73-36-33)
+- [Miss. Code § 73-36-35. Practice of forestry by unregistered person; penalty; preferring charges.](#73-36-35)
+- [Miss. Code § 73-36-36. Administrative fine; notice and hearing; appeal.](#73-36-36)
+- [Miss. Code § 73-36-37. Repealed.](#73-36-37)
+
+<!-- section us-ms/statutes/73/73-36-1 -->
+<a name="73-36-1"></a>
+
+## Miss. Code § 73-36-1. Short title.
+
+<sub>[us-ms/statutes/73/73-36-1](#73-36-1)</sub>
+
+This chapter may be cited as the “Foresters Registration Law of 1977.”
+
+*History:* Laws, 1977, ch. 475, § 1; reenacted, Laws, 1983, ch. 326, § 1; reenacted, Laws, 1991, ch. 330, § 1; reenacted without change, Laws, 2004, ch. 416, § 1, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-3 -->
+<a name="73-36-3"></a>
+
+## Miss. Code § 73-36-3. Definitions.
+
+<sub>[us-ms/statutes/73/73-36-3](#73-36-3)</sub>
+
+As used in this chapter the following words and phrases shall include the meanings ascribed in this section unless the context clearly requires a different meaning:
+
+The term “person” means a natural person.
+
+The term “forester” means a person who, by reason of his knowledge of the natural sciences, mathematics, economics and the principles of forestry, and by his demonstrated skills acquired through professional forestry education as set forth in Section 73-36-21, is qualified to engage in the practice of forestry and who also has been duly registered and holds a current valid license issued by the board.
+
+The term “registered forester” means a person who has been registered and licensed pursuant to this chapter.
+
+The term “practice of forestry” means any professional forestry service, including but not limited to consultation, investigation, evaluation, valuation, planning, recommending silvicultural or harvesting practices or responsible supervision of any forestry activities in connection with any public or private lands wherein the public welfare and property are concerned or involved when such professional services require the application of forestry principles, knowledge and data.
+
+The term “board” means the State Board of Registration for Foresters.
+
+*History:* Laws, 1977, ch. 475, § 2; reenacted, Laws, 1983, ch. 326, § 2; Laws, 1989, ch. 383, § 1; reenacted, Laws, 1991, ch. 330, § 2; reenacted without change, Laws, 1999, ch. 445, § 1; reenacted without change, Laws, 2004, ch. 416, § 2, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-5 -->
+<a name="73-36-5"></a>
+
+## Miss. Code § 73-36-5. Practice of forestry without complying with registration requirements prohibited.
+
+<sub>[us-ms/statutes/73/73-36-5](#73-36-5)</sub>
+
+In order to benefit and protect the public and the forest resources, no person in either public or private capacity shall practice or offer to practice forestry, unless he shall first have submitted evidence that he is qualified so to practice and shall be registered by the board or unless he is specifically exempted from registration under this chapter. It is unlawful for any person to practice or offer to practice forestry in this state, as defined by this chapter, or to use in connection with his name or otherwise assume, use or advertise any title or description tending to convey the impression that he is a forester, unless the person has been duly registered or is exempt from registration under this chapter.
+
+This chapter shall not be construed to prevent or to affect:
+
+The conduct of business and support services including: tree planting, timber stand improvement, pesticide application, pest control, site preparation, heavy equipment operation, prescribed fire application, timber buying, logging contracting, timber cruising, timber marking and the application of best management practices.
+
+The application of forestry principles and procedures on any timberlands, woodlands or forest in which the person, firm, partnership or corporation owns the timberlands, woodlands or forest; or persons, firms, partnerships and corporations having the right to manage and administer forestlands in any legal manner.
+
+The work of an employee or a subordinate of any forester holding a license under this chapter; if that work is done under the direction, supervision and responsibility of a person holding a license under this chapter.
+
+The practice of forestry by officers and employees of the United States government on federally-owned lands.
+
+The practice of forestry by officers and employees of the State of Mississippi on state-owned lands.
+
+Employees of the federal government, state government and educational institutions of the State of Mississippi who, in the exercise of their assigned duties, conduct forestry education programs.
+
+Persons who hold valid licenses prior to July 1, 1989.
+
+*History:* Laws, 1977, ch. 475, § 3; reenacted, Laws, 1983, ch. 326, § 3; Laws, 1989, ch. 383, § 2; reenacted, Laws, 1991, ch. 330, § 3; Laws, 2000, ch. 601, § 1; reenacted without change, Laws, 2004, ch. 416, § 3, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-7 -->
+<a name="73-36-7"></a>
+
+## Miss. Code § 73-36-7. Exemption as to acts not performed for compensation.
+
+<sub>[us-ms/statutes/73/73-36-7](#73-36-7)</sub>
+
+Nothing contained in this chapter shall be construed as preventing any person, firm, partnership or corporation from practicing forestry or managing woodlands, forests or trees on any land, provided such acts are not performed or offered to the public for compensation, unless otherwise exempted in Section 73-36-5.
+
+*History:* Laws, 1977, ch. 475, § 4; reenacted, Laws, 1983, ch. 326, § 4; reenacted, Laws, 1991, ch. 330, § 4; reenacted without change, Laws, 1999, ch. 445, § 3; reenacted without change, Laws, 2004, ch. 416, § 4; Laws, 2007, ch. 398, § 1, eff from and after July 1, 2007.
+
+<!-- section us-ms/statutes/73/73-36-9 -->
+<a name="73-36-9"></a>
+
+## Miss. Code § 73-36-9. Board of registration for foresters; appointment of members; terms; filling of vacancies; removal of members.
+
+<sub>[us-ms/statutes/73/73-36-9](#73-36-9)</sub>
+
+There is hereby created the State Board of Registration for Foresters of the State of Mississippi for the purposes of safeguarding forests by regulating the practice of forestry and requiring that persons practicing or offering to practice forestry to be registered. The board shall be composed of seven (7) members appointed by the Governor with the advice and consent of the Senate. One (1) member shall be appointed from each of the six (6) forestry commission districts as constituted on January 1, 1999, and one (1) member shall be appointed at large. The State Forester of Mississippi shall serve as an ex officio member of the board. Each of the members shall be a forester within the meaning of this chapter with at least three (3) years’ experience in such field, and a resident and citizen of the State of Mississippi at the time of his appointment. Within thirty (30) days after July 1, 1977, the Governor shall appoint the members, designating a term of office of one (1), two (2), three (3), four (4) or five (5) years for each of the members as appointed; provided, however, two (2) members shall serve a term of one (1) year and two (2) shall serve a term of four (4) years. As the terms of office of the members so appointed expire, successors shall be appointed for terms of five (5) years. Any vacancy occurring in the membership of the board shall be filled by the Governor for the unexpired term. The Governor shall have the right, upon the approval of a majority of the board, to remove any members of the board for inefficiency, neglect of duty or dishonorable conduct.
+
+*History:* Laws, 1977, ch. 475, § 5; reenacted and amended, Laws, 1983, ch. 326, § 5; reenacted, Laws, 1991, ch. 330, § 5; Laws, 2000, ch. 601, § 2; reenacted without change, Laws, 2004, ch. 416, § 5; Laws, 2007, ch. 398, § 2, eff from and after July 1, 2007.
+
+<!-- section us-ms/statutes/73/73-36-11 -->
+<a name="73-36-11"></a>
+
+## Miss. Code § 73-36-11. Board members must have been licensed as registered foresters for 5 years.
+
+<sub>[us-ms/statutes/73/73-36-11](#73-36-11)</sub>
+
+No person shall be appointed a member of the board unless the person at the time appointed has held a license as a registered forester for at least five (5) years.
+
+*History:* Laws, 1977, ch. 475, § 6(1); reenacted and amended, Laws, 1983, ch. 326, § 6; reenacted, Laws, 1991, ch. 330, § 6; Laws, 2000, ch. 601, § 3; reenacted without change, Laws, 2004, ch. 416, § 6, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-13 -->
+<a name="73-36-13"></a>
+
+## Miss. Code § 73-36-13. Election of officers; seal; quorum.
+
+<sub>[us-ms/statutes/73/73-36-13](#73-36-13)</sub>
+
+Each year the board shall elect one (1) of its members as chairman, one (1) as vice chairman, and one (1) as secretary, and each shall perform the usual duties of such offices. The board may adopt an official seal. Four (4) members of the board shall constitute a quorum, and a majority vote of those present at any meeting shall be necessary for the adoption of any order proposed or the disposition of other business coming before the board.
+
+*History:* Laws, 1977, ch. 475, § 6(2); reenacted, Laws, 1983, ch. 326, § 7; reenacted, Laws, 1991, ch. 330, § 7; Laws, 2000, ch. 601, § 4; reenacted without change, Laws, 2004, ch. 416, § 7, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-15 -->
+<a name="73-36-15"></a>
+
+## Miss. Code § 73-36-15. Board meetings; notice of meetings.
+
+<sub>[us-ms/statutes/73/73-36-15](#73-36-15)</sub>
+
+The board shall hold at least two (2) regular meetings during each year and such other meetings as the chairman may find necessary. Notice of the time and place of the meetings of the board shall be mailed to each of the members of the board at least five (5) days before the meeting and, in addition, shall be posted as provided by the rules and regulations of the board at least five (5) days prior to the meeting.
+
+*History:* Laws, 1977, ch. 475, § 7; reenacted, Laws, 1983, ch. 326, § 8; reenacted, Laws, 1991, ch. 330, § 8; Laws, 2000, ch. 601, § 5; reenacted without change, Laws, 2004, ch. 416, § 8, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-17 -->
+<a name="73-36-17"></a>
+
+## Miss. Code § 73-36-17. Compensation of board members; operating fund; bonding of secretary.
+
+<sub>[us-ms/statutes/73/73-36-17](#73-36-17)</sub>
+
+Each member of the board shall receive per diem compensation as authorized by Section 25-3-69, and shall be reimbursed for such other expenses at the same rate and under the same conditions as provided for public officers and employees in Section 25-3-41. The board shall pay for all expenses incurred by the board, including clerical help as may be needed, if itemized statements of the expenses are first approved by order of the board entered on its minutes. The board shall not expend in any fiscal year more monies than the amount of fees collected. All fees shall be paid to the secretary of the board and the secretary shall deposit all monies received under this chapter in the State Treasury. All such monies shall be kept in a special fund in the State Treasury known as the “State Board of Registered Foresters Fund” and shall be used for the administration of this chapter. The funds shall not lapse at the end of each year. All expenditures from the fund shall be by requisition to the Executive Director of the Department of Finance and Administration and signed by the board chairman. The secretary of the board shall be under a surety bond in the penal sum of Five Thousand Dollars ($5,000.00) with a surety company authorized to do business in this state, the bond to be conditioned for the faithful performance of his duties, and the fee shall be paid by the board.
+
+*History:* Laws, 1977, ch. 475, § 8; reenacted and amended, Laws, 1983, ch. 326, § 9; reenacted and amended, Laws, 1991, ch. 330, § 9; Laws, 2000, ch. 601, § 6; reenacted without change, Laws, 2004, ch. 416, § 9, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-19 -->
+<a name="73-36-19"></a>
+
+## Miss. Code § 73-36-19. Powers and duties of board.
+
+<sub>[us-ms/statutes/73/73-36-19](#73-36-19)</sub>
+
+(1) The State Board of Registration for Foresters shall have the following powers and duties:
+
+(a) To adopt rules and regulations governing the holding of its meetings, hearings, applications for licenses and any and all other duties provided by this chapter.
+
+(b) To establish and promulgate standards of practice and a code of ethics for registered foresters and provide for the enforcement thereof.
+
+(c) To establish minimum requirements for professional continuing education.
+
+(d) To prepare a biennial roster showing the names, business addresses and such other information as the board may deem necessary of all foresters registered under this chapter, and to provide copies to the registered foresters and the public. A copy of the roster shall be filed with the Secretary of State of the State of Mississippi on or before April 1 in the year such roster is prepared.
+
+(e) To issue, suspend or revoke licenses and to take all actions necessary.
+
+(2) At any hearing before the board, any member may administer oaths to witnesses appearing before the board. If any person shall refuse to testify or to produce any books, papers or documents, the board may present its petition to any court of competent jurisdiction within the state setting forth the facts, and then the court, in a proper case, may issue its subpoena to the person requiring his attendance before the court and to testify or to produce such books, papers and documents as may be deemed necessary and pertinent thereto. Any person failing or refusing to obey the subpoena of the court may be proceeded against in the same manner as for refusal to obey any other subpoena of the court.
+
+(3) The board shall keep a record of its proceedings and a register of all applications for registration. The register shall show the name, age and residence of each applicant, the date of the application and the board’s action on the application and any other information as may be deemed necessary by the board. The board shall submit an annual report to the Governor and a report to the regular session of the Legislature. The report to the Legislature shall include a financial statement of the transactions of the board during the year.
+
+*History:* Laws, 1977, ch. 475, § 9; reenacted and amended, Laws, 1983, ch. 326, § 10; reenacted, Laws, 1991, ch. 330, § 10; Laws, 2000, ch. 601, § 7; reenacted without change, Laws, 2004, ch. 416, § 10, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-21 -->
+<a name="73-36-21"></a>
+
+## Miss. Code § 73-36-21. Eligibility for registration as registered forester; board authorized to review and investigate certain appeals.
+
+<sub>[us-ms/statutes/73/73-36-21](#73-36-21)</sub>
+
+(1) Any person who has graduated with a bachelor’s degree or higher degree from a university or college of forestry in a curriculum in forestry acceptable to the board and found by the board to be substantially equivalent to curricula in schools of forestry accredited by the Society of American Foresters shall be eligible for registration as a registered forester, and a license shall be issued upon application and payment of the required fee, if the person files an application for registration with the board and successfully passes a written and/or oral examination.
+
+(2) The board may review and investigate the denial of any license, upon appeal by the denied applicant, and the board may issue a license to an applicant who met the requirements for such license at the time of application.
+
+*History:* Laws, 1977, ch. 475, § 10; reenacted and amended, Laws, 1983, ch. 326, § 11; Laws, 1989, ch. 383, § 3; reenacted, Laws, 1991, ch. 330, § 11; Laws, 2000, ch. 601, § 8; Laws, 2002, ch. 400, § 1; reenacted without change, Laws, 2004, ch. 416, § 11, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-23 -->
+<a name="73-36-23"></a>
+
+## Miss. Code § 73-36-23. Application for registration; fees.
+
+<sub>[us-ms/statutes/73/73-36-23](#73-36-23)</sub>
+
+Applications for registration shall be made on forms prescribed and furnished by the board. The initial registration fee for a license as a registered forester shall be fixed by the board, but shall not exceed Fifty Dollars ($50.00). If the board denies the issuance of a license to any applicant, the fee deposited shall be retained by the board as an application fee.
+
+Each application or filing made under this section shall include the social security number(s) of the applicant in accordance with Section 93-11-64, Mississippi Code of 1972.
+
+*History:* Laws, 1977, ch. 475, § 11; reenacted and amended, Laws, 1983, ch. 326, § 12; reenacted, Laws, 1991, ch. 330, § 12; Laws, 1997, ch. 588, § 60; Laws, 2000, ch. 601, § 9; reenacted without change, Laws, 2004, ch. 416, § 12, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-25 -->
+<a name="73-36-25"></a>
+
+## Miss. Code § 73-36-25. Written examinations.
+
+<sub>[us-ms/statutes/73/73-36-25](#73-36-25)</sub>
+
+When written examinations are required, they shall be held at such time and place as the board shall determine. The methods of procedure shall be prescribed by the board. A candidate failing an examination may apply for reexamination at the expiration of six (6) months and shall be entitled to one (1) reexamination without payment of an additional fee. Subsequent examinations may be granted upon payment of a fee to be determined by the board, but not in excess of Fifty Dollars ($50.00).
+
+*History:* Laws, 1977, ch. 475, § 12; reenacted and amended, Laws, 1983, ch. 326, § 13; reenacted, Laws, 1991, ch. 330, § 13; reenacted without change, Laws, 1999, ch. 445, § 12; reenacted without change, Laws, 2004, ch. 416, § 13, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-27 -->
+<a name="73-36-27"></a>
+
+## Miss. Code § 73-36-27. Licenses.
+
+<sub>[us-ms/statutes/73/73-36-27](#73-36-27)</sub>
+
+The board shall issue a properly authenticated, serially numbered license upon payment of the registration fee to any applicant who in the opinion of the board has satisfactorily met all the requirements of this chapter and the rules and regulations of the board duly adopted under this chapter. The issuance of a license by the board shall be evidence that the person named therein is entitled to all the rights and privileges of a registered forester while the license remains unrevoked or unexpired.
+
+*History:* Laws, 1977, ch. 475, § 13; reenacted, Laws, 1983, ch. 326, § 14; reenacted, Laws, 1991, ch. 330, § 14; Laws, 2000, ch. 601, § 10; reenacted without change, Laws, 2004, ch. 416, § 14, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-29 -->
+<a name="73-36-29"></a>
+
+## Miss. Code § 73-36-29. Expiration of license; notice; renewal fee.
+
+<sub>[us-ms/statutes/73/73-36-29](#73-36-29)</sub>
+
+Except as provided in Section 33-1-39, all licenses issued under the provisions of this chapter shall expire after December 31 of odd numbered years and shall become invalid after that date unless renewed. The secretary of the board shall mail a notice to every person registered under this chapter notifying the person of the date of the expiration of his license and the amount of fee required for its renewal for two (2) years. The notice shall be mailed to the latest known address, according to the board’s records, at least one (1) month in advance of the date of the expiration of the license. The board shall from time to time fix the fee for renewal of licenses, provided the fee shall not exceed the amount of One Hundred Dollars ($100.00) for two (2) years’ renewal. Any registrant failing to renew his license and applying for a license shall be required to pay a fee as set by the board not to exceed twice the total amount of the license fees had his license been continued in effect, and also to comply with such other reasonable requirements as may be established by rules and regulations of the board.
+
+*History:* Laws, 1977, ch. 475, § 14; reenacted and amended, Laws, 1983, ch. 326, § 15; reenacted, Laws, 1991, ch. 330, § 15; Laws, 2000, ch. 601, § 11; reenacted without change, Laws, 2004, ch. 416, § 15; Laws, 2007, ch. 309, § 29, eff from and after passage (approved Mar. 8, 2007.).
+
+<!-- section us-ms/statutes/73/73-36-31 -->
+<a name="73-36-31"></a>
+
+## Miss. Code § 73-36-31. Reciprocity.
+
+<sub>[us-ms/statutes/73/73-36-31](#73-36-31)</sub>
+
+A person not a resident of and having no established place of business in Mississippi, or who has recently become a resident, may use the title of registered forester in Mississippi, provided: (a) such person is legally licensed as a registered forester in his own state or county and has submitted evidence to the board that he is so licensed and that the requirements for registration are at least substantially equivalent to the requirements of this chapter; and (b) the state or county in which he is so licensed observes these same rules of reciprocity in regard to persons licensed under this chapter. Each person seeking the privileges of reciprocity granted under this chapter shall submit his application to the board and must receive a card or certificate from the board before exercising such privileges. The fee for obtaining a license through reciprocity shall be the same as charged a Mississippi licensee. The issuance of a license by reciprocity to a military-trained applicant or military spouse shall be subject to the provisions of Section 73-50-1.
+
+*History:* Laws, 1977, ch. 475, § 15; reenacted, Laws, 1983, ch. 326, § 16; reenacted, Laws, 1991, ch. 330, § 16; Laws, 2000, ch. 601, § 12; reenacted without change, Laws, 2004, ch. 416, § 16; Laws, 2013, ch. 350, § 35, eff from and after July 1, 2013.
+
+<!-- section us-ms/statutes/73/73-36-33 -->
+<a name="73-36-33"></a>
+
+## Miss. Code § 73-36-33. Suspension or revocation of license; review; hiring services of investigator; inspections.
+
+<sub>[us-ms/statutes/73/73-36-33](#73-36-33)</sub>
+
+(1) The board shall have the power, after notice and hearing, to suspend or revoke the license of any registrant who (a) is found guilty by the board of fraud or gross negligence in the practice of professional forestry; (b) fails to comply with board rules and regulations; (c) is found guilty by the board of unprofessional or unethical conduct; or (d) has had his license suspended or revoked for cause in another jurisdiction.
+
+(2) Any person may prefer charges of fraud or gross negligence in connection with any forestry practice against any registrant. Such charges shall be in writing, shall be sworn to by the person making them, and shall be filed with the secretary of the board. All charges shall be heard by the board pursuant to its rules and regulations without undue delay.
+
+(3) Any applicant whose license is suspended or revoked by the board may apply for a review of the proceedings with reference to such suspension or revocation by appealing to the Chancery Court of the First Judicial District of Hinds County, Mississippi, provided a notice of appeal is filed by such applicant with the clerk of said court within sixty (60) days from entry of an order by the board suspending or revoking his license, provided said applicant files with said notice of appeal a bond to be approved by the court assuring the prompt payment of any and all costs of said appeal, said amount to be fixed by the court. Upon the filing of such notice of appeal and posting of such bond, the clerk of the said court shall notify the secretary of the board thereof and the record of the proceedings involved shall be prepared by the secretary and forwarded to the court within a period of sixty (60) days from such notice by the clerk. The court shall thereupon review the proceedings on the record presented and may hear such additional testimony as to the court may appear material and dispose of the appeal in termtime or in vacation, and the court may sustain or dismiss the appeal, or modify or vacate the order complained of, but in case the order is modified or vacated, the court may also, in its discretion, remand the matter to the board for such further proceedings not inconsistent with the court’s order as, in the opinion of the court, justice may require. The decision of the chancery court may be appealed as other cases to the Supreme Court.
+
+(4) The board is authorized to secure, by contract, the services of an investigator when deemed necessary by the board to properly consider any charge then before it. The board may, at its discretion, establish a program of routine inspections.
+
+(5) In addition to the reasons specified in subsection (1) of this section, the board shall be authorized to suspend the license of any licensee for being out of compliance with an order for support, as defined in Section 93-11-153. The procedure for suspension of a license for being out of compliance with an order for support, and the procedure for the reissuance or reinstatement of a license suspended for that purpose, and the payment of any fees for the reissuance or reinstatement of a license suspended for that purpose, shall be governed by Section 93-11-157 or 93-11-163, as the case may be. Actions taken by the board in suspending a license when required by Section 93-11-157 or 93-11-163 are not actions from which an appeal may be taken under this section. Any appeal of a license suspension that is required by Section 93-11-157 or 93-11-163 shall be taken in accordance with the appeal procedure specified in Section 93-11-157 or 93-11-163, as the case may be, rather than the procedure specified in this section. If there is any conflict between any provision of Section 93-11-157 or 93-11-163 and any provision of this chapter, the provisions of Section 93-11-157 or 93-11-163, as the case may be, shall control.
+
+*History:* Laws, 1977, ch. 475, § 64; reenacted and amended, Laws, 1983, ch. 326, § 17; reenacted, Laws, 1991, ch. 330, § 17; Laws, 1996, ch. 507, § 70; reenacted without change, Laws, 1999, ch. 445, § 16; reenacted without change, Laws, 2004, ch. 416, § 17, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-35 -->
+<a name="73-36-35"></a>
+
+## Miss. Code § 73-36-35. Practice of forestry by unregistered person; penalty; preferring charges.
+
+<sub>[us-ms/statutes/73/73-36-35](#73-36-35)</sub>
+
+Any person who practices or offers to practice the profession of forestry in this state without being registered in accordance with this chapter, or any person who uses in connection with his name, or otherwise assumes, uses or advertises any title or description tending to convey the impression that he is a registered forester without being registered in accordance with this chapter, or any person who presents or attempts to use as his own the license of another, or any person who gives any false or forged evidence of any kind to the board or any member in obtaining a license, or any person who attempts to use an expired or revoked license, or any person, firm, partnership or corporation who violates any of the provisions of this chapter and has not been issued an administrative fine by the board for the violation is guilty of a misdemeanor and, upon conviction, shall be fined not more than Five Thousand Dollars ($5,000.00) for each violation. The board, or any person or persons as may be designated by the board to act in its stead, is empowered to prefer charges for any violations of this chapter in any court of competent jurisdiction. It shall be the duty of all duly constituted officers of the law of this state to enforce the provisions of this chapter and to prosecute any persons, firms, partnerships or corporations violating same. Except as otherwise authorized in Section 7-5-39, the Attorney General of the state or his designated assistant shall act as legal advisor of the board and render such assistance as may be necessary in carrying out the provisions of this chapter.
+
+*History:* Laws, 1977, ch. 475, § 17; reenacted, Laws, 1983, ch. 326, § 18; reenacted, Laws, 1991, ch. 330, § 18; Laws, 2000, ch. 601, § 13; reenacted without change, Laws, 2004, ch. 416, § 18; Laws, 2007, ch. 398, § 3; Laws, 2012, ch. 546, § 39, eff from and after July 1, 2012.
+
+<!-- section us-ms/statutes/73/73-36-36 -->
+<a name="73-36-36"></a>
+
+## Miss. Code § 73-36-36. Administrative fine; notice and hearing; appeal.
+
+<sub>[us-ms/statutes/73/73-36-36](#73-36-36)</sub>
+
+In addition to the penalties provided under Section 73-36-33 and Section 73-36-35, any person, found by the board to be in violation of this chapter or any rule or regulation of the board, shall be subject to an administrative fine of not more than One Thousand Dollars ($1,000.00) for each violation. The person shall be given at least ten (10) days’ written notice and an opportunity for a hearing before the board. If the administrative fine is not paid within ninety (90) days after the date of the board’s order, the order shall become a judgment and may be filed and executed. Any person aggrieved of the board’s order may appeal the order to the Circuit Court of Hinds County within thirty (30) days after the date of the order of the board is issued. Appeal shall be on the record made before the board.
+
+*History:* Laws, 2000, ch. 601, § 15; reenacted without change, Laws, 2004, ch. 416, § 19, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/73/73-36-37 -->
+<a name="73-36-37"></a>
+
+## Miss. Code § 73-36-37. Repealed.
+
+<sub>[us-ms/statutes/73/73-36-37](#73-36-37)</sub>
+
+Repealed by Laws of 2004, ch. 416, § 20, eff from and after July 1, 2004.
+
+[Laws, 1979, ch. 301, § 26; Laws, 1979, ch. 357, § 19; Laws, 1983, ch. 326, § 19; Laws, 1991, ch. 330, § 19; Laws, 1999, ch. 445, § 18; Laws, 2000, ch. 601, § 14, eff from and after July 1, 2000]

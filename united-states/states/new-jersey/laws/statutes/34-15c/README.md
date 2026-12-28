@@ -1,0 +1,41 @@
+# N.J.S.A. 34:15C
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 15C. Code id: `us-nj/statutes`. 37 sections, 14,574 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:15C-1. Definitions](34-15C-1.md) · 809 words
+- [N.J.S.A. 34:15C-2. State Employment and Training Commission; created](34-15C-2.md) · 77 words
+- [N.J.S.A. 34:15C-3. Members of the commission; appointments; terms](34-15C-3.md) · 530 words
+- [N.J.S.A. 34:15C-4. Appointment of executive director; duties](34-15C-4.md) · 123 words
+- [N.J.S.A. 34:15C-5. Purpose of commission](34-15C-5.md) · 174 words
+- [N.J.S.A. 34:15C-6. Duties of commission](34-15C-6.md) · 536 words
+- [N.J.S.A. 34:15C-6.1. Report evaluating, projecting State's workforce needs](34-15C-6.1.md) · 247 words
+- [N.J.S.A. 34:15C-7. Preparation of New Jersey Unified Workforce Investment Plan](34-15C-7.md) · 788 words
+- [N.J.S.A. 34:15C-7.1. Selection of industries with growing, unmet demand for skilled workers](34-15C-7.1.md) · 642 words
+- [N.J.S.A. 34:15C-8. Establishment of performance standards for evaluating workforce investment system](34-15C-8.md) · 402 words
+- [N.J.S.A. 34:15C-10. Commission shall establish requirements for each workforce investment program](34-15C-10.md) · 64 words
+- [N.J.S.A. 34:15C-10.1. Certificate of approval for, application by qualifying schools](34-15C-10.1.md) · 1,278 words
+- [N.J.S.A. 34:15C-10.1a. Performance quality standards, established, Commissioner of Labor and Workforce Development; rules, regulations](34-15C-10.1a.md) · 868 words
+- [N.J.S.A. 34:15C-10.2. State Eligible Training Provider List](34-15C-10.2.md) · 1,035 words
+- [N.J.S.A. 34:15C-10.2a. Eligibility contingent upon actions of training provider](34-15C-10.2a.md) · 509 words
+- [N.J.S.A. 34:15C-10.3. Definitions](34-15C-10.3.md) · 403 words
+- [N.J.S.A. 34:15C-10.4. Applicability](34-15C-10.4.md) · 211 words
+- [N.J.S.A. 34:15C-10 (the second section 34:15C-10). Private career school entrance into school-to-school teach-out agreement](34-15C-10-second.md) · 228 words
+- [N.J.S.A. 34:15C-10.6. Approval of private career school to act as eligible transfer institution](34-15C-10.6.md) · 168 words
+- [N.J.S.A. 34:15C-10.7. Essential records filed by private career school](34-15C-10.7.md) · 461 words
+- [N.J.S.A. 34:15C-10.8. Unlawful practice, violation](34-15C-10.8.md) · 97 words
+- [N.J.S.A. 34:15C-10.9. Rules, regulations](34-15C-10.9.md) · 46 words
+- [N.J.S.A. 34:15C-11. Commission to coordinate initiatives with State departments](34-15C-11.md) · 550 words
+- [N.J.S.A. 34:15C-12. Preparation of annual budget for commission, funding](34-15C-12.md) · 127 words
+- [N.J.S.A. 34:15C-13. Rules, regulations](34-15C-13.md) · 26 words
+- [N.J.S.A. 34:15C-15. Workforce Investment Boards; representatives; duties, powers](34-15C-15.md) · 1,253 words
+- [N.J.S.A. 34:15C-15.1. Workforce investment board to maintain Internet website, webpage; contents](34-15C-15.1.md) · 366 words
+- [N.J.S.A. 34:15C-17. Findings, declarations relative to adult literacy](34-15C-17.md) · 139 words
+- [N.J.S.A. 34:15C-18. State Council for Adult Literacy Education Services](34-15C-18.md) · 633 words
+- [N.J.S.A. 34:15C-19. Purpose of council](34-15C-19.md) · 254 words
+- [N.J.S.A. 34:15C-20. Annual report to Governor, Legislature](34-15C-20.md) · 52 words
+- [N.J.S.A. 34:15C-21. Council on Gender Parity in Labor and Education](34-15C-21.md) · 454 words
+- [N.J.S.A. 34:15C-22. Duties of council](34-15C-22.md) · 388 words
+- [N.J.S.A. 34:15C-23. Authority of council](34-15C-23.md) · 69 words
+- [N.J.S.A. 34:15C-24. "New Jersey Advanced Manufacturing Council" established](34-15C-24.md) · 384 words
+- [N.J.S.A. 34:15C-25. New Jersey Advanced Manufacturing Council, duties, responsibilities; report, Governor, Legislature, State Employment and Training Commission](34-15C-25.md) · 114 words
+- [N.J.S.A. 34:15C-26. Council authorization](34-15C-26.md) · 69 words

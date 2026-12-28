@@ -1,0 +1,50 @@
+# N.J.S.A. 18A:12
+
+New Jersey Statutes, Title 18A. Education, chapter 12. Code id: `us-nj/statutes`. 46 sections, 8,552 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:12-1. Qualifications](18A-12-1.md) · 394 words
+- [N.J.S.A. 18A:12-1.1. Ineligibility for appointment to paid office or position filled by board](18A-12-1.1.md) · 76 words
+- [N.J.S.A. 18A:12-1.2. Criminal history background investigation for board of education members](18A-12-1.2.md) · 613 words
+- [N.J.S.A. 18A:12-1.3. Requiring student representative as nonvoting member of school district board that includes grades nine through 12; procedure; duties](18A-12-1.3.md) · 209 words
+- [N.J.S.A. 18A:12-2. Inconsistent interests or office prohibited](18A-12-2.md) · 78 words
+- [N.J.S.A. 18A:12-2.1. Oaths](18A-12-2.1.md) · 134 words
+- [N.J.S.A. 18A:12-2.2. False affirmation, disqualification, fourth degree crime](18A-12-2.2.md) · 62 words
+- [N.J.S.A. 18A:12-3. Cessation of membership](18A-12-3.md) · 189 words
+- [N.J.S.A. 18A:12-4. Compensation of members](18A-12-4.md) · 14 words
+- [N.J.S.A. 18A:12-5. Application of subarticle](18A-12-5.md) · 12 words
+- [N.J.S.A. 18A:12-6. Boards; number of members](18A-12-6.md) · 50 words
+- [N.J.S.A. 18A:12-7. Boards; appointments; vacancies](18A-12-7.md) · 69 words
+- [N.J.S.A. 18A:12-8. When appointed; commencement of terms](18A-12-8.md) · 67 words
+- [N.J.S.A. 18A:12-9. Terms of members of boards](18A-12-9.md) · 191 words
+- [N.J.S.A. 18A:12-10. Application of subarticle](18A-12-10.md) · 45 words
+- [N.J.S.A. 18A:12-11. Election and number of board members; terms](18A-12-11.md) · 63 words
+- [N.J.S.A. 18A:12-11.1. New district may elect three, five, seven or nine members](18A-12-11.1.md) · 310 words
+- [N.J.S.A. 18A:12-12. Increase or reduction in membership; resolution; submission of question](18A-12-12.md) · 88 words
+- [N.J.S.A. 18A:12-13. Membership increase](18A-12-13.md) · 191 words
+- [N.J.S.A. 18A:12-14. Reduction of membership; reduced number of members](18A-12-14.md) · 167 words
+- [N.J.S.A. 18A:12-15. Filling vacancies](18A-12-15.md) · 458 words
+- [N.J.S.A. 18A:12-15.1. Terms of board members in certain districts](18A-12-15.1.md) · 87 words
+- [N.J.S.A. 18A:12-16. Application of subarticle](18A-12-16.md) · 44 words
+- [N.J.S.A. 18A:12-17. Appointments; terms; vacancies](18A-12-17.md) · 105 words
+- [N.J.S.A. 18A:12-18. Resolution or petition for election of members; submission](18A-12-18.md) · 205 words
+- [N.J.S.A. 18A:12-19. 5-year terms](18A-12-19.md) · 76 words
+- [N.J.S.A. 18A:12-19.1. Decrease of term; voter's decision](18A-12-19.1.md) · 98 words
+- [N.J.S.A. 18A:12-19.2. Approval; succession](18A-12-19.2.md) · 75 words
+- [N.J.S.A. 18A:12-20. Indemnity of members of boards of education against cost of defense](18A-12-20.md) · 150 words
+- [N.J.S.A. 18A:12-21. Short title](18A-12-21.md) · 15 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-22. Findings, declarations](18A-12-22.md) · 109 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-23. Definitions](18A-12-23.md) · 413 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-23.1. Applicability of "School Ethics Act" to charter school administrators, trustees](18A-12-23.1.md) · 40 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-24. Conflicts of interest](18A-12-24.md) · 708 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-24.1. Code of Ethics for School Board Members](18A-12-24.1.md) · 323 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-25. Disclosure statements of employment, contracts or business with schools](18A-12-25.md) · 306 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-26. Financial disclosure statement](18A-12-26.md) · 308 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-27. School Ethics Commission](18A-12-27.md) · 326 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-28. Staff appointments; duties; powers](18A-12-28.md) · 269 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-29. Complaint procedures](18A-12-29.md) · 691 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-29.1. Appeal of determination of School Ethics Commission](18A-12-29.1.md) · 63 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-30. Imposition of sanctions](18A-12-30.md) · 78 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-31. Advisory opinions](18A-12-31.md) · 76 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-32. Jurisdiction preempted on pending matters](18A-12-32.md) · 33 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-33. Training program; requirements](18A-12-33.md) · 447 words · featured: School Ethics Act
+- [N.J.S.A. 18A:12-34. Rules, regulations](18A-12-34.md) · 27 words · featured: School Ethics Act

@@ -1,0 +1,51 @@
+# N.J.S.A. 40:37B
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 37B. Code id: `us-nj/statutes`. 47 sections, 9,765 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:37B-1. Short title](40-37B-1.md) · 17 words
+- [N.J.S.A. 40:37B-2. Definitions](40-37B-2.md) · 717 words
+- [N.J.S.A. 40:37B-3. Creation of authority; membership; filing and publication of resolution](40-37B-3.md) · 293 words
+- [N.J.S.A. 40:37B-4. Dissolution of authority; grounds; filing of resolution](40-37B-4.md) · 237 words
+- [N.J.S.A. 40:37B-5. Appointment of members; terms; filling of vacancies](40-37B-5.md) · 270 words
+- [N.J.S.A. 40:37B-6. Election of chairman and vice-chairman; appointment of other officers, agents and employees](40-37B-6.md) · 93 words
+- [N.J.S.A. 40:37B-7. Vesting of powers; quorum](40-37B-7.md) · 76 words
+- [N.J.S.A. 40:37B-8. Compensation and expenses](40-37B-8.md) · 147 words
+- [N.J.S.A. 40:37B-9. Unlawful interest in contracts](40-37B-9.md) · 170 words
+- [N.J.S.A. 40:37B-10. Purpose of authority](40-37B-10.md) · 64 words
+- [N.J.S.A. 40:37B-11. Creation of other authority for same or similar purposes prohibited](40-37B-11.md) · 50 words
+- [N.J.S.A. 40:37B-12. Body politic and corporate; powers and duties](40-37B-12.md) · 614 words
+- [N.J.S.A. 40:37B-13. Facility charges](40-37B-13.md) · 58 words
+- [N.J.S.A. 40:37B-14. Compliance of facility charges with terms of lease or other agreement; adjustment of charges](40-37B-14.md) · 170 words
+- [N.J.S.A. 40:37B-15. Issuance of bonds and notes; contents of bond resolution](40-37B-15.md) · 137 words
+- [N.J.S.A. 40:37B-16. Purpose of issuance; series bonds; maturity; interest; denominations; execution; redemption; types of bonds](40-37B-16.md) · 276 words
+- [N.J.S.A. 40:37B-17. Act as sole authority for issuance of bonds; inapplicability of other laws](40-37B-17.md) · 30 words
+- [N.J.S.A. 40:37B-18. Sale of bonds and notes](40-37B-18.md) · 82 words
+- [N.J.S.A. 40:37B-19. Bond anticipation notes; sale; report](40-37B-19.md) · 68 words
+- [N.J.S.A. 40:37B-20. Public sale of bonds upon sealed proposals; exceptions; deposit; confirmation of private sale](40-37B-20.md) · 244 words
+- [N.J.S.A. 40:37B-21. Notice of public bond sale; contents; publication](40-37B-21.md) · 128 words
+- [N.J.S.A. 40:37B-22. Terms and conditions of sale](40-37B-22.md) · 442 words
+- [N.J.S.A. 40:37B-23. Sale of bonds by treasurer; report](40-37B-23.md) · 62 words
+- [N.J.S.A. 40:37B-24. Unlawful acts in issuance or sale of obligations](40-37B-24.md) · 297 words
+- [N.J.S.A. 40:37B-25. Failing copy of bond resolution; publication of notice](40-37B-25.md) · 298 words
+- [N.J.S.A. 40:37B-26. Covenants with bondholders](40-37B-26.md) · 760 words
+- [N.J.S.A. 40:37B-27. Default by authority; appointment of trustee; powers and duties](40-37B-27.md) · 567 words
+- [N.J.S.A. 40:37B-28. Appointment of receiver](40-37B-28.md) · 260 words
+- [N.J.S.A. 40:37B-29. Negotiability of bonds or other obligations](40-37B-29.md) · 98 words
+- [N.J.S.A. 40:37B-30. Liability on bonds](40-37B-30.md) · 106 words
+- [N.J.S.A. 40:37B-31. Acquisition of property; eminent domain](40-37B-31.md) · 218 words
+- [N.J.S.A. 40:37B-32. Additional powers](40-37B-32.md) · 345 words
+- [N.J.S.A. 40:37B-33. Aid and co-operation of counties or municipalities; powers](40-37B-33.md) · 184 words
+- [N.J.S.A. 40:37B-34. Sale, lease, loan, grant or conveyance of, or permit to use, real or personal property of county or municipality](40-37B-34.md) · 232 words
+- [N.J.S.A. 40:37B-35. Appropriation of money by counties or municipalities; loans or donations to authority](40-37B-35.md) · 313 words
+- [N.J.S.A. 40:37B-36. Lease by county or municipality for use of public facilities](40-37B-36.md) · 277 words
+- [N.J.S.A. 40:37B-37. Mortgage, pledge, encumbrance or other disposal of public facilities](40-37B-37.md) · 96 words
+- [N.J.S.A. 40:37B-38. Exemption of property of authority from levy and sale](40-37B-38.md) · 85 words
+- [N.J.S.A. 40:37B-39. Annual payments to municipalities in lieu of taxes](40-37B-39.md) · 134 words
+- [N.J.S.A. 40:37B-40. Bonds as legal investments](40-37B-40.md) · 110 words
+- [N.J.S.A. 40:37B-41. Tax exemption](40-37B-41.md) · 146 words
+- [N.J.S.A. 40:37B-42. Guarantee of vested rights of bondholders](40-37B-42.md) · 164 words
+- [N.J.S.A. 40:37B-43. Undertaking for deposits of authority](40-37B-43.md) · 173 words
+- [N.J.S.A. 40:37B-44. Annual audit](40-37B-44.md) · 104 words
+- [N.J.S.A. 40:37B-45. Filing of copy of bond resolution](40-37B-45.md) · 89 words
+- [N.J.S.A. 40:37B-46. Construction of act](40-37B-46.md) · 150 words
+- [N.J.S.A. 40:37B-47. Severability](40-37B-47.md) · 114 words

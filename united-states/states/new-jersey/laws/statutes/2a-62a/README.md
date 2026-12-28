@@ -1,0 +1,44 @@
+# N.J.S.A. 2A:62A
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 62A. Code id: `us-nj/statutes`. 40 sections, 7,018 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:62A-1. Civil immunity for emergency care](2A-62A-1.md) · 120 words
+- [N.J.S.A. 2A:62A-1.1. Immunity from civil damages for certain law enforcement officers at accident scenes](2A-62A-1.1.md) · 79 words
+- [N.J.S.A. 2A:62A-1.2. Immunity from civil damages for firefighters at accident scenes](2A-62A-1.2.md) · 80 words
+- [N.J.S.A. 2A:62A-1.3. Immunity from civil liability for certain health care professionals, certain situations](2A-62A-1.3.md) · 478 words
+- [N.J.S.A. 2A:62A-2. Short title](2A-62A-2.md) · 14 words
+- [N.J.S.A. 2A:62A-3. Treatment by medical personnel for dependency upon or illegal use of controlled dangerous substances or use of intoxicating vapor releasing chemical; immunity from liability](2A-62A-3.md) · 199 words
+- [N.J.S.A. 2A:62A-4. School personnel not liable for civil damages under certain circumstances](2A-62A-4.md) · 109 words
+- [N.J.S.A. 2A:62A-5. Persons providing assistance in a liquefied petroleum gas or liquefied natural gas accident or emergency; immunity from liability](2A-62A-5.md) · 188 words
+- [N.J.S.A. 2A:62A-6. Athletic officials' immunity](2A-62A-6.md) · 390 words
+- [N.J.S.A. 2A:62A-6.1. Exemption from liability](2A-62A-6.1.md) · 146 words
+- [N.J.S.A. 2A:62A-6.2. Sponsors of sports teams](2A-62A-6.2.md) · 165 words
+- [N.J.S.A. 2A:62A-7. Third party immunity](2A-62A-7.md) · 156 words
+- [N.J.S.A. 2A:62A-8. Limitations](2A-62A-8.md) · 121 words
+- [N.J.S.A. 2A:62A-9. Gross negligency, intentional misconduct](2A-62A-9.md) · 35 words
+- [N.J.S.A. 2A:62A-10. Civil, criminal immunity for obtaining specimens](2A-62A-10.md) · 247 words
+- [N.J.S.A. 2A:62A-11. Certificate](2A-62A-11.md) · 74 words
+- [N.J.S.A. 2A:62A-12. Definitions](2A-62A-12.md) · 234 words
+- [N.J.S.A. 2A:62A-13. Limited immunity for association](2A-62A-13.md) · 98 words
+- [N.J.S.A. 2A:62A-14. Amendment of bylaws](2A-62A-14.md) · 70 words
+- [N.J.S.A. 2A:62A-15. Immunity to local emergency planning committee members](2A-62A-15.md) · 148 words
+- [N.J.S.A. 2A:62A-16. Health care professionals, immunity from civil liability; duty to warn and protect](2A-62A-16.md) · 1,053 words
+- [N.J.S.A. 2A:62A-17. Court order required for certain disclosures](2A-62A-17.md) · 86 words
+- [N.J.S.A. 2A:62A-18. Reports of suspected arson related burn injuries, immunity](2A-62A-18.md) · 59 words
+- [N.J.S.A. 2A:62A-19. Civil immunity for emergency medical technician instructors](2A-62A-19.md) · 172 words
+- [N.J.S.A. 2A:62A-20. Immunity from civil liability for use of chemical substance for self-defense](2A-62A-20.md) · 118 words
+- [N.J.S.A. 2A:62A-21. Additional right of action, recovery](2A-62A-21.md) · 165 words
+- [N.J.S.A. 2A:62A-22. Rights, remedies, limitations declared additional, cumulative](2A-62A-22.md) · 50 words
+- [N.J.S.A. 2A:62A-23. Legislative findings relative to acquisition, deployment, use of automated external defibrillators; immunity from civil liability](2A-62A-23.md) · 139 words
+- [N.J.S.A. 2A:62A-24. Definitions relative to acquisition, deployment, use of automated external defibrillators](2A-62A-24.md) · 96 words
+- [N.J.S.A. 2A:62A-25. Responsibilities of person, entity acquiring automated external defibrillator](2A-62A-25.md) · 223 words
+- [N.J.S.A. 2A:62A-26. Requirements for user of defibrillator](2A-62A-26.md) · 65 words
+- [N.J.S.A. 2A:62A-27. Immunity from civil liability for user of defibrillator; exceptions](2A-62A-27.md) · 228 words
+- [N.J.S.A. 2A:62A-28. Definitions relative to placement of automated external defibrillators in State buildings](2A-62A-28.md) · 52 words
+- [N.J.S.A. 2A:62A-29. Guidelines with respect to placement of automated external defibrillators in State buildings](2A-62A-29.md) · 187 words
+- [N.J.S.A. 2A:62A-30. Findings, declarations relative to use of defibrillators in health clubs](2A-62A-30.md) · 278 words
+- [N.J.S.A. 2A:62A-31. Requirements of health clubs relative to defibrillators](2A-62A-31.md) · 278 words
+- [N.J.S.A. 2A:62A-32. Violations, penalties](2A-62A-32.md) · 188 words
+- [N.J.S.A. 2A:62A-33. Immunity from civil, criminal liability](2A-62A-33.md) · 90 words
+- [N.J.S.A. 2A:62A-34. Rules, regulations](2A-62A-34.md) · 51 words
+- [N.J.S.A. 2A:62A-35. Immunity from liability for property damages for entering a motor vehicle to remove an unattended, unsupervised child](2A-62A-35.md) · 289 words

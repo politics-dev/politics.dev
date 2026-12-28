@@ -1,0 +1,57 @@
+# N.J.S.A. 45:5B
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 5B. Code id: `us-nj/statutes`. 53 sections, 12,799 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:5B-1. Short title](45-5B-1.md) · 17 words
+- [N.J.S.A. 45:5B-2. Legislative findings and declarations](45-5B-2.md) · 143 words
+- [N.J.S.A. 45:5B-3. Definitions](45-5B-3.md) · 2,072 words
+- [N.J.S.A. 45:5B-4. New Jersey State Board of Cosmetology and Hairstyling](45-5B-4.md) · 272 words
+- [N.J.S.A. 45:5B-5. Board members; appointment; terms; compensation](45-5B-5.md) · 147 words
+- [N.J.S.A. 45:5B-6. Duties of board](45-5B-6.md) · 805 words
+- [N.J.S.A. 45:5B-6.1. Board of Cosmetology and Hairstyling to establish requirements for students in training, textured hair, services](45-5B-6.1.md) · 75 words
+- [N.J.S.A. 45:5B-7. Services requiring license; exceptions](45-5B-7.md) · 252 words
+- [N.J.S.A. 45:5B-8. Premises exceptions](45-5B-8.md) · 288 words
+- [N.J.S.A. 45:5B-9. Shop licenses](45-5B-9.md) · 118 words
+- [N.J.S.A. 45:5B-9.1. Mobile facility operation, structure requirements, ADA compliance; chair or booth rental license, scope of services](45-5B-9.1.md) · 508 words
+- [N.J.S.A. 45:5B-9.2. Limited cosmetic retail service license, parameters](45-5B-9.2.md) · 359 words
+- [N.J.S.A. 45:5B-10. Licenses for schools required](45-5B-10.md) · 119 words
+- [N.J.S.A. 45:5B-10.1. Licensed school of cosmetology and hairstyling, distance learning](45-5B-10.1.md) · 70 words
+- [N.J.S.A. 45:5B-11. Practicing license requirement](45-5B-11.md) · 269 words
+- [N.J.S.A. 45:5B-11.1. Chair or booth rental arrangements, licenses, scope of services](45-5B-11.1.md) · 264 words
+- [N.J.S.A. 45:5B-12. Unlawful practices; persons](45-5B-12.md) · 257 words
+- [N.J.S.A. 45:5B-12.1. License under act required for certain practices](45-5B-12.1.md) · 104 words
+- [N.J.S.A. 45:5B-12.2. Display of license without showing home address](45-5B-12.2.md) · 64 words
+- [N.J.S.A. 45:5B-13. Unlawful practices; shops, owners](45-5B-13.md) · 199 words
+- [N.J.S.A. 45:5B-14. Unlawful practices; schools, owners](45-5B-14.md) · 412 words
+- [N.J.S.A. 45:5B-15. Unlawful practices; teachers](45-5B-15.md) · 304 words
+- [N.J.S.A. 45:5B-16. Application for licensure](45-5B-16.md) · 98 words
+- [N.J.S.A. 45:5B-17. Licensure as cosmetologist-hairstylist](45-5B-17.md) · 147 words
+- [N.J.S.A. 45:5B-20. Initial licensure as beautician](45-5B-20.md) · 171 words
+- [N.J.S.A. 45:5B-21. Initial licensure as barber](45-5B-21.md) · 166 words
+- [N.J.S.A. 45:5B-22. Initial licensure as manicurist](45-5B-22.md) · 146 words
+- [N.J.S.A. 45:5B-22.1. Initial licensure as skin care specialist](45-5B-22.1.md) · 161 words
+- [N.J.S.A. 45:5B-22.2. Initial licensure as a hair braiding specialist](45-5B-22.2.md) · 378 words
+- [N.J.S.A. 45:5B-22.3. Prospective shampoo technician, requirements if not enrolled in a program leading to licensure](45-5B-22.3.md) · 112 words
+- [N.J.S.A. 45:5B-22.4. Practical examination, shampoo technicians](45-5B-22.4.md) · 255 words
+- [N.J.S.A. 45:5B-22.5. Reactivation, shampoo technician certification](45-5B-22.5.md) · 100 words
+- [N.J.S.A. 45:5B-22.6. Rules, regulations](45-5B-22.6.md) · 107 words
+- [N.J.S.A. 45:5B-23. Licensure as teacher of cosmetology and hairstyling](45-5B-23.md) · 290 words
+- [N.J.S.A. 45:5B-23.1. Regulations](45-5B-23.1.md) · 104 words
+- [N.J.S.A. 45:5B-25. Eligibility to obtain student permit](45-5B-25.md) · 218 words
+- [N.J.S.A. 45:5B-26. Application fee; examination; temporary permit](45-5B-26.md) · 126 words
+- [N.J.S.A. 45:5B-27. Examinations](45-5B-27.md) · 52 words
+- [N.J.S.A. 45:5B-27.1. Textured hair, subject matter to be tested on, examination](45-5B-27.1.md) · 47 words
+- [N.J.S.A. 45:5B-28. Licensure from another state, country; eligibility for licensure; three-year pilot program established](45-5B-28.md) · 587 words
+- [N.J.S.A. 45:5B-31. Application for licensure to open shop](45-5B-31.md) · 566 words
+- [N.J.S.A. 45:5B-31.1. Chair or booth rental license, application, requirements; rules, regulations](45-5B-31.1.md) · 212 words
+- [N.J.S.A. 45:5B-32. Application to open school; inspection; bond; fee](45-5B-32.md) · 109 words
+- [N.J.S.A. 45:5B-33. Bond for licensed schools; grievance against school; initiation of action on bond](45-5B-33.md) · 63 words
+- [N.J.S.A. 45:5B-34. Biennial license renewal](45-5B-34.md) · 74 words
+- [N.J.S.A. 45:5B-35. Renewal of shop, school license](45-5B-35.md) · 88 words
+- [N.J.S.A. 45:5B-35.1. Prior licenses valid](45-5B-35.1.md) · 68 words
+- [N.J.S.A. 45:5B-36. Notification of change of location, ownership of shop, school](45-5B-36.md) · 409 words
+- [N.J.S.A. 45:5B-37. Lawful sales or services; inapplicability of law; regulations to prevent health hazards](45-5B-37.md) · 110 words
+- [N.J.S.A. 45:5B-38. Construction of act relative to right of State Board of Education to establish, operate, approve courses](45-5B-38.md) · 175 words
+- [N.J.S.A. 45:5B-39. Legal justification to inspect certain areas](45-5B-39.md) · 64 words
+- [N.J.S.A. 45:5B-40. Construction of act relative to sale of merchandise, provision of certain services](45-5B-40.md) · 117 words
+- [N.J.S.A. 45:5B-41. Supersedure](45-5B-41.md) · 361 words

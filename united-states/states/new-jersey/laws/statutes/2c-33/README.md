@@ -1,0 +1,47 @@
+# N.J.S.A. 2C:33
+
+New Jersey Statutes, Title 2C. The New Jersey Code Of Criminal Justice, chapter 33. Code id: `us-nj/statutes`. 43 sections, 15,275 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2C:33-1. Riot; failure to disperse](2C-33-1.md) · 348 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-2. Disorderly conduct](2C-33-2.md) · 323 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-2.1. "Public place" defined; loitering to obtain or distribute CDS is a disorderly persons offense](2C-33-2.1.md) · 271 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-2.2. Penalties, fines for parents, legal guardians demonstrating willful, wanton disregard, conduct of juvenile](2C-33-2.2.md) · 206 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-3. False public alarms](2C-33-3.md) · 733 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-3.2. Fines for violation of N.J.S.2C:33-3](2C-33-3.2.md) · 120 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-4. Harassment](2C-33-4.md) · 205 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-4.1. Crime of cyber-harassment](2C-33-4.1.md) · 496 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-4.2. Education, awareness of cyber-harassment, assistance to victims, promotion of prevention training, initiatives; public servants](2C-33-4.2.md) · 420 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-7. Obstructing highways and other public passages](2C-33-7.md) · 176 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-8. Disrupting meetings and processions](2C-33-8.md) · 32 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-8.1. Definitions relative to disruption of funerals, violations, disorderly persons offense](2C-33-8.1.md) · 286 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-9. Desecration of venerated objects](2C-33-9.md) · 30 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-10. Causing fear of unlawful bodily violence, crime of third degree; act of graffiti, additional penalty](2C-33-10.md) · 177 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-11. Defacement of private property, crime of fourth degree; act of graffiti, additional penalty](2C-33-11.md) · 186 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-11.1. Certain actions relevant to evictions, disorderly persons offense](2C-33-11.1.md) · 359 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-12. Maintaining a nuisance](2C-33-12.md) · 184 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-12.1. Abating nuisance](2C-33-12.1.md) · 180 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-12.2. Sexually oriented business, nuisance; crime](2C-33-12.2.md) · 362 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-13. Smoking in public](2C-33-13.md) · 299 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-13.1. Providing certain items to a person under 21 years of age, petty disorderly persons offense](2C-33-13.1.md) · 414 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-14. Interference with transportation](2C-33-14.md) · 489 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-14.1. Vandalizing railroad crossing devices, property; grading of offenses; graffiti](2C-33-14.1.md) · 286 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-15. Possession, consumption by persons under legal age; penalty](2C-33-15.md) · 3,136 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-15.1. Report by Attorney General; taskforce](2C-33-15.1.md) · 1,092 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-16. Bringing alcoholic beverages, cannabis items onto school property; disorderly person](2C-33-16.md) · 131 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-17. Availability of alcoholic beverages to underaged, offenses](2C-33-17.md) · 356 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-19. Possession of remotely activated paging devices on school property, disorderly persons offense; exemptions](2C-33-19.md) · 211 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-20. Use of remotely activated paging device during commission of certain crimes is a crime of fourth degree](2C-33-20.md) · 56 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-21. Interception or use of official communications](2C-33-21.md) · 100 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-22. Possession of emergency communications receiver](2C-33-22.md) · 55 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-23. Radar device not included](2C-33-23.md) · 28 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-23.1. License required for certain radio transmissions](2C-33-23.1.md) · 199 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-23.2. Violations, fourth-degree crime](2C-33-23.2.md) · 24 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-23.3. Offense relative to access of information indicating the location of law enforcement vehicles](2C-33-23.3.md) · 364 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-24. "Act of graffiti."](2C-33-24.md) · 37 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-26. Sale of motor vehicles on Sunday; exemption](2C-33-26.md) · 380 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-27. Consumption of alcohol in restaurants](2C-33-27.md) · 269 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-28. Solicitation, recruitment to join criminal street gang; crime, degrees, sentencing](2C-33-28.md) · 536 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-29. Crime of gang criminality; "criminal street gang" defined; grading of offense](2C-33-29.md) · 377 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-30. Crime of promotion of organized street crime; grading of offense](2C-33-30.md) · 176 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-31. Crime of dogfighting, penalties; definitions](2C-33-31.md) · 587 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:33-32. Leader, financier of dog fighting network; penalties](2C-33-32.md) · 579 words · featured: New Jersey Code of Criminal Justice

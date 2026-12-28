@@ -1,0 +1,151 @@
+# N.J.S.A. 40:41A
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 41A. Code id: `us-nj/statutes`. 147 sections, 25,260 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:41A-1. Submission of charter study question](40-41A-1.md) · 407 words
+- [N.J.S.A. 40:41A-2. Election of charter study commission](40-41A-2.md) · 121 words
+- [N.J.S.A. 40:41A-3. Nominating petitions](40-41A-3.md) · 384 words
+- [N.J.S.A. 40:41A-4. Canvass of returns](40-41A-4.md) · 250 words
+- [N.J.S.A. 40:41A-5. Organization meeting of commission](40-41A-5.md) · 158 words
+- [N.J.S.A. 40:41A-6. Vacancies](40-41A-6.md) · 103 words
+- [N.J.S.A. 40:41A-7. Duties of commission](40-41A-7.md) · 75 words
+- [N.J.S.A. 40:41A-8. Advisors to the charter study commission](40-41A-8.md) · 591 words
+- [N.J.S.A. 40:41A-9. State participation in charter studies](40-41A-9.md) · 99 words
+- [N.J.S.A. 40:41A-10. Expenses and compensation of the commission](40-41A-10.md) · 152 words
+- [N.J.S.A. 40:41A-11. Dissemination of information](40-41A-11.md) · 39 words
+- [N.J.S.A. 40:41A-12. Report and publication of findings](40-41A-12.md) · 181 words
+- [N.J.S.A. 40:41A-13. Recommendations](40-41A-13.md) · 184 words
+- [N.J.S.A. 40:41A-14. Additional recommendations](40-41A-14.md) · 274 words
+- [N.J.S.A. 40:41A-15. Date of charter referendum](40-41A-15.md) · 186 words
+- [N.J.S.A. 40:41A-16. Form of the referendum question](40-41A-16.md) · 129 words
+- [N.J.S.A. 40:41A-17. Petition for special charter](40-41A-17.md) · 118 words
+- [N.J.S.A. 40:41A-18. Discharge of commission](40-41A-18.md) · 109 words
+- [N.J.S.A. 40:41A-19. Adoption of optional plan](40-41A-19.md) · 35 words
+- [N.J.S.A. 40:41A-20. Petition; contents; filing; election; ballot](40-41A-20.md) · 130 words
+- [N.J.S.A. 40:41A-21. Election; time; ballot](40-41A-21.md) · 92 words
+- [N.J.S.A. 40:41A-22. Moratorium on other petitions](40-41A-22.md) · 60 words
+- [N.J.S.A. 40:41A-23. After adoption or rejection, no vote on change for 3 years](40-41A-23.md) · 108 words
+- [N.J.S.A. 40:41A-24. Incorporation](40-41A-24.md) · 23 words
+- [N.J.S.A. 40:41A-25. Government of county after adoption of optional plan](40-41A-25.md) · 59 words
+- [N.J.S.A. 40:41A-26. General law](40-41A-26.md) · 205 words
+- [N.J.S.A. 40:41A-27. County powers generally](40-41A-27.md) · 676 words
+- [N.J.S.A. 40:41A-28. Municipal powers](40-41A-28.md) · 97 words
+- [N.J.S.A. 40:41A-29. Municipal or regional advisory councils](40-41A-29.md) · 92 words
+- [N.J.S.A. 40:41A-30. Grant of powers to county](40-41A-30.md) · 249 words
+- [N.J.S.A. 40:41A-31. Form; designation](40-41A-31.md) · 39 words
+- [N.J.S.A. 40:41A-32. Elected officers; governing body defined; exercise of administrative or executive functions by county executive](40-41A-32.md) · 153 words
+- [N.J.S.A. 40:41A-33. Qualifications, election, term](40-41A-33.md) · 38 words
+- [N.J.S.A. 40:41A-34. Salary](40-41A-34.md) · 61 words
+- [N.J.S.A. 40:41A-35. County executive, filling of vacancy in office; procedure](40-41A-35.md) · 411 words
+- [N.J.S.A. 40:41A-35.1. Filling of vacancy, interim selection pending election of successor](40-41A-35.1.md) · 316 words
+- [N.J.S.A. 40:41A-36. Duties](40-41A-36.md) · 320 words
+- [N.J.S.A. 40:41A-37. Powers of county executive](40-41A-37.md) · 868 words
+- [N.J.S.A. 40:41A-38. Legislative power; exercise by ordinance; exceptions; exercise by resolution](40-41A-38.md) · 412 words
+- [N.J.S.A. 40:41A-39. Chairman and vice-chairman; selection](40-41A-39.md) · 25 words
+- [N.J.S.A. 40:41A-40. County executive at meetings](40-41A-40.md) · 14 words
+- [N.J.S.A. 40:41A-41. Board powers](40-41A-41.md) · 198 words
+- [N.J.S.A. 40:41A-42. Appointment](40-41A-42.md) · 37 words
+- [N.J.S.A. 40:41A-43. Qualifications](40-41A-43.md) · 50 words
+- [N.J.S.A. 40:41A-44. Duties](40-41A-44.md) · 68 words
+- [N.J.S.A. 40:41A-45. Form; designation](40-41A-45.md) · 39 words
+- [N.J.S.A. 40:41A-46. Officers](40-41A-46.md) · 40 words
+- [N.J.S.A. 40:41A-47. Qualifications, appointment, term](40-41A-47.md) · 351 words
+- [N.J.S.A. 40:41A-48. Salary](40-41A-48.md) · 52 words
+- [N.J.S.A. 40:41A-49. Vacancies](40-41A-49.md) · 121 words
+- [N.J.S.A. 40:41A-50. Duties](40-41A-50.md) · 353 words
+- [N.J.S.A. 40:41A-51. Powers](40-41A-51.md) · 234 words
+- [N.J.S.A. 40:41A-52. Legislative power; exercise by ordinance; exceptions; exercise by resolution](40-41A-52.md) · 317 words
+- [N.J.S.A. 40:41A-53. Chairman and vice-chairman; election; duties](40-41A-53.md) · 45 words
+- [N.J.S.A. 40:41A-54. County manager; rights at meetings](40-41A-54.md) · 20 words
+- [N.J.S.A. 40:41A-55. Board powers](40-41A-55.md) · 270 words
+- [N.J.S.A. 40:41A-56. Appointment](40-41A-56.md) · 36 words
+- [N.J.S.A. 40:41A-57. Qualifications](40-41A-57.md) · 49 words
+- [N.J.S.A. 40:41A-58. Duties](40-41A-58.md) · 70 words
+- [N.J.S.A. 40:41A-59. Form; designation](40-41A-59.md) · 39 words
+- [N.J.S.A. 40:41A-60. Elected officers; governing body; definition; exercise of administrative or executive functions by county supervisor](40-41A-60.md) · 152 words
+- [N.J.S.A. 40:41A-61. Qualifications, election, term](40-41A-61.md) · 38 words
+- [N.J.S.A. 40:41A-62. Salary](40-41A-62.md) · 39 words
+- [N.J.S.A. 40:41A-63. Vacancies](40-41A-63.md) · 130 words
+- [N.J.S.A. 40:41A-64. Duties](40-41A-64.md) · 216 words
+- [N.J.S.A. 40:41A-65. Powers](40-41A-65.md) · 238 words
+- [N.J.S.A. 40:41A-66. Legislative power; exercise by ordinance; exceptions; exercise by resolution](40-41A-66.md) · 410 words
+- [N.J.S.A. 40:41A-67. Board powers](40-41A-67.md) · 282 words
+- [N.J.S.A. 40:41A-68. Appointment](40-41A-68.md) · 11 words
+- [N.J.S.A. 40:41A-69. Qualifications](40-41A-69.md) · 50 words
+- [N.J.S.A. 40:41A-70. Duties](40-41A-70.md) · 249 words
+- [N.J.S.A. 40:41A-71. Powers](40-41A-71.md) · 214 words
+- [N.J.S.A. 40:41A-72. Form; designation](40-41A-72.md) · 39 words
+- [N.J.S.A. 40:41A-73. Elected officers](40-41A-73.md) · 40 words
+- [N.J.S.A. 40:41A-74. Qualifications, election, term](40-41A-74.md) · 41 words
+- [N.J.S.A. 40:41A-75. Salary](40-41A-75.md) · 29 words
+- [N.J.S.A. 40:41A-76. Vacancies](40-41A-76.md) · 92 words
+- [N.J.S.A. 40:41A-77. Duties](40-41A-77.md) · 178 words
+- [N.J.S.A. 40:41A-78. Powers](40-41A-78.md) · 142 words
+- [N.J.S.A. 40:41A-79. Legislative power; exercise by ordinance; exceptions; exercise by resolution](40-41A-79.md) · 344 words
+- [N.J.S.A. 40:41A-80. President and vice-president; election](40-41A-80.md) · 32 words
+- [N.J.S.A. 40:41A-81. Board powers](40-41A-81.md) · 273 words
+- [N.J.S.A. 40:41A-82. Appointment](40-41A-82.md) · 11 words
+- [N.J.S.A. 40:41A-83. Qualification](40-41A-83.md) · 50 words
+- [N.J.S.A. 40:41A-84. Duties](40-41A-84.md) · 251 words
+- [N.J.S.A. 40:41A-85. Powers](40-41A-85.md) · 236 words
+- [N.J.S.A. 40:41A-86. Separation of powers](40-41A-86.md) · 313 words
+- [N.J.S.A. 40:41A-87. Appointments and dismissal; suspension procedure](40-41A-87.md) · 424 words
+- [N.J.S.A. 40:41A-88. Elective officers; removal by recall petition and vote](40-41A-88.md) · 54 words
+- [N.J.S.A. 40:41A-89. Recall petition](40-41A-89.md) · 41 words
+- [N.J.S.A. 40:41A-90. Signatures to recall petition](40-41A-90.md) · 216 words
+- [N.J.S.A. 40:41A-91. Notice to officer; recall election; notice of filing of petition](40-41A-91.md) · 162 words
+- [N.J.S.A. 40:41A-92. Ballots](40-41A-92.md) · 213 words
+- [N.J.S.A. 40:41A-93. Removal of more than one officer](40-41A-93.md) · 59 words
+- [N.J.S.A. 40:41A-94. Election of successor; use of recall ballot](40-41A-94.md) · 97 words
+- [N.J.S.A. 40:41A-95. Laws governing recall elections; selection of candidate for successor of recalled incumbent](40-41A-95.md) · 121 words
+- [N.J.S.A. 40:41A-96. Publication of notices of arrangements for recall elections; conduct](40-41A-96.md) · 31 words
+- [N.J.S.A. 40:41A-97. Results of elections](40-41A-97.md) · 103 words
+- [N.J.S.A. 40:41A-98. Successor where incumbent resigns or is recalled](40-41A-98.md) · 50 words
+- [N.J.S.A. 40:41A-99. Meetings of board; journal](40-41A-99.md) · 156 words
+- [N.J.S.A. 40:41A-100. Rules of procedure; quorum; resolutions; compensation](40-41A-100.md) · 140 words
+- [N.J.S.A. 40:41A-101. Ordinances](40-41A-101.md) · 1,355 words
+- [N.J.S.A. 40:41A-102. Recording of ordinances and resolutions](40-41A-102.md) · 102 words
+- [N.J.S.A. 40:41A-103. Rules and regulations; filing; publication](40-41A-103.md) · 84 words
+- [N.J.S.A. 40:41A-104. Petition; percentage of registered voters required](40-41A-104.md) · 71 words
+- [N.J.S.A. 40:41A-105. Power of referendum; time for filing petition](40-41A-105.md) · 236 words
+- [N.J.S.A. 40:41A-106. Petition papers; affidavits](40-41A-106.md) · 201 words
+- [N.J.S.A. 40:41A-107. Filing of petition papers; examination; certification of result](40-41A-107.md) · 124 words
+- [N.J.S.A. 40:41A-108. Amendment of initiative or referendum petition](40-41A-108.md) · 122 words
+- [N.J.S.A. 40:41A-109. Suspension of ordinance](40-41A-109.md) · 84 words
+- [N.J.S.A. 40:41A-110. Submission to board of freeholders](40-41A-110.md) · 56 words
+- [N.J.S.A. 40:41A-111. Submission of ordinance to voters; withdrawal of petition](40-41A-111.md) · 113 words
+- [N.J.S.A. 40:41A-112. Referendum election](40-41A-112.md) · 91 words
+- [N.J.S.A. 40:41A-113. Number of proposed ordinances voted upon; time between special elections](40-41A-113.md) · 40 words
+- [N.J.S.A. 40:41A-114. Publication of ordinance](40-41A-114.md) · 65 words
+- [N.J.S.A. 40:41A-115. Ballots](40-41A-115.md) · 98 words
+- [N.J.S.A. 40:41A-116. Results of election; conflicting measures](40-41A-116.md) · 66 words
+- [N.J.S.A. 40:41A-117. Division of county adopting a district representation system under section 40:41A-14c into districts](40-41A-117.md) · 31 words
+- [N.J.S.A. 40:41A-118. District commissioners; certification of boundaries](40-41A-118.md) · 282 words
+- [N.J.S.A. 40:41A-119. Meeting of district commissioners; division into districts](40-41A-119.md) · 70 words
+- [N.J.S.A. 40:41A-120. Boundaries of districts; population difference](40-41A-120.md) · 33 words
+- [N.J.S.A. 40:41A-121. Report, certificate, ESRI Shapefile](40-41A-121.md) · 143 words
+- [N.J.S.A. 40:41A-122. Notice of district boundaries; publication](40-41A-122.md) · 90 words
+- [N.J.S.A. 40:41A-123. Adjustments in district boundaries following census](40-41A-123.md) · 86 words
+- [N.J.S.A. 40:41A-124. Schedule of installation of optional plan adopted](40-41A-124.md) · 847 words
+- [N.J.S.A. 40:41A-125. Adoption of the administrative code](40-41A-125.md) · 297 words
+- [N.J.S.A. 40:41A-126. Effective date of administrative code](40-41A-126.md) · 63 words
+- [N.J.S.A. 40:41A-127. Existing resolutions remain in force where not inconsistent](40-41A-127.md) · 42 words
+- [N.J.S.A. 40:41A-128. Appointments between election and time of taking office under optional plan; pending actions and proceedings](40-41A-128.md) · 217 words
+- [N.J.S.A. 40:41A-129. Employees in the classified service](40-41A-129.md) · 368 words
+- [N.J.S.A. 40:41A-129.1. Counties of first class; appointment of aides; unclassified service](40-41A-129.1.md) · 59 words
+- [N.J.S.A. 40:41A-130. County administration of civil service](40-41A-130.md) · 124 words
+- [N.J.S.A. 40:41A-131. Procedures for establishment of county department of civil service](40-41A-131.md) · 365 words
+- [N.J.S.A. 40:41A-132. Fiscal year](40-41A-132.md) · 22 words
+- [N.J.S.A. 40:41A-133. Preparation and submission of budget; budgetary process](40-41A-133.md) · 154 words
+- [N.J.S.A. 40:41A-134. Scope of budget and message](40-41A-134.md) · 122 words
+- [N.J.S.A. 40:41A-138. Appropriation requests; allotments](40-41A-138.md) · 158 words
+- [N.J.S.A. 40:41A-142. Person charged; newspapers; qualifications](40-41A-142.md) · 212 words
+- [N.J.S.A. 40:41A-143. Partial invalidity](40-41A-143.md) · 63 words
+- [N.J.S.A. 40:41A-144. Short title](40-41A-144.md) · 11 words
+- [N.J.S.A. 40:41A-145.1. Election to fill vacancy on board of chosen freeholders; exception](40-41A-145.1.md) · 565 words
+- [N.J.S.A. 40:41A-145.2. Interim successor selected by appropriate political party](40-41A-145.2.md) · 224 words
+- [N.J.S.A. 40:41A-145.3. Selection from floor by county committee](40-41A-145.3.md) · 53 words
+- [N.J.S.A. 40:41A-146. Vacancy of all or majority of offices of members of board; certification to and appointments to temporarily fill by Governor](40-41A-146.md) · 142 words
+- [N.J.S.A. 40:41A-147. Appointees; qualifications](40-41A-147.md) · 79 words
+- [N.J.S.A. 40:41A-148. Voters empowered to change term of office](40-41A-148.md) · 384 words
+- [N.J.S.A. 40:41A-149. First election of board under adopted proposition](40-41A-149.md) · 647 words

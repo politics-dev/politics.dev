@@ -1,0 +1,103 @@
+# N.J.S.A. 30:9
+
+New Jersey Statutes, Title 30. Institutions And Agencies, chapter 9. Code id: `us-nj/statutes`. 99 sections, 18,574 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 30:9-1. Appointment of superintendents, physicians for county hospitals](30-9-1.md) · 55 words
+- [N.J.S.A. 30:9-3. Bylaws, rules, regulations of county psychiatric facility](30-9-3.md) · 158 words
+- [N.J.S.A. 30:9-3.1. Commissary or store; establishment; cost; profits](30-9-3.1.md) · 67 words
+- [N.J.S.A. 30:9-4. Enlargement of or additions to psychiatric hospital](30-9-4.md) · 96 words
+- [N.J.S.A. 30:9-5. Issuance of bonds by county](30-9-5.md) · 49 words
+- [N.J.S.A. 30:9-6. Consolidation of county psychiatric hospitals](30-9-6.md) · 87 words
+- [N.J.S.A. 30:9-7. Sale of lands, buildings by county](30-9-7.md) · 80 words
+- [N.J.S.A. 30:9-8. Change of location of county psychiatric hospital](30-9-8.md) · 86 words
+- [N.J.S.A. 30:9-9. Agreement for relocation between counties](30-9-9.md) · 344 words
+- [N.J.S.A. 30:9-10. Disagreement as to cost of maintenance of hospital; action in Superior Court](30-9-10.md) · 90 words
+- [N.J.S.A. 30:9-11. Contracts for county psychiatric hospitals](30-9-11.md) · 126 words
+- [N.J.S.A. 30:9-12. Superintendents](30-9-12.md) · 35 words
+- [N.J.S.A. 30:9-12.1. Counties over 400,000; county hospitals; lands and buildings](30-9-12.1.md) · 195 words
+- [N.J.S.A. 30:9-12.2. Board of managers](30-9-12.2.md) · 209 words
+- [N.J.S.A. 30:9-12.3. President and vice-presidents of board; superintendent](30-9-12.3.md) · 67 words
+- [N.J.S.A. 30:9-12.4. Secretary and custodian of funds](30-9-12.4.md) · 35 words
+- [N.J.S.A. 30:9-12.5. Powers and duties of board of managers](30-9-12.5.md) · 130 words
+- [N.J.S.A. 30:9-12.6. Powers and duties of superintendent](30-9-12.6.md) · 168 words
+- [N.J.S.A. 30:9-12.7. Admissions for other than mental illness](30-9-12.7.md) · 144 words
+- [N.J.S.A. 30:9-12.8. Persons who may be treated](30-9-12.8.md) · 55 words
+- [N.J.S.A. 30:9-12.9. Investigation of patient](30-9-12.9.md) · 217 words
+- [N.J.S.A. 30:9-12.10. Fidelity bonds](30-9-12.10.md) · 54 words
+- [N.J.S.A. 30:9-12.11. Special policemen](30-9-12.11.md) · 97 words
+- [N.J.S.A. 30:9-12.12. Liability of officers, employees and board members](30-9-12.12.md) · 142 words
+- [N.J.S.A. 30:9-12.13. Abolishment of office or employment; consolidation; transfers](30-9-12.13.md) · 56 words
+- [N.J.S.A. 30:9-12.14. Consolidation of county hospitals with other agencies and facilities](30-9-12.14.md) · 126 words
+- [N.J.S.A. 30:9-12.15. Second class counties; admission of patients able to pay; charges](30-9-12.15.md) · 79 words
+- [N.J.S.A. 30:9-12.15a. Counties of first class having 700,000 to 900,000 population; admission of patients](30-9-12.15a.md) · 76 words
+- [N.J.S.A. 30:9-12.15b. Counties of first class having 700,000 to 900,000 population; admission of patients notwithstanding failure to meet qualifications of section 30:9-12.8](30-9-12.15b.md) · 88 words
+- [N.J.S.A. 30:9-12.16. Institution for treatment of persons with substance use disorder; resolution for establishment](30-9-12.16.md) · 50 words
+- [N.J.S.A. 30:9-12.17. Contents of resolution; board of managers](30-9-12.17.md) · 85 words
+- [N.J.S.A. 30:9-12.18. Powers and duties of board of managers](30-9-12.18.md) · 133 words
+- [N.J.S.A. 30:9-12.19. Admission of patients; rules and regulations](30-9-12.19.md) · 36 words
+- [N.J.S.A. 30:9-12.20. Admission or commitment by order of court in criminal cases](30-9-12.20.md) · 189 words
+- [N.J.S.A. 30:9-12.21. Commitment upon application after notice and hearing](30-9-12.21.md) · 514 words
+- [N.J.S.A. 30:9-12.22. Counties with 265,000 to 330,000 population; establishment of institution for disabled or aged persons; powers](30-9-12.22.md) · 173 words
+- [N.J.S.A. 30:9-12.23. Board of managers; appointment; term; vacancies; compensation; expenses](30-9-12.23.md) · 192 words
+- [N.J.S.A. 30:9-12.24. Chairman and vice-chairman; secretary; treasurer](30-9-12.24.md) · 48 words
+- [N.J.S.A. 30:9-12.25. Powers and duties of chairman, board of managers and board of chosen freeholders](30-9-12.25.md) · 240 words
+- [N.J.S.A. 30:9-12.26. Administrator; appointment; term; salary; secretary to board](30-9-12.26.md) · 61 words
+- [N.J.S.A. 30:9-12.27. Powers and duties of administrator](30-9-12.27.md) · 146 words
+- [N.J.S.A. 30:9-12.28. Investigation of patients' financial circumstances by county welfare board](30-9-12.28.md) · 25 words
+- [N.J.S.A. 30:9-12.29. Short title](30-9-12.29.md) · 12 words
+- [N.J.S.A. 30:9-12.30. Legislative findings](30-9-12.30.md) · 136 words
+- [N.J.S.A. 30:9-12.31. Definitions](30-9-12.31.md) · 156 words
+- [N.J.S.A. 30:9-12.32. Information to be submitted by hospitals](30-9-12.32.md) · 224 words
+- [N.J.S.A. 30:9-12.33. Determination of fulfillment of conditions; contracts with public general hospital and local government; schedule; provisions](30-9-12.33.md) · 720 words
+- [N.J.S.A. 30:9-12.34. Board of managers of institution receiving funds; additional members; appointment; reconstitution of financially distressed hospital](30-9-12.34.md) · 226 words
+- [N.J.S.A. 30:9-12.35. Duties and powers of commissioner](30-9-12.35.md) · 45 words
+- [N.J.S.A. 30:9-13. Power to establish municipal hospitals; executive officer](30-9-13.md) · 90 words
+- [N.J.S.A. 30:9-14. Board of managers](30-9-14.md) · 1,257 words
+- [N.J.S.A. 30:9-15. Powers granted deemed additional](30-9-15.md) · 36 words
+- [N.J.S.A. 30:9-16. Hospitals for indigent sick and disabled; establishment by cities](30-9-16.md) · 111 words
+- [N.J.S.A. 30:9-17. Management of hospitals for indigent sick and disabled; rules and regulations; physicians, superintendents and other employees; no discrimination in admission or treatment of patient](30-9-17.md) · 155 words
+- [N.J.S.A. 30:9-18. Improvement, reconstruction and repair of city hospitals](30-9-18.md) · 109 words
+- [N.J.S.A. 30:9-19. Loans to meet expenditures; bonds; expenditures for furnishings and equipment](30-9-19.md) · 87 words
+- [N.J.S.A. 30:9-20. Additional city hospital accommodations; bonds; control and management](30-9-20.md) · 210 words
+- [N.J.S.A. 30:9-21. Bonds for new city hospitals in cities of the first class; issue and sale](30-9-21.md) · 141 words
+- [N.J.S.A. 30:9-22. Trustees of city hospitals in cities of first class; appointment; terms; bonds; powers and duties](30-9-22.md) · 313 words
+- [N.J.S.A. 30:9-23. Purchase of lands and erection of buildings for new city hospitals in cities of first class; contracts](30-9-23.md) · 165 words
+- [N.J.S.A. 30:9-23.1. Medical director, supervisor of nurses and purchasing agent for all county and municipal hospitals or institutions in certain counties; salaries; qualifications of director](30-9-23.1.md) · 265 words
+- [N.J.S.A. 30:9-23.2. Powers and duties of medical director](30-9-23.2.md) · 131 words
+- [N.J.S.A. 30:9-23.3. Assistant; qualifications; compensation payable by whom](30-9-23.3.md) · 144 words
+- [N.J.S.A. 30:9-23.4. Clerical assistants; agreed compensation; suspension or dismissal](30-9-23.4.md) · 158 words
+- [N.J.S.A. 30:9-23.5. Pension funds; persons paid partly by county and partly by municipality; transfer of credits](30-9-23.5.md) · 261 words
+- [N.J.S.A. 30:9-23.6. Affiliation of hospitals with medical and dental colleges](30-9-23.6.md) · 76 words
+- [N.J.S.A. 30:9-23.7. Contract provisions](30-9-23.7.md) · 253 words
+- [N.J.S.A. 30:9-23.8. Lease of equipment or space](30-9-23.8.md) · 124 words
+- [N.J.S.A. 30:9-23.9. Sharing of facilities and costs](30-9-23.9.md) · 40 words
+- [N.J.S.A. 30:9-23.10. Duration of contracts and leases](30-9-23.10.md) · 21 words
+- [N.J.S.A. 30:9-23.11. Additional authority--Advertising, bids, security](30-9-23.11.md) · 62 words
+- [N.J.S.A. 30:9-23.12. Rights of employees](30-9-23.12.md) · 29 words
+- [N.J.S.A. 30:9-23.13. Board of managers--Power and authority](30-9-23.13.md) · 114 words
+- [N.J.S.A. 30:9-23.14. Powers granted by other laws](30-9-23.14.md) · 34 words
+- [N.J.S.A. 30:9-23.15. Short title](30-9-23.15.md) · 32 words
+- [N.J.S.A. 30:9-23.16. Charitable transfer to authority](30-9-23.16.md) · 30 words
+- [N.J.S.A. 30:9-23.17. Definitions relative to local hospital authorities](30-9-23.17.md) · 429 words
+- [N.J.S.A. 30:9-23.18. Creation of hospital authority](30-9-23.18.md) · 1,230 words
+- [N.J.S.A. 30:9-23.19. Governing board of authority](30-9-23.19.md) · 920 words
+- [N.J.S.A. 30:9-23.20. Powers, duties of authority](30-9-23.20.md) · 700 words
+- [N.J.S.A. 30:9-23.21. Issuance of bonds, notes; contracts between local government and authority](30-9-23.21.md) · 802 words
+- [N.J.S.A. 30:9-23.22. Construction of act](30-9-23.22.md) · 26 words
+- [N.J.S.A. 30:9-23.23. Transfer exempt, certain](30-9-23.23.md) · 32 words
+- [N.J.S.A. 30:9-23.24. Authority may enter into contract with private entity](30-9-23.24.md) · 1,468 words
+- [N.J.S.A. 30:9-24. Maternity hospitals in counties of the first class; bond issue](30-9-24.md) · 172 words
+- [N.J.S.A. 30:9-25. Board of managers of maternity hospital; duties and powers](30-9-25.md) · 231 words
+- [N.J.S.A. 30:9-25.1. Allocation of positions and employments to classified service](30-9-25.1.md) · 80 words
+- [N.J.S.A. 30:9-25.2. Certification of names of employees to Civil Service Commission](30-9-25.2.md) · 191 words
+- [N.J.S.A. 30:9-26. Use of hospital; gynecologic service; charges](30-9-26.md) · 125 words
+- [N.J.S.A. 30:9-27. Contracts for mutual services between county and municipality](30-9-27.md) · 160 words
+- [N.J.S.A. 30:9-27.1. Sale to municipality](30-9-27.1.md) · 95 words
+- [N.J.S.A. 30:9-27.2. Consolidation as separate department of municipal hospital; services for residents of county and municipality](30-9-27.2.md) · 40 words
+- [N.J.S.A. 30:9-27.3. Assumption and payment of deficits by county](30-9-27.3.md) · 76 words
+- [N.J.S.A. 30:9-27.4. Rights of county or municipal employees](30-9-27.4.md) · 38 words
+- [N.J.S.A. 30:9-27.5. Limitation on payment of deficits by county; independent audits by county auditor](30-9-27.5.md) · 76 words
+- [N.J.S.A. 30:9-27.6. County employee transferred to municipal employment; membership in county pension fund](30-9-27.6.md) · 44 words
+- [N.J.S.A. 30:9-57. Commitment for failure to observe rules](30-9-57.md) · 276 words
+- [N.J.S.A. 30:9-87. Joint purchases by health-care facilities](30-9-87.md) · 121 words
+- [N.J.S.A. 30:9-88. Public bidding exemption](30-9-88.md) · 172 words

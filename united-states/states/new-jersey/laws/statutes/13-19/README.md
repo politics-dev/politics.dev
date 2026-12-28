@@ -1,0 +1,54 @@
+# N.J.S.A. 13:19
+
+New Jersey Statutes, Title 13. Conservation And Development--Parks And Reservations, chapter 19. Code id: `us-nj/statutes`. 50 sections, 12,598 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 13:19-1. Short title](13-19-1.md) · 16 words
+- [N.J.S.A. 13:19-2. Findings, declarations](13-19-2.md) · 317 words
+- [N.J.S.A. 13:19-3. Definitions](13-19-3.md) · 578 words
+- [N.J.S.A. 13:19-4. "Coastal area" defined](13-19-4.md) · 1,482 words
+- [N.J.S.A. 13:19-5. Development permits required](13-19-5.md) · 653 words
+- [N.J.S.A. 13:19-5.1. Issuance of general permit](13-19-5.1.md) · 98 words
+- [N.J.S.A. 13:19-5.2. Permits not required, conditions](13-19-5.2.md) · 413 words
+- [N.J.S.A. 13:19-5.3. Waiving of permit requirement](13-19-5.3.md) · 60 words
+- [N.J.S.A. 13:19-5.4. Solar panels not included in certain calculations relative to coastal development](13-19-5.4.md) · 112 words
+- [N.J.S.A. 13:19-6. Application for permit](13-19-6.md) · 136 words
+- [N.J.S.A. 13:19-8. Declaration of completeness of application](13-19-8.md) · 147 words
+- [N.J.S.A. 13:19-9. Hearing, comment period](13-19-9.md) · 233 words
+- [N.J.S.A. 13:19-10. Review of applications; required findings](13-19-10.md) · 327 words
+- [N.J.S.A. 13:19-10.1. Wind dependent energy facilities, construction on piers, certain circumstances; permitted](13-19-10.1.md) · 189 words
+- [N.J.S.A. 13:19-11. Grounds for denial of permit application; conditional permit; approval of nuclear electricity generating facility](13-19-11.md) · 187 words
+- [N.J.S.A. 13:19-11.1. Low, moderate income housing, no conditions for](13-19-11.1.md) · 53 words
+- [N.J.S.A. 13:19-13.1. Coastal Area Review Board abolished upon completion date of duties](13-19-13.1.md) · 152 words
+- [N.J.S.A. 13:19-14. Continuance in force of issued permit](13-19-14.md) · 60 words
+- [N.J.S.A. 13:19-15. Effect of denial on future submittal of new application](13-19-15.md) · 18 words
+- [N.J.S.A. 13:19-16.1. "Shore Protection Fund" created](13-19-16.1.md) · 675 words
+- [N.J.S.A. 13:19-16.2. Priority system for ranking shore protection projects](13-19-16.2.md) · 532 words
+- [N.J.S.A. 13:19-16.3. Public hearings for shore protection projects, certain](13-19-16.3.md) · 72 words
+- [N.J.S.A. 13:19-17. Rules, regulations](13-19-17.md) · 130 words
+- [N.J.S.A. 13:19-18. Violations, remedies, penalties; "Cooperative Coastal Monitoring, Restoration and Enforcement Fund."](13-19-18.md) · 1,786 words
+- [N.J.S.A. 13:19-19. Applicability of act](13-19-19.md) · 80 words
+- [N.J.S.A. 13:19-20. Construction of act](13-19-20.md) · 13 words
+- [N.J.S.A. 13:19-21. Severability](13-19-21.md) · 47 words
+- [N.J.S.A. 13:19-22. Short title](13-19-22.md) · 18 words
+- [N.J.S.A. 13:19-23. Findings, determinations](13-19-23.md) · 167 words
+- [N.J.S.A. 13:19-24. Definitions](13-19-24.md) · 38 words
+- [N.J.S.A. 13:19-25. Establishment of "Adopt a Beach" program](13-19-25.md) · 59 words
+- [N.J.S.A. 13:19-26. Duties of department](13-19-26.md) · 413 words
+- [N.J.S.A. 13:19-27. Notification to department; assignment of section of beach, shore](13-19-27.md) · 257 words
+- [N.J.S.A. 13:19-28. Other cleanup activities permitted](13-19-28.md) · 37 words
+- [N.J.S.A. 13:19-29. Immunity; waiver; volunteers not considered public employees](13-19-29.md) · 146 words
+- [N.J.S.A. 13:19-30. Donations](13-19-30.md) · 40 words
+- [N.J.S.A. 13:19-31. Findings, declarations, determinations](13-19-31.md) · 160 words
+- [N.J.S.A. 13:19-32. DEP guidance document on federal aid, availability; "coastal municipality" defined](13-19-32.md) · 139 words
+- [N.J.S.A. 13:19-33. Transport, dumping of certain dredged materials in certain ocean sites prohibited](13-19-33.md) · 197 words
+- [N.J.S.A. 13:19-34. Findings, declarations relative to coastal, ocean resources](13-19-34.md) · 328 words
+- [N.J.S.A. 13:19-35. "Ecosystem-based management" defined](13-19-35.md) · 38 words
+- [N.J.S.A. 13:19-36. New Jersey Coastal and Ocean Protection Council](13-19-36.md) · 604 words
+- [N.J.S.A. 13:19-37. Powers, duties, responsibilities of council](13-19-37.md) · 231 words
+- [N.J.S.A. 13:19-45. Notification by DEP to coastal municipalities relative to certain settlement discussions](13-19-45.md) · 133 words
+- [N.J.S.A. 13:19-46. State Oceanographer](13-19-46.md) · 211 words
+- [N.J.S.A. 13:19-47. Short title](13-19-47.md) · 30 words
+- [N.J.S.A. 13:19-48. Findings, declarations relative to offshore oil and natural gas exploration, development, and production](13-19-48.md) · 338 words
+- [N.J.S.A. 13:19-49. Certain offshore development, production prohibited](13-19-49.md) · 235 words
+- [N.J.S.A. 13:19-50. Implementation of policies](13-19-50.md) · 96 words
+- [N.J.S.A. 13:19-51. Review of proposed activity](13-19-51.md) · 117 words

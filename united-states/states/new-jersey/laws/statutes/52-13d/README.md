@@ -1,0 +1,33 @@
+# N.J.S.A. 52:13D
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 13D. Code id: `us-nj/statutes`. 29 sections, 16,173 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:13D-12. Legislative findings](52-13D-12.md) · 192 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-13. Definitions](52-13D-13.md) · 701 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-14. State officer or employee or member of legislature; acceptance of thing of value to influence public duties](52-13D-14.md) · 106 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-15. Representation, appearance or negotiation, directly or indirectly, for acquisition or sale of property by state](52-13D-15.md) · 140 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-16. Certain representations, prohibited; exceptions](52-13D-16.md) · 658 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-17. Post-employment restrictions](52-13D-17.md) · 277 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-17.2. Definitions; violations; penalties](52-13D-17.2.md) · 5,075 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-17.3. Employment with casino permitted for certain members of municipal governing body; guidance offered](52-13D-17.3.md) · 247 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-18. Vote, other action by legislator or immediate family member with personal interest; prohibition](52-13D-18.md) · 199 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-19. Contracts of State agencies](52-13D-19.md) · 451 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-19.1. State officer, employee may enter into certain contracts with State agency](52-13D-19.1.md) · 131 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-19.1a. New Jersey Commission on Science, Innovation and Technology, grants](52-13D-19.1a.md) · 109 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-19.2. State officer, employee may enter into certain rental agreements with State agency](52-13D-19.2.md) · 91 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-19.3. Other provisions not altered or affected](52-13D-19.3.md) · 16 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-20. Representation of state agency in transaction involving pecuniary interest for legislator or state officer or employee](52-13D-20.md) · 79 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-21. State Ethics Commission; membership; powers; duties; penalties](52-13D-21.md) · 1,861 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-21.1. Certain State officers, employees, completion of training program on ethical standards required; annual briefing](52-13D-21.1.md) · 138 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-21.2. Restrictions on certain State employment for certain relatives of State employees, officers; definition](52-13D-21.2.md) · 431 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-22. Joint Legislative Committee on Ethical Standards; membership; powers; terms; duties; penalties](52-13D-22.md) · 1,872 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-22.1. Definition](52-13D-22.1.md) · 89 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-22.2. Timely postmark on mailed documents](52-13D-22.2.md) · 46 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-22.3. Weekend, holiday rule](52-13D-22.3.md) · 41 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-23. Codes of ethics](52-13D-23.md) · 1,304 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-24. Restriction of solicitation, receipt, etc. of certain things of value by certain State officers, employees](52-13D-24.md) · 933 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-24.1. Restriction on acceptance of gifts, etc. from lobbyist, governmental affairs agent by legislators, staff](52-13D-24.1.md) · 375 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-25. Disclosure or use for personal gain of information not available to public](52-13D-25.md) · 106 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-26. Inducing or attempting to induce legislative member or state officer or employee to violate act; penalty](52-13D-26.md) · 71 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-27. Short title](52-13D-27.md) · 18 words · featured: New Jersey Conflicts of Interest Law (state officials)
+- [N.J.S.A. 52:13D-28. Online tutorial on legislative ethics; certification; members of legislature, participation in annual ethics training, consultation with Ethics Counsel](52-13D-28.md) · 416 words

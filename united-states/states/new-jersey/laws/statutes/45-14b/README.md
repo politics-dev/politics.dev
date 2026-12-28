@@ -1,0 +1,46 @@
+# N.J.S.A. 45:14B
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 14B. Code id: `us-nj/statutes`. 42 sections, 13,857 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:14B-1. Short title](45-14B-1.md) · 15 words
+- [N.J.S.A. 45:14B-2. Definitions](45-14B-2.md) · 245 words
+- [N.J.S.A. 45:14B-3. Recognition of educational institutions](45-14B-3.md) · 56 words
+- [N.J.S.A. 45:14B-4. Unauthorized practice of medicine and surgery](45-14B-4.md) · 31 words
+- [N.J.S.A. 45:14B-5. Use of title or description by unlicensed person](45-14B-5.md) · 182 words
+- [N.J.S.A. 45:14B-6. Activities of unlicensed practicing psychologist](45-14B-6.md) · 554 words
+- [N.J.S.A. 45:14B-7. Exceptions not available to certain persons](45-14B-7.md) · 129 words
+- [N.J.S.A. 45:14B-8. Members of other professional groups doing work of psychological nature](45-14B-8.md) · 81 words
+- [N.J.S.A. 45:14B-9. State board of psychological examiners; number of members](45-14B-9.md) · 81 words
+- [N.J.S.A. 45:14B-10. Members of board; qualifications](45-14B-10.md) · 156 words
+- [N.J.S.A. 45:14B-11. Terms](45-14B-11.md) · 142 words
+- [N.J.S.A. 45:14B-12. Removal; hearing; written notice](45-14B-12.md) · 67 words
+- [N.J.S.A. 45:14B-13. Meetings; chairman, vice-chairman and secretary; seal; quorum; rules and regulations; issuance of permit or license; expenses; subpoenas](45-14B-13.md) · 522 words
+- [N.J.S.A. 45:14B-14. Application for license; contents](45-14B-14.md) · 104 words
+- [N.J.S.A. 45:14B-17. Requirements to practice as licensed psychologist; regulations](45-14B-17.md) · 332 words
+- [N.J.S.A. 45:14B-18. Conduct of examinations](45-14B-18.md) · 113 words
+- [N.J.S.A. 45:14B-19. Failure to pass examination; reexamination](45-14B-19.md) · 28 words
+- [N.J.S.A. 45:14B-20. License without examination](45-14B-20.md) · 73 words
+- [N.J.S.A. 45:14B-23. Renewal; application forms](45-14B-23.md) · 90 words
+- [N.J.S.A. 45:14B-25. Reinstatement](45-14B-25.md) · 77 words
+- [N.J.S.A. 45:14B-28. Confidential relations and communications](45-14B-28.md) · 168 words
+- [N.J.S.A. 45:14B-29. Disposition of fees, fines, penalties and other moneys](45-14B-29.md) · 28 words
+- [N.J.S.A. 45:14B-30. Partial invalidity](45-14B-30.md) · 56 words
+- [N.J.S.A. 45:14B-31. Definitions](45-14B-31.md) · 268 words
+- [N.J.S.A. 45:14B-32. Disclosure to third-party payor](45-14B-32.md) · 130 words
+- [N.J.S.A. 45:14B-33. Independent review](45-14B-33.md) · 77 words
+- [N.J.S.A. 45:14B-34. Review procedure](45-14B-34.md) · 499 words
+- [N.J.S.A. 45:14B-35. Not waiver of privilege](45-14B-35.md) · 59 words
+- [N.J.S.A. 45:14B-36. Valid authorization](45-14B-36.md) · 204 words
+- [N.J.S.A. 45:14B-37. Authorization restrictions](45-14B-37.md) · 37 words
+- [N.J.S.A. 45:14B-38. Copy to authorizer](45-14B-38.md) · 14 words
+- [N.J.S.A. 45:14B-39. Further disclosure limited](45-14B-39.md) · 70 words
+- [N.J.S.A. 45:14B-40. For specified purposes only](45-14B-40.md) · 69 words
+- [N.J.S.A. 45:14B-41. Written revocation](45-14B-41.md) · 78 words
+- [N.J.S.A. 45:14B-42. Violations; penalties](45-14B-42.md) · 115 words
+- [N.J.S.A. 45:14B-43. Waiver void](45-14B-43.md) · 19 words
+- [N.J.S.A. 45:14B-44. Professional review committee](45-14B-44.md) · 126 words
+- [N.J.S.A. 45:14B-45. Rules, regulations; report](45-14B-45.md) · 78 words
+- [N.J.S.A. 45:14B-46. Regulatory authority unaffected](45-14B-46.md) · 31 words
+- [N.J.S.A. 45:14B-47. Continuing education for certain practicing psychologists](45-14B-47.md) · 245 words
+- [N.J.S.A. 45:14B-48. State Board of Psychological Examiners; rules, regulations](45-14B-48.md) · 51 words
+- [N.J.S.A. 45:14B-49. "Psychology Interjurisdictional Compact Act"](45-14B-49.md) · 8,357 words

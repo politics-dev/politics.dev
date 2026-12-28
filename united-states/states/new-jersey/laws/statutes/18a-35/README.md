@@ -1,0 +1,113 @@
+# N.J.S.A. 18A:35
+
+New Jersey Statutes, Title 18A. Education, chapter 35. Code id: `us-nj/statutes`. 109 sections, 11,160 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:35-1. 2-year course of study in history](18A-35-1.md) · 80 words
+- [N.J.S.A. 18A:35-2. Contents of course of study](18A-35-2.md) · 164 words
+- [N.J.S.A. 18A:35-2.1. Civics curriculum guidelines](18A-35-2.1.md) · 61 words
+- [N.J.S.A. 18A:35-3. Course in civics, geography and history of New Jersey](18A-35-3.md) · 70 words
+- [N.J.S.A. 18A:35-4.1. Course of study in principles of humanity](18A-35-4.1.md) · 58 words
+- [N.J.S.A. 18A:35-4.2. Career development program](18A-35-4.2.md) · 34 words
+- [N.J.S.A. 18A:35-4.3. Sexual assault prevention education program](18A-35-4.3.md) · 80 words
+- [N.J.S.A. 18A:35-4.4. Advisory Council](18A-35-4.4.md) · 94 words
+- [N.J.S.A. 18A:35-4.5. Establishment of program; voluntary participation](18A-35-4.5.md) · 59 words
+- [N.J.S.A. 18A:35-4.5a. Sexual abuse and assault awareness and prevention education](18A-35-4.5a.md) · 86 words
+- [N.J.S.A. 18A:35-4.6. Title of act](18A-35-4.6.md) · 14 words
+- [N.J.S.A. 18A:35-4.7. Parent's statement of conflict with conscience](18A-35-4.7.md) · 67 words
+- [N.J.S.A. 18A:35-4.8. Medical treatment or examination; objection of parent or guardian](18A-35-4.8.md) · 100 words
+- [N.J.S.A. 18A:35-4.9. Pupil promotion, remediation policies, procedures](18A-35-4.9.md) · 125 words
+- [N.J.S.A. 18A:35-4.10. Rules, regulations](18A-35-4.10.md) · 37 words
+- [N.J.S.A. 18A:35-4.11. Findings, declarations](18A-35-4.11.md) · 74 words
+- [N.J.S.A. 18A:35-4.12. Curriculum guidelines for agricultural science education programs](18A-35-4.12.md) · 53 words
+- [N.J.S.A. 18A:35-4.13. Evaluation of agricultural science courses, programs](18A-35-4.13.md) · 74 words
+- [N.J.S.A. 18A:35-4.14. Agricultural science proficiencies included in science core courses](18A-35-4.14.md) · 41 words
+- [N.J.S.A. 18A:35-4.15. Findings, declarations](18A-35-4.15.md) · 93 words
+- [N.J.S.A. 18A:35-4.16. Instruction in chess; guidelines](18A-35-4.16.md) · 45 words
+- [N.J.S.A. 18A:35-4.17. Notification to students of risks of using computer services for illegal purposes; guidelines](18A-35-4.17.md) · 122 words
+- [N.J.S.A. 18A:35-4.18. Credit for world language course not offered by public school](18A-35-4.18.md) · 73 words
+- [N.J.S.A. 18A:35-4.18.1. American Sign Language recognized as world language for meeting high school graduation requirements](18A-35-4.18.1.md) · 39 words
+- [N.J.S.A. 18A:35-4.19. Short title](18A-35-4.19.md) · 13 words
+- [N.J.S.A. 18A:35-4.20. Sex education programs to stress abstinence](18A-35-4.20.md) · 159 words
+- [N.J.S.A. 18A:35-4.21. Abstinence from sexual activity stressed in curriculum](18A-35-4.21.md) · 83 words
+- [N.J.S.A. 18A:35-4.22. Avoidance of IV drug use stressed](18A-35-4.22.md) · 24 words
+- [N.J.S.A. 18A:35-4.23. Domestic violence, child abuse, instruction on those problems](18A-35-4.23.md) · 81 words
+- [N.J.S.A. 18A:35-4.23a. Dating violence education incorporated into health education curriculum](18A-35-4.23a.md) · 214 words
+- [N.J.S.A. 18A:35-4.24. Definitions relative to alternative education projects](18A-35-4.24.md) · 76 words
+- [N.J.S.A. 18A:35-4.25. Refusal to participate in certain school activities related to animal dissection, etc](18A-35-4.25.md) · 225 words
+- [N.J.S.A. 18A:35-4.26. Instruction in gang violence prevention; required for elementary school students](18A-35-4.26.md) · 79 words
+- [N.J.S.A. 18A:35-4.27. Instruction on responsible use of social media](18A-35-4.27.md) · 121 words
+- [N.J.S.A. 18A:35-4.28. Instruction in cardiopulmonary resuscitation, use of automated external defibrillator for certain students](18A-35-4.28.md) · 120 words
+- [N.J.S.A. 18A:35-4.29. Instruction provided](18A-35-4.29.md) · 58 words
+- [N.J.S.A. 18A:35-4.30. Weighting of certain courses in calculating pupil grade point averages](18A-35-4.30.md) · 64 words
+- [N.J.S.A. 18A:35-4.31. Recess period required; exceptions](18A-35-4.31.md) · 250 words
+- [N.J.S.A. 18A:35-4.32. Findings, declarations relative to "sexting."](18A-35-4.32.md) · 265 words
+- [N.J.S.A. 18A:35-4.33. Information provided to students](18A-35-4.33.md) · 76 words
+- [N.J.S.A. 18A:35-4.34. Financial literacy instruction](18A-35-4.34.md) · 137 words
+- [N.J.S.A. 18A:35-4.35. History of disabled and LGBT persons included in middle and high school curriculum](18A-35-4.35.md) · 53 words
+- [N.J.S.A. 18A:35-4.36. Policies, procedures pertaining to inclusive instructional materials](18A-35-4.36.md) · 79 words
+- [N.J.S.A. 18A:35-4.36a. Curriculum to contain instruction on diversity and inclusion](18A-35-4.36a.md) · 146 words
+- [N.J.S.A. 18A:35-4.37. Finding and declaration relative to sexual assault](18A-35-4.37.md) · 317 words
+- [N.J.S.A. 18A:35-4.38. Incorporation of age-appropriate instruction relative to consent for physical contact and sexual activity](18A-35-4.38.md) · 120 words
+- [N.J.S.A. 18A:35-4.39. Health curriculum to include instruction on mental health](18A-35-4.39.md) · 197 words
+- [N.J.S.A. 18A:35-4.40. Information about "New Jersey Safe Haven Infant Protection Act" included in public school curriculum](18A-35-4.40.md) · 53 words
+- [N.J.S.A. 18A:35-4.41. Age appropriate information required](18A-35-4.41.md) · 55 words
+- [N.J.S.A. 18A:35-4.42. Findings, declarations relative to the Amistad Commission](18A-35-4.42.md) · 132 words
+- [N.J.S.A. 18A:35-4.43. Infusion of African American accomplishments into school curricula](18A-35-4.43.md) · 282 words
+- [N.J.S.A. 18A:35-4.44. Asian American, Pacific Islander history, contributions; instruction included in curriculum](18A-35-4.44.md) · 145 words
+- [N.J.S.A. 18A:35-4.45. New Jersey Student Learning Standards, Comprehensive Health and Physical Education, grief](18A-35-4.45.md) · 126 words
+- [N.J.S.A. 18A:35-4.46. Standards adopted, New Jersey Student Learning Standards updates, concurrent](18A-35-4.46.md) · 46 words
+- [N.J.S.A. 18A:35-4.47. Labor movements history instruction](18A-35-4.47.md) · 123 words
+- [N.J.S.A. 18A:35-4.48. Standards concurrent with updates to New Jersey Student Learning Standards](18A-35-4.48.md) · 48 words
+- [N.J.S.A. 18A:35-4.49. Latino and Hispanic history, required instruction](18A-35-4.49.md) · 128 words
+- [N.J.S.A. 18A:35-4.50. Concurrent occurrence, updates to New Jersey Student Learning Standards](18A-35-4.50.md) · 61 words
+- [N.J.S.A. 18A:35-4.51. Short title](18A-35-4.51.md) · 19 words
+- [N.J.S.A. 18A:35-4.52. Illicit opioid substance danger, instruction, grades six through 12](18A-35-4.52.md) · 439 words
+- [N.J.S.A. 18A:35-4.53. Cursive handwriting instruction in the grade school curriculum](18A-35-4.53.md) · 47 words
+- [N.J.S.A. 18A:35-5. Maintenance of physical training courses; features](18A-35-5.md) · 64 words
+- [N.J.S.A. 18A:35-5.1. Curriculum guidelines, Lyme disease, tick-borne disease prevention](18A-35-5.1.md) · 119 words
+- [N.J.S.A. 18A:35-5.1a. Findings, declarations](18A-35-5.1a.md) · 121 words
+- [N.J.S.A. 18A:35-5.2. Curriculum guidelines, availability, incorporation, consultation](18A-35-5.2.md) · 102 words
+- [N.J.S.A. 18A:35-5.3. Guidelines for, training of teachers instructing infected students](18A-35-5.3.md) · 73 words
+- [N.J.S.A. 18A:35-5.4. Instruction on breast self-examination required](18A-35-5.4.md) · 73 words
+- [N.J.S.A. 18A:35-6. Supervision of instruction](18A-35-6.md) · 54 words
+- [N.J.S.A. 18A:35-7. Course required](18A-35-7.md) · 80 words
+- [N.J.S.A. 18A:35-8. Time devoted to course](18A-35-8.md) · 27 words
+- [N.J.S.A. 18A:35-9. Qualifications of teachers; instruction of college pupils](18A-35-9.md) · 37 words
+- [N.J.S.A. 18A:35-10. Military training course; when required; preparation](18A-35-10.md) · 103 words
+- [N.J.S.A. 18A:35-11. Military training; referendum](18A-35-11.md) · 172 words
+- [N.J.S.A. 18A:35-12. Result of election; establishment of course](18A-35-12.md) · 60 words
+- [N.J.S.A. 18A:35-13. Expenses of maintaining military training](18A-35-13.md) · 40 words
+- [N.J.S.A. 18A:35-14. Instructors in military training; qualifications; salary](18A-35-14.md) · 50 words
+- [N.J.S.A. 18A:35-15. Legislative findings](18A-35-15.md) · 130 words
+- [N.J.S.A. 18A:35-16. Definitions](18A-35-16.md) · 165 words
+- [N.J.S.A. 18A:35-17. Identification and classification of children of limited English-speaking ability](18A-35-17.md) · 65 words
+- [N.J.S.A. 18A:35-18. Programs in bilingual education; establishment; number of pupils; waiver](18A-35-18.md) · 154 words
+- [N.J.S.A. 18A:35-19. Period of continuance of participation by pupil](18A-35-19.md) · 24 words
+- [N.J.S.A. 18A:35-19.1. Transfer of bilingual pupil to English-only program](18A-35-19.1.md) · 131 words
+- [N.J.S.A. 18A:35-19.2. Appeal of placement decision](18A-35-19.2.md) · 129 words
+- [N.J.S.A. 18A:35-19.3. Rules, regulations](18A-35-19.3.md) · 55 words
+- [N.J.S.A. 18A:35-20. Participation in courses in which verbalization unessential to understanding of subject matter; location of and children in bilingual programs](18A-35-20.md) · 108 words
+- [N.J.S.A. 18A:35-21. Joint establishment by school districts](18A-35-21.md) · 34 words
+- [N.J.S.A. 18A:35-22. Notification of parents; involvement in programs](18A-35-22.md) · 186 words
+- [N.J.S.A. 18A:35-22.1. Removal of pupil from bilingual education program](18A-35-22.1.md) · 145 words
+- [N.J.S.A. 18A:35-23. Implementation of provisions](18A-35-23.md) · 39 words
+- [N.J.S.A. 18A:35-24. State Advisory Committee on Bilingual Education; establishment; membership](18A-35-24.md) · 66 words
+- [N.J.S.A. 18A:35-25. Financial support to institutions of higher education](18A-35-25.md) · 52 words
+- [N.J.S.A. 18A:35-26. Developmental activities](18A-35-26.md) · 32 words
+- [N.J.S.A. 18A:35-26.1. Guidance on identifying English language learners for gifted and talented programs](18A-35-26.1.md) · 181 words
+- [N.J.S.A. 18A:35-27. Findings, declarations](18A-35-27.md) · 189 words
+- [N.J.S.A. 18A:35-28. Instruction on Holocaust, genocides required in elementary, secondary school curriculum](18A-35-28.md) · 94 words
+- [N.J.S.A. 18A:35-29. Short title](18A-35-29.md) · 18 words
+- [N.J.S.A. 18A:35-30. Definitions relative to alternative education programs](18A-35-30.md) · 157 words
+- [N.J.S.A. 18A:35-31. Operation of alternative education program permitted](18A-35-31.md) · 51 words
+- [N.J.S.A. 18A:35-32. Agreement for provision of services to out-of-district student](18A-35-32.md) · 69 words
+- [N.J.S.A. 18A:35-33. Regulations](18A-35-33.md) · 27 words
+- [N.J.S.A. 18A:35-34. Short title](18A-35-34.md) · 18 words
+- [N.J.S.A. 18A:35-35. Definitions relative to gifted and talented students](18A-35-35.md) · 109 words
+- [N.J.S.A. 18A:35-36. Instructional adaptations, educational services for gifted and talented students](18A-35-36.md) · 287 words
+- [N.J.S.A. 18A:35-37. Coordinator for gifted and talented services](18A-35-37.md) · 233 words
+- [N.J.S.A. 18A:35-38. Complaint for noncompliance](18A-35-38.md) · 121 words
+- [N.J.S.A. 18A:35-39. Information available on website](18A-35-39.md) · 77 words
+- [N.J.S.A. 18A:35-40. Findings, declarations relative to civics education in public schools](18A-35-40.md) · 249 words
+- [N.J.S.A. 18A:35-41. Provision of course of study in civics](18A-35-41.md) · 83 words
+- [N.J.S.A. 18A:35-42. Provision of materials, online resources](18A-35-42.md) · 103 words

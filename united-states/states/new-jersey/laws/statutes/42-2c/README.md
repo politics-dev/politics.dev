@@ -1,0 +1,98 @@
+# N.J.S.A. 42:2C
+
+New Jersey Statutes, Title 42. Partnerships And Partnership Associations, chapter 2C. Code id: `us-nj/statutes`. 94 sections, 24,715 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 42:2C-1. Short title](42-2C-1.md) · 20 words
+- [N.J.S.A. 42:2C-2. Definitions](42-2C-2.md) · 825 words
+- [N.J.S.A. 42:2C-3. Knowledge; notice](42-2C-3.md) · 245 words
+- [N.J.S.A. 42:2C-4. Nature, purposes and duration of limited liability company](42-2C-4.md) · 44 words
+- [N.J.S.A. 42:2C-5. Powers](42-2C-5.md) · 33 words
+- [N.J.S.A. 42:2C-6. Governing law](42-2C-6.md) · 44 words
+- [N.J.S.A. 42:2C-7. Supplemental principles of law](42-2C-7.md) · 22 words
+- [N.J.S.A. 42:2C-8. Name](42-2C-8.md) · 327 words
+- [N.J.S.A. 42:2C-9. Use of name other than actual limited liability company name](42-2C-9.md) · 847 words
+- [N.J.S.A. 42:2C-10. Reservation of name](42-2C-10.md) · 132 words
+- [N.J.S.A. 42:2C-11. Operating agreement; scope, function, and limitations](42-2C-11.md) · 958 words
+- [N.J.S.A. 42:2C-12. Operating agreement; effect on limited liability company and persons becoming members; preformation agreement](42-2C-12.md) · 128 words
+- [N.J.S.A. 42:2C-13. Operating agreement; effect on third parties and relationship to records effective on behalf of limited liability company](42-2C-13.md) · 272 words
+- [N.J.S.A. 42:2C-14. Office and agent for service of process](42-2C-14.md) · 117 words
+- [N.J.S.A. 42:2C-15. Change of designated office or agent for service of process](42-2C-15.md) · 549 words
+- [N.J.S.A. 42:2C-16. Resignation of agent for service of process](42-2C-16.md) · 175 words
+- [N.J.S.A. 42:2C-17. Service of process](42-2C-17.md) · 344 words
+- [N.J.S.A. 42:2C-18. Formation of limited liability company; certificate of formation](42-2C-18.md) · 273 words
+- [N.J.S.A. 42:2C-19. Amendment or restatement of certificate of formation](42-2C-19.md) · 326 words
+- [N.J.S.A. 42:2C-20. Signing of records to be delivered for filing to filing office](42-2C-20.md) · 244 words
+- [N.J.S.A. 42:2C-21. Signing and filing pursuant to judicial order](42-2C-21.md) · 114 words
+- [N.J.S.A. 42:2C-22. Delivery to and filing of records by filing office; effective time and date](42-2C-22.md) · 290 words
+- [N.J.S.A. 42:2C-23. Correcting filed record](42-2C-23.md) · 201 words
+- [N.J.S.A. 42:2C-24. Liability for inaccurate information in filed record](42-2C-24.md) · 314 words
+- [N.J.S.A. 42:2C-25. Certificate of standing](42-2C-25.md) · 376 words
+- [N.J.S.A. 42:2C-26. Annual report for filing office](42-2C-26.md) · 402 words
+- [N.J.S.A. 42:2C-27. No agency power of member as member](42-2C-27.md) · 57 words
+- [N.J.S.A. 42:2C-28. Statement of authority](42-2C-28.md) · 809 words
+- [N.J.S.A. 42:2C-29. Statement of denial](42-2C-29.md) · 78 words
+- [N.J.S.A. 42:2C-30. Liability of members and managers](42-2C-30.md) · 116 words
+- [N.J.S.A. 42:2C-31. Becoming a member](42-2C-31.md) · 232 words
+- [N.J.S.A. 42:2C-32. Form of contribution](42-2C-32.md) · 41 words
+- [N.J.S.A. 42:2C-33. Liability for contributions](42-2C-33.md) · 106 words
+- [N.J.S.A. 42:2C-34. Sharing of and right to distributions before dissolution](42-2C-34.md) · 218 words
+- [N.J.S.A. 42:2C-35. Limitations on distribution](42-2C-35.md) · 430 words
+- [N.J.S.A. 42:2C-36. Liability for improper distributions](42-2C-36.md) · 320 words
+- [N.J.S.A. 42:2C-37. Management of limited liability company](42-2C-37.md) · 605 words
+- [N.J.S.A. 42:2C-38. Indemnification and insurance](42-2C-38.md) · 529 words
+- [N.J.S.A. 42:2C-39. Standards of conduct for members and managers](42-2C-39.md) · 520 words
+- [N.J.S.A. 42:2C-40. Right of members, managers, and dissociated members to information](42-2C-40.md) · 749 words
+- [N.J.S.A. 42:2C-41. Nature of transferable interest](42-2C-41.md) · 12 words
+- [N.J.S.A. 42:2C-42. Transfer of transferable interest](42-2C-42.md) · 329 words
+- [N.J.S.A. 42:2C-43. Rights of judgment creditor of a member](42-2C-43.md) · 178 words
+- [N.J.S.A. 42:2C-44. Power of personal representative of deceased member](42-2C-44.md) · 58 words
+- [N.J.S.A. 42:2C-45. Member's power to dissociate; wrongful dissociation](42-2C-45.md) · 255 words
+- [N.J.S.A. 42:2C-46. Events causing dissociation](42-2C-46.md) · 660 words
+- [N.J.S.A. 42:2C-47. Effect of person's dissociation as member](42-2C-47.md) · 238 words
+- [N.J.S.A. 42:2C-48. Events causing dissolution](42-2C-48.md) · 487 words
+- [N.J.S.A. 42:2C-49. Winding up](42-2C-49.md) · 533 words
+- [N.J.S.A. 42:2C-50. Known claims against dissolved limited liability company](42-2C-50.md) · 269 words
+- [N.J.S.A. 42:2C-51. Other claims against dissolved limited liability company](42-2C-51.md) · 347 words
+- [N.J.S.A. 42:2C-52. Claims against member or transferee barred unless filed within five years after limited liability company dissolved](42-2C-52.md) · 140 words
+- [N.J.S.A. 42:2C-53. Administrative action](42-2C-53.md) · 337 words
+- [N.J.S.A. 42:2C-54. Reinstatement following administrative dissolution](42-2C-54.md) · 192 words
+- [N.J.S.A. 42:2C-55. Appeal from rejection of reinstatement](42-2C-55.md) · 117 words
+- [N.J.S.A. 42:2C-56. Distribution of assets in winding up limited liability company's activities](42-2C-56.md) · 186 words
+- [N.J.S.A. 42:2C-57. Governing law](42-2C-57.md) · 126 words
+- [N.J.S.A. 42:2C-58. Application for certificate of authority; amendments to certificate of authority](42-2C-58.md) · 242 words
+- [N.J.S.A. 42:2C-59. Activities not constituting transacting business](42-2C-59.md) · 260 words
+- [N.J.S.A. 42:2C-60. Filing of certificate of authority](42-2C-60.md) · 82 words
+- [N.J.S.A. 42:2C-61. Noncomplying name of foreign limited liability company](42-2C-61.md) · 182 words
+- [N.J.S.A. 42:2C-62. Revocation of certificate of authority](42-2C-62.md) · 315 words
+- [N.J.S.A. 42:2C-63. Reinstatement of certificate of authority](42-2C-63.md) · 183 words
+- [N.J.S.A. 42:2C-64. Cancellation of certificate of authority](42-2C-64.md) · 82 words
+- [N.J.S.A. 42:2C-65. Effect of failure to have certificate of authority](42-2C-65.md) · 177 words
+- [N.J.S.A. 42:2C-66. Action by attorney general](42-2C-66.md) · 117 words
+- [N.J.S.A. 42:2C-67. Direct action by member](42-2C-67.md) · 98 words
+- [N.J.S.A. 42:2C-68. Derivative action](42-2C-68.md) · 88 words
+- [N.J.S.A. 42:2C-69. Proper plaintiff](42-2C-69.md) · 80 words
+- [N.J.S.A. 42:2C-70. Pleading](42-2C-70.md) · 63 words
+- [N.J.S.A. 42:2C-71. Special litigation committee](42-2C-71.md) · 452 words
+- [N.J.S.A. 42:2C-72. Proceeds and expenses](42-2C-72.md) · 105 words
+- [N.J.S.A. 42:2C-73. Definitions](42-2C-73.md) · 479 words
+- [N.J.S.A. 42:2C-74. Merger](42-2C-74.md) · 226 words
+- [N.J.S.A. 42:2C-75. Action on plan of merger by constituent limited liability company](42-2C-75.md) · 115 words
+- [N.J.S.A. 42:2C-76. Filings required for merger; effective date](42-2C-76.md) · 375 words
+- [N.J.S.A. 42:2C-77. Effect of merger](42-2C-77.md) · 399 words
+- [N.J.S.A. 42:2C-78. Conversion](42-2C-78.md) · 185 words
+- [N.J.S.A. 42:2C-79. Action on plan of conversion by converting limited liability company](42-2C-79.md) · 115 words
+- [N.J.S.A. 42:2C-80. Filing required for conversion; effective date](42-2C-80.md) · 324 words
+- [N.J.S.A. 42:2C-81. Effect of conversion](42-2C-81.md) · 314 words
+- [N.J.S.A. 42:2C-82. Domestication](42-2C-82.md) · 259 words
+- [N.J.S.A. 42:2C-83. Action on plan of domestication by domesticating limited liability company](42-2C-83.md) · 132 words
+- [N.J.S.A. 42:2C-84. Filings required for domestication; effective date](42-2C-84.md) · 250 words
+- [N.J.S.A. 42:2C-85. Effect of domestication](42-2C-85.md) · 415 words
+- [N.J.S.A. 42:2C-86. Restrictions on approval of mergers, conversions, and domestications](42-2C-86.md) · 133 words
+- [N.J.S.A. 42:2C-87. Article not exclusive](42-2C-87.md) · 135 words
+- [N.J.S.A. 42:2C-88. Uniformity of application and construction](42-2C-88.md) · 37 words
+- [N.J.S.A. 42:2C-89. Relation to electronic signatures in global and national commerce act](42-2C-89.md) · 67 words
+- [N.J.S.A. 42:2C-90. Savings clause](42-2C-90.md) · 21 words
+- [N.J.S.A. 42:2C-91. Application to existing relationships](42-2C-91.md) · 81 words
+- [N.J.S.A. 42:2C-92. Tax classification](42-2C-92.md) · 425 words
+- [N.J.S.A. 42:2C-93. Fees](42-2C-93.md) · 751 words
+- [N.J.S.A. 42:2C-94. Notices](42-2C-94.md) · 55 words

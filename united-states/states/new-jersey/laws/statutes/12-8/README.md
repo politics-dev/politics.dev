@@ -1,0 +1,47 @@
+# N.J.S.A. 12:8
+
+New Jersey Statutes, Title 12. Commerce And Navigation, chapter 8. Code id: `us-nj/statutes`. 43 sections, 6,354 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 12:8-1. Appointment; term; qualifications; vacancies; name changed; transfer of Board in but not of DOT; redesignated commission](12-8-1.md) · 492 words
+- [N.J.S.A. 12:8-1.1. Findings, declarations relative to pilotage](12-8-1.1.md) · 241 words
+- [N.J.S.A. 12:8-1.2. Definitions relative to pilotage](12-8-1.2.md) · 408 words
+- [N.J.S.A. 12:8-1.3. References deemed changed to NJ Maritime Pilot and Docking Pilot Commission](12-8-1.3.md) · 70 words
+- [N.J.S.A. 12:8-2. Rules, orders, regulations](12-8-2.md) · 118 words
+- [N.J.S.A. 12:8-3. Interest in pilotage business prohibited](12-8-3.md) · 15 words
+- [N.J.S.A. 12:8-4. Compensation of commissioners; fees, certain, for expenses of commission](12-8-4.md) · 128 words
+- [N.J.S.A. 12:8-5. Annual report to Legislature, Governor, State Treasurer](12-8-5.md) · 171 words
+- [N.J.S.A. 12:8-6. Authority to administer oaths; subpoena power](12-8-6.md) · 85 words
+- [N.J.S.A. 12:8-7. Order, judgment considered final agency action; judicial review](12-8-7.md) · 96 words
+- [N.J.S.A. 12:8-8. Employment of maritime pilots; rotation system](12-8-8.md) · 87 words
+- [N.J.S.A. 12:8-8.1. Provision of vessels, aircraft for embarkation, disembarkation; inbound, outbound discharge](12-8-8.1.md) · 155 words
+- [N.J.S.A. 12:8-9. Licensing of maritime, docking pilots](12-8-9.md) · 23 words
+- [N.J.S.A. 12:8-9.1. Pilotage requirements not extended](12-8-9.1.md) · 64 words
+- [N.J.S.A. 12:8-10. Pilot boats in Sandy Hook service; apprentices, control and direction of; docking boats](12-8-10.md) · 224 words
+- [N.J.S.A. 12:8-11. Apprentices, term of service, license as deputy maritime pilot after examination](12-8-11.md) · 69 words
+- [N.J.S.A. 12:8-12. Licensing as Sandy Hook Pilot, requirements](12-8-12.md) · 95 words
+- [N.J.S.A. 12:8-13. Acting as maritime, docking pilot during emergency](12-8-13.md) · 89 words
+- [N.J.S.A. 12:8-14. Examination for deputy maritime pilot license; eligibility](12-8-14.md) · 210 words
+- [N.J.S.A. 12:8-15. Certificate of appointment as a maritime pilot](12-8-15.md) · 61 words
+- [N.J.S.A. 12:8-16. Oath taken by maritime pilot](12-8-16.md) · 324 words
+- [N.J.S.A. 12:8-17.1. Access to certain records of pilots](12-8-17.1.md) · 78 words
+- [N.J.S.A. 12:8-18. New licenses; forfeiture](12-8-18.md) · 83 words
+- [N.J.S.A. 12:8-19. Revocation, suspension of license; grounds](12-8-19.md) · 127 words
+- [N.J.S.A. 12:8-20. Surrender of license](12-8-20.md) · 94 words
+- [N.J.S.A. 12:8-21. Notice, hearing of revocation of license, suspension from acting as pilot, or reduction in grade](12-8-21.md) · 271 words
+- [N.J.S.A. 12:8-24.1. Fees for maritime pilotage, use of pilotage rates](12-8-24.1.md) · 178 words
+- [N.J.S.A. 12:8-31. Pay of maritime pilot carried to sea](12-8-31.md) · 34 words
+- [N.J.S.A. 12:8-35. Vessels required to take maritime pilot; exceptions](12-8-35.md) · 136 words
+- [N.J.S.A. 12:8-35.1. Rights of owner, operator, master of vessel](12-8-35.1.md) · 56 words
+- [N.J.S.A. 12:8-36. Licensed pilots not required for New Jersey coasting vessels](12-8-36.md) · 93 words
+- [N.J.S.A. 12:8-37. Pilotage to be taxed or certified when amount disputed](12-8-37.md) · 62 words
+- [N.J.S.A. 12:8-38. Liability for pilotage; where payable](12-8-38.md) · 38 words
+- [N.J.S.A. 12:8-39. Master to give pilot draft of vessel; penalty, proceeding, judicial review](12-8-39.md) · 131 words
+- [N.J.S.A. 12:8-40. Maritime pilots to account for fees](12-8-40.md) · 60 words
+- [N.J.S.A. 12:8-44. Production of identity badge, card, documents](12-8-44.md) · 111 words
+- [N.J.S.A. 12:8-47. Piloting without license, fourth degree crime; fine](12-8-47.md) · 99 words
+- [N.J.S.A. 12:8-48. Disposition of penalties](12-8-48.md) · 86 words
+- [N.J.S.A. 12:8-49. Qualification of docking pilot without apprenticeship; requirements](12-8-49.md) · 464 words
+- [N.J.S.A. 12:8-50. Documentation for consideration as docking pilot apprentice](12-8-50.md) · 244 words
+- [N.J.S.A. 12:8-51. Additional requirements for qualification as docking pilot](12-8-51.md) · 229 words
+- [N.J.S.A. 12:8-52. Registration of docking pilots; fee](12-8-52.md) · 127 words
+- [N.J.S.A. 12:8-53. Authority of docking pilots](12-8-53.md) · 328 words

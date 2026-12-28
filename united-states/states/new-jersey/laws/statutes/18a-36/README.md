@@ -1,0 +1,74 @@
+# N.J.S.A. 18A:36
+
+New Jersey Statutes, Title 18A. Education, chapter 36. Code id: `us-nj/statutes`. 70 sections, 10,502 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:36-1. School year](18A-36-1.md) · 21 words
+- [N.J.S.A. 18A:36-2. Time when schools are open; determination](18A-36-2.md) · 23 words
+- [N.J.S.A. 18A:36-2.1. Annual recommendation of school closure dates, spring break](18A-36-2.1.md) · 85 words
+- [N.J.S.A. 18A:36-3. Display of and salute to flag; pledge of allegiance](18A-36-3.md) · 231 words
+- [N.J.S.A. 18A:36-4. Period of silence](18A-36-4.md) · 54 words
+- [N.J.S.A. 18A:36-5. "Special Education Week" designated](18A-36-5.md) · 76 words
+- [N.J.S.A. 18A:36-5.1. "School Violence Awareness Week"; designated](18A-36-5.1.md) · 148 words
+- [N.J.S.A. 18A:36-6. Observance of flag day](18A-36-6.md) · 44 words
+- [N.J.S.A. 18A:36-7. Designation of Arbor Day](18A-36-7.md) · 50 words
+- [N.J.S.A. 18A:36-10. Designation of Commodore Barry Day](18A-36-10.md) · 32 words
+- [N.J.S.A. 18A:36-11. Observance of Commodore Barry Day](18A-36-11.md) · 74 words
+- [N.J.S.A. 18A:36-12. Exercises on Commodore Barry Day](18A-36-12.md) · 25 words
+- [N.J.S.A. 18A:36-13. Patriotic exercises preceding holidays](18A-36-13.md) · 41 words
+- [N.J.S.A. 18A:36-13.1. Observation of certain holidays by school district](18A-36-13.1.md) · 35 words
+- [N.J.S.A. 18A:36-14. Religious holidays; absence of pupils on; effect](18A-36-14.md) · 97 words
+- [N.J.S.A. 18A:36-15. Absence because of religious holidays as excused absence](18A-36-15.md) · 69 words
+- [N.J.S.A. 18A:36-16. Rules regarding religious holidays](18A-36-16.md) · 72 words
+- [N.J.S.A. 18A:36-16.1. Excused absence for certain pupils on Veterans Day](18A-36-16.1.md) · 240 words
+- [N.J.S.A. 18A:36-17. Credit of seniors in active military and naval service, etc](18A-36-17.md) · 297 words
+- [N.J.S.A. 18A:36-18. Books containing organic laws at graduation](18A-36-18.md) · 65 words
+- [N.J.S.A. 18A:36-19. Pupil records; creation, maintenance and retention, security and access; regulations; nonliability](18A-36-19.md) · 148 words
+- [N.J.S.A. 18A:36-19a. Student records](18A-36-19a.md) · 269 words
+- [N.J.S.A. 18A:36-19b. Student placement liaison](18A-36-19b.md) · 135 words
+- [N.J.S.A. 18A:36-19.1. Military recruitment in public schools](18A-36-19.1.md) · 86 words
+- [N.J.S.A. 18A:36-19.2. School locker inspection](18A-36-19.2.md) · 43 words
+- [N.J.S.A. 18A:36-20. Discrimination; prohibition](18A-36-20.md) · 39 words
+- [N.J.S.A. 18A:36-21. Field trips; costs to be borne by parents or guardians, exceptions, financial hardship](18A-36-21.md) · 70 words
+- [N.J.S.A. 18A:36-22. "Field trip" defined](18A-36-22.md) · 26 words
+- [N.J.S.A. 18A:36-23. No student prohibited from attending field trip](18A-36-23.md) · 37 words
+- [N.J.S.A. 18A:36-24. Missing children; legislative findings and declarations](18A-36-24.md) · 70 words
+- [N.J.S.A. 18A:36-25. Early detection of missing and abused children; policies of school districts](18A-36-25.md) · 60 words
+- [N.J.S.A. 18A:36-25.1. Certified copy of birth certificate required for enrollment in school, records](18A-36-25.1.md) · 267 words
+- [N.J.S.A. 18A:36-25.2. Investigation, reporting of certain pupil absences, transfers](18A-36-25.2.md) · 458 words
+- [N.J.S.A. 18A:36-25.3. Rules, regulations](18A-36-25.3.md) · 39 words
+- [N.J.S.A. 18A:36-25.4. Short title](18A-36-25.4.md) · 13 words
+- [N.J.S.A. 18A:36-25.5. Findings, declarations relative to child abduction](18A-36-25.5.md) · 94 words
+- [N.J.S.A. 18A:36-25.6. Report of absence](18A-36-25.6.md) · 91 words
+- [N.J.S.A. 18A:36-25.7. Task force on the prevention of, response to sexual abuse of children](18A-36-25.7.md) · 456 words
+- [N.J.S.A. 18A:36-25.8. Provision of staff](18A-36-25.8.md) · 74 words
+- [N.J.S.A. 18A:36-25.9. Consultation with State agencies, departments](18A-36-25.9.md) · 53 words
+- [N.J.S.A. 18A:36-25.10. Duties of task force](18A-36-25.10.md) · 393 words
+- [N.J.S.A. 18A:36-25.11. Report to Governor, Legislature](18A-36-25.11.md) · 56 words
+- [N.J.S.A. 18A:36-25.12. Creation of educational materials](18A-36-25.12.md) · 55 words
+- [N.J.S.A. 18A:36-26. Compliance with act](18A-36-26.md) · 23 words
+- [N.J.S.A. 18A:36-27. Voting information](18A-36-27.md) · 71 words
+- [N.J.S.A. 18A:36-28. Rules, regulations](18A-36-28.md) · 31 words
+- [N.J.S.A. 18A:36-29. Fingerprinting of students](18A-36-29.md) · 74 words
+- [N.J.S.A. 18A:36-30. Assistance of school officials; authorization](18A-36-30.md) · 112 words
+- [N.J.S.A. 18A:36-31. Fingerprint card](18A-36-31.md) · 271 words
+- [N.J.S.A. 18A:36-32. Fine for permitting cigarette machines on school property](18A-36-32.md) · 44 words
+- [N.J.S.A. 18A:36-33. Pupils serving as district board of election members, excused absence](18A-36-33.md) · 127 words
+- [N.J.S.A. 18A:36-33.1. Civic event, defined](18A-36-33.1.md) · 59 words
+- [N.J.S.A. 18A:36-33.2. Public school students attending civic events, one State-excused absence each school year](18A-36-33.2.md) · 215 words
+- [N.J.S.A. 18A:36-33.3. Commissioner of Education, guidance, excused absences for civic events](18A-36-33.3.md) · 58 words
+- [N.J.S.A. 18A:36-34. School surveys, certain, parental consent required before administration](18A-36-34.md) · 235 words
+- [N.J.S.A. 18A:36-34.1. Voluntary survey for students with prior parental, guardian written notification](18A-36-34.1.md) · 381 words
+- [N.J.S.A. 18A:36-35. Disclosure of certain student information on Internet prohibited without parental consent](18A-36-35.md) · 108 words
+- [N.J.S.A. 18A:36-35.1. School website compliance, Web Content Accessibility Guidelines; statement of assurance](18A-36-35.1.md) · 458 words
+- [N.J.S.A. 18A:36-36. Pupil information, certain, classroom materials; rules](18A-36-36.md) · 106 words
+- [N.J.S.A. 18A:36-37. "Student-athlete" defined, rules for maintenance of amateur status; violations, penalties](18A-36-37.md) · 272 words
+- [N.J.S.A. 18A:36-38. Classroom placement of twins, higher multiples, selection by parent, guardian](18A-36-38.md) · 581 words
+- [N.J.S.A. 18A:36-39. Notification by school to certain persons using certain electronic devices; fine](18A-36-39.md) · 223 words
+- [N.J.S.A. 18A:36-40. Written policy concerning electronic communications between school employees and students](18A-36-40.md) · 127 words
+- [N.J.S.A. 18A:36-40a. Definitions](18A-36-40a.md) · 145 words
+- [N.J.S.A. 18A:36-40b. Student use of internet-enabled devices during school-related hours, events, Commissioner of Education, guidelines](18A-36-40b.md) · 687 words
+- [N.J.S.A. 18A:36-41. Development, distribution of guidelines concerning transgender students](18A-36-41.md) · 479 words
+- [N.J.S.A. 18A:36-42. Guidance, resources provided](18A-36-42.md) · 75 words
+- [N.J.S.A. 18A:36-43. Policy requiring students to carry school identification card under certain circumstances permitted](18A-36-43.md) · 187 words
+- [N.J.S.A. 18A:36-44. School student's right to freedom of speech and press](18A-36-44.md) · 102 words
+- [N.J.S.A. 18A:36-45. Definitions relative to student's right to freedom of speech and press](18A-36-45.md) · 440 words

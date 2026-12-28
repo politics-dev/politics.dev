@@ -1,0 +1,53 @@
+# N.J.S.A. 52:27G
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 27G. Code id: `us-nj/statutes`. 49 sections, 12,407 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:27G-1. Legislative findings and declarations](52-27G-1.md) · 315 words
+- [N.J.S.A. 52:27G-2. Definitions](52-27G-2.md) · 515 words
+- [N.J.S.A. 52:27G-3. Office of the State Long-Term Care Ombudsman](52-27G-3.md) · 150 words
+- [N.J.S.A. 52:27G-4. Ombudsperson, qualifications, appointment](52-27G-4.md) · 52 words
+- [N.J.S.A. 52:27G-5. Duties and powers](52-27G-5.md) · 629 words
+- [N.J.S.A. 52:27G-5.1. Office of the State Long-Term Care Ombudsman; duties](52-27G-5.1.md) · 42 words
+- [N.J.S.A. 52:27G-5.2. Annual report of facilities' payroll-based journal](52-27G-5.2.md) · 113 words
+- [N.J.S.A. 52:27G-6. Objective of the Office of the State Long-Term Care Ombudsman](52-27G-6.md) · 93 words
+- [N.J.S.A. 52:27G-7. Procedures for receiving, responding to complaints](52-27G-7.md) · 541 words
+- [N.J.S.A. 52:27G-7.1. Report of suspected abuse](52-27G-7.1.md) · 583 words
+- [N.J.S.A. 52:27G-7.2. Investigation by ombudsman](52-27G-7.2.md) · 339 words
+- [N.J.S.A. 52:27G-7.3. Preparation, distribution of consent form for release of reports](52-27G-7.3.md) · 121 words
+- [N.J.S.A. 52:27G-8. Investigations](52-27G-8.md) · 333 words
+- [N.J.S.A. 52:27G-8.1. Registry of reports](52-27G-8.1.md) · 37 words
+- [N.J.S.A. 52:27G-9. Duties, recommendations and annual report of office](52-27G-9.md) · 505 words
+- [N.J.S.A. 52:27G-10. Volunteers and volunteer programs; councils or other forums for discussion on development and use of facilities](52-27G-10.md) · 524 words
+- [N.J.S.A. 52:27G-11. Procedure for handling correspondence; written notice, information relative to rights, entitlements](52-27G-11.md) · 413 words
+- [N.J.S.A. 52:27G-12. Cooperation and assistance from government agencies](52-27G-12.md) · 48 words
+- [N.J.S.A. 52:27G-13. Confidentiality of information; exceptions; violations; penalty; privileged communications](52-27G-13.md) · 311 words
+- [N.J.S.A. 52:27G-14. No reprisals](52-27G-14.md) · 360 words
+- [N.J.S.A. 52:27G-15. Review of office by legislature](52-27G-15.md) · 95 words
+- [N.J.S.A. 52:27G-16. Severability](52-27G-16.md) · 62 words
+- [N.J.S.A. 52:27G-20. Short title](52-27G-20.md) · 17 words
+- [N.J.S.A. 52:27G-21. Findings, declarations](52-27G-21.md) · 98 words
+- [N.J.S.A. 52:27G-22. Definitions](52-27G-22.md) · 22 words
+- [N.J.S.A. 52:27G-23. Office of the Public Guardian for Elderly Adults](52-27G-23.md) · 81 words
+- [N.J.S.A. 52:27G-24. Appointment of public guardian](52-27G-24.md) · 195 words
+- [N.J.S.A. 52:27G-25. Public guardian as administrator and chief executive officer; powers and duties](52-27G-25.md) · 581 words
+- [N.J.S.A. 52:27G-25.1. Office of the Public Guardian for Elderly Adults, duties](52-27G-25.1.md) · 43 words
+- [N.J.S.A. 52:27G-26. Eligibility for services; petition for appointment by person with responsibility for eligible elderly person; limitation of powers in order](52-27G-26.md) · 255 words
+- [N.J.S.A. 52:27G-27. Administrative costs, commissions and fees of public guardian's services and costs of appointment procedure](52-27G-27.md) · 115 words
+- [N.J.S.A. 52:27G-27.1. Lien on estate of elderly person for services of public guardian](52-27G-27.1.md) · 456 words
+- [N.J.S.A. 52:27G-28. Consideration of ward's beliefs](52-27G-28.md) · 51 words
+- [N.J.S.A. 52:27G-29. Grants of authority](52-27G-29.md) · 172 words
+- [N.J.S.A. 52:27G-29.1. Maximum caseload](52-27G-29.1.md) · 78 words
+- [N.J.S.A. 52:27G-30. Discharge by court; petition](52-27G-30.md) · 69 words
+- [N.J.S.A. 52:27G-31. Cost, fee waiver permitted](52-27G-31.md) · 42 words
+- [N.J.S.A. 52:27G-32. Findings, declarations relative to elderly, incapacitated adults](52-27G-32.md) · 204 words
+- [N.J.S.A. 52:27G-33. Requirements for service as guardian](52-27G-33.md) · 527 words
+- [N.J.S.A. 52:27G-34. Ineligiblity for registration as professional guardian](52-27G-34.md) · 547 words
+- [N.J.S.A. 52:27G-35. Existing agreements, void, exceptions](52-27G-35.md) · 575 words
+- [N.J.S.A. 52:27G-36. Application, annual registration fees](52-27G-36.md) · 149 words
+- [N.J.S.A. 52:27G-37. Criminal background checks for professional guardians](52-27G-37.md) · 643 words
+- [N.J.S.A. 52:27G-38. Information provided for background checks](52-27G-38.md) · 373 words
+- [N.J.S.A. 52:27G-39. Applicant to assume cost of background checks](52-27G-39.md) · 41 words
+- [N.J.S.A. 52:27G-40. Statewide registry of registered professional guardians; information included](52-27G-40.md) · 244 words
+- [N.J.S.A. 52:27G-41. Suspension, revocation of registration as professional guardian](52-27G-41.md) · 141 words
+- [N.J.S.A. 52:27G-42. Registered Professional Guardian Fund](52-27G-42.md) · 462 words
+- [N.J.S.A. 52:27G-43. Rules, regulations, Rules of Court](52-27G-43.md) · 45 words

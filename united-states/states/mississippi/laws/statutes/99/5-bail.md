@@ -1,0 +1,399 @@
+---
+code: us-ms/statutes/99
+place: us-ms
+title: "Title 99. Criminal Procedure"
+chapter: "Chapter 5.. Bail"
+sections: 21
+words: 5320
+as_of: "Release 78, July 2020"
+source: "https://www.sos.ms.gov/"
+---
+
+# Chapter 5.. Bail
+
+[United States](../../../../../README.md) › [Mississippi](../../../README.md) › [Mississippi Code of 1972](../README.md) › [Title 99. Criminal Procedure](README.md) › **Chapter 5.. Bail**
+
+21 sections, word for word from the Mississippi Legislature, by way of Public.Resource.Org and UniCourt. Release 78, July 2020.
+
+- [Miss. Code § 99-5-1. Form of bail; professional and soliciting bail agents to provide certain additional information; penalties.](#99-5-1)
+- [Miss. Code § 99-5-3. Form of bail; taken in open court by entry on minutes.](#99-5-3)
+- [Miss. Code § 99-5-5. Bonds to be made payable to state; effect; expiration and renewal.](#99-5-5)
+- [Miss. Code § 99-5-7. Fidelity or surety insurance company may give bail.](#99-5-7)
+- [Miss. Code § 99-5-9. Cash bail bond.](#99-5-9)
+- [Miss. Code § 99-5-11. All conservators of the peace may take recognizance or bond; certificate of default; alias warrant; when protection order registry must be checked; when bond not required.](#99-5-11)
+- [Miss. Code § 99-5-13. Court may make adjustments to excessive or insufficient bail.](#99-5-13)
+- [Miss. Code § 99-5-15. Duty of officer to release defendant from custody; approval of sureties.](#99-5-15)
+- [Miss. Code § 99-5-17. Sheriff to return bail-bond to clerk.](#99-5-17)
+- [Miss. Code § 99-5-19. Person who takes insufficient bail-bond, etc., to stand special bail.](#99-5-19)
+- [Miss. Code § 99-5-21. Bond good though it does not describe offense.](#99-5-21)
+- [Miss. Code § 99-5-23. Bonds, recognizances, etc., to be valid and binding whether or not properly taken or recited in return of officer.](#99-5-23)
+- [Miss. Code § 99-5-25. Forfeiture of bond; scire facias.](#99-5-25)
+- [Miss. Code § 99-5-27. Bail agent may arrest and surrender principal; return of defendant out on bond.](#99-5-27)
+- [Miss. Code § 99-5-29. Surety may cause arrest of principal by officer.](#99-5-29)
+- [Miss. Code § 99-5-31. Mittimus in bailable cases to fix the bail.](#99-5-31)
+- [Miss. Code § 99-5-33. Accused committed to prison if injured party is dangerously wounded.](#99-5-33)
+- [Miss. Code § 99-5-35. When prisoner charged with capital offense entitled to bail.](#99-5-35)
+- [Miss. Code § 99-5-37. Domestic violence, aggravated domestic violence, aggravated stalking, knowing violation of bond or knowing violation of domestic abuse protection order; required appearance before judge; considerations; conditions.](#99-5-37)
+- [Miss. Code § 99-5-38. Use of global positioning monitoring system as condition of bond for defendant in domestic violence case; definitions; information to be provided victim.](#99-5-38)
+- [Miss. Code § 99-5-39. Appearance bond as condition of any court ordered supervision; defendant’s failure to appear as grounds for forfeiture of bond.](#99-5-39)
+
+<!-- section us-ms/statutes/99/99-5-1 -->
+<a name="99-5-1"></a>
+
+## Miss. Code § 99-5-1. Form of bail; professional and soliciting bail agents to provide certain additional information; penalties.
+
+<sub>[us-ms/statutes/99/99-5-1](#99-5-1)</sub>
+
+Bail may be taken in the following form, viz:
+
+“State of Mississippi, County. We, principal, and and, sureties, agree to pay the State of Mississippi Dollars, unless the said shall appear at the next term of the Circuit Court of County, and there remain from day to day and term to term until discharged by law, to answer a charge of. Signed Approved ”
+
+Click to view
+
+When the bail is for appearance before any committing court or a judge, the form may be varied to suit the condition.
+
+When a bond is taken from a professional bail agent, the following must be preprinted or stamped clearly and legibly on the bond form: full name of the professional bail agent, Department of Insurance license number, full and correct legal address of the professional bail agent and complete phone number of the professional bail agent. In addition, if the bond is posted by a limited surety professional bail agent, the name of the insurer, the legal address of the insurer on file with the department and phone number of the insurer must be preprinted or stamped, and a true and correct copy of an individual’s power of attorney authorizing the agent to post such bond shall be attached.
+
+If the bond is taken from a soliciting bail agent, the full name of the soliciting bail agent and the license number of such agent must be preprinted or stamped clearly and legibly along with all information required for a professional bail agent and a true and correct copy of an individual’s power of attorney authorizing such soliciting bail agent to sign the name of the professional bail agent.
+
+Any professional bail agent and/or soliciting bail agents who issue a bail bond that does not contain this required information may have their license suspended up to six (6) months and/or be fined not more than One Thousand Dollars ($1,000.00) for the first offense, may have their license suspended up to one (1) year and/or be fined not more than Five Thousand Dollars ($5,000.00) for the second offense and shall have their license permanently revoked if they commit a third offense.
+
+The court or the clerk of the court shall notify the department when any professional bail agent or soliciting bail agent or insurer issues a bail bond that contains information that misleads a court about the proper delivery by personal service or certified mail of a writ of scire facias, judgment nisi or final judgment.
+
+*History:* Codes, 1880, § 3047; 1892, § 1400; 1906, § 1472; Hemingway’s 1917, § 1230; 1930, § 1252; 1942, § 2495; Laws, 2007, ch. 390, § 1; Laws, 2014, ch. 479, § 4, eff from and after July 1, 2014.
+
+<!-- section us-ms/statutes/99/99-5-3 -->
+<a name="99-5-3"></a>
+
+## Miss. Code § 99-5-3. Form of bail; taken in open court by entry on minutes.
+
+<sub>[us-ms/statutes/99/99-5-3](#99-5-3)</sub>
+
+Bail taken in open court may be entered on the minutes as follows, to wit:
+
+“The State No. v. A. B. “Came the said A. B. and C. D. and E. F. and agreed to pay the state of Mississippi dollars, unless the said A. B. shall appear at the present term of this court, and remain from day to day, and from term to term until discharged by law, to answer a charge of.”
+
+Click to view
+
+*History:* Codes, 1880, § 3049; 1892, § 1400a; 1906, § 1473; Hemingway’s 1917, § 1231; 1930, § 1253; 1942, § 2496.
+
+<!-- section us-ms/statutes/99/99-5-5 -->
+<a name="99-5-5"></a>
+
+## Miss. Code § 99-5-5. Bonds to be made payable to state; effect; expiration and renewal.
+
+<sub>[us-ms/statutes/99/99-5-5](#99-5-5)</sub>
+
+All bonds and recognizances taken for the appearance of any party, either as defendant, prosecutor, or witness in any criminal proceeding or matter, shall be made payable to the state, and shall have the effect to bind the accused and his sureties on the bond or recognizance until the principal shall be discharged by due course of law, and shall be in full force, from term to term, for a period of three (3) years, except that a bond returnable to the Supreme Court shall be in full force for a period of five (5) years. If it is necessary to renew a bond, it shall be renewed without additional premium. At the end of the applicable period, a bond or recognizance that is not renewed shall expire and shall be uncollectible unless the collection process was started on or before the expiration date of such bond or recognizance. Any bond or recognizance taken prior to July 1, 1996, shall expire on July 1, 1999. If a defendant is charged with multiple counts in one (1) warrant only one (1) bond shall be taken.
+
+*History:* Codes, Hutchinson’s 1848, ch. 65, art. 2(57); 1857, ch. 64, art. 291; 1871, § 2791; 1880, § 3040; 1892, § 1393; 1906, § 1465; Hemingway’s 1917, § 1223; 1930, § 1245; 1942, § 2488; Laws, 1996, ch. 450, § 1; Laws, 1997, ch. 346, § 1, eff from and after July 1, 1997.
+
+<!-- section us-ms/statutes/99/99-5-7 -->
+<a name="99-5-7"></a>
+
+## Miss. Code § 99-5-7. Fidelity or surety insurance company may give bail.
+
+<sub>[us-ms/statutes/99/99-5-7](#99-5-7)</sub>
+
+Bail may be given to the sheriff or officer holding the defendant in custody, by a fidelity or surety insurance company authorized to act as surety within the State of Mississippi. Any such company may execute the undertaking as surety by the hand of officer or attorney authorized thereto by a resolution of its board of directors, a certified copy of which, under its corporate seal, shall be on file with the clerk of the circuit court and the sheriff of the county, and such authority shall be deemed in full force and effect until revoked in writing by notice to said clerk and sheriff.
+
+*History:* Codes, Hutchinson’s 1848, ch. 65, art. 12(2); 1857, ch. 64, art. 288; 1871, § 2788; 1880, § 3038; 1892, § 1391; 1906, § 1463; Hemingway’s 1917, § 1221; 1930, § 1243; 1942, § 2486; Laws, 1960, ch. 267.
+
+<!-- section us-ms/statutes/99/99-5-9 -->
+<a name="99-5-9"></a>
+
+## Miss. Code § 99-5-9. Cash bail bond.
+
+<sub>[us-ms/statutes/99/99-5-9](#99-5-9)</sub>
+
+(1) In addition to any type of bail allowed by statute, any committing court, in its discretion, may allow any defendant, to whom bail is allowable, to deposit cash as bail bond in lieu of a surety or property bail bond, by depositing such cash sum as the court may direct with the sheriff or officer having custody of defendant, who shall receipt therefor and who shall forthwith deliver the said monies to the county treasurer, who shall receipt therefor in duplicate. The sheriff, or other officer, upon receipt of the county treasurer, shall forthwith deliver one (1) copy of such receipt to the committing court who shall then order the release of such defendant.
+
+(2) The order of the court shall set forth the conditions upon which such cash bond is allowed and shall be determined to be the agreement upon which the bailee has agreed.
+
+(3) The sums received by the county treasurer shall be deposited by him in a special fund to be known as “Cash Bail Fund,” and shall be received by him subject to the terms and conditions of the order of the court.
+
+(4) If the committing court authorizes bail by a cash deposit under subsection (1) of this section, but anyone authorized to release a criminal defendant allows the deposit of an amount less than the full amount of the bail ordered by the court, the defendant may post bail by a professional bail agent in an amount equal to one-fourth (1/4) of the full amount fixed under subsection (1) or the amount of the actual deposit whichever is greater.
+
+*History:* Codes, Hutchinson’s 1848, ch. 65, art. 12(2); 1857, ch. 64, art. 288; 1871, § 2788; 1880, § 3038; 1892, § 1391; 1906, § 1463; Hemingway’s 1917, § 1221; 1930, § 1243; 1942, § 2486; Laws, 1960, ch. 267; Laws, 2007, ch. 390, § 2, eff from and after July 1, 2007.
+
+<!-- section us-ms/statutes/99/99-5-11 -->
+<a name="99-5-11"></a>
+
+## Miss. Code § 99-5-11. All conservators of the peace may take recognizance or bond; certificate of default; alias warrant; when protection order registry must be checked; when bond not required.
+
+<sub>[us-ms/statutes/99/99-5-11](#99-5-11)</sub>
+
+(1) All justice court judges and all other conservators of the peace are authorized, whenever a person is brought before them charged with any offense not capital for which bail is allowed by law, to take the recognizance or bond of the person, with sufficient sureties, in such penalty as the justice court judge or conservator of the peace may require, for his appearance before the justice court judge or conservator of the peace for an examination of his case at some future day. And if the person thus recognized or thus giving bond fails to appear at the appointed time, it shall be the duty of the justice court judge or conservator of the peace to return the recognizance or bond, with his certificate of default, to the court having jurisdiction of the case, and a recovery may be had therein by scire facias, as in other cases of forfeiture. The justice court judge or other conservator of the peace shall also issue an alias warrant for the defaulter.
+
+(2) In circumstances involving an offense against any of the following: (a) a current or former spouse of the accused or child of that person; (b) a person living as a spouse or who formerly lived as a spouse with the accused or a child of that person; (c) a parent, grandparent, child, grandchild or someone similarly situated to the accused; (d) a person who has a current or former dating relationship with the accused; or (e) a person with whom the accused has had a biological or legally adopted child, the justice court judge or other conservator of the peace shall check, or cause to be made a check, of the status of the person for whom recognizance or bond is taken before ordering bail in the Mississippi Protection Order Registry authorized under Section 93-21-25, and the existence of a domestic abuse protection order against the accused shall be considered when determining appropriate bail.
+
+(3) After the court considers the provisions of subsection (2) of this section, a misdemeanant may be released on his or her own recognizance unless:
+
+(a) The misdemeanant:
+
+(i) Is on probation or parole;
+
+(ii) Has other unresolved charges pending; or
+
+(iii) Has a history of nonappearance; or
+
+(b) The court finds that:
+
+(i) The release of the misdemeanant would constitute a special danger to any other person or to the community; or
+
+(ii) Release of the misdemeanant on his or her own recognizance is highly unlikely to assure the appearance of the misdemeanant as required.
+
+*History:* Codes, 1871, § 2874; 1880, § 3044; 1892, § 1397; 1906, § 1469; Hemingway’s 1917, § 1227; 1930, § 1249; 1942, § 2492; Laws, 2012, ch. 514, § 11, eff from and after July 1, 2012; Laws, 2019, ch. 466, § 37, eff from and after July 1, 2019.
+
+<!-- section us-ms/statutes/99/99-5-13 -->
+<a name="99-5-13"></a>
+
+## Miss. Code § 99-5-13. Court may make adjustments to excessive or insufficient bail.
+
+<sub>[us-ms/statutes/99/99-5-13](#99-5-13)</sub>
+
+When it shall appear to the committing court or the court before which any person charged with a criminal offense has given bail to appear is insufficient or excessive in any respect, the court may (i) after a hearing, order the issuance of a revised mittimus reducing the previously set bail; or (ii) order the issuance of process for the arrest of such person, and may, after a hearing, require him to give bail as may be ordered, and, in default thereof, may commit him to jail as in other cases.
+
+*History:* Codes, 1880, § 3051; 1892, § 1402; 1906, § 1475; Hemingway’s 1917, § 1233; 1930, § 1255; 1942, § 2498; Laws, 2016, ch. 496, § 1, eff from and after July 1, 2016.
+
+<!-- section us-ms/statutes/99/99-5-15 -->
+<a name="99-5-15"></a>
+
+## Miss. Code § 99-5-15. Duty of officer to release defendant from custody; approval of sureties.
+
+<sub>[us-ms/statutes/99/99-5-15](#99-5-15)</sub>
+
+It is the duty of the sheriff or other officer having custody of such defendant, upon his compliance with the order of the committing court or officer, to release him from custody; and he shall approve the sureties on the bond, except admitted and authorized fidelity and surety insurance companies acting as surety, and for that purpose may examine them on oath, or take their affidavit in writing, and may administer such oath.
+
+*History:* Codes, Hutchinson’s 1848, ch. 65, art. 12(2); 1857, ch. 64, art. 288; 1871, § 2788; 1880, § 3038; 1892, § 1391; 1906, § 1463; Hemingway’s 1917, § 1221; 1930, § 1243; 1942, § 2486; Laws, 1960, ch. 267.
+
+<!-- section us-ms/statutes/99/99-5-17 -->
+<a name="99-5-17"></a>
+
+## Miss. Code § 99-5-17. Sheriff to return bail-bond to clerk.
+
+<sub>[us-ms/statutes/99/99-5-17](#99-5-17)</sub>
+
+It is the duty of the sheriff taking a bail-bond to return the same to the clerk of the circuit court of the county in which the offense is alleged to have been committed on or before the first day of the next term thereof.
+
+*History:* Codes, Hutchinson’s 1848, ch. 65, art. 12(3); 1857, ch. 64, art. 289; 1871, § 2789; 1880, § 3039; 1892, § 1392; 1906, § 1464; Hemingway’s 1917, § 1222; 1930, § 1244; 1942, § 2487.
+
+<!-- section us-ms/statutes/99/99-5-19 -->
+<a name="99-5-19"></a>
+
+## Miss. Code § 99-5-19. Person who takes insufficient bail-bond, etc., to stand special bail.
+
+<sub>[us-ms/statutes/99/99-5-19](#99-5-19)</sub>
+
+If any person, except a properly authorized judge, authorized to release a criminal defendant neglects to take a bail bond, or if the bail bond from any cause is insufficient at the time he took and approved the same, on exceptions taken and filed before the close of the next term, after the same should have been returned, and upon reasonable notice thereof to the person, he shall stand as special bail, and judgment shall be rendered against him as such, except when bond is tendered by a fidelity or insurance company or professional bail agent or its bail agent authorized by Mississippi state license to act as bail surety. The person taking and approving a bail bond from a fidelity or insurance company or professional bail agent or its bail agent with a valid Mississippi state license shall bear no financial liability on the bail bond in the event of a bail bond forfeiture or default.
+
+*History:* Codes, Hutchinson’s 1848, ch. 65, art. 12(3); 1857, ch. 64, art. 289; 1871, § 2789; 1880, § 3039; 1892, § 1392; 1906, § 1464; Hemingway’s 1917, § 1222; 1930, § 1244; 1942, § 2487; Laws, 1997, ch. 335, § 1; Laws, 2004, ch. 363, § 2, eff from and after July 1, 2004.
+
+<!-- section us-ms/statutes/99/99-5-21 -->
+<a name="99-5-21"></a>
+
+## Miss. Code § 99-5-21. Bond good though it does not describe offense.
+
+<sub>[us-ms/statutes/99/99-5-21](#99-5-21)</sub>
+
+All bonds and recognizances taken in criminal cases, whether they describe the offense actually committed or not, shall have the effect to hold the party bound thereby to answer to such offense as he may have actually committed, and shall be valid for that purpose until he be discharged by the court.
+
+*History:* Codes, 1857, ch. 64, art. 368; 1871, § 2873; 1880, § 3042; 1892, § 1395; 1906, § 1467; Hemingway’s 1917, § 1225; 1930, § 1247; 1942, § 2490.
+
+<!-- section us-ms/statutes/99/99-5-23 -->
+<a name="99-5-23"></a>
+
+## Miss. Code § 99-5-23. Bonds, recognizances, etc., to be valid and binding whether or not properly taken or recited in return of officer.
+
+<sub>[us-ms/statutes/99/99-5-23](#99-5-23)</sub>
+
+All bonds, recognizances, or acknowledgments of indebtedness, conditioned for the appearance of any party before any court or officer, in any state case or criminal proceeding, which shall have the effect to free such party from jail or legal custody of any sort, shall be valid and bind the party and sureties, according to the condition of such bond, recognizance, or acknowledgment, whether it was taken by the proper officer or under circumstances authorized by law or not, or whether the officer’s return identify it or not.
+
+It shall not be an objection to any bail-bond or recognizance that it is in the form of an acknowledgment before a court or officer and is without the signature of any person, or is without the indorsement of approval by any officer; but all persons who, by their acknowledgment before any officer of liability to pay a sum of money to the state if some person shall not appear before some court or officer in a criminal prosecution, procure the discharge from custody of such person, shall be bound accordingly upon the recognizance. An obligation signed by a person to obtain the discharge from custody of another shall not be invalid, if it have that effect, because it does not have indorsed on it the approval of any officer, or because the taking thereof be not recited in the return of the officer.
+
+*History:* Codes, 1880, §§ 3041, 3050; 1892, §§ 1394, 1401; 1906, §§ 1466, 1474; Hemingway’s 1917, §§ 1224, 1232; 1930, §§ 1246, 1254; 1942, §§ 2489, 2497.
+
+<!-- section us-ms/statutes/99/99-5-25 -->
+<a name="99-5-25"></a>
+
+## Miss. Code § 99-5-25. Forfeiture of bond; scire facias.
+
+<sub>[us-ms/statutes/99/99-5-25](#99-5-25)</sub>
+
+(1)
+
+(a) The purpose of bail is to guarantee appearance and a bail bond shall not be forfeited for any other reason.
+
+(b) If a defendant in any criminal case, proceeding or matter fails to appear for any proceeding as ordered by the court, then the court shall order the bail forfeited and a judgment nisi and a bench warrant issued at the time of nonappearance. The clerk of the court shall notify the surety of the forfeiture by writ of scire facias, with a copy of the judgment nisi and bench warrant attached thereto, within ten (10) working days of such order of judgment nisi either by personal service or by certified mail. Failure of the clerk to provide the required notice within ten (10) working days shall constitute prima facie evidence that the order should be set aside. Any felony warrant issued by a court for nonappearance shall be put on the National Crime Information Center (NCIC) until the defendant is returned to custody.
+
+(c) The judgment nisi shall be returnable for ninety (90) days from the date of issuance. If during such period the defendant appears before the court, or is arrested and surrendered, then the judgment nisi shall be set aside and a copy of the judgment that is set aside shall be served on the surety by personal service or certified mail. If the surety produces the defendant or provides to the court reasonable mitigating circumstances upon such showing, then the forfeiture shall not be made final. If the forfeiture is made final, a copy of the final judgment shall be served on the surety within ten (10) working days by either personal service or certified mail. Reasonable mitigating circumstances shall be that the defendant is incarcerated in another jurisdiction, that the defendant is hospitalized under a doctor’s care, that the defendant is in a recognized drug rehabilitation program, that the defendant has been placed in a witness protection program and it shall be the duty of any such agency placing such defendant into a witness protection program to notify the court and the court to notify the surety, or any other reason justifiable to the court.
+
+(d) Execution upon the final judgment shall be automatically stayed for ninety (90) days from the date of entry of the final judgment. If, at any time before execution of the final judgment, the defendant appears in court either voluntarily or in custody after surrender or arrest, the court shall on its own motion direct that the forfeiture be set aside and the bond exonerated as of the date the defendant first appeared in court.
+
+(2) If a final judgment is entered against a surety licensed by the Department of Insurance and has not been set aside after ninety (90) days, or later if such time is extended by the court issuing the judgment nisi, then the court shall order the department to revoke the authority of the surety to write bail bonds. The commissioner shall, upon notice of the court, notify the surety within five (5) working days of receipt of revocation. If after ten (10) working days of such notification the revocation order has not been set aside by the court, then the commissioner shall revoke the authority of the surety and all agents of the surety and shall notify the sheriff of every county of such revocation.
+
+(3) If within eighteen (18) months of the date of the final forfeiture the defendant appears for court, is arrested or surrendered to the court, or if the defendant is found to be incarcerated in another jurisdiction and a hold order placed on the defendant, then the amount of bail, less reasonable extradition cost, excluding attorney fees, shall be refunded by the court upon application by the surety.
+
+*History:* Codes, Hutchinson’s 1848, ch. 65, art. 5; 1857, ch. 64, art. 292; 1880, § 3043; 1892, § 1396; 1906, § 1468; Hemingway’s 1917, § 1226; 1930, § 1248; 1942, § 2491; Laws, 1996, ch. 317, § 1; Laws, 1999, ch. 428, § 1; Laws, 2001, ch. 547, § 1; Laws, 2009, ch. 520, § 3; Laws, 2011, ch. 463, § 1; Laws, 2013, ch. 424, § 1, eff from and after July 1, 2013.
+
+<!-- section us-ms/statutes/99/99-5-27 -->
+<a name="99-5-27"></a>
+
+## Miss. Code § 99-5-27. Bail agent may arrest and surrender principal; return of defendant out on bond.
+
+<sub>[us-ms/statutes/99/99-5-27](#99-5-27)</sub>
+
+(1)
+
+(a) “Surrender” means the delivery of the defendant, principal on bond, physically to the sheriff or chief of police or in his absence, his jailer, and it is the duty of the sheriff or chief of police, or his jailer, to accept the surrender of the principal when presented and such act is complete upon the execution of verbal or written surrender notice presented by a bail agent and shall relieve the bail agent of liability on the principal’s bond.
+
+(b) A bail agent may surrender the principal if the principal is found to be detained on another charge. If the principal is found incarcerated in another jurisdiction, the bail agent may surrender him by verbal or written notice of surrender to the sheriff or chief of police, or his jailer, of that jurisdiction and the notice of surrender shall act as a “Hold Order” and upon presentation of written surrender notice to the court of proper jurisdiction, the court shall order a “Hold Order” placed on the principal for the court and shall relieve the bail agent of liability on the principal’s bond, with the provision that, upon release from incarceration in the other jurisdiction, return of the principal to the sheriff shall be the responsibility of the bail agent. The bail agent shall satisfy the responsibility to return a principal held by a “Hold Order” in another jurisdiction upon release from the other jurisdiction either by personally returning the principal to the sheriff at no cost to the county or, where the other jurisdiction will not release the principal to any person other than a law enforcement officer, by reimbursing to the county the reasonable cost of the return of the principal, not to exceed the cost that would be entailed if the first option were available.
+
+(c) The surrender of the principal by the bail agent, within the time period provided in Section 99-5-25, shall serve to discharge the bail agent’s liability to the State of Mississippi and any of its courts; but if this is done after forfeiture of the bond or recognizance, the court shall set aside the judgment nisi or final judgment upon filing of surrender notice by the bail agent.
+
+(2)
+
+(a) A bail agent, at any time, may surrender the principal to any law enforcement agency or in open court in discharge of the bail agent’s liability on the principal’s bond if the law enforcement agency that was involved in setting the original bond approves of such surrender, to the State of Mississippi and any of its courts and at any time may arrest and transport its principal anywhere or may authorize another to do so, may be assisted by any law enforcement agency or its agents anywhere upon request of bail and may receive any information available to law enforcement or the courts pertaining to the principal for the purpose of safe surrender or for any reasonable cause in order to safely return the principal to the custody of law enforcement and the court.
+
+(b) A bail agent, at any time, may arrest its principal anywhere or authorize another to do so for the purpose of surrender of the principal on bail bond. Failure of the sheriff or chief of police or his jailer, any law enforcement agency or its agents or the court to accept surrender by a bail agent shall relieve the bail agent of any liability on the principal’s bond, and the bond shall be void.
+
+(3) A bail agent, at any time, upon request by the defendant or others on behalf of the defendant, may privately interview the defendant to obtain information to help with surrender before posting any bail bond on behalf of the defendant. All licensed bail agents shall have equal access to jails or detention facilities for the purpose of such interviews, the posting of bail bonds and the surrender of the principal.
+
+(4) Upon surrender, the court, after full review of the defendant and the pending charges, in open court, may discharge the prisoner on his giving new bail, but if he does not give new bail, he shall be detained in jail.
+
+*History:* Codes, 1880, § 3045; 1892, § 1398; 1906, § 1470; Hemingway’s 1917, § 1228; 1930, § 1250; 1942, § 2493; Laws, 1997, ch. 335, § 2; Laws, 1999, ch. 399, § 2; Laws, 2011, ch. 463, § 2, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/99/99-5-29 -->
+<a name="99-5-29"></a>
+
+## Miss. Code § 99-5-29. Surety may cause arrest of principal by officer.
+
+<sub>[us-ms/statutes/99/99-5-29](#99-5-29)</sub>
+
+The sheriff or a constable in a proper case, upon the request of a surety in any bond or recognizance, and tender of the legal fee for executing a capias in a criminal case, and the production of a certified copy of the bond of recognizance, shall arrest, within his county, the principal in the bond or recognizance. The surety or his agent shall accompany the officer to receive the person.
+
+*History:* Codes, 1880, § 3046; 1892, § 1399; 1906, § 1471; Hemingway’s 1917, § 1229; 1930, § 1251; 1942, § 2494.
+
+<!-- section us-ms/statutes/99/99-5-31 -->
+<a name="99-5-31"></a>
+
+## Miss. Code § 99-5-31. Mittimus in bailable cases to fix the bail.
+
+<sub>[us-ms/statutes/99/99-5-31](#99-5-31)</sub>
+
+When a defendant charged with a criminal offense shall be committed to jail by a court, judge, justice or other officer, for default in not giving bail, it is the duty of such court or officer to state in the mittimus the nature of the offense, the county where committed, the amount of bail, and number of sureties required, and to direct the sheriff of the county where such party is ordered to be confined to release him, on his entering into bond as required by the order of the court or committing officer; and this shall apply to a case where, on habeas corpus, an order for bail may be made.
+
+*History:* Codes, Hutchinson’s 1848, ch. 65, art. 12(1); 1857, ch. 64, art. 287; 1871, § 2787; 1880, § 3037; 1892, § 1390; 1906, § 1462; Hemingway’s 1917, § 1220; 1930, § 1242; 1942, § 2485.
+
+<!-- section us-ms/statutes/99/99-5-33 -->
+<a name="99-5-33"></a>
+
+## Miss. Code § 99-5-33. Accused committed to prison if injured party is dangerously wounded.
+
+<sub>[us-ms/statutes/99/99-5-33](#99-5-33)</sub>
+
+If a person be dangerously wounded the party accused shall be committed to prison until it be known whether the person wounded will recover or not, unless it appear to the court of inquiry that the case, in any event, would not amount to murder; in which case, or in the event that the person wounded do or will recover, the accused shall be dealt with as in other cases.
+
+*History:* Codes, 1857, ch. 64, art. 283; 1871, § 2783; 1880, § 3036; 1892, § 1389; 1906, § 1461; Hemingway’s 1917, § 1219; 1930, § 1241; 1942, § 2484.
+
+<!-- section us-ms/statutes/99/99-5-35 -->
+<a name="99-5-35"></a>
+
+## Miss. Code § 99-5-35. When prisoner charged with capital offense entitled to bail.
+
+<sub>[us-ms/statutes/99/99-5-35](#99-5-35)</sub>
+
+Any person having been twice tried on an indictment charging a capital offense, wherein each trial has resulted in a failure of the jury to agree upon his guilt or innocence, shall be entitled to bail in an amount to be set by the court.
+
+*History:* Codes, 1942, § 2485.5; Laws, 1966, ch. 382, § 1, eff from and after passage (approved June 15, 1966).
+
+<!-- section us-ms/statutes/99/99-5-37 -->
+<a name="99-5-37"></a>
+
+## Miss. Code § 99-5-37. Domestic violence, aggravated domestic violence, aggravated stalking, knowing violation of bond or knowing violation of domestic abuse protection order; required appearance before judge; considerations; conditions.
+
+<sub>[us-ms/statutes/99/99-5-37](#99-5-37)</sub>
+
+(1) In any arrest for (a) a misdemeanor that is an act of domestic violence as defined in Section 99-3-7(5); (b) aggravated domestic violence as defined in Section 97-3-7(4); (c) aggravated stalking as defined in Section 97-3-107(2); (d) a knowing violation of a condition of bond imposed pursuant to this section; or (e) a knowing violation of a domestic abuse protection order issued pursuant to Section 93-21-1 et seq., or a similar order issued by a foreign court of competent jurisdiction for the purpose of protecting a person from domestic abuse, no bail shall be granted until the person arrested has appeared before a judge of the court of competent jurisdiction. The appearance may be by telephone. Nothing in this section shall be construed to interfere with the defendant’s right to an initial appearance or preliminary hearing.
+
+(2) Upon setting bail, the judge may impose on the arrested person a holding period not to exceed twenty-four (24) hours from the time of the initial appearance or setting of bail. The judge also shall give particular consideration to the exigencies of the case, including, but not limited to, (a) the potential for further violence; (b) the past history, if any, of violence between the defendant and alleged victim; (c) the level of violence of the instant offense; (d) any threats of further violence; and (e) the existence of a domestic violence protection order prohibiting the defendant from engaging in abusive behavior, and shall impose any specific conditions on the bond as he or she may deem necessary. Specific conditions which may be imposed by the judge may include, but are not limited to, the issuance of an order prohibiting the defendant from contacting the alleged victim prior to trial, prohibiting the defendant from abusing or threatening the alleged victim or requiring defendant to refrain from drug or alcohol use.
+
+(3) All bond conditions imposed by the court shall be entered into the corresponding Uniform Offense Report and written notice of the conditions shall be provided at no cost to the arrested person upon his or her release, to the appropriate law enforcement agency, and to the clerk of the court. Upon request, a copy of the written notice of conditions shall be provided at no cost to the victim. In any prosecution for violation of a bond condition imposed pursuant to this section, it shall not be a defense that the bond conditions were not entered into the corresponding Uniform Offense Report.
+
+(4) Within twenty-four (24) hours of a violation of any bond conditions imposed pursuant to this section, any law enforcement officer having probable cause to believe that the violation occurred may make a warrantless arrest of the violator.
+
+(5) Nothing in this section shall be construed to interfere with the judges’ authority, if any, to deny bail or to otherwise lawfully detain a particular defendant.
+
+*History:* Laws, 1998, ch. 525, § 2; Laws, 2003, ch. 431, § 1; Laws, 2007, ch. 589, § 11; Laws, 2009, ch. 433, § 2; Laws, 2010, ch. 536, § 3; Laws, 2012, ch. 514, § 10, eff from and after July 1, 2012.
+
+<!-- section us-ms/statutes/99/99-5-38 -->
+<a name="99-5-38"></a>
+
+## Miss. Code § 99-5-38. Use of global positioning monitoring system as condition of bond for defendant in domestic violence case; definitions; information to be provided victim.
+
+<sub>[us-ms/statutes/99/99-5-38](#99-5-38)</sub>
+
+(1)
+
+(a) “Domestic violence” has the same meaning as the term “abuse” as defined in Section 93-21-3.
+
+(b) “Global positioning monitoring system” means a system that electronically determines and reports the location of an individual through the use of a transmitter or similar device carried or worn by the individual that transmits latitude and longitude data to a monitoring entity through global positioning satellite technology.The term does not include a system that contains or operates global positioning system technology, radio frequency identification technology or any other similar technology that is implanted in or otherwise invades or violates the individual’s body.
+
+(2) The court may require as a condition of release on bond that a defendant charged with an offense involving domestic violence:
+
+(a) Refrain from going to or near a residence, school, place of employment, or other location, as specifically described in the bond, frequented by an alleged victim of the offense;
+
+(b) Carry or wear a global positioning monitoring system device and, except as provided by subsection (8), pay the costs associated with operating that system in relation to the defendant; or
+
+(c) If the alleged victim of the offense consents after receiving the information described by subsection (4) and, except as provided by subsection (8), pay the costs associated with providing the victim with an electronic receptor device that:
+
+(i) Is capable of receiving the global positioning monitoring system information from the device carried or worn by the defendant; and
+
+(ii) Notifies the victim if the defendant is at or near a location that the defendant has been ordered to refrain from going to or near under paragraph (a).
+
+(3) Before imposing a condition described by subsection (2)(a), the court must afford an alleged victim an opportunity to provide the court with a list of areas from which the victim would like the defendant excluded and shall consider the victim’s request, if any, in determining the locations the defendant will be ordered to refrain from going to or near. If the court imposes a condition described by subsection (2)(a), the court shall specifically describe the locations that the defendant has been ordered to refrain from going to or near and the minimum distances, if any, that the defendant must maintain from those locations.
+
+(4) Before imposing a condition described by subsection (2)(c), the court must provide to an alleged victim information regarding:
+
+(a) The victim’s right to participate in a global positioning monitoring system or to refuse to participate in that system and the procedure for requesting that the court terminate the victim’s participation;
+
+(b) The manner in which the global positioning monitoring system technology functions and the risks and limitations of that technology, and the extent to which the system will track and record the victim’s location and movements;
+
+(c) Any locations that the defendant is ordered to refrain from going to or near and the minimum distances, if any, that the defendant must maintain from those locations;
+
+(d) Any sanctions that the court may impose on the defendant for violating a condition of bond imposed under this section;
+
+(e) The procedure that the victim is to follow, and support services available to assist the victim, if the defendant violates a condition of bond or if the global positioning monitoring system equipment fails;
+
+(f) Community services available to assist the victim in obtaining shelter, counseling, education, child care, legal representation, and other assistance available to address the consequences of domestic violence; and
+
+(g) The fact that the victim’s communications with the court concerning the global positioning monitoring system and any restrictions to be imposed on the defendant’s movements are not confidential.
+
+(5) In addition to the information described by subsection (4), the court shall provide to an alleged victim who participates in a global positioning monitoring system under this section the name and telephone number of an appropriate person employed by a local law enforcement agency who the victim may call to request immediate assistance if the defendant violates a condition of bond imposed under this section.
+
+(6) In determining whether to order a defendant’s participation in a global positioning monitoring system under this section, the court shall consider the likelihood that the defendant’s participation will deter the defendant from seeking to kill, physically injure, stalk, or otherwise threaten the alleged victim before trial.
+
+(7) An alleged victim may request that the court terminate the victim’s participation in a global positioning monitoring system at any time.The court may not impose sanctions on the victim for requesting termination of the victim’s participation in or refusing to participate in a global positioning monitoring system under this section.
+
+(8) The court may allow a defendant to perform community service in lieu of paying the costs required by subsection (2)(b) or (c) if the court determines that the defendant is indigent.
+
+(9) The court that imposes a condition described by subsection (2)(a) or (b) shall order the entity that operates the global positioning monitoring system to notify the court and the appropriate local law enforcement agency if a defendant violates a condition of bond imposed under this section.
+
+(10) This section does not limit the authority of the court to impose any other reasonable conditions of bond or enter any orders of protection under other applicable statutes.
+
+*History:* Laws, 2011, ch. 415, § 1, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/99/99-5-39 -->
+<a name="99-5-39"></a>
+
+## Miss. Code § 99-5-39. Appearance bond as condition of any court ordered supervision; defendant’s failure to appear as grounds for forfeiture of bond.
+
+<sub>[us-ms/statutes/99/99-5-39](#99-5-39)</sub>
+
+(1) As a condition of any probation, community control, payment plan for any fine imposed or any other court ordered supervision, the court may order the posting of a bond to secure the appearance of the defendant at any subsequent court proceeding or to otherwise enforce the orders of the court. The appearance bond shall be filed by a duly licensed professional bail agent with the court or with the sheriff who shall provide a copy to the clerk of court.
+
+(2) The court may issue an order sua sponte or upon notice by the clerk or the probation officer that the person has violated the terms of probation, community control, court ordered supervision or other applicable court order to produce the defendant. The court or the clerk of the court shall give the bail agent a minimum of a seventy-two-hour notice to have the defendant before the court. If the bail agent fails to produce the defendant in court or to the sheriff at the time noticed by the court or the clerk of court, the bond shall be forfeited according to the procedures set forth in Section 99-5-25. The defendant’s failure to appear shall be the sole grounds for forfeiture of the appearance bond.
+
+(3) The provisions of Sections 83-39-1 et seq. and 99-5-1 et seq. shall govern the relationship between the parties except where they are inconsistent with this section.
+
+*History:* Laws, 2007, ch. 390, § 3; Laws, 2008, ch. 420, § 1, eff from and after July 1, 2008.

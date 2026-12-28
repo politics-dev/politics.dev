@@ -1,0 +1,238 @@
+# N.J.S.A. 43:10
+
+New Jersey Statutes, Title 43. Pensions And Retirement And Unemployment Compensation, chapter 10. Code id: `us-nj/statutes`. 234 sections, 43,435 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 43:10-1. Definitions; persons under forty-five eligible](43-10-1.md) · 576 words
+- [N.J.S.A. 43:10-1.1. Ineligible laborer made eligible by amendment to law; option to become member; procedure](43-10-1.1.md) · 232 words
+- [N.J.S.A. 43:10-1.2. Persons who were between 45 and 50 when employed may become members](43-10-1.2.md) · 255 words
+- [N.J.S.A. 43:10-1.3. First class counties under 800,000; persons who were between 45 and 50 when employed may become members](43-10-1.3.md) · 270 words
+- [N.J.S.A. 43:10-1.4. First class counties under 800,000; persons who were between 45 and 55 when employed may become members](43-10-1.4.md) · 274 words
+- [N.J.S.A. 43:10-1.5. Counties under 800,000; membership of employees in public employees' retirement system](43-10-1.5.md) · 177 words
+- [N.J.S.A. 43:10-1.6. Credit for period of other governmental service](43-10-1.6.md) · 132 words
+- [N.J.S.A. 43:10-1.7. County under 800,000; state employees; reemployment](43-10-1.7.md) · 159 words
+- [N.J.S.A. 43:10-2. Retirement of county employees](43-10-2.md) · 632 words
+- [N.J.S.A. 43:10-2.1. County pensions, certain, option to enhance for members having more than 25 years' service](43-10-2.1.md) · 180 words
+- [N.J.S.A. 43:10-5.1. Pension to permanently and totally disabled employee with 10 years of service](43-10-5.1.md) · 257 words
+- [N.J.S.A. 43:10-5.2. Retirement of employee permanently and totally disabled in course of employment; determination of disability](43-10-5.2.md) · 373 words
+- [N.J.S.A. 43:10-5.3. Employee with one year of service; death benefits; deferred pension; payment](43-10-5.3.md) · 190 words
+- [N.J.S.A. 43:10-5.4. Member retired for disability under 60; annual medical examination; alteration of pension](43-10-5.4.md) · 205 words
+- [N.J.S.A. 43:10-5.5. Definitions relative to certain county pension funds](43-10-5.5.md) · 373 words
+- [N.J.S.A. 43:10-5.6. Election for adjustment of pension benefits](43-10-5.6.md) · 214 words
+- [N.J.S.A. 43:10-5.7. Determination of change in pension](43-10-5.7.md) · 497 words
+- [N.J.S.A. 43:10-5.8. Waiver of right to pension adjustment](43-10-5.8.md) · 68 words
+- [N.J.S.A. 43:10-5.9. Conditions for termination of adjustment](43-10-5.9.md) · 186 words
+- [N.J.S.A. 43:10-5.10. Rules, regulations](43-10-5.10.md) · 103 words
+- [N.J.S.A. 43:10-6. Payment to dependent children](43-10-6.md) · 112 words
+- [N.J.S.A. 43:10-7. Pension fund](43-10-7.md) · 184 words
+- [N.J.S.A. 43:10-7.1. Deductions from retirement allowance for payment of hospital and medical surgical insurance premiums](43-10-7.1.md) · 100 words
+- [N.J.S.A. 43:10-7.2. Actuary; designation; duties; tables; adoption; employer contribution; annual certification by commissioner](43-10-7.2.md) · 283 words
+- [N.J.S.A. 43:10-8. Withdrawal from fund; employee without widow, widower or dependent children under 18; repayment of deductions](43-10-8.md) · 109 words
+- [N.J.S.A. 43:10-8.1. Credit upon reentry and payment of contributions after withdrawal](43-10-8.1.md) · 89 words
+- [N.J.S.A. 43:10-9. Employment by two counties](43-10-9.md) · 105 words
+- [N.J.S.A. 43:10-10. Pension commission](43-10-10.md) · 459 words
+- [N.J.S.A. 43:10-11. Powers and duties of commission; moneys belonging to fund](43-10-11.md) · 114 words
+- [N.J.S.A. 43:10-12. Deposit of funds; investments](43-10-12.md) · 262 words
+- [N.J.S.A. 43:10-13. Annual report](43-10-13.md) · 34 words
+- [N.J.S.A. 43:10-14. Pension exempt from tax, attachment, etc](43-10-14.md) · 29 words
+- [N.J.S.A. 43:10-15. Effect of article on other pension funds or associations](43-10-15.md) · 63 words
+- [N.J.S.A. 43:10-17. Notice by employee of desire not to join; effect; right to become member](43-10-17.md) · 314 words
+- [N.J.S.A. 43:10-18. Merger of independent pension groups with county employees' pension fund](43-10-18.md) · 185 words
+- [N.J.S.A. 43:10-18.1. Definitions](43-10-18.1.md) · 828 words
+- [N.J.S.A. 43:10-18.2. Employees' pension fund in counties over 800,000 created](43-10-18.2.md) · 164 words
+- [N.J.S.A. 43:10-18.3. County pension commission](43-10-18.3.md) · 875 words
+- [N.J.S.A. 43:10-18.4. Moneys belonging to retirement system; disposition](43-10-18.4.md) · 67 words
+- [N.J.S.A. 43:10-18.5. Deposit of funds; investments](43-10-18.5.md) · 65 words
+- [N.J.S.A. 43:10-18.6. Members; certain conditions; prior services; deductions; transfer; service credit](43-10-18.6.md) · 2,384 words
+- [N.J.S.A. 43:10-18.6a. Membership as condition of employment; resolution of board of freeholders](43-10-18.6a.md) · 151 words
+- [N.J.S.A. 43:10-18.6b. Employees age 70; immediate retirement; year-to-year extension of employment](43-10-18.6b.md) · 59 words
+- [N.J.S.A. 43:10-18.7. Retirement system provided for supersedes other systems in effect July 1, 1943; transfer of assets; pending claims](43-10-18.7.md) · 648 words
+- [N.J.S.A. 43:10-18.8. Members of certain existing retirement systems in certain counties, retirement for disability; survivors' pensions, deductions where less than 20 years service](43-10-18.8.md) · 450 words
+- [N.J.S.A. 43:10-18.9. Retirement on half pay; pensions to surviving widow or children; retirement after completion of 15 years of service](43-10-18.9.md) · 435 words
+- [N.J.S.A. 43:10-18.10. Disability not resulting from employment; pensions to employee and survivors](43-10-18.10.md) · 201 words
+- [N.J.S.A. 43:10-18.11. Disability resulting from employment; pensions to employee and survivors](43-10-18.11.md) · 248 words
+- [N.J.S.A. 43:10-18.12. Medical examinations of persons retired for disability; modification of pensions](43-10-18.12.md) · 214 words
+- [N.J.S.A. 43:10-18.13. Survivors' benefits](43-10-18.13.md) · 195 words
+- [N.J.S.A. 43:10-18.14. Death of employee or pensioner who is widow or widower leaving dependent children; benefits to children until 18](43-10-18.14.md) · 96 words
+- [N.J.S.A. 43:10-18.15. Mandatory provisions](43-10-18.15.md) · 375 words
+- [N.J.S.A. 43:10-18.15g. Supplemental definitions](43-10-18.15g.md) · 251 words
+- [N.J.S.A. 43:10-18.15h. Increase in monthly pension](43-10-18.15h.md) · 98 words
+- [N.J.S.A. 43:10-18.15i. Ratio of increase; calculation](43-10-18.15i.md) · 115 words
+- [N.J.S.A. 43:10-18.15j. Payment of costs by employer; commencement of payments; discontinuance](43-10-18.15j.md) · 179 words
+- [N.J.S.A. 43:10-18.15k. Waiver; withdrawal](43-10-18.15k.md) · 114 words
+- [N.J.S.A. 43:10-18.15l. . Determination of change in index; adjustment in pensions; retirant defined](43-10-18.15l.md) · 213 words
+- [N.J.S.A. 43:10-18.15m. Termination of increases; blanket increases or minimum pensions; exception](43-10-18.15m.md) · 170 words
+- [N.J.S.A. 43:10-18.15n. Rules and regulations by director of the division of pensions; reports](43-10-18.15n.md) · 106 words
+- [N.J.S.A. 43:10-18.16. Pension fund; deductions and contributions; annual contribution by county; donations; tax levy; reimbursement for excess expenditures](43-10-18.16.md) · 546 words
+- [N.J.S.A. 43:10-18.16a. Permissible agreements](43-10-18.16a.md) · 309 words
+- [N.J.S.A. 43:10-18.17. Administrative expenses](43-10-18.17.md) · 57 words
+- [N.J.S.A. 43:10-18.17a. Actuarial valuation of fund; adoption of tables; changes in rates; certification of rate; classification of members](43-10-18.17a.md) · 188 words
+- [N.J.S.A. 43:10-18.18. Withdrawal from retirement system; separation from service; retirement on pension; death without surviving spouse or children](43-10-18.18.md) · 240 words
+- [N.J.S.A. 43:10-18.18a. Periodic increases](43-10-18.18a.md) · 77 words
+- [N.J.S.A. 43:10-18.19. Reentry into service of county after separation from service; payments required](43-10-18.19.md) · 429 words
+- [N.J.S.A. 43:10-18.20. Military or naval services, women's service organizations or foreign Red Cross service, entry into; death or disability](43-10-18.20.md) · 463 words
+- [N.J.S.A. 43:10-18.21. Annual reports](43-10-18.21.md) · 58 words
+- [N.J.S.A. 43:10-18.22. Exemptions of funds and pensions; assignment](43-10-18.22.md) · 81 words
+- [N.J.S.A. 43:10-18.23. Fraud; mistakes](43-10-18.23.md) · 152 words
+- [N.J.S.A. 43:10-18.24. Partial invalidity](43-10-18.24.md) · 54 words
+- [N.J.S.A. 43:10-18.25. Effective date; repeal of conflicting laws](43-10-18.25.md) · 23 words
+- [N.J.S.A. 43:10-18.26. Court attendants, guards, keepers, nurses and other employees caring for prisoners; retirement; employment after 65](43-10-18.26.md) · 248 words
+- [N.J.S.A. 43:10-18.27. Effective date](43-10-18.27.md) · 14 words
+- [N.J.S.A. 43:10-18.28. Employees in first-class counties under 800,000 ineligible because of beginning age; prior service](43-10-18.28.md) · 127 words
+- [N.J.S.A. 43:10-18.29. Credit for prior service; payment of arrears; deductions and benefits](43-10-18.29.md) · 194 words
+- [N.J.S.A. 43:10-18.50. Definitions](43-10-18.50.md) · 823 words
+- [N.J.S.A. 43:10-18.51. Employees' pension fund in counties of 300,000 to 325,000](43-10-18.51.md) · 171 words
+- [N.J.S.A. 43:10-18.52. Pension commission](43-10-18.52.md) · 837 words
+- [N.J.S.A. 43:10-18.53. Receipt and disposition of moneys](43-10-18.53.md) · 67 words
+- [N.J.S.A. 43:10-18.54. Deposits; investments](43-10-18.54.md) · 261 words
+- [N.J.S.A. 43:10-18.55. Membership in county employees' retirement system; prior service](43-10-18.55.md) · 2,017 words
+- [N.J.S.A. 43:10-18.56. Other county retirement systems superseded; transfer of moneys and assets](43-10-18.56.md) · 559 words
+- [N.J.S.A. 43:10-18.57. Claims pending on January 1, 1949; widows, widowers and minor children](43-10-18.57.md) · 309 words
+- [N.J.S.A. 43:10-18.58. Retirement on half pay](43-10-18.58.md) · 130 words
+- [N.J.S.A. 43:10-18.58a. Resignation of member after completion of 20 or 30 years of service before age 55; death](43-10-18.58a.md) · 406 words
+- [N.J.S.A. 43:10-18.58c. Additional pension; retiree over 55 with 25 years or more service](43-10-18.58c.md) · 62 words
+- [N.J.S.A. 43:10-18.59. Disabled persons employed one year or more; pension; amount](43-10-18.59.md) · 198 words
+- [N.J.S.A. 43:10-18.60. Disabled persons; retirement on half pay](43-10-18.60.md) · 248 words
+- [N.J.S.A. 43:10-18.61. Medical examination of persons retired for disability](43-10-18.61.md) · 242 words
+- [N.J.S.A. 43:10-18.62. Death of employee after one year's employment; benefits to survivors](43-10-18.62.md) · 134 words
+- [N.J.S.A. 43:10-18.63. Surviving children, pensions to](43-10-18.63.md) · 95 words
+- [N.J.S.A. 43:10-18.64. Election between pensions; workmen's compensation; conviction; time of payments; eligibility of widows or widowers](43-10-18.64.md) · 547 words
+- [N.J.S.A. 43:10-18.64a. Definitions](43-10-18.64a.md) · 406 words
+- [N.J.S.A. 43:10-18.64b. Adjustment in pensions; employer to bear cost; date of commencement](43-10-18.64b.md) · 273 words
+- [N.J.S.A. 43:10-18.64c. Amount of adjustment; determination; certification; notice](43-10-18.64c.md) · 254 words
+- [N.J.S.A. 43:10-18.64d. Waiver of right to adjusted pension; withdrawal](43-10-18.64d.md) · 66 words
+- [N.J.S.A. 43:10-18.64e. Legislation providing blanket increases to retirants or beneficiaries eligible for benefits under this act after 1977; termination of increases; exception](43-10-18.64e.md) · 191 words
+- [N.J.S.A. 43:10-18.64f. Rules and regulations; annual report](43-10-18.64f.md) · 104 words
+- [N.J.S.A. 43:10-18.65. Deductions from salary; contributions by county; donations; interest; taxation; investigation by actuary](43-10-18.65.md) · 586 words
+- [N.J.S.A. 43:10-18.66. Administrative expenses](43-10-18.66.md) · 57 words
+- [N.J.S.A. 43:10-18.67. Withdrawal; separation from service; death](43-10-18.67.md) · 151 words
+- [N.J.S.A. 43:10-18.68. Re-entry of service after involuntary separation from service or leave of absence](43-10-18.68.md) · 405 words
+- [N.J.S.A. 43:10-18.69. Entry into military service or Red Cross](43-10-18.69.md) · 463 words
+- [N.J.S.A. 43:10-18.70. Annual reports](43-10-18.70.md) · 58 words
+- [N.J.S.A. 43:10-18.71. Exemptions](43-10-18.71.md) · 37 words
+- [N.J.S.A. 43:10-18.72. False statements or records; mistakes](43-10-18.72.md) · 152 words
+- [N.J.S.A. 43:10-18.73. Partial invalidity](43-10-18.73.md) · 54 words
+- [N.J.S.A. 43:10-18.74. Effective date; repeal](43-10-18.74.md) · 23 words
+- [N.J.S.A. 43:10-18.75. Member having annual salary of more than $5,000; application for credit in system; payments](43-10-18.75.md) · 204 words
+- [N.J.S.A. 43:10-18.76. Increase in pension; formula; waiver](43-10-18.76.md) · 462 words
+- [N.J.S.A. 43:10-18.77. Increase of county contributions](43-10-18.77.md) · 201 words
+- [N.J.S.A. 43:10-18.78. Retirement upon attainment of age 70](43-10-18.78.md) · 30 words
+- [N.J.S.A. 43:10-18.79. Status of member taking approved leave of absence to accept appointive, administrative or elective county position](43-10-18.79.md) · 74 words
+- [N.J.S.A. 43:10-18.80. Adoption of chapter 310 of laws 1948 by county with 400,000 to 425,000 inhabitants; membership as condition of employment](43-10-18.80.md) · 174 words
+- [N.J.S.A. 43:10-18.81. Effective date; operative upon resolution by county](43-10-18.81.md) · 42 words
+- [N.J.S.A. 43:10-19. "County detectives" defined](43-10-19.md) · 38 words
+- [N.J.S.A. 43:10-20. Retirement for service and age](43-10-20.md) · 239 words
+- [N.J.S.A. 43:10-21. Amount of pension](43-10-21.md) · 34 words
+- [N.J.S.A. 43:10-22. Retirement by reason of unfitness](43-10-22.md) · 60 words
+- [N.J.S.A. 43:10-23. Retirement for disability incurred in service](43-10-23.md) · 54 words
+- [N.J.S.A. 43:10-24. Medical examination to determine disability](43-10-24.md) · 144 words
+- [N.J.S.A. 43:10-25. Pension to widow and children](43-10-25.md) · 77 words
+- [N.J.S.A. 43:10-26. Pension to widow when death occurs after retirement](43-10-26.md) · 154 words
+- [N.J.S.A. 43:10-27. Payment of pensions](43-10-27.md) · 37 words
+- [N.J.S.A. 43:10-28. Pension fund created; sources](43-10-28.md) · 244 words
+- [N.J.S.A. 43:10-29. Management of fund; investments](43-10-29.md) · 84 words
+- [N.J.S.A. 43:10-29.1. Persons eligible under state retirement system; resolution excluding](43-10-29.1.md) · 50 words
+- [N.J.S.A. 43:10-29.2. Effect of resolution](43-10-29.2.md) · 44 words
+- [N.J.S.A. 43:10-29.3. Counties of 300,000 to 500,000; county detectives desiring to become members of pension fund](43-10-29.3.md) · 221 words
+- [N.J.S.A. 43:10-29.4. Counties of second class; adjustments in amount of pension benefits; resolution or ordinance](43-10-29.4.md) · 127 words
+- [N.J.S.A. 43:10-29.5. Limitations on adjustment](43-10-29.5.md) · 41 words
+- [N.J.S.A. 43:10-29.6. Appropriations necessary for continuation of adjustments](43-10-29.6.md) · 41 words
+- [N.J.S.A. 43:10-30. Retirement for service, age and disability](43-10-30.md) · 92 words
+- [N.J.S.A. 43:10-31. Retirement on application for age and service](43-10-31.md) · 39 words
+- [N.J.S.A. 43:10-32. Retirement for disability](43-10-32.md) · 70 words
+- [N.J.S.A. 43:10-33. Pension to widow and children](43-10-33.md) · 115 words
+- [N.J.S.A. 43:10-34. Pension fund](43-10-34.md) · 194 words
+- [N.J.S.A. 43:10-35. Management of fund](43-10-35.md) · 81 words
+- [N.J.S.A. 43:10-36. "County police officer" defined](43-10-36.md) · 22 words
+- [N.J.S.A. 43:10-36.1. Article inapplicable to certain persons](43-10-36.1.md) · 44 words
+- [N.J.S.A. 43:10-37. Retirement for service and age](43-10-37.md) · 91 words
+- [N.J.S.A. 43:10-37.1. Increase in amount of service retirement pension](43-10-37.1.md) · 63 words
+- [N.J.S.A. 43:10-38. Pension to widow, children or parent of deceased member](43-10-38.md) · 237 words
+- [N.J.S.A. 43:10-39. Pension to widow, children or parent of deceased retired member](43-10-39.md) · 242 words
+- [N.J.S.A. 43:10-40. Retirement for disability; application for retirement](43-10-40.md) · 230 words
+- [N.J.S.A. 43:10-41. Pension fund](43-10-41.md) · 210 words
+- [N.J.S.A. 43:10-42. Pension commission](43-10-42.md) · 97 words
+- [N.J.S.A. 43:10-43. Control of fund and retirement](43-10-43.md) · 81 words
+- [N.J.S.A. 43:10-44. Adoption of article](43-10-44.md) · 28 words
+- [N.J.S.A. 43:10-45. Citation of article](43-10-45.md) · 22 words
+- [N.J.S.A. 43:10-46. "County probation officers" defined](43-10-46.md) · 45 words
+- [N.J.S.A. 43:10-47. "Be retired upon one-half pay" defined](43-10-47.md) · 40 words
+- [N.J.S.A. 43:10-48. Retirement for service and age](43-10-48.md) · 70 words
+- [N.J.S.A. 43:10-49. Retirement for disability regardless of service or age](43-10-49.md) · 85 words
+- [N.J.S.A. 43:10-50. Retirement when physically or mentally unfit](43-10-50.md) · 63 words
+- [N.J.S.A. 43:10-51. Determination of permanent incapacity](43-10-51.md) · 122 words
+- [N.J.S.A. 43:10-52. Pension to widow and children](43-10-52.md) · 128 words
+- [N.J.S.A. 43:10-53. Pension to dependent widower and children](43-10-53.md) · 250 words
+- [N.J.S.A. 43:10-54. Death after retirement; pension to widow and children](43-10-54.md) · 107 words
+- [N.J.S.A. 43:10-55. Death after retirement; pension to dependent widower and children](43-10-55.md) · 218 words
+- [N.J.S.A. 43:10-56. Payment of pensions](43-10-56.md) · 38 words
+- [N.J.S.A. 43:10-57. Source of pension fund; right of withdrawal; exemptions](43-10-57.md) · 329 words
+- [N.J.S.A. 43:10-57.1. Probation officers in counties of 275,000 to 400,000; pensions; conditions](43-10-57.1.md) · 204 words
+- [N.J.S.A. 43:10-58. Management of fund; investments](43-10-58.md) · 84 words
+- [N.J.S.A. 43:10-59. Other pension funds and associations not affected](43-10-59.md) · 84 words
+- [N.J.S.A. 43:10-59.1. Persons eligible under State retirement system; resolution excluding](43-10-59.1.md) · 50 words
+- [N.J.S.A. 43:10-59.2. Effect of resolution](43-10-59.2.md) · 44 words
+- [N.J.S.A. 43:10-59.3. Termination of pension fund established for certain county probation officers](43-10-59.3.md) · 147 words
+- [N.J.S.A. 43:10-59.4. County probation officers permitted enrollment in PERS](43-10-59.4.md) · 431 words
+- [N.J.S.A. 43:10-60. "Sheriff's employees" defined](43-10-60.md) · 139 words
+- [N.J.S.A. 43:10-61. Sheriff's employee's pension](43-10-61.md) · 209 words
+- [N.J.S.A. 43:10-62. Amount of pension](43-10-62.md) · 34 words
+- [N.J.S.A. 43:10-63. Retirement for disability](43-10-63.md) · 57 words
+- [N.J.S.A. 43:10-64. Retirement for disability incurred in service](43-10-64.md) · 54 words
+- [N.J.S.A. 43:10-65. Medical examination to determine disability](43-10-65.md) · 140 words
+- [N.J.S.A. 43:10-66. Pension of employee's spouse](43-10-66.md) · 92 words
+- [N.J.S.A. 43:10-67. Pension of retiree's spouse](43-10-67.md) · 74 words
+- [N.J.S.A. 43:10-68. Payment of pensions](43-10-68.md) · 38 words
+- [N.J.S.A. 43:10-69. Creation of pension fund; contributions](43-10-69.md) · 245 words
+- [N.J.S.A. 43:10-69.1. Withdrawal from service](43-10-69.1.md) · 99 words
+- [N.J.S.A. 43:10-70. Management of pension fund; investments](43-10-70.md) · 84 words
+- [N.J.S.A. 43:10-71. Transfer of court attendants' pension fund to credit of sheriff's employees' pension fund](43-10-71.md) · 131 words
+- [N.J.S.A. 43:10-72. Withdrawal by veterans from former fund for court attendants; payments returned with interest](43-10-72.md) · 141 words
+- [N.J.S.A. 43:10-72.1. Sheriff's employees in counties of 275,000 to 400,000](43-10-72.1.md) · 204 words
+- [N.J.S.A. 43:10-72.2. Persons eligible under State retirement system; resolution excluding](43-10-72.2.md) · 50 words
+- [N.J.S.A. 43:10-72.3. Effect of resolution](43-10-72.3.md) · 44 words
+- [N.J.S.A. 43:10-72.4. Counties of second class; adjustments in amounts; ordinance or resolution](43-10-72.4.md) · 130 words
+- [N.J.S.A. 43:10-72.5. Limitation on adjustments](43-10-72.5.md) · 45 words
+- [N.J.S.A. 43:10-73. "Sergeants-at-arms" and "court criers" defined](43-10-73.md) · 35 words
+- [N.J.S.A. 43:10-74. Retirement for service and age](43-10-74.md) · 111 words
+- [N.J.S.A. 43:10-75. Amount of pension](43-10-75.md) · 33 words
+- [N.J.S.A. 43:10-76. Retirement for disability](43-10-76.md) · 76 words
+- [N.J.S.A. 43:10-77. Retirement for disability incurred in service](43-10-77.md) · 54 words
+- [N.J.S.A. 43:10-78. Medical examination to determine disability](43-10-78.md) · 156 words
+- [N.J.S.A. 43:10-79. Pension to widow when death occurs during service](43-10-79.md) · 62 words
+- [N.J.S.A. 43:10-80. Pension to widow when death occurs after retirement](43-10-80.md) · 184 words
+- [N.J.S.A. 43:10-81. Payment of pensions](43-10-81.md) · 41 words
+- [N.J.S.A. 43:10-82. Creation of pension fund; contributions](43-10-82.md) · 117 words
+- [N.J.S.A. 43:10-83. Management of pension fund; investments](43-10-83.md) · 84 words
+- [N.J.S.A. 43:10-84. Retirement for service and age](43-10-84.md) · 56 words
+- [N.J.S.A. 43:10-85. Amount of pension](43-10-85.md) · 33 words
+- [N.J.S.A. 43:10-86. Retirement for disability](43-10-86.md) · 59 words
+- [N.J.S.A. 43:10-87. Retirement for disability incurred in service](43-10-87.md) · 55 words
+- [N.J.S.A. 43:10-88. Medical examination to determine disability](43-10-88.md) · 143 words
+- [N.J.S.A. 43:10-89. Pension to widow](43-10-89.md) · 63 words
+- [N.J.S.A. 43:10-90. Payment of pension](43-10-90.md) · 39 words
+- [N.J.S.A. 43:10-91. Creation of pension fund; contributions](43-10-91.md) · 248 words
+- [N.J.S.A. 43:10-92. Management of pension fund; investments](43-10-92.md) · 84 words
+- [N.J.S.A. 43:10-93. Definition of "court interpreter"](43-10-93.md) · 43 words
+- [N.J.S.A. 43:10-94. Retirement for service and age](43-10-94.md) · 60 words
+- [N.J.S.A. 43:10-95. Amount of pension](43-10-95.md) · 33 words
+- [N.J.S.A. 43:10-96. Retirement when physically unfit](43-10-96.md) · 63 words
+- [N.J.S.A. 43:10-97. Retirement for permanent disability](43-10-97.md) · 53 words
+- [N.J.S.A. 43:10-98. Determination of physical unfitness](43-10-98.md) · 122 words
+- [N.J.S.A. 43:10-99. Pension to widow of court interpreter dying while in service](43-10-99.md) · 81 words
+- [N.J.S.A. 43:10-100. Pension to widow who was wife at time of retirement](43-10-100.md) · 60 words
+- [N.J.S.A. 43:10-101. Time and manner of payment of pensions](43-10-101.md) · 37 words
+- [N.J.S.A. 43:10-102. Pension fund](43-10-102.md) · 118 words
+- [N.J.S.A. 43:10-103. Tax levy to meet requirements when fund deficient; contributions when fund exceeds adequate amount](43-10-103.md) · 129 words
+- [N.J.S.A. 43:10-104. Management and control of fund; investment](43-10-104.md) · 85 words
+- [N.J.S.A. 43:10-105. Exemption from taxation and process](43-10-105.md) · 26 words
+- [N.J.S.A. 43:10-105.1. Partial invalidity](43-10-105.1.md) · 31 words
+- [N.J.S.A. 43:10-105.2. Persons eligible under State retirement system; resolution excluding](43-10-105.2.md) · 57 words
+- [N.J.S.A. 43:10-105.3. Effect of resolution](43-10-105.3.md) · 44 words
+- [N.J.S.A. 43:10-106. Retirement for service and age](43-10-106.md) · 90 words
+- [N.J.S.A. 43:10-107. Retirement for disability](43-10-107.md) · 70 words
+- [N.J.S.A. 43:10-108. Retirement for permanent disability because of injury, accident or sickness incurred in service](43-10-108.md) · 203 words
+- [N.J.S.A. 43:10-109. Pension to widow or children or sole dependent parent](43-10-109.md) · 262 words
+- [N.J.S.A. 43:10-110. Payment of pensions; pension fund; tax levy](43-10-110.md) · 283 words
+- [N.J.S.A. 43:10-111. Management and control of fund; investment of moneys](43-10-111.md) · 79 words
+- [N.J.S.A. 43:10-113. Persons eligible under State retirement system; resolution excluding](43-10-113.md) · 82 words
+- [N.J.S.A. 43:10-114. Effect of resolution](43-10-114.md) · 66 words

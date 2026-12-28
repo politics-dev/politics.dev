@@ -1,0 +1,47 @@
+# N.J.S.A. 3B:22
+
+New Jersey Statutes, Title 3B. Administration Of Estates--Decedents And Others, chapter 22. Code id: `us-nj/statutes`. 43 sections, 3,153 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 3B:22-1. Waiver of statutes of limitations](3B-22-1.md) · 54 words
+- [N.J.S.A. 3B:22-2. Order of priority of claims when assets insufficient](3B-22-2.md) · 189 words
+- [N.J.S.A. 3B:22-3. Abatement for purpose of paying claims and debts](3B-22-3.md) · 23 words
+- [N.J.S.A. 3B:22-4. Limitation of time to present claims of creditors to personal representative; discharge of personal representative where claim is not duly presented before distribution](3B-22-4.md) · 103 words
+- [N.J.S.A. 3B:22-5. Liquidated claims payable in future](3B-22-5.md) · 62 words
+- [N.J.S.A. 3B:22-6. Payment of claim not legally presented; effect; allowance in personal representative's account](3B-22-6.md) · 115 words
+- [N.J.S.A. 3B:22-7. Allowance or rejection of claims within 3 months](3B-22-7.md) · 48 words
+- [N.J.S.A. 3B:22-8. Commencement of action by creditor on disputed claim within 3 months after notice](3B-22-8.md) · 75 words
+- [N.J.S.A. 3B:22-10. Presentation of claim](3B-22-10.md) · 71 words
+- [N.J.S.A. 3B:22-11. Acceptance or rejection of claim](3B-22-11.md) · 107 words
+- [N.J.S.A. 3B:22-12. Action on unrejected claim](3B-22-12.md) · 35 words
+- [N.J.S.A. 3B:22-13. Failure to sue after notice to perfect claim; claim debarred](3B-22-13.md) · 46 words
+- [N.J.S.A. 3B:22-14. Direction of court before paying claims not presented within 9-month period](3B-22-14.md) · 65 words
+- [N.J.S.A. 3B:22-15. Failure to file refunding bond; presumption that devise or distributive share remains unpaid](3B-22-15.md) · 74 words
+- [N.J.S.A. 3B:22-16. Action upon refunding bond of devisee or heir](3B-22-16.md) · 88 words
+- [N.J.S.A. 3B:22-17. Defense to action on fiduciary's bond in certain cases](3B-22-17.md) · 98 words
+- [N.J.S.A. 3B:22-18. Action on refunding bond of ultimate devisee or heir](3B-22-18.md) · 41 words
+- [N.J.S.A. 3B:22-19. Assets being administered here subject to claims established wherever personal representative appointed](3B-22-19.md) · 25 words
+- [N.J.S.A. 3B:22-20. Payment of claims where assets insufficient](3B-22-20.md) · 99 words
+- [N.J.S.A. 3B:22-21. Payment of claims allowed in this State out of local assets; delivery of surplus assets to domiciliary personal representative](3B-22-21.md) · 128 words
+- [N.J.S.A. 3B:22-22. Real property liable only 1 year for debts](3B-22-22.md) · 99 words
+- [N.J.S.A. 3B:22-23. Time not extended by general words in will](3B-22-23.md) · 85 words
+- [N.J.S.A. 3B:22-24. Article not to affect liability of heirs or devisees](3B-22-24.md) · 19 words
+- [N.J.S.A. 3B:22-25. Sale of property subject to escheat to pay debts](3B-22-25.md) · 29 words
+- [N.J.S.A. 3B:22-26. Direction of court as to sale](3B-22-26.md) · 70 words
+- [N.J.S.A. 3B:22-27. Estate passed by sale or conveyance](3B-22-27.md) · 46 words
+- [N.J.S.A. 3B:22-28. Effect of confirmation](3B-22-28.md) · 107 words
+- [N.J.S.A. 3B:22-29. Accounting; surplus from sale payable to State Treasurer](3B-22-29.md) · 87 words
+- [N.J.S.A. 3B:22-30. Distribution by State Treasurer; proof of claim required of claimants](3B-22-30.md) · 125 words
+- [N.J.S.A. 3B:22-31. Payment of share to established claimant; State Treasurer released as to subsequent claimants; recovery by claimant from distributee](3B-22-31.md) · 138 words
+- [N.J.S.A. 3B:22-32. Distribution among creditors to be pro rata; preferred debts excepted](3B-22-32.md) · 45 words
+- [N.J.S.A. 3B:22-33. Claims not presented in time barred; exception; extension of time](3B-22-33.md) · 125 words
+- [N.J.S.A. 3B:22-34. Authority of court to pass upon claims against the estate and upon amount and value of estate](3B-22-34.md) · 34 words
+- [N.J.S.A. 3B:22-35. Judgment of insolvency; sale of assets](3B-22-35.md) · 109 words
+- [N.J.S.A. 3B:22-36. Proceeds; distribution](3B-22-36.md) · 32 words
+- [N.J.S.A. 3B:22-37. Residue after debts to go to heirs or devisees](3B-22-37.md) · 45 words
+- [N.J.S.A. 3B:22-38. Certain actions against personal representative saved](3B-22-38.md) · 31 words
+- [N.J.S.A. 3B:22-39. "Heirs and devisees" defined](3B-22-39.md) · 63 words
+- [N.J.S.A. 3B:22-40. Heirs and devisees liable for debt of decedent](3B-22-40.md) · 96 words
+- [N.J.S.A. 3B:22-41. Joinder of parties](3B-22-41.md) · 23 words
+- [N.J.S.A. 3B:22-42. General judgment; special judgment](3B-22-42.md) · 66 words
+- [N.J.S.A. 3B:22-43. Liability in case of sale or transfer of estate](3B-22-43.md) · 119 words
+- [N.J.S.A. 3B:22-44. Contribution between heirs and devisees liable](3B-22-44.md) · 14 words

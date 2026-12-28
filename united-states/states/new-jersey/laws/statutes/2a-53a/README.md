@@ -1,0 +1,73 @@
+# N.J.S.A. 2A:53A
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 53A. Code id: `us-nj/statutes`. 69 sections, 11,251 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:53A-1. Joint tortfeasors; single tortfeasor](2A-53A-1.md) · 56 words
+- [N.J.S.A. 2A:53A-2. Right of contribution](2A-53A-2.md) · 8 words
+- [N.J.S.A. 2A:53A-3. Judgment against joint tortfeasor; contribution](2A-53A-3.md) · 129 words
+- [N.J.S.A. 2A:53A-4. Application of act](2A-53A-4.md) · 54 words
+- [N.J.S.A. 2A:53A-5. Short title](2A-53A-5.md) · 15 words
+- [N.J.S.A. 2A:53A-5.1. Prohibiting discrimination in calculation of certain damages](2A-53A-5.1.md) · 89 words
+- [N.J.S.A. 2A:53A-6. Contributory negligence of conditional vendee, etc., as defense by third person in suit brought by conditional vendor, etc](2A-53A-6.md) · 309 words
+- [N.J.S.A. 2A:53A-7. Immunity from liability for negligence](2A-53A-7.md) · 454 words
+- [N.J.S.A. 2A:53A-7.1. Volunteers of certain organizations exempt from liability, damages](2A-53A-7.1.md) · 523 words
+- [N.J.S.A. 2A:53A-7.2. Limited immunity](2A-53A-7.2.md) · 175 words
+- [N.J.S.A. 2A:53A-7.3. Exemption from liability for library trustees, members of commission](2A-53A-7.3.md) · 72 words
+- [N.J.S.A. 2A:53A-7.4. Inapplicability, certain, of civil immunity granted to certain charitable entities](2A-53A-7.4.md) · 126 words
+- [N.J.S.A. 2A:53A-7.5. Application of act](2A-53A-7.5.md) · 183 words
+- [N.J.S.A. 2A:53A-8. Liability of nonprofit hospital corporation](2A-53A-8.md) · 104 words
+- [N.J.S.A. 2A:53A-9. Character of buildings used](2A-53A-9.md) · 97 words
+- [N.J.S.A. 2A:53A-10. Remedial legislation; liberal construction](2A-53A-10.md) · 53 words
+- [N.J.S.A. 2A:53A-11. Severability](2A-53A-11.md) · 52 words
+- [N.J.S.A. 2A:53A-12. Members of volunteer first aid, rescue or emergency squads or national ski patrol system; liability for damages](2A-53A-12.md) · 114 words
+- [N.J.S.A. 2A:53A-13. Liability of member of volunteer fire company, authorized active volunteer, first aid or rescue squad worker providing emergency services](2A-53A-13.md) · 167 words
+- [N.J.S.A. 2A:53A-13.1. Liability of volunteer fire company, volunteer first aid, rescue or emergency squad or civil defense unit providing services](2A-53A-13.1.md) · 178 words
+- [N.J.S.A. 2A:53A-14. Legislative findings](2A-53A-14.md) · 113 words
+- [N.J.S.A. 2A:53A-15. Liability of parent or guardian for willful destruction of property by infant under 18](2A-53A-15.md) · 60 words
+- [N.J.S.A. 2A:53A-16. Parental liability for certain acts of minor](2A-53A-16.md) · 57 words
+- [N.J.S.A. 2A:53A-17. Application to parents without parental custody and control](2A-53A-17.md) · 30 words
+- [N.J.S.A. 2A:53A-17.1. Liability of parent or guardian](2A-53A-17.1.md) · 64 words
+- [N.J.S.A. 2A:53A-18. Bar to judgment](2A-53A-18.md) · 108 words
+- [N.J.S.A. 2A:53A-19. Scope](2A-53A-19.md) · 50 words
+- [N.J.S.A. 2A:53A-20. Stay of civil action](2A-53A-20.md) · 88 words
+- [N.J.S.A. 2A:53A-21. Civil cause of action for bias crime victims](2A-53A-21.md) · 550 words
+- [N.J.S.A. 2A:53A-22. Civil Rights Enforcement Fund established](2A-53A-22.md) · 85 words
+- [N.J.S.A. 2A:53A-23. Availability of authorized civil actions](2A-53A-23.md) · 75 words
+- [N.J.S.A. 2A:53A-24. Terms defined](2A-53A-24.md) · 28 words
+- [N.J.S.A. 2A:53A-25. Definitions; accountants' liability](2A-53A-25.md) · 332 words
+- [N.J.S.A. 2A:53A-26. "Licensed person" defined](2A-53A-26.md) · 203 words
+- [N.J.S.A. 2A:53A-27. Affidavit of lack of care in action for professional, medical malpractice or negligence; requirements](2A-53A-27.md) · 262 words
+- [N.J.S.A. 2A:53A-28. Affidavit not required; conditions](2A-53A-28.md) · 101 words
+- [N.J.S.A. 2A:53A-29. Noncompliance deemed failure to state cause of action](2A-53A-29.md) · 36 words
+- [N.J.S.A. 2A:53A-30. Short title](2A-53A-30.md) · 17 words
+- [N.J.S.A. 2A:53A-31. Findings, declarations relative to liability for certain health care treatment decisions](2A-53A-31.md) · 177 words
+- [N.J.S.A. 2A:53A-32. Definitions relative to liability for certain health care treatment decisions](2A-53A-32.md) · 504 words
+- [N.J.S.A. 2A:53A-33. Liability of carrier, organized delivery system to covered persons](2A-53A-33.md) · 676 words
+- [N.J.S.A. 2A:53A-34. Exhausting appeal before filing action; exception](2A-53A-34.md) · 66 words
+- [N.J.S.A. 2A:53A-35. Use of alternative dispute resolution methods](2A-53A-35.md) · 132 words
+- [N.J.S.A. 2A:53A-36. Affidavit of loss as a result of denial or delay; requirements](2A-53A-36.md) · 362 words
+- [N.J.S.A. 2A:53A-37. Short title](2A-53A-37.md) · 23 words
+- [N.J.S.A. 2A:53A-38. Findings, declarations relative to medical professional liability, insurance reform and patient protection](2A-53A-38.md) · 299 words
+- [N.J.S.A. 2A:53A-39. Judge may refer medical malpractice action to complementary dispute resolution mechanism](2A-53A-39.md) · 100 words
+- [N.J.S.A. 2A:53A-40. Affidavit of noninvolvement](2A-53A-40.md) · 509 words
+- [N.J.S.A. 2A:53A-41. Requirements for person giving expert testimony, executing affidavit](2A-53A-41.md) · 843 words
+- [N.J.S.A. 2A:53A-42. Procedure to evaluate award by judge following verdict](2A-53A-42.md) · 91 words
+- [N.J.S.A. 2A:53A-43. Short title](2A-53A-43.md) · 20 words
+- [N.J.S.A. 2A:53A-44. Provision of protected seating for spectators, recognition of inherent risks, statement](2A-53A-44.md) · 140 words
+- [N.J.S.A. 2A:53A-45. Definitions relative to baseball spectator safety](2A-53A-45.md) · 145 words
+- [N.J.S.A. 2A:53A-46. Assumption of inherent risks by spectators, bar, defense to suit](2A-53A-46.md) · 220 words
+- [N.J.S.A. 2A:53A-47. Liability for non-compliance](2A-53A-47.md) · 80 words
+- [N.J.S.A. 2A:53A-48. Posting, maintenance of signs; warning](2A-53A-48.md) · 159 words
+- [N.J.S.A. 2A:53A-49. Short title](2A-53A-49.md) · 17 words
+- [N.J.S.A. 2A:53A-50. Definitions; scope](2A-53A-50.md) · 274 words
+- [N.J.S.A. 2A:53A-51. Order, show cause](2A-53A-51.md) · 77 words
+- [N.J.S.A. 2A:53A-52. Court, order, stay](2A-53A-52.md) · 372 words
+- [N.J.S.A. 2A:53A-53. Hearing](2A-53A-53.md) · 84 words
+- [N.J.S.A. 2A:53A-54. Proof](2A-53A-54.md) · 58 words
+- [N.J.S.A. 2A:53A-55. Cause of action, dismissal, whole, part](2A-53A-55.md) · 298 words
+- [N.J.S.A. 2A:53A-56. Ruling](2A-53A-56.md) · 33 words
+- [N.J.S.A. 2A:53A-57. Appeal](2A-53A-57.md) · 48 words
+- [N.J.S.A. 2A:53A-58. Costs, attorney's fees, expenses](2A-53A-58.md) · 90 words
+- [N.J.S.A. 2A:53A-59. Construction](2A-53A-59.md) · 47 words
+- [N.J.S.A. 2A:53A-60. Application, construction uniformity](2A-53A-60.md) · 37 words
+- [N.J.S.A. 2A:53A-61. Severability](2A-53A-61.md) · 53 words

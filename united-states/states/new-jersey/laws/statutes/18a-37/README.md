@@ -1,0 +1,74 @@
+# N.J.S.A. 18A:37
+
+New Jersey Statutes, Title 18A. Education, chapter 37. Code id: `us-nj/statutes`. 70 sections, 11,327 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:37-1. Submission of pupils to authority](18A-37-1.md) · 41 words
+- [N.J.S.A. 18A:37-2. Causes for suspension, expulsion of pupils](18A-37-2.md) · 326 words
+- [N.J.S.A. 18A:37-2a. Conditions for suspension, expulsion of certain students](18A-37-2a.md) · 168 words
+- [N.J.S.A. 18A:37-2b. Early detection and prevention program](18A-37-2b.md) · 86 words
+- [N.J.S.A. 18A:37-2c. Meeting relative to suspension, expulsion of student](18A-37-2c.md) · 366 words
+- [N.J.S.A. 18A:37-2.1. Suspension, expulsion of pupil for assault, appeal; report](18A-37-2.1.md) · 343 words
+- [N.J.S.A. 18A:37-2.2. Offense by pupil involving assault, removal from school's regular education program](18A-37-2.2.md) · 180 words
+- [N.J.S.A. 18A:37-2.3. Responsibility for removal, report](18A-37-2.3.md) · 68 words
+- [N.J.S.A. 18A:37-2.4. Hearing](18A-37-2.4.md) · 172 words
+- [N.J.S.A. 18A:37-2.5. Determination of pupil's preparedness to return](18A-37-2.5.md) · 31 words
+- [N.J.S.A. 18A:37-3. Liability of parents or guardian of minor for damage to property](18A-37-3.md) · 54 words
+- [N.J.S.A. 18A:37-4. Suspension of pupils by teacher or principal](18A-37-4.md) · 131 words
+- [N.J.S.A. 18A:37-5. Continuation of suspension; reinstatement or expulsion](18A-37-5.md) · 62 words
+- [N.J.S.A. 18A:37-6. Rules, regulations](18A-37-6.md) · 50 words
+- [N.J.S.A. 18A:37-6.1. Strip, body cavity searches of pupil prohibited](18A-37-6.1.md) · 27 words
+- [N.J.S.A. 18A:37-7. Short title](18A-37-7.md) · 13 words
+- [N.J.S.A. 18A:37-8. Offense by pupil involving firearm, removal from school's regular education program](18A-37-8.md) · 187 words
+- [N.J.S.A. 18A:37-9. Responsibility for removal, report](18A-37-9.md) · 84 words
+- [N.J.S.A. 18A:37-10. Hearing](18A-37-10.md) · 174 words
+- [N.J.S.A. 18A:37-11. Determination of pupil's preparedness to return](18A-37-11.md) · 50 words
+- [N.J.S.A. 18A:37-12. Nonapplicability of act](18A-37-12.md) · 65 words
+- [N.J.S.A. 18A:37-13. Findings, declarations relative to adoption of harassment and bullying prevention policies](18A-37-13.md) · 90 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-13.1. Findings, declarations relative to school bullying](18A-37-13.1.md) · 474 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-13.2. Short title](18A-37-13.2.md) · 31 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-14. Definitions relative to adoption of harassment and bullying prevention policies](18A-37-14.md) · 236 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-15. Adoption of policy concerning harassment, intimidating or bullying by each school district](18A-37-15.md) · 2,138 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-15.1. "Electronic communication" included in school districts' harassment and bullying prevention policy](18A-37-15.1.md) · 170 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-15.2. Actions required relative to bullying policy](18A-37-15.2.md) · 58 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-15.3. Policy to include certain incidents occurring off school grounds](18A-37-15.3.md) · 90 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-16. Reprisal, retaliation, false accusation prohibited](18A-37-16.md) · 244 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-16.1. Immunity for reporting harassment, intimidation, or bullying at certain private schools](18A-37-16.1.md) · 109 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-17. Establishment of bullying prevention programs or approaches](18A-37-17.md) · 383 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-18. Other remedies unaffected](18A-37-18.md) · 33 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-19. Application by school district for reimbursement](18A-37-19.md) · 27 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-20. Appointment of school anti-bullying specialists, coordinator](18A-37-20.md) · 299 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-21. School safety teams](18A-37-21.md) · 400 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-22. Program required for teaching certification](18A-37-22.md) · 136 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-23. Program required for administrative and supervisory certification](18A-37-23.md) · 26 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-24. Development of guidance document](18A-37-24.md) · 208 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-25. Establishment of formal protocol for investigating a complaint](18A-37-25.md) · 134 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-26. Inservice workshops, training programs](18A-37-26.md) · 213 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-27. Development of online tutorial, test](18A-37-27.md) · 85 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-28. "Bullying Prevention Fund."](18A-37-28.md) · 119 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-29. "Week of Respect"; designated](18A-37-29.md) · 87 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-30. Construction of act](18A-37-30.md) · 33 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-31. Compliance by nonpublic schools encouraged](18A-37-31.md) · 104 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-32. Inapplicability to certain situations](18A-37-32.md) · 51 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-32.1. Rules, regulations](18A-37-32.1.md) · 83 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-32.2. Policy against hazing for district with high school, middle school](18A-37-32.2.md) · 99 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-32.3. Program for enforcement of policy against hazing](18A-37-32.3.md) · 200 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-33. Findings, declarations relative to dating violence policy and education](18A-37-33.md) · 102 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-34. Definitions relative to dating violence policy and education](18A-37-34.md) · 101 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-35. Task force to develop policy](18A-37-35.md) · 202 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-36. Educational resources, recommendation, posting on website](18A-37-36.md) · 20 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-37. Interpretation](18A-37-37.md) · 38 words · featured: Anti-Bullying Bill of Rights Act
+- [N.J.S.A. 18A:37-37.1. School Climate State Coordinator, established](18A-37-37.1.md) · 384 words
+- [N.J.S.A. 18A:37-37.2. Confidentiality](18A-37-37.2.md) · 45 words
+- [N.J.S.A. 18A:37-37.3. Contact information for School Climate State Coordinator](18A-37-37.3.md) · 51 words
+- [N.J.S.A. 18A:37-37.4. State assistance for School Climate State Coordinator](18A-37-37.4.md) · 137 words
+- [N.J.S.A. 18A:37-37.5. Funding of School Climate State Coordinator position](18A-37-37.5.md) · 55 words
+- [N.J.S.A. 18A:37-38. Definitions relative to restorative justice](18A-37-38.md) · 209 words
+- [N.J.S.A. 18A:37-39. "Restorative Justice in Education Pilot Program."](18A-37-39.md) · 144 words
+- [N.J.S.A. 18A:37-40. Application for participation by school district](18A-37-40.md) · 243 words
+- [N.J.S.A. 18A:37-41. Selection of districts](18A-37-41.md) · 120 words
+- [N.J.S.A. 18A:37-42. Limitation of number, duration of student expulsions, suspensions](18A-37-42.md) · 79 words
+- [N.J.S.A. 18A:37-43. Ongoing professional development for teachers, staff](18A-37-43.md) · 96 words
+- [N.J.S.A. 18A:37-44. Application for grant, aid](18A-37-44.md) · 56 words
+- [N.J.S.A. 18A:37-45. Report](18A-37-45.md) · 68 words
+- [N.J.S.A. 18A:37-46. "Restorative Justice Education Fund."](18A-37-46.md) · 54 words
+- [N.J.S.A. 18A:37-47. Report to Governor, Legislature](18A-37-47.md) · 85 words

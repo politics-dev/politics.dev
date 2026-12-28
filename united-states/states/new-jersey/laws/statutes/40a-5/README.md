@@ -1,0 +1,75 @@
+# N.J.S.A. 40A:5
+
+New Jersey Statutes, Title 40A. Municipalities And Counties, chapter 5. Code id: `us-nj/statutes`. 71 sections, 14,453 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40A:5-1. Short title](40A-5-1.md) · 16 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-2. Definitions](40A-5-2.md) · 312 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-3. Fiscal year](40A-5-3.md) · 31 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-4. Annual audit required; extensions](40A-5-4.md) · 348 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-5. Scope of audit](40A-5-5.md) · 82 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-6. Report of audit](40A-5-6.md) · 39 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-7. Publication of report and recommendations](40A-5-7.md) · 131 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-8. Audit by director](40A-5-8.md) · 171 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-9. Audit by registered municipal accountant](40A-5-9.md) · 149 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-10. Revocation or cancellation of license](40A-5-10.md) · 156 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-11. Advertising for bids unnecessary](40A-5-11.md) · 19 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-12. Annual financial statement and reports of local unit](40A-5-12.md) · 198 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-13. Annual financial statements by boards, committees and commissions of a local unit](40A-5-13.md) · 81 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14. Adoption of cash management plan](40A-5-14.md) · 908 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.1. Rules and regulations](40A-5-14.1.md) · 56 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.2. Findings, declarations relative to investment of certain municipal funds](40A-5-14.2.md) · 238 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.3. Plan for conducting certain transactions involving real property in certain municipalities](40A-5-14.3.md) · 620 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.4. Application for approval of plan relative to disposition of certain assets](40A-5-14.4.md) · 284 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.5. Dedicated trust fund, investment oversight board](40A-5-14.5.md) · 736 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.6. Duties of investment oversight board](40A-5-14.6.md) · 431 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.7. Responsibilities of investment oversight board relative to reports](40A-5-14.7.md) · 151 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.8. Annual audit of dedicated trust funds](40A-5-14.8.md) · 154 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.9. Rules, regulations](40A-5-14.9.md) · 54 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-14.10. Effective date](40A-5-14.10.md) · 35 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-15. Deposit of funds paid to the local unit](40A-5-15.md) · 93 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-15.1. Securities which may be purchased by local units](40A-5-15.1.md) · 1,247 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-15.2. Record and report of securities received](40A-5-15.2.md) · 111 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-15.3. Securities of local unit purchased by it not to be canceled; sale thereafter](40A-5-15.3.md) · 35 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-16. - Local unit, requirements for paying out moneys](40A-5-16.md) · 454 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-16.1. Advances for expenses of authorized official travel; resolution; verification; repayment of excess](40A-5-16.1.md) · 102 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-16.2. Payment of advance to nonprofit organization or agency with which local unit has service contract; resolution; conditions](40A-5-16.2.md) · 237 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-16.3. Payment in advance](40A-5-16.3.md) · 61 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-16.4. Issuance, acceptance of purchase order for license or permit fee](40A-5-16.4.md) · 141 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-16.5. Certain government entities authorized to adopt policies for payment of claims electronically; definitions](40A-5-16.5.md) · 433 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-17. Approval and payment of claims and required general books of account](40A-5-17.md) · 543 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-17.1. Refund, delinquency of less than $10.00](40A-5-17.1.md) · 117 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-18. Public recording of approved claims](40A-5-18.md) · 38 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-19. Payment of salaries and wages](40A-5-19.md) · 76 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-20. Officers to deliver funds and records when term expires](40A-5-20.md) · 135 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-21. Petty cash fund of local unit](40A-5-21.md) · 50 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-22. Investigation of expenditures of local unit](40A-5-22.md) · 138 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-23. Costs, taxation and payment bond](40A-5-23.md) · 58 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-24. Filing and publication of report of investigation](40A-5-24.md) · 48 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-25. Attorney of local unit may appear on its behalf](40A-5-25.md) · 83 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-26. Subpoenas and testimony of witnesses](40A-5-26.md) · 116 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-27. Witness fees and mileage taxed as costs](40A-5-27.md) · 22 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-28. Duty of officers and employees of local unit](40A-5-28.md) · 65 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-29. Acceptance of bequests, legacies, gifts](40A-5-29.md) · 69 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-30. Acceptance of Federal grants](40A-5-30.md) · 108 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-30.1. Findings, declarations relative to the "1033 program."](40A-5-30.1.md) · 476 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-30.2. Approval of application for enrollment in program](40A-5-30.2.md) · 159 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-31. Award programs for local units](40A-5-31.md) · 390 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-32. Reimbursement](40A-5-32.md) · 86 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-33. Oath taken before assuming office](40A-5-33.md) · 83 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-34. Bonds of officials and employees](40A-5-34.md) · 202 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-34.1. Blanket bond coverage provided for certain local officers, employees; evidence](40A-5-34.1.md) · 401 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-35. Recording of bonds](40A-5-35.md) · 65 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-36. Protection to be afforded by bond](40A-5-36.md) · 104 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-37. Condition of bond broken](40A-5-37.md) · 89 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-38. Rules and regulations](40A-5-38.md) · 79 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-39. Fixing of bond in excess of minimum amount](40A-5-39.md) · 44 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-41. Classification system for purpose of determining amount of bond; minimum amount](40A-5-41.md) · 130 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-42. Purchase and retirement of outstanding bonds; procedure; duties of Local Finance Board](40A-5-42.md) · 466 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-43. Short title](40A-5-43.md) · 17 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-44. Definitions relative to card or other electronic based payments](40A-5-44.md) · 576 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-45. Electronic payment systems established by resolution of governing body](40A-5-45.md) · 135 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-46. Service charges; collection, assessment](40A-5-46.md) · 56 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-47. Rules, regulations](40A-5-47.md) · 42 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-48. "User-friendly," plain language budget summary forms](40A-5-48.md) · 332 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-49. Public meeting when resolution proposed to establish, modify employee compensation](40A-5-49.md) · 450 words · featured: Local Fiscal Affairs Law
+- [N.J.S.A. 40A:5-50. Rules, regulations](40A-5-50.md) · 91 words · featured: Local Fiscal Affairs Law

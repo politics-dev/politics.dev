@@ -1,0 +1,84 @@
+# N.J.S.A. 2A:4
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 4. Code id: `us-nj/statutes`. 80 sections, 13,178 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:4-30.124. Short title](2A-4-30.124.md) · 13 words
+- [N.J.S.A. 2A:4-30.125. Definitions](2A-4-30.125.md) · 1,181 words
+- [N.J.S.A. 2A:4-30.126. State tribunal and support enforcement agency](2A-4-30.126.md) · 42 words
+- [N.J.S.A. 2A:4-30.127. Remedies cumulative](2A-4-30.127.md) · 86 words
+- [N.J.S.A. 2A:4-30.128. Application of act to resident of foreign country and foreign support proceeding](2A-4-30.128.md) · 139 words
+- [N.J.S.A. 2A:4-30.129. Bases for jurisdiction over nonresident](2A-4-30.129.md) · 250 words
+- [N.J.S.A. 2A:4-30.130. Duration of personal jurisdiction](2A-4-30.130.md) · 66 words
+- [N.J.S.A. 2A:4-30.131. Initiating and responding tribunal of state](2A-4-30.131.md) · 45 words
+- [N.J.S.A. 2A:4-30.132. Simultaneous proceedings](2A-4-30.132.md) · 221 words
+- [N.J.S.A. 2A:4-30.133. Continuing, exclusive jurisdiction to modify child support order](2A-4-30.133.md) · 363 words
+- [N.J.S.A. 2A:4-30.134. Continuing jurisdiction to enforce child support order](2A-4-30.134.md) · 134 words
+- [N.J.S.A. 2A:4-30.135. Determination of controlling child support order](2A-4-30.135.md) · 606 words
+- [N.J.S.A. 2A:4-30.136. Child support orders for two or more obligees](2A-4-30.136.md) · 83 words
+- [N.J.S.A. 2A:4-30.137. Credit for payments](2A-4-30.137.md) · 56 words
+- [N.J.S.A. 2A:4-30.138. Application of act to nonresident subject to personal jurisdiction](2A-4-30.138.md) · 112 words
+- [N.J.S.A. 2A:4-30.139. Continuing, exclusive jurisdiction to modify spousal support order](2A-4-30.139.md) · 138 words
+- [N.J.S.A. 2A:4-30.140. Proceedings under act](2A-4-30.140.md) · 82 words
+- [N.J.S.A. 2A:4-30.141. Proceeding by minor parent](2A-4-30.141.md) · 34 words
+- [N.J.S.A. 2A:4-30.142. Application of law of State](2A-4-30.142.md) · 71 words
+- [N.J.S.A. 2A:4-30.143. Duties of initiating tribunal](2A-4-30.143.md) · 169 words
+- [N.J.S.A. 2A:4-30.144. Duties and powers of responding tribunal](2A-4-30.144.md) · 417 words
+- [N.J.S.A. 2A:4-30.145. Inappropriate tribunal](2A-4-30.145.md) · 48 words
+- [N.J.S.A. 2A:4-30.146. Duties of support enforcement agency](2A-4-30.146.md) · 463 words
+- [N.J.S.A. 2A:4-30.147. Duty of the Attorney General](2A-4-30.147.md) · 127 words
+- [N.J.S.A. 2A:4-30.148. Private counsel](2A-4-30.148.md) · 19 words
+- [N.J.S.A. 2A:4-30.149. Duties of State information agency](2A-4-30.149.md) · 218 words
+- [N.J.S.A. 2A:4-30.150. Pleadings and accompanying documents](2A-4-30.150.md) · 197 words
+- [N.J.S.A. 2A:4-30.151. Nondisclosure of information in exceptional circumstances](2A-4-30.151.md) · 94 words
+- [N.J.S.A. 2A:4-30.152. Costs and fees](2A-4-30.152.md) · 182 words
+- [N.J.S.A. 2A:4-30.153. Limited immunity of petitioner](2A-4-30.153.md) · 109 words
+- [N.J.S.A. 2A:4-30.154. Nonparentage as defense](2A-4-30.154.md) · 33 words
+- [N.J.S.A. 2A:4-30.155. Special rules of evidence and procedure](2A-4-30.155.md) · 414 words
+- [N.J.S.A. 2A:4-30.156. Communications between tribunals](2A-4-30.156.md) · 70 words
+- [N.J.S.A. 2A:4-30.157. Assistance with discovery](2A-4-30.157.md) · 47 words
+- [N.J.S.A. 2A:4-30.158. Receipt and disbursement of payments](2A-4-30.158.md) · 211 words
+- [N.J.S.A. 2A:4-30.159. Establishment of support order](2A-4-30.159.md) · 220 words
+- [N.J.S.A. 2A:4-30.160. Proceeding to determine parentage](2A-4-30.160.md) · 46 words
+- [N.J.S.A. 2A:4-30.161. Employer's receipt of income withholding order of another state](2A-4-30.161.md) · 65 words
+- [N.J.S.A. 2A:4-30.162. Employer's compliance with income withholding order of another state](2A-4-30.162.md) · 280 words
+- [N.J.S.A. 2A:4-30.163. Employer's compliance with two or more income withholding orders](2A-4-30.163.md) · 71 words
+- [N.J.S.A. 2A:4-30.164. Immunity from civil liability](2A-4-30.164.md) · 46 words
+- [N.J.S.A. 2A:4-30.165. Penalties for noncompliance](2A-4-30.165.md) · 45 words
+- [N.J.S.A. 2A:4-30.166. Contest by obligor](2A-4-30.166.md) · 132 words
+- [N.J.S.A. 2A:4-30.167. Administrative enforcement of orders](2A-4-30.167.md) · 132 words
+- [N.J.S.A. 2A:4-30.168. Registration of order for enforcement](2A-4-30.168.md) · 29 words
+- [N.J.S.A. 2A:4-30.169. Procedure to register order for enforcement](2A-4-30.169.md) · 392 words
+- [N.J.S.A. 2A:4-30.170. Effect of registration for enforcement](2A-4-30.170.md) · 103 words
+- [N.J.S.A. 2A:4-30.171. Choice of law](2A-4-30.171.md) · 202 words
+- [N.J.S.A. 2A:4-30.172. Notice of registration of order](2A-4-30.172.md) · 320 words
+- [N.J.S.A. 2A:4-30.173. procedure to contest validity or enforcement of registered support order](2A-4-30.173.md) · 159 words
+- [N.J.S.A. 2A:4-30.174. Contest of registration or enforcement](2A-4-30.174.md) · 227 words
+- [N.J.S.A. 2A:4-30.175. Confirmed order](2A-4-30.175.md) · 40 words
+- [N.J.S.A. 2A:4-30.176. Procedure to register child support order of another state for modification](2A-4-30.176.md) · 87 words
+- [N.J.S.A. 2A:4-30.177. Effect of registration for modification](2A-4-30.177.md) · 65 words
+- [N.J.S.A. 2A:4-30.178. Modification of child support order of another state](2A-4-30.178.md) · 436 words
+- [N.J.S.A. 2A:4-30.179. Recognition of order modified in another state](2A-4-30.179.md) · 104 words
+- [N.J.S.A. 2A:4-30.180. Jurisdiction to modify child support order of another state when parties reside in this State](2A-4-30.180.md) · 115 words
+- [N.J.S.A. 2A:4-30.181. Notice to issuing tribunal of modification](2A-4-30.181.md) · 112 words
+- [N.J.S.A. 2A:4-30.182. Jurisdiction to modify child support order of foreign country](2A-4-30.182.md) · 133 words
+- [N.J.S.A. 2A:4-30.183. Procedure to register child support order of foreign country for modification](2A-4-30.183.md) · 85 words
+- [N.J.S.A. 2A:4-30.184. Definitions](2A-4-30.184.md) · 253 words
+- [N.J.S.A. 2A:4-30.185. Applicability](2A-4-30.185.md) · 36 words
+- [N.J.S.A. 2A:4-30.186. Relationship of the State IV-D agency to United States central authority](2A-4-30.186.md) · 38 words
+- [N.J.S.A. 2A:4-30.187. Initiation by the State IV-D agency of support proceeding under convention](2A-4-30.187.md) · 266 words
+- [N.J.S.A. 2A:4-30.188. Direct request](2A-4-30.188.md) · 200 words
+- [N.J.S.A. 2A:4-30.189. Registration of convention support order](2A-4-30.189.md) · 346 words
+- [N.J.S.A. 2A:4-30.190. Contest of registered convention support order](2A-4-30.190.md) · 223 words
+- [N.J.S.A. 2A:4-30.191. Recognition and enforcement of registered convention support order](2A-4-30.191.md) · 428 words
+- [N.J.S.A. 2A:4-30.192. Partial enforcement](2A-4-30.192.md) · 46 words
+- [N.J.S.A. 2A:4-30.193. Foreign support agreement](2A-4-30.193.md) · 255 words
+- [N.J.S.A. 2A:4-30.194. Modification of convention child support order](2A-4-30.194.md) · 127 words
+- [N.J.S.A. 2A:4-30.195. Personal information, limit on use](2A-4-30.195.md) · 28 words
+- [N.J.S.A. 2A:4-30.196. Record in original language; English translation](2A-4-30.196.md) · 37 words
+- [N.J.S.A. 2A:4-30.197. Grounds for rendition](2A-4-30.197.md) · 149 words
+- [N.J.S.A. 2A:4-30.198. Conditions of rendition](2A-4-30.198.md) · 246 words
+- [N.J.S.A. 2A:4-30.199. Uniformity of application and construction](2A-4-30.199.md) · 37 words
+- [N.J.S.A. 2A:4-30.200. Transitional provision](2A-4-30.200.md) · 175 words
+- [N.J.S.A. 2A:4-30.201. Severability](2A-4-30.201.md) · 53 words
+- [N.J.S.A. 2A:4-41. Expenses](2A-4-41.md) · 22 words
+- [N.J.S.A. 2A:4-68. Repeals](2A-4-68.md) · 27 words

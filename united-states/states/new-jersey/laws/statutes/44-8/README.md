@@ -1,0 +1,56 @@
+# N.J.S.A. 44:8
+
+New Jersey Statutes, Title 44. Poor, chapter 8. Code id: `us-nj/statutes`. 52 sections, 6,232 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 44:8-107. Short title, other references](44-8-107.md) · 112 words
+- [N.J.S.A. 44:8-108. Definitions](44-8-108.md) · 235 words
+- [N.J.S.A. 44:8-109. Public policy](44-8-109.md) · 157 words
+- [N.J.S.A. 44:8-110. Administration and distribution of state aid for public assistance](44-8-110.md) · 98 words
+- [N.J.S.A. 44:8-110.1. Disbursement of funds for legal services for successful appeals](44-8-110.1.md) · 198 words
+- [N.J.S.A. 44:8-110.2. Reduction of amount of Payments to Municipalities for Cost of General Assistance funds](44-8-110.2.md) · 70 words
+- [N.J.S.A. 44:8-110.3. Rules, regulations](44-8-110.3.md) · 32 words
+- [N.J.S.A. 44:8-111. Commissioner's duties](44-8-111.md) · 255 words
+- [N.J.S.A. 44:8-111.1. Centralized registry established; updating of information](44-8-111.1.md) · 99 words
+- [N.J.S.A. 44:8-111.2. Registry information made available; provision for comparison checks](44-8-111.2.md) · 83 words
+- [N.J.S.A. 44:8-111.3. Report](44-8-111.3.md) · 60 words
+- [N.J.S.A. 44:8-112. Powers of commissioner](44-8-112.md) · 267 words
+- [N.J.S.A. 44:8-113. Administration as to municipalities or counties](44-8-113.md) · 153 words
+- [N.J.S.A. 44:8-114. Administration and funding of public assistance](44-8-114.md) · 191 words
+- [N.J.S.A. 44:8-115. Local assistance boards; membership; appointment; compensation](44-8-115.md) · 66 words
+- [N.J.S.A. 44:8-116. Terms of members of local assistance boards; vacancies](44-8-116.md) · 133 words
+- [N.J.S.A. 44:8-117. Organization of local assistance boards; director of welfare; employees](44-8-117.md) · 192 words
+- [N.J.S.A. 44:8-117.1. Municipality authorized to establish staffing level of welfare department](44-8-117.1.md) · 51 words
+- [N.J.S.A. 44:8-118. Duties of welfare director](44-8-118.md) · 165 words
+- [N.J.S.A. 44:8-119. Applicant's affidavit](44-8-119.md) · 33 words
+- [N.J.S.A. 44:8-120. Immediate assistance](44-8-120.md) · 74 words
+- [N.J.S.A. 44:8-121. Inquiry by director](44-8-121.md) · 117 words
+- [N.J.S.A. 44:8-122. Aid and assistance after reasonable inquiry](44-8-122.md) · 51 words
+- [N.J.S.A. 44:8-123. Order after complete investigation](44-8-123.md) · 37 words
+- [N.J.S.A. 44:8-124. Continued assistance, manner of; extent](44-8-124.md) · 109 words
+- [N.J.S.A. 44:8-125. Deductions from public assistance](44-8-125.md) · 170 words
+- [N.J.S.A. 44:8-126. Exploitation of recipients](44-8-126.md) · 23 words
+- [N.J.S.A. 44:8-127. Revocation of order for continued assistance](44-8-127.md) · 39 words
+- [N.J.S.A. 44:8-128. Determination annually of "preceding year's ratables" and public assistance loads of municipalities](44-8-128.md) · 229 words
+- [N.J.S.A. 44:8-129. Determining amount of State aid](44-8-129.md) · 89 words
+- [N.J.S.A. 44:8-130. Advance payments to municipality before determination of "current year's public assistance load"](44-8-130.md) · 72 words
+- [N.J.S.A. 44:8-131. Deductions from amount of State aid payable to municipalities](44-8-131.md) · 124 words
+- [N.J.S.A. 44:8-132. Counties furnishing hospitalization in maternity hospitals](44-8-132.md) · 202 words
+- [N.J.S.A. 44:8-133. Commissioner to administer public assistance in municipality when](44-8-133.md) · 121 words
+- [N.J.S.A. 44:8-134. Duties of municipality when public assistance is administered by commissioner](44-8-134.md) · 458 words
+- [N.J.S.A. 44:8-135. Election of municipality to administer its own public assistance in following year](44-8-135.md) · 106 words
+- [N.J.S.A. 44:8-136. Election of municipality to administer its own public assistance during current year](44-8-136.md) · 165 words
+- [N.J.S.A. 44:8-137. Municipality or county to pay cost of administration](44-8-137.md) · 45 words
+- [N.J.S.A. 44:8-138. "Public assistance trust fund account"](44-8-138.md) · 116 words
+- [N.J.S.A. 44:8-139. Transfer of current budget appropriation for public assistance](44-8-139.md) · 34 words
+- [N.J.S.A. 44:8-140. False statements by applicants](44-8-140.md) · 48 words
+- [N.J.S.A. 44:8-140.1. Civil, criminal penalties for fraudulent receipt of benefits or payments for general public assistance](44-8-140.1.md) · 67 words
+- [N.J.S.A. 44:8-142. Officers and board members failing to comply](44-8-142.md) · 37 words
+- [N.J.S.A. 44:8-143. Repeal](44-8-143.md) · 257 words
+- [N.J.S.A. 44:8-144. Laws saved from repeal or modification](44-8-144.md) · 165 words
+- [N.J.S.A. 44:8-145. Revision of prior laws, construction as; existing positions not affected](44-8-145.md) · 86 words
+- [N.J.S.A. 44:8-145.1. Transfer from municipal to county welfare agency](44-8-145.1.md) · 92 words
+- [N.J.S.A. 44:8-145.2. Appointment of assistant county welfare director](44-8-145.2.md) · 38 words
+- [N.J.S.A. 44:8-145.3. Allocation of functions, powers, and duties](44-8-145.3.md) · 42 words
+- [N.J.S.A. 44:8-145.4. Employees transferred, remuneration, service intact; provision of services to municipal agency permitted](44-8-145.4.md) · 117 words
+- [N.J.S.A. 44:8-145.5. Rules, regulations](44-8-145.5.md) · 38 words
+- [N.J.S.A. 44:8-159. Rebates for pharmaceutical products; requirements](44-8-159.md) · 214 words

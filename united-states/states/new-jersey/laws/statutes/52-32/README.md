@@ -1,0 +1,111 @@
+# N.J.S.A. 52:32
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 32. Code id: `us-nj/statutes`. 107 sections, 21,668 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:32-1. American goods and products to be used in state work](52-32-1.md) · 45 words
+- [N.J.S.A. 52:32-1a. U.S., State flags, U.S. manufacture; required](52-32-1a.md) · 26 words
+- [N.J.S.A. 52:32-1b. Use of unit concrete products that utilize carbon footprint-reducing technology](52-32-1b.md) · 307 words
+- [N.J.S.A. 52:32-1.3. "Public contract" defined](52-32-1.3.md) · 29 words
+- [N.J.S.A. 52:32-1.4. Retaliatory discrimination](52-32-1.4.md) · 116 words
+- [N.J.S.A. 52:32-1.5. Rules, regulations](52-32-1.5.md) · 29 words
+- [N.J.S.A. 52:32-1.6. Review, modification of bid, product specifications relative to "Jersey Fresh," "Jersey Grown," "Made with Jersey Fresh" products or commodities; enhanced visibility; rules, regulations](52-32-1.6.md) · 567 words
+- [N.J.S.A. 52:32-2. Separate plans, specifications for alteration, repair of public buildings](52-32-2.md) · 542 words
+- [N.J.S.A. 52:32-2.1. Public building construction projects](52-32-2.1.md) · 50 words
+- [N.J.S.A. 52:32-2.2. Historic buildings designated for purposes of special public contracts](52-32-2.2.md) · 463 words
+- [N.J.S.A. 52:32-2.3. Correctional facilities](52-32-2.3.md) · 337 words
+- [N.J.S.A. 52:32-3. Building plans and specifications to be authenticated before filing](52-32-3.md) · 63 words
+- [N.J.S.A. 52:32-4. Facilities for persons with physical disabilities](52-32-4.md) · 31 words
+- [N.J.S.A. 52:32-5. Regulations relative to access for persons with physical disabilities](52-32-5.md) · 250 words
+- [N.J.S.A. 52:32-5.1. Use of stroller in public buildings; conditions](52-32-5.1.md) · 197 words
+- [N.J.S.A. 52:32-5.2. Display of advertisement, public bidding required](52-32-5.2.md) · 211 words
+- [N.J.S.A. 52:32-5.3. Definitions relative to energy savings for construction of certain State buildings](52-32-5.3.md) · 208 words
+- [N.J.S.A. 52:32-5.4. Standards for certain energy savings for new State buildings](52-32-5.4.md) · 165 words
+- [N.J.S.A. 52:32-6. Definitions](52-32-6.md) · 453 words
+- [N.J.S.A. 52:32-7. Administration and enforcement](52-32-7.md) · 29 words
+- [N.J.S.A. 52:32-8. Exceptions from specific requirements](52-32-8.md) · 57 words
+- [N.J.S.A. 52:32-9. Limitation on exceptions](52-32-9.md) · 32 words
+- [N.J.S.A. 52:32-10. Certificate of use or occupancy; issuance; compliance with requirements for physically handicapped](52-32-10.md) · 45 words
+- [N.J.S.A. 52:32-11. Parking facilities, spaces for persons with physical disabilities](52-32-11.md) · 68 words
+- [N.J.S.A. 52:32-12. Parking spaces for persons with physical disabilities; guidelines](52-32-12.md) · 191 words
+- [N.J.S.A. 52:32-13. Enforcement](52-32-13.md) · 37 words
+- [N.J.S.A. 52:32-14. Sidewalk constructed to facilitate use by persons with disabilities](52-32-14.md) · 88 words
+- [N.J.S.A. 52:32-15. Standards established for accommodation of persons with disabilities](52-32-15.md) · 159 words
+- [N.J.S.A. 52:32-16. Access facilities; nonapplication of act](52-32-16.md) · 60 words
+- [N.J.S.A. 52:32-17. Short title](52-32-17.md) · 21 words
+- [N.J.S.A. 52:32-18. Declaration; finding](52-32-18.md) · 89 words
+- [N.J.S.A. 52:32-18.1. Chief Diversity Officer](52-32-18.1.md) · 78 words
+- [N.J.S.A. 52:32-19. Definitions](52-32-19.md) · 384 words
+- [N.J.S.A. 52:32-20. Set-aside contracts](52-32-20.md) · 172 words
+- [N.J.S.A. 52:32-21. Goals](52-32-21.md) · 227 words
+- [N.J.S.A. 52:32-22. Dispute over designation](52-32-22.md) · 42 words
+- [N.J.S.A. 52:32-22.1. Minority, women's business set-asides; compliance, calculation](52-32-22.1.md) · 189 words
+- [N.J.S.A. 52:32-23. Advertisement for bids](52-32-23.md) · 158 words
+- [N.J.S.A. 52:32-23.1. Operation, continued development of Selective Assistance Vendor Information database](52-32-23.1.md) · 182 words
+- [N.J.S.A. 52:32-24. Lists of designated businesses](52-32-24.md) · 172 words
+- [N.J.S.A. 52:32-24.1. Set-Aside program, small businesses, eligibility requirements](52-32-24.1.md) · 231 words
+- [N.J.S.A. 52:32-25. Bidding restricted](52-32-25.md) · 87 words
+- [N.J.S.A. 52:32-26. Set-aside cancellation](52-32-26.md) · 156 words
+- [N.J.S.A. 52:32-27. Annual report](52-32-27.md) · 150 words
+- [N.J.S.A. 52:32-28. Plan for achieving goals](52-32-28.md) · 24 words
+- [N.J.S.A. 52:32-29. Consultation](52-32-29.md) · 35 words
+- [N.J.S.A. 52:32-30. Penalty for incorrect information](52-32-30.md) · 220 words
+- [N.J.S.A. 52:32-31. Regulations](52-32-31.md) · 40 words
+- [N.J.S.A. 52:32-31.1. Short title](52-32-31.1.md) · 18 words
+- [N.J.S.A. 52:32-31.2. Definitions relative to certain contracts as set-asides for businesses owned, operated by disabled veterans](52-32-31.2.md) · 180 words
+- [N.J.S.A. 52:32-31.3. Disabled veterans' business set-aside program](52-32-31.3.md) · 40 words
+- [N.J.S.A. 52:32-31.4. Designation, withdrawal as disabled veterans' business set-aside contract](52-32-31.4.md) · 163 words
+- [N.J.S.A. 52:32-31.5. Goals established](52-32-31.5.md) · 111 words
+- [N.J.S.A. 52:32-31.6. Determinations relative to disputes](52-32-31.6.md) · 43 words
+- [N.J.S.A. 52:32-31.7. Advertisement to indicate invitation to bid as a set-aside](52-32-31.7.md) · 162 words
+- [N.J.S.A. 52:32-31.8. Regulations, procedures; hearings](52-32-31.8.md) · 152 words
+- [N.J.S.A. 52:32-31.9. Confining of invitations for bids](52-32-31.9.md) · 91 words
+- [N.J.S.A. 52:32-31.10. Actions permitted by contracting agency](52-32-31.10.md) · 157 words
+- [N.J.S.A. 52:32-31.11. Annual report to department](52-32-31.11.md) · 156 words
+- [N.J.S.A. 52:32-31.12. Annual plan](52-32-31.12.md) · 21 words
+- [N.J.S.A. 52:32-31.13. Consultations](52-32-31.13.md) · 34 words
+- [N.J.S.A. 52:32-31.14. Determination of classification due to false information](52-32-31.14.md) · 213 words
+- [N.J.S.A. 52:32-31.15. Definitions](52-32-31.15.md) · 312 words
+- [N.J.S.A. 52:32-31.16. Socially, economically disadvantaged business enterprise owners, program, Department of the Treasury; certification, qualifications](52-32-31.16.md) · 240 words
+- [N.J.S.A. 52:32-31.17. Contracting agency procurement goals, qualified business enterprises](52-32-31.17.md) · 114 words
+- [N.J.S.A. 52:32-31.18. Contracting agencies, report, Department of the Treasury, content requirements; department report to Governor, Legislature](52-32-31.18.md) · 142 words
+- [N.J.S.A. 52:32-32. Short title](52-32-32.md) · 16 words
+- [N.J.S.A. 52:32-33. Definitions](52-32-33.md) · 242 words
+- [N.J.S.A. 52:32-33.1. State contractors encouraged to disseminate information relative to organ donation](52-32-33.1.md) · 70 words
+- [N.J.S.A. 52:32-34. Interest payments due](52-32-34.md) · 189 words
+- [N.J.S.A. 52:32-35. Payment of interest, period, rate](52-32-35.md) · 200 words
+- [N.J.S.A. 52:32-36. Rules, regulations](52-32-36.md) · 189 words
+- [N.J.S.A. 52:32-36.1. Nonapplicability to certain programs](52-32-36.1.md) · 126 words
+- [N.J.S.A. 52:32-37. Interest payments waived; conditions](52-32-37.md) · 49 words
+- [N.J.S.A. 52:32-38. Report on interest payments](52-32-38.md) · 192 words
+- [N.J.S.A. 52:32-39. Accrual of prejudgment interest not permitted](52-32-39.md) · 46 words
+- [N.J.S.A. 52:32-39.1. Payment of interest by independent State authority; definitions](52-32-39.1.md) · 338 words
+- [N.J.S.A. 52:32-40. Definitions](52-32-40.md) · 177 words
+- [N.J.S.A. 52:32-41. Construction contracts, timely payment to subs and suppliers, procedure](52-32-41.md) · 338 words
+- [N.J.S.A. 52:32-42. Bond regulations; definitions](52-32-42.md) · 239 words
+- [N.J.S.A. 52:32-43. Bond amount percentage; definitions](52-32-43.md) · 140 words
+- [N.J.S.A. 52:32-44. Definitions relative to registration of certain businesses; registration requirements](52-32-44.md) · 1,474 words
+- [N.J.S.A. 52:32-44.1. Debarment of certain persons from contracting for public work; definitions](52-32-44.1.md) · 545 words
+- [N.J.S.A. 52:32-45. Preference in contracts for wood, paper products derived from sustainably managed forests, procurement systems](52-32-45.md) · 512 words
+- [N.J.S.A. 52:32-46. Procedures conduct; rules, regulations](52-32-46.md) · 96 words
+- [N.J.S.A. 52:32-47. Business ethics guide posted on Internet site](52-32-47.md) · 129 words
+- [N.J.S.A. 52:32-48. Qualified minority, women-owned financial institutions, service as senior managing underwriters, certain transactions; report; definitions](52-32-48.md) · 987 words
+- [N.J.S.A. 52:32-49. Short title](52-32-49.md) · 16 words
+- [N.J.S.A. 52:32-50. Definitions relative to businesses owned, operated by veterans](52-32-50.md) · 137 words
+- [N.J.S.A. 52:32-51. Participation encouraged](52-32-51.md) · 19 words
+- [N.J.S.A. 52:32-52. Goal for contracts awarded to businesses owned, operated by veterans](52-32-52.md) · 104 words
+- [N.J.S.A. 52:32-53. Annual report to department](52-32-53.md) · 121 words
+- [N.J.S.A. 52:32-54. Regular consultations with vendor community](52-32-54.md) · 34 words
+- [N.J.S.A. 52:32-54.1. Definitions](52-32-54.1.md) · 273 words
+- [N.J.S.A. 52:32-54.2. "Annual Business Matchmaking Event", New Jersey Department of the Treasury Chief Diversity Officer, Business Action Center; report to Governor, Legislature](52-32-54.2.md) · 427 words
+- [N.J.S.A. 52:32-55. Findings, declarations relative to certain public contracts](52-32-55.md) · 348 words
+- [N.J.S.A. 52:32-56. Definitions relative to certain public contracts](52-32-56.md) · 484 words
+- [N.J.S.A. 52:32-57. Certain persons, entities prohibited from bidding on certain public contracts, maintenance of list](52-32-57.md) · 357 words
+- [N.J.S.A. 52:32-58. Certification required](52-32-58.md) · 232 words
+- [N.J.S.A. 52:32-59. False certification, penalties](52-32-59.md) · 311 words
+- [N.J.S.A. 52:32-60. Written notice to Attorney General](52-32-60.md) · 26 words
+- [N.J.S.A. 52:32-60.1. List identifying entities that engage in prohibited activities in Russia, Belarus developed, maintained](52-32-60.1.md) · 1,363 words
+- [N.J.S.A. 52:32-60.2. Prohibiting certain State entities from engaging in certain economic activities with Russia, Belarus](52-32-60.2.md) · 72 words
+- [N.J.S.A. 52:32-60.3. Rules, regulations](52-32-60.3.md) · 100 words
+- [N.J.S.A. 52:32-60.4. Severability](52-32-60.4.md) · 45 words
+- [N.J.S.A. 52:32-61. Use by State departments, agencies](52-32-61.md) · 290 words
+- [N.J.S.A. 52:32-62. Required use of unit concrete products that utilize carbon footprint-reducing technology](52-32-62.md) · 754 words

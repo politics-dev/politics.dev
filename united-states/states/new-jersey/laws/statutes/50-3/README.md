@@ -1,0 +1,46 @@
+# N.J.S.A. 50:3
+
+New Jersey Statutes, Title 50. Shellfisheries - Powers And Duties Of Department, Shellfisheries Council, Leasing, And Planting, chapter 3. Code id: `us-nj/statutes`. 42 sections, 5,354 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 50:3-1. Necessity for license and issuance thereof](50-3-1.md) · 39 words
+- [N.J.S.A. 50:3-2. License, fee, issuance, disposition of fees](50-3-2.md) · 114 words
+- [N.J.S.A. 50:3-3. State residence, incorporation of vessel owners; statement; revocation of license](50-3-3.md) · 125 words
+- [N.J.S.A. 50:3-5. Revocation of license](50-3-5.md) · 83 words
+- [N.J.S.A. 50:3-6. Dredging equipment, taking of shellfish; regulated](50-3-6.md) · 190 words
+- [N.J.S.A. 50:3-7. Size of dredge regulated](50-3-7.md) · 206 words
+- [N.J.S.A. 50:3-8. Season for taking oysters](50-3-8.md) · 71 words
+- [N.J.S.A. 50:3-9. Possession, sale of oysters taken out of season; prohibition](50-3-9.md) · 78 words
+- [N.J.S.A. 50:3-10. Title to lands under tidal waters](50-3-10.md) · 34 words
+- [N.J.S.A. 50:3-11. Seasonal limit to taking oysters from certain areas; exception](50-3-11.md) · 100 words
+- [N.J.S.A. 50:3-12. Permission to inspect unleased grounds](50-3-12.md) · 102 words
+- [N.J.S.A. 50:3-13. Dredging by person other than lessee prohibited in certain areas; exceptions](50-3-13.md) · 137 words
+- [N.J.S.A. 50:3-14. Hand tongs required in certain beds](50-3-14.md) · 668 words
+- [N.J.S.A. 50:3-15. Closed season; exceptions](50-3-15.md) · 405 words
+- [N.J.S.A. 50:3-15.1. Minimum size of oysters which may be taken; exception](50-3-15.1.md) · 177 words
+- [N.J.S.A. 50:3-16.1. Areas, described, named](50-3-16.1.md) · 211 words
+- [N.J.S.A. 50:3-16.3. Description of tongers area No.1](50-3-16.3.md) · 173 words
+- [N.J.S.A. 50:3-16.4. Taking of shellfish in Area No.1](50-3-16.4.md) · 120 words
+- [N.J.S.A. 50:3-16.5. Necessity of license for taking shellfish; report; fee](50-3-16.5.md) · 177 words
+- [N.J.S.A. 50:3-16.6. Application for Area No.1 license](50-3-16.6.md) · 154 words
+- [N.J.S.A. 50:3-16.7. Fee for Area No. 1 license](50-3-16.7.md) · 81 words
+- [N.J.S.A. 50:3-16.8. Revocation of Area No. 1 license](50-3-16.8.md) · 47 words
+- [N.J.S.A. 50:3-16.9. Time for taking oysters](50-3-16.9.md) · 74 words
+- [N.J.S.A. 50:3-16.10. Description of Area No. 2, Natural Seed Bed](50-3-16.10.md) · 115 words
+- [N.J.S.A. 50:3-16.12. Description of Area No. 3, Shellfish Dredging](50-3-16.12.md) · 133 words
+- [N.J.S.A. 50:3-16.13. Taking of shellfish in Areas Nos. 2 and 3](50-3-16.13.md) · 41 words
+- [N.J.S.A. 50:3-16.14. License required for taking shellfish from Areas Nos. 2 and 3; fees on harvest](50-3-16.14.md) · 186 words
+- [N.J.S.A. 50:3-16.15. Application for license for Areas Nos. 2 and 3; oath](50-3-16.15.md) · 156 words
+- [N.J.S.A. 50:3-16.16. License; application; fee](50-3-16.16.md) · 83 words
+- [N.J.S.A. 50:3-16.17. Revocation of license, grounds](50-3-16.17.md) · 49 words
+- [N.J.S.A. 50:3-16.18. Limits on size of oysters taken](50-3-16.18.md) · 67 words
+- [N.J.S.A. 50:3-16.19. Time for taking shellfish](50-3-16.19.md) · 53 words
+- [N.J.S.A. 50:3-16.20. Size of dredge](50-3-16.20.md) · 158 words
+- [N.J.S.A. 50:3-16.21. Prohibition on taking, catching shellfish](50-3-16.21.md) · 59 words
+- [N.J.S.A. 50:3-16.22. Applications for license; filing, recording](50-3-16.22.md) · 50 words
+- [N.J.S.A. 50:3-20.10. Definitions](50-3-20.10.md) · 174 words
+- [N.J.S.A. 50:3-20.11. Licensure for oyster shucking house, planter, dealer](50-3-20.11.md) · 56 words
+- [N.J.S.A. 50:3-20.12. Term of license](50-3-20.12.md) · 57 words
+- [N.J.S.A. 50:3-20.13. Issuance of license, disposition of fees](50-3-20.13.md) · 80 words
+- [N.J.S.A. 50:3-20.21. Use of license fees](50-3-20.21.md) · 56 words
+- [N.J.S.A. 50:3-20.22. Rules and regulations](50-3-20.22.md) · 38 words
+- [N.J.S.A. 50:3-20.26. Repeal](50-3-20.26.md) · 177 words

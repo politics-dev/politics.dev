@@ -1,0 +1,106 @@
+# N.J.S.A. 52:27B
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 27B. Code id: `us-nj/statutes`. 102 sections, 11,525 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:27B-1. Terms defined](52-27B-1.md) · 73 words
+- [N.J.S.A. 52:27B-2. State Department of Taxation and Finance established](52-27B-2.md) · 19 words
+- [N.J.S.A. 52:27B-3. Divisions established](52-27B-3.md) · 26 words
+- [N.J.S.A. 52:27B-4. State Commissioner of Taxation and Finance; appointment and removal](52-27B-4.md) · 70 words
+- [N.J.S.A. 52:27B-5. Compensation of commissioner](52-27B-5.md) · 12 words
+- [N.J.S.A. 52:27B-6. General powers and duties of commissioner](52-27B-6.md) · 141 words
+- [N.J.S.A. 52:27B-7. Transfer of personnel](52-27B-7.md) · 47 words
+- [N.J.S.A. 52:27B-8. Administrative Division authorized](52-27B-8.md) · 37 words
+- [N.J.S.A. 52:27B-9. Deputy commissioner](52-27B-9.md) · 40 words
+- [N.J.S.A. 52:27B-9.1. Cancellation of uncollectible claims of state for grant or rental of riparian lands](52-27B-9.1.md) · 114 words
+- [N.J.S.A. 52:27B-10. Director of division](52-27B-10.md) · 21 words
+- [N.J.S.A. 52:27B-11. Organization of division](52-27B-11.md) · 21 words
+- [N.J.S.A. 52:27B-12. Bureau of the Budget](52-27B-12.md) · 59 words
+- [N.J.S.A. 52:27B-13. Procedures prescribed](52-27B-13.md) · 25 words
+- [N.J.S.A. 52:27B-14. Expenditures for ensuing year to be requested](52-27B-14.md) · 65 words
+- [N.J.S.A. 52:27B-15. Request officers](52-27B-15.md) · 69 words
+- [N.J.S.A. 52:27B-16. Form of request](52-27B-16.md) · 252 words
+- [N.J.S.A. 52:27B-17. State highway program](52-27B-17.md) · 237 words
+- [N.J.S.A. 52:27B-18. Investigation of requests](52-27B-18.md) · 83 words
+- [N.J.S.A. 52:27B-19. Transmission to Governor of requests and findings](52-27B-19.md) · 45 words
+- [N.J.S.A. 52:27B-20. Governor's budget message; presentment; form](52-27B-20.md) · 408 words
+- [N.J.S.A. 52:27B-20a. State tax expenditure report included in Governor's budget message](52-27B-20a.md) · 368 words
+- [N.J.S.A. 52:27B-20.1. Short title](52-27B-20.1.md) · 18 words
+- [N.J.S.A. 52:27B-20.2. Findings, determinations](52-27B-20.2.md) · 333 words
+- [N.J.S.A. 52:27B-20.3. Definitions](52-27B-20.3.md) · 83 words
+- [N.J.S.A. 52:27B-20.4. DEP fees as anticipated revenues; statistical information required](52-27B-20.4.md) · 131 words
+- [N.J.S.A. 52:27B-20.5. Program statements, data required](52-27B-20.5.md) · 393 words
+- [N.J.S.A. 52:27B-21. Recommendations](52-27B-21.md) · 77 words
+- [N.J.S.A. 52:27B-22. Applications for supplemental appropriations](52-27B-22.md) · 127 words
+- [N.J.S.A. 52:27B-23. Copies of budget message to be distributed](52-27B-23.md) · 48 words
+- [N.J.S.A. 52:27B-24. Revision and amendment of requests](52-27B-24.md) · 44 words
+- [N.J.S.A. 52:27B-25. Submission of allotments to spending agencies by quarters](52-27B-25.md) · 54 words
+- [N.J.S.A. 52:27B-26. Reserves; revision of quarterly allotments](52-27B-26.md) · 107 words
+- [N.J.S.A. 52:27B-27. Requests for revision](52-27B-27.md) · 77 words
+- [N.J.S.A. 52:27B-28. Transfer of appropriations](52-27B-28.md) · 97 words
+- [N.J.S.A. 52:27B-29. Allotments from State Emergency Fund](52-27B-29.md) · 117 words
+- [N.J.S.A. 52:27B-30. Study of departmental requirements and personnel](52-27B-30.md) · 62 words
+- [N.J.S.A. 52:27B-31. Governor may prohibit or control expenditures](52-27B-31.md) · 155 words
+- [N.J.S.A. 52:27B-32. Provisions not applicable to Legislature](52-27B-32.md) · 16 words
+- [N.J.S.A. 52:27B-33. Bureau of Accounting established; functions](52-27B-33.md) · 93 words
+- [N.J.S.A. 52:27B-34. Deposit of revenues; reports](52-27B-34.md) · 115 words
+- [N.J.S.A. 52:27B-35. Commissioner may prescribe forms](52-27B-35.md) · 80 words
+- [N.J.S.A. 52:27B-36. Certain powers and duties of State Comptroller transferred to Division of Budget and Accounting](52-27B-36.md) · 40 words
+- [N.J.S.A. 52:27B-37. Designation of officer to approve encumbrance requests and statements of indebtedness; investigations by commissioner; warrants](52-27B-37.md) · 155 words
+- [N.J.S.A. 52:27B-38. Checks and drafts for transfer of funds between depositories need not be signed by commissioner](52-27B-38.md) · 49 words
+- [N.J.S.A. 52:27B-39. Certain laws applying to comptroller to apply to commissioner instead](52-27B-39.md) · 60 words
+- [N.J.S.A. 52:27B-40. Centralized payroll system; notice of payroll changes](52-27B-40.md) · 62 words
+- [N.J.S.A. 52:27B-41. Secretary of State to notify banks of termination of power of State Treasurer and commissioner](52-27B-41.md) · 103 words
+- [N.J.S.A. 52:27B-42. Suits in name of State for recovery of money](52-27B-42.md) · 57 words
+- [N.J.S.A. 52:27B-43. Commissioner to keep accounts](52-27B-43.md) · 39 words
+- [N.J.S.A. 52:27B-44. Double-entry accounts; requirements](52-27B-44.md) · 78 words
+- [N.J.S.A. 52:27B-45. Form of accounts; reports](52-27B-45.md) · 133 words
+- [N.J.S.A. 52:27B-46. Annual reports; contents; distribution; monthly report of general state fund](52-27B-46.md) · 304 words
+- [N.J.S.A. 52:27B-46.1. State Auditor, report, publish, summarizes, analyzes, New Jersey Annual Comprehensive Financial Report, user-friendly, plain language](52-27B-46.1.md) · 581 words
+- [N.J.S.A. 52:27B-47. Failure or refusal of officers or heads of departments to keep accounts or make reports; hearing on charges; removal](52-27B-47.md) · 252 words
+- [N.J.S.A. 52:27B-48. Transfer of powers and duties of State Tax Department and State Tax Commissioner](52-27B-48.md) · 40 words
+- [N.J.S.A. 52:27B-49. Director to head division; appointment; term](52-27B-49.md) · 60 words
+- [N.J.S.A. 52:27B-50. Compensation of director](52-27B-50.md) · 18 words
+- [N.J.S.A. 52:27B-51. Powers and duties of director](52-27B-51.md) · 79 words
+- [N.J.S.A. 52:27B-53. Division to be headed by director; appointment; removal](52-27B-53.md) · 62 words
+- [N.J.S.A. 52:27B-54. Compensation of director](52-27B-54.md) · 18 words
+- [N.J.S.A. 52:27B-55. Transfer of powers and duties of State Purchasing Department and State Purchase Commissioner](52-27B-55.md) · 47 words
+- [N.J.S.A. 52:27B-56. Powers, duties of director](52-27B-56.md) · 159 words
+- [N.J.S.A. 52:27B-56a. Keys for use in locks in or on real property leased or owned by state; rules and regulations](52-27B-56a.md) · 41 words
+- [N.J.S.A. 52:27B-56b. Keys not to be duplicated; identification](52-27B-56b.md) · 37 words
+- [N.J.S.A. 52:27B-56.1. Joint purchases](52-27B-56.1.md) · 179 words
+- [N.J.S.A. 52:27B-57. Reports](52-27B-57.md) · 31 words
+- [N.J.S.A. 52:27B-58. Standard specifications for commodities; laboratory tests; fees](52-27B-58.md) · 201 words
+- [N.J.S.A. 52:27B-59. Purchases to comply with standards](52-27B-59.md) · 39 words
+- [N.J.S.A. 52:27B-60. Rejection of articles failing to comply with standards](52-27B-60.md) · 23 words
+- [N.J.S.A. 52:27B-61. Schedules and contracts; bids; payment](52-27B-61.md) · 437 words
+- [N.J.S.A. 52:27B-62. Insurance](52-27B-62.md) · 123 words
+- [N.J.S.A. 52:27B-63. Existing contracts to be completed](52-27B-63.md) · 47 words
+- [N.J.S.A. 52:27B-64. Powers and duties vested in State house commission transferred](52-27B-64.md) · 105 words
+- [N.J.S.A. 52:27B-65. Right-of-way over lands acquired by State](52-27B-65.md) · 95 words
+- [N.J.S.A. 52:27B-66. Sales of personal property; claims](52-27B-66.md) · 159 words
+- [N.J.S.A. 52:27B-67. Transfer of personal property to departments, etc](52-27B-67.md) · 143 words
+- [N.J.S.A. 52:27B-67.1. Distribution of surplus computer equipment](52-27B-67.1.md) · 492 words
+- [N.J.S.A. 52:27B-67.2. Definitions relative to the disposition of certain State computers, other electronic devices](52-27B-67.2.md) · 1,005 words
+- [N.J.S.A. 52:27B-68. Director to provide rules and regulations](52-27B-68.md) · 173 words
+- [N.J.S.A. 52:27B-68.1. Purchasing Federal surplus property](52-27B-68.1.md) · 39 words
+- [N.J.S.A. 52:27B-68.2. Appropriation](52-27B-68.2.md) · 46 words
+- [N.J.S.A. 52:27B-69.1. Authority to hold office as member of local government board and municipal office](52-27B-69.1.md) · 69 words
+- [N.J.S.A. 52:27B-69.2. Authority to hold office as member of local government board and county office](52-27B-69.2.md) · 69 words
+- [N.J.S.A. 52:27B-69.3. Conflict of interest; abstention from voting; challenge of right to vote](52-27B-69.3.md) · 68 words
+- [N.J.S.A. 52:27B-69.4. Applicability of act](52-27B-69.4.md) · 43 words
+- [N.J.S.A. 52:27B-70. Director; appointment; removal](52-27B-70.md) · 64 words
+- [N.J.S.A. 52:27B-71. Compensation of director](52-27B-71.md) · 18 words
+- [N.J.S.A. 52:27B-72. Compensation of members of Local Government Board](52-27B-72.md) · 18 words
+- [N.J.S.A. 52:27B-73. Powers and duties](52-27B-73.md) · 58 words
+- [N.J.S.A. 52:27B-74. Reports](52-27B-74.md) · 127 words
+- [N.J.S.A. 52:27B-75. Assistants](52-27B-75.md) · 50 words
+- [N.J.S.A. 52:27B-76. Commissioner may exercise powers of directors](52-27B-76.md) · 42 words
+- [N.J.S.A. 52:27B-77. Oath of commissioner and directors; bond](52-27B-77.md) · 167 words
+- [N.J.S.A. 52:27B-78. Reports and certifications](52-27B-78.md) · 78 words
+- [N.J.S.A. 52:27B-79. Transfer of employees to Department of Taxation and Finance](52-27B-79.md) · 59 words
+- [N.J.S.A. 52:27B-80. Rights under other acts](52-27B-80.md) · 37 words
+- [N.J.S.A. 52:27B-81. Transfer of files, etc., to Department of Taxation and Finance](52-27B-81.md) · 61 words
+- [N.J.S.A. 52:27B-82. Transfers of appropriations](52-27B-82.md) · 48 words
+- [N.J.S.A. 52:27B-83. Reduction of salary where commissioner holds other office](52-27B-83.md) · 46 words
+- [N.J.S.A. 52:27B-84. Repeals](52-27B-84.md) · 101 words
+- [N.J.S.A. 52:27B-85. Effective date](52-27B-85.md) · 32 words

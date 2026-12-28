@@ -1,0 +1,45 @@
+# N.J.S.A. 45:3
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 3. Code id: `us-nj/statutes`. 41 sections, 6,818 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:3-1. New Jersey State Board of Architects; membership, terms](45-3-1.md) · 633 words
+- [N.J.S.A. 45:3-1.1. Definitions](45-3-1.1.md) · 679 words
+- [N.J.S.A. 45:3-2. Organization of board; oath; officers; special meetings](45-3-2.md) · 151 words
+- [N.J.S.A. 45:3-3. Rules and regulations; seal; records; compensation and expenses of board members](45-3-3.md) · 176 words
+- [N.J.S.A. 45:3-4. Filing names and addresses of officers](45-3-4.md) · 26 words
+- [N.J.S.A. 45:3-5. Architects' licenses](45-3-5.md) · 393 words
+- [N.J.S.A. 45:3-5.1. Licensed professional engineers may be licensed as architects; examination](45-3-5.1.md) · 84 words
+- [N.J.S.A. 45:3-6. Certificate; issuance after examination; persons having certificates from other states; recording seal; use of seal without authority](45-3-6.md) · 402 words
+- [N.J.S.A. 45:3-7. Annual registration fee; forfeiture of certificate for nonpayment](45-3-7.md) · 118 words
+- [N.J.S.A. 45:3-10. Practice of architecture; what constitutes; exceptions](45-3-10.md) · 363 words
+- [N.J.S.A. 45:3-16. Account and report of receipts and expenditures](45-3-16.md) · 46 words
+- [N.J.S.A. 45:3-17. Offering of architectural services; requirements](45-3-17.md) · 239 words
+- [N.J.S.A. 45:3-18. Certificate of authorization to offer architectural services](45-3-18.md) · 240 words
+- [N.J.S.A. 45:3-19. Application for certificate of authorization, renewal](45-3-19.md) · 119 words
+- [N.J.S.A. 45:3-20. Records maintained by licensee](45-3-20.md) · 31 words
+- [N.J.S.A. 45:3-21. Rules, regulations](45-3-21.md) · 149 words
+- [N.J.S.A. 45:3-22. Responsibility of corporation](45-3-22.md) · 31 words
+- [N.J.S.A. 45:3-23. Powers, duties of board](45-3-23.md) · 242 words
+- [N.J.S.A. 45:3-24. Declaration](45-3-24.md) · 45 words
+- [N.J.S.A. 45:3-25. Biennial license renewal; continuing education](45-3-25.md) · 44 words
+- [N.J.S.A. 45:3-26. Duties of State Board of Architects relative to continuing education](45-3-26.md) · 209 words
+- [N.J.S.A. 45:3-27. Completion of continuing education; proof submission](45-3-27.md) · 39 words
+- [N.J.S.A. 45:3-28. Waiver of continuing education requirements](45-3-28.md) · 30 words
+- [N.J.S.A. 45:3-29. Fees](45-3-29.md) · 17 words
+- [N.J.S.A. 45:3-30. Continuing education requirement; conditions](45-3-30.md) · 73 words
+- [N.J.S.A. 45:3-31. Short title](45-3-31.md) · 16 words
+- [N.J.S.A. 45:3-32. Certification required for "certified interior designer."](45-3-32.md) · 89 words
+- [N.J.S.A. 45:3-33. Definitions relative to certification of interior designers](45-3-33.md) · 164 words
+- [N.J.S.A. 45:3-34. Construction of act relative to certain professions](45-3-34.md) · 60 words
+- [N.J.S.A. 45:3-35. Interior Design Examination and Evaluation Committee](45-3-35.md) · 337 words
+- [N.J.S.A. 45:3-36. Organization, meetings, schedule of committee](45-3-36.md) · 114 words
+- [N.J.S.A. 45:3-37. Duties, authority of committee](45-3-37.md) · 166 words
+- [N.J.S.A. 45:3-38. Application procedure for certification](45-3-38.md) · 293 words
+- [N.J.S.A. 45:3-39. Review of application](45-3-39.md) · 144 words
+- [N.J.S.A. 45:3-40. Exemption from examination](45-3-40.md) · 43 words
+- [N.J.S.A. 45:3-41. Fees](45-3-41.md) · 58 words
+- [N.J.S.A. 45:3-42. Certification without examination](45-3-42.md) · 96 words
+- [N.J.S.A. 45:3-43. Issuance of certificate](45-3-43.md) · 100 words
+- [N.J.S.A. 45:3-44. Expiration, renewal of certificate](45-3-44.md) · 468 words
+- [N.J.S.A. 45:3-45. Construction of act relative to interior design services](45-3-45.md) · 40 words
+- [N.J.S.A. 45:3-46. Construction of act relative to uncertified interior designers](45-3-46.md) · 51 words

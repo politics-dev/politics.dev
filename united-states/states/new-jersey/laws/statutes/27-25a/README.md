@@ -1,0 +1,66 @@
+# N.J.S.A. 27:25A
+
+New Jersey Statutes, Title 27. Highways, chapter 25A. Code id: `us-nj/statutes`. 62 sections, 21,024 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 27:25A-1. Short title](27-25A-1.md) · 17 words
+- [N.J.S.A. 27:25A-2. Findings, declarations](27-25A-2.md) · 381 words
+- [N.J.S.A. 27:25A-3. Definitions](27-25A-3.md) · 1,708 words
+- [N.J.S.A. 27:25A-4. "South Jersey Transportation Authority" established](27-25A-4.md) · 175 words
+- [N.J.S.A. 27:25A-5. Membership of the authority](27-25A-5.md) · 1,035 words
+- [N.J.S.A. 27:25A-6. Transfer of powers to authority](27-25A-6.md) · 1,027 words
+- [N.J.S.A. 27:25A-7. Powers of authority](27-25A-7.md) · 1,392 words
+- [N.J.S.A. 27:25A-7.1. Route 42 to remain toll-free](27-25A-7.1.md) · 54 words
+- [N.J.S.A. 27:25A-8. Purchases, contracts, agreements awarded directly by authority; public bids; exceptions](27-25A-8.md) · 454 words
+- [N.J.S.A. 27:25A-8.1. Registration of towing operators with South Jersey Transportation Authority](27-25A-8.1.md) · 471 words
+- [N.J.S.A. 27:25A-9. "Airport division" to be established](27-25A-9.md) · 519 words
+- [N.J.S.A. 27:25A-10. Powers of authority relative to public highways](27-25A-10.md) · 258 words
+- [N.J.S.A. 27:25A-11. Maintenance of completed projects](27-25A-11.md) · 111 words
+- [N.J.S.A. 27:25A-11.1. Use of reclaimed asphalt pavement by South Jersey Transportation Authority](27-25A-11.1.md) · 192 words
+- [N.J.S.A. 27:25A-12. Power of eminent domain](27-25A-12.md) · 55 words
+- [N.J.S.A. 27:25A-13. Authority bonds, notes](27-25A-13.md) · 712 words
+- [N.J.S.A. 27:25A-14. Actions of authority require prior approval of State](27-25A-14.md) · 351 words
+- [N.J.S.A. 27:25A-15. Powers of authority to secure payment of bonds, notes](27-25A-15.md) · 887 words
+- [N.J.S.A. 27:25A-16. Pledges of authority revenues valid, binding](27-25A-16.md) · 126 words
+- [N.J.S.A. 27:25A-17. Members of authority not liable on bonds, notes](27-25A-17.md) · 106 words
+- [N.J.S.A. 27:25A-18. Authority may purchase bonds, notes out of available funds](27-25A-18.md) · 45 words
+- [N.J.S.A. 27:25A-19. Authority may collect charges for use of each project](27-25A-19.md) · 450 words
+- [N.J.S.A. 27:25A-20. Authority may increase tolls, fares or charges; hearings](27-25A-20.md) · 233 words
+- [N.J.S.A. 27:25A-21. Traffic regulations; violations, penalties](27-25A-21.md) · 1,725 words
+- [N.J.S.A. 27:25A-21.1. Definitions relative to toll collection monitoring](27-25A-21.1.md) · 366 words
+- [N.J.S.A. 27:25A-21.2. Toll collection monitoring system regulations](27-25A-21.2.md) · 265 words
+- [N.J.S.A. 27:25A-21.3. Violations of toll collection monitoring system regulations; penalties](27-25A-21.3.md) · 1,129 words
+- [N.J.S.A. 27:25A-21.4. Enforcement power of authority not limited; exception](27-25A-21.4.md) · 115 words
+- [N.J.S.A. 27:25A-21.5. Power of authority over tolls unchanged](27-25A-21.5.md) · 36 words
+- [N.J.S.A. 27:25A-21.6. Report of loss, theft of electronic vehicle identification system transponder; limited liability](27-25A-21.6.md) · 148 words
+- [N.J.S.A. 27:25A-21.7. South Jersey Transportation Authority electronic toll collection system](27-25A-21.7.md) · 177 words
+- [N.J.S.A. 27:25A-21.8. South Jersey Transportation Authority, notice of violation, administrative fee, before determining association, vehicle, existing electronic toll collection system account, prohibited](27-25A-21.8.md) · 231 words
+- [N.J.S.A. 27:25A-22. Provisions of plan for motorbus services](27-25A-22.md) · 1,299 words
+- [N.J.S.A. 27:25A-23. Authority to own, operate "Atlantic City Expressway" project](27-25A-23.md) · 215 words
+- [N.J.S.A. 27:25A-24. "Atlantic City International Airport" project established](27-25A-24.md) · 290 words
+- [N.J.S.A. 27:25A-25. Authority to own, operate transportation, parking facilities](27-25A-25.md) · 50 words
+- [N.J.S.A. 27:25A-26. Authority may make regulations in connection with utility works on projects](27-25A-26.md) · 476 words
+- [N.J.S.A. 27:25A-27. Consent necessary for takeover of existing public highway as feeder road](27-25A-27.md) · 154 words
+- [N.J.S.A. 27:25A-28. Real property may be conveyed to authority by government entity](27-25A-28.md) · 195 words
+- [N.J.S.A. 27:25A-29. County, municipality may cooperate with authority in projects](27-25A-29.md) · 136 words
+- [N.J.S.A. 27:25A-30. Amount of departmental costs, expenses certified to authority](27-25A-30.md) · 89 words
+- [N.J.S.A. 27:25A-31. Authority property exempt from execution](27-25A-31.md) · 107 words
+- [N.J.S.A. 27:25A-32. Authority projects declared public property; exemption from State taxes](27-25A-32.md) · 132 words
+- [N.J.S.A. 27:25A-33. Authority deposits, banking transactions](27-25A-33.md) · 176 words
+- [N.J.S.A. 27:25A-34. Investment in authority bonds, notes permitted](27-25A-34.md) · 117 words
+- [N.J.S.A. 27:25A-35. Submission of reports by authority](27-25A-35.md) · 372 words
+- [N.J.S.A. 27:25A-36. Financial, management audits](27-25A-36.md) · 240 words
+- [N.J.S.A. 27:25A-37. Conflicts of interest, penalty](27-25A-37.md) · 47 words
+- [N.J.S.A. 27:25A-38. Regulations for outdoor advertising on Atlantic City Expressway](27-25A-38.md) · 46 words
+- [N.J.S.A. 27:25A-39. State may require authority to redeem, pay bonds or notes](27-25A-39.md) · 78 words
+- [N.J.S.A. 27:25A-40. Powers limited against State property](27-25A-40.md) · 54 words
+- [N.J.S.A. 27:25A-41. Authority may enter lands, waters, premises](27-25A-41.md) · 95 words
+- [N.J.S.A. 27:25A-42. State not to limit, alter rights or powers vested in authority](27-25A-42.md) · 204 words
+- [N.J.S.A. 27:25A-43. South Jersey Transportation Authority, sales of "Jersey Fresh," "Made With Jersey Fresh" products at service areas along the Atlantic City Expressway](27-25A-43.md) · 245 words
+- [N.J.S.A. 27:25A-44. Equipment provided by South Jersey Transportation Authority](27-25A-44.md) · 102 words
+- [N.J.S.A. 27:25A-45. Certain roadway markings prohibited on roads under jurisdiction of South Jersey Transportation Authority; rules, regulations](27-25A-45.md) · 118 words
+- [N.J.S.A. 27:25A-46. Definitions](27-25A-46.md) · 253 words
+- [N.J.S.A. 27:25A-47. Establishment of sponsorship program](27-25A-47.md) · 272 words
+- [N.J.S.A. 27:25A-48. Rules or regulations](27-25A-48.md) · 35 words
+- [N.J.S.A. 27:25A-49. Public telephone, free drinking water unnecessary for participation in sign program along Atlantic City Expressway](27-25A-49.md) · 118 words
+- [N.J.S.A. 27:25A-50. Use of native vegetation by South Jersey Transportation Authority](27-25A-50.md) · 319 words
+- [N.J.S.A. 27:25A-51. Program established by South Jersey Transportation Authority](27-25A-51.md) · 39 words

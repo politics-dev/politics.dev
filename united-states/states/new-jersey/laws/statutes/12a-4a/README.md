@@ -1,0 +1,42 @@
+# N.J.S.A. 12A:4A
+
+New Jersey Statutes, Title 12A. Commercial Transactions, chapter 4A. Code id: `us-nj/statutes`. 38 sections, 10,700 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 12A:4A-101. Short title](12A-4A-101.md) · 18 words
+- [N.J.S.A. 12A:4A-102. Subject matter](12A-4A-102.md) · 20 words
+- [N.J.S.A. 12A:4A-103. Payment order - definitions](12A-4A-103.md) · 243 words
+- [N.J.S.A. 12A:4A-104. Funds transfer - definitions](12A-4A-104.md) · 149 words
+- [N.J.S.A. 12A:4A-105. Other definitions](12A-4A-105.md) · 395 words
+- [N.J.S.A. 12A:4A-106. Time payment order is received](12A-4A-106.md) · 229 words
+- [N.J.S.A. 12A:4A-107. Federal Reserve regulations and operating circulars](12A-4A-107.md) · 39 words
+- [N.J.S.A. 12A:4A-108. Relationship to electronic fund transfer act](12A-4A-108.md) · 150 words
+- [N.J.S.A. 12A:4A-201. Security procedure](12A-4A-201.md) · 105 words
+- [N.J.S.A. 12A:4A-202. Authorized and verified payment orders](12A-4A-202.md) · 441 words
+- [N.J.S.A. 12A:4A-203. Unenforceability of certain verified payment orders](12A-4A-203.md) · 200 words
+- [N.J.S.A. 12A:4A-204. Refund of payment and duty of customer to report with respect to unauthorized payment order](12A-4A-204.md) · 258 words
+- [N.J.S.A. 12A:4A-205. Erroneous payment orders](12A-4A-205.md) · 443 words
+- [N.J.S.A. 12A:4A-206. Transmission of payment order through funds-transfer or other communication system](12A-4A-206.md) · 138 words
+- [N.J.S.A. 12A:4A-207. Misdescription of beneficiary](12A-4A-207.md) · 501 words
+- [N.J.S.A. 12A:4A-208. Misdescription of intermediary bank or beneficiary's bank](12A-4A-208.md) · 456 words
+- [N.J.S.A. 12A:4A-209. Acceptance of payment order](12A-4A-209.md) · 492 words
+- [N.J.S.A. 12A:4A-210. Rejection of payment order](12A-4A-210.md) · 364 words
+- [N.J.S.A. 12A:4A-211. Cancellation and amendment of payment order](12A-4A-211.md) · 603 words
+- [N.J.S.A. 12A:4A-212. Liability and duty of receiving bank regarding unaccepted payment order](12A-4A-212.md) · 163 words
+- [N.J.S.A. 12A:4A-301. Execution and execution date](12A-4A-301.md) · 142 words
+- [N.J.S.A. 12A:4A-302. Obligations of receiving bank in execution of payment order](12A-4A-302.md) · 536 words
+- [N.J.S.A. 12A:4A-303. Erroneous execution of payment order](12A-4A-303.md) · 358 words
+- [N.J.S.A. 12A:4A-304. Duty of sender to report erroneously executed payment order](12A-4A-304.md) · 167 words
+- [N.J.S.A. 12A:4A-305. Liability for late or improper execution or failure to execute payment order](12A-4A-305.md) · 381 words
+- [N.J.S.A. 12A:4A-401. Payment date](12A-4A-401.md) · 69 words
+- [N.J.S.A. 12A:4A-402. Obligation of sender to pay receiving bank](12A-4A-402.md) · 394 words
+- [N.J.S.A. 12A:4A-403. Payment by sender to receiving bank](12A-4A-403.md) · 461 words
+- [N.J.S.A. 12A:4A-404. Obligation of beneficiary's bank to pay and give notice to beneficiary](12A-4A-404.md) · 389 words
+- [N.J.S.A. 12A:4A-405. Payment by beneficiary's bank to beneficiary](12A-4A-405.md) · 509 words
+- [N.J.S.A. 12A:4A-406. Payment by originator to beneficiary; discharge of underlying obligation](12A-4A-406.md) · 358 words
+- [N.J.S.A. 12A:4A-501. Variation by agreement and effect of funds-transfer system rule](12A-4A-501.md) · 190 words
+- [N.J.S.A. 12A:4A-502. Creditor process served on receiving bank; set-off by beneficiary's bank](12A-4A-502.md) · 365 words
+- [N.J.S.A. 12A:4A-503. Injunction or restraining order with respect to funds transfer](12A-4A-503.md) · 96 words
+- [N.J.S.A. 12A:4A-504. Order in which items and payment orders may be charged to account; order of withdrawals from account](12A-4A-504.md) · 107 words
+- [N.J.S.A. 12A:4A-505. Preclusion of objection to debit of customer's account](12A-4A-505.md) · 88 words
+- [N.J.S.A. 12A:4A-506. Rate of interest](12A-4A-506.md) · 241 words
+- [N.J.S.A. 12A:4A-507. Choice of law](12A-4A-507.md) · 442 words

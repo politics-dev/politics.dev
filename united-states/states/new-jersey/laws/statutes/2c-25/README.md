@@ -1,0 +1,41 @@
+# N.J.S.A. 2C:25
+
+New Jersey Statutes, Title 2C. The New Jersey Code Of Criminal Justice, chapter 25. Code id: `us-nj/statutes`. 37 sections, 13,846 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2C:25-17. Short title](2C-25-17.md) · 19 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-18. Findings, declarations](2C-25-18.md) · 595 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-19. Definitions](2C-25-19.md) · 444 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-20. Development of training course; curriculum](2C-25-20.md) · 652 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-21. Arrest of alleged attacker; seizure of weapons, etc](2C-25-21.md) · 1,265 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-21.1. Rules, regulations concerning weapons prohibitions and domestic violence](2C-25-21.1.md) · 27 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-22. Immunity from civil liability](2C-25-22.md) · 70 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-23. Dissemination of notice to victim of domestic violence](2C-25-23.md) · 285 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-23.1. Domestic violence victim, legal representative to be provided law enforcement records copies, relating to alleged acts, no cost; circumstances, timeline, alternatives](2C-25-23.1.md) · 701 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-24. Domestic violence offense reports](2C-25-24.md) · 335 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-25. Criminal complaints; proceedings](2C-25-25.md) · 85 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-26. Release of defendant before trial; conditions](2C-25-26.md) · 478 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-26.1. Notification of victim of release of defendant](2C-25-26.1.md) · 34 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-27. Conditions of sentencing of defendant found guilty of domestic violence](2C-25-27.md) · 792 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-28. Filing complaint alleging domestic violence in Family Part; proceeding](2C-25-28.md) · 1,589 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-28.1. In-house restraining order prohibited](2C-25-28.1.md) · 73 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-29. Hearing procedure; relief](2C-25-29.md) · 2,953 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-29.1. Civil penalty for certain domestic violence offenders](2C-25-29.1.md) · 86 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-29.2. Collection, distribution of civil penalties collected](2C-25-29.2.md) · 44 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-29.3. Rules of Court](2C-25-29.3.md) · 16 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-29.4. Surcharge for domestic violence offender to fund grants](2C-25-29.4.md) · 77 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-30. Violations, penalties](2C-25-30.md) · 192 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-31. Contempt, law enforcement procedures](2C-25-31.md) · 260 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32. Alleged contempt, complainant's procedure](2C-25-32.md) · 118 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.1. Four-year pilot program for electric monitoring of defendants and notification of domestic violence victims](2C-25-32.1.md) · 58 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.2. Victim’s informed consent; factors considered by the court](2C-25-32.2.md) · 530 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.3. Sentencing](2C-25-32.3.md) · 100 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.4. Electric monitoring device tampering, removal, vandalism](2C-25-32.4.md) · 35 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.5. Informed consent definition; termination of victim participation](2C-25-32.5.md) · 334 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.6. Civil penalties](2C-25-32.6.md) · 239 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.7. Establishment of the Domestic Violence Victim Notification Fund](2C-25-32.7.md) · 165 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.8. Product, system, or services suppliers not liable for damages; exception](2C-25-32.8.md) · 91 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.9. Annual report evaluating pilot program](2C-25-32.9.md) · 125 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-32.10. Promulgation of rules and regulations; change of county](2C-25-32.10.md) · 121 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-33. Records of applications for relief; reports; confidentiality; forms](2C-25-33.md) · 362 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-34. Domestic violence restraining orders, central registry](2C-25-34.md) · 474 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:25-35. Rules of Court concerning central registry for domestic violence](2C-25-35.md) · 22 words · featured: New Jersey Code of Criminal Justice

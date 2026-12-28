@@ -1,0 +1,115 @@
+# N.J.S.A. 18A:65
+
+New Jersey Statutes, Title 18A. Education, chapter 65. Code id: `us-nj/statutes`. 111 sections, 16,069 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:65-1. Short Title](18A-65-1.md) · 17 words
+- [N.J.S.A. 18A:65-2. The term "the corporation" defined; trusts imposed](18A-65-2.md) · 190 words
+- [N.J.S.A. 18A:65-3. "The state university" or "the university" defined and described](18A-65-3.md) · 164 words
+- [N.J.S.A. 18A:65-4. Vested rights, grants, charter privileges, etc., not affected; exceptions](18A-65-4.md) · 128 words
+- [N.J.S.A. 18A:65-5. Officers or outstanding commitments not affected](18A-65-5.md) · 68 words
+- [N.J.S.A. 18A:65-6. Tenure, civil service and retirement rights](18A-65-6.md) · 47 words
+- [N.J.S.A. 18A:65-8. State's credit not pledged](18A-65-8.md) · 32 words
+- [N.J.S.A. 18A:65-9. Chapter liberally construed](18A-65-9.md) · 57 words
+- [N.J.S.A. 18A:65-9.1. Certain repealers saved](18A-65-9.1.md) · 132 words
+- [N.J.S.A. 18A:65-10. Name](18A-65-10.md) · 32 words
+- [N.J.S.A. 18A:65-11. Corporate seal](18A-65-11.md) · 36 words
+- [N.J.S.A. 18A:65-12. Board of governors continued, powers, etc](18A-65-12.md) · 37 words
+- [N.J.S.A. 18A:65-13. Board of trustees continued, powers, etc](18A-65-13.md) · 40 words
+- [N.J.S.A. 18A:65-14. Board of governors, membership, classification, terms, succession](18A-65-14.md) · 319 words
+- [N.J.S.A. 18A:65-14.1. Campus advisory board for Rutgers University-Newark](18A-65-14.1.md) · 428 words
+- [N.J.S.A. 18A:65-14.2. Duties of campus advisory board](18A-65-14.2.md) · 143 words
+- [N.J.S.A. 18A:65-14.3. Appropriations to Rutgers University-Newark](18A-65-14.3.md) · 40 words
+- [N.J.S.A. 18A:65-14.4. Rights of employees of Rutgers University-Newark unaffected](18A-65-14.4.md) · 301 words
+- [N.J.S.A. 18A:65-14.5. Annual certified public reporting process of Rutgers; auditing mechanisms](18A-65-14.5.md) · 86 words
+- [N.J.S.A. 18A:65-14.6. Campus board of directors for Rutgers University-Camden](18A-65-14.6.md) · 421 words
+- [N.J.S.A. 18A:65-14.7. Duties of campus board of directors](18A-65-14.7.md) · 607 words
+- [N.J.S.A. 18A:65-14.8. Maintenance of Internet website for board of directors](18A-65-14.8.md) · 126 words
+- [N.J.S.A. 18A:65-14.9. Appropriations directly to Rutgers University-Camden](18A-65-14.9.md) · 25 words
+- [N.J.S.A. 18A:65-14.10. Duties of board of governors](18A-65-14.10.md) · 57 words
+- [N.J.S.A. 18A:65-14.11. Rights of employees of Rutgers University-Camden unaffected](18A-65-14.11.md) · 293 words
+- [N.J.S.A. 18A:65-14.12. Transfer of monies, funding, personnel to Rutgers University-Camden](18A-65-14.12.md) · 70 words
+- [N.J.S.A. 18A:65-14.13. Campus advisory board](18A-65-14.13.md) · 403 words
+- [N.J.S.A. 18A:65-14.14. Duties of campus advisory board](18A-65-14.14.md) · 150 words
+- [N.J.S.A. 18A:65-14.15. Appointment of chancellor](18A-65-14.15.md) · 100 words
+- [N.J.S.A. 18A:65-15. Board of trustees, members, classification, terms, etc](18A-65-15.md) · 532 words
+- [N.J.S.A. 18A:65-16. Governors and trustees, beginning and ending of terms; vacancies](18A-65-16.md) · 164 words
+- [N.J.S.A. 18A:65-17. Restriction on receiving certain remuneration by members of boards](18A-65-17.md) · 91 words
+- [N.J.S.A. 18A:65-18. Oaths](18A-65-18.md) · 65 words
+- [N.J.S.A. 18A:65-19. Procedure for removal of governor or trustee](18A-65-19.md) · 141 words
+- [N.J.S.A. 18A:65-20. No compensation; expenses paid](18A-65-20.md) · 52 words
+- [N.J.S.A. 18A:65-21. No personal liability](18A-65-21.md) · 38 words
+- [N.J.S.A. 18A:65-22. Quorums](18A-65-22.md) · 81 words
+- [N.J.S.A. 18A:65-23. Chairman of each board to be elected](18A-65-23.md) · 20 words
+- [N.J.S.A. 18A:65-24. Government, control, administration, etc., of corporation and the university](18A-65-24.md) · 39 words
+- [N.J.S.A. 18A:65-25. Authority and responsibility of board of governors](18A-65-25.md) · 537 words
+- [N.J.S.A. 18A:65-26. Board of trustees; control of properties, funds, trusts, investments, etc.; committee memberships](18A-65-26.md) · 328 words
+- [N.J.S.A. 18A:65-27. Public policy of State](18A-65-27.md) · 476 words
+- [N.J.S.A. 18A:65-28. Boards' powers, rights, etc., incident to their responsibilities](18A-65-28.md) · 109 words
+- [N.J.S.A. 18A:65-29. Joint sessions of boards](18A-65-29.md) · 120 words
+- [N.J.S.A. 18A:65-30. Powers of each board](18A-65-30.md) · 76 words
+- [N.J.S.A. 18A:65-31. President of corporation; powers; term; filling vacancy](18A-65-31.md) · 111 words
+- [N.J.S.A. 18A:65-32. Annual report; contents; filing](18A-65-32.md) · 87 words
+- [N.J.S.A. 18A:65-33. Gifts, grants, legacies, endowments, etc.; to vest in and inure to the benefit of the corporation](18A-65-33.md) · 203 words
+- [N.J.S.A. 18A:65-33.1. Care, custody and control of State property](18A-65-33.1.md) · 45 words
+- [N.J.S.A. 18A:65-33.2. Findings, declarations](18A-65-33.2.md) · 90 words
+- [N.J.S.A. 18A:65-33.3. Notice of intent](18A-65-33.3.md) · 86 words
+- [N.J.S.A. 18A:65-33.4. Public hearing](18A-65-33.4.md) · 45 words
+- [N.J.S.A. 18A:65-33.5. Subject to local requirements](18A-65-33.5.md) · 62 words
+- [N.J.S.A. 18A:65-34. Visitorial powers of supervision and control](18A-65-34.md) · 66 words
+- [N.J.S.A. 18A:65-35. Board of governors, Commission on Higher Education, Presidents' Council; recommendations to the Governor and the Legislature](18A-65-35.md) · 88 words
+- [N.J.S.A. 18A:65-36. State college for benefit of agriculture and the mechanic arts continued](18A-65-36.md) · 23 words
+- [N.J.S.A. 18A:65-37. Payments, in lieu of interest, on proceeds of public land scrip](18A-65-37.md) · 150 words
+- [N.J.S.A. 18A:65-38. Moneys devoted to courses in agriculture and mechanic arts](18A-65-38.md) · 54 words
+- [N.J.S.A. 18A:65-39. Free scholarships; number; qualifications and terms](18A-65-39.md) · 130 words
+- [N.J.S.A. 18A:65-40. Annual reports of board of governors](18A-65-40.md) · 27 words
+- [N.J.S.A. 18A:65-41. Payment for agricultural college; application; courses of instruction](18A-65-41.md) · 154 words
+- [N.J.S.A. 18A:65-42. Maintenance of courses](18A-65-42.md) · 33 words
+- [N.J.S.A. 18A:65-43. Subjects of instruction](18A-65-43.md) · 68 words
+- [N.J.S.A. 18A:65-44. Buildings, apparatus and machinery](18A-65-44.md) · 42 words
+- [N.J.S.A. 18A:65-45. Instructors](18A-65-45.md) · 35 words
+- [N.J.S.A. 18A:65-46. Board of managers of agricultural experiment station; number; appointment; terms; vacancies](18A-65-46.md) · 113 words
+- [N.J.S.A. 18A:65-47. Appointed members in office, retained](18A-65-47.md) · 33 words
+- [N.J.S.A. 18A:65-48. Members, no compensation except for expenses](18A-65-48.md) · 28 words
+- [N.J.S.A. 18A:65-49. Board of managers, functions, powers and duties](18A-65-49.md) · 23 words
+- [N.J.S.A. 18A:65-50. Appropriations](18A-65-50.md) · 25 words
+- [N.J.S.A. 18A:65-51. Designation of the corporation to receive federal appropriations](18A-65-51.md) · 147 words
+- [N.J.S.A. 18A:65-52. Authority of corporation to receive federal appropriations and conduct the work](18A-65-52.md) · 75 words
+- [N.J.S.A. 18A:65-53. Supplemental appropriations by counties or municipalities](18A-65-53.md) · 140 words
+- [N.J.S.A. 18A:65-54. School of ceramics continued](18A-65-54.md) · 71 words
+- [N.J.S.A. 18A:65-55. Ceramic research station](18A-65-55.md) · 72 words
+- [N.J.S.A. 18A:65-55.1. Legislative findings](18A-65-55.1.md) · 70 words
+- [N.J.S.A. 18A:65-55.2. Establishment and maintenance](18A-65-55.2.md) · 28 words
+- [N.J.S.A. 18A:65-56. Graduate school of social work continued](18A-65-56.md) · 23 words
+- [N.J.S.A. 18A:65-57. Courses of instruction](18A-65-57.md) · 78 words
+- [N.J.S.A. 18A:65-58. Advisory committee for school of social work](18A-65-58.md) · 96 words
+- [N.J.S.A. 18A:65-59. Programs of research](18A-65-59.md) · 36 words
+- [N.J.S.A. 18A:65-60. Reciprocal use of university and state colleges buildings](18A-65-60.md) · 122 words
+- [N.J.S.A. 18A:65-61. Care, custody and control of buildings jointly used](18A-65-61.md) · 99 words
+- [N.J.S.A. 18A:65-62. Laws affecting students](18A-65-62.md) · 48 words
+- [N.J.S.A. 18A:65-63. Institute of management and labor relations continued](18A-65-63.md) · 14 words
+- [N.J.S.A. 18A:65-64. Purpose](18A-65-64.md) · 36 words
+- [N.J.S.A. 18A:65-65. Advisory council](18A-65-65.md) · 65 words
+- [N.J.S.A. 18A:65-66. Programs of research](18A-65-66.md) · 45 words
+- [N.J.S.A. 18A:65-67. Programs of instruction](18A-65-67.md) · 175 words
+- [N.J.S.A. 18A:65-72.1. Chronic drunkenness offender problems; conduct of study](18A-65-72.1.md) · 50 words
+- [N.J.S.A. 18A:65-72.2. Assistance of federal funds and private grants](18A-65-72.2.md) · 43 words
+- [N.J.S.A. 18A:65-73. Membership in public employees' retirement system of New Jersey](18A-65-73.md) · 75 words
+- [N.J.S.A. 18A:65-86. Fisheries Information and Development Center](18A-65-86.md) · 572 words
+- [N.J.S.A. 18A:65-88. Construction of act relative to DEP](18A-65-88.md) · 40 words
+- [N.J.S.A. 18A:65-89. Findings, declarations relative to New Jersey Collaborating Center for Nursing](18A-65-89.md) · 269 words
+- [N.J.S.A. 18A:65-90. New Jersey Collaborating Center for Nursing; establishment, goals](18A-65-90.md) · 365 words
+- [N.J.S.A. 18A:65-91. Membership of board](18A-65-91.md) · 492 words
+- [N.J.S.A. 18A:65-92. Duties of board](18A-65-92.md) · 268 words
+- [N.J.S.A. 18A:65-92.1. Annual appropriation](18A-65-92.1.md) · 49 words
+- [N.J.S.A. 18A:65-93. Interim responsibility](18A-65-93.md) · 33 words
+- [N.J.S.A. 18A:65-94. Rights, certain, transferred to Rutgers](18A-65-94.md) · 601 words
+- [N.J.S.A. 18A:65-95. Appropriations, grants, moneys, property, certain, transferred to Rutgers](18A-65-95.md) · 283 words
+- [N.J.S.A. 18A:65-96. Actions, proceedings, certain; unaffected](18A-65-96.md) · 179 words
+- [N.J.S.A. 18A:65-97. Certain debts transferred to Rutgers](18A-65-97.md) · 117 words
+- [N.J.S.A. 18A:65-98. Rights of officers, employees unaffected](18A-65-98.md) · 636 words
+- [N.J.S.A. 18A:65-99. Disposition of medical malpractice claims](18A-65-99.md) · 267 words
+- [N.J.S.A. 18A:65-100. Protection from certain undisclosed liabilities](18A-65-100.md) · 157 words
+- [N.J.S.A. 18A:65-101. "School of Biomedical and Health Sciences."](18A-65-101.md) · 281 words
+- [N.J.S.A. 18A:65-102. Transfer of monies, personnel](18A-65-102.md) · 69 words
+- [N.J.S.A. 18A:65-103. New Jersey Climate Change Resource Center](18A-65-103.md) · 393 words
+- [N.J.S.A. 18A:65-9.1 (the second section 18A:65-9.1). 1956, c. 61, s. 36 (C. 18:22-15.60)](18A-65-9.1-second.md) · 151 words

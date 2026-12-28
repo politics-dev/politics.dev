@@ -1,0 +1,106 @@
+# N.J.S.A. 18A:72A
+
+New Jersey Statutes, Title 18A. Education, chapter 72A. Code id: `us-nj/statutes`. 102 sections, 22,446 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:72A-1. Preamble, purpose of chapter](18A-72A-1.md) · 264 words
+- [N.J.S.A. 18A:72A-2. Short title](18A-72A-2.md) · 17 words
+- [N.J.S.A. 18A:72A-3. Definitions](18A-72A-3.md) · 742 words
+- [N.J.S.A. 18A:72A-4. "New Jersey educational facilities authority."](18A-72A-4.md) · 1,058 words
+- [N.J.S.A. 18A:72A-5. Authority's powers](18A-72A-5.md) · 1,465 words
+- [N.J.S.A. 18A:72A-5.1. Prevailing wage rate for workers employed on projects with New Jersey Educational Facilities Authority involvement](18A-72A-5.1.md) · 147 words
+- [N.J.S.A. 18A:72A-5.2. Exercise of rights, powers or duties](18A-72A-5.2.md) · 65 words
+- [N.J.S.A. 18A:72A-5.3. Prevailing wage rules, regulations, adoption by New Jersey Educational Facilities Authority](18A-72A-5.3.md) · 111 words
+- [N.J.S.A. 18A:72A-5.4. Inapplicability of C.18A:72A-5.1 through C.18A:72A-5.3](18A-72A-5.4.md) · 66 words
+- [N.J.S.A. 18A:72A-6. Expenses of authority](18A-72A-6.md) · 43 words
+- [N.J.S.A. 18A:72A-7. Issuance of notes authorized](18A-72A-7.md) · 173 words
+- [N.J.S.A. 18A:72A-8. Issuance of negotiable bonds for corporate purpose](18A-72A-8.md) · 915 words
+- [N.J.S.A. 18A:72A-9. Bonds secured by trust agreement](18A-72A-9.md) · 283 words
+- [N.J.S.A. 18A:72A-10. Bonds not liability of state or political subdivision](18A-72A-10.md) · 172 words
+- [N.J.S.A. 18A:72A-11. Further powers of authority](18A-72A-11.md) · 626 words
+- [N.J.S.A. 18A:72A-11.1. Refinancing outstanding mortgages of private lenders](18A-72A-11.1.md) · 216 words
+- [N.J.S.A. 18A:72A-11.2. Loan agreement, provision of working capital to participating institution; terms](18A-72A-11.2.md) · 119 words
+- [N.J.S.A. 18A:72A-12. Moneys of authority; trust funds](18A-72A-12.md) · 99 words
+- [N.J.S.A. 18A:72A-12.1. Investment or reinvestment of funds](18A-72A-12.1.md) · 62 words
+- [N.J.S.A. 18A:72A-12.2. Short title](18A-72A-12.2.md) · 23 words
+- [N.J.S.A. 18A:72A-12.3. Findings, declarations relative to county college capital projects fund](18A-72A-12.3.md) · 143 words
+- [N.J.S.A. 18A:72A-12.4. County college capital projects fund, established](18A-72A-12.4.md) · 270 words
+- [N.J.S.A. 18A:72A-12.5. Loan agreement to issue bonds, notes](18A-72A-12.5.md) · 345 words
+- [N.J.S.A. 18A:72A-12.6. "Dormitory Safety Trust Fund."](18A-72A-12.6.md) · 197 words
+- [N.J.S.A. 18A:72A-12.7. Establishment of program to provide loans](18A-72A-12.7.md) · 521 words
+- [N.J.S.A. 18A:72A-12.8. Issuance of bonds, notes](18A-72A-12.8.md) · 815 words
+- [N.J.S.A. 18A:72A-13. Bondholders; enforcement of rights](18A-72A-13.md) · 157 words
+- [N.J.S.A. 18A:72A-14. Refunding bonds; additional purposes](18A-72A-14.md) · 496 words
+- [N.J.S.A. 18A:72A-15. Bonds as legal investments](18A-72A-15.md) · 176 words
+- [N.J.S.A. 18A:72A-16. Chapter complete authority for issuance of bonds](18A-72A-16.md) · 54 words
+- [N.J.S.A. 18A:72A-17. Power to mortgage](18A-72A-17.md) · 15 words
+- [N.J.S.A. 18A:72A-18. Exemptions from taxes; bonds; property](18A-72A-18.md) · 160 words
+- [N.J.S.A. 18A:72A-19. Restriction on alteration of powers](18A-72A-19.md) · 215 words
+- [N.J.S.A. 18A:72A-20. Authority not subject to 18A:62-2](18A-72A-20.md) · 20 words
+- [N.J.S.A. 18A:72A-21. Annual report and audit](18A-72A-21.md) · 72 words
+- [N.J.S.A. 18A:72A-22. Contracts of property; conflicts of interest](18A-72A-22.md) · 52 words
+- [N.J.S.A. 18A:72A-23. Comptroller of treasury; powers of examination](18A-72A-23.md) · 45 words
+- [N.J.S.A. 18A:72A-24. Visitorial powers; Governor](18A-72A-24.md) · 44 words
+- [N.J.S.A. 18A:72A-25. Services of state departments or agencies](18A-72A-25.md) · 39 words
+- [N.J.S.A. 18A:72A-26. Powers and duties of treasurer; institutions under State jurisdiction](18A-72A-26.md) · 562 words
+- [N.J.S.A. 18A:72A-27. Additional powers of boards of governors, trustees](18A-72A-27.md) · 345 words
+- [N.J.S.A. 18A:72A-27.1. Powers and duties, revenue producing facilities](18A-72A-27.1.md) · 210 words
+- [N.J.S.A. 18A:72A-27.2. Powers of board of trustees](18A-72A-27.2.md) · 225 words
+- [N.J.S.A. 18A:72A-27.3. Submission of proposed projects to the Legislature](18A-72A-27.3.md) · 136 words
+- [N.J.S.A. 18A:72A-28. Approval of plans, specifications and locations](18A-72A-28.md) · 62 words
+- [N.J.S.A. 18A:72A-29. Lands, assets titled in name of State](18A-72A-29.md) · 248 words
+- [N.J.S.A. 18A:72A-30. Additional powers; private colleges](18A-72A-30.md) · 524 words
+- [N.J.S.A. 18A:72A-31. Construction loans; terms](18A-72A-31.md) · 134 words
+- [N.J.S.A. 18A:72A-32. Power of private colleges to mortgage](18A-72A-32.md) · 118 words
+- [N.J.S.A. 18A:72A-33. Moneys; separate account](18A-72A-33.md) · 102 words
+- [N.J.S.A. 18A:72A-34. Authority; construction, operation and management](18A-72A-34.md) · 261 words
+- [N.J.S.A. 18A:72A-35. Private colleges; pledges](18A-72A-35.md) · 119 words
+- [N.J.S.A. 18A:72A-36. Construction of chapter](18A-72A-36.md) · 22 words
+- [N.J.S.A. 18A:72A-37. No liability or pledge of credit of state](18A-72A-37.md) · 28 words
+- [N.J.S.A. 18A:72A-38. Powers supplemental and not derogatory](18A-72A-38.md) · 83 words
+- [N.J.S.A. 18A:72A-39. Inconsistent laws inapplicable](18A-72A-39.md) · 49 words
+- [N.J.S.A. 18A:72A-40. Short title](18A-72A-40.md) · 18 words
+- [N.J.S.A. 18A:72A-41. Findings, declarations](18A-72A-41.md) · 153 words
+- [N.J.S.A. 18A:72A-42. Higher education equipment leasing fund; issuance of bonds](18A-72A-42.md) · 812 words
+- [N.J.S.A. 18A:72A-43. Allocation of moneys](18A-72A-43.md) · 252 words
+- [N.J.S.A. 18A:72A-44. Lease agreements to finance acquisition of higher education equipment](18A-72A-44.md) · 164 words
+- [N.J.S.A. 18A:72A-45. Approval for lease agreements](18A-72A-45.md) · 51 words
+- [N.J.S.A. 18A:72A-45.1. JBOC approval required for lease agreement](18A-72A-45.1.md) · 57 words
+- [N.J.S.A. 18A:72A-46. Amount retained by State to satisfy deficiency](18A-72A-46.md) · 143 words
+- [N.J.S.A. 18A:72A-47. Annual report](18A-72A-47.md) · 54 words
+- [N.J.S.A. 18A:72A-48. Rules, regulations](18A-72A-48.md) · 41 words
+- [N.J.S.A. 18A:72A-49. Short title](18A-72A-49.md) · 18 words
+- [N.J.S.A. 18A:72A-50. Findings, declarations](18A-72A-50.md) · 319 words
+- [N.J.S.A. 18A:72A-51. "Higher Education Facilities Trust Fund."](18A-72A-51.md) · 124 words
+- [N.J.S.A. 18A:72A-52. Use of trust fund](18A-72A-52.md) · 44 words
+- [N.J.S.A. 18A:72A-53. Allocation of initial grants](18A-72A-53.md) · 288 words
+- [N.J.S.A. 18A:72A-54. Application for grant](18A-72A-54.md) · 286 words
+- [N.J.S.A. 18A:72A-55. List of selection criteria](18A-72A-55.md) · 52 words
+- [N.J.S.A. 18A:72A-56. "Higher Education Facilities Trust Fund Board."](18A-72A-56.md) · 147 words
+- [N.J.S.A. 18A:72A-57. Issuance of bonds, notes](18A-72A-57.md) · 673 words
+- [N.J.S.A. 18A:72A-58. Rules, regulations](18A-72A-58.md) · 41 words
+- [N.J.S.A. 18A:72A-59. Short title](18A-72A-59.md) · 18 words
+- [N.J.S.A. 18A:72A-60. Findings, declarations relative to higher education technology infrastructure](18A-72A-60.md) · 209 words
+- [N.J.S.A. 18A:72A-61. "Higher Education Technology Infrastructure Fund."](18A-72A-61.md) · 104 words
+- [N.J.S.A. 18A:72A-62. Use of technology fund](18A-72A-62.md) · 77 words
+- [N.J.S.A. 18A:72A-63. Grant conditions, allocations](18A-72A-63.md) · 378 words
+- [N.J.S.A. 18A:72A-64. Application for grant, conditions](18A-72A-64.md) · 163 words
+- [N.J.S.A. 18A:72A-64.1. JBOC approval required for provision of grant funding](18A-72A-64.1.md) · 47 words
+- [N.J.S.A. 18A:72A-65. Issuance of bonds, notes](18A-72A-65.md) · 576 words
+- [N.J.S.A. 18A:72A-66. Agreements between authority and institutions of higher education](18A-72A-66.md) · 76 words
+- [N.J.S.A. 18A:72A-67. Approval for entry into agreements](18A-72A-67.md) · 34 words
+- [N.J.S.A. 18A:72A-68. Financing of matching amounts](18A-72A-68.md) · 276 words
+- [N.J.S.A. 18A:72A-69. Criteria for approval, specific information in grant application](18A-72A-69.md) · 50 words
+- [N.J.S.A. 18A:72A-70. Rules, regulations](18A-72A-70.md) · 41 words
+- [N.J.S.A. 18A:72A-71. Report to Governor, Legislature](18A-72A-71.md) · 52 words
+- [N.J.S.A. 18A:72A-72. Short title](18A-72A-72.md) · 18 words
+- [N.J.S.A. 18A:72A-73. Findings, declarations relative to facilities improvements at institutions of higher education](18A-72A-73.md) · 267 words
+- [N.J.S.A. 18A:72A-74. "Higher Education Capital Improvement Fund."](18A-72A-74.md) · 141 words
+- [N.J.S.A. 18A:72A-75. Use of capital improvement fund](18A-72A-75.md) · 257 words
+- [N.J.S.A. 18A:72A-76. Allocation of fund](18A-72A-76.md) · 202 words
+- [N.J.S.A. 18A:72A-77. Application for grant](18A-72A-77.md) · 271 words
+- [N.J.S.A. 18A:72A-78. Issuance of bonds, notes, other obligations](18A-72A-78.md) · 997 words
+- [N.J.S.A. 18A:72A-79. Retention of amount to ensure repayment](18A-72A-79.md) · 140 words
+- [N.J.S.A. 18A:72A-80. Rules, regulations](18A-72A-80.md) · 41 words
+- [N.J.S.A. 18A:72A-81. Short title](18A-72A-81.md) · 25 words
+- [N.J.S.A. 18A:72A-82. Definitions relative to higher education partnership agreements](18A-72A-82.md) · 436 words
+- [N.J.S.A. 18A:72A-83. Higher education partnership agreements](18A-72A-83.md) · 83 words

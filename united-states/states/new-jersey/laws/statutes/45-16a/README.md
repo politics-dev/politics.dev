@@ -1,0 +1,46 @@
+# N.J.S.A. 45:16A
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 16A. Code id: `us-nj/statutes`. 42 sections, 7,028 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:16A-1. Short title](45-16A-1.md) · 27 words
+- [N.J.S.A. 45:16A-2. Definitions relative to licensing of HVACR contractors, master hearth specialists](45-16A-2.md) · 1,359 words
+- [N.J.S.A. 45:16A-3. State Board of Examiners of Heating, Ventilating, Air Conditioning and Refrigeration Contractors](45-16A-3.md) · 250 words
+- [N.J.S.A. 45:16A-4. Additional powers, duties of board](45-16A-4.md) · 154 words
+- [N.J.S.A. 45:16A-5. Application for licensure; fees, examination](45-16A-5.md) · 40 words
+- [N.J.S.A. 45:16A-6. Issuance, renewal by other agency prohibited](45-16A-6.md) · 30 words
+- [N.J.S.A. 45:16A-7. Licensure required for use of certain titles](45-16A-7.md) · 147 words
+- [N.J.S.A. 45:16A-8. Construction of act relative to other occupations](45-16A-8.md) · 81 words
+- [N.J.S.A. 45:16A-9. Applicability of act relative to single family home owner](45-16A-9.md) · 58 words
+- [N.J.S.A. 45:16A-10. Applicability of act relative to public utility, public utility holding company](45-16A-10.md) · 138 words
+- [N.J.S.A. 45:16A-11. Applicability of act relative to powers of municipalities](45-16A-11.md) · 85 words
+- [N.J.S.A. 45:16A-12. Applicability of act relative to liquefied petroleum marketer](45-16A-12.md) · 38 words
+- [N.J.S.A. 45:16A-12.1. Exemptions from HVACR licensing requirement](45-16A-12.1.md) · 265 words
+- [N.J.S.A. 45:16A-13. Application fee; requirements for licensure](45-16A-13.md) · 426 words
+- [N.J.S.A. 45:16A-14. Uniformity of license examination, frequency, reexamination; fees](45-16A-14.md) · 142 words
+- [N.J.S.A. 45:16A-15. Biennial renewal of license](45-16A-15.md) · 233 words
+- [N.J.S.A. 45:16A-16. Continuing education requirements](45-16A-16.md) · 40 words
+- [N.J.S.A. 45:16A-17. Duties of board relative to continuing education](45-16A-17.md) · 121 words
+- [N.J.S.A. 45:16A-18. Waiver of requirements](45-16A-18.md) · 34 words
+- [N.J.S.A. 45:16A-19. Initial renewal](45-16A-19.md) · 18 words
+- [N.J.S.A. 45:16A-20. Extra credits carried over](45-16A-20.md) · 64 words
+- [N.J.S.A. 45:16A-21. Granting license without examination, reciprocity](45-16A-21.md) · 56 words
+- [N.J.S.A. 45:16A-22. Continuance of existing HVACR business](45-16A-22.md) · 144 words
+- [N.J.S.A. 45:16A-23. Bond required from contractor](45-16A-23.md) · 155 words
+- [N.J.S.A. 45:16A-24. Eligibility to obtain, retain pressure seal, license renewal; requirements](45-16A-24.md) · 163 words
+- [N.J.S.A. 45:16A-25. Provision of pressure seal](45-16A-25.md) · 185 words
+- [N.J.S.A. 45:16A-26. Issuance of license to contractors](45-16A-26.md) · 139 words
+- [N.J.S.A. 45:16A-27. Construction of act relative to work performed](45-16A-27.md) · 303 words
+- [N.J.S.A. 45:16A-28. Certain electrical work, performance prohibited](45-16A-28.md) · 79 words
+- [N.J.S.A. 45:16A-29. "Licensed Master Hearth Specialist Advisory Committee."](45-16A-29.md) · 399 words
+- [N.J.S.A. 45:16A-30. Powers, duties of board](45-16A-30.md) · 268 words
+- [N.J.S.A. 45:16A-31. Application for master hearth specialist license](45-16A-31.md) · 29 words
+- [N.J.S.A. 45:16A-32. License required to use title, designation](45-16A-32.md) · 40 words
+- [N.J.S.A. 45:16A-33. Licensure required for certain actions relative to gas piping](45-16A-33.md) · 50 words
+- [N.J.S.A. 45:16A-34. Licensure required to provide instruction relative to certain actions concerning gas piping](45-16A-34.md) · 46 words
+- [N.J.S.A. 45:16A-35. Licensing, other requirements to engage in business of hearth professional work contracting](45-16A-35.md) · 460 words
+- [N.J.S.A. 45:16A-36. Construction of act](45-16A-36.md) · 97 words
+- [N.J.S.A. 45:16A-37. Powers of municipality](45-16A-37.md) · 116 words
+- [N.J.S.A. 45:16A-38. Application procedure, qualifications](45-16A-38.md) · 206 words
+- [N.J.S.A. 45:16A-39. Expiration, renewal of license](45-16A-39.md) · 43 words
+- [N.J.S.A. 45:16A-40. Continuing education required for license renewal](45-16A-40.md) · 210 words
+- [N.J.S.A. 45:16A-41. Inapplicability](45-16A-41.md) · 90 words

@@ -1,0 +1,136 @@
+# N.J.S.A. 23:3
+
+New Jersey Statutes, Title 23. Fish And Game, Wild Birds And Animals, chapter 3. Code id: `us-nj/statutes`. 132 sections, 23,346 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 23:3-1. License for hunting, fishing, or trapping; penalty; exceptions](23-3-1.md) · 525 words
+- [N.J.S.A. 23:3-1a. Fees; adjustment by council, once](23-3-1a.md) · 214 words
+- [N.J.S.A. 23:3-1b. "Free fishing" days](23-3-1b.md) · 106 words
+- [N.J.S.A. 23:3-1c. Application fee for each permit, license](23-3-1c.md) · 176 words
+- [N.J.S.A. 23:3-1d. Pennsylvania fishing license holders permitted to fish in Delaware river](23-3-1d.md) · 40 words
+- [N.J.S.A. 23:3-1e. Members of New Jersey National Guard, disabled veterans exempt from certain fees](23-3-1e.md) · 198 words
+- [N.J.S.A. 23:3-1f. Certification of reduction in "hunters' and anglers' license fund" for free NG licensees](23-3-1f.md) · 91 words
+- [N.J.S.A. 23:3-1g. Fee for hunting migratory birds](23-3-1g.md) · 68 words
+- [N.J.S.A. 23:3-1.1. "All Around Sportsman License."](23-3-1.1.md) · 405 words
+- [N.J.S.A. 23:3-2. Minimum age for issuance of license; misrepresentation; penalty](23-3-2.md) · 57 words
+- [N.J.S.A. 23:3-3. Youth hunting license](23-3-3.md) · 142 words
+- [N.J.S.A. 23:3-3.1. Issuance of apprentice firearm, bow and arrow licenses](23-3-3.1.md) · 329 words
+- [N.J.S.A. 23:3-4. Types of licenses; fees](23-3-4.md) · 1,644 words
+- [N.J.S.A. 23:3-4.1. One-day license; fee](23-3-4.1.md) · 124 words
+- [N.J.S.A. 23:3-4.2. Applicants 10 or over; certificate showing completion of gun safety course](23-3-4.2.md) · 238 words
+- [N.J.S.A. 23:3-4.3. Instructors of methods of handling firearms](23-3-4.3.md) · 63 words
+- [N.J.S.A. 23:3-4.4. Forwarding of certificates](23-3-4.4.md) · 33 words
+- [N.J.S.A. 23:3-4.5. Instruction and certificate to be without charge](23-3-4.5.md) · 22 words
+- [N.J.S.A. 23:3-4.6. Application to issuance of youth hunting licenses](23-3-4.6.md) · 31 words
+- [N.J.S.A. 23:3-4.7. Conditions for issuance of firearm hunting license; fines](23-3-4.7.md) · 111 words
+- [N.J.S.A. 23:3-4.8. Effective date](23-3-4.8.md) · 9 words
+- [N.J.S.A. 23:3-4.9. Special limited fishing licenses; issuance; fee](23-3-4.9.md) · 126 words
+- [N.J.S.A. 23:3-4.10. Migrant or farm labor camp resident; issuance of license](23-3-4.10.md) · 63 words
+- [N.J.S.A. 23:3-4.11. Rifle permit; fee](23-3-4.11.md) · 136 words
+- [N.J.S.A. 23:3-5. Button or tag worn by licensee](23-3-5.md) · 30 words
+- [N.J.S.A. 23:3-6. License blanks and buttons or tags](23-3-6.md) · 73 words
+- [N.J.S.A. 23:3-7. Issuance of license and buttons or tags](23-3-7.md) · 144 words
+- [N.J.S.A. 23:3-7.1. Certificate of completion of bow and arrow safety course](23-3-7.1.md) · 161 words
+- [N.J.S.A. 23:3-7.2. Instruction agents; issuance of certificates](23-3-7.2.md) · 66 words
+- [N.J.S.A. 23:3-7.3. Forwarding certificates to division](23-3-7.3.md) · 33 words
+- [N.J.S.A. 23:3-7.4. Charge for certificate or instruction](23-3-7.4.md) · 24 words
+- [N.J.S.A. 23:3-7.5. Application to issuance of youth hunting licenses](23-3-7.5.md) · 35 words
+- [N.J.S.A. 23:3-7.6. Requirements for issuance of bow and arrow license; fines](23-3-7.6.md) · 101 words
+- [N.J.S.A. 23:3-7.7. Effective date](23-3-7.7.md) · 9 words
+- [N.J.S.A. 23:3-7.8. Trapping license; application; certificate of completion of course in trapping methods; renewal](23-3-7.8.md) · 174 words
+- [N.J.S.A. 23:3-7.9. Designation of agents to give instructions and issue certificates](23-3-7.9.md) · 50 words
+- [N.J.S.A. 23:3-7.10. Certificate; forwarding to division](23-3-7.10.md) · 24 words
+- [N.J.S.A. 23:3-7.11. No charge for certificate or instructions](23-3-7.11.md) · 22 words
+- [N.J.S.A. 23:3-7.12. Issuance of license; submission of license of previous year or certificate; obtaining under false information; penalty](23-3-7.12.md) · 100 words
+- [N.J.S.A. 23:3-8. Stubs attached to license; spoiled blanks](23-3-8.md) · 90 words
+- [N.J.S.A. 23:3-9. Monthly returns to division; retention of issuance fees](23-3-9.md) · 133 words
+- [N.J.S.A. 23:3-10. Division's monthly return to state treasurer](23-3-10.md) · 90 words
+- [N.J.S.A. 23:3-11. Disposition of fees](23-3-11.md) · 126 words
+- [N.J.S.A. 23:3-12. Hunters' and anglers' license fund](23-3-12.md) · 43 words
+- [N.J.S.A. 23:3-12.1. "Shellfisheries Management Account" established](23-3-12.1.md) · 91 words
+- [N.J.S.A. 23:3-12.2. "Oyster Resource Development Account."](23-3-12.2.md) · 270 words
+- [N.J.S.A. 23:3-13. Annual returns to division](23-3-13.md) · 62 words
+- [N.J.S.A. 23:3-14. Penalty for failure to make return or report](23-3-14.md) · 43 words
+- [N.J.S.A. 23:3-15. Failure to turn over moneys by clerk, warden or magistrate; misdemeanor](23-3-15.md) · 48 words
+- [N.J.S.A. 23:3-16. Licenses and buttons or tags to be issued promptly](23-3-16.md) · 31 words
+- [N.J.S.A. 23:3-17. Registrars of licenses](23-3-17.md) · 53 words
+- [N.J.S.A. 23:3-18. Antedating license a misdemeanor](23-3-18.md) · 14 words
+- [N.J.S.A. 23:3-19. Records open to public](23-3-19.md) · 27 words
+- [N.J.S.A. 23:3-20. Penalty for violations of article](23-3-20.md) · 206 words
+- [N.J.S.A. 23:3-21. Procuring license wrongfully; penalty](23-3-21.md) · 24 words
+- [N.J.S.A. 23:3-21.1. Pointed, metal tipped arrow, prohibition under certain circumstances](23-3-21.1.md) · 64 words
+- [N.J.S.A. 23:3-21.2. Shooting pointed, metal tipped arrow, prohibited under certain circumstances](23-3-21.2.md) · 88 words
+- [N.J.S.A. 23:3-22. Subsequent convictions; penalty](23-3-22.md) · 191 words
+- [N.J.S.A. 23:3-22.1. Appeal to council by aggrieved person](23-3-22.1.md) · 229 words
+- [N.J.S.A. 23:3-22.2. Establishment of range of costs for replacement value of animals possessed in violation of law](23-3-22.2.md) · 254 words
+- [N.J.S.A. 23:3-22.3. Remedial sportsmen education program; established](23-3-22.3.md) · 16 words
+- [N.J.S.A. 23:3-27. Penalty for killing or having certain game](23-3-27.md) · 50 words
+- [N.J.S.A. 23:3-27.1. Wild turkey permits, fee](23-3-27.1.md) · 101 words
+- [N.J.S.A. 23:3-28. Definitions](23-3-28.md) · 245 words
+- [N.J.S.A. 23:3-29. Licenses for raising, selling game birds, animals](23-3-29.md) · 651 words
+- [N.J.S.A. 23:3-31. Killing game; sale; conditions; license required](23-3-31.md) · 96 words
+- [N.J.S.A. 23:3-32. Pheasants, partridge, quail; killing, shipping, commercial shooting preserve license, conditions](23-3-32.md) · 425 words
+- [N.J.S.A. 23:3-33. Shipment of killed game; regulations](23-3-33.md) · 113 words
+- [N.J.S.A. 23:3-34. Tag fee; rules, regulations](23-3-34.md) · 178 words
+- [N.J.S.A. 23:3-36. Expiration of licenses; renewal of propagating license](23-3-36.md) · 123 words
+- [N.J.S.A. 23:3-37. License displayed; record kept; certified copy sent to board](23-3-37.md) · 200 words
+- [N.J.S.A. 23:3-38. Counterfeiting tag or seal; affixing improperly](23-3-38.md) · 54 words
+- [N.J.S.A. 23:3-39. Penalty](23-3-39.md) · 36 words
+- [N.J.S.A. 23:3-41. License to operate fishpound nets; requirement for; issuance](23-3-41.md) · 199 words
+- [N.J.S.A. 23:3-46. Use of shirred or purse seines, otter or beam trawls without license prohibited](23-3-46.md) · 65 words
+- [N.J.S.A. 23:3-47. Application for and granting of license; fee; term](23-3-47.md) · 148 words
+- [N.J.S.A. 23:3-48. Menhaden fishing excepted](23-3-48.md) · 38 words
+- [N.J.S.A. 23:3-51. License to take menhaden, prohibited takings](23-3-51.md) · 1,004 words
+- [N.J.S.A. 23:3-51.1. Rules, regulations for taking of menhaden](23-3-51.1.md) · 46 words
+- [N.J.S.A. 23:3-51.2. Definitions relative to taking of menhaden](23-3-51.2.md) · 413 words
+- [N.J.S.A. 23:3-51.3. Menhaden Landing License](23-3-51.3.md) · 1,350 words
+- [N.J.S.A. 23:3-51.4. Extension of time to renew Menhaden Landing License, Menhaden Personal Use and Limited Sale License](23-3-51.4.md) · 325 words
+- [N.J.S.A. 23:3-51.5. Transfer of license](23-3-51.5.md) · 432 words
+- [N.J.S.A. 23:3-51.6. Monthly report by licensee to commissioner](23-3-51.6.md) · 354 words
+- [N.J.S.A. 23:3-51.7. Menhaden Dealer License](23-3-51.7.md) · 368 words
+- [N.J.S.A. 23:3-51.8. Weekly report by holders of Menhaden Dealer License](23-3-51.8.md) · 316 words
+- [N.J.S.A. 23:3-51.9. Permitted removal of fish harvested](23-3-51.9.md) · 101 words
+- [N.J.S.A. 23:3-51.10. Requirements for licensees relative to littering, cleanup](23-3-51.10.md) · 281 words
+- [N.J.S.A. 23:3-51.11. Annual State menhaden catch quota](23-3-51.11.md) · 1,117 words
+- [N.J.S.A. 23:3-51.12. "Menhaden Marine Fisheries Management Account."](23-3-51.12.md) · 164 words
+- [N.J.S.A. 23:3-51.13. Violations, penalties](23-3-51.13.md) · 349 words
+- [N.J.S.A. 23:3-51.14. Compliance with instructions, signals of law enforcement officer](23-3-51.14.md) · 80 words
+- [N.J.S.A. 23:3-51.15. Modifications of requirements by commissioner](23-3-51.15.md) · 299 words
+- [N.J.S.A. 23:3-51.16. Menhaden Personal Use and Limited Sale License](23-3-51.16.md) · 581 words
+- [N.J.S.A. 23:3-51.17. Review of applicable laws, rules, regulations concerning menhaden](23-3-51.17.md) · 97 words
+- [N.J.S.A. 23:3-51.18. Reporting procedures and methods](23-3-51.18.md) · 161 words
+- [N.J.S.A. 23:3-52. Fee](23-3-52.md) · 376 words
+- [N.J.S.A. 23:3-54. Issuance of permit to take carp and suckers](23-3-54.md) · 113 words
+- [N.J.S.A. 23:3-55. Issuance of permit to take suckers, catfish, carp and eels](23-3-55.md) · 164 words
+- [N.J.S.A. 23:3-56. Penalty for noncompliance](23-3-56.md) · 46 words
+- [N.J.S.A. 23:3-56.1. Limited deer license, fees; exemption](23-3-56.1.md) · 504 words
+- [N.J.S.A. 23:3-56.2. Possession, transfer and display of license; violations; penalty](23-3-56.2.md) · 136 words
+- [N.J.S.A. 23:3-57. "Special trout fishing stamp."](23-3-57.md) · 158 words
+- [N.J.S.A. 23:3-58. Form and issuance of stamps](23-3-58.md) · 40 words
+- [N.J.S.A. 23:3-59. Fee for trout stamps](23-3-59.md) · 58 words
+- [N.J.S.A. 23:3-60. Altering or changing stamp](23-3-60.md) · 82 words
+- [N.J.S.A. 23:3-61. Effective date](23-3-61.md) · 13 words
+- [N.J.S.A. 23:3-61.1. "Special pheasant and quail stamp."](23-3-61.1.md) · 155 words
+- [N.J.S.A. 23:3-61.2. Special pheasant and quail stamp; privileges of holder; procurement; signature of owner](23-3-61.2.md) · 104 words
+- [N.J.S.A. 23:3-61.3. Fee for pheasant and quail stamps](23-3-61.3.md) · 52 words
+- [N.J.S.A. 23:3-61.4. Violations; penalty](23-3-61.4.md) · 95 words
+- [N.J.S.A. 23:3-62. Fishing preserve waters defined](23-3-62.md) · 104 words
+- [N.J.S.A. 23:3-63. Fishing preserve license](23-3-63.md) · 303 words
+- [N.J.S.A. 23:3-64. Taking of fish by licensee](23-3-64.md) · 45 words
+- [N.J.S.A. 23:3-65. Sale of fish by licensee or taking of fish by non-licensee](23-3-65.md) · 181 words
+- [N.J.S.A. 23:3-66. Tagging of fish, fee](23-3-66.md) · 205 words
+- [N.J.S.A. 23:3-67. Records; inspection; annual report](23-3-67.md) · 68 words
+- [N.J.S.A. 23:3-68. Use of toxins in licensed waters](23-3-68.md) · 46 words
+- [N.J.S.A. 23:3-69. Application of act](23-3-69.md) · 48 words
+- [N.J.S.A. 23:3-70. Rules and regulations by division](23-3-70.md) · 42 words
+- [N.J.S.A. 23:3-71. Violations; penalty](23-3-71.md) · 29 words
+- [N.J.S.A. 23:3-72. Necessity; fee](23-3-72.md) · 107 words
+- [N.J.S.A. 23:3-73. Rules and regulations](23-3-73.md) · 75 words
+- [N.J.S.A. 23:3-74. Violations; penalty](23-3-74.md) · 55 words
+- [N.J.S.A. 23:3-75. Short title](23-3-75.md) · 16 words
+- [N.J.S.A. 23:3-76. New Jersey Waterfowl Stamp](23-3-76.md) · 176 words
+- [N.J.S.A. 23:3-77. Procurement; fee for New Jersey Waterfowl Stamp](23-3-77.md) · 160 words
+- [N.J.S.A. 23:3-77.1. Annual fee adjustment](23-3-77.1.md) · 72 words
+- [N.J.S.A. 23:3-78. Design and form of stamp; rules and regulations](23-3-78.md) · 131 words
+- [N.J.S.A. 23:3-79. New Jersey Waterfowl Stamp Account](23-3-79.md) · 275 words
+- [N.J.S.A. 23:3-80. Violations; penalties; enforcement](23-3-80.md) · 111 words
+- [N.J.S.A. 23:3-81. Migratory waterfowl advisory committee](23-3-81.md) · 251 words

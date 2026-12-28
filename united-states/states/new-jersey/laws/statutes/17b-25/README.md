@@ -1,0 +1,54 @@
+# N.J.S.A. 17B:25
+
+New Jersey Statutes, Title 17B. Insurance, chapter 25. Code id: `us-nj/statutes`. 50 sections, 22,255 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17B:25-1. "Industrial life insurance" ; definition](17B-25-1.md) · 66 words
+- [N.J.S.A. 17B:25-2. Standard provisions required](17B-25-2.md) · 280 words
+- [N.J.S.A. 17B:25-2.1. Cancellation of policy within 10 days after receipt](17B-25-2.1.md) · 96 words
+- [N.J.S.A. 17B:25-3. Grace period](17B-25-3.md) · 158 words
+- [N.J.S.A. 17B:25-4. Incontestability](17B-25-4.md) · 76 words
+- [N.J.S.A. 17B:25-5. Entire contract](17B-25-5.md) · 60 words
+- [N.J.S.A. 17B:25-6. Misstatement of age](17B-25-6.md) · 54 words
+- [N.J.S.A. 17B:25-7. Dividends](17B-25-7.md) · 334 words
+- [N.J.S.A. 17B:25-8. Policy loan](17B-25-8.md) · 354 words
+- [N.J.S.A. 17B:25-9. Reinstatement](17B-25-9.md) · 118 words
+- [N.J.S.A. 17B:25-10. Payment of premiums](17B-25-10.md) · 11 words
+- [N.J.S.A. 17B:25-10.1. Notice mailed to holders of life insurance policy](17B-25-10.1.md) · 84 words
+- [N.J.S.A. 17B:25-11. Payment of claims](17B-25-11.md) · 525 words
+- [N.J.S.A. 17B:25-12. Beneficiary; industrial policies](17B-25-12.md) · 275 words
+- [N.J.S.A. 17B:25-13. Nonforfeiture benefits and cash surrender values](17B-25-13.md) · 20 words
+- [N.J.S.A. 17B:25-14. Title](17B-25-14.md) · 11 words
+- [N.J.S.A. 17B:25-15. Provision prohibited](17B-25-15.md) · 37 words
+- [N.J.S.A. 17B:25-16. Excluded or restricted coverage](17B-25-16.md) · 64 words
+- [N.J.S.A. 17B:25-17. Incontestability; limitation of liability after reinstatement](17B-25-17.md) · 95 words
+- [N.J.S.A. 17B:25-18. Filing of forms](17B-25-18.md) · 378 words
+- [N.J.S.A. 17B:25-18.1. Life, health insurance policy, contract; compliance](17B-25-18.1.md) · 205 words
+- [N.J.S.A. 17B:25-18.2. Filing of policy, contract or related form](17B-25-18.2.md) · 844 words
+- [N.J.S.A. 17B:25-18.3. Policies, contract forms; certification memorandums; exceptions](17B-25-18.3.md) · 939 words
+- [N.J.S.A. 17B:25-18.4. Filing of certain forms of life insurance approved in other states](17B-25-18.4.md) · 863 words
+- [N.J.S.A. 17B:25-18.5. Certain actions taken by department employees to result in termination](17B-25-18.5.md) · 131 words
+- [N.J.S.A. 17B:25-19. Standard nonforfeiture law for life insurance](17B-25-19.md) · 5,712 words
+- [N.J.S.A. 17B:25-20. Standard nonforfeiture law for individual deferred annuities](17B-25-20.md) · 3,735 words
+- [N.J.S.A. 17B:25-20.1. Supersedure of standard nonforfeiture law, certain](17B-25-20.1.md) · 91 words
+- [N.J.S.A. 17B:25-21. Short title](17B-25-21.md) · 20 words
+- [N.J.S.A. 17B:25-22. Inapplicability of act](17B-25-22.md) · 116 words
+- [N.J.S.A. 17B:25-23. Required provisions for contract of annuity](17B-25-23.md) · 505 words
+- [N.J.S.A. 17B:25-24. Minimum values](17B-25-24.md) · 603 words
+- [N.J.S.A. 17B:25-25. Paid-up annuity benefit](17B-25-25.md) · 66 words
+- [N.J.S.A. 17B:25-26. Cash surrender benefits, determination of present value](17B-25-26.md) · 180 words
+- [N.J.S.A. 17B:25-27. Determination of present value](17B-25-27.md) · 191 words
+- [N.J.S.A. 17B:25-28. Determination of benefits](17B-25-28.md) · 677 words
+- [N.J.S.A. 17B:25-29. Notice of benefits not provided in contract](17B-25-29.md) · 49 words
+- [N.J.S.A. 17B:25-30. Benefits allowance for lapse of time and payments beyond schedule](17B-25-30.md) · 61 words
+- [N.J.S.A. 17B:25-31. Minimum nonforfeiture benefits](17B-25-31.md) · 189 words
+- [N.J.S.A. 17B:25-32. Rules](17B-25-32.md) · 28 words
+- [N.J.S.A. 17B:25-33. Effective date, applicability](17B-25-33.md) · 133 words
+- [N.J.S.A. 17B:25-34. Findings, declarations relative to certain annuity products](17B-25-34.md) · 97 words
+- [N.J.S.A. 17B:25-35. Definitions relative to certain annuity products](17B-25-35.md) · 508 words
+- [N.J.S.A. 17B:25-36. Use of certain terms regulated; exceptions](17B-25-36.md) · 719 words
+- [N.J.S.A. 17B:25-37. Certain annuities excluded; annuities buyer's guide; annuity contract disclosure statement](17B-25-37.md) · 965 words
+- [N.J.S.A. 17B:25-38. Certain annuities excluded, information recorded; determination as to suitability of annuity for consumer; system of supervision](17B-25-38.md) · 945 words
+- [N.J.S.A. 17B:25-39. Cancellation provision for certain annuities](17B-25-39.md) · 129 words
+- [N.J.S.A. 17B:25-40. Certain annuities excluded; report to owner](17B-25-40.md) · 234 words
+- [N.J.S.A. 17B:25-41. Collection, maintenance of information](17B-25-41.md) · 35 words
+- [N.J.S.A. 17B:25-42. Violations, penalties](17B-25-42.md) · 189 words

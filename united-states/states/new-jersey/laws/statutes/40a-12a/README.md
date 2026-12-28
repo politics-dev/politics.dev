@@ -1,0 +1,106 @@
+# N.J.S.A. 40A:12A
+
+New Jersey Statutes, Title 40A. Municipalities And Counties, chapter 12A. Code id: `us-nj/statutes`. 102 sections, 36,692 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40A:12A-1. Short title](40A-12A-1.md) · 17 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-2. Findings, determinations, declarations](40A-12A-2.md) · 221 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-3. Definitions](40A-12A-3.md) · 1,475 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-4. Powers of municipality, planning board](40A-12A-4.md) · 526 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-4.1. Affordable housing units required for tax abatement, certain](40A-12A-4.1.md) · 119 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-4.2. Guidelines for tax abatement relative to affordable housing](40A-12A-4.2.md) · 141 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-5. Determination of need for redevelopment](40A-12A-5.md) · 653 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-6. Investigation for determination as redevelopment area, public hearing, notice](40A-12A-6.md) · 1,557 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-7. Adoption of redevelopment plan](40A-12A-7.md) · 1,127 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-8. Effectuation of development plan](40A-12A-8.md) · 719 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-9. Agreements with redevelopers](40A-12A-9.md) · 308 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-10. Relocation of public utility facilities](40A-12A-10.md) · 301 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-11. Creation of municipal redevelopment agency](40A-12A-11.md) · 818 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-11.1. Findings, declarations relative to municipal redevelopment agencies; additional commissioners, certain](40A-12A-11.1.md) · 517 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-12. Executive director of redevelopment agency](40A-12A-12.md) · 293 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-13. Submission of applications](40A-12A-13.md) · 63 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-14. Conditions for determination of need for rehabilitation](40A-12A-14.md) · 723 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-15. Implementation of redevelopment plan](40A-12A-15.md) · 183 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-16. Powers of municipality, county, housing authority](40A-12A-16.md) · 422 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-17. Creation of housing authority](40A-12A-17.md) · 1,110 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-17.1. Housing choice vouchers, homeownership assistance](40A-12A-17.1.md) · 139 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-17.2. Regulations](40A-12A-17.2.md) · 83 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-18. Executive director of housing authority](40A-12A-18.md) · 531 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-18.1. Certain qualification for employment as executive director](40A-12A-18.1.md) · 154 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-19. Management, operation of housing projects](40A-12A-19.md) · 452 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-20. Rules, regulations concerning admission to housing project; publishing of notice relative to waiting list](40A-12A-20.md) · 177 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-20.1. Rules, regulations](40A-12A-20.1.md) · 97 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-20.2. Definitions relative to affordable housing occupancy preferences](40A-12A-20.2.md) · 269 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-21. Municipal housing authority may act as redevelopment entity](40A-12A-21.md) · 154 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-22. Powers of municipality, county, redevelopment agency, housing authority, land bank entity](40A-12A-22.md) · 988 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-22.1. Definitions relative to criminal history background checks for local housing authority employees](40A-12A-22.1.md) · 59 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-22.2. Criminal history background checks on applicants for employment with local housing authorities](40A-12A-22.2.md) · 347 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-22.3. Information submitted by applicant; consent; cost](40A-12A-22.3.md) · 141 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-22.4. Notification to applicant; appeal; maintenance of information](40A-12A-22.4.md) · 225 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-23. Agencies, authorities subject to existing laws](40A-12A-23.md) · 47 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-24. Dissolution of redevelopment agency, housing authority](40A-12A-24.md) · 65 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-25. Expenditures of agency, authority](40A-12A-25.md) · 46 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-26. Financial reports by redevelopment entity](40A-12A-26.md) · 82 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-27. Oversight of governing body over redevelopment agency](40A-12A-27.md) · 190 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-28. No ordinance, resolution adopted by initiative, referendum](40A-12A-28.md) · 31 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-29. Issuance of bonds, notes](40A-12A-29.md) · 334 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-30. Power of redevelopment entity to issue bonds, notes](40A-12A-30.md) · 777 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-31. Provisions of bond resolution](40A-12A-31.md) · 735 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-32. Appointment of trustee for bondholders](40A-12A-32.md) · 565 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-33. Appointment of receiver](40A-12A-33.md) · 268 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-34. Property exempt from levy, sale](40A-12A-34.md) · 83 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-35. Investment in bonds](40A-12A-35.md) · 111 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-36. Projects, properties declared public property](40A-12A-36.md) · 148 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-37. Municipality, county may incur indebtedness to aid housing authority, redevelopment entity](40A-12A-37.md) · 1,408 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-38. Cooperation with other public body](40A-12A-38.md) · 36 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-39. Powers of public body in aiding, cooperating with projects](40A-12A-39.md) · 514 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-40. Payment in lieu of taxes](40A-12A-40.md) · 94 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-41. Donations, capital grants](40A-12A-41.md) · 78 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-42. Creation of advisory council](40A-12A-42.md) · 18 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-43. Submission of annual report](40A-12A-43.md) · 68 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-44. Duties, authority of commissioner](40A-12A-44.md) · 62 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-45. Standards for course of study for executive directors](40A-12A-45.md) · 215 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-46. Completion of course of study by incumbent members, executive directors](40A-12A-46.md) · 311 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-47. Completion by executive directors of course of study](40A-12A-47.md) · 95 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-48. Waiving of course requirements](40A-12A-48.md) · 146 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-49. Rules, regulations](40A-12A-49.md) · 39 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-50. Findings, declarations relative to landfill reclamation improvement districts](40A-12A-50.md) · 750 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-50a. "Large Site Landfill Reclamation and Improvement Law"](40A-12A-50a.md) · 26 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-51. Definitions used in C.40A:12A-50 et seq](40A-12A-51.md) · 721 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-52. Creation of landfill reclamation improvement districts permitted](40A-12A-52.md) · 169 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-53. Adoption of ordinance to levy, collect franchise assessment; purposes](40A-12A-53.md) · 666 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-53.1. Powers of municipality adopting franchise assessment ordinance](40A-12A-53.1.md) · 435 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-54. Appropriation of franchise assessments; apportionment of retained amount](40A-12A-54.md) · 104 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-56. Provision for tax abatement, payments in lieu of taxes; special assessments](40A-12A-56.md) · 642 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-57. Application for issuance of negotiable bonds, obligations secured by payments in lieu of taxes, special assessments](40A-12A-57.md) · 873 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-58. Payments in lieu of taxes continuous lien; recording of ordinance; termination of lien](40A-12A-58.md) · 575 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-59. Payment in lieu of taxes may be secured by mortgage](40A-12A-59.md) · 138 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-60. Bonds exempt from taxation; exceptions](40A-12A-60.md) · 79 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-61. Pledge, covenant, agreement with bond holders](40A-12A-61.md) · 128 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-62. Severability](40A-12A-62.md) · 115 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-63. Bonds, notes, obligations presumed fully authorized, issued](40A-12A-63.md) · 44 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-64. Short title](40A-12A-64.md) · 25 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-65. Definitions relative to the "Redevelopment Area Bond Financing Law."](40A-12A-65.md) · 1,396 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-66. Tax abatement, payment in lieu of taxes within redevelopment area; special assessments](40A-12A-66.md) · 949 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-67. Issuance of bonds by municipality](40A-12A-67.md) · 2,096 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-68. Payments in lieu of taxes constitute lien](40A-12A-68.md) · 692 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-69. Payment secured by mortgage](40A-12A-69.md) · 139 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-70. Bonds exempt from taxation](40A-12A-70.md) · 88 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-71. Covenant, agreement with bondholders](40A-12A-71.md) · 145 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-72. Severability](40A-12A-72.md) · 142 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-73. Bond resolution, ordinance, filing for public inspection](40A-12A-73.md) · 358 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-74. Short title](40A-12A-74.md) · 25 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-75. Findings, declarations relative to municipal land banking and online mapping](40A-12A-75.md) · 365 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-76. Definitions relative to municipal land banking and online mapping](40A-12A-76.md) · 340 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-77. Agreement with redevelopment entity](40A-12A-77.md) · 67 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-78. Responsibilities of land bank entity](40A-12A-78.md) · 562 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-79. Land bank entity to act on behalf of municipality](40A-12A-79.md) · 160 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-80. Authority of land bank entity to hold properties in trust; disposition of tax liens](40A-12A-80.md) · 304 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-81. Powers of redevelopment entity](40A-12A-81.md) · 189 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-82. Terms, conditions for conveyance](40A-12A-82.md) · 53 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-83. Modifications of land banking agreement](40A-12A-83.md) · 56 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-84. Community advisory board](40A-12A-84.md) · 513 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-85. Annual report](40A-12A-85.md) · 45 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-86. Exemption from property taxation](40A-12A-86.md) · 106 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-87. Termination of land banking agreement](40A-12A-87.md) · 276 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-88. Land bank entity may act for more than one municipality](40A-12A-88.md) · 38 words · featured: Local Redevelopment and Housing Law
+- [N.J.S.A. 40A:12A-89. Payments to municipality](40A-12A-89.md) · 423 words · featured: Local Redevelopment and Housing Law

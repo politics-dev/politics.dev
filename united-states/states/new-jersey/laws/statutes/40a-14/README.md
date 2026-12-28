@@ -1,0 +1,302 @@
+# N.J.S.A. 40A:14
+
+New Jersey Statutes, Title 40A. Municipalities And Counties, chapter 14. Code id: `us-nj/statutes`. 298 sections, 62,588 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40A:14-1. County fire marshal; appointment; salary](40A-14-1.md) · 304 words
+- [N.J.S.A. 40A:14-1.1. Creation of arson investigation unit](40A-14-1.1.md) · 266 words
+- [N.J.S.A. 40A:14-2. County fire marshal; powers and duties](40A-14-2.md) · 456 words
+- [N.J.S.A. 40A:14-3. Acting county fire marshal](40A-14-3.md) · 83 words
+- [N.J.S.A. 40A:14-6. County fire marshal's powers not to conflict](40A-14-6.md) · 72 words
+- [N.J.S.A. 40A:14-7. Creation and establishment of fire departments and forces](40A-14-7.md) · 84 words
+- [N.J.S.A. 40A:14-7.1. Arson investigation unit](40A-14-7.1.md) · 254 words
+- [N.J.S.A. 40A:14-9. General qualifications of members; temporary appointments; absences from duty](40A-14-9.md) · 377 words
+- [N.J.S.A. 40A:14-9.1. Requirement of residency in municipality; prohibition](40A-14-9.1.md) · 84 words
+- [N.J.S.A. 40A:14-9.2. Municipalities wherein civil service operative; residency requirements](40A-14-9.2.md) · 62 words
+- [N.J.S.A. 40A:14-9.4. Promotions; preference to resident](40A-14-9.4.md) · 107 words
+- [N.J.S.A. 40A:14-9.6. Municipalities without civil service; promotions; preference to resident](40A-14-9.6.md) · 97 words
+- [N.J.S.A. 40A:14-9.7. Continuance in service; persons appointed under repealed acts; non-observance of residency requirements](40A-14-9.7.md) · 60 words
+- [N.J.S.A. 40A:14-9.8. Residency in state; requirement for employment](40A-14-9.8.md) · 62 words
+- [N.J.S.A. 40A:14-9.9. Appointments to municipal fire department, force of certain firefighters](40A-14-9.9.md) · 313 words
+- [N.J.S.A. 40A:14-10.1. Residence requirements for persons discharged or released from the military service](40A-14-10.1.md) · 242 words
+- [N.J.S.A. 40A:14-10.1a. Fire departments; priority of eligibility for initial appointment; preference, certain](40A-14-10.1a.md) · 517 words
+- [N.J.S.A. 40A:14-12. Age requirements for members](40A-14-12.md) · 184 words
+- [N.J.S.A. 40A:14-12.1. Fire signal system repairman or lineman; appointment to uniformed firefighting position](40A-14-12.1.md) · 94 words
+- [N.J.S.A. 40A:14-12.2. Rights and benefits of appointees](40A-14-12.2.md) · 28 words
+- [N.J.S.A. 40A:14-12.3. Membership in retirement system](40A-14-12.3.md) · 62 words
+- [N.J.S.A. 40A:14-12.4. Appointment of firefighters under certain circumstances](40A-14-12.4.md) · 126 words
+- [N.J.S.A. 40A:14-13. Appointment of temporary members and officers; termination of temporary employment](40A-14-13.md) · 175 words
+- [N.J.S.A. 40A:14-14. Delay in qualifying because of military service](40A-14-14.md) · 139 words
+- [N.J.S.A. 40A:14-15. Temporary vacancy due to military service](40A-14-15.md) · 87 words
+- [N.J.S.A. 40A:14-16. Leaves of absence with pay to certain members and officers](40A-14-16.md) · 62 words
+- [N.J.S.A. 40A:14-16.1. Policy addressing job-related issues of pregnant members of paid or part-time fire departments](40A-14-16.1.md) · 157 words
+- [N.J.S.A. 40A:14-17. Indeterminate terms of office](40A-14-17.md) · 43 words
+- [N.J.S.A. 40A:14-18. Minimum salary for firemen in municipalities located in counties other than of the first or second class](40A-14-18.md) · 48 words
+- [N.J.S.A. 40A:14-19. Suspension and removal of members and officers](40A-14-19.md) · 203 words
+- [N.J.S.A. 40A:14-19.1. Definitions relative to certain firefighter retirement procedures for certain injured firefighters](40A-14-19.1.md) · 319 words
+- [N.J.S.A. 40A:14-20. Hearings](40A-14-20.md) · 56 words
+- [N.J.S.A. 40A:14-21. Suspension pending hearing; commencement of hearing](40A-14-21.md) · 75 words
+- [N.J.S.A. 40A:14-22. Review of disciplinary conviction, arbitration in non-civil service municipality by member, officer of fire department](40A-14-22.md) · 273 words
+- [N.J.S.A. 40A:14-23. Judicially determined illegal suspension or dismissal; member or officer entitled to recover salary; proviso](40A-14-23.md) · 75 words
+- [N.J.S.A. 40A:14-24. Chaplains](40A-14-24.md) · 222 words
+- [N.J.S.A. 40A:14-25. Decrease of force for reasons of economy](40A-14-25.md) · 150 words
+- [N.J.S.A. 40A:14-26. Emergency assistance for fire and police protection from other municipality; payment; rights in event of casualty or death](40A-14-26.md) · 403 words
+- [N.J.S.A. 40A:14-27. Special compensation for permanently disabled members or officers](40A-14-27.md) · 157 words
+- [N.J.S.A. 40A:14-28. Defense for members or officers in any action or legal proceeding arising out of or incidental to performance of duties](40A-14-28.md) · 158 words
+- [N.J.S.A. 40A:14-28.1. Applicability of "45-day" rule for violation of internal rules to paid members of fire departments](40A-14-28.1.md) · 235 words
+- [N.J.S.A. 40A:14-29. Promotion of members and officers in certain municipalities](40A-14-29.md) · 74 words
+- [N.J.S.A. 40A:14-30. Removal from fire hazards of tangible personal property; custody; arrest of offenders](40A-14-30.md) · 109 words
+- [N.J.S.A. 40A:14-31. Transfer of a fire patrol to a municipality](40A-14-31.md) · 260 words
+- [N.J.S.A. 40A:14-32. Use of fire fighting equipment by training organizations](40A-14-32.md) · 57 words
+- [N.J.S.A. 40A:14-33. Municipality may contribute money for general purposes of incorporated volunteer fire department](40A-14-33.md) · 58 words
+- [N.J.S.A. 40A:14-34. Municipal appropriations to fire companies](40A-14-34.md) · 267 words
+- [N.J.S.A. 40A:14-35. Fire protection from adjoining municipality](40A-14-35.md) · 139 words
+- [N.J.S.A. 40A:14-36. Compensation for losses sustained by volunteer firemen](40A-14-36.md) · 50 words
+- [N.J.S.A. 40A:14-37. Volunteer firefighters' life insurance](40A-14-37.md) · 308 words
+- [N.J.S.A. 40A:14-38. Board of commissioners may continue insurance for volunteer firemen](40A-14-38.md) · 291 words
+- [N.J.S.A. 40A:14-39. Other compensation not to affect eligibility to receive insurance benefits](40A-14-39.md) · 45 words
+- [N.J.S.A. 40A:14-41. Conversion of volunteer to paid fire department; referendum](40A-14-41.md) · 370 words
+- [N.J.S.A. 40A:14-42. Appointment of volunteer firemen or other persons to paid positions](40A-14-42.md) · 121 words
+- [N.J.S.A. 40A:14-43. Appointment of volunteer firemen or other persons to newly established paid fire department](40A-14-43.md) · 118 words
+- [N.J.S.A. 40A:14-44. Appointment of volunteer firemen or other persons to a part-paid fire department](40A-14-44.md) · 115 words
+- [N.J.S.A. 40A:14-45. Service credits and conditions upon appointments to paid or part-paid fire departments](40A-14-45.md) · 146 words
+- [N.J.S.A. 40A:14-46. Two-platoon system in certain municipalities having a paid fire department and force](40A-14-46.md) · 48 words
+- [N.J.S.A. 40A:14-47. Two-platoon system for fire department in certain municipalities; establishment; referendum](40A-14-47.md) · 449 words
+- [N.J.S.A. 40A:14-48. Two-platoon system for fire department in cities of the first class; emergency service; compensatory time off](40A-14-48.md) · 224 words
+- [N.J.S.A. 40A:14-49. Fifty-six hour week for members and officers; referendum](40A-14-49.md) · 303 words
+- [N.J.S.A. 40A:14-50. Certain emergency service and compensation](40A-14-50.md) · 231 words
+- [N.J.S.A. 40A:14-51. Emergency service; compensatory time off](40A-14-51.md) · 79 words
+- [N.J.S.A. 40A:14-52. Schedule of hours of actual duty](40A-14-52.md) · 101 words
+- [N.J.S.A. 40A:14-53. Traffic regulations in fire areas](40A-14-53.md) · 38 words
+- [N.J.S.A. 40A:14-54. Firemen in the performance of their duties to have powers of police officers](40A-14-54.md) · 40 words
+- [N.J.S.A. 40A:14-54.1. Authority at scene of fire of fire official in charge of supervision or direction of operations](40A-14-54.1.md) · 161 words
+- [N.J.S.A. 40A:14-55. Definitions relating to fire departments and exempt firemen](40A-14-55.md) · 190 words
+- [N.J.S.A. 40A:14-56. Exempt fireman certificate; eligibility](40A-14-56.md) · 344 words
+- [N.J.S.A. 40A:14-57. Verified list of nonexempt members to be filed with municipal clerk](40A-14-57.md) · 48 words
+- [N.J.S.A. 40A:14-58. Members of volunteer fire company on disbandment entitled to exempt fireman certificates](40A-14-58.md) · 44 words
+- [N.J.S.A. 40A:14-59. Issuance of exempt fireman certificates](40A-14-59.md) · 248 words
+- [N.J.S.A. 40A:14-60. Tenure of exempt firemen in office, position or employment of State, county, municipality, school board or board of education; removal upon charges after hearing](40A-14-60.md) · 196 words
+- [N.J.S.A. 40A:14-61. Exempt firemen entitled to certain rights, privileges or benefits](40A-14-61.md) · 85 words
+- [N.J.S.A. 40A:14-62. Tenure of exempt fireman in office, position or employment of intermunicipal commissions](40A-14-62.md) · 142 words
+- [N.J.S.A. 40A:14-63. Office or position held by an exempt fireman not to be abolished or changed or emoluments reduced to terminate services](40A-14-63.md) · 55 words
+- [N.J.S.A. 40A:14-64. Tenure in office held by an exempt fireman](40A-14-64.md) · 148 words
+- [N.J.S.A. 40A:14-65. Office not to be abolished for economy reasons or otherwise to terminate services of an exempt fireman having tenure; exceptions](40A-14-65.md) · 90 words
+- [N.J.S.A. 40A:14-67. Intermunicipal fire departments and forces](40A-14-67.md) · 94 words
+- [N.J.S.A. 40A:14-68. Contracts with volunteer fire companies; member holding public office](40A-14-68.md) · 200 words
+- [N.J.S.A. 40A:14-70. Fire district designation; procedure; election of commissioners](40A-14-70.md) · 1,018 words
+- [N.J.S.A. 40A:14-70.1. Establishment of a volunteer fire company within a fire district; contract with volunteer fire company outside fire district](40A-14-70.1.md) · 257 words
+- [N.J.S.A. 40A:14-70.2. Fire district to maintain Internet website, webpage; contents](40A-14-70.2.md) · 393 words
+- [N.J.S.A. 40A:14-71. Nominating petitions](40A-14-71.md) · 645 words
+- [N.J.S.A. 40A:14-72. Fire district elections](40A-14-72.md) · 623 words
+- [N.J.S.A. 40A:14-72.1. Moving date of election for fire district; revision of boundary lines](40A-14-72.1.md) · 807 words
+- [N.J.S.A. 40A:14-72.2. Rules, regulations](40A-14-72.2.md) · 48 words
+- [N.J.S.A. 40A:14-73. Form of ballot](40A-14-73.md) · 465 words
+- [N.J.S.A. 40A:14-74. Elections; notice; publication; eligibility of voters](40A-14-74.md) · 44 words
+- [N.J.S.A. 40A:14-75. Use of voting machines](40A-14-75.md) · 166 words
+- [N.J.S.A. 40A:14-76. Polls, hours](40A-14-76.md) · 131 words
+- [N.J.S.A. 40A:14-77. Manner of conducting elections](40A-14-77.md) · 115 words
+- [N.J.S.A. 40A:14-78. Appropriations, other matters to be voted upon, form of question](40A-14-78.md) · 145 words
+- [N.J.S.A. 40A:14-78.1. Fire district budget; time of introduction; public hearing; notice](40A-14-78.1.md) · 140 words
+- [N.J.S.A. 40A:14-78.2. Adoption of fire district budget, hearing](40A-14-78.2.md) · 240 words
+- [N.J.S.A. 40A:14-78.3. Amendments; hearing; notice](40A-14-78.3.md) · 136 words
+- [N.J.S.A. 40A:14-78.4. Adoption of budget; time; advertisement](40A-14-78.4.md) · 77 words
+- [N.J.S.A. 40A:14-78.5. Adoption of budget amendments](40A-14-78.5.md) · 461 words
+- [N.J.S.A. 40A:14-78.6. Fire district budget to provide separate sections](40A-14-78.6.md) · 76 words
+- [N.J.S.A. 40A:14-78.7. Separate items in operating appropriations section](40A-14-78.7.md) · 69 words
+- [N.J.S.A. 40A:14-78.8. Separate items in fire district budget](40A-14-78.8.md) · 167 words
+- [N.J.S.A. 40A:14-78.9. Transfer of appropriations between items](40A-14-78.9.md) · 136 words
+- [N.J.S.A. 40A:14-78.10. Reserve item transfers](40A-14-78.10.md) · 135 words
+- [N.J.S.A. 40A:14-78.11. Emergency appropriations](40A-14-78.11.md) · 82 words
+- [N.J.S.A. 40A:14-78.12. 3% limit](40A-14-78.12.md) · 33 words
+- [N.J.S.A. 40A:14-78.13. Emergency appropriation resolution](40A-14-78.13.md) · 119 words
+- [N.J.S.A. 40A:14-78.14. Deferred charge](40A-14-78.14.md) · 65 words
+- [N.J.S.A. 40A:14-78.15. Financing of emergency appropriation](40A-14-78.15.md) · 36 words
+- [N.J.S.A. 40A:14-78.16. Fiscal year](40A-14-78.16.md) · 123 words
+- [N.J.S.A. 40A:14-78.17. Temporary budget](40A-14-78.17.md) · 137 words
+- [N.J.S.A. 40A:14-79. Tax assessment; tax due](40A-14-79.md) · 456 words
+- [N.J.S.A. 40A:14-80. Borrowing money in anticipation of revenue](40A-14-80.md) · 92 words
+- [N.J.S.A. 40A:14-81. Board of fire commissioners; general powers](40A-14-81.md) · 65 words
+- [N.J.S.A. 40A:14-81.1. Fire districts; paid positions; establishment; resolution; procedure for passage; publication](40A-14-81.1.md) · 442 words
+- [N.J.S.A. 40A:14-81.2. Qualifications for appointment to paid position](40A-14-81.2.md) · 302 words
+- [N.J.S.A. 40A:14-81.3. Supervisory authority](40A-14-81.3.md) · 31 words
+- [N.J.S.A. 40A:14-81.4. Employees and volunteer firemen; reimbursement for expenses and losses](40A-14-81.4.md) · 48 words
+- [N.J.S.A. 40A:14-81.5. Travel expenses; advances](40A-14-81.5.md) · 104 words
+- [N.J.S.A. 40A:14-82. Limitation of average hours of duty for uniformed members of fire district fire departments](40A-14-82.md) · 319 words
+- [N.J.S.A. 40A:14-83. Leasing space in building of fire district](40A-14-83.md) · 30 words
+- [N.J.S.A. 40A:14-84. Revenue for the district, purposes, limitations; meetings](40A-14-84.md) · 725 words
+- [N.J.S.A. 40A:14-85. Acquisition of property, equipment by fire district](40A-14-85.md) · 332 words
+- [N.J.S.A. 40A:14-85.1. Appropriations by fire districts](40A-14-85.1.md) · 50 words
+- [N.J.S.A. 40A:14-86. Voting on bond issue of fire district; issuance and sale](40A-14-86.md) · 236 words
+- [N.J.S.A. 40A:14-86.1. Fire district bonds; bond anticipation notes](40A-14-86.1.md) · 356 words
+- [N.J.S.A. 40A:14-87. Payments of interest and principal; inclusion in budget; borrowing to pay](40A-14-87.md) · 112 words
+- [N.J.S.A. 40A:14-88. Compensation for members of boards of fire commissioners](40A-14-88.md) · 52 words
+- [N.J.S.A. 40A:14-89. Fire district treasurer, custodian of money; bond; annual audit](40A-14-89.md) · 138 words
+- [N.J.S.A. 40A:14-90. Enlargement of fire district](40A-14-90.md) · 198 words
+- [N.J.S.A. 40A:14-90.1. Consolidation of fire districts by two or more municipalities](40A-14-90.1.md) · 540 words
+- [N.J.S.A. 40A:14-90.2. Consolidation of fire districts within municipality](40A-14-90.2.md) · 506 words
+- [N.J.S.A. 40A:14-91. Dissolution of fire district](40A-14-91.md) · 144 words
+- [N.J.S.A. 40A:14-92. Cancellation of taxes or refunds on dissolution of fire district](40A-14-92.md) · 74 words
+- [N.J.S.A. 40A:14-93. Illegally created fire district; abatements or refunds](40A-14-93.md) · 80 words
+- [N.J.S.A. 40A:14-94. Formation of new municipalities; abolition of fire district; apportionment of assets and liabilities](40A-14-94.md) · 270 words
+- [N.J.S.A. 40A:14-95. Establishment of Junior Firefighters' Auxiliary](40A-14-95.md) · 116 words
+- [N.J.S.A. 40A:14-96. Membership requirements for Junior Firefighters' Auxiliary](40A-14-96.md) · 156 words
+- [N.J.S.A. 40A:14-97. Insurance coverage for members](40A-14-97.md) · 48 words
+- [N.J.S.A. 40A:14-98. Rules, regulations governing the Junior Firefighters' Auxiliary](40A-14-98.md) · 390 words
+- [N.J.S.A. 40A:14-100. Section 40:47-51 of the Revised Statutes saved from repeal](40A-14-100.md) · 72 words
+- [N.J.S.A. 40A:14-105.1. Volunteer firemen's song](40A-14-105.1.md) · 25 words
+- [N.J.S.A. 40A:14-106. County police; establishment](40A-14-106.md) · 119 words
+- [N.J.S.A. 40A:14-106a. 45-day filing deadline](40A-14-106a.md) · 190 words
+- [N.J.S.A. 40A:14-106.1. First or second class counties; grant of general authority by ordinance or resolution](40A-14-106.1.md) · 49 words
+- [N.J.S.A. 40A:14-106.2. Training for officers; necessity](40A-14-106.2.md) · 44 words
+- [N.J.S.A. 40A:14-106.3. Inapplicability to county park police department or system](40A-14-106.3.md) · 176 words
+- [N.J.S.A. 40A:14-106.4. Appointment of sexual violence liaison officer by county police department](40A-14-106.4.md) · 385 words
+- [N.J.S.A. 40A:14-107. General powers of county police](40A-14-107.md) · 187 words
+- [N.J.S.A. 40A:14-107.1. Employee benefits of county law enforcement officer in lawful exercise of statewide police powers](40A-14-107.1.md) · 57 words
+- [N.J.S.A. 40A:14-108. Hours of service for uniformed members and officers; referendum](40A-14-108.md) · 341 words
+- [N.J.S.A. 40A:14-109. Doorman and mechanic have rank of patrolman](40A-14-109.md) · 45 words
+- [N.J.S.A. 40A:14-110. Minimum salary for county and county park policemen in counties other than of the first and second class](40A-14-110.md) · 47 words
+- [N.J.S.A. 40A:14-111. Promotion of members and officers in certain cases](40A-14-111.md) · 50 words
+- [N.J.S.A. 40A:14-112. Appearance as witness; no loss in compensation](40A-14-112.md) · 120 words
+- [N.J.S.A. 40A:14-113. Leaves of absence with pay to certain members and officers](40A-14-113.md) · 58 words
+- [N.J.S.A. 40A:14-114. Delay in qualifying because of military service](40A-14-114.md) · 134 words
+- [N.J.S.A. 40A:14-115. Decrease of force for reasons of economy](40A-14-115.md) · 149 words
+- [N.J.S.A. 40A:14-116. Special compensation for permanently disabled members or officers; conditions](40A-14-116.md) · 164 words
+- [N.J.S.A. 40A:14-117. Defense for members or officers in any action or legal proceeding arising out of or incidental to performance of duties](40A-14-117.md) · 147 words
+- [N.J.S.A. 40A:14-118. Police force; creation and establishment; regulation; members; chief of police; powers and duties](40A-14-118.md) · 611 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-118.1. Municipal police vehicles to be equipped with mobile video recording system](40A-14-118.1.md) · 90 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-118.2. Rules, regulations](40A-14-118.2.md) · 27 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-118.3. Use of body worn camera by law enforcement officers](40A-14-118.3.md) · 243 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-118.4. Promulgation, revision of guidelines, directives](40A-14-118.4.md) · 27 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-118.5. Body worn cameras, recordings, regulations concerning usage; terms defined](40A-14-118.5.md) · 3,017 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-118.6. Appointment of sexual violence liaison officer by municipal police department](40A-14-118.6.md) · 384 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-122. General qualifications of members of police department and force; temporary appointments; absences from duty](40A-14-122.md) · 189 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-122.1. Requirement of residency in municipality; prohibition](40A-14-122.1.md) · 73 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-122.2. Municipalities wherein civil service laws operative; residency requirements](40A-14-122.2.md) · 50 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-122.4. Promotions; preference to resident](40A-14-122.4.md) · 104 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-122.6. Promotions; preference to residents](40A-14-122.6.md) · 94 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-122.7. Continuance in service; persons appointed under repealed acts; non-observance of residency requirements](40A-14-122.7.md) · 49 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-122.8. Residency in state; requirement for employment](40A-14-122.8.md) · 50 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-123.1. Residence requirements for persons discharged or released from the military service](40A-14-123.1.md) · 233 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-123.1a. Police departments; priority of eligibility for initial appointment; preference, certain](40A-14-123.1a.md) · 649 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-127. Age requirements](40A-14-127.md) · 167 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-127.1. Reappointment of certain law enforcement officers](40A-14-127.1.md) · 254 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-127.2. Other qualifications](40A-14-127.2.md) · 44 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-127.3. Rate of pension contributions](40A-14-127.3.md) · 115 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-128. Indeterminate term of office](40A-14-128.md) · 37 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-129. Promotion of members and officers in certain municipalities](40A-14-129.md) · 113 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-130. Promotion of members and officers in certain cases](40A-14-130.md) · 50 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-131. Minimum salary for policemen in municipalities located in counties other than of the first or second class](40A-14-131.md) · 48 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-132. Hours of service for uniformed members and officers; referendum](40A-14-132.md) · 396 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-133. Days of employment and days off; emergency](40A-14-133.md) · 105 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-134. Certain emergencies; compensation](40A-14-134.md) · 219 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-135. Appearance as witness; no loss in compensation](40A-14-135.md) · 105 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-136. Leave of absence without pay; retention of pension and retirement benefits](40A-14-136.md) · 212 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-137. Leaves of absence with pay to certain members and officers](40A-14-137.md) · 59 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-137.1. Policemen or firemen; accrued vacation pay; payment upon death or retirement](40A-14-137.1.md) · 112 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-138. Delay in qualifying because of military service](40A-14-138.md) · 134 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-139. Clerks](40A-14-139.md) · 93 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-140. Drivers and attendants of police vehicles; other personnel](40A-14-140.md) · 45 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-141. Chaplains](40A-14-141.md) · 103 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-142. Municipal prison keepers](40A-14-142.md) · 39 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-143. Decrease of force for reasons of economy](40A-14-143.md) · 147 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-144. Temporary appointments](40A-14-144.md) · 87 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-145. Appointment of temporary members and officers; general qualifications; termination of employment](40A-14-145.md) · 173 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.1. Security officers](40A-14-146.1.md) · 228 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.2. Current housing guards, patrolmen](40A-14-146.2.md) · 196 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.2a. New appointees](40A-14-146.2a.md) · 107 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.3. Police powers](40A-14-146.3.md) · 240 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.4. Retirement system membership](40A-14-146.4.md) · 49 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.6. Identification card, badge or other identifying insignia; special law enforcement officers; differentiation from regular police](40A-14-146.6.md) · 87 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.7. Violations; penalty](40A-14-146.7.md) · 14 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.8. Short title](40A-14-146.8.md) · 16 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.9. Definitions](40A-14-146.9.md) · 487 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.10. Special law enforcement officers](40A-14-146.10.md) · 710 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.11. Training; classifications](40A-14-146.11.md) · 634 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.12. Uniforms](40A-14-146.12.md) · 153 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.13. Fees](40A-14-146.13.md) · 150 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.14. Special law enforcement officers, appointment, terms, regulations](40A-14-146.14.md) · 1,143 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.15. Powers](40A-14-146.15.md) · 105 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.16. Limitation on hours](40A-14-146.16.md) · 427 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.17. Limitations on number, categories](40A-14-146.17.md) · 123 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.18. Residency requirement](40A-14-146.18.md) · 33 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.19. Establishment of housing authority police force by certain municipalities](40A-14-146.19.md) · 322 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.20. Requirements for appointment as housing authority police officer](40A-14-146.20.md) · 108 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.21. Training requirements for housing authority police officer](40A-14-146.21.md) · 281 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.22. Wearing of nameplate, metallic shield; exception](40A-14-146.22.md) · 45 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-146.23. Immunity from tort liability; benefits](40A-14-146.23.md) · 51 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-147. Removal, suspension of police officer](40A-14-147.md) · 387 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-148. Hearings](40A-14-148.md) · 53 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-149. Suspension pending hearing; commencement of hearing](40A-14-149.md) · 72 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-149.1. Suspension of officer charged with offense](40A-14-149.1.md) · 127 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-149.2. Reinstatement and recovery of withheld pay](40A-14-149.2.md) · 50 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-149.3. Reimbursement of municipality of salary received during suspension by police officer if found guilty](40A-14-149.3.md) · 38 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-150. Review of disciplinary conviction, arbitration in non-civil service municipality by member, officer of police department](40A-14-150.md) · 265 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-151. Judicially determined illegal suspension or dismissal; member or officer entitled to recover salary; proviso](40A-14-151.md) · 73 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-152. Members and officers shall have powers of peace officers](40A-14-152.md) · 86 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-152.1. Municipal police officer; power of arrest for crime committed in his presence anywhere within state](40A-14-152.1.md) · 47 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-152.2. Immunity from tort liability; provision of benefits for police, law enforcement officer exercising Statewide police powers; exemptions; terms defined](40A-14-152.2.md) · 350 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-153. Records and badges of awards to members and officers](40A-14-153.md) · 159 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-154. Special compensation for permanently disabled members or officers; conditions](40A-14-154.md) · 155 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-155. Legal expenses of police officers](40A-14-155.md) · 133 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-156. Police assistance in other municipality; payment; rights in event of casualty or death](40A-14-156.md) · 353 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-156.1. Mutual police, fire aid in emergency, agreements between municipalities; interstate authority](40A-14-156.1.md) · 201 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-156.2. Members of police, fire department, volunteer fire company; powers, authority, immunity](40A-14-156.2.md) · 96 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-156.3. Injury or death benefits](40A-14-156.3.md) · 81 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-156.4. Suspension of acts to provide emergency assistance; declaration of civilian defense and disaster control emergency](40A-14-156.4.md) · 69 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-157. Public auction of property](40A-14-157.md) · 409 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-158. Special joint municipal police force](40A-14-158.md) · 316 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-159. Chapter 151 of the laws of 1958 saved from repeal](40A-14-159.md) · 73 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-159.1. Chapter 303 of the laws of 1969 saved from repeal](40A-14-159.1.md) · 63 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-160. Section 40:47-12 of the Revised Statutes saved from repeal](40A-14-160.md) · 68 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-161. Chapter 188 of the laws of 1959 saved from repeal](40A-14-161.md) · 54 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-162. Chapter 56 of the laws of 1962 saved from repeal](40A-14-162.md) · 63 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-163. Chapter 187 of the laws of 1964 saved from repeal](40A-14-163.md) · 112 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-164. Chapter 288 of the laws of 1966 saved from repeal](40A-14-164.md) · 56 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-172. Section 40:174-148 of the Revised Statutes saved from repeal](40A-14-172.md) · 65 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-176. Statutes repealed](40A-14-176.md) · 963 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-177. Attendance at State, national convention of certain organizations](40A-14-177.md) · 256 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-178. Liability for training costs; terms defined](40A-14-178.md) · 473 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-178.1. Liability for certain costs for training certain law enforcement personnel; definitions](40A-14-178.1.md) · 329 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-179. Base salaries of police chief, deputy chief](40A-14-179.md) · 147 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-180. Appointment of certain county, municipal, sheriff's law enforcement officers](40A-14-180.md) · 418 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-180.1. Appointment of certain municipal police officers](40A-14-180.1.md) · 235 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-180.2. Appointment of certain county correctional police officers](40A-14-180.2.md) · 330 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-180.3. Title changes in career service](40A-14-180.3.md) · 163 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-181. Adoption of guidelines for internal affairs by law enforcement agency](40A-14-181.md) · 85 words · featured: Municipal police departments
+- [N.J.S.A. 40A:14-181.1. Definitions regarding motor vehicle, traffic violations](40A-14-181.1.md) · 84 words
+- [N.J.S.A. 40A:14-181.2. Police ticket quota for motor vehicle violations prohibited; permitted use of statistics](40A-14-181.2.md) · 200 words
+- [N.J.S.A. 40A:14-182. Federal firefighters, certain; appointment](40A-14-182.md) · 478 words
+- [N.J.S.A. 40A:14-183. Short title](40A-14-183.md) · 26 words
+- [N.J.S.A. 40A:14-184. Definitions relative to retirement benefits for certain municipal emergency services volunteers](40A-14-184.md) · 322 words
+- [N.J.S.A. 40A:14-185. Establishment, termination of length of service award program, referendum](40A-14-185.md) · 658 words
+- [N.J.S.A. 40A:14-186. Length of service award programs, defined contribution programs](40A-14-186.md) · 135 words
+- [N.J.S.A. 40A:14-187. Abolishment, amendment of length of service award program, special vote](40A-14-187.md) · 70 words
+- [N.J.S.A. 40A:14-188. Provision of length of service award program not required; program requirements](40A-14-188.md) · 744 words
+- [N.J.S.A. 40A:14-189. Award subject to contribution requirements](40A-14-189.md) · 124 words
+- [N.J.S.A. 40A:14-190. Maintenance of records](40A-14-190.md) · 22 words
+- [N.J.S.A. 40A:14-191. Annual certification list](40A-14-191.md) · 97 words
+- [N.J.S.A. 40A:14-192. Review of annual certification list](40A-14-192.md) · 75 words
+- [N.J.S.A. 40A:14-193. Existing programs deemed valid; conditions for continuation](40A-14-193.md) · 289 words
+- [N.J.S.A. 40A:14-194. Regulations](40A-14-194.md) · 42 words
+- [N.J.S.A. 40A:14-194.1. Additional penalties, fines](40A-14-194.1.md) · 168 words
+- [N.J.S.A. 40A:14-195. County law enforcement crisis intervention services program](40A-14-195.md) · 160 words
+- [N.J.S.A. 40A:14-196. Availability of program](40A-14-196.md) · 338 words
+- [N.J.S.A. 40A:14-197. Provision of debriefing, counseling services](40A-14-197.md) · 282 words
+- [N.J.S.A. 40A:14-198. County crisis intervention services advisory council](40A-14-198.md) · 133 words
+- [N.J.S.A. 40A:14-199. Immunities, benefits of search, rescue teams](40A-14-199.md) · 509 words
+- [N.J.S.A. 40A:14-200. Definitions relative to suspension, termination of certain law enforcement officers, firefighters](40A-14-200.md) · 217 words
+- [N.J.S.A. 40A:14-201. Law enforcement officer, firefighter, suspension, termination, final determination, payment status](40A-14-201.md) · 710 words
+- [N.J.S.A. 40A:14-202. Hearing on complaint, charges, final disposition, appeal](40A-14-202.md) · 331 words
+- [N.J.S.A. 40A:14-203. Recommendation of administrative law judge, payment status](40A-14-203.md) · 331 words
+- [N.J.S.A. 40A:14-204. Submission of decision to Civil Service Commission](40A-14-204.md) · 244 words
+- [N.J.S.A. 40A:14-205. Final determination of appeal](40A-14-205.md) · 253 words
+- [N.J.S.A. 40A:14-206. Payment status during appeal of termination](40A-14-206.md) · 238 words
+- [N.J.S.A. 40A:14-207. Establishment of Law Enforcement and Firefighter Unit](40A-14-207.md) · 102 words
+- [N.J.S.A. 40A:14-208. Rules, regulations](40A-14-208.md) · 281 words
+- [N.J.S.A. 40A:14-209. Suspension, termination not subject to Title 11A, payment status](40A-14-209.md) · 761 words
+- [N.J.S.A. 40A:14-210. Appeal to arbitration, final determination, payment status](40A-14-210.md) · 877 words
+- [N.J.S.A. 40A:14-211. Rules, regulations promulgated by Public Employment Relations Commission](40A-14-211.md) · 263 words
+- [N.J.S.A. 40A:14-212. Reimbursement to employing agency](40A-14-212.md) · 993 words
+- [N.J.S.A. 40A:14-213. Short title](40A-14-213.md) · 17 words
+- [N.J.S.A. 40A:14-214. Employment protection for volunteer emergency responder](40A-14-214.md) · 363 words
+- [N.J.S.A. 40A:14-215. Appointment of EMTs by municipality](40A-14-215.md) · 321 words
+- [N.J.S.A. 40A:14-216. Reappointment of EMTs by municipality](40A-14-216.md) · 284 words

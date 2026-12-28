@@ -1,0 +1,48 @@
+# N.J.S.A. 22A:2
+
+New Jersey Statutes, Title 22A. Fees And Costs, chapter 2. Code id: `us-nj/statutes`. 44 sections, 9,706 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 22A:2-1. Fees of clerk of supreme court](22A-2-1.md) · 125 words
+- [N.J.S.A. 22A:2-2. Costs in Supreme Court; counsellor's fees](22A-2-2.md) · 117 words
+- [N.J.S.A. 22A:2-3. Order for payment of expenses](22A-2-3.md) · 63 words
+- [N.J.S.A. 22A:2-4. Ethics committees; process or orders without fees](22A-2-4.md) · 63 words
+- [N.J.S.A. 22A:2-5. Appellate Division; fees, costs and allowances](22A-2-5.md) · 31 words
+- [N.J.S.A. 22A:2-6. Filing first paper in Law Division; motions; clerk's fees](22A-2-6.md) · 159 words
+- [N.J.S.A. 22A:2-7. Law division of Superior Court; other fees; use](22A-2-7.md) · 446 words
+- [N.J.S.A. 22A:2-8. Bill of costs; disbursements included](22A-2-8.md) · 185 words
+- [N.J.S.A. 22A:2-9. Law Division of Superior Court; costs awarded](22A-2-9.md) · 257 words
+- [N.J.S.A. 22A:2-10. Chancery division of superior court; costs awarded](22A-2-10.md) · 290 words
+- [N.J.S.A. 22A:2-11. Initial amount allowed in taxing costs in Chancery Division of Superior Court](22A-2-11.md) · 60 words
+- [N.J.S.A. 22A:2-12. Payment of fees in Chancery Division of Superio Court upon filing of first paper](22A-2-12.md) · 160 words
+- [N.J.S.A. 22A:2-13. Answering, pleading or paper, fee](22A-2-13.md) · 63 words
+- [N.J.S.A. 22A:2-14. Guardian ad litem; appointment after default in Chancery Division; compensation](22A-2-14.md) · 71 words
+- [N.J.S.A. 22A:2-15. Probate proceedings in Superior Court in Chancery Division; clerk's fees](22A-2-15.md) · 319 words
+- [N.J.S.A. 22A:2-16. Recording documents and making copies in probate proceedings in Chancery Division; fees](22A-2-16.md) · 148 words
+- [N.J.S.A. 22A:2-17. Fees and allowances in undetermined and pending causes](22A-2-17.md) · 71 words
+- [N.J.S.A. 22A:2-18. Additional fees in exceptional cases](22A-2-18.md) · 100 words
+- [N.J.S.A. 22A:2-19. Certified copies; fees](22A-2-19.md) · 113 words
+- [N.J.S.A. 22A:2-20. Additional fees for certain services](22A-2-20.md) · 222 words
+- [N.J.S.A. 22A:2-21. Attorneys responsible for fees](22A-2-21.md) · 33 words
+- [N.J.S.A. 22A:2-22. State officer or state department, board, body or commission; no fees charged to](22A-2-22.md) · 66 words
+- [N.J.S.A. 22A:2-23. Waiver of collection of fee](22A-2-23.md) · 50 words
+- [N.J.S.A. 22A:2-25. Law division filing fees](22A-2-25.md) · 184 words
+- [N.J.S.A. 22A:2-26. Motion fee](22A-2-26.md) · 47 words
+- [N.J.S.A. 22A:2-27. Fees on appeals to Law Division of Superior Court; use](22A-2-27.md) · 94 words
+- [N.J.S.A. 22A:2-29. County clerk, deputy clerk of Superior Court, fees](22A-2-29.md) · 723 words
+- [N.J.S.A. 22A:2-30. Fees of surrogate and deputy clerk of the Superior Court](22A-2-30.md) · 1,562 words
+- [N.J.S.A. 22A:2-31. Fees for probating will, granting administration or guardianship and filing and recording inventory in certain cases](22A-2-31.md) · 147 words
+- [N.J.S.A. 22A:2-32. Persons dying while in service in time of war or emergency; fees for probating will or granting administration or guardianship in certain cases](22A-2-32.md) · 296 words
+- [N.J.S.A. 22A:2-33. Fees for auditing, stating and allowance of accounts in certain cases](22A-2-33.md) · 78 words
+- [N.J.S.A. 22A:2-34. Fees paid by surrogates to Clerk of Superior Court](22A-2-34.md) · 66 words
+- [N.J.S.A. 22A:2-35. Fees on assignments for the benefit of creditors](22A-2-35.md) · 57 words
+- [N.J.S.A. 22A:2-36. Fees in other cases and costs in all cases](22A-2-36.md) · 78 words
+- [N.J.S.A. 22A:2-37.1. Special Civil Part of Superior Court, Law Division fees](22A-2-37.1.md) · 518 words
+- [N.J.S.A. 22A:2-37.2. Fees to officers designated by Assignment Judge to serve process](22A-2-37.2.md) · 439 words
+- [N.J.S.A. 22A:2-41. Fees of witnesses and appraisers](22A-2-41.md) · 49 words
+- [N.J.S.A. 22A:2-42. Attorney's or counsel's fees](22A-2-42.md) · 165 words
+- [N.J.S.A. 22A:2-43. Fees in municipal courts](22A-2-43.md) · 45 words
+- [N.J.S.A. 22A:2-44. Costs in penalty proceedings in all courts](22A-2-44.md) · 78 words
+- [N.J.S.A. 22A:2-51. Increased fees under P.L.1996, c.52, use; fund](22A-2-51.md) · 394 words
+- [N.J.S.A. 22A:2-51a. Findings, declarations relative to experiential housing advocacy programs](22A-2-51a.md) · 492 words
+- [N.J.S.A. 22A:2-51b. Annual appropriation for programs; services provided](22A-2-51b.md) · 771 words
+- [N.J.S.A. 22A:2-51.1. Dedicated check off fee revenues for upgrading and modernizing services, capital plan](22A-2-51.1.md) · 211 words

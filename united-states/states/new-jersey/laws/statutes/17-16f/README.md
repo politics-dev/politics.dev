@@ -1,0 +1,44 @@
+# N.J.S.A. 17:16F
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 16F. Code id: `us-nj/statutes`. 40 sections, 11,520 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:16F-1. Legislative findings and declarations](17-16F-1.md) · 182 words
+- [N.J.S.A. 17:16F-2. Definitions](17-16F-2.md) · 143 words
+- [N.J.S.A. 17:16F-3. Discrimination in acceptance of applications, grants, modification, etc., or discouragement or refusal to allow application or inquiry; prohibition](17-16F-3.md) · 197 words
+- [N.J.S.A. 17:16F-7. Action for violations; damages; amount](17-16F-7.md) · 58 words
+- [N.J.S.A. 17:16F-8. Investigations; power of commissioner; subpenas and orders to testify; enforcement](17-16F-8.md) · 121 words
+- [N.J.S.A. 17:16F-9. Order to cease and desist](17-16F-9.md) · 47 words
+- [N.J.S.A. 17:16F-10. Violations after cease and desist order; penalty](17-16F-10.md) · 92 words
+- [N.J.S.A. 17:16F-11. Regulations](17-16F-11.md) · 31 words
+- [N.J.S.A. 17:16F-11.1. Certain offenses shall not cause discrimination when applying for mortgage; violations, penalties](17-16F-11.1.md) · 579 words
+- [N.J.S.A. 17:16F-12. Findings, declarations](17-16F-12.md) · 218 words
+- [N.J.S.A. 17:16F-13. Rules, regulations](17-16F-13.md) · 92 words
+- [N.J.S.A. 17:16F-14. Annual report to the Legislature](17-16F-14.md) · 48 words
+- [N.J.S.A. 17:16F-15. Definitions](17-16F-15.md) · 478 words
+- [N.J.S.A. 17:16F-17. Transfer of mortgage loan to purchasing servicing organization](17-16F-17.md) · 474 words
+- [N.J.S.A. 17:16F-18. Disbursement of escrow funds by mortgagee or servicing organization](17-16F-18.md) · 297 words
+- [N.J.S.A. 17:16F-19. Payment of mortgagor's property tax](17-16F-19.md) · 248 words
+- [N.J.S.A. 17:16F-23. Written notice of property tax delinquency payment](17-16F-23.md) · 339 words
+- [N.J.S.A. 17:16F-24. Notification to mortgagee of tax delinquency](17-16F-24.md) · 161 words
+- [N.J.S.A. 17:16F-25. Failure to resolve tax payment delinquency](17-16F-25.md) · 438 words
+- [N.J.S.A. 17:16F-26. Unpaid property taxes, mortgagor may sue mortgagee](17-16F-26.md) · 132 words
+- [N.J.S.A. 17:16F-27. Short title](17-16F-27.md) · 16 words
+- [N.J.S.A. 17:16F-28. Definitions relative to mortgage servicers](17-16F-28.md) · 485 words
+- [N.J.S.A. 17:16F-29. Licensure for mortgage servicer required; exceptions](17-16F-29.md) · 280 words
+- [N.J.S.A. 17:16F-30. Issuance of mortgage servicer license; requirements](17-16F-30.md) · 1,329 words
+- [N.J.S.A. 17:16F-31. Filing of information relative to mortgages serviced](17-16F-31.md) · 136 words
+- [N.J.S.A. 17:16F-32. License not transferable or assignable; surrender; name change](17-16F-32.md) · 512 words
+- [N.J.S.A. 17:16F-33. Expiration of initial license; renewals; fees](17-16F-33.md) · 223 words
+- [N.J.S.A. 17:16F-34. Exemptions from licensure; required filings](17-16F-34.md) · 1,287 words
+- [N.J.S.A. 17:16F-35. Exemptions to maintain adequate records](17-16F-35.md) · 409 words
+- [N.J.S.A. 17:16F-36. Disclosures to mortgagor](17-16F-36.md) · 102 words
+- [N.J.S.A. 17:16F-37. Compliance with federal laws, regulations](17-16F-37.md) · 92 words
+- [N.J.S.A. 17:16F-38. Schedule of fees](17-16F-38.md) · 173 words
+- [N.J.S.A. 17:16F-39. Prohibited actions](17-16F-39.md) · 627 words
+- [N.J.S.A. 17:16F-40. Authority of commissioner](17-16F-40.md) · 768 words
+- [N.J.S.A. 17:16F-41. Suspension, revocation, failure to renew license](17-16F-41.md) · 269 words
+- [N.J.S.A. 17:16F-42. Violators barred from acting as residential mortgage servicer](17-16F-42.md) · 98 words
+- [N.J.S.A. 17:16F-43. Civil penalty](17-16F-43.md) · 63 words
+- [N.J.S.A. 17:16F-44. Construction of act](17-16F-44.md) · 112 words
+- [N.J.S.A. 17:16F-45. Inapplicability](17-16F-45.md) · 128 words
+- [N.J.S.A. 17:16F-46. Rules, regulations](17-16F-46.md) · 36 words

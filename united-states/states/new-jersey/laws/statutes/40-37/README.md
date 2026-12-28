@@ -1,0 +1,275 @@
+# N.J.S.A. 40:37
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 37. Code id: `us-nj/statutes`. 271 sections, 33,158 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:37-1. Shade tree commission; freeholders' powers](40-37-1.md) · 94 words
+- [N.J.S.A. 40:37-2. Commissioners' term lengths; alternates](40-37-2.md) · 234 words
+- [N.J.S.A. 40:37-3. Organization; officers; salary of secretary](40-37-3.md) · 93 words
+- [N.J.S.A. 40:37-4. Commissioners serve without compensation; expenses](40-37-4.md) · 116 words
+- [N.J.S.A. 40:37-5. Powers; regulations; trees on highways; parks](40-37-5.md) · 112 words
+- [N.J.S.A. 40:37-6. Regulations for protection of trees and shrubbery; penalties](40-37-6.md) · 76 words
+- [N.J.S.A. 40:37-7. Enforcement of rules and regulations; jurisdiction of courts](40-37-7.md) · 57 words
+- [N.J.S.A. 40:37-8. Copy of rules as evidence](40-37-8.md) · 62 words
+- [N.J.S.A. 40:37-9. Disposition of fines](40-37-9.md) · 45 words
+- [N.J.S.A. 40:37-10.1. Estimated expenditures; purposes; annual appropriation](40-37-10.1.md) · 133 words
+- [N.J.S.A. 40:37-10.2. Immunity from liability for death, injury](40-37-10.2.md) · 94 words
+- [N.J.S.A. 40:37-11. Limitation of powers](40-37-11.md) · 192 words
+- [N.J.S.A. 40:37-11.1. Contract with federal agency for occupation and use of property by federal government or agency](40-37-11.1.md) · 293 words
+- [N.J.S.A. 40:37-11.2. Contract with municipality or administrator of Public Housing and Development Authority for use of lands for veterans' emergency housing](40-37-11.2.md) · 135 words
+- [N.J.S.A. 40:37-11.3. Gifts or trust funds for park purposes; investment](40-37-11.3.md) · 58 words
+- [N.J.S.A. 40:37-11.4. Capital improvement fund; investment of moneys](40-37-11.4.md) · 63 words
+- [N.J.S.A. 40:37-11.5. Indemnification of park police for costs of defense of civil and criminal actions](40-37-11.5.md) · 129 words
+- [N.J.S.A. 40:37-11.6. Abolition of county park police force](40-37-11.6.md) · 1,326 words
+- [N.J.S.A. 40:37-11.7. County park commission to maintain Internet website or webpage; contents](40-37-11.7.md) · 385 words
+- [N.J.S.A. 40:37-12. Appropriations for park purposes; referendum; petition](40-37-12.md) · 105 words
+- [N.J.S.A. 40:37-13. Certain counties governed hereby](40-37-13.md) · 65 words
+- [N.J.S.A. 40:37-14. Amount to be raised annually; determination](40-37-14.md) · 192 words
+- [N.J.S.A. 40:37-15. Money paid to park authorities](40-37-15.md) · 54 words
+- [N.J.S.A. 40:37-15.2. Counties having park system established by referendum pursuant to section 40:37-96](40-37-15.2.md) · 269 words
+- [N.J.S.A. 40:37-16. Money for construction or improvement of county parks](40-37-16.md) · 162 words
+- [N.J.S.A. 40:37-17. Acquisition of lands in adjoining county contiguous to county park](40-37-17.md) · 186 words
+- [N.J.S.A. 40:37-17.1. Joint development and operation of park and recreational facilities by adjoining counties](40-37-17.1.md) · 65 words
+- [N.J.S.A. 40:37-18. Rules and regulations effective throughout park; arrests; prosecutions](40-37-18.md) · 130 words
+- [N.J.S.A. 40:37-19. Commissioners; terms; powers and duties; vacancies](40-37-19.md) · 139 words
+- [N.J.S.A. 40:37-20. Assistants; limitation of expenditures](40-37-20.md) · 111 words
+- [N.J.S.A. 40:37-21. Commissioners; appointment; terms; powers and duties; vacancies](40-37-21.md) · 137 words
+- [N.J.S.A. 40:37-22. Assistants; compensation and expenses](40-37-22.md) · 111 words
+- [N.J.S.A. 40:37-23. Recreation building](40-37-23.md) · 55 words
+- [N.J.S.A. 40:37-95.1. Applicable to all counties; inoperative until approved by voters](40-37-95.1.md) · 37 words
+- [N.J.S.A. 40:37-95.2. Park commission](40-37-95.2.md) · 109 words
+- [N.J.S.A. 40:37-95.3. Commissioners; term](40-37-95.3.md) · 261 words
+- [N.J.S.A. 40:37-95.4. Officers; appointees; term; compensation](40-37-95.4.md) · 71 words
+- [N.J.S.A. 40:37-95.4a. Counties of second class between 460,000 and 525,000; tenure of employees](40-37-95.4a.md) · 102 words
+- [N.J.S.A. 40:37-95.5. Powers of commission; records; meetings](40-37-95.5.md) · 107 words
+- [N.J.S.A. 40:37-95.6. President; vice-president; secretary; duties; disbursements](40-37-95.6.md) · 135 words
+- [N.J.S.A. 40:37-95.7. Appointments of commission; approval by board of chosen freeholders](40-37-95.7.md) · 34 words
+- [N.J.S.A. 40:37-95.8. Adverse interest of officer or employee; misdemeanor](40-37-95.8.md) · 76 words
+- [N.J.S.A. 40:37-95.9. Office; expenditures; limitation; appropriation of moneys from revenue producing facilities](40-37-95.9.md) · 182 words
+- [N.J.S.A. 40:37-95.10. Moneys required to be raised by taxation; bonds](40-37-95.10.md) · 170 words
+- [N.J.S.A. 40:37-95.10a. Issuance of bonds or other obligations of county pursuant to Local Bond Law; limitation on amount](40-37-95.10a.md) · 140 words
+- [N.J.S.A. 40:37-95.10b. Submission of act to voters](40-37-95.10b.md) · 27 words
+- [N.J.S.A. 40:37-95.10c. Ballots](40-37-95.10c.md) · 210 words
+- [N.J.S.A. 40:37-95.10d. Operative upon approval of voters by majority vote](40-37-95.10d.md) · 40 words
+- [N.J.S.A. 40:37-95.10e. Issuance of bonds or other obligations of county pursuant to Local Bond Law; limitation on amount](40-37-95.10e.md) · 166 words
+- [N.J.S.A. 40:37-95.10f. Submission of act to voters](40-37-95.10f.md) · 27 words
+- [N.J.S.A. 40:37-95.10g. Ballots](40-37-95.10g.md) · 213 words
+- [N.J.S.A. 40:37-95.10h. Operative upon approval of voters by majority vote](40-37-95.10h.md) · 40 words
+- [N.J.S.A. 40:37-95.10i. Bonds or other obligations; issuance; amount](40-37-95.10i.md) · 82 words
+- [N.J.S.A. 40:37-95.10j. Additional bonds or obligations; issuance for land, improvements or payment of notes; limitations](40-37-95.10j.md) · 168 words
+- [N.J.S.A. 40:37-95.10k. Submission to and approval by voters](40-37-95.10k.md) · 27 words
+- [N.J.S.A. 40:37-95.10l. Public question; submission to voters](40-37-95.10l.md) · 209 words
+- [N.J.S.A. 40:37-95.10m. Majority vote to adopt; operative effect](40-37-95.10m.md) · 40 words
+- [N.J.S.A. 40:37-95.10n. Additional bonds, obligations for land and improvements for county parks](40-37-95.10n.md) · 184 words
+- [N.J.S.A. 40:37-95.10o. Submission of question to voters](40-37-95.10o.md) · 308 words
+- [N.J.S.A. 40:37-95.10p. Adoption of law](40-37-95.10p.md) · 34 words
+- [N.J.S.A. 40:37-95.11. Depositories](40-37-95.11.md) · 147 words
+- [N.J.S.A. 40:37-95.12. Records; annual statements; audits](40-37-95.12.md) · 115 words
+- [N.J.S.A. 40:37-95.13. Powers of commission](40-37-95.13.md) · 434 words
+- [N.J.S.A. 40:37-95.13a. County park commissions](40-37-95.13a.md) · 36 words
+- [N.J.S.A. 40:37-95.14. Right to acquire real estate and other property; grants by franchise, lease or contract](40-37-95.14.md) · 211 words
+- [N.J.S.A. 40:37-95.15. Power of eminent domain](40-37-95.15.md) · 97 words
+- [N.J.S.A. 40:37-95.16. Surveys; maps](40-37-95.16.md) · 120 words
+- [N.J.S.A. 40:37-95.17. Real estate owned by municipality; conveyance to county](40-37-95.17.md) · 61 words
+- [N.J.S.A. 40:37-95.18. Roadways; parkways; grade; alteration](40-37-95.18.md) · 57 words
+- [N.J.S.A. 40:37-95.19. Sale of land not required for park purposes; auction](40-37-95.19.md) · 85 words
+- [N.J.S.A. 40:37-95.20. Vacation of roadways and other ways](40-37-95.20.md) · 42 words
+- [N.J.S.A. 40:37-95.21. Rules and regulations; protection of parks; penalties](40-37-95.21.md) · 190 words
+- [N.J.S.A. 40:37-95.22. Adoption of act; referendum; notice](40-37-95.22.md) · 93 words
+- [N.J.S.A. 40:37-95.23. Ballots](40-37-95.23.md) · 109 words
+- [N.J.S.A. 40:37-95.24. Adoption by majority vote; commissioners appointed within 90 days](40-37-95.24.md) · 56 words
+- [N.J.S.A. 40:37-95.25. Existing laws relating to county park systems, etc., not repealed](40-37-95.25.md) · 53 words
+- [N.J.S.A. 40:37-95.26. Office and expenses of commission](40-37-95.26.md) · 258 words
+- [N.J.S.A. 40:37-95.27. Application of act](40-37-95.27.md) · 50 words
+- [N.J.S.A. 40:37-95.28. Submission of adoption of act to voters](40-37-95.28.md) · 81 words
+- [N.J.S.A. 40:37-95.29. Ballots](40-37-95.29.md) · 163 words
+- [N.J.S.A. 40:37-95.30. Adopted law immediately operative](40-37-95.30.md) · 40 words
+- [N.J.S.A. 40:37-95.31. Funds for land and improvements; limitation upon obligations](40-37-95.31.md) · 132 words
+- [N.J.S.A. 40:37-95.32. Application of act](40-37-95.32.md) · 50 words
+- [N.J.S.A. 40:37-95.33. Submission of adoption of act to voters](40-37-95.33.md) · 81 words
+- [N.J.S.A. 40:37-95.34. Ballots](40-37-95.34.md) · 159 words
+- [N.J.S.A. 40:37-95.35. Adopted act immediately operative](40-37-95.35.md) · 40 words
+- [N.J.S.A. 40:37-95.36. Disposition of lands by county park commission; resolution](40-37-95.36.md) · 114 words
+- [N.J.S.A. 40:37-95.37. Certification of resolution](40-37-95.37.md) · 17 words
+- [N.J.S.A. 40:37-95.38. Use of proceeds](40-37-95.38.md) · 69 words
+- [N.J.S.A. 40:37-95.39. Effective date](40-37-95.39.md) · 22 words
+- [N.J.S.A. 40:37-95.40. Park police system](40-37-95.40.md) · 151 words
+- [N.J.S.A. 40:37-95.41. Powers of park police](40-37-95.41.md) · 116 words
+- [N.J.S.A. 40:37-95.42. Governing body control of county parks](40-37-95.42.md) · 227 words
+- [N.J.S.A. 40:37-95.43. Advisory commission](40-37-95.43.md) · 246 words
+- [N.J.S.A. 40:37-95.44. Former commissioners](40-37-95.44.md) · 140 words
+- [N.J.S.A. 40:37-95.45. Property transfers](40-37-95.45.md) · 46 words
+- [N.J.S.A. 40:37-95.46. Employee rights unimpaired](40-37-95.46.md) · 67 words
+- [N.J.S.A. 40:37-95.47. Succession of rights, duties](40-37-95.47.md) · 30 words
+- [N.J.S.A. 40:37-95.48. Rules, regulations](40-37-95.48.md) · 35 words
+- [N.J.S.A. 40:37-95.49. Limited applicability](40-37-95.49.md) · 72 words
+- [N.J.S.A. 40:37-96. Counties governed hereby; referendum; exception](40-37-96.md) · 125 words
+- [N.J.S.A. 40:37-97. Commission; appointment; number](40-37-97.md) · 49 words
+- [N.J.S.A. 40:37-97.1. Continuation of incumbent commissioners in office](40-37-97.1.md) · 40 words
+- [N.J.S.A. 40:37-98. Commissioners; terms; vacancies](40-37-98.md) · 62 words
+- [N.J.S.A. 40:37-99. Commission a body politic; compensation and expenses; oaths](40-37-99.md) · 106 words
+- [N.J.S.A. 40:37-100. Powers of other park commissioners cease on appointment of commissioners](40-37-100.md) · 63 words
+- [N.J.S.A. 40:37-101. Establishment and location of parks; acquisition of property; rules and regulations](40-37-101.md) · 142 words
+- [N.J.S.A. 40:37-101.1. Counties over 200,000 having park commission; annual appropriation for maintenance of parks in certain cases; limitation](40-37-101.1.md) · 222 words
+- [N.J.S.A. 40:37-101.2. Manner of appropriating, paying over and expending funds](40-37-101.2.md) · 73 words
+- [N.J.S.A. 40:37-101.3. Adoption of sections 40:37-12, 40:37-14 and 40:37-15 not to be submitted within five years after rejection](40-37-101.3.md) · 45 words
+- [N.J.S.A. 40:37-101.4. Additional lands; acquisition after lands valued at 35% of tax ratables have been acquired](40-37-101.4.md) · 71 words
+- [N.J.S.A. 40:37-101.5. Assessor's certificate that value of lands acquired exceeds 35% value of ratables](40-37-101.5.md) · 116 words
+- [N.J.S.A. 40:37-101.6. Appropriation to municipality in lieu of taxes](40-37-101.6.md) · 185 words
+- [N.J.S.A. 40:37-102. Surveys and maps of parks; records](40-37-102.md) · 121 words
+- [N.J.S.A. 40:37-103. Condemnation for parks; law applicable](40-37-103.md) · 102 words
+- [N.J.S.A. 40:37-104. Construction of roadways; acquisition of real estate; exemption from taxation](40-37-104.md) · 156 words
+- [N.J.S.A. 40:37-105. Survey and map of roadways and boulevards; records](40-37-105.md) · 112 words
+- [N.J.S.A. 40:37-106. Construction and improvement of roadways and paths](40-37-106.md) · 130 words
+- [N.J.S.A. 40:37-107. Commission may establish grades; pavement and improvement of roadways](40-37-107.md) · 53 words
+- [N.J.S.A. 40:37-108. Lines of frontage on new parkways](40-37-108.md) · 39 words
+- [N.J.S.A. 40:37-109. Condemnation for roadways; commissioners appointed; benefits assessed](40-37-109.md) · 166 words
+- [N.J.S.A. 40:37-110. Commissioners; appointment; duties; oaths](40-37-110.md) · 160 words
+- [N.J.S.A. 40:37-111. Hearing and notice; view premises; report](40-37-111.md) · 168 words
+- [N.J.S.A. 40:37-112. Court to hear objections to report; confirmation](40-37-112.md) · 196 words
+- [N.J.S.A. 40:37-113. Rules of procedure](40-37-113.md) · 28 words
+- [N.J.S.A. 40:37-114. Compensation of commissioners; expenses; inclusion in cost of improvement](40-37-114.md) · 78 words
+- [N.J.S.A. 40:37-115. Benefits assessed deducted from damages awarded](40-37-115.md) · 93 words
+- [N.J.S.A. 40:37-116. Award collected by suit](40-37-116.md) · 76 words
+- [N.J.S.A. 40:37-117. Assessments a lien; collection; action at law](40-37-117.md) · 107 words
+- [N.J.S.A. 40:37-118. Improvement of parkways and boulevards already established; assessments for benefits; appointment of commissioners](40-37-118.md) · 168 words
+- [N.J.S.A. 40:37-119. Assessments a lien until paid](40-37-119.md) · 28 words
+- [N.J.S.A. 40:37-120. Sale of lands for unpaid assessments; notice and publication](40-37-120.md) · 163 words
+- [N.J.S.A. 40:37-121. Sale for term of years](40-37-121.md) · 136 words
+- [N.J.S.A. 40:37-122. Adjournment of sale; notice](40-37-122.md) · 21 words
+- [N.J.S.A. 40:37-123. Certificate of sale; issuance; assignability; recording](40-37-123.md) · 144 words
+- [N.J.S.A. 40:37-124. Redemption of property sold](40-37-124.md) · 101 words
+- [N.J.S.A. 40:37-125. Time for redemption; declaration of sale; contents; filing](40-37-125.md) · 161 words
+- [N.J.S.A. 40:37-126. Effect of declaration of sale; liability for waste](40-37-126.md) · 103 words
+- [N.J.S.A. 40:37-127. Redemption by mortgagee; notice to mortgagee; rights after redemption](40-37-127.md) · 196 words
+- [N.J.S.A. 40:37-128. Unsold land struck off to commission](40-37-128.md) · 131 words
+- [N.J.S.A. 40:37-129. Freeholders to borrow money upon requisition of park commission; bonds; limitation](40-37-129.md) · 84 words
+- [N.J.S.A. 40:37-130. Additional bond issues](40-37-130.md) · 315 words
+- [N.J.S.A. 40:37-130.1. Additional bond issue for county parks and parkways; total amount; disposition of proceeds](40-37-130.1.md) · 214 words
+- [N.J.S.A. 40:37-130.2. Additional bond issue; parks and parkways](40-37-130.2.md) · 204 words
+- [N.J.S.A. 40:37-131. Bond; issuance; law applicable; how paid](40-37-131.md) · 78 words
+- [N.J.S.A. 40:37-131.1. Additional bonds; issuance; maximum amount; proceeds](40-37-131.1.md) · 204 words
+- [N.J.S.A. 40:37-131.2. Additional bonds; issuance; maximum amount; proceeds](40-37-131.2.md) · 204 words
+- [N.J.S.A. 40:37-132. Amount collected from benefit assessment applied to payment of bonds](40-37-132.md) · 55 words
+- [N.J.S.A. 40:37-132.1. Moneys received for lands transferred by counties of first class for state highway purposes](40-37-132.1.md) · 184 words
+- [N.J.S.A. 40:37-132.2. Moneys received for lands transferred by counties for state highway purposes; release for specific purposes](40-37-132.2.md) · 211 words
+- [N.J.S.A. 40:37-133. Lands used only for park purposes; railroads excluded; exceptions](40-37-133.md) · 83 words
+- [N.J.S.A. 40:37-134. Rules and regulations; notice; penalties; disposition of](40-37-134.md) · 108 words
+- [N.J.S.A. 40:37-135. Control of streets or parks transferred to county park commission](40-37-135.md) · 76 words
+- [N.J.S.A. 40:37-136. Return of control of street to municipality; consent required](40-37-136.md) · 126 words
+- [N.J.S.A. 40:37-137. Return of control of streets to county or municipality](40-37-137.md) · 161 words
+- [N.J.S.A. 40:37-138. Return of park lands to city of the first class](40-37-138.md) · 141 words
+- [N.J.S.A. 40:37-139. Dedication of park lands for public street in certain cases](40-37-139.md) · 160 words
+- [N.J.S.A. 40:37-140. Dedication of lands for street upon request](40-37-140.md) · 140 words
+- [N.J.S.A. 40:37-141. Copy of resolution and a map filed](40-37-141.md) · 83 words
+- [N.J.S.A. 40:37-142. Conveyance of park lands for school purposes in certain cases](40-37-142.md) · 211 words
+- [N.J.S.A. 40:37-143. Improvement and care of connecting parkways](40-37-143.md) · 122 words
+- [N.J.S.A. 40:37-144. Contracts for elimination of grade crossings](40-37-144.md) · 305 words
+- [N.J.S.A. 40:37-145. Use of park property for sewers and wells; contracts](40-37-145.md) · 170 words
+- [N.J.S.A. 40:37-146. Exchange of real estate for park improvement](40-37-146.md) · 85 words
+- [N.J.S.A. 40:37-146.1. Sale of real estate at private sale](40-37-146.1.md) · 103 words
+- [N.J.S.A. 40:37-146.2. Sale of real estate separated by highway construction from main park; option to purchase by political entities](40-37-146.2.md) · 240 words
+- [N.J.S.A. 40:37-146.3. Leases of lands or concessions to highest responsible bidder; term; conditions](40-37-146.3.md) · 354 words
+- [N.J.S.A. 40:37-147. Use of parks for games and other purposes](40-37-147.md) · 115 words
+- [N.J.S.A. 40:37-147.1. Charges for admission to or use of recreational facilities](40-37-147.1.md) · 105 words
+- [N.J.S.A. 40:37-148. Officers and employees; appointment and compensation](40-37-148.md) · 58 words
+- [N.J.S.A. 40:37-148.1. Allocation of offices, positions or employments to classified service without examination; exceptions](40-37-148.1.md) · 188 words
+- [N.J.S.A. 40:37-148.2. Passaic county; tenure of employees](40-37-148.2.md) · 96 words
+- [N.J.S.A. 40:37-151. Office; records; open to public inspection](40-37-151.md) · 35 words
+- [N.J.S.A. 40:37-152. Rules and regulations; penalties for violations](40-37-152.md) · 211 words
+- [N.J.S.A. 40:37-153. Enforcement of rules and regulations; jurisdiction](40-37-153.md) · 64 words
+- [N.J.S.A. 40:37-154. Park police; establishment; rules and regulations](40-37-154.md) · 132 words
+- [N.J.S.A. 40:37-154.1. Vacancies in park police system caused by entry into armed forces during war; substitutes](40-37-154.1.md) · 225 words
+- [N.J.S.A. 40:37-155. Powers of park police](40-37-155.md) · 117 words
+- [N.J.S.A. 40:37-156. Park police; removal; trial; proceedings](40-37-156.md) · 239 words
+- [N.J.S.A. 40:37-156a. Review of conviction](40-37-156a.md) · 217 words
+- [N.J.S.A. 40:37-157. Park police pension fund; establishment](40-37-157.md) · 41 words
+- [N.J.S.A. 40:37-158. Control of fund; bond of treasurer; investments](40-37-158.md) · 141 words
+- [N.J.S.A. 40:37-159. Source of pension fund; assessment of members of force](40-37-159.md) · 198 words
+- [N.J.S.A. 40:37-160. Additional annual payment to fund](40-37-160.md) · 133 words
+- [N.J.S.A. 40:37-161. Return of assessments in certain cases; widow's pension](40-37-161.md) · 201 words
+- [N.J.S.A. 40:37-162. Beneficiaries; amount of pension](40-37-162.md) · 40 words
+- [N.J.S.A. 40:37-163. Persons entitled to pension; permanent disability; amount](40-37-163.md) · 191 words
+- [N.J.S.A. 40:37-164. Persons entitled to pension; age and years of service](40-37-164.md) · 99 words
+- [N.J.S.A. 40:37-165. Widow's pension](40-37-165.md) · 143 words
+- [N.J.S.A. 40:37-166. Pension of children](40-37-166.md) · 61 words
+- [N.J.S.A. 40:37-167. Pension to parents](40-37-167.md) · 30 words
+- [N.J.S.A. 40:37-168. Pensions paid monthly; rules and regulations](40-37-168.md) · 44 words
+- [N.J.S.A. 40:37-168.1. Group insurance; deductions from salaries](40-37-168.1.md) · 121 words
+- [N.J.S.A. 40:37-168.2. Group insurance; payment of part of premiums by commission](40-37-168.2.md) · 139 words
+- [N.J.S.A. 40:37-168.3. Exclusion of new members from park police pension or retirement fund by resolution](40-37-168.3.md) · 59 words
+- [N.J.S.A. 40:37-169. Referendum; submission at general election; notice](40-37-169.md) · 78 words
+- [N.J.S.A. 40:37-170. Ballot; form and content](40-37-170.md) · 104 words
+- [N.J.S.A. 40:37-171. Results returned and certified; record of](40-37-171.md) · 62 words
+- [N.J.S.A. 40:37-172. Vote required for adoption](40-37-172.md) · 76 words
+- [N.J.S.A. 40:37-173. Delivery of copy of statement and certificate to board of freeholders; appointment of commissioners](40-37-173.md) · 83 words
+- [N.J.S.A. 40:37-174. Election expenses; payment by county](40-37-174.md) · 53 words
+- [N.J.S.A. 40:37-195. Counties governed hereby; referendum; exception](40-37-195.md) · 132 words
+- [N.J.S.A. 40:37-196. Commissioners; appointment, number and qualifications](40-37-196.md) · 65 words
+- [N.J.S.A. 40:37-197. Commissioners; terms; vacancies](40-37-197.md) · 79 words
+- [N.J.S.A. 40:37-198. Commission a body politic; compensation and expenses; oaths](40-37-198.md) · 104 words
+- [N.J.S.A. 40:37-199. Officers and employees; appointment and compensation](40-37-199.md) · 58 words
+- [N.J.S.A. 40:37-200. Office; records; open to public inspection](40-37-200.md) · 25 words
+- [N.J.S.A. 40:37-201. Rules and regulations; penalties for violations](40-37-201.md) · 96 words
+- [N.J.S.A. 40:37-201.1. Powers of commission as to use and enjoyment of parks; franchises; use of proceeds from operation](40-37-201.1.md) · 433 words
+- [N.J.S.A. 40:37-202. Park police; establishment; rules and regulations](40-37-202.md) · 132 words
+- [N.J.S.A. 40:37-202.1. Referendum to determine hours or salaries of county park police](40-37-202.1.md) · 147 words
+- [N.J.S.A. 40:37-203. Powers of park police](40-37-203.md) · 117 words
+- [N.J.S.A. 40:37-204. Establishment and location of parks; acquisition of property](40-37-204.md) · 101 words
+- [N.J.S.A. 40:37-205. Lands for parks; lease with option to purchase](40-37-205.md) · 38 words
+- [N.J.S.A. 40:37-206. Surveys and maps of parks; records](40-37-206.md) · 85 words
+- [N.J.S.A. 40:37-207. Condemnation for parks; law applicable](40-37-207.md) · 99 words
+- [N.J.S.A. 40:37-208. Construction of roadways; acquisition of real estate](40-37-208.md) · 164 words
+- [N.J.S.A. 40:37-209. Survey and map of roadways and boulevards; records](40-37-209.md) · 111 words
+- [N.J.S.A. 40:37-210. Commission may establish grades; pavement and improvement of roadways](40-37-210.md) · 54 words
+- [N.J.S.A. 40:37-211. Condemnation for roadways; commissioners appointed; benefits assessed](40-37-211.md) · 163 words
+- [N.J.S.A. 40:37-212. Commissioners; appointment; duties; oaths](40-37-212.md) · 160 words
+- [N.J.S.A. 40:37-213. Hearing and notice; view premises; report](40-37-213.md) · 168 words
+- [N.J.S.A. 40:37-214. Court to hear objections to report; confirmation](40-37-214.md) · 197 words
+- [N.J.S.A. 40:37-215. Rules of procedure](40-37-215.md) · 28 words
+- [N.J.S.A. 40:37-216. Compensation of commissioners; expenses; inclusion in cost of improvement](40-37-216.md) · 79 words
+- [N.J.S.A. 40:37-217. Benefits assessed deducted from damages awarded](40-37-217.md) · 93 words
+- [N.J.S.A. 40:37-218. Award collected by suit](40-37-218.md) · 63 words
+- [N.J.S.A. 40:37-219. Assessments a lien; collection; action at law](40-37-219.md) · 107 words
+- [N.J.S.A. 40:37-220. Assessments for benefits; disposition of funds; payment of bonds](40-37-220.md) · 54 words
+- [N.J.S.A. 40:37-221. Assessments a lien until paid](40-37-221.md) · 28 words
+- [N.J.S.A. 40:37-222. Sale of lands for unpaid assessments; notice and publication](40-37-222.md) · 163 words
+- [N.J.S.A. 40:37-223. Sale for term of years](40-37-223.md) · 136 words
+- [N.J.S.A. 40:37-224. Adjournment of sale; notice](40-37-224.md) · 22 words
+- [N.J.S.A. 40:37-225. Certificate of sale; issuance; assignability; recording](40-37-225.md) · 144 words
+- [N.J.S.A. 40:37-226. Redemption of property sold](40-37-226.md) · 101 words
+- [N.J.S.A. 40:37-227. Time for redemption; declaration of sale; contents; filing](40-37-227.md) · 161 words
+- [N.J.S.A. 40:37-228. Effect of declaration of sale; liability for waste](40-37-228.md) · 103 words
+- [N.J.S.A. 40:37-229. Redemption by mortgagee; notice to mortgagee; rights after redemption](40-37-229.md) · 196 words
+- [N.J.S.A. 40:37-230. Unsold lands struck off to board](40-37-230.md) · 108 words
+- [N.J.S.A. 40:37-231. Freeholders to borrow money upon requisition of park commission; bonds; limitation](40-37-231.md) · 94 words
+- [N.J.S.A. 40:37-232. Additional bond issues](40-37-232.md) · 85 words
+- [N.J.S.A. 40:37-233. Appropriations; action by freeholders](40-37-233.md) · 39 words
+- [N.J.S.A. 40:37-234. Appropriations for current expenses included in county budget](40-37-234.md) · 32 words
+- [N.J.S.A. 40:37-235. Bond issues; law applicable; deductions from debt statement](40-37-235.md) · 109 words
+- [N.J.S.A. 40:37-236. Certain expenses replaced by bond issue; limitation](40-37-236.md) · 77 words
+- [N.J.S.A. 40:37-237. Amount collected from benefit assessments applied to payment of bonds](40-37-237.md) · 55 words
+- [N.J.S.A. 40:37-238. Lands used only for park purposes; railroads excluded; exceptions](40-37-238.md) · 96 words
+- [N.J.S.A. 40:37-239. Sale of real estate in certain cases; vacation of roadways](40-37-239.md) · 143 words
+- [N.J.S.A. 40:37-240. Rules and regulations; notice; penalties; disposition of](40-37-240.md) · 122 words
+- [N.J.S.A. 40:37-241. Transfer of municipal parks and streets to county park commission](40-37-241.md) · 59 words
+- [N.J.S.A. 40:37-242. Referendum; submission at general election; notice](40-37-242.md) · 78 words
+- [N.J.S.A. 40:37-243. Ballot, form and content](40-37-243.md) · 108 words
+- [N.J.S.A. 40:37-244. Vote required for adoption](40-37-244.md) · 76 words
+- [N.J.S.A. 40:37-245. Results returned and certified; record of](40-37-245.md) · 62 words
+- [N.J.S.A. 40:37-246. Clerk to deliver copy to freeholders; appointment of commissioners](40-37-246.md) · 69 words
+- [N.J.S.A. 40:37-247. Election expenses; payment by county](40-37-247.md) · 53 words
+- [N.J.S.A. 40:37-248. Petition for submission](40-37-248.md) · 135 words
+- [N.J.S.A. 40:37-249. Petition; contents](40-37-249.md) · 63 words
+- [N.J.S.A. 40:37-250. Freeholders choose law to be submitted; notice to county clerk](40-37-250.md) · 115 words
+- [N.J.S.A. 40:37-251. Ballot; law applicable](40-37-251.md) · 106 words
+- [N.J.S.A. 40:37-252. Maintenance; annual appropriation](40-37-252.md) · 107 words
+- [N.J.S.A. 40:37-253. Acquisition and improvement of other lands](40-37-253.md) · 101 words
+- [N.J.S.A. 40:37-254. Purchase and condemnation of contiguous lands](40-37-254.md) · 81 words
+- [N.J.S.A. 40:37-255. Surveys and maps](40-37-255.md) · 89 words
+- [N.J.S.A. 40:37-256. General powers](40-37-256.md) · 131 words
+- [N.J.S.A. 40:37-257. Condemnation procedure; assessments for benefits; award of damages](40-37-257.md) · 291 words
+- [N.J.S.A. 40:37-258. Construction of casino, stadium and other structures](40-37-258.md) · 60 words
+- [N.J.S.A. 40:37-259. Rules and regulations; penalties](40-37-259.md) · 93 words
+- [N.J.S.A. 40:37-260. Bond issues](40-37-260.md) · 83 words
+- [N.J.S.A. 40:37-261. Establishment of park police system; composition; rules and regulations](40-37-261.md) · 168 words
+- [N.J.S.A. 40:37-262. Powers of park police](40-37-262.md) · 119 words

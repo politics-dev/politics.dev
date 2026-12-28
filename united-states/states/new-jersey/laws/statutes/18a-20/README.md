@@ -1,0 +1,55 @@
+# N.J.S.A. 18A:20
+
+New Jersey Statutes, Title 18A. Education, chapter 20. Code id: `us-nj/statutes`. 51 sections, 8,512 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:20-1. Title in board of education](18A-20-1.md) · 116 words
+- [N.J.S.A. 18A:20-2. Purchase and sale of property in general](18A-20-2.md) · 70 words
+- [N.J.S.A. 18A:20-2.1. Transfer of title of painting or work of art to municipality; public display](18A-20-2.1.md) · 78 words
+- [N.J.S.A. 18A:20-2.2. Use of school district surplus funds for joint acquisition of land for recreation, conservation purposes](18A-20-2.2.md) · 145 words
+- [N.J.S.A. 18A:20-3. Acquisition of outstanding interest in real property](18A-20-3.md) · 35 words
+- [N.J.S.A. 18A:20-4. Acceptance and use of gifts](18A-20-4.md) · 118 words
+- [N.J.S.A. 18A:20-4.1. Type II districts; acquisition of property without authorization of voters](18A-20-4.1.md) · 134 words
+- [N.J.S.A. 18A:20-4.2. Powers of boards concerning real property](18A-20-4.2.md) · 1,293 words
+- [N.J.S.A. 18A:20-4.3. Construction, alteration or repair work upon premises to be leased to board of education; public work](18A-20-4.3.md) · 135 words
+- [N.J.S.A. 18A:20-4.4. Contract provision for payment of prevailing wage rate; necessity](18A-20-4.4.md) · 147 words
+- [N.J.S.A. 18A:20-4.5. Contractor's or subcontractor's failure to pay prevailing wage; determination and effect](18A-20-4.5.md) · 249 words
+- [N.J.S.A. 18A:20-5. Disposition of property and title of purchaser](18A-20-5.md) · 112 words
+- [N.J.S.A. 18A:20-6. Public sale; advertisement; exceptions](18A-20-6.md) · 172 words
+- [N.J.S.A. 18A:20-7. Sale at fixed minimum prices; rejection of bids](18A-20-7.md) · 258 words
+- [N.J.S.A. 18A:20-8. Exchange of lands](18A-20-8.md) · 68 words
+- [N.J.S.A. 18A:20-8.1. Transfer of land for vocational school purposes](18A-20-8.1.md) · 52 words
+- [N.J.S.A. 18A:20-8.2. Lease of school lands](18A-20-8.2.md) · 522 words
+- [N.J.S.A. 18A:20-9. Conveyance of certain school property for public, civic purposes for nominal consideration](18A-20-9.md) · 370 words
+- [N.J.S.A. 18A:20-9.1. Conveyance of certain sewer lines to a municipality](18A-20-9.1.md) · 79 words
+- [N.J.S.A. 18A:20-9.2. Sale of school property to nonprofit private school for students with disabilities](18A-20-9.2.md) · 209 words
+- [N.J.S.A. 18A:20-10. Lands conveyed on condition](18A-20-10.md) · 214 words
+- [N.J.S.A. 18A:20-11. Property devised in trust](18A-20-11.md) · 117 words
+- [N.J.S.A. 18A:20-12. Proceedings to sell; when authorized](18A-20-12.md) · 180 words
+- [N.J.S.A. 18A:20-13. Sale of real estate charged with private bequest](18A-20-13.md) · 124 words
+- [N.J.S.A. 18A:20-14. Sale; when ordered](18A-20-14.md) · 111 words
+- [N.J.S.A. 18A:20-15. Conveyance; title of purchaser](18A-20-15.md) · 48 words
+- [N.J.S.A. 18A:20-16. Investment of proceeds under direction of superior court](18A-20-16.md) · 92 words
+- [N.J.S.A. 18A:20-17. Equipping and establishing playgrounds, etc., funds](18A-20-17.md) · 99 words
+- [N.J.S.A. 18A:20-18. Transfer by municipality to board of education](18A-20-18.md) · 105 words
+- [N.J.S.A. 18A:20-19. Funds for maintenance of playgrounds and recreation places](18A-20-19.md) · 64 words
+- [N.J.S.A. 18A:20-20. Control and regulation of playgrounds and recreation places](18A-20-20.md) · 45 words
+- [N.J.S.A. 18A:20-21. Supervisors and other employees](18A-20-21.md) · 39 words
+- [N.J.S.A. 18A:20-22. School districts joining with municipality or county in equipment and operation](18A-20-22.md) · 80 words
+- [N.J.S.A. 18A:20-23. Local improvement assessments; payment of](18A-20-23.md) · 42 words
+- [N.J.S.A. 18A:20-24. Funds; how raised](18A-20-24.md) · 30 words
+- [N.J.S.A. 18A:20-25. Insurance of property](18A-20-25.md) · 31 words
+- [N.J.S.A. 18A:20-26. Board of education of city district may insure in municipal fund](18A-20-26.md) · 59 words
+- [N.J.S.A. 18A:20-27. Each building and its contents insured separately](18A-20-27.md) · 42 words
+- [N.J.S.A. 18A:20-28. Fixing and payment of premiums](18A-20-28.md) · 68 words
+- [N.J.S.A. 18A:20-29. Investment of premiums](18A-20-29.md) · 82 words
+- [N.J.S.A. 18A:20-30. Appropriations to municipal fund](18A-20-30.md) · 79 words
+- [N.J.S.A. 18A:20-31. Adjustment and payment of losses](18A-20-31.md) · 113 words
+- [N.J.S.A. 18A:20-32. Commissioners may insure buildings and property in insurance companies](18A-20-32.md) · 89 words
+- [N.J.S.A. 18A:20-33. Insurance money; use for reconstruction or repair](18A-20-33.md) · 151 words
+- [N.J.S.A. 18A:20-34. Schoolhouse, rooms; permitted usage](18A-20-34.md) · 184 words
+- [N.J.S.A. 18A:20-34.1. Rules, regulations relative to child care services, programs](18A-20-34.1.md) · 30 words
+- [N.J.S.A. 18A:20-36. Commissioner may order alteration or abandonment of buildings](18A-20-36.md) · 31 words
+- [N.J.S.A. 18A:20-37. Purchase of certain types of securities; definitions](18A-20-37.md) · 1,425 words
+- [N.J.S.A. 18A:20-38. Record of receipt; report; filing; transmittal of securities to depository](18A-20-38.md) · 124 words
+- [N.J.S.A. 18A:20-39. Securities not to be canceled; sale; resolution](18A-20-39.md) · 36 words
+- [N.J.S.A. 18A:20-40. Testing for radon in public school building](18A-20-40.md) · 216 words

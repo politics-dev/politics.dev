@@ -1,0 +1,47 @@
+# N.J.S.A. 34:2
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 2. Code id: `us-nj/statutes`. 43 sections, 11,275 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:2-1. Definitions](34-2-1.md) · 96 words
+- [N.J.S.A. 34:2-21.1. Definitions](34-2-21.1.md) · 714 words
+- [N.J.S.A. 34:2-21.1a. Database created, maintained, employment of minors; employer registration, required; rules, regulations](34-2-21.1a.md) · 1,091 words
+- [N.J.S.A. 34:2-21.2. Minors under 16 not to be employed; exceptions; nonresidents](34-2-21.2.md) · 302 words
+- [N.J.S.A. 34:2-21.3. Limitations on minors' working hours](34-2-21.3.md) · 877 words
+- [N.J.S.A. 34:2-21.4. Lunch period for minors under 18](34-2-21.4.md) · 51 words
+- [N.J.S.A. 34:2-21.5. Posting of law, list of prohibited occupations and schedule of hours of labor; permitting minors to begin later or stop earlier than time stated in schedule](34-2-21.5.md) · 203 words
+- [N.J.S.A. 34:2-21.6. Record of employment of minors under 19](34-2-21.6.md) · 146 words
+- [N.J.S.A. 34:2-21.15. Street trade; agricultural pursuits; ages when permitted; special permits; newspaper carriers](34-2-21.15.md) · 784 words
+- [N.J.S.A. 34:2-21.16. Fees or expenses not to be paid by child, parent or guardian](34-2-21.16.md) · 41 words
+- [N.J.S.A. 34:2-21.17. Prohibited employment](34-2-21.17.md) · 825 words
+- [N.J.S.A. 34:2-21.17a. Inapplicability of s. 34:2-21.17 to participants in junior achievement program](34-2-21.17a.md) · 72 words
+- [N.J.S.A. 34:2-21.17b. Provisions for minors as volunteers at recycling centers](34-2-21.17b.md) · 284 words
+- [N.J.S.A. 34:2-21.17c. Not considered employee](34-2-21.17c.md) · 64 words
+- [N.J.S.A. 34:2-21.17d. Employment of minors as volunteers for certain nonprofit organizations](34-2-21.17d.md) · 332 words
+- [N.J.S.A. 34:2-21.17e. Minor working voluntarily not deemed employee](34-2-21.17e.md) · 65 words
+- [N.J.S.A. 34:2-21.17f. Inapplicability of C.34:2-21.17 under certain circumstances; "educational program in science" defined](34-2-21.17f.md) · 150 words
+- [N.J.S.A. 34:2-21.17g. Rules, regulations](34-2-21.17g.md) · 36 words
+- [N.J.S.A. 34:2-21.18. Enforcement of act; inspection of places and certificates](34-2-21.18.md) · 140 words
+- [N.J.S.A. 34:2-21.19. Penalty, Child Labor Law Enforcement Trust Fund, Advisory Board; annual report](34-2-21.19.md) · 899 words
+- [N.J.S.A. 34:2-21.20. Partial invalidity](34-2-21.20.md) · 39 words
+- [N.J.S.A. 34:2-21.21. Repeals](34-2-21.21.md) · 30 words
+- [N.J.S.A. 34:2-21.22. Effective date](34-2-21.22.md) · 13 words
+- [N.J.S.A. 34:2-21.22a. Newspaperboys; effect of act upon rights under Workmen's Compensation Act](34-2-21.22a.md) · 32 words
+- [N.J.S.A. 34:2-21.57. Definitions](34-2-21.57.md) · 231 words
+- [N.J.S.A. 34:2-21.58. Theatrical productions; employment of minors under 16](34-2-21.58.md) · 620 words
+- [N.J.S.A. 34:2-21.59. Permit; grounds for issuance](34-2-21.59.md) · 1,132 words
+- [N.J.S.A. 34:2-21.60. Refusal to grant permit or certificate; grounds; record](34-2-21.60.md) · 70 words
+- [N.J.S.A. 34:2-21.61. Renewal of permits; inspection](34-2-21.61.md) · 32 words
+- [N.J.S.A. 34:2-21.62. Delivery of application to department of labor](34-2-21.62.md) · 16 words
+- [N.J.S.A. 34:2-21.63a. Employment of minor under 16 to perform indecent or immoral exhibition; high misdemeanor](34-2-21.63a.md) · 109 words
+- [N.J.S.A. 34:2-21.63b. Violations; penalty](34-2-21.63b.md) · 188 words
+- [N.J.S.A. 34:2-21.64. Forms and regulations; safeguards governing working conditions, supervision and education](34-2-21.64.md) · 92 words
+- [N.J.S.A. 34:2-21.65. Minor employed by vlogger, conditions](34-2-21.65.md) · 418 words
+- [N.J.S.A. 34:2-21.66. Compensation, minor employed in vlogging](34-2-21.66.md) · 485 words
+- [N.J.S.A. 34:2-29. Seats to be provided](34-2-29.md) · 64 words
+- [N.J.S.A. 34:2-30. Inspections](34-2-30.md) · 59 words
+- [N.J.S.A. 34:2-30.1. Penalty; notice to offender](34-2-30.1.md) · 94 words
+- [N.J.S.A. 34:2-31. Protection of openings in floor](34-2-31.md) · 68 words
+- [N.J.S.A. 34:2-32. Ventilation](34-2-32.md) · 71 words
+- [N.J.S.A. 34:2-33. Toilet facilities](34-2-33.md) · 63 words
+- [N.J.S.A. 34:2-34. Abstract of law; posting](34-2-34.md) · 65 words
+- [N.J.S.A. 34:2-35. Orders for enforcement of article; penalty](34-2-35.md) · 112 words

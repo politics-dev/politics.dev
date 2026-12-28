@@ -1,0 +1,112 @@
+# N.J.S.A. 26:2J
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 2J. Code id: `us-nj/statutes`. 108 sections, 36,331 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:2J-1. Short title](26-2J-1.md) · 11 words
+- [N.J.S.A. 26:2J-2. Definitions](26-2J-2.md) · 288 words
+- [N.J.S.A. 26:2J-3. Establishment of health maintenance organizations](26-2J-3.md) · 783 words
+- [N.J.S.A. 26:2J-4. Issuance of certificate of authority](26-2J-4.md) · 582 words
+- [N.J.S.A. 26:2J-4.1. Health maintenance organization to pay benefits for treatment of Wilm's tumor](26-2J-4.1.md) · 86 words
+- [N.J.S.A. 26:2J-4.4. Health maintenance organization, mammogram examination benefits](26-2J-4.4.md) · 333 words
+- [N.J.S.A. 26:2J-4.5. Health maintenance organization, benefits for "off-label" drugs required](26-2J-4.5.md) · 303 words
+- [N.J.S.A. 26:2J-4.6. Health maintenance organization, benefits for health promotion](26-2J-4.6.md) · 650 words
+- [N.J.S.A. 26:2J-4.7. Requirements for health maintenance organization providing benefits for pharmacy services](26-2J-4.7.md) · 787 words
+- [N.J.S.A. 26:2J-4.8. Benefits for certain cancer treatments](26-2J-4.8.md) · 195 words
+- [N.J.S.A. 26:2J-4.9. Coverage for birth and natal care; HMO](26-2J-4.9.md) · 306 words
+- [N.J.S.A. 26:2J-4.10. Health maintenance organization, child screening, blood lead, hearing loss; immunizations](26-2J-4.10.md) · 427 words
+- [N.J.S.A. 26:2J-4.11. Coverage, diabetes treatment by HMO contracts](26-2J-4.11.md) · 631 words
+- [N.J.S.A. 26:2J-4.12. HMO contracts, Pap smear benefits](26-2J-4.12.md) · 165 words
+- [N.J.S.A. 26:2J-4.13. HMO certificate of authority, prostate cancer testing](26-2J-4.13.md) · 152 words
+- [N.J.S.A. 26:2J-4.14. HMO to provide benefits for reconstructive breast surgery](26-2J-4.14.md) · 179 words
+- [N.J.S.A. 26:2J-4.15. Coverage for minimum inpatient care following mastectomy by HMO](26-2J-4.15.md) · 261 words
+- [N.J.S.A. 26:2J-4.16. Applicability of Health Care Quality Act](26-2J-4.16.md) · 88 words
+- [N.J.S.A. 26:2J-4.17. Coverage for treatment of inherited metabolic diseases by health maintenance organization](26-2J-4.17.md) · 273 words
+- [N.J.S.A. 26:2J-4.18. Coverage for treatment of domestic violence injuries by health maintenance organization](26-2J-4.18.md) · 97 words
+- [N.J.S.A. 26:2J-4.19. Coverage for certain dental procedures for the severely disabled or child age five or under by HMO](26-2J-4.19.md) · 172 words
+- [N.J.S.A. 26:2J-4.20. HMO to provide coverage for mental health conditions, substance use disorders; collaborative care model](26-2J-4.20.md) · 432 words
+- [N.J.S.A. 26:2J-4.21. HMO to provide continuing nursing home care, certain](26-2J-4.21.md) · 353 words
+- [N.J.S.A. 26:2J-4.22. Coverage for hemophilia services by HMO](26-2J-4.22.md) · 97 words
+- [N.J.S.A. 26:2J-4.23. Health maintenance organization to provide coverage for treatment of infertility](26-2J-4.23.md) · 916 words
+- [N.J.S.A. 26:2J-4.24. HMO agreement to provide coverage for colorectal cancer screening](26-2J-4.24.md) · 216 words
+- [N.J.S.A. 26:2J-4.25. Health maintenance organization prescription drug plans to cover certain infant formulas](26-2J-4.25.md) · 188 words
+- [N.J.S.A. 26:2J-4.26. HMO required to cover certain out-of-network services](26-2J-4.26.md) · 84 words
+- [N.J.S.A. 26:2J-4.27. HMO to offer coverage for domestic partner](26-2J-4.27.md) · 115 words
+- [N.J.S.A. 26:2J-4.28. HMO, high deductible, coverage for preventive care](26-2J-4.28.md) · 172 words
+- [N.J.S.A. 26:2J-4.29. Health service corporation, coverage for prescription female contraceptives](26-2J-4.29.md) · 150 words
+- [N.J.S.A. 26:2J-4.30. Health maintenance organization, coverage for contraceptives](26-2J-4.30.md) · 509 words
+- [N.J.S.A. 26:2J-4.31. HMOs to provide benefits for orthotic and prosthetic appliances](26-2J-4.31.md) · 297 words
+- [N.J.S.A. 26:2J-4.32. Health maintenance organization to provide coverage for hearing aids, cochlear implant for enrollee](26-2J-4.32.md) · 228 words
+- [N.J.S.A. 26:2J-4.33. Health maintenance organization to provide installment payments to obstetrical provider for maternity services](26-2J-4.33.md) · 160 words
+- [N.J.S.A. 26:2J-4.34. Health maintenance organization to provide benefits for treatment of autism or other developmental disability](26-2J-4.34.md) · 740 words
+- [N.J.S.A. 26:2J-4.35. HMO to provide coverage for oral anticancer medications](26-2J-4.35.md) · 227 words
+- [N.J.S.A. 26:2J-4.36. HMO to provide coverage for sickle cell anemia](26-2J-4.36.md) · 155 words
+- [N.J.S.A. 26:2J-4.37. Health maintenance organization to provide coverage for prescription eye drops](26-2J-4.37.md) · 189 words
+- [N.J.S.A. 26:2J-4.38. Health maintenance organization, coverage for synchronization of prescribed medications](26-2J-4.38.md) · 282 words
+- [N.J.S.A. 26:2J-4.39. Health maintenance organization contract to provide benefits for substance use disorder](26-2J-4.39.md) · 1,278 words
+- [N.J.S.A. 26:2J-4.40. Health maintenance organization to provide coverage regardless of gender identity, expression](26-2J-4.40.md) · 529 words
+- [N.J.S.A. 26:2J-4.41. HMO to cover digital tomosynthesis of the breast](26-2J-4.41.md) · 186 words
+- [N.J.S.A. 26:2J-4.42. HMO to provide coverage for donated human breast milk](26-2J-4.42.md) · 363 words
+- [N.J.S.A. 26:2J-4.43. Health maintenance organization to provide coverage for standard fertility preservation services](26-2J-4.43.md) · 331 words
+- [N.J.S.A. 26:2J-4.44. Health maintenance organization to provide coverage for breastfeeding support](26-2J-4.44.md) · 1,233 words
+- [N.J.S.A. 26:2J-4.45. Health maintenance organization to cover preventive services](26-2J-4.45.md) · 568 words
+- [N.J.S.A. 26:2J-4.46. Health maintenance organization to provide certain coverage for prescription drugs](26-2J-4.46.md) · 416 words
+- [N.J.S.A. 26:2J-4.47. Health maintenance organization to cover adolescent depression screenings](26-2J-4.47.md) · 198 words
+- [N.J.S.A. 26:2J-4.48. HMO to cover newborn home nurse visitation](26-2J-4.48.md) · 587 words
+- [N.J.S.A. 26:2J-4.49. Contract, health care services, coverage, epinephrine auto-injector device](26-2J-4.49.md) · 271 words
+- [N.J.S.A. 26:2J-4.50. Contract, health care services, coverage, prescription asthma inhaler](26-2J-4.50.md) · 282 words
+- [N.J.S.A. 26:2J-4.51. Biomarker precision medical testing coverage, health maintenance organization contracts](26-2J-4.51.md) · 538 words
+- [N.J.S.A. 26:2J-4.52. Certificate of authority to establish and operate a health maintenance organization, HIV preexposure prophylaxis, HIV postexposure prophylaxis](26-2J-4.52.md) · 519 words
+- [N.J.S.A. 26:2J-4.53. Benefits provided under enrollee agreements](26-2J-4.53.md) · 303 words
+- [N.J.S.A. 26:2J-5. Powers of health maintenance organizations](26-2J-5.md) · 399 words
+- [N.J.S.A. 26:2J-6. Governing body](26-2J-6.md) · 61 words
+- [N.J.S.A. 26:2J-7. Protection against wrongful acts](26-2J-7.md) · 38 words
+- [N.J.S.A. 26:2J-8. Evidence of coverage](26-2J-8.md) · 683 words
+- [N.J.S.A. 26:2J-8.1. Health maintenance organization to receive, transmit transactions electronically; standards](26-2J-8.1.md) · 3,218 words
+- [N.J.S.A. 26:2J-9. Annual report](26-2J-9.md) · 170 words
+- [N.J.S.A. 26:2J-10. Information to enrollees](26-2J-10.md) · 80 words
+- [N.J.S.A. 26:2J-10.1. Coverage provided by health maintenance organization for subscriber's child](26-2J-10.1.md) · 429 words
+- [N.J.S.A. 26:2J-10.2. Requirements applicable to State Medicaid](26-2J-10.2.md) · 59 words
+- [N.J.S.A. 26:2J-10.3. Coverage for certain dependents until age 31 by health maintenance organization](26-2J-10.3.md) · 1,031 words
+- [N.J.S.A. 26:2J-11. Annual open enrollment period](26-2J-11.md) · 257 words
+- [N.J.S.A. 26:2J-11.1. Failure to agree on terms; four-month extension; notification of options](26-2J-11.1.md) · 186 words
+- [N.J.S.A. 26:2J-12. Complaint system](26-2J-12.md) · 159 words
+- [N.J.S.A. 26:2J-13. Investments](26-2J-13.md) · 71 words
+- [N.J.S.A. 26:2J-14. Protection against insolvency](26-2J-14.md) · 87 words
+- [N.J.S.A. 26:2J-15. Prohibited practices for health maintenance organization](26-2J-15.md) · 545 words
+- [N.J.S.A. 26:2J-15.1. Health care services contract, exclusion, rates, terms based on genetic information prohibited](26-2J-15.1.md) · 126 words
+- [N.J.S.A. 26:2J-16. Regulation of agents](26-2J-16.md) · 57 words
+- [N.J.S.A. 26:2J-17. Powers of insurers and hospital and medical service corporations](26-2J-17.md) · 190 words
+- [N.J.S.A. 26:2J-18. Examinations](26-2J-18.md) · 155 words
+- [N.J.S.A. 26:2J-18.1. Examination of HMO by Commissioner of Banking and Insurance](26-2J-18.1.md) · 128 words
+- [N.J.S.A. 26:2J-18.2. Definitions relative to risk based capital requirements for HMOs](26-2J-18.2.md) · 41 words
+- [N.J.S.A. 26:2J-18.3. Increase of capital, surplus; methods, procedures](26-2J-18.3.md) · 457 words
+- [N.J.S.A. 26:2J-18.4. Factors in determining change in capital, surplus](26-2J-18.4.md) · 223 words
+- [N.J.S.A. 26:2J-18.5. Noncompliance, penalties](26-2J-18.5.md) · 33 words
+- [N.J.S.A. 26:2J-18.6. Regulations](26-2J-18.6.md) · 28 words
+- [N.J.S.A. 26:2J-19. Suspension or revocation of certificate of authority](26-2J-19.md) · 456 words
+- [N.J.S.A. 26:2J-21. Regulation](26-2J-21.md) · 82 words
+- [N.J.S.A. 26:2J-22. Administrative procedures](26-2J-22.md) · 282 words
+- [N.J.S.A. 26:2J-23. Fees](26-2J-23.md) · 279 words
+- [N.J.S.A. 26:2J-24. Administrative penalty; enforcement](26-2J-24.md) · 486 words
+- [N.J.S.A. 26:2J-25. Statutory construction and relationship to other laws](26-2J-25.md) · 329 words
+- [N.J.S.A. 26:2J-26. Filings and reports as public documents](26-2J-26.md) · 84 words
+- [N.J.S.A. 26:2J-27. Confidentiality of medical information](26-2J-27.md) · 138 words
+- [N.J.S.A. 26:2J-28. Commissioner of health's authority to contract](26-2J-28.md) · 57 words
+- [N.J.S.A. 26:2J-29. Enrollment of State employees](26-2J-29.md) · 124 words
+- [N.J.S.A. 26:2J-30. Severability](26-2J-30.md) · 49 words
+- [N.J.S.A. 26:2J-31. Definitions](26-2J-31.md) · 405 words
+- [N.J.S.A. 26:2J-32. Applicability of act](26-2J-32.md) · 81 words
+- [N.J.S.A. 26:2J-33. Avoidance of duplication of benefits, regulations](26-2J-33.md) · 162 words
+- [N.J.S.A. 26:2J-34. Coverage for preexisting condition](26-2J-34.md) · 85 words
+- [N.J.S.A. 26:2J-35. Regulations](26-2J-35.md) · 167 words
+- [N.J.S.A. 26:2J-36. Authorization for health maintenance organization to offer, provide medicare supplement health care services](26-2J-36.md) · 109 words
+- [N.J.S.A. 26:2J-37. Submission of underlying plan; rate filings](26-2J-37.md) · 639 words
+- [N.J.S.A. 26:2J-38. Outline of coverage delivered to applicant](26-2J-38.md) · 466 words
+- [N.J.S.A. 26:2J-39. 30-day return provision, refunds](26-2J-39.md) · 91 words
+- [N.J.S.A. 26:2J-40. Filing of copy of advertising materials, regulations](26-2J-40.md) · 227 words
+- [N.J.S.A. 26:2J-41. Additional remedies](26-2J-41.md) · 75 words
+- [N.J.S.A. 26:2J-42. Health maintenance organization contract; compliance](26-2J-42.md) · 204 words
+- [N.J.S.A. 26:2J-43. Filing of contract or related form](26-2J-43.md) · 950 words
+- [N.J.S.A. 26:2J-44. Contract forms; certification memorandum](26-2J-44.md) · 716 words
+- [N.J.S.A. 26:2J-47. Annual assessment on HMOs](26-2J-47.md) · 439 words
+- [N.J.S.A. 26:2J-48. Health maintenance organization, aggregate benefits](26-2J-48.md) · 357 words

@@ -1,0 +1,94 @@
+# N.J.S.A. 26:2K
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 2K. Code id: `us-nj/statutes`. 90 sections, 14,806 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:2K-7. Definitions](26-2K-7.md) · 425 words
+- [N.J.S.A. 26:2K-8. Mobile intensive care paramedic; licensure from commissioner; written standards; examination; register of applicants](26-2K-8.md) · 346 words
+- [N.J.S.A. 26:2K-8.1. Licensure disqualification, revocation; criminal history record background check; relicensure conditions](26-2K-8.1.md) · 707 words
+- [N.J.S.A. 26:2K-8.2. Applicant information, criminal history record background check; fingerprint data; disqualification basis identified; petition, hearing](26-2K-8.2.md) · 270 words
+- [N.J.S.A. 26:2K-8.3. Criminal history record background check cost](26-2K-8.3.md) · 33 words
+- [N.J.S.A. 26:2K-9. Revocation of certificate](26-2K-9.md) · 29 words
+- [N.J.S.A. 26:2K-9.1. Mobile integrated health program established, Department of Health](26-2K-9.1.md) · 179 words
+- [N.J.S.A. 26:2K-10. Performance of advanced life support services; supervision from physician; authorized, approved scope of practice](26-2K-10.md) · 368 words
+- [N.J.S.A. 26:2K-11. Performance of advanced life support procedure; immediate danger of patient](26-2K-11.md) · 69 words
+- [N.J.S.A. 26:2K-11.1. Volunteer paramedic unit members responding to emergency, jointly, separately](26-2K-11.1.md) · 147 words
+- [N.J.S.A. 26:2K-12. Mobile intensive care units](26-2K-12.md) · 620 words
+- [N.J.S.A. 26:2K-12.1. Hospitals in certain municipalities, requirements for provision of emergency medical services](26-2K-12.1.md) · 240 words
+- [N.J.S.A. 26:2K-12.2. Conditions for licensure for emergency medical services provider](26-2K-12.2.md) · 160 words
+- [N.J.S.A. 26:2K-13. Provision of life support services; advertisement or dissemination of information prohibited; impersonation of paramedic prohibited](26-2K-13.md) · 69 words
+- [N.J.S.A. 26:2K-14. Liability for civil damages](26-2K-14.md) · 104 words
+- [N.J.S.A. 26:2K-15. Violations; penalties](26-2K-15.md) · 73 words
+- [N.J.S.A. 26:2K-16. State Emergency Medical Services Medical Director, qualifications, responsibilities; mobile intensive care advisory council, purpose, roles](26-2K-16.md) · 441 words
+- [N.J.S.A. 26:2K-17. Rules and regulations](26-2K-17.md) · 65 words
+- [N.J.S.A. 26:2K-18. Duties of mobile intensive care paramedic; interpretation of act](26-2K-18.md) · 88 words
+- [N.J.S.A. 26:2K-19. Emergency service training program; construction of act](26-2K-19.md) · 36 words
+- [N.J.S.A. 26:2K-20. Duties of health care professionals; construction of act](26-2K-20.md) · 44 words
+- [N.J.S.A. 26:2K-21. Definitions](26-2K-21.md) · 246 words
+- [N.J.S.A. 26:2K-22. Pilot program](26-2K-22.md) · 98 words
+- [N.J.S.A. 26:2K-23. 3-year limit](26-2K-23.md) · 42 words
+- [N.J.S.A. 26:2K-24. Conditions for performance of services](26-2K-24.md) · 112 words
+- [N.J.S.A. 26:2K-25. Certification](26-2K-25.md) · 163 words
+- [N.J.S.A. 26:2K-26. Revocation](26-2K-26.md) · 27 words
+- [N.J.S.A. 26:2K-27. Authorization](26-2K-27.md) · 67 words
+- [N.J.S.A. 26:2K-28. Advertising restrictions](26-2K-28.md) · 54 words
+- [N.J.S.A. 26:2K-29. Immunity](26-2K-29.md) · 78 words
+- [N.J.S.A. 26:2K-30. Penalty](26-2K-30.md) · 73 words
+- [N.J.S.A. 26:2K-31. Rules, regulations](26-2K-31.md) · 55 words
+- [N.J.S.A. 26:2K-32. Functions limited](26-2K-32.md) · 83 words
+- [N.J.S.A. 26:2K-33. Training program unaffected](26-2K-33.md) · 37 words
+- [N.J.S.A. 26:2K-34. Performance of duties by professionals](26-2K-34.md) · 41 words
+- [N.J.S.A. 26:2K-35. Definitions](26-2K-35.md) · 387 words
+- [N.J.S.A. 26:2K-36. Emergency Medical Service Helicopter Response Program](26-2K-36.md) · 146 words
+- [N.J.S.A. 26:2K-36.1. New Jersey Emergency Medical Service Helicopter Response Program Fund established](26-2K-36.1.md) · 247 words
+- [N.J.S.A. 26:2K-37. Transportation service](26-2K-37.md) · 65 words
+- [N.J.S.A. 26:2K-38. Civil immunity](26-2K-38.md) · 77 words
+- [N.J.S.A. 26:2K-39. Definitions](26-2K-39.md) · 160 words
+- [N.J.S.A. 26:2K-40. Certification as EMT-D, First Responder-D](26-2K-40.md) · 288 words
+- [N.J.S.A. 26:2K-41. Revocation of certification](26-2K-41.md) · 37 words
+- [N.J.S.A. 26:2K-42. False advertising; impersonation of EMT-D, First Responder-D](26-2K-42.md) · 63 words
+- [N.J.S.A. 26:2K-43. Immunity relative to cardiac defibrillation](26-2K-43.md) · 83 words
+- [N.J.S.A. 26:2K-44. Penalty for violation](26-2K-44.md) · 72 words
+- [N.J.S.A. 26:2K-45. Performance of functions necessary for orderly transfer](26-2K-45.md) · 91 words
+- [N.J.S.A. 26:2K-46. Not interference with emergency service training program](26-2K-46.md) · 36 words
+- [N.J.S.A. 26:2K-47. Performance of duties by other health care professional](26-2K-47.md) · 46 words
+- [N.J.S.A. 26:2K-47.1. Definitions relative to administration of epinephrine](26-2K-47.1.md) · 68 words
+- [N.J.S.A. 26:2K-47.2. Administration, maintenance, disposal of auto-injector device; certification; training; fee](26-2K-47.2.md) · 289 words
+- [N.J.S.A. 26:2K-47.3. Purchasing, storing, transporting devices](26-2K-47.3.md) · 91 words
+- [N.J.S.A. 26:2K-47.4. Revocation of certification](26-2K-47.4.md) · 41 words
+- [N.J.S.A. 26:2K-47.5. Authorization for advertising, disseminating information](26-2K-47.5.md) · 35 words
+- [N.J.S.A. 26:2K-47.6. Immunity from civil liability](26-2K-47.6.md) · 99 words
+- [N.J.S.A. 26:2K-47.7. Violations, penalties](26-2K-47.7.md) · 77 words
+- [N.J.S.A. 26:2K-47.8. Construction of act](26-2K-47.8.md) · 123 words
+- [N.J.S.A. 26:2K-47.9. Rules, regulations](26-2K-47.9.md) · 70 words
+- [N.J.S.A. 26:2K-48. Findings, declarations](26-2K-48.md) · 138 words
+- [N.J.S.A. 26:2K-49. Definitions](26-2K-49.md) · 306 words
+- [N.J.S.A. 26:2K-50. Emergency Medical Services for Children program](26-2K-50.md) · 134 words
+- [N.J.S.A. 26:2K-51. Purposes of the program](26-2K-51.md) · 172 words
+- [N.J.S.A. 26:2K-52. Emergency Medical Services for Children Advisory Council](26-2K-52.md) · 393 words
+- [N.J.S.A. 26:2K-53. Rules, regulations](26-2K-53.md) · 27 words
+- [N.J.S.A. 26:2K-54. Short title](26-2K-54.md) · 18 words
+- [N.J.S.A. 26:2K-55. Definitions](26-2K-55.md) · 44 words
+- [N.J.S.A. 26:2K-56. "Emergency Medical Technician Training Fund" established](26-2K-56.md) · 168 words
+- [N.J.S.A. 26:2K-57. Reimbursement of certified agency, organization, entity](26-2K-57.md) · 627 words
+- [N.J.S.A. 26:2K-58. Certified persons not charged a fee](26-2K-58.md) · 53 words
+- [N.J.S.A. 26:2K-59. Establishment of State advisory council for basic and intermediate life support services training](26-2K-59.md) · 482 words
+- [N.J.S.A. 26:2K-60. Requests for assistance of first aid, ambulance, rescue squad](26-2K-60.md) · 268 words
+- [N.J.S.A. 26:2K-61. Agreements for mutual first aid, ambulance, rescue squad assistance](26-2K-61.md) · 166 words
+- [N.J.S.A. 26:2K-62. Suspension of agreement](26-2K-62.md) · 50 words
+- [N.J.S.A. 26:2K-63. Certification as EMT valid for five years](26-2K-63.md) · 38 words
+- [N.J.S.A. 26:2K-64. Rules, regulations](26-2K-64.md) · 28 words
+- [N.J.S.A. 26:2K-65. Written standards for certification as EMT-Basic](26-2K-65.md) · 275 words
+- [N.J.S.A. 26:2K-65.1. Disqualification, EMT certification; criminal history record background check; rehabilitation](26-2K-65.1.md) · 676 words
+- [N.J.S.A. 26:2K-65.2. EMT certification applicant, personal information, criminal history record background check results, notice to applicant; petition, hearing](26-2K-65.2.md) · 265 words
+- [N.J.S.A. 26:2K-65.3. EMT certification candidate, criminal history record background check, costs](26-2K-65.3.md) · 32 words
+- [N.J.S.A. 26:2K-66. Definitions relative to emergency medical services](26-2K-66.md) · 338 words
+- [N.J.S.A. 26:2K-67. Report by provider to department](26-2K-67.md) · 406 words
+- [N.J.S.A. 26:2K-68. System to allow for electronic reporting of information; rules, regulations](26-2K-68.md) · 302 words
+- [N.J.S.A. 26:2K-69. New Jersey Emergency Medical Services Task Force](26-2K-69.md) · 136 words
+- [N.J.S.A. 26:2K-70. Maintenance of trauma patient transfer criteria, agreements by general acute care hospital](26-2K-70.md) · 66 words
+- [N.J.S.A. 26:2K-71. Definitions relative to mobile intensive care paramedics](26-2K-71.md) · 190 words
+- [N.J.S.A. 26:2K-72. Short title](26-2K-72.md) · 17 words
+- [N.J.S.A. 26:2K-73. Findings, declarations](26-2K-73.md) · 144 words
+- [N.J.S.A. 26:2K-74. 9-1-1 first responder dispatchers; designation](26-2K-74.md) · 26 words
+- [N.J.S.A. 26:2K-75. Definitions](26-2K-75.md) · 120 words
+- [N.J.S.A. 26:2K-76. EMTs obtaining authorization to independently administer glucagon, blood glucose tests, procedures](26-2K-76.md) · 321 words

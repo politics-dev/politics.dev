@@ -1,0 +1,77 @@
+# N.J.S.A. 45:5A
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 5A. Code id: `us-nj/statutes`. 73 sections, 15,051 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:5A-1. Short title](45-5A-1.md) · 13 words
+- [N.J.S.A. 45:5A-2. Definitions](45-5A-2.md) · 1,531 words
+- [N.J.S.A. 45:5A-3. Board of examiners; creation; membership; qualifications; terms; vacancies](45-5A-3.md) · 361 words
+- [N.J.S.A. 45:5A-4. Compensation; traveling expenses](45-5A-4.md) · 52 words
+- [N.J.S.A. 45:5A-5. Organization of board; appointment of assistants; incurring of expenses](45-5A-5.md) · 191 words
+- [N.J.S.A. 45:5A-6. Rules and regulations](45-5A-6.md) · 47 words
+- [N.J.S.A. 45:5A-8. Record of proceedings; register of license applications; contents](45-5A-8.md) · 103 words
+- [N.J.S.A. 45:5A-9. Electrical contractors, permit, license required; qualifications; examinations; fees](45-5A-9.md) · 468 words
+- [N.J.S.A. 45:5A-9.1. Electrical contractors, letter of credit, liability insurance required](45-5A-9.1.md) · 203 words
+- [N.J.S.A. 45:5A-11. Issuance of licenses and business permits by board](45-5A-11.md) · 46 words
+- [N.J.S.A. 45:5A-11.1. Registration as qualified journeyman electrician](45-5A-11.1.md) · 117 words
+- [N.J.S.A. 45:5A-11.2. Application for registration as qualified journeyman, apprentice electrician; fees](45-5A-11.2.md) · 220 words
+- [N.J.S.A. 45:5A-11.3. Register of applications](45-5A-11.3.md) · 111 words
+- [N.J.S.A. 45:5A-11.4. Continuing education required for license renewal](45-5A-11.4.md) · 94 words
+- [N.J.S.A. 45:5A-11.5. Waiver of continuing education requirements](45-5A-11.5.md) · 38 words
+- [N.J.S.A. 45:5A-11.6. Renewal cycle for registration](45-5A-11.6.md) · 38 words
+- [N.J.S.A. 45:5A-11.7. Temporary license, out-of-State individual; rules, restrictions](45-5A-11.7.md) · 166 words
+- [N.J.S.A. 45:5A-11.8. Granting licenses without examination](45-5A-11.8.md) · 60 words
+- [N.J.S.A. 45:5A-11.9. Deadline to exchange registration](45-5A-11.9.md) · 315 words
+- [N.J.S.A. 45:5A-12. Examinations; notice](45-5A-12.md) · 174 words
+- [N.J.S.A. 45:5A-13. Initial license or business permit; renewals; fees; applications; duration of license or permit; re-examination](45-5A-13.md) · 376 words
+- [N.J.S.A. 45:5A-13.1. Continuing education requirements for electrical contractors](45-5A-13.1.md) · 49 words
+- [N.J.S.A. 45:5A-13.2. Responsibilities of board as to courses and programs](45-5A-13.2.md) · 98 words
+- [N.J.S.A. 45:5A-13.3. Contents of educational course of study](45-5A-13.3.md) · 143 words
+- [N.J.S.A. 45:5A-13.4. Waiver of continuing education requirement](45-5A-13.4.md) · 36 words
+- [N.J.S.A. 45:5A-13.5. Continuing education credits not required under certain circumstances](45-5A-13.5.md) · 73 words
+- [N.J.S.A. 45:5A-13.6. Carryover of credit hours permitted under certain circumstances](45-5A-13.6.md) · 68 words
+- [N.J.S.A. 45:5A-13.7. Differential in registration fees for non-members](45-5A-13.7.md) · 54 words
+- [N.J.S.A. 45:5A-14. Death or disability of qualifying representative; continuance of business](45-5A-14.md) · 67 words
+- [N.J.S.A. 45:5A-15. Transferability of license or business permit](45-5A-15.md) · 14 words
+- [N.J.S.A. 45:5A-17. Powers of municipalities; violations of municipal ordinances](45-5A-17.md) · 99 words
+- [N.J.S.A. 45:5A-18. Exempt work or construction](45-5A-18.md) · 877 words
+- [N.J.S.A. 45:5A-18.1. Definitions](45-5A-18.1.md) · 395 words
+- [N.J.S.A. 45:5A-19. Bond of contractor](45-5A-19.md) · 147 words
+- [N.J.S.A. 45:5A-21. Disorderly person](45-5A-21.md) · 23 words
+- [N.J.S.A. 45:5A-23. "Fire Alarm, Burglar Alarm and Locksmith Advisory Committee."](45-5A-23.md) · 696 words
+- [N.J.S.A. 45:5A-24. Powers, duties of board](45-5A-24.md) · 288 words
+- [N.J.S.A. 45:5A-25. Requirements for advertising alarm business](45-5A-25.md) · 75 words
+- [N.J.S.A. 45:5A-25.1. Burglar, fire alarm, locksmith services, advertisements, online address, business, individual license number](45-5A-25.1.md) · 106 words
+- [N.J.S.A. 45:5A-26. Application for license as alarm business, locksmithing](45-5A-26.md) · 404 words
+- [N.J.S.A. 45:5A-27. Requirements for licensure](45-5A-27.md) · 364 words
+- [N.J.S.A. 45:5A-27.1. Ineligibility for license to engage in fire alarm business](45-5A-27.1.md) · 58 words
+- [N.J.S.A. 45:5A-28. Nonapplicability of act](45-5A-28.md) · 207 words
+- [N.J.S.A. 45:5A-29. Exemptions from licensing requirement](45-5A-29.md) · 159 words
+- [N.J.S.A. 45:5A-30. Issuance of locksmith license](45-5A-30.md) · 103 words
+- [N.J.S.A. 45:5A-31. Issuance of license to persons engaged in alarm business, locksmithing; duration; renewal; fees](45-5A-31.md) · 173 words
+- [N.J.S.A. 45:5A-32. Requirements for licensee](45-5A-32.md) · 387 words
+- [N.J.S.A. 45:5A-33. Display of identification card](45-5A-33.md) · 231 words
+- [N.J.S.A. 45:5A-34. Requirements for employees of licensee](45-5A-34.md) · 179 words
+- [N.J.S.A. 45:5A-35. Responsibilities of licensee relative to employees](45-5A-35.md) · 373 words
+- [N.J.S.A. 45:5A-36. Municipality, county prohibited from regulating certain locksmiths, alarm businesses](45-5A-36.md) · 287 words
+- [N.J.S.A. 45:5A-36.1. Alarm companies, certain fines imposed by local governments prohibited](45-5A-36.1.md) · 72 words
+- [N.J.S.A. 45:5A-37. Licenses from other jurisdictions](45-5A-37.md) · 62 words
+- [N.J.S.A. 45:5A-38. Rules, regulations](45-5A-38.md) · 32 words
+- [N.J.S.A. 45:5A-39. Definitions relative to pool and spa service contractors, builders, and installers](45-5A-39.md) · 616 words
+- [N.J.S.A. 45:5A-40. "Pool and Spa Service Contractors and Pool and Spa Builders and Installers Advisory Committee"](45-5A-40.md) · 354 words
+- [N.J.S.A. 45:5A-41. Powers of board or committee](45-5A-41.md) · 259 words
+- [N.J.S.A. 45:5A-42. Restricted from advertisement unless requirements are satisfied](45-5A-42.md) · 35 words
+- [N.J.S.A. 45:5A-43. Application for license](45-5A-43.md) · 140 words
+- [N.J.S.A. 45:5A-44. Pool and spa service contracting licensure applicant qualifications](45-5A-44.md) · 641 words
+- [N.J.S.A. 45:5A-45. Inapplicability of act](45-5A-45.md) · 215 words
+- [N.J.S.A. 45:5A-46. License issuance, renewals, fees](45-5A-46.md) · 178 words
+- [N.J.S.A. 45:5A-47. Licensee requirements](45-5A-47.md) · 222 words
+- [N.J.S.A. 45:5A-47.1. Pool and spa service business to secure business permit](45-5A-47.1.md) · 289 words
+- [N.J.S.A. 45:5A-47.2. Subcontractors perform work under supervision of a licensee](45-5A-47.2.md) · 36 words
+- [N.J.S.A. 45:5A-48. Licensee and employee identification cards](45-5A-48.md) · 225 words
+- [N.J.S.A. 45:5A-49. Employee requirements](45-5A-49.md) · 153 words
+- [N.J.S.A. 45:5A-50. Licensee's responsibility for employee](45-5A-50.md) · 127 words
+- [N.J.S.A. 45:5A-51. Municipal and county ordinances, resolutions, rules, regulations disallowed](45-5A-51.md) · 37 words
+- [N.J.S.A. 45:5A-52. Experience and knowledge requirements from another jurisdiction](45-5A-52.md) · 64 words
+- [N.J.S.A. 45:5A-53. Rules, regulations](45-5A-53.md) · 32 words
+- [N.J.S.A. 45:5A-54. Requirements of perimeter fence intrusion protection system](45-5A-54.md) · 229 words
+- [N.J.S.A. 45:5A-55. Regulations relative to licensed electrical contractors](45-5A-55.md) · 76 words

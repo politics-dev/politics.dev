@@ -1,0 +1,87 @@
+# N.J.S.A. 3B:14
+
+New Jersey Statutes, Title 3B. Administration Of Estates--Decedents And Others, chapter 14. Code id: `us-nj/statutes`. 83 sections, 11,572 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 3B:14-1. Survivorship and succession among cofiduciaries; duties and powers](3B-14-1.md) · 98 words
+- [N.J.S.A. 3B:14-2. Appointment of substituted fiduciary in place of one deceased or removed](3B-14-2.md) · 55 words
+- [N.J.S.A. 3B:14-3. Powers and duties of substituted fiduciary](3B-14-3.md) · 96 words
+- [N.J.S.A. 3B:14-4. Actions of succeeding or substituted fiduciary to recover assets misapplied by predecessor](3B-14-4.md) · 81 words
+- [N.J.S.A. 3B:14-5. Removed or discharged fiduciary to deliver assets to successor](3B-14-5.md) · 69 words
+- [N.J.S.A. 3B:14-6. Penalty for failure of removed or discharged fiduciary to account or deliver assets](3B-14-6.md) · 127 words
+- [N.J.S.A. 3B:14-7. Account of removed or discharged fiduciary](3B-14-7.md) · 44 words
+- [N.J.S.A. 3B:14-8. "Engaged in war service" defined](3B-14-8.md) · 128 words
+- [N.J.S.A. 3B:14-9. Appointment of substitute for fiduciary engaged in war service](3B-14-9.md) · 108 words
+- [N.J.S.A. 3B:14-10. Cofiduciaries; terms of instrument](3B-14-10.md) · 123 words
+- [N.J.S.A. 3B:14-11. Substituted fiduciary; bond](3B-14-11.md) · 84 words
+- [N.J.S.A. 3B:14-12. Substituted fiduciary; powers and duties](3B-14-12.md) · 112 words
+- [N.J.S.A. 3B:14-13. Reinstatement of original fiduciary](3B-14-13.md) · 73 words
+- [N.J.S.A. 3B:14-14. Termination of substituted fiduciary's powers and duties; accounting and delivery of assets](3B-14-14.md) · 97 words
+- [N.J.S.A. 3B:14-15. Powers and duties of reinstated fiduciary](3B-14-15.md) · 140 words
+- [N.J.S.A. 3B:14-16. Commissions; apportionment](3B-14-16.md) · 26 words
+- [N.J.S.A. 3B:14-17. More than one substituted fiduciary](3B-14-17.md) · 56 words
+- [N.J.S.A. 3B:14-18. Discharge from office of fiduciary; account; allowances](3B-14-18.md) · 112 words
+- [N.J.S.A. 3B:14-19. Discharge from particular trust; effect](3B-14-19.md) · 70 words
+- [N.J.S.A. 3B:14-20. Discharge of one or more joint fiduciaries](3B-14-20.md) · 19 words
+- [N.J.S.A. 3B:14-21. Removal for cause](3B-14-21.md) · 204 words
+- [N.J.S.A. 3B:14-22. Discharge or removal not to release fiduciary or sureties from certain liabilities](3B-14-22.md) · 68 words
+- [N.J.S.A. 3B:14-23. Powers](3B-14-23.md) · 2,044 words
+- [N.J.S.A. 3B:14-24. Authorization to exercise other powers](3B-14-24.md) · 54 words
+- [N.J.S.A. 3B:14-25. Payment of debt or delivery of certain personal property; requirements](3B-14-25.md) · 147 words
+- [N.J.S.A. 3B:14-26. Release upon payment or delivery in good faith](3B-14-26.md) · 47 words
+- [N.J.S.A. 3B:14-27. When payment or delivery may not be made](3B-14-27.md) · 46 words
+- [N.J.S.A. 3B:14-28. Filing proof of domiciliary foreign fiduciary's authority](3B-14-28.md) · 90 words
+- [N.J.S.A. 3B:14-29. Exercise of powers by domiciliary foreign fiduciary; security for costs](3B-14-29.md) · 126 words
+- [N.J.S.A. 3B:14-30. Termination of domiciliary foreign fiduciary's powers; protection of third persons; exercise of powers binding on local fiduciary](3B-14-30.md) · 155 words
+- [N.J.S.A. 3B:14-31. Personal liability of fiduciary on contracts](3B-14-31.md) · 45 words
+- [N.J.S.A. 3B:14-32. Personal liability for obligations arising from ownership or control of estate; torts](3B-14-32.md) · 34 words
+- [N.J.S.A. 3B:14-33. Asserting claims against estate](3B-14-33.md) · 57 words
+- [N.J.S.A. 3B:14-34. Determining issues of liability between estate and fiduciary](3B-14-34.md) · 26 words
+- [N.J.S.A. 3B:14-35. Liability of fiduciary for improper exercise of power concerning estate](3B-14-35.md) · 60 words
+- [N.J.S.A. 3B:14-36. Voidable sales, encumbrances or transactions; exceptions](3B-14-36.md) · 90 words
+- [N.J.S.A. 3B:14-37. Protection of persons assisting or dealing with fiduciary](3B-14-37.md) · 281 words
+- [N.J.S.A. 3B:14-38. Actions by fiduciaries](3B-14-38.md) · 67 words
+- [N.J.S.A. 3B:14-39. Several fiduciaries sued; judgment and execution](3B-14-39.md) · 65 words
+- [N.J.S.A. 3B:14-40. No actions against personal representatives within 6 months of grants of letters; exceptions; execution](3B-14-40.md) · 84 words
+- [N.J.S.A. 3B:14-41. Actions against fiduciaries; proof of proper administration](3B-14-41.md) · 82 words
+- [N.J.S.A. 3B:14-42. Recovery of damages for injury to property subsequently transferred](3B-14-42.md) · 80 words
+- [N.J.S.A. 3B:14-43. Adjudication binding on local fiduciary](3B-14-43.md) · 36 words
+- [N.J.S.A. 3B:14-44. Discovery of assets in action by fiduciary](3B-14-44.md) · 63 words
+- [N.J.S.A. 3B:14-45. Discovery of assets in action against the fiduciary](3B-14-45.md) · 54 words
+- [N.J.S.A. 3B:14-46. "Process" defined](3B-14-46.md) · 102 words
+- [N.J.S.A. 3B:14-47. Fiduciary to file power of attorney; requisites of power](3B-14-47.md) · 139 words
+- [N.J.S.A. 3B:14-48. Service of process](3B-14-48.md) · 91 words
+- [N.J.S.A. 3B:14-49. Submission to jurisdiction of courts](3B-14-49.md) · 86 words
+- [N.J.S.A. 3B:14-50. Jurisdiction by act of decedent](3B-14-50.md) · 42 words
+- [N.J.S.A. 3B:14-51. Service of process](3B-14-51.md) · 37 words
+- [N.J.S.A. 3B:14-52. Short title](3B-14-52.md) · 14 words
+- [N.J.S.A. 3B:14-53. Definitions](3B-14-53.md) · 192 words
+- [N.J.S.A. 3B:14-54. Application of payments of money or transfer of property made to fiduciaries](3B-14-54.md) · 60 words
+- [N.J.S.A. 3B:14-55. Check drawn by and payable to fiduciary](3B-14-55.md) · 141 words
+- [N.J.S.A. 3B:14-56. Deposit in name of fiduciary; checks; when bank liable](3B-14-56.md) · 151 words
+- [N.J.S.A. 3B:14-57. Checks drawn by fiduciary upon principal's account](3B-14-57.md) · 138 words
+- [N.J.S.A. 3B:14-58. Deposit in fiduciary's personal account; liability of bank receiving deposit and paying checks](3B-14-58.md) · 241 words
+- [N.J.S.A. 3B:14-59. Deposit in names of two or more trustees; liability of payee, holder or bank](3B-14-59.md) · 104 words
+- [N.J.S.A. 3B:14-60. Cases not provided for in article](3B-14-60.md) · 38 words
+- [N.J.S.A. 3B:14-61. Uniformity of interpretation](3B-14-61.md) · 24 words
+- [N.J.S.A. 3B:14-61.1. Short title](3B-14-61.1.md) · 21 words
+- [N.J.S.A. 3B:14-61.2. Definitions](3B-14-61.2.md) · 740 words
+- [N.J.S.A. 3B:14-61.3. User's residence in State, inapplicability of act to employers' digital assets](3B-14-61.3.md) · 63 words
+- [N.J.S.A. 3B:14-61.4. User direction for disclosure of digital assets](3B-14-61.4.md) · 195 words
+- [N.J.S.A. 3B:14-61.5. Terms-of-service agreement](3B-14-61.5.md) · 108 words
+- [N.J.S.A. 3B:14-61.6. Procedure for disclosing digital assets](3B-14-61.6.md) · 259 words
+- [N.J.S.A. 3B:14-61.7. Disclosure of content of electronic communications of deceased user](3B-14-61.7.md) · 279 words
+- [N.J.S.A. 3B:14-61.8. Disclosure of other digital assets of deceased user](3B-14-61.8.md) · 209 words
+- [N.J.S.A. 3B:14-61.9. Disclosure of content of electronic communications of principal](3B-14-61.9.md) · 148 words
+- [N.J.S.A. 3B:14-61.10. Disclosure of other digital assets of principal](3B-14-61.10.md) · 174 words
+- [N.J.S.A. 3B:14-61.11. Disclosure of digital assets held in trust when trustee is original user](3B-14-61.11.md) · 63 words
+- [N.J.S.A. 3B:14-61.12. Disclosure of contents of electronic communications held in trust when trustee not original user](3B-14-61.12.md) · 186 words
+- [N.J.S.A. 3B:14-61.13. Disclosure of other digital assets held in trust when trustee not original user](3B-14-61.13.md) · 188 words
+- [N.J.S.A. 3B:14-61.14. Disclosure of digital assets to guardian of incapacitated person](3B-14-61.14.md) · 230 words
+- [N.J.S.A. 3B:14-61.15. Fiduciary and designated recipient duty and authority](3B-14-61.15.md) · 449 words
+- [N.J.S.A. 3B:14-61.16. Custodian compliance and immunity](3B-14-61.16.md) · 262 words
+- [N.J.S.A. 3B:14-61.17. Uniformity of application and construction](3B-14-61.17.md) · 37 words
+- [N.J.S.A. 3B:14-61.18. Relation to electronic signatures in global and national commerce act](3B-14-61.18.md) · 64 words
+- [N.J.S.A. 3B:14-62. Abandonment of real property may be authorized](3B-14-62.md) · 90 words
+- [N.J.S.A. 3B:14-63. Directions of court when abandonment ordered](3B-14-63.md) · 128 words
+- [N.J.S.A. 3B:14-64. Order approving abandonment of real property by fiduciary and authorizing conveyance of title](3B-14-64.md) · 198 words
+- [N.J.S.A. 3B:14-65. Public liability after abandonment but before being divested of title](3B-14-65.md) · 58 words

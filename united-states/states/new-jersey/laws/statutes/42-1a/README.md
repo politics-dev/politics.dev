@@ -1,0 +1,60 @@
+# N.J.S.A. 42:1A
+
+New Jersey Statutes, Title 42. Partnerships And Partnership Associations, chapter 1A. Code id: `us-nj/statutes`. 56 sections, 13,861 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 42:1A-1. Short title](42-1A-1.md) · 23 words
+- [N.J.S.A. 42:1A-2. Definitions relative to partnerships](42-1A-2.md) · 421 words
+- [N.J.S.A. 42:1A-3. Explanation of knowledge, notice; giving, receiving notice](42-1A-3.md) · 329 words
+- [N.J.S.A. 42:1A-4. Agreement governing partners, partnership; prohibited terms](42-1A-4.md) · 220 words
+- [N.J.S.A. 42:1A-5. Principles of law and equity applicable; rate of interest determined](42-1A-5.md) · 64 words
+- [N.J.S.A. 42:1A-6. Statements filed in the Division of Commercial Recording; effects, fees](42-1A-6.md) · 396 words
+- [N.J.S.A. 42:1A-7. Law governing relations among partners, between partners and partnership](42-1A-7.md) · 69 words
+- [N.J.S.A. 42:1A-8. Partnership governed by this act and its amendments](42-1A-8.md) · 21 words
+- [N.J.S.A. 42:1A-9. Entity as partnership; limited partnership](42-1A-9.md) · 38 words
+- [N.J.S.A. 42:1A-10. Formation of partnership; rules for determining formation](42-1A-10.md) · 296 words
+- [N.J.S.A. 42:1A-11. Property of the partnership](42-1A-11.md) · 17 words
+- [N.J.S.A. 42:1A-12. Acquisition of partnership property; presumptions](42-1A-12.md) · 216 words
+- [N.J.S.A. 42:1A-13. Partner considered agent of partnership; limitation](42-1A-13.md) · 149 words
+- [N.J.S.A. 42:1A-14. Transfer of partnership property](42-1A-14.md) · 398 words
+- [N.J.S.A. 42:1A-15. Statement of partnership authority; filing](42-1A-15.md) · 542 words
+- [N.J.S.A. 42:1A-16. Statement of denial; limitation on authority](42-1A-16.md) · 89 words
+- [N.J.S.A. 42:1A-17. Partnership liable for loss, injury](42-1A-17.md) · 105 words
+- [N.J.S.A. 42:1A-18. Partnership obligations; liability of partners](42-1A-18.md) · 204 words
+- [N.J.S.A. 42:1A-19. Suits, actions by or against partnership; satisfaction of judgments](42-1A-19.md) · 286 words
+- [N.J.S.A. 42:1A-20. Partnership by representation; liability](42-1A-20.md) · 378 words
+- [N.J.S.A. 42:1A-21. Rights and duties of partners](42-1A-21.md) · 374 words
+- [N.J.S.A. 42:1A-22. Distributions in kind](42-1A-22.md) · 19 words
+- [N.J.S.A. 42:1A-23. Books, records; rendering of information](42-1A-23.md) · 181 words
+- [N.J.S.A. 42:1A-24. Fiduciary duties](42-1A-24.md) · 333 words
+- [N.J.S.A. 42:1A-25. Legal actions](42-1A-25.md) · 226 words
+- [N.J.S.A. 42:1A-26. Continuation of partnership beyond term or undertaking](42-1A-26.md) · 98 words
+- [N.J.S.A. 42:1A-27. Partner not co-owner](42-1A-27.md) · 25 words
+- [N.J.S.A. 42:1A-28. Transferable interest of partner](42-1A-28.md) · 35 words
+- [N.J.S.A. 42:1A-29. Transfer of partner's interest](42-1A-29.md) · 284 words
+- [N.J.S.A. 42:1A-30. Orders charging transferable interests; effects](42-1A-30.md) · 284 words
+- [N.J.S.A. 42:1A-31. Dissociation from partnership; events causing](42-1A-31.md) · 572 words
+- [N.J.S.A. 42:1A-32. Dissociation of partners; wrongful conditions](42-1A-32.md) · 219 words
+- [N.J.S.A. 42:1A-33. Dissociation; effects on partnership, partner](42-1A-33.md) · 139 words
+- [N.J.S.A. 42:1A-34. Dissociation not resulting in dissolution; buyout; damages](42-1A-34.md) · 737 words
+- [N.J.S.A. 42:1A-35. Partnership bound by act of dissociated partner; conditions; liability](42-1A-35.md) · 154 words
+- [N.J.S.A. 42:1A-36. Dissociated partner's liability](42-1A-36.md) · 236 words
+- [N.J.S.A. 42:1A-37. Statement of dissociation](42-1A-37.md) · 105 words
+- [N.J.S.A. 42:1A-38. Continued use of name relative to liability](42-1A-38.md) · 41 words
+- [N.J.S.A. 42:1A-39. Dissolution of partnership; winding up, event causing](42-1A-39.md) · 487 words
+- [N.J.S.A. 42:1A-40. Dissolution, continuation for purpose of winding up](42-1A-40.md) · 172 words
+- [N.J.S.A. 42:1A-41. Postdissolution, rights, duties on winding up](42-1A-41.md) · 137 words
+- [N.J.S.A. 42:1A-42. Partner's act after dissolution](42-1A-42.md) · 57 words
+- [N.J.S.A. 42:1A-43. Statement of dissolution, effects of filing](42-1A-43.md) · 188 words
+- [N.J.S.A. 42:1A-44. Liability after dissolution](42-1A-44.md) · 94 words
+- [N.J.S.A. 42:1A-45. Rights of partners to application of partnership assets; settlement of accounts](42-1A-45.md) · 397 words
+- [N.J.S.A. 42:1A-46. Other business entity; merger or consolidation; effect of certificate](42-1A-46.md) · 1,275 words
+- [N.J.S.A. 42:1A-47. Limited liability partnership; qualification as](42-1A-47.md) · 378 words
+- [N.J.S.A. 42:1A-48. Name, alternate name of limited liability partnership](42-1A-48.md) · 1,015 words
+- [N.J.S.A. 42:1A-49. Annual report; filing](42-1A-49.md) · 444 words
+- [N.J.S.A. 42:1A-50. Foreign limited liability partnership; law governing, effect in this State](42-1A-50.md) · 110 words
+- [N.J.S.A. 42:1A-51. Statement of foreign qualification; filing](42-1A-51.md) · 268 words
+- [N.J.S.A. 42:1A-52. Foreign qualification required; effects of failure](42-1A-52.md) · 150 words
+- [N.J.S.A. 42:1A-53. Activities not considered transacting business](42-1A-53.md) · 255 words
+- [N.J.S.A. 42:1A-54. Restraint of foreign limited liability partnership](42-1A-54.md) · 31 words
+- [N.J.S.A. 42:1A-55. Applicability, construction of act](42-1A-55.md) · 36 words
+- [N.J.S.A. 42:1A-56. No retroactive effects](42-1A-56.md) · 44 words

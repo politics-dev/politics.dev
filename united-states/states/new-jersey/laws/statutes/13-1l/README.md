@@ -1,0 +1,65 @@
+# N.J.S.A. 13:1L
+
+New Jersey Statutes, Title 13. Conservation And Development--Parks And Reservations, chapter 1L. Code id: `us-nj/statutes`. 61 sections, 12,820 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 13:1L-1. Short title](13-1L-1.md) · 17 words
+- [N.J.S.A. 13:1L-2. Legislative findings and declarations](13-1L-2.md) · 85 words
+- [N.J.S.A. 13:1L-3. Definitions](13-1L-3.md) · 267 words
+- [N.J.S.A. 13:1L-4. Powers](13-1L-4.md) · 164 words
+- [N.J.S.A. 13:1L-5. Duties](13-1L-5.md) · 88 words
+- [N.J.S.A. 13:1L-5.1. Duties of commissioner relative to designation of sites](13-1L-5.1.md) · 297 words
+- [N.J.S.A. 13:1L-6. Grant of authority to operate facilities for private profit; acquisition of interest in lands](13-1L-6.md) · 235 words
+- [N.J.S.A. 13:1L-7. Powers of department](13-1L-7.md) · 260 words
+- [N.J.S.A. 13:1L-8. Authority to exchange lands](13-1L-8.md) · 66 words
+- [N.J.S.A. 13:1L-8.1. Definitions](13-1L-8.1.md) · 158 words
+- [N.J.S.A. 13:1L-8.2. "New Jersey State Parks and Open Space Foundation" established](13-1L-8.2.md) · 319 words
+- [N.J.S.A. 13:1L-8.3. Board of directors, New Jersey State Parks and Open Space Foundation](13-1L-8.3.md) · 912 words
+- [N.J.S.A. 13:1L-8.4. Powers, functions, New Jersey State Parks and Open Space Foundation](13-1L-8.4.md) · 299 words
+- [N.J.S.A. 13:1L-8.5. Powers, funds, New Jersey State Parks and Open Space Foundation](13-1L-8.5.md) · 453 words
+- [N.J.S.A. 13:1L-8.6. New Jersey State Parks and Open Space Foundation, real property](13-1L-8.6.md) · 23 words
+- [N.J.S.A. 13:1L-8.7. New Jersey State Parks and Open Space Foundation, expenses, payable, funds raised by the foundation; representation](13-1L-8.7.md) · 60 words
+- [N.J.S.A. 13:1L-8.8. New Jersey State Parks and Open Space Foundation, audit, books, accounts](13-1L-8.8.md) · 178 words
+- [N.J.S.A. 13:1L-9. Closing of park; removal of persons](13-1L-9.md) · 39 words
+- [N.J.S.A. 13:1L-10. Destruction of park property, archaeological findings, sites prohibited](13-1L-10.md) · 292 words
+- [N.J.S.A. 13:1L-11. Shooting or trapping of birds at High Point State Park and New Jersey Veterans Memorial prohibited; preservation of Island Beach State Park](13-1L-11.md) · 86 words
+- [N.J.S.A. 13:1L-11.1. Findings, declarations relative to designating High Point State Park as High Point State Park and New Jersey Veterans Memorial](13-1L-11.1.md) · 255 words
+- [N.J.S.A. 13:1L-11.2. High Point State Park designated as High Point State Park and New Jersey Veterans Memorial](13-1L-11.2.md) · 64 words
+- [N.J.S.A. 13:1L-12. Free admission for certain individuals to State parks, forests](13-1L-12.md) · 203 words
+- [N.J.S.A. 13:1L-12.1. Free admission for veterans, Gold Star family members to State park or forest](13-1L-12.1.md) · 237 words
+- [N.J.S.A. 13:1L-13. Forest management program](13-1L-13.md) · 174 words
+- [N.J.S.A. 13:1L-14. Tree seeds and seedling trees; procurement, production and distribution](13-1L-14.md) · 59 words
+- [N.J.S.A. 13:1L-14.1. Definitions](13-1L-14.1.md) · 44 words
+- [N.J.S.A. 13:1L-14.2. Plan for compensatory reforestation](13-1L-14.2.md) · 997 words
+- [N.J.S.A. 13:1L-14.3. Nonapplicability of act](13-1L-14.3.md) · 65 words
+- [N.J.S.A. 13:1L-14.4. Public forum to present plan for deforestation, reforestation by State entities](13-1L-14.4.md) · 265 words
+- [N.J.S.A. 13:1L-15. Protection of trees and wood from insects and disease](13-1L-15.md) · 96 words
+- [N.J.S.A. 13:1L-16. Fire protection; technical assistance to local government](13-1L-16.md) · 56 words
+- [N.J.S.A. 13:1L-17. State forester](13-1L-17.md) · 16 words
+- [N.J.S.A. 13:1L-17.1. Short title](13-1L-17.1.md) · 26 words
+- [N.J.S.A. 13:1L-17.2. Findings, declarations relative to shade trees, forests in communities](13-1L-17.2.md) · 214 words
+- [N.J.S.A. 13:1L-17.3. Definitions relative to community forestry](13-1L-17.3.md) · 102 words
+- [N.J.S.A. 13:1L-17.4. "New Jersey Shade Tree and Community Forestry Program" established](13-1L-17.4.md) · 218 words
+- [N.J.S.A. 13:1L-17.5. Community Forestry Council, establishment, membership, powers](13-1L-17.5.md) · 364 words
+- [N.J.S.A. 13:1L-17.6. Duties of State Forester](13-1L-17.6.md) · 61 words
+- [N.J.S.A. 13:1L-17.7. Development, distribution of comprehensive community forestry plan, approval](13-1L-17.7.md) · 147 words
+- [N.J.S.A. 13:1L-17.8. Annual report on status of New Jersey Shade Tree and Community Forestry Program](13-1L-17.8.md) · 123 words
+- [N.J.S.A. 13:1L-17.9. Rules, regulations](13-1L-17.9.md) · 140 words
+- [N.J.S.A. 13:1L-18. Publications](13-1L-18.md) · 29 words
+- [N.J.S.A. 13:1L-19. Fees for services; rules and regulations](13-1L-19.md) · 69 words
+- [N.J.S.A. 13:1L-20. Employees](13-1L-20.md) · 58 words
+- [N.J.S.A. 13:1L-21. Powert to arrest without warrant; authorization to carry firearm; law enforcement training program](13-1L-21.md) · 100 words
+- [N.J.S.A. 13:1L-22. Oaths; witnesses; subpenas](13-1L-22.md) · 34 words
+- [N.J.S.A. 13:1L-23. Injunctive relief; penalties](13-1L-23.md) · 606 words
+- [N.J.S.A. 13:1L-24. Programs for providing job opportunities for youth and disadvantaged persons](13-1L-24.md) · 70 words
+- [N.J.S.A. 13:1L-25. Disadvantaged youth; agreements or grants to provide transportation or camping experiences](13-1L-25.md) · 71 words
+- [N.J.S.A. 13:1L-26. Findings, declarations relative to establishment of Forest Health Advisory Council](13-1L-26.md) · 565 words
+- [N.J.S.A. 13:1L-27. Forest Health Advisory Council; membership](13-1L-27.md) · 427 words
+- [N.J.S.A. 13:1L-28. Duties of council](13-1L-28.md) · 214 words
+- [N.J.S.A. 13:1L-29. Findings, declarations relative to forest stewardship](13-1L-29.md) · 369 words
+- [N.J.S.A. 13:1L-30. Definitions relative to forest stewardship](13-1L-30.md) · 239 words
+- [N.J.S.A. 13:1L-31. Forest stewardship program, plan](13-1L-31.md) · 479 words
+- [N.J.S.A. 13:1L-32. Forest certification program](13-1L-32.md) · 232 words
+- [N.J.S.A. 13:1L-33. "Forest Stewardship Incentive Fund."](13-1L-33.md) · 399 words
+- [N.J.S.A. 13:1L-34. Enactment of conflicting ordinance, rule, regulation prohibited](13-1L-34.md) · 113 words
+- [N.J.S.A. 13:1L-35. Forest sustainability criteria, indicators](13-1L-35.md) · 239 words
+- [N.J.S.A. 13:1L-36. Rules, regulations](13-1L-36.md) · 283 words

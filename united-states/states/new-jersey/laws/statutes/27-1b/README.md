@@ -1,0 +1,80 @@
+# N.J.S.A. 27:1B
+
+New Jersey Statutes, Title 27. Highways, chapter 1B. Code id: `us-nj/statutes`. 76 sections, 27,613 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 27:1B-1. Short title](27-1B-1.md) · 20 words
+- [N.J.S.A. 27:1B-2. Findings, declarations](27-1B-2.md) · 477 words
+- [N.J.S.A. 27:1B-3. Definitions](27-1B-3.md) · 1,045 words
+- [N.J.S.A. 27:1B-4. New Jersey Transportation Trust Fund Authority](27-1B-4.md) · 1,361 words
+- [N.J.S.A. 27:1B-5. Purpose of authority](27-1B-5.md) · 153 words
+- [N.J.S.A. 27:1B-6. Powers of authority](27-1B-6.md) · 707 words
+- [N.J.S.A. 27:1B-7. Power to accept and use funds appropriated and paid by State](27-1B-7.md) · 164 words
+- [N.J.S.A. 27:1B-8. Contracts with toll road authorities or state agencies](27-1B-8.md) · 200 words
+- [N.J.S.A. 27:1B-9. Issuance of bonds](27-1B-9.md) · 2,516 words
+- [N.J.S.A. 27:1B-10. Covenants with holders of bonds, notes or other obligations](27-1B-10.md) · 1,131 words
+- [N.J.S.A. 27:1B-11. Pledge of revenues, moneys, funds or other property](27-1B-11.md) · 125 words
+- [N.J.S.A. 27:1B-12. Immunity from personal liability of members of authority and persons executing bonds](27-1B-12.md) · 38 words
+- [N.J.S.A. 27:1B-13. Reserves, funds or accounts](27-1B-13.md) · 44 words
+- [N.J.S.A. 27:1B-14. Pledge of state to not alter or limit rights or powers vested in authority](27-1B-14.md) · 295 words
+- [N.J.S.A. 27:1B-15. Bonds or notes as legal investments](27-1B-15.md) · 101 words
+- [N.J.S.A. 27:1B-16. Tax exemption; property of authority; bonds, notes or other obligations](27-1B-16.md) · 139 words
+- [N.J.S.A. 27:1B-17. Annual report](27-1B-17.md) · 267 words
+- [N.J.S.A. 27:1B-18. Services to authority by other governmental units; payment of costs](27-1B-18.md) · 75 words
+- [N.J.S.A. 27:1B-19. Rules and regulations](27-1B-19.md) · 35 words
+- [N.J.S.A. 27:1B-20. "Transportation Trust Fund Account."](27-1B-20.md) · 1,264 words
+- [N.J.S.A. 27:1B-21. "Special Transportation Fund."](27-1B-21.md) · 1,106 words
+- [N.J.S.A. 27:1B-21.1. Annual funding maximums](27-1B-21.1.md) · 964 words
+- [N.J.S.A. 27:1B-21.4. Utilization of funds; allocation of costs](27-1B-21.4.md) · 182 words
+- [N.J.S.A. 27:1B-21.5. Duties of commissioner, loans, conditions; reports](27-1B-21.5.md) · 372 words
+- [N.J.S.A. 27:1B-21.6. Funding agreements for transportation projects](27-1B-21.6.md) · 194 words
+- [N.J.S.A. 27:1B-21.7. Closing accounts, expenditure of remaining funds](27-1B-21.7.md) · 200 words
+- [N.J.S.A. 27:1B-21.8. Credits to Airport Safety Fund](27-1B-21.8.md) · 129 words
+- [N.J.S.A. 27:1B-21.9. Appropriation for operating expenses of New Jersey Transit Corporation](27-1B-21.9.md) · 86 words
+- [N.J.S.A. 27:1B-21.14. Short title](27-1B-21.14.md) · 32 words
+- [N.J.S.A. 27:1B-21.15. Findings, declarations regarding the State's transportation system](27-1B-21.15.md) · 307 words
+- [N.J.S.A. 27:1B-21.16. Program to improve traffic signal operation](27-1B-21.16.md) · 65 words
+- [N.J.S.A. 27:1B-21.17. Reduction of single occupancy trips, report to Legislature](27-1B-21.17.md) · 29 words
+- [N.J.S.A. 27:1B-21.18. Telecommuting, report to Legislature](27-1B-21.18.md) · 61 words
+- [N.J.S.A. 27:1B-21.19. Context sensitive design](27-1B-21.19.md) · 120 words
+- [N.J.S.A. 27:1B-21.20. Large trucks, report to Legislature](27-1B-21.20.md) · 47 words
+- [N.J.S.A. 27:1B-21.21. LED lighting installation](27-1B-21.21.md) · 137 words
+- [N.J.S.A. 27:1B-21.22. Pavement Preservation and Preventive Maintenance Program](27-1B-21.22.md) · 132 words
+- [N.J.S.A. 27:1B-21.23. Evaluation of road pavements](27-1B-21.23.md) · 30 words
+- [N.J.S.A. 27:1B-21.24. Pavement maintenance, repair, report to Governor and Legislature](27-1B-21.24.md) · 181 words
+- [N.J.S.A. 27:1B-21.25. Life cycle cost analysis of pavements, report to Governor and Legislature](27-1B-21.25.md) · 115 words
+- [N.J.S.A. 27:1B-21.26. Congestion Buster Task Force](27-1B-21.26.md) · 450 words
+- [N.J.S.A. 27:1B-21.27. Park-and-ride facility expansion, report to Governor and Legislature](27-1B-21.27.md) · 111 words
+- [N.J.S.A. 27:1B-21.28. Use of debt service savings](27-1B-21.28.md) · 30 words
+- [N.J.S.A. 27:1B-21.29. Additional funds](27-1B-21.29.md) · 51 words
+- [N.J.S.A. 27:1B-21.30. Highway route construction, restriction](27-1B-21.30.md) · 42 words
+- [N.J.S.A. 27:1B-21.32. Use of reclaimed asphalt pavement by DOT](27-1B-21.32.md) · 190 words
+- [N.J.S.A. 27:1B-21.33. Preparation of estimated project schedules](27-1B-21.33.md) · 459 words
+- [N.J.S.A. 27:1B-21.34. Coordination of expedited project delivery](27-1B-21.34.md) · 635 words
+- [N.J.S.A. 27:1B-21.35. Definitions relative to Transportation Trust Fund projects; program established; requirements](27-1B-21.35.md) · 607 words
+- [N.J.S.A. 27:1B-21.36. New Jersey Transportation Research Center](27-1B-21.36.md) · 361 words
+- [N.J.S.A. 27:1B-21.37. Regulations](27-1B-21.37.md) · 29 words
+- [N.J.S.A. 27:1B-21.38. Program established to implement the use of unit concrete products that utilize carbon footprint-reducing technology](27-1B-21.38.md) · 329 words
+- [N.J.S.A. 27:1B-21.39. Complete streets policy, Department of Transportation, public highways, transportation projects](27-1B-21.39.md) · 239 words
+- [N.J.S.A. 27:1B-22. Preparation, submission of reports](27-1B-22.md) · 1,745 words
+- [N.J.S.A. 27:1B-22.1. Circle of Mobility projects; inclusion on list, annual funding; completion](27-1B-22.1.md) · 230 words
+- [N.J.S.A. 27:1B-22.2. Transportation Policy Review Board](27-1B-22.2.md) · 1,718 words
+- [N.J.S.A. 27:1B-22.3. Report to Governor, Legislature](27-1B-22.3.md) · 101 words
+- [N.J.S.A. 27:1B-22.4. Inclusion of projects in "Annual Transportation Capital Program."](27-1B-22.4.md) · 65 words
+- [N.J.S.A. 27:1B-22.5. Annual Transportation Capital Program Approval Committee](27-1B-22.5.md) · 698 words
+- [N.J.S.A. 27:1B-22.6. Reporting environmental assessments](27-1B-22.6.md) · 311 words
+- [N.J.S.A. 27:1B-22.7. Certain testing, monitoring for transportation projects](27-1B-22.7.md) · 503 words
+- [N.J.S.A. 27:1B-23. Contracts by treasurer, commissioner and authority](27-1B-23.md) · 281 words
+- [N.J.S.A. 27:1B-24. Compliance of certain construction contracts; report](27-1B-24.md) · 583 words
+- [N.J.S.A. 27:1B-25. County, municipal projects](27-1B-25.md) · 1,303 words
+- [N.J.S.A. 27:1B-25.1. Aid to counties, municipalities, basis, schedule](27-1B-25.1.md) · 954 words
+- [N.J.S.A. 27:1B-25.1a. Criterion established for preference, municipalities, housing strategies, rate of housing units permitted for development, Commissioner of Transportation](27-1B-25.1a.md) · 105 words
+- [N.J.S.A. 27:1B-25.2. Use of reclaimed asphalt pavement, maximum amount](27-1B-25.2.md) · 70 words
+- [N.J.S.A. 27:1B-25.3. Use of reclaimed asphalt pavement in "closed system" project](27-1B-25.3.md) · 89 words
+- [N.J.S.A. 27:1B-25.4. Use of reclaimed asphalt pavement, certain; prohibited](27-1B-25.4.md) · 33 words
+- [N.J.S.A. 27:1B-25.5. Limitations on grant recipients](27-1B-25.5.md) · 215 words
+- [N.J.S.A. 27:1B-26. Budgets of counties and municipalities; inclusion of and commitments against state aid](27-1B-26.md) · 72 words
+- [N.J.S.A. 27:1B-27. Counties and municipalities; temporary state aid anticipation notes](27-1B-27.md) · 109 words
+- [N.J.S.A. 27:1B-28. Act not to limit, alter or impair rights and security of holders under contracts](27-1B-28.md) · 78 words
+- [N.J.S.A. 27:1B-29. Severability](27-1B-29.md) · 63 words
+- [N.J.S.A. 27:1B-30. Liberal interpretation of act](27-1B-30.md) · 13 words
+- [N.J.S.A. 27:1B-31. Act as supplemental and additional to powers conferred by other laws; inconsistent acts subordinate to this act](27-1B-31.md) · 95 words

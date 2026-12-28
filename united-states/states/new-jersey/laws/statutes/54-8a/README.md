@@ -1,0 +1,110 @@
+# N.J.S.A. 54:8A
+
+New Jersey Statutes, Title 54. Taxation, chapter 8A. Code id: `us-nj/statutes`. 106 sections, 26,019 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 54:8A-1. Short title](54-8A-1.md) · 17 words
+- [N.J.S.A. 54:8A-2. Imposition of tax; levy; collection; payment; exemption](54-8A-2.md) · 257 words
+- [N.J.S.A. 54:8A-3. "Resident" defined](54-8A-3.md) · 208 words
+- [N.J.S.A. 54:8A-4. "Derived from sources within" defined](54-8A-4.md) · 106 words
+- [N.J.S.A. 54:8A-5. "Critical area state" defined; legislative findings; certification of state highway commissioner; publication](54-8A-5.md) · 359 words
+- [N.J.S.A. 54:8A-6. Rates; computation of tax upon entire net income](54-8A-6.md) · 688 words
+- [N.J.S.A. 54:8A-6.1. Minimum income tax on minimum taxable income of each individual](54-8A-6.1.md) · 46 words
+- [N.J.S.A. 54:8A-6.2. Minimum taxable income](54-8A-6.2.md) · 497 words
+- [N.J.S.A. 54:8A-6.3. Tax surcharge](54-8A-6.3.md) · 397 words
+- [N.J.S.A. 54:8A-6.4. Maximum tax rate on personal service income](54-8A-6.4.md) · 504 words
+- [N.J.S.A. 54:8A-7. Gross income defined; manner of computing](54-8A-7.md) · 117 words
+- [N.J.S.A. 54:8A-8. "Taxpayer" defined](54-8A-8.md) · 34 words
+- [N.J.S.A. 54:8A-9. Standard deduction](54-8A-9.md) · 575 words
+- [N.J.S.A. 54:8A-10. Exemptions from net income](54-8A-10.md) · 396 words
+- [N.J.S.A. 54:8A-11. "Dependent" defined](54-8A-11.md) · 68 words
+- [N.J.S.A. 54:8A-12. "Related to taxpayer" defined](54-8A-12.md) · 142 words
+- [N.J.S.A. 54:8A-13. Dependent; claim by person contributing more than ten per cent of support](54-8A-13.md) · 90 words
+- [N.J.S.A. 54:8A-14. "Eligibility year" defined](54-8A-14.md) · 15 words
+- [N.J.S.A. 54:8A-15.1. Household, and household and dependent care services necessary for gainful employment credits](54-8A-15.1.md) · 900 words
+- [N.J.S.A. 54:8A-16. Credits for tax imposed by another critical area state](54-8A-16.md) · 395 words
+- [N.J.S.A. 54:8A-17. Withholding tax](54-8A-17.md) · 162 words
+- [N.J.S.A. 54:8A-18. Payment of tax; returns; extension of time](54-8A-18.md) · 466 words
+- [N.J.S.A. 54:8A-19. Assignment of claim for refund of money paid or withheld in other jurisdiction](54-8A-19.md) · 641 words
+- [N.J.S.A. 54:8A-20. Transportation fund; purposes; authorization to use](54-8A-20.md) · 447 words
+- [N.J.S.A. 54:8A-21. Endowment fund; investment; use](54-8A-21.md) · 106 words
+- [N.J.S.A. 54:8A-22. Misapplication of funds; right to refund](54-8A-22.md) · 266 words
+- [N.J.S.A. 54:8A-23. "Source state" defined](54-8A-23.md) · 47 words
+- [N.J.S.A. 54:8A-29. Taxable year; annual accounting period; calendar year; fiscal year; definitions](54-8A-29.md) · 148 words
+- [N.J.S.A. 54:8A-30. "Partnership" defined](54-8A-30.md) · 33 words
+- [N.J.S.A. 54:8A-31. Partnership liability; inclusions in gross income](54-8A-31.md) · 497 words
+- [N.J.S.A. 54:8A-32. Computation of gross income of taxpayer](54-8A-32.md) · 189 words
+- [N.J.S.A. 54:8A-33. Income derived from sources within taxpayer's source state; exclusions from gross income](54-8A-33.md) · 391 words
+- [N.J.S.A. 54:8A-34. "Net income" defined](54-8A-34.md) · 18 words
+- [N.J.S.A. 54:8A-35. Computation of net income; deductions](54-8A-35.md) · 360 words
+- [N.J.S.A. 54:8A-36. Computation of gross income from federal adjusted gross income figure](54-8A-36.md) · 926 words
+- [N.J.S.A. 54:8A-37. Additional deductions](54-8A-37.md) · 2,598 words
+- [N.J.S.A. 54:8A-38. Inventories](54-8A-38.md) · 55 words
+- [N.J.S.A. 54:8A-39. Net capital gain or loss; computation; deductions](54-8A-39.md) · 309 words
+- [N.J.S.A. 54:8A-40. Items not deductible](54-8A-40.md) · 142 words
+- [N.J.S.A. 54:8A-41. "Capital assets" defined](54-8A-41.md) · 103 words
+- [N.J.S.A. 54:8A-42. Basis of property; gain or loss from sale or other disposition of property](54-8A-42.md) · 242 words
+- [N.J.S.A. 54:8A-43. Agreements with taxpayer relating to liability](54-8A-43.md) · 133 words
+- [N.J.S.A. 54:8A-44. Persons required to file](54-8A-44.md) · 691 words
+- [N.J.S.A. 54:8A-46. Actions for collection of tax](54-8A-46.md) · 208 words
+- [N.J.S.A. 54:8A-47. Payment of tax; signing of documents; certification of statements](54-8A-47.md) · 218 words
+- [N.J.S.A. 54:8A-48. Taxable year; method of accounting](54-8A-48.md) · 305 words
+- [N.J.S.A. 54:8A-49. Withholding return](54-8A-49.md) · 324 words
+- [N.J.S.A. 54:8A-50. Liability of employer required to withhold tax; special fund; right of action against employer](54-8A-50.md) · 108 words
+- [N.J.S.A. 54:8A-51. Failure of employer to deduct and withhold tax or to pay tax withheld](54-8A-51.md) · 196 words
+- [N.J.S.A. 54:8A-52. Reciprocity credit; relief from withholding](54-8A-52.md) · 315 words
+- [N.J.S.A. 54:8A-53. Delinquent return or taxes; penalties; interest; abatement or remission](54-8A-53.md) · 125 words
+- [N.J.S.A. 54:8A-54. Applicability of State Tax Uniform Procedure Law](54-8A-54.md) · 43 words
+- [N.J.S.A. 54:8A-55. Administration; determination of amount of tax due](54-8A-55.md) · 531 words
+- [N.J.S.A. 54:8A-56. Exercise of powers and duties of Division of Taxation by director](54-8A-56.md) · 27 words
+- [N.J.S.A. 54:8A-57. Effective date; suspension of tax; cessation](54-8A-57.md) · 128 words
+- [N.J.S.A. 54:8A-58. Short title](54-8A-58.md) · 17 words
+- [N.J.S.A. 54:8A-59. Imposition of tax; levy; collection; payment](54-8A-59.md) · 142 words
+- [N.J.S.A. 54:8A-60. Rate of tax](54-8A-60.md) · 34 words
+- [N.J.S.A. 54:8A-61. Definitions](54-8A-61.md) · 454 words
+- [N.J.S.A. 54:8A-62. "Derived from sources within" defined](54-8A-62.md) · 113 words
+- [N.J.S.A. 54:8A-63. "Source state" defined](54-8A-63.md) · 47 words
+- [N.J.S.A. 54:8A-64. Resident individual](54-8A-64.md) · 82 words
+- [N.J.S.A. 54:8A-65. Nonresident individual](54-8A-65.md) · 13 words
+- [N.J.S.A. 54:8A-66. "Taxpayer" defined](54-8A-66.md) · 34 words
+- [N.J.S.A. 54:8A-69. "Eligibility year" defined](54-8A-69.md) · 15 words
+- [N.J.S.A. 54:8A-70. "Taxable year" ; "annual accounting period" and "calendar year" defined](54-8A-70.md) · 150 words
+- [N.J.S.A. 54:8A-71. "Partnership" defined](54-8A-71.md) · 33 words
+- [N.J.S.A. 54:8A-73. "Taxable income" defined](54-8A-73.md) · 422 words
+- [N.J.S.A. 54:8A-74. Division and director defined](54-8A-74.md) · 27 words
+- [N.J.S.A. 54:8A-75. Allocated income defined](54-8A-75.md) · 19 words
+- [N.J.S.A. 54:8A-77. Inclusions in and exclusions from income](54-8A-77.md) · 261 words
+- [N.J.S.A. 54:8A-84. Apportionment and allocation](54-8A-84.md) · 47 words
+- [N.J.S.A. 54:8A-91. Procedure when inventories necessary to compute tax](54-8A-91.md) · 55 words
+- [N.J.S.A. 54:8A-92. Basis of property](54-8A-92.md) · 241 words
+- [N.J.S.A. 54:8A-93. Individuals of partnership liable for tax; computing; liquidation payments](54-8A-93.md) · 426 words
+- [N.J.S.A. 54:8A-94. Income taxes imposed by other states](54-8A-94.md) · 99 words
+- [N.J.S.A. 54:8A-96.1. Special tax provisions for poverty](54-8A-96.1.md) · 582 words
+- [N.J.S.A. 54:8A-96.2. Procedure for claiming special tax provisions](54-8A-96.2.md) · 105 words
+- [N.J.S.A. 54:8A-97. Returns: of whom required; personal liability; report of changes](54-8A-97.md) · 486 words
+- [N.J.S.A. 54:8A-98. Time of filing return; extensions](54-8A-98.md) · 531 words
+- [N.J.S.A. 54:8A-99. Tax due upon date fixed for filing return; effect of making or filing return](54-8A-99.md) · 218 words
+- [N.J.S.A. 54:8A-100. Taxable year; accounting method](54-8A-100.md) · 270 words
+- [N.J.S.A. 54:8A-101. Employer to withhold tax](54-8A-101.md) · 240 words
+- [N.J.S.A. 54:8A-101.1. When withholding not required](54-8A-101.1.md) · 75 words
+- [N.J.S.A. 54:8A-102. Withholding returns; notice to employer](54-8A-102.md) · 324 words
+- [N.J.S.A. 54:8A-103. Employer's liability](54-8A-103.md) · 108 words
+- [N.J.S.A. 54:8A-104. Tax not to be collected from employer on payment; liability for penalties; interest; failure to pay tax withheld](54-8A-104.md) · 196 words
+- [N.J.S.A. 54:8A-105. Penalties; interest; abatement or remission](54-8A-105.md) · 91 words
+- [N.J.S.A. 54:8A-106. Transportation benefits fund; use of fund](54-8A-106.md) · 396 words
+- [N.J.S.A. 54:8A-107. Balances accumulated as an endowment fund; use](54-8A-107.md) · 108 words
+- [N.J.S.A. 54:8A-108. Refund to taxpayer upon unauthorized use of fund; formula for computing amount](54-8A-108.md) · 267 words
+- [N.J.S.A. 54:8A-109. General requirements concerning returns, notices, records, and statements](54-8A-109.md) · 81 words
+- [N.J.S.A. 54:8A-110. Information returns](54-8A-110.md) · 166 words
+- [N.J.S.A. 54:8A-111. Review of director's decision](54-8A-111.md) · 105 words
+- [N.J.S.A. 54:8A-112. General powers of the director](54-8A-112.md) · 236 words
+- [N.J.S.A. 54:8A-113. Order to compel compliance](54-8A-113.md) · 200 words
+- [N.J.S.A. 54:8A-114. Controlling statute; exception](54-8A-114.md) · 48 words
+- [N.J.S.A. 54:8A-115. Relief requirements on residents](54-8A-115.md) · 122 words
+- [N.J.S.A. 54:8A-116. Administration of act](54-8A-116.md) · 526 words
+- [N.J.S.A. 54:8A-117. Severability clause](54-8A-117.md) · 40 words
+- [N.J.S.A. 54:8A-118. Act operative](54-8A-118.md) · 129 words
+- [N.J.S.A. 54:8A-119. Liability for either income tax or emergency transportation tax or transportation benefits tax](54-8A-119.md) · 83 words
+- [N.J.S.A. 54:8A-120. Deposits in transportation fund or transportation benefit fund](54-8A-120.md) · 105 words
+- [N.J.S.A. 54:8A-121. Transfer of amounts between transportation fund or transportation benefit fund and property tax relief fund; authorization](54-8A-121.md) · 31 words
+- [N.J.S.A. 54:8A-122. Inapplicability of emergency transportation tax and transportation benefits tax to commuter if reciprocal agreement with critical area state exists](54-8A-122.md) · 86 words
+- [N.J.S.A. 54:8A-123. Effective date; time of application](54-8A-123.md) · 24 words

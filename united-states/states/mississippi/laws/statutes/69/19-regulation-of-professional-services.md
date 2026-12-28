@@ -1,0 +1,139 @@
+---
+code: us-ms/statutes/69
+place: us-ms
+title: "Title 69. Agriculture, Horticulture, and Animals"
+chapter: "Chapter 19.. Regulation of Professional Services"
+sections: 8
+words: 1361
+as_of: "Release 78, July 2020"
+source: "https://www.sos.ms.gov/"
+---
+
+# Chapter 19.. Regulation of Professional Services
+
+[United States](../../../../../README.md) › [Mississippi](../../../README.md) › [Mississippi Code of 1972](../README.md) › [Title 69. Agriculture, Horticulture, and Animals](README.md) › **Chapter 19.. Regulation of Professional Services**
+
+8 sections, word for word from the Mississippi Legislature, by way of Public.Resource.Org and UniCourt. Release 78, July 2020.
+
+- [Miss. Code § 69-19-1. Commissioner of Agriculture and Commerce to regulate.](#69-19-1)
+- [Miss. Code § 69-19-3. Persons subject; exceptions.](#69-19-3)
+- [Miss. Code § 69-19-5. Definitions.](#69-19-5)
+- [Miss. Code § 69-19-7. Person defined.](#69-19-7)
+- [Miss. Code § 69-19-9. License; bond; proof of insurance.](#69-19-9)
+- [Miss. Code § 69-19-11. Repealed.](#69-19-11)
+- [Miss. Code § 69-19-13. Waiver of provisions of chapter in cases of natural disaster.](#69-19-13)
+- [Miss. Code § 69-19-15. Penalties.](#69-19-15)
+
+<!-- section us-ms/statutes/69/69-19-1 -->
+<a name="69-19-1"></a>
+
+## Miss. Code § 69-19-1. Commissioner of Agriculture and Commerce to regulate.
+
+<sub>[us-ms/statutes/69/69-19-1](#69-19-1)</sub>
+
+The Commissioner of Agriculture and Commerce shall have the power to make rules and regulations to govern the qualifications and the practicing of persons engaged in the professional services herein defined and to prevent fraudulent practices in the said professional services. No such rule or regulation shall be effective unless and until the same shall have been approved by the advisory board created under the provisions of Section 69-25-3, Mississippi Code of 1972.
+
+*History:* Codes, 1942, § 5006; Laws, 1938, ch. 171; Laws, 1971, ch. 476, § 1, eff from and after July 1, 1971.
+
+<!-- section us-ms/statutes/69/69-19-3 -->
+<a name="69-19-3"></a>
+
+## Miss. Code § 69-19-3. Persons subject; exceptions.
+
+<sub>[us-ms/statutes/69/69-19-3](#69-19-3)</sub>
+
+This chapter shall apply only to persons soliciting work and engaged in the work defined in this chapter as a profession; but in no event shall it be construed so as to apply to any person employed by the owners or others in possession of property to work under his supervision in grafting, spraying, dusting cotton or any such work.
+
+*History:* Codes, 1942, § 5011; Laws, 1938, ch. 171; Laws, 1971, ch. 476, § 6, eff from and after July 1, 1971.
+
+<!-- section us-ms/statutes/69/69-19-5 -->
+<a name="69-19-5"></a>
+
+## Miss. Code § 69-19-5. Definitions.
+
+<sub>[us-ms/statutes/69/69-19-5](#69-19-5)</sub>
+
+Professional services are defined as follows:
+
+Entomological work. Receiving fees for advice or prescriptions for the control or eradication of any insect pest or rodent. Receiving fees for actual spraying, dusting, fumigating or any other methods used for the control or eradication of any insect pest or rodent. When the majority of the income of an operation, business or individual comes from the actual operation of a farm and the sale of crops therefrom and, as a service to other farmers, these services are performed, such services shall not be included in this definition.
+
+Plant pathological work. Receiving fees for advice or prescriptions for the control or eradication of any plant disease. Receiving fees for actual spraying or any other methods used for the control or eradication of any plant disease. When the majority of the income of an operation, business or individual comes from the actual operation of a farm and the sale of crops therefrom and, as a service to other farmers, these services are performed, such services shall not be included in this definition.
+
+Horticultural and floricultural work. Receiving fees for landscaping and setting of plants or for the sale of any plants for which the seller contracts to render future services.
+
+Tree surgery work. Advertising in a local phone book, newspaper, newsletter, bulletin or other prominently displayed sign as a licensed or bonded tree surgeon and receiving compensation for any work or consultation relative to the care, pruning, cabling, bracing, topping, trimming, fertilizing, cavity work and removal of ornamental trees and shrubs in any manner. Nothing shall prevent any person from performing such services as long as their advertising does not include the description licensed or bonded.
+
+Weed control work. Receiving fees for advice or prescriptions for the control or eradication of any weed. Receiving fees for actual spraying or other methods used for the control or eradication of any plant which grows where not wanted. When the majority of the income of an operation, business or individual comes from the actual operation of a farm and the sale of crops therefrom and, as a service to other farmers, these services are performed, such services shall not be included in this definition.
+
+Soil classifying work. Receiving compensation for plotting the boundaries of soil and describing and evaluating the kinds of soil as to their behavior and response to management under various uses.
+
+*History:* Codes, 1942, § 5007; Laws, 1938, ch. 171; Laws, 1971, ch. 476, § 2; Laws, 1972, ch. 378, § 1; Laws, 1979, ch. 338, § 1; Laws, 1993, ch. 414, § 1; Laws, 1995, ch. 591, § 1, eff from and after passage (approved April 7, 1995).
+
+<!-- section us-ms/statutes/69/69-19-7 -->
+<a name="69-19-7"></a>
+
+## Miss. Code § 69-19-7. Person defined.
+
+<sub>[us-ms/statutes/69/69-19-7](#69-19-7)</sub>
+
+For the purpose of this chapter the word “person” shall be construed to mean an individual, a partnership, or a corporation.
+
+*History:* Codes, 1942, § 5008; Laws, 1938, ch. 171; Laws, 1971, ch. 476, § 3, eff from and after July 1, 1971.
+
+<!-- section us-ms/statutes/69/69-19-9 -->
+<a name="69-19-9"></a>
+
+## Miss. Code § 69-19-9. License; bond; proof of insurance.
+
+<sub>[us-ms/statutes/69/69-19-9](#69-19-9)</sub>
+
+(1) Any person desiring to engage in professional services or work as herein defined shall obtain from the Commissioner of Agriculture and Commerce a license to engage in such professional work, and the application for such license shall be in writing and on such blank forms as may be required. No fee shall be required for the license. The Commissioner of Agriculture and Commerce shall require applicants to submit statements as to training and experience in professional practice and may further require applicants to pass such tests or examinations as the commissioner may prescribe. The Commissioner of Agriculture and Commerce may require an applicant to furnish a surety bond satisfactory to him and conditioned so that the principal therein named shall conduct honestly such business in accordance with the laws and regulations of this state and shall faithfully perform all his professional service contracts. In no case shall a bond exceeding Ten Thousand Dollars ($10,000.00) be required. A copy of the bond, duly certified by the Commissioner of Agriculture and Commerce or his agent, the State Entomologist, shall be received as evidence in all of the courts of this state without further proof. Any bond issued before the effective date of this chapter shall be deemed to be effective until the expiration date stated thereon. Any person having a right of action against such person may bring suit against the principal and sureties of such bond. Should the surety furnished become unsatisfactory, such person shall execute a new bond, and should he fail to do so, it shall be the duty of the Commissioner of Agriculture and Commerce or his agent, the State Entomologist, to cancel his license and give him notice of such fact, and it shall be unlawful thereafter for such person to engage in such business without obtaining a new license.
+
+(2) In addition to the requirements of subsection (1) of this section, the Commissioner of Agriculture and Commerce, with the approval of the Advisory Board to the Bureau of Plant Industry, may require persons providing professional services as defined in this chapter to provide satisfactory proof of insurance for personal injury and property damage incurred as a result of the negligent or careless provision of such services, including coverage for errors and omissions. Such insurance shall be in an amount determined by the advisory board, but shall not exceed Two Hundred Thousand Dollars ($200,000.00). Such insurance shall be in effect before a person may offer such professional services to the general public. Notice of cancellation or failure to renew such insurance shall be provided to the advisory board by the persons offering such professional services. The license to engage in such professional work shall be revoked if proof of insurance is not provided to the advisory board by the licensee within thirty (30) days of the notice of cancellation or failure to renew such insurance.
+
+(3) For horticultural and floricultural work and soil classifying work, as defined in Section 69-19-5, such surety bond which may be required shall be in an amount not to exceed One Thousand Two Hundred Fifty Dollars ($1,250.00) and such insurance which may be required shall be in an amount not to exceed One Hundred Thousand Dollars ($100,000.00).
+
+(4) No such bond and insurance shall be required from any person providing professional services as defined in this chapter if the Commissioner of Insurance certifies that such bond and insurance is not available to such person.
+
+*History:* Codes, 1942, § 5009; Laws, 1938, ch. 171; Laws, 1971, ch. 476, § 4; Laws, 1992, ch. 474, § 9; Laws, 2006, ch. 427, § 1, eff from and after July 1, 2006.
+
+<!-- section us-ms/statutes/69/69-19-11 -->
+<a name="69-19-11"></a>
+
+## Miss. Code § 69-19-11. Repealed.
+
+<sub>[us-ms/statutes/69/69-19-11](#69-19-11)</sub>
+
+Repealed by Laws of 1997, ch. 449, § 5, eff from and after passage (approved March 25, 1997).
+
+[Codes, 1942, § 5010; Laws, 1938, ch. 171; Laws, 1971, ch. 476, § 5.]
+
+<!-- section us-ms/statutes/69/69-19-13 -->
+<a name="69-19-13"></a>
+
+## Miss. Code § 69-19-13. Waiver of provisions of chapter in cases of natural disaster.
+
+<sub>[us-ms/statutes/69/69-19-13](#69-19-13)</sub>
+
+The Bureau of Plant Industry, Department of Agriculture and Commerce, in cases of natural disaster, may waive any and all provisions of this chapter.
+
+*History:* Laws, 1995, ch. 591, § 2, eff from and after passage (approved April 7, 1995).
+
+<!-- section us-ms/statutes/69/69-19-15 -->
+<a name="69-19-15"></a>
+
+## Miss. Code § 69-19-15. Penalties.
+
+<sub>[us-ms/statutes/69/69-19-15](#69-19-15)</sub>
+
+(1)
+
+(a) Any person violating this chapter or the rules and regulations issued under this chapter is guilty of a misdemeanor and, upon conviction, shall be punished by a fine of not more than One Thousand Dollars ($1,000.00), by imprisonment for not more than one (1) year, or by both such fine and imprisonment at the discretion of the court having jurisdiction.
+
+(b) Each violation and each day’s violation shall constitute a separate offense.
+
+(c) Any person violating this chapter or the rules and regulations issued under this chapter in such a way that causes harm or poses a threat to man, animals or the environment is guilty of a felony and, upon conviction, shall be punished by a fine of not more than Twenty-five Thousand Dollars ($25,000.00) or by imprisonment in the State Penitentiary for a term of not more than twenty (20) years or by both such fine and imprisonment for each violation.
+
+(2) Each violation of this chapter or the applicable rules and regulations shall subject the violator to administrative action as provided for in Sections 69-25-51 through 69-25-63.
+
+*History:* Laws, 1997, ch. 449, § 3 eff from and after passage (approved March 25, 1997); Laws, 2005, ch. 533, § 7, eff from and after July 1, 2005.

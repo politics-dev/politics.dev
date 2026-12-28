@@ -1,0 +1,73 @@
+# N.J.S.A. 17:11C
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 11C. Code id: `us-nj/statutes`. 69 sections, 29,362 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:11C-1. Short title amended](17-11C-1.md) · 46 words
+- [N.J.S.A. 17:11C-2. Definitions regarding licensed lenders](17-11C-2.md) · 634 words
+- [N.J.S.A. 17:11C-3. License required for consumer lender, sales finance company](17-11C-3.md) · 105 words
+- [N.J.S.A. 17:11C-6. Exempt consumer loan business, certain](17-11C-6.md) · 34 words
+- [N.J.S.A. 17:11C-7. Conditions for issuance of license](17-11C-7.md) · 467 words
+- [N.J.S.A. 17:11C-8. Application, fee](17-11C-8.md) · 205 words
+- [N.J.S.A. 17:11C-9. Maintenance of branch offices by licensee](17-11C-9.md) · 162 words
+- [N.J.S.A. 17:11C-10. Information on license; posting, disposition of license](17-11C-10.md) · 184 words
+- [N.J.S.A. 17:11C-11. Issuance, surrender, expiration of license](17-11C-11.md) · 431 words
+- [N.J.S.A. 17:11C-12. Approval of transfer, sale](17-11C-12.md) · 168 words
+- [N.J.S.A. 17:11C-16. Net worth requirements for consumer lenders](17-11C-16.md) · 88 words
+- [N.J.S.A. 17:11C-17. Change of address notice](17-11C-17.md) · 114 words
+- [N.J.S.A. 17:11C-18. Commissioner's authority relative to issuance, revocation, oversight of licenses, enforcement](17-11C-18.md) · 858 words
+- [N.J.S.A. 17:11C-19. Maintenance of books, accounts, records, documents](17-11C-19.md) · 190 words
+- [N.J.S.A. 17:11C-21. Purchase of insurance by borrowers](17-11C-21.md) · 415 words
+- [N.J.S.A. 17:11C-32. Consumer loans permitted by consumer lender, terms](17-11C-32.md) · 1,108 words
+- [N.J.S.A. 17:11C-33. Additional charges prohibited on consumer loan; violations](17-11C-33.md) · 657 words
+- [N.J.S.A. 17:11C-34. Requirements for consumer lender relative to closed-end loan](17-11C-34.md) · 339 words
+- [N.J.S.A. 17:11C-35. Limits on closed-end consumer loans](17-11C-35.md) · 148 words
+- [N.J.S.A. 17:11C-36. Open-end consumer loans; conditions, terms](17-11C-36.md) · 1,072 words
+- [N.J.S.A. 17:11C-37. Prohibited charges for large consumer loans](17-11C-37.md) · 115 words
+- [N.J.S.A. 17:11C-38. Certain payments deemed loan secured by assignment](17-11C-38.md) · 92 words
+- [N.J.S.A. 17:11C-39. Validity of chattel mortgage, security interest, conditions](17-11C-39.md) · 115 words
+- [N.J.S.A. 17:11C-40. Loans secured by property](17-11C-40.md) · 116 words
+- [N.J.S.A. 17:11C-41. Consumer lenders, prohibited practices](17-11C-41.md) · 631 words
+- [N.J.S.A. 17:11C-42. Investigations, examinations of licensees](17-11C-42.md) · 304 words
+- [N.J.S.A. 17:11C-43. Annual report by licensees; violations, penalties](17-11C-43.md) · 153 words
+- [N.J.S.A. 17:11C-44. Agreements unenforceable, void](17-11C-44.md) · 15 words
+- [N.J.S.A. 17:11C-49. Rules, regulations](17-11C-49.md) · 31 words
+- [N.J.S.A. 17:11C-51. Short title](17-11C-51.md) · 26 words
+- [N.J.S.A. 17:11C-52. Findings, declarations relative to certain licensed lending activities](17-11C-52.md) · 336 words
+- [N.J.S.A. 17:11C-53. Definitions relative to certain licensed lending activities](17-11C-53.md) · 2,576 words
+- [N.J.S.A. 17:11C-54. Licensing requirements](17-11C-54.md) · 1,370 words
+- [N.J.S.A. 17:11C-55. Inapplicability of act](17-11C-55.md) · 663 words
+- [N.J.S.A. 17:11C-56. Conditions for issuance of licenses for residential mortgage lenders, brokers](17-11C-56.md) · 562 words
+- [N.J.S.A. 17:11C-57. Issuance of licenses for mortgage loan originators, individual licensees, lenders, brokers](17-11C-57.md) · 1,705 words
+- [N.J.S.A. 17:11C-58. Fees for license applications](17-11C-58.md) · 362 words
+- [N.J.S.A. 17:11C-59. Required educational courses](17-11C-59.md) · 300 words
+- [N.J.S.A. 17:11C-60. Written test required for licensure](17-11C-60.md) · 444 words
+- [N.J.S.A. 17:11C-61. Educational requirements for license renewal](17-11C-61.md) · 609 words
+- [N.J.S.A. 17:11C-62. Registration, assignment of unique identifier](17-11C-62.md) · 824 words
+- [N.J.S.A. 17:11C-63. Business licensee required to obtain blanket bond](17-11C-63.md) · 176 words
+- [N.J.S.A. 17:11C-64. Minimum net worth required for applicant for business license](17-11C-64.md) · 233 words
+- [N.J.S.A. 17:11C-65. Maintenance of branch offices; manager](17-11C-65.md) · 256 words
+- [N.J.S.A. 17:11C-66. Construction of act relative to maintenance of office in-State](17-11C-66.md) · 104 words
+- [N.J.S.A. 17:11C-67. Regulations relative to license](17-11C-67.md) · 381 words
+- [N.J.S.A. 17:11C-68. Expiration, continuance, reinstatement, surrender of license](17-11C-68.md) · 405 words
+- [N.J.S.A. 17:11C-69. Approval for sale, transfer of controlling interest](17-11C-69.md) · 174 words
+- [N.J.S.A. 17:11C-70. Authority of commissioner relative to issuing licenses](17-11C-70.md) · 1,185 words
+- [N.J.S.A. 17:11C-71. Identification of place of business, storing of books, accounts, records; accessibility](17-11C-71.md) · 383 words
+- [N.J.S.A. 17:11C-72. Provision of unique identifier required](17-11C-72.md) · 159 words
+- [N.J.S.A. 17:11C-73. Insurance requirements for borrowers](17-11C-73.md) · 414 words
+- [N.J.S.A. 17:11C-74. Permitted fees; definitions](17-11C-74.md) · 1,181 words
+- [N.J.S.A. 17:11C-75. Prohibited practices, violations](17-11C-75.md) · 1,233 words
+- [N.J.S.A. 17:11C-75.1. Mortgagors to make biweekly, semi-monthly payments, principal payments, allowed](17-11C-75.1.md) · 618 words
+- [N.J.S.A. 17:11C-76. Closed-end loan permitted, certain circumstances, interest rates](17-11C-76.md) · 368 words
+- [N.J.S.A. 17:11C-77. Open-end loan permitted, certain circumstances, interest rates](17-11C-77.md) · 113 words
+- [N.J.S.A. 17:11C-78. Requirements for instrument evidencing a secondary mortgage loan](17-11C-78.md) · 303 words
+- [N.J.S.A. 17:11C-79. Prohibited wording for secondary mortgage loan](17-11C-79.md) · 204 words
+- [N.J.S.A. 17:11C-80. Prohibited actions relative to secondary mortgage loan; exceptions](17-11C-80.md) · 736 words
+- [N.J.S.A. 17:11C-81. Regulations relative to collection of interest](17-11C-81.md) · 247 words
+- [N.J.S.A. 17:11C-82. Required actions relative to secondary mortgage loans](17-11C-82.md) · 542 words
+- [N.J.S.A. 17:11C-83. Additional prohibited practices, violations](17-11C-83.md) · 310 words
+- [N.J.S.A. 17:11C-84. Investigation by commissioner](17-11C-84.md) · 357 words
+- [N.J.S.A. 17:11C-85. Reporting requirements](17-11C-85.md) · 338 words
+- [N.J.S.A. 17:11C-86. Agreements unenforceable, void](17-11C-86.md) · 15 words
+- [N.J.S.A. 17:11C-87. Applicability to mortgage loans](17-11C-87.md) · 68 words
+- [N.J.S.A. 17:11C-88. Noncompliance, effect on validity, enforcement of mortgage loans](17-11C-88.md) · 54 words
+- [N.J.S.A. 17:11C-89. Rules, regulations](17-11C-89.md) · 31 words

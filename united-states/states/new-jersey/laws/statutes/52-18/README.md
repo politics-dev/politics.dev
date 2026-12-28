@@ -1,0 +1,57 @@
+# N.J.S.A. 52:18
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 18. Code id: `us-nj/statutes`. 53 sections, 8,407 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:18-4.1. Death, resignation, etc., of treasurer; account; delivery of funds to successor](52-18-4.1.md) · 66 words
+- [N.J.S.A. 52:18-5. Duration of bond](52-18-5.md) · 197 words
+- [N.J.S.A. 52:18-7.1. Designation of acting deputy when deputy State Treasurer ill or absent; powers and duties; oath; bond](52-18-7.1.md) · 88 words
+- [N.J.S.A. 52:18-8. Bond and oath of deputy state treasurer](52-18-8.md) · 74 words
+- [N.J.S.A. 52:18-10. Death, resignation or displacement of treasurer; account stated; delivery of property to successor](52-18-10.md) · 65 words
+- [N.J.S.A. 52:18-10.1. Seal](52-18-10.1.md) · 42 words
+- [N.J.S.A. 52:18-11. General duties of treasurer](52-18-11.md) · 118 words
+- [N.J.S.A. 52:18-11.1. Individual retirement annuities for state employees and their spouses; contract with insurance company](52-18-11.1.md) · 83 words
+- [N.J.S.A. 52:18-11.2. Long term care insurance plan for local contracting units](52-18-11.2.md) · 347 words
+- [N.J.S.A. 52:18-11.3. Written statement informing recipients](52-18-11.3.md) · 87 words
+- [N.J.S.A. 52:18-13. Accounts stated and report to legislature](52-18-13.md) · 89 words
+- [N.J.S.A. 52:18-14. Time for closing accounts](52-18-14.md) · 41 words
+- [N.J.S.A. 52:18-15. Accounts examined by joint legislative committee; report; printing](52-18-15.md) · 73 words
+- [N.J.S.A. 52:18-16. Annual balance sheet; contents](52-18-16.md) · 112 words
+- [N.J.S.A. 52:18-16.1. Deposit of public moneys; interest; auction; notice](52-18-16.1.md) · 536 words
+- [N.J.S.A. 52:18-19. Bank books of deposits and withdrawals; annual entry of credits and debits; balance struck](52-18-19.md) · 105 words
+- [N.J.S.A. 52:18-20. Drawing on deposits; written authorization of treasurer and countersignature by comptroller](52-18-20.md) · 54 words
+- [N.J.S.A. 52:18-20.1. Cancellation of State checks outstanding more than six years](52-18-20.1.md) · 40 words
+- [N.J.S.A. 52:18-20.2. Credit to State Treasury of funds on deposit](52-18-20.2.md) · 34 words
+- [N.J.S.A. 52:18-21. Quarterly record of state funds on deposit; public record; notice of balance](52-18-21.md) · 167 words
+- [N.J.S.A. 52:18-24. Transfer of deposits to successor treasurer](52-18-24.md) · 66 words
+- [N.J.S.A. 52:18-25. Loan of surplus money](52-18-25.md) · 92 words
+- [N.J.S.A. 52:18-25.1. Temporary investments](52-18-25.1.md) · 67 words
+- [N.J.S.A. 52:18-25.2. Railroad deposits; moneys held for unpresented bonds; investment](52-18-25.2.md) · 91 words
+- [N.J.S.A. 52:18-25.3. Claims for railroad deposits; sale of securities when allowed](52-18-25.3.md) · 57 words
+- [N.J.S.A. 52:18-25.4. Interest on investments](52-18-25.4.md) · 43 words
+- [N.J.S.A. 52:18-26. Treasurer may borrow from funds in his custody; repayment; restriction](52-18-26.md) · 103 words
+- [N.J.S.A. 52:18-27. No money drawn from treasury unless explicitly appropriated](52-18-27.md) · 23 words
+- [N.J.S.A. 52:18-28. Payments from treasury on warrant of comptroller; approval of bills](52-18-28.md) · 145 words
+- [N.J.S.A. 52:18-29. Monthly payment of state moneys into treasury; disbursements; motor vehicle department](52-18-29.md) · 120 words
+- [N.J.S.A. 52:18-30. Exceptions to section 52:18-29](52-18-30.md) · 195 words
+- [N.J.S.A. 52:18-31. Moneys collected through board of fish and game commissioners](52-18-31.md) · 67 words
+- [N.J.S.A. 52:18-32. Moneys received pursuant to motor vehicle laws](52-18-32.md) · 58 words
+- [N.J.S.A. 52:18-33. Moneys collected for support of boarding hall of normal schools](52-18-33.md) · 35 words
+- [N.J.S.A. 52:18-34. Receipt of moneys reported to comptroller for audit and registry](52-18-34.md) · 72 words
+- [N.J.S.A. 52:18-35. Deposit of United States bonds, received as security for deposits of moneys received from United States, in Federal Reserve Bank outside state](52-18-35.md) · 89 words
+- [N.J.S.A. 52:18-36. Collection of debt](52-18-36.md) · 120 words
+- [N.J.S.A. 52:18-37. Fee for unpaid debts](52-18-37.md) · 101 words
+- [N.J.S.A. 52:18-38. Written notification to debtor of issuance of certificate of debt](52-18-38.md) · 155 words
+- [N.J.S.A. 52:18-39. Construction of act](52-18-39.md) · 54 words
+- [N.J.S.A. 52:18-40. Regulations, procedures to manage collection of debt; report of inventory of total debt](52-18-40.md) · 270 words
+- [N.J.S.A. 52:18-41. Report to Governor, Legislature](52-18-41.md) · 158 words
+- [N.J.S.A. 52:18-42. Definitions relative to public contracts with private entities](52-18-42.md) · 977 words
+- [N.J.S.A. 52:18-43. Conditions for financial assistance from public entity](52-18-43.md) · 451 words
+- [N.J.S.A. 52:18-44. Filing of audited financial statements, reports](52-18-44.md) · 350 words
+- [N.J.S.A. 52:18-45. Notification to State Treasurer of contract, designation of lead public agency](52-18-45.md) · 303 words
+- [N.J.S.A. 52:18-46. Certification by business filing financial statement](52-18-46.md) · 362 words
+- [N.J.S.A. 52:18-47. Duties of CPA relative to preparation of audit report](52-18-47.md) · 578 words
+- [N.J.S.A. 52:18-48. Internal control report](52-18-48.md) · 136 words
+- [N.J.S.A. 52:18-49. Failure to adhere to requirements, refund of financial assistance](52-18-49.md) · 182 words
+- [N.J.S.A. 52:18-50. Certain State entities prohibited from charging certain fees](52-18-50.md) · 121 words
+- [N.J.S.A. 52:18-51. Definitions relative to certain economic development subsidies](52-18-51.md) · 303 words
+- [N.J.S.A. 52:18-52. Conditions for award of subsidy](52-18-52.md) · 45 words

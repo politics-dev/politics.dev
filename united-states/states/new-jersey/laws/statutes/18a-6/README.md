@@ -1,0 +1,252 @@
+# N.J.S.A. 18A:6
+
+New Jersey Statutes, Title 18A. Education, chapter 6. Code id: `us-nj/statutes`. 248 sections, 40,221 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:6-1. Corporal punishment of pupils](18A-6-1.md) · 153 words
+- [N.J.S.A. 18A:6-1.1. Experimental or stimulation of learning process drugs or medications; administration to pupils; written consent of parent or guardian and physician](18A-6-1.1.md) · 48 words
+- [N.J.S.A. 18A:6-2. Instruction in accident and fire prevention](18A-6-2.md) · 39 words
+- [N.J.S.A. 18A:6-3. Courses in Constitution of United States](18A-6-3.md) · 92 words
+- [N.J.S.A. 18A:6-4. Annual report of institutions receiving State aid and private schools](18A-6-4.md) · 124 words
+- [N.J.S.A. 18A:6-4.1. Security officers of public and nonprofit educational institutions; training courses](18A-6-4.1.md) · 74 words
+- [N.J.S.A. 18A:6-4.2. Policemen; appointment by governing body of institution of learning](18A-6-4.2.md) · 33 words
+- [N.J.S.A. 18A:6-4.3. Application by policeman; approval; issuance of commission](18A-6-4.3.md) · 150 words
+- [N.J.S.A. 18A:6-4.3a. Background investigations of university police officer candidates](18A-6-4.3a.md) · 42 words
+- [N.J.S.A. 18A:6-4.4. Police training course](18A-6-4.4.md) · 98 words
+- [N.J.S.A. 18A:6-4.5. Police powers](18A-6-4.5.md) · 52 words
+- [N.J.S.A. 18A:6-4.6. Name plate and shield](18A-6-4.6.md) · 44 words
+- [N.J.S.A. 18A:6-4.7. Traffic and parking violations; authority; procedure on issuance of tickets](18A-6-4.7.md) · 132 words
+- [N.J.S.A. 18A:6-4.8. Application of concealed weapons law](18A-6-4.8.md) · 19 words
+- [N.J.S.A. 18A:6-4.9. Repeal](18A-6-4.9.md) · 36 words
+- [N.J.S.A. 18A:6-4.10. Construction of act](18A-6-4.10.md) · 28 words
+- [N.J.S.A. 18A:6-4.11. Severability](18A-6-4.11.md) · 52 words
+- [N.J.S.A. 18A:6-4.12. Educational institution reimbursement](18A-6-4.12.md) · 475 words
+- [N.J.S.A. 18A:6-4.13. Nonpublic school employment candidates to demonstrate no criminal history](18A-6-4.13.md) · 156 words
+- [N.J.S.A. 18A:6-4.14. Criminal history record check for applicant for nonpublic school employment](18A-6-4.14.md) · 126 words
+- [N.J.S.A. 18A:6-4.15. Determination, reporting of qualification; written notice, notice of pending charge](18A-6-4.15.md) · 179 words
+- [N.J.S.A. 18A:6-4.16. Records to be kept no longer than three years; exceptions](18A-6-4.16.md) · 87 words
+- [N.J.S.A. 18A:6-4.17. Initial criminal history record check for substitute employees](18A-6-4.17.md) · 48 words
+- [N.J.S.A. 18A:6-5. Inquiry as to religion and religious tests prohibited](18A-6-5.md) · 71 words
+- [N.J.S.A. 18A:6-6. No sex discrimination](18A-6-6.md) · 76 words
+- [N.J.S.A. 18A:6-6.1. Definition](18A-6-6.1.md) · 51 words
+- [N.J.S.A. 18A:6-6.2. Educator employment web portal](18A-6-6.2.md) · 181 words
+- [N.J.S.A. 18A:6-6.3. Virtual applicant profile system, educator employment web portal](18A-6-6.3.md) · 192 words
+- [N.J.S.A. 18A:6-7. Oaths of persons employed in teaching capacities](18A-6-7.md) · 140 words
+- [N.J.S.A. 18A:6-7a. Alleged child abuse, neglect by school employee; no use if unfounded](18A-6-7a.md) · 125 words
+- [N.J.S.A. 18A:6-7.1. Criminal record check in public school employment, volunteer service](18A-6-7.1.md) · 860 words
+- [N.J.S.A. 18A:6-7.1b. Initial criminal history check for substitutes](18A-6-7.1b.md) · 77 words
+- [N.J.S.A. 18A:6-7.1c. Employment of applicant on emergent basis, conditions](18A-6-7.1c.md) · 233 words
+- [N.J.S.A. 18A:6-7.2. Fingerprinting; reimbursement of unpaid volunteers](18A-6-7.2.md) · 219 words
+- [N.J.S.A. 18A:6-7.2a. Authority of commissioner](18A-6-7.2a.md) · 111 words
+- [N.J.S.A. 18A:6-7.3. Notice to applicant; notice of pending charges](18A-6-7.3.md) · 331 words
+- [N.J.S.A. 18A:6-7.4. Three-year limitation; exceptions](18A-6-7.4.md) · 88 words
+- [N.J.S.A. 18A:6-7.5. Fine for noncompliance](18A-6-7.5.md) · 23 words
+- [N.J.S.A. 18A:6-7.6. Definitions relative to certain school employees](18A-6-7.6.md) · 113 words
+- [N.J.S.A. 18A:6-7.7. Requirements for certain school employees](18A-6-7.7.md) · 554 words
+- [N.J.S.A. 18A:6-7.8. Certain actions by applicant; penalties](18A-6-7.8.md) · 134 words
+- [N.J.S.A. 18A:6-7.9. Verification, disclosure of information](18A-6-7.9.md) · 401 words
+- [N.J.S.A. 18A:6-7.10. Review, further inquiries](18A-6-7.10.md) · 218 words
+- [N.J.S.A. 18A:6-7.11. Information not deemed public record; immunity](18A-6-7.11.md) · 101 words
+- [N.J.S.A. 18A:6-7.12. Prohibited actions relative to certain agreements, employment contracts](18A-6-7.12.md) · 223 words
+- [N.J.S.A. 18A:6-7.13. Public awareness campaign](18A-6-7.13.md) · 110 words
+- [N.J.S.A. 18A:6-8. Interest of school officers, etc., in sale of textbooks or supplies; royalties](18A-6-8.md) · 151 words
+- [N.J.S.A. 18A:6-8.1. Leave of certain employees to serve in legislature](18A-6-8.1.md) · 110 words
+- [N.J.S.A. 18A:6-8.2. Leave of certain employees to serve on board of chosen freeholders](18A-6-8.2.md) · 129 words
+- [N.J.S.A. 18A:6-8.3. Suspended employee or officer of board of education; compensation; exceptions](18A-6-8.3.md) · 97 words
+- [N.J.S.A. 18A:6-8.4. Right to hold elective or appointive state, county or municipal office](18A-6-8.4.md) · 86 words
+- [N.J.S.A. 18A:6-8.5. Requirements for receipt of employee tuition assistance, additional compensation](18A-6-8.5.md) · 152 words
+- [N.J.S.A. 18A:6-8.6. Construction of act](18A-6-8.6.md) · 43 words
+- [N.J.S.A. 18A:6-9. Controversies, disputes arising under school laws; jurisdiction](18A-6-9.md) · 117 words
+- [N.J.S.A. 18A:6-9.1. Commissioner's determinations considered final agency action; appeals; request for relief](18A-6-9.1.md) · 194 words
+- [N.J.S.A. 18A:6-9.2. Authority of State BOE to consider appeal terminated](18A-6-9.2.md) · 38 words
+- [N.J.S.A. 18A:6-10. Dismissal and reduction in compensation of persons under tenure in public school system](18A-6-10.md) · 208 words
+- [N.J.S.A. 18A:6-11. Written charges, statement of evidence; filing; statement of position by employee; certification of determination; notice](18A-6-11.md) · 254 words
+- [N.J.S.A. 18A:6-13. Dismissal of charge for failure of determination by board](18A-6-13.md) · 41 words
+- [N.J.S.A. 18A:6-14. Suspension upon certification of charge; compensation; reinstatement](18A-6-14.md) · 246 words
+- [N.J.S.A. 18A:6-16. Proceedings before commissioner; written response; determination](18A-6-16.md) · 222 words
+- [N.J.S.A. 18A:6-17. Board of education a party; conduct of hearing](18A-6-17.md) · 34 words
+- [N.J.S.A. 18A:6-17.1. Panel of arbitrators; training](18A-6-17.1.md) · 1,085 words
+- [N.J.S.A. 18A:6-17.2. Considerations for arbitrator in rendering decision](18A-6-17.2.md) · 274 words
+- [N.J.S.A. 18A:6-17.3. Evaluation process, determination of charges](18A-6-17.3.md) · 341 words
+- [N.J.S.A. 18A:6-17.4. Commissioner's authority](18A-6-17.4.md) · 22 words
+- [N.J.S.A. 18A:6-17.5. Determination of certain tenure charge](18A-6-17.5.md) · 68 words
+- [N.J.S.A. 18A:6-18. Dismissal, reduction and compensation of persons under tenure in schools and institutions of higher education](18A-6-18.md) · 186 words
+- [N.J.S.A. 18A:6-18.1. Charge against suspended person not determined within 180 days; payment of salary](18A-6-18.1.md) · 328 words
+- [N.J.S.A. 18A:6-19. Administering of oaths](18A-6-19.md) · 80 words
+- [N.J.S.A. 18A:6-20. Right to testify; counsel; witnesses; compulsory process](18A-6-20.md) · 182 words
+- [N.J.S.A. 18A:6-21. Proceedings against recalcitrant witnesses](18A-6-21.md) · 114 words
+- [N.J.S.A. 18A:6-22. Order to testify, etc](18A-6-22.md) · 63 words
+- [N.J.S.A. 18A:6-23. Witness fees and privileges](18A-6-23.md) · 62 words
+- [N.J.S.A. 18A:6-24. Hearings before commissioner; presentation of facts](18A-6-24.md) · 66 words
+- [N.J.S.A. 18A:6-25. Decisions in controversies and disputes](18A-6-25.md) · 87 words
+- [N.J.S.A. 18A:6-30. Compensation for persons illegally dismissed or suspended](18A-6-30.md) · 74 words
+- [N.J.S.A. 18A:6-30.1. Teacher wrongfully dismissed; payment for services](18A-6-30.1.md) · 68 words
+- [N.J.S.A. 18A:6-31. Tenure and civil service rights saved](18A-6-31.md) · 30 words
+- [N.J.S.A. 18A:6-31.1. Tenure to continue](18A-6-31.1.md) · 194 words
+- [N.J.S.A. 18A:6-31.2. Tenure, seniority and pension rights continued](18A-6-31.2.md) · 107 words
+- [N.J.S.A. 18A:6-31.3. "New school district" defined](18A-6-31.3.md) · 117 words
+- [N.J.S.A. 18A:6-31.4. Terms, conditions of employment](18A-6-31.4.md) · 168 words
+- [N.J.S.A. 18A:6-31.5. Tenure, seniority rights](18A-6-31.5.md) · 128 words
+- [N.J.S.A. 18A:6-31.6. Filling vacancies, available positions](18A-6-31.6.md) · 150 words
+- [N.J.S.A. 18A:6-31.7. Employee rights, benefits preserved](18A-6-31.7.md) · 29 words
+- [N.J.S.A. 18A:6-32. Pension and tenure rights in American Red Cross service saved](18A-6-32.md) · 164 words
+- [N.J.S.A. 18A:6-33. Tenure, pension and other employment rights in military and naval service saved](18A-6-33.md) · 318 words
+- [N.J.S.A. 18A:6-33.1. Grant program; innovative educational ideas and techniques](18A-6-33.1.md) · 49 words
+- [N.J.S.A. 18A:6-33.2. Aim and purpose of act](18A-6-33.2.md) · 71 words
+- [N.J.S.A. 18A:6-33.3. Certification of proposals for grant funds](18A-6-33.3.md) · 20 words
+- [N.J.S.A. 18A:6-33.4. Advisory committee; review of grant applications; recommendations](18A-6-33.4.md) · 36 words
+- [N.J.S.A. 18A:6-33.5. Rules and regulations](18A-6-33.5.md) · 37 words
+- [N.J.S.A. 18A:6-33.6. Maximum amount of individual grants](18A-6-33.6.md) · 12 words
+- [N.J.S.A. 18A:6-33.7. Short title](18A-6-33.7.md) · 15 words
+- [N.J.S.A. 18A:6-33.8. Findings, declarations](18A-6-33.8.md) · 155 words
+- [N.J.S.A. 18A:6-33.9. Definitions](18A-6-33.9.md) · 103 words
+- [N.J.S.A. 18A:6-33.10. Eligible proposals](18A-6-33.10.md) · 212 words
+- [N.J.S.A. 18A:6-33.11. Community participation](18A-6-33.11.md) · 24 words
+- [N.J.S.A. 18A:6-33.12. Selection criteria](18A-6-33.12.md) · 57 words
+- [N.J.S.A. 18A:6-33.14. Rules, regulations](18A-6-33.14.md) · 29 words
+- [N.J.S.A. 18A:6-33.18. Grant program for training of school-based mental health professionals](18A-6-33.18.md) · 841 words
+- [N.J.S.A. 18A:6-33.19. Report to Governor, Legislature](18A-6-33.19.md) · 105 words
+- [N.J.S.A. 18A:6-33.20. Student Wellness Grant Program established; support programs on mental wellness, social and emotional learning, and student resilience](18A-6-33.20.md) · 189 words
+- [N.J.S.A. 18A:6-33.21. Grant program application; criteria; special consideration](18A-6-33.21.md) · 275 words
+- [N.J.S.A. 18A:6-33.22. Students not compelled to participate](18A-6-33.22.md) · 40 words
+- [N.J.S.A. 18A:6-33.23. Development, dissemination of best practices](18A-6-33.23.md) · 39 words
+- [N.J.S.A. 18A:6-33.24. Grant recipients to submit results report to Commissioner of Education](18A-6-33.24.md) · 97 words
+- [N.J.S.A. 18A:6-33.25. Commissioner of Education to report to Governor, Legislature on Student Wellness Grant Program implementation](18A-6-33.25.md) · 71 words
+- [N.J.S.A. 18A:6-33.26. Available federal funds for grant program, including Coronavirus Aid, Relief, and Economic Security Act](18A-6-33.26.md) · 115 words
+- [N.J.S.A. 18A:6-34. Board of Examiners](18A-6-34.md) · 101 words
+- [N.J.S.A. 18A:6-35. Terms of members; vacancies](18A-6-35.md) · 60 words
+- [N.J.S.A. 18A:6-36. Chairman; organization](18A-6-36.md) · 30 words
+- [N.J.S.A. 18A:6-37. Service without payment; reimbursement for expenses](18A-6-37.md) · 34 words
+- [N.J.S.A. 18A:6-38. Powers, duties of board, issuance of certificates, credentials, fees](18A-6-38.md) · 125 words
+- [N.J.S.A. 18A:6-38.1. Revocation of certificate on commissioner's recommendation; rules](18A-6-38.1.md) · 84 words
+- [N.J.S.A. 18A:6-38.2. Certification review under certain conditions](18A-6-38.2.md) · 48 words
+- [N.J.S.A. 18A:6-38.3. Noncompliance with GAAP, review of certification of administrator](18A-6-38.3.md) · 68 words
+- [N.J.S.A. 18A:6-38.4. Appeal of determination of State Board of Examiners](18A-6-38.4.md) · 64 words
+- [N.J.S.A. 18A:6-38.5. Failure to report child abuse; possible revocation, suspension of teaching certificate](18A-6-38.5.md) · 101 words
+- [N.J.S.A. 18A:6-39. Issuance of certificates to noncitizens](18A-6-39.md) · 130 words
+- [N.J.S.A. 18A:6-40. "Qualifying academic certificate" defined](18A-6-40.md) · 147 words
+- [N.J.S.A. 18A:6-41. Application for certificate; fee; refund](18A-6-41.md) · 63 words
+- [N.J.S.A. 18A:6-42. Accounting; deposit of moneys](18A-6-42.md) · 48 words
+- [N.J.S.A. 18A:6-43. Rules and regulations](18A-6-43.md) · 19 words
+- [N.J.S.A. 18A:6-44. Right of disabled veterans to certificate](18A-6-44.md) · 179 words
+- [N.J.S.A. 18A:6-44.1. Findings, declarations](18A-6-44.1.md) · 37 words
+- [N.J.S.A. 18A:6-44.2. "School counselor" defined](18A-6-44.2.md) · 36 words
+- [N.J.S.A. 18A:6-44.3. Role of school counselor](18A-6-44.3.md) · 162 words
+- [N.J.S.A. 18A:6-44.4. Professional development requirements for school counselors](18A-6-44.4.md) · 104 words
+- [N.J.S.A. 18A:6-45. New Jersey School Boards Association established](18A-6-45.md) · 39 words
+- [N.J.S.A. 18A:6-46. Delegates to state association](18A-6-46.md) · 20 words
+- [N.J.S.A. 18A:6-47. Powers and duties](18A-6-47.md) · 36 words
+- [N.J.S.A. 18A:6-48. Officers](18A-6-48.md) · 16 words
+- [N.J.S.A. 18A:6-49. Perpetual succession; powers](18A-6-49.md) · 141 words
+- [N.J.S.A. 18A:6-50. Expenses of delegates; dues](18A-6-50.md) · 163 words
+- [N.J.S.A. 18A:6-51. Definitions](18A-6-51.md) · 288 words
+- [N.J.S.A. 18A:6-52. Establishment of commission; petition](18A-6-52.md) · 252 words
+- [N.J.S.A. 18A:6-53. Approval of establishment; commissioners, first meeting](18A-6-53.md) · 85 words
+- [N.J.S.A. 18A:6-54. Representative assembly, organization; election of board of directors](18A-6-54.md) · 88 words
+- [N.J.S.A. 18A:6-55. Membership of board](18A-6-55.md) · 67 words
+- [N.J.S.A. 18A:6-56. Election; terms](18A-6-56.md) · 97 words
+- [N.J.S.A. 18A:6-57. Meetings; transaction of business](18A-6-57.md) · 148 words
+- [N.J.S.A. 18A:6-58. Secretary; compensation; term; bond](18A-6-58.md) · 95 words
+- [N.J.S.A. 18A:6-59. Powers and duties](18A-6-59.md) · 327 words
+- [N.J.S.A. 18A:6-60. Superintendent or chief school administrator](18A-6-60.md) · 85 words
+- [N.J.S.A. 18A:6-61. Body corporate](18A-6-61.md) · 85 words
+- [N.J.S.A. 18A:6-62. Annual budget; preparation, adoption, funding](18A-6-62.md) · 274 words
+- [N.J.S.A. 18A:6-63. Services; contracts](18A-6-63.md) · 180 words
+- [N.J.S.A. 18A:6-64. Withdrawal of membership](18A-6-64.md) · 95 words
+- [N.J.S.A. 18A:6-65. Employment of personnel](18A-6-65.md) · 60 words
+- [N.J.S.A. 18A:6-66. Rights and benefits of personnel](18A-6-66.md) · 39 words
+- [N.J.S.A. 18A:6-67. Funds and grants; contracting for, receiving and administration](18A-6-67.md) · 70 words
+- [N.J.S.A. 18A:6-68. Bookkeeping and accounting system](18A-6-68.md) · 47 words
+- [N.J.S.A. 18A:6-69. Enlargement, alteration of purposes](18A-6-69.md) · 29 words
+- [N.J.S.A. 18A:6-70. Application for admission; representative](18A-6-70.md) · 44 words
+- [N.J.S.A. 18A:6-71. Establishment and operation of centers](18A-6-71.md) · 97 words
+- [N.J.S.A. 18A:6-72. Projects](18A-6-72.md) · 82 words
+- [N.J.S.A. 18A:6-73. Rules and regulations; implementation of provisions](18A-6-73.md) · 38 words
+- [N.J.S.A. 18A:6-74. Cooperation with other agencies](18A-6-74.md) · 22 words
+- [N.J.S.A. 18A:6-75. Establishment and operation](18A-6-75.md) · 71 words
+- [N.J.S.A. 18A:6-76. Objectives](18A-6-76.md) · 101 words
+- [N.J.S.A. 18A:6-76.1. Provisional certificate program; implementation](18A-6-76.1.md) · 100 words
+- [N.J.S.A. 18A:6-77. Implementation](18A-6-77.md) · 38 words
+- [N.J.S.A. 18A:6-78. Cooperation and involvement of other state agencies](18A-6-78.md) · 22 words
+- [N.J.S.A. 18A:6-79. Establishment and operation; projects; plan and development; implementation](18A-6-79.md) · 214 words
+- [N.J.S.A. 18A:6-91.1. New Jersey Commission on Environmental Education](18A-6-91.1.md) · 375 words
+- [N.J.S.A. 18A:6-91.2. Duties of commission](18A-6-91.2.md) · 165 words
+- [N.J.S.A. 18A:6-91.3. Inter-agency Work Group, duties](18A-6-91.3.md) · 71 words
+- [N.J.S.A. 18A:6-91.4. Inter-agency Work Group created](18A-6-91.4.md) · 46 words
+- [N.J.S.A. 18A:6-91.5. Environmental Education Fund created](18A-6-91.5.md) · 68 words
+- [N.J.S.A. 18A:6-95.1. Educational information and resource center; establishment; services provided](18A-6-95.1.md) · 140 words
+- [N.J.S.A. 18A:6-95.2. Coordination with programs and services provided by department of education](18A-6-95.2.md) · 96 words
+- [N.J.S.A. 18A:6-95.3. Funding](18A-6-95.3.md) · 34 words
+- [N.J.S.A. 18A:6-95.4. Transfer of assets](18A-6-95.4.md) · 53 words
+- [N.J.S.A. 18A:6-96. Control, management, etc. by board of directors](18A-6-96.md) · 22 words
+- [N.J.S.A. 18A:6-96.1. Transfer of board; term](18A-6-96.1.md) · 48 words
+- [N.J.S.A. 18A:6-97. Members; selection; reimbursement of expenses; term of office; vacancies; removal](18A-6-97.md) · 414 words
+- [N.J.S.A. 18A:6-98. Leave of absence without loss of pay to attend meetings of board](18A-6-98.md) · 104 words
+- [N.J.S.A. 18A:6-99. Organization; meetings](18A-6-99.md) · 103 words
+- [N.J.S.A. 18A:6-100. Powers and duties](18A-6-100.md) · 681 words
+- [N.J.S.A. 18A:6-101. Executive director](18A-6-101.md) · 58 words
+- [N.J.S.A. 18A:6-102. Employees; tenure; pensions](18A-6-102.md) · 101 words
+- [N.J.S.A. 18A:6-103. Short title](18A-6-103.md) · 17 words
+- [N.J.S.A. 18A:6-104. Findings, declarations relative to Educational Technology Teacher Training](18A-6-104.md) · 297 words
+- [N.J.S.A. 18A:6-105. Educational Technology Teacher Training Program](18A-6-105.md) · 116 words
+- [N.J.S.A. 18A:6-106. "Educational Technology Teacher Training Fund"](18A-6-106.md) · 200 words
+- [N.J.S.A. 18A:6-107. Proposals for training programs; grants; training sites](18A-6-107.md) · 368 words
+- [N.J.S.A. 18A:6-108. Evaluation by commissioner](18A-6-108.md) · 47 words
+- [N.J.S.A. 18A:6-109. Rules, regulations](18A-6-109.md) · 32 words
+- [N.J.S.A. 18A:6-110. Spread the Word Program](18A-6-110.md) · 336 words
+- [N.J.S.A. 18A:6-110.1. "Purple Star Schools Program" established; working group, criteria](18A-6-110.1.md) · 514 words
+- [N.J.S.A. 18A:6-110.2. Findings, declarations](18A-6-110.2.md) · 105 words
+- [N.J.S.A. 18A:6-110.3. Definitions](18A-6-110.3.md) · 96 words
+- [N.J.S.A. 18A:6-110.4. Payment processing platforms, public schools, provide users information on fees, payments](18A-6-110.4.md) · 103 words
+- [N.J.S.A. 18A:6-110.5. Public schools, no-fee option for making direct payments for services](18A-6-110.5.md) · 134 words
+- [N.J.S.A. 18A:6-110.6. Nonpublic schools participating in federally assisted meal programs, no-fee option for direct payments](18A-6-110.6.md) · 108 words
+- [N.J.S.A. 18A:6-110.7. Construction of act](18A-6-110.7.md) · 21 words
+- [N.J.S.A. 18A:6-110.8. Tutoring registry, individual and organization qualifications](18A-6-110.8.md) · 405 words
+- [N.J.S.A. 18A:6-111. Findings, declarations relative to instruction in suicide prevention in public schools](18A-6-111.md) · 344 words
+- [N.J.S.A. 18A:6-112. Public school teaching staff, school employee, contracted service provider employee, regular, direct contact with students, suicide prevention instruction, required](18A-6-112.md) · 674 words
+- [N.J.S.A. 18A:6-113. Provision for instruction in suicide prevention in school curriculum](18A-6-113.md) · 52 words
+- [N.J.S.A. 18A:6-113.1. Middle school, high school student identification cards with New Jersey Suicide Prevention Hopeline contact information](18A-6-113.1.md) · 88 words
+- [N.J.S.A. 18A:6-114. Comprehensive program of after school activities in certain districts](18A-6-114.md) · 561 words
+- [N.J.S.A. 18A:6-115. Personal financial literacy course pilot program](18A-6-115.md) · 210 words
+- [N.J.S.A. 18A:6-116. "VETeach Pilot Program."](18A-6-116.md) · 316 words
+- [N.J.S.A. 18A:6-116.1. "VETeach Pilot Program" established, Department of Education; report to Governor, Legislature](18A-6-116.1.md) · 355 words
+- [N.J.S.A. 18A:6-117. Short title](18A-6-117.md) · 24 words
+- [N.J.S.A. 18A:6-118. Findings, declarations relative to the TEACHNJ Act](18A-6-118.md) · 133 words
+- [N.J.S.A. 18A:6-119. Definitions relative to the TEACHNJ Act](18A-6-119.md) · 470 words
+- [N.J.S.A. 18A:6-120. School improvement panel](18A-6-120.md) · 367 words
+- [N.J.S.A. 18A:6-121. Evaluations of principal, assistant principal, vice-principal](18A-6-121.md) · 143 words
+- [N.J.S.A. 18A:6-122. Annual submission of evaluation rubrics](18A-6-122.md) · 159 words
+- [N.J.S.A. 18A:6-123. Review, approval of evaluation rubrics](18A-6-123.md) · 596 words
+- [N.J.S.A. 18A:6-123.1. Collection, new student growth objective data, administrator goals data, prohibited until next N.J.A.C.6A:10 expiration, readoption](18A-6-123.1.md) · 552 words
+- [N.J.S.A. 18A:6-124. Regulations](18A-6-124.md) · 77 words
+- [N.J.S.A. 18A:6-125. Evaluation rubric not subject to collective negotiations](18A-6-125.md) · 25 words
+- [N.J.S.A. 18A:6-126. Conflicts with collective bargaining agreements](18A-6-126.md) · 103 words
+- [N.J.S.A. 18A:6-127. Researched-based mentoring program](18A-6-127.md) · 145 words
+- [N.J.S.A. 18A:6-128. Ongoing professional development](18A-6-128.md) · 229 words
+- [N.J.S.A. 18A:6-129. Funds provided](18A-6-129.md) · 17 words
+- [N.J.S.A. 18A:6-130. Professional development opportunities related to reading disabilities](18A-6-130.md) · 83 words
+- [N.J.S.A. 18A:6-131. Required instruction](18A-6-131.md) · 120 words
+- [N.J.S.A. 18A:6-131.1. Professional development requirement satisfied](18A-6-131.1.md) · 41 words
+- [N.J.S.A. 18A:6-131.2. Development, distribution of guidelines concerning child trafficking](18A-6-131.2.md) · 186 words
+- [N.J.S.A. 18A:6-131.3. Provision of guidance, resources to school districts](18A-6-131.3.md) · 48 words
+- [N.J.S.A. 18A:6-132. County vocational District Partnership Grant Program](18A-6-132.md) · 80 words
+- [N.J.S.A. 18A:6-133. Awarding of grants](18A-6-133.md) · 390 words
+- [N.J.S.A. 18A:6-134. Report to Governor, Legislature](18A-6-134.md) · 124 words
+- [N.J.S.A. 18A:6-135. Development, establishment of Response to Intervention framework](18A-6-135.md) · 253 words
+- [N.J.S.A. 18A:6-136. Definitions relative to a teaching pilot program; recruitment; report](18A-6-136.md) · 438 words
+- [N.J.S.A. 18A:6-137. Definitions](18A-6-137.md) · 506 words
+- [N.J.S.A. 18A:6-138. Grant program for certain STEM teachers established](18A-6-138.md) · 350 words
+- [N.J.S.A. 18A:6-139. Application for participation](18A-6-139.md) · 1,012 words
+- [N.J.S.A. 18A:6-139.1. Eligible retired teacher, county college faculty member, grants, remuneration to teach STEM classes, nonpublic schools](18A-6-139.1.md) · 549 words
+- [N.J.S.A. 18A:6-140. Report](18A-6-140.md) · 102 words
+- [N.J.S.A. 18A:6-141. Continuation of grant program](18A-6-141.md) · 172 words
+- [N.J.S.A. 18A:6-142. Definitions](18A-6-142.md) · 133 words
+- [N.J.S.A. 18A:6-143. "Working Group on Student Literacy" established](18A-6-143.md) · 297 words
+- [N.J.S.A. 18A:6-144. Working Group on Student Literacy duties, recommendations](18A-6-144.md) · 124 words
+- [N.J.S.A. 18A:6-145. Develop, publish guidance, literacy](18A-6-145.md) · 101 words
+- [N.J.S.A. 18A:6-146. Universal literacy screening](18A-6-146.md) · 131 words
+- [N.J.S.A. 18A:6-147. Written notification, student results, universal literacy screening](18A-6-147.md) · 168 words
+- [N.J.S.A. 18A:6-148. Online resource center established](18A-6-148.md) · 65 words
+- [N.J.S.A. 18A:6-149. Professional development program established, literacy instruction, Department of Education](18A-6-149.md) · 194 words
+- [N.J.S.A. 18A:6-150. Professional development program, literacy, teaching staff](18A-6-150.md) · 201 words
+- [N.J.S.A. 18A:6-32 (the second section 18A:6-32). 1943, c. 187 (C. 18:5-50.14 to C. 18:5-50.16 incl.)](18A-6-32-second.md) · 528 words
+- [N.J.S.A. 18A:6-33 (the second section 18A:6-33). 1944, c. 226 (C. 18:4A-1 to C. 18:4A-4 incl.)](18A-6-33-second.md) · 1,274 words

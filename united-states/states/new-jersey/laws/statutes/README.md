@@ -1,0 +1,6943 @@
+# New Jersey Statutes
+
+Selected acts of the code, grouped by act, in section order. The place's README lists them by topic.
+
+Place: New Jersey (`us-nj`). Code id: `us-nj/statutes`. Edition: P.L.2026, c.90, and J.R.2.
+
+The whole code is in this folder: [CHAPTERS.md](CHAPTERS.md) lists every chapter and [toc.tsv](toc.tsv) lists every section with its id and file. This page lists only the featured acts.
+
+## Anti-Eviction Act
+
+- [N.J.S.A. 2A:18-61.1. Grounds for removal of tenants](2a-18/2A-18-61.1.md) · 2,506 words
+- [N.J.S.A. 2A:18-61.1a. Findings](2a-18/2A-18-61.1a.md) · 401 words
+- [N.J.S.A. 2A:18-61.1b. Permanent retirement from residential use](2a-18/2A-18-61.1b.md) · 202 words
+- [N.J.S.A. 2A:18-61.1c. 5-year restriction](2a-18/2A-18-61.1c.md) · 145 words
+- [N.J.S.A. 2A:18-61.1d. Maximum authorized rent](2a-18/2A-18-61.1d.md) · 332 words
+- [N.J.S.A. 2A:18-61.1e. Rights of former tenants](2a-18/2A-18-61.1e.md) · 583 words
+- [N.J.S.A. 2A:18-61.1f. Local ordinances permitted](2a-18/2A-18-61.1f.md) · 209 words
+- [N.J.S.A. 2A:18-61.1g. Relocation of displaced tenant; violations, penalty](2a-18/2A-18-61.1g.md) · 541 words
+- [N.J.S.A. 2A:18-61.1h. Reimbursement to displaced tenant](2a-18/2A-18-61.1h.md) · 396 words
+- [N.J.S.A. 2A:18-61.2. Removal of residential tenants; required notice; contents; service](2a-18/2A-18-61.2.md) · 471 words
+- [N.J.S.A. 2A:18-61.3. Causes for eviction or nonrenewal of lease](2a-18/2A-18-61.3.md) · 217 words
+- [N.J.S.A. 2A:18-61.3a. Mobile home parks; restrictions on "for sale" signs; prohibition](2a-18/2A-18-61.3a.md) · 83 words
+- [N.J.S.A. 2A:18-61.4. Waiver of rights by provision in lease; unenforceability](2a-18/2A-18-61.4.md) · 54 words
+- [N.J.S.A. 2A:18-61.5. Severability](2a-18/2A-18-61.5.md) · 62 words
+- [N.J.S.A. 2A:18-61.6. Owner liability for wrongful evictions](2a-18/2A-18-61.6.md) · 1,003 words
+- [N.J.S.A. 2A:18-61.7. Definitions](2a-18/2A-18-61.7.md) · 282 words
+- [N.J.S.A. 2A:18-61.8. Conversion of multiple dwelling into condominium, cooperative or fee simple ownership; notice to and rights to tenants](2a-18/2A-18-61.8.md) · 240 words
+- [N.J.S.A. 2A:18-61.9. Notice to tenant after master deed or agreement to establish cooperative](2a-18/2A-18-61.9.md) · 162 words
+- [N.J.S.A. 2A:18-61.10. Removal of tenant to allow conversion to cooperative or condominium; moving expense compensation](2a-18/2A-18-61.10.md) · 44 words
+- [N.J.S.A. 2A:18-61.11. Comparable housing; offer of rental; stay of eviction; alternative compensation; senior citizens and disabled protected tenancy period](2a-18/2A-18-61.11.md) · 563 words
+- [N.J.S.A. 2A:18-61.12. Rules and regulations](2a-18/2A-18-61.12.md) · 162 words
+
+## Municipal courts
+
+- [N.J.S.A. 2B:12-1. Establishment of municipal courts](2b-12/2B-12-1.md) · 447 words
+- [N.J.S.A. 2B:12-2. Name of court](2b-12/2B-12-2.md) · 71 words
+- [N.J.S.A. 2B:12-3. Place of court](2b-12/2B-12-3.md) · 45 words
+- [N.J.S.A. 2B:12-4. Judge of municipal court; term of office appointment](2b-12/2B-12-4.md) · 260 words
+- [N.J.S.A. 2B:12-5. Additional municipal judges](2b-12/2B-12-5.md) · 91 words
+- [N.J.S.A. 2B:12-6. Designation of acting judges](2b-12/2B-12-6.md) · 101 words
+- [N.J.S.A. 2B:12-7. Qualifications of judges; compensation](2b-12/2B-12-7.md) · 93 words
+- [N.J.S.A. 2B:12-8. Chief judge](2b-12/2B-12-8.md) · 54 words
+- [N.J.S.A. 2B:12-9. Presiding judge of the municipal courts](2b-12/2B-12-9.md) · 129 words
+- [N.J.S.A. 2B:12-10. Municipal court administrator and personnel](2b-12/2B-12-10.md) · 129 words
+- [N.J.S.A. 2B:12-11. Certification of municipal court administrators](2b-12/2B-12-11.md) · 666 words
+- [N.J.S.A. 2B:12-12. Bond or insurance](2b-12/2B-12-12.md) · 64 words
+- [N.J.S.A. 2B:12-13. Powers of administrator](2b-12/2B-12-13.md) · 59 words
+- [N.J.S.A. 2B:12-14. Officers empowered to execute process](2b-12/2B-12-14.md) · 36 words
+- [N.J.S.A. 2B:12-15. Courtrooms and equipment](2b-12/2B-12-15.md) · 39 words
+- [N.J.S.A. 2B:12-16. Territorial jurisdiction](2b-12/2B-12-16.md) · 172 words
+- [N.J.S.A. 2B:12-17. Jurisdiction of specified offenses](2b-12/2B-12-17.md) · 96 words
+- [N.J.S.A. 2B:12-17.1. Responsibility for notification](2b-12/2B-12-17.1.md) · 104 words
+- [N.J.S.A. 2B:12-17.2. Motor vehicle offenses involving death, bodily injury, Superior Court exclusive jurisdiction; prosecution guidelines](2b-12/2B-12-17.2.md) · 144 words
+- [N.J.S.A. 2B:12-18. Jurisdiction of specified offenses where indictment and trial by jury are waived](2b-12/2B-12-18.md) · 88 words
+- [N.J.S.A. 2B:12-18.1. Complaints, county, State Police, Statewide, county law enforcement agency, heard in municipal court](2b-12/2B-12-18.1.md) · 132 words
+- [N.J.S.A. 2B:12-19. Authority of municipal court judge prior to indictment; notice to county prosecutor](2b-12/2B-12-19.md) · 69 words
+- [N.J.S.A. 2B:12-20. Municipal housing court; jurisdiction](2b-12/2B-12-20.md) · 60 words
+- [N.J.S.A. 2B:12-21. Officials authorized to act for court](2b-12/2B-12-21.md) · 291 words
+- [N.J.S.A. 2B:12-22. Periodic service of imprisonment](2b-12/2B-12-22.md) · 44 words
+- [N.J.S.A. 2B:12-23. Default in payment of fine; community service](2b-12/2B-12-23.md) · 107 words
+- [N.J.S.A. 2B:12-23.1. Penalties payable in installments; alternative penalties](2b-12/2B-12-23.1.md) · 248 words
+- [N.J.S.A. 2B:12-24. Costs charged to complainant in certain cases](2b-12/2B-12-24.md) · 53 words
+- [N.J.S.A. 2B:12-25. Records and standards for municipal courts](2b-12/2B-12-25.md) · 36 words
+- [N.J.S.A. 2B:12-26. Docketing judgment](2b-12/2B-12-26.md) · 129 words
+- [N.J.S.A. 2B:12-27. Employment of prosecutor by county, municipality](2b-12/2B-12-27.md) · 61 words
+- [N.J.S.A. 2B:12-30. Automated Traffic System Fund](2b-12/2B-12-30.md) · 1,281 words
+- [N.J.S.A. 2B:12-30.1. Automated Traffic System Statewide Modernization Fund](2b-12/2B-12-30.1.md) · 94 words
+- [N.J.S.A. 2B:12-31. Suspension of driving privileges](2b-12/2B-12-31.md) · 418 words
+- [N.J.S.A. 2B:12-32. Purging of records for violators of certain municipal ordinances](2b-12/2B-12-32.md) · 297 words
+- [N.J.S.A. 2B:12-33. Application of act](2b-12/2B-12-33.md) · 73 words
+- [N.J.S.A. 2B:12-34. Regional municipal court pilot program](2b-12/2B-12-34.md) · 229 words
+- [N.J.S.A. 2B:12-35. Jurisdiction of regional municipal court](2b-12/2B-12-35.md) · 68 words
+- [N.J.S.A. 2B:12-36. Disposition of fines, costs collected](2b-12/2B-12-36.md) · 122 words
+- [N.J.S.A. 2B:12-37. Judicial appointments](2b-12/2B-12-37.md) · 73 words
+- [N.J.S.A. 2B:12-38. Certain regional municipal courts to begin hearing cases](2b-12/2B-12-38.md) · 106 words
+
+## New Jersey Code of Criminal Justice
+
+- [N.J.S.A. 2C:1-1. Short title; rules of construction](2c-1/2C-1-1.md) · 586 words
+- [N.J.S.A. 2C:1-2. Purposes; principles of construction](2c-1/2C-1-2.md) · 399 words
+- [N.J.S.A. 2C:1-3. Territorial applicability](2c-1/2C-1-3.md) · 640 words
+- [N.J.S.A. 2C:1-4. Classes of offenses](2c-1/2C-1-4.md) · 492 words
+- [N.J.S.A. 2C:1-4.1. Crime, disorderly persons offense, petty disorderly persons offense, construing out-of-State conviction](2c-1/2C-1-4.1.md) · 120 words
+- [N.J.S.A. 2C:1-5. Abolition of common law crimes; all offenses defined by statute; application of general provisions of the code; limitation of local government laws](2c-1/2C-1-5.md) · 218 words
+- [N.J.S.A. 2C:1-6. Time limitations](2c-1/2C-1-6.md) · 495 words
+- [N.J.S.A. 2C:1-8. Method of prosecution when conduct constitutes more than one offense](2c-1/2C-1-8.md) · 483 words
+- [N.J.S.A. 2C:1-9. When prosecution barred by former prosecution for the same offense](2c-1/2C-1-9.md) · 394 words
+- [N.J.S.A. 2C:1-10. When prosecution barred by former prosecution for different offense](2c-1/2C-1-10.md) · 302 words
+- [N.J.S.A. 2C:1-11. Former prosecution in another jurisdiction: when a bar](2c-1/2C-1-11.md) · 239 words
+- [N.J.S.A. 2C:1-12. Former prosecution before court lacking jurisdiction or when fraudulently procured by the defendant](2c-1/2C-1-12.md) · 106 words
+- [N.J.S.A. 2C:1-13. Proof beyond a reasonable doubt; affirmative defenses; burden of proving fact when not an element of an offense](2c-1/2C-1-13.md) · 274 words
+- [N.J.S.A. 2C:1-14. Definitions](2c-1/2C-1-14.md) · 552 words
+- [N.J.S.A. 2C:2-1. Requirement of voluntary act; omission as basis of liability; possession as an act](2c-2/2C-2-1.md) · 211 words
+- [N.J.S.A. 2C:2-2. General requirements of culpability](2c-2/2C-2-2.md) · 728 words
+- [N.J.S.A. 2C:2-3. Causal relationship between conduct and result; divergence between result designed, contemplated or risked and actual result](2c-2/2C-2-3.md) · 317 words
+- [N.J.S.A. 2C:2-4. Ignorance or mistake](2c-2/2C-2-4.md) · 325 words
+- [N.J.S.A. 2C:2-5. Defenses generally](2c-2/2C-2-5.md) · 56 words
+- [N.J.S.A. 2C:2-6. Liability for conduct of another; complicity](2c-2/2C-2-6.md) · 407 words
+- [N.J.S.A. 2C:2-7. Liability of corporations and persons acting, or under a duty to act, in their behalf](2c-2/2C-2-7.md) · 357 words
+- [N.J.S.A. 2C:2-8. Intoxication](2c-2/2C-2-8.md) · 255 words
+- [N.J.S.A. 2C:2-9. Duress](2c-2/2C-2-9.md) · 189 words
+- [N.J.S.A. 2C:2-10. Consent](2c-2/2C-2-10.md) · 257 words
+- [N.J.S.A. 2C:2-11. De minimis infractions](2c-2/2C-2-11.md) · 153 words
+- [N.J.S.A. 2C:2-12. Entrapment](2c-2/2C-2-12.md) · 204 words
+- [N.J.S.A. 2C:3-1. Justification an affirmative defense; civil remedies unaffected](2c-3/2C-3-1.md) · 45 words
+- [N.J.S.A. 2C:3-2. Necessity and other justifications in general](2c-3/2C-3-2.md) · 119 words
+- [N.J.S.A. 2C:3-3. Execution of public duty](2c-3/2C-3-3.md) · 233 words
+- [N.J.S.A. 2C:3-4. Use of force in self-protection](2c-3/2C-3-4.md) · 710 words
+- [N.J.S.A. 2C:3-5. Use of force for the protection of other persons](2c-3/2C-3-5.md) · 263 words
+- [N.J.S.A. 2C:3-6. Use of force in defense of premises or personal property](2c-3/2C-3-6.md) · 566 words
+- [N.J.S.A. 2C:3-7. Use of force in law enforcement](2c-3/2C-3-7.md) · 771 words
+- [N.J.S.A. 2C:3-8. Use of force by persons with special responsibility for care, discipline or safety of others](2c-3/2C-3-8.md) · 124 words
+- [N.J.S.A. 2C:3-9. Mistake of law as to unlawfulness of force or legality of arrest; reckless or negligent use of excessive but otherwise justifiable force; reckless or negligent injury or risk of injury to innocent persons](2c-3/2C-3-9.md) · 145 words
+- [N.J.S.A. 2C:3-10. Justification in property crimes](2c-3/2C-3-10.md) · 62 words
+- [N.J.S.A. 2C:3-11. Definitions](2c-3/2C-3-11.md) · 394 words
+- [N.J.S.A. 2C:4-1. Insanity defense](2c-4/2C-4-1.md) · 75 words
+- [N.J.S.A. 2C:4-2. Evidence of mental disease or defect admissible when relevant to element of the offense](2c-4/2C-4-2.md) · 84 words
+- [N.J.S.A. 2C:4-3. Requirement of notice](2c-4/2C-4-3.md) · 61 words
+- [N.J.S.A. 2C:4-4. Mental incompetence excluding fitness to proceed](2c-4/2C-4-4.md) · 270 words
+- [N.J.S.A. 2C:4-5. Psychiatric or psychological examination of defendant with respect to fitness to proceed](2c-4/2C-4-5.md) · 503 words
+- [N.J.S.A. 2C:4-6. Determination of fitness to proceed; effect of finding of unfitness; proceedings if fitness is regained; post-commitment hearing](2c-4/2C-4-6.md) · 703 words
+- [N.J.S.A. 2C:4-7. Disposition](2c-4/2C-4-7.md) · 25 words
+- [N.J.S.A. 2C:4-8. Commitment of a person by reason of insanity](2c-4/2C-4-8.md) · 344 words
+- [N.J.S.A. 2C:4-9. Release of persons committed by reason of insanity](2c-4/2C-4-9.md) · 337 words
+- [N.J.S.A. 2C:4-10. Statements for purposes of examination or treatment inadmissible except on issue of mental condition](2c-4/2C-4-10.md) · 137 words
+- [N.J.S.A. 2C:4-11. Immaturity excluding criminal conviction; transfer of proceedings to family court](2c-4/2C-4-11.md) · 283 words
+- [N.J.S.A. 2C:5-1. Criminal attempt](2c-5/2C-5-1.md) · 442 words
+- [N.J.S.A. 2C:5-2. Conspiracy](2c-5/2C-5-2.md) · 722 words
+- [N.J.S.A. 2C:5-3. Incapacity, irresponsibility or immunity of party to conspiracy](2c-5/2C-5-3.md) · 152 words
+- [N.J.S.A. 2C:5-4. Grading of criminal attempt and conspiracy, mitigation in cases of lesser danger](2c-5/2C-5-4.md) · 454 words
+- [N.J.S.A. 2C:5-5. Burglar's tools](2c-5/2C-5-5.md) · 182 words
+- [N.J.S.A. 2C:5-6. Motor vehicle master keys](2c-5/2C-5-6.md) · 412 words
+- [N.J.S.A. 2C:5-7. Key to lock in or on real property owned or leased by state](2c-5/2C-5-7.md) · 52 words
+- [N.J.S.A. 2C:6-1. Persons accused of minor offenses](2c-6/2C-6-1.md) · 108 words
+- [N.J.S.A. 2C:7-1. Findings, declarations](2c-7/2C-7-1.md) · 100 words
+- [N.J.S.A. 2C:7-2. Registration of sex offenders; definition; requirements](2c-7/2C-7-2.md) · 1,951 words
+- [N.J.S.A. 2C:7-2.1. Verification of residence prior to release from confinement of certain offenders](2c-7/2C-7-2.1.md) · 241 words
+- [N.J.S.A. 2C:7-3. Notice of obligation to register](2c-7/2C-7-3.md) · 240 words
+- [N.J.S.A. 2C:7-4. Forms of registration](2c-7/2C-7-4.md) · 405 words
+- [N.J.S.A. 2C:7-5. Records; immunity](2c-7/2C-7-5.md) · 286 words
+- [N.J.S.A. 2C:7-6. Community notified of release of sex offender](2c-7/2C-7-6.md) · 106 words
+- [N.J.S.A. 2C:7-7. Notification of community to which sex offender moves](2c-7/2C-7-7.md) · 76 words
+- [N.J.S.A. 2C:7-8. Guidelines, procedures for notification](2c-7/2C-7-8.md) · 563 words
+- [N.J.S.A. 2C:7-9. Notification immunity](2c-7/2C-7-9.md) · 61 words
+- [N.J.S.A. 2C:7-10. Other notification not limited by act](2c-7/2C-7-10.md) · 34 words
+- [N.J.S.A. 2C:7-12. Findings, declarations relative to sex offender central registry on the Internet](2c-7/2C-7-12.md) · 318 words
+- [N.J.S.A. 2C:7-13. Development, maintenance of system on the Internet registry](2c-7/2C-7-13.md) · 861 words
+- [N.J.S.A. 2C:7-14. Responsibilities of Attorney General](2c-7/2C-7-14.md) · 189 words
+- [N.J.S.A. 2C:7-15. Immunity for failure to investigate, disclose information](2c-7/2C-7-15.md) · 39 words
+- [N.J.S.A. 2C:7-16. Authorized use of disclosed information; prohibited uses](2c-7/2C-7-16.md) · 360 words
+- [N.J.S.A. 2C:7-17. Severability](2c-7/2C-7-17.md) · 86 words
+- [N.J.S.A. 2C:7-18. Internet Registry Advisory Council](2c-7/2C-7-18.md) · 184 words
+- [N.J.S.A. 2C:7-19. Citation of acts, system as "Megan's Law."](2c-7/2C-7-19.md) · 32 words
+- [N.J.S.A. 2C:7-20. Findings, declarations relative to a study of "Megan's Law."](2c-7/2C-7-20.md) · 234 words
+- [N.J.S.A. 2C:7-21. Comprehensive study of "Megan's Law."](2c-7/2C-7-21.md) · 248 words
+- [N.J.S.A. 2C:7-22. Definitions relative to sex offenders](2c-7/2C-7-22.md) · 95 words
+- [N.J.S.A. 2C:7-23. Sex offender prohibited from participation in youth serving organization](2c-7/2C-7-23.md) · 246 words
+- [N.J.S.A. 2C:11-1. Definitions](2c-11/2C-11-1.md) · 161 words
+- [N.J.S.A. 2C:11-2. Criminal homicide](2c-11/2C-11-2.md) · 57 words
+- [N.J.S.A. 2C:11-2.1. Elapse of time between assault and death, prosecution for criminal homicide](2c-11/2C-11-2.1.md) · 30 words
+- [N.J.S.A. 2C:11-3. Murder](2c-11/2C-11-3.md) · 1,125 words
+- [N.J.S.A. 2C:11-3a. Adoption of court rules concerning photo of homicide victim](2c-11/2C-11-3a.md) · 81 words
+- [N.J.S.A. 2C:11-3b. Resentencing to term of life imprisonment](2c-11/2C-11-3b.md) · 103 words
+- [N.J.S.A. 2C:11-3c. Restitution](2c-11/2C-11-3c.md) · 62 words
+- [N.J.S.A. 2C:11-4. Manslaughter](2c-11/2C-11-4.md) · 332 words
+- [N.J.S.A. 2C:11-5. Death by auto or vessel](2c-11/2C-11-5.md) · 1,176 words
+- [N.J.S.A. 2C:11-5.1. Knowingly leaving scene of accident under certain circumstances; crime, sentencing](2c-11/2C-11-5.1.md) · 239 words
+- [N.J.S.A. 2C:11-5.2. Leaving scene of boating accident; crime, sentencing](2c-11/2C-11-5.2.md) · 328 words
+- [N.J.S.A. 2C:11-5.3. Strict liability vehicular homicide](2c-11/2C-11-5.3.md) · 270 words
+- [N.J.S.A. 2C:11-6. Aiding suicide](2c-11/2C-11-6.md) · 65 words
+- [N.J.S.A. 2C:11A-1. Cloning of human being, first degree crime; definition](2c-11a/2C-11A-1.md) · 64 words
+- [N.J.S.A. 2C:12-1. Assault](2c-12/2C-12-1.md) · 2,977 words
+- [N.J.S.A. 2C:12-1.1. Knowingly leaving scene of motor vehicle accident resulting in serious bodily injury, third degree crime](2c-12/2C-12-1.1.md) · 229 words
+- [N.J.S.A. 2C:12-1.2. Endangering an injured victim](2c-12/2C-12-1.2.md) · 354 words
+- [N.J.S.A. 2C:12-1.3. Report of missing child required](2c-12/2C-12-1.3.md) · 87 words
+- [N.J.S.A. 2C:12-1a. Short title](2c-12/2C-12-1a.md) · 18 words
+- [N.J.S.A. 2C:12-1b. Defendant, assault, health care professional, health care facility volunteer, employee, anger management course](2c-12/2C-12-1b.md) · 266 words
+- [N.J.S.A. 2C:12-1c. Convicted defendant, assault, health care professional, health care facility volunteer, employee, community service](2c-12/2C-12-1c.md) · 165 words
+- [N.J.S.A. 2C:12-3. Terroristic threats](2c-12/2C-12-3.md) · 191 words
+- [N.J.S.A. 2C:12-3.1. Disorderly persons offense, threat, health care professional, health care facility volunteer, employee; definitions](2c-12/2C-12-3.1.md) · 222 words
+- [N.J.S.A. 2C:12-10. Definitions; stalking designated a crime; degrees](2c-12/2C-12-10.md) · 308 words
+- [N.J.S.A. 2C:12-10.1. Conviction for stalking, permanent restraining order](2c-12/2C-12-10.1.md) · 412 words
+- [N.J.S.A. 2C:12-11. Disarming a law enforcement, corrections officer; crime; degrees](2c-12/2C-12-11.md) · 121 words
+- [N.J.S.A. 2C:12-12. Definitions relative to certain acts of inmates, parolees](2c-12/2C-12-12.md) · 51 words
+- [N.J.S.A. 2C:12-13. Throwing bodily fluid at certain law enforcement officers deemed aggravated assault; grading, sentences](2c-12/2C-12-13.md) · 428 words
+- [N.J.S.A. 2C:12-14. Temporary protection order](2c-12/2C-12-14.md) · 588 words
+- [N.J.S.A. 2C:12-15. Superior Court hearing on temporary protection order](2c-12/2C-12-15.md) · 317 words
+- [N.J.S.A. 2C:12-16. Violation of order](2c-12/2C-12-16.md) · 29 words
+- [N.J.S.A. 2C:12-17. Definitions](2c-12/2C-12-17.md) · 388 words
+- [N.J.S.A. 2C:12-18. Interference with reproductive health care services, parameters](2c-12/2C-12-18.md) · 365 words
+- [N.J.S.A. 2C:12-19. Liability, interference of reproductive health care services, relief](2c-12/2C-12-19.md) · 195 words
+- [N.J.S.A. 2C:12-20. Civil action, compensatory damages, reproductive health care service interference](2c-12/2C-12-20.md) · 178 words
+- [N.J.S.A. 2C:13-1. Kidnapping](2c-13/2C-13-1.md) · 889 words
+- [N.J.S.A. 2C:13-2. Criminal restraint](2c-13/2C-13-2.md) · 122 words
+- [N.J.S.A. 2C:13-3. False imprisonment](2c-13/2C-13-3.md) · 69 words
+- [N.J.S.A. 2C:13-4. Interference with custody](2c-13/2C-13-4.md) · 859 words
+- [N.J.S.A. 2C:13-5. Criminal coercion](2c-13/2C-13-5.md) · 342 words
+- [N.J.S.A. 2C:13-6. Luring, enticing child by various means, attempts; crime of second degree; subsequent offense, mandatory imprisonment; definitions](2c-13/2C-13-6.md) · 590 words
+- [N.J.S.A. 2C:13-7. Luring, enticing an adult, certain circumstances, third degree crime; definitions](2c-13/2C-13-7.md) · 546 words
+- [N.J.S.A. 2C:13-8. Human trafficking](2c-13/2C-13-8.md) · 654 words
+- [N.J.S.A. 2C:13-8.1. Civil action permitted by injured person](2c-13/2C-13-8.1.md) · 416 words
+- [N.J.S.A. 2C:13-9. Second degree crime; penalties](2c-13/2C-13-9.md) · 858 words
+- [N.J.S.A. 2C:13-10. Findings, declarations relative to human trafficking; definitions](2c-13/2C-13-10.md) · 743 words
+- [N.J.S.A. 2C:13-11. Coordination of State's involvement with national, 24-hour toll-free hotline service on human trafficking](2c-13/2C-13-11.md) · 66 words
+- [N.J.S.A. 2C:13-12. Training courses on handling, response procedures, investigation, prosecution of human trafficking cases](2c-13/2C-13-12.md) · 1,807 words
+- [N.J.S.A. 2C:14-1. Definitions](2c-14/2C-14-1.md) · 324 words
+- [N.J.S.A. 2C:14-2. Sexual assault](2c-14/2C-14-2.md) · 921 words
+- [N.J.S.A. 2C:14-2.1. Protocols for sexual assault cases](2c-14/2C-14-2.1.md) · 896 words
+- [N.J.S.A. 2C:14-3. Criminal sexual contact](2c-14/2C-14-3.md) · 101 words
+- [N.J.S.A. 2C:14-4. Lewdness](2c-14/2C-14-4.md) · 206 words
+- [N.J.S.A. 2C:14-5. Provisions generally applicable to Chapter 14](2c-14/2C-14-5.md) · 96 words
+- [N.J.S.A. 2C:14-6. Sentencing](2c-14/2C-14-6.md) · 142 words
+- [N.J.S.A. 2C:14-7. Victim's previous sexual conduct; manner of dress](2c-14/2C-14-7.md) · 568 words
+- [N.J.S.A. 2C:14-8. Juveniles in need of supervision (J.I.N.S.) law not affected](2c-14/2C-14-8.md) · 22 words
+- [N.J.S.A. 2C:14-9. Invasion of privacy, degree of crime; defenses, privileges](2c-14/2C-14-9.md) · 737 words
+- [N.J.S.A. 2C:14-9.1. Sexual extortion, crime, parameters](2c-14/2C-14-9.1.md) · 514 words
+- [N.J.S.A. 2C:14-10. Additional penalties for sex offenders; collection; use](2c-14/2C-14-10.md) · 182 words
+- [N.J.S.A. 2C:14-11. Definitions relative to victims of sex offenses](2c-14/2C-14-11.md) · 32 words
+- [N.J.S.A. 2C:14-12. Conditions placed upon release of certain defendants](2c-14/2C-14-12.md) · 155 words
+- [N.J.S.A. 2C:14-13. Short title](2c-14/2C-14-13.md) · 21 words
+- [N.J.S.A. 2C:14-14. Application for temporary protective order](2c-14/2C-14-14.md) · 964 words
+- [N.J.S.A. 2C:14-15. Temporary protective order](2c-14/2C-14-15.md) · 781 words
+- [N.J.S.A. 2C:14-16. Final protective order](2c-14/2C-14-16.md) · 1,098 words
+- [N.J.S.A. 2C:14-17. Protective order, enforcement](2c-14/2C-14-17.md) · 102 words
+- [N.J.S.A. 2C:14-18. Contempt proceedings](2c-14/2C-14-18.md) · 210 words
+- [N.J.S.A. 2C:14-19. Records, copies of protective orders](2c-14/2C-14-19.md) · 61 words
+- [N.J.S.A. 2C:14-20. Central registry of protective orders](2c-14/2C-14-20.md) · 440 words
+- [N.J.S.A. 2C:14-21. Rules of Court](2c-14/2C-14-21.md) · 19 words
+- [N.J.S.A. 2C:15-1. Robbery](2c-15/2C-15-1.md) · 153 words
+- [N.J.S.A. 2C:15-2. Carjacking defined](2c-15/2C-15-2.md) · 268 words
+- [N.J.S.A. 2C:16-1. Bias intimidation](2c-16/2C-16-1.md) · 745 words
+- [N.J.S.A. 2C:17-1. Arson and related offenses](2c-17/2C-17-1.md) · 836 words
+- [N.J.S.A. 2C:17-2. Causing or risking widespread injury or damage](2c-17/2C-17-2.md) · 387 words
+- [N.J.S.A. 2C:17-3. Criminal mischief](2c-17/2C-17-3.md) · 827 words
+- [N.J.S.A. 2C:17-3.1. Traffic sign, signal damage, removal, violation](2c-17/2C-17-3.1.md) · 87 words
+- [N.J.S.A. 2C:17-6. Motor vehicles; removal or alteration of identification number or mark; possession; penalty](2c-17/2C-17-6.md) · 279 words
+- [N.J.S.A. 2C:17-7. Tampering, damage involving nuclear electric generating plant; crime of first degree](2c-17/2C-17-7.md) · 109 words
+- [N.J.S.A. 2C:17-8. Nuclear electric generating plant; damaging or tampering with equipment which results in death; crime of first degree](2c-17/2C-17-8.md) · 68 words
+- [N.J.S.A. 2C:17-9. Nuclear electric generating plant; damaging or tampering with equipment which results in injury; crime of second degree](2c-17/2C-17-9.md) · 68 words
+- [N.J.S.A. 2C:18-1. Definitions](2c-18/2C-18-1.md) · 259 words
+- [N.J.S.A. 2C:18-2. Burglary](2c-18/2C-18-2.md) · 232 words
+- [N.J.S.A. 2C:18-2.1. Home invasion burglary defined](2c-18/2C-18-2.1.md) · 138 words
+- [N.J.S.A. 2C:18-2.2. Residential burglary defined](2c-18/2C-18-2.2.md) · 232 words
+- [N.J.S.A. 2C:18-3. Unlicensed entry of structures; defiant trespasser; peering into dwelling places; defenses](2c-18/2C-18-3.md) · 473 words
+- [N.J.S.A. 2C:18-4. Lands defined](2c-18/2C-18-4.md) · 113 words
+- [N.J.S.A. 2C:18-5. Offense to trespass, damage property](2c-18/2C-18-5.md) · 78 words
+- [N.J.S.A. 2C:18-6. Degree of crime; penalties; restitution; liability to owner of property](2c-18/2C-18-6.md) · 318 words
+- [N.J.S.A. 2C:20-1. Definitions](2c-20/2C-20-1.md) · 1,534 words
+- [N.J.S.A. 2C:20-1.1. Offense involving access device; presumption of unlawful purpose](2c-20/2C-20-1.1.md) · 67 words
+- [N.J.S.A. 2C:20-2. Consolidation of theft and computer criminal activity offenses](2c-20/2C-20-2.md) · 976 words
+- [N.J.S.A. 2C:20-2.1. Additional penalties for theft or unlawful taking of motor vehicle](2c-20/2C-20-2.1.md) · 766 words
+- [N.J.S.A. 2C:20-2.2. Additional fine for auto theft](2c-20/2C-20-2.2.md) · 44 words
+- [N.J.S.A. 2C:20-2.3. Theft from grave sites, certain; penalty](2c-20/2C-20-2.3.md) · 169 words
+- [N.J.S.A. 2C:20-2.4. Leader of cargo theft network](2c-20/2C-20-2.4.md) · 618 words
+- [N.J.S.A. 2C:20-2.5. Additional disposition for certain offenses; degree of crime, penalties](2c-20/2C-20-2.5.md) · 229 words
+- [N.J.S.A. 2C:20-2.6. Crimes involving theft from cargo carrier; degree of crime, penalties](2c-20/2C-20-2.6.md) · 232 words
+- [N.J.S.A. 2C:20-3. Theft by unlawful taking or disposition](2c-20/2C-20-3.md) · 58 words
+- [N.J.S.A. 2C:20-4. Theft by deception](2c-20/2C-20-4.md) · 171 words
+- [N.J.S.A. 2C:20-5. Theft by extortion](2c-20/2C-20-5.md) · 225 words
+- [N.J.S.A. 2C:20-6. Theft of property lost, mislaid, or delivered by mistake](2c-20/2C-20-6.md) · 257 words
+- [N.J.S.A. 2C:20-7. Receiving stolen property](2c-20/2C-20-7.md) · 226 words
+- [N.J.S.A. 2C:20-7.1. Fencing](2c-20/2C-20-7.1.md) · 585 words
+- [N.J.S.A. 2C:20-7.2. Notification of theft of scrap metal](2c-20/2C-20-7.2.md) · 49 words
+- [N.J.S.A. 2C:20-7.3. Fostering the sale of stolen property, parameters; definitions](2c-20/2C-20-7.3.md) · 295 words
+- [N.J.S.A. 2C:20-8. Theft of services](2c-20/2C-20-8.md) · 1,524 words
+- [N.J.S.A. 2C:20-9. Theft by failure to make required disposition of property received](2c-20/2C-20-9.md) · 224 words
+- [N.J.S.A. 2C:20-10. Unlawful taking of means of conveyance](2c-20/2C-20-10.md) · 271 words
+- [N.J.S.A. 2C:20-10.1. Theft of a motor vehicle](2c-20/2C-20-10.1.md) · 166 words
+- [N.J.S.A. 2C:20-10.2. Receiving a stolen motor vehicle](2c-20/2C-20-10.2.md) · 241 words
+- [N.J.S.A. 2C:20-10.3. Persistent stolen motor vehicle offender sentencing](2c-20/2C-20-10.3.md) · 277 words
+- [N.J.S.A. 2C:20-11. Shoplifting](2c-20/2C-20-11.md) · 1,384 words
+- [N.J.S.A. 2C:20-11.1. Guidelines for prosecution of shoplifting offenses](2c-20/2C-20-11.1.md) · 37 words
+- [N.J.S.A. 2C:20-11.2. Leader of organized retail theft enterprise](2c-20/2C-20-11.2.md) · 314 words
+- [N.J.S.A. 2C:20-11.3. Extended imprisonment if previously convicted on two or more separate offenses, retail theft](2c-20/2C-20-11.3.md) · 311 words
+- [N.J.S.A. 2C:20-12. Definitions for sections 2-4](2c-20/2C-20-12.md) · 73 words
+- [N.J.S.A. 2C:20-13. Concealment of material](2c-20/2C-20-13.md) · 57 words
+- [N.J.S.A. 2C:20-14. Detention on probable cause](2c-20/2C-20-14.md) · 175 words
+- [N.J.S.A. 2C:20-15. Sign required](2c-20/2C-20-15.md) · 54 words
+- [N.J.S.A. 2C:20-16. Operation of facility for sale of stolen automobile parts; penalties](2c-20/2C-20-16.md) · 109 words
+- [N.J.S.A. 2C:20-17. Use of juvenile in theft of automobiles, penalty](2c-20/2C-20-17.md) · 160 words
+- [N.J.S.A. 2C:20-18. Leader, auto theft trafficking network, penalty](2c-20/2C-20-18.md) · 423 words
+- [N.J.S.A. 2C:20-20. Civil actions](2c-20/2C-20-20.md) · 180 words
+- [N.J.S.A. 2C:20-21. Injunctive relief by state; other persons](2c-20/2C-20-21.md) · 357 words
+- [N.J.S.A. 2C:20-22. Estoppel](2c-20/2C-20-22.md) · 81 words
+- [N.J.S.A. 2C:20-23. Definitions](2c-20/2C-20-23.md) · 689 words
+- [N.J.S.A. 2C:20-24. Value of property or services; additional measures](2c-20/2C-20-24.md) · 120 words
+- [N.J.S.A. 2C:20-25. Computer criminal activity; degree of crime; sentencing](2c-20/2C-20-25.md) · 821 words
+- [N.J.S.A. 2C:20-31. Wrongful access, disclosure of information; degree of crime; sentencing](2c-20/2C-20-31.md) · 187 words
+- [N.J.S.A. 2C:20-31.1. Posting, information, certain, Internet; degree of crime](2c-20/2C-20-31.1.md) · 755 words
+- [N.J.S.A. 2C:20-33. Obtaining, copying, accessing program, software valued at $1,000 or less](2c-20/2C-20-33.md) · 67 words
+- [N.J.S.A. 2C:20-34. Situs of offense, determination](2c-20/2C-20-34.md) · 91 words
+- [N.J.S.A. 2C:20-35. Definitions](2c-20/2C-20-35.md) · 161 words
+- [N.J.S.A. 2C:20-36. Misuse of food stamp coupons, ATP card, benefit card, value equal or greater than $150](2c-20/2C-20-36.md) · 171 words
+- [N.J.S.A. 2C:20-37. Misuse of food stamp coupons, ATP card, benefit card, value less than $150](2c-20/2C-20-37.md) · 166 words
+- [N.J.S.A. 2C:20-38. Penalty for theft of electronic vehicle identification system transponder](2c-20/2C-20-38.md) · 64 words
+- [N.J.S.A. 2C:20-39. Participation in pyramid promotional scheme, crime, penalties](2c-20/2C-20-39.md) · 947 words
+- [N.J.S.A. 2C:21-1. Forgery and Related Offenses](2c-21/2C-21-1.md) · 416 words
+- [N.J.S.A. 2C:21-2. Criminal simulation](2c-21/2C-21-2.md) · 55 words
+- [N.J.S.A. 2C:21-2.1. Offenses involving false government documents](2c-21/2C-21-2.1.md) · 1,120 words
+- [N.J.S.A. 2C:21-2.2. Ban on police badge transfers](2c-21/2C-21-2.2.md) · 165 words
+- [N.J.S.A. 2C:21-2.3. Producing, selling, offering, displaying, possessing, fraudulent motor vehicle insurance ID cards; penalties](2c-21/2C-21-2.3.md) · 168 words
+- [N.J.S.A. 2C:21-2.4. Possession of certain fraudulent receipts, universal product code (UPC) labels and checks](2c-21/2C-21-2.4.md) · 97 words
+- [N.J.S.A. 2C:21-2.5. “New Jersey Prevailing Wage Act” violations, penalties](2c-21/2C-21-2.5.md) · 191 words
+- [N.J.S.A. 2C:21-3. Frauds relating to public records and recordable instruments](2c-21/2C-21-3.md) · 117 words
+- [N.J.S.A. 2C:21-4. Falsifying or tampering with records](2c-21/2C-21-4.md) · 175 words
+- [N.J.S.A. 2C:21-4.1. Destruction, alteration, falsification of records, crime of fourth degree](2c-21/2C-21-4.1.md) · 61 words
+- [N.J.S.A. 2C:21-4.2. Definitions relative to health care claims fraud](2c-21/2C-21-4.2.md) · 143 words
+- [N.J.S.A. 2C:21-4.3. Health care claims fraud, degree of crime; prosecution guidelines](2c-21/2C-21-4.3.md) · 787 words
+- [N.J.S.A. 2C:21-4.4. Findings, declarations relative to insurance fraud](2c-21/2C-21-4.4.md) · 347 words
+- [N.J.S.A. 2C:21-4.5. Definitions relative to insurance fraud](2c-21/2C-21-4.5.md) · 409 words
+- [N.J.S.A. 2C:21-4.6. Crime of insurance fraud](2c-21/2C-21-4.6.md) · 707 words
+- [N.J.S.A. 2C:21-4.7. Insurance Fraud Detection Reward Program](2c-21/2C-21-4.7.md) · 452 words
+- [N.J.S.A. 2C:21-4.8. Motor vehicle title offenses, grading](2c-21/2C-21-4.8.md) · 193 words
+- [N.J.S.A. 2C:21-4.9. Violations, penalties; temporary registration certificate, temporary license plate](2c-21/2C-21-4.9.md) · 350 words
+- [N.J.S.A. 2C:21-5. Bad checks, money orders, electronic funds transfers](2c-21/2C-21-5.md) · 328 words
+- [N.J.S.A. 2C:21-6. Credit cards](2c-21/2C-21-6.md) · 1,564 words
+- [N.J.S.A. 2C:21-6.1. Definitions relative to scanning devices, reencoders; criminal use, degree of crime](2c-21/2C-21-6.1.md) · 354 words
+- [N.J.S.A. 2C:21-7. Deceptive business practices](2c-21/2C-21-7.md) · 302 words
+- [N.J.S.A. 2C:21-7.2. Definitions](2c-21/2C-21-7.2.md) · 166 words
+- [N.J.S.A. 2C:21-7.3. False representation](2c-21/2C-21-7.3.md) · 160 words
+- [N.J.S.A. 2C:21-7.4. Disorderly persons offense](2c-21/2C-21-7.4.md) · 843 words
+- [N.J.S.A. 2C:21-7.5. Definitions relative to air bags](2c-21/2C-21-7.5.md) · 366 words
+- [N.J.S.A. 2C:21-8. Misrepresentation of mileage of motor vehicle](2c-21/2C-21-8.md) · 149 words
+- [N.J.S.A. 2C:21-8.1. Definition; determination of degree of offense](2c-21/2C-21-8.1.md) · 122 words
+- [N.J.S.A. 2C:21-9. Misconduct by corporate official](2c-21/2C-21-9.md) · 395 words
+- [N.J.S.A. 2C:21-10. Commercial bribery and breach of duty to act disinterestedly](2c-21/2C-21-10.md) · 280 words
+- [N.J.S.A. 2C:21-11. Rigging publicly exhibited contest](2c-21/2C-21-11.md) · 498 words
+- [N.J.S.A. 2C:21-12. Defrauding secured creditors](2c-21/2C-21-12.md) · 36 words
+- [N.J.S.A. 2C:21-13. Fraud in insolvency](2c-21/2C-21-13.md) · 236 words
+- [N.J.S.A. 2C:21-14. Receiving deposits in a failing financial institution](2c-21/2C-21-14.md) · 80 words
+- [N.J.S.A. 2C:21-15. Misapplication of entrusted property and property of government or financial institution](2c-21/2C-21-15.md) · 221 words
+- [N.J.S.A. 2C:21-16. Securing execution of documents by deception](2c-21/2C-21-16.md) · 42 words
+- [N.J.S.A. 2C:21-17. Impersonation; theft of identity; crime](2c-21/2C-21-17.md) · 726 words
+- [N.J.S.A. 2C:21-17.1. Restitution to victim of unlawful use of personal identifying information](2c-21/2C-21-17.1.md) · 88 words
+- [N.J.S.A. 2C:21-17.2. Use of personal identifying information of another; certain; degree of crime](2c-21/2C-21-17.2.md) · 269 words
+- [N.J.S.A. 2C:21-17.3. Trafficking in personal identifying information pertaining to another person, certain; crime degrees; terms defined](2c-21/2C-21-17.3.md) · 371 words
+- [N.J.S.A. 2C:21-17.4. Action by person defrauded by unauthorized use of personal identifying information](2c-21/2C-21-17.4.md) · 534 words
+- [N.J.S.A. 2C:21-17.5. Deletion of certain items from victim's consumer reporting files](2c-21/2C-21-17.5.md) · 181 words
+- [N.J.S.A. 2C:21-17.6. Report of identity theft to local law enforcement agency](2c-21/2C-21-17.6.md) · 161 words
+- [N.J.S.A. 2C:21-17.7. Findings, declarations](2c-21/2C-21-17.7.md) · 571 words
+- [N.J.S.A. 2C:21-17.8. Definitions, "deepfake", deceptive audio, visual media, crimes, penalties](2c-21/2C-21-17.8.md) · 1,414 words
+- [N.J.S.A. 2C:21-18. Slugs](2c-21/2C-21-18.md) · 149 words
+- [N.J.S.A. 2C:21-19. Wrongful credit practices and related offenses](2c-21/2C-21-19.md) · 576 words
+- [N.J.S.A. 2C:21-20. Unlicensed practice of medicine, surgery, podiatric medicine, crime of third degree](2c-21/2C-21-20.md) · 149 words
+- [N.J.S.A. 2C:21-20.1. Unlicensed practice of acupuncture, third degree crime](2c-21/2C-21-20.1.md) · 110 words
+- [N.J.S.A. 2C:21-20.2. Unauthorized practice of psychology; third degree crime](2c-21/2C-21-20.2.md) · 171 words
+- [N.J.S.A. 2C:21-20.3. Unauthorized practice of chiropractic; third degree crime](2c-21/2C-21-20.3.md) · 191 words
+- [N.J.S.A. 2C:21-20.4. Unauthorized practice of social work; third degree crime](2c-21/2C-21-20.4.md) · 190 words
+- [N.J.S.A. 2C:21-20.5. Unauthorized practice of psychoanalysis; third degree crime](2c-21/2C-21-20.5.md) · 112 words
+- [N.J.S.A. 2C:21-21. Short title; definitions; offenses; penalties](2c-21/2C-21-21.md) · 1,158 words
+- [N.J.S.A. 2C:21-22. Unauthorized practice of law, penalties](2c-21/2C-21-22.md) · 158 words
+- [N.J.S.A. 2C:21-22.1. Definitions relative to use of runners; crime; sentencing](2c-21/2C-21-22.1.md) · 372 words
+- [N.J.S.A. 2C:21-22a. Civil actions resulting from the unauthorized practice of law](2c-21/2C-21-22a.md) · 241 words
+- [N.J.S.A. 2C:21-23. Findings, declarations](2c-21/2C-21-23.md) · 400 words
+- [N.J.S.A. 2C:21-24. Definitions](2c-21/2C-21-24.md) · 131 words
+- [N.J.S.A. 2C:21-25. Money laundering, illegal investment, crime](2c-21/2C-21-25.md) · 718 words
+- [N.J.S.A. 2C:21-26. Knowledge inferred](2c-21/2C-21-26.md) · 63 words
+- [N.J.S.A. 2C:21-27. Degrees of offense; penalties; nonmerger](2c-21/2C-21-27.md) · 411 words
+- [N.J.S.A. 2C:21-27.1. Criteria for imposition of anti-money laundering profiteering penalty](2c-21/2C-21-27.1.md) · 131 words
+- [N.J.S.A. 2C:21-27.2. Calculation of anti-money laundering profiteering penalty](2c-21/2C-21-27.2.md) · 248 words
+- [N.J.S.A. 2C:21-27.3. Revocation or reduction of penalty assessment](2c-21/2C-21-27.3.md) · 49 words
+- [N.J.S.A. 2C:21-27.4. Payment schedule](2c-21/2C-21-27.4.md) · 230 words
+- [N.J.S.A. 2C:21-27.5. Relation to other dispositions](2c-21/2C-21-27.5.md) · 162 words
+- [N.J.S.A. 2C:21-27.6. Collection and distribution](2c-21/2C-21-27.6.md) · 115 words
+- [N.J.S.A. 2C:21-28. Civil action for treble damages; allocation](2c-21/2C-21-28.md) · 377 words
+- [N.J.S.A. 2C:21-29. Investigative interrogatives](2c-21/2C-21-29.md) · 118 words
+- [N.J.S.A. 2C:21-30. Unlawful practice of dentistry; third degree crime](2c-21/2C-21-30.md) · 134 words
+- [N.J.S.A. 2C:21-31. Unauthorized practice of immigration law; penalties](2c-21/2C-21-31.md) · 376 words
+- [N.J.S.A. 2C:21-31.1. Civil actions resulting from unauthorized practice of immigration law](2c-21/2C-21-31.1.md) · 241 words
+- [N.J.S.A. 2C:21-32. Short title; definitions relative to counterfeit marks; offenses](2c-21/2C-21-32.md) · 699 words
+- [N.J.S.A. 2C:21-33. Electrical contracting without business permit, fourth degree crime](2c-21/2C-21-33.md) · 95 words
+- [N.J.S.A. 2C:21-34. Penalty for false contract payment claims, representation, for a government contract; prevailing wage violations; grading](2c-21/2C-21-34.md) · 351 words
+- [N.J.S.A. 2C:21-35. False public utility employee identification badge, violations, degree of crime](2c-21/2C-21-35.md) · 272 words
+- [N.J.S.A. 2C:21-36. Sale of secondhand jewelry](2c-21/2C-21-36.md) · 342 words
+- [N.J.S.A. 2C:21-37. Requirements for reselling of secondhand jewelry](2c-21/2C-21-37.md) · 113 words
+- [N.J.S.A. 2C:21-38. Requisite knowledge, belief for violation](2c-21/2C-21-38.md) · 63 words
+- [N.J.S.A. 2C:21-39. Report by purchaser](2c-21/2C-21-39.md) · 48 words
+- [N.J.S.A. 2C:21-40. Immunity](2c-21/2C-21-40.md) · 53 words
+- [N.J.S.A. 2C:21-41. Regulations](2c-21/2C-21-41.md) · 26 words
+- [N.J.S.A. 2C:21-42. Second degree crime](2c-21/2C-21-42.md) · 192 words
+- [N.J.S.A. 2C:21-43. Sale of certain alarm business signs, decals; prohibited](2c-21/2C-21-43.md) · 140 words
+- [N.J.S.A. 2C:22-1. Disturbing, desecrating human remains; offenses](2c-22/2C-22-1.md) · 227 words
+- [N.J.S.A. 2C:22-2. Disposition of body parts, criminal penalties imposed for certain offenses](2c-22/2C-22-2.md) · 246 words
+- [N.J.S.A. 2C:24-1. Bigamy](2c-24/2C-24-1.md) · 139 words
+- [N.J.S.A. 2C:24-4. Endangering welfare of children](2c-24/2C-24-4.md) · 2,141 words
+- [N.J.S.A. 2C:24-4.1. Leader of child pornography network; degree of crime; definitions](2c-24/2C-24-4.1.md) · 420 words
+- [N.J.S.A. 2C:24-5. Willful nonsupport](2c-24/2C-24-5.md) · 55 words
+- [N.J.S.A. 2C:24-6. Unlawful adoptions](2c-24/2C-24-6.md) · 15 words
+- [N.J.S.A. 2C:24-7.1. Endangering another person; offense created; degree of crime](2c-24/2C-24-7.1.md) · 218 words
+- [N.J.S.A. 2C:24-7.2. Personal identifying information protected during certain prosecutions, knowingly exposing others to infectious, communicable disease](2c-24/2C-24-7.2.md) · 189 words
+- [N.J.S.A. 2C:24-8. Abandonment, neglect of elderly person, disabled adult; third degree crime](2c-24/2C-24-8.md) · 211 words
+- [N.J.S.A. 2C:24-9. Use of 17-year-old or younger to commit criminal offense; crime](2c-24/2C-24-9.md) · 217 words
+- [N.J.S.A. 2C:24-10. Female genital mutilation of females under 18 years of age, third degree crime](2c-24/2C-24-10.md) · 329 words
+- [N.J.S.A. 2C:25-17. Short title](2c-25/2C-25-17.md) · 19 words
+- [N.J.S.A. 2C:25-18. Findings, declarations](2c-25/2C-25-18.md) · 595 words
+- [N.J.S.A. 2C:25-19. Definitions](2c-25/2C-25-19.md) · 444 words
+- [N.J.S.A. 2C:25-20. Development of training course; curriculum](2c-25/2C-25-20.md) · 652 words
+- [N.J.S.A. 2C:25-21. Arrest of alleged attacker; seizure of weapons, etc](2c-25/2C-25-21.md) · 1,265 words
+- [N.J.S.A. 2C:25-21.1. Rules, regulations concerning weapons prohibitions and domestic violence](2c-25/2C-25-21.1.md) · 27 words
+- [N.J.S.A. 2C:25-22. Immunity from civil liability](2c-25/2C-25-22.md) · 70 words
+- [N.J.S.A. 2C:25-23. Dissemination of notice to victim of domestic violence](2c-25/2C-25-23.md) · 285 words
+- [N.J.S.A. 2C:25-23.1. Domestic violence victim, legal representative to be provided law enforcement records copies, relating to alleged acts, no cost; circumstances, timeline, alternatives](2c-25/2C-25-23.1.md) · 701 words
+- [N.J.S.A. 2C:25-24. Domestic violence offense reports](2c-25/2C-25-24.md) · 335 words
+- [N.J.S.A. 2C:25-25. Criminal complaints; proceedings](2c-25/2C-25-25.md) · 85 words
+- [N.J.S.A. 2C:25-26. Release of defendant before trial; conditions](2c-25/2C-25-26.md) · 478 words
+- [N.J.S.A. 2C:25-26.1. Notification of victim of release of defendant](2c-25/2C-25-26.1.md) · 34 words
+- [N.J.S.A. 2C:25-27. Conditions of sentencing of defendant found guilty of domestic violence](2c-25/2C-25-27.md) · 792 words
+- [N.J.S.A. 2C:25-28. Filing complaint alleging domestic violence in Family Part; proceeding](2c-25/2C-25-28.md) · 1,589 words
+- [N.J.S.A. 2C:25-28.1. In-house restraining order prohibited](2c-25/2C-25-28.1.md) · 73 words
+- [N.J.S.A. 2C:25-29. Hearing procedure; relief](2c-25/2C-25-29.md) · 2,953 words
+- [N.J.S.A. 2C:25-29.1. Civil penalty for certain domestic violence offenders](2c-25/2C-25-29.1.md) · 86 words
+- [N.J.S.A. 2C:25-29.2. Collection, distribution of civil penalties collected](2c-25/2C-25-29.2.md) · 44 words
+- [N.J.S.A. 2C:25-29.3. Rules of Court](2c-25/2C-25-29.3.md) · 16 words
+- [N.J.S.A. 2C:25-29.4. Surcharge for domestic violence offender to fund grants](2c-25/2C-25-29.4.md) · 77 words
+- [N.J.S.A. 2C:25-30. Violations, penalties](2c-25/2C-25-30.md) · 192 words
+- [N.J.S.A. 2C:25-31. Contempt, law enforcement procedures](2c-25/2C-25-31.md) · 260 words
+- [N.J.S.A. 2C:25-32. Alleged contempt, complainant's procedure](2c-25/2C-25-32.md) · 118 words
+- [N.J.S.A. 2C:25-32.1. Four-year pilot program for electric monitoring of defendants and notification of domestic violence victims](2c-25/2C-25-32.1.md) · 58 words
+- [N.J.S.A. 2C:25-32.2. Victim’s informed consent; factors considered by the court](2c-25/2C-25-32.2.md) · 530 words
+- [N.J.S.A. 2C:25-32.3. Sentencing](2c-25/2C-25-32.3.md) · 100 words
+- [N.J.S.A. 2C:25-32.4. Electric monitoring device tampering, removal, vandalism](2c-25/2C-25-32.4.md) · 35 words
+- [N.J.S.A. 2C:25-32.5. Informed consent definition; termination of victim participation](2c-25/2C-25-32.5.md) · 334 words
+- [N.J.S.A. 2C:25-32.6. Civil penalties](2c-25/2C-25-32.6.md) · 239 words
+- [N.J.S.A. 2C:25-32.7. Establishment of the Domestic Violence Victim Notification Fund](2c-25/2C-25-32.7.md) · 165 words
+- [N.J.S.A. 2C:25-32.8. Product, system, or services suppliers not liable for damages; exception](2c-25/2C-25-32.8.md) · 91 words
+- [N.J.S.A. 2C:25-32.9. Annual report evaluating pilot program](2c-25/2C-25-32.9.md) · 125 words
+- [N.J.S.A. 2C:25-32.10. Promulgation of rules and regulations; change of county](2c-25/2C-25-32.10.md) · 121 words
+- [N.J.S.A. 2C:25-33. Records of applications for relief; reports; confidentiality; forms](2c-25/2C-25-33.md) · 362 words
+- [N.J.S.A. 2C:25-34. Domestic violence restraining orders, central registry](2c-25/2C-25-34.md) · 474 words
+- [N.J.S.A. 2C:25-35. Rules of Court concerning central registry for domestic violence](2c-25/2C-25-35.md) · 22 words
+- [N.J.S.A. 2C:27-1. Definitions](2c-27/2C-27-1.md) · 334 words
+- [N.J.S.A. 2C:27-2. Bribery in official and political matters](2c-27/2C-27-2.md) · 283 words
+- [N.J.S.A. 2C:27-3. Threats and other improper influence in official and political matters](2c-27/2C-27-3.md) · 155 words
+- [N.J.S.A. 2C:27-5. Retaliation for past official action](2c-27/2C-27-5.md) · 34 words
+- [N.J.S.A. 2C:27-9. Unlawful official business transaction where interest is involved; grading; conditions](2c-27/2C-27-9.md) · 170 words
+- [N.J.S.A. 2C:27-10. Acceptance or receipt of unlawful benefit by public servant for official behavior](2c-27/2C-27-10.md) · 408 words
+- [N.J.S.A. 2C:27-11. Offer of unlawful benefit to public servant for official behavior](2c-27/2C-27-11.md) · 399 words
+- [N.J.S.A. 2C:27-12. Crime of corruption of public resources; grading](2c-27/2C-27-12.md) · 788 words
+- [N.J.S.A. 2C:28-1. Perjury](2c-28/2C-28-1.md) · 249 words
+- [N.J.S.A. 2C:28-2. False swearing](2c-28/2C-28-2.md) · 154 words
+- [N.J.S.A. 2C:28-3. Unsworn falsification to authorities](2c-28/2C-28-3.md) · 175 words
+- [N.J.S.A. 2C:28-4. False reports to law enforcement authorities](2c-28/2C-28-4.md) · 191 words
+- [N.J.S.A. 2C:28-5. Tampering with witnesses and informants; retaliation against them](2c-28/2C-28-5.md) · 412 words
+- [N.J.S.A. 2C:28-5.1. Witness, victim protective orders](2c-28/2C-28-5.1.md) · 161 words
+- [N.J.S.A. 2C:28-5.2. Penalties for violations](2c-28/2C-28-5.2.md) · 126 words
+- [N.J.S.A. 2C:28-5.3. Moving parties](2c-28/2C-28-5.3.md) · 26 words
+- [N.J.S.A. 2C:28-5.4. Standard for issuance](2c-28/2C-28-5.4.md) · 35 words
+- [N.J.S.A. 2C:28-5.5. No interference with defense preparation](2c-28/2C-28-5.5.md) · 27 words
+- [N.J.S.A. 2C:28-6. Tampering with or fabricating physical evidence](2c-28/2C-28-6.md) · 96 words
+- [N.J.S.A. 2C:28-7. Tampering with public records or information](2c-28/2C-28-7.md) · 202 words
+- [N.J.S.A. 2C:28-8. Impersonating a public servant or law enforcement officer](2c-28/2C-28-8.md) · 116 words
+- [N.J.S.A. 2C:29-1. Obstructing administration of law or other governmental function](2c-29/2C-29-1.md) · 137 words
+- [N.J.S.A. 2C:29-2. Resisting arrest, eluding officer](2c-29/2C-29-2.md) · 877 words
+- [N.J.S.A. 2C:29-3. Hindering apprehension or prosecution](2c-29/2C-29-3.md) · 923 words
+- [N.J.S.A. 2C:29-3.1. Animal owned, used by law enforcement agency, search and rescue dog, harming, threatening, interference with officer, degree of crime, penalties](2c-29/2C-29-3.1.md) · 306 words
+- [N.J.S.A. 2C:29-3.2. Offenses against service animals, guide dogs, degree of crime; penalties, restitution](2c-29/2C-29-3.2.md) · 410 words
+- [N.J.S.A. 2C:29-4. Compounding](2c-29/2C-29-4.md) · 163 words
+- [N.J.S.A. 2C:29-5. Escape](2c-29/2C-29-5.md) · 381 words
+- [N.J.S.A. 2C:29-6. Implements for escape; other contraband](2c-29/2C-29-6.md) · 241 words
+- [N.J.S.A. 2C:29-7. Bail jumping; default in required appearance](2c-29/2C-29-7.md) · 267 words
+- [N.J.S.A. 2C:29-8. Corrupting or influencing a jury](2c-29/2C-29-8.md) · 444 words
+- [N.J.S.A. 2C:29-8.1. Prohibited juror contact](2c-29/2C-29-8.1.md) · 160 words
+- [N.J.S.A. 2C:29-9. Contempt](2c-29/2C-29-9.md) · 818 words
+- [N.J.S.A. 2C:29-10. Definitions relative to use of certain electronic communication devices in correctional facilities; possession, use, sale, crimes, certain](2c-29/2C-29-10.md) · 285 words
+- [N.J.S.A. 2C:29-11. Refusal to allow blood, biological sample to be drawn; fourth degree crime](2c-29/2C-29-11.md) · 50 words
+- [N.J.S.A. 2C:30-2. Official misconduct](2c-30/2C-30-2.md) · 138 words
+- [N.J.S.A. 2C:30-3. Speculating or wagering on official action or information](2c-30/2C-30-3.md) · 152 words
+- [N.J.S.A. 2C:30-4. Disbursing moneys, incurring obligations in excess of appropriations](2c-30/2C-30-4.md) · 123 words
+- [N.J.S.A. 2C:30-5. Findings, declarations relative to deprivation of civil rights by public officials](2c-30/2C-30-5.md) · 206 words
+- [N.J.S.A. 2C:30-6. Crime of official deprivation of civil rights](2c-30/2C-30-6.md) · 410 words
+- [N.J.S.A. 2C:30-6.1. Crime of official deprivation of civil rights relative to possession of certain items](2c-30/2C-30-6.1.md) · 370 words
+- [N.J.S.A. 2C:30-7. Crime of pattern of official misconduct](2c-30/2C-30-7.md) · 193 words
+- [N.J.S.A. 2C:30-8. "Public Corruption Profiteering Penalty Act."](2c-30/2C-30-8.md) · 1,021 words
+- [N.J.S.A. 2C:33-1. Riot; failure to disperse](2c-33/2C-33-1.md) · 348 words
+- [N.J.S.A. 2C:33-2. Disorderly conduct](2c-33/2C-33-2.md) · 323 words
+- [N.J.S.A. 2C:33-2.1. "Public place" defined; loitering to obtain or distribute CDS is a disorderly persons offense](2c-33/2C-33-2.1.md) · 271 words
+- [N.J.S.A. 2C:33-2.2. Penalties, fines for parents, legal guardians demonstrating willful, wanton disregard, conduct of juvenile](2c-33/2C-33-2.2.md) · 206 words
+- [N.J.S.A. 2C:33-3. False public alarms](2c-33/2C-33-3.md) · 733 words
+- [N.J.S.A. 2C:33-3.2. Fines for violation of N.J.S.2C:33-3](2c-33/2C-33-3.2.md) · 120 words
+- [N.J.S.A. 2C:33-4. Harassment](2c-33/2C-33-4.md) · 205 words
+- [N.J.S.A. 2C:33-4.1. Crime of cyber-harassment](2c-33/2C-33-4.1.md) · 496 words
+- [N.J.S.A. 2C:33-4.2. Education, awareness of cyber-harassment, assistance to victims, promotion of prevention training, initiatives; public servants](2c-33/2C-33-4.2.md) · 420 words
+- [N.J.S.A. 2C:33-7. Obstructing highways and other public passages](2c-33/2C-33-7.md) · 176 words
+- [N.J.S.A. 2C:33-8. Disrupting meetings and processions](2c-33/2C-33-8.md) · 32 words
+- [N.J.S.A. 2C:33-8.1. Definitions relative to disruption of funerals, violations, disorderly persons offense](2c-33/2C-33-8.1.md) · 286 words
+- [N.J.S.A. 2C:33-9. Desecration of venerated objects](2c-33/2C-33-9.md) · 30 words
+- [N.J.S.A. 2C:33-10. Causing fear of unlawful bodily violence, crime of third degree; act of graffiti, additional penalty](2c-33/2C-33-10.md) · 177 words
+- [N.J.S.A. 2C:33-11. Defacement of private property, crime of fourth degree; act of graffiti, additional penalty](2c-33/2C-33-11.md) · 186 words
+- [N.J.S.A. 2C:33-11.1. Certain actions relevant to evictions, disorderly persons offense](2c-33/2C-33-11.1.md) · 359 words
+- [N.J.S.A. 2C:33-12. Maintaining a nuisance](2c-33/2C-33-12.md) · 184 words
+- [N.J.S.A. 2C:33-12.1. Abating nuisance](2c-33/2C-33-12.1.md) · 180 words
+- [N.J.S.A. 2C:33-12.2. Sexually oriented business, nuisance; crime](2c-33/2C-33-12.2.md) · 362 words
+- [N.J.S.A. 2C:33-13. Smoking in public](2c-33/2C-33-13.md) · 299 words
+- [N.J.S.A. 2C:33-13.1. Providing certain items to a person under 21 years of age, petty disorderly persons offense](2c-33/2C-33-13.1.md) · 414 words
+- [N.J.S.A. 2C:33-14. Interference with transportation](2c-33/2C-33-14.md) · 489 words
+- [N.J.S.A. 2C:33-14.1. Vandalizing railroad crossing devices, property; grading of offenses; graffiti](2c-33/2C-33-14.1.md) · 286 words
+- [N.J.S.A. 2C:33-15. Possession, consumption by persons under legal age; penalty](2c-33/2C-33-15.md) · 3,136 words
+- [N.J.S.A. 2C:33-15.1. Report by Attorney General; taskforce](2c-33/2C-33-15.1.md) · 1,092 words
+- [N.J.S.A. 2C:33-16. Bringing alcoholic beverages, cannabis items onto school property; disorderly person](2c-33/2C-33-16.md) · 131 words
+- [N.J.S.A. 2C:33-17. Availability of alcoholic beverages to underaged, offenses](2c-33/2C-33-17.md) · 356 words
+- [N.J.S.A. 2C:33-19. Possession of remotely activated paging devices on school property, disorderly persons offense; exemptions](2c-33/2C-33-19.md) · 211 words
+- [N.J.S.A. 2C:33-20. Use of remotely activated paging device during commission of certain crimes is a crime of fourth degree](2c-33/2C-33-20.md) · 56 words
+- [N.J.S.A. 2C:33-21. Interception or use of official communications](2c-33/2C-33-21.md) · 100 words
+- [N.J.S.A. 2C:33-22. Possession of emergency communications receiver](2c-33/2C-33-22.md) · 55 words
+- [N.J.S.A. 2C:33-23. Radar device not included](2c-33/2C-33-23.md) · 28 words
+- [N.J.S.A. 2C:33-23.1. License required for certain radio transmissions](2c-33/2C-33-23.1.md) · 199 words
+- [N.J.S.A. 2C:33-23.2. Violations, fourth-degree crime](2c-33/2C-33-23.2.md) · 24 words
+- [N.J.S.A. 2C:33-23.3. Offense relative to access of information indicating the location of law enforcement vehicles](2c-33/2C-33-23.3.md) · 364 words
+- [N.J.S.A. 2C:33-24. "Act of graffiti."](2c-33/2C-33-24.md) · 37 words
+- [N.J.S.A. 2C:33-26. Sale of motor vehicles on Sunday; exemption](2c-33/2C-33-26.md) · 380 words
+- [N.J.S.A. 2C:33-27. Consumption of alcohol in restaurants](2c-33/2C-33-27.md) · 269 words
+- [N.J.S.A. 2C:33-28. Solicitation, recruitment to join criminal street gang; crime, degrees, sentencing](2c-33/2C-33-28.md) · 536 words
+- [N.J.S.A. 2C:33-29. Crime of gang criminality; "criminal street gang" defined; grading of offense](2c-33/2C-33-29.md) · 377 words
+- [N.J.S.A. 2C:33-30. Crime of promotion of organized street crime; grading of offense](2c-33/2C-33-30.md) · 176 words
+- [N.J.S.A. 2C:33-31. Crime of dogfighting, penalties; definitions](2c-33/2C-33-31.md) · 587 words
+- [N.J.S.A. 2C:33-32. Leader, financier of dog fighting network; penalties](2c-33/2C-33-32.md) · 579 words
+- [N.J.S.A. 2C:34-1. Prostitution and related offenses](2c-34/2C-34-1.md) · 1,112 words
+- [N.J.S.A. 2C:34-1.1. Loitering for the purpose of engaging in prostitution](2c-34/2C-34-1.1.md) · 244 words
+- [N.J.S.A. 2C:34-1.2. Additional penalties for engaging in prostitution as a patron](2c-34/2C-34-1.2.md) · 840 words
+- [N.J.S.A. 2C:34-2. Obscenity for persons 18 years of age or older](2c-34/2C-34-2.md) · 259 words
+- [N.J.S.A. 2C:34-3. Obscenity for persons under 18](2c-34/2C-34-3.md) · 733 words
+- [N.J.S.A. 2C:34-3.1. Retailer defined](2c-34/2C-34-3.1.md) · 54 words
+- [N.J.S.A. 2C:34-3.2. Display of obscene material](2c-34/2C-34-3.2.md) · 94 words
+- [N.J.S.A. 2C:34-4. Public communication of obscenity](2c-34/2C-34-4.md) · 131 words
+- [N.J.S.A. 2C:34-6. Definitions](2c-34/2C-34-6.md) · 276 words
+- [N.J.S.A. 2C:34-7. Sexually oriented business; location, building requirements; penalty](2c-34/2C-34-7.md) · 302 words
+- [N.J.S.A. 2C:35-1. Short Title](2c-35/2C-35-1.md) · 17 words
+- [N.J.S.A. 2C:35-1.1. Declaration of policy and legislative findings](2c-35/2C-35-1.1.md) · 688 words
+- [N.J.S.A. 2C:35-1.2. Reference to Code of Criminal Justice](2c-35/2C-35-1.2.md) · 87 words
+- [N.J.S.A. 2C:35-2. Definitions](2c-35/2C-35-2.md) · 2,131 words
+- [N.J.S.A. 2C:35-3. Leader of Narcotics Trafficking Network](2c-35/2C-35-3.md) · 535 words
+- [N.J.S.A. 2C:35-4. Maintaining or operating a controlled dangerous substance production facility](2c-35/2C-35-4.md) · 191 words
+- [N.J.S.A. 2C:35-4.1. Booby traps in manufacturing or distribution facilities; fortified premises](2c-35/2C-35-4.1.md) · 607 words
+- [N.J.S.A. 2C:35-5. Manufacturing, distributing or dispensing](2c-35/2C-35-5.md) · 1,814 words
+- [N.J.S.A. 2C:35-5.2. Manufacturing, etc. gamma hydroxybutyrate; penalties](2c-35/2C-35-5.2.md) · 74 words
+- [N.J.S.A. 2C:35-5.3. Manufacturing, etc. flunitrazepam; penalties](2c-35/2C-35-5.3.md) · 147 words
+- [N.J.S.A. 2C:35-5.3a. Criminalization, degree of crime](2c-35/2C-35-5.3a.md) · 110 words
+- [N.J.S.A. 2C:35-5.3b. Crimes relative to synthetic cannabinoid; degree](2c-35/2C-35-5.3b.md) · 791 words
+- [N.J.S.A. 2C:35-5.3c. Obtaining, possessing synthetic cannabinoid; degree of crime](2c-35/2C-35-5.3c.md) · 98 words
+- [N.J.S.A. 2C:35-5.4. Short title](2c-35/2C-35-5.4.md) · 19 words
+- [N.J.S.A. 2C:35-5.5. Findings, declarations relative to removal, restraint of certain drug offenders](2c-35/2C-35-5.5.md) · 213 words
+- [N.J.S.A. 2C:35-5.6. Definitions relative to removal, restraint of certain offenders](2c-35/2C-35-5.6.md) · 164 words
+- [N.J.S.A. 2C:35-5.7. Issuance of order by court](2c-35/2C-35-5.7.md) · 1,982 words
+- [N.J.S.A. 2C:35-5.8. Violations, penalties](2c-35/2C-35-5.8.md) · 82 words
+- [N.J.S.A. 2C:35-5.9. Certification of offense location](2c-35/2C-35-5.9.md) · 93 words
+- [N.J.S.A. 2C:35-5.10. Discretion to not seek restraining order](2c-35/2C-35-5.10.md) · 74 words
+- [N.J.S.A. 2C:35-5.11. Drug enforcement and demand reduction penalty doubled for certain offenses](2c-35/2C-35-5.11.md) · 62 words
+- [N.J.S.A. 2C:35-6. Employing a juvenile in a drug distribution scheme](2c-35/2C-35-6.md) · 281 words
+- [N.J.S.A. 2C:35-7. Distribution on or within 1,000 feet of school property](2c-35/2C-35-7.md) · 1,139 words
+- [N.J.S.A. 2C:35-7.1. Violations of N.J.S.2C:35-5, certain locations; degree of crime; terms defined](2c-35/2C-35-7.1.md) · 709 words
+- [N.J.S.A. 2C:35-7a. Review of sentence by court](2c-35/2C-35-7a.md) · 174 words
+- [N.J.S.A. 2C:35-8. Distribution to persons under age 18; enhanced punishment](2c-35/2C-35-8.md) · 401 words
+- [N.J.S.A. 2C:35-9. Strict Liability for Drug-Induced Deaths](2c-35/2C-35-9.md) · 318 words
+- [N.J.S.A. 2C:35-10. Possession, use or being under the influence, or failure to make lawful disposition](2c-35/2C-35-10.md) · 1,293 words
+- [N.J.S.A. 2C:35-10.2. Possession, etc. of gamma hydroxybutyrate; penalties](2c-35/2C-35-10.2.md) · 87 words
+- [N.J.S.A. 2C:35-10.3. Possession, etc. of flunitrazepam; penalties](2c-35/2C-35-10.3.md) · 86 words
+- [N.J.S.A. 2C:35-10.3a. Criminalization, degree of crime](2c-35/2C-35-10.3a.md) · 95 words
+- [N.J.S.A. 2C:35-10.4. Toxic chemicals](2c-35/2C-35-10.4.md) · 288 words
+- [N.J.S.A. 2C:35-10.5. Prescription legend drugs](2c-35/2C-35-10.5.md) · 896 words
+- [N.J.S.A. 2C:35-10a. Personal use of cannabis items](2c-35/2C-35-10a.md) · 1,108 words
+- [N.J.S.A. 2C:35-10b. Lawful operation of cannabis establishments, distributors, and delivery services](2c-35/2C-35-10b.md) · 475 words
+- [N.J.S.A. 2C:35-10b1. Enforcement program, unlicensed manufacture, distribution, sale of purported cannabis, cannabis items](2c-35/2C-35-10b1.md) · 211 words
+- [N.J.S.A. 2C:35-10c. Criminal investigation](2c-35/2C-35-10c.md) · 144 words
+- [N.J.S.A. 2C:35-10d. Prohibition of persons under the legal age purchasing cannabis or cannabis resin](2c-35/2C-35-10d.md) · 877 words
+- [N.J.S.A. 2C:35-10e. Age-based restrictions on sale of tetrahydrocannabinol products](2c-35/2C-35-10e.md) · 104 words
+- [N.J.S.A. 2C:35-10f. Prohibited business actions, cannabis, hemp-derived products, cannabinoids](2c-35/2C-35-10f.md) · 827 words
+- [N.J.S.A. 2C:35-10g. Sale of intoxicating hemp beverages, certificate of analysis](2c-35/2C-35-10g.md) · 384 words
+- [N.J.S.A. 2C:35-10h. Construction of act, transportation, shipment of hemp, hemp-derived cannabinoid products](2c-35/2C-35-10h.md) · 137 words
+- [N.J.S.A. 2C:35-10i. Enforcement, sale regulations, intoxicating hemp beverage, cannabis item, cannabis product](2c-35/2C-35-10i.md) · 580 words
+- [N.J.S.A. 2C:35-10j. Attorney General to develop, issue guidelines for law enforcement, sale of hemp-derived, intoxicating hemp products](2c-35/2C-35-10j.md) · 66 words
+- [N.J.S.A. 2C:35-11. Imitation controlled dangerous substances; distribution, possession, manufacture, etc.; penalties](2c-35/2C-35-11.md) · 439 words
+- [N.J.S.A. 2C:35-11.1. Counterfeit drugs, medical devices; degree of crime; definitions](2c-35/2C-35-11.1.md) · 523 words
+- [N.J.S.A. 2C:35-11.2. Restrictions upon conviction](2c-35/2C-35-11.2.md) · 239 words
+- [N.J.S.A. 2C:35-12. Waiver of Mandatory Minimum and Extended Terms](2c-35/2C-35-12.md) · 191 words
+- [N.J.S.A. 2C:35-13. Obtaining by fraud](2c-35/2C-35-13.md) · 111 words
+- [N.J.S.A. 2C:35-14. Rehabilitation program for persons with a substance use disorder](2c-35/2C-35-14.md) · 5,686 words
+- [N.J.S.A. 2C:35-14.1. Defendant required to submit to professional diagnostic assessment, exceptions](2c-35/2C-35-14.1.md) · 452 words
+- [N.J.S.A. 2C:35-14.2. Sentence of special probation for certain defendants](2c-35/2C-35-14.2.md) · 557 words
+- [N.J.S.A. 2C:35-14.3. Phase-in of implementation of provisions of law relative to special probation](2c-35/2C-35-14.3.md) · 148 words
+- [N.J.S.A. 2C:35-15. Mandatory drug enforcement and demand reduction penalties; collection; disposition; suspension](2c-35/2C-35-15.md) · 1,306 words
+- [N.J.S.A. 2C:35-16. Forfeiture or postponement of driving privileges](2c-35/2C-35-16.md) · 986 words
+- [N.J.S.A. 2C:35-16.1. Notification to landlord of offenses committed by tenant under "Comprehensive Drug Reform Act of 1987"](2c-35/2C-35-16.1.md) · 137 words
+- [N.J.S.A. 2C:35-17. Exception to physician-patient privilege](2c-35/2C-35-17.md) · 30 words
+- [N.J.S.A. 2C:35-18. Exemption; burden of proof](2c-35/2C-35-18.md) · 253 words
+- [N.J.S.A. 2C:35-19. Laboratory certificates; use; admission into evidence; objections](2c-35/2C-35-19.md) · 543 words
+- [N.J.S.A. 2C:35-20. Forensic laboratory fees](2c-35/2C-35-20.md) · 685 words
+- [N.J.S.A. 2C:35-21. Seizure in violation of chapter; pretrial destruction of bulk seizures of controlled dangerous substances](2c-35/2C-35-21.md) · 348 words
+- [N.J.S.A. 2C:35-22. Severability](2c-35/2C-35-22.md) · 57 words
+- [N.J.S.A. 2C:35-23. Pending Cases](2c-35/2C-35-23.md) · 247 words
+- [N.J.S.A. 2C:35-23.1. Prosecutor shall not pursue certain charges](2c-35/2C-35-23.1.md) · 591 words
+- [N.J.S.A. 2C:35-24. Possession of certain prescription drugs](2c-35/2C-35-24.md) · 89 words
+- [N.J.S.A. 2C:35-25. Sale restrictions for ephedrine products; disorderly persons offense](2c-35/2C-35-25.md) · 173 words
+- [N.J.S.A. 2C:35-26. Reporting requirement for ephedrine products](2c-35/2C-35-26.md) · 85 words
+- [N.J.S.A. 2C:35-27. Permissive inference concerning possession of ephedrine products](2c-35/2C-35-27.md) · 96 words
+- [N.J.S.A. 2C:35-28. Unlawful possession of precursors; manufacturing methamphetamine; crime of second degree](2c-35/2C-35-28.md) · 371 words
+- [N.J.S.A. 2C:35-29. Definitions relative to industrial use of certain chemicals; not deemed a CDS, certain; inferences](2c-35/2C-35-29.md) · 615 words
+- [N.J.S.A. 2C:35-30. Immunity from liability, certain circumstances, for persons seeking medical assistance for someone experiencing a drug overdose](2c-35/2C-35-30.md) · 478 words
+- [N.J.S.A. 2C:35-31. Protections for certain persons experiencing a drug overdose](2c-35/2C-35-31.md) · 471 words
+- [N.J.S.A. 2C:35A-1. Short Title](2c-35a/2C-35A-1.md) · 17 words
+- [N.J.S.A. 2C:35A-2. Declaration of Policy and Legislative Findings](2c-35a/2C-35A-2.md) · 533 words
+- [N.J.S.A. 2C:35A-3. Criteria for imposition of anti-drug profiteering penality](2c-35a/2C-35A-3.md) · 1,076 words
+- [N.J.S.A. 2C:35A-4. Calculation of anti-drug profiteering penalty](2c-35a/2C-35A-4.md) · 432 words
+- [N.J.S.A. 2C:35A-5. Revocation or Reduction of Penalty Assessment](2c-35a/2C-35A-5.md) · 48 words
+- [N.J.S.A. 2C:35A-6. Payment Schedule](2c-35a/2C-35A-6.md) · 220 words
+- [N.J.S.A. 2C:35A-7. Relation to Other Dispositions](2c-35a/2C-35A-7.md) · 158 words
+- [N.J.S.A. 2C:35A-8. Collection and Distribution](2c-35a/2C-35A-8.md) · 81 words
+- [N.J.S.A. 2C:35B-1. Short title](2c-35b/2C-35B-1.md) · 16 words
+- [N.J.S.A. 2C:35B-2. Findings, declarations regarding civil actions against drug dealers](2c-35b/2C-35B-2.md) · 271 words
+- [N.J.S.A. 2C:35B-3. Definitions regarding civil actions against drug dealers](2c-35b/2C-35B-3.md) · 665 words
+- [N.J.S.A. 2C:35B-4. Liability of illegal marketer of controlled dangerous substances](2c-35b/2C-35B-4.md) · 39 words
+- [N.J.S.A. 2C:35B-5. Action for damages; plaintiffs, offenses](2c-35b/2C-35B-5.md) · 420 words
+- [N.J.S.A. 2C:35B-6. Controlled dangerous substance individual user; conditions to bring an action](2c-35b/2C-35B-6.md) · 251 words
+- [N.J.S.A. 2C:35B-7. No third party damage payments; assignment of cause of action restricted](2c-35b/2C-35B-7.md) · 69 words
+- [N.J.S.A. 2C:35B-8. Damage table](2c-35b/2C-35B-8.md) · 82 words
+- [N.J.S.A. 2C:35B-9. Joint actions](2c-35b/2C-35B-9.md) · 86 words
+- [N.J.S.A. 2C:35B-10. Comparative responsibility governing action](2c-35b/2C-35B-10.md) · 108 words
+- [N.J.S.A. 2C:35B-11. Right of action for contribution](2c-35b/2C-35B-11.md) · 68 words
+- [N.J.S.A. 2C:35B-12. Proof of liability; prima facie evidence](2c-35b/2C-35B-12.md) · 156 words
+- [N.J.S.A. 2C:35B-13. Ex parte prejudgment attachment order](2c-35b/2C-35B-13.md) · 60 words
+- [N.J.S.A. 2C:35B-14. Cause of action, accrual; statute of limitations on claim](2c-35b/2C-35B-14.md) · 114 words
+- [N.J.S.A. 2C:35B-15. Stay of action pending criminal action](2c-35b/2C-35B-15.md) · 37 words
+- [N.J.S.A. 2C:35B-16. Satisfaction of judgment after other fines, penalties, etc](2c-35b/2C-35B-16.md) · 42 words
+- [N.J.S.A. 2C:35B-17. Nonapplicability of act](2c-35b/2C-35B-17.md) · 24 words
+- [N.J.S.A. 2C:36-1. Drug paraphernalia, defined; determination](2c-36/2C-36-1.md) · 1,260 words
+- [N.J.S.A. 2C:36-2. Use or possession with intent to use](2c-36/2C-36-2.md) · 284 words
+- [N.J.S.A. 2C:36-3. Distribute, dispense or possess with intent to distribute or manufacture, crime of fourth degree](2c-36/2C-36-3.md) · 112 words
+- [N.J.S.A. 2C:36-4. Advertising to promote sale, crime of fourth degree](2c-36/2C-36-4.md) · 57 words
+- [N.J.S.A. 2C:36-5. Delivering drug paraphernalia to person under 18 years of age, crime of third degree](2c-36/2C-36-5.md) · 31 words
+- [N.J.S.A. 2C:36-6.1. Discarding hypodermic needle or syringe](2c-36/2C-36-6.1.md) · 171 words
+- [N.J.S.A. 2C:36-6.2. Sale by licensed pharmacy of hypodermic syringe or needle under certain circumstances](2c-36/2C-36-6.2.md) · 343 words
+- [N.J.S.A. 2C:36-6.3. Affirmative defense to criminal action, construction of act](2c-36/2C-36-6.3.md) · 140 words
+- [N.J.S.A. 2C:36-6a. Possession of hypodermic syringe, needle under certain circumstances not an offense](2c-36/2C-36-6a.md) · 78 words
+- [N.J.S.A. 2C:36-7. Seizure in violation of Chapter](2c-36/2C-36-7.md) · 26 words
+- [N.J.S.A. 2C:36-8. Severability](2c-36/2C-36-8.md) · 52 words
+- [N.J.S.A. 2C:36-9. Pending Cases](2c-36/2C-36-9.md) · 38 words
+- [N.J.S.A. 2C:36-10. Definition of "defraud the administration of a drug test;" crime, grading](2c-36/2C-36-10.md) · 404 words
+- [N.J.S.A. 2C:36A-1. Conditional discharge, first offenses, certain](2c-36a/2C-36A-1.md) · 766 words
+- [N.J.S.A. 2C:37-1. Definitions](2c-37/2C-37-1.md) · 864 words
+- [N.J.S.A. 2C:37-2. Promoting gambling](2c-37/2C-37-2.md) · 416 words
+- [N.J.S.A. 2C:37-3. Possession of gambling records](2c-37/2C-37-3.md) · 346 words
+- [N.J.S.A. 2C:37-4. Maintenance of a gambling resort or online gambling resort](2c-37/2C-37-4.md) · 296 words
+- [N.J.S.A. 2C:37-4.1. Shipboard gambling, crime; grading; exception](2c-37/2C-37-4.1.md) · 246 words
+- [N.J.S.A. 2C:37-5. Gambling offenses; presumption](2c-37/2C-37-5.md) · 54 words
+- [N.J.S.A. 2C:37-6. Lottery offenses; no defense](2c-37/2C-37-6.md) · 94 words
+- [N.J.S.A. 2C:37-6.1. Lottery equipment or advice for out of state utilization; manufacture, sale and transport; inapplicability of law providing penalty or disability](2c-37/2C-37-6.1.md) · 161 words
+- [N.J.S.A. 2C:37-7. Possession of a gambling device](2c-37/2C-37-7.md) · 210 words
+- [N.J.S.A. 2C:37-8. Gambling offenses; jurisdiction](2c-37/2C-37-8.md) · 12 words
+- [N.J.S.A. 2C:37-9. Nonapplicability](2c-37/2C-37-9.md) · 32 words
+- [N.J.S.A. 2C:37-10. Gambling, risking property valued $1,000 more, offense, exception](2c-37/2C-37-10.md) · 86 words
+- [N.J.S.A. 2C:38-1. Short title](2c-38/2C-38-1.md) · 22 words
+- [N.J.S.A. 2C:38-2. Crime of terrorism; definitions](2c-38/2C-38-2.md) · 743 words
+- [N.J.S.A. 2C:38-3. Producing or possessing chemical weapons, biological agents or nuclear or radiological devices; definitions](2c-38/2C-38-3.md) · 971 words
+- [N.J.S.A. 2C:38-4. Hindering apprehension or prosecution for terrorism](2c-38/2C-38-4.md) · 241 words
+- [N.J.S.A. 2C:38-5. Soliciting or providing material support or resources for terrorism](2c-38/2C-38-5.md) · 670 words
+
+## Weapons offenses and gun permits (gun laws)
+
+- [N.J.S.A. 2C:39-1. Definitions](2c-39/2C-39-1.md) · 2,970 words
+- [N.J.S.A. 2C:39-2. Presumptions](2c-39/2C-39-2.md) · 267 words
+- [N.J.S.A. 2C:39-3. Prohibited weapons and devices](2c-39/2C-39-3.md) · 1,816 words
+- [N.J.S.A. 2C:39-4. Possession of weapons for unlawful purposes](2c-39/2C-39-4.md) · 312 words
+- [N.J.S.A. 2C:39-4.1. Weapons; controlled dangerous substances and other offenses, penalties](2c-39/2C-39-4.1.md) · 421 words
+- [N.J.S.A. 2C:39-5. Unlawful possession of weapons](2c-39/2C-39-5.md) · 1,014 words
+- [N.J.S.A. 2C:39-6. Exemptions](2c-39/2C-39-6.md) · 5,007 words
+- [N.J.S.A. 2C:39-7. Certain persons not to have weapons or ammunition](2c-39/2C-39-7.md) · 1,017 words
+- [N.J.S.A. 2C:39-8. Reckless discharge of firearms offense; definitions; violations, convictions](2c-39/2C-39-8.md) · 300 words
+- [N.J.S.A. 2C:39-9. Manufacture, transport, disposition and defacement of weapons and dangerous instruments and appliances](2c-39/2C-39-9.md) · 1,811 words
+- [N.J.S.A. 2C:39-9.1. Sale of knives to minors; crime of the fourth degree; exceptions](2c-39/2C-39-9.1.md) · 183 words
+- [N.J.S.A. 2C:39-9.2. Sale of handcuffs to minors, prohibited](2c-39/2C-39-9.2.md) · 66 words
+- [N.J.S.A. 2C:39-10. Violation of the regulatory provisions relating to firearms; false representation in applications](2c-39/2C-39-10.md) · 921 words
+- [N.J.S.A. 2C:39-11. Pawnbrokers; loaning on firearms](2c-39/2C-39-11.md) · 53 words
+- [N.J.S.A. 2C:39-12. Voluntary surrender](2c-39/2C-39-12.md) · 165 words
+- [N.J.S.A. 2C:39-13. Unlawful use of body vests](2c-39/2C-39-13.md) · 120 words
+- [N.J.S.A. 2C:39-14. 2nd degree crimes](2c-39/2C-39-14.md) · 132 words
+- [N.J.S.A. 2C:39-15. Gun advertising requirement](2c-39/2C-39-15.md) · 69 words
+- [N.J.S.A. 2C:39-16. "Leader of a firearms trafficking network" defined; first degree crime; fines; sentencing](2c-39/2C-39-16.md) · 386 words
+- [N.J.S.A. 2C:39-16.1. Short title](2c-39/2C-39-16.1.md) · 22 words
+- [N.J.S.A. 2C:39-16.2. Firearm trafficking violation, definition; liability](2c-39/2C-39-16.2.md) · 593 words
+- [N.J.S.A. 2C:39-16.3. Trier of fact, defendant, requisite mental state, commit, firearm trafficking, conditions](2c-39/2C-39-16.3.md) · 307 words
+- [N.J.S.A. 2C:39-17. Retired law enforcement officers permitted to possess, carry certain ammunition](2c-39/2C-39-17.md) · 60 words
+- [N.J.S.A. 2C:39-18. Inapplicability](2c-39/2C-39-18.md) · 58 words
+- [N.J.S.A. 2C:39-19. Regulations relative to certain current owners of automatic rifles](2c-39/2C-39-19.md) · 156 words
+- [N.J.S.A. 2C:39-20. Registration of certain firearms](2c-39/2C-39-20.md) · 418 words
+- [N.J.S.A. 2C:39-21. Prohibited firearm registration, liability; exceptions, certain](2c-39/2C-39-21.md) · 409 words
+- [N.J.S.A. 2C:39-22. Unregistered prohibited firearm, procedure; exceptions, certain](2c-39/2C-39-22.md) · 289 words
+
+## New Jersey Code of Criminal Justice
+
+- [N.J.S.A. 2C:40-1. Creating a hazard](2c-40/2C-40-1.md) · 170 words
+- [N.J.S.A. 2C:40-3. Hazing](2c-40/2C-40-3.md) · 646 words
+- [N.J.S.A. 2C:40-4. Consent, sanction not available as defense](2c-40/2C-40-4.md) · 77 words
+- [N.J.S.A. 2C:40-5. Conduct constituting offense may be prosecuted under other provisions of Title 2C](2c-40/2C-40-5.md) · 30 words
+- [N.J.S.A. 2C:40-6. Definitions](2c-40/2C-40-6.md) · 58 words
+- [N.J.S.A. 2C:40-7. Portable, oil-burning heating devices; certificate of evaluation by test of safety prior to sale, offer for sale or use](2c-40/2C-40-7.md) · 214 words
+- [N.J.S.A. 2C:40-8. Label cautioning and informing user](2c-40/2C-40-8.md) · 109 words
+- [N.J.S.A. 2C:40-9. Inclusion of instructions concerning proper and safe maintenance and operation](2c-40/2C-40-9.md) · 29 words
+- [N.J.S.A. 2C:40-10. Construction requirements](2c-40/2C-40-10.md) · 41 words
+- [N.J.S.A. 2C:40-11. Automatic safety shut-off device or design feature to eliminate fire hazard in event of tipover](2c-40/2C-40-11.md) · 37 words
+- [N.J.S.A. 2C:40-12. Carbon monoxide limitations](2c-40/2C-40-12.md) · 46 words
+- [N.J.S.A. 2C:40-13. Posting of sign at point of sale or display of prohibition of use in multiple dwellings or in residences in certain municipalities](2c-40/2C-40-13.md) · 94 words
+- [N.J.S.A. 2C:40-14. Regulations](2c-40/2C-40-14.md) · 32 words
+- [N.J.S.A. 2C:40-15. Violations; petty disorderly persons offense](2c-40/2C-40-15.md) · 44 words
+- [N.J.S.A. 2C:40-16. Definitions](2c-40/2C-40-16.md) · 147 words
+- [N.J.S.A. 2C:40-17. Tampering, degree of offense; sentencing requirements](2c-40/2C-40-17.md) · 179 words
+- [N.J.S.A. 2C:40-18. Violation of law intended to protect public health and safety; grading](2c-40/2C-40-18.md) · 155 words
+- [N.J.S.A. 2C:40-19. Consumer products; unauthorized writing, offense](2c-40/2C-40-19.md) · 159 words
+- [N.J.S.A. 2C:40-20. Use of certain cable, wire devices; fourth degree crime](2c-40/2C-40-20.md) · 122 words
+- [N.J.S.A. 2C:40-21. Tattooing of a minor; parental permission, required](2c-40/2C-40-21.md) · 53 words
+- [N.J.S.A. 2C:40-22. Penalty for causing death or injury while driving in violation of R.S.39:3-40 or unlicensed](2c-40/2C-40-22.md) · 633 words
+- [N.J.S.A. 2C:40-23. Production, delivery of ignition key, documentation required](2c-40/2C-40-23.md) · 216 words
+- [N.J.S.A. 2C:40-24. "Traffic control preemption device" defined; possession, certain, unlawful, violations, penalties](2c-40/2C-40-24.md) · 225 words
+- [N.J.S.A. 2C:40-25. Persons permitted to dispense contact lenses; violations, fines, penalties](2c-40/2C-40-25.md) · 299 words
+- [N.J.S.A. 2C:40-26. Operating motor vehicle during period of license suspension, fourth degree crime](2c-40/2C-40-26.md) · 205 words
+- [N.J.S.A. 2C:40-26.1. "School bus" defined, certain driver violations, third degree crime](2c-40/2C-40-26.1.md) · 92 words
+- [N.J.S.A. 2C:40-27. Definitions relative to operation of unmanned aircraft systems](2c-40/2C-40-27.md) · 275 words
+- [N.J.S.A. 2C:40-28. Violations, degree of offense, crime](2c-40/2C-40-28.md) · 579 words
+- [N.J.S.A. 2C:40-29. Provisions preempt existing laws](2c-40/2C-40-29.md) · 45 words
+- [N.J.S.A. 2C:40-30. Authorized use permitted](2c-40/2C-40-30.md) · 112 words
+- [N.J.S.A. 2C:40A-1. Employer requiring lie detector test](2c-40a/2C-40A-1.md) · 298 words
+- [N.J.S.A. 2C:40A-2. Violation of contract to pay employees](2c-40a/2C-40A-2.md) · 90 words
+- [N.J.S.A. 2C:40A-3. Wrongful discharge of employee](2c-40a/2C-40A-3.md) · 116 words
+- [N.J.S.A. 2C:40A-4. Solicitation of professional employment, certain; regulated; terms defined; grade of offense](2c-40a/2C-40A-4.md) · 246 words
+- [N.J.S.A. 2C:40A-5. Additional penalty for attorneys; grade of offense](2c-40a/2C-40A-5.md) · 86 words
+- [N.J.S.A. 2C:40A-6. Certain payments for referral to certain facilities, fourth degree crime](2c-40a/2C-40A-6.md) · 686 words
+- [N.J.S.A. 2C:41-1. Definitions](2c-41/2C-41-1.md) · 678 words
+- [N.J.S.A. 2C:41-1.1. Declaration of policy and legislative findings](2c-41/2C-41-1.1.md) · 207 words
+- [N.J.S.A. 2C:41-2. Prohibited activities](2c-41/2C-41-2.md) · 392 words
+- [N.J.S.A. 2C:41-3. Criminal penalties](2c-41/2C-41-3.md) · 369 words
+- [N.J.S.A. 2C:41-4. Civil remedies](2c-41/2C-41-4.md) · 548 words
+- [N.J.S.A. 2C:41-5. Investigative interrogatories](2c-41/2C-41-5.md) · 1,169 words
+- [N.J.S.A. 2C:41-6. Liberal construction](2c-41/2C-41-6.md) · 36 words
+- [N.J.S.A. 2C:41-6.1. Remedies cumulative](2c-41/2C-41-6.1.md) · 17 words
+- [N.J.S.A. 2C:41-6.2. Severability](2c-41/2C-41-6.2.md) · 57 words
+- [N.J.S.A. 2C:43-1. Degrees of crimes](2c-43/2C-43-1.md) · 167 words
+- [N.J.S.A. 2C:43-2. Sentence in accordance with code; authorized dispositions](2c-43/2C-43-2.md) · 643 words
+- [N.J.S.A. 2C:43-2.1. Motor vehicle theft or unlawful taking; restitution](2c-43/2C-43-2.1.md) · 233 words
+- [N.J.S.A. 2C:43-2.2. Issuance of court order requiring serological tests](2c-43/2C-43-2.2.md) · 644 words
+- [N.J.S.A. 2C:43-2.3. Orders for certain serological testing required under certain circumstances](2c-43/2C-43-2.3.md) · 778 words
+- [N.J.S.A. 2C:43-2.4. Authority to impound motor vehicles](2c-43/2C-43-2.4.md) · 799 words
+- [N.J.S.A. 2C:43-3. Fines and restitutions](2c-43/2C-43-3.md) · 578 words
+- [N.J.S.A. 2C:43-3.1. Victim, witness, criminal disposition, and collection funds](2c-43/2C-43-3.1.md) · 989 words
+- [N.J.S.A. 2C:43-3.2. Assessments for Safe Neighborhoods Services](2c-43/2C-43-3.2.md) · 166 words
+- [N.J.S.A. 2C:43-3.3. Additional penalties for persons convicted of crime deposited in "Law Enforcement Officers Training and Equipment Fund"](2c-43/2C-43-3.3.md) · 388 words
+- [N.J.S.A. 2C:43-3.4. Restitution for extradition costs](2c-43/2C-43-3.4.md) · 79 words
+- [N.J.S.A. 2C:43-3.5. Additional penalty for certain offenses](2c-43/2C-43-3.5.md) · 178 words
+- [N.J.S.A. 2C:43-3.6. Additional penalty for sex offense for deposit in Sexual Assault Nurse Examiner Program Fund](2c-43/2C-43-3.6.md) · 106 words
+- [N.J.S.A. 2C:43-3.7. Surcharge for certain sexual offenders to fund grants, programs, certain](2c-43/2C-43-3.7.md) · 81 words
+- [N.J.S.A. 2C:43-3.8. Offenses involving computer criminal activities; penalties; "Computer Crime Prevention Fund."](2c-43/2C-43-3.8.md) · 404 words
+- [N.J.S.A. 2C:43-4. Penalties Against Corporations; Forfeiture of Corporate Charter or Revocation of Certificate Authorizing Foreign Corporation to do Business in the State](2c-43/2C-43-4.md) · 118 words
+- [N.J.S.A. 2C:43-5. Young adult offenders](2c-43/2C-43-5.md) · 144 words
+- [N.J.S.A. 2C:43-5.1. Crimes committed by students, notification to principal, certain circumstances](2c-43/2C-43-5.1.md) · 266 words
+- [N.J.S.A. 2C:43-6. Sentence of imprisonment for crime; ordinary terms; mandatory terms](2c-43/2C-43-6.md) · 1,771 words
+- [N.J.S.A. 2C:43-6.1. Person under minimum mandatory sentence for possession of firearm with intent to use against property of another; review of sentence; imposition of other sentence](2c-43/2C-43-6.1.md) · 96 words
+- [N.J.S.A. 2C:43-6.2. Probation; reduction of mandatory minimum term](2c-43/2C-43-6.2.md) · 172 words
+- [N.J.S.A. 2C:43-6.3. Review of sentence](2c-43/2C-43-6.3.md) · 107 words
+- [N.J.S.A. 2C:43-6.4. Special sentence of parole supervision for life](2c-43/2C-43-6.4.md) · 1,496 words
+- [N.J.S.A. 2C:43-6.5. Mandatory minimum prison term for public officer, employee convicted of certain crimes; waiver, reduction](2c-43/2C-43-6.5.md) · 889 words
+- [N.J.S.A. 2C:43-6.6. Internet access conditions for certain sex offenders; fourth degree crime](2c-43/2C-43-6.6.md) · 467 words
+- [N.J.S.A. 2C:43-6.7. Effective date; applicability](2c-43/2C-43-6.7.md) · 63 words
+- [N.J.S.A. 2C:43-6.8. Sentencing for offenses involving domestic violence](2c-43/2C-43-6.8.md) · 271 words
+- [N.J.S.A. 2C:43-7. Sentence of imprisonment for crime; extended terms](2c-43/2C-43-7.md) · 794 words
+- [N.J.S.A. 2C:43-7.1. Life imprisonment without parole](2c-43/2C-43-7.1.md) · 591 words
+- [N.J.S.A. 2C:43-7.2. Mandatory service of 85 percent of sentence for certain offenses](2c-43/2C-43-7.2.md) · 666 words
+- [N.J.S.A. 2C:43-8. Sentence of imprisonment for disorderly persons offenses and petty disorderly persons offenses](2c-43/2C-43-8.md) · 59 words
+- [N.J.S.A. 2C:43-8.1. Seasonally leased premises; termination of right to occupy, visit](2c-43/2C-43-8.1.md) · 155 words
+- [N.J.S.A. 2C:43-9. Release of all offenders; length of recommitment and reparole after revocation of parole](2c-43/2C-43-9.md) · 26 words
+- [N.J.S.A. 2C:43-10. Place of imprisonment; beginning sentences; transfers](2c-43/2C-43-10.md) · 496 words
+- [N.J.S.A. 2C:43-11. Program of intensive supervision, eligibility](2c-43/2C-43-11.md) · 467 words
+- [N.J.S.A. 2C:43-12. Supervisory treatment - pretrial intervention](2c-43/2C-43-12.md) · 1,706 words
+- [N.J.S.A. 2C:43-13. Supervisory treatment procedure](2c-43/2C-43-13.md) · 510 words
+- [N.J.S.A. 2C:43-13.1. Eligibility, application](2c-43/2C-43-13.1.md) · 518 words
+- [N.J.S.A. 2C:43-13.2. Court approval of defendant's participation in conditional dismissal program](2c-43/2C-43-13.2.md) · 170 words
+- [N.J.S.A. 2C:43-13.3. Extension of conditional dismissal term](2c-43/2C-43-13.3.md) · 57 words
+- [N.J.S.A. 2C:43-13.4. Violation of terms prior to dismissal](2c-43/2C-43-13.4.md) · 102 words
+- [N.J.S.A. 2C:43-13.5. Dismissal](2c-43/2C-43-13.5.md) · 71 words
+- [N.J.S.A. 2C:43-13.6. Effect of dismissal](2c-43/2C-43-13.6.md) · 114 words
+- [N.J.S.A. 2C:43-13.7. Limitation](2c-43/2C-43-13.7.md) · 22 words
+- [N.J.S.A. 2C:43-13.8. Conditional dismissal assessment, restitution and other assessments](2c-43/2C-43-13.8.md) · 256 words
+- [N.J.S.A. 2C:43-13.9. "Municipal Court Diversion Fund."](2c-43/2C-43-13.9.md) · 112 words
+- [N.J.S.A. 2C:43-14. Authority of supreme court](2c-43/2C-43-14.md) · 17 words
+- [N.J.S.A. 2C:43-15. Presentation of proposed rules at judicial conference](2c-43/2C-43-15.md) · 95 words
+- [N.J.S.A. 2C:43-16. Public announcement of proposed rules; delivery of copies](2c-43/2C-43-16.md) · 70 words
+- [N.J.S.A. 2C:43-17. Effective date of rules; rules subject to cancellation by joint resolution](2c-43/2C-43-17.md) · 53 words
+- [N.J.S.A. 2C:43-18. Change or cancellation of rules by statute or adoption of subsequent rules](2c-43/2C-43-18.md) · 30 words
+- [N.J.S.A. 2C:43-19. Adoption of rules at such time, or with such effective date, or without presentation at judicial conference, as may be provided in joint resolution](2c-43/2C-43-19.md) · 59 words
+- [N.J.S.A. 2C:43-20. Reduction or elimination of time during which rules may be canceled by joint resolution](2c-43/2C-43-20.md) · 48 words
+- [N.J.S.A. 2C:43-21. Index and reports](2c-43/2C-43-21.md) · 251 words
+- [N.J.S.A. 2C:43-22. Disclaimer](2c-43/2C-43-22.md) · 27 words
+- [N.J.S.A. 2C:43-23. Definitions relative to offenders who are veterans or servicemembers](2c-43/2C-43-23.md) · 398 words
+- [N.J.S.A. 2C:43-24. Statewide Veterans Diversion Program](2c-43/2C-43-24.md) · 442 words
+- [N.J.S.A. 2C:43-25. Determination of eligibility](2c-43/2C-43-25.md) · 532 words
+- [N.J.S.A. 2C:43-26. Application to participate in Veterans Diversion Program](2c-43/2C-43-26.md) · 1,762 words
+- [N.J.S.A. 2C:43-27. Construction of act](2c-43/2C-43-27.md) · 114 words
+- [N.J.S.A. 2C:43-28. Development of differentiated mental health supervision case type](2c-43/2C-43-28.md) · 187 words
+- [N.J.S.A. 2C:43-29. Annual report to Governor, Legislature](2c-43/2C-43-29.md) · 171 words
+- [N.J.S.A. 2C:43-30. Collaboration with the United States Department of Veterans Affairs](2c-43/2C-43-30.md) · 84 words
+- [N.J.S.A. 2C:43-31. Information published on websites](2c-43/2C-43-31.md) · 42 words
+- [N.J.S.A. 2C:43-32. Findings, declarations](2c-43/2C-43-32.md) · 383 words
+- [N.J.S.A. 2C:43-33. Definitions](2c-43/2C-43-33.md) · 577 words
+- [N.J.S.A. 2C:43-34. Statewide Mental Health Diversion Program, parameters, initial implementation](2c-43/2C-43-34.md) · 586 words
+- [N.J.S.A. 2C:43-35. Mental Health Diversion Program, leader, Superior Court judge, duties](2c-43/2C-43-35.md) · 202 words
+- [N.J.S.A. 2C:43-36. Prosecutor, refer person, consideration, Mental Health Diversion Program, timing](2c-43/2C-43-36.md) · 89 words
+- [N.J.S.A. 2C:43-37. Application process, legal determination, clinical determination](2c-43/2C-43-37.md) · 2,195 words
+- [N.J.S.A. 2C:43-38. Authority, discretion, prosecutor, Mental Health Diversion Program](2c-43/2C-43-38.md) · 109 words
+- [N.J.S.A. 2C:43-39. Administrative Director of the Courts, differentiated mental health supervision case type, probation](2c-43/2C-43-39.md) · 449 words
+- [N.J.S.A. 2C:43-40. Attorney General, Mental Health Diversion Program, report, Governor, Legislature](2c-43/2C-43-40.md) · 134 words
+- [N.J.S.A. 2C:43-41. "Mental Health Diversion Program Support Fund", established, Department of the Treasury](2c-43/2C-43-41.md) · 85 words
+- [N.J.S.A. 2C:44-1. Criteria, withholding, imposing sentences, imprisonment](2c-44/2C-44-1.md) · 2,256 words
+- [N.J.S.A. 2C:44-1.1. Certain convictions vacated, expunged](2c-44/2C-44-1.1.md) · 1,418 words
+- [N.J.S.A. 2C:44-1.2. Defendants with prior convictions, petition for resentencing](2c-44/2C-44-1.2.md) · 1,430 words
+- [N.J.S.A. 2C:44-1.3. Notification to eligible incarcerated persons](2c-44/2C-44-1.3.md) · 212 words
+- [N.J.S.A. 2C:44-1.4. Training course, curriculum; report to the Governor and Legislature](2c-44/2C-44-1.4.md) · 172 words
+- [N.J.S.A. 2C:44-2. Criteria for Imposing Fines and Restitutions](2c-44/2C-44-2.md) · 670 words
+- [N.J.S.A. 2C:44-3. Criteria for sentence of extended term of imprisonment](2c-44/2C-44-3.md) · 645 words
+- [N.J.S.A. 2C:44-3.1. Extended term for persistent offenders](2c-44/2C-44-3.1.md) · 157 words
+- [N.J.S.A. 2C:44-4. Definition of prior conviction; conviction in another jurisdiction; proof of prior conviction](2c-44/2C-44-4.md) · 162 words
+- [N.J.S.A. 2C:44-5. Multiple sentences; concurrent and consecutive terms](2c-44/2C-44-5.md) · 957 words
+- [N.J.S.A. 2C:44-5.1. Penalties for committing certain offenses while released on bail, own recognizance increased](2c-44/2C-44-5.1.md) · 209 words
+- [N.J.S.A. 2C:44-6. Procedure on sentence; presentence investigation and report](2c-44/2C-44-6.md) · 1,409 words
+- [N.J.S.A. 2C:44-6.1. Defendant liable for cost of psychological evaluation; rules, regulations](2c-44/2C-44-6.1.md) · 251 words
+- [N.J.S.A. 2C:44-6.2. Person sentenced to incarceration, care and custody of minor child](2c-44/2C-44-6.2.md) · 234 words
+- [N.J.S.A. 2C:44-6.3. Report of persons convicted of certain crimes residing with minor children](2c-44/2C-44-6.3.md) · 352 words
+- [N.J.S.A. 2C:44-6.4. Rules of Court](2c-44/2C-44-6.4.md) · 30 words
+- [N.J.S.A. 2C:44-7. Appellate review of actions of sentencing court](2c-44/2C-44-7.md) · 67 words
+- [N.J.S.A. 2C:44-8. Convicted defendants, prior restrictions continued](2c-44/2C-44-8.md) · 302 words
+- [N.J.S.A. 2C:45-1. Conditions of suspension or probation](2c-45/2C-45-1.md) · 1,341 words
+- [N.J.S.A. 2C:45-2. Period of suspension or probation; modification of conditions; discharge of defendant](2c-45/2C-45-2.md) · 356 words
+- [N.J.S.A. 2C:45-3. Summons or arrest of defendant under suspended sentence or on probation; commitment without bail; revocation and resentence](2c-45/2C-45-3.md) · 341 words
+- [N.J.S.A. 2C:45-4. Notice and hearing on revocation or modification of conditions of suspension or probation](2c-45/2C-45-4.md) · 64 words
+- [N.J.S.A. 2C:45-5. Medication-assisted treatment](2c-45/2C-45-5.md) · 162 words
+- [N.J.S.A. 2C:45-6. Program to record, analyze recidivism of persons sentenced to probation](2c-45/2C-45-6.md) · 338 words
+- [N.J.S.A. 2C:46-1. Time and method of payment; disposition of funds](2c-46/2C-46-1.md) · 959 words
+- [N.J.S.A. 2C:46-1.1. Computerized Collection Fund](2c-46/2C-46-1.1.md) · 221 words
+- [N.J.S.A. 2C:46-1.2. Rules, regulations](2c-46/2C-46-1.2.md) · 52 words
+- [N.J.S.A. 2C:46-2. Consequences of nonpayment; summary collection](2c-46/2C-46-2.md) · 1,322 words
+- [N.J.S.A. 2C:46-3. Revocation of fine](2c-46/2C-46-3.md) · 79 words
+- [N.J.S.A. 2C:46-4. Fines, assessments, penalties, restitution; collection; disposition](2c-46/2C-46-4.md) · 1,224 words
+- [N.J.S.A. 2C:46-4.1. Application of moneys collected; priority](2c-46/2C-46-4.1.md) · 286 words
+- [N.J.S.A. 2C:46-5. Inapplicability of chapter to certain fines and restitutions](2c-46/2C-46-5.md) · 37 words
+- [N.J.S.A. 2C:47-1. Referral to adult diagnostic and treatment center; commitment; examination](2c-47/2C-47-1.md) · 240 words
+- [N.J.S.A. 2C:47-2. Report on Examination](2c-47/2C-47-2.md) · 89 words
+- [N.J.S.A. 2C:47-3. Disposition](2c-47/2C-47-3.md) · 1,674 words
+- [N.J.S.A. 2C:47-4.1. Transfer out of Adult Diagnostic and Treatment Center](2c-47/2C-47-4.1.md) · 341 words
+- [N.J.S.A. 2C:47-4.2. Confinement of female offenders](2c-47/2C-47-4.2.md) · 103 words
+- [N.J.S.A. 2C:47-5. Parole](2c-47/2C-47-5.md) · 452 words
+- [N.J.S.A. 2C:47-5.1. Revocation of parole](2c-47/2C-47-5.1.md) · 782 words
+- [N.J.S.A. 2C:47-7. Cost of maintenance](2c-47/2C-47-7.md) · 121 words
+- [N.J.S.A. 2C:47-8. Adult Diagnostic and Treatment Center, "good time"; conditions](2c-47/2C-47-8.md) · 121 words
+- [N.J.S.A. 2C:47-9. Establishment of program to record, analyze recidivism of convicted sex offenders](2c-47/2C-47-9.md) · 249 words
+- [N.J.S.A. 2C:47-10. "Sexually oriented material" defined; receipt by inmates at Adult Diagnostic and Treatment Center, prohibited](2c-47/2C-47-10.md) · 270 words
+- [N.J.S.A. 2C:48A-1. "Criminal Sentencing and Disposition Commission."](2c-48a/2C-48A-1.md) · 506 words
+- [N.J.S.A. 2C:48A-2. Duty of commission](2c-48a/2C-48A-2.md) · 455 words
+- [N.J.S.A. 2C:48A-3. Constitution of commission](2c-48a/2C-48A-3.md) · 27 words
+- [N.J.S.A. 2C:48A-4. Report to Governor, Legislature](2c-48a/2C-48A-4.md) · 30 words
+- [N.J.S.A. 2C:48B-1. Findings, declarations relative to certain racial and ethnic impact statements](2c-48b/2C-48B-1.md) · 467 words
+- [N.J.S.A. 2C:48B-2. Racial and ethnic impact statement for certain proposed rules](2c-48b/2C-48B-2.md) · 169 words
+- [N.J.S.A. 2C:51-1. Basis of disqualification or disability](2c-51/2C-51-1.md) · 177 words
+- [N.J.S.A. 2C:51-2. Forfeiture of public office, position, or employment](2c-51/2C-51-2.md) · 992 words
+- [N.J.S.A. 2C:51-2.1. Applicability of act](2c-51/2C-51-2.1.md) · 129 words
+- [N.J.S.A. 2C:51-3. Voting and jury service](2c-51/2C-51-3.md) · 45 words
+- [N.J.S.A. 2C:51-5. Forfeiture, suspension of license, certificate; exceptions](2c-51/2C-51-5.md) · 1,637 words
+- [N.J.S.A. 2C:52-1. Definitions of expungement](2c-52/2C-52-1.md) · 82 words
+- [N.J.S.A. 2C:52-2. Indictable offenses](2c-52/2C-52-2.md) · 2,353 words
+- [N.J.S.A. 2C:52-3. Disorderly persons offenses and petty disorderly persons offenses](2c-52/2C-52-3.md) · 1,947 words
+- [N.J.S.A. 2C:52-4. Ordinances](2c-52/2C-52-4.md) · 142 words
+- [N.J.S.A. 2C:52-4.1. Juvenile delinquent; expungement of adjudications and charges](2c-52/2C-52-4.1.md) · 366 words
+- [N.J.S.A. 2C:52-5. Expungement of records of young drug offenders](2c-52/2C-52-5.md) · 310 words
+- [N.J.S.A. 2C:52-5.1. Eligibility to file petition for expungement](2c-52/2C-52-5.1.md) · 1,411 words
+- [N.J.S.A. 2C:52-5.2. System for sealing records from the public](2c-52/2C-52-5.2.md) · 762 words
+- [N.J.S.A. 2C:52-5.3. "Clean slate" expungement by petition](2c-52/2C-52-5.3.md) · 778 words
+- [N.J.S.A. 2C:52-5.4. Automated "clean slate" process](2c-52/2C-52-5.4.md) · 1,134 words
+- [N.J.S.A. 2C:52-5.5. Conditions for expungement of conviction, finding of guilt, or adjudication of delinquency](2c-52/2C-52-5.5.md) · 592 words
+- [N.J.S.A. 2C:52-6. Arrests not resulting in conviction](2c-52/2C-52-6.md) · 699 words
+- [N.J.S.A. 2C:52-6.1. Certain crimes expunged by operation of law](2c-52/2C-52-6.1.md) · 232 words
+- [N.J.S.A. 2C:52-7. Petition for expungement](2c-52/2C-52-7.md) · 116 words
+- [N.J.S.A. 2C:52-8. Statements to accompany petition](2c-52/2C-52-8.md) · 211 words
+- [N.J.S.A. 2C:52-9. Order fixing time for hearing](2c-52/2C-52-9.md) · 35 words
+- [N.J.S.A. 2C:52-10. Service of petition and documents](2c-52/2C-52-10.md) · 248 words
+- [N.J.S.A. 2C:52-10.1. System to electronically file expungement applications](2c-52/2C-52-10.1.md) · 281 words
+- [N.J.S.A. 2C:52-11. Order expungement where no objection prior to hearing](2c-52/2C-52-11.md) · 81 words
+- [N.J.S.A. 2C:52-12. Denial of relief although no objection entered](2c-52/2C-52-12.md) · 50 words
+- [N.J.S.A. 2C:52-13. When hearing on petition for expungement shall not be held](2c-52/2C-52-13.md) · 72 words
+- [N.J.S.A. 2C:52-14. Grounds for denial of relief](2c-52/2C-52-14.md) · 343 words
+- [N.J.S.A. 2C:52-15. Disposition of records](2c-52/2C-52-15.md) · 401 words
+- [N.J.S.A. 2C:52-15.1. Online portal to obtain expungement order status; report to Governor, Legislature](2c-52/2C-52-15.1.md) · 159 words
+- [N.J.S.A. 2C:52-16. Expunged record including names of persons other than petitioner](2c-52/2C-52-16.md) · 115 words
+- [N.J.S.A. 2C:52-17. Use of expunged records by agencies on pending petition for expungement](2c-52/2C-52-17.md) · 71 words
+- [N.J.S.A. 2C:52-18. Supplying information to Violent Crimes Compensation Office](2c-52/2C-52-18.md) · 27 words
+- [N.J.S.A. 2C:52-19. Order of superior court permitting inspection of records or release of information; limitations](2c-52/2C-52-19.md) · 152 words
+- [N.J.S.A. 2C:52-20. Use of expunged records in conjunction with supervisory treatment or diversion programs](2c-52/2C-52-20.md) · 104 words
+- [N.J.S.A. 2C:52-21. Use of expunged records in conjunction with setting bail or authorizing pretrial release, presentence report, or sentencing](2c-52/2C-52-21.md) · 97 words
+- [N.J.S.A. 2C:52-22. Use of expunged records by parole board](2c-52/2C-52-22.md) · 82 words
+- [N.J.S.A. 2C:52-23. Use of expunged records by department of corrections](2c-52/2C-52-23.md) · 37 words
+- [N.J.S.A. 2C:52-23.1. Use of expunged, sealed records](2c-52/2C-52-23.1.md) · 209 words
+- [N.J.S.A. 2C:52-24. County prosecutor's obligation to ascertain propriety of petition](2c-52/2C-52-24.md) · 105 words
+- [N.J.S.A. 2C:52-25. Retroactive application](2c-52/2C-52-25.md) · 23 words
+- [N.J.S.A. 2C:52-26. Vacating of orders of sealing; time; basis](2c-52/2C-52-26.md) · 108 words
+- [N.J.S.A. 2C:52-27. Effect of expungement](2c-52/2C-52-27.md) · 171 words
+- [N.J.S.A. 2C:52-27.1. Petition to rescind order of debarment for health care claims fraud; restoration](2c-52/2C-52-27.1.md) · 148 words
+- [N.J.S.A. 2C:52-28. Motor vehicle offenses](2c-52/2C-52-28.md) · 19 words
+- [N.J.S.A. 2C:52-29. Fees waived for certain applications](2c-52/2C-52-29.md) · 89 words
+- [N.J.S.A. 2C:52-30. Disclosure of expungement order](2c-52/2C-52-30.md) · 61 words
+- [N.J.S.A. 2C:52-31. Limitation](2c-52/2C-52-31.md) · 46 words
+- [N.J.S.A. 2C:52-32. Construction](2c-52/2C-52-32.md) · 65 words
+- [N.J.S.A. 2C:52-32.1. Petition for judicial determination of factual innocence for certain victims of identity theft](2c-52/2C-52-32.1.md) · 656 words
+
+## Weapons offenses and gun permits (gun laws)
+
+- [N.J.S.A. 2C:58-1. Registration of manufacturers and wholesale dealers of firearms](2c-58/2C-58-1.md) · 636 words
+- [N.J.S.A. 2C:58-2. Licensing of retail dealers and their employees](2c-58/2C-58-2.md) · 1,796 words
+- [N.J.S.A. 2C:58-2.1. Guidelines for delivery of handguns](2c-58/2C-58-2.1.md) · 22 words
+- [N.J.S.A. 2C:58-2.7. Personalized Handgun Authorization Commission](2c-58/2C-58-2.7.md) · 407 words
+- [N.J.S.A. 2C:58-2.8. Definitions relative to personalized handguns; roster](2c-58/2C-58-2.8.md) · 308 words
+- [N.J.S.A. 2C:58-2.9. Application, testing, criteria for approval](2c-58/2C-58-2.9.md) · 594 words
+- [N.J.S.A. 2C:58-2.10. Availability of personalized handguns for purchase; posting of roster; inspections](2c-58/2C-58-2.10.md) · 428 words
+- [N.J.S.A. 2C:58-2.11. Violations, penalties](2c-58/2C-58-2.11.md) · 106 words
+- [N.J.S.A. 2C:58-2.12. Suicide prevention course curriculum, informational materials for firearm retail dealers](2c-58/2C-58-2.12.md) · 226 words
+- [N.J.S.A. 2C:58-2.13. Definitions](2c-58/2C-58-2.13.md) · 833 words
+- [N.J.S.A. 2C:58-2.14. Violations, penalties](2c-58/2C-58-2.14.md) · 161 words
+- [N.J.S.A. 2C:58-2.15. Rebate eligibility; necessary forms, record, report participation; sign prominently displayed](2c-58/2C-58-2.15.md) · 368 words
+- [N.J.S.A. 2C:58-3. Permit to purchase a handgun](2c-58/2C-58-3.md) · 5,461 words
+- [N.J.S.A. 2C:58-3.1. Temporary transfer of firearms](2c-58/2C-58-3.1.md) · 769 words
+- [N.J.S.A. 2C:58-3.2. Temporary transfer of firearm for training purposes](2c-58/2C-58-3.2.md) · 403 words
+- [N.J.S.A. 2C:58-3.3. "Handgun ammunition" defined; sale, purchase, etc., regulated; violation, fourth degree crime](2c-58/2C-58-3.3.md) · 481 words
+- [N.J.S.A. 2C:58-3.3a. Electronic report, record of transaction involving sale, transfer, assignment, disposition of handgun ammunition; program established](2c-58/2C-58-3.3a.md) · 383 words
+- [N.J.S.A. 2C:58-3.4. Exemption on restriction of purchase of handguns](2c-58/2C-58-3.4.md) · 857 words
+- [N.J.S.A. 2C:58-4. Permits to carry handguns](2c-58/2C-58-4.md) · 2,179 words
+- [N.J.S.A. 2C:58-4.1. Employee of armored car company; application; letter from chief executive officer](2c-58/2C-58-4.1.md) · 86 words
+- [N.J.S.A. 2C:58-4.2. Findings, declarations](2c-58/2C-58-4.2.md) · 1,155 words
+- [N.J.S.A. 2C:58-4.3. Liability insurance, handgun, public, carrying](2c-58/2C-58-4.3.md) · 322 words
+- [N.J.S.A. 2C:58-4.4. Safety requirements, handgun carry](2c-58/2C-58-4.4.md) · 375 words
+- [N.J.S.A. 2C:58-4.5. Restrictions, public carrying, handgun](2c-58/2C-58-4.5.md) · 146 words
+- [N.J.S.A. 2C:58-4.6. Prohibited areas, carrying, firearms, destructive device](2c-58/2C-58-4.6.md) · 1,612 words
+- [N.J.S.A. 2C:58-4.7. Regulations, necessary to implementation](2c-58/2C-58-4.7.md) · 88 words
+- [N.J.S.A. 2C:58-4.8. Application determinations, pending, filed, submitted](2c-58/2C-58-4.8.md) · 124 words
+- [N.J.S.A. 2C:58-4.9. Severability](2c-58/2C-58-4.9.md) · 47 words
+- [N.J.S.A. 2C:58-5. Licenses to possess and carry machine guns and assault firearms](2c-58/2C-58-5.md) · 659 words
+- [N.J.S.A. 2C:58-6.1. Possession of firearms by minors; exceptions](2c-58/2C-58-6.1.md) · 382 words
+- [N.J.S.A. 2C:58-7. Persons possessing explosives or destructive devices to notify police](2c-58/2C-58-7.md) · 224 words
+- [N.J.S.A. 2C:58-8. Certain wounds and injuries to be reported](2c-58/2C-58-8.md) · 478 words
+- [N.J.S.A. 2C:58-8.1. Rules, regulations](2c-58/2C-58-8.1.md) · 37 words
+- [N.J.S.A. 2C:58-9. Certain convictions to be reported](2c-58/2C-58-9.md) · 56 words
+- [N.J.S.A. 2C:58-10. Incendiary or tracer ammunition](2c-58/2C-58-10.md) · 111 words
+- [N.J.S.A. 2C:58-12. Registration of assault firearms](2c-58/2C-58-12.md) · 751 words
+- [N.J.S.A. 2C:58-13. Transfer of assault firearm to another; rendering inoperable; voluntarily surrendering](2c-58/2C-58-13.md) · 244 words
+- [N.J.S.A. 2C:58-14. Annual report on assault firearms](2c-58/2C-58-14.md) · 82 words
+- [N.J.S.A. 2C:58-14.1. Voluntary surrender of certain firearm components](2c-58/2C-58-14.1.md) · 249 words
+- [N.J.S.A. 2C:58-15. Minor's access to a loaded firearm; penalty, conditions](2c-58/2C-58-15.md) · 143 words
+- [N.J.S.A. 2C:58-16. Retailer's written warnings; wholesaler's warning; violation, penalty](2c-58/2C-58-16.md) · 130 words
+- [N.J.S.A. 2C:58-17. "KeepSafe" program established](2c-58/2C-58-17.md) · 434 words
+- [N.J.S.A. 2C:58-18. Report on KeepSafe program](2c-58/2C-58-18.md) · 73 words
+- [N.J.S.A. 2C:58-19. Report of loss, theft of firearm within 36 hours; violations, penalties](2c-58/2C-58-19.md) · 113 words
+- [N.J.S.A. 2C:58-20. Short title](2c-58/2C-58-20.md) · 19 words
+- [N.J.S.A. 2C:58-21. Definitions relative to extreme risk protective orders](2c-58/2C-58-21.md) · 269 words
+- [N.J.S.A. 2C:58-22. Immunity from liability for law enforcement](2c-58/2C-58-22.md) · 117 words
+- [N.J.S.A. 2C:58-23. Filing of temporary extreme risk protection order](2c-58/2C-58-23.md) · 1,205 words
+- [N.J.S.A. 2C:58-24. Final extreme risk protective order](2c-58/2C-58-24.md) · 232 words
+- [N.J.S.A. 2C:58-25. Termination of final extreme risk protective order](2c-58/2C-58-25.md) · 201 words
+- [N.J.S.A. 2C:58-26. Surrender of firearms upon issuance of order](2c-58/2C-58-26.md) · 780 words
+- [N.J.S.A. 2C:58-27. Transfer, sale of surrendered firearms](2c-58/2C-58-27.md) · 105 words
+- [N.J.S.A. 2C:58-28. Destruction of firearms permitted](2c-58/2C-58-28.md) · 54 words
+- [N.J.S.A. 2C:58-29. Violations considered offense; contempt proceedings](2c-58/2C-58-29.md) · 78 words
+- [N.J.S.A. 2C:58-30. Electronic central registry](2c-58/2C-58-30.md) · 258 words
+- [N.J.S.A. 2C:58-31. Rules of Court](2c-58/2C-58-31.md) · 27 words
+- [N.J.S.A. 2C:58-32. Rules, regulations](2c-58/2C-58-32.md) · 40 words
+- [N.J.S.A. 2C:58-33. Attorney General, statutory cause of action, public nuisance violations, certain](2c-58/2C-58-33.md) · 345 words
+- [N.J.S.A. 2C:58-34. Definitions](2c-58/2C-58-34.md) · 467 words
+- [N.J.S.A. 2C:58-35. Gun industry member, engage in public nuisance, prohibited, consequences; reasonable controls](2c-58/2C-58-35.md) · 603 words
+- [N.J.S.A. 2C:58-36. Exemptions](2c-58/2C-58-36.md) · 30 words
+
+## New Jersey Code of Criminal Justice
+
+- [N.J.S.A. 2C:62-1. Support orders for willful nonsupport](2c-62/2C-62-1.md) · 643 words
+- [N.J.S.A. 2C:64-1. Property subject to forfeiture](2c-64/2C-64-1.md) · 543 words
+- [N.J.S.A. 2C:64-2. Forfeiture procedures; prima facie contraband](2c-64/2C-64-2.md) · 66 words
+- [N.J.S.A. 2C:64-3. Forfeiture procedures](2c-64/2C-64-3.md) · 945 words
+- [N.J.S.A. 2C:64-4. Seized property; evidentiary use](2c-64/2C-64-4.md) · 268 words
+- [N.J.S.A. 2C:64-5. Seized property; rights of owners and others holding interests](2c-64/2C-64-5.md) · 304 words
+- [N.J.S.A. 2C:64-6. Disposal of forfeited property](2c-64/2C-64-6.md) · 537 words
+- [N.J.S.A. 2C:64-7. Vesting of title in forfeited property](2c-64/2C-64-7.md) · 194 words
+- [N.J.S.A. 2C:64-8. Seized property; statute of limitations on claims](2c-64/2C-64-8.md) · 72 words
+- [N.J.S.A. 2C:64-9. Forfeited weapons with military value; donation to National Guard Militia Museum](2c-64/2C-64-9.md) · 49 words
+- [N.J.S.A. 2C:64-10. "Quarter" defined](2c-64/2C-64-10.md) · 39 words
+- [N.J.S.A. 2C:64-11. Report to Attorney General](2c-64/2C-64-11.md) · 736 words
+- [N.J.S.A. 2C:64-12. Responsibilities of Attorney General](2c-64/2C-64-12.md) · 98 words
+- [N.J.S.A. 2C:64-13. Notification to enforcement agency](2c-64/2C-64-13.md) · 118 words
+- [N.J.S.A. 2C:65-1. Procedure to be followed by law enforcement agencies when stolen property is taken into custody](2c-65/2C-65-1.md) · 78 words
+- [N.J.S.A. 2C:65-2. Release of stolen property prior to final determination of proceeding](2c-65/2C-65-2.md) · 276 words
+- [N.J.S.A. 2C:65-3. Disposition of stolen property after final determination of proceeding](2c-65/2C-65-3.md) · 169 words
+- [N.J.S.A. 2C:65-4. Disposition of documentary exhibits](2c-65/2C-65-4.md) · 55 words
+- [N.J.S.A. 2C:66-1. Attachment of deposited funds of suspected terrorists or their supporters](2c-66/2C-66-1.md) · 145 words
+- [N.J.S.A. 2C:66-2. Application by Attorney General](2c-66/2C-66-2.md) · 106 words
+- [N.J.S.A. 2C:66-3. Issuance of an order](2c-66/2C-66-3.md) · 201 words
+- [N.J.S.A. 2C:66-4. Duty of financial institutions](2c-66/2C-66-4.md) · 42 words
+- [N.J.S.A. 2C:66-5. Release of funds](2c-66/2C-66-5.md) · 217 words
+- [N.J.S.A. 2C:66-6. Disposition of funds](2c-66/2C-66-6.md) · 106 words
+- [N.J.S.A. 2C:66-7. Time limit](2c-66/2C-66-7.md) · 42 words
+- [N.J.S.A. 2C:66-8. Notice](2c-66/2C-66-8.md) · 40 words
+- [N.J.S.A. 2C:66-9. Rights and remedies of financial institution](2c-66/2C-66-9.md) · 101 words
+- [N.J.S.A. 2C:66-10. No liability for freezing funds](2c-66/2C-66-10.md) · 109 words
+- [N.J.S.A. 2C:66-11. Construction of act](2c-66/2C-66-11.md) · 39 words
+- [N.J.S.A. 2C:98-1. Construction](2c-98/2C-98-1.md) · 107 words
+- [N.J.S.A. 2C:98-2. Repealer](2c-98/2C-98-2.md) · 1,070 words
+- [N.J.S.A. 2C:98-3. Allocations](2c-98/2C-98-3.md) · 568 words
+- [N.J.S.A. 2C:98-4. Effective date](2c-98/2C-98-4.md) · 14 words
+- [N.J.S.A. 2C:104-1. Definitions](2c-104/2C-104-1.md) · 76 words
+- [N.J.S.A. 2C:104-2. Application for material witness order](2c-104/2C-104-2.md) · 238 words
+- [N.J.S.A. 2C:104-3. Order to appear](2c-104/2C-104-3.md) · 119 words
+- [N.J.S.A. 2C:104-4. Arrest with warrant](2c-104/2C-104-4.md) · 173 words
+- [N.J.S.A. 2C:104-5. Arrest without warrant](2c-104/2C-104-5.md) · 257 words
+- [N.J.S.A. 2C:104-6. Material witness hearing](2c-104/2C-104-6.md) · 205 words
+- [N.J.S.A. 2C:104-7. Conditions of release; confinement](2c-104/2C-104-7.md) · 162 words
+- [N.J.S.A. 2C:104-8. Deposition](2c-104/2C-104-8.md) · 58 words
+- [N.J.S.A. 2C:104-9. Orders appealable](2c-104/2C-104-9.md) · 35 words
+
+## Open Public Meetings Act
+
+- [N.J.S.A. 10:4-6. "Senator Byron M. Baer Open Public Meetings Act."](10-4/10-4-6.md) · 20 words
+- [N.J.S.A. 10:4-7. Legislative findings and declaration](10-4/10-4-7.md) · 386 words
+- [N.J.S.A. 10:4-8. Definitions](10-4/10-4-8.md) · 553 words
+- [N.J.S.A. 10:4-9. Meeting of public body; adequate notice to public; necessity; exceptions](10-4/10-4-9.md) · 246 words
+- [N.J.S.A. 10:4-9.1. Electronic notice of meeting of public body; terms defined](10-4/10-4-9.1.md) · 114 words
+- [N.J.S.A. 10:4-9.2. Construction of act](10-4/10-4-9.2.md) · 54 words
+- [N.J.S.A. 10:4-9.3. Conduct of public meetings during periods of emergency](10-4/10-4-9.3.md) · 342 words
+- [N.J.S.A. 10:4-10. Statement in minutes of meeting on adequate notice](10-4/10-4-10.md) · 229 words
+- [N.J.S.A. 10:4-11. Failure to invite portion of members to circumvent provisions of act; prohibition](10-4/10-4-11.md) · 27 words
+- [N.J.S.A. 10:4-12. Meetings open to public; exceptions](10-4/10-4-12.md) · 617 words
+- [N.J.S.A. 10:4-13. Exclusion of public; resolution; adoption; contents](10-4/10-4-13.md) · 80 words
+- [N.J.S.A. 10:4-14. Minutes of meetings; availability to public](10-4/10-4-14.md) · 70 words
+- [N.J.S.A. 10:4-15. Proceeding in lieu of prerogative writ to void action at nonconforming meeting; parties; limitation; corrective or remedial action](10-4/10-4-15.md) · 218 words
+- [N.J.S.A. 10:4-16. Injunctive orders or other remedies to insure compliance](10-4/10-4-16.md) · 53 words
+- [N.J.S.A. 10:4-17. Penalty; enforcement](10-4/10-4-17.md) · 165 words
+- [N.J.S.A. 10:4-18. Schedule of regular meetings of public body; publicity; revision; procedure](10-4/10-4-18.md) · 158 words
+- [N.J.S.A. 10:4-19. Requests for notices of meetings; annual renewal](10-4/10-4-19.md) · 168 words
+- [N.J.S.A. 10:4-20. Severability](10-4/10-4-20.md) · 49 words
+- [N.J.S.A. 10:4-21. Liberal construction](10-4/10-4-21.md) · 25 words
+
+## Law Against Discrimination
+
+- [N.J.S.A. 10:5-1. Short title](10-5/10-5-1.md) · 9 words
+- [N.J.S.A. 10:5-2. Police power, enactment deemed exercise of](10-5/10-5-2.md) · 46 words
+- [N.J.S.A. 10:5-2.1. Other laws unaffected](10-5/10-5-2.1.md) · 224 words
+- [N.J.S.A. 10:5-3. Findings, declarations](10-5/10-5-3.md) · 392 words
+- [N.J.S.A. 10:5-3.1. Findings, declarations relative to discrimination based on pregnancy, childbirth, related medical conditions](10-5/10-5-3.1.md) · 155 words
+- [N.J.S.A. 10:5-4. Obtaining employment and privileges without discrimination; civil right](10-5/10-5-4.md) · 126 words
+- [N.J.S.A. 10:5-4.1. Construction of act](10-5/10-5-4.1.md) · 118 words
+- [N.J.S.A. 10:5-5. Definitions relative to discrimination](10-5/10-5-5.md) · 3,275 words
+- [N.J.S.A. 10:5-5.1. Division to be known as "Division on Civil Rights"](10-5/10-5-5.1.md) · 13 words
+- [N.J.S.A. 10:5-6. Division on Civil Rights created; powers](10-5/10-5-6.md) · 187 words
+- [N.J.S.A. 10:5-7. Composition of division; commission; membership; appointment; term; vacancies; compensation](10-5/10-5-7.md) · 153 words
+- [N.J.S.A. 10:5-8. Attorney General's powers and duties](10-5/10-5-8.md) · 725 words
+- [N.J.S.A. 10:5-8.1. Preparation of statement by Attorney General](10-5/10-5-8.1.md) · 97 words
+- [N.J.S.A. 10:5-8.2. Investigation, enforcement actions, communications privileged](10-5/10-5-8.2.md) · 238 words
+- [N.J.S.A. 10:5-9.1. Enforcement of laws against discrimination in public housing and real property](10-5/10-5-9.1.md) · 125 words
+- [N.J.S.A. 10:5-9.2. Division on Civil Rights qualified as "certified agency."](10-5/10-5-9.2.md) · 100 words
+- [N.J.S.A. 10:5-10. Commission's powers and duties; local commissions](10-5/10-5-10.md) · 194 words
+- [N.J.S.A. 10:5-11. Evidence in obedience to summons; immunity of witnesses](10-5/10-5-11.md) · 167 words
+- [N.J.S.A. 10:5-12. Unlawful employment practices, discrimination](10-5/10-5-12.md) · 6,605 words
+- [N.J.S.A. 10:5-12.1. Reinstatement, back pay](10-5/10-5-12.1.md) · 154 words
+- [N.J.S.A. 10:5-12.2. Unlawful discrimination against Medicaid applicants, recipients of public assistance](10-5/10-5-12.2.md) · 581 words
+- [N.J.S.A. 10:5-12.3. Report of admission denial](10-5/10-5-12.3.md) · 52 words
+- [N.J.S.A. 10:5-12.4. Failure to use barrier free housing standards, unlawful discrimination](10-5/10-5-12.4.md) · 224 words
+- [N.J.S.A. 10:5-12.5. Regulation of land use, housing, unlawful discrimination](10-5/10-5-12.5.md) · 161 words
+- [N.J.S.A. 10:5-12.6. Liability imposed on employers who discharge, discriminate against employee who displays the American flag](10-5/10-5-12.6.md) · 120 words
+- [N.J.S.A. 10:5-12.7. Certain waivers in employment contract deemed against public policy and unenforceable](10-5/10-5-12.7.md) · 85 words
+- [N.J.S.A. 10:5-12.8. Certain provisions in employment contract, settlement agreement deemed against public policy and unenforceable](10-5/10-5-12.8.md) · 230 words
+- [N.J.S.A. 10:5-12.9. Liability for enforcing, attempting to enforce provision deemed against public policy, unenforceable](10-5/10-5-12.9.md) · 35 words
+- [N.J.S.A. 10:5-12.10. Retaliatory actions prohibited](10-5/10-5-12.10.md) · 65 words
+- [N.J.S.A. 10:5-12.11. Grievances, actions](10-5/10-5-12.11.md) · 88 words
+- [N.J.S.A. 10:5-12.12. Unlawful employment practice; member of protected class](10-5/10-5-12.12.md) · 111 words
+- [N.J.S.A. 10:5-13. Filing complaints, prosecution; jury trial; remedies; damages](10-5/10-5-13.md) · 813 words
+- [N.J.S.A. 10:5-14. Investigation of complaint; Attorney General's duties](10-5/10-5-14.md) · 138 words
+- [N.J.S.A. 10:5-14.1. Enforcement of act; summary proceedings; injunction](10-5/10-5-14.1.md) · 135 words
+- [N.J.S.A. 10:5-14.1a. Penalties; disposition](10-5/10-5-14.1a.md) · 224 words
+- [N.J.S.A. 10:5-14.2. Counties and municipalities over 200,000; office of civil rights; creation and establishment; officers; organization; powers](10-5/10-5-14.2.md) · 198 words
+- [N.J.S.A. 10:5-14.3. Delegation of powers by Attorney General; review of findings and conclusions](10-5/10-5-14.3.md) · 199 words
+- [N.J.S.A. 10:5-15. Notice requiring respondent to answer charges; place of hearing](10-5/10-5-15.md) · 127 words
+- [N.J.S.A. 10:5-16. Practice, procedure, remedies](10-5/10-5-16.md) · 293 words
+- [N.J.S.A. 10:5-17. Findings and conclusions of director; actions; remedies or dismissal](10-5/10-5-17.md) · 445 words
+- [N.J.S.A. 10:5-18. Rules of practice; limitations](10-5/10-5-18.md) · 49 words
+- [N.J.S.A. 10:5-19. Enforcement of orders](10-5/10-5-19.md) · 54 words
+- [N.J.S.A. 10:5-21. Appeals](10-5/10-5-21.md) · 29 words
+- [N.J.S.A. 10:5-24. Transcript of hearing](10-5/10-5-24.md) · 15 words
+- [N.J.S.A. 10:5-25. Attorney for division; compensation](10-5/10-5-25.md) · 45 words
+- [N.J.S.A. 10:5-26. Resisting or impeding performance of duties; violation of orders; punishment](10-5/10-5-26.md) · 88 words
+- [N.J.S.A. 10:5-27. Construction of act; other laws not affected; exception; other remedies](10-5/10-5-27.md) · 208 words
+- [N.J.S.A. 10:5-27.1. Attorney fees](10-5/10-5-27.1.md) · 179 words
+- [N.J.S.A. 10:5-28. Partial invalidity](10-5/10-5-28.md) · 53 words
+- [N.J.S.A. 10:5-29. Person with a disability; accompaniment by service or guide dog; use of public facilities; liabilities](10-5/10-5-29.md) · 142 words
+- [N.J.S.A. 10:5-29.1. Person with a disability; unlawful employment practice](10-5/10-5-29.1.md) · 73 words
+- [N.J.S.A. 10:5-29.2. Housing accommodations](10-5/10-5-29.2.md) · 213 words
+- [N.J.S.A. 10:5-29.3. Service, guide dog trainer; access to public facilities; responsibilities](10-5/10-5-29.3.md) · 49 words
+- [N.J.S.A. 10:5-29.4. Right-of-way for person accompanied by or instructing a guide dog](10-5/10-5-29.4.md) · 45 words
+- [N.J.S.A. 10:5-29.5. Violations, misrepresentation, interference with disabled persons, guide or service dogs; fine](10-5/10-5-29.5.md) · 114 words
+- [N.J.S.A. 10:5-29.6. Rights and privileges relative to service dogs](10-5/10-5-29.6.md) · 72 words
+- [N.J.S.A. 10:5-29.7. Definitions relative to access for certain working dogs](10-5/10-5-29.7.md) · 92 words
+- [N.J.S.A. 10:5-29.8. Law enforcement, emergency service workers with working dog entitled to full access](10-5/10-5-29.8.md) · 165 words
+- [N.J.S.A. 10:5-29.9. Possessors of working dog, certain, entitlement to housing, business accommodations](10-5/10-5-29.9.md) · 173 words
+- [N.J.S.A. 10:5-29.10. Violations; fine](10-5/10-5-29.10.md) · 21 words
+- [N.J.S.A. 10:5-29.11. Civil penalty concerning person with a disability accompanied by guide or service dogs; complaint, action with Division on Civil Rights](10-5/10-5-29.11.md) · 399 words
+- [N.J.S.A. 10:5-30. Administration and enforcement](10-5/10-5-30.md) · 40 words
+- [N.J.S.A. 10:5-31. Definitions](10-5/10-5-31.md) · 152 words
+- [N.J.S.A. 10:5-32. Public works contract not awarded without agreement and guarantee of equal opportunity](10-5/10-5-32.md) · 88 words
+- [N.J.S.A. 10:5-33. Contents of bid specs, contract provisions](10-5/10-5-33.md) · 409 words
+- [N.J.S.A. 10:5-34. Affirmative action program, submission to State Treasurer; fee; approval](10-5/10-5-34.md) · 170 words
+- [N.J.S.A. 10:5-35. Failure to include affirmative action program; nullity of contract; violations; fine](10-5/10-5-35.md) · 157 words
+- [N.J.S.A. 10:5-36. State treasurer; enforcement; powers](10-5/10-5-36.md) · 457 words
+- [N.J.S.A. 10:5-37. Costs of project; inclusion of expenses furthering equal employment opportunities](10-5/10-5-37.md) · 103 words
+- [N.J.S.A. 10:5-38. Persons entitled to bring enforcement actions](10-5/10-5-38.md) · 61 words
+- [N.J.S.A. 10:5-39. Definitions](10-5/10-5-39.md) · 301 words
+- [N.J.S.A. 10:5-40. Equal employment opportunities for veterans](10-5/10-5-40.md) · 74 words
+- [N.J.S.A. 10:5-41. Affirmative action program for veterans; investigations](10-5/10-5-41.md) · 38 words
+- [N.J.S.A. 10:5-42. Penalties](10-5/10-5-42.md) · 30 words
+- [N.J.S.A. 10:5-43. Short title](10-5/10-5-43.md) · 20 words
+- [N.J.S.A. 10:5-44. Findings, declarations relative to genetic information](10-5/10-5-44.md) · 222 words
+- [N.J.S.A. 10:5-45. Informed consent required to obtain genetic information](10-5/10-5-45.md) · 215 words
+- [N.J.S.A. 10:5-46. Authorization to retain genetic information](10-5/10-5-46.md) · 391 words
+- [N.J.S.A. 10:5-47. Conditions for disclosure of genetic information](10-5/10-5-47.md) · 279 words
+- [N.J.S.A. 10:5-48. Notice to persons receiving genetic testing](10-5/10-5-48.md) · 221 words
+- [N.J.S.A. 10:5-49. Violations, penalties for unlawful disclosure of genetic information](10-5/10-5-49.md) · 115 words
+- [N.J.S.A. 10:5-50. Discrimination in housing for certain offenses; violations, fines, penalties](10-5/10-5-50.md) · 475 words
+
+## New Jersey Civil Rights Act
+
+- [N.J.S.A. 10:6-1. Short title](10-6/10-6-1.md) · 17 words
+- [N.J.S.A. 10:6-2. Actions permitted under the "New Jersey Civil Rights Act."](10-6/10-6-2.md) · 620 words
+
+## Freedom of Reproductive Choice Act
+
+- [N.J.S.A. 10:7-1. Findings and declarations](10-7/10-7-1.md) · 787 words
+- [N.J.S.A. 10:7-2. Reproductive choice rights](10-7/10-7-2.md) · 194 words
+
+## Environmental justice law
+
+- [N.J.S.A. 13:1D-157. Findings, declarations relative to impact of pollution on overburdened communities](13-1d/13-1D-157.md) · 293 words
+- [N.J.S.A. 13:1D-158. Definitions relative to impact of pollution on overburdened communities](13-1d/13-1D-158.md) · 669 words
+- [N.J.S.A. 13:1D-159. List of overburdened communities on website](13-1d/13-1D-159.md) · 68 words
+- [N.J.S.A. 13:1D-160. Requirements for permit applicants](13-1d/13-1D-160.md) · 1,356 words
+- [N.J.S.A. 13:1D-161. Rules, regulations](13-1d/13-1D-161.md) · 49 words
+
+## Single-use plastic and paper bag law
+
+- [N.J.S.A. 13:1E-99.126. Findings, declarations relative to certain single-use products](13-1e/13-1E-99.126.md) · 610 words
+- [N.J.S.A. 13:1E-99.127. Definitions relative to certain single-use products](13-1e/13-1E-99.127.md) · 583 words
+- [N.J.S.A. 13:1E-99.128. Dispensing of single-use plastic carryout bags prohibited](13-1e/13-1E-99.128.md) · 243 words
+- [N.J.S.A. 13:1E-99.129. Dispensing of polystyrene form food service products prohibited](13-1e/13-1E-99.129.md) · 459 words
+- [N.J.S.A. 13:1E-99.130. Dispensing of single-use plastic straws](13-1e/13-1E-99.130.md) · 292 words
+- [N.J.S.A. 13:1E-99.131. Violations, penalties](13-1e/13-1E-99.131.md) · 313 words
+- [N.J.S.A. 13:1E-99.132. Plastics Advisory Council](13-1e/13-1E-99.132.md) · 634 words
+- [N.J.S.A. 13:1E-99.133. Program to assist businesses with compliance](13-1e/13-1E-99.133.md) · 213 words
+- [N.J.S.A. 13:1E-99.134. Rules, regulations](13-1e/13-1E-99.134.md) · 31 words
+- [N.J.S.A. 13:1E-99.134a. Definitions](13-1e/13-1E-99.134a.md) · 424 words
+- [N.J.S.A. 13:1E-99.134b. Single-use utensils, condiments prohibited, full-service restaurants, parameters, exceptions](13-1e/13-1E-99.134b.md) · 577 words
+- [N.J.S.A. 13:1E-99.134c. Violation against single-use utensil, condiment prohibition, penalties, exceptions](13-1e/13-1E-99.134c.md) · 417 words
+- [N.J.S.A. 13:1E-99.134d. Education campaign, benefits of reducing single-use utensils, condiments](13-1e/13-1E-99.134d.md) · 56 words
+- [N.J.S.A. 13:1E-99.134e. Superseding State regulation of single-use utensils, condiments, over municipality, county](13-1e/13-1E-99.134e.md) · 83 words
+- [N.J.S.A. 13:1E-99.135. Definitions](13-1e/13-1E-99.135.md) · 808 words
+- [N.J.S.A. 13:1E-99.136. Calculation of postconsumer recycled content](13-1e/13-1E-99.136.md) · 268 words
+- [N.J.S.A. 13:1E-99.137. Rigid plastic containers, percentage of postconsumer recycled content increase; certain exemptions](13-1e/13-1E-99.137.md) · 345 words
+- [N.J.S.A. 13:1E-99.138. Plastic beverage containers, percentage of postconsumer recycled content increase](13-1e/13-1E-99.138.md) · 151 words
+- [N.J.S.A. 13:1E-99.139. Glass containers, percentage of postconsumer recycled content increase](13-1e/13-1E-99.139.md) · 124 words
+- [N.J.S.A. 13:1E-99.140. Paper carryout bags, percentage of postconsumer recycled content increase](13-1e/13-1E-99.140.md) · 64 words
+
+## Garden State Preservation Trust Act (Green Acres, farmland, open space)
+
+- [N.J.S.A. 13:8C-1. Short title](13-8c/13-8C-1.md) · 22 words
+- [N.J.S.A. 13:8C-2. Findings, declarations relative to open space, farmland, and historic preservation](13-8c/13-8C-2.md) · 813 words
+- [N.J.S.A. 13:8C-3. Definitions relative to open space, farmland, and historical preservation](13-8c/13-8C-3.md) · 2,015 words
+- [N.J.S.A. 13:8C-4. "Garden State Preservation Trust"](13-8c/13-8C-4.md) · 1,313 words
+- [N.J.S.A. 13:8C-5. Purpose of trust](13-8c/13-8C-5.md) · 96 words
+- [N.J.S.A. 13:8C-6. Powers of trust](13-8c/13-8C-6.md) · 750 words
+- [N.J.S.A. 13:8C-7. Powers of trust to issue bonds, notes, other obligations](13-8c/13-8C-7.md) · 1,684 words
+- [N.J.S.A. 13:8C-8. Powers of trust to secure payment of bonds, notes, other obligations](13-8c/13-8C-8.md) · 853 words
+- [N.J.S.A. 13:8C-9. Pledges made by the trust](13-8c/13-8C-9.md) · 126 words
+- [N.J.S.A. 13:8C-10. Immunity from personal liability](13-8c/13-8C-10.md) · 38 words
+- [N.J.S.A. 13:8C-11. Establishment of reserves, funds, accounts](13-8c/13-8C-11.md) · 45 words
+- [N.J.S.A. 13:8C-12. Pledge, covenant of State](13-8c/13-8C-12.md) · 222 words
+- [N.J.S.A. 13:8C-13. Investment of moneys, funds in the trust](13-8c/13-8C-13.md) · 106 words
+- [N.J.S.A. 13:8C-14. Property of trust declared public](13-8c/13-8C-14.md) · 140 words
+- [N.J.S.A. 13:8C-15. Annual fiscal report to Governor, Legislature; audits](13-8c/13-8C-15.md) · 220 words
+- [N.J.S.A. 13:8C-16. Services rendered to trust](13-8c/13-8C-16.md) · 76 words
+- [N.J.S.A. 13:8C-17. "Garden State Preservation Trust Fund Account"](13-8c/13-8C-17.md) · 601 words
+- [N.J.S.A. 13:8C-18. Transfers for deposit to preservation trust funds](13-8c/13-8C-18.md) · 1,015 words
+- [N.J.S.A. 13:8C-18.1. Allocation of amount exceeding $1,000,000,000](13-8c/13-8C-18.1.md) · 165 words
+- [N.J.S.A. 13:8C-19. "Garden State Green Acres Preservation Trust Fund."](13-8c/13-8C-19.md) · 397 words
+- [N.J.S.A. 13:8C-20. "Garden State Farmland Preservation Trust Fund."](13-8c/13-8C-20.md) · 294 words
+- [N.J.S.A. 13:8C-21. "Garden State Historic Preservation Trust Fund."](13-8c/13-8C-21.md) · 297 words
+- [N.J.S.A. 13:8C-22. Audits by State Auditor](13-8c/13-8C-22.md) · 268 words
+- [N.J.S.A. 13:8C-23. Submission of recommendations, requests for funding](13-8c/13-8C-23.md) · 2,205 words
+- [N.J.S.A. 13:8C-24. Office of Green Acres established](13-8c/13-8C-24.md) · 1,083 words
+- [N.J.S.A. 13:8C-25. Biennial progress report to Governor, Legislature by the trust](13-8c/13-8C-25.md) · 736 words
+- [N.J.S.A. 13:8C-25.1. Submission of Open Space Master Plan](13-8c/13-8C-25.1.md) · 208 words
+- [N.J.S.A. 13:8C-26. Allocation of funds appropriated; conditions](13-8c/13-8C-26.md) · 2,007 words
+- [N.J.S.A. 13:8C-27. Grants, loans to local government unit; conditions](13-8c/13-8C-27.md) · 953 words
+- [N.J.S.A. 13:8C-27.1. Definitions relative to completely inclusive playgrounds](13-8c/13-8C-27.1.md) · 520 words
+- [N.J.S.A. 13:8C-28. Use of power of eminent domain](13-8c/13-8C-28.md) · 104 words
+- [N.J.S.A. 13:8C-29. Payments to municipalities in lieu of taxes for lands acquired using dedicated money](13-8c/13-8C-29.md) · 780 words
+- [N.J.S.A. 13:8C-30. Payments to municipalities in lieu of taxes for lands acquired using other than dedicated money](13-8c/13-8C-30.md) · 515 words
+- [N.J.S.A. 13:8C-31. Use of lands acquired, developed by State using dedicated money](13-8c/13-8C-31.md) · 167 words
+- [N.J.S.A. 13:8C-32. Use of lands acquired, developed by local government unit, tax exempt nonprofit organization using dedicated money; exceptions](13-8c/13-8C-32.md) · 725 words
+- [N.J.S.A. 13:8C-33. Permissible actions by local government unit for other lands](13-8c/13-8C-33.md) · 257 words
+- [N.J.S.A. 13:8C-34. Conveyance of land by local government unit, conditions](13-8c/13-8C-34.md) · 175 words
+- [N.J.S.A. 13:8C-35. Conveyance of land acquired using dedicated money by State, county, local government unit, restrictions](13-8c/13-8C-35.md) · 137 words
+- [N.J.S.A. 13:8C-36. Operation, maintenance of lands](13-8c/13-8C-36.md) · 99 words
+- [N.J.S.A. 13:8C-37. Use of funds appropriated for farmland preservation](13-8c/13-8C-37.md) · 616 words
+- [N.J.S.A. 13:8C-38. Acquisitions, grants with respect to farmland preservation](13-8c/13-8C-38.md) · 1,610 words
+- [N.J.S.A. 13:8C-38.1. Solicitation of development easements, fee simple interests in farmland](13-8c/13-8C-38.1.md) · 183 words
+- [N.J.S.A. 13:8C-38.2. Report of farms preserved through receipt of grants](13-8c/13-8C-38.2.md) · 236 words
+- [N.J.S.A. 13:8C-39. Grant to qualifying tax exempt nonprofit organization for farmland](13-8c/13-8C-39.md) · 610 words
+- [N.J.S.A. 13:8C-40. Acquisition, permanent retirement of development easements on farmland](13-8c/13-8C-40.md) · 117 words
+- [N.J.S.A. 13:8C-40.1. Property acquired for farmland preservation of historic buildings, structures; terms defined](13-8c/13-8C-40.1.md) · 399 words
+- [N.J.S.A. 13:8C-40.2. Demolishing of historic building, structure prohibited, terms defined](13-8c/13-8C-40.2.md) · 357 words
+- [N.J.S.A. 13:8C-41. Use of moneys appropriated to New Jersey Historic Trust](13-8c/13-8C-41.md) · 625 words
+- [N.J.S.A. 13:8C-42. Rules, regulations; contracts; study of utility easements](13-8c/13-8C-42.md) · 611 words
+- [N.J.S.A. 13:8C-43. Short title](13-8c/13-8C-43.md) · 16 words
+- [N.J.S.A. 13:8C-44. Findings, declarations relative to the "Preserve New Jersey Act."](13-8c/13-8C-44.md) · 797 words
+- [N.J.S.A. 13:8C-45. Definitions relative to the "Preserve New Jersey Act."](13-8c/13-8C-45.md) · 1,432 words
+- [N.J.S.A. 13:8C-46. "Preserve New Jersey Fund Account."](13-8c/13-8C-46.md) · 627 words
+- [N.J.S.A. 13:8C-47. Deposit of amount credited](13-8c/13-8C-47.md) · 226 words
+- [N.J.S.A. 13:8C-47.1. Allocation of Preserve New Jersey Fund Account](13-8c/13-8C-47.1.md) · 390 words
+- [N.J.S.A. 13:8C-48. "Preserve New Jersey Green Acres Fund."](13-8c/13-8C-48.md) · 1,920 words
+- [N.J.S.A. 13:8C-48.1. Allocation of repayments](13-8c/13-8C-48.1.md) · 99 words
+- [N.J.S.A. 13:8C-49. "Preserve New Jersey Blue Acres Fund."](13-8c/13-8C-49.md) · 726 words
+- [N.J.S.A. 13:8C-50. "Preserve New Jersey Farmland Preservation Fund," rules, regulations](13-8c/13-8C-50.md) · 1,296 words
+- [N.J.S.A. 13:8C-50.1. Owner, operator, lessee, permanently preserved farmland, management, farmland stewardship wildlife fencing grant committee, eligibility; rules, regulations](13-8c/13-8C-50.1.md) · 199 words
+- [N.J.S.A. 13:8C-51. "Preserve New Jersey Historic Preservation Fund."](13-8c/13-8C-51.md) · 462 words
+- [N.J.S.A. 13:8C-52. Use of grant by qualifying entity](13-8c/13-8C-52.md) · 171 words
+- [N.J.S.A. 13:8C-53. Required usage of land acquired](13-8c/13-8C-53.md) · 70 words
+- [N.J.S.A. 13:8C-53.1. Violations; permitted actions by commissioner](13-8c/13-8C-53.1.md) · 1,287 words
+- [N.J.S.A. 13:8C-53a. Municipally owned, operated water utility, authority, well, drinking water, treatment equipment, facilities, lands acquired, developed, recreation, conservation purposes](13-8c/13-8C-53a.md) · 497 words
+- [N.J.S.A. 13:8C-54. Operation, maintenance of land acquired, developed](13-8c/13-8C-54.md) · 99 words
+- [N.J.S.A. 13:8C-55. Submission of list of projects recommended to receive funding](13-8c/13-8C-55.md) · 215 words
+- [N.J.S.A. 13:8C-56. Report to Governor, Legislature](13-8c/13-8C-56.md) · 838 words
+- [N.J.S.A. 13:8C-57. Rules, regulations](13-8c/13-8C-57.md) · 167 words
+- [N.J.S.A. 13:8C-58. Findings, declarations](13-8c/13-8C-58.md) · 533 words
+- [N.J.S.A. 13:8C-59. Definitions relative to acquisition of land for recreation, conservation purposes](13-8c/13-8C-59.md) · 50 words
+- [N.J.S.A. 13:8C-60. Certain covenants deemed void](13-8c/13-8C-60.md) · 305 words
+
+## Freshwater Wetlands Protection Act
+
+- [N.J.S.A. 13:9B-1. Short title](13-9b/13-9B-1.md) · 15 words
+- [N.J.S.A. 13:9B-2. Findings, declarations](13-9b/13-9B-2.md) · 357 words
+- [N.J.S.A. 13:9B-3. Definitions](13-9b/13-9B-3.md) · 415 words
+- [N.J.S.A. 13:9B-4. Exemptions from permit, transition area requirements](13-9b/13-9B-4.md) · 769 words
+- [N.J.S.A. 13:9B-5. Permit process](13-9b/13-9B-5.md) · 455 words
+- [N.J.S.A. 13:9B-5.1. Regulation of freshwater wetlands area](13-9b/13-9B-5.1.md) · 87 words
+- [N.J.S.A. 13:9B-6. Meadowlands, Pinelands exemptions](13-9b/13-9B-6.md) · 186 words
+- [N.J.S.A. 13:9B-7. Classification system](13-9b/13-9B-7.md) · 406 words
+- [N.J.S.A. 13:9B-8. Letter of interpretation](13-9b/13-9B-8.md) · 554 words
+- [N.J.S.A. 13:9B-9. Permit application; conditions for issuance](13-9b/13-9B-9.md) · 777 words
+- [N.J.S.A. 13:9B-10. Rebuttable presumption](13-9b/13-9B-10.md) · 366 words
+- [N.J.S.A. 13:9B-11. Determination of public interest](13-9b/13-9B-11.md) · 172 words
+- [N.J.S.A. 13:9B-12. Accessibility to approved site](13-9b/13-9B-12.md) · 43 words
+- [N.J.S.A. 13:9B-13. Mitigation of adverse environmental impacts](13-9b/13-9B-13.md) · 421 words
+- [N.J.S.A. 13:9B-13.1. Permit not required for certain restoration work on manmade drainage ditch](13-9b/13-9B-13.1.md) · 96 words
+- [N.J.S.A. 13:9B-14. Wetlands Mitigation Bank; council membership](13-9b/13-9B-14.md) · 437 words
+- [N.J.S.A. 13:9B-15. Powers of Wetlands Mitigation Council](13-9b/13-9B-15.md) · 265 words
+- [N.J.S.A. 13:9B-16. Transition areas](13-9b/13-9B-16.md) · 190 words
+- [N.J.S.A. 13:9B-17. Prohibited activities](13-9b/13-9B-17.md) · 501 words
+- [N.J.S.A. 13:9B-18. Transition area waivers](13-9b/13-9B-18.md) · 598 words
+- [N.J.S.A. 13:9B-19. Consideration for tax purposes](13-9b/13-9B-19.md) · 47 words
+- [N.J.S.A. 13:9B-20. Administrative hearing](13-9b/13-9B-20.md) · 143 words
+- [N.J.S.A. 13:9B-21. Remedies for violations](13-9b/13-9B-21.md) · 1,984 words
+- [N.J.S.A. 13:9B-22. Taking without just compensation](13-9b/13-9B-22.md) · 154 words
+- [N.J.S.A. 13:9B-23. General permits](13-9b/13-9B-23.md) · 1,149 words
+- [N.J.S.A. 13:9B-24. Temporary emergency permit](13-9b/13-9B-24.md) · 281 words
+- [N.J.S.A. 13:9B-25. Rules, regulations](13-9b/13-9B-25.md) · 199 words
+- [N.J.S.A. 13:9B-26. Distribution of National Wetlands Inventory maps](13-9b/13-9B-26.md) · 112 words
+- [N.J.S.A. 13:9B-27. Assumption of permit jurisdiction](13-9b/13-9B-27.md) · 209 words
+- [N.J.S.A. 13:9B-28. Public education program](13-9b/13-9B-28.md) · 32 words
+- [N.J.S.A. 13:9B-29. Report](13-9b/13-9B-29.md) · 134 words
+- [N.J.S.A. 13:9B-30. Local regulation preempted](13-9b/13-9B-30.md) · 171 words
+
+## School funding (School Funding Reform Act and related)
+
+- [N.J.S.A. 18A:7F-4.1. Findings, declarations relative to core curriculum content standards and cross-content workplace readiness standards](18a-7f/18A-7F-4.1.md) · 147 words
+- [N.J.S.A. 18A:7F-4.2. Adoption of core curriculum content standards for technology](18a-7f/18A-7F-4.2.md) · 186 words
+- [N.J.S.A. 18A:7F-4.3. Information relative to organ donation given to students in grades 9 through 12](18a-7f/18A-7F-4.3.md) · 317 words
+- [N.J.S.A. 18A:7F-4.4. New Jersey Student Learning Standards, information literacy; definition](18a-7f/18A-7F-4.4.md) · 198 words
+- [N.J.S.A. 18A:7F-4.5. Committee, established, standards, review](18a-7f/18A-7F-4.5.md) · 57 words
+- [N.J.S.A. 18A:7F-4.6. Public hearings, comment](18a-7f/18A-7F-4.6.md) · 76 words
+- [N.J.S.A. 18A:7F-4.7. Effective date; adopted standards, concurrent](18a-7f/18A-7F-4.7.md) · 49 words
+- [N.J.S.A. 18A:7F-5. Notification of districts of aid payable; budget submissions](18a-7f/18A-7F-5.md) · 2,476 words
+- [N.J.S.A. 18A:7F-5.2. Sale, lease-back of textbooks; funds classification](18a-7f/18A-7F-5.2.md) · 92 words
+- [N.J.S.A. 18A:7F-5.3. Additional supporting documents for budget submissions relative to certain school employees](18a-7f/18A-7F-5.3.md) · 320 words
+- [N.J.S.A. 18A:7F-5.4. Submission of temporary budget for the school year](18a-7f/18A-7F-5.4.md) · 133 words
+- [N.J.S.A. 18A:7F-5.5. Proposals for additional funds](18a-7f/18A-7F-5.5.md) · 111 words
+- [N.J.S.A. 18A:7F-5.6. Recertification of sums to be raised](18a-7f/18A-7F-5.6.md) · 110 words
+- [N.J.S.A. 18A:7F-5.7. Actions deemed necessary for taxation purposes](18a-7f/18A-7F-5.7.md) · 105 words
+- [N.J.S.A. 18A:7F-5c. Adjustments to school budget calendar, notification of nontenured personnel](18a-7f/18A-7F-5c.md) · 52 words
+- [N.J.S.A. 18A:7F-5d. Required local share](18a-7f/18A-7F-5d.md) · 87 words
+- [N.J.S.A. 18A:7F-6. Approval of budget by commissioner](18a-7f/18A-7F-6.md) · 588 words
+- [N.J.S.A. 18A:7F-7. Undesignated general fund balances, use, limits](18a-7f/18A-7F-7.md) · 617 words
+- [N.J.S.A. 18A:7F-7.1. Increase in certain fund balance by school district](18a-7f/18A-7F-7.1.md) · 49 words
+- [N.J.S.A. 18A:7F-8. Payments to school district by State Treasurer, dates](18a-7f/18A-7F-8.md) · 255 words
+- [N.J.S.A. 18A:7F-9. Receipt of State aid by school district; conditions](18a-7f/18A-7F-9.md) · 2,159 words
+- [N.J.S.A. 18A:7F-24. Submission of budget for educational programs in State facilities](18a-7f/18A-7F-24.md) · 179 words
+- [N.J.S.A. 18A:7F-32. Adjustment of State aid calculations in regional districts](18a-7f/18A-7F-32.md) · 292 words
+- [N.J.S.A. 18A:7F-33. Annual filing of district report with commissioner](18a-7f/18A-7F-33.md) · 180 words
+- [N.J.S.A. 18A:7F-34. Rules, regulations](18a-7f/18A-7F-34.md) · 29 words
+- [N.J.S.A. 18A:7F-37. Definitions relative to property tax levy cap concerning school districts](18a-7f/18A-7F-37.md) · 161 words
+- [N.J.S.A. 18A:7F-38. School district budget increase limited](18a-7f/18A-7F-38.md) · 887 words
+- [N.J.S.A. 18A:7F-39. Proposal submission required to increase adjusted tax levy, certain circumstances](18a-7f/18A-7F-39.md) · 608 words
+- [N.J.S.A. 18A:7F-41. Supplementation of accounts, establishment of reserve accounts by board of education or board of school estimate](18a-7f/18A-7F-41.md) · 785 words
+- [N.J.S.A. 18A:7F-42. Rules, regulations](18a-7f/18A-7F-42.md) · 199 words
+- [N.J.S.A. 18A:7F-43. Short title](18a-7f/18A-7F-43.md) · 18 words
+- [N.J.S.A. 18A:7F-44. Findings, declarations relative to school funding reforms](18a-7f/18A-7F-44.md) · 1,330 words
+- [N.J.S.A. 18A:7F-45. Definitions relative to school funding reform](18a-7f/18A-7F-45.md) · 1,445 words
+- [N.J.S.A. 18A:7F-46. Review, update of core curriculum content standards; Educational Adequacy Report, development of T & E standards](18a-7f/18A-7F-46.md) · 368 words
+- [N.J.S.A. 18A:7F-48. Calculation of equalization aid](18a-7f/18A-7F-48.md) · 80 words
+- [N.J.S.A. 18A:7F-49. Determination of base per pupil amount; grade level weights](18a-7f/18A-7F-49.md) · 217 words
+- [N.J.S.A. 18A:7F-50. Calculation of weighted enrollment for each school district](18a-7f/18A-7F-50.md) · 184 words
+- [N.J.S.A. 18A:7F-51. Calculation of adequacy budget](18a-7f/18A-7F-51.md) · 749 words
+- [N.J.S.A. 18A:7F-52. Determination of equalization aid](18a-7f/18A-7F-52.md) · 444 words
+- [N.J.S.A. 18A:7F-53. Calculation of equalization aid](18a-7f/18A-7F-53.md) · 140 words
+- [N.J.S.A. 18A:7F-54. Access to full-day preschool; calculation of preschool education aid](18a-7f/18A-7F-54.md) · 801 words
+- [N.J.S.A. 18A:7F-54.1. Preschool expansion grants, annual opportunity, criteria](18a-7f/18A-7F-54.1.md) · 653 words
+- [N.J.S.A. 18A:7F-55. Calculation of special education categorical aid](18a-7f/18A-7F-55.md) · 972 words
+- [N.J.S.A. 18A:7F-56. Calculation of security categorical aid](18a-7f/18A-7F-56.md) · 216 words
+- [N.J.S.A. 18A:7F-57. Calculation of State aid for transportation](18a-7f/18A-7F-57.md) · 587 words
+- [N.J.S.A. 18A:7F-58. Adjustment aid; educational adequacy aid](18a-7f/18A-7F-58.md) · 1,020 words
+- [N.J.S.A. 18A:7F-60. Conditions for disbursement of funds](18a-7f/18A-7F-60.md) · 75 words
+- [N.J.S.A. 18A:7F-61. Percentage of district's district aid for 2008-09](18a-7f/18A-7F-61.md) · 42 words
+- [N.J.S.A. 18A:7F-62. Calculation of aid for choice student in choice district, resident enrollment](18a-7f/18A-7F-62.md) · 103 words
+- [N.J.S.A. 18A:7F-63. Inclusion of facilities projects in SDA district budget](18a-7f/18A-7F-63.md) · 191 words
+- [N.J.S.A. 18A:7F-64. Determination of amount of State school aid](18a-7f/18A-7F-64.md) · 122 words
+- [N.J.S.A. 18A:7F-65. Commercial valuation stabilization aid](18a-7f/18A-7F-65.md) · 495 words
+- [N.J.S.A. 18A:7F-66. Efficiency of expenditures](18a-7f/18A-7F-66.md) · 41 words
+- [N.J.S.A. 18A:7F-67. Definitions relative to financing of school districts](18a-7f/18A-7F-67.md) · 133 words
+- [N.J.S.A. 18A:7F-68. Amount of State aid for certain districts](18a-7f/18A-7F-68.md) · 1,252 words
+- [N.J.S.A. 18A:7F-69. Aid to county vocational school district](18a-7f/18A-7F-69.md) · 66 words
+- [N.J.S.A. 18A:7F-70. Determination as to whether district is spending above or below adequacy](18a-7f/18A-7F-70.md) · 119 words
+- [N.J.S.A. 18A:7F-71. Military impact aid](18a-7f/18A-7F-71.md) · 255 words
+
+## School Ethics Act
+
+- [N.J.S.A. 18A:12-21. Short title](18a-12/18A-12-21.md) · 15 words
+- [N.J.S.A. 18A:12-22. Findings, declarations](18a-12/18A-12-22.md) · 109 words
+- [N.J.S.A. 18A:12-23. Definitions](18a-12/18A-12-23.md) · 413 words
+- [N.J.S.A. 18A:12-23.1. Applicability of "School Ethics Act" to charter school administrators, trustees](18a-12/18A-12-23.1.md) · 40 words
+- [N.J.S.A. 18A:12-24. Conflicts of interest](18a-12/18A-12-24.md) · 708 words
+- [N.J.S.A. 18A:12-24.1. Code of Ethics for School Board Members](18a-12/18A-12-24.1.md) · 323 words
+- [N.J.S.A. 18A:12-25. Disclosure statements of employment, contracts or business with schools](18a-12/18A-12-25.md) · 306 words
+- [N.J.S.A. 18A:12-26. Financial disclosure statement](18a-12/18A-12-26.md) · 308 words
+- [N.J.S.A. 18A:12-27. School Ethics Commission](18a-12/18A-12-27.md) · 326 words
+- [N.J.S.A. 18A:12-28. Staff appointments; duties; powers](18a-12/18A-12-28.md) · 269 words
+- [N.J.S.A. 18A:12-29. Complaint procedures](18a-12/18A-12-29.md) · 691 words
+- [N.J.S.A. 18A:12-29.1. Appeal of determination of School Ethics Commission](18a-12/18A-12-29.1.md) · 63 words
+- [N.J.S.A. 18A:12-30. Imposition of sanctions](18a-12/18A-12-30.md) · 78 words
+- [N.J.S.A. 18A:12-31. Advisory opinions](18a-12/18A-12-31.md) · 76 words
+- [N.J.S.A. 18A:12-32. Jurisdiction preempted on pending matters](18a-12/18A-12-32.md) · 33 words
+- [N.J.S.A. 18A:12-33. Training program; requirements](18a-12/18A-12-33.md) · 447 words
+- [N.J.S.A. 18A:12-34. Rules, regulations](18a-12/18A-12-34.md) · 27 words
+
+## Teacher tenure
+
+- [N.J.S.A. 18A:28-1. Definition of "position"](18a-28/18A-28-1.md) · 14 words
+- [N.J.S.A. 18A:28-2. Civil service employees not affected](18a-28/18A-28-2.md) · 34 words
+- [N.J.S.A. 18A:28-3. No tenure for noncitizens](18a-28/18A-28-3.md) · 21 words
+- [N.J.S.A. 18A:28-4. Requirements for certain school personnel to acquire tenure, exceptions](18a-28/18A-28-4.md) · 232 words
+- [N.J.S.A. 18A:28-5. Requirements for tenure](18a-28/18A-28-5.md) · 718 words
+- [N.J.S.A. 18A:28-5.1. Tenure upon transfer to an underperforming school](18a-28/18A-28-5.1.md) · 206 words
+- [N.J.S.A. 18A:28-6. Tenure upon transfer or promotion](18a-28/18A-28-6.md) · 556 words
+- [N.J.S.A. 18A:28-6.1. Tenure upon discontinuance of school](18a-28/18A-28-6.1.md) · 262 words
+- [N.J.S.A. 18A:28-7. Certain tenure of service and tenure of service rights saved](18a-28/18A-28-7.md) · 75 words
+- [N.J.S.A. 18A:28-8. Notice of intention to resign required](18a-28/18A-28-8.md) · 69 words
+- [N.J.S.A. 18A:28-9. Reduction of force; power to reduce and reasons for reduction](18a-28/18A-28-9.md) · 90 words
+- [N.J.S.A. 18A:28-10. Reasons for dismissals of persons under tenure on account of reduction](18a-28/18A-28-10.md) · 47 words
+- [N.J.S.A. 18A:28-11. Seniority; board to determine; notice and advisory opinion](18a-28/18A-28-11.md) · 152 words
+- [N.J.S.A. 18A:28-11.1. Credit for military service](18a-28/18A-28-11.1.md) · 232 words
+- [N.J.S.A. 18A:28-12. Reemployment in order of seniority](18a-28/18A-28-12.md) · 198 words
+- [N.J.S.A. 18A:28-13. Establishment of standards of seniority by commissioner](18a-28/18A-28-13.md) · 78 words
+- [N.J.S.A. 18A:28-14. Teaching staff members not certified; not protected; exception](18a-28/18A-28-14.md) · 72 words
+- [N.J.S.A. 18A:28-15. Effect of change of government of district on tenure](18a-28/18A-28-15.md) · 142 words
+- [N.J.S.A. 18A:28-16. Operation of certain schools by State agencies; sick leave; tenure, pension rights of staff members](18a-28/18A-28-16.md) · 143 words
+- [N.J.S.A. 18A:28-17. Operation of certain schools by local school districts; sick leave; tenure, pension rights of teaching staff members](18a-28/18A-28-17.md) · 153 words
+- [N.J.S.A. 18A:28-18. Compliance with certain notice requirements](18a-28/18A-28-18.md) · 99 words
+
+## Charter School Program Act
+
+- [N.J.S.A. 18A:36A-1. Short title](18a-36a/18A-36A-1.md) · 18 words
+- [N.J.S.A. 18A:36A-2. Findings, declarations relative to establishment of charter schools](18a-36a/18A-36A-2.md) · 164 words
+- [N.J.S.A. 18A:36A-2.1. Definitions](18a-36a/18A-36A-2.1.md) · 175 words
+- [N.J.S.A. 18A:36A-3. Charter school program established](18a-36a/18A-36A-3.md) · 157 words
+- [N.J.S.A. 18A:36A-3.1. Application, renaissance school projects](18a-36a/18A-36A-3.1.md) · 40 words
+- [N.J.S.A. 18A:36A-3.2. Charter school transparency website maintained by the Department of Education](18a-36a/18A-36A-3.2.md) · 311 words
+- [N.J.S.A. 18A:36A-4. Establishment of charter school](18a-36a/18A-36A-4.md) · 672 words
+- [N.J.S.A. 18A:36A-4.1. Conversion to charter school by certain nonpublic schools](18a-36a/18A-36A-4.1.md) · 431 words
+- [N.J.S.A. 18A:36A-5. Application for charter school](18a-36a/18A-36A-5.md) · 400 words
+- [N.J.S.A. 18A:36A-5.1. Review of charter school application, factors involved](18a-36a/18A-36A-5.1.md) · 112 words
+- [N.J.S.A. 18A:36A-6. Powers of charter school](18a-36a/18A-36A-6.md) · 200 words
+- [N.J.S.A. 18A:36A-6.1. Charter schools with interscholastic athletics to join voluntary associations regulating student activities conduct](18a-36a/18A-36A-6.1.md) · 233 words
+- [N.J.S.A. 18A:36A-6a. Website maintained by charter school](18a-36a/18A-36A-6a.md) · 161 words
+- [N.J.S.A. 18A:36A-6b. Copy of meeting notices, dates, minutes, charter schools](18a-36a/18A-36A-6b.md) · 118 words
+- [N.J.S.A. 18A:36A-7. Student admissions to charter school](18a-36a/18A-36A-7.md) · 184 words
+- [N.J.S.A. 18A:36A-8. Enrollment preference](18a-36a/18A-36A-8.md) · 210 words
+- [N.J.S.A. 18A:36A-8.1. Non-resident student, charter schools, requirements for interscholastic athletics](18a-36a/18A-36A-8.1.md) · 156 words
+- [N.J.S.A. 18A:36A-9. Withdrawal, expulsion from charter school](18a-36a/18A-36A-9.md) · 185 words
+- [N.J.S.A. 18A:36A-9.1. Exit interviews, charter schools](18a-36a/18A-36A-9.1.md) · 69 words
+- [N.J.S.A. 18A:36A-10. Location of charter school](18a-36a/18A-36A-10.md) · 343 words
+- [N.J.S.A. 18A:36A-11. Operation of charter school](18a-36a/18A-36A-11.md) · 209 words
+- [N.J.S.A. 18A:36A-11.1. Requirements for member of board of trustees of a charter school](18a-36a/18A-36A-11.1.md) · 631 words
+- [N.J.S.A. 18A:36A-11.2. Requiring student representative as nonvoting member of charter school board that includes grades nine through 12; procedure; duties](18a-36a/18A-36A-11.2.md) · 179 words
+- [N.J.S.A. 18A:36A-11.3. Experience necessary for charter school trustees](18a-36a/18A-36A-11.3.md) · 49 words
+- [N.J.S.A. 18A:36A-11.4. Residency requirements for charter school trustees](18a-36a/18A-36A-11.4.md) · 175 words
+- [N.J.S.A. 18A:36A-11a. Compliance with ownership disclosure provisions, management organization, charter schools](18a-36a/18A-36A-11a.md) · 42 words
+- [N.J.S.A. 18A:36A-12. Per pupil payments to charter schools](18a-36a/18A-36A-12.md) · 249 words
+- [N.J.S.A. 18A:36A-13. Transportation for students](18a-36a/18A-36A-13.md) · 56 words
+- [N.J.S.A. 18A:36A-14. Authority of board of trustees; employees](18a-36a/18A-36A-14.md) · 682 words
+- [N.J.S.A. 18A:36A-14.1. Charter school budget to be posted on school’s website](18a-36a/18A-36A-14.1.md) · 532 words
+- [N.J.S.A. 18A:36A-14.2. Timeline of submission, compensation study, charter schools](18a-36a/18A-36A-14.2.md) · 106 words
+- [N.J.S.A. 18A:36A-14.3. Public notice of amending, altering contract terms, lead person, business administrator, charter schools](18a-36a/18A-36A-14.3.md) · 88 words
+- [N.J.S.A. 18A:36A-14.4. Public notice of amending, altering contract terms, management organizations, charter schools](18a-36a/18A-36A-14.4.md) · 97 words
+- [N.J.S.A. 18A:36A-14a. Non-disclosure agreements, charter schools, employees](18a-36a/18A-36A-14a.md) · 248 words
+- [N.J.S.A. 18A:36A-15. Complaints to board of trustees](18a-36a/18A-36A-15.md) · 107 words
+- [N.J.S.A. 18A:36A-16. Annual assessment, review of charter schools, independent study, report, recommendations](18a-36a/18A-36A-16.md) · 759 words
+- [N.J.S.A. 18A:36A-16.1. Annual report to include student exit numbers, charter schools](18a-36a/18A-36A-16.1.md) · 119 words
+- [N.J.S.A. 18A:36A-17. Granting, renewal of charter](18a-36a/18A-36A-17.md) · 505 words
+- [N.J.S.A. 18A:36A-17.1. Commissioner's actions relative to possible loss, not granting of charter](18a-36a/18A-36A-17.1.md) · 129 words
+- [N.J.S.A. 18A:36A-17a. Compensation study, charter school, renewal application review](18a-36a/18A-36A-17a.md) · 56 words
+- [N.J.S.A. 18A:36A-18. Rules, regulations](18a-36a/18A-36A-18.md) · 30 words
+
+## Anti-Bullying Bill of Rights Act
+
+- [N.J.S.A. 18A:37-13. Findings, declarations relative to adoption of harassment and bullying prevention policies](18a-37/18A-37-13.md) · 90 words
+- [N.J.S.A. 18A:37-13.1. Findings, declarations relative to school bullying](18a-37/18A-37-13.1.md) · 474 words
+- [N.J.S.A. 18A:37-13.2. Short title](18a-37/18A-37-13.2.md) · 31 words
+- [N.J.S.A. 18A:37-14. Definitions relative to adoption of harassment and bullying prevention policies](18a-37/18A-37-14.md) · 236 words
+- [N.J.S.A. 18A:37-15. Adoption of policy concerning harassment, intimidating or bullying by each school district](18a-37/18A-37-15.md) · 2,138 words
+- [N.J.S.A. 18A:37-15.1. "Electronic communication" included in school districts' harassment and bullying prevention policy](18a-37/18A-37-15.1.md) · 170 words
+- [N.J.S.A. 18A:37-15.2. Actions required relative to bullying policy](18a-37/18A-37-15.2.md) · 58 words
+- [N.J.S.A. 18A:37-15.3. Policy to include certain incidents occurring off school grounds](18a-37/18A-37-15.3.md) · 90 words
+- [N.J.S.A. 18A:37-16. Reprisal, retaliation, false accusation prohibited](18a-37/18A-37-16.md) · 244 words
+- [N.J.S.A. 18A:37-16.1. Immunity for reporting harassment, intimidation, or bullying at certain private schools](18a-37/18A-37-16.1.md) · 109 words
+- [N.J.S.A. 18A:37-17. Establishment of bullying prevention programs or approaches](18a-37/18A-37-17.md) · 383 words
+- [N.J.S.A. 18A:37-18. Other remedies unaffected](18a-37/18A-37-18.md) · 33 words
+- [N.J.S.A. 18A:37-19. Application by school district for reimbursement](18a-37/18A-37-19.md) · 27 words
+- [N.J.S.A. 18A:37-20. Appointment of school anti-bullying specialists, coordinator](18a-37/18A-37-20.md) · 299 words
+- [N.J.S.A. 18A:37-21. School safety teams](18a-37/18A-37-21.md) · 400 words
+- [N.J.S.A. 18A:37-22. Program required for teaching certification](18a-37/18A-37-22.md) · 136 words
+- [N.J.S.A. 18A:37-23. Program required for administrative and supervisory certification](18a-37/18A-37-23.md) · 26 words
+- [N.J.S.A. 18A:37-24. Development of guidance document](18a-37/18A-37-24.md) · 208 words
+- [N.J.S.A. 18A:37-25. Establishment of formal protocol for investigating a complaint](18a-37/18A-37-25.md) · 134 words
+- [N.J.S.A. 18A:37-26. Inservice workshops, training programs](18a-37/18A-37-26.md) · 213 words
+- [N.J.S.A. 18A:37-27. Development of online tutorial, test](18a-37/18A-37-27.md) · 85 words
+- [N.J.S.A. 18A:37-28. "Bullying Prevention Fund."](18a-37/18A-37-28.md) · 119 words
+- [N.J.S.A. 18A:37-29. "Week of Respect"; designated](18a-37/18A-37-29.md) · 87 words
+- [N.J.S.A. 18A:37-30. Construction of act](18a-37/18A-37-30.md) · 33 words
+- [N.J.S.A. 18A:37-31. Compliance by nonpublic schools encouraged](18a-37/18A-37-31.md) · 104 words
+- [N.J.S.A. 18A:37-32. Inapplicability to certain situations](18a-37/18A-37-32.md) · 51 words
+- [N.J.S.A. 18A:37-32.1. Rules, regulations](18a-37/18A-37-32.1.md) · 83 words
+- [N.J.S.A. 18A:37-32.2. Policy against hazing for district with high school, middle school](18a-37/18A-37-32.2.md) · 99 words
+- [N.J.S.A. 18A:37-32.3. Program for enforcement of policy against hazing](18a-37/18A-37-32.3.md) · 200 words
+- [N.J.S.A. 18A:37-33. Findings, declarations relative to dating violence policy and education](18a-37/18A-37-33.md) · 102 words
+- [N.J.S.A. 18A:37-34. Definitions relative to dating violence policy and education](18a-37/18A-37-34.md) · 101 words
+- [N.J.S.A. 18A:37-35. Task force to develop policy](18a-37/18A-37-35.md) · 202 words
+- [N.J.S.A. 18A:37-36. Educational resources, recommendation, posting on website](18a-37/18A-37-36.md) · 20 words
+- [N.J.S.A. 18A:37-37. Interpretation](18a-37/18A-37-37.md) · 38 words
+
+## Ballots and primary elections
+
+- [N.J.S.A. 19:14-1. Copy for printer](19-14/19-14-1.md) · 109 words
+- [N.J.S.A. 19:14-2. Contents; names of candidates; public questions](19-14/19-14-2.md) · 163 words
+- [N.J.S.A. 19:14-2.1. Inclusion on general election ballot of candidate with votes in primary by irregular ballot or write-in vote; requirements](19-14/19-14-2.1.md) · 87 words
+- [N.J.S.A. 19:14-3. Detachable coupon; printing thereon](19-14/19-14-3.md) · 134 words
+- [N.J.S.A. 19:14-4. Official elections; ballots; specifications](19-14/19-14-4.md) · 558 words
+- [N.J.S.A. 19:14-5. Printing body of ballot](19-14/19-14-5.md) · 68 words
+- [N.J.S.A. 19:14-6. Column designations; accompanying instructions](19-14/19-14-6.md) · 369 words
+- [N.J.S.A. 19:14-7. Printed rulings on ballot](19-14/19-14-7.md) · 90 words
+- [N.J.S.A. 19:14-8. Arrangement of ballots](19-14/19-14-8.md) · 424 words
+- [N.J.S.A. 19:14-8.1. Ballots for presidential electors](19-14/19-14-8.1.md) · 90 words
+- [N.J.S.A. 19:14-9. Duplicate nominations for same office; selection of column and designation](19-14/19-14-9.md) · 223 words
+- [N.J.S.A. 19:14-10. Nominations by petition](19-14/19-14-10.md) · 340 words
+- [N.J.S.A. 19:14-12. Procedure for determining position on ballot](19-14/19-14-12.md) · 710 words
+- [N.J.S.A. 19:14-13. Arrangement of public questions](19-14/19-14-13.md) · 127 words
+- [N.J.S.A. 19:14-14. Public questions at foot of ballot; instructions to voters](19-14/19-14-14.md) · 386 words
+- [N.J.S.A. 19:14-16. Style of type, rulings and spacing](19-14/19-14-16.md) · 370 words
+- [N.J.S.A. 19:14-18. Number of ballots on hand](19-14/19-14-18.md) · 51 words
+- [N.J.S.A. 19:14-19. Custody of printed ballots](19-14/19-14-19.md) · 26 words
+- [N.J.S.A. 19:14-20. Correction of errors](19-14/19-14-20.md) · 135 words
+- [N.J.S.A. 19:14-21. Preparation; delivery of sample ballots and envelopes to municipal clerk or commissioner of registration](19-14/19-14-21.md) · 667 words
+- [N.J.S.A. 19:14-21.1. Information sent to newly-registered voters for general election](19-14/19-14-21.1.md) · 94 words
+- [N.J.S.A. 19:14-22. Form and contents; color of paper](19-14/19-14-22.md) · 177 words
+- [N.J.S.A. 19:14-23. Envelopes for mailing official general election sample ballots](19-14/19-14-23.md) · 135 words
+- [N.J.S.A. 19:14-24. Delivery by municipal clerks to district boards](19-14/19-14-24.md) · 112 words
+- [N.J.S.A. 19:14-25. Mailing by district board or commissioner of registration; county board of elections; duties of](19-14/19-14-25.md) · 498 words
+- [N.J.S.A. 19:14-25.1. Sample ballot not required to be sent under certain circumstances](19-14/19-14-25.1.md) · 83 words
+- [N.J.S.A. 19:14-26. Preservation of envelopes and ballots returned by postmaster](19-14/19-14-26.md) · 78 words
+- [N.J.S.A. 19:14-27. Inclusion with sample ballot; other arrangements in certain counties](19-14/19-14-27.md) · 135 words
+- [N.J.S.A. 19:14-28. Descriptive marks in case of amendments](19-14/19-14-28.md) · 83 words
+- [N.J.S.A. 19:14-29. Relation to statute or constitution made clear](19-14/19-14-29.md) · 164 words
+- [N.J.S.A. 19:14-30. Attorney general to designate information to be sent](19-14/19-14-30.md) · 60 words
+- [N.J.S.A. 19:14-31. Summary statement sufficient](19-14/19-14-31.md) · 95 words
+- [N.J.S.A. 19:14-32. Printing and delivery by secretary of state](19-14/19-14-32.md) · 88 words
+- [N.J.S.A. 19:14-33. When referendum notices unnecessary](19-14/19-14-33.md) · 69 words
+- [N.J.S.A. 19:14-34. County clerks to municipal clerks; packages sealed; record of delivery; receipts](19-14/19-14-34.md) · 149 words
+- [N.J.S.A. 19:14-35. Municipal clerk to member of district board; delivery by member of board to board; receipts](19-14/19-14-35.md) · 199 words
+
+## Early voting
+
+- [N.J.S.A. 19:15A-1. Early voting](19-15a/19-15A-1.md) · 2,318 words
+- [N.J.S.A. 19:15A-2. Appointment of challengers for early voting](19-15a/19-15A-2.md) · 584 words
+- [N.J.S.A. 19:15A-3. Information available to the public](19-15a/19-15A-3.md) · 143 words
+- [N.J.S.A. 19:15A-4. Early votes canvassed after closing of polls on day of election](19-15a/19-15A-4.md) · 257 words
+- [N.J.S.A. 19:15A-5. Published information concerning early voting procedure](19-15a/19-15A-5.md) · 96 words
+- [N.J.S.A. 19:15A-6. Reimbursement for local governing body](19-15a/19-15A-6.md) · 96 words
+- [N.J.S.A. 19:15A-7. Adjustments to regulations, new regulations](19-15a/19-15A-7.md) · 85 words
+- [N.J.S.A. 19:15A-8. Application of provisions of act](19-15a/19-15A-8.md) · 53 words
+
+## Ballots and primary elections
+
+- [N.J.S.A. 19:23-1. Notice, State committee to county committee; county committee to municipal clerks](19-23/19-23-1.md) · 192 words
+- [N.J.S.A. 19:23-5. Party candidates for primary nominated by members of same party by petition](19-23/19-23-5.md) · 32 words
+- [N.J.S.A. 19:23-6. Address of petitions](19-23/19-23-6.md) · 112 words
+- [N.J.S.A. 19:23-7. Signers; certificates of candidates](19-23/19-23-7.md) · 426 words
+- [N.J.S.A. 19:23-7.1. Promulgation, publication, candidate nomination petitions](19-23/19-23-7.1.md) · 142 words
+- [N.J.S.A. 19:23-8. Numbers of signers to petitions](19-23/19-23-8.md) · 606 words
+- [N.J.S.A. 19:23-10. Single or several petitions; signing rules and regulations](19-23/19-23-10.md) · 168 words
+- [N.J.S.A. 19:23-11. Verification of petition](19-23/19-23-11.md) · 191 words
+- [N.J.S.A. 19:23-12. Committee on vacancies](19-23/19-23-12.md) · 529 words
+- [N.J.S.A. 19:23-13. Vacancies caused by death or declining the office; new petition; oath of allegiance](19-23/19-23-13.md) · 231 words
+- [N.J.S.A. 19:23-14. Certification by municipal clerk](19-23/19-23-14.md) · 175 words
+- [N.J.S.A. 19:23-15. Acceptance, statement by candidates to accompany petitions](19-23/19-23-15.md) · 417 words
+- [N.J.S.A. 19:23-16. Person nominated by petition; filing of certificate](19-23/19-23-16.md) · 370 words
+- [N.J.S.A. 19:23-17. Designation on primary ticket of policy or faction](19-23/19-23-17.md) · 640 words
+- [N.J.S.A. 19:23-18. Grouping of candidates](19-23/19-23-18.md) · 349 words
+- [N.J.S.A. 19:23-19. Defective petition; notice to candidates](19-23/19-23-19.md) · 54 words
+- [N.J.S.A. 19:23-20. Amendment of defective petition; time specified](19-23/19-23-20.md) · 49 words
+- [N.J.S.A. 19:23-20.1. Deadline for objection to nomination petition](19-23/19-23-20.1.md) · 97 words
+- [N.J.S.A. 19:23-20.2. Duties, responsibilities of officer with whom original petition was filed](19-23/19-23-20.2.md) · 93 words
+- [N.J.S.A. 19:23-21. Certification by Secretary of State](19-23/19-23-21.md) · 129 words
+- [N.J.S.A. 19:23-22. Certification by county clerk](19-23/19-23-22.md) · 172 words
+- [N.J.S.A. 19:23-22.1. Certification by municipal clerks of nominees to county clerks in certain counties](19-23/19-23-22.1.md) · 132 words
+- [N.J.S.A. 19:23-22.4. Printing ballots in counties](19-23/19-23-22.4.md) · 151 words
+- [N.J.S.A. 19:23-22.5. Cost of printing ballots in certain counties](19-23/19-23-22.5.md) · 113 words
+- [N.J.S.A. 19:23-23. Separate ballot for each party](19-23/19-23-23.md) · 20 words
+- [N.J.S.A. 19:23-23.1. Findings, declarations](19-23/19-23-23.1.md) · 749 words
+- [N.J.S.A. 19:23-23.2. Design standards, primary election ballots](19-23/19-23-23.2.md) · 545 words
+- [N.J.S.A. 19:23-23.3. Severability](19-23/19-23-23.3.md) · 43 words
+- [N.J.S.A. 19:23-24. Primary election ballots; position](19-23/19-23-24.md) · 975 words
+- [N.J.S.A. 19:23-25. Make up and printing ballot](19-23/19-23-25.md) · 989 words
+- [N.J.S.A. 19:23-25.1. Designation or slogan on primary ballots](19-23/19-23-25.1.md) · 68 words
+- [N.J.S.A. 19:23-26.3. Data collection, ballot design changes; report, recommendations to Governor, Legislature](19-23/19-23-26.3.md) · 234 words
+- [N.J.S.A. 19:23-27. Printing of ballots; number; cost paid by municipalities](19-23/19-23-27.md) · 153 words
+- [N.J.S.A. 19:23-28. Style of ballot; paper and type](19-23/19-23-28.md) · 52 words
+- [N.J.S.A. 19:23-29. Error in ballots; correction](19-23/19-23-29.md) · 108 words
+- [N.J.S.A. 19:23-30. Number of ballots and envelopes; printing; delivery; cost paid by municipalities](19-23/19-23-30.md) · 388 words
+- [N.J.S.A. 19:23-30.1. Information sent to newly-registered voters for primary election](19-23/19-23-30.1.md) · 94 words
+- [N.J.S.A. 19:23-31. Sample ballot facsimile of official ballot](19-23/19-23-31.md) · 154 words
+- [N.J.S.A. 19:23-32. Words on envelopes](19-23/19-23-32.md) · 99 words
+- [N.J.S.A. 19:23-33. Sample ballots and envelopes furnished to district boards or commissioner of registration](19-23/19-23-33.md) · 306 words
+- [N.J.S.A. 19:23-34. Mailing sample ballots](19-23/19-23-34.md) · 111 words
+- [N.J.S.A. 19:23-35. Posting sample ballots](19-23/19-23-35.md) · 144 words
+- [N.J.S.A. 19:23-36. Return of unused sample ballots and envelopes](19-23/19-23-36.md) · 174 words
+- [N.J.S.A. 19:23-37. Public display of returned envelopes](19-23/19-23-37.md) · 48 words
+- [N.J.S.A. 19:23-38. Municipal clerk to members of district boards; receipt](19-23/19-23-38.md) · 94 words
+- [N.J.S.A. 19:23-39. Members of district boards to board; receipts](19-23/19-23-39.md) · 64 words
+- [N.J.S.A. 19:23-40. Primary elections, dates, time](19-23/19-23-40.md) · 97 words
+- [N.J.S.A. 19:23-41. Officers in charge](19-23/19-23-41.md) · 23 words
+- [N.J.S.A. 19:23-42. Method of conducting primary elections](19-23/19-23-42.md) · 118 words
+- [N.J.S.A. 19:23-45. Requirements for voting in primary elections; affiliation](19-23/19-23-45.md) · 867 words
+- [N.J.S.A. 19:23-45.1. Notice of requirements for voting in primary elections, publication](19-23/19-23-45.1.md) · 582 words
+- [N.J.S.A. 19:23-45.2. Cost of publication; payment by counties](19-23/19-23-45.2.md) · 28 words
+- [N.J.S.A. 19:23-45.3. Rules and regulations](19-23/19-23-45.3.md) · 40 words
+- [N.J.S.A. 19:23-46. Determination of right to vote](19-23/19-23-46.md) · 114 words
+- [N.J.S.A. 19:23-47. Preparation and casting of ballots](19-23/19-23-47.md) · 78 words
+- [N.J.S.A. 19:23-48. Challenges; procedure](19-23/19-23-48.md) · 179 words
+- [N.J.S.A. 19:23-49. Counting of votes](19-23/19-23-49.md) · 84 words
+- [N.J.S.A. 19:23-50. Statements of result; contents](19-23/19-23-50.md) · 92 words
+- [N.J.S.A. 19:23-51. Form of statement](19-23/19-23-51.md) · 133 words
+- [N.J.S.A. 19:23-52. Certification of statement](19-23/19-23-52.md) · 140 words
+- [N.J.S.A. 19:23-53. Statements transmitted to clerks and superintendent of elections; access to office of municipal clerk](19-23/19-23-53.md) · 166 words
+- [N.J.S.A. 19:23-54. Canvass of votes by municipal clerks; certificates of election to county board](19-23/19-23-54.md) · 306 words
+- [N.J.S.A. 19:23-55. Canvass of votes by county clerks; statement](19-23/19-23-55.md) · 170 words
+- [N.J.S.A. 19:23-56. Certificates of election of members of state committee](19-23/19-23-56.md) · 131 words
+- [N.J.S.A. 19:23-57. Canvass of votes by secretary of state; certificates of election issued](19-23/19-23-57.md) · 69 words
+- [N.J.S.A. 19:23-58. Provisions of title applicable](19-23/19-23-58.md) · 56 words
+
+## Voter registration
+
+- [N.J.S.A. 19:31-1. Registration required to vote](19-31/19-31-1.md) · 26 words
+- [N.J.S.A. 19:31-2. Commissioner of registration](19-31/19-31-2.md) · 745 words
+- [N.J.S.A. 19:31-3. Registration forms, original and duplicate; contents](19-31/19-31-3.md) · 365 words
+- [N.J.S.A. 19:31-3.1. Statewide voter information on party affiliation](19-31/19-31-3.1.md) · 93 words
+- [N.J.S.A. 19:31-3.2. Voter registration; nondisclosure of street address for domestic violence, stalking victims](19-31/19-31-3.2.md) · 382 words
+- [N.J.S.A. 19:31-3.3. Digitized images of signatures, use; other information](19-31/19-31-3.3.md) · 412 words
+- [N.J.S.A. 19:31-5. Persons entitled to register; failure to vote no grounds for removal](19-31/19-31-5.md) · 670 words
+- [N.J.S.A. 19:31-6. Registration places, time, requirements](19-31/19-31-6.md) · 504 words
+- [N.J.S.A. 19:31-6.1. Acceptance of applications for registration during 20 days prior to election, ineligibility to vote](19-31/19-31-6.1.md) · 145 words
+- [N.J.S.A. 19:31-6.2. Application of other provisions to persons registered under act](19-31/19-31-6.2.md) · 26 words
+- [N.J.S.A. 19:31-6.3. Public agency defined; completion, submission of registration forms](19-31/19-31-6.3.md) · 427 words
+- [N.J.S.A. 19:31-6.4. Registration forms, contents, availability; duties of officials](19-31/19-31-6.4.md) · 1,487 words
+- [N.J.S.A. 19:31-6.4a. Rules, regulations](19-31/19-31-6.4a.md) · 28 words
+- [N.J.S.A. 19:31-6.4b. Penalty](19-31/19-31-6.4b.md) · 41 words
+- [N.J.S.A. 19:31-6.4c. Electronic submission of voter registration form](19-31/19-31-6.4c.md) · 652 words
+- [N.J.S.A. 19:31-6.4d. Voter registration Internet website](19-31/19-31-6.4d.md) · 453 words
+- [N.J.S.A. 19:31-6.5. Acceptance of registration, commissioner's duties](19-31/19-31-6.5.md) · 329 words
+- [N.J.S.A. 19:31-6.6. Prevention of fraudulent registration and voting; procedures](19-31/19-31-6.6.md) · 46 words
+- [N.J.S.A. 19:31-6.7. Presidential election; door-to-door canvassing](19-31/19-31-6.7.md) · 145 words
+- [N.J.S.A. 19:31-6.8. Amount of reimbursement of counties for new registrants](19-31/19-31-6.8.md) · 23 words
+- [N.J.S.A. 19:31-6.9. Rules and regulations](19-31/19-31-6.9.md) · 71 words
+- [N.J.S.A. 19:31-6.10. Severability](19-31/19-31-6.10.md) · 62 words
+- [N.J.S.A. 19:31-6.11. Voter registration agency defined; declination forms, contents](19-31/19-31-6.11.md) · 858 words
+- [N.J.S.A. 19:31-6.12. Registration of persons in armed forces](19-31/19-31-6.12.md) · 117 words
+- [N.J.S.A. 19:31-6.13. Commissioners of registration, registration assistance](19-31/19-31-6.13.md) · 74 words
+- [N.J.S.A. 19:31-6.14. Procedures for automatic voter registration through State agencies which collect documents](19-31/19-31-6.14.md) · 526 words
+- [N.J.S.A. 19:31-6a. Chief State election official designated, Secretary of State](19-31/19-31-6a.md) · 55 words
+- [N.J.S.A. 19:31-7. Registration by municipal clerks](19-31/19-31-7.md) · 188 words
+- [N.J.S.A. 19:31-7.1. Municipal clerks, registration assistance](19-31/19-31-7.1.md) · 77 words
+- [N.J.S.A. 19:31-10. Filing of registration forms](19-31/19-31-10.md) · 265 words
+- [N.J.S.A. 19:31-10.1. Maintenance of original, updated voter registration forms](19-31/19-31-10.1.md) · 46 words
+- [N.J.S.A. 19:31-11. Change of residence notice](19-31/19-31-11.md) · 998 words
+- [N.J.S.A. 19:31-11a. Secretary of State, website, electronic form submission, change of residence, name notice](19-31/19-31-11a.md) · 129 words
+- [N.J.S.A. 19:31-12. Errors in registration corrected](19-31/19-31-12.md) · 40 words
+- [N.J.S.A. 19:31-13. Change in registration due to name change](19-31/19-31-13.md) · 339 words
+- [N.J.S.A. 19:31-13.1. Previous registration in another county; notice; transfer to inactive file](19-31/19-31-13.1.md) · 115 words
+- [N.J.S.A. 19:31-13.2. Eligibility to vote in primary after change of declaration if 50 days before primary](19-31/19-31-13.2.md) · 89 words
+- [N.J.S.A. 19:31-14. New or altered districts; notice to registrants and to commissioner; registrations not invalidated](19-31/19-31-14.md) · 103 words
+- [N.J.S.A. 19:31-15. Removal of name from Statewide voter registration system; change of residence; confirmation](19-31/19-31-15.md) · 717 words
+- [N.J.S.A. 19:31-16. Data on eligible voters' deaths filed by health officer](19-31/19-31-16.md) · 491 words
+- [N.J.S.A. 19:31-16.1. Failure to furnish information on deaths, third degree crime](19-31/19-31-16.1.md) · 277 words
+- [N.J.S.A. 19:31-16.2. Provision of list of eligible voters' deaths to chairman of county committee](19-31/19-31-16.2.md) · 226 words
+- [N.J.S.A. 19:31-17. Incarceration data; use](19-31/19-31-17.md) · 462 words
+- [N.J.S.A. 19:31-18. Registry lists; distribution; contents](19-31/19-31-18.md) · 158 words
+- [N.J.S.A. 19:31-18.1. Registry lists; distribution; availability, use](19-31/19-31-18.1.md) · 454 words
+- [N.J.S.A. 19:31-18.3. Filing of original registry lists](19-31/19-31-18.3.md) · 30 words
+- [N.J.S.A. 19:31-18.4. Repeal](19-31/19-31-18.4.md) · 10 words
+- [N.J.S.A. 19:31-19. Correction of records by commissioner](19-31/19-31-19.md) · 211 words
+- [N.J.S.A. 19:31-20. Delivery of signature copy registers](19-31/19-31-20.md) · 233 words
+- [N.J.S.A. 19:31-21. Use of signature copy registers on election day](19-31/19-31-21.md) · 582 words
+- [N.J.S.A. 19:31-22. Return of signature copy registers, inspection by commissioner](19-31/19-31-22.md) · 182 words
+- [N.J.S.A. 19:31-23. Record of voting; maintenance of forms](19-31/19-31-23.md) · 113 words
+- [N.J.S.A. 19:31-24. General registration following complete loss, failure of Statewide voter registration system](19-31/19-31-24.md) · 52 words
+- [N.J.S.A. 19:31-26. Card index file; notations, information](19-31/19-31-26.md) · 178 words
+- [N.J.S.A. 19:31-29. Violations, relief; actions](19-31/19-31-29.md) · 284 words
+- [N.J.S.A. 19:31-30. Rules, regulations](19-31/19-31-30.md) · 32 words
+- [N.J.S.A. 19:31-31. Establishment of single Statewide voter registration system](19-31/19-31-31.md) · 994 words
+- [N.J.S.A. 19:31-32. Replacement of existing voter registration files](19-31/19-31-32.md) · 753 words
+- [N.J.S.A. 19:31-33. Annual report; submission, contents](19-31/19-31-33.md) · 243 words
+- [N.J.S.A. 19:31-34. Rules, regulations](19-31/19-31-34.md) · 33 words
+- [N.J.S.A. 19:31-34.1. Secretary of State as member of non-profit organization to improve voter registration accuracy](19-31/19-31-34.1.md) · 161 words
+- [N.J.S.A. 19:31-35. Use of electronic poll books](19-31/19-31-35.md) · 233 words
+- [N.J.S.A. 19:31-36. Capabilities, standard of electronic poll book technology](19-31/19-31-36.md) · 456 words
+- [N.J.S.A. 19:31-37. Request for approval for use of electronic poll books](19-31/19-31-37.md) · 292 words
+- [N.J.S.A. 19:31-38. Rules, regulations](19-31/19-31-38.md) · 101 words
+
+## Campaign Contributions and Expenditures Reporting Act (campaign finance, pay-to-play)
+
+- [N.J.S.A. 19:44A-1. Short title](19-44a/19-44A-1.md) · 19 words
+- [N.J.S.A. 19:44A-2. Policy declaration; political contributions, limited; reporting contributions received, expenditures made](19-44a/19-44A-2.md) · 91 words
+- [N.J.S.A. 19:44A-2.1. Findings, declarations relative to individuals considering candidacy for public office](19-44a/19-44A-2.1.md) · 224 words
+- [N.J.S.A. 19:44A-3. Definitions](19-44a/19-44A-3.md) · 2,843 words
+- [N.J.S.A. 19:44A-3.1. Determination as to coordinated communication expenditure; criteria](19-44a/19-44A-3.1.md) · 243 words
+- [N.J.S.A. 19:44A-4. Application of act](19-44a/19-44A-4.md) · 91 words
+- [N.J.S.A. 19:44A-5. "Election Law Enforcement Commission" established; membership details; allocation to Department of Law and Public Safety; independence](19-44a/19-44A-5.md) · 458 words
+- [N.J.S.A. 19:44A-6. Appointment of officers, other employees; duties of ELEC](19-44a/19-44A-6.md) · 1,125 words
+- [N.J.S.A. 19:44A-6.1. ELEC, authority to issue certain advisory opinions](19-44a/19-44A-6.1.md) · 66 words
+- [N.J.S.A. 19:44A-6.2. Election Law Enforcement Commission, technical updates, database usability](19-44a/19-44A-6.2.md) · 61 words
+- [N.J.S.A. 19:44A-6a. Enforcement action, statute of limitations](19-44a/19-44A-6a.md) · 67 words
+- [N.J.S.A. 19:44A-7. Spending limits](19-44a/19-44A-7.md) · 114 words
+- [N.J.S.A. 19:44A-7.1. Adjustment of limits](19-44a/19-44A-7.1.md) · 883 words
+- [N.J.S.A. 19:44A-7.2. Adjustment, amounts, offices other than Governor, Lieutenant Governor](19-44a/19-44A-7.2.md) · 884 words
+- [N.J.S.A. 19:44A-7.3. Adjustments, limits, contributions, office other than Governor, Lieutenant Governor; Report to Legislature](19-44a/19-44A-7.3.md) · 529 words
+- [N.J.S.A. 19:44A-8. Contributions, expenditures, reports, requirements](19-44a/19-44A-8.md) · 3,175 words
+- [N.J.S.A. 19:44A-8.1. Submission, statement of registration, committee](19-44a/19-44A-8.1.md) · 940 words
+- [N.J.S.A. 19:44A-9. Candidate, joint candidates committees; reports; requirements](19-44a/19-44A-9.md) · 1,272 words
+- [N.J.S.A. 19:44A-10. Organizational treasurer, depository of committee](19-44a/19-44A-10.md) · 849 words
+- [N.J.S.A. 19:44A-10.1. Establishment of legislative leadership committee](19-44a/19-44A-10.1.md) · 290 words
+- [N.J.S.A. 19:44A-10.2. Segregated depository account, eligible expenses, non-political purposes, certain, permitted; maximum contribution; reporting](19-44a/19-44A-10.2.md) · 329 words
+- [N.J.S.A. 19:44A-11. Procedures, contributions, expenditures; requirements](19-44a/19-44A-11.md) · 796 words
+- [N.J.S.A. 19:44A-11.2. Permitted use of contributions](19-44a/19-44A-11.2.md) · 611 words
+- [N.J.S.A. 19:44A-11.3. Contributions, candidates, limitations](19-44a/19-44A-11.3.md) · 2,872 words
+- [N.J.S.A. 19:44A-11.3a. Limitations on receipt of contributions, certain, between county committees; violations, penalties](19-44a/19-44A-11.3a.md) · 128 words
+- [N.J.S.A. 19:44A-11.3b. Candidacy declaration, receiving maximum contribution permitted](19-44a/19-44A-11.3b.md) · 138 words
+- [N.J.S.A. 19:44A-11.4. Contributions, political party leadership committees; limitations](19-44a/19-44A-11.4.md) · 1,412 words
+- [N.J.S.A. 19:44A-11.5. Contributions, political, continuing political committees; limitations](19-44a/19-44A-11.5.md) · 931 words
+- [N.J.S.A. 19:44A-11.6. Loans for contributions; limitations](19-44a/19-44A-11.6.md) · 166 words
+- [N.J.S.A. 19:44A-11.7. Certain payments, check required](19-44a/19-44A-11.7.md) · 286 words
+- [N.J.S.A. 19:44A-11.8. Additional reporting requirements on currency contributions](19-44a/19-44A-11.8.md) · 175 words
+- [N.J.S.A. 19:44A-11.9. Political contributions by public agencies prohibited; definition](19-44a/19-44A-11.9.md) · 228 words
+- [N.J.S.A. 19:44A-12. Records of contributions](19-44a/19-44A-12.md) · 382 words
+- [N.J.S.A. 19:44A-16. Candidates, reports, contributions, expenditures](19-44a/19-44A-16.md) · 2,537 words
+- [N.J.S.A. 19:44A-18. Post-election contributions, expenditures, testimonial affairs or public solicitations; reports](19-44a/19-44A-18.md) · 259 words
+- [N.J.S.A. 19:44A-18.1. Inaugural fund-raising event limits](19-44a/19-44A-18.1.md) · 268 words
+- [N.J.S.A. 19:44A-19. Public solicitations](19-44a/19-44A-19.md) · 846 words
+- [N.J.S.A. 19:44A-19.1. Candidates for elective public office, solicitations on government property; prohibited, certain circumstances](19-44a/19-44A-19.1.md) · 504 words
+- [N.J.S.A. 19:44A-19.2. Definitions relative to professional fund raisers for political contributions; registration requirements](19-44a/19-44A-19.2.md) · 1,086 words
+- [N.J.S.A. 19:44A-20. Prohibited contributions, expenditures](19-44a/19-44A-20.md) · 364 words
+- [N.J.S.A. 19:44A-20.1. Corporation, labor organization contributions through employees, prohibited; penalties; fourth degree crime](19-44a/19-44A-20.1.md) · 379 words
+- [N.J.S.A. 19:44A-20.3. Contributors, State committee, presiding officer's political party; eligibility, contracts, Legislative branch](19-44a/19-44A-20.3.md) · 218 words
+- [N.J.S.A. 19:44A-20.4. Contributors, county committee, political party, elective officers; eligibility, county contracts](19-44a/19-44A-20.4.md) · 277 words
+- [N.J.S.A. 19:44A-20.5. Contributors to municipal committee of political party of elective officers; eligibility for municipal contracts](19-44a/19-44A-20.5.md) · 277 words
+- [N.J.S.A. 19:44A-20.6. Certain contributions deemed as contributions by business entity](19-44a/19-44A-20.6.md) · 64 words
+- [N.J.S.A. 19:44A-20.7. Definitions relative to certain campaign contributions](19-44a/19-44A-20.7.md) · 253 words
+- [N.J.S.A. 19:44A-20.8. Business entity to provide written certification, ELEC reports](19-44a/19-44A-20.8.md) · 104 words
+- [N.J.S.A. 19:44A-20.9. Repayment of contribution](19-44a/19-44A-20.9.md) · 98 words
+- [N.J.S.A. 19:44A-20.10. Violations by business entities, penalties](19-44a/19-44A-20.10.md) · 69 words
+- [N.J.S.A. 19:44A-20.10a. Failure to disclose, contribution, fines](19-44a/19-44A-20.10a.md) · 40 words
+- [N.J.S.A. 19:44A-20.11. Penalty for acceptance of unlawful contribution](19-44a/19-44A-20.11.md) · 59 words
+- [N.J.S.A. 19:44A-20.12. Construction of act relative to public exigency](19-44a/19-44A-20.12.md) · 37 words
+- [N.J.S.A. 19:44A-20.12a. Public contracts, awarding, limiting, contributions, expire; compliance](19-44a/19-44A-20.12a.md) · 169 words
+- [N.J.S.A. 19:44A-20.13. Findings, declarations](19-44a/19-44A-20.13.md) · 710 words
+- [N.J.S.A. 19:44A-20.14. Contributors, certain, ineligibility, agreement, State, authorities](19-44a/19-44A-20.14.md) · 231 words
+- [N.J.S.A. 19:44A-20.15. Contributions, certain, contractors, certain, State, authorities, prohibited](19-44a/19-44A-20.15.md) · 110 words
+- [N.J.S.A. 19:44A-20.16. "Contribution" defined](19-44a/19-44A-20.16.md) · 42 words
+- [N.J.S.A. 19:44A-20.17. "Business entity" defined](19-44a/19-44A-20.17.md) · 166 words
+- [N.J.S.A. 19:44A-20.18. Report of contributions by business entities as part of State procurement process](19-44a/19-44A-20.18.md) · 217 words
+- [N.J.S.A. 19:44A-20.19. Written certification, business entities, contributions](19-44a/19-44A-20.19.md) · 153 words
+- [N.J.S.A. 19:44A-20.20. Request for reimbursement of contribution](19-44a/19-44A-20.20.md) · 102 words
+- [N.J.S.A. 19:44A-20.21. Breach, terms, government contract, contributions](19-44a/19-44A-20.21.md) · 193 words
+- [N.J.S.A. 19:44A-20.22. Exception for public exigency](19-44a/19-44A-20.22.md) · 31 words
+- [N.J.S.A. 19:44A-20.23. Applicability, State agencies, authorities](19-44a/19-44A-20.23.md) · 193 words
+- [N.J.S.A. 19:44A-20.24. Contract, bid applications and specs to describe requirements of act](19-44a/19-44A-20.24.md) · 60 words
+- [N.J.S.A. 19:44A-20.25. Inapplicability of act under federal law or eminent domain](19-44a/19-44A-20.25.md) · 80 words
+- [N.J.S.A. 19:44A-20.26. Submission, list, political contributions, State, local agencies contractor; definitions](19-44a/19-44A-20.26.md) · 632 words
+- [N.J.S.A. 19:44A-20.27. Annual disclosure statement, business entities, contributions filed with ELEC; definitions; enforcement](19-44a/19-44A-20.27.md) · 560 words
+- [N.J.S.A. 19:44A-21. Criminal penalties; forfeiture of office](19-44a/19-44A-21.md) · 432 words
+- [N.J.S.A. 19:44A-22. Violations; civil penalties; forfeiture](19-44a/19-44A-22.md) · 797 words
+- [N.J.S.A. 19:44A-22.1. Summary action by candidate, injunctive relief](19-44a/19-44A-22.1.md) · 315 words
+- [N.J.S.A. 19:44A-22.2. Findings, declarations relative to campaign advertisements](19-44a/19-44A-22.2.md) · 175 words
+- [N.J.S.A. 19:44A-22.3. Communications financing, report to Election Law Enforcement Commission; violations, penalties; rules, regulations](19-44a/19-44A-22.3.md) · 858 words
+- [N.J.S.A. 19:44A-23. Construction of act](19-44a/19-44A-23.md) · 29 words
+- [N.J.S.A. 19:44A-24. Supersedure of inconsistent acts](19-44a/19-44A-24.md) · 28 words
+- [N.J.S.A. 19:44A-25. Severability](19-44a/19-44A-25.md) · 62 words
+- [N.J.S.A. 19:44A-26. Repeals](19-44a/19-44A-26.md) · 38 words
+- [N.J.S.A. 19:44A-27. Public policy](19-44a/19-44A-27.md) · 104 words
+- [N.J.S.A. 19:44A-27.1. Ineligibility of certain candidates for public financing](19-44a/19-44A-27.1.md) · 178 words
+- [N.J.S.A. 19:44A-27.2. Rules, regulations concerning disclosures and organization](19-44a/19-44A-27.2.md) · 66 words
+- [N.J.S.A. 19:44A-28. Application of act](19-44a/19-44A-28.md) · 91 words
+- [N.J.S.A. 19:44A-29. Contribution limits, gubernatorial elections](19-44a/19-44A-29.md) · 1,455 words
+- [N.J.S.A. 19:44A-29.1. Limits on contributions, expenditures](19-44a/19-44A-29.1.md) · 60 words
+- [N.J.S.A. 19:44A-30. Appropriations for fund for election campaign expenses](19-44a/19-44A-30.md) · 156 words
+- [N.J.S.A. 19:44A-32. Primary and general election bank accounts of candidates; deposits; expenditures; nonliability of banks](19-44a/19-44A-32.md) · 346 words
+- [N.J.S.A. 19:44A-33. Public funding](19-44a/19-44A-33.md) · 367 words
+- [N.J.S.A. 19:44A-33.1. Substituted candidates for nomination for Governor, eligibility as qualified candidate](19-44a/19-44A-33.1.md) · 246 words
+- [N.J.S.A. 19:44A-34. Separate bank accounts for other funds; disposition of contributions of political committees](19-44a/19-44A-34.md) · 211 words
+- [N.J.S.A. 19:44A-35. Expenditures from fund for election campaign expenses; rules and regulations; purposes; return of unexpended funds](19-44a/19-44A-35.md) · 344 words
+- [N.J.S.A. 19:44A-36. Funds considered "spend in aid of the candidacy of any candidate or candidates."](19-44a/19-44A-36.md) · 79 words
+- [N.J.S.A. 19:44A-37. Statements from gubernatorial candidates; posting on websites](19-44a/19-44A-37.md) · 265 words
+- [N.J.S.A. 19:44A-38. Rules and regulations](19-44a/19-44A-38.md) · 28 words
+- [N.J.S.A. 19:44A-40. Violations; misdemeanor; forfeiture of office](19-44a/19-44A-40.md) · 111 words
+- [N.J.S.A. 19:44A-41. Violations; fines; hearings; assessment of penalty](19-44a/19-44A-41.md) · 311 words
+- [N.J.S.A. 19:44A-42. Liberal construction of act](19-44a/19-44A-42.md) · 19 words
+- [N.J.S.A. 19:44A-43. Severability](19-44a/19-44A-43.md) · 62 words
+- [N.J.S.A. 19:44A-44. Borrowing by candidates](19-44a/19-44A-44.md) · 356 words
+- [N.J.S.A. 19:44A-45. Interactive debates](19-44a/19-44A-45.md) · 426 words
+- [N.J.S.A. 19:44A-46. Number of debates; timing, sponsorship](19-44a/19-44A-46.md) · 797 words
+- [N.J.S.A. 19:44A-47. Repayment by debate non-participant](19-44a/19-44A-47.md) · 482 words
+
+## Vote by Mail Law
+
+- [N.J.S.A. 19:63-1. Short title](19-63/19-63-1.md) · 17 words
+- [N.J.S.A. 19:63-2. Definitions relative to voting by mail](19-63/19-63-2.md) · 138 words
+- [N.J.S.A. 19:63-3. Procedure for use of mail-in ballot](19-63/19-63-3.md) · 919 words
+- [N.J.S.A. 19:63-3.1. Additions to list of mail-in voters](19-63/19-63-3.1.md) · 250 words
+- [N.J.S.A. 19:63-4. Application for mail-in ballot; authorized messenger, bearer](19-63/19-63-4.md) · 381 words
+- [N.J.S.A. 19:63-5. Application for mail-in ballot to county clerk](19-63/19-63-5.md) · 175 words
+- [N.J.S.A. 19:63-6. Publication of notice](19-63/19-63-6.md) · 954 words
+- [N.J.S.A. 19:63-6.1. Voter education campaign, vote by mail status; removal, change, potential](19-63/19-63-6.1.md) · 98 words
+- [N.J.S.A. 19:63-7. Printing of mail-in ballots](19-63/19-63-7.md) · 156 words
+- [N.J.S.A. 19:63-7.1. Production, transmission of mail-in ballots in certain circumstances](19-63/19-63-7.1.md) · 212 words
+- [N.J.S.A. 19:63-8. Verification of voter's signature for issuance of mail-in ballot; actions upon disapproval](19-63/19-63-8.md) · 342 words
+- [N.J.S.A. 19:63-9. Delivery of mail-in ballots](19-63/19-63-9.md) · 600 words
+- [N.J.S.A. 19:63-10. Forwarding of requests to county board of elections, lists of requests kept](19-63/19-63-10.md) · 238 words
+- [N.J.S.A. 19:63-11. Ballots marked "Official Mail-In Ballot."](19-63/19-63-11.md) · 695 words
+- [N.J.S.A. 19:63-12. Directions for preparation, transmission of mail-in ballot; free-access system](19-63/19-63-12.md) · 701 words
+- [N.J.S.A. 19:63-13. Certificate of mail-in voter](19-63/19-63-13.md) · 527 words
+- [N.J.S.A. 19:63-14. Certification by county clerk](19-63/19-63-14.md) · 53 words
+- [N.J.S.A. 19:63-15. Marking of applicant's record](19-63/19-63-15.md) · 336 words
+- [N.J.S.A. 19:63-16. Marking, delivery of mail-in ballot](19-63/19-63-16.md) · 609 words
+- [N.J.S.A. 19:63-16.1. Options for delivery of mail-in ballot by voter](19-63/19-63-16.1.md) · 1,537 words
+- [N.J.S.A. 19:63-17. Actions of county board of elections relative to mail-in ballot](19-63/19-63-17.md) · 2,143 words
+- [N.J.S.A. 19:63-17.1. Determination of validity of mail-in ballot](19-63/19-63-17.1.md) · 132 words
+- [N.J.S.A. 19:63-17.2. Educational materials for "evaluators."](19-63/19-63-17.2.md) · 423 words
+- [N.J.S.A. 19:63-19. Mail-in ballot deemed valid](19-63/19-63-19.md) · 98 words
+- [N.J.S.A. 19:63-20. Mail-in voters, certain, not permitted to vote in person](19-63/19-63-20.md) · 281 words
+- [N.J.S.A. 19:63-21. Rejection of ballot mailed in by voter subsequently deceased](19-63/19-63-21.md) · 58 words
+- [N.J.S.A. 19:63-22. Opening of mail-in ballot](19-63/19-63-22.md) · 766 words
+- [N.J.S.A. 19:63-23. Marking in voting records of information relative to mail-in ballots](19-63/19-63-23.md) · 270 words
+- [N.J.S.A. 19:63-24. Board of elections to keep voted mail-in ballots and certifications for two years](19-63/19-63-24.md) · 119 words
+- [N.J.S.A. 19:63-25. Powers exercised over mail-in voting](19-63/19-63-25.md) · 38 words
+- [N.J.S.A. 19:63-26. No election held invalid due to mail-in ballots](19-63/19-63-26.md) · 37 words
+- [N.J.S.A. 19:63-27. Ballot required to be sealed before delivery](19-63/19-63-27.md) · 88 words
+- [N.J.S.A. 19:63-28. Violations, third degree crime; penalties](19-63/19-63-28.md) · 223 words
+- [N.J.S.A. 19:63-29. "Mail-in Ballot Local Reimbursement Fund."](19-63/19-63-29.md) · 193 words
+- [N.J.S.A. 19:63-30. Retroactivity](19-63/19-63-30.md) · 109 words
+- [N.J.S.A. 19:63-31. Conducting of November 2020 General Election](19-63/19-63-31.md) · 2,754 words
+
+## Eminent Domain Act
+
+- [N.J.S.A. 20:3-1. Short title](20-3/20-3-1.md) · 16 words
+- [N.J.S.A. 20:3-2. Definitions](20-3/20-3-2.md) · 534 words
+- [N.J.S.A. 20:3-3. Severability](20-3/20-3-3.md) · 59 words
+- [N.J.S.A. 20:3-4. Effective date](20-3/20-3-4.md) · 63 words
+- [N.J.S.A. 20:3-5. Jurisdiction](20-3/20-3-5.md) · 71 words
+- [N.J.S.A. 20:3-6. Application of act](20-3/20-3-6.md) · 342 words
+- [N.J.S.A. 20:3-7. Procedure in actions](20-3/20-3-7.md) · 76 words
+- [N.J.S.A. 20:3-8. Commencement of action](20-3/20-3-8.md) · 55 words
+- [N.J.S.A. 20:3-9. Process](20-3/20-3-9.md) · 45 words
+- [N.J.S.A. 20:3-10. Lis pendens](20-3/20-3-10.md) · 163 words
+- [N.J.S.A. 20:3-11. Denial of authority to condemn](20-3/20-3-11.md) · 48 words
+- [N.J.S.A. 20:3-12. Appointment of commissioners and hearings](20-3/20-3-12.md) · 801 words
+- [N.J.S.A. 20:3-13. Appeal](20-3/20-3-13.md) · 293 words
+- [N.J.S.A. 20:3-14. Agreement as to compensation](20-3/20-3-14.md) · 81 words
+- [N.J.S.A. 20:3-15. Exclusion](20-3/20-3-15.md) · 19 words
+- [N.J.S.A. 20:3-16. Preliminary entry](20-3/20-3-16.md) · 172 words
+- [N.J.S.A. 20:3-17. Possession of property and declaration of taking](20-3/20-3-17.md) · 280 words
+- [N.J.S.A. 20:3-18. Deposit of estimated compensation](20-3/20-3-18.md) · 101 words
+- [N.J.S.A. 20:3-19. Right to possession and vesting of title](20-3/20-3-19.md) · 343 words
+- [N.J.S.A. 20:3-20. Nature of title condemned](20-3/20-3-20.md) · 71 words
+- [N.J.S.A. 20:3-21. Date of vesting of title](20-3/20-3-21.md) · 101 words
+- [N.J.S.A. 20:3-22. Appeal not to affect right to possession and vesting of title](20-3/20-3-22.md) · 30 words
+- [N.J.S.A. 20:3-23. Withdrawal of funds](20-3/20-3-23.md) · 201 words
+- [N.J.S.A. 20:3-24. Revesting of title and restoration of possession](20-3/20-3-24.md) · 85 words
+- [N.J.S.A. 20:3-25. Compelling condemnor to file declaration of taking](20-3/20-3-25.md) · 96 words
+- [N.J.S.A. 20:3-26. Owner reimbursement by condemnor](20-3/20-3-26.md) · 309 words
+- [N.J.S.A. 20:3-27. Deposit and withdrawal of funds not prejudicial](20-3/20-3-27.md) · 48 words
+- [N.J.S.A. 20:3-28. Fees of clerk of the court](20-3/20-3-28.md) · 39 words
+- [N.J.S.A. 20:3-29. Compensation](20-3/20-3-29.md) · 35 words
+- [N.J.S.A. 20:3-29.1. Compensation for loss of income](20-3/20-3-29.1.md) · 150 words
+- [N.J.S.A. 20:3-30. Determination date of just compensation](20-3/20-3-30.md) · 162 words
+- [N.J.S.A. 20:3-31. Payment of interest](20-3/20-3-31.md) · 115 words
+- [N.J.S.A. 20:3-32. Disputes as to interest](20-3/20-3-32.md) · 45 words
+- [N.J.S.A. 20:3-33. Possession by individuals or private corporations](20-3/20-3-33.md) · 116 words
+- [N.J.S.A. 20:3-34. Deposit of funds where ownership in dispute](20-3/20-3-34.md) · 117 words
+- [N.J.S.A. 20:3-35. Abandonment of proceedings](20-3/20-3-35.md) · 153 words
+- [N.J.S.A. 20:3-36. Method of abandonment](20-3/20-3-36.md) · 12 words
+- [N.J.S.A. 20:3-37. Uneconomic remnants](20-3/20-3-37.md) · 45 words
+- [N.J.S.A. 20:3-38. Blighted areas](20-3/20-3-38.md) · 47 words
+- [N.J.S.A. 20:3-39. Housing authority or redevelopment agency; declaration of taking](20-3/20-3-39.md) · 58 words
+- [N.J.S.A. 20:3-40. Acquisitions by State colleges; declaration of taking](20-3/20-3-40.md) · 44 words
+- [N.J.S.A. 20:3-41. Lands etc. needed for defense or for airports; declaration of taking](20-3/20-3-41.md) · 120 words
+- [N.J.S.A. 20:3-42. Recovery of taxes or other municipal liens or charges](20-3/20-3-42.md) · 52 words
+- [N.J.S.A. 20:3-43. Right of owner to recover amount awarded; lien](20-3/20-3-43.md) · 108 words
+- [N.J.S.A. 20:3-44. Payment of amount of judgment on appeal; right to possession; lien, other remedies](20-3/20-3-44.md) · 128 words
+- [N.J.S.A. 20:3-45. Condemnation of public utility property by municipality; after acquired property and improvements](20-3/20-3-45.md) · 258 words
+- [N.J.S.A. 20:3-46. Sidewalks; lands condemned for highways to include; condemnation of lands for sidewalks](20-3/20-3-46.md) · 253 words
+- [N.J.S.A. 20:3-47. Improvement with payment for property taken by assessments against improvement; election to proceed under separate statute](20-3/20-3-47.md) · 90 words
+- [N.J.S.A. 20:3-48. Reference to prior law as reference to this act](20-3/20-3-48.md) · 54 words
+- [N.J.S.A. 20:3-49. Repeal of chapter 1 of Title 20 and P.L.1942, chapter 14](20-3/20-3-49.md) · 59 words
+- [N.J.S.A. 20:3-50. Repeal of inconsistent acts; application of act to agencies, utilities, etc. with power of eminent domain](20-3/20-3-50.md) · 60 words
+
+## Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act
+
+- [N.J.S.A. 24:6I-31. Short title](24-6i/24-6I-31.md) · 22 words
+- [N.J.S.A. 24:6I-32. Findings, declarations relative to the regulation and use of cannabis](24-6i/24-6I-32.md) · 418 words
+- [N.J.S.A. 24:6I-33. Definitions relative to the regulation and use of cannabis](24-6i/24-6I-33.md) · 3,422 words
+- [N.J.S.A. 24:6I-34. Commission activities associated with the personal use of cannabis](24-6i/24-6I-34.md) · 1,064 words
+- [N.J.S.A. 24:6I-35. Regulation of cannabis](24-6i/24-6I-35.md) · 4,403 words
+- [N.J.S.A. 24:6I-36. Application for license or conditional license](24-6i/24-6I-36.md) · 7,300 words
+- [N.J.S.A. 24:6I-37. Class I Cannabis Cultivator license](24-6i/24-6I-37.md) · 1,613 words
+- [N.J.S.A. 24:6I-38. Grow canopies for licensed cannabis cultivators](24-6i/24-6I-38.md) · 397 words
+- [N.J.S.A. 24:6I-39. Class 2 cannabis manufacturer license](24-6i/24-6I-39.md) · 1,432 words
+- [N.J.S.A. 24:6I-40. Class 3 cannabis wholesaler license](24-6i/24-6I-40.md) · 1,411 words
+- [N.J.S.A. 24:6I-41. Class 4 cannabis distributor license](24-6i/24-6I-41.md) · 1,418 words
+- [N.J.S.A. 24:6I-42. Class 5 cannabis retailer license](24-6i/24-6I-42.md) · 1,759 words
+- [N.J.S.A. 24:6I-43. Class 6 cannabis delivery license](24-6i/24-6I-43.md) · 1,502 words
+- [N.J.S.A. 24:6I-44. Personal use cannabis handlers, transportation and delivery of cannabis and cannabis items](24-6i/24-6I-44.md) · 2,603 words
+- [N.J.S.A. 24:6I-45. Municipal regulations or ordinances](24-6i/24-6I-45.md) · 1,126 words
+- [N.J.S.A. 24:6I-46. Marketplace regulation](24-6i/24-6I-46.md) · 3,523 words
+- [N.J.S.A. 24:6I-47. Medical cannabis provisions](24-6i/24-6I-47.md) · 622 words
+- [N.J.S.A. 24:6I-48. Medical cannabis - additional regulatory requirements](24-6i/24-6I-48.md) · 159 words
+- [N.J.S.A. 24:6I-48.5. Sale of intoxicating hemp beverages, licensing](24-6i/24-6I-48.5.md) · 498 words
+- [N.J.S.A. 24:6I-48.6. Sale of intoxicating hemp beverages, excise tax](24-6i/24-6I-48.6.md) · 71 words
+- [N.J.S.A. 24:6I-49. Business treatment of cannabis establishments, distributors, and delivery services](24-6i/24-6I-49.md) · 786 words
+- [N.J.S.A. 24:6I-50. Cannabis regulatory, enforcement assistance, and marketplace modernization fund](24-6i/24-6I-50.md) · 1,407 words
+- [N.J.S.A. 24:6I-51. Licensee and consumer protections](24-6i/24-6I-51.md) · 307 words
+- [N.J.S.A. 24:6I-52. Employers, driving, minors and control of property](24-6i/24-6I-52.md) · 1,210 words
+- [N.J.S.A. 24:6I-53. Contract enforceability](24-6i/24-6I-53.md) · 101 words
+- [N.J.S.A. 24:6I-54. Federal and interstate relations](24-6i/24-6I-54.md) · 224 words
+- [N.J.S.A. 24:6I-55. Limitations](24-6i/24-6I-55.md) · 195 words
+- [N.J.S.A. 24:6I-56. Severability](24-6i/24-6I-56.md) · 73 words
+
+## Air Pollution Control Act
+
+- [N.J.S.A. 26:2C-1. Short title](26-2c/26-2C-1.md) · 16 words
+- [N.J.S.A. 26:2C-2. Definitions](26-2c/26-2C-2.md) · 1,401 words
+- [N.J.S.A. 26:2C-3.1. Air pollution control commission abolished; transfer of functions, powers and duties](26-2c/26-2C-3.1.md) · 34 words
+- [N.J.S.A. 26:2C-3.2. Clean Air Council](26-2c/26-2C-3.2.md) · 456 words
+- [N.J.S.A. 26:2C-3.2a. Clean air council; membership by state commissioner of health](26-2c/26-2C-3.2a.md) · 40 words
+- [N.J.S.A. 26:2C-3.3. Powers and duties of council](26-2c/26-2C-3.3.md) · 211 words
+- [N.J.S.A. 26:2C-8. Powers of department relative to air pollution](26-2c/26-2C-8.md) · 330 words
+- [N.J.S.A. 26:2C-8.1. Codes, rules, regulations concerning motor vehicles](26-2c/26-2C-8.1.md) · 213 words
+- [N.J.S.A. 26:2C-8.2. Applicability of code, rule, regulation to classes of vehicles](26-2c/26-2C-8.2.md) · 47 words
+- [N.J.S.A. 26:2C-8.3. Standards and requirements for control of air contaminants; motor vehicles having air pollution control devices](26-2c/26-2C-8.3.md) · 53 words
+- [N.J.S.A. 26:2C-8.4. Standards and requirements for control of air contaminants, motor vehicles without air pollution control devices](26-2c/26-2C-8.4.md) · 115 words
+- [N.J.S.A. 26:2C-8.5. Manner of formulation and promulgation of codes, rules and regulations](26-2c/26-2C-8.5.md) · 28 words
+- [N.J.S.A. 26:2C-8.10. Sale, use of reformulated gasoline; program expiration](26-2c/26-2C-8.10.md) · 177 words
+- [N.J.S.A. 26:2C-8.11. Air pollution control rules, regulations](26-2c/26-2C-8.11.md) · 221 words
+- [N.J.S.A. 26:2C-8.14. Written report, list, inventory](26-2c/26-2C-8.14.md) · 206 words
+- [N.J.S.A. 26:2C-8.15. Findings, declarations relative to California Low Emission Vehicle program](26-2c/26-2C-8.15.md) · 441 words
+- [N.J.S.A. 26:2C-8.16. Definitions relative to low emission vehicles](26-2c/26-2C-8.16.md) · 338 words
+- [N.J.S.A. 26:2C-8.17. Implementation of California Low Emission Vehicle program; substantive changes](26-2c/26-2C-8.17.md) · 204 words
+- [N.J.S.A. 26:2C-8.17a. Extended warranty for partial zero emission vehicles](26-2c/26-2C-8.17a.md) · 84 words
+- [N.J.S.A. 26:2C-8.18. Zero emission vehicle credit bank](26-2c/26-2C-8.18.md) · 566 words
+- [N.J.S.A. 26:2C-8.22. Findings, declarations relative to MTBE](26-2c/26-2C-8.22.md) · 231 words
+- [N.J.S.A. 26:2C-8.23. Definitions relative to MTBE](26-2c/26-2C-8.23.md) · 19 words
+- [N.J.S.A. 26:2C-8.24. Prohibitions against sale in State of gasoline containing MTBE](26-2c/26-2C-8.24.md) · 82 words
+- [N.J.S.A. 26:2C-8.25. Rules, regulations](26-2c/26-2C-8.25.md) · 27 words
+- [N.J.S.A. 26:2C-8.26. Findings, declarations relative to regulation of fine particle emissions from diesel engines](26-2c/26-2C-8.26.md) · 599 words
+- [N.J.S.A. 26:2C-8.27. Definitions relative to regulation of fine particle emissions from diesel engines](26-2c/26-2C-8.27.md) · 1,329 words
+- [N.J.S.A. 26:2C-8.28. DEP rules, regulations](26-2c/26-2C-8.28.md) · 1,181 words
+- [N.J.S.A. 26:2C-8.29. DEP to consult when developing rules, regulations concerning diesel commercial buses](26-2c/26-2C-8.29.md) · 292 words
+- [N.J.S.A. 26:2C-8.30. Public outreach program to owners of affected vehicles, equipment](26-2c/26-2C-8.30.md) · 128 words
+- [N.J.S.A. 26:2C-8.31. Closed crankcase technology for regulated school buses](26-2c/26-2C-8.31.md) · 830 words
+- [N.J.S.A. 26:2C-8.32. Study to identify, quantify sources of fine particles in cabin of regulated school buses](26-2c/26-2C-8.32.md) · 1,256 words
+- [N.J.S.A. 26:2C-8.33. Rules and regulations relative to idling school buses, consistency with "Air Pollution Control Act (1954)."](26-2c/26-2C-8.33.md) · 409 words
+- [N.J.S.A. 26:2C-8.34. Submissions to DEP by owner of regulated vehicle, equipment](26-2c/26-2C-8.34.md) · 1,732 words
+- [N.J.S.A. 26:2C-8.35. Approval of fleet retrofit plans](26-2c/26-2C-8.35.md) · 966 words
+- [N.J.S.A. 26:2C-8.36. Anniversary date of plans, submissions required from owner](26-2c/26-2C-8.36.md) · 1,101 words
+- [N.J.S.A. 26:2C-8.37. Inapplicability relative to vehicles, equipment meeting federal standard](26-2c/26-2C-8.37.md) · 82 words
+- [N.J.S.A. 26:2C-8.38. Voluntary repowering, replacing, or rebuilding of equipment](26-2c/26-2C-8.38.md) · 121 words
+- [N.J.S.A. 26:2C-8.39. Record listing for each regulated vehicle, piece of equipment](26-2c/26-2C-8.39.md) · 368 words
+- [N.J.S.A. 26:2C-8.40. Labeling of retrofit devices](26-2c/26-2C-8.40.md) · 71 words
+- [N.J.S.A. 26:2C-8.41. Compliance forms for regulated equipment](26-2c/26-2C-8.41.md) · 254 words
+- [N.J.S.A. 26:2C-8.42. Issuance of one-page compliance forms](26-2c/26-2C-8.42.md) · 667 words
+- [N.J.S.A. 26:2C-8.43. Retaining form on vehicle, piece of equipment; record copies](26-2c/26-2C-8.43.md) · 742 words
+- [N.J.S.A. 26:2C-8.44. MVC rules, regulations relative to one-time confirmation of compliance with plans](26-2c/26-2C-8.44.md) · 564 words
+- [N.J.S.A. 26:2C-8.45. Alternative approach for reimbursement of cost for retrofit devices](26-2c/26-2C-8.45.md) · 498 words
+- [N.J.S.A. 26:2C-8.46. Joint rules, regulations relative to training](26-2c/26-2C-8.46.md) · 180 words
+- [N.J.S.A. 26:2C-8.47. Consultation when adopting rules, regulations](26-2c/26-2C-8.47.md) · 92 words
+- [N.J.S.A. 26:2C-8.48. Coordination of programs by DEP with MVC and DLPS](26-2c/26-2C-8.48.md) · 90 words
+- [N.J.S.A. 26:2C-8.49. Coordination of programs by DLPS with DEP and MVC](26-2c/26-2C-8.49.md) · 64 words
+- [N.J.S.A. 26:2C-8.50. Percentage of ultra-low sulfur diesel fuel required on-road](26-2c/26-2C-8.50.md) · 369 words
+- [N.J.S.A. 26:2C-8.51. Inapplicability relative to farm vehicles, equipment](26-2c/26-2C-8.51.md) · 42 words
+- [N.J.S.A. 26:2C-8.52. Violations, penalties](26-2c/26-2C-8.52.md) · 638 words
+- [N.J.S.A. 26:2C-8.53. "Diesel Risk Mitigation Fund"; money credited, use](26-2c/26-2C-8.53.md) · 461 words
+- [N.J.S.A. 26:2C-8.54. Allocation of moneys in fund, application for reimbursement](26-2c/26-2C-8.54.md) · 234 words
+- [N.J.S.A. 26:2C-8.55. Rules, regulations relative to filing requirements for reimbursement](26-2c/26-2C-8.55.md) · 316 words
+- [N.J.S.A. 26:2C-8.56. Denial of application for reimbursement](26-2c/26-2C-8.56.md) · 194 words
+- [N.J.S.A. 26:2C-8.57. Prohibitions relative to certain retrofitting of diesel-powered vehicles](26-2c/26-2C-8.57.md) · 87 words
+- [N.J.S.A. 26:2C-8.58. "Electric School Bus Program" implemented](26-2c/26-2C-8.58.md) · 1,805 words
+- [N.J.S.A. 26:2C-9. Department's duties relative to air pollution control; fees](26-2c/26-2C-9.md) · 571 words
+- [N.J.S.A. 26:2C-9.1. Interference with performance of duties; entrance to premises](26-2c/26-2C-9.1.md) · 75 words
+- [N.J.S.A. 26:2C-9.2. Regulation of equipment, control apparatus](26-2c/26-2C-9.2.md) · 2,158 words
+- [N.J.S.A. 26:2C-9.3. Findings, declarations, determinations](26-2c/26-2C-9.3.md) · 213 words
+- [N.J.S.A. 26:2C-9.4. Construction, etc., of air pollution control equipment during pendency of permit application](26-2c/26-2C-9.4.md) · 716 words
+- [N.J.S.A. 26:2C-9.5. Emission fees](26-2c/26-2C-9.5.md) · 373 words
+- [N.J.S.A. 26:2C-9.6. Dedication, appropriation of revenues](26-2c/26-2C-9.6.md) · 195 words
+- [N.J.S.A. 26:2C-9.7. Annual report on air quality](26-2c/26-2C-9.7.md) · 205 words
+- [N.J.S.A. 26:2C-9.8. Rules, regulations; fees](26-2c/26-2C-9.8.md) · 594 words
+- [N.J.S.A. 26:2C-14. Order to cease](26-2c/26-2C-14.md) · 218 words
+- [N.J.S.A. 26:2C-14.1. Hearing on request; final order](26-2c/26-2C-14.1.md) · 189 words
+- [N.J.S.A. 26:2C-16. Evidence at hearing; transcript](26-2c/26-2C-16.md) · 63 words
+- [N.J.S.A. 26:2C-17. Hearings before department](26-2c/26-2C-17.md) · 120 words
+- [N.J.S.A. 26:2C-19. Actions to prohibit and prevent violations; civil administrative penalty; civil penalty; notice of release of air contaminants; penalties; alternative dispute resolution](26-2c/26-2C-19.md) · 827 words
+- [N.J.S.A. 26:2C-19.1. Findings, declaration](26-2c/26-2C-19.1.md) · 210 words
+- [N.J.S.A. 26:2C-19.2. Entitlement to affirmative defense](26-2c/26-2C-19.2.md) · 271 words
+- [N.J.S.A. 26:2C-19.3. No entitlement to affirmative defense](26-2c/26-2C-19.3.md) · 55 words
+- [N.J.S.A. 26:2C-19.4. Construction of act](26-2c/26-2C-19.4.md) · 45 words
+- [N.J.S.A. 26:2C-19.5. Rules, regulations; unavailability of affirmative defense](26-2c/26-2C-19.5.md) · 137 words
+- [N.J.S.A. 26:2C-20. Review](26-2c/26-2C-20.md) · 43 words
+- [N.J.S.A. 26:2C-21. Existing remedies not impaired](26-2c/26-2C-21.md) · 31 words
+- [N.J.S.A. 26:2C-22. Relation of local ordinances or regulations to State law](26-2c/26-2C-22.md) · 531 words
+- [N.J.S.A. 26:2C-23. Functions of Department of Health not impaired](26-2c/26-2C-23.md) · 45 words
+- [N.J.S.A. 26:2C-24. Clean air scholarship intern program](26-2c/26-2C-24.md) · 285 words
+- [N.J.S.A. 26:2C-25. Graduate study program](26-2c/26-2C-25.md) · 70 words
+- [N.J.S.A. 26:2C-25.1. Small Business Compliance Advisory Panel](26-2c/26-2C-25.1.md) · 397 words
+- [N.J.S.A. 26:2C-25.2. Industry, environmental work groups](26-2c/26-2C-25.2.md) · 167 words
+- [N.J.S.A. 26:2C-26. Short title](26-2c/26-2C-26.md) · 17 words
+- [N.J.S.A. 26:2C-27. Legislative findings](26-2c/26-2C-27.md) · 57 words
+- [N.J.S.A. 26:2C-28. "Area" defined](26-2c/26-2C-28.md) · 71 words
+- [N.J.S.A. 26:2C-29. Air pollution emergency; determination](26-2c/26-2C-29.md) · 263 words
+- [N.J.S.A. 26:2C-30. Proclamation by Governor](26-2c/26-2C-30.md) · 31 words
+- [N.J.S.A. 26:2C-31. Gubernatorial order; duration](26-2c/26-2C-31.md) · 92 words
+- [N.J.S.A. 26:2C-32. Enforcement of orders](26-2c/26-2C-32.md) · 242 words
+- [N.J.S.A. 26:2C-33. Violation of order; penalty](26-2c/26-2C-33.md) · 80 words
+- [N.J.S.A. 26:2C-34. Liability for torts in enforcement of order](26-2c/26-2C-34.md) · 46 words
+- [N.J.S.A. 26:2C-35. Aggrieved persons; hearing; notice](26-2c/26-2C-35.md) · 160 words
+- [N.J.S.A. 26:2C-36. Stand-by orders](26-2c/26-2C-36.md) · 143 words
+- [N.J.S.A. 26:2C-37. Short title](26-2c/26-2C-37.md) · 16 words
+- [N.J.S.A. 26:2C-38. Findings, declarations relative to greenhouse gas emissions](26-2c/26-2C-38.md) · 390 words
+- [N.J.S.A. 26:2C-39. Definitions relative to greenhouse gas emissions](26-2c/26-2C-39.md) · 143 words
+- [N.J.S.A. 26:2C-40. Limit on Statewide greenhouse gas emissions mandated for 2020, 2050](26-2c/26-2C-40.md) · 127 words
+- [N.J.S.A. 26:2C-41. Rules, regulations for monitoring, reporting emissions](26-2c/26-2C-41.md) · 419 words
+- [N.J.S.A. 26:2C-42. Evaluation of policies and measures; reports](26-2c/26-2C-42.md) · 470 words
+- [N.J.S.A. 26:2C-43. Reports](26-2c/26-2C-43.md) · 174 words
+- [N.J.S.A. 26:2C-44. Designation of independent research panel to review agency reports](26-2c/26-2C-44.md) · 202 words
+- [N.J.S.A. 26:2C-45. Findings, declarations relative to reduction of greenhouse gas emissions](26-2c/26-2C-45.md) · 504 words
+- [N.J.S.A. 26:2C-46. Definitions relative to reduction of greenhouse gas emissions](26-2c/26-2C-46.md) · 445 words
+- [N.J.S.A. 26:2C-47. Greenhouse gas emissions allowance trading program](26-2c/26-2C-47.md) · 543 words
+- [N.J.S.A. 26:2C-48. Certified dispatch agreement facility eligible to purchase allowances, price](26-2c/26-2C-48.md) · 319 words
+- [N.J.S.A. 26:2C-49. Certification that dispatch agreement facility qualifies for purchase of allowances](26-2c/26-2C-49.md) · 436 words
+- [N.J.S.A. 26:2C-50. "Global Warming Solutions Fund."](26-2c/26-2C-50.md) · 81 words
+- [N.J.S.A. 26:2C-51. Coordination in administration of programs; use of moneys](26-2c/26-2C-51.md) · 954 words
+- [N.J.S.A. 26:2C-52. Guidelines, priority ranking system for allocation of funds](26-2c/26-2C-52.md) · 410 words
+- [N.J.S.A. 26:2C-53. Annual appropriation of moneys in fund](26-2c/26-2C-53.md) · 211 words
+- [N.J.S.A. 26:2C-54. Interim decision as to comparability of national program; rules, regulations; final decision; disposition of allowances](26-2c/26-2C-54.md) · 407 words
+- [N.J.S.A. 26:2C-55. Authority of commissioner, board president](26-2c/26-2C-55.md) · 275 words
+- [N.J.S.A. 26:2C-56. Action plan for ratepayer relief, certain circumstances](26-2c/26-2C-56.md) · 100 words
+- [N.J.S.A. 26:2C-57. Severability](26-2c/26-2C-57.md) · 56 words
+- [N.J.S.A. 26:2C-58. State required to join United States Climate Alliance](26-2c/26-2C-58.md) · 38 words
+- [N.J.S.A. 26:2C-59. 20-year time horizon for calculating global warming potential to measure global warming impact of greenhouse gases](26-2c/26-2C-59.md) · 178 words
+- [N.J.S.A. 26:2C-60. Definitions relative to reduction of greenhouse gas emissions](26-2c/26-2C-60.md) · 204 words
+- [N.J.S.A. 26:2C-61. Use of certain products prohibited](26-2c/26-2C-61.md) · 787 words
+- [N.J.S.A. 26:2C-63. Requirements concerning refrigerants](26-2c/26-2C-63.md) · 100 words
+- [N.J.S.A. 26:2C-64. Violations, enforcement and penalty](26-2c/26-2C-64.md) · 39 words
+- [N.J.S.A. 26:2C-65. Reports](26-2c/26-2C-65.md) · 165 words
+- [N.J.S.A. 26:2C-66. Construction of act](26-2c/26-2C-66.md) · 34 words
+- [N.J.S.A. 26:2C-67. Severability](26-2c/26-2C-67.md) · 48 words
+- [N.J.S.A. 26:2C-68. New Jersey Fuel Cell Task Force](26-2c/26-2C-68.md) · 625 words
+
+## Smoke-Free Air Act
+
+- [N.J.S.A. 26:3D-55. Short title](26-3d/26-3D-55.md) · 17 words
+- [N.J.S.A. 26:3D-56. Findings, declarations relative to smoking, use of electronic smoking devices in certain public places, workplaces](26-3d/26-3D-56.md) · 230 words
+- [N.J.S.A. 26:3D-57. Definitions relative to smoking, use of electronic smoking devices in certain public places, workplaces](26-3d/26-3D-57.md) · 779 words
+- [N.J.S.A. 26:3D-58. Smoking prohibited in certain public places, workplaces](26-3d/26-3D-58.md) · 87 words
+- [N.J.S.A. 26:3D-58.1. State psychiatric hospital, other facilities, prohibition of smoking, certain conditions](26-3d/26-3D-58.1.md) · 140 words
+- [N.J.S.A. 26:3D-58.2. Rules, regulations](26-3d/26-3D-58.2.md) · 29 words
+- [N.J.S.A. 26:3D-59. Exceptions](26-3d/26-3D-59.md) · 606 words
+- [N.J.S.A. 26:3D-60. Hotel, motel, lodging establishment, smoking permitted, certain areas](26-3d/26-3D-60.md) · 58 words
+- [N.J.S.A. 26:3D-61. Signage, requirements](26-3d/26-3D-61.md) · 175 words
+- [N.J.S.A. 26:3D-61.1. Prohibitions, penalties for smoking in certain outdoor public places](26-3d/26-3D-61.1.md) · 101 words
+- [N.J.S.A. 26:3D-62. Violations, fines, penalties; enforcement](26-3d/26-3D-62.md) · 659 words
+- [N.J.S.A. 26:3D-63. Supersedure of other laws, etc](26-3d/26-3D-63.md) · 102 words
+- [N.J.S.A. 26:3D-64. Rules, regulations](26-3d/26-3D-64.md) · 28 words
+
+## Medical Aid in Dying for the Terminally Ill Act
+
+- [N.J.S.A. 26:16-1. Short title](26-16/26-16-1.md) · 29 words
+- [N.J.S.A. 26:16-2. Findings, declarations relative to medical aid in dying for the terminally ill](26-16/26-16-2.md) · 284 words
+- [N.J.S.A. 26:16-3. Definitions relative to medical aid in dying for the terminally ill](26-16/26-16-3.md) · 604 words
+- [N.J.S.A. 26:16-4. Conditions for request for medication](26-16/26-16-4.md) · 87 words
+- [N.J.S.A. 26:16-5. Form for valid written request for medication](26-16/26-16-5.md) · 170 words
+- [N.J.S.A. 26:16-6. Responsibilities of attending physician](26-16/26-16-6.md) · 469 words
+- [N.J.S.A. 26:16-7. Conditions to be considered qualified terminally ill patient](26-16/26-16-7.md) · 77 words
+- [N.J.S.A. 26:16-8. Determination of capability of patient](26-16/26-16-8.md) · 152 words
+- [N.J.S.A. 26:16-9. Notification of next of kin required; exception](26-16/26-16-9.md) · 75 words
+- [N.J.S.A. 26:16-10. Oral, written request by patient, physician's actions](26-16/26-16-10.md) · 656 words
+- [N.J.S.A. 26:16-11. Documentation of New Jersey residency](26-16/26-16-11.md) · 107 words
+- [N.J.S.A. 26:16-12. Disposal of medication if patients chooses not to self-administer](26-16/26-16-12.md) · 75 words
+- [N.J.S.A. 26:16-13. Reporting of information, statistical report](26-16/26-16-13.md) · 301 words
+- [N.J.S.A. 26:16-14. Provisions in certain documents would not restrict request for medication](26-16/26-16-14.md) · 195 words
+- [N.J.S.A. 26:16-15. Construction of act](26-16/26-16-15.md) · 70 words
+- [N.J.S.A. 26:16-16. Certain persons not authorized to take action on behalf of patient](26-16/26-16-16.md) · 86 words
+- [N.J.S.A. 26:16-17. Immunity](26-16/26-16-17.md) · 331 words
+- [N.J.S.A. 26:16-18. Violations, degree of crime](26-16/26-16-18.md) · 186 words
+- [N.J.S.A. 26:16-19. Claims by governmental entity, certain circumstances](26-16/26-16-19.md) · 52 words
+- [N.J.S.A. 26:16-20. Form for request of medication](26-16/26-16-20.md) · 743 words
+
+## New Jersey Public Transportation Act (NJ Transit)
+
+- [N.J.S.A. 27:25-1. Short title](27-25/27-25-1.md) · 18 words
+- [N.J.S.A. 27:25-2. Legislative findings and declarations](27-25/27-25-2.md) · 182 words
+- [N.J.S.A. 27:25-3. Definitions](27-25/27-25-3.md) · 365 words
+- [N.J.S.A. 27:25-4. New Jersey Transit Corporation established; board; powers](27-25/27-25-4.md) · 1,586 words
+- [N.J.S.A. 27:25-4.1. Duties of board of directors](27-25/27-25-4.1.md) · 1,699 words
+- [N.J.S.A. 27:25-4.2. Passenger Advisory Committees](27-25/27-25-4.2.md) · 1,337 words
+- [N.J.S.A. 27:25-4.3. NJT not to issue badge to board of directors which may be mistaken for law enforcement badge](27-25/27-25-4.3.md) · 41 words
+- [N.J.S.A. 27:25-5. Powers and duties of corporation](27-25/27-25-5.md) · 2,301 words
+- [N.J.S.A. 27:25-5.1. Railroad passes for retired employees](27-25/27-25-5.1.md) · 122 words
+- [N.J.S.A. 27:25-5.2. Certificates; rules](27-25/27-25-5.2.md) · 42 words
+- [N.J.S.A. 27:25-5.3. Restrictions](27-25/27-25-5.3.md) · 96 words
+- [N.J.S.A. 27:25-5.4. Illegal use](27-25/27-25-5.4.md) · 114 words
+- [N.J.S.A. 27:25-5.5. Confiscation of certificate](27-25/27-25-5.5.md) · 30 words
+- [N.J.S.A. 27:25-5.6. Definitions relative to rail passenger service](27-25/27-25-5.6.md) · 263 words
+- [N.J.S.A. 27:25-5.7. Payment for service; proof of payment](27-25/27-25-5.7.md) · 68 words
+- [N.J.S.A. 27:25-5.8. Violation](27-25/27-25-5.8.md) · 67 words
+- [N.J.S.A. 27:25-5.9. Applicability to juveniles](27-25/27-25-5.9.md) · 37 words
+- [N.J.S.A. 27:25-5.10. Cooperation of passengers, required; violation](27-25/27-25-5.10.md) · 95 words
+- [N.J.S.A. 27:25-5.11. Form of complaint, summons](27-25/27-25-5.11.md) · 56 words
+- [N.J.S.A. 27:25-5.12. Fare enforcement officers](27-25/27-25-5.12.md) · 338 words
+- [N.J.S.A. 27:25-5.13. Immunity of fare enforcement officers](27-25/27-25-5.13.md) · 42 words
+- [N.J.S.A. 27:25-5.14. Rules, regulations](27-25/27-25-5.14.md) · 71 words
+- [N.J.S.A. 27:25-5.15. Complaint, proceedings; jurisdiction](27-25/27-25-5.15.md) · 151 words
+- [N.J.S.A. 27:25-5.16. Violation of act; penalty; distribution](27-25/27-25-5.16.md) · 151 words
+- [N.J.S.A. 27:25-5.17. Rail passes not affected](27-25/27-25-5.17.md) · 47 words
+- [N.J.S.A. 27:25-5.18. Use of wireless telephone, electronic communication devices by operator of public transportation service prohibited; exceptions](27-25/27-25-5.18.md) · 238 words
+- [N.J.S.A. 27:25-5.19. Provision of proof of travel for certain veterans](27-25/27-25-5.19.md) · 90 words
+- [N.J.S.A. 27:25-5.20. Findings, declarations relative to operation of trains](27-25/27-25-5.20.md) · 70 words
+- [N.J.S.A. 27:25-5.21. Person with suspended driver's license prohibited from operating a train](27-25/27-25-5.21.md) · 64 words
+- [N.J.S.A. 27:25-5.22. New Jersey Transit required to take action, adopt policies relative to persons injured, killed in incidents involving their vehicles](27-25/27-25-5.22.md) · 203 words
+- [N.J.S.A. 27:25-5.23. Office of real estate economic development and transit-oriented development established in NJT](27-25/27-25-5.23.md) · 91 words
+- [N.J.S.A. 27:25-5.24. Audits of the corporation](27-25/27-25-5.24.md) · 326 words
+- [N.J.S.A. 27:25-5.25. Appearances before Legislative committees](27-25/27-25-5.25.md) · 118 words
+- [N.J.S.A. 27:25-5.26. Chief ethics officer](27-25/27-25-5.26.md) · 154 words
+- [N.J.S.A. 27:25-5.27. Customer advocate, annual report](27-25/27-25-5.27.md) · 110 words
+- [N.J.S.A. 27:25-5.28. Duties of corporation](27-25/27-25-5.28.md) · 219 words
+- [N.J.S.A. 27:25-5.29. Prohibiting certain individuals from use of rail services](27-25/27-25-5.29.md) · 129 words
+- [N.J.S.A. 27:25-5a. Collapsible bicycles permitted on NJT passenger trains](27-25/27-25-5a.md) · 87 words
+- [N.J.S.A. 27:25-5b. Regulations relative to guide or service dogs](27-25/27-25-5b.md) · 153 words
+- [N.J.S.A. 27:25-5c. Access Link Customer Service Group](27-25/27-25-5c.md) · 341 words
+- [N.J.S.A. 27:25-5d. Operation of Access Link service under state of emergency](27-25/27-25-5d.md) · 121 words
+- [N.J.S.A. 27:25-5e. Compensation, paratransit workers, commercial vehicle travel restrictions; definition](27-25/27-25-5e.md) · 109 words
+- [N.J.S.A. 27:25-6. Contracts with public or private entity](27-25/27-25-6.md) · 274 words
+- [N.J.S.A. 27:25-7. Motorbus charter service; continuation of school bus services](27-25/27-25-7.md) · 150 words
+- [N.J.S.A. 27:25-8. Corporation, subsidiary not public utility; authority; jurisdiction; public hearings](27-25/27-25-8.md) · 1,300 words
+- [N.J.S.A. 27:25-8.1. Privately operated motorbus regular route service, requirements regarding curtailment of service](27-25/27-25-8.1.md) · 408 words
+- [N.J.S.A. 27:25-9. Proceedings for decrease in service; contract payments as available revenue](27-25/27-25-9.md) · 39 words
+- [N.J.S.A. 27:25-9.1. Schedules; motorbus regular route service, rail passenger service, ferry passenger service](27-25/27-25-9.1.md) · 168 words
+- [N.J.S.A. 27:25-10. Purchase and improvement of capital equipment and facilities](27-25/27-25-10.md) · 106 words
+- [N.J.S.A. 27:25-11. Purchases, advertising; bids; awarding of contract](27-25/27-25-11.md) · 1,419 words
+- [N.J.S.A. 27:25-12. Affirmative action programs](27-25/27-25-12.md) · 165 words
+- [N.J.S.A. 27:25-13. Power of acquisition by purchase, condemnation, lease, gift or otherwise; exercise of power of condemnation](27-25/27-25-13.md) · 700 words
+- [N.J.S.A. 27:25-14. Employer-employee relations](27-25/27-25-14.md) · 1,471 words
+- [N.J.S.A. 27:25-15. Officers, employees and professional consultants; powers and duties of corporation](27-25/27-25-15.md) · 301 words
+- [N.J.S.A. 27:25-15.1. New Jersey Transit Police Department; duties, appointments, training](27-25/27-25-15.1.md) · 736 words
+- [N.J.S.A. 27:25-15.1a. Participation in Police and Firemen's Retirement System](27-25/27-25-15.1a.md) · 408 words
+- [N.J.S.A. 27:25-15.1b. Liability to New Jersey Transit for training; terms defined](27-25/27-25-15.1b.md) · 434 words
+- [N.J.S.A. 27:25-15.1c. Applicability of "45-day" rule for violation of internal rules to NJ Transit police officers](27-25/27-25-15.1c.md) · 219 words
+- [N.J.S.A. 27:25-15.2. Executive Director of New Jersey Transit; duties](27-25/27-25-15.2.md) · 305 words
+- [N.J.S.A. 27:25-16. Taxes and assessments; exemption; in lieu payments; leases for private use](27-25/27-25-16.md) · 448 words
+- [N.J.S.A. 27:25-17. Liability for expenses of corporation](27-25/27-25-17.md) · 73 words
+- [N.J.S.A. 27:25-18. Exemptions from claims of creditors and levy, execution or attachment](27-25/27-25-18.md) · 25 words
+- [N.J.S.A. 27:25-19. Applicability of Contractual Liability Act](27-25/27-25-19.md) · 32 words
+- [N.J.S.A. 27:25-20. Reports by corporation](27-25/27-25-20.md) · 1,020 words
+- [N.J.S.A. 27:25-21. Purchases in name of commuter operating agency, its predecessors or commissioner of transportation to be property of corporation](27-25/27-25-21.md) · 62 words
+- [N.J.S.A. 27:25-22. Liberal construction](27-25/27-25-22.md) · 28 words
+- [N.J.S.A. 27:25-23. Severability](27-25/27-25-23.md) · 68 words
+- [N.J.S.A. 27:25-24. Reference to commuter operating agency to mean and refer to New Jersey transit corporation](27-25/27-25-24.md) · 36 words
+- [N.J.S.A. 27:25-24.1. Short title](27-25/27-25-24.1.md) · 19 words
+- [N.J.S.A. 27:25-24.2. NJT prohibited from asserting sovereign immunity in certain situations, subject to certain federal statutes, regulations](27-25/27-25-24.2.md) · 246 words
+- [N.J.S.A. 27:25-25. Short title](27-25/27-25-25.md) · 19 words
+- [N.J.S.A. 27:25-26. Legislative findings and declarations](27-25/27-25-26.md) · 243 words
+- [N.J.S.A. 27:25-27. Definitions](27-25/27-25-27.md) · 294 words
+- [N.J.S.A. 27:25-28. "The Senior Citizen and Disabled Resident Transportation Assistance Program"; purposes](27-25/27-25-28.md) · 420 words
+- [N.J.S.A. 27:25-29. Program guidelines; hearings; report](27-25/27-25-29.md) · 225 words
+- [N.J.S.A. 27:25-30. Assistance; county plan](27-25/27-25-30.md) · 120 words
+- [N.J.S.A. 27:25-31. Allocation of moneys](27-25/27-25-31.md) · 427 words
+- [N.J.S.A. 27:25-32. Rules and regulations; assistance by other governmental units; public hearings; notice; access](27-25/27-25-32.md) · 179 words
+- [N.J.S.A. 27:25-33. Audit](27-25/27-25-33.md) · 60 words
+- [N.J.S.A. 27:25-34. Study; insurance pool for transit vehicles; report](27-25/27-25-34.md) · 74 words
+- [N.J.S.A. 27:25-35. Short title](27-25/27-25-35.md) · 16 words
+- [N.J.S.A. 27:25-36. Findings, declarations relative to paratransit services](27-25/27-25-36.md) · 519 words
+- [N.J.S.A. 27:25-37. Definitions relative to paratransit services](27-25/27-25-37.md) · 237 words
+- [N.J.S.A. 27:25-38. Standards for corporation paratransit service](27-25/27-25-38.md) · 724 words
+- [N.J.S.A. 27:25-38.1. Definitions; Operator required to announce stops](27-25/27-25-38.1.md) · 147 words
+- [N.J.S.A. 27:25-39. Paratransit best practices pilot program](27-25/27-25-39.md) · 1,198 words
+- [N.J.S.A. 27:25-40. Regional paratransit coordinating councils](27-25/27-25-40.md) · 1,078 words
+- [N.J.S.A. 27:25-41. Evaluation of paratransit best practices training materials, program](27-25/27-25-41.md) · 249 words
+- [N.J.S.A. 27:25-42. A. Philip Randolph statue, duties of New Jersey Transit Corporation](27-25/27-25-42.md) · 25 words
+
+## New Jersey Medical Assistance and Health Services Act (Medicaid)
+
+- [N.J.S.A. 30:4D-1. Short title](30-4d/30-4D-1.md) · 19 words
+- [N.J.S.A. 30:4D-2. Declaration of purpose](30-4d/30-4D-2.md) · 135 words
+- [N.J.S.A. 30:4D-2.1. Findings, declarations](30-4d/30-4D-2.1.md) · 449 words
+- [N.J.S.A. 30:4D-3. Definitions](30-4d/30-4D-3.md) · 3,370 words
+- [N.J.S.A. 30:4D-3a. "Invalid coach service" deemed to mean "mobility assistance vehicle service"](30-4d/30-4D-3a.md) · 48 words
+- [N.J.S.A. 30:4D-3b. Establishment of enrollment simplification practices](30-4d/30-4D-3b.md) · 405 words
+- [N.J.S.A. 30:4D-3b1. Permanent change of station order, residency requirement, Division of Medical Assistance and Health Services; definitions](30-4d/30-4D-3b1.md) · 167 words
+- [N.J.S.A. 30:4D-3c. Information technology platform relative to eligibility determination for Medicaid, NJ FamilyCare](30-4d/30-4D-3c.md) · 517 words
+- [N.J.S.A. 30:4D-3d. Definitions, Medicaid eligibility redetermination](30-4d/30-4D-3d.md) · 315 words
+- [N.J.S.A. 30:4D-3d1. Presumptive eligibility, Medicaid, home, community-based services, long-term services, supports program; definitions](30-4d/30-4D-3d1.md) · 692 words
+- [N.J.S.A. 30:4D-3e. Rules, regulations](30-4d/30-4D-3e.md) · 66 words
+- [N.J.S.A. 30:4D-4. Division of medical assistance and health services](30-4d/30-4D-4.md) · 83 words
+- [N.J.S.A. 30:4D-4.1. Process for reviewing NJ FamilyCare provider applications](30-4d/30-4D-4.1.md) · 356 words
+- [N.J.S.A. 30:4D-5. Medical assistance program](30-4d/30-4D-5.md) · 54 words
+- [N.J.S.A. 30:4D-6. Medical assistance for qualified applicants](30-4d/30-4D-6.md) · 3,988 words
+- [N.J.S.A. 30:4D-6.1. Abortions; payment of claims](30-4d/30-4D-6.1.md) · 82 words
+- [N.J.S.A. 30:4D-6.2. Definitions](30-4d/30-4D-6.2.md) · 229 words
+- [N.J.S.A. 30:4D-6.3. Provider of mobility assistance vehicle services; conditions for approval for reimbursement](30-4d/30-4D-6.3.md) · 48 words
+- [N.J.S.A. 30:4D-6.4. Minimum requirements, liability insurance, personnel; rules, regulations](30-4d/30-4D-6.4.md) · 142 words
+- [N.J.S.A. 30:4D-6.5. Inapplicability of act to services by volunteer first aid, rescue and ambulance squads](30-4d/30-4D-6.5.md) · 37 words
+- [N.J.S.A. 30:4D-6.6. Rules and regulations; application of Medical Assistance and Health Services Act](30-4d/30-4D-6.6.md) · 67 words
+- [N.J.S.A. 30:4D-6.7. Resident of skilled or intermediate care nursing facility discharged to general or psychiatric hospital; coverage by medical assistance program](30-4d/30-4D-6.7.md) · 57 words
+- [N.J.S.A. 30:4D-6.8. Period of maintenance of bed for eligible resident; certification for payment](30-4d/30-4D-6.8.md) · 81 words
+- [N.J.S.A. 30:4D-6.9. Inability of discharged resident to return within period; priority for next available bed](30-4d/30-4D-6.9.md) · 34 words
+- [N.J.S.A. 30:4D-6.10. Conditions for reimbursement to providers; educational materials; terms defined](30-4d/30-4D-6.10.md) · 189 words
+- [N.J.S.A. 30:4D-6a. $35 monthly personal needs allowance](30-4d/30-4D-6a.md) · 75 words
+- [N.J.S.A. 30:4D-6aa. State plan amendments, waivers, HIV preexposure prophylaxis, HIV postexposure prophylaxis, benefits](30-4d/30-4D-6aa.md) · 44 words
+- [N.J.S.A. 30:4D-6bb. Contracts purchased by the Division of Medical Assistance and Health Services, managed care organization, behavioral health, children](30-4d/30-4D-6bb.md) · 371 words
+- [N.J.S.A. 30:4D-6c. Continued Medicaid eligibility](30-4d/30-4D-6c.md) · 178 words
+- [N.J.S.A. 30:4D-6d. Third party, certain; primary payer](30-4d/30-4D-6d.md) · 63 words
+- [N.J.S.A. 30:4D-6e. Uninsured, ineligible persons may purchase health care coverage](30-4d/30-4D-6e.md) · 318 words
+- [N.J.S.A. 30:4D-6f. Eligibility of aliens for medical assistance](30-4d/30-4D-6f.md) · 100 words
+- [N.J.S.A. 30:4D-6f1. Findings and declarations](30-4d/30-4D-6f1.md) · 402 words
+- [N.J.S.A. 30:4D-6f2. Modification and expansion of existing volunteer resources](30-4d/30-4D-6f2.md) · 618 words
+- [N.J.S.A. 30:4D-6f3. Adoption of regulations](30-4d/30-4D-6f3.md) · 138 words
+- [N.J.S.A. 30:4D-6g. Findings, declarations relative to emergency care](30-4d/30-4D-6g.md) · 257 words
+- [N.J.S.A. 30:4D-6h. Definitions relative to emergency care](30-4d/30-4D-6h.md) · 114 words
+- [N.J.S.A. 30:4D-6i. Non-participating hospital, payment for emergency treatment for Medicaid recipient](30-4d/30-4D-6i.md) · 56 words
+- [N.J.S.A. 30:4D-6j. Criteria for Medicaid admission to certain long-term care facilities for HIV/AIDS patients](30-4d/30-4D-6j.md) · 146 words
+- [N.J.S.A. 30:4D-6k. State Medicaid, NJ FamilyCare programs to provide coverage, payment](30-4d/30-4D-6k.md) · 770 words
+- [N.J.S.A. 30:4D-6l. Enrollment in Medicaid for medical parolee](30-4d/30-4D-6l.md) · 78 words
+- [N.J.S.A. 30:4D-6m. Provision of benefits for certain treatments for substance use disorder](30-4d/30-4D-6m.md) · 198 words
+- [N.J.S.A. 30:4D-6n. Rules, regulations](30-4d/30-4D-6n.md) · 30 words
+- [N.J.S.A. 30:4D-6o. Provision of breastfeeding support through Medicaid](30-4d/30-4D-6o.md) · 1,215 words
+- [N.J.S.A. 30:4D-6p. Coverage of certain prescription refills by Medicaid, NJ FamilyCare during state of emergency](30-4d/30-4D-6p.md) · 325 words
+- [N.J.S.A. 30:4D-6q. Medicaid, NJ FamilyCare, opioid antidote coverage](30-4d/30-4D-6q.md) · 262 words
+- [N.J.S.A. 30:4D-6r. Medicaid to cover newborn home nurse visitation](30-4d/30-4D-6r.md) · 395 words
+- [N.J.S.A. 30:4D-6s. State Medicaid program, coverage for family planning services](30-4d/30-4D-6s.md) · 66 words
+- [N.J.S.A. 30:4D-6t. Remote participation in certain meetings, eligible Medicaid recipients, authorization](30-4d/30-4D-6t.md) · 137 words
+- [N.J.S.A. 30:4D-6u. Commissioner of Human Services, waivers, implementation, provisions, secure federal financial participation](30-4d/30-4D-6u.md) · 82 words
+- [N.J.S.A. 30:4D-6v. Rules, regulations](30-4d/30-4D-6v.md) · 47 words
+- [N.J.S.A. 30:4D-6w. Division of Medical Assistance and Health Services, managed care organization, NJ FamilyCare beneficiaries, reimbursement, claims, conditions](30-4d/30-4D-6w.md) · 482 words
+- [N.J.S.A. 30:4D-6x. Commissioner of Human Services, State plan amendments, waivers, apply as may be necessary](30-4d/30-4D-6x.md) · 41 words
+- [N.J.S.A. 30:4D-6y. Biomarker precision medical testing, Medicaid recipients, no cost-sharing](30-4d/30-4D-6y.md) · 431 words
+- [N.J.S.A. 30:4D-6z. Department of Human Services, HIV preexposure prophylaxis, HIV postexposure prophylaxis](30-4d/30-4D-6z.md) · 373 words
+- [N.J.S.A. 30:4D-7. Duties of commissioner](30-4d/30-4D-7.md) · 2,392 words
+- [N.J.S.A. 30:4D-7.1. Attorney General to enforce rights against third party for recovery of medical assistance payments](30-4d/30-4D-7.1.md) · 467 words
+- [N.J.S.A. 30:4D-7.2. Lien against recovery sought from estate of recipient, "estate" defined](30-4d/30-4D-7.2.md) · 516 words
+- [N.J.S.A. 30:4D-7.2a. Encumbrances, recovery limited against certain estates](30-4d/30-4D-7.2a.md) · 254 words
+- [N.J.S.A. 30:4D-7.3. Form; liens and certificates of debt](30-4d/30-4D-7.3.md) · 45 words
+- [N.J.S.A. 30:4D-7.4. Filing liens; attachment to property](30-4d/30-4D-7.4.md) · 153 words
+- [N.J.S.A. 30:4D-7.5. Property held in trust; attachment of lien](30-4d/30-4D-7.5.md) · 202 words
+- [N.J.S.A. 30:4D-7.6. County clerk; register of deeds; recording liens and certificates of debt](30-4d/30-4D-7.6.md) · 108 words
+- [N.J.S.A. 30:4D-7.7. Compromise, settlement or waiver of lien; discharge of lien](30-4d/30-4D-7.7.md) · 130 words
+- [N.J.S.A. 30:4D-7.8. Action to determine validity of lien; deposit and bond; discharge prior to adjudication](30-4d/30-4D-7.8.md) · 202 words
+- [N.J.S.A. 30:4D-7.9. Payment to pharmacy for certain forged, fraudulent prescriptions under State Medicaid program](30-4d/30-4D-7.9.md) · 527 words
+- [N.J.S.A. 30:4D-7a. County welfare agency to provide adequate employees to determine Medicaid eligibility](30-4d/30-4D-7a.md) · 83 words
+- [N.J.S.A. 30:4D-7aa. Analysis of data](30-4d/30-4D-7aa.md) · 133 words
+- [N.J.S.A. 30:4D-7aaa. NJ FamilyCare reimbursement rates for certain special care nursing facilities](30-4d/30-4D-7aaa.md) · 234 words
+- [N.J.S.A. 30:4D-7b. Preparation of five-year plan for developing Statewide network of managed care providers](30-4d/30-4D-7b.md) · 139 words
+- [N.J.S.A. 30:4D-7bb. Rules, regulations](30-4d/30-4D-7bb.md) · 32 words
+- [N.J.S.A. 30:4D-7bbb. Application for State plan amendments, waivers as necessary](30-4d/30-4D-7bbb.md) · 46 words
+- [N.J.S.A. 30:4D-7c. Submission of plan to enroll Medicaid recipients by health maintenance organizations](30-4d/30-4D-7c.md) · 120 words
+- [N.J.S.A. 30:4D-7cc. Legislative approval of reimbursement rate increases](30-4d/30-4D-7cc.md) · 570 words
+- [N.J.S.A. 30:4D-7d. Report by commissioner](30-4d/30-4D-7d.md) · 86 words
+- [N.J.S.A. 30:4D-7dd. Risk reduction model to prescription drug services, third party contract](30-4d/30-4D-7dd.md) · 182 words
+- [N.J.S.A. 30:4D-7e. Rules, regulations](30-4d/30-4D-7e.md) · 51 words
+- [N.J.S.A. 30:4D-7ee. Pharmacy benefits management services, information disclosure](30-4d/30-4D-7ee.md) · 372 words
+- [N.J.S.A. 30:4D-7f. Access fees charged by fiscal agent; establishment; use](30-4d/30-4D-7f.md) · 110 words
+- [N.J.S.A. 30:4D-7ff. Amendment of the Medicaid managed care organization contract provisions](30-4d/30-4D-7ff.md) · 998 words
+- [N.J.S.A. 30:4D-7g. Findings, declarations relative to pediatric rehabilitation hospitals](30-4d/30-4D-7g.md) · 94 words
+- [N.J.S.A. 30:4D-7gg. Rules, regulations](30-4d/30-4D-7gg.md) · 29 words
+- [N.J.S.A. 30:4D-7h. Reimbursement by State Medicaid program, rates; other costs](30-4d/30-4D-7h.md) · 574 words
+- [N.J.S.A. 30:4D-7hh. Per diem reimbursement rate compared to established State Medicaid fee-for-service rate](30-4d/30-4D-7hh.md) · 130 words
+- [N.J.S.A. 30:4D-7i. Exemption from close proximity requirements, notification as to off-site location](30-4d/30-4D-7i.md) · 74 words
+- [N.J.S.A. 30:4D-7ii. Restricting modification, termination of existing provider network contract](30-4d/30-4D-7ii.md) · 57 words
+- [N.J.S.A. 30:4D-7j. Annual cost report to receive reimbursement from Medicaid for personal care assistant services](30-4d/30-4D-7j.md) · 106 words
+- [N.J.S.A. 30:4D-7jj. Findings, declarations](30-4d/30-4D-7jj.md) · 375 words
+- [N.J.S.A. 30:4D-7k. Definitions relative to reimbursement for family planning services](30-4d/30-4D-7k.md) · 245 words
+- [N.J.S.A. 30:4D-7kk. Medicaid per diem, encounter reimbursement rates, eligible brain injury services, minimum requirements](30-4d/30-4D-7kk.md) · 429 words
+- [N.J.S.A. 30:4D-7l. Department to facilitate implementation of C.30:4D-7k](30-4d/30-4D-7l.md) · 65 words
+- [N.J.S.A. 30:4D-7ll. State plan amendments, waivers, brain injury services, application; implementation of provisions](30-4d/30-4D-7ll.md) · 59 words
+- [N.J.S.A. 30:4D-7ll.1. Definitions](30-4d/30-4D-7ll.1.md) · 206 words
+- [N.J.S.A. 30:4D-7ll.2. Special care nursing facility, reimbursement, traumatic brain injury, NJ FamilyCare beneficiary](30-4d/30-4D-7ll.2.md) · 106 words
+- [N.J.S.A. 30:4D-7ll.3. Nursing facility, reimbursement, traumatic brain injury, NJ FamilyCare beneficiary, single-occupancy room](30-4d/30-4D-7ll.3.md) · 313 words
+- [N.J.S.A. 30:4D-7ll.4. State plan amendments, waivers](30-4d/30-4D-7ll.4.md) · 46 words
+- [N.J.S.A. 30:4D-7m. Certain HMOs, changes in certain reimbursement rates; procedure](30-4d/30-4D-7m.md) · 135 words
+- [N.J.S.A. 30:4D-7mm. Assisted living residences, comprehensive personal care homes, assisted living programs, reimbursement, Medicaid beneficiaries, minimum per diem rates; definitions](30-4d/30-4D-7mm.md) · 772 words
+- [N.J.S.A. 30:4D-7n. Hourly reimbursement rate for Medicaid personal care services](30-4d/30-4D-7n.md) · 62 words
+- [N.J.S.A. 30:4D-7nn. State plan amendments, waivers, provisions, implementation](30-4d/30-4D-7nn.md) · 41 words
+- [N.J.S.A. 30:4D-7o. Report](30-4d/30-4D-7o.md) · 85 words
+- [N.J.S.A. 30:4D-7oo. Per diem reimbursement rate, pediatric medical day care services, on-site](30-4d/30-4D-7oo.md) · 176 words
+- [N.J.S.A. 30:4D-7p. Medicaid reimbursement for certain emergency services](30-4d/30-4D-7p.md) · 110 words
+- [N.J.S.A. 30:4D-7pp. State plan amendments, waivers, provisions, implementation](30-4d/30-4D-7pp.md) · 41 words
+- [N.J.S.A. 30:4D-7q. Rules, regulations](30-4d/30-4D-7q.md) · 29 words
+- [N.J.S.A. 30:4D-7qq. Homemaker-home health aide certification program, family member; definition; report to Governor, Legislature](30-4d/30-4D-7qq.md) · 409 words
+- [N.J.S.A. 30:4D-7r. Short title](30-4d/30-4D-7r.md) · 18 words
+- [N.J.S.A. 30:4D-7rr. State plan amendments, waivers, apply, Commissioner, Human Services](30-4d/30-4D-7rr.md) · 41 words
+- [N.J.S.A. 30:4D-7s. Definitions relative to "The County Option Hospital Fee Pilot Program Act."](30-4d/30-4D-7s.md) · 341 words
+- [N.J.S.A. 30:4D-7ss. Definitions](30-4d/30-4D-7ss.md) · 562 words
+- [N.J.S.A. 30:4D-7t. "County Option Hospital Fee Program."](30-4d/30-4D-7t.md) · 827 words
+- [N.J.S.A. 30:4D-7tt. State plan amendments, waivers, application, implementation, secure financial participation](30-4d/30-4D-7tt.md) · 41 words
+- [N.J.S.A. 30:4D-7u. Transfer of funds to commissioner, uses; fee](30-4d/30-4D-7u.md) · 329 words
+- [N.J.S.A. 30:4D-7uu. Findings, declarations](30-4d/30-4D-7uu.md) · 271 words
+- [N.J.S.A. 30:4D-7v. Imposition of fee](30-4d/30-4D-7v.md) · 213 words
+- [N.J.S.A. 30:4D-7vv. Definitions](30-4d/30-4D-7vv.md) · 213 words
+- [N.J.S.A. 30:4D-7w. Application by commissioner, approval prior to collection of fee](30-4d/30-4D-7w.md) · 69 words
+- [N.J.S.A. 30:4D-7ww. Clinical review criteria, guidelines, step therapy protocol, Medicaid](30-4d/30-4D-7ww.md) · 343 words
+- [N.J.S.A. 30:4D-7x. Rules, regulations](30-4d/30-4D-7x.md) · 61 words
+- [N.J.S.A. 30:4D-7xx. Prescription drug coverage restriction, step therapy protocol, exception process, managed care organization](30-4d/30-4D-7xx.md) · 518 words
+- [N.J.S.A. 30:4D-7y. Perinatal Risk Assessment form for certain pregnant women](30-4d/30-4D-7y.md) · 133 words
+- [N.J.S.A. 30:4D-7yy. Statistics made available, step therapy exception request approvals, denials, managed care organization](30-4d/30-4D-7yy.md) · 55 words
+- [N.J.S.A. 30:4D-7z. Submission of form to division](30-4d/30-4D-7z.md) · 77 words
+- [N.J.S.A. 30:4D-7zz. State plan amendments, waivers, apply as necessary for implementation, step therapy](30-4d/30-4D-7zz.md) · 123 words
+- [N.J.S.A. 30:4D-8. Claim payment method](30-4d/30-4D-8.md) · 568 words
+- [N.J.S.A. 30:4D-8.1. Findings, declarations relative to a Medicaid Accountable Care Organization Demonstration Project](30-4d/30-4D-8.1.md) · 746 words
+- [N.J.S.A. 30:4D-8.2. Definitions relative to a Medicaid ACO](30-4d/30-4D-8.2.md) · 241 words
+- [N.J.S.A. 30:4D-8.3. Establishment of three-year Medicaid ACO Demonstration Project](30-4d/30-4D-8.3.md) · 170 words
+- [N.J.S.A. 30:4D-8.4. Applications for certification as a Medicaid ACO](30-4d/30-4D-8.4.md) · 536 words
+- [N.J.S.A. 30:4D-8.5. Eligibility to receive, distribute gainsharing payments](30-4d/30-4D-8.5.md) · 940 words
+- [N.J.S.A. 30:4D-8.6. Remission of payment to ACO](30-4d/30-4D-8.6.md) · 54 words
+- [N.J.S.A. 30:4D-8.7. Voluntary participation in demonstration project](30-4d/30-4D-8.7.md) · 256 words
+- [N.J.S.A. 30:4D-8.8. Duties of the department; authorization to seek grants](30-4d/30-4D-8.8.md) · 92 words
+- [N.J.S.A. 30:4D-8.9. Annual evaluation](30-4d/30-4D-8.9.md) · 140 words
+- [N.J.S.A. 30:4D-8.10. Application for State plan amendments, waivers](30-4d/30-4D-8.10.md) · 150 words
+- [N.J.S.A. 30:4D-8.11. Construction of act](30-4d/30-4D-8.11.md) · 45 words
+- [N.J.S.A. 30:4D-8.12. Continuation of payments for certain services](30-4d/30-4D-8.12.md) · 141 words
+- [N.J.S.A. 30:4D-8.13. Certain licensure requirements waived](30-4d/30-4D-8.13.md) · 45 words
+- [N.J.S.A. 30:4D-8.14. Report to Governor, Legislature](30-4d/30-4D-8.14.md) · 118 words
+- [N.J.S.A. 30:4D-8.15. Rules, regulations](30-4d/30-4D-8.15.md) · 114 words
+- [N.J.S.A. 30:4D-8.16. Findings, declarations relative to the establishment of a Regional Health Hub Program](30-4d/30-4D-8.16.md) · 294 words
+- [N.J.S.A. 30:4D-8.17. Definitions relative to Regional Health Hubs](30-4d/30-4D-8.17.md) · 209 words
+- [N.J.S.A. 30:4D-8.18. Regional Health Hub Program](30-4d/30-4D-8.18.md) · 183 words
+- [N.J.S.A. 30:4D-8.19. Designation, delineation of boundaries](30-4d/30-4D-8.19.md) · 844 words
+- [N.J.S.A. 30:4D-8.20. Revocation of status](30-4d/30-4D-8.20.md) · 158 words
+- [N.J.S.A. 30:4D-8.21. Mandatory activities](30-4d/30-4D-8.21.md) · 538 words
+- [N.J.S.A. 30:4D-8.22. Submission of annual proposal](30-4d/30-4D-8.22.md) · 402 words
+- [N.J.S.A. 30:4D-8.23. Funding for Regional Health Hub](30-4d/30-4D-8.23.md) · 136 words
+- [N.J.S.A. 30:4D-8.24. Health information platform](30-4d/30-4D-8.24.md) · 265 words
+- [N.J.S.A. 30:4D-8.25. Consultations relative to pilot program](30-4d/30-4D-8.25.md) · 68 words
+- [N.J.S.A. 30:4D-8.26. Application for amendments, waivers](30-4d/30-4D-8.26.md) · 115 words
+- [N.J.S.A. 30:4D-8.27. Rules, regulations](30-4d/30-4D-8.27.md) · 33 words
+- [N.J.S.A. 30:4D-9. Required contents of solicited bids and contracts](30-4d/30-4D-9.md) · 774 words
+- [N.J.S.A. 30:4D-9.1. Medicaid contract providers to provide coverage regardless of gender identity, expression](30-4d/30-4D-9.1.md) · 476 words
+- [N.J.S.A. 30:4D-9.2. Medicaid to not provide coverage for certain early elective deliveries](30-4d/30-4D-9.2.md) · 142 words
+- [N.J.S.A. 30:4D-10. Review of sealed bids; report and recommendation; considerations](30-4d/30-4D-10.md) · 163 words
+- [N.J.S.A. 30:4D-11. Approval or disapproval of lowest responsible bid; direction of payment](30-4d/30-4D-11.md) · 68 words
+- [N.J.S.A. 30:4D-12. Unnecessary use of care and services; methods and procedures; maintenance of records required for reimbursement](30-4d/30-4D-12.md) · 335 words
+- [N.J.S.A. 30:4D-13. Enrollment fees or premium charges](30-4d/30-4D-13.md) · 43 words
+- [N.J.S.A. 30:4D-14. Preparation of comprehensive medical plan](30-4d/30-4D-14.md) · 109 words
+- [N.J.S.A. 30:4D-15. Eligibility determination](30-4d/30-4D-15.md) · 46 words
+- [N.J.S.A. 30:4D-16. Provision of funds by state](30-4d/30-4D-16.md) · 21 words
+- [N.J.S.A. 30:4D-17. Penalty](30-4d/30-4D-17.md) · 1,918 words
+- [N.J.S.A. 30:4D-17.1. Suspension or disqualification of providers, termination of benefits to recipients; rules and regulations](30-4d/30-4D-17.1.md) · 111 words
+- [N.J.S.A. 30:4D-17.2. Enforcement of commissioner's decisions; orders by civil action](30-4d/30-4D-17.2.md) · 106 words
+- [N.J.S.A. 30:4D-17.3. Criminal, civil violations](30-4d/30-4D-17.3.md) · 622 words
+- [N.J.S.A. 30:4D-17.4. Reimbursement for retroactive eligibility](30-4d/30-4D-17.4.md) · 84 words
+- [N.J.S.A. 30:4D-17.5. Adjusted reimbursement rates](30-4d/30-4D-17.5.md) · 60 words
+- [N.J.S.A. 30:4D-17.6. Withdrawal as Medicaid provider](30-4d/30-4D-17.6.md) · 251 words
+- [N.J.S.A. 30:4D-17.7. $13 million contingency account](30-4d/30-4D-17.7.md) · 86 words
+- [N.J.S.A. 30:4D-17.8. Posting, distribution of law](30-4d/30-4D-17.8.md) · 54 words
+- [N.J.S.A. 30:4D-17.9. Annual report](30-4d/30-4D-17.9.md) · 78 words
+- [N.J.S.A. 30:4D-17.10. Findings, declarations](30-4d/30-4D-17.10.md) · 161 words
+- [N.J.S.A. 30:4D-17.11. Definitions](30-4d/30-4D-17.11.md) · 93 words
+- [N.J.S.A. 30:4D-17.12. Nursing Home Preadmission Screening Program](30-4d/30-4D-17.12.md) · 66 words
+- [N.J.S.A. 30:4D-17.13. Responsibility for preadmission screening](30-4d/30-4D-17.13.md) · 85 words
+- [N.J.S.A. 30:4D-17.14. Procedures for preadmission screening](30-4d/30-4D-17.14.md) · 112 words
+- [N.J.S.A. 30:4D-17.15. Rules, regulations](30-4d/30-4D-17.15.md) · 33 words
+- [N.J.S.A. 30:4D-17.16. Definitions](30-4d/30-4D-17.16.md) · 528 words
+- [N.J.S.A. 30:4D-17.17a. Drug Utilization Review Board](30-4d/30-4D-17.17a.md) · 1,357 words
+- [N.J.S.A. 30:4D-17.18. Responsibilities of department](30-4d/30-4D-17.18.md) · 768 words
+- [N.J.S.A. 30:4D-17.18a. Rules, regulations](30-4d/30-4D-17.18a.md) · 142 words
+- [N.J.S.A. 30:4D-17.19. HMOs, certain, to contract for services provided at certain Newark schools](30-4d/30-4D-17.19.md) · 127 words
+- [N.J.S.A. 30:4D-17.20. Written informed parental consent](30-4d/30-4D-17.20.md) · 45 words
+- [N.J.S.A. 30:4D-17.21. Approval as provider of psychological services](30-4d/30-4D-17.21.md) · 44 words
+- [N.J.S.A. 30:4D-17.22. Compliance with licensure, Medicaid requirements; authorization](30-4d/30-4D-17.22.md) · 63 words
+- [N.J.S.A. 30:4D-17.23. Short title](30-4d/30-4D-17.23.md) · 20 words
+- [N.J.S.A. 30:4D-17.24. Findings, declarations relative to long-term care for Medicaid recipients](30-4d/30-4D-17.24.md) · 632 words
+- [N.J.S.A. 30:4D-17.25. Definitions relative to long-term care for Medicaid recipients](30-4d/30-4D-17.25.md) · 139 words
+- [N.J.S.A. 30:4D-17.26. Process to rebalance allocation of funding for expansion of long-term care services; pilot program, use Statewide](30-4d/30-4D-17.26.md) · 616 words
+- [N.J.S.A. 30:4D-17.27. Duties of commissioner relative to report on budget, management plan](30-4d/30-4D-17.27.md) · 188 words
+- [N.J.S.A. 30:4D-17.28. Duties of commissioner relative to funding parity, coordination, assessment instrument](30-4d/30-4D-17.28.md) · 403 words
+- [N.J.S.A. 30:4D-17.29. Medicaid Long-Term Care Funding Advisory Council](30-4d/30-4D-17.29.md) · 425 words
+- [N.J.S.A. 30:4D-17.30. Waiver of federal requirements](30-4d/30-4D-17.30.md) · 58 words
+- [N.J.S.A. 30:4D-17.31. Tracking of expenditures](30-4d/30-4D-17.31.md) · 18 words
+- [N.J.S.A. 30:4D-17.32. Inclusion of budget line for Medicaid long-term care expenditures](30-4d/30-4D-17.32.md) · 58 words
+- [N.J.S.A. 30:4D-17.33. Medicaid medical home demonstration project; terms defined](30-4d/30-4D-17.33.md) · 420 words
+- [N.J.S.A. 30:4D-17.34. Annual evaluation](30-4d/30-4D-17.34.md) · 61 words
+- [N.J.S.A. 30:4D-17.35. Application for plan amendments, waivers](30-4d/30-4D-17.35.md) · 41 words
+- [N.J.S.A. 30:4D-17.36. Annual report](30-4d/30-4D-17.36.md) · 33 words
+- [N.J.S.A. 30:4D-17.37. Rules, regulations](30-4d/30-4D-17.37.md) · 37 words
+- [N.J.S.A. 30:4D-17.38. Monitoring of long-term care services](30-4d/30-4D-17.38.md) · 200 words
+- [N.J.S.A. 30:4D-17.39. Medicaid home visitation demonstration project](30-4d/30-4D-17.39.md) · 161 words
+- [N.J.S.A. 30:4D-17.40. Application for amendments, waivers](30-4d/30-4D-17.40.md) · 41 words
+- [N.J.S.A. 30:4D-17.41. Rules, regulations](30-4d/30-4D-17.41.md) · 37 words
+- [N.J.S.A. 30:4D-17a. Additional action by Attorney General](30-4d/30-4D-17a.md) · 119 words
+- [N.J.S.A. 30:4D-17b. Construction of act](30-4d/30-4D-17b.md) · 57 words
+- [N.J.S.A. 30:4D-18. Reporting and oversight](30-4d/30-4D-18.md) · 248 words
+- [N.J.S.A. 30:4D-19. Severability clause](30-4d/30-4D-19.md) · 55 words
+- [N.J.S.A. 30:4D-19.1. "New Jersey Medical Assistance and Health Services Program" administrators, duties](30-4d/30-4D-19.1.md) · 680 words
+- [N.J.S.A. 30:4D-19.2. Findings, declarations relative to intergovernmental transfer program under Medicaid](30-4d/30-4D-19.2.md) · 90 words
+- [N.J.S.A. 30:4D-19.3. Definitions relative to intergovernmental transfer program under Medicaid](30-4d/30-4D-19.3.md) · 286 words
+- [N.J.S.A. 30:4D-19.4. Intergovernmental transfer program established](30-4d/30-4D-19.4.md) · 415 words
+- [N.J.S.A. 30:4D-19.5. Appropriations for supplemental payments under intergovernmental transfer program; costs](30-4d/30-4D-19.5.md) · 158 words
+- [N.J.S.A. 30:4D-20. Program; establishment](30-4d/30-4D-20.md) · 16 words
+- [N.J.S.A. 30:4D-21. Pharmaceutical assistance eligibility](30-4d/30-4D-21.md) · 232 words
+- [N.J.S.A. 30:4D-21.2. Reparations to Japanese Americans not counted as income for PAAD eligibility](30-4d/30-4D-21.2.md) · 59 words
+- [N.J.S.A. 30:4D-21.3. Holocaust reparations, restitution not considered income for determination of PAAD eligibility](30-4d/30-4D-21.3.md) · 105 words
+- [N.J.S.A. 30:4D-21.4. PAAD recipients, notification as to error in estimated annual income](30-4d/30-4D-21.4.md) · 228 words
+- [N.J.S.A. 30:4D-21.5. Automatic enrollment in certain pharmaceutical assistance programs](30-4d/30-4D-21.5.md) · 159 words
+- [N.J.S.A. 30:4D-22. Copayment; restrictions; definitions](30-4d/30-4D-22.md) · 476 words
+- [N.J.S.A. 30:4D-22.1. Pharmacy payment condition](30-4d/30-4D-22.1.md) · 68 words
+- [N.J.S.A. 30:4D-22.2. "Prescription drugs," syringes, needles included; certain](30-4d/30-4D-22.2.md) · 33 words
+- [N.J.S.A. 30:4D-22.3. Payment to pharmacy for certain forged, fraudulent prescriptions, program's responsibilities](30-4d/30-4D-22.3.md) · 517 words
+- [N.J.S.A. 30:4D-22.4. Community retail pharmacy practice site, display, Pharmaceutical Assistance to the Aged and Disabled information](30-4d/30-4D-22.4.md) · 95 words
+- [N.J.S.A. 30:4D-23. Prescription drug costs; payment under other plan or insurance; effect on eligibility](30-4d/30-4D-23.md) · 63 words
+- [N.J.S.A. 30:4D-24. Regulations](30-4d/30-4D-24.md) · 48 words
+- [N.J.S.A. 30:4D-25. Legislative findings and declarations](30-4d/30-4D-25.md) · 221 words
+- [N.J.S.A. 30:4D-26. Prescription; inclusion of name and address or identification number](30-4d/30-4D-26.md) · 23 words
+- [N.J.S.A. 30:4D-27. Notice of penalties on identification cards](30-4d/30-4D-27.md) · 25 words
+- [N.J.S.A. 30:4D-28. Report to Governor and legislature](30-4d/30-4D-28.md) · 103 words
+- [N.J.S.A. 30:4D-29. List of maximum quantity of drug to be dispensed per prescription](30-4d/30-4D-29.md) · 41 words
+- [N.J.S.A. 30:4D-30. Maximum allowable cost per prescription drug; procedure to set and review on continuing basis](30-4d/30-4D-30.md) · 34 words
+- [N.J.S.A. 30:4D-31. List of maximum quantities and procedures for setting maximum allowable cost; effective date](30-4d/30-4D-31.md) · 130 words
+- [N.J.S.A. 30:4D-32. Annual report](30-4d/30-4D-32.md) · 46 words
+- [N.J.S.A. 30:4D-33. Violations; penalties](30-4d/30-4D-33.md) · 72 words
+- [N.J.S.A. 30:4D-34. Reimbursement for costs of prescription drugs; application and proof of expenditure](30-4d/30-4D-34.md) · 105 words
+- [N.J.S.A. 30:4D-35. Notice of availability and application forms; supplying to eligible persons](30-4d/30-4D-35.md) · 21 words
+- [N.J.S.A. 30:4D-35.1. Short title](30-4d/30-4D-35.1.md) · 15 words
+- [N.J.S.A. 30:4D-35.2. Coverage limited to manufacturers providing rebates](30-4d/30-4D-35.2.md) · 651 words
+- [N.J.S.A. 30:4D-35.3. "Pharmaceutical Assistance to the Aged and Disabled Rebate Fund" established](30-4d/30-4D-35.3.md) · 76 words
+- [N.J.S.A. 30:4D-35.4. Rules, regulations](30-4d/30-4D-35.4.md) · 75 words
+- [N.J.S.A. 30:4D-35a. Pharmaceutical Assistance to the Aged and Disabled program, reimbursement, prescription drug costs, remainder](30-4d/30-4D-35a.md) · 181 words
+- [N.J.S.A. 30:4D-36. Hearing aid assistance](30-4d/30-4D-36.md) · 24 words
+- [N.J.S.A. 30:4D-37. $100 maximum](30-4d/30-4D-37.md) · 70 words
+- [N.J.S.A. 30:4D-38. Pharmaceutical assistance recipients eligible](30-4d/30-4D-38.md) · 56 words
+- [N.J.S.A. 30:4D-38.1. "Hearing Aid Assistance to the Aged and Disabled," notification as to error in estimated annual income](30-4d/30-4D-38.1.md) · 229 words
+- [N.J.S.A. 30:4D-39. Other programs](30-4d/30-4D-39.md) · 74 words
+- [N.J.S.A. 30:4D-40. Payment system; eligibility determination](30-4d/30-4D-40.md) · 64 words
+- [N.J.S.A. 30:4D-41. Rules, regulations](30-4d/30-4D-41.md) · 32 words
+- [N.J.S.A. 30:4D-42. Casino revenue funding](30-4d/30-4D-42.md) · 29 words
+- [N.J.S.A. 30:4D-43. Short title](30-4d/30-4D-43.md) · 17 words
+- [N.J.S.A. 30:4D-44. Definitions regarding the "Senior Gold Prescription Discount Act."](30-4d/30-4D-44.md) · 96 words
+- [N.J.S.A. 30:4D-45. "Senior Gold Prescription Discount Program."](30-4d/30-4D-45.md) · 818 words
+- [N.J.S.A. 30:4D-45.1. "Senior Gold Prescription Discount Program," notification as to error in estimated annual income](30-4d/30-4D-45.1.md) · 225 words
+- [N.J.S.A. 30:4D-45.2. Payment to pharmacy for certain forged, fraudulent prescriptions under State Medicaid program](30-4d/30-4D-45.2.md) · 511 words
+- [N.J.S.A. 30:4D-45.3. Community retail pharmacy practice site, display, Senior Gold Prescription Discount Program information](30-4d/30-4D-45.3.md) · 95 words
+- [N.J.S.A. 30:4D-45a. Senior Gold Prescription Discount Program, reimbursement, prescription drug costs, remainder](30-4d/30-4D-45a.md) · 178 words
+- [N.J.S.A. 30:4D-46. Report to Governor, Legislature](30-4d/30-4D-46.md) · 34 words
+- [N.J.S.A. 30:4D-47. Violations of act; program identification cards](30-4d/30-4D-47.md) · 103 words
+- [N.J.S.A. 30:4D-48. New Jersey EASE program, provide information on prescription program](30-4d/30-4D-48.md) · 77 words
+- [N.J.S.A. 30:4D-48.1. Senior Gold prescription program information displayed on tax return instructions](30-4d/30-4D-48.1.md) · 131 words
+- [N.J.S.A. 30:4D-49. Funding of Senior Gold Prescription Discount Program](30-4d/30-4D-49.md) · 61 words
+- [N.J.S.A. 30:4D-50. Rules, regulations](30-4d/30-4D-50.md) · 29 words
+- [N.J.S.A. 30:4D-51. Conditions on expending funds](30-4d/30-4D-51.md) · 87 words
+- [N.J.S.A. 30:4D-52. Rebates to DHS for program](30-4d/30-4D-52.md) · 35 words
+- [N.J.S.A. 30:4D-53. Short title](30-4d/30-4D-53.md) · 18 words
+- [N.J.S.A. 30:4D-54. Findings, declarations relative to the Office of Medicaid Inspector General](30-4d/30-4D-54.md) · 435 words
+- [N.J.S.A. 30:4D-55. Definitions relative to the Office of the Medicaid Inspector General](30-4d/30-4D-55.md) · 190 words
+- [N.J.S.A. 30:4D-57. Functions, duties, powers, responsibilities of Medicaid Inspector General](30-4d/30-4D-57.md) · 1,787 words
+- [N.J.S.A. 30:4D-58. Additional authority of the Medicaid Inspector General](30-4d/30-4D-58.md) · 119 words
+- [N.J.S.A. 30:4D-59. Transfer of certain functions, powers, employees](30-4d/30-4D-59.md) · 275 words
+- [N.J.S.A. 30:4D-60. Reports, recommendations](30-4d/30-4D-60.md) · 98 words
+- [N.J.S.A. 30:4D-61. Confidentiality of information](30-4d/30-4D-61.md) · 145 words
+- [N.J.S.A. 30:4D-62. "Medicaid Fraud Control Fund"; use](30-4d/30-4D-62.md) · 183 words
+- [N.J.S.A. 30:4D-63. Rules, regulations](30-4d/30-4D-63.md) · 35 words
+- [N.J.S.A. 30:4D-64. Annual appropriation, minimum required](30-4d/30-4D-64.md) · 47 words
+- [N.J.S.A. 30:4D-65. Findings, declarations relative to the "iPHD Project."](30-4d/30-4D-65.md) · 415 words
+- [N.J.S.A. 30:4D-66. Definitions relative to the "iPHD Project."](30-4d/30-4D-66.md) · 452 words
+- [N.J.S.A. 30:4D-67. iPHD project governing board](30-4d/30-4D-67.md) · 724 words
+- [N.J.S.A. 30:4D-68. Establishment of operational iPHD project](30-4d/30-4D-68.md) · 200 words
+- [N.J.S.A. 30:4D-69. Oversight of the iPHD project](30-4d/30-4D-69.md) · 647 words
+- [N.J.S.A. 30:4D-70. Annual report](30-4d/30-4D-70.md) · 179 words
+- [N.J.S.A. 30:4D-71. Application for, receipt of funding](30-4d/30-4D-71.md) · 116 words
+- [N.J.S.A. 30:4D-72. Access to data, agreement](30-4d/30-4D-72.md) · 183 words
+
+## Alcoholic beverage control (liquor licenses)
+
+- [N.J.S.A. 33:1-1. Definitions](33-1/33-1-1.md) · 1,382 words
+- [N.J.S.A. 33:1-1.1. Presumption as to fitness for beverage purposes and alcoholic content](33-1/33-1-1.1.md) · 74 words
+- [N.J.S.A. 33:1-2. License required, terms; personal use; brand registration; fees](33-1/33-1-2.md) · 747 words
+- [N.J.S.A. 33:1-3. Alcoholic beverage control](33-1/33-1-3.md) · 61 words
+- [N.J.S.A. 33:1-3.1. Short title; findings, declarations](33-1/33-1-3.1.md) · 217 words
+- [N.J.S.A. 33:1-4. Appointment power of director](33-1/33-1-4.md) · 425 words
+- [N.J.S.A. 33:1-4.1. Use of funds collected as fees, penalties](33-1/33-1-4.1.md) · 96 words
+- [N.J.S.A. 33:1-5. Boards of alcoholic beverage control in municipalities of 15,000 inhabitants or more, appointment, term, etc](33-1/33-1-5.md) · 241 words
+- [N.J.S.A. 33:1-5.4. Secretary to board of alcoholic beverage control](33-1/33-1-5.4.md) · 74 words
+- [N.J.S.A. 33:1-6. Only eligible persons to be appointed](33-1/33-1-6.md) · 30 words
+- [N.J.S.A. 33:1-7. Officers and employees not to be interested in liquor industry; acceptance of gifts](33-1/33-1-7.md) · 123 words
+- [N.J.S.A. 33:1-8. Form of official bonds; force and effect](33-1/33-1-8.md) · 75 words
+- [N.J.S.A. 33:1-9. Classes of licenses](33-1/33-1-9.md) · 23 words
+- [N.J.S.A. 33:1-10. Class A licenses; subdivisions; fees](33-1/33-1-10.md) · 6,476 words
+- [N.J.S.A. 33:1-10.1. Taxes collected, paid](33-1/33-1-10.1.md) · 45 words
+- [N.J.S.A. 33:1-10a. Alternating proprietorship arrangement, final approval](33-1/33-1-10a.md) · 96 words
+- [N.J.S.A. 33:1-10b. Definitions; craft manufacturer's license holder, serve tableside, employed wait staff](33-1/33-1-10b.md) · 1,505 words
+- [N.J.S.A. 33:1-11. Class B alcoholic licenses; subdivisions, classifications; fees](33-1/33-1-11.md) · 735 words
+- [N.J.S.A. 33:1-11.1. Sales by Class A or Class B licensees to organizations of army, navy or air force personnel](33-1/33-1-11.1.md) · 118 words
+- [N.J.S.A. 33:1-11.2. Definitions](33-1/33-1-11.2.md) · 58 words
+- [N.J.S.A. 33:1-11.3. Foreign persons holding Class B licenses; sales to resident retail licensees prohibited; exception](33-1/33-1-11.3.md) · 80 words
+- [N.J.S.A. 33:1-11.4. Inapplicability to foreigners who also hold Class A license](33-1/33-1-11.4.md) · 24 words
+- [N.J.S.A. 33:1-11.5. Revocation or suspension of license](33-1/33-1-11.5.md) · 79 words
+- [N.J.S.A. 33:1-11.6. Active use required for renewal; fee](33-1/33-1-11.6.md) · 202 words
+- [N.J.S.A. 33:1-12. Class C licenses; classifications; fees](33-1/33-1-12.md) · 3,372 words
+- [N.J.S.A. 33:1-12.13. Renewal licenses; new licenses](33-1/33-1-12.13.md) · 167 words
+- [N.J.S.A. 33:1-12.14. New retail licenses; limitation](33-1/33-1-12.14.md) · 156 words
+- [N.J.S.A. 33:1-12.15. Municipalities under 1000, licenses in](33-1/33-1-12.15.md) · 43 words
+- [N.J.S.A. 33:1-12.16. Renewal or transfer of existing licenses](33-1/33-1-12.16.md) · 31 words
+- [N.J.S.A. 33:1-12.17. Seasonal retail consumption licenses to persons who had licenses in previous season; transfer](33-1/33-1-12.17.md) · 63 words
+- [N.J.S.A. 33:1-12.18. Issuance of new license permitted to applicants filing within one year of expiration, fee; Class C license, permitted to lapse, not renewed within eight years, public sale](33-1/33-1-12.18.md) · 408 words
+- [N.J.S.A. 33:1-12.19. New license where licensee served in armed forces](33-1/33-1-12.19.md) · 81 words
+- [N.J.S.A. 33:1-12.20. Licensure of certain hotels, motels](33-1/33-1-12.20.md) · 233 words
+- [N.J.S.A. 33:1-12.20a. Licenses contingent on completion of construction; rights of holder](33-1/33-1-12.20a.md) · 37 words
+- [N.J.S.A. 33:1-12.21. Municipal regulations limiting number of license, act is in addition to](33-1/33-1-12.21.md) · 38 words
+- [N.J.S.A. 33:1-12.22. Effective date](33-1/33-1-12.22.md) · 13 words
+- [N.J.S.A. 33:1-12.22a. License transferred to spouse and surrendered during licensee's service in armed forces; new license](33-1/33-1-12.22a.md) · 155 words
+- [N.J.S.A. 33:1-12.22b. Sixth class counties; retail licensees who served in armed forces and permitted license to lapse; issuance of license](33-1/33-1-12.22b.md) · 117 words
+- [N.J.S.A. 33:1-12.23. Sale and display for off-premises consumption](33-1/33-1-12.23.md) · 255 words
+- [N.J.S.A. 33:1-12.23a. Sale of alcoholic beverages for consumption off licensed or permitted premises](33-1/33-1-12.23a.md) · 232 words
+- [N.J.S.A. 33:1-12.24. Municipalities in which sale for consumption on premises is prohibited, effect of act in](33-1/33-1-12.24.md) · 92 words
+- [N.J.S.A. 33:1-12.25. Hotel guests, sale and delivery to](33-1/33-1-12.25.md) · 49 words
+- [N.J.S.A. 33:1-12.26. Renewal of expired or expiring license, what is; new licenses](33-1/33-1-12.26.md) · 167 words
+- [N.J.S.A. 33:1-12.27. New limited retail distribution license; issuance](33-1/33-1-12.27.md) · 26 words
+- [N.J.S.A. 33:1-12.28. Renewal of existing limited retail distribution licenses](33-1/33-1-12.28.md) · 34 words
+- [N.J.S.A. 33:1-12.29. New limited retail distribution license within 60 days after expiration of renewal period](33-1/33-1-12.29.md) · 63 words
+- [N.J.S.A. 33:1-12.30. Death of licensee and cessation of business; issuance of new license in place of voided license](33-1/33-1-12.30.md) · 125 words
+- [N.J.S.A. 33:1-12.31. Acquisition of beneficial interest in more than two retail licenses prohibited](33-1/33-1-12.31.md) · 76 words
+- [N.J.S.A. 33:1-12.32. Alcoholic beverage licenses](33-1/33-1-12.32.md) · 219 words
+- [N.J.S.A. 33:1-12.33. Inheritance of beneficial interest in retail license; time within which to comply with act](33-1/33-1-12.33.md) · 82 words
+- [N.J.S.A. 33:1-12.34. Membership in organization holding club license](33-1/33-1-12.34.md) · 26 words
+- [N.J.S.A. 33:1-12.35. Right to continue to hold, use and renew existing licenses](33-1/33-1-12.35.md) · 25 words
+- [N.J.S.A. 33:1-12.36. Corporate licenses](33-1/33-1-12.36.md) · 111 words
+- [N.J.S.A. 33:1-12.37. Violation; penalty](33-1/33-1-12.37.md) · 62 words
+- [N.J.S.A. 33:1-12.38. Rules and regulations](33-1/33-1-12.38.md) · 44 words
+- [N.J.S.A. 33:1-12.39. Active use required for renewal of Class C license; fee](33-1/33-1-12.39.md) · 795 words
+- [N.J.S.A. 33:1-12.40. Findings, declarations](33-1/33-1-12.40.md) · 331 words
+- [N.J.S.A. 33:1-12.41. Definitions](33-1/33-1-12.41.md) · 40 words
+- [N.J.S.A. 33:1-12.42. Plenary retail licensees required to complete educational program](33-1/33-1-12.42.md) · 57 words
+- [N.J.S.A. 33:1-12.43. Establishment of educational programs for plenary retail licensees](33-1/33-1-12.43.md) · 35 words
+- [N.J.S.A. 33:1-12.44. Educational program, scheduling, attendance, curriculum, fees](33-1/33-1-12.44.md) · 94 words
+- [N.J.S.A. 33:1-12.45. Contract with non-profit educational organization to provide educational program](33-1/33-1-12.45.md) · 81 words
+- [N.J.S.A. 33:1-12.46. Completion of educational program required within nine months](33-1/33-1-12.46.md) · 45 words
+- [N.J.S.A. 33:1-12.47. Certificate of completion of educational program required for license renewal](33-1/33-1-12.47.md) · 66 words
+- [N.J.S.A. 33:1-12.48. Rules, regulations](33-1/33-1-12.48.md) · 26 words
+- [N.J.S.A. 33:1-12.49. Issuance of special permits to serve alcoholic beverages in "qualifying development projects."](33-1/33-1-12.49.md) · 656 words
+- [N.J.S.A. 33:1-12.50. Special retail consumption, distribution licensing in qualifying development projects](33-1/33-1-12.50.md) · 563 words
+- [N.J.S.A. 33:1-12.51. Rules, regulations](33-1/33-1-12.51.md) · 34 words
+- [N.J.S.A. 33:1-12.52. Definitions relative to issuance of alcoholic beverage licenses in special project areas](33-1/33-1-12.52.md) · 814 words
+- [N.J.S.A. 33:1-12.53. Letter of consent required](33-1/33-1-12.53.md) · 85 words
+- [N.J.S.A. 33:1-12.54. Regulations](33-1/33-1-12.54.md) · 41 words
+- [N.J.S.A. 33:1-12.55. Definitions](33-1/33-1-12.55.md) · 809 words
+- [N.J.S.A. 33:1-12a. Posting of notice required](33-1/33-1-12a.md) · 106 words
+- [N.J.S.A. 33:1-12b. $50 fine](33-1/33-1-12b.md) · 21 words
+- [N.J.S.A. 33:1-12c. Definitions relative to alcoholic beverage tastings and samplings](33-1/33-1-12c.md) · 66 words
+- [N.J.S.A. 33:1-12d. Terms, conditions relative to consumer wine, beer and spirits tasting events and samplings](33-1/33-1-12d.md) · 372 words
+- [N.J.S.A. 33:1-13. Class D, transportation licenses; fees](33-1/33-1-13.md) · 87 words
+- [N.J.S.A. 33:1-14. Class E licenses; subdivisions; fees](33-1/33-1-14.md) · 280 words
+- [N.J.S.A. 33:1-15. Separate license for each warehouse, salesroom or office](33-1/33-1-15.md) · 60 words
+- [N.J.S.A. 33:1-16. One license for premises located in more than one municipality; division of fee; number of licenses](33-1/33-1-16.md) · 198 words
+- [N.J.S.A. 33:1-17. Licensee to give bond; custody of bonds](33-1/33-1-17.md) · 108 words
+- [N.J.S.A. 33:1-17.1. Requirement of alcoholic beverage retail licensee clearance certificate](33-1/33-1-17.1.md) · 83 words
+- [N.J.S.A. 33:1-18. Director to administer issuance of certain licenses](33-1/33-1-18.md) · 73 words
+- [N.J.S.A. 33:1-19. Municipal board or body to administer issuance of certain licenses; "other issuing authority" construed](33-1/33-1-19.md) · 89 words
+- [N.J.S.A. 33:1-19.1. Issuance of new, additional licenses, publication of notice](33-1/33-1-19.1.md) · 180 words
+- [N.J.S.A. 33:1-19.2. Issuance of license after publication of notice](33-1/33-1-19.2.md) · 80 words
+- [N.J.S.A. 33:1-19.3. Issuance to highest qualified bidder; public sale; qualifications](33-1/33-1-19.3.md) · 172 words
+- [N.J.S.A. 33:1-19.4. Bids; notice and invitation; publication; contents; announcement of qualified applicants](33-1/33-1-19.4.md) · 260 words
+- [N.J.S.A. 33:1-19.5. Issuance of license or rejection of all bids; postponement or cancellation of sale; disposition of funds](33-1/33-1-19.5.md) · 79 words
+- [N.J.S.A. 33:1-19.6. Inapplicability of act to powers of issuing authority; appeals](33-1/33-1-19.6.md) · 70 words
+- [N.J.S.A. 33:1-19.7. Plenary retail consumption license, issuance to certain nonprofit corporations](33-1/33-1-19.7.md) · 436 words
+- [N.J.S.A. 33:1-19.8. Issuance, retail consumption license, certain nonprofit corporations](33-1/33-1-19.8.md) · 451 words
+- [N.J.S.A. 33:1-19.9. Plenary retail consumption license, community theater](33-1/33-1-19.9.md) · 588 words
+- [N.J.S.A. 33:1-20. License to member of issuing authority issued only by director; additional fee](33-1/33-1-20.md) · 139 words
+- [N.J.S.A. 33:1-22. Appeal to director from action of issuing authority; fee; procedure](33-1/33-1-22.md) · 409 words
+- [N.J.S.A. 33:1-23. Enumeration of duties of commissioner](33-1/33-1-23.md) · 194 words
+- [N.J.S.A. 33:1-23.1. Regulation by Commissioner of sales in violation of fair trade contract](33-1/33-1-23.1.md) · 75 words
+- [N.J.S.A. 33:1-24. Duties of municipal authorities issuing licenses](33-1/33-1-24.md) · 147 words
+- [N.J.S.A. 33:1-24.1. Findings, declarations relative to issuance of special licenses to serve alcoholic beverages in smart growth development projects](33-1/33-1-24.1.md) · 179 words
+- [N.J.S.A. 33:1-24.2. Definitions relative to issuance of special licenses to serve alcoholic beverages in smart growth development projects; issuance, conditions; fees](33-1/33-1-24.2.md) · 779 words
+- [N.J.S.A. 33:1-24.3. Acquisition, sale of inactive plenary retail consumption licenses](33-1/33-1-24.3.md) · 213 words
+- [N.J.S.A. 33:1-24.3a. Definitions](33-1/33-1-24.3a.md) · 330 words
+- [N.J.S.A. 33:1-24.3b. Transfer of new plenary retail consumption license](33-1/33-1-24.3b.md) · 679 words
+- [N.J.S.A. 33:1-24.3c. Transfer of inactive plenary retail consumption license](33-1/33-1-24.3c.md) · 574 words
+- [N.J.S.A. 33:1-24.3d. Acquisition of additional inactive plenary retail consumption license](33-1/33-1-24.3d.md) · 803 words
+- [N.J.S.A. 33:1-24.4. Municipal authority, open container area](33-1/33-1-24.4.md) · 144 words
+- [N.J.S.A. 33:1-25. Issuance of license, application, qualifications; criminal record background check, fee](33-1/33-1-25.md) · 981 words
+- [N.J.S.A. 33:1-25.1. Peace officers; right to leadership or titular position in nonprofit organization with club license](33-1/33-1-25.1.md) · 79 words
+- [N.J.S.A. 33:1-25.2. Nonprofit organization; use of name other than peace officer as licensee](33-1/33-1-25.2.md) · 40 words
+- [N.J.S.A. 33:1-26. License, terms, transfer; fee](33-1/33-1-26.md) · 1,406 words
+- [N.J.S.A. 33:1-26.1. Peace officers; employment in business licensed to sell alcoholic beverages](33-1/33-1-26.1.md) · 147 words
+- [N.J.S.A. 33:1-27. Fee for issuance of license; exceptions](33-1/33-1-27.md) · 143 words
+- [N.J.S.A. 33:1-28. Transportation of alcoholic beverages by licensees](33-1/33-1-28.md) · 88 words
+- [N.J.S.A. 33:1-28a. Special permit](33-1/33-1-28a.md) · 93 words
+- [N.J.S.A. 33:1-29. Regulation of use of alcoholic beverages by druggists and hospitals; sales to](33-1/33-1-29.md) · 235 words
+- [N.J.S.A. 33:1-30. Sale of alcohols unfit for use as beverages; preparations and products excepted; violations; misdemeanor](33-1/33-1-30.md) · 203 words
+- [N.J.S.A. 33:1-31. Suspension, revocation of license](33-1/33-1-31.md) · 1,117 words
+- [N.J.S.A. 33:1-31.1. Automatic suspension of license upon conviction of violation; effect of appeal](33-1/33-1-31.1.md) · 136 words
+- [N.J.S.A. 33:1-31.2. Application for removal of statutory disqualification; fee](33-1/33-1-31.2.md) · 342 words
+- [N.J.S.A. 33:1-32. Conditions to issuance of license](33-1/33-1-32.md) · 68 words
+- [N.J.S.A. 33:1-33. Refusal of license to persons failing to pay tax or license fee; bond or cash deposit](33-1/33-1-33.md) · 201 words
+- [N.J.S.A. 33:1-34. Notice of change in facts set forth in application; corporations](33-1/33-1-34.md) · 107 words
+- [N.J.S.A. 33:1-35. Investigations, inspections, searches and examinations; examination of witnesses; subpoenas; procedure on failure to obey; powers of deputy directors](33-1/33-1-35.md) · 653 words
+- [N.J.S.A. 33:1-36. Service of subpoenas](33-1/33-1-36.md) · 104 words
+- [N.J.S.A. 33:1-37. Seal; authentication; fee; inspection of records; certification of facts and findings](33-1/33-1-37.md) · 219 words
+- [N.J.S.A. 33:1-38. Commissioner to hear appeals; powers on appeal; execution of orders](33-1/33-1-38.md) · 239 words
+- [N.J.S.A. 33:1-39. Rules and regulations by commissioner; subjects covered](33-1/33-1-39.md) · 268 words
+- [N.J.S.A. 33:1-39.1. Reciprocal rules and regulations with other states](33-1/33-1-39.1.md) · 65 words
+- [N.J.S.A. 33:1-39.2. Regulation of sales to consumers](33-1/33-1-39.2.md) · 134 words
+- [N.J.S.A. 33:1-39.3. Malt alcoholic beverages, marked for deposit](33-1/33-1-39.3.md) · 73 words
+- [N.J.S.A. 33:1-40. Municipal regulation of number of retail licenses, hours of sale, etc](33-1/33-1-40.md) · 278 words
+- [N.J.S.A. 33:1-40.3. Sale of certain alcoholic beverages](33-1/33-1-40.3.md) · 316 words
+- [N.J.S.A. 33:1-41. Appeal from limitation of number of retail licenses or hours of sale](33-1/33-1-41.md) · 72 words
+- [N.J.S.A. 33:1-42. Sales in public buildings of state or political subdivisions prohibited; exceptions](33-1/33-1-42.md) · 51 words
+- [N.J.S.A. 33:1-43. Alcoholic beverage retailing restrictions](33-1/33-1-43.md) · 722 words
+- [N.J.S.A. 33:1-43.1. Loans or furnishing of fixtures to retail licensee by brewer prohibited; exceptions](33-1/33-1-43.1.md) · 113 words
+- [N.J.S.A. 33:1-43.2. Services, items, equipment, availability to retailers, conditions](33-1/33-1-43.2.md) · 444 words
+- [N.J.S.A. 33:1-43a. Limited right of wholesaler to acquire interest in corporation](33-1/33-1-43a.md) · 73 words
+- [N.J.S.A. 33:1-44. Municipal referendum on retail sales of alcoholic beverages except brewed malt and fermented wine](33-1/33-1-44.md) · 637 words
+- [N.J.S.A. 33:1-45. Municipal referendum on retail sales of all kinds of alcoholic beverages](33-1/33-1-45.md) · 623 words
+- [N.J.S.A. 33:1-45.1. Club license where vote was "No" in referendum; duration of act](33-1/33-1-45.1.md) · 204 words
+- [N.J.S.A. 33:1-46. Municipal referendum on retail sales of alcoholic beverages, except for consumption on trains, airplanes and boats](33-1/33-1-46.md) · 667 words
+- [N.J.S.A. 33:1-46.1. Club license; authority to issue after municipal referendum](33-1/33-1-46.1.md) · 113 words
+- [N.J.S.A. 33:1-46.2. Special permits to golf and country clubs; license fee](33-1/33-1-46.2.md) · 131 words
+- [N.J.S.A. 33:1-46.3. Powers granted director cumulative](33-1/33-1-46.3.md) · 20 words
+- [N.J.S.A. 33:1-47. Municipal referendum on Sunday sales](33-1/33-1-47.md) · 490 words
+- [N.J.S.A. 33:1-47.1. Municipal referendum on hours of retail sales](33-1/33-1-47.1.md) · 656 words
+- [N.J.S.A. 33:1-48. Municipal boards certified to commissioner](33-1/33-1-48.md) · 62 words
+- [N.J.S.A. 33:1-49. Purchase of illicit beverage; misdemeanor](33-1/33-1-49.md) · 88 words
+- [N.J.S.A. 33:1-50. Manufacture, sale, possession, etc., in violation of chapter; misdemeanor](33-1/33-1-50.md) · 210 words
+- [N.J.S.A. 33:1-51. Other violations of chapter; misdemeanor](33-1/33-1-51.md) · 55 words
+- [N.J.S.A. 33:1-52. Aiding in violations; misdemeanor](33-1/33-1-52.md) · 32 words
+- [N.J.S.A. 33:1-53. Conviction of second offense](33-1/33-1-53.md) · 64 words
+- [N.J.S.A. 33:1-54. Violation upon leased premises; termination of lease; notice; summary proceedings](33-1/33-1-54.md) · 200 words
+- [N.J.S.A. 33:1-55. Maintenance of place where unlawful property is kept, manufactured or sold](33-1/33-1-55.md) · 49 words
+- [N.J.S.A. 33:1-56. Issuing search warrant; private dwellings](33-1/33-1-56.md) · 88 words
+- [N.J.S.A. 33:1-57. Prerequisites to issuance of search warrant; contents; service](33-1/33-1-57.md) · 191 words
+- [N.J.S.A. 33:1-58. Breaking and entry in execution of warrant](33-1/33-1-58.md) · 71 words
+- [N.J.S.A. 33:1-59. Service of warrant in nighttime](33-1/33-1-59.md) · 38 words
+- [N.J.S.A. 33:1-60. Execution and return of warrant; time limit](33-1/33-1-60.md) · 27 words
+- [N.J.S.A. 33:1-61. Receipt for and inventory of property seized](33-1/33-1-61.md) · 130 words
+- [N.J.S.A. 33:1-62. Return of illegally seized property](33-1/33-1-62.md) · 61 words
+- [N.J.S.A. 33:1-63. Resisting officer serving or executing search warrant; misdemeanor](33-1/33-1-63.md) · 41 words
+- [N.J.S.A. 33:1-64. Procuring search warrant without probable cause; misdemeanor](33-1/33-1-64.md) · 24 words
+- [N.J.S.A. 33:1-65. Search without warrant; misdemeanor](33-1/33-1-65.md) · 45 words
+- [N.J.S.A. 33:1-66. Seizure of unlawful property; bond or cash for return; replevin; forfeiture, sale, etc., of unclaimed property; hearing; certain property subject to seizure; manufacture, sale, etc., of unlawful property; return of seized property; liens upon seized property](33-1/33-1-66.md) · 1,408 words
+- [N.J.S.A. 33:1-67. Solicitor's permit required; exceptions; issuance; fee; violations; penalty](33-1/33-1-67.md) · 273 words
+- [N.J.S.A. 33:1-68. Detention of evidence](33-1/33-1-68.md) · 14 words
+- [N.J.S.A. 33:1-69. Place of sale; determination](33-1/33-1-69.md) · 80 words
+- [N.J.S.A. 33:1-70. Each violation separate offense; name of purchaser unnecessary in affidavits, indictments, etc](33-1/33-1-70.md) · 141 words
+- [N.J.S.A. 33:1-71. Officers to use diligence; arrests](33-1/33-1-71.md) · 58 words
+- [N.J.S.A. 33:1-72. Sale of warehouse receipts; license required; fee](33-1/33-1-72.md) · 109 words
+- [N.J.S.A. 33:1-73. Intention and construction of law](33-1/33-1-73.md) · 18 words
+- [N.J.S.A. 33:1-74. Temporary permits; fees](33-1/33-1-74.md) · 297 words
+- [N.J.S.A. 33:1-75. Special permits authorizing manufacture of wines in an instructional winemaking facility](33-1/33-1-75.md) · 126 words
+- [N.J.S.A. 33:1-75.1. Certain persons permitted to manufacture wine, malt alcoholic beverages at home, noncommercial premises](33-1/33-1-75.1.md) · 91 words
+- [N.J.S.A. 33:1-76. Sales within 200 feet of church or school prohibited; waiver; exceptions](33-1/33-1-76.md) · 251 words
+- [N.J.S.A. 33:1-76.1. Renewal or reissuance of club or Class B wholesale license granted on waiver](33-1/33-1-76.1.md) · 96 words
+- [N.J.S.A. 33:1-76.2. Plenary or limited retail distribution licenses; renewal on annual waivers for 15 or more years; effect](33-1/33-1-76.2.md) · 116 words
+- [N.J.S.A. 33:1-77. Defenses of sellers](33-1/33-1-77.md) · 224 words
+- [N.J.S.A. 33:1-78. Bottling without license; misdemeanor](33-1/33-1-78.md) · 31 words
+- [N.J.S.A. 33:1-79. Licensees to purchase and sell alcoholic beverages of certain manufacturers only](33-1/33-1-79.md) · 65 words
+- [N.J.S.A. 33:1-80. Issue of stamps, labels, etc.; fees](33-1/33-1-80.md) · 58 words
+- [N.J.S.A. 33:1-81. Misrepresenting age to induce sale or delivery to minor; disorderly person](33-1/33-1-81.md) · 314 words
+- [N.J.S.A. 33:1-81.1. Hearing; attendance by parent or guardian; subpoena](33-1/33-1-81.1.md) · 63 words
+- [N.J.S.A. 33:1-81.1a. Violations by parent, guardian; notification; fine](33-1/33-1-81.1a.md) · 154 words
+- [N.J.S.A. 33:1-81.2. Identification card; contents](33-1/33-1-81.2.md) · 173 words
+- [N.J.S.A. 33:1-81.7. Transfer of card; offense; penalty](33-1/33-1-81.7.md) · 189 words
+- [N.J.S.A. 33:1-81.8. Alcoholic beverage licensee not relieved from liabilities by presentation](33-1/33-1-81.8.md) · 55 words
+- [N.J.S.A. 33:1-85. Retail licensees to sell or possess alcohol only pursuant to special permit](33-1/33-1-85.md) · 54 words
+- [N.J.S.A. 33:1-86. Punishment for violating section 33:1-85](33-1/33-1-86.md) · 76 words
+- [N.J.S.A. 33:1-87. Exemptions from provisions of act](33-1/33-1-87.md) · 111 words
+- [N.J.S.A. 33:1-88. Alcoholic beverage deemed prima facie illicit; no label; false label; no indicia of tax payment](33-1/33-1-88.md) · 82 words
+- [N.J.S.A. 33:1-89. Discrimination in price to retailers prohibited](33-1/33-1-89.md) · 46 words
+- [N.J.S.A. 33:1-90. Discounts, rebates or other allowances to retailers](33-1/33-1-90.md) · 76 words
+- [N.J.S.A. 33:1-91. Participation in unlawful transactions prohibited](33-1/33-1-91.md) · 38 words
+- [N.J.S.A. 33:1-92. Penalties](33-1/33-1-92.md) · 41 words
+- [N.J.S.A. 33:1-93. Regulation of sales to retailers](33-1/33-1-93.md) · 125 words
+- [N.J.S.A. 33:1-93.6. Discrimination in sales to wholesalers](33-1/33-1-93.6.md) · 55 words
+- [N.J.S.A. 33:1-93.7. Refusal to sell; hearing; fee](33-1/33-1-93.7.md) · 82 words
+- [N.J.S.A. 33:1-93.8. Order to complete sale to wholesaler](33-1/33-1-93.8.md) · 54 words
+- [N.J.S.A. 33:1-93.9. Noncompliance with director's order](33-1/33-1-93.9.md) · 79 words
+- [N.J.S.A. 33:1-93.10. Rules and regulations](33-1/33-1-93.10.md) · 26 words
+- [N.J.S.A. 33:1-93.11. Repeal](33-1/33-1-93.11.md) · 22 words
+- [N.J.S.A. 33:1-93.12. Short title](33-1/33-1-93.12.md) · 22 words
+- [N.J.S.A. 33:1-93.13. Findings, declarations relative to malt alcoholic beverages](33-1/33-1-93.13.md) · 261 words
+- [N.J.S.A. 33:1-93.14. Definitions relative to malt alcoholic beverages](33-1/33-1-93.14.md) · 523 words
+- [N.J.S.A. 33:1-93.15. Contract, agreement between brewer and wholesaler](33-1/33-1-93.15.md) · 1,682 words
+- [N.J.S.A. 33:1-93.16. Termination of contract, agreement by brewer, conditions](33-1/33-1-93.16.md) · 403 words
+- [N.J.S.A. 33:1-93.17. Representation of brewer by wholesaler, standards](33-1/33-1-93.17.md) · 95 words
+- [N.J.S.A. 33:1-93.18. Actions against brewer, remedies](33-1/33-1-93.18.md) · 587 words
+- [N.J.S.A. 33:1-93.19. Nonseverability of act, application or not of Franchise Practices Act](33-1/33-1-93.19.md) · 212 words
+- [N.J.S.A. 33:1-93.20. Justification for input by brewer into operations of wholesaler; conditions, terms](33-1/33-1-93.20.md) · 326 words
+- [N.J.S.A. 33:1-94. Retail regulations by municipalities to be governed by ordinance only](33-1/33-1-94.md) · 120 words
+- [N.J.S.A. 33:1-96. Licenses for new license terms deemed renewals](33-1/33-1-96.md) · 161 words
+- [N.J.S.A. 33:1-97. Special auction permit to nonprofit organization; fee, duration](33-1/33-1-97.md) · 154 words
+- [N.J.S.A. 33:1-98. Definitions relative to sales at seasonal farmers markets](33-1/33-1-98.md) · 457 words
+- [N.J.S.A. 33:1-99. Definitions relative to alcoholic beverage licenses and certain retail stores](33-1/33-1-99.md) · 528 words
+- [N.J.S.A. 33:1-100. Inapplicability of C.33:1-12.31](33-1/33-1-100.md) · 329 words
+- [N.J.S.A. 33:1-101. Physical separation for area containing alcoholic beverages in retail food store](33-1/33-1-101.md) · 142 words
+- [N.J.S.A. 33:1-102. "Brewery trail", identification, definition](33-1/33-1-102.md) · 178 words
+- [N.J.S.A. 33:1-103. Limited brewery license, restricted brewery license; Internet website information](33-1/33-1-103.md) · 380 words
+
+## Wage and Hour Law (minimum wage)
+
+- [N.J.S.A. 34:11-56a. Minimum wage level; establishment](34-11/34-11-56a.md) · 57 words
+- [N.J.S.A. 34:11-56a1. Definitions relative to minimum wages](34-11/34-11-56a1.md) · 976 words
+- [N.J.S.A. 34:11-56a2. Bureau for administration of act; director and assistants](34-11/34-11-56a2.md) · 49 words
+- [N.J.S.A. 34:11-56a3. Employment at unreasonable wage declared contrary to public policy; contract or agreement void](34-11/34-11-56a3.md) · 42 words
+- [N.J.S.A. 34:11-56a4. Minimum wage rate; exceptions](34-11/34-11-56a4.md) · 2,547 words
+- [N.J.S.A. 34:11-56a4.1. Summer camps, conferences and retreats; exception](34-11/34-11-56a4.1.md) · 53 words
+- [N.J.S.A. 34:11-56a4.2. Application of act to wages under wage orders](34-11/34-11-56a4.2.md) · 25 words
+- [N.J.S.A. 34:11-56a4.3. Date of application of act](34-11/34-11-56a4.3.md) · 25 words
+- [N.J.S.A. 34:11-56a4.4. Date of application of L.1976, c. 88](34-11/34-11-56a4.4.md) · 25 words
+- [N.J.S.A. 34:11-56a4.5. Application of L.1979, c. 32](34-11/34-11-56a4.5.md) · 25 words
+- [N.J.S.A. 34:11-56a4.6. Application of L.1980, c. 182](34-11/34-11-56a4.6.md) · 25 words
+- [N.J.S.A. 34:11-56a4.7. "New Jersey Minimum Wage Advisory Commission."](34-11/34-11-56a4.7.md) · 292 words
+- [N.J.S.A. 34:11-56a4.8. Annual evaluation of adequacy of minimum wage](34-11/34-11-56a4.8.md) · 367 words
+- [N.J.S.A. 34:11-56a4.9. "Task Force on Wages and State Benefits"](34-11/34-11-56a4.9.md) · 734 words
+- [N.J.S.A. 34:11-56a4.10. Impact reports in 2019-2023 calendar years](34-11/34-11-56a4.10.md) · 178 words
+- [N.J.S.A. 34:11-56a5. Administrative regulations; publication; duration](34-11/34-11-56a5.md) · 212 words
+- [N.J.S.A. 34:11-56a6. Authority of commissioner and director](34-11/34-11-56a6.md) · 193 words
+- [N.J.S.A. 34:11-56a7. Investigation of occupation](34-11/34-11-56a7.md) · 50 words
+- [N.J.S.A. 34:11-56a8. Appointment of wage board; report upon establishment of minimum fair wage rates](34-11/34-11-56a8.md) · 56 words
+- [N.J.S.A. 34:11-56a9. Wage board; membership; quorum; rules and regulations; compensation](34-11/34-11-56a9.md) · 171 words
+- [N.J.S.A. 34:11-56a10. Powers of wage board](34-11/34-11-56a10.md) · 99 words
+- [N.J.S.A. 34:11-56a11. Presentation of evidence and information to wage board; witnesses](34-11/34-11-56a11.md) · 108 words
+- [N.J.S.A. 34:11-56a12. Rules of evidence and procedure](34-11/34-11-56a12.md) · 102 words
+- [N.J.S.A. 34:11-56a13. Recommendations of wage board](34-11/34-11-56a13.md) · 207 words
+- [N.J.S.A. 34:11-56a14. Submission of report of wage board](34-11/34-11-56a14.md) · 62 words
+- [N.J.S.A. 34:11-56a15. Acceptance or rejection of report by commissioner](34-11/34-11-56a15.md) · 153 words
+- [N.J.S.A. 34:11-56a16. Approval or disapproval of report following public hearing; effective date of wage order](34-11/34-11-56a16.md) · 269 words
+- [N.J.S.A. 34:11-56a17. Special certificates or licenses for employment at wages less than minimum](34-11/34-11-56a17.md) · 163 words
+- [N.J.S.A. 34:11-56a18. Modification of wage order](34-11/34-11-56a18.md) · 100 words
+- [N.J.S.A. 34:11-56a19. Additions or modifications to administrative regulations; hearing; notice](34-11/34-11-56a19.md) · 134 words
+- [N.J.S.A. 34:11-56a20. Records of wages and hours](34-11/34-11-56a20.md) · 188 words
+- [N.J.S.A. 34:11-56a21. Summary of act, orders, and regulations; posting](34-11/34-11-56a21.md) · 89 words
+- [N.J.S.A. 34:11-56a22. Violations; penalties](34-11/34-11-56a22.md) · 601 words
+- [N.J.S.A. 34:11-56a23. Payment of amounts due employees](34-11/34-11-56a23.md) · 177 words
+- [N.J.S.A. 34:11-56a24. Penalties for violations](34-11/34-11-56a24.md) · 756 words
+- [N.J.S.A. 34:11-56a25. Civil action by employee to recover wages, additional amount](34-11/34-11-56a25.md) · 709 words
+- [N.J.S.A. 34:11-56a25.1. Limitations; commencement of action](34-11/34-11-56a25.1.md) · 170 words
+- [N.J.S.A. 34:11-56a25.2. Defense to action](34-11/34-11-56a25.2.md) · 195 words
+- [N.J.S.A. 34:11-56a26. Protection of right to collective bargaining](34-11/34-11-56a26.md) · 43 words
+- [N.J.S.A. 34:11-56a27. Partial invalidity](34-11/34-11-56a27.md) · 37 words
+- [N.J.S.A. 34:11-56a28. Supplementation of provisions of Minimum Wage Standards Act](34-11/34-11-56a28.md) · 101 words
+- [N.J.S.A. 34:11-56a29. Short title](34-11/34-11-56a29.md) · 14 words
+- [N.J.S.A. 34:11-56a30. Application of act to minors](34-11/34-11-56a30.md) · 78 words
+- [N.J.S.A. 34:11-56a31. Establishment of maximum work week for certain health care facility employees](34-11/34-11-56a31.md) · 64 words
+- [N.J.S.A. 34:11-56a32. Definitions relative to work hours for certain health care facility employees](34-11/34-11-56a32.md) · 274 words
+- [N.J.S.A. 34:11-56a33. Excessive work shift contrary to public policy](34-11/34-11-56a33.md) · 106 words
+- [N.J.S.A. 34:11-56a34. Health care facility employee work shift determined; exceptions voluntary](34-11/34-11-56a34.md) · 293 words
+- [N.J.S.A. 34:11-56a35. Violations, sanctions](34-11/34-11-56a35.md) · 35 words
+- [N.J.S.A. 34:11-56a36. Construction, applicability of act](34-11/34-11-56a36.md) · 114 words
+- [N.J.S.A. 34:11-56a37. Collection of data relative to mandatory overtime prohibition, report](34-11/34-11-56a37.md) · 73 words
+- [N.J.S.A. 34:11-56a38. Rules, regulations](34-11/34-11-56a38.md) · 57 words
+- [N.J.S.A. 34:11-56a39. Definitions relative to C.34:11-56a39 et al](34-11/34-11-56a39.md) · 170 words
+- [N.J.S.A. 34:11-56a40. Tax credit program to employers of employees with impairments](34-11/34-11-56a40.md) · 1,365 words
+- [N.J.S.A. 34:11-56a41. Regulations](34-11/34-11-56a41.md) · 349 words
+
+## Family Leave Act
+
+- [N.J.S.A. 34:11B-1. Short title](34-11b/34-11B-1.md) · 14 words
+- [N.J.S.A. 34:11B-2. Findings, declarations](34-11b/34-11B-2.md) · 184 words
+- [N.J.S.A. 34:11B-3. Definitions](34-11b/34-11B-3.md) · 1,064 words
+- [N.J.S.A. 34:11B-4. Family leave; duration, frequency, payment, certification, denial](34-11b/34-11B-4.md) · 1,256 words
+- [N.J.S.A. 34:11B-5. Reduced leave schedule](34-11b/34-11B-5.md) · 160 words
+- [N.J.S.A. 34:11B-6. Employees to be informed of their rights and obligations](34-11b/34-11B-6.md) · 30 words
+- [N.J.S.A. 34:11B-7. Return from leave; conditions](34-11b/34-11B-7.md) · 170 words
+- [N.J.S.A. 34:11B-8. Continuation of health benefits during leave](34-11b/34-11B-8.md) · 142 words
+- [N.J.S.A. 34:11B-9. Withholding of rights, benefits; discharge of employee, unlawful](34-11b/34-11B-9.md) · 147 words
+- [N.J.S.A. 34:11B-10. Penalty for violation by employer](34-11b/34-11B-10.md) · 66 words
+- [N.J.S.A. 34:11B-11. Suits, complaints, permitted; punitive damages](34-11b/34-11B-11.md) · 161 words
+- [N.J.S.A. 34:11B-12. Award of attorneys' fees](34-11b/34-11B-12.md) · 48 words
+- [N.J.S.A. 34:11B-13. Family leave in addition to temporary disability benefits](34-11b/34-11B-13.md) · 31 words
+- [N.J.S.A. 34:11B-14. Benefits provided by collective bargaining agreement; reduction prohibited](34-11b/34-11B-14.md) · 98 words
+- [N.J.S.A. 34:11B-15. Reports on impact, benefits of act](34-11b/34-11B-15.md) · 181 words
+- [N.J.S.A. 34:11B-16. Rules, regulations](34-11b/34-11B-16.md) · 29 words
+
+## Earned sick leave
+
+- [N.J.S.A. 34:11D-1. Definitions relative to earned sick leave](34-11d/34-11D-1.md) · 1,010 words
+- [N.J.S.A. 34:11D-2. Provision of earned sick leave by employer](34-11d/34-11D-2.md) · 707 words
+- [N.J.S.A. 34:11D-3. Permitted usage of earned sick leave](34-11d/34-11D-3.md) · 1,358 words
+- [N.J.S.A. 34:11D-4. Retaliation, discrimination prohibited](34-11d/34-11D-4.md) · 296 words
+- [N.J.S.A. 34:11D-5. Violations; remedies, penalties, other measures](34-11d/34-11D-5.md) · 174 words
+- [N.J.S.A. 34:11D-6. Retention of records, access](34-11d/34-11D-6.md) · 162 words
+- [N.J.S.A. 34:11D-7. Notification to employees](34-11d/34-11D-7.md) · 259 words
+- [N.J.S.A. 34:11D-8. Provisions preemptive; construction of act](34-11d/34-11D-8.md) · 302 words
+- [N.J.S.A. 34:11D-9. Severability](34-11d/34-11D-9.md) · 55 words
+- [N.J.S.A. 34:11D-10. Development of multilingual outreach program](34-11d/34-11D-10.md) · 169 words
+- [N.J.S.A. 34:11D-11. Rules, regulations](34-11d/34-11D-11.md) · 26 words
+- [N.J.S.A. 34:11D-12. Employer prohibited from terminating, penalizing employee during times of emergency](34-11d/34-11D-12.md) · 145 words
+- [N.J.S.A. 34:11D-13. Violations, penalties](34-11d/34-11D-13.md) · 108 words
+
+## Employer-Employee Relations Act (public sector bargaining)
+
+- [N.J.S.A. 34:13A-1. Short title](34-13a/34-13A-1.md) · 15 words
+- [N.J.S.A. 34:13A-2. Declaration of policy](34-13a/34-13A-2.md) · 164 words
+- [N.J.S.A. 34:13A-3. Definitions](34-13a/34-13A-3.md) · 1,176 words
+- [N.J.S.A. 34:13A-4. State Board of Mediation; establishment; membership](34-13a/34-13A-4.md) · 365 words
+- [N.J.S.A. 34:13A-5. Objective](34-13a/34-13A-5.md) · 66 words
+- [N.J.S.A. 34:13A-5.1. Establishment of Division of Public Employment Relations and Division of Private Employment Dispute Settlement](34-13a/34-13A-5.1.md) · 844 words
+- [N.J.S.A. 34:13A-5.1a. Scope of responsibilities and authority](34-13a/34-13A-5.1a.md) · 114 words
+- [N.J.S.A. 34:13A-5.1b. Powers and duties](34-13a/34-13A-5.1b.md) · 505 words
+- [N.J.S.A. 34:13A-5.1c. Investigatory Powers](34-13a/34-13A-5.1c.md) · 447 words
+- [N.J.S.A. 34:13A-5.2. Public Employment Relations Commission](34-13a/34-13A-5.2.md) · 404 words
+- [N.J.S.A. 34:13A-5.3. Employee organizations; right to form or join; collective negotiations; grievance procedures](34-13a/34-13A-5.3.md) · 1,098 words
+- [N.J.S.A. 34:13A-5.4. Prohibitions relative to public employers, employee organizations, their representatives, agents](34-13a/34-13A-5.4.md) · 1,016 words
+- [N.J.S.A. 34:13A-5.5. Representation fee in lieu of dues](34-13a/34-13A-5.5.md) · 430 words
+- [N.J.S.A. 34:13A-5.6. Representation fee in lieu of dues by payroll deduction](34-13a/34-13A-5.6.md) · 390 words
+- [N.J.S.A. 34:13A-5.7. Discrimination between nonmembers and members on basis of payment of fee; unfair practice](34-13a/34-13A-5.7.md) · 67 words
+- [N.J.S.A. 34:13A-5.8. Payment to majority representative](34-13a/34-13A-5.8.md) · 142 words
+- [N.J.S.A. 34:13A-5.9. Rules and regulations](34-13a/34-13A-5.9.md) · 14 words
+- [N.J.S.A. 34:13A-5.10. Findings, declarations relative to collective negotiations units for Executive Branch employees](34-13a/34-13A-5.10.md) · 260 words
+- [N.J.S.A. 34:13A-5.11. Short title](34-13a/34-13A-5.11.md) · 16 words
+- [N.J.S.A. 34:13A-5.12. Findings, declarations relative to public employment relations](34-13a/34-13A-5.12.md) · 82 words
+- [N.J.S.A. 34:13A-5.13. Access to members of negotiations units](34-13a/34-13A-5.13.md) · 879 words
+- [N.J.S.A. 34:13A-5.14. Certain actions of public employer relative to negotiations unit members prohibited](34-13a/34-13A-5.14.md) · 161 words
+- [N.J.S.A. 34:13A-5.15. Inclusion in negotiations unit](34-13a/34-13A-5.15.md) · 388 words
+- [N.J.S.A. 34:13A-6. Powers and duties](34-13a/34-13A-6.md) · 846 words
+- [N.J.S.A. 34:13A-6.1. Priority of reorganization plan of department of labor and industry](34-13a/34-13A-6.1.md) · 87 words
+- [N.J.S.A. 34:13A-7. Arbitration](34-13a/34-13A-7.md) · 162 words
+- [N.J.S.A. 34:13A-8. Strikes](34-13a/34-13A-8.md) · 30 words
+- [N.J.S.A. 34:13A-8.1. Effect of act upon prior agreements or upon pension statutes](34-13a/34-13A-8.1.md) · 50 words
+- [N.J.S.A. 34:13A-8.2. Filed contracts in public employment](34-13a/34-13A-8.2.md) · 39 words
+- [N.J.S.A. 34:13A-8.3. Development and maintenance of programs](34-13a/34-13A-8.3.md) · 98 words
+- [N.J.S.A. 34:13A-9. Personnel; compensation](34-13a/34-13A-9.md) · 173 words
+- [N.J.S.A. 34:13A-10. Disqualifications](34-13a/34-13A-10.md) · 61 words
+- [N.J.S.A. 34:13A-10.1. Board members; participation; membership or employment in other agencies](34-13a/34-13A-10.1.md) · 132 words
+- [N.J.S.A. 34:13A-11. Rules](34-13a/34-13A-11.md) · 52 words
+- [N.J.S.A. 34:13A-12. Construction](34-13a/34-13A-12.md) · 34 words
+- [N.J.S.A. 34:13A-13. Separability of provisions](34-13a/34-13A-13.md) · 117 words
+- [N.J.S.A. 34:13A-14. Findings, declarations relative to compulsory arbitration procedure](34-13a/34-13A-14.md) · 308 words
+- [N.J.S.A. 34:13A-14a. Short title](34-13a/34-13A-14a.md) · 20 words
+- [N.J.S.A. 34:13A-15. Definitions](34-13a/34-13A-15.md) · 169 words
+- [N.J.S.A. 34:13A-16. Negotiations between public fire, police department and exclusive representative; unfair practice charge; negotiation; factfinding; arbitration](34-13a/34-13A-16.md) · 2,841 words
+- [N.J.S.A. 34:13A-16.1. Annual continuing education program for arbitrators](34-13a/34-13A-16.1.md) · 189 words
+- [N.J.S.A. 34:13A-16.2. Guidelines for determining comparability of jurisdictions](34-13a/34-13A-16.2.md) · 81 words
+- [N.J.S.A. 34:13A-16.3. Fee schedule; commission's costs](34-13a/34-13A-16.3.md) · 44 words
+- [N.J.S.A. 34:13A-16.4. Biennial reports](34-13a/34-13A-16.4.md) · 71 words
+- [N.J.S.A. 34:13A-16.5. Rules, regulations](34-13a/34-13A-16.5.md) · 30 words
+- [N.J.S.A. 34:13A-16.6. Survey of private sector wage increases](34-13a/34-13A-16.6.md) · 113 words
+- [N.J.S.A. 34:13A-16.7. Definitions relative to police and fire arbitration; limitation on awards](34-13a/34-13A-16.7.md) · 316 words
+- [N.J.S.A. 34:13A-16.8. Police and Fire Public Interest Arbitration Impact Task Force](34-13a/34-13A-16.8.md) · 717 words
+- [N.J.S.A. 34:13A-16.9. Effective date](34-13a/34-13A-16.9.md) · 104 words
+- [N.J.S.A. 34:13A-17. Powers of arbitrator](34-13a/34-13A-17.md) · 124 words
+- [N.J.S.A. 34:13A-18. Limitations on finding, opinion, order of arbitrator](34-13a/34-13A-18.md) · 145 words
+- [N.J.S.A. 34:13A-19. Decision; enforcement; venue; effective date of award; amendment or modification](34-13a/34-13A-19.md) · 114 words
+- [N.J.S.A. 34:13A-21. Change in conditions during pendency of proceedings; prohibition without consent](34-13a/34-13A-21.md) · 60 words
+- [N.J.S.A. 34:13A-22. Definitions](34-13a/34-13A-22.md) · 332 words
+- [N.J.S.A. 34:13A-23. Assignment to extracurricular activities; subject to collective negotiations](34-13a/34-13A-23.md) · 121 words
+- [N.J.S.A. 34:13A-24. Imposition of minor discipline](34-13a/34-13A-24.md) · 129 words
+- [N.J.S.A. 34:13A-25. Transfer of employees](34-13a/34-13A-25.md) · 24 words
+- [N.J.S.A. 34:13A-26. Withholding increment for disciplinary reasons](34-13a/34-13A-26.md) · 39 words
+- [N.J.S.A. 34:13A-27. Resolution of disputes](34-13a/34-13A-27.md) · 221 words
+- [N.J.S.A. 34:13A-28. Additional rights](34-13a/34-13A-28.md) · 43 words
+- [N.J.S.A. 34:13A-29. Grievance procedures; binding arbitration](34-13a/34-13A-29.md) · 264 words
+- [N.J.S.A. 34:13A-30. Employment with public employee labor organizations, certain; prohibited](34-13a/34-13A-30.md) · 409 words
+- [N.J.S.A. 34:13A-32. Definitions relative to school employee collective negotiations](34-13a/34-13A-32.md) · 126 words
+- [N.J.S.A. 34:13A-33. Terms, conditions of employment under expired agreements](34-13a/34-13A-33.md) · 97 words
+- [N.J.S.A. 34:13A-34. Participation in mandatory fact finding; report; appointment of super conciliator](34-13a/34-13A-34.md) · 192 words
+- [N.J.S.A. 34:13A-35. Investigatory proceedings](34-13a/34-13A-35.md) · 104 words
+- [N.J.S.A. 34:13A-36. Final report](34-13a/34-13A-36.md) · 40 words
+- [N.J.S.A. 34:13A-37. Confidentiality; exceptions](34-13a/34-13A-37.md) · 68 words
+- [N.J.S.A. 34:13A-38. Report to Governor, Legislature](34-13a/34-13A-38.md) · 52 words
+- [N.J.S.A. 34:13A-39. Rules, regulations](34-13a/34-13A-39.md) · 30 words
+- [N.J.S.A. 34:13A-40. Definitions relative to employee assistance programs for certain public employees](34-13a/34-13A-40.md) · 264 words
+- [N.J.S.A. 34:13A-41. Employee assistance programs; licensure, establishment](34-13a/34-13A-41.md) · 95 words
+- [N.J.S.A. 34:13A-42. Prohibited actions by public employer](34-13a/34-13A-42.md) · 170 words
+- [N.J.S.A. 34:13A-43. Confidentiality; waivers](34-13a/34-13A-43.md) · 351 words
+- [N.J.S.A. 34:13A-44. Definitions relative to collective bargaining agreements and subcontracting](34-13a/34-13A-44.md) · 148 words
+- [N.J.S.A. 34:13A-45. Subcontracting mandatory subjects of negotiations, exceptions](34-13a/34-13A-45.md) · 49 words
+- [N.J.S.A. 34:13A-46. Employer entering into subcontract agreement, terms, conditions](34-13a/34-13A-46.md) · 196 words
+- [N.J.S.A. 34:13A-47. Rights of displaced employee](34-13a/34-13A-47.md) · 31 words
+- [N.J.S.A. 34:13A-48. Violation, unfair practice; remedies](34-13a/34-13A-48.md) · 93 words
+- [N.J.S.A. 34:13A-49. Construction of act](34-13a/34-13A-49.md) · 60 words
+- [N.J.S.A. 34:13A-50. Definitions relative to collective bargaining](34-13a/34-13A-50.md) · 97 words
+- [N.J.S.A. 34:13A-51. Mandatory subjects of negotiations](34-13a/34-13A-51.md) · 49 words
+- [N.J.S.A. 34:13A-52. Subcontracting agreement conditions](34-13a/34-13A-52.md) · 196 words
+- [N.J.S.A. 34:13A-53. Replaced, displaced employee; seniority retained](34-13a/34-13A-53.md) · 31 words
+- [N.J.S.A. 34:13A-54. Unfair practice charge](34-13a/34-13A-54.md) · 93 words
+- [N.J.S.A. 34:13A-55. Purpose of act](34-13a/34-13A-55.md) · 60 words
+- [N.J.S.A. 34:13A-56. Short title](34-13a/34-13A-56.md) · 16 words
+- [N.J.S.A. 34:13A-57. Findings, declarations](34-13a/34-13A-57.md) · 61 words
+- [N.J.S.A. 34:13A-58. Definitions](34-13a/34-13A-58.md) · 252 words
+- [N.J.S.A. 34:13A-59. Collective negotiations, resolution of disputes, employment terms, conditions](34-13a/34-13A-59.md) · 599 words
+- [N.J.S.A. 34:13A-60. Communications related to grievances, confidential disciplinary disputes](34-13a/34-13A-60.md) · 134 words
+- [N.J.S.A. 34:13A-60.1. Excluded entities](34-13a/34-13A-60.1.md) · 81 words
+- [N.J.S.A. 34:13A-61. Cost of representation in case of employee who does not pay dues to majority representative](34-13a/34-13A-61.md) · 112 words
+- [N.J.S.A. 34:13A-62. Collective negotiations agreement parties, authority, arbitration](34-13a/34-13A-62.md) · 45 words
+- [N.J.S.A. 34:13A-63. Majority representative election, certification; electronic signature](34-13a/34-13A-63.md) · 154 words
+- [N.J.S.A. 34:13A-64. Violation, unfair practice charge; scheduling of hearings](34-13a/34-13A-64.md) · 87 words
+- [N.J.S.A. 34:13A-65. Rights of cannabis employees](34-13a/34-13A-65.md) · 359 words
+- [N.J.S.A. 34:13A-66. Unfair labor practices, cannabis employers](34-13a/34-13A-66.md) · 770 words
+- [N.J.S.A. 34:13A-67. Representatives and elections, cannabis employees](34-13a/34-13A-67.md) · 1,906 words
+- [N.J.S.A. 34:13A-68. Collective bargaining procedures](34-13a/34-13A-68.md) · 752 words
+- [N.J.S.A. 34:13A-69. Grounds for decertification of labor organization](34-13a/34-13A-69.md) · 117 words
+- [N.J.S.A. 34:13A-70. Prevention of unfair labor practices and refusal to adhere to representative; election and bargaining procedures; judicial review and enforcement](34-13a/34-13A-70.md) · 1,918 words
+- [N.J.S.A. 34:13A-71. Access to employees, employee information](34-13a/34-13A-71.md) · 363 words
+- [N.J.S.A. 34:13A-72. Publicity, advising the public](34-13a/34-13A-72.md) · 115 words
+- [N.J.S.A. 34:13A-73. Adoption of rules and regulations, New Jersey State Board of Mediation](34-13a/34-13A-73.md) · 44 words
+
+## Workers' compensation
+
+- [N.J.S.A. 34:15-1. Employees' right to recover for negligent injury; willful negligence as defense; jury question](34-15/34-15-1.md) · 100 words
+- [N.J.S.A. 34:15-2. Defenses abolished](34-15/34-15-2.md) · 75 words
+- [N.J.S.A. 34:15-3. Contract not to bar liability](34-15/34-15-3.md) · 133 words
+- [N.J.S.A. 34:15-4. Death of employee](34-15/34-15-4.md) · 27 words
+- [N.J.S.A. 34:15-5. Burden of proof](34-15/34-15-5.md) · 27 words
+- [N.J.S.A. 34:15-6. Liens for legal services](34-15/34-15-6.md) · 89 words
+- [N.J.S.A. 34:15-7. Compensation by agreement; defenses; burden of proof](34-15/34-15-7.md) · 269 words
+- [N.J.S.A. 34:15-7.1. Horseplay or skylarking on part of fellow employees](34-15/34-15-7.1.md) · 70 words
+- [N.J.S.A. 34:15-7.2. Claim based on cardiovascular or cerebral vascular causes; preponderance of credible evidence of proof of cause by work effort](34-15/34-15-7.2.md) · 92 words
+- [N.J.S.A. 34:15-7.3. Worker's compensation for injury, death occurring while responding to law enforcement, public safety, medical emergency](34-15/34-15-7.3.md) · 378 words
+- [N.J.S.A. 34:15-8. Election surrender of other remedies](34-15/34-15-8.md) · 134 words
+- [N.J.S.A. 34:15-9. Presumption as to acceptance of elective compensation provisions](34-15/34-15-9.md) · 161 words
+- [N.J.S.A. 34:15-10. Employment of minors](34-15/34-15-10.md) · 579 words
+- [N.J.S.A. 34:15-11. Termination of contract](34-15/34-15-11.md) · 27 words
+- [N.J.S.A. 34:15-12. Schedule of payments](34-15/34-15-12.md) · 2,770 words
+- [N.J.S.A. 34:15-12.1. Employees receiving subsistence payments from Veterans Administration; special benefits](34-15/34-15-12.1.md) · 184 words
+- [N.J.S.A. 34:15-12.2. Fund from which special benefit payable](34-15/34-15-12.2.md) · 26 words
+- [N.J.S.A. 34:15-12.3. Amount of special benefit](34-15/34-15-12.3.md) · 60 words
+- [N.J.S.A. 34:15-12.4. Application for special benefits; payment](34-15/34-15-12.4.md) · 29 words
+- [N.J.S.A. 34:15-12.5. Retroactive effect](34-15/34-15-12.5.md) · 16 words
+- [N.J.S.A. 34:15-12.6. Period for making application](34-15/34-15-12.6.md) · 26 words
+- [N.J.S.A. 34:15-12.7. Damage to prosthetic devices, hearing aids, artificial members; dental appliances or eyeglasses; liability](34-15/34-15-12.7.md) · 113 words
+- [N.J.S.A. 34:15-13. Death benefits, burial expenses; computation and distribution](34-15/34-15-13.md) · 1,277 words
+- [N.J.S.A. 34:15-14. Waiting period](34-15/34-15-14.md) · 119 words
+- [N.J.S.A. 34:15-15. Medical and hospital service](34-15/34-15-15.md) · 1,023 words
+- [N.J.S.A. 34:15-15.1. Reimbursement of insurance company or others paying medical, surgical or hospital expenses](34-15/34-15-15.1.md) · 140 words
+- [N.J.S.A. 34:15-15.2. Hospital service; care required; expenses](34-15/34-15-15.2.md) · 151 words
+- [N.J.S.A. 34:15-15.3. Motion by worker for emergent medical treatment](34-15/34-15-15.3.md) · 210 words
+- [N.J.S.A. 34:15-15.4. Designation of contact person by carrier, self-insured employer](34-15/34-15-15.4.md) · 130 words
+- [N.J.S.A. 34:15-16. Compensation to run consecutively; payment for compensation, medical treatment, etc., after termination of liability](34-15/34-15-16.md) · 330 words
+- [N.J.S.A. 34:15-17. Notification of employer](34-15/34-15-17.md) · 228 words
+- [N.J.S.A. 34:15-18. Service of notice; form; sufficiency](34-15/34-15-18.md) · 182 words
+- [N.J.S.A. 34:15-19. Examination of employee as to physical condition; X-rays](34-15/34-15-19.md) · 140 words
+- [N.J.S.A. 34:15-20. Dispute; submission to division; order approving settlement](34-15/34-15-20.md) · 289 words
+- [N.J.S.A. 34:15-21. Payments in case of death; to whom made; bond](34-15/34-15-21.md) · 198 words
+- [N.J.S.A. 34:15-22. Dispute; procedure; agreement no bar to determination on merits](34-15/34-15-22.md) · 368 words
+- [N.J.S.A. 34:15-23. Refusal of medical and surgical treatment by employee](34-15/34-15-23.md) · 118 words
+- [N.J.S.A. 34:15-24. Payment of whole award in trust](34-15/34-15-24.md) · 227 words
+- [N.J.S.A. 34:15-25. Commutation of award](34-15/34-15-25.md) · 236 words
+- [N.J.S.A. 34:15-26. Counsel fees](34-15/34-15-26.md) · 169 words
+- [N.J.S.A. 34:15-27. Modification of agreement](34-15/34-15-27.md) · 152 words
+- [N.J.S.A. 34:15-28. Interest on payments withheld](34-15/34-15-28.md) · 121 words
+- [N.J.S.A. 34:15-28.1. Delay or refusal in payment of temporary disability compensation; penalty](34-15/34-15-28.1.md) · 127 words
+- [N.J.S.A. 34:15-28.2. Powers of judges of compensation](34-15/34-15-28.2.md) · 204 words
+- [N.J.S.A. 34:15-28.3. Fines, penalties, assessments, costs not included in expense base of insurer](34-15/34-15-28.3.md) · 35 words
+- [N.J.S.A. 34:15-28.4. Rules, regulations](34-15/34-15-28.4.md) · 32 words
+- [N.J.S.A. 34:15-29. Compensation preferential lien; claim not assignable; set offs](34-15/34-15-29.md) · 94 words
+- [N.J.S.A. 34:15-30. Occupational disease; compensation for death or injury; exception](34-15/34-15-30.md) · 177 words
+- [N.J.S.A. 34:15-31. "Compensable occupational disease" defined](34-15/34-15-31.md) · 90 words
+- [N.J.S.A. 34:15-31.2. Short title](34-15/34-15-31.2.md) · 22 words
+- [N.J.S.A. 34:15-31.3. Findings, declarations relative to workers' compensation for certain public safety workers](34-15/34-15-31.3.md) · 313 words
+- [N.J.S.A. 34:15-31.4. Definitions relative to workers' compensation for certain public safety workers](34-15/34-15-31.4.md) · 379 words
+- [N.J.S.A. 34:15-31.5. Requirements for public safety worker to receive compensation](34-15/34-15-31.5.md) · 358 words
+- [N.J.S.A. 34:15-31.6. Injury, illness, death resulting from administration of vaccine eligible for compensation](34-15/34-15-31.6.md) · 280 words
+- [N.J.S.A. 34:15-31.7. Injury, illness, death caused by certain substances eligible for compensation](34-15/34-15-31.7.md) · 292 words
+- [N.J.S.A. 34:15-31.8. Injury, illness, death of firefighter caused by cancer eligible for compensation](34-15/34-15-31.8.md) · 298 words
+- [N.J.S.A. 34:15-31.9. Intent, construction of act](34-15/34-15-31.9.md) · 86 words
+- [N.J.S.A. 34:15-31.10. Report to Legislature](34-15/34-15-31.10.md) · 161 words
+- [N.J.S.A. 34:15-31.11. Definitions relative to essential employees contracting COVID-19](34-15/34-15-31.11.md) · 422 words
+- [N.J.S.A. 34:15-31.12. Rebuttable presumption that contraction of the disease is work-related and compensable](34-15/34-15-31.12.md) · 147 words
+- [N.J.S.A. 34:15-31.13. Payment of compensation not considered factor in certain calculations](34-15/34-15-31.13.md) · 61 words
+- [N.J.S.A. 34:15-31.14. Construction of act](34-15/34-15-31.14.md) · 41 words
+- [N.J.S.A. 34:15-31.15. Definitions](34-15/34-15-31.15.md) · 522 words
+- [N.J.S.A. 34:15-31.16. Employer of first responders, 12 hours of paid confidential counseling](34-15/34-15-31.16.md) · 237 words
+- [N.J.S.A. 34:15-31.17. Interactions between law enforcement officer and resiliency program officer, confidential](34-15/34-15-31.17.md) · 89 words
+- [N.J.S.A. 34:15-32. Occupational disease; determining disability and amount of compensation](34-15/34-15-32.md) · 110 words
+- [N.J.S.A. 34:15-33.2. Effective date](34-15/34-15-33.2.md) · 14 words
+- [N.J.S.A. 34:15-33.3. Application to uninsured employer's fund for certain claims for exposure to asbestos](34-15/34-15-33.3.md) · 520 words
+- [N.J.S.A. 34:15-34. Time for claiming compensation for occupational disease](34-15/34-15-34.md) · 334 words
+- [N.J.S.A. 34:15-35. Provisions applicable to occupational diseases; claim for accident excluded](34-15/34-15-35.md) · 75 words
+- [N.J.S.A. 34:15-35.10. Occupational hearing loss](34-15/34-15-35.10.md) · 62 words
+- [N.J.S.A. 34:15-35.11. Definitions](34-15/34-15-35.11.md) · 265 words
+- [N.J.S.A. 34:15-35.12. Degree of hearing loss; determination of degree](34-15/34-15-35.12.md) · 209 words
+- [N.J.S.A. 34:15-35.13. Liability for hearing loss; previous hearing loss; audiometric testing](34-15/34-15-35.13.md) · 304 words
+- [N.J.S.A. 34:15-35.14. Administration of testing; fraud](34-15/34-15-35.14.md) · 43 words
+- [N.J.S.A. 34:15-35.15. Frequencies; evaluation of hearing loss](34-15/34-15-35.15.md) · 21 words
+- [N.J.S.A. 34:15-35.16. Hearing tests; instruments; test conditions](34-15/34-15-35.16.md) · 111 words
+- [N.J.S.A. 34:15-35.17. Audiometric technician to perform hearing test; audiologic evaluation](34-15/34-15-35.17.md) · 93 words
+- [N.J.S.A. 34:15-35.18. Compensation amount](34-15/34-15-35.18.md) · 54 words
+- [N.J.S.A. 34:15-35.19. Filing claims; time limitations](34-15/34-15-35.19.md) · 36 words
+- [N.J.S.A. 34:15-35.20. Time for filing claims; date of disability](34-15/34-15-35.20.md) · 59 words
+- [N.J.S.A. 34:15-35.21. Award; use of hearing aids](34-15/34-15-35.21.md) · 28 words
+- [N.J.S.A. 34:15-35.22. Failure to use protective devices, compensation for hearing loss](34-15/34-15-35.22.md) · 61 words
+- [N.J.S.A. 34:15-36. Definitions](34-15/34-15-36.md) · 1,504 words
+- [N.J.S.A. 34:15-37. Wages; computation](34-15/34-15-37.md) · 427 words
+- [N.J.S.A. 34:15-37.1. Payment of full compensation to certain injured officers](34-15/34-15-37.1.md) · 214 words
+- [N.J.S.A. 34:15-37.2. Payment of full compensation to certain injured parole officers](34-15/34-15-37.2.md) · 199 words
+- [N.J.S.A. 34:15-37.3. Certain injured officers to receive full compensation](34-15/34-15-37.3.md) · 345 words
+- [N.J.S.A. 34:15-37.4. Certain injured civilian employees to receive full compensation](34-15/34-15-37.4.md) · 229 words
+- [N.J.S.A. 34:15-37.5. Certain injured probation officers to receive full compensation](34-15/34-15-37.5.md) · 201 words
+- [N.J.S.A. 34:15-37.6. "Serious bodily injury" defined](34-15/34-15-37.6.md) · 42 words
+- [N.J.S.A. 34:15-38. Method of calculating compensation for temporary disability](34-15/34-15-38.md) · 144 words
+- [N.J.S.A. 34:15-39. Agreements and releases invalid](34-15/34-15-39.md) · 95 words
+- [N.J.S.A. 34:15-39.1. Unlawful discharge of, or discrimination against, employee claiming compensation benefits; penalty](34-15/34-15-39.1.md) · 154 words
+- [N.J.S.A. 34:15-39.2. Additional penalty; summary recovery](34-15/34-15-39.2.md) · 57 words
+- [N.J.S.A. 34:15-39.3. Liability of employer for penalty](34-15/34-15-39.3.md) · 17 words
+- [N.J.S.A. 34:15-40. Liability of third party](34-15/34-15-40.md) · 1,331 words
+- [N.J.S.A. 34:15-41. Claims barred after two years](34-15/34-15-41.md) · 41 words
+- [N.J.S.A. 34:15-41.1. Claimant in country at war with United States or with which postal communications are suspended; limitations](34-15/34-15-41.1.md) · 83 words
+- [N.J.S.A. 34:15-42. Constitutionality and construction](34-15/34-15-42.md) · 101 words
+- [N.J.S.A. 34:15-43. Compensation for injury in line of duty](34-15/34-15-43.md) · 1,728 words
+- [N.J.S.A. 34:15-43.2. Volunteer fire department members; respiratory diseases; presumption of occupational disease](34-15/34-15-43.2.md) · 177 words
+- [N.J.S.A. 34:15-43.3. Time of development or first manifestation of respiratory disease](34-15/34-15-43.3.md) · 57 words
+- [N.J.S.A. 34:15-43.4. Maximum benefits for volunteers](34-15/34-15-43.4.md) · 116 words
+- [N.J.S.A. 34:15-44. Names of public employees carried on pay roll](34-15/34-15-44.md) · 123 words
+- [N.J.S.A. 34:15-45. Guardian's powers](34-15/34-15-45.md) · 139 words
+- [N.J.S.A. 34:15-46. Parent to act as guardian](34-15/34-15-46.md) · 133 words
+- [N.J.S.A. 34:15-48. Representative appointed for compensation beneficiary](34-15/34-15-48.md) · 158 words
+- [N.J.S.A. 34:15-49. Jurisdiction of division; salaries, qualifications, tenure of judges, etc](34-15/34-15-49.md) · 693 words
+- [N.J.S.A. 34:15-49.1. Referees designated judges of compensation](34-15/34-15-49.1.md) · 102 words
+- [N.J.S.A. 34:15-49.2. Inapplicability of mandatory retirement for worker's compensation judges, certain](34-15/34-15-49.2.md) · 48 words
+- [N.J.S.A. 34:15-49.3. Certain worker's compensation judges permitted to work beyond age 70](34-15/34-15-49.3.md) · 64 words
+- [N.J.S.A. 34:15-50. Approval and filing of agreement](34-15/34-15-50.md) · 230 words
+- [N.J.S.A. 34:15-51. Filing of petition; two year limit](34-15/34-15-51.md) · 334 words
+- [N.J.S.A. 34:15-52. Copy of petition forwarded to employer](34-15/34-15-52.md) · 132 words
+- [N.J.S.A. 34:15-53. Time, place and notice of hearing; adjournment](34-15/34-15-53.md) · 261 words
+- [N.J.S.A. 34:15-54. Dismissal of petition; notice; reinstatement](34-15/34-15-54.md) · 157 words
+- [N.J.S.A. 34:15-54.1. Referee's powers as to dismissal of petitions for want of prosecution and reinstatement; discontinuances](34-15/34-15-54.1.md) · 52 words
+- [N.J.S.A. 34:15-55. Service of papers](34-15/34-15-55.md) · 45 words
+- [N.J.S.A. 34:15-55.1. Secretary of workmen's compensation bureau as agent for service of process on nonresidents; method and effect of service; continuances](34-15/34-15-55.1.md) · 436 words
+- [N.J.S.A. 34:15-56. Rules of evidence](34-15/34-15-56.md) · 30 words
+- [N.J.S.A. 34:15-57. Summary hearing; power to modify and commute award, determination and rule for judgment or order approving settlement](34-15/34-15-57.md) · 62 words
+- [N.J.S.A. 34:15-57.1. Reimbursement of benefits paid under Temporary Disability Benefits Law](34-15/34-15-57.1.md) · 135 words
+- [N.J.S.A. 34:15-57.2. Inquiry as to other payments received before paying compensation; proof of amounts paid](34-15/34-15-57.2.md) · 300 words
+- [N.J.S.A. 34:15-57.3. Effective date](34-15/34-15-57.3.md) · 17 words
+- [N.J.S.A. 34:15-57.4. Workers' compensation fraud, crime of fourth degree; civil liability](34-15/34-15-57.4.md) · 500 words
+- [N.J.S.A. 34:15-57a. Notice of unemployment compensation, conditions](34-15/34-15-57a.md) · 50 words
+- [N.J.S.A. 34:15-58. Judgment and settlement filed, receipts, bar of judgment](34-15/34-15-58.md) · 297 words
+- [N.J.S.A. 34:15-59. Docket; records](34-15/34-15-59.md) · 95 words
+- [N.J.S.A. 34:15-60. Subpoenas, fees, contempt](34-15/34-15-60.md) · 161 words
+- [N.J.S.A. 34:15-61. Administering oaths; perjury](34-15/34-15-61.md) · 37 words
+- [N.J.S.A. 34:15-62. Public hearings](34-15/34-15-62.md) · 12 words
+- [N.J.S.A. 34:15-63. No filing fees](34-15/34-15-63.md) · 43 words
+- [N.J.S.A. 34:15-64. Rules, regulations, fees for witnesses, attorneys](34-15/34-15-64.md) · 792 words
+- [N.J.S.A. 34:15-65. Deposition of absent witness](34-15/34-15-65.md) · 73 words
+- [N.J.S.A. 34:15-66. Appeal; costs](34-15/34-15-66.md) · 95 words
+- [N.J.S.A. 34:15-66.1. Judgment docketed; execution; supplementary proceedings](34-15/34-15-66.1.md) · 120 words
+- [N.J.S.A. 34:15-68. Physical examination of employee](34-15/34-15-68.md) · 44 words
+- [N.J.S.A. 34:15-69. Copy of judgment to be filed with director](34-15/34-15-69.md) · 57 words
+- [N.J.S.A. 34:15-69.1. Discontinuance or sale of business; discharge of employer from further liability; assumption of obligations by third party](34-15/34-15-69.1.md) · 178 words
+- [N.J.S.A. 34:15-69.2. Order; filing; effect](34-15/34-15-69.2.md) · 232 words
+- [N.J.S.A. 34:15-69.3. Applicability of provisions of Title to third party assuming obligations](34-15/34-15-69.3.md) · 37 words
+- [N.J.S.A. 34:15-70. Short title](34-15/34-15-70.md) · 12 words
+- [N.J.S.A. 34:15-71. Employer's obligation to injured employee](34-15/34-15-71.md) · 81 words
+- [N.J.S.A. 34:15-72. Employers not electing benefits of compensation law required to insure](34-15/34-15-72.md) · 69 words
+- [N.J.S.A. 34:15-73. Proof of compliance](34-15/34-15-73.md) · 45 words
+- [N.J.S.A. 34:15-74. Compensation insurance provided for certain volunteers by municipality or county](34-15/34-15-74.md) · 528 words
+- [N.J.S.A. 34:15-74.1. Compensation insurance by volunteer fire company for volunteer firemen and volunteer first aid or rescue squad workers](34-15/34-15-74.1.md) · 146 words
+- [N.J.S.A. 34:15-74.2. Compensation insurance by board of education for members of board](34-15/34-15-74.2.md) · 100 words
+- [N.J.S.A. 34:15-75. Compensation for injury, death for certain volunteers](34-15/34-15-75.md) · 208 words
+- [N.J.S.A. 34:15-76. Payments to certain volunteers](34-15/34-15-76.md) · 111 words
+- [N.J.S.A. 34:15-77. Employer carrying own insurance](34-15/34-15-77.md) · 486 words
+- [N.J.S.A. 34:15-77.1. Hospitals; group self-insurance; conditions](34-15/34-15-77.1.md) · 280 words
+- [N.J.S.A. 34:15-77.2. Liability for compensation prescribed by Title 34; bankruptcy of participating employer](34-15/34-15-77.2.md) · 82 words
+- [N.J.S.A. 34:15-77.3. Addition or termination of participating employers; notice](34-15/34-15-77.3.md) · 75 words
+- [N.J.S.A. 34:15-77.4. Termination of plan; surety bond; insurance policy](34-15/34-15-77.4.md) · 120 words
+- [N.J.S.A. 34:15-77.5. Financial statement; description of service organizations](34-15/34-15-77.5.md) · 76 words
+- [N.J.S.A. 34:15-77.6. Annual examination](34-15/34-15-77.6.md) · 18 words
+- [N.J.S.A. 34:15-77.7. Denial of application or revocation of consent](34-15/34-15-77.7.md) · 95 words
+- [N.J.S.A. 34:15-77.8. Rules and regulations](34-15/34-15-77.8.md) · 25 words
+- [N.J.S.A. 34:15-78. Insurance in stock or mutual company; notice filed by company; domestic help excepted](34-15/34-15-78.md) · 134 words
+- [N.J.S.A. 34:15-79. Penalties for failure to carry insurance](34-15/34-15-79.md) · 1,025 words
+- [N.J.S.A. 34:15-79.1. Proof of workers' compensation coverage required with certain annual reports of employers](34-15/34-15-79.1.md) · 158 words
+- [N.J.S.A. 34:15-80. Notices of insurance posted](34-15/34-15-80.md) · 99 words
+- [N.J.S.A. 34:15-81. Cancellation of contract; notice](34-15/34-15-81.md) · 252 words
+- [N.J.S.A. 34:15-82. Liability for injuries or death](34-15/34-15-82.md) · 105 words
+- [N.J.S.A. 34:15-83. Insurance contract for benefit of employees and dependents](34-15/34-15-83.md) · 80 words
+- [N.J.S.A. 34:15-84. Enforcement of provisions](34-15/34-15-84.md) · 93 words
+- [N.J.S.A. 34:15-85. Knowledge of injury; jurisdiction](34-15/34-15-85.md) · 102 words
+- [N.J.S.A. 34:15-86. Insurance carrier directly liable](34-15/34-15-86.md) · 80 words
+- [N.J.S.A. 34:15-87. Limitations and restrictions on liability](34-15/34-15-87.md) · 205 words
+- [N.J.S.A. 34:15-88. Classification of risks, rates, schedules and rules; approval by insurance commissioner](34-15/34-15-88.md) · 454 words
+- [N.J.S.A. 34:15-89.1. Notification to mutual associations, stock companies of requirements of employer ID numbers](34-15/34-15-89.1.md) · 633 words
+- [N.J.S.A. 34:15-90.1. Compensation Rating and Inspection Bureau continued; directors, appointment, terms](34-15/34-15-90.1.md) · 313 words
+- [N.J.S.A. 34:15-90.2. Authority of Compensation Rating and Inspection Bureau](34-15/34-15-90.2.md) · 430 words
+- [N.J.S.A. 34:15-90.3. Effective date](34-15/34-15-90.3.md) · 47 words
+- [N.J.S.A. 34:15-91. Actuary and additional assistants in insurance department](34-15/34-15-91.md) · 139 words
+- [N.J.S.A. 34:15-92. Domestic help excepted](34-15/34-15-92.md) · 56 words
+- [N.J.S.A. 34:15-92.1. Other exceptions](34-15/34-15-92.1.md) · 63 words
+- [N.J.S.A. 34:15-93. Expense of enforcement; payments by insurers](34-15/34-15-93.md) · 157 words
+- [N.J.S.A. 34:15-94. Annual surcharge for Second Injury Fund](34-15/34-15-94.md) · 1,846 words
+- [N.J.S.A. 34:15-95. Second Injury Fund](34-15/34-15-95.md) · 847 words
+- [N.J.S.A. 34:15-95.1. Application for benefits; decision; review; Commissioner of Labor as party](34-15/34-15-95.1.md) · 135 words
+- [N.J.S.A. 34:15-95.2. Vested rights](34-15/34-15-95.2.md) · 20 words
+- [N.J.S.A. 34:15-95.3. Application of chapter; exemption of mutual agricultural insurance companies](34-15/34-15-95.3.md) · 81 words
+- [N.J.S.A. 34:15-95.4. Special adjustment benefit payment](34-15/34-15-95.4.md) · 853 words
+- [N.J.S.A. 34:15-95.5. Reduction of disability benefits for persons under age sixty-two; exception](34-15/34-15-95.5.md) · 173 words
+- [N.J.S.A. 34:15-95.6. Entitlement to receive weekly supplemental benefits from Second Injury Fund, certain circumstances](34-15/34-15-95.6.md) · 644 words
+- [N.J.S.A. 34:15-95.7. Determination of aggregate annual surcharge](34-15/34-15-95.7.md) · 69 words
+- [N.J.S.A. 34:15-95.8. Worker's compensation benefits for certain surviving dependents of employees deemed essential during coronavirus disease 2019 pandemic](34-15/34-15-95.8.md) · 816 words
+- [N.J.S.A. 34:15-96. First report of accident](34-15/34-15-96.md) · 351 words
+- [N.J.S.A. 34:15-98. Final report of accident](34-15/34-15-98.md) · 303 words
+- [N.J.S.A. 34:15-99. Report not public](34-15/34-15-99.md) · 82 words
+- [N.J.S.A. 34:15-100. Medical reports](34-15/34-15-100.md) · 43 words
+- [N.J.S.A. 34:15-101. Penalty for noncompliance](34-15/34-15-101.md) · 78 words
+- [N.J.S.A. 34:15-102. Rules and regulations; agreements filed](34-15/34-15-102.md) · 67 words
+- [N.J.S.A. 34:15-103. Short title](34-15/34-15-103.md) · 12 words
+- [N.J.S.A. 34:15-104. Definitions](34-15/34-15-104.md) · 169 words
+- [N.J.S.A. 34:15-105. Workers' compensation security fund](34-15/34-15-105.md) · 334 words
+- [N.J.S.A. 34:15-105.1. Workers' compensation security fund transferred](34-15/34-15-105.1.md) · 44 words
+- [N.J.S.A. 34:15-106. Annual returns by carriers; "net written premiums" defined](34-15/34-15-106.md) · 110 words
+- [N.J.S.A. 34:15-107. Contributions to the fund](34-15/34-15-107.md) · 56 words
+- [N.J.S.A. 34:15-108. Contributions, when ceased; resumption of contributions](34-15/34-15-108.md) · 209 words
+- [N.J.S.A. 34:15-111. Payment of claims; application; recovery](34-15/34-15-111.md) · 646 words
+- [N.J.S.A. 34:15-117. Insolvency of carrier; notice to Division of Workers' Compensation; report of conditions](34-15/34-15-117.md) · 97 words
+- [N.J.S.A. 34:15-120.1. Uninsured employer's fund](34-15/34-15-120.1.md) · 1,045 words
+- [N.J.S.A. 34:15-120.2. Benefit payments](34-15/34-15-120.2.md) · 317 words
+- [N.J.S.A. 34:15-120.3. Default by uninsured employer; judgment](34-15/34-15-120.3.md) · 176 words
+- [N.J.S.A. 34:15-120.4. Application for compensation](34-15/34-15-120.4.md) · 302 words
+- [N.J.S.A. 34:15-120.5. Subrogation; right of fund against employer](34-15/34-15-120.5.md) · 83 words
+- [N.J.S.A. 34:15-120.6. Annual accounting](34-15/34-15-120.6.md) · 157 words
+- [N.J.S.A. 34:15-120.7. Rules, regulations](34-15/34-15-120.7.md) · 65 words
+- [N.J.S.A. 34:15-120.8. Limitation on liability](34-15/34-15-120.8.md) · 70 words
+- [N.J.S.A. 34:15-120.9. Action against employer](34-15/34-15-120.9.md) · 107 words
+- [N.J.S.A. 34:15-120.10. Administrative expenses; $10,000 limit](34-15/34-15-120.10.md) · 84 words
+- [N.J.S.A. 34:15-120.11. Duties of Division of Workers' Compensation](34-15/34-15-120.11.md) · 84 words
+- [N.J.S.A. 34:15-120.12. Notification of change in income](34-15/34-15-120.12.md) · 123 words
+- [N.J.S.A. 34:15-120.13. Exhaustion of remedies](34-15/34-15-120.13.md) · 45 words
+- [N.J.S.A. 34:15-120.14. Other obligations unaffected](34-15/34-15-120.14.md) · 42 words
+- [N.J.S.A. 34:15-120.15. Definitions](34-15/34-15-120.15.md) · 223 words
+- [N.J.S.A. 34:15-120.16. "New Jersey Self-Insurers Guaranty Association"](34-15/34-15-120.16.md) · 482 words
+- [N.J.S.A. 34:15-120.17. Board of directors](34-15/34-15-120.17.md) · 264 words
+- [N.J.S.A. 34:15-120.18. Association obligated for payment of compensation; powers; assessments](34-15/34-15-120.18.md) · 740 words
+- [N.J.S.A. 34:15-120.19. Insolvency Fund](34-15/34-15-120.19.md) · 216 words
+- [N.J.S.A. 34:15-120.20. Plan of operation](34-15/34-15-120.20.md) · 613 words
+- [N.J.S.A. 34:15-120.21. Written notice of bankruptcy proceedings, determination of insolvency](34-15/34-15-120.21.md) · 145 words
+- [N.J.S.A. 34:15-120.22. Powers of department](34-15/34-15-120.22.md) · 136 words
+- [N.J.S.A. 34:15-120.23. Assignment of rights to association](34-15/34-15-120.23.md) · 274 words
+- [N.J.S.A. 34:15-120.24. Detection, prevention of employer insolvencies](34-15/34-15-120.24.md) · 351 words
+- [N.J.S.A. 34:15-120.25. Examination, regulation of association](34-15/34-15-120.25.md) · 42 words
+- [N.J.S.A. 34:15-120.26. Immunity from liability](34-15/34-15-120.26.md) · 59 words
+- [N.J.S.A. 34:15-120.27. Stay of proceedings](34-15/34-15-120.27.md) · 201 words
+- [N.J.S.A. 34:15-120.28. Deadline for filing claims](34-15/34-15-120.28.md) · 79 words
+- [N.J.S.A. 34:15-120.29. Additional obligations of association](34-15/34-15-120.29.md) · 87 words
+- [N.J.S.A. 34:15-120.30. Construction of act](34-15/34-15-120.30.md) · 141 words
+- [N.J.S.A. 34:15-121. Workers' compensation formal cases; records, destruction](34-15/34-15-121.md) · 48 words
+- [N.J.S.A. 34:15-122. Records of workmen's compensation of kind specified in article six](34-15/34-15-122.md) · 61 words
+- [N.J.S.A. 34:15-123. Agreements for payment of workmen's compensation](34-15/34-15-123.md) · 63 words
+- [N.J.S.A. 34:15-124. Records and papers not part of record of workmen's compensation formal cases](34-15/34-15-124.md) · 72 words
+- [N.J.S.A. 34:15-125. Records on microfilm or other media, destruction](34-15/34-15-125.md) · 71 words
+- [N.J.S.A. 34:15-126. Force, effect of microfilm or other media](34-15/34-15-126.md) · 71 words
+- [N.J.S.A. 34:15-127. Liability for destruction of records](34-15/34-15-127.md) · 44 words
+- [N.J.S.A. 34:15-128. Limited right to inspect, copy records](34-15/34-15-128.md) · 717 words
+- [N.J.S.A. 34:15-128.1. Short title](34-15/34-15-128.1.md) · 23 words
+- [N.J.S.A. 34:15-128.2. Definitions relative to "Workers' Compensation Medical Information Confidentiality Act."](34-15/34-15-128.2.md) · 185 words
+- [N.J.S.A. 34:15-128.3. Disclosure of medical information](34-15/34-15-128.3.md) · 317 words
+- [N.J.S.A. 34:15-128.4. Withholding information unlawful; certain circumstances](34-15/34-15-128.4.md) · 123 words
+- [N.J.S.A. 34:15-128.5. Violations, fine, penalty](34-15/34-15-128.5.md) · 43 words
+- [N.J.S.A. 34:15-129. Short title](34-15/34-15-129.md) · 20 words
+- [N.J.S.A. 34:15-130. Findings, declarations](34-15/34-15-130.md) · 247 words
+- [N.J.S.A. 34:15-131. Definitions relative to the New Jersey Horse Racing Injury Compensation Board](34-15/34-15-131.md) · 467 words
+- [N.J.S.A. 34:15-132. "New Jersey Horse Racing Injury Compensation Board" established](34-15/34-15-132.md) · 209 words
+- [N.J.S.A. 34:15-133. Powers of board](34-15/34-15-133.md) · 185 words
+- [N.J.S.A. 34:15-134. Insurance coverage; assessments](34-15/34-15-134.md) · 246 words
+- [N.J.S.A. 34:15-134.1. Trainer to carry compensation insurance for employees, eligibility for coverage](34-15/34-15-134.1.md) · 499 words
+- [N.J.S.A. 34:15-135. Employee, employer relationship under the act](34-15/34-15-135.md) · 395 words
+- [N.J.S.A. 34:15-136. Computing wages](34-15/34-15-136.md) · 35 words
+- [N.J.S.A. 34:15-136.1. Documentation, maintenance of complete and accurate records of wages paid](34-15/34-15-136.1.md) · 194 words
+- [N.J.S.A. 34:15-137. Act as supplemental to other arrangements](34-15/34-15-137.md) · 142 words
+- [N.J.S.A. 34:15-138. Plan of operation](34-15/34-15-138.md) · 122 words
+- [N.J.S.A. 34:15-139. Commission examination, financial report](34-15/34-15-139.md) · 52 words
+- [N.J.S.A. 34:15-140. Tax exemption](34-15/34-15-140.md) · 23 words
+- [N.J.S.A. 34:15-141. Liability limited](34-15/34-15-141.md) · 108 words
+- [N.J.S.A. 34:15-142. Applicability of R.S.34:15-1 et seq](34-15/34-15-142.md) · 28 words
+- [N.J.S.A. 34:15-143. Definitions relative to electronic medical bills for workers' compensation claims](34-15/34-15-143.md) · 162 words
+- [N.J.S.A. 34:15-144. Rules, regulations](34-15/34-15-144.md) · 241 words
+- [N.J.S.A. 34:15-145. Jurisdiction vested in division](34-15/34-15-145.md) · 19 words
+- [N.J.S.A. 34:15-146. Inapplicability of act](34-15/34-15-146.md) · 90 words
+- [N.J.S.A. 34:15-147. Offering of hiring preference to employee unable to return to previous position due to returning from a work-related injury](34-15/34-15-147.md) · 192 words
+
+## Conscientious Employee Protection Act (whistleblowers)
+
+- [N.J.S.A. 34:19-1. Short title](34-19/34-19-1.md) · 15 words
+- [N.J.S.A. 34:19-2. Definitions](34-19/34-19-2.md) · 359 words
+- [N.J.S.A. 34:19-3. Retaliatory action prohibited](34-19/34-19-3.md) · 420 words
+- [N.J.S.A. 34:19-4. Written notice required](34-19/34-19-4.md) · 131 words
+- [N.J.S.A. 34:19-5. Civil action, jury trial; remedies](34-19/34-19-5.md) · 320 words
+- [N.J.S.A. 34:19-6. Fees, costs to employer](34-19/34-19-6.md) · 107 words
+- [N.J.S.A. 34:19-7. Posting of notices](34-19/34-19-7.md) · 214 words
+- [N.J.S.A. 34:19-8. Other rights, remedies unaffected](34-19/34-19-8.md) · 75 words
+- [N.J.S.A. 34:19-9. Definitions relative to employer communications on religious, political matters to employees](34-19/34-19-9.md) · 89 words
+- [N.J.S.A. 34:19-9.1. Findings, declarations](34-19/34-19-9.1.md) · 62 words
+- [N.J.S.A. 34:19-10. Required participation by employee in meetings, communications prohibited; exception](34-19/34-19-10.md) · 434 words
+- [N.J.S.A. 34:19-11. Permitted communication about religious, political matters](34-19/34-19-11.md) · 157 words
+- [N.J.S.A. 34:19-12. Retaliation against complaining employee prohibited](34-19/34-19-12.md) · 87 words
+- [N.J.S.A. 34:19-13. Civil action by aggrieved employee](34-19/34-19-13.md) · 192 words
+- [N.J.S.A. 34:19-14. Construction of act](34-19/34-19-14.md) · 42 words
+- [N.J.S.A. 34:19-15. Notice of employee rights](34-19/34-19-15.md) · 39 words
+- [N.J.S.A. 34:19-16. Severability](34-19/34-19-16.md) · 46 words
+
+## Traffic regulation (rules of the road)
+
+- [N.J.S.A. 39:4-1. Application of chapter](39-4/39-4-1.md) · 155 words
+- [N.J.S.A. 39:4-2. Transfer of powers and duties of commissioner to director of Division of Motor Vehicles](39-4/39-4-2.md) · 222 words
+- [N.J.S.A. 39:4-6. Duties of commissioner](39-4/39-4-6.md) · 188 words
+- [N.J.S.A. 39:4-7. Director's hearings; subpoenas](39-4/39-4-7.md) · 37 words
+- [N.J.S.A. 39:4-8. Commissioner of Transportation's approval required; exceptions](39-4/39-4-8.md) · 1,139 words
+- [N.J.S.A. 39:4-8.1. Approval of parking spaces for persons with disabilities, signs](39-4/39-4-8.1.md) · 258 words
+- [N.J.S.A. 39:4-8.2. Definitions relative to traffic regulation](39-4/39-4-8.2.md) · 58 words
+- [N.J.S.A. 39:4-8.3. Regulation of traffic, parking on public highways, transportation systems](39-4/39-4-8.3.md) · 189 words
+- [N.J.S.A. 39:4-8.4. Issuance of order](39-4/39-4-8.4.md) · 752 words
+- [N.J.S.A. 39:4-8.5. Official permanent record of orders](39-4/39-4-8.5.md) · 112 words
+- [N.J.S.A. 39:4-8.6. Continuance, adoption of rules, regulations](39-4/39-4-8.6.md) · 315 words
+- [N.J.S.A. 39:4-8.7. Orders not considered rule, regulation pursuant to C.52:14B-1 et seq](39-4/39-4-8.7.md) · 101 words
+- [N.J.S.A. 39:4-8.8. Construction of act](39-4/39-4-8.8.md) · 82 words
+- [N.J.S.A. 39:4-8.9. Definitions relative to speed humps, traffic calming measures](39-4/39-4-8.9.md) · 169 words
+- [N.J.S.A. 39:4-8.10. Construction of speed humps, traffic calming measures by municipality, county](39-4/39-4-8.10.md) · 469 words
+- [N.J.S.A. 39:4-8.11. Conformance of speed humps to DOT standards](39-4/39-4-8.11.md) · 120 words
+- [N.J.S.A. 39:4-8.12. Findings, declarations relative to traffic control signal monitoring systems](39-4/39-4-8.12.md) · 150 words
+- [N.J.S.A. 39:4-8.13. Definitions relative to traffic control signal monitoring systems; recording requirements](39-4/39-4-8.13.md) · 348 words
+- [N.J.S.A. 39:4-8.14. Five-year pilot program relative to effectiveness of installation, utilization of traffic control signal monitoring systems, public awareness campaign](39-4/39-4-8.14.md) · 574 words
+- [N.J.S.A. 39:4-8.15. Review of recorded images by law enforcement official; issuance of summons](39-4/39-4-8.15.md) · 648 words
+- [N.J.S.A. 39:4-8.16. Rules, regulations](39-4/39-4-8.16.md) · 65 words
+- [N.J.S.A. 39:4-8.17. Reports from municipalities; annual report to Governor, Legislature](39-4/39-4-8.17.md) · 213 words
+- [N.J.S.A. 39:4-8.18. Effective date, expiration date](39-4/39-4-8.18.md) · 36 words
+- [N.J.S.A. 39:4-8.19. Request for commissioner's review; fees; rules, regulations](39-4/39-4-8.19.md) · 175 words
+- [N.J.S.A. 39:4-8.20. Payment of fine; distribution](39-4/39-4-8.20.md) · 228 words
+- [N.J.S.A. 39:4-8.21. Construction of curb extension, bulbout on certain private roads](39-4/39-4-8.21.md) · 62 words
+- [N.J.S.A. 39:4-9.1. Exchange of information between states concerning certain violations](39-4/39-4-9.1.md) · 85 words
+- [N.J.S.A. 39:4-10. Lights and reflectors on bicycles](39-4/39-4-10.md) · 115 words
+- [N.J.S.A. 39:4-10.1. Bicycle helmets, requirements](39-4/39-4-10.1.md) · 474 words
+- [N.J.S.A. 39:4-10.2. Violations, warnings, fines; "Bicycle and Skating Safety Fund."](39-4/39-4-10.2.md) · 268 words
+- [N.J.S.A. 39:4-10.3. Posting of sign required; violations, penalties; renters required to provide helmet; immunity](39-4/39-4-10.3.md) · 497 words
+- [N.J.S.A. 39:4-10.4. Rules, regulations](39-4/39-4-10.4.md) · 34 words
+- [N.J.S.A. 39:4-10.5. Definitions, requirements relative to wearing helmets when roller skating, skate boarding](39-4/39-4-10.5.md) · 176 words
+- [N.J.S.A. 39:4-10.6. Violations, penalties, disposition of fines collected](39-4/39-4-10.6.md) · 136 words
+- [N.J.S.A. 39:4-10.7. Noncompliance no bar to action](39-4/39-4-10.7.md) · 54 words
+- [N.J.S.A. 39:4-10.8. Warning notice for roller skates, skateboards, electric personal assistive mobility devices; immunity from civil liability](39-4/39-4-10.8.md) · 275 words
+- [N.J.S.A. 39:4-10.9. Posting of sign required; violations; penalties](39-4/39-4-10.9.md) · 514 words
+- [N.J.S.A. 39:4-10.10. Rights, duties of roller skaters, skateboarders on roadway](39-4/39-4-10.10.md) · 105 words
+- [N.J.S.A. 39:4-10.10a. Regulation of skateboarding, roller skating; "roller skates" defined](39-4/39-4-10.10a.md) · 155 words
+- [N.J.S.A. 39:4-10.10b. Accommodation of roller skates, skateboards not required](39-4/39-4-10.10b.md) · 40 words
+- [N.J.S.A. 39:4-10.11. Roller skaters, skateboarders to keep to right of roadway; exceptions](39-4/39-4-10.11.md) · 173 words
+- [N.J.S.A. 39:4-10.12. Act not applicable to roller skating rinks](39-4/39-4-10.12.md) · 39 words
+- [N.J.S.A. 39:4-10.13. Rules, regulations](39-4/39-4-10.13.md) · 30 words
+- [N.J.S.A. 39:4-11. Audible signal](39-4/39-4-11.md) · 52 words
+- [N.J.S.A. 39:4-11.1. Brake required](39-4/39-4-11.1.md) · 24 words
+- [N.J.S.A. 39:4-12. Position of hands and feet; carrying another person](39-4/39-4-12.md) · 76 words
+- [N.J.S.A. 39:4-14. Hitching on vehicles prohibited](39-4/39-4-14.md) · 60 words
+- [N.J.S.A. 39:4-14.1. Rights, duties of bicycle riders on roadways, exemptions](39-4/39-4-14.1.md) · 140 words
+- [N.J.S.A. 39:4-14.2. Keeping to right; exceptions; single file](39-4/39-4-14.2.md) · 161 words
+- [N.J.S.A. 39:4-14.3. Regulations relative to motorized bicycles](39-4/39-4-14.3.md) · 1,027 words
+- [N.J.S.A. 39:4-14.3a. Retail sales; conformance of bicycles to act and regulations](39-4/39-4-14.3a.md) · 38 words
+- [N.J.S.A. 39:4-14.3b. Violations; penalties](39-4/39-4-14.3b.md) · 38 words
+- [N.J.S.A. 39:4-14.3c. Rules and regulations](39-4/39-4-14.3c.md) · 19 words
+- [N.J.S.A. 39:4-14.3d. Operator only on bicycle](39-4/39-4-14.3d.md) · 8 words
+- [N.J.S.A. 39:4-14.3e. Compulsory liability insurance coverage](39-4/39-4-14.3e.md) · 99 words
+- [N.J.S.A. 39:4-14.3f. Accident reports](39-4/39-4-14.3f.md) · 95 words
+- [N.J.S.A. 39:4-14.3g. Operation by person under influence of liquor or drugs; penalty](39-4/39-4-14.3g.md) · 98 words
+- [N.J.S.A. 39:4-14.3h. Suspension of privilege; second violation](39-4/39-4-14.3h.md) · 87 words
+- [N.J.S.A. 39:4-14.3i. Registration; requirements; form and content of certificate; expiration; renewal](39-4/39-4-14.3i.md) · 304 words
+- [N.J.S.A. 39:4-14.3i.1. Availability of registration forms; shared low-speed electric bicycles](39-4/39-4-14.3i.1.md) · 166 words
+- [N.J.S.A. 39:4-14.3i.2. Proof of ownership; falsifying information](39-4/39-4-14.3i.2.md) · 196 words
+- [N.J.S.A. 39:4-14.3i.3. Annual report to the Legislature regarding registration of motorized bicycles and low-speed electric bicycles](39-4/39-4-14.3i.3.md) · 179 words
+- [N.J.S.A. 39:4-14.3j. Form for sale of motorized bicycles; registration; fees](39-4/39-4-14.3j.md) · 319 words
+- [N.J.S.A. 39:4-14.3k. License plate](39-4/39-4-14.3k.md) · 74 words
+- [N.J.S.A. 39:4-14.3l. . Removal from state, destruction, theft or discontinued usage; notice; transfer of ownership](39-4/39-4-14.3l.md) · 208 words
+- [N.J.S.A. 39:4-14.3m. Display of license](39-4/39-4-14.3m.md) · 27 words
+- [N.J.S.A. 39:4-14.3n. Make and model numbers; certification; list of approved bicycles](39-4/39-4-14.3n.md) · 150 words
+- [N.J.S.A. 39:4-14.3o. . Nonresident motorized bicycle owner; registration](39-4/39-4-14.3o.md) · 81 words
+- [N.J.S.A. 39:4-14.3p. Proof of ownership; bicycle purchased prior to effective date of act](39-4/39-4-14.3p.md) · 118 words
+- [N.J.S.A. 39:4-14.3q. Helmet](39-4/39-4-14.3q.md) · 20 words
+- [N.J.S.A. 39:4-14.3r. Dealer licensed as motor vehicle dealer; inapplicability of restrictions contained in Municipal Land Use Law](39-4/39-4-14.3r.md) · 61 words
+- [N.J.S.A. 39:4-14.3s. Rules and regulations](39-4/39-4-14.3s.md) · 31 words
+- [N.J.S.A. 39:4-14.3t. Violations; fine](39-4/39-4-14.3t.md) · 42 words
+- [N.J.S.A. 39:4-14.3u. Ownership acquired prior to effective date of act; compliance with act](39-4/39-4-14.3u.md) · 37 words
+- [N.J.S.A. 39:4-14.3v. Education program for safe operation; fund](39-4/39-4-14.3v.md) · 27 words
+- [N.J.S.A. 39:4-14.3v1. Educational program for safe operation of bicycles; fund](39-4/39-4-14.3v1.md) · 40 words
+- [N.J.S.A. 39:4-14.3w. Appropriation of fees](39-4/39-4-14.3w.md) · 17 words
+- [N.J.S.A. 39:4-14.3x. Motorized bicycle operators subject to penalties](39-4/39-4-14.3x.md) · 69 words
+- [N.J.S.A. 39:4-14.4. Sale or rent of bicycle; equipment with reflectors](39-4/39-4-14.4.md) · 104 words
+- [N.J.S.A. 39:4-14.4a. Helmet use; required display of promotional statement](39-4/39-4-14.4a.md) · 54 words
+- [N.J.S.A. 39:4-14.5. Bicycle defined](39-4/39-4-14.5.md) · 38 words
+- [N.J.S.A. 39:4-14.6. Inapplicability of act to person not regularly engaged in selling or renting bicycles](39-4/39-4-14.6.md) · 47 words
+- [N.J.S.A. 39:4-14.7. Equipment; rules and regulations](39-4/39-4-14.7.md) · 88 words
+- [N.J.S.A. 39:4-14.7a. Rules, regulations; warning cards](39-4/39-4-14.7a.md) · 141 words
+- [N.J.S.A. 39:4-14.8. Violations; penalties](39-4/39-4-14.8.md) · 36 words
+- [N.J.S.A. 39:4-14.9. Enforcement of act; jurisdiction of proceedings to collect fine](39-4/39-4-14.9.md) · 115 words
+- [N.J.S.A. 39:4-14.10. Electric personal assistive mobility device defined; regulations concerning](39-4/39-4-14.10.md) · 348 words
+- [N.J.S.A. 39:4-14.11. Noncompliance with regulations on electric personal assistive mobility device operation, warning, fine](39-4/39-4-14.11.md) · 68 words
+- [N.J.S.A. 39:4-14.12. Motorized scooter, prohibited from operation on public street, highway, sidewalk; exceptions](39-4/39-4-14.12.md) · 111 words
+- [N.J.S.A. 39:4-14.13. Violations, fines, seizure, community service](39-4/39-4-14.13.md) · 236 words
+- [N.J.S.A. 39:4-14.14. Operation of motorized scooters permitted on designated municipal, county property, requirements](39-4/39-4-14.14.md) · 422 words
+- [N.J.S.A. 39:4-14.15. Issuance of placard, sticker for persons with disabilities to operator of motorized scooter](39-4/39-4-14.15.md) · 609 words
+- [N.J.S.A. 39:4-14.16. Operation of low-speed electric bicycle or scooter](39-4/39-4-14.16.md) · 483 words
+- [N.J.S.A. 39:4-15. Sleigh bells on horses attached to a sleigh](39-4/39-4-15.md) · 34 words
+- [N.J.S.A. 39:4-16. Unattended horses; precautions used](39-4/39-4-16.md) · 51 words
+- [N.J.S.A. 39:4-17. Unbitted horses](39-4/39-4-17.md) · 13 words
+- [N.J.S.A. 39:4-18. Removing part of vehicle or harness](39-4/39-4-18.md) · 35 words
+- [N.J.S.A. 39:4-19. Obstructing sidewalk with tie rope, etc., prohibited](39-4/39-4-19.md) · 29 words
+- [N.J.S.A. 39:4-20. Hitching horses to pole, post, tree or hydrant prohibited](39-4/39-4-20.md) · 35 words
+- [N.J.S.A. 39:4-21. Racing on highway prohibited; exception](39-4/39-4-21.md) · 66 words
+- [N.J.S.A. 39:4-22. Reins held in hands](39-4/39-4-22.md) · 18 words
+- [N.J.S.A. 39:4-23. Mistreatment of horse, violations, disorderly person; certain acts, crime of fourth degree](39-4/39-4-23.md) · 64 words
+- [N.J.S.A. 39:4-24. Use of whip](39-4/39-4-24.md) · 30 words
+- [N.J.S.A. 39:4-25. Lights on animal-drawn vehicles](39-4/39-4-25.md) · 122 words
+- [N.J.S.A. 39:4-25.1. Rights and duties of persons riding or driving animals](39-4/39-4-25.1.md) · 63 words
+- [N.J.S.A. 39:4-26. Moving heavy machinery, apparatus, etc.; registration fee; permits; reciprocity](39-4/39-4-26.md) · 434 words
+- [N.J.S.A. 39:4-27. Loading and operation of trailer; permittee's responsibility in damages](39-4/39-4-27.md) · 155 words
+- [N.J.S.A. 39:4-28. Height; overhead wires](39-4/39-4-28.md) · 105 words
+- [N.J.S.A. 39:4-29. Time for moving along street railway tracks](39-4/39-4-29.md) · 41 words
+- [N.J.S.A. 39:4-30. Exceptions to application of article; "temporary" or "in-transit" registration plates](39-4/39-4-30.md) · 279 words
+- [N.J.S.A. 39:4-31. Violations of article; fine](39-4/39-4-31.md) · 87 words
+- [N.J.S.A. 39:4-31.1. Operation of low-speed vehicle on public roads; conditions](39-4/39-4-31.1.md) · 603 words
+- [N.J.S.A. 39:4-31.2. Requirements for low-speed vehicles operated on public road, highway](39-4/39-4-31.2.md) · 181 words
+- [N.J.S.A. 39:4-31.3. Valid driver's license required for operation of low-speed vehicle; registration, insurance](39-4/39-4-31.3.md) · 190 words
+- [N.J.S.A. 39:4-31.4. Certificate of origin of low-speed vehicle; waiver of liability by purchaser](39-4/39-4-31.4.md) · 417 words
+- [N.J.S.A. 39:4-31.5. Low-speed vehicle exempt from inspection](39-4/39-4-31.5.md) · 44 words
+- [N.J.S.A. 39:4-31.6. Pedicab operation, conditions](39-4/39-4-31.6.md) · 382 words
+- [N.J.S.A. 39:4-32. Crossing roadway; signal](39-4/39-4-32.md) · 374 words
+- [N.J.S.A. 39:4-33. Use of designated crosswalk; keeping to right](39-4/39-4-33.md) · 40 words
+- [N.J.S.A. 39:4-34. Pedestrians to cross within crosswalk or at right angles; facing traffic; sidewalks](39-4/39-4-34.md) · 122 words
+- [N.J.S.A. 39:4-36. Driver to yield to pedestrians, exceptions; violations, penalties](39-4/39-4-36.md) · 541 words
+- [N.J.S.A. 39:4-36.1. Crossing having pedestrian tunnel or overhead crossing; right of way](39-4/39-4-36.1.md) · 31 words
+- [N.J.S.A. 39:4-36.2. "Pedestrian Safety Enforcement and Education Fund."](39-4/39-4-36.2.md) · 128 words
+- [N.J.S.A. 39:4-36.3. Findings, declarations relative to pedestrian safety](39-4/39-4-36.3.md) · 126 words
+- [N.J.S.A. 39:4-36.4. Identification of problem intersections](39-4/39-4-36.4.md) · 92 words
+- [N.J.S.A. 39:4-37. Regulating crossing at intersections by local authorities](39-4/39-4-37.md) · 37 words
+- [N.J.S.A. 39:4-37.1. Right-of-way crossing intersection for blind person, guide dog instructor](39-4/39-4-37.1.md) · 177 words
+- [N.J.S.A. 39:4-38. Vehicles travelling upon street car route to give way to street car; intersections; overtaking and passing street cars](39-4/39-4-38.md) · 112 words
+- [N.J.S.A. 39:4-39. Distance to be kept behind street car](39-4/39-4-39.md) · 24 words
+- [N.J.S.A. 39:4-40. Passing street car](39-4/39-4-40.md) · 179 words
+- [N.J.S.A. 39:4-41. Driving through safety zones prohibited](39-4/39-4-41.md) · 25 words
+- [N.J.S.A. 39:4-42. Action of motorman on collision](39-4/39-4-42.md) · 35 words
+- [N.J.S.A. 39:4-43. Crossing signals](39-4/39-4-43.md) · 41 words
+- [N.J.S.A. 39:4-44. Car stops](39-4/39-4-44.md) · 153 words
+- [N.J.S.A. 39:4-45. Obstruction of crosswalks by street cars](39-4/39-4-45.md) · 18 words
+- [N.J.S.A. 39:4-46. Commercial motor vehicle identification; GVWR to be displayed](39-4/39-4-46.md) · 470 words
+- [N.J.S.A. 39:4-47. Violations of article; fine](39-4/39-4-47.md) · 103 words
+- [N.J.S.A. 39:4-48. Operating or using motor vehicle without consent of owner; fine](39-4/39-4-48.md) · 29 words
+- [N.J.S.A. 39:4-49. Tampering with vehicle; fine](39-4/39-4-49.md) · 72 words
+- [N.J.S.A. 39:4-49.1. Drug possession by motor vehicle operator](39-4/39-4-49.1.md) · 145 words
+- [N.J.S.A. 39:4-49.2. Exemption; physicians, dentists, etc](39-4/39-4-49.2.md) · 64 words
+- [N.J.S.A. 39:4-49.3. Exemption; common carriers, warehousemen, etc](39-4/39-4-49.3.md) · 93 words
+- [N.J.S.A. 39:4-50. Driving while intoxicated](39-4/39-4-50.md) · 5,129 words
+- [N.J.S.A. 39:4-50.2. Consent to taking of samples of breath; record of test; independent test; prohibition of use of force; informing accused](39-4/39-4-50.2.md) · 299 words
+- [N.J.S.A. 39:4-50.2a. Guidelines for DWI and breath test refusal prosecutions](39-4/39-4-50.2a.md) · 49 words
+- [N.J.S.A. 39:4-50.3. Method of analyses; approval of techniques; certification of analysts; reports; forms](39-4/39-4-50.3.md) · 247 words
+- [N.J.S.A. 39:4-50.4a. Refusal to submit to test; penalties](39-4/39-4-50.4a.md) · 819 words
+- [N.J.S.A. 39:4-50.5. Severability](39-4/39-4-50.5.md) · 34 words
+- [N.J.S.A. 39:4-50.8. Drunk Driving Enforcement Fund](39-4/39-4-50.8.md) · 389 words
+- [N.J.S.A. 39:4-50.9. Short title](39-4/39-4-50.9.md) · 17 words
+- [N.J.S.A. 39:4-50.10. "Victim" defined](39-4/39-4-50.10.md) · 70 words
+- [N.J.S.A. 39:4-50.11. Victims' rights](39-4/39-4-50.11.md) · 329 words
+- [N.J.S.A. 39:4-50.12. Consultation with prosecutor](39-4/39-4-50.12.md) · 73 words
+- [N.J.S.A. 39:4-50.13. Tort Claims Act rights](39-4/39-4-50.13.md) · 26 words
+- [N.J.S.A. 39:4-50.14. Penalties for underage person operating motor vehicle after consuming alcohol](39-4/39-4-50.14.md) · 181 words
+- [N.J.S.A. 39:4-50.15. Additional penalty for driving under the influence with a minor as a passenger](39-4/39-4-50.15.md) · 160 words
+- [N.J.S.A. 39:4-50.16. Findings, declarations relative to ignition interlock devices](39-4/39-4-50.16.md) · 157 words
+- [N.J.S.A. 39:4-50.16a. Findings, declarations relative to certain drunk drivers](39-4/39-4-50.16a.md) · 394 words
+- [N.J.S.A. 39:4-50.17. Sentencing drunk driving offenders; use of ignition interlock device required](39-4/39-4-50.17.md) · 806 words
+- [N.J.S.A. 39:4-50.17a. Monthly leasing fee for installation of ignition interlock device](39-4/39-4-50.17a.md) · 140 words
+- [N.J.S.A. 39:4-50.17b. Semiannual summary report](39-4/39-4-50.17b.md) · 156 words
+- [N.J.S.A. 39:4-50.18. Notification to NJMVC of ignition interlock device installation](39-4/39-4-50.18.md) · 426 words
+- [N.J.S.A. 39:4-50.19. Violation of law; penalties](39-4/39-4-50.19.md) · 286 words
+- [N.J.S.A. 39:4-50.20. Certification of devices](39-4/39-4-50.20.md) · 96 words
+- [N.J.S.A. 39:4-50.21. Rules, regulations](39-4/39-4-50.21.md) · 261 words
+- [N.J.S.A. 39:4-50.21a. Ignition interlock device installation, appropriate factual basis](39-4/39-4-50.21a.md) · 35 words
+- [N.J.S.A. 39:4-50.22. Written statement of potential civil, criminal liability for permitting an intoxicated arrestee's operation of motor vehicle](39-4/39-4-50.22.md) · 183 words
+- [N.J.S.A. 39:4-50.23. Impoundment of vehicle operated by arrestee; conditions of release; fee for towing, storage](39-4/39-4-50.23.md) · 328 words
+- [N.J.S.A. 39:4-50c. Person arrested, convicted, operating, permitting another person to operate a motor vehicle under the influence, waivers, fines, not eligible](39-4/39-4-50c.md) · 143 words
+- [N.J.S.A. 39:4-51. Sentence for violation of 39:4-50; service, work release; rules, regulations](39-4/39-4-51.md) · 204 words
+- [N.J.S.A. 39:4-51a. No consumption of alcoholic beverages, cannabis items in motor vehicles; presumption; penalties](39-4/39-4-51a.md) · 275 words
+- [N.J.S.A. 39:4-51b. Prohibition of open, unsealed alcoholic beverage container or cannabis item in motor vehicle; fine](39-4/39-4-51b.md) · 283 words
+- [N.J.S.A. 39:4-52. Racing on highway prohibited; fine](39-4/39-4-52.md) · 66 words
+- [N.J.S.A. 39:4-53. Leaving vehicle with engine running prohibited; fine](39-4/39-4-53.md) · 55 words
+- [N.J.S.A. 39:4-54. Trailers; number permitted; towing methods; auxiliary axles; converter dolly](39-4/39-4-54.md) · 1,123 words
+- [N.J.S.A. 39:4-55. Action on steep grades and curves](39-4/39-4-55.md) · 83 words
+- [N.J.S.A. 39:4-56. Delaying traffic prohibited](39-4/39-4-56.md) · 32 words
+- [N.J.S.A. 39:4-56.1. Willfully causing vehicle to become disabled; abandonment of vehicle upon public highway](39-4/39-4-56.1.md) · 142 words
+- [N.J.S.A. 39:4-56.2. Violations; penalties](39-4/39-4-56.2.md) · 122 words
+- [N.J.S.A. 39:4-56.3. Suspension of registration](39-4/39-4-56.3.md) · 91 words
+- [N.J.S.A. 39:4-56.4. Legislative findings and declarations](39-4/39-4-56.4.md) · 119 words
+- [N.J.S.A. 39:4-56.5. Abandonment of motor vehicle](39-4/39-4-56.5.md) · 329 words
+- [N.J.S.A. 39:4-56.6. Abandonment of vehicle on private property; removal by owner of property; costs; sale of vehicle](39-4/39-4-56.6.md) · 235 words
+- [N.J.S.A. 39:4-56.7. Issuance of summons for violation by law enforcement officer](39-4/39-4-56.7.md) · 44 words
+- [N.J.S.A. 39:4-56.8. Definitions; removal of disabled motor vehicles by towing service under contract; failure to remove debris surrounding vehicle; penalty](39-4/39-4-56.8.md) · 207 words
+- [N.J.S.A. 39:4-57. Observance of directions of officers](39-4/39-4-57.md) · 39 words
+- [N.J.S.A. 39:4-57.1. Activation of interior light in vehicle upon request of police officer; fine](39-4/39-4-57.1.md) · 68 words
+- [N.J.S.A. 39:4-58. Driving vehicle with view to rear and sides obstructed](39-4/39-4-58.md) · 51 words
+- [N.J.S.A. 39:4-59. Begging rides prohibited](39-4/39-4-59.md) · 30 words
+- [N.J.S.A. 39:4-60. Soliciting trade or contributions permitted, certain; designation of particular highway as hazardous for such purposes; signs; penalty](39-4/39-4-60.md) · 586 words
+- [N.J.S.A. 39:4-60.1. Certain rotating or flashing lights prohibited](39-4/39-4-60.1.md) · 58 words
+- [N.J.S.A. 39:4-60.2. Removal without notice](39-4/39-4-60.2.md) · 46 words
+- [N.J.S.A. 39:4-60.3. Emergency use](39-4/39-4-60.3.md) · 19 words
+- [N.J.S.A. 39:4-61. Tailboard riding](39-4/39-4-61.md) · 35 words
+- [N.J.S.A. 39:4-62. Leaving curb](39-4/39-4-62.md) · 21 words
+- [N.J.S.A. 39:4-63. Placing, throwing or depositing from motor vehicle, injurious substance on highway; fine; forfeiture of right to operate motor vehicle](39-4/39-4-63.md) · 88 words
+- [N.J.S.A. 39:4-64. Highway littering ban](39-4/39-4-64.md) · 208 words
+- [N.J.S.A. 39:4-64.1. Signs informing of consequences of violation](39-4/39-4-64.1.md) · 39 words
+- [N.J.S.A. 39:4-65. Letting off or taking on persons](39-4/39-4-65.md) · 53 words
+- [N.J.S.A. 39:4-66. Emerging from alley, driveway, garage, or private road or driveway](39-4/39-4-66.md) · 136 words
+- [N.J.S.A. 39:4-66.1. Right of way on entering or leaving alley, driveway, garage, or private road or driveway](39-4/39-4-66.1.md) · 56 words
+- [N.J.S.A. 39:4-66.2. Avoidance of traffic control signal, sign; violations, penalties](39-4/39-4-66.2.md) · 92 words
+- [N.J.S.A. 39:4-67. Obstructing passage of other vehicles or street cars prohibited; clearance of intersections](39-4/39-4-67.md) · 61 words
+- [N.J.S.A. 39:4-68. Doors of street car or autobus closed](39-4/39-4-68.md) · 19 words
+- [N.J.S.A. 39:4-69. Riding on part not intended for passengers prohibited](39-4/39-4-69.md) · 51 words
+- [N.J.S.A. 39:4-71. Driving on sidewalk](39-4/39-4-71.md) · 105 words
+- [N.J.S.A. 39:4-72. Slowing, stopping on signal from driver, rider of a horse; violations, fine](39-4/39-4-72.md) · 145 words
+- [N.J.S.A. 39:4-75. Overweight vehicles on bridge; penalty](39-4/39-4-75.md) · 219 words
+- [N.J.S.A. 39:4-76. Driving overweight vehicles on interstate bridges; penalty; liability for damages; disposition of penalties](39-4/39-4-76.md) · 236 words
+- [N.J.S.A. 39:4-77. Loading so as to spill prohibited; minimum safety standards; penalty](39-4/39-4-77.md) · 193 words
+- [N.J.S.A. 39:4-77.1. Snow, ice dislodged from moving vehicle causing injury, property damage; penalties; public awareness campaign, data collection system](39-4/39-4-77.1.md) · 1,089 words
+- [N.J.S.A. 39:4-77.2. "Motor Vehicle Snow and Ice Removal Safety Fund."](39-4/39-4-77.2.md) · 269 words
+- [N.J.S.A. 39:4-77.3. "Anti-Snow Dumping Act"; violations, penalties](39-4/39-4-77.3.md) · 100 words
+- [N.J.S.A. 39:4-78. Carrying metals](39-4/39-4-78.md) · 33 words
+- [N.J.S.A. 39:4-79. Backing to curb](39-4/39-4-79.md) · 94 words
+- [N.J.S.A. 39:4-80. Traffic control by officers](39-4/39-4-80.md) · 43 words
+- [N.J.S.A. 39:4-80.1. Penalty for failure to comply with school crossing guard's signal to stop](39-4/39-4-80.1.md) · 67 words
+- [N.J.S.A. 39:4-81. Traffic signals, observance; rule at nonoperational signals](39-4/39-4-81.md) · 92 words
+- [N.J.S.A. 39:4-82. Keeping to right](39-4/39-4-82.md) · 75 words
+- [N.J.S.A. 39:4-82.1. Two roadway highways; driving upon](39-4/39-4-82.1.md) · 84 words
+- [N.J.S.A. 39:4-83. Keeping to right at intersections; exception on one-way roadway](39-4/39-4-83.md) · 57 words
+- [N.J.S.A. 39:4-84. Passing to right when proceeding in opposite directions](39-4/39-4-84.md) · 34 words
+- [N.J.S.A. 39:4-85. Passing to left when overtaking; passing when in lines; passing on right](39-4/39-4-85.md) · 173 words
+- [N.J.S.A. 39:4-85.1. Designation of one-way traffic](39-4/39-4-85.1.md) · 74 words
+- [N.J.S.A. 39:4-86. Overtaking and passing vehicles; crossing "No Passing" lines](39-4/39-4-86.md) · 198 words
+- [N.J.S.A. 39:4-87. Overtaken vehicle to give way](39-4/39-4-87.md) · 54 words
+- [N.J.S.A. 39:4-87.1. Right of way of certain buses reentering traffic](39-4/39-4-87.1.md) · 261 words
+- [N.J.S.A. 39:4-88. Traffic on marked lanes](39-4/39-4-88.md) · 448 words
+- [N.J.S.A. 39:4-88.1. Penalties, fines](39-4/39-4-88.1.md) · 83 words
+- [N.J.S.A. 39:4-88.2. Repository fund](39-4/39-4-88.2.md) · 78 words
+- [N.J.S.A. 39:4-89. Following; space between trucks](39-4/39-4-89.md) · 79 words
+- [N.J.S.A. 39:4-90. Right of way at intersections](39-4/39-4-90.md) · 135 words
+- [N.J.S.A. 39:4-90.1. Limited access highways, driving onto or from](39-4/39-4-90.1.md) · 24 words
+- [N.J.S.A. 39:4-91. Right of way of emergency vehicles; liability of drivers](39-4/39-4-91.md) · 181 words
+- [N.J.S.A. 39:4-92. Authorized emergency vehicles; clearance for; following or parking near](39-4/39-4-92.md) · 166 words
+- [N.J.S.A. 39:4-92.1. Fire department vehicle returning to fire station; flashing red light](39-4/39-4-92.1.md) · 68 words
+- [N.J.S.A. 39:4-92.2. Procedure for motorist approaching certain stationary vehicles](39-4/39-4-92.2.md) · 241 words
+- [N.J.S.A. 39:4-92.3. Public awareness campaign](39-4/39-4-92.3.md) · 119 words
+- [N.J.S.A. 39:4-92.4. Motor vehicles overtaking certain pedestrians, persons operating bicycles, personal conveyances; definitions](39-4/39-4-92.4.md) · 553 words
+- [N.J.S.A. 39:4-93. Processions](39-4/39-4-93.md) · 48 words
+- [N.J.S.A. 39:4-94. Railroad blocking highway](39-4/39-4-94.md) · 38 words
+- [N.J.S.A. 39:4-94.2. State, county or municipal highway, road or street closed with posted notice and barricade; violations; penalty](39-4/39-4-94.2.md) · 230 words
+- [N.J.S.A. 39:4-95. "Vehicle" defined](39-4/39-4-95.md) · 11 words
+- [N.J.S.A. 39:4-96. Reckless driving; punishment](39-4/39-4-96.md) · 110 words
+- [N.J.S.A. 39:4-97. Careless driving](39-4/39-4-97.md) · 36 words
+- [N.J.S.A. 39:4-97.1. Slow speeds as blocking traffic](39-4/39-4-97.1.md) · 38 words
+- [N.J.S.A. 39:4-97.2. Driving, operating a motor vehicle in an unsafe manner, offense created; fines; surcharges](39-4/39-4-97.2.md) · 392 words
+- [N.J.S.A. 39:4-97.2a. Disposition of certain surcharges](39-4/39-4-97.2a.md) · 254 words
+- [N.J.S.A. 39:4-97.3. Use of wireless telephone, electronic communication device in moving vehicles; definitions; enforcement](39-4/39-4-97.3.md) · 911 words
+- [N.J.S.A. 39:4-97.4. Inapplicability of act to certain officials](39-4/39-4-97.4.md) · 51 words
+- [N.J.S.A. 39:4-97.5. Supersedure, preemption of local ordinances](39-4/39-4-97.5.md) · 33 words
+- [N.J.S.A. 39:4-97a. Agricultural, recreational property protected](39-4/39-4-97a.md) · 60 words
+- [N.J.S.A. 39:4-98. Rates of speed](39-4/39-4-98.md) · 672 words
+- [N.J.S.A. 39:4-98.1. Designation of lower maximum speed limits for trucks of registered gross weight of 10,000 pounds and over](39-4/39-4-98.1.md) · 74 words
+- [N.J.S.A. 39:4-98.2. Counties or municipalities; reduction of regular speed limit for 72 hours for maintenance or repairs; notice to commissioner](39-4/39-4-98.2.md) · 203 words
+- [N.J.S.A. 39:4-98.3. Short title](39-4/39-4-98.3.md) · 18 words
+- [N.J.S.A. 39:4-98.4. Definitions relative to 65 MPH speed limit](39-4/39-4-98.4.md) · 84 words
+- [N.J.S.A. 39:4-98.5. Speed limit of 65mph established, certain highways](39-4/39-4-98.5.md) · 372 words
+- [N.J.S.A. 39:4-98.6. Certain fines doubled where speed limit is 65mph](39-4/39-4-98.6.md) · 377 words
+- [N.J.S.A. 39:4-98.7. Speeding 20mph or more over limit; fines, certain; doubled](39-4/39-4-98.7.md) · 57 words
+- [N.J.S.A. 39:4-98.8. Study to determine effect of 65mph speed limit; report; implementation](39-4/39-4-98.8.md) · 247 words
+- [N.J.S.A. 39:4-98.9. Emergency orders](39-4/39-4-98.9.md) · 224 words
+- [N.J.S.A. 39:4-98.10. "Antwan's Law"](39-4/39-4-98.10.md) · 13 words
+- [N.J.S.A. 39:4-98.11. Findings and declarations regarding "Antwan's Law"](39-4/39-4-98.11.md) · 513 words
+- [N.J.S.A. 39:4-98.12. Speed limits on certain sections of Route 130; violation fine tripled](39-4/39-4-98.12.md) · 180 words
+- [N.J.S.A. 39:4-99. Exceeding speed limitations; speed specified in charge](39-4/39-4-99.md) · 87 words
+- [N.J.S.A. 39:4-100. Rate of speed across sidewalk](39-4/39-4-100.md) · 23 words
+- [N.J.S.A. 39:4-101. Speedways](39-4/39-4-101.md) · 63 words
+- [N.J.S.A. 39:4-102. Speeding by physicians in emergencies](39-4/39-4-102.md) · 71 words
+- [N.J.S.A. 39:4-103. Exemptions from speed regulations](39-4/39-4-103.md) · 57 words
+- [N.J.S.A. 39:4-103.1. Photo radar defined, usage prohibited](39-4/39-4-103.1.md) · 82 words
+- [N.J.S.A. 39:4-104. Violations of article; penalty](39-4/39-4-104.md) · 42 words
+- [N.J.S.A. 39:4-105. Color system](39-4/39-4-105.md) · 211 words
+- [N.J.S.A. 39:4-106. Sequence of lights](39-4/39-4-106.md) · 57 words
+- [N.J.S.A. 39:4-107. Period or cycle](39-4/39-4-107.md) · 26 words
+- [N.J.S.A. 39:4-108. Semaphores](39-4/39-4-108.md) · 65 words
+- [N.J.S.A. 39:4-109. Position of lenses](39-4/39-4-109.md) · 53 words
+- [N.J.S.A. 39:4-110. Height of signals](39-4/39-4-110.md) · 74 words
+- [N.J.S.A. 39:4-111. Power of lights](39-4/39-4-111.md) · 21 words
+- [N.J.S.A. 39:4-112. Visibility of signals to traffic at intersections](39-4/39-4-112.md) · 88 words
+- [N.J.S.A. 39:4-113. Continuously controlled highway](39-4/39-4-113.md) · 34 words
+- [N.J.S.A. 39:4-114. Traffic signal in paved roadway or poles in crosswalk lanes prohibited](39-4/39-4-114.md) · 66 words
+- [N.J.S.A. 39:4-115. Making right or left turn](39-4/39-4-115.md) · 220 words
+- [N.J.S.A. 39:4-116. Special right or left turn](39-4/39-4-116.md) · 97 words
+- [N.J.S.A. 39:4-117. Special pedestrian interval](39-4/39-4-117.md) · 72 words
+- [N.J.S.A. 39:4-118. Beacon or flashing signal](39-4/39-4-118.md) · 46 words
+- [N.J.S.A. 39:4-119. Traffic control signals operating as flashing mechanisms; red; amber](39-4/39-4-119.md) · 100 words
+- [N.J.S.A. 39:4-120. Traffic control signal devices](39-4/39-4-120.md) · 86 words
+- [N.J.S.A. 39:4-120.1. Official traffic control signals](39-4/39-4-120.1.md) · 31 words
+- [N.J.S.A. 39:4-120.2. Flashing mechanism; use by municipalities](39-4/39-4-120.2.md) · 54 words
+- [N.J.S.A. 39:4-120.3. Submission of written information to commissioner](39-4/39-4-120.3.md) · 75 words
+- [N.J.S.A. 39:4-120.4. Ordinance, regulation or resolution; effective date](39-4/39-4-120.4.md) · 55 words
+- [N.J.S.A. 39:4-120.5. Definitions](39-4/39-4-120.5.md) · 55 words
+- [N.J.S.A. 39:4-120.6. Erection of traffic control device by owner of private open road](39-4/39-4-120.6.md) · 55 words
+- [N.J.S.A. 39:4-120.7. Approval for traffic control device](39-4/39-4-120.7.md) · 81 words
+- [N.J.S.A. 39:4-120.8. Owner's responsibilities](39-4/39-4-120.8.md) · 25 words
+- [N.J.S.A. 39:4-120.9. Drivers' obedience](39-4/39-4-120.9.md) · 32 words
+- [N.J.S.A. 39:4-120.10. Penalties](39-4/39-4-120.10.md) · 25 words
+- [N.J.S.A. 39:4-120.11. Rules, regulations](39-4/39-4-120.11.md) · 28 words
+- [N.J.S.A. 39:4-121. Traffic lights on state roads in suburban districts at location of fire engine houses; installation by state highway commission](39-4/39-4-121.md) · 76 words
+- [N.J.S.A. 39:4-121.1. Dangerous intersections in counties or municipalities; traffic lights](39-4/39-4-121.1.md) · 117 words
+- [N.J.S.A. 39:4-121.2. Expenses paid from state highway fund](39-4/39-4-121.2.md) · 46 words
+- [N.J.S.A. 39:4-121.3. Installation, alteration, maintenance of traffic control devices](39-4/39-4-121.3.md) · 75 words
+- [N.J.S.A. 39:4-122. Signal by police whistle](39-4/39-4-122.md) · 65 words
+- [N.J.S.A. 39:4-123. Right and left hand turns](39-4/39-4-123.md) · 281 words
+- [N.J.S.A. 39:4-124. Method of turning at intersection; local authorities may determine](39-4/39-4-124.md) · 72 words
+- [N.J.S.A. 39:4-125. Turning on curve, grade or place where view obstructed or State highway marked with "no U turn" sign](39-4/39-4-125.md) · 115 words
+- [N.J.S.A. 39:4-126. Signaling before starting, turning or stopping](39-4/39-4-126.md) · 303 words
+- [N.J.S.A. 39:4-127. Backing or turning in street](39-4/39-4-127.md) · 37 words
+- [N.J.S.A. 39:4-127.1. Railroad crossings; stopping](39-4/39-4-127.1.md) · 215 words
+- [N.J.S.A. 39:4-127.2. Movable span bridges](39-4/39-4-127.2.md) · 74 words
+- [N.J.S.A. 39:4-128. Certain vehicles required to stop at railroad crossings; exempt crossings](39-4/39-4-128.md) · 933 words
+- [N.J.S.A. 39:4-128.1. School buses stopped for children, certain disabled persons, duty of motorists, bus driver; violations, penalties](39-4/39-4-128.1.md) · 874 words
+- [N.J.S.A. 39:4-128.3. Definitions](39-4/39-4-128.3.md) · 176 words
+- [N.J.S.A. 39:4-128.4. Approaching or overtaking stopped frozen dessert truck; stopping](39-4/39-4-128.4.md) · 121 words
+- [N.J.S.A. 39:4-128.5. Frozen dessert truck; equipment](39-4/39-4-128.5.md) · 341 words
+- [N.J.S.A. 39:4-128.6. Stopped frozen dessert truck; duty of driver](39-4/39-4-128.6.md) · 66 words
+- [N.J.S.A. 39:4-128.7. Conditions for vending](39-4/39-4-128.7.md) · 160 words
+- [N.J.S.A. 39:4-128.8. Backing up truck to make sale; prohibition](39-4/39-4-128.8.md) · 19 words
+- [N.J.S.A. 39:4-128.9. Riding in or on frozen dessert truck; authorized persons only](39-4/39-4-128.9.md) · 53 words
+- [N.J.S.A. 39:4-128.10. Violations; penalty](39-4/39-4-128.10.md) · 29 words
+- [N.J.S.A. 39:4-128.11. Regulations relative to certain commercial vehicles stopping at railroad crossings](39-4/39-4-128.11.md) · 218 words
+- [N.J.S.A. 39:4-129. Action in case of accident](39-4/39-4-129.md) · 1,083 words
+- [N.J.S.A. 39:4-130. Immediate notice of accident; written report](39-4/39-4-130.md) · 699 words
+- [N.J.S.A. 39:4-131. Accident reports; availability](39-4/39-4-131.md) · 532 words
+- [N.J.S.A. 39:4-131.1. Inconsistent rule, regulation, resolution or ordinance inconsistent with act or establishing fee in excess of fee under Right to Know Law; supersedure](39-4/39-4-131.1.md) · 47 words
+- [N.J.S.A. 39:4-132. Certain damages reported by repairman](39-4/39-4-132.md) · 145 words
+- [N.J.S.A. 39:4-134. Report of death to director](39-4/39-4-134.md) · 35 words
+- [N.J.S.A. 39:4-134.1. Application of article](39-4/39-4-134.1.md) · 28 words
+- [N.J.S.A. 39:4-134.2. "Next-of-Kin Registry."](39-4/39-4-134.2.md) · 1,237 words
+- [N.J.S.A. 39:4-134.3. Use of "Next-of-Kin Registry."](39-4/39-4-134.3.md) · 307 words
+- [N.J.S.A. 39:4-134.4. Rules, regulations](39-4/39-4-134.4.md) · 28 words
+- [N.J.S.A. 39:4-135. Parking; direction and side of street; angle parking; one-way street](39-4/39-4-135.md) · 146 words
+- [N.J.S.A. 39:4-136. Parking on highway; removing vehicle; disabled vehicle](39-4/39-4-136.md) · 230 words
+- [N.J.S.A. 39:4-137. Vehicle without driver; brakes set; motor stopped; wheels turned to curb](39-4/39-4-137.md) · 50 words
+- [N.J.S.A. 39:4-138. Places where parking prohibited, exceptions; moving vehicle not under one's control into prohibited area](39-4/39-4-138.md) · 633 words
+- [N.J.S.A. 39:4-138.1. Determination of "no parking zones"](39-4/39-4-138.1.md) · 57 words
+- [N.J.S.A. 39:4-138.3. Parking in front of driveway permitted; conditions](39-4/39-4-138.3.md) · 101 words
+- [N.J.S.A. 39:4-138.4. Permits; issuance, application, description](39-4/39-4-138.4.md) · 197 words
+- [N.J.S.A. 39:4-138.5. Display required; permit fees](39-4/39-4-138.5.md) · 85 words
+- [N.J.S.A. 39:4-138.6. Municipal authority to set certain permissible parking distances](39-4/39-4-138.6.md) · 72 words
+- [N.J.S.A. 39:4-139. Loading or unloading passengers or materials; period at certain places](39-4/39-4-139.md) · 79 words
+- [N.J.S.A. 39:4-139.2. Short title](39-4/39-4-139.2.md) · 15 words
+- [N.J.S.A. 39:4-139.3. Definitions](39-4/39-4-139.3.md) · 100 words
+- [N.J.S.A. 39:4-139.4. Uniform traffic ticket; complaint and summons; contents; personal service](39-4/39-4-139.4.md) · 370 words
+- [N.J.S.A. 39:4-139.5. Joint liability of owner and operator; recovery by owner against operator; leased vehicles](39-4/39-4-139.5.md) · 369 words
+- [N.J.S.A. 39:4-139.6. Failure to answer or appear; rule applicable; procedures; notice](39-4/39-4-139.6.md) · 177 words
+- [N.J.S.A. 39:4-139.7. Answer to parking ticket or failure to appear notice](39-4/39-4-139.7.md) · 144 words
+- [N.J.S.A. 39:4-139.8. Evidence; submission to court; presence of officer; default judgment after failure to answer or pay fine and penalties; effect; assessment of costs; appeals; limitation of actions](39-4/39-4-139.8.md) · 536 words
+- [N.J.S.A. 39:4-139.9. Operating costs; civil contempt](39-4/39-4-139.9.md) · 163 words
+- [N.J.S.A. 39:4-139.10. Failure to respond, pay parking judgment, penalties](39-4/39-4-139.10.md) · 656 words
+- [N.J.S.A. 39:4-139.10a. Time limit on enforcement of parking violations](39-4/39-4-139.10a.md) · 64 words
+- [N.J.S.A. 39:4-139.11. Restoration of driver's license, registration after satisfaction of fines and penalties; recordation](39-4/39-4-139.11.md) · 81 words
+- [N.J.S.A. 39:4-139.12. Suspension of license; fee; deposit](39-4/39-4-139.12.md) · 63 words
+- [N.J.S.A. 39:4-139.13. Impoundment or immobilization of vehicle with outstanding warrants; authorization by municipalities by ordinance; sale at auction; reclamation of possession prior to sale; disposition of proceeds](39-4/39-4-139.13.md) · 392 words
+- [N.J.S.A. 39:4-139.14. Contracts by municipalities with public agency or private organization for services to process parking offenses; plan by municipality; approval by Supreme Court](39-4/39-4-139.14.md) · 73 words
+- [N.J.S.A. 39:4-140. Designation of through highways, stop intersections and yield intersections; erection of stop or yield signs](39-4/39-4-140.md) · 170 words
+- [N.J.S.A. 39:4-141. Placing of signs](39-4/39-4-141.md) · 108 words
+- [N.J.S.A. 39:4-143. Intersecting through streets](39-4/39-4-143.md) · 37 words
+- [N.J.S.A. 39:4-144. Stopping or yielding right of way before entering stop or yield intersections](39-4/39-4-144.md) · 246 words
+- [N.J.S.A. 39:4-183.1. Legal authority](39-4/39-4-183.1.md) · 78 words
+- [N.J.S.A. 39:4-183.1a. Installation of traffic control device, sign by municipality at request of school](39-4/39-4-183.1a.md) · 297 words
+- [N.J.S.A. 39:4-183.1b. Designation of "Older and Walking Impaired Persons Crossing" areas](39-4/39-4-183.1b.md) · 48 words
+- [N.J.S.A. 39:4-183.2. Signs hereafter erected](39-4/39-4-183.2.md) · 21 words
+- [N.J.S.A. 39:4-183.3. Display of unauthorized traffic signs](39-4/39-4-183.3.md) · 130 words
+- [N.J.S.A. 39:4-183.4. Prohibited signs deemed a nuisance; action for removal](39-4/39-4-183.4.md) · 64 words
+- [N.J.S.A. 39:4-183.6. Determination of signage](39-4/39-4-183.6.md) · 83 words
+- [N.J.S.A. 39:4-183.8. Materials](39-4/39-4-183.8.md) · 36 words
+- [N.J.S.A. 39:4-183.9. Design of traffic signs](39-4/39-4-183.9.md) · 82 words
+- [N.J.S.A. 39:4-183.10. Message; wording and symbols](39-4/39-4-183.10.md) · 71 words
+- [N.J.S.A. 39:4-183.11. Illumination; reflectorization](39-4/39-4-183.11.md) · 209 words
+- [N.J.S.A. 39:4-183.12. Location](39-4/39-4-183.12.md) · 86 words
+- [N.J.S.A. 39:4-183.15. Continuous maintenance](39-4/39-4-183.15.md) · 31 words
+- [N.J.S.A. 39:4-183.21a. Removal of certain signs](39-4/39-4-183.21a.md) · 40 words
+- [N.J.S.A. 39:4-183.22a. Construction warning signs](39-4/39-4-183.22a.md) · 109 words
+- [N.J.S.A. 39:4-183.24. Standard location, information signs](39-4/39-4-183.24.md) · 17 words
+- [N.J.S.A. 39:4-183.25. Repeal](39-4/39-4-183.25.md) · 21 words
+- [N.J.S.A. 39:4-183.27. Rules and regulations; placement, specifications, location and maintenance of traffic signs and markings](39-4/39-4-183.27.md) · 70 words
+- [N.J.S.A. 39:4-183.28. Repeals](39-4/39-4-183.28.md) · 61 words
+- [N.J.S.A. 39:4-183.29. Continuance of rules and regulations promulgated by department of transportation prior to act](39-4/39-4-183.29.md) · 54 words
+- [N.J.S.A. 39:4-183.30. Effect of act on offenses, liabilities, penalties or forfeitures prior to date of act](39-4/39-4-183.30.md) · 107 words
+- [N.J.S.A. 39:4-183.31. Posting of pedestrian crossing yield signs](39-4/39-4-183.31.md) · 58 words
+- [N.J.S.A. 39:4-191.1. Legal authority; uniformity](39-4/39-4-191.1.md) · 160 words
+- [N.J.S.A. 39:4-191.2. Types of markings](39-4/39-4-191.2.md) · 52 words
+- [N.J.S.A. 39:4-191.6. Illumination and reflectorization](39-4/39-4-191.6.md) · 126 words
+- [N.J.S.A. 39:4-191.7. Word markings limited](39-4/39-4-191.7.md) · 46 words
+- [N.J.S.A. 39:4-196.1. Local authority](39-4/39-4-196.1.md) · 35 words
+- [N.J.S.A. 39:4-196.2. Types of safety zones and traffic islands](39-4/39-4-196.2.md) · 29 words
+- [N.J.S.A. 39:4-196.3. Location, design and protection](39-4/39-4-196.3.md) · 20 words
+- [N.J.S.A. 39:4-197. Ordinance, resolution, regulation on matters covered by chapter](39-4/39-4-197.md) · 719 words
+- [N.J.S.A. 39:4-197.1. Prohibiting normal traffic on county or state highway; consent of board of chosen freeholders or highway commission necessary](39-4/39-4-197.1.md) · 55 words
+- [N.J.S.A. 39:4-197.2. County road lying within municipality; regulation of traffic and parking](39-4/39-4-197.2.md) · 71 words
+- [N.J.S.A. 39:4-197.3. Special traffic regulations](39-4/39-4-197.3.md) · 93 words
+- [N.J.S.A. 39:4-197.4. Angle parking ordinances; exemption from approval by state; conditions](39-4/39-4-197.4.md) · 147 words
+- [N.J.S.A. 39:4-197.5. Restricted parking for use by handicapped persons; ordinances, resolutions or regulations](39-4/39-4-197.5.md) · 89 words
+- [N.J.S.A. 39:4-197.6. Restricted parking zone, residence of person with disability](39-4/39-4-197.6.md) · 103 words
+- [N.J.S.A. 39:4-197.7. Permits for motor vehicle; fee](39-4/39-4-197.7.md) · 147 words
+- [N.J.S.A. 39:4-197.8. State Highway Route No. 94 in Sussex and Warren Counties; regulations limiting use](39-4/39-4-197.8.md) · 72 words
+- [N.J.S.A. 39:4-197.9. Parking enforcement unit for persons with disabilities](39-4/39-4-197.9.md) · 140 words
+- [N.J.S.A. 39:4-197.10. Qualifications for appointment to unit](39-4/39-4-197.10.md) · 84 words
+- [N.J.S.A. 39:4-197.11. Preference for persons with disabilities](39-4/39-4-197.11.md) · 22 words
+- [N.J.S.A. 39:4-197.12. Reimbursement for mileage](39-4/39-4-197.12.md) · 53 words
+- [N.J.S.A. 39:4-197.13. Course of instruction required](39-4/39-4-197.13.md) · 91 words
+- [N.J.S.A. 39:4-197.14. Permissive benefits](39-4/39-4-197.14.md) · 131 words
+- [N.J.S.A. 39:4-197.15. Uniform and maintenance allowance](39-4/39-4-197.15.md) · 47 words
+- [N.J.S.A. 39:4-197.16. Findings, declarations relative to prohibiting certain trucks, truck-trailer combinations from using portions of Route 29](39-4/39-4-197.16.md) · 187 words
+- [N.J.S.A. 39:4-197.17. Weight prohibitions](39-4/39-4-197.17.md) · 69 words
+- [N.J.S.A. 39:4-197.18. Exceptions for emergency, government or local service](39-4/39-4-197.18.md) · 65 words
+- [N.J.S.A. 39:4-197.19. Exceptions for certain vehicles after hearing](39-4/39-4-197.19.md) · 81 words
+- [N.J.S.A. 39:4-197.20. Necessary signage by DOT](39-4/39-4-197.20.md) · 44 words
+- [N.J.S.A. 39:4-197.21. Violations, fines](39-4/39-4-197.21.md) · 62 words
+- [N.J.S.A. 39:4-198. Notice of ordinance, resolution or regulation by signs](39-4/39-4-198.md) · 292 words
+- [N.J.S.A. 39:4-199. Safety zones, signals, guideposts and other structures on state highway; approval by highway commission](39-4/39-4-199.md) · 44 words
+- [N.J.S.A. 39:4-199.1. Official traffic signs at traffic islands, safety zones and grade separations, etc](39-4/39-4-199.1.md) · 101 words
+- [N.J.S.A. 39:4-201. Resolutions, ordinances, regulations pertaining to traffic on county roads; notice; penalties](39-4/39-4-201.md) · 275 words
+- [N.J.S.A. 39:4-201.1. "No passing" zones](39-4/39-4-201.1.md) · 68 words
+- [N.J.S.A. 39:4-202. Approval of resolutions, ordinances or regulation by commissioner](39-4/39-4-202.md) · 37 words
+- [N.J.S.A. 39:4-203. General penalty for violations of chapter](39-4/39-4-203.md) · 101 words
+- [N.J.S.A. 39:4-203.1. Indigents permitted to pay fines in installments, waiver, certain; guideline for indigency](39-4/39-4-203.1.md) · 210 words
+- [N.J.S.A. 39:4-203.3. Violations pertaining to pedestrians and bicycles by juvenile under 17; warning; penalties](39-4/39-4-203.3.md) · 75 words
+- [N.J.S.A. 39:4-203.4. Conviction for violation after Jan. 1, 1983; petition for reduction in sentence](39-4/39-4-203.4.md) · 72 words
+- [N.J.S.A. 39:4-203.5. Offenses in area of highway construction, repair or designated safe corridor](39-4/39-4-203.5.md) · 743 words
+- [N.J.S.A. 39:4-204. "Person with a disability" defined](39-4/39-4-204.md) · 201 words
+- [N.J.S.A. 39:4-205. Person with a disability identification card](39-4/39-4-205.md) · 580 words
+- [N.J.S.A. 39:4-206. Vehicle identification card, placard](39-4/39-4-206.md) · 843 words
+- [N.J.S.A. 39:4-207. Parking overtime by driver of motor vehicle with placard or wheelchair symbol license plates; no penalty](39-4/39-4-207.md) · 88 words
+- [N.J.S.A. 39:4-207.1. Rules and regulations](39-4/39-4-207.1.md) · 31 words
+- [N.J.S.A. 39:4-207.2. Person with an intellectual disability defined](39-4/39-4-207.2.md) · 43 words
+- [N.J.S.A. 39:4-207.3. Issuance of insignia for motor vehicle used for transporting persons with intellectual disabilities](39-4/39-4-207.3.md) · 201 words
+- [N.J.S.A. 39:4-207.4. Vehicle transporting persons with intellectual disabilities authorized to park in space reserved for persons with physical disabilities](39-4/39-4-207.4.md) · 85 words
+- [N.J.S.A. 39:4-207.5. Out-of-State vehicles with persons with disabilities plate, placard, permit](39-4/39-4-207.5.md) · 55 words
+- [N.J.S.A. 39:4-207.6. Definitions](39-4/39-4-207.6.md) · 236 words
+- [N.J.S.A. 39:4-207.7. Removal of motor vehicle unlawfully parked](39-4/39-4-207.7.md) · 146 words
+- [N.J.S.A. 39:4-207.8. Issuance of card, placard for vehicles transporting certain nursing home residents](39-4/39-4-207.8.md) · 345 words
+- [N.J.S.A. 39:4-207.9. Unobstructed access for parking spaces, curb cuts for persons with a disability; violations, penalties](39-4/39-4-207.9.md) · 154 words
+- [N.J.S.A. 39:4-207.10. Exemption from payment of parking meter fees for disabled veterans, Purple Heart recipients, certain circumstances](39-4/39-4-207.10.md) · 180 words
+- [N.J.S.A. 39:4-207.11. Definitions; issuance of parking placards; benefits; fees](39-4/39-4-207.11.md) · 1,147 words
+- [N.J.S.A. 39:4-208. Trenton, State's property at; regulations authorized](39-4/39-4-208.md) · 113 words
+- [N.J.S.A. 39:4-209. Violations; penalties](39-4/39-4-209.md) · 57 words
+- [N.J.S.A. 39:4-210. Jurisdiction of offenses; disposition of fines](39-4/39-4-210.md) · 77 words
+- [N.J.S.A. 39:4-211. Enforcement of regulations](39-4/39-4-211.md) · 72 words
+- [N.J.S.A. 39:4-212. Consultation, cooperation relative to enforcement of regulations](39-4/39-4-212.md) · 65 words
+- [N.J.S.A. 39:4-213. Control of traffic during emergency conditions; Attorney-General's powers](39-4/39-4-213.md) · 108 words
+- [N.J.S.A. 39:4-214. Signals; signs; police personnel](39-4/39-4-214.md) · 40 words
+- [N.J.S.A. 39:4-215. Failure to obey signals, signs or directions](39-4/39-4-215.md) · 46 words
+- [N.J.S.A. 39:4-215.1. Short title](39-4/39-4-215.1.md) · 22 words
+- [N.J.S.A. 39:4-215.2. Findings, declarations](39-4/39-4-215.2.md) · 321 words
+- [N.J.S.A. 39:4-215.3. Definitions](39-4/39-4-215.3.md) · 153 words
+- [N.J.S.A. 39:4-215.4. Turn-by-turn navigation guidance, order to reroute; investigation and review](39-4/39-4-215.4.md) · 470 words
+- [N.J.S.A. 39:4-215.5. Turn-by-turn navigation system, fail to reroute during emergency traffic, fines](39-4/39-4-215.5.md) · 208 words
+- [N.J.S.A. 39:4-215.6. Report to Governor, Legislature](39-4/39-4-215.6.md) · 85 words
+- [N.J.S.A. 39:4-215.7. Attorney General authority, vehicular traffic management](39-4/39-4-215.7.md) · 51 words
+- [N.J.S.A. 39:4-215.8. Rules, regulations](39-4/39-4-215.8.md) · 49 words
+- [N.J.S.A. 39:4-216. Commercial activity or solicitation of contributions; prohibition](39-4/39-4-216.md) · 103 words
+
+## Municipal and county open space trust funds
+
+- [N.J.S.A. 40:12-15.1. Definitions relative to recreation, conservation, floodplain protection, farmland, and historic preservation](40-12/40-12-15.1.md) · 547 words
+- [N.J.S.A. 40:12-15.2. Submission by county of proposition authorizing annual levy](40-12/40-12-15.2.md) · 855 words
+- [N.J.S.A. 40:12-15.3. Propositions deemed approved by voters of county](40-12/40-12-15.3.md) · 794 words
+- [N.J.S.A. 40:12-15.4. Lands acquired by county held in trust](40-12/40-12-15.4.md) · 270 words
+- [N.J.S.A. 40:12-15.5. Apportionment by county of amounts raised by taxation](40-12/40-12-15.5.md) · 81 words
+- [N.J.S.A. 40:12-15.6. Adoption by county of resolution authorizing distribution of monies](40-12/40-12-15.6.md) · 451 words
+- [N.J.S.A. 40:12-15.7. Submission by municipality of proposition authorizing annual levy](40-12/40-12-15.7.md) · 681 words
+- [N.J.S.A. 40:12-15.8. Propositions deemed approved by voters of municipality](40-12/40-12-15.8.md) · 168 words
+- [N.J.S.A. 40:12-15.9. Lands acquired by municipality held in trust](40-12/40-12-15.9.md) · 263 words
+
+## General powers of municipalities to pass ordinances
+
+- [N.J.S.A. 40:48-1. Ordinances; general purpose](40-48/40-48-1.md) · 2,203 words
+- [N.J.S.A. 40:48-1.1. Removal or demolition of hazardous buildings; recovery of costs](40-48/40-48-1.1.md) · 113 words
+- [N.J.S.A. 40:48-1.3. Holding DUI arrestees in protective custody, certain circumstances](40-48/40-48-1.3.md) · 273 words
+- [N.J.S.A. 40:48-1.4. Criminal history record check requested by municipality, authority for](40-48/40-48-1.4.md) · 208 words
+- [N.J.S.A. 40:48-1.5. Regulation of apiary activities](40-48/40-48-1.5.md) · 433 words
+- [N.J.S.A. 40:48-1.6. Findings, declarations relative to private outdoor video surveillance cameras](40-48/40-48-1.6.md) · 111 words
+- [N.J.S.A. 40:48-1.7. Private outdoor video surveillance camera registry](40-48/40-48-1.7.md) · 442 words
+- [N.J.S.A. 40:48-2. Other necessary and proper ordinances](40-48/40-48-2.md) · 86 words
+- [N.J.S.A. 40:48-2.1. Opening and closing of beauty parlors; penalties](40-48/40-48-2.1.md) · 135 words
+- [N.J.S.A. 40:48-2.2. Beauty culture, what included in term](40-48/40-48-2.2.md) · 134 words
+- [N.J.S.A. 40:48-2.3. Unfit buildings in municipalities; exercise of police power authorized](40-48/40-48-2.3.md) · 215 words
+- [N.J.S.A. 40:48-2.3a. Repair, demolition of damaged buildings](40-48/40-48-2.3a.md) · 97 words
+- [N.J.S.A. 40:48-2.4. Terms defined](40-48/40-48-2.4.md) · 300 words
+- [N.J.S.A. 40:48-2.5. Repair, closing or demolition; ordinance; authorization for order of public officer; summary proceedings to demolish unsafe building](40-48/40-48-2.5.md) · 1,072 words
+- [N.J.S.A. 40:48-2.5a. Building deemed unfit for human habitation, occupancy, use; repairing, demolition](40-48/40-48-2.5a.md) · 125 words
+- [N.J.S.A. 40:48-2.5b. Designation of "Emergency Demolition Fund", acceptance of funds therefor](40-48/40-48-2.5b.md) · 298 words
+- [N.J.S.A. 40:48-2.6. Standards](40-48/40-48-2.6.md) · 149 words
+- [N.J.S.A. 40:48-2.7. Service of complaints and orders](40-48/40-48-2.7.md) · 168 words
+- [N.J.S.A. 40:48-2.8. Remedies](40-48/40-48-2.8.md) · 108 words
+- [N.J.S.A. 40:48-2.9. Additional powers of public officer](40-48/40-48-2.9.md) · 215 words
+- [N.J.S.A. 40:48-2.10. Administration of ordinance](40-48/40-48-2.10.md) · 116 words
+- [N.J.S.A. 40:48-2.11. Supplemental nature of act](40-48/40-48-2.11.md) · 63 words
+- [N.J.S.A. 40:48-2.12. Severability](40-48/40-48-2.12.md) · 65 words
+- [N.J.S.A. 40:48-2.12a. Authority of municipality to regulate buildings and structures and their use and occupancy](40-48/40-48-2.12a.md) · 50 words
+- [N.J.S.A. 40:48-2.12a1. Inspection of buildings](40-48/40-48-2.12a1.md) · 41 words
+- [N.J.S.A. 40:48-2.12b. Additional authority](40-48/40-48-2.12b.md) · 54 words
+- [N.J.S.A. 40:48-2.12c. Registration of owners of buildings and structures occupied by two or more families](40-48/40-48-2.12c.md) · 101 words
+- [N.J.S.A. 40:48-2.12d. Service of notices](40-48/40-48-2.12d.md) · 115 words
+- [N.J.S.A. 40:48-2.12e. Collection of fines and penalties](40-48/40-48-2.12e.md) · 80 words
+- [N.J.S.A. 40:48-2.12f. Abatement of nuisance, correction of defect, etc., by municipality; lien against premises](40-48/40-48-2.12f.md) · 98 words
+- [N.J.S.A. 40:48-2.12g. Appointment of custodian by municipality; powers and duties; compensation](40-48/40-48-2.12g.md) · 117 words
+- [N.J.S.A. 40:48-2.12m. Residential rental property; certificate of inspection or occupancy prior to new occupancy; authorization for ordinance](40-48/40-48-2.12m.md) · 186 words
+- [N.J.S.A. 40:48-2.12n. Findings, determinations, declarations](40-48/40-48-2.12n.md) · 113 words
+- [N.J.S.A. 40:48-2.12o. Definitions](40-48/40-48-2.12o.md) · 126 words
+- [N.J.S.A. 40:48-2.12p. Ordinance holding landlords to standards of responsibility](40-48/40-48-2.12p.md) · 156 words
+- [N.J.S.A. 40:48-2.12q. Provisions of ordinance on rentals](40-48/40-48-2.12q.md) · 715 words
+- [N.J.S.A. 40:48-2.12r. Complaints, proceedings against landlord, recovery from tenant](40-48/40-48-2.12r.md) · 268 words
+- [N.J.S.A. 40:48-2.12s1. Findings, declarations](40-48/40-48-2.12s1.md) · 405 words
+- [N.J.S.A. 40:48-2.12s2. Notice of summons, complaint to municipal clerk, mayor, other municipal chief executive officer; requirements, duties](40-48/40-48-2.12s2.md) · 914 words
+- [N.J.S.A. 40:48-2.12s3. Municipal ordinances, authority; foreclosed, abandoned properties; filing summons, complaints](40-48/40-48-2.12s3.md) · 2,282 words
+- [N.J.S.A. 40:48-2.12t. Senior Citizen Priority Parking Program created by municipality](40-48/40-48-2.12t.md) · 316 words
+- [N.J.S.A. 40:48-2.13. Removal, destruction of brush, weeds, debris, etc.; ordinance authorized](40-48/40-48-2.13.md) · 207 words
+- [N.J.S.A. 40:48-2.13a. Municipal ordinance requiring solid waste removal](40-48/40-48-2.13a.md) · 205 words
+- [N.J.S.A. 40:48-2.14. Cost for removal; lien](40-48/40-48-2.14.md) · 170 words
+- [N.J.S.A. 40:48-2.16. Monument, memorial to commemorate service of armed forces](40-48/40-48-2.16.md) · 96 words
+- [N.J.S.A. 40:48-2.17. Expenditures; duly sworn claim required](40-48/40-48-2.17.md) · 46 words
+- [N.J.S.A. 40:48-2.26. Brush and hedges near roadways and intersections, cutting of](40-48/40-48-2.26.md) · 158 words
+- [N.J.S.A. 40:48-2.27. Cost of cutting brush and hedges; charging against lands; lien](40-48/40-48-2.27.md) · 154 words
+- [N.J.S.A. 40:48-2.28. Fire prevention ordinances authorized](40-48/40-48-2.28.md) · 107 words
+- [N.J.S.A. 40:48-2.29. Designation of enforcement officials; right of entry for inspection purposes; educational program relating to space heaters](40-48/40-48-2.29.md) · 94 words
+- [N.J.S.A. 40:48-2.30. Ordinance to provide what constitutes a nuisance](40-48/40-48-2.30.md) · 42 words
+- [N.J.S.A. 40:48-2.31. Discovery of nuisances; written notice to remove or abate](40-48/40-48-2.31.md) · 114 words
+- [N.J.S.A. 40:48-2.32. Inspection contracts with volunteer fire companies; agents of municipality](40-48/40-48-2.32.md) · 43 words
+- [N.J.S.A. 40:48-2.33. Refusal to permit inspection; continuance of nuisances; penalties](40-48/40-48-2.33.md) · 106 words
+- [N.J.S.A. 40:48-2.39. Licensed premises for retail sale of alcoholic beverages; purchase or condemnation; retirement of license](40-48/40-48-2.39.md) · 155 words
+- [N.J.S.A. 40:48-2.40. Alcoholic beverage retail consumption licenses; reduction of number](40-48/40-48-2.40.md) · 71 words
+- [N.J.S.A. 40:48-2.41. Maximum amount payable for transfer to municipality; limitation on reduction; reissuance](40-48/40-48-2.41.md) · 65 words
+- [N.J.S.A. 40:48-2.42. Increase in annual license fees; disposition of proceeds](40-48/40-48-2.42.md) · 177 words
+- [N.J.S.A. 40:48-2.43. Indebtedness to finance retirement of licenses](40-48/40-48-2.43.md) · 63 words
+- [N.J.S.A. 40:48-2.45. Effect of act upon section 40:48-2.39](40-48/40-48-2.45.md) · 21 words
+- [N.J.S.A. 40:48-2.46. Traffic and parking of vehicles in public parking yards and parking places; regulation](40-48/40-48-2.46.md) · 142 words
+- [N.J.S.A. 40:48-2.47. Snow and ice removal from private street open to public; penalties; taxation of costs of removal by municipality; lien](40-48/40-48-2.47.md) · 298 words
+- [N.J.S.A. 40:48-2.48. Real property of camp meeting association; sanitary sewerage facilities; assessment](40-48/40-48-2.48.md) · 541 words
+- [N.J.S.A. 40:48-2.49. Regulation of operators engaged in removal of motor vehicles](40-48/40-48-2.49.md) · 280 words
+- [N.J.S.A. 40:48-2.50. Fee limits](40-48/40-48-2.50.md) · 102 words
+- [N.J.S.A. 40:48-2.51. Penalty for violation of fee limits](40-48/40-48-2.51.md) · 66 words
+- [N.J.S.A. 40:48-2.52. Definitions relative to adoption of curfew ordinances for juveniles](40-48/40-48-2.52.md) · 455 words
+- [N.J.S.A. 40:48-2.53. Address registration by certain property owners required; "real property" defined](40-48/40-48-2.53.md) · 213 words
+- [N.J.S.A. 40:48-2.54. Model schedule of towing, storage services adopted by municipality, county](40-48/40-48-2.54.md) · 134 words
+- [N.J.S.A. 40:48-2.56. Recreation trust fund, creation, use](40-48/40-48-2.56.md) · 73 words
+- [N.J.S.A. 40:48-2.57. Municipal remediation ordinances, inapplicability to sites under DEP oversight](40-48/40-48-2.57.md) · 71 words
+- [N.J.S.A. 40:48-2.58. Municipality prohibited from limiting, prohibiting display of U.S. flag, yellow ribbons, signs in support of troops](40-48/40-48-2.58.md) · 186 words
+- [N.J.S.A. 40:48-2.59. Municipal powers to abate graffiti](40-48/40-48-2.59.md) · 562 words
+- [N.J.S.A. 40:48-2.60. Definitions relative to charitable clothing bins](40-48/40-48-2.60.md) · 92 words
+- [N.J.S.A. 40:48-2.61. Requirements for placement, use of clothing bin for solicitation purposes](40-48/40-48-2.61.md) · 865 words
+- [N.J.S.A. 40:48-2.62. Receipt, investigation of complaints relative to donation clothing bin](40-48/40-48-2.62.md) · 253 words
+- [N.J.S.A. 40:48-2.63. Additional penalties, remedies](40-48/40-48-2.63.md) · 208 words
+- [N.J.S.A. 40:48-2.64. Effective date; applicability](40-48/40-48-2.64.md) · 76 words
+- [N.J.S.A. 40:48-2.65. Definitions; impoundment of shopping carts by municipalities](40-48/40-48-2.65.md) · 563 words
+- [N.J.S.A. 40:48-2.66. Permission required for posting, display of certain advertisements](40-48/40-48-2.66.md) · 547 words
+- [N.J.S.A. 40:48-2.67. List of municipal residents in need of special assistance](40-48/40-48-2.67.md) · 261 words
+- [N.J.S.A. 40:48-3. Power to do work where owner refuses; procedure](40-48/40-48-3.md) · 138 words
+- [N.J.S.A. 40:48-4. Plants or facilities for public use or benefit](40-48/40-48-4.md) · 37 words
+- [N.J.S.A. 40:48-4.1. Legislative findings](40-48/40-48-4.1.md) · 147 words
+- [N.J.S.A. 40:48-4.2. Definitions](40-48/40-48-4.2.md) · 147 words
+- [N.J.S.A. 40:48-4.3. Municipalities between 200,000 and 300,000; contracts with motor bus carriers; reduced fares for senior citizens](40-48/40-48-4.3.md) · 69 words
+- [N.J.S.A. 40:48-4.4. Contracts; conditions, terms and provisions](40-48/40-48-4.4.md) · 133 words
+- [N.J.S.A. 40:48-4.5. Payments to motor bus carrier](40-48/40-48-4.5.md) · 63 words
+- [N.J.S.A. 40:48-4.6. Rules and regulations; investigations; access to property, books, records, or documents](40-48/40-48-4.6.md) · 74 words
+- [N.J.S.A. 40:48-4.7. Appropriations by municipality; application for and receipt of grants from other sources](40-48/40-48-4.7.md) · 50 words
+- [N.J.S.A. 40:48-4.8. Exemption from regulation and jurisdiction of board of public utility commissioners](40-48/40-48-4.8.md) · 71 words
+- [N.J.S.A. 40:48-4.9. Municipalities between 103,000 and 125,000; grants for ambulance or emergency rescue services](40-48/40-48-4.9.md) · 75 words
+- [N.J.S.A. 40:48-4.10. Findings, declarations](40-48/40-48-4.10.md) · 123 words
+- [N.J.S.A. 40:48-4.11. "Senior citizen," "citizen with a disability" defined](40-48/40-48-4.11.md) · 79 words
+- [N.J.S.A. 40:48-4.12. Municipalities to provide service](40-48/40-48-4.12.md) · 88 words
+- [N.J.S.A. 40:48-4.13. Not used for hire](40-48/40-48-4.13.md) · 52 words
+- [N.J.S.A. 40:48-5. Private contracts generally](40-48/40-48-5.md) · 106 words
+- [N.J.S.A. 40:48-5.1. Contracts with humane societies where no pound established; advertisement unnecessary](40-48/40-48-5.1.md) · 144 words
+- [N.J.S.A. 40:48-5.2. Contracts for separation of grades at railroad crossings](40-48/40-48-5.2.md) · 30 words
+- [N.J.S.A. 40:48-5.3. Exhibitions of products and industries; poultry or agricultural exhibitions](40-48/40-48-5.3.md) · 36 words
+- [N.J.S.A. 40:48-5.4. Celebration of public event, anniversary or holiday](40-48/40-48-5.4.md) · 20 words
+- [N.J.S.A. 40:48-5.9. Legislative findings](40-48/40-48-5.9.md) · 272 words
+- [N.J.S.A. 40:48-5.10. Amendment of permission granted by municipality to comply with federal regulations](40-48/40-48-5.10.md) · 61 words
+- [N.J.S.A. 40:48-5.11. Right of municipality to grant permission for interconnection of systems in operation prior to June 17, 1971](40-48/40-48-5.11.md) · 49 words
+- [N.J.S.A. 40:48-5a. Contract for collection services between municipality, private entity](40-48/40-48-5a.md) · 189 words
+- [N.J.S.A. 40:48-6. Records kept and business conducted in municipal building; vaults](40-48/40-48-6.md) · 131 words
+- [N.J.S.A. 40:48-7. Power of taxation; generally](40-48/40-48-7.md) · 76 words
+- [N.J.S.A. 40:48-7.1. Tax credit for properties with service charges payable to other municipality](40-48/40-48-7.1.md) · 196 words
+- [N.J.S.A. 40:48-8.15. Retail sales tax in fourth class cities](40-48/40-48-8.15.md) · 58 words
+- [N.J.S.A. 40:48-8.16. Tax act definitions](40-48/40-48-8.16.md) · 672 words
+- [N.J.S.A. 40:48-8.16a. Definitions](40-48/40-48-8.16a.md) · 213 words
+- [N.J.S.A. 40:48-8.17. Maximum tax rates](40-48/40-48-8.17.md) · 89 words
+- [N.J.S.A. 40:48-8.18. Exemptions from sales tax](40-48/40-48-8.18.md) · 114 words
+- [N.J.S.A. 40:48-8.19. Collection of sales tax; penalties](40-48/40-48-8.19.md) · 43 words
+- [N.J.S.A. 40:48-8.20. Ordinance; provisions required](40-48/40-48-8.20.md) · 124 words
+- [N.J.S.A. 40:48-8.21. Disposition of sales taxes](40-48/40-48-8.21.md) · 436 words
+- [N.J.S.A. 40:48-8.21a. Convention hall facility; operating deficiency; payment from tax revenues; limitations; conditions](40-48/40-48-8.21a.md) · 221 words
+- [N.J.S.A. 40:48-8.22. Territorial limits of sales tax](40-48/40-48-8.22.md) · 32 words
+- [N.J.S.A. 40:48-8.23. Sales originating or consummated outside city](40-48/40-48-8.23.md) · 36 words
+- [N.J.S.A. 40:48-8.24. Nonresidents](40-48/40-48-8.24.md) · 79 words
+- [N.J.S.A. 40:48-8.25. Referendum](40-48/40-48-8.25.md) · 142 words
+- [N.J.S.A. 40:48-8.25a. Ordinance to adopt provisions of this amendatory and supplementary act; referendum not necessary](40-48/40-48-8.25a.md) · 78 words
+- [N.J.S.A. 40:48-8.25b. Ordinance and referendum adopting provisions of act; approval by voters](40-48/40-48-8.25b.md) · 147 words
+- [N.J.S.A. 40:48-8.26. Ballots for referendum election](40-48/40-48-8.26.md) · 88 words
+- [N.J.S.A. 40:48-8.27. Duration of sales tax ordinance](40-48/40-48-8.27.md) · 68 words
+- [N.J.S.A. 40:48-8.28. Cost of referendum election](40-48/40-48-8.28.md) · 48 words
+- [N.J.S.A. 40:48-8.29. Ordinance operative without referendum; validity of ordinance to protect bondholders](40-48/40-48-8.29.md) · 147 words
+- [N.J.S.A. 40:48-8.29a. Ordinances; adoption of supplementary act; operative without voter approval; covenant not to reduce or repeal tax](40-48/40-48-8.29a.md) · 144 words
+- [N.J.S.A. 40:48-8.30. Fund for repository of moneys paid to state treasurer](40-48/40-48-8.30.md) · 40 words
+- [N.J.S.A. 40:48-8.30a. Use of revenues](40-48/40-48-8.30a.md) · 769 words
+- [N.J.S.A. 40:48-8.31. Deposit of revenues; dedication and pledge](40-48/40-48-8.31.md) · 71 words
+- [N.J.S.A. 40:48-8.32. Deposit of revenues in fund; disposition](40-48/40-48-8.32.md) · 81 words
+- [N.J.S.A. 40:48-8.33. Issuance of notes or bonds for authorized facility in eligible municipality or revolving fund by county improvement authority; review and approval by local finance board; filing; conditions; report on tax revenues](40-48/40-48-8.33.md) · 800 words
+- [N.J.S.A. 40:48-8.33a. Bonds, notes, or lease for convention hall facility; report after issuance; notice to director of division of local government services; certification; payment](40-48/40-48-8.33a.md) · 759 words
+- [N.J.S.A. 40:48-8.34. Resolution of county improvement authority; certification by endorsement by director of division of local government services](40-48/40-48-8.34.md) · 156 words
+- [N.J.S.A. 40:48-8.35. Approval and resolution; submission to state treasurer](40-48/40-48-8.35.md) · 58 words
+- [N.J.S.A. 40:48-8.36. Application for change in maturity schedule of bonds](40-48/40-48-8.36.md) · 204 words
+- [N.J.S.A. 40:48-8.37. Recitals in bonds and notes; limitation on maturity](40-48/40-48-8.37.md) · 129 words
+- [N.J.S.A. 40:48-8.38. Issuance of notes in anticipation of issuance of permanent bonds](40-48/40-48-8.38.md) · 109 words
+- [N.J.S.A. 40:48-8.39. Certification of amounts for annual debt service and reserve fund and paying agent; conclusiveness; payment of deficiency](40-48/40-48-8.39.md) · 313 words
+- [N.J.S.A. 40:48-8.40. Payments from fund to paying agents; limitations on use](40-48/40-48-8.40.md) · 245 words
+- [N.J.S.A. 40:48-8.42. Bank or trust company as paying agent](40-48/40-48-8.42.md) · 47 words
+- [N.J.S.A. 40:48-8.43. Pledge or dedication of revenues, moneys or funds held by state treasurer; validity; lien](40-48/40-48-8.43.md) · 199 words
+- [N.J.S.A. 40:48-8.44. Eligible municipality defined](40-48/40-48-8.44.md) · 23 words
+- [N.J.S.A. 40:48-8.45. Definitions](40-48/40-48-8.45.md) · 681 words
+- [N.J.S.A. 40:48-8.46. Promotional fees](40-48/40-48-8.46.md) · 36 words
+- [N.J.S.A. 40:48-8.47. Proceeds from promotional fees](40-48/40-48-8.47.md) · 118 words
+- [N.J.S.A. 40:48-8.48. Fees adopted by resolution](40-48/40-48-8.48.md) · 94 words
+- [N.J.S.A. 40:48-8.49. Fees; collection, administration](40-48/40-48-8.49.md) · 417 words
+- [N.J.S.A. 40:48-9. Appropriations to civil war organizations; purposes](40-48/40-48-9.md) · 51 words
+- [N.J.S.A. 40:48-9.1. Appropriations for expenses of war price and rationing boards; validation of appropriations made](40-48/40-48-9.1.md) · 73 words
+- [N.J.S.A. 40:48-9.4. Contributions to nonprofit corporation operating senior citizens center](40-48/40-48-9.4.md) · 46 words
+- [N.J.S.A. 40:48-9.4a. Annual appropriation to nonprofit organizations for treatment and rehabilitation of certain persons](40-48/40-48-9.4a.md) · 144 words
+- [N.J.S.A. 40:48-9.4b. Account of expenditure of funds](40-48/40-48-9.4b.md) · 31 words
+- [N.J.S.A. 40:48-9.10. Snow and ice removal; first aid and emergency or volunteer ambulance or rescue squad association or volunteer fire companies premises](40-48/40-48-9.10.md) · 61 words
+- [N.J.S.A. 40:48-9.11. Cost of snow and ice removal; option of municipality](40-48/40-48-9.11.md) · 65 words
+- [N.J.S.A. 40:48-9.12. Historic place or site; expenditure of federal aid to preserve or rehabilitate](40-48/40-48-9.12.md) · 101 words
+- [N.J.S.A. 40:48-9.13. Municipality with nuclear-powered electric generating facility; appropriation and grant to county or other municipality](40-48/40-48-9.13.md) · 149 words
+- [N.J.S.A. 40:48-9.14. Appropriations by municipality authorized](40-48/40-48-9.14.md) · 38 words
+- [N.J.S.A. 40:48-9.15. Findings, declarations relative to disaster relief funding programs; authorization of grant programs](40-48/40-48-9.15.md) · 491 words
+- [N.J.S.A. 40:48-17.1. Surplus revenues or anticipated receipts; use for school purposes; budget](40-48/40-48-17.1.md) · 176 words
+- [N.J.S.A. 40:48-17.2. Repeal](40-48/40-48-17.2.md) · 9 words
+- [N.J.S.A. 40:48-17.3. Surplus revenues or anticipated receipts; use for school purposes; budget](40-48/40-48-17.3.md) · 217 words
+- [N.J.S.A. 40:48-17.5. Financing project; bonds; use of proceeds to repay federal advances](40-48/40-48-17.5.md) · 93 words
+- [N.J.S.A. 40:48-17.6. Definitions](40-48/40-48-17.6.md) · 115 words
+- [N.J.S.A. 40:48-17.7. Establishment of special reserve accounts for school building construction; transfer of funds](40-48/40-48-17.7.md) · 258 words
+- [N.J.S.A. 40:48-17.8. Transfer of funds to school district](40-48/40-48-17.8.md) · 223 words
+- [N.J.S.A. 40:48-18. Joint municipal and county work; referendum when a public utility](40-48/40-48-18.md) · 200 words
+- [N.J.S.A. 40:48-19. Joint contract for work; amendments](40-48/40-48-19.md) · 51 words
+- [N.J.S.A. 40:48-20. Joint acquisition of lands, buildings and equipment; officers and employees](40-48/40-48-20.md) · 80 words
+- [N.J.S.A. 40:48-21. Financing joint project](40-48/40-48-21.md) · 61 words
+- [N.J.S.A. 40:48-22. Organization of municipalities for mutual welfare; officers](40-48/40-48-22.md) · 143 words
+- [N.J.S.A. 40:48-23. Representation in joint organization; contribution to support; representative's expenses](40-48/40-48-23.md) · 77 words
+- [N.J.S.A. 40:48-24. Special meetings of governing body](40-48/40-48-24.md) · 58 words
+- [N.J.S.A. 40:48-25. Municipal investigation committees; power to issue subpoenas; service of](40-48/40-48-25.md) · 68 words
+- [N.J.S.A. 40:48-26. Refusal of witness to testify; punishment by Superior Court](40-48/40-48-26.md) · 71 words
+- [N.J.S.A. 40:48-28. Oaths administered; perjury](40-48/40-48-28.md) · 46 words
+- [N.J.S.A. 40:48-29. Fees and mileage](40-48/40-48-29.md) · 35 words
+
+## Municipal Land Use Law
+
+- [N.J.S.A. 40:55D-1. Short title](40-55d/40-55D-1.md) · 14 words
+- [N.J.S.A. 40:55D-2. Purpose of the act](40-55d/40-55D-2.md) · 513 words
+- [N.J.S.A. 40:55D-3. Definitions; shall, may; A to C](40-55d/40-55D-3.md) · 635 words
+- [N.J.S.A. 40:55D-4. Definitions; D to L](40-55d/40-55D-4.md) · 1,072 words
+- [N.J.S.A. 40:55D-5. Definitions; M to O](40-55d/40-55D-5.md) · 1,042 words
+- [N.J.S.A. 40:55D-6. Definitions; P to R](40-55d/40-55D-6.md) · 815 words
+- [N.J.S.A. 40:55D-7. Definitions; S to Z](40-55d/40-55D-7.md) · 773 words
+- [N.J.S.A. 40:55D-8. Municipal fees; exemptions](40-55d/40-55D-8.md) · 446 words
+- [N.J.S.A. 40:55D-8.1. Short title](40-55d/40-55D-8.1.md) · 25 words
+- [N.J.S.A. 40:55D-8.2. Findings, declarations relative to Statewide non-residential development fees](40-55d/40-55D-8.2.md) · 382 words
+- [N.J.S.A. 40:55D-8.3. Definitions relative to Statewide non-residential development fees](40-55d/40-55D-8.3.md) · 496 words
+- [N.J.S.A. 40:55D-8.4. Fee imposed on construction resulting in non-residential development; exemptions](40-55d/40-55D-8.4.md) · 1,581 words
+- [N.J.S.A. 40:55D-8.5. Regulations](40-55d/40-55D-8.5.md) · 134 words
+- [N.J.S.A. 40:55D-8.6. Inapplicability of certain provisions of law imposing fee upon developer of certain non-residential property](40-55d/40-55D-8.6.md) · 1,118 words
+- [N.J.S.A. 40:55D-8.7. Certain local ordinances void](40-55d/40-55D-8.7.md) · 240 words
+- [N.J.S.A. 40:55D-8.8. Applicability of section](40-55d/40-55D-8.8.md) · 566 words
+- [N.J.S.A. 40:55D-9. Meetings; municipal agency](40-55d/40-55D-9.md) · 368 words
+- [N.J.S.A. 40:55D-10. Hearings](40-55d/40-55D-10.md) · 1,002 words
+- [N.J.S.A. 40:55D-10.1. Informal review](40-55d/40-55D-10.1.md) · 84 words
+- [N.J.S.A. 40:55D-10.2. Voting conditions](40-55d/40-55D-10.2.md) · 106 words
+- [N.J.S.A. 40:55D-10.3. Completion of application for development;  certification; completion after 45 days if no certification;  exception;  waiver of requirements for submission](40-55d/40-55D-10.3.md) · 271 words
+- [N.J.S.A. 40:55D-10.4. Default approval](40-55d/40-55D-10.4.md) · 237 words
+- [N.J.S.A. 40:55D-10.5. Development regulations, certain, govern review of application](40-55d/40-55D-10.5.md) · 82 words
+- [N.J.S.A. 40:55D-11. Contents of notice of hearing on application for development or  adoption of master plan](40-55d/40-55D-11.md) · 97 words
+- [N.J.S.A. 40:55D-12. Notices of application, requirements](40-55d/40-55D-12.md) · 1,321 words
+- [N.J.S.A. 40:55D-12.1. Registration for notice to utility, CATV company](40-55d/40-55D-12.1.md) · 211 words
+- [N.J.S.A. 40:55D-12.2. Local utility notice of applications](40-55d/40-55D-12.2.md) · 66 words
+- [N.J.S.A. 40:55D-12.3. Application of subsection h](40-55d/40-55D-12.3.md) · 43 words
+- [N.J.S.A. 40:55D-12.4. Notice to military facility commander from municipality](40-55d/40-55D-12.4.md) · 188 words
+- [N.J.S.A. 40:55D-13. Notice concerning master plan](40-55d/40-55D-13.md) · 338 words
+- [N.J.S.A. 40:55D-14. Effect of mailing notice](40-55d/40-55D-14.md) · 21 words
+- [N.J.S.A. 40:55D-15. Notice of certain hearings](40-55d/40-55D-15.md) · 268 words
+- [N.J.S.A. 40:55D-16. Filing of ordinances](40-55d/40-55D-16.md) · 196 words
+- [N.J.S.A. 40:55D-17. Appeal to the governing body; time; notice; modification; stay of proceedings](40-55d/40-55D-17.md) · 887 words
+- [N.J.S.A. 40:55D-18. Enforcement](40-55d/40-55D-18.md) · 311 words
+- [N.J.S.A. 40:55D-19. Appeal or petition in certain cases to the Board of Public Utilities](40-55d/40-55D-19.md) · 441 words
+- [N.J.S.A. 40:55D-20. Exclusive authority of planning board and board of adjustment](40-55d/40-55D-20.md) · 34 words
+- [N.J.S.A. 40:55D-21. Tolling of running of period of approval](40-55d/40-55D-21.md) · 141 words
+- [N.J.S.A. 40:55D-22. Conditional approvals](40-55d/40-55D-22.md) · 208 words
+- [N.J.S.A. 40:55D-23. Planning board membership](40-55d/40-55D-23.md) · 919 words
+- [N.J.S.A. 40:55D-23.1. Alternate members](40-55d/40-55D-23.1.md) · 411 words
+- [N.J.S.A. 40:55D-23.2. Members of board of adjustment may serve as temporary members of planning board](40-55d/40-55D-23.2.md) · 138 words
+- [N.J.S.A. 40:55D-23.3. Preparation, offering of basic course in land use law and planning; requirement](40-55d/40-55D-23.3.md) · 486 words
+- [N.J.S.A. 40:55D-23.4. Exemptions from educational requirements](40-55d/40-55D-23.4.md) · 226 words
+- [N.J.S.A. 40:55D-24. Organization of planning board](40-55d/40-55D-24.md) · 135 words
+- [N.J.S.A. 40:55D-25. Powers of planning board](40-55d/40-55D-25.md) · 440 words
+- [N.J.S.A. 40:55D-26. Referral powers](40-55d/40-55D-26.md) · 308 words
+- [N.J.S.A. 40:55D-27. Citizens advisory committee;  environmental commission](40-55d/40-55D-27.md) · 143 words
+- [N.J.S.A. 40:55D-28. Preparation; contents; modification](40-55d/40-55D-28.md) · 1,749 words
+- [N.J.S.A. 40:55D-28.1. Provision of technical assistance](40-55d/40-55D-28.1.md) · 46 words
+- [N.J.S.A. 40:55D-29. Preparation of capital improvement program](40-55d/40-55D-29.md) · 420 words
+- [N.J.S.A. 40:55D-30. Adoption of capital improvement program](40-55d/40-55D-30.md) · 61 words
+- [N.J.S.A. 40:55D-31. Review by planning board](40-55d/40-55D-31.md) · 314 words
+- [N.J.S.A. 40:55D-32. Establish an official map](40-55d/40-55D-32.md) · 207 words
+- [N.J.S.A. 40:55D-33. Change or addition to map](40-55d/40-55D-33.md) · 66 words
+- [N.J.S.A. 40:55D-34. Issuance of permits for buildings or structures](40-55d/40-55D-34.md) · 366 words
+- [N.J.S.A. 40:55D-35. Building lot to abut street](40-55d/40-55D-35.md) · 285 words
+- [N.J.S.A. 40:55D-36. Appeals](40-55d/40-55D-36.md) · 238 words
+- [N.J.S.A. 40:55D-37. Grant of power;  referral of proposed ordinance;  county planning board approval](40-55d/40-55D-37.md) · 269 words
+- [N.J.S.A. 40:55D-38. Contents of ordinance](40-55d/40-55D-38.md) · 817 words
+- [N.J.S.A. 40:55D-38.1. Solar panels not included in certain calculations relative to approval of subdivisions, site plans](40-55d/40-55D-38.1.md) · 83 words
+- [N.J.S.A. 40:55D-39. Discretionary contents of ordinance](40-55d/40-55D-39.md) · 865 words
+- [N.J.S.A. 40:55D-39.1. Provision for permanent protection of certain land](40-55d/40-55D-39.1.md) · 959 words
+- [N.J.S.A. 40:55D-40. Discretionary contents of subdivision ordinance](40-55d/40-55D-40.md) · 137 words
+- [N.J.S.A. 40:55D-40.1. Definitions](40-55d/40-55D-40.1.md) · 60 words
+- [N.J.S.A. 40:55D-40.2. Findings, declarations](40-55d/40-55D-40.2.md) · 207 words
+- [N.J.S.A. 40:55D-40.3. Site Improvement Advisory Board](40-55d/40-55D-40.3.md) · 384 words
+- [N.J.S.A. 40:55D-40.4. Submission of recommendations for Statewide site improvement standards for residential development](40-55d/40-55D-40.4.md) · 794 words
+- [N.J.S.A. 40:55D-40.5. Supersedure of site improvement standards](40-55d/40-55D-40.5.md) · 143 words
+- [N.J.S.A. 40:55D-40.6. Municipal zoning power not limited](40-55d/40-55D-40.6.md) · 17 words
+- [N.J.S.A. 40:55D-40.7. Construction of act](40-55d/40-55D-40.7.md) · 86 words
+- [N.J.S.A. 40:55D-41. Contents of site plan ordinance](40-55d/40-55D-41.md) · 99 words
+- [N.J.S.A. 40:55D-42. Contribution for off-tract water, sewer, drainage, and street improvements](40-55d/40-55D-42.md) · 182 words
+- [N.J.S.A. 40:55D-43. Standards for the establishment of open space organization](40-55d/40-55D-43.md) · 836 words
+- [N.J.S.A. 40:55D-44. Reservation of public areas](40-55d/40-55D-44.md) · 357 words
+- [N.J.S.A. 40:55D-45. Findings for planned developments](40-55d/40-55D-45.md) · 194 words
+- [N.J.S.A. 40:55D-45.1. General development plan](40-55d/40-55D-45.1.md) · 253 words
+- [N.J.S.A. 40:55D-45.2. Contents of general development plan](40-55d/40-55D-45.2.md) · 606 words
+- [N.J.S.A. 40:55D-45.3. Submission of general development plan](40-55d/40-55D-45.3.md) · 277 words
+- [N.J.S.A. 40:55D-45.4. Modification of timing schedule](40-55d/40-55D-45.4.md) · 75 words
+- [N.J.S.A. 40:55D-45.5. Variation approval](40-55d/40-55D-45.5.md) · 174 words
+- [N.J.S.A. 40:55D-45.6. Revision of general development plan](40-55d/40-55D-45.6.md) · 118 words
+- [N.J.S.A. 40:55D-45.7. Notification of completion](40-55d/40-55D-45.7.md) · 331 words
+- [N.J.S.A. 40:55D-45.8. Approval terminated upon completion](40-55d/40-55D-45.8.md) · 102 words
+- [N.J.S.A. 40:55D-46. Procedure for preliminary site plan approval](40-55d/40-55D-46.md) · 290 words
+- [N.J.S.A. 40:55D-46.1. Minor site plan; approval](40-55d/40-55D-46.1.md) · 405 words
+- [N.J.S.A. 40:55D-46.2. Application to collocate wireless communications equipment; terms defined](40-55d/40-55D-46.2.md) · 292 words
+- [N.J.S.A. 40:55D-47. Minor subdivision](40-55d/40-55D-47.md) · 767 words
+- [N.J.S.A. 40:55D-48. Procedure for preliminary major subdivision approval](40-55d/40-55D-48.md) · 265 words
+- [N.J.S.A. 40:55D-48.1. Application by corporation or partnership;  list of stockholders owning 10% of stock or 10% interest in partnership](40-55d/40-55D-48.1.md) · 100 words
+- [N.J.S.A. 40:55D-48.2. Disclosure of 10% ownership interest of corporation or partnership which is 10% owner of applying corporation or partnership](40-55d/40-55D-48.2.md) · 106 words
+- [N.J.S.A. 40:55D-48.3. Failure to comply with act;  disapproval of application](40-55d/40-55D-48.3.md) · 26 words
+- [N.J.S.A. 40:55D-48.4. Concealing ownership interest;  fine](40-55d/40-55D-48.4.md) · 79 words
+- [N.J.S.A. 40:55D-49. Preliminary approval, extension](40-55d/40-55D-49.md) · 884 words
+- [N.J.S.A. 40:55D-50. Final approval of site plans and major subdivisions](40-55d/40-55D-50.md) · 310 words
+- [N.J.S.A. 40:55D-51. Exception in application of subdivision or site plan regulation;   simultaneous review and approval](40-55d/40-55D-51.md) · 272 words
+- [N.J.S.A. 40:55D-52. Final approval of site plan or major subdivision; extension](40-55d/40-55D-52.md) · 793 words
+- [N.J.S.A. 40:55D-53. Guarantees required; surety; release](40-55d/40-55D-53.md) · 3,183 words
+- [N.J.S.A. 40:55D-53.1. Interest on deposits with municipalities](40-55d/40-55D-53.1.md) · 346 words
+- [N.J.S.A. 40:55D-53.2. Municipal payments to professionals for services rendered; determination](40-55d/40-55D-53.2.md) · 1,284 words
+- [N.J.S.A. 40:55D-53.2a. Applicant notification to dispute charges; appeals; rules, regulations](40-55d/40-55D-53.2a.md) · 816 words
+- [N.J.S.A. 40:55D-53.3. Maintenance, performance guarantees](40-55d/40-55D-53.3.md) · 65 words
+- [N.J.S.A. 40:55D-53.4. Municipal engineer to estimate cost of installation of improvements](40-55d/40-55D-53.4.md) · 64 words
+- [N.J.S.A. 40:55D-53.5. Performance of maintenance guarantee, acceptance](40-55d/40-55D-53.5.md) · 154 words
+- [N.J.S.A. 40:55D-53.6. Municipality to assume payment of cost of street lighting](40-55d/40-55D-53.6.md) · 185 words
+- [N.J.S.A. 40:55D-53a. Standardized form for performance guarantee, maintenance guarantee, letter of credit](40-55d/40-55D-53a.md) · 36 words
+- [N.J.S.A. 40:55D-53b. Acceptance of standardized form](40-55d/40-55D-53b.md) · 54 words
+- [N.J.S.A. 40:55D-53c. Acceptance of performance guarantee from successor developer](40-55d/40-55D-53c.md) · 258 words
+- [N.J.S.A. 40:55D-54. Recording of final approval of major subdivision; filing of all subdivision plats](40-55d/40-55D-54.md) · 355 words
+- [N.J.S.A. 40:55D-54.1. Notification to tax assessor of municipality](40-55d/40-55D-54.1.md) · 72 words
+- [N.J.S.A. 40:55D-55. Selling before approval;  penalty;  suits by municipalities](40-55d/40-55D-55.md) · 256 words
+- [N.J.S.A. 40:55D-56. Certificates showing approval;  contents](40-55d/40-55D-56.md) · 311 words
+- [N.J.S.A. 40:55D-57. Right of owner of land covered by certificate](40-55d/40-55D-57.md) · 169 words
+- [N.J.S.A. 40:55D-58. Condominiums and cooperative structures and uses](40-55d/40-55D-58.md) · 153 words
+- [N.J.S.A. 40:55D-60. Planning board review in lieu of board of adjustment](40-55d/40-55D-60.md) · 277 words
+- [N.J.S.A. 40:55D-61. Time periods](40-55d/40-55D-61.md) · 280 words
+- [N.J.S.A. 40:55D-62. Power to zone](40-55d/40-55D-62.md) · 474 words
+- [N.J.S.A. 40:55D-62.1. Notice of hearing on amendment to zoning ordinance](40-55d/40-55D-62.1.md) · 530 words
+- [N.J.S.A. 40:55D-63. Notice and protest](40-55d/40-55D-63.md) · 171 words
+- [N.J.S.A. 40:55D-64. Referral to planning board](40-55d/40-55D-64.md) · 37 words
+- [N.J.S.A. 40:55D-65. Contents of zoning ordinance](40-55d/40-55D-65.md) · 841 words
+- [N.J.S.A. 40:55D-65.1. Zoning ordinance may designate, regulate historic sites, districts](40-55d/40-55D-65.1.md) · 186 words
+- [N.J.S.A. 40:55D-66. Miscellaneous provisions relative to zoning](40-55d/40-55D-66.md) · 231 words
+- [N.J.S.A. 40:55D-66.1. Community residences, permitted use in residential districts](40-55d/40-55D-66.1.md) · 74 words
+- [N.J.S.A. 40:55D-66.2. Definitions](40-55d/40-55D-66.2.md) · 621 words
+- [N.J.S.A. 40:55D-66.3. Severability](40-55d/40-55D-66.3.md) · 50 words
+- [N.J.S.A. 40:55D-66.5a. Findings, declarations](40-55d/40-55D-66.5a.md) · 231 words
+- [N.J.S.A. 40:55D-66.5b. Family day care homes permitted use in residential districts; definitions](40-55d/40-55D-66.5b.md) · 468 words
+- [N.J.S.A. 40:55D-66.6. Child care centers located in nonresidential municipal districts; permitted](40-55d/40-55D-66.6.md) · 99 words
+- [N.J.S.A. 40:55D-66.7. Child care center excluded in calculation of density of building](40-55d/40-55D-66.7.md) · 119 words
+- [N.J.S.A. 40:55D-66.7a. Child care programs, exemption from local zoning restrictions](40-55d/40-55D-66.7a.md) · 58 words
+- [N.J.S.A. 40:55D-66.8. Siting of structure, equipment for groundwater remedial action](40-55d/40-55D-66.8.md) · 376 words
+- [N.J.S.A. 40:55D-66.9. Variance for remedial action](40-55d/40-55D-66.9.md) · 218 words
+- [N.J.S.A. 40:55D-66.10. Methadone clinic deemed business for zoning purposes](40-55d/40-55D-66.10.md) · 104 words
+- [N.J.S.A. 40:55D-66.11. Wind and solar facilities permitted in industrial zones](40-55d/40-55D-66.11.md) · 74 words
+- [N.J.S.A. 40:55D-66.12. Municipal ordinances relative to small wind energy systems](40-55d/40-55D-66.12.md) · 573 words
+- [N.J.S.A. 40:55D-66.13. Issuance of technical bulletin](40-55d/40-55D-66.13.md) · 97 words
+- [N.J.S.A. 40:55D-66.14. Compliance](40-55d/40-55D-66.14.md) · 35 words
+- [N.J.S.A. 40:55D-66.15. Conditions for deeming abandoned; legal action](40-55d/40-55D-66.15.md) · 173 words
+- [N.J.S.A. 40:55D-66.16. Solar, photovoltaic energy facility, structure, certain, permitted use within every municipality](40-55d/40-55D-66.16.md) · 150 words
+- [N.J.S.A. 40:55D-66.16a. Municipality not to prohibit the use of portable solar generation device](40-55d/40-55D-66.16a.md) · 143 words
+- [N.J.S.A. 40:55D-66.17. Findings, declarations, definitions, relative to tiny home occupancy on vacant municipal land](40-55d/40-55D-66.17.md) · 358 words
+- [N.J.S.A. 40:55D-66.18. Variance not required for application](40-55d/40-55D-66.18.md) · 56 words
+- [N.J.S.A. 40:55D-66.19. Applications at gasoline station, retail establishment](40-55d/40-55D-66.19.md) · 316 words
+- [N.J.S.A. 40:55D-66.20. Certain multiple dwellings, preliminary site plan approval](40-55d/40-55D-66.20.md) · 1,218 words
+- [N.J.S.A. 40:55D-66.21. Model land use ordinance](40-55d/40-55D-66.21.md) · 454 words
+- [N.J.S.A. 40:55D-66.22. Findings, declarations](40-55d/40-55D-66.22.md) · 153 words
+- [N.J.S.A. 40:55D-66.23. Definitions](40-55d/40-55D-66.23.md) · 291 words
+- [N.J.S.A. 40:55D-66.24. Gasoline service station, retail establishment on highway, installation of electric vehicle supply equipment, Make-Ready parking spaces](40-55d/40-55D-66.24.md) · 147 words
+- [N.J.S.A. 40:55D-66.25. Rules, regulations](40-55d/40-55D-66.25.md) · 318 words
+- [N.J.S.A. 40:55D-66.26. Electric vehicle supply equipment, parking space credits](40-55d/40-55D-66.26.md) · 178 words
+- [N.J.S.A. 40:55D-66.27. Alternative compliance method, electric vehicle supply equipment installation](40-55d/40-55D-66.27.md) · 171 words
+- [N.J.S.A. 40:55D-66.28. Review of proposed location, layout, traffic circulation, safety impacts of electric vehicle supply equipment, associated infrastructure](40-55d/40-55D-66.28.md) · 153 words
+- [N.J.S.A. 40:55D-67. Conditional uses;  site plan review](40-55d/40-55D-67.md) · 301 words
+- [N.J.S.A. 40:55D-68. Nonconforming structures and uses](40-55d/40-55D-68.md) · 224 words
+- [N.J.S.A. 40:55D-68.1. Year-round operation](40-55d/40-55D-68.1.md) · 181 words
+- [N.J.S.A. 40:55D-68.2. Determination of eligibility](40-55d/40-55D-68.2.md) · 200 words
+- [N.J.S.A. 40:55D-68.3. Penalty for violation](40-55d/40-55D-68.3.md) · 48 words
+- [N.J.S.A. 40:55D-68.4. Certain senior citizens permitted to rent, lease rooms](40-55d/40-55D-68.4.md) · 78 words
+- [N.J.S.A. 40:55D-68.5. "Senior citizen" defined](40-55d/40-55D-68.5.md) · 54 words
+- [N.J.S.A. 40:55D-68.6. Powers of municipality intact](40-55d/40-55D-68.6.md) · 34 words
+- [N.J.S.A. 40:55D-69. Zoning board of adjustment](40-55d/40-55D-69.md) · 502 words
+- [N.J.S.A. 40:55D-69.1. Planning board members may serve temporarily on board of adjustment, supplemental zoning board of adjustment](40-55d/40-55D-69.1.md) · 164 words
+- [N.J.S.A. 40:55D-69.2. Supplemental zoning boards of adjustment](40-55d/40-55D-69.2.md) · 711 words
+- [N.J.S.A. 40:55D-70. Powers](40-55d/40-55D-70.md) · 796 words
+- [N.J.S.A. 40:55D-70.1. Annual report](40-55d/40-55D-70.1.md) · 71 words
+- [N.J.S.A. 40:55D-70.2. Board of adjustment, determination; reasons](40-55d/40-55D-70.2.md) · 81 words
+- [N.J.S.A. 40:55D-71. Expenses and costs](40-55d/40-55D-71.md) · 72 words
+- [N.J.S.A. 40:55D-72. Appeals and applications to board of adjustment](40-55d/40-55D-72.md) · 124 words
+- [N.J.S.A. 40:55D-72.1. Continuation of application](40-55d/40-55D-72.1.md) · 68 words
+- [N.J.S.A. 40:55D-73. Time for decision](40-55d/40-55D-73.md) · 85 words
+- [N.J.S.A. 40:55D-74. Modification on appeal](40-55d/40-55D-74.md) · 43 words
+- [N.J.S.A. 40:55D-75. Stay of proceedings by appeal;  exception](40-55d/40-55D-75.md) · 108 words
+- [N.J.S.A. 40:55D-76. Other powers](40-55d/40-55D-76.md) · 593 words
+- [N.J.S.A. 40:55D-77. Generally](40-55d/40-55D-77.md) · 185 words
+- [N.J.S.A. 40:55D-78. Terms of joint agreement](40-55d/40-55D-78.md) · 101 words
+- [N.J.S.A. 40:55D-79. Membership of regional boards](40-55d/40-55D-79.md) · 229 words
+- [N.J.S.A. 40:55D-80. Organization of regional boards;  rules and procedures](40-55d/40-55D-80.md) · 108 words
+- [N.J.S.A. 40:55D-81. Expenses;  staff and consultants](40-55d/40-55D-81.md) · 55 words
+- [N.J.S.A. 40:55D-82. Sharing of costs and expenses](40-55d/40-55D-82.md) · 39 words
+- [N.J.S.A. 40:55D-83. Termination of agreement](40-55d/40-55D-83.md) · 74 words
+- [N.J.S.A. 40:55D-84. Regional planning board;  powers](40-55d/40-55D-84.md) · 151 words
+- [N.J.S.A. 40:55D-85. Regional board of adjustment](40-55d/40-55D-85.md) · 127 words
+- [N.J.S.A. 40:55D-85.1. Appeal to municipality of final decision on application for development by regional planning board or zoning board of adjustment](40-55d/40-55D-85.1.md) · 819 words
+- [N.J.S.A. 40:55D-86. Appointment of joint building officials, zoning officers and planning administrative officers](40-55d/40-55D-86.md) · 49 words
+- [N.J.S.A. 40:55D-87. Joint administrative functions](40-55d/40-55D-87.md) · 119 words
+- [N.J.S.A. 40:55D-88. Delegation to county, regional and interstate bodies](40-55d/40-55D-88.md) · 103 words
+- [N.J.S.A. 40:55D-88.1. Short title](40-55d/40-55D-88.1.md) · 19 words
+- [N.J.S.A. 40:55D-88.2. Findings, declarations relative to the "Peter J. Barnes III Wildlife Preservation Commission."](40-55d/40-55D-88.2.md) · 275 words
+- [N.J.S.A. 40:55D-88.3. Definitions relevant to the "Peter J. Barnes III Wildlife Preservation Commission."](40-55d/40-55D-88.3.md) · 172 words
+- [N.J.S.A. 40:55D-88.4. Authorizing resolution](40-55d/40-55D-88.4.md) · 796 words
+- [N.J.S.A. 40:55D-88.5. Powers, duties of commission](40-55d/40-55D-88.5.md) · 398 words
+- [N.J.S.A. 40:55D-88.6. Master plan for the "Peter J. Barnes III Wildlife Preservation Commission."](40-55d/40-55D-88.6.md) · 300 words
+- [N.J.S.A. 40:55D-88.7. No approval extended, tolled to the "Peter J. Barnes III Wildlife Preservation Commission."](40-55d/40-55D-88.7.md) · 41 words
+- [N.J.S.A. 40:55D-89. Periodic examination](40-55d/40-55D-89.md) · 403 words
+- [N.J.S.A. 40:55D-89.1. Rebuttable presumption](40-55d/40-55D-89.1.md) · 38 words
+- [N.J.S.A. 40:55D-89.2. Reexamination of municipal master plan, development regulations, preferential status, financial assistance](40-55d/40-55D-89.2.md) · 773 words
+- [N.J.S.A. 40:55D-90. Moratoriums; interim zoning](40-55d/40-55D-90.md) · 82 words
+- [N.J.S.A. 40:55D-91. Severability of provisions](40-55d/40-55D-91.md) · 72 words
+- [N.J.S.A. 40:55D-92. Construction](40-55d/40-55D-92.md) · 22 words
+- [N.J.S.A. 40:55D-93. Preparation;  storm water control ordinances to implement; date  of completion;  reexamination](40-55d/40-55D-93.md) · 145 words
+- [N.J.S.A. 40:55D-94. Integral part of master plan;  coordination with soil conservation district and other storm water management plans](40-55d/40-55D-94.md) · 82 words
+- [N.J.S.A. 40:55D-95. Storm water management plan, ordinance; requirements](40-55d/40-55D-95.md) · 312 words
+- [N.J.S.A. 40:55D-95.1. Rules, regulations](40-55d/40-55D-95.1.md) · 212 words
+- [N.J.S.A. 40:55D-96. Exceptions, permitted](40-55d/40-55D-96.md) · 55 words
+- [N.J.S.A. 40:55D-97. Submission of storm water management plan, ordinances; approval](40-55d/40-55D-97.md) · 225 words
+- [N.J.S.A. 40:55D-98. Grants for preparation of storm water management plans](40-55d/40-55D-98.md) · 82 words
+- [N.J.S.A. 40:55D-99. Technical assistance and planning grants for municipalities from  counties and county planning agencies and water resources associations](40-55d/40-55D-99.md) · 45 words
+- [N.J.S.A. 40:55D-100. Short title](40-55d/40-55D-100.md) · 16 words
+- [N.J.S.A. 40:55D-101. Legislative findings and declarations](40-55d/40-55D-101.md) · 209 words
+- [N.J.S.A. 40:55D-102. Definitions](40-55d/40-55D-102.md) · 592 words
+- [N.J.S.A. 40:55D-103. Manufactured homes on land with title in owner](40-55d/40-55D-103.md) · 20 words
+- [N.J.S.A. 40:55D-104. Prohibition of use by municipal agency of discriminatory development regulations to exclude or restrict](40-55d/40-55D-104.md) · 66 words
+- [N.J.S.A. 40:55D-105. Review and approval of development regulations by municipal agency;  determination of mobile home parks as means of affordable housing](40-55d/40-55D-105.md) · 40 words
+- [N.J.S.A. 40:55D-106. Trailers;  inapplicability of act](40-55d/40-55D-106.md) · 11 words
+- [N.J.S.A. 40:55D-107. Historic preservation commission](40-55d/40-55D-107.md) · 562 words
+- [N.J.S.A. 40:55D-107.1. Historic preservation planning course required for historic preservation commissioners](40-55d/40-55D-107.1.md) · 413 words
+- [N.J.S.A. 40:55D-108. Historic preservation commission funded by governing body](40-55d/40-55D-108.md) · 106 words
+- [N.J.S.A. 40:55D-109. Responsibilities of commission](40-55d/40-55D-109.md) · 143 words
+- [N.J.S.A. 40:55D-110. Applications for development referred to historic preservation commission](40-55d/40-55D-110.md) · 128 words
+- [N.J.S.A. 40:55D-111. Issuance of permits pertaining to historic sites referred to historic preservation commission](40-55d/40-55D-111.md) · 368 words
+- [N.J.S.A. 40:55D-112. "Landmark" as substitute](40-55d/40-55D-112.md) · 37 words
+- [N.J.S.A. 40:55D-113. Short title](40-55d/40-55D-113.md) · 28 words
+- [N.J.S.A. 40:55D-114. Findings, declarations](40-55d/40-55D-114.md) · 303 words
+- [N.J.S.A. 40:55D-115. Definitions](40-55d/40-55D-115.md) · 330 words
+- [N.J.S.A. 40:55D-116. Development transfers](40-55d/40-55D-116.md) · 142 words
+- [N.J.S.A. 40:55D-117. Report; infrastructure plan; amendment of master plan, land use regulations](40-55d/40-55D-117.md) · 296 words
+- [N.J.S.A. 40:55D-118. Designation of sending, receiving zones](40-55d/40-55D-118.md) · 378 words
+- [N.J.S.A. 40:55D-119. Development transfer ordinance](40-55d/40-55D-119.md) · 256 words
+- [N.J.S.A. 40:55D-120. Review of ordinance](40-55d/40-55D-120.md) · 353 words
+- [N.J.S.A. 40:55D-121. Review, recommendations by county planning board, CADB, Office of State Planning](40-55d/40-55D-121.md) · 332 words
+- [N.J.S.A. 40:55D-122. Recording of transfer; record to assessor; taxation](40-55d/40-55D-122.md) · 271 words
+- [N.J.S.A. 40:55D-123. 3-year, six-year reviews; prevention of repeal](40-55d/40-55D-123.md) · 596 words
+- [N.J.S.A. 40:55D-124. Repeal of development transfer ordinance](40-55d/40-55D-124.md) · 151 words
+- [N.J.S.A. 40:55D-125. Development transfer bank](40-55d/40-55D-125.md) · 580 words
+- [N.J.S.A. 40:55D-125.1. Solid waste facility buffer zone; definitions](40-55d/40-55D-125.1.md) · 261 words
+- [N.J.S.A. 40:55D-126. Sale of development potential](40-55d/40-55D-126.md) · 170 words
+- [N.J.S.A. 40:55D-127. Right to bargain for equitable interest](40-55d/40-55D-127.md) · 117 words
+- [N.J.S.A. 40:55D-128. Farm benefits rights](40-55d/40-55D-128.md) · 37 words
+- [N.J.S.A. 40:55D-129. Reports; analysis](40-55d/40-55D-129.md) · 139 words
+- [N.J.S.A. 40:55D-130. Short title](40-55d/40-55D-130.md) · 15 words
+- [N.J.S.A. 40:55D-131. Findings, declarations](40-55d/40-55D-131.md) · 482 words
+- [N.J.S.A. 40:55D-132. Definitions](40-55d/40-55D-132.md) · 588 words
+- [N.J.S.A. 40:55D-133. Extension of approval; exceptions](40-55d/40-55D-133.md) · 802 words
+- [N.J.S.A. 40:55D-134. Extension of project exemption](40-55d/40-55D-134.md) · 447 words
+- [N.J.S.A. 40:55D-135. Notice](40-55d/40-55D-135.md) · 30 words
+- [N.J.S.A. 40:55D-136. Liberal construction](40-55d/40-55D-136.md) · 17 words
+- [N.J.S.A. 40:55D-136.1. Short title](40-55d/40-55D-136.1.md) · 17 words
+- [N.J.S.A. 40:55D-136.2. Findings, declarations relative to extension of certain permits and approvals](40-55d/40-55D-136.2.md) · 669 words
+- [N.J.S.A. 40:55D-136.3. Definitions relative to extension of certain permits and approvals](40-55d/40-55D-136.3.md) · 1,114 words
+- [N.J.S.A. 40:55D-136.4. Existing government approval; extension period](40-55d/40-55D-136.4.md) · 1,247 words
+- [N.J.S.A. 40:55D-136.5. Notice](40-55d/40-55D-136.5.md) · 64 words
+- [N.J.S.A. 40:55D-136.6. Liberal construction](40-55d/40-55D-136.6.md) · 24 words
+- [N.J.S.A. 40:55D-136.7. Short title](40-55d/40-55D-136.7.md) · 20 words
+- [N.J.S.A. 40:55D-136.8. Findings, declarations](40-55d/40-55D-136.8.md) · 336 words
+- [N.J.S.A. 40:55D-136.9. Definitions](40-55d/40-55D-136.9.md) · 757 words
+- [N.J.S.A. 40:55D-136.10. Running of period of approval suspended, exceptions](40-55d/40-55D-136.10.md) · 527 words
+- [N.J.S.A. 40:55D-136.11. Administrative consent order not affected](40-55d/40-55D-136.11.md) · 54 words
+- [N.J.S.A. 40:55D-136.12. Commissioner's authority unaffected](40-55d/40-55D-136.12.md) · 66 words
+- [N.J.S.A. 40:55D-136.13. Extension contingent upon sufficient capacity for sanitary sewer system](40-55d/40-55D-136.13.md) · 136 words
+- [N.J.S.A. 40:55D-136.14. Applications for development, certain, unaffected](40-55d/40-55D-136.14.md) · 78 words
+- [N.J.S.A. 40:55D-136.15. Construction of act](40-55d/40-55D-136.15.md) · 47 words
+- [N.J.S.A. 40:55D-136.16. Wastewater management plans unaffected](40-55d/40-55D-136.16.md) · 67 words
+- [N.J.S.A. 40:55D-136.17. Pinelands permits extended](40-55d/40-55D-136.17.md) · 45 words
+- [N.J.S.A. 40:55D-136.18. Notice in New Jersey Register](40-55d/40-55D-136.18.md) · 140 words
+- [N.J.S.A. 40:55D-136.19. Soil, fill recycling services, certain, running of period suspended](40-55d/40-55D-136.19.md) · 79 words
+- [N.J.S.A. 40:55D-136.20. Extension for certain applications to municipal agency](40-55d/40-55D-136.20.md) · 228 words
+- [N.J.S.A. 40:55D-137. Short title](40-55d/40-55D-137.md) · 23 words
+- [N.J.S.A. 40:55D-138. Findings, declarations relative to transfer of development rights by municipalities](40-55d/40-55D-138.md) · 258 words
+- [N.J.S.A. 40:55D-139. Transfer of development potential within jurisdiction](40-55d/40-55D-139.md) · 222 words
+- [N.J.S.A. 40:55D-140. Actions prior to adoption, amendment](40-55d/40-55D-140.md) · 297 words
+- [N.J.S.A. 40:55D-141. Development transfer plan element, required inclusions](40-55d/40-55D-141.md) · 167 words
+- [N.J.S.A. 40:55D-142. Procedure for municipality located in pinelands area](40-55d/40-55D-142.md) · 220 words
+- [N.J.S.A. 40:55D-143. Preparation, amendment of development transfer ordinance](40-55d/40-55D-143.md) · 240 words
+- [N.J.S.A. 40:55D-144. Characteristics of sending zone](40-55d/40-55D-144.md) · 234 words
+- [N.J.S.A. 40:55D-145. Characteristics of receiving zone](40-55d/40-55D-145.md) · 220 words
+- [N.J.S.A. 40:55D-146. Provisions of development transfer ordinance](40-55d/40-55D-146.md) · 109 words
+- [N.J.S.A. 40:55D-147. Issuance of instruments, adoption of procedures relative to land use](40-55d/40-55D-147.md) · 312 words
+- [N.J.S.A. 40:55D-148. Real estate market analysis](40-55d/40-55D-148.md) · 263 words
+- [N.J.S.A. 40:55D-149. Submission by municipality prior to adoption of ordinance to county planning board](40-55d/40-55D-149.md) · 242 words
+- [N.J.S.A. 40:55D-150. Formal comments, recommendation of county planning board](40-55d/40-55D-150.md) · 188 words
+- [N.J.S.A. 40:55D-151. Review by Office of Smart Growth](40-55d/40-55D-151.md) · 218 words
+- [N.J.S.A. 40:55D-152. Approval of municipal petition; appeal](40-55d/40-55D-152.md) · 170 words
+- [N.J.S.A. 40:55D-153. Transmission of record of transfer; assessment; taxation](40-55d/40-55D-153.md) · 226 words
+- [N.J.S.A. 40:55D-154. Rebuttable presumption that development transfer ordinance is no longer reasonable](40-55d/40-55D-154.md) · 119 words
+- [N.J.S.A. 40:55D-155. Review by planning board, governing body after three years](40-55d/40-55D-155.md) · 221 words
+- [N.J.S.A. 40:55D-156. Review after five years](40-55d/40-55D-156.md) · 356 words
+- [N.J.S.A. 40:55D-157. Periodic reviews](40-55d/40-55D-157.md) · 229 words
+- [N.J.S.A. 40:55D-158. Provision for purchase, sale, exchange of development potential](40-55d/40-55D-158.md) · 206 words
+- [N.J.S.A. 40:55D-159. Purchase by development transfer bank](40-55d/40-55D-159.md) · 505 words
+- [N.J.S.A. 40:55D-160. Sale of development potential associated with development easement](40-55d/40-55D-160.md) · 211 words
+- [N.J.S.A. 40:55D-161. Right to farm benefits](40-55d/40-55D-161.md) · 49 words
+- [N.J.S.A. 40:55D-162. Annual report by municipality to county; county to State](40-55d/40-55D-162.md) · 90 words
+- [N.J.S.A. 40:55D-163. Construction of act relative to Burlington County municipalities](40-55d/40-55D-163.md) · 153 words
+- [N.J.S.A. 40:55D-164. Definitions](40-55d/40-55D-164.md) · 304 words
+- [N.J.S.A. 40:55D-165. Premises expansion permit, alcoholic beverage manufacturer license, retail consumption license holder](40-55d/40-55D-165.md) · 735 words
+- [N.J.S.A. 40:55D-166. Outdoor spaces, extension of business premises, other than sale of alcoholic beverages, application filing, municipal zoning officer](40-55d/40-55D-166.md) · 959 words
+- [N.J.S.A. 40:55D-167. Fixtures on private, public property, right of way, permitted use](40-55d/40-55D-167.md) · 91 words
+- [N.J.S.A. 40:55D-168. Municipal ordinances, applicability, notwithstanding permitted conducting of business outdoors](40-55d/40-55D-168.md) · 316 words
+- [N.J.S.A. 40:55D-169. Public sidewalks, outdoor spaces, considered portion of premises open to public](40-55d/40-55D-169.md) · 60 words
+- [N.J.S.A. 40:55D-170. Construction of act; restaurants temporarily, permanently closed, limited operation due to disciplinary, legal sanctions, entering settlement agreement](40-55d/40-55D-170.md) · 154 words
+- [N.J.S.A. 40:55D-171. Construction of act; State-owned rights-of-way](40-55d/40-55D-171.md) · 81 words
+
+## Shade tree commissions
+
+- [N.J.S.A. 40:64-1. Shade tree commission; members; appointment](40-64/40-64-1.md) · 182 words
+- [N.J.S.A. 40:64-2. Commissioners' term lengths; alternates](40-64/40-64-2.md) · 358 words
+- [N.J.S.A. 40:64-3. Organization; salaries of officers and employees](40-64/40-64-3.md) · 108 words
+- [N.J.S.A. 40:64-4. Vacancies](40-64/40-64-4.md) · 31 words
+- [N.J.S.A. 40:64-5. Powers of commission](40-64/40-64-5.md) · 232 words
+- [N.J.S.A. 40:64-6. Performance of duties of shade tree commission by park commission](40-64/40-64-6.md) · 109 words
+- [N.J.S.A. 40:64-7. Existing commissioners continued; duties and powers; funds, contracts and employees](40-64/40-64-7.md) · 141 words
+- [N.J.S.A. 40:64-8. Cost of trees and improvements; charge and lien on property; exceptions](40-64/40-64-8.md) · 202 words
+- [N.J.S.A. 40:64-9. Planting and removal of trees; notice and hearing; emergencies](40-64/40-64-9.md) · 180 words
+- [N.J.S.A. 40:64-10. Public improvements affecting trees; consent of commission; county park commissions unaffected](40-64/40-64-10.md) · 147 words
+- [N.J.S.A. 40:64-11. Annual appropriation; estimate; amount](40-64/40-64-11.md) · 132 words
+- [N.J.S.A. 40:64-12. Penalty; jurisdiction of courts; copy of ordinance as evidence](40-64/40-64-12.md) · 531 words
+- [N.J.S.A. 40:64-13. Disposition of penalties](40-64/40-64-13.md) · 56 words
+- [N.J.S.A. 40:64-14. No liability for death or injury](40-64/40-64-14.md) · 100 words
+
+## Optional Municipal Charter Law (Faulkner Act)
+
+- [N.J.S.A. 40:69A-1. Election on question whether charter commission shall be elected](40-69a/40-69A-1.md) · 235 words
+- [N.J.S.A. 40:69A-2. Election of charter commission members at same time public question is submitted](40-69a/40-69A-2.md) · 119 words
+- [N.J.S.A. 40:69A-3. Candidates for charter commission](40-69a/40-69A-3.md) · 345 words
+- [N.J.S.A. 40:69A-4. Canvass of election](40-69a/40-69A-4.md) · 164 words
+- [N.J.S.A. 40:69A-5. Organization of charter commission; quorum; majority required for effective recommendations](40-69a/40-69A-5.md) · 110 words
+- [N.J.S.A. 40:69A-6. Vacancies in charter commission](40-69a/40-69A-6.md) · 26 words
+- [N.J.S.A. 40:69A-7. Duties of charter commission](40-69a/40-69A-7.md) · 74 words
+- [N.J.S.A. 40:69A-8. No compensation; expenses of commission members; consultants and assistants](40-69a/40-69A-8.md) · 84 words
+- [N.J.S.A. 40:69A-9. Hearings; public forums](40-69a/40-69A-9.md) · 35 words
+- [N.J.S.A. 40:69A-10. Report of charter commission; copies](40-69a/40-69A-10.md) · 137 words
+- [N.J.S.A. 40:69A-11. Discharge of charter commission; change of recommendation; amended report](40-69a/40-69A-11.md) · 218 words
+- [N.J.S.A. 40:69A-12. Report and recommendations](40-69a/40-69A-12.md) · 252 words
+- [N.J.S.A. 40:69A-13. Number of council members and wards; recommendations](40-69a/40-69A-13.md) · 191 words
+- [N.J.S.A. 40:69A-14. Form of question submitted to voters](40-69a/40-69A-14.md) · 155 words
+- [N.J.S.A. 40:69A-15. Ballots; submission of question of adoption of optional plan of government](40-69a/40-69A-15.md) · 209 words
+- [N.J.S.A. 40:69A-16. Special charter or specific amendments of charters; petition to legislature](40-69a/40-69A-16.md) · 71 words
+- [N.J.S.A. 40:69A-17. Other proceedings pending; no new resolution or petition within 4 years](40-69a/40-69A-17.md) · 100 words
+- [N.J.S.A. 40:69A-18. Adoption of optional plan without charter commission](40-69a/40-69A-18.md) · 28 words
+- [N.J.S.A. 40:69A-19. Petition for election upon adoption of optional plan of government](40-69a/40-69A-19.md) · 140 words
+- [N.J.S.A. 40:69A-20. Submission of question](40-69a/40-69A-20.md) · 104 words
+- [N.J.S.A. 40:69A-21. Other proceedings pending; no new petition within 4 years](40-69a/40-69A-21.md) · 101 words
+- [N.J.S.A. 40:69A-22. Vote in favor of change in form of government](40-69a/40-69A-22.md) · 60 words
+- [N.J.S.A. 40:69A-23. Optional form of government; adoption, no vote for 10 years thereafter to change](40-69a/40-69A-23.md) · 34 words
+- [N.J.S.A. 40:69A-24. Each optional plan declared complete form of government](40-69a/40-69A-24.md) · 67 words
+- [N.J.S.A. 40:69A-25. Reversion to prior law](40-69a/40-69A-25.md) · 516 words
+- [N.J.S.A. 40:69A-25.1. Amendment of charter to provide for alternate elections](40-69a/40-69A-25.1.md) · 791 words
+- [N.J.S.A. 40:69A-25.2. Alternative under 40:69A-25.1, transition provisions](40-69a/40-69A-25.2.md) · 526 words
+- [N.J.S.A. 40:69A-25.3. Group C alternative; adoption; transitional provisions](40-69a/40-69A-25.3.md) · 245 words
+- [N.J.S.A. 40:69A-25.4. Group D alternative; adoption; transitional provisions](40-69a/40-69A-25.4.md) · 320 words
+- [N.J.S.A. 40:69A-25.5. Group E alternative; adoption; transitional provisions](40-69a/40-69A-25.5.md) · 564 words
+- [N.J.S.A. 40:69A-26. Laws governing after adoption of optional form of government](40-69a/40-69A-26.md) · 77 words
+- [N.J.S.A. 40:69A-27. Municipality remains body corporate and politic; name](40-69a/40-69A-27.md) · 51 words
+- [N.J.S.A. 40:69A-28. "General law" defined](40-69a/40-69A-28.md) · 80 words
+- [N.J.S.A. 40:69A-29. Powers of municipality](40-69a/40-69A-29.md) · 529 words
+- [N.J.S.A. 40:69A-30. Power of local self-government conferred; construction of grants of power](40-69a/40-69A-30.md) · 128 words
+- [N.J.S.A. 40:69A-31. Applicable laws](40-69a/40-69A-31.md) · 37 words
+- [N.J.S.A. 40:69A-32. Mayor-council plan](40-69a/40-69A-32.md) · 128 words
+- [N.J.S.A. 40:69A-33. Mayor; election; term](40-69a/40-69A-33.md) · 20 words
+- [N.J.S.A. 40:69A-34. Council members; number; term](40-69a/40-69A-34.md) · 23 words
+- [N.J.S.A. 40:69A-34.1. Mayor-council plan; election of mayor and council; regular municipal or general election](40-69a/40-69A-34.1.md) · 128 words
+- [N.J.S.A. 40:69A-34.2. Council members; election at large or by ward](40-69a/40-69A-34.2.md) · 118 words
+- [N.J.S.A. 40:69A-34.3. First council members; terms of office](40-69a/40-69A-34.3.md) · 236 words
+- [N.J.S.A. 40:69A-36. Legislative power](40-69a/40-69A-36.md) · 274 words
+- [N.J.S.A. 40:69A-37. Investigative, removal powers](40-69a/40-69A-37.md) · 99 words
+- [N.J.S.A. 40:69A-37.1. Mayoral control of administration](40-69a/40-69A-37.1.md) · 276 words
+- [N.J.S.A. 40:69A-38. Municipal clerk; duties](40-69a/40-69A-38.md) · 66 words
+- [N.J.S.A. 40:69A-39. Executive power](40-69a/40-69A-39.md) · 23 words
+- [N.J.S.A. 40:69A-40. Mayoral duties](40-69a/40-69A-40.md) · 351 words
+- [N.J.S.A. 40:69A-41. Approval or veto of ordinances; attending meetings](40-69a/40-69A-41.md) · 176 words
+- [N.J.S.A. 40:69A-42. Acting mayor](40-69a/40-69A-42.md) · 118 words
+- [N.J.S.A. 40:69A-43. Municipal departments, number](40-69a/40-69A-43.md) · 957 words
+- [N.J.S.A. 40:69A-43.1. Deputy director of department](40-69a/40-69A-43.1.md) · 120 words
+- [N.J.S.A. 40:69A-43.2. Powers and duties of deputy](40-69a/40-69A-43.2.md) · 51 words
+- [N.J.S.A. 40:69A-43a. Administrative department salaries](40-69a/40-69A-43a.md) · 101 words
+- [N.J.S.A. 40:69A-44. Department of administration; director; qualifications; powers and duties](40-69a/40-69A-44.md) · 266 words
+- [N.J.S.A. 40:69A-45. Preparation of budget](40-69a/40-69A-45.md) · 62 words
+- [N.J.S.A. 40:69A-46. Budget submitted to council](40-69a/40-69A-46.md) · 128 words
+- [N.J.S.A. 40:69A-46.1. Mayor-council plan deadline](40-69a/40-69A-46.1.md) · 83 words
+- [N.J.S.A. 40:69A-47. System of work programs and quarterly allotments](40-69a/40-69A-47.md) · 47 words
+- [N.J.S.A. 40:69A-48. Control functions](40-69a/40-69A-48.md) · 87 words
+- [N.J.S.A. 40:69A-60.1. Mayoral appointees](40-69a/40-69A-60.1.md) · 230 words
+- [N.J.S.A. 40:69A-60.2. Powers and duties of deputies, secretaries and aides](40-69a/40-69A-60.2.md) · 24 words
+- [N.J.S.A. 40:69A-60.3. Municipalities over 300,000; department of administration; assistant business administrator](40-69a/40-69A-60.3.md) · 119 words
+- [N.J.S.A. 40:69A-60.4. Powers and duties of assistant business administrator](40-69a/40-69A-60.4.md) · 51 words
+- [N.J.S.A. 40:69A-60.5. Appointment of executive secretary, aides](40-69a/40-69A-60.5.md) · 404 words
+- [N.J.S.A. 40:69A-60.6. Powers and duties of aides](40-69a/40-69A-60.6.md) · 14 words
+- [N.J.S.A. 40:69A-60.7. City of first class under Mayor-Council Plan C; police chief; appointment; term of office; removal](40-69a/40-69A-60.7.md) · 239 words
+- [N.J.S.A. 40:69A-67.1. Municipality with Mayor-Council Plan D; housing counsellor; duties](40-69a/40-69A-67.1.md) · 98 words
+- [N.J.S.A. 40:69A-67.2. Appointment; removal; salary](40-69a/40-69A-67.2.md) · 57 words
+- [N.J.S.A. 40:69A-81. Applicable laws](40-69a/40-69A-81.md) · 39 words
+- [N.J.S.A. 40:69A-82. Government by elected council and appointed manager and other officers and employees](40-69a/40-69A-82.md) · 38 words
+- [N.J.S.A. 40:69A-83. Council](40-69a/40-69A-83.md) · 24 words
+- [N.J.S.A. 40:69A-83.1. Council-manager plan; charter provision; regular municipal or general election; term of office](40-69a/40-69A-83.1.md) · 123 words
+- [N.J.S.A. 40:69A-83.2. Election at large or by wards](40-69a/40-69A-83.2.md) · 118 words
+- [N.J.S.A. 40:69A-83.3. Terms of first council members](40-69a/40-69A-83.3.md) · 272 words
+- [N.J.S.A. 40:69A-86. Mayor; election by council or by voters; charter provision](40-69a/40-69A-86.md) · 269 words
+- [N.J.S.A. 40:69A-87. Duties of mayor](40-69a/40-69A-87.md) · 130 words
+- [N.J.S.A. 40:69A-88. Powers of municipality vested in council; exceptions](40-69a/40-69A-88.md) · 31 words
+- [N.J.S.A. 40:69A-89. Appointment of municipal manager and clerk and others](40-69a/40-69A-89.md) · 59 words
+- [N.J.S.A. 40:69A-90. Departments, boards and offices; deputy manager](40-69a/40-69A-90.md) · 89 words
+- [N.J.S.A. 40:69A-91. Municipal council to act as a body; administrative service to be performed through manager; committees or commissions](40-69a/40-69A-91.md) · 204 words
+- [N.J.S.A. 40:69A-92. Qualifications of municipal manager](40-69a/40-69A-92.md) · 80 words
+- [N.J.S.A. 40:69A-93. Term of municipal manager; removal; suspension](40-69a/40-69A-93.md) · 214 words
+- [N.J.S.A. 40:69A-94. Absence or disability of manager](40-69a/40-69A-94.md) · 63 words
+- [N.J.S.A. 40:69A-95. Powers and duties of manager](40-69a/40-69A-95.md) · 336 words
+- [N.J.S.A. 40:69A-96. Budget; preparation by manager](40-69a/40-69A-96.md) · 55 words
+- [N.J.S.A. 40:69A-97. Submission of budget to council](40-69a/40-69A-97.md) · 123 words
+- [N.J.S.A. 40:69A-97.1. Council-manager plan deadline](40-69a/40-69A-97.1.md) · 84 words
+- [N.J.S.A. 40:69A-98. Laws conferring powers upon mayor or other executive head construed as meaning municipal manager](40-69a/40-69A-98.md) · 134 words
+- [N.J.S.A. 40:69A-115. Adoption by municipalities under 12,000; applicable laws](40-69a/40-69A-115.md) · 54 words
+- [N.J.S.A. 40:69A-116. Government by elected council and mayor and appointed officers](40-69a/40-69A-116.md) · 28 words
+- [N.J.S.A. 40:69A-117. Composition of council](40-69a/40-69A-117.md) · 82 words
+- [N.J.S.A. 40:69A-117.1. Small municipality plan; members of council; election at regular municipal or general election](40-69a/40-69A-117.1.md) · 124 words
+- [N.J.S.A. 40:69A-117.2. First members of council; terms of office](40-69a/40-69A-117.2.md) · 195 words
+- [N.J.S.A. 40:69A-117.3. Mayor; election by council or by voters; charter provision](40-69a/40-69A-117.3.md) · 275 words
+- [N.J.S.A. 40:69A-120. Legislative power; quorum; mayor's duties; president of council](40-69a/40-69A-120.md) · 104 words
+- [N.J.S.A. 40:69A-121. Executive power; mayor's duties](40-69a/40-69A-121.md) · 66 words
+- [N.J.S.A. 40:69A-122. Assessor; tax collector; attorney; clerk; treasurer; other officers; appointment](40-69a/40-69A-122.md) · 61 words
+- [N.J.S.A. 40:69A-123. Finance committee and other committees of council](40-69a/40-69A-123.md) · 31 words
+- [N.J.S.A. 40:69A-124. Appointment of officers and employees by mayor](40-69a/40-69A-124.md) · 69 words
+- [N.J.S.A. 40:69A-125. Residence in municipality not required](40-69a/40-69A-125.md) · 16 words
+- [N.J.S.A. 40:69A-126. Municipal clerk](40-69a/40-69A-126.md) · 50 words
+- [N.J.S.A. 40:69A-127. Duties of municipal clerk](40-69a/40-69A-127.md) · 44 words
+- [N.J.S.A. 40:69A-128. Annual budget](40-69a/40-69A-128.md) · 23 words
+- [N.J.S.A. 40:69A-129. Treasurer's duties](40-69a/40-69A-129.md) · 68 words
+- [N.J.S.A. 40:69A-130. Disbursement of municipal funds](40-69a/40-69A-130.md) · 52 words
+- [N.J.S.A. 40:69A-131. Tax collector; duties](40-69a/40-69A-131.md) · 172 words
+- [N.J.S.A. 40:69A-132. Bond of treasurer and collector](40-69a/40-69A-132.md) · 20 words
+- [N.J.S.A. 40:69A-149.1. Adoption by voters; applicable laws](40-69a/40-69A-149.1.md) · 36 words
+- [N.J.S.A. 40:69A-149.2. Government by elected mayor and council, and appointed municipal administrator and other officers and employees](40-69a/40-69A-149.2.md) · 37 words
+- [N.J.S.A. 40:69A-149.3. Council; composition; mayor and councilmen; election; terms of office](40-69a/40-69A-149.3.md) · 75 words
+- [N.J.S.A. 40:69A-149.4. Election at large; terms of office of first elected](40-69a/40-69A-149.4.md) · 65 words
+- [N.J.S.A. 40:69A-149.5. Council; legislative power; status of mayor; quorum; president; special meetings](40-69a/40-69A-149.5.md) · 165 words
+- [N.J.S.A. 40:69A-149.6. Mayor; powers and duties](40-69a/40-69A-149.6.md) · 44 words
+- [N.J.S.A. 40:69A-149.7. Ordinances; approval by mayor](40-69a/40-69A-149.7.md) · 131 words
+- [N.J.S.A. 40:69A-149.8. Mayoral appointments; municipal departments](40-69a/40-69A-149.8.md) · 233 words
+- [N.J.S.A. 40:69A-149.8a. Ordinances validated](40-69a/40-69A-149.8a.md) · 68 words
+- [N.J.S.A. 40:69A-149.9. Municipal administrator](40-69a/40-69A-149.9.md) · 208 words
+- [N.J.S.A. 40:69A-149.10. Officers and employees; appointment and recruitment by mayor](40-69a/40-69A-149.10.md) · 67 words
+- [N.J.S.A. 40:69A-149.11. Clerk](40-69a/40-69A-149.11.md) · 76 words
+- [N.J.S.A. 40:69A-149.12. Annual budget; preparation](40-69a/40-69A-149.12.md) · 17 words
+- [N.J.S.A. 40:69A-149.13. Treasurer](40-69a/40-69A-149.13.md) · 75 words
+- [N.J.S.A. 40:69A-149.14. Municipal funds; disbursement](40-69a/40-69A-149.14.md) · 43 words
+- [N.J.S.A. 40:69A-149.15. Tax collector](40-69a/40-69A-149.15.md) · 175 words
+- [N.J.S.A. 40:69A-149.16. Bond; treasurer and collector](40-69a/40-69A-149.16.md) · 20 words
+- [N.J.S.A. 40:69A-150. Municipal elections; time](40-69a/40-69A-150.md) · 86 words
+- [N.J.S.A. 40:69A-152. Terms of municipal officers](40-69a/40-69A-152.md) · 32 words
+- [N.J.S.A. 40:69A-153.1. Dual candidacy; prohibition](40-69a/40-69A-153.1.md) · 35 words
+- [N.J.S.A. 40:69A-162. Candidates elected in municipalities adopting article 13 or 14](40-69a/40-69A-162.md) · 60 words
+- [N.J.S.A. 40:69A-163. Interest in contracts or jobs forbidden](40-69a/40-69A-163.md) · 101 words
+- [N.J.S.A. 40:69A-164. Franks, free passes, tickets or services; acceptance forbidden](40-69a/40-69A-164.md) · 121 words
+- [N.J.S.A. 40:69A-165. Promise of office, position, employment or benefits forbidden](40-69a/40-69A-165.md) · 74 words
+- [N.J.S.A. 40:69A-167. Failure to appear or testify before court, legislative committee or Governor](40-69a/40-69A-167.md) · 146 words
+- [N.J.S.A. 40:69A-168. Elective officers; removal by recall petition and vote](40-69a/40-69A-168.md) · 54 words
+- [N.J.S.A. 40:69A-169. Recall petition](40-69a/40-69A-169.md) · 57 words
+- [N.J.S.A. 40:69A-170. Signatures to recall petition](40-69a/40-69A-170.md) · 217 words
+- [N.J.S.A. 40:69A-171. Notice to officer; recall election; notice of filing of petition](40-69a/40-69A-171.md) · 184 words
+- [N.J.S.A. 40:69A-172. Ballots](40-69a/40-69A-172.md) · 216 words
+- [N.J.S.A. 40:69A-173. Removal of more than one officer](40-69a/40-69A-173.md) · 58 words
+- [N.J.S.A. 40:69A-174. Election of successor; use of recall ballot](40-69a/40-69A-174.md) · 85 words
+- [N.J.S.A. 40:69A-175. Laws governing recall elections; selection of candidate for successor of recalled incumbent](40-69a/40-69A-175.md) · 136 words
+- [N.J.S.A. 40:69A-176. Publication of notices of arrangements for recall elections; conduct](40-69a/40-69A-176.md) · 34 words
+- [N.J.S.A. 40:69A-177. Results of election](40-69a/40-69A-177.md) · 103 words
+- [N.J.S.A. 40:69A-178. Successor where incumbent resigns or is recalled](40-69a/40-69A-178.md) · 50 words
+- [N.J.S.A. 40:69A-179. Meetings of council; journal](40-69a/40-69A-179.md) · 91 words
+- [N.J.S.A. 40:69A-180. Rules of procedure; quorum; ordinances and resolutions; presiding officer; compensation](40-69a/40-69A-180.md) · 193 words
+- [N.J.S.A. 40:69A-181. Adoption and publication of ordinances; effective date](40-69a/40-69A-181.md) · 157 words
+- [N.J.S.A. 40:69A-182. Recording of ordinances and resolutions](40-69a/40-69A-182.md) · 67 words
+- [N.J.S.A. 40:69A-183. Rules and regulations; filing; publication](40-69a/40-69A-183.md) · 69 words
+- [N.J.S.A. 40:69A-184. Petition; percentage of legal voters required](40-69a/40-69A-184.md) · 144 words
+- [N.J.S.A. 40:69A-185. Power of referendum; time for filing petition](40-69a/40-69A-185.md) · 230 words
+- [N.J.S.A. 40:69A-186. Petition papers; affidavits](40-69a/40-69A-186.md) · 202 words
+- [N.J.S.A. 40:69A-187. Filing of petition papers; examination; certification of result](40-69a/40-69A-187.md) · 124 words
+- [N.J.S.A. 40:69A-188. Amendment of initiative or referendum petition](40-69a/40-69A-188.md) · 122 words
+- [N.J.S.A. 40:69A-189. Suspension of ordinance](40-69a/40-69A-189.md) · 85 words
+- [N.J.S.A. 40:69A-190. Submission to municipal council](40-69a/40-69A-190.md) · 57 words
+- [N.J.S.A. 40:69A-191. Submission of ordinance to voters; withdrawal of petition](40-69a/40-69A-191.md) · 129 words
+- [N.J.S.A. 40:69A-192. Timing of election at which submitted to voters](40-69a/40-69A-192.md) · 365 words
+- [N.J.S.A. 40:69A-192.1. Question submitted, county clerk, no later than 74th day preceding election](40-69a/40-69A-192.1.md) · 33 words
+- [N.J.S.A. 40:69A-193. Number of proposed ordinances voted upon; time between special elections](40-69a/40-69A-193.md) · 110 words
+- [N.J.S.A. 40:69A-194. Publication of ordinance](40-69a/40-69A-194.md) · 68 words
+- [N.J.S.A. 40:69A-195. Ballots](40-69a/40-69A-195.md) · 101 words
+- [N.J.S.A. 40:69A-196. Repeal, amendment of ordinances](40-69a/40-69A-196.md) · 221 words
+- [N.J.S.A. 40:69A-205. Adoption of schedule of installation of optional plan](40-69a/40-69A-205.md) · 420 words
+- [N.J.S.A. 40:69A-206. Charters, amendments and supplements superseded; existing ordinances and resolutions remain in force where not inconsistent](40-69a/40-69A-206.md) · 70 words
+- [N.J.S.A. 40:69A-207. Offices abolished on effective date of plan; administrative code](40-69a/40-69A-207.md) · 466 words
+- [N.J.S.A. 40:69A-207.1. Local industrial commissions; continuance or reestablishment](40-69a/40-69A-207.1.md) · 85 words
+- [N.J.S.A. 40:69A-208. Appointments between election and time of taking office under optional plan; pending actions and proceedings](40-69a/40-69A-208.md) · 122 words
+- [N.J.S.A. 40:69A-208.1. Continuance of charter adopted prior to Jan. 9, 1982 of municipality with mayor-council plan](40-69a/40-69A-208.1.md) · 149 words
+- [N.J.S.A. 40:69A-208.2. Continuance of charter adopted prior to Jan. 9, 1982 of municipality with council-manager plan](40-69a/40-69A-208.2.md) · 149 words
+- [N.J.S.A. 40:69A-208.3. Continuance of charter adopted prior to Jan. 9, 1982 of municipality with small municipality plan](40-69a/40-69A-208.3.md) · 154 words
+- [N.J.S.A. 40:69A-209. Partial invalidity](40-69a/40-69A-209.md) · 62 words
+- [N.J.S.A. 40:69A-210. Short title](40-69a/40-69A-210.md) · 11 words
+
+## Local Bond Law
+
+- [N.J.S.A. 40A:2-1. Short title](40a-2/40A-2-1.md) · 11 words
+- [N.J.S.A. 40A:2-2. Definitions](40a-2/40A-2-2.md) · 211 words
+- [N.J.S.A. 40A:2-3. Power to incur indebtedness, borrow money, issue bonds](40a-2/40A-2-3.md) · 125 words
+- [N.J.S.A. 40A:2-3.1. Local governments, funding of animal shelter operated by nonprofit organization](40a-2/40A-2-3.1.md) · 189 words
+- [N.J.S.A. 40A:2-4. Payment of obligations](40a-2/40A-2-4.md) · 75 words
+- [N.J.S.A. 40A:2-5. Authorization as appropriation](40a-2/40A-2-5.md) · 20 words
+- [N.J.S.A. 40A:2-6. Debt limitation](40a-2/40A-2-6.md) · 49 words
+- [N.J.S.A. 40A:2-7. Exceptions to debt limitation](40a-2/40A-2-7.md) · 649 words
+- [N.J.S.A. 40A:2-8.1. Issuance of bond anticipation note; rules, regulations](40a-2/40A-2-8.1.md) · 358 words
+- [N.J.S.A. 40A:2-9. Interim obligations](40a-2/40A-2-9.md) · 44 words
+- [N.J.S.A. 40A:2-10. Filing of supplemental debt statement required](40a-2/40A-2-10.md) · 99 words
+- [N.J.S.A. 40A:2-11. Down payment](40a-2/40A-2-11.md) · 264 words
+- [N.J.S.A. 40A:2-12. Bond ordinance; contents](40a-2/40A-2-12.md) · 258 words
+- [N.J.S.A. 40A:2-13. Multipurpose bond ordinances](40a-2/40A-2-13.md) · 30 words
+- [N.J.S.A. 40A:2-14. Local improvement obligations](40a-2/40A-2-14.md) · 225 words
+- [N.J.S.A. 40A:2-15. Power to make special covenants in bond](40a-2/40A-2-15.md) · 389 words
+- [N.J.S.A. 40A:2-16. Matters not in bond ordinance](40a-2/40A-2-16.md) · 34 words
+- [N.J.S.A. 40A:2-17. Adoption of bond ordinance, procedures](40a-2/40A-2-17.md) · 827 words
+- [N.J.S.A. 40A:2-18. Bond ordinance, effective date](40a-2/40A-2-18.md) · 69 words
+- [N.J.S.A. 40A:2-19. Publications](40a-2/40A-2-19.md) · 209 words
+- [N.J.S.A. 40A:2-20. Expenses included in cost](40a-2/40A-2-20.md) · 86 words
+- [N.J.S.A. 40A:2-21. Minimum period of usefulness](40a-2/40A-2-21.md) · 21 words
+- [N.J.S.A. 40A:2-22. Maximum bond terms](40a-2/40A-2-22.md) · 1,177 words
+- [N.J.S.A. 40A:2-22.1. Request for determination of period of usefulness](40a-2/40A-2-22.1.md) · 66 words
+- [N.J.S.A. 40A:2-24. Form of obligations](40a-2/40A-2-24.md) · 165 words
+- [N.J.S.A. 40A:2-24.1. Submission of financial cost estimate for projects not funded by trust](40a-2/40A-2-24.1.md) · 94 words
+- [N.J.S.A. 40A:2-25. Execution and delivery of obligations](40a-2/40A-2-25.md) · 153 words
+- [N.J.S.A. 40A:2-26. Maturities of bonds](40a-2/40A-2-26.md) · 703 words
+- [N.J.S.A. 40A:2-27. Sale of bonds, methods](40a-2/40A-2-27.md) · 327 words
+- [N.J.S.A. 40A:2-28. Sale of bond anticipation notes or capital notes](40a-2/40A-2-28.md) · 79 words
+- [N.J.S.A. 40A:2-29. Minimum price for obligations](40a-2/40A-2-29.md) · 73 words
+- [N.J.S.A. 40A:2-30. Advertisement of public sale of bonds](40a-2/40A-2-30.md) · 208 words
+- [N.J.S.A. 40A:2-31. Contents of notice](40a-2/40A-2-31.md) · 212 words
+- [N.J.S.A. 40A:2-32. Sale of bonds; bidding requirements](40a-2/40A-2-32.md) · 717 words
+- [N.J.S.A. 40A:2-33. Sale of bonds at 1 time or in installments](40a-2/40A-2-33.md) · 78 words
+- [N.J.S.A. 40A:2-34. Power of financial officer to sell bonds](40a-2/40A-2-34.md) · 70 words
+- [N.J.S.A. 40A:2-35. Conversion, reconversion and reissuance of bonds](40a-2/40A-2-35.md) · 671 words
+- [N.J.S.A. 40A:2-36. Lost, destroyed or defaced obligations](40a-2/40A-2-36.md) · 162 words
+- [N.J.S.A. 40A:2-37. Contracts to be financed by obligations](40a-2/40A-2-37.md) · 27 words
+- [N.J.S.A. 40A:2-38. Prohibited agreements](40a-2/40A-2-38.md) · 312 words
+- [N.J.S.A. 40A:2-38.1. Attorneys; compensation; services on issuance of bonds](40a-2/40A-2-38.1.md) · 46 words
+- [N.J.S.A. 40A:2-39. Application of proceeds](40a-2/40A-2-39.md) · 88 words
+- [N.J.S.A. 40A:2-40. Annual debt statement](40a-2/40A-2-40.md) · 60 words
+- [N.J.S.A. 40A:2-41. Contents of annual debt statement](40a-2/40A-2-41.md) · 92 words
+- [N.J.S.A. 40A:2-42. Supplemental debt statement](40a-2/40A-2-42.md) · 165 words
+- [N.J.S.A. 40A:2-43. Gross debt](40a-2/40A-2-43.md) · 115 words
+- [N.J.S.A. 40A:2-44. Deductions from gross debts](40a-2/40A-2-44.md) · 421 words
+- [N.J.S.A. 40A:2-45. Self-liquidating purposes](40a-2/40A-2-45.md) · 199 words
+- [N.J.S.A. 40A:2-46. Self-liquidating purposes during construction](40a-2/40A-2-46.md) · 98 words
+- [N.J.S.A. 40A:2-47. Self-liquidating improvements and extensions](40a-2/40A-2-47.md) · 283 words
+- [N.J.S.A. 40A:2-48. Self-liquidating utility deficits](40a-2/40A-2-48.md) · 81 words
+- [N.J.S.A. 40A:2-49. Conclusiveness of authorization of obligations](40a-2/40A-2-49.md) · 213 words
+- [N.J.S.A. 40A:2-50. Conclusiveness of validity of obligations](40a-2/40A-2-50.md) · 38 words
+- [N.J.S.A. 40A:2-51. Issuance of refunding bonds](40a-2/40A-2-51.md) · 295 words
+- [N.J.S.A. 40A:2-51.1. Issuance of refunding bonds](40a-2/40A-2-51.1.md) · 105 words
+- [N.J.S.A. 40A:2-51.2. Local unit authorized to issue bonds](40a-2/40A-2-51.2.md) · 196 words
+- [N.J.S.A. 40A:2-51.3. Issuance of refunding bonds by local government entity for certain ERI liabilities](40a-2/40A-2-51.3.md) · 171 words
+- [N.J.S.A. 40A:2-52. Authorization of refunding bonds](40a-2/40A-2-52.md) · 99 words
+- [N.J.S.A. 40A:2-53. Contents of refunding bond ordinance](40a-2/40A-2-53.md) · 347 words
+- [N.J.S.A. 40A:2-54. Special refunding program](40a-2/40A-2-54.md) · 258 words
+- [N.J.S.A. 40A:2-55. Filing and effective date of refunding bond ordinance](40a-2/40A-2-55.md) · 174 words
+- [N.J.S.A. 40A:2-56. Powers of local government board](40a-2/40A-2-56.md) · 103 words
+- [N.J.S.A. 40A:2-57. Standards for action by local government board](40a-2/40A-2-57.md) · 138 words
+- [N.J.S.A. 40A:2-58. Details of refunding bonds](40a-2/40A-2-58.md) · 144 words
+- [N.J.S.A. 40A:2-59. Sale of refunding bonds](40a-2/40A-2-59.md) · 230 words
+- [N.J.S.A. 40A:2-60. Sinking or reserve fund; disposition; deposits; investment](40a-2/40A-2-60.md) · 285 words
+- [N.J.S.A. 40A:2-61. Validity of obligations](40a-2/40A-2-61.md) · 132 words
+- [N.J.S.A. 40A:2-62. Debt service reserve fund](40a-2/40A-2-62.md) · 111 words
+- [N.J.S.A. 40A:2-63. Application of chapter](40a-2/40A-2-63.md) · 168 words
+- [N.J.S.A. 40A:2-64. Effect of amendatory act upon bond ordinance and bonds or notes authorized thereunder](40a-2/40A-2-64.md) · 74 words
+
+## Local Budget Law
+
+- [N.J.S.A. 40A:4-1. Short title](40a-4/40A-4-1.md) · 11 words
+- [N.J.S.A. 40A:4-2. Definitions](40a-4/40A-4-2.md) · 151 words
+- [N.J.S.A. 40A:4-3. Annual budget](40a-4/40A-4-3.md) · 33 words
+- [N.J.S.A. 40A:4-3.1. Municipalities, operation under State, calendar fiscal year](40a-4/40A-4-3.1.md) · 438 words
+- [N.J.S.A. 40A:4-3.2. Adoption of State, calendar fiscal year by ordinance](40a-4/40A-4-3.2.md) · 431 words
+- [N.J.S.A. 40A:4-3.3. Assistance provided to municipalities in which fiscal year has been changed](40a-4/40A-4-3.3.md) · 535 words
+- [N.J.S.A. 40A:4-3.4. Report to Legislature on which municipalities have adopted State fiscal year](40a-4/40A-4-3.4.md) · 389 words
+- [N.J.S.A. 40A:4-3.5. Actions by director](40a-4/40A-4-3.5.md) · 40 words
+- [N.J.S.A. 40A:4-4. Procedures for adoption of budget](40a-4/40A-4-4.md) · 51 words
+- [N.J.S.A. 40A:4-5. Introduction and approval of annual budget](40a-4/40A-4-5.md) · 240 words
+- [N.J.S.A. 40A:4-5.1. Local budget date extension](40a-4/40A-4-5.1.md) · 212 words
+- [N.J.S.A. 40A:4-6. Advertisement of budget](40a-4/40A-4-6.md) · 126 words
+- [N.J.S.A. 40A:4-6.1. Satisfaction of advertisement of budget requirements](40a-4/40A-4-6.1.md) · 270 words
+- [N.J.S.A. 40A:4-7. Time of public hearing](40a-4/40A-4-7.md) · 65 words
+- [N.J.S.A. 40A:4-8. Public hearing; time and place](40a-4/40A-4-8.md) · 172 words
+- [N.J.S.A. 40A:4-9. Amendments to budget](40a-4/40A-4-9.md) · 371 words
+- [N.J.S.A. 40A:4-10. Adoption of budget; public inspection](40a-4/40A-4-10.md) · 491 words
+- [N.J.S.A. 40A:4-11. Budget to be transmitted to county board](40a-4/40A-4-11.md) · 32 words
+- [N.J.S.A. 40A:4-12. Amount to be raised by taxation for local purposes](40a-4/40A-4-12.md) · 86 words
+- [N.J.S.A. 40A:4-12.1. Certification of preliminary municipal tax levy under State fiscal year](40a-4/40A-4-12.1.md) · 214 words
+- [N.J.S.A. 40A:4-13. Inclusion of amount required for school purposes](40a-4/40A-4-13.md) · 95 words
+- [N.J.S.A. 40A:4-14. School items; separate certification](40a-4/40A-4-14.md) · 166 words
+- [N.J.S.A. 40A:4-15. Late approval of budget](40a-4/40A-4-15.md) · 69 words
+- [N.J.S.A. 40A:4-16. County board to advise director of failure to receive budget](40a-4/40A-4-16.md) · 92 words
+- [N.J.S.A. 40A:4-17. Director's certificate to the county board](40a-4/40A-4-17.md) · 284 words
+- [N.J.S.A. 40A:4-18. Table of aggregates for late budgets](40a-4/40A-4-18.md) · 233 words
+- [N.J.S.A. 40A:4-19. Temporary appropriations](40a-4/40A-4-19.md) · 221 words
+- [N.J.S.A. 40A:4-19.1. Appropriation to provide for extended time period where budget dates have been extended](40a-4/40A-4-19.1.md) · 62 words
+- [N.J.S.A. 40A:4-20. Emergency temporary appropriations](40a-4/40A-4-20.md) · 157 words
+- [N.J.S.A. 40A:4-21. Separate sections required](40a-4/40A-4-21.md) · 29 words
+- [N.J.S.A. 40A:4-22. Form and content of current budget](40a-4/40A-4-22.md) · 119 words
+- [N.J.S.A. 40A:4-22.1. "State-funded social service programs"; county trust fund; disbursement; annual budget message](40a-4/40A-4-22.1.md) · 191 words
+- [N.J.S.A. 40A:4-22.2. "Attorney Identification Card Program."](40a-4/40A-4-22.2.md) · 64 words
+- [N.J.S.A. 40A:4-23. Arrangement of revenues; current fund](40a-4/40A-4-23.md) · 101 words
+- [N.J.S.A. 40A:4-24. Surplus](40a-4/40A-4-24.md) · 75 words
+- [N.J.S.A. 40A:4-25. Miscellaneous revenues](40a-4/40A-4-25.md) · 76 words
+- [N.J.S.A. 40A:4-25.1. Use of library monies transferred to municipality](40a-4/40A-4-25.1.md) · 152 words
+- [N.J.S.A. 40A:4-26. Miscellaneous, anticipated revenues](40a-4/40A-4-26.md) · 205 words
+- [N.J.S.A. 40A:4-27. Miscellaneous revenues; sale of property](40a-4/40A-4-27.md) · 59 words
+- [N.J.S.A. 40A:4-27.1. Anticipation in budget](40a-4/40A-4-27.1.md) · 33 words
+- [N.J.S.A. 40A:4-27.2. Municipal "cap" exemption](40a-4/40A-4-27.2.md) · 33 words
+- [N.J.S.A. 40A:4-27.3. Distribution of certain municipal revenues to real property taxpayers; definitions](40a-4/40A-4-27.3.md) · 317 words
+- [N.J.S.A. 40A:4-28. Miscellaneous revenues; sinking fund surplus](40a-4/40A-4-28.md) · 70 words
+- [N.J.S.A. 40A:4-29. Receipts from delinquent taxes](40a-4/40A-4-29.md) · 196 words
+- [N.J.S.A. 40A:4-30. Amount to be raised by taxes to support municipal budget](40a-4/40A-4-30.md) · 101 words
+- [N.J.S.A. 40A:4-31. Arrangement of appropriations](40a-4/40A-4-31.md) · 62 words
+- [N.J.S.A. 40A:4-32. Separate items of appropriations](40a-4/40A-4-32.md) · 102 words
+- [N.J.S.A. 40A:4-33. Operation of utility or enterprise](40a-4/40A-4-33.md) · 136 words
+- [N.J.S.A. 40A:4-34. Appropriations for utility or enterprise](40a-4/40A-4-34.md) · 47 words
+- [N.J.S.A. 40A:4-35. Utility operations; surplus; deficit](40a-4/40A-4-35.md) · 179 words
+- [N.J.S.A. 40A:4-35.1. Transfer of surplus revenue](40a-4/40A-4-35.1.md) · 112 words
+- [N.J.S.A. 40A:4-35.2. Periodic study of adequacy, reasonableness of certain charges for water system](40a-4/40A-4-35.2.md) · 284 words
+- [N.J.S.A. 40A:4-36. Dedicated revenues; general definition](40a-4/40A-4-36.md) · 140 words
+- [N.J.S.A. 40A:4-37. Dedicated assessment budget](40a-4/40A-4-37.md) · 101 words
+- [N.J.S.A. 40A:4-38. Appropriation in dedicated assessment budget](40a-4/40A-4-38.md) · 24 words
+- [N.J.S.A. 40A:4-39. Anticipation of dedicated revenues](40a-4/40A-4-39.md) · 347 words
+- [N.J.S.A. 40A:4-40. Reserve for uncollected taxes; appropriation](40a-4/40A-4-40.md) · 218 words
+- [N.J.S.A. 40A:4-40.1. Reduction of reserve for uncollected taxes by sale of total property tax levy](40a-4/40A-4-40.1.md) · 242 words
+- [N.J.S.A. 40A:4-40.2. Reduction of reserve for uncollected taxes by deduction of receipts for sale of unpaid taxes, liens](40a-4/40A-4-40.2.md) · 111 words
+- [N.J.S.A. 40A:4-40.3. Fiscal analysis prior to sale of total property tax levy](40a-4/40A-4-40.3.md) · 166 words
+- [N.J.S.A. 40A:4-41. Computation of reserve for uncollected taxes](40a-4/40A-4-41.md) · 424 words
+- [N.J.S.A. 40A:4-42. Required appropriation for cash deficit](40a-4/40A-4-42.md) · 72 words
+- [N.J.S.A. 40A:4-43. Capital budgets; definition](40a-4/40A-4-43.md) · 187 words
+- [N.J.S.A. 40A:4-44. Form, arrangement and detail of capital budgets](40a-4/40A-4-44.md) · 220 words
+- [N.J.S.A. 40A:4-45. Separate capital budgets](40a-4/40A-4-45.md) · 122 words
+- [N.J.S.A. 40A:4-45.1. Legislative policy](40a-4/40A-4-45.1.md) · 103 words
+- [N.J.S.A. 40A:4-45.1a. "Cost-of-living adjustment" defined](40a-4/40A-4-45.1a.md) · 110 words
+- [N.J.S.A. 40A:4-45.2. Limitation on increase of appropriations](40a-4/40A-4-45.2.md) · 485 words
+- [N.J.S.A. 40A:4-45.2b. Deduction from county appropriation for services assumed by State](40a-4/40A-4-45.2b.md) · 79 words
+- [N.J.S.A. 40A:4-45.3. Municipalities; budget limitation exceptions](40a-4/40A-4-45.3.md) · 1,601 words
+- [N.J.S.A. 40A:4-45.3a. Referendum; when held, applicability](40a-4/40A-4-45.3a.md) · 167 words
+- [N.J.S.A. 40A:4-45.3a1. Provision of polling places; election worker compensation](40a-4/40A-4-45.3a1.md) · 82 words
+- [N.J.S.A. 40A:4-45.3b. Proceeds of sale of municipal assets for immediately preceding year as exceptions](40a-4/40A-4-45.3b.md) · 154 words
+- [N.J.S.A. 40A:4-45.3d. Local Finance Board authorized to grant additional exceptions](40a-4/40A-4-45.3d.md) · 85 words
+- [N.J.S.A. 40A:4-45.3e. Additional exceptions to limits on increases to certain appropriations of local units](40a-4/40A-4-45.3e.md) · 179 words
+- [N.J.S.A. 40A:4-45.4. Limitation on increase in county tax levies over previous year; exceptions](40a-4/40A-4-45.4.md) · 1,140 words
+- [N.J.S.A. 40A:4-45.4a. Transfer of funds authorized by s. 40A:4-58 from appropriation not subject to limitation to appropriation subject to limitation; prohibition](40a-4/40A-4-45.4a.md) · 45 words
+- [N.J.S.A. 40A:4-45.4b. Budget cap exception for solid waste reclamation utility](40a-4/40A-4-45.4b.md) · 51 words
+- [N.J.S.A. 40A:4-45.12. Annual variable percentage limitation on increases in expenditures](40a-4/40A-4-45.12.md) · 176 words
+- [N.J.S.A. 40A:4-45.13. Assumed service or function by county or municipality; addition to final appropriation](40a-4/40A-4-45.13.md) · 393 words
+- [N.J.S.A. 40A:4-45.14. Permissible increase in appropriations](40a-4/40A-4-45.14.md) · 536 words
+- [N.J.S.A. 40A:4-45.15a. Municipality permitted certain final appropriations](40a-4/40A-4-45.15a.md) · 142 words
+- [N.J.S.A. 40A:4-45.15b. County permitted certain final appropriations, county tax levy](40a-4/40A-4-45.15b.md) · 233 words
+- [N.J.S.A. 40A:4-45.15c. Amount of difference, certain; available for appropriation](40a-4/40A-4-45.15c.md) · 52 words
+- [N.J.S.A. 40A:4-45.16. Referendum; increase in final appropriations](40a-4/40A-4-45.16.md) · 175 words
+- [N.J.S.A. 40A:4-45.19. Increases in final appropriations or tax levies in years in which new service or program is funded; explanatory statement on ballot concerning amount of appropriation](40a-4/40A-4-45.19.md) · 449 words
+- [N.J.S.A. 40A:4-45.38. Transfer of funds from appropriation subject to limitation](40a-4/40A-4-45.38.md) · 85 words
+- [N.J.S.A. 40A:4-45.39. Reduction for unrealized municipal revenues](40a-4/40A-4-45.39.md) · 53 words
+- [N.J.S.A. 40A:4-45.40. Transfer of services, deduction from county appropriation](40a-4/40A-4-45.40.md) · 81 words
+- [N.J.S.A. 40A:4-45.41. Appropriation included in spending limitation](40a-4/40A-4-45.41.md) · 38 words
+- [N.J.S.A. 40A:4-45.42. Annual report to Governor, Legislature](40a-4/40A-4-45.42.md) · 49 words
+- [N.J.S.A. 40A:4-45.43. Exemption on limits on increases for certain appropriations for pension contributions](40a-4/40A-4-45.43.md) · 136 words
+- [N.J.S.A. 40A:4-45.43a. Additional exceptions to limits on increases to appropriations](40a-4/40A-4-45.43a.md) · 157 words
+- [N.J.S.A. 40A:4-45.44. Definitions relative to property tax levy cap concerning local units](40a-4/40A-4-45.44.md) · 266 words
+- [N.J.S.A. 40A:4-45.45. Cap on calculation of adjusted tax levy by local unit; exclusions](40a-4/40A-4-45.45.md) · 480 words
+- [N.J.S.A. 40A:4-45.45a. Amounts raised to pay recycling tax treated as exclusion for calculation of adjusted tax levy](40a-4/40A-4-45.45a.md) · 50 words
+- [N.J.S.A. 40A:4-45.45b. Parts of budget request; exemptions](40a-4/40A-4-45.45b.md) · 305 words
+- [N.J.S.A. 40A:4-45.45c. Rules, regulations](40a-4/40A-4-45.45c.md) · 43 words
+- [N.J.S.A. 40A:4-45.46. Public question submitted for approval to raise taxes above the limitation allowable](40a-4/40A-4-45.46.md) · 460 words
+- [N.J.S.A. 40A:4-45.47. Actions taken by director](40a-4/40A-4-45.47.md) · 111 words
+- [N.J.S.A. 40A:4-46. Emergency appropriations](40a-4/40A-4-46.md) · 76 words
+- [N.J.S.A. 40A:4-47. Emergency appropriations provided for in next budget](40a-4/40A-4-47.md) · 68 words
+- [N.J.S.A. 40A:4-48. Emergency appropriations not exceeding, with other appropriations, 3% of the operating appropriations](40a-4/40A-4-48.md) · 108 words
+- [N.J.S.A. 40A:4-49. Emergency appropriations exceeding, with other appropriations, 3% of the operating appropriations](40a-4/40A-4-49.md) · 169 words
+- [N.J.S.A. 40A:4-50. Emergencies financed from surplus](40a-4/40A-4-50.md) · 32 words
+- [N.J.S.A. 40A:4-51. Emergency notes authorized](40a-4/40A-4-51.md) · 101 words
+- [N.J.S.A. 40A:4-52. Conclusiveness of emergency appropriations upon affidavit of finance officer](40a-4/40A-4-52.md) · 132 words
+- [N.J.S.A. 40A:4-53. Special emergency appropriations](40a-4/40A-4-53.md) · 834 words
+- [N.J.S.A. 40A:4-54. Authorization of special emergency appropriations](40a-4/40A-4-54.md) · 112 words
+- [N.J.S.A. 40A:4-54.1. Emergency funding for certain employee group insurance programs](40a-4/40A-4-54.1.md) · 146 words
+- [N.J.S.A. 40A:4-54.2. Certified copy of resolution, submission](40a-4/40A-4-54.2.md) · 94 words
+- [N.J.S.A. 40A:4-54.3. Notice provided to members](40a-4/40A-4-54.3.md) · 136 words
+- [N.J.S.A. 40A:4-55. Special emergency notes](40a-4/40A-4-55.md) · 745 words
+- [N.J.S.A. 40A:4-55.1. Special emergency appropriations; adoption of ordinance](40a-4/40A-4-55.1.md) · 33 words
+- [N.J.S.A. 40A:4-55.2. Financing appropriation](40a-4/40A-4-55.2.md) · 23 words
+- [N.J.S.A. 40A:4-55.3. Manner of financing appropriation from surplus funds](40a-4/40A-4-55.3.md) · 32 words
+- [N.J.S.A. 40A:4-55.4. Manner of financing appropriation by borrowing money](40a-4/40A-4-55.4.md) · 135 words
+- [N.J.S.A. 40A:4-55.5. Approval and filing of ordinance or resolution](40a-4/40A-4-55.5.md) · 47 words
+- [N.J.S.A. 40A:4-55.6. Rules and regulations; proof of emergency and need for appropriation](40a-4/40A-4-55.6.md) · 49 words
+- [N.J.S.A. 40A:4-55.7. Effect of revision of Title 40](40a-4/40A-4-55.7.md) · 20 words
+- [N.J.S.A. 40A:4-55.8. County colleges; special emergency appropriation; resolution; contents](40a-4/40A-4-55.8.md) · 142 words
+- [N.J.S.A. 40A:4-55.9. Financing; reduction of appropriation; resolution](40a-4/40A-4-55.9.md) · 70 words
+- [N.J.S.A. 40A:4-55.10. Exclusion from next succeeding budget; limitation on period of appropriation](40a-4/40A-4-55.10.md) · 35 words
+- [N.J.S.A. 40A:4-55.11. Filing certified copies of resolution; disposition by commissioner of education](40a-4/40A-4-55.11.md) · 46 words
+- [N.J.S.A. 40A:4-55.12. Applicability of provisions relating to tax anticipation notes](40a-4/40A-4-55.12.md) · 35 words
+- [N.J.S.A. 40A:4-55.13. Public exigency caused by civil disturbances; special emergency appropriation; resolution](40a-4/40A-4-55.13.md) · 27 words
+- [N.J.S.A. 40A:4-55.14. Financing; surplus funds; borrowing](40a-4/40A-4-55.14.md) · 24 words
+- [N.J.S.A. 40A:4-55.15. Surplus funds; inclusion in annual budget](40a-4/40A-4-55.15.md) · 33 words
+- [N.J.S.A. 40A:4-55.16. Borrowing money; resolution](40a-4/40A-4-55.16.md) · 113 words
+- [N.J.S.A. 40A:4-55.17. Applicability of tax anticipation notes provisions to special emergency notes; filing resolution](40a-4/40A-4-55.17.md) · 49 words
+- [N.J.S.A. 40A:4-55.18. Distressed municipality defined](40a-4/40A-4-55.18.md) · 42 words
+- [N.J.S.A. 40A:4-55.19. Judgments; payment; appropriation; resolution; notes; conditions](40a-4/40A-4-55.19.md) · 135 words
+- [N.J.S.A. 40A:4-55.20. Approval of resolution](40a-4/40A-4-55.20.md) · 25 words
+- [N.J.S.A. 40A:4-55.21. Powers and obligations of municipality; ad valorem taxes; levy](40a-4/40A-4-55.21.md) · 60 words
+- [N.J.S.A. 40A:4-56. Contracts of special or technical nature](40a-4/40A-4-56.md) · 85 words
+- [N.J.S.A. 40A:4-57. Expenditures void without appropriations](40a-4/40A-4-57.md) · 297 words
+- [N.J.S.A. 40A:4-58. Appropriation transfers during last 2 months of fiscal year](40a-4/40A-4-58.md) · 149 words
+- [N.J.S.A. 40A:4-59. Appropriation transfers during first 3 months of succeeding year](40a-4/40A-4-59.md) · 153 words
+- [N.J.S.A. 40A:4-60. Unexpended balances canceled by resolution](40a-4/40A-4-60.md) · 80 words
+- [N.J.S.A. 40A:4-61. Assessment revenue fund](40a-4/40A-4-61.md) · 89 words
+- [N.J.S.A. 40A:4-62. Public utility funds](40a-4/40A-4-62.md) · 92 words
+- [N.J.S.A. 40A:4-62.1. Storm recovery reserves; permitted, rules, regulations](40a-4/40A-4-62.1.md) · 201 words
+- [N.J.S.A. 40A:4-62.2. Establishment of mosquito control reserve fund](40a-4/40A-4-62.2.md) · 104 words
+- [N.J.S.A. 40A:4-63. Money in separate funds treated as trust funds](40a-4/40A-4-63.md) · 53 words
+- [N.J.S.A. 40A:4-64. Tax anticipation notes](40a-4/40A-4-64.md) · 61 words
+- [N.J.S.A. 40A:4-65. Application of proceeds](40a-4/40A-4-65.md) · 61 words
+- [N.J.S.A. 40A:4-66. Limitation of amount](40a-4/40A-4-66.md) · 210 words
+- [N.J.S.A. 40A:4-67. Limitation of maturity and renewals](40a-4/40A-4-67.md) · 53 words
+- [N.J.S.A. 40A:4-68. Interest rate](40a-4/40A-4-68.md) · 14 words
+- [N.J.S.A. 40A:4-69. Form, registration and redemption](40a-4/40A-4-69.md) · 41 words
+- [N.J.S.A. 40A:4-70. Recital of borrowing power; authorization](40a-4/40A-4-70.md) · 165 words
+- [N.J.S.A. 40A:4-71. Execution of notes or coupons](40a-4/40A-4-71.md) · 68 words
+- [N.J.S.A. 40A:4-72. Sale and report of sale](40a-4/40A-4-72.md) · 98 words
+- [N.J.S.A. 40A:4-73. Conclusive presumption of validity of proceedings and notes](40a-4/40A-4-73.md) · 120 words
+- [N.J.S.A. 40A:4-74. Utility anticipation notes](40a-4/40A-4-74.md) · 157 words
+- [N.J.S.A. 40A:4-75. Liability on notes](40a-4/40A-4-75.md) · 63 words
+- [N.J.S.A. 40A:4-76. Examination of budget](40a-4/40A-4-76.md) · 89 words
+- [N.J.S.A. 40A:4-77. Scope of examination](40a-4/40A-4-77.md) · 70 words
+- [N.J.S.A. 40A:4-78. Approval of budget, exemptions](40a-4/40A-4-78.md) · 542 words
+- [N.J.S.A. 40A:4-79. Certification of director](40a-4/40A-4-79.md) · 43 words
+- [N.J.S.A. 40A:4-80. Action on disapproved budget](40a-4/40A-4-80.md) · 70 words
+- [N.J.S.A. 40A:4-81. Amendment of disapproved budget](40a-4/40A-4-81.md) · 65 words
+- [N.J.S.A. 40A:4-82. Judicial review of local government board's determination](40a-4/40A-4-82.md) · 79 words
+- [N.J.S.A. 40A:4-83. Regulations by the local government board and director](40a-4/40A-4-83.md) · 48 words
+- [N.J.S.A. 40A:4-84. Orders of director binding](40a-4/40A-4-84.md) · 126 words
+- [N.J.S.A. 40A:4-85. Power to change title or text of appropriation](40a-4/40A-4-85.md) · 90 words
+- [N.J.S.A. 40A:4-86. Correction of revenue item](40a-4/40A-4-86.md) · 77 words
+- [N.J.S.A. 40A:4-87. Special items of revenue and appropriations](40a-4/40A-4-87.md) · 261 words
+- [N.J.S.A. 40A:4-88. Filing of amendment, correction in local budget](40a-4/40A-4-88.md) · 90 words
+- [N.J.S.A. 40A:4-89. Issuance of notes](40a-4/40A-4-89.md) · 85 words
+
+## Local Fiscal Affairs Law
+
+- [N.J.S.A. 40A:5-1. Short title](40a-5/40A-5-1.md) · 16 words
+- [N.J.S.A. 40A:5-2. Definitions](40a-5/40A-5-2.md) · 312 words
+- [N.J.S.A. 40A:5-3. Fiscal year](40a-5/40A-5-3.md) · 31 words
+- [N.J.S.A. 40A:5-4. Annual audit required; extensions](40a-5/40A-5-4.md) · 348 words
+- [N.J.S.A. 40A:5-5. Scope of audit](40a-5/40A-5-5.md) · 82 words
+- [N.J.S.A. 40A:5-6. Report of audit](40a-5/40A-5-6.md) · 39 words
+- [N.J.S.A. 40A:5-7. Publication of report and recommendations](40a-5/40A-5-7.md) · 131 words
+- [N.J.S.A. 40A:5-8. Audit by director](40a-5/40A-5-8.md) · 171 words
+- [N.J.S.A. 40A:5-9. Audit by registered municipal accountant](40a-5/40A-5-9.md) · 149 words
+- [N.J.S.A. 40A:5-10. Revocation or cancellation of license](40a-5/40A-5-10.md) · 156 words
+- [N.J.S.A. 40A:5-11. Advertising for bids unnecessary](40a-5/40A-5-11.md) · 19 words
+- [N.J.S.A. 40A:5-12. Annual financial statement and reports of local unit](40a-5/40A-5-12.md) · 198 words
+- [N.J.S.A. 40A:5-13. Annual financial statements by boards, committees and commissions of a local unit](40a-5/40A-5-13.md) · 81 words
+- [N.J.S.A. 40A:5-14. Adoption of cash management plan](40a-5/40A-5-14.md) · 908 words
+- [N.J.S.A. 40A:5-14.1. Rules and regulations](40a-5/40A-5-14.1.md) · 56 words
+- [N.J.S.A. 40A:5-14.2. Findings, declarations relative to investment of certain municipal funds](40a-5/40A-5-14.2.md) · 238 words
+- [N.J.S.A. 40A:5-14.3. Plan for conducting certain transactions involving real property in certain municipalities](40a-5/40A-5-14.3.md) · 620 words
+- [N.J.S.A. 40A:5-14.4. Application for approval of plan relative to disposition of certain assets](40a-5/40A-5-14.4.md) · 284 words
+- [N.J.S.A. 40A:5-14.5. Dedicated trust fund, investment oversight board](40a-5/40A-5-14.5.md) · 736 words
+- [N.J.S.A. 40A:5-14.6. Duties of investment oversight board](40a-5/40A-5-14.6.md) · 431 words
+- [N.J.S.A. 40A:5-14.7. Responsibilities of investment oversight board relative to reports](40a-5/40A-5-14.7.md) · 151 words
+- [N.J.S.A. 40A:5-14.8. Annual audit of dedicated trust funds](40a-5/40A-5-14.8.md) · 154 words
+- [N.J.S.A. 40A:5-14.9. Rules, regulations](40a-5/40A-5-14.9.md) · 54 words
+- [N.J.S.A. 40A:5-14.10. Effective date](40a-5/40A-5-14.10.md) · 35 words
+- [N.J.S.A. 40A:5-15. Deposit of funds paid to the local unit](40a-5/40A-5-15.md) · 93 words
+- [N.J.S.A. 40A:5-15.1. Securities which may be purchased by local units](40a-5/40A-5-15.1.md) · 1,247 words
+- [N.J.S.A. 40A:5-15.2. Record and report of securities received](40a-5/40A-5-15.2.md) · 111 words
+- [N.J.S.A. 40A:5-15.3. Securities of local unit purchased by it not to be canceled; sale thereafter](40a-5/40A-5-15.3.md) · 35 words
+- [N.J.S.A. 40A:5-16. - Local unit, requirements for paying out moneys](40a-5/40A-5-16.md) · 454 words
+- [N.J.S.A. 40A:5-16.1. Advances for expenses of authorized official travel; resolution; verification; repayment of excess](40a-5/40A-5-16.1.md) · 102 words
+- [N.J.S.A. 40A:5-16.2. Payment of advance to nonprofit organization or agency with which local unit has service contract; resolution; conditions](40a-5/40A-5-16.2.md) · 237 words
+- [N.J.S.A. 40A:5-16.3. Payment in advance](40a-5/40A-5-16.3.md) · 61 words
+- [N.J.S.A. 40A:5-16.4. Issuance, acceptance of purchase order for license or permit fee](40a-5/40A-5-16.4.md) · 141 words
+- [N.J.S.A. 40A:5-16.5. Certain government entities authorized to adopt policies for payment of claims electronically; definitions](40a-5/40A-5-16.5.md) · 433 words
+- [N.J.S.A. 40A:5-17. Approval and payment of claims and required general books of account](40a-5/40A-5-17.md) · 543 words
+- [N.J.S.A. 40A:5-17.1. Refund, delinquency of less than $10.00](40a-5/40A-5-17.1.md) · 117 words
+- [N.J.S.A. 40A:5-18. Public recording of approved claims](40a-5/40A-5-18.md) · 38 words
+- [N.J.S.A. 40A:5-19. Payment of salaries and wages](40a-5/40A-5-19.md) · 76 words
+- [N.J.S.A. 40A:5-20. Officers to deliver funds and records when term expires](40a-5/40A-5-20.md) · 135 words
+- [N.J.S.A. 40A:5-21. Petty cash fund of local unit](40a-5/40A-5-21.md) · 50 words
+- [N.J.S.A. 40A:5-22. Investigation of expenditures of local unit](40a-5/40A-5-22.md) · 138 words
+- [N.J.S.A. 40A:5-23. Costs, taxation and payment bond](40a-5/40A-5-23.md) · 58 words
+- [N.J.S.A. 40A:5-24. Filing and publication of report of investigation](40a-5/40A-5-24.md) · 48 words
+- [N.J.S.A. 40A:5-25. Attorney of local unit may appear on its behalf](40a-5/40A-5-25.md) · 83 words
+- [N.J.S.A. 40A:5-26. Subpoenas and testimony of witnesses](40a-5/40A-5-26.md) · 116 words
+- [N.J.S.A. 40A:5-27. Witness fees and mileage taxed as costs](40a-5/40A-5-27.md) · 22 words
+- [N.J.S.A. 40A:5-28. Duty of officers and employees of local unit](40a-5/40A-5-28.md) · 65 words
+- [N.J.S.A. 40A:5-29. Acceptance of bequests, legacies, gifts](40a-5/40A-5-29.md) · 69 words
+- [N.J.S.A. 40A:5-30. Acceptance of Federal grants](40a-5/40A-5-30.md) · 108 words
+- [N.J.S.A. 40A:5-30.1. Findings, declarations relative to the "1033 program."](40a-5/40A-5-30.1.md) · 476 words
+- [N.J.S.A. 40A:5-30.2. Approval of application for enrollment in program](40a-5/40A-5-30.2.md) · 159 words
+- [N.J.S.A. 40A:5-31. Award programs for local units](40a-5/40A-5-31.md) · 390 words
+- [N.J.S.A. 40A:5-32. Reimbursement](40a-5/40A-5-32.md) · 86 words
+- [N.J.S.A. 40A:5-33. Oath taken before assuming office](40a-5/40A-5-33.md) · 83 words
+- [N.J.S.A. 40A:5-34. Bonds of officials and employees](40a-5/40A-5-34.md) · 202 words
+- [N.J.S.A. 40A:5-34.1. Blanket bond coverage provided for certain local officers, employees; evidence](40a-5/40A-5-34.1.md) · 401 words
+- [N.J.S.A. 40A:5-35. Recording of bonds](40a-5/40A-5-35.md) · 65 words
+- [N.J.S.A. 40A:5-36. Protection to be afforded by bond](40a-5/40A-5-36.md) · 104 words
+- [N.J.S.A. 40A:5-37. Condition of bond broken](40a-5/40A-5-37.md) · 89 words
+- [N.J.S.A. 40A:5-38. Rules and regulations](40a-5/40A-5-38.md) · 79 words
+- [N.J.S.A. 40A:5-39. Fixing of bond in excess of minimum amount](40a-5/40A-5-39.md) · 44 words
+- [N.J.S.A. 40A:5-41. Classification system for purpose of determining amount of bond; minimum amount](40a-5/40A-5-41.md) · 130 words
+- [N.J.S.A. 40A:5-42. Purchase and retirement of outstanding bonds; procedure; duties of Local Finance Board](40a-5/40A-5-42.md) · 466 words
+- [N.J.S.A. 40A:5-43. Short title](40a-5/40A-5-43.md) · 17 words
+- [N.J.S.A. 40A:5-44. Definitions relative to card or other electronic based payments](40a-5/40A-5-44.md) · 576 words
+- [N.J.S.A. 40A:5-45. Electronic payment systems established by resolution of governing body](40a-5/40A-5-45.md) · 135 words
+- [N.J.S.A. 40A:5-46. Service charges; collection, assessment](40a-5/40A-5-46.md) · 56 words
+- [N.J.S.A. 40A:5-47. Rules, regulations](40a-5/40A-5-47.md) · 42 words
+- [N.J.S.A. 40A:5-48. "User-friendly," plain language budget summary forms](40a-5/40A-5-48.md) · 332 words
+- [N.J.S.A. 40A:5-49. Public meeting when resolution proposed to establish, modify employee compensation](40a-5/40A-5-49.md) · 450 words
+- [N.J.S.A. 40A:5-50. Rules, regulations](40a-5/40A-5-50.md) · 91 words
+
+## Local Government Ethics Law
+
+- [N.J.S.A. 40A:9-22.1. Short title](40a-9/40A-9-22.1.md) · 15 words
+- [N.J.S.A. 40A:9-22.2. Findings, declarations](40a-9/40A-9-22.2.md) · 176 words
+- [N.J.S.A. 40A:9-22.3. Definitions](40a-9/40A-9-22.3.md) · 422 words
+- [N.J.S.A. 40A:9-22.4. Local Finance Board to have jurisdiction](40a-9/40A-9-22.4.md) · 212 words
+- [N.J.S.A. 40A:9-22.5. Provisions requiring compliance by local government officers, employees](40a-9/40A-9-22.5.md) · 772 words
+- [N.J.S.A. 40A:9-22.6. Annual financial disclosure statement](40a-9/40A-9-22.6.md) · 594 words
+- [N.J.S.A. 40A:9-22.7. Powers of Local Finance Board](40a-9/40A-9-22.7.md) · 210 words
+- [N.J.S.A. 40A:9-22.8. Request for advisory opinion from Local Finance Board](40a-9/40A-9-22.8.md) · 108 words
+- [N.J.S.A. 40A:9-22.9. Response by Local Finance Board to written complaint](40a-9/40A-9-22.9.md) · 363 words
+- [N.J.S.A. 40A:9-22.10. Violations, penalties](40a-9/40A-9-22.10.md) · 226 words
+- [N.J.S.A. 40A:9-22.11. Disciplinary actions against officer, employee found guilty of violation](40a-9/40A-9-22.11.md) · 131 words
+- [N.J.S.A. 40A:9-22.12. Conducting of hearings](40a-9/40A-9-22.12.md) · 43 words
+- [N.J.S.A. 40A:9-22.13. Establishment of county ethics board](40a-9/40A-9-22.13.md) · 263 words
+- [N.J.S.A. 40A:9-22.14. Provision of offices to county ethics board](40a-9/40A-9-22.14.md) · 120 words
+- [N.J.S.A. 40A:9-22.15. County code of ethics established](40a-9/40A-9-22.15.md) · 392 words
+- [N.J.S.A. 40A:9-22.16. Powers of county ethics board](40a-9/40A-9-22.16.md) · 236 words
+- [N.J.S.A. 40A:9-22.17. Request for advisory opinion from county ethics board](40a-9/40A-9-22.17.md) · 110 words
+- [N.J.S.A. 40A:9-22.18. Response by county ethics board to written complaint](40a-9/40A-9-22.18.md) · 378 words
+- [N.J.S.A. 40A:9-22.19. Establishment of municipal ethics board](40a-9/40A-9-22.19.md) · 233 words
+- [N.J.S.A. 40A:9-22.20. Provision of offices to municipal ethics board](40a-9/40A-9-22.20.md) · 120 words
+- [N.J.S.A. 40A:9-22.21. Municipal code of ethics established](40a-9/40A-9-22.21.md) · 393 words
+- [N.J.S.A. 40A:9-22.22. Powers of municipal ethics board](40a-9/40A-9-22.22.md) · 236 words
+- [N.J.S.A. 40A:9-22.23. Request for advisory opinion from municipal ethics board](40a-9/40A-9-22.23.md) · 110 words
+- [N.J.S.A. 40A:9-22.24. Response by municipal ethics board to written complaint](40a-9/40A-9-22.24.md) · 377 words
+- [N.J.S.A. 40A:9-22.25. Written materials to be preserved for at least five years](40a-9/40A-9-22.25.md) · 51 words
+
+## Local Public Contracts Law
+
+- [N.J.S.A. 40A:11-1. Short title; citation](40a-11/40A-11-1.md) · 15 words
+- [N.J.S.A. 40A:11-2. Definitions](40a-11/40A-11-2.md) · 2,208 words
+- [N.J.S.A. 40A:11-2.1. Civil action brought on behalf of local contracting unit](40a-11/40A-11-2.1.md) · 202 words
+- [N.J.S.A. 40A:11-2.2. Local contracting unit, compliance; report of false certification](40a-11/40A-11-2.2.md) · 202 words
+- [N.J.S.A. 40A:11-3. Bid threshold; period of contracts](40a-11/40A-11-3.md) · 432 words
+- [N.J.S.A. 40A:11-4. Contracts required to be advertised, disqualification of bidder](40a-11/40A-11-4.md) · 673 words
+- [N.J.S.A. 40A:11-4.1. Purposes for which competitive contracting may be used by local units](40a-11/40A-11-4.1.md) · 450 words
+- [N.J.S.A. 40A:11-4.2. Term of contract; exceptions](40a-11/40A-11-4.2.md) · 39 words
+- [N.J.S.A. 40A:11-4.3. Competitive contracting process; resolution, administration](40a-11/40A-11-4.3.md) · 139 words
+- [N.J.S.A. 40A:11-4.4. Request for proposals; documentation; provisions](40a-11/40A-11-4.4.md) · 414 words
+- [N.J.S.A. 40A:11-4.5. Competitive contracting proposal solicitation](40a-11/40A-11-4.5.md) · 800 words
+- [N.J.S.A. 40A:11-4.6. Implementation of energy savings improvement program by contracting unit; definitions](40a-11/40A-11-4.6.md) · 3,453 words
+- [N.J.S.A. 40A:11-4.7. Short title](40a-11/40A-11-4.7.md) · 17 words
+- [N.J.S.A. 40A:11-4.8. Findings, declarations relative to electronic purchase of certain commodities](40a-11/40A-11-4.8.md) · 107 words
+- [N.J.S.A. 40A:11-4.9. Definitions relative to electronic purchase of certain commodities](40a-11/40A-11-4.9.md) · 291 words
+- [N.J.S.A. 40A:11-4.10. Authorization for local units to use electronic purchase of certain commodities](40a-11/40A-11-4.10.md) · 36 words
+- [N.J.S.A. 40A:11-4.11. Authorization for local unit, joint purchasing unit, or cooperative pricing system to use electronic purchase of certain commodities](40a-11/40A-11-4.11.md) · 143 words
+- [N.J.S.A. 40A:11-4.12. Rules, regulations](40a-11/40A-11-4.12.md) · 334 words
+- [N.J.S.A. 40A:11-4.14. Payment by card payment system or electronic funds transfer system](40a-11/40A-11-4.14.md) · 63 words
+- [N.J.S.A. 40A:11-5. Exceptions](40a-11/40A-11-5.md) · 2,590 words
+- [N.J.S.A. 40A:11-5.1. Authority of city of first class to contract for water supply, wastewater treatment services](40a-11/40A-11-5.1.md) · 385 words
+- [N.J.S.A. 40A:11-5.2. Applicability of C.40A:11-1 et seq. to certain contracts by city of first class](40a-11/40A-11-5.2.md) · 141 words
+- [N.J.S.A. 40A:11-6. Emergency contracts](40a-11/40A-11-6.md) · 313 words
+- [N.J.S.A. 40A:11-6.1. Award of contracts](40a-11/40A-11-6.1.md) · 307 words
+- [N.J.S.A. 40A:11-7. Contracts not to be divided](40a-11/40A-11-7.md) · 137 words
+- [N.J.S.A. 40A:11-7.1. Rules concerning determinations of aggregation](40a-11/40A-11-7.1.md) · 101 words
+- [N.J.S.A. 40A:11-8. Bids for provision or performance of goods or services](40a-11/40A-11-8.md) · 79 words
+- [N.J.S.A. 40A:11-9. Designation of purchasing agent; qualifications; certification](40a-11/40A-11-9.md) · 1,728 words
+- [N.J.S.A. 40A:11-9.1. List of sources for green product purchasing](40a-11/40A-11-9.1.md) · 78 words
+- [N.J.S.A. 40A:11-9a. Current purchasing agent, lower bid threshold](40a-11/40A-11-9a.md) · 82 words
+- [N.J.S.A. 40A:11-10. Joint agreements for provision and performance of goods and services; cooperative marketing; authorization](40a-11/40A-11-10.md) · 414 words
+- [N.J.S.A. 40A:11-11. Additional matters regarding contracts for the provision and performance of goods and services](40a-11/40A-11-11.md) · 675 words
+- [N.J.S.A. 40A:11-12. Contracting unit purchases through State agency; procedure](40a-11/40A-11-12.md) · 368 words
+- [N.J.S.A. 40A:11-12.7. Contracting unit may use electronic procurement processes](40a-11/40A-11-12.7.md) · 42 words
+- [N.J.S.A. 40A:11-13. Specifications](40a-11/40A-11-13.md) · 1,227 words
+- [N.J.S.A. 40A:11-13.1. Payment from bequest, legacy or gift; conditions](40a-11/40A-11-13.1.md) · 86 words
+- [N.J.S.A. 40A:11-13.2. Rejection of bids; reasons](40a-11/40A-11-13.2.md) · 119 words
+- [N.J.S.A. 40A:11-13a. Contracts, low-volume road, reclaimed asphalt pavement, maximum percentage, total pavement mixtures](40a-11/40A-11-13a.md) · 355 words
+- [N.J.S.A. 40A:11-13b. Online parking payment service fees](40a-11/40A-11-13b.md) · 60 words
+- [N.J.S.A. 40A:11-13c. Required use of unit concrete products that utilize carbon footprint-reducing technology](40a-11/40A-11-13c.md) · 744 words
+- [N.J.S.A. 40A:11-14. Form of contracts](40a-11/40A-11-14.md) · 60 words
+- [N.J.S.A. 40A:11-15. Duration of certain contracts](40a-11/40A-11-15.md) · 4,278 words
+- [N.J.S.A. 40A:11-15.1. Insurance contract to fund actuarial liability](40a-11/40A-11-15.1.md) · 84 words
+- [N.J.S.A. 40A:11-15.2. Contracts for purchase of electricity for new county correction facility](40a-11/40A-11-15.2.md) · 40 words
+- [N.J.S.A. 40A:11-15.3. Contract for marketing of recyclable materials](40a-11/40A-11-15.3.md) · 203 words
+- [N.J.S.A. 40A:11-16. Separate plans, specifications; contracts](40a-11/40A-11-16.md) · 808 words
+- [N.J.S.A. 40A:11-16.1. $100,000 contracts for improvements to real property; retainage, security](40a-11/40A-11-16.1.md) · 269 words
+- [N.J.S.A. 40A:11-16.2. Partial payments; deposit bonds](40a-11/40A-11-16.2.md) · 69 words
+- [N.J.S.A. 40A:11-16.3. Withholding of payments](40a-11/40A-11-16.3.md) · 191 words
+- [N.J.S.A. 40A:11-16.4. Partial payments for materials](40a-11/40A-11-16.4.md) · 95 words
+- [N.J.S.A. 40A:11-16.5. Renegotiation of contract to reflect increase in solid waste disposal costs](40a-11/40A-11-16.5.md) · 150 words
+- [N.J.S.A. 40A:11-16.6. Definitions relative to value engineering change orders; requirement for certain contracts](40a-11/40A-11-16.6.md) · 699 words
+- [N.J.S.A. 40A:11-16.7. Changed conditions clauses for certain local public contracts](40a-11/40A-11-16.7.md) · 1,527 words
+- [N.J.S.A. 40A:11-16.8. Rules, regulations](40a-11/40A-11-16.8.md) · 57 words
+- [N.J.S.A. 40A:11-17. Number of working days specified](40a-11/40A-11-17.md) · 85 words
+- [N.J.S.A. 40A:11-18. American goods and products to be used where possible](40a-11/40A-11-18.md) · 59 words
+- [N.J.S.A. 40A:11-19. Liquidated damages; void provisions as to contractor's remedies](40a-11/40A-11-19.md) · 149 words
+- [N.J.S.A. 40A:11-19.1. Payment of interest by contracting unit; definitions](40a-11/40A-11-19.1.md) · 308 words
+- [N.J.S.A. 40A:11-20. Certificate of bidder showing ability to perform contract](40a-11/40A-11-20.md) · 127 words
+- [N.J.S.A. 40A:11-21. Guarantee to be furnished with bid](40a-11/40A-11-21.md) · 219 words
+- [N.J.S.A. 40A:11-22. Surety company certificate](40a-11/40A-11-22.md) · 315 words
+- [N.J.S.A. 40A:11-23. Advertisements for bids; bids; general requirements](40a-11/40A-11-23.md) · 734 words
+- [N.J.S.A. 40A:11-23.1. Plans, specifications, bid proposal documents; required contents](40a-11/40A-11-23.1.md) · 842 words
+- [N.J.S.A. 40A:11-23.1a. Approval of change order under certain circumstances](40a-11/40A-11-23.1a.md) · 194 words
+- [N.J.S.A. 40A:11-23.2. Mandatory items for bid plans, specifications](40a-11/40A-11-23.2.md) · 167 words
+- [N.J.S.A. 40A:11-23.3. Withdrawal of public works bid](40a-11/40A-11-23.3.md) · 438 words
+- [N.J.S.A. 40A:11-23.4. "Bulletin NJ."](40a-11/40A-11-23.4.md) · 290 words
+- [N.J.S.A. 40A:11-23.5. Rules, regulations](40a-11/40A-11-23.5.md) · 36 words
+- [N.J.S.A. 40A:11-24. Time for making awards; deposits returned](40a-11/40A-11-24.md) · 324 words
+- [N.J.S.A. 40A:11-25. General power to provide qualification for bidders](40a-11/40A-11-25.md) · 561 words
+- [N.J.S.A. 40A:11-26. Standard questionnaire; effect of unsatisfactory answers](40a-11/40A-11-26.md) · 84 words
+- [N.J.S.A. 40A:11-27. Standard statements and questionnaires; prospective bidders; responses](40a-11/40A-11-27.md) · 65 words
+- [N.J.S.A. 40A:11-28. Classification of prospective bidders; notice](40a-11/40A-11-28.md) · 73 words
+- [N.J.S.A. 40A:11-29. Reclassification of prospective bidders; request for; time limit](40a-11/40A-11-29.md) · 269 words
+- [N.J.S.A. 40A:11-30. Board of review upon classification; membership, et cetera](40a-11/40A-11-30.md) · 104 words
+- [N.J.S.A. 40A:11-31. Reconsideration by board of review; request for; time limit](40a-11/40A-11-31.md) · 212 words
+- [N.J.S.A. 40A:11-32. Rejection of bids after qualification of bidder; hearing](40a-11/40A-11-32.md) · 196 words
+- [N.J.S.A. 40A:11-33. Forfeiture of deposit in certain cases](40a-11/40A-11-33.md) · 49 words
+- [N.J.S.A. 40A:11-34. Penalties for false statements](40a-11/40A-11-34.md) · 119 words
+- [N.J.S.A. 40A:11-35. Indemnity agreements; Federal projects for benefit of municipality](40a-11/40A-11-35.md) · 69 words
+- [N.J.S.A. 40A:11-36. Sale or other disposition of personal property](40a-11/40A-11-36.md) · 481 words
+- [N.J.S.A. 40A:11-37. Division of Local Government Services to assist contracting units](40a-11/40A-11-37.md) · 29 words
+- [N.J.S.A. 40A:11-37.1. Rules](40a-11/40A-11-37.1.md) · 54 words
+- [N.J.S.A. 40A:11-38. Statutes repealed](40a-11/40A-11-38.md) · 106 words
+- [N.J.S.A. 40A:11-39. Effective date](40a-11/40A-11-39.md) · 74 words
+- [N.J.S.A. 40A:11-40. Authorization to purchase specific materials at auction; procedure](40a-11/40A-11-40.md) · 313 words
+- [N.J.S.A. 40A:11-41. Definitions](40a-11/40A-11-41.md) · 568 words
+- [N.J.S.A. 40A:11-42. Set-aside programs authorized](40a-11/40A-11-42.md) · 277 words
+- [N.J.S.A. 40A:11-43. Attainment of goals](40a-11/40A-11-43.md) · 151 words
+- [N.J.S.A. 40A:11-44. "Local Public Contracts Law" applicable](40a-11/40A-11-44.md) · 41 words
+- [N.J.S.A. 40A:11-45. Designation as set-aside](40a-11/40A-11-45.md) · 256 words
+- [N.J.S.A. 40A:11-46. Set-aside cancellation](40a-11/40A-11-46.md) · 199 words
+- [N.J.S.A. 40A:11-47. False information; penalties](40a-11/40A-11-47.md) · 212 words
+- [N.J.S.A. 40A:11-48. Annual agency report](40a-11/40A-11-48.md) · 129 words
+- [N.J.S.A. 40A:11-49. Rules, regulations](40a-11/40A-11-49.md) · 49 words
+- [N.J.S.A. 40A:11-50. Process of resolution for construction contract disputes](40a-11/40A-11-50.md) · 287 words
+- [N.J.S.A. 40A:11-52. Definitions relative to public-private projects](40a-11/40A-11-52.md) · 3,990 words
+- [N.J.S.A. 40A:11-53. Definitions](40a-11/40A-11-53.md) · 437 words
+- [N.J.S.A. 40A:11-54. Entry into design-build contracts permitted](40a-11/40A-11-54.md) · 308 words
+- [N.J.S.A. 40A:11-55. Procedures for awarding design-build contracts](40a-11/40A-11-55.md) · 666 words
+- [N.J.S.A. 40A:11-56. Evaluation factors contained in proposals](40a-11/40A-11-56.md) · 195 words
+- [N.J.S.A. 40A:11-57. Inclusions in solicitations for design-build contracts](40a-11/40A-11-57.md) · 334 words
+- [N.J.S.A. 40A:11-58. Inclusions on design-build team](40a-11/40A-11-58.md) · 284 words
+- [N.J.S.A. 40A:11-59. Submission of received proposals](40a-11/40A-11-59.md) · 411 words
+- [N.J.S.A. 40A:11-60. Regulations](40a-11/40A-11-60.md) · 100 words
+
+## Local Lands and Buildings Law
+
+- [N.J.S.A. 40A:12-1. Short title](40a-12/40A-12-1.md) · 15 words
+- [N.J.S.A. 40A:12-2. Definitions](40a-12/40A-12-2.md) · 400 words
+- [N.J.S.A. 40A:12-3. Acquisition of lands and buildings](40a-12/40A-12-3.md) · 188 words
+- [N.J.S.A. 40A:12-4. Further acquisitions authorized](40a-12/40A-12-4.md) · 196 words
+- [N.J.S.A. 40A:12-5. Additional powers](40a-12/40A-12-5.md) · 613 words
+- [N.J.S.A. 40A:12-6. Authorization to incur indebtedness and make appropriations](40a-12/40A-12-6.md) · 201 words
+- [N.J.S.A. 40A:12-7. Subsequent acquisition of outstanding interests](40a-12/40A-12-7.md) · 106 words
+- [N.J.S.A. 40A:12-8. Acquisition of interests in lieu of enforcement of claims](40a-12/40A-12-8.md) · 335 words
+- [N.J.S.A. 40A:12-9. Joint departmental acquisitions and joint use of buildings](40a-12/40A-12-9.md) · 128 words
+- [N.J.S.A. 40A:12-10. Joint purchase of lands and construction of buildings or other capital improvements for joint use](40a-12/40A-12-10.md) · 94 words
+- [N.J.S.A. 40A:12-10.1. Contracts for joint acquisition of land for recreation, conservation purposes](40a-12/40A-12-10.1.md) · 185 words
+- [N.J.S.A. 40A:12-11. Early land acquisition](40a-12/40A-12-11.md) · 365 words
+- [N.J.S.A. 40A:12-12. Acquisition of property in other States; necessity for and manner of acquisition](40a-12/40A-12-12.md) · 174 words
+- [N.J.S.A. 40A:12-13. Sales of real property, capital improvements or personal property; exceptions; procedure](40a-12/40A-12-13.md) · 2,051 words
+- [N.J.S.A. 40A:12-13.1. Sales of real property, capital improvements or personal property; authorization by resolution](40a-12/40A-12-13.1.md) · 53 words
+- [N.J.S.A. 40A:12-13.2. Sales of real property; right of first refusal of contiguous owners](40a-12/40A-12-13.2.md) · 63 words
+- [N.J.S.A. 40A:12-13.3. Sale of county property to municipality for public purposes](40a-12/40A-12-13.3.md) · 140 words
+- [N.J.S.A. 40A:12-13.4. Conveyance to county](40a-12/40A-12-13.4.md) · 135 words
+- [N.J.S.A. 40A:12-13.5. Sale, lease or exchange of real property of capital improvement by counties; conditions; fees](40a-12/40A-12-13.5.md) · 451 words
+- [N.J.S.A. 40A:12-13.6. Notice of public hearing](40a-12/40A-12-13.6.md) · 195 words
+- [N.J.S.A. 40A:12-13.7. Contents of notice of public hearing](40a-12/40A-12-13.7.md) · 242 words
+- [N.J.S.A. 40A:12-13.8. Bid acceptance by county; conditions](40a-12/40A-12-13.8.md) · 85 words
+- [N.J.S.A. 40A:12-13.9. Public acquisition, sale of real property, municipality, certain; authority of mayor](40a-12/40A-12-13.9.md) · 259 words
+- [N.J.S.A. 40A:12-14. Leasing of county or municipal real property, capital improvements or personal property](40a-12/40A-12-14.md) · 669 words
+- [N.J.S.A. 40A:12-14.1. Lease of certain farmland to prior lessee](40a-12/40A-12-14.1.md) · 94 words
+- [N.J.S.A. 40A:12-15. Purposes for which leases for a public purpose may be made](40a-12/40A-12-15.md) · 587 words
+- [N.J.S.A. 40A:12-15.1. Findings, declarations relative to lease, sale of certain property to nonprofits for certain purposes](40a-12/40A-12-15.1.md) · 336 words
+- [N.J.S.A. 40A:12-16. Exchanges of certain lands; exceptions](40a-12/40A-12-16.md) · 507 words
+- [N.J.S.A. 40A:12-17. Application of proceeds of disposition of lands](40a-12/40A-12-17.md) · 79 words
+- [N.J.S.A. 40A:12-17.1. Lease of land for provision of water supply, wastewater treatment services in city of](40a-12/40A-12-17.1.md) · 797 words
+- [N.J.S.A. 40A:12-18. Federal aid](40a-12/40A-12-18.md) · 82 words
+- [N.J.S.A. 40A:12-19. Conveyance of lands for educational purposes](40a-12/40A-12-19.md) · 222 words
+- [N.J.S.A. 40A:12-20. Acquisition on behalf of another public body](40a-12/40A-12-20.md) · 77 words
+- [N.J.S.A. 40A:12-21. Private sales to certain organizations upon nominal consideration](40a-12/40A-12-21.md) · 1,083 words
+- [N.J.S.A. 40A:12-21.1. Private sale of personal property authorized](40a-12/40A-12-21.1.md) · 183 words
+- [N.J.S.A. 40A:12-22. Establishment, maintenance of central registry](40a-12/40A-12-22.md) · 119 words
+- [N.J.S.A. 40A:12-23. Display of flags on county and municipal buildings](40a-12/40A-12-23.md) · 56 words
+- [N.J.S.A. 40A:12-24. Rental of lands and buildings or portions thereof not needed for public use; portions of buildings; rental](40a-12/40A-12-24.md) · 76 words
+- [N.J.S.A. 40A:12-25. Use of public building by counties and municipalities](40a-12/40A-12-25.md) · 77 words
+- [N.J.S.A. 40A:12-27. Construction](40a-12/40A-12-27.md) · 69 words
+- [N.J.S.A. 40A:12-28. Saving clause](40a-12/40A-12-28.md) · 50 words
+- [N.J.S.A. 40A:12-29. Statutes repealed](40a-12/40A-12-29.md) · 214 words
+- [N.J.S.A. 40A:12-30. Effective date](40a-12/40A-12-30.md) · 8 words
+- [N.J.S.A. 40A:12-31. Short title](40a-12/40A-12-31.md) · 14 words
+- [N.J.S.A. 40A:12-32. Findings, declarations](40a-12/40A-12-32.md) · 315 words
+- [N.J.S.A. 40A:12-33. Definitions](40a-12/40A-12-33.md) · 250 words
+- [N.J.S.A. 40A:12-34. Urban homesteading program](40a-12/40A-12-34.md) · 363 words
+- [N.J.S.A. 40A:12-35. Certified list](40a-12/40A-12-35.md) · 70 words
+- [N.J.S.A. 40A:12-36. Notice; procedures](40a-12/40A-12-36.md) · 193 words
+- [N.J.S.A. 40A:12-37. Contract provisions](40a-12/40A-12-37.md) · 131 words
+- [N.J.S.A. 40A:12-38. Filing of ordinance](40a-12/40A-12-38.md) · 50 words
+
+## Local Redevelopment and Housing Law
+
+- [N.J.S.A. 40A:12A-1. Short title](40a-12a/40A-12A-1.md) · 17 words
+- [N.J.S.A. 40A:12A-2. Findings, determinations, declarations](40a-12a/40A-12A-2.md) · 221 words
+- [N.J.S.A. 40A:12A-3. Definitions](40a-12a/40A-12A-3.md) · 1,475 words
+- [N.J.S.A. 40A:12A-4. Powers of municipality, planning board](40a-12a/40A-12A-4.md) · 526 words
+- [N.J.S.A. 40A:12A-4.1. Affordable housing units required for tax abatement, certain](40a-12a/40A-12A-4.1.md) · 119 words
+- [N.J.S.A. 40A:12A-4.2. Guidelines for tax abatement relative to affordable housing](40a-12a/40A-12A-4.2.md) · 141 words
+- [N.J.S.A. 40A:12A-5. Determination of need for redevelopment](40a-12a/40A-12A-5.md) · 653 words
+- [N.J.S.A. 40A:12A-6. Investigation for determination as redevelopment area, public hearing, notice](40a-12a/40A-12A-6.md) · 1,557 words
+- [N.J.S.A. 40A:12A-7. Adoption of redevelopment plan](40a-12a/40A-12A-7.md) · 1,127 words
+- [N.J.S.A. 40A:12A-8. Effectuation of development plan](40a-12a/40A-12A-8.md) · 719 words
+- [N.J.S.A. 40A:12A-9. Agreements with redevelopers](40a-12a/40A-12A-9.md) · 308 words
+- [N.J.S.A. 40A:12A-10. Relocation of public utility facilities](40a-12a/40A-12A-10.md) · 301 words
+- [N.J.S.A. 40A:12A-11. Creation of municipal redevelopment agency](40a-12a/40A-12A-11.md) · 818 words
+- [N.J.S.A. 40A:12A-11.1. Findings, declarations relative to municipal redevelopment agencies; additional commissioners, certain](40a-12a/40A-12A-11.1.md) · 517 words
+- [N.J.S.A. 40A:12A-12. Executive director of redevelopment agency](40a-12a/40A-12A-12.md) · 293 words
+- [N.J.S.A. 40A:12A-13. Submission of applications](40a-12a/40A-12A-13.md) · 63 words
+- [N.J.S.A. 40A:12A-14. Conditions for determination of need for rehabilitation](40a-12a/40A-12A-14.md) · 723 words
+- [N.J.S.A. 40A:12A-15. Implementation of redevelopment plan](40a-12a/40A-12A-15.md) · 183 words
+- [N.J.S.A. 40A:12A-16. Powers of municipality, county, housing authority](40a-12a/40A-12A-16.md) · 422 words
+- [N.J.S.A. 40A:12A-17. Creation of housing authority](40a-12a/40A-12A-17.md) · 1,110 words
+- [N.J.S.A. 40A:12A-17.1. Housing choice vouchers, homeownership assistance](40a-12a/40A-12A-17.1.md) · 139 words
+- [N.J.S.A. 40A:12A-17.2. Regulations](40a-12a/40A-12A-17.2.md) · 83 words
+- [N.J.S.A. 40A:12A-18. Executive director of housing authority](40a-12a/40A-12A-18.md) · 531 words
+- [N.J.S.A. 40A:12A-18.1. Certain qualification for employment as executive director](40a-12a/40A-12A-18.1.md) · 154 words
+- [N.J.S.A. 40A:12A-19. Management, operation of housing projects](40a-12a/40A-12A-19.md) · 452 words
+- [N.J.S.A. 40A:12A-20. Rules, regulations concerning admission to housing project; publishing of notice relative to waiting list](40a-12a/40A-12A-20.md) · 177 words
+- [N.J.S.A. 40A:12A-20.1. Rules, regulations](40a-12a/40A-12A-20.1.md) · 97 words
+- [N.J.S.A. 40A:12A-20.2. Definitions relative to affordable housing occupancy preferences](40a-12a/40A-12A-20.2.md) · 269 words
+- [N.J.S.A. 40A:12A-21. Municipal housing authority may act as redevelopment entity](40a-12a/40A-12A-21.md) · 154 words
+- [N.J.S.A. 40A:12A-22. Powers of municipality, county, redevelopment agency, housing authority, land bank entity](40a-12a/40A-12A-22.md) · 988 words
+- [N.J.S.A. 40A:12A-22.1. Definitions relative to criminal history background checks for local housing authority employees](40a-12a/40A-12A-22.1.md) · 59 words
+- [N.J.S.A. 40A:12A-22.2. Criminal history background checks on applicants for employment with local housing authorities](40a-12a/40A-12A-22.2.md) · 347 words
+- [N.J.S.A. 40A:12A-22.3. Information submitted by applicant; consent; cost](40a-12a/40A-12A-22.3.md) · 141 words
+- [N.J.S.A. 40A:12A-22.4. Notification to applicant; appeal; maintenance of information](40a-12a/40A-12A-22.4.md) · 225 words
+- [N.J.S.A. 40A:12A-23. Agencies, authorities subject to existing laws](40a-12a/40A-12A-23.md) · 47 words
+- [N.J.S.A. 40A:12A-24. Dissolution of redevelopment agency, housing authority](40a-12a/40A-12A-24.md) · 65 words
+- [N.J.S.A. 40A:12A-25. Expenditures of agency, authority](40a-12a/40A-12A-25.md) · 46 words
+- [N.J.S.A. 40A:12A-26. Financial reports by redevelopment entity](40a-12a/40A-12A-26.md) · 82 words
+- [N.J.S.A. 40A:12A-27. Oversight of governing body over redevelopment agency](40a-12a/40A-12A-27.md) · 190 words
+- [N.J.S.A. 40A:12A-28. No ordinance, resolution adopted by initiative, referendum](40a-12a/40A-12A-28.md) · 31 words
+- [N.J.S.A. 40A:12A-29. Issuance of bonds, notes](40a-12a/40A-12A-29.md) · 334 words
+- [N.J.S.A. 40A:12A-30. Power of redevelopment entity to issue bonds, notes](40a-12a/40A-12A-30.md) · 777 words
+- [N.J.S.A. 40A:12A-31. Provisions of bond resolution](40a-12a/40A-12A-31.md) · 735 words
+- [N.J.S.A. 40A:12A-32. Appointment of trustee for bondholders](40a-12a/40A-12A-32.md) · 565 words
+- [N.J.S.A. 40A:12A-33. Appointment of receiver](40a-12a/40A-12A-33.md) · 268 words
+- [N.J.S.A. 40A:12A-34. Property exempt from levy, sale](40a-12a/40A-12A-34.md) · 83 words
+- [N.J.S.A. 40A:12A-35. Investment in bonds](40a-12a/40A-12A-35.md) · 111 words
+- [N.J.S.A. 40A:12A-36. Projects, properties declared public property](40a-12a/40A-12A-36.md) · 148 words
+- [N.J.S.A. 40A:12A-37. Municipality, county may incur indebtedness to aid housing authority, redevelopment entity](40a-12a/40A-12A-37.md) · 1,408 words
+- [N.J.S.A. 40A:12A-38. Cooperation with other public body](40a-12a/40A-12A-38.md) · 36 words
+- [N.J.S.A. 40A:12A-39. Powers of public body in aiding, cooperating with projects](40a-12a/40A-12A-39.md) · 514 words
+- [N.J.S.A. 40A:12A-40. Payment in lieu of taxes](40a-12a/40A-12A-40.md) · 94 words
+- [N.J.S.A. 40A:12A-41. Donations, capital grants](40a-12a/40A-12A-41.md) · 78 words
+- [N.J.S.A. 40A:12A-42. Creation of advisory council](40a-12a/40A-12A-42.md) · 18 words
+- [N.J.S.A. 40A:12A-43. Submission of annual report](40a-12a/40A-12A-43.md) · 68 words
+- [N.J.S.A. 40A:12A-44. Duties, authority of commissioner](40a-12a/40A-12A-44.md) · 62 words
+- [N.J.S.A. 40A:12A-45. Standards for course of study for executive directors](40a-12a/40A-12A-45.md) · 215 words
+- [N.J.S.A. 40A:12A-46. Completion of course of study by incumbent members, executive directors](40a-12a/40A-12A-46.md) · 311 words
+- [N.J.S.A. 40A:12A-47. Completion by executive directors of course of study](40a-12a/40A-12A-47.md) · 95 words
+- [N.J.S.A. 40A:12A-48. Waiving of course requirements](40a-12a/40A-12A-48.md) · 146 words
+- [N.J.S.A. 40A:12A-49. Rules, regulations](40a-12a/40A-12A-49.md) · 39 words
+- [N.J.S.A. 40A:12A-50. Findings, declarations relative to landfill reclamation improvement districts](40a-12a/40A-12A-50.md) · 750 words
+- [N.J.S.A. 40A:12A-50a. "Large Site Landfill Reclamation and Improvement Law"](40a-12a/40A-12A-50a.md) · 26 words
+- [N.J.S.A. 40A:12A-51. Definitions used in C.40A:12A-50 et seq](40a-12a/40A-12A-51.md) · 721 words
+- [N.J.S.A. 40A:12A-52. Creation of landfill reclamation improvement districts permitted](40a-12a/40A-12A-52.md) · 169 words
+- [N.J.S.A. 40A:12A-53. Adoption of ordinance to levy, collect franchise assessment; purposes](40a-12a/40A-12A-53.md) · 666 words
+- [N.J.S.A. 40A:12A-53.1. Powers of municipality adopting franchise assessment ordinance](40a-12a/40A-12A-53.1.md) · 435 words
+- [N.J.S.A. 40A:12A-54. Appropriation of franchise assessments; apportionment of retained amount](40a-12a/40A-12A-54.md) · 104 words
+- [N.J.S.A. 40A:12A-56. Provision for tax abatement, payments in lieu of taxes; special assessments](40a-12a/40A-12A-56.md) · 642 words
+- [N.J.S.A. 40A:12A-57. Application for issuance of negotiable bonds, obligations secured by payments in lieu of taxes, special assessments](40a-12a/40A-12A-57.md) · 873 words
+- [N.J.S.A. 40A:12A-58. Payments in lieu of taxes continuous lien; recording of ordinance; termination of lien](40a-12a/40A-12A-58.md) · 575 words
+- [N.J.S.A. 40A:12A-59. Payment in lieu of taxes may be secured by mortgage](40a-12a/40A-12A-59.md) · 138 words
+- [N.J.S.A. 40A:12A-60. Bonds exempt from taxation; exceptions](40a-12a/40A-12A-60.md) · 79 words
+- [N.J.S.A. 40A:12A-61. Pledge, covenant, agreement with bond holders](40a-12a/40A-12A-61.md) · 128 words
+- [N.J.S.A. 40A:12A-62. Severability](40a-12a/40A-12A-62.md) · 115 words
+- [N.J.S.A. 40A:12A-63. Bonds, notes, obligations presumed fully authorized, issued](40a-12a/40A-12A-63.md) · 44 words
+- [N.J.S.A. 40A:12A-64. Short title](40a-12a/40A-12A-64.md) · 25 words
+- [N.J.S.A. 40A:12A-65. Definitions relative to the "Redevelopment Area Bond Financing Law."](40a-12a/40A-12A-65.md) · 1,396 words
+- [N.J.S.A. 40A:12A-66. Tax abatement, payment in lieu of taxes within redevelopment area; special assessments](40a-12a/40A-12A-66.md) · 949 words
+- [N.J.S.A. 40A:12A-67. Issuance of bonds by municipality](40a-12a/40A-12A-67.md) · 2,096 words
+- [N.J.S.A. 40A:12A-68. Payments in lieu of taxes constitute lien](40a-12a/40A-12A-68.md) · 692 words
+- [N.J.S.A. 40A:12A-69. Payment secured by mortgage](40a-12a/40A-12A-69.md) · 139 words
+- [N.J.S.A. 40A:12A-70. Bonds exempt from taxation](40a-12a/40A-12A-70.md) · 88 words
+- [N.J.S.A. 40A:12A-71. Covenant, agreement with bondholders](40a-12a/40A-12A-71.md) · 145 words
+- [N.J.S.A. 40A:12A-72. Severability](40a-12a/40A-12A-72.md) · 142 words
+- [N.J.S.A. 40A:12A-73. Bond resolution, ordinance, filing for public inspection](40a-12a/40A-12A-73.md) · 358 words
+- [N.J.S.A. 40A:12A-74. Short title](40a-12a/40A-12A-74.md) · 25 words
+- [N.J.S.A. 40A:12A-75. Findings, declarations relative to municipal land banking and online mapping](40a-12a/40A-12A-75.md) · 365 words
+- [N.J.S.A. 40A:12A-76. Definitions relative to municipal land banking and online mapping](40a-12a/40A-12A-76.md) · 340 words
+- [N.J.S.A. 40A:12A-77. Agreement with redevelopment entity](40a-12a/40A-12A-77.md) · 67 words
+- [N.J.S.A. 40A:12A-78. Responsibilities of land bank entity](40a-12a/40A-12A-78.md) · 562 words
+- [N.J.S.A. 40A:12A-79. Land bank entity to act on behalf of municipality](40a-12a/40A-12A-79.md) · 160 words
+- [N.J.S.A. 40A:12A-80. Authority of land bank entity to hold properties in trust; disposition of tax liens](40a-12a/40A-12A-80.md) · 304 words
+- [N.J.S.A. 40A:12A-81. Powers of redevelopment entity](40a-12a/40A-12A-81.md) · 189 words
+- [N.J.S.A. 40A:12A-82. Terms, conditions for conveyance](40a-12a/40A-12A-82.md) · 53 words
+- [N.J.S.A. 40A:12A-83. Modifications of land banking agreement](40a-12a/40A-12A-83.md) · 56 words
+- [N.J.S.A. 40A:12A-84. Community advisory board](40a-12a/40A-12A-84.md) · 513 words
+- [N.J.S.A. 40A:12A-85. Annual report](40a-12a/40A-12A-85.md) · 45 words
+- [N.J.S.A. 40A:12A-86. Exemption from property taxation](40a-12a/40A-12A-86.md) · 106 words
+- [N.J.S.A. 40A:12A-87. Termination of land banking agreement](40a-12a/40A-12A-87.md) · 276 words
+- [N.J.S.A. 40A:12A-88. Land bank entity may act for more than one municipality](40a-12a/40A-12A-88.md) · 38 words
+- [N.J.S.A. 40A:12A-89. Payments to municipality](40a-12a/40A-12A-89.md) · 423 words
+
+## Municipal police departments
+
+- [N.J.S.A. 40A:14-118. Police force; creation and establishment; regulation; members; chief of police; powers and duties](40a-14/40A-14-118.md) · 611 words
+- [N.J.S.A. 40A:14-118.1. Municipal police vehicles to be equipped with mobile video recording system](40a-14/40A-14-118.1.md) · 90 words
+- [N.J.S.A. 40A:14-118.2. Rules, regulations](40a-14/40A-14-118.2.md) · 27 words
+- [N.J.S.A. 40A:14-118.3. Use of body worn camera by law enforcement officers](40a-14/40A-14-118.3.md) · 243 words
+- [N.J.S.A. 40A:14-118.4. Promulgation, revision of guidelines, directives](40a-14/40A-14-118.4.md) · 27 words
+- [N.J.S.A. 40A:14-118.5. Body worn cameras, recordings, regulations concerning usage; terms defined](40a-14/40A-14-118.5.md) · 3,017 words
+- [N.J.S.A. 40A:14-118.6. Appointment of sexual violence liaison officer by municipal police department](40a-14/40A-14-118.6.md) · 384 words
+- [N.J.S.A. 40A:14-122. General qualifications of members of police department and force; temporary appointments; absences from duty](40a-14/40A-14-122.md) · 189 words
+- [N.J.S.A. 40A:14-122.1. Requirement of residency in municipality; prohibition](40a-14/40A-14-122.1.md) · 73 words
+- [N.J.S.A. 40A:14-122.2. Municipalities wherein civil service laws operative; residency requirements](40a-14/40A-14-122.2.md) · 50 words
+- [N.J.S.A. 40A:14-122.4. Promotions; preference to resident](40a-14/40A-14-122.4.md) · 104 words
+- [N.J.S.A. 40A:14-122.6. Promotions; preference to residents](40a-14/40A-14-122.6.md) · 94 words
+- [N.J.S.A. 40A:14-122.7. Continuance in service; persons appointed under repealed acts; non-observance of residency requirements](40a-14/40A-14-122.7.md) · 49 words
+- [N.J.S.A. 40A:14-122.8. Residency in state; requirement for employment](40a-14/40A-14-122.8.md) · 50 words
+- [N.J.S.A. 40A:14-123.1. Residence requirements for persons discharged or released from the military service](40a-14/40A-14-123.1.md) · 233 words
+- [N.J.S.A. 40A:14-123.1a. Police departments; priority of eligibility for initial appointment; preference, certain](40a-14/40A-14-123.1a.md) · 649 words
+- [N.J.S.A. 40A:14-127. Age requirements](40a-14/40A-14-127.md) · 167 words
+- [N.J.S.A. 40A:14-127.1. Reappointment of certain law enforcement officers](40a-14/40A-14-127.1.md) · 254 words
+- [N.J.S.A. 40A:14-127.2. Other qualifications](40a-14/40A-14-127.2.md) · 44 words
+- [N.J.S.A. 40A:14-127.3. Rate of pension contributions](40a-14/40A-14-127.3.md) · 115 words
+- [N.J.S.A. 40A:14-128. Indeterminate term of office](40a-14/40A-14-128.md) · 37 words
+- [N.J.S.A. 40A:14-129. Promotion of members and officers in certain municipalities](40a-14/40A-14-129.md) · 113 words
+- [N.J.S.A. 40A:14-130. Promotion of members and officers in certain cases](40a-14/40A-14-130.md) · 50 words
+- [N.J.S.A. 40A:14-131. Minimum salary for policemen in municipalities located in counties other than of the first or second class](40a-14/40A-14-131.md) · 48 words
+- [N.J.S.A. 40A:14-132. Hours of service for uniformed members and officers; referendum](40a-14/40A-14-132.md) · 396 words
+- [N.J.S.A. 40A:14-133. Days of employment and days off; emergency](40a-14/40A-14-133.md) · 105 words
+- [N.J.S.A. 40A:14-134. Certain emergencies; compensation](40a-14/40A-14-134.md) · 219 words
+- [N.J.S.A. 40A:14-135. Appearance as witness; no loss in compensation](40a-14/40A-14-135.md) · 105 words
+- [N.J.S.A. 40A:14-136. Leave of absence without pay; retention of pension and retirement benefits](40a-14/40A-14-136.md) · 212 words
+- [N.J.S.A. 40A:14-137. Leaves of absence with pay to certain members and officers](40a-14/40A-14-137.md) · 59 words
+- [N.J.S.A. 40A:14-137.1. Policemen or firemen; accrued vacation pay; payment upon death or retirement](40a-14/40A-14-137.1.md) · 112 words
+- [N.J.S.A. 40A:14-138. Delay in qualifying because of military service](40a-14/40A-14-138.md) · 134 words
+- [N.J.S.A. 40A:14-139. Clerks](40a-14/40A-14-139.md) · 93 words
+- [N.J.S.A. 40A:14-140. Drivers and attendants of police vehicles; other personnel](40a-14/40A-14-140.md) · 45 words
+- [N.J.S.A. 40A:14-141. Chaplains](40a-14/40A-14-141.md) · 103 words
+- [N.J.S.A. 40A:14-142. Municipal prison keepers](40a-14/40A-14-142.md) · 39 words
+- [N.J.S.A. 40A:14-143. Decrease of force for reasons of economy](40a-14/40A-14-143.md) · 147 words
+- [N.J.S.A. 40A:14-144. Temporary appointments](40a-14/40A-14-144.md) · 87 words
+- [N.J.S.A. 40A:14-145. Appointment of temporary members and officers; general qualifications; termination of employment](40a-14/40A-14-145.md) · 173 words
+- [N.J.S.A. 40A:14-146.1. Security officers](40a-14/40A-14-146.1.md) · 228 words
+- [N.J.S.A. 40A:14-146.2. Current housing guards, patrolmen](40a-14/40A-14-146.2.md) · 196 words
+- [N.J.S.A. 40A:14-146.2a. New appointees](40a-14/40A-14-146.2a.md) · 107 words
+- [N.J.S.A. 40A:14-146.3. Police powers](40a-14/40A-14-146.3.md) · 240 words
+- [N.J.S.A. 40A:14-146.4. Retirement system membership](40a-14/40A-14-146.4.md) · 49 words
+- [N.J.S.A. 40A:14-146.6. Identification card, badge or other identifying insignia; special law enforcement officers; differentiation from regular police](40a-14/40A-14-146.6.md) · 87 words
+- [N.J.S.A. 40A:14-146.7. Violations; penalty](40a-14/40A-14-146.7.md) · 14 words
+- [N.J.S.A. 40A:14-146.8. Short title](40a-14/40A-14-146.8.md) · 16 words
+- [N.J.S.A. 40A:14-146.9. Definitions](40a-14/40A-14-146.9.md) · 487 words
+- [N.J.S.A. 40A:14-146.10. Special law enforcement officers](40a-14/40A-14-146.10.md) · 710 words
+- [N.J.S.A. 40A:14-146.11. Training; classifications](40a-14/40A-14-146.11.md) · 634 words
+- [N.J.S.A. 40A:14-146.12. Uniforms](40a-14/40A-14-146.12.md) · 153 words
+- [N.J.S.A. 40A:14-146.13. Fees](40a-14/40A-14-146.13.md) · 150 words
+- [N.J.S.A. 40A:14-146.14. Special law enforcement officers, appointment, terms, regulations](40a-14/40A-14-146.14.md) · 1,143 words
+- [N.J.S.A. 40A:14-146.15. Powers](40a-14/40A-14-146.15.md) · 105 words
+- [N.J.S.A. 40A:14-146.16. Limitation on hours](40a-14/40A-14-146.16.md) · 427 words
+- [N.J.S.A. 40A:14-146.17. Limitations on number, categories](40a-14/40A-14-146.17.md) · 123 words
+- [N.J.S.A. 40A:14-146.18. Residency requirement](40a-14/40A-14-146.18.md) · 33 words
+- [N.J.S.A. 40A:14-146.19. Establishment of housing authority police force by certain municipalities](40a-14/40A-14-146.19.md) · 322 words
+- [N.J.S.A. 40A:14-146.20. Requirements for appointment as housing authority police officer](40a-14/40A-14-146.20.md) · 108 words
+- [N.J.S.A. 40A:14-146.21. Training requirements for housing authority police officer](40a-14/40A-14-146.21.md) · 281 words
+- [N.J.S.A. 40A:14-146.22. Wearing of nameplate, metallic shield; exception](40a-14/40A-14-146.22.md) · 45 words
+- [N.J.S.A. 40A:14-146.23. Immunity from tort liability; benefits](40a-14/40A-14-146.23.md) · 51 words
+- [N.J.S.A. 40A:14-147. Removal, suspension of police officer](40a-14/40A-14-147.md) · 387 words
+- [N.J.S.A. 40A:14-148. Hearings](40a-14/40A-14-148.md) · 53 words
+- [N.J.S.A. 40A:14-149. Suspension pending hearing; commencement of hearing](40a-14/40A-14-149.md) · 72 words
+- [N.J.S.A. 40A:14-149.1. Suspension of officer charged with offense](40a-14/40A-14-149.1.md) · 127 words
+- [N.J.S.A. 40A:14-149.2. Reinstatement and recovery of withheld pay](40a-14/40A-14-149.2.md) · 50 words
+- [N.J.S.A. 40A:14-149.3. Reimbursement of municipality of salary received during suspension by police officer if found guilty](40a-14/40A-14-149.3.md) · 38 words
+- [N.J.S.A. 40A:14-150. Review of disciplinary conviction, arbitration in non-civil service municipality by member, officer of police department](40a-14/40A-14-150.md) · 265 words
+- [N.J.S.A. 40A:14-151. Judicially determined illegal suspension or dismissal; member or officer entitled to recover salary; proviso](40a-14/40A-14-151.md) · 73 words
+- [N.J.S.A. 40A:14-152. Members and officers shall have powers of peace officers](40a-14/40A-14-152.md) · 86 words
+- [N.J.S.A. 40A:14-152.1. Municipal police officer; power of arrest for crime committed in his presence anywhere within state](40a-14/40A-14-152.1.md) · 47 words
+- [N.J.S.A. 40A:14-152.2. Immunity from tort liability; provision of benefits for police, law enforcement officer exercising Statewide police powers; exemptions; terms defined](40a-14/40A-14-152.2.md) · 350 words
+- [N.J.S.A. 40A:14-153. Records and badges of awards to members and officers](40a-14/40A-14-153.md) · 159 words
+- [N.J.S.A. 40A:14-154. Special compensation for permanently disabled members or officers; conditions](40a-14/40A-14-154.md) · 155 words
+- [N.J.S.A. 40A:14-155. Legal expenses of police officers](40a-14/40A-14-155.md) · 133 words
+- [N.J.S.A. 40A:14-156. Police assistance in other municipality; payment; rights in event of casualty or death](40a-14/40A-14-156.md) · 353 words
+- [N.J.S.A. 40A:14-156.1. Mutual police, fire aid in emergency, agreements between municipalities; interstate authority](40a-14/40A-14-156.1.md) · 201 words
+- [N.J.S.A. 40A:14-156.2. Members of police, fire department, volunteer fire company; powers, authority, immunity](40a-14/40A-14-156.2.md) · 96 words
+- [N.J.S.A. 40A:14-156.3. Injury or death benefits](40a-14/40A-14-156.3.md) · 81 words
+- [N.J.S.A. 40A:14-156.4. Suspension of acts to provide emergency assistance; declaration of civilian defense and disaster control emergency](40a-14/40A-14-156.4.md) · 69 words
+- [N.J.S.A. 40A:14-157. Public auction of property](40a-14/40A-14-157.md) · 409 words
+- [N.J.S.A. 40A:14-158. Special joint municipal police force](40a-14/40A-14-158.md) · 316 words
+- [N.J.S.A. 40A:14-159. Chapter 151 of the laws of 1958 saved from repeal](40a-14/40A-14-159.md) · 73 words
+- [N.J.S.A. 40A:14-159.1. Chapter 303 of the laws of 1969 saved from repeal](40a-14/40A-14-159.1.md) · 63 words
+- [N.J.S.A. 40A:14-160. Section 40:47-12 of the Revised Statutes saved from repeal](40a-14/40A-14-160.md) · 68 words
+- [N.J.S.A. 40A:14-161. Chapter 188 of the laws of 1959 saved from repeal](40a-14/40A-14-161.md) · 54 words
+- [N.J.S.A. 40A:14-162. Chapter 56 of the laws of 1962 saved from repeal](40a-14/40A-14-162.md) · 63 words
+- [N.J.S.A. 40A:14-163. Chapter 187 of the laws of 1964 saved from repeal](40a-14/40A-14-163.md) · 112 words
+- [N.J.S.A. 40A:14-164. Chapter 288 of the laws of 1966 saved from repeal](40a-14/40A-14-164.md) · 56 words
+- [N.J.S.A. 40A:14-172. Section 40:174-148 of the Revised Statutes saved from repeal](40a-14/40A-14-172.md) · 65 words
+- [N.J.S.A. 40A:14-176. Statutes repealed](40a-14/40A-14-176.md) · 963 words
+- [N.J.S.A. 40A:14-177. Attendance at State, national convention of certain organizations](40a-14/40A-14-177.md) · 256 words
+- [N.J.S.A. 40A:14-178. Liability for training costs; terms defined](40a-14/40A-14-178.md) · 473 words
+- [N.J.S.A. 40A:14-178.1. Liability for certain costs for training certain law enforcement personnel; definitions](40a-14/40A-14-178.1.md) · 329 words
+- [N.J.S.A. 40A:14-179. Base salaries of police chief, deputy chief](40a-14/40A-14-179.md) · 147 words
+- [N.J.S.A. 40A:14-180. Appointment of certain county, municipal, sheriff's law enforcement officers](40a-14/40A-14-180.md) · 418 words
+- [N.J.S.A. 40A:14-180.1. Appointment of certain municipal police officers](40a-14/40A-14-180.1.md) · 235 words
+- [N.J.S.A. 40A:14-180.2. Appointment of certain county correctional police officers](40a-14/40A-14-180.2.md) · 330 words
+- [N.J.S.A. 40A:14-180.3. Title changes in career service](40a-14/40A-14-180.3.md) · 163 words
+- [N.J.S.A. 40A:14-181. Adoption of guidelines for internal affairs by law enforcement agency](40a-14/40A-14-181.md) · 85 words
+
+## Long Term Tax Exemption Law (PILOTs)
+
+- [N.J.S.A. 40A:20-1. Short title](40a-20/40A-20-1.md) · 17 words
+- [N.J.S.A. 40A:20-2. Findings, declarations](40a-20/40A-20-2.md) · 243 words
+- [N.J.S.A. 40A:20-3. Definitions](40a-20/40A-20-3.md) · 1,993 words
+- [N.J.S.A. 40A:20-4. Municipal agreements for projects under a redevelopment plan](40a-20/40A-20-4.md) · 338 words
+- [N.J.S.A. 40A:20-5. Urban renewal entities, qualification; provisions](40a-20/40A-20-5.md) · 809 words
+- [N.J.S.A. 40A:20-5.1. Urban renewal entity; qualification](40a-20/40A-20-5.1.md) · 62 words
+- [N.J.S.A. 40A:20-6. Necessary powers of urban renewal entities](40a-20/40A-20-6.md) · 150 words
+- [N.J.S.A. 40A:20-7. Additional powers of urban renewal entities](40a-20/40A-20-7.md) · 183 words
+- [N.J.S.A. 40A:20-8. Application required, form, contents](40a-20/40A-20-8.md) · 395 words
+- [N.J.S.A. 40A:20-9. Financial agreement for approved projects, form and contents of contracts](40a-20/40A-20-9.md) · 622 words
+- [N.J.S.A. 40A:20-10. Provisions for transfer or sale](40a-20/40A-20-10.md) · 404 words
+- [N.J.S.A. 40A:20-11. Municipal determinations as to tax exemptions and service charges](40a-20/40A-20-11.md) · 116 words
+- [N.J.S.A. 40A:20-12. Tax exemption, duration](40a-20/40A-20-12.md) · 2,094 words
+- [N.J.S.A. 40A:20-12.1. Nonapplicability of certain annual service charges](40a-20/40A-20-12.1.md) · 39 words
+- [N.J.S.A. 40A:20-13. Termination of tax exemption](40a-20/40A-20-13.md) · 350 words
+- [N.J.S.A. 40A:20-13.1. Tax exemption](40a-20/40A-20-13.1.md) · 82 words
+- [N.J.S.A. 40A:20-13.2. Certain tax exemptions may be continued](40a-20/40A-20-13.2.md) · 136 words
+- [N.J.S.A. 40A:20-14. Conveyed condominium units, tax exemption, conditions](40a-20/40A-20-14.md) · 713 words
+- [N.J.S.A. 40A:20-15. Excess profits of a limited dividend entity](40a-20/40A-20-15.md) · 495 words
+- [N.J.S.A. 40A:20-16. Net profits of a nonprofit entity](40a-20/40A-20-16.md) · 242 words
+- [N.J.S.A. 40A:20-16.1. Payment of net profits to municipality; condition](40a-20/40A-20-16.1.md) · 56 words
+- [N.J.S.A. 40A:20-17. Sale of land to an urban renewal entity](40a-20/40A-20-17.md) · 66 words
+- [N.J.S.A. 40A:20-18. Housing project in financial difficulty, financial plan](40a-20/40A-20-18.md) · 306 words
+- [N.J.S.A. 40A:20-19. Construction of act in place of repealed statutory entities](40a-20/40A-20-19.md) · 85 words
+- [N.J.S.A. 40A:20-20. Rules](40a-20/40A-20-20.md) · 28 words
+- [N.J.S.A. 40A:20-21. Severability](40a-20/40A-20-21.md) · 92 words
+- [N.J.S.A. 40A:20-22. Tax exemptions approved pursuant to C.40A:20-1 et seq. ratified and validated](40a-20/40A-20-22.md) · 94 words
+
+## Five-Year Exemption and Abatement Law
+
+- [N.J.S.A. 40A:21-1. Short title](40a-21/40A-21-1.md) · 17 words
+- [N.J.S.A. 40A:21-2. Findings, purpose](40a-21/40A-21-2.md) · 171 words
+- [N.J.S.A. 40A:21-3. Definitions](40a-21/40A-21-3.md) · 1,218 words
+- [N.J.S.A. 40A:21-4. Municipal ordinance granting exemptions or abatements](40a-21/40A-21-4.md) · 277 words
+- [N.J.S.A. 40A:21-5. Limits on exemptions on abatements for dwellings](40a-21/40A-21-5.md) · 609 words
+- [N.J.S.A. 40A:21-6. Limits on exemptions or abatements for multiple dwellings](40a-21/40A-21-6.md) · 301 words
+- [N.J.S.A. 40A:21-6.1. Adoption of ordinance granting abatement, exemption from taxation for certain improvements to residential properties](40a-21/40A-21-6.1.md) · 171 words
+- [N.J.S.A. 40A:21-6.2. Tax exemption, abatement for certain housing improvements to accommodate certain disabled persons](40a-21/40A-21-6.2.md) · 145 words
+- [N.J.S.A. 40A:21-7. Limits on exemptions for commercial, industrial structures](40a-21/40A-21-7.md) · 188 words
+- [N.J.S.A. 40A:21-8. Tax agreements for construction of commercial, industrial structures or multiple dwellings](40a-21/40A-21-8.md) · 76 words
+- [N.J.S.A. 40A:21-9. Applications for tax agreements, requirements](40a-21/40A-21-9.md) · 324 words
+- [N.J.S.A. 40A:21-10. Formula for payments under tax agreements](40a-21/40A-21-10.md) · 513 words
+- [N.J.S.A. 40A:21-11. Tax agreements, duration, other law, valuation of ratables, copy to DCA](40a-21/40A-21-11.md) · 219 words
+- [N.J.S.A. 40A:21-12. Failure of conditions, full taxes due, termination](40a-21/40A-21-12.md) · 212 words
+- [N.J.S.A. 40A:21-13. Assessed value of property under abatement or exemption](40a-21/40A-21-13.md) · 167 words
+- [N.J.S.A. 40A:21-14. Subsequent abatements or exemptions, conditions](40a-21/40A-21-14.md) · 159 words
+- [N.J.S.A. 40A:21-15. Ineligible properties for unpaid or delinquent taxes](40a-21/40A-21-15.md) · 41 words
+- [N.J.S.A. 40A:21-16. Applications, forms, records](40a-21/40A-21-16.md) · 280 words
+- [N.J.S.A. 40A:21-17. Exemption, abatement for taxes for named purposes](40a-21/40A-21-17.md) · 43 words
+- [N.J.S.A. 40A:21-18. Act not available to casinos](40a-21/40A-21-18.md) · 75 words
+- [N.J.S.A. 40A:21-19. Rules, regulations](40a-21/40A-21-19.md) · 29 words
+- [N.J.S.A. 40A:21-20. Notice to taxpayers](40a-21/40A-21-20.md) · 65 words
+- [N.J.S.A. 40A:21-21. Municipal reports to DCA, Treasury](40a-21/40A-21-21.md) · 215 words
+
+## Uniform Shared Services and Consolidation Act
+
+- [N.J.S.A. 40A:65-1. Short title](40a-65/40A-65-1.md) · 27 words
+- [N.J.S.A. 40A:65-2. Findings, declarations relative to shared services and consolidation](40a-65/40A-65-2.md) · 226 words
+- [N.J.S.A. 40A:65-3. Definitions relative to shared services and consolidation](40a-65/40A-65-3.md) · 537 words
+- [N.J.S.A. 40A:65-3.1. "Joint meeting" deemed to refer to a "regional service agency."](40a-65/40A-65-3.1.md) · 92 words
+- [N.J.S.A. 40A:65-4. Agreements for shared services](40a-65/40A-65-4.md) · 700 words
+- [N.J.S.A. 40A:65-4.1. Short title](40a-65/40A-65-4.1.md) · 19 words
+- [N.J.S.A. 40A:65-4.2. Definitions relative to shared services agreements; pilot program established](40a-65/40A-65-4.2.md) · 568 words
+- [N.J.S.A. 40A:65-5. Adoption of resolution to enter into agreement](40a-65/40A-65-5.md) · 265 words
+- [N.J.S.A. 40A:65-6. Local units sharing services, designation of primary employer; rules, regulations](40a-65/40A-65-6.md) · 164 words
+- [N.J.S.A. 40A:65-6.1. Information technology, cybersecurity professionals, hiring, shared services](40a-65/40A-65-6.1.md) · 122 words
+- [N.J.S.A. 40A:65-7. Specific services delineated in agreement; conditions](40a-65/40A-65-7.md) · 686 words
+- [N.J.S.A. 40A:65-8. Preservation of seniority, tenure, pension rights for law enforcement officers](40a-65/40A-65-8.md) · 408 words
+- [N.J.S.A. 40A:65-9. Awarding of public contracts](40a-65/40A-65-9.md) · 83 words
+- [N.J.S.A. 40A:65-10. Approval of award of contract](40a-65/40A-65-10.md) · 114 words
+- [N.J.S.A. 40A:65-11. Employment reconciliation plan included in agreement; conditions](40a-65/40A-65-11.md) · 990 words
+- [N.J.S.A. 40A:65-12. Provision of technical advice by Public Employment Relations Commission](40a-65/40A-65-12.md) · 55 words
+- [N.J.S.A. 40A:65-13. Construction of power to share services](40a-65/40A-65-13.md) · 44 words
+- [N.J.S.A. 40A:65-14. Joint contract for joint meeting, regional services agency for public services](40a-65/40A-65-14.md) · 246 words
+- [N.J.S.A. 40A:65-15. Joint meeting, regional service agency deemed body corporate and politic; local unit; powers](40a-65/40A-65-15.md) · 595 words
+- [N.J.S.A. 40A:65-16. Provisions of joint contract](40a-65/40A-65-16.md) · 265 words
+- [N.J.S.A. 40A:65-17. Preservation of seniority, tenure, pension rights of law enforcement officers](40a-65/40A-65-17.md) · 412 words
+- [N.J.S.A. 40A:65-18. Applicability of terms of existing contracts](40a-65/40A-65-18.md) · 133 words
+- [N.J.S.A. 40A:65-19. Employment reconciliation plan; provisions](40a-65/40A-65-19.md) · 1,070 words
+- [N.J.S.A. 40A:65-20. Constitution, appointment of management committee](40a-65/40A-65-20.md) · 429 words
+- [N.J.S.A. 40A:65-21. Apportionment of operating costs by management committee](40a-65/40A-65-21.md) · 130 words
+- [N.J.S.A. 40A:65-22. Certification of costs and expenses by management committee](40a-65/40A-65-22.md) · 223 words
+- [N.J.S.A. 40A:65-23. Termination of joint contract](40a-65/40A-65-23.md) · 87 words
+- [N.J.S.A. 40A:65-24. Existing joint meeting, public school jointure unaffected](40a-65/40A-65-24.md) · 34 words
+- [N.J.S.A. 40A:65-25. Findings, declarations relative to municipal consolidation](40a-65/40A-65-25.md) · 1,033 words
+- [N.J.S.A. 40A:65-26. Required information included in Municipal Consolidation Study Commission reports](40a-65/40A-65-26.md) · 741 words
+- [N.J.S.A. 40A:65-27. Creation of task force to facilitate consolidation](40a-65/40A-65-27.md) · 215 words
+- [N.J.S.A. 40A:65-28. Equalization of property assessments for apportionment of taxes](40a-65/40A-65-28.md) · 393 words
+- [N.J.S.A. 40A:65-29. Construction of law on consolidation appeals](40a-65/40A-65-29.md) · 76 words
+- [N.J.S.A. 40A:65-30. "Sharing Available Resources Efficiently (SHARE)" program established](40a-65/40A-65-30.md) · 374 words
+- [N.J.S.A. 40A:65-31. "Sharing Available Resources Efficiently" account](40a-65/40A-65-31.md) · 81 words
+- [N.J.S.A. 40A:65-32. Adoption of resolution authorizing certain referenda for citizen's commission](40a-65/40A-65-32.md) · 165 words
+- [N.J.S.A. 40A:65-33. Existing agreements, contracts continued](40a-65/40A-65-33.md) · 77 words
+- [N.J.S.A. 40A:65-34. PERC rules, regulations, fee schedule, grievances, appeals](40a-65/40A-65-34.md) · 232 words
+- [N.J.S.A. 40A:65-35. Repealer](40a-65/40A-65-35.md) · 131 words
+
+## Unemployment Compensation Law (unemployment, temporary disability and family leave insurance)
+
+- [N.J.S.A. 43:21-1. Short title](43-21/43-21-1.md) · 15 words
+- [N.J.S.A. 43:21-2. Declaration of state public policy](43-21/43-21-2.md) · 202 words
+- [N.J.S.A. 43:21-3. Benefits](43-21/43-21-3.md) · 1,324 words
+- [N.J.S.A. 43:21-3.1. Supplemental unemployment benefits for certain ex-service members](43-21/43-21-3.1.md) · 171 words
+- [N.J.S.A. 43:21-4. Benefit eligibility conditions](43-21/43-21-4.md) · 4,668 words
+- [N.J.S.A. 43:21-4.1. Worker profiling system; notice to applicant of benefits, services available](43-21/43-21-4.1.md) · 323 words
+- [N.J.S.A. 43:21-4.2. Notification of availability of earned income tax credit, recipients of unemployment compensation](43-21/43-21-4.2.md) · 142 words
+- [N.J.S.A. 43:21-4.3. Pre-notification of exhaustion of UI benefits](43-21/43-21-4.3.md) · 144 words
+- [N.J.S.A. 43:21-5. Disqualification for benefits](43-21/43-21-5.md) · 2,985 words
+- [N.J.S.A. 43:21-5.2. Agreement with United States Secretary of Labor authorized](43-21/43-21-5.2.md) · 238 words
+- [N.J.S.A. 43:21-5a. Reduction by pension amount; rollover, certain; no reduction](43-21/43-21-5a.md) · 447 words
+- [N.J.S.A. 43:21-6. Claims for benefits](43-21/43-21-6.md) · 4,097 words
+- [N.J.S.A. 43:21-6.1. Child support obligations; withholding from unemployment compensation payments; distribution](43-21/43-21-6.1.md) · 502 words
+- [N.J.S.A. 43:21-6.2. Registration of authorized agent](43-21/43-21-6.2.md) · 409 words
+- [N.J.S.A. 43:21-6.3. Responsibilities of authorized agent to client](43-21/43-21-6.3.md) · 188 words
+- [N.J.S.A. 43:21-6.4. Postponement request](43-21/43-21-6.4.md) · 276 words
+- [N.J.S.A. 43:21-6.5. Representation provided by authorized agent](43-21/43-21-6.5.md) · 176 words
+- [N.J.S.A. 43:21-6.6. Production of evidence, witnesses at hearing](43-21/43-21-6.6.md) · 258 words
+- [N.J.S.A. 43:21-6.7. Violations committed by authorized agent](43-21/43-21-6.7.md) · 530 words
+- [N.J.S.A. 43:21-6.8. Definitions relative to C.43:21-6.2 et seq](43-21/43-21-6.8.md) · 294 words
+- [N.J.S.A. 43:21-7. Contributions](43-21/43-21-7.md) · 12,352 words
+- [N.J.S.A. 43:21-7.2. Nonprofit organizations](43-21/43-21-7.2.md) · 2,261 words
+- [N.J.S.A. 43:21-7.3. Governmental entities](43-21/43-21-7.3.md) · 940 words
+- [N.J.S.A. 43:21-7.4. Application of exemptions from taxation to contributions](43-21/43-21-7.4.md) · 32 words
+- [N.J.S.A. 43:21-7.5. Contribution rate calculated upon benefit experience; increase if low balance in unemployment trust fund](43-21/43-21-7.5.md) · 170 words
+- [N.J.S.A. 43:21-7.6. Inapplicability of expenditure limitations of Public School Education Act of 1975](43-21/43-21-7.6.md) · 47 words
+- [N.J.S.A. 43:21-7.7. Reduced new employer contribution rate](43-21/43-21-7.7.md) · 528 words
+- [N.J.S.A. 43:21-7.8. Responsibilities of employee leasing company](43-21/43-21-7.8.md) · 1,672 words
+- [N.J.S.A. 43:21-7.9. Unemployment compensation benefits for 2020 not considered in employer's reserve ratio](43-21/43-21-7.9.md) · 378 words
+- [N.J.S.A. 43:21-7a. Definitions](43-21/43-21-7a.md) · 92 words
+- [N.J.S.A. 43:21-7b. Contributions to Health Care Subsidy Fund](43-21/43-21-7b.md) · 1,034 words
+- [N.J.S.A. 43:21-7c. Employer obligations](43-21/43-21-7c.md) · 187 words
+- [N.J.S.A. 43:21-7d. Failure to make report](43-21/43-21-7d.md) · 124 words
+- [N.J.S.A. 43:21-7e. Entitlement to refund or tax credit](43-21/43-21-7e.md) · 861 words
+- [N.J.S.A. 43:21-7f. Schedule of fines](43-21/43-21-7f.md) · 186 words
+- [N.J.S.A. 43:21-7g. Rules, regulations](43-21/43-21-7g.md) · 48 words
+- [N.J.S.A. 43:21-8. Period, election, and termination of employer's coverage](43-21/43-21-8.md) · 527 words
+- [N.J.S.A. 43:21-9. Unemployment compensation fund](43-21/43-21-9.md) · 1,605 words
+- [N.J.S.A. 43:21-9.1. Cancellation of record of checks not presented for payment within 6 years](43-21/43-21-9.1.md) · 87 words
+- [N.J.S.A. 43:21-10. Unemployment compensation commission](43-21/43-21-10.md) · 1,133 words
+- [N.J.S.A. 43:21-11. Administration](43-21/43-21-11.md) · 2,035 words
+- [N.J.S.A. 43:21-11.1. Administration; agricultural workers](43-21/43-21-11.1.md) · 107 words
+- [N.J.S.A. 43:21-11.2. Notice posting; penalties for violation](43-21/43-21-11.2.md) · 339 words
+- [N.J.S.A. 43:21-11.3. Returns for domestic service filed on calendar year basis; exceptions](43-21/43-21-11.3.md) · 369 words
+- [N.J.S.A. 43:21-11.4. Establishment of system of annual filings](43-21/43-21-11.4.md) · 140 words
+- [N.J.S.A. 43:21-11.5. Information regarding New Jersey Supplemental Nutrition Assistance Program on Department of Labor and Workforce Development communication](43-21/43-21-11.5.md) · 47 words
+- [N.J.S.A. 43:21-11.6. Report to Legislature, public, unemployment compensation benefit claims, appeals, processing](43-21/43-21-11.6.md) · 525 words
+- [N.J.S.A. 43:21-12. Employment service](43-21/43-21-12.md) · 534 words
+- [N.J.S.A. 43:21-12.3. Civil service, pension and other rights of employees not affected during period of service to Federal government](43-21/43-21-12.3.md) · 189 words
+- [N.J.S.A. 43:21-12.4. Commission may arrange with federal agencies for jobs for veterans; expenses](43-21/43-21-12.4.md) · 130 words
+- [N.J.S.A. 43:21-12.4a. Agreement with United States Secretary of Labor regarding payment of unemployment compensation to veterans](43-21/43-21-12.4a.md) · 162 words
+- [N.J.S.A. 43:21-12.4b. Actions taken by Division of Employment Security ratified](43-21/43-21-12.4b.md) · 34 words
+- [N.J.S.A. 43:21-12.5. Civil service employees of Employment Service Division remitted to state service; survey of personnel, duties and compensation](43-21/43-21-12.5.md) · 110 words
+- [N.J.S.A. 43:21-12.6. Adjustments of compensation](43-21/43-21-12.6.md) · 133 words
+- [N.J.S.A. 43:21-12.7. Administration by Civil Service Commission](43-21/43-21-12.7.md) · 22 words
+- [N.J.S.A. 43:21-12.8. Reconversion unemployment benefits for seamen; arrangements with federal officials](43-21/43-21-12.8.md) · 345 words
+- [N.J.S.A. 43:21-13. Unemployment compensation administration fund](43-21/43-21-13.md) · 735 words
+- [N.J.S.A. 43:21-14. Periodic contribution reports](43-21/43-21-14.md) · 2,577 words
+- [N.J.S.A. 43:21-14.1. Refund of contributions; claim](43-21/43-21-14.1.md) · 128 words
+- [N.J.S.A. 43:21-14.2. Termination of lien for contributions for certain years](43-21/43-21-14.2.md) · 132 words
+- [N.J.S.A. 43:21-14.3. Unemployment compensation interest repayment fund; deposits, administration and disbursement; special assessment against employers; exceptions](43-21/43-21-14.3.md) · 521 words
+- [N.J.S.A. 43:21-14.4. Withholding of payments to vendors for certain delinquent payments; administrative fees](43-21/43-21-14.4.md) · 489 words
+- [N.J.S.A. 43:21-14a. ZIP Code reporting](43-21/43-21-14a.md) · 67 words
+- [N.J.S.A. 43:21-14b. Information to Transportation commissioner](43-21/43-21-14b.md) · 44 words
+- [N.J.S.A. 43:21-15. Waiver of rights void](43-21/43-21-15.md) · 601 words
+- [N.J.S.A. 43:21-16. Unemployment compensation offenses and penalties](43-21/43-21-16.md) · 2,918 words
+- [N.J.S.A. 43:21-17. Representation in court or administrative proceeding](43-21/43-21-17.md) · 100 words
+- [N.J.S.A. 43:21-18. Nonliability of state](43-21/43-21-18.md) · 58 words
+- [N.J.S.A. 43:21-19. Definitions](43-21/43-21-19.md) · 8,158 words
+- [N.J.S.A. 43:21-19.2. Effective date and application of Act](43-21/43-21-19.2.md) · 94 words
+- [N.J.S.A. 43:21-19.3. Provisions dealing with exclusion of certain agents retroactive](43-21/43-21-19.3.md) · 51 words
+- [N.J.S.A. 43:21-19.4. Gratuities or tips; remuneration in lieu of](43-21/43-21-19.4.md) · 129 words
+- [N.J.S.A. 43:21-19.6. South Jersey Port Commission considered employer](43-21/43-21-19.6.md) · 85 words
+- [N.J.S.A. 43:21-20.1. Individuals employed part time; eligibility for benefits](43-21/43-21-20.1.md) · 90 words
+- [N.J.S.A. 43:21-20.2. Effective date](43-21/43-21-20.2.md) · 13 words
+- [N.J.S.A. 43:21-20.3. Definitions relative to unemployment insurance benefits](43-21/43-21-20.3.md) · 301 words
+- [N.J.S.A. 43:21-20.4. Application to provide shared work program](43-21/43-21-20.4.md) · 740 words
+- [N.J.S.A. 43:21-20.5. Revocation of approval](43-21/43-21-20.5.md) · 224 words
+- [N.J.S.A. 43:21-20.6. Eligibility for short-time benefits](43-21/43-21-20.6.md) · 284 words
+- [N.J.S.A. 43:21-20.7. Amount of short-time benefits paid](43-21/43-21-20.7.md) · 560 words
+- [N.J.S.A. 43:21-20.8. Beginning, expiration of payment of benefits](43-21/43-21-20.8.md) · 166 words
+- [N.J.S.A. 43:21-20.9. Manner of charging short-time benefits](43-21/43-21-20.9.md) · 28 words
+- [N.J.S.A. 43:21-20.10. Report to Legislature](43-21/43-21-20.10.md) · 72 words
+- [N.J.S.A. 43:21-20.11. Provisions in violation of federal law inoperative](43-21/43-21-20.11.md) · 29 words
+- [N.J.S.A. 43:21-20.12. Short title](43-21/43-21-20.12.md) · 22 words
+- [N.J.S.A. 43:21-20.13. Actions of division](43-21/43-21-20.13.md) · 419 words
+- [N.J.S.A. 43:21-20.14. Contributions to system, fund](43-21/43-21-20.14.md) · 275 words
+- [N.J.S.A. 43:21-20.15. Report on all shared work programs on website](43-21/43-21-20.15.md) · 294 words
+- [N.J.S.A. 43:21-21. Reciprocal benefit arrangements](43-21/43-21-21.md) · 864 words
+- [N.J.S.A. 43:21-22. Saving clause](43-21/43-21-22.md) · 69 words
+- [N.J.S.A. 43:21-23. Separability of provisions](43-21/43-21-23.md) · 39 words
+- [N.J.S.A. 43:21-24.1. Sale of surplus, obsolete or unsuitable property; disposition of proceeds](43-21/43-21-24.1.md) · 116 words
+- [N.J.S.A. 43:21-24.2. Contracts for payments under federal Temporary Unemployment Compensation Act of 1958](43-21/43-21-24.2.md) · 239 words
+- [N.J.S.A. 43:21-24.3. Benefit payments not chargeable to employers' accounts](43-21/43-21-24.3.md) · 20 words
+- [N.J.S.A. 43:21-24.4. Agreements with United States](43-21/43-21-24.4.md) · 160 words
+- [N.J.S.A. 43:21-24.11. Definitions](43-21/43-21-24.11.md) · 1,386 words
+- [N.J.S.A. 43:21-24.12. Effect of State law provisions relating to regular benefits on claims for, and the payment and charging of, extended benefits](43-21/43-21-24.12.md) · 116 words
+- [N.J.S.A. 43:21-24.13. Eligibility requirements for extended benefits](43-21/43-21-24.13.md) · 213 words
+- [N.J.S.A. 43:21-24.14. Weekly extended benefit rate](43-21/43-21-24.14.md) · 37 words
+- [N.J.S.A. 43:21-24.15. Total extended benefit amount](43-21/43-21-24.15.md) · 320 words
+- [N.J.S.A. 43:21-24.16. Beginning and termination of extended benefit period](43-21/43-21-24.16.md) · 79 words
+- [N.J.S.A. 43:21-24.17. Short title](43-21/43-21-24.17.md) · 19 words
+- [N.J.S.A. 43:21-24.18. Cessation of extended benefits when paid under an interstate claim in a state where an extended benefit period is not in effect](43-21/43-21-24.18.md) · 116 words
+- [N.J.S.A. 43:21-24.19. Ineligibility for benefits; failure to accept offer of, apply for or actively engage in seeking suitable work or dismissal for misconduct](43-21/43-21-24.19.md) · 960 words
+- [N.J.S.A. 43:21-24.20. Inapplicability of C.43:21-24.19](43-21/43-21-24.20.md) · 27 words
+- [N.J.S.A. 43:21-24.21. Definitions for purposes of Emergency Unemployment Benefits Program](43-21/43-21-24.21.md) · 409 words
+- [N.J.S.A. 43:21-24.22. Provision of weekly emergency unemployment benefits](43-21/43-21-24.22.md) · 163 words
+- [N.J.S.A. 43:21-24.23. Employer's account not charged; exceptions](43-21/43-21-24.23.md) · 114 words
+- [N.J.S.A. 43:21-24.24. Conditions for payment](43-21/43-21-24.24.md) · 97 words
+- [N.J.S.A. 43:21-24.25. Administrative actions to ensure proper payment of emergency unemployment benefits](43-21/43-21-24.25.md) · 107 words
+- [N.J.S.A. 43:21-24.26. Definitions relative to Emergency Unemployment Benefits Program](43-21/43-21-24.26.md) · 265 words
+- [N.J.S.A. 43:21-24.27. Emergency unemployment benefits](43-21/43-21-24.27.md) · 171 words
+- [N.J.S.A. 43:21-24.28. Charging of employer's account for emergency unemployment benefits](43-21/43-21-24.28.md) · 129 words
+- [N.J.S.A. 43:21-24.29. Payment of emergency unemployment benefits](43-21/43-21-24.29.md) · 60 words
+- [N.J.S.A. 43:21-24.30. Administrative actions to ensure payment to eligible individuals](43-21/43-21-24.30.md) · 78 words
+- [N.J.S.A. 43:21-25. Short title](43-21/43-21-25.md) · 15 words
+- [N.J.S.A. 43:21-26. Purpose](43-21/43-21-26.md) · 1,075 words
+- [N.J.S.A. 43:21-27. Definitions](43-21/43-21-27.md) · 3,280 words
+- [N.J.S.A. 43:21-28. Coverage](43-21/43-21-28.md) · 36 words
+- [N.J.S.A. 43:21-29. Compensable disability](43-21/43-21-29.md) · 445 words
+- [N.J.S.A. 43:21-29.2. Rights of employees who are organ, bone marrow donors](43-21/43-21-29.2.md) · 204 words
+- [N.J.S.A. 43:21-30. Nonduplication of benefits, exceptions, certain](43-21/43-21-30.md) · 568 words
+- [N.J.S.A. 43:21-30.1. Notice of unemployment compensation, conditions](43-21/43-21-30.1.md) · 50 words
+- [N.J.S.A. 43:21-31. Certain individuals excepted](43-21/43-21-31.md) · 99 words
+- [N.J.S.A. 43:21-32. Establishment of private plans](43-21/43-21-32.md) · 809 words
+- [N.J.S.A. 43:21-33. Election of employees; deduction of contributions](43-21/43-21-33.md) · 326 words
+- [N.J.S.A. 43:21-34. Existing plans](43-21/43-21-34.md) · 220 words
+- [N.J.S.A. 43:21-35. Termination of private plans](43-21/43-21-35.md) · 940 words
+- [N.J.S.A. 43:21-36. Additional benefits](43-21/43-21-36.md) · 89 words
+- [N.J.S.A. 43:21-37. Persons entitled to benefits](43-21/43-21-37.md) · 46 words
+- [N.J.S.A. 43:21-38. Duration of benefits](43-21/43-21-38.md) · 597 words
+- [N.J.S.A. 43:21-39. Limitation of benefits](43-21/43-21-39.md) · 835 words
+- [N.J.S.A. 43:21-39.1. Compensation for family temporary disability leave; conditions](43-21/43-21-39.1.md) · 1,490 words
+- [N.J.S.A. 43:21-39.2. Duration of family temporary disability leave; continuous or intermittent; certification](43-21/43-21-39.2.md) · 724 words
+- [N.J.S.A. 43:21-39.3. Payment of benefits for family temporary disability leave, continuous or intermittent](43-21/43-21-39.3.md) · 345 words
+- [N.J.S.A. 43:21-39.4. Availability of annual reports; contents](43-21/43-21-39.4.md) · 835 words
+- [N.J.S.A. 43:21-39.5. Temporary disability benefits, paid family leave benefits program; applications](43-21/43-21-39.5.md) · 396 words
+- [N.J.S.A. 43:21-40. Benefit rates, partial benefits](43-21/43-21-40.md) · 508 words
+- [N.J.S.A. 43:21-41. Entitlement for disability benefits](43-21/43-21-41.md) · 505 words
+- [N.J.S.A. 43:21-42. Payment of disability benefits; fund; deceased claimant; minors; representative appointed](43-21/43-21-42.md) · 482 words
+- [N.J.S.A. 43:21-45. Administration](43-21/43-21-45.md) · 302 words
+- [N.J.S.A. 43:21-45.1. Reciprocal agreements for certain temporary disability benefits](43-21/43-21-45.1.md) · 172 words
+- [N.J.S.A. 43:21-45.2. Implementation of disability insurance goals for timely determination and prompt payment](43-21/43-21-45.2.md) · 1,575 words
+- [N.J.S.A. 43:21-45.3. Contract for technical and support services and equipment to adapt and increase functionality of the administrative system](43-21/43-21-45.3.md) · 488 words
+- [N.J.S.A. 43:21-46. State disability benefits fund](43-21/43-21-46.md) · 889 words
+- [N.J.S.A. 43:21-47. Withdrawal from federal treasury](43-21/43-21-47.md) · 1,708 words
+- [N.J.S.A. 43:21-48. Assessment of costs of administration](43-21/43-21-48.md) · 429 words
+- [N.J.S.A. 43:21-49. Postings, notice and claims for disability benefits](43-21/43-21-49.md) · 982 words
+- [N.J.S.A. 43:21-50. Review](43-21/43-21-50.md) · 327 words
+- [N.J.S.A. 43:21-51. Fees of attorney and medical witnesses](43-21/43-21-51.md) · 157 words
+- [N.J.S.A. 43:21-52. Records and reports](43-21/43-21-52.md) · 217 words
+- [N.J.S.A. 43:21-53. Rights in payments](43-21/43-21-53.md) · 82 words
+- [N.J.S.A. 43:21-54. Financial responsibility under private plans](43-21/43-21-54.md) · 240 words
+- [N.J.S.A. 43:21-55. Penalties](43-21/43-21-55.md) · 625 words
+- [N.J.S.A. 43:21-55.1. Liability for repayment of disability benefits overpayments](43-21/43-21-55.1.md) · 389 words
+- [N.J.S.A. 43:21-55.2. Retaliation against employee for request, use of disability benefits prohibited; violations, penalties](43-21/43-21-55.2.md) · 569 words
+- [N.J.S.A. 43:21-56. Severability](43-21/43-21-56.md) · 96 words
+- [N.J.S.A. 43:21-57. Findings, declarations](43-21/43-21-57.md) · 372 words
+- [N.J.S.A. 43:21-58. Definitions](43-21/43-21-58.md) · 315 words
+- [N.J.S.A. 43:21-59. Counseling, Employability Development Plan](43-21/43-21-59.md) · 797 words
+- [N.J.S.A. 43:21-60. Requirements for provision of additional benefits](43-21/43-21-60.md) · 551 words
+- [N.J.S.A. 43:21-61. Additional benefits provided during completion of remedial education, vocational training](43-21/43-21-61.md) · 231 words
+- [N.J.S.A. 43:21-62. Notice of services, benefits available, applications](43-21/43-21-62.md) · 294 words
+- [N.J.S.A. 43:21-63. Allocation of moneys for education, training](43-21/43-21-63.md) · 153 words
+- [N.J.S.A. 43:21-65. Rules, regulations](43-21/43-21-65.md) · 37 words
+- [N.J.S.A. 43:21-67. Short title](43-21/43-21-67.md) · 18 words
+- [N.J.S.A. 43:21-68. Findings, declarations relative to small business](43-21/43-21-68.md) · 139 words
+- [N.J.S.A. 43:21-69. Definitions relative to self-employment assistance](43-21/43-21-69.md) · 345 words
+- [N.J.S.A. 43:21-70. Self-employment assistance allowance; conditions](43-21/43-21-70.md) · 448 words
+- [N.J.S.A. 43:21-71. Rules, regulations](43-21/43-21-71.md) · 33 words
+
+## Work First New Jersey (cash assistance)
+
+- [N.J.S.A. 44:10-1.1. Reference to county welfare board to mean reference to county welfare agency](44-10/44-10-1.1.md) · 44 words
+- [N.J.S.A. 44:10-1.2. Reference to program of assistance for dependent children to mean program of aid to families with dependent children](44-10/44-10-1.2.md) · 44 words
+- [N.J.S.A. 44:10-5.6. Payment cycles](44-10/44-10-5.6.md) · 55 words
+- [N.J.S.A. 44:10-5.7. Evaluation, implementation of system](44-10/44-10-5.7.md) · 219 words
+- [N.J.S.A. 44:10-5.8. Implementation plan, reports](44-10/44-10-5.8.md) · 113 words
+- [N.J.S.A. 44:10-5.9. Work First New Jersey program administrators, duties](44-10/44-10-5.9.md) · 695 words
+- [N.J.S.A. 44:10-9. Short title](44-10/44-10-9.md) · 14 words
+- [N.J.S.A. 44:10-10. Findings, declarations](44-10/44-10-10.md) · 153 words
+- [N.J.S.A. 44:10-11. Definitions](44-10/44-10-11.md) · 69 words
+- [N.J.S.A. 44:10-12. REACH program](44-10/44-10-12.md) · 102 words
+- [N.J.S.A. 44:10-13. Powers, duties of commissioner](44-10/44-10-13.md) · 340 words
+- [N.J.S.A. 44:10-14. Registration of able-bodied aid recipients](44-10/44-10-14.md) · 232 words
+- [N.J.S.A. 44:10-15. Individualized service plans](44-10/44-10-15.md) · 608 words
+- [N.J.S.A. 44:10-16. County planning committees](44-10/44-10-16.md) · 439 words
+- [N.J.S.A. 44:10-17. Reports](44-10/44-10-17.md) · 342 words
+- [N.J.S.A. 44:10-18. Independent evaluation](44-10/44-10-18.md) · 50 words
+- [N.J.S.A. 44:10-34. Definitions relative to welfare reform, work activity](44-10/44-10-34.md) · 904 words
+- [N.J.S.A. 44:10-35. Evaluation of caregiver's eligibility for benefits](44-10/44-10-35.md) · 57 words
+- [N.J.S.A. 44:10-36. Eligibility of parent for benefits](44-10/44-10-36.md) · 124 words
+- [N.J.S.A. 44:10-37. Certain income disregarded in computing benefit](44-10/44-10-37.md) · 237 words
+- [N.J.S.A. 44:10-38. Provision of supportive services](44-10/44-10-38.md) · 391 words
+- [N.J.S.A. 44:10-39. Subsidy for campus-based child care](44-10/44-10-39.md) · 53 words
+- [N.J.S.A. 44:10-40. Medical assistance allowed, certain](44-10/44-10-40.md) · 281 words
+- [N.J.S.A. 44:10-41. Report on Work First New Jersey program](44-10/44-10-41.md) · 358 words
+- [N.J.S.A. 44:10-42. Establishment, updating of standard of need](44-10/44-10-42.md) · 41 words
+- [N.J.S.A. 44:10-43. Rules, regulations](44-10/44-10-43.md) · 34 words
+- [N.J.S.A. 44:10-44. Definitions relative to welfare reform, eligibility](44-10/44-10-44.md) · 1,074 words
+- [N.J.S.A. 44:10-45. Determination of eligibility for benefits](44-10/44-10-45.md) · 444 words
+- [N.J.S.A. 44:10-46. Eligibility for persons with less than one year of State residence](44-10/44-10-46.md) · 74 words
+- [N.J.S.A. 44:10-47. Disclosure of applicant information](44-10/44-10-47.md) · 79 words
+- [N.J.S.A. 44:10-48. Eligibility of citizens, eligible aliens](44-10/44-10-48.md) · 502 words
+- [N.J.S.A. 44:10-49. Assignment of child support rights by signing application for benefits](44-10/44-10-49.md) · 200 words
+- [N.J.S.A. 44:10-50. Absent child, eligibility for benefits](44-10/44-10-50.md) · 145 words
+- [N.J.S.A. 44:10-51. Provision of emergency assistance](44-10/44-10-51.md) · 1,254 words
+- [N.J.S.A. 44:10-51.1. Emergency assistance payments, repayments](44-10/44-10-51.1.md) · 49 words
+- [N.J.S.A. 44:10-51.2. Rules, regulations](44-10/44-10-51.2.md) · 29 words
+- [N.J.S.A. 44:10-52. Opportunity for hearing](44-10/44-10-52.md) · 86 words
+- [N.J.S.A. 44:10-53. Waiving compliance with Work First New Jersey program for certain projects](44-10/44-10-53.md) · 179 words
+- [N.J.S.A. 44:10-54. Rules, regulations](44-10/44-10-54.md) · 34 words
+- [N.J.S.A. 44:10-55. Short title](44-10/44-10-55.md) · 17 words
+- [N.J.S.A. 44:10-56. Findings, declarations relative to Work First New Jersey Program](44-10/44-10-56.md) · 415 words
+- [N.J.S.A. 44:10-57. Definitions relative to Work First New Jersey program](44-10/44-10-57.md) · 1,303 words
+- [N.J.S.A. 44:10-58. Establishment of Work First New Jersey program](44-10/44-10-58.md) · 147 words
+- [N.J.S.A. 44:10-59. Primary responsibility for support; benefits eligibility](44-10/44-10-59.md) · 412 words
+- [N.J.S.A. 44:10-59.1. "State WFNJ Menstrual Hygiene Benefit Pilot Program" established](44-10/44-10-59.1.md) · 239 words
+- [N.J.S.A. 44:10-59.2. "State WFNJ Diaper Benefit Pilot Program" established](44-10/44-10-59.2.md) · 207 words
+- [N.J.S.A. 44:10-59.3. Report to Governor, Legislature](44-10/44-10-59.3.md) · 110 words
+- [N.J.S.A. 44:10-60. Requirements for benefits for individuals under 18 with a dependent child](44-10/44-10-60.md) · 522 words
+- [N.J.S.A. 44:10-62. Adult recipient to seek employment](44-10/44-10-62.md) · 1,293 words
+- [N.J.S.A. 44:10-62.1. Short title](44-10/44-10-62.1.md) · 22 words
+- [N.J.S.A. 44:10-62.2. Findings, declarations relative to "Public Assistance Cost Reduction and Transportation Independence Pilot Program Act."](44-10/44-10-62.2.md) · 210 words
+- [N.J.S.A. 44:10-62.3. Establishment of pilot program for transfer of ownership of surplus State motor vehicles to certain nonprofit entities](44-10/44-10-62.3.md) · 376 words
+- [N.J.S.A. 44:10-63.1. Work First New Jersey Program, failure to cooperate, sanctions](44-10/44-10-63.1.md) · 965 words
+- [N.J.S.A. 44:10-64. Satisfaction of sanction, repayment obligation](44-10/44-10-64.md) · 520 words
+- [N.J.S.A. 44:10-65. Community, alternative work experience not considered employment](44-10/44-10-65.md) · 216 words
+- [N.J.S.A. 44:10-66. Workers' compensation status of recipient participating in community alternative work experience](44-10/44-10-66.md) · 492 words
+- [N.J.S.A. 44:10-67. Injury, illness, death arising from community, alternative work experience](44-10/44-10-67.md) · 172 words
+- [N.J.S.A. 44:10-68. Action against program as tort claim](44-10/44-10-68.md) · 103 words
+- [N.J.S.A. 44:10-69. Reimbursement to tort claims fund](44-10/44-10-69.md) · 32 words
+- [N.J.S.A. 44:10-70. Rules, regulations](44-10/44-10-70.md) · 147 words
+- [N.J.S.A. 44:10-71. Definitions relative to Work First New Jersey program](44-10/44-10-71.md) · 367 words
+- [N.J.S.A. 44:10-72. Time limit on eligibility for benefits](44-10/44-10-72.md) · 452 words
+- [N.J.S.A. 44:10-73. Implementation of Work First New Jersey program by municipal or county agency, reimbursement](44-10/44-10-73.md) · 834 words
+- [N.J.S.A. 44:10-74. Allocation of federal funding](44-10/44-10-74.md) · 241 words
+- [N.J.S.A. 44:10-75. Implementation of electronic benefit distribution system](44-10/44-10-75.md) · 496 words
+- [N.J.S.A. 44:10-76. Social security number used as common identifier of individuals](44-10/44-10-76.md) · 64 words
+- [N.J.S.A. 44:10-77. Establishment, implementation of technological investments](44-10/44-10-77.md) · 64 words
+- [N.J.S.A. 44:10-78. Rules, regulations](44-10/44-10-78.md) · 34 words
+- [N.J.S.A. 44:10-79. Short title](44-10/44-10-79.md) · 19 words
+- [N.J.S.A. 44:10-80. Definitions relative to New Jersey Supplementary Food Stamp Program](44-10/44-10-80.md) · 61 words
+- [N.J.S.A. 44:10-81. New Jersey Supplementary Food Stamp Program](44-10/44-10-81.md) · 109 words
+- [N.J.S.A. 44:10-81.1. Food stamp application form, ordinary, concise language required](44-10/44-10-81.1.md) · 138 words
+- [N.J.S.A. 44:10-81.2. SNAP application process technologically upgraded](44-10/44-10-81.2.md) · 324 words
+- [N.J.S.A. 44:10-81.3. Streamlining SNAP application for senior citizens](44-10/44-10-81.3.md) · 297 words
+- [N.J.S.A. 44:10-81.4. Rules, regulations](44-10/44-10-81.4.md) · 39 words
+- [N.J.S.A. 44:10-81.5. SNAP application call center established](44-10/44-10-81.5.md) · 129 words
+- [N.J.S.A. 44:10-81.6. Maintain, conduct new outreach programs; "SNAP Navigator Program" established](44-10/44-10-81.6.md) · 356 words
+- [N.J.S.A. 44:10-81.7. Definitions](44-10/44-10-81.7.md) · 44 words
+- [N.J.S.A. 44:10-81.7a. Standard certification period, not less than 12 months within SNAP, conditions; definitions](44-10/44-10-81.7a.md) · 203 words
+- [N.J.S.A. 44:10-81.8. Training program established; assist in SNAP enrollment](44-10/44-10-81.8.md) · 347 words
+- [N.J.S.A. 44:10-81.9. Case tracking data published on Internet website](44-10/44-10-81.9.md) · 51 words
+- [N.J.S.A. 44:10-81.10. Waiver, approval application; rules, regulations](44-10/44-10-81.10.md) · 168 words
+- [N.J.S.A. 44:10-81.11. General program information, Supplemental Nutrition Assistance Program](44-10/44-10-81.11.md) · 57 words
+- [N.J.S.A. 44:10-82. Eligibility of noncitizen for program](44-10/44-10-82.md) · 891 words
+- [N.J.S.A. 44:10-83. State payment of county administrative costs](44-10/44-10-83.md) · 40 words
+- [N.J.S.A. 44:10-84. Noncitizen federal food stamp recipients not eligible](44-10/44-10-84.md) · 72 words
+- [N.J.S.A. 44:10-85. Rules, regulations](44-10/44-10-85.md) · 29 words
+- [N.J.S.A. 44:10-86. Short title](44-10/44-10-86.md) · 18 words
+- [N.J.S.A. 44:10-87. Findings, declarations regarding individual development accounts](44-10/44-10-87.md) · 243 words
+- [N.J.S.A. 44:10-88. Definitions regarding individual development accounts](44-10/44-10-88.md) · 340 words
+- [N.J.S.A. 44:10-89. New Jersey Individual Development Account Program](44-10/44-10-89.md) · 656 words
+- [N.J.S.A. 44:10-90. Opening an individual development account; conditions](44-10/44-10-90.md) · 1,335 words
+- [N.J.S.A. 44:10-91. Transfer of account on death of holder](44-10/44-10-91.md) · 164 words
+- [N.J.S.A. 44:10-92. Moneys in, interest on account not considered gross income](44-10/44-10-92.md) · 137 words
+- [N.J.S.A. 44:10-93. Regulations; consultation with Human Services](44-10/44-10-93.md) · 63 words
+- [N.J.S.A. 44:10-94. Report to Legislature](44-10/44-10-94.md) · 122 words
+- [N.J.S.A. 44:10-95. Short title](44-10/44-10-95.md) · 26 words
+- [N.J.S.A. 44:10-96. Definitions relative to the "New Jersey SNAP Employment and Training Provider 50/50 Match Project Act."](44-10/44-10-96.md) · 497 words
+- [N.J.S.A. 44:10-97. Establishment of New Jersey Supplemental Nutrition Assistant Program Employment and Training Provider 50/50 Match Project](44-10/44-10-97.md) · 214 words
+- [N.J.S.A. 44:10-97.1. New Jersey SNAP ETP participation not required to receive SNAP benefits; information provided to recipients](44-10/44-10-97.1.md) · 360 words
+- [N.J.S.A. 44:10-98. Proposals to participate in project](44-10/44-10-98.md) · 1,047 words
+- [N.J.S.A. 44:10-99. Collaboration between partnering providers and county welfare agencies](44-10/44-10-99.md) · 436 words
+- [N.J.S.A. 44:10-100. Programmatic functions required by partnering provider](44-10/44-10-100.md) · 827 words
+- [N.J.S.A. 44:10-101. County welfare agencies, departments to assist partnering providers](44-10/44-10-101.md) · 456 words
+- [N.J.S.A. 44:10-102. Submission of revised State Employment and Training Plan](44-10/44-10-102.md) · 520 words
+- [N.J.S.A. 44:10-102.1. New Jersey Supplemental Nutrition Assistance Program, community colleges, allowable services, partnering provider, 50/50 Match Project; definitions](44-10/44-10-102.1.md) · 313 words
+- [N.J.S.A. 44:10-103. Report to Governor, Legislature](44-10/44-10-103.md) · 174 words
+- [N.J.S.A. 44:10-104. Certain income excluded in determining eligibility](44-10/44-10-104.md) · 80 words
+- [N.J.S.A. 44:10-104.1. Assistance with applications; board of social services designee](44-10/44-10-104.1.md) · 111 words
+- [N.J.S.A. 44:10-105. Review of available data by commissioner](44-10/44-10-105.md) · 265 words
+- [N.J.S.A. 44:10-106. Report to Governor, Legislature](44-10/44-10-106.md) · 136 words
+- [N.J.S.A. 44:10-106.1. SNAP applicants, beneficiaries; biennial survey on application experience, difficulties; procedure](44-10/44-10-106.1.md) · 274 words
+- [N.J.S.A. 44:10-107. Definitions regarding mobile-friendly software and SNAP](44-10/44-10-107.md) · 135 words
+- [N.J.S.A. 44:10-108. Mobile-friendly software for SNAP recipients](44-10/44-10-108.md) · 188 words
+- [N.J.S.A. 44:10-109. Commissioner's application for waivers, grants](44-10/44-10-109.md) · 54 words
+- [N.J.S.A. 44:10-110. Rules, regulations](44-10/44-10-110.md) · 33 words
+- [N.J.S.A. 44:10-111. "State SNAP Minimum Benefit Program" established; definitions](44-10/44-10-111.md) · 300 words
+- [N.J.S.A. 44:10-112. Food and Nutrition Service, permit funds available, "Supplemental Nutrition Assistance Program", delivery fees](44-10/44-10-112.md) · 84 words
+
+## Security deposits for rentals
+
+- [N.J.S.A. 46:8-19. Security deposits; investment, deposit, disposition](46-8/46-8-19.md) · 1,249 words
+- [N.J.S.A. 46:8-19.1. Rules, regulations](46-8/46-8-19.1.md) · 80 words
+- [N.J.S.A. 46:8-20. Procedure on conveyance of property](46-8/46-8-20.md) · 316 words
+- [N.J.S.A. 46:8-21. Liability on transfer](46-8/46-8-21.md) · 179 words
+- [N.J.S.A. 46:8-21.1. Return of deposit; displaced tenant; termination of lease; civil penalties, certain](46-8/46-8-21.1.md) · 1,153 words
+- [N.J.S.A. 46:8-21.2. Limitation on amount of deposit](46-8/46-8-21.2.md) · 78 words
+- [N.J.S.A. 46:8-21.3. Security deposits prior to effective date of act; date of compliance](46-8/46-8-21.3.md) · 27 words
+- [N.J.S.A. 46:8-21.4. Small claims jurisdiction of actions on security deposits less than $5,000](46-8/46-8-21.4.md) · 67 words
+- [N.J.S.A. 46:8-21.5. Deposit recovery, certain; court action not required for tenant receiving financial assistance](46-8/46-8-21.5.md) · 53 words
+- [N.J.S.A. 46:8-22. Enforcement of trust by civil action](46-8/46-8-22.md) · 48 words
+- [N.J.S.A. 46:8-23. Statutory trust upon insolvency or bankruptcy of person receiving security deposit](46-8/46-8-23.md) · 52 words
+- [N.J.S.A. 46:8-24. Waiver by depositor prohibited](46-8/46-8-24.md) · 27 words
+- [N.J.S.A. 46:8-25. Unlawful diversion of trust funds; penalty](46-8/46-8-25.md) · 70 words
+- [N.J.S.A. 46:8-26. Application of act](46-8/46-8-26.md) · 47 words
+
+## Truth-in-Renting Act
+
+- [N.J.S.A. 46:8-43. Short title](46-8/46-8-43.md) · 13 words
+- [N.J.S.A. 46:8-44. Definitions](46-8/46-8-44.md) · 149 words
+- [N.J.S.A. 46:8-45. Statement of legal rights and responsibilities of tenants and landlords of rental dwelling units](46-8/46-8-45.md) · 192 words
+- [N.J.S.A. 46:8-46. Statement; distribution and posting by landlords](46-8/46-8-46.md) · 93 words
+- [N.J.S.A. 46:8-47. Violations of act; penalty](46-8/46-8-47.md) · 101 words
+- [N.J.S.A. 46:8-48. Offer of or entry into lease in violation of rights of tenants; termination of lease; exception](46-8/46-8-48.md) · 147 words
+- [N.J.S.A. 46:8-49. Waiver of right to receive or refusal to accept statement; effect](46-8/46-8-49.md) · 33 words
+- [N.J.S.A. 46:8-49.1. Landlord prohibited from requiring electronic payments from tenants](46-8/46-8-49.1.md) · 74 words
+- [N.J.S.A. 46:8-49.2. Receipt required](46-8/46-8-49.2.md) · 177 words
+- [N.J.S.A. 46:8-49.3. Acceptance by landlord of rent payment during three-day period](46-8/46-8-49.3.md) · 292 words
+- [N.J.S.A. 46:8-50. Notification, tenants, flood zone](46-8/46-8-50.md) · 877 words
+- [N.J.S.A. 46:8-51. Military, veteran housing allowance counted as income; definitions](46-8/46-8-51.md) · 225 words
+
+## Fair Chance in Housing Act
+
+- [N.J.S.A. 46:8-52. Short title](46-8/46-8-52.md) · 17 words
+- [N.J.S.A. 46:8-53. Findings, declarations regarding housing to those with criminal records](46-8/46-8-53.md) · 168 words
+- [N.J.S.A. 46:8-54. Definitions relative to housing to those with criminal records](46-8/46-8-54.md) · 271 words
+- [N.J.S.A. 46:8-55. Application process](46-8/46-8-55.md) · 216 words
+- [N.J.S.A. 46:8-56. Housing provider's consideration of applicant's record](46-8/46-8-56.md) · 574 words
+- [N.J.S.A. 46:8-57. Director preparation of model documents](46-8/46-8-57.md) · 299 words
+- [N.J.S.A. 46:8-58. Discriminatory advertisement by house provider, prohibited](46-8/46-8-58.md) · 278 words
+- [N.J.S.A. 46:8-59. Immunity](46-8/46-8-59.md) · 167 words
+- [N.J.S.A. 46:8-60. Drug, alcohol test, drug abuse treatment information; requirement by housing provider, prohibited](46-8/46-8-60.md) · 31 words
+- [N.J.S.A. 46:8-61. Unlawful acts by housing provider](46-8/46-8-61.md) · 90 words
+- [N.J.S.A. 46:8-62. Complaint data maintenance](46-8/46-8-62.md) · 118 words
+- [N.J.S.A. 46:8-63. Complaints, actions sought against housing provider](46-8/46-8-63.md) · 809 words
+- [N.J.S.A. 46:8-64. Rules, regulations](46-8/46-8-64.md) · 42 words
+
+## Open Public Records Act (OPRA)
+
+- [N.J.S.A. 47:1A-1. Legislative findings, declarations](47-1a/47-1A-1.md) · 217 words
+- [N.J.S.A. 47:1A-1.1. Definitions](47-1a/47-1A-1.1.md) · 3,489 words
+- [N.J.S.A. 47:1A-1.2. Restricted access to biotechnology trade secrets](47-1a/47-1A-1.2.md) · 74 words
+- [N.J.S.A. 47:1A-1.3. Certain firearms records considered public records](47-1a/47-1A-1.3.md) · 68 words
+- [N.J.S.A. 47:1A-2.2. Access to certain information by convict prohibited; exceptions](47-1a/47-1A-2.2.md) · 217 words
+- [N.J.S.A. 47:1A-3. Access to records of investigation in progress](47-1a/47-1A-3.md) · 583 words
+- [N.J.S.A. 47:1A-5. Times during which records may be inspected, examined, copied; access; copy fees](47-1a/47-1A-5.md) · 3,602 words
+- [N.J.S.A. 47:1A-5.1. Verified complaint, government records, requestor with intention to interrupt government functioning, protective order](47-1a/47-1A-5.1.md) · 414 words
+- [N.J.S.A. 47:1A-5.2. Prior written consent, subject, legal next of kin, indecent, graphic photograph, video footage](47-1a/47-1A-5.2.md) · 205 words
+- [N.J.S.A. 47:1A-5.3. Applicability](47-1a/47-1A-5.3.md) · 1,133 words
+- [N.J.S.A. 47:1A-6. Proceeding to challenge denial of access to record](47-1a/47-1A-6.md) · 338 words
+- [N.J.S.A. 47:1A-7. Government Records Council](47-1a/47-1A-7.md) · 1,968 words
+- [N.J.S.A. 47:1A-7.1. Complaints, appeals, Government Records Council, Superior Court, anonymous, fictitious identity, dismissal with prejudice](47-1a/47-1A-7.1.md) · 141 words
+- [N.J.S.A. 47:1A-8. Construction of act](47-1a/47-1A-8.md) · 37 words
+- [N.J.S.A. 47:1A-9. Other laws, regulations, privileges unaffected](47-1a/47-1A-9.md) · 141 words
+- [N.J.S.A. 47:1A-10. Personnel, pension records not considered public information; exceptions](47-1a/47-1A-10.md) · 186 words
+- [N.J.S.A. 47:1A-11. Violations, penalties, disciplinary proceeding](47-1a/47-1A-11.md) · 243 words
+- [N.J.S.A. 47:1A-12. Court rules](47-1a/47-1A-12.md) · 22 words
+- [N.J.S.A. 47:1A-13. Annual budget request for the council](47-1a/47-1A-13.md) · 35 words
+
+## Electric Discount and Energy Competition Act (clean energy, solar, net metering)
+
+- [N.J.S.A. 48:3-49. Short title](48-3/48-3-49.md) · 33 words
+- [N.J.S.A. 48:3-50. Findings, declarations relative to competition in the electric power and gas industries](48-3/48-3-50.md) · 950 words
+- [N.J.S.A. 48:3-51. Definitions relative to competition in certain industries](48-3/48-3-51.md) · 7,211 words
+- [N.J.S.A. 48:3-52. Electric public utilities, unbundled rate schedules](48-3/48-3-52.md) · 1,040 words
+- [N.J.S.A. 48:3-53. Provision of retail choice of electric power suppliers](48-3/48-3-53.md) · 185 words
+- [N.J.S.A. 48:3-54. Offering of customer account services on regulated basis](48-3/48-3-54.md) · 663 words
+- [N.J.S.A. 48:3-55. Competitive service to retail customers requires board approval](48-3/48-3-55.md) · 1,711 words
+- [N.J.S.A. 48:3-56. Board shall not regulate, fix, prescribe certain aspects of competitive services](48-3/48-3-56.md) · 1,642 words
+- [N.J.S.A. 48:3-57. Electric public utility to provide basic generation service; Retail Margin Fund, use; report](48-3/48-3-57.md) · 1,393 words
+- [N.J.S.A. 48:3-58. Gas public utilities, unbundled rate schedules](48-3/48-3-58.md) · 3,112 words
+- [N.J.S.A. 48:3-59. Requirements for electric public utility after retail choice](48-3/48-3-59.md) · 1,118 words
+- [N.J.S.A. 48:3-60. Societal benefits charge by public utility; "Universal Service Fund."](48-3/48-3-60.md) · 1,224 words
+- [N.J.S.A. 48:3-60.1. Imposition of certain charges by gas public utilities prohibited](48-3/48-3-60.1.md) · 71 words
+- [N.J.S.A. 48:3-60.2. BPU to provide equal opportunity for certain types of funding incentives for businesses](48-3/48-3-60.2.md) · 61 words
+- [N.J.S.A. 48:3-60.3. Credit against societal benefits charge permitted](48-3/48-3-60.3.md) · 399 words
+- [N.J.S.A. 48:3-60.4. Certain energy incentives available Statewide](48-3/48-3-60.4.md) · 81 words
+- [N.J.S.A. 48:3-61. Market transition charge for stranded costs](48-3/48-3-61.md) · 1,616 words
+- [N.J.S.A. 48:3-62. Authorization for issuance of transition bonds](48-3/48-3-62.md) · 1,619 words
+- [N.J.S.A. 48:3-63. Proceeds of transition bonds not considered income to utility; tax consequences of sale of assets](48-3/48-3-63.md) · 118 words
+- [N.J.S.A. 48:3-64. Bondable stranded costs rate orders](48-3/48-3-64.md) · 1,301 words
+- [N.J.S.A. 48:3-65. Orders become irrevocable upon issuance](48-3/48-3-65.md) · 232 words
+- [N.J.S.A. 48:3-66. State pledge to holders of transition bonds; orders not pledge of State's credit](48-3/48-3-66.md) · 373 words
+- [N.J.S.A. 48:3-67. Customers assessed for transition bond charges](48-3/48-3-67.md) · 90 words
+- [N.J.S.A. 48:3-68. Effectiveness of bondable stranded costs rate order](48-3/48-3-68.md) · 32 words
+- [N.J.S.A. 48:3-69. Recourse against issuer only](48-3/48-3-69.md) · 19 words
+- [N.J.S.A. 48:3-70. Electric public utility to maintain records of transition bond charges](48-3/48-3-70.md) · 81 words
+- [N.J.S.A. 48:3-71. Issuance of transition bonds; security](48-3/48-3-71.md) · 863 words
+- [N.J.S.A. 48:3-72. Transfer of bondable transition property](48-3/48-3-72.md) · 376 words
+- [N.J.S.A. 48:3-73. Successor to electric public utility](48-3/48-3-73.md) · 187 words
+- [N.J.S.A. 48:3-74. Application for bondable stranded costs rate order not required](48-3/48-3-74.md) · 124 words
+- [N.J.S.A. 48:3-75. Expedited judicial review of bondable stranded costs rate orders](48-3/48-3-75.md) · 280 words
+- [N.J.S.A. 48:3-76. Bondable transition property constitutes an account](48-3/48-3-76.md) · 281 words
+- [N.J.S.A. 48:3-77. Charges for sale, delivery of power to off-site customer](48-3/48-3-77.md) · 574 words
+- [N.J.S.A. 48:3-77.1. Utilization of locally franchised public utility electric distribution infrastructure](48-3/48-3-77.1.md) · 101 words
+- [N.J.S.A. 48:3-78. Electric power supplier license](48-3/48-3-78.md) · 1,484 words
+- [N.J.S.A. 48:3-79. Gas supplier license](48-3/48-3-79.md) · 1,167 words
+- [N.J.S.A. 48:3-80. Investigative powers of board relative to suppliers](48-3/48-3-80.md) · 451 words
+- [N.J.S.A. 48:3-81. Revocation, suspension, refusal to issue, renew supplier's license](48-3/48-3-81.md) · 369 words
+- [N.J.S.A. 48:3-82. Additional remedies](48-3/48-3-82.md) · 358 words
+- [N.J.S.A. 48:3-83. Violations, penalties](48-3/48-3-83.md) · 261 words
+- [N.J.S.A. 48:3-84. Rights, remedies, prohibitions; cumulative](48-3/48-3-84.md) · 131 words
+- [N.J.S.A. 48:3-85. Consumer protection standards](48-3/48-3-85.md) · 2,688 words
+- [N.J.S.A. 48:3-86. "Slamming" prevention; penalties](48-3/48-3-86.md) · 840 words
+- [N.J.S.A. 48:3-86.1. Definitions](48-3/48-3-86.1.md) · 119 words
+- [N.J.S.A. 48:3-86.2. "Energy Bill Watch", electricity, gas usage, cost notification](48-3/48-3-86.2.md) · 606 words
+- [N.J.S.A. 48:3-86.3. Information included in electric, gas public utility bills](48-3/48-3-86.3.md) · 141 words
+- [N.J.S.A. 48:3-87. Environmental disclosure requirements; standards; rules](48-3/48-3-87.md) · 7,810 words
+- [N.J.S.A. 48:3-87.1. Application to construct offshore wind project](48-3/48-3-87.1.md) · 2,668 words
+- [N.J.S.A. 48:3-87.2. Approval of project by board](48-3/48-3-87.2.md) · 222 words
+- [N.J.S.A. 48:3-87.2a. Findings, declarations](48-3/48-3-87.2a.md) · 431 words
+- [N.J.S.A. 48:3-87.2b. Definitions](48-3/48-3-87.2b.md) · 252 words
+- [N.J.S.A. 48:3-87.2c. Qualified offshore wind project, elect, retain, incremental federal tax benefits](48-3/48-3-87.2c.md) · 322 words
+- [N.J.S.A. 48:3-87.2d. Eligible qualified offshore wind project, retain, incremental federal tax benefits, file, compliance](48-3/48-3-87.2d.md) · 653 words
+- [N.J.S.A. 48:3-87.2e. Severability](48-3/48-3-87.2e.md) · 77 words
+- [N.J.S.A. 48:3-87.2f. Eligible qualified offshore wind project, retain, incremental federal tax benefits, report](48-3/48-3-87.2f.md) · 87 words
+- [N.J.S.A. 48:3-87.8. Energy storage analysis; report](48-3/48-3-87.8.md) · 486 words
+- [N.J.S.A. 48:3-87.9. Public utility to reduce use of electricity, natural gas in territory](48-3/48-3-87.9.md) · 1,589 words
+- [N.J.S.A. 48:3-87.10. Study to determine optimal voltage; benchmark energy and water use for certain commercial buildings](48-3/48-3-87.10.md) · 130 words
+- [N.J.S.A. 48:3-87.11. "Community Solar Energy Pilot Program"; rules, regulations](48-3/48-3-87.11.md) · 1,402 words
+- [N.J.S.A. 48:3-87.12. Application, approval process](48-3/48-3-87.12.md) · 630 words
+- [N.J.S.A. 48:3-87.13. Rules, regulations for "Dual-Use Solar Energy Pilot Program."](48-3/48-3-87.13.md) · 1,580 words
+- [N.J.S.A. 48:3-87.13a. Short title](48-3/48-3-87.13a.md) · 17 words
+- [N.J.S.A. 48:3-87.13b. Definitions; portable solar generation device exemptions, compliance with installation provisions, maximum power output](48-3/48-3-87.13b.md) · 595 words
+- [N.J.S.A. 48:3-87.14. Definitions; recycled materials manufacturing facility, exemption from renewable energy portfolio standards obligations](48-3/48-3-87.14.md) · 632 words
+- [N.J.S.A. 48:3-87.15. Water and energy usage report, data centers; definitions](48-3/48-3-87.15.md) · 1,382 words
+- [N.J.S.A. 48:3-88. Status of municipal systems, rural electric cooperatives, definition](48-3/48-3-88.md) · 468 words
+- [N.J.S.A. 48:3-89. Aggregator contracts; bundling restriction; tax treatment](48-3/48-3-89.md) · 242 words
+- [N.J.S.A. 48:3-90. Registration of private aggregator](48-3/48-3-90.md) · 198 words
+- [N.J.S.A. 48:3-91. Government aggregator](48-3/48-3-91.md) · 882 words
+- [N.J.S.A. 48:3-91.1. Written contract for procurement of certain electric and gas services for State or local government or aggregator](48-3/48-3-91.1.md) · 376 words
+- [N.J.S.A. 48:3-91.2. Request for inclusion in proposed contract](48-3/48-3-91.2.md) · 133 words
+- [N.J.S.A. 48:3-91.3. Determination of best contract for services; alternative forms of bidding; administrative fee](48-3/48-3-91.3.md) · 183 words
+- [N.J.S.A. 48:3-91.4. Provision in contract for additional locations, facilities of government](48-3/48-3-91.4.md) · 97 words
+- [N.J.S.A. 48:3-91.5. Regulations](48-3/48-3-91.5.md) · 28 words
+- [N.J.S.A. 48:3-91.6. Contracts for provision of alternative electrical energy systems; inclusion of local units in State contract, certain conditions; definitions](48-3/48-3-91.6.md) · 257 words
+- [N.J.S.A. 48:3-92. Government energy aggregation programs](48-3/48-3-92.md) · 966 words
+- [N.J.S.A. 48:3-93.1. Establishment, operation of government energy aggregation program](48-3/48-3-93.1.md) · 82 words
+- [N.J.S.A. 48:3-93.2. Rules, regulations relative to government energy aggregation](48-3/48-3-93.2.md) · 686 words
+- [N.J.S.A. 48:3-93.3. Contributions to campaign committees, candidates, office holders; restrictions; enforcement](48-3/48-3-93.3.md) · 1,693 words
+- [N.J.S.A. 48:3-94. Operation of government energy aggregation program](48-3/48-3-94.md) · 1,782 words
+- [N.J.S.A. 48:3-95. Rule adoptions by board](48-3/48-3-95.md) · 115 words
+- [N.J.S.A. 48:3-96. Standards for inspection, maintenance, repair, replacement of electric equipment, facilities](48-3/48-3-96.md) · 158 words
+- [N.J.S.A. 48:3-96.1. Electronic billing, payment by BPU customers, certain circumstances](48-3/48-3-96.1.md) · 121 words
+- [N.J.S.A. 48:3-97. Construction of act relative to DOT, DEP](48-3/48-3-97.md) · 116 words
+- [N.J.S.A. 48:3-98. Effective date; retroactivity](48-3/48-3-98.md) · 156 words
+
+## New Jersey Conflicts of Interest Law (state officials)
+
+- [N.J.S.A. 52:13D-12. Legislative findings](52-13d/52-13D-12.md) · 192 words
+- [N.J.S.A. 52:13D-13. Definitions](52-13d/52-13D-13.md) · 701 words
+- [N.J.S.A. 52:13D-14. State officer or employee or member of legislature; acceptance of thing of value to influence public duties](52-13d/52-13D-14.md) · 106 words
+- [N.J.S.A. 52:13D-15. Representation, appearance or negotiation, directly or indirectly, for acquisition or sale of property by state](52-13d/52-13D-15.md) · 140 words
+- [N.J.S.A. 52:13D-16. Certain representations, prohibited; exceptions](52-13d/52-13D-16.md) · 658 words
+- [N.J.S.A. 52:13D-17. Post-employment restrictions](52-13d/52-13D-17.md) · 277 words
+- [N.J.S.A. 52:13D-17.2. Definitions; violations; penalties](52-13d/52-13D-17.2.md) · 5,075 words
+- [N.J.S.A. 52:13D-17.3. Employment with casino permitted for certain members of municipal governing body; guidance offered](52-13d/52-13D-17.3.md) · 247 words
+- [N.J.S.A. 52:13D-18. Vote, other action by legislator or immediate family member with personal interest; prohibition](52-13d/52-13D-18.md) · 199 words
+- [N.J.S.A. 52:13D-19. Contracts of State agencies](52-13d/52-13D-19.md) · 451 words
+- [N.J.S.A. 52:13D-19.1. State officer, employee may enter into certain contracts with State agency](52-13d/52-13D-19.1.md) · 131 words
+- [N.J.S.A. 52:13D-19.1a. New Jersey Commission on Science, Innovation and Technology, grants](52-13d/52-13D-19.1a.md) · 109 words
+- [N.J.S.A. 52:13D-19.2. State officer, employee may enter into certain rental agreements with State agency](52-13d/52-13D-19.2.md) · 91 words
+- [N.J.S.A. 52:13D-19.3. Other provisions not altered or affected](52-13d/52-13D-19.3.md) · 16 words
+- [N.J.S.A. 52:13D-20. Representation of state agency in transaction involving pecuniary interest for legislator or state officer or employee](52-13d/52-13D-20.md) · 79 words
+- [N.J.S.A. 52:13D-21. State Ethics Commission; membership; powers; duties; penalties](52-13d/52-13D-21.md) · 1,861 words
+- [N.J.S.A. 52:13D-21.1. Certain State officers, employees, completion of training program on ethical standards required; annual briefing](52-13d/52-13D-21.1.md) · 138 words
+- [N.J.S.A. 52:13D-21.2. Restrictions on certain State employment for certain relatives of State employees, officers; definition](52-13d/52-13D-21.2.md) · 431 words
+- [N.J.S.A. 52:13D-22. Joint Legislative Committee on Ethical Standards; membership; powers; terms; duties; penalties](52-13d/52-13D-22.md) · 1,872 words
+- [N.J.S.A. 52:13D-22.1. Definition](52-13d/52-13D-22.1.md) · 89 words
+- [N.J.S.A. 52:13D-22.2. Timely postmark on mailed documents](52-13d/52-13D-22.2.md) · 46 words
+- [N.J.S.A. 52:13D-22.3. Weekend, holiday rule](52-13d/52-13D-22.3.md) · 41 words
+- [N.J.S.A. 52:13D-23. Codes of ethics](52-13d/52-13D-23.md) · 1,304 words
+- [N.J.S.A. 52:13D-24. Restriction of solicitation, receipt, etc. of certain things of value by certain State officers, employees](52-13d/52-13D-24.md) · 933 words
+- [N.J.S.A. 52:13D-24.1. Restriction on acceptance of gifts, etc. from lobbyist, governmental affairs agent by legislators, staff](52-13d/52-13D-24.1.md) · 375 words
+- [N.J.S.A. 52:13D-25. Disclosure or use for personal gain of information not available to public](52-13d/52-13D-25.md) · 106 words
+- [N.J.S.A. 52:13D-26. Inducing or attempting to induce legislative member or state officer or employee to violate act; penalty](52-13d/52-13D-26.md) · 71 words
+- [N.J.S.A. 52:13D-27. Short title](52-13d/52-13D-27.md) · 18 words
+
+## Administrative Procedure Act (New Jersey)
+
+- [N.J.S.A. 52:14B-1. Short title](52-14b/52-14B-1.md) · 14 words
+- [N.J.S.A. 52:14B-2. Definitions](52-14b/52-14B-2.md) · 434 words
+- [N.J.S.A. 52:14B-3. Additional requirements for rule-making](52-14b/52-14B-3.md) · 535 words
+- [N.J.S.A. 52:14B-3.1. Findings, declarations](52-14b/52-14B-3.1.md) · 177 words
+- [N.J.S.A. 52:14B-3.2. Definitions](52-14b/52-14B-3.2.md) · 184 words
+- [N.J.S.A. 52:14B-3.3. Appeal of permit decision by third party](52-14b/52-14B-3.3.md) · 67 words
+- [N.J.S.A. 52:14B-3a. Regulations relative to State agency rule-making; "regulatory guidance document" defined](52-14b/52-14B-3a.md) · 291 words
+- [N.J.S.A. 52:14B-4. Adoption, amendment, repeal of rules](52-14b/52-14B-4.md) · 2,018 words
+- [N.J.S.A. 52:14B-4.1. Rules, submission to Legislature; referral to committee](52-14b/52-14B-4.1.md) · 60 words
+- [N.J.S.A. 52:14B-4.1a. Compliance with interagency rules required; OAL review for clarity](52-14b/52-14B-4.1a.md) · 391 words
+- [N.J.S.A. 52:14B-4.1b. Housing affordability impact analysis](52-14b/52-14B-4.1b.md) · 472 words
+- [N.J.S.A. 52:14B-4.3. Concurrent resolution of Legislature to invalidate rules in whole or in part](52-14b/52-14B-4.3.md) · 93 words
+- [N.J.S.A. 52:14B-4.8. Votes on concurrent resolutions; recordation](52-14b/52-14B-4.8.md) · 24 words
+- [N.J.S.A. 52:14B-4.9. Proposed rule which revises, rescinds or replaces proposed, existing or suspended rule as new rule](52-14b/52-14B-4.9.md) · 53 words
+- [N.J.S.A. 52:14B-4.10. Changes to agency rule, certain, upon adoption](52-14b/52-14B-4.10.md) · 525 words
+- [N.J.S.A. 52:14B-5. Filing of rules; concurrent resolution of the Legislature; effect of publication](52-14b/52-14B-5.md) · 316 words
+- [N.J.S.A. 52:14B-5.1. Expiration of rules; continuation](52-14b/52-14B-5.1.md) · 522 words
+- [N.J.S.A. 52:14B-7. New Jersey Administrative Code; New Jersey Register; publication](52-14b/52-14B-7.md) · 487 words
+- [N.J.S.A. 52:14B-7.1. OAL to establish, maintain Internet publication of a State rule-making database](52-14b/52-14B-7.1.md) · 716 words
+- [N.J.S.A. 52:14B-8. Declaratory rulings](52-14b/52-14B-8.md) · 134 words
+- [N.J.S.A. 52:14B-9. Notice and hearing in contested cases](52-14b/52-14B-9.md) · 304 words
+- [N.J.S.A. 52:14B-9.1. Process for consideration and settlement of contested case](52-14b/52-14B-9.1.md) · 107 words
+- [N.J.S.A. 52:14B-10. Evidence; judicial notice; recommended report and decision; final decision; effective date](52-14b/52-14B-10.md) · 1,386 words
+- [N.J.S.A. 52:14B-10.2. Monetary fine, civil penalty, cure period; conditions; report publicly; rules, regulations](52-14b/52-14B-10.2.md) · 524 words
+- [N.J.S.A. 52:14B-11. Revocation, refusal to renew license, hearing required; exceptions](52-14b/52-14B-11.md) · 252 words
+- [N.J.S.A. 52:14B-12. Administrative review](52-14b/52-14B-12.md) · 52 words
+- [N.J.S.A. 52:14B-13. Effect of act on prior proceedings](52-14b/52-14B-13.md) · 19 words
+- [N.J.S.A. 52:14B-14. Severability](52-14b/52-14B-14.md) · 55 words
+- [N.J.S.A. 52:14B-15. General repealer](52-14b/52-14B-15.md) · 32 words
+- [N.J.S.A. 52:14B-16. Short title](52-14b/52-14B-16.md) · 16 words
+- [N.J.S.A. 52:14B-17. "Small business" defined](52-14b/52-14B-17.md) · 34 words
+- [N.J.S.A. 52:14B-18. Approaches](52-14b/52-14B-18.md) · 116 words
+- [N.J.S.A. 52:14B-19. Regulatory flexibility analysis](52-14b/52-14B-19.md) · 237 words
+- [N.J.S.A. 52:14B-20. Considered one rule](52-14b/52-14B-20.md) · 30 words
+- [N.J.S.A. 52:14B-21. Description of effects of rule](52-14b/52-14B-21.md) · 40 words
+- [N.J.S.A. 52:14B-21.1. Definitions relative to creation of uniform application form](52-14b/52-14B-21.1.md) · 133 words
+- [N.J.S.A. 52:14B-21.2. Establishment, maintenance of program](52-14b/52-14B-21.2.md) · 111 words
+- [N.J.S.A. 52:14B-21.3. Rules, regulations](52-14b/52-14B-21.3.md) · 26 words
+- [N.J.S.A. 52:14B-22. State policy to reduce confusion, costs in complying with State regulations](52-14b/52-14B-22.md) · 87 words
+- [N.J.S.A. 52:14B-23. Administrative agency standards, statement relative to federal requirements](52-14b/52-14B-23.md) · 140 words
+- [N.J.S.A. 52:14B-24. Applicability of act relative to federal requirements](52-14b/52-14B-24.md) · 53 words
+- [N.J.S.A. 52:14B-25. Definitions relative to certain mandate requirements, procedures for small municipalities](52-14b/52-14B-25.md) · 609 words
+- [N.J.S.A. 52:14B-26. Definitions relative to State and local agency business permits](52-14b/52-14B-26.md) · 131 words
+- [N.J.S.A. 52:14B-27. Periodic review of permits](52-14b/52-14B-27.md) · 379 words
+- [N.J.S.A. 52:14B-28. System of review of business permits issued](52-14b/52-14B-28.md) · 215 words
+- [N.J.S.A. 52:14B-29. Designation of contact person](52-14b/52-14B-29.md) · 258 words
+- [N.J.S.A. 52:14B-30. Report to Governor, Legislature](52-14b/52-14B-30.md) · 497 words
+- [N.J.S.A. 52:14B-31. Information required to be posted on State agency website](52-14b/52-14B-31.md) · 267 words
+
+## Uniform Construction Code Act
+
+- [N.J.S.A. 52:27D-119. Short title](52-27d/52-27D-119.md) · 19 words
+- [N.J.S.A. 52:27D-120. Purpose](52-27d/52-27D-120.md) · 187 words
+- [N.J.S.A. 52:27D-121. Definitions](52-27d/52-27D-121.md) · 892 words
+- [N.J.S.A. 52:27D-122. Legislative findings](52-27d/52-27D-122.md) · 261 words
+- [N.J.S.A. 52:27D-122.1. Findings, declarations relative to building construction codes](52-27d/52-27D-122.1.md) · 186 words
+- [N.J.S.A. 52:27D-122.2. Findings, declarations relative to energy efficiency in buildings](52-27d/52-27D-122.2.md) · 107 words
+- [N.J.S.A. 52:27D-123. State Uniform Construction Code; adoption](52-27d/52-27D-123.md) · 1,582 words
+- [N.J.S.A. 52:27D-123.1. Applicability over law or regulation to contrary](52-27d/52-27D-123.1.md) · 58 words
+- [N.J.S.A. 52:27D-123.2. Agricultural construction criteria](52-27d/52-27D-123.2.md) · 247 words
+- [N.J.S.A. 52:27D-123.3. High hazard uses](52-27d/52-27D-123.3.md) · 44 words
+- [N.J.S.A. 52:27D-123.4. Public assembly permit](52-27d/52-27D-123.4.md) · 69 words
+- [N.J.S.A. 52:27D-123.5. Building code, development](52-27d/52-27D-123.5.md) · 108 words
+- [N.J.S.A. 52:27D-123.6. Code conditions](52-27d/52-27D-123.6.md) · 120 words
+- [N.J.S.A. 52:27D-123.7. Findings, determinations, declarations](52-27d/52-27D-123.7.md) · 245 words
+- [N.J.S.A. 52:27D-123.8. Development of building code to foster housing rehabilitation](52-27d/52-27D-123.8.md) · 392 words
+- [N.J.S.A. 52:27D-123.9. Definitions relative to playground safety](52-27d/52-27D-123.9.md) · 348 words
+- [N.J.S.A. 52:27D-123.10. Rules, regulations pertinent to playgrounds](52-27d/52-27D-123.10.md) · 857 words
+- [N.J.S.A. 52:27D-123.11. Upgrading of playgrounds](52-27d/52-27D-123.11.md) · 299 words
+- [N.J.S.A. 52:27D-123.12. Conformity to rules, regulations required for receipt of State funding](52-27d/52-27D-123.12.md) · 198 words
+- [N.J.S.A. 52:27D-123.13. Automatic rain sensor, sprinkler, override irrigation cycle after adequate rainfall, required](52-27d/52-27D-123.13.md) · 86 words
+- [N.J.S.A. 52:27D-123.13a. Definitions](52-27d/52-27D-123.13a.md) · 111 words
+- [N.J.S.A. 52:27D-123.13b. Real property, contract of sale, automatic lawn sprinkler system, operational automatic rain sensor, smart sprinkler, monies in escrow, required](52-27d/52-27D-123.13b.md) · 337 words
+- [N.J.S.A. 52:27D-123.13c. Compliance, violations, fines](52-27d/52-27D-123.13c.md) · 105 words
+- [N.J.S.A. 52:27D-123.13d. Automatic lawn sprinkler system, common interest community, retrofitting, rain sensor, smart sprinkler](52-27d/52-27D-123.13d.md) · 45 words
+- [N.J.S.A. 52:27D-123.13e. Automatic lawn sprinkler system, commercial, retail, industrial property, retrofitting, rain sensor, smart sprinkler](52-27d/52-27D-123.13e.md) · 47 words
+- [N.J.S.A. 52:27D-123.14. Dimensional requirements for certain elevators](52-27d/52-27D-123.14.md) · 140 words
+- [N.J.S.A. 52:27D-123.15. Adaptability requirement; design standards](52-27d/52-27D-123.15.md) · 618 words
+- [N.J.S.A. 52:27D-123.16. Rules, regulations relative to home elevations](52-27d/52-27D-123.16.md) · 290 words
+- [N.J.S.A. 52:27D-123.17. Rules, regulations](52-27d/52-27D-123.17.md) · 184 words
+- [N.J.S.A. 52:27D-123.18. Rules, regulations](52-27d/52-27D-123.18.md) · 259 words
+- [N.J.S.A. 52:27D-123.19. Solar-ready building, warehouses](52-27d/52-27D-123.19.md) · 232 words
+- [N.J.S.A. 52:27D-123.20. Newly constructed townhouses, automatic fire sprinkling system installation; rules, regulations](52-27d/52-27D-123.20.md) · 416 words
+- [N.J.S.A. 52:27D-123a. Adoption of radon hazard code](52-27d/52-27D-123a.md) · 298 words
+- [N.J.S.A. 52:27D-123b. Construction to be in accordance with radon hazard code standards](52-27d/52-27D-123b.md) · 54 words
+- [N.J.S.A. 52:27D-123c. Certificate of occupancy contingent on conformity with radon hazard code standards](52-27d/52-27D-123c.md) · 54 words
+- [N.J.S.A. 52:27D-123d. Testing of building sites for presence of radon hazards](52-27d/52-27D-123d.md) · 57 words
+- [N.J.S.A. 52:27D-123e. Training of construction officials](52-27d/52-27D-123e.md) · 22 words
+- [N.J.S.A. 52:27D-123f. Carbon monoxide detectors required in certain structures](52-27d/52-27D-123f.md) · 234 words
+- [N.J.S.A. 52:27D-124. Powers of the commissioner](52-27d/52-27D-124.md) · 965 words
+- [N.J.S.A. 52:27D-124.1. Uniform construction code revolving fund](52-27d/52-27D-124.1.md) · 161 words
+- [N.J.S.A. 52:27D-124.2. Functions, etc. relating to energy subcode continued and transferred](52-27d/52-27D-124.2.md) · 77 words
+- [N.J.S.A. 52:27D-124.3. Submittal of bid, proposal by private agency under local public contracts law](52-27d/52-27D-124.3.md) · 173 words
+- [N.J.S.A. 52:27D-124.4. "Electronic Permit Processing Review System."](52-27d/52-27D-124.4.md) · 961 words
+- [N.J.S.A. 52:27D-124.5. Findings, declarations](52-27d/52-27D-124.5.md) · 424 words
+- [N.J.S.A. 52:27D-124.6. State Smart Solar Permitting Platform, definitions](52-27d/52-27D-124.6.md) · 1,862 words
+- [N.J.S.A. 52:27D-124a. Federal manufactured home safety and construction standards; administration and enforcement; reports](52-27d/52-27D-124a.md) · 117 words
+- [N.J.S.A. 52:27D-124b. Standards where no federal standard established; enforcement](52-27d/52-27D-124b.md) · 70 words
+- [N.J.S.A. 52:27D-124c. Inspection of factory, warehouse, or place of sale; monitoring inspection fee](52-27d/52-27D-124c.md) · 88 words
+- [N.J.S.A. 52:27D-124d. Manufacturers, distributors and dealers; records, reports and provision of information; inspection](52-27d/52-27D-124d.md) · 95 words
+- [N.J.S.A. 52:27D-124e. Violations; penalties; enforcement](52-27d/52-27D-124e.md) · 608 words
+- [N.J.S.A. 52:27D-124f. Rules and regulations](52-27d/52-27D-124f.md) · 24 words
+- [N.J.S.A. 52:27D-124g. Person aggrieved by ruling, action, order or notice; right to hearing](52-27d/52-27D-124g.md) · 65 words
+- [N.J.S.A. 52:27D-125. Code advisory board](52-27d/52-27D-125.md) · 464 words
+- [N.J.S.A. 52:27D-126. Appointment of construction official, subcode officials](52-27d/52-27D-126.md) · 1,772 words
+- [N.J.S.A. 52:27D-126.1. Fire prevention subcode officials; appointment; qualifications; removal](52-27d/52-27D-126.1.md) · 346 words
+- [N.J.S.A. 52:27D-126.2. Persons appointed as construction officials or subcode officials; licenses](52-27d/52-27D-126.2.md) · 174 words
+- [N.J.S.A. 52:27D-126.3. Establishment of emergency building inspection program](52-27d/52-27D-126.3.md) · 196 words
+- [N.J.S.A. 52:27D-126.4. Intermunicipal agreements for mutual construction code enforcement aid](52-27d/52-27D-126.4.md) · 104 words
+- [N.J.S.A. 52:27D-126.5. Powers, duties of persons deployed under emergency deployment program](52-27d/52-27D-126.5.md) · 79 words
+- [N.J.S.A. 52:27D-126.6. Injury, death benefits for officials, inspectors deployed](52-27d/52-27D-126.6.md) · 95 words
+- [N.J.S.A. 52:27D-126.7. Municipal participation voluntary; resolution of non-participation](52-27d/52-27D-126.7.md) · 143 words
+- [N.J.S.A. 52:27D-126.8. "County Code Enforcement Pilot Program"; definitions](52-27d/52-27D-126.8.md) · 397 words
+- [N.J.S.A. 52:27D-126a. Enforcing agency fees, surcharges](52-27d/52-27D-126a.md) · 155 words
+- [N.J.S.A. 52:27D-126b. Municipality; waiver of enforcing agency fees; ordinance](52-27d/52-27D-126b.md) · 49 words
+- [N.J.S.A. 52:27D-126c. Public building fee exemptions](52-27d/52-27D-126c.md) · 153 words
+- [N.J.S.A. 52:27D-126d. Waiver of enforcing agency fees](52-27d/52-27D-126d.md) · 147 words
+- [N.J.S.A. 52:27D-126e. Waiving of construction permit, enforcing agency fees for certain construction projects to benefit persons with disabilities](52-27d/52-27D-126e.md) · 534 words
+- [N.J.S.A. 52:27D-126f. Definitions relative to testing, inspecting elevator devices; alternative testing; rules, regulations; review, analysis](52-27d/52-27D-126f.md) · 967 words
+- [N.J.S.A. 52:27D-127. Construction board of appeals](52-27d/52-27D-127.md) · 580 words
+- [N.J.S.A. 52:27D-128. Substitute administration and enforcement](52-27d/52-27D-128.md) · 138 words
+- [N.J.S.A. 52:27D-129. State buildings and buildings of interstate agencies; outdoor advertising signs on public property](52-27d/52-27D-129.md) · 377 words
+- [N.J.S.A. 52:27D-130. Permit required; application; contents; issuance; transfer](52-27d/52-27D-130.md) · 685 words
+- [N.J.S.A. 52:27D-130.1. Construction permit surcharge fee; construction contracted for or conducted by municipality; prohibition](52-27d/52-27D-130.1.md) · 58 words
+- [N.J.S.A. 52:27D-130.2. Construction permit for installation or alteration of solar energy heating or cooling system; municipal fee or charge; prohibition](52-27d/52-27D-130.2.md) · 79 words
+- [N.J.S.A. 52:27D-130.3. State department or agency; fee; prohibition](52-27d/52-27D-130.3.md) · 45 words
+- [N.J.S.A. 52:27D-130.4. Rules, regulations adopted by DHSS relative to contaminated property; certification; definitions; enforcement](52-27d/52-27D-130.4.md) · 562 words
+- [N.J.S.A. 52:27D-130.5. Issuance of construction permit for child care, educational center for certain locations; certification required; remediation](52-27d/52-27D-130.5.md) · 1,014 words
+- [N.J.S.A. 52:27D-130.5a. Protection from mercury exposure; schools, community centers, child care centers](52-27d/52-27D-130.5a.md) · 1,132 words
+- [N.J.S.A. 52:27D-130.5b. Rules, regulations; protection against mercury exposure](52-27d/52-27D-130.5b.md) · 382 words
+- [N.J.S.A. 52:27D-130.5c. Standards, site inspections, removal, disposal of mercury in flooring material](52-27d/52-27D-130.5c.md) · 48 words
+- [N.J.S.A. 52:27D-130.5d. Public list of flooring materials, known, potential sources of mercury vapor emissions](52-27d/52-27D-130.5d.md) · 101 words
+- [N.J.S.A. 52:27D-130.5e. Air quality assessment, retesting, reevaluation, submitting results](52-27d/52-27D-130.5e.md) · 143 words
+- [N.J.S.A. 52:27D-130.5f. Public online database, entities testing for mercury-containing flooring](52-27d/52-27D-130.5f.md) · 128 words
+- [N.J.S.A. 52:27D-130.5g. Entities required to test, report mercury-containing flooring required to submit results](52-27d/52-27D-130.5g.md) · 45 words
+- [N.J.S.A. 52:27D-130.6. Green building manual, preparation, availability](52-27d/52-27D-130.6.md) · 141 words
+- [N.J.S.A. 52:27D-130.7. Grants to owner of licensed child care center; rules, regulations](52-27d/52-27D-130.7.md) · 236 words
+- [N.J.S.A. 52:27D-130.8. Adoption of ordinance requiring replacement for performance guarantee](52-27d/52-27D-130.8.md) · 84 words
+- [N.J.S.A. 52:27D-131. Construction permits; application, approval, expiration, cancellation, extension](52-27d/52-27D-131.md) · 770 words
+- [N.J.S.A. 52:27D-131.1. Removal, demolition of certain building, structure](52-27d/52-27D-131.1.md) · 223 words
+- [N.J.S.A. 52:27D-131.2. Short title](52-27d/52-27D-131.2.md) · 21 words
+- [N.J.S.A. 52:27D-131.3. Definitions](52-27d/52-27D-131.3.md) · 370 words
+- [N.J.S.A. 52:27D-131.4. Self-certification program established, design professionals](52-27d/52-27D-131.4.md) · 773 words
+- [N.J.S.A. 52:27D-131.5. Design professional, self-certification form, established; contents, website](52-27d/52-27D-131.5.md) · 981 words
+- [N.J.S.A. 52:27D-131.6. Community Affairs Department, enforcing agency, reasonable oversight](52-27d/52-27D-131.6.md) · 1,048 words
+- [N.J.S.A. 52:27D-131.7. Study, construction activity, self-certification program; report to Governor, Legislature](52-27d/52-27D-131.7.md) · 130 words
+- [N.J.S.A. 52:27D-132. Inspection of construction by enforcing agency; right of entry; stop construction orders; violations, reinspection](52-27d/52-27D-132.md) · 2,158 words
+- [N.J.S.A. 52:27D-132.1. Rules, regulations](52-27d/52-27D-132.1.md) · 192 words
+- [N.J.S.A. 52:27D-132.2. Findings, declarations](52-27d/52-27D-132.2.md) · 78 words
+- [N.J.S.A. 52:27D-132.3. Definitions](52-27d/52-27D-132.3.md) · 528 words
+- [N.J.S.A. 52:27D-132.4. Initial structural inspection, building components, primary load bearing system, covered building, timelines; reports](52-27d/52-27D-132.4.md) · 857 words
+- [N.J.S.A. 52:27D-132.5. Post-occupancy structural inspector, American Society of Civil Engineers protocols, similar, good faith performance of duties, civil liability, injury, prohibited](52-27d/52-27D-132.5.md) · 61 words
+- [N.J.S.A. 52:27D-133. Certificates of occupancy](52-27d/52-27D-133.md) · 370 words
+- [N.J.S.A. 52:27D-133.1. Definitions relative to certain swimming pools](52-27d/52-27D-133.1.md) · 123 words
+- [N.J.S.A. 52:27D-133.2. Valid bonding, grounding certificate; electrical certificate of compliance required](52-27d/52-27D-133.2.md) · 224 words
+- [N.J.S.A. 52:27D-133.3. Carbon monoxide sensor device required for issuance of certificate of occupancy; terms defined](52-27d/52-27D-133.3.md) · 476 words
+- [N.J.S.A. 52:27D-133.4. Rules, regulations](52-27d/52-27D-133.4.md) · 70 words
+- [N.J.S.A. 52:27D-133.5. Rules, regulations](52-27d/52-27D-133.5.md) · 52 words
+- [N.J.S.A. 52:27D-134. Appeal not automatic stay of order to stop construction](52-27d/52-27D-134.md) · 259 words
+- [N.J.S.A. 52:27D-135. Premanufactured systems](52-27d/52-27D-135.md) · 403 words
+- [N.J.S.A. 52:27D-136. Extension of reciprocity](52-27d/52-27D-136.md) · 149 words
+- [N.J.S.A. 52:27D-137. Review of plans and specifications and inspection of construction by the department](52-27d/52-27D-137.md) · 117 words
+- [N.J.S.A. 52:27D-138. Penalties](52-27d/52-27D-138.md) · 761 words
+- [N.J.S.A. 52:27D-138.1. Surcharge for violation of State Uniform Construction Code](52-27d/52-27D-138.1.md) · 135 words
+- [N.J.S.A. 52:27D-139. Effect of the promulgation of the code](52-27d/52-27D-139.md) · 179 words
+- [N.J.S.A. 52:27D-139.1. Fire safety maintenance code; municipalities or fire districts; adoption; enforcement](52-27d/52-27D-139.1.md) · 181 words
+- [N.J.S.A. 52:27D-140. Partial invalidity; severability](52-27d/52-27D-140.md) · 58 words
+- [N.J.S.A. 52:27D-141. Interpretation of powers](52-27d/52-27D-141.md) · 15 words
+
+## Fair Housing Act (affordable housing, Mount Laurel)
+
+- [N.J.S.A. 52:27D-301. Short title](52-27d/52-27D-301.md) · 14 words
+- [N.J.S.A. 52:27D-302. Findings](52-27d/52-27D-302.md) · 1,224 words
+- [N.J.S.A. 52:27D-303. Declarations](52-27d/52-27D-303.md) · 110 words
+- [N.J.S.A. 52:27D-304. Definitions](52-27d/52-27D-304.md) · 1,429 words
+- [N.J.S.A. 52:27D-304.1. Council on Affordable Housing abolished; report to Governor, Legislature, municipalities](52-27d/52-27D-304.1.md) · 4,084 words
+- [N.J.S.A. 52:27D-304.1a. Municipal clerk, authority, written statement, support of affordable housing programs, projects, indication of need](52-27d/52-27D-304.1a.md) · 126 words
+- [N.J.S.A. 52:27D-304.2. Municipal present need, 10-year round, determination of affordable housing obligations](52-27d/52-27D-304.2.md) · 339 words
+- [N.J.S.A. 52:27D-304.3. Present, prospective fair share obligation, low- and moderate-income housing, methodologies](52-27d/52-27D-304.3.md) · 1,184 words
+- [N.J.S.A. 52:27D-304.4. Priority consideration, municipalities in compliance, fair share housing](52-27d/52-27D-304.4.md) · 431 words
+- [N.J.S.A. 52:27D-310. Essential components of municipality's housing element](52-27d/52-27D-310.md) · 493 words
+- [N.J.S.A. 52:27D-310.1. Computing municipal adjustment, exclusions](52-27d/52-27D-310.1.md) · 510 words
+- [N.J.S.A. 52:27D-310.2. Reservation of park land](52-27d/52-27D-310.2.md) · 83 words
+- [N.J.S.A. 52:27D-311. Provision of fair share by municipality](52-27d/52-27D-311.md) · 2,323 words
+- [N.J.S.A. 52:27D-311.1. Demolition invalidated](52-27d/52-27D-311.1.md) · 141 words
+- [N.J.S.A. 52:27D-311.2. Purchase of privately owned land by municipality for fair share housing](52-27d/52-27D-311.2.md) · 165 words
+- [N.J.S.A. 52:27D-311a. Adaptability requirement; "new construction" defined](52-27d/52-27D-311a.md) · 65 words
+- [N.J.S.A. 52:27D-311b. Assurance of adaptability requirements; council measures](52-27d/52-27D-311b.md) · 263 words
+- [N.J.S.A. 52:27D-312. Regional contribution agreements](52-27d/52-27D-312.md) · 1,381 words
+- [N.J.S.A. 52:27D-313. Petition for substantive certification](52-27d/52-27D-313.md) · 421 words
+- [N.J.S.A. 52:27D-313.2. "Affordable Housing Dispute Resolution Program" established](52-27d/52-27D-313.2.md) · 623 words
+- [N.J.S.A. 52:27D-313.3. Adoption of transitional rules, regulations, implementation, affordable housing, timeline; Uniform Housing Affordability Controls, update](52-27d/52-27D-313.3.md) · 546 words
+- [N.J.S.A. 52:27D-320. "New Jersey Affordable Housing Trust Fund."](52-27d/52-27D-320.md) · 2,072 words
+- [N.J.S.A. 52:27D-320.1. Appropriation to the "New Jersey Affordable Housing Trust Fund."](52-27d/52-27D-320.1.md) · 200 words
+- [N.J.S.A. 52:27D-321. Affordable housing assistance](52-27d/52-27D-321.md) · 1,420 words
+- [N.J.S.A. 52:27D-321.1. Allocation of low-income tax credits](52-27d/52-27D-321.1.md) · 154 words
+- [N.J.S.A. 52:27D-321.2. Maintenance, publishing of annual report by NJHMFA](52-27d/52-27D-321.2.md) · 88 words
+- [N.J.S.A. 52:27D-321.3. Findings, declarations relative to online marketing of affordable housing units](52-27d/52-27D-321.3.md) · 340 words
+- [N.J.S.A. 52:27D-321.4. Definitions relative to online marketing of affordable housing units](52-27d/52-27D-321.4.md) · 142 words
+- [N.J.S.A. 52:27D-321.5. Administration of online portal](52-27d/52-27D-321.5.md) · 23 words
+- [N.J.S.A. 52:27D-321.6. Requirements for implementing marketing plan](52-27d/52-27D-321.6.md) · 1,028 words
+- [N.J.S.A. 52:27D-321.7. Municipalities to submit information, affordable, veteran, senior citizen housing; definitions](52-27d/52-27D-321.7.md) · 415 words
+- [N.J.S.A. 52:27D-324. Agency administration of controls, agreements to provide services](52-27d/52-27D-324.md) · 209 words
+- [N.J.S.A. 52:27D-325. Municipal powers](52-27d/52-27D-325.md) · 200 words
+- [N.J.S.A. 52:27D-329. Prior law applicable](52-27d/52-27D-329.md) · 43 words
+- [N.J.S.A. 52:27D-329.1. Coordination, review of housing elements](52-27d/52-27D-329.1.md) · 215 words
+- [N.J.S.A. 52:27D-329.2. Authorization of municipality to impose, collect development fees](52-27d/52-27D-329.2.md) · 2,024 words
+- [N.J.S.A. 52:27D-329.4. Maintenance, publication of up-to-date municipal status report](52-27d/52-27D-329.4.md) · 245 words
+- [N.J.S.A. 52:27D-329.5. Short title](52-27d/52-27D-329.5.md) · 26 words
+- [N.J.S.A. 52:27D-329.6. Findings, declarations relative to housing rehabilitation and assistance](52-27d/52-27D-329.6.md) · 248 words
+- [N.J.S.A. 52:27D-329.7. Urban Housing Assistance Program, "Urban Housing Assistance Fund"; rules, regulations](52-27d/52-27D-329.7.md) · 354 words
+- [N.J.S.A. 52:27D-329.8. Annual appropriation](52-27d/52-27D-329.8.md) · 205 words
+- [N.J.S.A. 52:27D-329.9. Developments, certain, in certain regional planning entities](52-27d/52-27D-329.9.md) · 419 words
+- [N.J.S.A. 52:27D-329.20. Multigenerational Family Housing Continuity Commission](52-27d/52-27D-329.20.md) · 618 words
+
+## Property taxation
+
+- [N.J.S.A. 54:4-1. Property subject to taxation](54-4/54-4-1.md) · 624 words
+- [N.J.S.A. 54:4-1.1. Pending litigation unaffected; effect on existing assessment, lien, or obligation to pay taxes; omitted property](54-4/54-4-1.1.md) · 155 words
+- [N.J.S.A. 54:4-1.2. Short title](54-4/54-4-1.2.md) · 15 words
+- [N.J.S.A. 54:4-1.3. Legislative findings and determinations](54-4/54-4-1.3.md) · 439 words
+- [N.J.S.A. 54:4-1.4. Definitions](54-4/54-4-1.4.md) · 780 words
+- [N.J.S.A. 54:4-1.5. Manufactured homes subject to taxation as real property](54-4/54-4-1.5.md) · 112 words
+- [N.J.S.A. 54:4-1.6. Municipal service fee; ordinance; imposition on manufactured homes in mobile home park; determination of amount; collection by owner of mobile home park; transmittal; interest on delinquencies; rent surcharge](54-4/54-4-1.6.md) · 445 words
+- [N.J.S.A. 54:4-1.7. Sales tax; imposition on manufacturer's invoice price of manufactured home on first sale](54-4/54-4-1.7.md) · 38 words
+- [N.J.S.A. 54:4-1.8. Trailers; inapplicability of act](54-4/54-4-1.8.md) · 11 words
+- [N.J.S.A. 54:4-1.9. Transfer inheritance and estate tax; application to manufactured homes](54-4/54-4-1.9.md) · 35 words
+- [N.J.S.A. 54:4-1.10. Tax exempt real property; activity conducted for profit; tax liability of private party](54-4/54-4-1.10.md) · 124 words
+- [N.J.S.A. 54:4-1.11. Procedures for administration of tax](54-4/54-4-1.11.md) · 80 words
+- [N.J.S.A. 54:4-1.12. Storage tank deemed real property](54-4/54-4-1.12.md) · 65 words
+- [N.J.S.A. 54:4-1.13. Short title](54-4/54-4-1.13.md) · 15 words
+- [N.J.S.A. 54:4-1.14. Findings, declarations](54-4/54-4-1.14.md) · 204 words
+- [N.J.S.A. 54:4-1.15. Definitions](54-4/54-4-1.15.md) · 140 words
+- [N.J.S.A. 54:4-1.16. Schedule for reducing assessment](54-4/54-4-1.16.md) · 244 words
+- [N.J.S.A. 54:4-1.17. Construction of 1997 utility tax act](54-4/54-4-1.17.md) · 314 words
+- [N.J.S.A. 54:4-1.18. Definitions relative to taxation of recreational vehicles](54-4/54-4-1.18.md) · 157 words
+- [N.J.S.A. 54:4-1.19. Exemption from taxation as real property for certain recreational vehicles](54-4/54-4-1.19.md) · 19 words
+- [N.J.S.A. 54:4-1.20. Outdoor advertising sign, structure deemed real property](54-4/54-4-1.20.md) · 79 words
+- [N.J.S.A. 54:4-2. Taxation of property of corporations](54-4/54-4-2.md) · 30 words
+- [N.J.S.A. 54:4-2.2a. State property defined](54-4/54-4-2.2a.md) · 85 words
+- [N.J.S.A. 54:4-2.2b. State property; assessment and subjection to in lieu tax payment](54-4/54-4-2.2b.md) · 41 words
+- [N.J.S.A. 54:4-2.2c. Statements of taxable value](54-4/54-4-2.2c.md) · 62 words
+- [N.J.S.A. 54:4-2.2d. Review and revision of list and assessment by director; notice; finality of determination by director](54-4/54-4-2.2d.md) · 79 words
+- [N.J.S.A. 54:4-2.2e. State's liability for in lieu tax payments; computation; limitations](54-4/54-4-2.2e.md) · 204 words
+- [N.J.S.A. 54:4-2.2e1. Adjustments to in lieu of tax payment](54-4/54-4-2.2e1.md) · 310 words
+- [N.J.S.A. 54:4-2.2f. Certification of amount of liability](54-4/54-4-2.2f.md) · 49 words
+- [N.J.S.A. 54:4-2.2g. Annual appropriation; inclusion in budget](54-4/54-4-2.2g.md) · 46 words
+- [N.J.S.A. 54:4-2.2h. Anticipation by municipalities in preparation of annual budget](54-4/54-4-2.2h.md) · 35 words
+- [N.J.S.A. 54:4-2.2i. Payment; dates](54-4/54-4-2.2i.md) · 24 words
+- [N.J.S.A. 54:4-2.2j. Appropriation lower than amount necessary for full funding; apportionment of payments](54-4/54-4-2.2j.md) · 52 words
+- [N.J.S.A. 54:4-2.2k. Rules and regulations; access to facts and information](54-4/54-4-2.2k.md) · 43 words
+- [N.J.S.A. 54:4-2.3. Exempt property leased to person whose property is not exempt](54-4/54-4-2.3.md) · 51 words
+- [N.J.S.A. 54:4-2.4. Leasehold less than calendar year; proportionate assessment](54-4/54-4-2.4.md) · 63 words
+- [N.J.S.A. 54:4-2.5. Added Assessment Lists](54-4/54-4-2.5.md) · 94 words
+- [N.J.S.A. 54:4-2.6. Collection of taxes on leasehold estate](54-4/54-4-2.6.md) · 38 words
+- [N.J.S.A. 54:4-2.7. Appeal](54-4/54-4-2.7.md) · 52 words
+- [N.J.S.A. 54:4-2.8. Lien upon leasehold estate](54-4/54-4-2.8.md) · 23 words
+- [N.J.S.A. 54:4-2.9. Proportionate cancellation on termination of leasehold estate](54-4/54-4-2.9.md) · 70 words
+- [N.J.S.A. 54:4-2.10. Anticipation of taxes to be collected from leasehold estates](54-4/54-4-2.10.md) · 52 words
+- [N.J.S.A. 54:4-2.11. Leasehold estates existing October 1, 1949](54-4/54-4-2.11.md) · 33 words
+- [N.J.S.A. 54:4-2.12. Application of act, exemptions](54-4/54-4-2.12.md) · 198 words
+- [N.J.S.A. 54:4-2.13. Effective date](54-4/54-4-2.13.md) · 13 words
+- [N.J.S.A. 54:4-2.25. Standard of value for assessment of real property; taxable value](54-4/54-4-2.25.md) · 79 words
+- [N.J.S.A. 54:4-2.26. Percentage level of taxable value; limits](54-4/54-4-2.26.md) · 43 words
+- [N.J.S.A. 54:4-2.27. Time for establishment of percentage level of taxable value; uniform application; alteration; failure to establish](54-4/54-4-2.27.md) · 252 words
+- [N.J.S.A. 54:4-2.31. Personal property classifications; rules and regulations](54-4/54-4-2.31.md) · 29 words
+- [N.J.S.A. 54:4-2.32. Partial invalidity](54-4/54-4-2.32.md) · 63 words
+- [N.J.S.A. 54:4-2.33. Repeals](54-4/54-4-2.33.md) · 27 words
+- [N.J.S.A. 54:4-2.34. Applicability of act](54-4/54-4-2.34.md) · 177 words
+- [N.J.S.A. 54:4-2.35. Intention of legislature](54-4/54-4-2.35.md) · 89 words
+- [N.J.S.A. 54:4-2.37. Time of performance](54-4/54-4-2.37.md) · 35 words
+- [N.J.S.A. 54:4-2.38. Time of performance](54-4/54-4-2.38.md) · 35 words
+- [N.J.S.A. 54:4-2.39. Return of tangible personal property used in business](54-4/54-4-2.39.md) · 309 words
+- [N.J.S.A. 54:4-2.40. Failure to file return; penalty](54-4/54-4-2.40.md) · 207 words
+- [N.J.S.A. 54:4-2.41. Use of returns; destruction](54-4/54-4-2.41.md) · 98 words
+- [N.J.S.A. 54:4-2.42. Confidential nature of returns](54-4/54-4-2.42.md) · 213 words
+- [N.J.S.A. 54:4-2.43. Co-operation and assistance of assessors and public officials](54-4/54-4-2.43.md) · 132 words
+- [N.J.S.A. 54:4-2.44. Standard of value; assessment](54-4/54-4-2.44.md) · 39 words
+- [N.J.S.A. 54:4-2.45. True value of property; determination and reporting](54-4/54-4-2.45.md) · 179 words
+- [N.J.S.A. 54:4-2.46. Time of determining true value; assessment date](54-4/54-4-2.46.md) · 67 words
+- [N.J.S.A. 54:4-2.47. Taxable value of tangible personal property; computation](54-4/54-4-2.47.md) · 253 words
+- [N.J.S.A. 54:4-2.48. Return of taxable personal property; filing; review, audit and determination](54-4/54-4-2.48.md) · 190 words
+- [N.J.S.A. 54:4-2.49. Failure to file return; penalty](54-4/54-4-2.49.md) · 216 words
+- [N.J.S.A. 54:4-2.49a. No first year payment](54-4/54-4-2.49a.md) · 57 words
+- [N.J.S.A. 54:4-2.50. Rules and regulations](54-4/54-4-2.50.md) · 17 words
+- [N.J.S.A. 54:4-2.51. Partial invalidity](54-4/54-4-2.51.md) · 40 words
+- [N.J.S.A. 54:4-2.52. Repealed](54-4/54-4-2.52.md) · 75 words
+- [N.J.S.A. 54:4-2.53. Application of act](54-4/54-4-2.53.md) · 147 words
+- [N.J.S.A. 54:4-3.3. Exemption of public property](54-4/54-4-3.3.md) · 323 words
+- [N.J.S.A. 54:4-3.3a. Real property acquired by state, state agency or state authority; exemption during period following acquisition](54-4/54-4-3.3a.md) · 38 words
+- [N.J.S.A. 54:4-3.3b. Date of commencement of exemption](54-4/54-4-3.3b.md) · 119 words
+- [N.J.S.A. 54:4-3.3c. Acquisition defined](54-4/54-4-3.3c.md) · 38 words
+- [N.J.S.A. 54:4-3.3d. Liability of state for taxes after acquisition](54-4/54-4-3.3d.md) · 131 words
+- [N.J.S.A. 54:4-3.3e. Jurisdiction over dispute](54-4/54-4-3.3e.md) · 88 words
+- [N.J.S.A. 54:4-3.3f. Inapplicability of act to taxes or payments in lieu of taxes provided by law; priority of conflicting laws](54-4/54-4-3.3f.md) · 193 words
+- [N.J.S.A. 54:4-3.3g. Definitions relative to certain properties acquired by municipalities](54-4/54-4-3.3g.md) · 509 words
+- [N.J.S.A. 54:4-3.4. Exemption of certain property of Passaic valley sewerage commission](54-4/54-4-3.4.md) · 91 words
+- [N.J.S.A. 54:4-3.5. Exemption of property used for military purposes](54-4/54-4-3.5.md) · 148 words
+- [N.J.S.A. 54:4-3.6. Tax exempt property](54-4/54-4-3.6.md) · 1,079 words
+- [N.J.S.A. 54:4-3.6a. Exemption of property of nonprofit association used for production and broadcasting of educational television and radio](54-4/54-4-3.6a.md) · 158 words
+- [N.J.S.A. 54:4-3.6b. Continuation on transfer from one to another nonprofit organization](54-4/54-4-3.6b.md) · 95 words
+- [N.J.S.A. 54:4-3.6c. Charitable or religious associations or corporations; failure to file timely claim; refund; ordinance of municipality](54-4/54-4-3.6c.md) · 100 words
+- [N.J.S.A. 54:4-3.6d. Lease of tax exempt property](54-4/54-4-3.6d.md) · 166 words
+- [N.J.S.A. 54:4-3.6e. Leased school district property](54-4/54-4-3.6e.md) · 34 words
+- [N.J.S.A. 54:4-3.6f. Exemption from property taxation, special assessments for certain sports and entertainment projects](54-4/54-4-3.6f.md) · 161 words
+- [N.J.S.A. 54:4-3.6g. Payment of net rents, revenues to city, independent audits](54-4/54-4-3.6g.md) · 254 words
+- [N.J.S.A. 54:4-3.6h. Powers, rights, privileges exercised by city](54-4/54-4-3.6h.md) · 64 words
+- [N.J.S.A. 54:4-3.6i. Terms defined](54-4/54-4-3.6i.md) · 70 words
+- [N.J.S.A. 54:4-3.6j. Exemption from taxation for certain properties used as hospital or satellite emergency care facility; definitions](54-4/54-4-3.6j.md) · 457 words
+- [N.J.S.A. 54:4-3.7. Charitable institution tax exemption](54-4/54-4-3.7.md) · 69 words
+- [N.J.S.A. 54:4-3.9. Exemption of burial grounds and vaults](54-4/54-4-3.9.md) · 75 words
+- [N.J.S.A. 54:4-3.10. Property of firefighters' association, exemption from taxation](54-4/54-4-3.10.md) · 156 words
+- [N.J.S.A. 54:4-3.11. Exemption of franchises; railroad and canal property](54-4/54-4-3.11.md) · 50 words
+- [N.J.S.A. 54:4-3.13. Exemption of property of public fire patrol or salvage corps](54-4/54-4-3.13.md) · 60 words
+- [N.J.S.A. 54:4-3.15. Exemption of property used by veterans who sustained a permanent disability](54-4/54-4-3.15.md) · 96 words
+- [N.J.S.A. 54:4-3.18. Exemption of turnpikes](54-4/54-4-3.18.md) · 24 words
+- [N.J.S.A. 54:4-3.19. Exemption of metals in transit](54-4/54-4-3.19.md) · 34 words
+- [N.J.S.A. 54:4-3.20. Exemption of personal property in storage](54-4/54-4-3.20.md) · 30 words
+- [N.J.S.A. 54:4-3.21. Exemption of motor vehicles](54-4/54-4-3.21.md) · 124 words
+- [N.J.S.A. 54:4-3.24. Exemption of property of certain young people's associations; limitation](54-4/54-4-3.24.md) · 187 words
+- [N.J.S.A. 54:4-3.25. Exemption of property of veterans' associations; limitation](54-4/54-4-3.25.md) · 139 words
+- [N.J.S.A. 54:4-3.26. Exemption of certain property of fraternal organizations](54-4/54-4-3.26.md) · 109 words
+- [N.J.S.A. 54:4-3.26a. Exemption of property of fraternal organizations; date of application](54-4/54-4-3.26a.md) · 22 words
+- [N.J.S.A. 54:4-3.27. Exemption of property of certain volunteer aid and relief associations or organizations](54-4/54-4-3.27.md) · 114 words
+- [N.J.S.A. 54:4-3.28. Growing crops, trees, shrubs and vines not taxable before severance](54-4/54-4-3.28.md) · 100 words
+- [N.J.S.A. 54:4-3.29. Veterans' loans, exemption from taxation](54-4/54-4-3.29.md) · 60 words
+- [N.J.S.A. 54:4-3.30. Disabled veteran's exemption](54-4/54-4-3.30.md) · 773 words
+- [N.J.S.A. 54:4-3.30a. Exemption from taxation for certain tenants](54-4/54-4-3.30a.md) · 157 words
+- [N.J.S.A. 54:4-3.31. Filing of claim](54-4/54-4-3.31.md) · 405 words
+- [N.J.S.A. 54:4-3.32. Return of certain taxes collected on exempt property](54-4/54-4-3.32.md) · 106 words
+- [N.J.S.A. 54:4-3.33. "Dwelling house" defined](54-4/54-4-3.33.md) · 171 words
+- [N.J.S.A. 54:4-3.34. "Total blindness" defined](54-4/54-4-3.34.md) · 74 words
+- [N.J.S.A. 54:4-3.35. Exemption for residences of district supervisors of religious organizations](54-4/54-4-3.35.md) · 69 words
+- [N.J.S.A. 54:4-3.48. Exemption of blast or radiation fallout shelters](54-4/54-4-3.48.md) · 62 words
+- [N.J.S.A. 54:4-3.49. Definition](54-4/54-4-3.49.md) · 57 words
+- [N.J.S.A. 54:4-3.50. Application for exemption](54-4/54-4-3.50.md) · 79 words
+- [N.J.S.A. 54:4-3.51. Continuance of exemption](54-4/54-4-3.51.md) · 39 words
+- [N.J.S.A. 54:4-3.52. Historic sites; conditions; tax exemption; fee](54-4/54-4-3.52.md) · 231 words
+- [N.J.S.A. 54:4-3.53. Certification of historic sites](54-4/54-4-3.53.md) · 92 words
+- [N.J.S.A. 54:4-3.54. Cancellation of certification; issuance of new certification](54-4/54-4-3.54.md) · 38 words
+- [N.J.S.A. 54:4-3.54a. Certain historic properties exempt from taxation; qualifications](54-4/54-4-3.54a.md) · 128 words
+- [N.J.S.A. 54:4-3.54a1. Findings, declarations relative to tax exemptions for certain historic site real property](54-4/54-4-3.54a1.md) · 709 words
+- [N.J.S.A. 54:4-3.54a2. Certain tax exemptions null and void; liability for certain taxes](54-4/54-4-3.54a2.md) · 77 words
+- [N.J.S.A. 54:4-3.54b. Certification of building as historic site; conditions; rules, regulations](54-4/54-4-3.54b.md) · 842 words
+- [N.J.S.A. 54:4-3.54c. Cancellation of certification, notification](54-4/54-4-3.54c.md) · 57 words
+- [N.J.S.A. 54:4-3.55. Pleasure boats](54-4/54-4-3.55.md) · 42 words
+- [N.J.S.A. 54:4-3.56. Equipment for abating or preventing pollution; exemption](54-4/54-4-3.56.md) · 81 words
+- [N.J.S.A. 54:4-3.57. Certification of air pollution abatement facility](54-4/54-4-3.57.md) · 156 words
+- [N.J.S.A. 54:4-3.58. Revocation of pollution abatement certificate](54-4/54-4-3.58.md) · 235 words
+- [N.J.S.A. 54:4-3.59. Exemption of improvement to water supply or sewerage disposal system](54-4/54-4-3.59.md) · 52 words
+- [N.J.S.A. 54:4-3.60. Definition](54-4/54-4-3.60.md) · 63 words
+- [N.J.S.A. 54:4-3.61. Application for exemption](54-4/54-4-3.61.md) · 77 words
+- [N.J.S.A. 54:4-3.62. Continuance of exemption](54-4/54-4-3.62.md) · 41 words
+- [N.J.S.A. 54:4-3.63. Legislative findings and declaration](54-4/54-4-3.63.md) · 69 words
+- [N.J.S.A. 54:4-3.64. Land for conservation or recreation purposes owned by nonprofit corporation or organization; certification of qualification](54-4/54-4-3.64.md) · 110 words
+- [N.J.S.A. 54:4-3.65. Application; filing; contents](54-4/54-4-3.65.md) · 170 words
+- [N.J.S.A. 54:4-3.66. Certification; procedure; qualifications](54-4/54-4-3.66.md) · 171 words
+- [N.J.S.A. 54:4-3.67. Annual certification of qualification](54-4/54-4-3.67.md) · 78 words
+- [N.J.S.A. 54:4-3.68. Time for filing statements of exemption; proof of right for continuance of exemption](54-4/54-4-3.68.md) · 27 words
+- [N.J.S.A. 54:4-3.69. Use of property for other than conservation or recreation purposes; roll-back taxes](54-4/54-4-3.69.md) · 120 words
+- [N.J.S.A. 54:4-3.70. Administrative rules](54-4/54-4-3.70.md) · 36 words
+- [N.J.S.A. 54:4-3.71. Severability](54-4/54-4-3.71.md) · 118 words
+- [N.J.S.A. 54:4-3.79. Standards and guidelines; rules and regulations](54-4/54-4-3.79.md) · 28 words
+- [N.J.S.A. 54:4-3.113. Definitions](54-4/54-4-3.113.md) · 150 words
+- [N.J.S.A. 54:4-3.113a. Definitions relative to certain renewable energy systems](54-4/54-4-3.113a.md) · 233 words
+- [N.J.S.A. 54:4-3.113b. Property certified as renewable energy system exempt from taxation](54-4/54-4-3.113b.md) · 88 words
+- [N.J.S.A. 54:4-3.113c. Requirements for certification by local enforcing agency](54-4/54-4-3.113c.md) · 135 words
+- [N.J.S.A. 54:4-3.113d. Certification by local enforcing agency](54-4/54-4-3.113d.md) · 174 words
+- [N.J.S.A. 54:4-3.113e. Revocation of certificate](54-4/54-4-3.113e.md) · 181 words
+- [N.J.S.A. 54:4-3.113f. Review for aggrieved persons](54-4/54-4-3.113f.md) · 62 words
+- [N.J.S.A. 54:4-3.113g. Rules, regulations](54-4/54-4-3.113g.md) · 92 words
+- [N.J.S.A. 54:4-3.114. Certified solar energy system](54-4/54-4-3.114.md) · 41 words
+- [N.J.S.A. 54:4-3.115. Certification; application; inspection of premises](54-4/54-4-3.115.md) · 135 words
+- [N.J.S.A. 54:4-3.116. Certification; qualifications; contents; filing; effective date of exemption](54-4/54-4-3.116.md) · 156 words
+- [N.J.S.A. 54:4-3.117. Revocation; grounds](54-4/54-4-3.117.md) · 137 words
+- [N.J.S.A. 54:4-3.118. Review; action of enforcing agency; action of assessor or director of division of taxation](54-4/54-4-3.118.md) · 63 words
+- [N.J.S.A. 54:4-3.119. Amount of exemption; determination](54-4/54-4-3.119.md) · 59 words
+- [N.J.S.A. 54:4-3.120. Rules and regulations](54-4/54-4-3.120.md) · 79 words
+- [N.J.S.A. 54:4-3.130. Definitions](54-4/54-4-3.130.md) · 130 words
+- [N.J.S.A. 54:4-3.131. Certified automatic fire suppression system; tax exemption](54-4/54-4-3.131.md) · 47 words
+- [N.J.S.A. 54:4-3.132. Certification; application; inspection](54-4/54-4-3.132.md) · 128 words
+- [N.J.S.A. 54:4-3.133. Certificate; issuance; contents; commencement of exemption](54-4/54-4-3.133.md) · 146 words
+- [N.J.S.A. 54:4-3.134. Revocation](54-4/54-4-3.134.md) · 140 words
+- [N.J.S.A. 54:4-3.135. Appeals from action of enforcing agency, director of division of taxation or assessor](54-4/54-4-3.135.md) · 83 words
+- [N.J.S.A. 54:4-3.136. Amount of exemption from assessed valuation](54-4/54-4-3.136.md) · 60 words
+- [N.J.S.A. 54:4-3.137. Rules and regulations](54-4/54-4-3.137.md) · 73 words
+- [N.J.S.A. 54:4-3.138. Tax exemption](54-4/54-4-3.138.md) · 89 words
+- [N.J.S.A. 54:4-3.139. Findings, determinations](54-4/54-4-3.139.md) · 578 words
+- [N.J.S.A. 54:4-3.140. Definitions](54-4/54-4-3.140.md) · 623 words
+- [N.J.S.A. 54:4-3.141. Determination of need of rehabilitation; conversion or building of residential properties by municipal governing body](54-4/54-4-3.141.md) · 135 words
+- [N.J.S.A. 54:4-3.142. Abatements of real property taxes for qualified residential property; application, approval, requirement](54-4/54-4-3.142.md) · 298 words
+- [N.J.S.A. 54:4-3.143. Tax abatements for purchaser of residential property in urban redevelopment project](54-4/54-4-3.143.md) · 81 words
+- [N.J.S.A. 54:4-3.144. Application procedure for tax abatement](54-4/54-4-3.144.md) · 275 words
+- [N.J.S.A. 54:4-3.145. Financial agreement; payments in lieu of taxes](54-4/54-4-3.145.md) · 304 words
+- [N.J.S.A. 54:4-3.146. Annual administration fee payable by owner to municipality](54-4/54-4-3.146.md) · 50 words
+- [N.J.S.A. 54:4-3.147. Payments to be made quarterly, failure to pay; penalty](54-4/54-4-3.147.md) · 84 words
+- [N.J.S.A. 54:4-3.148. Liability of owner for real property taxes on land](54-4/54-4-3.148.md) · 54 words
+- [N.J.S.A. 54:4-3.149. No abatement granted for properties on which taxes are delinquent](54-4/54-4-3.149.md) · 33 words
+- [N.J.S.A. 54:4-3.150. Short title](54-4/54-4-3.150.md) · 16 words
+- [N.J.S.A. 54:4-3.151. Findings, declarations relative to contaminated real property](54-4/54-4-3.151.md) · 242 words
+- [N.J.S.A. 54:4-3.152. Definitions](54-4/54-4-3.152.md) · 253 words
+- [N.J.S.A. 54:4-3.153. Designation of environmental opportunity zones](54-4/54-4-3.153.md) · 70 words
+- [N.J.S.A. 54:4-3.154. Ordinance providing for tax exemptions](54-4/54-4-3.154.md) · 282 words
+- [N.J.S.A. 54:4-3.155. Required application for exemption](54-4/54-4-3.155.md) · 227 words
+- [N.J.S.A. 54:4-3.156. Financial agreement evidencing approved exemption](54-4/54-4-3.156.md) · 615 words
+- [N.J.S.A. 54:4-3.157. Payments in quarterly installments](54-4/54-4-3.157.md) · 85 words
+- [N.J.S.A. 54:4-3.158. Remedial action workplan](54-4/54-4-3.158.md) · 179 words
+- [N.J.S.A. 54:4-3.159. Real property acquired by Meadowlands Conservation Trust exempt from taxation](54-4/54-4-3.159.md) · 197 words
+- [N.J.S.A. 54:4-3.160. Resolution to provide property tax exemption for medical practices in Health Enterprise Zones](54-4/54-4-3.160.md) · 111 words
+- [N.J.S.A. 54:4-3.161. Tenant rebate to medical dental practice, administration](54-4/54-4-3.161.md) · 158 words
+- [N.J.S.A. 54:4-4. Certain municipal land extending into another county](54-4/54-4-4.md) · 86 words
+- [N.J.S.A. 54:4-4.4. Initial, further statements](54-4/54-4-4.4.md) · 445 words
+- [N.J.S.A. 54:4-5a. Remission of county taxes](54-4/54-4-5a.md) · 116 words
+- [N.J.S.A. 54:4-5b. County institution; defined](54-4/54-4-5b.md) · 40 words
+- [N.J.S.A. 54:4-6. County tax rebate](54-4/54-4-6.md) · 151 words
+- [N.J.S.A. 54:4-6.1. Credit to municipality where federal agency or corporation paid portion only of taxes for municipal purposes](54-4/54-4-6.1.md) · 239 words
+- [N.J.S.A. 54:4-6.2. Short title](54-4/54-4-6.2.md) · 16 words
+- [N.J.S.A. 54:4-6.3. Definitions relative to tenants property tax rebates](54-4/54-4-6.3.md) · 594 words
+- [N.J.S.A. 54:4-6.4. Property tax rebate to tenants by owner of qualified real rental property](54-4/54-4-6.4.md) · 33 words
+- [N.J.S.A. 54:4-6.5. Computation of amount of property tax reduction](54-4/54-4-6.5.md) · 372 words
+- [N.J.S.A. 54:4-6.6. Computation of property tax rebate](54-4/54-4-6.6.md) · 83 words
+- [N.J.S.A. 54:4-6.7. Payment of property tax rebate, credit](54-4/54-4-6.7.md) · 369 words
+- [N.J.S.A. 54:4-6.8. Statement of amount paid and certification of compliance; posting notice of list of rent rebate](54-4/54-4-6.8.md) · 133 words
+- [N.J.S.A. 54:4-6.10. Regulations](54-4/54-4-6.10.md) · 78 words
+- [N.J.S.A. 54:4-6.11. Double damages](54-4/54-4-6.11.md) · 95 words
+- [N.J.S.A. 54:4-6.12. Failure to provide rebate, notice, certification, information required, penalty; enforcement; jurisdiction](54-4/54-4-6.12.md) · 159 words
+- [N.J.S.A. 54:4-6.13. Severability](54-4/54-4-6.13.md) · 49 words
+- [N.J.S.A. 54:4-7. Deductions for slaughter of condemned cattle](54-4/54-4-7.md) · 112 words
+- [N.J.S.A. 54:4-8. Deductions made by tax collector; resolution](54-4/54-4-8.md) · 75 words
+- [N.J.S.A. 54:4-8.10. Definitions](54-4/54-4-8.10.md) · 674 words
+- [N.J.S.A. 54:4-8.11. Veterans' tax deduction](54-4/54-4-8.11.md) · 265 words
+- [N.J.S.A. 54:4-8.12. Application for tax deduction](54-4/54-4-8.12.md) · 423 words
+- [N.J.S.A. 54:4-8.13. Filing of application with assessor](54-4/54-4-8.13.md) · 380 words
+- [N.J.S.A. 54:4-8.15. Facts essential to support claim for deduction](54-4/54-4-8.15.md) · 244 words
+- [N.J.S.A. 54:4-8.16. Continuance of deductions](54-4/54-4-8.16.md) · 106 words
+- [N.J.S.A. 54:4-8.17. Apportionment of veteran's deduction; additional to other entitlements](54-4/54-4-8.17.md) · 247 words
+- [N.J.S.A. 54:4-8.18. Continuance to deduction right; change in status](54-4/54-4-8.18.md) · 383 words
+- [N.J.S.A. 54:4-8.19. Rules and regulations; forms](54-4/54-4-8.19.md) · 145 words
+- [N.J.S.A. 54:4-8.20. Administration of oaths](54-4/54-4-8.20.md) · 50 words
+- [N.J.S.A. 54:4-8.21. Appeals](54-4/54-4-8.21.md) · 30 words
+- [N.J.S.A. 54:4-8.22. Repeal](54-4/54-4-8.22.md) · 60 words
+- [N.J.S.A. 54:4-8.23. Application of act](54-4/54-4-8.23.md) · 65 words
+- [N.J.S.A. 54:4-8.24. Reimbursement to taxing district relative to veterans' property tax deductions](54-4/54-4-8.24.md) · 30 words
+- [N.J.S.A. 54:4-8.25. Property tax deferment for certain persons in military service](54-4/54-4-8.25.md) · 211 words
+- [N.J.S.A. 54:4-8.26. Written application for tax deferral; tax lien during deferment prohibited](54-4/54-4-8.26.md) · 284 words
+- [N.J.S.A. 54:4-8.27. State payment to municipality, refund upon payment](54-4/54-4-8.27.md) · 90 words
+- [N.J.S.A. 54:4-8.40. Definitions](54-4/54-4-8.40.md) · 611 words
+- [N.J.S.A. 54:4-8.41. Deduction against tax assessed against real property of resident citizen over 65 or permanently and totally disabled with yearly income within limitations; maximum amount](54-4/54-4-8.41.md) · 382 words
+- [N.J.S.A. 54:4-8.41a. Surviving spouse over 55; entitlement of deduction](54-4/54-4-8.41a.md) · 112 words
+- [N.J.S.A. 54:4-8.42. Written application for deduction; inquiry into right](54-4/54-4-8.42.md) · 214 words
+- [N.J.S.A. 54:4-8.43. Time for filing application for deduction; allowance; contingent liability for taxes; delayed filing; refund](54-4/54-4-8.43.md) · 467 words
+- [N.J.S.A. 54:4-8.44. Facts essential to support claims for deduction](54-4/54-4-8.44.md) · 443 words
+- [N.J.S.A. 54:4-8.44a. Filing for tax deduction](54-4/54-4-8.44a.md) · 538 words
+- [N.J.S.A. 54:4-8.45. Continuance of deduction right; change in status](54-4/54-4-8.45.md) · 162 words
+- [N.J.S.A. 54:4-8.46. Tenants in common, joint tenants, tenants by entirety, partners, and fiduciaries; rights to deductions](54-4/54-4-8.46.md) · 332 words
+- [N.J.S.A. 54:4-8.47. Rules and regulations; forms; applications without sworn oaths](54-4/54-4-8.47.md) · 67 words
+- [N.J.S.A. 54:4-8.48. Administration of oaths](54-4/54-4-8.48.md) · 54 words
+- [N.J.S.A. 54:4-8.49. Appeals](54-4/54-4-8.49.md) · 29 words
+- [N.J.S.A. 54:4-8.50. Repeal](54-4/54-4-8.50.md) · 16 words
+- [N.J.S.A. 54:4-8.51. Application of act](54-4/54-4-8.51.md) · 63 words
+- [N.J.S.A. 54:4-8.52. Certification of tax deductions to director](54-4/54-4-8.52.md) · 120 words
+- [N.J.S.A. 54:4-8.53. Inspection of records](54-4/54-4-8.53.md) · 24 words
+- [N.J.S.A. 54:4-8.53a. Reimbursement to taxing district relative to deductions](54-4/54-4-8.53a.md) · 44 words
+- [N.J.S.A. 54:4-8.54. Inclusion of deductions in abstract of ratables for county](54-4/54-4-8.54.md) · 53 words
+- [N.J.S.A. 54:4-8.55. Notification of deduction; credit to corporation, cooperative, shareholder](54-4/54-4-8.55.md) · 251 words
+- [N.J.S.A. 54:4-8.56. Regulations](54-4/54-4-8.56.md) · 55 words
+- [N.J.S.A. 54:4-8.57. Short title](54-4/54-4-8.57.md) · 43 words
+- [N.J.S.A. 54:4-8.58. Definitions relative to the homestead credit act](54-4/54-4-8.58.md) · 1,762 words
+- [N.J.S.A. 54:4-8.58a. Homestead rebate determination in tax years 2003 to 2005; rebates or credits for tax year 2006 and after; ANCHOR rebates, determination](54-4/54-4-8.58a.md) · 489 words
+- [N.J.S.A. 54:4-8.59. Homestead rebate or credit, amount; eligibility; determination](54-4/54-4-8.59.md) · 859 words
+- [N.J.S.A. 54:4-8.60. Rebates for residential rental property units, amount; eligibility, conditions](54-4/54-4-8.60.md) · 1,391 words
+- [N.J.S.A. 54:4-8.61. Rebates for property taxes and rent](54-4/54-4-8.61.md) · 271 words
+- [N.J.S.A. 54:4-8.61a. Additional benefits, ANCHOR Property Tax Relief Program](54-4/54-4-8.61a.md) · 267 words
+- [N.J.S.A. 54:4-8.62. Rebate, credit applications](54-4/54-4-8.62.md) · 1,131 words
+- [N.J.S.A. 54:4-8.63. Rebates, credits, distribution, payment](54-4/54-4-8.63.md) · 385 words
+- [N.J.S.A. 54:4-8.63a. ANCHOR rebates paid, September 15](54-4/54-4-8.63a.md) · 61 words
+- [N.J.S.A. 54:4-8.64. Property tax delinquency; withholding of rebates, credits](54-4/54-4-8.64.md) · 679 words
+- [N.J.S.A. 54:4-8.65. Rebates, credits not subject to legal process; exceptions](54-4/54-4-8.65.md) · 54 words
+- [N.J.S.A. 54:4-8.66. Appeal to tax court from director's determination of amount](54-4/54-4-8.66.md) · 262 words
+- [N.J.S.A. 54:4-8.66a. Misrepresentation, penalty](54-4/54-4-8.66a.md) · 69 words
+- [N.J.S.A. 54:4-8.66b. Erroneous rebates or credits, installment payments for senior, disabled property taxpayers](54-4/54-4-8.66b.md) · 217 words
+- [N.J.S.A. 54:4-8.66c. Recovery of rebates, credits](54-4/54-4-8.66c.md) · 82 words
+- [N.J.S.A. 54:4-8.66d. Rules, regulations](54-4/54-4-8.66d.md) · 131 words
+- [N.J.S.A. 54:4-8.66e. Administrative costs appropriated annually](54-4/54-4-8.66e.md) · 45 words
+- [N.J.S.A. 54:4-8.67. Definitions relative to homestead property tax reimbursement](54-4/54-4-8.67.md) · 1,855 words
+- [N.J.S.A. 54:4-8.68. Income eligibility limits, adjustment](54-4/54-4-8.68.md) · 55 words
+- [N.J.S.A. 54:4-8.68a. Eligibility determination, benefit payments](54-4/54-4-8.68a.md) · 130 words
+- [N.J.S.A. 54:4-8.69. Annual reimbursement entitlement](54-4/54-4-8.69.md) · 157 words
+- [N.J.S.A. 54:4-8.70. Application for homestead property tax reimbursement](54-4/54-4-8.70.md) · 454 words
+- [N.J.S.A. 54:4-8.71. Payments mailed](54-4/54-4-8.71.md) · 141 words
+- [N.J.S.A. 54:4-8.72. Proportionate shares, forms of ownership](54-4/54-4-8.72.md) · 408 words
+- [N.J.S.A. 54:4-8.73. Rules, regulations](54-4/54-4-8.73.md) · 65 words
+- [N.J.S.A. 54:4-8.74. Determination of base year](54-4/54-4-8.74.md) · 247 words
+- [N.J.S.A. 54:4-8.75. Violations, penalties](54-4/54-4-8.75.md) · 56 words
+- [N.J.S.A. 54:4-8.75a. Short title](54-4/54-4-8.75a.md) · 15 words
+- [N.J.S.A. 54:4-8.75b. Definitions](54-4/54-4-8.75b.md) · 1,016 words
+- [N.J.S.A. 54:4-8.75c. Stay NJ property tax credit program, established](54-4/54-4-8.75c.md) · 590 words
+- [N.J.S.A. 54:4-8.75d. Combined single application form, promulgation](54-4/54-4-8.75d.md) · 743 words
+- [N.J.S.A. 54:4-8.75e. Stay NJ property tax credit, distribute, tax collector, eligible claimant, homestead, municipality](54-4/54-4-8.75e.md) · 488 words
+- [N.J.S.A. 54:4-8.75f. Combined single application form, applicant information required; extension, good cause; procedures](54-4/54-4-8.75f.md) · 804 words
+- [N.J.S.A. 54:4-8.75g. Stay NJ property tax credit is claimed, eligible claimant's proportionate tax share, assessed against homestead, excess](54-4/54-4-8.75g.md) · 389 words
+- [N.J.S.A. 54:4-8.75h. Delinquency, property tax payment, cooperative, mutual housing corporation, continuing care retirement community, procedure](54-4/54-4-8.75h.md) · 108 words
+- [N.J.S.A. 54:4-8.75i. Intentional misrepresentation, repayment, property tax credit, penalties](54-4/54-4-8.75i.md) · 69 words
+- [N.J.S.A. 54:4-8.75j. Erroneous property tax credit payment, failure to return, interest; installment agreement; deficiency](54-4/54-4-8.75j.md) · 292 words
+- [N.J.S.A. 54:4-8.75k. Regulations](54-4/54-4-8.75k.md) · 136 words
+- [N.J.S.A. 54:4-8.75l. Annual appropriations](54-4/54-4-8.75l.md) · 58 words
+- [N.J.S.A. 54:4-8.75m. Nonlapsing account, property tax benefits, principal residences, homestead owners, tenants, 65 years, age](54-4/54-4-8.75m.md) · 244 words
+- [N.J.S.A. 54:4-8.75n. Restrictions, impact, interference](54-4/54-4-8.75n.md) · 228 words
+- [N.J.S.A. 54:4-8.75o. "Stay NJ Task Force" established, membership, report to Governor, Legislature](54-4/54-4-8.75o.md) · 946 words
+- [N.J.S.A. 54:4-8.75p. Review, Legislature, Governor, Stay NJ Task Force, recommendations](54-4/54-4-8.75p.md) · 175 words
+- [N.J.S.A. 54:4-8.75p1. Information collection, property tax credit implementation](54-4/54-4-8.75p1.md) · 200 words
+- [N.J.S.A. 54:4-8.75p2. Authorization of administrative action, Stay NJ program, homestead property tax reimbursement program, ANCHOR Property Tax Relief Program](54-4/54-4-8.75p2.md) · 65 words
+- [N.J.S.A. 54:4-8.76. Short title](54-4/54-4-8.76.md) · 18 words
+- [N.J.S.A. 54:4-8.77. Findings, declarations relative to regionalization of certain local government services](54-4/54-4-8.77.md) · 226 words
+- [N.J.S.A. 54:4-8.78. Definitions relative to regionalization of certain local government services](54-4/54-4-8.78.md) · 195 words
+- [N.J.S.A. 54:4-8.79. Application for State aid to reduce property taxes; REAP formula](54-4/54-4-8.79.md) · 1,351 words
+- [N.J.S.A. 54:4-8.80. Regional Efficiency Aid Program](54-4/54-4-8.80.md) · 73 words
+- [N.J.S.A. 54:4-8.81. Rules for REAP aid to tenants](54-4/54-4-8.81.md) · 62 words
+- [N.J.S.A. 54:4-8.82. Limitation on amount of deductions](54-4/54-4-8.82.md) · 146 words
+- [N.J.S.A. 54:4-9.1. Tangible personal property not used in business other than household property and personal effects; assessment and taxation; valuation; rate](54-4/54-4-9.1.md) · 134 words
+- [N.J.S.A. 54:4-9.2. Tangible household property and personal effects; assessment and taxation; exception; valuation; rate](54-4/54-4-9.2.md) · 415 words
+- [N.J.S.A. 54:4-9.3. Limitations; increase in taxable value; determination and assessment of taxable value where no return filed](54-4/54-4-9.3.md) · 148 words
+- [N.J.S.A. 54:4-10. Guardians and representatives; assessments in name of; estates](54-4/54-4-10.md) · 114 words
+- [N.J.S.A. 54:4-11.1. Outdoor advertising space, fee; definitions](54-4/54-4-11.1.md) · 657 words
+- [N.J.S.A. 54:4-12. Assessor; duties; ascertain persons and property taxable](54-4/54-4-12.md) · 213 words
+- [N.J.S.A. 54:4-13. Refusal of person to be sworn or answer; penalty](54-4/54-4-13.md) · 370 words
+- [N.J.S.A. 54:4-16. Assessor empowered to examine under oath](54-4/54-4-16.md) · 146 words
+- [N.J.S.A. 54:4-17. Oath; form and content](54-4/54-4-17.md) · 97 words
+- [N.J.S.A. 54:4-20. Exemption of personal property of life insurance companies subject to franchise tax](54-4/54-4-20.md) · 52 words
+- [N.J.S.A. 54:4-23. Assessment of real property; conditions for reassessment](54-4/54-4-23.md) · 488 words
+- [N.J.S.A. 54:4-23.1. Short title](54-4/54-4-23.1.md) · 18 words
+- [N.J.S.A. 54:4-23.2. Value of land actively devoted to agricultural or horticultural use](54-4/54-4-23.2.md) · 69 words
+- [N.J.S.A. 54:4-23.3. Agricultural use of land](54-4/54-4-23.3.md) · 683 words
+- [N.J.S.A. 54:4-23.3a. Application; review for compliance](54-4/54-4-23.3a.md) · 326 words
+- [N.J.S.A. 54:4-23.3b. Disqualification](54-4/54-4-23.3b.md) · 92 words
+- [N.J.S.A. 54:4-23.3c. Land use for taxation purposes](54-4/54-4-23.3c.md) · 1,018 words
+- [N.J.S.A. 54:4-23.3d. Development of guidelines for certain agricultural, horticultural practices](54-4/54-4-23.3d.md) · 430 words
+- [N.J.S.A. 54:4-23.3e. Land used not considered in agricultural, horticultural use](54-4/54-4-23.3e.md) · 480 words
+- [N.J.S.A. 54:4-23.4. Land deemed in horticultural use](54-4/54-4-23.4.md) · 186 words
+- [N.J.S.A. 54:4-23.5. Land deemed actively devoted to agricultural, horticultural, woodland use](54-4/54-4-23.5.md) · 1,292 words
+- [N.J.S.A. 54:4-23.6. Qualifications for valuation, assessment, taxation](54-4/54-4-23.6.md) · 299 words
+- [N.J.S.A. 54:4-23.7. Considerations of assessor in valuing land](54-4/54-4-23.7.md) · 190 words
+- [N.J.S.A. 54:4-23.7a. Definitions applicable to C.54:4-23.7a and C.54:4-23.7b](54-4/54-4-23.7a.md) · 92 words
+- [N.J.S.A. 54:4-23.7b. Provision of plan with application](54-4/54-4-23.7b.md) · 466 words
+- [N.J.S.A. 54:4-23.8. Determination of amount of rollback taxes](54-4/54-4-23.8.md) · 457 words
+- [N.J.S.A. 54:4-23.9. Procedure for assessment, collection, payment, etc., of roll-back taxes](54-4/54-4-23.9.md) · 108 words
+- [N.J.S.A. 54:4-23.10. Determination of true value of land for purposes of state school aid and determining apportionment valuation](54-4/54-4-23.10.md) · 82 words
+- [N.J.S.A. 54:4-23.11. Area of land included](54-4/54-4-23.11.md) · 78 words
+- [N.J.S.A. 54:4-23.12. Structures valued, assessed and taxed; "single use agricultural or horticultural facility defined; rules, regulations](54-4/54-4-23.12.md) · 259 words
+- [N.J.S.A. 54:4-23.13. Determination of eligibility of land for valuation, assessment, taxation](54-4/54-4-23.13.md) · 483 words
+- [N.J.S.A. 54:4-23.13b. Notice of disallowance](54-4/54-4-23.13b.md) · 116 words
+- [N.J.S.A. 54:4-23.13c. Eligibility of land for certain use relative to livestock](54-4/54-4-23.13c.md) · 179 words
+- [N.J.S.A. 54:4-23.14. Application form; contents; violations, penalties](54-4/54-4-23.14.md) · 925 words
+- [N.J.S.A. 54:4-23.14a. Internet-based application portal, application for valuation, assessment, taxation under “Farmland Assessment Act of 1964.”](54-4/54-4-23.14a.md) · 354 words
+- [N.J.S.A. 54:4-23.15. Continuance of valuation, assessment and taxation under act](54-4/54-4-23.15.md) · 90 words
+- [N.J.S.A. 54:4-23.15a. Mailing of form to claim continuance of valuation, assessment and taxation; notice of filing requirement](54-4/54-4-23.15a.md) · 112 words
+- [N.J.S.A. 54:4-23.16. Separation or split off of part of land](54-4/54-4-23.16.md) · 90 words
+- [N.J.S.A. 54:4-23.18. Location of contiguous land in more than one taxing district](54-4/54-4-23.18.md) · 51 words
+- [N.J.S.A. 54:4-23.19. Tax list and duplicate; factual details](54-4/54-4-23.19.md) · 48 words
+- [N.J.S.A. 54:4-23.20. State Farmland Evaluation Committee](54-4/54-4-23.20.md) · 618 words
+- [N.J.S.A. 54:4-23.21. Rules and regulations; forms](54-4/54-4-23.21.md) · 27 words
+- [N.J.S.A. 54:4-23.22. Partial invalidity](54-4/54-4-23.22.md) · 64 words
+- [N.J.S.A. 54:4-23.23. Applicability to tax year 1965 and subsequent tax years](54-4/54-4-23.23.md) · 36 words
+- [N.J.S.A. 54:4-23.24. Residential property rezoned into commercial or industrial zone; valuation and assessment](54-4/54-4-23.24.md) · 86 words
+- [N.J.S.A. 54:4-23a. Single family dwelling; date of addition to assessment list; issuance of certificate of occupancy and actual occupation; limitation of time](54-4/54-4-23a.md) · 215 words
+- [N.J.S.A. 54:4-23b. Inspections of real property for purposes of reassessment](54-4/54-4-23b.md) · 454 words
+- [N.J.S.A. 54:4-23c. Rules, regulations](54-4/54-4-23c.md) · 49 words
+- [N.J.S.A. 54:4-24. Assessor's list; form and content](54-4/54-4-24.md) · 115 words
+- [N.J.S.A. 54:4-25. Tract lying between two districts; how assessed](54-4/54-4-25.md) · 56 words
+- [N.J.S.A. 54:4-26. Assessor to follow forms and methods prescribed by director](54-4/54-4-26.md) · 152 words
+- [N.J.S.A. 54:4-27. Exempt property listed separately](54-4/54-4-27.md) · 82 words
+- [N.J.S.A. 54:4-28. Assessments by block system and house number](54-4/54-4-28.md) · 62 words
+- [N.J.S.A. 54:4-29. Purchaser of realty may present deed to assessor for certificate](54-4/54-4-29.md) · 83 words
+- [N.J.S.A. 54:4-30. Duty of county recording officer where deed not certified](54-4/54-4-30.md) · 147 words
+- [N.J.S.A. 54:4-31. Abstract of deed provided electronically, mailed to assessor](54-4/54-4-31.md) · 95 words
+- [N.J.S.A. 54:4-32. Fee; refusal of deed for lack of address](54-4/54-4-32.md) · 113 words
+- [N.J.S.A. 54:4-33. Taxation of mortgaged property](54-4/54-4-33.md) · 114 words
+- [N.J.S.A. 54:4-34. Statement by owner; written request; refusal to render; valuation of property by assessor; denial of appeal; grounds](54-4/54-4-34.md) · 237 words
+- [N.J.S.A. 54:4-34.3. Allowance of additional veterans' exemptions or deductions after apportionment; adjustment](54-4/54-4-34.3.md) · 90 words
+- [N.J.S.A. 54:4-35. Period for assessing; assessor's duplicate; preliminary, final assessment list](54-4/54-4-35.md) · 452 words
+- [N.J.S.A. 54:4-35.1. Material depreciation of structure; determination of value](54-4/54-4-35.1.md) · 371 words
+- [N.J.S.A. 54:4-36. Assessor's affidavit; form and content](54-4/54-4-36.md) · 151 words
+- [N.J.S.A. 54:4-36.1. Statement of estimated total amount of approved tax deductions](54-4/54-4-36.1.md) · 54 words
+- [N.J.S.A. 54:4-37. Penalty for failure to file duplicate; removal of assessor](54-4/54-4-37.md) · 145 words
+- [N.J.S.A. 54:4-38. Public inspection notice; advertisement; appeals](54-4/54-4-38.md) · 483 words
+- [N.J.S.A. 54:4-38.1. Notice of current assessment, preceding year's taxes, changed assessments; deadline for appeal](54-4/54-4-38.1.md) · 444 words
+- [N.J.S.A. 54:4-39. Amount appropriated for schools; notification by state comptroller](54-4/54-4-39.md) · 98 words
+- [N.J.S.A. 54:4-40. Amount required by general tax for state purposes; notification](54-4/54-4-40.md) · 169 words
+- [N.J.S.A. 54:4-41. County requirements certified by clerk of freeholders; apportionment between districts](54-4/54-4-41.md) · 96 words
+- [N.J.S.A. 54:4-42. Tax requirements certified to county tax board](54-4/54-4-42.md) · 68 words
+- [N.J.S.A. 54:4-43. Judgment executions added to tax requirements; duty of county board](54-4/54-4-43.md) · 177 words
+- [N.J.S.A. 54:4-44. Inclusion in next levy in certain cases](54-4/54-4-44.md) · 145 words
+- [N.J.S.A. 54:4-45. Certified statement of amount of moneys appropriated for school purposes](54-4/54-4-45.md) · 113 words
+- [N.J.S.A. 54:4-46. Tax lists and duplicates revised by county board](54-4/54-4-46.md) · 70 words
+- [N.J.S.A. 54:4-46.1. Adding amount of approved tax deductions to net amount to be raised by taxation](54-4/54-4-46.1.md) · 55 words
+- [N.J.S.A. 54:4-47. Revision and equalization; functions of county board](54-4/54-4-47.md) · 82 words
+- [N.J.S.A. 54:4-48. Changes entered; amount of total tax fixed](54-4/54-4-48.md) · 317 words
+- [N.J.S.A. 54:4-49. Apportionment valuation; amount to be apportioned among taxing districts; debits and credits](54-4/54-4-49.md) · 469 words
+- [N.J.S.A. 54:4-49.1. Apportionment valuation; property with local property taxes in default and lien unenforceable](54-4/54-4-49.1.md) · 197 words
+- [N.J.S.A. 54:4-50. Reductions in assessments after rate fixed; additional payments; determination](54-4/54-4-50.md) · 87 words
+- [N.J.S.A. 54:4-51. Excess payment; crediting and application](54-4/54-4-51.md) · 94 words
+- [N.J.S.A. 54:4-52. Table of aggregates for county; prepared by county board](54-4/54-4-52.md) · 866 words
+- [N.J.S.A. 54:4-52.1. Effective date](54-4/54-4-52.1.md) · 24 words
+- [N.J.S.A. 54:4-53. Clerical errors; adjustment in following year](54-4/54-4-53.md) · 87 words
+- [N.J.S.A. 54:4-54. Correction of errors; assessment against or payment on wrong property; refund](54-4/54-4-54.md) · 252 words
+- [N.J.S.A. 54:4-55. Corrected duplicates returned to taxing districts; lists remain on record](54-4/54-4-55.md) · 93 words
+- [N.J.S.A. 54:4-55.1. Custody of duplicate tax lists by collectors--Failure to return--Penalty](54-4/54-4-55.1.md) · 172 words
+- [N.J.S.A. 54:4-56. Taxes on property sold; apportionment; lien unaffected](54-4/54-4-56.md) · 180 words
+- [N.J.S.A. 54:4-57. Taxes on federal property; payment by municipality deferred until collected](54-4/54-4-57.md) · 63 words
+- [N.J.S.A. 54:4-58. Tax, assessment or water rate not set aside for irregularities or illegality](54-4/54-4-58.md) · 97 words
+- [N.J.S.A. 54:4-59. Court to amend and fix amount due](54-4/54-4-59.md) · 80 words
+- [N.J.S.A. 54:4-60. Lien; court may make proper levy](54-4/54-4-60.md) · 81 words
+- [N.J.S.A. 54:4-61. When assessment not to be set aside](54-4/54-4-61.md) · 93 words
+- [N.J.S.A. 54:4-62. Amendment of assessment; grounds; computation](54-4/54-4-62.md) · 303 words
+- [N.J.S.A. 54:4-63.1. "Completed" defined](54-4/54-4-63.1.md) · 18 words
+- [N.J.S.A. 54:4-63.2. Valuation of real property on which structures erected, etc., after October 1st and completed before January 1st; assessment](54-4/54-4-63.2.md) · 286 words
+- [N.J.S.A. 54:4-63.3. Structure erected, etc., after October 1st and completed after January 1st; valuation and assessment](54-4/54-4-63.3.md) · 197 words
+- [N.J.S.A. 54:4-63.4. Forms and methods prescribed by State Tax Commissioner](54-4/54-4-63.4.md) · 28 words
+- [N.J.S.A. 54:4-63.5. Filing, examination, correction and delivery to collectors](54-4/54-4-63.5.md) · 112 words
+- [N.J.S.A. 54:4-63.6. Entry of added assessments; extension of tax](54-4/54-4-63.6.md) · 51 words
+- [N.J.S.A. 54:4-63.7. Tax bills for added taxes](54-4/54-4-63.7.md) · 119 words
+- [N.J.S.A. 54:4-63.8. Time of payment and delinquency](54-4/54-4-63.8.md) · 25 words
+- [N.J.S.A. 54:4-63.9. Collection and accounting for taxes](54-4/54-4-63.9.md) · 25 words
+- [N.J.S.A. 54:4-63.10. Payments by municipality to county](54-4/54-4-63.10.md) · 68 words
+- [N.J.S.A. 54:4-63.11. Appeals from added assessments](54-4/54-4-63.11.md) · 232 words
+- [N.J.S.A. 54:4-63.11a. Extension for hearing of appeal for added assessments](54-4/54-4-63.11a.md) · 113 words
+- [N.J.S.A. 54:4-63.12. Power of county board of taxation to assess omitted property](54-4/54-4-63.12.md) · 35 words
+- [N.J.S.A. 54:4-63.13. Complaints of omitted property; procedure](54-4/54-4-63.13.md) · 197 words
+- [N.J.S.A. 54:4-63.14. Summary hearing; judgment](54-4/54-4-63.14.md) · 70 words
+- [N.J.S.A. 54:4-63.15. Assessment of omitted property](54-4/54-4-63.15.md) · 80 words
+- [N.J.S.A. 54:4-63.16. Omitted assessment list and listing of assessments](54-4/54-4-63.16.md) · 36 words
+- [N.J.S.A. 54:4-63.17. Filing of omitted assessment list and copy thereof; revision and correction; duplicate to collectors](54-4/54-4-63.17.md) · 144 words
+- [N.J.S.A. 54:4-63.18. Entry of omitted assessments; extension](54-4/54-4-63.18.md) · 45 words
+- [N.J.S.A. 54:4-63.19. Duties of collector; taxpayer put upon notice](54-4/54-4-63.19.md) · 145 words
+- [N.J.S.A. 54:4-63.20. Time for payment of taxes; delinquent taxes; lien](54-4/54-4-63.20.md) · 127 words
+- [N.J.S.A. 54:4-63.21. Collection of taxes and accounting](54-4/54-4-63.21.md) · 26 words
+- [N.J.S.A. 54:4-63.22. Payments by municipalities to counties](54-4/54-4-63.22.md) · 74 words
+- [N.J.S.A. 54:4-63.23. Review of judgment of county board of taxation](54-4/54-4-63.23.md) · 54 words
+- [N.J.S.A. 54:4-63.24. Application of act](54-4/54-4-63.24.md) · 23 words
+- [N.J.S.A. 54:4-63.25. Effective date](54-4/54-4-63.25.md) · 13 words
+- [N.J.S.A. 54:4-63.26. Exempt property which ceases to be exempt](54-4/54-4-63.26.md) · 92 words
+- [N.J.S.A. 54:4-63.27. Valuation of property previously exempt](54-4/54-4-63.27.md) · 41 words
+- [N.J.S.A. 54:4-63.28. Time when exemption ceased as affecting time of assessment](54-4/54-4-63.28.md) · 104 words
+- [N.J.S.A. 54:4-63.29. Law applicable to property which ceases to be exempt](54-4/54-4-63.29.md) · 86 words
+- [N.J.S.A. 54:4-63.30. Effective date](54-4/54-4-63.30.md) · 13 words
+- [N.J.S.A. 54:4-63.31. Assessment of omitted property; determination of taxable value](54-4/54-4-63.31.md) · 57 words
+- [N.J.S.A. 54:4-63.32. Assessor's omitted list; filing; public record](54-4/54-4-63.32.md) · 133 words
+- [N.J.S.A. 54:4-63.33. Listing names and properties; forms and methods](54-4/54-4-63.33.md) · 31 words
+- [N.J.S.A. 54:4-63.34. Entry of omitted assessments upon omitted assessment list and duplicates; amount of tax](54-4/54-4-63.34.md) · 53 words
+- [N.J.S.A. 54:4-63.35. Notice to owner of omitted tax assessment](54-4/54-4-63.35.md) · 76 words
+- [N.J.S.A. 54:4-63.36. Tax bills; preparation and delivery; taxpayer put upon notice](54-4/54-4-63.36.md) · 144 words
+- [N.J.S.A. 54:4-63.37. Payment of taxes; collection and accounting](54-4/54-4-63.37.md) · 51 words
+- [N.J.S.A. 54:4-63.38. Payments by municipality to county](54-4/54-4-63.38.md) · 68 words
+- [N.J.S.A. 54:4-63.39. Appeals to county board of taxation from omitted assessments](54-4/54-4-63.39.md) · 234 words
+- [N.J.S.A. 54:4-63.39a. Extension for hearing of appeal for omitted assessments](54-4/54-4-63.39a.md) · 113 words
+- [N.J.S.A. 54:4-63.40. Application of act](54-4/54-4-63.40.md) · 34 words
+- [N.J.S.A. 54:4-64. Delivery of tax bills](54-4/54-4-64.md) · 675 words
+- [N.J.S.A. 54:4-64.1. Flood insurance; notice of eligibility and effect of failure to carry](54-4/54-4-64.1.md) · 115 words
+- [N.J.S.A. 54:4-64a. Complete tax bill, computation of first and second installments](54-4/54-4-64a.md) · 50 words
+- [N.J.S.A. 54:4-65. Form and content of property tax bills](54-4/54-4-65.md) · 780 words
+- [N.J.S.A. 54:4-65.1. Additional information printed on tax bill](54-4/54-4-65.1.md) · 31 words
+- [N.J.S.A. 54:4-66. When calendar year taxes payable, delinquent](54-4/54-4-66.md) · 506 words
+- [N.J.S.A. 54:4-66.1. Fiscal year taxes payable, delinquent; definitions; formula](54-4/54-4-66.1.md) · 848 words
+- [N.J.S.A. 54:4-66.2. Estimated, reconciled tax bills for municipalities, procedures](54-4/54-4-66.2.md) · 348 words
+- [N.J.S.A. 54:4-66.3. Estimated, reconciled tax bills for municipality operating on calendar fiscal year](54-4/54-4-66.3.md) · 836 words
+- [N.J.S.A. 54:4-66.4. Estimated reconciled tax bills for municipality operating on State fiscal year](54-4/54-4-66.4.md) · 1,318 words
+- [N.J.S.A. 54:4-66.5. Regulations, forms, procedures](54-4/54-4-66.5.md) · 46 words
+- [N.J.S.A. 54:4-66.6. Definitions relative to local government unit charitable funds](54-4/54-4-66.6.md) · 352 words
+- [N.J.S.A. 54:4-66.7. Establishment of certain charitable, spillover funds by local unit](54-4/54-4-66.7.md) · 946 words
+- [N.J.S.A. 54:4-66.8. Permitted donations; use of funds](54-4/54-4-66.8.md) · 523 words
+- [N.J.S.A. 54:4-66.9. Credit applied to property taxes](54-4/54-4-66.9.md) · 701 words
+- [N.J.S.A. 54:4-66.10. Construction of act](54-4/54-4-66.10.md) · 45 words
+- [N.J.S.A. 54:4-66.11. Immunity from certain liability](54-4/54-4-66.11.md) · 171 words
+- [N.J.S.A. 54:4-66.12. Rules, regulations](54-4/54-4-66.12.md) · 480 words
+- [N.J.S.A. 54:4-67. Discount for prepayment; interest for delinquencies; notification; exceptions](54-4/54-4-67.md) · 1,928 words
+- [N.J.S.A. 54:4-67.1. Accounts of unpaid properties deemed delinquent](54-4/54-4-67.1.md) · 245 words
+- [N.J.S.A. 54:4-68. Property taxes, assessments, prepayment in certain cases](54-4/54-4-68.md) · 111 words
+- [N.J.S.A. 54:4-68.1. Definitions relative to prepayment; issuance of receipt, refund](54-4/54-4-68.1.md) · 334 words
+- [N.J.S.A. 54:4-69. Discount; excess refunded; deficiency collected](54-4/54-4-69.md) · 104 words
+- [N.J.S.A. 54:4-69.1. Payment of taxes by mortgagee](54-4/54-4-69.1.md) · 189 words
+- [N.J.S.A. 54:4-69.2. Credit, against taxes due or to become due, for refund on reduction of assessment](54-4/54-4-69.2.md) · 189 words
+- [N.J.S.A. 54:4-70. Acceptance of orders issued by school board as tax payments](54-4/54-4-70.md) · 101 words
+- [N.J.S.A. 54:4-71. Payments entered in duplicate; cash book; mechanical recordation](54-4/54-4-71.md) · 169 words
+- [N.J.S.A. 54:4-72. Collector's office; when open](54-4/54-4-72.md) · 47 words
+- [N.J.S.A. 54:4-73. Collector's monthly report; payments to municipal treasurer](54-4/54-4-73.md) · 100 words
+- [N.J.S.A. 54:4-74. Payment of State and county taxes by municipality](54-4/54-4-74.md) · 509 words
+- [N.J.S.A. 54:4-75. Payment by municipality of school moneys to board secretary or treasurer](54-4/54-4-75.md) · 357 words
+- [N.J.S.A. 54:4-76. Payment of taxes due by municipality, county; borrowing permitted, interest; waiver](54-4/54-4-76.md) · 384 words
+- [N.J.S.A. 54:4-77. State taxes; payment by county](54-4/54-4-77.md) · 28 words
+- [N.J.S.A. 54:4-78. Enforcement of payment of personal taxes](54-4/54-4-78.md) · 54 words
+- [N.J.S.A. 54:4-79. Arrest and imprisonment for nonpayment of personal taxes](54-4/54-4-79.md) · 101 words
+- [N.J.S.A. 54:4-80. Warrant for distress or imprisonment; deputies; liability of collector](54-4/54-4-80.md) · 118 words
+- [N.J.S.A. 54:4-81. Certificate of commitment; certificate of release](54-4/54-4-81.md) · 104 words
+- [N.J.S.A. 54:4-82. Hearing on debtor's ability to pay](54-4/54-4-82.md) · 204 words
+- [N.J.S.A. 54:4-83. Limit to imprisonment for dog tax](54-4/54-4-83.md) · 21 words
+- [N.J.S.A. 54:4-84. Advertisement and sale of personal property for taxes](54-4/54-4-84.md) · 134 words
+- [N.J.S.A. 54:4-85. Collector's fees](54-4/54-4-85.md) · 78 words
+- [N.J.S.A. 54:4-86. Further action to collect tax due; collector of arrears; bond](54-4/54-4-86.md) · 133 words
+- [N.J.S.A. 54:4-87. Collectors of arrears; powers and duties](54-4/54-4-87.md) · 151 words
+- [N.J.S.A. 54:4-88. Collector of arrears; no compensation in certain cases; appointment revocable](54-4/54-4-88.md) · 111 words
+- [N.J.S.A. 54:4-90. Sale of timber on unimproved, untenanted and other land](54-4/54-4-90.md) · 180 words
+- [N.J.S.A. 54:4-91. Collector's annual statement of receipts](54-4/54-4-91.md) · 110 words
+- [N.J.S.A. 54:4-91.1. Collector's list of delinquent taxes believed not collectible](54-4/54-4-91.1.md) · 161 words
+- [N.J.S.A. 54:4-91.2. Release of collector; cancellation of uncollectible taxes](54-4/54-4-91.2.md) · 48 words
+- [N.J.S.A. 54:4-91.3. Effective date](54-4/54-4-91.3.md) · 13 words
+- [N.J.S.A. 54:4-95. List of delinquents published; cost charged](54-4/54-4-95.md) · 127 words
+- [N.J.S.A. 54:4-96. Taxes exceeding value of realty; adjustment and settlement](54-4/54-4-96.md) · 257 words
+- [N.J.S.A. 54:4-97. Settlement of unpaid taxes by city when lien is questioned](54-4/54-4-97.md) · 111 words
+- [N.J.S.A. 54:4-98. Action when payment is made; cancellation of record](54-4/54-4-98.md) · 161 words
+- [N.J.S.A. 54:4-99. Adjustment of past due taxes and interest charges; lien unaffected](54-4/54-4-99.md) · 120 words
+- [N.J.S.A. 54:4-100. Principal sum not to be abated unless market value exceeded](54-4/54-4-100.md) · 147 words
+- [N.J.S.A. 54:4-101. Payment required in sixty days](54-4/54-4-101.md) · 51 words
+- [N.J.S.A. 54:4-102. Rules and regulations](54-4/54-4-102.md) · 44 words
+- [N.J.S.A. 54:4-103. Collection of taxes and assessments in arrears January 1, 1933; five-year installments; suspension of liens](54-4/54-4-103.md) · 142 words
+- [N.J.S.A. 54:4-104. Collection of taxes and assessments in arrears January 1, 1934; five-year installments; suspension of liens](54-4/54-4-104.md) · 127 words
+- [N.J.S.A. 54:4-104.1. Collection of taxes and assessments in arrears January 1, 1935; five-year installments; suspension of liens](54-4/54-4-104.1.md) · 125 words
+- [N.J.S.A. 54:4-104.2. Collection of taxes and assessments in arrears January 1, 1936; five-year installments; suspension of liens](54-4/54-4-104.2.md) · 127 words
+- [N.J.S.A. 54:4-104.3. Collection of taxes and assessments in arrears, January 1, 1937; five-year installments; suspension of liens](54-4/54-4-104.3.md) · 127 words
+- [N.J.S.A. 54:4-105. Remissions credited on second half of taxes](54-4/54-4-105.md) · 19 words
+- [N.J.S.A. 54:4-106. Payment of taxes by receivers and assignees; wage liens unaffected](54-4/54-4-106.md) · 96 words
+- [N.J.S.A. 54:4-107. Taxes and assessments for municipal purposes assessed against state; cancellation](54-4/54-4-107.md) · 49 words
+- [N.J.S.A. 54:4-108. Assessment and collection of taxes in districts illegally incorporated; interest](54-4/54-4-108.md) · 79 words
+- [N.J.S.A. 54:4-109. Property conveyed to municipality to satisfy municipal charges; lease to grantor with option to purchase](54-4/54-4-109.md) · 282 words
+- [N.J.S.A. 54:4-110. "Municipal charges" defined](54-4/54-4-110.md) · 66 words
+- [N.J.S.A. 54:4-111. Other rights unimpaired](54-4/54-4-111.md) · 50 words
+- [N.J.S.A. 54:4-112. Conditions precedent to compromise settlement](54-4/54-4-112.md) · 80 words
+- [N.J.S.A. 54:4-113. Other laws unaffected](54-4/54-4-113.md) · 41 words
+- [N.J.S.A. 54:4-114. Conveyance to municipality of unencumbered vacant land in settlement of past-due municipal charges](54-4/54-4-114.md) · 188 words
+- [N.J.S.A. 54:4-115. Method of procedure by municipality](54-4/54-4-115.md) · 228 words
+- [N.J.S.A. 54:4-116. Acceptance of deed by municipality](54-4/54-4-116.md) · 61 words
+- [N.J.S.A. 54:4-117. When settlement prohibited](54-4/54-4-117.md) · 59 words
+- [N.J.S.A. 54:4-118. Not to be at variance with law](54-4/54-4-118.md) · 24 words
+- [N.J.S.A. 54:4-119. Owner to pay all expenses](54-4/54-4-119.md) · 109 words
+- [N.J.S.A. 54:4-120. "Municipal charges" defined](54-4/54-4-120.md) · 66 words
+- [N.J.S.A. 54:4-121. Other laws unaffected](54-4/54-4-121.md) · 41 words
+- [N.J.S.A. 54:4-121.1. Poll tax, cancellation of](54-4/54-4-121.1.md) · 58 words
+- [N.J.S.A. 54:4-122. May compromise, adjust or cancel cemetery assessments](54-4/54-4-122.md) · 77 words
+- [N.J.S.A. 54:4-122.1. Receipt and custody of municipal tax collections and other public moneys; purpose of Act](54-4/54-4-122.1.md) · 47 words
+- [N.J.S.A. 54:4-122.2. Definitions](54-4/54-4-122.2.md) · 84 words
+- [N.J.S.A. 54:4-122.3. Deposit of tax collections and other public moneys in designated banks or trust companies](54-4/54-4-122.3.md) · 63 words
+- [N.J.S.A. 54:4-122.4. Bond of municipal collector; conditions](54-4/54-4-122.4.md) · 155 words
+- [N.J.S.A. 54:4-122.5. Penalty of collector's bond; minimum penalties; determination by Local Government Board](54-4/54-4-122.5.md) · 253 words
+- [N.J.S.A. 54:4-122.6. System of internal checks in lieu of minimum penalties](54-4/54-4-122.6.md) · 76 words
+- [N.J.S.A. 54:4-122.7. Quarterly list of delinquents; verification of collector's cash accounts and cash on hand](54-4/54-4-122.7.md) · 174 words
+- [N.J.S.A. 54:4-122.8. Tax bill receipting machine; approval; access; duties of clerk](54-4/54-4-122.8.md) · 151 words
+- [N.J.S.A. 54:4-122.9. Official tax receiving agency; designation of bank or trust company; rules and regulations](54-4/54-4-122.9.md) · 288 words
+- [N.J.S.A. 54:4-122.10. Office deemed vacant on collector's failure to give bond](54-4/54-4-122.10.md) · 54 words
+- [N.J.S.A. 54:4-122.11. Release of surety on tax collector's bond from future accruing liability; hearing](54-4/54-4-122.11.md) · 119 words
+- [N.J.S.A. 54:4-122.12. Findings and order of State Board on release from bond](54-4/54-4-122.12.md) · 212 words
+- [N.J.S.A. 54:4-122.13. Rules and regulations](54-4/54-4-122.13.md) · 34 words
+- [N.J.S.A. 54:4-122.14. Application of Act](54-4/54-4-122.14.md) · 87 words
+- [N.J.S.A. 54:4-123. Receiver of rents and income from real property in municipality for collection and satisfaction of delinquent taxes; bond not required](54-4/54-4-123.md) · 182 words
+- [N.J.S.A. 54:4-124. Receiver's agent to collect rents and income and manage property; appointment; removal; accounting of rents and income](54-4/54-4-124.md) · 242 words
+- [N.J.S.A. 54:4-125. Fees not to be allowed to receiver or counsel](54-4/54-4-125.md) · 21 words
+- [N.J.S.A. 54:4-126. Expenses in connection with operation of property; payment](54-4/54-4-126.md) · 60 words
+- [N.J.S.A. 54:4-127. Real property sold or to be sold for delinquent taxes as subject to Act](54-4/54-4-127.md) · 42 words
+- [N.J.S.A. 54:4-128. Facts to be established; verification of complaint, effect](54-4/54-4-128.md) · 106 words
+- [N.J.S.A. 54:4-129. Appeal from or contest of taxes assessed and levied; limitation on taxes to be collected by receiver; stay of collection; refund or collection on disposition of appeal or contest](54-4/54-4-129.md) · 212 words
+- [N.J.S.A. 54:4-130. Discharge of receiver; abatement of receivership proceedings or suit; receipted tax bill or certificate of redemption](54-4/54-4-130.md) · 130 words
+- [N.J.S.A. 54:4-131. Intervention by collector when receiver in possession in mortgage foreclosure suit or other suit charged with collection of rents and income](54-4/54-4-131.md) · 173 words
+- [N.J.S.A. 54:4-132. Remedy as cumulative](54-4/54-4-132.md) · 42 words
+- [N.J.S.A. 54:4-133. Exceptions to application of Act](54-4/54-4-133.md) · 38 words
+- [N.J.S.A. 54:4-134. Application of refund to delinquency](54-4/54-4-134.md) · 496 words
+- [N.J.S.A. 54:4-135. Construction of act](54-4/54-4-135.md) · 59 words
+- [N.J.S.A. 54:4-136. Application of act](54-4/54-4-136.md) · 77 words
+
+## Tax Sale Law
+
+- [N.J.S.A. 54:5-1. Short title](54-5/54-5-1.md) · 11 words
+- [N.J.S.A. 54:5-2. "Land" , "municipality" and "municipal lien" defined](54-5/54-5-2.md) · 49 words
+- [N.J.S.A. 54:5-3. Construction as remedial legislation](54-5/54-5-3.md) · 27 words
+- [N.J.S.A. 54:5-4. Deputy may act for officer; officer liable](54-5/54-5-4.md) · 42 words
+- [N.J.S.A. 54:5-5. Affidavits; perjury](54-5/54-5-5.md) · 24 words
+- [N.J.S.A. 54:5-6. Unpaid taxes a continuous lien; penalties and costs](54-5/54-5-6.md) · 89 words
+- [N.J.S.A. 54:5-7. Assessments for municipal improvements, continuous liens](54-5/54-5-7.md) · 168 words
+- [N.J.S.A. 54:5-8. Other liens; when effective](54-5/54-5-8.md) · 20 words
+- [N.J.S.A. 54:5-9. Municipal liens paramount](54-5/54-5-9.md) · 31 words
+- [N.J.S.A. 54:5-10. Judicial proceedings affect liens only when lis pendens filed](54-5/54-5-10.md) · 68 words
+- [N.J.S.A. 54:5-11. Official designated to examine records, certify unpaid municipal liens; immunity](54-5/54-5-11.md) · 102 words
+- [N.J.S.A. 54:5-12. Certificate as to taxes and other liens](54-5/54-5-12.md) · 143 words
+- [N.J.S.A. 54:5-13. Certificate to include statement of municipal liens, tax sales and assessments under Farmland Assessment Act](54-5/54-5-13.md) · 130 words
+- [N.J.S.A. 54:5-14. Schedule of fees for searches](54-5/54-5-14.md) · 23 words
+- [N.J.S.A. 54:5-15. Continuation searches; fee](54-5/54-5-15.md) · 34 words
+- [N.J.S.A. 54:5-16. Searches certified as correct; duplicates kept](54-5/54-5-16.md) · 92 words
+- [N.J.S.A. 54:5-17. Liens and outstanding certificates of tax sale not shown by search; persons protected](54-5/54-5-17.md) · 126 words
+- [N.J.S.A. 54:5-18. Failure to issue search or disclose official when demanded; effect](54-5/54-5-18.md) · 101 words
+- [N.J.S.A. 54:5-18.1. Searches for municipal improvements not assessed](54-5/54-5-18.1.md) · 81 words
+- [N.J.S.A. 54:5-18.2. Certificates; contents](54-5/54-5-18.2.md) · 81 words
+- [N.J.S.A. 54:5-18.3. Title of certificate; person making; issuance on application](54-5/54-5-18.3.md) · 95 words
+- [N.J.S.A. 54:5-18.4. Fee](54-5/54-5-18.4.md) · 47 words
+- [N.J.S.A. 54:5-18.5. Land covered by certificate free from subsequent improvement liens](54-5/54-5-18.5.md) · 62 words
+- [N.J.S.A. 54:5-18.6. Failure to issue certificate after demand; land free from future lien](54-5/54-5-18.6.md) · 81 words
+- [N.J.S.A. 54:5-19. Power of sale, "collector" and "officer" defined](54-5/54-5-19.md) · 664 words
+- [N.J.S.A. 54:5-19.1. Electronic tax lien sales by municipalities](54-5/54-5-19.1.md) · 175 words
+- [N.J.S.A. 54:5-19.2. Definitions relative to contracts for property tax lien management services](54-5/54-5-19.2.md) · 154 words
+- [N.J.S.A. 54:5-19.3. Contracts for property tax lien management services](54-5/54-5-19.3.md) · 317 words
+- [N.J.S.A. 54:5-19.4. Contracts to include compensation to contractor, bases](54-5/54-5-19.4.md) · 149 words
+- [N.J.S.A. 54:5-19.5. Approval process by governing body](54-5/54-5-19.5.md) · 77 words
+- [N.J.S.A. 54:5-19.6. Provision of information](54-5/54-5-19.6.md) · 87 words
+- [N.J.S.A. 54:5-19.7. Contracts considered professional service; duration](54-5/54-5-19.7.md) · 45 words
+- [N.J.S.A. 54:5-20.1. Discretion of tax collector as to sale](54-5/54-5-20.1.md) · 125 words
+- [N.J.S.A. 54:5-21. Lands listed for sale; liens listed; installments added](54-5/54-5-21.md) · 315 words
+- [N.J.S.A. 54:5-22. Installments not yet due may be excluded; procedure](54-5/54-5-22.md) · 169 words
+- [N.J.S.A. 54:5-23. List of installments not due; statement in certificate of sale](54-5/54-5-23.md) · 209 words
+- [N.J.S.A. 54:5-24. Maintenance of list](54-5/54-5-24.md) · 60 words
+- [N.J.S.A. 54:5-25. Notice of sale; contents](54-5/54-5-25.md) · 106 words
+- [N.J.S.A. 54:5-26. Notice of tax sale; posting, publication](54-5/54-5-26.md) · 284 words
+- [N.J.S.A. 54:5-27. Notice to owner; mailing](54-5/54-5-27.md) · 41 words
+- [N.J.S.A. 54:5-28. Sale; adjournments; restrictions; readvertisement](54-5/54-5-28.md) · 95 words
+- [N.J.S.A. 54:5-29. Payment of amount due prior to tax sale; priority](54-5/54-5-29.md) · 108 words
+- [N.J.S.A. 54:5-30. Notice of sale attached to list](54-5/54-5-30.md) · 34 words
+- [N.J.S.A. 54:5-30.1. Bidding by municipal officers at tax sales](54-5/54-5-30.1.md) · 75 words
+- [N.J.S.A. 54:5-31. Sale at auction for amount advertised](54-5/54-5-31.md) · 100 words
+- [N.J.S.A. 54:5-32. Sale in fee subject to redemption](54-5/54-5-32.md) · 133 words
+- [N.J.S.A. 54:5-33. Payment; resale; redemption](54-5/54-5-33.md) · 248 words
+- [N.J.S.A. 54:5-34. Sale; purchase by municipality; rights of municipality](54-5/54-5-34.md) · 77 words
+- [N.J.S.A. 54:5-34.1. State to purchase in fee subject to redemption; over 15% of tax revenue of municipality owed by delinquent taxpayer; repurchase by municipality](54-5/54-5-34.1.md) · 320 words
+- [N.J.S.A. 54:5-34.2. Notice to state by municipality](54-5/54-5-34.2.md) · 78 words
+- [N.J.S.A. 54:5-34.3. Certification of state's annual obligation for inclusion in annual state appropriations act](54-5/54-5-34.3.md) · 38 words
+- [N.J.S.A. 54:5-35. Entries made on list as each sale is concluded](54-5/54-5-35.md) · 51 words
+- [N.J.S.A. 54:5-37. Time limit on enforcement; failure to comply; effect; exception](54-5/54-5-37.md) · 73 words
+- [N.J.S.A. 54:5-38. Fees for cost of holding sale](54-5/54-5-38.md) · 153 words
+- [N.J.S.A. 54:5-39. Land held by purchaser assessed in owner's name; resale by municipality as purchaser](54-5/54-5-39.md) · 227 words
+- [N.J.S.A. 54:5-40. Liens certified to officer selling land](54-5/54-5-40.md) · 116 words
+- [N.J.S.A. 54:5-41. Statement of proceedings; removal for failure to perform duties](54-5/54-5-41.md) · 131 words
+- [N.J.S.A. 54:5-42. Lien passes to purchaser; continued if sale set aside](54-5/54-5-42.md) · 43 words
+- [N.J.S.A. 54:5-43. If sale set aside; tax refunded to purchaser](54-5/54-5-43.md) · 125 words
+- [N.J.S.A. 54:5-44. When sale not to be set aside](54-5/54-5-44.md) · 161 words
+- [N.J.S.A. 54:5-45.1. Tax sales voidable where past-due taxes omitted and municipality is purchaser](54-5/54-5-45.1.md) · 273 words
+- [N.J.S.A. 54:5-45.2. Sales in violation of statute; subsequent sales void; liens preserved](54-5/54-5-45.2.md) · 155 words
+- [N.J.S.A. 54:5-45.3. Tax sale certificates and titles unaffected](54-5/54-5-45.3.md) · 30 words
+- [N.J.S.A. 54:5-45.4. Application of section 54:5-45.1 to sales after June 29, 1935; certain resales validated](54-5/54-5-45.4.md) · 256 words
+- [N.J.S.A. 54:5-46. Certificate of sale delivered to purchaser](54-5/54-5-46.md) · 304 words
+- [N.J.S.A. 54:5-46.1. Certificates of sale for taxes, assessments or municipal charges; execution by successor of officer making sale](54-5/54-5-46.1.md) · 150 words
+- [N.J.S.A. 54:5-47. Certificate of sale; form and content](54-5/54-5-47.md) · 147 words
+- [N.J.S.A. 54:5-48. Description of property sold in certificate](54-5/54-5-48.md) · 118 words
+- [N.J.S.A. 54:5-49. Certificate; issuance to purchaser](54-5/54-5-49.md) · 213 words
+- [N.J.S.A. 54:5-50. Certificate of sale recorded and indexed as a mortgage](54-5/54-5-50.md) · 100 words
+- [N.J.S.A. 54:5-51. Disposition of certificate of sale; permanent record](54-5/54-5-51.md) · 97 words
+- [N.J.S.A. 54:5-52. Certificate of sale as evidence; presumptions raised; effect of fraud](54-5/54-5-52.md) · 100 words
+- [N.J.S.A. 54:5-52.1. Destruction, loss of tax title certificate; issuance of duplicate; fee](54-5/54-5-52.1.md) · 163 words
+- [N.J.S.A. 54:5-52.2. Duplicate certificate not to affect time limit for redemption](54-5/54-5-52.2.md) · 37 words
+- [N.J.S.A. 54:5-52.3. Effect of duplicate certificate; cancellation on finding of original](54-5/54-5-52.3.md) · 43 words
+- [N.J.S.A. 54:5-53. Lapse of time not to bar proceedings to enforce lien](54-5/54-5-53.md) · 47 words
+- [N.J.S.A. 54:5-53.1. Possession by municipality; rents and profits; credits; collection; use of funds; return to owner; liabilities](54-5/54-5-53.1.md) · 912 words
+- [N.J.S.A. 54:5-53.2. Cancellation of certificate of sale; certificate of redemption](54-5/54-5-53.2.md) · 58 words
+- [N.J.S.A. 54:5-54. Right of redemption by owner, person having interest](54-5/54-5-54.md) · 185 words
+- [N.J.S.A. 54:5-54.1. Redemptions through tax collector's office; exceptions](54-5/54-5-54.1.md) · 52 words
+- [N.J.S.A. 54:5-55. Delivery of certificate of redemption; record](54-5/54-5-55.md) · 174 words
+- [N.J.S.A. 54:5-57. Notice to purchaser, payment of redemption moneys](54-5/54-5-57.md) · 55 words
+- [N.J.S.A. 54:5-57.1. Unclaimed redemption monies](54-5/54-5-57.1.md) · 68 words
+- [N.J.S.A. 54:5-58. Amount required to redeem](54-5/54-5-58.md) · 172 words
+- [N.J.S.A. 54:5-59. Amount required for redemption](54-5/54-5-59.md) · 284 words
+- [N.J.S.A. 54:5-60. Amount required if certificate is not held by municipality](54-5/54-5-60.md) · 94 words
+- [N.J.S.A. 54:5-61. Holder of tax title entitled to expenses; limitation](54-5/54-5-61.md) · 298 words
+- [N.J.S.A. 54:5-62. Conditions for collection of fees, expenses](54-5/54-5-62.md) · 86 words
+- [N.J.S.A. 54:5-63. Fee for serving notice upon person having interest in property](54-5/54-5-63.md) · 81 words
+- [N.J.S.A. 54:5-63.1. Excessive charges or fees charged by tax sale certificate holder on redemption; forfeiture](54-5/54-5-63.1.md) · 189 words
+- [N.J.S.A. 54:5-64. Revival and continuance of certain liens](54-5/54-5-64.md) · 125 words
+- [N.J.S.A. 54:5-65. Installment redemption; resolution](54-5/54-5-65.md) · 45 words
+- [N.J.S.A. 54:5-66. Public notice of installment plan](54-5/54-5-66.md) · 40 words
+- [N.J.S.A. 54:5-67. Actions to foreclose redemption and alienations of certificate suspended](54-5/54-5-67.md) · 56 words
+- [N.J.S.A. 54:5-68. Monthly payments; time allowed](54-5/54-5-68.md) · 30 words
+- [N.J.S.A. 54:5-69. Form of receipt](54-5/54-5-69.md) · 87 words
+- [N.J.S.A. 54:5-70. Final payment; amount included](54-5/54-5-70.md) · 36 words
+- [N.J.S.A. 54:5-71. Interest computed](54-5/54-5-71.md) · 41 words
+- [N.J.S.A. 54:5-72. Duplicate receipts; inspection](54-5/54-5-72.md) · 47 words
+- [N.J.S.A. 54:5-73. Record of payments certified; application; fee](54-5/54-5-73.md) · 85 words
+- [N.J.S.A. 54:5-74. Payments credited](54-5/54-5-74.md) · 53 words
+- [N.J.S.A. 54:5-75. Installments unpaid; municipality to proceed for balance only](54-5/54-5-75.md) · 58 words
+- [N.J.S.A. 54:5-76. Records kept by collector; open to public inspection](54-5/54-5-76.md) · 75 words
+- [N.J.S.A. 54:5-77. Municipal action to bar redemption](54-5/54-5-77.md) · 345 words
+- [N.J.S.A. 54:5-79. When title void; exception](54-5/54-5-79.md) · 192 words
+- [N.J.S.A. 54:5-81. Notice, affidavits and certificate; indexing](54-5/54-5-81.md) · 130 words
+- [N.J.S.A. 54:5-82. No action after two years](54-5/54-5-82.md) · 50 words
+- [N.J.S.A. 54:5-84. Persons in need of a guardian](54-5/54-5-84.md) · 113 words
+- [N.J.S.A. 54:5-85. Construction of article](54-5/54-5-85.md) · 37 words
+- [N.J.S.A. 54:5-86. Action by municipality to foreclose right of redemption](54-5/54-5-86.md) · 524 words
+- [N.J.S.A. 54:5-86.1. One acquiring title may request municipality to foreclose tax sale certificate as against omitted party](54-5/54-5-86.1.md) · 69 words
+- [N.J.S.A. 54:5-86.2. Foreclosure against omitted party](54-5/54-5-86.2.md) · 44 words
+- [N.J.S.A. 54:5-86.3. Owner as party; jurisdiction; expense](54-5/54-5-86.3.md) · 45 words
+- [N.J.S.A. 54:5-87. Jurisdiction of court; effect of judgment](54-5/54-5-87.md) · 971 words
+- [N.J.S.A. 54:5-89.1. Effect of judgment on unrecorded interests; application by person recording interest to be made party](54-5/54-5-89.1.md) · 277 words
+- [N.J.S.A. 54:5-90. Judgment; failure to redeem; notice posted](54-5/54-5-90.md) · 121 words
+- [N.J.S.A. 54:5-91. Unknown owner, claimant defined](54-5/54-5-91.md) · 94 words
+- [N.J.S.A. 54:5-97.1. Fees allowed](54-5/54-5-97.1.md) · 302 words
+- [N.J.S.A. 54:5-98. Redemption; fees and costs; time and place](54-5/54-5-98.md) · 735 words
+- [N.J.S.A. 54:5-98.1. Information prominently displayed, property owner rights, foreclosure](54-5/54-5-98.1.md) · 309 words
+- [N.J.S.A. 54:5-98.2. Notice of foreclosure, required to be served, published, owner and owner's heirs rights](54-5/54-5-98.2.md) · 151 words
+- [N.J.S.A. 54:5-99. Evidence of payment of subsequent liens required](54-5/54-5-99.md) · 40 words
+- [N.J.S.A. 54:5-100. Validity of sale and proceedings must be attacked by answer](54-5/54-5-100.md) · 117 words
+- [N.J.S.A. 54:5-104. Judgment bars redemption only in lands described therein](54-5/54-5-104.md) · 98 words
+- [N.J.S.A. 54:5-104.29. Short title](54-5/54-5-104.29.md) · 13 words
+- [N.J.S.A. 54:5-104.30. Definitions](54-5/54-5-104.30.md) · 226 words
+- [N.J.S.A. 54:5-104.31. Construction as remedial legislation](54-5/54-5-104.31.md) · 65 words
+- [N.J.S.A. 54:5-104.32. In rem proceedings](54-5/54-5-104.32.md) · 91 words
+- [N.J.S.A. 54:5-104.32a. Right of state or county to foreclose](54-5/54-5-104.32a.md) · 94 words
+- [N.J.S.A. 54:5-104.32b. Proceedings by state or county](54-5/54-5-104.32b.md) · 171 words
+- [N.J.S.A. 54:5-104.33. No personal judgment shall be entered](54-5/54-5-104.33.md) · 15 words
+- [N.J.S.A. 54:5-104.34. Time for institution of action](54-5/54-5-104.34.md) · 123 words
+- [N.J.S.A. 54:5-104.35. Resolution by governing body](54-5/54-5-104.35.md) · 259 words
+- [N.J.S.A. 54:5-104.36. Jurisdiction](54-5/54-5-104.36.md) · 17 words
+- [N.J.S.A. 54:5-104.37. Fees to be paid on institution of action](54-5/54-5-104.37.md) · 53 words
+- [N.J.S.A. 54:5-104.41. Complaint to be filed with tax collector; county recording officer and Attorney-General](54-5/54-5-104.41.md) · 30 words
+- [N.J.S.A. 54:5-104.42. Notice](54-5/54-5-104.42.md) · 183 words
+- [N.J.S.A. 54:5-104.43. Complaint to have effect of notice to State](54-5/54-5-104.43.md) · 61 words
+- [N.J.S.A. 54:5-104.44. Duties of county recording officers](54-5/54-5-104.44.md) · 72 words
+- [N.J.S.A. 54:5-104.45. Fees of county recording officer](54-5/54-5-104.45.md) · 45 words
+- [N.J.S.A. 54:5-104.48. Notice to municipality by owners or parties in interest; notice of foreclosure](54-5/54-5-104.48.md) · 123 words
+- [N.J.S.A. 54:5-104.53. Certain omissions no defense](54-5/54-5-104.53.md) · 52 words
+- [N.J.S.A. 54:5-104.58. Severance upon filing of answer](54-5/54-5-104.58.md) · 56 words
+- [N.J.S.A. 54:5-104.59. Apportionment, allocation, definition of costs and fees](54-5/54-5-104.59.md) · 310 words
+- [N.J.S.A. 54:5-104.60. Redemption](54-5/54-5-104.60.md) · 13 words
+- [N.J.S.A. 54:5-104.61. Statement of redemption to be filed by plaintiff; to operate as discharge of notice; tax collector to deliver certificate of redemption](54-5/54-5-104.61.md) · 122 words
+- [N.J.S.A. 54:5-104.62. Right of plaintiff to order of dismissal](54-5/54-5-104.62.md) · 75 words
+- [N.J.S.A. 54:5-104.64. Form and effect of judgment](54-5/54-5-104.64.md) · 787 words
+- [N.J.S.A. 54:5-104.65. Effect of recording judgment](54-5/54-5-104.65.md) · 95 words
+- [N.J.S.A. 54:5-104.66. Additional duty of county recording officer; fee](54-5/54-5-104.66.md) · 51 words
+- [N.J.S.A. 54:5-104.67. Application to reopen judgment](54-5/54-5-104.67.md) · 45 words
+- [N.J.S.A. 54:5-104.68. Constitutional clause](54-5/54-5-104.68.md) · 59 words
+- [N.J.S.A. 54:5-104.69. Repealer](54-5/54-5-104.69.md) · 49 words
+- [N.J.S.A. 54:5-104.70. Certain acts and decrees valid](54-5/54-5-104.70.md) · 54 words
+- [N.J.S.A. 54:5-104.71. To take effect immediately](54-5/54-5-104.71.md) · 22 words
+- [N.J.S.A. 54:5-104.72. Irregularities in proceedings; instituting new proceedings](54-5/54-5-104.72.md) · 174 words
+- [N.J.S.A. 54:5-104.73. Right of purchaser to have prior foreclosure proceedings corrected](54-5/54-5-104.73.md) · 144 words
+- [N.J.S.A. 54:5-104.74. Further foreclosure proceedings by municipality; title of purchaser not affected; contents of notice and complaint](54-5/54-5-104.74.md) · 338 words
+- [N.J.S.A. 54:5-104.75. Other manner of foreclosure not precluded](54-5/54-5-104.75.md) · 41 words
+- [N.J.S.A. 54:5-104.100. Conveyance of outstanding interest against certain residential realty; payment; action to compel conveyance](54-5/54-5-104.100.md) · 364 words
+- [N.J.S.A. 54:5-104.101. Applicability of law](54-5/54-5-104.101.md) · 121 words
+- [N.J.S.A. 54:5-104.102. Benefits and disabilities; application to successors in interest; agreements to defeat operation of Act](54-5/54-5-104.102.md) · 332 words
+- [N.J.S.A. 54:5-104.103. Definition of phrase "thought to be owned"](54-5/54-5-104.103.md) · 98 words
+- [N.J.S.A. 54:5-105. Jurisdiction of courts, proof](54-5/54-5-105.md) · 89 words
+- [N.J.S.A. 54:5-106. Persons entitled to apply for order](54-5/54-5-106.md) · 33 words
+- [N.J.S.A. 54:5-107. Parties defendant](54-5/54-5-107.md) · 64 words
+- [N.J.S.A. 54:5-111. Cancellation of record; procedure](54-5/54-5-111.md) · 61 words
+- [N.J.S.A. 54:5-111.1. Certificate of cancellation; execution](54-5/54-5-111.1.md) · 190 words
+- [N.J.S.A. 54:5-111.2. Effect of certificate](54-5/54-5-111.2.md) · 22 words
+- [N.J.S.A. 54:5-111.3. Filing or recording of certificate](54-5/54-5-111.3.md) · 29 words
+- [N.J.S.A. 54:5-111.4. Filing fee](54-5/54-5-111.4.md) · 32 words
+- [N.J.S.A. 54:5-112. Private sale of real estate acquired for delinquent taxes, assessments by municipality; recording of assignments, service on tax collector](54-5/54-5-112.md) · 298 words
+- [N.J.S.A. 54:5-113. Private sale of certificate of tax sale by municipality; recording of assignments, service on tax collector](54-5/54-5-113.md) · 277 words
+- [N.J.S.A. 54:5-113.1. Acceptance of bond, note, other obligation as consideration for sale of certificate](54-5/54-5-113.1.md) · 297 words
+- [N.J.S.A. 54:5-113.2. Removal of lessee, tenant](54-5/54-5-113.2.md) · 85 words
+- [N.J.S.A. 54:5-113.3. Bond, note, obligation deemed asset of municipality](54-5/54-5-113.3.md) · 61 words
+- [N.J.S.A. 54:5-113.4. Pledge, transfer of tax sale certificates; assignments, recording](54-5/54-5-113.4.md) · 214 words
+- [N.J.S.A. 54:5-113.5. Sale of total property tax levy by municipality](54-5/54-5-113.5.md) · 189 words
+- [N.J.S.A. 54:5-113.6. Terms, conditions of bid specifications](54-5/54-5-113.6.md) · 1,256 words
+- [N.J.S.A. 54:5-113.7. Rules, regulations; biennial report to Governor, Legislature](54-5/54-5-113.7.md) · 123 words
+- [N.J.S.A. 54:5-114. Notice mailed to owner; publication and posting](54-5/54-5-114.md) · 95 words
+- [N.J.S.A. 54:5-114.1. Methods of sale of certificate of tax sale by municipality](54-5/54-5-114.1.md) · 836 words
+- [N.J.S.A. 54:5-114.2. Sale of certificate of tax sale, liens by municipality](54-5/54-5-114.2.md) · 812 words
+- [N.J.S.A. 54:5-114.3. Sales subject to current taxes; redemption](54-5/54-5-114.3.md) · 115 words
+- [N.J.S.A. 54:5-114.4. Purchasers of tax sale certificates, liens; foreclosure, right of redemption, recording of final judgment; further, additional assignments recorded](54-5/54-5-114.4.md) · 165 words
+- [N.J.S.A. 54:5-114.4a. Foreclosure on certain tax sale certificates](54-5/54-5-114.4a.md) · 92 words
+- [N.J.S.A. 54:5-114.5. Extension of time for recording judgment; failure to record within time](54-5/54-5-114.5.md) · 288 words
+- [N.J.S.A. 54:5-114.6. Failure to foreclose equity and record judgment](54-5/54-5-114.6.md) · 61 words
+- [N.J.S.A. 54:5-114.7. Tax sale certificate not to be delivered before final judgment recorded; assignment; original certificate, production unnecessary where recorded; collector's duties upon recordation of final judgment](54-5/54-5-114.7.md) · 344 words
+- [N.J.S.A. 54:5-114.8. Action to bar right of redemption; redemption by payment into court; assignee's rights](54-5/54-5-114.8.md) · 96 words
+- [N.J.S.A. 54:5-114.9. Cancellation of tax sale certificate](54-5/54-5-114.9.md) · 188 words
+- [N.J.S.A. 54:5-114.10. Foreclosure of omitted parties from equity of redemption; acquisition or cancellation of unforeclosed outstanding interest](54-5/54-5-114.10.md) · 254 words
+- [N.J.S.A. 54:5-115. Certain sales confirmed; subsequent liens continued](54-5/54-5-115.md) · 159 words
+- [N.J.S.A. 54:5-116. Lands acquired at tax sale; exchange for park lands](54-5/54-5-116.md) · 99 words
+- [N.J.S.A. 54:5-121. Conveyance or transfer of lands to state for use as forest park reservations; consent of board of conservation and development](54-5/54-5-121.md) · 96 words
+- [N.J.S.A. 54:5-122. Release of obligation to collect taxes, etc.; exemption from taxation](54-5/54-5-122.md) · 57 words
+- [N.J.S.A. 54:5-123. Right of redemption](54-5/54-5-123.md) · 40 words
+- [N.J.S.A. 54:5-124. Amount required to redeem](54-5/54-5-124.md) · 99 words
+- [N.J.S.A. 54:5-126a. Conveyance of land not suitable for forest park reservation to municipality; approval](54-5/54-5-126a.md) · 180 words
+- [N.J.S.A. 54:5-126b. Redemption of land from municipality; amount](54-5/54-5-126b.md) · 376 words
+- [N.J.S.A. 54:5-127. Transfer to county for park purposes of lands acquired at tax sales](54-5/54-5-127.md) · 104 words
+- [N.J.S.A. 54:5-128. Redemption after transfer of lands to county for park purposes](54-5/54-5-128.md) · 102 words
+- [N.J.S.A. 54:5-129. Foreclosure by county of right to redeem](54-5/54-5-129.md) · 43 words
+- [N.J.S.A. 54:5-130. Creation of joint municipal lien pool permitted](54-5/54-5-130.md) · 495 words
+- [N.J.S.A. 54:5-131. Powers of joint municipal lien pool](54-5/54-5-131.md) · 255 words
+- [N.J.S.A. 54:5-132. Municipal liens defined; exceptions](54-5/54-5-132.md) · 77 words
+- [N.J.S.A. 54:5-133. Laws applicable to operation of pool](54-5/54-5-133.md) · 44 words
+- [N.J.S.A. 54:5-134. Transfer of municipal lien](54-5/54-5-134.md) · 122 words
+- [N.J.S.A. 54:5-135. Execution of lien certificates](54-5/54-5-135.md) · 60 words
+- [N.J.S.A. 54:5-136. Operating plan filed by joint municipal lien pool](54-5/54-5-136.md) · 130 words
+- [N.J.S.A. 54:5-137. Rules, regulations, orders](54-5/54-5-137.md) · 33 words
+
+## Sales and Use Tax Act
+
+- [N.J.S.A. 54:32B-1. Short title](54-32b/54-32B-1.md) · 16 words
+- [N.J.S.A. 54:32B-2. Definitions](54-32b/54-32B-2.md) · 5,866 words
+- [N.J.S.A. 54:32B-2.1. Filing of list of persons excluded from tax on telecommunications; required](54-32b/54-32B-2.1.md) · 78 words
+- [N.J.S.A. 54:32B-3. Taxes imposed](54-32b/54-32B-3.md) · 1,817 words
+- [N.J.S.A. 54:32B-3.1. Sourcing of retail sale of product; definitions](54-32b/54-32B-3.1.md) · 965 words
+- [N.J.S.A. 54:32B-3.3. Direct mail form, information to seller](54-32b/54-32B-3.3.md) · 315 words
+- [N.J.S.A. 54:32B-3.4. Sourcing of certain telecommunication services; definitions](54-32b/54-32B-3.4.md) · 1,249 words
+- [N.J.S.A. 54:32B-3.5. Taxation of certain sales](54-32b/54-32B-3.5.md) · 465 words
+- [N.J.S.A. 54:32B-3.6. Sales, certain, collection of State taxes; definitions](54-32b/54-32B-3.6.md) · 1,134 words
+- [N.J.S.A. 54:32B-4. Tax bracket schedule](54-32b/54-32B-4.md) · 326 words
+- [N.J.S.A. 54:32B-4.1. Rate of tax imposed from July 15, 2006 through September 30, 2006](54-32b/54-32B-4.1.md) · 47 words
+- [N.J.S.A. 54:32B-4.2. Partial tax exemption for sale, use of certain boats](54-32b/54-32B-4.2.md) · 73 words
+- [N.J.S.A. 54:32B-5. Receipts subject to taxes](54-32b/54-32B-5.md) · 4,507 words
+- [N.J.S.A. 54:32B-6. Imposition of compensating use tax](54-32b/54-32B-6.md) · 871 words
+- [N.J.S.A. 54:32B-6.1. Exemptions from compensating use tax](54-32b/54-32B-6.1.md) · 170 words
+- [N.J.S.A. 54:32B-7. Special rules for computing price and consideration](54-32b/54-32B-7.md) · 740 words
+- [N.J.S.A. 54:32B-7.1. Sales tax imposed on sale of certain race horses; refunds, certain](54-32b/54-32B-7.1.md) · 226 words
+- [N.J.S.A. 54:32B-8.1. Exemption for certain medical supplies, equipment; definitions](54-32b/54-32B-8.1.md) · 545 words
+- [N.J.S.A. 54:32B-8.2. Food items, certain, exemption from tax; definitions](54-32b/54-32B-8.2.md) · 381 words
+- [N.J.S.A. 54:32B-8.3. Food sold in schools](54-32b/54-32B-8.3.md) · 54 words
+- [N.J.S.A. 54:32B-8.4. Clothing, footwear, exemption from tax; definitions](54-32b/54-32B-8.4.md) · 336 words
+- [N.J.S.A. 54:32B-8.5. Newspapers, magazines, periodicals, certain, exemptions from tax](54-32b/54-32B-8.5.md) · 68 words
+- [N.J.S.A. 54:32B-8.6. Casual sales, exemption from tax](54-32b/54-32B-8.6.md) · 93 words
+- [N.J.S.A. 54:32B-8.7. Utilities](54-32b/54-32B-8.7.md) · 41 words
+- [N.J.S.A. 54:32B-8.8. Motor, airplane or railroad fuels](54-32b/54-32B-8.8.md) · 61 words
+- [N.J.S.A. 54:32B-8.9. Exemption for certain sales from coin-operated vending machines](54-32b/54-32B-8.9.md) · 47 words
+- [N.J.S.A. 54:32B-8.10. Sales not within taxing power of state](54-32b/54-32B-8.10.md) · 31 words
+- [N.J.S.A. 54:32B-8.11. Transportation charges, exceptions](54-32b/54-32B-8.11.md) · 33 words
+- [N.J.S.A. 54:32B-8.12. Tax exemption for marine terminal services, certain vessels](54-32b/54-32B-8.12.md) · 209 words
+- [N.J.S.A. 54:32B-8.13. Sales, use tax exempt, machinery, apparatus, etc](54-32b/54-32B-8.13.md) · 478 words
+- [N.J.S.A. 54:32B-8.14. Sales of tangible personal property, specified digital products for use in R&D exempt; exceptions](54-32b/54-32B-8.14.md) · 85 words
+- [N.J.S.A. 54:32B-8.15. Exemption from taxation for certain wrapping supplies](54-32b/54-32B-8.15.md) · 68 words
+- [N.J.S.A. 54:32B-8.16. Tangible personal property, etc. for use on farms, exceptions; terms defined](54-32b/54-32B-8.16.md) · 209 words
+- [N.J.S.A. 54:32B-8.16a. Rules, regulations](54-32b/54-32B-8.16a.md) · 35 words
+- [N.J.S.A. 54:32B-8.17. Tangible personal property sold by mortician, undertaker or funeral director](54-32b/54-32B-8.17.md) · 72 words
+- [N.J.S.A. 54:32B-8.18. Films, records, etc. used through medium of theaters, radio and television broadcasting stations](54-32b/54-32B-8.18.md) · 55 words
+- [N.J.S.A. 54:32B-8.19. Property taxable under municipal ordinance](54-32b/54-32B-8.19.md) · 166 words
+- [N.J.S.A. 54:32B-8.20. Materials used to induce or cause refining or chemical process](54-32b/54-32B-8.20.md) · 57 words
+- [N.J.S.A. 54:32B-8.21. School textbooks, exemption from tax](54-32b/54-32B-8.21.md) · 89 words
+- [N.J.S.A. 54:32B-8.22. Sales tax exemption for certain services, supplies to certain exempt organizations](54-32b/54-32B-8.22.md) · 278 words
+- [N.J.S.A. 54:32B-8.25. Bible or similar sacred scripture](54-32b/54-32B-8.25.md) · 31 words
+- [N.J.S.A. 54:32B-8.26. Flags of the United States of America or State of New Jersey](54-32b/54-32B-8.26.md) · 35 words
+- [N.J.S.A. 54:32B-8.27. Locomotives, railroad cars, other railroad rolling stock and related materials](54-32b/54-32B-8.27.md) · 59 words
+- [N.J.S.A. 54:32B-8.28. Buses for public transportation](54-32b/54-32B-8.28.md) · 114 words
+- [N.J.S.A. 54:32B-8.29. Sales tax exemptions](54-32b/54-32B-8.29.md) · 151 words
+- [N.J.S.A. 54:32B-8.30. Advertising to be published in a newspaper](54-32b/54-32B-8.30.md) · 25 words
+- [N.J.S.A. 54:32B-8.32. Gold, silver, storage sales receipts; definitions](54-32b/54-32B-8.32.md) · 307 words
+- [N.J.S.A. 54:32B-8.33. Solar energy devices or systems](54-32b/54-32B-8.33.md) · 84 words
+- [N.J.S.A. 54:32B-8.35. Exemption for receipts from aircraft sales, repairs](54-32b/54-32B-8.35.md) · 116 words
+- [N.J.S.A. 54:32B-8.36. Recycling, treatment, conveyance equipment, exemption from tax](54-32b/54-32B-8.36.md) · 384 words
+- [N.J.S.A. 54:32B-8.39. Certain printed advertising material receipts, exemption from tax](54-32b/54-32B-8.39.md) · 144 words
+- [N.J.S.A. 54:32B-8.41. Commercial vehicles, certain services or repairs](54-32b/54-32B-8.41.md) · 57 words
+- [N.J.S.A. 54:32B-8.42. Commercial vehicles, certain rentals, etc](54-32b/54-32B-8.42.md) · 74 words
+- [N.J.S.A. 54:32B-8.43. Commercial vehicles, certain; sales, leases, repairs](54-32b/54-32B-8.43.md) · 160 words
+- [N.J.S.A. 54:32B-8.44. Disposable household paper products exemption](54-32b/54-32B-8.44.md) · 40 words
+- [N.J.S.A. 54:32B-8.45. Certain retail sales; lower tax rate](54-32b/54-32B-8.45.md) · 194 words
+- [N.J.S.A. 54:32B-8.46. Receipts from sale, exchange, delivery, use of electricity; purchase or use of natural gas or utility service](54-32b/54-32B-8.46.md) · 803 words
+- [N.J.S.A. 54:32B-8.47. Energy and utility service, certain, exempt sales, refunds](54-32b/54-32B-8.47.md) · 733 words
+- [N.J.S.A. 54:32B-8.47a. Annual review of financial records of certain manufacturing facilities](54-32b/54-32B-8.47a.md) · 347 words
+- [N.J.S.A. 54:32B-8.47b. Definitions relative to provision of energy to certain manufacturing facilities](54-32b/54-32B-8.47b.md) · 405 words
+- [N.J.S.A. 54:32B-8.47c. Exemption for certain receipts](54-32b/54-32B-8.47c.md) · 366 words
+- [N.J.S.A. 54:32B-8.47d. Annual review of financial records](54-32b/54-32B-8.47d.md) · 496 words
+- [N.J.S.A. 54:32B-8.48. Imprinting services on manufacturing equipment, exempt](54-32b/54-32B-8.48.md) · 60 words
+- [N.J.S.A. 54:32B-8.49. Film and video industry, sales, use tax exemptions](54-32b/54-32B-8.49.md) · 209 words
+- [N.J.S.A. 54:32B-8.50. Short title; receipts from sales of firearm trigger locks, tax exempt](54-32b/54-32B-8.50.md) · 61 words
+- [N.J.S.A. 54:32B-8.51. Short title; receipts from sales of firearm vaults, tax exempt](54-32b/54-32B-8.51.md) · 47 words
+- [N.J.S.A. 54:32B-8.52. Certain receipts for purchase, repair of limousine, tax exempt](54-32b/54-32B-8.52.md) · 239 words
+- [N.J.S.A. 54:32B-8.53. Rentals between certain closely related business entities, exemption](54-32b/54-32B-8.53.md) · 91 words
+- [N.J.S.A. 54:32B-8.54. Residential veterans' facilities, sales, certain, exempt from sales and use tax](54-32b/54-32B-8.54.md) · 43 words
+- [N.J.S.A. 54:32B-8.55. Sales tax, zero-emission vehicles](54-32b/54-32B-8.55.md) · 239 words
+- [N.J.S.A. 54:32B-8.55a. Report of number of zero-emission vehicles sold](54-32b/54-32B-8.55a.md) · 68 words
+- [N.J.S.A. 54:32B-8.56. Certain prewritten software, exemption from tax; definitions](54-32b/54-32B-8.56.md) · 365 words
+- [N.J.S.A. 54:32B-8.57. Sale-leaseback transaction, exemption from tax](54-32b/54-32B-8.57.md) · 90 words
+- [N.J.S.A. 54:32B-8.58. Coin-operated telephone service receipts exempt](54-32b/54-32B-8.58.md) · 55 words
+- [N.J.S.A. 54:32B-8.59. Receipts from certain telecommunications services exempt](54-32b/54-32B-8.59.md) · 80 words
+- [N.J.S.A. 54:32B-8.60. Exemption of certain receipts to, by postconsumer manufacturing facility from certain taxes](54-32b/54-32B-8.60.md) · 496 words
+- [N.J.S.A. 54:32B-8.61. Exemption for receipts from sale of video programming services](54-32b/54-32B-8.61.md) · 41 words
+- [N.J.S.A. 54:32B-8.62. Exemption for receipts from sale of specified digital product](54-32b/54-32B-8.62.md) · 58 words
+- [N.J.S.A. 54:32B-8.63. Tax exemption for certain breast pump supplies, repairs; definitions](54-32b/54-32B-8.63.md) · 586 words
+- [N.J.S.A. 54:32B-8.64. Tax exemption for sales of certain materials used in industrial and casting processes](54-32b/54-32B-8.64.md) · 62 words
+- [N.J.S.A. 54:32B-8.65. Sale receipts of unit concrete products that utilize carbon footprint-reducing technology](54-32b/54-32B-8.65.md) · 283 words
+- [N.J.S.A. 54:32B-9. Exempt organizations](54-32b/54-32B-9.md) · 1,196 words
+- [N.J.S.A. 54:32B-10. Sale of motor vehicle, aircraft, boat, vessel, exemption from tax](54-32b/54-32B-10.md) · 320 words
+- [N.J.S.A. 54:32B-11. Certain uses of property exempt from tax](54-32b/54-32B-11.md) · 412 words
+- [N.J.S.A. 54:32B-12. Collection of tax from customer](54-32b/54-32B-12.md) · 697 words
+- [N.J.S.A. 54:32B-12.1. Deduction from taxable sales for bad debts](54-32b/54-32B-12.1.md) · 530 words
+- [N.J.S.A. 54:32B-13. Tax payment prerequisite to registration](54-32b/54-32B-13.md) · 241 words
+- [N.J.S.A. 54:32B-14. Liability for tax](54-32b/54-32B-14.md) · 1,154 words
+- [N.J.S.A. 54:32B-14.1. Tax treatment of certain purchases of natural gas, "eligible person" defined](54-32b/54-32B-14.1.md) · 593 words
+- [N.J.S.A. 54:32B-15. Certificate of registration; streamlined methods](54-32b/54-32B-15.md) · 910 words
+- [N.J.S.A. 54:32B-16. Records to be kept](54-32b/54-32B-16.md) · 136 words
+- [N.J.S.A. 54:32B-17. Returns; streamlined systems; amnesty](54-32b/54-32B-17.md) · 893 words
+- [N.J.S.A. 54:32B-18. Payment of tax](54-32b/54-32B-18.md) · 430 words
+- [N.J.S.A. 54:32B-19. Determination of tax](54-32b/54-32B-19.md) · 187 words
+- [N.J.S.A. 54:32B-20. Refunds, credit](54-32b/54-32B-20.md) · 472 words
+- [N.J.S.A. 54:32B-20.1. Credits for certain payments by remitters; no credit for certain tax payments](54-32b/54-32B-20.1.md) · 121 words
+- [N.J.S.A. 54:32B-21. Review of director's decision](54-32b/54-32B-21.md) · 103 words
+- [N.J.S.A. 54:32B-22. Proceedings to recover tax](54-32b/54-32B-22.md) · 1,001 words
+- [N.J.S.A. 54:32B-23. Actions for collection of tax](54-32b/54-32B-23.md) · 211 words
+- [N.J.S.A. 54:32B-24. General powers of the director](54-32b/54-32B-24.md) · 514 words
+- [N.J.S.A. 54:32B-24.1. Collection of retail sales tax; vendor liability](54-32b/54-32B-24.1.md) · 638 words
+- [N.J.S.A. 54:32B-25. Reference to tax](54-32b/54-32B-25.md) · 88 words
+- [N.J.S.A. 54:32B-26. Penalties and interest](54-32b/54-32B-26.md) · 88 words
+- [N.J.S.A. 54:32B-27. Notice and limitations of time](54-32b/54-32B-27.md) · 378 words
+- [N.J.S.A. 54:32B-28. Uniform act](54-32b/54-32B-28.md) · 48 words
+- [N.J.S.A. 54:32B-28.1. Effective date of rate change; conformance with Streamlined Agreement](54-32b/54-32B-28.1.md) · 340 words
+- [N.J.S.A. 54:32B-28.2. Application of definition of "lease or rental."](54-32b/54-32B-28.2.md) · 67 words
+- [N.J.S.A. 54:32B-29. Severability clause](54-32b/54-32B-29.md) · 40 words
+- [N.J.S.A. 54:32B-37. Sales and Use Tax Review Commission](54-32b/54-32B-37.md) · 306 words
+- [N.J.S.A. 54:32B-38. Legislation review process](54-32b/54-32B-38.md) · 473 words
+- [N.J.S.A. 54:32B-39. Review of legislation](54-32b/54-32B-39.md) · 58 words
+- [N.J.S.A. 54:32B-40. Support to commission](54-32b/54-32B-40.md) · 188 words
+- [N.J.S.A. 54:32B-41. Meetings, hearings](54-32b/54-32B-41.md) · 46 words
+- [N.J.S.A. 54:32B-42. Rules, regulations](54-32b/54-32B-42.md) · 31 words
+- [N.J.S.A. 54:32B-43. Annual report](54-32b/54-32B-43.md) · 32 words
+- [N.J.S.A. 54:32B-44. Short title](54-32b/54-32B-44.md) · 19 words
+- [N.J.S.A. 54:32B-45. Definitions relative to "Uniform Sales and Tax Administration Act](54-32b/54-32B-45.md) · 149 words
+- [N.J.S.A. 54:32B-46. Legislative findings](54-32b/54-32B-46.md) · 45 words
+- [N.J.S.A. 54:32B-47. Entry into multistate discussions](54-32b/54-32B-47.md) · 91 words
+- [N.J.S.A. 54:32B-48. Entry into Streamlined Sales and Use Tax Agreement authorized](54-32b/54-32B-48.md) · 175 words
+- [N.J.S.A. 54:32B-49. Existing law unaffected](54-32b/54-32B-49.md) · 77 words
+- [N.J.S.A. 54:32B-50. Requirements for entry into agreement](54-32b/54-32B-50.md) · 513 words
+- [N.J.S.A. 54:32B-51. Purpose of Agreement](54-32b/54-32B-51.md) · 56 words
+- [N.J.S.A. 54:32B-52. Agreement binds, inures to benefit of member states](54-32b/54-32B-52.md) · 179 words
+- [N.J.S.A. 54:32B-53. Certified service provider serves as agent of a seller](54-32b/54-32B-53.md) · 312 words
+- [N.J.S.A. 54:32B-54. "Streamlined Sales Tax Fund;" use, administration](54-32b/54-32B-54.md) · 338 words
+- [N.J.S.A. 54:32B-55. Quarterly reports of certain revenues under the Streamlined Agreement](54-32b/54-32B-55.md) · 123 words
+
+## Gross Income Tax (rates)
+
+- [N.J.S.A. 54A:2-1. Imposition of tax](54a-2/54A-2-1.md) · 1,859 words
+- [N.J.S.A. 54A:2-1.1. Determination of tax, income of nonresident](54a-2/54A-2-1.1.md) · 175 words
+- [N.J.S.A. 54A:2-1.2. Review of New York enactments by Attorney General](54a-2/54A-2-1.2.md) · 188 words
+- [N.J.S.A. 54A:2-1a. Determination of tax due, certain circumstances](54a-2/54A-2-1a.md) · 441 words
+- [N.J.S.A. 54A:2-2. Partners and partnerships](54a-2/54A-2-2.md) · 244 words
+- [N.J.S.A. 54A:2-3. Associations taxable as corporations](54a-2/54A-2-3.md) · 27 words
+- [N.J.S.A. 54A:2-4. Minimum taxable income](54a-2/54A-2-4.md) · 320 words
+
+## Consumer Fraud Act
+
+- [N.J.S.A. 56:8-1. Definitions](56-8/56-8-1.md) · 190 words
+- [N.J.S.A. 56:8-1.1. Temporary help services; inclusion within definition of merchandise; rules, regulations; fees, charges on firms; transport of workers regulated](56-8/56-8-1.1.md) · 833 words
+- [N.J.S.A. 56:8-1.2. Unlawful withholding of diversion of wages by temporary help service firm; penalty](56-8/56-8-1.2.md) · 141 words
+- [N.J.S.A. 56:8-2. Fraud, etc., in connection with sale or advertisement of merchandise or real estate as unlawful practice](56-8/56-8-2.md) · 149 words
+- [N.J.S.A. 56:8-2.1. Operation simulating governmental agency as unlawful practice](56-8/56-8-2.1.md) · 67 words
+- [N.J.S.A. 56:8-2.2. Scheme to not sell item or service advertised](56-8/56-8-2.2.md) · 47 words
+- [N.J.S.A. 56:8-2.3. Advertising plan involving notification of winning of prize and other requirements unlawful](56-8/56-8-2.3.md) · 58 words
+- [N.J.S.A. 56:8-2.4. Advertisement of unassembled merchandise as assembled in picture or illustration; prohibition](56-8/56-8-2.4.md) · 49 words
+- [N.J.S.A. 56:8-2.5. Sale, attempt to sell or offer for sale of merchandise without tag or label with selling price](56-8/56-8-2.5.md) · 57 words
+- [N.J.S.A. 56:8-2.6. Daily failure to tag as separate violation](56-8/56-8-2.6.md) · 49 words
+- [N.J.S.A. 56:8-2.7. False representation unlawful practice](56-8/56-8-2.7.md) · 86 words
+- [N.J.S.A. 56:8-2.8. "Going out of business sale" ; time limits](56-8/56-8-2.8.md) · 83 words
+- [N.J.S.A. 56:8-2.9. Misrepresentation of identity of food in menus or advertisements of eating establishments](56-8/56-8-2.9.md) · 97 words
+- [N.J.S.A. 56:8-2.10. Acts constituting misrepresentation of identity of food](56-8/56-8-2.10.md) · 96 words
+- [N.J.S.A. 56:8-2.11. Violations; liability](56-8/56-8-2.11.md) · 29 words
+- [N.J.S.A. 56:8-2.12. Recovery of refund in private action](56-8/56-8-2.12.md) · 31 words
+- [N.J.S.A. 56:8-2.13. Cumulation of rights and remedies; construction of act](56-8/56-8-2.13.md) · 61 words
+- [N.J.S.A. 56:8-2.14. Short title](56-8/56-8-2.14.md) · 15 words
+- [N.J.S.A. 56:8-2.15. Definitions](56-8/56-8-2.15.md) · 75 words
+- [N.J.S.A. 56:8-2.16. Posting of signs; locations](56-8/56-8-2.16.md) · 69 words
+- [N.J.S.A. 56:8-2.17. Signs; contents](56-8/56-8-2.17.md) · 96 words
+- [N.J.S.A. 56:8-2.18. Penalties; refunds or credits to buyers](56-8/56-8-2.18.md) · 50 words
+- [N.J.S.A. 56:8-2.19. Posting of signs; exceptions](56-8/56-8-2.19.md) · 78 words
+- [N.J.S.A. 56:8-2.20. Motor vehicle; perishables; custom merchandise; non-returnable merchandise; application of act](56-8/56-8-2.20.md) · 30 words
+- [N.J.S.A. 56:8-2.21. Jurisdiction; penalties; cash refund; credit; damages](56-8/56-8-2.21.md) · 107 words
+- [N.J.S.A. 56:8-2.22. Copy of transaction or contract; provision to consumer](56-8/56-8-2.22.md) · 105 words
+- [N.J.S.A. 56:8-2.23. Disclosure of profit-making nature](56-8/56-8-2.23.md) · 115 words
+- [N.J.S.A. 56:8-2.25. Transaction of business under assumed name, misrepresented geographic origin, location](56-8/56-8-2.25.md) · 88 words
+- [N.J.S.A. 56:8-2.27. Sale of baby food, non-prescription drugs, cosmetics, certain; unlawful](56-8/56-8-2.27.md) · 191 words
+- [N.J.S.A. 56:8-2.28. Short title](56-8/56-8-2.28.md) · 16 words
+- [N.J.S.A. 56:8-2.29. Definitions relative to raincheck policy disclosure](56-8/56-8-2.29.md) · 137 words
+- [N.J.S.A. 56:8-2.30. Posting of raincheck policy by retail mercantile establishment](56-8/56-8-2.30.md) · 100 words
+- [N.J.S.A. 56:8-2.31. Unlawful practices by retail mercantile establishment relative to rainchecks](56-8/56-8-2.31.md) · 226 words
+- [N.J.S.A. 56:8-2.32. Regulations](56-8/56-8-2.32.md) · 38 words
+- [N.J.S.A. 56:8-2.33. Discrimination against cash-paying customers prohibited; violations, penalties; exceptions](56-8/56-8-2.33.md) · 375 words
+- [N.J.S.A. 56:8-3. Investigation by attorney general; powers and duties](56-8/56-8-3.md) · 207 words
+- [N.J.S.A. 56:8-3.1. Violations; penalty](56-8/56-8-3.1.md) · 99 words
+- [N.J.S.A. 56:8-4. Additional powers](56-8/56-8-4.md) · 135 words
+- [N.J.S.A. 56:8-5. Service of notice by attorney general](56-8/56-8-5.md) · 145 words
+- [N.J.S.A. 56:8-6. Failure or refusal to file statement or report or obey subpoena issued by attorney general; punishment](56-8/56-8-6.md) · 146 words
+- [N.J.S.A. 56:8-7. Self-incrimination; exemption from prosecution or punishment](56-8/56-8-7.md) · 145 words
+- [N.J.S.A. 56:8-8. Injunction against unlawful practices; appointment of receiver; additional penalties](56-8/56-8-8.md) · 265 words
+- [N.J.S.A. 56:8-9. Powers and duties of receiver](56-8/56-8-9.md) · 243 words
+- [N.J.S.A. 56:8-10. Claims against persons acquiring money or property by unlawful practices](56-8/56-8-10.md) · 55 words
+- [N.J.S.A. 56:8-11. Costs in actions or proceedings brought by attorney general](56-8/56-8-11.md) · 27 words
+- [N.J.S.A. 56:8-12. Partial invalidity](56-8/56-8-12.md) · 52 words
+- [N.J.S.A. 56:8-13. Penalties](56-8/56-8-13.md) · 95 words
+- [N.J.S.A. 56:8-14. Enforcement of penalty; process](56-8/56-8-14.md) · 304 words
+- [N.J.S.A. 56:8-14.1. Office of consumer affairs entitled to penalties, fines or fees](56-8/56-8-14.1.md) · 236 words
+- [N.J.S.A. 56:8-14.2. Definitions relative to certain deceptive consumer practices](56-8/56-8-14.2.md) · 223 words
+- [N.J.S.A. 56:8-14.3. Additional penalties for violation of C.56:8-1 et seq](56-8/56-8-14.3.md) · 185 words
+- [N.J.S.A. 56:8-14.4. Restoration of money, property given priority](56-8/56-8-14.4.md) · 41 words
+- [N.J.S.A. 56:8-14.5. Educational program about consumer protection laws, rights](56-8/56-8-14.5.md) · 176 words
+- [N.J.S.A. 56:8-14.6. Consumer Fraud Education Fund](56-8/56-8-14.6.md) · 122 words
+- [N.J.S.A. 56:8-14.7. Rules, regulations](56-8/56-8-14.7.md) · 36 words
+- [N.J.S.A. 56:8-15. Additional penalties](56-8/56-8-15.md) · 110 words
+- [N.J.S.A. 56:8-16. Remission of penalties](56-8/56-8-16.md) · 46 words
+- [N.J.S.A. 56:8-17. Noncompliance; penalties](56-8/56-8-17.md) · 234 words
+- [N.J.S.A. 56:8-18. Cease and desist order; violations; penalty](56-8/56-8-18.md) · 184 words
+- [N.J.S.A. 56:8-19. Action, counterclaim by injured person; recovery of damages, costs](56-8/56-8-19.md) · 116 words
+- [N.J.S.A. 56:8-19.1. Exemption from consumer fraud law, certain real estate licensees, circumstances](56-8/56-8-19.1.md) · 524 words
+- [N.J.S.A. 56:8-19.2. Seller, real property, disclose, property location, FEMA Special, Moderate Risk Flood Hazard Area, purchaser](56-8/56-8-19.2.md) · 928 words
+- [N.J.S.A. 56:8-19.3. Seller required to disclose dam on property, answer questions; Division of Consumer Affairs to provide information](56-8/56-8-19.3.md) · 645 words
+- [N.J.S.A. 56:8-20. Notice to attorney general of action or defense by injured person; intervention](56-8/56-8-20.md) · 140 words
+
+## New Jersey Data Privacy Act
+
+- [N.J.S.A. 56:8-166.4. Definitions](56-8/56-8-166.4.md) · 1,343 words
+- [N.J.S.A. 56:8-166.5. Applicability; consumers, personal data, control, processing](56-8/56-8-166.5.md) · 112 words
+- [N.J.S.A. 56:8-166.6. Controller, consumer, privacy notice, personal data; disclosure, sale](56-8/56-8-166.6.md) · 297 words
+- [N.J.S.A. 56:8-166.7. Personal data; controller, verified request, consumer, response period](56-8/56-8-166.7.md) · 572 words
+- [N.J.S.A. 56:8-166.8. Discrimination against consumer, opt out, prohibited](56-8/56-8-166.8.md) · 135 words
+- [N.J.S.A. 56:8-166.9. Waiver of requirements, void, unenforceable](56-8/56-8-166.9.md) · 28 words
+- [N.J.S.A. 56:8-166.10. Consumer rights, personal data](56-8/56-8-166.10.md) · 279 words
+- [N.J.S.A. 56:8-166.11. Consumer, authorized agent, opting out, processing, sale, personal data](56-8/56-8-166.11.md) · 508 words
+- [N.J.S.A. 56:8-166.12. Controller, personal data, responsibilities, security](56-8/56-8-166.12.md) · 737 words
+- [N.J.S.A. 56:8-166.13. Applicability, personal data, exceptions, institutions, certain](56-8/56-8-166.13.md) · 442 words
+- [N.J.S.A. 56:8-166.14. Controller, not required, actions, certain, relating to personal data](56-8/56-8-166.14.md) · 46 words
+- [N.J.S.A. 56:8-166.15. Controller, processor, compliance](56-8/56-8-166.15.md) · 808 words
+- [N.J.S.A. 56:8-166.16. Controllers, processors, respective obligations](56-8/56-8-166.16.md) · 677 words
+- [N.J.S.A. 56:8-166.17. Violations](56-8/56-8-166.17.md) · 129 words
+- [N.J.S.A. 56:8-166.18. Rules, regulations](56-8/56-8-166.18.md) · 44 words
+- [N.J.S.A. 56:8-166.19. Authority, enforcement](56-8/56-8-166.19.md) · 54 words
+- [N.J.S.A. 56:8-166.20. Definitions; data broker and data collector registration, fees, required information](56-8/56-8-166.20.md) · 2,289 words
+- [N.J.S.A. 56:8-166.21. Failure to register with the division; penalties](56-8/56-8-166.21.md) · 184 words
+- [N.J.S.A. 56:8-166.22. Sensitive data](56-8/56-8-166.22.md) · 468 words
+- [N.J.S.A. 56:8-166.23. Violations; civil penalty](56-8/56-8-166.23.md) · 59 words
+- [N.J.S.A. 56:8-166.24. Application of provisions](56-8/56-8-166.24.md) · 27 words
+- [N.J.S.A. 56:8-166.25. Short title](56-8/56-8-166.25.md) · 17 words
+- [N.J.S.A. 56:8-166.26. Findings, declarations](56-8/56-8-166.26.md) · 360 words
+- [N.J.S.A. 56:8-166.27. Definitions](56-8/56-8-166.27.md) · 1,538 words
+- [N.J.S.A. 56:8-166.28. Default privacy settings for covered children, minors](56-8/56-8-166.28.md) · 533 words
+- [N.J.S.A. 56:8-166.29. User interface to facilitate report of harm](56-8/56-8-166.29.md) · 45 words
+- [N.J.S.A. 56:8-166.30. Certain communications by covered online service provider prohibited, pertaining to covered children, minors](56-8/56-8-166.30.md) · 91 words
+
+## Water Pollution Control Act
+
+- [N.J.S.A. 58:10A-1. Short title](58-10a/58-10A-1.md) · 15 words
+- [N.J.S.A. 58:10A-2. Legislative findings and declarations](58-10a/58-10A-2.md) · 234 words
+- [N.J.S.A. 58:10A-3. Definitions](58-10a/58-10A-3.md) · 1,695 words
+- [N.J.S.A. 58:10A-4. Rules and regulations](58-10a/58-10A-4.md) · 202 words
+- [N.J.S.A. 58:10A-5. Powers of department](58-10a/58-10A-5.md) · 327 words
+- [N.J.S.A. 58:10A-6. Permits; issuance; exemptions; prohibitions; requirements](58-10a/58-10A-6.md) · 3,583 words
+- [N.J.S.A. 58:10A-6.1. Schedule of compliance; administrative consent order; public hearing](58-10a/58-10A-6.1.md) · 488 words
+- [N.J.S.A. 58:10A-6.2. Findings, declarations, determinations](58-10a/58-10A-6.2.md) · 221 words
+- [N.J.S.A. 58:10A-6.3. Installation, etc. of water pollution control facilities during pendency of permit application](58-10a/58-10A-6.3.md) · 652 words
+- [N.J.S.A. 58:10A-6.4. Definitions relative to certain hazardous discharge sites](58-10a/58-10A-6.4.md) · 291 words
+- [N.J.S.A. 58:10A-6.5. Discharge of untreated, pre-treated wastewater, prohibited in certain municipalities](58-10a/58-10A-6.5.md) · 257 words
+- [N.J.S.A. 58:10A-6.6. Regulations relative to handling of radionuclides](58-10a/58-10A-6.6.md) · 311 words
+- [N.J.S.A. 58:10A-7. Term of permit; modification, suspension or revocation; causes; notice; contested cases](58-10a/58-10A-7.md) · 1,125 words
+- [N.J.S.A. 58:10A-7.1. Discharging waste in ocean waters prohibited after Dec. 31, 1991; "aquaculture" defined](58-10a/58-10A-7.1.md) · 269 words
+- [N.J.S.A. 58:10A-7.2. Groundwater remedial action; contents of application for permit, requiest for consent; definitions](58-10a/58-10A-7.2.md) · 1,323 words
+- [N.J.S.A. 58:10A-8. Establishment of more stringent effluent limitations for point source or group of point sources](58-10a/58-10A-8.md) · 260 words
+- [N.J.S.A. 58:10A-9. Applications for permits; fees; public notice; public inspection; hearing; employees to administer act](58-10a/58-10A-9.md) · 574 words
+- [N.J.S.A. 58:10A-10. Violation of act; penalty](58-10a/58-10A-10.md) · 2,622 words
+- [N.J.S.A. 58:10A-10.1. Mandatory civil administrative penalties](58-10a/58-10A-10.1.md) · 540 words
+- [N.J.S.A. 58:10A-10.2. Affirmative defenses to liability](58-10a/58-10A-10.2.md) · 1,063 words
+- [N.J.S.A. 58:10A-10.3. Request by department for information; testimony of witnesses](58-10a/58-10A-10.3.md) · 491 words
+- [N.J.S.A. 58:10A-10.4. Department of Environmental Protection authorized to issue summons](58-10a/58-10A-10.4.md) · 190 words
+- [N.J.S.A. 58:10A-10.5. Delegated local agency authorized to issue civil administrative penalty; hearing](58-10a/58-10A-10.5.md) · 188 words
+- [N.J.S.A. 58:10A-10.6. Report on decision upon conclusion of administrative hearing; exceptions, objections, replies](58-10a/58-10A-10.6.md) · 230 words
+- [N.J.S.A. 58:10A-10.7. Final decision by delegated local agency](58-10a/58-10A-10.7.md) · 234 words
+- [N.J.S.A. 58:10A-10.8. Appeal of civil administrative penalty, collection, interest charged](58-10a/58-10A-10.8.md) · 399 words
+- [N.J.S.A. 58:10A-10.9. Adoption of schedule of reimbursement](58-10a/58-10A-10.9.md) · 107 words
+- [N.J.S.A. 58:10A-10.10. Commissioner to take action against owner of municipal treatment works exceeding effluent limitations](58-10a/58-10A-10.10.md) · 199 words
+- [N.J.S.A. 58:10A-10.11. Affirmative defense against liability for certain violations](58-10a/58-10A-10.11.md) · 550 words
+- [N.J.S.A. 58:10A-10.12. Additional penalties for illegal, improper disposal of regulated medical waste](58-10a/58-10A-10.12.md) · 100 words
+- [N.J.S.A. 58:10A-11. Person with delegated responsibility to approve permits; qualifications](58-10a/58-10A-11.md) · 55 words
+- [N.J.S.A. 58:10A-12. Liberal construction; severability](58-10a/58-10A-12.md) · 58 words
+- [N.J.S.A. 58:10A-13. Pending actions or proceedings, orders, regulations and rules; effect of act](58-10a/58-10A-13.md) · 108 words
+- [N.J.S.A. 58:10A-14. Legislative oversight committees](58-10a/58-10A-14.md) · 119 words
+- [N.J.S.A. 58:10A-14.1. Report on implementation and enforcement actions; notice of significant noncompliers in newspaper](58-10a/58-10A-14.1.md) · 262 words
+- [N.J.S.A. 58:10A-14.2. Contents of annual report](58-10a/58-10A-14.2.md) · 781 words
+- [N.J.S.A. 58:10A-14.3. Guidelines](58-10a/58-10A-14.3.md) · 156 words
+- [N.J.S.A. 58:10A-14.4. Clean Water Enforcement Fund](58-10a/58-10A-14.4.md) · 168 words
+- [N.J.S.A. 58:10A-14.5. Wastewater Treatment Operators' Training Account](58-10a/58-10A-14.5.md) · 98 words
+- [N.J.S.A. 58:10A-14.6. Advisory Committee on Water Supply and Wastewater Licensed Operator Training](58-10a/58-10A-14.6.md) · 362 words
+- [N.J.S.A. 58:10A-15. Legislative findings](58-10a/58-10A-15.md) · 88 words
+- [N.J.S.A. 58:10A-16. Definitions](58-10a/58-10A-16.md) · 217 words
+- [N.J.S.A. 58:10A-17. Sewage system cleaner containing restricted chemical material; distribution or sale, or use, introduction or application; prohibition](58-10a/58-10A-17.md) · 58 words
+- [N.J.S.A. 58:10A-18. Regulations; identification and quantification of ingredients; information by manufacturers; deletion or addition to list of restricted chemical material](58-10a/58-10A-18.md) · 275 words
+- [N.J.S.A. 58:10A-19. Confidentiality of information from manufacturer](58-10a/58-10A-19.md) · 46 words
+- [N.J.S.A. 58:10A-20. Violations; penalties](58-10a/58-10A-20.md) · 30 words
+- [N.J.S.A. 58:10A-21. Findings, declarations](58-10a/58-10A-21.md) · 183 words
+- [N.J.S.A. 58:10A-22. Definitions](58-10a/58-10A-22.md) · 1,021 words
+- [N.J.S.A. 58:10A-23. Registration of underground storage facilities](58-10a/58-10A-23.md) · 231 words
+- [N.J.S.A. 58:10A-24. Permit for modification](58-10a/58-10A-24.md) · 132 words
+- [N.J.S.A. 58:10A-24.1. No tank services on underground storage tank; exceptions](58-10a/58-10A-24.1.md) · 428 words
+- [N.J.S.A. 58:10A-24.2. Services on underground storage tanks by certified persons; exceptions](58-10a/58-10A-24.2.md) · 574 words
+- [N.J.S.A. 58:10A-24.3. Examinations for certification to perform services on underground storage tanks](58-10a/58-10A-24.3.md) · 544 words
+- [N.J.S.A. 58:10A-24.4. Certification, renewal](58-10a/58-10A-24.4.md) · 476 words
+- [N.J.S.A. 58:10A-24.5. Denial, revocation, etc. of certification](58-10a/58-10A-24.5.md) · 284 words
+- [N.J.S.A. 58:10A-24.6. Violations, penalties](58-10a/58-10A-24.6.md) · 722 words
+- [N.J.S.A. 58:10A-24.7. Guidelines, rules, regulations](58-10a/58-10A-24.7.md) · 45 words
+- [N.J.S.A. 58:10A-24.8. Interim rules, regulations establishing certification program](58-10a/58-10A-24.8.md) · 182 words
+- [N.J.S.A. 58:10A-24.9. Required DEP submissions copied to municipality](58-10a/58-10A-24.9.md) · 84 words
+- [N.J.S.A. 58:10A-25. Rules, regulations](58-10a/58-10A-25.md) · 594 words
+- [N.J.S.A. 58:10A-26. Monthly inspections](58-10a/58-10A-26.md) · 30 words
+- [N.J.S.A. 58:10A-27. Inventory records](58-10a/58-10A-27.md) · 46 words
+- [N.J.S.A. 58:10A-28. Leaks, discharges](58-10a/58-10A-28.md) · 281 words
+- [N.J.S.A. 58:10A-29. Requirements to meet standards for underground storage tanks](58-10a/58-10A-29.md) · 196 words
+- [N.J.S.A. 58:10A-29.1. Requirement for contract for leak detection testing](58-10a/58-10A-29.1.md) · 230 words
+- [N.J.S.A. 58:10A-30. Inspection authority](58-10a/58-10A-30.md) · 140 words
+- [N.J.S.A. 58:10A-30.1. Underground storage tank inspection program, established](58-10a/58-10A-30.1.md) · 51 words
+- [N.J.S.A. 58:10A-31. Rules, regulations](58-10a/58-10A-31.md) · 214 words
+- [N.J.S.A. 58:10A-32. Penalties](58-10a/58-10A-32.md) · 24 words
+- [N.J.S.A. 58:10A-33. Exemption](58-10a/58-10A-33.md) · 42 words
+- [N.J.S.A. 58:10A-34. Other powers unaffected](58-10a/58-10A-34.md) · 33 words
+- [N.J.S.A. 58:10A-35. Local laws superseded](58-10a/58-10A-35.md) · 296 words
+- [N.J.S.A. 58:10A-37.1. Short title](58-10a/58-10A-37.1.md) · 17 words
+- [N.J.S.A. 58:10A-37.2. Definitions relative to upgrade, remediation, closure of underground storage tanks](58-10a/58-10A-37.2.md) · 1,557 words
+- [N.J.S.A. 58:10A-37.3. Petroleum Underground Storage Tank Remediation, Upgrade, and Closure Fund, establishment](58-10a/58-10A-37.3.md) · 285 words
+- [N.J.S.A. 58:10A-37.3a. DEP notification to municipalities of fund](58-10a/58-10A-37.3a.md) · 47 words
+- [N.J.S.A. 58:10A-37.4. Allocation of fund; priorities](58-10a/58-10A-37.4.md) · 1,032 words
+- [N.J.S.A. 58:10A-37.5. Awarding of financial assistance](58-10a/58-10A-37.5.md) · 2,289 words
+- [N.J.S.A. 58:10A-37.5a. Underground storage tank loans for school districts](58-10a/58-10A-37.5a.md) · 89 words
+- [N.J.S.A. 58:10A-37.5b. Development of cost guidance document, publication](58-10a/58-10A-37.5b.md) · 149 words
+- [N.J.S.A. 58:10A-37.6. Application for financial assistance; fee](58-10a/58-10A-37.6.md) · 424 words
+- [N.J.S.A. 58:10A-37.7. Conditions for awarding financial assistance](58-10a/58-10A-37.7.md) · 1,687 words
+- [N.J.S.A. 58:10A-37.8. Rules, regulations relative to application procedure](58-10a/58-10A-37.8.md) · 586 words
+- [N.J.S.A. 58:10A-37.9. Enforcement action prohibited; exceptions](58-10a/58-10A-37.9.md) · 317 words
+- [N.J.S.A. 58:10A-37.10. Terms of loans](58-10a/58-10A-37.10.md) · 249 words
+- [N.J.S.A. 58:10A-37.11. Insurance coverage for costs of remediation](58-10a/58-10A-37.11.md) · 162 words
+- [N.J.S.A. 58:10A-37.12. Memorandum of agreement relative to powers, responsibilities](58-10a/58-10A-37.12.md) · 171 words
+- [N.J.S.A. 58:10A-37.13. Joint application filing, review and approval procedure](58-10a/58-10A-37.13.md) · 86 words
+- [N.J.S.A. 58:10A-37.14. Authority's right of subrogation, recovery](58-10a/58-10A-37.14.md) · 356 words
+- [N.J.S.A. 58:10A-37.15. Violations, penalties](58-10a/58-10A-37.15.md) · 518 words
+- [N.J.S.A. 58:10A-37.16. Liens for financial assistance](58-10a/58-10A-37.16.md) · 776 words
+- [N.J.S.A. 58:10A-37.17. Rules, regulations](58-10a/58-10A-37.17.md) · 179 words
+- [N.J.S.A. 58:10A-37.18. Imposition of annual surcharge](58-10a/58-10A-37.18.md) · 218 words
+- [N.J.S.A. 58:10A-37.19. Joint annual report](58-10a/58-10A-37.19.md) · 231 words
+- [N.J.S.A. 58:10A-37.20. Construction of act](58-10a/58-10A-37.20.md) · 139 words
+- [N.J.S.A. 58:10A-37.21. Appropriation for Petroleum Underground Storage Tank Remediation, Upgrade and Closure Fund](58-10a/58-10A-37.21.md) · 107 words
+- [N.J.S.A. 58:10A-37.22. Penalty for failure to register underground storage tank; exceptions](58-10a/58-10A-37.22.md) · 102 words
+- [N.J.S.A. 58:10A-37.23. Submission of evidence of financial responsibility](58-10a/58-10A-37.23.md) · 133 words
+- [N.J.S.A. 58:10A-38. Findings, determinations](58-10a/58-10A-38.md) · 223 words
+- [N.J.S.A. 58:10A-39. Definitions](58-10a/58-10A-39.md) · 144 words
+- [N.J.S.A. 58:10A-40. Pollutant discharge limits](58-10a/58-10A-40.md) · 69 words
+- [N.J.S.A. 58:10A-41. Conformance to land-based sludge management criteria](58-10a/58-10A-41.md) · 30 words
+- [N.J.S.A. 58:10A-42. Plan for land-based management](58-10a/58-10A-42.md) · 144 words
+- [N.J.S.A. 58:10A-43. Compliance schedules](58-10a/58-10A-43.md) · 73 words
+- [N.J.S.A. 58:10A-44. Short title](58-10a/58-10A-44.md) · 22 words
+- [N.J.S.A. 58:10A-45. Findings](58-10a/58-10A-45.md) · 110 words
+- [N.J.S.A. 58:10A-46. Ocean disposal prohibited](58-10a/58-10A-46.md) · 35 words
+- [N.J.S.A. 58:10A-47. Short title](58-10a/58-10A-47.md) · 21 words
+- [N.J.S.A. 58:10A-48. Definitions](58-10a/58-10A-48.md) · 326 words
+- [N.J.S.A. 58:10A-48.1. Dumping material in ocean prohibited](58-10a/58-10A-48.1.md) · 40 words
+- [N.J.S.A. 58:10A-49. Crime of third degree; penalty; reward](58-10a/58-10A-49.md) · 336 words
+- [N.J.S.A. 58:10A-49.1. Actions by commissioner](58-10a/58-10A-49.1.md) · 884 words
+- [N.J.S.A. 58:10A-50. Necessary dumping](58-10a/58-10A-50.md) · 131 words
+- [N.J.S.A. 58:10A-51. Submission of proposals](58-10a/58-10A-51.md) · 41 words
+- [N.J.S.A. 58:10A-52. Short title](58-10a/58-10A-52.md) · 21 words
+- [N.J.S.A. 58:10A-53. Findings, declarations](58-10a/58-10A-53.md) · 112 words
+- [N.J.S.A. 58:10A-54. Educational materials](58-10a/58-10A-54.md) · 115 words
+- [N.J.S.A. 58:10A-55. Distribution to school districts](58-10a/58-10A-55.md) · 70 words
+- [N.J.S.A. 58:10A-56. Sewage discharge prohibited](58-10a/58-10A-56.md) · 51 words
+- [N.J.S.A. 58:10A-57. Sewage pumpout devices, portable toilet emptying receptacles](58-10a/58-10A-57.md) · 197 words
+- [N.J.S.A. 58:10A-58. Submittal of assessment study, recommendations](58-10a/58-10A-58.md) · 101 words
+- [N.J.S.A. 58:10A-59. Penalties for violation](58-10a/58-10A-59.md) · 56 words
+- [N.J.S.A. 58:10A-60. Application for approval](58-10a/58-10A-60.md) · 43 words
+- [N.J.S.A. 58:10A-61. Definitions relative to the application, sale, use of fertilizer](58-10a/58-10A-61.md) · 342 words
+- [N.J.S.A. 58:10A-62. Actions prohibited when applying fertilizer](58-10a/58-10A-62.md) · 167 words
+- [N.J.S.A. 58:10A-63. Additional requirements](58-10a/58-10A-63.md) · 706 words
+- [N.J.S.A. 58:10A-64. Fertilizer application certification program](58-10a/58-10A-64.md) · 567 words
+- [N.J.S.A. 58:10A-65. Violations, penalties](58-10a/58-10A-65.md) · 274 words
+- [N.J.S.A. 58:10A-66. Program of public education](58-10a/58-10A-66.md) · 177 words
+- [N.J.S.A. 58:10A-67. Preemption of existing ordinances, resolutions](58-10a/58-10A-67.md) · 48 words
+- [N.J.S.A. 58:10A-68. Inapplicability to commercial farms](58-10a/58-10A-68.md) · 19 words
+- [N.J.S.A. 58:10A-69. Rules, regulations](58-10a/58-10A-69.md) · 38 words
+- [N.J.S.A. 58:10A-70. Definitions relative to personal care products containing microbeads](58-10a/58-10A-70.md) · 177 words
+- [N.J.S.A. 58:10A-71. Production, manufacture of personal care product containing synthetic plastic microbeads; prohibited, exceptions](58-10a/58-10A-71.md) · 117 words
+- [N.J.S.A. 58:10A-72. Violations, penalties](58-10a/58-10A-72.md) · 161 words
+- [N.J.S.A. 58:10A-73. Preemption of ordinance, resolution of local government entity](58-10a/58-10A-73.md) · 26 words

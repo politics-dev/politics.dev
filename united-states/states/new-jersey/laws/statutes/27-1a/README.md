@@ -1,0 +1,95 @@
+# N.J.S.A. 27:1A
+
+New Jersey Statutes, Title 27. Highways, chapter 1A. Code id: `us-nj/statutes`. 91 sections, 14,037 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 27:1A-1. Short title](27-1A-1.md) · 114 words
+- [N.J.S.A. 27:1A-2. Establishment of department](27-1A-2.md) · 45 words
+- [N.J.S.A. 27:1A-2.1. "David J. Goldberg Transportation Building" designated](27-1A-2.1.md) · 29 words
+- [N.J.S.A. 27:1A-3. Transfer of functions, powers and duties from existing departments](27-1A-3.md) · 64 words
+- [N.J.S.A. 27:1A-3.1. Definitions; Department of Transportation to establish, administer system for adjudicating, enforcing collection of motor vehicle tolls, include provisions for notice, hearing, appeal, suspension of motor vehicle registrations](27-1A-3.1.md) · 1,614 words
+- [N.J.S.A. 27:1A-4. Commissioner; appointment; term; salary](27-1A-4.md) · 123 words
+- [N.J.S.A. 27:1A-5. Additional functions, powers, duties of commissioner](27-1A-5.md) · 877 words
+- [N.J.S.A. 27:1A-5.1. Rail freight authority](27-1A-5.1.md) · 225 words
+- [N.J.S.A. 27:1A-5.2. Indemnification of public contractors](27-1A-5.2.md) · 446 words
+- [N.J.S.A. 27:1A-5.3. Time limitation](27-1A-5.3.md) · 34 words
+- [N.J.S.A. 27:1A-5.4. Rules, regulations](27-1A-5.4.md) · 16 words
+- [N.J.S.A. 27:1A-5.5. Transportation Department responsibility](27-1A-5.5.md) · 116 words
+- [N.J.S.A. 27:1A-5.6. Department authorized to acquire lands, improvements for airport purposes](27-1A-5.6.md) · 145 words
+- [N.J.S.A. 27:1A-5.7. Findings, determinations](27-1A-5.7.md) · 231 words
+- [N.J.S.A. 27:1A-5.8. Urban transportation supplement to the State Transportation Plan](27-1A-5.8.md) · 92 words
+- [N.J.S.A. 27:1A-5.9. Transportation needs and recommendations](27-1A-5.9.md) · 97 words
+- [N.J.S.A. 27:1A-5.10. Consultation with other agencies](27-1A-5.10.md) · 51 words
+- [N.J.S.A. 27:1A-5.11. Supplement as added to other plans and law requirements](27-1A-5.11.md) · 71 words
+- [N.J.S.A. 27:1A-5.12. Completion of supplement, updates](27-1A-5.12.md) · 103 words
+- [N.J.S.A. 27:1A-5.13. Powers of commissioner concerning park-and-ride facilities](27-1A-5.13.md) · 177 words
+- [N.J.S.A. 27:1A-5.14. Defense, indemnification of owner, operator](27-1A-5.14.md) · 249 words
+- [N.J.S.A. 27:1A-5.15. Inventory of certain State-owned properties, preparation](27-1A-5.15.md) · 76 words
+- [N.J.S.A. 27:1A-5.16. Blue Star Memorial Highway Council](27-1A-5.16.md) · 359 words
+- [N.J.S.A. 27:1A-5.17. Tolls not imposed on portions of Route 42 under jurisdiction of South Jersey Transportation Authority](27-1A-5.17.md) · 121 words
+- [N.J.S.A. 27:1A-5.18. Property of Department of Transportation, storage, handling of radioactive-contaminated material prohibited; exceptions](27-1A-5.18.md) · 66 words
+- [N.J.S.A. 27:1A-5.19. Report of motor vehicle accidents involving cellular telephone use](27-1A-5.19.md) · 55 words
+- [N.J.S.A. 27:1A-5.20. Legal commuter transportation services; public awareness campaign established](27-1A-5.20.md) · 174 words
+- [N.J.S.A. 27:1A-5.21. Evaluation of campaign; report to Legislature](27-1A-5.21.md) · 75 words
+- [N.J.S.A. 27:1A-5.22. Annual Transportation Capital Program, information posted on DOT website](27-1A-5.22.md) · 264 words
+- [N.J.S.A. 27:1A-6. Organization of department; delegation of powers; absence, disability, death or resignation of commissioner](27-1A-6.md) · 205 words
+- [N.J.S.A. 27:1A-7. Grants; application and acceptance; expenditure](27-1A-7.md) · 137 words
+- [N.J.S.A. 27:1A-8. Assistant commissioners](27-1A-8.md) · 217 words
+- [N.J.S.A. 27:1A-10. Assistants to assistant commissioner for engineering and operations; state highway engineer; deputy; chief engineers; appointment; qualifications; salary](27-1A-10.md) · 149 words
+- [N.J.S.A. 27:1A-11. Termination of employment of personnel holding office on effective date of act](27-1A-11.md) · 52 words
+- [N.J.S.A. 27:1A-12. Deputy commissioner; appointment; term of office; powers and duties; compensation](27-1A-12.md) · 99 words
+- [N.J.S.A. 27:1A-13. Director of planning and research and deputy executive director; appointment; qualifications; salary; assistants](27-1A-13.md) · 684 words
+- [N.J.S.A. 27:1A-14. Rights and protections of appointees holding positions in state classified service](27-1A-14.md) · 120 words
+- [N.J.S.A. 27:1A-28. Repealer](27-1A-28.md) · 148 words
+- [N.J.S.A. 27:1A-33. Transfer of functions, powers and duties of existing authorities to department of transportation](27-1A-33.md) · 102 words
+- [N.J.S.A. 27:1A-34. Appropriations](27-1A-34.md) · 73 words
+- [N.J.S.A. 27:1A-35. Transfer of employees to department of transportation](27-1A-35.md) · 97 words
+- [N.J.S.A. 27:1A-36. Tenure rights, rights or protection under pension law or retirement system](27-1A-36.md) · 40 words
+- [N.J.S.A. 27:1A-37. Transfer of files, books, papers, etc., to department of transportation](27-1A-37.md) · 77 words
+- [N.J.S.A. 27:1A-38. Continuation of rules and regulations transferred to department of transportation](27-1A-38.md) · 75 words
+- [N.J.S.A. 27:1A-39. Actions or proceedings pending on effective date of act](27-1A-39.md) · 222 words
+- [N.J.S.A. 27:1A-40. Reports and certifications; filing](27-1A-40.md) · 84 words
+- [N.J.S.A. 27:1A-41. Repealer](27-1A-41.md) · 24 words
+- [N.J.S.A. 27:1A-42. Severability](27-1A-42.md) · 83 words
+- [N.J.S.A. 27:1A-43. Legislative findings](27-1A-43.md) · 140 words
+- [N.J.S.A. 27:1A-44. Director of the division of motor vehicles; powers and duties transferred](27-1A-44.md) · 196 words
+- [N.J.S.A. 27:1A-45. Appropriations and other moneys transferred from division of motor vehicles to department of transportation](27-1A-45.md) · 67 words
+- [N.J.S.A. 27:1A-46. Transfer of employees to department of transportation](27-1A-46.md) · 67 words
+- [N.J.S.A. 27:1A-47. Tenure rights; rights under civil service law](27-1A-47.md) · 40 words
+- [N.J.S.A. 27:1A-48. Files, books, papers, records, equipment and other property transferred to department of transportation](27-1A-48.md) · 55 words
+- [N.J.S.A. 27:1A-49. Orders, rules and regulations; continuation](27-1A-49.md) · 65 words
+- [N.J.S.A. 27:1A-50. Actions or proceedings pending on effective date of this act](27-1A-50.md) · 180 words
+- [N.J.S.A. 27:1A-51. Reports, certifications, applications or requests relating to transferred powers or duties; filing with department of transportation](27-1A-51.md) · 92 words
+- [N.J.S.A. 27:1A-52. Transfer of functions, powers and duties of division of taxation with respect to Outdoor Advertising Act to department of transportation](27-1A-52.md) · 61 words
+- [N.J.S.A. 27:1A-53. Transfer of appropriations, grants and other moneys](27-1A-53.md) · 74 words
+- [N.J.S.A. 27:1A-54. Transfer of employees](27-1A-54.md) · 61 words
+- [N.J.S.A. 27:1A-55. Employment rights; effect of act](27-1A-55.md) · 40 words
+- [N.J.S.A. 27:1A-56. Transfer of files, books, property, etc](27-1A-56.md) · 54 words
+- [N.J.S.A. 27:1A-57. Continuation of orders, rules and regulations](27-1A-57.md) · 55 words
+- [N.J.S.A. 27:1A-58. Actions, proceedings, orders or recommendations pending on effective date of act](27-1A-58.md) · 148 words
+- [N.J.S.A. 27:1A-59. Reports, certifications, applications or requests relating to transferred powers or duties; filing with department of transportation](27-1A-59.md) · 75 words
+- [N.J.S.A. 27:1A-60. Reference to division of taxation or its director as reference to department of transportation or its commissioner](27-1A-60.md) · 72 words
+- [N.J.S.A. 27:1A-61. Supersedure of inconsistent acts](27-1A-61.md) · 28 words
+- [N.J.S.A. 27:1A-62. Transfer of functions, powers and duties of board of public utility commissioners with respect to railroad grade crossings and bridges to commissioner and department of transportation](27-1A-62.md) · 80 words
+- [N.J.S.A. 27:1A-63. Method of transfer](27-1A-63.md) · 23 words
+- [N.J.S.A. 27:1A-64. Findings, declarations](27-1A-64.md) · 148 words
+- [N.J.S.A. 27:1A-65. Definitions](27-1A-65.md) · 273 words
+- [N.J.S.A. 27:1A-66. Program to provide motor bus and rail passenger service at reduced rates for certain individuals](27-1A-66.md) · 253 words
+- [N.J.S.A. 27:1A-67. Establishment of program](27-1A-67.md) · 124 words
+- [N.J.S.A. 27:1A-68. Rules and regulations](27-1A-68.md) · 42 words
+- [N.J.S.A. 27:1A-69. Utilization of personnel, facilities and resources of other agencies of state](27-1A-69.md) · 53 words
+- [N.J.S.A. 27:1A-70. Provision of further fare reductions](27-1A-70.md) · 46 words
+- [N.J.S.A. 27:1A-71. Employees, advertisement of program](27-1A-71.md) · 108 words
+- [N.J.S.A. 27:1A-72. Transportation at reduced fare](27-1A-72.md) · 54 words
+- [N.J.S.A. 27:1A-73. Reduced fare for travel attendant, guide](27-1A-73.md) · 106 words
+- [N.J.S.A. 27:1A-74. Regulations](27-1A-74.md) · 175 words
+- [N.J.S.A. 27:1A-75. Short title](27-1A-75.md) · 23 words
+- [N.J.S.A. 27:1A-76. Findings, declarations relative to maritime transportation](27-1A-76.md) · 405 words
+- [N.J.S.A. 27:1A-77. Definitions relative to maritime transportation](27-1A-77.md) · 208 words
+- [N.J.S.A. 27:1A-78. Office of Maritime Resources](27-1A-78.md) · 106 words
+- [N.J.S.A. 27:1A-79. "New Jersey Marine Transportation System Development" section of transportation plan](27-1A-79.md) · 104 words
+- [N.J.S.A. 27:1A-80. Additional powers of commissioner](27-1A-80.md) · 253 words
+- [N.J.S.A. 27:1A-81. Duties of commissioner](27-1A-81.md) · 75 words
+- [N.J.S.A. 27:1A-82. Dredged material processing; "Maritime Industry Fund."](27-1A-82.md) · 188 words
+- [N.J.S.A. 27:1A-83. Purchases, contracts, agreements regulated](27-1A-83.md) · 299 words
+- [N.J.S.A. 27:1A-84. Purchases, contracts, agreements may be made without public advertisement, certain circumstances](27-1A-84.md) · 483 words
+- [N.J.S.A. 27:1A-85. Rules, regulations](27-1A-85.md) · 41 words

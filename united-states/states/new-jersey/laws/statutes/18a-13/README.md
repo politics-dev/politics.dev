@@ -1,0 +1,108 @@
+# N.J.S.A. 18A:13
+
+New Jersey Statutes, Title 18A. Education, chapter 13. Code id: `us-nj/statutes`. 104 sections, 21,544 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:13-1. Application of chapter; government of regional districts](18A-13-1.md) · 51 words
+- [N.J.S.A. 18A:13-2. Types of regional districts](18A-13-2.md) · 69 words
+- [N.J.S.A. 18A:13-3. Constituent municipalities as constituent districts](18A-13-3.md) · 41 words
+- [N.J.S.A. 18A:13-4. Supervision by county superintendent](18A-13-4.md) · 29 words
+- [N.J.S.A. 18A:13-5. Conduct of regional district elections, votes required](18A-13-5.md) · 158 words
+- [N.J.S.A. 18A:13-6. Body corporate and corporate title](18A-13-6.md) · 125 words
+- [N.J.S.A. 18A:13-7. Regional board members](18A-13-7.md) · 37 words
+- [N.J.S.A. 18A:13-8. Boards of education of regional districts](18A-13-8.md) · 1,058 words
+- [N.J.S.A. 18A:13-9. Reapportionment of membership](18A-13-9.md) · 234 words
+- [N.J.S.A. 18A:13-9a. Apportionment of membership of board of education](18A-13-9a.md) · 262 words
+- [N.J.S.A. 18A:13-9.1. Special election of members of board after Federal decennial census; resolution](18A-13-9.1.md) · 217 words
+- [N.J.S.A. 18A:13-9.2. Special election](18A-13-9.2.md) · 108 words
+- [N.J.S.A. 18A:13-10. Annual elections](18A-13-10.md) · 280 words
+- [N.J.S.A. 18A:13-11. Vacancies in membership of board; filling](18A-13-11.md) · 43 words
+- [N.J.S.A. 18A:13-12. Election of officers](18A-13-12.md) · 179 words
+- [N.J.S.A. 18A:13-13. Appointment of secretary](18A-13-13.md) · 132 words
+- [N.J.S.A. 18A:13-14. Treasurer of school moneys; appointment; term; bond](18A-13-14.md) · 152 words
+- [N.J.S.A. 18A:13-15. Acquisition of lands without districts](18A-13-15.md) · 71 words
+- [N.J.S.A. 18A:13-16. Special police services; contracts with municipalities](18A-13-16.md) · 67 words
+- [N.J.S.A. 18A:13-17. Submission of budget; other questions to voters; adherence to procedures](18A-13-17.md) · 100 words
+- [N.J.S.A. 18A:13-23. Apportionment of appropriations](18A-13-23.md) · 153 words
+- [N.J.S.A. 18A:13-23.3. Modification of apportionment of appropriations](18A-13-23.3.md) · 286 words
+- [N.J.S.A. 18A:13-24. Appropriations; certification; apportionment; assessment and collection among constituent districts](18A-13-24.md) · 234 words
+- [N.J.S.A. 18A:13-26. Authorization; issuance; maturities, sales and lien of bonds](18A-13-26.md) · 154 words
+- [N.J.S.A. 18A:13-27. Newly created regional districts; issuance of temporary bonds or notes for current expenses; submission to voters, etc](18A-13-27.md) · 277 words
+- [N.J.S.A. 18A:13-28. Authorization of bonds upon formation of regional district](18A-13-28.md) · 327 words
+- [N.J.S.A. 18A:13-29. Issuance of bonds of constituent district by all purpose regional district](18A-13-29.md) · 184 words
+- [N.J.S.A. 18A:13-30. Issuance of bonds for acquisition of lands to include buildings, equipment, etc](18A-13-30.md) · 165 words
+- [N.J.S.A. 18A:13-31. Authority to purchase and sell property of constituent district](18A-13-31.md) · 162 words
+- [N.J.S.A. 18A:13-32. Application of proceeds of sale of property](18A-13-32.md) · 214 words
+- [N.J.S.A. 18A:13-33. Additional purposes; referendum](18A-13-33.md) · 351 words
+- [N.J.S.A. 18A:13-33.1. Proposal to increase purposes of regional district adopted by voters; duties of affected board of education](18A-13-33.1.md) · 191 words
+- [N.J.S.A. 18A:13-33.2. Limited purpose to all purpose regional district, vote](18A-13-33.2.md) · 474 words
+- [N.J.S.A. 18A:13-33.3. Proposal to calculate, apportion board membership; limited purpose to all purpose regional district](18A-13-33.3.md) · 287 words
+- [N.J.S.A. 18A:13-34. Creation of regional school district, apportionment of appropriations](18A-13-34.md) · 419 words
+- [N.J.S.A. 18A:13-34a. Board of education for newly created regional district](18A-13-34a.md) · 215 words
+- [N.J.S.A. 18A:13-34b. Proposal to calculate, apportion board membership; newly created regional district](18A-13-34b.md) · 315 words
+- [N.J.S.A. 18A:13-34.2. Impact assessment](18A-13-34.2.md) · 114 words
+- [N.J.S.A. 18A:13-35. Certification and determination of the result of referendum to create regional district](18A-13-35.md) · 218 words
+- [N.J.S.A. 18A:13-35.1. Proposal to form regional district adopted by voters; duties of affected board of education](18A-13-35.1.md) · 142 words
+- [N.J.S.A. 18A:13-36. Apportionment of membership of board of newly created regional district](18A-13-36.md) · 119 words
+- [N.J.S.A. 18A:13-37. First board of education; appointment](18A-13-37.md) · 81 words
+- [N.J.S.A. 18A:13-38. Allocation of terms for first elective board](18A-13-38.md) · 267 words
+- [N.J.S.A. 18A:13-39. Election of first members of board](18A-13-39.md) · 48 words
+- [N.J.S.A. 18A:13-40. General powers and duties of board of newly created regional districts](18A-13-40.md) · 181 words
+- [N.J.S.A. 18A:13-40.1. Coordination of limited purpose regional school districts with constituent districts](18A-13-40.1.md) · 101 words
+- [N.J.S.A. 18A:13-41. Taking charge and control of educational facilities of schools in newly created regional districts](18A-13-41.md) · 172 words
+- [N.J.S.A. 18A:13-42. Pension and tenure rights; certain teachers transferred to regional districts; preserved](18A-13-42.md) · 177 words
+- [N.J.S.A. 18A:13-43. Enlargement of districts; special election](18A-13-43.md) · 191 words
+- [N.J.S.A. 18A:13-44. Certification of results of election for enlargement of regional district](18A-13-44.md) · 175 words
+- [N.J.S.A. 18A:13-44.1. Proposal to enlarge regional district adopted by voters; duties of affected board, boards of education](18A-13-44.1.md) · 176 words
+- [N.J.S.A. 18A:13-45. Corporate existence and name; assumption of indebtedness](18A-13-45.md) · 91 words
+- [N.J.S.A. 18A:13-46. Enlargement of regional districts; new board members; reapportionment](18A-13-46.md) · 317 words
+- [N.J.S.A. 18A:13-46.1. Apportionment of membership of enlarged district board of education](18A-13-46.1.md) · 635 words
+- [N.J.S.A. 18A:13-46.2. Proposal to calculate, apportion board membership; enlarged regional district](18A-13-46.2.md) · 349 words
+- [N.J.S.A. 18A:13-47. Enlarged regional districts; educational facilities; powers of board](18A-13-47.md) · 300 words
+- [N.J.S.A. 18A:13-47.1. Definitions](18A-13-47.1.md) · 194 words
+- [N.J.S.A. 18A:13-47.2. Grant program established](18A-13-47.2.md) · 213 words
+- [N.J.S.A. 18A:13-47.3. Application to grant program; criteria, feasibility study](18A-13-47.3.md) · 941 words
+- [N.J.S.A. 18A:13-47.4. Application review; feasibility study reimbursement](18A-13-47.4.md) · 473 words
+- [N.J.S.A. 18A:13-47.5. Regional district formation, conditions](18A-13-47.5.md) · 560 words
+- [N.J.S.A. 18A:13-47.6. Reimbursement, election costs; criteria](18A-13-47.6.md) · 69 words
+- [N.J.S.A. 18A:13-47.7. Receipt of grant award application, notice](18A-13-47.7.md) · 86 words
+- [N.J.S.A. 18A:13-47.8. Grant program implementation report, content](18A-13-47.8.md) · 279 words
+- [N.J.S.A. 18A:13-47.9. Expiring employment salary guide and terms and conditions](18A-13-47.9.md) · 122 words
+- [N.J.S.A. 18A:13-47.10. Tenure, seniority rights recognized, preserved](18A-13-47.10.md) · 252 words
+- [N.J.S.A. 18A:13-47.11. Withdrawal from local district to form, enlarge regional district; conditions](18A-13-47.11.md) · 760 words
+- [N.J.S.A. 18A:13-34.3. Phase-in payment schedule; transitional methodology](18A-13-34.3.md) · 263 words
+- [N.J.S.A. 18A:13-48. Dissolution of local districts; original boards to function until taking over of schools](18A-13-48.md) · 207 words
+- [N.J.S.A. 18A:13-49. Principals, teachers and employees transferred](18A-13-49.md) · 64 words
+- [N.J.S.A. 18A:13-50. Transfers; funds; personal property, books, etc., obligations of indebtedness](18A-13-50.md) · 360 words
+- [N.J.S.A. 18A:13-51. Investigation as to advisability of withdrawal, dissolution; application; procedures](18A-13-51.md) · 211 words
+- [N.J.S.A. 18A:13-52. Report; feasibility study](18A-13-52.md) · 303 words
+- [N.J.S.A. 18A:13-53. Calculation of amount of indebtedness to be assumed](18A-13-53.md) · 134 words
+- [N.J.S.A. 18A:13-54. Petition for permission to submit to voters for approval of withdrawal, dissolution; proof of service](18A-13-54.md) · 174 words
+- [N.J.S.A. 18A:13-55. Answer; filing; contents](18A-13-55.md) · 92 words
+- [N.J.S.A. 18A:13-56. Review of petition; hearing; actions by commissioner](18A-13-56.md) · 486 words
+- [N.J.S.A. 18A:13-57. Fixing date of election](18A-13-57.md) · 106 words
+- [N.J.S.A. 18A:13-58. Statement of indebtedness to be assumed in notices and advertisements; conduct of election; certification of results](18A-13-58.md) · 174 words
+- [N.J.S.A. 18A:13-59. Effective date of withdrawal, dissolution; votes for adoption](18A-13-59.md) · 129 words
+- [N.J.S.A. 18A:13-60. Continuance in office of board members until withdrawal, dissolution; reapportionment of vacancies](18A-13-60.md) · 101 words
+- [N.J.S.A. 18A:13-61. Taking title to and control of grounds, buildings and furnishings by districts; assumption of indebtedness](18A-13-61.md) · 243 words
+- [N.J.S.A. 18A:13-61.1. Withdrawal from certain limited purpose regional school district](18A-13-61.1.md) · 284 words
+- [N.J.S.A. 18A:13-61.2. "Equity interest" defined; calculation](18A-13-61.2.md) · 195 words
+- [N.J.S.A. 18A:13-62. Division of assets and liabilities in event of withdrawal, dissolution](18A-13-62.md) · 64 words
+- [N.J.S.A. 18A:13-63. Dissolution of limited purpose regional school district; withdrawal of local districts; separate local school district](18A-13-63.md) · 191 words
+- [N.J.S.A. 18A:13-64. Positions, rights and benefits of regional, constituent district employees continued](18A-13-64.md) · 195 words
+- [N.J.S.A. 18A:13-65. Inapplicability of act to rights of bondholders](18A-13-65.md) · 27 words
+- [N.J.S.A. 18A:13-66. Investigation of advisability of withdrawal](18A-13-66.md) · 41 words
+- [N.J.S.A. 18A:13-67. Report on assets, operating expenses](18A-13-67.md) · 139 words
+- [N.J.S.A. 18A:13-68. Amount indebtedness bears to replacement cost](18A-13-68.md) · 93 words
+- [N.J.S.A. 18A:13-69. Petition](18A-13-69.md) · 134 words
+- [N.J.S.A. 18A:13-70. Answer to petition](18A-13-70.md) · 95 words
+- [N.J.S.A. 18A:13-71. Review of petition; granting, denial](18A-13-71.md) · 397 words
+- [N.J.S.A. 18A:13-72. Special school election](18A-13-72.md) · 79 words
+- [N.J.S.A. 18A:13-73. Amount, effect of indebtedness to be stated](18A-13-73.md) · 130 words
+- [N.J.S.A. 18A:13-74. Withdrawal of municipality](18A-13-74.md) · 62 words
+- [N.J.S.A. 18A:13-75. Board of education](18A-13-75.md) · 93 words
+- [N.J.S.A. 18A:13-76. First board of education](18A-13-76.md) · 129 words
+- [N.J.S.A. 18A:13-77. Title to school grounds, etc.; assumption of indebtedness](18A-13-77.md) · 162 words
+- [N.J.S.A. 18A:13-78. Division of assets, liabilities](18A-13-78.md) · 50 words
+- [N.J.S.A. 18A:13-79. Dissolution of all purpose regional district](18A-13-79.md) · 119 words
+- [N.J.S.A. 18A:13-80. Employees continued; benefits preserved](18A-13-80.md) · 169 words
+- [N.J.S.A. 18A:13-81. Bondholders unaffected](18A-13-81.md) · 25 words

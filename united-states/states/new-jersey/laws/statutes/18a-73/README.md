@@ -1,0 +1,69 @@
+# N.J.S.A. 18A:73
+
+New Jersey Statutes, Title 18A. Education, chapter 73. Code id: `us-nj/statutes`. 65 sections, 11,197 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:73-20. New Jersey State Museum under control of the Division of the State Museum](18A-73-20.md) · 48 words
+- [N.J.S.A. 18A:73-20.2. Findings, declarations](18A-73-20.2.md) · 161 words
+- [N.J.S.A. 18A:73-20.3. New Jersey State Museum to collect Medals of Honor and related memorabilia](18A-73-20.3.md) · 129 words
+- [N.J.S.A. 18A:73-21. Preamble, purpose of article](18A-73-21.md) · 210 words
+- [N.J.S.A. 18A:73-22. Membership of New Jersey Historical Commission](18A-73-22.md) · 292 words
+- [N.J.S.A. 18A:73-23. Expenses of members; no compensation; vacancies](18A-73-23.md) · 54 words
+- [N.J.S.A. 18A:73-24. Organization](18A-73-24.md) · 20 words
+- [N.J.S.A. 18A:73-25. Advisory capacity to public and private agencies](18A-73-25.md) · 240 words
+- [N.J.S.A. 18A:73-25a. Findings, declarations relative to support of activities in New Jersey history](18A-73-25a.md) · 316 words
+- [N.J.S.A. 18A:73-25b. Definitions relative to support of activities in New Jersey history](18A-73-25b.md) · 270 words
+- [N.J.S.A. 18A:73-25c. Establishment of programs](18A-73-25c.md) · 687 words
+- [N.J.S.A. 18A:73-25d. Establishment of fund, uses](18A-73-25d.md) · 538 words
+- [N.J.S.A. 18A:73-25.1. Legislative findings and declarations](18A-73-25.1.md) · 138 words
+- [N.J.S.A. 18A:73-25.2. New Jersey Afro-American history program; establishment; purpose](18A-73-25.2.md) · 43 words
+- [N.J.S.A. 18A:73-25.3. Activities](18A-73-25.3.md) · 151 words
+- [N.J.S.A. 18A:73-25.4. Program director and other employees](18A-73-25.4.md) · 44 words
+- [N.J.S.A. 18A:73-25.5. Findings, declarations, determinations relative to recognition of historical, cultural sites with roadside markers](18A-73-25.5.md) · 292 words
+- [N.J.S.A. 18A:73-25.6. Program to identify, propose sites of historical, cultural significance](18A-73-25.6.md) · 124 words
+- [N.J.S.A. 18A:73-25.7. Application process; vendors; registry; notification program](18A-73-25.7.md) · 247 words
+- [N.J.S.A. 18A:73-25.8. Duties, authority of commission](18A-73-25.8.md) · 167 words
+- [N.J.S.A. 18A:73-25.9. Definitions; New Jersey Historical Commission, powers, duties; New Jersey Black Heritage Trail sites](18A-73-25.9.md) · 913 words
+- [N.J.S.A. 18A:73-25.10. New Jersey Black Heritage Trail, Black heritage sites, Internet site, information](18A-73-25.10.md) · 273 words
+- [N.J.S.A. 18A:73-25.11. Internet website for State historic sites and historic districts](18A-73-25.11.md) · 604 words
+- [N.J.S.A. 18A:73-26. Responsibility for administration of State Library](18A-73-26.md) · 37 words
+- [N.J.S.A. 18A:73-27. State Library personnel](18A-73-27.md) · 30 words
+- [N.J.S.A. 18A:73-32. State Librarian, qualifications](18A-73-32.md) · 49 words
+- [N.J.S.A. 18A:73-33. Position of State Librarian established, duties](18A-73-33.md) · 146 words
+- [N.J.S.A. 18A:73-33a. Definitions regarding public libraries](18A-73-33a.md) · 278 words
+- [N.J.S.A. 18A:73-33b. Public library, material curation policy](18A-73-33b.md) · 416 words
+- [N.J.S.A. 18A:73-33c. Removal request procedure, public library](18A-73-33c.md) · 557 words
+- [N.J.S.A. 18A:73-33d. Censorship of public library material prohibited, right to reserve, check out](18A-73-33d.md) · 69 words
+- [N.J.S.A. 18A:73-33e. Immunity, public library staff](18A-73-33e.md) · 42 words
+- [N.J.S.A. 18A:73-33.1. Annual report](18A-73-33.1.md) · 120 words
+- [N.J.S.A. 18A:73-34. Appointment of staff, compensation](18A-73-34.md) · 196 words
+- [N.J.S.A. 18A:73-35. Duties of State Library](18A-73-35.md) · 373 words
+- [N.J.S.A. 18A:73-35a. Short title](18A-73-35a.md) · 14 words
+- [N.J.S.A. 18A:73-35b. Findings, declarations concerning a Statewide library network](18A-73-35b.md) · 102 words
+- [N.J.S.A. 18A:73-35c. Definitions relative to the library network](18A-73-35c.md) · 164 words
+- [N.J.S.A. 18A:73-35d. Additional duties concerning the network](18A-73-35d.md) · 139 words
+- [N.J.S.A. 18A:73-35e. Cooperative services](18A-73-35e.md) · 71 words
+- [N.J.S.A. 18A:73-35f. State funding restriction](18A-73-35f.md) · 94 words
+- [N.J.S.A. 18A:73-35g. Budget estimates](18A-73-35g.md) · 154 words
+- [N.J.S.A. 18A:73-35g1. Funding of library network](18A-73-35g1.md) · 89 words
+- [N.J.S.A. 18A:73-35h. Payments](18A-73-35h.md) · 78 words
+- [N.J.S.A. 18A:73-35i. Rules, regulations](18A-73-35i.md) · 41 words
+- [N.J.S.A. 18A:73-35j. Appropriations](18A-73-35j.md) · 128 words
+- [N.J.S.A. 18A:73-35.1. Purchases without advertisement for bids](18A-73-35.1.md) · 77 words
+- [N.J.S.A. 18A:73-36. Publications from custodian of State House](18A-73-36.md) · 83 words
+- [N.J.S.A. 18A:73-37. Informative materials accessible to legislature](18A-73-37.md) · 66 words
+- [N.J.S.A. 18A:73-38. Hours of operation of State Library](18A-73-38.md) · 64 words
+- [N.J.S.A. 18A:73-38.1. Certain buildings to remain State property, use of property](18A-73-38.1.md) · 155 words
+- [N.J.S.A. 18A:73-39. Application, acceptance of grants, funds](18A-73-39.md) · 79 words
+- [N.J.S.A. 18A:73-40. Designation of agency to carry out purpose of law](18A-73-40.md) · 92 words
+- [N.J.S.A. 18A:73-41. Custody, use of federal funds](18A-73-41.md) · 121 words
+- [N.J.S.A. 18A:73-42.1. Rules for administration of State Library](18A-73-42.1.md) · 50 words
+- [N.J.S.A. 18A:73-43. Legislative joint committee; review of library and programs; recommendations](18A-73-43.md) · 36 words
+- [N.J.S.A. 18A:73-43.1. "Library," "library record" defined](18A-73-43.1.md) · 65 words
+- [N.J.S.A. 18A:73-43.2. Confidentiality; exceptions](18A-73-43.2.md) · 63 words
+- [N.J.S.A. 18A:73-43.3. Rules, regulations](18A-73-43.3.md) · 40 words
+- [N.J.S.A. 18A:73-43.4. Disbursement of funds appropriated for State Library to Thomas Edison State College](18A-73-43.4.md) · 442 words
+- [N.J.S.A. 18A:73-44. Short title](18A-73-44.md) · 20 words
+- [N.J.S.A. 18A:73-45. Legislative findings and determinations](18A-73-45.md) · 132 words
+- [N.J.S.A. 18A:73-46. Encouragement of development of public and nonprofit museums](18A-73-46.md) · 65 words
+- [N.J.S.A. 18A:73-47. Agreements for cooperation and assistance by department and division](18A-73-47.md) · 158 words
+- [N.J.S.A. 18A:73-48. State museum defined](18A-73-48.md) · 41 words

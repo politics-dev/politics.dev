@@ -1,0 +1,140 @@
+# N.J.S.A. 58:10A
+
+New Jersey Statutes, Title 58. Waters And Water Supply, chapter 10A. Code id: `us-nj/statutes`. 136 sections, 46,824 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 58:10A-1. Short title](58-10A-1.md) · 15 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-2. Legislative findings and declarations](58-10A-2.md) · 234 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-3. Definitions](58-10A-3.md) · 1,695 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-4. Rules and regulations](58-10A-4.md) · 202 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-5. Powers of department](58-10A-5.md) · 327 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-6. Permits; issuance; exemptions; prohibitions; requirements](58-10A-6.md) · 3,583 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-6.1. Schedule of compliance; administrative consent order; public hearing](58-10A-6.1.md) · 488 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-6.2. Findings, declarations, determinations](58-10A-6.2.md) · 221 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-6.3. Installation, etc. of water pollution control facilities during pendency of permit application](58-10A-6.3.md) · 652 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-6.4. Definitions relative to certain hazardous discharge sites](58-10A-6.4.md) · 291 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-6.5. Discharge of untreated, pre-treated wastewater, prohibited in certain municipalities](58-10A-6.5.md) · 257 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-6.6. Regulations relative to handling of radionuclides](58-10A-6.6.md) · 311 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-7. Term of permit; modification, suspension or revocation; causes; notice; contested cases](58-10A-7.md) · 1,125 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-7.1. Discharging waste in ocean waters prohibited after Dec. 31, 1991; "aquaculture" defined](58-10A-7.1.md) · 269 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-7.2. Groundwater remedial action; contents of application for permit, requiest for consent; definitions](58-10A-7.2.md) · 1,323 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-8. Establishment of more stringent effluent limitations for point source or group of point sources](58-10A-8.md) · 260 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-9. Applications for permits; fees; public notice; public inspection; hearing; employees to administer act](58-10A-9.md) · 574 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10. Violation of act; penalty](58-10A-10.md) · 2,622 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.1. Mandatory civil administrative penalties](58-10A-10.1.md) · 540 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.2. Affirmative defenses to liability](58-10A-10.2.md) · 1,063 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.3. Request by department for information; testimony of witnesses](58-10A-10.3.md) · 491 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.4. Department of Environmental Protection authorized to issue summons](58-10A-10.4.md) · 190 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.5. Delegated local agency authorized to issue civil administrative penalty; hearing](58-10A-10.5.md) · 188 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.6. Report on decision upon conclusion of administrative hearing; exceptions, objections, replies](58-10A-10.6.md) · 230 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.7. Final decision by delegated local agency](58-10A-10.7.md) · 234 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.8. Appeal of civil administrative penalty, collection, interest charged](58-10A-10.8.md) · 399 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.9. Adoption of schedule of reimbursement](58-10A-10.9.md) · 107 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.10. Commissioner to take action against owner of municipal treatment works exceeding effluent limitations](58-10A-10.10.md) · 199 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.11. Affirmative defense against liability for certain violations](58-10A-10.11.md) · 550 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-10.12. Additional penalties for illegal, improper disposal of regulated medical waste](58-10A-10.12.md) · 100 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-11. Person with delegated responsibility to approve permits; qualifications](58-10A-11.md) · 55 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-12. Liberal construction; severability](58-10A-12.md) · 58 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-13. Pending actions or proceedings, orders, regulations and rules; effect of act](58-10A-13.md) · 108 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-14. Legislative oversight committees](58-10A-14.md) · 119 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-14.1. Report on implementation and enforcement actions; notice of significant noncompliers in newspaper](58-10A-14.1.md) · 262 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-14.2. Contents of annual report](58-10A-14.2.md) · 781 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-14.3. Guidelines](58-10A-14.3.md) · 156 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-14.4. Clean Water Enforcement Fund](58-10A-14.4.md) · 168 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-14.5. Wastewater Treatment Operators' Training Account](58-10A-14.5.md) · 98 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-14.6. Advisory Committee on Water Supply and Wastewater Licensed Operator Training](58-10A-14.6.md) · 362 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-15. Legislative findings](58-10A-15.md) · 88 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-16. Definitions](58-10A-16.md) · 217 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-17. Sewage system cleaner containing restricted chemical material; distribution or sale, or use, introduction or application; prohibition](58-10A-17.md) · 58 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-18. Regulations; identification and quantification of ingredients; information by manufacturers; deletion or addition to list of restricted chemical material](58-10A-18.md) · 275 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-19. Confidentiality of information from manufacturer](58-10A-19.md) · 46 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-20. Violations; penalties](58-10A-20.md) · 30 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-21. Findings, declarations](58-10A-21.md) · 183 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-22. Definitions](58-10A-22.md) · 1,021 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-23. Registration of underground storage facilities](58-10A-23.md) · 231 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24. Permit for modification](58-10A-24.md) · 132 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24.1. No tank services on underground storage tank; exceptions](58-10A-24.1.md) · 428 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24.2. Services on underground storage tanks by certified persons; exceptions](58-10A-24.2.md) · 574 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24.3. Examinations for certification to perform services on underground storage tanks](58-10A-24.3.md) · 544 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24.4. Certification, renewal](58-10A-24.4.md) · 476 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24.5. Denial, revocation, etc. of certification](58-10A-24.5.md) · 284 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24.6. Violations, penalties](58-10A-24.6.md) · 722 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24.7. Guidelines, rules, regulations](58-10A-24.7.md) · 45 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24.8. Interim rules, regulations establishing certification program](58-10A-24.8.md) · 182 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-24.9. Required DEP submissions copied to municipality](58-10A-24.9.md) · 84 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-25. Rules, regulations](58-10A-25.md) · 594 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-26. Monthly inspections](58-10A-26.md) · 30 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-27. Inventory records](58-10A-27.md) · 46 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-28. Leaks, discharges](58-10A-28.md) · 281 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-29. Requirements to meet standards for underground storage tanks](58-10A-29.md) · 196 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-29.1. Requirement for contract for leak detection testing](58-10A-29.1.md) · 230 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-30. Inspection authority](58-10A-30.md) · 140 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-30.1. Underground storage tank inspection program, established](58-10A-30.1.md) · 51 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-31. Rules, regulations](58-10A-31.md) · 214 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-32. Penalties](58-10A-32.md) · 24 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-33. Exemption](58-10A-33.md) · 42 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-34. Other powers unaffected](58-10A-34.md) · 33 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-35. Local laws superseded](58-10A-35.md) · 296 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.1. Short title](58-10A-37.1.md) · 17 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.2. Definitions relative to upgrade, remediation, closure of underground storage tanks](58-10A-37.2.md) · 1,557 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.3. Petroleum Underground Storage Tank Remediation, Upgrade, and Closure Fund, establishment](58-10A-37.3.md) · 285 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.3a. DEP notification to municipalities of fund](58-10A-37.3a.md) · 47 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.4. Allocation of fund; priorities](58-10A-37.4.md) · 1,032 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.5. Awarding of financial assistance](58-10A-37.5.md) · 2,289 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.5a. Underground storage tank loans for school districts](58-10A-37.5a.md) · 89 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.5b. Development of cost guidance document, publication](58-10A-37.5b.md) · 149 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.6. Application for financial assistance; fee](58-10A-37.6.md) · 424 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.7. Conditions for awarding financial assistance](58-10A-37.7.md) · 1,687 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.8. Rules, regulations relative to application procedure](58-10A-37.8.md) · 586 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.9. Enforcement action prohibited; exceptions](58-10A-37.9.md) · 317 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.10. Terms of loans](58-10A-37.10.md) · 249 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.11. Insurance coverage for costs of remediation](58-10A-37.11.md) · 162 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.12. Memorandum of agreement relative to powers, responsibilities](58-10A-37.12.md) · 171 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.13. Joint application filing, review and approval procedure](58-10A-37.13.md) · 86 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.14. Authority's right of subrogation, recovery](58-10A-37.14.md) · 356 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.15. Violations, penalties](58-10A-37.15.md) · 518 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.16. Liens for financial assistance](58-10A-37.16.md) · 776 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.17. Rules, regulations](58-10A-37.17.md) · 179 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.18. Imposition of annual surcharge](58-10A-37.18.md) · 218 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.19. Joint annual report](58-10A-37.19.md) · 231 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.20. Construction of act](58-10A-37.20.md) · 139 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.21. Appropriation for Petroleum Underground Storage Tank Remediation, Upgrade and Closure Fund](58-10A-37.21.md) · 107 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.22. Penalty for failure to register underground storage tank; exceptions](58-10A-37.22.md) · 102 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-37.23. Submission of evidence of financial responsibility](58-10A-37.23.md) · 133 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-38. Findings, determinations](58-10A-38.md) · 223 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-39. Definitions](58-10A-39.md) · 144 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-40. Pollutant discharge limits](58-10A-40.md) · 69 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-41. Conformance to land-based sludge management criteria](58-10A-41.md) · 30 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-42. Plan for land-based management](58-10A-42.md) · 144 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-43. Compliance schedules](58-10A-43.md) · 73 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-44. Short title](58-10A-44.md) · 22 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-45. Findings](58-10A-45.md) · 110 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-46. Ocean disposal prohibited](58-10A-46.md) · 35 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-47. Short title](58-10A-47.md) · 21 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-48. Definitions](58-10A-48.md) · 326 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-48.1. Dumping material in ocean prohibited](58-10A-48.1.md) · 40 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-49. Crime of third degree; penalty; reward](58-10A-49.md) · 336 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-49.1. Actions by commissioner](58-10A-49.1.md) · 884 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-50. Necessary dumping](58-10A-50.md) · 131 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-51. Submission of proposals](58-10A-51.md) · 41 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-52. Short title](58-10A-52.md) · 21 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-53. Findings, declarations](58-10A-53.md) · 112 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-54. Educational materials](58-10A-54.md) · 115 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-55. Distribution to school districts](58-10A-55.md) · 70 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-56. Sewage discharge prohibited](58-10A-56.md) · 51 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-57. Sewage pumpout devices, portable toilet emptying receptacles](58-10A-57.md) · 197 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-58. Submittal of assessment study, recommendations](58-10A-58.md) · 101 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-59. Penalties for violation](58-10A-59.md) · 56 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-60. Application for approval](58-10A-60.md) · 43 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-61. Definitions relative to the application, sale, use of fertilizer](58-10A-61.md) · 342 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-62. Actions prohibited when applying fertilizer](58-10A-62.md) · 167 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-63. Additional requirements](58-10A-63.md) · 706 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-64. Fertilizer application certification program](58-10A-64.md) · 567 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-65. Violations, penalties](58-10A-65.md) · 274 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-66. Program of public education](58-10A-66.md) · 177 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-67. Preemption of existing ordinances, resolutions](58-10A-67.md) · 48 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-68. Inapplicability to commercial farms](58-10A-68.md) · 19 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-69. Rules, regulations](58-10A-69.md) · 38 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-70. Definitions relative to personal care products containing microbeads](58-10A-70.md) · 177 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-71. Production, manufacture of personal care product containing synthetic plastic microbeads; prohibited, exceptions](58-10A-71.md) · 117 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-72. Violations, penalties](58-10A-72.md) · 161 words · featured: Water Pollution Control Act
+- [N.J.S.A. 58:10A-73. Preemption of ordinance, resolution of local government entity](58-10A-73.md) · 26 words · featured: Water Pollution Control Act

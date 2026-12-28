@@ -1,0 +1,51 @@
+# N.J.S.A. 52:11
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 11. Code id: `us-nj/statutes`. 47 sections, 7,691 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:11-1. President of senate to exercise powers of vice president of council](52-11-1.md) · 58 words
+- [N.J.S.A. 52:11-2. Officers and employees of senate and their compensation](52-11-2.md) · 237 words
+- [N.J.S.A. 52:11-2.1. Sergeant-at-arms; tenure](52-11-2.1.md) · 68 words
+- [N.J.S.A. 52:11-2.2. Journal clerk; tenure](52-11-2.2.md) · 66 words
+- [N.J.S.A. 52:11-3. Officers and employees of house of assembly and their compensation](52-11-3.md) · 204 words
+- [N.J.S.A. 52:11-4. Record of attendance; deduction from compensation for absences](52-11-4.md) · 249 words
+- [N.J.S.A. 52:11-5. One-half compensation payable in advance of session; balance at close of session](52-11-5.md) · 77 words
+- [N.J.S.A. 52:11-5a. Findings, declarations relative to plaques honoring Senator Hutchins F. Inge and Assemblyman Walter Gilbert Alexander](52-11-5a.md) · 386 words
+- [N.J.S.A. 52:11-5b. Display of plaques](52-11-5b.md) · 33 words
+- [N.J.S.A. 52:11-5.1. Legislator's district office, prohibition against employment of relatives](52-11-5.1.md) · 116 words
+- [N.J.S.A. 52:11-5.2. Legislators, enrollment in health care benefits, election, limitations](52-11-5.2.md) · 64 words
+- [N.J.S.A. 52:11-5.3. Annual salary for certain executive directors](52-11-5.3.md) · 169 words
+- [N.J.S.A. 52:11-20.4. Repeals](52-11-20.4.md) · 29 words
+- [N.J.S.A. 52:11-42. Effective date](52-11-42.md) · 8 words
+- [N.J.S.A. 52:11-54. Short title](52-11-54.md) · 16 words
+- [N.J.S.A. 52:11-55. Legislative Services Commission, Office of Legislative Services](52-11-55.md) · 199 words
+- [N.J.S.A. 52:11-56. Organization and meetings of the commission](52-11-56.md) · 229 words
+- [N.J.S.A. 52:11-57. Duties of the commission](52-11-57.md) · 364 words
+- [N.J.S.A. 52:11-57.1. Preparation of racial and ethnic impact statement for certain proposed legislation](52-11-57.1.md) · 308 words
+- [N.J.S.A. 52:11-58. Organization of the Office of Legislative Services](52-11-58.md) · 253 words
+- [N.J.S.A. 52:11-59. Executive Director](52-11-59.md) · 205 words
+- [N.J.S.A. 52:11-60. Legislative Counsel](52-11-60.md) · 132 words
+- [N.J.S.A. 52:11-61. Duties of Legislative Counsel](52-11-61.md) · 491 words
+- [N.J.S.A. 52:11-62. State Auditor](52-11-62.md) · 109 words
+- [N.J.S.A. 52:11-63. Studies, reports by State Auditor](52-11-63.md) · 148 words
+- [N.J.S.A. 52:11-64. Award of contracts by Office of Legislative Services](52-11-64.md) · 239 words
+- [N.J.S.A. 52:11-65. Director of Public Information](52-11-65.md) · 125 words
+- [N.J.S.A. 52:11-66. Duties of Director of Public Information](52-11-66.md) · 197 words
+- [N.J.S.A. 52:11-67. Legislative Budget and Finance Officer](52-11-67.md) · 139 words
+- [N.J.S.A. 52:11-68. Duties of Legislative Budget and Finance Officer](52-11-68.md) · 170 words
+- [N.J.S.A. 52:11-69. Officers and employees of the office; status](52-11-69.md) · 323 words
+- [N.J.S.A. 52:11-70. Request for assistance, information or advice, confidential](52-11-70.md) · 116 words
+- [N.J.S.A. 52:11-71. Forbids lobbying](52-11-71.md) · 80 words
+- [N.J.S.A. 52:11-72. Reports](52-11-72.md) · 53 words
+- [N.J.S.A. 52:11-73. Personnel transferred; rules continued](52-11-73.md) · 105 words
+- [N.J.S.A. 52:11-74. Property transferred](52-11-74.md) · 38 words
+- [N.J.S.A. 52:11-75. Appropriations transferred](52-11-75.md) · 36 words
+- [N.J.S.A. 52:11-76. Powers and duties of Legislative Budget Officer under Appropriations Act](52-11-76.md) · 73 words
+- [N.J.S.A. 52:11-77. Initial members and officers of commission; terms of office](52-11-77.md) · 60 words
+- [N.J.S.A. 52:11-78. Legislative information available to public, maintained in electronic form](52-11-78.md) · 549 words
+- [N.J.S.A. 52:11-79. Findings, declarations relative to Henry J. Raimondo New Jersey Legislative Fellows Program](52-11-79.md) · 121 words
+- [N.J.S.A. 52:11-80. Henry J. Raimondo New Jersey Legislative Fellows Program](52-11-80.md) · 42 words
+- [N.J.S.A. 52:11-81. Selection, assignment of fellows; stipend](52-11-81.md) · 106 words
+- [N.J.S.A. 52:11-82. Henry J. Raimondo New Jersey Legislative Fellows Program Advisory Committee](52-11-82.md) · 86 words
+- [N.J.S.A. 52:11-83. Appointment of director](52-11-83.md) · 44 words
+- [N.J.S.A. 52:11-84. Tuition, fee support; matching appropriations](52-11-84.md) · 58 words
+- [N.J.S.A. 52:11-85. Adoption, maintenance of policy by the Legislature regarding sexual harassment](52-11-85.md) · 713 words

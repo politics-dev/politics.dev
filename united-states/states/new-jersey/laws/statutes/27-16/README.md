@@ -1,0 +1,61 @@
+# N.J.S.A. 27:16
+
+New Jersey Statutes, Title 27. Highways, chapter 16. Code id: `us-nj/statutes`. 57 sections, 6,979 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 27:16-1. County powers](27-16-1.md) · 402 words
+- [N.J.S.A. 27:16-2. Acquisition of roads and real estate; procedure](27-16-2.md) · 149 words
+- [N.J.S.A. 27:16-3. Acquisition of roads; hearing and notice](27-16-3.md) · 139 words
+- [N.J.S.A. 27:16-4. Maps revised; originals voided](27-16-4.md) · 72 words
+- [N.J.S.A. 27:16-5. Municipal roads taken over by county; consent; resolutions](27-16-5.md) · 127 words
+- [N.J.S.A. 27:16-6. Maintenance of roads; easements and rights of way](27-16-6.md) · 226 words
+- [N.J.S.A. 27:16-7. Width of roads fixed](27-16-7.md) · 20 words
+- [N.J.S.A. 27:16-8. County to maintain road to full width](27-16-8.md) · 38 words
+- [N.J.S.A. 27:16-9. Survey of road prior to improvement or repair](27-16-9.md) · 52 words
+- [N.J.S.A. 27:16-10. Improvements; plans and specifications; bids and contracts](27-16-10.md) · 109 words
+- [N.J.S.A. 27:16-11. Matters affecting several parts of road included as single proceeding](27-16-11.md) · 81 words
+- [N.J.S.A. 27:16-12. Extraordinary repairs; state aid; procedure where state refuses aid; bonds](27-16-12.md) · 381 words
+- [N.J.S.A. 27:16-13. Protection of roads near tidewater; acquisition of lands](27-16-13.md) · 96 words
+- [N.J.S.A. 27:16-14. Agreement with land owners to maintain banks](27-16-14.md) · 78 words
+- [N.J.S.A. 27:16-15. Widening certain roads; contracts with railway companies; grade crossing elimination](27-16-15.md) · 189 words
+- [N.J.S.A. 27:16-16. Bidding required](27-16-16.md) · 90 words
+- [N.J.S.A. 27:16-17. Contract; parties; contribution by railway company](27-16-17.md) · 82 words
+- [N.J.S.A. 27:16-18. Rights of company unaffected](27-16-18.md) · 44 words
+- [N.J.S.A. 27:16-19. Bond issue](27-16-19.md) · 57 words
+- [N.J.S.A. 27:16-20. Certain roads located in adjoining county; construction; consent required](27-16-20.md) · 60 words
+- [N.J.S.A. 27:16-21. Bond issue](27-16-21.md) · 52 words
+- [N.J.S.A. 27:16-23. Water pipes, sewers, and house connections in roads; pavement restored](27-16-23.md) · 179 words
+- [N.J.S.A. 27:16-25. Lighting roads in vicinity of county institutions](27-16-25.md) · 48 words
+- [N.J.S.A. 27:16-26. Lighting highways from main shore to seaside resorts; contracts](27-16-26.md) · 91 words
+- [N.J.S.A. 27:16-27. Engineers and assistants; entry on lands](27-16-27.md) · 40 words
+- [N.J.S.A. 27:16-28. Vacation or discontinuance of county road](27-16-28.md) · 756 words
+- [N.J.S.A. 27:16-29. Certain resolutions and proceedings filed and recorded](27-16-29.md) · 37 words
+- [N.J.S.A. 27:16-30. Location and boundaries of roads; removal of obstructions](27-16-30.md) · 28 words
+- [N.J.S.A. 27:16-31. Regulations to protect roads and road surfaces](27-16-31.md) · 123 words
+- [N.J.S.A. 27:16-31.1. First class counties over 800,000; restriction of roads to passenger vehicles](27-16-31.1.md) · 69 words
+- [N.J.S.A. 27:16-32. Public utility companies to share expense; agreement](27-16-32.md) · 65 words
+- [N.J.S.A. 27:16-33. Snow removal](27-16-33.md) · 50 words
+- [N.J.S.A. 27:16-34. Warning and protection of dangerous places](27-16-34.md) · 40 words
+- [N.J.S.A. 27:16-35. Signposts; erection by county; removal of others](27-16-35.md) · 53 words
+- [N.J.S.A. 27:16-36. Traffic posts and lights; approval](27-16-36.md) · 33 words
+- [N.J.S.A. 27:16-37. Removal of posts, lights, etc](27-16-37.md) · 31 words
+- [N.J.S.A. 27:16-38. Change of grade; damage suit by property owners](27-16-38.md) · 71 words
+- [N.J.S.A. 27:16-39. Sale of surplus road materials; certificate posted](27-16-39.md) · 122 words
+- [N.J.S.A. 27:16-41. Other state aid laws unaffected; contracts; law applicable](27-16-41.md) · 72 words
+- [N.J.S.A. 27:16-42. Acquisition of real estate; condemnation](27-16-42.md) · 132 words
+- [N.J.S.A. 27:16-48. Entry upon property before making compensation; action to fix compensation](27-16-48.md) · 94 words
+- [N.J.S.A. 27:16-54. Additional method of acquiring real estate](27-16-54.md) · 45 words
+- [N.J.S.A. 27:16-55. Right of way commission; appointment; term; compensation; removal; oath; assistance](27-16-55.md) · 300 words
+- [N.J.S.A. 27:16-56. Condemnation; resolution and map; removal of buildings](27-16-56.md) · 336 words
+- [N.J.S.A. 27:16-57. Map and resolution filed and recorded](27-16-57.md) · 151 words
+- [N.J.S.A. 27:16-58. Hearing and notice; view of premises](27-16-58.md) · 153 words
+- [N.J.S.A. 27:16-59. Hearing; adjournment; examination of witnesses](27-16-59.md) · 88 words
+- [N.J.S.A. 27:16-60. Award; award for removal or restoration of buildings](27-16-60.md) · 145 words
+- [N.J.S.A. 27:16-61. Payment of award; removal of buildings](27-16-61.md) · 96 words
+- [N.J.S.A. 27:16-62. Report of commission; copies filed](27-16-62.md) · 121 words
+- [N.J.S.A. 27:16-63. New frontage; consideration as increase in value](27-16-63.md) · 122 words
+- [N.J.S.A. 27:16-64. Acquisition of title to buildings; removal](27-16-64.md) · 147 words
+- [N.J.S.A. 27:16-65. Award; payment into court; appeal](27-16-65.md) · 236 words
+- [N.J.S.A. 27:16-66. Title vests upon payment of award; right of entry](27-16-66.md) · 56 words
+- [N.J.S.A. 27:16-67. Report as evidence of county's right to possession](27-16-67.md) · 100 words
+- [N.J.S.A. 27:16-68. Powers deemed additional; certain bodies unaffected](27-16-68.md) · 149 words
+- [N.J.S.A. 27:16-71. Municipal control over county roads; consent required](27-16-71.md) · 56 words

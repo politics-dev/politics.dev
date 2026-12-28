@@ -1,0 +1,145 @@
+# N.J.S.A. 18A:3B
+
+New Jersey Statutes, Title 18A. Education, chapter 3B. Code id: `us-nj/statutes`. 141 sections, 27,041 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:3B-1. Short title](18A-3B-1.md) · 18 words
+- [N.J.S.A. 18A:3B-2. Findings, declarations](18A-3B-2.md) · 208 words
+- [N.J.S.A. 18A:3B-3. Definitions](18A-3B-3.md) · 237 words
+- [N.J.S.A. 18A:3B-4. Department of Higher Education abolished](18A-3B-4.md) · 41 words
+- [N.J.S.A. 18A:3B-5. Termination of offices, terms](18A-3B-5.md) · 44 words
+- [N.J.S.A. 18A:3B-6. Powers, duties of governing boards of institutions of higher education](18A-3B-6.md) · 757 words
+- [N.J.S.A. 18A:3B-6a. Policies, procedures, guidelines relative to student fees](18A-3B-6a.md) · 743 words
+- [N.J.S.A. 18A:3B-6c. Financial aid award letter, consistent with financial aid shopping sheet, higher education](18A-3B-6c.md) · 308 words
+- [N.J.S.A. 18A:3B-6.1. Educational research and service corporation](18A-3B-6.1.md) · 282 words
+- [N.J.S.A. 18A:3B-6.2. Regulation of purchase of certain real property by representative of public institution of higher education](18A-3B-6.2.md) · 300 words
+- [N.J.S.A. 18A:3B-6.3. Required training program for governing board member of public institution](18A-3B-6.3.md) · 355 words
+- [N.J.S.A. 18A:3B-6.4. Rules, regulations](18A-3B-6.4.md) · 29 words
+- [N.J.S.A. 18A:3B-6.5. Cooperative pricing system, governing board authority; definitions](18A-3B-6.5.md) · 242 words
+- [N.J.S.A. 18A:3B-7. "New Jersey Presidents' Council" established](18A-3B-7.md) · 129 words
+- [N.J.S.A. 18A:3B-8. Responsibilities of council](18A-3B-8.md) · 475 words
+- [N.J.S.A. 18A:3B-9. Powers of council](18A-3B-9.md) · 83 words
+- [N.J.S.A. 18A:3B-10. Funding necessary expenses of council](18A-3B-10.md) · 61 words
+- [N.J.S.A. 18A:3B-11. Organization of council, selection of officers](18A-3B-11.md) · 89 words
+- [N.J.S.A. 18A:3B-12. Executive board](18A-3B-12.md) · 261 words
+- [N.J.S.A. 18A:3B-13. New Jersey Commission on Higher Education](18A-3B-13.md) · 900 words
+- [N.J.S.A. 18A:3B-14. Responsibilities of Secretary of Higher Education](18A-3B-14.md) · 719 words
+- [N.J.S.A. 18A:3B-14.1. Dissemination of fire safety information by N.J. institutions of higher education](18A-3B-14.1.md) · 142 words
+- [N.J.S.A. 18A:3B-14.2. Powers and duties of secretary](18A-3B-14.2.md) · 71 words
+- [N.J.S.A. 18A:3B-14.3. "30 Credits Per Year to Finish" communication campaign](18A-3B-14.3.md) · 164 words
+- [N.J.S.A. 18A:3B-14.4. Joint dual degree admission agreements, institutions of higher education](18A-3B-14.4.md) · 70 words
+- [N.J.S.A. 18A:3B-15. Rules, regulations](18A-3B-15.md) · 28 words
+- [N.J.S.A. 18A:3B-16. Report to Legislature, Governor](18A-3B-16.md) · 169 words
+- [N.J.S.A. 18A:3B-19. Educational Opportunity Fund transferred](18A-3B-19.md) · 208 words
+- [N.J.S.A. 18A:3B-21. Educational Facilities Authority transferred](18A-3B-21.md) · 241 words
+- [N.J.S.A. 18A:3B-22. State Board of Higher Education project approval transferred](18A-3B-22.md) · 92 words
+- [N.J.S.A. 18A:3B-23. State Board of Higher Education equipment purchase, allocation of funds transferred](18A-3B-23.md) · 104 words
+- [N.J.S.A. 18A:3B-24. Equipment purchase, allocation of funds under C.18A:72A-49 et seq. transferred](18A-3B-24.md) · 142 words
+- [N.J.S.A. 18A:3B-25. Functions, powers, duties under P.L.1984, c.99 transferred](18A-3B-25.md) · 103 words
+- [N.J.S.A. 18A:3B-26. Construction of act in regard to Rutgers, The State University](18A-3B-26.md) · 66 words
+- [N.J.S.A. 18A:3B-27. Allocation of institutions to Department of State](18A-3B-27.md) · 101 words
+- [N.J.S.A. 18A:3B-28. Construction of act](18A-3B-28.md) · 116 words
+- [N.J.S.A. 18A:3B-29. Disposition of petitions, controversies, disputes](18A-3B-29.md) · 119 words
+- [N.J.S.A. 18A:3B-30. Responsibility for action to implement act](18A-3B-30.md) · 31 words
+- [N.J.S.A. 18A:3B-31. Interim, comprehensive reports to Governor, Legislature](18A-3B-31.md) · 201 words
+- [N.J.S.A. 18A:3B-32. Exercise of powers conferred in act](18A-3B-32.md) · 111 words
+- [N.J.S.A. 18A:3B-33. Participation in alternate benefits program continued](18A-3B-33.md) · 60 words
+- [N.J.S.A. 18A:3B-34. Powers of Secretary of Higher Education](18A-3B-34.md) · 205 words
+- [N.J.S.A. 18A:3B-35. Annual report by institution of higher education](18A-3B-35.md) · 174 words
+- [N.J.S.A. 18A:3B-36. Specific enabling legislation required for reorganization transfer](18A-3B-36.md) · 62 words
+- [N.J.S.A. 18A:3B-37. Alternate opportunity to take test, examination, attend or register for class due to religious observance](18A-3B-37.md) · 311 words
+- [N.J.S.A. 18A:3B-38. "Standardized test" defined; alternate administration of tests offered](18A-3B-38.md) · 167 words
+- [N.J.S.A. 18A:3B-39. Long-range facilities plan](18A-3B-39.md) · 245 words
+- [N.J.S.A. 18A:3B-40. Network to propose, develop economic development policies, programs](18A-3B-40.md) · 42 words
+- [N.J.S.A. 18A:3B-41. Short title](18A-3B-41.md) · 16 words
+- [N.J.S.A. 18A:3B-42. Troops to College Grant Program](18A-3B-42.md) · 530 words
+- [N.J.S.A. 18A:3B-42a. Credit for student's military experience](18A-3B-42a.md) · 296 words
+- [N.J.S.A. 18A:3B-42b. Higher education student, academic credit earned for each poll worker shift; program guidelines developed](18A-3B-42b.md) · 210 words
+- [N.J.S.A. 18A:3B-42.1. Aviation grant program, higher education, Unmanned Aircraft Systems Collegiate Training Initiative participants](18A-3B-42.1.md) · 458 words
+- [N.J.S.A. 18A:3B-43. Short title](18A-3B-43.md) · 21 words
+- [N.J.S.A. 18A:3B-43.1. Findings, declarations relevant to student loan borrower demographics](18A-3B-43.1.md) · 256 words
+- [N.J.S.A. 18A:3B-44. Information provided by certain colleges, universities](18A-3B-44.md) · 922 words
+- [N.J.S.A. 18A:3B-45. Guidelines, criteria for collection, calculation of information](18A-3B-45.md) · 100 words
+- [N.J.S.A. 18A:3B-45a. Time-to-degree completion reported on website, student outcomes, higher education](18A-3B-45a.md) · 101 words
+- [N.J.S.A. 18A:3B-45.1. Performance quality standard, established, Secretary of Higher Education; career-oriented programs of study; rules, regulations](18A-3B-45.1.md) · 308 words
+- [N.J.S.A. 18A:3B-46. Definitions relative to structure and fiscal management of higher education](18A-3B-46.md) · 70 words
+- [N.J.S.A. 18A:3B-47. Secretary of Higher Education](18A-3B-47.md) · 108 words
+- [N.J.S.A. 18A:3B-48. Audit committee](18A-3B-48.md) · 179 words
+- [N.J.S.A. 18A:3B-49. Internal auditor](18A-3B-49.md) · 70 words
+- [N.J.S.A. 18A:3B-50. Independent outside auditor](18A-3B-50.md) · 243 words
+- [N.J.S.A. 18A:3B-51. Submission of audit to commission](18A-3B-51.md) · 120 words
+- [N.J.S.A. 18A:3B-52. Policies, procedures for reports of wrongdoing, confidentiality](18A-3B-52.md) · 61 words
+- [N.J.S.A. 18A:3B-53. Recommendations for penalties for noncompliance](18A-3B-53.md) · 81 words
+- [N.J.S.A. 18A:3B-53.1. Definitions](18A-3B-53.1.md) · 139 words
+- [N.J.S.A. 18A:3B-53.2. Annual fiscal monitoring report, Secretary of Higher Education](18A-3B-53.2.md) · 50 words
+- [N.J.S.A. 18A:3B-53.3. Comprehensive, fiscal, governance operations audit, Secretary of Higher Education, discretion](18A-3B-53.3.md) · 87 words
+- [N.J.S.A. 18A:3B-53.3a. Annual fiscal monitoring report, audit published on website, higher education](18A-3B-53.3a.md) · 125 words
+- [N.J.S.A. 18A:3B-53.4. Secretary of Higher Education, State monitor, direct oversight, authority; conditions](18A-3B-53.4.md) · 475 words
+- [N.J.S.A. 18A:3B-53.5. State monitor, duties, responsibilities, public institutions of higher education](18A-3B-53.5.md) · 414 words
+- [N.J.S.A. 18A:3B-53.6. State monitor, designated State officer; fiscal accountability plan, progress reports, issuance; transition plan, develop; salary](18A-3B-53.6.md) · 280 words
+- [N.J.S.A. 18A:3B-53.7. Governing board, public institution of higher education, approve, chief financial officer appointment, reporting relationship](18A-3B-53.7.md) · 61 words
+- [N.J.S.A. 18A:3B-53.8. Chief financial officer, public institution of higher education, duties, responsibilities](18A-3B-53.8.md) · 163 words
+- [N.J.S.A. 18A:3B-53.9. Chief financial officer, public institution of higher education, training program](18A-3B-53.9.md) · 542 words
+- [N.J.S.A. 18A:3B-53.10. State monitor, annual report to Governor, Legislature](18A-3B-53.10.md) · 59 words
+- [N.J.S.A. 18A:3B-54. Additional authority of commission](18A-3B-54.md) · 228 words
+- [N.J.S.A. 18A:3B-55. Notice of representation filed by governmental affairs agent, reports](18A-3B-55.md) · 146 words
+- [N.J.S.A. 18A:3B-56. Approval of contract](18A-3B-56.md) · 56 words
+- [N.J.S.A. 18A:3B-57. Policies concerning professional services contracts](18A-3B-57.md) · 96 words
+- [N.J.S.A. 18A:3B-58. Executive committee](18A-3B-58.md) · 89 words
+- [N.J.S.A. 18A:3B-59. Compensation committee](18A-3B-59.md) · 130 words
+- [N.J.S.A. 18A:3B-60. Nominations and governance committee](18A-3B-60.md) · 235 words
+- [N.J.S.A. 18A:3B-61. Fundraising and development strategies](18A-3B-61.md) · 41 words
+- [N.J.S.A. 18A:3B-62. Provision of information, orientation, training](18A-3B-62.md) · 55 words
+- [N.J.S.A. 18A:3B-63. Procedure for change in programmatic mission](18A-3B-63.md) · 131 words
+- [N.J.S.A. 18A:3B-64. Meeting convened by commission](18A-3B-64.md) · 36 words
+- [N.J.S.A. 18A:3B-65. Plan for branch campus, additional location; definitions](18A-3B-65.md) · 722 words
+- [N.J.S.A. 18A:3B-66. Reference to mean, refer to Secretary of Higher Education](18A-3B-66.md) · 43 words
+- [N.J.S.A. 18A:3B-67. Regulations](18A-3B-67.md) · 30 words
+- [N.J.S.A. 18A:3B-68. Adoption of policy by public institutions of higher education](18A-3B-68.md) · 297 words
+- [N.J.S.A. 18A:3B-69. Emergency operations plan for institutions of higher education](18A-3B-69.md) · 370 words
+- [N.J.S.A. 18A:3B-70. Substance abuse recovery housing programs at certain institutions of higher education](18A-3B-70.md) · 164 words
+- [N.J.S.A. 18A:3B-71. Report of criminal and fire events at public institutions of higher education](18A-3B-71.md) · 288 words
+- [N.J.S.A. 18A:3B-72. Short title](18A-3B-72.md) · 17 words
+- [N.J.S.A. 18A:3B-73. Institution of higher education required to provide access to suicide prevention services; training for faculty and staff provided](18A-3B-73.md) · 508 words
+- [N.J.S.A. 18A:3B-73.1. Higher education student identification cards with New Jersey Suicide Prevention Hopeline contact information](18A-3B-73.1.md) · 48 words
+- [N.J.S.A. 18A:3B-73.2. National Suicide Prevention Lifeline, provision of contact information](18A-3B-73.2.md) · 45 words
+- [N.J.S.A. 18A:3B-74. Institution of higher education prohibited from pregnancy discrimination; written policy](18A-3B-74.md) · 222 words
+- [N.J.S.A. 18A:3B-75. Leave of absence for graduate student](18A-3B-75.md) · 205 words
+- [N.J.S.A. 18A:3B-76. Return to program in good academic standing](18A-3B-76.md) · 192 words
+- [N.J.S.A. 18A:3B-77. Limit on payment to speakers at public institutions of higher education](18A-3B-77.md) · 78 words
+- [N.J.S.A. 18A:3B-78. Three plus one degree programs](18A-3B-78.md) · 363 words
+- [N.J.S.A. 18A:3B-79. Eligibility for certain grants](18A-3B-79.md) · 129 words
+- [N.J.S.A. 18A:3B-80. Eligibility for certain scholarships](18A-3B-80.md) · 95 words
+- [N.J.S.A. 18A:3B-81. Definitions relative to open textbooks](18A-3B-81.md) · 115 words
+- [N.J.S.A. 18A:3B-82. Plan for use of open textbooks, digital learning materials](18A-3B-82.md) · 243 words
+- [N.J.S.A. 18A:3B-83. Report](18A-3B-83.md) · 45 words
+- [N.J.S.A. 18A:3B-84. Public institution of higher education to post budget, other information on website](18A-3B-84.md) · 79 words
+- [N.J.S.A. 18A:3B-85. "Homes for Animal Heroes Act."](18A-3B-85.md) · 280 words
+- [N.J.S.A. 18A:3B-89.1. Sports wagering partnership prohibited at public institutions of higher education](18A-3B-89.1.md) · 220 words
+- [N.J.S.A. 18A:3B-89.1a. Council on Compulsive Gambling, presence, institutions of higher education](18A-3B-89.1a.md) · 80 words
+- [N.J.S.A. 18A:3B-89.2. "Related entity" meaning](18A-3B-89.2.md) · 44 words
+- [N.J.S.A. 18A:3B-89.3. Student-athletes, compensation, use of own name, image, likeness](18A-3B-89.3.md) · 152 words
+- [N.J.S.A. 18A:3B-89.4. Professional representation, student-athletes](18A-3B-89.4.md) · 97 words
+- [N.J.S.A. 18A:3B-89.5. Student-athlete contracts, public disclosure](18A-3B-89.5.md) · 63 words
+- [N.J.S.A. 18A:3B-89.6. Prohibited actions regarding student-athletes, organizations with authority over intercollegiate athletics](18A-3B-89.6.md) · 335 words
+- [N.J.S.A. 18A:3B-89.7. Programming, educational materials on name, image, likeness use, student-athletes](18A-3B-89.7.md) · 62 words
+- [N.J.S.A. 18A:3B-89.8. Applicability](18A-3B-89.8.md) · 19 words
+- [N.J.S.A. 18A:3B-90. Definitions relative to post-secondary education](18A-3B-90.md) · 392 words
+- [N.J.S.A. 18A:3B-91. Information provided to secretary](18A-3B-91.md) · 513 words
+- [N.J.S.A. 18A:3B-92. Applicability of section](18A-3B-92.md) · 224 words
+- [N.J.S.A. 18A:3B-93. Applicability of C.18A:3B-93 through C.18A:3B-96](18A-3B-93.md) · 231 words
+- [N.J.S.A. 18A:3B-94. Approval as eligible transfer institution](18A-3B-94.md) · 159 words
+- [N.J.S.A. 18A:3B-95. Filing of certain records](18A-3B-95.md) · 138 words
+- [N.J.S.A. 18A:3B-96. Unlawful practice, violation](18A-3B-96.md) · 114 words
+- [N.J.S.A. 18A:3B-97. Rules, regulations](18A-3B-97.md) · 37 words
+- [N.J.S.A. 18A:3B-98. Program to assist institutions of higher education in recruitment, retention of underrepresented students in STEM programs](18A-3B-98.md) · 158 words
+- [N.J.S.A. 18A:3B-99. Findings, declaration relative to STEM outreach program](18A-3B-99.md) · 305 words
+- [N.J.S.A. 18A:3B-100. Outreach program for young women and minorities to pursue degrees, careers in STEM](18A-3B-100.md) · 224 words
+- [N.J.S.A. 18A:3B-101. Dispersing of information regarding income-contingent student loan repayment programs](18A-3B-101.md) · 274 words
+- [N.J.S.A. 18A:3B-102. Definitions](18A-3B-102.md) · 149 words
+- [N.J.S.A. 18A:3B-103. Transcript fees, conditions](18A-3B-103.md) · 441 words
+- [N.J.S.A. 18A:3B-104. Issuance of official transcripts, applicable payment periods](18A-3B-104.md) · 150 words
+- [N.J.S.A. 18A:3B-105. Prohibition against withholding official transcripts, error based in federal student aid administration, fraud, misconduct](18A-3B-105.md) · 71 words
+- [N.J.S.A. 18A:3B-106. Transmitting transcript to third parties](18A-3B-106.md) · 61 words
+- [N.J.S.A. 18A:3B-107. Violation of act, penalties](18A-3B-107.md) · 40 words
+- [N.J.S.A. 18A:3B-108. Receipt of transcript not to be construed as debt forgiveness](18A-3B-108.md) · 64 words
+- [N.J.S.A. 18A:3B-109. Transcript release policy to be posted on Internet website](18A-3B-109.md) · 32 words

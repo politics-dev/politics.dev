@@ -1,0 +1,85 @@
+# N.J.S.A. 2A:34
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 34. Code id: `us-nj/statutes`. 81 sections, 17,747 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:34-1. Causes for judgments of nullity](2A-34-1.md) · 436 words
+- [N.J.S.A. 2A:34-2. Causes for divorce from bond of matrimony](2A-34-2.md) · 341 words
+- [N.J.S.A. 2A:34-2.1. Dissolution of a civil union, causes](2A-34-2.1.md) · 348 words
+- [N.J.S.A. 2A:34-3. Causes for divorce from bed and board or legal separation from partner in a civil union couple](2A-34-3.md) · 293 words
+- [N.J.S.A. 2A:34-6. Divorce from bed and board or legal separation from a civil union; property rights](2A-34-6.md) · 102 words
+- [N.J.S.A. 2A:34-7. Certain defenses abolished](2A-34-7.md) · 91 words
+- [N.J.S.A. 2A:34-8. Jurisdiction stated](2A-34-8.md) · 122 words
+- [N.J.S.A. 2A:34-9. Jurisdiction in nullity proceedings or dissolution proceedings; residence requirements; service of process](2A-34-9.md) · 67 words
+- [N.J.S.A. 2A:34-10. Jurisdiction in divorce proceedings, dissolution of a civil union, legal separation from a partner in a civil union couple; service of process; residence requirements](2A-34-10.md) · 197 words
+- [N.J.S.A. 2A:34-11. Jurisdiction by acknowledgment of service of process, appearance, etc](2A-34-11.md) · 80 words
+- [N.J.S.A. 2A:34-12. Counterclaims](2A-34-12.md) · 55 words
+- [N.J.S.A. 2A:34-12.1. Short title](2A-34-12.1.md) · 15 words
+- [N.J.S.A. 2A:34-12.2. "Parents' Education Fund"](2A-34-12.2.md) · 81 words
+- [N.J.S.A. 2A:34-12.3. "Parent's Education program"](2A-34-12.3.md) · 262 words
+- [N.J.S.A. 2A:34-12.5. Attendance at program required; fee; exceptions](2A-34-12.5.md) · 273 words
+- [N.J.S.A. 2A:34-12.6. Program representatives, immunity, employment restrictions](2A-34-12.6.md) · 131 words
+- [N.J.S.A. 2A:34-12.7. Confidentiality of communications](2A-34-12.7.md) · 38 words
+- [N.J.S.A. 2A:34-12.8. Adoption of Rules by Court](2A-34-12.8.md) · 22 words
+- [N.J.S.A. 2A:34-13. Matrimonial or civil union action](2A-34-13.md) · 31 words
+- [N.J.S.A. 2A:34-14. Parent or guardian may prosecute or defend](2A-34-14.md) · 43 words
+- [N.J.S.A. 2A:34-15. Co-respondent in adultery or dissolution of a civil union actions](2A-34-15.md) · 94 words
+- [N.J.S.A. 2A:34-18. Final judgment; appeal](2A-34-18.md) · 68 words
+- [N.J.S.A. 2A:34-20. Effect of judgment](2A-34-20.md) · 163 words
+- [N.J.S.A. 2A:34-21. Surname](2A-34-21.md) · 69 words
+- [N.J.S.A. 2A:34-23. Alimony, maintenance](2A-34-23.md) · 4,386 words
+- [N.J.S.A. 2A:34-23a. Payment of counsel fees incurred in collection of child support](2A-34-23a.md) · 86 words
+- [N.J.S.A. 2A:34-23b. Direct payments to health care provider](2A-34-23b.md) · 113 words
+- [N.J.S.A. 2A:34-23c. Child support order; health care coverage provisions](2A-34-23c.md) · 77 words
+- [N.J.S.A. 2A:34-23d. Maintenance of certain insurance coverage in action for divorce or dissolution](2A-34-23d.md) · 191 words
+- [N.J.S.A. 2A:34-23e. Delinquent child support obligors, community service in addition to incarceration for contempt](2A-34-23e.md) · 49 words
+- [N.J.S.A. 2A:34-23.1. Equitable distribution criteria](2A-34-23.1.md) · 439 words
+- [N.J.S.A. 2A:34-23.2. Findings, declarations relative to violation of visitation orders](2A-34-23.2.md) · 113 words
+- [N.J.S.A. 2A:34-23.3. Available remedies](2A-34-23.3.md) · 94 words
+- [N.J.S.A. 2A:34-24. Lien, security](2A-34-24.md) · 208 words
+- [N.J.S.A. 2A:34-24.1. Court-orders for support, maintenance despite absence of personal jurisiction](2A-34-24.1.md) · 187 words
+- [N.J.S.A. 2A:34-25. Termination of alimony](2A-34-25.md) · 296 words
+- [N.J.S.A. 2A:34-26. Attachment of property](2A-34-26.md) · 90 words
+- [N.J.S.A. 2A:34-27. Bond for costs](2A-34-27.md) · 47 words
+- [N.J.S.A. 2A:34-53. Short title](2A-34-53.md) · 21 words
+- [N.J.S.A. 2A:34-54. Definitions](2A-34-54.md) · 536 words
+- [N.J.S.A. 2A:34-55. Proceedings governed by other law](2A-34-55.md) · 28 words
+- [N.J.S.A. 2A:34-56. Application to Indian tribes](2A-34-56.md) · 113 words
+- [N.J.S.A. 2A:34-57. International application of act](2A-34-57.md) · 133 words
+- [N.J.S.A. 2A:34-58. Effect of custody determination](2A-34-58.md) · 92 words
+- [N.J.S.A. 2A:34-59. Priority](2A-34-59.md) · 38 words
+- [N.J.S.A. 2A:34-60. Notice of persons outside state](2A-34-60.md) · 129 words
+- [N.J.S.A. 2A:34-61. Appearance and limited immunity](2A-34-61.md) · 164 words
+- [N.J.S.A. 2A:34-62. Communication between courts](2A-34-62.md) · 165 words
+- [N.J.S.A. 2A:34-63. Taking testimony in another state](2A-34-63.md) · 191 words
+- [N.J.S.A. 2A:34-64. Cooperation between courts; preservation of records](2A-34-64.md) · 240 words
+- [N.J.S.A. 2A:34-65. Initial child custody jurisdiction](2A-34-65.md) · 349 words
+- [N.J.S.A. 2A:34-66. Exclusive, continuing jurisdiction](2A-34-66.md) · 198 words
+- [N.J.S.A. 2A:34-67. Jurisdiction to modify determination](2A-34-67.md) · 138 words
+- [N.J.S.A. 2A:34-68. Temporary emergency jurisdiction](2A-34-68.md) · 454 words
+- [N.J.S.A. 2A:34-69. Notice; opportunity to be heard; joinder](2A-34-69.md) · 143 words
+- [N.J.S.A. 2A:34-70. Simultaneous proceedings](2A-34-70.md) · 315 words
+- [N.J.S.A. 2A:34-71. Inconvenient forum](2A-34-71.md) · 359 words
+- [N.J.S.A. 2A:34-72. Jurisdiction declined by reason of conduct](2A-34-72.md) · 405 words
+- [N.J.S.A. 2A:34-73. Information to be submitted to court](2A-34-73.md) · 444 words
+- [N.J.S.A. 2A:34-74. Appearance of parties and child](2A-34-74.md) · 220 words
+- [N.J.S.A. 2A:34-75. Definitions](2A-34-75.md) · 82 words
+- [N.J.S.A. 2A:34-76. Enforcement under Hague Convention](2A-34-76.md) · 44 words
+- [N.J.S.A. 2A:34-77. Duty to enforce](2A-34-77.md) · 116 words
+- [N.J.S.A. 2A:34-78. Temporary visitation](2A-34-78.md) · 131 words
+- [N.J.S.A. 2A:34-79. Registration of child custody determination](2A-34-79.md) · 515 words
+- [N.J.S.A. 2A:34-80. Enforcement of registered determination](2A-34-80.md) · 68 words
+- [N.J.S.A. 2A:34-81. Simultaneous proceedings](2A-34-81.md) · 83 words
+- [N.J.S.A. 2A:34-82. Expedited enforcement of child custody determination](2A-34-82.md) · 563 words
+- [N.J.S.A. 2A:34-83. Service of petition and order](2A-34-83.md) · 46 words
+- [N.J.S.A. 2A:34-84. Hearing and order](2A-34-84.md) · 316 words
+- [N.J.S.A. 2A:34-85. Warrant to take physical custody of child](2A-34-85.md) · 472 words
+- [N.J.S.A. 2A:34-86. Costs, fees and expenses](2A-34-86.md) · 91 words
+- [N.J.S.A. 2A:34-87. Recognition and Enforcement](2A-34-87.md) · 57 words
+- [N.J.S.A. 2A:34-88. Appeals](2A-34-88.md) · 56 words
+- [N.J.S.A. 2A:34-89. Role of prosecutor or other appropriate public official](2A-34-89.md) · 157 words
+- [N.J.S.A. 2A:34-90. Role of law enforcement](2A-34-90.md) · 58 words
+- [N.J.S.A. 2A:34-91. Costs and expenses](2A-34-91.md) · 45 words
+- [N.J.S.A. 2A:34-92. Application and construction](2A-34-92.md) · 35 words
+- [N.J.S.A. 2A:34-93. Severability](2A-34-93.md) · 53 words
+- [N.J.S.A. 2A:34-94. Transitional provision](2A-34-94.md) · 45 words
+- [N.J.S.A. 2A:34-95. Notice of penalties for order violation](2A-34-95.md) · 41 words

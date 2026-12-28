@@ -1,0 +1,74 @@
+# N.J.S.A. 40A:2
+
+New Jersey Statutes, Title 40A. Municipalities And Counties, chapter 2. Code id: `us-nj/statutes`. 70 sections, 14,465 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40A:2-1. Short title](40A-2-1.md) · 11 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-2. Definitions](40A-2-2.md) · 211 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-3. Power to incur indebtedness, borrow money, issue bonds](40A-2-3.md) · 125 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-3.1. Local governments, funding of animal shelter operated by nonprofit organization](40A-2-3.1.md) · 189 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-4. Payment of obligations](40A-2-4.md) · 75 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-5. Authorization as appropriation](40A-2-5.md) · 20 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-6. Debt limitation](40A-2-6.md) · 49 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-7. Exceptions to debt limitation](40A-2-7.md) · 649 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-8.1. Issuance of bond anticipation note; rules, regulations](40A-2-8.1.md) · 358 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-9. Interim obligations](40A-2-9.md) · 44 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-10. Filing of supplemental debt statement required](40A-2-10.md) · 99 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-11. Down payment](40A-2-11.md) · 264 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-12. Bond ordinance; contents](40A-2-12.md) · 258 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-13. Multipurpose bond ordinances](40A-2-13.md) · 30 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-14. Local improvement obligations](40A-2-14.md) · 225 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-15. Power to make special covenants in bond](40A-2-15.md) · 389 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-16. Matters not in bond ordinance](40A-2-16.md) · 34 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-17. Adoption of bond ordinance, procedures](40A-2-17.md) · 827 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-18. Bond ordinance, effective date](40A-2-18.md) · 69 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-19. Publications](40A-2-19.md) · 209 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-20. Expenses included in cost](40A-2-20.md) · 86 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-21. Minimum period of usefulness](40A-2-21.md) · 21 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-22. Maximum bond terms](40A-2-22.md) · 1,177 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-22.1. Request for determination of period of usefulness](40A-2-22.1.md) · 66 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-24. Form of obligations](40A-2-24.md) · 165 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-24.1. Submission of financial cost estimate for projects not funded by trust](40A-2-24.1.md) · 94 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-25. Execution and delivery of obligations](40A-2-25.md) · 153 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-26. Maturities of bonds](40A-2-26.md) · 703 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-27. Sale of bonds, methods](40A-2-27.md) · 327 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-28. Sale of bond anticipation notes or capital notes](40A-2-28.md) · 79 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-29. Minimum price for obligations](40A-2-29.md) · 73 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-30. Advertisement of public sale of bonds](40A-2-30.md) · 208 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-31. Contents of notice](40A-2-31.md) · 212 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-32. Sale of bonds; bidding requirements](40A-2-32.md) · 717 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-33. Sale of bonds at 1 time or in installments](40A-2-33.md) · 78 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-34. Power of financial officer to sell bonds](40A-2-34.md) · 70 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-35. Conversion, reconversion and reissuance of bonds](40A-2-35.md) · 671 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-36. Lost, destroyed or defaced obligations](40A-2-36.md) · 162 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-37. Contracts to be financed by obligations](40A-2-37.md) · 27 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-38. Prohibited agreements](40A-2-38.md) · 312 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-38.1. Attorneys; compensation; services on issuance of bonds](40A-2-38.1.md) · 46 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-39. Application of proceeds](40A-2-39.md) · 88 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-40. Annual debt statement](40A-2-40.md) · 60 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-41. Contents of annual debt statement](40A-2-41.md) · 92 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-42. Supplemental debt statement](40A-2-42.md) · 165 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-43. Gross debt](40A-2-43.md) · 115 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-44. Deductions from gross debts](40A-2-44.md) · 421 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-45. Self-liquidating purposes](40A-2-45.md) · 199 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-46. Self-liquidating purposes during construction](40A-2-46.md) · 98 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-47. Self-liquidating improvements and extensions](40A-2-47.md) · 283 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-48. Self-liquidating utility deficits](40A-2-48.md) · 81 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-49. Conclusiveness of authorization of obligations](40A-2-49.md) · 213 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-50. Conclusiveness of validity of obligations](40A-2-50.md) · 38 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-51. Issuance of refunding bonds](40A-2-51.md) · 295 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-51.1. Issuance of refunding bonds](40A-2-51.1.md) · 105 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-51.2. Local unit authorized to issue bonds](40A-2-51.2.md) · 196 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-51.3. Issuance of refunding bonds by local government entity for certain ERI liabilities](40A-2-51.3.md) · 171 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-52. Authorization of refunding bonds](40A-2-52.md) · 99 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-53. Contents of refunding bond ordinance](40A-2-53.md) · 347 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-54. Special refunding program](40A-2-54.md) · 258 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-55. Filing and effective date of refunding bond ordinance](40A-2-55.md) · 174 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-56. Powers of local government board](40A-2-56.md) · 103 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-57. Standards for action by local government board](40A-2-57.md) · 138 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-58. Details of refunding bonds](40A-2-58.md) · 144 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-59. Sale of refunding bonds](40A-2-59.md) · 230 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-60. Sinking or reserve fund; disposition; deposits; investment](40A-2-60.md) · 285 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-61. Validity of obligations](40A-2-61.md) · 132 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-62. Debt service reserve fund](40A-2-62.md) · 111 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-63. Application of chapter](40A-2-63.md) · 168 words · featured: Local Bond Law
+- [N.J.S.A. 40A:2-64. Effect of amendatory act upon bond ordinance and bonds or notes authorized thereunder](40A-2-64.md) · 74 words · featured: Local Bond Law

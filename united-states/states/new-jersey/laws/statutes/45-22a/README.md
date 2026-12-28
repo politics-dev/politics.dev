@@ -1,0 +1,91 @@
+# N.J.S.A. 45:22A
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 22A. Code id: `us-nj/statutes`. 87 sections, 26,921 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:22A-1. Short title](45-22A-1.md) · 12 words
+- [N.J.S.A. 45:22A-2. Definitions](45-22A-2.md) · 496 words
+- [N.J.S.A. 45:22A-3. Administration of act](45-22A-3.md) · 24 words
+- [N.J.S.A. 45:22A-4. Application of act; exemptions](45-22A-4.md) · 137 words
+- [N.J.S.A. 45:22A-5. Necessity of registration; public offering statement](45-22A-5.md) · 128 words
+- [N.J.S.A. 45:22A-6. Registration; filing; contents; fee](45-22A-6.md) · 883 words
+- [N.J.S.A. 45:22A-7. Public offering statement; form and contents](45-22A-7.md) · 394 words
+- [N.J.S.A. 45:22A-8. Determinations by agency upon receipt of statement of record](45-22A-8.md) · 188 words
+- [N.J.S.A. 45:22A-9. Notice of filing; approval or rejection of registration](45-22A-9.md) · 225 words
+- [N.J.S.A. 45:22A-10. Annual report](45-22A-10.md) · 86 words
+- [N.J.S.A. 45:22A-11. Rules and regulations; injunctions of actual or potential violations; intervention in actions; powers](45-22A-11.md) · 471 words
+- [N.J.S.A. 45:22A-12. Investigation of violations](45-22A-12.md) · 230 words
+- [N.J.S.A. 45:22A-13. Cease and desist orders; affirmative action](45-22A-13.md) · 259 words
+- [N.J.S.A. 45:22A-14. Revocation of registration; grounds; cease and desist order in lieu of revocation](45-22A-14.md) · 227 words
+- [N.J.S.A. 45:22A-15. Penalties for violations](45-22A-15.md) · 83 words
+- [N.J.S.A. 45:22A-16. Liability to purchaser; remedies of purchaser; liability of persons other than developers](45-22A-16.md) · 580 words
+- [N.J.S.A. 45:22A-17. Disposition of subdivision or community lands subject to act](45-22A-17.md) · 98 words
+- [N.J.S.A. 45:22A-18. Extradition of person charged under this act](45-22A-18.md) · 48 words
+- [N.J.S.A. 45:22A-19. Service of process](45-22A-19.md) · 218 words
+- [N.J.S.A. 45:22A-20. Severability of provisions](45-22A-20.md) · 52 words
+- [N.J.S.A. 45:22A-21. Short title](45-22A-21.md) · 18 words
+- [N.J.S.A. 45:22A-22. Public policy](45-22A-22.md) · 88 words
+- [N.J.S.A. 45:22A-23. Definitions](45-22A-23.md) · 1,289 words
+- [N.J.S.A. 45:22A-24. Administration of act](45-22A-24.md) · 26 words
+- [N.J.S.A. 45:22A-25. Exemptions](45-22A-25.md) · 326 words
+- [N.J.S.A. 45:22A-26. Registration of development; delivery to purchaser of current public offering statement; right to cancel contract after execution; notice; report, copies](45-22A-26.md) · 295 words
+- [N.J.S.A. 45:22A-27. Application for registration of development](45-22A-27.md) · 1,338 words
+- [N.J.S.A. 45:22A-28. Public offering statements, requisites](45-22A-28.md) · 598 words
+- [N.J.S.A. 45:22A-29. Investigation of application](45-22A-29.md) · 192 words
+- [N.J.S.A. 45:22A-30. Registration; notice of filing of application; acceptance or rejection](45-22A-30.md) · 257 words
+- [N.J.S.A. 45:22A-31. Annual report by developer](45-22A-31.md) · 113 words
+- [N.J.S.A. 45:22A-32. Powers of agency](45-22A-32.md) · 307 words
+- [N.J.S.A. 45:22A-33. Cease and desist orders; grounds](45-22A-33.md) · 230 words
+- [N.J.S.A. 45:22A-34. Revocation of registration; grounds; notice and hearing; findings of fact; in lieu cease and desist order](45-22A-34.md) · 253 words
+- [N.J.S.A. 45:22A-35. Rules and regulations; injunctions or temporary restraining orders; intervention in suits by agency](45-22A-35.md) · 433 words
+- [N.J.S.A. 45:22A-36. Submission to jurisdiction by application; service of process; conduct prohibited by act; authorization of agency to receive service](45-22A-36.md) · 251 words
+- [N.J.S.A. 45:22A-37. Untruth, omission or misleading statement by developer; liability; persons liable; invalidity of agreement by purchaser to waive compliance with act](45-22A-37.md) · 385 words
+- [N.J.S.A. 45:22A-38. Violations; fine; levy and collection](45-22A-38.md) · 204 words
+- [N.J.S.A. 45:22A-39. Application of act to lands situated in this state](45-22A-39.md) · 22 words
+- [N.J.S.A. 45:22A-40. Severability](45-22A-40.md) · 52 words
+- [N.J.S.A. 45:22A-41. Retirement subdivision or community; application of this act](45-22A-41.md) · 86 words
+- [N.J.S.A. 45:22A-42. Inapplicability of act](45-22A-42.md) · 136 words
+- [N.J.S.A. 45:22A-43. Organization of association](45-22A-43.md) · 307 words
+- [N.J.S.A. 45:22A-43.1. Developer, document preparation, preventative maintenance tasks over life of common area components; schedule; timing](45-22A-43.1.md) · 142 words
+- [N.J.S.A. 45:22A-44. Powers, functions of association](45-22A-44.md) · 132 words
+- [N.J.S.A. 45:22A-44.1. Lien on each unit until for certain unpaid assessments](45-22A-44.1.md) · 1,326 words
+- [N.J.S.A. 45:22A-44.2. Planned real estate development, association, capital reserve study](45-22A-44.2.md) · 626 words
+- [N.J.S.A. 45:22A-44.3. Planned real estate development, association, reserve study, 30-year funding plan, adequate reserve funds](45-22A-44.3.md) · 510 words
+- [N.J.S.A. 45:22A-45. Election of executive board; powers](45-22A-45.md) · 165 words
+- [N.J.S.A. 45:22A-45a. Executive board, assessment payable by owners, loan, reasonable, funding corrective maintenance, primary load bearing system, planned real estate development](45-22A-45a.md) · 235 words
+- [N.J.S.A. 45:22A-45.1. Findings, declarations relative to governance of common interest community associations](45-22A-45.1.md) · 441 words
+- [N.J.S.A. 45:22A-45.2. Executive board elections](45-22A-45.2.md) · 1,824 words
+- [N.J.S.A. 45:22A-45.3. Findings, declarations relative to association assessment in planned real estate developments](45-22A-45.3.md) · 78 words
+- [N.J.S.A. 45:22A-45.4. Certain assessments prohibited](45-22A-45.4.md) · 172 words
+- [N.J.S.A. 45:22A-46. Bylaws; requirements; amendments](45-22A-46.md) · 1,274 words
+- [N.J.S.A. 45:22A-46.1. Findings, declarations relative to age-restricted communities](45-22A-46.1.md) · 109 words
+- [N.J.S.A. 45:22A-46.2. Resale, transfer of dwelling unit, certification of compliance with rules of age-restricted community](45-22A-46.2.md) · 177 words
+- [N.J.S.A. 45:22A-46.3. Findings, declarations relative to affordable housing](45-22A-46.3.md) · 332 words
+- [N.J.S.A. 45:22A-46.4. Definitions relative to affordable housing](45-22A-46.4.md) · 368 words
+- [N.J.S.A. 45:22A-46.5. Conditions for change to a converted development](45-22A-46.5.md) · 239 words
+- [N.J.S.A. 45:22A-46.6. Application to change to a converted development](45-22A-46.6.md) · 546 words
+- [N.J.S.A. 45:22A-46.7. Conformance of unit in converted development to C.52:27D-119 et seq](45-22A-46.7.md) · 67 words
+- [N.J.S.A. 45:22A-46.8. Revision of layout, site plan permitted](45-22A-46.8.md) · 217 words
+- [N.J.S.A. 45:22A-46.9. Completed application, decision](45-22A-46.9.md) · 199 words
+- [N.J.S.A. 45:22A-46.10. Filing of revised preliminary subdivision or site plan with municipal engineer](45-22A-46.10.md) · 98 words
+- [N.J.S.A. 45:22A-46.11. Submission of application to approving board](45-22A-46.11.md) · 91 words
+- [N.J.S.A. 45:22A-46.12. Development approvals deemed vested](45-22A-46.12.md) · 101 words
+- [N.J.S.A. 45:22A-46.13. Issuance of resolution memorializing decision; appeal](45-22A-46.13.md) · 203 words
+- [N.J.S.A. 45:22A-46.14. Preference for occupancy by municipality permitted](45-22A-46.14.md) · 55 words
+- [N.J.S.A. 45:22A-46.15. Waiver of affirmative marketing requirements under certain circumstances](45-22A-46.15.md) · 116 words
+- [N.J.S.A. 45:22A-46.16. Determination of credits granted against fair share obligation](45-22A-46.16.md) · 123 words
+- [N.J.S.A. 45:22A-47. Surrender of control to owners](45-22A-47.md) · 625 words
+- [N.J.S.A. 45:22A-47.1. Developer relinquishing, unit owners accept association control, deliverance of items, certain, applicable](45-22A-47.1.md) · 664 words
+- [N.J.S.A. 45:22A-48. Preparation, distribution of explanatory materials and guidelines](45-22A-48.md) · 105 words
+- [N.J.S.A. 45:22A-48.1. Homeowners' association prohibited from limiting, prohibiting display of U.S. flag, yellow ribbons, signs in support of troops](45-22A-48.1.md) · 184 words
+- [N.J.S.A. 45:22A-48.2. Solar collectors on certain roofs, homeowners association authority limited](45-22A-48.2.md) · 450 words
+- [N.J.S.A. 45:22A-48.3. Posting on Internet of information relative to disability accommodation rights for residents of certain communities](45-22A-48.3.md) · 147 words
+- [N.J.S.A. 45:22A-48.4. Electric vehicle charging stations in common interest communities](45-22A-48.4.md) · 1,887 words
+- [N.J.S.A. 45:22A-48.5. Law enforcement vehicles, parking, planned real estate developments](45-22A-48.5.md) · 174 words
+- [N.J.S.A. 45:22A-49. Definitions](45-22A-49.md) · 52 words
+- [N.J.S.A. 45:22A-50. Discharge of duties of association, corporation](45-22A-50.md) · 42 words
+- [N.J.S.A. 45:22A-51. Compliance with lawful requirements; violations, penalties](45-22A-51.md) · 187 words
+- [N.J.S.A. 45:22A-52. Adoption of minimum health and safety standards; inspection program](45-22A-52.md) · 76 words
+- [N.J.S.A. 45:22A-53. Noncompliance; penalties](45-22A-53.md) · 86 words
+- [N.J.S.A. 45:22A-54. Application for hearing](45-22A-54.md) · 65 words
+- [N.J.S.A. 45:22A-55. Enforcement of standards](45-22A-55.md) · 90 words
+- [N.J.S.A. 45:22A-56. Agreements with school district](45-22A-56.md) · 76 words

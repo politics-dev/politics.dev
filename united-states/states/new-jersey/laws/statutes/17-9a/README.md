@@ -1,0 +1,609 @@
+# N.J.S.A. 17:9A
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 9A. Code id: `us-nj/statutes`. 605 sections, 127,398 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:9A-1. Definitions](17-9A-1.md) · 1,482 words
+- [N.J.S.A. 17:9A-2. Application of act](17-9A-2.md) · 146 words
+- [N.J.S.A. 17:9A-2.1. Authority of commissioner relative to out-of-State supervisor](17-9A-2.1.md) · 46 words
+- [N.J.S.A. 17:9A-3. Incorporation; certificate of incorporation; officers, directors and employees as incorporators](17-9A-3.md) · 451 words
+- [N.J.S.A. 17:9A-4. Capital stock and surplus](17-9A-4.md) · 310 words
+- [N.J.S.A. 17:9A-5. Reserve for organization expense](17-9A-5.md) · 50 words
+- [N.J.S.A. 17:9A-6. Capital stock; par value and classes](17-9A-6.md) · 119 words
+- [N.J.S.A. 17:9A-6.1. Authorized but unissued stock provided for](17-9A-6.1.md) · 83 words
+- [N.J.S.A. 17:9A-6.2. Certificate of amendment, procedure, filing](17-9A-6.2.md) · 262 words
+- [N.J.S.A. 17:9A-6.3. Consideration for issue; preemptive rights](17-9A-6.3.md) · 30 words
+- [N.J.S.A. 17:9A-7. Incorporation of savings bank](17-9A-7.md) · 175 words
+- [N.J.S.A. 17:9A-8. Capital deposits; payment](17-9A-8.md) · 295 words
+- [N.J.S.A. 17:9A-8.1. Definitions](17-9A-8.1.md) · 36 words
+- [N.J.S.A. 17:9A-8.2. Capital stock savings bank incorporation](17-9A-8.2.md) · 414 words
+- [N.J.S.A. 17:9A-8.3. Capital stock; reserve fund; surplus](17-9A-8.3.md) · 128 words
+- [N.J.S.A. 17:9A-8.4. Application for charter; provisions governing](17-9A-8.4.md) · 29 words
+- [N.J.S.A. 17:9A-8.5. Provision for authorized but unissued stock](17-9A-8.5.md) · 345 words
+- [N.J.S.A. 17:9A-8.6. Certificate of incorporation; amendments; provisions governing](17-9A-8.6.md) · 30 words
+- [N.J.S.A. 17:9A-8.7. Bylaws; powers of stockholders; provisions governing](17-9A-8.7.md) · 33 words
+- [N.J.S.A. 17:9A-8.8. Annual meetings; voting rights and liability of stockholders; books and records; provisions governing](17-9A-8.8.md) · 39 words
+- [N.J.S.A. 17:9A-8.9. Dividends; law applicable](17-9A-8.9.md) · 25 words
+- [N.J.S.A. 17:9A-8.10. Stock options; law applicable](17-9A-8.10.md) · 29 words
+- [N.J.S.A. 17:9A-8.11. Mergers with savings banks; provisions governing](17-9A-8.11.md) · 31 words
+- [N.J.S.A. 17:9A-8.12. Savings bank laws control](17-9A-8.12.md) · 111 words
+- [N.J.S.A. 17:9A-8.13. Savings bank; conversion into capital stock savings bank](17-9A-8.13.md) · 565 words
+- [N.J.S.A. 17:9A-8.14. Plan of conversion](17-9A-8.14.md) · 334 words
+- [N.J.S.A. 17:9A-8.15. Capital structure; converted bank](17-9A-8.15.md) · 92 words
+- [N.J.S.A. 17:9A-8.16. Federal savings bank; conversion](17-9A-8.16.md) · 37 words
+- [N.J.S.A. 17:9A-8.17. Rules and regulations](17-9A-8.17.md) · 15 words
+- [N.J.S.A. 17:9A-9. Application for charter](17-9A-9.md) · 266 words
+- [N.J.S.A. 17:9A-10. Hearing on application for charter; notice and publication](17-9A-10.md) · 299 words
+- [N.J.S.A. 17:9A-11. Hearing on application for charter; approval](17-9A-11.md) · 633 words
+- [N.J.S.A. 17:9A-12. Filing of certificate of incorporation; amendment prior to payment of capital stock or capital deposits](17-9A-12.md) · 362 words
+- [N.J.S.A. 17:9A-13. Beginning of corporate existence; certificate of incorporation as evidence](17-9A-13.md) · 109 words
+- [N.J.S.A. 17:9A-14. Certificate of authority](17-9A-14.md) · 286 words
+- [N.J.S.A. 17:9A-15. Review of refusal to issue certificate of authority](17-9A-15.md) · 274 words
+- [N.J.S.A. 17:9A-16. Organization of a bank or savings bank at location occupied by a bank or savings bank in process of or in contemplation of liquidation](17-9A-16.md) · 519 words
+- [N.J.S.A. 17:9A-17. Dissolution of bank or savings bank on failure to obtain certificate of authority, or to commence business](17-9A-17.md) · 241 words
+- [N.J.S.A. 17:9A-17.1. Definitions](17-9A-17.1.md) · 70 words
+- [N.J.S.A. 17:9A-17.2. Conversion of capital stock savings bank, bank; proceedings](17-9A-17.2.md) · 333 words
+- [N.J.S.A. 17:9A-17.3. Contents of application](17-9A-17.3.md) · 134 words
+- [N.J.S.A. 17:9A-17.4. Requirements for conversion approval](17-9A-17.4.md) · 243 words
+- [N.J.S.A. 17:9A-17.5. Other conditions for conversions under mergers](17-9A-17.5.md) · 219 words
+- [N.J.S.A. 17:9A-17.6. Notification to applicant](17-9A-17.6.md) · 127 words
+- [N.J.S.A. 17:9A-17.7. Filing of certificate of incorporation](17-9A-17.7.md) · 337 words
+- [N.J.S.A. 17:9A-18. Names of banks, savings banks; use, certain, waiver](17-9A-18.md) · 670 words
+- [N.J.S.A. 17:9A-18.1. Persons ineligible to serve as officer, director, employee](17-9A-18.1.md) · 267 words
+- [N.J.S.A. 17:9A-18.2. Penalty](17-9A-18.2.md) · 32 words
+- [N.J.S.A. 17:9A-19. Communication terminal facility; capital requirements](17-9A-19.md) · 173 words
+- [N.J.S.A. 17:9A-19.1. Certain branch offices not affected by act](17-9A-19.1.md) · 40 words
+- [N.J.S.A. 17:9A-19.2. Authority for insured depository institution to act as agent for affiliate; construction of "control"; authority of commissioner](17-9A-19.2.md) · 209 words
+- [N.J.S.A. 17:9A-20. Application for establishment of full branch office, minibranch office, communication terminal facility](17-9A-20.md) · 998 words
+- [N.J.S.A. 17:9A-20.1. Establishment, maintenance of out-of-State branch offices](17-9A-20.1.md) · 121 words
+- [N.J.S.A. 17:9A-20.2. . Powers of out-of-State banks operating branch office in State](17-9A-20.2.md) · 30 words
+- [N.J.S.A. 17:9A-20.3. Out-of-State, national bank; establishment, maintenance of additional branch office](17-9A-20.3.md) · 113 words
+- [N.J.S.A. 17:9A-20.4. Short title](17-9A-20.4.md) · 18 words
+- [N.J.S.A. 17:9A-20.5. Establishment of trust office](17-9A-20.5.md) · 259 words
+- [N.J.S.A. 17:9A-21. Termination of right to open, operate branch office; discontinuance](17-9A-21.md) · 389 words
+- [N.J.S.A. 17:9A-22. Changing location of office](17-9A-22.md) · 378 words
+- [N.J.S.A. 17:9A-23. Change of location from principal to branch office](17-9A-23.md) · 163 words
+- [N.J.S.A. 17:9A-23.1. Auxiliary offices](17-9A-23.1.md) · 59 words
+- [N.J.S.A. 17:9A-23.2. Auxiliary office, establishment, location](17-9A-23.2.md) · 133 words
+- [N.J.S.A. 17:9A-23.3. Business which may be transacted at auxiliary office](17-9A-23.3.md) · 60 words
+- [N.J.S.A. 17:9A-23.4. Business to be transacted with persons outside the structure](17-9A-23.4.md) · 31 words
+- [N.J.S.A. 17:9A-23.5. Property which may be used for auxiliary office; limitation on cost; parking facilities](17-9A-23.5.md) · 117 words
+- [N.J.S.A. 17:9A-23.6. Auxiliary office not deemed branch office](17-9A-23.6.md) · 74 words
+- [N.J.S.A. 17:9A-23.7. Certain powers of banks not affected](17-9A-23.7.md) · 128 words
+- [N.J.S.A. 17:9A-23.8. Distances, measurement for purposes of act](17-9A-23.8.md) · 50 words
+- [N.J.S.A. 17:9A-23.9. Establishment of branch offices on army, navy or air force installations](17-9A-23.9.md) · 32 words
+- [N.J.S.A. 17:9A-23.10. Investigation and hearing; requirements and conditions to approval of application](17-9A-23.10.md) · 107 words
+- [N.J.S.A. 17:9A-23.11. Branch offices, location, removal, interchange](17-9A-23.11.md) · 129 words
+- [N.J.S.A. 17:9A-23.12. Law applicable to branch offices on army, navy or air force installations](17-9A-23.12.md) · 40 words
+- [N.J.S.A. 17:9A-23.13. Bank defined](17-9A-23.13.md) · 26 words
+- [N.J.S.A. 17:9A-23.50. Definitions relative to emergency banking](17-9A-23.50.md) · 246 words
+- [N.J.S.A. 17:9A-23.51. Proclamation of emergency](17-9A-23.51.md) · 54 words
+- [N.J.S.A. 17:9A-23.52. Powers of officers](17-9A-23.52.md) · 173 words
+- [N.J.S.A. 17:9A-23.53. Notice to commissioner](17-9A-23.53.md) · 26 words
+- [N.J.S.A. 17:9A-23.54. Immunity from liability](17-9A-23.54.md) · 127 words
+- [N.J.S.A. 17:9A-23.55. Construction of act](17-9A-23.55.md) · 59 words
+- [N.J.S.A. 17:9A-23.56. Regulations of commissioner](17-9A-23.56.md) · 45 words
+- [N.J.S.A. 17:9A-23.57. Short title](17-9A-23.57.md) · 10 words
+- [N.J.S.A. 17:9A-24. Powers of banks and savings banks](17-9A-24.md) · 1,986 words
+- [N.J.S.A. 17:9A-24b1. Exercise of powers, rights, benefits, privileges](17-9A-24b1.md) · 248 words
+- [N.J.S.A. 17:9A-24.1. Definitions](17-9A-24.1.md) · 175 words
+- [N.J.S.A. 17:9A-24.2. Investment in bank service corporations](17-9A-24.2.md) · 119 words
+- [N.J.S.A. 17:9A-24.3. Performance of services rendered by bank service corporations](17-9A-24.3.md) · 30 words
+- [N.J.S.A. 17:9A-24.4. Regulations by commissioner; powers](17-9A-24.4.md) · 320 words
+- [N.J.S.A. 17:9A-24.5. Conduct of other business by bank service corporation prohibited](17-9A-24.5.md) · 18 words
+- [N.J.S.A. 17:9A-24.6. Receiving of bank services from other banking institution or other person](17-9A-24.6.md) · 41 words
+- [N.J.S.A. 17:9A-24.7. Investments in stock of clearing corporations by qualified banks](17-9A-24.7.md) · 197 words
+- [N.J.S.A. 17:9A-24.8. Powers conferred by act as in addition to other powers](17-9A-24.8.md) · 25 words
+- [N.J.S.A. 17:9A-24.9. Additional powers of banks and savings banks](17-9A-24.9.md) · 1,144 words
+- [N.J.S.A. 17:9A-24.10. "Loan"](17-9A-24.10.md) · 121 words
+- [N.J.S.A. 17:9A-24.11. Interest rate or other compensation](17-9A-24.11.md) · 88 words
+- [N.J.S.A. 17:9A-24.12. Additional investment authority of banks](17-9A-24.12.md) · 108 words
+- [N.J.S.A. 17:9A-24.13. Regulations](17-9A-24.13.md) · 69 words
+- [N.J.S.A. 17:9A-24.14. Bank loans authorized for business enterprises](17-9A-24.14.md) · 91 words
+- [N.J.S.A. 17:9A-25. Additional powers of banks](17-9A-25.md) · 857 words
+- [N.J.S.A. 17:9A-25.1. Banks; retirement benefits for officers and employees](17-9A-25.1.md) · 30 words
+- [N.J.S.A. 17:9A-25.2. Regulations authorizing loans not authorized by L.1948, c. 67; power of commissioner](17-9A-25.2.md) · 72 words
+- [N.J.S.A. 17:9A-25.3. Preservation of dual banking system](17-9A-25.3.md) · 61 words
+- [N.J.S.A. 17:9A-25.4. Banks defined](17-9A-25.4.md) · 21 words
+- [N.J.S.A. 17:9A-25.5. Additional powers of banks](17-9A-25.5.md) · 450 words
+- [N.J.S.A. 17:9A-26. Additional powers of savings banks](17-9A-26.md) · 997 words
+- [N.J.S.A. 17:9A-27. Effect of exercise of certain powers; disclosure of information by commissioner](17-9A-27.md) · 265 words
+- [N.J.S.A. 17:9A-27.2. Title insurance; safe deposit boxes; banks engaged in business before September 16, 1948](17-9A-27.2.md) · 93 words
+- [N.J.S.A. 17:9A-27.3. Definitions](17-9A-27.3.md) · 428 words
+- [N.J.S.A. 17:9A-27.4. Adoption of plan; scope of plan](17-9A-27.4.md) · 172 words
+- [N.J.S.A. 17:9A-27.5. Provisions of plans](17-9A-27.5.md) · 268 words
+- [N.J.S.A. 17:9A-27.6. Contributions](17-9A-27.6.md) · 55 words
+- [N.J.S.A. 17:9A-27.7. Alteration and rescission of plan](17-9A-27.7.md) · 224 words
+- [N.J.S.A. 17:9A-27.8. Methods of effecting plans](17-9A-27.8.md) · 255 words
+- [N.J.S.A. 17:9A-27.9. Eligibility for retirement benefits](17-9A-27.9.md) · 21 words
+- [N.J.S.A. 17:9A-27.10. Disposition of contributions of employee](17-9A-27.10.md) · 111 words
+- [N.J.S.A. 17:9A-27.11. Disposition of contributions of employer](17-9A-27.11.md) · 76 words
+- [N.J.S.A. 17:9A-27.12. Rights of creditors of bank](17-9A-27.12.md) · 23 words
+- [N.J.S.A. 17:9A-27.15. Determination of eligibility for retirement](17-9A-27.15.md) · 186 words
+- [N.J.S.A. 17:9A-27.16. Eligibility for retirement; permissive provisions](17-9A-27.16.md) · 125 words
+- [N.J.S.A. 17:9A-27.17. Disposition of plans of predecessor bank](17-9A-27.17.md) · 291 words
+- [N.J.S.A. 17:9A-27.18. Attachment and garnishment](17-9A-27.18.md) · 99 words
+- [N.J.S.A. 17:9A-27.19. Delegation of administration of plan](17-9A-27.19.md) · 25 words
+- [N.J.S.A. 17:9A-27.20. Continuance of payments](17-9A-27.20.md) · 42 words
+- [N.J.S.A. 17:9A-27.21. Continuance of prior plans](17-9A-27.21.md) · 76 words
+- [N.J.S.A. 17:9A-27.22. Approval of commissioner of adoption or alteration of plan](17-9A-27.22.md) · 158 words
+- [N.J.S.A. 17:9A-27.23. Additional powers](17-9A-27.23.md) · 144 words
+- [N.J.S.A. 17:9A-27.24. Retirement benefits not paid pursuant to plan](17-9A-27.24.md) · 145 words
+- [N.J.S.A. 17:9A-27.25. Powers of commissioner](17-9A-27.25.md) · 91 words
+- [N.J.S.A. 17:9A-27.26. Approval by commissioner](17-9A-27.26.md) · 96 words
+- [N.J.S.A. 17:9A-27.27. Short title](17-9A-27.27.md) · 18 words
+- [N.J.S.A. 17:9A-27.50. Stock option plan](17-9A-27.50.md) · 384 words
+- [N.J.S.A. 17:9A-27.51. Filing copy of plan and certificate of adoption and approval](17-9A-27.51.md) · 55 words
+- [N.J.S.A. 17:9A-27.52. Provision in certificate of incorporation for authorized but unissued shares of capital stock](17-9A-27.52.md) · 148 words
+- [N.J.S.A. 17:9A-27.53. Certificate of bank; findings of commissioner; approval](17-9A-27.53.md) · 317 words
+- [N.J.S.A. 17:9A-27.54. Short title](17-9A-27.54.md) · 15 words
+- [N.J.S.A. 17:9A-28. Agency and fiduciary powers](17-9A-28.md) · 474 words
+- [N.J.S.A. 17:9A-28.1. Broker-dealer as custodian](17-9A-28.1.md) · 177 words
+- [N.J.S.A. 17:9A-28.2. Purchase for trust accounts of bonds, notes, or other obligations](17-9A-28.2.md) · 287 words
+- [N.J.S.A. 17:9A-29. Appointment by court or officer of qualified bank as fiduciary](17-9A-29.md) · 510 words
+- [N.J.S.A. 17:9A-30. Security prerequisite to action as fiduciary](17-9A-30.md) · 156 words
+- [N.J.S.A. 17:9A-31. Security fund](17-9A-31.md) · 753 words
+- [N.J.S.A. 17:9A-32. Recourse to security fund](17-9A-32.md) · 94 words
+- [N.J.S.A. 17:9A-33. Transfer of investments heretofore deposited](17-9A-33.md) · 112 words
+- [N.J.S.A. 17:9A-34. Proof of qualification and security](17-9A-34.md) · 323 words
+- [N.J.S.A. 17:9A-35. Trust funds](17-9A-35.md) · 1,438 words
+- [N.J.S.A. 17:9A-36. Definitions](17-9A-36.md) · 280 words
+- [N.J.S.A. 17:9A-37. Participation in common trust fund](17-9A-37.md) · 302 words
+- [N.J.S.A. 17:9A-37.1. Single common trust fund](17-9A-37.1.md) · 284 words
+- [N.J.S.A. 17:9A-38. Effect of trust instruments](17-9A-38.md) · 207 words
+- [N.J.S.A. 17:9A-39. Cash balances](17-9A-39.md) · 32 words
+- [N.J.S.A. 17:9A-40. Participations; valuation; general provisions](17-9A-40.md) · 714 words
+- [N.J.S.A. 17:9A-41. Powers and obligations of banks](17-9A-41.md) · 79 words
+- [N.J.S.A. 17:9A-42. Compensation](17-9A-42.md) · 52 words
+- [N.J.S.A. 17:9A-43. Powers of commissioner](17-9A-43.md) · 61 words
+- [N.J.S.A. 17:9A-44. Taxability](17-9A-44.md) · 67 words
+- [N.J.S.A. 17:9A-45. Creditors' claims](17-9A-45.md) · 193 words
+- [N.J.S.A. 17:9A-46. Accounting](17-9A-46.md) · 115 words
+- [N.J.S.A. 17:9A-47. Members of Federal Reserve System](17-9A-47.md) · 44 words
+- [N.J.S.A. 17:9A-48. Nonmembers of Federal Reserve System](17-9A-48.md) · 227 words
+- [N.J.S.A. 17:9A-49. Definitions](17-9A-49.md) · 111 words
+- [N.J.S.A. 17:9A-50. Ascertainment of net profits](17-9A-50.md) · 452 words
+- [N.J.S.A. 17:9A-51. Transfers to surplus](17-9A-51.md) · 90 words
+- [N.J.S.A. 17:9A-52. Dividends on capital stock](17-9A-52.md) · 561 words
+- [N.J.S.A. 17:9A-53. Scope of article; definitions; interest](17-9A-53.md) · 864 words
+- [N.J.S.A. 17:9A-53.2. Definitions](17-9A-53.2.md) · 187 words
+- [N.J.S.A. 17:9A-53.3. Educational loans, authorization](17-9A-53.3.md) · 30 words
+- [N.J.S.A. 17:9A-53.4. Interest](17-9A-53.4.md) · 404 words
+- [N.J.S.A. 17:9A-53.5. Limitations on amount of educational loan](17-9A-53.5.md) · 86 words
+- [N.J.S.A. 17:9A-53.6. Limitation on duration of loan](17-9A-53.6.md) · 53 words
+- [N.J.S.A. 17:9A-53.7. Security; prohibition; endorsers or guarantors](17-9A-53.7.md) · 29 words
+- [N.J.S.A. 17:9A-53.8. Disbursement in more than one advance; principal amount of loan](17-9A-53.8.md) · 54 words
+- [N.J.S.A. 17:9A-53.9. Repayment; terms and conditions](17-9A-53.9.md) · 67 words
+- [N.J.S.A. 17:9A-53.10. Credit life and health insurance; authorization to provide](17-9A-53.10.md) · 150 words
+- [N.J.S.A. 17:9A-53.11. Loans or extension of credit not subject to act](17-9A-53.11.md) · 57 words
+- [N.J.S.A. 17:9A-54. Limitations and conditions](17-9A-54.md) · 998 words
+- [N.J.S.A. 17:9A-55. Permissible provisions and actions](17-9A-55.md) · 952 words
+- [N.J.S.A. 17:9A-56. Rebates on prepayment](17-9A-56.md) · 355 words
+- [N.J.S.A. 17:9A-57. Statement on instrument](17-9A-57.md) · 40 words
+- [N.J.S.A. 17:9A-58. Exempt transactions](17-9A-58.md) · 243 words
+- [N.J.S.A. 17:9A-59. Penalty for violations](17-9A-59.md) · 116 words
+- [N.J.S.A. 17:9A-59.1. Advance loans](17-9A-59.1.md) · 275 words
+- [N.J.S.A. 17:9A-59.2. Written contract; necessity; effective date; contents](17-9A-59.2.md) · 585 words
+- [N.J.S.A. 17:9A-59.3. Authorization as evidence of loan](17-9A-59.3.md) · 84 words
+- [N.J.S.A. 17:9A-59.4. Statement to borrower; contents](17-9A-59.4.md) · 689 words
+- [N.J.S.A. 17:9A-59.5. Periodic payments; amount; application](17-9A-59.5.md) · 195 words
+- [N.J.S.A. 17:9A-59.6. Interest rate; insurance premiums; credit cards; annual fee](17-9A-59.6.md) · 492 words
+- [N.J.S.A. 17:9A-59.7. Late charges](17-9A-59.7.md) · 195 words
+- [N.J.S.A. 17:9A-59.8. Service charges](17-9A-59.8.md) · 88 words
+- [N.J.S.A. 17:9A-59.10. Security](17-9A-59.10.md) · 66 words
+- [N.J.S.A. 17:9A-59.11. Limitation upon liability to bank on advance loans](17-9A-59.11.md) · 57 words
+- [N.J.S.A. 17:9A-59.12. Violation of limitations upon liability; penalty](17-9A-59.12.md) · 39 words
+- [N.J.S.A. 17:9A-59.13. Collection of excess interest rates or unlawful taking of security; penalty](17-9A-59.13.md) · 104 words
+- [N.J.S.A. 17:9A-59.14. Bank defined](17-9A-59.14.md) · 20 words
+- [N.J.S.A. 17:9A-59.15. Effective date](17-9A-59.15.md) · 15 words
+- [N.J.S.A. 17:9A-59.16. Guarantee of payment](17-9A-59.16.md) · 80 words
+- [N.J.S.A. 17:9A-59.17. Short title](17-9A-59.17.md) · 24 words
+- [N.J.S.A. 17:9A-59.25. Definitions](17-9A-59.25.md) · 707 words
+- [N.J.S.A. 17:9A-59.26. Authority to make small business loans; terms and conditions; reliance upon representations](17-9A-59.26.md) · 69 words
+- [N.J.S.A. 17:9A-59.27. Interest rate](17-9A-59.27.md) · 175 words
+- [N.J.S.A. 17:9A-59.28. Note; amount; installment payments; repayment in advance; refund](17-9A-59.28.md) · 313 words
+- [N.J.S.A. 17:9A-59.29. Limitation on loans](17-9A-59.29.md) · 88 words
+- [N.J.S.A. 17:9A-59.30. Security for payment; costs and insurance](17-9A-59.30.md) · 658 words
+- [N.J.S.A. 17:9A-59.31. Collection fee schedule](17-9A-59.31.md) · 58 words
+- [N.J.S.A. 17:9A-59.32. Acceleration of maturity](17-9A-59.32.md) · 400 words
+- [N.J.S.A. 17:9A-59.33. Unauthorized charges prohibited](17-9A-59.33.md) · 31 words
+- [N.J.S.A. 17:9A-59.34. Use of proceeds for repayment of other loan](17-9A-59.34.md) · 47 words
+- [N.J.S.A. 17:9A-59.35. Credit on precomputed interest charges; prepayment or acceleration; formula; prepayment on non-precomputed small business loan without penalty](17-9A-59.35.md) · 362 words
+- [N.J.S.A. 17:9A-59.36. Statement that loan was made pursuant to small business loan act required](17-9A-59.36.md) · 41 words
+- [N.J.S.A. 17:9A-59.37. Violation; penalty; civil action](17-9A-59.37.md) · 109 words
+- [N.J.S.A. 17:9A-59.38. Application of act](17-9A-59.38.md) · 57 words
+- [N.J.S.A. 17:9A-59.39. Short title](17-9A-59.39.md) · 15 words
+- [N.J.S.A. 17:9A-59.40. Loan to depositor in amount of and guaranteed by deposit](17-9A-59.40.md) · 102 words
+- [N.J.S.A. 17:9A-60. Definitions](17-9A-60.md) · 322 words
+- [N.J.S.A. 17:9A-61. Unlimited liability](17-9A-61.md) · 338 words
+- [N.J.S.A. 17:9A-62. Limitations on liability](17-9A-62.md) · 825 words
+- [N.J.S.A. 17:9A-63. Exempt transactions](17-9A-63.md) · 275 words
+- [N.J.S.A. 17:9A-63.1. Excess charge](17-9A-63.1.md) · 129 words
+- [N.J.S.A. 17:9A-64.1. Origination, acquisition of mortgage loans by bank, savings bank](17-9A-64.1.md) · 112 words
+- [N.J.S.A. 17:9A-70.1. Definitions](17-9A-70.1.md) · 68 words
+- [N.J.S.A. 17:9A-70.2. Credit insurance on borrower](17-9A-70.2.md) · 247 words
+- [N.J.S.A. 17:9A-71. Definitions](17-9A-71.md) · 485 words
+- [N.J.S.A. 17:9A-71.1. Compliance of bank, savings bank with liability of directors, officers](17-9A-71.1.md) · 48 words
+- [N.J.S.A. 17:9A-72. Prerequisites to incurring liability; amounts](17-9A-72.md) · 527 words
+- [N.J.S.A. 17:9A-73. Overdrafts](17-9A-73.md) · 54 words
+- [N.J.S.A. 17:9A-74. Exempt transactions](17-9A-74.md) · 262 words
+- [N.J.S.A. 17:9A-75. Violations; penalties; liability](17-9A-75.md) · 297 words
+- [N.J.S.A. 17:9A-76. By-laws; adoption](17-9A-76.md) · 83 words
+- [N.J.S.A. 17:9A-77. By-laws; limitations on powers of directors](17-9A-77.md) · 70 words
+- [N.J.S.A. 17:9A-78. By-laws; amendments; repeal; notice](17-9A-78.md) · 114 words
+- [N.J.S.A. 17:9A-79. Annual meetings; notice](17-9A-79.md) · 290 words
+- [N.J.S.A. 17:9A-79.1. Written consents](17-9A-79.1.md) · 161 words
+- [N.J.S.A. 17:9A-80. Special meetings; call](17-9A-80.md) · 124 words
+- [N.J.S.A. 17:9A-81. Stockholders' meetings; notice](17-9A-81.md) · 116 words
+- [N.J.S.A. 17:9A-82. Special meetings; failure to issue call; action by commissioner](17-9A-82.md) · 74 words
+- [N.J.S.A. 17:9A-83. Place and hour of meeting; adjournments](17-9A-83.md) · 391 words
+- [N.J.S.A. 17:9A-84. List of stockholders](17-9A-84.md) · 180 words
+- [N.J.S.A. 17:9A-85. Voting of treasury stock](17-9A-85.md) · 76 words
+- [N.J.S.A. 17:9A-86. Voting of stock subject to pledge](17-9A-86.md) · 97 words
+- [N.J.S.A. 17:9A-87. Voting of stock held by a corporation](17-9A-87.md) · 53 words
+- [N.J.S.A. 17:9A-88. Voting of stock held by joint tenants or tenants in common](17-9A-88.md) · 184 words
+- [N.J.S.A. 17:9A-89. Voting stock held by fiduciaries](17-9A-89.md) · 226 words
+- [N.J.S.A. 17:9A-90. Voting in person or by proxy](17-9A-90.md) · 315 words
+- [N.J.S.A. 17:9A-90.1. Voting trusts](17-9A-90.1.md) · 86 words
+- [N.J.S.A. 17:9A-91. Quorum](17-9A-91.md) · 100 words
+- [N.J.S.A. 17:9A-92. Judges of election](17-9A-92.md) · 364 words
+- [N.J.S.A. 17:9A-93. Presiding officer and secretary of meeting](17-9A-93.md) · 72 words
+- [N.J.S.A. 17:9A-94. Capital stock; voting rights](17-9A-94.md) · 66 words
+- [N.J.S.A. 17:9A-95. Summary review of elections by Superior Court](17-9A-95.md) · 93 words
+- [N.J.S.A. 17:9A-96. Record date](17-9A-96.md) · 343 words
+- [N.J.S.A. 17:9A-97. Inspection of books and records](17-9A-97.md) · 807 words
+- [N.J.S.A. 17:9A-98. Stock certificates; transfers of stock; facsimile signatures](17-9A-98.md) · 199 words
+- [N.J.S.A. 17:9A-99. Preemptive rights of stockholders to purchase new stock](17-9A-99.md) · 323 words
+- [N.J.S.A. 17:9A-100. Liability of stockholders](17-9A-100.md) · 104 words
+- [N.J.S.A. 17:9A-101. Directors; number; method of determination](17-9A-101.md) · 108 words
+- [N.J.S.A. 17:9A-102. Directors; classification; election; vacancies; tenure](17-9A-102.md) · 434 words
+- [N.J.S.A. 17:9A-103. Directors; stock ownership, oath](17-9A-103.md) · 225 words
+- [N.J.S.A. 17:9A-104. Directors; disqualification](17-9A-104.md) · 70 words
+- [N.J.S.A. 17:9A-105. Directors; quorum; actions](17-9A-105.md) · 222 words
+- [N.J.S.A. 17:9A-106. Directors; compensation](17-9A-106.md) · 19 words
+- [N.J.S.A. 17:9A-107. Chairman of board of directors](17-9A-107.md) · 30 words
+- [N.J.S.A. 17:9A-108. Directors; executive committee](17-9A-108.md) · 329 words
+- [N.J.S.A. 17:9A-109. Directors; qualified bank; trust committee](17-9A-109.md) · 479 words
+- [N.J.S.A. 17:9A-110. Directors; other committees](17-9A-110.md) · 157 words
+- [N.J.S.A. 17:9A-111. Officers; election; appointment; limitation](17-9A-111.md) · 179 words
+- [N.J.S.A. 17:9A-112. Officers; tenure; removal](17-9A-112.md) · 55 words
+- [N.J.S.A. 17:9A-113. Officers; vacancies](17-9A-113.md) · 13 words
+- [N.J.S.A. 17:9A-115. Bonding of directors, officers, employees; temporary waiver](17-9A-115.md) · 264 words
+- [N.J.S.A. 17:9A-116. Nature of amendments](17-9A-116.md) · 135 words
+- [N.J.S.A. 17:9A-117. Procedure for amending certificate of incorporation](17-9A-117.md) · 185 words
+- [N.J.S.A. 17:9A-117.1. Restated certificates](17-9A-117.1.md) · 332 words
+- [N.J.S.A. 17:9A-118. Consolidation of amendments](17-9A-118.md) · 130 words
+- [N.J.S.A. 17:9A-119. Increase in capital stock](17-9A-119.md) · 154 words
+- [N.J.S.A. 17:9A-120. Assumption of fiduciary powers](17-9A-120.md) · 202 words
+- [N.J.S.A. 17:9A-121. Decrease of capital stock](17-9A-121.md) · 174 words
+- [N.J.S.A. 17:9A-122. Limitations](17-9A-122.md) · 115 words
+- [N.J.S.A. 17:9A-123. Certificate as evidence](17-9A-123.md) · 25 words
+- [N.J.S.A. 17:9A-124. Issuance](17-9A-124.md) · 83 words
+- [N.J.S.A. 17:9A-125. Certificates of incorporation and of amendment and merger agreements; provisions](17-9A-125.md) · 430 words
+- [N.J.S.A. 17:9A-126. Priorities; preferences; rights; limitations](17-9A-126.md) · 369 words
+- [N.J.S.A. 17:9A-127. Dividends](17-9A-127.md) · 73 words
+- [N.J.S.A. 17:9A-128. Priority on dissolution](17-9A-128.md) · 48 words
+- [N.J.S.A. 17:9A-129. Consideration for preferred stock](17-9A-129.md) · 23 words
+- [N.J.S.A. 17:9A-130. Retirement or conversion](17-9A-130.md) · 44 words
+- [N.J.S.A. 17:9A-131. Application of article; limitation](17-9A-131.md) · 40 words
+- [N.J.S.A. 17:9A-131.1. Borrowing money to retire preferred stock](17-9A-131.1.md) · 151 words
+- [N.J.S.A. 17:9A-131.2. Debentures or capital notes](17-9A-131.2.md) · 158 words
+- [N.J.S.A. 17:9A-131.3. Borrowing to be pursuant to act only](17-9A-131.3.md) · 17 words
+- [N.J.S.A. 17:9A-131.20. Definitions](17-9A-131.20.md) · 114 words
+- [N.J.S.A. 17:9A-131.21. Issuance of convertible or nonconvertible capital notes by banks](17-9A-131.21.md) · 19 words
+- [N.J.S.A. 17:9A-131.22. Capital notes issued for cash; limitation on conversion of convertible capital notes](17-9A-131.22.md) · 56 words
+- [N.J.S.A. 17:9A-131.23. Unsecured indebtedness; claims subordinate to depositors and creditors; liquidation](17-9A-131.23.md) · 68 words
+- [N.J.S.A. 17:9A-131.24. Nonconvertible capital notes; issuance pursuant to resolution](17-9A-131.24.md) · 22 words
+- [N.J.S.A. 17:9A-131.25. Convertible capital notes; issuance pursuant to amendment of certificate of incorporation of issuing bank](17-9A-131.25.md) · 78 words
+- [N.J.S.A. 17:9A-131.26. Sale of convertible capital notes](17-9A-131.26.md) · 133 words
+- [N.J.S.A. 17:9A-131.27. Certificate stating amount of capital notes converted; filing](17-9A-131.27.md) · 68 words
+- [N.J.S.A. 17:9A-131.28. Approval of issuance of capital notes by commissioner](17-9A-131.28.md) · 264 words
+- [N.J.S.A. 17:9A-131.29. Inclusion of amount owing on capital notes in bank's capital funds](17-9A-131.29.md) · 107 words
+- [N.J.S.A. 17:9A-131.30. Issuance of capital notes, debentures](17-9A-131.30.md) · 70 words
+- [N.J.S.A. 17:9A-131.31. Application of act](17-9A-131.31.md) · 189 words
+- [N.J.S.A. 17:9A-131.32. Review](17-9A-131.32.md) · 30 words
+- [N.J.S.A. 17:9A-131.33. Repeal in part](17-9A-131.33.md) · 26 words
+- [N.J.S.A. 17:9A-132. Definitions](17-9A-132.md) · 203 words
+- [N.J.S.A. 17:9A-133. What banks may merge; means of effectuation of merger](17-9A-133.md) · 199 words
+- [N.J.S.A. 17:9A-133.1. Interstate merger transactions](17-9A-133.1.md) · 434 words
+- [N.J.S.A. 17:9A-134. Merger agreement; authorization; contents](17-9A-134.md) · 442 words
+- [N.J.S.A. 17:9A-135. Capital requirements](17-9A-135.md) · 190 words
+- [N.J.S.A. 17:9A-136. Approval of agreement by commissioner; review](17-9A-136.md) · 147 words
+- [N.J.S.A. 17:9A-137. Submission of agreement to stockholders; filing](17-9A-137.md) · 148 words
+- [N.J.S.A. 17:9A-138. Merger agreement as evidence](17-9A-138.md) · 106 words
+- [N.J.S.A. 17:9A-139. Corporate existence; offices; rights and obligations](17-9A-139.md) · 224 words
+- [N.J.S.A. 17:9A-140. Rights of dissenting stockholders; settlement by agreement](17-9A-140.md) · 286 words
+- [N.J.S.A. 17:9A-141. Appointment of appraisers](17-9A-141.md) · 169 words
+- [N.J.S.A. 17:9A-142. Duties of appraisers; report; objections; compensation; vacancies](17-9A-142.md) · 331 words
+- [N.J.S.A. 17:9A-143. Assignment of stock to bank](17-9A-143.md) · 26 words
+- [N.J.S.A. 17:9A-144. Effect of stockholder's failure to act](17-9A-144.md) · 45 words
+- [N.J.S.A. 17:9A-145. Obligation of bank to pay stockholder](17-9A-145.md) · 47 words
+- [N.J.S.A. 17:9A-146. Action to enjoin merger](17-9A-146.md) · 96 words
+- [N.J.S.A. 17:9A-147. Issuance of new stock certificates](17-9A-147.md) · 157 words
+- [N.J.S.A. 17:9A-148. "Applicable federal law" defined; merger, consolidation of banks, national banking associations](17-9A-148.md) · 983 words
+- [N.J.S.A. 17:9A-149. Prerequisites to conversion; definition of "applicable Federal law"](17-9A-149.md) · 155 words
+- [N.J.S.A. 17:9A-150. Procedure](17-9A-150.md) · 242 words
+- [N.J.S.A. 17:9A-151. Capital stock and surplus](17-9A-151.md) · 79 words
+- [N.J.S.A. 17:9A-152. Effect of conversion](17-9A-152.md) · 141 words
+- [N.J.S.A. 17:9A-153. Rights of dissenting stockholders](17-9A-153.md) · 73 words
+- [N.J.S.A. 17:9A-154. Issuance of stock](17-9A-154.md) · 123 words
+- [N.J.S.A. 17:9A-154.1. Conversion without approval of state officials; certificate required](17-9A-154.1.md) · 276 words
+- [N.J.S.A. 17:9A-155. Procedure](17-9A-155.md) · 193 words
+- [N.J.S.A. 17:9A-156. Effect](17-9A-156.md) · 63 words
+- [N.J.S.A. 17:9A-157. Application of article](17-9A-157.md) · 51 words
+- [N.J.S.A. 17:9A-158. Who may propose plan; approval or disapproval by commissioner](17-9A-158.md) · 174 words
+- [N.J.S.A. 17:9A-159. Action for approval of plan](17-9A-159.md) · 88 words
+- [N.J.S.A. 17:9A-160. Jurisdiction of Superior Court](17-9A-160.md) · 101 words
+- [N.J.S.A. 17:9A-161. Provisions of plan of reorganization](17-9A-161.md) · 382 words
+- [N.J.S.A. 17:9A-162. Approval of plan by the court](17-9A-162.md) · 124 words
+- [N.J.S.A. 17:9A-163. Transmittal of plan and court approval to creditors and stockholders](17-9A-163.md) · 121 words
+- [N.J.S.A. 17:9A-164. Acceptance or rejection of plan](17-9A-164.md) · 432 words
+- [N.J.S.A. 17:9A-165. Provision for classes of creditors or stockholders not bound by plan](17-9A-165.md) · 305 words
+- [N.J.S.A. 17:9A-166. Confirmation of plan](17-9A-166.md) · 94 words
+- [N.J.S.A. 17:9A-167. Allowances for services, costs and expenses](17-9A-167.md) · 103 words
+- [N.J.S.A. 17:9A-168. Consummation of plan](17-9A-168.md) · 306 words
+- [N.J.S.A. 17:9A-169. Amendment of certificate of incorporation](17-9A-169.md) · 212 words
+- [N.J.S.A. 17:9A-170. Modification of plan](17-9A-170.md) · 135 words
+- [N.J.S.A. 17:9A-171. Effect of reorganization upon claims and property](17-9A-171.md) · 76 words
+- [N.J.S.A. 17:9A-173. Limitation on actions](17-9A-173.md) · 42 words
+- [N.J.S.A. 17:9A-174. Application of article](17-9A-174.md) · 106 words
+- [N.J.S.A. 17:9A-175. Federal, State, county and municipal securities](17-9A-175.md) · 883 words
+- [N.J.S.A. 17:9A-175.1. Obligations of Canadian government, provinces or cities](17-9A-175.1.md) · 309 words
+- [N.J.S.A. 17:9A-175.2. Definitions](17-9A-175.2.md) · 372 words
+- [N.J.S.A. 17:9A-175.3. Revenue bonds of governmental unit payable from revenues of utility operated by unit](17-9A-175.3.md) · 418 words
+- [N.J.S.A. 17:9A-175.4. Restriction on investment by savings banks](17-9A-175.4.md) · 129 words
+- [N.J.S.A. 17:9A-175.5. Construction of act](17-9A-175.5.md) · 42 words
+- [N.J.S.A. 17:9A-177. Railroad bonds](17-9A-177.md) · 1,256 words
+- [N.J.S.A. 17:9A-178. Public utility bonds and debentures](17-9A-178.md) · 1,573 words
+- [N.J.S.A. 17:9A-179. Equipment obligations](17-9A-179.md) · 209 words
+- [N.J.S.A. 17:9A-179.1. Limitations on investments in railroad obligations](17-9A-179.1.md) · 272 words
+- [N.J.S.A. 17:9A-180. Industrial obligations](17-9A-180.md) · 670 words
+- [N.J.S.A. 17:9A-180.1. Corporate interest bearing securities not otherwise eligible](17-9A-180.1.md) · 99 words
+- [N.J.S.A. 17:9A-180.2. Limitations on investments in such corporate interest bearing securities](17-9A-180.2.md) · 79 words
+- [N.J.S.A. 17:9A-180.3. Additional limitation on investments in such corporate interest bearing securities](17-9A-180.3.md) · 93 words
+- [N.J.S.A. 17:9A-180.3a. Transfer of securities to other classes becoming eligible for investment; determination of limitations](17-9A-180.3a.md) · 109 words
+- [N.J.S.A. 17:9A-180.4. Classes of investments for fiduciaries or others not enlarged](17-9A-180.4.md) · 42 words
+- [N.J.S.A. 17:9A-180.5. Investment in corporate stock](17-9A-180.5.md) · 824 words
+- [N.J.S.A. 17:9A-180.6. Limitation on investment in corporate stock; exemptions](17-9A-180.6.md) · 108 words
+- [N.J.S.A. 17:9A-180.7. Investment in stocks limited to certain percentage of surplus](17-9A-180.7.md) · 42 words
+- [N.J.S.A. 17:9A-180.8. Regulations regarding investments in stocks](17-9A-180.8.md) · 24 words
+- [N.J.S.A. 17:9A-180.9. "Surplus" defined](17-9A-180.9.md) · 56 words
+- [N.J.S.A. 17:9A-180.10. Legal investments for fiduciaries and others not enlarged](17-9A-180.10.md) · 42 words
+- [N.J.S.A. 17:9A-180.11. Investments in debentures of New York trust companies](17-9A-180.11.md) · 118 words
+- [N.J.S.A. 17:9A-182. Loans on collateral security](17-9A-182.md) · 311 words
+- [N.J.S.A. 17:9A-182.1. Regulations authorizing certain loans and investments; powers of commissioner](17-9A-182.1.md) · 78 words
+- [N.J.S.A. 17:9A-182.2. Objective of regulations](17-9A-182.2.md) · 60 words
+- [N.J.S.A. 17:9A-182.3. Investment in specified investment securities not otherwise authorized; regulations](17-9A-182.3.md) · 83 words
+- [N.J.S.A. 17:9A-183. Legality of investments; retention of investments](17-9A-183.md) · 197 words
+- [N.J.S.A. 17:9A-184. Deposits; maximum and minimum amounts](17-9A-184.md) · 272 words
+- [N.J.S.A. 17:9A-185. Payment to depositors; regulations](17-9A-185.md) · 119 words
+- [N.J.S.A. 17:9A-186. Interest and dividends](17-9A-186.md) · 510 words
+- [N.J.S.A. 17:9A-187. Reserve balances](17-9A-187.md) · 276 words
+- [N.J.S.A. 17:9A-188. Board of managers; number; qualifications; oath](17-9A-188.md) · 838 words
+- [N.J.S.A. 17:9A-189. Board of managers; change in number](17-9A-189.md) · 124 words
+- [N.J.S.A. 17:9A-190. By-laws; chairman of the board; committees](17-9A-190.md) · 192 words
+- [N.J.S.A. 17:9A-191. Officers; tenure](17-9A-191.md) · 70 words
+- [N.J.S.A. 17:9A-192. Officers and managers; removal](17-9A-192.md) · 59 words
+- [N.J.S.A. 17:9A-193. Officers and managers; compensation](17-9A-193.md) · 83 words
+- [N.J.S.A. 17:9A-194. Officers and managers; bonding](17-9A-194.md) · 50 words
+- [N.J.S.A. 17:9A-195. Officers and managers; permitted loans](17-9A-195.md) · 106 words
+- [N.J.S.A. 17:9A-196. Retirement benefits for officers and employees](17-9A-196.md) · 31 words
+- [N.J.S.A. 17:9A-197. Amendments to certificate of incorporation; objects](17-9A-197.md) · 92 words
+- [N.J.S.A. 17:9A-197.1. Savings bank official immunity](17-9A-197.1.md) · 215 words
+- [N.J.S.A. 17:9A-198. Amendment procedure](17-9A-198.md) · 360 words
+- [N.J.S.A. 17:9A-199. What savings banks may merge](17-9A-199.md) · 26 words
+- [N.J.S.A. 17:9A-200. Merger agreement; authorization](17-9A-200.md) · 74 words
+- [N.J.S.A. 17:9A-201. Adjustment of interests of depositors](17-9A-201.md) · 101 words
+- [N.J.S.A. 17:9A-202. Surplus requirements](17-9A-202.md) · 95 words
+- [N.J.S.A. 17:9A-203. Approval of agreement by commissioner; review](17-9A-203.md) · 27 words
+- [N.J.S.A. 17:9A-204. Publication of notice of merger agreement; filing](17-9A-204.md) · 104 words
+- [N.J.S.A. 17:9A-205. Corporate existence; offices; rights and obligations](17-9A-205.md) · 230 words
+- [N.J.S.A. 17:9A-206. Certified copy of agreement; use as evidence; recording](17-9A-206.md) · 108 words
+- [N.J.S.A. 17:9A-207. Dissolution; procedure](17-9A-207.md) · 320 words
+- [N.J.S.A. 17:9A-208. Surplus; determination by savings bank](17-9A-208.md) · 534 words
+- [N.J.S.A. 17:9A-209. Use of capital stock or surplus](17-9A-209.md) · 63 words
+- [N.J.S.A. 17:9A-210. Write-up of assets; changes in reserves](17-9A-210.md) · 112 words
+- [N.J.S.A. 17:9A-211. Liability secured by own stock](17-9A-211.md) · 45 words
+- [N.J.S.A. 17:9A-212. Acquisition of own stock](17-9A-212.md) · 343 words
+- [N.J.S.A. 17:9A-213. Limitations on exercise of powers](17-9A-213.md) · 992 words
+- [N.J.S.A. 17:9A-213.1. Limitation on powers of banks, savings banks](17-9A-213.1.md) · 52 words
+- [N.J.S.A. 17:9A-213.2. Violations of law, regulation by qualified corporation; penalty](17-9A-213.2.md) · 112 words
+- [N.J.S.A. 17:9A-214. Violations; penalty](17-9A-214.md) · 26 words
+- [N.J.S.A. 17:9A-215. Minors' deposit accounts](17-9A-215.md) · 102 words
+- [N.J.S.A. 17:9A-219. Cofiduciaries' deposit accounts](17-9A-219.md) · 81 words
+- [N.J.S.A. 17:9A-221. Authority of depositor's agent to indorse and deposit instruments after death or incompetency of the depositor](17-9A-221.md) · 79 words
+- [N.J.S.A. 17:9A-222. Deposits of interstate bodies](17-9A-222.md) · 104 words
+- [N.J.S.A. 17:9A-223. Adverse claim to deposits](17-9A-223.md) · 206 words
+- [N.J.S.A. 17:9A-224. Postponement of deposit payments by commissioner](17-9A-224.md) · 182 words
+- [N.J.S.A. 17:9A-224.1. Savings account promotions conducted by bank](17-9A-224.1.md) · 190 words
+- [N.J.S.A. 17:9A-229.6. Notice of death of resident depositor; fee or service charge](17-9A-229.6.md) · 99 words
+- [N.J.S.A. 17:9A-247. Banking records](17-9A-247.md) · 241 words
+- [N.J.S.A. 17:9A-248. Fiduciary and agency records](17-9A-248.md) · 119 words
+- [N.J.S.A. 17:9A-250. Action against directors, managers, officers or employees; indemnification](17-9A-250.md) · 1,755 words
+- [N.J.S.A. 17:9A-251. Perpetual existence for banks and savings banks heretofore or hereafter organized](17-9A-251.md) · 37 words
+- [N.J.S.A. 17:9A-252. Definitions](17-9A-252.md) · 54 words
+- [N.J.S.A. 17:9A-253. Examinations of a bank by a public accountant or other qualified person](17-9A-253.md) · 249 words
+- [N.J.S.A. 17:9A-254. Report on examination; statement by directors; filing](17-9A-254.md) · 197 words
+- [N.J.S.A. 17:9A-255. Extensions of time by commissioner](17-9A-255.md) · 91 words
+- [N.J.S.A. 17:9A-256. Reports to commissioner; violations, penalties](17-9A-256.md) · 319 words
+- [N.J.S.A. 17:9A-258. Report of assets, liability; availability](17-9A-258.md) · 44 words
+- [N.J.S.A. 17:9A-260. Examination of banks by commissioner](17-9A-260.md) · 299 words
+- [N.J.S.A. 17:9A-261. Enforcement of subpoena](17-9A-261.md) · 57 words
+- [N.J.S.A. 17:9A-262. False testimony; perjury](17-9A-262.md) · 37 words
+- [N.J.S.A. 17:9A-263. Immunity of person testifying](17-9A-263.md) · 79 words
+- [N.J.S.A. 17:9A-264. Examinations confidential; subpoenas](17-9A-264.md) · 233 words
+- [N.J.S.A. 17:9A-265. Valuations of assets by commissioner](17-9A-265.md) · 251 words
+- [N.J.S.A. 17:9A-266. Definitions](17-9A-266.md) · 76 words
+- [N.J.S.A. 17:9A-267. Commissioner's powers on ultra vires, unlawful and unsafe practices; review](17-9A-267.md) · 139 words
+- [N.J.S.A. 17:9A-268. Penalty for failure to comply with commissioner's order](17-9A-268.md) · 152 words
+- [N.J.S.A. 17:9A-269. Possession by the commissioner; causes; purposes; return](17-9A-269.md) · 309 words
+- [N.J.S.A. 17:9A-271. Effect of possession by commissioner on liens; possession as a stay](17-9A-271.md) · 228 words
+- [N.J.S.A. 17:9A-272. Powers of commissioner](17-9A-272.md) · 844 words
+- [N.J.S.A. 17:9A-273. Jurisdiction of Superior Court](17-9A-273.md) · 90 words
+- [N.J.S.A. 17:9A-274. Proceeds of liquidation; deposits; preference](17-9A-274.md) · 86 words
+- [N.J.S.A. 17:9A-275. Employees and assistants of commissioner; counsel](17-9A-275.md) · 203 words
+- [N.J.S.A. 17:9A-276. Compensation of employees, assistants, and counsel](17-9A-276.md) · 75 words
+- [N.J.S.A. 17:9A-277. Accounting by commissioner; notice to creditors](17-9A-277.md) · 159 words
+- [N.J.S.A. 17:9A-279. Judgment on accounting](17-9A-279.md) · 35 words
+- [N.J.S.A. 17:9A-280. Notice to creditors to present claims; publication; claims barred](17-9A-280.md) · 235 words
+- [N.J.S.A. 17:9A-281. Verification of deposit balances](17-9A-281.md) · 156 words
+- [N.J.S.A. 17:9A-282. Rejection of claims by commissioner; actions](17-9A-282.md) · 133 words
+- [N.J.S.A. 17:9A-283. Objections to allowance of claims by commissioner](17-9A-283.md) · 66 words
+- [N.J.S.A. 17:9A-284. Distribution](17-9A-284.md) · 256 words
+- [N.J.S.A. 17:9A-285. Corporate dissolution](17-9A-285.md) · 48 words
+- [N.J.S.A. 17:9A-286. Unclaimed funds; publication; disposition](17-9A-286.md) · 273 words
+- [N.J.S.A. 17:9A-287. Unclaimed funds held under prior law](17-9A-287.md) · 54 words
+- [N.J.S.A. 17:9A-288. Unclaimed funds; costs](17-9A-288.md) · 30 words
+- [N.J.S.A. 17:9A-289. Unclaimed funds; escheat](17-9A-289.md) · 45 words
+- [N.J.S.A. 17:9A-290. Demand by commissioner for removal of property and contents of safe deposit boxes](17-9A-290.md) · 349 words
+- [N.J.S.A. 17:9A-291. Inventory and storage of property not removed](17-9A-291.md) · 353 words
+- [N.J.S.A. 17:9A-292. Delivery of property to claimants](17-9A-292.md) · 124 words
+- [N.J.S.A. 17:9A-293. Sale of unclaimed property](17-9A-293.md) · 90 words
+- [N.J.S.A. 17:9A-294. Notice of auction](17-9A-294.md) · 124 words
+- [N.J.S.A. 17:9A-295. Disposition of unsold property](17-9A-295.md) · 84 words
+- [N.J.S.A. 17:9A-296. Liability of third person](17-9A-296.md) · 68 words
+- [N.J.S.A. 17:9A-297. Other remedies](17-9A-297.md) · 106 words
+- [N.J.S.A. 17:9A-298. Application of article to property held under prior law](17-9A-298.md) · 158 words
+- [N.J.S.A. 17:9A-299. Determination whether commissioner or agent shall wind up affairs](17-9A-299.md) · 161 words
+- [N.J.S.A. 17:9A-300. Election of agents; powers; vacancies](17-9A-300.md) · 261 words
+- [N.J.S.A. 17:9A-301. Continuance of liquidation by commissioner](17-9A-301.md) · 66 words
+- [N.J.S.A. 17:9A-302. Liability of commissioner](17-9A-302.md) · 41 words
+- [N.J.S.A. 17:9A-303. Refusal or failure of commissioner to take possession; jurisdiction of the Superior Court; appointment of receiver](17-9A-303.md) · 313 words
+- [N.J.S.A. 17:9A-304. Acceptance of loans from federal government](17-9A-304.md) · 80 words
+- [N.J.S.A. 17:9A-305. Continuance of banking advisory board](17-9A-305.md) · 20 words
+- [N.J.S.A. 17:9A-306. Members; qualifications](17-9A-306.md) · 206 words
+- [N.J.S.A. 17:9A-307. Term of office; removal; vacancies](17-9A-307.md) · 118 words
+- [N.J.S.A. 17:9A-308. Expenses of members](17-9A-308.md) · 46 words
+- [N.J.S.A. 17:9A-309. Meetings; quorum](17-9A-309.md) · 143 words
+- [N.J.S.A. 17:9A-310. Secretary; appointment, qualifications and duties](17-9A-310.md) · 51 words
+- [N.J.S.A. 17:9A-311. Powers of the banking advisory board](17-9A-311.md) · 238 words
+- [N.J.S.A. 17:9A-312. Access to departmental records; information confidential](17-9A-312.md) · 54 words
+- [N.J.S.A. 17:9A-313. Liability of members](17-9A-313.md) · 29 words
+- [N.J.S.A. 17:9A-314. Report to Governor](17-9A-314.md) · 29 words
+- [N.J.S.A. 17:9A-316. Limitations on transaction of business by foreign banks in this State](17-9A-316.md) · 709 words
+- [N.J.S.A. 17:9A-316.1. Merger or consolidation, foreign bank acting as fiduciary as successor to party to](17-9A-316.1.md) · 362 words
+- [N.J.S.A. 17:9A-316.2. Validation of fiduciary acts by foreign banks resulting from merger or consolidation](17-9A-316.2.md) · 85 words
+- [N.J.S.A. 17:9A-316.3. Investment in common trust funds by foreign bank under certain circumstances](17-9A-316.3.md) · 199 words
+- [N.J.S.A. 17:9A-317. Qualification of foreign bank as fiduciary](17-9A-317.md) · 66 words
+- [N.J.S.A. 17:9A-318. Application for certificate of authority](17-9A-318.md) · 346 words
+- [N.J.S.A. 17:9A-319. Issuance, denial of certificate of authority](17-9A-319.md) · 157 words
+- [N.J.S.A. 17:9A-322. Certificate of authority to continue in force](17-9A-322.md) · 93 words
+- [N.J.S.A. 17:9A-325. Additional statements by and examinations of foreign banks](17-9A-325.md) · 204 words
+- [N.J.S.A. 17:9A-326. Certificate of authority; revocation](17-9A-326.md) · 242 words
+- [N.J.S.A. 17:9A-327. Procedure on revocation](17-9A-327.md) · 74 words
+- [N.J.S.A. 17:9A-328. Review of commissioner's refusal to issue a certificate or his revocation of a certificate](17-9A-328.md) · 169 words
+- [N.J.S.A. 17:9A-329. Surrender of certificate of authority](17-9A-329.md) · 198 words
+- [N.J.S.A. 17:9A-330. Violations; disabilities; penalties](17-9A-330.md) · 71 words
+- [N.J.S.A. 17:9A-331. Exempt transactions](17-9A-331.md) · 252 words
+- [N.J.S.A. 17:9A-332. Sale of real property by foreign banks in the possession of an administrative or court officer](17-9A-332.md) · 160 words
+- [N.J.S.A. 17:9A-333. Department of Banking fees](17-9A-333.md) · 475 words
+- [N.J.S.A. 17:9A-334. Fees payable by foreign banks](17-9A-334.md) · 202 words
+- [N.J.S.A. 17:9A-335. Costs of examination of a bank, savings bank or foreign bank](17-9A-335.md) · 72 words
+- [N.J.S.A. 17:9A-336. Repeal of prior law](17-9A-336.md) · 240 words
+- [N.J.S.A. 17:9A-337. Reference to Revised Statutes and New Jersey Statutes](17-9A-337.md) · 56 words
+- [N.J.S.A. 17:9A-338. Applicability of Title 14A of the New Jersey Statutes](17-9A-338.md) · 35 words
+- [N.J.S.A. 17:9A-339. Prior lawful acts not affected](17-9A-339.md) · 39 words
+- [N.J.S.A. 17:9A-340. Separability of provisions](17-9A-340.md) · 32 words
+- [N.J.S.A. 17:9A-341. Headnotes not part of act](17-9A-341.md) · 27 words
+- [N.J.S.A. 17:9A-342. Short title](17-9A-342.md) · 12 words
+- [N.J.S.A. 17:9A-343. Effective date of act](17-9A-343.md) · 9 words
+- [N.J.S.A. 17:9A-355. Definitions](17-9A-355.md) · 298 words
+- [N.J.S.A. 17:9A-356. Bank shares; acquisition by corporations](17-9A-356.md) · 159 words
+- [N.J.S.A. 17:9A-357. Plan of acquisition](17-9A-357.md) · 306 words
+- [N.J.S.A. 17:9A-358. Approval of plan of acquisition by commissioner; review](17-9A-358.md) · 138 words
+- [N.J.S.A. 17:9A-359. Submission of plan to stockholders; filing](17-9A-359.md) · 188 words
+- [N.J.S.A. 17:9A-360. Notice of dissent; "dissenting stockholder" defined](17-9A-360.md) · 415 words
+- [N.J.S.A. 17:9A-361. Valuation date of fair value](17-9A-361.md) · 65 words
+- [N.J.S.A. 17:9A-362. Termination of right of stockholder to be paid the fair value of his shares](17-9A-362.md) · 283 words
+- [N.J.S.A. 17:9A-363. Rights of dissenting stockholder](17-9A-363.md) · 123 words
+- [N.J.S.A. 17:9A-364. Determination of fair value by agreement](17-9A-364.md) · 249 words
+- [N.J.S.A. 17:9A-365. Procedure on failure to agree upon fair value; commencement of action to determine fair value](17-9A-365.md) · 165 words
+- [N.J.S.A. 17:9A-366. Action to determine fair value; jurisdiction of court; appointment of appraiser](17-9A-366.md) · 146 words
+- [N.J.S.A. 17:9A-367. Judgment in action to determine fair value](17-9A-367.md) · 114 words
+- [N.J.S.A. 17:9A-368. Costs and expenses of action](17-9A-368.md) · 133 words
+- [N.J.S.A. 17:9A-369. Disposition of shares](17-9A-369.md) · 87 words
+- [N.J.S.A. 17:9A-382. Definitions](17-9A-382.md) · 1,317 words
+- [N.J.S.A. 17:9A-383. Prior approval](17-9A-383.md) · 121 words
+- [N.J.S.A. 17:9A-384. Application; hearing](17-9A-384.md) · 304 words
+- [N.J.S.A. 17:9A-385. Factors for consideration](17-9A-385.md) · 401 words
+- [N.J.S.A. 17:9A-386. Voter ineligibility; registration](17-9A-386.md) · 148 words
+- [N.J.S.A. 17:9A-387. Violations, penalties](17-9A-387.md) · 803 words
+- [N.J.S.A. 17:9A-388. Formation of mutual savings bank holding company](17-9A-388.md) · 326 words
+- [N.J.S.A. 17:9A-389. Certificate of incorporation](17-9A-389.md) · 259 words
+- [N.J.S.A. 17:9A-390. Approval of charter](17-9A-390.md) · 114 words
+- [N.J.S.A. 17:9A-391. General powers](17-9A-391.md) · 451 words
+- [N.J.S.A. 17:9A-392. Board of directors](17-9A-392.md) · 209 words
+- [N.J.S.A. 17:9A-393. Bylaws; executive committee](17-9A-393.md) · 222 words
+- [N.J.S.A. 17:9A-394. Election of officers](17-9A-394.md) · 216 words
+- [N.J.S.A. 17:9A-395. Distribution of surplus](17-9A-395.md) · 120 words
+- [N.J.S.A. 17:9A-396. Retention of interests in assets](17-9A-396.md) · 229 words
+- [N.J.S.A. 17:9A-397. Incorporation of subsidiary bank](17-9A-397.md) · 219 words
+- [N.J.S.A. 17:9A-398. Submission of certificate of incorporation](17-9A-398.md) · 250 words
+- [N.J.S.A. 17:9A-399. Approval of charter](17-9A-399.md) · 95 words
+- [N.J.S.A. 17:9A-400. Bylaws of subsidiary](17-9A-400.md) · 207 words
+- [N.J.S.A. 17:9A-401. Meetings for actions on bylaws](17-9A-401.md) · 124 words
+- [N.J.S.A. 17:9A-402. Amendment of certificate of incorporation](17-9A-402.md) · 178 words
+- [N.J.S.A. 17:9A-403. Governance of operations](17-9A-403.md) · 42 words
+- [N.J.S.A. 17:9A-404. Declaration of dividends](17-9A-404.md) · 27 words
+- [N.J.S.A. 17:9A-405. Other powers, rights, privileges](17-9A-405.md) · 231 words
+- [N.J.S.A. 17:9A-406. Merger; consolidation](17-9A-406.md) · 321 words
+- [N.J.S.A. 17:9A-407. Conversion to capital stock savings bank](17-9A-407.md) · 133 words
+- [N.J.S.A. 17:9A-408. Amended certificate of incorporation](17-9A-408.md) · 187 words
+- [N.J.S.A. 17:9A-409. Definitions relative to acquisitions](17-9A-409.md) · 552 words
+- [N.J.S.A. 17:9A-410. Acquisition of New Jersey bank, bank holding company](17-9A-410.md) · 80 words
+- [N.J.S.A. 17:9A-411. Approval of commissioner required for acquisition of New Jersey bank holding company, bank](17-9A-411.md) · 157 words
+- [N.J.S.A. 17:9A-412. Procedure for acquisition](17-9A-412.md) · 209 words
+- [N.J.S.A. 17:9A-413. Approval of application for proposed acquisition](17-9A-413.md) · 197 words
+- [N.J.S.A. 17:9A-414. Approval of acquisition](17-9A-414.md) · 160 words
+- [N.J.S.A. 17:9A-415. Submission of report to commissioner; violations; penalty](17-9A-415.md) · 285 words
+- [N.J.S.A. 17:9A-416. Enforcement of C.17:9A-409 through C.17:9A-417](17-9A-416.md) · 40 words
+- [N.J.S.A. 17:9A-417. Powers of commissioner relative to C.17:9A-409 through C.17:9A-417](17-9A-417.md) · 270 words
+- [N.J.S.A. 17:9A-418. Law, definitions, standards applicable to foreign banks](17-9A-418.md) · 698 words
+- [N.J.S.A. 17:9A-419. Definitions relative to foreign banks](17-9A-419.md) · 1,157 words
+- [N.J.S.A. 17:9A-420. Foreign bank offices; division into classes, ranking](17-9A-420.md) · 180 words
+- [N.J.S.A. 17:9A-421. Fees relative to foreign banks](17-9A-421.md) · 312 words
+- [N.J.S.A. 17:9A-422. Application procedure](17-9A-422.md) · 154 words
+- [N.J.S.A. 17:9A-423. "Act" defined, commissioner's findings relative to application](17-9A-423.md) · 388 words
+- [N.J.S.A. 17:9A-424. Reports filed by foreign bank, commercial lending company](17-9A-424.md) · 91 words
+- [N.J.S.A. 17:9A-425. Books, accounts, records of foreign bank, commercial lending company](17-9A-425.md) · 66 words
+- [N.J.S.A. 17:9A-426. Prohibition on concurrent establishment of federal and State branch office](17-9A-426.md) · 56 words
+- [N.J.S.A. 17:9A-427. Opening, maintenance of offices](17-9A-427.md) · 34 words
+- [N.J.S.A. 17:9A-428. Requirement that commissioner be appointed as attorney to receive service of process; service](17-9A-428.md) · 627 words
+- [N.J.S.A. 17:9A-429. License not transferable, assignable](17-9A-429.md) · 8 words
+- [N.J.S.A. 17:9A-430. Posting of license](17-9A-430.md) · 26 words
+- [N.J.S.A. 17:9A-431. Popular name assigned to foreign bank, commercial lending company](17-9A-431.md) · 171 words
+- [N.J.S.A. 17:9A-432. Designation of primary office](17-9A-432.md) · 24 words
+- [N.J.S.A. 17:9A-433. Conduct of business in single building, adjoining buildings; exceptions](17-9A-433.md) · 63 words
+- [N.J.S.A. 17:9A-434. Examination of licensed office](17-9A-434.md) · 384 words
+- [N.J.S.A. 17:9A-435. Compliance with applicable interest rate limitations](17-9A-435.md) · 117 words
+- [N.J.S.A. 17:9A-436. License required for establishment of representative office](17-9A-436.md) · 135 words
+- [N.J.S.A. 17:9A-437. Approval for foreign bank to establish representative office](17-9A-437.md) · 277 words
+- [N.J.S.A. 17:9A-438. Approval for relocation of representative office of foreign bank](17-9A-438.md) · 271 words
+- [N.J.S.A. 17:9A-439. Restrictions upon representative office](17-9A-439.md) · 44 words
+- [N.J.S.A. 17:9A-440. Approval for closing representative office of foreign bank](17-9A-440.md) · 167 words
+- [N.J.S.A. 17:9A-441. Existing office granted license](17-9A-441.md) · 51 words
+- [N.J.S.A. 17:9A-442. Transaction of business limited to licensed agency, branch office](17-9A-442.md) · 221 words
+- [N.J.S.A. 17:9A-443. Approval, license required for establishment of agency, branch office of foreign bank](17-9A-443.md) · 284 words
+- [N.J.S.A. 17:9A-444. Approval for relocation of agency, branch office of foreign bank](17-9A-444.md) · 354 words
+- [N.J.S.A. 17:9A-445. Transaction of business by foreign bank at agency or branch office](17-9A-445.md) · 699 words
+- [N.J.S.A. 17:9A-446. Report of condition, income](17-9A-446.md) · 129 words
+- [N.J.S.A. 17:9A-447. Notice of noninsurance of deposits](17-9A-447.md) · 40 words
+- [N.J.S.A. 17:9A-448. Compliance with regulations by foreign bank](17-9A-448.md) · 199 words
+- [N.J.S.A. 17:9A-449. Assets kept separate, apart; priority of creditors](17-9A-449.md) · 76 words
+- [N.J.S.A. 17:9A-450. Definitions of adjusted liabilities and eligible assets relative to foreign banks](17-9A-450.md) · 1,319 words
+- [N.J.S.A. 17:9A-451. Definitions of adjusted liabilities, eligible assets relative to agency or branch offices](17-9A-451.md) · 418 words
+- [N.J.S.A. 17:9A-452. Approval required for closing of office of foreign bank](17-9A-452.md) · 215 words
+- [N.J.S.A. 17:9A-453. Transaction of business by commercial lending company](17-9A-453.md) · 245 words
+- [N.J.S.A. 17:9A-454. Approval for establishment of office of foreign bank, commercial lending company](17-9A-454.md) · 274 words
+- [N.J.S.A. 17:9A-455. Relocation of commercial lending company](17-9A-455.md) · 286 words
+- [N.J.S.A. 17:9A-456. Commercial lending company, functions permitted](17-9A-456.md) · 62 words
+- [N.J.S.A. 17:9A-457. Approval for commercial lending company to close office](17-9A-457.md) · 173 words
+- [N.J.S.A. 17:9A-458. Powers of commercial lending company limited](17-9A-458.md) · 32 words
+- [N.J.S.A. 17:9A-459. Granting of right to operate as commercial lending company](17-9A-459.md) · 141 words
+- [N.J.S.A. 17:9A-460. Voluntary surrender of license](17-9A-460.md) · 257 words
+- [N.J.S.A. 17:9A-461. Violations, penalties](17-9A-461.md) · 90 words
+- [N.J.S.A. 17:9A-462. Suspension, revocation of license of bank, commercial lending company](17-9A-462.md) · 447 words
+- [N.J.S.A. 17:9A-463. Issuance of order suspending, revoking license of bank, commercial lending company, hearing](17-9A-463.md) · 266 words
+- [N.J.S.A. 17:9A-464. Surrender of suspended, revoked license](17-9A-464.md) · 26 words
+- [N.J.S.A. 17:9A-465. Application to modify, rescind order](17-9A-465.md) · 175 words
+- [N.J.S.A. 17:9A-466. Possession of property, business of bank by commissioner](17-9A-466.md) · 577 words
+- [N.J.S.A. 17:9A-467. Rules, regulations, orders](17-9A-467.md) · 45 words

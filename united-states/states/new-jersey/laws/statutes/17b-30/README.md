@@ -1,0 +1,79 @@
+# N.J.S.A. 17B:30
+
+New Jersey Statutes, Title 17B. Insurance, chapter 30. Code id: `us-nj/statutes`. 75 sections, 18,315 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17B:30-1. Declaration of purpose](17B-30-1.md) · 81 words
+- [N.J.S.A. 17B:30-2. Practices prohibited](17B-30-2.md) · 69 words
+- [N.J.S.A. 17B:30-3. Misrepresentations and false advertising of policies or annuity contracts](17B-30-3.md) · 129 words
+- [N.J.S.A. 17B:30-4. False information and advertising](17B-30-4.md) · 100 words
+- [N.J.S.A. 17B:30-5. False financial statements](17B-30-5.md) · 160 words
+- [N.J.S.A. 17B:30-6. "Twisting" prohibited](17B-30-6.md) · 60 words
+- [N.J.S.A. 17B:30-7. Defamation](17B-30-7.md) · 67 words
+- [N.J.S.A. 17B:30-8. Boycott, coercion and intimidation](17B-30-8.md) · 43 words
+- [N.J.S.A. 17B:30-9. Stock operations and advisory board contracts](17B-30-9.md) · 58 words
+- [N.J.S.A. 17B:30-10. Stock acquisition, common management](17B-30-10.md) · 67 words
+- [N.J.S.A. 17B:30-11. Interlocking directorate](17B-30-11.md) · 32 words
+- [N.J.S.A. 17B:30-12. Discrimination prohibited; terms defined](17B-30-12.md) · 1,116 words
+- [N.J.S.A. 17B:30-13. Rebates and special inducements](17B-30-13.md) · 172 words
+- [N.J.S.A. 17B:30-13.1. Unfair claim settlement practices](17B-30-13.1.md) · 420 words
+- [N.J.S.A. 17B:30-13.2. Record of complaints](17B-30-13.2.md) · 80 words
+- [N.J.S.A. 17B:30-14. Exceptions to discrimination and rebates](17B-30-14.md) · 327 words
+- [N.J.S.A. 17B:30-15. Enumeration of acts not exclusive](17B-30-15.md) · 50 words
+- [N.J.S.A. 17B:30-16. Commissioner's powers of investigation](17B-30-16.md) · 60 words
+- [N.J.S.A. 17B:30-17. Desist orders for prohibited practices; penalty](17B-30-17.md) · 485 words
+- [N.J.S.A. 17B:30-18. Procedures as to undefined practices](17B-30-18.md) · 149 words
+- [N.J.S.A. 17B:30-19. Appeal by intervenor](17B-30-19.md) · 50 words
+- [N.J.S.A. 17B:30-20. Violation of cease and desist order; penalty](17B-30-20.md) · 74 words
+- [N.J.S.A. 17B:30-21. Provisions of chapter additional to existing laws](17B-30-21.md) · 41 words
+- [N.J.S.A. 17B:30-22. Immunity from prosecution](17B-30-22.md) · 299 words
+- [N.J.S.A. 17B:30-23. Timetable for implementation of electronic receipt, transmission of health care claim information; standard forms](17B-30-23.md) · 501 words
+- [N.J.S.A. 17B:30-24. Regulations](17B-30-24.md) · 97 words
+- [N.J.S.A. 17B:30-25. Thomas A. Edison State College to study, monitor effectiveness of electronic data interchange technology, electronic health records](17B-30-25.md) · 119 words
+- [N.J.S.A. 17B:30-26. Definitions relative to payment of health and dental insurance plans](17B-30-26.md) · 621 words
+- [N.J.S.A. 17B:30-27. Applicability](17B-30-27.md) · 22 words
+- [N.J.S.A. 17B:30-28. Provision of information](17B-30-28.md) · 67 words
+- [N.J.S.A. 17B:30-29. Provision of toll-free telephone number](17B-30-29.md) · 80 words
+- [N.J.S.A. 17B:30-30. Maintenance of claims records; audit required](17B-30-30.md) · 490 words
+- [N.J.S.A. 17B:30-31. Additional record of claims](17B-30-31.md) · 100 words
+- [N.J.S.A. 17B:30-32. Overdue capitation payment](17B-30-32.md) · 94 words
+- [N.J.S.A. 17B:30-33. Regulations](17B-30-33.md) · 39 words
+- [N.J.S.A. 17B:30-34. Inapplicability of act](17B-30-34.md) · 64 words
+- [N.J.S.A. 17B:30-34.1. Health care provider, carrier, more than one method of payment, reimbursement; definitions](17B-30-34.1.md) · 602 words
+- [N.J.S.A. 17B:30-35. Definitions relative to standardized pharmacy identification cards](17B-30-35.md) · 186 words
+- [N.J.S.A. 17B:30-36. Issuance of standardized pharmacy identification information, card to primary insured](17B-30-36.md) · 274 words
+- [N.J.S.A. 17B:30-37. Exceptions for issuance of card](17B-30-37.md) · 104 words
+- [N.J.S.A. 17B:30-38. Provision of new pharmacy identification card](17B-30-38.md) · 131 words
+- [N.J.S.A. 17B:30-39. Rules, regulations](17B-30-39.md) · 31 words
+- [N.J.S.A. 17B:30-40. Definitions, construction, regulations on notice of premium increase to employers](17B-30-40.md) · 239 words
+- [N.J.S.A. 17B:30-41. Findings, declarations relative to collection of unpaid hospital accounts](17B-30-41.md) · 160 words
+- [N.J.S.A. 17B:30-42. Definitions relative to collection of unpaid hospital accounts](17B-30-42.md) · 331 words
+- [N.J.S.A. 17B:30-44. "New Jersey Hospital Care Payment Fund."](17B-30-44.md) · 172 words
+- [N.J.S.A. 17B:30-45. Authority of department](17B-30-45.md) · 728 words
+- [N.J.S.A. 17B:30-46. Decisions of department constitute final agency action](17B-30-46.md) · 46 words
+- [N.J.S.A. 17B:30-47. Procedures for participating hospitals](17B-30-47.md) · 927 words
+- [N.J.S.A. 17B:30-55. Violations, penalties; rules, regulations](17B-30-55.md) · 470 words
+- [N.J.S.A. 17B:30-55.1. Short title](17B-30-55.1.md) · 18 words
+- [N.J.S.A. 17B:30-55.2. Findings, declarations](17B-30-55.2.md) · 306 words
+- [N.J.S.A. 17B:30-55.3. Definitions](17B-30-55.3.md) · 1,322 words
+- [N.J.S.A. 17B:30-55.4. Payer, information, utilization management, processing, payment of claims](17B-30-55.4.md) · 348 words
+- [N.J.S.A. 17B:30-55.5. Payer, respond, hospital, health care provider request, prior authorization](17B-30-55.5.md) · 41 words
+- [N.J.S.A. 17B:30-55.6. Carrier, respond, prior authorization requests, medication coverage submitted, NCPDP SCRIPT Standard for ePA transactions](17B-30-55.6.md) · 102 words
+- [N.J.S.A. 17B:30-55.7. Prior authorization, chronic, long-term care condition, validity, exception, timeline](17B-30-55.7.md) · 76 words
+- [N.J.S.A. 17B:30-55.8. Prior authorization, denial, limitation imposed by payer, physician, scope of actions](17B-30-55.8.md) · 142 words
+- [N.J.S.A. 17B:30-55.9. Prior authorization, defined number, discrete services, set time frame, validity, exception](17B-30-55.9.md) · 140 words
+- [N.J.S.A. 17B:30-55.10. Payer to honor prior authorization granted to covered person by previous payer, initial coverage, upon receipt of documentation](17B-30-55.10.md) · 230 words
+- [N.J.S.A. 17B:30-55.11. Denial of prior authorization, communicated via written communication agreed to by payer, hospital, health care provider](17B-30-55.11.md) · 1,078 words
+- [N.J.S.A. 17B:30-55.12. Adverse determinations, appeal, reviewed by physician](17B-30-55.12.md) · 204 words
+- [N.J.S.A. 17B:30-55.13. Payer shall not deny reimbursement, hospital, health care provider in compliance, circumstances,](17B-30-55.13.md) · 238 words
+- [N.J.S.A. 17B:30-55.14. Payer, reimbursement according to provider contract, medically necessary emergency, urgent care covered under plan](17B-30-55.14.md) · 287 words
+- [N.J.S.A. 17B:30-55.15. Failure by payer to comply with deadline, health care services subject to review, automatic authorization](17B-30-55.15.md) · 548 words
+- [N.J.S.A. 17B:30-55.16. Statistics available regarding prior authorization approvals, denials, website](17B-30-55.16.md) · 127 words
+- [N.J.S.A. 17B:30-55.17. Liberal construction](17B-30-55.17.md) · 16 words
+- [N.J.S.A. 17B:30-56. Rules, regulations](17B-30-56.md) · 35 words
+- [N.J.S.A. 17B:30-57. Liberal construction](17B-30-57.md) · 15 words
+- [N.J.S.A. 17B:30-58. Definitions relative to reimbursement for certain ambulance services](17B-30-58.md) · 545 words
+- [N.J.S.A. 17B:30-59. Assignment of benefits to service provider of right to receive reimbursement for ambulance service](17B-30-59.md) · 316 words
+- [N.J.S.A. 17B:30-60. Definitions relative to certain dental provider networks](17B-30-60.md) · 605 words
+- [N.J.S.A. 17B:30-61. Third party access](17B-30-61.md) · 484 words
+- [N.J.S.A. 17B:30-62. Inapplicability](17B-30-62.md) · 150 words
+- [N.J.S.A. 17B:30-63. Rules, regulations](17B-30-63.md) · 58 words

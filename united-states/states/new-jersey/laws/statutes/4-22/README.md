@@ -1,0 +1,82 @@
+# N.J.S.A. 4:22
+
+New Jersey Statutes, Title 4. Agriculture And Domestic Animals, chapter 22. Code id: `us-nj/statutes`. 78 sections, 22,559 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 4:22-11.11. Training course for animal protection law enforcement](4-22-11.11.md) · 582 words
+- [N.J.S.A. 4:22-11.12. Assistance from governmental entities](4-22-11.12.md) · 61 words
+- [N.J.S.A. 4:22-14.1. Responsibilities of municipal governing body](4-22-14.1.md) · 528 words
+- [N.J.S.A. 4:22-14.2. Application for designation as municipal humane law enforcement officer](4-22-14.2.md) · 787 words
+- [N.J.S.A. 4:22-14.3. Eligibility](4-22-14.3.md) · 90 words
+- [N.J.S.A. 4:22-14.4. Actions of county prosecutor](4-22-14.4.md) · 393 words
+- [N.J.S.A. 4:22-14.5. Submission of application](4-22-14.5.md) · 456 words
+- [N.J.S.A. 4:22-14.6. Power, authority of designated officer](4-22-14.6.md) · 334 words
+- [N.J.S.A. 4:22-14.7. Duties of animal cruelty prosecutor](4-22-14.7.md) · 270 words
+- [N.J.S.A. 4:22-14.8. Designation as county society for the prevention of cruelty to animals](4-22-14.8.md) · 151 words
+- [N.J.S.A. 4:22-14.9. Construction of act](4-22-14.9.md) · 92 words
+- [N.J.S.A. 4:22-14.10. Actions by Attorney General](4-22-14.10.md) · 181 words
+- [N.J.S.A. 4:22-15. Definitions](4-22-15.md) · 169 words
+- [N.J.S.A. 4:22-16. Permitted activities](4-22-16.md) · 360 words
+- [N.J.S.A. 4:22-16.1. Adoption of standards, rules, regulations for treatment of domestic livestock](4-22-16.1.md) · 271 words
+- [N.J.S.A. 4:22-16.2. Definitions; rules, regulations](4-22-16.2.md) · 411 words
+- [N.J.S.A. 4:22-17. Cruelty; certain acts, crime; degrees](4-22-17.md) · 1,164 words
+- [N.J.S.A. 4:22-17.1. Definitions relative to care, tethering of certain animals](4-22-17.1.md) · 561 words
+- [N.J.S.A. 4:22-17.2. Unlawful treatment of certain animals](4-22-17.2.md) · 683 words
+- [N.J.S.A. 4:22-17.3. Unlawful to cruelly restrain a dog](4-22-17.3.md) · 676 words
+- [N.J.S.A. 4:22-17.4. Unlawful confinement of certain animals](4-22-17.4.md) · 607 words
+- [N.J.S.A. 4:22-17.5. Proper shelter for certain animals](4-22-17.5.md) · 615 words
+- [N.J.S.A. 4:22-17.6. Responsibilities of DOH, municipality](4-22-17.6.md) · 163 words
+- [N.J.S.A. 4:22-17.7. Violations, remedies, required actions](4-22-17.7.md) · 1,220 words
+- [N.J.S.A. 4:22-17.8. Violations, penalties for failure to provide necessary care](4-22-17.8.md) · 228 words
+- [N.J.S.A. 4:22-17.9. Construction, application of act](4-22-17.9.md) · 68 words
+- [N.J.S.A. 4:22-18. Carrying animal in cruel, inhumane manner; disorderly persons offense](4-22-18.md) · 46 words
+- [N.J.S.A. 4:22-19. Failure to care for, destruction of impounded animals; penalties; collection](4-22-19.md) · 284 words
+- [N.J.S.A. 4:22-19.1. Chamber or device to induce hypoxia; dismantlement and removal](4-22-19.1.md) · 63 words
+- [N.J.S.A. 4:22-19.2. Dismantlement and removal of decompression chamber or device; offense](4-22-19.2.md) · 82 words
+- [N.J.S.A. 4:22-19.3. Neuromuscular blocking agents prohibited](4-22-19.3.md) · 34 words
+- [N.J.S.A. 4:22-19.4. Penalty](4-22-19.4.md) · 69 words
+- [N.J.S.A. 4:22-20. Abandoning disabled animal to die in public place; disorderly persons offense](4-22-20.md) · 57 words
+- [N.J.S.A. 4:22-21. Offering for sale horse unfit for work; disorderly persons](4-22-21.md) · 80 words
+- [N.J.S.A. 4:22-22. Offering diseased animal for sale; crime of fourth degree](4-22-22.md) · 87 words
+- [N.J.S.A. 4:22-23. Use of bird as target; disorderly persons offense, $25 fine](4-22-23.md) · 120 words
+- [N.J.S.A. 4:22-24. Animal fighting crimes; definitions](4-22-24.md) · 429 words
+- [N.J.S.A. 4:22-24.1. "Trunk fighting," defined, third degree crime](4-22-24.1.md) · 91 words
+- [N.J.S.A. 4:22-25.1. Motorist hitting domestic animal to stop; report](4-22-25.1.md) · 85 words
+- [N.J.S.A. 4:22-25.2. Violations; petty disorderly persons offense](4-22-25.2.md) · 26 words
+- [N.J.S.A. 4:22-25.3. Sale, barter of products made from dog or cat fur; prohibited](4-22-25.3.md) · 192 words
+- [N.J.S.A. 4:22-25.4. Sale, barter of dog or cat flesh or products for human consumption; disorderly persons offense](4-22-25.4.md) · 183 words
+- [N.J.S.A. 4:22-25.5. Slaughter, transport of horses for human consumption; disorderly persons offense](4-22-25.5.md) · 264 words
+- [N.J.S.A. 4:22-26. Penalties for various acts constituting cruelty](4-22-26.md) · 1,952 words
+- [N.J.S.A. 4:22-26.1. Confiscation, forfeiture of animal](4-22-26.1.md) · 142 words
+- [N.J.S.A. 4:22-26.2. Animal care agency, enforcement agency, animal cruelty violation conviction, forfeiture, transfer custody; prohibiting violator from owning, harboring, residing with, having custody of other animals, time deemed appropriate by court](4-22-26.2.md) · 426 words
+- [N.J.S.A. 4:22-28. Civil, criminal actions separate](4-22-28.md) · 49 words
+- [N.J.S.A. 4:22-29. Jurisdiction for action for penalty](4-22-29.md) · 36 words
+- [N.J.S.A. 4:22-32. Enforcement and collection of penalties; warrant](4-22-32.md) · 67 words
+- [N.J.S.A. 4:22-33. Security for appearance where defendant nonresident or desires continuance](4-22-33.md) · 63 words
+- [N.J.S.A. 4:22-44. Arrests with, without warrant](4-22-44.md) · 105 words
+- [N.J.S.A. 4:22-45. Notice to county prosecutor, designee](4-22-45.md) · 99 words
+- [N.J.S.A. 4:22-46. Search warrants; issuance](4-22-46.md) · 37 words
+- [N.J.S.A. 4:22-46.1. Definitions](4-22-46.1.md) · 220 words
+- [N.J.S.A. 4:22-46.2. Animal cruelty violation, probable cause, warrant, enter property, animal located, taking custody of animal](4-22-46.2.md) · 577 words
+- [N.J.S.A. 4:22-46.3. Animal care agency, authorized agent, file action, seeking reasonable costs of care](4-22-46.3.md) · 1,472 words
+- [N.J.S.A. 4:22-47. Warrantless arrest for fighting or baiting offenses](4-22-47.md) · 123 words
+- [N.J.S.A. 4:22-48. Forfeiture, sale of seized animals](4-22-48.md) · 244 words
+- [N.J.S.A. 4:22-48.1. Owner to bear expenses](4-22-48.1.md) · 138 words
+- [N.J.S.A. 4:22-48.2. Owner of confiscated animal responsible for certain costs](4-22-48.2.md) · 101 words
+- [N.J.S.A. 4:22-50. Care of animal when person in charge arrested](4-22-50.md) · 135 words
+- [N.J.S.A. 4:22-50.1. Petition for animal pound receivership](4-22-50.1.md) · 207 words
+- [N.J.S.A. 4:22-50.2. Appointment; notice, hearing](4-22-50.2.md) · 91 words
+- [N.J.S.A. 4:22-50.3. Powers of receiver; compensation](4-22-50.3.md) · 188 words
+- [N.J.S.A. 4:22-50.4. Presentation, settlement of accounts](4-22-50.4.md) · 99 words
+- [N.J.S.A. 4:22-50.5. Termination of receivership](4-22-50.5.md) · 54 words
+- [N.J.S.A. 4:22-50.6. Pounds subject to act](4-22-50.6.md) · 44 words
+- [N.J.S.A. 4:22-51. Supplying necessary food to animals impounded by another](4-22-51.md) · 149 words
+- [N.J.S.A. 4:22-52. Seizure and sale of vehicle transporting animals in cruel manner](4-22-52.md) · 201 words
+- [N.J.S.A. 4:22-53. Sale of animals abandoned in disabled condition](4-22-53.md) · 83 words
+- [N.J.S.A. 4:22-54. Destruction of animals found in disabled condition](4-22-54.md) · 85 words
+- [N.J.S.A. 4:22-55. Payment, disposition of fines, penalties, moneys, imposed and collected](4-22-55.md) · 371 words
+- [N.J.S.A. 4:22-56. Immunity from liability](4-22-56.md) · 269 words
+- [N.J.S.A. 4:22-57. Notice of persons ineligible to be certified animal control officers](4-22-57.md) · 172 words
+- [N.J.S.A. 4:22-58. Definitions relative to use of animals in product testing](4-22-58.md) · 301 words
+- [N.J.S.A. 4:22-59. Animal testing prohibited under certain circumstances](4-22-59.md) · 191 words
+- [N.J.S.A. 4:22-60. Exclusive remedy for enforcement](4-22-60.md) · 56 words
+- [N.J.S.A. 4:22-61. Definitions relative to cosmetic development](4-22-61.md) · 699 words

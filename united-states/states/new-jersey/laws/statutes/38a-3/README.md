@@ -1,0 +1,70 @@
+# N.J.S.A. 38A:3
+
+New Jersey Statutes, Title 38A. Military And Veterans Law, chapter 3. Code id: `us-nj/statutes`. 66 sections, 11,347 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 38A:3-1. Principal department](38A-3-1.md) · 19 words
+- [N.J.S.A. 38A:3-1a. Refer to Department of Military Affairs](38A-3-1a.md) · 44 words
+- [N.J.S.A. 38A:3-1.1. Findings, declarations](38A-3-1.1.md) · 198 words
+- [N.J.S.A. 38A:3-1.2. Department defined](38A-3-1.2.md) · 29 words
+- [N.J.S.A. 38A:3-2. Personnel of department](38A-3-2.md) · 107 words
+- [N.J.S.A. 38A:3-2b4. Unclaimed cremains, receipt by certain veterans’ organization after one year](38A-3-2b4.md) · 297 words
+- [N.J.S.A. 38A:3-2b5. Drug testing required for certain employees of veterans memorial homes](38A-3-2b5.md) · 591 words
+- [N.J.S.A. 38A:3-2b6. Financial planning assistance program for disabled veterans and their caregivers](38A-3-2b6.md) · 218 words
+- [N.J.S.A. 38A:3-2b7. Weekly report on status of State veterans’ homes](38A-3-2b7.md) · 223 words
+- [N.J.S.A. 38A:3-2b8. Resident advocate at State veterans’ memorial home](38A-3-2b8.md) · 384 words
+- [N.J.S.A. 38A:3-2j. Short title](38A-3-2j.md) · 18 words
+- [N.J.S.A. 38A:3-2k. Military and Defense Economic Ombudsman](38A-3-2k.md) · 143 words
+- [N.J.S.A. 38A:3-2l. Purpose, duties of ombudsman](38A-3-2l.md) · 262 words
+- [N.J.S.A. 38A:3-2m. Efforts to eliminate barriers to investment, growth](38A-3-2m.md) · 341 words
+- [N.J.S.A. 38A:3-2n. Education and outreach efforts](38A-3-2n.md) · 180 words
+- [N.J.S.A. 38A:3-2o. Annual report; rules, regulations](38A-3-2o.md) · 57 words
+- [N.J.S.A. 38A:3-2.3. Application of State Agency Transfer Act](38A-3-2.3.md) · 24 words
+- [N.J.S.A. 38A:3-2.4. World War II Veterans' Memorial Fund](38A-3-2.4.md) · 161 words
+- [N.J.S.A. 38A:3-2.5. Donations, grants for World War II Memorial](38A-3-2.5.md) · 93 words
+- [N.J.S.A. 38A:3-3. Adjutant General](38A-3-3.md) · 131 words
+- [N.J.S.A. 38A:3-5. Deputy adjutant general](38A-3-5.md) · 167 words
+- [N.J.S.A. 38A:3-5.1. Assistant adjutant generals; rank](38A-3-5.1.md) · 99 words
+- [N.J.S.A. 38A:3-6. Powers, duties](38A-3-6.md) · 972 words
+- [N.J.S.A. 38A:3-6.1. Aid to localities in circumstances which threaten or endanger public health, safety or welfare](38A-3-6.1.md) · 130 words
+- [N.J.S.A. 38A:3-6.2. Grants](38A-3-6.2.md) · 144 words
+- [N.J.S.A. 38A:3-6.4c. Follow-up studies relative to former residents of veterans' memorial homes](38A-3-6.4c.md) · 81 words
+- [N.J.S.A. 38A:3-6.4d. Compilation of results of follow-up studies; reports](38A-3-6.4d.md) · 179 words
+- [N.J.S.A. 38A:3-6.19. Adjutant General, duties](38A-3-6.19.md) · 156 words
+- [N.J.S.A. 38A:3-6.20. Provision of registry of volunteer mentors, Veterans Diversion Resource Program entities](38A-3-6.20.md) · 147 words
+- [N.J.S.A. 38A:3-7. Rank and precedence](38A-3-7.md) · 15 words
+- [N.J.S.A. 38A:3-8. Classes of personnel](38A-3-8.md) · 160 words
+- [N.J.S.A. 38A:3-9. United States Property and Fiscal Officer](38A-3-9.md) · 70 words
+- [N.J.S.A. 38A:3-10. Fees for services](38A-3-10.md) · 142 words
+- [N.J.S.A. 38A:3-11. Certification of records](38A-3-11.md) · 91 words
+- [N.J.S.A. 38A:3-16. Transfer of Council on Armed Forces and Veterans' Affairs to Department of Military Affairs; membership](38A-3-16.md) · 271 words
+- [N.J.S.A. 38A:3-17. Council members entitled to reimbursement](38A-3-17.md) · 29 words
+- [N.J.S.A. 38A:3-18. Selection of chairman, secretary](38A-3-18.md) · 26 words
+- [N.J.S.A. 38A:3-19. Purpose of council; responsibilities](38A-3-19.md) · 210 words
+- [N.J.S.A. 38A:3-20. Report to Governor, Legislature](38A-3-20.md) · 33 words
+- [N.J.S.A. 38A:3-21. Powers of council](38A-3-21.md) · 102 words
+- [N.J.S.A. 38A:3-22. Present members not affected](38A-3-22.md) · 29 words
+- [N.J.S.A. 38A:3-28.1. Provision of certain information to surviving beneficiary of deceased service member](38A-3-28.1.md) · 379 words
+- [N.J.S.A. 38A:3-38. Commission on Women Veterans](38A-3-38.md) · 118 words
+- [N.J.S.A. 38A:3-39. Membership of commission; terms; vacancies](38A-3-39.md) · 268 words
+- [N.J.S.A. 38A:3-40. Reimbursement of members](38A-3-40.md) · 41 words
+- [N.J.S.A. 38A:3-41. Organization, officers](38A-3-41.md) · 61 words
+- [N.J.S.A. 38A:3-42. Meetings, hearings](38A-3-42.md) · 61 words
+- [N.J.S.A. 38A:3-43. Public hearings](38A-3-43.md) · 33 words
+- [N.J.S.A. 38A:3-44. Assistance, services available to commission](38A-3-44.md) · 65 words
+- [N.J.S.A. 38A:3-45. Reports to Governor, Legislature, Deputy Commissioner](38A-3-45.md) · 94 words
+- [N.J.S.A. 38A:3-46. Website to provide access to information about institutions of higher education for veterans](38A-3-46.md) · 59 words
+- [N.J.S.A. 38A:3-46a. Registry of organizations providing services to military veterans](38A-3-46a.md) · 194 words
+- [N.J.S.A. 38A:3-46b. Pro bono legal representation, active-duty members, United States Armed Forces, Reserve component](38A-3-46b.md) · 102 words
+- [N.J.S.A. 38A:3-47. Veterans Haven Councils](38A-3-47.md) · 312 words
+- [N.J.S.A. 38A:3-48. Duties of Veterans Haven Councils](38A-3-48.md) · 106 words
+- [N.J.S.A. 38A:3-49. Assistance for travel for certain veterans](38A-3-49.md) · 339 words
+- [N.J.S.A. 38A:3-50. Online historic tour identifying locations of war battles, places of historic military significance](38A-3-50.md) · 287 words
+- [N.J.S.A. 38A:3-51. Findings, declarations relative to a Gold Star Family Counseling program](38A-3-51.md) · 223 words
+- [N.J.S.A. 38A:3-52. Definitions relative to a Gold Star Family Counseling program](38A-3-52.md) · 164 words
+- [N.J.S.A. 38A:3-53. "Gold Star Family Counseling Program."](38A-3-53.md) · 365 words
+- [N.J.S.A. 38A:3-54. Immunity from civil liability](38A-3-54.md) · 36 words
+- [N.J.S.A. 38A:3-55. Grants for development, implementation](38A-3-55.md) · 106 words
+- [N.J.S.A. 38A:3-56. New Jersey Commission on Veterans' Benefits](38A-3-56.md) · 531 words
+- [N.J.S.A. 38A:3-57. Duties of commissioner](38A-3-57.md) · 274 words
+- [N.J.S.A. 38A:3-58. Strategic plan, reports](38A-3-58.md) · 69 words
+- [N.J.S.A. 38A:3-59. Assistance for certain service members with petitions to change discharge designations](38A-3-59.md) · 287 words

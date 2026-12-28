@@ -1,0 +1,46 @@
+# N.J.S.A. 40:11A
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 11A. Code id: `us-nj/statutes`. 42 sections, 10,476 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:11A-1. Short title](40-11A-1.md) · 14 words
+- [N.J.S.A. 40:11A-2. Declaration of necessity of legislation](40-11A-2.md) · 248 words
+- [N.J.S.A. 40:11A-3. Definitions](40-11A-3.md) · 570 words
+- [N.J.S.A. 40:11A-4. Creation of parking authorities](40-11A-4.md) · 396 words
+- [N.J.S.A. 40:11A-4.1. Authorization for parking authority to serve as redevelopment entity](40-11A-4.1.md) · 249 words
+- [N.J.S.A. 40:11A-5. Authority; commissioners; misconduct; removal](40-11A-5.md) · 528 words
+- [N.J.S.A. 40:11A-6. Powers and purposes of authority](40-11A-6.md) · 1,102 words
+- [N.J.S.A. 40:11A-6.1. Audit of accounts of parking authority annually; filing](40-11A-6.1.md) · 122 words
+- [N.J.S.A. 40:11A-6.2. Certified copy of bond resolution and bond proceedings; filing](40-11A-6.2.md) · 47 words
+- [N.J.S.A. 40:11A-6.3. Senior Citizen Priority Parking Program created by municipal parking authority](40-11A-6.3.md) · 364 words
+- [N.J.S.A. 40:11A-7. Right of eminent domain](40-11A-7.md) · 133 words
+- [N.J.S.A. 40:11A-7.1. Relocation or removal of public utility facilities](40-11A-7.1.md) · 330 words
+- [N.J.S.A. 40:11A-8. Bonds; power to issue](40-11A-8.md) · 314 words
+- [N.J.S.A. 40:11A-9. Bonds; liability](40-11A-9.md) · 170 words
+- [N.J.S.A. 40:11A-10. Bonds; provisions](40-11A-10.md) · 204 words
+- [N.J.S.A. 40:11A-11. Bonds; validity](40-11A-11.md) · 95 words
+- [N.J.S.A. 40:11A-12. Bonds; powers of authority](40-11A-12.md) · 724 words
+- [N.J.S.A. 40:11A-13. Rights of obligees](40-11A-13.md) · 135 words
+- [N.J.S.A. 40:11A-14. Securing bonds by mortgage or trust indenture; powers of authority after default; pledge of revenue](40-11A-14.md) · 478 words
+- [N.J.S.A. 40:11A-15. Real property exempt from levy](40-11A-15.md) · 101 words
+- [N.J.S.A. 40:11A-16. Bonds; legal investment for banks and trustees](40-11A-16.md) · 216 words
+- [N.J.S.A. 40:11A-17. Contracts respecting labor and materials](40-11A-17.md) · 83 words
+- [N.J.S.A. 40:11A-18. Powers of authority pertaining to other governmental agencies](40-11A-18.md) · 270 words
+- [N.J.S.A. 40:11A-19. Taxation exemption](40-11A-19.md) · 189 words
+- [N.J.S.A. 40:11A-20. Restriction on alteration of powers](40-11A-20.md) · 276 words
+- [N.J.S.A. 40:11A-21. Municipal and county co-operation](40-11A-21.md) · 58 words
+- [N.J.S.A. 40:11A-22. Municipal parking authorities](40-11A-22.md) · 1,294 words
+- [N.J.S.A. 40:11A-22.1. Parking enforcement officer](40-11A-22.1.md) · 107 words
+- [N.J.S.A. 40:11A-22.2. Qualification for appointment as parking enforcement officer](40-11A-22.2.md) · 84 words
+- [N.J.S.A. 40:11A-22.3. Fingerprinting](40-11A-22.3.md) · 34 words
+- [N.J.S.A. 40:11A-22.4. Eligibility determination](40-11A-22.4.md) · 49 words
+- [N.J.S.A. 40:11A-22.5. Firearms banned](40-11A-22.5.md) · 86 words
+- [N.J.S.A. 40:11A-22.6. Training course](40-11A-22.6.md) · 37 words
+- [N.J.S.A. 40:11A-22.7. Waiver](40-11A-22.7.md) · 59 words
+- [N.J.S.A. 40:11A-22.8. Uniform](40-11A-22.8.md) · 82 words
+- [N.J.S.A. 40:11A-22.9. Insignia](40-11A-22.9.md) · 32 words
+- [N.J.S.A. 40:11A-22.10. Fees](40-11A-22.10.md) · 35 words
+- [N.J.S.A. 40:11A-22.11. Redesignation](40-11A-22.11.md) · 56 words
+- [N.J.S.A. 40:11A-23. Aid by public bodies](40-11A-23.md) · 760 words
+- [N.J.S.A. 40:11A-24. Termination of authority](40-11A-24.md) · 247 words
+- [N.J.S.A. 40:11A-25. Validity of chapter](40-11A-25.md) · 66 words
+- [N.J.S.A. 40:11A-26. Inconsistent laws](40-11A-26.md) · 32 words

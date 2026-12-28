@@ -1,0 +1,508 @@
+# N.J.S.A. 36:2
+
+New Jersey Statutes, Title 36. Legal Holidays, chapter 2. Code id: `us-nj/statutes`. 504 sections, 21,508 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 36:2-1. Crispus Attucks Day](36-2-1.md) · 82 words
+- [N.J.S.A. 36:2-1.1. Special commemorations posted on Department of State website](36-2-1.1.md) · 64 words
+- [N.J.S.A. 36:2-2. American Flag Week](36-2-2.md) · 53 words
+- [N.J.S.A. 36:2-3. New Jersey Day](36-2-3.md) · 71 words
+- [N.J.S.A. 36:2-4. Women's history week; designation](36-2-4.md) · 47 words
+- [N.J.S.A. 36:2-5. Governor's proclamation; women's history week](36-2-5.md) · 44 words
+- [N.J.S.A. 36:2-6. Law Day on May 1; annual proclamation by Governor](36-2-6.md) · 149 words
+- [N.J.S.A. 36:2-7. "New Jersey P.O.W.-M.I.A. Recognition Day" designated](36-2-7.md) · 44 words
+- [N.J.S.A. 36:2-8. Request for proclamation by Governor](36-2-8.md) · 31 words
+- [N.J.S.A. 36:2-9. New Jersey Retired Teachers Day](36-2-9.md) · 71 words
+- [N.J.S.A. 36:2-10. Police, firemen, first aid day](36-2-10.md) · 55 words
+- [N.J.S.A. 36:2-11. Annual observance](36-2-11.md) · 56 words
+- [N.J.S.A. 36:2-12. Literacy Awareness Week](36-2-12.md) · 20 words
+- [N.J.S.A. 36:2-13. Missing Persons' Month](36-2-13.md) · 22 words
+- [N.J.S.A. 36:2-14. Dissemination of information](36-2-14.md) · 42 words
+- [N.J.S.A. 36:2-15. Grandparents' Day](36-2-15.md) · 25 words
+- [N.J.S.A. 36:2-16. New Jersey Shore Celebration Day; established](36-2-16.md) · 34 words
+- [N.J.S.A. 36:2-17. Observance of New Jersey Shore Celebration Day; cooperation, coordination; encouraged](36-2-17.md) · 50 words
+- [N.J.S.A. 36:2-18. "Vietnam Veterans' Remembrance Day" designated](36-2-18.md) · 50 words
+- [N.J.S.A. 36:2-19. Observance of "Vietnam Veterans' Remembrance Day"](36-2-19.md) · 33 words
+- [N.J.S.A. 36:2-20. "Korean War Veterans' Day" designated](36-2-20.md) · 43 words
+- [N.J.S.A. 36:2-21. Gubernatorial proclamation](36-2-21.md) · 34 words
+- [N.J.S.A. 36:2-22. "Holocaust Remembrance Day"](36-2-22.md) · 96 words
+- [N.J.S.A. 36:2-23. Findings, declarations](36-2-23.md) · 249 words
+- [N.J.S.A. 36:2-24. "Alzheimer's Disease Awareness Month," "Alzheimer's Disease Awareness Day"; designated](36-2-24.md) · 33 words
+- [N.J.S.A. 36:2-25. Recognition, encouragement, assistance](36-2-25.md) · 42 words
+- [N.J.S.A. 36:2-26. "First Aid Week" designated; annual award established](36-2-26.md) · 192 words
+- [N.J.S.A. 36:2-27. Woman Police Officer of the Year Award](36-2-27.md) · 123 words
+- [N.J.S.A. 36:2-28. "Garden Week" designated](36-2-28.md) · 29 words
+- [N.J.S.A. 36:2-29. Observation of "Garden Week" encouraged](36-2-29.md) · 32 words
+- [N.J.S.A. 36:2-30. "Child Abuse Awareness Month," designated](36-2-30.md) · 20 words
+- [N.J.S.A. 36:2-31. "Long-Term Care Week" designated](36-2-31.md) · 164 words
+- [N.J.S.A. 36:2-32. "Women Veterans Awareness Month" designated](36-2-32.md) · 32 words
+- [N.J.S.A. 36:2-33. "Senior Citizen's Day" designated](36-2-33.md) · 12 words
+- [N.J.S.A. 36:2-34. "A Day of Prayer in New Jersey" designated](36-2-34.md) · 38 words
+- [N.J.S.A. 36:2-35. "Take our Daughters to Work Day" designated](36-2-35.md) · 17 words
+- [N.J.S.A. 36:2-36. "Prostate Cancer Awareness Month" designated](36-2-36.md) · 38 words
+- [N.J.S.A. 36:2-37. "Delaware Bay Day" designated](36-2-37.md) · 35 words
+- [N.J.S.A. 36:2-38. Observation of "Delaware Bay Day"](36-2-38.md) · 38 words
+- [N.J.S.A. 36:2-40. Children's Memorial Day designated](36-2-40.md) · 11 words
+- [N.J.S.A. 36:2-41. "Native American Day," dedicated, proclaimed](36-2-41.md) · 18 words
+- [N.J.S.A. 36:2-42. New Jersey Seafood Promotion Month designated](36-2-42.md) · 11 words
+- [N.J.S.A. 36:2-43. Irish-American History and Heritage Week designated](36-2-43.md) · 89 words
+- [N.J.S.A. 36:2-44. "Hepatitis C Awareness Month" designated](36-2-44.md) · 21 words
+- [N.J.S.A. 36:2-45. Determination of prevalence, implementation of education programs](36-2-45.md) · 70 words
+- [N.J.S.A. 36:2-46. Thomas Mundy Peterson Day designated](36-2-46.md) · 23 words
+- [N.J.S.A. 36:2-47. "Toms River East Little League World Champions Day"; designated](36-2-47.md) · 48 words
+- [N.J.S.A. 36:2-48. "Bill of Rights Day in New Jersey," designated](36-2-48.md) · 40 words
+- [N.J.S.A. 36:2-49. Bill of Rights, school instruction](36-2-49.md) · 39 words
+- [N.J.S.A. 36:2-50. "Peace Officers Memorial Day."](36-2-50.md) · 147 words
+- [N.J.S.A. 36:2-52. "Women's Wellness Month" designated](36-2-52.md) · 94 words
+- [N.J.S.A. 36:2-53. "Loyal Heart Award Day"; designated](36-2-53.md) · 34 words
+- [N.J.S.A. 36:2-54. "Kindness Awareness Month in New Jersey" designated](36-2-54.md) · 35 words
+- [N.J.S.A. 36:2-55. "Human Potential Week" established](36-2-55.md) · 48 words
+- [N.J.S.A. 36:2-56. Proclamation, issuance by Governor](36-2-56.md) · 38 words
+- [N.J.S.A. 36:2-57. "Pearl Harbor Remembrance Day" designated](36-2-57.md) · 16 words
+- [N.J.S.A. 36:2-58. Annual proclamation](36-2-58.md) · 24 words
+- [N.J.S.A. 36:2-59. Flying flag at half-staff](36-2-59.md) · 47 words
+- [N.J.S.A. 36:2-60. "New Jersey Cares about Children with Cancer Month" designated](36-2-60.md) · 70 words
+- [N.J.S.A. 36:2-61. Annual proclamation](36-2-61.md) · 51 words
+- [N.J.S.A. 36:2-62. "National Airborne Day," August 16; designated](36-2-62.md) · 30 words
+- [N.J.S.A. 36:2-63. Parkinson's Disease Awareness Month" designated](36-2-63.md) · 19 words
+- [N.J.S.A. 36:2-64. Proclamation](36-2-64.md) · 28 words
+- [N.J.S.A. 36:2-65. Parents of Fallen Military Sons and Daughters Day designated](36-2-65.md) · 58 words
+- [N.J.S.A. 36:2-66. Foster Children's Day designated](36-2-66.md) · 57 words
+- [N.J.S.A. 36:2-67. Annual proclamation](36-2-67.md) · 52 words
+- [N.J.S.A. 36:2-68. "Child Appreciation Month," May; designated](36-2-68.md) · 62 words
+- [N.J.S.A. 36:2-69. "New Jersey Credit Union Day"; designated](36-2-69.md) · 40 words
+- [N.J.S.A. 36:2-70. "Patriots Day", third Monday in April; designated](36-2-70.md) · 42 words
+- [N.J.S.A. 36:2-71. Observation of "Patriots Day"](36-2-71.md) · 43 words
+- [N.J.S.A. 36:2-72. "UNICEF Day," October 31; designated](36-2-72.md) · 39 words
+- [N.J.S.A. 36:2-73. "Minority and Multicultural Health Month," September; designated](36-2-73.md) · 22 words
+- [N.J.S.A. 36:2-74. "Sexual Assault Awareness Month," April, designated](36-2-74.md) · 40 words
+- [N.J.S.A. 36:2-75. "Epilepsy Awareness Month," November; designated](36-2-75.md) · 20 words
+- [N.J.S.A. 36:2-76. "Liberty Day," March 16; designated](36-2-76.md) · 25 words
+- [N.J.S.A. 36:2-77. Observance of "Liberty Day."](36-2-77.md) · 29 words
+- [N.J.S.A. 36:2-78. "School Psychologists Month," April; designated](36-2-78.md) · 20 words
+- [N.J.S.A. 36:2-79. Observance of "School Psychologists Month."](36-2-79.md) · 47 words
+- [N.J.S.A. 36:2-80. "Juneteenth Independence Day"; designated](36-2-80.md) · 33 words
+- [N.J.S.A. 36:2-81. Annual observation, call by Governor](36-2-81.md) · 33 words
+- [N.J.S.A. 36:2-82. "Lung Cancer Awareness Month," November; designated](36-2-82.md) · 18 words
+- [N.J.S.A. 36:2-83. "Black History Month," February; designated](36-2-83.md) · 40 words
+- [N.J.S.A. 36:2-84. New Jersey P.O.W.-M.I.A. Week of Remembrance, April 9 through April 15; designated](36-2-84.md) · 46 words
+- [N.J.S.A. 36:2-85. "Cystic Fibrosis Awareness Month," May; designated](36-2-85.md) · 52 words
+- [N.J.S.A. 36:2-86. "Breast Cancer Awareness Month," October; designated](36-2-86.md) · 21 words
+- [N.J.S.A. 36:2-87. "Brain Injury Awareness Month," March; designated](36-2-87.md) · 21 words
+- [N.J.S.A. 36:2-88. "Adult Onset Disability Awareness Month," May; designated](36-2-88.md) · 71 words
+- [N.J.S.A. 36:2-89. "New Jersey Early Intervention Week," third week of May; designated](36-2-89.md) · 17 words
+- [N.J.S.A. 36:2-90. "Rett Syndrome Awareness Day," third Tuesday in October; designated](36-2-90.md) · 26 words
+- [N.J.S.A. 36:2-91. "Gifted and Talented Students Month," March; designated](36-2-91.md) · 48 words
+- [N.J.S.A. 36:2-92. Annual proclamation, observance of "Gifted and Talented Students Month."](36-2-92.md) · 32 words
+- [N.J.S.A. 36:2-93. "Diwali Month," October 15 through November 14; designated](36-2-93.md) · 27 words
+- [N.J.S.A. 36:2-94. Annual proclamation, observance of "Diwali Month."](36-2-94.md) · 43 words
+- [N.J.S.A. 36:2-95. "Lymphedema Awareness Day," March 6; designated](36-2-95.md) · 19 words
+- [N.J.S.A. 36:2-96. Observance of "Lymphadema Awareness Day."](36-2-96.md) · 51 words
+- [N.J.S.A. 36:2-97. "Motorcycle Awareness Month," May; designated](36-2-97.md) · 18 words
+- [N.J.S.A. 36:2-98. New Jersey declared HERO campaign state](36-2-98.md) · 17 words
+- [N.J.S.A. 36:2-99. Annual observance of declaration](36-2-99.md) · 33 words
+- [N.J.S.A. 36:2-100. "Mitochondrial Disease Awareness Week", third week of September; designated](36-2-100.md) · 40 words
+- [N.J.S.A. 36:2-101. "New Jersey Eyeglass Recycling Month," May; designated](36-2-101.md) · 17 words
+- [N.J.S.A. 36:2-102. Observance, activities, programs](36-2-102.md) · 26 words
+- [N.J.S.A. 36:2-103. "Volunteer Blood Donor Awareness Month," September; designated](36-2-103.md) · 35 words
+- [N.J.S.A. 36:2-104. Observance of "Volunteer Blood Donor Awareness Month."](36-2-104.md) · 41 words
+- [N.J.S.A. 36:2-105. "Veterans' Month," November; designated](36-2-105.md) · 37 words
+- [N.J.S.A. 36:2-106. Observance of "Veterans' Month."](36-2-106.md) · 28 words
+- [N.J.S.A. 36:2-107. "Pulmonary Hypertension Awareness Month," November; designated](36-2-107.md) · 18 words
+- [N.J.S.A. 36:2-108. Issuance of annual proclamation relative to seriousness of pulmonary hypertension](36-2-108.md) · 41 words
+- [N.J.S.A. 36:2-109. "Jewish Heritage Month," April; designated](36-2-109.md) · 43 words
+- [N.J.S.A. 36:2-110. Annual observance](36-2-110.md) · 36 words
+- [N.J.S.A. 36:2-111. "Lyme Disease Awareness Month," May; designated](36-2-111.md) · 32 words
+- [N.J.S.A. 36:2-112. Observance of "Lyme Disease Awareness Month."](36-2-112.md) · 41 words
+- [N.J.S.A. 36:2-113. "Fibromyalgia Awareness Month," May; designated](36-2-113.md) · 29 words
+- [N.J.S.A. 36:2-114. Observance of "Fibromyalgia Awareness Month."](36-2-114.md) · 40 words
+- [N.J.S.A. 36:2-115. "Leukemia, Lymphoma, and Myeloma Awareness Month," September; designated](36-2-115.md) · 71 words
+- [N.J.S.A. 36:2-116. Issuance of annual proclamation](36-2-116.md) · 43 words
+- [N.J.S.A. 36:2-117. "Blindness Awareness Month," October; designated](36-2-117.md) · 37 words
+- [N.J.S.A. 36:2-118. Proclamation, activities, programs](36-2-118.md) · 39 words
+- [N.J.S.A. 36:2-119. Hispanic Heritage Month, September 15 through October 15; designated](36-2-119.md) · 66 words
+- [N.J.S.A. 36:2-120. "Drunk Driving Awareness Month," December; designated](36-2-120.md) · 26 words
+- [N.J.S.A. 36:2-121. Issuance of proclamation](36-2-121.md) · 30 words
+- [N.J.S.A. 36:2-122. "Salute To Hospitalized Veterans Week," week of February 14; designated](36-2-122.md) · 23 words
+- [N.J.S.A. 36:2-123. Observance of "Salute To Hospitalized Veterans Week."](36-2-123.md) · 27 words
+- [N.J.S.A. 36:2-124. "Prescription Drug Abuse Awareness Month," March; designated](36-2-124.md) · 19 words
+- [N.J.S.A. 36:2-125. Annual observance](36-2-125.md) · 32 words
+- [N.J.S.A. 36:2-126. "Brain Tumor Awareness Month," May; designated](36-2-126.md) · 27 words
+- [N.J.S.A. 36:2-127. Observance](36-2-127.md) · 27 words
+- [N.J.S.A. 36:2-128. "New Jersey Wine Month," November; designated](36-2-128.md) · 49 words
+- [N.J.S.A. 36:2-129. Observance](36-2-129.md) · 38 words
+- [N.J.S.A. 36:2-130. "Freedom Walk Day," Sunday before September 11; designated](36-2-130.md) · 73 words
+- [N.J.S.A. 36:2-131. Observance](36-2-131.md) · 34 words
+- [N.J.S.A. 36:2-132. "Eating Disorders Awareness Month," February; designated](36-2-132.md) · 52 words
+- [N.J.S.A. 36:2-133. Annual observance](36-2-133.md) · 27 words
+- [N.J.S.A. 36:2-134. Findings, declarations relative to ovarian cancer](36-2-134.md) · 573 words
+- [N.J.S.A. 36:2-135. "Ovarian Cancer Awareness Month," September; designated](36-2-135.md) · 48 words
+- [N.J.S.A. 36:2-136. Annual observance of "Ovarian Cancer Awareness Month."](36-2-136.md) · 39 words
+- [N.J.S.A. 36:2-137. "Hypertrophic Cardiomyopathy Awareness Week," last week of May; designated](36-2-137.md) · 33 words
+- [N.J.S.A. 36:2-138. Annual observance](36-2-138.md) · 31 words
+- [N.J.S.A. 36:2-139. "Firefighter Recognition Day," October 2; designated](36-2-139.md) · 26 words
+- [N.J.S.A. 36:2-140. Annual celebration](36-2-140.md) · 38 words
+- [N.J.S.A. 36:2-141. Italian-American Heritage Month, October; designated](36-2-141.md) · 14 words
+- [N.J.S.A. 36:2-142. Observance encouraged](36-2-142.md) · 55 words
+- [N.J.S.A. 36:2-143. "Aviation Maintenance Technician Day:, May 24; designated](36-2-143.md) · 19 words
+- [N.J.S.A. 36:2-144. Observance](36-2-144.md) · 29 words
+- [N.J.S.A. 36:2-145. "Postpartum Depression Awareness Day," October 20; designated](36-2-145.md) · 19 words
+- [N.J.S.A. 36:2-146. Observance](36-2-146.md) · 29 words
+- [N.J.S.A. 36:2-147. "Technology Innovation Week," first week in March; designated](36-2-147.md) · 61 words
+- [N.J.S.A. 36:2-148. Observance](36-2-148.md) · 29 words
+- [N.J.S.A. 36:2-149. Gold Star Mother's Day, last Sunday in September; designated](36-2-149.md) · 49 words
+- [N.J.S.A. 36:2-150. Annual observance](36-2-150.md) · 32 words
+- [N.J.S.A. 36:2-151. "Denim Day," April 28; designated](36-2-151.md) · 18 words
+- [N.J.S.A. 36:2-152. Annual observance](36-2-152.md) · 40 words
+- [N.J.S.A. 36:2-153. "Childhood Obesity Prevention Month," March; designated](36-2-153.md) · 37 words
+- [N.J.S.A. 36:2-154. Annual observance](36-2-154.md) · 54 words
+- [N.J.S.A. 36:2-155. "Mesothelioma Awareness Day," September 26; designated](36-2-155.md) · 37 words
+- [N.J.S.A. 36:2-156. Annual observance](36-2-156.md) · 29 words
+- [N.J.S.A. 36:2-157. "Pain Awareness Month," September; designated](36-2-157.md) · 14 words
+- [N.J.S.A. 36:2-158. Annual observance](36-2-158.md) · 72 words
+- [N.J.S.A. 36:2-159. "Immunization Awareness Month," August; designated](36-2-159.md) · 38 words
+- [N.J.S.A. 36:2-160. Annual observance](36-2-160.md) · 27 words
+- [N.J.S.A. 36:2-161. "Fall Prevention Week"; designated](36-2-161.md) · 17 words
+- [N.J.S.A. 36:2-162. Annual observance](36-2-162.md) · 56 words
+- [N.J.S.A. 36:2-163. "Crime Victims' Rights Week"; last full week in April; designated](36-2-163.md) · 70 words
+- [N.J.S.A. 36:2-164. Annual observance](36-2-164.md) · 29 words
+- [N.J.S.A. 36:2-165. "Teen Cancer Awareness Week," third week in January; designated](36-2-165.md) · 41 words
+- [N.J.S.A. 36:2-166. Annual observance](36-2-166.md) · 34 words
+- [N.J.S.A. 36:2-167. "Asperger's Syndrome Awareness Week"; designated](36-2-167.md) · 32 words
+- [N.J.S.A. 36:2-168. Annual observance](36-2-168.md) · 30 words
+- [N.J.S.A. 36:2-169. "Aphasia Awareness Month," June; designated](36-2-169.md) · 52 words
+- [N.J.S.A. 36:2-170. Annual observance](36-2-170.md) · 35 words
+- [N.J.S.A. 36:2-171. "Children's Dental Health Month," February; designated](36-2-171.md) · 38 words
+- [N.J.S.A. 36:2-172. Annual observance](36-2-172.md) · 40 words
+- [N.J.S.A. 36:2-173. "K9 Veterans Day," March 13; designated](36-2-173.md) · 46 words
+- [N.J.S.A. 36:2-174. Women's History Month, March; designated](36-2-174.md) · 40 words
+- [N.J.S.A. 36:2-175. Annual observance](36-2-175.md) · 29 words
+- [N.J.S.A. 36:2-176. "American Red Cross Month," March; designated](36-2-176.md) · 39 words
+- [N.J.S.A. 36:2-177. Annual observance](36-2-177.md) · 38 words
+- [N.J.S.A. 36:2-178. "Alcohol Awareness for New Jersey Youth Month," April; designated](36-2-178.md) · 38 words
+- [N.J.S.A. 36:2-179. Observance](36-2-179.md) · 50 words
+- [N.J.S.A. 36:2-180. "Lupus Awareness Month," May; designated](36-2-180.md) · 65 words
+- [N.J.S.A. 36:2-181. Annual observance](36-2-181.md) · 29 words
+- [N.J.S.A. 36:2-182. "Diabetic Peripheral Neuropathy Awareness Week."](36-2-182.md) · 18 words
+- [N.J.S.A. 36:2-183. Annual observance](36-2-183.md) · 27 words
+- [N.J.S.A. 36:2-184. "Colorectal Cancer Awareness Month," March; designated](36-2-184.md) · 35 words
+- [N.J.S.A. 36:2-185. Annual observance](36-2-185.md) · 27 words
+- [N.J.S.A. 36:2-186. "Donate Life Month," April; designated](36-2-186.md) · 45 words
+- [N.J.S.A. 36:2-187. "Corrections Officer Day," July 30; designated](36-2-187.md) · 33 words
+- [N.J.S.A. 36:2-188. Annual proclamation](36-2-188.md) · 46 words
+- [N.J.S.A. 36:2-189. Flags flown at half-staff at correctional facilities](36-2-189.md) · 42 words
+- [N.J.S.A. 36:2-190. "Men's Health Awareness Month," June; designated](36-2-190.md) · 12 words
+- [N.J.S.A. 36:2-191. Annual observance](36-2-191.md) · 27 words
+- [N.J.S.A. 36:2-192. "Agent Orange Awareness Month," October; designated](36-2-192.md) · 72 words
+- [N.J.S.A. 36:2-193. Annual observance](36-2-193.md) · 31 words
+- [N.J.S.A. 36:2-194. "Neuroendocrine Tumor Cancer Awareness Day," November 10; designated](36-2-194.md) · 73 words
+- [N.J.S.A. 36:2-195. Annual observance](36-2-195.md) · 29 words
+- [N.J.S.A. 36:2-196. Asian Pacific American Heritage Month, May; designated](36-2-196.md) · 41 words
+- [N.J.S.A. 36:2-197. Annual observance](36-2-197.md) · 38 words
+- [N.J.S.A. 36:2-198. "Displaced Homemakers Awareness Month," May; designated](36-2-198.md) · 43 words
+- [N.J.S.A. 36:2-199. Annual observance](36-2-199.md) · 32 words
+- [N.J.S.A. 36:2-200. "Multiple Sclerosis Education and Awareness Month," March; designated](36-2-200.md) · 14 words
+- [N.J.S.A. 36:2-201. Annual observance](36-2-201.md) · 27 words
+- [N.J.S.A. 36:2-202. "Human Trafficking Prevention Month," January; designated](36-2-202.md) · 62 words
+- [N.J.S.A. 36:2-203. Annual observance](36-2-203.md) · 39 words
+- [N.J.S.A. 36:2-204. "Human Trafficking Awareness Day," January 11; designated](36-2-204.md) · 57 words
+- [N.J.S.A. 36:2-205. Annual observance](36-2-205.md) · 40 words
+- [N.J.S.A. 36:2-206. "Neonatal Alloimmune Thrombocytopenia Awareness Day," June 7; designated](36-2-206.md) · 40 words
+- [N.J.S.A. 36:2-207. Annual observance](36-2-207.md) · 39 words
+- [N.J.S.A. 36:2-208. "Children's Product Safety Awareness Month," November; designated](36-2-208.md) · 56 words
+- [N.J.S.A. 36:2-209. Annual observance](36-2-209.md) · 61 words
+- [N.J.S.A. 36:2-210. Implementation of plan to increase public awareness](36-2-210.md) · 44 words
+- [N.J.S.A. 36:2-211. "Clarence Clemons Day," January 11; designated](36-2-211.md) · 34 words
+- [N.J.S.A. 36:2-212. Annual observance](36-2-212.md) · 29 words
+- [N.J.S.A. 36:2-213. "Assistance Animal Recognition Day," Wednesday of second week of August; designated](36-2-213.md) · 55 words
+- [N.J.S.A. 36:2-214. Annual observance](36-2-214.md) · 33 words
+- [N.J.S.A. 36:2-215. "National Dwarfism Awareness Month," October; designated](36-2-215.md) · 48 words
+- [N.J.S.A. 36:2-216. Annual observance](36-2-216.md) · 39 words
+- [N.J.S.A. 36:2-217. "Chronic Obstructive Pulmonary Disease Awareness Month," November; designated](36-2-217.md) · 46 words
+- [N.J.S.A. 36:2-218. Annual observance](36-2-218.md) · 41 words
+- [N.J.S.A. 36:2-219. "Turner Syndrome Awareness Month," February; designated](36-2-219.md) · 32 words
+- [N.J.S.A. 36:2-220. Annual observance](36-2-220.md) · 38 words
+- [N.J.S.A. 36:2-221. "Disability History and Awareness Month," October; designated](36-2-221.md) · 31 words
+- [N.J.S.A. 36:2-222. Annual observance](36-2-222.md) · 43 words
+- [N.J.S.A. 36:2-223. Development, distribution of curriculum guidelines](36-2-223.md) · 49 words
+- [N.J.S.A. 36:2-224. "Teen Dating Violence Awareness and Prevention Month," February; designated](36-2-224.md) · 31 words
+- [N.J.S.A. 36:2-225. Annual observance](36-2-225.md) · 52 words
+- [N.J.S.A. 36:2-226. "Congenital Adrenal Hyperplasia Awareness Month," June; designated](36-2-226.md) · 42 words
+- [N.J.S.A. 36:2-227. Annual observance](36-2-227.md) · 33 words
+- [N.J.S.A. 36:2-228. "Patient Advocate Day," November 15; designated](36-2-228.md) · 60 words
+- [N.J.S.A. 36:2-229. Annual observance](36-2-229.md) · 54 words
+- [N.J.S.A. 36:2-230. "Attention Deficit/Hyperactivity Disorder Awareness Day," January 21; designated](36-2-230.md) · 49 words
+- [N.J.S.A. 36:2-231. Annual observance](36-2-231.md) · 41 words
+- [N.J.S.A. 36:2-232. "Doctors' Day," March 30; designated](36-2-232.md) · 36 words
+- [N.J.S.A. 36:2-233. Annual observance](36-2-233.md) · 28 words
+- [N.J.S.A. 36:2-234. "Military Appreciation Month," May; designated, annual observance](36-2-234.md) · 92 words
+- [N.J.S.A. 36:2-235. "Dominican Pride Day," second Saturday in July; designated](36-2-235.md) · 53 words
+- [N.J.S.A. 36:2-236. "New Jersey Arts, Culture, History, and Tourism Month," June; designated](36-2-236.md) · 40 words
+- [N.J.S.A. 36:2-237. Annual observance](36-2-237.md) · 46 words
+- [N.J.S.A. 36:2-238. "Veterans' Education Awareness Week," second full week in November; designated](36-2-238.md) · 64 words
+- [N.J.S.A. 36:2-239. Annual observance](36-2-239.md) · 30 words
+- [N.J.S.A. 36:2-240. "Pollinator Week"; designated; annual observance](36-2-240.md) · 117 words
+- [N.J.S.A. 36:2-241. "Children's Grief Awareness Day," third Thursday in November; designated](36-2-241.md) · 101 words
+- [N.J.S.A. 36:2-242. Annual observance](36-2-242.md) · 48 words
+- [N.J.S.A. 36:2-243. "Horticultural Therapy Week," third full week in March; designated](36-2-243.md) · 52 words
+- [N.J.S.A. 36:2-244. Annual observance](36-2-244.md) · 41 words
+- [N.J.S.A. 36:2-245. "General Aviation Appreciation Month," May; designated](36-2-245.md) · 30 words
+- [N.J.S.A. 36:2-246. Observance](36-2-246.md) · 32 words
+- [N.J.S.A. 36:2-247. "Male Breast Cancer Awareness Week," third week of October; designated](36-2-247.md) · 43 words
+- [N.J.S.A. 36:2-248. Annual observance](36-2-248.md) · 32 words
+- [N.J.S.A. 36:2-249. "Hunger Action Month," September; designated](36-2-249.md) · 50 words
+- [N.J.S.A. 36:2-250. Annual observance](36-2-250.md) · 43 words
+- [N.J.S.A. 36:2-251. "Gold Star Mothers Appreciation Month," September; designated](36-2-251.md) · 47 words
+- [N.J.S.A. 36:2-252. Annual observance](36-2-252.md) · 32 words
+- [N.J.S.A. 36:2-253. "Linemen Appreciation Month," October; designated](36-2-253.md) · 36 words
+- [N.J.S.A. 36:2-254. Annual observance](36-2-254.md) · 30 words
+- [N.J.S.A. 36:2-255. "ALS Awareness Day," "ALS Awareness Month"; designated](36-2-255.md) · 32 words
+- [N.J.S.A. 36:2-256. Annual observance](36-2-256.md) · 54 words
+- [N.J.S.A. 36:2-257. Dominican Restoration Day, August 16; designated](36-2-257.md) · 50 words
+- [N.J.S.A. 36:2-258. "Sarcoidosis Awareness Month," April; designated](36-2-258.md) · 42 words
+- [N.J.S.A. 36:2-259. Annual observance](36-2-259.md) · 28 words
+- [N.J.S.A. 36:2-260. "New Jersey Gleaning Week," third week in September; designated](36-2-260.md) · 43 words
+- [N.J.S.A. 36:2-261. Annual observance](36-2-261.md) · 28 words
+- [N.J.S.A. 36:2-262. Publicizing](36-2-262.md) · 17 words
+- [N.J.S.A. 36:2-263. "Farmers Against Hunger Day," Wednesday of third week of September; designated](36-2-263.md) · 42 words
+- [N.J.S.A. 36:2-264. Annual observance](36-2-264.md) · 50 words
+- [N.J.S.A. 36:2-265. Publicizing](36-2-265.md) · 17 words
+- [N.J.S.A. 36:2-266. "Coast Guard Week," first week in August; designated](36-2-266.md) · 18 words
+- [N.J.S.A. 36:2-267. City of Cape May honored](36-2-267.md) · 27 words
+- [N.J.S.A. 36:2-268. Annual observance](36-2-268.md) · 29 words
+- [N.J.S.A. 36:2-269. "Hannah G. Solomon Day," January 14; designated](36-2-269.md) · 36 words
+- [N.J.S.A. 36:2-270. Annual observance](36-2-270.md) · 32 words
+- [N.J.S.A. 36:2-271. "Consumer Protection Week," first week of March; designated](36-2-271.md) · 91 words
+- [N.J.S.A. 36:2-272. "Adult Vaccine Preventable Disease Awareness and Improvement Month," August; designated](36-2-272.md) · 43 words
+- [N.J.S.A. 36:2-273. Promotion to raise public awareness](36-2-273.md) · 49 words
+- [N.J.S.A. 36:2-274. "Pancreatic Cancer Awareness Month," November; designated](36-2-274.md) · 38 words
+- [N.J.S.A. 36:2-275. Annual observance](36-2-275.md) · 29 words
+- [N.J.S.A. 36:2-276. "New Jersey Careers in Utilities Week," third week in October; designated](36-2-276.md) · 54 words
+- [N.J.S.A. 36:2-277. Annual observance](36-2-277.md) · 33 words
+- [N.J.S.A. 36:2-278. "Shuck, Sip, and Slurp Weekend," third weekend in October; designated](36-2-278.md) · 28 words
+- [N.J.S.A. 36:2-279. Annual observance](36-2-279.md) · 30 words
+- [N.J.S.A. 36:2-280. Publicizing](36-2-280.md) · 19 words
+- [N.J.S.A. 36:2-283. "Night of Conversation," November 19th; designated](36-2-283.md) · 41 words
+- [N.J.S.A. 36:2-284. Annual observance](36-2-284.md) · 31 words
+- [N.J.S.A. 36:2-285. Senator Joseph Palaia Day, February 3rd; designated](36-2-285.md) · 29 words
+- [N.J.S.A. 36:2-286. Annual observance](36-2-286.md) · 32 words
+- [N.J.S.A. 36:2-287. "Go Gold for Kids with Cancer Awareness Week," third week in September; designated](36-2-287.md) · 56 words
+- [N.J.S.A. 36:2-288. Annual observance](36-2-288.md) · 59 words
+- [N.J.S.A. 36:2-289. "Prader-Willi Syndrome Awareness Month," May; designated](36-2-289.md) · 57 words
+- [N.J.S.A. 36:2-290. Annual observance](36-2-290.md) · 44 words
+- [N.J.S.A. 36:2-291. "Affordable Housing Awareness Month," September; designated](36-2-291.md) · 53 words
+- [N.J.S.A. 36:2-292. Annual observance](36-2-292.md) · 30 words
+- [N.J.S.A. 36:2-293. "Maternal Health Awareness Day," January 23; designated](36-2-293.md) · 96 words
+- [N.J.S.A. 36:2-294. Annual observance](36-2-294.md) · 38 words
+- [N.J.S.A. 36:2-295. "Post-Traumatic Stress Disorder Awareness Day," June 27; designated](36-2-295.md) · 52 words
+- [N.J.S.A. 36:2-296. Annual observance](36-2-296.md) · 32 words
+- [N.J.S.A. 36:2-297. "Genocide Awareness Month," April; designated](36-2-297.md) · 19 words
+- [N.J.S.A. 36:2-298. Annual observance](36-2-298.md) · 27 words
+- [N.J.S.A. 36:2-299. "Mental Health Awareness Month," May; designated](36-2-299.md) · 39 words
+- [N.J.S.A. 36:2-300. Annual observance](36-2-300.md) · 31 words
+- [N.J.S.A. 36:2-301. "Asthma Awareness Month," May; designated](36-2-301.md) · 39 words
+- [N.J.S.A. 36:2-302. Annual observance](36-2-302.md) · 31 words
+- [N.J.S.A. 36:2-303. "ASK Day," June 21; designated](36-2-303.md) · 24 words
+- [N.J.S.A. 36:2-304. Annual observance](36-2-304.md) · 27 words
+- [N.J.S.A. 36:2-305. "World Autism Awareness Day," April 2; designated](36-2-305.md) · 41 words
+- [N.J.S.A. 36:2-306. Annual observance](36-2-306.md) · 41 words
+- [N.J.S.A. 36:2-307. "Constitution Week," September 17 through September 23; designated](36-2-307.md) · 55 words
+- [N.J.S.A. 36:2-308. Annual observance](36-2-308.md) · 28 words
+- [N.J.S.A. 36:2-309. "Concussion Awareness Day," third Friday in September; designated](36-2-309.md) · 76 words
+- [N.J.S.A. 36:2-310. Annual observance](36-2-310.md) · 37 words
+- [N.J.S.A. 36:2-311. "Dyslexia Awareness Month," October; designated](36-2-311.md) · 18 words
+- [N.J.S.A. 36:2-312. Annual observance](36-2-312.md) · 31 words
+- [N.J.S.A. 36:2-313. "Evans Syndrome Awareness Day," September 21; designated](36-2-313.md) · 26 words
+- [N.J.S.A. 36:2-314. Annual Observance](36-2-314.md) · 39 words
+- [N.J.S.A. 36:2-315. "Esophageal Cancer Awareness Month," April; designated](36-2-315.md) · 39 words
+- [N.J.S.A. 36:2-316. Annual observance](36-2-316.md) · 44 words
+- [N.J.S.A. 36:2-317. "Transgender Awareness Week," November 14th through November 20th; designated](36-2-317.md) · 39 words
+- [N.J.S.A. 36:2-318. Annual observance](36-2-318.md) · 29 words
+- [N.J.S.A. 36:2-319. "Transgender Day of Remembrance," November 20th; designated](36-2-319.md) · 35 words
+- [N.J.S.A. 36:2-320. Annual observance](36-2-320.md) · 30 words
+- [N.J.S.A. 36:2-321. "Fibrodysplasia Ossificans Progressiva Awareness Day," April 23; designated](36-2-321.md) · 63 words
+- [N.J.S.A. 36:2-322. Annual observance](36-2-322.md) · 43 words
+- [N.J.S.A. 36:2-323. "Socks for the Homeless Day," February 14; designated](36-2-323.md) · 38 words
+- [N.J.S.A. 36:2-324. Annual observance](36-2-324.md) · 32 words
+- [N.J.S.A. 36:2-325. "Bleeding Disorders Awareness Month," March; designated](36-2-325.md) · 53 words
+- [N.J.S.A. 36:2-326. Annual observance](36-2-326.md) · 41 words
+- [N.J.S.A. 36:2-327. "Professional Social Work Month," March; designated](36-2-327.md) · 43 words
+- [N.J.S.A. 36:2-328. Annual observance](36-2-328.md) · 47 words
+- [N.J.S.A. 36:2-329. "Sikh Awareness and Appreciation Month," April; designated](36-2-329.md) · 44 words
+- [N.J.S.A. 36:2-330. Annual observance](36-2-330.md) · 43 words
+- [N.J.S.A. 36:2-331. "Tourette Syndrome Awareness Day," June 4; designated](36-2-331.md) · 69 words
+- [N.J.S.A. 36:2-332. Annual observance](36-2-332.md) · 45 words
+- [N.J.S.A. 36:2-333. "World Refugee Day," June 20; designated](36-2-333.md) · 33 words
+- [N.J.S.A. 36:2-334. Annual observance](36-2-334.md) · 40 words
+- [N.J.S.A. 36:2-335. Hispanic Journalist Pride Day, September 20; designated](36-2-335.md) · 67 words
+- [N.J.S.A. 36:2-336. "Smart Irrigation Month," July; designated](36-2-336.md) · 44 words
+- [N.J.S.A. 36:2-337. Annual observance](36-2-337.md) · 30 words
+- [N.J.S.A. 36:2-338. Filing of copies of this resolution](36-2-338.md) · 39 words
+- [N.J.S.A. 36:2-339. "Sergeant Dominick Pilla and Corporal Jamie Smith Day," October 3; designated](36-2-339.md) · 49 words
+- [N.J.S.A. 36:2-340. "Disability Employment Awareness Month," October; designated](36-2-340.md) · 40 words
+- [N.J.S.A. 36:2-341. Annual observance](36-2-341.md) · 42 words
+- [N.J.S.A. 36:2-342. "A Day in the Life - Type 1 Diabetes Day," Monday before Thanksgiving; designated](36-2-342.md) · 41 words
+- [N.J.S.A. 36:2-343. Annual observance](36-2-343.md) · 29 words
+- [N.J.S.A. 36:2-344. "Brain Aneurysm Awareness Month," September; designated](36-2-344.md) · 44 words
+- [N.J.S.A. 36:2-345. Annual observance](36-2-345.md) · 41 words
+- [N.J.S.A. 36:2-346. "Doula Appreciation Week," March 22 to March 28; designated](36-2-346.md) · 18 words
+- [N.J.S.A. 36:2-347. Annual observance](36-2-347.md) · 30 words
+- [N.J.S.A. 36:2-348. "Sikh Day," April 14th; designated](36-2-348.md) · 41 words
+- [N.J.S.A. 36:2-349. Annual observance](36-2-349.md) · 41 words
+- [N.J.S.A. 36:2-350. "Food Pantry Donation Month," November; designated](36-2-350.md) · 74 words
+- [N.J.S.A. 36:2-351. Annual observance](36-2-351.md) · 60 words
+- [N.J.S.A. 36:2-352. "Food Waste Prevention Day," Thursday of third week of September; designated](36-2-352.md) · 52 words
+- [N.J.S.A. 36:2-353. Annual observance](36-2-353.md) · 32 words
+- [N.J.S.A. 36:2-354. "Peter Francisco Day," March 15; designated](36-2-354.md) · 59 words
+- [N.J.S.A. 36:2-355. "New Jersey Economic Development Day," second Monday of May; designated](36-2-355.md) · 34 words
+- [N.J.S.A. 36:2-356. Annual observance](36-2-356.md) · 87 words
+- [N.J.S.A. 36:2-357. New Jersey "Dairy Week," last full week of June; designated](36-2-357.md) · 45 words
+- [N.J.S.A. 36:2-358. Annual observance](36-2-358.md) · 31 words
+- [N.J.S.A. 36:2-359. "Buy Local Week," last full week of July; designated](36-2-359.md) · 45 words
+- [N.J.S.A. 36:2-360. Annual observance](36-2-360.md) · 30 words
+- [N.J.S.A. 36:2-361. "Small Business Month," May; designated](36-2-361.md) · 37 words
+- [N.J.S.A. 36:2-362. Annual observance](36-2-362.md) · 49 words
+- [N.J.S.A. 36:2-363. "Portugal Day," June 10; designated](36-2-363.md) · 42 words
+- [N.J.S.A. 36:2-364. Annual observance](36-2-364.md) · 31 words
+- [N.J.S.A. 36:2-365. "Women Veterans Appreciation Day," June 12; designated](36-2-365.md) · 40 words
+- [N.J.S.A. 36:2-366. Annual observance](36-2-366.md) · 41 words
+- [N.J.S.A. 36:2-367. "Knock Out Opioid Abuse Day," October 6; designated](36-2-367.md) · 67 words
+- [N.J.S.A. 36:2-368. Annual observance](36-2-368.md) · 43 words
+- [N.J.S.A. 36:2-369. "Youth Suicide Prevention Awareness Month," September; designated](36-2-369.md) · 59 words
+- [N.J.S.A. 36:2-370. Annual observance](36-2-370.md) · 45 words
+- [N.J.S.A. 36:2-371. "Alice Paul Day," January 11; designated](36-2-371.md) · 27 words
+- [N.J.S.A. 36:2-372. Annual observance](36-2-372.md) · 40 words
+- [N.J.S.A. 36:2-373. "Puerto Rico Day," third Sunday of September; designated](36-2-373.md) · 47 words
+- [N.J.S.A. 36:2-374. Annual observance](36-2-374.md) · 32 words
+- [N.J.S.A. 36:2-375. "Hydrogen and Fuel Cell Day," October 8; designated](36-2-375.md) · 51 words
+- [N.J.S.A. 36:2-376. Annual observance](36-2-376.md) · 34 words
+- [N.J.S.A. 36:2-377. "Pregnancy and Infant Loss Remembrance Month," October; designated](36-2-377.md) · 98 words
+- [N.J.S.A. 36:2-378. Annual observance](36-2-378.md) · 33 words
+- [N.J.S.A. 36:2-379. "Civil War Veterans Recognition Month," May; designated](36-2-379.md) · 34 words
+- [N.J.S.A. 36:2-380. Annual observance](36-2-380.md) · 40 words
+- [N.J.S.A. 36:2-381. Proclamation](36-2-381.md) · 63 words
+- [N.J.S.A. 36:2-382. "Women in Public Office Day," March 19th; designated](36-2-382.md) · 28 words
+- [N.J.S.A. 36:2-383. Annual observance](36-2-383.md) · 27 words
+- [N.J.S.A. 36:2-384. "Obesity Care Week," second week of October; designated](36-2-384.md) · 53 words
+- [N.J.S.A. 36:2-385. Annual observance](36-2-385.md) · 47 words
+- [N.J.S.A. 36:2-386. "Domestic Violence Services Awareness Week," third full week in March; designated](36-2-386.md) · 41 words
+- [N.J.S.A. 36:2-387. Annual observance](36-2-387.md) · 32 words
+- [N.J.S.A. 36:2-388. "NUT Carcinoma Awareness Month," January; designated](36-2-388.md) · 66 words
+- [N.J.S.A. 36:2-389. Annual observance](36-2-389.md) · 41 words
+- [N.J.S.A. 36:2-390. "Financial Literacy Month," April; designated](36-2-390.md) · 44 words
+- [N.J.S.A. 36:2-391. Annual observance](36-2-391.md) · 48 words
+- [N.J.S.A. 36:2-392. "Career and Technical Education Month," February; designated](36-2-392.md) · 36 words
+- [N.J.S.A. 36:2-393. Annual observance](36-2-393.md) · 80 words
+- [N.J.S.A. 36:2-394. "Overdose Awareness Day," August 31; designated](36-2-394.md) · 29 words
+- [N.J.S.A. 36:2-395. Annual observance](36-2-395.md) · 44 words
+- [N.J.S.A. 36:2-396. "Sickle Cell Awareness Month", designated](36-2-396.md) · 42 words
+- [N.J.S.A. 36:2-397. Annual gubernatorial proclamation](36-2-397.md) · 35 words
+- [N.J.S.A. 36:2-398. Manufacturing Week, designated](36-2-398.md) · 37 words
+- [N.J.S.A. 36:2-399. Gubernatorial proclamation](36-2-399.md) · 39 words
+- [N.J.S.A. 36:2-400. "Safe Haven Awareness Month", designated](36-2-400.md) · 16 words
+- [N.J.S.A. 36:2-401. Annual gubernatorial proclamation](36-2-401.md) · 42 words
+- [N.J.S.A. 36:2-402. "COVID-19 Heroes Day," March 9; designated](36-2-402.md) · 20 words
+- [N.J.S.A. 36:2-403. Annual observance](36-2-403.md) · 32 words
+- [N.J.S.A. 36:2-404. "Multiple System Atrophy Awareness Month," March; designated](36-2-404.md) · 13 words
+- [N.J.S.A. 36:2-405. Annual observance](36-2-405.md) · 39 words
+- [N.J.S.A. 36:2-406. "Frederick Douglass Day," February 14; designated](36-2-406.md) · 28 words
+- [N.J.S.A. 36:2-407. Annual observance](36-2-407.md) · 33 words
+- [N.J.S.A. 36:2-408. "Gun Violence Awareness Day", designated](36-2-408.md) · 29 words
+- [N.J.S.A. 36:2-409. Annual observance](36-2-409.md) · 33 words
+- [N.J.S.A. 36:2-410. "Educational Opportunity Fund (EOF) Month", designated](36-2-410.md) · 46 words
+- [N.J.S.A. 36:2-411. Annual observance](36-2-411.md) · 57 words
+- [N.J.S.A. 36:2-412. "Alpha Phi Alpha Day", designated](36-2-412.md) · 45 words
+- [N.J.S.A. 36:2-413. Annual observance](36-2-413.md) · 31 words
+- [N.J.S.A. 36:2-414. "Personal Carbon Footprint Awareness Day", designated](36-2-414.md) · 28 words
+- [N.J.S.A. 36:2-415. Annual observance](36-2-415.md) · 34 words
+- [N.J.S.A. 36:2-416. "International Women's Day" designated](36-2-416.md) · 86 words
+- [N.J.S.A. 36:2-417. Annual observance](36-2-417.md) · 39 words
+- [N.J.S.A. 36:2-418. "Triple Negative Breast Cancer Awareness Month" designated](36-2-418.md) · 14 words
+- [N.J.S.A. 36:2-419. Annual observance](36-2-419.md) · 40 words
+- [N.J.S.A. 36:2-420. "Military Child Appreciation Month", "Military Child Appreciation Week", and "Military Child Appreciation Day" designated](36-2-420.md) · 85 words
+- [N.J.S.A. 36:2-421. Annual observation](36-2-421.md) · 41 words
+- [N.J.S.A. 36:2-422. Borinqueneers Day designated](36-2-422.md) · 7 words
+- [N.J.S.A. 36:2-423. "New Jersey Railroad Workers Day" designated](36-2-423.md) · 35 words
+- [N.J.S.A. 36:2-424. Annual proclamation](36-2-424.md) · 41 words
+- [N.J.S.A. 36:2-425. "First Responders Appreciation Month" designated](36-2-425.md) · 27 words
+- [N.J.S.A. 36:2-426. Annual proclamation](36-2-426.md) · 42 words
+- [N.J.S.A. 36:2-427. "National Apprenticeship Week in New Jersey" designated](36-2-427.md) · 39 words
+- [N.J.S.A. 36:2-428. Annual proclamation](36-2-428.md) · 44 words
+- [N.J.S.A. 36:2-429. "Fred Korematsu Day of Civil Liberties and the Constitution" designated](36-2-429.md) · 41 words
+- [N.J.S.A. 36:2-430. Annual proclamation](36-2-430.md) · 39 words
+- [N.J.S.A. 36:2-431. "Week of the Young Child", first full week in April](36-2-431.md) · 49 words
+- [N.J.S.A. 36:2-432. Annual proclamation](36-2-432.md) · 51 words
+- [N.J.S.A. 36:2-433. "Upcycling Day" designated](36-2-433.md) · 52 words
+- [N.J.S.A. 36:2-434. Annual proclamation](36-2-434.md) · 42 words
+- [N.J.S.A. 36:2-435. "New Jersey Native Plants Month" designated](36-2-435.md) · 56 words
+- [N.J.S.A. 36:2-436. Annual proclamation](36-2-436.md) · 96 words
+- [N.J.S.A. 36:2-437. "Muslim Heritage Month" designated; annual proclamation](36-2-437.md) · 55 words
+- [N.J.S.A. 36:2-438. "Day of the Girl" designated, October 11](36-2-438.md) · 59 words
+- [N.J.S.A. 36:2-439. Annual proclamation](36-2-439.md) · 46 words
+- [N.J.S.A. 36:2-440. "Period Poverty Awareness Week" established, last full week of May](36-2-440.md) · 35 words
+- [N.J.S.A. 36:2-441. Annual proclamation](36-2-441.md) · 30 words
+- [N.J.S.A. 36:2-442. "Arthritis Awareness Month" established, month of May](36-2-442.md) · 27 words
+- [N.J.S.A. 36:2-443. Annual proclamation](36-2-443.md) · 41 words
+- [N.J.S.A. 36:2-444. "Kids Entrepreneurship Awareness Week" established, second week of June](36-2-444.md) · 42 words
+- [N.J.S.A. 36:2-445. Annual proclamation](36-2-445.md) · 30 words
+- [N.J.S.A. 36:2-446. Department of Labor and Workforce Development, publicize](36-2-446.md) · 21 words
+- [N.J.S.A. 36:2-447. "Larry Doby Day" designated](36-2-447.md) · 29 words
+- [N.J.S.A. 36:2-448. Annual proclamation](36-2-448.md) · 24 words
+- [N.J.S.A. 36:2-449. "Fentanyl Poisoning Awareness Day" designated, July 14](36-2-449.md) · 46 words
+- [N.J.S.A. 36:2-450. Annual proclamation](36-2-450.md) · 30 words
+- [N.J.S.A. 36:2-451. "Civic Health Month", August](36-2-451.md) · 40 words
+- [N.J.S.A. 36:2-452. Annual proclamation](36-2-452.md) · 42 words
+- [N.J.S.A. 36:2-453. "New Jersey Rail Safety Week", third full week of September](36-2-453.md) · 48 words
+- [N.J.S.A. 36:2-454. Annual proclamation](36-2-454.md) · 45 words
+- [N.J.S.A. 36:2-455. Lunar New Year in New Jersey, declared](36-2-455.md) · 37 words
+- [N.J.S.A. 36:2-456. Annual proclamation](36-2-456.md) · 43 words
+- [N.J.S.A. 36:2-457. Kimchi Day designated, November 22](36-2-457.md) · 11 words
+- [N.J.S.A. 36:2-458. Annual proclamation](36-2-458.md) · 32 words
+- [N.J.S.A. 36:2-459. "Crisis Professionals Day", fourth Wednesday in May](36-2-459.md) · 58 words
+- [N.J.S.A. 36:2-460. Annual proclamation](36-2-460.md) · 47 words
+- [N.J.S.A. 36:2-461. Hindu Heritage Month, October](36-2-461.md) · 20 words
+- [N.J.S.A. 36:2-462. Annual proclamation](36-2-462.md) · 30 words
+- [N.J.S.A. 36:2-463. World Day of Remembrance for Road Traffic Victims, third Sunday of November](36-2-463.md) · 23 words
+- [N.J.S.A. 36:2-464. Annual proclamation](36-2-464.md) · 48 words
+- [N.J.S.A. 36:2-465. "Professional Engineers Month", August](36-2-465.md) · 30 words
+- [N.J.S.A. 36:2-466. Annual proclamation](36-2-466.md) · 32 words
+- [N.J.S.A. 36:2-467. "Wounded Warrior Appreciation Week", first full week of May](36-2-467.md) · 57 words
+- [N.J.S.A. 36:2-468. Proclamation](36-2-468.md) · 30 words
+- [N.J.S.A. 36:2-469. New Jersey declared "Purple Heart State"](36-2-469.md) · 18 words
+- [N.J.S.A. 36:2-470. "PSRPs in Our Schools Day," second Friday in December](36-2-470.md) · 32 words
+- [N.J.S.A. 36:2-471. Governor, Legislature, recognition, commendation](36-2-471.md) · 38 words
+- [N.J.S.A. 36:2-472. "Tardive Dyskinesia Awareness Week", first full week of May](36-2-472.md) · 37 words
+- [N.J.S.A. 36:2-473. Annual proclamation](36-2-473.md) · 26 words
+- [N.J.S.A. 36:2-474. Ruby Bridges Walk to School Day, November 14](36-2-474.md) · 15 words
+- [N.J.S.A. 36:2-475. Annual proclamation](36-2-475.md) · 36 words
+- [N.J.S.A. 36:2-476. "Amyloidosis Awareness Month"](36-2-476.md) · 65 words
+- [N.J.S.A. 36:2-477. Annual proclamation](36-2-477.md) · 30 words
+- [N.J.S.A. 36:2-478. "Paul Robeson Day", April 9](36-2-478.md) · 30 words
+- [N.J.S.A. 36:2-479. Annual proclamation](36-2-479.md) · 31 words
+- [N.J.S.A. 36:2-480. Six Triple Eight Day in New Jersey, May 18](36-2-480.md) · 44 words
+- [N.J.S.A. 36:2-481. Annual proclamation](36-2-481.md) · 34 words
+- [N.J.S.A. 36:2-482. Necrotizing Enterocolitis Awareness Day in New Jersey, May 17](36-2-482.md) · 16 words
+- [N.J.S.A. 36:2-483. Annual proclamation](36-2-483.md) · 42 words
+- [N.J.S.A. 36:2-484. Tuberous Sclerosis Complex Awareness Day in New Jersey, May 15](36-2-484.md) · 17 words
+- [N.J.S.A. 36:2-485. Annual proclamation](36-2-485.md) · 43 words
+- [N.J.S.A. 36:2-486. "International Widows' Day", June 23](36-2-486.md) · 24 words
+- [N.J.S.A. 36:2-487. Annual proclamation](36-2-487.md) · 29 words
+- [N.J.S.A. 36:2-488. as “Cleft and Craniofacial Awareness and Prevention Month” in New Jersey, July](36-2-488.md) · 60 words
+- [N.J.S.A. 36:2-489. Annual proclamation](36-2-489.md) · 50 words
+- [N.J.S.A. 36:2-490. “Brian Sicknick Day”, July 30](36-2-490.md) · 38 words
+- [N.J.S.A. 36:2-491. Annual proclamation](36-2-491.md) · 24 words
+- [N.J.S.A. 36:2-492. “Honor Your Hometown Weekend,” last weekend in October](36-2-492.md) · 43 words
+- [N.J.S.A. 36:2-493. Annual proclamation](36-2-493.md) · 66 words
+- [N.J.S.A. 36:2-494. “Nonprofit Day,” August 17](36-2-494.md) · 29 words
+- [N.J.S.A. 36:2-495. Annual proclamation](36-2-495.md) · 28 words
+- [N.J.S.A. 36:2-496. “National Adoption Day,” Saturday before Thanksgiving; “National Adoption Month,” November](36-2-496.md) · 72 words
+- [N.J.S.A. 36:2-497. Annual proclamation](36-2-497.md) · 52 words
+- [N.J.S.A. 36:2-498. “Reentry Week”, last week of April](36-2-498.md) · 45 words
+- [N.J.S.A. 36:2-499. Annual proclamation](36-2-499.md) · 27 words
+- [N.J.S.A. 36:2-500. “Clarence ‘Coach C’ Collins Day,” July 30](36-2-500.md) · 32 words
+- [N.J.S.A. 36:2-501. Annual proclamation](36-2-501.md) · 23 words
+- [N.J.S.A. 36:2-502. “Menstrual Toxic Shock Syndrome Awareness Day,” March 30](36-2-502.md) · 22 words
+- [N.J.S.A. 36:2-503. Annual proclamation](36-2-503.md) · 44 words
+- [N.J.S.A. 36:2-504. U.S. Hostage and Wrongful Detainee Day, March 9](36-2-504.md) · 57 words
+- [N.J.S.A. 36:2-505. Hostage and Wrongful Detainee Flag raising](36-2-505.md) · 133 words
+- [N.J.S.A. 36:2-506. “Christina Grimmie Day,” June 10](36-2-506.md) · 40 words
+- [N.J.S.A. 36:2-507. Annual proclamation](36-2-507.md) · 23 words

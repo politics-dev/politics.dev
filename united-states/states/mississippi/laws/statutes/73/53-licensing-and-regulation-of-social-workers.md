@@ -1,0 +1,503 @@
+---
+code: us-ms/statutes/73
+place: us-ms
+title: "Title 73. Professions and Vocations"
+chapter: "Chapter 53.. Licensing and Regulation of Social Workers"
+sections: 18
+words: 6890
+as_of: "Release 78, July 2020"
+source: "https://www.sos.ms.gov/"
+---
+
+# Chapter 53.. Licensing and Regulation of Social Workers
+
+[United States](../../../../../README.md) › [Mississippi](../../../README.md) › [Mississippi Code of 1972](../README.md) › [Title 73. Professions and Vocations](README.md) › **Chapter 53.. Licensing and Regulation of Social Workers**
+
+18 sections, word for word from the Mississippi Legislature, by way of Public.Resource.Org and UniCourt. Release 78, July 2020.
+
+- [Miss. Code § 73-53-1. Legislative declarations and intent.](#73-53-1)
+- [Miss. Code § 73-53-3. Definitions.](#73-53-3)
+- [Miss. Code § 73-53-5. Construction and effect of chapter.](#73-53-5)
+- [Miss. Code § 73-53-7. Licensure as prerequisite to performance of services and use of certain titles or letters; grandfathering provisions; penalties for violating provisions of chapter.](#73-53-7)
+- [Miss. Code § 73-53-8. Creation of Board of Examiners for Social Workers and Marriage and Family Therapists; composition of board; powers and duties of board.](#73-53-8)
+- [Miss. Code § 73-53-9. Repealed.](#73-53-9)
+- [Miss. Code § 73-53-10. Fiscal support of board.](#73-53-10)
+- [Miss. Code § 73-53-11. Powers and duties of board.](#73-53-11)
+- [Miss. Code § 73-53-13. Licensure prerequisites.](#73-53-13)
+- [Miss. Code § 73-53-15. Licensure; application; license fees and renewal; temporary license.](#73-53-15)
+- [Miss. Code § 73-53-17. Standards of conduct.](#73-53-17)
+- [Miss. Code § 73-53-19. Complaints against licensee.](#73-53-19)
+- [Miss. Code § 73-53-21. Request for hearing following denial of license; disciplinary proceedings, notice and hearing.](#73-53-21)
+- [Miss. Code § 73-53-23. Disciplinary sanctions; advisory letter; assessment for investigation and prosecution costs.](#73-53-23)
+- [Miss. Code § 73-53-25. Appeals from disciplinary decisions.](#73-53-25)
+- [Miss. Code § 73-53-27. Taking testimony; record of disciplinary proceedings; surrender of suspended or revoked license.](#73-53-27)
+- [Miss. Code § 73-53-29. Confidentiality and privileged information obtained during consultation; exceptions.](#73-53-29)
+- [Miss. Code § 73-53-31. Licensed certified/clinical social worker authorized to perform services that are within the lawful scope of the practice of marriage and family therapy under certain circumstances.](#73-53-31)
+
+<!-- section us-ms/statutes/73/73-53-1 -->
+<a name="73-53-1"></a>
+
+## Miss. Code § 73-53-1. Legislative declarations and intent.
+
+<sub>[us-ms/statutes/73/73-53-1](#73-53-1)</sub>
+
+It is declared to be the policy of the State of Mississippi that the profession of social work affects the public health, safety and welfare and requires appropriate regulation and control in the public interest. It is the intent of this chapter to protect the people of Mississippi by promoting high standards of professional performance for those engaged in the profession of social work by regulating the title and by setting standards of qualification, education, training and experience for those who engage, or seek to engage, in the practice of social work.
+
+*History:* Laws, 1987, ch. 421, § 1; Laws, 2011, ch. 462, § 1, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/73/73-53-3 -->
+<a name="73-53-3"></a>
+
+## Miss. Code § 73-53-3. Definitions.
+
+<sub>[us-ms/statutes/73/73-53-3](#73-53-3)</sub>
+
+As used in this chapter:
+
+“Board” means the Board of Examiners for Social Workers and Marriage and Family Therapists created under Section 73-53-8.
+
+“Social work practice” means the professional activity directed at enhancing, protecting or restoring people’s capacity for social functioning, whether impaired by physical, environmental or emotional factors.
+
+“Master’s social work practice” means the application of social work theory, knowledge, methods and ethics and the professional use of self to restore or enhance social, psychosocial, or biopsychosocial functioning of individuals, couples, families, groups, organizations and communities. Master’s social work practice includes the application of specialized knowledge and advanced practice skills in the areas of assessment, treatment planning, implementation and evaluation, case management, information and referral, counseling, supervision, consultation, education, research, advocacy, community organization and the development, implementation, and administration of policies, programs and activities. Under supervision as provided in this chapter, the practice of master’s social work may include the practices reserved to clinical social workers.
+
+“Macro social work practice” focuses on changing larger systems, such as communities and organizations. It encompasses a broad spectrum of practice, including planning, program development, community organizing, policy analysis, legislative advocacy, program evaluation, task-oriented group work, community education, and human services management.
+
+“Clinical social work practice” means the application of social work methods, knowledge, theory, and ethics in the application of specialized clinical knowledge and advanced clinical skill in areas of assessment, diagnosis, and treatment of mental, emotional, and behavioral disorders, conditions, and addictions. This involves the professional application of psychotherapeutic and family systems theories and techniques in the delivery of therapy services to those persons. Licensed clinical social workers may provide evaluations consistent with the scope of their education, training and experience, which shall occur within the context of a therapeutic relationship.
+
+“Clinical supervision” means an interactional professional relationship between a supervisor and a social worker that provides evaluation and direction over the supervisee’s practice of clinical social work and promotes continued development of the social worker’s knowledge, skills, and abilities to engage in the practice of clinical social work in an ethical and competent manner. “Approved clinical supervisor” means a licensed clinical social worker who has met the qualifications to be a clinical supervisor as determined by the board.
+
+“Supervision” means the professional relationship between a supervisor and a social worker that provides evaluation and direction over the services provided by the social worker and promotes continued development of the social worker’s knowledge, skills and abilities to provide social work services in an ethical and competent manner.
+
+“Examination(s)” means that test or exam which is endorsed and prescribed by the Association of Social Work Boards.
+
+“ASWB” means Association of Social Work Boards.
+
+“Advertise” means, but is not limited to, issuing or causing to be distributed any card, sign or device to any person; causing, permitting or allowing any sign or marking on or in any building; broadcasting by radio, television, or the Internet; or advertising by any other means designed to secure public attention.
+
+“Use a title or description of” means to hold oneself out to the public as having a particular status by means of stating it on signs, mailboxes, address plates, stationery, announcements, calling cards, the Internet or other instruments of professional identification.
+
+“Person” means any individual, firm, corporation, partnership, organization or body politic.
+
+“Continuing education” means education and training that are oriented to maintain, improve or enhance social work practice knowledge and skills at the post-baccalaureate level. “Continuing education hour” means a sixty-minute clock hour of instruction, not including breaks or meals.
+
+*History:* Laws, 1987, ch. 421, § 2; Laws, 1997, ch. 516, § 23; reenacted without change, Laws, 1999, ch. 438, § 1; reenacted without change, Laws, 2001, ch. 421, § 1; reenacted and amended, Laws, 2011, ch. 462, § 2; reenacted without change, Laws, 2014, ch. 395, § 1, eff from and after July 1, 2014; reenacted without change, Laws, 2018, ch. 403, § 1, eff from and after July 1, 2018.
+
+<!-- section us-ms/statutes/73/73-53-5 -->
+<a name="73-53-5"></a>
+
+## Miss. Code § 73-53-5. Construction and effect of chapter.
+
+<sub>[us-ms/statutes/73/73-53-5](#73-53-5)</sub>
+
+(1) No provision in this chapter shall be construed to prevent individuals licensed or certified by this state, whose activities overlap with the practice of social work, from carrying out the functions covered by their respective licenses or certificates, or to prevent ministers or individuals engaged in professional counseling who have recognized professional degrees in counseling, guidance or a related counseling field, whose activities overlap with the practice of social work, from carrying out the functions for which they have been trained, provided that such ministers or individuals shall not hold themselves out to the public by any title set out in this chapter.
+
+(2) No provision in this chapter shall be construed to apply to or in any way interfere with any office, officer, agency or employee of the United States of America, while such office, officer, agency or employee is engaging in the performance of official duties within the course and scope of such employment or duties.
+
+(3) No provision of this chapter shall be construed to apply to or in any way interfere with an individual who performs services described by this chapter solely for the benefit of a member of that individual’s family without compensation.
+
+(4) No provision of this chapter shall be construed to apply to or in any way interfere with the activities and services of a student while pursuing a course of professional education qualifying as education under this chapter if these activities or services constitute a part of such student’s supervised course of study and such activities are supervised by a licensee under this chapter.
+
+*History:* Laws, 1987, ch. 421, § 3; Laws, 1993, ch. 498, § 1; Laws, 2011, ch. 462, § 3, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/73/73-53-7 -->
+<a name="73-53-7"></a>
+
+## Miss. Code § 73-53-7. Licensure as prerequisite to performance of services and use of certain titles or letters; grandfathering provisions; penalties for violating provisions of chapter.
+
+<sub>[us-ms/statutes/73/73-53-7](#73-53-7)</sub>
+
+(1) A person, corporation, association or business entity shall not use, cause to be used or advertise in connection with that person’s or party’s name or the name or activity of the business the words, “social worker,” “licensed social worker,” “licensed master’s social worker,” “licensed certified social worker,” “licensed clinical social worker,” the letters “SW,” “LSW,” “LMSW,” “LCSW” and/or any words, combination of words, abbreviations, or insignia indicating or implying directly or indirectly that social work services are provided or supplied unless those services are provided by a person holding a valid and current license issued under this chapter or under the supervision (as provided by board rule) of a licensed certified social worker with a valid and current license issued under this chapter.
+
+A person who does not hold a valid and current license issued by the board shall not practice social work, nor advertise the performance of that practice.
+
+A person or party who engages in or attempts to engage in the conduct described by this section is considered to be engaged in the practice of social work.
+
+(2) Any person not licensed under this chapter on July 1, 1993, who is actively engaged in the practice of social work before July 1, 1994, as an employee of the State of Mississippi or any agency, political subdivision or municipality thereof or any community action agency or Head Start agency, and who is not eligible to be issued a license under subsection (3) of this section, shall be issued a provisional license as a licensed social worker by the board, if the person applies for such provisional license before July 1, 1994, and, at the time that the application is made, the person is so actively engaged. The license shall be issued by the board upon application therefor, the submission of proof satisfactory to the board of the applicant’s employment in the practice of social work as provided in this subsection, and the payment of the appropriate fee. Such license shall be valid for a maximum period of two (2) years, but not to extend past June 30, 1995, during which time the provisional licensee must pass the ASWB social work examination at the basic level.
+
+(3) From and after July 1, 2001, any person violating the provisions of this chapter shall be guilty of a misdemeanor and, upon conviction, shall be fined an amount not to exceed Five Hundred Dollars ($500.00) for his first violation, One Thousand Dollars ($1,000.00) for the second violation, and Five Thousand Dollars ($5,000.00) for the third and each subsequent violation.
+
+*History:* Laws, 1987, ch. 421, § 4; Laws, 1993, ch. 498, § 2; Laws, 1994, ch. 368, § 1; Laws, 2000, ch. 565, § 2; Laws, 2001, ch. 421, § 2; Laws, 2011, ch. 462, § 4, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/73/73-53-8 -->
+<a name="73-53-8"></a>
+
+## Miss. Code § 73-53-8. Creation of Board of Examiners for Social Workers and Marriage and Family Therapists; composition of board; powers and duties of board.
+
+<sub>[us-ms/statutes/73/73-53-8](#73-53-8)</sub>
+
+(1) There is created the Board of Examiners for Social Workers and Marriage and Family Therapists to license and regulate social workers and marriage and family therapists. The board shall be composed of ten (10) members, six (6) of which shall be social workers and four (4) of which shall be marriage and family therapists.
+
+(2) Of the social worker members of the board, two (2) must be licensed social workers, and four (4) must be licensed master social workers or licensed certified social workers or a combination thereof. The marriage and family therapist members of the board must be licensed marriage and family therapists. For at least two (2) years immediately preceding his or her appointment, each marriage and family therapist appointee must have been actively engaged as a marriage and family therapist in rendering professional services in marriage and family therapy, or in the education and training of master’s, doctoral or post-doctoral students of marriage and family therapy, or in marriage and family therapy research, and during the two (2) years preceding his or her appointment, must have spent the majority of the time devoted to that activity in this state. The initial marriage and family therapist appointees shall be deemed to be and shall become licensed practicing marriage and family therapists immediately upon their appointment and qualification as members of the board. All subsequent marriage and family therapist appointees to the board must be licensed marriage and family therapists before their appointment.
+
+(3) The Governor shall appoint six (6) members of the board, four (4) of which shall be social workers and two (2) of which shall be marriage and family therapists, and the Lieutenant Governor shall appoint four (4) members of the board, two (2) of which shall be social workers and two (2) of which shall be marriage and family therapists. Social worker members of the board shall be appointed from nominations submitted by the Mississippi Chapter of the National Association of Social Workers, and marriage and family therapist members of the board shall be appointed from nominations submitted by the Mississippi Association for Marriage and Family Therapy. All appointments shall be made with the advice and consent of the Senate.
+
+(4) The initial appointments to the board shall be made as follows: The Governor shall appoint one (1) social worker member for a term that expires on June 30, 1999, one (1) social worker member for a term that expires on June 30, 2001, two (2) social worker members for terms that expire on June 30, 2002, one (1) marriage and family therapist member for a term that expires on June 30, 1998, and one (1) marriage and family therapist member for a term that expires on June 30, 2000. The Lieutenant Governor shall appoint one (1) social worker member for a term that expires on June 30, 1998, one (1) social worker member for a term that expires on June 30, 2000, one (1) marriage and family therapist member for a term that expires on June 30, 1999, and one (1) marriage and family therapist member of the board for a term that expires on June 30, 2001. After the expiration of the initial terms, all subsequent appointments shall be made by the original appointing authorities for terms of four (4) years from the expiration date of the previous term. Upon the expiration of his or her term of office, a board member shall continue to serve until his or her successor has been appointed and has qualified. No person may be appointed more than once to fill an unexpired term or more than two (2) consecutive full terms.
+
+(5) Any vacancy on the board before the expiration of a term shall be filled by appointment of the original appointing authority for the remainder of the unexpired term. Appointments to fill vacancies shall be made from nominations submitted by the appropriate organization as specified in subsection (2) of this section for the position being filled.
+
+(6) The appointing authorities shall give due regard to geographic distribution, race and sex in making all appointments to the board.
+
+(7) The board shall select one (1) of its members to serve as chairman during the term of his or her appointment to the board. No person may serve as chairman for more than four (4) years. The board may remove any member of the board or the chairman from his or her position as chairman for (a) malfeasance in office, or (b) conviction of a felony or a crime of moral turpitude while in office, or (c) failure to attend three (3) consecutive board meetings. However, no member may be removed until after a public hearing of the charges against him or her, and at least thirty (30) days’ prior written notice to the accused member of the charges against him or her and of the date fixed for such hearing. No board member shall participate in any matter before the board in which he has a pecuniary interest, personal bias or other similar conflict of interest.
+
+(8) Board members shall receive no compensation for their services, but shall be reimbursed for their actual and necessary expenses incurred in the performance of official board business as provided in Section 25-3-41.
+
+(9) Four (4) social worker members and three (3) marriage and family therapist members of the board shall constitute a quorum of the board. In making its decisions and taking actions affecting the members of one (1) of the professions regulated by the board, the board shall consider the recommendations of the board members who are members of that profession. If the board is unable to have a quorum present at a regularly scheduled meeting location, the board may allow other members to participate in the meeting by telephone or other electronic means. In the case of an administrative hearing, when recusals from the process are necessary, a quorum may consist of a simple majority of six (6) members.
+
+(10) The principal office of the board shall be in the City of Jackson, but the board may act and exercise all of its powers at any other place. The board shall adopt an official seal, which shall be judicially noticed and which shall be affixed to all licenses issued by the board.
+
+(11) The board is authorized to employ, subject to the approval of the State Personnel Board, an executive director and such attorneys, experts and other employees as it may, from time to time, find necessary for the proper performance of its duties and for which the necessary funds are available, and to set the salary of the executive director, subject to the approval of the State Personnel Board.
+
+(12) The board, by a majority vote, from time to time, may make such provisions as it deems appropriate to authorize the performance by any board member or members, employee or other agent of the board of any function given the board in this chapter or Sections 73-54-1 through 73-54-39.
+
+*History:* Laws, 1997, ch. 516, § 21, reenacted without change, Laws, 1999, ch. 438, § 2; reenacted and amended, Laws, 2001, ch. 421, § 3; reenacted and amended, Laws, 2011, ch. 462, § 5; reenacted and amended, Laws, 2014, ch. 395, § 2, eff from and after July 1, 2014; reenacted without change, Laws, 2018, ch. 403, § 2, effective from and after July 1, 2018.
+
+<!-- section us-ms/statutes/73/73-53-9 -->
+<a name="73-53-9"></a>
+
+## Miss. Code § 73-53-9. Repealed.
+
+<sub>[us-ms/statutes/73/73-53-9](#73-53-9)</sub>
+
+Repealed by Laws of 1997, ch. 516, § 26, eff from and after July 1, 1997.
+
+[Laws, 1987, ch. 421, § 5]
+
+<!-- section us-ms/statutes/73/73-53-10 -->
+<a name="73-53-10"></a>
+
+## Miss. Code § 73-53-10. Fiscal support of board.
+
+<sub>[us-ms/statutes/73/73-53-10](#73-53-10)</sub>
+
+(1) No appropriations from the State General Fund shall be used to operate the board. The board shall be supported by fees collected for license application and renewal and/or other monies raised by the board.
+
+(2) All fees and any other monies received by the board shall be deposited in a special fund that is created in the State Treasury and shall be used for the implementation and administration of this chapter and Sections 73-54-1 through 73-54-39 when appropriated by the Legislature for such purpose. The monies in the special fund shall be subject to all provisions of the state budget laws that are applicable to special fund agencies, and shall be disbursed by the State Treasurer only upon warrants issued by the State Fiscal Officer upon requisitions signed by a designated board member and staff member designated by the board. Any interest earned on this special fund shall be credited by the State Treasurer to the fund and shall not be paid into the State General Fund. Any unexpended monies remaining in the special fund at the end of a fiscal year shall not lapse into the State General Fund.
+
+*History:* Laws, 1997, ch. 516, § 22; reenacted without change, Laws, 1999, ch. 438, § 3; reenacted without change, Laws, 2001, ch. 421, § 4; reenacted and amended, Laws, 2011, ch. 462, § 6; reenacted without change, Laws, 2014, ch. 395, § 3, eff from and after July 1, 2014; reenacted without change, Laws, 2018, ch. 403, § 3, eff from and after July 1, 2018.
+
+<!-- section us-ms/statutes/73/73-53-11 -->
+<a name="73-53-11"></a>
+
+## Miss. Code § 73-53-11. Powers and duties of board.
+
+<sub>[us-ms/statutes/73/73-53-11](#73-53-11)</sub>
+
+(1) In addition to the duties set forth elsewhere in this chapter and in Sections 73-54-1 through 73-54-39, the board is authorized to:
+
+(a) Review the quality and availability of social work services provided in this state and make recommendations for change to the Legislature;
+
+(b) Recommend to the appropriate law enforcement official the bringing of civil actions to seek injunctions and other relief against individuals engaged in the unlicensed practice of social work or marriage and family therapy for violations of this chapter or Sections 73-54-1 through 73-54-39;
+
+(c) Adopt, amend or repeal any rules or regulations necessary to carry out the purposes of this chapter and Sections 73-54-1 through 73-54-39 and the duties and responsibilities of the board;
+
+(d) Examine and determine the qualifications and fitness of applicants for licenses to practice social work and marriage and family therapy in this state and prepare or approve and conduct all examinations of applicants for licensure;
+
+(e) Issue, renew, deny, suspend or revoke licenses to practice social work and marriage and family therapy in this state or otherwise discipline individuals licensed by the board;
+
+(f) Investigate alleged or suspected violations of the provisions of this chapter and Sections 73-54-1 through 73-54-39 or other laws of this state pertaining to social work and marriage and family therapy and any rules and regulations adopted by the board;
+
+(g) Establish reasonable fees for application for examination, certificates of licensure and renewal, and other services provided by the board, not to exceed the amounts specified in Section 73-53-15;
+
+(h) Issue subpoenas for the attendance and testimony of witnesses and the production of papers, records or other documentary evidence. Any member of the board may administer oaths or affirmations to witnesses appearing before the board. If in any proceeding before the board any witness fails or refuses to attend upon subpoena issued by the board, refuses to testify, or refuses to produce any books and papers the production of which is called for by the subpoena, the attendance of that witness and the giving of his testimony and the production of the books and papers shall be enforced by any court of competent jurisdiction of this state in the manner provided for the enforcement of attendance and testimony of witnesses in civil cases in the courts of this state;
+
+(i) Maintain an office and employ or retain appropriate personnel to carry out the powers and duties of the board;
+
+(j) Adopt a code of ethics for licensed social workers that includes the current National Association of Social Workers Code of Ethics, and a code of ethics for licensed marriage and family therapists that includes the American Association for Marriage and Family Therapy Code of Ethics.
+
+(k) Regulate the practice of social work and marriage and family therapy by interpreting and enforcing this chapter and Sections 73-54-1 through 73-54-39;
+
+(l) Provide for the examination and supervision requirements for social workers and marriage and family therapists;
+
+(m) Establish mechanisms for assessing the continuing professional competence of social workers and marriage and family therapists;
+
+(n) Set criteria for continuing education;
+
+(o) Establish and collect fees for sustaining the necessary operation and expenses of the board;
+
+(p) Publish, at least annually, final disciplinary actions against licensees;
+
+(q) Report final disciplinary action taken against a licensee to other state or federal regulatory agencies and to a national disciplinary database recognized by the board or as required by law;
+
+(r) Share documents, materials, or other information, including confidential and privileged documents, materials, or information, received or maintained by the board with other state or federal agencies and with a national disciplinary database recognized by the board or as required by law, provided that the recipient agrees to maintain the confidentiality and privileged status of the document, material, or other information;
+
+(s) Participate in or conduct performance audits;
+
+(t) Through its employees and/or representatives, enter and make inspections of any workplace or practice of a social worker or marriage and family therapist who is subject to investigation by the board in order to inspect and/or copy any record pertaining to clients or the practice of social work or marriage and family therapy under this chapter and/or Sections 73-54-1 through 73-54-39; and
+
+(u) Conduct a criminal history records check on licensees whose licensure is subject to investigation by the board and on applicants for licensure. In order to determine the applicant’s or licensee’s suitability for licensing, the applicant or licensee shall undergo a fingerprint-based criminal history records check of the Mississippi central criminal database and the Federal Bureau of Investigation criminal history database. Each applicant or licensee, as applicable, shall submit a full set of the applicant’s fingerprints in a form and manner prescribed by the board, which shall be forwarded to the Mississippi Department of Public Safety (department) and the Federal Bureau of Investigation Identification Division for this purpose. The department shall disseminate the results of the state check and the national check to the board for a suitability determination. The board shall be authorized to charge and collect from the applicant or licensee, in addition to all other applicable fees and costs, any amount as may be incurred by the board in requesting and obtaining state and national criminal history records information on the applicant or licensee.
+
+Any and all state or national criminal history records information obtained by the board that is not already a matter of public record shall be deemed nonpublic and confidential information restricted to the exclusive use of the board, its members, officers, investigators, agents and attorneys in evaluating the applicant’s or licensee’s eligibility or disqualification for licensure, and shall be exempt from the Mississippi Public Records Act of 1983. Except when introduced into evidence in a hearing before the board to determine licensure, no such information or records related thereto shall, without the written consent of the applicant or licensee or by order of a court of competent jurisdiction, be released or otherwise disclosed by the board to any other person or agency.
+
+(2) The board shall have such other powers as may be required to carry out the provisions of this chapter.
+
+(3) The powers and duties enumerated in this section are granted for the purpose of enabling the board to safeguard the public health, safety and welfare against unqualified or incompetent practitioners of social work or marriage and family therapy, and are to be liberally construed to accomplish this objective.
+
+*History:* Laws, 1987, ch. 421, § 6; Laws, 1997, ch. 516, § 24; reenacted without change, Laws, 1999, ch. 438, § 4; reenacted without change, Laws, 2001, ch. 421, § 5; reenacted and amended, Laws, 2011, ch. 462, § 7; reenacted without change, Laws, 2014, ch. 395, § 4, eff from and after July 1, 2014; reenacted without change, Laws, 2018, ch. 403, § 4, eff from and after July 1, 2018.
+
+<!-- section us-ms/statutes/73/73-53-13 -->
+<a name="73-53-13"></a>
+
+## Miss. Code § 73-53-13. Licensure prerequisites.
+
+<sub>[us-ms/statutes/73/73-53-13](#73-53-13)</sub>
+
+The board shall issue the appropriate license to applicants who meet the qualifications of this section.
+
+A license as a “licensed social worker” shall be issued to an applicant who demonstrates to the satisfaction of the board that he or she meets the following qualifications:
+
+Has a baccalaureate degree in social work from a college or university accredited by the Council on Social Work Education or Southern Association of Colleges and Schools and has satisfactorily completed the Association for Social Work Boards (ASWB) examination for this license; or
+
+Has a comparable license or registration from another state or territory of the United States of America that imposes qualifications substantially similar to those of this chapter.
+
+A license as a “licensed master’s social worker” shall be issued to an applicant who demonstrates to the satisfaction of the board that he or she meets the following qualifications:
+
+Has a doctorate or master’s degree from a school of social work accredited by the Council on Social Work Education; and
+
+Has satisfactorily completed the ASWB examination for this license; or
+
+Has a comparable license or registration from another state or territory of the United States of America that imposes qualifications substantially similar to those of this chapter.
+
+A license as a “licensed certified social worker” shall be issued to an applicant who demonstrates to the satisfaction of the board that he or she meets the following qualifications:
+
+Is licensed under this section as a “master’s social worker”; and
+
+Has twenty-four (24) months of professional supervision and clinical or macro social work practice experience acceptable to the board, under appropriate supervision; and
+
+Has satisfactorily completed the ASWB examination for this license; or
+
+Has a comparable license or registration from another state or territory of the United States of America that imposes qualifications substantially similar to those of this chapter.
+
+In addition to the above qualifications, an applicant for any of the above licenses must prove to the board’s satisfaction:
+
+Age of at least twenty-one (21) years, and
+
+Good moral character, which is a continuing requirement for licensure, and
+
+United States of America citizenship or status as a legal resident alien, and
+
+Absence of conviction of a felony related to the practice of social work for the last ten (10) years. Conviction, as used in this subparagraph, includes a deferred conviction, deferred prosecution, deferred sentence, finding or verdict of guilt, an admission of guilty, or a plea of nolo contendere, and
+
+That the applicant has not been declared mentally incompetent by any court, and if any such decree has ever been rendered, that the decree has since been changed, and
+
+Freedom from dependency on alcohol or drugs, and
+
+Complete criminal history records check, including a fingerprint and an acceptable sex offender check, by appropriate governmental authorities as prescribed by the board.
+
+Only individuals licensed as “certified social workers” shall be permitted to call themselves “clinical social workers.”
+
+The issuance of a license by reciprocity to a military-trained applicant or military spouse shall be subject to the provisions of Section 73-50-1.
+
+Each application or filing made under this section shall include the social security number(s) of the applicant in accordance with Section 93-11-64.
+
+*History:* Laws, 1987, ch. 421, § 7; Laws, 1997, ch. 516, § 25; Laws, 1997, ch. 588, § 64; reenacted without change, Laws, 1999, ch. 438, § 5; reenacted without change, Laws, 2001, ch. 421, § 6; reenacted and amended, Laws, 2011, ch. 462, § 8; Laws, 2013, ch. 350, § 38; reenacted without change, Laws, 2014, ch. 395, § 5, eff from and after July 1, 2014; reenacted without change, Laws, 2018, ch. 403, § 5, eff from and after July 1, 2018.
+
+<!-- section us-ms/statutes/73/73-53-15 -->
+<a name="73-53-15"></a>
+
+## Miss. Code § 73-53-15. Licensure; application; license fees and renewal; temporary license.
+
+<sub>[us-ms/statutes/73/73-53-15](#73-53-15)</sub>
+
+(1) Upon passing the examination and meeting the requirements prescribed for licensure and upon paying the initial licensure fee, an applicant shall be issued the appropriate license by the board. Except as provided in Section 33-1-39, licenses shall be renewed biennially after initial licensure in the manner prescribed by the rules and regulations of the board and upon the payment of the fees for renewal prescribed by the board. However, the fee for an initial license may be prorated in proportion to the period of time from the date of issuance.
+
+(2) Any person who desires to be licensed as a social worker or marriage and family therapist shall apply to the board in writing on a form furnished by the board. The applicant shall provide any documents as required by the application forms provided by the board. The applicant shall pay the board at the time of filing an application fee to the board, no part of which shall be refunded. Additionally, the board shall adopt a fee schedule by rule and regulation, which shall include late fees.
+
+(3) The initial and renewal license fees shall not exceed Two Hundred Dollars ($200.00) for a licensed social worker, Two Hundred Fifty Dollars ($250.00) for a licensed master’s social worker, and Three Hundred Fifty Dollars ($350.00) for a licensed certified social worker. When increased by the board, fees may not be increased by more than ten percent (10%) of the amount of the previous year’s fee.
+
+(4) Notwithstanding subsections (1) and (2) of this section, in all instances where the board uses the services of a national testing service for preparation, administration, or grading of examinations, the applicant shall pay the required fees to the national testing service, in addition to other board fees.
+
+(5) During a lawfully declared local, state or national disaster or emergency, the board may issue a temporary license to any otherwise qualified social worker or marriage and family therapist licensed and in good standing in another state or territory of the United States of America and who meets any other requirements as the board may prescribe by rule and regulation.
+
+(6) Every person to whom a license is issued under the authority of the board shall, as a condition precedent to its issuance, pay the application and any other fee(s) prescribed by the board.
+
+*History:* Laws, 1987, ch. 421, § 8; Laws, 2001, ch. 421, § 7; Laws, 2007, ch. 309, § 33; Laws, 2011, ch. 462, § 9, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/73/73-53-17 -->
+<a name="73-53-17"></a>
+
+## Miss. Code § 73-53-17. Standards of conduct.
+
+<sub>[us-ms/statutes/73/73-53-17](#73-53-17)</sub>
+
+(1) Individuals licensed by the board shall conduct their activities, services and practice in accordance with the laws governing their professional practice and any rules promulgated by the board. Licensees and applicants may be subject to the exercise of the sanctions enumerated in Section 73-53-23 if the board finds that a licensee or applicant has committed any of the following:
+
+(a) Negligence in the practice or performance of professional services or activities;
+
+(b) Engaging in dishonorable, unethical or unprofessional conduct of a character likely to deceive, defraud or harm the public in the course of professional services or activities;
+
+(c) Perpetrating or cooperating in fraud or material deception in obtaining or renewing a license or attempting the same;
+
+(d) Violating the rules and regulations established by the board;
+
+(e) Violating the National Association of Social Workers Code of Ethics or the American Association for Marriage and Family Therapy Code of Ethics;
+
+(f) Being convicted of any crime which has a substantial relationship to the licensee’s activities and services or an essential element of which is misstatement, fraud or dishonesty;
+
+(g) Being convicted of any crime which is a felony under the laws of this state or of the United States of America;
+
+(h) Engaging in or permitting the performance of unacceptable services personally due to the licensee’s deliberate or grossly negligent act or acts or failure to act, regardless of whether actual damage or damages to the public is established, or assuming responsibility for another’s work by signing documents without personal knowledge of the work as established by board rule;
+
+(i) Continued practice although the licensee has become unfit to practice social work due to: (i) failure to keep abreast of current professional theory or practice; or (ii) physical or mental disability; the entry of an order or judgment by a court of competent jurisdiction that a licensee is in need of mental treatment or is incompetent shall constitute mental disability; or (iii) addiction or severe dependency upon alcohol or other drugs which may endanger the public by impairing the licensee’s ability to practice;
+
+(j) Continued practice although the individual failed to renew and has a lapsed license;
+
+(k) Having disciplinary action taken against the licensee’s license in another state;
+
+(l) Making differential, detrimental treatment against any person because of race, color, creed, sex, religion or national origin;
+
+(m) Engaging in lewd conduct in connection with professional services or activities;
+
+(n) Engaging in false or misleading advertising;
+
+(o) Contracting, assisting or permitting unlicensed persons to perform services for which a license is required under this chapter;
+
+(p) Violation of any probation requirements placed on a licensee by the board;
+
+(q) Revealing confidential information except as may be required by law;
+
+(r) Failing to inform clients of the fact that the client no longer needs the services or professional assistance of the licensee;
+
+(s) Charging excessive or unreasonable fees or engaging in unreasonable collection practices.
+
+(2) The board may order a licensee to submit to a reasonable physical or mental examination if the licensee’s physical or mental capacity to practice safely is at issue in a disciplinary proceeding.
+
+(3) Failure to comply with a board order to submit to a physical or mental examination shall render a licensee subject to the summary suspension procedures described in Section 73-53-23.
+
+(4) In addition to the reasons specified in subsection (1) of this section, the board shall be authorized to suspend the license of any licensee for being out of compliance with an order for support, as defined in Section 93-11-153. The procedure for suspension of a license for being out of compliance with an order for support, and the procedure for the reissuance or reinstatement of a license suspended for that purpose, and the payment of any fees for the reissuance or reinstatement of a license suspended for that purpose, shall be governed by Section 93-11-157 or 93-11-163, as the case may be. If there is any conflict between any provision of Section 93-11-157 or 93-11-163 and any provision of this chapter, the provisions of Section 93-11-157 or 93-11-163, as the case may be, shall control.
+
+*History:* Laws, 1987, ch. 421, § 9; Laws, 1993, ch. 498, § 3; Laws, 1996, ch. 507, § 78; Laws, 2011, ch. 462, § 10, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/73/73-53-19 -->
+<a name="73-53-19"></a>
+
+## Miss. Code § 73-53-19. Complaints against licensee.
+
+<sub>[us-ms/statutes/73/73-53-19](#73-53-19)</sub>
+
+All complaints concerning a licensee’s business or professional practice shall be received by the board. Each complaint received shall be logged, recording at a minimum the following information: (a) licensee’s name; (b) name of the complaining party; (c) date of complaint; (d) brief statement of complaint; and (e) disposition.
+
+*History:* Laws, 1987, ch. 421, § 10; Laws, 2011, ch. 462, § 11, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/73/73-53-21 -->
+<a name="73-53-21"></a>
+
+## Miss. Code § 73-53-21. Request for hearing following denial of license; disciplinary proceedings, notice and hearing.
+
+<sub>[us-ms/statutes/73/73-53-21](#73-53-21)</sub>
+
+(1) Any person whose application for a license is denied shall be entitled to a hearing before the board if he or she submits a written request for a hearing to the board. The board shall fix a time and place for the hearing and shall cause a written copy of the reason for denial of the license, together with a notice of the time and place fixed for the hearing to be served on the applicant requesting the hearing.
+
+(2) Following the investigative process, the board may file formal charges against the licensee. Such formal complaint shall, at a minimum, inform the licensee of the facts which are the basis of the charge and which are specific enough to enable the licensee to defend against the charges.
+
+(3) Each licensee whose conduct is the subject of a formal charge which seeks to impose disciplinary action against the licensee shall be served notice of the formal charge at least thirty (30) days before the date of the hearing, which hearing shall be presided over by the board or the board’s designee.
+
+(4) Service shall be considered to have been given if the notice was personally served on the licensee or applicant or if the notice was sent by certified United States mail to the licensee or applicant to the licensee’s or applicant’s last known address as listed of record with the board.
+
+(5) The board or its designee shall hear evidence produced in support of the formal charges and contrary evidence produced by the licensee. At the conclusion of the hearing, the board shall issue an order.
+
+(6) All proceedings pursuant to this section are matters of public record and shall be preserved pursuant to state law.
+
+*History:* Laws, 1987, ch. 421, § 11; Laws, 2011, ch. 462, § 12, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/73/73-53-23 -->
+<a name="73-53-23"></a>
+
+## Miss. Code § 73-53-23. Disciplinary sanctions; advisory letter; assessment for investigation and prosecution costs.
+
+<sub>[us-ms/statutes/73/73-53-23](#73-53-23)</sub>
+
+(1) The board may impose any of the following sanctions, singly or in combination, when it finds that a licensee or applicant has committed any offense listed in Section 73-53-17:
+
+(a) Revocation of the license;
+
+(b) Suspension of the license, for any period of time;
+
+(c) Censure the licensee;
+
+(d) Issue a letter of reprimand to the licensee;
+
+(e) Impose a monetary penalty in an amount not to exceed Five Hundred Dollars ($500.00) for the first violation, One Thousand Dollars ($1,000.00) for the second violation, and Five Thousand Dollars ($5,000.00) for the third and each subsequent violation;
+
+(f) Place a licensee on probationary status and require the licensee to submit to any of the following: (i) report regularly to the board upon matters which are the basis of probation; (ii) continue to renew professional education until a satisfactory degree of skill has been attained in those areas which are basis of probation; or (iii) such other reasonable requirement or restrictions as are proper;
+
+(g) Refuse to issue or renew a license;
+
+(h) Revoke probation which has been granted and impose any other disciplinary action in this subsection when the requirements of probation have not been fulfilled or have been violated;
+
+(i) Restrict a license; and/or
+
+(j) Accept a voluntary surrendering of a license based on an order of consent from the board.
+
+(2) The board may summarily suspend a license issued by the board without a hearing simultaneously with the filing of a formal complaint and notice for a hearing provided by this chapter and Sections 73-54-1 through 73-54-39 pending proceedings before the board. If the board suspends summarily a license under the provisions of this subsection, a hearing must begin within twenty (20) days after such suspension begins, unless continued at the request of the licensee.
+
+(3) Disposition of any formal complaint may be made by consent order or stipulation between the board and the licensee.
+
+(4) The board may reinstate any licensee to good standing under this chapter if the board is satisfied that the applicant’s renewed practice is in the public interest. The procedure for the reinstatement of a license that is suspended for being out of compliance with an order for support, as defined in Section 93-11-153, shall be governed by Section 93-11-157 or 93-11-163, as the case may be.
+
+(5) The board shall seek to achieve consistency in the application of the foregoing sanctions, and significant departure from prior decisions involving similar conduct shall be explained by the board.
+
+(6) In addition to any other power that it has, the board may issue an advisory letter to a licensee if it finds that the information received in a complaint for an investigation does not merit disciplinary action against the licensee.
+
+(7) The board may also assess and levy upon any licensee or applicant for licensure the costs incurred or expended by the board in the investigation and prosecution of any licensure or disciplinary action, including but not limited to, the cost of process service, court reports, expert witness, investigators, and attorney fees.
+
+*History:* Laws, 1987, ch. 421, § 12; Laws, 1996, ch. 507, § 79; Laws, 2011, ch. 462, § 13, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/73/73-53-25 -->
+<a name="73-53-25"></a>
+
+## Miss. Code § 73-53-25. Appeals from disciplinary decisions.
+
+<sub>[us-ms/statutes/73/73-53-25](#73-53-25)</sub>
+
+Any person aggrieved by a decision of the board shall have the right to appeal therefrom to the circuit court of the county of the residence of the aggrieved party or to the Circuit Court of the First Judicial District of Hinds County in the manner provided by law for appeals from administrative decisions. Actions taken by the board in suspending a license when required by Section 93-11-157 or 93-11-163 are not actions from which an appeal may be taken under this section. Any appeal of a license suspension that is required by Section 93-11-157 or 93-11-163 shall be taken in accordance with the appeal procedure specified in Section 93-11-157 or 93-11-163, as the case may be, rather than the procedure specified in this section.
+
+*History:* Laws, 1987, ch. 421, § 13; Laws, 1996, ch. 507, § 80, eff from and after July 1, 1996.
+
+<!-- section us-ms/statutes/73/73-53-27 -->
+<a name="73-53-27"></a>
+
+## Miss. Code § 73-53-27. Taking testimony; record of disciplinary proceedings; surrender of suspended or revoked license.
+
+<sub>[us-ms/statutes/73/73-53-27](#73-53-27)</sub>
+
+(1) The board has the power to take testimony either orally or by deposition, or both, with the same fees and mileage and in the same manner as is prescribed by law for judicial proceedings in civil cases. Any member of the board or its designee has the power to administer oaths at any hearing which the board is authorized by law to conduct.
+
+(2) The board shall provide a stenographer to take down the testimony and preserve a record of all proceedings at the hearing of any case in which a license may be revoked, suspended, placed on probationary status, or other disciplinary action taken with regard thereto. The notice of hearing, complaint and all other documents in the nature of pleadings and written motions filed in the proceedings, the recording of testimony, the report of the board, and the orders of the board constitute the record of such proceedings. The board shall furnish a transcript of such record to any person interested in such hearing upon payment of the cost of each original transcript or for each copy.
+
+(3) Upon the suspension or revocation of a license issued under Section 73-53-13, a licensee shall be required to surrender the license to the board, and upon failure to do so the board shall have the right to seize the same.
+
+*History:* Laws, 1987, ch. 421, § 14; Laws, 2001, ch. 421, § 8; Laws, 2011, ch. 462, § 14, eff from and after July 1, 2011.
+
+<!-- section us-ms/statutes/73/73-53-29 -->
+<a name="73-53-29"></a>
+
+## Miss. Code § 73-53-29. Confidentiality and privileged information obtained during consultation; exceptions.
+
+<sub>[us-ms/statutes/73/73-53-29](#73-53-29)</sub>
+
+No licensee under this chapter or an employee of a licensee may disclose any information which was acquired from clients or persons consulting with the licensee and which was provided in order to allow the licensee to render professional services, except:
+
+With the written consent of the person(s) or, in the case of death or disability, of the individual’s personal representative, or person authorized to sue, or the beneficiary of an insurance policy on an individual’s life, health or physical condition; or
+
+Communications that reveal the contemplation of a crime or a harmful act; or
+
+When the licensee acquires information involving a minor who was a victim or subject of a crime, the licensee may be required to testify fully in an examination, trial or other proceeding in which the commission of such a crime is a subject of inquiry; or
+
+When a person waives the privilege by bringing charges against the licensee; or
+
+When the licensee is called upon to testify in court or administrative hearings concerning matters of adoption, adult abuse, child abuse, child neglect or other matters pertaining to the welfare of clients of the licensee; or
+
+When the licensee is collaborating or consulting with professional colleagues or an administrative superior on behalf of the client.
+
+*History:* Laws, 1987, ch. 421, § 15, eff from and after July 1, 1987.
+
+<!-- section us-ms/statutes/73/73-53-31 -->
+<a name="73-53-31"></a>
+
+## Miss. Code § 73-53-31. Licensed certified/clinical social worker authorized to perform services that are within the lawful scope of the practice of marriage and family therapy under certain circumstances.
+
+<sub>[us-ms/statutes/73/73-53-31](#73-53-31)</sub>
+
+Whenever any law, regulation or policy of the State of Mississippi or any agency, department, institution or political subdivision of the state authorizes or allows a licensed marriage and family therapist as defined in Section 73-54-5 to perform services that are within the lawful scope of practice of marriage and family therapy as defined in Section 73-54-5, those services may also be performed by a licensed certified/clinical social worker to the extent that those services are within the lawful scope of clinical social work practice.
+
+*History:* Laws, 2010, ch. 341, § 2, eff from and after July 1, 2010.

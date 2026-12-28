@@ -1,0 +1,47 @@
+# N.J.S.A. 45:27
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 27. Code id: `us-nj/statutes`. 43 sections, 11,927 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:27-1. Short title](45-27-1.md) · 17 words
+- [N.J.S.A. 45:27-2. Definitions relative to cemeteries](45-27-2.md) · 715 words
+- [N.J.S.A. 45:27-3. New Jersey Cemetery Board continued](45-27-3.md) · 280 words
+- [N.J.S.A. 45:27-4. Responsibilities of board](45-27-4.md) · 215 words
+- [N.J.S.A. 45:27-5. Notice of actions, proceedings involving cemetery companies](45-27-5.md) · 36 words
+- [N.J.S.A. 45:27-6. Ownership, operation of cemetery, forms authorized](45-27-6.md) · 34 words
+- [N.J.S.A. 45:27-7. Cemetery company, nonprofit corporation, certificate of authority](45-27-7.md) · 364 words
+- [N.J.S.A. 45:27-7.1. Certificate of authority to provide management services for a cemetery, issuance to certain for-profit entities](45-27-7.1.md) · 191 words
+- [N.J.S.A. 45:27-8. Purposes of cemetery company](45-27-8.md) · 193 words
+- [N.J.S.A. 45:27-9. Amendment of charter, certificate of incorporation](45-27-9.md) · 202 words
+- [N.J.S.A. 45:27-10. Voting rights of members](45-27-10.md) · 276 words
+- [N.J.S.A. 45:27-11. Reinstatement in perpetuity of certain cemetery associations](45-27-11.md) · 151 words
+- [N.J.S.A. 45:27-12. Maintenance and Preservation Fund](45-27-12.md) · 196 words
+- [N.J.S.A. 45:27-13. Capital required for issuance of certificate of authority; fees and charges](45-27-13.md) · 575 words
+- [N.J.S.A. 45:27-14. Deposit for maintenance of private mausoleum; other funding requirements](45-27-14.md) · 384 words
+- [N.J.S.A. 45:27-15. Annual report](45-27-15.md) · 352 words
+- [N.J.S.A. 45:27-15.1. Additional reporting requirements for certain cemetery companies](45-27-15.1.md) · 249 words
+- [N.J.S.A. 45:27-16. Duties, powers of cemetery company; restrictions](45-27-16.md) · 439 words
+- [N.J.S.A. 45:27-17. Copy of survey map, filing with board](45-27-17.md) · 178 words
+- [N.J.S.A. 45:27-18. Filing requirements with board; public information](45-27-18.md) · 96 words
+- [N.J.S.A. 45:27-19. Record of interment, placement of cremains](45-27-19.md) · 288 words
+- [N.J.S.A. 45:27-20. Exemption from certain taxes](45-27-20.md) · 341 words
+- [N.J.S.A. 45:27-21. Dedication of property to cemetery purposes](45-27-21.md) · 129 words
+- [N.J.S.A. 45:27-22. Control of funeral, disposition of remains; priority classes](45-27-22.md) · 1,479 words
+- [N.J.S.A. 45:27-23. Removal of remains from interment space](45-27-23.md) · 306 words
+- [N.J.S.A. 45:27-24. Removal of memorial, embellishment, impediment](45-27-24.md) · 352 words
+- [N.J.S.A. 45:27-25. Consent of municipality for establishment, enlargement of cemetery](45-27-25.md) · 130 words
+- [N.J.S.A. 45:27-26. Issuance of certificates](45-27-26.md) · 64 words
+- [N.J.S.A. 45:27-27. Permit for public mausoleum](45-27-27.md) · 379 words
+- [N.J.S.A. 45:27-28. Transfer of interment space, niche](45-27-28.md) · 618 words
+- [N.J.S.A. 45:27-29. Multiple owners of interment space](45-27-29.md) · 147 words
+- [N.J.S.A. 45:27-30. Regulations on interment](45-27-30.md) · 316 words
+- [N.J.S.A. 45:27-31. Maintenance of interment spaces](45-27-31.md) · 84 words
+- [N.J.S.A. 45:27-32. Resale of interment space](45-27-32.md) · 245 words
+- [N.J.S.A. 45:27-33. Reclamation of grave, crypt](45-27-33.md) · 377 words
+- [N.J.S.A. 45:27-34. Lease, transfer of land, interest in land](45-27-34.md) · 477 words
+- [N.J.S.A. 45:27-35. License required for cemetery salesperson](45-27-35.md) · 215 words
+- [N.J.S.A. 45:27-36. Issuance, renewal of license](45-27-36.md) · 19 words
+- [N.J.S.A. 45:27-37. Application for cemetery salesperson license](45-27-37.md) · 172 words
+- [N.J.S.A. 45:27-38. Action instituted by board](45-27-38.md) · 83 words
+- [N.J.S.A. 45:27-39. Prior approval required for construction of crematory](45-27-39.md) · 119 words
+- [N.J.S.A. 45:27-40. Permitted locations of crematory](45-27-40.md) · 63 words
+- [N.J.S.A. 45:27-41. Registry of cemetery companies accepting payment for recipients of Work First New Jersey, SSI](45-27-41.md) · 381 words

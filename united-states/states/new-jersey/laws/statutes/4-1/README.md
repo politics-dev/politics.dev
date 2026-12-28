@@ -1,0 +1,83 @@
+# N.J.S.A. 4:1
+
+New Jersey Statutes, Title 4. Agriculture And Domestic Animals, chapter 1. Code id: `us-nj/statutes`. 79 sections, 8,033 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 4:1-1. Department constituted a principal department in executive branch](4-1-1.md) · 95 words
+- [N.J.S.A. 4:1-2. Personnel of department](4-1-2.md) · 93 words
+- [N.J.S.A. 4:1-3. Offices and equipment](4-1-3.md) · 31 words
+- [N.J.S.A. 4:1-4. Membership; terms; expenses](4-1-4.md) · 135 words
+- [N.J.S.A. 4:1-4.1. Removal; members; secretary](4-1-4.1.md) · 44 words
+- [N.J.S.A. 4:1-5. Annual convention to elect members](4-1-5.md) · 200 words
+- [N.J.S.A. 4:1-6. Agricultural convention delegates](4-1-6.md) · 437 words
+- [N.J.S.A. 4:1-7. Vacancies](4-1-7.md) · 104 words
+- [N.J.S.A. 4:1-8. Certification to governor of names of members elect](4-1-8.md) · 42 words
+- [N.J.S.A. 4:1-9. President and vice-president of board](4-1-9.md) · 59 words
+- [N.J.S.A. 4:1-10. Secretary and assistant secretary of board](4-1-10.md) · 33 words
+- [N.J.S.A. 4:1-11. Rules for control of department](4-1-11.md) · 33 words
+- [N.J.S.A. 4:1-11.1. Rules, regulations](4-1-11.1.md) · 44 words
+- [N.J.S.A. 4:1-11.2. Rules, regulations](4-1-11.2.md) · 72 words
+- [N.J.S.A. 4:1-12. Assignment of functions and duties; supervision](4-1-12.md) · 30 words
+- [N.J.S.A. 4:1-13. Appointment and compensation of officers and employees](4-1-13.md) · 95 words
+- [N.J.S.A. 4:1-14. Annual report by board to legislature](4-1-14.md) · 86 words
+- [N.J.S.A. 4:1-15. Appointment; functions in general](4-1-15.md) · 46 words
+- [N.J.S.A. 4:1-16. Powers and duties respecting employees and as secretary of board](4-1-16.md) · 66 words
+- [N.J.S.A. 4:1-17. Creation and functions](4-1-17.md) · 80 words
+- [N.J.S.A. 4:1-18. Authority and duties of directors of divisions](4-1-18.md) · 77 words
+- [N.J.S.A. 4:1-19. Annual reports by chiefs to secretary](4-1-19.md) · 44 words
+- [N.J.S.A. 4:1-20. Ascertainment and dissemination of information](4-1-20.md) · 215 words
+- [N.J.S.A. 4:1-20.1. Reciprocal agreements with other states covering shipments of nursery stock](4-1-20.1.md) · 62 words
+- [N.J.S.A. 4:1-20.2. Information published on Department of Agriculture website](4-1-20.2.md) · 239 words
+- [N.J.S.A. 4:1-20.3. Internet page for "New Jersey Gleaning Week" and "Farmers Against Hunger Day."](4-1-20.3.md) · 115 words
+- [N.J.S.A. 4:1-21. Arrangement of farmers' meetings, children's contests, and premiums for products](4-1-21.md) · 103 words
+- [N.J.S.A. 4:1-21.1. Food production program; award to schools whose students participate](4-1-21.1.md) · 73 words
+- [N.J.S.A. 4:1-21.2. Rules and regulations](4-1-21.2.md) · 22 words
+- [N.J.S.A. 4:1-21.3. Appropriation](4-1-21.3.md) · 40 words
+- [N.J.S.A. 4:1-21.4. Effective date](4-1-21.4.md) · 17 words
+- [N.J.S.A. 4:1-21.5. Powers of department; quarantines](4-1-21.5.md) · 142 words
+- [N.J.S.A. 4:1-21.6. Cooperation with other agencies](4-1-21.6.md) · 78 words
+- [N.J.S.A. 4:1-21.7. Rules and regulations regarding seeds, tubers, grass sod, grass sod plugs, and grass stolons](4-1-21.7.md) · 34 words
+- [N.J.S.A. 4:1-21.8. Inspection, grading and certification of seeds and tubers](4-1-21.8.md) · 25 words
+- [N.J.S.A. 4:1-21.9. Fees for inspection, grading and certification](4-1-21.9.md) · 23 words
+- [N.J.S.A. 4:1-21.10. Approval of firms desiring to cooperate with State Board](4-1-21.10.md) · 77 words
+- [N.J.S.A. 4:1-21.11. Offering and exposing seeds, tubers, grass sod, grass sod plugs, and grass stolons for sale](4-1-21.11.md) · 134 words
+- [N.J.S.A. 4:1-21.12. Debts incurred by, damage inflicted or contracts broken by cooperating firms](4-1-21.12.md) · 31 words
+- [N.J.S.A. 4:1-21.13. Violations](4-1-21.13.md) · 38 words
+- [N.J.S.A. 4:1-21.14. Withholding certification](4-1-21.14.md) · 65 words
+- [N.J.S.A. 4:1-21.15. Reduction of population of certain species of blackbirds](4-1-21.15.md) · 49 words
+- [N.J.S.A. 4:1-21.16. Co-operation with state and federal agencies](4-1-21.16.md) · 17 words
+- [N.J.S.A. 4:1-21.17. Establishment, guidance of food hubs](4-1-21.17.md) · 108 words
+- [N.J.S.A. 4:1-22. Acceptance and control of donations or bequests](4-1-22.md) · 29 words
+- [N.J.S.A. 4:1-22.1. Federal grants](4-1-22.1.md) · 154 words
+- [N.J.S.A. 4:1-22.2. Grants, awards for agricultural promotion](4-1-22.2.md) · 62 words
+- [N.J.S.A. 4:1-23. Courts authorized to grant writs and orders](4-1-23.md) · 60 words
+- [N.J.S.A. 4:1-23.1. "New Jersey Minority, Women, and Underserved Farmer Registry" established](4-1-23.1.md) · 555 words
+- [N.J.S.A. 4:1-24. Division of dairy industry established; director](4-1-24.md) · 45 words
+- [N.J.S.A. 4:1-25. Powers and duties of director of milk control transferred](4-1-25.md) · 55 words
+- [N.J.S.A. 4:1-26. Personnel; compensation; duties](4-1-26.md) · 87 words
+- [N.J.S.A. 4:1-27. Transfer of employees from Milk Control Board](4-1-27.md) · 138 words
+- [N.J.S.A. 4:1-28. Civil service, pension and retirement rights not affected](4-1-28.md) · 35 words
+- [N.J.S.A. 4:1-29. Milk Control Board and existing office of director of milk control abolished](4-1-29.md) · 38 words
+- [N.J.S.A. 4:1-30. Appropriations, records and property transferred](4-1-30.md) · 51 words
+- [N.J.S.A. 4:1-31. Orders, rules and regulations](4-1-31.md) · 36 words
+- [N.J.S.A. 4:1-32. "Director of Milk Control" or "Director of the Office of Milk Industry" in laws, contracts or documents](4-1-32.md) · 48 words
+- [N.J.S.A. 4:1-33. Pending actions or proceedings; orders or recommendations](4-1-33.md) · 133 words
+- [N.J.S.A. 4:1-34. Appeal](4-1-34.md) · 93 words
+- [N.J.S.A. 4:1-35. Stay of rule or order](4-1-35.md) · 59 words
+- [N.J.S.A. 4:1-36. Record on appeal](4-1-36.md) · 70 words
+- [N.J.S.A. 4:1-37. Additional evidence on appeal; modification of decision by director](4-1-37.md) · 181 words
+- [N.J.S.A. 4:1-38. Conduct of appeal; disposition on appeal](4-1-38.md) · 197 words
+- [N.J.S.A. 4:1-39. Repeal](4-1-39.md) · 24 words
+- [N.J.S.A. 4:1-40. Short title](4-1-40.md) · 18 words
+- [N.J.S.A. 4:1-41. Effective date](4-1-41.md) · 40 words
+- [N.J.S.A. 4:1-42. Establishment; appointment of State Chemist; employees](4-1-42.md) · 87 words
+- [N.J.S.A. 4:1-43. Powers and duties](4-1-43.md) · 61 words
+- [N.J.S.A. 4:1-43.1. Transfer and civil service status of employees of chemist and seed analyst of New Jersey agricultural experiment station](4-1-43.1.md) · 224 words
+- [N.J.S.A. 4:1-44. Establishment; appointment of State Seed Analyst; employees](4-1-44.md) · 91 words
+- [N.J.S.A. 4:1-45. Powers and duties](4-1-45.md) · 62 words
+- [N.J.S.A. 4:1-46. Legislative findings](4-1-46.md) · 120 words
+- [N.J.S.A. 4:1-47. Coordinator of agricultural development; appointment; powers and duties; term of office; compensation](4-1-47.md) · 132 words
+- [N.J.S.A. 4:1-48. "Farm Liaison."](4-1-48.md) · 148 words
+- [N.J.S.A. 4:1-49. Findings, declaration relative to "One Health"](4-1-49.md) · 362 words
+- [N.J.S.A. 4:1-50. "New Jersey One Health Task Force", established; goals, responsibilities](4-1-50.md) · 262 words
+- [N.J.S.A. 4:1-51. Membership](4-1-51.md) · 523 words
+- [N.J.S.A. 4:1-52. Report to Governor](4-1-52.md) · 100 words

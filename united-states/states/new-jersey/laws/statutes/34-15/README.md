@@ -1,0 +1,273 @@
+# N.J.S.A. 34:15
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 15. Code id: `us-nj/statutes`. 269 sections, 59,329 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:15-1. Employees' right to recover for negligent injury; willful negligence as defense; jury question](34-15-1.md) · 100 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-2. Defenses abolished](34-15-2.md) · 75 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-3. Contract not to bar liability](34-15-3.md) · 133 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-4. Death of employee](34-15-4.md) · 27 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-5. Burden of proof](34-15-5.md) · 27 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-6. Liens for legal services](34-15-6.md) · 89 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-7. Compensation by agreement; defenses; burden of proof](34-15-7.md) · 269 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-7.1. Horseplay or skylarking on part of fellow employees](34-15-7.1.md) · 70 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-7.2. Claim based on cardiovascular or cerebral vascular causes; preponderance of credible evidence of proof of cause by work effort](34-15-7.2.md) · 92 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-7.3. Worker's compensation for injury, death occurring while responding to law enforcement, public safety, medical emergency](34-15-7.3.md) · 378 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-8. Election surrender of other remedies](34-15-8.md) · 134 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-9. Presumption as to acceptance of elective compensation provisions](34-15-9.md) · 161 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-10. Employment of minors](34-15-10.md) · 579 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-11. Termination of contract](34-15-11.md) · 27 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-12. Schedule of payments](34-15-12.md) · 2,770 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-12.1. Employees receiving subsistence payments from Veterans Administration; special benefits](34-15-12.1.md) · 184 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-12.2. Fund from which special benefit payable](34-15-12.2.md) · 26 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-12.3. Amount of special benefit](34-15-12.3.md) · 60 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-12.4. Application for special benefits; payment](34-15-12.4.md) · 29 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-12.5. Retroactive effect](34-15-12.5.md) · 16 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-12.6. Period for making application](34-15-12.6.md) · 26 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-12.7. Damage to prosthetic devices, hearing aids, artificial members; dental appliances or eyeglasses; liability](34-15-12.7.md) · 113 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-13. Death benefits, burial expenses; computation and distribution](34-15-13.md) · 1,277 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-14. Waiting period](34-15-14.md) · 119 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-15. Medical and hospital service](34-15-15.md) · 1,023 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-15.1. Reimbursement of insurance company or others paying medical, surgical or hospital expenses](34-15-15.1.md) · 140 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-15.2. Hospital service; care required; expenses](34-15-15.2.md) · 151 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-15.3. Motion by worker for emergent medical treatment](34-15-15.3.md) · 210 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-15.4. Designation of contact person by carrier, self-insured employer](34-15-15.4.md) · 130 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-16. Compensation to run consecutively; payment for compensation, medical treatment, etc., after termination of liability](34-15-16.md) · 330 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-17. Notification of employer](34-15-17.md) · 228 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-18. Service of notice; form; sufficiency](34-15-18.md) · 182 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-19. Examination of employee as to physical condition; X-rays](34-15-19.md) · 140 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-20. Dispute; submission to division; order approving settlement](34-15-20.md) · 289 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-21. Payments in case of death; to whom made; bond](34-15-21.md) · 198 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-22. Dispute; procedure; agreement no bar to determination on merits](34-15-22.md) · 368 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-23. Refusal of medical and surgical treatment by employee](34-15-23.md) · 118 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-24. Payment of whole award in trust](34-15-24.md) · 227 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-25. Commutation of award](34-15-25.md) · 236 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-26. Counsel fees](34-15-26.md) · 169 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-27. Modification of agreement](34-15-27.md) · 152 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-28. Interest on payments withheld](34-15-28.md) · 121 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-28.1. Delay or refusal in payment of temporary disability compensation; penalty](34-15-28.1.md) · 127 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-28.2. Powers of judges of compensation](34-15-28.2.md) · 204 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-28.3. Fines, penalties, assessments, costs not included in expense base of insurer](34-15-28.3.md) · 35 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-28.4. Rules, regulations](34-15-28.4.md) · 32 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-29. Compensation preferential lien; claim not assignable; set offs](34-15-29.md) · 94 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-30. Occupational disease; compensation for death or injury; exception](34-15-30.md) · 177 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31. "Compensable occupational disease" defined](34-15-31.md) · 90 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.2. Short title](34-15-31.2.md) · 22 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.3. Findings, declarations relative to workers' compensation for certain public safety workers](34-15-31.3.md) · 313 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.4. Definitions relative to workers' compensation for certain public safety workers](34-15-31.4.md) · 379 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.5. Requirements for public safety worker to receive compensation](34-15-31.5.md) · 358 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.6. Injury, illness, death resulting from administration of vaccine eligible for compensation](34-15-31.6.md) · 280 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.7. Injury, illness, death caused by certain substances eligible for compensation](34-15-31.7.md) · 292 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.8. Injury, illness, death of firefighter caused by cancer eligible for compensation](34-15-31.8.md) · 298 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.9. Intent, construction of act](34-15-31.9.md) · 86 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.10. Report to Legislature](34-15-31.10.md) · 161 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.11. Definitions relative to essential employees contracting COVID-19](34-15-31.11.md) · 422 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.12. Rebuttable presumption that contraction of the disease is work-related and compensable](34-15-31.12.md) · 147 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.13. Payment of compensation not considered factor in certain calculations](34-15-31.13.md) · 61 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.14. Construction of act](34-15-31.14.md) · 41 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.15. Definitions](34-15-31.15.md) · 522 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.16. Employer of first responders, 12 hours of paid confidential counseling](34-15-31.16.md) · 237 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-31.17. Interactions between law enforcement officer and resiliency program officer, confidential](34-15-31.17.md) · 89 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-32. Occupational disease; determining disability and amount of compensation](34-15-32.md) · 110 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-33.2. Effective date](34-15-33.2.md) · 14 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-33.3. Application to uninsured employer's fund for certain claims for exposure to asbestos](34-15-33.3.md) · 520 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-34. Time for claiming compensation for occupational disease](34-15-34.md) · 334 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35. Provisions applicable to occupational diseases; claim for accident excluded](34-15-35.md) · 75 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.10. Occupational hearing loss](34-15-35.10.md) · 62 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.11. Definitions](34-15-35.11.md) · 265 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.12. Degree of hearing loss; determination of degree](34-15-35.12.md) · 209 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.13. Liability for hearing loss; previous hearing loss; audiometric testing](34-15-35.13.md) · 304 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.14. Administration of testing; fraud](34-15-35.14.md) · 43 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.15. Frequencies; evaluation of hearing loss](34-15-35.15.md) · 21 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.16. Hearing tests; instruments; test conditions](34-15-35.16.md) · 111 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.17. Audiometric technician to perform hearing test; audiologic evaluation](34-15-35.17.md) · 93 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.18. Compensation amount](34-15-35.18.md) · 54 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.19. Filing claims; time limitations](34-15-35.19.md) · 36 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.20. Time for filing claims; date of disability](34-15-35.20.md) · 59 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.21. Award; use of hearing aids](34-15-35.21.md) · 28 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-35.22. Failure to use protective devices, compensation for hearing loss](34-15-35.22.md) · 61 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-36. Definitions](34-15-36.md) · 1,504 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-37. Wages; computation](34-15-37.md) · 427 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-37.1. Payment of full compensation to certain injured officers](34-15-37.1.md) · 214 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-37.2. Payment of full compensation to certain injured parole officers](34-15-37.2.md) · 199 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-37.3. Certain injured officers to receive full compensation](34-15-37.3.md) · 345 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-37.4. Certain injured civilian employees to receive full compensation](34-15-37.4.md) · 229 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-37.5. Certain injured probation officers to receive full compensation](34-15-37.5.md) · 201 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-37.6. "Serious bodily injury" defined](34-15-37.6.md) · 42 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-38. Method of calculating compensation for temporary disability](34-15-38.md) · 144 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-39. Agreements and releases invalid](34-15-39.md) · 95 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-39.1. Unlawful discharge of, or discrimination against, employee claiming compensation benefits; penalty](34-15-39.1.md) · 154 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-39.2. Additional penalty; summary recovery](34-15-39.2.md) · 57 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-39.3. Liability of employer for penalty](34-15-39.3.md) · 17 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-40. Liability of third party](34-15-40.md) · 1,331 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-41. Claims barred after two years](34-15-41.md) · 41 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-41.1. Claimant in country at war with United States or with which postal communications are suspended; limitations](34-15-41.1.md) · 83 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-42. Constitutionality and construction](34-15-42.md) · 101 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-43. Compensation for injury in line of duty](34-15-43.md) · 1,728 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-43.2. Volunteer fire department members; respiratory diseases; presumption of occupational disease](34-15-43.2.md) · 177 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-43.3. Time of development or first manifestation of respiratory disease](34-15-43.3.md) · 57 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-43.4. Maximum benefits for volunteers](34-15-43.4.md) · 116 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-44. Names of public employees carried on pay roll](34-15-44.md) · 123 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-45. Guardian's powers](34-15-45.md) · 139 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-46. Parent to act as guardian](34-15-46.md) · 133 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-48. Representative appointed for compensation beneficiary](34-15-48.md) · 158 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-49. Jurisdiction of division; salaries, qualifications, tenure of judges, etc](34-15-49.md) · 693 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-49.1. Referees designated judges of compensation](34-15-49.1.md) · 102 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-49.2. Inapplicability of mandatory retirement for worker's compensation judges, certain](34-15-49.2.md) · 48 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-49.3. Certain worker's compensation judges permitted to work beyond age 70](34-15-49.3.md) · 64 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-50. Approval and filing of agreement](34-15-50.md) · 230 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-51. Filing of petition; two year limit](34-15-51.md) · 334 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-52. Copy of petition forwarded to employer](34-15-52.md) · 132 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-53. Time, place and notice of hearing; adjournment](34-15-53.md) · 261 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-54. Dismissal of petition; notice; reinstatement](34-15-54.md) · 157 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-54.1. Referee's powers as to dismissal of petitions for want of prosecution and reinstatement; discontinuances](34-15-54.1.md) · 52 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-55. Service of papers](34-15-55.md) · 45 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-55.1. Secretary of workmen's compensation bureau as agent for service of process on nonresidents; method and effect of service; continuances](34-15-55.1.md) · 436 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-56. Rules of evidence](34-15-56.md) · 30 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-57. Summary hearing; power to modify and commute award, determination and rule for judgment or order approving settlement](34-15-57.md) · 62 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-57a. Notice of unemployment compensation, conditions](34-15-57a.md) · 50 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-57.1. Reimbursement of benefits paid under Temporary Disability Benefits Law](34-15-57.1.md) · 135 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-57.2. Inquiry as to other payments received before paying compensation; proof of amounts paid](34-15-57.2.md) · 300 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-57.3. Effective date](34-15-57.3.md) · 17 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-57.4. Workers' compensation fraud, crime of fourth degree; civil liability](34-15-57.4.md) · 500 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-58. Judgment and settlement filed, receipts, bar of judgment](34-15-58.md) · 297 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-59. Docket; records](34-15-59.md) · 95 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-60. Subpoenas, fees, contempt](34-15-60.md) · 161 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-61. Administering oaths; perjury](34-15-61.md) · 37 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-62. Public hearings](34-15-62.md) · 12 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-63. No filing fees](34-15-63.md) · 43 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-64. Rules, regulations, fees for witnesses, attorneys](34-15-64.md) · 792 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-65. Deposition of absent witness](34-15-65.md) · 73 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-66. Appeal; costs](34-15-66.md) · 95 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-66.1. Judgment docketed; execution; supplementary proceedings](34-15-66.1.md) · 120 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-68. Physical examination of employee](34-15-68.md) · 44 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-69. Copy of judgment to be filed with director](34-15-69.md) · 57 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-69.1. Discontinuance or sale of business; discharge of employer from further liability; assumption of obligations by third party](34-15-69.1.md) · 178 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-69.2. Order; filing; effect](34-15-69.2.md) · 232 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-69.3. Applicability of provisions of Title to third party assuming obligations](34-15-69.3.md) · 37 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-70. Short title](34-15-70.md) · 12 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-71. Employer's obligation to injured employee](34-15-71.md) · 81 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-72. Employers not electing benefits of compensation law required to insure](34-15-72.md) · 69 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-73. Proof of compliance](34-15-73.md) · 45 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-74. Compensation insurance provided for certain volunteers by municipality or county](34-15-74.md) · 528 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-74.1. Compensation insurance by volunteer fire company for volunteer firemen and volunteer first aid or rescue squad workers](34-15-74.1.md) · 146 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-74.2. Compensation insurance by board of education for members of board](34-15-74.2.md) · 100 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-75. Compensation for injury, death for certain volunteers](34-15-75.md) · 208 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-76. Payments to certain volunteers](34-15-76.md) · 111 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-77. Employer carrying own insurance](34-15-77.md) · 486 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-77.1. Hospitals; group self-insurance; conditions](34-15-77.1.md) · 280 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-77.2. Liability for compensation prescribed by Title 34; bankruptcy of participating employer](34-15-77.2.md) · 82 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-77.3. Addition or termination of participating employers; notice](34-15-77.3.md) · 75 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-77.4. Termination of plan; surety bond; insurance policy](34-15-77.4.md) · 120 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-77.5. Financial statement; description of service organizations](34-15-77.5.md) · 76 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-77.6. Annual examination](34-15-77.6.md) · 18 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-77.7. Denial of application or revocation of consent](34-15-77.7.md) · 95 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-77.8. Rules and regulations](34-15-77.8.md) · 25 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-78. Insurance in stock or mutual company; notice filed by company; domestic help excepted](34-15-78.md) · 134 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-79. Penalties for failure to carry insurance](34-15-79.md) · 1,025 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-79.1. Proof of workers' compensation coverage required with certain annual reports of employers](34-15-79.1.md) · 158 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-80. Notices of insurance posted](34-15-80.md) · 99 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-81. Cancellation of contract; notice](34-15-81.md) · 252 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-82. Liability for injuries or death](34-15-82.md) · 105 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-83. Insurance contract for benefit of employees and dependents](34-15-83.md) · 80 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-84. Enforcement of provisions](34-15-84.md) · 93 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-85. Knowledge of injury; jurisdiction](34-15-85.md) · 102 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-86. Insurance carrier directly liable](34-15-86.md) · 80 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-87. Limitations and restrictions on liability](34-15-87.md) · 205 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-88. Classification of risks, rates, schedules and rules; approval by insurance commissioner](34-15-88.md) · 454 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-89.1. Notification to mutual associations, stock companies of requirements of employer ID numbers](34-15-89.1.md) · 633 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-90.1. Compensation Rating and Inspection Bureau continued; directors, appointment, terms](34-15-90.1.md) · 313 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-90.2. Authority of Compensation Rating and Inspection Bureau](34-15-90.2.md) · 430 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-90.3. Effective date](34-15-90.3.md) · 47 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-91. Actuary and additional assistants in insurance department](34-15-91.md) · 139 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-92. Domestic help excepted](34-15-92.md) · 56 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-92.1. Other exceptions](34-15-92.1.md) · 63 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-93. Expense of enforcement; payments by insurers](34-15-93.md) · 157 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-94. Annual surcharge for Second Injury Fund](34-15-94.md) · 1,846 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-95. Second Injury Fund](34-15-95.md) · 847 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-95.1. Application for benefits; decision; review; Commissioner of Labor as party](34-15-95.1.md) · 135 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-95.2. Vested rights](34-15-95.2.md) · 20 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-95.3. Application of chapter; exemption of mutual agricultural insurance companies](34-15-95.3.md) · 81 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-95.4. Special adjustment benefit payment](34-15-95.4.md) · 853 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-95.5. Reduction of disability benefits for persons under age sixty-two; exception](34-15-95.5.md) · 173 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-95.6. Entitlement to receive weekly supplemental benefits from Second Injury Fund, certain circumstances](34-15-95.6.md) · 644 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-95.7. Determination of aggregate annual surcharge](34-15-95.7.md) · 69 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-95.8. Worker's compensation benefits for certain surviving dependents of employees deemed essential during coronavirus disease 2019 pandemic](34-15-95.8.md) · 816 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-96. First report of accident](34-15-96.md) · 351 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-98. Final report of accident](34-15-98.md) · 303 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-99. Report not public](34-15-99.md) · 82 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-100. Medical reports](34-15-100.md) · 43 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-101. Penalty for noncompliance](34-15-101.md) · 78 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-102. Rules and regulations; agreements filed](34-15-102.md) · 67 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-103. Short title](34-15-103.md) · 12 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-104. Definitions](34-15-104.md) · 169 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-105. Workers' compensation security fund](34-15-105.md) · 334 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-105.1. Workers' compensation security fund transferred](34-15-105.1.md) · 44 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-106. Annual returns by carriers; "net written premiums" defined](34-15-106.md) · 110 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-107. Contributions to the fund](34-15-107.md) · 56 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-108. Contributions, when ceased; resumption of contributions](34-15-108.md) · 209 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-111. Payment of claims; application; recovery](34-15-111.md) · 646 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-117. Insolvency of carrier; notice to Division of Workers' Compensation; report of conditions](34-15-117.md) · 97 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.1. Uninsured employer's fund](34-15-120.1.md) · 1,045 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.2. Benefit payments](34-15-120.2.md) · 317 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.3. Default by uninsured employer; judgment](34-15-120.3.md) · 176 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.4. Application for compensation](34-15-120.4.md) · 302 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.5. Subrogation; right of fund against employer](34-15-120.5.md) · 83 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.6. Annual accounting](34-15-120.6.md) · 157 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.7. Rules, regulations](34-15-120.7.md) · 65 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.8. Limitation on liability](34-15-120.8.md) · 70 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.9. Action against employer](34-15-120.9.md) · 107 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.10. Administrative expenses; $10,000 limit](34-15-120.10.md) · 84 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.11. Duties of Division of Workers' Compensation](34-15-120.11.md) · 84 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.12. Notification of change in income](34-15-120.12.md) · 123 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.13. Exhaustion of remedies](34-15-120.13.md) · 45 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.14. Other obligations unaffected](34-15-120.14.md) · 42 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.15. Definitions](34-15-120.15.md) · 223 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.16. "New Jersey Self-Insurers Guaranty Association"](34-15-120.16.md) · 482 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.17. Board of directors](34-15-120.17.md) · 264 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.18. Association obligated for payment of compensation; powers; assessments](34-15-120.18.md) · 740 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.19. Insolvency Fund](34-15-120.19.md) · 216 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.20. Plan of operation](34-15-120.20.md) · 613 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.21. Written notice of bankruptcy proceedings, determination of insolvency](34-15-120.21.md) · 145 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.22. Powers of department](34-15-120.22.md) · 136 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.23. Assignment of rights to association](34-15-120.23.md) · 274 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.24. Detection, prevention of employer insolvencies](34-15-120.24.md) · 351 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.25. Examination, regulation of association](34-15-120.25.md) · 42 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.26. Immunity from liability](34-15-120.26.md) · 59 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.27. Stay of proceedings](34-15-120.27.md) · 201 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.28. Deadline for filing claims](34-15-120.28.md) · 79 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.29. Additional obligations of association](34-15-120.29.md) · 87 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-120.30. Construction of act](34-15-120.30.md) · 141 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-121. Workers' compensation formal cases; records, destruction](34-15-121.md) · 48 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-122. Records of workmen's compensation of kind specified in article six](34-15-122.md) · 61 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-123. Agreements for payment of workmen's compensation](34-15-123.md) · 63 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-124. Records and papers not part of record of workmen's compensation formal cases](34-15-124.md) · 72 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-125. Records on microfilm or other media, destruction](34-15-125.md) · 71 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-126. Force, effect of microfilm or other media](34-15-126.md) · 71 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-127. Liability for destruction of records](34-15-127.md) · 44 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-128. Limited right to inspect, copy records](34-15-128.md) · 717 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-128.1. Short title](34-15-128.1.md) · 23 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-128.2. Definitions relative to "Workers' Compensation Medical Information Confidentiality Act."](34-15-128.2.md) · 185 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-128.3. Disclosure of medical information](34-15-128.3.md) · 317 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-128.4. Withholding information unlawful; certain circumstances](34-15-128.4.md) · 123 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-128.5. Violations, fine, penalty](34-15-128.5.md) · 43 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-129. Short title](34-15-129.md) · 20 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-130. Findings, declarations](34-15-130.md) · 247 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-131. Definitions relative to the New Jersey Horse Racing Injury Compensation Board](34-15-131.md) · 467 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-132. "New Jersey Horse Racing Injury Compensation Board" established](34-15-132.md) · 209 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-133. Powers of board](34-15-133.md) · 185 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-134. Insurance coverage; assessments](34-15-134.md) · 246 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-134.1. Trainer to carry compensation insurance for employees, eligibility for coverage](34-15-134.1.md) · 499 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-135. Employee, employer relationship under the act](34-15-135.md) · 395 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-136. Computing wages](34-15-136.md) · 35 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-136.1. Documentation, maintenance of complete and accurate records of wages paid](34-15-136.1.md) · 194 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-137. Act as supplemental to other arrangements](34-15-137.md) · 142 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-138. Plan of operation](34-15-138.md) · 122 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-139. Commission examination, financial report](34-15-139.md) · 52 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-140. Tax exemption](34-15-140.md) · 23 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-141. Liability limited](34-15-141.md) · 108 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-142. Applicability of R.S.34:15-1 et seq](34-15-142.md) · 28 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-143. Definitions relative to electronic medical bills for workers' compensation claims](34-15-143.md) · 162 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-144. Rules, regulations](34-15-144.md) · 241 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-145. Jurisdiction vested in division](34-15-145.md) · 19 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-146. Inapplicability of act](34-15-146.md) · 90 words · featured: Workers' compensation
+- [N.J.S.A. 34:15-147. Offering of hiring preference to employee unable to return to previous position due to returning from a work-related injury](34-15-147.md) · 192 words · featured: Workers' compensation

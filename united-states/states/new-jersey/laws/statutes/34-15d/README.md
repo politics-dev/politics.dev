@@ -1,0 +1,59 @@
+# N.J.S.A. 34:15D
+
+New Jersey Statutes, Title 34. Labor And Workmen'S Compensation, chapter 15D. Code id: `us-nj/statutes`. 55 sections, 23,541 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 34:15D-1. Short title](34-15D-1.md) · 20 words
+- [N.J.S.A. 34:15D-2. Findings, declarations](34-15D-2.md) · 424 words
+- [N.J.S.A. 34:15D-3. Definitions relative to workforce development](34-15D-3.md) · 1,387 words
+- [N.J.S.A. 34:15D-4. Workforce Development Partnership Program](34-15D-4.md) · 1,407 words
+- [N.J.S.A. 34:15D-5. Office of Customized Training established](34-15D-5.md) · 1,617 words
+- [N.J.S.A. 34:15D-5.1. Findings, declarations relative to under-represented participants in apprenticeships](34-15D-5.1.md) · 190 words
+- [N.J.S.A. 34:15D-5.2. Establishment of peer-to-peer Statewide apprenticeship mentoring program for women, minorities, and persons with disabilities](34-15D-5.2.md) · 111 words
+- [N.J.S.A. 34:15D-6. Training grants](34-15D-6.md) · 499 words
+- [N.J.S.A. 34:15D-6.1. Apprenticeship Start-Up Grant Program](34-15D-6.1.md) · 445 words
+- [N.J.S.A. 34:15D-6.2. Apprentice Assistance and Support Services Pilot Program](34-15D-6.2.md) · 815 words
+- [N.J.S.A. 34:15D-7. Counseling](34-15D-7.md) · 2,069 words
+- [N.J.S.A. 34:15D-8. Employment, training services; criteria](34-15D-8.md) · 694 words
+- [N.J.S.A. 34:15D-9. Workforce Development Partnership Fund](34-15D-9.md) · 1,170 words
+- [N.J.S.A. 34:15D-10. Commissioner's duties](34-15D-10.md) · 110 words
+- [N.J.S.A. 34:15D-11. Rules, regulations](34-15D-11.md) · 131 words
+- [N.J.S.A. 34:15D-12. Definitions](34-15D-12.md) · 61 words
+- [N.J.S.A. 34:15D-13. Employer and worker contributions](34-15D-13.md) · 89 words
+- [N.J.S.A. 34:15D-14. Transfer of funds to Workforce Development Partnership Fund](34-15D-14.md) · 196 words
+- [N.J.S.A. 34:15D-15. Employer responsibilities for workers' contributions](34-15D-15.md) · 171 words
+- [N.J.S.A. 34:15D-16. Failure of employer to make report; deficiencies](34-15D-16.md) · 124 words
+- [N.J.S.A. 34:15D-17. Refund to taxpayer](34-15D-17.md) · 280 words
+- [N.J.S.A. 34:15D-18. Cancellation, refusal to honor checks](34-15D-18.md) · 66 words
+- [N.J.S.A. 34:15D-19. Schedule of fines](34-15D-19.md) · 185 words
+- [N.J.S.A. 34:15D-20. Rules, regulations](34-15D-20.md) · 48 words
+- [N.J.S.A. 34:15D-21. "Supplemental Workforce Fund for Basic Skills."](34-15D-21.md) · 1,949 words
+- [N.J.S.A. 34:15D-21.1. Short title](34-15D-21.1.md) · 22 words
+- [N.J.S.A. 34:15D-21.2. Findings, declarations relative to the basic skills training program](34-15D-21.2.md) · 372 words
+- [N.J.S.A. 34:15D-21.3. Findings, declarations relative to certain county college certificate programs](34-15D-21.3.md) · 248 words
+- [N.J.S.A. 34:15D-21.4. Development of certificate programs to connect regional employers to county colleges](34-15D-21.4.md) · 330 words
+- [N.J.S.A. 34:15D-22. Contributions to fund](34-15D-22.md) · 87 words
+- [N.J.S.A. 34:15D-23. Refund of excess employee contributions](34-15D-23.md) · 277 words
+- [N.J.S.A. 34:15D-24. "NJ PLACE" program](34-15D-24.md) · 456 words
+- [N.J.S.A. 34:15D-25. Findings, declarations relative to workforce development funds](34-15D-25.md) · 332 words
+- [N.J.S.A. 34:15D-26. New Jersey Innovation and Research Fellowship Program](34-15D-26.md) · 259 words
+- [N.J.S.A. 34:15D-27. New Jersey Military Skills Council](34-15D-27.md) · 505 words
+- [N.J.S.A. 34:15D-28. Findings, declarations relative to the Talent Network Program](34-15D-28.md) · 181 words
+- [N.J.S.A. 34:15D-29. Talent Network Program](34-15D-29.md) · 412 words
+- [N.J.S.A. 34:15D-30. Definitions relative to an industry-valued credentials pilot program](34-15D-30.md) · 79 words
+- [N.J.S.A. 34:15D-31. Design of pilot program](34-15D-31.md) · 642 words
+- [N.J.S.A. 34:15D-31.1. Industry-valued credential list](34-15D-31.1.md) · 99 words
+- [N.J.S.A. 34:15D-31.2. Short title](34-15D-31.2.md) · 18 words
+- [N.J.S.A. 34:15D-31.3. Findings, declarations](34-15D-31.3.md) · 99 words
+- [N.J.S.A. 34:15D-31.4. Definitions](34-15D-31.4.md) · 127 words
+- [N.J.S.A. 34:15D-31.5. New Economy Opportunity Skills System Pilot Program; annual report](34-15D-31.5.md) · 541 words
+- [N.J.S.A. 34:15D-32. High-Growth Industry Regional Apprenticeship Development Grant Pilot Program](34-15D-32.md) · 1,087 words
+- [N.J.S.A. 34:15D-33. Definitions](34-15D-33.md) · 644 words
+- [N.J.S.A. 34:15D-34. "Office of Strategic Enforcement and Compliance."](34-15D-34.md) · 502 words
+- [N.J.S.A. 34:15D-35. Short title](34-15D-35.md) · 16 words
+- [N.J.S.A. 34:15D-36. "New Jersey YouthBuild Act", purpose](34-15D-36.md) · 148 words
+- [N.J.S.A. 34:15D-37. Definitions](34-15D-37.md) · 191 words
+- [N.J.S.A. 34:15D-38. Department of Labor and Workforce Development Commissioner, grants, YouthBuild programs, services](34-15D-38.md) · 721 words
+- [N.J.S.A. 34:15D-39. YouthBuild, eligible participants, age range, economic status, specified group membership](34-15D-39.md) · 202 words
+- [N.J.S.A. 34:15D-40. Eligible entities to be awarded funds, experience operating YouthBuild programs, Housing and Urban Development YouthBuild grant](34-15D-40.md) · 103 words
+- [N.J.S.A. 34:15D-41. YouthBuild funds application requirements](34-15D-41.md) · 415 words
+- [N.J.S.A. 34:15D-42. YouthBuild applicant selected for funding, provide information, certain; Department of Labor and Workforce Development, evaluation report, Governor, Legislature](34-15D-42.md) · 168 words

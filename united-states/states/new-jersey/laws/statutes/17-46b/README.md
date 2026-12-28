@@ -1,0 +1,63 @@
+# N.J.S.A. 17:46B
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 46B. Code id: `us-nj/statutes`. 59 sections, 15,928 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:46B-1. Certain words defined](17-46B-1.md) · 1,265 words
+- [N.J.S.A. 17:46B-1.1. Definitions](17-46B-1.1.md) · 190 words
+- [N.J.S.A. 17:46B-2. Short title](17-46B-2.md) · 19 words
+- [N.J.S.A. 17:46B-3. Application of act](17-46B-3.md) · 38 words
+- [N.J.S.A. 17:46B-4. Severability](17-46B-4.md) · 37 words
+- [N.J.S.A. 17:46B-5. Compliance with act required](17-46B-5.md) · 58 words
+- [N.J.S.A. 17:46B-6. Corporate form required](17-46B-6.md) · 23 words
+- [N.J.S.A. 17:46B-7. Financial requirement](17-46B-7.md) · 672 words
+- [N.J.S.A. 17:46B-8. Procedure when capital impaired](17-46B-8.md) · 392 words
+- [N.J.S.A. 17:46B-9. Determination of insurability required](17-46B-9.md) · 349 words
+- [N.J.S.A. 17:46B-10. Power to insure titles to real estate](17-46B-10.md) · 57 words
+- [N.J.S.A. 17:46B-10.1. Maintenance of separate record of receipts, disbursements representing proceeds of real estate transactions](17-46B-10.1.md) · 321 words
+- [N.J.S.A. 17:46B-11. Prohibition upon guaranteeing mortgages and completion](17-46B-11.md) · 49 words
+- [N.J.S.A. 17:46B-12. Prohibition against transacting other kinds of insurance; prohibition against other kinds of insurance companies transacting title insurance](17-46B-12.md) · 36 words
+- [N.J.S.A. 17:46B-13. Prohibition against the practice of law](17-46B-13.md) · 63 words
+- [N.J.S.A. 17:46B-14. Statutory premium reserve](17-46B-14.md) · 184 words
+- [N.J.S.A. 17:46B-15. Amount of statutory premium reserve; release thereof](17-46B-15.md) · 597 words
+- [N.J.S.A. 17:46B-16. Maintenance of the statutory premium reserve](17-46B-16.md) · 119 words
+- [N.J.S.A. 17:46B-17. Use of the statutory premium reserve on liquidation, dissolution or insolvency](17-46B-17.md) · 282 words
+- [N.J.S.A. 17:46B-18. Reserve for unpaid losses and loss expense](17-46B-18.md) · 178 words
+- [N.J.S.A. 17:46B-19. Net retained liability](17-46B-19.md) · 253 words
+- [N.J.S.A. 17:46B-20. Power to reinsure](17-46B-20.md) · 388 words
+- [N.J.S.A. 17:46B-21. Minimum capital](17-46B-21.md) · 2,731 words
+- [N.J.S.A. 17:46B-22. Funds in excess of minimum capital, other than statutory premium reserve](17-46B-22.md) · 546 words
+- [N.J.S.A. 17:46B-22.1. Valuation of securities held by title insurance company; violations; penalties](17-46B-22.1.md) · 142 words
+- [N.J.S.A. 17:46B-23. Statutory premium reserve](17-46B-23.md) · 204 words
+- [N.J.S.A. 17:46B-24. Investments acquired before effective date](17-46B-24.md) · 95 words
+- [N.J.S.A. 17:46B-25. Requisites for foreign and alien title insurance companies to do business](17-46B-25.md) · 281 words
+- [N.J.S.A. 17:46B-26. Foreign and alien title insurance companies](17-46B-26.md) · 155 words
+- [N.J.S.A. 17:46B-27. Mergers and consolidations of title insurance companies](17-46B-27.md) · 314 words
+- [N.J.S.A. 17:46B-30.1. Licensure as insurance producers for a title insurance agency](17-46B-30.1.md) · 136 words
+- [N.J.S.A. 17:46B-34. Commissions; no right to pay](17-46B-34.md) · 100 words
+- [N.J.S.A. 17:46B-35. Rebates or reduced fees](17-46B-35.md) · 321 words
+- [N.J.S.A. 17:46B-36. Examination of records](17-46B-36.md) · 71 words
+- [N.J.S.A. 17:46B-37. Additional penalty](17-46B-37.md) · 105 words
+- [N.J.S.A. 17:46B-38. Permitted division of fees](17-46B-38.md) · 59 words
+- [N.J.S.A. 17:46B-40. Enforcement](17-46B-40.md) · 47 words
+- [N.J.S.A. 17:46B-41. General provisions](17-46B-41.md) · 120 words
+- [N.J.S.A. 17:46B-42. Rate filing](17-46B-42.md) · 203 words
+- [N.J.S.A. 17:46B-43. Justification for rates](17-46B-43.md) · 105 words
+- [N.J.S.A. 17:46B-44. Proposing of rates](17-46B-44.md) · 162 words
+- [N.J.S.A. 17:46B-45. Approval or disapproval of filings](17-46B-45.md) · 560 words
+- [N.J.S.A. 17:46B-46. Title insurance rating organizations](17-46B-46.md) · 594 words
+- [N.J.S.A. 17:46B-47. Deviations](17-46B-47.md) · 185 words
+- [N.J.S.A. 17:46B-48. Appeal by minority](17-46B-48.md) · 372 words
+- [N.J.S.A. 17:46B-49. Rate administration; authority and duties of commissioner; rules and regulations](17-46B-49.md) · 646 words
+- [N.J.S.A. 17:46B-50. False or misleading information](17-46B-50.md) · 52 words
+- [N.J.S.A. 17:46B-51. Penalties](17-46B-51.md) · 254 words
+- [N.J.S.A. 17:46B-52. Hearing procedure](17-46B-52.md) · 111 words
+- [N.J.S.A. 17:46B-53. Existing filings and hearings continued](17-46B-53.md) · 74 words
+- [N.J.S.A. 17:46B-54. Forms of policies and other contracts of title insurance](17-46B-54.md) · 301 words
+- [N.J.S.A. 17:46B-55. Annual statements of title insurance companies; form and content](17-46B-55.md) · 272 words
+- [N.J.S.A. 17:46B-56. Records](17-46B-56.md) · 321 words
+- [N.J.S.A. 17:46B-58. Examination of title insurance companies; when authorized or required](17-46B-58.md) · 81 words
+- [N.J.S.A. 17:46B-59. Judicial review of commissioner's action](17-46B-59.md) · 51 words
+- [N.J.S.A. 17:46B-60. Other sections applicable](17-46B-60.md) · 224 words
+- [N.J.S.A. 17:46B-61. Repealer](17-46B-61.md) · 59 words
+- [N.J.S.A. 17:46B-62. Effect of this act](17-46B-62.md) · 135 words
+- [N.J.S.A. 17:46B-63. Consumer rights; title, settlement service company](17-46B-63.md) · 169 words

@@ -1,0 +1,156 @@
+# N.J.S.A. 52:27H
+
+New Jersey Statutes, Title 52. State Government, Departments And Officers, chapter 27H. Code id: `us-nj/statutes`. 152 sections, 34,896 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 52:27H-1. Short title](52-27H-1.md) · 19 words
+- [N.J.S.A. 52:27H-2. Findings, determinations; declarations](52-27H-2.md) · 855 words
+- [N.J.S.A. 52:27H-3. Definitions](52-27H-3.md) · 34 words
+- [N.J.S.A. 52:27H-4. Department of Commerce, Energy and Economic Development](52-27H-4.md) · 27 words
+- [N.J.S.A. 52:27H-5. Commissioner](52-27H-5.md) · 128 words
+- [N.J.S.A. 52:27H-6. Duties and powers](52-27H-6.md) · 407 words
+- [N.J.S.A. 52:27H-6.1. Functions, powers, duties continued and transferred](52-27H-6.1.md) · 88 words
+- [N.J.S.A. 52:27H-7. Deputy commissioner; appointment; powers, functions and duties; qualifications](52-27H-7.md) · 83 words
+- [N.J.S.A. 52:27H-8. Responsibility for support and development of business and industry, and research, statistics and business information service](52-27H-8.md) · 76 words
+- [N.J.S.A. 52:27H-9. Economic development council; transfer to department; members; continuance in office; duties; advisory committees](52-27H-9.md) · 162 words
+- [N.J.S.A. 52:27H-10. Division of economic development in department of labor and industry; abolishment; transfer of employees to division of economic development in department](52-27H-10.md) · 72 words
+- [N.J.S.A. 52:27H-12. New Jersey economic development authority in department of labor and industry with its functions, powers and duties to department](52-27H-12.md) · 58 words
+- [N.J.S.A. 52:27H-13. South Jersey Port Corporation; continuance and transfer from department of labor and industry to department](52-27H-13.md) · 72 words
+- [N.J.S.A. 52:27H-14. New Jersey motion picture and television development commission in department of labor and industry; continuance and transfer to department](52-27H-14.md) · 97 words
+- [N.J.S.A. 52:27H-15. Division of travel and tourism in department of labor and industry; continuance and transfer to department](52-27H-15.md) · 84 words
+- [N.J.S.A. 52:27H-16. Office for promoting technical innovation in department of labor and industry; continuance and transfer to department](52-27H-16.md) · 84 words
+- [N.J.S.A. 52:27H-17. Establishment of office of economic research, division of economic development and division of international trade](52-27H-17.md) · 22 words
+- [N.J.S.A. 52:27H-18. Office of economic research; powers and duties; economic development research activity in office of economic research in division of planning and research in department of labor and industry; transfer](52-27H-18.md) · 310 words
+- [N.J.S.A. 52:27H-19. Office of economic research; director; qualifications; appointment; terms; duties](52-27H-19.md) · 82 words
+- [N.J.S.A. 52:27H-20. Division of Economic Development; powers and duties](52-27H-20.md) · 335 words
+- [N.J.S.A. 52:27H-20.1. Division of Energy Planning and Conservation](52-27H-20.1.md) · 206 words
+- [N.J.S.A. 52:27H-20.2. Advisory Council on Energy Planning and Conservation](52-27H-20.2.md) · 119 words
+- [N.J.S.A. 52:27H-21. Division of economic development; director; qualifications; appointment; term; duties](52-27H-21.md) · 87 words
+- [N.J.S.A. 52:27H-21.7. Findings, declarations](52-27H-21.7.md) · 194 words
+- [N.J.S.A. 52:27H-21.8. Definitions](52-27H-21.8.md) · 437 words
+- [N.J.S.A. 52:27H-21.9. Division of Development for Small Businesses and Women's and Minority Businesses](52-27H-21.9.md) · 143 words
+- [N.J.S.A. 52:27H-21.11. Powers of division](52-27H-21.11.md) · 727 words
+- [N.J.S.A. 52:27H-21.12. Fees](52-27H-21.12.md) · 55 words
+- [N.J.S.A. 52:27H-21.13. Advertising, promotional campaigns](52-27H-21.13.md) · 91 words
+- [N.J.S.A. 52:27H-21.14. Assistance](52-27H-21.14.md) · 61 words
+- [N.J.S.A. 52:27H-21.14a. Toll-free telephone information line providing assistance to small businesses](52-27H-21.14a.md) · 299 words
+- [N.J.S.A. 52:27H-21.15. Rules, regulations](52-27H-21.15.md) · 15 words
+- [N.J.S.A. 52:27H-21.16. Functions transferred](52-27H-21.16.md) · 55 words
+- [N.J.S.A. 52:27H-21.17. Findings, declarations](52-27H-21.17.md) · 234 words
+- [N.J.S.A. 52:27H-21.18. Definitions](52-27H-21.18.md) · 524 words
+- [N.J.S.A. 52:27H-21.19. Certification by division](52-27H-21.19.md) · 70 words
+- [N.J.S.A. 52:27H-21.20. Procedure for certification](52-27H-21.20.md) · 349 words
+- [N.J.S.A. 52:27H-21.21. Precedence to federal certification procedure](52-27H-21.21.md) · 51 words
+- [N.J.S.A. 52:27H-21.22. Determining eligibility](52-27H-21.22.md) · 168 words
+- [N.J.S.A. 52:27H-21.22a. Application for recertification for first-time applicant](52-27H-21.22a.md) · 256 words
+- [N.J.S.A. 52:27H-21.22b. Application for recertification every five years; required](52-27H-21.22b.md) · 261 words
+- [N.J.S.A. 52:27H-21.22c. Supplying false information, fourth degree crime](52-27H-21.22c.md) · 42 words
+- [N.J.S.A. 52:27H-21.23. Annual report](52-27H-21.23.md) · 48 words
+- [N.J.S.A. 52:27H-21.24. Rules, regulations](52-27H-21.24.md) · 32 words
+- [N.J.S.A. 52:27H-21.25. Findings, declarations](52-27H-21.25.md) · 407 words
+- [N.J.S.A. 52:27H-21.26. Definitions](52-27H-21.26.md) · 460 words
+- [N.J.S.A. 52:27H-21.27. Application for financial assistance grants](52-27H-21.27.md) · 228 words
+- [N.J.S.A. 52:27H-21.28. Report on pilot programs](52-27H-21.28.md) · 110 words
+- [N.J.S.A. 52:27H-21.29. Rules, regulations](52-27H-21.29.md) · 54 words
+- [N.J.S.A. 52:27H-22. Division of international trade; duties; director](52-27H-22.md) · 156 words
+- [N.J.S.A. 52:27H-22.1. Findings, determinations](52-27H-22.1.md) · 212 words
+- [N.J.S.A. 52:27H-22.2. Duties of Division of International Trade](52-27H-22.2.md) · 186 words
+- [N.J.S.A. 52:27H-22.2a. New Jersey State Trade Office in Asia](52-27H-22.2a.md) · 24 words
+- [N.J.S.A. 52:27H-22.2b. Purpose](52-27H-22.2b.md) · 81 words
+- [N.J.S.A. 52:27H-22.2c. Report](52-27H-22.2c.md) · 59 words
+- [N.J.S.A. 52:27H-22.4. Findings, declarations](52-27H-22.4.md) · 126 words
+- [N.J.S.A. 52:27H-22.5. Office for Sister State Relations](52-27H-22.5.md) · 342 words
+- [N.J.S.A. 52:27H-22.6. Annual reports](52-27H-22.6.md) · 61 words
+- [N.J.S.A. 52:27H-22.7. Findings, declarations relative to export trade](52-27H-22.7.md) · 224 words
+- [N.J.S.A. 52:27H-22.8. Definitions relative to export trade](52-27H-22.8.md) · 137 words
+- [N.J.S.A. 52:27H-22.9. Voluntary certification program established](52-27H-22.9.md) · 70 words
+- [N.J.S.A. 52:27H-22.10. Qualifications of corporations, reviewed by commissioner](52-27H-22.10.md) · 137 words
+- [N.J.S.A. 52:27H-22.11. Fees](52-27H-22.11.md) · 69 words
+- [N.J.S.A. 52:27H-22.12. Certification qualifications](52-27H-22.12.md) · 561 words
+- [N.J.S.A. 52:27H-22.13. List of certified export trading corporations](52-27H-22.13.md) · 42 words
+- [N.J.S.A. 52:27H-22.14. Providing information to New Jersey businesses](52-27H-22.14.md) · 27 words
+- [N.J.S.A. 52:27H-23. Utilization of consolidated statistical services and data processing facilities](52-27H-23.md) · 123 words
+- [N.J.S.A. 52:27H-24. Report to legislature and Governor](52-27H-24.md) · 130 words
+- [N.J.S.A. 52:27H-25. Review of operations, personnel and staff organization transferred to department](52-27H-25.md) · 114 words
+- [N.J.S.A. 52:27H-26. Transfers in accordance with State Agency Transfer Act](52-27H-26.md) · 30 words
+- [N.J.S.A. 52:27H-27. Appropriation from unemployment compensation auxiliary fund](52-27H-27.md) · 67 words
+- [N.J.S.A. 52:27H-28. Supersedure of inconsistent acts](52-27H-28.md) · 15 words
+- [N.J.S.A. 52:27H-29. Findings, declarations](52-27H-29.md) · 279 words
+- [N.J.S.A. 52:27H-30. Short title](52-27H-30.md) · 19 words
+- [N.J.S.A. 52:27H-31. "Atlantic City Convention and Visitors Authority."](52-27H-31.md) · 115 words
+- [N.J.S.A. 52:27H-31.1. Short title](52-27H-31.1.md) · 37 words
+- [N.J.S.A. 52:27H-31.2. Definitions used in C.52:27H-29 et seq](52-27H-31.2.md) · 107 words
+- [N.J.S.A. 52:27H-32. Membership; appointment](52-27H-32.md) · 188 words
+- [N.J.S.A. 52:27H-33. Members; removal; vacancies; oaths; record; expenses; inapplicability of conflicts of interest law](52-27H-33.md) · 168 words
+- [N.J.S.A. 52:27H-34. Quorum; officers; president](52-27H-34.md) · 259 words
+- [N.J.S.A. 52:27H-35. Dissolution](52-27H-35.md) · 84 words
+- [N.J.S.A. 52:27H-36. Minutes of meetings](52-27H-36.md) · 108 words
+- [N.J.S.A. 52:27H-37. Authority's powers relative to convention center project](52-27H-37.md) · 56 words
+- [N.J.S.A. 52:27H-40. Additional powers](52-27H-40.md) · 481 words
+- [N.J.S.A. 52:27H-41.1. Power of authority relative to issuance of bonds, notes](52-27H-41.1.md) · 667 words
+- [N.J.S.A. 52:27H-41.2. Covenants, contracts between authority, holders of bonds, notes](52-27H-41.2.md) · 956 words
+- [N.J.S.A. 52:27H-41.3. Pledge by authority valid, binding](52-27H-41.3.md) · 136 words
+- [N.J.S.A. 52:27H-41.4. Establishment of reserves, funds, accounts](52-27H-41.4.md) · 46 words
+- [N.J.S.A. 52:27H-41.5. Covenant between State, holders of bonds, notes](52-27H-41.5.md) · 189 words
+- [N.J.S.A. 52:27H-41.6. Immunity from liability](52-27H-41.6.md) · 37 words
+- [N.J.S.A. 52:27H-41.7. Investment permitted](52-27H-41.7.md) · 105 words
+- [N.J.S.A. 52:27H-41.8. Proceeds deemed trust funds](52-27H-41.8.md) · 122 words
+- [N.J.S.A. 52:27H-41.9. Powers of convention authority](52-27H-41.9.md) · 950 words
+- [N.J.S.A. 52:27H-41.10. Pledge, covenant between State, holders of bonds, refunding bonds](52-27H-41.10.md) · 143 words
+- [N.J.S.A. 52:27H-41.11. Annual payment to convention authority](52-27H-41.11.md) · 146 words
+- [N.J.S.A. 52:27H-41.12. Authority to enter into contracts to implement payment arrangement](52-27H-41.12.md) · 196 words
+- [N.J.S.A. 52:27H-41.13. Deposit, use of luxury tax revenues](52-27H-41.13.md) · 534 words
+- [N.J.S.A. 52:27H-42. Annual budget](52-27H-42.md) · 259 words
+- [N.J.S.A. 52:27H-44. Annual report; operating and financial statement; audit](52-27H-44.md) · 104 words
+- [N.J.S.A. 52:27H-44.1. Certification of transfer](52-27H-44.1.md) · 90 words
+- [N.J.S.A. 52:27H-60. Short title](52-27H-60.md) · 17 words
+- [N.J.S.A. 52:27H-61. Legislative findings, determinations](52-27H-61.md) · 261 words
+- [N.J.S.A. 52:27H-62. Definitions](52-27H-62.md) · 1,801 words
+- [N.J.S.A. 52:27H-63. New Jersey Urban Enterprise Zone Authority](52-27H-63.md) · 513 words
+- [N.J.S.A. 52:27H-64. Authority allocated to Commerce and Economic Development](52-27H-64.md) · 90 words
+- [N.J.S.A. 52:27H-65. Duties](52-27H-65.md) · 444 words
+- [N.J.S.A. 52:27H-65.1. Preparation of fiscal impact study](52-27H-65.1.md) · 223 words
+- [N.J.S.A. 52:27H-66. Designation of enterprise zones](52-27H-66.md) · 660 words
+- [N.J.S.A. 52:27H-66.1. Additional zones authorized](52-27H-66.1.md) · 544 words
+- [N.J.S.A. 52:27H-66.2. "UEZ-impacted business district."](52-27H-66.2.md) · 125 words
+- [N.J.S.A. 52:27H-66.4. UEZ-impacted business district, tax exemption for qualified businesses](52-27H-66.4.md) · 244 words
+- [N.J.S.A. 52:27H-66.6a. UEZ reimbursed for municipal account moneys](52-27H-66.6a.md) · 169 words
+- [N.J.S.A. 52:27H-66.7. Designation of three additional zones](52-27H-66.7.md) · 449 words
+- [N.J.S.A. 52:27H-67. Municipal zone development corporations, maintenance of Internet website, webpage; contents](52-27H-67.md) · 564 words
+- [N.J.S.A. 52:27H-68. Preliminary zone development plan](52-27H-68.md) · 1,075 words
+- [N.J.S.A. 52:27H-69. Areas eligible for designation](52-27H-69.md) · 89 words
+- [N.J.S.A. 52:27H-69.1. Intermunicipal zone limitation](52-27H-69.1.md) · 30 words
+- [N.J.S.A. 52:27H-70. First two enterprise zones; criteria for designation](52-27H-70.md) · 120 words
+- [N.J.S.A. 52:27H-71. Criteria for qualification of businesses and designation of enterprise zones; regulations to modify, replace or supplement](52-27H-71.md) · 327 words
+- [N.J.S.A. 52:27H-72. Designation of areas as enterprise zones](52-27H-72.md) · 339 words
+- [N.J.S.A. 52:27H-73. Application for designation; grant or denial; adoption of ordinance of acceptance](52-27H-73.md) · 214 words
+- [N.J.S.A. 52:27H-74. Benefits available to qualified business](52-27H-74.md) · 68 words
+- [N.J.S.A. 52:27H-76. Corporation business tax exemption](52-27H-76.md) · 205 words
+- [N.J.S.A. 52:27H-77. Carry-forward permitted](52-27H-77.md) · 98 words
+- [N.J.S.A. 52:27H-78. Tax credit](52-27H-78.md) · 631 words
+- [N.J.S.A. 52:27H-79. Certain tax exemptions](52-27H-79.md) · 685 words
+- [N.J.S.A. 52:27H-79.1. Exemption from taxation for certain receipts](52-27H-79.1.md) · 298 words
+- [N.J.S.A. 52:27H-80. Sales tax exemption for retail sales](52-27H-80.md) · 762 words
+- [N.J.S.A. 52:27H-80.1. Extension of provisions](52-27H-80.1.md) · 91 words
+- [N.J.S.A. 52:27H-81. Rules, regulations](52-27H-81.md) · 80 words
+- [N.J.S.A. 52:27H-82. Local development financing fund assistance; priority to project in municipality with enterprise zone](52-27H-82.md) · 92 words
+- [N.J.S.A. 52:27H-83. Skill training programs; delivery](52-27H-83.md) · 24 words
+- [N.J.S.A. 52:27H-84. Regulations of municipality or state agency; exemption of enterprise zones](52-27H-84.md) · 77 words
+- [N.J.S.A. 52:27H-85. Review of state regulations by authority](52-27H-85.md) · 39 words
+- [N.J.S.A. 52:27H-86. Eligibility for incentives](52-27H-86.md) · 543 words
+- [N.J.S.A. 52:27H-87. Qualified business recipient of benefits; annual certification](52-27H-87.md) · 71 words
+- [N.J.S.A. 52:27H-87.1. Exemption for some retail sales of energy and utility service](52-27H-87.1.md) · 623 words
+- [N.J.S.A. 52:27H-88. Enterprise zone assistance fund](52-27H-88.md) · 1,777 words
+- [N.J.S.A. 52:27H-90. Legislative findings and declarations](52-27H-90.md) · 243 words
+- [N.J.S.A. 52:27H-91. Commissioner defined](52-27H-91.md) · 20 words
+- [N.J.S.A. 52:27H-92. Short title](52-27H-92.md) · 21 words
+- [N.J.S.A. 52:27H-93. Employee stock ownership plans; dissemination of information](52-27H-93.md) · 125 words
+- [N.J.S.A. 52:27H-94. Advice upon request to employer or employee groups](52-27H-94.md) · 96 words
+- [N.J.S.A. 52:27H-95. Closure or pending closure of facility in municipality suffering significant economic distress; grant of funds analysis and study](52-27H-95.md) · 82 words
+- [N.J.S.A. 52:27H-96. Review and evaluation; assistance in purchase of business by employee stock ownership trust](52-27H-96.md) · 127 words
+- [N.J.S.A. 52:27H-97. Annual report](52-27H-97.md) · 74 words
+- [N.J.S.A. 52:27H-98. Tax expenditures for State fiscal years](52-27H-98.md) · 628 words
+- [N.J.S.A. 52:27H-99. Definitions, designation of qualified business](52-27H-99.md) · 241 words
+- [N.J.S.A. 52:27H-100. Annual report](52-27H-100.md) · 97 words
+- [N.J.S.A. 52:27H-101. Annual review](52-27H-101.md) · 131 words
+- [N.J.S.A. 52:27H-102. Memorandum of understanding](52-27H-102.md) · 53 words
+- [N.J.S.A. 52:27H-103. Certain new applications not accepted](52-27H-103.md) · 44 words

@@ -1,0 +1,65 @@
+# N.J.S.A. 40:33
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 33. Code id: `us-nj/statutes`. 61 sections, 10,062 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:33-1. County library; establishment](40-33-1.md) · 65 words
+- [N.J.S.A. 40:33-2. Referendum](40-33-2.md) · 85 words
+- [N.J.S.A. 40:33-3. Petition for submission](40-33-3.md) · 47 words
+- [N.J.S.A. 40:33-4. Ballot; form and content](40-33-4.md) · 117 words
+- [N.J.S.A. 40:33-5. Results canvassed and returned; vote required for adoption](40-33-5.md) · 48 words
+- [N.J.S.A. 40:33-5.1. Establishment by resolution in counties under 150,000](40-33-5.1.md) · 96 words
+- [N.J.S.A. 40:33-6. Establishment, maintenance of libraries](40-33-6.md) · 140 words
+- [N.J.S.A. 40:33-7. County library commission](40-33-7.md) · 230 words
+- [N.J.S.A. 40:33-8. County library commission](40-33-8.md) · 306 words
+- [N.J.S.A. 40:33-8.1. Purchases not requiring advertisements for bids](40-33-8.1.md) · 103 words
+- [N.J.S.A. 40:33-8.2. Free county library administrators, duties](40-33-8.2.md) · 166 words
+- [N.J.S.A. 40:33-9. Appropriations for establishment and maintenance; amount](40-33-9.md) · 147 words
+- [N.J.S.A. 40:33-10. Borrowing money in anticipation of library taxes; tax notes](40-33-10.md) · 121 words
+- [N.J.S.A. 40:33-11. Tax revenue notes or bonds for delinquent taxes](40-33-11.md) · 77 words
+- [N.J.S.A. 40:33-12. County treasurer custodian of library funds; payment of bills](40-33-12.md) · 44 words
+- [N.J.S.A. 40:33-13. Participation by municipalities](40-33-13.md) · 201 words
+- [N.J.S.A. 40:33-13a. Withdrawal from county system](40-33-13a.md) · 203 words
+- [N.J.S.A. 40:33-13b. Withdrawal from county library system](40-33-13b.md) · 519 words
+- [N.J.S.A. 40:33-13.1. Contracts with other municipalities for additional library service](40-33-13.1.md) · 84 words
+- [N.J.S.A. 40:33-13.2. Use of money received under contract](40-33-13.2.md) · 43 words
+- [N.J.S.A. 40:33-13.2a. Authority to acquire real property or other interest; maintaining facilities; bonds; ad valorem taxes](40-33-13.2a.md) · 197 words
+- [N.J.S.A. 40:33-13.2b. Agreements with respect to provision, leasing, use, operation or maintenance; payments on account](40-33-13.2b.md) · 143 words
+- [N.J.S.A. 40:33-13.2c. Employee of county library system formerly employee of municipal free public library; classified service](40-33-13.2c.md) · 196 words
+- [N.J.S.A. 40:33-13.2d. Short title](40-33-13.2d.md) · 15 words
+- [N.J.S.A. 40:33-13.2e. County library study commission; establishment; petition; members; chairman; reimbursement of expenses](40-33-13.2e.md) · 276 words
+- [N.J.S.A. 40:33-13.2f. County library commission; duties](40-33-13.2f.md) · 93 words
+- [N.J.S.A. 40:33-13.2g. Offices; expenses; payment; employees, consultants and clerical staff; report of findings and recommendations; referendum question on reorganization of system](40-33-13.2g.md) · 353 words
+- [N.J.S.A. 40:33-13.2h. Question of reorganization; form on ballot; publication of report; vote necessary](40-33-13.2h.md) · 173 words
+- [N.J.S.A. 40:33-13.2i. "Branch Development Option."](40-33-13.2i.md) · 379 words
+- [N.J.S.A. 40:33-13.2j. "Service Contract Option."](40-33-13.2j.md) · 194 words
+- [N.J.S.A. 40:33-13.2k. "Tax Base Sharing Option."](40-33-13.2k.md) · 935 words
+- [N.J.S.A. 40:33-13.2l. . County with tax base sharing option; exclusion of appropriations as county tax levy under Cap Law](40-33-13.2l.md) · 98 words
+- [N.J.S.A. 40:33-13.2m. Evaluation of county library system after rejection by voters or after reorganization; time interval after election](40-33-13.2m.md) · 367 words
+- [N.J.S.A. 40:33-13.2n. Rules, regulations](40-33-13.2n.md) · 45 words
+- [N.J.S.A. 40:33-13.3. Establishment by joint agreement](40-33-13.3.md) · 43 words
+- [N.J.S.A. 40:33-13.4. Provisions of agreement](40-33-13.4.md) · 161 words
+- [N.J.S.A. 40:33-13.5. Amendment of regional library agreement; filing copy](40-33-13.5.md) · 72 words
+- [N.J.S.A. 40:33-13.6. Resolution; public inspection; publication](40-33-13.6.md) · 72 words
+- [N.J.S.A. 40:33-13.7. Board of trustees; membership; appointment; vacancies; compensation](40-33-13.7.md) · 161 words
+- [N.J.S.A. 40:33-13.8. Organization of board; officers; term of office](40-33-13.8.md) · 49 words
+- [N.J.S.A. 40:33-13.9. Boards as body public and corporate; powers](40-33-13.9.md) · 163 words
+- [N.J.S.A. 40:33-13.9a. Regional library administrators, duties](40-33-13.9a.md) · 167 words
+- [N.J.S.A. 40:33-13.10. Annual reports](40-33-13.10.md) · 47 words
+- [N.J.S.A. 40:33-13.11. Proposal of sum required for operation and expenses; objections; determination](40-33-13.11.md) · 192 words
+- [N.J.S.A. 40:33-13.12. Assessment and levy of taxes](40-33-13.12.md) · 135 words
+- [N.J.S.A. 40:33-13.13. Duties of treasurer; annual audit](40-33-13.13.md) · 141 words
+- [N.J.S.A. 40:33-13.14. Agreements with municipalities not served by regional library](40-33-13.14.md) · 210 words
+- [N.J.S.A. 40:33-13.15. Disposition of revenues](40-33-13.15.md) · 137 words
+- [N.J.S.A. 40:33-13.16. County library commission; termination; assets and obligations](40-33-13.16.md) · 54 words
+- [N.J.S.A. 40:33-13.17. Regional library as "public agency or organization" within Public Employees' Retirement Act](40-33-13.17.md) · 39 words
+- [N.J.S.A. 40:33-13.18. Withdrawal of participating county](40-33-13.18.md) · 264 words
+- [N.J.S.A. 40:33-14. Law library; maintenance; purchase of books; annual expenditures limited](40-33-14.md) · 80 words
+- [N.J.S.A. 40:33-15. Morris County; reorganization of free county library; resolution](40-33-15.md) · 88 words
+- [N.J.S.A. 40:33-16. Definitions](40-33-16.md) · 178 words
+- [N.J.S.A. 40:33-17. County library commission; members](40-33-17.md) · 205 words
+- [N.J.S.A. 40:33-18. Proposal of operational amount for ensuing calendar year](40-33-18.md) · 52 words
+- [N.J.S.A. 40:33-19. Funding county library services](40-33-19.md) · 163 words
+- [N.J.S.A. 40:33-20. Municipalities; continuation of receipt of services from free county library; exceptions](40-33-20.md) · 660 words
+- [N.J.S.A. 40:33-21. Report on effectiveness of second level services](40-33-21.md) · 69 words
+- [N.J.S.A. 40:33-22. Application of provisions on free county libraries](40-33-22.md) · 41 words
+- [N.J.S.A. 40:33-23. Consideration of increase in county tax levy to fund second level services for purposes of calculating permissible expenditures](40-33-23.md) · 113 words

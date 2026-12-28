@@ -1,0 +1,68 @@
+# N.J.S.A. 17:33B
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 33B. Code id: `us-nj/statutes`. 64 sections, 17,475 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:33B-1. Short title](17-33B-1.md) · 18 words
+- [N.J.S.A. 17:33B-2. Findings, declarations](17-33B-2.md) · 689 words
+- [N.J.S.A. 17:33B-3. Appointment of trustee; plan of operation; powers of trustee; annual report](17-33B-3.md) · 689 words
+- [N.J.S.A. 17:33B-4. Liability under deferred payment plan](17-33B-4.md) · 68 words
+- [N.J.S.A. 17:33B-6. Residual market equalization charges, or flat charges, no longer imposed after April 1, 1991](17-33B-6.md) · 102 words
+- [N.J.S.A. 17:33B-7. Payment of premiums on installment basis](17-33B-7.md) · 42 words
+- [N.J.S.A. 17:33B-8. Written notice needed for cancellation due to nonpayment of premium](17-33B-8.md) · 90 words
+- [N.J.S.A. 17:33B-9. List of licensed insurance brokers; producer assignment program](17-33B-9.md) · 323 words
+- [N.J.S.A. 17:33B-10. Payment of costs to State](17-33B-10.md) · 83 words
+- [N.J.S.A. 17:33B-11. Market Transition Facility](17-33B-11.md) · 1,970 words
+- [N.J.S.A. 17:33B-11.1. Payment of claim attributable to damages subject to deferred payment plan](17-33B-11.1.md) · 65 words
+- [N.J.S.A. 17:33B-12. Charges under depopulation plan](17-33B-12.md) · 99 words
+- [N.J.S.A. 17:33B-13. Definitions](17-33B-13.md) · 793 words
+- [N.J.S.A. 17:33B-14. Schedule of automobile insurance eligibility points](17-33B-14.md) · 259 words
+- [N.J.S.A. 17:33B-14.1. Speeding violations, certain; surcharge unaffected](17-33B-14.1.md) · 199 words
+- [N.J.S.A. 17:33B-15. Provision of automobile insurance coverage by insurers](17-33B-15.md) · 1,464 words
+- [N.J.S.A. 17:33B-16. Declination; reasons for](17-33B-16.md) · 110 words
+- [N.J.S.A. 17:33B-17. Procedures for resolving complaints](17-33B-17.md) · 68 words
+- [N.J.S.A. 17:33B-18. Conditions of licensure](17-33B-18.md) · 221 words
+- [N.J.S.A. 17:33B-19. Suspension of obligation to issue policies due to unsafe, unsound financial condition](17-33B-19.md) · 234 words
+- [N.J.S.A. 17:33B-20. Suspension of obligation because of danger of future unsafe, unsound financial condition](17-33B-20.md) · 194 words
+- [N.J.S.A. 17:33B-21. Penalties for violation](17-33B-21.md) · 90 words
+- [N.J.S.A. 17:33B-22. Automobile coverage if not qualified as "eligible person"](17-33B-22.md) · 54 words
+- [N.J.S.A. 17:33B-23. Suspension of obligation to issue policies for insurer in unsafe or unsound financial condition](17-33B-23.md) · 246 words
+- [N.J.S.A. 17:33B-24. Suspension of obligation to provide coverage if insurer's financial condition will become unsafe or unsound](17-33B-24.md) · 205 words
+- [N.J.S.A. 17:33B-25. Refusal to issue or renew prohibited](17-33B-25.md) · 86 words
+- [N.J.S.A. 17:33B-26. Refusal by insurer of coverage](17-33B-26.md) · 100 words
+- [N.J.S.A. 17:33B-27. Suspension of obligation to issue policies for insurer in unsafe or unsound financial condition](17-33B-27.md) · 234 words
+- [N.J.S.A. 17:33B-28. Suspension of obligation to issue policies if insurer's financial condition will become unsafe or unsound](17-33B-28.md) · 198 words
+- [N.J.S.A. 17:33B-29. Temporary certificate of authority](17-33B-29.md) · 245 words
+- [N.J.S.A. 17:33B-30. Out-of-State insurance company, surrender of certificate](17-33B-30.md) · 752 words
+- [N.J.S.A. 17:33B-31. Use of rating or advisory organization for collection, compilation and dissemination of historical data; factors for coverage; etc](17-33B-31.md) · 270 words
+- [N.J.S.A. 17:33B-33. Applicability; "renewal" defined](17-33B-33.md) · 224 words
+- [N.J.S.A. 17:33B-34. Inspection of automobile](17-33B-34.md) · 105 words
+- [N.J.S.A. 17:33B-35. Inspection before issuance of physical damage coverage](17-33B-35.md) · 102 words
+- [N.J.S.A. 17:33B-36. Damage; subsequent inspection; documentation of repairs](17-33B-36.md) · 124 words
+- [N.J.S.A. 17:33B-36.1. Selection of auto body repair shop; notification form](17-33B-36.1.md) · 225 words
+- [N.J.S.A. 17:33B-37. Form, photographs for inspection](17-33B-37.md) · 127 words
+- [N.J.S.A. 17:33B-38. Report of wrongdoing](17-33B-38.md) · 32 words
+- [N.J.S.A. 17:33B-39. Penalty for violation](17-33B-39.md) · 78 words
+- [N.J.S.A. 17:33B-40. Dissemination of information; exemption or deferral under certain circumstances](17-33B-40.md) · 144 words
+- [N.J.S.A. 17:33B-41. Cancellation for nonpayment of premium; suspension of registration](17-33B-41.md) · 1,089 words
+- [N.J.S.A. 17:33B-42. Implementation of procedures or practices to control costs](17-33B-42.md) · 67 words
+- [N.J.S.A. 17:33B-43. Structured settlement](17-33B-43.md) · 135 words
+- [N.J.S.A. 17:33B-44. Reduction in base rates for use of anti-theft or safety devices](17-33B-44.md) · 47 words
+- [N.J.S.A. 17:33B-45. Approved motor vehicle defensive driving course](17-33B-45.md) · 174 words
+- [N.J.S.A. 17:33B-45.1. Rate reduction for automobile insurance after approved defensive driving course](17-33B-45.1.md) · 149 words
+- [N.J.S.A. 17:33B-48. Storage expense not included](17-33B-48.md) · 39 words
+- [N.J.S.A. 17:33B-49. Annual surtax on premiums, terms defined, revenues credited to New Jersey Automobile Insurance Guaranty Fund](17-33B-49.md) · 929 words
+- [N.J.S.A. 17:33B-50. Adjustment of rate of surtax](17-33B-50.md) · 425 words
+- [N.J.S.A. 17:33B-51. Private passenger automobile insurance policyholders not to pay surtax](17-33B-51.md) · 37 words
+- [N.J.S.A. 17:33B-52. Exemption, abatement, deferral of surtax imposed on insurer pursuant to C.17:33B-49 if insurer is in unsafe or unsound financial condition](17-33B-52.md) · 250 words
+- [N.J.S.A. 17:33B-53. Exemption, abatement, deferral of surtax imposed on insurer pursuant to C.17:33B-49 if result will be financial condition of insurer becoming unsafe or unsound](17-33B-53.md) · 199 words
+- [N.J.S.A. 17:33B-54. Payment of exempted, abated, deferred surtax on insurer](17-33B-54.md) · 57 words
+- [N.J.S.A. 17:33B-55. Exemption, abatement, deferral of payment of assessment if insurer is in unsafe or unsound financial condition](17-33B-55.md) · 262 words
+- [N.J.S.A. 17:33B-56. Exemption, abatement, deferral if payment of assessment will result in insurer's financial condition becoming unsafe or unsound](17-33B-56.md) · 203 words
+- [N.J.S.A. 17:33B-57. Exempted, abated, deferred assessment to be assessed against other member insurers](17-33B-57.md) · 108 words
+- [N.J.S.A. 17:33B-58. $100 annual fee to be assessed by Board of Medical Examiners](17-33B-58.md) · 167 words
+- [N.J.S.A. 17:33B-59. $100 annual fee to be assessed by Board of Chiropractic Examiners](17-33B-59.md) · 105 words
+- [N.J.S.A. 17:33B-60. $100 annual fee to be assessed by Board of Physical Therapy](17-33B-60.md) · 137 words
+- [N.J.S.A. 17:33B-61. $100 annual assessment of auto body repair facilities](17-33B-61.md) · 99 words
+- [N.J.S.A. 17:33B-62. $100 annual assessment of lawyers](17-33B-62.md) · 88 words
+- [N.J.S.A. 17:33B-63. Additional registration fees; exemptions](17-33B-63.md) · 868 words
+- [N.J.S.A. 17:33B-64. Findings, declarations relative to automobile insurance](17-33B-64.md) · 420 words

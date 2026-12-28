@@ -1,0 +1,61 @@
+# N.J.S.A. 56:11
+
+New Jersey Statutes, Title 56. Trade Names, Trade-Marks And Unfair Trade Practices, chapter 11. Code id: `us-nj/statutes`. 57 sections, 14,239 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 56:11-1. Definitions](56-11-1.md) · 139 words
+- [N.J.S.A. 56:11-2. Inapplicability of act to statements of accounts of public utilities](56-11-2.md) · 32 words
+- [N.J.S.A. 56:11-3. Written notice of billing error by consumer; acknowledgment by creditor; prohibition of communication on claimed billing error](56-11-3.md) · 287 words
+- [N.J.S.A. 56:11-4. Transmittal of statements of account; collections](56-11-4.md) · 75 words
+- [N.J.S.A. 56:11-5. Address of creditor on statements of account](56-11-5.md) · 27 words
+- [N.J.S.A. 56:11-6. Written notice of procedures to consumers by creditors](56-11-6.md) · 141 words
+- [N.J.S.A. 56:11-7. Failure to comply; penalty](56-11-7.md) · 292 words
+- [N.J.S.A. 56:11-8. Conduct in compliance with Fair Credit Billing as compliance with this act](56-11-8.md) · 69 words
+- [N.J.S.A. 56:11-9. Liability of creditor](56-11-9.md) · 193 words
+- [N.J.S.A. 56:11-16. Definitions](56-11-16.md) · 122 words
+- [N.J.S.A. 56:11-17. Personal identification information not required for credit card transaction](56-11-17.md) · 111 words
+- [N.J.S.A. 56:11-18. Violations, penalties](56-11-18.md) · 65 words
+- [N.J.S.A. 56:11-19. Regulations](56-11-19.md) · 30 words
+- [N.J.S.A. 56:11-20. Definitions](56-11-20.md) · 135 words
+- [N.J.S.A. 56:11-21. Accentance of checks for consumer transactions; cashing checks](56-11-21.md) · 248 words
+- [N.J.S.A. 56:11-22. Violations, penalty](56-11-22.md) · 69 words
+- [N.J.S.A. 56:11-23. Regulations](56-11-23.md) · 32 words
+- [N.J.S.A. 56:11-24. Credit card transctions forms by issuers](56-11-24.md) · 139 words
+- [N.J.S.A. 56:11-25. Credit card transaction forms by accepters](56-11-25.md) · 243 words
+- [N.J.S.A. 56:11-26. Violations, fines](56-11-26.md) · 68 words
+- [N.J.S.A. 56:11-27. Injunctive relief](56-11-27.md) · 110 words
+- [N.J.S.A. 56:11-28. Short title](56-11-28.md) · 18 words
+- [N.J.S.A. 56:11-29. Findings, declarations relative to consumer credit reports](56-11-29.md) · 272 words
+- [N.J.S.A. 56:11-30. Definitions relative to consumer credit reports](56-11-30.md) · 731 words
+- [N.J.S.A. 56:11-31. Furnishing of consumer report; permissible circumstances](56-11-31.md) · 930 words
+- [N.J.S.A. 56:11-32. Procedures designed to limit furnishing of consumer reports](56-11-32.md) · 463 words
+- [N.J.S.A. 56:11-33. Procurement, preparation of investigative consumer report](56-11-33.md) · 191 words
+- [N.J.S.A. 56:11-34. Disclosure to consumer](56-11-34.md) · 563 words
+- [N.J.S.A. 56:11-35. Time, notice for making disclosures](56-11-35.md) · 331 words
+- [N.J.S.A. 56:11-36. Dispute of information; reinvestigation](56-11-36.md) · 1,638 words
+- [N.J.S.A. 56:11-37. Imposition of charge on consumer; exceptions](56-11-37.md) · 505 words
+- [N.J.S.A. 56:11-38. Willful noncompliance; liability](56-11-38.md) · 249 words
+- [N.J.S.A. 56:11-39. Negligent noncompliance; liability](56-11-39.md) · 141 words
+- [N.J.S.A. 56:11-40. Obtaining information under false pretenses, fourth degree crime](56-11-40.md) · 30 words
+- [N.J.S.A. 56:11-41. Enforcement agency](56-11-41.md) · 142 words
+- [N.J.S.A. 56:11-42. Electronic printing of credit card numbers on sales receipts, regulated](56-11-42.md) · 81 words
+- [N.J.S.A. 56:11-43. Rules, regulations](56-11-43.md) · 35 words
+- [N.J.S.A. 56:11-44. Short title](56-11-44.md) · 16 words
+- [N.J.S.A. 56:11-45. Findings, declarations relative to identity theft](56-11-45.md) · 310 words
+- [N.J.S.A. 56:11-46. Election of placement of security freeze on consumer report, procedure](56-11-46.md) · 1,515 words
+- [N.J.S.A. 56:11-47. Actions of consumer reporting agency relative to security freeze](56-11-47.md) · 106 words
+- [N.J.S.A. 56:11-48. Inapplicability of sections 4 through 9 of act of resellers](56-11-48.md) · 92 words
+- [N.J.S.A. 56:11-49. Entities not required to place security freeze in consumer report](56-11-49.md) · 118 words
+- [N.J.S.A. 56:11-50. Noncompliance, liability](56-11-50.md) · 77 words
+- [N.J.S.A. 56:11-51. Denial, reduction of credit to victims of identity theft, certain, prohibited](56-11-51.md) · 176 words
+- [N.J.S.A. 56:11-52. Violations, penalties](56-11-52.md) · 56 words
+- [N.J.S.A. 56:11-53. Short title](56-11-53.md) · 18 words
+- [N.J.S.A. 56:11-54. Definitions relative to collection of certain personal information](56-11-54.md) · 573 words
+- [N.J.S.A. 56:11-55. Violations, penalties](56-11-55.md) · 89 words
+- [N.J.S.A. 56:11-56. Short title](56-11-56.md) · 21 words
+- [N.J.S.A. 56:11-57. Definitions](56-11-57.md) · 1,057 words
+- [N.J.S.A. 56:11-58. Reporting patient medical debt by creditor, collector, consumer reporting agency, prohibited](56-11-58.md) · 70 words
+- [N.J.S.A. 56:11-59. Collection actions, medical debt, limits](56-11-59.md) · 439 words
+- [N.J.S.A. 56:11-60. Medical creditor, debt collector, interest rates, limited wage garnishing](56-11-60.md) · 80 words
+- [N.J.S.A. 56:11-61. Medical creditor, debt collector, pending review, restrictions](56-11-61.md) · 209 words
+- [N.J.S.A. 56:11-62. Medical debt furnished to consumer reporting agency in violation, voided; penalties; moneys, properties restored](56-11-62.md) · 228 words
+- [N.J.S.A. 56:11-63. Severability](56-11-63.md) · 42 words

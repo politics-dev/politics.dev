@@ -1,0 +1,57 @@
+# N.J.S.A. 3B:3
+
+New Jersey Statutes, Title 3B. Administration Of Estates--Decedents And Others, chapter 3. Code id: `us-nj/statutes`. 53 sections, 6,711 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 3B:3-1. Individuals competent to make a will and appoint a testamentary guardian](3B-3-1.md) · 24 words
+- [N.J.S.A. 3B:3-2. Execution; witnessed wills; writings intended as wills](3B-3-2.md) · 160 words
+- [N.J.S.A. 3B:3-2.1. Creation, maintenance of will registry; fees](3B-3-2.1.md) · 271 words
+- [N.J.S.A. 3B:3-2.2. Regulations](3B-3-2.2.md) · 29 words
+- [N.J.S.A. 3B:3-3. Writings intended as wills](3B-3-3.md) · 105 words
+- [N.J.S.A. 3B:3-4. Making will self-proved at time of execution](3B-3-4.md) · 289 words
+- [N.J.S.A. 3B:3-5. Making will self-proved subsequent to time of execution](3B-3-5.md) · 232 words
+- [N.J.S.A. 3B:3-6. Validating acknowledgment](3B-3-6.md) · 58 words
+- [N.J.S.A. 3B:3-7. Who may witness a will](3B-3-7.md) · 23 words
+- [N.J.S.A. 3B:3-8. Will not invalidated if signed by interested witness](3B-3-8.md) · 18 words
+- [N.J.S.A. 3B:3-9. Laws determining valid execution of will](3B-3-9.md) · 64 words
+- [N.J.S.A. 3B:3-10. Incorporation by reference](3B-3-10.md) · 32 words
+- [N.J.S.A. 3B:3-11. Identifying devise of tangible personal property by separate writing](3B-3-11.md) · 132 words
+- [N.J.S.A. 3B:3-12. Acts and events of independent significance](3B-3-12.md) · 59 words
+- [N.J.S.A. 3B:3-13. Revocation by writing or by act](3B-3-13.md) · 309 words
+- [N.J.S.A. 3B:3-14. Revocation of probate and non-probate transfers by divorce or annulment; revival by remarriage to former spouse](3B-3-14.md) · 664 words
+- [N.J.S.A. 3B:3-15. Revival of revoked will](3B-3-15.md) · 256 words
+- [N.J.S.A. 3B:3-16. Methods of altering will](3B-3-16.md) · 37 words
+- [N.J.S.A. 3B:3-17. Probate of will and grant of letters](3B-3-17.md) · 34 words
+- [N.J.S.A. 3B:3-18. Necessity to probate will to transfer property or nominate executor](3B-3-18.md) · 22 words
+- [N.J.S.A. 3B:3-19. Proof required to probate will](3B-3-19.md) · 109 words
+- [N.J.S.A. 3B:3-20. Probate of a will of testator who died in military service or within 2 years of discharge](3B-3-20.md) · 103 words
+- [N.J.S.A. 3B:3-21. Probate of will where witnesses are in service in time of war](3B-3-21.md) · 99 words
+- [N.J.S.A. 3B:3-22. Time for probate of will; preliminary filing](3B-3-22.md) · 75 words
+- [N.J.S.A. 3B:3-23. Proof of execution required in contested probate action](3B-3-23.md) · 49 words
+- [N.J.S.A. 3B:3-24. Where a will of a resident is to be probated; effect of failure to probate](3B-3-24.md) · 65 words
+- [N.J.S.A. 3B:3-25. Filing probate record with surrogate of any county](3B-3-25.md) · 97 words
+- [N.J.S.A. 3B:3-26. Probate of will of nonresident probated in another state or country](3B-3-26.md) · 62 words
+- [N.J.S.A. 3B:3-27. Recording of will of nonresident probated in another state or country](3B-3-27.md) · 321 words
+- [N.J.S.A. 3B:3-28. Probate of will of nonresident decedent where property situated in New Jersey](3B-3-28.md) · 90 words
+- [N.J.S.A. 3B:3-28.1. Probate of will of nonresident where laws of decedent's domicile are discriminatory](3B-3-28.1.md) · 78 words
+- [N.J.S.A. 3B:3-29. Order to compel production of purported will](3B-3-29.md) · 56 words
+- [N.J.S.A. 3B:3-30. Allowances by Superior Court to spouse or children pending contest over probate of will](3B-3-30.md) · 160 words
+- [N.J.S.A. 3B:3-31. Judgment for probate; conclusive effect on title to real property after 7 years](3B-3-31.md) · 69 words
+- [N.J.S.A. 3B:3-32. Requirement of survival by 120 hours; exceptions; survivorship with respect to future interests](3B-3-32.md) · 338 words
+- [N.J.S.A. 3B:3-33. Choice of law as to meaning and effect of wills; testator's intention; rules of construction](3B-3-33.md) · 71 words
+- [N.J.S.A. 3B:3-33.1. Testator's intention; settlor's intention; rules of construction applicable to wills, trusts and other governing instruments](3B-3-33.1.md) · 188 words
+- [N.J.S.A. 3B:3-34. Will construed to pass all property of testator including after-acquired property](3B-3-34.md) · 39 words
+- [N.J.S.A. 3B:3-35. Anti-lapse; deceased devisee; class gifts](3B-3-35.md) · 136 words
+- [N.J.S.A. 3B:3-36. Failure of testamentary provision; residuary devise to two or more residuary devisees; death of one or more before testator](3B-3-36.md) · 81 words
+- [N.J.S.A. 3B:3-37. Residuary devise to two or more residuary devisees; death of one or more before testator](3B-3-37.md) · 94 words
+- [N.J.S.A. 3B:3-38. Construction of words "die without issue" or "die without descendants"](3B-3-38.md) · 96 words
+- [N.J.S.A. 3B:3-39. Construction when "heirs and assigns" omitted from devise; fee passed](3B-3-39.md) · 81 words
+- [N.J.S.A. 3B:3-40. Words importing estate in fee not to prevent further devise](3B-3-40.md) · 99 words
+- [N.J.S.A. 3B:3-41. Issue and descendants to take by representation](3B-3-41.md) · 37 words
+- [N.J.S.A. 3B:3-42. Increase in securities, accessions](3B-3-42.md) · 176 words
+- [N.J.S.A. 3B:3-43. Nonademption of specific devise; sale by or payment of condemnation award or insurance proceeds to guardian of testator or agent](3B-3-43.md) · 161 words
+- [N.J.S.A. 3B:3-44. Specific devise; right of devisee after sale, condemnation, casualty loss or foreclosure](3B-3-44.md) · 112 words
+- [N.J.S.A. 3B:3-45. Exercise of power of appointment](3B-3-45.md) · 264 words
+- [N.J.S.A. 3B:3-46. Ademption by satisfaction](3B-3-46.md) · 183 words
+- [N.J.S.A. 3B:3-47. Penalty clause for contesting will](3B-3-47.md) · 32 words
+- [N.J.S.A. 3B:3-48. Construction of generic terms included in class gift terminology](3B-3-48.md) · 197 words
+- [N.J.S.A. 3B:3-49. Effect of final order of court of another state admitting will to probate or determining validity or construction](3B-3-49.md) · 75 words

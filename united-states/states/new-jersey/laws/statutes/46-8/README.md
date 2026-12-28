@@ -1,0 +1,92 @@
+# N.J.S.A. 46:8
+
+New Jersey Statutes, Title 46. Property, chapter 8. Code id: `us-nj/statutes`. 88 sections, 16,324 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 46:8-1. Attornments by tenant to strangers to title; effect](46-8-1.md) · 111 words
+- [N.J.S.A. 46:8-2. Grantees or assignees of leased real estate or reversions thereof; rights same as those of original lessors](46-8-2.md) · 121 words
+- [N.J.S.A. 46:8-3. Lessees of real estate; rights against grantees of reversion](46-8-3.md) · 116 words
+- [N.J.S.A. 46:8-4. Original lease surrendered and new lease made; rights and duties under new lease](46-8-4.md) · 229 words
+- [N.J.S.A. 46:8-5. Judicial sale of leased interests](46-8-5.md) · 63 words
+- [N.J.S.A. 46:8-6. Injuries by fire to buildings on leased premises; repair by landlord](46-8-6.md) · 73 words
+- [N.J.S.A. 46:8-7. Buildings on leased premises totally destroyed by fire or otherwise; lease terminated](46-8-7.md) · 69 words
+- [N.J.S.A. 46:8-8. Forfeiture of lease of premises used for prostitution or assignation](46-8-8.md) · 68 words
+- [N.J.S.A. 46:8-9. Three months' notice to tenant to quit sufficient](46-8-9.md) · 41 words
+- [N.J.S.A. 46:8-9.1. Termination on death](46-8-9.1.md) · 201 words
+- [N.J.S.A. 46:8-9.2. Termination of certain residential leases due to disability](46-8-9.2.md) · 624 words
+- [N.J.S.A. 46:8-9.3. Rules, regulations](46-8-9.3.md) · 40 words
+- [N.J.S.A. 46:8-9.4. Short title](46-8-9.4.md) · 27 words
+- [N.J.S.A. 46:8-9.5. Findings, declarations relative to termination of lease agreements by domestic violence victims](46-8-9.5.md) · 135 words
+- [N.J.S.A. 46:8-9.6. Requirements for termination of lease](46-8-9.6.md) · 276 words
+- [N.J.S.A. 46:8-9.7. Effective date of lease termination, conditions affecting co-tenants](46-8-9.7.md) · 197 words
+- [N.J.S.A. 46:8-9.8. Notice relative to public housing leases](46-8-9.8.md) · 75 words
+- [N.J.S.A. 46:8-9.9. Waiving of rights, remedies prohibited](46-8-9.9.md) · 30 words
+- [N.J.S.A. 46:8-9.10. Existing lease agreements unaffected](46-8-9.10.md) · 33 words
+- [N.J.S.A. 46:8-9.11. Disclosure of certain information by landlord prohibited; exceptions](46-8-9.11.md) · 83 words
+- [N.J.S.A. 46:8-9.12. Inapplicability of act to seasonal use, rental](46-8-9.12.md) · 108 words
+- [N.J.S.A. 46:8-9.13. Findings, declarations](46-8-9.13.md) · 209 words
+- [N.J.S.A. 46:8-9.14. Lock changes, dwelling unit, domestic violence victim, landlord, temporary, permanent restraining order, notification](46-8-9.14.md) · 409 words
+- [N.J.S.A. 46:8-10. Tenant holding over; tenancy from month to month](46-8-10.md) · 65 words
+- [N.J.S.A. 46:8-18.1. Residential rental property application fee not to exceed $50](46-8-18.1.md) · 456 words
+- [N.J.S.A. 46:8-18.2. Adoption of rules and regulations; mechanism for reporting violations](46-8-18.2.md) · 79 words
+- [N.J.S.A. 46:8-19. Security deposits; investment, deposit, disposition](46-8-19.md) · 1,249 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-19.1. Rules, regulations](46-8-19.1.md) · 80 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-20. Procedure on conveyance of property](46-8-20.md) · 316 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-21. Liability on transfer](46-8-21.md) · 179 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-21.1. Return of deposit; displaced tenant; termination of lease; civil penalties, certain](46-8-21.1.md) · 1,153 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-21.2. Limitation on amount of deposit](46-8-21.2.md) · 78 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-21.3. Security deposits prior to effective date of act; date of compliance](46-8-21.3.md) · 27 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-21.4. Small claims jurisdiction of actions on security deposits less than $5,000](46-8-21.4.md) · 67 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-21.5. Deposit recovery, certain; court action not required for tenant receiving financial assistance](46-8-21.5.md) · 53 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-22. Enforcement of trust by civil action](46-8-22.md) · 48 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-23. Statutory trust upon insolvency or bankruptcy of person receiving security deposit](46-8-23.md) · 52 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-24. Waiver by depositor prohibited](46-8-24.md) · 27 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-25. Unlawful diversion of trust funds; penalty](46-8-25.md) · 70 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-26. Application of act](46-8-26.md) · 47 words · featured: Security deposits for rentals
+- [N.J.S.A. 46:8-27. Landlord, project defined](46-8-27.md) · 413 words
+- [N.J.S.A. 46:8-28. Certificate of registration; filing, contents](46-8-28.md) · 464 words
+- [N.J.S.A. 46:8-28.1. Certificate; indexing, filing; inspection; fee; validation](46-8-28.1.md) · 170 words
+- [N.J.S.A. 46:8-28.2. Certificate of registration; amendment; filing](46-8-28.2.md) · 61 words
+- [N.J.S.A. 46:8-28.3. Registration under act if in compliance with L.1974, c. 50, or Hotel and Multiple Dwelling Law](46-8-28.3.md) · 115 words
+- [N.J.S.A. 46:8-28.4. Inapplicability of act to current proceedings, liabilities or penalties](46-8-28.4.md) · 67 words
+- [N.J.S.A. 46:8-28.5. Certificate of registration, fee; exceptions](46-8-28.5.md) · 294 words
+- [N.J.S.A. 46:8-29. Provision of copy of certificate of registration to tenant](46-8-29.md) · 148 words
+- [N.J.S.A. 46:8-29.1. Tenants advised of list](46-8-29.1.md) · 107 words
+- [N.J.S.A. 46:8-30. Date of preparation; stipulation](46-8-30.md) · 17 words
+- [N.J.S.A. 46:8-31. Service by mail upon record owner](46-8-31.md) · 126 words
+- [N.J.S.A. 46:8-32. Service of process on Superior Court clerk](46-8-32.md) · 92 words
+- [N.J.S.A. 46:8-33. Action for possession by landlord; compliance with act](46-8-33.md) · 58 words
+- [N.J.S.A. 46:8-34. Jurisdiction of Superior Court; amounts under $3,000](46-8-34.md) · 29 words
+- [N.J.S.A. 46:8-35. Penalty for violation; recovery to municipalities](46-8-35.md) · 125 words
+- [N.J.S.A. 46:8-36. Waiver of rights by agreement; unenforceability](46-8-36.md) · 25 words
+- [N.J.S.A. 46:8-37. Severability](46-8-37.md) · 62 words
+- [N.J.S.A. 46:8-38. Definitions](46-8-38.md) · 183 words
+- [N.J.S.A. 46:8-39. Information on crime insurance; advice to tenants](46-8-39.md) · 97 words
+- [N.J.S.A. 46:8-40. Owners of multiple dwellings; duties to make tenant insurable](46-8-40.md) · 60 words
+- [N.J.S.A. 46:8-41. Penalties](46-8-41.md) · 96 words
+- [N.J.S.A. 46:8-42. Severability](46-8-42.md) · 62 words
+- [N.J.S.A. 46:8-43. Short title](46-8-43.md) · 13 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-44. Definitions](46-8-44.md) · 149 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-45. Statement of legal rights and responsibilities of tenants and landlords of rental dwelling units](46-8-45.md) · 192 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-46. Statement; distribution and posting by landlords](46-8-46.md) · 93 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-47. Violations of act; penalty](46-8-47.md) · 101 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-48. Offer of or entry into lease in violation of rights of tenants; termination of lease; exception](46-8-48.md) · 147 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-49. Waiver of right to receive or refusal to accept statement; effect](46-8-49.md) · 33 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-49.1. Landlord prohibited from requiring electronic payments from tenants](46-8-49.1.md) · 74 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-49.2. Receipt required](46-8-49.2.md) · 177 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-49.3. Acceptance by landlord of rent payment during three-day period](46-8-49.3.md) · 292 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-50. Notification, tenants, flood zone](46-8-50.md) · 877 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-51. Military, veteran housing allowance counted as income; definitions](46-8-51.md) · 225 words · featured: Truth-in-Renting Act
+- [N.J.S.A. 46:8-52. Short title](46-8-52.md) · 17 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-53. Findings, declarations regarding housing to those with criminal records](46-8-53.md) · 168 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-54. Definitions relative to housing to those with criminal records](46-8-54.md) · 271 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-55. Application process](46-8-55.md) · 216 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-56. Housing provider's consideration of applicant's record](46-8-56.md) · 574 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-57. Director preparation of model documents](46-8-57.md) · 299 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-58. Discriminatory advertisement by house provider, prohibited](46-8-58.md) · 278 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-59. Immunity](46-8-59.md) · 167 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-60. Drug, alcohol test, drug abuse treatment information; requirement by housing provider, prohibited](46-8-60.md) · 31 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-61. Unlawful acts by housing provider](46-8-61.md) · 90 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-62. Complaint data maintenance](46-8-62.md) · 118 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-63. Complaints, actions sought against housing provider](46-8-63.md) · 809 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-64. Rules, regulations](46-8-64.md) · 42 words · featured: Fair Chance in Housing Act
+- [N.J.S.A. 46:8-65. Tenant use of portable solar generation device; reasonable restrictions](46-8-65.md) · 616 words

@@ -1,0 +1,82 @@
+# N.J.S.A. 45:14
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 14. Code id: `us-nj/statutes`. 78 sections, 22,257 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:14-40. Short title, purpose of act](45-14-40.md) · 164 words
+- [N.J.S.A. 45:14-41. Definitions relative to pharmacists](45-14-41.md) · 2,018 words
+- [N.J.S.A. 45:14-42. Powers, duties, authority of board](45-14-42.md) · 53 words
+- [N.J.S.A. 45:14-43. Board membership, terms, vacancies](45-14-43.md) · 419 words
+- [N.J.S.A. 45:14-44. Election of officers; executive director](45-14-44.md) · 59 words
+- [N.J.S.A. 45:14-45. Compensation](45-14-45.md) · 59 words
+- [N.J.S.A. 45:14-46. Board meetings](45-14-46.md) · 46 words
+- [N.J.S.A. 45:14-47. Rules, regulations; joint rules](45-14-47.md) · 69 words
+- [N.J.S.A. 45:14-47.1. New Jersey State Board of Pharmacy; rules, regulations](45-14-47.1.md) · 52 words
+- [N.J.S.A. 45:14-48. Responsibilities of board](45-14-48.md) · 1,412 words
+- [N.J.S.A. 45:14-49. Licensure required for pharmacist](45-14-49.md) · 158 words
+- [N.J.S.A. 45:14-50. Application for license; requirements](45-14-50.md) · 141 words
+- [N.J.S.A. 45:14-51. Examination for licensure](45-14-51.md) · 56 words
+- [N.J.S.A. 45:14-52. Practical experience, requirements](45-14-52.md) · 65 words
+- [N.J.S.A. 45:14-53. Licensure for pharmacist currently licensed in another jurisdiction](45-14-53.md) · 299 words
+- [N.J.S.A. 45:14-54. Continuing pharmacy education](45-14-54.md) · 384 words
+- [N.J.S.A. 45:14-54.1. Continuing education for pharmacists relative to opiods](45-14-54.1.md) · 154 words
+- [N.J.S.A. 45:14-55. Use of New Jersey Prescription Blanks](45-14-55.md) · 150 words
+- [N.J.S.A. 45:14-56. Health care facility prescriptions](45-14-56.md) · 172 words
+- [N.J.S.A. 45:14-57. Requirements for prescription to be filled](45-14-57.md) · 186 words
+- [N.J.S.A. 45:14-57.1. Re-dispensing of prescription medications under certain circumstances](45-14-57.1.md) · 224 words
+- [N.J.S.A. 45:14-58. Transmission of prescription by telephone, electronic means; requirements](45-14-58.md) · 405 words
+- [N.J.S.A. 45:14-59. Format for New Jersey Prescription Blanks](45-14-59.md) · 167 words
+- [N.J.S.A. 45:14-60. Different dosage form, conditions](45-14-60.md) · 43 words
+- [N.J.S.A. 45:14-61. Requirements for collaborative practice](45-14-61.md) · 248 words
+- [N.J.S.A. 45:14-62. Collaborative drug therapy management](45-14-62.md) · 100 words
+- [N.J.S.A. 45:14-63. Administration of prescription medication directly to patient, immunization](45-14-63.md) · 519 words
+- [N.J.S.A. 45:14-64. Inapplicability relative to collaborative drug therapy management in hospitals](45-14-64.md) · 58 words
+- [N.J.S.A. 45:14-65. Refusal of application for examination, suspension, revocation of certificate; procedure](45-14-65.md) · 493 words
+- [N.J.S.A. 45:14-65.1. Patient, membership, account, healthcare platform, payment, drug, device](45-14-65.1.md) · 31 words
+- [N.J.S.A. 45:14-65.2. Patient, membership, account, healthcare platform, payment, services, telehealth, telemedicine](45-14-65.2.md) · 103 words
+- [N.J.S.A. 45:14-66. Drug utilization review, requirements](45-14-66.md) · 110 words
+- [N.J.S.A. 45:14-67. Provision of counseling on new prescriptions](45-14-67.md) · 31 words
+- [N.J.S.A. 45:14-67.1. Duty of pharmacy to fill certain prescriptions](45-14-67.1.md) · 239 words
+- [N.J.S.A. 45:14-67.2. Dispensing of opioid antidotes by pharmacist; definitions](45-14-67.2.md) · 245 words
+- [N.J.S.A. 45:14-67.3. Information given by pharmacist to patient](45-14-67.3.md) · 101 words
+- [N.J.S.A. 45:14-67.4. Public information campaign](45-14-67.4.md) · 91 words
+- [N.J.S.A. 45:14-67.5. Specialty pharmacy to comply with standards for treatment of hemophilia](45-14-67.5.md) · 159 words
+- [N.J.S.A. 45:14-67.6. Requirements for pharmacies concerning information provided to patients](45-14-67.6.md) · 749 words
+- [N.J.S.A. 45:14-67.7. Distribution of informational materials](45-14-67.7.md) · 65 words
+- [N.J.S.A. 45:14-67.8. Pharmacists authorized to provide testing for COVID-19, certain circumstances](45-14-67.8.md) · 464 words
+- [N.J.S.A. 45:14-67.9. Pharmacist authorized, self-administered hormonal contraceptives](45-14-67.9.md) · 627 words
+- [N.J.S.A. 45:14-67.10. Public awareness campaign established](45-14-67.10.md) · 64 words
+- [N.J.S.A. 45:14-67.11. Display of notice concerning insulin manufacturer assistance programs, pharmacy practice site](45-14-67.11.md) · 117 words
+- [N.J.S.A. 45:14-67.12. Definitions](45-14-67.12.md) · 220 words
+- [N.J.S.A. 45:14-67.13. HIV preexposure prophylaxis, HIV postexposure prophylaxis without individual prescription](45-14-67.13.md) · 1,391 words
+- [N.J.S.A. 45:14-68. Patient profile system](45-14-68.md) · 317 words
+- [N.J.S.A. 45:14-69. Issuance of permit for pharmacy practice sites](45-14-69.md) · 287 words
+- [N.J.S.A. 45:14-70. Permit application procedures](45-14-70.md) · 152 words
+- [N.J.S.A. 45:14-71. Licensure required for use of certain terms](45-14-71.md) · 100 words
+- [N.J.S.A. 45:14-72. Sale of non-prescription drugs, devices unaffected](45-14-72.md) · 37 words
+- [N.J.S.A. 45:14-73. Registration of out-of-State pharmacies; requirements](45-14-73.md) · 253 words
+- [N.J.S.A. 45:14-74. Report of certain occurrences](45-14-74.md) · 142 words
+- [N.J.S.A. 45:14-75. Permit required for operation of pharmacy practice site](45-14-75.md) · 364 words
+- [N.J.S.A. 45:14-76. Compliance with federal law, standards](45-14-76.md) · 26 words
+- [N.J.S.A. 45:14-77. Immunity from civil damages for reports of alleged misconduct](45-14-77.md) · 93 words
+- [N.J.S.A. 45:14-78. Currently licensed pharmacists, practice sites](45-14-78.md) · 78 words
+- [N.J.S.A. 45:14-79. Prior regulations unaffected](45-14-79.md) · 36 words
+- [N.J.S.A. 45:14-80. Pharmacy technicians, conditions](45-14-80.md) · 760 words
+- [N.J.S.A. 45:14-81. "New Jersey Prescription Drug Retail Price Registry."](45-14-81.md) · 586 words
+- [N.J.S.A. 45:14-82. Annual list of 150 most frequently prescribed prescription drugs distributed to pharmacies; drug retail price list maintained by pharmacy](45-14-82.md) · 359 words
+- [N.J.S.A. 45:14-82.1. Prescription drug pricing disclosure website](45-14-82.1.md) · 280 words
+- [N.J.S.A. 45:14-82.2. Definitions](45-14-82.2.md) · 547 words
+- [N.J.S.A. 45:14-82.3. Manufacturer, notify, increase, wholesale acquisition cost; parameters](45-14-82.3.md) · 715 words
+- [N.J.S.A. 45:14-82.4. Pharmacy benefits manager, drug pricing, report, minimum data](45-14-82.4.md) · 304 words
+- [N.J.S.A. 45:14-82.5. Wholesaler, drug pricing, report, minimum data](45-14-82.5.md) · 286 words
+- [N.J.S.A. 45:14-82.6. Carrier, reporting entity, drug pricing, report, minimum data](45-14-82.6.md) · 277 words
+- [N.J.S.A. 45:14-82.7. Pharmacy services administrative organization, drug pricing, report, extent allowed](45-14-82.7.md) · 112 words
+- [N.J.S.A. 45:14-82.8. Reporting entity, certify, required; failure, penalties; corrective action plan](45-14-82.8.md) · 259 words
+- [N.J.S.A. 45:14-82.9. Reporting entity, register, Division of Consumer Affairs, deadline, exceptions; Director, certify actual, prospective costs, Division; requests, payment, final assessments](45-14-82.9.md) · 354 words
+- [N.J.S.A. 45:14-82.10. Division, prepare, make available, website, report, emerging trends, prescription drug prices; annual public hearing, report findings; confidential information, protect, public disclosure; submit complaints](45-14-82.10.md) · 403 words
+- [N.J.S.A. 45:14-82.11. Drug Affordability Council, established; membership, purpose, duties](45-14-82.11.md) · 1,277 words
+- [N.J.S.A. 45:14-82.12. Severability](45-14-82.12.md) · 58 words
+- [N.J.S.A. 45:14-82.13. Rules, regulations](45-14-82.13.md) · 92 words
+- [N.J.S.A. 45:14-83. Definitions](45-14-83.md) · 68 words
+- [N.J.S.A. 45:14-84. Authorized distributors](45-14-84.md) · 301 words
+- [N.J.S.A. 45:14-85. Additional responsibilities of board](45-14-85.md) · 93 words
+- [N.J.S.A. 45:14-86. Disciplinary action](45-14-86.md) · 61 words

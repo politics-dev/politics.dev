@@ -1,0 +1,78 @@
+# N.J.S.A. 2C:43
+
+New Jersey Statutes, Title 2C. The New Jersey Code Of Criminal Justice, chapter 43. Code id: `us-nj/statutes`. 74 sections, 28,176 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2C:43-1. Degrees of crimes](2C-43-1.md) · 167 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-2. Sentence in accordance with code; authorized dispositions](2C-43-2.md) · 643 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-2.1. Motor vehicle theft or unlawful taking; restitution](2C-43-2.1.md) · 233 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-2.2. Issuance of court order requiring serological tests](2C-43-2.2.md) · 644 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-2.3. Orders for certain serological testing required under certain circumstances](2C-43-2.3.md) · 778 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-2.4. Authority to impound motor vehicles](2C-43-2.4.md) · 799 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-3. Fines and restitutions](2C-43-3.md) · 578 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-3.1. Victim, witness, criminal disposition, and collection funds](2C-43-3.1.md) · 989 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-3.2. Assessments for Safe Neighborhoods Services](2C-43-3.2.md) · 166 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-3.3. Additional penalties for persons convicted of crime deposited in "Law Enforcement Officers Training and Equipment Fund"](2C-43-3.3.md) · 388 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-3.4. Restitution for extradition costs](2C-43-3.4.md) · 79 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-3.5. Additional penalty for certain offenses](2C-43-3.5.md) · 178 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-3.6. Additional penalty for sex offense for deposit in Sexual Assault Nurse Examiner Program Fund](2C-43-3.6.md) · 106 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-3.7. Surcharge for certain sexual offenders to fund grants, programs, certain](2C-43-3.7.md) · 81 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-3.8. Offenses involving computer criminal activities; penalties; "Computer Crime Prevention Fund."](2C-43-3.8.md) · 404 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-4. Penalties Against Corporations; Forfeiture of Corporate Charter or Revocation of Certificate Authorizing Foreign Corporation to do Business in the State](2C-43-4.md) · 118 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-5. Young adult offenders](2C-43-5.md) · 144 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-5.1. Crimes committed by students, notification to principal, certain circumstances](2C-43-5.1.md) · 266 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-6. Sentence of imprisonment for crime; ordinary terms; mandatory terms](2C-43-6.md) · 1,771 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-6.1. Person under minimum mandatory sentence for possession of firearm with intent to use against property of another; review of sentence; imposition of other sentence](2C-43-6.1.md) · 96 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-6.2. Probation; reduction of mandatory minimum term](2C-43-6.2.md) · 172 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-6.3. Review of sentence](2C-43-6.3.md) · 107 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-6.4. Special sentence of parole supervision for life](2C-43-6.4.md) · 1,496 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-6.5. Mandatory minimum prison term for public officer, employee convicted of certain crimes; waiver, reduction](2C-43-6.5.md) · 889 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-6.6. Internet access conditions for certain sex offenders; fourth degree crime](2C-43-6.6.md) · 467 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-6.7. Effective date; applicability](2C-43-6.7.md) · 63 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-6.8. Sentencing for offenses involving domestic violence](2C-43-6.8.md) · 271 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-7. Sentence of imprisonment for crime; extended terms](2C-43-7.md) · 794 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-7.1. Life imprisonment without parole](2C-43-7.1.md) · 591 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-7.2. Mandatory service of 85 percent of sentence for certain offenses](2C-43-7.2.md) · 666 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-8. Sentence of imprisonment for disorderly persons offenses and petty disorderly persons offenses](2C-43-8.md) · 59 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-8.1. Seasonally leased premises; termination of right to occupy, visit](2C-43-8.1.md) · 155 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-9. Release of all offenders; length of recommitment and reparole after revocation of parole](2C-43-9.md) · 26 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-10. Place of imprisonment; beginning sentences; transfers](2C-43-10.md) · 496 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-11. Program of intensive supervision, eligibility](2C-43-11.md) · 467 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-12. Supervisory treatment - pretrial intervention](2C-43-12.md) · 1,706 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13. Supervisory treatment procedure](2C-43-13.md) · 510 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13.1. Eligibility, application](2C-43-13.1.md) · 518 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13.2. Court approval of defendant's participation in conditional dismissal program](2C-43-13.2.md) · 170 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13.3. Extension of conditional dismissal term](2C-43-13.3.md) · 57 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13.4. Violation of terms prior to dismissal](2C-43-13.4.md) · 102 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13.5. Dismissal](2C-43-13.5.md) · 71 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13.6. Effect of dismissal](2C-43-13.6.md) · 114 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-14. Authority of supreme court](2C-43-14.md) · 17 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13.7. Limitation](2C-43-13.7.md) · 22 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13.8. Conditional dismissal assessment, restitution and other assessments](2C-43-13.8.md) · 256 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-13.9. "Municipal Court Diversion Fund."](2C-43-13.9.md) · 112 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-15. Presentation of proposed rules at judicial conference](2C-43-15.md) · 95 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-16. Public announcement of proposed rules; delivery of copies](2C-43-16.md) · 70 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-17. Effective date of rules; rules subject to cancellation by joint resolution](2C-43-17.md) · 53 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-18. Change or cancellation of rules by statute or adoption of subsequent rules](2C-43-18.md) · 30 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-19. Adoption of rules at such time, or with such effective date, or without presentation at judicial conference, as may be provided in joint resolution](2C-43-19.md) · 59 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-20. Reduction or elimination of time during which rules may be canceled by joint resolution](2C-43-20.md) · 48 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-21. Index and reports](2C-43-21.md) · 251 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-22. Disclaimer](2C-43-22.md) · 27 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-23. Definitions relative to offenders who are veterans or servicemembers](2C-43-23.md) · 398 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-24. Statewide Veterans Diversion Program](2C-43-24.md) · 442 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-25. Determination of eligibility](2C-43-25.md) · 532 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-26. Application to participate in Veterans Diversion Program](2C-43-26.md) · 1,762 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-27. Construction of act](2C-43-27.md) · 114 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-28. Development of differentiated mental health supervision case type](2C-43-28.md) · 187 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-29. Annual report to Governor, Legislature](2C-43-29.md) · 171 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-30. Collaboration with the United States Department of Veterans Affairs](2C-43-30.md) · 84 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-31. Information published on websites](2C-43-31.md) · 42 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-32. Findings, declarations](2C-43-32.md) · 383 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-33. Definitions](2C-43-33.md) · 577 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-34. Statewide Mental Health Diversion Program, parameters, initial implementation](2C-43-34.md) · 586 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-35. Mental Health Diversion Program, leader, Superior Court judge, duties](2C-43-35.md) · 202 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-36. Prosecutor, refer person, consideration, Mental Health Diversion Program, timing](2C-43-36.md) · 89 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-37. Application process, legal determination, clinical determination](2C-43-37.md) · 2,195 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-38. Authority, discretion, prosecutor, Mental Health Diversion Program](2C-43-38.md) · 109 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-39. Administrative Director of the Courts, differentiated mental health supervision case type, probation](2C-43-39.md) · 449 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-40. Attorney General, Mental Health Diversion Program, report, Governor, Legislature](2C-43-40.md) · 134 words · featured: New Jersey Code of Criminal Justice
+- [N.J.S.A. 2C:43-41. "Mental Health Diversion Program Support Fund", established, Department of the Treasury](2C-43-41.md) · 85 words · featured: New Jersey Code of Criminal Justice

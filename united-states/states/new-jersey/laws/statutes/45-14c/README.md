@@ -1,0 +1,41 @@
+# N.J.S.A. 45:14C
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 14C. Code id: `us-nj/statutes`. 37 sections, 4,974 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:14C-1. Short title](45-14C-1.md) · 22 words
+- [N.J.S.A. 45:14C-2. Definitions](45-14C-2.md) · 475 words
+- [N.J.S.A. 45:14C-3. State Board of Examiners of Master Plumbers](45-14C-3.md) · 169 words
+- [N.J.S.A. 45:14C-4. Compensation](45-14C-4.md) · 53 words
+- [N.J.S.A. 45:14C-6. Organization of board; officers; executive secretary; clerical assistants; expenses and expenditures](45-14C-6.md) · 223 words
+- [N.J.S.A. 45:14C-7. Rules and regulations](45-14C-7.md) · 62 words
+- [N.J.S.A. 45:14C-8. Witnesses; oaths and affirmations](45-14C-8.md) · 72 words
+- [N.J.S.A. 45:14C-9. Records of proceedings](45-14C-9.md) · 13 words
+- [N.J.S.A. 45:14C-10. Register of applications for State licenses, certificates of certification](45-14C-10.md) · 101 words
+- [N.J.S.A. 45:14C-10.1. State board register](45-14C-10.1.md) · 128 words
+- [N.J.S.A. 45:14C-10.2. Application for registration; fees](45-14C-10.2.md) · 98 words
+- [N.J.S.A. 45:14C-11. Application; fees](45-14C-11.md) · 48 words
+- [N.J.S.A. 45:14C-12.1. Examination waiver](45-14C-12.1.md) · 100 words
+- [N.J.S.A. 45:14C-12.2. Ban on new municipal licenses](45-14C-12.2.md) · 29 words
+- [N.J.S.A. 45:14C-12.3. Exclusive licensing procedure](45-14C-12.3.md) · 156 words
+- [N.J.S.A. 45:14C-12.4. Exemption](45-14C-12.4.md) · 25 words
+- [N.J.S.A. 45:14C-14. Municipal inspection power](45-14C-14.md) · 87 words
+- [N.J.S.A. 45:14C-15. Qualifications](45-14C-15.md) · 412 words
+- [N.J.S.A. 45:14C-16. Examinations; fees](45-14C-16.md) · 250 words
+- [N.J.S.A. 45:14C-17. Issuance of license without examination](45-14C-17.md) · 87 words
+- [N.J.S.A. 45:14C-18. Expiration of license; renewal; exceptions](45-14C-18.md) · 233 words
+- [N.J.S.A. 45:14C-18.1. Continuing education required for master plumber](45-14C-18.1.md) · 46 words
+- [N.J.S.A. 45:14C-18.2. Standards for continuing plumbing education](45-14C-18.2.md) · 120 words
+- [N.J.S.A. 45:14C-18.3. Waiving of requirements](45-14C-18.3.md) · 34 words
+- [N.J.S.A. 45:14C-18.4. Completion not required for initial renewal of license](45-14C-18.4.md) · 18 words
+- [N.J.S.A. 45:14C-18.5. Carrying over of credits permitted](45-14C-18.5.md) · 61 words
+- [N.J.S.A. 45:14C-19. Reciprocity with other States](45-14C-19.md) · 55 words
+- [N.J.S.A. 45:14C-20. Firm, corporation or other legal entity operating without representative](45-14C-20.md) · 144 words
+- [N.J.S.A. 45:14C-21. Nontransferability and nonassignability of licenses](45-14C-21.md) · 64 words
+- [N.J.S.A. 45:14C-26. Bonds](45-14C-26.md) · 171 words
+- [N.J.S.A. 45:14C-27. Severability](45-14C-27.md) · 54 words
+- [N.J.S.A. 45:14C-28. Certification required for installation, maintenance of medical gas piping in certain facilities](45-14C-28.md) · 137 words
+- [N.J.S.A. 45:14C-29. Eligibility for certification](45-14C-29.md) · 567 words
+- [N.J.S.A. 45:14C-30. Requirements for certification](45-14C-30.md) · 225 words
+- [N.J.S.A. 45:14C-31. Issuance of certificates](45-14C-31.md) · 225 words
+- [N.J.S.A. 45:14C-32. Certification for persons currently engaged in practice](45-14C-32.md) · 157 words
+- [N.J.S.A. 45:14C-33. Inapplicability of act](45-14C-33.md) · 53 words

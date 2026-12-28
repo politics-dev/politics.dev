@@ -1,0 +1,55 @@
+# N.J.S.A. 45:14F
+
+New Jersey Statutes, Title 45. Professions And Occupations, chapter 14F. Code id: `us-nj/statutes`. 51 sections, 10,479 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 45:14F-1. Short title](45-14F-1.md) · 15 words
+- [N.J.S.A. 45:14F-2. Definitions](45-14F-2.md) · 446 words
+- [N.J.S.A. 45:14F-3. Real estate appraiser board created](45-14F-3.md) · 376 words
+- [N.J.S.A. 45:14F-4. Election of officers, compensation](45-14F-4.md) · 82 words
+- [N.J.S.A. 45:14F-5. Certifications required as State certified real estate appraiser](45-14F-5.md) · 82 words
+- [N.J.S.A. 45:14F-6. License required for State licensed real estate appraiser](45-14F-6.md) · 65 words
+- [N.J.S.A. 45:14F-7. Act not applicable to certain licensees or activities](45-14F-7.md) · 183 words
+- [N.J.S.A. 45:14F-8. Powers, duties of the board](45-14F-8.md) · 656 words
+- [N.J.S.A. 45:14F-9. Appointment of Executive Director](45-14F-9.md) · 59 words
+- [N.J.S.A. 45:14F-10. Eligibility for licensure](45-14F-10.md) · 151 words
+- [N.J.S.A. 45:14F-10.1. Ineligibility, revocation of license, registration, certification; rehabilitation](45-14F-10.1.md) · 634 words
+- [N.J.S.A. 45:14F-10.2. Information submitted by applicant, holder of license, certificate, or registration](45-14F-10.2.md) · 347 words
+- [N.J.S.A. 45:14F-11. Eligibility for certification](45-14F-11.md) · 181 words
+- [N.J.S.A. 45:14F-14. Waiving of requirement for certification, licensure](45-14F-14.md) · 55 words
+- [N.J.S.A. 45:14F-15. Issuance of license, certificate to out-of-State applicant](45-14F-15.md) · 78 words
+- [N.J.S.A. 45:14F-16. Payment of application fee](45-14F-16.md) · 35 words
+- [N.J.S.A. 45:14F-17. License, certificate, effective period, renewal](45-14F-17.md) · 19 words
+- [N.J.S.A. 45:14F-18. Renewal of licenses, certifications](45-14F-18.md) · 212 words
+- [N.J.S.A. 45:14F-19. Examinations for licensure, certification](45-14F-19.md) · 191 words
+- [N.J.S.A. 45:14F-20. Renewal of license, certificate after expiration](45-14F-20.md) · 74 words
+- [N.J.S.A. 45:14F-21. Certification requirements for persons performing appraisal; exception](45-14F-21.md) · 408 words
+- [N.J.S.A. 45:14F-21.1. Real estate appraisal, discriminatory practices, prohibited](45-14F-21.1.md) · 143 words
+- [N.J.S.A. 45:14F-22. Licensed, certified appraiser to provide business address to board](45-14F-22.md) · 52 words
+- [N.J.S.A. 45:14F-23. License, certificate returned to State; consent to service](45-14F-23.md) · 78 words
+- [N.J.S.A. 45:14F-24. Criteria for approval of courses, schools, instructors, fees](45-14F-24.md) · 33 words
+- [N.J.S.A. 45:14F-25. Imposition, collection of federal fees](45-14F-25.md) · 93 words
+- [N.J.S.A. 45:14F-26. Board subject to law on expenses and accounts](45-14F-26.md) · 14 words
+- [N.J.S.A. 45:14F-27. Short title](45-14F-27.md) · 27 words
+- [N.J.S.A. 45:14F-28. Findings, declarations relative to appraisal management companies](45-14F-28.md) · 124 words
+- [N.J.S.A. 45:14F-29. Definitions relative to appraisal management companies](45-14F-29.md) · 1,457 words
+- [N.J.S.A. 45:14F-30. Authority of board](45-14F-30.md) · 372 words
+- [N.J.S.A. 45:14F-31. Determination as to whether an AMC oversees an appraiser panel](45-14F-31.md) · 318 words
+- [N.J.S.A. 45:14F-32. Registration required for engaging in business as an AMC](45-14F-32.md) · 550 words
+- [N.J.S.A. 45:14F-33. Applicability of act](45-14F-33.md) · 119 words
+- [N.J.S.A. 45:14F-34. Irrevocable uniform consent to service of process](45-14F-34.md) · 36 words
+- [N.J.S.A. 45:14F-35. Application fee](45-14F-35.md) · 165 words
+- [N.J.S.A. 45:14F-36. Prohibitions relative to an AMC](45-14F-36.md) · 209 words
+- [N.J.S.A. 45:14F-37. Designated contact for communication](45-14F-37.md) · 36 words
+- [N.J.S.A. 45:14F-38. Violations](45-14F-38.md) · 477 words
+- [N.J.S.A. 45:14F-39. Licensure](45-14F-39.md) · 70 words
+- [N.J.S.A. 45:14F-40. Collection of information and fees; reporting requirements](45-14F-40.md) · 272 words
+- [N.J.S.A. 45:14F-41. Annual certification to the board](45-14F-41.md) · 222 words
+- [N.J.S.A. 45:14F-42. Adoption of appraiser independence standards](45-14F-42.md) · 81 words
+- [N.J.S.A. 45:14F-43. Certification relative to records of service requests](45-14F-43.md) · 92 words
+- [N.J.S.A. 45:14F-44. Responsibilities of certified or licensed appraiser](45-14F-44.md) · 96 words
+- [N.J.S.A. 45:14F-45. Issuance of unique registration number, published lists](45-14F-45.md) · 118 words
+- [N.J.S.A. 45:14F-46. Removal of appraiser from panel](45-14F-46.md) · 268 words
+- [N.J.S.A. 45:14F-47. Notification to board relative to material violation](45-14F-47.md) · 130 words
+- [N.J.S.A. 45:14F-48. Payment to appraiser](45-14F-48.md) · 99 words
+- [N.J.S.A. 45:14F-49. Suspension, revocation of registration](45-14F-49.md) · 338 words
+- [N.J.S.A. 45:14F-50. Rules, regulations](45-14F-50.md) · 41 words

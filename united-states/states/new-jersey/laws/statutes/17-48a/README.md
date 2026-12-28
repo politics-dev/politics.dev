@@ -1,0 +1,122 @@
+# N.J.S.A. 17:48A
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 48A. Code id: `us-nj/statutes`. 118 sections, 34,173 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:48A-1. Definitions; liability for medical services](17-48A-1.md) · 374 words
+- [N.J.S.A. 17:48A-2. Nonprofit corporation; trustees and physicians; who may operate medical service plan; certificate of authority](17-48A-2.md) · 313 words
+- [N.J.S.A. 17:48A-2.1. Medical service corporation merger procedure](17-48A-2.1.md) · 101 words
+- [N.J.S.A. 17:48A-3. Issuance of certificate of authority; amendment; counties affected](17-48A-3.md) · 324 words
+- [N.J.S.A. 17:48A-4. Corporate funds required](17-48A-4.md) · 58 words
+- [N.J.S.A. 17:48A-5. Subscription contracts](17-48A-5.md) · 814 words
+- [N.J.S.A. 17:48A-6. Written contracts required; subscription certificates](17-48A-6.md) · 713 words
+- [N.J.S.A. 17:48A-6.1. Elective surgery; definitions](17-48A-6.1.md) · 162 words
+- [N.J.S.A. 17:48A-6.2. Second surgical opinion program](17-48A-6.2.md) · 83 words
+- [N.J.S.A. 17:48A-6.3. Payment for second surgical opinion](17-48A-6.3.md) · 27 words
+- [N.J.S.A. 17:48A-6.4. Third surgical opinion](17-48A-6.4.md) · 33 words
+- [N.J.S.A. 17:48A-6.5. Second opinion exclusions](17-48A-6.5.md) · 44 words
+- [N.J.S.A. 17:48A-6.6. Physicians furnishing opinion and performing surgical procedure; payment](17-48A-6.6.md) · 32 words
+- [N.J.S.A. 17:48A-6.7. Application](17-48A-6.7.md) · 19 words
+- [N.J.S.A. 17:48A-6.10. Eligibility for enrollment in medical service corporation](17-48A-6.10.md) · 81 words
+- [N.J.S.A. 17:48A-6.11. Medical service corporation contract, exclusion, rates, terms based on genetic information prohibited](17-48A-6.11.md) · 141 words
+- [N.J.S.A. 17:48A-7. Formal requirements for subscription certificates](17-48A-7.md) · 135 words
+- [N.J.S.A. 17:48A-7b. Reconstructive breast surgery; benefits](17-48A-7b.md) · 157 words
+- [N.J.S.A. 17:48A-7c. Medical service contracts](17-48A-7c.md) · 127 words
+- [N.J.S.A. 17:48A-7d. Medical service corporation insurance benefits for preexisting condition](17-48A-7d.md) · 124 words
+- [N.J.S.A. 17:48A-7e. Medical service corporation to pay benefits for treatment of Wilm's tumor](17-48A-7e.md) · 73 words
+- [N.J.S.A. 17:48A-7f. Medical service corporation contract, mammogram examination benefits](17-48A-7f.md) · 333 words
+- [N.J.S.A. 17:48A-7g. Medical service corporation, benefits for "off-label" drugs required](17-48A-7g.md) · 296 words
+- [N.J.S.A. 17:48A-7h. Medical service corporation, benefits for health promotion](17-48A-7h.md) · 637 words
+- [N.J.S.A. 17:48A-7i. Requirements for medical service corporation providing benefits for pharmacy services](17-48A-7i.md) · 618 words
+- [N.J.S.A. 17:48A-7j. Benefits for certain cancer treatments](17-48A-7j.md) · 200 words
+- [N.J.S.A. 17:48A-7k. Coverage for birth and natal care; medical service corporation](17-48A-7k.md) · 304 words
+- [N.J.S.A. 17:48A-7l. Coverage, diabetes treatment, individual, group medical service corporation](17-48A-7l.md) · 636 words
+- [N.J.S.A. 17:48A-7m. Medical service corporation contract, Pap smear benefits](17-48A-7m.md) · 171 words
+- [N.J.S.A. 17:48A-7n. Medical service corporation contract, prostate cancer testing](17-48A-7n.md) · 162 words
+- [N.J.S.A. 17:48A-7o. Coverage for minimum inpatient care following mastectomy by individual, group medical service corporation](17-48A-7o.md) · 257 words
+- [N.J.S.A. 17:48A-7p. Applicability of Health Care Quality Act](17-48A-7p.md) · 74 words
+- [N.J.S.A. 17:48A-7q. Coverage for treatment of inherited metabolic diseases by medical service corporation](17-48A-7q.md) · 268 words
+- [N.J.S.A. 17:48A-7r. Medical service corporation to cover certain audiology, speech-language pathology services](17-48A-7r.md) · 127 words
+- [N.J.S.A. 17:48A-7s. Coverage for treatment of domestic violence injuries by medical service corporation](17-48A-7s.md) · 113 words
+- [N.J.S.A. 17:48A-7t. Coverage for certain dental procedures for the severely disabled or child age five or under by medical service corporation](17-48A-7t.md) · 187 words
+- [N.J.S.A. 17:48A-7u. Medical service corporation to provide coverage for mental health conditions, substance use disorders; collaborative care model](17-48A-7u.md) · 440 words
+- [N.J.S.A. 17:48A-7v. Coverage for hemophilia services by medical services corporation](17-48A-7v.md) · 83 words
+- [N.J.S.A. 17:48A-7w. Medical service corporation to provide coverage for treatment of infertility](17-48A-7w.md) · 927 words
+- [N.J.S.A. 17:48A-7x. Medical service corporation to provide coverage for colorectal cancer screening](17-48A-7x.md) · 214 words
+- [N.J.S.A. 17:48A-7y. Medical service corporation prescription drug plans to cover certain infant formulas](17-48A-7y.md) · 184 words
+- [N.J.S.A. 17:48A-7z. Contract issued under C.17:48A-1 et seq. required to cover certain out-of-network services](17-48A-7z.md) · 70 words
+- [N.J.S.A. 17:48A-7aa. Medical service corporation to offer coverage for domestic partner](17-48A-7aa.md) · 115 words
+- [N.J.S.A. 17:48A-7bb. Medical service corporation, coverage for contraceptives](17-48A-7bb.md) · 507 words
+- [N.J.S.A. 17:48A-7cc. Medical service corporation to provide benefits for orthotic and prosthetic appliances](17-48A-7cc.md) · 300 words
+- [N.J.S.A. 17:48A-7dd. Medical service corporation to provide coverage for hearing aids, cochlear implant for covered persons](17-48A-7dd.md) · 228 words
+- [N.J.S.A. 17:48A-7ee. Individual, group medical service corporation to provide installment payments to obstetrical provider for maternity services](17-48A-7ee.md) · 149 words
+- [N.J.S.A. 17:48A-7ff. Medical service corporation to provide benefits for treatment of autism or other developmental disability](17-48A-7ff.md) · 743 words
+- [N.J.S.A. 17:48A-7gg. Medical service corporation to provide coverage for oral anticancer medications](17-48A-7gg.md) · 227 words
+- [N.J.S.A. 17:48A-7hh. Medical service corporation to provide coverage for sickle cell anemia](17-48A-7hh.md) · 153 words
+- [N.J.S.A. 17:48A-7ii. Medical service corporation to provide coverage for prescription eye drops](17-48A-7ii.md) · 186 words
+- [N.J.S.A. 17:48A-7jj. Medical service corporation contract, coverage for synchronization of prescribed medications](17-48A-7jj.md) · 272 words
+- [N.J.S.A. 17:48A-7kk. Medical service corporation to provide benefits for treatment of substance use disorder](17-48A-7kk.md) · 1,281 words
+- [N.J.S.A. 17:48A-7ll. Medical service corporation to provide coverage regardless of gender identity, expression](17-48A-7ll.md) · 523 words
+- [N.J.S.A. 17:48A-7mm. Medical service corporation contract to cover digital tomosynthesis of the breast](17-48A-7mm.md) · 183 words
+- [N.J.S.A. 17:48A-7nn. Medical service corporation to provide coverage for donated human breast milk](17-48A-7nn.md) · 357 words
+- [N.J.S.A. 17:48A-7oo. Medical service corporation to provide coverage for standard fertility preservation services](17-48A-7oo.md) · 332 words
+- [N.J.S.A. 17:48A-7pp. Medical service corporation to provide coverage for breastfeeding support](17-48A-7pp.md) · 1,224 words
+- [N.J.S.A. 17:48A-7qq. Medical service corporation to cover preventive services](17-48A-7qq.md) · 571 words
+- [N.J.S.A. 17:48A-7rr. Medical service corporation to provide certain coverage for prescription drugs](17-48A-7rr.md) · 416 words
+- [N.J.S.A. 17:48A-7ss. Medical service corporation to cover adolescent depression screenings](17-48A-7ss.md) · 197 words
+- [N.J.S.A. 17:48A-7tt. Medical service corporation to cover newborn home nurse visitation](17-48A-7tt.md) · 617 words
+- [N.J.S.A. 17:48A-7uu. Individual, group medical service corporation contract, coverage, epinephrine auto-injector device](17-48A-7uu.md) · 286 words
+- [N.J.S.A. 17:48A-7vv. Individual, group medical service corporation contract, coverage, prescription asthma inhaler](17-48A-7vv.md) · 297 words
+- [N.J.S.A. 17:48A-7ww. Biomarker precision medical testing coverage, medical service corporation contracts](17-48A-7ww.md) · 531 words
+- [N.J.S.A. 17:48A-7xx. Group, individual medical service corporation contracts, HIV preexposure prophylaxis, HIV postexposure prophylaxis](17-48A-7xx.md) · 555 words
+- [N.J.S.A. 17:48A-7yy. Benefits provided under medical service corporation contracts](17-48A-7yy.md) · 316 words
+- [N.J.S.A. 17:48A-7.1. Group contracts; issuance; description; benefits; employees defined](17-48A-7.1.md) · 817 words
+- [N.J.S.A. 17:48A-7.2. Provisions applicable to group contracts](17-48A-7.2.md) · 51 words
+- [N.J.S.A. 17:48A-7.3. Group contract form](17-48A-7.3.md) · 537 words
+- [N.J.S.A. 17:48A-7.4. Participation agreements](17-48A-7.4.md) · 86 words
+- [N.J.S.A. 17:48A-7.5. Schedule of rates](17-48A-7.5.md) · 79 words
+- [N.J.S.A. 17:48A-7.6. Combined hospital-medical contract](17-48A-7.6.md) · 62 words
+- [N.J.S.A. 17:48A-7.7. Review of determinations of commissioner of banking and insurance](17-48A-7.7.md) · 43 words
+- [N.J.S.A. 17:48A-7.8. Review of practices, rules and procedures of medical service corporations](17-48A-7.8.md) · 194 words
+- [N.J.S.A. 17:48A-7.9. Adjustment of rates; experience rating formula; approval](17-48A-7.9.md) · 354 words
+- [N.J.S.A. 17:48A-7.10. Coverage provided by medical service corporation for subscriber's child](17-48A-7.10.md) · 436 words
+- [N.J.S.A. 17:48A-7.11. Requirements applicable to State Medicaid](17-48A-7.11.md) · 59 words
+- [N.J.S.A. 17:48A-7.12. Medical service corporation to receive, transmit transactions electronically; standards](17-48A-7.12.md) · 3,204 words
+- [N.J.S.A. 17:48A-7.13. Coverage for certain dependents until age 31 by medical service corporation](17-48A-7.13.md) · 1,033 words
+- [N.J.S.A. 17:48A-8. Participating physicians; payments for medical services](17-48A-8.md) · 173 words
+- [N.J.S.A. 17:48A-9. Filing form of subscription certificate, etc.; disapproval by commissioner](17-48A-9.md) · 121 words
+- [N.J.S.A. 17:48A-9.1. Medical service corporation contract; compliance](17-48A-9.1.md) · 186 words
+- [N.J.S.A. 17:48A-9.2. Filing of contract or related forms](17-48A-9.2.md) · 802 words
+- [N.J.S.A. 17:48A-9.3. Contract forms; certification memorandum](17-48A-9.3.md) · 672 words
+- [N.J.S.A. 17:48A-10. Schedule of rates; filing, disapproval](17-48A-10.md) · 115 words
+- [N.J.S.A. 17:48A-11. Agreements with physicians; approval of payments; corporate records](17-48A-11.md) · 327 words
+- [N.J.S.A. 17:48A-12. Expenditures in soliciting subscribers](17-48A-12.md) · 82 words
+- [N.J.S.A. 17:48A-13. Administrative expenses](17-48A-13.md) · 65 words
+- [N.J.S.A. 17:48A-13.1. Medical service corporation, aggregate benefits](17-48A-13.1.md) · 359 words
+- [N.J.S.A. 17:48A-14. Investments; surplus](17-48A-14.md) · 123 words
+- [N.J.S.A. 17:48A-15. Statement of financial condition; inquiries by commissioner](17-48A-15.md) · 162 words
+- [N.J.S.A. 17:48A-16. Failure to file statement or answer inquiries; penalty](17-48A-16.md) · 94 words
+- [N.J.S.A. 17:48A-17. Examination of assets and affairs; assistants](17-48A-17.md) · 108 words
+- [N.J.S.A. 17:48A-18. Expense of examination; gifts, etc., to departmental employees](17-48A-18.md) · 126 words
+- [N.J.S.A. 17:48A-19. Exhibition of records and accounts; examinations under oath](17-48A-19.md) · 86 words
+- [N.J.S.A. 17:48A-19.1. Definitions](17-48A-19.1.md) · 42 words
+- [N.J.S.A. 17:48A-19.2. Increase in amount of capital or surplus required of medical service corporation](17-48A-19.2.md) · 459 words
+- [N.J.S.A. 17:48A-19.3. Determination of increase, revision or redetermination; factors](17-48A-19.3.md) · 223 words
+- [N.J.S.A. 17:48A-19.4. Suspension, revocation of authority to do business](17-48A-19.4.md) · 38 words
+- [N.J.S.A. 17:48A-19.5. Rules, regulations](17-48A-19.5.md) · 58 words
+- [N.J.S.A. 17:48A-21. Fees](17-48A-21.md) · 143 words
+- [N.J.S.A. 17:48A-22. Violations of chapter; penalty and recovery thereof; misdemeanors](17-48A-22.md) · 276 words
+- [N.J.S.A. 17:48A-23. Grants for needy persons](17-48A-23.md) · 222 words
+- [N.J.S.A. 17:48A-24. Corporation as charitable and benevolent institution; tax exemption](17-48A-24.md) · 37 words
+- [N.J.S.A. 17:48A-25. Partial invalidity](17-48A-25.md) · 54 words
+- [N.J.S.A. 17:48A-26. Podiatrist, services performed by](17-48A-26.md) · 102 words
+- [N.J.S.A. 17:48A-27. Bio-analytical laboratory, services performed by](17-48A-27.md) · 115 words
+- [N.J.S.A. 17:48A-28. Dentists, services performed by](17-48A-28.md) · 118 words
+- [N.J.S.A. 17:48A-28.1. Policies providing for reimbursement of services of dentist; additional applicable provisions](17-48A-28.1.md) · 101 words
+- [N.J.S.A. 17:48A-28.2. Application of act to contracts with reservation of right to change premium](17-48A-28.2.md) · 19 words
+- [N.J.S.A. 17:48A-29. Optometrist, services performed by](17-48A-29.md) · 103 words
+- [N.J.S.A. 17:48A-30. Psychologist, services performed by](17-48A-30.md) · 101 words
+- [N.J.S.A. 17:48A-31. Physical therapist, services performed by](17-48A-31.md) · 118 words
+- [N.J.S.A. 17:48A-32. Chiropractors; authorization for payment for diagnostic X-rays; inclusion in act as physician licensed to practice medicine or surgery; liberal construction](17-48A-32.md) · 125 words
+- [N.J.S.A. 17:48A-33. Chiropractors, services performed by](17-48A-33.md) · 92 words
+- [N.J.S.A. 17:48A-34. Nurse-midwives, services performed by](17-48A-34.md) · 93 words
+- [N.J.S.A. 17:48A-35. Services provided by registered professional nurse; benefits](17-48A-35.md) · 176 words

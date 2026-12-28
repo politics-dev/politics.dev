@@ -1,0 +1,55 @@
+# N.J.S.A. 54:39
+
+New Jersey Statutes, Title 54. Taxation, chapter 39. Code id: `us-nj/statutes`. 51 sections, 18,757 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 54:39-101. Short title](54-39-101.md) · 21 words
+- [N.J.S.A. 54:39-102. Definitions relative to taxation of motor fuel](54-39-102.md) · 2,678 words
+- [N.J.S.A. 54:39-103. Tax imposed on fuel used, consumed in State](54-39-103.md) · 187 words
+- [N.J.S.A. 54:39-104. Measurement by invoiced gallons of fuel removed](54-39-104.md) · 612 words
+- [N.J.S.A. 54:39-105. Records of fuel received, sold, used; report](54-39-105.md) · 708 words
+- [N.J.S.A. 54:39-106. Report to director](54-39-106.md) · 632 words
+- [N.J.S.A. 54:39-107. Transporter reports, registration of fuel conveyance](54-39-107.md) · 613 words
+- [N.J.S.A. 54:39-108. Licenses required for retail sale of fuel](54-39-108.md) · 232 words
+- [N.J.S.A. 54:39-109. Terminal operator's license required, report](54-39-109.md) · 172 words
+- [N.J.S.A. 54:39-110. Fuel presumed to be used, consumed on State highways to propel motor vehicles](54-39-110.md) · 122 words
+- [N.J.S.A. 54:39-111. Excise tax imposed, determination of liability](54-39-111.md) · 263 words
+- [N.J.S.A. 54:39-112. Exemptions from tax](54-39-112.md) · 1,184 words
+- [N.J.S.A. 54:39-113. Tax exemption for certain sales; documentation from seller required](54-39-113.md) · 458 words
+- [N.J.S.A. 54:39-114. Procedure for claiming a refund](54-39-114.md) · 736 words
+- [N.J.S.A. 54:39-115. Personal liability for tax imposed, precollected, paid](54-39-115.md) · 322 words
+- [N.J.S.A. 54:39-116. Responsibility for precollection for fuel imported from another state](54-39-116.md) · 307 words
+- [N.J.S.A. 54:39-117. Import verification number required, certain circumstances](54-39-117.md) · 96 words
+- [N.J.S.A. 54:39-118. Elections permitted by certain suppliers](54-39-118.md) · 316 words
+- [N.J.S.A. 54:39-119. Precollection remittance to State by person removing fuel from facility](54-39-119.md) · 258 words
+- [N.J.S.A. 54:39-120. Liability for tax by terminal operator; exemptions](54-39-120.md) · 221 words
+- [N.J.S.A. 54:39-121. Election as to timing of remittance by licensed distributor](54-39-121.md) · 154 words
+- [N.J.S.A. 54:39-122. Evidence presented by purchaser](54-39-122.md) · 481 words
+- [N.J.S.A. 54:39-123. Fiduciary duty of supplier to remit tax](54-39-123.md) · 99 words
+- [N.J.S.A. 54:39-124. Eligibility of supplier for credit](54-39-124.md) · 189 words
+- [N.J.S.A. 54:39-125. Tax remitted by electronic fund transfer](54-39-125.md) · 43 words
+- [N.J.S.A. 54:39-126. Liability for tax upon delivery; exemptions](54-39-126.md) · 159 words
+- [N.J.S.A. 54:39-127. Final report](54-39-127.md) · 98 words
+- [N.J.S.A. 54:39-128. Application for license; fee, term](54-39-128.md) · 597 words
+- [N.J.S.A. 54:39-129. Deposits in lieu of bonds](54-39-129.md) · 667 words
+- [N.J.S.A. 54:39-130. Supplier's license, permissive supplier's license, posting of bond](54-39-130.md) · 411 words
+- [N.J.S.A. 54:39-131. Terminal operator's license](54-39-131.md) · 154 words
+- [N.J.S.A. 54:39-132. Report of deliveries of fuel in bulk](54-39-132.md) · 101 words
+- [N.J.S.A. 54:39-133. Distributor's license](54-39-133.md) · 227 words
+- [N.J.S.A. 54:39-134. Bond posted by distributor](54-39-134.md) · 74 words
+- [N.J.S.A. 54:39-135. Issuance of license](54-39-135.md) · 389 words
+- [N.J.S.A. 54:39-136. Suspension, revocation of license](54-39-136.md) · 336 words
+- [N.J.S.A. 54:39-137. Tax due, payable on 20th day of month](54-39-137.md) · 130 words
+- [N.J.S.A. 54:39-137a. Distributor allowed credit against payment; "bad debt" defined](54-39-137a.md) · 428 words
+- [N.J.S.A. 54:39-138. Provision of shipping document to driver of transportation vehicle](54-39-138.md) · 443 words
+- [N.J.S.A. 54:39-139. Requirements for transportation of fuel on public highways](54-39-139.md) · 556 words
+- [N.J.S.A. 54:39-140. Reliance on representation of transporter, shipper, agent](54-39-140.md) · 140 words
+- [N.J.S.A. 54:39-141. Payment of tax required](54-39-141.md) · 287 words
+- [N.J.S.A. 54:39-142. Requirements for operation of fuel transportation vehicle](54-39-142.md) · 288 words
+- [N.J.S.A. 54:39-143. Conditions for entering onto State highways transporting fuel](54-39-143.md) · 262 words
+- [N.J.S.A. 54:39-144. Prohibited use of dyed fuel](54-39-144.md) · 366 words
+- [N.J.S.A. 54:39-145. Notice provided](54-39-145.md) · 118 words
+- [N.J.S.A. 54:39-146. Inspections permitted by director](54-39-146.md) · 325 words
+- [N.J.S.A. 54:39-147. Audit, examination authorized](54-39-147.md) · 251 words
+- [N.J.S.A. 54:39-148. Additional powers of director](54-39-148.md) · 476 words
+- [N.J.S.A. 54:39-149. Disposition of moneys received from taxes on aircraft fuel](54-39-149.md) · 60 words
+- [N.J.S.A. 54:39-150. Tax on fuel held in storage](54-39-150.md) · 310 words

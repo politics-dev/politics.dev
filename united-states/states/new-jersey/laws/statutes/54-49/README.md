@@ -1,0 +1,43 @@
+# N.J.S.A. 54:49
+
+New Jersey Statutes, Title 54. Taxation, chapter 49. Code id: `us-nj/statutes`. 39 sections, 7,236 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 54:49-1. Tax a debt and lien; preference; proceeds paid to commissioner](54-49-1.md) · 137 words
+- [N.J.S.A. 54:49-2. Security for payment of tax](54-49-2.md) · 47 words
+- [N.J.S.A. 54:49-3. Interest, penalty on unpaid tax](54-49-3.md) · 205 words
+- [N.J.S.A. 54:49-3a. Privilege periods; no penalties, interest; tax underpayment, additional tax liability](54-49-3a.md) · 97 words
+- [N.J.S.A. 54:49-3.1. Date deemed delivery date, acceptable methods of filing; transmittal as filing](54-49-3.1.md) · 422 words
+- [N.J.S.A. 54:49-4. Late filing penalty](54-49-4.md) · 380 words
+- [N.J.S.A. 54:49-4.1. Violations of registration requirements; penalties](54-49-4.1.md) · 94 words
+- [N.J.S.A. 54:49-5. Arbitrary assessment where taxpayer withholds report](54-49-5.md) · 72 words
+- [N.J.S.A. 54:49-6. Examination of return, report; assessment of additional tax](54-49-6.md) · 420 words
+- [N.J.S.A. 54:49-7. Arbitrary assessment where taxpayer intends absconding; concealment; immediate payment demanded](54-49-7.md) · 148 words
+- [N.J.S.A. 54:49-8. Payment of special assessments; fifteen-day period](54-49-8.md) · 45 words
+- [N.J.S.A. 54:49-9. Penalty for nonpayment of special assessment](54-49-9.md) · 57 words
+- [N.J.S.A. 54:49-9.1. 50% of assessment for civil fraud](54-49-9.1.md) · 46 words
+- [N.J.S.A. 54:49-10. Penalties, interest, collection costs as part of tax](54-49-10.md) · 71 words
+- [N.J.S.A. 54:49-11. Remittance, waiving of penalty](54-49-11.md) · 144 words
+- [N.J.S.A. 54:49-12. Alternate remedy, effect of judgment, procedure](54-49-12.md) · 195 words
+- [N.J.S.A. 54:49-12.1. Fees for cost of collection](54-49-12.1.md) · 248 words
+- [N.J.S.A. 54:49-12.2. Agreements for collection, fraud prevention services](54-49-12.2.md) · 124 words
+- [N.J.S.A. 54:49-12.3. Compensation for debt collection services](54-49-12.3.md) · 105 words
+- [N.J.S.A. 54:49-12.4. Provision of taxpayer information](54-49-12.4.md) · 174 words
+- [N.J.S.A. 54:49-12.5. Regulations](54-49-12.5.md) · 43 words
+- [N.J.S.A. 54:49-12.6. Division of Taxation fee for returned check](54-49-12.6.md) · 57 words
+- [N.J.S.A. 54:49-12.7. Reciprocal debt collection agreement with federal government](54-49-12.7.md) · 83 words
+- [N.J.S.A. 54:49-12.8. Definitions relative to reciprocal debt collection agreement](54-49-12.8.md) · 207 words
+- [N.J.S.A. 54:49-12.9. Powers of federal official](54-49-12.9.md) · 155 words
+- [N.J.S.A. 54:49-12.10. Certification by federal official to State Treasurer](54-49-12.10.md) · 186 words
+- [N.J.S.A. 54:49-12.11. Powers of State Treasurer](54-49-12.11.md) · 58 words
+- [N.J.S.A. 54:49-12.12. Certification by State Treasurer to federal official](54-49-12.12.md) · 90 words
+- [N.J.S.A. 54:49-13. Release of property from lien](54-49-13.md) · 221 words
+- [N.J.S.A. 54:49-13a. Levy, sale of property of person liable for any State tax](54-49-13a.md) · 565 words
+- [N.J.S.A. 54:49-13.1. Reinstatement of corporation, procedure](54-49-13.1.md) · 254 words
+- [N.J.S.A. 54:49-14. Filing of refund claim](54-49-14.md) · 461 words
+- [N.J.S.A. 54:49-15. Examination of claim for refund](54-49-15.md) · 107 words
+- [N.J.S.A. 54:49-15.1. Interest on overpayment](54-49-15.1.md) · 179 words
+- [N.J.S.A. 54:49-16. Refund, credit to taxpayer](54-49-16.md) · 239 words
+- [N.J.S.A. 54:49-17. Repayment of deposit; application of deposit, refund to indebtedness](54-49-17.md) · 254 words
+- [N.J.S.A. 54:49-18. Filing of protest](54-49-18.md) · 243 words
+- [N.J.S.A. 54:49-19. Set off against contract payment tax; notification](54-49-19.md) · 385 words
+- [N.J.S.A. 54:49-20. Set-off for partner, shareholder; notification](54-49-20.md) · 218 words

@@ -1,0 +1,62 @@
+# N.J.S.A. 27:19
+
+New Jersey Statutes, Title 27. Highways, chapter 19. Code id: `us-nj/statutes`. 58 sections, 11,714 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 27:19-1. Construction; maintenance and repair; joint county bridges](27-19-1.md) · 136 words
+- [N.J.S.A. 27:19-2. Petition for bridge or viaduct; referendum; resolution](27-19-2.md) · 159 words
+- [N.J.S.A. 27:19-3. Ballot; form and content](27-19-3.md) · 184 words
+- [N.J.S.A. 27:19-4. Petition for bridge or viaduct in adjoining counties; referendum or resolution](27-19-4.md) · 380 words
+- [N.J.S.A. 27:19-5. Acquisition of property and rights therein; payment](27-19-5.md) · 90 words
+- [N.J.S.A. 27:19-6. Bridges and viaducts to connect highways](27-19-6.md) · 88 words
+- [N.J.S.A. 27:19-7. Commission to settle disputes; appointment, powers, duties and compensation](27-19-7.md) · 364 words
+- [N.J.S.A. 27:19-9. Closing unsafe bridges; repair; freeholders notified](27-19-9.md) · 173 words
+- [N.J.S.A. 27:19-10. Bridges; actions for personal injuries or property damage](27-19-10.md) · 140 words
+- [N.J.S.A. 27:19-11. Toll bridges and viaducts; acquisition; maintenance as free bridges](27-19-11.md) · 172 words
+- [N.J.S.A. 27:19-12. Acquisition of joint bridges; agreements; contents; cost apportioned](27-19-12.md) · 153 words
+- [N.J.S.A. 27:19-13. Regulations for bridges and viaducts; bridge tenders; police powers](27-19-13.md) · 150 words
+- [N.J.S.A. 27:19-14. Advertisement for bids; designs, plans and specifications](27-19-14.md) · 69 words
+- [N.J.S.A. 27:19-15. Moneys for preliminary expenses; annual charges; how raised](27-19-15.md) · 129 words
+- [N.J.S.A. 27:19-16. Approaches included in "viaduct and bridge"](27-19-16.md) · 26 words
+- [N.J.S.A. 27:19-17. Joint construction and operation of bridge in one county](27-19-17.md) · 91 words
+- [N.J.S.A. 27:19-18. Bridges to conform to wharf lines; drawbridges](27-19-18.md) · 65 words
+- [N.J.S.A. 27:19-19. Tracks, pipes, conduits on bridges; agreement; appeal to utility commissioners](27-19-19.md) · 321 words
+- [N.J.S.A. 27:19-20. Bridge over certain tidal waters; legislative consent](27-19-20.md) · 63 words
+- [N.J.S.A. 27:19-21. Liability during repairs](27-19-21.md) · 95 words
+- [N.J.S.A. 27:19-22. Changing course of stream; acquisition of property](27-19-22.md) · 96 words
+- [N.J.S.A. 27:19-23. Joint county bridges; preliminary survey; cost of survey apportioned](27-19-23.md) · 134 words
+- [N.J.S.A. 27:19-24. Bond issue; maturity](27-19-24.md) · 36 words
+- [N.J.S.A. 27:19-25. Contribution by state](27-19-25.md) · 54 words
+- [N.J.S.A. 27:19-26. County bridge commission; general powers; "bridge" defined](27-19-26.md) · 451 words
+- [N.J.S.A. 27:19-26.1. Definitions relative to county bridge commission projects, certain](27-19-26.1.md) · 118 words
+- [N.J.S.A. 27:19-26.2. Additional powers of county bridge commission](27-19-26.2.md) · 168 words
+- [N.J.S.A. 27:19-26.3. Empowerment to enter into lease, agreement](27-19-26.3.md) · 261 words
+- [N.J.S.A. 27:19-26.4. Powers of county, municipality](27-19-26.4.md) · 213 words
+- [N.J.S.A. 27:19-26.5. Empowerment to convey land to commission](27-19-26.5.md) · 230 words
+- [N.J.S.A. 27:19-27. Entry upon and condemnation of lands](27-19-27.md) · 218 words
+- [N.J.S.A. 27:19-28. Power to acquire or construct approaches and bridges](27-19-28.md) · 198 words
+- [N.J.S.A. 27:19-29. Tolls, facility charges](27-19-29.md) · 242 words
+- [N.J.S.A. 27:19-30. Total cost; what to include](27-19-30.md) · 135 words
+- [N.J.S.A. 27:19-31. Financing of purposes, powers of bridge commission](27-19-31.md) · 849 words
+- [N.J.S.A. 27:19-32. Bonds of bridge commission](27-19-32.md) · 1,475 words
+- [N.J.S.A. 27:19-32.1. Covenant of State with bondholders](27-19-32.1.md) · 187 words
+- [N.J.S.A. 27:19-32.2. Legal investments, evidences of indebtedness of commission as](27-19-32.2.md) · 127 words
+- [N.J.S.A. 27:19-33. Creation of commission; corporate powers; members; terms and vacancies; property exempt from taxation and execution; bonds tax exempt](27-19-33.md) · 390 words
+- [N.J.S.A. 27:19-34. Organization of commission; officers and employees; compensation](27-19-34.md) · 221 words
+- [N.J.S.A. 27:19-34.1. Contracts for hospitalization, medical, surgical, etc., benefits; validation and confirmation of payments](27-19-34.1.md) · 102 words
+- [N.J.S.A. 27:19-35. Awarding of contracts, agreements](27-19-35.md) · 40 words
+- [N.J.S.A. 27:19-36. Operation of bridges; tolls; agreements with counties for maintenance of bridges; powers of counties](27-19-36.md) · 536 words
+- [N.J.S.A. 27:19-36.1. Payments to municipality in lieu of taxes](27-19-36.1.md) · 163 words
+- [N.J.S.A. 27:19-36.2. Lease or conveyance of real property to county bridge commission](27-19-36.2.md) · 157 words
+- [N.J.S.A. 27:19-36.3. Appointment of bridge police; authority; procedure on arrest](27-19-36.3.md) · 208 words
+- [N.J.S.A. 27:19-36.4. Rules and regulations by county bridge commission](27-19-36.4.md) · 42 words
+- [N.J.S.A. 27:19-36.5. Penalties for violations](27-19-36.5.md) · 104 words
+- [N.J.S.A. 27:19-37. Records, semiannual statements, examination](27-19-37.md) · 125 words
+- [N.J.S.A. 27:19-37.1. Surplus capital funds; determination; disposition](27-19-37.1.md) · 133 words
+- [N.J.S.A. 27:19-37.2. Use of surplus capital funds](27-19-37.2.md) · 46 words
+- [N.J.S.A. 27:19-39. Dissolution of commission; assumption of duties](27-19-39.md) · 140 words
+- [N.J.S.A. 27:19-40. Bridges extending within limits of other states not to be acquired or constructed](27-19-40.md) · 37 words
+- [N.J.S.A. 27:19-41. Sale by commission of bridges extending within limits of other states](27-19-41.md) · 248 words
+- [N.J.S.A. 27:19-42. Disposition of proceeds of sale of bridges extending within limits of other states](27-19-42.md) · 301 words
+- [N.J.S.A. 27:19-43. Disposition of proceeds of condemnation award for bridge](27-19-43.md) · 71 words
+- [N.J.S.A. 27:19-44. Dissolution of county bridge commission](27-19-44.md) · 146 words
+- [N.J.S.A. 27:19-45. Replacement or reconstruction of bridges or approaches; powers of commission](27-19-45.md) · 264 words

@@ -1,0 +1,76 @@
+# N.J.S.A. 40:61
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 61. Code id: `us-nj/statutes`. 72 sections, 7,710 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:61-1. General powers; acquisition of property](40-61-1.md) · 506 words
+- [N.J.S.A. 40:61-2. Sale or donation of park lands to state; reversion by nonuse; provisos](40-61-2.md) · 217 words
+- [N.J.S.A. 40:61-3. Return of certain unused lands to municipality by park commissions](40-61-3.md) · 272 words
+- [N.J.S.A. 40:61-4. Entertainments to raise funds for improvement and maintenance; no charge for children](40-61-4.md) · 99 words
+- [N.J.S.A. 40:61-5. Use by school children; admission fee; exceptions](40-61-5.md) · 239 words
+- [N.J.S.A. 40:61-6. Library, art gallery and museum in parks; site; control](40-61-6.md) · 66 words
+- [N.J.S.A. 40:61-7. Memorial buildings in parks; ordinance authorizing; referendum](40-61-7.md) · 127 words
+- [N.J.S.A. 40:61-8. Referendum; notice and publication](40-61-8.md) · 56 words
+- [N.J.S.A. 40:61-9. Conduct of election](40-61-9.md) · 38 words
+- [N.J.S.A. 40:61-10. Ballot; form and content; ordinance adopted](40-61-10.md) · 109 words
+- [N.J.S.A. 40:61-11. Relocation of streets or railways; cost; exchange of lands](40-61-11.md) · 310 words
+- [N.J.S.A. 40:61-12. Ordinances regulating railways in and through parks](40-61-12.md) · 73 words
+- [N.J.S.A. 40:61-13. Park lands held by trustees; agreement with trustees; enforcement](40-61-13.md) · 165 words
+- [N.J.S.A. 40:61-14. Contribution to maintenance of park lands held by trustees](40-61-14.md) · 97 words
+- [N.J.S.A. 40:61-15. Conveyances of burial grounds to municipalities for parks](40-61-15.md) · 100 words
+- [N.J.S.A. 40:61-16. Burial grounds conveyed; acceptance and use by municipality](40-61-16.md) · 30 words
+- [N.J.S.A. 40:61-17. Recreation commission; creation](40-61-17.md) · 66 words
+- [N.J.S.A. 40:61-18. Commissioners; term and compensation](40-61-18.md) · 33 words
+- [N.J.S.A. 40:61-19. Recreation commissioners; powers](40-61-19.md) · 116 words
+- [N.J.S.A. 40:61-20. Bond issue; state and federal aid](40-61-20.md) · 156 words
+- [N.J.S.A. 40:61-21. Lease of premises for contests and exhibitions](40-61-21.md) · 59 words
+- [N.J.S.A. 40:61-22. Rules and regulations; quorum](40-61-22.md) · 62 words
+- [N.J.S.A. 40:61-22.1. Conveyance of land to county park commission](40-61-22.1.md) · 125 words
+- [N.J.S.A. 40:61-22.2. Sale of reclaimed lands abutting park lands](40-61-22.2.md) · 77 words
+- [N.J.S.A. 40:61-22.3. Public sale to highest bidder; advertisement; minimum price; adjournment](40-61-22.3.md) · 120 words
+- [N.J.S.A. 40:61-22.4. Lease of lands when fixed minimum price not bid](40-61-22.4.md) · 76 words
+- [N.J.S.A. 40:61-22.5. Use of proceeds of sale or lease](40-61-22.5.md) · 35 words
+- [N.J.S.A. 40:61-22.6. Public golf course and other recreational facilities; acquisition of property](40-61-22.6.md) · 67 words
+- [N.J.S.A. 40:61-22.7. Maintenance, improvement and operation; buildings, structures and equipment](40-61-22.7.md) · 81 words
+- [N.J.S.A. 40:61-22.8. Taxes and bonds](40-61-22.8.md) · 147 words
+- [N.J.S.A. 40:61-22.9. Commission to supervise and control](40-61-22.9.md) · 85 words
+- [N.J.S.A. 40:61-22.10. Appropriation by governing body](40-61-22.10.md) · 39 words
+- [N.J.S.A. 40:61-22.11. Fees, rents and charges](40-61-22.11.md) · 68 words
+- [N.J.S.A. 40:61-22.11a. Municipal golf courses](40-61-22.11a.md) · 50 words
+- [N.J.S.A. 40:61-22.12. Rules and regulations](40-61-22.12.md) · 64 words
+- [N.J.S.A. 40:61-22.13. Actions for violations; enforcement of rules](40-61-22.13.md) · 65 words
+- [N.J.S.A. 40:61-22.14. Fines and penalties; part of municipal funds](40-61-22.14.md) · 24 words
+- [N.J.S.A. 40:61-22.15. Lease of lands and buildings acquired for public golf course and other recreational uses](40-61-22.15.md) · 157 words
+- [N.J.S.A. 40:61-22.16. Bids for leases](40-61-22.16.md) · 141 words
+- [N.J.S.A. 40:61-22.17. Power conferred is additional](40-61-22.17.md) · 18 words
+- [N.J.S.A. 40:61-22.18. Cities within first class counties; streets through public parks; widening streets](40-61-22.18.md) · 117 words
+- [N.J.S.A. 40:61-22.19. Rights, liens, interests, reversionary claims or easements in park; acquisition by city](40-61-22.19.md) · 70 words
+- [N.J.S.A. 40:61-22.20. Municipal control over beaches, etc., fees](40-61-22.20.md) · 828 words
+- [N.J.S.A. 40:61-22.21. Swimming pools and other recreational facilities](40-61-22.21.md) · 79 words
+- [N.J.S.A. 40:61-22.22. Acquisition of property](40-61-22.22.md) · 70 words
+- [N.J.S.A. 40:61-22.23. Taxation and bonds](40-61-22.23.md) · 156 words
+- [N.J.S.A. 40:61-22.24. Supervision, maintenance, operation and regulation](40-61-22.24.md) · 107 words
+- [N.J.S.A. 40:61-22.25. Annual appropriation](40-61-22.25.md) · 39 words
+- [N.J.S.A. 40:61-22.26. Fees, rents or other charges](40-61-22.26.md) · 88 words
+- [N.J.S.A. 40:61-22.27. Rules and regulations](40-61-22.27.md) · 64 words
+- [N.J.S.A. 40:61-22.28. Violations of rules and regulations](40-61-22.28.md) · 65 words
+- [N.J.S.A. 40:61-22.29. Fines or penalties, disposition](40-61-22.29.md) · 24 words
+- [N.J.S.A. 40:61-22.30. Agreements for construction of facilities; approval of plans, specifications and location](40-61-22.30.md) · 86 words
+- [N.J.S.A. 40:61-23. Sale or lease of park lands to adjoining municipalities; joint ownership](40-61-23.md) · 132 words
+- [N.J.S.A. 40:61-24. Contracts relative to contiguous parks](40-61-24.md) · 151 words
+- [N.J.S.A. 40:61-25. Parks wholly or partly within other municipalities; regulation of](40-61-25.md) · 72 words
+- [N.J.S.A. 40:61-26. Power of police to arrest](40-61-26.md) · 138 words
+- [N.J.S.A. 40:61-27. Joint parks on banks of streams; joint contract](40-61-27.md) · 66 words
+- [N.J.S.A. 40:61-28. Joint parks along lakes; establishment](40-61-28.md) · 69 words
+- [N.J.S.A. 40:61-29. Adopting ordinance](40-61-29.md) · 46 words
+- [N.J.S.A. 40:61-30. Commissioners; appointment; number](40-61-30.md) · 25 words
+- [N.J.S.A. 40:61-31. Commissioners; term and organization; vacancies](40-61-31.md) · 123 words
+- [N.J.S.A. 40:61-32. Commission; general powers; bond issues; officers and employees](40-61-32.md) · 136 words
+- [N.J.S.A. 40:61-33. Condemnation proceedings](40-61-33.md) · 52 words
+- [N.J.S.A. 40:61-34. Costs apportioned; annual report; money turned over to commission](40-61-34.md) · 159 words
+- [N.J.S.A. 40:61-35. Authority here conferred deemed additional](40-61-35.md) · 74 words
+- [N.J.S.A. 40:61-36. Leasing of parks, etc. authorized; period of leases](40-61-36.md) · 111 words
+- [N.J.S.A. 40:61-37. Leasing of privileges](40-61-37.md) · 31 words
+- [N.J.S.A. 40:61-38. Lease voided upon violation of terms](40-61-38.md) · 45 words
+- [N.J.S.A. 40:61-39. Letting to highest bidder](40-61-39.md) · 11 words
+- [N.J.S.A. 40:61-40. Advertisement for bids](40-61-40.md) · 23 words
+- [N.J.S.A. 40:61-41. Power deemed additional](40-61-41.md) · 18 words

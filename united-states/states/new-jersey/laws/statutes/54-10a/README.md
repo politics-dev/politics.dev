@@ -1,0 +1,138 @@
+# N.J.S.A. 54:10A
+
+New Jersey Statutes, Title 54. Taxation, chapter 10A. Code id: `us-nj/statutes`. 134 sections, 83,244 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 54:10A-1. Short title](54-10A-1.md) · 12 words
+- [N.J.S.A. 54:10A-2. Payment of annual franchise tax](54-10A-2.md) · 352 words
+- [N.J.S.A. 54:10A-3. Corporations exempt](54-10A-3.md) · 775 words
+- [N.J.S.A. 54:10A-4. Definitions](54-10A-4.md) · 12,482 words
+- [N.J.S.A. 54:10A-4.1. TEFA as State tax](54-10A-4.1.md) · 87 words
+- [N.J.S.A. 54:10A-4.2. Attachment of certificate to return for net operating loss carryover](54-10A-4.2.md) · 595 words
+- [N.J.S.A. 54:10A-4.3. Carryover of net operating loss for certain taxpayers](54-10A-4.3.md) · 408 words
+- [N.J.S.A. 54:10A-4.3a. Net operating loss deduction not to exceed $1 million for privilege period](54-10A-4.3a.md) · 502 words
+- [N.J.S.A. 54:10A-4.5. Carryover of net operating loss for privilege period as deduction; exceptions](54-10A-4.5.md) · 647 words
+- [N.J.S.A. 54:10A-4.6. Determination, entire net income, member, combined group](54-10A-4.6.md) · 3,708 words
+- [N.J.S.A. 54:10A-4.7. Allocation factor, taxable members, combined group](54-10A-4.7.md) · 236 words
+- [N.J.S.A. 54:10A-4.8. Combined unitary tax return filed by combined group](54-10A-4.8.md) · 516 words
+- [N.J.S.A. 54:10A-4.9. Use of alternative minimum assessment credit](54-10A-4.9.md) · 128 words
+- [N.J.S.A. 54:10A-4.10. Determination, managerial member](54-10A-4.10.md) · 802 words
+- [N.J.S.A. 54:10A-4.11. Determination, combined group, world-wide, affiliated group basis](54-10A-4.11.md) · 521 words
+- [N.J.S.A. 54:10A-4.12. Conditions for waiver of penalties, interest](54-10A-4.12.md) · 196 words
+- [N.J.S.A. 54:10A-4.13. Severability](54-10A-4.13.md) · 106 words
+- [N.J.S.A. 54:10A-4.14. Regulations](54-10A-4.14.md) · 86 words
+- [N.J.S.A. 54:10A-4.16. Corporation, receipts, sources within New Jersey, substantial nexus, Corporation Business Tax Act](54-10A-4.16.md) · 300 words
+- [N.J.S.A. 54:10A-4.17. Taxpayer, depreciation, eligible property expenditures, Corporation Business Tax Act; rules, regulations](54-10A-4.17.md) · 367 words
+- [N.J.S.A. 54:10A-5. Franchise tax](54-10A-5.md) · 2,027 words
+- [N.J.S.A. 54:10A-5b. Credit for air carrier, certain circumstances](54-10A-5b.md) · 179 words
+- [N.J.S.A. 54:10A-5.1. Corporation surtax](54-10A-5.1.md) · 118 words
+- [N.J.S.A. 54:10A-5.2. Determination of rate](54-10A-5.2.md) · 287 words
+- [N.J.S.A. 54:10A-5.3. Recycling equipment tax credit](54-10A-5.3.md) · 653 words
+- [N.J.S.A. 54:10A-5.4. Short title](54-10A-5.4.md) · 18 words
+- [N.J.S.A. 54:10A-5.5. Definitions relative to new jobs investment tax credit](54-10A-5.5.md) · 2,777 words
+- [N.J.S.A. 54:10A-5.6. Determination of taxpayer credit allowed](54-10A-5.6.md) · 491 words
+- [N.J.S.A. 54:10A-5.7. Determination of aggregate annual credit allowed](54-10A-5.7.md) · 708 words
+- [N.J.S.A. 54:10A-5.8. Qualified investment in property purchased for business relocation, expansion](54-10A-5.8.md) · 525 words
+- [N.J.S.A. 54:10A-5.9. New jobs factor to determine amount of credit allowed](54-10A-5.9.md) · 879 words
+- [N.J.S.A. 54:10A-5.10. Changes affecting tax credit](54-10A-5.10.md) · 665 words
+- [N.J.S.A. 54:10A-5.11. Disposal of property; treatment under act](54-10A-5.11.md) · 564 words
+- [N.J.S.A. 54:10A-5.12. Maintenance of records](54-10A-5.12.md) · 213 words
+- [N.J.S.A. 54:10A-5.13. Entitlement to credit established by taxpayer](54-10A-5.13.md) · 204 words
+- [N.J.S.A. 54:10A-5.14. Report to Governor, Legislature](54-10A-5.14.md) · 312 words
+- [N.J.S.A. 54:10A-5.15. Provision of quarterly employment reports](54-10A-5.15.md) · 111 words
+- [N.J.S.A. 54:10A-5.16. Short title](54-10A-5.16.md) · 20 words
+- [N.J.S.A. 54:10A-5.17. Definitions](54-10A-5.17.md) · 1,028 words
+- [N.J.S.A. 54:10A-5.18. Taxpayer credit](54-10A-5.18.md) · 1,023 words
+- [N.J.S.A. 54:10A-5.19. Computation of tax credit](54-10A-5.19.md) · 1,007 words
+- [N.J.S.A. 54:10A-5.20. Maintenance of records](54-10A-5.20.md) · 241 words
+- [N.J.S.A. 54:10A-5.21. Required reports](54-10A-5.21.md) · 342 words
+- [N.J.S.A. 54:10A-5.22. Election as a New Jersey S corporation](54-10A-5.22.md) · 663 words
+- [N.J.S.A. 54:10A-5.22a. Regulatory requirements, granting retroactive election, authorization](54-10A-5.22a.md) · 70 words
+- [N.J.S.A. 54:10A-5.23. Requirements for New Jersey S corporation](54-10A-5.23.md) · 358 words
+- [N.J.S.A. 54:10A-5.24. Taxpayer credit for certain research activities](54-10A-5.24.md) · 602 words
+- [N.J.S.A. 54:10A-5.24a. Attachment of certificate to return for research and development tax credit carryover](54-10A-5.24a.md) · 192 words
+- [N.J.S.A. 54:10A-5.24b. Carryover of R & D tax credit for certain taxpayers](54-10A-5.24b.md) · 330 words
+- [N.J.S.A. 54:10A-5.25. Installment payments of estimated corporation business tax for certain public utilities](54-10A-5.25.md) · 562 words
+- [N.J.S.A. 54:10A-5.26. Determination of taxpayer's liability](54-10A-5.26.md) · 226 words
+- [N.J.S.A. 54:10A-5.27. Consequences of failure to distribute required Energy Tax receipts property tax relief](54-10A-5.27.md) · 158 words
+- [N.J.S.A. 54:10A-5.28. Short title](54-10A-5.28.md) · 34 words
+- [N.J.S.A. 54:10A-5.29. Definitions relative to emergency businesses](54-10A-5.29.md) · 1,632 words
+- [N.J.S.A. 54:10A-5.30. Taxpayer allowed credit](54-10A-5.30.md) · 1,129 words
+- [N.J.S.A. 54:10A-5.31. Tax credit for purchase of effluent treatment, conveyance equipment](54-10A-5.31.md) · 1,306 words
+- [N.J.S.A. 54:10A-5.32. Temporary regulations for effluent treatment tax credit](54-10A-5.32.md) · 110 words
+- [N.J.S.A. 54:10A-5.33. Tax credit for remediation of contaminated site](54-10A-5.33.md) · 387 words
+- [N.J.S.A. 54:10A-5.34. Eligibility for tax credit](54-10A-5.34.md) · 228 words
+- [N.J.S.A. 54:10A-5.35. Additional requirements for eligibility](54-10A-5.35.md) · 316 words
+- [N.J.S.A. 54:10A-5.36. Corporation business tax benefit certificate transfer program](54-10A-5.36.md) · 329 words
+- [N.J.S.A. 54:10A-5.37. Performance evaluation review committee; report](54-10A-5.37.md) · 183 words
+- [N.J.S.A. 54:10A-5.38. Tax credit for employment of certain handicapped persons](54-10A-5.38.md) · 373 words
+- [N.J.S.A. 54:10A-5.39b. Credit against tax imposed, qualified film production expenses](54-10A-5.39b.md) · 12,359 words
+- [N.J.S.A. 54:10A-5.39c. Tax credit criteria](54-10A-5.39c.md) · 597 words
+- [N.J.S.A. 54:10A-5.39d. Additional tax credit criteria](54-10A-5.39d.md) · 724 words
+- [N.J.S.A. 54:10A-5.39e. Limitation on additional tax credits](54-10A-5.39e.md) · 194 words
+- [N.J.S.A. 54:10A-5.40. Imposition of surtax on liability](54-10A-5.40.md) · 186 words
+- [N.J.S.A. 54:10A-5.41. Assessment, payment of surtax](54-10A-5.41.md) · 324 words
+- [N.J.S.A. 54:10A-5.41a. Allocated taxable net income over $10 million, surtax, corporate transit fee; definitions](54-10A-5.41a.md) · 431 words
+- [N.J.S.A. 54:10A-5.42. Credit against corporation business tax](54-10A-5.42.md) · 239 words
+- [N.J.S.A. 54:10A-5.43. Tax credit for certain corporate member](54-10A-5.43.md) · 649 words
+- [N.J.S.A. 54:10A-5.44. Credit against tax imposed pursuant to C.54:10A-5](54-10A-5.44.md) · 758 words
+- [N.J.S.A. 54:10A-5.45. Tax credit for employer of employee who donates organ, bone marrow](54-10A-5.45.md) · 253 words
+- [N.J.S.A. 54:10A-5.46. Credit against certain tax](54-10A-5.46.md) · 229 words
+- [N.J.S.A. 54:10A-5.47. Credit against tax; definitions](54-10A-5.47.md) · 1,255 words
+- [N.J.S.A. 54:10A-5.48. Tax credit for taxpayer's purchase of unit concrete products that utilize carbon footprint-reducing technology](54-10A-5.48.md) · 943 words
+- [N.J.S.A. 54:10A-5.49. Tax credit, producer, low embodied carbon concrete, carbon capture, utilization, storage technology; requirements, qualifications](54-10A-5.49.md) · 1,261 words
+- [N.J.S.A. 54:10A-5.50. Tax credit, cost incurred, environmental product declaration analysis, producer, low embodied carbon concrete, carbon capture, utilization, storage technology; requirements, qualifications](54-10A-5.50.md) · 700 words
+- [N.J.S.A. 54:10A-6. Allocation factor](54-10A-6.md) · 1,274 words
+- [N.J.S.A. 54:10A-6.1. "Operational income" defined; related corporate expenses not deductible; conditions; forms; rules](54-10A-6.1.md) · 355 words
+- [N.J.S.A. 54:10A-6.2. Determination of receipts from services, alternative minimum assessment; definitions](54-10A-6.2.md) · 180 words
+- [N.J.S.A. 54:10A-6.3. Determination of sales fraction for airline](54-10A-6.3.md) · 111 words
+- [N.J.S.A. 54:10A-6.4. Definitions](54-10A-6.4.md) · 362 words
+- [N.J.S.A. 54:10A-6.5. Computation of entire net income](54-10A-6.5.md) · 62 words
+- [N.J.S.A. 54:10A-7. "Compensation of officers and employees within state" defined](54-10A-7.md) · 197 words
+- [N.J.S.A. 54:10A-8. Adjustment of allocation factor](54-10A-8.md) · 125 words
+- [N.J.S.A. 54:10A-9. Taxpayer holding stock of subsidiary; deductions from net worth; "subsidiary" defined](54-10A-9.md) · 547 words
+- [N.J.S.A. 54:10A-10. Evasion of tax; adjustments and redeterminations; obtaining information](54-10A-10.md) · 437 words
+- [N.J.S.A. 54:10A-11. Receivers and others subject to tax](54-10A-11.md) · 51 words
+- [N.J.S.A. 54:10A-13. Report of changed, corrected taxable income](54-10A-13.md) · 241 words
+- [N.J.S.A. 54:10A-14. Director may require taxpayer to submit information](54-10A-14.md) · 485 words
+- [N.J.S.A. 54:10A-14.1. Records available for inspection, examination](54-10A-14.1.md) · 110 words
+- [N.J.S.A. 54:10A-15. Annual tax payable; manner of payment](54-10A-15.md) · 1,326 words
+- [N.J.S.A. 54:10A-15.1. Fiscal or calendar accounting years between December 31, 1980 and December 31, 1984; schedule of installment payments](54-10A-15.1.md) · 419 words
+- [N.J.S.A. 54:10A-15.2. Tax liability under $500; installment payment](54-10A-15.2.md) · 183 words
+- [N.J.S.A. 54:10A-15.3. Taxpayer in bankruptcy or receivership, or with nonrecurring extraordinary gain or operating loss for year; estimate of income for installment payment](54-10A-15.3.md) · 101 words
+- [N.J.S.A. 54:10A-15.4. Underpayment; amount added to tax; interest](54-10A-15.4.md) · 732 words
+- [N.J.S.A. 54:10A-15.5. Franchise tax payments](54-10A-15.5.md) · 75 words
+- [N.J.S.A. 54:10A-15.6. Provisions concerning certain limited, foreign limited liability companies, computation, allocation for members](54-10A-15.6.md) · 565 words
+- [N.J.S.A. 54:10A-15.7. Provisions concerning certain limited, foreign limited partnerships, computation, allocation for partners](54-10A-15.7.md) · 546 words
+- [N.J.S.A. 54:10A-15.8. Installment payments](54-10A-15.8.md) · 361 words
+- [N.J.S.A. 54:10A-15.9. Liability of taxpayers for privilege periods beginning in CY2001](54-10A-15.9.md) · 180 words
+- [N.J.S.A. 54:10A-15.10. Regulations, forms](54-10A-15.10.md) · 110 words
+- [N.J.S.A. 54:10A-15.11. Tax payment by certain partnerships; definitions](54-10A-15.11.md) · 878 words
+- [N.J.S.A. 54:10A-16. Lien](54-10A-16.md) · 128 words
+- [N.J.S.A. 54:10A-17. Determination of net worth, income; failure to file return](54-10A-17.md) · 161 words
+- [N.J.S.A. 54:10A-18. Forms; certification; S corporation, professional service corporation returns](54-10A-18.md) · 771 words
+- [N.J.S.A. 54:10A-19. Extension for filing returns; interest](54-10A-19.md) · 348 words
+- [N.J.S.A. 54:10A-19.1. Examination of returns, assessment](54-10A-19.1.md) · 84 words
+- [N.J.S.A. 54:10A-19.2. Appeal to tax court, claim for refund](54-10A-19.2.md) · 77 words
+- [N.J.S.A. 54:10A-19.3. Effective date](54-10A-19.3.md) · 25 words
+- [N.J.S.A. 54:10A-20. Injunctive relief as one of remedies for collection](54-10A-20.md) · 179 words
+- [N.J.S.A. 54:10A-21. Failure of foreign corporation to pay tax; revocation of certificate of authority](54-10A-21.md) · 205 words
+- [N.J.S.A. 54:10A-22. Forfeiture of charter for failure to pay tax](54-10A-22.md) · 35 words
+- [N.J.S.A. 54:10A-23. State tax uniform procedure law governs](54-10A-23.md) · 57 words
+- [N.J.S.A. 54:10A-24. Annual appropriation for free public schools](54-10A-24.md) · 81 words
+- [N.J.S.A. 54:10A-25. Partial invalidity](54-10A-25.md) · 63 words
+- [N.J.S.A. 54:10A-26. Repeal; existing obligations not affected](54-10A-26.md) · 117 words
+- [N.J.S.A. 54:10A-27. Rules, regulations](54-10A-27.md) · 30 words
+- [N.J.S.A. 54:10A-28. Effective date](54-10A-28.md) · 75 words
+- [N.J.S.A. 54:10A-29. Certificate; $25 per corporation](54-10A-29.md) · 243 words
+- [N.J.S.A. 54:10A-30. Release of property from lien](54-10A-30.md) · 212 words
+- [N.J.S.A. 54:10A-31. Limitations; cancellation of taxes barred; rights not affected](54-10A-31.md) · 174 words
+- [N.J.S.A. 54:10A-32. Effective date](54-10A-32.md) · 50 words
+- [N.J.S.A. 54:10A-33. Banking corporations; collected business corporation and business personal property taxes; apportionment; certification; payment](54-10A-33.md) · 374 words
+- [N.J.S.A. 54:10A-34. Banking corporations; annual franchise tax; deductions for international banking facilities](54-10A-34.md) · 1,043 words
+- [N.J.S.A. 54:10A-34.1. Filing of returns by certain banking corporations](54-10A-34.1.md) · 549 words
+- [N.J.S.A. 54:10A-35. Banking corporation tax revenues; distribution to municipalities under L.1966, c. 135; prohibition](54-10A-35.md) · 37 words
+- [N.J.S.A. 54:10A-36. Banking corporation defined](54-10A-36.md) · 29 words
+- [N.J.S.A. 54:10A-37. Banking corporations; nonqualification as investment company or regulated investment company](54-10A-37.md) · 34 words
+- [N.J.S.A. 54:10A-38. Financial business corporations; revenues from taxes, penalties and interest; apportionment to governmental units; certification; payment](54-10A-38.md) · 414 words
+- [N.J.S.A. 54:10A-39. Financial business corporations; revenue from taxes; distribution to municipalities; prohibition](54-10A-39.md) · 34 words
+- [N.J.S.A. 54:10A-40. Financial business corporations; tax; payment](54-10A-40.md) · 94 words

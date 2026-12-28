@@ -1,0 +1,84 @@
+# N.J.S.A. 12:7
+
+New Jersey Statutes, Title 12. Commerce And Navigation, chapter 7. Code id: `us-nj/statutes`. 80 sections, 15,152 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 12:7-23.1. Short title](12-7-23.1.md) · 16 words
+- [N.J.S.A. 12:7-23.2. Muffler requirement](12-7-23.2.md) · 153 words
+- [N.J.S.A. 12:7-23.3. Sales regulated](12-7-23.3.md) · 98 words
+- [N.J.S.A. 12:7-23.4. Racing exemption](12-7-23.4.md) · 55 words
+- [N.J.S.A. 12:7-23.5. Violations, penalties](12-7-23.5.md) · 46 words
+- [N.J.S.A. 12:7-23.6. Fines to State](12-7-23.6.md) · 53 words
+- [N.J.S.A. 12:7-34.35. Repeal](12-7-34.35.md) · 12 words
+- [N.J.S.A. 12:7-34.36. Short title](12-7-34.36.md) · 13 words
+- [N.J.S.A. 12:7-34.38. Numbering of vessels required; exemptions](12-7-34.38.md) · 387 words
+- [N.J.S.A. 12:7-34.39. Application for vessel number; certificate; display](12-7-34.39.md) · 372 words
+- [N.J.S.A. 12:7-34.40. Rules, regulations concerning numbering system](12-7-34.40.md) · 57 words
+- [N.J.S.A. 12:7-34.41. Recording of vessel description, number](12-7-34.41.md) · 104 words
+- [N.J.S.A. 12:7-34.44. Misstatements in application for numbering](12-7-34.44.md) · 24 words
+- [N.J.S.A. 12:7-34.44a. Documented vessel; certificate of registration](12-7-34.44a.md) · 228 words
+- [N.J.S.A. 12:7-34.45. Change of address of owner; status of vessel](12-7-34.45.md) · 129 words
+- [N.J.S.A. 12:7-34.46. Accidents involving vessels](12-7-34.46.md) · 436 words
+- [N.J.S.A. 12:7-34.47. Fees](12-7-34.47.md) · 349 words
+- [N.J.S.A. 12:7-34.47a. Tax exemption certificate, necessity](12-7-34.47a.md) · 123 words
+- [N.J.S.A. 12:7-34.47b. Documented power vessel based within state](12-7-34.47b.md) · 39 words
+- [N.J.S.A. 12:7-34.47c. Application procedure for exemption certificate](12-7-34.47c.md) · 114 words
+- [N.J.S.A. 12:7-34.47d. Fee for certificate](12-7-34.47d.md) · 28 words
+- [N.J.S.A. 12:7-34.47e. Director authorized to utilize machine records facilities](12-7-34.47e.md) · 21 words
+- [N.J.S.A. 12:7-34.47f. Governmental fee exception](12-7-34.47f.md) · 51 words
+- [N.J.S.A. 12:7-34.47g. Charitable organization fee exception](12-7-34.47g.md) · 25 words
+- [N.J.S.A. 12:7-34.47i. Taxation of power vessels being held for sale](12-7-34.47i.md) · 29 words
+- [N.J.S.A. 12:7-34.47j. Rules, regulations](12-7-34.47j.md) · 42 words
+- [N.J.S.A. 12:7-34.47k. Duration of previously issued certificates of number](12-7-34.47k.md) · 19 words
+- [N.J.S.A. 12:7-34.47l. Effective date; applicability; construction](12-7-34.47l.md) · 45 words
+- [N.J.S.A. 12:7-34.48a. Fees; deposit; appropriation](12-7-34.48a.md) · 110 words
+- [N.J.S.A. 12:7-34.49. Boat Regulation Commission established](12-7-34.49.md) · 421 words
+- [N.J.S.A. 12:7-34.50. Rules and regulations; effective date of changes](12-7-34.50.md) · 63 words
+- [N.J.S.A. 12:7-34.53. Construction of chapter 7 of title 12; special rules, regulations](12-7-34.53.md) · 195 words
+- [N.J.S.A. 12:7-34.54. Repeals](12-7-34.54.md) · 25 words
+- [N.J.S.A. 12:7-44. Additional powers of department](12-7-44.md) · 50 words
+- [N.J.S.A. 12:7-45. Speed of power vessels](12-7-45.md) · 61 words
+- [N.J.S.A. 12:7-46. Penalties for operating vessel under the influence](12-7-46.md) · 1,721 words
+- [N.J.S.A. 12:7-47. Reckless operation of vessel; penalties, fines](12-7-47.md) · 248 words
+- [N.J.S.A. 12:7-47.1. Child under 12 required to wear personal flotation device on vessel underway](12-7-47.1.md) · 104 words
+- [N.J.S.A. 12:7-47.2. Rules, regulations](12-7-47.2.md) · 98 words
+- [N.J.S.A. 12:7-48. Mooring, grounding or abandoning hulk or derelict on State lands](12-7-48.md) · 22 words
+- [N.J.S.A. 12:7-49. Dredges having in tow excessive lines of pontoons or other equipment](12-7-49.md) · 83 words
+- [N.J.S.A. 12:7-50. Appointment of harbor masters](12-7-50.md) · 106 words
+- [N.J.S.A. 12:7-51. General penalties](12-7-51.md) · 64 words
+- [N.J.S.A. 12:7-53. Repeal](12-7-53.md) · 53 words
+- [N.J.S.A. 12:7-55. Implied consent](12-7-55.md) · 408 words
+- [N.J.S.A. 12:7-56. Methods, techniques](12-7-56.md) · 250 words
+- [N.J.S.A. 12:7-57. Refusal to submit to chemical test; revocation of privileges, fines](12-7-57.md) · 625 words
+- [N.J.S.A. 12:7-58. Work release program](12-7-58.md) · 179 words
+- [N.J.S.A. 12:7-59. Written notice of penalties](12-7-59.md) · 59 words
+- [N.J.S.A. 12:7-60. Approved boat safety courses](12-7-60.md) · 771 words
+- [N.J.S.A. 12:7-61. Operation of power vessels, personal watercraft; boat safety course requirements; violations](12-7-61.md) · 1,459 words
+- [N.J.S.A. 12:7-61.1. Schedule for completion of mandatory boat safety course](12-7-61.1.md) · 112 words
+- [N.J.S.A. 12:7-61.2. Written test in lieu of boat safety course for experienced boaters](12-7-61.2.md) · 268 words
+- [N.J.S.A. 12:7-62. "Personal watercraft" defined](12-7-62.md) · 78 words
+- [N.J.S.A. 12:7-63. Restrictions on operation of personal watercraft](12-7-63.md) · 129 words
+- [N.J.S.A. 12:7-64. Requirements for operator of personal watercraft](12-7-64.md) · 80 words
+- [N.J.S.A. 12:7-65. Floatation device required](12-7-65.md) · 42 words
+- [N.J.S.A. 12:7-66. Rules, regulations](12-7-66.md) · 49 words
+- [N.J.S.A. 12:7-67. Adoption, enforcement of ordinances, resolutions](12-7-67.md) · 169 words
+- [N.J.S.A. 12:7-68. Operator permitted to tow water skier](12-7-68.md) · 72 words
+- [N.J.S.A. 12:7-69. Violations; fines, penalties](12-7-69.md) · 103 words
+- [N.J.S.A. 12:7-70. Findings, declarations relative to boating](12-7-70.md) · 271 words
+- [N.J.S.A. 12:7-71. Definitions](12-7-71.md) · 391 words
+- [N.J.S.A. 12:7-72. Issuance of license to operate power vessel; requirements](12-7-72.md) · 721 words
+- [N.J.S.A. 12:7-73. Fees for certain licenses, deposit of revenues; digitized pictures](12-7-73.md) · 150 words
+- [N.J.S.A. 12:7-74. Unlawful use, loan of operator's license; fine](12-7-74.md) · 152 words
+- [N.J.S.A. 12:7-74.1. Personal watercraft owner's liabilities](12-7-74.1.md) · 106 words
+- [N.J.S.A. 12:7-75. Alteration of motor number, filing of statement](12-7-75.md) · 57 words
+- [N.J.S.A. 12:7-76. Careless operation of vessel](12-7-76.md) · 194 words
+- [N.J.S.A. 12:7-77. Floatation devices required](12-7-77.md) · 107 words
+- [N.J.S.A. 12:7-78. Discard of debris; fine](12-7-78.md) · 120 words
+- [N.J.S.A. 12:7-79. Stop, lay to by order of officer](12-7-79.md) · 25 words
+- [N.J.S.A. 12:7-80. Summons; arrest](12-7-80.md) · 107 words
+- [N.J.S.A. 12:7-81. Jurisdiction of courts](12-7-81.md) · 111 words
+- [N.J.S.A. 12:7-82. Revocation, suspension of privilege to operate power vessel; conditions](12-7-82.md) · 460 words
+- [N.J.S.A. 12:7-83. Violations, penalties](12-7-83.md) · 332 words
+- [N.J.S.A. 12:7-84. Payment of fines](12-7-84.md) · 51 words
+- [N.J.S.A. 12:7-85. Rules, regulations](12-7-85.md) · 112 words
+- [N.J.S.A. 12:7-86. Conditions for operation of personal watercraft without completion of boat safety course; violations, penalties; rules, regulations](12-7-86.md) · 229 words
+- [N.J.S.A. 12:7-87. Warning sign required at pontoon boat rental businesses](12-7-87.md) · 111 words

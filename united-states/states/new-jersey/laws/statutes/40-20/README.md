@@ -1,0 +1,76 @@
+# N.J.S.A. 40:20
+
+New Jersey Statutes, Title 40. Municipalities And Counties, chapter 20. Code id: `us-nj/statutes`. 72 sections, 9,527 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 40:20-1. Board of county commissioners](40-20-1.md) · 237 words
+- [N.J.S.A. 40:20-1.1. Quarterly fiscal reports](40-20-1.1.md) · 66 words
+- [N.J.S.A. 40:20-1.2. Grant of powers](40-20-1.2.md) · 158 words
+- [N.J.S.A. 40:20-1.3. Administrative code](40-20-1.3.md) · 323 words
+- [N.J.S.A. 40:20-1.4. Additional powers](40-20-1.4.md) · 73 words
+- [N.J.S.A. 40:20-2. Membership; number and term; first election](40-20-2.md) · 256 words
+- [N.J.S.A. 40:20-3. Organization](40-20-3.md) · 43 words
+- [N.J.S.A. 40:20-5. Extension of terms](40-20-5.md) · 61 words
+- [N.J.S.A. 40:20-6. Law applicable](40-20-6.md) · 194 words
+- [N.J.S.A. 40:20-7. Referendum; procedure](40-20-7.md) · 57 words
+- [N.J.S.A. 40:20-8. Submission at presidential primary](40-20-8.md) · 83 words
+- [N.J.S.A. 40:20-9. Nonpartisan ballot box; transfers](40-20-9.md) · 201 words
+- [N.J.S.A. 40:20-10. Superior Court judge to resolve doubt on right to vote](40-20-10.md) · 108 words
+- [N.J.S.A. 40:20-11. Method of voting; results returned](40-20-11.md) · 173 words
+- [N.J.S.A. 40:20-12. Ballots; form and content; sample ballots](40-20-12.md) · 341 words
+- [N.J.S.A. 40:20-13. Nonpartisan poll book; ballots numbered](40-20-13.md) · 118 words
+- [N.J.S.A. 40:20-14. Submission at general election](40-20-14.md) · 55 words
+- [N.J.S.A. 40:20-15. Ballot; form and content; counting](40-20-15.md) · 153 words
+- [N.J.S.A. 40:20-16. Notice of election](40-20-16.md) · 32 words
+- [N.J.S.A. 40:20-17. Eligibility of voters](40-20-17.md) · 33 words
+- [N.J.S.A. 40:20-18. Results of election; return and canvassing](40-20-18.md) · 144 words
+- [N.J.S.A. 40:20-19. Certain counties governed hereby](40-20-19.md) · 82 words
+- [N.J.S.A. 40:20-20. Membership; number; increase or decrease; proposition; submission to voters; petition; effective date](40-20-20.md) · 378 words
+- [N.J.S.A. 40:20-20a. Terms of additional members](40-20-20a.md) · 77 words
+- [N.J.S.A. 40:20-20.4. Proposition to change term of office](40-20-20.4.md) · 387 words
+- [N.J.S.A. 40:20-20.5. Election under adopted proposition](40-20-20.5.md) · 319 words
+- [N.J.S.A. 40:20-21. First election; terms of members first elected](40-20-21.md) · 207 words
+- [N.J.S.A. 40:20-22. Additional members in certain cases](40-20-22.md) · 49 words
+- [N.J.S.A. 40:20-23. Election; term; organization](40-20-23.md) · 95 words
+- [N.J.S.A. 40:20-25. Expiration of terms of existing members](40-20-25.md) · 96 words
+- [N.J.S.A. 40:20-26. Terms of officers; exceptions](40-20-26.md) · 235 words
+- [N.J.S.A. 40:20-27. Existing laws continued](40-20-27.md) · 157 words
+- [N.J.S.A. 40:20-28. Referendum; submission to voters](40-20-28.md) · 31 words
+- [N.J.S.A. 40:20-29. Petition for submission; sufficiency; filing](40-20-29.md) · 68 words
+- [N.J.S.A. 40:20-30. Petition; time for filing; notice of election](40-20-30.md) · 45 words
+- [N.J.S.A. 40:20-31. Ballot; form and content](40-20-31.md) · 106 words
+- [N.J.S.A. 40:20-32. Conduct of election](40-20-32.md) · 48 words
+- [N.J.S.A. 40:20-33. Vote required for adoption](40-20-33.md) · 33 words
+- [N.J.S.A. 40:20-34. Resubmission](40-20-34.md) · 51 words
+- [N.J.S.A. 40:20-35. Certain counties governed hereby](40-20-35.md) · 472 words
+- [N.J.S.A. 40:20-35.1. Number of members; election; terms](40-20-35.1.md) · 110 words
+- [N.J.S.A. 40:20-35.2. Organization](40-20-35.2.md) · 82 words
+- [N.J.S.A. 40:20-35.3. Expiration of terms of existing members; filling of existing vacancies](40-20-35.3.md) · 143 words
+- [N.J.S.A. 40:20-35.4. Compensation](40-20-35.4.md) · 137 words
+- [N.J.S.A. 40:20-35.11a. Vacancy on board of chosen freeholders eligible to be filled by election; exceptions](40-20-35.11a.md) · 579 words
+- [N.J.S.A. 40:20-35.11b. Selection of interim successor](40-20-35.11b.md) · 219 words
+- [N.J.S.A. 40:20-35.11c. Nomination of candidate from floor](40-20-35.11c.md) · 53 words
+- [N.J.S.A. 40:20-35.12. Vacancy in offices of all or majority of members](40-20-35.12.md) · 142 words
+- [N.J.S.A. 40:20-35.13. Appointees; qualifications](40-20-35.13.md) · 78 words
+- [N.J.S.A. 40:20-71. Director; selection; substitute](40-20-71.md) · 51 words
+- [N.J.S.A. 40:20-71.1. Designation of another freeholder](40-20-71.1.md) · 114 words
+- [N.J.S.A. 40:20-71.2. Appointments by county executive](40-20-71.2.md) · 23 words
+- [N.J.S.A. 40:20-71.3. Veto power of director of board of chosen freeholders, certain](40-20-71.3.md) · 233 words
+- [N.J.S.A. 40:20-72. Members of boards of chosen freeholders not governed by optional county charter law; director](40-20-72.md) · 331 words
+- [N.J.S.A. 40:20-73. Compensation of freeholders not paid an annual salary](40-20-73.md) · 171 words
+- [N.J.S.A. 40:20-74. Salaries of freeholders not paid on per diem basis](40-20-74.md) · 138 words
+- [N.J.S.A. 40:20-74.1. Resolution fixing compensation; publication before passage](40-20-74.1.md) · 154 words
+- [N.J.S.A. 40:20-74.2. Hearing on resolution](40-20-74.2.md) · 62 words
+- [N.J.S.A. 40:20-74.3. Second reading or amendment](40-20-74.3.md) · 32 words
+- [N.J.S.A. 40:20-74.4. Publication of resolution upon passage](40-20-74.4.md) · 52 words
+- [N.J.S.A. 40:20-74.5. Majority required for passage](40-20-74.5.md) · 29 words
+- [N.J.S.A. 40:20-74.6. Compensation not changed unless fixed by resolution](40-20-74.6.md) · 86 words
+- [N.J.S.A. 40:20-75. Annual meetings](40-20-75.md) · 106 words
+- [N.J.S.A. 40:20-76. Regular meetings](40-20-76.md) · 23 words
+- [N.J.S.A. 40:20-77. Special meetings; how called; notice](40-20-77.md) · 111 words
+- [N.J.S.A. 40:20-78. Penalty for clerk's failure to call meeting](40-20-78.md) · 52 words
+- [N.J.S.A. 40:20-79. Adjournment of meeting](40-20-79.md) · 53 words
+- [N.J.S.A. 40:20-80. Committees designated](40-20-80.md) · 39 words
+- [N.J.S.A. 40:20-81. Director to appoint members of committees](40-20-81.md) · 51 words
+- [N.J.S.A. 40:20-82. Investigations by committees; member may administer oath](40-20-82.md) · 139 words
+- [N.J.S.A. 40:20-83. Subpoenas; testimony](40-20-83.md) · 55 words
+- [N.J.S.A. 40:20-84. Penalty for perjury](40-20-84.md) · 34 words

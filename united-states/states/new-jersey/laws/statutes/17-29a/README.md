@@ -1,0 +1,89 @@
+# N.J.S.A. 17:29A
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 29A. Code id: `us-nj/statutes`. 85 sections, 19,639 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:29A-1. Definitions](17-29A-1.md) · 382 words
+- [N.J.S.A. 17:29A-2. License required; application; fee](17-29A-2.md) · 342 words
+- [N.J.S.A. 17:29A-3. Insurers may be members of rating organizations](17-29A-3.md) · 245 words
+- [N.J.S.A. 17:29A-4. Rates; establishment; considerations](17-29A-4.md) · 232 words
+- [N.J.S.A. 17:29A-5. Statistical plans; rules and regulations; reports of experience; statistical agent](17-29A-5.md) · 443 words
+- [N.J.S.A. 17:29A-5.1. Motor vehicle insurance; rating systems; rules and regulations](17-29A-5.1.md) · 62 words
+- [N.J.S.A. 17:29A-5.6. Definitions](17-29A-5.6.md) · 701 words
+- [N.J.S.A. 17:29A-5.7. Annual profits report](17-29A-5.7.md) · 558 words
+- [N.J.S.A. 17:29A-5.8. Excess profits](17-29A-5.8.md) · 107 words
+- [N.J.S.A. 17:29A-5.9. First profits report](17-29A-5.9.md) · 187 words
+- [N.J.S.A. 17:29A-5.10. Excess profit carry forward](17-29A-5.10.md) · 99 words
+- [N.J.S.A. 17:29A-5.11. Certification](17-29A-5.11.md) · 43 words
+- [N.J.S.A. 17:29A-5.12. Plan for refund, credit](17-29A-5.12.md) · 61 words
+- [N.J.S.A. 17:29A-5.13. Filing of report](17-29A-5.13.md) · 22 words
+- [N.J.S.A. 17:29A-5.14. Alteration of aberrant, unusual, irregular data](17-29A-5.14.md) · 77 words
+- [N.J.S.A. 17:29A-5.15. Submission of additional data](17-29A-5.15.md) · 31 words
+- [N.J.S.A. 17:29A-5.16. Rules, regulations](17-29A-5.16.md) · 33 words
+- [N.J.S.A. 17:29A-5.17. Review of filing; "qualified independent actuary" defined](17-29A-5.17.md) · 111 words
+- [N.J.S.A. 17:29A-6. Rating system to be filed](17-29A-6.md) · 178 words
+- [N.J.S.A. 17:29A-7. Rating system, approval of; revision or modification](17-29A-7.md) · 390 words
+- [N.J.S.A. 17:29A-7.1. Excess rate on specific risk; application; approval](17-29A-7.1.md) · 46 words
+- [N.J.S.A. 17:29A-8. Information as to rates](17-29A-8.md) · 77 words
+- [N.J.S.A. 17:29A-9. Reduction of rates; hearings; notes; order](17-29A-9.md) · 214 words
+- [N.J.S.A. 17:29A-10. Uniform change in rates; application; order of approval or denial](17-29A-10.md) · 152 words
+- [N.J.S.A. 17:29A-11. Commissioner, determination as to rates; factors to be considered](17-29A-11.md) · 176 words
+- [N.J.S.A. 17:29A-12. Examination of rating organizations; costs](17-29A-12.md) · 191 words
+- [N.J.S.A. 17:29A-13. Notice of withdrawal or expulsion of member of rating organization; readmission](17-29A-13.md) · 97 words
+- [N.J.S.A. 17:29A-14. Filing of rate changes; hearing](17-29A-14.md) · 827 words
+- [N.J.S.A. 17:29A-15. Rates to be observed; rebates](17-29A-15.md) · 275 words
+- [N.J.S.A. 17:29A-15.1. Premium credits](17-29A-15.1.md) · 166 words
+- [N.J.S.A. 17:29A-15.2. Commission of producer unaffected by tort option](17-29A-15.2.md) · 88 words
+- [N.J.S.A. 17:29A-16. False information forbidden](17-29A-16.md) · 46 words
+- [N.J.S.A. 17:29A-17. Violations](17-29A-17.md) · 55 words
+- [N.J.S.A. 17:29A-18. Suspension of license; procedure](17-29A-18.md) · 250 words
+- [N.J.S.A. 17:29A-19. Contributions to suspended organizations prohibited](17-29A-19.md) · 23 words
+- [N.J.S.A. 17:29A-20. Suspended organizations not to do business](17-29A-20.md) · 43 words
+- [N.J.S.A. 17:29A-21. Doing business without license a misdemeanor](17-29A-21.md) · 39 words
+- [N.J.S.A. 17:29A-22. Penalties](17-29A-22.md) · 70 words
+- [N.J.S.A. 17:29A-23. Commissioner, power to assess penalties; procedure](17-29A-23.md) · 376 words
+- [N.J.S.A. 17:29A-24. Review; stay](17-29A-24.md) · 221 words
+- [N.J.S.A. 17:29A-25. Exceptions to application of act; investigations as to classes of risks exempted](17-29A-25.md) · 220 words
+- [N.J.S.A. 17:29A-26. Deputies](17-29A-26.md) · 95 words
+- [N.J.S.A. 17:29A-27. Repeals](17-29A-27.md) · 31 words
+- [N.J.S.A. 17:29A-28. Partial invalidity of act](17-29A-28.md) · 21 words
+- [N.J.S.A. 17:29A-29. Advisory organizations; requirements; unfair practices](17-29A-29.md) · 351 words
+- [N.J.S.A. 17:29A-30. Joint reinsurance; joint underwriting; laws governing; organization deemed insurer; unfair practices](17-29A-30.md) · 227 words
+- [N.J.S.A. 17:29A-31. Examination of group engaged in joint reinsurance or joint underwriting](17-29A-31.md) · 239 words
+- [N.J.S.A. 17:29A-32. Application of act](17-29A-32.md) · 62 words
+- [N.J.S.A. 17:29A-33. Short title](17-29A-33.md) · 24 words
+- [N.J.S.A. 17:29A-34. Intent and purpose of act](17-29A-34.md) · 321 words
+- [N.J.S.A. 17:29A-35. Motor Vehicle Violations Surcharge System](17-29A-35.md) · 2,595 words
+- [N.J.S.A. 17:29A-35.1. Surcharge debts of driver extinguished upon death](17-29A-35.1.md) · 143 words
+- [N.J.S.A. 17:29A-35.2. Outstanding obligations continued; new debts not issued](17-29A-35.2.md) · 254 words
+- [N.J.S.A. 17:29A-36. Contents of filing for automotive insurance rate making](17-29A-36.md) · 506 words
+- [N.J.S.A. 17:29A-36.1. Seat belt usage study](17-29A-36.1.md) · 120 words
+- [N.J.S.A. 17:29A-36.2. Regulations](17-29A-36.2.md) · 170 words
+- [N.J.S.A. 17:29A-36.3. Rules, regulations](17-29A-36.3.md) · 25 words
+- [N.J.S.A. 17:29A-37. Taxes, licenses, fees and expenses; application on a flat and uniform fee basis per insured automobile statewide; regulation regarding calculation and collection of taxes](17-29A-37.md) · 186 words
+- [N.J.S.A. 17:29A-37.1. Flat charges](17-29A-37.1.md) · 718 words
+- [N.J.S.A. 17:29A-38. Reduction of rates; operators 65 years of age or older](17-29A-38.md) · 65 words
+- [N.J.S.A. 17:29A-39. Deductibles](17-29A-39.md) · 194 words
+- [N.J.S.A. 17:29A-40. Inexperienced operator classification; producer commission](17-29A-40.md) · 16 words
+- [N.J.S.A. 17:29A-41. Joint legislative committee; monitoring and evaluation](17-29A-41.md) · 72 words
+- [N.J.S.A. 17:29A-46.1. Rating plans for auto insurance](17-29A-46.1.md) · 224 words
+- [N.J.S.A. 17:29A-46.2. Underwriting rules; factors](17-29A-46.2.md) · 430 words
+- [N.J.S.A. 17:29A-46.3. Limitation of surcharges for motor vehicle points](17-29A-46.3.md) · 84 words
+- [N.J.S.A. 17:29A-46.4. Initial rate filing](17-29A-46.4.md) · 148 words
+- [N.J.S.A. 17:29A-46.5. Rules, regulations](17-29A-46.5.md) · 52 words
+- [N.J.S.A. 17:29A-46.6. Proposed alteration to rating system, expedited](17-29A-46.6.md) · 515 words
+- [N.J.S.A. 17:29A-46.7. Regulations, administrative processes](17-29A-46.7.md) · 42 words
+- [N.J.S.A. 17:29A-46.8. Definitions; standards for interventions in rate filings; offenses](17-29A-46.8.md) · 665 words
+- [N.J.S.A. 17:29A-48. Establishment of new territorial rating plans](17-29A-48.md) · 658 words
+- [N.J.S.A. 17:29A-49. Filing of territorial rating plan](17-29A-49.md) · 383 words
+- [N.J.S.A. 17:29A-50. Automobile Insurance Territorial Rating Plan Advisory Commission](17-29A-50.md) · 396 words
+- [N.J.S.A. 17:29A-51. Filing of rates by insurer writing private passenger automobile insurance; rate reductions](17-29A-51.md) · 668 words
+- [N.J.S.A. 17:29A-52. Automobile Insurance Consumer Bill of Rights](17-29A-52.md) · 317 words
+- [N.J.S.A. 17:29A-54. Short title](17-29A-54.md) · 21 words
+- [N.J.S.A. 17:29A-55. Definitions relative to certificates of insurance](17-29A-55.md) · 102 words
+- [N.J.S.A. 17:29A-56. Prohibition](17-29A-56.md) · 38 words
+- [N.J.S.A. 17:29A-57. Significance of certificate of insurance](17-29A-57.md) · 60 words
+- [N.J.S.A. 17:29A-58. Prohibited practices](17-29A-58.md) · 129 words
+- [N.J.S.A. 17:29A-59. Notice](17-29A-59.md) · 74 words
+- [N.J.S.A. 17:29A-60. Applicability](17-29A-60.md) · 47 words
+- [N.J.S.A. 17:29A-61. Violations, null and void](17-29A-61.md) · 26 words
+- [N.J.S.A. 17:29A-62. Powers of commissioner](17-29A-62.md) · 169 words

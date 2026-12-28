@@ -1,0 +1,130 @@
+# N.J.S.A. 26:2C
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 2C. Code id: `us-nj/statutes`. 126 sections, 42,208 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:2C-1. Short title](26-2C-1.md) · 16 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-2. Definitions](26-2C-2.md) · 1,401 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-3.1. Air pollution control commission abolished; transfer of functions, powers and duties](26-2C-3.1.md) · 34 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-3.2. Clean Air Council](26-2C-3.2.md) · 456 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-3.2a. Clean air council; membership by state commissioner of health](26-2C-3.2a.md) · 40 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-3.3. Powers and duties of council](26-2C-3.3.md) · 211 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8. Powers of department relative to air pollution](26-2C-8.md) · 330 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.1. Codes, rules, regulations concerning motor vehicles](26-2C-8.1.md) · 213 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.2. Applicability of code, rule, regulation to classes of vehicles](26-2C-8.2.md) · 47 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.3. Standards and requirements for control of air contaminants; motor vehicles having air pollution control devices](26-2C-8.3.md) · 53 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.4. Standards and requirements for control of air contaminants, motor vehicles without air pollution control devices](26-2C-8.4.md) · 115 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.5. Manner of formulation and promulgation of codes, rules and regulations](26-2C-8.5.md) · 28 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.10. Sale, use of reformulated gasoline; program expiration](26-2C-8.10.md) · 177 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.11. Air pollution control rules, regulations](26-2C-8.11.md) · 221 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.14. Written report, list, inventory](26-2C-8.14.md) · 206 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.15. Findings, declarations relative to California Low Emission Vehicle program](26-2C-8.15.md) · 441 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.16. Definitions relative to low emission vehicles](26-2C-8.16.md) · 338 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.17. Implementation of California Low Emission Vehicle program; substantive changes](26-2C-8.17.md) · 204 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.17a. Extended warranty for partial zero emission vehicles](26-2C-8.17a.md) · 84 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.18. Zero emission vehicle credit bank](26-2C-8.18.md) · 566 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.22. Findings, declarations relative to MTBE](26-2C-8.22.md) · 231 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.23. Definitions relative to MTBE](26-2C-8.23.md) · 19 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.24. Prohibitions against sale in State of gasoline containing MTBE](26-2C-8.24.md) · 82 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.25. Rules, regulations](26-2C-8.25.md) · 27 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.26. Findings, declarations relative to regulation of fine particle emissions from diesel engines](26-2C-8.26.md) · 599 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.27. Definitions relative to regulation of fine particle emissions from diesel engines](26-2C-8.27.md) · 1,329 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.28. DEP rules, regulations](26-2C-8.28.md) · 1,181 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.29. DEP to consult when developing rules, regulations concerning diesel commercial buses](26-2C-8.29.md) · 292 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.30. Public outreach program to owners of affected vehicles, equipment](26-2C-8.30.md) · 128 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.31. Closed crankcase technology for regulated school buses](26-2C-8.31.md) · 830 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.32. Study to identify, quantify sources of fine particles in cabin of regulated school buses](26-2C-8.32.md) · 1,256 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.33. Rules and regulations relative to idling school buses, consistency with "Air Pollution Control Act (1954)."](26-2C-8.33.md) · 409 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.34. Submissions to DEP by owner of regulated vehicle, equipment](26-2C-8.34.md) · 1,732 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.35. Approval of fleet retrofit plans](26-2C-8.35.md) · 966 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.36. Anniversary date of plans, submissions required from owner](26-2C-8.36.md) · 1,101 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.37. Inapplicability relative to vehicles, equipment meeting federal standard](26-2C-8.37.md) · 82 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.38. Voluntary repowering, replacing, or rebuilding of equipment](26-2C-8.38.md) · 121 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.39. Record listing for each regulated vehicle, piece of equipment](26-2C-8.39.md) · 368 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.40. Labeling of retrofit devices](26-2C-8.40.md) · 71 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.41. Compliance forms for regulated equipment](26-2C-8.41.md) · 254 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.42. Issuance of one-page compliance forms](26-2C-8.42.md) · 667 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.43. Retaining form on vehicle, piece of equipment; record copies](26-2C-8.43.md) · 742 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.44. MVC rules, regulations relative to one-time confirmation of compliance with plans](26-2C-8.44.md) · 564 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.45. Alternative approach for reimbursement of cost for retrofit devices](26-2C-8.45.md) · 498 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.46. Joint rules, regulations relative to training](26-2C-8.46.md) · 180 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.47. Consultation when adopting rules, regulations](26-2C-8.47.md) · 92 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.48. Coordination of programs by DEP with MVC and DLPS](26-2C-8.48.md) · 90 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.49. Coordination of programs by DLPS with DEP and MVC](26-2C-8.49.md) · 64 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.50. Percentage of ultra-low sulfur diesel fuel required on-road](26-2C-8.50.md) · 369 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.51. Inapplicability relative to farm vehicles, equipment](26-2C-8.51.md) · 42 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.52. Violations, penalties](26-2C-8.52.md) · 638 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.53. "Diesel Risk Mitigation Fund"; money credited, use](26-2C-8.53.md) · 461 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.54. Allocation of moneys in fund, application for reimbursement](26-2C-8.54.md) · 234 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.55. Rules, regulations relative to filing requirements for reimbursement](26-2C-8.55.md) · 316 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.56. Denial of application for reimbursement](26-2C-8.56.md) · 194 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.57. Prohibitions relative to certain retrofitting of diesel-powered vehicles](26-2C-8.57.md) · 87 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-8.58. "Electric School Bus Program" implemented](26-2C-8.58.md) · 1,805 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-9. Department's duties relative to air pollution control; fees](26-2C-9.md) · 571 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-9.1. Interference with performance of duties; entrance to premises](26-2C-9.1.md) · 75 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-9.2. Regulation of equipment, control apparatus](26-2C-9.2.md) · 2,158 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-9.3. Findings, declarations, determinations](26-2C-9.3.md) · 213 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-9.4. Construction, etc., of air pollution control equipment during pendency of permit application](26-2C-9.4.md) · 716 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-9.5. Emission fees](26-2C-9.5.md) · 373 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-9.6. Dedication, appropriation of revenues](26-2C-9.6.md) · 195 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-9.7. Annual report on air quality](26-2C-9.7.md) · 205 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-9.8. Rules, regulations; fees](26-2C-9.8.md) · 594 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-14. Order to cease](26-2C-14.md) · 218 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-14.1. Hearing on request; final order](26-2C-14.1.md) · 189 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-16. Evidence at hearing; transcript](26-2C-16.md) · 63 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-17. Hearings before department](26-2C-17.md) · 120 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-19. Actions to prohibit and prevent violations; civil administrative penalty; civil penalty; notice of release of air contaminants; penalties; alternative dispute resolution](26-2C-19.md) · 827 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-19.1. Findings, declaration](26-2C-19.1.md) · 210 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-19.2. Entitlement to affirmative defense](26-2C-19.2.md) · 271 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-19.3. No entitlement to affirmative defense](26-2C-19.3.md) · 55 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-19.4. Construction of act](26-2C-19.4.md) · 45 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-19.5. Rules, regulations; unavailability of affirmative defense](26-2C-19.5.md) · 137 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-20. Review](26-2C-20.md) · 43 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-21. Existing remedies not impaired](26-2C-21.md) · 31 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-22. Relation of local ordinances or regulations to State law](26-2C-22.md) · 531 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-23. Functions of Department of Health not impaired](26-2C-23.md) · 45 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-24. Clean air scholarship intern program](26-2C-24.md) · 285 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-25. Graduate study program](26-2C-25.md) · 70 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-25.1. Small Business Compliance Advisory Panel](26-2C-25.1.md) · 397 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-25.2. Industry, environmental work groups](26-2C-25.2.md) · 167 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-26. Short title](26-2C-26.md) · 17 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-27. Legislative findings](26-2C-27.md) · 57 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-28. "Area" defined](26-2C-28.md) · 71 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-29. Air pollution emergency; determination](26-2C-29.md) · 263 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-30. Proclamation by Governor](26-2C-30.md) · 31 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-31. Gubernatorial order; duration](26-2C-31.md) · 92 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-32. Enforcement of orders](26-2C-32.md) · 242 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-33. Violation of order; penalty](26-2C-33.md) · 80 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-34. Liability for torts in enforcement of order](26-2C-34.md) · 46 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-35. Aggrieved persons; hearing; notice](26-2C-35.md) · 160 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-36. Stand-by orders](26-2C-36.md) · 143 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-37. Short title](26-2C-37.md) · 16 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-38. Findings, declarations relative to greenhouse gas emissions](26-2C-38.md) · 390 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-39. Definitions relative to greenhouse gas emissions](26-2C-39.md) · 143 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-40. Limit on Statewide greenhouse gas emissions mandated for 2020, 2050](26-2C-40.md) · 127 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-41. Rules, regulations for monitoring, reporting emissions](26-2C-41.md) · 419 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-42. Evaluation of policies and measures; reports](26-2C-42.md) · 470 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-43. Reports](26-2C-43.md) · 174 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-44. Designation of independent research panel to review agency reports](26-2C-44.md) · 202 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-45. Findings, declarations relative to reduction of greenhouse gas emissions](26-2C-45.md) · 504 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-46. Definitions relative to reduction of greenhouse gas emissions](26-2C-46.md) · 445 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-47. Greenhouse gas emissions allowance trading program](26-2C-47.md) · 543 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-48. Certified dispatch agreement facility eligible to purchase allowances, price](26-2C-48.md) · 319 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-49. Certification that dispatch agreement facility qualifies for purchase of allowances](26-2C-49.md) · 436 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-50. "Global Warming Solutions Fund."](26-2C-50.md) · 81 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-51. Coordination in administration of programs; use of moneys](26-2C-51.md) · 954 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-52. Guidelines, priority ranking system for allocation of funds](26-2C-52.md) · 410 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-53. Annual appropriation of moneys in fund](26-2C-53.md) · 211 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-54. Interim decision as to comparability of national program; rules, regulations; final decision; disposition of allowances](26-2C-54.md) · 407 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-55. Authority of commissioner, board president](26-2C-55.md) · 275 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-56. Action plan for ratepayer relief, certain circumstances](26-2C-56.md) · 100 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-57. Severability](26-2C-57.md) · 56 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-58. State required to join United States Climate Alliance](26-2C-58.md) · 38 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-59. 20-year time horizon for calculating global warming potential to measure global warming impact of greenhouse gases](26-2C-59.md) · 178 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-60. Definitions relative to reduction of greenhouse gas emissions](26-2C-60.md) · 204 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-61. Use of certain products prohibited](26-2C-61.md) · 787 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-63. Requirements concerning refrigerants](26-2C-63.md) · 100 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-64. Violations, enforcement and penalty](26-2C-64.md) · 39 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-65. Reports](26-2C-65.md) · 165 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-66. Construction of act](26-2C-66.md) · 34 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-67. Severability](26-2C-67.md) · 48 words · featured: Air Pollution Control Act
+- [N.J.S.A. 26:2C-68. New Jersey Fuel Cell Task Force](26-2C-68.md) · 625 words · featured: Air Pollution Control Act

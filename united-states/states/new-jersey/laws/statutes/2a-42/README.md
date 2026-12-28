@@ -1,0 +1,107 @@
+# N.J.S.A. 2A:42
+
+New Jersey Statutes, Title 2A. Administration Of Civil And Criminal Justice, chapter 42. Code id: `us-nj/statutes`. 103 sections, 19,521 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 2A:42-1. Landlord's lien for rent; amount; taking goods or chattels to satisfy](2A-42-1.md) · 213 words
+- [N.J.S.A. 2A:42-2. Levy subject to landlord's lien; time of sale; notice](2A-42-2.md) · 166 words
+- [N.J.S.A. 2A:42-3. Goods and chattels removed openly and in daytime; notice to defendant](2A-42-3.md) · 60 words
+- [N.J.S.A. 2A:42-4. Undertenant's liability for rent](2A-42-4.md) · 129 words
+- [N.J.S.A. 2A:42-5. Holding over by tenant after giving notice of quitting; double rent recoverable](2A-42-5.md) · 130 words
+- [N.J.S.A. 2A:42-6. Willful holding over by tenant after expiration of term; notice to deliver possession; penalty](2A-42-6.md) · 154 words
+- [N.J.S.A. 2A:42-6.1. Grace period for payment of rent](2A-42-6.1.md) · 77 words
+- [N.J.S.A. 2A:42-6.2. Violations; disorderly persons](2A-42-6.2.md) · 13 words
+- [N.J.S.A. 2A:42-6.3. Applicability of act](2A-42-6.3.md) · 57 words
+- [N.J.S.A. 2A:42-7. Action for possession for nonpayment of rent; service of summons](2A-42-7.md) · 94 words
+- [N.J.S.A. 2A:42-8. Judgment and execution bar to relief, except appeal](2A-42-8.md) · 84 words
+- [N.J.S.A. 2A:42-9. Dismissal on payment of rent and costs; resumption of lease](2A-42-9.md) · 112 words
+- [N.J.S.A. 2A:42-10. Rights of mortgagee; payment of rent and costs](2A-42-10.md) · 84 words
+- [N.J.S.A. 2A:42-10.1. Warrant or writ for removal; writ of possession; issuance; stays](2A-42-10.1.md) · 294 words
+- [N.J.S.A. 2A:42-10.2. Rent payments not to create new tenancy](2A-42-10.2.md) · 36 words
+- [N.J.S.A. 2A:42-10.3. Applicability](2A-42-10.3.md) · 61 words
+- [N.J.S.A. 2A:42-10.4. Repealer](2A-42-10.4.md) · 30 words
+- [N.J.S.A. 2A:42-10.5. Effective date](2A-42-10.5.md) · 8 words
+- [N.J.S.A. 2A:42-10.6. Judge to use sound discretion in issuing warrants or writs for removal or writs of possession; stay of issuance; limitation](2A-42-10.6.md) · 295 words
+- [N.J.S.A. 2A:42-10.7. Rent payments not to create new tenancy](2A-42-10.7.md) · 36 words
+- [N.J.S.A. 2A:42-10.8. Applicability](2A-42-10.8.md) · 50 words
+- [N.J.S.A. 2A:42-10.9. Effective date](2A-42-10.9.md) · 6 words
+- [N.J.S.A. 2A:42-10.10. Reprisal as unlawful grounds for civil action for re-entry; action for damages or other appropriate relief by tenant](2A-42-10.10.md) · 324 words
+- [N.J.S.A. 2A:42-10.11. Grounds for judgment for tenant in unlawful action for possession by landlord](2A-42-10.11.md) · 84 words
+- [N.J.S.A. 2A:42-10.12. Rebuttable presumption; notice to quit or alteration of tenancy as reprisal](2A-42-10.12.md) · 261 words
+- [N.J.S.A. 2A:42-10.13. Application of act to rental premises for dwelling purposes](2A-42-10.13.md) · 37 words
+- [N.J.S.A. 2A:42-10.14. Severability](2A-42-10.14.md) · 83 words
+- [N.J.S.A. 2A:42-10.15. Short title](2A-42-10.15.md) · 15 words
+- [N.J.S.A. 2A:42-10.16. Warrant for possession; execution](2A-42-10.16.md) · 542 words
+- [N.J.S.A. 2A:42-10.16a. Three-day period for tenant to submit rent payment](2A-42-10.16a.md) · 253 words
+- [N.J.S.A. 2A:42-10.17. Warrant for removal; disorderly or destructive residential seasonal tenant](2A-42-10.17.md) · 172 words
+- [N.J.S.A. 2A:42-11. Action for rent](2A-42-11.md) · 36 words
+- [N.J.S.A. 2A:42-12. Death of tenant for life; remedy for recovery of rent](2A-42-12.md) · 107 words
+- [N.J.S.A. 2A:42-13. Action for use and occupation; parol agreement for rent](2A-42-13.md) · 77 words
+- [N.J.S.A. 2A:42-74. Legislative findings](2A-42-74.md) · 132 words
+- [N.J.S.A. 2A:42-75. Definitions](2A-42-75.md) · 279 words
+- [N.J.S.A. 2A:42-76. Promulgation of state housing code; scope of standards](2A-42-76.md) · 68 words
+- [N.J.S.A. 2A:42-77. Authority to adopt ordinance regulating rents and possession of space in substandard multiple dwellings; provisions](2A-42-77.md) · 688 words
+- [N.J.S.A. 2A:42-78. Registration of owners and management of multiple dwellings](2A-42-78.md) · 72 words
+- [N.J.S.A. 2A:42-84.1. Definitions](2A-42-84.1.md) · 269 words
+- [N.J.S.A. 2A:42-84.2. Applicability of municipal rent control ordinances](2A-42-84.2.md) · 127 words
+- [N.J.S.A. 2A:42-84.3. Notice of exemption to tenants](2A-42-84.3.md) · 106 words
+- [N.J.S.A. 2A:42-84.4. Filing of owner's claim of exemption](2A-42-84.4.md) · 163 words
+- [N.J.S.A. 2A:42-84.5. Exemptions from rent control, leveling, stabilization; legislative intent](2A-42-84.5.md) · 480 words
+- [N.J.S.A. 2A:42-84.6. Construction of multiple dwellings encouraged](2A-42-84.6.md) · 169 words
+- [N.J.S.A. 2A:42-85. Findings](2A-42-85.md) · 149 words
+- [N.J.S.A. 2A:42-86. Definitions](2A-42-86.md) · 317 words
+- [N.J.S.A. 2A:42-87. Deposit of rents into court](2A-42-87.md) · 172 words
+- [N.J.S.A. 2A:42-88. Grounds for action](2A-42-88.md) · 313 words
+- [N.J.S.A. 2A:42-89. Institution of action; service and notice of petition](2A-42-89.md) · 68 words
+- [N.J.S.A. 2A:42-90. Contents of petition](2A-42-90.md) · 307 words
+- [N.J.S.A. 2A:42-91. Defenses to action](2A-42-91.md) · 112 words
+- [N.J.S.A. 2A:42-92. Judgment; service upon nonpetitioning tenants; deposit of rents with clerk of court](2A-42-92.md) · 515 words
+- [N.J.S.A. 2A:42-93. Order permitting performance of work in lieu of judgment; security; failure to exercise due diligence; hearing; judgment; appointment of administrator; powers](2A-42-93.md) · 565 words
+- [N.J.S.A. 2A:42-94. Accounts of receipts and expenditures; presentation or settlement; notice](2A-42-94.md) · 120 words
+- [N.J.S.A. 2A:42-95. Compensation of administrator; bond](2A-42-95.md) · 61 words
+- [N.J.S.A. 2A:42-96. Waiver of provisions of act](2A-42-96.md) · 38 words
+- [N.J.S.A. 2A:42-103. Definitions](2A-42-103.md) · 374 words
+- [N.J.S.A. 2A:42-104. Resident of senior citizen housing project permitted to have domesticated animal](2A-42-104.md) · 35 words
+- [N.J.S.A. 2A:42-105. Arbitrary refusal to renew lease; penalty](2A-42-105.md) · 193 words
+- [N.J.S.A. 2A:42-106. Landlord immunity](2A-42-106.md) · 75 words
+- [N.J.S.A. 2A:42-107. Allowable circumstances for refusal to renew lease](2A-42-107.md) · 219 words
+- [N.J.S.A. 2A:42-108. Guard dog](2A-42-108.md) · 21 words
+- [N.J.S.A. 2A:42-109. Rights of person with disabilities](2A-42-109.md) · 41 words
+- [N.J.S.A. 2A:42-110. Removal of continuing nuisance](2A-42-110.md) · 128 words
+- [N.J.S.A. 2A:42-111. Rules, regulations](2A-42-111.md) · 151 words
+- [N.J.S.A. 2A:42-112. Rights of municipality not limited](2A-42-112.md) · 28 words
+- [N.J.S.A. 2A:42-113. Definitions; disclosure statements to senior citizen housing residents](2A-42-113.md) · 551 words
+- [N.J.S.A. 2A:42-114. Short title](2A-42-114.md) · 18 words
+- [N.J.S.A. 2A:42-115. Findings, declarations relative to multifamily housing](2A-42-115.md) · 341 words
+- [N.J.S.A. 2A:42-116. Definitions relative to multifamily housing](2A-42-116.md) · 355 words
+- [N.J.S.A. 2A:42-117. Action to appoint receiver](2A-42-117.md) · 341 words
+- [N.J.S.A. 2A:42-118. Contents of complaint](2A-42-118.md) · 132 words
+- [N.J.S.A. 2A:42-119. Serving of complaint](2A-42-119.md) · 189 words
+- [N.J.S.A. 2A:42-120. Receipt of notice, determination of ownership](2A-42-120.md) · 142 words
+- [N.J.S.A. 2A:42-121. Action of court relative to complaint](2A-42-121.md) · 81 words
+- [N.J.S.A. 2A:42-122. Opposition of owner to relief sought in complaint](2A-42-122.md) · 210 words
+- [N.J.S.A. 2A:42-123. Appointment of receiver, other relief](2A-42-123.md) · 473 words
+- [N.J.S.A. 2A:42-124. Denial of rights, remedies afforded lien, mortgage holders](2A-42-124.md) · 100 words
+- [N.J.S.A. 2A:42-125. Submission of plan by receiver](2A-42-125.md) · 344 words
+- [N.J.S.A. 2A:42-126. Bond, surety, insurance posted by receiver, removal of receiver](2A-42-126.md) · 166 words
+- [N.J.S.A. 2A:42-127. Filing, continuation of foreclosure unaffected](2A-42-127.md) · 133 words
+- [N.J.S.A. 2A:42-128. Powers, duties of receiver](2A-42-128.md) · 434 words
+- [N.J.S.A. 2A:42-129. Responsibilities of receiver in possession of the building](2A-42-129.md) · 367 words
+- [N.J.S.A. 2A:42-130. Receiver may borrow money, incur indebtedness](2A-42-130.md) · 298 words
+- [N.J.S.A. 2A:42-131. Receiver entitled to necessary expenses, reasonable fee](2A-42-131.md) · 236 words
+- [N.J.S.A. 2A:42-132. Release of outstanding municipal liens](2A-42-132.md) · 102 words
+- [N.J.S.A. 2A:42-133. Order for sale of building](2A-42-133.md) · 101 words
+- [N.J.S.A. 2A:42-134. Manner in which building sold, alternatives](2A-42-134.md) · 208 words
+- [N.J.S.A. 2A:42-135. Dismissal of receiver's application to sell property](2A-42-135.md) · 143 words
+- [N.J.S.A. 2A:42-136. Sale of property](2A-42-136.md) · 272 words
+- [N.J.S.A. 2A:42-137. Petition for termination of receivership by owner](2A-42-137.md) · 109 words
+- [N.J.S.A. 2A:42-138. Granting of owner's petition](2A-42-138.md) · 619 words
+- [N.J.S.A. 2A:42-139. Conditions for reinstatement of owner's rights](2A-42-139.md) · 198 words
+- [N.J.S.A. 2A:42-140. Termination of receivership](2A-42-140.md) · 523 words
+- [N.J.S.A. 2A:42-141. Preservation Loan Revolving Fund to make grants, loans to receivers](2A-42-141.md) · 403 words
+- [N.J.S.A. 2A:42-142. Rules, regulations](2A-42-142.md) · 216 words
+- [N.J.S.A. 2A:42-143. Procedures for collection of emergency contact information for senior citizen occupants; violations, penalties; definitions](2A-42-143.md) · 411 words
+- [N.J.S.A. 2A:42-144. Definitions](2A-42-144.md) · 168 words
+- [N.J.S.A. 2A:42-145. Confidentiality, unavailability to public](2A-42-145.md) · 15 words
+- [N.J.S.A. 2A:42-146. Actions to ensure records kept confidential, unavailable to public](2A-42-146.md) · 131 words
+- [N.J.S.A. 2A:42-147. Evaluation of prospective tenant](2A-42-147.md) · 103 words
+- [N.J.S.A. 2A:42-148. Violations, penalties](2A-42-148.md) · 153 words

@@ -1,0 +1,85 @@
+# N.J.S.A. 18A:62
+
+New Jersey Statutes, Title 18A. Education, chapter 62. Code id: `us-nj/statutes`. 81 sections, 12,743 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:62-1. Public institutions of higher education](18A-62-1.md) · 35 words
+- [N.J.S.A. 18A:62-1.1. Voter registration at public institutions of higher education](18A-62-1.1.md) · 309 words
+- [N.J.S.A. 18A:62-1.2. Public institutions of higher education to include information about food assistance upon offer of admission, semester registration](18A-62-1.2.md) · 56 words
+- [N.J.S.A. 18A:62-2. Disbursements to denominational schools prohibited](18A-62-2.md) · 43 words
+- [N.J.S.A. 18A:62-3. Enrollment of senior citizens in tuition-free courses in State institutions of higher education](18A-62-3.md) · 76 words
+- [N.J.S.A. 18A:62-4. Residency requirement](18A-62-4.md) · 121 words
+- [N.J.S.A. 18A:62-4.1. Resident tuition for military personnel, dependents](18A-62-4.1.md) · 99 words
+- [N.J.S.A. 18A:62-4.1a. Short title](18A-62-4.1a.md) · 21 words
+- [N.J.S.A. 18A:62-4.1b. Definitions relative to the "NJTEAM Act."](18A-62-4.1b.md) · 187 words
+- [N.J.S.A. 18A:62-4.2. Options for student at public institution of higher education unable to complete course due to military service](18A-62-4.2.md) · 636 words
+- [N.J.S.A. 18A:62-4.3. Student at public institution of higher education, re-enrollment right, refund of fees if called to active duty for certain military operations](18A-62-4.3.md) · 199 words
+- [N.J.S.A. 18A:62-4.3a. Short title](18A-62-4.3a.md) · 16 words
+- [N.J.S.A. 18A:62-4.3b. Definitions relative to veterans given priority course registration to attend college](18A-62-4.3b.md) · 137 words
+- [N.J.S.A. 18A:62-4.3c. Definitions; certain institutions to establish policies, procedures](18A-62-4.3c.md) · 199 words
+- [N.J.S.A. 18A:62-4.3d. Readmission, higher education, uniformed service](18A-62-4.3d.md) · 127 words
+- [N.J.S.A. 18A:62-4.4. Certain students to qualify for in-State tuition at public institutions of higher education](18A-62-4.4.md) · 205 words
+- [N.J.S.A. 18A:62-4.5. Eligibility for resident undergraduate tuition rate](18A-62-4.5.md) · 206 words
+- [N.J.S.A. 18A:62-4.6. Certain students qualified for in-State tuition at public institutions of higher education](18A-62-4.6.md) · 81 words
+- [N.J.S.A. 18A:62-5. Violence and hazing; monitor of incidence; uniform record-keeping system](18A-62-5.md) · 68 words
+- [N.J.S.A. 18A:62-6. Report by employee; filing; forwarding of report and action taken to state department of higher education](18A-62-6.md) · 97 words
+- [N.J.S.A. 18A:62-7. Annual report](18A-62-7.md) · 52 words
+- [N.J.S.A. 18A:62-15. Institutions of higher education to offer health insurance coverage; rules, regulations](18A-62-15.md) · 73 words
+- [N.J.S.A. 18A:62-15.1. Meningococcal disease immunizations for certain students](18A-62-15.1.md) · 233 words
+- [N.J.S.A. 18A:62-15.2. Exemption from vaccination](18A-62-15.2.md) · 228 words
+- [N.J.S.A. 18A:62-16. Findings, declarations](18A-62-16.md) · 129 words
+- [N.J.S.A. 18A:62-17. Establishment of literacy tutoring program](18A-62-17.md) · 32 words
+- [N.J.S.A. 18A:62-18. Joint sponsorship of literacy tutoring program](18A-62-18.md) · 59 words
+- [N.J.S.A. 18A:62-19. Substitution of elective course](18A-62-19.md) · 39 words
+- [N.J.S.A. 18A:62-20. Completion of required number of credit hours](18A-62-20.md) · 38 words
+- [N.J.S.A. 18A:62-21. Review of guidelines, procedures](18A-62-21.md) · 42 words
+- [N.J.S.A. 18A:62-22. Student tuition, fees, certain; collection method, "optional fee" defined](18A-62-22.md) · 196 words
+- [N.J.S.A. 18A:62-23. "Initial Active Duty Training" defined](18A-62-23.md) · 43 words
+- [N.J.S.A. 18A:62-24. Tuition benefits for members of New Jersey National Guard; State payment](18A-62-24.md) · 471 words
+- [N.J.S.A. 18A:62-24.1. Nonresident tuition rate for NJ National Guard members prohibited](18A-62-24.1.md) · 43 words
+- [N.J.S.A. 18A:62-25. Eligibility of child, surviving spouse of certain members of New Jersey National Guard for tuition benefits](18A-62-25.md) · 235 words
+- [N.J.S.A. 18A:62-25.1. Nonresident tuition for certain survivors of members of NJ National Guard prohibited](18A-62-25.1.md) · 52 words
+- [N.J.S.A. 18A:62-26. Notice of availability of grants, scholarships](18A-62-26.md) · 46 words
+- [N.J.S.A. 18A:62-27. Other fees payable](18A-62-27.md) · 48 words
+- [N.J.S.A. 18A:62-28. Rules, regulations](18A-62-28.md) · 33 words
+- [N.J.S.A. 18A:62-29. Short title](18A-62-29.md) · 17 words
+- [N.J.S.A. 18A:62-30. Findings, declarations relative to higher education finance](18A-62-30.md) · 74 words
+- [N.J.S.A. 18A:62-31. Definitions relative to higher education finance](18A-62-31.md) · 308 words
+- [N.J.S.A. 18A:62-32. "Higher Education Incentive Endowment Fund"](18A-62-32.md) · 98 words
+- [N.J.S.A. 18A:62-33. State matching funds for endowment contributions to four-year public institutions](18A-62-33.md) · 323 words
+- [N.J.S.A. 18A:62-34. State matching funds for endowment contributions to two-year public institutions](18A-62-34.md) · 692 words
+- [N.J.S.A. 18A:62-35. State matching funds for endowment contributions to four-year independent institutions](18A-62-35.md) · 272 words
+- [N.J.S.A. 18A:62-36. "Higher Education Incentive Grant Fund"](18A-62-36.md) · 97 words
+- [N.J.S.A. 18A:62-37. State matching funds for donations to four-year public institutions](18A-62-37.md) · 297 words
+- [N.J.S.A. 18A:62-38. State matching funds for donations to two-year public institutions](18A-62-38.md) · 639 words
+- [N.J.S.A. 18A:62-39. State matching funds for donations to four-year independent institutions](18A-62-39.md) · 269 words
+- [N.J.S.A. 18A:62-40. Ineligibility for receipt of State matching funds; use of matching funds](18A-62-40.md) · 236 words
+- [N.J.S.A. 18A:62-41. Documents included with application for State matching funds; information required](18A-62-41.md) · 130 words
+- [N.J.S.A. 18A:62-42. Funds administered separately](18A-62-42.md) · 97 words
+- [N.J.S.A. 18A:62-43. Rules, regulations](18A-62-43.md) · 29 words
+- [N.J.S.A. 18A:62-44. Reasonable substitution of certain courses for certain disabled college students](18A-62-44.md) · 187 words
+- [N.J.S.A. 18A:62-45. Provision of organ donation information at institutions of higher education](18A-62-45.md) · 285 words
+- [N.J.S.A. 18A:62-46. Transfer of academic credits from county colleges](18A-62-46.md) · 382 words
+- [N.J.S.A. 18A:62-46.1. Collective Statewide reverse transfer agreement](18A-62-46.1.md) · 309 words
+- [N.J.S.A. 18A:62-47. Adoption of policies, procedures regarding certain transfers](18A-62-47.md) · 114 words
+- [N.J.S.A. 18A:62-48. Independent institutions may enter into agreement](18A-62-48.md) · 17 words
+- [N.J.S.A. 18A:62-49. Annual report to Governor, Legislature](18A-62-49.md) · 84 words
+- [N.J.S.A. 18A:62-50. Cooperation considered relative to annual appropriation](18A-62-50.md) · 37 words
+- [N.J.S.A. 18A:62-51. Construction of act as to standards and procedures for admission](18A-62-51.md) · 31 words
+- [N.J.S.A. 18A:62-52. Website to provide information on educational benefits for veterans](18A-62-52.md) · 55 words
+- [N.J.S.A. 18A:62-53. Definitions relative to certain credit card solicitations](18A-62-53.md) · 164 words
+- [N.J.S.A. 18A:62-54. Direct merchandizing of credit cards to students, certain circumstances; prohibited](18A-62-54.md) · 40 words
+- [N.J.S.A. 18A:62-55. Collection of certain demographic information](18A-62-55.md) · 99 words
+- [N.J.S.A. 18A:62-56. Number of credits required for baccalaureate degree; exceptions](18A-62-56.md) · 293 words
+- [N.J.S.A. 18A:62-57. Associate degree, number of credits required; exceptions](18A-62-57.md) · 289 words
+- [N.J.S.A. 18A:62-58. Approval of additional exceptions](18A-62-58.md) · 44 words
+- [N.J.S.A. 18A:62-59. Report](18A-62-59.md) · 58 words
+- [N.J.S.A. 18A:62-60. Short title](18A-62-60.md) · 15 words
+- [N.J.S.A. 18A:62-61. Hunger-Free Campus Grant Program](18A-62-61.md) · 103 words
+- [N.J.S.A. 18A:62-62. Conditions for designation](18A-62-62.md) · 248 words
+- [N.J.S.A. 18A:62-63. Allocation of grant funding](18A-62-63.md) · 68 words
+- [N.J.S.A. 18A:62-63.1. Food waste reduction program at public institutions of higher education](18A-62-63.1.md) · 127 words
+- [N.J.S.A. 18A:62-64. Award of college credit for course at county fire academy](18A-62-64.md) · 149 words
+- [N.J.S.A. 18A:62-65. Definitions relative to institutional financial aid](18A-62-65.md) · 98 words
+- [N.J.S.A. 18A:62-66. Reduction of student's institutional financial aid; reasons](18A-62-66.md) · 185 words
+- [N.J.S.A. 18A:62-67. Definitions relative to student's right to freedom of speech and press](18A-62-67.md) · 384 words
+- [N.J.S.A. 18A:62-68. Public institution, higher education, governing board, permit, use, building, facility, visitorial power, New Jersey Educational Facilities Authority](18A-62-68.md) · 290 words

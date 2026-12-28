@@ -1,0 +1,147 @@
+# N.J.S.A. 30:6D
+
+New Jersey Statutes, Title 30. Institutions And Agencies, chapter 6D. Code id: `us-nj/statutes`. 143 sections, 28,054 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 30:6D-1. Short title](30-6D-1.md) · 15 words
+- [N.J.S.A. 30:6D-2. Legislative findings and declarations](30-6D-2.md) · 95 words
+- [N.J.S.A. 30:6D-3. Additional definitions](30-6D-3.md) · 302 words
+- [N.J.S.A. 30:6D-4. Rights unaffected by admission, residence, receipt of services](30-6D-4.md) · 174 words
+- [N.J.S.A. 30:6D-5. Rights of persons receiving services for persons with developmental disability at facility](30-6D-5.md) · 928 words
+- [N.J.S.A. 30:6D-5a. Use of audio recording device by certain persons with developmental disabilities](30-6D-5a.md) · 97 words
+- [N.J.S.A. 30:6D-5b. Use of medical cannabis for certain patients with developmental disabilities](30-6D-5b.md) · 293 words
+- [N.J.S.A. 30:6D-5.1. Short title](30-6D-5.1.md) · 13 words
+- [N.J.S.A. 30:6D-5.2. Definitions relative to staff working with persons with developmental disabilities, traumatic brain injury](30-6D-5.2.md) · 188 words
+- [N.J.S.A. 30:6D-5.3. Responsibilities of staff at facility for persons with developmental disabilities, traumatic brain injury](30-6D-5.3.md) · 198 words
+- [N.J.S.A. 30:6D-5.4. Violations, penalties](30-6D-5.4.md) · 136 words
+- [N.J.S.A. 30:6D-5.5. Record of violations](30-6D-5.5.md) · 56 words
+- [N.J.S.A. 30:6D-5.6. Rules, regulations](30-6D-5.6.md) · 30 words
+- [N.J.S.A. 30:6D-5.7. Findings, declarations relative to individuals with developmental disabilities](30-6D-5.7.md) · 378 words
+- [N.J.S.A. 30:6D-5.8. Definitions relative to individuals with developmental disabilities](30-6D-5.8.md) · 422 words
+- [N.J.S.A. 30:6D-5.9. Rules concerning licensed community care residence](30-6D-5.9.md) · 341 words
+- [N.J.S.A. 30:6D-5.10. Compliance by licensee required](30-6D-5.10.md) · 655 words
+- [N.J.S.A. 30:6D-5.11. Provisional license](30-6D-5.11.md) · 133 words
+- [N.J.S.A. 30:6D-5.12. Provision of written report by case manager](30-6D-5.12.md) · 247 words
+- [N.J.S.A. 30:6D-5.13. Visit by supervisor of case manager](30-6D-5.13.md) · 594 words
+- [N.J.S.A. 30:6D-5.14. Notice to licensee](30-6D-5.14.md) · 68 words
+- [N.J.S.A. 30:6D-5.15. Compilation of data by Special Response Unit](30-6D-5.15.md) · 235 words
+- [N.J.S.A. 30:6D-5.16. Submission of report by provider of day program](30-6D-5.16.md) · 462 words
+- [N.J.S.A. 30:6D-5.17. Power to take individual into protective custody](30-6D-5.17.md) · 258 words
+- [N.J.S.A. 30:6D-5.18. Certain information omitted from habilitation plan](30-6D-5.18.md) · 327 words
+- [N.J.S.A. 30:6D-5.19. Rules, regulations](30-6D-5.19.md) · 30 words
+- [N.J.S.A. 30:6D-6. Employment and promotion of developmentally disabled by agency or institution providing services](30-6D-6.md) · 35 words
+- [N.J.S.A. 30:6D-7. Habeas corpus; enforcement of rights](30-6D-7.md) · 87 words
+- [N.J.S.A. 30:6D-8. Rights, obligations and prohibitions; notice; oral explanation; posting](30-6D-8.md) · 123 words
+- [N.J.S.A. 30:6D-9. Services by facilities; maximization of developmental potential](30-6D-9.md) · 79 words
+- [N.J.S.A. 30:6D-9.1. Definitions relative to community-based residential programs](30-6D-9.1.md) · 508 words
+- [N.J.S.A. 30:6D-9.2. Site visits and evaluations of every community-based residential program facility](30-6D-9.2.md) · 231 words
+- [N.J.S.A. 30:6D-9.3. Provision of notification of injuries of developmentally disabled individual; specification](30-6D-9.3.md) · 300 words
+- [N.J.S.A. 30:6D-9.4. Verification of the level of severity of the injury, incident](30-6D-9.4.md) · 109 words
+- [N.J.S.A. 30:6D-9.5. Drug testing for direct care staff applicants and employees](30-6D-9.5.md) · 574 words
+- [N.J.S.A. 30:6D-9.6. Meetings with parents and guardians of developmentally disabled residents; request for contact information](30-6D-9.6.md) · 206 words
+- [N.J.S.A. 30:6D-9.7. Department of Human Services website posting of the law](30-6D-9.7.md) · 19 words
+- [N.J.S.A. 30:6D-9.8. Rules, regulations](30-6D-9.8.md) · 30 words
+- [N.J.S.A. 30:6D-10. Individualized habilitation plan; development; revision](30-6D-10.md) · 129 words
+- [N.J.S.A. 30:6D-11. Individualized habilitation plan; contents](30-6D-11.md) · 160 words
+- [N.J.S.A. 30:6D-12. Annual review](30-6D-12.md) · 46 words
+- [N.J.S.A. 30:6D-12.1. Short title](30-6D-12.1.md) · 23 words
+- [N.J.S.A. 30:6D-12.2. Findings, declarations relative to self-directed support services for persons with developmental disabilities](30-6D-12.2.md) · 144 words
+- [N.J.S.A. 30:6D-12.3. Definitions relative to self-directed support services for persons with developmental disabilities](30-6D-12.3.md) · 194 words
+- [N.J.S.A. 30:6D-12.4. Responsibilities of the commissioner](30-6D-12.4.md) · 149 words
+- [N.J.S.A. 30:6D-12.5. Rights applicable to persons receiving self-directed support services](30-6D-12.5.md) · 69 words
+- [N.J.S.A. 30:6D-12.6. Development, expansion of self-directed support services](30-6D-12.6.md) · 126 words
+- [N.J.S.A. 30:6D-13. Legislative findings](30-6D-13.md) · 128 words
+- [N.J.S.A. 30:6D-14. Definitions](30-6D-14.md) · 166 words
+- [N.J.S.A. 30:6D-15. Persons to whom act applicable](30-6D-15.md) · 65 words
+- [N.J.S.A. 30:6D-16. Individual habilitation plans; preparation; conditions of transfer; review of plan](30-6D-16.md) · 265 words
+- [N.J.S.A. 30:6D-17. Residents of community residential facility; rights; enforcement](30-6D-17.md) · 112 words
+- [N.J.S.A. 30:6D-18. Requirements for geographic location of site of transfer](30-6D-18.md) · 57 words
+- [N.J.S.A. 30:6D-19. Requirements for staff of community residential facility](30-6D-19.md) · 55 words
+- [N.J.S.A. 30:6D-20. Monthly visit by case manager](30-6D-20.md) · 35 words
+- [N.J.S.A. 30:6D-21. Transfer only if consistent with best interests of developmentally disabled person; failure to adjust; transfer](30-6D-21.md) · 58 words
+- [N.J.S.A. 30:6D-21.1. Transfers not mandatory](30-6D-21.1.md) · 60 words
+- [N.J.S.A. 30:6D-21.2. Inapplicability of C.30:6D-21.1](30-6D-21.2.md) · 384 words
+- [N.J.S.A. 30:6D-21.3. Certain obligations unaffected](30-6D-21.3.md) · 26 words
+- [N.J.S.A. 30:6D-22. Rules and regulations](30-6D-22.md) · 21 words
+- [N.J.S.A. 30:6D-23. Short title](30-6D-23.md) · 16 words
+- [N.J.S.A. 30:6D-24. Division of developmental disabilities established](30-6D-24.md) · 15 words
+- [N.J.S.A. 30:6D-25. "Developmental Disabilities Act" definitions](30-6D-25.md) · 298 words
+- [N.J.S.A. 30:6D-26. Director; employees](30-6D-26.md) · 122 words
+- [N.J.S.A. 30:6D-27. Duties of director](30-6D-27.md) · 280 words
+- [N.J.S.A. 30:6D-27.1. Division of Development Disabilities administrators, duties](30-6D-27.1.md) · 650 words
+- [N.J.S.A. 30:6D-27.2. Availability of applications for services and supports in multiple languages for persons with developmental disabilities from Department of Human Services](30-6D-27.2.md) · 89 words
+- [N.J.S.A. 30:6D-27.3. Service accessibility through cultural competency and language access](30-6D-27.3.md) · 38 words
+- [N.J.S.A. 30:6D-27.4. Definitions relative to public emergency response plans](30-6D-27.4.md) · 475 words
+- [N.J.S.A. 30:6D-28. Transfers](30-6D-28.md) · 132 words
+- [N.J.S.A. 30:6D-29. References to Division of Mental Retardation](30-6D-29.md) · 59 words
+- [N.J.S.A. 30:6D-30. Eligibility continued](30-6D-30.md) · 36 words
+- [N.J.S.A. 30:6D-31. Disability after age 22](30-6D-31.md) · 54 words
+- [N.J.S.A. 30:6D-32. Rules, regulations](30-6D-32.md) · 32 words
+- [N.J.S.A. 30:6D-32.1. Findings, declarations relative to community care residential providers](30-6D-32.1.md) · 225 words
+- [N.J.S.A. 30:6D-32.2. Agreement between community care residential providers and State](30-6D-32.2.md) · 373 words
+- [N.J.S.A. 30:6D-32.3. Construction of act](30-6D-32.3.md) · 183 words
+- [N.J.S.A. 30:6D-32.4. Authority of DHS intact](30-6D-32.4.md) · 45 words
+- [N.J.S.A. 30:6D-32.5. Construction of act](30-6D-32.5.md) · 143 words
+- [N.J.S.A. 30:6D-32.6. Findings, declarations relative to services for persons with developmental disabilities](30-6D-32.6.md) · 309 words
+- [N.J.S.A. 30:6D-32.7. Definitions relative to services for persons with developmental disabilities](30-6D-32.7.md) · 64 words
+- [N.J.S.A. 30:6D-32.8. Collection of information, maintenance of database](30-6D-32.8.md) · 226 words
+- [N.J.S.A. 30:6D-32.9. Annual notification to persons receiving services](30-6D-32.9.md) · 164 words
+- [N.J.S.A. 30:6D-32.10. Annual publication of report; contents](30-6D-32.10.md) · 501 words
+- [N.J.S.A. 30:6D-32.11. Report to Governor, Legislature](30-6D-32.11.md) · 58 words
+- [N.J.S.A. 30:6D-32.12. Rules, regulations](30-6D-32.12.md) · 34 words
+- [N.J.S.A. 30:6D-33. Short title](30-6D-33.md) · 15 words
+- [N.J.S.A. 30:6D-34. Findings, declarations](30-6D-34.md) · 320 words
+- [N.J.S.A. 30:6D-35. Definitions](30-6D-35.md) · 157 words
+- [N.J.S.A. 30:6D-36. Family Support System](30-6D-36.md) · 249 words
+- [N.J.S.A. 30:6D-37. Administration of system](30-6D-37.md) · 195 words
+- [N.J.S.A. 30:6D-38. Family support planning councils](30-6D-38.md) · 136 words
+- [N.J.S.A. 30:6D-39. Allocation of monies, existing rights, entitlements, services not supplanted](30-6D-39.md) · 83 words
+- [N.J.S.A. 30:6D-40. Services considered State benefit](30-6D-40.md) · 44 words
+- [N.J.S.A. 30:6D-41. Rules, regulations](30-6D-41.md) · 40 words
+- [N.J.S.A. 30:6D-42. Preparation, submission of plan to eliminate waiting list](30-6D-42.md) · 180 words
+- [N.J.S.A. 30:6D-42.1. Federal Medicaid waivers for persons with developmental disabilities; application, determination](30-6D-42.1.md) · 183 words
+- [N.J.S.A. 30:6D-42.2. Report issued upon approval of waiver; contents, public hearing](30-6D-42.2.md) · 385 words
+- [N.J.S.A. 30:6D-43. Short title](30-6D-43.md) · 22 words
+- [N.J.S.A. 30:6D-44. Findings, declarations relative to assessment on intermediate care facilities](30-6D-44.md) · 86 words
+- [N.J.S.A. 30:6D-45. Definitions relative to assessment on immediate care facilities](30-6D-45.md) · 91 words
+- [N.J.S.A. 30:6D-46. Payment of annual assessment](30-6D-46.md) · 255 words
+- [N.J.S.A. 30:6D-47. Submission of gross revenue reports](30-6D-47.md) · 45 words
+- [N.J.S.A. 30:6D-48. Failure to pay assessment; penalty](30-6D-48.md) · 77 words
+- [N.J.S.A. 30:6D-49. Set-off of reimbursement payment](30-6D-49.md) · 195 words
+- [N.J.S.A. 30:6D-50. Assessment considered allowable cost for Medicaid reimbursement](30-6D-50.md) · 22 words
+- [N.J.S.A. 30:6D-51. Division of Development Disabilities Community Placement and Services Fund](30-6D-51.md) · 124 words
+- [N.J.S.A. 30:6D-52. Portions of act severable](30-6D-52.md) · 71 words
+- [N.J.S.A. 30:6D-53. Nullification](30-6D-53.md) · 27 words
+- [N.J.S.A. 30:6D-54. Imposition of health care related fee, assessment, tax prohibited](30-6D-54.md) · 71 words
+- [N.J.S.A. 30:6D-55. Rules, regulations](30-6D-55.md) · 109 words
+- [N.J.S.A. 30:6D-56. Short title](30-6D-56.md) · 18 words
+- [N.J.S.A. 30:6D-57. Findings, declarations relative to autism](30-6D-57.md) · 586 words
+- [N.J.S.A. 30:6D-58. Definitions relative to autism](30-6D-58.md) · 51 words
+- [N.J.S.A. 30:6D-58.1. References to Council](30-6D-58.1.md) · 47 words
+- [N.J.S.A. 30:6D-59. "Governor's Council for Medical Research and Treatment of Autism](30-6D-59.md) · 471 words
+- [N.J.S.A. 30:6D-60. Center of Excellence for Autism](30-6D-60.md) · 355 words
+- [N.J.S.A. 30:6D-61. Duties of council, director](30-6D-61.md) · 335 words
+- [N.J.S.A. 30:6D-62. Authorizations for appropriations for purposes of the act](30-6D-62.md) · 55 words
+- [N.J.S.A. 30:6D-62.1. Annual appropriation to Governor's Council for Medical Research and Treatment of Autism](30-6D-62.1.md) · 45 words
+- [N.J.S.A. 30:6D-62.2. "Autism Medical Research and Treatment Fund" established](30-6D-62.2.md) · 182 words
+- [N.J.S.A. 30:6D-62.3. Findings, declarations relative to Asperger's Syndrome](30-6D-62.3.md) · 299 words
+- [N.J.S.A. 30:6D-62.4. Asperger's Syndrome Pilot Initiative established in DHS](30-6D-62.4.md) · 227 words
+- [N.J.S.A. 30:6D-63. Definitions relative to criminal history background checks for community agency employees](30-6D-63.md) · 344 words
+- [N.J.S.A. 30:6D-64. Contract with community agency](30-6D-64.md) · 1,368 words
+- [N.J.S.A. 30:6D-65. Authorization to exchange data](30-6D-65.md) · 272 words
+- [N.J.S.A. 30:6D-66. Written notice to applicant, employer of record information](30-6D-66.md) · 89 words
+- [N.J.S.A. 30:6D-67. Petition for hearing](30-6D-67.md) · 26 words
+- [N.J.S.A. 30:6D-68. Maintenance of information](30-6D-68.md) · 32 words
+- [N.J.S.A. 30:6D-69. Initiation of background check](30-6D-69.md) · 65 words
+- [N.J.S.A. 30:6D-70. Report to Governor, Legislature](30-6D-70.md) · 72 words
+- [N.J.S.A. 30:6D-71. Rules, regulations](30-6D-71.md) · 28 words
+- [N.J.S.A. 30:6D-72. Assumption of cost of background checks](30-6D-72.md) · 25 words
+- [N.J.S.A. 30:6D-73. Findings, declarations relative to individuals with developmental disabilities](30-6D-73.md) · 160 words
+- [N.J.S.A. 30:6D-74. Definitions relative to individuals with developmental disabilities](30-6D-74.md) · 671 words
+- [N.J.S.A. 30:6D-75. Report of abuse required](30-6D-75.md) · 705 words
+- [N.J.S.A. 30:6D-76. Actions by department after receiving reports](30-6D-76.md) · 1,137 words
+- [N.J.S.A. 30:6D-77. Central Registry of Offenders Against Individuals with Developmental Disabilities](30-6D-77.md) · 599 words
+- [N.J.S.A. 30:6D-78. Records of report deemed confidential; exceptions](30-6D-78.md) · 227 words
+- [N.J.S.A. 30:6D-79. Emergency telephone service](30-6D-79.md) · 35 words
+- [N.J.S.A. 30:6D-80. Immunity from liability, discrimination](30-6D-80.md) · 183 words
+- [N.J.S.A. 30:6D-81. Report to Governor, Legislature](30-6D-81.md) · 62 words
+- [N.J.S.A. 30:6D-82. Rules, regulations, reporting procedures](30-6D-82.md) · 32 words

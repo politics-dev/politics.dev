@@ -1,0 +1,48 @@
+# N.J.S.A. 26:2I
+
+New Jersey Statutes, Title 26. Health And Vital Statistics, chapter 2I. Code id: `us-nj/statutes`. 44 sections, 10,855 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 26:2I-1. Declaration of serious public emergency relative to health care facilities](26-2I-1.md) · 227 words
+- [N.J.S.A. 26:2I-2. Short title](26-2I-2.md) · 19 words
+- [N.J.S.A. 26:2I-3. Terms defined](26-2I-3.md) · 784 words
+- [N.J.S.A. 26:2I-4. "New Jersey Health Care Facilities Financing Authority."](26-2I-4.md) · 810 words
+- [N.J.S.A. 26:2I-5. Powers of authority](26-2I-5.md) · 1,328 words
+- [N.J.S.A. 26:2I-5.1. Authority financing not required](26-2I-5.1.md) · 47 words
+- [N.J.S.A. 26:2I-5.2. HCFFA, EDA powers relative to for profit projects](26-2I-5.2.md) · 58 words
+- [N.J.S.A. 26:2I-5.3. Prevailing wage rate for workers employed on projects with New Jersey Health Care Facilities Financing Authority involvement](26-2I-5.3.md) · 149 words
+- [N.J.S.A. 26:2I-5.4. Exercise of rights, powers or duties](26-2I-5.4.md) · 65 words
+- [N.J.S.A. 26:2I-5.5. Prevailing wage rules, regulations, adoption by New Jersey Health Care Financing Authority](26-2I-5.5.md) · 114 words
+- [N.J.S.A. 26:2I-5.6. Inapplicability of C.26:2I-5.3 through C.26:2I-5.5](26-2I-5.6.md) · 66 words
+- [N.J.S.A. 26:2I-7. Issuance of bonds authorized; maturity; terms](26-2I-7.md) · 1,447 words
+- [N.J.S.A. 26:2I-7.1. Payments, contracts to implement payment, for hospital asset transformation program](26-2I-7.1.md) · 296 words
+- [N.J.S.A. 26:2I-8. Bonds secured by trust agreement](26-2I-8.md) · 276 words
+- [N.J.S.A. 26:2I-9. Bonds not liability of state or political subdivision](26-2I-9.md) · 184 words
+- [N.J.S.A. 26:2I-10. Additional powers of authority](26-2I-10.md) · 630 words
+- [N.J.S.A. 26:2I-11. Moneys of authority; trust funds](26-2I-11.md) · 99 words
+- [N.J.S.A. 26:2I-12. Bondholders; enforcement of rights](26-2I-12.md) · 162 words
+- [N.J.S.A. 26:2I-13. Refunding bonds; additional purposes](26-2I-13.md) · 312 words
+- [N.J.S.A. 26:2I-14. Bonds as legal investments](26-2I-14.md) · 176 words
+- [N.J.S.A. 26:2I-15. Act complete authority for issuance of bonds](26-2I-15.md) · 54 words
+- [N.J.S.A. 26:2I-16. Exemptions from taxes; bonds; property](26-2I-16.md) · 151 words
+- [N.J.S.A. 26:2I-17. State will not limit, alter, restrict rights of authority](26-2I-17.md) · 212 words
+- [N.J.S.A. 26:2I-18. Annual report and audit](26-2I-18.md) · 91 words
+- [N.J.S.A. 26:2I-19. Contracts; conflict of interest](26-2I-19.md) · 66 words
+- [N.J.S.A. 26:2I-20. Comptroller of Treasury; powers of examination](26-2I-20.md) · 48 words
+- [N.J.S.A. 26:2I-21. Department may visit, examine, inspect authority, require reports](26-2I-21.md) · 44 words
+- [N.J.S.A. 26:2I-22. Services of State departments or agencies](26-2I-22.md) · 39 words
+- [N.J.S.A. 26:2I-23. Power of State departments, agencies](26-2I-23.md) · 486 words
+- [N.J.S.A. 26:2I-24. Additional powers, duties relative to institutions, facilities](26-2I-24.md) · 365 words
+- [N.J.S.A. 26:2I-25. Powers relative to revenue producing facilities](26-2I-25.md) · 138 words
+- [N.J.S.A. 26:2I-27. Powers exercised by resolution of governing body, trustees](26-2I-27.md) · 81 words
+- [N.J.S.A. 26:2I-28. Additional powers of authority relative to health care organizations](26-2I-28.md) · 501 words
+- [N.J.S.A. 26:2I-29. Additional powers of authority in respect to loans](26-2I-29.md) · 118 words
+- [N.J.S.A. 26:2I-30. Power of health care organization to mortgage, pledge property, income](26-2I-30.md) · 126 words
+- [N.J.S.A. 26:2I-31. Deposit of moneys received from health care organizations](26-2I-31.md) · 114 words
+- [N.J.S.A. 26:2I-32. Responsibility of authority relative to projects](26-2I-32.md) · 286 words
+- [N.J.S.A. 26:2I-33. Pledges of health care organizations](26-2I-33.md) · 121 words
+- [N.J.S.A. 26:2I-34. Participation in or acquisition of existing projects](26-2I-34.md) · 377 words
+- [N.J.S.A. 26:2I-35. Construction of act](26-2I-35.md) · 11 words
+- [N.J.S.A. 26:2I-36. No liability or pledge of credit of State](26-2I-36.md) · 28 words
+- [N.J.S.A. 26:2I-37. Powers supplemental and not derogatory](26-2I-37.md) · 83 words
+- [N.J.S.A. 26:2I-38. Inapplicability of inconsistent laws](26-2I-38.md) · 26 words
+- [N.J.S.A. 26:2I-39. Severability](26-2I-39.md) · 40 words

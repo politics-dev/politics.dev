@@ -1,0 +1,89 @@
+# N.J.S.A. 48:5A
+
+New Jersey Statutes, Title 48. Public Utilities, chapter 5A. Code id: `us-nj/statutes`. 85 sections, 22,076 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 48:5A-1. Short title](48-5A-1.md) · 14 words
+- [N.J.S.A. 48:5A-2. Legislative findings, determinations, and declarations](48-5A-2.md) · 554 words
+- [N.J.S.A. 48:5A-3. Definitions](48-5A-3.md) · 1,555 words
+- [N.J.S.A. 48:5A-4. Office of Cable Television; establishment; inapplicability of Title 48 to cable television](48-5A-4.md) · 67 words
+- [N.J.S.A. 48:5A-5. Director; qualifications; compensation; appointment; term](48-5A-5.md) · 55 words
+- [N.J.S.A. 48:5A-6. Director; powers and duties](48-5A-6.md) · 91 words
+- [N.J.S.A. 48:5A-7. Officers and employees; appointment; terms of employment](48-5A-7.md) · 88 words
+- [N.J.S.A. 48:5A-8. Annual report](48-5A-8.md) · 35 words
+- [N.J.S.A. 48:5A-9. Board and director; power, authority and jurisdiction](48-5A-9.md) · 338 words
+- [N.J.S.A. 48:5A-10. Rules and regulations; promulgation; subject matter; cooperation with federal regulatory agencies](48-5A-10.md) · 574 words
+- [N.J.S.A. 48:5A-10.1. Electronic filing of documents by cable television companies](48-5A-10.1.md) · 115 words
+- [N.J.S.A. 48:5A-10.2. Electronic filing of documents by public utilities](48-5A-10.2.md) · 122 words
+- [N.J.S.A. 48:5A-10.3. Electronic filing of documents by entities under jurisdiction of BPU](48-5A-10.3.md) · 130 words
+- [N.J.S.A. 48:5A-11. Rates, charges and classifications for services; filing; publication; notice; review; hearings; limitations on revenues; effective competition](48-5A-11.md) · 861 words
+- [N.J.S.A. 48:5A-11a. Cable TV outages](48-5A-11a.md) · 199 words
+- [N.J.S.A. 48:5A-11b. Notices to subscribers](48-5A-11b.md) · 209 words
+- [N.J.S.A. 48:5A-11.1. Public purpose](48-5A-11.1.md) · 188 words
+- [N.J.S.A. 48:5A-11.2. Discounted CATV rates; qualifications](48-5A-11.2.md) · 294 words
+- [N.J.S.A. 48:5A-11.3. Discount in rates not mandatory](48-5A-11.3.md) · 64 words
+- [N.J.S.A. 48:5A-11.4. No additional charge to hearing impaired individuals](48-5A-11.4.md) · 56 words
+- [N.J.S.A. 48:5A-11.5. No charge permitted](48-5A-11.5.md) · 63 words
+- [N.J.S.A. 48:5A-11.6. No charge if connected by subscriber, in series](48-5A-11.6.md) · 169 words
+- [N.J.S.A. 48:5A-11.7. Installation](48-5A-11.7.md) · 134 words
+- [N.J.S.A. 48:5A-11.8. Charge for connection of auxiliary equipment](48-5A-11.8.md) · 31 words
+- [N.J.S.A. 48:5A-11.9. Other law not superseded](48-5A-11.9.md) · 21 words
+- [N.J.S.A. 48:5A-11.10. Cable television company, specific late fee, method of calculation](48-5A-11.10.md) · 192 words
+- [N.J.S.A. 48:5A-11.11. CATV, advance notification, certain; requirement eliminated](48-5A-11.11.md) · 121 words
+- [N.J.S.A. 48:5A-11.12. Definitions relative to cable television, telecommunications service contracts](48-5A-11.12.md) · 115 words
+- [N.J.S.A. 48:5A-11.13. Opting out of contract without penalties for victims of domestic violence](48-5A-11.13.md) · 170 words
+- [N.J.S.A. 48:5A-15. Certificate of approval or system-wide franchise for extension, operation of CATV system; exceptions](48-5A-15.md) · 232 words
+- [N.J.S.A. 48:5A-16. Application for certificate of approval, system-wide franchise, fees; decision; appeal; hearings](48-5A-16.md) · 739 words
+- [N.J.S.A. 48:5A-17. Certificate of approval, system-wide franchise for CATV operations](48-5A-17.md) · 995 words
+- [N.J.S.A. 48:5A-18. Hearings; conduct; notice; intervention by municipalities; fees; disposition of fees and charges](48-5A-18.md) · 304 words
+- [N.J.S.A. 48:5A-19. Certificate of approval, system-wide franchise; transferability; duration; renewal](48-5A-19.md) · 424 words
+- [N.J.S.A. 48:5A-20. Highways and rights-of-way; use; joint use with other CATV company or public utility](48-5A-20.md) · 296 words
+- [N.J.S.A. 48:5A-20.1. Notice of development applications to CATV general manager, municipal registration](48-5A-20.1.md) · 69 words
+- [N.J.S.A. 48:5A-21. Lease, rental of facilities, rights-of-way](48-5A-21.md) · 129 words
+- [N.J.S.A. 48:5A-22. Municipal consent; necessity for certificate of approval](48-5A-22.md) · 58 words
+- [N.J.S.A. 48:5A-23. Application; filing; fee; hearings; notices; additional applications; decision by municipality; report; conditions; fees; disposition](48-5A-23.md) · 501 words
+- [N.J.S.A. 48:5A-24. Issuance by ordinance; terms; acceptance by company](48-5A-24.md) · 102 words
+- [N.J.S.A. 48:5A-25. Conformance of municipal consent with act](48-5A-25.md) · 239 words
+- [N.J.S.A. 48:5A-25.1. Municipal consents, certificates of approval previously issued remain in effect, conversion to system-side franchise; conditions](48-5A-25.1.md) · 521 words
+- [N.J.S.A. 48:5A-25.2. Requirements for CATV system-wide franchise](48-5A-25.2.md) · 749 words
+- [N.J.S.A. 48:5A-26. Designation of municipal "complaint officer;" Office of CATV for system-wide franchises](48-5A-26.md) · 457 words
+- [N.J.S.A. 48:5A-26.1. Record of complaints, annual report](48-5A-26.1.md) · 212 words
+- [N.J.S.A. 48:5A-27. Information on applicant's financial responsibility, technical competency and general fitness](48-5A-27.md) · 107 words
+- [N.J.S.A. 48:5A-28. Contents of application, commitments by system-wide franchises](48-5A-28.md) · 1,000 words
+- [N.J.S.A. 48:5A-28.1. Rules for dispute resolution between companies and municipalities](48-5A-28.1.md) · 35 words
+- [N.J.S.A. 48:5A-28.2. Application requirements relevant to board's decision on applications; enforcement of commitments](48-5A-28.2.md) · 111 words
+- [N.J.S.A. 48:5A-29. Conformance of proposals, representations to rules, regulations](48-5A-29.md) · 64 words
+- [N.J.S.A. 48:5A-30. Payment from CATV company to municipality; system-wide franchise fees, local and State](48-5A-30.md) · 1,420 words
+- [N.J.S.A. 48:5A-31. Municipal officers and employees; interest in CATV company; prohibitions](48-5A-31.md) · 73 words
+- [N.J.S.A. 48:5A-32. Annual assessment by office](48-5A-32.md) · 63 words
+- [N.J.S.A. 48:5A-33. Amount](48-5A-33.md) · 160 words
+- [N.J.S.A. 48:5A-34. Levy and payment; statement of amount; statement of gross operating revenues by companies; filing; objections; hearings; determination; failure to pay; collection; actions for recovery of amount paid](48-5A-34.md) · 521 words
+- [N.J.S.A. 48:5A-35. Failure to pay amount; notice to state treasurer and company; collection by seizure and sale of goods or chattels](48-5A-35.md) · 167 words
+- [N.J.S.A. 48:5A-36. Duties of CATV companies](48-5A-36.md) · 80 words
+- [N.J.S.A. 48:5A-36.1. CATV service termination notices, designation of third parties to receive](48-5A-36.1.md) · 281 words
+- [N.J.S.A. 48:5A-37. Abandonment of property or discontinuance or temporary suspension of service; approval of board](48-5A-37.md) · 83 words
+- [N.J.S.A. 48:5A-38. Combinations, mergers, consolidations, acquisition of control, certain circumstances; approval of board](48-5A-38.md) · 164 words
+- [N.J.S.A. 48:5A-39. Prohibited activities](48-5A-39.md) · 153 words
+- [N.J.S.A. 48:5A-40. Sale, mortgage, lease, disposition, encumbrance, merger, consolidation, certain circumstances, approval by board](48-5A-40.md) · 366 words
+- [N.J.S.A. 48:5A-41. Loan of money or property to owners or corporations owned by shareholders; approval of board](48-5A-41.md) · 92 words
+- [N.J.S.A. 48:5A-42. Issuance, renewal of stocks, bonds, notes, other evidences of indebtedness, certain circumstances; review by board](48-5A-42.md) · 321 words
+- [N.J.S.A. 48:5A-43. Sale or transfer of stock to other CATV corporation or to corporation or person resulting in acquisition of majority in interest; authorization](48-5A-43.md) · 140 words
+- [N.J.S.A. 48:5A-44. Requirements by board; notice; system of accounting; depreciation account; report of finances and operations; notice of accidents](48-5A-44.md) · 540 words
+- [N.J.S.A. 48:5A-45. Records, books, accounts, documents and writings; keeping within state; consent for exemption; conditions; designation of agent as custodian; jurisdiction for enforcement of compliance](48-5A-45.md) · 378 words
+- [N.J.S.A. 48:5A-46. Inspection and examination of books, records, accounts, papers and memoranda](48-5A-46.md) · 48 words
+- [N.J.S.A. 48:5A-47. Revocation, suspension, alteration of certificate, franchise](48-5A-47.md) · 85 words
+- [N.J.S.A. 48:5A-48. Order to extend system, to repair, to improve or add to system](48-5A-48.md) · 43 words
+- [N.J.S.A. 48:5A-49. Landlords allowing cable television service reception by tenants; prohibition of charges and fees; indemnification of owners by installers; definitions](48-5A-49.md) · 332 words
+- [N.J.S.A. 48:5A-50. Immunity from liability for use of facilities for CATV company](48-5A-50.md) · 84 words
+- [N.J.S.A. 48:5A-51. Penalties, enforcement](48-5A-51.md) · 255 words
+- [N.J.S.A. 48:5A-53. Severability](48-5A-53.md) · 37 words
+- [N.J.S.A. 48:5A-54. Short title](48-5A-54.md) · 16 words
+- [N.J.S.A. 48:5A-55. Definitions](48-5A-55.md) · 189 words
+- [N.J.S.A. 48:5A-56. Personally identifiable information](48-5A-56.md) · 830 words
+- [N.J.S.A. 48:5A-57. Provision of personally identifiable information to others](48-5A-57.md) · 411 words
+- [N.J.S.A. 48:5A-58. Disclosure to subscriber](48-5A-58.md) · 159 words
+- [N.J.S.A. 48:5A-59. Monitoring](48-5A-59.md) · 172 words
+- [N.J.S.A. 48:5A-60. Collection of debt](48-5A-60.md) · 30 words
+- [N.J.S.A. 48:5A-61. Examination, disclosure of data](48-5A-61.md) · 41 words
+- [N.J.S.A. 48:5A-62. Fine for violation](48-5A-62.md) · 71 words
+- [N.J.S.A. 48:5A-63. Liability](48-5A-63.md) · 186 words
+- [N.J.S.A. 48:5A-64. Contract between private aggregator and municipalities](48-5A-64.md) · 116 words

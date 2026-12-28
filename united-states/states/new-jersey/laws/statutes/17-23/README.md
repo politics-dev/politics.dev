@@ -1,0 +1,48 @@
+# N.J.S.A. 17:23
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 23. Code id: `us-nj/statutes`. 44 sections, 9,136 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:23-1. Statements; format; preparation](17-23-1.md) · 403 words
+- [N.J.S.A. 17:23-2. Penalty for not filing annual statement](17-23-2.md) · 65 words
+- [N.J.S.A. 17:23-8. Short title](17-23-8.md) · 21 words
+- [N.J.S.A. 17:23-9. Definitions](17-23-9.md) · 129 words
+- [N.J.S.A. 17:23-10. Release of information by insurer to governmental agency](17-23-10.md) · 124 words
+- [N.J.S.A. 17:23-11. Knowledge of theft or insurance fraud; notification to governmental agency](17-23-11.md) · 139 words
+- [N.J.S.A. 17:23-12. Release of information between governmental agencies](17-23-12.md) · 28 words
+- [N.J.S.A. 17:23-13. Request by insurer for information from governmental agency; civil actions](17-23-13.md) · 61 words
+- [N.J.S.A. 17:23-14. Privileged nature of furnished information](17-23-14.md) · 132 words
+- [N.J.S.A. 17:23-15. Civil liability](17-23-15.md) · 77 words
+- [N.J.S.A. 17:23-16. Alcohol related claims; statistics](17-23-16.md) · 71 words
+- [N.J.S.A. 17:23-17. Report](17-23-17.md) · 38 words
+- [N.J.S.A. 17:23-18. Examination of reports; report; recommendations](17-23-18.md) · 95 words
+- [N.J.S.A. 17:23-19. National Automobile Theft Bureau](17-23-19.md) · 269 words
+- [N.J.S.A. 17:23-20. Purpose of act](17-23-20.md) · 86 words
+- [N.J.S.A. 17:23-21. Definitions](17-23-21.md) · 146 words
+- [N.J.S.A. 17:23-22. Examination by commissioner](17-23-22.md) · 433 words
+- [N.J.S.A. 17:23-23. Examination procedures, regulations](17-23-23.md) · 495 words
+- [N.J.S.A. 17:23-24. Examination reports](17-23-24.md) · 968 words
+- [N.J.S.A. 17:23-25. Conflicts of interest for examiner](17-23-25.md) · 181 words
+- [N.J.S.A. 17:23-26. Immunity from liability; awards](17-23-26.md) · 235 words
+- [N.J.S.A. 17:23-27. Purpose of sections C.17:23-27 through C.17:23-37](17-23-27.md) · 223 words
+- [N.J.S.A. 17:23-28. Definitions](17-23-28.md) · 239 words
+- [N.J.S.A. 17:23-29. Maintenance of risk management framework](17-23-29.md) · 54 words
+- [N.J.S.A. 17:23-30. ORSA conducted, process](17-23-30.md) · 76 words
+- [N.J.S.A. 17:23-31. Submission of ORSA Summary Report](17-23-31.md) · 286 words
+- [N.J.S.A. 17:23-32. Exemptions](17-23-32.md) · 649 words
+- [N.J.S.A. 17:23-33. Preparation, review of ORSA Summary Report](17-23-33.md) · 78 words
+- [N.J.S.A. 17:23-34. Documents, materials deemed proprietary and containing trade secrets](17-23-34.md) · 990 words
+- [N.J.S.A. 17:23-35. Failure to file ORSA Summary Report; penalty](17-23-35.md) · 70 words
+- [N.J.S.A. 17:23-36. Severability](17-23-36.md) · 77 words
+- [N.J.S.A. 17:23-37. First filing of ORSA Summary Report in 2015](17-23-37.md) · 21 words
+- [N.J.S.A. 17:23-38. Purpose of act](17-23-38.md) · 113 words
+- [N.J.S.A. 17:23-39. Construction of act](17-23-39.md) · 84 words
+- [N.J.S.A. 17:23-40. Applicability of act](17-23-40.md) · 24 words
+- [N.J.S.A. 17:23-41. Definitions relative to the corporate governance of insurers](17-23-41.md) · 149 words
+- [N.J.S.A. 17:23-42. Corporate governance annual disclosure](17-23-42.md) · 499 words
+- [N.J.S.A. 17:23-43. Discretion over responses](17-23-43.md) · 118 words
+- [N.J.S.A. 17:23-44. Documents, materials, other information deemed proprietary and containing trade secrets](17-23-44.md) · 585 words
+- [N.J.S.A. 17:23-45. Third-party consultants](17-23-45.md) · 445 words
+- [N.J.S.A. 17:23-46. Penalty for delay in filing disclosure](17-23-46.md) · 42 words
+- [N.J.S.A. 17:23-47. Regulations](17-23-47.md) · 33 words
+- [N.J.S.A. 17:23-48. Severability](17-23-48.md) · 63 words
+- [N.J.S.A. 17:23-49. Effective date](17-23-49.md) · 22 words

@@ -1,0 +1,60 @@
+# N.J.S.A. 19:32
+
+New Jersey Statutes, Title 19. Elections, chapter 32. Code id: `us-nj/statutes`. 56 sections, 9,056 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 19:32-1. Establishment of office; appointment by Governor with advice and consent of Senate; salary; vacancy](19-32-1.md) · 199 words
+- [N.J.S.A. 19:32-1.1. Counties of first class; deputy superintendent of elections; appointment by Governor; term; vacancies](19-32-1.1.md) · 135 words
+- [N.J.S.A. 19:32-1.2. Powers and duties](19-32-1.2.md) · 87 words
+- [N.J.S.A. 19:32-2. Appointment of staff; civil service; salaries; expenses](19-32-2.md) · 681 words
+- [N.J.S.A. 19:32-3. Municipal expenses payable by municipalities](19-32-3.md) · 38 words
+- [N.J.S.A. 19:32-4. Offices, equipment and supplies](19-32-4.md) · 57 words
+- [N.J.S.A. 19:32-4.1. Complaint forms provided to voters at elections](19-32-4.1.md) · 256 words
+- [N.J.S.A. 19:32-5. Investigations by superintendents and assistants; neglect to furnish information or exhibit records, fourth degree crime](19-32-5.md) · 209 words
+- [N.J.S.A. 19:32-6. Subpoenas; power to issue; service; failure to testify; false statements, crime](19-32-6.md) · 151 words
+- [N.J.S.A. 19:32-7. Attendance at elections; admission to polling places](19-32-7.md) · 36 words
+- [N.J.S.A. 19:32-8. Register of lodgers](19-32-8.md) · 491 words
+- [N.J.S.A. 19:32-9. Card records of persons registered in municipalities not having permanent registration](19-32-9.md) · 163 words
+- [N.J.S.A. 19:32-10. Preparation of challenge lists](19-32-10.md) · 783 words
+- [N.J.S.A. 19:32-11. Sealing, preserving and opening ballot boxes](19-32-11.md) · 140 words
+- [N.J.S.A. 19:32-12. Interference with sealing of ballot boxes, bags; third degree crime](19-32-12.md) · 38 words
+- [N.J.S.A. 19:32-13. Destroying, removing, defacing seal; third degree crime](19-32-13.md) · 28 words
+- [N.J.S.A. 19:32-14. When powers of superintendents and deputies exercisable](19-32-14.md) · 41 words
+- [N.J.S.A. 19:32-21. Police powers of superintendents, deputies and assistants](19-32-21.md) · 22 words
+- [N.J.S.A. 19:32-22. Arrests without warrant; peace officers punishable for failure to assist](19-32-22.md) · 113 words
+- [N.J.S.A. 19:32-23. Detention of persons arrested](19-32-23.md) · 48 words
+- [N.J.S.A. 19:32-24. Complaint against person arrested; hearing by magistrate](19-32-24.md) · 121 words
+- [N.J.S.A. 19:32-25. Removal of persons from polling places](19-32-25.md) · 48 words
+- [N.J.S.A. 19:32-26. Office of superintendent of elections](19-32-26.md) · 419 words
+- [N.J.S.A. 19:32-26.1. Office of deputy superintendent of elections](19-32-26.1.md) · 220 words
+- [N.J.S.A. 19:32-26.2. Duties, powers of deputy superintendent of elections](19-32-26.2.md) · 103 words
+- [N.J.S.A. 19:32-26.3. Pilot program, participation](19-32-26.3.md) · 136 words
+- [N.J.S.A. 19:32-26.4. Suspension of offices in participating counties](19-32-26.4.md) · 204 words
+- [N.J.S.A. 19:32-26.5. Actions prior to expiration of suspension](19-32-26.5.md) · 219 words
+- [N.J.S.A. 19:32-26.6. Termination of suspension, certain circumstances](19-32-26.6.md) · 95 words
+- [N.J.S.A. 19:32-26.7. Re-establishment of offices; requirements](19-32-26.7.md) · 434 words
+- [N.J.S.A. 19:32-26.8. Appointment to fill office](19-32-26.8.md) · 116 words
+- [N.J.S.A. 19:32-26.9. Preparation of annual budget request by county superintendent of elections](19-32-26.9.md) · 32 words
+- [N.J.S.A. 19:32-27. Appointment of deputy and assistants, salaries](19-32-27.md) · 229 words
+- [N.J.S.A. 19:32-28. Expenses of election held in municipality](19-32-28.md) · 38 words
+- [N.J.S.A. 19:32-29. Offices, equipment and supplies](19-32-29.md) · 57 words
+- [N.J.S.A. 19:32-30. Investigations by superintendents, assistants; neglect to furnish information or exhibit records, disorderly person](19-32-30.md) · 207 words
+- [N.J.S.A. 19:32-31. Subpoenas; refusal to obey; false statements; crime](19-32-31.md) · 151 words
+- [N.J.S.A. 19:32-32. Attendance at elections; admission to polling places](19-32-32.md) · 36 words
+- [N.J.S.A. 19:32-33. Register of guests and lodgers in lodging houses, inns and hotels](19-32-33.md) · 494 words
+- [N.J.S.A. 19:32-34. Sealing, preserving and opening ballot boxes](19-32-34.md) · 140 words
+- [N.J.S.A. 19:32-35. Interference with sealing ballot boxes, bags; third degree crime](19-32-35.md) · 38 words
+- [N.J.S.A. 19:32-36. Destroying, removing, defacing seals, third degree crime](19-32-36.md) · 28 words
+- [N.J.S.A. 19:32-37. Exercise of powers by superintendent or assistants, when](19-32-37.md) · 41 words
+- [N.J.S.A. 19:32-44. Superintendent and assistants to have powers of peace officers](19-32-44.md) · 22 words
+- [N.J.S.A. 19:32-45. Arrest without warrant; aid of peace officers in taking arrested person to police station](19-32-45.md) · 109 words
+- [N.J.S.A. 19:32-46. Detention of persons arrested](19-32-46.md) · 48 words
+- [N.J.S.A. 19:32-47. Complaint against person arrested; hearing by magistrate](19-32-47.md) · 121 words
+- [N.J.S.A. 19:32-48. Removal of persons from polling places](19-32-48.md) · 48 words
+- [N.J.S.A. 19:32-49. Superintendent of elections, commissioner of registration](19-32-49.md) · 160 words
+- [N.J.S.A. 19:32-50. Salaries and expenses during fiscal year in which act takes effect](19-32-50.md) · 165 words
+- [N.J.S.A. 19:32-51. Transfer of employees of county board of elections](19-32-51.md) · 47 words
+- [N.J.S.A. 19:32-52. Appropriations for salaries and expenses](19-32-52.md) · 62 words
+- [N.J.S.A. 19:32-53. Voting machines, forms, records, etc. to be turned over](19-32-53.md) · 93 words
+- [N.J.S.A. 19:32-54. Abolishment of offices of superintendent, deputy superintendent of elections](19-32-54.md) · 367 words
+- [N.J.S.A. 19:32-55. Requirements for re-establishing offices](19-32-55.md) · 431 words
+- [N.J.S.A. 19:32-56. Appointment of officers if office re-established](19-32-56.md) · 61 words

@@ -1,0 +1,159 @@
+# N.J.S.A. 17:48E
+
+New Jersey Statutes, Title 17. Corporations And Institutions For Finance And Insurance, chapter 48E. Code id: `us-nj/statutes`. 155 sections, 54,079 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 17:48E-1. Definitions](17-48E-1.md) · 613 words
+- [N.J.S.A. 17:48E-2. Establishment of health service corporation](17-48E-2.md) · 89 words
+- [N.J.S.A. 17:48E-3. Health service corporations](17-48E-3.md) · 857 words
+- [N.J.S.A. 17:48E-4. Certificate of authority](17-48E-4.md) · 327 words
+- [N.J.S.A. 17:48E-5. Merger procedure](17-48E-5.md) · 140 words
+- [N.J.S.A. 17:48E-6. Board of health service corporation formed through merger](17-48E-6.md) · 468 words
+- [N.J.S.A. 17:48E-7. Board of directors of health service corporation](17-48E-7.md) · 97 words
+- [N.J.S.A. 17:48E-8. Vacancy procedure](17-48E-8.md) · 208 words
+- [N.J.S.A. 17:48E-9. Executive committee](17-48E-9.md) · 125 words
+- [N.J.S.A. 17:48E-10. Agreements with service providers](17-48E-10.md) · 596 words
+- [N.J.S.A. 17:48E-10.1. Health service corporation to receive, transmit transactions electronically; standards](17-48E-10.1.md) · 3,204 words
+- [N.J.S.A. 17:48E-10.2. Payment of out-of-network dental benefits by health service corporation](17-48E-10.2.md) · 590 words
+- [N.J.S.A. 17:48E-11. Professional Advisory Committee](17-48E-11.md) · 166 words
+- [N.J.S.A. 17:48E-12. Eligible providers' services](17-48E-12.md) · 139 words
+- [N.J.S.A. 17:48E-13. Approval of forms](17-48E-13.md) · 81 words
+- [N.J.S.A. 17:48E-13.1. Health service corporation contract; compliance](17-48E-13.1.md) · 183 words
+- [N.J.S.A. 17:48E-13.2. Filing of contract or related form](17-48E-13.2.md) · 804 words
+- [N.J.S.A. 17:48E-13.3. Contract forms; certification memorandum](17-48E-13.3.md) · 672 words
+- [N.J.S.A. 17:48E-14. Individual contract requirements](17-48E-14.md) · 116 words
+- [N.J.S.A. 17:48E-15. Classification permitted](17-48E-15.md) · 58 words
+- [N.J.S.A. 17:48E-15.1. Eligibility for enrollment in health service corporation](17-48E-15.1.md) · 81 words
+- [N.J.S.A. 17:48E-15.2. Health service corporation contract, exclusion, rates, terms based on genetic information prohibited](17-48E-15.2.md) · 141 words
+- [N.J.S.A. 17:48E-16. Joint ventures](17-48E-16.md) · 344 words
+- [N.J.S.A. 17:48E-17. Expense limits; investments; administrative services](17-48E-17.md) · 293 words
+- [N.J.S.A. 17:48E-17.1. Two special contingent surplus accounts](17-48E-17.1.md) · 944 words
+- [N.J.S.A. 17:48E-17.2. Special contingent surplus required for health service corporation](17-48E-17.2.md) · 149 words
+- [N.J.S.A. 17:48E-17.3. Examination of annual regulatory filings; annual audit](17-48E-17.3.md) · 180 words
+- [N.J.S.A. 17:48E-17.4. Health service corporation, aggregate benefits](17-48E-17.4.md) · 359 words
+- [N.J.S.A. 17:48E-18. Annual contract, renewal; family coverage](17-48E-18.md) · 228 words
+- [N.J.S.A. 17:48E-19. Provisions of subscription certificates](17-48E-19.md) · 604 words
+- [N.J.S.A. 17:48E-20. Coverage for newborn child](17-48E-20.md) · 221 words
+- [N.J.S.A. 17:48E-21. Coverage for former spouse](17-48E-21.md) · 217 words
+- [N.J.S.A. 17:48E-22. Coverage for child with intellectual disability, physical handicap](17-48E-22.md) · 179 words
+- [N.J.S.A. 17:48E-23. Group contracts](17-48E-23.md) · 171 words
+- [N.J.S.A. 17:48E-24. Provisions of group contract forms](17-48E-24.md) · 559 words
+- [N.J.S.A. 17:48E-25. "Employee" coverage](17-48E-25.md) · 153 words
+- [N.J.S.A. 17:48E-26. Experience rating](17-48E-26.md) · 583 words
+- [N.J.S.A. 17:48E-27. Rate schedule filing](17-48E-27.md) · 112 words
+- [N.J.S.A. 17:48E-27.1. Individual contract rate changes](17-48E-27.1.md) · 49 words
+- [N.J.S.A. 17:48E-28. Group coverage for newborn child](17-48E-28.md) · 222 words
+- [N.J.S.A. 17:48E-29. Nongroup coverage for former spouse](17-48E-29.md) · 230 words
+- [N.J.S.A. 17:48E-30. Group coverage for child with intellectual disability, physical handicap](17-48E-30.md) · 189 words
+- [N.J.S.A. 17:48E-30.1. Coverage for certain dependents until age 31 by health service corporation](17-48E-30.1.md) · 1,034 words
+- [N.J.S.A. 17:48E-31. Family coverage after member's death](17-48E-31.md) · 63 words
+- [N.J.S.A. 17:48E-32. Continuation of coverage for totally disabled](17-48E-32.md) · 673 words
+- [N.J.S.A. 17:48E-32.1. Coverage provided by health service corporation for subscriber's child](17-48E-32.1.md) · 436 words
+- [N.J.S.A. 17:48E-32.2. Requirements applicable to State Medicaid](17-48E-32.2.md) · 59 words
+- [N.J.S.A. 17:48E-33. Second, third surgical opinions](17-48E-33.md) · 226 words
+- [N.J.S.A. 17:48E-35. Reconstructive breast surgery benefits](17-48E-35.md) · 154 words
+- [N.J.S.A. 17:48E-35.1. Benefits for home treatment of hemophilia](17-48E-35.1.md) · 186 words
+- [N.J.S.A. 17:48E-35.2. Health service corporation insurance benefits for preexisting condition](17-48E-35.2.md) · 124 words
+- [N.J.S.A. 17:48E-35.3. Health service corporation to pay benefits for treatment of Wilm's tumor](17-48E-35.3.md) · 73 words
+- [N.J.S.A. 17:48E-35.4. Health service corporation contract, mammogram examination benefits](17-48E-35.4.md) · 333 words
+- [N.J.S.A. 17:48E-35.5. Health service corporation, benefits for "off-label" drugs required](17-48E-35.5.md) · 297 words
+- [N.J.S.A. 17:48E-35.6. Health service corporation, benefits for health promotion](17-48E-35.6.md) · 636 words
+- [N.J.S.A. 17:48E-35.7. Requirements for health service corporation providing benefits for pharmacy services](17-48E-35.7.md) · 620 words
+- [N.J.S.A. 17:48E-35.8. Benefits for certain cancer treatments](17-48E-35.8.md) · 200 words
+- [N.J.S.A. 17:48E-35.9. Coverage for birth and natal care; health service corporation](17-48E-35.9.md) · 304 words
+- [N.J.S.A. 17:48E-35.10. Health service corporation contracts, child screening, blood lead, hearing loss; immunizations](17-48E-35.10.md) · 441 words
+- [N.J.S.A. 17:48E-35.11. Coverage for diabetes treatment by individual group health service corporation](17-48E-35.11.md) · 636 words
+- [N.J.S.A. 17:48E-35.12. Health service corporation contract, Pap smear benefits](17-48E-35.12.md) · 171 words
+- [N.J.S.A. 17:48E-35.13. Health service corporation contract, prostate cancer testing](17-48E-35.13.md) · 162 words
+- [N.J.S.A. 17:48E-35.14. Coverage for minimum inpatient care following mastectomy by individual, group health service corporation](17-48E-35.14.md) · 257 words
+- [N.J.S.A. 17:48E-35.15. Applicability of Health Care Quality Act](17-48E-35.15.md) · 74 words
+- [N.J.S.A. 17:48E-35.16. Coverage for treatment of inherited metabolic diseases by health service corporation](17-48E-35.16.md) · 268 words
+- [N.J.S.A. 17:48E-35.17. Health service corporation to cover certain audiology, speech-language pathology services](17-48E-35.17.md) · 106 words
+- [N.J.S.A. 17:48E-35.18. Coverage for treatment of domestic violence injuries by health service corporation](17-48E-35.18.md) · 113 words
+- [N.J.S.A. 17:48E-35.19. Coverage for certain dental procedures for the severely disabled or child age five or under by health service corporation](17-48E-35.19.md) · 185 words
+- [N.J.S.A. 17:48E-35.20. Health service corporation to provide coverage for mental health conditions, substance use disorders; collaborative care model](17-48E-35.20.md) · 440 words
+- [N.J.S.A. 17:48E-35.21. Coverage for hemophilia services by health service corporation](17-48E-35.21.md) · 83 words
+- [N.J.S.A. 17:48E-35.22. Health service corporation to provide coverage for treatment of infertility](17-48E-35.22.md) · 927 words
+- [N.J.S.A. 17:48E-35.23. Health service corporation to provide coverage for colorectal cancer screening](17-48E-35.23.md) · 214 words
+- [N.J.S.A. 17:48E-35.24. Health service corporation prescription drug plans to cover certain infant formulas](17-48E-35.24.md) · 184 words
+- [N.J.S.A. 17:48E-35.25. Contract issued under C.17:48E-1 et seq. required to cover certain out-of-network services](17-48E-35.25.md) · 70 words
+- [N.J.S.A. 17:48E-35.26. Health service corporation to offer coverage for domestic partner](17-48E-35.26.md) · 115 words
+- [N.J.S.A. 17:48E-35.27. Health service corporation, high deductible, coverage for preventive care](17-48E-35.27.md) · 191 words
+- [N.J.S.A. 17:48E-35.28. Health service corporation, high deductible, deductible inapplicable, certain circumstances](17-48E-35.28.md) · 169 words
+- [N.J.S.A. 17:48E-35.29. Health service corporation, coverage for contraceptives](17-48E-35.29.md) · 507 words
+- [N.J.S.A. 17:48E-35.30. Health service corporation to provide benefits for orthotic and prosthetic appliances](17-48E-35.30.md) · 300 words
+- [N.J.S.A. 17:48E-35.31. Health service corporation to provide coverage for hearing aids, cochlear implant for covered persons](17-48E-35.31.md) · 228 words
+- [N.J.S.A. 17:48E-35.32. Individual, group health service corporation to provide installment payments to obstetrical provider for maternity services](17-48E-35.32.md) · 149 words
+- [N.J.S.A. 17:48E-35.33. Health service corporation to provide benefits for treatment of autism or other developmental disability](17-48E-35.33.md) · 743 words
+- [N.J.S.A. 17:48E-35.34. Health service corporation to provide coverage for oral anticancer medications](17-48E-35.34.md) · 227 words
+- [N.J.S.A. 17:48E-35.35. Health service corporation to provide coverage for sickle cell anemia](17-48E-35.35.md) · 153 words
+- [N.J.S.A. 17:48E-35.36. Health service corporation to provide coverage for prescription eye drops](17-48E-35.36.md) · 186 words
+- [N.J.S.A. 17:48E-35.37. Health service corporation contract, coverage for synchronization of prescribed medications](17-48E-35.37.md) · 272 words
+- [N.J.S.A. 17:48E-35.38. Health service corporation to provide benefits for treatment of substance use disorder](17-48E-35.38.md) · 1,283 words
+- [N.J.S.A. 17:48E-35.39. Health service corporation to provide coverage regardless of gender identity, expression](17-48E-35.39.md) · 523 words
+- [N.J.S.A. 17:48E-35.40. Health service corporation contract to cover digital tomosynthesis of the breast](17-48E-35.40.md) · 183 words
+- [N.J.S.A. 17:48E-35.41. Health service corporation to provide coverage for donated human breast milk](17-48E-35.41.md) · 357 words
+- [N.J.S.A. 17:48E-35.42. Health service corporation to provide coverage for standard fertility preservation services](17-48E-35.42.md) · 332 words
+- [N.J.S.A. 17:48E-35.43. Health service corporation to provide coverage for breastfeeding support](17-48E-35.43.md) · 1,224 words
+- [N.J.S.A. 17:48E-35.44. Health service corporation to cover preventive services](17-48E-35.44.md) · 571 words
+- [N.J.S.A. 17:48E-35.45. Health service corporation to provide certain coverage for prescription drugs](17-48E-35.45.md) · 416 words
+- [N.J.S.A. 17:48E-35.46. Health service corporation to cover adolescent depression screenings](17-48E-35.46.md) · 197 words
+- [N.J.S.A. 17:48E-35.47. Health service corporation to cover newborn home nurse visitations](17-48E-35.47.md) · 607 words
+- [N.J.S.A. 17:48E-35.48. Individual, group health service corporation contract, coverage, epinephrine auto-injector device](17-48E-35.48.md) · 286 words
+- [N.J.S.A. 17:48E-35.49. Individual, group health service corporation contract, coverage, prescription asthma inhaler](17-48E-35.49.md) · 298 words
+- [N.J.S.A. 17:48E-35.50. Biomarker precision medical testing coverage, health service corporation contracts](17-48E-35.50.md) · 531 words
+- [N.J.S.A. 17:48E-35.51. Group, individual health service corporation contracts, HIV preexposure prophylaxis, HIV postexposure prophylaxis](17-48E-35.51.md) · 549 words
+- [N.J.S.A. 17:48E-35.52. Benefits provided under health service corporation contracts](17-48E-35.52.md) · 316 words
+- [N.J.S.A. 17:48E-36. Annual financial statement](17-48E-36.md) · 229 words
+- [N.J.S.A. 17:48E-37. Examination authority](17-48E-37.md) · 315 words
+- [N.J.S.A. 17:48E-37.1. Definitions](17-48E-37.1.md) · 42 words
+- [N.J.S.A. 17:48E-37.2. Increase in amount of capital or surplus required of health service corporation](17-48E-37.2.md) · 459 words
+- [N.J.S.A. 17:48E-37.3. Determination of increase, revision or redetermination; factors](17-48E-37.3.md) · 223 words
+- [N.J.S.A. 17:48E-37.4. Suspension, revocation of authority to do business](17-48E-37.4.md) · 38 words
+- [N.J.S.A. 17:48E-37.5. Rules, regulations](17-48E-37.5.md) · 58 words
+- [N.J.S.A. 17:48E-38. Fee schedule](17-48E-38.md) · 194 words
+- [N.J.S.A. 17:48E-39. Penalties for violations](17-48E-39.md) · 278 words
+- [N.J.S.A. 17:48E-41. Health service corporation, exemption from taxes](17-48E-41.md) · 66 words
+- [N.J.S.A. 17:48E-42. For-profit corporations excluded](17-48E-42.md) · 121 words
+- [N.J.S.A. 17:48E-43. Subject to review](17-48E-43.md) · 29 words
+- [N.J.S.A. 17:48E-44. Rules, regulations](17-48E-44.md) · 31 words
+- [N.J.S.A. 17:48E-45. Definitions relative to conversion](17-48E-45.md) · 77 words
+- [N.J.S.A. 17:48E-46. Conversion of health service corporation to domestic mutual insurer](17-48E-46.md) · 297 words
+- [N.J.S.A. 17:48E-46.1. Findings, declarations relative to the reorganization of a health service corporation](17-48E-46.1.md) · 573 words
+- [N.J.S.A. 17:48E-46.2. Definitions relative to the reorganization of a health service corporation](17-48E-46.2.md) · 604 words
+- [N.J.S.A. 17:48E-46.3. Mutual holding company, not for pecuniary profit, mission](17-48E-46.3.md) · 1,031 words
+- [N.J.S.A. 17:48E-46.4. Health service corporation to reorganize into mutual holding company system](17-48E-46.4.md) · 602 words
+- [N.J.S.A. 17:48E-46.5. Health service corporation applicationto form mutual holding company system](17-48E-46.5.md) · 1,382 words
+- [N.J.S.A. 17:48E-46.6. Monitoring mutual holding company's operations](17-48E-46.6.md) · 248 words
+- [N.J.S.A. 17:48E-46.7. Investments; supplier program; mutualization; reorganization plans](17-48E-46.7.md) · 137 words
+- [N.J.S.A. 17:48E-46.8. Non-obligation of distribution payment to members, policyholders](17-48E-46.8.md) · 88 words
+- [N.J.S.A. 17:48E-46.9. Membership in mutual holding company](17-48E-46.9.md) · 427 words
+- [N.J.S.A. 17:48E-46.10. Plan of dissolution](17-48E-46.10.md) · 70 words
+- [N.J.S.A. 17:48E-46.11. Annual statements; report to the Governor](17-48E-46.11.md) · 143 words
+- [N.J.S.A. 17:48E-46.12. Public records](17-48E-46.12.md) · 164 words
+- [N.J.S.A. 17:48E-46.13. Initial and annual assessments](17-48E-46.13.md) · 739 words
+- [N.J.S.A. 17:48E-46.14. Mutual holding company](17-48E-46.14.md) · 59 words
+- [N.J.S.A. 17:48E-46.15. Board of the mutual holding company; membership, transitional period, diversity](17-48E-46.15.md) · 592 words
+- [N.J.S.A. 17:48E-46.16. Full-time employees maintained for 36 months following transition](17-48E-46.16.md) · 140 words
+- [N.J.S.A. 17:48E-46.17. Severability](17-48E-46.17.md) · 53 words
+- [N.J.S.A. 17:48E-47. Filing, approval of conversion plan](17-48E-47.md) · 552 words
+- [N.J.S.A. 17:48E-48. Directors and officers, terms](17-48E-48.md) · 145 words
+- [N.J.S.A. 17:48E-49. Definitions relative to conversion of health service corporation to domestic stock insurer](17-48E-49.md) · 762 words
+- [N.J.S.A. 17:48E-50. Procedure for conversion](17-48E-50.md) · 419 words
+- [N.J.S.A. 17:48E-51. Filing of application](17-48E-51.md) · 1,809 words
+- [N.J.S.A. 17:48E-52. Approval of plan, certificate of authority](17-48E-52.md) · 312 words
+- [N.J.S.A. 17:48E-53. Issuance of subsequent order](17-48E-53.md) · 81 words
+- [N.J.S.A. 17:48E-54. Transfer of fair market value](17-48E-54.md) · 554 words
+- [N.J.S.A. 17:48E-55. Continuation of health service corporation](17-48E-55.md) · 361 words
+- [N.J.S.A. 17:48E-56. Conversion of policies](17-48E-56.md) · 144 words
+- [N.J.S.A. 17:48E-57. Receipt of compensation contingent upon approval of plan prohibited](17-48E-57.md) · 146 words
+- [N.J.S.A. 17:48E-58. Documents considered public records; exceptions](17-48E-58.md) · 165 words
+- [N.J.S.A. 17:48E-59. Conversion effective; conditions](17-48E-59.md) · 165 words
+- [N.J.S.A. 17:48E-60. Abandonment, amendment of plan of conversion](17-48E-60.md) · 74 words
+- [N.J.S.A. 17:48E-61. Directors, officers continue to serve](17-48E-61.md) · 49 words
+- [N.J.S.A. 17:48E-62. Participation of Attorney General](17-48E-62.md) · 52 words
+- [N.J.S.A. 17:48E-63. Orders, rules, regulations](17-48E-63.md) · 35 words
+- [N.J.S.A. 17:48E-64. Construction of act](17-48E-64.md) · 93 words
+- [N.J.S.A. 17:48E-65. Requirements prior to action constituting material change in form](17-48E-65.md) · 91 words
+- [N.J.S.A. 17:48E-66. Notification of action constituting material change in form, procedure](17-48E-66.md) · 567 words
+- [N.J.S.A. 17:48E-67. Petition for review of foundation plan](17-48E-67.md) · 1,275 words
+- [N.J.S.A. 17:48E-68. Foundations; board, membership](17-48E-68.md) · 316 words

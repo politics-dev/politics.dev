@@ -1,0 +1,49 @@
+# N.J.S.A. 18A:64J
+
+New Jersey Statutes, Title 18A. Education, chapter 64J. Code id: `us-nj/statutes`. 45 sections, 4,876 words. Edition: updated through P.L.2026, c.90, and J.R.2. [All chapters](../CHAPTERS.md).
+
+- [N.J.S.A. 18A:64J-1. Hazardous, toxic substance management center](18A-64J-1.md) · 66 words
+- [N.J.S.A. 18A:64J-2. Definitions](18A-64J-2.md) · 418 words
+- [N.J.S.A. 18A:64J-3. Advanced Technology Center in Hazardous and Toxic Substance Management](18A-64J-3.md) · 93 words
+- [N.J.S.A. 18A:64J-4. Director](18A-64J-4.md) · 24 words
+- [N.J.S.A. 18A:64J-5. Procedures](18A-64J-5.md) · 61 words
+- [N.J.S.A. 18A:64J-6. Annual budget requests](18A-64J-6.md) · 15 words
+- [N.J.S.A. 18A:64J-7. Functions of center](18A-64J-7.md) · 116 words
+- [N.J.S.A. 18A:64J-8. Food technology center establishment](18A-64J-8.md) · 126 words
+- [N.J.S.A. 18A:64J-9. Definitions](18A-64J-9.md) · 384 words
+- [N.J.S.A. 18A:64J-10. Center at Cook College](18A-64J-10.md) · 50 words
+- [N.J.S.A. 18A:64J-11. Appointment of director](18A-64J-11.md) · 28 words
+- [N.J.S.A. 18A:64J-12. Duties of director](18A-64J-12.md) · 50 words
+- [N.J.S.A. 18A:64J-13. Annual budget request](18A-64J-13.md) · 13 words
+- [N.J.S.A. 18A:64J-14. Functions of center](18A-64J-14.md) · 127 words
+- [N.J.S.A. 18A:64J-15. Biotechnology center establishment](18A-64J-15.md) · 133 words
+- [N.J.S.A. 18A:64J-16. Definitions](18A-64J-16.md) · 387 words
+- [N.J.S.A. 18A:64J-17. Advanced Technology Center in Biotechnology](18A-64J-17.md) · 78 words
+- [N.J.S.A. 18A:64J-18. Appointment of director](18A-64J-18.md) · 26 words
+- [N.J.S.A. 18A:64J-19. Duties of director](18A-64J-19.md) · 46 words
+- [N.J.S.A. 18A:64J-20. Annual budget request](18A-64J-20.md) · 13 words
+- [N.J.S.A. 18A:64J-21. Functions of center](18A-64J-21.md) · 81 words
+- [N.J.S.A. 18A:64J-22. Industrial ceramics center establishment](18A-64J-22.md) · 83 words
+- [N.J.S.A. 18A:64J-23. Definitions](18A-64J-23.md) · 387 words
+- [N.J.S.A. 18A:64J-24. Center at Rutgers](18A-64J-24.md) · 50 words
+- [N.J.S.A. 18A:64J-25. Appointment of director](18A-64J-25.md) · 28 words
+- [N.J.S.A. 18A:64J-26. Duties of director](18A-64J-26.md) · 50 words
+- [N.J.S.A. 18A:64J-27. Annual budget request](18A-64J-27.md) · 13 words
+- [N.J.S.A. 18A:64J-28. Functions of center](18A-64J-28.md) · 76 words
+- [N.J.S.A. 18A:64J-29. Findings, declarations](18A-64J-29.md) · 123 words
+- [N.J.S.A. 18A:64J-30. Definitions](18A-64J-30.md) · 379 words
+- [N.J.S.A. 18A:64J-31. Biomolecular research center](18A-64J-31.md) · 60 words
+- [N.J.S.A. 18A:64J-32. Peer review panel](18A-64J-32.md) · 63 words
+- [N.J.S.A. 18A:64J-33. Certification of need; designation of location](18A-64J-33.md) · 116 words
+- [N.J.S.A. 18A:64J-34. Appointment of director](18A-64J-34.md) · 83 words
+- [N.J.S.A. 18A:64J-35. Annual budget request](18A-64J-35.md) · 16 words
+- [N.J.S.A. 18A:64J-36. Functions of center](18A-64J-36.md) · 126 words
+- [N.J.S.A. 18A:64J-37. Existing programs continued](18A-64J-37.md) · 37 words
+- [N.J.S.A. 18A:64J-38. Findings, declarations](18A-64J-38.md) · 119 words
+- [N.J.S.A. 18A:64J-39. Definitions](18A-64J-39.md) · 377 words
+- [N.J.S.A. 18A:64J-40. Polymer processing, surface modification center](18A-64J-40.md) · 86 words
+- [N.J.S.A. 18A:64J-41. Subject to commission certification](18A-64J-41.md) · 84 words
+- [N.J.S.A. 18A:64J-42. Appointment of director](18A-64J-42.md) · 28 words
+- [N.J.S.A. 18A:64J-43. Duties of director](18A-64J-43.md) · 49 words
+- [N.J.S.A. 18A:64J-44. Annual budget request](18A-64J-44.md) · 16 words
+- [N.J.S.A. 18A:64J-45. Functions of center](18A-64J-45.md) · 92 words
