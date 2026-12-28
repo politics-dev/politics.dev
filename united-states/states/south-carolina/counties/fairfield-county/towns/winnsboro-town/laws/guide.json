@@ -1,0 +1,695 @@
+{
+ "us-sc-winnsboro-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 471,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town charter of 1903, editor's notes on earlier charters",
+    "first": 3,
+    "last": 3,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code designation, definitions, rules of construction, amendments, severability, penalties",
+    "first": 6,
+    "last": 17,
+    "sections": 12
+   },
+   {
+    "key": "11",
+    "file": "11-town-boundaries-and-history.md",
+    "label": "Chapter 11. Town boundaries and history",
+    "name": "Town boundaries and history",
+    "about": "Corporate limits, incorporation history, historical sketch, districts",
+    "first": 19,
+    "last": 22,
+    "sections": 4
+   },
+   {
+    "key": "30",
+    "file": "30-town-council-and-elections.md",
+    "label": "Chapter 30. Town council and elections",
+    "name": "Town council and elections",
+    "about": "Council meetings, voting, ordinances, mayor and council terms, election rules, notices",
+    "first": 29,
+    "last": 54,
+    "sections": 26
+   },
+   {
+    "key": "31",
+    "file": "31-town-manager.md",
+    "label": "Chapter 31. Town manager",
+    "name": "Town manager",
+    "about": "Manager appointment and removal, powers and duties, town seal, other departments",
+    "first": 56,
+    "last": 70,
+    "sections": 15
+   },
+   {
+    "key": "32",
+    "file": "32-police-department.md",
+    "label": "Chapter 32. Police department",
+    "name": "Police department",
+    "about": "Police establishment, resisting arrest, curfews, emergency powers, civil emergencies",
+    "first": 74,
+    "last": 87,
+    "sections": 13
+   },
+   {
+    "key": "33",
+    "file": "33-property-taxes.md",
+    "label": "Chapter 33. Property taxes",
+    "name": "Property taxes",
+    "about": "Tax levy, due dates, delinquency penalties, tax sales, liens, collector duties",
+    "first": 91,
+    "last": 119,
+    "sections": 29
+   },
+   {
+    "key": "34",
+    "file": "34-purchasing-and-contracts.md",
+    "label": "Chapter 34. Purchasing and contracts",
+    "name": "Purchasing and contracts",
+    "about": "Purchasing agent duties, formal contracts, bids, bid deposits, surplus stock, gifts",
+    "first": 121,
+    "last": 134,
+    "sections": 14
+   },
+   {
+    "key": "35",
+    "file": "35-municipal-court.md",
+    "label": "Chapter 35. Municipal court",
+    "name": "Municipal court",
+    "about": "Court creation, jurisdiction, judge appointment, term, compensation, appearance bonds",
+    "first": 136,
+    "last": 148,
+    "sections": 13
+   },
+   {
+    "key": "36",
+    "file": "36-personnel-and-town-property.md",
+    "label": "Chapter 36. Personnel and town property",
+    "name": "Personnel and town property",
+    "about": "At-will employment, complaints, expense reimbursement, public buildings, vehicles, disability access",
+    "first": 153,
+    "last": 164,
+    "sections": 11
+   },
+   {
+    "key": "50",
+    "file": "50-utility-departments.md",
+    "label": "Chapter 50. Utility departments",
+    "name": "Utility departments",
+    "about": "Utility connection rules, development impact fees, security deposits, interconnection standards, gas system",
+    "first": 167,
+    "last": 174,
+    "sections": 8
+   },
+   {
+    "key": "51",
+    "file": "51-garbage-collection.md",
+    "label": "Chapter 51. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Garbage disposal, containers, collection rules, annual review",
+    "first": 176,
+    "last": 179,
+    "sections": 4
+   },
+   {
+    "key": "52",
+    "file": "52-gas-and-electric-service.md",
+    "label": "Chapter 52. Gas and electric service",
+    "name": "Gas and electric service",
+    "about": "Rates, meters, billing, payment due dates, disconnection, tampering, special needs forms",
+    "first": 183,
+    "last": 200,
+    "sections": 17
+   },
+   {
+    "key": "53",
+    "file": "53-water-service.md",
+    "label": "Chapter 53. Water service",
+    "name": "Water service",
+    "about": "Water meters, cross-connections, service deposits, water rates, drought management",
+    "first": 205,
+    "last": 235,
+    "sections": 30
+   },
+   {
+    "key": "54",
+    "file": "54-sewer-system.md",
+    "label": "Chapter 54. Sewer system",
+    "name": "Sewer system",
+    "about": "Sewer rules, prohibited substances, septic tanks, tap fees, sewer rates, grease",
+    "first": 240,
+    "last": 267,
+    "sections": 26
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-laws.md",
+    "label": "Chapter 70. Traffic laws",
+    "name": "Traffic laws",
+    "about": "State traffic law, licensed drivers, speed limits, bicycles, railroads, U-turns, through trucks",
+    "first": 269,
+    "last": 278,
+    "sections": 10
+   },
+   {
+    "key": "71",
+    "file": "71-parking-rules.md",
+    "label": "Chapter 71. Parking rules",
+    "name": "Parking rules",
+    "about": "Improper parking removal, repair parking, hazardous vehicles, two-hour parking, heavy vehicles",
+    "first": 280,
+    "last": 285,
+    "sections": 6
+   },
+   {
+    "key": "72",
+    "file": "72-parade-permits.md",
+    "label": "Chapter 72. Parade permits",
+    "name": "Parade permits",
+    "about": "Parade permits, routes, appeals, public conduct, revocation, post-parade cleanup",
+    "first": 287,
+    "last": 304,
+    "sections": 17
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous animals, running at large, rabies, impounding, nuisance animals, kennels",
+    "first": 309,
+    "last": 331,
+    "sections": 23
+   },
+   {
+    "key": "91",
+    "file": "91-street-trees.md",
+    "label": "Chapter 91. Street trees",
+    "name": "Street trees",
+    "about": "Tree board, street tree species, spacing, public tree care, topping, arborist licenses",
+    "first": 333,
+    "last": 352,
+    "sections": 20
+   },
+   {
+    "key": "92",
+    "file": "92-fire-department.md",
+    "label": "Chapter 92. Fire department",
+    "name": "Fire department",
+    "about": "Volunteer fire members, hose and equipment, false alarms, fire prevention code, variances",
+    "first": 356,
+    "last": 366,
+    "sections": 11
+   },
+   {
+    "key": "94",
+    "file": "94-street-obstructions.md",
+    "label": "Chapter 94. Street obstructions",
+    "name": "Street obstructions",
+    "about": "Obstruction permits, building materials in streets, barricades, overhanging obstructions, restoration",
+    "first": 370,
+    "last": 381,
+    "sections": 12
+   },
+   {
+    "key": "95",
+    "file": "95-town-parks.md",
+    "label": "Chapter 95. Town parks",
+    "name": "Town parks",
+    "about": "Protecting park plants and trees, Fortune Springs Park, prohibited park acts",
+    "first": 383,
+    "last": 383,
+    "sections": 1
+   },
+   {
+    "key": "96",
+    "file": "96-property-nuisances.md",
+    "label": "Chapter 96. Property nuisances",
+    "name": "Property nuisances",
+    "about": "Dwelling repairs, weeds, motor vehicles, littering, unfit buildings, demolition, penalties",
+    "first": 385,
+    "last": 399,
+    "sections": 15
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses.md",
+    "label": "Chapter 110. Business licenses",
+    "name": "Business licenses",
+    "about": "License tax, registration, deductions, notices, denial, revocation, appeals, classifications",
+    "first": 402,
+    "last": 421,
+    "sections": 20
+   },
+   {
+    "key": "111",
+    "file": "111-loudspeakers-and-posting.md",
+    "label": "Chapter 111. Loudspeakers and posting",
+    "name": "Loudspeakers and posting",
+    "about": "Loudspeaker rules, posting signs on public and private property, easements",
+    "first": 423,
+    "last": 426,
+    "sections": 4
+   },
+   {
+    "key": "112",
+    "file": "112-vehicle-licenses.md",
+    "label": "Chapter 112. Vehicle licenses",
+    "name": "Vehicle licenses",
+    "about": "Town vehicle license, liability insurance, license display, driver name records",
+    "first": 428,
+    "last": 432,
+    "sections": 5
+   },
+   {
+    "key": "113",
+    "file": "113-beer-and-wine-sales.md",
+    "label": "Chapter 113. Beer and wine sales",
+    "name": "Beer and wine sales",
+    "about": "Beer and wine consumption rules, curb service ban, music machines, performance bonds",
+    "first": 434,
+    "last": 437,
+    "sections": 4
+   },
+   {
+    "key": "130",
+    "file": "130-misdemeanors-and-public-order.md",
+    "label": "Chapter 130. Misdemeanors and public order",
+    "name": "Misdemeanors and public order",
+    "about": "Loitering, disorderly conduct, trespass, prostitution, public intoxication, face masks, penalties",
+    "first": 440,
+    "last": 452,
+    "sections": 13
+   },
+   {
+    "key": "131",
+    "file": "131-drug-paraphernalia.md",
+    "label": "Chapter 131. Drug paraphernalia",
+    "name": "Drug paraphernalia",
+    "about": "Possession, manufacture, delivery and advertising ban, minors, civil forfeiture, penalties",
+    "first": 454,
+    "last": 461,
+    "sections": 8
+   },
+   {
+    "key": "132",
+    "file": "132-fireworks.md",
+    "label": "Chapter 132. Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks sale licenses, discharge ban, contraband rules, public displays",
+    "first": 463,
+    "last": 467,
+    "sections": 5
+   },
+   {
+    "key": "150",
+    "file": "150-building-codes-and-permits.md",
+    "label": "Chapter 150. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building, electrical, plumbing, gas and housing codes, permit fees, inspections, homeowner rules",
+    "first": 476,
+    "last": 500,
+    "sections": 24
+   },
+   {
+    "key": "151",
+    "file": "151-historic-preservation.md",
+    "label": "Chapter 151. Historic preservation",
+    "name": "Historic preservation",
+    "about": "Architectural review board, historic property inventory, certificates of appropriateness, design guidelines, appeals",
+    "first": 502,
+    "last": 512,
+    "sections": 11
+   },
+   {
+    "key": "152",
+    "file": "152-erosion-and-sediment-control.md",
+    "label": "Chapter 152. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Grading permits, erosion control plans, inspections, variances, stormwater management, penalties",
+    "first": 516,
+    "last": 537,
+    "sections": 22
+   },
+   {
+    "key": "153",
+    "file": "153-trailer-parks.md",
+    "label": "Chapter 153. Trailer parks",
+    "name": "Trailer parks",
+    "about": "Trailer park licenses, sanitation, space requirements, trailer additions, occupancy records",
+    "first": 539,
+    "last": 546,
+    "sections": 8
+   },
+   {
+    "key": "154",
+    "file": "154-planning-and-zoning.md",
+    "label": "Chapter 154. Planning and zoning",
+    "name": "Planning and zoning",
+    "about": "Annexation road standards, vested rights, planning commission, bylaws, zoning ordinance, design standards",
+    "first": 553,
+    "last": 561,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must go in a covered, rodent-proof container of 20 to 90 gallons, not in streets or alleys. Residential containers are collected weekly, per Council schedule.",
+    "sections": [
+     177,
+     178
+    ],
+    "cites": [
+     {
+      "n": 177,
+      "name": "§ 51.02",
+      "file": "51-garbage-collection.md"
+     },
+     {
+      "n": 178,
+      "name": "§ 51.03",
+      "file": "51-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No fixed height is set. Grass or weeds at an unsightly height are a nuisance. After notice, owners or occupants must cut them within 14 days.",
+    "sections": [
+     388,
+     385
+    ],
+    "cites": [
+     {
+      "n": 388,
+      "name": "§ 96.04",
+      "file": "96-property-nuisances.md"
+     },
+     {
+      "n": 385,
+      "name": "§ 96.01",
+      "file": "96-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs must be kept under restraint or confinement; an unrestrained dog is running at large. Dogs in hunting under owner control, obedience, show, tracking, herding or lure-course events are exempt.",
+    "sections": [
+     312,
+     310
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 90.04",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 310,
+      "name": "§ 90.02",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Animals that attack people or domestic animals without provocation, or trained for fighting, are dangerous. Keep them indoors or in a locked pen with 6-foot sides or a secure top.",
+    "sections": [
+     311
+    ],
+    "cites": [
+     {
+      "n": 311,
+      "name": "§ 90.03",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperative vehicles can't stay on property over 48 hours unless covered or enclosed. Cars parked on residential lots over 72 hours need current plates.",
+    "sections": [
+     390
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 96.06",
+      "file": "96-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Tractor-trailers, trucks over a two-ton load capacity or weighing over 10,000 pounds empty, except pickups, can't park in residential districts. RVs and campers are exempt if they comply with zoning.",
+    "sections": [
+     285
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 71.08",
+      "file": "71-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making a disturbance or loud noise on town streets or sidewalks is unlawful. Using a loudspeaker or sound equipment on town streets needs a written permit from the Town Manager.",
+    "sections": [
+     442,
+     423
+    ],
+    "cites": [
+     {
+      "n": 442,
+      "name": "§ 130.03",
+      "file": "130-misdemeanors-and-public-order.md"
+     },
+     {
+      "n": 423,
+      "name": "§ 111.01",
+      "file": "111-loudspeakers-and-posting.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits are required to build, alter, move, remove or improve buildings or structures in town. Designated historic properties need a certificate of appropriateness first.",
+    "sections": [
+     482,
+     510
+    ],
+    "cites": [
+     {
+      "n": 482,
+      "name": "§ 150.017",
+      "file": "150-building-codes-and-permits.md"
+     },
+     {
+      "n": 510,
+      "name": "§ 151.09",
+      "file": "151-historic-preservation.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off fireworks in town is barred except as state law allows. Fireworks state law does not classify as permissible are contraband and may be seized.",
+    "sections": [
+     465,
+     466
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 132.03",
+      "file": "132-fireworks.md"
+     },
+     {
+      "n": 466,
+      "name": "§ 132.04",
+      "file": "132-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In a severe drought phase, filling or maintaining public or private swimming pools is a mandatory restriction. The phase starts on a committee notice or drought trigger levels.",
+    "sections": [
+     226
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 53.45",
+      "file": "53-water-service.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The town can order unsafe or unsanitary dwellings repaired, closed or demolished; if the owner doesn't comply, the Manager may step in.",
+    "sections": [
+     389
+    ],
+    "cites": [
+     {
+      "n": 389,
+      "name": "§ 96.05",
+      "file": "96-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty can bring a fine up to $300 or up to 30 days' imprisonment. Each day it continues counts as a separate offense.",
+    "sections": [
+     17
+    ],
+    "cites": [
+     {
+      "n": 17,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew?",
+    "a": "Only after the Mayor proclaims a civil emergency can a general curfew be ordered. It applies to everyone in the area the Mayor chooses.",
+    "sections": [
+     86,
+     83
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "§ 32.23",
+      "file": "32-police-department.md"
+     },
+     {
+      "n": 83,
+      "name": "Curfew",
+      "file": "32-police-department.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Where can I put a garage sale sign?",
+    "a": "Signs and ads may not be placed on public property or public easements. On private property or easements, they need the owner's or lessee's written consent.",
+    "sections": [
+     424,
+     426
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 111.02",
+      "file": "111-loudspeakers-and-posting.md"
+     },
+     {
+      "n": 426,
+      "name": "§ 111.04",
+      "file": "111-loudspeakers-and-posting.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Businesses subject to the license chapter must get a license before operating. Licenses are due each year by April 30. Coverage depends on a classification index.",
+    "sections": [
+     405,
+     406
+    ],
+    "cites": [
+     {
+      "n": 405,
+      "name": "§ 110.04",
+      "file": "110-business-licenses.md"
+     },
+     {
+      "n": 406,
+      "name": "§ 110.05",
+      "file": "110-business-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Zoning: the town's zoning ordinance is adopted by reference (§ 154.30), so district rules and setbacks aren't here.",
+   "Building code: the town's Building Code is adopted by reference (§ 150.016), so construction standards aren't here.",
+   "Traffic: the state Uniform Traffic Act is adopted by reference (§ 70.01), so state driving rules aren't here."
+  ],
+  "topics": {
+   "pets-and-animals": 24,
+   "yards-and-weeds": 20,
+   "noise": 4,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 11,
+   "traffic": 28,
+   "streets-and-sidewalks": 25,
+   "building-and-permits": 51,
+   "zoning": 25,
+   "housing-and-rentals": 12,
+   "nuisances": 20,
+   "business-licenses": 33,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 18,
+   "signs": 5,
+   "utilities": 97,
+   "taxes-and-fees": 63,
+   "parks-and-public-property": 20,
+   "public-offenses": 39,
+   "health": 17,
+   "emergencies": 18,
+   "enforcement": 76,
+   "government": 126
+  }
+ }
+}

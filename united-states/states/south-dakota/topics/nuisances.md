@@ -1,0 +1,70 @@
+# Nuisances across South Dakota
+
+[United States](../../../README.md) › [South Dakota](../README.md) › **Nuisances**
+
+29 places in this repo have sections about junk, blight, dangerous buildings, graffiti. Compare how each one handles it, or find an idea worth adapting. Topics and answers are an AI-written guide, not the law, and a place that isn't listed can still have a rule.
+
+## What can be done about an abandoned or unsafe building?
+
+| Place | Answer | Law |
+| --- | --- | --- |
+| Aberdeen, SD | Owners of a nuisance vacant building must register within 30 days, keep it secured, and pay an annual fee. Fees are due before building permits, except demolition permits. | [§ 26-137](../counties/brown-county/towns/aberdeen/laws/city-code-locus/26-nuisances-and-vacant-buildings.md#664), [§ 26-138](../counties/brown-county/towns/aberdeen/laws/city-code-locus/26-nuisances-and-vacant-buildings.md#665) |
+| Armour, SD | Building Official may inspect unsafe buildings after trying to reach the owner. Unsightly junk that is a health hazard or lowers nearby property values is a nuisance. | [§ 150.03](../counties/douglas-county/towns/armour/laws/city-code-locus/150-substandard-buildings.md#373), [§ 92.02](../counties/douglas-county/towns/armour/laws/city-code-locus/92-nuisances-and-abandoned-cars.md#261) |
+| Belle Fourche, SD | The city may remedy dangerous buildings and require all buildings to be kept in a safe condition. Conditions that endanger health or safety are nuisances. | [§ 2.36.040](../counties/butte-county/towns/belle-fourche/laws/city-code-locus/02-city-government-and-boards.md#383), [§ 8.24.030](../counties/butte-county/towns/belle-fourche/laws/city-code-locus/08-health-garbage-and-nuisances.md#830) |
+| Britton, SD | Buildings an official declares unsafe may be ordered strengthened or restored to safe condition. Unsafe nonconforming buildings can't be rebuilt except under the district's rules. | [§ 17.56.050](../counties/marshall-county/towns/britton/laws/city-code-locus/17-zoning-2.md#705) |
+| Brookings, SD | Abandoned, boarded-up or unfinished buildings after a permit expires, and broken windows, are public nuisances. Building officials can order emergency repairs on designated historic properties. | [§ 22-342](../counties/brookings-county/towns/brookings/laws/city-code-locus/22-rental-housing-and-building-code.md#530), [§ 46-41](../counties/brookings-county/towns/brookings/laws/city-code-locus/46-historic-preservation.md#893) |
+| Burke, SD | The adopted Property Maintenance Code covers condemning and demolishing unfit buildings. A condemned building cannot be rebuilt for a non-conforming use. | [§ 150.01](../counties/gregory-county/towns/burke/laws/city-code-locus/150-building-and-property-rules.md#429), [§ 152.131](../counties/gregory-county/towns/burke/laws/city-code-locus/152-zoning.md#498) |
+| Flandreau, SD | In residential areas, buildings may not be kept in worse repair than nearby properties, including exterior surfaces, doors, windows and fences. | [§ 92.18](../counties/moody-county/towns/flandreau/laws/city-code-locus/92-nuisances-and-litter.md#267) |
+| Fort Pierre, SD | Vacant or dangerous buildings may be repaired or removed by the city. Owners who don't fix a violation face $200, plus $200 weekly, starting 40 days after notice. | [§ 150.35](../counties/stanley-county/towns/fort-pierre/laws/city-code-locus/150-building-and-fire-codes.md#588), [§ 150.99](../counties/stanley-county/towns/fort-pierre/laws/city-code-locus/150-building-and-fire-codes.md#604) |
+| Hot Springs, SD | Owners must register a vacant structure with the city within 30 days of vacancy. Registered vacant structures must be kept secure and in line with neighborhood standards. | [§ 95.38](../counties/fall-river-county/towns/hot-springs/laws/city-code-locus/95-nuisances-and-vacant-buildings.md#315), [§ 95.40](../counties/fall-river-county/towns/hot-springs/laws/city-code-locus/95-nuisances-and-vacant-buildings.md#317) |
+| Huron, SD | The city building official may declare a building dangerous and unsafe. Repairs to put it in safe condition cannot exceed 50% of fair market value. | [§ 25.02.060](../counties/beadle-county/towns/huron/laws/city-code-locus/25-historic-preservation.md#1966), [§ 23.10.004](../counties/beadle-county/towns/huron/laws/city-code-locus/23-zoning-code-2.md#1621) |
+| Madison, SD | A building unfit for habitation, or a more than ordinarily dangerous fire hazard, is declared a nuisance. So are junk, rubbish and rank weeds on property. | [§ 24-20](../counties/lake-county/towns/madison/laws/city-code-locus/24-nuisances-and-unfit-buildings.md#546) |
+| Miller, SD | Abandoned, boarded-up, partly destroyed or unfinished buildings are a public nuisance when kept below neighbors' upkeep. Repair of a building an official declared unsafe is allowed. | [§ 24-109](../counties/hand-county/towns/miller/laws/city-code-locus/24-nuisances-and-abatement.md#426), [§ 38-324](../counties/hand-county/towns/miller/laws/city-code-locus/38-water-and-sewer-service.md#719) |
+| Mitchell, SD | A building the building official declares unsafe may be restored to safe condition even past the usual 50 percent repair limit, § 10-10-1. Abandoned refrigerators reachable by children are a nuisance, § 5-3-4. | [§ 10-10-1](../counties/davison-county/towns/mitchell/laws/city-code-locus/10-zoning-code-2.md#605), [§ 5-3-4](../counties/davison-county/towns/mitchell/laws/city-code-locus/05-fireworks-airport-and-nuisances.md#190) |
+| Plankinton, SD | A building damaged 50% of its value by fire, decay or collapse goes before City Council, where the owner must show why it should not be torn down. | [§ 150.40](../counties/aurora-county/towns/plankinton/laws/city-code-locus/150-building-permits-and-excavations.md#573), [§ 150.59](../counties/aurora-county/towns/plankinton/laws/city-code-locus/150-building-permits-and-excavations.md#579) |
+| Rapid City, SD | A building that is neglected, dilapidated, unsecured or abandoned, and invites children, vagrants or crime, counts as dangerous. Unsafe conditions must be repaired or replaced. | [§ 15.14.080](../counties/pennington-county/towns/rapid-city/laws/city-code-locus/15-building-and-construction-codes-2.md#1935), [§ 15.14.170](../counties/pennington-county/towns/rapid-city/laws/city-code-locus/15-building-and-construction-codes-2.md#1944) |
+| Redfield, SD | Abandoned, boarded-up or partly destroyed buildings are a public nuisance. Unsafe buildings in residential districts also fall under 15.20.030. | [§ 8.28.040](../counties/spink-county/towns/redfield/laws/city-code-locus/08-nuisances-and-sanitation.md#647), [§ 15.20.030](../counties/spink-county/towns/redfield/laws/city-code-locus/15-building-and-housing-rules.md#1194) |
+| Salem, SD | The code official can order an unsafe building repaired, boarded or demolished. Stalled construction for over 18 months requires demolition. Vacant, unfit buildings idle for six months count as dangerous. | [§ 110.1](../counties/mccook-county/towns/salem/laws/city-code-locus/b110-property-maintenance-code.md#567), [§ 3.0102](../counties/mccook-county/towns/salem/laws/city-code-locus/003-nuisances-and-garbage.md#71) |
+| Selby, SD | The fire chief can order an owner or occupant to repair an unsafe chimney or flue in any building; each day of violation is a separate offense. | [§ 11.12.030](../counties/walworth-county/towns/selby/laws/city-code-locus/11-building-and-fire-safety.md#253) |
+| Sioux Falls, SD | Vacant buildings must be registered within 30 days and kept secured. Fees start at $1,000 a year, or $2,000 in historic districts. Unsafe buildings can be ordered repaired or demolished. | [§ 150.157](../counties/minnehaha-county/towns/sioux-falls/laws/city-code-locus/e150-electrical-licenses-and-vacant-buildings.md#2366), [§ 150.158](../counties/minnehaha-county/towns/sioux-falls/laws/city-code-locus/e150-electrical-licenses-and-vacant-buildings.md#2367), [§ 150.096](../counties/minnehaha-county/towns/sioux-falls/laws/city-code-locus/d150-property-maintenance-code.md#2337) |
+| Spearfish, SD | Under the adopted property maintenance code, buildings that endanger life or safety may be repaired, vacated or demolished. | [§ 150.020](../counties/lawrence-county/towns/spearfish/laws/city-code-locus/150-building-codes-and-addresses.md#748) |
+| Springfield, SD | Abandoned or badly damaged buildings can be declared dangerous. If repairs don't start within 30 days of final notice, the council may post and vacate them. | [§ 90.040](../counties/bon-homme-county/towns/springfield/laws/city-code-locus/90-nuisances-and-litter.md#335), [§ 90.048](../counties/bon-homme-county/towns/springfield/laws/city-code-locus/90-nuisances-and-litter.md#343) |
+| Sturgis, SD | If a structure is damaged or decayed to 50% of its value, the owner must respond in writing within 15 days of notice. The Building Inspector can order unlawful or dangerous buildings removed. | [§ 150.006](../counties/meade-county/towns/sturgis/laws/city-code-locus/150-construction-and-grading-permits.md#940), [§ 150.046](../counties/meade-county/towns/sturgis/laws/city-code-locus/150-construction-and-grading-permits.md#956) |
+| Vermillion, SD | Rental units that stay out of compliance after notices and hearings are declared unfit for rental, and their registration is canceled. Only rental housing is covered here. | [§ 94.08](../counties/clay-county/towns/vermillion/laws/city-code-locus/094-rental-housing-rules.md#488) |
+| Webster, SD | Abandoned, boarded or partly destroyed buildings are a public nuisance. The city may clean up and bill the costs; unpaid bills after 90 days go to property taxes. | [§ 92.15](../counties/day-county/towns/webster/laws/city-code-locus/92-weeds-and-property-maintenance.md#374), [§ 92.21](../counties/day-county/towns/webster/laws/city-code-locus/92-weeds-and-property-maintenance.md#380) |
+| Winner, SD | Buildings with code defects that endanger health or safety are dangerous buildings. Nuisance vacant buildings must be registered within 30 days and carry an annual city fee. | [§ 151.063](../counties/tripp-county/towns/winner/laws/city-code-locus/151-building-permits-and-dangerous-buildings.md#718), [§ 95.42](../counties/tripp-county/towns/winner/laws/city-code-locus/95-weeds-litter-and-vacant-buildings.md#459), [§ 95.43](../counties/tripp-county/towns/winner/laws/city-code-locus/95-weeds-litter-and-vacant-buildings.md#460) |
+| Yankton, SD | A building with no repair or demolition started 30 days after final notice is declared dangerous and ordered vacated. Repairs must meet current building code, or the owner may demolish. | [§ 7-66](../counties/yankton-county/towns/yankton/laws/city-code-locus/07-building-codes-and-cemetery.md#283), [§ 7-64](../counties/yankton-county/towns/yankton/laws/city-code-locus/07-building-codes-and-cemetery.md#281) |
+
+## All sections on this topic
+
+| Place | Sections |
+| --- | ---: |
+| [Aberdeen, SD](../counties/brown-county/towns/aberdeen/laws/city-code-locus/topics/nuisances.md) | 43 |
+| [Armour, SD](../counties/douglas-county/towns/armour/laws/city-code-locus/topics/nuisances.md) | 37 |
+| [Belle Fourche, SD](../counties/butte-county/towns/belle-fourche/laws/city-code-locus/topics/nuisances.md) | 35 |
+| [Bison Town, SD](../counties/perkins-county/towns/bison-town/laws/city-code-locus/topics/nuisances.md) | 15 |
+| [Britton, SD](../counties/marshall-county/towns/britton/laws/city-code-locus/topics/nuisances.md) | 26 |
+| [Brookings, SD](../counties/brookings-county/towns/brookings/laws/city-code-locus/topics/nuisances.md) | 69 |
+| [Burke, SD](../counties/gregory-county/towns/burke/laws/city-code-locus/topics/nuisances.md) | 27 |
+| [Custer, SD](../counties/custer-county/towns/custer/laws/city-code-locus/topics/nuisances.md) | 25 |
+| [Flandreau, SD](../counties/moody-county/towns/flandreau/laws/city-code-locus/topics/nuisances.md) | 16 |
+| [Fort Pierre, SD](../counties/stanley-county/towns/fort-pierre/laws/city-code-locus/topics/nuisances.md) | 40 |
+| [Hot Springs, SD](../counties/fall-river-county/towns/hot-springs/laws/city-code-locus/topics/nuisances.md) | 36 |
+| [Huron, SD](../counties/beadle-county/towns/huron/laws/city-code-locus/topics/nuisances.md) | 61 |
+| [Madison, SD](../counties/lake-county/towns/madison/laws/city-code-locus/topics/nuisances.md) | 25 |
+| [McLaughlin, SD](../counties/corson-county/towns/mclaughlin/laws/city-code-locus/topics/nuisances.md) | 17 |
+| [Miller, SD](../counties/hand-county/towns/miller/laws/city-code-locus/topics/nuisances.md) | 39 |
+| [Mitchell, SD](../counties/davison-county/towns/mitchell/laws/city-code-locus/topics/nuisances.md) | 28 |
+| [Plankinton, SD](../counties/aurora-county/towns/plankinton/laws/city-code-locus/topics/nuisances.md) | 21 |
+| [Rapid City, SD](../counties/pennington-county/towns/rapid-city/laws/city-code-locus/topics/nuisances.md) | 91 |
+| [Redfield, SD](../counties/spink-county/towns/redfield/laws/city-code-locus/topics/nuisances.md) | 57 |
+| [Salem, SD](../counties/mccook-county/towns/salem/laws/city-code-locus/topics/nuisances.md) | 32 |
+| [Selby, SD](../counties/walworth-county/towns/selby/laws/city-code-locus/topics/nuisances.md) | 10 |
+| [Sioux Falls, SD](../counties/minnehaha-county/towns/sioux-falls/laws/city-code-locus/topics/nuisances.md) | 59 |
+| [Spearfish, SD](../counties/lawrence-county/towns/spearfish/laws/city-code-locus/topics/nuisances.md) | 26 |
+| [Springfield, SD](../counties/bon-homme-county/towns/springfield/laws/city-code-locus/topics/nuisances.md) | 36 |
+| [Sturgis, SD](../counties/meade-county/towns/sturgis/laws/city-code-locus/topics/nuisances.md) | 57 |
+| [Vermillion, SD](../counties/clay-county/towns/vermillion/laws/city-code-locus/topics/nuisances.md) | 35 |
+| [Webster, SD](../counties/day-county/towns/webster/laws/city-code-locus/topics/nuisances.md) | 43 |
+| [Winner, SD](../counties/tripp-county/towns/winner/laws/city-code-locus/topics/nuisances.md) | 91 |
+| [Yankton, SD](../counties/yankton-county/towns/yankton/laws/city-code-locus/topics/nuisances.md) | 35 |

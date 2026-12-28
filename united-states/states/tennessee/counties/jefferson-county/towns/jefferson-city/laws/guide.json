@@ -1,0 +1,408 @@
+{
+ "us-tn-jefferson-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 113,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adoption procedures set by city charter",
+    "first": 3,
+    "last": 27,
+    "sections": 17
+   },
+   {
+    "key": "4",
+    "file": "04.md",
+    "label": "Chapter 4",
+    "name": "",
+    "about": "Administration, definitions, hepatitis B and HIV post-exposure management",
+    "first": 28,
+    "last": 39,
+    "sections": 9
+   },
+   {
+    "key": "5",
+    "file": "05.md",
+    "label": "Chapter 5",
+    "name": "",
+    "about": "Items with monetary value, surplus property, definitions, existing buildings",
+    "first": 40,
+    "last": 56,
+    "sections": 14
+   },
+   {
+    "key": "8",
+    "file": "08-beer-permits.md",
+    "label": "Chapter 8. Beer permits",
+    "name": "Beer permits",
+    "about": "Beer permit revocation, suspension, civil penalties in lieu",
+    "first": 57,
+    "last": 80,
+    "sections": 20
+   },
+   {
+    "key": "12",
+    "file": "12-building-code.md",
+    "label": "Chapter 12. Building code",
+    "name": "Building code",
+    "about": "International Building Code amendments, administration, one- and two-family dwellings",
+    "first": 81,
+    "last": 94,
+    "sections": 13
+   },
+   {
+    "key": "13",
+    "file": "13-junkyards.md",
+    "label": "Chapter 13. Junkyards",
+    "name": "Junkyards",
+    "about": "Junk and junkyard definitions",
+    "first": 96,
+    "last": 101,
+    "sections": 5
+   },
+   {
+    "key": "14",
+    "file": "14-1.md",
+    "label": "Chapter 14 (part 1 of 2)",
+    "name": "",
+    "about": "Statutory authorization, findings of fact, and objectives",
+    "part": 1,
+    "parts": 2,
+    "first": 103,
+    "last": 103,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-2.md",
+    "label": "Chapter 14 (part 2 of 2)",
+    "name": "",
+    "about": "Stormwater design, permanent management, inspections, illicit discharges, existing sites",
+    "part": 2,
+    "parts": 2,
+    "first": 104,
+    "last": 106,
+    "sections": 2
+   },
+   {
+    "key": "15",
+    "file": "15.md",
+    "label": "Chapter 15",
+    "name": "",
+    "about": "Financial responsibility compliance, Shady Grove, New Market, Dandridge utility districts",
+    "first": 107,
+    "last": 127,
+    "sections": 18
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-1.md",
+    "label": "Chapter 18. Water and sewer (part 1 of 2)",
+    "name": "Water and sewer",
+    "about": "Service discontinuance, service charges, private sewage, drinking water, backflow devices",
+    "part": 1,
+    "parts": 2,
+    "first": 128,
+    "last": 135,
+    "sections": 8
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-2.md",
+    "label": "Chapter 18. Water and sewer (part 2 of 2)",
+    "name": "Water and sewer",
+    "about": "Fats, oils and grease control, reporting requirements",
+    "part": 2,
+    "parts": 2,
+    "first": 136,
+    "last": 143,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residents may set household garbage out at the curb under this code. Weekly curbside recycling takes paper, glass, plastics and aluminum cans.",
+    "sections": [
+     121,
+     122
+    ],
+    "cites": [
+     {
+      "n": 121,
+      "name": "Section",
+      "file": "15.md"
+     },
+     {
+      "n": 122,
+      "name": "Section",
+      "file": "15.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited. Listed examples include unnecessary horn blowing and motor racing or squealing tires. Noise that disturbs the public peace is prohibited too.",
+    "sections": [
+     74,
+     106
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "Section",
+      "file": "08-beer-permits.md"
+     },
+     {
+      "n": 106,
+      "name": "Section",
+      "file": "14-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and tenants must cut grass and weeds periodically. Once a code officer orders cutting of vegetation over one foot tall, not complying is unlawful.",
+    "sections": [
+     94
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "Section",
+      "file": "12-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must stay leashed or controlled at all times. Rabies shots are due April 1 and dog tags May 1 each year; tags cost two dollars.",
+    "sections": [
+     67,
+     68
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "Section",
+      "file": "08-beer-permits.md"
+     },
+     {
+      "n": 68,
+      "name": "Section",
+      "file": "08-beer-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Any animal other than dogs or cats needs a city health officer permit. It is issued only if the animals will not harm public health or cause a nuisance.",
+    "sections": [
+     67
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "Section",
+      "file": "08-beer-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off fireworks inside city limits is unlawful, except as the chapter allows, such as permitted public displays for civic or holiday events. Making or selling fireworks is banned.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "05.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles towing a trailer or over 24 feet may not park at an angle. Parking on sidewalks, in front of driveways, or within 15 feet of an intersection is prohibited.",
+    "sections": [
+     112
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "Section",
+      "file": "15.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door peddlers, transient vendors, solicitors and street barkers need a city permit, with a nonrefundable $20 fee. Charitable and subscription solicitors pay no fee. Some people are exempt.",
+    "sections": [
+     62
+    ],
+    "cites": [
+     {
+      "n": 62,
+      "name": "Section",
+      "file": "08-beer-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only after the city manager proclaims a civil emergency, and lasts up to 15 days. It is not written for minors specifically.",
+    "sections": [
+     142
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "Section",
+      "file": "18-water-and-sewer-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Public officers can order unfit buildings repaired, vacated or demolished. Demolition applies when repairs cost over half the building's value. The city can place a lien for its costs.",
+    "sections": [
+     98,
+     82
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "Section",
+      "file": "13-junkyards.md"
+     },
+     {
+      "n": 82,
+      "name": "Section",
+      "file": "12-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit bull terriers and mixes are defined as vicious dogs, as are dogs with a known tendency to attack people or animals. Owners must keep vicious dogs confined or restrained.",
+    "sections": [
+     69,
+     68
+    ],
+    "cites": [
+     {
+      "n": 69,
+      "name": "Section",
+      "file": "08-beer-permits.md"
+     },
+     {
+      "n": 68,
+      "name": "Section",
+      "file": "08-beer-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permit fees follow a valuation schedule, starting at $24 for work valued from $1 to $500, then rising with project value.",
+    "sections": [
+     81
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "§ 12-102",
+      "file": "12-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a state misdemeanor inside city limits is also a city offense. Violations of the traffic title are civil offenses, up to $50 per separate offense, unless otherwise provided.",
+    "sections": [
+     71,
+     113
+    ],
+    "cites": [
+     {
+      "n": 71,
+      "name": "Section",
+      "file": "08-beer-permits.md"
+     },
+     {
+      "n": 113,
+      "name": "Section",
+      "file": "15.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The zoning rules: the city adopts its zoning ordinance by reference (§ 14-201), so districts, setbacks and home business rules aren't here.",
+   "The building code: the 2018 International Building Code, as amended here (§ 12-102), so the rules for when a permit is required aren't here.",
+   "The residential code: the 2018 International Residential Code covers sheds and garages on one- and two-family homes (§ 12-701).",
+   "The fire code: the 2021 International Fire Code, adopted by reference (§ 7-201)."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 3,
+   "noise": 1,
+   "trash-and-burning": 2,
+   "parking-and-vehicles": 4,
+   "traffic": 8,
+   "streets-and-sidewalks": 6,
+   "building-and-permits": 14,
+   "zoning": 7,
+   "housing-and-rentals": 1,
+   "nuisances": 5,
+   "home-business": 1,
+   "business-licenses": 8,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 9,
+   "signs": 2,
+   "utilities": 18,
+   "taxes-and-fees": 3,
+   "public-offenses": 10,
+   "health": 9,
+   "emergencies": 3,
+   "enforcement": 10,
+   "government": 25
+  }
+ }
+}

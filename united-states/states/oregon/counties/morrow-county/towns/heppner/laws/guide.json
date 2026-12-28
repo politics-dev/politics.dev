@@ -1,0 +1,497 @@
+{
+ "us-or-heppner/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 339,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, code adoption ordinance, supplement notes",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-city-provisions.md",
+    "label": "Title 1. General city provisions",
+    "name": "General city provisions",
+    "about": "Definitions, enforcement, civil infractions, fees, charter amendments, elections, purchasing bids, personnel",
+    "first": 6,
+    "last": 54,
+    "sections": 44
+   },
+   {
+    "key": "2",
+    "file": "02-city-boards-and-contracting.md",
+    "label": "Title 2. City boards and contracting",
+    "name": "City boards and contracting",
+    "about": "Contracting board, competitive bids, emergency contracts, budget committee, commissions, housing authority",
+    "first": 55,
+    "last": 79,
+    "sections": 23
+   },
+   {
+    "key": "3",
+    "file": "03-licenses-taxes-and-franchises.md",
+    "label": "Title 3. Licenses, taxes and franchises",
+    "name": "Licenses, taxes and franchises",
+    "about": "Peddler and social games licenses, tax collection, refunds, franchise fees, billing",
+    "first": 81,
+    "last": 131,
+    "sections": 50
+   },
+   {
+    "key": "4",
+    "file": "04-nuisances-and-burning.md",
+    "label": "Title 4. Nuisances and burning",
+    "name": "Nuisances and burning",
+    "about": "Nuisance abatement, waste accumulation, fire hazards, burning permits, no-burn days",
+    "first": 132,
+    "last": 139,
+    "sections": 8
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control.md",
+    "label": "Title 5. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous animals, pet licenses, running at large, impoundment, feral cat feeding",
+    "first": 140,
+    "last": 164,
+    "sections": 22
+   },
+   {
+    "key": "6",
+    "file": "06-truck-routes-and-parking.md",
+    "label": "Title 6. Truck routes and parking",
+    "name": "Truck routes and parking",
+    "about": "Truck limits, jake brake ban, no-parking zones, vehicle removal, sidewalk use",
+    "first": 166,
+    "last": 191,
+    "sections": 23
+   },
+   {
+    "key": "7",
+    "file": "07-streets-sidewalks-and-trees.md",
+    "label": "Title 7. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Street permits, sidewalk repairs, liens, dead trees, park trespass",
+    "first": 192,
+    "last": 214,
+    "sections": 21
+   },
+   {
+    "key": "8",
+    "file": "08-water-and-sewer-service.md",
+    "label": "Title 8. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water connections and meters, shutoffs, fire hydrants, water shortages, sewer use rules",
+    "first": 215,
+    "last": 259,
+    "sections": 42
+   },
+   {
+    "key": "9",
+    "file": "09-building-and-fire-codes.md",
+    "label": "Title 9. Building and fire codes",
+    "name": "Building and fire codes",
+    "about": "Building code adoption, fire prevention bureau, flammable storage limits, nuisance hearings, appeals",
+    "first": 262,
+    "last": 280,
+    "sections": 16
+   },
+   {
+    "key": "10",
+    "file": "10-comprehensive-plan-and-zoning.md",
+    "label": "Title 10. Comprehensive plan and zoning",
+    "name": "Comprehensive plan and zoning",
+    "about": "Plan goals, transportation plan, citizen involvement, R-2 and R-3 zone uses",
+    "first": 281,
+    "last": 294,
+    "sections": 13
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-local-assessments-1.md",
+    "label": "Title 11. Zoning and local assessments (part 1 of 2)",
+    "name": "Zoning and local assessments",
+    "about": "Industrial zone rules, conditional uses, parking, accessory structures, cluster development",
+    "part": 1,
+    "parts": 2,
+    "first": 295,
+    "last": 329,
+    "sections": 31
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-local-assessments-2.md",
+    "label": "Title 11. Zoning and local assessments (part 2 of 2)",
+    "name": "Zoning and local assessments",
+    "about": "Improvement district hearings, objections, assessment liens, Bancroft bonds, interest rates",
+    "part": 2,
+    "parts": 2,
+    "first": 331,
+    "last": 349,
+    "sections": 18
+   },
+   {
+    "key": "12",
+    "file": "12-subdivisions-and-plats.md",
+    "label": "Title 12. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Subdivision appeals, fees, street and sidewalk standards, utilities, parks, plat requirements",
+    "first": 351,
+    "last": 373,
+    "sections": 23
+   },
+   {
+    "key": "13",
+    "file": "13-flood-hazard-areas.md",
+    "label": "Title 13. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Flood loss reduction methods, flood definitions, flood development permits",
+    "first": 374,
+    "last": 376,
+    "sections": 3
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping poultry within city limits needs a City Council permit, granted at its discretion, which may cap the number kept. Fowl may not run at large.",
+    "sections": [
+     156,
+     157
+    ],
+    "cites": [
+     {
+      "n": 156,
+      "name": "§ 5-2C-1",
+      "file": "05-animal-control.md"
+     },
+     {
+      "n": 157,
+      "name": "§ 5-2C-2",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs may not run at large. Outdoors, a dog must be leashed and controlled by a person, unless in a yard with an adequate fence.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "§ 5-1-4-1",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front yard: three and one-half feet max. Side and rear yards: six feet max. Security fences over six feet need a conditional use permit. Corner clear vision areas: two and one-half feet max.",
+    "sections": [
+     318,
+     307
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "E. Fences, Walls, Etc",
+      "file": "11-zoning-and-local-assessments-1.md"
+     },
+     {
+      "n": 307,
+      "name": "§ 11-9-1",
+      "file": "11-zoning-and-local-assessments-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Manual-pickup containers may not exceed 45 gallons unless the franchisee supplies them. On collection day, containers must be visible from the street, within 25 feet of the right-of-way.",
+    "sections": [
+     131
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "A. Public Responsibilities Enumerated: In…",
+      "file": "03-licenses-taxes-and-franchises.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear snow and ice from abutting sidewalks within two hours after it stops. Snow after 6 p.m. has until two hours after 7 a.m. the next day.",
+    "sections": [
+     139
+    ],
+    "cites": [
+     {
+      "n": 139,
+      "name": "§ 4-2-8",
+      "file": "04-nuisances-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked, wrecked or inoperative vehicles left outdoors on private property over five days may be removed by police. Storing them fully enclosed in a building is allowed.",
+    "sections": [
+     175
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "Chapter 4",
+      "file": "06-truck-routes-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking zones such as Main, May and Willow Streets allow two hours, 8 a.m. to 6 p.m., except Sundays and holidays. Suspected abandoned vehicles may not stay on public property over 24 hours.",
+    "sections": [
+     172,
+     173,
+     175
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "B. Parking Zones: Parking zones are hereby…",
+      "file": "06-truck-routes-and-parking.md"
+     },
+     {
+      "n": 173,
+      "name": "C. Marking of Parking Places: The Chief of…",
+      "file": "06-truck-routes-and-parking.md"
+     },
+     {
+      "n": 175,
+      "name": "Chapter 4",
+      "file": "06-truck-routes-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, disturbing or unnecessary noise anywhere in the city is unlawful. Examples include an animal's frequent or loud noise that disturbs neighbors, and loud or rattling vehicles.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "§ 5-1-4-1",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Work needing a state building permit also needs a city zoning permit from the City Manager, filed before work starts. Flood hazard areas need a separate development permit.",
+    "sections": [
+     263,
+     376
+    ],
+    "cites": [
+     {
+      "n": 263,
+      "name": "§ 9-1-2",
+      "file": "09-building-and-fire-codes.md"
+     },
+     {
+      "n": 376,
+      "name": "§ 13-1-7",
+      "file": "13-flood-hazard-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public 11 p.m. to 6 a.m. (9:15 p.m. if under 14 and not in high school), unless with an adult 21+ or at school or work.",
+    "sections": [
+     163
+    ],
+    "cites": [
+     {
+      "n": 163,
+      "name": "Chapter 3",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on City property, sidewalks, rights of way and parks is unlawful unless the law or City Manager allows it. Regulated camping locations run 9 p.m. to 6 a.m.",
+    "sections": [
+     213
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "Chapter 5",
+      "file": "07-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Infraction fines for individuals: up to $2,000 (Class A), $1,000 (B), $500 (C), $250 (D). Presumptive fines: $440, $265, $165, $115 by class. Each day may count as a separate violation.",
+    "sections": [
+     15,
+     17
+    ],
+    "cites": [
+     {
+      "n": 15,
+      "name": "§ 1-4-1-5",
+      "file": "01-general-city-provisions.md"
+     },
+     {
+      "n": 17,
+      "name": "§ 1-4-3",
+      "file": "01-general-city-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of domestic, agricultural, construction, commercial, demolition or industrial waste requires a valid city permit issued under the fire chief's authority. Fires must be attended until out.",
+    "sections": [
+     135
+    ],
+    "cites": [
+     {
+      "n": 135,
+      "name": "§ 4-2-4",
+      "file": "04-nuisances-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Filling private swimming pools with city water is prohibited during a Stage 3 critical water shortage, declared when use reaches 95% of supply capacity.",
+    "sections": [
+     240
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 8-1-23",
+      "file": "08-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddler's licenses cost $10 for one day, $25 for one week or $100 for one year. New applicants pay a $10 nonrefundable investigation fee. Licenses must be shown on request.",
+    "sections": [
+     85,
+     83
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "§ 3-1-5",
+      "file": "03-licenses-taxes-and-franchises.md"
+     },
+     {
+      "n": 83,
+      "name": "§ 3-1-3",
+      "file": "03-licenses-taxes-and-franchises.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit bulls and their mixes are dangerous animals, but an annual dangerous animal license allows keeping them. The definition also covers bears, poisonous snakes and big cats.",
+    "sections": [
+     145,
+     148
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 5-2B-1",
+      "file": "05-animal-control.md"
+     },
+     {
+      "n": 148,
+      "name": "§ 5-2B-4",
+      "file": "05-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fireworks",
+   "golf-carts",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Oregon Vehicle Code, which sets state vehicle and traffic rules for city streets, is adopted by reference in § 6-1-1."
+  ],
+  "topics": {
+   "pets-and-animals": 18,
+   "yards-and-weeds": 6,
+   "fences": 2,
+   "noise": 3,
+   "trash-and-burning": 16,
+   "parking-and-vehicles": 18,
+   "traffic": 8,
+   "streets-and-sidewalks": 39,
+   "building-and-permits": 11,
+   "zoning": 83,
+   "housing-and-rentals": 10,
+   "nuisances": 12,
+   "home-business": 1,
+   "business-licenses": 28,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 20,
+   "signs": 4,
+   "utilities": 47,
+   "taxes-and-fees": 39,
+   "parks-and-public-property": 6,
+   "public-offenses": 13,
+   "health": 3,
+   "emergencies": 6,
+   "enforcement": 51,
+   "government": 81
+  }
+ }
+}

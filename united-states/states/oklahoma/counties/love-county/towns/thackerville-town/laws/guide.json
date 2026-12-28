@@ -1,0 +1,606 @@
+{
+ "us-ok-thackerville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 761,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, amendments, supplements, severability, general penalties, civil fines",
+    "first": 11,
+    "last": 27,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-government-officers-and-purchasing.md",
+    "label": "Chapter 2. Government, officers and purchasing",
+    "name": "Government, officers and purchasing",
+    "about": "Official map, ward boundaries, officer terms, identity theft program, check charges, bidding",
+    "first": 40,
+    "last": 86,
+    "sections": 39
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-and-licenses.md",
+    "label": "Chapter 4. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "County license, sales hours, sales to minors, transport limits, zoning compliance, penalties",
+    "first": 91,
+    "last": 115,
+    "sections": 23
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal impoundment, rabies vaccinations, animal bites and quarantine, pasturing, swine, pound reclaim",
+    "first": 125,
+    "last": 165,
+    "sections": 38
+   },
+   {
+    "key": "7",
+    "file": "07-medical-marijuana-businesses.md",
+    "label": "Chapter 7. Medical marijuana businesses",
+    "name": "Medical marijuana businesses",
+    "about": "Marijuana permits, application fees, cultivation rules, inspections, pesticide limits, permit revocation",
+    "first": 171,
+    "last": 230,
+    "sections": 54
+   },
+   {
+    "key": "8",
+    "file": "08-building-plumbing-and-electrical.md",
+    "label": "Chapter 8. Building, plumbing and electrical",
+    "name": "Building, plumbing and electrical",
+    "about": "Building permits, plumbing code, electrical code, mechanical code, contractors, liquefied petroleum gas",
+    "first": 238,
+    "last": 278,
+    "sections": 38
+   },
+   {
+    "key": "10",
+    "file": "10-business-licenses.md",
+    "label": "Chapter 10. Business licenses",
+    "name": "Business licenses",
+    "about": "License required, applications, fees, transfers, appeals, visits to private residences",
+    "first": 282,
+    "last": 291,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-municipal-court.md",
+    "label": "Chapter 12. Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, judges, clerk duties, arrest warrants, bail schedule, trials, fines",
+    "first": 298,
+    "last": 329,
+    "sections": 30
+   },
+   {
+    "key": "14",
+    "file": "14-emergency-management.md",
+    "label": "Chapter 14. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management department, director duties, emergency powers, member compensation",
+    "first": 334,
+    "last": 338,
+    "sections": 5
+   },
+   {
+    "key": "18",
+    "file": "18-fire-prevention-code.md",
+    "label": "Chapter 18. Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Fire prevention code adoption, flammable liquids and explosives storage, penalties, enforcement, appeals",
+    "first": 344,
+    "last": 350,
+    "sections": 7
+   },
+   {
+    "key": "20",
+    "file": "20-health-ordinances.md",
+    "label": "Chapter 20. Health ordinances",
+    "name": "Health ordinances",
+    "about": "County health department enforcement, obstructing health officers, penalties",
+    "first": 354,
+    "last": 357,
+    "sections": 4
+   },
+   {
+    "key": "22",
+    "file": "22-police-department.md",
+    "label": "Chapter 22. Police department",
+    "name": "Police department",
+    "about": "Police officers, unclaimed property and money, police records, owner recovery",
+    "first": 365,
+    "last": 372,
+    "sections": 8
+   },
+   {
+    "key": "24",
+    "file": "24-nuisances-and-abatement.md",
+    "label": "Chapter 24. Nuisances and abatement",
+    "name": "Nuisances and abatement",
+    "about": "Public nuisances, toilet facilities, burning refuse, impounded vehicles, abatement notices, hearings",
+    "first": 383,
+    "last": 427,
+    "sections": 42
+   },
+   {
+    "key": "26",
+    "file": "26-crimes-and-offenses.md",
+    "label": "Chapter 26. Crimes and offenses",
+    "name": "Crimes and offenses",
+    "about": "General penalties, fireworks, gambling, loud noise, resisting officers, signs on property",
+    "first": 454,
+    "last": 534,
+    "sections": 70
+   },
+   {
+    "key": "28",
+    "file": "28-parks-and-recreation.md",
+    "label": "Chapter 28. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park rules, leash required, closures, feeding wildlife, littering, vehicle use, park reservations",
+    "first": 552,
+    "last": 604,
+    "sections": 46
+   },
+   {
+    "key": "32",
+    "file": "32-sidewalks-streets-and-trees.md",
+    "label": "Chapter 32. Sidewalks, streets and trees",
+    "name": "Sidewalks, streets and trees",
+    "about": "Tree trimming, sidewalk obstruction, trash on streets, drainage, street closures, warning devices",
+    "first": 611,
+    "last": 625,
+    "sections": 13
+   },
+   {
+    "key": "36",
+    "file": "36-local-taxes.md",
+    "label": "Chapter 36. Local taxes",
+    "name": "Local taxes",
+    "about": "Taxpayer classes, vendor tax collection, tax returns, interest, exemptions, refunds",
+    "first": 640,
+    "last": 697,
+    "sections": 56
+   },
+   {
+    "key": "38",
+    "file": "38-traffic-and-driving-rules.md",
+    "label": "Chapter 38. Traffic and driving rules",
+    "name": "Traffic and driving rules",
+    "about": "Vehicle licenses, engine brakes, reckless driving, speed limits, turns, loading zones, lights",
+    "first": 710,
+    "last": 830,
+    "sections": 101
+   },
+   {
+    "key": "42",
+    "file": "42-zoning-and-land-use-1.md",
+    "label": "Chapter 42. Zoning and land use (part 1 of 2)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, building permits, mobile home parks, child care centers, yards, heights",
+    "part": 1,
+    "parts": 2,
+    "first": 869,
+    "last": 953,
+    "sections": 80
+   },
+   {
+    "key": "42",
+    "file": "42-zoning-and-land-use-2.md",
+    "label": "Chapter 42. Zoning and land use (part 2 of 2)",
+    "name": "Zoning and land use",
+    "about": "Building height, special uses, site plans, parking lots, lot area, yards",
+    "part": 2,
+    "parts": 2,
+    "first": 954,
+    "last": 1041,
+    "sections": 81
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before you erect, alter, move or improve a structure. Signs and remodels in town limits need one too.",
+    "sections": [
+     876,
+     241
+    ],
+    "cites": [
+     {
+      "n": 876,
+      "name": "§ 42-22",
+      "file": "42-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 241,
+      "name": "§ 8-4",
+      "file": "08-building-plumbing-and-electrical.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs may not run at large in town, meaning not confined by a fence on the owner's premises or under leash control. Town parks require a leash no longer than 10 feet.",
+    "sections": [
+     127,
+     125,
+     564
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 6-3",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 125,
+      "name": "§ 6-1",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 564,
+      "name": "§ 28-53",
+      "file": "28-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens count as animals under the town code, so they may not run at large in town.",
+    "sections": [
+     127,
+     125
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 6-3",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 125,
+      "name": "§ 6-1",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "It is unlawful to disturb the town's peace with loud music, voices or noise from any device or vehicle. Religious bodies may play chimes and bells.",
+    "sections": [
+     473,
+     384
+    ],
+    "cites": [
+     {
+      "n": 473,
+      "name": "§ 26-83",
+      "file": "26-crimes-and-offenses.md"
+     },
+     {
+      "n": 384,
+      "name": "§ 24-2",
+      "file": "24-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places from midnight to 5 a.m. Monday to Friday, or 2 to 5 a.m. on weekends, unless accompanied, on an errand or working.",
+    "sections": [
+     531,
+     533
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "§ 26-398",
+      "file": "26-crimes-and-offenses.md"
+     },
+     {
+      "n": 533,
+      "name": "§ 26-400",
+      "file": "26-crimes-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On residential lots, RVs and boats go in the rear yard when access allows. Street parking is limited to loading or unloading, up to 24 hours.",
+    "sections": [
+     898
+    ],
+    "cites": [
+     {
+      "n": 898,
+      "name": "§ 42-55",
+      "file": "42-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned, wrecked, junked or non-operating vehicles may not be parked or left on private property or streets; they are a public nuisance. Enclosed or business storage is exempt.",
+    "sections": [
+     400,
+     744
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 24-68",
+      "file": "24-nuisances-and-abatement.md"
+     },
+     {
+      "n": 744,
+      "name": "§ 38-89",
+      "file": "38-traffic-and-driving-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Vegetation over 12 inches tall counts as a weed, except healthy trees, shrubs and garden food. Tended crops on agricultural land are exempt if conditions are met.",
+    "sections": [
+     394
+    ],
+    "cites": [
+     {
+      "n": 394,
+      "name": "§ 24-35",
+      "file": "24-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, wastepaper, rubbish or refuse is unlawful in town unless a state health department or federal EPA permit allows it. Leaves count as trash.",
+    "sections": [
+     397,
+     394
+    ],
+    "cites": [
+     {
+      "n": 397,
+      "name": "§ 24-38",
+      "file": "24-nuisances-and-abatement.md"
+     },
+     {
+      "n": 394,
+      "name": "§ 24-35",
+      "file": "24-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks in town parks need consent of the board and police. Fireworks follow the state definition, and bottle rockets are barred by state law.",
+    "sections": [
+     585,
+     483
+    ],
+    "cites": [
+     {
+      "n": 585,
+      "name": "§ 28-242",
+      "file": "28-parks-and-recreation.md"
+     },
+     {
+      "n": 483,
+      "name": "§ 26-162",
+      "file": "26-crimes-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A private pool's yard must be completely enclosed by a permanent wall or fence at least six feet high.",
+    "sections": [
+     900
+    ],
+    "cites": [
+     {
+      "n": 900,
+      "name": "§ 42-57",
+      "file": "42-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and other detached accessory buildings need a five-foot side yard, or three feet if one-story and 60 feet or more from the front lot line.",
+    "sections": [
+     972
+    ],
+    "cites": [
+     {
+      "n": 972,
+      "name": "(2) Side yard",
+      "file": "42-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must keep abutting sidewalks from becoming hazards. Snow or ice falling from a building onto a sidewalk is a public nuisance.",
+    "sections": [
+     620,
+     384
+    ],
+    "cites": [
+     {
+      "n": 620,
+      "name": "§ 32-28",
+      "file": "32-sidewalks-streets-and-trees.md"
+     },
+     {
+      "n": 384,
+      "name": "§ 24-2",
+      "file": "24-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed in the A-1 general agricultural and A-2 suburban districts.",
+    "sections": [
+     921,
+     930
+    ],
+    "cites": [
+     {
+      "n": 921,
+      "name": "§ 42-82",
+      "file": "42-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 930,
+      "name": "§ 42-102",
+      "file": "42-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Can I sell door to door?",
+    "a": "Going onto private homes uninvited to sell goods, take orders or solicit is prohibited. Local nonprofit and charitable groups are exempt, as are certain farm produce sales.",
+    "sections": [
+     290
+    ],
+    "cites": [
+     {
+      "n": 290,
+      "name": "§ 10-26",
+      "file": "10-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog has bitten or tried to bite someone unprovoked, or acts as if it intends to attack. Anyone may kill a dog in self-defense.",
+    "sections": [
+     125,
+     143
+    ],
+    "cites": [
+     {
+      "n": 125,
+      "name": "§ 6-1",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 143,
+      "name": "§ 6-33",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No one may set up a camp or sleeping place in a town park without the board's prior approval.",
+    "sections": [
+     562
+    ],
+    "cites": [
+     {
+      "n": 562,
+      "name": "§ 28-32",
+      "file": "28-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking the code is an offense. Violating the trade and building rules in chapter 8 can cost a fine up to $500. Continuing violations can be stopped by court order.",
+    "sections": [
+     26,
+     249
+    ],
+    "cites": [
+     {
+      "n": 26,
+      "name": "§ 1-16",
+      "file": "01-code-general-provisions.md"
+     },
+     {
+      "n": 249,
+      "name": "§ 8-12",
+      "file": "08-building-plumbing-and-electrical.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "garage-sales",
+   "short-term-rentals",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "Oklahoma motor vehicle code and rules of the road, 47 O.S. § 1-101 et seq. and § 10-101 et seq., for traffic: adopted by § 38-294.",
+   "Oklahoma State Department of Health medical marijuana rules, Title 310, Chapter 681, for health: adopted by § 7-2."
+  ],
+  "topics": {
+   "pets-and-animals": 52,
+   "yards-and-weeds": 14,
+   "fences": 2,
+   "noise": 6,
+   "trash-and-burning": 5,
+   "parking-and-vehicles": 50,
+   "traffic": 89,
+   "streets-and-sidewalks": 22,
+   "building-and-permits": 40,
+   "zoning": 154,
+   "housing-and-rentals": 20,
+   "nuisances": 33,
+   "home-business": 4,
+   "business-licenses": 69,
+   "alcohol-and-tobacco": 54,
+   "fire-and-fireworks": 21,
+   "signs": 8,
+   "utilities": 24,
+   "taxes-and-fees": 71,
+   "parks-and-public-property": 50,
+   "public-offenses": 84,
+   "health": 36,
+   "emergencies": 9,
+   "enforcement": 90,
+   "government": 86
+  }
+ }
+}

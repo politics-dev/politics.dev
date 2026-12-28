@@ -1,0 +1,699 @@
+{
+ "us-or-crook-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1043,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-enforcement.md",
+    "label": "Title 1. Code enforcement",
+    "name": "Code enforcement",
+    "about": "Penalties, stop work orders, complaints, investigations, hardship, ordinance severability",
+    "first": 4,
+    "last": 43,
+    "sections": 35
+   },
+   {
+    "key": "2",
+    "file": "02-land-use-claims-and-elections.md",
+    "label": "Title 2. Land use claims and elections",
+    "name": "Land use claims and elections",
+    "about": "Compensation claims, hearings officers, Measure 37 waiver, board terms, ballot measure arguments",
+    "first": 47,
+    "last": 114,
+    "sections": 48
+   },
+   {
+    "key": "3",
+    "file": "03-public-contracts-and-procurement.md",
+    "label": "Title 3. Public contracts and procurement",
+    "name": "Public contracts and procurement",
+    "about": "Bid procedures, prevailing wage, bonds, emergency procurements, public improvement contracts, property transfers",
+    "first": 118,
+    "last": 203,
+    "sections": 78
+   },
+   {
+    "key": "5",
+    "file": "05-licenses-gatherings-and-taxes-1.md",
+    "label": "Title 5. Licenses, gatherings and taxes (part 1 of 2)",
+    "name": "Licenses, gatherings and taxes",
+    "about": "Mass and social gathering permits, business licenses, ambulance franchises, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 210,
+    "last": 273,
+    "sections": 58
+   },
+   {
+    "key": "5",
+    "file": "05-licenses-gatherings-and-taxes-2.md",
+    "label": "Title 5. Licenses, gatherings and taxes (part 2 of 2)",
+    "name": "Licenses, gatherings and taxes",
+    "about": "Transient room tax, operator collection duties, returns, penalties, refunds, liens",
+    "part": 2,
+    "parts": 2,
+    "first": 275,
+    "last": 300,
+    "sections": 24
+   },
+   {
+    "key": "6",
+    "file": "06-dog-licensing-and-control.md",
+    "label": "Title 6. Dog licensing and control",
+    "name": "Dog licensing and control",
+    "about": "Rabies vaccines, dog and kennel licenses, impoundment, dangerous dogs, livestock",
+    "first": 303,
+    "last": 325,
+    "sections": 23
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-nuisance-rules-1.md",
+    "label": "Title 8. Health and nuisance rules (part 1 of 2)",
+    "name": "Health and nuisance rules",
+    "about": "Outdoor burning, smoking limits, electronic delivery devices, food units, hearings",
+    "part": 1,
+    "parts": 2,
+    "first": 330,
+    "last": 393,
+    "sections": 55
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-nuisance-rules-2.md",
+    "label": "Title 8. Health and nuisance rules (part 2 of 2)",
+    "name": "Health and nuisance rules",
+    "about": "Noxious weeds, garbage franchise and rates, camping, fire use, burning permits",
+    "part": 2,
+    "parts": 2,
+    "first": 395,
+    "last": 447,
+    "sections": 49
+   },
+   {
+    "key": "9",
+    "file": "09-curfew-and-juvenile-justice.md",
+    "label": "Title 9. Curfew and juvenile justice",
+    "name": "Curfew and juvenile justice",
+    "about": "Curfew hours, prohibited conduct, penalties, juvenile justice agreement, firearms disposal",
+    "first": 451,
+    "last": 483,
+    "sections": 24
+   },
+   {
+    "key": "10",
+    "file": "10-towing-and-impounds.md",
+    "label": "Title 10. Towing and impounds",
+    "name": "Towing and impounds",
+    "about": "Vehicle impounds, abandoned vehicles, tow services, vehicle searches, off-highway vehicles on roads",
+    "first": 487,
+    "last": 515,
+    "sections": 24
+   },
+   {
+    "key": "12",
+    "file": "12-road-access-permits.md",
+    "label": "Title 12. Road access permits",
+    "name": "Road access permits",
+    "about": "Access management standards, permit fees, backfilling, liability, display of numbers",
+    "first": 519,
+    "last": 567,
+    "sections": 44
+   },
+   {
+    "key": "13",
+    "file": "13-sewage-disposal-permits.md",
+    "label": "Title 13. Sewage disposal permits",
+    "name": "Sewage disposal permits",
+    "about": "Sewage disposal permits, inspections, nonwater-carried toilets, occupancy, violations, penalties",
+    "first": 571,
+    "last": 619,
+    "sections": 32
+   },
+   {
+    "key": "15",
+    "file": "15-building-fire-and-property-codes.md",
+    "label": "Title 15. Building, fire and property codes",
+    "name": "Building, fire and property codes",
+    "about": "Building code adoption, dangerous buildings, penalties, repair and demolition fund",
+    "first": 623,
+    "last": 642,
+    "sections": 20
+   },
+   {
+    "key": "16",
+    "file": "16-surface-mining-permits.md",
+    "label": "Title 16. Surface mining permits",
+    "name": "Surface mining permits",
+    "about": "Surface mining permits, operations, county mining sites, reclamation, prohibitions, enforcement",
+    "first": 648,
+    "last": 660,
+    "sections": 11
+   },
+   {
+    "key": "17",
+    "file": "17-land-division-and-subdivisions-1.md",
+    "label": "Title 17. Land division and subdivisions (part 1 of 2)",
+    "name": "Land division and subdivisions",
+    "about": "Tentative and final subdivision plats, approvals, monumentation, appeals, partitions",
+    "part": 1,
+    "parts": 2,
+    "first": 665,
+    "last": 720,
+    "sections": 49
+   },
+   {
+    "key": "17",
+    "file": "17-land-division-and-subdivisions-2.md",
+    "label": "Title 17. Land division and subdivisions (part 2 of 2)",
+    "name": "Land division and subdivisions",
+    "about": "Planned developments, road standards, improvement bonds, county surveyor duties, corner fees",
+    "part": 2,
+    "parts": 2,
+    "first": 722,
+    "last": 803,
+    "sections": 64
+   },
+   {
+    "key": "18",
+    "file": "18-county-zoning-code-1.md",
+    "label": "Title 18. County zoning code (part 1 of 9)",
+    "name": "County zoning code",
+    "about": "Land use permit rules, definitions, zone boundaries, remedies, criminal penalties",
+    "part": 1,
+    "parts": 9,
+    "first": 806,
+    "last": 857,
+    "sections": 42
+   },
+   {
+    "key": "18",
+    "file": "18-county-zoning-code-2.md",
+    "label": "Title 18. County zoning code (part 2 of 9)",
+    "name": "County zoning code",
+    "about": "Use table, farm and nonfarm dwellings, wineries, breweries, agri-tourism events",
+    "part": 2,
+    "parts": 9,
+    "first": 858,
+    "last": 872,
+    "sections": 15
+   },
+   {
+    "key": "18",
+    "file": "18-county-zoning-code-3.md",
+    "label": "Title 18. County zoning code (part 3 of 9)",
+    "name": "County zoning code",
+    "about": "Power generation, land divisions, fire-safety standards, parcel size, signs, setbacks",
+    "part": 3,
+    "parts": 9,
+    "first": 873,
+    "last": 927,
+    "sections": 49
+   },
+   {
+    "key": "18",
+    "file": "18-county-zoning-code-4.md",
+    "label": "Title 18. County zoning code (part 4 of 9)",
+    "name": "County zoning code",
+    "about": "Zoning districts, livestock limits, lot size, mobile homes, signs, yard setbacks, parking",
+    "part": 4,
+    "parts": 9,
+    "first": 929,
+    "last": 1037,
+    "sections": 99
+   },
+   {
+    "key": "18",
+    "file": "18-county-zoning-code-5.md",
+    "label": "Title 18. County zoning code (part 5 of 9)",
+    "name": "County zoning code",
+    "about": "Floodplain development, variance procedure, riverine standards, nonconforming uses, airport height",
+    "part": 5,
+    "parts": 9,
+    "first": 1041,
+    "last": 1110,
+    "sections": 54
+   },
+   {
+    "key": "18",
+    "file": "18-county-zoning-code-6.md",
+    "label": "Title 18. County zoning code (part 6 of 9)",
+    "name": "County zoning code",
+    "about": "Sensitive habitat sites, development plans, clear-vision areas, cargo containers, accessory dwellings",
+    "part": 6,
+    "parts": 9,
+    "first": 1113,
+    "last": 1187,
+    "sections": 64
+   },
+   {
+    "key": "18",
+    "file": "18-county-zoning-code-7.md",
+    "label": "Title 18. County zoning code (part 7 of 9)",
+    "name": "County zoning code",
+    "about": "Temporary manufactured dwellings, recreational vehicles, historic sites, resource uses, urban growth boundary",
+    "part": 7,
+    "parts": 9,
+    "first": 1190,
+    "last": 1237,
+    "sections": 35
+   },
+   {
+    "key": "18",
+    "file": "18-county-zoning-code-8.md",
+    "label": "Title 18. County zoning code (part 8 of 9)",
+    "name": "County zoning code",
+    "about": "Wind energy systems, variances, legislative amendments, comprehensive plan changes, appeals",
+    "part": 8,
+    "parts": 9,
+    "first": 1240,
+    "last": 1286,
+    "sections": 39
+   },
+   {
+    "key": "18",
+    "file": "18-county-zoning-code-9.md",
+    "label": "Title 18. County zoning code (part 9 of 9)",
+    "name": "County zoning code",
+    "about": "Declaratory rulings, access management, transportation impact analysis, pedestrian access",
+    "part": 9,
+    "parts": 9,
+    "first": 1289,
+    "last": 1302,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months, or kept over 30 days, need a county license and proof of rabies shots. Code lists $25 unaltered, $3 spayed or neutered; the court may change fees.",
+    "sections": [
+     306,
+     192
+    ],
+    "cites": [
+     {
+      "n": 306,
+      "name": "§ 6.04.015",
+      "file": "06-dog-licensing-and-control.md"
+     },
+     {
+      "n": 192,
+      "name": "§ 3.16.040",
+      "file": "03-public-contracts-and-procurement.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning needs a Crook County fire permit kept at the site. Burn barrels: 9 a.m. until sunset, or noon in fire season. No plastic, rubber or wet garbage.",
+    "sections": [
+     352,
+     353
+    ],
+    "cites": [
+     {
+      "n": 352,
+      "name": "§ 8.12.020",
+      "file": "08-health-and-nuisance-rules-1.md"
+     },
+     {
+      "n": 353,
+      "name": "§ 8.12.030",
+      "file": "08-health-and-nuisance-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Outside Prineville, the franchised hauler must serve everyone who asks. Containers of a cubic yard or more need the hauler's permission.",
+    "sections": [
+     416,
+     420
+    ],
+    "cites": [
+     {
+      "n": 416,
+      "name": "§ 8.28.090",
+      "file": "08-health-and-nuisance-rules-2.md"
+     },
+     {
+      "n": 420,
+      "name": "§ 8.28.130",
+      "file": "08-health-and-nuisance-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle with no unexpired license plate counts as abandoned. If a tow notice is posted and the car stays 24 hours, it can be towed.",
+    "sections": [
+     493,
+     345
+    ],
+    "cites": [
+     {
+      "n": 493,
+      "name": "§ 10.08.050",
+      "file": "10-towing-and-impounds.md"
+     },
+     {
+      "n": 345,
+      "name": "§ 8.08.060",
+      "file": "08-health-and-nuisance-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In SR-1, SR(M)-1, RR-1/RR-5 and R-5 zones, one chicken, fowl or rabbit over six months per 500 square feet of lot.",
+    "sections": [
+     944,
+     936,
+     1061
+    ],
+    "cites": [
+     {
+      "n": 944,
+      "name": "§ 18.48.030",
+      "file": "18-county-zoning-code-4.md"
+     },
+     {
+      "n": 936,
+      "name": "§ 18.44.070",
+      "file": "18-county-zoning-code-4.md"
+     },
+     {
+      "n": 1061,
+      "name": "§ 18.88.060",
+      "file": "18-county-zoning-code-5.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "In county park areas, quiet hours run 10 p.m. to 7 a.m., when visitors may not make loud noise. Disturbing barking by dogs is a nuisance.",
+    "sections": [
+     659,
+     313
+    ],
+    "cites": [
+     {
+      "n": 659,
+      "name": "§ 16.08.020",
+      "file": "16-surface-mining-permits.md"
+     },
+     {
+      "n": 313,
+      "name": "§ 6.04.050",
+      "file": "06-dog-licensing-and-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "No one under 18 may be in public places 10 p.m. to 5 a.m. (midnight to 5 a.m. Friday and Saturday for 16 and 17 year-olds), unless with an adult or on lawful business.",
+    "sections": [
+     452,
+     451
+    ],
+    "cites": [
+     {
+      "n": 452,
+      "name": "§ 9.04.020",
+      "file": "09-curfew-and-juvenile-justice.md"
+     },
+     {
+      "n": 451,
+      "name": "§ 9.04.010",
+      "file": "09-curfew-and-juvenile-justice.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned inside county-owned or leased buildings, including elevators, restrooms and polling places, and on library grounds.",
+    "sections": [
+     388,
+     389
+    ],
+    "cites": [
+     {
+      "n": 388,
+      "name": "§ 8.20.020",
+      "file": "08-health-and-nuisance-rules-1.md"
+     },
+     {
+      "n": 389,
+      "name": "§ 8.20.030",
+      "file": "08-health-and-nuisance-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping or sleeping in a vehicle on public property is banned when shelter space is available, unless the county designates an area. Homeless people may shelter in operable vehicles under conditions.",
+    "sections": [
+     439,
+     443
+    ],
+    "cites": [
+     {
+      "n": 439,
+      "name": "§ 8.36.040",
+      "file": "08-health-and-nuisance-rules-2.md"
+     },
+     {
+      "n": 443,
+      "name": "§ 8.36.070",
+      "file": "08-health-and-nuisance-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In SR-1 and SR(M)-1 zones, all buildings, including sheds and garages, cover at most 30% of the lot. Front 20 feet, rear 10 feet, sides 3 feet each (12 total).",
+    "sections": [
+     946,
+     957
+    ],
+    "cites": [
+     {
+      "n": 946,
+      "name": "§ 18.48.050",
+      "file": "18-county-zoning-code-4.md"
+     },
+     {
+      "n": 957,
+      "name": "§ 18.52.050",
+      "file": "18-county-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes for altering or demolishing a significant historic building, and for building in a flood hazard area. Subdivision lots need water and sewer first.",
+    "sections": [
+     1195,
+     1048,
+     761
+    ],
+    "cites": [
+     {
+      "n": 1195,
+      "name": "§ 18.136.010",
+      "file": "18-county-zoning-code-7.md"
+     },
+     {
+      "n": 1048,
+      "name": "§ 18.85.080",
+      "file": "18-county-zoning-code-5.md"
+     },
+     {
+      "n": 761,
+      "name": "§ 17.40.070",
+      "file": "17-land-division-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In SR-1 zones, home businesses run by residents inside their home or a permitted building are conditional uses that need approval under chapter 18.160.",
+    "sections": [
+     943,
+     1234
+    ],
+    "cites": [
+     {
+      "n": 943,
+      "name": "§ 18.48.020",
+      "file": "18-county-zoning-code-4.md"
+     },
+     {
+      "n": 1234,
+      "name": "§ 18.160.050",
+      "file": "18-county-zoning-code-7.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A vacant building not secured against entry counts as unsafe. The building official can order repairs or demolition, and unpaid penalties 10 days after final become a lien.",
+    "sections": [
+     626,
+     634
+    ],
+    "cites": [
+     {
+      "n": 626,
+      "name": "§ 15.04.025",
+      "file": "15-building-fire-and-property-codes.md"
+     },
+     {
+      "n": 634,
+      "name": "§ 15.04.100",
+      "file": "15-building-fire-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned at the county R.V. park and throughout the RAC rural aviation zone.",
+    "sections": [
+     1220,
+     1037
+    ],
+    "cites": [
+     {
+      "n": 1220,
+      "name": "§ 18.152.010",
+      "file": "18-county-zoning-code-7.md"
+     },
+     {
+      "n": 1037,
+      "name": "§ 18.80.100",
+      "file": "18-county-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A circuit court may classify a dog dangerous after a hearing, for listed behaviors. Owners then microchip it, and the court may require a secure pen and insurance.",
+    "sections": [
+     316,
+     304
+    ],
+    "cites": [
+     {
+      "n": 316,
+      "name": "(3) Dangerous Dogs",
+      "file": "06-dog-licensing-and-control.md"
+     },
+     {
+      "n": 304,
+      "name": "§ 6.04.005",
+      "file": "06-dog-licensing-and-control.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Occasional garage sales are not second-hand dealing when held at the same location on fewer than four days in any 30-day period.",
+    "sections": [
+     243
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 5.12.010",
+      "file": "05-licenses-gatherings-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a county ordinance can bring a fine up to $500, or $500 per day if it continues. Dog violations can reach $1,000.",
+    "sections": [
+     4,
+     325
+    ],
+    "cites": [
+     {
+      "n": 4,
+      "name": "§ 1.04.010",
+      "file": "01-code-enforcement.md"
+     },
+     {
+      "n": 325,
+      "name": "§ 6.04.095",
+      "file": "06-dog-licensing-and-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "door-to-door"
+  ],
+  "missing": [
+   "Zoning map: district boundaries are adopted by reference in 18.12.020, so they are not in these sections.",
+   "Oregon subsurface sewage rules (OAR chapter 333): adopted by 13.12.010.",
+   "International Property Maintenance Code (2009): adopted by 15.04.110."
+  ],
+  "topics": {
+   "pets-and-animals": 38,
+   "yards-and-weeds": 12,
+   "fences": 3,
+   "noise": 2,
+   "trash-and-burning": 34,
+   "parking-and-vehicles": 36,
+   "traffic": 23,
+   "streets-and-sidewalks": 77,
+   "building-and-permits": 65,
+   "zoning": 466,
+   "housing-and-rentals": 40,
+   "nuisances": 46,
+   "home-business": 3,
+   "business-licenses": 59,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 12,
+   "signs": 18,
+   "utilities": 42,
+   "taxes-and-fees": 65,
+   "parks-and-public-property": 36,
+   "public-offenses": 43,
+   "health": 41,
+   "emergencies": 27,
+   "enforcement": 164,
+   "government": 195
+  }
+ }
+}

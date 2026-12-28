@@ -1,0 +1,423 @@
+{
+ "us-tn-erin/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 136,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance rules, codification, board actions, legislation",
+    "first": 2,
+    "last": 14,
+    "sections": 6
+   },
+   {
+    "key": "1",
+    "file": "01-ethics-rules.md",
+    "label": "Chapter 1. Ethics rules",
+    "name": "Ethics rules",
+    "about": "Ethics complaints and violations",
+    "first": 15,
+    "last": 18,
+    "sections": 3
+   },
+   {
+    "key": "2",
+    "file": "02-tree-care.md",
+    "label": "Chapter 2. Tree care",
+    "name": "Tree care",
+    "about": "Tree care and protection, tree removal options",
+    "first": 19,
+    "last": 29,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-civil-rights.md",
+    "label": "Chapter 4. Civil rights",
+    "name": "Civil rights",
+    "about": "Title VI compliance manual, civil rights policy statement",
+    "first": 31,
+    "last": 40,
+    "sections": 9
+   },
+   {
+    "key": "5",
+    "file": "05-purchasing-and-debt.md",
+    "label": "Chapter 5. Purchasing and debt",
+    "name": "Purchasing and debt",
+    "about": "Delivery of purchases, surplus property, debt types, limits, refinancing",
+    "first": 41,
+    "last": 65,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-liquor-sales.md",
+    "label": "Chapter 8. Liquor sales",
+    "name": "Liquor sales",
+    "about": "Liquor permits, application fees, privilege tax, police record checks, civil penalties",
+    "first": 66,
+    "last": 109,
+    "sections": 35
+   },
+   {
+    "key": "12",
+    "file": "12-building-codes-and-fees.md",
+    "label": "Chapter 12. Building codes and fees",
+    "name": "Building codes and fees",
+    "about": "Construction fees, plumbing and mechanical permits, residential code, sprinklers",
+    "first": 110,
+    "last": 128,
+    "sections": 14
+   },
+   {
+    "key": "15",
+    "file": "15.md",
+    "label": "Chapter 15",
+    "name": "",
+    "about": "Financial responsibility law compliance, gravity sewer flow, grinder pumps",
+    "first": 129,
+    "last": 148,
+    "sections": 17
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-and-wastewater-1.md",
+    "label": "Chapter 18. Sewer and wastewater (part 1 of 2)",
+    "name": "Sewer and wastewater",
+    "about": "Lateral lines, sewer service charges, grinder pump systems, costs, easements",
+    "part": 1,
+    "parts": 2,
+    "first": 149,
+    "last": 162,
+    "sections": 12
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-and-wastewater-2.md",
+    "label": "Chapter 18. Sewer and wastewater (part 2 of 2)",
+    "name": "Sewer and wastewater",
+    "about": "Wastewater discharge prohibitions, pollutants, pass-through, interference",
+    "part": 2,
+    "parts": 2,
+    "first": 163,
+    "last": 172,
+    "sections": 8
+   },
+   {
+    "key": "20",
+    "file": "20-affirmative-action.md",
+    "label": "Chapter 20. Affirmative action",
+    "name": "Affirmative action",
+    "about": "Hearing board findings, investigations, powers, records",
+    "first": 173,
+    "last": 175,
+    "sections": 3
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog must be vaccinated against rabies and registered under state law, and wear a tag showing it. Dogs may not run at large within city limits.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping fowl within 1,000 feet of a home, business or public street needs a health officer permit. Pens must be kept clean, with adequate food, water and shelter.",
+    "sections": [
+     84
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Any dog known to be vicious or dangerous must be securely confined or restrained to protect other animals and people.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited. Examples include radios or music that disturb neighbors' quiet, and pets whose frequent noise disturbs others.",
+    "sections": [
+     91
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning in city limits needs a fire department permit: 9 a.m. to 8 p.m. only, out by 9 p.m., never unattended. Cooking and recreational fires need no permit.",
+    "sections": [
+     63
+    ],
+    "cites": [
+     {
+      "n": 63,
+      "name": "Section",
+      "file": "05-purchasing-and-debt.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be set off 9 a.m. to 10 p.m., and at any time on July 4, December 24 and December 31. Only Class C or consumer-safe types are allowed.",
+    "sections": [
+     62
+    ],
+    "cites": [
+     {
+      "n": 62,
+      "name": "Section",
+      "file": "05-purchasing-and-debt.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 12 inches are prohibited on all property. Pasture or garden grassland zoned agricultural is exempt. Owners must cut weeds when the city orders them.",
+    "sections": [
+     118,
+     120
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "Chapter 3, Section 303. Exterior Property Area",
+      "file": "12-building-codes-and-fees.md"
+     },
+     {
+      "n": 120,
+      "name": "Section",
+      "file": "12-building-codes-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes in lidded metal containers of 10 to 32 gallons, unless the city's trucks handle larger ones. Yard-waste bundles may not exceed 36 inches or 75 pounds.",
+    "sections": [
+     142
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "Section",
+      "file": "15.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles may not stay parked on a public street or alley over 48 consecutive hours without police chief approval. Inside fire limits, no parking from 1:00 to 5:00 a.m.",
+    "sections": [
+     134
+    ],
+    "cites": [
+     {
+      "n": 134,
+      "name": "Section",
+      "file": "15.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Anyone under 18 may not be out between 11 p.m. and 4 a.m. unless on a legitimate errand or with a parent, guardian or other adult with lawful custody.",
+    "sections": [
+     95
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property next to a sidewalk must keep it clean, and clear snow and ice from it right after a snow or sleet.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "Section",
+      "file": "15.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, canvassers, solicitors and transient merchants need a city permit first, with a $5 application fee. Wholesale sellers, newsboys, merchants only delivering goods and charitable or religious groups are exempt.",
+    "sections": [
+     76
+    ],
+    "cites": [
+     {
+      "n": 76,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard and garage sales are limited to two a year, up to three consecutive days each. More than two a year requires a Business Tax Act license and sales tax.",
+    "sections": [
+     81
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools must meet the Standard Swimming Pool Code, 1999 edition, for design, construction, installation, alteration and repair. A copy is on file in the recorder's office.",
+    "sections": [
+     107
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Standard Code for the Elimination of Unsafe Buildings covers unsafe buildings and structures, new or existing. It also adopts the 1985 Standard Unsafe Building Abatement Code.",
+    "sections": [
+     103,
+     108
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     },
+     {
+      "n": 108,
+      "name": "Section",
+      "file": "08-liquor-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section says otherwise, violating the code is a civil offense: up to $500 per violation. Each day it continues is a separate violation.",
+    "sections": [
+     175
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "Section",
+      "file": "20-affirmative-action.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "junk-cars",
+   "building-permit",
+   "sheds",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Fire code, which § 7-201 adopts by reference.",
+   "International Building Codes, which § 12-1309 treats as adopted by reference.",
+   "Standard Swimming Pool Code, 1999 edition, which § 12-1101 adopts.",
+   "Standard Unsafe Building Abatement Code, 1985 edition, which § 12-1201 adopts.",
+   "State traffic statutes, which § 15-126 adopts."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 6,
+   "noise": 1,
+   "trash-and-burning": 3,
+   "parking-and-vehicles": 3,
+   "traffic": 9,
+   "streets-and-sidewalks": 6,
+   "building-and-permits": 20,
+   "zoning": 3,
+   "housing-and-rentals": 4,
+   "nuisances": 6,
+   "home-business": 1,
+   "business-licenses": 15,
+   "alcohol-and-tobacco": 11,
+   "fire-and-fireworks": 5,
+   "utilities": 25,
+   "taxes-and-fees": 15,
+   "parks-and-public-property": 2,
+   "public-offenses": 12,
+   "health": 10,
+   "emergencies": 3,
+   "enforcement": 13,
+   "government": 35
+  }
+ }
+}

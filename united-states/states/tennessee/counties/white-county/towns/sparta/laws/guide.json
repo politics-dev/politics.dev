@@ -1,0 +1,514 @@
+{
+ "us-tn-sparta/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 264,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinances under the city charter",
+    "first": 3,
+    "last": 20,
+    "sections": 10
+   },
+   {
+    "key": "3",
+    "file": "03-city-court-clerk.md",
+    "label": "Chapter 3. City court clerk",
+    "name": "City court clerk",
+    "about": "Court clerk duties, city litigation tax, court costs, removal, jurisdiction",
+    "first": 21,
+    "last": 35,
+    "sections": 14
+   },
+   {
+    "key": "4",
+    "file": "04-hepatitis-and-hiv-exposure.md",
+    "label": "Chapter 4. Hepatitis and HIV exposure",
+    "name": "Hepatitis and HIV exposure",
+    "about": "Administration, definitions, hepatitis B and HIV post-exposure management",
+    "first": 36,
+    "last": 48,
+    "sections": 12
+   },
+   {
+    "key": "5",
+    "file": "05-town-debt.md",
+    "label": "Chapter 5. Town debt",
+    "name": "Town debt",
+    "about": "Types and limits of debt, variable rate debt, professional services, conflicts",
+    "first": 49,
+    "last": 64,
+    "sections": 13
+   },
+   {
+    "key": "8",
+    "file": "08-beer-and-liquor-permits.md",
+    "label": "Chapter 8. Beer and liquor permits",
+    "name": "Beer and liquor permits",
+    "about": "Beer permit types, suspension and revocation, liquor store licenses, growler sales",
+    "first": 65,
+    "last": 86,
+    "sections": 20
+   },
+   {
+    "key": "9",
+    "file": "09-flea-markets.md",
+    "label": "Chapter 9. Flea markets",
+    "name": "Flea markets",
+    "about": "Flea market management responsibilities, permit holders",
+    "first": 87,
+    "last": 91,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Animals and fowl at large, pen cleanliness, stock near homes, inspections",
+    "first": 92,
+    "last": 106,
+    "sections": 14
+   },
+   {
+    "key": "11",
+    "file": "11-deceptive-advertising.md",
+    "label": "Chapter 11. Deceptive advertising",
+    "name": "Deceptive advertising",
+    "about": "Untrue, misleading or deceptive advertising rules",
+    "first": 108,
+    "last": 111,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-permit-fees-and-penalties.md",
+    "label": "Chapter 12. Permit fees and penalties",
+    "name": "Permit fees and penalties",
+    "about": "Permit fee schedule, construction valuation, violation penalties, emergency cases",
+    "first": 112,
+    "last": 133,
+    "sections": 20
+   },
+   {
+    "key": "13",
+    "file": "13.md",
+    "label": "Chapter 13",
+    "name": "",
+    "about": "Rat control duties for business building occupants, parking space and aisle design",
+    "first": 134,
+    "last": 150,
+    "sections": 16
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-rules-1.md",
+    "label": "Chapter 14. Zoning rules (part 1 of 3)",
+    "name": "Zoning rules",
+    "about": "Zoning authority, findings and purpose, proposed amendments",
+    "part": 1,
+    "parts": 3,
+    "first": 152,
+    "last": 160,
+    "sections": 9
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-rules-2.md",
+    "label": "Chapter 14. Zoning rules (part 2 of 3)",
+    "name": "Zoning rules",
+    "about": "Parking lot landscaping, deciduous and evergreen trees, shrubbery",
+    "part": 2,
+    "parts": 3,
+    "first": 161,
+    "last": 169,
+    "sections": 8
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-rules-3.md",
+    "label": "Chapter 14. Zoning rules (part 3 of 3)",
+    "name": "Zoning rules",
+    "about": "Zero-lot line developments, permitted and prohibited uses",
+    "part": 3,
+    "parts": 3,
+    "first": 170,
+    "last": 179,
+    "sections": 6
+   },
+   {
+    "key": "15",
+    "file": "15-vehicles-and-parking.md",
+    "label": "Chapter 15. Vehicles and parking",
+    "name": "Vehicles and parking",
+    "about": "Parking violation penalties, abandoned motor vehicles, license deposits in lieu of bond",
+    "first": 180,
+    "last": 193,
+    "sections": 11
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-1.md",
+    "label": "Chapter 18. Water and sewer (part 1 of 2)",
+    "name": "Water and sewer",
+    "about": "Septic effluent pump systems, installation requirements, costs, ownership, tank cleaning",
+    "part": 1,
+    "parts": 2,
+    "first": 194,
+    "last": 204,
+    "sections": 11
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-2.md",
+    "label": "Chapter 18. Water and sewer (part 2 of 2)",
+    "name": "Water and sewer",
+    "about": "Backflow prevention assemblies, inspection fees, thermal expansion control, water heater relief valves",
+    "part": 2,
+    "parts": 2,
+    "first": 205,
+    "last": 216,
+    "sections": 11
+   },
+   {
+    "key": "20",
+    "file": "20-sewer-use-rules-1.md",
+    "label": "Chapter 20. Sewer use rules (part 1 of 2)",
+    "name": "Sewer use rules",
+    "about": "Grease interceptors, violation notices, penalties, emergency suspensions",
+    "part": 1,
+    "parts": 2,
+    "first": 219,
+    "last": 259,
+    "sections": 40
+   },
+   {
+    "key": "20",
+    "file": "20-sewer-use-rules-2.md",
+    "label": "Chapter 20. Sewer use rules (part 2 of 2)",
+    "name": "Sewer use rules",
+    "about": "Wastewater violations, compliance orders, penalties, emergency response plan",
+    "part": 2,
+    "parts": 2,
+    "first": 260,
+    "last": 303,
+    "sections": 42
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keep premises free of accumulated refuse and store it in covered containers. Littering around a garbage container is unlawful.",
+    "sections": [
+     190
+    ],
+    "cites": [
+     {
+      "n": 190,
+      "name": "Section",
+      "file": "15-vehicles-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds 12 inches or taller are presumed a public nuisance. Owners may not let grass, trees, brush or trash endanger health or safety.",
+    "sections": [
+     131
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "Section",
+      "file": "12-permit-fees-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Pit bull dogs must be registered with the city recorder and, outside their pen, leashed at four feet or less and muzzled. All dogs must be restrained.",
+    "sections": [
+     97,
+     96
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "Section",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 96,
+      "name": "Section",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves, garbage, tires, plastics and construction rubbish may not be burned under any exception. Garbage burning is banned. Other open burning needs the fire chief's permission, good for one day.",
+    "sections": [
+     131,
+     190
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "Section",
+      "file": "12-permit-fees-and-penalties.md"
+     },
+     {
+      "n": 190,
+      "name": "Section",
+      "file": "15-vehicles-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Within city limits, possessing, selling or setting off fireworks, sparklers or firecrackers is banned. A park display with a mayor's permit is allowed.",
+    "sections": [
+     61
+    ],
+    "cites": [
+     {
+      "n": 61,
+      "name": "Section",
+      "file": "05-town-debt.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Disturbing a lawful assembly or worship is unlawful. Loud pile drivers, pneumatic hammers and hoists may not run from 10 p.m. to 7 a.m..",
+    "sections": [
+     100
+    ],
+    "cites": [
+     {
+      "n": 100,
+      "name": "Section",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 16 may not be in public places from 11 p.m. to 4:30 a.m. unless an exception applies, such as parental accompaniment.",
+    "sections": [
+     105
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "Section",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a city permit before working in city limits, $40 fee; charitable solicitors pay none. Exemptions are in § 9-203.",
+    "sections": [
+     81
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "Section",
+      "file": "08-beer-and-liquor-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Non-operable cars that are a health concern or nuisance are prohibited. Abandoned motor vehicles are impounded by police under state law.",
+    "sections": [
+     131,
+     181
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "Section",
+      "file": "12-permit-fees-and-penalties.md"
+     },
+     {
+      "n": 181,
+      "name": "§ 15-709",
+      "file": "15-vehicles-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl may not run loose in streets, alleys or unenclosed lots. Cows, goats, hogs and other livestock may not be kept within 150 feet of a home.",
+    "sections": [
+     91,
+     94
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "Section",
+      "file": "09-flea-markets.md"
+     },
+     {
+      "n": 94,
+      "name": "§ 10-106",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous or mischievous animals may not run at large. Pit bull breeds must be registered and leashed. Vicious animals must be muzzled or caged off the owner's premises.",
+    "sections": [
+     91,
+     97,
+     96
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "Section",
+      "file": "09-flea-markets.md"
+     },
+     {
+      "n": 97,
+      "name": "Section",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 96,
+      "name": "Section",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permit fees depend on project value: $1,000 or less has no fee unless inspections are required, at $15 each.",
+    "sections": [
+     112
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "§ 12-207",
+      "file": "12-permit-fees-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In Residential B districts, accessory structures must be set back 5 feet from side or rear yard lines.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "Section",
+      "file": "13.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pool and spa design, construction and repair must meet the 2012 International Swimming Pool and Spa Code, adopted by reference.",
+    "sections": [
+     122
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "Section",
+      "file": "12-permit-fees-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dangerous buildings must be repaired if repairable, vacated if unsafe, and demolished if 50% damaged, destroyed or deteriorated.",
+    "sections": [
+     124
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "Section",
+      "file": "12-permit-fees-and-penalties.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "penalties"
+  ],
+  "missing": [
+   "Tennessee Anti-Rabies Law, the state rabies and animal vaccination rules: adopted by reference in § 10-201.",
+   "Fire code, the fire prevention rules the city adopts: adopted by reference in § 7-201.",
+   "Existing building code, the construction rules the city adopts: adopted by reference in § 12-801.",
+   "Tennessee traffic statutes, the state rules on driving: adopted by reference in § 15-101."
+  ],
+  "topics": {
+   "pets-and-animals": 7,
+   "yards-and-weeds": 6,
+   "fences": 1,
+   "noise": 1,
+   "trash-and-burning": 5,
+   "parking-and-vehicles": 8,
+   "traffic": 5,
+   "streets-and-sidewalks": 5,
+   "building-and-permits": 26,
+   "zoning": 33,
+   "housing-and-rentals": 7,
+   "nuisances": 12,
+   "home-business": 2,
+   "business-licenses": 20,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 7,
+   "signs": 2,
+   "utilities": 66,
+   "taxes-and-fees": 15,
+   "parks-and-public-property": 4,
+   "public-offenses": 19,
+   "health": 28,
+   "emergencies": 32,
+   "enforcement": 53,
+   "government": 45
+  }
+ }
+}

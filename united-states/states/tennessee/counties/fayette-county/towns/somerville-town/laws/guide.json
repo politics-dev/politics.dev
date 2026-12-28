@@ -1,0 +1,651 @@
+{
+ "us-tn-somerville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 759,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, city administrator, city judge, treasurer, depositories, police authority",
+    "first": 12,
+    "last": 50,
+    "sections": 22
+   },
+   {
+    "key": "1",
+    "file": "01-town-officers-and-ethics.md",
+    "label": "Chapter 1. Town officers and ethics",
+    "name": "Town officers and ethics",
+    "about": "Meetings, aldermen pay, mayor and recorder duties, treasurer bonds, ethics complaints",
+    "first": 57,
+    "last": 97,
+    "sections": 41
+   },
+   {
+    "key": "3",
+    "file": "03-city-court.md",
+    "label": "Chapter 3. City court",
+    "name": "City court",
+    "about": "Docket, fines and costs, arrest warrants, summonses, subpoenas, appeals, bonds",
+    "first": 101,
+    "last": 112,
+    "sections": 12
+   },
+   {
+    "key": "4",
+    "file": "04.md",
+    "label": "Chapter 4",
+    "name": "",
+    "about": "Retirement coverage, withholdings, employer contributions, workplace safety standards, travel rates",
+    "first": 117,
+    "last": 139,
+    "sections": 23
+   },
+   {
+    "key": "5",
+    "file": "05-taxes-and-purchasing.md",
+    "label": "Chapter 5. Taxes and purchasing",
+    "name": "Taxes and purchasing",
+    "about": "Property tax due dates, hotel occupancy tax, bidding, purchase orders",
+    "first": 147,
+    "last": 171,
+    "sections": 24
+   },
+   {
+    "key": "6",
+    "file": "06-police-department.md",
+    "label": "Chapter 6. Police department",
+    "name": "Police department",
+    "about": "Police orders, law enforcement, uniforms, arrests, prisoner disposition, records",
+    "first": 173,
+    "last": 179,
+    "sections": 7
+   },
+   {
+    "key": "7",
+    "file": "07-fire-code-and-fireworks.md",
+    "label": "Chapter 7. Fire code and fireworks",
+    "name": "Fire code and fireworks",
+    "about": "Fire code, fire department rules, fireworks permits, sales, displays, penalties",
+    "first": 184,
+    "last": 211,
+    "sections": 27
+   },
+   {
+    "key": "8",
+    "file": "08-beer-and-alcohol-permits.md",
+    "label": "Chapter 8. Beer and alcohol permits",
+    "name": "Beer and alcohol permits",
+    "about": "Beer board, package store and on-premise rules, privilege tax, permit revocation",
+    "first": 214,
+    "last": 236,
+    "sections": 23
+   },
+   {
+    "key": "9",
+    "file": "09.md",
+    "label": "Chapter 9",
+    "name": "",
+    "about": "Going-out-of-business sales, taxicabs, sexually oriented businesses, ice cream trucks",
+    "first": 242,
+    "last": 324,
+    "sections": 83
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, cruelty, dog rules, rabies vaccination, dog fighting, destruction",
+    "first": 330,
+    "last": 361,
+    "sections": 32
+   },
+   {
+    "key": "11",
+    "file": "11-public-order-rules.md",
+    "label": "Chapter 11. Public order rules",
+    "name": "Public order rules",
+    "about": "Public drinking, noise, weapons, trespassing, abandoned refrigerators, masks",
+    "first": 368,
+    "last": 382,
+    "sections": 15
+   },
+   {
+    "key": "12",
+    "file": "12-building-codes-and-permits.md",
+    "label": "Chapter 12. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building, plumbing and property maintenance codes, permits, gas inspector, right-of-way rates",
+    "first": 396,
+    "last": 450,
+    "sections": 53
+   },
+   {
+    "key": "13",
+    "file": "13-nuisances-and-sanitation.md",
+    "label": "Chapter 13. Nuisances and sanitation",
+    "name": "Nuisances and sanitation",
+    "about": "Smoke, stagnant water, weeds, dead animals, unfit structures, junkyard screening",
+    "first": 455,
+    "last": 497,
+    "sections": 35
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-and-flood-rules-1.md",
+    "label": "Chapter 14. Zoning and flood rules (part 1 of 3)",
+    "name": "Zoning and flood rules",
+    "about": "Zoning board, amendments, permit procedures, screening, fences, signs, height",
+    "part": 1,
+    "parts": 3,
+    "first": 516,
+    "last": 584,
+    "sections": 68
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-and-flood-rules-2.md",
+    "label": "Chapter 14. Zoning and flood rules (part 2 of 3)",
+    "name": "Zoning and flood rules",
+    "about": "Zoning districts, tower rules, penalties, permits and fee schedule",
+    "part": 2,
+    "parts": 3,
+    "first": 585,
+    "last": 622,
+    "sections": 38
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-and-flood-rules-3.md",
+    "label": "Chapter 14. Zoning and flood rules (part 3 of 3)",
+    "name": "Zoning and flood rules",
+    "about": "Flood hazard use table, statutory authority, definitions, variances, legal status",
+    "part": 3,
+    "parts": 3,
+    "first": 623,
+    "last": 634,
+    "sections": 12
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking.md",
+    "label": "Chapter 15. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Reckless driving, traffic signs, emergency vehicles, illegal parking, citations",
+    "first": 643,
+    "last": 706,
+    "sections": 64
+   },
+   {
+    "key": "16",
+    "file": "16-streets-and-sidewalks.md",
+    "label": "Chapter 16. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Obstructions, overhanging trees, awnings, banners, littering, sidewalk work permits",
+    "first": 710,
+    "last": 741,
+    "sections": 31
+   },
+   {
+    "key": "17",
+    "file": "17-garbage-and-refuse.md",
+    "label": "Chapter 17. Garbage and refuse",
+    "name": "Garbage and refuse",
+    "about": "Refuse defined, premises cleanliness, containers, collection, disposal, fees",
+    "first": 743,
+    "last": 751,
+    "sections": 9
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer.md",
+    "label": "Chapter 18. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water and sewer service, meters, billing, leaks, septic tanks, inspections",
+    "first": 758,
+    "last": 822,
+    "sections": 65
+   },
+   {
+    "key": "19",
+    "file": "19-gas-rates.md",
+    "label": "Chapter 19. Gas rates",
+    "name": "Gas rates",
+    "about": "Gas rate schedules, access to facilities",
+    "first": 824,
+    "last": 825,
+    "sections": 2
+   },
+   {
+    "key": "20",
+    "file": "20.md",
+    "label": "Chapter 20",
+    "name": "",
+    "about": "Cemetery plots, burial vaults, monuments, mausoleums, fees, fireworks, workplace safety",
+    "first": 831,
+    "last": 967,
+    "sections": 73
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 12 inches, except flowers, ornamentals and garden or farm crops. Over one foot, you must cut them when the town recorder orders it.",
+    "sections": [
+     457,
+     573
+    ],
+    "cites": [
+     {
+      "n": 457,
+      "name": "§ 13-103",
+      "file": "13-nuisances-and-sanitation.md"
+     },
+     {
+      "n": 573,
+      "name": "§ 14-2-904",
+      "file": "14-zoning-and-flood-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, fences may reach 8 feet at a home's rear, and no higher than 48 inches forward of the front building line. A permit is needed.",
+    "sections": [
+     579,
+     578
+    ],
+    "cites": [
+     {
+      "n": 579,
+      "name": "§ 14-2-1003",
+      "file": "14-zoning-and-flood-rules-1.md"
+     },
+     {
+      "n": 578,
+      "name": "§ 14-2-1002",
+      "file": "14-zoning-and-flood-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers go at the curb where streets are collected, or within six feet of the alley line where alleys are used, at scheduled times. Move them back once emptied.",
+    "sections": [
+     746
+    ],
+    "cites": [
+     {
+      "n": 746,
+      "name": "§ 17-104",
+      "file": "17-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks: July 1 to 3, 10 a.m. to 10:30 p.m.; July 4, 10 a.m. to 11:59 p.m.; Dec. 31, 8 p.m. to Jan. 1, 1 a.m. Not during burning bans.",
+    "sections": [
+     206,
+     205
+    ],
+    "cites": [
+     {
+      "n": 206,
+      "name": "§ 7-412",
+      "file": "07-fire-code-and-fireworks.md"
+     },
+     {
+      "n": 205,
+      "name": "§ 7-411",
+      "file": "07-fire-code-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Pit bulls must be registered and leashed outside their pen (four-foot leash maximum). No one may knowingly let any dog run at large.",
+    "sections": [
+     348,
+     340
+    ],
+    "cites": [
+     {
+      "n": 348,
+      "name": "§ 10-303",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 340,
+      "name": "§ 10-203",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited. Examples include loud car horns, radios that disturb others, and yelling or shouting on public streets.",
+    "sections": [
+     372
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "§ 11-302",
+      "file": "11-public-order-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property next to a sidewalk must keep it clean and clear accumulated snow and ice right after snow or sleet.",
+    "sections": [
+     718
+    ],
+    "cites": [
+     {
+      "n": 718,
+      "name": "§ 16-109",
+      "file": "16-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before digging, filling, building, moving or altering any building, accessory buildings included. It lapses six months after issue unless substantial progress is made.",
+    "sections": [
+     618
+    ],
+    "cites": [
+     {
+      "n": 618,
+      "name": "§ 14-2-1502",
+      "file": "14-zoning-and-flood-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R2 zones, accessory buildings like sheds may be 25 feet tall at most and at least 5 feet from property lines and the house.",
+    "sections": [
+     588
+    ],
+    "cites": [
+     {
+      "n": 588,
+      "name": "§ 14-2-1102",
+      "file": "14-zoning-and-flood-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car that won't run is a junk vehicle. It may stay on private property only if fully enclosed in a building or on land zoned for auto wrecking or repair.",
+    "sections": [
+     493,
+     495
+    ],
+    "cites": [
+     {
+      "n": 493,
+      "name": "§ 13-401",
+      "file": "13-nuisances-and-sanitation.md"
+     },
+     {
+      "n": 495,
+      "name": "§ 13-403",
+      "file": "13-nuisances-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles may not park in front of a driveway or double park. Trucks, buses and RVs over 8,000 pounds may not stay on streets past a time limit.",
+    "sections": [
+     694
+    ],
+    "cites": [
+     {
+      "n": 694,
+      "name": "§ 15-605",
+      "file": "15-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Items may be shown inside the home, in a garage, carport or yard, but not on public right-of-way. Two garage sales a year are allowed, unless the property changed owners.",
+    "sections": [
+     282,
+     281
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 9-510",
+      "file": "09.md"
+     },
+     {
+      "n": 281,
+      "name": "§ 9-509",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations are civil offenses, fined up to $50 plus costs each. Each day a violation continues is a separate offense. Fireworks violations are class C misdemeanors.",
+    "sections": [
+     171,
+     207
+    ],
+    "cites": [
+     {
+      "n": 171,
+      "name": "§ 5-702",
+      "file": "05-taxes-and-purchasing.md"
+     },
+     {
+      "n": 207,
+      "name": "§ 7-413",
+      "file": "07-fire-code-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners may not keep a building unfit for occupancy, such as one that is dilapidated, a fire hazard, or unsanitary. Each day that continues is a separate offense.",
+    "sections": [
+     478
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "§ 13-214",
+      "file": "13-nuisances-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The text shown bans no breed; pit bulls are regulated under defined rules. Dogs known to be vicious or dangerous must be securely confined or restrained.",
+    "sections": [
+     346,
+     348,
+     341
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 10-301",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 10-303",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 341,
+      "name": "§ 10-204",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddler and solicitor permits expire with the holder's privilege license. Charity solicitors' permits last up to 30 days. Solicitors may not enter premises posted 'Peddlers or Solicitors Prohibited.'",
+    "sections": [
+     253,
+     249
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 9-209",
+      "file": "09.md"
+     },
+     {
+      "n": 249,
+      "name": "§ 9-205",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Above-ground pools can't be nearer the road than the home's rear. Pool walls at least 48 inches above grade can serve as a barrier if conditions are met.",
+    "sections": [
+     623
+    ],
+    "cites": [
+     {
+      "n": 623,
+      "name": "Part 18. use restrictions",
+      "file": "14-zoning-and-flood-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Bed-and-breakfast and short-term rental uses are permitted with restrictions in several zones (Table 1). Short-term rental units count as hotels in the code's definitions.",
+    "sections": [
+     624,
+     159
+    ],
+    "cites": [
+     {
+      "n": 624,
+      "name": "Table 1. table of uses",
+      "file": "14-zoning-and-flood-rules-3.md"
+     },
+     {
+      "n": 159,
+      "name": "§ 5-601",
+      "file": "05-taxes-and-purchasing.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are permitted with restrictions in several zones (Table 1). Part 18 sets those restrictions.",
+    "sections": [
+     624,
+     623
+    ],
+    "cites": [
+     {
+      "n": 624,
+      "name": "Table 1. table of uses",
+      "file": "14-zoning-and-flood-rules-3.md"
+     },
+     {
+      "n": 623,
+      "name": "Part 18. use restrictions",
+      "file": "14-zoning-and-flood-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "The code shown does not say if you may keep chickens. They may not run loose on streets, alleys or unenclosed lots.",
+    "sections": [
+     330
+    ],
+    "cites": [
+     {
+      "n": 330,
+      "name": "§ 10-101",
+      "file": "10-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "golf-carts",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "International Fire Code, 2021 edition, covering fire and explosion hazards: § 7-101.",
+   "Plumbing code, adopted by reference for plumbing installations: § 12-301.",
+   "Gas code, adopted by reference for gas piping and appliances: § 12-501."
+  ],
+  "topics": {
+   "pets-and-animals": 35,
+   "yards-and-weeds": 12,
+   "fences": 14,
+   "noise": 8,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 29,
+   "traffic": 71,
+   "streets-and-sidewalks": 45,
+   "building-and-permits": 61,
+   "zoning": 111,
+   "housing-and-rentals": 27,
+   "nuisances": 41,
+   "home-business": 18,
+   "business-licenses": 89,
+   "alcohol-and-tobacco": 28,
+   "fire-and-fireworks": 35,
+   "signs": 10,
+   "utilities": 90,
+   "taxes-and-fees": 62,
+   "parks-and-public-property": 32,
+   "public-offenses": 49,
+   "health": 43,
+   "emergencies": 9,
+   "enforcement": 95,
+   "government": 172
+  }
+ }
+}

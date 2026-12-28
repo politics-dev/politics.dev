@@ -1,0 +1,472 @@
+{
+ "us-sc-mccormick-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 650,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, code numbering system, ordinance 96-12",
+    "first": 6,
+    "last": 13,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-definitions.md",
+    "label": "Chapter 1. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code citation, definitions, repeal effects, severability, penalties, amendments",
+    "first": 25,
+    "last": 34,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-purchasing.md",
+    "label": "Chapter 2. County government and purchasing",
+    "name": "County government and purchasing",
+    "about": "Council-administrator form, appropriations, appointments, purchasing, contracts, gratuities",
+    "first": 47,
+    "last": 129,
+    "sections": 76
+   },
+   {
+    "key": "4",
+    "file": "04-animal-and-litter-control.md",
+    "label": "Chapter 4. Animal and litter control",
+    "name": "Animal and litter control",
+    "about": "Nuisance dogs, dumping litter, cash bonds, animal and litter officer",
+    "first": 135,
+    "last": 147,
+    "sections": 12
+   },
+   {
+    "key": "6",
+    "file": "06-airport-zoning.md",
+    "label": "Chapter 6. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Airport height and noise zones, permits, nonconforming uses, hazard lighting, judicial review",
+    "first": 154,
+    "last": 183,
+    "sections": 28
+   },
+   {
+    "key": "8",
+    "file": "08-building-codes-and-permits.md",
+    "label": "Chapter 8. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building code adoption, permit fees, contractor registration, violations",
+    "first": 188,
+    "last": 194,
+    "sections": 7
+   },
+   {
+    "key": "10",
+    "file": "10-licenses-and-definitions.md",
+    "label": "Chapter 10. Licenses and definitions",
+    "name": "Licenses and definitions",
+    "about": "Definitions, enforcement penalties, licenses",
+    "first": 199,
+    "last": 201,
+    "sections": 3
+   },
+   {
+    "key": "14",
+    "file": "14-emergency-management.md",
+    "label": "Chapter 14. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency planning, medical services, county fire support",
+    "first": 211,
+    "last": 214,
+    "sections": 4
+   },
+   {
+    "key": "16",
+    "file": "16-erosion-and-sediment-control.md",
+    "label": "Chapter 16. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion permits, inspections, silt fences, fees, appeals, drought rationing",
+    "first": 227,
+    "last": 281,
+    "sections": 54
+   },
+   {
+    "key": "18",
+    "file": "18-flood-damage-prevention.md",
+    "label": "Chapter 18. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain standards, enclosures, shallow flood zones, appeals, conditions",
+    "first": 293,
+    "last": 342,
+    "sections": 49
+   },
+   {
+    "key": "20",
+    "file": "20.md",
+    "label": "Chapter 20",
+    "name": "",
+    "about": "Composition, appointments, powers, tax-exempt property, fiscal year, audit",
+    "first": 347,
+    "last": 355,
+    "sections": 9
+   },
+   {
+    "key": "22",
+    "file": "22.md",
+    "label": "Chapter 22",
+    "name": "",
+    "about": "Funding, assets and property, appointments, vacancies, officers, meetings, powers",
+    "first": 362,
+    "last": 369,
+    "sections": 7
+   },
+   {
+    "key": "24",
+    "file": "24-mobile-home-parks.md",
+    "label": "Chapter 24. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Mobile home park permits, design standards, inspections, refuse, appeals, variances",
+    "first": 377,
+    "last": 398,
+    "sections": 20
+   },
+   {
+    "key": "25",
+    "file": "25-parking-rules.md",
+    "label": "Chapter 25. Parking rules",
+    "name": "Parking rules",
+    "about": "Hydrant and yellow curb parking, handicap spaces, tickets, fines",
+    "first": 403,
+    "last": 408,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-smoking-and-noise-rules.md",
+    "label": "Chapter 26. Smoking and noise rules",
+    "name": "Smoking and noise rules",
+    "about": "Smoking in public buildings, noise limits, exempt sounds, enforcement",
+    "first": 411,
+    "last": 418,
+    "sections": 8
+   },
+   {
+    "key": "28",
+    "file": "28-parks-and-recreation.md",
+    "label": "Chapter 28. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, disorderly conduct, recreation department budget and funds, penalties",
+    "first": 422,
+    "last": 433,
+    "sections": 12
+   },
+   {
+    "key": "30",
+    "file": "30-zoning-and-joint-agreements.md",
+    "label": "Chapter 30. Zoning and joint agreements",
+    "name": "Zoning and joint agreements",
+    "about": "Zoning ordinance, commission, tax credits, fees in lieu of taxes, county agreements",
+    "first": 443,
+    "last": 478,
+    "sections": 32
+   },
+   {
+    "key": "32",
+    "file": "32-county-road-acceptance-and-naming.md",
+    "label": "Chapter 32. County road acceptance and naming",
+    "name": "County road acceptance and naming",
+    "about": "Road acceptance into county system, road naming, addressing, road signs, permits",
+    "first": 487,
+    "last": 518,
+    "sections": 32
+   },
+   {
+    "key": "34",
+    "file": "34-solid-waste-disposal.md",
+    "label": "Chapter 34. Solid waste disposal",
+    "name": "Solid waste disposal",
+    "about": "Joint waste agency, user fees, burning rules, delivery, scale testing",
+    "first": 530,
+    "last": 597,
+    "sections": 65
+   },
+   {
+    "key": "36",
+    "file": "36-subdivision-regulations.md",
+    "label": "Chapter 36. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision approval, streets, open space, sewage, erosion control, bond release",
+    "first": 606,
+    "last": 668,
+    "sections": 60
+   },
+   {
+    "key": "38",
+    "file": "38-property-assessment-and-special-taxes.md",
+    "label": "Chapter 38. Property assessment and special taxes",
+    "name": "Property assessment and special taxes",
+    "about": "Agricultural and residential assessments, homestead exemptions, appeals, special taxes",
+    "first": 674,
+    "last": 696,
+    "sections": 22
+   },
+   {
+    "key": "40",
+    "file": "40-joint-water-and-sewer-system.md",
+    "label": "Chapter 40. Joint water and sewer system",
+    "name": "Joint water and sewer system",
+    "about": "Water and sewer rates, connections, industrial waste, fees, penalties, bidding",
+    "first": 712,
+    "last": 850,
+    "sections": 131
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "At county dumpsters, waste must go inside the green containers, never left on the ground around them. Furniture, appliances, tires and building materials may not go in dumpsters.",
+    "sections": [
+     531,
+     533
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "§ 34-31",
+      "file": "34-solid-waste-disposal.md"
+     },
+     {
+      "n": 533,
+      "name": "§ 34-33",
+      "file": "34-solid-waste-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise that disturbs the comfort, repose, health, peace or safety of citizens is unlawful in the county's unincorporated areas, from homes, businesses or public places.",
+    "sections": [
+     415
+    ],
+    "cites": [
+     {
+      "n": 415,
+      "name": "§ 26-26",
+      "file": "26-smoking-and-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A contractor must obtain and post a building permit before starting work on any project. Siting a mobile home needs a separate permit. Fees depend on project valuation.",
+    "sections": [
+     193,
+     385,
+     189
+    ],
+    "cites": [
+     {
+      "n": 193,
+      "name": "§ 8-36",
+      "file": "08-building-codes-and-permits.md"
+     },
+     {
+      "n": 385,
+      "name": "§ 24-61",
+      "file": "24-mobile-home-parks.md"
+     },
+     {
+      "n": 189,
+      "name": "§ 8-32",
+      "file": "08-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs running at large are quarantined until the owner shows rabies inoculation and pays a fee. The sections shown don't cover registration or leashing.",
+    "sections": [
+     143,
+     142
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "Animals",
+      "file": "04-animal-and-litter-control.md"
+     },
+     {
+      "n": 142,
+      "name": "(e) Prohibited acts; enforcement",
+      "file": "04-animal-and-litter-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping a vicious or unruly dog is unlawful unless it is restrained so it cannot reach people off the owner's land. The sections shown don't define vicious or name breeds.",
+    "sections": [
+     142
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "(e) Prohibited acts; enforcement",
+      "file": "04-animal-and-litter-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Lit smoking is banned inside county public buildings except in clearly marked areas; violations cost $25 to $100.",
+    "sections": [
+     413,
+     412
+    ],
+    "cites": [
+     {
+      "n": 413,
+      "name": "§ 26-3",
+      "file": "26-smoking-and-noise-rules.md"
+     },
+     {
+      "n": 412,
+      "name": "§ 26-2",
+      "file": "26-smoking-and-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Only during county drought phases. Moderate drought asks for voluntary cuts to pool water use. Severe drought bans filling or maintaining public or private pools as a mandatory restriction.",
+    "sections": [
+     779,
+     275
+    ],
+    "cites": [
+     {
+      "n": 779,
+      "name": "§ 40-131",
+      "file": "40-joint-water-and-sewer-system.md"
+     },
+     {
+      "n": 275,
+      "name": "§ 16-193",
+      "file": "16-erosion-and-sediment-control.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Mobile homes and travel trailers may not be parked on any street or property unless they meet exceptions, such as one unoccupied mobile home per yard.",
+    "sections": [
+     381
+    ],
+    "cites": [
+     {
+      "n": 381,
+      "name": "§ 24-35",
+      "file": "24-mobile-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In FEMA special flood hazard areas, sheds and garages are accessory structures that should be a minimal investment, may not be lived in, and should limit flood damage.",
+    "sections": [
+     303
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 18-51",
+      "file": "18-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no penalty is set, a violation carries up to $500 or 30 days, and each day is a separate offense. Willful building code violations: $100 to $500, or jail.",
+    "sections": [
+     31,
+     194
+    ],
+    "cites": [
+     {
+      "n": 31,
+      "name": "§ 1-7",
+      "file": "01-code-rules-and-definitions.md"
+     },
+     {
+      "n": 194,
+      "name": "§ 8-37",
+      "file": "08-building-codes-and-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The county zoning ordinance, which sets districts and setbacks, adopted by reference (§ 30-1).",
+   "Building codes from the International Code Council, adopted by reference (§ 8-31).",
+   "South Carolina dog and pet law, S.C. Code §§ 47-3-10 to 47-3-75, adopted by reference (§ 4-1).",
+   "FEMA flood insurance study and maps that set flood zones, adopted by reference (§ 18-34)."
+  ],
+  "topics": {
+   "pets-and-animals": 9,
+   "noise": 6,
+   "trash-and-burning": 55,
+   "parking-and-vehicles": 8,
+   "traffic": 7,
+   "streets-and-sidewalks": 48,
+   "building-and-permits": 73,
+   "zoning": 105,
+   "housing-and-rentals": 25,
+   "business-licenses": 8,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 2,
+   "signs": 5,
+   "utilities": 193,
+   "taxes-and-fees": 81,
+   "parks-and-public-property": 29,
+   "public-offenses": 6,
+   "health": 30,
+   "emergencies": 78,
+   "enforcement": 64,
+   "government": 217
+  }
+ }
+}

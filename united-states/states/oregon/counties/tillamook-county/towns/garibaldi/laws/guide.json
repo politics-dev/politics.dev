@@ -1,0 +1,603 @@
+{
+ "us-or-garibaldi/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1023,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter preamble, boundaries, council and mayor, city manager, municipal court, condemnation",
+    "first": 3,
+    "last": 42,
+    "sections": 40
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Title 1. General code rules",
+    "name": "General code rules",
+    "about": "Code adoption, amendments, repeal, reservation of prosecutions, penalty for violations",
+    "first": 45,
+    "last": 50,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-council-and-city-government.md",
+    "label": "Title 2. Council and city government",
+    "name": "Council and city government",
+    "about": "Council meetings, planning commission, police chief duties, fire code, cost recovery",
+    "first": 53,
+    "last": 140,
+    "sections": 83
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-public-contracts-1.md",
+    "label": "Title 3. Taxes and public contracts (part 1 of 2)",
+    "name": "Taxes and public contracts",
+    "about": "Tax imposed, operator duties, penalties, refunds, public contracts, competitive bidding, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 148,
+    "last": 184,
+    "sections": 36
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-public-contracts-2.md",
+    "label": "Title 3. Taxes and public contracts (part 2 of 2)",
+    "name": "Taxes and public contracts",
+    "about": "Street improvement assessments, liens, installment payments, reimbursement districts, street grades",
+    "part": 2,
+    "parts": 2,
+    "first": 185,
+    "last": 246,
+    "sections": 60
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "License fees, amusement machine licenses, highway banners, license appeals, denial criteria",
+    "first": 249,
+    "last": 317,
+    "sections": 67
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog impoundment, barking dogs, pet licenses, limits on cats, feeding raccoons",
+    "first": 320,
+    "last": 339,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-open-burning.md",
+    "label": "Title 8. Nuisances and open burning",
+    "name": "Nuisances and open burning",
+    "about": "Franchise terms and rates, open burning permits, nuisance abatement, towing hazardous vehicles",
+    "first": 344,
+    "last": 403,
+    "sections": 57
+   },
+   {
+    "key": "9",
+    "file": "09-public-order-and-offenses.md",
+    "label": "Title 9. Public order and offenses",
+    "name": "Public order and offenses",
+    "about": "Curfew, minors and tobacco, air guns, noise, begging, obstructing streets, drug possession",
+    "first": 406,
+    "last": 444,
+    "sections": 39
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking rules, traffic signs, bicycle impounding, parking citations, parades, vehicle seizure",
+    "first": 450,
+    "last": 484,
+    "sections": 35
+   },
+   {
+    "key": "12",
+    "file": "12-sidewalks-and-curbs.md",
+    "label": "Title 12. Sidewalks and curbs",
+    "name": "Sidewalks and curbs",
+    "about": "Sidewalk construction and repair, curbs, obstructions, right-of-way permits, waivers",
+    "first": 487,
+    "last": 521,
+    "sections": 33
+   },
+   {
+    "key": "13",
+    "file": "13-sewers-and-wastewater.md",
+    "label": "Title 13. Sewers and wastewater",
+    "name": "Sewers and wastewater",
+    "about": "Sewer connections, discharge limits, cross-connection controls, shutoffs, trunk lines, exemptions",
+    "first": 536,
+    "last": 647,
+    "sections": 109
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-fire-codes.md",
+    "label": "Title 15. Building and fire codes",
+    "name": "Building and fire codes",
+    "about": "Building code adoption, unsafe buildings, repair and demolition, fireworks, propane, appeals",
+    "first": 653,
+    "last": 727,
+    "sections": 72
+   },
+   {
+    "key": "16",
+    "file": "16-flood-hazard-areas.md",
+    "label": "Title 16. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Flood permits, floodway rules, coastal hazard areas, critical facilities, watercourse changes",
+    "first": 735,
+    "last": 767,
+    "sections": 33
+   },
+   {
+    "key": "17",
+    "file": "17-land-divisions-and-plats.md",
+    "label": "Title 17. Land divisions and plats",
+    "name": "Land divisions and plats",
+    "about": "Plat approval, partitions, bonds, building sites, solar access, pedestrian paths, improvements",
+    "first": 776,
+    "last": 840,
+    "sections": 63
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-1.md",
+    "label": "Title 18. Zoning and land use (part 1 of 4)",
+    "name": "Zoning and land use",
+    "about": "Zone maps, coastal shoreland definitions, annexation, permitted and conditional uses",
+    "part": 1,
+    "parts": 4,
+    "first": 882,
+    "last": 975,
+    "sections": 90
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-2.md",
+    "label": "Title 18. Zoning and land use (part 2 of 4)",
+    "name": "Zoning and land use",
+    "about": "Zone purposes and areas, sign rules, parking standards, historic sites, RV parks",
+    "part": 2,
+    "parts": 4,
+    "first": 976,
+    "last": 1059,
+    "sections": 77
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-3.md",
+    "label": "Title 18. Zoning and land use (part 3 of 4)",
+    "name": "Zoning and land use",
+    "about": "Aquaculture, docks, dredging, forestry, navigational aids, riparian vegetation, estuarine uses",
+    "part": 3,
+    "parts": 4,
+    "first": 1060,
+    "last": 1117,
+    "sections": 57
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-land-use-4.md",
+    "label": "Title 18. Zoning and land use (part 4 of 4)",
+    "name": "Zoning and land use",
+    "about": "Variances, nonconforming uses, zone changes, building permits, appeals, penalties",
+    "part": 4,
+    "parts": 4,
+    "first": 1118,
+    "last": 1165,
+    "sections": 47
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be licensed yearly after rabies vaccination: $25, or $5 if neutered. Off the owner's land, dogs need a leash or tether of eight feet or less.",
+    "sections": [
+     328,
+     329,
+     320
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "§ 6.05.080",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 329,
+      "name": "§ 6.05.090",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 320,
+      "name": "§ 6.05.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear snow and ice from abutting sidewalks within two hours after it stops. Snow falling after 6 p.m. may be cleared within two hours after 7 a.m.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 9.05.280",
+      "file": "09-public-order-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences: up to six feet (eight for commercial or industrial, six beside homes). Clear vision areas: two and one-half feet max. No barbed wire except commercial fences.",
+    "sections": [
+     1047
+    ],
+    "cites": [
+     {
+      "n": 1047,
+      "name": "§ 18.130.010",
+      "file": "18-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass over 10 inches tall is a public nuisance, as are noxious weeds and overgrown vegetation. Hedges used as fences over five feet tall also count.",
+    "sections": [
+     383
+    ],
+    "cites": [
+     {
+      "n": 383,
+      "name": "§ 8.15.020",
+      "file": "08-nuisances-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary loud noise is barred. Building construction, demolition or repair is allowed only 7:00 a.m. to 6:00 p.m., unless the city grants a special permit. Horns are for warnings only.",
+    "sections": [
+     435
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "§ 9.05.300",
+      "file": "09-public-order-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Paper rubbish needs an approved burner. Fires need daylight, no high winds, someone 17 or older watching, and 50 feet from structures. Burning uncut grass or brush is banned.",
+    "sections": [
+     373
+    ],
+    "cites": [
+     {
+      "n": 373,
+      "name": "§ 8.10.100",
+      "file": "08-nuisances-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned except legal ones on the beach or in a cleared spot with no vegetation within 10 feet, or as the fire code allows.",
+    "sections": [
+     127
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 2.50.070",
+      "file": "02-council-and-city-government.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle with a major part defective or removed for over 30 days is a public nuisance, as is one unlicensed for over 30 consecutive days.",
+    "sections": [
+     383,
+     390
+    ],
+    "cites": [
+     {
+      "n": 383,
+      "name": "§ 8.15.020",
+      "file": "08-nuisances-and-open-burning.md"
+     },
+     {
+      "n": 390,
+      "name": "§ 8.20.010",
+      "file": "08-nuisances-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is needed for changes that affect a home's foundation, roofline, structure area, or the enclosure of porches, decks, patios or carports. Construction in flood hazard areas also needs one.",
+    "sections": [
+     1156,
+     745
+    ],
+    "cites": [
+     {
+      "n": 1156,
+      "name": "§ 18.210.090",
+      "file": "18-zoning-and-land-use-4.md"
+     },
+     {
+      "n": 745,
+      "name": "§ 16.05.090",
+      "file": "16-flood-hazard-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-1 zones, sheds and garages can't be lived in, must sit beside or behind the house, stay six feet from other buildings, and reach no more than 19 feet at the peak.",
+    "sections": [
+     1048
+    ],
+    "cites": [
+     {
+      "n": 1048,
+      "name": "§ 18.135.010",
+      "file": "18-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "The intent is that home businesses stay unobtrusive and don't disrupt neighbors. Homes with a home occupation pay the residential utility rate.",
+    "sections": [
+     1050,
+     608
+    ],
+    "cites": [
+     {
+      "n": 1050,
+      "name": "§ 18.140.010",
+      "file": "18-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 608,
+      "name": "§ 13.10.630",
+      "file": "13-sewers-and-wastewater.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Accessory dwellings need an owner-occupied main house (or a family caretaker) and are meant for long-term residents, not short-term rentals.",
+    "sections": [
+     1048
+    ],
+    "cites": [
+     {
+      "n": 1048,
+      "name": "§ 18.135.010",
+      "file": "18-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Permits for hawkers and peddlers last no more than 24 days in any 12 months. Beyond 24 days, a business license under chapter 5.20 is required.",
+    "sections": [
+     312,
+     273
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 5.30.130",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 273,
+      "name": "§ 5.20.010",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 15 and under: 10 p.m. to 5 a.m. nightly. Ages 16-17: midnight to 5 a.m. when no school is scheduled the next day, otherwise 10 p.m. to 5 a.m.",
+    "sections": [
+     441,
+     416
+    ],
+    "cites": [
+     {
+      "n": 441,
+      "name": "§ 9.10.020",
+      "file": "09-public-order-and-offenses.md"
+     },
+     {
+      "n": 416,
+      "name": "§ 9.05.110",
+      "file": "09-public-order-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping or living overnight in a motor vehicle, camping trailer, RV or boat on a trailer is prohibited in city limits, except as GMC 12.25.020 allows.",
+    "sections": [
+     506
+    ],
+    "cites": [
+     {
+      "n": 506,
+      "name": "§ 12.25.010",
+      "file": "12-sidewalks-and-curbs.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Only minors are barred from using any tobacco. The sections shown set no places where adults may not smoke or vape.",
+    "sections": [
+     420
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 9.05.150",
+      "file": "09-public-order-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings can be deemed dangerous if unsafe, a fire hazard, or abandoned over six months as a public hazard. The building official may enter unoccupied buildings after trying to reach the owner.",
+    "sections": [
+     666,
+     667,
+     660
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 15.10.110",
+      "file": "15-building-and-fire-codes.md"
+     },
+     {
+      "n": 667,
+      "name": "§ 15.10.110",
+      "file": "15-building-and-fire-codes.md"
+     },
+     {
+      "n": 660,
+      "name": "§ 15.10.050",
+      "file": "15-building-and-fire-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential cans can't exceed 32 gallons or 60 pounds loaded. Put cans outside any locked gate and outside garages. Rotting waste is collected at least every seven days.",
+    "sections": [
+     353
+    ],
+    "cites": [
+     {
+      "n": 353,
+      "name": "§ 8.05.100",
+      "file": "08-nuisances-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a city ordinance can bring a fine of up to $500, and each day counts as a separate offense. Failing to license a dog: fine up to $100.",
+    "sections": [
+     49,
+     335
+    ],
+    "cites": [
+     {
+      "n": 49,
+      "name": "§ 1.10.010",
+      "file": "01-general-code-rules.md"
+     },
+     {
+      "n": 335,
+      "name": "§ 6.05.140",
+      "file": "06-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "rv-parking",
+   "golf-carts",
+   "pools",
+   "garage-sales"
+  ],
+  "missing": [
+   "Zoning districts, setbacks and the zoning map: the Garibaldi Land Use and Zoning Map is adopted by reference (§ 18.10.030), as are Tillamook County land use definitions (§ 18.05.040).",
+   "Public works construction standards: the Oregon Standard Specification for Construction 2008 is adopted by reference (§ 13.30.010).",
+   "Flood hazard maps and the flood insurance study are adopted by reference (§ 16.05.050).",
+   "Fire code: the International Fire Code, as amended for Garibaldi, applies (§ 15.15.015).",
+   "Traffic rules: the ORS chapters incorporated by reference apply (§ 10.05.030)."
+  ],
+  "topics": {
+   "pets-and-animals": 25,
+   "yards-and-weeds": 3,
+   "fences": 2,
+   "noise": 3,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 58,
+   "traffic": 39,
+   "streets-and-sidewalks": 92,
+   "building-and-permits": 41,
+   "zoning": 306,
+   "housing-and-rentals": 34,
+   "nuisances": 33,
+   "home-business": 11,
+   "business-licenses": 92,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 38,
+   "signs": 18,
+   "utilities": 104,
+   "taxes-and-fees": 101,
+   "parks-and-public-property": 26,
+   "public-offenses": 54,
+   "health": 10,
+   "emergencies": 40,
+   "enforcement": 102,
+   "government": 185
+  }
+ }
+}

@@ -1,0 +1,572 @@
+{
+ "us-or-baker-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 345,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Council and mayor, city manager, meetings, initiative and referendum",
+    "first": 5,
+    "last": 90,
+    "sections": 51
+   },
+   {
+    "key": "10",
+    "file": "10-general-city-code-rules.md",
+    "label": "Chapter 10. General city code rules",
+    "name": "General city code rules",
+    "about": "Code errors, effective dates, repeals, penalties, merit system, city service fees, liens",
+    "first": 91,
+    "last": 123,
+    "sections": 26
+   },
+   {
+    "key": "33",
+    "file": "33-emergencies-and-public-safety-fee.md",
+    "label": "Chapter 33. Emergencies and public safety fee",
+    "name": "Emergencies and public safety fee",
+    "about": "State of emergency declarations, public safety fee, enforcement, city engineer reports",
+    "first": 125,
+    "last": 136,
+    "sections": 8
+   },
+   {
+    "key": "50",
+    "file": "50-special-assessments-and-sidewalk-fee.md",
+    "label": "Chapter 50. Special assessments and sidewalk fee",
+    "name": "Special assessments and sidewalk fee",
+    "about": "Assessment liens, reassessments, lien recording, sidewalk utility fee, use of fee",
+    "first": 137,
+    "last": 155,
+    "sections": 10
+   },
+   {
+    "key": "51",
+    "file": "51-sidewalks-and-street-closures.md",
+    "label": "Chapter 51. Sidewalks and street closures",
+    "name": "Sidewalks and street closures",
+    "about": "Street closure petitions, sidewalk repair duties, snow and ice removal, permits",
+    "first": 156,
+    "last": 184,
+    "sections": 29
+   },
+   {
+    "key": "52",
+    "file": "52-utility-service-and-charges.md",
+    "label": "Chapter 52. Utility service and charges",
+    "name": "Utility service and charges",
+    "about": "Charges for collection and transportation, new customer service, service line installation, penalties",
+    "first": 186,
+    "last": 197,
+    "sections": 8
+   },
+   {
+    "key": "53",
+    "file": "53-water-curtailment-and-rates.md",
+    "label": "Chapter 53. Water curtailment and rates",
+    "name": "Water curtailment and rates",
+    "about": "Water shortage curtailment plan, implementation authority, stages, rates and charges",
+    "first": 198,
+    "last": 202,
+    "sections": 3
+   },
+   {
+    "key": "54",
+    "file": "54-sewer-connections.md",
+    "label": "Chapter 54. Sewer connections",
+    "name": "Sewer connections",
+    "about": "Service and operation, service line location, building sewers, definitions",
+    "first": 203,
+    "last": 214,
+    "sections": 7
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-and-parking.md",
+    "label": "Chapter 70. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking methods, prohibited parking, vehicle impoundment, redemption, sale, skates",
+    "first": 215,
+    "last": 228,
+    "sections": 12
+   },
+   {
+    "key": "72",
+    "file": "72-parking-time-limits.md",
+    "label": "Chapter 72. Parking time limits",
+    "name": "Parking time limits",
+    "about": "Moving vehicles within a block, extending parking time, exemptions",
+    "first": 229,
+    "last": 232,
+    "sections": 4
+   },
+   {
+    "key": "73",
+    "file": "73-parades-and-funeral-processions.md",
+    "label": "Chapter 73. Parades and funeral processions",
+    "name": "Parades and funeral processions",
+    "about": "Parade permits, funeral procession rules, drivers in processions, penalties",
+    "first": 234,
+    "last": 238,
+    "sections": 5
+   },
+   {
+    "key": "75",
+    "file": "75-pedestrian-crossings.md",
+    "label": "Chapter 75. Pedestrian crossings",
+    "name": "Pedestrian crossings",
+    "about": "Crossing at right angles, use of crosswalks",
+    "first": 240,
+    "last": 241,
+    "sections": 2
+   },
+   {
+    "key": "76",
+    "file": "76-bicycle-rules.md",
+    "label": "Chapter 76. Bicycle rules",
+    "name": "Bicycle rules",
+    "about": "Bicycle licenses, brakes, riding on streets and sidewalks, racing, impounded bicycles",
+    "first": 243,
+    "last": 280,
+    "sections": 30
+   },
+   {
+    "key": "90",
+    "file": "90-keeping-animals.md",
+    "label": "Chapter 90. Keeping animals",
+    "name": "Keeping animals",
+    "about": "Keeping and pasturing animals, penalty",
+    "first": 281,
+    "last": 282,
+    "sections": 2
+   },
+   {
+    "key": "91",
+    "file": "91-fire-prevention-code.md",
+    "label": "Chapter 91. Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Oregon fire code adoption, fire bureau duties, flammable liquid storage, fire routes",
+    "first": 284,
+    "last": 295,
+    "sections": 8
+   },
+   {
+    "key": "92",
+    "file": "92.md",
+    "label": "Chapter 92",
+    "name": "",
+    "about": "Residential burning rules, burning prohibition and exemptions, annual report, vehicle condition standards",
+    "first": 296,
+    "last": 307,
+    "sections": 12
+   },
+   {
+    "key": "93",
+    "file": "93-cemetery.md",
+    "label": "Chapter 93. Cemetery",
+    "name": "Cemetery",
+    "about": "Cemetery designation, use rules, grave purchases, purchase certificates",
+    "first": 309,
+    "last": 312,
+    "sections": 4
+   },
+   {
+    "key": "94",
+    "file": "94-street-trees.md",
+    "label": "Chapter 94. Street trees",
+    "name": "Street trees",
+    "about": "Tree board, street tree species, topping and pruning rules, tree abuse",
+    "first": 314,
+    "last": 324,
+    "sections": 11
+   },
+   {
+    "key": "95",
+    "file": "95.md",
+    "label": "Chapter 95",
+    "name": "",
+    "about": "Penalty only, no other sections listed",
+    "first": 325,
+    "last": 325,
+    "sections": 1
+   },
+   {
+    "key": "96",
+    "file": "96.md",
+    "label": "Chapter 96",
+    "name": "",
+    "about": "Tax imposed and payment, licenses, ground structures, height requirements, notices of violation",
+    "first": 329,
+    "last": 349,
+    "sections": 17
+   },
+   {
+    "key": "97",
+    "file": "97-unsafe-buildings.md",
+    "label": "Chapter 97. Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Unsafe building repairs, demolition, city costs, golf course licenses",
+    "first": 350,
+    "last": 372,
+    "sections": 21
+   },
+   {
+    "key": "111",
+    "file": "111-liquor-sales-rules.md",
+    "label": "Chapter 111. Liquor sales rules",
+    "name": "Liquor sales rules",
+    "about": "Liquor container disposal, minor age misrepresentation, licensee responsibility for employees, penalties",
+    "first": 373,
+    "last": 383,
+    "sections": 10
+   },
+   {
+    "key": "114",
+    "file": "114-enforcement-and-penalties.md",
+    "label": "Chapter 114. Enforcement and penalties",
+    "name": "Enforcement and penalties",
+    "about": "Chief of police enforcement, penalty",
+    "first": 384,
+    "last": 385,
+    "sections": 2
+   },
+   {
+    "key": "115",
+    "file": "115-taxicab-licenses.md",
+    "label": "Chapter 115. Taxicab licenses",
+    "name": "Taxicab licenses",
+    "about": "Taxicab licenses, applications, equipment, maintenance, fares, social games",
+    "first": 387,
+    "last": 400,
+    "sections": 10
+   },
+   {
+    "key": "118",
+    "file": "118-public-offenses.md",
+    "label": "Chapter 118. Public offenses",
+    "name": "Public offenses",
+    "about": "Marijuana operations and odor, weapons discharge, trespassing on watershed, parental responsibility",
+    "first": 401,
+    "last": 417,
+    "sections": 12
+   },
+   {
+    "key": "150",
+    "file": "150-building-codes-and-floodplains.md",
+    "label": "Chapter 150. Building codes and floodplains",
+    "name": "Building codes and floodplains",
+    "about": "Floodplain permits, state building code, demolition permits, house numbering",
+    "first": 420,
+    "last": 470,
+    "sections": 40
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "May 1 to November 1, keep grass and weeds 10 inches or less on your lot and the abutting right-of-way. Farm crops, slopes mowers can't reach and managed pasture are exempt.",
+    "sections": [
+     348,
+     349
+    ],
+    "cites": [
+     {
+      "n": 348,
+      "name": "§ 97",
+      "file": "96.md"
+     },
+     {
+      "n": 349,
+      "name": "§ 97",
+      "file": "96.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners must keep abutting sidewalks clear of snow and ice. Snow may stay no more than 24 hours after falling; ice, 24 hours after forming unless sanded.",
+    "sections": [
+     176
+    ],
+    "cites": [
+     {
+      "n": 176,
+      "name": "§ 51",
+      "file": "51-sidewalks-and-street-closures.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "From 11 p.m. to 6 a.m. minors may not idle or play in public streets, sidewalks or parks. Exempt: minors with a parent, on errands, or at work.",
+    "sections": [
+     414
+    ],
+    "cites": [
+     {
+      "n": 414,
+      "name": "§ 130",
+      "file": "118-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burn barrels and piles need a permit for the address. Burning runs 7 a.m. to 4 p.m., attended by someone 16+ with a charged hose, out by 4:30 p.m.",
+    "sections": [
+     307
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "§ 92",
+      "file": "92.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Residential construction noise may occur only 7 a.m. to 9 p.m. Monday to Saturday, and 10 a.m. to 8 p.m. Sundays and holidays. Amplified sound that disturbs nearby people is barred.",
+    "sections": [
+     343
+    ],
+    "cites": [
+     {
+      "n": 343,
+      "name": "§ 97",
+      "file": "96.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Only dogs bred or trained for fights are covered: owning, keeping, breeding, training, buying, selling or offering one for sale is unlawful.",
+    "sections": [
+     280,
+     276
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 90",
+      "file": "76-bicycle-rules.md"
+     },
+     {
+      "n": 276,
+      "name": "§ 90",
+      "file": "76-bicycle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings must be abated after notice. Failing to abate is a Class A violation, up to $500. Owners may appeal to the Unsafe Building Board of Appeals.",
+    "sections": [
+     355,
+     359,
+     360
+    ],
+    "cites": [
+     {
+      "n": 355,
+      "name": "§ 97",
+      "file": "97-unsafe-buildings.md"
+     },
+     {
+      "n": 359,
+      "name": "§ 97",
+      "file": "97-unsafe-buildings.md"
+     },
+     {
+      "n": 360,
+      "name": "§ 97",
+      "file": "97-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An unregistered, wrecked, disabled or inoperable vehicle left in one spot on a city street or alley for ten days counts as abandoned. Covers public streets and alleys only.",
+    "sections": [
+     265
+    ],
+    "cites": [
+     {
+      "n": 265,
+      "name": "§ 79",
+      "file": "76-bicycle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking a vehicle on a street for storage or junk storage over 72 hours is prohibited. Parking on sidewalks or intersections is also barred.",
+    "sections": [
+     228
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 72",
+      "file": "70-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight sleeping in a vehicle, RV or campsite not authorized by the code is a public nuisance, abatable after four hours if it persists, including by towing.",
+    "sections": [
+     271,
+     270
+    ],
+    "cites": [
+     {
+      "n": 271,
+      "name": "§ 80",
+      "file": "76-bicycle-rules.md"
+     },
+     {
+      "n": 270,
+      "name": "§ 80",
+      "file": "76-bicycle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Moving a building on a public street needs a permit from the Building Official. Structures and fill in flood hazard areas need a development permit, except some de minimis projects.",
+    "sections": [
+     456,
+     458,
+     431
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 152",
+      "file": "150-building-codes-and-floodplains.md"
+     },
+     {
+      "n": 458,
+      "name": "§ 152",
+      "file": "150-building-codes-and-floodplains.md"
+     },
+     {
+      "n": 431,
+      "name": "§ 151",
+      "file": "150-building-codes-and-floodplains.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales of three consecutive days or less, with no more than two per property a calendar year, are excluded from a definition in this chapter.",
+    "sections": [
+     387
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 115.01",
+      "file": "115-taxicab-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $500, each day a separate violation. Class A, B and C violations: $500, $250 and $100.",
+    "sections": [
+     102,
+     360
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "§ 10",
+      "file": "10-general-city-code-rules.md"
+     },
+     {
+      "n": 360,
+      "name": "§ 97",
+      "file": "97-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in city parks under § 95.09, though the shown text gives only its heading. Vaping is not addressed.",
+    "sections": [
+     324
+    ],
+    "cites": [
+     {
+      "n": 324,
+      "name": "Section",
+      "file": "94-street-trees.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "sheds",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "trash"
+  ],
+  "missing": [
+   "Zoning and development rules: the City of Baker City Development Code, adopted by reference (§ 154.01).",
+   "Open burning rules: Oregon DEQ air rules O.A.R. 340-264, adopted by reference (§ 92.35)."
+  ],
+  "topics": {
+   "pets-and-animals": 12,
+   "yards-and-weeds": 14,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 17,
+   "traffic": 47,
+   "streets-and-sidewalks": 59,
+   "building-and-permits": 27,
+   "zoning": 19,
+   "housing-and-rentals": 1,
+   "nuisances": 19,
+   "business-licenses": 32,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 17,
+   "utilities": 22,
+   "taxes-and-fees": 38,
+   "parks-and-public-property": 18,
+   "public-offenses": 16,
+   "health": 2,
+   "emergencies": 20,
+   "enforcement": 34,
+   "government": 92
+  }
+ }
+}

@@ -1,0 +1,513 @@
+{
+ "us-pa-german-township/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 497,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-township-administration.md",
+    "label": "Chapter 1. Township administration",
+    "name": "Township administration",
+    "about": "Meetings, public records requests, fees, business hours, police rules",
+    "first": 4,
+    "last": 57,
+    "sections": 47
+   },
+   {
+    "key": "2",
+    "file": "02-animal-control.md",
+    "label": "Chapter 2. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, impoundment, excessive noise, dogs in heat, livestock, penalties",
+    "first": 60,
+    "last": 67,
+    "sections": 8
+   },
+   {
+    "key": "4",
+    "file": "04-address-numbers-and-nuisances.md",
+    "label": "Chapter 4. Address numbers and nuisances",
+    "name": "Address numbers and nuisances",
+    "about": "Display of address numbers, nuisance declaration, procedures, emergencies, penalties",
+    "first": 71,
+    "last": 86,
+    "sections": 15
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-property-codes.md",
+    "label": "Chapter 5. Building and property codes",
+    "name": "Building and property codes",
+    "about": "Electrical, fire, plumbing, building and property maintenance codes, fines, appeals",
+    "first": 89,
+    "last": 145,
+    "sections": 46
+   },
+   {
+    "key": "6",
+    "file": "06-juvenile-curfew.md",
+    "label": "Chapter 6. Juvenile curfew",
+    "name": "Juvenile curfew",
+    "about": "Curfew hours, exceptions, parent responsibility, police procedure, penalties",
+    "first": 148,
+    "last": 154,
+    "sections": 7
+   },
+   {
+    "key": "7",
+    "file": "07-fire-companies-and-relief.md",
+    "label": "Chapter 7. Fire companies and relief",
+    "name": "Fire companies and relief",
+    "about": "Fire company recognition, activities, reports, relief association, appropriations",
+    "first": 158,
+    "last": 167,
+    "sections": 8
+   },
+   {
+    "key": "8",
+    "file": "08-floodplain-management.md",
+    "label": "Chapter 8. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain permits, administrator, placards, enforcement, appeals, variances",
+    "first": 169,
+    "last": 207,
+    "sections": 39
+   },
+   {
+    "key": "10",
+    "file": "10-outdoor-storage-rules.md",
+    "label": "Chapter 10. Outdoor storage rules",
+    "name": "Outdoor storage rules",
+    "about": "Prohibited and permitted storage, inspections, removal notices, penalties",
+    "first": 211,
+    "last": 231,
+    "sections": 19
+   },
+   {
+    "key": "11",
+    "file": "11-rental-property-reporting.md",
+    "label": "Chapter 11. Rental property reporting",
+    "name": "Rental property reporting",
+    "about": "Landlord reports, occupancy changes, secretary duties, enforcement",
+    "first": 234,
+    "last": 240,
+    "sections": 7
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking.md",
+    "label": "Chapter 15. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, signals, U-turns, weight limits, meters, snow emergencies, towing",
+    "first": 246,
+    "last": 367,
+    "sections": 116
+   },
+   {
+    "key": "17",
+    "file": "17-stormwater-management.md",
+    "label": "Chapter 17. Stormwater management",
+    "name": "Stormwater management",
+    "about": "Stormwater plans, review, volume controls, maintenance, inspections, penalties",
+    "first": 371,
+    "last": 410,
+    "sections": 40
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-connections.md",
+    "label": "Chapter 18. Sewer connections",
+    "name": "Sewer connections",
+    "about": "Mandatory connection, tap-ins, nonpublic systems, rates, penalties",
+    "first": 413,
+    "last": 432,
+    "sections": 19
+   },
+   {
+    "key": "20",
+    "file": "20-trash-and-recycling.md",
+    "label": "Chapter 20. Trash and recycling",
+    "name": "Trash and recycling",
+    "about": "Recycling, drop-off centers, collection, storage, composting, burning ban",
+    "first": 436,
+    "last": 467,
+    "sections": 30
+   },
+   {
+    "key": "21",
+    "file": "21-street-excavation-permits.md",
+    "label": "Chapter 21. Street excavation permits",
+    "name": "Street excavation permits",
+    "about": "Excavation permits, fees, restoration, utility contacts, trees, penalties",
+    "first": 470,
+    "last": 494,
+    "sections": 24
+   },
+   {
+    "key": "24",
+    "file": "24-local-taxes.md",
+    "label": "Chapter 24. Local taxes",
+    "name": "Local taxes",
+    "about": "Earned income and property taxes, collection, records, appeals, penalties",
+    "first": 500,
+    "last": 563,
+    "sections": 59
+   },
+   {
+    "key": "26",
+    "file": "26-public-water-connections.md",
+    "label": "Chapter 26. Public water connections",
+    "name": "Public water connections",
+    "about": "Required connection, water permits, specifications, costs, penalties",
+    "first": 567,
+    "last": 572,
+    "sections": 6
+   },
+   {
+    "key": "28",
+    "file": "28-code-adoption.md",
+    "label": "Chapter 28. Code adoption",
+    "name": "Code adoption",
+    "about": "Code citation, effective date, saving clause, amendments, penalties",
+    "first": 576,
+    "last": 584,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry or livestock for private, noncommercial use is allowed on single-family lots of at least five acres. Housing and manure piles must be 100 feet from property lines.",
+    "sections": [
+     66
+    ],
+    "cites": [
+     {
+      "n": 66,
+      "name": "§ 2-7",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Animals must stay on the owner's premises, be secured by a collar and chain, or be under reasonable control. Female dogs in heat must be leashed off the premises.",
+    "sections": [
+     65,
+     64
+    ],
+    "cites": [
+     {
+      "n": 65,
+      "name": "§ 2-6",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 64,
+      "name": "§ 2-5",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers must sit at ground level, reachable by the collector, at the front or rear. Occupied dwellings must use the Township's contracted collector.",
+    "sections": [
+     453,
+     451
+    ],
+    "cites": [
+     {
+      "n": 453,
+      "name": "§ 20-17",
+      "file": "20-trash-and-recycling.md"
+     },
+     {
+      "n": 451,
+      "name": "§ 20-15",
+      "file": "20-trash-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds and grass over 10 inches are a violation, excluding cultivated flowers, gardens, trees and shrubs (§ 5-33 K). Section 5-28 D says 12 inches.",
+    "sections": [
+     135,
+     129,
+     134
+    ],
+    "cites": [
+     {
+      "n": 135,
+      "name": "§ 5-33",
+      "file": "05-building-and-property-codes.md"
+     },
+     {
+      "n": 129,
+      "name": "§ 5-28",
+      "file": "05-building-and-property-codes.md"
+     },
+     {
+      "n": 134,
+      "name": "§ 5-32",
+      "file": "05-building-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or offensive noise that disturbs others is illegal (§ 10-16 L), except lawful activities limited to 7 a.m. to 10 p.m. Owners answer for animal noise.",
+    "sections": [
+     228,
+     63
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 10-16",
+      "file": "10-outdoor-storage-rules.md"
+     },
+     {
+      "n": 63,
+      "name": "§ 2-4",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of yard waste, garbage, rubbish, tires or other materials is prohibited, unless the Supervisors authorize limited burning.",
+    "sections": [
+     465
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 20-28",
+      "file": "20-trash-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "No inoperative or unlicensed vehicle may be parked or stored on any premises, unless other rules allow (§ 5-28 H). On streets, inoperable or unregistered cars are barred.",
+    "sections": [
+     129,
+     286,
+     352
+    ],
+    "cites": [
+     {
+      "n": 129,
+      "name": "§ 5-28",
+      "file": "05-building-and-property-codes.md"
+     },
+     {
+      "n": 286,
+      "name": "§ 15-40",
+      "file": "15-traffic-and-parking.md"
+     },
+     {
+      "n": 352,
+      "name": "§ 15-97",
+      "file": "15-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools deeper than 24 inches need a fence or barrier at least 48 inches high, with self-closing, self-latching gates. Pools must be kept clean and in good repair.",
+    "sections": [
+     130
+    ],
+    "cites": [
+     {
+      "n": 130,
+      "name": "§ 5-29",
+      "file": "05-building-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A trailer may not park on a street unless attached to a towing vehicle. Parking on a sidewalk or within 15 feet of a hydrant is barred.",
+    "sections": [
+     284,
+     280
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "§ 15-38",
+      "file": "15-traffic-and-parking.md"
+     },
+     {
+      "n": 280,
+      "name": "§ 15-34",
+      "file": "15-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Quality-of-life tickets are $50 to $100. Other violations carry fines of $25 to $1,000, and each day counts as a separate offense.",
+    "sections": [
+     141,
+     459
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "§ 5-39",
+      "file": "05-building-and-property-codes.md"
+     },
+     {
+      "n": 459,
+      "name": "§ 20-23",
+      "file": "20-trash-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Anyone under 18 may not be in public places after 10 p.m. unless accompanied, on duty, or working lawfully. On some school nights the curfew is 11 p.m..",
+    "sections": [
+     149,
+     150
+    ],
+    "cites": [
+     {
+      "n": 149,
+      "name": "§ 6-2",
+      "file": "06-juvenile-curfew.md"
+     },
+     {
+      "n": 150,
+      "name": "§ 6-3",
+      "file": "06-juvenile-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dangerous buildings may be ordered repaired within 30 days, vacated, or demolished. If unrepaired, the Township may do the work and bill the owner.",
+    "sections": [
+     82,
+     81
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "§ 4-11",
+      "file": "04-address-numbers-and-nuisances.md"
+     },
+     {
+      "n": 81,
+      "name": "§ 4-10",
+      "file": "04-address-numbers-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs, dirt bikes and other recreational vehicles may not be driven on a public street or highway (§ 10-12 A). Golf carts are not named, and the sections don't say if they count.",
+    "sections": [
+     223
+    ],
+    "cites": [
+     {
+      "n": 223,
+      "name": "§ 10-12",
+      "file": "10-outdoor-storage-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Parking may not block a garage or driveway entrance. The sections shown don't set rules for the sale itself.",
+    "sections": [
+     281
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 15-35",
+      "file": "15-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and detached garages must be kept structurally sound and in good repair (§ 5-28 G).",
+    "sections": [
+     129
+    ],
+    "cites": [
+     {
+      "n": 129,
+      "name": "§ 5-28",
+      "file": "05-building-and-property-codes.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "snow",
+   "building-permit",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 8,
+   "yards-and-weeds": 3,
+   "fences": 2,
+   "noise": 1,
+   "trash-and-burning": 30,
+   "parking-and-vehicles": 83,
+   "traffic": 47,
+   "streets-and-sidewalks": 37,
+   "building-and-permits": 44,
+   "zoning": 3,
+   "housing-and-rentals": 23,
+   "nuisances": 38,
+   "business-licenses": 3,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 13,
+   "utilities": 70,
+   "taxes-and-fees": 73,
+   "parks-and-public-property": 11,
+   "public-offenses": 17,
+   "health": 10,
+   "emergencies": 44,
+   "enforcement": 89,
+   "government": 107
+  }
+ }
+}

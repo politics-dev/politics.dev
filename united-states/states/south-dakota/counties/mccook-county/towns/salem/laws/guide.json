@@ -1,0 +1,1088 @@
+{
+ "us-sd-salem/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 650,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, copyright notice",
+    "first": 12,
+    "last": 17,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "001-city-government-and-officers.md",
+    "label": "Chapter 1. City government and officers",
+    "name": "City government and officers",
+    "about": "Appointed officers, council meetings, city administrator, investments, bond, records retention",
+    "first": 31,
+    "last": 62,
+    "sections": 31
+   },
+   {
+    "key": "2",
+    "file": "002-city-boundaries-and-wards.md",
+    "label": "Chapter 2. City boundaries and wards",
+    "name": "City boundaries and wards",
+    "about": "City limits map, wards and voting precincts",
+    "first": 64,
+    "last": 65,
+    "sections": 2
+   },
+   {
+    "key": "3",
+    "file": "003-nuisances-and-garbage.md",
+    "label": "Chapter 3. Nuisances and garbage",
+    "name": "Nuisances and garbage",
+    "about": "Nuisance abatement, abandoned vehicles, garbage collection rates and storage, diseased trees",
+    "first": 70,
+    "last": 93,
+    "sections": 24
+   },
+   {
+    "key": "4",
+    "file": "004-business-licenses.md",
+    "label": "Chapter 4. Business licenses",
+    "name": "Business licenses",
+    "about": "Business license rules, hours, advertising, holding periods, termite inspections, alcohol containers",
+    "first": 100,
+    "last": 179,
+    "sections": 80
+   },
+   {
+    "key": "5",
+    "file": "005-public-conduct-and-animals.md",
+    "label": "Chapter 5. Public conduct and animals",
+    "name": "Public conduct and animals",
+    "about": "Disorderly conduct, indecency, dog and cat licenses, impoundment, fireworks, minors, alcohol",
+    "first": 186,
+    "last": 242,
+    "sections": 57
+   },
+   {
+    "key": "6",
+    "file": "006-streets-sidewalks-and-parks.md",
+    "label": "Chapter 6. Streets, sidewalks and parks",
+    "name": "Streets, sidewalks and parks",
+    "about": "Street names, house numbers, excavations, sidewalk snow removal, moving buildings, park hours",
+    "first": 249,
+    "last": 274,
+    "sections": 26
+   },
+   {
+    "key": "7",
+    "file": "007-traffic-and-parking-rules.md",
+    "label": "Chapter 7. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Driving rules, following distance, snow alert parking, abandoned vehicles, accident duties",
+    "first": 286,
+    "last": 408,
+    "sections": 123
+   },
+   {
+    "key": "8",
+    "file": "008-water-and-sewer-service.md",
+    "label": "Chapter 8. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water service taps, meters, service interruptions, sewer connections, wastewater charges, hearings",
+    "first": 414,
+    "last": 469,
+    "sections": 56
+   },
+   {
+    "key": "9",
+    "file": "009-planning-and-building-codes.md",
+    "label": "Chapter 9. Planning and building codes",
+    "name": "Planning and building codes",
+    "about": "Planning commission powers, comprehensive plan, zoning and subdivision rules, building code changes",
+    "first": 478,
+    "last": 485,
+    "sections": 7
+   },
+   {
+    "key": "101",
+    "file": "101-building-code.md",
+    "label": "Chapter 101. Building code",
+    "name": "Building code",
+    "about": "Building code scope, plumbing, electrical, construction, repairs, demolition",
+    "first": 486,
+    "last": 489,
+    "sections": 4
+   },
+   {
+    "key": "103",
+    "file": "103-building-code.md",
+    "label": "Chapter 103. Building code",
+    "name": "Building code",
+    "about": "Building official appointment and enforcement agency",
+    "first": 490,
+    "last": 491,
+    "sections": 2
+   },
+   {
+    "key": "104",
+    "file": "104-building-code.md",
+    "label": "Chapter 104. Building code",
+    "name": "Building code",
+    "about": "Liability protection for building officials and board members",
+    "first": 492,
+    "last": 492,
+    "sections": 1
+   },
+   {
+    "key": "105",
+    "file": "105-building-code.md",
+    "label": "Chapter 105. Building code",
+    "name": "Building code",
+    "about": "Permits required for construction and system work",
+    "first": 493,
+    "last": 493,
+    "sections": 1
+   },
+   {
+    "key": "107",
+    "file": "107-building-code.md",
+    "label": "Chapter 107. Building code",
+    "name": "Building code",
+    "about": "Submittal of construction plans and documents",
+    "first": 494,
+    "last": 495,
+    "sections": 2
+   },
+   {
+    "key": "108",
+    "file": "108-building-code.md",
+    "label": "Chapter 108. Building code",
+    "name": "Building code",
+    "about": "Temporary structures and temporary use permits",
+    "first": 496,
+    "last": 496,
+    "sections": 1
+   },
+   {
+    "key": "109",
+    "file": "109-building-code.md",
+    "label": "Chapter 109. Building code",
+    "name": "Building code",
+    "about": "Building permit fee schedule and delinquent accounts",
+    "first": 497,
+    "last": 498,
+    "sections": 2
+   },
+   {
+    "key": "110",
+    "file": "110-building-code.md",
+    "label": "Chapter 110. Building code",
+    "name": "Building code",
+    "about": "Footing and foundation inspections",
+    "first": 499,
+    "last": 499,
+    "sections": 1
+   },
+   {
+    "key": "111",
+    "file": "111-building-code.md",
+    "label": "Chapter 111. Building code",
+    "name": "Building code",
+    "about": "Certificate of occupancy issuance",
+    "first": 500,
+    "last": 500,
+    "sections": 1
+   },
+   {
+    "key": "310",
+    "file": "310-building-code.md",
+    "label": "Chapter 310. Building code",
+    "name": "Building code",
+    "about": "Residential occupancy groups, R-1, R-2, R-3 definitions, stories with one exit",
+    "first": 501,
+    "last": 506,
+    "sections": 6
+   },
+   {
+    "key": "1022",
+    "file": "1022-building-code.md",
+    "label": "Chapter 1022. Building code",
+    "name": "Building code",
+    "about": "Exit discharge identification, directional exit signs",
+    "first": 507,
+    "last": 507,
+    "sections": 1
+   },
+   {
+    "key": "1024",
+    "file": "1024-building-code.md",
+    "label": "Chapter 1024. Building code",
+    "name": "Building code",
+    "about": "Luminous egress path markings in tall buildings",
+    "first": 508,
+    "last": 509,
+    "sections": 2
+   },
+   {
+    "key": "1104",
+    "file": "1104-building-code.md",
+    "label": "Chapter 1104. Building code",
+    "name": "Building code",
+    "about": "Accessible routes in multilevel buildings",
+    "first": 510,
+    "last": 511,
+    "sections": 2
+   },
+   {
+    "key": "1106",
+    "file": "1106-building-code.md",
+    "label": "Chapter 1106. Building code",
+    "name": "Building code",
+    "about": "Accessible parking signs and access aisle markings",
+    "first": 512,
+    "last": 513,
+    "sections": 2
+   },
+   {
+    "key": "1206",
+    "file": "1206-building-code.md",
+    "label": "Chapter 1206. Building code",
+    "name": "Building code",
+    "about": "Court drainage and grading",
+    "first": 514,
+    "last": 514,
+    "sections": 1
+   },
+   {
+    "key": "1404",
+    "file": "1404-building-code.md",
+    "label": "Chapter 1404. Building code",
+    "name": "Building code",
+    "about": "House wrap and weather-resistant sheathing",
+    "first": 515,
+    "last": 515,
+    "sections": 1
+   },
+   {
+    "key": "1405",
+    "file": "1405-building-code.md",
+    "label": "Chapter 1405. Building code",
+    "name": "Building code",
+    "about": "Window sills and roof drainage",
+    "first": 516,
+    "last": 517,
+    "sections": 2
+   },
+   {
+    "key": "1601",
+    "file": "1601-building-code.md",
+    "label": "Chapter 1601. Building code",
+    "name": "Building code",
+    "about": "Structural design scope and engineering requirements",
+    "first": 518,
+    "last": 518,
+    "sections": 1
+   },
+   {
+    "key": "1612",
+    "file": "1612-building-code.md",
+    "label": "Chapter 1612. Building code",
+    "name": "Building code",
+    "about": "Flood hazard areas and flood maps",
+    "first": 519,
+    "last": 519,
+    "sections": 1
+   },
+   {
+    "key": "1804",
+    "file": "1804-building-code.md",
+    "label": "Chapter 1804. Building code",
+    "name": "Building code",
+    "about": "Grading permits and grading exceptions",
+    "first": 520,
+    "last": 522,
+    "sections": 3
+   },
+   {
+    "key": "b9",
+    "file": "b009-floodplain-and-residential-code.md",
+    "label": "Chapter 9 (second numbering). Floodplain and residential code",
+    "name": "Floodplain and residential code",
+    "about": "Floodplain permits, variances, appeals, residential code amendments, townhouse sprinklers, frost protection",
+    "first": 523,
+    "last": 560,
+    "sections": 35
+   },
+   {
+    "key": "b101",
+    "file": "b101-property-maintenance-code.md",
+    "label": "Chapter 101 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Code title and adoption of International Property Maintenance Code",
+    "first": 561,
+    "last": 561,
+    "sections": 1
+   },
+   {
+    "key": "b102",
+    "file": "b102-property-maintenance-code.md",
+    "label": "Chapter 102 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Repairs and alterations, use of other building codes",
+    "first": 562,
+    "last": 562,
+    "sections": 1
+   },
+   {
+    "key": "b103",
+    "file": "b103-property-maintenance-code.md",
+    "label": "Chapter 103 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Code official appointment, liability, fees",
+    "first": 563,
+    "last": 565,
+    "sections": 3
+   },
+   {
+    "key": "b107",
+    "file": "b107-property-maintenance-code.md",
+    "label": "Chapter 107 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Extensions of time for completing repair orders",
+    "first": 566,
+    "last": 566,
+    "sections": 1
+   },
+   {
+    "key": "b110",
+    "file": "b110-property-maintenance-code.md",
+    "label": "Chapter 110 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Orders to owners of unsafe, dilapidated or unfit buildings",
+    "first": 567,
+    "last": 567,
+    "sections": 1
+   },
+   {
+    "key": "b111",
+    "file": "b111-property-maintenance-code.md",
+    "label": "Chapter 111 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Appeals of code orders, council decisions, court review, stays",
+    "first": 568,
+    "last": 572,
+    "sections": 5
+   },
+   {
+    "key": "b112",
+    "file": "b112-property-maintenance-code.md",
+    "label": "Chapter 112 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Penalties for working after stop-work orders",
+    "first": 573,
+    "last": 573,
+    "sections": 1
+   },
+   {
+    "key": "b308",
+    "file": "b308-property-maintenance-code.md",
+    "label": "Chapter 308 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Covered outdoor garbage containers for dwellings",
+    "first": 574,
+    "last": 575,
+    "sections": 2
+   },
+   {
+    "key": "b402",
+    "file": "b402-property-maintenance-code.md",
+    "label": "Chapter 402 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Habitable space windows and glazed area",
+    "first": 576,
+    "last": 577,
+    "sections": 2
+   },
+   {
+    "key": "b404",
+    "file": "b404-property-maintenance-code.md",
+    "label": "Chapter 404 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Overcrowding limits for dwelling units",
+    "first": 578,
+    "last": 578,
+    "sections": 1
+   },
+   {
+    "key": "b505",
+    "file": "b505-property-maintenance-code.md",
+    "label": "Chapter 505 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Plumbing fixtures, water supply and hot water",
+    "first": 579,
+    "last": 579,
+    "sections": 1
+   },
+   {
+    "key": "b602",
+    "file": "b602-property-maintenance-code.md",
+    "label": "Chapter 602 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Heat supply, residential occupancies, engineering design standards",
+    "first": 580,
+    "last": 583,
+    "sections": 4
+   },
+   {
+    "key": "b10",
+    "file": "b010-cable-television-franchise.md",
+    "label": "Chapter 10 (second numbering). Cable television franchise",
+    "name": "Cable television franchise",
+    "about": "Cable franchise terms, fees, system operation, service to schools, complaints, pole use",
+    "first": 588,
+    "last": 620,
+    "sections": 33
+   },
+   {
+    "key": "b11",
+    "file": "b011-use-tax-and-special-assessments.md",
+    "label": "Chapter 11 (second numbering). Use tax and special assessments",
+    "name": "Use tax and special assessments",
+    "about": "Use tax, special assessments for street, sidewalk and storm sewer improvements, payment options",
+    "first": 624,
+    "last": 657,
+    "sections": 34
+   },
+   {
+    "key": "b12",
+    "file": "b012-general-ordinance-provisions.md",
+    "label": "Chapter 12 (second numbering). General ordinance provisions",
+    "name": "General ordinance provisions",
+    "about": "General penalty, conflicting ordinances repealed, severability, publication and effect",
+    "first": 659,
+    "last": 662,
+    "sections": 4
+   },
+   {
+    "key": "b1",
+    "file": "b001-zoning-rules.md",
+    "label": "Chapter 1 (second numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Zoning title, jurisdiction, purpose, minimum requirements, penalties, district boundaries",
+    "first": 683,
+    "last": 688,
+    "sections": 6
+   },
+   {
+    "key": "b2",
+    "file": "b002-zoning-rules.md",
+    "label": "Chapter 2 (second numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Official zoning map, map changes, district boundaries, annexations, residential districts",
+    "first": 689,
+    "last": 699,
+    "sections": 8
+   },
+   {
+    "key": "b5",
+    "file": "b005-zoning-rules.md",
+    "label": "Chapter 5 (second numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Conditional uses, lot and yard regulations, central business district",
+    "first": 701,
+    "last": 704,
+    "sections": 3
+   },
+   {
+    "key": "b6",
+    "file": "b006-zoning-rules.md",
+    "label": "Chapter 6 (second numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Lot and yard rules, business and industrial districts, exceptions",
+    "first": 707,
+    "last": 714,
+    "sections": 6
+   },
+   {
+    "key": "c9",
+    "file": "c009-zoning-rules.md",
+    "label": "Chapter 9 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Lot and yard exceptions, planned development district",
+    "first": 716,
+    "last": 718,
+    "sections": 3
+   },
+   {
+    "key": "c10",
+    "file": "c010-zoning-rules.md",
+    "label": "Chapter 10 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Planned development district, comprehensive plan compliance, development plans, amendments",
+    "first": 719,
+    "last": 725,
+    "sections": 7
+   },
+   {
+    "key": "c11",
+    "file": "c011-zoning-rules.md",
+    "label": "Chapter 11 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Accessory buildings, signs, telecommunications towers, landscaping, home occupations, wind energy",
+    "first": 726,
+    "last": 745,
+    "sections": 20
+   },
+   {
+    "key": "c12",
+    "file": "c012-zoning-rules.md",
+    "label": "Chapter 12 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Front and side yard adjustments and projections from buildings",
+    "first": 746,
+    "last": 748,
+    "sections": 3
+   },
+   {
+    "key": "c13",
+    "file": "c013-zoning-rules.md",
+    "label": "Chapter 13 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Nonconforming uses and structures, continuation and changes",
+    "first": 749,
+    "last": 750,
+    "sections": 2
+   },
+   {
+    "key": "c14",
+    "file": "c014-zoning-rules.md",
+    "label": "Chapter 14 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Zoning official powers, right of entry, stop orders",
+    "first": 751,
+    "last": 753,
+    "sections": 3
+   },
+   {
+    "key": "c15",
+    "file": "c015-zoning-rules.md",
+    "label": "Chapter 15 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Zoning building permits, fees, permit expiration",
+    "first": 755,
+    "last": 757,
+    "sections": 3
+   },
+   {
+    "key": "c16",
+    "file": "c016-zoning-rules.md",
+    "label": "Chapter 16 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Board of adjustment, its powers and court review",
+    "first": 758,
+    "last": 760,
+    "sections": 3
+   },
+   {
+    "key": "c17",
+    "file": "c017-zoning-rules.md",
+    "label": "Chapter 17 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Zoning amendments and rezoning applications by city or owners",
+    "first": 761,
+    "last": 761,
+    "sections": 1
+   },
+   {
+    "key": "c18",
+    "file": "c018-zoning-rules.md",
+    "label": "Chapter 18 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Conditional use procedures, applications, fees, site plans, public hearings",
+    "first": 762,
+    "last": 767,
+    "sections": 6
+   },
+   {
+    "key": "c19",
+    "file": "c019-zoning-rules.md",
+    "label": "Chapter 19 (third numbering). Zoning rules",
+    "name": "Zoning rules",
+    "about": "Zoning definitions and word interpretation rules",
+    "first": 768,
+    "last": 769,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Every dog and cat needs an annual city license, bought by January 31, with proof of rabies vaccination. Tag on the collar. Pets may not run at large.",
+    "sections": [
+     213,
+     205,
+     197
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "§ 5.0217",
+      "file": "005-public-conduct-and-animals.md"
+     },
+     {
+      "n": 205,
+      "name": "§ 5.0209",
+      "file": "005-public-conduct-and-animals.md"
+     },
+     {
+      "n": 197,
+      "name": "Chapter 5.02 animals",
+      "file": "005-public-conduct-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set garbage out in sealed bags or containers on pickup days, at the curb or alley. Residential curbside collection is by a city contractor, paid monthly by the occupant.",
+    "sections": [
+     85,
+     86
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "§ 3.0201",
+      "file": "003-nuisances-and-garbage.md"
+     },
+     {
+      "n": 86,
+      "name": "§ 3.0206",
+      "file": "003-nuisances-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners clear abutting sidewalks within 24 hours after snowfall. Snow stays on your boulevard or yard, except some downtown lots near Main Street. Penalty: removal cost plus $50.",
+    "sections": [
+     261,
+     262
+    ],
+    "cites": [
+     {
+      "n": 261,
+      "name": "§ 6.0301",
+      "file": "006-streets-sidewalks-and-parks.md"
+     },
+     {
+      "n": 262,
+      "name": "§ 6.0302",
+      "file": "006-streets-sidewalks-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Keep grass and weeds under six inches on your lot and abutting sidewalk. Parcels of one acre or more may apply yearly for a city limit haying permit.",
+    "sections": [
+     74,
+     73
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "B. Nuisances",
+      "file": "003-nuisances-and-garbage.md"
+     },
+     {
+      "n": 73,
+      "name": "A. Definitions",
+      "file": "003-nuisances-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "R-1, R-2, CB: 6 feet behind front yard, 4 feet anywhere. GB, LI, HI: 8 feet, except front yards and yards beside homes. Residential front yards: 30% solid maximum.",
+    "sections": [
+     736
+    ],
+    "cites": [
+     {
+      "n": 736,
+      "name": "I. Permit expiration",
+      "file": "c011-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud and raucous noise is banned, with quieter standards at night. Yelling or prolonged sounds from 10 p.m. to 7 a.m. are nuisances. Some sounds are exempt.",
+    "sections": [
+     192,
+     194,
+     195
+    ],
+    "cites": [
+     {
+      "n": 192,
+      "name": "§ 5.0106",
+      "file": "005-public-conduct-and-animals.md"
+     },
+     {
+      "n": 194,
+      "name": "C. Enumeration",
+      "file": "005-public-conduct-and-animals.md"
+     },
+     {
+      "n": 195,
+      "name": "D. Exceptions",
+      "file": "005-public-conduct-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Storage sheds: 200 sq ft and 10 ft tall max, no front yard, within 5 feet of side and rear lines. Accessory buildings cover at most 30% of rear yard.",
+    "sections": [
+     726
+    ],
+    "cites": [
+     {
+      "n": 726,
+      "name": "§ 11.03",
+      "file": "c011-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, if inside the home with no outside employees and at most 20% of floor area. Customers by invitation only. One two-square-foot sign for approved occupations.",
+    "sections": [
+     739,
+     728
+    ],
+    "cites": [
+     {
+      "n": 739,
+      "name": "§ 11.12",
+      "file": "c011-zoning-rules.md"
+     },
+     {
+      "n": 728,
+      "name": "A. Sign permitting",
+      "file": "c011-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for new development, change of use, demolition, or moving into or out of a structure. Permits lapse if work does not start within 180 days.",
+    "sections": [
+     755,
+     757
+    ],
+    "cites": [
+     {
+      "n": 755,
+      "name": "§ 15.01",
+      "file": "c015-zoning-rules.md"
+     },
+     {
+      "n": 757,
+      "name": "§ 15.03",
+      "file": "c015-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles may not stay on private land over 14 days unless fully enclosed. One licensed inoperable vehicle may stay on a driveway if not visibly in disrepair.",
+    "sections": [
+     71,
+     70
+    ],
+    "cites": [
+     {
+      "n": 71,
+      "name": "§ 3.0102",
+      "file": "003-nuisances-and-garbage.md"
+     },
+     {
+      "n": 70,
+      "name": "§ 3.0101",
+      "file": "003-nuisances-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of garbage, waste or refuse is a nuisance. Allowed only for fire-hazard removal, fire-department training or an approved incinerator. The city's restricted-use site burns brush and trees.",
+    "sections": [
+     71,
+     93
+    ],
+    "cites": [
+     {
+      "n": 71,
+      "name": "§ 3.0102",
+      "file": "003-nuisances-and-garbage.md"
+     },
+     {
+      "n": 93,
+      "name": "§ 3.0403",
+      "file": "003-nuisances-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "In city limits, fireworks sales are banned, as is non-novelty use except permitted displays. Novelty fireworks are allowed if not reckless. A McCook County burn ban allows only indoor displays.",
+    "sections": [
+     217,
+     218,
+     220,
+     224
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "§ 5.0301.02",
+      "file": "005-public-conduct-and-animals.md"
+     },
+     {
+      "n": 218,
+      "name": "§ 5.0301.03",
+      "file": "005-public-conduct-and-animals.md"
+     },
+     {
+      "n": 220,
+      "name": "§ 5.0301.05",
+      "file": "005-public-conduct-and-animals.md"
+     },
+     {
+      "n": 224,
+      "name": "§ 5.0301.08",
+      "file": "005-public-conduct-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use city streets with a yearly city permit and proof of insurance. Carry the permit. Not on state or county highways, except crossing at a right angle.",
+    "sections": [
+     406,
+     408
+    ],
+    "cites": [
+     {
+      "n": 406,
+      "name": "§ 7.1003",
+      "file": "007-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 408,
+      "name": "§ 7.1005",
+      "file": "007-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking an RV, boat trailer or commercial vehicle within 30 feet of an intersection is a class two misdemeanor.",
+    "sections": [
+     359,
+     358
+    ],
+    "cites": [
+     {
+      "n": 359,
+      "name": "B. Prohibited parking of commercial and/or…",
+      "file": "007-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 358,
+      "name": "A. [Definitions.] For purposes of this section,…",
+      "file": "007-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be on streets, alleys or public grounds from midnight to 4 a.m., unless with an adult, on a written errand or at approved school functions.",
+    "sections": [
+     228,
+     230
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 5.0401",
+      "file": "005-public-conduct-and-animals.md"
+     },
+     {
+      "n": 230,
+      "name": "§ 5.0403",
+      "file": "005-public-conduct-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious animals are banned. Police declare them vicious after a ten-day hold. Dangerous animals not found in homes are automatically vicious. Provoked animals are exempt. Sections shown name no breeds.",
+    "sections": [
+     202,
+     198
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 5.0206",
+      "file": "005-public-conduct-and-animals.md"
+     },
+     {
+      "n": 198,
+      "name": "Offenses",
+      "file": "005-public-conduct-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools over 24 inches deep need a barrier completely around them, at least 44 inches tall, with self-closing, self-latching gates. Spas with an ASTM F 1346 safety cover are exempt.",
+    "sections": [
+     573,
+     558
+    ],
+    "cites": [
+     {
+      "n": 573,
+      "name": "§ 112.4",
+      "file": "b112-property-maintenance-code.md"
+     },
+     {
+      "n": 558,
+      "name": "Table M1601.1.1(2)",
+      "file": "b009-floodplain-and-residential-code.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless another penalty applies: fine up to $100, up to 30 days in jail, or both. Each day a violation continues is a separate violation. Nuisances follow a state-set fine.",
+    "sections": [
+     659,
+     84
+    ],
+    "cites": [
+     {
+      "n": 659,
+      "name": "§ 12.0101",
+      "file": "b012-general-ordinance-provisions.md"
+     },
+     {
+      "n": 84,
+      "name": "§ 3.0115",
+      "file": "003-nuisances-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The code official can order an unsafe building repaired, boarded or demolished. Stalled construction for over 18 months requires demolition. Vacant, unfit buildings idle for six months count as dangerous.",
+    "sections": [
+     567,
+     71
+    ],
+    "cites": [
+     {
+      "n": 567,
+      "name": "§ 110.1",
+      "file": "b110-property-maintenance-code.md"
+     },
+     {
+      "n": 71,
+      "name": "§ 3.0102",
+      "file": "003-nuisances-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Full-service restaurants with an on-sale liquor license may not allow smoking on the licensed premises.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "§ 4.0309",
+      "file": "004-business-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "The zoning map: the code adopts the Official Zoning Map by reference (§ 2.02), so which district a lot is in and its district rules are not here.",
+   "Building and fire codes: Section 11-17 incorporates them by reference (§ 11-17), so their technical rules are not in this code."
+  ],
+  "topics": {
+   "pets-and-animals": 20,
+   "yards-and-weeds": 9,
+   "fences": 2,
+   "noise": 9,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 36,
+   "traffic": 107,
+   "streets-and-sidewalks": 56,
+   "building-and-permits": 87,
+   "zoning": 84,
+   "housing-and-rentals": 37,
+   "nuisances": 32,
+   "home-business": 4,
+   "business-licenses": 80,
+   "alcohol-and-tobacco": 33,
+   "fire-and-fireworks": 35,
+   "signs": 7,
+   "utilities": 87,
+   "taxes-and-fees": 69,
+   "parks-and-public-property": 8,
+   "public-offenses": 34,
+   "health": 17,
+   "emergencies": 17,
+   "enforcement": 57,
+   "government": 83
+  }
+ }
+}

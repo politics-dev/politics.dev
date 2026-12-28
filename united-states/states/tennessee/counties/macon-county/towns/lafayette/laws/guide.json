@@ -1,0 +1,505 @@
+{
+ "us-tn-lafayette/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 135,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adoption procedures under the city charter",
+    "first": 3,
+    "last": 19,
+    "sections": 5
+   },
+   {
+    "key": "1",
+    "file": "01-ethics-rules.md",
+    "label": "Chapter 1. Ethics rules",
+    "name": "Ethics rules",
+    "about": "Ethics complaints, city attorney ethics opinions, violations",
+    "first": 20,
+    "last": 41,
+    "sections": 18
+   },
+   {
+    "key": "5",
+    "file": "05-purchasing-and-bids.md",
+    "label": "Chapter 5. Purchasing and bids",
+    "name": "Purchasing and bids",
+    "about": "Formal competitive bidding, lowest responsible bidder rules",
+    "first": 42,
+    "last": 49,
+    "sections": 6
+   },
+   {
+    "key": "7",
+    "file": "07-fire-hydrants.md",
+    "label": "Chapter 7. Fire hydrants",
+    "name": "Fire hydrants",
+    "about": "Hydrant color coding, application process, fee schedule, safety restrictions",
+    "first": 50,
+    "last": 60,
+    "sections": 10
+   },
+   {
+    "key": "8",
+    "file": "08-1.md",
+    "label": "Chapter 8 (part 1 of 4)",
+    "name": "",
+    "about": "Beer permit restrictions, convictions, prohibited permit holder conduct",
+    "part": 1,
+    "parts": 4,
+    "first": 61,
+    "last": 93,
+    "sections": 28
+   },
+   {
+    "key": "8",
+    "file": "08-2.md",
+    "label": "Chapter 8 (part 2 of 4)",
+    "name": "",
+    "about": "Gas code adoption, gas permits, enforcement, violations, fees",
+    "part": 2,
+    "parts": 4,
+    "first": 94,
+    "last": 108,
+    "sections": 12
+   },
+   {
+    "key": "8",
+    "file": "08-3.md",
+    "label": "Chapter 8 (part 3 of 4)",
+    "name": "",
+    "about": "Zoning districts, official zoning map, district boundaries, annexed land, site plans",
+    "part": 3,
+    "parts": 4,
+    "first": 109,
+    "last": 112,
+    "sections": 4
+   },
+   {
+    "key": "8",
+    "file": "08-4.md",
+    "label": "Chapter 8 (part 4 of 4)",
+    "name": "",
+    "about": "Required standards for multi-family housing developments",
+    "part": 4,
+    "parts": 4,
+    "first": 113,
+    "last": 115,
+    "sections": 3
+   },
+   {
+    "key": "14",
+    "file": "14-1.md",
+    "label": "Chapter 14 (part 1 of 2)",
+    "name": "",
+    "about": "Statutory authority, findings of fact, purpose and objectives",
+    "part": 1,
+    "parts": 2,
+    "first": 117,
+    "last": 119,
+    "sections": 2
+   },
+   {
+    "key": "14",
+    "file": "14-2.md",
+    "label": "Chapter 14 (part 2 of 2)",
+    "name": "",
+    "about": "Emergency vehicles, following emergency vehicles, running over fire hoses",
+    "part": 2,
+    "parts": 2,
+    "first": 120,
+    "last": 133,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-service-1.md",
+    "label": "Chapter 18. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Service shutoff and reconnection, unsafe water, lawn sprinklers, wastewater sampling",
+    "part": 1,
+    "parts": 2,
+    "first": 134,
+    "last": 146,
+    "sections": 13
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-service-2.md",
+    "label": "Chapter 18. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Industrial self-monitoring, penalties, inspections, employee safety, codification repeals",
+    "part": 2,
+    "parts": 2,
+    "first": 147,
+    "last": 173,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats need rabies vaccination and registration. Dogs may not run at large.",
+    "sections": [
+     76
+    ],
+    "cites": [
+     {
+      "n": 76,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and tenants may not let weeds or other vegetation grow past one foot tall. Enforcement follows chapter 5 of this title.",
+    "sections": [
+     100
+    ],
+    "cites": [
+     {
+      "n": 100,
+      "name": "Section",
+      "file": "08-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is banned, especially radios or sound devices heard 11 P.M. to 7 A.M. Unnecessary horns, revving and tire squealing are banned.",
+    "sections": [
+     82,
+     119
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "Section",
+      "file": "08-1.md"
+     },
+     {
+      "n": 119,
+      "name": "Section",
+      "file": "14-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash left near the street and uncollected for seven days is a violation. A weekly 96-gallon cart costs $15 a month inside city limits, $18 outside.",
+    "sections": [
+     102,
+     131
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "Section",
+      "file": "08-2.md"
+     },
+     {
+      "n": 131,
+      "name": "Section",
+      "file": "14-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property next to a sidewalk must keep it clean. Right after snow or sleet, they must clear the snow and ice from it.",
+    "sections": [
+     128
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "Section",
+      "file": "14-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Sale and use allowed only June 10 to July 5 and December 10 to January 2, with daily hour limits and a fire department permit for other dates.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "07-fire-hydrants.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs a permit from the mayor or fire chief. Leaves may burn by permit, in a covered container or pit of 10 square feet or less.",
+    "sections": [
+     54
+    ],
+    "cites": [
+     {
+      "n": 54,
+      "name": "Section",
+      "file": "07-fire-hydrants.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales are limited to personal property, 6 A.M. to 6 P.M., for three consecutive days at most. Items may not be displayed in the public right-of-way.",
+    "sections": [
+     72
+    ],
+    "cites": [
+     {
+      "n": 72,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "In R-1 and R-2, boats, trailers and RVs may not be parked in front or required side yards, except 24 hours to load.",
+    "sections": [
+     113
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "(2) Required standards for multi-family housing…",
+      "file": "08-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperative, junked or wrecked vehicle may not stay parked or stored on any property in the city over 14 days. Vehicles completely enclosed inside a building are excepted.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "Section",
+      "file": "08-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places, vehicles or businesses from 12:30 A.M. to 6:00 A.M.. Exceptions include a parent, emergency, work, or supervised activities.",
+    "sections": [
+     89
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog bites or attacks a person or domestic animal without provocation, or is kept to fight. Such a dog must stay confined indoors, in a vehicle, or in a locked pen.",
+    "sections": [
+     77
+    ],
+    "cites": [
+     {
+      "n": 77,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl, including chickens, may not run at large. Keeping them near homes or businesses is restricted. Pens must be clean, with adequate food, water and shelter.",
+    "sections": [
+     75
+    ],
+    "cites": [
+     {
+      "n": 75,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences may go in any required yard, but not where they block views at driveways or corners. Pool fences must be at least four feet tall.",
+    "sections": [
+     113
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "(2) Required standards for multi-family housing…",
+      "file": "08-4.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools may not protrude into required front or side yards, and need a fence or wall at least four feet tall to keep out children and pets.",
+    "sections": [
+     113
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "(2) Required standards for multi-family housing…",
+      "file": "08-4.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-1, tool sheds, detached garages and carports count as permitted accessory buildings.",
+    "sections": [
+     110
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "Section",
+      "file": "08-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In R-1, home businesses need board of zoning appeals approval. Residents run them, using at most 25% of the home, with no retail or outside repairs.",
+    "sections": [
+     110,
+     113
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "Section",
+      "file": "08-3.md"
+     },
+     {
+      "n": 113,
+      "name": "(2) Required standards for multi-family housing…",
+      "file": "08-4.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "In R-1 only, renting rooms to guests needs board of zoning appeals approval as a bed and breakfast, using at most half the home's floor area.",
+    "sections": [
+     110
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "Section",
+      "file": "08-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, canvassers, solicitors and transient merchants need a city permit to work in city limits. Charities, religious groups and bona fide merchants delivering goods are exempt.",
+    "sections": [
+     66
+    ],
+    "cites": [
+     {
+      "n": 66,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "For example, breaking the water cross-connection rules is a misdemeanor fined $2 to $50, and each later day is a separate offense.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "§ 18-136",
+      "file": "18-water-and-sewer-service-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "building-permit",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Building code: the International Building Code, which the city has adopted (§ 14-504).",
+   "Fire code: the fire codes the city adopts, which the fireworks chapter applies (§ 7-502).",
+   "Gas code: adopted under state law (§ 12-401)."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 2,
+   "noise": 2,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 4,
+   "traffic": 8,
+   "streets-and-sidewalks": 4,
+   "building-and-permits": 10,
+   "zoning": 16,
+   "housing-and-rentals": 4,
+   "nuisances": 6,
+   "home-business": 1,
+   "business-licenses": 11,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 9,
+   "utilities": 24,
+   "taxes-and-fees": 8,
+   "parks-and-public-property": 2,
+   "public-offenses": 20,
+   "health": 7,
+   "emergencies": 3,
+   "enforcement": 14,
+   "government": 40
+  }
+ }
+}

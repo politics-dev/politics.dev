@@ -1,0 +1,780 @@
+{
+ "us-or-medford/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1393,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code designation, definitions, notice, construction rules, uniform appeals, penalties",
+    "first": 2,
+    "last": 14,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-and-purchasing-1.md",
+    "label": "Chapter 2. City administration and purchasing (part 1 of 3)",
+    "name": "City administration and purchasing",
+    "about": "Council meetings, city wards, cemetery fees, personnel rules, board member removal",
+    "part": 1,
+    "parts": 3,
+    "first": 24,
+    "last": 110,
+    "sections": 74
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-and-purchasing-2.md",
+    "label": "Chapter 2. City administration and purchasing (part 2 of 3)",
+    "name": "City administration and purchasing",
+    "about": "Boards and commissions, public parking, bidding rules, bid protests, performance bonds",
+    "part": 2,
+    "parts": 3,
+    "first": 111,
+    "last": 184,
+    "sections": 59
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-and-purchasing-3.md",
+    "label": "Chapter 2. City administration and purchasing (part 3 of 3)",
+    "name": "City administration and purchasing",
+    "about": "Proposals, contract amendments, cooperative buying, surplus donations, jury selection, court costs",
+    "part": 3,
+    "parts": 3,
+    "first": 185,
+    "last": 253,
+    "sections": 60
+   },
+   {
+    "key": "3",
+    "file": "03-public-works-and-development-charges-1.md",
+    "label": "Chapter 3. Public works and development charges (part 1 of 2)",
+    "name": "Public works and development charges",
+    "about": "Construction standards, sidewalks, improvement liens, system development charges, outdoor recreation",
+    "part": 1,
+    "parts": 2,
+    "first": 259,
+    "last": 339,
+    "sections": 75
+   },
+   {
+    "key": "3",
+    "file": "03-public-works-and-development-charges-2.md",
+    "label": "Chapter 3. Public works and development charges (part 2 of 2)",
+    "name": "Public works and development charges",
+    "about": "SDC exemptions, sewer and storm drain charges, credits, refunds, reimbursement districts, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 340,
+    "last": 406,
+    "sections": 56
+   },
+   {
+    "key": "4",
+    "file": "04-sewer-drainage-and-utility-fees-1.md",
+    "label": "Chapter 4. Sewer, drainage and utility fees (part 1 of 2)",
+    "name": "Sewer, drainage and utility fees",
+    "about": "Sewer connections, storm drainage charges, street light fee, park utility fee",
+    "part": 1,
+    "parts": 2,
+    "first": 412,
+    "last": 521,
+    "sections": 73
+   },
+   {
+    "key": "4",
+    "file": "04-sewer-drainage-and-utility-fees-2.md",
+    "label": "Chapter 4. Sewer, drainage and utility fees (part 2 of 2)",
+    "name": "Sewer, drainage and utility fees",
+    "about": "Illicit discharges, illegal connections, spill notices, civil penalties, summary abatement",
+    "part": 2,
+    "parts": 2,
+    "first": 522,
+    "last": 537,
+    "sections": 16
+   },
+   {
+    "key": "5",
+    "file": "05-public-order-and-nuisances-1.md",
+    "label": "Chapter 5. Public order and nuisances (part 1 of 2)",
+    "name": "Public order and nuisances",
+    "about": "Weapons, trespass, camping, drinking in public, junk, vacant buildings, nuisance abatement",
+    "part": 1,
+    "parts": 2,
+    "first": 544,
+    "last": 627,
+    "sections": 75
+   },
+   {
+    "key": "5",
+    "file": "05-public-order-and-nuisances-2.md",
+    "label": "Chapter 5. Public order and nuisances (part 2 of 2)",
+    "name": "Public order and nuisances",
+    "about": "Dangerous dogs, feeding wildlife, park rules, psilocybin and marijuana sales, outdoor burning",
+    "part": 2,
+    "parts": 2,
+    "first": 628,
+    "last": 673,
+    "sections": 45
+   },
+   {
+    "key": "6",
+    "file": "06-traffic-parking-and-streets.md",
+    "label": "Chapter 6. Traffic, parking and streets",
+    "name": "Traffic, parking and streets",
+    "about": "Downtown parking, taxicabs, bus stops, newsracks, bicycles, parking citations, towing",
+    "first": 675,
+    "last": 749,
+    "sections": 70
+   },
+   {
+    "key": "7",
+    "file": "07-fire-code-and-burning.md",
+    "label": "Chapter 7. Fire code and burning",
+    "name": "Fire code and burning",
+    "about": "Oregon fire code, fireworks ban, wood stove rules, burning permits, abatement, penalties",
+    "first": 756,
+    "last": 808,
+    "sections": 46
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses-taxes-and-alarms-1.md",
+    "label": "Chapter 8. Business licenses, taxes and alarms (part 1 of 2)",
+    "name": "Business licenses, taxes and alarms",
+    "about": "License terms, secondhand dealers, social gaming, dances, alarm permits, false alarm fees",
+    "part": 1,
+    "parts": 2,
+    "first": 812,
+    "last": 945,
+    "sections": 86
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses-taxes-and-alarms-2.md",
+    "label": "Chapter 8. Business licenses, taxes and alarms (part 2 of 2)",
+    "name": "Business licenses, taxes and alarms",
+    "about": "Tax collection and liens, handbill advertising, insurance for service centers, combustible dust",
+    "part": 2,
+    "parts": 2,
+    "first": 946,
+    "last": 1032,
+    "sections": 76
+   },
+   {
+    "key": "9",
+    "file": "09-building-and-property-codes.md",
+    "label": "Chapter 9. Building and property codes",
+    "name": "Building and property codes",
+    "about": "Building permits, moving buildings, derelict structures, electrified fences, property receivership, liens",
+    "first": 1036,
+    "last": 1126,
+    "sections": 75
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-1.md",
+    "label": "Chapter 10. Land development code (part 1 of 12)",
+    "name": "Land development code",
+    "about": "Definitions, nonconforming uses and structures, land use review types, enforcement, fees",
+    "part": 1,
+    "parts": 12,
+    "first": 1134,
+    "last": 1170,
+    "sections": 26
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-2.md",
+    "label": "Chapter 10. Land development code (part 2 of 12)",
+    "name": "Land development code",
+    "about": "Approving authorities, notice and due process, property line adjustments, partitions, affordable housing review",
+    "part": 2,
+    "parts": 12,
+    "first": 1171,
+    "last": 1228,
+    "sections": 29
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-3.md",
+    "label": "Chapter 10. Land development code (part 3 of 12)",
+    "name": "Land development code",
+    "about": "Conditional uses, park reviews, historic review, manufactured dwelling parks, planned unit developments",
+    "part": 3,
+    "parts": 12,
+    "first": 1230,
+    "last": 1249,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-4.md",
+    "label": "Chapter 10. Land development code (part 4 of 12)",
+    "name": "Land development code",
+    "about": "Tentative plats, zone changes, code amendments, zoning map, residential and commercial zones",
+    "part": 4,
+    "parts": 12,
+    "first": 1251,
+    "last": 1298,
+    "sections": 35
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-5.md",
+    "label": "Chapter 10. Land development code (part 5 of 12)",
+    "name": "Land development code",
+    "about": "Industrial and commercial zones, airport overlays, Southeast overlay, central business, exclusive agricultural",
+    "part": 5,
+    "parts": 12,
+    "first": 1299,
+    "last": 1334,
+    "sections": 25
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-6.md",
+    "label": "Chapter 10. Land development code (part 6 of 12)",
+    "name": "Land development code",
+    "about": "Special lot and building standards, historic preservation overlay, street design, greenways, fencing",
+    "part": 6,
+    "parts": 12,
+    "first": 1335,
+    "last": 1374,
+    "sections": 38
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-7.md",
+    "label": "Chapter 10. Land development code (part 7 of 12)",
+    "name": "Land development code",
+    "about": "Street standards, cul-de-sacs, traffic impact analysis, accessways, easements, sanitary sewer design",
+    "part": 7,
+    "parts": 12,
+    "first": 1375,
+    "last": 1441,
+    "sections": 56
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-8.md",
+    "label": "Chapter 10. Land development code (part 8 of 12)",
+    "name": "Land development code",
+    "about": "Sidewalks, shared-use paths, driveways, underground utilities, lot dimensions, building height, residential density",
+    "part": 8,
+    "parts": 12,
+    "first": 1442,
+    "last": 1499,
+    "sections": 50
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-9.md",
+    "label": "Chapter 10. Land development code (part 9 of 12)",
+    "name": "Land development code",
+    "about": "Parking, loading, bicycle parking, noise, glare, pedestrian walkways, bufferyards",
+    "part": 9,
+    "parts": 12,
+    "first": 1500,
+    "last": 1532,
+    "sections": 30
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-10.md",
+    "label": "Chapter 10. Land development code (part 10 of 12)",
+    "name": "Land development code",
+    "about": "Landscaping, EV charging, transit facilities, child care, accessory dwellings, small food vendors",
+    "part": 10,
+    "parts": 12,
+    "first": 1533,
+    "last": 1558,
+    "sections": 21
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-11.md",
+    "label": "Chapter 10. Land development code (part 11 of 12)",
+    "name": "Land development code",
+    "about": "Wireless facilities, marijuana and psilocybin businesses, manufactured home parks, temporary uses, mining",
+    "part": 11,
+    "parts": 12,
+    "first": 1559,
+    "last": 1598,
+    "sections": 31
+   },
+   {
+    "key": "10",
+    "file": "10-land-development-code-12.md",
+    "label": "Chapter 10. Land development code (part 12 of 12)",
+    "name": "Land development code",
+    "about": "Manufactured homes on lots, riparian corridors, sign permits and standards, nonconforming signs",
+    "part": 12,
+    "parts": 12,
+    "first": 1599,
+    "last": 1653,
+    "sections": 48
+   },
+   {
+    "key": "11",
+    "file": "11-industrial-wastewater-rules-1.md",
+    "label": "Chapter 11. Industrial wastewater rules (part 1 of 2)",
+    "name": "Industrial wastewater rules",
+    "about": "Discharge permits, pretreatment standards, local limits, sampling, monitoring, spill prevention",
+    "part": 1,
+    "parts": 2,
+    "first": 1662,
+    "last": 1710,
+    "sections": 49
+   },
+   {
+    "key": "11",
+    "file": "11-industrial-wastewater-rules-2.md",
+    "label": "Chapter 11. Industrial wastewater rules (part 2 of 2)",
+    "name": "Industrial wastewater rules",
+    "about": "Violations, notices, consent orders, civil and administrative fines, emergency suspensions, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 1711,
+    "last": 1738,
+    "sections": 28
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency declarations, city manager duties, emergency procedures, termination, penalties",
+    "first": 1740,
+    "last": 1748,
+    "sections": 9
+   },
+   {
+    "key": "13",
+    "file": "13-flood-damage-prevention.md",
+    "label": "Chapter 13. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Statutory authority, definitions, floodplain administration, flood hazard reduction provisions",
+    "first": 1750,
+    "last": 1754,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, for personal use only, not for sale. No roosters. Enclosures must stay 4 feet from neighbors' lines and out of the front setback. Turkeys and similar birds are barred.",
+    "sections": [
+     615
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 5.555",
+      "file": "05-public-order-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs may not run at large, meaning off leash in a public place, except in a designated dog park.",
+    "sections": [
+     630,
+     629
+    ],
+    "cites": [
+     {
+      "n": 630,
+      "name": "§ 5.602",
+      "file": "05-public-order-and-nuisances-2.md"
+     },
+     {
+      "n": 629,
+      "name": "§ 5.601",
+      "file": "05-public-order-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Dangerous dogs are defined by conduct, not breed: an unprovoked attack in a public place causing injury. Owners who allow it face a crime charge.",
+    "sections": [
+     629,
+     631
+    ],
+    "cites": [
+     {
+      "n": 629,
+      "name": "§ 5.601",
+      "file": "05-public-order-and-nuisances-2.md"
+     },
+     {
+      "n": 631,
+      "name": "§ 5.603",
+      "file": "05-public-order-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or brush over 10 inches is a public nuisance from May 1 to September 30, or earlier if the Fire Chief finds a fire hazard.",
+    "sections": [
+     782
+    ],
+    "cites": [
+     {
+      "n": 782,
+      "name": "§ 7.430",
+      "file": "07-fire-code-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences over 7 feet, or over 8 feet for chain-link at homes, need a building permit. Electrified fences: commercial or industrial zones or livestock only, 10 feet maximum.",
+    "sections": [
+     1100,
+     1101
+    ],
+    "cites": [
+     {
+      "n": 1100,
+      "name": "§ 9.560",
+      "file": "09-building-and-property-codes.md"
+     },
+     {
+      "n": 1101,
+      "name": "§ 9.561",
+      "file": "09-building-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Barking dogs disturbing neighbors 15 minutes or longer, loud equipment audible inside a home, and building work from 6 p.m. to 7 a.m. are noise disturbances.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 5.225",
+      "file": "05-public-order-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor fires need a Fire Department permit unless exempt, including cooking with permission and recreational fires at one- and two-family homes up to 3x3x2 feet. Unlisted fires are banned.",
+    "sections": [
+     786
+    ],
+    "cites": [
+     {
+      "n": 786,
+      "name": "§ 7.752",
+      "file": "07-fire-code-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are barred in the wildfire hazard zone, Bear Creek Greenway, city parks and public schools. Retail fireworks are barred in declared fire season except July 1 to 6.",
+    "sections": [
+     763,
+     764
+    ],
+    "cites": [
+     {
+      "n": 763,
+      "name": "§ 7.022",
+      "file": "07-fire-code-and-burning.md"
+     },
+     {
+      "n": 764,
+      "name": "§ 7.023",
+      "file": "07-fire-code-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car that doesn't run may not sit on any property over five days unless fully enclosed in a permitted building or held by a licensed junk dealer.",
+    "sections": [
+     605
+    ],
+    "cites": [
+     {
+      "n": 605,
+      "name": "§ 5.505",
+      "file": "05-public-order-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants of property next to a sidewalk must clear snow, and remove or cover ice, within the first two hours of daylight after it forms.",
+    "sections": [
+     607
+    ],
+    "cites": [
+     {
+      "n": 607,
+      "name": "§ 5.510",
+      "file": "05-public-order-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "Can trash pile up on my property?",
+    "a": "Garbage or junk may not pile up unsightly or smelly on any property. Hauling other people's trash for profit needs a City franchise.",
+    "sections": [
+     603,
+     415
+    ],
+    "cites": [
+     {
+      "n": 603,
+      "name": "§ 5.500",
+      "file": "05-public-order-and-nuisances-1.md"
+     },
+     {
+      "n": 415,
+      "name": "§ 4.200",
+      "file": "04-sewer-drainage-and-utility-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits cover new construction, additions, alterations and repairs. Work started without one owes an extra investigation fee. Fences over 7 feet need one.",
+    "sections": [
+     1048,
+     1100
+    ],
+    "cites": [
+     {
+      "n": 1048,
+      "name": "§ 9.270",
+      "file": "09-building-and-property-codes.md"
+     },
+     {
+      "n": 1100,
+      "name": "§ 9.560",
+      "file": "09-building-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a license. Work must stay inside the home or an enclosed accessory structure, with no visible outdoor storage. The application fee does not apply to them.",
+    "sections": [
+     816,
+     825
+    ],
+    "cites": [
+     {
+      "n": 816,
+      "name": "§ 8.031",
+      "file": "08-business-licenses-taxes-and-alarms-1.md"
+     },
+     {
+      "n": 825,
+      "name": "§ 8.060",
+      "file": "08-business-licenses-taxes-and-alarms-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals are for overnight guests, under 30 consecutive days. They need a vacation rental license with 24-hour contact and yearly neighbor notices.",
+    "sections": [
+     340,
+     816
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "§ 3.817",
+      "file": "03-public-works-and-development-charges-2.md"
+     },
+     {
+      "n": 816,
+      "name": "§ 8.031",
+      "file": "08-business-licenses-taxes-and-alarms-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and yard sales are allowed in any residential zone: up to three a year, each two days or less, 7 a.m. to 6 p.m., household goods only.",
+    "sections": [
+     1569
+    ],
+    "cites": [
+     {
+      "n": 1569,
+      "name": "§ 10.832",
+      "file": "10-land-development-code-11.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public from midnight to 4 a.m. unless accompanied by an adult, engaged in a lawful activity, or emancipated. Parents may not allow it.",
+    "sections": [
+     593,
+     594
+    ],
+    "cites": [
+     {
+      "n": 593,
+      "name": "§ 5.341",
+      "file": "05-public-order-and-nuisances-1.md"
+     },
+     {
+      "n": 594,
+      "name": "§ 5.342",
+      "file": "05-public-order-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep outdoors on public land?",
+    "a": "On public land such as sidewalks, parks and Greenways, camping is barred and bedding may not stay over 24 hours in one spot. Exceptions apply.",
+    "sections": [
+     571
+    ],
+    "cites": [
+     {
+      "n": 571,
+      "name": "§ 5.257",
+      "file": "05-public-order-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What rules apply to vacant non-residential buildings?",
+    "a": "Vacant non-residential buildings must be kept up so they do not become a public nuisance. Property upkeep follows the International Property Maintenance Code, as amended.",
+    "sections": [
+     606,
+     1113
+    ],
+    "cites": [
+     {
+      "n": 606,
+      "name": "§ 5.509",
+      "file": "05-public-order-and-nuisances-1.md"
+     },
+     {
+      "n": 1113,
+      "name": "§ 9.901",
+      "file": "09-building-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Chapter 5 offenses are generally crimes, fined up to $1,000 and a year, unless classed as violations (up to $250). Chapter 6 violations count each day.",
+    "sections": [
+     673,
+     736
+    ],
+    "cites": [
+     {
+      "n": 673,
+      "name": "§ 5.990",
+      "file": "05-public-order-and-nuisances-2.md"
+     },
+     {
+      "n": 736,
+      "name": "§ 6.930",
+      "file": "06-traffic-parking-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "How is the height of a shed or garage measured?",
+    "a": "Building height is measured from average ground at the front wall to the highest top plate.",
+    "sections": [
+     1460
+    ],
+    "cites": [
+     {
+      "n": 1460,
+      "name": "§ 10.705",
+      "file": "10-land-development-code-8.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "rv-parking",
+   "golf-carts",
+   "pools",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "Oregon Fire Code, 2022 edition, as amended: adopted by § 7.010, covering fire safety and permits.",
+   "Oregon Fireworks Law, ORS chapter 480: incorporated by § 7.023.",
+   "International Property Maintenance Code, 2012 edition: adopted by § 9.901.",
+   "Fence height and placement rules in Medford Code 10.731 to 10.735, which § 9.560 follows."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 23,
+   "fences": 9,
+   "noise": 6,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 56,
+   "traffic": 46,
+   "streets-and-sidewalks": 198,
+   "building-and-permits": 84,
+   "zoning": 302,
+   "housing-and-rentals": 101,
+   "nuisances": 86,
+   "home-business": 6,
+   "business-licenses": 136,
+   "alcohol-and-tobacco": 48,
+   "fire-and-fireworks": 31,
+   "signs": 39,
+   "utilities": 170,
+   "taxes-and-fees": 230,
+   "parks-and-public-property": 73,
+   "public-offenses": 91,
+   "health": 30,
+   "emergencies": 35,
+   "enforcement": 174,
+   "government": 272
+  }
+ }
+}

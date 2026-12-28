@@ -1,0 +1,545 @@
+{
+ "us-ok-mangum/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 634,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, powers, elected officers, recall, initiative, city manager, funds, paving",
+    "first": 8,
+    "last": 143,
+    "sections": 91
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code amendments, officials' bonds, nepotism, departments, court clerk, penalty assessments",
+    "first": 154,
+    "last": 220,
+    "sections": 63
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-commissions.md",
+    "label": "Title 2. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Board members, terms, removals, appeals, zoning commission, annual report, funding",
+    "first": 225,
+    "last": 246,
+    "sections": 22
+   },
+   {
+    "key": "3",
+    "file": "03-sales-tax-and-contracts.md",
+    "label": "Title 3. Sales tax and contracts",
+    "name": "Sales tax and contracts",
+    "about": "Sales tax rate, collection, exemptions, refunds, delinquencies, insurance, purchases",
+    "first": 252,
+    "last": 296,
+    "sections": 45
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-sales.md",
+    "label": "Title 4. Business licenses and sales",
+    "name": "Business licenses and sales",
+    "about": "Bottle clubs, sale hours, garage sales, solicitors, shooting galleries, operator licenses",
+    "first": 305,
+    "last": 338,
+    "sections": 34
+   },
+   {
+    "key": "5",
+    "file": "05-nuisances-and-junk.md",
+    "label": "Title 5. Nuisances and junk",
+    "name": "Nuisances and junk",
+    "about": "Mowing, junk property, sidewalk upkeep, open burning, vehicle impounds, appeals",
+    "first": 346,
+    "last": 382,
+    "sections": 37
+   },
+   {
+    "key": "6",
+    "file": "06-public-safety-and-offenses-1.md",
+    "label": "Title 6. Public safety and offenses (part 1 of 2)",
+    "name": "Public safety and offenses",
+    "about": "Animals at large, pound, dangerous snakes, loitering, disorderly conduct, tobacco offenses",
+    "part": 1,
+    "parts": 2,
+    "first": 392,
+    "last": 461,
+    "sections": 70
+   },
+   {
+    "key": "6",
+    "file": "06-public-safety-and-offenses-2.md",
+    "label": "Title 6. Public safety and offenses (part 2 of 2)",
+    "name": "Public safety and offenses",
+    "about": "Resisting officers, false alarms, curfew, fireworks, explosives, fair housing rules",
+    "part": 2,
+    "parts": 2,
+    "first": 462,
+    "last": 486,
+    "sections": 25
+   },
+   {
+    "key": "7",
+    "file": "07-traffic-and-parking-rules.md",
+    "label": "Title 7. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Speed limits, truck traffic, seat belts, parking, vehicle weight, impounds",
+    "first": 492,
+    "last": 562,
+    "sections": 71
+   },
+   {
+    "key": "8",
+    "file": "08-streets-cemetery-and-airport.md",
+    "label": "Title 8. Streets, cemetery and airport",
+    "name": "Streets, cemetery and airport",
+    "about": "Sidewalk upkeep, excavations, vendors, cemetery fees and lots, airport zoning, appeals",
+    "first": 567,
+    "last": 599,
+    "sections": 33
+   },
+   {
+    "key": "9",
+    "file": "09-water-sewer-and-garbage.md",
+    "label": "Title 9. Water, sewer and garbage",
+    "name": "Water, sewer and garbage",
+    "about": "Utility applications, deposits, bills, shutoffs, sewer connections, rates, garbage containers",
+    "first": 605,
+    "last": 672,
+    "sections": 67
+   },
+   {
+    "key": "10",
+    "file": "10-building-codes-and-permits.md",
+    "label": "Title 10. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building permits, contractor registration, fire limits, dangerous buildings, house numbers",
+    "first": 677,
+    "last": 700,
+    "sections": 22
+   },
+   {
+    "key": "11",
+    "file": "11-mobile-homes-and-trailer-parks.md",
+    "label": "Title 11. Mobile homes and trailer parks",
+    "name": "Mobile homes and trailer parks",
+    "about": "Manufactured home placement, installation, RV limits, park licenses, inspections",
+    "first": 705,
+    "last": 728,
+    "sections": 24
+   },
+   {
+    "key": "12",
+    "file": "12-zoning.md",
+    "label": "Title 12. Zoning",
+    "name": "Zoning",
+    "about": "Zoning districts, accessory uses, variances, nonconforming uses, rezoning, official map",
+    "first": 732,
+    "last": 748,
+    "sections": 17
+   },
+   {
+    "key": "13",
+    "file": "13-floodplain-rules.md",
+    "label": "Title 13. Floodplain rules",
+    "name": "Floodplain rules",
+    "about": "Floodplain permits, administrator, flood hazard areas, development standards, penalties",
+    "first": 750,
+    "last": 763,
+    "sections": 13
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months need a $3.00 yearly license from the City Clerk, with proof of rabies vaccination. Service dogs are exempt. Dogs must be in a secure pen or fenced area.",
+    "sections": [
+     419,
+     404
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "§ 6-2A-1",
+      "file": "06-public-safety-and-offenses-1.md"
+     },
+     {
+      "n": 404,
+      "name": "§ 6-2-5",
+      "file": "06-public-safety-and-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens and similar fowl may be kept citywide if the enclosure sits at least 50 feet from any dwelling and meets health rules. Swine are barred except school FFA or 4-H projects.",
+    "sections": [
+     409
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "(a) Housing requirements",
+      "file": "06-public-safety-and-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or grass over 12 inches tall count as a public nuisance. After notice, the city may mow or clean the lot and charge the owner, possibly as a lien.",
+    "sections": [
+     359
+    ],
+    "cites": [
+     {
+      "n": 359,
+      "name": "§ 5-1A-6",
+      "file": "05-nuisances-and-junk.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in public places until 6 a.m.: 11 p.m. if 15 or younger, midnight Sunday to Thursday for older minors, 1 a.m. Saturday and Sunday. Accompanying parents exempt.",
+    "sections": [
+     471
+    ],
+    "cites": [
+     {
+      "n": 471,
+      "name": "§ 6-4-1",
+      "file": "06-public-safety-and-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked, inoperable or dismantled vehicles may not sit in the open over 168 hours, unless fully enclosed or in lawful zoned storage. Posted notice gives 168 hours to remove.",
+    "sections": [
+     370,
+     372
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 5-4-2",
+      "file": "05-nuisances-and-junk.md"
+     },
+     {
+      "n": 372,
+      "name": "§ 5-4-4",
+      "file": "05-nuisances-and-junk.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Solid waste may not pile up on any lot so as to smell or endanger neighbors' health; that is a nuisance. Container rules shown apply only to mobile home and RV parks.",
+    "sections": [
+     664,
+     722
+    ],
+    "cites": [
+     {
+      "n": 664,
+      "name": "§ 9-5-4",
+      "file": "09-water-sewer-and-garbage.md"
+     },
+     {
+      "n": 722,
+      "name": "§ 11-4-3",
+      "file": "11-mobile-homes-and-trailer-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning grass, weeds, leaves and debris is banned inside city limits. Burning trash or grass inside the cemeteries is also barred.",
+    "sections": [
+     368,
+     583
+    ],
+    "cites": [
+     {
+      "n": 368,
+      "name": "§ 5-3-1",
+      "file": "05-nuisances-and-junk.md"
+     },
+     {
+      "n": 583,
+      "name": "§ 8-3-5",
+      "file": "08-streets-cemetery-and-airport.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Within city limits, no one may sell, set off or ignite firecrackers of any size, or listed fireworks such as skyrockets, roman candles and cannons.",
+    "sections": [
+     473
+    ],
+    "cites": [
+     {
+      "n": 473,
+      "name": "§ 6-5-1",
+      "file": "06-public-safety-and-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs and travel trailers are allowed in city limits only for sale or storage. Occupancy is limited to 14 days outside a park. Street parking is limited to 24 hours for loading.",
+    "sections": [
+     713
+    ],
+    "cites": [
+     {
+      "n": 713,
+      "name": "§ 11-2-3",
+      "file": "11-mobile-homes-and-trailer-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs may not be driven on city streets. Golf carts, UTVs and similar vehicles may use streets only by licensed drivers 16 or older, in daylight, with limited exceptions.",
+    "sections": [
+     560,
+     559
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 7-10-3",
+      "file": "07-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 559,
+      "name": "§ 7-10-2",
+      "file": "07-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Each garage sale needs a City Clerk permit listing its days. Limit: three days a week, one sale per quarter, except charitable or nonprofit groups. Covers only non-business property.",
+    "sections": [
+     325
+    ],
+    "cites": [
+     {
+      "n": 325,
+      "name": "§ 4-5-1",
+      "file": "04-business-licenses-and-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home occupation is allowed in a residence if only household members work there, with no sign or window display. Renting rooms is allowed without signs.",
+    "sections": [
+     737
+    ],
+    "cites": [
+     {
+      "n": 737,
+      "name": "(a) Residential accessory uses",
+      "file": "12-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breeds are named. A dangerous dog severely injured someone unprovoked, or was warned as potentially dangerous and then attacked. Keeping one, or any dog that has bitten, is unlawful.",
+    "sections": [
+     413,
+     401
+    ],
+    "cites": [
+     {
+      "n": 413,
+      "name": "§ 6-2-11",
+      "file": "06-public-safety-and-offenses-1.md"
+     },
+     {
+      "n": 401,
+      "name": "§ 6-2-2",
+      "file": "06-public-safety-and-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A separate City Clerk building permit is needed to erect, enlarge, repair, move, alter or demolish any building or structure. Downtown District demolition or exterior changes also need a permit.",
+    "sections": [
+     678,
+     699
+    ],
+    "cites": [
+     {
+      "n": 678,
+      "name": "§ 10-1-2",
+      "file": "10-building-codes-and-permits.md"
+     },
+     {
+      "n": 699,
+      "name": "§ 10-4-2",
+      "file": "10-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation can bring up to 30 days in jail, a fine up to $750, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     167
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "§ 1-4-1",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Board may demolish dilapidated buildings after 10 days' notice and a hearing. Dilapidated includes hazardous, unfit, or boarded and secured for over 18 months.",
+    "sections": [
+     692,
+     691
+    ],
+    "cites": [
+     {
+      "n": 692,
+      "name": "§ 10-3-2",
+      "file": "10-building-codes-and-permits.md"
+     },
+     {
+      "n": 691,
+      "name": "§ 10-3-1",
+      "file": "10-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers, solicitors and peddlers of goods or unsolicited services owe an occupation tax set by the Board. Scouts and local schools are excluded.",
+    "sections": [
+     320
+    ],
+    "cites": [
+     {
+      "n": 320,
+      "name": "§ 4-3-1",
+      "file": "04-business-licenses-and-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or profane noise that disturbs a lawful gathering is unlawful. Pool halls and similar parlors may not allow loud music or noise. No general noise limit is shown.",
+    "sections": [
+     444,
+     319
+    ],
+    "cites": [
+     {
+      "n": 444,
+      "name": "§ 6-3B-1",
+      "file": "06-public-safety-and-offenses-1.md"
+     },
+     {
+      "n": 319,
+      "name": "(a) Prohibitions",
+      "file": "04-business-licenses-and-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must keep the sidewalk next to their property from becoming a hazard to pedestrians. These sections do not say who clears snow or how soon.",
+    "sections": [
+     569
+    ],
+    "cites": [
+     {
+      "n": 569,
+      "name": "§ 8-1-3",
+      "file": "08-streets-cemetery-and-airport.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "sheds",
+   "pools",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Flood hazard maps: the Greer County FIRM and the FEMA flood study adopted by reference (§ 13-1-8).",
+   "Oklahoma Alcoholic Beverage Control Act, adopted for alcohol licensing rules (§ 4-1-1)."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 4,
+   "noise": 3,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 35,
+   "traffic": 62,
+   "streets-and-sidewalks": 22,
+   "building-and-permits": 37,
+   "zoning": 62,
+   "housing-and-rentals": 36,
+   "nuisances": 40,
+   "home-business": 1,
+   "business-licenses": 38,
+   "alcohol-and-tobacco": 21,
+   "fire-and-fireworks": 12,
+   "signs": 4,
+   "utilities": 76,
+   "taxes-and-fees": 71,
+   "parks-and-public-property": 32,
+   "public-offenses": 54,
+   "health": 18,
+   "emergencies": 26,
+   "enforcement": 88,
+   "government": 169
+  }
+ }
+}

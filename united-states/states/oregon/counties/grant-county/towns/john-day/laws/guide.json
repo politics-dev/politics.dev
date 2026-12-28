@@ -1,0 +1,499 @@
+{
+ "us-or-john-day/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 392,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter title, boundaries, council and mayor, meetings, vacancies, compensation, debt, repeal",
+    "first": 5,
+    "last": 80,
+    "sections": 49
+   },
+   {
+    "key": "1",
+    "file": "01-general-city-provisions-1.md",
+    "label": "Title 1. General city provisions (part 1 of 2)",
+    "name": "General city provisions",
+    "about": "Initiative and referendum, local improvement assessments, council rules, charter amendments, attorney fees",
+    "part": 1,
+    "parts": 2,
+    "first": 97,
+    "last": 159,
+    "sections": 61
+   },
+   {
+    "key": "1",
+    "file": "01-general-city-provisions-2.md",
+    "label": "Title 1. General city provisions (part 2 of 2)",
+    "name": "General city provisions",
+    "about": "Public contracting, bid bonds, protests, public records requests, criminal record checks",
+    "part": 2,
+    "parts": 2,
+    "first": 160,
+    "last": 172,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-agencies.md",
+    "label": "Title 2. Boards and agencies",
+    "name": "Boards and agencies",
+    "about": "Commission and budget committee, urban renewal plan, emergency communications, 9-1-1 plan",
+    "first": 178,
+    "last": 196,
+    "sections": 18
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-marijuana.md",
+    "label": "Title 3. Business licenses and marijuana",
+    "name": "Business licenses and marijuana",
+    "about": "License fees, medical exams, liens, appeals, marijuana permits, security systems, nuisances",
+    "first": 204,
+    "last": 253,
+    "sections": 47
+   },
+   {
+    "key": "4",
+    "file": "04-building-code-and-flood-areas.md",
+    "label": "Title 4. Building code and flood areas",
+    "name": "Building code and flood areas",
+    "about": "Building code, electrical and plumbing rules, flood permits, address numbers, sidewalk construction",
+    "first": 258,
+    "last": 285,
+    "sections": 16
+   },
+   {
+    "key": "7",
+    "file": "07-public-works-and-utilities-1.md",
+    "label": "Title 7. Public works and utilities (part 1 of 2)",
+    "name": "Public works and utilities",
+    "about": "Sidewalk liens, water shutoffs, service connections, hydrants, sewer connections, sewer rates",
+    "part": 1,
+    "parts": 2,
+    "first": 286,
+    "last": 327,
+    "sections": 42
+   },
+   {
+    "key": "7",
+    "file": "07-public-works-and-utilities-2.md",
+    "label": "Title 7. Public works and utilities (part 2 of 2)",
+    "name": "Public works and utilities",
+    "about": "Water system duties, development charges, delinquent charges, appeals, campsite removal, fines",
+    "part": 2,
+    "parts": 2,
+    "first": 328,
+    "last": 359,
+    "sections": 27
+   },
+   {
+    "key": "8",
+    "file": "08-property-maintenance-and-nuisances.md",
+    "label": "Title 8. Property maintenance and nuisances",
+    "name": "Property maintenance and nuisances",
+    "about": "Junk, derelict structures, exterior upkeep, abatement costs, solid waste franchise, noise rules",
+    "first": 360,
+    "last": 396,
+    "sections": 37
+   },
+   {
+    "key": "9",
+    "file": "09-fire-prevention-code.md",
+    "label": "Title 9. Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Fire code adoption, fire prevention bureau, explosives storage limits, fire permits, appeals",
+    "first": 400,
+    "last": 407,
+    "sections": 8
+   },
+   {
+    "key": "10",
+    "file": "10-crimes-and-public-order.md",
+    "label": "Title 10. Crimes and public order",
+    "name": "Crimes and public order",
+    "about": "Assault, disorderly conduct, theft, trespass, liquor, vagrancy, children in vehicles",
+    "first": 413,
+    "last": 440,
+    "sections": 27
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking.md",
+    "label": "Title 11. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Motor vehicle laws, parking, buses and taxis, impoundment, unclaimed sales, all-terrain vehicles",
+    "first": 448,
+    "last": 495,
+    "sections": 47
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or raucous noise is banned, judged by time, duration and nearby sleeping places. Building work is limited to weekdays 7 a.m. to 7 p.m., except emergencies.",
+    "sections": [
+     391,
+     392
+    ],
+    "cites": [
+     {
+      "n": 391,
+      "name": "§ 8-4-3",
+      "file": "08-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 392,
+      "name": "§ 8-4-4",
+      "file": "08-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting property owners must clear snow and ice from the sidewalk within six daylight hours in commercial areas, or one day elsewhere, at their own cost. The city may do it and charge 20 percent extra.",
+    "sections": [
+     292,
+     294
+    ],
+    "cites": [
+     {
+      "n": 292,
+      "name": "B. Duty to Perform Sidewalk Maintenance",
+      "file": "07-public-works-and-utilities-1.md"
+     },
+     {
+      "n": 294,
+      "name": "D. Failure to Perform Maintenance",
+      "file": "07-public-works-and-utilities-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Cans and carts must sit within three feet of the curb, clear of sidewalks, bike lanes and vehicles, and be set out no more than 24 hours before or after pickup.",
+    "sections": [
+     382
+    ],
+    "cites": [
+     {
+      "n": 382,
+      "name": "§ 8-3-7",
+      "file": "08-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in streets, parks, alleys or businesses 10 p.m. to 5 a.m., or midnight to 5 a.m. Friday and Saturday nights, unless with an adult 21+.",
+    "sections": [
+     437
+    ],
+    "cites": [
+     {
+      "n": 437,
+      "name": "Chapter 2 minors",
+      "file": "10-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $500, up to six months jail, or both. Noise violations: up to $500 each, and each day counts separately.",
+    "sections": [
+     105,
+     396
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "§ 1-4-1",
+      "file": "01-general-city-provisions-1.md"
+     },
+     {
+      "n": 396,
+      "name": "§ 8-4-8",
+      "file": "08-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "On city property, camping is banned 8 a.m. to 7 p.m. and camp facilities may not exceed 50 square feet. Occupying a vehicle for habitation counts as camping.",
+    "sections": [
+     350,
+     349
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 7-9-2",
+      "file": "07-public-works-and-utilities-2.md"
+     },
+     {
+      "n": 349,
+      "name": "§ 7-9-1",
+      "file": "07-public-works-and-utilities-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk may not be kept outdoors on any premises, except neglected or derelict vehicles at licensed wrecking or repair businesses.",
+    "sections": [
+     363
+    ],
+    "cites": [
+     {
+      "n": 363,
+      "name": "B. Keeping Junk Prohibited",
+      "file": "08-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A hosting platform may collect booking fees only for short-term rentals registered with the city and holding a certificate of authority when occupied. Stays are under 30 days.",
+    "sections": [
+     228,
+     227
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 3-7-4",
+      "file": "03-business-licenses-and-marijuana.md"
+     },
+     {
+      "n": 227,
+      "name": "§ 3-7-1",
+      "file": "03-business-licenses-and-marijuana.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Each person doing business in town must hold a $30 yearly city license. Babysitting, foster care, nonprofessional lawn care and janitorial work, and craft classes are exempt.",
+    "sections": [
+     208,
+     207
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "§ 3-1-5",
+      "file": "03-business-licenses-and-marijuana.md"
+     },
+     {
+      "n": 207,
+      "name": "§ 3-1-4",
+      "file": "03-business-licenses-and-marijuana.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds, fences and other accessory structures must stay in good repair and structurally sound.",
+    "sections": [
+     364
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 8-2-5",
+      "file": "08-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "City pool grounds, Gleason Park and its parking are closed 10 p.m. to 6 a.m. unless the Council approves use.",
+    "sections": [
+     296
+    ],
+    "cites": [
+     {
+      "n": 296,
+      "name": "Chapter 3 city parks and property",
+      "file": "07-public-works-and-utilities-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs may use city streets under state conditions (ORS 821.200), but not on US 395 or US 26 in town, except to cross. Golf carts are not addressed in the text shown.",
+    "sections": [
+     492
+    ],
+    "cites": [
+     {
+      "n": 492,
+      "name": "§ 11-6-3",
+      "file": "11-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Park parallel to the curb, wheels within 12 inches. Using a street for storage over 15 hours is banned. Boat and trailer rules are cut off in the text shown.",
+    "sections": [
+     474
+    ],
+    "cites": [
+     {
+      "n": 474,
+      "name": "Chapter 2 stopping, standing or parking",
+      "file": "11-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, rubbish, rubber, cloth or other things is a public nuisance if the burning or its smoke creates offensive odor.",
+    "sections": [
+     369
+    ],
+    "cites": [
+     {
+      "n": 369,
+      "name": "§ 8-2-8",
+      "file": "08-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A vacant building in unsecured, derelict or dangerous condition that attracts minors or trespassers is an abandoned structure. Any condition threatening public safety is a public nuisance.",
+    "sections": [
+     360,
+     369
+    ],
+    "cites": [
+     {
+      "n": 360,
+      "name": "§ 8-2-2",
+      "file": "08-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 8-2-8",
+      "file": "08-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a permit to connect to the sewer?",
+    "a": "Any connection to or opening into a public sewer needs a written permit from the maintenance superintendent.",
+    "sections": [
+     319
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 7-5-4",
+      "file": "07-public-works-and-utilities-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard and garage sales are exempt from the city business license requirement.",
+    "sections": [
+     207
+    ],
+    "cites": [
+     {
+      "n": 207,
+      "name": "§ 3-1-4",
+      "file": "03-business-licenses-and-marijuana.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door selling is not named in the text shown. Each person doing business in town needs a $30 yearly license, unless exempt.",
+    "sections": [
+     208,
+     207
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "§ 3-1-5",
+      "file": "03-business-licenses-and-marijuana.md"
+     },
+     {
+      "n": 207,
+      "name": "§ 3-1-4",
+      "file": "03-business-licenses-and-marijuana.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "smoking"
+  ],
+  "missing": [
+   "The Uniform Fire Code, for fire and explosive storage limits (adopted in § 9-1-4).",
+   "The Building and Plumbing Code, for building sewer construction (referred to in § 7-5-4).",
+   "Oregon motor vehicle laws, for traffic and parking (adopted in § 11-1-1)."
+  ],
+  "topics": {
+   "yards-and-weeds": 1,
+   "noise": 8,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 20,
+   "traffic": 31,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 7,
+   "zoning": 19,
+   "housing-and-rentals": 5,
+   "nuisances": 23,
+   "home-business": 1,
+   "business-licenses": 23,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 9,
+   "signs": 3,
+   "utilities": 43,
+   "taxes-and-fees": 53,
+   "parks-and-public-property": 7,
+   "public-offenses": 40,
+   "health": 15,
+   "emergencies": 16,
+   "enforcement": 49,
+   "government": 121
+  }
+ }
+}

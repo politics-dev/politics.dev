@@ -1,0 +1,576 @@
+{
+ "us-tn-jackson/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 832,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "Charter act, council powers, city court, taxes, civil service commission",
+    "part": 1,
+    "parts": 2,
+    "first": 7,
+    "last": 130,
+    "sections": 98
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Contested cases, criminal prosecutions, tract descriptions, severability, records",
+    "part": 2,
+    "parts": 2,
+    "first": 131,
+    "last": 181,
+    "sections": 47
+   },
+   {
+    "key": "1",
+    "file": "01.md",
+    "label": "Chapter 1",
+    "name": "",
+    "about": "Definitions, council meetings, council districts, ethics code, ethics complaints",
+    "first": 189,
+    "last": 210,
+    "sections": 22
+   },
+   {
+    "key": "2",
+    "file": "02.md",
+    "label": "Chapter 2",
+    "name": "",
+    "about": "Board membership, tree trimming and topping, blight certification, redevelopment fund",
+    "first": 220,
+    "last": 281,
+    "sections": 61
+   },
+   {
+    "key": "3",
+    "file": "03-municipal-court.md",
+    "label": "Chapter 3. Municipal court",
+    "name": "Municipal court",
+    "about": "City judge, court clerk, docket, fines and costs, warrants, appeals",
+    "first": 286,
+    "last": 312,
+    "sections": 27
+   },
+   {
+    "key": "4",
+    "file": "04-employee-pensions.md",
+    "label": "Chapter 4. Employee pensions",
+    "name": "Employee pensions",
+    "about": "Pension board, retirement benefits, Social Security coverage, employee rights, penalties",
+    "first": 317,
+    "last": 376,
+    "sections": 51
+   },
+   {
+    "key": "5",
+    "file": "05.md",
+    "label": "Chapter 5",
+    "name": "",
+    "about": "Depositories, business and property taxes, hotel tax, purchasing proposals",
+    "first": 378,
+    "last": 399,
+    "sections": 21
+   },
+   {
+    "key": "6",
+    "file": "06.md",
+    "label": "Chapter 6",
+    "name": "",
+    "about": "Appointment and authority, permit applications, employee permits, insurance bonds",
+    "first": 401,
+    "last": 404,
+    "sections": 4
+   },
+   {
+    "key": "7",
+    "file": "07-fire-prevention.md",
+    "label": "Chapter 7. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire safety plans, fireworks sales, smoke detectors, fire access areas",
+    "first": 412,
+    "last": 424,
+    "sections": 13
+   },
+   {
+    "key": "8",
+    "file": "08-liquor-and-beer.md",
+    "label": "Chapter 8. Liquor and beer",
+    "name": "Liquor and beer",
+    "about": "Wholesale and retail licenses, liquor store locations, beer permits, sale hours",
+    "first": 428,
+    "last": 473,
+    "sections": 46
+   },
+   {
+    "key": "9",
+    "file": "09.md",
+    "label": "Chapter 9",
+    "name": "",
+    "about": "Pawnbroker records and pledges, passenger vehicles for hire, machine rules",
+    "first": 478,
+    "last": 496,
+    "sections": 19
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Animal cruelty, abandonment, vaccination, vicious dogs, chickens, dog fighting, impoundment",
+    "first": 501,
+    "last": 535,
+    "sections": 34
+   },
+   {
+    "key": "11",
+    "file": "11-misdemeanors.md",
+    "label": "Chapter 11. Misdemeanors",
+    "name": "Misdemeanors",
+    "about": "Public intoxication, disorderly conduct, firearms, noise, posting ads, camping, penalties",
+    "first": 545,
+    "last": 590,
+    "sections": 36
+   },
+   {
+    "key": "12",
+    "file": "12-building-codes.md",
+    "label": "Chapter 12. Building codes",
+    "name": "Building codes",
+    "about": "Building and housing codes, plumbing, mechanical, vacant buildings, violation notices",
+    "first": 592,
+    "last": 643,
+    "sections": 47
+   },
+   {
+    "key": "13",
+    "file": "13-nuisances-and-parking.md",
+    "label": "Chapter 13. Nuisances and parking",
+    "name": "Nuisances and parking",
+    "about": "Stagnant water, weeds, overgrown lots, dead animals, vehicle storage, environmental court",
+    "first": 644,
+    "last": 665,
+    "sections": 22
+   },
+   {
+    "key": "14",
+    "file": "14-1.md",
+    "label": "Chapter 14 (part 1 of 2)",
+    "name": "",
+    "about": "Zoning districts, airport zone heights, sign rules, sign code appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 673,
+    "last": 712,
+    "sections": 40
+   },
+   {
+    "key": "14",
+    "file": "14-2.md",
+    "label": "Chapter 14 (part 2 of 2)",
+    "name": "",
+    "about": "Permits, exemptions, procedures, appeals, variances, penalties, board members",
+    "part": 2,
+    "parts": 2,
+    "first": 713,
+    "last": 734,
+    "sections": 22
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-vehicles.md",
+    "label": "Chapter 15. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Traffic rules, speed limits, stop signs, parking, vehicle licensing, abandoned cars",
+    "first": 748,
+    "last": 865,
+    "sections": 115
+   },
+   {
+    "key": "16",
+    "file": "16-streets-and-drainage.md",
+    "label": "Chapter 16. Streets and drainage",
+    "name": "Streets and drainage",
+    "about": "Street names, blocked streets, sidewalk maintenance, drainage ditches, excavation permits",
+    "first": 873,
+    "last": 894,
+    "sections": 22
+   },
+   {
+    "key": "17",
+    "file": "17-garbage-and-litter.md",
+    "label": "Chapter 17. Garbage and litter",
+    "name": "Garbage and litter",
+    "about": "Refuse collection, bulk waste pickup, municipal disposal fees, litter from vehicles",
+    "first": 902,
+    "last": 930,
+    "sections": 29
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer.md",
+    "label": "Chapter 18. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Utility rates, connections, sewer extensions, backflow devices, fluoridation",
+    "first": 935,
+    "last": 951,
+    "sections": 17
+   },
+   {
+    "key": "20",
+    "file": "20.md",
+    "label": "Chapter 20",
+    "name": "",
+    "about": "Airport runways and aircraft rules, park rules, campaign finance, conflicts of interest",
+    "first": 955,
+    "last": 996,
+    "sections": 39
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six hens on single-family lots with private yards. Apartments may not keep chickens. Hens only, no egg sales.",
+    "sections": [
+     520,
+     511
+    ],
+    "cites": [
+     {
+      "n": 520,
+      "name": "§ 10-211",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 511,
+      "name": "§ 10-202",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Homes get city refuse pickup twice a week. One- and two-family homes get 12 bulk or yard pickups a year in the monthly fee. Scavenging set-out waste is prohibited.",
+    "sections": [
+     904,
+     913,
+     912
+    ],
+    "cites": [
+     {
+      "n": 904,
+      "name": "§ 17-301",
+      "file": "17-garbage-and-litter.md"
+     },
+     {
+      "n": 913,
+      "name": "Chapter 4. residential special collections",
+      "file": "17-garbage-and-litter.md"
+     },
+     {
+      "n": 912,
+      "name": "§ 17-311",
+      "file": "17-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be used June 30 to July 5 and December 28 to January 2, 11 a.m. to 10 p.m., with extra hours until 12:30 a.m. on July 4 and December 31.",
+    "sections": [
+     416
+    ],
+    "cites": [
+     {
+      "n": 416,
+      "name": "§ 7-401",
+      "file": "07-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large on public streets or property. In city parks where dogs are allowed, they must stay on a leash no longer than five feet.",
+    "sections": [
+     501,
+     966
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 10-101",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 966,
+      "name": "§ 20-208",
+      "file": "20.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A city court can designate a dog vicious if the evidence shows it meets the definition. Owners must then pen it, muzzle it outside, and use a leash of four feet or less.",
+    "sections": [
+     522,
+     526
+    ],
+    "cites": [
+     {
+      "n": 522,
+      "name": "§ 10-302",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 526,
+      "name": "§ 10-306",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited. Keeping a dog that makes loud, disturbing noise is unlawful if you ignore an officer's warning for 24 hours.",
+    "sections": [
+     556,
+     502
+    ],
+    "cites": [
+     {
+      "n": 556,
+      "name": "§ 11-503",
+      "file": "11-misdemeanors.md"
+     },
+     {
+      "n": 502,
+      "name": "§ 10-103",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over six inches on property you own or control are unlawful. Undeveloped land is exempt, and leased or rented land counts as controlled.",
+    "sections": [
+     645
+    ],
+    "cites": [
+     {
+      "n": 645,
+      "name": "§ 13-103",
+      "file": "13-nuisances-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Barbed wire fences are unlawful along any street, square or public alley. Industrial areas may add barbed wire to chain link fences at least six feet above the sidewalk or street.",
+    "sections": [
+     570
+    ],
+    "cites": [
+     {
+      "n": 570,
+      "name": "§ 11-806",
+      "file": "11-misdemeanors.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On residential property, boats, campers, RVs and storage trailers need not sit on concrete or asphalt if they are operable and the area is kept free of weeds and debris.",
+    "sections": [
+     651
+    ],
+    "cites": [
+     {
+      "n": 651,
+      "name": "§ 13-204",
+      "file": "13-nuisances-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A wrecked, junked or abandoned vehicle may not stay parked or stored on public or private property for over five days. A home may keep no more than four operable vehicles outside for over five days.",
+    "sections": [
+     650,
+     651
+    ],
+    "cites": [
+     {
+      "n": 650,
+      "name": "Chapter 2. parking and storage of vehicles",
+      "file": "13-nuisances-and-parking.md"
+     },
+     {
+      "n": 651,
+      "name": "§ 13-204",
+      "file": "13-nuisances-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner of the property along a sidewalk must maintain it. If repairs are needed, the city notifies the owner by mail, and the owner has 20 days to arrange them.",
+    "sections": [
+     880,
+     882
+    ],
+    "cites": [
+     {
+      "n": 880,
+      "name": "§ 16-301",
+      "file": "16-streets-and-drainage.md"
+     },
+     {
+      "n": 882,
+      "name": "§ 16-303",
+      "file": "16-streets-and-drainage.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, transient vendors and solicitors, including charitable and subscription solicitors, must hold a valid peddler's or solicitor's permit and business license and show it on demand.",
+    "sections": [
+     479,
+     478
+    ],
+    "cites": [
+     {
+      "n": 479,
+      "name": "§ 9-106",
+      "file": "09.md"
+     },
+     {
+      "n": 478,
+      "name": "§ 9-101",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on public streets, sidewalks, alleys, parks or other public land is banned, except during a council-approved special event or a mayor's emergency declaration. A vehicle used for living can count as a campsite.",
+    "sections": [
+     574,
+     573
+    ],
+    "cites": [
+     {
+      "n": 574,
+      "name": "(2) No camping; exemptions",
+      "file": "11-misdemeanors.md"
+     },
+     {
+      "n": 573,
+      "name": "(1) Definitions",
+      "file": "11-misdemeanors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant commercial or industrial buildings need registration: $400 first, then doubling each year up to $6,400. Owners must keep them secured and display required signs.",
+    "sections": [
+     629,
+     632
+    ],
+    "cites": [
+     {
+      "n": 629,
+      "name": "§ 12-1306",
+      "file": "12-building-codes.md"
+     },
+     {
+      "n": 632,
+      "name": "§ 12-1309",
+      "file": "12-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Under the city charter, a violation of a city ordinance can carry a fine up to $50 plus court costs, and imprisonment up to 90 days (Charter Sec. 12(29)).",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 12",
+      "file": "00-front-matter-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "golf-carts",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "The building code, which sets construction and repair rules, is adopted by reference in § 12-201.",
+   "The fire code is adopted by reference in § 7-301.",
+   "The property maintenance code, covering upkeep of buildings and property, is adopted by reference in § 12-701."
+  ],
+  "topics": {
+   "pets-and-animals": 37,
+   "yards-and-weeds": 15,
+   "fences": 1,
+   "noise": 6,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 47,
+   "traffic": 102,
+   "streets-and-sidewalks": 43,
+   "building-and-permits": 59,
+   "zoning": 46,
+   "housing-and-rentals": 6,
+   "nuisances": 61,
+   "business-licenses": 51,
+   "alcohol-and-tobacco": 47,
+   "fire-and-fireworks": 15,
+   "signs": 26,
+   "utilities": 45,
+   "taxes-and-fees": 77,
+   "parks-and-public-property": 32,
+   "public-offenses": 58,
+   "health": 31,
+   "emergencies": 3,
+   "enforcement": 104,
+   "government": 314
+  }
+ }
+}

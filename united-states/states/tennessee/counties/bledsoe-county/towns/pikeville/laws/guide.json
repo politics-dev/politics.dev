@@ -1,0 +1,378 @@
+{
+ "us-tn-pikeville/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 121,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinances under the town charter",
+    "first": 3,
+    "last": 18,
+    "sections": 12
+   },
+   {
+    "key": "4",
+    "file": "04-sick-leave.md",
+    "label": "Chapter 4. Sick leave",
+    "name": "Sick leave",
+    "about": "Sick leave eligibility, accrual rates, benefit limits",
+    "first": 19,
+    "last": 31,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-arrests-and-summonses.md",
+    "label": "Chapter 6. Arrests and summonses",
+    "name": "Arrests and summonses",
+    "about": "Summonses for sanitation, litter, animal control, police department records",
+    "first": 32,
+    "last": 38,
+    "sections": 6
+   },
+   {
+    "key": "8",
+    "file": "08-1.md",
+    "label": "Chapter 8 (part 1 of 2)",
+    "name": "",
+    "about": "Beer permit revocation or suspension, civil penalties, state statutes",
+    "part": 1,
+    "parts": 2,
+    "first": 41,
+    "last": 58,
+    "sections": 15
+   },
+   {
+    "key": "8",
+    "file": "08-2.md",
+    "label": "Chapter 8 (part 2 of 2)",
+    "name": "",
+    "about": "Impersonating officers, false emergency alarms",
+    "part": 2,
+    "parts": 2,
+    "first": 59,
+    "last": 77,
+    "sections": 16
+   },
+   {
+    "key": "14",
+    "file": "14-development-permits.md",
+    "label": "Chapter 14. Development permits",
+    "name": "Development permits",
+    "about": "Ordinance administrator, development permit procedures, definitions",
+    "first": 78,
+    "last": 88,
+    "sections": 10
+   },
+   {
+    "key": "15",
+    "file": "15-financial-responsibility-rules.md",
+    "label": "Chapter 15. Financial responsibility rules",
+    "name": "Financial responsibility rules",
+    "about": "Compliance with state financial responsibility law",
+    "first": 89,
+    "last": 103,
+    "sections": 13
+   },
+   {
+    "key": "17",
+    "file": "17-commercial-service-rules.md",
+    "label": "Chapter 17. Commercial service rules",
+    "name": "Commercial service rules",
+    "about": "Service availability, service requirements, applications, prohibited connections",
+    "first": 104,
+    "last": 111,
+    "sections": 7
+   },
+   {
+    "key": "18",
+    "file": "18-septic-and-grinder-pump-systems.md",
+    "label": "Chapter 18. Septic and grinder pump systems",
+    "name": "Septic and grinder pump systems",
+    "about": "Enforcement response, correction of violations, required devices",
+    "first": 112,
+    "last": 122,
+    "sections": 10
+   },
+   {
+    "key": "19",
+    "file": "19-gas-service-termination.md",
+    "label": "Chapter 19. Gas service termination",
+    "name": "Gas service termination",
+    "about": "Grounds to end or refuse gas service, nonpayment, violations",
+    "first": 123,
+    "last": 123,
+    "sections": 1
+   },
+   {
+    "key": "20",
+    "file": "20-workplace-safety-program.md",
+    "label": "Chapter 20. Workplace safety program",
+    "name": "Workplace safety program",
+    "about": "Employee rights, inspections, recordkeeping, penalties, accident reporting, training",
+    "first": 126,
+    "last": 148,
+    "sections": 20
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog must be vaccinated against rabies and registered under state law, and wear a tag. A dog may not be allowed to run at large in town (§ 10-201 to 10-203).",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may not run at large. Pens must stay clean, with adequate food, water and shelter. Keeping them within 1,000 feet of a residence, business or public street is restricted.",
+    "sections": [
+     52
+    ],
+    "cites": [
+     {
+      "n": 52,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog known to be vicious or dangerous must be securely confined or restrained. A vicious or infected dog running at large may be destroyed.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Brush must be kept separate from other refuse. Trunks over four inches across are not collected. Leaves and grass clippings go in plastic bags or disposable containers.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "Section",
+      "file": "15-financial-responsibility-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and tenants must cut grass and weeds periodically. Ignoring a city recorder order to cut vegetation grown over one foot tall is unlawful.",
+    "sections": [
+     71
+    ],
+    "cites": [
+     {
+      "n": 71,
+      "name": "Section",
+      "file": "08-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property next to a sidewalk must keep it clean. Right after snow or sleet, they must remove all accumulated snow and ice from it.",
+    "sections": [
+     98
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "Section",
+      "file": "15-financial-responsibility-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited. Loud radios, speakers and sound devices are restricted, especially from 11 P.M. to 7 A.M..",
+    "sections": [
+     58
+    ],
+    "cites": [
+     {
+      "n": 58,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Any vehicle parked on a town street must sit within 18 inches of the curb. No vehicle may stay on a public street over 72 consecutive hours without police chief approval.",
+    "sections": [
+     94
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "Section",
+      "file": "15-financial-responsibility-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, transient vendors and solicitors need a town permit with a nonrefundable $20 fee. Charitable solicitors pay no fee. Some people are exempt.",
+    "sections": [
+     47
+    ],
+    "cites": [
+     {
+      "n": 47,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A garage sale needs a permit from the town recorder, applied for at least three days ahead. Members of more than one household may share one permit.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A public officer can order owners of unfit structures to repair, remove or demolish them. The town can place a lien for its expenses (§ 13-205 to 13-208).",
+    "sections": [
+     72
+    ],
+    "cites": [
+     {
+      "n": 72,
+      "name": "Section",
+      "file": "08-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building work follows the town's adopted building code, and § 12-102 covers permits. Gas appliance and piping work needs a permit from the town recorder.",
+    "sections": [
+     64,
+     67
+    ],
+    "cites": [
+     {
+      "n": 64,
+      "name": "Section",
+      "file": "08-2.md"
+     },
+     {
+      "n": 67,
+      "name": "Section",
+      "file": "08-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of town ordinances go to the town judge, who imposes fines, penalties and costs. The court keeps a schedule of offenses and fines.",
+    "sections": [
+     12,
+     13
+    ],
+    "cites": [
+     {
+      "n": 12,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 13,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "junk-cars",
+   "sheds",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Standard Building Code, 1999 edition, is adopted by reference (§ 12-101), so its construction rules are not in these sections.",
+   "The gas code is adopted by reference (§ 12-401), so its installation rules are not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 4,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "trash-and-burning": 2,
+   "parking-and-vehicles": 6,
+   "traffic": 17,
+   "streets-and-sidewalks": 3,
+   "building-and-permits": 6,
+   "zoning": 6,
+   "housing-and-rentals": 2,
+   "nuisances": 7,
+   "home-business": 1,
+   "business-licenses": 7,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 5,
+   "utilities": 20,
+   "taxes-and-fees": 3,
+   "parks-and-public-property": 5,
+   "public-offenses": 9,
+   "health": 25,
+   "emergencies": 2,
+   "enforcement": 14,
+   "government": 40
+  }
+ }
+}

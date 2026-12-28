@@ -1,0 +1,554 @@
+{
+ "us-pa-eagles-mere-borough/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 350,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Chapter 1. General provisions",
+    "name": "General provisions",
+    "about": "Code adoption, amendments, severability, penalties, effective date",
+    "first": 4,
+    "last": 20,
+    "sections": 16
+   },
+   {
+    "key": "5",
+    "file": "05-independent-auditor.md",
+    "label": "Chapter 5. Independent auditor",
+    "name": "Independent auditor",
+    "about": "Yearly appointment of independent auditor, qualifications, compensation, powers",
+    "first": 22,
+    "last": 27,
+    "sections": 6
+   },
+   {
+    "key": "9",
+    "file": "09-emergency-management.md",
+    "label": "Chapter 9. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management plan, articles of incorporation, rights, statutory authority",
+    "first": 32,
+    "last": 35,
+    "sections": 4
+   },
+   {
+    "key": "17",
+    "file": "17.md",
+    "label": "Chapter 17",
+    "name": "",
+    "about": "Establishment, composition, terms, bylaws, budget, funds, artifacts and property",
+    "first": 37,
+    "last": 49,
+    "sections": 12
+   },
+   {
+    "key": "23",
+    "file": "23-investment-of-public-funds.md",
+    "label": "Chapter 23. Investment of public funds",
+    "name": "Investment of public funds",
+    "about": "Participation authorized, purchase of shares, custody of funds, official custodian",
+    "first": 52,
+    "last": 61,
+    "sections": 9
+   },
+   {
+    "key": "28",
+    "file": "28-open-records.md",
+    "label": "Chapter 28. Open records",
+    "name": "Open records",
+    "about": "Open records officer, Right-to-Know requests, public record access",
+    "first": 66,
+    "last": 67,
+    "sections": 2
+   },
+   {
+    "key": "32",
+    "file": "32-borough-officers.md",
+    "label": "Chapter 32. Borough officers",
+    "name": "Borough officers",
+    "about": "Secretary and treasurer offices held by one person",
+    "first": 70,
+    "last": 70,
+    "sections": 1
+   },
+   {
+    "key": "36",
+    "file": "36-shade-tree-commission.md",
+    "label": "Chapter 36. Shade tree commission",
+    "name": "Shade tree commission",
+    "about": "Commission creation, membership, appointments, tree selection, planting, violation notices",
+    "first": 72,
+    "last": 81,
+    "sections": 10
+   },
+   {
+    "key": "39",
+    "file": "39.md",
+    "label": "Chapter 39",
+    "name": "",
+    "about": "Background, intent, purpose, membership desire, authorization, effective date",
+    "first": 83,
+    "last": 88,
+    "sections": 6
+   },
+   {
+    "key": "45",
+    "file": "45-dog-control.md",
+    "label": "Chapter 45. Dog control",
+    "name": "Dog control",
+    "about": "Dogs running at large, impounding, detention fees, police authority",
+    "first": 91,
+    "last": 92,
+    "sections": 2
+   },
+   {
+    "key": "47",
+    "file": "47-contractor-registration.md",
+    "label": "Chapter 47. Contractor registration",
+    "name": "Contractor registration",
+    "about": "Building standards, contractor registration, fees, suspensions, appeals, penalties",
+    "first": 96,
+    "last": 109,
+    "sections": 13
+   },
+   {
+    "key": "48",
+    "file": "48-cable-television-franchise.md",
+    "label": "Chapter 48. Cable television franchise",
+    "name": "Cable television franchise",
+    "about": "Franchise terms, service area, rates, channel capacity, franchise fee, indemnification",
+    "first": 111,
+    "last": 134,
+    "sections": 24
+   },
+   {
+    "key": "51",
+    "file": "51.md",
+    "label": "Chapter 51",
+    "name": "",
+    "about": "Approval of procedures, fee schedule, collection procedures, additional actions",
+    "first": 136,
+    "last": 139,
+    "sections": 4
+   },
+   {
+    "key": "56",
+    "file": "56-firearm-discharge.md",
+    "label": "Chapter 56. Firearm discharge",
+    "name": "Firearm discharge",
+    "about": "Firearms discharge ban, safety zone, penalties",
+    "first": 142,
+    "last": 144,
+    "sections": 3
+   },
+   {
+    "key": "58",
+    "file": "58-floodplain-management.md",
+    "label": "Chapter 58. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain permits, variances, construction standards, manufactured homes, appeals",
+    "first": 146,
+    "last": 184,
+    "sections": 39
+   },
+   {
+    "key": "60",
+    "file": "60-claims-and-delinquent-taxes.md",
+    "label": "Chapter 60. Claims and delinquent taxes",
+    "name": "Claims and delinquent taxes",
+    "about": "Designated officer, claim payment limits, delinquent tax payments, penalties",
+    "first": 187,
+    "last": 191,
+    "sections": 5
+   },
+   {
+    "key": "67",
+    "file": "67-disorderly-conduct.md",
+    "label": "Chapter 67. Disorderly conduct",
+    "name": "Disorderly conduct",
+    "about": "Disturbing the peace, public nuisances, prohibited acts, penalties",
+    "first": 194,
+    "last": 201,
+    "sections": 7
+   },
+   {
+    "key": "70",
+    "file": "70-peddlers-and-solicitors.md",
+    "label": "Chapter 70. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Permits for peddling, hawking and soliciting, issuance, penalties",
+    "first": 203,
+    "last": 205,
+    "sections": 3
+   },
+   {
+    "key": "72",
+    "file": "72-street-use-licenses.md",
+    "label": "Chapter 72. Street use licenses",
+    "name": "Street use licenses",
+    "about": "Licenses, locations, pole attachments, bonds, insurance, compensation, transfers",
+    "first": 208,
+    "last": 222,
+    "sections": 15
+   },
+   {
+    "key": "74",
+    "file": "74-property-maintenance.md",
+    "label": "Chapter 74. Property maintenance",
+    "name": "Property maintenance",
+    "about": "Exterior property maintenance, code official duties, violations, penalties",
+    "first": 224,
+    "last": 229,
+    "sections": 6
+   },
+   {
+    "key": "79",
+    "file": "79-sewer-use-and-connections.md",
+    "label": "Chapter 79. Sewer use and connections",
+    "name": "Sewer use and connections",
+    "about": "Required sewer use, permits, inspections, maintenance, liens, septage disposal",
+    "first": 232,
+    "last": 252,
+    "sections": 21
+   },
+   {
+    "key": "83",
+    "file": "83-trash-and-garbage-collection.md",
+    "label": "Chapter 83. Trash and garbage collection",
+    "name": "Trash and garbage collection",
+    "about": "Collection frequency, can interference, burning waste, collection fees, hazardous waste",
+    "first": 254,
+    "last": 265,
+    "sections": 12
+   },
+   {
+    "key": "88",
+    "file": "88-addresses-roads-and-sidewalks.md",
+    "label": "Chapter 88. Addresses, roads and sidewalks",
+    "name": "Addresses, roads and sidewalks",
+    "about": "House numbers, road names, sidewalk construction, repairs, owner notices",
+    "first": 269,
+    "last": 291,
+    "sections": 22
+   },
+   {
+    "key": "96",
+    "file": "96-local-income-tax.md",
+    "label": "Chapter 96. Local income tax",
+    "name": "Local income tax",
+    "about": "Tax rate, gross income, returns, payment, refunds, board of appeal, liens",
+    "first": 294,
+    "last": 341,
+    "sections": 47
+   },
+   {
+    "key": "100",
+    "file": "100-traffic-and-parking.md",
+    "label": "Chapter 100. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, parking rules, towing and impounding, vehicle weight limits, penalties",
+    "first": 344,
+    "last": 379,
+    "sections": 33
+   },
+   {
+    "key": "105",
+    "file": "105-zoning.md",
+    "label": "Chapter 105. Zoning",
+    "name": "Zoning",
+    "about": "Zoning districts, signs, fencing, parking, wireless towers, driveways, steep slopes",
+    "first": 381,
+    "last": 408,
+    "sections": 28
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large or unattended, licensed or not. Unlicensed dogs can be held as strays. Registrations last one calendar year and renew by January 31.",
+    "sections": [
+     106,
+     91,
+     92
+    ],
+    "cites": [
+     {
+      "n": 106,
+      "name": "§ 47-10",
+      "file": "47-contractor-registration.md"
+     },
+     {
+      "n": 91,
+      "name": "§ 45-1",
+      "file": "45-dog-control.md"
+     },
+     {
+      "n": 92,
+      "name": "§ 45-3",
+      "file": "45-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes in watertight cans of 10 to 30 gallons with lids and locking lids or straps to keep out animals. Covered bins of up to two cans stay out of the street right-of-way.",
+    "sections": [
+     259
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 83-6",
+      "file": "83-trash-and-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "All lots must stay free of weeds or plant growth over 10 inches tall, except cultivated plants, gardens, trees, shrubs and wooded areas.",
+    "sections": [
+     226
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 74-2",
+      "file": "74-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise that disturbs others is unlawful. Yelling or horns from 11 p.m. to 7 a.m. are a public nuisance.",
+    "sections": [
+     199,
+     200
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "§ 67-5",
+      "file": "67-disorderly-conduct.md"
+     },
+     {
+      "n": 200,
+      "name": "§ 67-6",
+      "file": "67-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Licensed, operable RVs of 30 feet or less may park on the adjoining residential street up to 72 hours. Longer RVs only on a driveway or impervious pad.",
+    "sections": [
+     378,
+     377
+    ],
+    "cites": [
+     {
+      "n": 378,
+      "name": "§ 100-33",
+      "file": "100-traffic-and-parking.md"
+     },
+     {
+      "n": 377,
+      "name": "§ 100-32",
+      "file": "100-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash is prohibited. Paper, wood, brush, leaves and dry vegetative waste may be burned under the borough's rules.",
+    "sections": [
+     261
+    ],
+    "cites": [
+     {
+      "n": 261,
+      "name": "§ 83-8",
+      "file": "83-trash-and-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks set off between 11 p.m. and 7 a.m., or at any time or place that annoys others, are a public nuisance.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 67-6",
+      "file": "67-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "At street and driveway corners, nothing over 30 inches tall may block the clear sight triangle. Other fence height limits are not in the text reviewed.",
+    "sections": [
+     400
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 105-16",
+      "file": "105-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-1 districts, one-story sheds up to 120 sq ft, with no basement, 8 ft walls and 12 ft height, may use 8 ft side and 15 ft rear yards.",
+    "sections": [
+     405
+    ],
+    "cites": [
+     {
+      "n": 405,
+      "name": "§ 105-18",
+      "file": "105-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before erecting, adding to or altering any building. A new building with sewage facilities needs a sewage permit first.",
+    "sections": [
+     408,
+     242
+    ],
+    "cites": [
+     {
+      "n": 408,
+      "name": "§ 105-21",
+      "file": "105-zoning.md"
+     },
+     {
+      "n": 242,
+      "name": "§ 79-7",
+      "file": "79-sewer-use-and-connections.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In R-A districts, a professional office or artist or musician studio may operate in the practitioner's home or an accessory building, with at most one other person employed.",
+    "sections": [
+     390
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 105-8",
+      "file": "105-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A structure that is dilapidated, open, vacant or abandoned, or in danger of collapse, is a public nuisance. The Code Official can enforce the code, including by summary citation.",
+    "sections": [
+     225,
+     224
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 74-1",
+      "file": "74-property-maintenance.md"
+     },
+     {
+      "n": 224,
+      "name": "§ 74-1",
+      "file": "74-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fines vary by rule. Chapter 56 violations: up to $1,000, plus costs, and 30 days in jail. Speeding: $35, plus $2 per mile over 5 mph above the limit.",
+    "sections": [
+     144,
+     351
+    ],
+    "cites": [
+     {
+      "n": 144,
+      "name": "§ 56-3",
+      "file": "56-firearm-discharge.md"
+     },
+     {
+      "n": 351,
+      "name": "§ 100-8",
+      "file": "100-traffic-and-parking.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The zoning maps, which set district boundaries, are adopted by reference (§ 105-5) and are not in this code.",
+   "The Uniform Construction Code, the building standards, is adopted by reference (§ 47-1).",
+   "The Pennsylvania Sewage Facilities Act, for sewage permits and standards, is adopted by reference (§ 79-2)."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 9,
+   "noise": 3,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 21,
+   "traffic": 16,
+   "streets-and-sidewalks": 23,
+   "building-and-permits": 20,
+   "zoning": 36,
+   "housing-and-rentals": 6,
+   "nuisances": 7,
+   "business-licenses": 24,
+   "fire-and-fireworks": 1,
+   "signs": 3,
+   "utilities": 54,
+   "taxes-and-fees": 59,
+   "parks-and-public-property": 11,
+   "public-offenses": 9,
+   "health": 11,
+   "emergencies": 43,
+   "enforcement": 41,
+   "government": 94
+  }
+ }
+}

@@ -1,0 +1,569 @@
+{
+ "us-ok-carney-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 615,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, construction rules, definitions, severability, amendments, general penalty, fines",
+    "first": 19,
+    "last": 34,
+    "sections": 16
+   },
+   {
+    "key": "2",
+    "file": "02-town-government-and-records.md",
+    "label": "Chapter 2. Town government and records",
+    "name": "Town government and records",
+    "about": "Town board, meetings, commissions, officer bonds, ethics, clerk, open records requests",
+    "first": 46,
+    "last": 80,
+    "sections": 32
+   },
+   {
+    "key": "3",
+    "file": "03-occupation-tax-and-certificates.md",
+    "label": "Chapter 3. Occupation tax and certificates",
+    "name": "Occupation tax and certificates",
+    "about": "Occupation tax, annual reports, certificate applications, zoning and compliance certificates, sale hours",
+    "first": 82,
+    "last": 89,
+    "sections": 8
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Dog licensing, nuisance and dangerous dogs, impoundment, animal housing, rabies quarantine, pasturing",
+    "first": 97,
+    "last": 141,
+    "sections": 42
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-property-codes.md",
+    "label": "Chapter 5. Building and property codes",
+    "name": "Building and property codes",
+    "about": "Building and property maintenance codes, demolition and moving permits, electrical and mechanical inspections, manufactured homes",
+    "first": 150,
+    "last": 191,
+    "sections": 39
+   },
+   {
+    "key": "6",
+    "file": "06-business-licenses.md",
+    "label": "Chapter 6. Business licenses",
+    "name": "Business licenses",
+    "about": "Solicitor and coupon book licenses, fees, revocations, market manager, food assistance",
+    "first": 195,
+    "last": 224,
+    "sections": 29
+   },
+   {
+    "key": "7",
+    "file": "07-municipal-court.md",
+    "label": "Chapter 7. Municipal court",
+    "name": "Municipal court",
+    "about": "Judge qualifications, traffic bail bonds, bad check warrants, court costs, community service",
+    "first": 226,
+    "last": 242,
+    "sections": 17
+   },
+   {
+    "key": "8",
+    "file": "08-oil-and-gas-wells.md",
+    "label": "Chapter 8. Oil and gas wells",
+    "name": "Oil and gas wells",
+    "about": "Well drilling permits, bonds, insurance, inspections, surface casing, fencing, earthen dikes, revocation",
+    "first": 247,
+    "last": 263,
+    "sections": 17
+   },
+   {
+    "key": "9",
+    "file": "09-town-finances-and-sales-tax.md",
+    "label": "Chapter 9. Town finances and sales tax",
+    "name": "Town finances and sales tax",
+    "about": "Fee schedule, town funds, purchasing, surplus property sales, sales tax brackets, refunds",
+    "first": 275,
+    "last": 339,
+    "sections": 63
+   },
+   {
+    "key": "10",
+    "file": "10-nuisances-and-abandoned-vehicles.md",
+    "label": "Chapter 10. Nuisances and abandoned vehicles",
+    "name": "Nuisances and abandoned vehicles",
+    "about": "Nuisances, litter, abandoned vehicles, dilapidated buildings, boarding up, cost liens",
+    "first": 354,
+    "last": 409,
+    "sections": 49
+   },
+   {
+    "key": "11",
+    "file": "11-crimes-and-public-order.md",
+    "label": "Chapter 11. Crimes and public order",
+    "name": "Crimes and public order",
+    "about": "Loud noise, weapons, drugs, public intoxication, tobacco sales to minors, false alarms, vagrancy",
+    "first": 417,
+    "last": 455,
+    "sections": 36
+   },
+   {
+    "key": "12",
+    "file": "12-parks-and-recreation.md",
+    "label": "Chapter 12. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Recreation rules and fees, park hours, penalties",
+    "first": 457,
+    "last": 459,
+    "sections": 3
+   },
+   {
+    "key": "13",
+    "file": "13-zoning-and-planning-commission.md",
+    "label": "Chapter 13. Zoning and planning commission",
+    "name": "Zoning and planning commission",
+    "about": "Planning commission powers, zoning districts, conditional uses, zoning clearance permits, fees",
+    "first": 475,
+    "last": 541,
+    "sections": 65
+   },
+   {
+    "key": "14",
+    "file": "14-fire-and-police-departments.md",
+    "label": "Chapter 14. Fire and police departments",
+    "name": "Fire and police departments",
+    "about": "Fire code, fire department duties, outside services, police department, lost property",
+    "first": 549,
+    "last": 584,
+    "sections": 34
+   },
+   {
+    "key": "15",
+    "file": "15-streets-trees-and-sidewalks.md",
+    "label": "Chapter 15. Streets, trees and sidewalks",
+    "name": "Streets, trees and sidewalks",
+    "about": "Tree trimming, sidewalk upkeep, street obstructions, curb damage, address numbers, work permits",
+    "first": 587,
+    "last": 600,
+    "sections": 14
+   },
+   {
+    "key": "16",
+    "file": "16-traffic-and-parking-rules.md",
+    "label": "Chapter 16. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Stop and yield intersections, school zones, play streets, impoundment, hydrant parking",
+    "first": 608,
+    "last": 701,
+    "sections": 88
+   },
+   {
+    "key": "17",
+    "file": "17-water-sewer-and-utilities.md",
+    "label": "Chapter 17. Water, sewer and utilities",
+    "name": "Water, sewer and utilities",
+    "about": "Utility leases, nonpayment shutoffs, sewer connections, prohibited discharges, stormwater",
+    "first": 708,
+    "last": 772,
+    "sections": 63
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog over six months must be licensed yearly with the clerk-treasurer, with proof of vaccination. Owners must keep dogs restrained, not at large. Nonresident visitors up to 30 days are exempt.",
+    "sections": [
+     113,
+     107
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "§ 4-41",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 107,
+      "name": "§ 4-35",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash containers need tight lids and a 32-gallon maximum, unless from the contracted hauler. Bulky rubbish such as limbs must be tied in bundles of 50 pounds or less.",
+    "sections": [
+     765,
+     769
+    ],
+    "cites": [
+     {
+      "n": 765,
+      "name": "§ 17-112",
+      "file": "17-water-sewer-and-utilities.md"
+     },
+     {
+      "n": 769,
+      "name": "§ 17-115",
+      "file": "17-water-sewer-and-utilities.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves and small brush is allowed within town limits. Burning trash or refuse of any kind is unlawful. Controlled burns need the fire chief's prior written approval.",
+    "sections": [
+     770,
+     560
+    ],
+    "cites": [
+     {
+      "n": 770,
+      "name": "§ 17-116",
+      "file": "17-water-sewer-and-utilities.md"
+     },
+     {
+      "n": 560,
+      "name": "§ 14-54",
+      "file": "14-fire-and-police-departments.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise, music or words that disturb the town's peace are unlawful, including from vehicles or loudspeakers. Religious bodies may play chimes and bells.",
+    "sections": [
+     421
+    ],
+    "cites": [
+     {
+      "n": 421,
+      "name": "§ 11-5",
+      "file": "11-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must keep the sidewalk beside their property free of hazards. If an officer gives notice, they must clear it within 72 hours or commit an offense.",
+    "sections": [
+     591
+    ],
+    "cites": [
+     {
+      "n": 591,
+      "name": "§ 15-5",
+      "file": "15-streets-trees-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches count as weeds, except tended gardens, healthy trees, shrubs and farm crops. After ten days' notice, the town may cut them and charge owner costs.",
+    "sections": [
+     365,
+     368
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "§ 10-35",
+      "file": "10-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 368,
+      "name": "§ 10-38",
+      "file": "10-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 16 may not be in public places 10 p.m. to 5 a.m.; ages 16 to 18, midnight to 5 a.m. Exceptions include a parent's company, school or work trips.",
+    "sections": [
+     452,
+     453
+    ],
+    "cites": [
+     {
+      "n": 452,
+      "name": "§ 11-186",
+      "file": "11-crimes-and-public-order.md"
+     },
+     {
+      "n": 453,
+      "name": "§ 11-187",
+      "file": "11-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required to build, enlarge or extend a roofline, and lapses if work does not start within 60 days. Mobile and manufactured homes need one too.",
+    "sections": [
+     152,
+     183
+    ],
+    "cites": [
+     {
+      "n": 152,
+      "name": "§ 5-3",
+      "file": "05-building-and-property-codes.md"
+     },
+     {
+      "n": 183,
+      "name": "§ 5-179",
+      "file": "05-building-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages are permitted accessory buildings in R-1, but each needs its own approved application. Setbacks within town limits: 20 feet from frontage, 10 feet from other lines.",
+    "sections": [
+     182,
+     510
+    ],
+    "cites": [
+     {
+      "n": 182,
+      "name": "§ 5-178",
+      "file": "05-building-and-property-codes.md"
+     },
+     {
+      "n": 510,
+      "name": "§ 13-184",
+      "file": "13-zoning-and-planning-commission.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In R-1 and A-2 districts, home occupations are permitted. Home beauty shops need town board permission in both, and home barbershops in R-1.",
+    "sections": [
+     510,
+     508
+    ],
+    "cites": [
+     {
+      "n": 510,
+      "name": "§ 13-184",
+      "file": "13-zoning-and-planning-commission.md"
+     },
+     {
+      "n": 508,
+      "name": "§ 13-157",
+      "file": "13-zoning-and-planning-commission.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors, peddlers, itinerant vendors and coupon book sellers need a town license first. Public schools and religious or charitable groups are exempt.",
+    "sections": [
+     206,
+     208
+    ],
+    "cites": [
+     {
+      "n": 206,
+      "name": "§ 6-39",
+      "file": "06-business-licenses.md"
+     },
+     {
+      "n": 208,
+      "name": "§ 6-41",
+      "file": "06-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No vehicle or trailer may park on a street longer than 48 hours. Shorter posted parking limits still apply.",
+    "sections": [
+     646
+    ],
+    "cites": [
+     {
+      "n": 646,
+      "name": "§ 16-103",
+      "file": "16-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable or wrecked cars without an unexpired plate are abandoned, as are such cars left on any property for three months, unless stored under section 10-126.",
+    "sections": [
+     373
+    ],
+    "cites": [
+     {
+      "n": 373,
+      "name": "§ 10-71",
+      "file": "10-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in town except on dates and hours set by town board resolution. Approved local nonprofits may sell them June 15 to July 6, 10 a.m. to 10 p.m.",
+    "sections": [
+     561
+    ],
+    "cites": [
+     {
+      "n": 561,
+      "name": "§ 14-55",
+      "file": "14-fire-and-police-departments.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "A dangerous dog is one that severely injured someone without provocation, or was earlier found potentially dangerous and bites again. Owners need a secure enclosure, warning signs and $50,000 insurance.",
+    "sections": [
+     97,
+     125
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "§ 4-1",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 125,
+      "name": "§ 4-70",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned wherever state law bans it. Tobacco and vapor products are banned on all town property, indoors and out, including parks.",
+    "sections": [
+     407
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 10-272",
+      "file": "10-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Each day a violation continues is a separate offense. Maximum fines are $750 for most offenses, $200 for speeding or parking, and $800 for alcohol or drug offenses.",
+    "sections": [
+     33
+    ],
+    "cites": [
+     {
+      "n": 33,
+      "name": "§ 1-15",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building that is unsafe, dilapidated or a fire hazard is a nuisance. The mayor may give the owner or person in control written notice to abate it.",
+    "sections": [
+     360
+    ],
+    "cites": [
+     {
+      "n": 360,
+      "name": "§ 10-5",
+      "file": "10-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs may use town streets only for agricultural purposes, in daylight, by a licensed driver with a farm identification number. These sections cover ATVs, not golf carts.",
+    "sections": [
+     619
+    ],
+    "cites": [
+     {
+      "n": 619,
+      "name": "§ 16-8",
+      "file": "16-traffic-and-parking-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Building codes: the International Building Code and other construction codes are adopted by reference, § 5-31.",
+   "Property maintenance: the 2006 International Property Maintenance Code is adopted by reference, § 5-32.",
+   "Gas: the 2009 International Fuel Gas Code is adopted by reference, § 5-33."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 9,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 64,
+   "traffic": 48,
+   "streets-and-sidewalks": 25,
+   "building-and-permits": 50,
+   "zoning": 78,
+   "housing-and-rentals": 14,
+   "nuisances": 41,
+   "home-business": 1,
+   "business-licenses": 45,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 29,
+   "signs": 4,
+   "utilities": 68,
+   "taxes-and-fees": 72,
+   "parks-and-public-property": 4,
+   "public-offenses": 37,
+   "health": 23,
+   "emergencies": 11,
+   "enforcement": 97,
+   "government": 105
+  }
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "us-tn-jasper-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 108,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adoption procedures set by town charter",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-mayors-duties.md",
+    "label": "Chapter 1. Mayor's duties",
+    "name": "Mayor's duties",
+    "about": "Mayor as chief executive, board meetings, temporary appointments",
+    "first": 6,
+    "last": 36,
+    "sections": 25
+   },
+   {
+    "key": "8",
+    "file": "08-alcohol-permits.md",
+    "label": "Chapter 8. Alcohol permits",
+    "name": "Alcohol permits",
+    "about": "Hotel, caterer, special venue, events center, growler permits, personal conduct",
+    "first": 39,
+    "last": 61,
+    "sections": 19
+   },
+   {
+    "key": "12",
+    "file": "12-administrative-hearings.md",
+    "label": "Chapter 12. Administrative hearings",
+    "name": "Administrative hearings",
+    "about": "Hearing officer appointment, pre-hearing orders, appearances, training, citations",
+    "first": 62,
+    "last": 79,
+    "sections": 17
+   },
+   {
+    "key": "13",
+    "file": "13-weeds-and-dirty-lots-1.md",
+    "label": "Chapter 13. Weeds and dirty lots (part 1 of 3)",
+    "name": "Weeds and dirty lots",
+    "about": "Weeds and excessive vegetation, overgrown and dirty lots, yard requirements",
+    "part": 1,
+    "parts": 3,
+    "first": 80,
+    "last": 90,
+    "sections": 10
+   },
+   {
+    "key": "13",
+    "file": "13-weeds-and-dirty-lots-2.md",
+    "label": "Chapter 13. Weeds and dirty lots (part 2 of 3)",
+    "name": "Weeds and dirty lots",
+    "about": "Central business, general commercial, professional, and interchange districts",
+    "part": 2,
+    "parts": 3,
+    "first": 91,
+    "last": 97,
+    "sections": 7
+   },
+   {
+    "key": "13",
+    "file": "13-weeds-and-dirty-lots-3.md",
+    "label": "Chapter 13. Weeds and dirty lots (part 3 of 3)",
+    "name": "Weeds and dirty lots",
+    "about": "Campground regulations, site plans, surveyor certification",
+    "part": 3,
+    "parts": 3,
+    "first": 98,
+    "last": 115,
+    "sections": 14
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-1.md",
+    "label": "Chapter 18. Water and sewer (part 1 of 4)",
+    "name": "Water and sewer",
+    "about": "Monthly billing, combined water and sewer charges, service termination",
+    "part": 1,
+    "parts": 4,
+    "first": 116,
+    "last": 117,
+    "sections": 2
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-2.md",
+    "label": "Chapter 18. Water and sewer (part 2 of 4)",
+    "name": "Water and sewer",
+    "about": "Reconnection charges, customer service termination",
+    "part": 2,
+    "parts": 4,
+    "first": 118,
+    "last": 118,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-3.md",
+    "label": "Chapter 18. Water and sewer (part 3 of 4)",
+    "name": "Water and sewer",
+    "about": "Wastewater purpose, definitions, building sewers, discharge limits, pollutant control",
+    "part": 3,
+    "parts": 4,
+    "first": 119,
+    "last": 119,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-4.md",
+    "label": "Chapter 18. Water and sewer (part 4 of 4)",
+    "name": "Water and sewer",
+    "about": "Wastewater charges, fees, and travel expense rules",
+    "part": 4,
+    "parts": 4,
+    "first": 120,
+    "last": 131,
+    "sections": 10
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may not run loose on streets or unenclosed lots. They may not be kept within 1,000 feet of a home, business or public street. Pens stay clean.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "08-alcohol-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog and cat must be vaccinated against rabies and registered, and each dog must wear a tag. Dogs may not run at large within town limits.",
+    "sections": [
+     54
+    ],
+    "cites": [
+     {
+      "n": 54,
+      "name": "Section",
+      "file": "08-alcohol-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds must be cut. After written notice from the town, owners have ten days to cut growth over one foot before they can be cited.",
+    "sections": [
+     80
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "§ 13-104",
+      "file": "13-weeds-and-dirty-lots-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is banned. Loud music and yelling on streets are listed as examples, especially between 11 p.m. and 7 a.m..",
+    "sections": [
+     58
+    ],
+    "cites": [
+     {
+      "n": 58,
+      "name": "Section",
+      "file": "08-alcohol-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage, trash or waste may not be dumped on streets, alleys or public places. Collecting garbage from homes by anyone other than the town is prohibited.",
+    "sections": [
+     113
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "Section",
+      "file": "13-weeds-and-dirty-lots-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In R-1 zones, home offices and barber or tailor shops are allowed if one household member runs them, with no outside employees and a sign of two square feet or less.",
+    "sections": [
+     89
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "Section",
+      "file": "13-weeds-and-dirty-lots-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-1 zones, one accessory building (garage, workshop) may sit in the rear yard at least 10 feet from any lot line. Lots of five acres or more may have up to two.",
+    "sections": [
+     89
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "Section",
+      "file": "13-weeds-and-dirty-lots-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keeping a junk vehicle on private property is an offense unless it is fully enclosed in a building, out of view, or on land zoned for a wrecking or repair business.",
+    "sections": [
+     84
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "Section",
+      "file": "13-weeds-and-dirty-lots-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unfit building's owner can be ordered to repair, close or demolish it, based on repair cost against value. If the owner refuses, the town may act and place a lien.",
+    "sections": [
+     82
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "Section",
+      "file": "13-weeds-and-dirty-lots-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a town permit unless exempt. They may not enter premises posted with a Peddlers or Solicitors Prohibited sign.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "Section",
+      "file": "08-alcohol-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit bulls have extra rules: owners must give the city recorder photos and report removals, deaths, litters and moves within 10 days. Transfers to people in Jasper are restricted.",
+    "sections": [
+     55
+    ],
+    "cites": [
+     {
+      "n": 55,
+      "name": "Section",
+      "file": "08-alcohol-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Making fireworks in Jasper is banned. Storing, selling or using them is limited to types state law permits, and special displays need a permit. No set-off dates appear here.",
+    "sections": [
+     36
+    ],
+    "cites": [
+     {
+      "n": 36,
+      "name": "Section",
+      "file": "01-mayors-duties.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Traffic violations are capped at $50 each, or $100 for handicapped parking. Code violations are civil offenses, not crimes, and each day a violation continues counts as a separate offense.",
+    "sections": [
+     108,
+     131
+    ],
+    "cites": [
+     {
+      "n": 108,
+      "name": "Section",
+      "file": "13-weeds-and-dirty-lots-3.md"
+     },
+     {
+      "n": 131,
+      "name": "Travel reconciliation",
+      "file": "18-water-and-sewer-4.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The building code: the International Building Code, 2021 edition, governs construction, alteration and repair (§ 12-101).",
+   "The Tennessee Anti-Rabies Law, which sets the rabies vaccination and registration rules for dogs and cats (§ 10-201)."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 4,
+   "noise": 1,
+   "trash-and-burning": 1,
+   "parking-and-vehicles": 3,
+   "traffic": 5,
+   "streets-and-sidewalks": 2,
+   "building-and-permits": 13,
+   "zoning": 16,
+   "housing-and-rentals": 4,
+   "nuisances": 7,
+   "home-business": 1,
+   "business-licenses": 13,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 5,
+   "utilities": 11,
+   "taxes-and-fees": 5,
+   "public-offenses": 7,
+   "health": 4,
+   "emergencies": 2,
+   "enforcement": 16,
+   "government": 24
+  }
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "us-tn-huntsville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 69,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adoption procedures set by town charter",
+    "first": 3,
+    "last": 8,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-1.md",
+    "label": "Chapter 2 (part 1 of 3)",
+    "name": "",
+    "about": "Meetings, order of business, quorum, officer elections, vacancies",
+    "part": 1,
+    "parts": 3,
+    "first": 11,
+    "last": 49,
+    "sections": 30
+   },
+   {
+    "key": "2",
+    "file": "02-2.md",
+    "label": "Chapter 2 (part 2 of 3)",
+    "name": "",
+    "about": "Air rifles, throwing missiles, weapons and firearms",
+    "part": 2,
+    "parts": 3,
+    "first": 50,
+    "last": 67,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-3.md",
+    "label": "Chapter 2 (part 3 of 3)",
+    "name": "",
+    "about": "Flood hazard reduction, variances, legal status, definitions",
+    "part": 3,
+    "parts": 3,
+    "first": 68,
+    "last": 85,
+    "sections": 14
+   },
+   {
+    "key": "18",
+    "file": "18.md",
+    "label": "Chapter 18",
+    "name": "",
+    "about": "Correcting violations, protective devices, miscellaneous rules",
+    "first": 86,
+    "last": 91,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping fowl within 1,000 feet of a home, business or public street needs a health officer's permit. Fowl may not run at large, and pens must be kept clean.",
+    "sections": [
+     42
+    ],
+    "cites": [
+     {
+      "n": 42,
+      "name": "Section",
+      "file": "02-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog needs a rabies vaccination, registration and a tag. Owners may not let a dog run at large within town limits.",
+    "sections": [
+     43
+    ],
+    "cites": [
+     {
+      "n": 43,
+      "name": "Section",
+      "file": "02-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog known to be vicious or dangerous must be securely confined or restrained to protect people and other animals. The sections don't define 'dangerous' or name any breed.",
+    "sections": [
+     43
+    ],
+    "cites": [
+     {
+      "n": 43,
+      "name": "Section",
+      "file": "02-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Hand-collected containers must be covered, 20 to 32 gallons, and 75 pounds or less loaded. Set them out only at scheduled pickup and move them back after emptying.",
+    "sections": [
+     82
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "Section",
+      "file": "02-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners must periodically cut grass and weeds. Ignoring a city recorder's or police chief's order to cut growth over one foot tall is unlawful.",
+    "sections": [
+     63
+    ],
+    "cites": [
+     {
+      "n": 63,
+      "name": "Section",
+      "file": "02-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is banned. Examples include needless horn blowing and loud radios or music, especially late at night.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "Section",
+      "file": "02-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Anyone under 18 may not be on or near public roads, buildings or town property from 10:00 P.M. until sunrise unless a parent is with them.",
+    "sections": [
+     52
+    ],
+    "cites": [
+     {
+      "n": 52,
+      "name": "Section",
+      "file": "02-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property abutting a sidewalk must keep it clean and, right after snow or sleet, remove accumulated snow and ice from it.",
+    "sections": [
+     79
+    ],
+    "cites": [
+     {
+      "n": 79,
+      "name": "Section",
+      "file": "02-3.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and ATVs may use only town-designated streets, at 15 mph or less. Anyone under 16 needs a qualified parent's direct supervision and must be at least 10.",
+    "sections": [
+     71
+    ],
+    "cites": [
+     {
+      "n": 71,
+      "name": "Section",
+      "file": "02-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the R-1 residential district, accessory buildings such as sheds and garages must sit in rear yards, at least 10 feet from any property line. Other districts set their own yard rules.",
+    "sections": [
+     67
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "Section",
+      "file": "02-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In R-1, home occupations are allowed with a sign of 4 square feet or less, at most one non-resident employee, and no more than 33 percent of floor space.",
+    "sections": [
+     67
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "Section",
+      "file": "02-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Bed and breakfast inns, with up to eight guest rooms and an owner or innkeeper living on site, are allowed in R-1. Other short-term rentals aren't named.",
+    "sections": [
+     67
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "Section",
+      "file": "02-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash, and where can I dispose of them?",
+    "a": "Dense smoke or fumes that endanger health, comfort or safety are unlawful. Refuse, including leaves and brush, may be disposed of only at sites the board designates.",
+    "sections": [
+     63,
+     82
+    ],
+    "cites": [
+     {
+      "n": 63,
+      "name": "Section",
+      "file": "02-2.md"
+     },
+     {
+      "n": 82,
+      "name": "Section",
+      "file": "02-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a town code rule is a civil offense, and a fine is a civil penalty (ordinance 02-03-7). State misdemeanors committed in town are also town offenses.",
+    "sections": [
+     91,
+     45
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "Miscellaneous",
+      "file": "18.md"
+     },
+     {
+      "n": 45,
+      "name": "Section",
+      "file": "02-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Can I sell fireworks, and when?",
+    "a": "Selling, offering to sell or distributing fireworks within one mile of the Scott County Courthouse is banned from July 1 to July 7 each year.",
+    "sections": [
+     30
+    ],
+    "cites": [
+     {
+      "n": 30,
+      "name": "Section",
+      "file": "02-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "rv-parking",
+   "junk-cars",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Gas code, adopted by reference, covering permits for gas piping and appliances (§ 12-401).",
+   "Building code, adopted by reference (§ 12-101)."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "trash-and-burning": 1,
+   "parking-and-vehicles": 2,
+   "traffic": 5,
+   "streets-and-sidewalks": 2,
+   "building-and-permits": 5,
+   "zoning": 4,
+   "housing-and-rentals": 1,
+   "nuisances": 2,
+   "business-licenses": 7,
+   "alcohol-and-tobacco": 3,
+   "fire-and-fireworks": 3,
+   "utilities": 8,
+   "taxes-and-fees": 3,
+   "parks-and-public-property": 2,
+   "public-offenses": 15,
+   "health": 4,
+   "emergencies": 4,
+   "enforcement": 9,
+   "government": 16
+  }
+ }
+}

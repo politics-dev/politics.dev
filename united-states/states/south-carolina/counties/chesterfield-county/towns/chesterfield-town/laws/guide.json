@@ -1,0 +1,530 @@
+{
+ "us-sc-chesterfield-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 726,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code recodification preface, source materials, 1983 code and later ordinances",
+    "first": 3,
+    "last": 3,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, rules of construction, amendments, severability, penalties, seal",
+    "first": 12,
+    "last": 27,
+    "sections": 16
+   },
+   {
+    "key": "2",
+    "file": "02-town-government.md",
+    "label": "Chapter 2. Town government",
+    "name": "Town government",
+    "about": "Emergency powers, polling places, agendas, executive sessions, appointments, budget, audits",
+    "first": 51,
+    "last": 196,
+    "sections": 137
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Dog tags and rabies, noisy pets, livestock and hogs, keeping chickens, nuisances",
+    "first": 202,
+    "last": 233,
+    "sections": 31
+   },
+   {
+    "key": "6",
+    "file": "06-fire-protection.md",
+    "label": "Chapter 6. Fire protection",
+    "name": "Fire protection",
+    "about": "False alarms, hydrant parking, hazardous materials, fire inspections, fireworks sales, fire fund",
+    "first": 244,
+    "last": 321,
+    "sections": 72
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses.md",
+    "label": "Chapter 8. Business licenses",
+    "name": "Business licenses",
+    "about": "License taxes, mobile food permits, ice cream trucks, denials, suspensions, appeals",
+    "first": 327,
+    "last": 358,
+    "sections": 31
+   },
+   {
+    "key": "10",
+    "file": "10-municipal-court.md",
+    "label": "Chapter 10. Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, judge, clerk, jury selection, juror pay, penalties and fines",
+    "first": 364,
+    "last": 379,
+    "sections": 16
+   },
+   {
+    "key": "12",
+    "file": "12-nuisances-and-smoking-rules.md",
+    "label": "Chapter 12. Nuisances and smoking rules",
+    "name": "Nuisances and smoking rules",
+    "about": "Nuisance abatement, weeds, mosquito control, pit privies, indoor smoking ban, smoking signs",
+    "first": 385,
+    "last": 426,
+    "sections": 42
+   },
+   {
+    "key": "14",
+    "file": "14-police-department.md",
+    "label": "Chapter 14. Police department",
+    "name": "Police department",
+    "about": "Police chief, personnel, appointments, arrests and bail, sale of recovered property",
+    "first": 430,
+    "last": 435,
+    "sections": 6
+   },
+   {
+    "key": "16",
+    "file": "16-criminal-offenses.md",
+    "label": "Chapter 16. Criminal offenses",
+    "name": "Criminal offenses",
+    "about": "State criminal law, curfew, noise, concealed weapons, trespass, junkyards, Halloween, carnivals",
+    "first": 453,
+    "last": 524,
+    "sections": 66
+   },
+   {
+    "key": "18",
+    "file": "18-town-parks-rules.md",
+    "label": "Chapter 18. Town parks rules",
+    "name": "Town parks rules",
+    "about": "Park damage, litter, posters, park sales, alcohol, vehicle traffic, park hours",
+    "first": 528,
+    "last": 537,
+    "sections": 9
+   },
+   {
+    "key": "20",
+    "file": "20-trash-collection.md",
+    "label": "Chapter 20. Trash collection",
+    "name": "Trash collection",
+    "about": "Refuse containers, collection frequency, littering rules, special waste surcharge, collection fees",
+    "first": 542,
+    "last": 563,
+    "sections": 20
+   },
+   {
+    "key": "22",
+    "file": "22-streets-sidewalks-and-trees.md",
+    "label": "Chapter 22. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Street names, sidewalk rules, street trees, tree buffers, open space",
+    "first": 568,
+    "last": 685,
+    "sections": 101
+   },
+   {
+    "key": "24",
+    "file": "24-property-and-hospitality-taxes.md",
+    "label": "Chapter 24. Property and hospitality taxes",
+    "name": "Property and hospitality taxes",
+    "about": "Property tax assessments, manufacturing tax exemptions, two percent hospitality fee, fee audits",
+    "first": 691,
+    "last": 715,
+    "sections": 24
+   },
+   {
+    "key": "26",
+    "file": "26-traffic-and-parking-rules.md",
+    "label": "Chapter 26. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Speed limits, one-way streets, through truck ban, Main Street parking, bicycle paths",
+    "first": 729,
+    "last": 811,
+    "sections": 81
+   },
+   {
+    "key": "28",
+    "file": "28-water-and-sewer-service.md",
+    "label": "Chapter 28. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer rates, deposits, tap fees, meter tampering, cross connections",
+    "first": 828,
+    "last": 907,
+    "sections": 73
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage containers should go curbside the evening before pickup, but no earlier than noon the day before. Bring them back by noon the day after pickup.",
+    "sections": [
+     545
+    ],
+    "cites": [
+     {
+      "n": 545,
+      "name": "§ 20-22",
+      "file": "20-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, if you hold a paid annual permit: six chickens max, no roosters, back-yard coop at least 25 feet from any property line, and neighbors' written consent within 100 feet.",
+    "sections": [
+     225
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 4-51",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 18 inches on improved property within town limits. Unimproved lots are covered only in the downtown Main Street strip between Green and Page Streets.",
+    "sections": [
+     388
+    ],
+    "cites": [
+     {
+      "n": 388,
+      "name": "§ 12-4",
+      "file": "12-nuisances-and-smoking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Excessive or unusually loud noise that annoys others is unlawful in unincorporated areas of town. Radio plainly audible 50 feet away, 11 p.m. to 7 a.m., is presumed a violation.",
+    "sections": [
+     477
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 16-111",
+      "file": "16-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is named. Biting anyone while at large makes a dog conclusively presumed dangerous. Attacking another animal or chasing a person while at large makes it presumed vicious.",
+    "sections": [
+     222
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 4-48",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Only when rabies is suspected may police order dogs leashed, locked up or muzzled. Dangerous or vicious dogs may not run at large.",
+    "sections": [
+     218,
+     222
+    ],
+    "cites": [
+     {
+      "n": 218,
+      "name": "§ 4-44",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 222,
+      "name": "§ 4-48",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, including vaping, is banned in enclosed public places such as bars, restaurants and stores. Private homes and designated hotel rooms are exempt.",
+    "sections": [
+     413,
+     415,
+     419
+    ],
+    "cites": [
+     {
+      "n": 413,
+      "name": "§ 12-96",
+      "file": "12-nuisances-and-smoking-rules.md"
+     },
+     {
+      "n": 415,
+      "name": "§ 12-98",
+      "file": "12-nuisances-and-smoking-rules.md"
+     },
+     {
+      "n": 419,
+      "name": "§ 12-102",
+      "file": "12-nuisances-and-smoking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard debris (leaves, branches, trimmings) may be burned on residential property at least 75 feet from structures and property lines. Burning on paved streets or sidewalks is unlawful.",
+    "sections": [
+     270,
+     598
+    ],
+    "cites": [
+     {
+      "n": 270,
+      "name": "§ 6-45",
+      "file": "06-fire-protection.md"
+     },
+     {
+      "n": 598,
+      "name": "§ 22-42",
+      "file": "22-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before erecting any building, structure or addition, with any required fee. Homeowners doing their own work still need a permit and inspection.",
+    "sections": [
+     245,
+     258
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "§ 6-2",
+      "file": "06-fire-protection.md"
+     },
+     {
+      "n": 258,
+      "name": "§ 6-14",
+      "file": "06-fire-protection.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages are buildings or structures, so a permit and any required fee are needed before erection.",
+    "sections": [
+     245
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "§ 6-2",
+      "file": "06-fire-protection.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking may not leave under 10 feet of roadway, or ignore no-parking signs on narrow streets. Part of Main Street: two-hour limit 8 a.m.-6 p.m., Sundays and holidays excepted.",
+    "sections": [
+     773,
+     767
+    ],
+    "cites": [
+     {
+      "n": 773,
+      "name": "§ 26-108",
+      "file": "26-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 767,
+      "name": "§ 26-64",
+      "file": "26-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car without current license and unpaid property taxes may stay on your property if covered or sheltered from moisture and pests. Over 24 hours on a street is abandonment.",
+    "sections": [
+     784,
+     783
+    ],
+    "cites": [
+     {
+      "n": 784,
+      "name": "§ 26-119",
+      "file": "26-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 783,
+      "name": "§ 26-118",
+      "file": "26-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The town may repair, close or demolish unoccupied dwellings unfit for habitation. A dilapidated building that may endanger residents is a nuisance.",
+    "sections": [
+     281,
+     385
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 6-56",
+      "file": "06-fire-protection.md"
+     },
+     {
+      "n": 385,
+      "name": "§ 12-1",
+      "file": "12-nuisances-and-smoking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks other than those state law permits may not be possessed, sold, stored or transported. Setting off fireworks that would endanger property or buildings inside town limits is unlawful.",
+    "sections": [
+     312,
+     506
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 6-146",
+      "file": "06-fire-protection.md"
+     },
+     {
+      "n": 506,
+      "name": "§ 16-239",
+      "file": "16-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Businesses must register for a town business license before operating and pay the business license tax by April 30 each year.",
+    "sections": [
+     331,
+     332
+    ],
+    "cites": [
+     {
+      "n": 331,
+      "name": "§ 8-22",
+      "file": "08-business-licenses.md"
+     },
+     {
+      "n": 332,
+      "name": "§ 8-23",
+      "file": "08-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $500, up to 30 days jail, or both, within state limits. Each day a violation continues is a separate offense.",
+    "sections": [
+     19
+    ],
+    "cites": [
+     {
+      "n": 19,
+      "name": "§ 1-7",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 16 and under may not loiter in public 11 p.m.-6 a.m. Mon-Thu, midnight-6 a.m. Fri-Sat (Sunday unlisted). Exempt with an adult or returning home from school, activities or work.",
+    "sections": [
+     491
+    ],
+    "cites": [
+     {
+      "n": 491,
+      "name": "§ 16-158",
+      "file": "16-criminal-offenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "State air-quality rules for land-clearing and right-of-way burning (61-62.2 and 61-62.4), adopted by reference (§ 6-45).",
+   "State motor vehicle laws, adopted by reference for driving and parking (§ 26-33).",
+   "Building codes the town adopts, which set the permit fees (§ 6-2)."
+  ],
+  "topics": {
+   "pets-and-animals": 31,
+   "yards-and-weeds": 51,
+   "fences": 4,
+   "noise": 17,
+   "trash-and-burning": 39,
+   "parking-and-vehicles": 18,
+   "traffic": 82,
+   "streets-and-sidewalks": 49,
+   "building-and-permits": 36,
+   "zoning": 51,
+   "housing-and-rentals": 19,
+   "nuisances": 41,
+   "business-licenses": 54,
+   "alcohol-and-tobacco": 25,
+   "fire-and-fireworks": 36,
+   "signs": 10,
+   "utilities": 60,
+   "taxes-and-fees": 88,
+   "parks-and-public-property": 16,
+   "public-offenses": 68,
+   "health": 32,
+   "emergencies": 25,
+   "enforcement": 91,
+   "government": 195
+  }
+ }
+}

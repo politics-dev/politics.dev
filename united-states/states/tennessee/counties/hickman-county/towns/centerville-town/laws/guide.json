@@ -1,0 +1,71 @@
+{
+ "us-tn-centerville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 16,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town charter, elections, board of mayor and aldermen, judicial department",
+    "first": 1,
+    "last": 17,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of town ordinances are heard in city court. The city judge may impose fines, costs and forfeitures, to the extent state law allows. The charter sets no amounts.",
+    "sections": [
+     16
+    ],
+    "cites": [
+     {
+      "n": 16,
+      "name": "Article v. judicial department",
+      "file": "00-front-matter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "business-licenses": 1,
+   "enforcement": 1,
+   "government": 16
+  }
+ }
+}

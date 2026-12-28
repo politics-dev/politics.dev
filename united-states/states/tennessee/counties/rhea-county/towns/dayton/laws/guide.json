@@ -1,0 +1,463 @@
+{
+ "us-tn-dayton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 142,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter ordinance adoption procedures, sections",
+    "first": 3,
+    "last": 11,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-board-meetings-and-order.md",
+    "label": "Chapter 1. Board meetings and order",
+    "name": "Board meetings and order",
+    "about": "Order of business, general rules of order",
+    "first": 12,
+    "last": 18,
+    "sections": 6
+   },
+   {
+    "key": "2",
+    "file": "02.md",
+    "label": "Chapter 2",
+    "name": "",
+    "about": "Board qualifications, director selection, officer duties, disbursement of funds",
+    "first": 19,
+    "last": 38,
+    "sections": 16
+   },
+   {
+    "key": "5",
+    "file": "05-hotel-occupancy-rules.md",
+    "label": "Chapter 5. Hotel occupancy rules",
+    "name": "Hotel occupancy rules",
+    "about": "Definitions of hotel occupancy consideration and charges",
+    "first": 40,
+    "last": 52,
+    "sections": 10
+   },
+   {
+    "key": "8",
+    "file": "08.md",
+    "label": "Chapter 8",
+    "name": "",
+    "about": "Establishment locations, advertising, amusement devices, ground-floor retail",
+    "first": 53,
+    "last": 78,
+    "sections": 22
+   },
+   {
+    "key": "11",
+    "file": "11-obscenity-and-public-morals.md",
+    "label": "Chapter 11. Obscenity and public morals",
+    "name": "Obscenity and public morals",
+    "about": "Objectionable materials, commercial nudity, child exploitation, park offenses",
+    "first": 79,
+    "last": 87,
+    "sections": 7
+   },
+   {
+    "key": "12",
+    "file": "12-1.md",
+    "label": "Chapter 12 (part 1 of 2)",
+    "name": "",
+    "about": "Building code modifications, duties of building officials",
+    "part": 1,
+    "parts": 2,
+    "first": 88,
+    "last": 107,
+    "sections": 18
+   },
+   {
+    "key": "12",
+    "file": "12-2.md",
+    "label": "Chapter 12 (part 2 of 2)",
+    "name": "",
+    "about": "Motor vehicle rules, reckless driving, one-way streets, lanes, traffic signs",
+    "part": 2,
+    "parts": 2,
+    "first": 110,
+    "last": 122,
+    "sections": 11
+   },
+   {
+    "key": "17",
+    "file": "17-garbage-collection.md",
+    "label": "Chapter 17. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Residential and commercial containers, collection procedures, city limits",
+    "first": 123,
+    "last": 134,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-service-1.md",
+    "label": "Chapter 18. Sewer service (part 1 of 2)",
+    "name": "Sewer service",
+    "about": "Private sewage disposal, holding tank disposal, sewer user requirements",
+    "part": 1,
+    "parts": 2,
+    "first": 135,
+    "last": 136,
+    "sections": 2
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-service-2.md",
+    "label": "Chapter 18. Sewer service (part 2 of 2)",
+    "name": "Sewer service",
+    "about": "Pretreatment violation penalties, reconnection charges, returned checks",
+    "part": 2,
+    "parts": 2,
+    "first": 137,
+    "last": 147,
+    "sections": 9
+   },
+   {
+    "key": "19",
+    "file": "19-utility-shutoffs-and-hearings.md",
+    "label": "Chapter 19. Utility shutoffs and hearings",
+    "name": "Utility shutoffs and hearings",
+    "about": "Service discontinuance, right to hearing",
+    "first": 148,
+    "last": 155,
+    "sections": 7
+   },
+   {
+    "key": "20",
+    "file": "20-city-parks.md",
+    "label": "Chapter 20. City parks",
+    "name": "City parks",
+    "about": "Park users, park hours, director duties, workplace safety, penalties",
+    "first": 156,
+    "last": 179,
+    "sections": 22
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may not be kept within 1,000 feet of any residence, business or public street, measured in a straight line. Pens must be kept clean, and birds need food, water and shelter.",
+    "sections": [
+     66
+    ],
+    "cites": [
+     {
+      "n": 66,
+      "name": "Section",
+      "file": "08.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog must be vaccinated against rabies and registered under state law, and wear a tag showing it. Dogs may not run at large inside city limits.",
+    "sections": [
+     67
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "Section",
+      "file": "08.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and tenants must cut grass and weeds. It is unlawful to ignore an order from the recorder or police chief to cut growth over one foot.",
+    "sections": [
+     100
+    ],
+    "cites": [
+     {
+      "n": 100,
+      "name": "Section",
+      "file": "12-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use a Class I container, collected once a week. Set it out only on collection day and take it back after emptying. No bulk rubbish or construction waste.",
+    "sections": [
+     123
+    ],
+    "cites": [
+     {
+      "n": 123,
+      "name": "§ 17-103",
+      "file": "17-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property beside a sidewalk must keep it clean and remove snow and ice right after any snow or sleet.",
+    "sections": [
+     118
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "Section",
+      "file": "12-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning refuse on private property inside city limits requires a written permit from the Dayton fire department.",
+    "sections": [
+     124
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "§ 17-104",
+      "file": "17-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be made, stored, sold, or set off in Dayton except at permitted public displays, applied for 15 days ahead. Paper caps and auto flares are allowed at all times.",
+    "sections": [
+     50
+    ],
+    "cites": [
+     {
+      "n": 50,
+      "name": "Section",
+      "file": "05-hotel-occupancy-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is prohibited. Examples include loud music or yelling from 11 p.m. to 7 a.m., and residential building work outside 7 a.m. to 6 p.m. weekdays.",
+    "sections": [
+     72
+    ],
+    "cites": [
+     {
+      "n": 72,
+      "name": "Section",
+      "file": "08.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Anyone may not loiter on public streets, sidewalks or other public property from 12:01 a.m. until dawn. The council may set an earlier start by resolution during emergencies.",
+    "sections": [
+     76
+    ],
+    "cites": [
+     {
+      "n": 76,
+      "name": "Section",
+      "file": "08.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A garage sale needs a free city permit, filed at least one day ahead. Sales run 9 a.m. to 6 p.m., with up to six permits per home each year. Only personal items may be sold.",
+    "sections": [
+     59
+    ],
+    "cites": [
+     {
+      "n": 59,
+      "name": "Section",
+      "file": "08.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and door-to-door solicitors need a city permit costing $10. Charitable and subscription solicitors need one free. Wholesalers, newsboys and farmers selling their own produce are exempt.",
+    "sections": [
+     58
+    ],
+    "cites": [
+     {
+      "n": 58,
+      "name": "Section",
+      "file": "08.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A short-term rental counts as a hotel. It needs a yearly $25 city hotel permit, and a 4% occupancy tax applies to stays under 30 days.",
+    "sections": [
+     40
+    ],
+    "cites": [
+     {
+      "n": 40,
+      "name": "§ 5-601",
+      "file": "05-hotel-occupancy-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "The Standard Swimming Pool Code, 2018 edition, governs the design, construction, installation, repair and alteration of public and private pools.",
+    "sections": [
+     96
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "Section",
+      "file": "12-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A wrecked or inoperable vehicle may stay on private property only if fully enclosed or screened from view from the street and neighboring property. Otherwise it must be removed.",
+    "sections": [
+     101
+    ],
+    "cites": [
+     {
+      "n": 101,
+      "name": "Section",
+      "file": "12-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After a hearing, owners of unfit buildings must repair, vacate, or demolish them. Demolition applies when repairs would cost more than 50% of value. Unheeded orders let the city act.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "Section",
+      "file": "12-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In city parks and recreation facilities, it is unlawful to camp, or to set up a tent, shelter, camp trailer or house trailer.",
+    "sections": [
+     157
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 20-504",
+      "file": "20-city-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is unlawful in prohibited areas of city parks, athletic fields and recreation facilities.",
+    "sections": [
+     157
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 20-504",
+      "file": "20-city-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog known to be vicious or dangerous must be kept confined or securely restrained to protect people and other animals.",
+    "sections": [
+     67
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "Section",
+      "file": "08.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "building-permit",
+   "sheds",
+   "home-business",
+   "penalties"
+  ],
+  "missing": [
+   "International Property Maintenance Code, 2018 edition, adopted by reference in § 13-301.",
+   "Standard Unsafe Building Abatement Code, 1985 edition, adopted by reference in § 12-301.",
+   "International Energy Conservation Code, 2018 edition, and other codes adopted by reference in § 12-1101.",
+   "Tennessee Rules of the Road and state motor vehicle laws, adopted by reference in § 15-126."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "trash-and-burning": 5,
+   "parking-and-vehicles": 4,
+   "traffic": 8,
+   "streets-and-sidewalks": 3,
+   "building-and-permits": 16,
+   "zoning": 5,
+   "housing-and-rentals": 3,
+   "nuisances": 7,
+   "home-business": 1,
+   "business-licenses": 13,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 6,
+   "signs": 1,
+   "utilities": 26,
+   "taxes-and-fees": 16,
+   "parks-and-public-property": 8,
+   "public-offenses": 15,
+   "health": 8,
+   "emergencies": 1,
+   "enforcement": 11,
+   "government": 47
+  }
+ }
+}

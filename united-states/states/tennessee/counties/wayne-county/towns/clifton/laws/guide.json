@@ -1,0 +1,294 @@
+{
+ "us-tn-clifton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 92,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "6",
+    "file": "06-ordinance-procedures.md",
+    "label": "Chapter 6. Ordinance procedures",
+    "name": "Ordinance procedures",
+    "about": "Ordinance form, readings, emergency ordinances, votes, recordation",
+    "first": 8,
+    "last": 13,
+    "sections": 5
+   },
+   {
+    "key": "1",
+    "file": "01-meetings-and-public-records.md",
+    "label": "Chapter 1. Meetings and public records",
+    "name": "Meetings and public records",
+    "about": "Meetings, quorum, rules of procedure, commissioners, public records access",
+    "first": 14,
+    "last": 24,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02-board-powers-and-duties.md",
+    "label": "Chapter 2. Board powers and duties",
+    "name": "Board powers and duties",
+    "about": "Additional powers, liability of members, jurisdiction",
+    "first": 25,
+    "last": 65,
+    "sections": 29
+   },
+   {
+    "key": "13",
+    "file": "13-unfit-buildings.md",
+    "label": "Chapter 13. Unfit buildings",
+    "name": "Unfit buildings",
+    "about": "Public officer powers, unfit structures, unlawful buildings",
+    "first": 66,
+    "last": 70,
+    "sections": 4
+   },
+   {
+    "key": "14",
+    "file": "14-flood-damage-prevention.md",
+    "label": "Chapter 14. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Statutory authority, findings of fact, flood objectives",
+    "first": 72,
+    "last": 75,
+    "sections": 4
+   },
+   {
+    "key": "15",
+    "file": "15-1.md",
+    "label": "Chapter 15 (part 1 of 3)",
+    "name": "",
+    "about": "Financial responsibility, facility monitoring, sampling methods",
+    "part": 1,
+    "parts": 3,
+    "first": 78,
+    "last": 90,
+    "sections": 10
+   },
+   {
+    "key": "15",
+    "file": "15-2.md",
+    "label": "Chapter 15 (part 2 of 3)",
+    "name": "",
+    "about": "Sampling methods, housekeeping, representative sampling",
+    "part": 2,
+    "parts": 3,
+    "first": 91,
+    "last": 94,
+    "sections": 4
+   },
+   {
+    "key": "15",
+    "file": "15-3.md",
+    "label": "Chapter 15 (part 3 of 3)",
+    "name": "",
+    "about": "Employer and employee duties, inspections, penalties, accident reporting",
+    "part": 3,
+    "parts": 3,
+    "first": 95,
+    "last": 124,
+    "sections": 27
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Every dog must have a rabies vaccination and registration under Tennessee law and wear a tag. Dogs may not run at large within city limits.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "02-board-powers-and-duties.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The city provides garbage collection that everyone within city limits must use. Bags must be fastened, under 30 gallons, in covered containers, set at curbside.",
+    "sections": [
+     86
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "Section",
+      "file": "15-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No height limit is given in these sections. Overgrown grass, weeds or underbrush is a nuisance if it endangers health, safety or welfare. Owners get notice to fix it within 10 days.",
+    "sections": [
+     64
+    ],
+    "cites": [
+     {
+      "n": 64,
+      "name": "Section",
+      "file": "02-board-powers-and-duties.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned, wrecked or inoperable vehicles on your property are a nuisance if they endanger health, safety or welfare. Owners get notice to fix them within 10 days.",
+    "sections": [
+     64
+    ],
+    "cites": [
+     {
+      "n": 64,
+      "name": "Section",
+      "file": "02-board-powers-and-duties.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited. Loud radios, music or yelling that disturbs others is an offense, particularly from 11 p.m. to 7 a.m.",
+    "sections": [
+     56
+    ],
+    "cites": [
+     {
+      "n": 56,
+      "name": "Section",
+      "file": "02-board-powers-and-duties.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property next to a sidewalk must keep it clean. Right after snow or sleet, they must remove all accumulated snow and ice from the abutting sidewalk.",
+    "sections": [
+     83
+    ],
+    "cites": [
+     {
+      "n": 83,
+      "name": "Section",
+      "file": "15-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Any dog known to be vicious or dangerous must be securely confined or restrained to protect people and animals. A violation is fined $50 per offense.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "02-board-powers-and-duties.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners may not keep buildings unfit for occupancy due to dilapidation, fire hazard or unsanitary conditions. Each day a violation continues is a separate offense. The building inspector enforces this.",
+    "sections": [
+     68,
+     65
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "§ 13-214",
+      "file": "13-unfit-buildings.md"
+     },
+     {
+      "n": 65,
+      "name": "Section",
+      "file": "02-board-powers-and-duties.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking the animal-at-large rules is a misdemeanor fined $2.50 to $50 per offense. A violation of the vicious-dog rule is fined $50 per offense.",
+    "sections": [
+     52,
+     53
+    ],
+    "cites": [
+     {
+      "n": 52,
+      "name": "Section",
+      "file": "02-board-powers-and-duties.md"
+     },
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "02-board-powers-and-duties.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The International Building Code, 2015 edition, which governs construction, alteration and repair of buildings, is adopted by reference in § 12-201."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "yards-and-weeds": 2,
+   "noise": 1,
+   "trash-and-burning": 1,
+   "parking-and-vehicles": 4,
+   "traffic": 3,
+   "streets-and-sidewalks": 2,
+   "building-and-permits": 4,
+   "zoning": 9,
+   "housing-and-rentals": 2,
+   "nuisances": 5,
+   "home-business": 1,
+   "business-licenses": 2,
+   "alcohol-and-tobacco": 3,
+   "fire-and-fireworks": 3,
+   "signs": 1,
+   "utilities": 10,
+   "taxes-and-fees": 8,
+   "parks-and-public-property": 2,
+   "public-offenses": 3,
+   "health": 13,
+   "emergencies": 4,
+   "enforcement": 9,
+   "government": 49
+  }
+ }
+}

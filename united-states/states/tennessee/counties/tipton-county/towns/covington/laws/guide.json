@@ -1,0 +1,379 @@
+{
+ "us-tn-covington/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 107,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance readings and passage requirements",
+    "first": 8,
+    "last": 15,
+    "sections": 7
+   },
+   {
+    "key": "1",
+    "file": "01-ethics-rules.md",
+    "label": "Chapter 1. Ethics rules",
+    "name": "Ethics rules",
+    "about": "Ethics complaints, violations, city attorney ethics opinions",
+    "first": 16,
+    "last": 22,
+    "sections": 5
+   },
+   {
+    "key": "3",
+    "file": "03-enforcement-summonses.md",
+    "label": "Chapter 3. Enforcement summonses",
+    "name": "Enforcement summonses",
+    "about": "Ordinance summonses for sanitation, litter and animal control",
+    "first": 23,
+    "last": 30,
+    "sections": 7
+   },
+   {
+    "key": "4",
+    "file": "04-bloodborne-exposure-rules.md",
+    "label": "Chapter 4. Bloodborne exposure rules",
+    "name": "Bloodborne exposure rules",
+    "about": "Reporting potential exposure, hepatitis B and HIV post-exposure care",
+    "first": 31,
+    "last": 40,
+    "sections": 9
+   },
+   {
+    "key": "5",
+    "file": "05-purchasing-procedures.md",
+    "label": "Chapter 5. Purchasing procedures",
+    "name": "Purchasing procedures",
+    "about": "Purchase limits, department approvals, purchase orders, quotations",
+    "first": 41,
+    "last": 48,
+    "sections": 6
+   },
+   {
+    "key": "7",
+    "file": "07-fireworks.md",
+    "label": "Chapter 7. Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks definitions, permits, permit revocation, permissible fireworks",
+    "first": 50,
+    "last": 55,
+    "sections": 5
+   },
+   {
+    "key": "8",
+    "file": "08-liquor-and-beer-sales.md",
+    "label": "Chapter 8. Liquor and beer sales",
+    "name": "Liquor and beer sales",
+    "about": "Liquor sales rules, beer permit limits, legal hours, suspensions, penalties",
+    "first": 56,
+    "last": 70,
+    "sections": 14
+   },
+   {
+    "key": "9",
+    "file": "09-1.md",
+    "label": "Chapter 9 (part 1 of 3)",
+    "name": "",
+    "about": "Regulated business types, distance measurement",
+    "part": 1,
+    "parts": 3,
+    "first": 71,
+    "last": 90,
+    "sections": 15
+   },
+   {
+    "key": "9",
+    "file": "09-2.md",
+    "label": "Chapter 9 (part 2 of 3)",
+    "name": "",
+    "about": "Land use under zoning ordinance, violations and penalty",
+    "part": 2,
+    "parts": 3,
+    "first": 91,
+    "last": 110,
+    "sections": 16
+   },
+   {
+    "key": "9",
+    "file": "09-3.md",
+    "label": "Chapter 9 (part 3 of 3)",
+    "name": "",
+    "about": "Sewer availability and requirements, private wastewater, holding tank waste",
+    "part": 3,
+    "parts": 3,
+    "first": 111,
+    "last": 116,
+    "sections": 5
+   },
+   {
+    "key": "19",
+    "file": "19-utility-service-rules.md",
+    "label": "Chapter 19. Utility service rules",
+    "name": "Utility service rules",
+    "about": "Service curtailment priorities, customer notices, abatement orders, penalties",
+    "first": 117,
+    "last": 151,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats need rabies shots, county registration and a collar tag. Dogs may not run loose without leash or restraint.",
+    "sections": [
+     75,
+     76
+    ],
+    "cites": [
+     {
+      "n": 75,
+      "name": "Section",
+      "file": "09-1.md"
+     },
+     {
+      "n": 76,
+      "name": "Section",
+      "file": "09-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Owners may not let chickens run loose in streets or unenclosed lots. Pens must stay clean, and fowl can't be a nuisance by noise, odor or disease.",
+    "sections": [
+     74
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "Section",
+      "file": "09-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperative motor vehicles may not stay on a residential or commercial lot, or the street beside it, for more than 10 days unless fully enclosed in a building.",
+    "sections": [
+     88
+    ],
+    "cites": [
+     {
+      "n": 88,
+      "name": "Section",
+      "file": "09-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners must keep an adequate number of covered, rodent-proof refuse containers, each 20 to 32 gallons unless the city handles larger ones mechanically.",
+    "sections": [
+     106
+    ],
+    "cites": [
+     {
+      "n": 106,
+      "name": "Section",
+      "file": "09-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property abutting a sidewalk must keep it clean, and right after snow or sleet remove all snow and ice from it.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "Section",
+      "file": "09-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited, including noise that harms health or disturbs the public peace. City vehicles and some street repairs are exempt.",
+    "sections": [
+     79
+    ],
+    "cites": [
+     {
+      "n": 79,
+      "name": "Section",
+      "file": "09-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parked vehicles must sit within 18 inches of the curb. No parking on public streets 1 to 5 AM, or over 72 hours straight without police chief approval.",
+    "sections": [
+     99
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "Section",
+      "file": "09-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Only federal consumer-class fireworks may be used. No use on another's land without permission, during a burning ban, or in ways that endanger people.",
+    "sections": [
+     53,
+     51
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 7-404",
+      "file": "07-fireworks.md"
+     },
+     {
+      "n": 51,
+      "name": "§ 7-402",
+      "file": "07-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog seriously injures a person or pet, or keeps threatening after being designated potentially dangerous.",
+    "sections": [
+     76
+    ],
+    "cites": [
+     {
+      "n": 76,
+      "name": "Section",
+      "file": "09-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The city can act against owners of lots with debris, overgrowth, filth or bad smells.",
+    "sections": [
+     87
+    ],
+    "cites": [
+     {
+      "n": 87,
+      "name": "Section",
+      "file": "09-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "The city can act against owners or occupants who let grass, weeds, brush or trees grow on their lot. The shown text gives no height limit.",
+    "sections": [
+     87
+    ],
+    "cites": [
+     {
+      "n": 87,
+      "name": "Section",
+      "file": "09-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Dense smoke, soot, cinders or noxious fumes may not escape in amounts that are detrimental or endanger people. The shown text does not address burning leaves or trash directly.",
+    "sections": [
+     87
+    ],
+    "cites": [
+     {
+      "n": 87,
+      "name": "Section",
+      "file": "09-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and transient merchants must get a city permit before working within city limits.",
+    "sections": [
+     65
+    ],
+    "cites": [
+     {
+      "n": 65,
+      "name": "Section",
+      "file": "08-liquor-and-beer-sales.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking",
+   "penalties"
+  ],
+  "missing": [
+   "Building code: the 2006 International Building and Residential Codes are adopted by reference (§ 12-101), so construction and permit rules sit there.",
+   "Fire code: adopted by reference under § 7-101."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "trash-and-burning": 3,
+   "parking-and-vehicles": 3,
+   "traffic": 7,
+   "streets-and-sidewalks": 4,
+   "building-and-permits": 3,
+   "zoning": 5,
+   "housing-and-rentals": 1,
+   "nuisances": 3,
+   "business-licenses": 14,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 7,
+   "utilities": 12,
+   "taxes-and-fees": 5,
+   "parks-and-public-property": 2,
+   "public-offenses": 8,
+   "health": 15,
+   "emergencies": 5,
+   "enforcement": 17,
+   "government": 31
+  }
+ }
+}

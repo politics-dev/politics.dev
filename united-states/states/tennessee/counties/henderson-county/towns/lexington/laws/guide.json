@@ -1,0 +1,388 @@
+{
+ "us-tn-lexington/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 106,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Meeting times, order of business, rules of order, ordinance adoption",
+    "first": 4,
+    "last": 48,
+    "sections": 37
+   },
+   {
+    "key": "8",
+    "file": "08-beer-permit-rules.md",
+    "label": "Chapter 8. Beer permit rules",
+    "name": "Beer permit rules",
+    "about": "Prohibited conduct by beer permit holders, suspension and revocation",
+    "first": 49,
+    "last": 62,
+    "sections": 12
+   },
+   {
+    "key": "10",
+    "file": "10-vicious-dog-rules.md",
+    "label": "Chapter 10. Vicious dog rules",
+    "name": "Vicious dog rules",
+    "about": "Vicious dog definitions, owner duties, declarations, restrictions",
+    "first": 63,
+    "last": 87,
+    "sections": 18
+   },
+   {
+    "key": "7",
+    "file": "07-city-building-maintenance.md",
+    "label": "Chapter 7. City building maintenance",
+    "name": "City building maintenance",
+    "about": "Maintenance standards for city-owned buildings",
+    "first": 92,
+    "last": 109,
+    "sections": 15
+   },
+   {
+    "key": "17",
+    "file": "17-garbage-and-refuse.md",
+    "label": "Chapter 17. Garbage and refuse",
+    "name": "Garbage and refuse",
+    "about": "Refuse definitions, garbage, rubbish, ashes, combustible materials",
+    "first": 112,
+    "last": 116,
+    "sections": 4
+   },
+   {
+    "key": "18",
+    "file": "18-wastewater-pretreatment-1.md",
+    "label": "Chapter 18. Wastewater pretreatment (part 1 of 2)",
+    "name": "Wastewater pretreatment",
+    "about": "Pretreatment definitions, Clean Water Act terms, approved program terms",
+    "part": 1,
+    "parts": 2,
+    "first": 117,
+    "last": 117,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-wastewater-pretreatment-2.md",
+    "label": "Chapter 18. Wastewater pretreatment (part 2 of 2)",
+    "name": "Wastewater pretreatment",
+    "about": "Volume determination, adjustment policy, enforcement response, show cause hearings, service termination",
+    "part": 2,
+    "parts": 2,
+    "first": 118,
+    "last": 140,
+    "sections": 19
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog must be rabies vaccinated, registered and wear the tag. On streets, parks and public places, a chain or leash of 8 feet or less is required.",
+    "sections": [
+     62
+    ],
+    "cites": [
+     {
+      "n": 62,
+      "name": "Section",
+      "file": "08-beer-permit-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is banned, such as loud radios or yelling, especially 11 p.m. to 7 a.m. Residential building work is limited to weekdays, 7 a.m. to 6 p.m.",
+    "sections": [
+     68
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "Section",
+      "file": "10-vicious-dog-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over one foot must be cut after a building inspector's order. If not mowed within five days, the city may mow and place a lien.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "Section",
+      "file": "10-vicious-dog-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put containers out by 7 a.m. on pickup day, no earlier than 5 p.m. the day before. Store them off the street by 7 p.m. on pickup day.",
+    "sections": [
+     112
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "§ 17-101",
+      "file": "17-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be set off 3 days before, the day of, and 3 days after July 4, Halloween, Christmas and New Year's Day, until 9 p.m.",
+    "sections": [
+     44
+    ],
+    "cites": [
+     {
+      "n": 44,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, leaves, grass or debris needs the fire chief's written permission. Burns run 9 a.m. to sundown, 50 feet from structures. Tires and household trash can't be burned.",
+    "sections": [
+     45,
+     112
+    ],
+    "cites": [
+     {
+      "n": 45,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 112,
+      "name": "§ 17-101",
+      "file": "17-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be out 11 p.m. to 5 a.m. unless going to or from a lawful activity, on a legitimate errand, or with a parent or adult.",
+    "sections": [
+     72
+    ],
+    "cites": [
+     {
+      "n": 72,
+      "name": "Section",
+      "file": "10-vicious-dog-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl kept within 1,000 feet of a home, business or public street need a health officer's permit (farms of 10+ acres excepted). Pens must be kept clean.",
+    "sections": [
+     61
+    ],
+    "cites": [
+     {
+      "n": 61,
+      "name": "Section",
+      "file": "08-beer-permit-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parked vehicles must sit within 18 inches of the curb. No parking 1 to 5 a.m. in fire limits, and no more than 72 consecutive hours without police chief approval.",
+    "sections": [
+     104
+    ],
+    "cites": [
+     {
+      "n": 104,
+      "name": "Section",
+      "file": "07-city-building-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk vehicles (damaged or inoperable) may not sit on a public street at all, or on private property over 60 days, with exceptions.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "Section",
+      "file": "10-vicious-dog-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property abutting a sidewalk must keep it clean and clear snow and ice immediately after a snow or sleet.",
+    "sections": [
+     107
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "Section",
+      "file": "07-city-building-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog may be declared vicious after unprovoked attacks, a known tendency to attack, or if its breed, size or nature risks serious harm. Owners must confine it.",
+    "sections": [
+     63
+    ],
+    "cites": [
+     {
+      "n": 63,
+      "name": "§ 10-204",
+      "file": "10-vicious-dog-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, canvassers and solicitors need a city permit first, with a $1,000 bond. Wholesale sellers, newsboys and bona fide charities are exempt.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "08-beer-permit-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools must meet the Standard Swimming Pool Code, 1997 edition, for design, construction, alteration and repair, as modified by the city. A copy is in the recorder's office.",
+    "sections": [
+     80
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "Section",
+      "file": "10-vicious-dog-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unfit buildings get an order to repair, vacate or demolish; demolition when repair costs exceed 50% of value. Unpaid city work becomes a property lien.",
+    "sections": [
+     86
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "Section",
+      "file": "10-vicious-dog-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Stays under 30 days count as hotel stays. The operator adds a 5% city occupancy tax to each bill and remits it monthly.",
+    "sections": [
+     37
+    ],
+    "cites": [
+     {
+      "n": 37,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section sets its own penalty, violations carry up to $500 plus costs. Each day a violation continues is a separate civil offense.",
+    "sections": [
+     140
+    ],
+    "cites": [
+     {
+      "n": 140,
+      "name": "Termination of Service",
+      "file": "18-wastewater-pretreatment-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "building-permit",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Fire prevention code (International Fire Code, 2015 edition), which sets fire and burn rules: adopted by § 7-501.",
+   "Existing buildings code, which sets building repair rules: adopted by § 12-901.",
+   "Gas code, which sets gas piping permit rules: adopted by § 12-301."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 3,
+   "traffic": 7,
+   "streets-and-sidewalks": 5,
+   "building-and-permits": 9,
+   "zoning": 7,
+   "housing-and-rentals": 1,
+   "nuisances": 7,
+   "business-licenses": 11,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 5,
+   "utilities": 20,
+   "taxes-and-fees": 6,
+   "parks-and-public-property": 4,
+   "public-offenses": 11,
+   "health": 4,
+   "emergencies": 1,
+   "enforcement": 18,
+   "government": 30
+  }
+ }
+}

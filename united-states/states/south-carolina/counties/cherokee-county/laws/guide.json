@@ -1,0 +1,457 @@
+{
+ "us-sc-cherokee-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 529,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system, chapter and section numbers, adopting ordinance",
+    "first": 49,
+    "last": 53,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, supplements, general penalties, county seal, repeal effects",
+    "first": 60,
+    "last": 71,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-boards.md",
+    "label": "Chapter 2. County government and boards",
+    "name": "County government and boards",
+    "about": "Electoral districts, municipal elections, records retention, appointive boards, board insurance",
+    "first": 78,
+    "last": 103,
+    "sections": 24
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Animal control officers, impounded dogs, vicious dogs, abandonment, tethering, nuisance dogs",
+    "first": 107,
+    "last": 120,
+    "sections": 14
+   },
+   {
+    "key": "6",
+    "file": "06-building-codes-and-permits.md",
+    "label": "Chapter 6. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Technical codes, permit fees, building official, appeals, mobile home moves, penalties",
+    "first": 126,
+    "last": 139,
+    "sections": 14
+   },
+   {
+    "key": "7",
+    "file": "07-junkyards-and-business-licenses.md",
+    "label": "Chapter 7. Junkyards and business licenses",
+    "name": "Junkyards and business licenses",
+    "about": "Business license fees, junkyard permits, fencing and screening, nonconforming junkyards, inspections",
+    "first": 144,
+    "last": 174,
+    "sections": 31
+   },
+   {
+    "key": "8",
+    "file": "08.md",
+    "label": "Chapter 8",
+    "name": "",
+    "about": "Solid waste service areas, landfill charges, addressing and road names, flood development standards",
+    "first": 188,
+    "last": 272,
+    "sections": 79
+   },
+   {
+    "key": "10",
+    "file": "10-emergency-management.md",
+    "label": "Chapter 10. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency coordinator, volunteers, emergency declarations, employee duties, nonliability, violations",
+    "first": 274,
+    "last": 284,
+    "sections": 11
+   },
+   {
+    "key": "11",
+    "file": "11-fire-protection-and-taxes.md",
+    "label": "Chapter 11. Fire protection and taxes",
+    "name": "Fire protection and taxes",
+    "about": "Fire commission, fire tax levy, burning bans, board elections, penalties",
+    "first": 302,
+    "last": 385,
+    "sections": 73
+   },
+   {
+    "key": "12",
+    "file": "12-litter-and-hospitality-fee.md",
+    "label": "Chapter 12. Litter and hospitality fee",
+    "name": "Litter and hospitality fee",
+    "about": "Litter rules, anti-litter officer, hospitality fee fund, fee oversight, vehicle inspection",
+    "first": 386,
+    "last": 420,
+    "sections": 32
+   },
+   {
+    "key": "13",
+    "file": "13-land-development-and-subdivisions-1.md",
+    "label": "Chapter 13. Land development and subdivisions (part 1 of 2)",
+    "name": "Land development and subdivisions",
+    "about": "Lot sizes, subdivision submittals, streets, drainage, manufactured home parks, communication towers",
+    "part": 1,
+    "parts": 2,
+    "first": 433,
+    "last": 493,
+    "sections": 55
+   },
+   {
+    "key": "13",
+    "file": "13-land-development-and-subdivisions-2.md",
+    "label": "Chapter 13. Land development and subdivisions (part 2 of 2)",
+    "name": "Land development and subdivisions",
+    "about": "Sexually oriented business permits, hours, advertising, employee permits, fences, screening walls",
+    "part": 2,
+    "parts": 2,
+    "first": 495,
+    "last": 533,
+    "sections": 37
+   },
+   {
+    "key": "14",
+    "file": "14-county-library.md",
+    "label": "Chapter 14. County library",
+    "name": "County library",
+    "about": "Library system, funding, board of trustees, library services, asset transfer",
+    "first": 534,
+    "last": 541,
+    "sections": 8
+   },
+   {
+    "key": "15",
+    "file": "15-copper-sales-alarms-and-noise.md",
+    "label": "Chapter 15. Copper sales, alarms and noise",
+    "name": "Copper sales, alarms and noise",
+    "about": "Copper sales rules, alarm registration, false alarm fees, noise nuisances, campground rules",
+    "first": 548,
+    "last": 578,
+    "sections": 29
+   },
+   {
+    "key": "16",
+    "file": "16-county-employee-policies.md",
+    "label": "Chapter 16. County employee policies",
+    "name": "County employee policies",
+    "about": "Political activity, vehicle use, accident review, drug testing, computer and internet use",
+    "first": 580,
+    "last": 609,
+    "sections": 30
+   },
+   {
+    "key": "17",
+    "file": "17-street-names-and-speed-humps.md",
+    "label": "Chapter 17. Street names and speed humps",
+    "name": "Street names and speed humps",
+    "about": "Billboards near Peachoid tank, street naming, addressing, road name changes, speed humps",
+    "first": 612,
+    "last": 634,
+    "sections": 21
+   },
+   {
+    "key": "18",
+    "file": "18-county-purchasing.md",
+    "label": "Chapter 18. County purchasing",
+    "name": "County purchasing",
+    "about": "Purchasing authority, bids and bonds, multi-term contracts, lease purchases, grant budgets",
+    "first": 639,
+    "last": 672,
+    "sections": 34
+   },
+   {
+    "key": "21",
+    "file": "21-taxes-and-fees.md",
+    "label": "Chapter 21. Taxes and fees",
+    "name": "Taxes and fees",
+    "about": "Tax appeals, historic property assessments, land use fees, marriage license fees",
+    "first": 677,
+    "last": 702,
+    "sections": 23
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is needed to build, alter, repair or move a structure, unless the work costs under $1,000. Moving a mobile home needs a moving permit.",
+    "sections": [
+     127,
+     136
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 6-2",
+      "file": "06-building-codes-and-permits.md"
+     },
+     {
+      "n": 136,
+      "name": "§ 6-11",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential waste containers go at the roadside, with backyard pickup for handicapped or elderly residents on request. County containers take household garbage only.",
+    "sections": [
+     221,
+     223
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 8-59",
+      "file": "08.md"
+     },
+     {
+      "n": 223,
+      "name": "§ 8-61",
+      "file": "08.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that unreasonably disturbs neighbors is a nuisance, such as loud radios, yelling, or open exhaust. Farming, hunting, and emergency sirens are exempt.",
+    "sections": [
+     565,
+     567
+    ],
+    "cites": [
+     {
+      "n": 565,
+      "name": "§ 15-63",
+      "file": "15-copper-sales-alarms-and-noise.md"
+     },
+     {
+      "n": 567,
+      "name": "§ 15-65",
+      "file": "15-copper-sales-alarms-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard debris like leaves may be burned on your home property if 50 feet from structures and property lines, with no fuel added after sunset.",
+    "sections": [
+     371,
+     369
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "§ 11-154",
+      "file": "11-fire-protection-and-taxes.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 11-152",
+      "file": "11-fire-protection-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Vicious or unruly dogs must be kept under restraint, such as on a leash or fence, so they can't reach people off the keeper's land.",
+    "sections": [
+     108,
+     114
+    ],
+    "cites": [
+     {
+      "n": 108,
+      "name": "§ 4-2",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 114,
+      "name": "§ 4-8",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog is one that is a physical threat to people or animals, or attacks without provocation. Vicious dogs must be kept under restraint.",
+    "sections": [
+     108,
+     114
+    ],
+    "cites": [
+     {
+      "n": 108,
+      "name": "§ 4-2",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 114,
+      "name": "§ 4-8",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools are covered by the 2021 International Swimming Pool and Spa Code, adopted effective January 1, 2023.",
+    "sections": [
+     126
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "§ 6-1",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rooms or homes rented to transient guests are accommodations under the county's accommodations fee. Rentals of 30 continuous days or longer are excluded.",
+    "sections": [
+     153,
+     158
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 7-121",
+      "file": "07-junkyards-and-business-licenses.md"
+     },
+     {
+      "n": 158,
+      "name": "§ 7-126",
+      "file": "07-junkyards-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no specific penalty is set, a violation can bring a fine up to $200 or up to 30 days of imprisonment. Each day of a continuing violation is a separate offense.",
+    "sections": [
+     67
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "§ 1-8",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Building officials can stop work, revoke permits and seek court orders against building code violations. After notice, fines up to $200 for each day.",
+    "sections": [
+     139
+    ],
+    "cites": [
+     {
+      "n": 139,
+      "name": "§ 6-14",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Disabled vehicles count as junk, and a place storing junk is a junkyard needing a county permit.",
+    "sections": [
+     174,
+     167
+    ],
+    "cites": [
+     {
+      "n": 174,
+      "name": "§ 7-147",
+      "file": "07-junkyards-and-business-licenses.md"
+     },
+     {
+      "n": 167,
+      "name": "§ 7-144",
+      "file": "07-junkyards-and-business-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The 2021 International Property Maintenance Code, which covers property upkeep, is adopted by reference in § 6-1.",
+   "The 2021 South Carolina building, residential, electrical and fire codes are adopted by reference in § 6-1."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 3,
+   "fences": 8,
+   "noise": 8,
+   "trash-and-burning": 30,
+   "parking-and-vehicles": 2,
+   "traffic": 9,
+   "streets-and-sidewalks": 33,
+   "building-and-permits": 34,
+   "zoning": 78,
+   "housing-and-rentals": 12,
+   "nuisances": 14,
+   "business-licenses": 49,
+   "alcohol-and-tobacco": 2,
+   "fire-and-fireworks": 8,
+   "signs": 2,
+   "utilities": 29,
+   "taxes-and-fees": 91,
+   "parks-and-public-property": 8,
+   "public-offenses": 29,
+   "health": 3,
+   "emergencies": 101,
+   "enforcement": 49,
+   "government": 183
+  }
+ }
+}

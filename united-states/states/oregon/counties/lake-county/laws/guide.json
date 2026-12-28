@@ -1,0 +1,621 @@
+{
+ "us-or-lake-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 588,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Authority, title, ordinance numbering, publication",
+    "first": 7,
+    "last": 11,
+    "sections": 4
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-finance.md",
+    "label": "Title 2. Administration and finance",
+    "name": "Administration and finance",
+    "about": "Commission, contracting and purchasing rules, funds, legal counsel, emergencies, penalties",
+    "first": 14,
+    "last": 90,
+    "sections": 58
+   },
+   {
+    "key": "3",
+    "file": "03-county-fees-and-taxes.md",
+    "label": "Title 3. County fees and taxes",
+    "name": "County fees and taxes",
+    "about": "Road, fairground, plumbing and electrical fees, swimming pool rules, lodging tax, liens",
+    "first": 94,
+    "last": 148,
+    "sections": 40
+   },
+   {
+    "key": "5",
+    "file": "05-ambulance-and-social-game-licenses.md",
+    "label": "Title 5. Ambulance and social game licenses",
+    "name": "Ambulance and social game licenses",
+    "about": "Ambulance franchises, service areas, social games licenses, closing hours, license revocation",
+    "first": 153,
+    "last": 215,
+    "sections": 54
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, fees, vicious dogs, impoundment, biting dogs, kennels, animal trespass",
+    "first": 218,
+    "last": 235,
+    "sections": 17
+   },
+   {
+    "key": "8",
+    "file": "08-waste-weeds-and-burning.md",
+    "label": "Title 8. Waste, weeds and burning",
+    "name": "Waste, weeds and burning",
+    "about": "Solid waste, used tires, noxious weeds, road hazards, open burning, pesticide storage",
+    "first": 241,
+    "last": 345,
+    "sections": 93
+   },
+   {
+    "key": "9",
+    "file": "09.md",
+    "label": "Title 9",
+    "name": "",
+    "about": "Purpose, standards, providing premises or a motor vehicle for consumption",
+    "first": 348,
+    "last": 351,
+    "sections": 3
+   },
+   {
+    "key": "10",
+    "file": "10-atvs-and-traffic-rules.md",
+    "label": "Title 10. ATVs and traffic rules",
+    "name": "ATVs and traffic rules",
+    "about": "ATV operation, helmets, speed limits, roadway designations, snowmobiles, parking regulations",
+    "first": 354,
+    "last": 384,
+    "sections": 30
+   },
+   {
+    "key": "12",
+    "file": "12-road-names-and-addresses.md",
+    "label": "Title 12. Road names and addresses",
+    "name": "Road names and addresses",
+    "about": "Road naming applications, fees, address assignment, rural addresses, ways of necessity",
+    "first": 390,
+    "last": 406,
+    "sections": 16
+   },
+   {
+    "key": "13",
+    "file": "13-sanitary-sewer-rules.md",
+    "label": "Title 13. Sanitary sewer rules",
+    "name": "Sanitary sewer rules",
+    "about": "State rules, main line installation, sewer connections, sanitary district property, penalties",
+    "first": 409,
+    "last": 416,
+    "sections": 8
+   },
+   {
+    "key": "15",
+    "file": "15-electrical-code.md",
+    "label": "Title 15. Electrical code",
+    "name": "Electrical code",
+    "about": "Adopted electrical code, administration, permit exemptions, violation notices, penalties",
+    "first": 420,
+    "last": 425,
+    "sections": 6
+   },
+   {
+    "key": "16",
+    "file": "16-mining-and-reclamation.md",
+    "label": "Title 16. Mining and reclamation",
+    "name": "Mining and reclamation",
+    "about": "Mining permits, operational requirements, reclamation, county mining operations, surface mining",
+    "first": 429,
+    "last": 437,
+    "sections": 9
+   },
+   {
+    "key": "17",
+    "file": "17-land-division.md",
+    "label": "Title 17. Land division",
+    "name": "Land division",
+    "about": "Subdivision creation, tentative plats, surveyor field notes, county approval",
+    "first": 441,
+    "last": 441,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-1.md",
+    "label": "Title 18. Zoning code (part 1 of 3)",
+    "name": "Zoning code",
+    "about": "Zone classifications, rural and suburban zones, zoning permits, conditional uses, parking",
+    "part": 1,
+    "parts": 3,
+    "first": 445,
+    "last": 538,
+    "sections": 82
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-2.md",
+    "label": "Title 18. Zoning code (part 2 of 3)",
+    "name": "Zoning code",
+    "about": "Public facility zone, conditional uses, historic sites, solar access, signs",
+    "part": 2,
+    "parts": 3,
+    "first": 540,
+    "last": 632,
+    "sections": 83
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-code-3.md",
+    "label": "Title 18. Zoning code (part 3 of 3)",
+    "name": "Zoning code",
+    "about": "Zone amendments, major partitions, variances, temporary uses, farm and nonfarm uses, mining",
+    "part": 3,
+    "parts": 3,
+    "first": 634,
+    "last": 729,
+    "sections": 84
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be licensed by six months old or when permanent teeth appear, renewed each January 1, with rabies proof. Dogs running at large in Lakeview or Paisley urban growth areas are nuisances.",
+    "sections": [
+     220,
+     229,
+     221
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "§ 6.05.030",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 229,
+      "name": "§ 6.05.120",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 221,
+      "name": "§ 6.05.040",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owning a vicious dog is barred except licensed watchdogs. A dog that bites a person without provocation is a public nuisance and counts as vicious.",
+    "sections": [
+     222,
+     229,
+     219
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 6.05.050",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 229,
+      "name": "§ 6.05.120",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 219,
+      "name": "§ 6.05.020",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, brush or grass over eight inches are a nuisance if they harbor rodents, cause a fire hazard, or unreasonably interfere with use, within 50 feet of a property line or building.",
+    "sections": [
+     243,
+     264
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 8.05.030",
+      "file": "08-waste-weeds-and-burning.md"
+     },
+     {
+      "n": 264,
+      "name": "§ 8.05.240",
+      "file": "08-waste-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences need no permit, but in nonresource zones a fence over six feet needs a building permit. Barbed wire is barred outside resource zones unless the county approves.",
+    "sections": [
+     606
+    ],
+    "cites": [
+     {
+      "n": 606,
+      "name": "§ 18.100.120",
+      "file": "18-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves, trash or garbage is banned unless allowed here. Permits issue only on green days, for Lakeview area residents, and waste is never burned.",
+    "sections": [
+     306,
+     313,
+     314
+    ],
+    "cites": [
+     {
+      "n": 306,
+      "name": "§ 8.25.060",
+      "file": "08-waste-weeds-and-burning.md"
+     },
+     {
+      "n": 313,
+      "name": "§ 8.25.130",
+      "file": "08-waste-weeds-and-burning.md"
+     },
+     {
+      "n": 314,
+      "name": "§ 8.25.140",
+      "file": "08-waste-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Personal use of legal fireworks is allowed June 23 to July 11 for July 4 celebrations. Fireworks are banned during a countywide burn ban.",
+    "sections": [
+     307,
+     306
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "§ 8.25.070",
+      "file": "08-waste-weeds-and-burning.md"
+     },
+     {
+      "n": 306,
+      "name": "§ 8.25.060",
+      "file": "08-waste-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, trailers and RVs may be stored on a lot, including within yard and setback areas, but may not be used as an accessory use. These rules don't address street parking.",
+    "sections": [
+     596
+    ],
+    "cites": [
+     {
+      "n": 596,
+      "name": "§ 18.100.020",
+      "file": "18-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs may use streets under Oregon's ATV conditions (ORS 821.200), but not on US 395, US 20, OR 31 or OR 140 in the county, except to cross.",
+    "sections": [
+     356
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 10.05.030",
+      "file": "10-atvs-and-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable, abandoned or unlicensed vehicles must be fully enclosed in a building or carport, unless the owner is licensed to store discarded vehicles.",
+    "sections": [
+     243,
+     241
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 8.05.030",
+      "file": "08-waste-weeds-and-burning.md"
+     },
+     {
+      "n": 241,
+      "name": "§ 8.05.010",
+      "file": "08-waste-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Snow pushed from adjoining land onto a sidewalk or road, or left blocking a public way, is a public nuisance.",
+    "sections": [
+     243
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 8.05.030",
+      "file": "08-waste-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Minor repairs need no permit, as the building official decides. Altering or demolishing a significant historic building listed in the county inventory needs a permit.",
+    "sections": [
+     423,
+     585
+    ],
+    "cites": [
+     {
+      "n": 423,
+      "name": "§ 15.05.040",
+      "file": "15-electrical-code.md"
+     },
+     {
+      "n": 585,
+      "name": "§ 18.90.080",
+      "file": "18-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A fee schedule lists $275 for a first pool or spa and $165 for each additional one. The schedule does not say which permit it covers.",
+    "sections": [
+     118
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "Swimming Pools",
+      "file": "03-county-fees-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage or yard sale signs on the sale property are exempt from the sign rules if up to eight square feet and taken down when the sale ends.",
+    "sections": [
+     621
+    ],
+    "cites": [
+     {
+      "n": 621,
+      "name": "§ 18.110.050",
+      "file": "18-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses are conditional uses. A limited one is run by the resident inside the home or an existing outbuilding, in 25 percent of the main floor at most. Up to five workers are allowed.",
+    "sections": [
+     644,
+     645
+    ],
+    "cites": [
+     {
+      "n": 644,
+      "name": "§ 18.120.050",
+      "file": "18-zoning-code-3.md"
+     },
+     {
+      "n": 645,
+      "name": "§ 18.120.060",
+      "file": "18-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew is set only for an emergency area, after a state of emergency is declared in unincorporated Lake County, or at a city's request.",
+    "sections": [
+     68
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "§ 2.40.030",
+      "file": "02-administration-and-finance.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on private property is allowed up to 21 days in six months. Days 8 to 21 need a posted permit. Only the owner or someone with written permission may camp.",
+    "sections": [
+     349
+    ],
+    "cites": [
+     {
+      "n": 349,
+      "name": "§ 9.05.020",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Outside city limits, stored waste that is hazardous, smells, or looks unsightly is a nuisance. Solid waste may only go to disposal sites the board approves.",
+    "sections": [
+     272,
+     274,
+     243
+    ],
+    "cites": [
+     {
+      "n": 272,
+      "name": "§ 8.10.060",
+      "file": "08-waste-weeds-and-burning.md"
+     },
+     {
+      "n": 274,
+      "name": "§ 8.10.080",
+      "file": "08-waste-weeds-and-burning.md"
+     },
+     {
+      "n": 243,
+      "name": "§ 8.05.030",
+      "file": "08-waste-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Dog violations carry a fine of $10 to $1,000 plus costs. Chapter 8.05 violations cost up to $750, each day a separate violation. Chapter 8.15 fines start at $100.",
+    "sections": [
+     231,
+     252,
+     290
+    ],
+    "cites": [
+     {
+      "n": 231,
+      "name": "§ 6.05.140",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 252,
+      "name": "§ 8.05.120",
+      "file": "08-waste-weeds-and-burning.md"
+     },
+     {
+      "n": 290,
+      "name": "§ 8.15.040",
+      "file": "08-waste-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Non-living accessory buildings like sheds may sit in side or rear yards, at least three feet from the property line, except a corner lot's street side yard.",
+    "sections": [
+     596
+    ],
+    "cites": [
+     {
+      "n": 596,
+      "name": "§ 18.100.020",
+      "file": "18-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making or allowing loud, disturbing or unnecessary noise that annoys or endangers others is a nuisance. That includes noisy animals, vehicles, engines and amplified devices.",
+    "sections": [
+     243
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 8.05.030",
+      "file": "08-waste-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A dangerous building or structure that endangers the public is a nuisance, and may need repair, vacating or demolition to correct it.",
+    "sections": [
+     243
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 8.05.030",
+      "file": "08-waste-weeds-and-burning.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "short-term-rentals",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "The Electrical Specialty Code, adopted by reference in the building chapter (§ 15.05.030)."
+  ],
+  "topics": {
+   "pets-and-animals": 26,
+   "yards-and-weeds": 15,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 41,
+   "parking-and-vehicles": 14,
+   "traffic": 30,
+   "streets-and-sidewalks": 31,
+   "building-and-permits": 23,
+   "zoning": 230,
+   "housing-and-rentals": 20,
+   "nuisances": 30,
+   "home-business": 6,
+   "business-licenses": 29,
+   "alcohol-and-tobacco": 3,
+   "fire-and-fireworks": 13,
+   "signs": 20,
+   "utilities": 14,
+   "taxes-and-fees": 56,
+   "parks-and-public-property": 69,
+   "public-offenses": 21,
+   "health": 51,
+   "emergencies": 18,
+   "enforcement": 87,
+   "government": 85
+  }
+ }
+}

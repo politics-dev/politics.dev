@@ -1,0 +1,661 @@
+{
+ "us-pa-bloomsburg-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 857,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Council president and member pay, compensation of council",
+    "first": 13,
+    "last": 13,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-town-government-and-pensions-1.md",
+    "label": "Chapter 1. Town government and pensions (part 1 of 2)",
+    "name": "Town government and pensions",
+    "about": "Auditor, bond, planning commission, municipal authority, police pension, benefits",
+    "part": 1,
+    "parts": 2,
+    "first": 14,
+    "last": 82,
+    "sections": 65
+   },
+   {
+    "key": "1",
+    "file": "01-town-government-and-pensions-2.md",
+    "label": "Chapter 1. Town government and pensions (part 2 of 2)",
+    "name": "Town government and pensions",
+    "about": "Fire fighters' relief association, fire loss, emergency response costs, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 83,
+    "last": 102,
+    "sections": 18
+   },
+   {
+    "key": "2",
+    "file": "02-animals-and-pets.md",
+    "label": "Chapter 2. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Animal definitions, prohibited animals, feces removal, noise, town park, penalties",
+    "first": 104,
+    "last": 120,
+    "sections": 17
+   },
+   {
+    "key": "3",
+    "file": "03-bicycles-and-pedalcycles.md",
+    "label": "Chapter 3. Bicycles and pedalcycles",
+    "name": "Bicycles and pedalcycles",
+    "about": "Pedalcycle operation, safety equipment, bike paths, impounding, penalties",
+    "first": 122,
+    "last": 134,
+    "sections": 13
+   },
+   {
+    "key": "5",
+    "file": "05-code-enforcement.md",
+    "label": "Chapter 5. Code enforcement",
+    "name": "Code enforcement",
+    "about": "Code enforcement office, permits, fees, property maintenance code, appeals",
+    "first": 137,
+    "last": 155,
+    "sections": 19
+   },
+   {
+    "key": "6",
+    "file": "06-public-safety-and-conduct.md",
+    "label": "Chapter 6. Public safety and conduct",
+    "name": "Public safety and conduct",
+    "about": "Alarms, open containers, public obstruction, parental responsibility, police costs",
+    "first": 161,
+    "last": 235,
+    "sections": 74
+   },
+   {
+    "key": "7",
+    "file": "07-fire-prevention.md",
+    "label": "Chapter 7. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Stove permits, chimney cleaning, smoke detectors, false alarms, fire code",
+    "first": 237,
+    "last": 277,
+    "sections": 40
+   },
+   {
+    "key": "8",
+    "file": "08-floodplain-management.md",
+    "label": "Chapter 8. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain permits, floodplain areas, elevation rules, manufactured homes, penalties",
+    "first": 284,
+    "last": 330,
+    "sections": 46
+   },
+   {
+    "key": "10",
+    "file": "10-fires-and-vegetation.md",
+    "label": "Chapter 10. Fires and vegetation",
+    "name": "Fires and vegetation",
+    "about": "Hedge height, tree trimming, nuisances, fires and bonfires, abatement orders",
+    "first": 333,
+    "last": 360,
+    "sections": 28
+   },
+   {
+    "key": "11",
+    "file": "11.md",
+    "label": "Chapter 11",
+    "name": "",
+    "about": "Occupant duties, license types, renewals, fees, suspension or revocation, appeals",
+    "first": 363,
+    "last": 378,
+    "sections": 16
+   },
+   {
+    "key": "13",
+    "file": "13-business-licenses.md",
+    "label": "Chapter 13. Business licenses",
+    "name": "Business licenses",
+    "about": "Business licenses, hearings, social gatherings, secondhand goods records, street vending",
+    "first": 382,
+    "last": 430,
+    "sections": 48
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking-1.md",
+    "label": "Chapter 15. Traffic and parking (part 1 of 2)",
+    "name": "Traffic and parking",
+    "about": "Street closings, turn limits, parking meters, mobile app parking, parking permits",
+    "part": 1,
+    "parts": 2,
+    "first": 437,
+    "last": 499,
+    "sections": 61
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking-2.md",
+    "label": "Chapter 15. Traffic and parking (part 2 of 2)",
+    "name": "Traffic and parking",
+    "about": "Impounding, towing and storage, booting fees, skates and skateboards, snow emergencies",
+    "part": 2,
+    "parts": 2,
+    "first": 500,
+    "last": 543,
+    "sections": 44
+   },
+   {
+    "key": "18",
+    "file": "18.md",
+    "label": "Chapter 18",
+    "name": "",
+    "about": "Administering authority duties, committee seat, appeals board, annual budget, audit",
+    "first": 547,
+    "last": 552,
+    "sections": 5
+   },
+   {
+    "key": "20",
+    "file": "20-garbage-and-recycling.md",
+    "label": "Chapter 20. Garbage and recycling",
+    "name": "Garbage and recycling",
+    "about": "Dumping and litter, waste storage, collection hours, dumpsters, recycling, leaf waste",
+    "first": 559,
+    "last": 583,
+    "sections": 25
+   },
+   {
+    "key": "21",
+    "file": "21-street-excavation-and-sidewalks.md",
+    "label": "Chapter 21. Street excavation and sidewalks",
+    "name": "Street excavation and sidewalks",
+    "about": "Excavation permits, bonds, sidewalk maintenance, snow removal, right-of-way work",
+    "first": 589,
+    "last": 630,
+    "sections": 41
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-and-land-development-1.md",
+    "label": "Chapter 22. Subdivision and land development (part 1 of 2)",
+    "name": "Subdivision and land development",
+    "about": "Subdivision procedures, streets, lots, erosion control, floodplain design",
+    "part": 1,
+    "parts": 2,
+    "first": 632,
+    "last": 656,
+    "sections": 24
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-and-land-development-2.md",
+    "label": "Chapter 22. Subdivision and land development (part 2 of 2)",
+    "name": "Subdivision and land development",
+    "about": "Site design, landscaping, loading, signs, utilities, fees, waivers",
+    "part": 2,
+    "parts": 2,
+    "first": 657,
+    "last": 692,
+    "sections": 36
+   },
+   {
+    "key": "24",
+    "file": "24-local-taxes.md",
+    "label": "Chapter 24. Local taxes",
+    "name": "Local taxes",
+    "about": "Earned income tax, transfer tax, gross volume records, returns, penalties, liens",
+    "first": 698,
+    "last": 765,
+    "sections": 66
+   },
+   {
+    "key": "25",
+    "file": "25-shade-trees.md",
+    "label": "Chapter 25. Shade trees",
+    "name": "Shade trees",
+    "about": "Tree commission, cutting and pruning, planting specs, root zones, penalties",
+    "first": 768,
+    "last": 806,
+    "sections": 39
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-1.md",
+    "label": "Chapter 27. Zoning (part 1 of 5)",
+    "name": "Zoning",
+    "about": "Land use table, district rules, accessory uses, yard encroachments, solar systems",
+    "part": 1,
+    "parts": 5,
+    "first": 822,
+    "last": 884,
+    "sections": 58
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-2.md",
+    "label": "Chapter 27. Zoning (part 2 of 5)",
+    "name": "Zoning",
+    "about": "Special exceptions, conditional uses, sign rules, prohibited and exempt signs",
+    "part": 2,
+    "parts": 5,
+    "first": 885,
+    "last": 899,
+    "sections": 15
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-3.md",
+    "label": "Chapter 27. Zoning (part 3 of 5)",
+    "name": "Zoning",
+    "about": "Nonconforming lots and uses, zoning hearing board, appeals, enforcement, fees",
+    "part": 3,
+    "parts": 5,
+    "first": 900,
+    "last": 933,
+    "sections": 34
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-4.md",
+    "label": "Chapter 27. Zoning (part 4 of 5)",
+    "name": "Zoning",
+    "about": "Historic district designation, historic review board, certificates of appropriateness",
+    "part": 4,
+    "parts": 5,
+    "first": 934,
+    "last": 953,
+    "sections": 19
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-5.md",
+    "label": "Chapter 27. Zoning (part 5 of 5)",
+    "name": "Zoning",
+    "about": "Zoning map amendments, bond issues and loans, franchises, sewer rules",
+    "part": 5,
+    "parts": 5,
+    "first": 956,
+    "last": 965,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six domestic fowl per property, no roosters. They must be enclosed, and no part of the enclosure may be within 15 feet of any dwelling.",
+    "sections": [
+     107,
+     105
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "§ 2-203",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 105,
+      "name": "§ 2-201",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences: four feet max in front yards, six feet in side and rear yards. Corner lots: four feet within 30 feet of the front line. Electric fences are banned.",
+    "sections": [
+     864
+    ],
+    "cites": [
+     {
+      "n": 864,
+      "name": "§ 27-507",
+      "file": "27-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and other vegetation may not exceed six inches on any premises or the roadway strip between the property line and the street. Edible plants and useful or ornamental plantings are excluded.",
+    "sections": [
+     333
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 10-101",
+      "file": "10-fires-and-vegetation.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners, occupants and tenants must clear sidewalk snow and ice within 12 hours after it stops falling. If not, the Town may clear it and bill the owner plus 25%.",
+    "sections": [
+     617,
+     618
+    ],
+    "cites": [
+     {
+      "n": 617,
+      "name": "§ 21-301",
+      "file": "21-street-excavation-and-sidewalks.md"
+     },
+     {
+      "n": 618,
+      "name": "§ 21-302",
+      "file": "21-street-excavation-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Every property owner must provide regular trash collection, either by an approved method or a private hauler under contract. Private haulers may collect only 5:00 a.m. to 5:00 p.m.",
+    "sections": [
+     563
+    ],
+    "cites": [
+     {
+      "n": 563,
+      "name": "§ 20-105",
+      "file": "20-garbage-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit is required before a structure is erected or altered, or its use changed. The code officer decides residential building permit applications within 15 business days.",
+    "sections": [
+     927,
+     139
+    ],
+    "cites": [
+     {
+      "n": 927,
+      "name": "§ 27-1006",
+      "file": "27-zoning-3.md"
+     },
+     {
+      "n": 139,
+      "name": "§ 5-103",
+      "file": "05-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached accessory structures must sit 3 feet from a side property line and 5 feet from a rear property line. Erecting any structure needs a zoning permit.",
+    "sections": [
+     867,
+     927
+    ],
+    "cites": [
+     {
+      "n": 867,
+      "name": "§ 27-509",
+      "file": "27-zoning-1.md"
+     },
+     {
+      "n": 927,
+      "name": "§ 27-1006",
+      "file": "27-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "For private recreation, where the zone permits: pools may not be in front yards, must sit at least 5 feet from side and rear lines, and must meet the International Building Code.",
+    "sections": [
+     858
+    ],
+    "cites": [
+     {
+      "n": 858,
+      "name": "§ 27-502",
+      "file": "27-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 17 may not be in public places 11 p.m. to 6 a.m. Sunday through Thursday nights, or midnight to 6 a.m. Saturday and Sunday mornings, unless with a parent or on work or emergency.",
+    "sections": [
+     209,
+     208
+    ],
+    "cites": [
+     {
+      "n": 209,
+      "name": "§ 6-803",
+      "file": "06-public-safety-and-conduct.md"
+     },
+     {
+      "n": 208,
+      "name": "§ 6-802",
+      "file": "06-public-safety-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Radios and similar devices may not cause a noise disturbance across a property line at any time. Yelling or shouting that disturbs others from 10 p.m. to 7 a.m. is banned.",
+    "sections": [
+     343,
+     112
+    ],
+    "cites": [
+     {
+      "n": 343,
+      "name": "§ 10-204",
+      "file": "10-fires-and-vegetation.md"
+     },
+     {
+      "n": 112,
+      "name": "§ 2-303",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "A peddler needs a Town license: apply, pay the fee, carry the license, and show it to police or officials on request.",
+    "sections": [
+     387
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 13-105",
+      "file": "13-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Stored RVs may not sit in front of the building setback line, and on vacant lots must sit behind the front yard setback. Unmetered street parking is for private passenger vehicles only.",
+    "sections": [
+     492,
+     866
+    ],
+    "cites": [
+     {
+      "n": 492,
+      "name": "§ 15-602",
+      "file": "15-traffic-and-parking-1.md"
+     },
+     {
+      "n": 866,
+      "name": "§ 27-508",
+      "file": "27-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts, ATVs and utility vehicles may not run on bike paths or bike lanes unless the Town designates them.",
+    "sections": [
+     123
+    ],
+    "cites": [
+     {
+      "n": 123,
+      "name": "§ 3-102",
+      "file": "03-bicycles-and-pedalcycles.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned motor vehicles count as junk, and outdoor junk storage is allowed only in an approved junkyard.",
+    "sections": [
+     935
+    ],
+    "cites": [
+     {
+      "n": 935,
+      "name": "§ 27-1102",
+      "file": "27-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Failing to correct a violation the code officer ordered is a summary offense: fine up to $1,000 and costs, up to 10 days imprisonment, each day counted separately.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "§ 5-107",
+      "file": "05-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe or unfit buildings are public nuisances. The code officer may order the owner to vacate, repair or demolish them; ignoring the order risks a fine up to $1,000 a day.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "§ 5-107",
+      "file": "05-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "On the Columbia County flood levee system, fireworks need county permission. Fines run $50 to $600.",
+    "sections": [
+     329,
+     330
+    ],
+    "cites": [
+     {
+      "n": 329,
+      "name": "§ 8-911",
+      "file": "08-floodplain-management.md"
+     },
+     {
+      "n": 330,
+      "name": "§ 8-912",
+      "file": "08-floodplain-management.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous animals are prohibited. The code defines them as animals that threaten life or limb, such as wolves or bobcats. No dog breed is named in these sections.",
+    "sections": [
+     104,
+     105
+    ],
+    "cites": [
+     {
+      "n": 104,
+      "name": "§ 2-101",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 105,
+      "name": "§ 2-201",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "burning",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Uniform Construction Code, the state building code (34 Pa. Code ch. 401-405): adopted by § 5-302.",
+   "International Building Code, which pools must follow: cited in § 27-502.",
+   "Official Zoning Map showing district boundaries: adopted by § 27-203."
+  ],
+  "topics": {
+   "pets-and-animals": 14,
+   "yards-and-weeds": 49,
+   "fences": 3,
+   "noise": 12,
+   "trash-and-burning": 28,
+   "parking-and-vehicles": 83,
+   "traffic": 46,
+   "streets-and-sidewalks": 86,
+   "building-and-permits": 67,
+   "zoning": 161,
+   "housing-and-rentals": 41,
+   "nuisances": 23,
+   "home-business": 1,
+   "business-licenses": 60,
+   "alcohol-and-tobacco": 15,
+   "fire-and-fireworks": 57,
+   "signs": 15,
+   "utilities": 29,
+   "taxes-and-fees": 107,
+   "parks-and-public-property": 10,
+   "public-offenses": 62,
+   "health": 12,
+   "emergencies": 54,
+   "enforcement": 115,
+   "government": 156
+  }
+ }
+}

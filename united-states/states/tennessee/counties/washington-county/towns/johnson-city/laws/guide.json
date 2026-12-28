@@ -1,0 +1,421 @@
+{
+ "us-tn-johnson-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 171,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adoption procedures set by city charter",
+    "first": 3,
+    "last": 12,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-amendments.md",
+    "label": "Chapter 1. Code amendments",
+    "name": "Code amendments",
+    "about": "How code amendments are made, code supplementation",
+    "first": 13,
+    "last": 34,
+    "sections": 18
+   },
+   {
+    "key": "5",
+    "file": "05-notes-and-bonds.md",
+    "label": "Chapter 5. Notes and bonds",
+    "name": "Notes and bonds",
+    "about": "Notes payable, city bonds in treasury, definitions",
+    "first": 35,
+    "last": 46,
+    "sections": 9
+   },
+   {
+    "key": "8",
+    "file": "08-beer-permits.md",
+    "label": "Chapter 8. Beer permits",
+    "name": "Beer permits",
+    "about": "Beer sales hours, minors, special event licenses, wholesale fees, street festivals",
+    "first": 49,
+    "last": 66,
+    "sections": 16
+   },
+   {
+    "key": "9",
+    "file": "09.md",
+    "label": "Chapter 9",
+    "name": "",
+    "about": "Shooting galleries, X-rated films, massage parlor permits, delivery weight verification",
+    "first": 68,
+    "last": 92,
+    "sections": 24
+   },
+   {
+    "key": "10",
+    "file": "10-1.md",
+    "label": "Chapter 10 (part 1 of 2)",
+    "name": "",
+    "about": "Animal and animal control officer definitions",
+    "part": 1,
+    "parts": 2,
+    "first": 95,
+    "last": 102,
+    "sections": 7
+   },
+   {
+    "key": "10",
+    "file": "10-2.md",
+    "label": "Chapter 10 (part 2 of 2)",
+    "name": "",
+    "about": "Alarm system users, alarm reliability, enforcement, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 103,
+    "last": 114,
+    "sections": 10
+   },
+   {
+    "key": "13",
+    "file": "13-unfit-property.md",
+    "label": "Chapter 13. Unfit property",
+    "name": "Unfit property",
+    "about": "Unsuitable conditions, dead tree removal, nuisance abatement, liens",
+    "first": 115,
+    "last": 126,
+    "sections": 11
+   },
+   {
+    "key": "14",
+    "file": "14.md",
+    "label": "Chapter 14",
+    "name": "",
+    "about": "General purpose, application, environmental and welfare protection",
+    "first": 128,
+    "last": 137,
+    "sections": 9
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-vehicles.md",
+    "label": "Chapter 15. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Turn positions, freight loading zones, bus and taxi stops",
+    "first": 139,
+    "last": 158,
+    "sections": 19
+   },
+   {
+    "key": "16",
+    "file": "16-wireless-facilities.md",
+    "label": "Chapter 16. Wireless facilities",
+    "name": "Wireless facilities",
+    "about": "Small wireless definitions, FY 2028-2029 connection fees",
+    "first": 160,
+    "last": 175,
+    "sections": 12
+   },
+   {
+    "key": "18",
+    "file": "18-1.md",
+    "label": "Chapter 18 (part 1 of 3)",
+    "name": "",
+    "about": "Sewer permits and inspection fees outside city limits, existing systems",
+    "part": 1,
+    "parts": 3,
+    "first": 176,
+    "last": 178,
+    "sections": 3
+   },
+   {
+    "key": "18",
+    "file": "18-2.md",
+    "label": "Chapter 18 (part 2 of 3)",
+    "name": "",
+    "about": "Judicial remedies, wastewater rates, water tenant deposits, main connections, fees",
+    "part": 2,
+    "parts": 3,
+    "first": 179,
+    "last": 203,
+    "sections": 20
+   },
+   {
+    "key": "18",
+    "file": "18-3.md",
+    "label": "Chapter 18 (part 3 of 3)",
+    "name": "",
+    "about": "Erosion and sediment control design standards, construction runoff",
+    "part": 3,
+    "parts": 3,
+    "first": 204,
+    "last": 217,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats six months or older must be spayed or neutered unless exempt; exempt animals need an unaltered registration certificate. Dogs must be leashed in city parks.",
+    "sections": [
+     96,
+     214
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "Section",
+      "file": "10-1.md"
+     },
+     {
+      "n": 214,
+      "name": "Section",
+      "file": "18-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The city collects garbage, household trash and yard trash in containers from homes at least once a week, from the curb or an approved alley. Severe weather can suspend it.",
+    "sections": [
+     164
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "Section",
+      "file": "16-wireless-facilities.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Developed land inside city limits may not have grass, weeds or vegetation over 12 inches tall. Cultivated gardens, flowers, ornamental grasses, trees and shrubs are excluded.",
+    "sections": [
+     112
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "Section",
+      "file": "10-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "You need a permit from the chief building official before you build, alter, repair, move or demolish any building, sign or structure. Replacing a plumbing fixture needs none.",
+    "sections": [
+     106
+    ],
+    "cites": [
+     {
+      "n": 106,
+      "name": "Section",
+      "file": "10-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned unless an exception in the chapter applies or you hold a valid city open burning permit, and it must not create a public nuisance.",
+    "sections": [
+     46
+    ],
+    "cites": [
+     {
+      "n": 46,
+      "name": "Section",
+      "file": "05-notes-and-bonds.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales need a free permit displayed at the house. Sales run 7:30 a.m. to 7 p.m., last up to three days, and up to three per address a year.",
+    "sections": [
+     90
+    ],
+    "cites": [
+     {
+      "n": 90,
+      "name": "Section",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "The noise chapter sets maximum sound levels for residential zones, bans nuisance noises, and lists exceptions.",
+    "sections": [
+     102
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "Section",
+      "file": "10-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Loitering on streets, sidewalks, or in or around public places between midnight and 5 a.m. is banned for everyone, not just minors.",
+    "sections": [
+     98
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "Section",
+      "file": "10-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks, buses and RVs over 8,000 pounds, 8 feet tall or 20 feet long may not be left parked on city streets past a set time limit.",
+    "sections": [
+     146
+    ],
+    "cites": [
+     {
+      "n": 146,
+      "name": "§ 15-1118",
+      "file": "15-traffic-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned vehicles must be moved to lawful storage within 10 days of notice. Junk may be stored only in a zone allowing it, and out of view.",
+    "sections": [
+     149,
+     78
+    ],
+    "cites": [
+     {
+      "n": 149,
+      "name": "Section",
+      "file": "15-traffic-and-vehicles.md"
+     },
+     {
+      "n": 78,
+      "name": "Section",
+      "file": "09.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In city parks, overnight camping by organized groups needs a director's permit. Trailers, RVs or other movable structures may not be used for overnight stays without the director's written permission.",
+    "sections": [
+     213
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "Section",
+      "file": "18-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Unfenced or unscreened swimming pools count as nuisances under the housing code. Pool water may go into storm drains only if dechlorinated.",
+    "sections": [
+     113,
+     202
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "Section",
+      "file": "10-2.md"
+     },
+     {
+      "n": 202,
+      "name": "Section",
+      "file": "18-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "For violating the sewer discharge rules, a conviction can mean a fine of up to $10,000 or the state maximum if higher, per violation per day, or jail, or both.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "§ 18-311",
+      "file": "18-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The building code: the 2018 International Building Code and its appendix, adopted by reference in § 12-301.",
+   "Fire and other 2018 International codes adopted by reference in § 7-201; the excerpt cuts off which volumes."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 5,
+   "noise": 1,
+   "trash-and-burning": 9,
+   "parking-and-vehicles": 8,
+   "traffic": 25,
+   "streets-and-sidewalks": 10,
+   "building-and-permits": 8,
+   "zoning": 4,
+   "housing-and-rentals": 8,
+   "nuisances": 16,
+   "home-business": 1,
+   "business-licenses": 27,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 4,
+   "signs": 3,
+   "utilities": 33,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 8,
+   "public-offenses": 19,
+   "health": 19,
+   "emergencies": 1,
+   "enforcement": 17,
+   "government": 27
+  }
+ }
+}

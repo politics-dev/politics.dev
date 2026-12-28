@@ -1,0 +1,129 @@
+# Courts and penalties across Oklahoma
+
+[United States](../../../README.md) › [Oklahoma](../README.md) › **Courts and penalties**
+
+57 places in this repo have sections about court, penalties, citations, hearings, appeals. Compare how each one handles it, or find an idea worth adapting. Topics and answers are an AI-written guide, not the law, and a place that isn't listed can still have a rule.
+
+## What if I break a rule?
+
+| Place | Answer | Law |
+| --- | --- | --- |
+| Ada, OK | Violations are misdemeanors, fined up to $500 plus $25 court costs. Each day of a continuing violation counts separately. Stormwater and wastewater violations: up to $1,000 or 90 days. | [§ 1-11](../counties/pontotoc-county/towns/ada/laws/city-code-locus/b01-general-code-provisions.md#119) |
+| Altus, OK | Violations without a stated penalty carry a fine up to $750 including costs, or up to 60 days in jail, or both. Speeding and parking have their own caps. | [§ 1-13](../counties/jackson-county/towns/altus/laws/city-code-locus/01-general-code-provisions.md#137) |
+| Alva, OK | Where no penalty is set, violations carry a fine up to $750 ($800 for alcohol or drug offenses). Each day a violation continues is a separate offense. | [§ 1-14](../counties/woods-county/towns/alva/laws/city-code-locus/01-general-code-provisions.md#17) |
+| Ardmore, OK | Most violations: fine up to $750 plus costs; speeding and parking, up to $200. Each violation is a separate offense. Fire code: up to $200, a new offense every 10 days. | [§ 1-4](../counties/carter-county/towns/ardmore/laws/city-code-locus/01-general-code-provisions.md#120), [§ 10-23](../counties/carter-county/towns/ardmore/laws/city-code-locus/10-fire-and-flood-rules.md#654) |
+| Bartlesville, OK | Violations with no set penalty carry a fine up to $500 plus costs. Each day of a continuing violation is a new offense. | [§ 1-18](../counties/washington-county/towns/bartlesville/laws/city-code-locus/01-general-code-provisions.md#111) |
+| Beaver Town, OK | Where no penalty is set, a violation carries a fine up to $200. Under the building chapter, each day a violation continues is a separate offense. | [§ 1-108](../counties/beaver-county/towns/beaver-town/laws/city-code-locus/01-general-code-provisions.md#14), [§ 5-103](../counties/beaver-county/towns/beaver-town/laws/city-code-locus/05-building-code-and-fair-housing.md#72) |
+| Broken Arrow, OK | Class A offense: $100 to $750 fine, 5 to 60 days jail, or both. Class B, including zoning and building codes: $75 to $750. | [§ 1-8](../counties/tulsa-county/towns/broken-arrow/laws/city-code-locus/01-general-code-provisions.md#78) |
+| Broken Bow, OK | Where no other penalty applies, violating the code is fined up to $750. Wastewater violations can reach $1,000, and alcohol or drug traffic offenses $800. | [§ 1-12](../counties/mccurtain-county/towns/broken-bow/laws/city-code-locus/01-general-code-provisions.md#38) |
+| Carnegie Town, OK | A violation is fined up to the limit in section 1-9-22, and each day counts as a separate offense. Unpaid fines may be enforced by jail time or by work at $25 to $50 a day. | [Chapter 5](../counties/caddo-county/towns/carnegie-town/laws/city-code-locus/01-town-government-and-court.md#24), [§ 1-9-23](../counties/caddo-county/towns/carnegie-town/laws/city-code-locus/01-town-government-and-court.md#65) |
+| Carney Town, OK | Each day a violation continues is a separate offense. Maximum fines are $750 for most offenses, $200 for speeding or parking, and $800 for alcohol or drug offenses. | [§ 1-15](../counties/lincoln-county/towns/carney-town/laws/city-code-locus/01-general-code-provisions.md#33) |
+| Chickasha, OK | Violations are fined up to the legal maximum for non-jury trials, plus court costs. Each day a violation continues is a separate offense. | [§ 1-14](../counties/grady-county/towns/chickasha/laws/city-code-locus/01-general-code-provisions.md#136), [§ 12-369](../counties/grady-county/towns/chickasha/laws/city-code-locus/12-vehicle-and-business-licenses-1.md#591) |
+| Claremore, OK | Unless a section sets its own penalty, a violation is fined up to $200, excluding costs. Each day a violation continues is a separate offense. | [§ 10.99](../counties/rogers-county/towns/claremore/laws/city-code-locus/10-general-code-provisions.md#104) |
+| Davis, OK | Violating the code is a misdemeanor, fined up to the state maximum. Each day is a separate offense, though some property rules count each ten days. | [§ 1-4-1](../counties/murray-county/towns/davis/laws/city-code-locus/01-city-administration-and-general-provisions.md#53), [§ 10-5-8](../counties/murray-county/towns/davis/laws/city-code-locus/10-building-and-fire-codes.md#707) |
+| Duncan, OK | Fines for violations are up to $750, and each day is a separate offense. Listed offenses allow up to 60 days in jail. Speeding and parking fines max $200. | [§ 1-108](../counties/stephens-county/towns/duncan/laws/city-code-locus/01-code-rules-and-penalties.md#67) |
+| Durant, OK | Violations with no set penalty carry a fine up to $500 plus costs. Speeding and parking violations are capped at $200 plus costs. Each violation is a separate offense. | [§ 10.99](../counties/bryan-county/towns/durant/laws/city-code-locus/10-code-rules-and-interpretation.md#33) |
+| Eufaula, OK | Violations with no set penalty: fine up to $100, each day a separate offense. Most Part 10 offenses: fine up to $200, up to 30 days jail, unless another penalty applies. | [§ 1-108](../counties/mcintosh-county/towns/eufaula/laws/city-code-locus/01-code-rules-and-penalties.md#22), [Chapter 2](../counties/mcintosh-county/towns/eufaula/laws/city-code-locus/09-public-lands-and-fireworks.md#222) |
+| Gage Town, OK | A violation with no specific penalty is punishable by a fine up to $500. Each day counts as a separate offense. Unpaid fines can lead to jail at $25 a day. | [§ 10.99](../counties/ellis-county/towns/gage-town/laws/city-code-locus/10-code-rules-and-interpretation.md#24), [§ 33.33](../counties/ellis-county/towns/gage-town/laws/city-code-locus/33-town-court.md#96) |
+| Grove, OK | Violations carry a fine up to $750, or up to $800 for alcohol or drug offenses, plus court costs, up to 60 days imprisonment, or both. Each day counts separately. | [§ 1-108](../counties/delaware-county/towns/grove/laws/city-code-locus/01-code-rules-and-penalties.md#31) |
+| Guthrie, OK | Fines vary: loose animal $150 first offense, high grass $200, unnecessary noise $200. Some code violations are up to $100 per day; trash violations $500 per day. | [§ 12-34](../counties/logan-county/towns/guthrie/laws/city-code-locus/b12-municipal-court.md#877), [§ 11-106](../counties/logan-county/towns/guthrie/laws/city-code-locus/b11-food-safety-and-ambulances.md#842), [§ 9-7](../counties/logan-county/towns/guthrie/laws/city-code-locus/b09-garbage-and-trash-collection.md#752) |
+| Guymon, OK | Violations without a set penalty: fine or deferral fee up to $750 with costs. Speeding and parking: up to $200. Alcohol or drug offenses: up to $800. Never above state law. | [§ 1-13](../counties/texas-county/towns/guymon/laws/city-code-locus/01-general-code-rules.md#40) |
+| Hennessey Town, OK | Violations follow the town's general penalty section. For some rules, including sewer and traffic, each day counts as a separate offense. | [§ 150.999](../counties/kingfisher-county/towns/hennessey-town/laws/city-code-locus/150-building-oil-and-gas-rules-2.md#810), [§ 52.99](../counties/kingfisher-county/towns/hennessey-town/laws/city-code-locus/52-sewer-utility.md#261), [§ 111.99](../counties/kingfisher-county/towns/hennessey-town/laws/city-code-locus/111-alcohol-sales.md#556) |
+| Hobart, OK | Where no penalty is set, a violation carries a fine up to $500, and each day counts as a separate offense. | [§ 10.99](../counties/kiowa-county/towns/hobart/laws/city-code-locus/10-general-code-rules.md#66) |
+| Holdenville, OK | Violations without a set penalty carry a fine up to $250 plus costs; each day counts separately. Allowing minors to drink at a gathering carries $500. | [§ 10.99](../counties/hughes-county/towns/holdenville/laws/city-code-locus/10-general-code-rules.md#21), [§ 136.99](../counties/hughes-county/towns/holdenville/laws/city-code-locus/136-tobacco-sales-to-minors.md#862) |
+| Lawton, OK | Violations with no set penalty may bring a fine, jail, or both, as the court decides, within state limits. Parking and speeding fines are capped at $200. | [§ 1-1-119](../counties/comanche-county/towns/lawton/laws/city-code-locus/b01-general-code-rules.md#1240) |
+| Lindsay, OK | Violations with no set penalty carry a fine up to $100, plus $10 costs. Each day a violation continues is a separate offense. Nuisances may be abated by the city. | [§ 1-13](../counties/garvin-county/towns/lindsay/laws/city-code-locus/01-general-provisions.md#134), [§ 33-36](../counties/garvin-county/towns/lindsay/laws/city-code-locus/33-zoning.md#1437) |
+| Madill, OK | Violating city code carries a fine up to $500, or up to $200 for speeding or parking. Each day a violation continues is a separate offense. | [§ 1-108](../counties/marshall-county/towns/madill/laws/city-code-locus/b01-code-rules-and-city-map.md#76) |
+| Mangum, OK | A violation can bring up to 30 days in jail, a fine up to $750, or both. Each day a violation continues is a separate offense. | [§ 1-4-1](../counties/greer-county/towns/mangum/laws/city-code-locus/01-general-code-provisions.md#167) |
+| McAlester, OK | Unless a section sets its own penalty, violations carry a fine up to $500 plus costs. Each day of a continuing violation is a separate offense. Courts may halt it. | [§ 1-9](../counties/pittsburg-county/towns/mcalester/laws/city-code-locus/01-general-code-provisions.md#117) |
+| Miami, OK | Breaking the zoning chapter is a misdemeanor, fined up to $500, and each day counts as a separate offense. Speeding and parking fines are capped at $200. | [§ 26-3](../counties/ottawa-county/towns/miami/laws/city-code-locus/26-zoning-1.md#1322), [§ 1-5](../counties/ottawa-county/towns/miami/laws/city-code-locus/01-general-code-provisions.md#89) |
+| Muskogee, OK | Most violations carry a fine up to $750. Alcohol or drug offenses up to $800. Each day of a continuing violation counts as a separate offense. | [§ 1-14](../counties/muskogee-county/towns/muskogee/laws/city-code-locus/01-general-code-provisions.md#154), [Ordinance no. 3780-a](../counties/muskogee-county/towns/muskogee/laws/city-code-locus/00-front-matter.md#38) |
+| New Cordell, OK | Violations without a set penalty carry a fine up to $500, unless state law sets a different limit. Each day is a separate offense, § 10.99. | [§ 10.99](../counties/washita-county/towns/new-cordell/laws/city-code-locus/10-general-code-provisions.md#19) |
+| North Enid Town, OK | Violating the code is punishable on conviction by a fine up to $750, up to 60 days in jail, or both, unless another section sets a different penalty. | [§ 1-14](../counties/garfield-county/towns/north-enid-town/laws/city-code-locus/01-general-code-provisions.md#34) |
+| Okemah, OK | A violation with no set penalty is a fine up to $500 with court costs, or $200 for speeding or parking. Fines can't exceed state limits. | [§ 1-4-1](../counties/okfuskee-county/towns/okemah/laws/city-code-locus/01-city-government-and-court.md#9) |
+| Oklahoma City, OK | Code violations are misdemeanors: Class A up to $500 fine; Class B up to $1,200 plus costs, or six months in jail. Each day of a continuing violation counts separately. | [Chapter 1 - GENERAL PROVISIONS](../counties/oklahoma-county/towns/oklahoma-city/laws/city-code-locus/00-front-matter.md#43) |
+| Okmulgee, OK | Ordinance violations carry fines under section 1.12.010. Courts may order community service instead of a fine, or add jail up to the maximum for the offense. | [§ 2.80.195](../counties/okmulgee-county/towns/okmulgee/laws/city-code-locus/02-city-administration-and-courts.md#176), [§ 5.34.110](../counties/okmulgee-county/towns/okmulgee/laws/city-code-locus/05-business-licenses-2.md#346) |
+| Perry, OK | Where no penalty is set, the fine can reach $750. Each day a violation continues is a separate offense. | [§ 1-108](../counties/noble-county/towns/perry/laws/city-code-locus/01-general-code-provisions.md#32) |
+| Ponca City, OK | A violation can draw a fine up to the state maximum for municipal courts, plus court costs and state assessments. | [§ 1-4-1](../counties/kay-county/towns/ponca-city/laws/city-code-locus/01-city-government-and-court.md#109) |
+| Poteau, OK | Where no specific penalty is set, a violation can cost up to $500. Each day it continues is a separate offense. Penalties can't exceed the state's for the same offense. | [§ 1-4-1](../counties/le-flore-county/towns/poteau/laws/city-code-locus/01-city-government-and-court.md#14) |
+| Pryor Creek, OK | Fines up to $500 for most violations, plus $150 for nuisance abatement; up to 30 days jail or both. Speeding and parking fines up to $200. Each day is a separate offense. | [§ 10.99](../counties/mayes-county/towns/pryor-creek/laws/city-code-locus/10-general-code-provisions.md#112) |
+| Purcell, OK | Breaking a code rule is a misdemeanor: up to $500 per violation, or up to $200 for traffic rules. Each day a violation continues counts as a separate offense. | [§ 1-12](../counties/mcclain-county/towns/purcell/laws/city-code-locus/01-city-government.md#95) |
+| Sallisaw, OK | Violations generally: fine up to $500 plus costs. Pretreatment and stormwater violations: up to $1,000 plus costs, or 90 days, or both. Each day of a continuing violation counts separately. | [§ 1-8](../counties/sequoyah-county/towns/sallisaw/laws/city-code-locus/01-how-the-code-works.md#109), [Ordinance no. 04-17](../counties/sequoyah-county/towns/sallisaw/laws/city-code-locus/00-front-matter.md#22) |
+| Sapulpa, OK | Most violations are punishable by a fine up to $500 plus court costs, and each day is a separate offense. Some sections set a $200 fine plus court costs instead. | [§ 1-108](../counties/creek-county/towns/sapulpa/laws/city-code-locus/01-how-the-code-works.md#216), [§ 1.1-108](../counties/creek-county/towns/sapulpa/laws/city-code-locus/17-water-sewer-and-waste-3.md#1789) |
+| Sayre, OK | Violating the city's general ordinances is punishable by fine or jail. Each day a zoning violation continues counts as a separate offense. | [Article a. generally](../counties/beckham-county/towns/sayre/laws/city-code-locus/05-police-and-public-order-1.md#241), [§ 10-14B-5](../counties/beckham-county/towns/sayre/laws/city-code-locus/10-zoning-and-subdivisions-3.md#650) |
+| Seiling, OK | A violation of the code costs $20 to $500 plus court costs, and each day it continues is a separate offense. | [§ 10.99](../counties/dewey-county/towns/seiling/laws/city-code-locus/10-how-the-code-works.md#16), [§ 130.99](../counties/dewey-county/towns/seiling/laws/city-code-locus/130-criminal-offenses.md#327) |
+| Seminole, OK | Where no other penalty applies, a violation can bring a fine up to $750, up to 30 days' imprisonment, or both. Zoning violations are misdemeanors. | [§ 1-1-6](../counties/seminole-county/towns/seminole/laws/city-code-locus/b01-how-the-code-works.md#55), [§ 12-2A-12](../counties/seminole-county/towns/seminole/laws/city-code-locus/b12-land-use-and-zoning-1.md#561) |
+| Shawnee, OK | Violations are misdemeanors unless stated otherwise: fines, and up to 60 days in jail for Class A or 90 for Class D. Each continuing day is a separate offense. | [§ 1-10](../counties/pottawatomie-county/towns/shawnee/laws/city-code-locus/01-how-the-code-works.md#138) |
+| South Coffeyville Town, OK | Violations carry the fine state law allows, with $750 the maximum without a jury trial, and each day of a violation counts as a separate offense. | [§ 10.99](../counties/nowata-county/towns/south-coffeyville-town/laws/city-code-locus/10-code-general-provisions.md#24) |
+| Stillwater, OK | Most violations are misdemeanors, fined by class, up to $1,000 for Class D. Each day a violation continues is a separate offense. The class limits differ between section 1-14 and the adopting ordinance. | [§ 1-14](../counties/payne-county/towns/stillwater/laws/city-code-locus/b01-code-general-provisions.md#132), [Ordinance no. 3147](../counties/payne-county/towns/stillwater/laws/city-code-locus/00-front-matter.md#22) |
+| Thackerville Town, OK | Breaking the code is an offense. Violating the trade and building rules in chapter 8 can cost a fine up to $500. Continuing violations can be stopped by court order. | [§ 1-16](../counties/love-county/towns/thackerville-town/laws/city-code-locus/01-code-general-provisions.md#26), [§ 8-12](../counties/love-county/towns/thackerville-town/laws/city-code-locus/08-building-plumbing-and-electrical.md#249) |
+| Tishomingo, OK | Unless state law or a section sets another penalty, a code violation is a fine up to $200, and each day of a continuing violation counts separately. | [§ 1.01.009](../counties/johnston-county/towns/tishomingo/laws/city-code-locus/01-code-general-provisions.md#80) |
+| Tulsa, OK | Most violations: fine up to $500 and up to 90 days jail. Building and fire code violations: up to $1,200 and six months, each day a separate offense. | [§ 200](../counties/tulsa-county/towns/tulsa/laws/city-code-locus/f5306-8.md#2897), [§ 110.4](../counties/tulsa-county/towns/tulsa/laws/city-code-locus/f110-fire-prevention-code.md#1966) |
+| Vinita, OK | Scheduled fines include $200 for burning trash and $150 for a dog at large. Each day a violation continues can be a separate offense. | [E. Salaries](../counties/craig-county/towns/vinita/laws/city-code-locus/01-general-city-provisions.md#68), [§ 4-5-5](../counties/craig-county/towns/vinita/laws/city-code-locus/04-nuisances-and-trash-collection.md#249) |
+| Walters, OK | Violating building, zoning, or permit rules costs $100 per violation. Other violations fall under the general penalty in Section 10.99. | [§ 150.99](../counties/cotton-county/towns/walters/laws/city-code-locus/150-building-codes-and-permits.md#908) |
+| Watonga, OK | Each day of a violation is a separate offense. Fines follow the city's Fines and Fees Schedule; garage sale violations are capped at $100 each, plus court costs. | [§ 17-511](../counties/blaine-county/towns/watonga/laws/city-code-locus/17-utilities-and-billing.md#1369), [A. In general](../counties/blaine-county/towns/watonga/laws/city-code-locus/13-fire-police-and-wells-2.md#1033) |
+| Waurika, OK | Breaking a city rule is an offense. Each day it continues is a separate offense, fined under the code's general limit. Some convictions also void licenses. | [§ 1-4-1](../counties/jefferson-county/towns/waurika/laws/city-code-locus/01-general-city-provisions.md#72), [§ 4-1-14](../counties/jefferson-county/towns/waurika/laws/city-code-locus/04-business-licenses-and-alcohol-1.md#158) |
+| Weatherford, OK | Most violations carry a fine up to $500 plus costs, and each day a violation continues is a separate offense. Some carry up to 30 days in jail. | [§ 9-31](../counties/custer-county/towns/weatherford/laws/city-code-locus/b09-code-rules-and-reserve-funds.md#595) |
+| Woodward, OK | Unless state law says otherwise, violating a city code provision carries a fine up to $500, excluding costs. Each day a violation continues is a separate offense. | [§ 10.99](../counties/woodward-county/towns/woodward/laws/city-code-locus/10-general-code-provisions.md#23) |
+
+## All sections on this topic
+
+| Place | Sections |
+| --- | ---: |
+| [Ada, OK](../counties/pontotoc-county/towns/ada/laws/city-code-locus/topics/enforcement.md) | 153 |
+| [Altus, OK](../counties/jackson-county/towns/altus/laws/city-code-locus/topics/enforcement.md) | 138 |
+| [Alva, OK](../counties/woods-county/towns/alva/laws/city-code-locus/topics/enforcement.md) | 131 |
+| [Ardmore, OK](../counties/carter-county/towns/ardmore/laws/city-code-locus/topics/enforcement.md) | 225 |
+| [Bartlesville, OK](../counties/washington-county/towns/bartlesville/laws/city-code-locus/topics/enforcement.md) | 143 |
+| [Beaver Town, OK](../counties/beaver-county/towns/beaver-town/laws/city-code-locus/topics/enforcement.md) | 48 |
+| [Broken Arrow, OK](../counties/tulsa-county/towns/broken-arrow/laws/city-code-locus/topics/enforcement.md) | 217 |
+| [Broken Bow, OK](../counties/mccurtain-county/towns/broken-bow/laws/city-code-locus/topics/enforcement.md) | 69 |
+| [Carnegie Town, OK](../counties/caddo-county/towns/carnegie-town/laws/city-code-locus/topics/enforcement.md) | 48 |
+| [Carney Town, OK](../counties/lincoln-county/towns/carney-town/laws/city-code-locus/topics/enforcement.md) | 97 |
+| [Chickasha, OK](../counties/grady-county/towns/chickasha/laws/city-code-locus/topics/enforcement.md) | 200 |
+| [Claremore, OK](../counties/rogers-county/towns/claremore/laws/city-code-locus/topics/enforcement.md) | 170 |
+| [Davis, OK](../counties/murray-county/towns/davis/laws/city-code-locus/topics/enforcement.md) | 114 |
+| [Duncan, OK](../counties/stephens-county/towns/duncan/laws/city-code-locus/topics/enforcement.md) | 161 |
+| [Durant, OK](../counties/bryan-county/towns/durant/laws/city-code-locus/topics/enforcement.md) | 166 |
+| [Eufaula, OK](../counties/mcintosh-county/towns/eufaula/laws/city-code-locus/topics/enforcement.md) | 70 |
+| [Gage Town, OK](../counties/ellis-county/towns/gage-town/laws/city-code-locus/topics/enforcement.md) | 118 |
+| [Grove, OK](../counties/delaware-county/towns/grove/laws/city-code-locus/topics/enforcement.md) | 54 |
+| [Guthrie, OK](../counties/logan-county/towns/guthrie/laws/city-code-locus/topics/enforcement.md) | 180 |
+| [Guymon, OK](../counties/texas-county/towns/guymon/laws/city-code-locus/topics/enforcement.md) | 124 |
+| [Hennessey Town, OK](../counties/kingfisher-county/towns/hennessey-town/laws/city-code-locus/topics/enforcement.md) | 105 |
+| [Hobart, OK](../counties/kiowa-county/towns/hobart/laws/city-code-locus/topics/enforcement.md) | 141 |
+| [Holdenville, OK](../counties/hughes-county/towns/holdenville/laws/city-code-locus/topics/enforcement.md) | 143 |
+| [Lawton, OK](../counties/comanche-county/towns/lawton/laws/city-code-locus/topics/enforcement.md) | 194 |
+| [Lindsay, OK](../counties/garvin-county/towns/lindsay/laws/city-code-locus/topics/enforcement.md) | 164 |
+| [Madill, OK](../counties/marshall-county/towns/madill/laws/city-code-locus/topics/enforcement.md) | 201 |
+| [Mangum, OK](../counties/greer-county/towns/mangum/laws/city-code-locus/topics/enforcement.md) | 88 |
+| [McAlester, OK](../counties/pittsburg-county/towns/mcalester/laws/city-code-locus/topics/enforcement.md) | 166 |
+| [Miami, OK](../counties/ottawa-county/towns/miami/laws/city-code-locus/topics/enforcement.md) | 135 |
+| [Muskogee, OK](../counties/muskogee-county/towns/muskogee/laws/city-code-locus/topics/enforcement.md) | 276 |
+| [New Cordell, OK](../counties/washita-county/towns/new-cordell/laws/city-code-locus/topics/enforcement.md) | 111 |
+| [North Enid Town, OK](../counties/garfield-county/towns/north-enid-town/laws/city-code-locus/topics/enforcement.md) | 100 |
+| [Okemah, OK](../counties/okfuskee-county/towns/okemah/laws/city-code-locus/topics/enforcement.md) | 70 |
+| [Oklahoma City, OK](../counties/oklahoma-county/towns/oklahoma-city/laws/city-code-locus/topics/enforcement.md) | 57 |
+| [Okmulgee, OK](../counties/okmulgee-county/towns/okmulgee/laws/city-code-locus/topics/enforcement.md) | 129 |
+| [Perry, OK](../counties/noble-county/towns/perry/laws/city-code-locus/topics/enforcement.md) | 117 |
+| [Ponca City, OK](../counties/kay-county/towns/ponca-city/laws/city-code-locus/topics/enforcement.md) | 52 |
+| [Poteau, OK](../counties/le-flore-county/towns/poteau/laws/city-code-locus/topics/enforcement.md) | 80 |
+| [Pryor Creek, OK](../counties/mayes-county/towns/pryor-creek/laws/city-code-locus/topics/enforcement.md) | 133 |
+| [Purcell, OK](../counties/mcclain-county/towns/purcell/laws/city-code-locus/topics/enforcement.md) | 137 |
+| [Sallisaw, OK](../counties/sequoyah-county/towns/sallisaw/laws/city-code-locus/topics/enforcement.md) | 113 |
+| [Sapulpa, OK](../counties/creek-county/towns/sapulpa/laws/city-code-locus/topics/enforcement.md) | 228 |
+| [Sayre, OK](../counties/beckham-county/towns/sayre/laws/city-code-locus/topics/enforcement.md) | 70 |
+| [Seiling, OK](../counties/dewey-county/towns/seiling/laws/city-code-locus/topics/enforcement.md) | 70 |
+| [Seminole, OK](../counties/seminole-county/towns/seminole/laws/city-code-locus/topics/enforcement.md) | 103 |
+| [Shawnee, OK](../counties/pottawatomie-county/towns/shawnee/laws/city-code-locus/topics/enforcement.md) | 219 |
+| [South Coffeyville Town, OK](../counties/nowata-county/towns/south-coffeyville-town/laws/city-code-locus/topics/enforcement.md) | 91 |
+| [Stillwater, OK](../counties/payne-county/towns/stillwater/laws/city-code-locus/topics/enforcement.md) | 239 |
+| [Thackerville Town, OK](../counties/love-county/towns/thackerville-town/laws/city-code-locus/topics/enforcement.md) | 90 |
+| [Tishomingo, OK](../counties/johnston-county/towns/tishomingo/laws/city-code-locus/topics/enforcement.md) | 128 |
+| [Tulsa, OK](../counties/tulsa-county/towns/tulsa/laws/city-code-locus/topics/enforcement.md) | 586 |
+| [Vinita, OK](../counties/craig-county/towns/vinita/laws/city-code-locus/topics/enforcement.md) | 52 |
+| [Walters, OK](../counties/cotton-county/towns/walters/laws/city-code-locus/topics/enforcement.md) | 133 |
+| [Watonga, OK](../counties/blaine-county/towns/watonga/laws/city-code-locus/topics/enforcement.md) | 136 |
+| [Waurika, OK](../counties/jefferson-county/towns/waurika/laws/city-code-locus/topics/enforcement.md) | 48 |
+| [Weatherford, OK](../counties/custer-county/towns/weatherford/laws/city-code-locus/topics/enforcement.md) | 138 |
+| [Woodward, OK](../counties/woodward-county/towns/woodward/laws/city-code-locus/topics/enforcement.md) | 72 |

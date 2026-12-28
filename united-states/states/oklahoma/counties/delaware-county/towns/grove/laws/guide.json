@@ -1,0 +1,619 @@
+{
+ "us-ok-grove/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 479,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance preface, water and sewer rate amendments, code adoption, supplements",
+    "first": 2,
+    "last": 25,
+    "sections": 21
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-penalties.md",
+    "label": "Chapter 1. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, repeal effects, severability, amendments, general penalty, council, city manager",
+    "first": 26,
+    "last": 36,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-city-clerk-and-departments.md",
+    "label": "Chapter 2. City clerk and departments",
+    "name": "City clerk and departments",
+    "about": "Clerk and treasurer offices, street, health and police departments, officer pay, bonds, oaths",
+    "first": 38,
+    "last": 59,
+    "sections": 18
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-and-licenses.md",
+    "label": "Chapter 3. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Alcohol license fees, minors, dancing ban, intoxicated persons, drinking in public",
+    "first": 62,
+    "last": 79,
+    "sections": 17
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Animal confinement, tethering, kennels, animal traps, rabies, adoption fees, impoundment",
+    "first": 82,
+    "last": 94,
+    "sections": 12
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-housing-codes.md",
+    "label": "Chapter 5. Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "International building, residential and property codes, fences, fair housing, mobile homes, pool codes",
+    "first": 95,
+    "last": 127,
+    "sections": 26
+   },
+   {
+    "key": "6",
+    "file": "06-municipal-court.md",
+    "label": "Chapter 6. Municipal court",
+    "name": "Municipal court",
+    "about": "Judges, clerk, prosecutors, bonds, traffic bureau, summons, arrest warrants, bail, trials, jury",
+    "first": 130,
+    "last": 156,
+    "sections": 25
+   },
+   {
+    "key": "7",
+    "file": "07-purchasing-and-sales-tax.md",
+    "label": "Chapter 7. Purchasing and sales tax",
+    "name": "Purchasing and sales tax",
+    "about": "Purchasing and bidding, encumbrances, conflict of interest, sales and use tax, convention and visitor board",
+    "first": 157,
+    "last": 197,
+    "sections": 38
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-abatement.md",
+    "label": "Chapter 8. Nuisances and abatement",
+    "name": "Nuisances and abatement",
+    "about": "Public nuisances, health nuisance abatement, notices to abate, city cleanup, pool and billiard halls",
+    "first": 200,
+    "last": 255,
+    "sections": 42
+   },
+   {
+    "key": "9",
+    "file": "09-mobile-food-vendor-permits.md",
+    "label": "Chapter 9. Mobile food vendor permits",
+    "name": "Mobile food vendor permits",
+    "about": "Right-of-way use, hours and locations, permit applications, fees, revocation, mobile food courts",
+    "first": 256,
+    "last": 293,
+    "sections": 30
+   },
+   {
+    "key": "10",
+    "file": "10-crimes-and-public-order-1.md",
+    "label": "Chapter 10. Crimes and public order (part 1 of 2)",
+    "name": "Crimes and public order",
+    "about": "School attendance, vandalism, trespass, intoxicating liquors, drugs, disorderly houses, curfew, begging",
+    "part": 1,
+    "parts": 2,
+    "first": 294,
+    "last": 325,
+    "sections": 32
+   },
+   {
+    "key": "10",
+    "file": "10-crimes-and-public-order-2.md",
+    "label": "Chapter 10. Crimes and public order (part 2 of 2)",
+    "name": "Crimes and public order",
+    "about": "Resisting officers, escape, prisoners, false alarms, barricades, penalties, recreation rules",
+    "part": 2,
+    "parts": 2,
+    "first": 326,
+    "last": 341,
+    "sections": 14
+   },
+   {
+    "key": "11",
+    "file": "11-cemetery-rules.md",
+    "label": "Chapter 11. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Cemetery rules and regulations, burial rights certificates, perpetual maintenance fund, interments, planning commissions",
+    "first": 342,
+    "last": 358,
+    "sections": 15
+   },
+   {
+    "key": "12",
+    "file": "12-flood-damage-prevention.md",
+    "label": "Chapter 12. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood loss reduction, flood definitions, warnings, floodplain administrator, floodplain permits",
+    "first": 360,
+    "last": 371,
+    "sections": 11
+   },
+   {
+    "key": "13",
+    "file": "13-fire-department-and-codes.md",
+    "label": "Chapter 13. Fire department and codes",
+    "name": "Fire department and codes",
+    "about": "Flammable liquids, outside burning, key boxes, volunteer fire department, firefighting fees",
+    "first": 372,
+    "last": 392,
+    "sections": 21
+   },
+   {
+    "key": "14",
+    "file": "14-streets-trees-and-littering.md",
+    "label": "Chapter 14. Streets, trees and littering",
+    "name": "Streets, trees and littering",
+    "about": "Trimming and injuring trees, sidewalk obstructions, littering, vehicle washing, street drainage, rewards",
+    "first": 395,
+    "last": 416,
+    "sections": 21
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking-rules-1.md",
+    "label": "Chapter 15. Traffic and parking rules (part 1 of 2)",
+    "name": "Traffic and parking rules",
+    "about": "Insurance, school buses, impaired driving, child seats, traffic signs, parking, truck parking",
+    "part": 1,
+    "parts": 2,
+    "first": 417,
+    "last": 484,
+    "sections": 65
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking-rules-2.md",
+    "label": "Chapter 15. Traffic and parking rules (part 2 of 2)",
+    "name": "Traffic and parking rules",
+    "about": "Curb loading zones, turns, bicycles, impounding vehicles, public carrier stops, taxi stands",
+    "part": 2,
+    "parts": 2,
+    "first": 486,
+    "last": 522,
+    "sections": 34
+   },
+   {
+    "key": "16",
+    "file": "16-airport-rules.md",
+    "label": "Chapter 16. Airport rules",
+    "name": "Airport rules",
+    "about": "Airport rules, penalties, licenses, fixed base operator license, exclusive rights ban",
+    "first": 523,
+    "last": 527,
+    "sections": 5
+   },
+   {
+    "key": "17",
+    "file": "17-utilities-water-and-trash.md",
+    "label": "Chapter 17. Utilities, water and trash",
+    "name": "Utilities, water and trash",
+    "about": "Utility bills, water shortage rules, sewer use, trash collection, street lighting fee",
+    "first": 531,
+    "last": 555,
+    "sections": 22
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The city collects garbage and rubbish on schedule. Put it where collectors can reach it without entering locked gates or yards with dogs. Dumping in streets or alleys is prohibited.",
+    "sections": [
+     551
+    ],
+    "cites": [
+     {
+      "n": 551,
+      "name": "§ 17-503",
+      "file": "17-utilities-water-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Animals running loose on streets, public places or private land are impounded. Dogs may run without a leash only in city-designated dog parks.",
+    "sections": [
+     89
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "§ 4-110",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches, or growth that harbors trash or rodents or is a fire hazard, counts as high grass. Tended gardens, plantings and agricultural crops are exempt.",
+    "sections": [
+     208,
+     209
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "A. Definitions",
+      "file": "08-nuisances-and-abatement.md"
+     },
+     {
+      "n": 209,
+      "name": "B. Hay Harvesting",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to 8 feet in rear and side yards, 4 feet in front yards, and 3 feet near street corners. Tin or metal panels are prohibited.",
+    "sections": [
+     111
+    ],
+    "cites": [
+     {
+      "n": 111,
+      "name": "§ 5-803",
+      "file": "05-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making loud or unusual noises that annoy people of ordinary sensibilities is a public nuisance, and so is keeping an animal that makes such noise.",
+    "sections": [
+     201
+    ],
+    "cites": [
+     {
+      "n": 201,
+      "name": "§ 8-102",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of leaves, grass or other vegetation needs a permit from the Grove Police Department. Recreational fires in residential firepits or grills need no permit. Fines up to $500.",
+    "sections": [
+     373
+    ],
+    "cites": [
+     {
+      "n": 373,
+      "name": "§ 13-111",
+      "file": "13-fire-department-and-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be shot or sold only June 15 through July 6, 10 a.m. to 10 p.m., and only as state law allows. Residential private property has its own exception.",
+    "sections": [
+     308
+    ],
+    "cites": [
+     {
+      "n": 308,
+      "name": "Chapter 3",
+      "file": "10-crimes-and-public-order-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts not owned by the city may run only on designated routes on the official map, and only from 30 minutes before sunrise to 30 minutes after sunset.",
+    "sections": [
+     416
+    ],
+    "cites": [
+     {
+      "n": 416,
+      "name": "Chapter 2",
+      "file": "14-streets-trees-and-littering.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles must be kept in an enclosed building or behind an opaque screening fence. Vehicles without current tags must stay off public rights of way.",
+    "sections": [
+     217,
+     218
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "§ 8-302",
+      "file": "08-nuisances-and-abatement.md"
+     },
+     {
+      "n": 218,
+      "name": "§ 8-303",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners or occupants next to a sidewalk must keep it from becoming a hazard. Snow or ice falling from a building onto a street or sidewalk is a public nuisance.",
+    "sections": [
+     406,
+     201
+    ],
+    "cites": [
+     {
+      "n": 406,
+      "name": "§ 14-111",
+      "file": "14-streets-trees-and-littering.md"
+     },
+     {
+      "n": 201,
+      "name": "§ 8-102",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools and spas must be at least 10 feet from the property line and fenced. Residential districts allow pools only for occupants, guests, or public or group use.",
+    "sections": [
+     126
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "Swimming pool and spa codes",
+      "file": "05-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales need a $3 license from the city clerk. Churches and nonprofits pay no fee. A household gets four per 12 months, each up to 4 days.",
+    "sections": [
+     279
+    ],
+    "cites": [
+     {
+      "n": 279,
+      "name": "Chapter 7",
+      "file": "09-mobile-food-vendor-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Operating a retail or other occupational business carries a $50 yearly occupational license tax, due on opening and each July 1 after.",
+    "sections": [
+     238
+    ],
+    "cites": [
+     {
+      "n": 238,
+      "name": "Occupation taxes",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "The city defines a hotel to include bed and breakfasts and any building that rents two or more rooms for pay to guests.",
+    "sections": [
+     186
+    ],
+    "cites": [
+     {
+      "n": 186,
+      "name": "§ 7-702",
+      "file": "07-purchasing-and-sales-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and outdoor sellers need a City Clerk permit. Charitable solicitation needs a Supervisor of Licenses permit.",
+    "sections": [
+     255,
+     269
+    ],
+    "cites": [
+     {
+      "n": 255,
+      "name": "Division 2. permit",
+      "file": "08-nuisances-and-abatement.md"
+     },
+     {
+      "n": 269,
+      "name": "§ 9-684",
+      "file": "09-mobile-food-vendor-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places 11 p.m. to 6 a.m. Sunday through Thursday, or midnight to 6 a.m. Friday and Saturday, unless accompanied by an adult.",
+    "sections": [
+     320
+    ],
+    "cites": [
+     {
+      "n": 320,
+      "name": "§ 10-414",
+      "file": "10-crimes-and-public-order-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "From midnight to sunrise, it is unlawful to sleep on a street, in any public place, or on someone else's property without the owner's consent.",
+    "sections": [
+     321
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 10-415",
+      "file": "10-crimes-and-public-order-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "No one may smoke tobacco or use tobacco or vapor products on city property, including parks and recreation areas, or where state law bans it.",
+    "sections": [
+     233
+    ],
+    "cites": [
+     {
+      "n": 233,
+      "name": "§ 8-703",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners may not let a dilapidated building stand on their property. Abatement costs include dismantling and removal.",
+    "sections": [
+     227,
+     230
+    ],
+    "cites": [
+     {
+      "n": 227,
+      "name": "§ 8-601",
+      "file": "08-nuisances-and-abatement.md"
+     },
+     {
+      "n": 230,
+      "name": "§ 8-608",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks, buses, tractors, trailers and other commercial vehicles over one ton may not park on any street or alley unless zoning allows it.",
+    "sections": [
+     477
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 15-719",
+      "file": "15-traffic-and-parking-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that injures a person without provocation is dangerous, as is one already flagged that bites or endangers people, or injures a domestic animal.",
+    "sections": [
+     82
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "§ 4-101",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations carry a fine up to $750, or up to $800 for alcohol or drug offenses, plus court costs, up to 60 days imprisonment, or both. Each day counts separately.",
+    "sections": [
+     31
+    ],
+    "cites": [
+     {
+      "n": 31,
+      "name": "§ 1-108",
+      "file": "01-code-rules-and-penalties.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "building-permit",
+   "sheds"
+  ],
+  "missing": [
+   "Zoning Regulations, which set districts, setbacks and parking rules: adopted in § 5-803 (fence setbacks, Chapter 4) and § 15-719 (Sections 12-201 et seq.).",
+   "International Swimming Pool and Spa Code, with construction and fencing standards: adopted in § 5-1301.",
+   "Oklahoma Smoking in Public Places and Indoor Workplaces Act, which sets where smoking is banned: adopted in § 8-703."
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 9,
+   "fences": 4,
+   "noise": 2,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 43,
+   "traffic": 76,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 23,
+   "zoning": 16,
+   "housing-and-rentals": 12,
+   "nuisances": 27,
+   "home-business": 1,
+   "business-licenses": 52,
+   "alcohol-and-tobacco": 30,
+   "fire-and-fireworks": 23,
+   "signs": 5,
+   "utilities": 39,
+   "taxes-and-fees": 44,
+   "parks-and-public-property": 21,
+   "public-offenses": 61,
+   "health": 11,
+   "emergencies": 17,
+   "enforcement": 54,
+   "government": 108
+  }
+ }
+}

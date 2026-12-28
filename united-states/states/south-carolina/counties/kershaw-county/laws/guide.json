@@ -1,0 +1,465 @@
+{
+ "us-sc-kershaw-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 540,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system and adopting ordinance",
+    "first": 6,
+    "last": 10,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, catchlines, repeal effects, severability, general penalty",
+    "first": 20,
+    "last": 31,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-government.md",
+    "label": "Chapter 2. County government",
+    "name": "County government",
+    "about": "County seal, procurement protests, budget and millage, agenda, airport commission, fire district",
+    "first": 69,
+    "last": 196,
+    "sections": 120
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous dogs, animals at large, rabies, impounding, wild animals, redemption, penalties",
+    "first": 200,
+    "last": 219,
+    "sections": 20
+   },
+   {
+    "key": "6",
+    "file": "06-building-codes-and-impact-fees.md",
+    "label": "Chapter 6. Building codes and impact fees",
+    "name": "Building codes and impact fees",
+    "about": "Building code adoption, inspections, appeals, development impact fees, fee credits",
+    "first": 233,
+    "last": 282,
+    "sections": 47
+   },
+   {
+    "key": "8",
+    "file": "08-coin-machine-licenses.md",
+    "label": "Chapter 8. Coin machine licenses",
+    "name": "Coin machine licenses",
+    "about": "Coin-operated machine licenses and franchises, Woodward Field commercial use fees",
+    "first": 289,
+    "last": 309,
+    "sections": 20
+   },
+   {
+    "key": "10",
+    "file": "10-probate-and-recording.md",
+    "label": "Chapter 10. Probate and recording",
+    "name": "Probate and recording",
+    "about": "Probate judge appointment, deed recording information, recording city documents",
+    "first": 313,
+    "last": 315,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management director, council duties, curfews, emergency surcharge",
+    "first": 319,
+    "last": 327,
+    "sections": 8
+   },
+   {
+    "key": "14",
+    "file": "14-stormwater-management.md",
+    "label": "Chapter 14. Stormwater management",
+    "name": "Stormwater management",
+    "about": "Runoff controls, design standards, spills, waste bans, bonds, stop-work orders",
+    "first": 347,
+    "last": 408,
+    "sections": 57
+   },
+   {
+    "key": "16",
+    "file": "16-flood-damage-prevention.md",
+    "label": "Chapter 16. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, administrator duties, construction standards, appeals",
+    "first": 415,
+    "last": 450,
+    "sections": 36
+   },
+   {
+    "key": "18",
+    "file": "18.md",
+    "label": "Chapter 18",
+    "name": "",
+    "about": "System established, state law, funding, membership, meetings, powers and duties",
+    "first": 457,
+    "last": 464,
+    "sections": 7
+   },
+   {
+    "key": "20",
+    "file": "20-mobile-home-parks.md",
+    "label": "Chapter 20. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Mobile home park registration, yards, licenses, moving permits, flood rules",
+    "first": 477,
+    "last": 540,
+    "sections": 56
+   },
+   {
+    "key": "22",
+    "file": "22-unfit-buildings-and-nuisances.md",
+    "label": "Chapter 22. Unfit buildings and nuisances",
+    "name": "Unfit buildings and nuisances",
+    "about": "Unfit dwellings, nuisance notices, demolition orders, liens, hearings, penalties",
+    "first": 546,
+    "last": 564,
+    "sections": 19
+   },
+   {
+    "key": "24",
+    "file": "24-boat-landings-and-alcohol.md",
+    "label": "Chapter 24. Boat landings and alcohol",
+    "name": "Boat landings and alcohol",
+    "about": "Boat landing rules, alcohol on county property, offenses, enforcement, penalties",
+    "first": 571,
+    "last": 578,
+    "sections": 8
+   },
+   {
+    "key": "26",
+    "file": "26-roads-and-rights-of-way.md",
+    "label": "Chapter 26. Roads and rights-of-way",
+    "name": "Roads and rights-of-way",
+    "about": "Road acceptance, right-of-way encroachments, roadside solicitation, prohibited acts",
+    "first": 583,
+    "last": 588,
+    "sections": 6
+   },
+   {
+    "key": "28",
+    "file": "28-solid-waste-and-landfills.md",
+    "label": "Chapter 28. Solid waste and landfills",
+    "name": "Solid waste and landfills",
+    "about": "Waste containers, collection contracts, landfill rules, residential waste fees, penalties",
+    "first": 601,
+    "last": 636,
+    "sections": 36
+   },
+   {
+    "key": "30",
+    "file": "30-traffic-and-road-fees.md",
+    "label": "Chapter 30. Traffic and road fees",
+    "name": "Traffic and road fees",
+    "about": "Speed limits, careless driving, road maintenance user fee",
+    "first": 640,
+    "last": 642,
+    "sections": 3
+   },
+   {
+    "key": "32",
+    "file": "32-sewer-use-rules.md",
+    "label": "Chapter 32. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Sewer connections, wastewater discharge rates and permits, floor drains, inspections, penalties",
+    "first": 653,
+    "last": 735,
+    "sections": 80
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "In unincorporated areas, residential containers go at the nearest road's curb on collection day and are taken back that day. Yard debris goes curbside only. Dead pets are not collected.",
+    "sections": [
+     626
+    ],
+    "cites": [
+     {
+      "n": 626,
+      "name": "§ 28-133",
+      "file": "28-solid-waste-and-landfills.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "In unincorporated areas, dogs must be under restraint: a leash or fence at home, a leash off premises. Hunting and trial dogs are exempt.",
+    "sections": [
+     202,
+     200
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 4-3",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 200,
+      "name": "§ 4-1",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Willfully making or continuing loud noise that disturbs the peace of an unincorporated residential area is unlawful. Vehicles, musical instruments, voices and animals are included.",
+    "sections": [
+     575,
+     574
+    ],
+    "cites": [
+     {
+      "n": 575,
+      "name": "§ 24-26",
+      "file": "24-boat-landings-and-alcohol.md"
+     },
+     {
+      "n": 574,
+      "name": "§ 24-25",
+      "file": "24-boat-landings-and-alcohol.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and tobacco use are banned on county property, including its buildings, vehicles, grounds and parking lots, and within 10 feet of entrances. Private vehicles are exempt.",
+    "sections": [
+     588,
+     587
+    ],
+    "cites": [
+     {
+      "n": 588,
+      "name": "§ 26-28",
+      "file": "26-roads-and-rights-of-way.md"
+     },
+     {
+      "n": 587,
+      "name": "§ 26-27",
+      "file": "26-roads-and-rights-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no penalty is set, a violation is punishable by a fine up to $500, jail up to 30 days, or both. Each day it continues is a separate offense.",
+    "sections": [
+     28
+    ],
+    "cites": [
+     {
+      "n": 28,
+      "name": "§ 1-8",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous animals include any with a tendency to attack people or domestic animals, any that attacks without provocation, and any kept or trained for animal fighting. No breed is named.",
+    "sections": [
+     201
+    ],
+    "cites": [
+     {
+      "n": 201,
+      "name": "§ 4-2",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unfit dwellings get a hearing, then an order to repair or, if repair is not reasonable, to demolish. Not abating a nuisance within 60 days of notice is a misdemeanor.",
+    "sections": [
+     559,
+     546,
+     552
+    ],
+    "cites": [
+     {
+      "n": 559,
+      "name": "§ 22-60",
+      "file": "22-unfit-buildings-and-nuisances.md"
+     },
+     {
+      "n": 546,
+      "name": "§ 22-19",
+      "file": "22-unfit-buildings-and-nuisances.md"
+     },
+     {
+      "n": 552,
+      "name": "§ 22-25",
+      "file": "22-unfit-buildings-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Leaving junk, including vehicles not in condition for normal use, is a nuisance and unlawful outside an authorized landfill. Abatement is required within 60 days of notice.",
+    "sections": [
+     546,
+     552
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 22-19",
+      "file": "22-unfit-buildings-and-nuisances.md"
+     },
+     {
+      "n": 552,
+      "name": "§ 22-25",
+      "file": "22-unfit-buildings-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "This rule covers only the public boat landing at the U.S. Highway 1 bridge: camping there, or in its access or parking area, is prohibited.",
+    "sections": [
+     571
+    ],
+    "cites": [
+     {
+      "n": 571,
+      "name": "§ 24-1",
+      "file": "24-boat-landings-and-alcohol.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew comes only from an emergency proclamation or ordinance that sets its hours. The sections shown set no standing curfew for minors.",
+    "sections": [
+     325,
+     327
+    ],
+    "cites": [
+     {
+      "n": 325,
+      "name": "§ 12-21",
+      "file": "12-emergency-management.md"
+     },
+     {
+      "n": 327,
+      "name": "§ 12-23",
+      "file": "12-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "New plumbed buildings connecting to county sewer need a connection permit (property line to dwelling). Mobile home electric service needs a county license.",
+    "sections": [
+     682,
+     491
+    ],
+    "cites": [
+     {
+      "n": 682,
+      "name": "§ 32-65",
+      "file": "32-sewer-use-rules.md"
+     },
+     {
+      "n": 491,
+      "name": "§ 20-30",
+      "file": "20-mobile-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Mobile homes may be used as sales offices or for other business in the county. Nothing shown covers business use of other homes.",
+    "sections": [
+     487
+    ],
+    "cites": [
+     {
+      "n": 487,
+      "name": "§ 20-26",
+      "file": "20-mobile-home-parks.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door"
+  ],
+  "missing": [
+   "Building codes for construction, alteration, use and occupancy: adopted by reference in § 6-25.",
+   "FEMA flood maps, Flood Insurance Study and technical bulletins for flood-zone building rules: adopted by reference in § 16-4 and § 16-45."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "noise": 5,
+   "trash-and-burning": 38,
+   "parking-and-vehicles": 3,
+   "traffic": 4,
+   "streets-and-sidewalks": 10,
+   "building-and-permits": 52,
+   "zoning": 40,
+   "housing-and-rentals": 47,
+   "nuisances": 24,
+   "home-business": 1,
+   "business-licenses": 20,
+   "alcohol-and-tobacco": 11,
+   "fire-and-fireworks": 8,
+   "utilities": 149,
+   "taxes-and-fees": 61,
+   "parks-and-public-property": 22,
+   "public-offenses": 13,
+   "health": 36,
+   "emergencies": 41,
+   "enforcement": 86,
+   "government": 188
+  }
+ }
+}

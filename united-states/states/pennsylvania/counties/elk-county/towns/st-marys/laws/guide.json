@@ -1,0 +1,628 @@
+{
+ "us-pa-st-marys/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 993,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter-1.md",
+    "label": "Front matter (part 1 of 7)",
+    "name": "Front matter",
+    "about": "Charter terms, mayor and tax collector powers, meetings, tax levy limits, audits",
+    "part": 1,
+    "parts": 7,
+    "first": 5,
+    "last": 163,
+    "sections": 149
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-2.md",
+    "label": "Front matter (part 2 of 7)",
+    "name": "Front matter",
+    "about": "Department creation, health board, planning commission, police civil service, probation, pension committee",
+    "part": 2,
+    "parts": 7,
+    "first": 164,
+    "last": 245,
+    "sections": 81
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-3.md",
+    "label": "Front matter (part 3 of 7)",
+    "name": "Front matter",
+    "about": "Municipal pension funding standard, pension benefits, consulting engineer selection, disability, termination",
+    "part": 3,
+    "parts": 7,
+    "first": 246,
+    "last": 284,
+    "sections": 39
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-4.md",
+    "label": "Front matter (part 4 of 7)",
+    "name": "Front matter",
+    "about": "Pension rules, dogs at large, pet rules, property code, violation tickets",
+    "part": 4,
+    "parts": 7,
+    "first": 285,
+    "last": 333,
+    "sections": 38
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-5.md",
+    "label": "Front matter (part 5 of 7)",
+    "name": "Front matter",
+    "about": "Violation ticket penalties, fire lanes, hydrants, uncontained fires, harmful substances",
+    "part": 5,
+    "parts": 7,
+    "first": 334,
+    "last": 426,
+    "sections": 86
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-6.md",
+    "label": "Front matter (part 6 of 7)",
+    "name": "Front matter",
+    "about": "Alarm licenses and fees, false alarms, franchise agreements, license transfers, processions",
+    "part": 6,
+    "parts": 7,
+    "first": 431,
+    "last": 523,
+    "sections": 83
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-7.md",
+    "label": "Front matter (part 7 of 7)",
+    "name": "Front matter",
+    "about": "Speed limits, one-way streets, parking meters, towing, snow emergency areas, public parks",
+    "part": 7,
+    "parts": 7,
+    "first": 524,
+    "last": 600,
+    "sections": 72
+   },
+   {
+    "key": "104",
+    "file": "104-1.md",
+    "label": "Chapter 104 (part 1 of 9)",
+    "name": "",
+    "about": "Sewer connections, discharge permits, surcharges and penalties, sewer rentals, sewage enforcement, fees",
+    "part": 1,
+    "parts": 9,
+    "first": 601,
+    "last": 650,
+    "sections": 48
+   },
+   {
+    "key": "104",
+    "file": "104-2.md",
+    "label": "Chapter 104 (part 2 of 9)",
+    "name": "",
+    "about": "Solid waste and recycling collection, street opening rules, backfilling, mailboxes, snow removal, nuisances",
+    "part": 2,
+    "parts": 9,
+    "first": 651,
+    "last": 760,
+    "sections": 97
+   },
+   {
+    "key": "104",
+    "file": "104-3.md",
+    "label": "Chapter 104 (part 3 of 9)",
+    "name": "",
+    "about": "Subdivision control, private streets, sidewalks, plan processing, earned income tax collection, penalties",
+    "part": 3,
+    "parts": 9,
+    "first": 761,
+    "last": 836,
+    "sections": 73
+   },
+   {
+    "key": "104",
+    "file": "104-4.md",
+    "label": "Chapter 104 (part 4 of 9)",
+    "name": "",
+    "about": "Stormwater plan review, volume controls, maintenance agreements, deteriorated area tax exemptions",
+    "part": 4,
+    "parts": 9,
+    "first": 837,
+    "last": 911,
+    "sections": 53
+   },
+   {
+    "key": "104",
+    "file": "104-5.md",
+    "label": "Chapter 104 (part 5 of 9)",
+    "name": "",
+    "about": "Zoning purpose, scope, zone boundaries and map, definitions, uses not provided for",
+    "part": 5,
+    "parts": 9,
+    "first": 912,
+    "last": 923,
+    "sections": 12
+   },
+   {
+    "key": "104",
+    "file": "104-6.md",
+    "label": "Chapter 104 (part 6 of 9)",
+    "name": "",
+    "about": "Zoning rules for rural, residential, business, industrial, floodplain and airport zones",
+    "part": 6,
+    "parts": 9,
+    "first": 924,
+    "last": 941,
+    "sections": 15
+   },
+   {
+    "key": "104",
+    "file": "104-7.md",
+    "label": "Chapter 104 (part 7 of 9)",
+    "name": "",
+    "about": "General zoning provisions, accessory uses, driveways, landscaping, signs, open space, litter",
+    "part": 7,
+    "parts": 9,
+    "first": 942,
+    "last": 992,
+    "sections": 49
+   },
+   {
+    "key": "104",
+    "file": "104-8.md",
+    "label": "Chapter 104 (part 8 of 9)",
+    "name": "",
+    "about": "Drive-thru banks, bed-and-breakfasts, billboards, campgrounds, car washes, day-care, home occupations",
+    "part": 8,
+    "parts": 9,
+    "first": 993,
+    "last": 1028,
+    "sections": 34
+   },
+   {
+    "key": "104",
+    "file": "104-9.md",
+    "label": "Chapter 104 (part 9 of 9)",
+    "name": "",
+    "about": "Manufactured home parks, mining, mini-warehouses, nursing homes, recycling stations, shooting ranges",
+    "part": 9,
+    "parts": 9,
+    "first": 1029,
+    "last": 1054,
+    "sections": 26
+   },
+   {
+    "key": "459",
+    "file": "459-1.md",
+    "label": "Chapter 459 (part 1 of 5)",
+    "name": "",
+    "about": "Unconventional wells, compression stations, digital currency mining, solar systems, nonconforming uses",
+    "part": 1,
+    "parts": 5,
+    "first": 1055,
+    "last": 1081,
+    "sections": 27
+   },
+   {
+    "key": "459",
+    "file": "459-2.md",
+    "label": "Chapter 459 (part 2 of 5)",
+    "name": "",
+    "about": "Repealer, severability, effective date, annexation of territory, bond issues and loans",
+    "part": 2,
+    "parts": 5,
+    "first": 1082,
+    "last": 1088,
+    "sections": 5
+   },
+   {
+    "key": "459",
+    "file": "459-3.md",
+    "label": "Chapter 459 (part 3 of 5)",
+    "name": "",
+    "about": "Old franchise and services ordinances, listed by date",
+    "part": 3,
+    "parts": 5,
+    "first": 1090,
+    "last": 1090,
+    "sections": 1
+   },
+   {
+    "key": "459",
+    "file": "459-4.md",
+    "label": "Chapter 459 (part 4 of 5)",
+    "name": "",
+    "about": "Old governmental and intergovernmental ordinances, listed by date",
+    "part": 4,
+    "parts": 5,
+    "first": 1092,
+    "last": 1092,
+    "sections": 1
+   },
+   {
+    "key": "459",
+    "file": "459-5.md",
+    "label": "Chapter 459 (part 5 of 5)",
+    "name": "",
+    "about": "Old plan approval, public property, sewer and water ordinances, listed by date",
+    "part": 5,
+    "parts": 5,
+    "first": 1094,
+    "last": 1102,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to 4 feet in front yards and 6 feet elsewhere in residential and central business zones; 10 feet in industrial and commercial zones. Livestock, junkyard and tennis court fences are excepted.",
+    "sections": [
+     943
+    ],
+    "cites": [
+     {
+      "n": 943,
+      "name": "§ 301",
+      "file": "104-7.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog may not run at large, meaning on public or others' property without its owner in control. Unlicensed dogs found running loose are held 48 hours.",
+    "sections": [
+     300,
+     299
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 201",
+      "file": "000-front-matter-4.md"
+     },
+     {
+      "n": 299,
+      "name": "§ 106",
+      "file": "000-front-matter-4.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In the Rural Conservation zone, animals may be kept on lots of one acre or more. Animals under 10 pounds are limited to 12 per acre, 50 per lot.",
+    "sections": [
+     925
+    ],
+    "cites": [
+     {
+      "n": 925,
+      "name": "§ 200",
+      "file": "104-6.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Wrap garbage in paper inside a watertight plastic bag, drain liquids, and set containers at the curb or street line. Trash may not sit outside more than 15 days.",
+    "sections": [
+     672,
+     673,
+     945
+    ],
+    "cites": [
+     {
+      "n": 672,
+      "name": "§ 108",
+      "file": "104-2.md"
+     },
+     {
+      "n": 673,
+      "name": "§ 109",
+      "file": "104-2.md"
+     },
+     {
+      "n": 945,
+      "name": "§ 302",
+      "file": "104-7.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear sidewalk snow and ice at least 36 inches wide within 12 hours after snowfall ends. Snow may not be deposited on hydrants, sidewalks or streets.",
+    "sections": [
+     757,
+     759
+    ],
+    "cites": [
+     {
+      "n": 757,
+      "name": "§ 502",
+      "file": "104-2.md"
+     },
+     {
+      "n": 759,
+      "name": "§ 504",
+      "file": "104-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Licensed premises may not let unreasonable noise disturb nearby residents. Keeping a dog that barks unreasonably after a written warning is unlawful.",
+    "sections": [
+     465,
+     310
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 509",
+      "file": "000-front-matter-6.md"
+     },
+     {
+      "n": 310,
+      "name": "§ 401",
+      "file": "000-front-matter-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle that can't move under its own power, or has listed defects such as flat tires or broken glass, may not sit on open private grounds.",
+    "sections": [
+     420,
+     679
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 402",
+      "file": "000-front-matter-5.md"
+     },
+     {
+      "n": 679,
+      "name": "§ 115",
+      "file": "104-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grasses and plants over 10 inches tall count as weeds, and no one may permit weeds on private property.",
+    "sections": [
+     327,
+     328
+    ],
+    "cites": [
+     {
+      "n": 327,
+      "name": "§ 803",
+      "file": "000-front-matter-4.md"
+     },
+     {
+      "n": 328,
+      "name": "§ 804",
+      "file": "000-front-matter-4.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning waste, trash, garbage, litter or rubbish is banned on all property. Solid waste may be burned only as the city coordinator prescribes. Leaves are not named.",
+    "sections": [
+     328,
+     679
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "§ 804",
+      "file": "000-front-matter-4.md"
+     },
+     {
+      "n": 679,
+      "name": "§ 115",
+      "file": "104-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses in RS, RU and RF zones need a special exception. Residents only, in single-family or semidetached homes, using the lesser of 25% of floor area or 500 sq ft.",
+    "sections": [
+     1024
+    ],
+    "cites": [
+     {
+      "n": 1024,
+      "name": "§ 434",
+      "file": "104-8.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Most construction, enlargement, demolition or change of use needs a building permit. Garden fences, swimming pools, tennis courts, athletic fields and temporary signs are excluded.",
+    "sections": [
+     1078
+    ],
+    "cites": [
+     {
+      "n": 1078,
+      "name": "§ 701",
+      "file": "459-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places from midnight to 6 a.m. unless with a parent or guardian, carrying a dated written statement, lawfully employed, or on an emergency errand.",
+    "sections": [
+     344
+    ],
+    "cites": [
+     {
+      "n": 344,
+      "name": "§ 203",
+      "file": "000-front-matter-5.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using or exploding fireworks in the city needs a permit under this part. The state Fireworks Law defines what counts as fireworks.",
+    "sections": [
+     491,
+     492
+    ],
+    "cites": [
+     {
+      "n": 491,
+      "name": "§ 801",
+      "file": "000-front-matter-6.md"
+     },
+     {
+      "n": 492,
+      "name": "§ 802",
+      "file": "000-front-matter-6.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unpaid violation tickets draw late fees after 15 days and a citation after 30. Animal rules: $10 per seizure, and up to $600 for repeat runs at large.",
+    "sections": [
+     334,
+     305
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "§ 810",
+      "file": "000-front-matter-5.md"
+     },
+     {
+      "n": 305,
+      "name": "§ 206",
+      "file": "000-front-matter-4.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Swimming pools are excluded from the building permit rule. In floodplain overlay zones, aboveground pools are not a permitted normal accessory use.",
+    "sections": [
+     1078,
+     940
+    ],
+    "cites": [
+     {
+      "n": 1078,
+      "name": "§ 701",
+      "file": "459-1.md"
+     },
+     {
+      "n": 940,
+      "name": "§ 230",
+      "file": "104-6.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No permanent living in tents, trailers, buses, boats or motor homes. Temporary stays: 181 days a year at approved campgrounds, or two weeks at a friend's or relative's.",
+    "sections": [
+     951
+    ],
+    "cites": [
+     {
+      "n": 951,
+      "name": "§ 307",
+      "file": "104-7.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Lighted tobacco and any device emitting smoke or fumes are banned inside public school buildings, except in designated smoking areas.",
+    "sections": [
+     359
+    ],
+    "cites": [
+     {
+      "n": 359,
+      "name": "§ 401",
+      "file": "000-front-matter-5.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "rv-parking",
+   "golf-carts",
+   "sheds",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Pennsylvania Uniform Construction Code (34 Pa. Code ch. 401-405), the state building code: adopted by § 701.",
+   "Pennsylvania Fireworks Law (35 P.S. § 1271), which defines fireworks: adopted by § 801."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 16,
+   "fences": 4,
+   "noise": 5,
+   "trash-and-burning": 41,
+   "parking-and-vehicles": 63,
+   "traffic": 47,
+   "streets-and-sidewalks": 122,
+   "building-and-permits": 23,
+   "zoning": 179,
+   "housing-and-rentals": 39,
+   "nuisances": 46,
+   "home-business": 4,
+   "business-licenses": 71,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 42,
+   "signs": 5,
+   "utilities": 131,
+   "taxes-and-fees": 91,
+   "parks-and-public-property": 23,
+   "public-offenses": 37,
+   "health": 31,
+   "emergencies": 18,
+   "enforcement": 112,
+   "government": 325
+  }
+ }
+}

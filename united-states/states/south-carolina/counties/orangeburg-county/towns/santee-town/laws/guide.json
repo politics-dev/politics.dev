@@ -1,0 +1,615 @@
+{
+ "us-sc-santee-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1044,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system, copyright notice",
+    "first": 9,
+    "last": 12,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, severability, penalties, town seal, amendments, supplementation",
+    "first": 25,
+    "last": 37,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-town-government.md",
+    "label": "Chapter 2. Town government",
+    "name": "Town government",
+    "about": "Council meetings, conflicts of interest, town officers, contracts, bids, salaries",
+    "first": 62,
+    "last": 184,
+    "sections": 119
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control-and-building-code.md",
+    "label": "Chapter 4. Animal control and building code",
+    "name": "Animal control and building code",
+    "about": "Adopts county animal control and county building code by reference",
+    "first": 187,
+    "last": 190,
+    "sections": 2
+   },
+   {
+    "key": "6",
+    "file": "06-unsafe-buildings.md",
+    "label": "Chapter 6. Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Adopts county development code, building inspections, unsafe structures, appeals, penalties",
+    "first": 195,
+    "last": 201,
+    "sections": 7
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses.md",
+    "label": "Chapter 8. Business licenses",
+    "name": "Business licenses",
+    "about": "License tax, registration, inspections, delinquent taxes, revocation, classes and rates, discounts",
+    "first": 207,
+    "last": 227,
+    "sections": 21
+   },
+   {
+    "key": "10",
+    "file": "10-cemetery-rules.md",
+    "label": "Chapter 10. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Damaging graves or shrubbery, defacing monuments, cemetery establishment",
+    "first": 231,
+    "last": 233,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-municipal-court.md",
+    "label": "Chapter 12. Municipal court",
+    "name": "Municipal court",
+    "about": "Municipal judge, court clerk, sessions, jury trials, fines, appeals, police duties",
+    "first": 237,
+    "last": 248,
+    "sections": 12
+   },
+   {
+    "key": "14",
+    "file": "14-elections.md",
+    "label": "Chapter 14. Elections",
+    "name": "Elections",
+    "about": "Mayor and council elections, polling hours, filing fee, special elections, referendums, terms",
+    "first": 251,
+    "last": 264,
+    "sections": 14
+   },
+   {
+    "key": "16",
+    "file": "16-open-burning.md",
+    "label": "Chapter 16. Open burning",
+    "name": "Open burning",
+    "about": "Open burning ban, exceptions, burning permits, penalties",
+    "first": 270,
+    "last": 272,
+    "sections": 3
+   },
+   {
+    "key": "18",
+    "file": "18-flood-damage-prevention.md",
+    "label": "Chapter 18. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain development permits, flood hazard areas, variances, standards, penalties",
+    "first": 277,
+    "last": 298,
+    "sections": 21
+   },
+   {
+    "key": "20",
+    "file": "20-police-department.md",
+    "label": "Chapter 20. Police department",
+    "name": "Police department",
+    "about": "Police officer powers, arrests, jail escapes, traffic rules, chain of command, reports",
+    "first": 306,
+    "last": 344,
+    "sections": 36
+   },
+   {
+    "key": "22",
+    "file": "22-property-cleanup.md",
+    "label": "Chapter 22. Property cleanup",
+    "name": "Property cleanup",
+    "about": "Owner duties to clean property, council hearings, notices, costs as liens, interference",
+    "first": 347,
+    "last": 356,
+    "sections": 10
+   },
+   {
+    "key": "24",
+    "file": "24-criminal-offenses.md",
+    "label": "Chapter 24. Criminal offenses",
+    "name": "Criminal offenses",
+    "about": "State criminal law, gambling, begging, public drunkenness, noise, weapons, posting",
+    "first": 365,
+    "last": 403,
+    "sections": 37
+   },
+   {
+    "key": "26",
+    "file": "26-appeals-board-rules.md",
+    "label": "Chapter 26. Appeals board rules",
+    "name": "Appeals board rules",
+    "about": "Board members, appeal forms, hearings, witnesses, rehearings, orders, minutes",
+    "first": 413,
+    "last": 508,
+    "sections": 92
+   },
+   {
+    "key": "28",
+    "file": "28-adult-business-rules.md",
+    "label": "Chapter 28. Adult business rules",
+    "name": "Adult business rules",
+    "about": "Permits, licenses, fees, inspections, locations, adult motels, film exhibition, injunctions",
+    "first": 512,
+    "last": 527,
+    "sections": 16
+   },
+   {
+    "key": "30",
+    "file": "30-sign-rules.md",
+    "label": "Chapter 30. Sign rules",
+    "name": "Sign rules",
+    "about": "Sign permits, temporary signs, public right-of-way signs, prohibited signs, sign area, removal",
+    "first": 530,
+    "last": 551,
+    "sections": 21
+   },
+   {
+    "key": "32",
+    "file": "32-garbage-and-litter.md",
+    "label": "Chapter 32. Garbage and litter",
+    "name": "Garbage and litter",
+    "about": "Garbage and litter disposal, collection equipment, clean property, variances, penalties",
+    "first": 557,
+    "last": 564,
+    "sections": 8
+   },
+   {
+    "key": "34",
+    "file": "34-streets-and-sidewalks.md",
+    "label": "Chapter 34. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Sidewalk upkeep, street damage, debris rules, excavation permits, parade permits",
+    "first": 570,
+    "last": 599,
+    "sections": 27
+   },
+   {
+    "key": "36",
+    "file": "36-property-taxes.md",
+    "label": "Chapter 36. Property taxes",
+    "name": "Property taxes",
+    "about": "Tax levy, assessments, due dates, tax revenue use, lodging tax enforcement",
+    "first": 605,
+    "last": 617,
+    "sections": 11
+   },
+   {
+    "key": "38",
+    "file": "38-traffic-and-parking.md",
+    "label": "Chapter 38. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Driver licenses, bicycle rules, blocked streets, parking meters, loading zones, taxi stands",
+    "first": 622,
+    "last": 642,
+    "sections": 20
+   },
+   {
+    "key": "40",
+    "file": "40.md",
+    "label": "Chapter 40",
+    "name": "",
+    "about": "Site plan review, protection, replacement, specific relief, violations, appeals",
+    "first": 645,
+    "last": 654,
+    "sections": 10
+   },
+   {
+    "key": "42",
+    "file": "42-sewer-and-water-service-1.md",
+    "label": "Chapter 42. Sewer and water service (part 1 of 2)",
+    "name": "Sewer and water service",
+    "about": "Sewer purpose, tampering, industrial discharges, pretreatment standards, control manholes",
+    "part": 1,
+    "parts": 2,
+    "first": 678,
+    "last": 737,
+    "sections": 59
+   },
+   {
+    "key": "42",
+    "file": "42-sewer-and-water-service-2.md",
+    "label": "Chapter 42. Sewer and water service (part 2 of 2)",
+    "name": "Sewer and water service",
+    "about": "Wastewater permits, inspections, consent orders, fines, water rates, impact fees",
+    "part": 2,
+    "parts": 2,
+    "first": 738,
+    "last": 804,
+    "sections": 64
+   },
+   {
+    "key": "b6",
+    "file": "b06-zoning-and-development-1.md",
+    "label": "Chapter 6 (second numbering). Zoning and development (part 1 of 5)",
+    "name": "Zoning and development",
+    "about": "Technical code adoption, application filing, public hearings, appeals, vested rights",
+    "part": 1,
+    "parts": 5,
+    "first": 810,
+    "last": 937,
+    "sections": 112
+   },
+   {
+    "key": "b6",
+    "file": "b06-zoning-and-development-2.md",
+    "label": "Chapter 6 (second numbering). Zoning and development (part 2 of 5)",
+    "name": "Zoning and development",
+    "about": "Zoning district approvals, special exceptions, setbacks, permitted uses, fencing, signs",
+    "part": 2,
+    "parts": 5,
+    "first": 938,
+    "last": 1053,
+    "sections": 110
+   },
+   {
+    "key": "b6",
+    "file": "b06-zoning-and-development-3.md",
+    "label": "Chapter 6 (second numbering). Zoning and development (part 3 of 5)",
+    "name": "Zoning and development",
+    "about": "Zoning interpretation, lot standards, manufactured home parks, towers, open space",
+    "part": 3,
+    "parts": 5,
+    "first": 1054,
+    "last": 1110,
+    "sections": 57
+   },
+   {
+    "key": "b6",
+    "file": "b06-zoning-and-development-4.md",
+    "label": "Chapter 6 (second numbering). Zoning and development (part 4 of 5)",
+    "name": "Zoning and development",
+    "about": "Off-street parking, sign sizes, street design, nonconforming sites, zoning complaints",
+    "part": 4,
+    "parts": 5,
+    "first": 1111,
+    "last": 1208,
+    "sections": 90
+   },
+   {
+    "key": "b6",
+    "file": "b06-zoning-and-development-5.md",
+    "label": "Chapter 6 (second numbering). Zoning and development (part 5 of 5)",
+    "name": "Zoning and development",
+    "about": "Subdivision plats, lot blocks, landscaping, detention ponds, gated communities, HOA formation",
+    "part": 5,
+    "parts": 5,
+    "first": 1209,
+    "last": 1260,
+    "sections": 47
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Up to 4 feet in front and street-side yards; 8 feet along side and rear lines shared with other property. Industrial: no limit, except beside residential or commercial lots.",
+    "sections": [
+     1170
+    ],
+    "cites": [
+     {
+      "n": 1170,
+      "name": "Maximum Height",
+      "file": "b06-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages: side or rear yard only, 3-foot setback in residential districts (5 feet over 800 square feet). Buildings can cover at most 30% of side and rear yards.",
+    "sections": [
+     1167
+    ],
+    "cites": [
+     {
+      "n": 1167,
+      "name": "Table 10-5 accessory uses or accessory…",
+      "file": "b06-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing noise is banned. Coin-operated or amplified music devices at businesses may not run midnight to 7 a.m., or with outside speakers midnight Saturday to 7 a.m. Monday.",
+    "sections": [
+     390,
+     379
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 24-67",
+      "file": "24-criminal-offenses.md"
+     },
+     {
+      "n": 379,
+      "name": "§ 24-33",
+      "file": "24-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On a residential lot, RVs, boats and trailers may sit in a garage, rear yard, or side yard behind the roofline. RVs and oversized vehicles outside a garage: three max.",
+    "sections": [
+     1116
+    ],
+    "cites": [
+     {
+      "n": 1116,
+      "name": "§ 8.14",
+      "file": "b06-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses can't change the home's appearance, show goods outdoors, or advertise beyond an identification sign. Only residents may run one. Restaurants, vehicle repair, and kennels are banned.",
+    "sections": [
+     1172,
+     1173
+    ],
+    "cites": [
+     {
+      "n": 1172,
+      "name": "Standards",
+      "file": "b06-zoning-and-development-4.md"
+     },
+     {
+      "n": 1173,
+      "name": "Prohibited Uses",
+      "file": "b06-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Food-soiled litter must be kept in health-approved containers, such as plastic bags or metal cans. Dumping litter or municipal solid waste is banned except as town rules allow.",
+    "sections": [
+     559
+    ],
+    "cites": [
+     {
+      "n": 559,
+      "name": "§ 32-21",
+      "file": "32-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No height is given. Owners must keep lots free of tall weeds and grass, and keep adjoining sidewalks clear when the council directs.",
+    "sections": [
+     348,
+     570
+    ],
+    "cites": [
+     {
+      "n": 348,
+      "name": "§ 22-1",
+      "file": "22-property-cleanup.md"
+     },
+     {
+      "n": 570,
+      "name": "§ 34-1",
+      "file": "34-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned except listed exceptions, like yard leaves and trimmings burned at home, and campfires. Trash isn't one. Burns need a mayor's permit, filed 48 hours ahead.",
+    "sections": [
+     270,
+     271
+    ],
+    "cites": [
+     {
+      "n": 270,
+      "name": "§ 16-19",
+      "file": "16-open-burning.md"
+     },
+     {
+      "n": 271,
+      "name": "§ 16-20",
+      "file": "16-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens aren't named. Residential zones bar other livestock, and allow up to three dogs or cats (4 months or older) and two horses.",
+    "sections": [
+     1167
+    ],
+    "cites": [
+     {
+      "n": 1167,
+      "name": "Table 10-5 accessory uses or accessory…",
+      "file": "b06-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Under the flood rules, a development permit from the building inspector is needed before any development. Connecting to the public sewer needs a separate building sewer permit.",
+    "sections": [
+     292,
+     695
+    ],
+    "cites": [
+     {
+      "n": 292,
+      "name": "§ 18-31",
+      "file": "18-flood-damage-prevention.md"
+     },
+     {
+      "n": 695,
+      "name": "§ 42-39",
+      "file": "42-sewer-and-water-service-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Only the mayor can set a curfew, and only during a declared state of emergency. It then applies to everyone in town, with exemptions for police and doctors, among others.",
+    "sections": [
+     117,
+     118
+    ],
+    "cites": [
+     {
+      "n": 117,
+      "name": "§ 2-169",
+      "file": "02-town-government.md"
+     },
+     {
+      "n": 118,
+      "name": "§ 2-170",
+      "file": "02-town-government.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings, including abandoned ones, must be repaired or demolished. Owners may appeal the inspector's unsafe finding to council, except in emergencies.",
+    "sections": [
+     197,
+     199
+    ],
+    "cites": [
+     {
+      "n": 197,
+      "name": "§ 6-44",
+      "file": "06-unsafe-buildings.md"
+     },
+     {
+      "n": 199,
+      "name": "§ 6-46",
+      "file": "06-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Every business subject to the town's license article must register and hold a business license, listed or not. Door-to-door selling isn't singled out.",
+    "sections": [
+     211
+    ],
+    "cites": [
+     {
+      "n": 211,
+      "name": "§ 8-23",
+      "file": "08-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty applies, a violation can bring a fine up to $500, up to 30 days' imprisonment, or both. Each day counts as a separate offense.",
+    "sections": [
+     31
+    ],
+    "cites": [
+     {
+      "n": 31,
+      "name": "§ 1-6",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "dangerous-dogs",
+   "fireworks",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Building codes: the county community development and building inspection codes, adopted by reference (§ 6-19 and § 6-20).",
+   "Zoning map: the district lines for the zoning rules, adopted by reference (§ 1.10.1).",
+   "Animal control: the Orangeburg County animal control provisions, adopted by reference (§ 4-1).",
+   "Traffic: the state Uniform Act Regulating Traffic on Highways, adopted by reference (§ 38-29)."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "yards-and-weeds": 27,
+   "fences": 10,
+   "noise": 3,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 27,
+   "traffic": 40,
+   "streets-and-sidewalks": 71,
+   "building-and-permits": 41,
+   "zoning": 400,
+   "housing-and-rentals": 18,
+   "nuisances": 20,
+   "home-business": 1,
+   "business-licenses": 50,
+   "alcohol-and-tobacco": 5,
+   "signs": 42,
+   "utilities": 134,
+   "taxes-and-fees": 49,
+   "parks-and-public-property": 9,
+   "public-offenses": 55,
+   "health": 16,
+   "emergencies": 54,
+   "enforcement": 110,
+   "government": 248
+  }
+ }
+}

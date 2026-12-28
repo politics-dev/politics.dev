@@ -1,0 +1,473 @@
+{
+ "us-tn-cumberland-gap-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 151,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter ordinance procedures, ordinance sections",
+    "first": 3,
+    "last": 26,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-town-employees.md",
+    "label": "Chapter 4. Town employees",
+    "name": "Town employees",
+    "about": "Harassment policy, personnel records, pay, hours, evaluations, sick leave",
+    "first": 29,
+    "last": 46,
+    "sections": 17
+   },
+   {
+    "key": "5",
+    "file": "05-purchasing-rules.md",
+    "label": "Chapter 5. Purchasing rules",
+    "name": "Purchasing rules",
+    "about": "Nonperformance, late deliveries, contract purchases, warranty items",
+    "first": 47,
+    "last": 61,
+    "sections": 11
+   },
+   {
+    "key": "7",
+    "file": "07-fireworks.md",
+    "label": "Chapter 7. Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks definitions and classifications, permitted fireworks",
+    "first": 63,
+    "last": 66,
+    "sections": 3
+   },
+   {
+    "key": "8",
+    "file": "08-signs.md",
+    "label": "Chapter 8. Signs",
+    "name": "Signs",
+    "about": "Sign permits, permit duration, revocation or suspension",
+    "first": 67,
+    "last": 86,
+    "sections": 17
+   },
+   {
+    "key": "11",
+    "file": "11-litter-control.md",
+    "label": "Chapter 11. Litter control",
+    "name": "Litter control",
+    "about": "Littering offenses, commercial litter, garbage definitions",
+    "first": 88,
+    "last": 107,
+    "sections": 17
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-1.md",
+    "label": "Chapter 14. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "District classification, loading and parking, mobile home standards",
+    "part": 1,
+    "parts": 2,
+    "first": 108,
+    "last": 124,
+    "sections": 17
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-2.md",
+    "label": "Chapter 14. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Zoning definitions, administration, enforcement, building permits, occupancy certificates",
+    "part": 2,
+    "parts": 2,
+    "first": 125,
+    "last": 134,
+    "sections": 9
+   },
+   {
+    "key": "15",
+    "file": "15.md",
+    "label": "Chapter 15",
+    "name": "",
+    "about": "Compliance with financial responsibility law required",
+    "first": 135,
+    "last": 150,
+    "sections": 12
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-service-1.md",
+    "label": "Chapter 18. Sewer service (part 1 of 2)",
+    "name": "Sewer service",
+    "about": "Septic effluent pump systems, sewer connections, holding tank waste, billing",
+    "part": 1,
+    "parts": 2,
+    "first": 151,
+    "last": 166,
+    "sections": 16
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-service-2.md",
+    "label": "Chapter 18. Sewer service (part 2 of 2)",
+    "name": "Sewer service",
+    "about": "Violations, safety program appendices, employee rights, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 167,
+    "last": 195,
+    "sections": 23
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog needs rabies shots, registration and a collar tag. Dogs may not run at large, the leash rule, except off-leash in a town dog park.",
+    "sections": [
+     78,
+     79
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "Section",
+      "file": "08-signs.md"
+     },
+     {
+      "n": 79,
+      "name": "Section",
+      "file": "08-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set containers at the curb, or within six feet of an alley, for scheduled pickup. A container with its contents may weigh at most 75 pounds.",
+    "sections": [
+     147
+    ],
+    "cites": [
+     {
+      "n": 147,
+      "name": "Section",
+      "file": "15.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and tenants must cut grass and weeds periodically, and obey any recorder's order to cut growth over one foot tall.",
+    "sections": [
+     102
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "Section",
+      "file": "11-litter-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is banned, including blaring horns, loud radios, needless horn use or tire squealing.",
+    "sections": [
+     82,
+     132
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "Section",
+      "file": "08-signs.md"
+     },
+     {
+      "n": 132,
+      "name": "Section",
+      "file": "14-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be out between 11:00 P.M. and 5:00 A.M. unless going to or from a lawful activity, on a legitimate errand, or with a parent or adult.",
+    "sections": [
+     86
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "Section",
+      "file": "08-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A short-term rental needs a valid permit issued by the mayor, and no unit may operate while its permit is suspended or revoked.",
+    "sections": [
+     173
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "Section",
+      "file": "18-sewer-service-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, before excavating, building, moving, altering, repairing or filling land for any structure, including accessory structures.",
+    "sections": [
+     125
+    ],
+    "cites": [
+     {
+      "n": 125,
+      "name": "Section",
+      "file": "14-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property next to a sidewalk must keep it clean and remove snow and ice right after a snow or sleet.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "Section",
+      "file": "15.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on my lot?",
+    "a": "In the R-1 district, boats and RVs parked on a lot must sit in a carport, enclosed building, or behind the house, except temporarily.",
+    "sections": [
+     110
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "Section",
+      "file": "14-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a town permit costing $15, except charitable and religious solicitors pay no fee. Peddlers must leave when asked.",
+    "sections": [
+     72,
+     85
+    ],
+    "cites": [
+     {
+      "n": 72,
+      "name": "Section",
+      "file": "08-signs.md"
+     },
+     {
+      "n": 85,
+      "name": "Section",
+      "file": "08-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling, offering for sale, or using fireworks within Cumberland Gap town limits is banned. The town may seize fireworks it believes are sold or used illegally.",
+    "sections": [
+     63
+    ],
+    "cites": [
+     {
+      "n": 63,
+      "name": "§ 7-501",
+      "file": "07-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl (chickens) may not run at large, and their pens must stay clean. Keeping fowl near a residence or business is restricted.",
+    "sections": [
+     77
+    ],
+    "cites": [
+     {
+      "n": 77,
+      "name": "Section",
+      "file": "08-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious or dangerous dogs must be securely confined or restrained. The shown rules don't define dangerous dogs or ban breeds.",
+    "sections": [
+     78
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "Section",
+      "file": "08-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car without current plates on my lot?",
+    "a": "In the R-1 district, a vehicle or trailer without current license plates may be parked or stored on a lot only inside a completely enclosed building.",
+    "sections": [
+     110
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "Section",
+      "file": "14-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "On R-1 lots, parked or stored boats, trailers and RVs may not be used for living or sleeping. Sleeping in a car or tent is not addressed in the shown sections.",
+    "sections": [
+     110
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "Section",
+      "file": "14-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A town public officer can begin proceedings against unfit buildings, order owners to repair or demolish, and file a lien for costs.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "Section",
+      "file": "11-litter-control.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A building permit is required before building an accessory structure such as a shed or garage. Size and placement rules are not in the shown sections.",
+    "sections": [
+     125
+    ],
+    "cites": [
+     {
+      "n": 125,
+      "name": "Section",
+      "file": "14-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Smoke, soot, dust or fumes that endanger health or safety, or damage property, are banned. Trash-burning rules are not in the shown sections.",
+    "sections": [
+     102
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "Section",
+      "file": "11-litter-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of town rules without their own penalty may be fined up to $50 plus costs for each separate violation, and permits can be revoked (general penalty provision).",
+    "sections": [
+     195
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "Appendix - iv accident reporting procedures",
+      "file": "18-sewer-service-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "smoking"
+  ],
+  "missing": [
+   "Existing building code, adopted by reference (§ 12-501).",
+   "Mechanical code, adopted by reference (§ 12-901).",
+   "Fuel gas code, adopted by reference (§ 12-401)."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 2,
+   "noise": 1,
+   "trash-and-burning": 3,
+   "parking-and-vehicles": 4,
+   "traffic": 9,
+   "streets-and-sidewalks": 4,
+   "building-and-permits": 14,
+   "zoning": 27,
+   "housing-and-rentals": 2,
+   "nuisances": 7,
+   "business-licenses": 11,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 6,
+   "signs": 2,
+   "utilities": 26,
+   "taxes-and-fees": 7,
+   "parks-and-public-property": 3,
+   "public-offenses": 8,
+   "health": 8,
+   "emergencies": 2,
+   "enforcement": 14,
+   "government": 48
+  }
+ }
+}

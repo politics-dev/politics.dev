@@ -1,0 +1,638 @@
+{
+ "us-or-la-pine/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1299,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter, mayor, municipal court, ordinance adoption, debt, severability",
+    "first": 7,
+    "last": 59,
+    "sections": 32
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code definitions, citation, amendments, penalties, continuing violations, nuisances",
+    "first": 62,
+    "last": 76,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-purchasing-and-contracts.md",
+    "label": "Chapter 2. Purchasing and contracts",
+    "name": "Purchasing and contracts",
+    "about": "Small purchases, sole source contracts, cooperative purchases, requirements contracts, used property",
+    "first": 100,
+    "last": 202,
+    "sections": 96
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-dogs.md",
+    "label": "Chapter 4. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Animal nuisances, animals at large, dangerous dogs, impoundment, animal fees",
+    "first": 211,
+    "last": 226,
+    "sections": 12
+   },
+   {
+    "key": "6",
+    "file": "06-cannabis-business-licenses.md",
+    "label": "Chapter 6. Cannabis business licenses",
+    "name": "Cannabis business licenses",
+    "about": "License fees, renewals, background checks, operating hours, recordkeeping, on-site consumption ban",
+    "first": 244,
+    "last": 350,
+    "sections": 105
+   },
+   {
+    "key": "8",
+    "file": "08-enforcement-and-hearings.md",
+    "label": "Chapter 8. Enforcement and hearings",
+    "name": "Enforcement and hearings",
+    "about": "Inspection warrants, civil penalties, liens, enforcement orders, hearings, appeals",
+    "first": 360,
+    "last": 420,
+    "sections": 58
+   },
+   {
+    "key": "10",
+    "file": "10-property-maintenance-and-nuisances.md",
+    "label": "Chapter 10. Property maintenance and nuisances",
+    "name": "Property maintenance and nuisances",
+    "about": "Junk, outside storage, exterior walls, derelict structures, noxious weeds, abatement appeals",
+    "first": 434,
+    "last": 506,
+    "sections": 70
+   },
+   {
+    "key": "12",
+    "file": "12-public-works-construction-standards-1.md",
+    "label": "Chapter 12. Public works construction standards (part 1 of 2)",
+    "name": "Public works construction standards",
+    "about": "Design parameters, sewer cleanouts, public improvements, engineering fees, utilities",
+    "part": 1,
+    "parts": 2,
+    "first": 515,
+    "last": 565,
+    "sections": 50
+   },
+   {
+    "key": "12",
+    "file": "12-public-works-construction-standards-2.md",
+    "label": "Chapter 12. Public works construction standards (part 2 of 2)",
+    "name": "Public works construction standards",
+    "about": "Inspections, subdivision grading, erosion control, street cleaning, as-built drawings, drainage",
+    "part": 2,
+    "parts": 2,
+    "first": 566,
+    "last": 603,
+    "sections": 38
+   },
+   {
+    "key": "14",
+    "file": "14-signs.md",
+    "label": "Chapter 14. Signs",
+    "name": "Signs",
+    "about": "Sign permits, zone rules, temporary signs, billboards, removal, maintenance",
+    "first": 632,
+    "last": 749,
+    "sections": 110
+   },
+   {
+    "key": "16",
+    "file": "16-franchise-agreements.md",
+    "label": "Chapter 16. Franchise agreements",
+    "name": "Franchise agreements",
+    "about": "Franchise fees, exclusive grants, rates, service termination, penalties",
+    "first": 756,
+    "last": 777,
+    "sections": 21
+   },
+   {
+    "key": "18",
+    "file": "18-sidewalks-and-special-events.md",
+    "label": "Chapter 18. Sidewalks and special events",
+    "name": "Sidewalks and special events",
+    "about": "Sidewalk and landscape upkeep, snow removal, special event permits, deposits, cleanup",
+    "first": 788,
+    "last": 831,
+    "sections": 41
+   },
+   {
+    "key": "20",
+    "file": "20-transient-room-tax.md",
+    "label": "Chapter 20. Transient room tax",
+    "name": "Transient room tax",
+    "about": "Tax rate, operator collection, registration, penalties, interest, refunds, records",
+    "first": 838,
+    "last": 895,
+    "sections": 58
+   },
+   {
+    "key": "22",
+    "file": "22-snow-removal.md",
+    "label": "Chapter 22. Snow removal",
+    "name": "Snow removal",
+    "about": "Snow routes, emergency removal, vehicles blocking plows, prohibited deposits, signage",
+    "first": 902,
+    "last": 911,
+    "sections": 10
+   },
+   {
+    "key": "24",
+    "file": "24-agency-board-and-bylaws.md",
+    "label": "Chapter 24. Agency board and bylaws",
+    "name": "Agency board and bylaws",
+    "about": "Corporate name, agency board, bylaws, budget committee, plan approval",
+    "first": 916,
+    "last": 927,
+    "sections": 11
+   },
+   {
+    "key": "26",
+    "file": "26-water-and-sewer-service-1.md",
+    "label": "Chapter 26. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Cross-connections, water charge liens, deposits, delinquency, fire hydrants, improvements",
+    "part": 1,
+    "parts": 2,
+    "first": 963,
+    "last": 1055,
+    "sections": 86
+   },
+   {
+    "key": "26",
+    "file": "26-water-and-sewer-service-2.md",
+    "label": "Chapter 26. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Sewer charges, system development charges, prohibited wastes, interceptors, inspections, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 1056,
+    "last": 1103,
+    "sections": 47
+   },
+   {
+    "key": "28",
+    "file": "28-development-code-1.md",
+    "label": "Chapter 28. Development code (part 1 of 7)",
+    "name": "Development code",
+    "about": "Definitions, nonconforming structures, ride-share rules, group living, commercial recreation",
+    "part": 1,
+    "parts": 7,
+    "first": 1112,
+    "last": 1199,
+    "sections": 70
+   },
+   {
+    "key": "28",
+    "file": "28-development-code-2.md",
+    "label": "Chapter 28. Development code (part 2 of 7)",
+    "name": "Development code",
+    "about": "Use categories, daycare, religious institutions, forestry, overlay zones, master plans",
+    "part": 2,
+    "parts": 7,
+    "first": 1200,
+    "last": 1286,
+    "sections": 76
+   },
+   {
+    "key": "28",
+    "file": "28-development-code-3.md",
+    "label": "Chapter 28. Development code (part 3 of 7)",
+    "name": "Development code",
+    "about": "Dimensional standards, riparian corridors, architectural design, parking, landscaping, drive-throughs",
+    "part": 3,
+    "parts": 7,
+    "first": 1288,
+    "last": 1361,
+    "sections": 63
+   },
+   {
+    "key": "28",
+    "file": "28-development-code-4.md",
+    "label": "Chapter 28. Development code (part 4 of 7)",
+    "name": "Development code",
+    "about": "Public facilities, traffic studies, easements, accessory dwellings, home occupations, wireless facilities",
+    "part": 4,
+    "parts": 7,
+    "first": 1363,
+    "last": 1431,
+    "sections": 59
+   },
+   {
+    "key": "28",
+    "file": "28-development-code-5.md",
+    "label": "Chapter 28. Development code (part 5 of 7)",
+    "name": "Development code",
+    "about": "Application procedures, hearings, appeals, approval expiration, revocation",
+    "part": 5,
+    "parts": 7,
+    "first": 1432,
+    "last": 1537,
+    "sections": 91
+   },
+   {
+    "key": "28",
+    "file": "28-development-code-6.md",
+    "label": "Chapter 28. Development code (part 6 of 7)",
+    "name": "Development code",
+    "about": "Street vacations, land divisions, planned developments, property line adjustments, fees",
+    "part": 6,
+    "parts": 7,
+    "first": 1539,
+    "last": 1614,
+    "sections": 58
+   },
+   {
+    "key": "28",
+    "file": "28-development-code-7.md",
+    "label": "Chapter 28. Development code (part 7 of 7)",
+    "name": "Development code",
+    "about": "Historic resource designation, demolition permits, historic signs, exterior alterations, appeals",
+    "part": 7,
+    "parts": 7,
+    "first": 1615,
+    "last": 1640,
+    "sections": 22
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front-yard fences in residential and commercial zones max four feet; other fences max seven feet. No fence may reach into the public right-of-way.",
+    "sections": [
+     1339
+    ],
+    "cites": [
+     {
+      "n": 1339,
+      "name": "§ 15.82.020",
+      "file": "28-development-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over ten inches are noxious vegetation and must be cut, unless farm crops or no fire or traffic hazard.",
+    "sections": [
+     793
+    ],
+    "cites": [
+     {
+      "n": 793,
+      "name": "§ 18-45",
+      "file": "18-sidewalks-and-special-events.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is banned. Loudspeakers near homes are barred 10 p.m. to 7 a.m. weekdays and 10 p.m. to 10 a.m. weekends and holidays, unless a city permit covers the event.",
+    "sections": [
+     440,
+     442
+    ],
+    "cites": [
+     {
+      "n": 440,
+      "name": "§ 10-24",
+      "file": "10-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 442,
+      "name": "§ 10-25",
+      "file": "10-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners must clear snow and ice from the sidewalk along their property, full width up to three feet, within six daylight hours in commercial areas, one day elsewhere.",
+    "sections": [
+     792
+    ],
+    "cites": [
+     {
+      "n": 792,
+      "name": "§ 18-44",
+      "file": "18-sidewalks-and-special-events.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Putrescible waste must be removed at least every seven days. Garbage goes in covered cans. Manual-pickup containers hold at most 32 gallons and 60 pounds.",
+    "sections": [
+     776,
+     492
+    ],
+    "cites": [
+     {
+      "n": 776,
+      "name": "§ 16-123",
+      "file": "16-franchise-agreements.md"
+     },
+     {
+      "n": 492,
+      "name": "§ 10-258",
+      "file": "10-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Brush, leaves and rubbish may be burned in furnaces on private property; open fires need a fire chief permit. Burning that creates offensive smoke or odor is a nuisance.",
+    "sections": [
+     776,
+     492
+    ],
+    "cites": [
+     {
+      "n": 776,
+      "name": "§ 16-123",
+      "file": "16-franchise-agreements.md"
+     },
+     {
+      "n": 492,
+      "name": "§ 10-258",
+      "file": "10-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk, including cars without a current license, may not be kept outdoors, except at licensed wreckers and some dealers. Three or more unregistered, inoperable cars outside make a junk yard.",
+    "sections": [
+     466,
+     1204,
+     448
+    ],
+    "cites": [
+     {
+      "n": 466,
+      "name": "§ 10-131",
+      "file": "10-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 1204,
+      "name": "§ 15.14.310",
+      "file": "28-development-code-2.md"
+     },
+     {
+      "n": 448,
+      "name": "Environment",
+      "file": "10-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Lodging for 30 days or less counts as a hotel. Ads must show the city LPCA certificate number. Accessory short-term rentals are allowed where a resident lives there at least 183 days a year.",
+    "sections": [
+     840,
+     850,
+     1186
+    ],
+    "cites": [
+     {
+      "n": 840,
+      "name": "§ 20-21",
+      "file": "20-transient-room-tax.md"
+     },
+     {
+      "n": 850,
+      "name": "§ 20-30",
+      "file": "20-transient-room-tax.md"
+     },
+     {
+      "n": 1186,
+      "name": "C. Accessory uses",
+      "file": "28-development-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses in residential zones: checklist if lot area is under 1,000 sq ft, permit above. Max 25 percent of floor space, clients 7 a.m. to 9 p.m..",
+    "sections": [
+     1399
+    ],
+    "cites": [
+     {
+      "n": 1399,
+      "name": "§ 15.104.090",
+      "file": "28-development-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and yard sales are exempt from the business license unless you hold more than five a year or one lasts over 72 consecutive hours.",
+    "sections": [
+     247
+    ],
+    "cites": [
+     {
+      "n": 247,
+      "name": "§ 6-22",
+      "file": "06-cannabis-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog unprovokedly seriously injures or kills someone, repeats a nuisance act, or is used as a weapon in a crime. These sections name no breed.",
+    "sections": [
+     211,
+     221
+    ],
+    "cites": [
+     {
+      "n": 211,
+      "name": "§ 4-1",
+      "file": "04-animals-and-dogs.md"
+     },
+     {
+      "n": 221,
+      "name": "§ 4-122",
+      "file": "04-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Only dangerous dogs are covered: off their owner's premises they must be muzzled and securely leashed or restrained.",
+    "sections": [
+     221
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 4-122",
+      "file": "04-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Misdemeanors carry up to six months in jail or a $500 fine. Infractions carry a $250 forfeiture. Each day a violation continues is a separate offense.",
+    "sections": [
+     76
+    ],
+    "cites": [
+     {
+      "n": 76,
+      "name": "§ 1-14",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant buildings that are unsecured, derelict or dangerous can be attractive nuisances, which the code declares public nuisances. Civil penalties apply under 8-80.",
+    "sections": [
+     492,
+     447,
+     390
+    ],
+    "cites": [
+     {
+      "n": 492,
+      "name": "§ 10-258",
+      "file": "10-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 447,
+      "name": "§ 10-58",
+      "file": "10-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 390,
+      "name": "§ 8-80",
+      "file": "08-enforcement-and-hearings.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Motorized vehicles park on streets only where the shoulder is improved and wide enough. Otherwise use garages, carports or developed driveways or lots.",
+    "sections": [
+     1343
+    ],
+    "cites": [
+     {
+      "n": 1343,
+      "name": "§ 15.86.030",
+      "file": "28-development-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Businesses in the city need a license. Exempt: personal-asset sales and garage sales up to five a year.",
+    "sections": [
+     246,
+     247
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "§ 6-21",
+      "file": "06-cannabis-business-licenses.md"
+     },
+     {
+      "n": 247,
+      "name": "§ 6-22",
+      "file": "06-cannabis-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "On new subdivision or development lots, building permits wait until water, sewer and street improvements are in place and approved.",
+    "sections": [
+     1379
+    ],
+    "cites": [
+     {
+      "n": 1379,
+      "name": "§ 15.94.030",
+      "file": "28-development-code-4.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fireworks",
+   "golf-carts",
+   "sheds",
+   "pools",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Deschutes County noxious weed list, adopted by reference for vegetation (§ 18-45).",
+   "The Flood Insurance Study for Deschutes County, which maps flood hazard areas, adopted by reference (§ 15.36.020)."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 15,
+   "fences": 6,
+   "noise": 13,
+   "trash-and-burning": 29,
+   "parking-and-vehicles": 22,
+   "traffic": 33,
+   "streets-and-sidewalks": 127,
+   "building-and-permits": 109,
+   "zoning": 384,
+   "housing-and-rentals": 43,
+   "nuisances": 77,
+   "home-business": 5,
+   "business-licenses": 129,
+   "alcohol-and-tobacco": 71,
+   "fire-and-fireworks": 4,
+   "signs": 112,
+   "utilities": 164,
+   "taxes-and-fees": 96,
+   "parks-and-public-property": 35,
+   "public-offenses": 11,
+   "health": 21,
+   "emergencies": 21,
+   "enforcement": 213,
+   "government": 252
+  }
+ }
+}

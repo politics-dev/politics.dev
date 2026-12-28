@@ -1,0 +1,569 @@
+{
+ "us-sc-greenwood-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 684,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, new county code, repealed ordinances, penalties, amendments",
+    "first": 12,
+    "last": 12,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, references, repealed ordinances, severability, supplements",
+    "first": 21,
+    "last": 31,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-county-council.md",
+    "label": "Title 2. County council",
+    "name": "County council",
+    "about": "Council structure, meetings, voting, conflicts of interest, emergency ordinances",
+    "first": 34,
+    "last": 80,
+    "sections": 41
+   },
+   {
+    "key": "3",
+    "file": "03-county-staff-and-vehicles.md",
+    "label": "Title 3. County staff and vehicles",
+    "name": "County staff and vehicles",
+    "about": "Employee hiring, county vehicle rules, Troy and Hodges elections, election costs",
+    "first": 83,
+    "last": 114,
+    "sections": 24
+   },
+   {
+    "key": "4",
+    "file": "04-county-personnel-policies.md",
+    "label": "Title 4. County personnel policies",
+    "name": "County personnel policies",
+    "about": "Promotions, evaluations, leave, holidays, drug and alcohol testing, pay ranges",
+    "first": 136,
+    "last": 225,
+    "sections": 86
+   },
+   {
+    "key": "5",
+    "file": "05-taxes-and-county-purchasing.md",
+    "label": "Title 5. Taxes and county purchasing",
+    "name": "Taxes and county purchasing",
+    "about": "Quarterly property tax payments, purchase orders, bids, requisitions, supply management, appropriations",
+    "first": 228,
+    "last": 245,
+    "sections": 15
+   },
+   {
+    "key": "6",
+    "file": "06-zoning-and-subdivision-rules-1.md",
+    "label": "Title 6. Zoning and subdivision rules (part 1 of 6)",
+    "name": "Zoning and subdivision rules",
+    "about": "Technical codes, journeyman program, subdivision procedures, street standards, maintenance bonds",
+    "part": 1,
+    "parts": 6,
+    "first": 249,
+    "last": 372,
+    "sections": 81
+   },
+   {
+    "key": "6",
+    "file": "06-zoning-and-subdivision-rules-2.md",
+    "label": "Title 6. Zoning and subdivision rules (part 2 of 6)",
+    "name": "Zoning and subdivision rules",
+    "about": "Agricultural, residential, multi-family, commercial, and historic zoning districts",
+    "part": 2,
+    "parts": 6,
+    "first": 373,
+    "last": 419,
+    "sections": 44
+   },
+   {
+    "key": "6",
+    "file": "06-zoning-and-subdivision-rules-3.md",
+    "label": "Title 6. Zoning and subdivision rules (part 3 of 6)",
+    "name": "Zoning and subdivision rules",
+    "about": "Planned development, rural, office and forest agricultural districts, road service levels",
+    "part": 3,
+    "parts": 6,
+    "first": 420,
+    "last": 457,
+    "sections": 38
+   },
+   {
+    "key": "6",
+    "file": "06-zoning-and-subdivision-rules-4.md",
+    "label": "Title 6. Zoning and subdivision rules (part 4 of 6)",
+    "name": "Zoning and subdivision rules",
+    "about": "Waterfront and neighborhood districts, buffers, plant specs, height limits, performance standards",
+    "part": 4,
+    "parts": 6,
+    "first": 458,
+    "last": 526,
+    "sections": 67
+   },
+   {
+    "key": "6",
+    "file": "06-zoning-and-subdivision-rules-5.md",
+    "label": "Title 6. Zoning and subdivision rules (part 5 of 6)",
+    "name": "Zoning and subdivision rules",
+    "about": "Cluster development, parking, nonconforming uses, zoning board, public hearings",
+    "part": 5,
+    "parts": 6,
+    "first": 527,
+    "last": 605,
+    "sections": 73
+   },
+   {
+    "key": "6",
+    "file": "06-zoning-and-subdivision-rules-6.md",
+    "label": "Title 6. Zoning and subdivision rules (part 6 of 6)",
+    "name": "Zoning and subdivision rules",
+    "about": "Grading permits, stormwater erosion control, flood hazard rules, address assignment",
+    "part": 6,
+    "parts": 6,
+    "first": 611,
+    "last": 684,
+    "sections": 67
+   },
+   {
+    "key": "7",
+    "file": "07.md",
+    "label": "Title 7",
+    "name": "",
+    "about": "Appointments, weapons, training, service charges, participant eligibility, supervision",
+    "first": 688,
+    "last": 710,
+    "sections": 17
+   },
+   {
+    "key": "8",
+    "file": "08-waste-disposal-and-rentals.md",
+    "label": "Title 8. Waste disposal and rentals",
+    "name": "Waste disposal and rentals",
+    "about": "Landfills, garbage containers, waste haulers, farmers market rentals, cleanup",
+    "first": 717,
+    "last": 754,
+    "sections": 35
+   },
+   {
+    "key": "9",
+    "file": "09-franchise-agreements-1.md",
+    "label": "Title 9. Franchise agreements (part 1 of 2)",
+    "name": "Franchise agreements",
+    "about": "Franchise terms, rates, pole use, subscriber service, insurance",
+    "part": 1,
+    "parts": 2,
+    "first": 760,
+    "last": 796,
+    "sections": 37
+   },
+   {
+    "key": "9",
+    "file": "09-franchise-agreements-2.md",
+    "label": "Title 9. Franchise agreements (part 2 of 2)",
+    "name": "Franchise agreements",
+    "about": "Franchise fees, emergency medical transport rules, vehicles, personnel, reports",
+    "part": 2,
+    "parts": 2,
+    "first": 801,
+    "last": 827,
+    "sections": 26
+   },
+   {
+    "key": "10",
+    "file": "10-road-user-fee.md",
+    "label": "Title 10. Road user fee",
+    "name": "Road user fee",
+    "about": "Annual road user fee on registered motor vehicles",
+    "first": 830,
+    "last": 830,
+    "sections": 1
+   },
+   {
+    "key": "11",
+    "file": "11-nuisances-and-property-upkeep.md",
+    "label": "Title 11. Nuisances and property upkeep",
+    "name": "Nuisances and property upkeep",
+    "about": "Dogs at large, noise, smoking, garbage, weeds, property liens",
+    "first": 834,
+    "last": 855,
+    "sections": 17
+   },
+   {
+    "key": "12",
+    "file": "12-violations-and-penalties.md",
+    "label": "Title 12. Violations and penalties",
+    "name": "Violations and penalties",
+    "about": "Criminal violations, continuing violations, fines and penalties",
+    "first": 858,
+    "last": 860,
+    "sections": 3
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds and vegetation over 12 inches are barred, except ornamental plants and trees. Growth over 50 feet from a building or 30 feet from a street right-of-way is exempt.",
+    "sections": [
+     851,
+     849
+    ],
+    "cites": [
+     {
+      "n": 851,
+      "name": "§ 11-4-4",
+      "file": "11-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 849,
+      "name": "Greenwood County code",
+      "file": "11-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Disturbing noise is unlawful in unincorporated areas unless the sheriff permits it. Business noise that disturbs homes is barred from 8 p.m. to 7 a.m.",
+    "sections": [
+     844
+    ],
+    "cites": [
+     {
+      "n": 844,
+      "name": "§ 11-3-2",
+      "file": "11-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "What happens if my dog runs loose?",
+    "a": "Dogs running at large are picked up and quarantined. A vicious or unruly dog must be restrained by fence or chain, so it cannot reach people off the owner's land.",
+    "sections": [
+     835
+    ],
+    "cites": [
+     {
+      "n": 835,
+      "name": "§ 11-1-2",
+      "file": "11-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What rules apply to a vicious or dangerous dog?",
+    "a": "A vicious or unruly dog must be restrained so it cannot reach people off the owner's land. Nuisance dogs can bring injunctions or damages suits.",
+    "sections": [
+     835,
+     834
+    ],
+    "cites": [
+     {
+      "n": 835,
+      "name": "§ 11-1-2",
+      "file": "11-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 834,
+      "name": "§ 11-1-1",
+      "file": "11-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences in bufferyards must be at least six feet tall and opaque. Fences or walls must stay at least 18 inches from a street right-of-way.",
+    "sections": [
+     478,
+     464
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "§ 6-3-69",
+      "file": "06-zoning-and-subdivision-rules-4.md"
+     },
+     {
+      "n": 464,
+      "name": "Zoning",
+      "file": "06-zoning-and-subdivision-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV or trailer on my residential lot?",
+    "a": "On residential lots under ten acres, only one unlicensed vehicle or trailer may be kept outside an enclosed building. One travel or camping trailer per family, unoccupied while parked.",
+    "sections": [
+     539
+    ],
+    "cites": [
+     {
+      "n": 539,
+      "name": "§ 6-3-145",
+      "file": "06-zoning-and-subdivision-rules-5.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit is needed before erecting, moving, adding to or structurally altering a building, sign or structure, unless the chapter exempts it.",
+    "sections": [
+     558,
+     559
+    ],
+    "cites": [
+     {
+      "n": 558,
+      "name": "§ 6-3-182",
+      "file": "06-zoning-and-subdivision-rules-5.md"
+     },
+     {
+      "n": 559,
+      "name": "§ 6-3-183",
+      "file": "06-zoning-and-subdivision-rules-5.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages need a 10-foot side or rear setback, 50 feet on lakefront lots. Accessory buildings are capped at 25 feet or house height, whichever is less.",
+    "sections": [
+     497
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 6-3-109",
+      "file": "06-zoning-and-subdivision-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a zoning official's permit and must stay inside the home or accessory building. Capped at 500 square feet or 25% of floor area, whichever is less.",
+    "sections": [
+     465
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "Zoning",
+      "file": "06-zoning-and-subdivision-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales of goods used on the property are allowed as a temporary use, twice per calendar year per property.",
+    "sections": [
+     450
+    ],
+    "cites": [
+     {
+      "n": 450,
+      "name": "Zoning",
+      "file": "06-zoning-and-subdivision-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In the R-1 district, animal and livestock keeping is a conditional use only on tracts of at least three acres.",
+    "sections": [
+     376,
+     588
+    ],
+    "cites": [
+     {
+      "n": 376,
+      "name": "§ 6-3-33",
+      "file": "06-zoning-and-subdivision-rules-2.md"
+     },
+     {
+      "n": 588,
+      "name": "Zoning",
+      "file": "06-zoning-and-subdivision-rules-5.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk, including vehicles discarded or in disrepair, may not be kept in open storage in a way that creates a health or fire hazard or nuisance.",
+    "sections": [
+     850,
+     848
+    ],
+    "cites": [
+     {
+      "n": 850,
+      "name": "§ 11-4-3",
+      "file": "11-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 848,
+      "name": "§ 11-4-2",
+      "file": "11-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I sleep in a camping trailer on my lot?",
+    "a": "A travel or camping trailer parked on a residential lot may not be occupied at all while parked. RV parks cap stays at 30 consecutive days.",
+    "sections": [
+     539,
+     453
+    ],
+    "cites": [
+     {
+      "n": 539,
+      "name": "§ 6-3-145",
+      "file": "06-zoning-and-subdivision-rules-5.md"
+     },
+     {
+      "n": 453,
+      "name": "Zoning",
+      "file": "06-zoning-and-subdivision-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking banned?",
+    "a": "Smoking or carrying a lit cigarette, cigar or pipe is an offense on county-owned or leased property, buildings and vehicles.",
+    "sections": [
+     839
+    ],
+    "cites": [
+     {
+      "n": 839,
+      "name": "§ 11-2-1",
+      "file": "11-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The county code enforcement office can declare a structure unsafe. The owner must then repair, rehabilitate, demolish or otherwise correct it. Abandoned vacant buildings have added rules.",
+    "sections": [
+     253
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 6-1-5",
+      "file": "06-zoning-and-subdivision-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage, refuse and junk may not be left on any lot except at approved sites. Trash may be set out next to your property only for garbage collection.",
+    "sections": [
+     850,
+     721
+    ],
+    "cites": [
+     {
+      "n": 850,
+      "name": "§ 11-4-3",
+      "file": "11-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 721,
+      "name": "§ 8-1-5",
+      "file": "08-waste-disposal-and-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Littering fines run $100 to $200, plus at least five hours of litter-gathering work. Other county ordinance violations can bring fines and jail up to the state limit.",
+    "sections": [
+     719,
+     860
+    ],
+    "cites": [
+     {
+      "n": 719,
+      "name": "§ 8-1-3",
+      "file": "08-waste-disposal-and-rentals.md"
+     },
+     {
+      "n": 860,
+      "name": "§ 12-1-3",
+      "file": "12-violations-and-penalties.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew"
+  ],
+  "missing": [
+   "The FEMA flood insurance study and maps (March 1986, with later revisions), which set the flood areas, are adopted by reference in § 6-6-7.",
+   "The county's technical building codes, which § 6-1-5 says the county has adopted; their titles are not given in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 8,
+   "yards-and-weeds": 18,
+   "fences": 5,
+   "noise": 2,
+   "trash-and-burning": 25,
+   "parking-and-vehicles": 20,
+   "traffic": 10,
+   "streets-and-sidewalks": 25,
+   "building-and-permits": 46,
+   "zoning": 262,
+   "housing-and-rentals": 32,
+   "nuisances": 13,
+   "home-business": 5,
+   "business-licenses": 48,
+   "alcohol-and-tobacco": 3,
+   "signs": 15,
+   "utilities": 76,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 28,
+   "public-offenses": 12,
+   "health": 15,
+   "emergencies": 41,
+   "enforcement": 46,
+   "government": 232
+  }
+ }
+}

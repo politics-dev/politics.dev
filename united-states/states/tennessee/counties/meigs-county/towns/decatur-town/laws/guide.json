@@ -1,0 +1,383 @@
+{
+ "us-tn-decatur-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 94,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter ordinance procedures, code of ethics",
+    "first": 2,
+    "last": 17,
+    "sections": 6
+   },
+   {
+    "key": "2",
+    "file": "02-parks-and-recreation-board.md",
+    "label": "Chapter 2. Parks and recreation board",
+    "name": "Parks and recreation board",
+    "about": "Park rules, board powers and duties, parks budget, maintenance",
+    "first": 18,
+    "last": 23,
+    "sections": 5
+   },
+   {
+    "key": "3",
+    "file": "03-appearance-bonds.md",
+    "label": "Chapter 3. Appearance bonds",
+    "name": "Appearance bonds",
+    "about": "Bond amounts, bond conditions and forms, appeals",
+    "first": 25,
+    "last": 30,
+    "sections": 5
+   },
+   {
+    "key": "4",
+    "file": "04-1.md",
+    "label": "Chapter 4 (part 1 of 2)",
+    "name": "",
+    "about": "Holidays, vacation, grievances, discrimination, harassment, computer use",
+    "part": 1,
+    "parts": 2,
+    "first": 31,
+    "last": 61,
+    "sections": 27
+   },
+   {
+    "key": "4",
+    "file": "04-2.md",
+    "label": "Chapter 4 (part 2 of 2)",
+    "name": "",
+    "about": "Beer board, beer transport rules, board meetings and powers",
+    "part": 2,
+    "parts": 2,
+    "first": 62,
+    "last": 85,
+    "sections": 19
+   },
+   {
+    "key": "13",
+    "file": "13-unfit-buildings.md",
+    "label": "Chapter 13. Unfit buildings",
+    "name": "Unfit buildings",
+    "about": "Public officer powers, unfit structures deemed unlawful",
+    "first": 86,
+    "last": 91,
+    "sections": 5
+   },
+   {
+    "key": "14",
+    "file": "14.md",
+    "label": "Chapter 14",
+    "name": "",
+    "about": "RV campground design, statutory authority, findings of fact, objectives",
+    "first": 92,
+    "last": 98,
+    "sections": 5
+   },
+   {
+    "key": "15",
+    "file": "15.md",
+    "label": "Chapter 15",
+    "name": "",
+    "about": "Financial responsibility, unlicensed drivers, refuse availability",
+    "first": 99,
+    "last": 117,
+    "sections": 16
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-service.md",
+    "label": "Chapter 18. Sewer service",
+    "name": "Sewer service",
+    "about": "Connection to public sewers, service applications",
+    "first": 118,
+    "last": 124,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may not run at large, and their pen must stay clean with adequate food, water and shelter. Keeping them near homes or businesses is restricted.",
+    "sections": [
+     68
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "In general",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog needs a rabies vaccination, town registration and a tag. Dogs may not run at large on streets or others' land, except while hunting, herding stock or being moved.",
+    "sections": [
+     69
+    ],
+    "cites": [
+     {
+      "n": 69,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Any dog known to be vicious or dangerous must be securely confined or restrained so it cannot harm other animals or people.",
+    "sections": [
+     69
+    ],
+    "cites": [
+     {
+      "n": 69,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds and brush may not grow over 12 inches within 200 feet of occupied homes or businesses, or of any street. Vacant lots count too.",
+    "sections": [
+     83
+    ],
+    "cites": [
+     {
+      "n": 83,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited. Examples include needless horn sounding and loud radios or sound devices. Unnecessary car noise such as racing motors is also barred.",
+    "sections": [
+     73,
+     98
+    ],
+    "cites": [
+     {
+      "n": 73,
+      "name": "Section",
+      "file": "04-2.md"
+     },
+     {
+      "n": 98,
+      "name": "Section",
+      "file": "14.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash or garbage on private land needs the health officer's approval. Outdoor burns need a Tennessee Division of Forestry burn permit.",
+    "sections": [
+     112,
+     59
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "Refuse",
+      "file": "15.md"
+     },
+     {
+      "n": 59,
+      "name": "Section",
+      "file": "04-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling fireworks in town is banned, as is setting them off on streets or near people. Nonprofit civic groups with a state permit and $1 million insurance may hold displays.",
+    "sections": [
+     58
+    ],
+    "cites": [
+     {
+      "n": 58,
+      "name": "Section",
+      "file": "04-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles parked on a street must sit within 18 inches of the curb. None may stay over 72 hours without police chief approval. Boats and trailers are not named.",
+    "sections": [
+     105
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "Section",
+      "file": "15.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing wrecked cars outside is unlawful, and so is keeping a car on a lawn or driveway for repair or disassembly. Police may remove such cars after seven days.",
+    "sections": [
+     83
+    ],
+    "cites": [
+     {
+      "n": 83,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places, cars or businesses from 12:30 a.m. to 6 a.m. unless an exception applies, such as an authorized errand.",
+    "sections": [
+     78
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, transient vendors and solicitors need a town permit, except wholesale sellers and delivery merchants. Peddlers must promptly leave a private home when asked.",
+    "sections": [
+     64,
+     76
+    ],
+    "cites": [
+     {
+      "n": 64,
+      "name": "Section",
+      "file": "04-2.md"
+     },
+     {
+      "n": 76,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners may not keep unsafe or unfit buildings, and each day is a separate offense. The town can order repairs or demolition and place a lien for costs (§ 13-305 to 13-308).",
+    "sections": [
+     88,
+     85
+    ],
+    "cites": [
+     {
+      "n": 88,
+      "name": "§ 13-314",
+      "file": "13-unfit-buildings.md"
+     },
+     {
+      "n": 85,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Refuse, rubbish and garbage may not be dumped into streams, storm sewers, ditches, streets or alleys. Businesses that collect garbage need a permit.",
+    "sections": [
+     112
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "Refuse",
+      "file": "15.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are civil offenses, and fines are civil penalties. Each day a violation continues counts as a separate civil offense under the general penalty provision.",
+    "sections": [
+     124
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "Title 20",
+      "file": "18-sewer-service.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Decatur Zoning Ordinance, which sets districts, setbacks and related lot rules: adopted by reference and cited in § 14-201.",
+   "The fire code: adopted in § 7-101."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "trash-and-burning": 2,
+   "parking-and-vehicles": 4,
+   "traffic": 8,
+   "streets-and-sidewalks": 3,
+   "building-and-permits": 2,
+   "zoning": 8,
+   "housing-and-rentals": 4,
+   "nuisances": 7,
+   "business-licenses": 5,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 5,
+   "utilities": 10,
+   "taxes-and-fees": 4,
+   "parks-and-public-property": 4,
+   "public-offenses": 10,
+   "health": 9,
+   "emergencies": 3,
+   "enforcement": 12,
+   "government": 30
+  }
+ }
+}

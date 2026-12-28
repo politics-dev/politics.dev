@@ -1,0 +1,72 @@
+{
+ "us-tn-sneedville/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 26,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "6",
+    "file": "06-charter-and-incorporation.md",
+    "label": "Title 6. Charter and incorporation",
+    "name": "Charter and incorporation",
+    "about": "Incorporation, elections, city administrator, recorder, fines and penalties",
+    "first": 13,
+    "last": 53,
+    "sections": 26
+   }
+  ],
+  "answers": [
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "The city judge may fine people who violate town ordinances, plus costs and forfeitures. Unpaid fines can lead to a jail order under state law, but fines may be paid in installments.",
+    "sections": [
+     51
+    ],
+    "cites": [
+     {
+      "n": 51,
+      "name": "§ 6-4-302",
+      "file": "06-charter-and-incorporation.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "business-licenses": 1,
+   "taxes-and-fees": 3,
+   "enforcement": 2,
+   "government": 23
+  }
+ }
+}

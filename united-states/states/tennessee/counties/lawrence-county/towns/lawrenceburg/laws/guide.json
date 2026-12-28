@@ -1,0 +1,506 @@
+{
+ "us-tn-lawrenceburg/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 259,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 4)",
+    "name": "Front matter",
+    "about": "Ordinance adoption, fireworks board and rules, seizure, penalties",
+    "part": 1,
+    "parts": 4,
+    "first": 3,
+    "last": 63,
+    "sections": 28
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 4)",
+    "name": "Front matter",
+    "about": "Beer permit rules, sexually oriented business exteriors, signs, civil penalties",
+    "part": 2,
+    "parts": 4,
+    "first": 64,
+    "last": 96,
+    "sections": 28
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-3.md",
+    "label": "Front matter (part 3 of 4)",
+    "name": "Front matter",
+    "about": "Overgrown and dirty lots, statutory authority and purpose",
+    "part": 3,
+    "parts": 4,
+    "first": 98,
+    "last": 117,
+    "sections": 15
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-4.md",
+    "label": "Front matter (part 4 of 4)",
+    "name": "Front matter",
+    "about": "Vehicle impoundment, driver license deposits, parades, sidewalk burning, debris on streets",
+    "part": 4,
+    "parts": 4,
+    "first": 118,
+    "last": 163,
+    "sections": 34
+   },
+   {
+    "key": "1",
+    "file": "01-zoning-rules.md",
+    "label": "Chapter 1. Zoning rules",
+    "name": "Zoning rules",
+    "about": "Zoning authority, title, purpose, enactment and repeal",
+    "first": 168,
+    "last": 172,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-rules.md",
+    "label": "Chapter 2. Zoning rules",
+    "name": "Zoning rules",
+    "about": "Definitions and use classification system",
+    "first": 174,
+    "last": 176,
+    "sections": 3
+   },
+   {
+    "key": "3",
+    "file": "03-zoning-rules.md",
+    "label": "Chapter 3. Zoning rules",
+    "name": "Zoning rules",
+    "about": "Lot and setback rules, access control, accessory uses, buffer strips",
+    "first": 178,
+    "last": 189,
+    "sections": 12
+   },
+   {
+    "key": "4",
+    "file": "04-zoning-rules.md",
+    "label": "Chapter 4. Zoning rules",
+    "name": "Zoning rules",
+    "about": "Parking, home businesses, pools, signs, mobile home parks, junkyards, communication towers",
+    "first": 191,
+    "last": 235,
+    "sections": 45
+   },
+   {
+    "key": "5",
+    "file": "05-zoning-rules-1.md",
+    "label": "Chapter 5. Zoning rules (part 1 of 2)",
+    "name": "Zoning rules",
+    "about": "District classes, zoning map, residential and commercial uses, flood hazard rules",
+    "part": 1,
+    "parts": 2,
+    "first": 237,
+    "last": 284,
+    "sections": 38
+   },
+   {
+    "key": "5",
+    "file": "05-zoning-rules-2.md",
+    "label": "Chapter 5. Zoning rules (part 2 of 2)",
+    "name": "Zoning rules",
+    "about": "Variance procedures, historic district rules, airport overlay zones, validity",
+    "part": 2,
+    "parts": 2,
+    "first": 285,
+    "last": 305,
+    "sections": 21
+   },
+   {
+    "key": "6",
+    "file": "06-zoning-rules.md",
+    "label": "Chapter 6. Zoning rules",
+    "name": "Zoning rules",
+    "about": "Nonconforming uses, repairs, lot size and setback exceptions, lots of record",
+    "first": 307,
+    "last": 317,
+    "sections": 11
+   },
+   {
+    "key": "7",
+    "file": "07-zoning-rules.md",
+    "label": "Chapter 7. Zoning rules",
+    "name": "Zoning rules",
+    "about": "Enforcement, building and temporary use permits, occupancy certificates, board of appeals, penalties",
+    "first": 319,
+    "last": 337,
+    "sections": 19
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog and cat must be rabies vaccinated and registered. Dogs must wear tags and may not run at large. Mobile home park residents must leash pets.",
+    "sections": [
+     81,
+     228
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "Section",
+      "file": "00-front-matter-2.md"
+     },
+     {
+      "n": 228,
+      "name": "A. Mobile Home Park Building Permit",
+      "file": "04-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may not run loose on streets or unenclosed lots. Pens must be kept clean, and birds need adequate food, water and shelter.",
+    "sections": [
+     80
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "Section",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keeping a junk vehicle on private property for more than 60 days is a civil offense. Enclosed in a building, or on land zoned for wrecking or repair, is excepted.",
+    "sections": [
+     109
+    ],
+    "cites": [
+     {
+      "n": 109,
+      "name": "Section",
+      "file": "00-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Up to four yard sales a year, each up to three days, open 5 A.M. to 8 P.M. Displays stay 5 feet from property lines and 10 from curbs.",
+    "sections": [
+     78
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "Section",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be set off within 600 feet of a church, hospital, school, funeral home or downtown business area, or within 200 feet of storage.",
+    "sections": [
+     58
+    ],
+    "cites": [
+     {
+      "n": 58,
+      "name": "§ 7-412",
+      "file": "00-front-matter-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not loiter or wander in public places from midnight to 5:00 A.M. unless accompanied by a parent or guardian.",
+    "sections": [
+     90
+    ],
+    "cites": [
+     {
+      "n": 90,
+      "name": "Section",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners may not let grass, weeds, underbrush or trees grow so as to endanger health or safety. Owner-occupied homes are exempt.",
+    "sections": [
+     105
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "§ 13-102",
+      "file": "00-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound trucks, loudspeakers and amplifiers may not be used between 8:00 P.M. and 8:00 A.M. on weekdays. Disturbing the peace is unlawful.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "Section",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Private garages and sheds are permitted accessory uses (zoning districts). Accessory structures need a building permit and must be at least 5 feet from side lot lines.",
+    "sections": [
+     246,
+     321,
+     242
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "C. Accessory Uses and Structures",
+      "file": "05-zoning-rules-1.md"
+     },
+     {
+      "n": 321,
+      "name": "§ 7.030",
+      "file": "07-zoning-rules.md"
+     },
+     {
+      "n": 242,
+      "name": "A. Purpose and Intent of District",
+      "file": "05-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit from the Building Inspector is required before building, altering, moving or repairing any structure, including accessory structures, or filling land. Starting without one doubles the fee.",
+    "sections": [
+     321
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 7.030",
+      "file": "07-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools may not extend into a required residential front yard. Pool areas need a wall or fence at least four feet high, and private pools serve occupants and their guests.",
+    "sections": [
+     203
+    ],
+    "cites": [
+     {
+      "n": 203,
+      "name": "§ 4.060",
+      "file": "04-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "For pool enclosures, a fence or wall must be at least four feet high. Gaps in a family pool fence may not exceed four inches.",
+    "sections": [
+     203,
+     106
+    ],
+    "cites": [
+     {
+      "n": 203,
+      "name": "§ 4.060",
+      "file": "04-zoning-rules.md"
+     },
+     {
+      "n": 106,
+      "name": "Section",
+      "file": "00-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses stay inside the home, use under 25 percent of floor area, and employ one outsider. Major uses like barber shops need Board approval first.",
+    "sections": [
+     200,
+     201
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 4.040",
+      "file": "04-zoning-rules.md"
+     },
+     {
+      "n": 201,
+      "name": "A. Minor Home Occupations",
+      "file": "04-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, rubbish or any fire on sidewalks, the public square, or paved streets and alleys is a misdemeanor. This covers public ground only.",
+    "sections": [
+     132
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "§ 16-104",
+      "file": "00-front-matter-4.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "City refuse collection is billed as a monthly fee on the city utility bill. Garbage containers and cart placement are covered in 17-103 and 17-104.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "Section",
+      "file": "00-front-matter-4.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners of unfit buildings may be ordered to repair, vacate or demolish them. If they don't, the city may do it and place a lien for costs.",
+    "sections": [
+     108,
+     104
+    ],
+    "cites": [
+     {
+      "n": 108,
+      "name": "Section",
+      "file": "00-front-matter-3.md"
+     },
+     {
+      "n": 104,
+      "name": "Section",
+      "file": "00-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious dogs must be securely restrained. Vicious or infected dogs running at large may be destroyed.",
+    "sections": [
+     81
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "Section",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Only on flood hazard sites: an RV must stay under 180 consecutive days, or be licensed and ready for highway use. This does not cover street parking.",
+    "sections": [
+     114
+    ],
+    "cites": [
+     {
+      "n": 114,
+      "name": "§ 14-301",
+      "file": "00-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalty words in the city code, such as unlawful or misdemeanor, mean a civil offense, and fine means a civil penalty (ordinance 1025).",
+    "sections": [
+     337
+    ],
+    "cites": [
+     {
+      "n": 337,
+      "name": "§ 7.140",
+      "file": "07-zoning-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "International Residential Code (2012 edition), the building standards, adopted by § 12-401.",
+   "International Property Maintenance Code (2012 edition), for upkeep of buildings and lots, adopted by § 13-301."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "yards-and-weeds": 2,
+   "fences": 4,
+   "noise": 1,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 12,
+   "traffic": 11,
+   "streets-and-sidewalks": 12,
+   "building-and-permits": 27,
+   "zoning": 134,
+   "housing-and-rentals": 15,
+   "nuisances": 9,
+   "home-business": 4,
+   "business-licenses": 16,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 7,
+   "signs": 18,
+   "utilities": 16,
+   "taxes-and-fees": 4,
+   "parks-and-public-property": 8,
+   "public-offenses": 17,
+   "health": 3,
+   "emergencies": 15,
+   "enforcement": 16,
+   "government": 28
+  }
+ }
+}

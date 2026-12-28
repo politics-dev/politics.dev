@@ -1,0 +1,769 @@
+{
+ "us-pa-riverside-borough/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 667,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "001-code-adoption-and-amendments.md",
+    "label": "Chapter 1. Code adoption and amendments",
+    "name": "Code adoption and amendments",
+    "about": "Effect on prior ordinances, repeals, amendments, editor's notes, publication, tampering penalties, severability",
+    "first": 3,
+    "last": 17,
+    "sections": 15
+   },
+   {
+    "key": "9",
+    "file": "009.md",
+    "label": "Chapter 9",
+    "name": "",
+    "about": "Membership, bylaws, financing, organization, property acquisition, group insurance and employee benefit contracts",
+    "first": 20,
+    "last": 27,
+    "sections": 8
+   },
+   {
+    "key": "17",
+    "file": "017-employee-and-driver-testing.md",
+    "label": "Chapter 17. Employee and driver testing",
+    "name": "Employee and driver testing",
+    "about": "Substances covered, driver testing, employee testing, regulations, reservation of rights, limitations",
+    "first": 29,
+    "last": 37,
+    "sections": 9
+   },
+   {
+    "key": "23",
+    "file": "023-fire-company-recognition.md",
+    "label": "Chapter 23. Fire company recognition",
+    "name": "Fire company recognition",
+    "about": "Official recognition of Southside Fire Company, authorized activities, purpose",
+    "first": 40,
+    "last": 42,
+    "sections": 3
+   },
+   {
+    "key": "34",
+    "file": "034-borough-manager.md",
+    "label": "Chapter 34. Borough manager",
+    "name": "Borough manager",
+    "about": "Manager office creation, appointment, removal, qualifications, bond, pay, powers, council limits, absence",
+    "first": 44,
+    "last": 51,
+    "sections": 8
+   },
+   {
+    "key": "42",
+    "file": "042-pension-plan.md",
+    "label": "Chapter 42. Pension plan",
+    "name": "Pension plan",
+    "about": "Nonuniformed employees pension plan adoption, state association retirement trust, prior plan continuation",
+    "first": 55,
+    "last": 59,
+    "sections": 4
+   },
+   {
+    "key": "45",
+    "file": "045-planning-commission.md",
+    "label": "Chapter 45. Planning commission",
+    "name": "Planning commission",
+    "about": "Five-member commission creation, composition, terms, powers and duties",
+    "first": 63,
+    "last": 65,
+    "sections": 3
+   },
+   {
+    "key": "48",
+    "file": "048.md",
+    "label": "Chapter 48",
+    "name": "",
+    "about": "Membership, appointment of officers, compensation, uniform requirements, officer duties",
+    "first": 67,
+    "last": 72,
+    "sections": 6
+   },
+   {
+    "key": "60",
+    "file": "060-risk-management-association.md",
+    "label": "Chapter 60. Risk management association",
+    "name": "Risk management association",
+    "about": "Membership, contract authorization, custody of funds, findings",
+    "first": 74,
+    "last": 77,
+    "sections": 4
+   },
+   {
+    "key": "90",
+    "file": "090-gambling-device-licenses.md",
+    "label": "Chapter 90. Gambling device licenses",
+    "name": "Gambling device licenses",
+    "about": "License required, device fees, machine identification, renewals, appeals, existing facilities, penalties",
+    "first": 79,
+    "last": 90,
+    "sections": 12
+   },
+   {
+    "key": "94",
+    "file": "094-dog-keeping-rules.md",
+    "label": "Chapter 94. Dog keeping rules",
+    "name": "Dog keeping rules",
+    "about": "Dog location and number limits, sanitation, waste storage, noise, leashed walks, penalties",
+    "first": 93,
+    "last": 101,
+    "sections": 9
+   },
+   {
+    "key": "107",
+    "file": "107-house-numbers.md",
+    "label": "Chapter 107. House numbers",
+    "name": "House numbers",
+    "about": "Numbering required, display specifications, penalties",
+    "first": 104,
+    "last": 106,
+    "sections": 3
+   },
+   {
+    "key": "111",
+    "file": "111.md",
+    "label": "Chapter 111",
+    "name": "",
+    "about": "Investigations and reports, notice requirements, appeals, violations, other remedies",
+    "first": 108,
+    "last": 114,
+    "sections": 7
+   },
+   {
+    "key": "115",
+    "file": "115-fires-and-smoke.md",
+    "label": "Chapter 115. Fires and smoke",
+    "name": "Fires and smoke",
+    "about": "Fire prevention, smoke, cinders and ashes nuisances, regulations, enforcement, penalties",
+    "first": 117,
+    "last": 120,
+    "sections": 4
+   },
+   {
+    "key": "125",
+    "file": "125-building-code-appeals-board.md",
+    "label": "Chapter 125. Building code appeals board",
+    "name": "Building code appeals board",
+    "about": "Standards enforcement, board creation, residency, appeal hearings, variances, withdrawal and amendment procedures",
+    "first": 124,
+    "last": 142,
+    "sections": 18
+   },
+   {
+    "key": "139",
+    "file": "139-curb-and-driveway-permits.md",
+    "label": "Chapter 139. Curb and driveway permits",
+    "name": "Curb and driveway permits",
+    "about": "Permit applications, location, widths and curbing, surface, drainage, Borough Engineer review, penalties",
+    "first": 145,
+    "last": 154,
+    "sections": 10
+   },
+   {
+    "key": "151",
+    "file": "151-firearms-discharge.md",
+    "label": "Chapter 151. Firearms discharge",
+    "name": "Firearms discharge",
+    "about": "Firing and discharge restrictions, exceptions, improper use, violations, penalties, posted signs",
+    "first": 156,
+    "last": 162,
+    "sections": 7
+   },
+   {
+    "key": "156",
+    "file": "156-payment-of-claims.md",
+    "label": "Chapter 156. Payment of claims",
+    "name": "Payment of claims",
+    "about": "Designated officer, claims payment procedure, insurance reimbursement, hazardous abatement costs, penalties",
+    "first": 166,
+    "last": 178,
+    "sections": 12
+   },
+   {
+    "key": "163",
+    "file": "163-floodplain-management.md",
+    "label": "Chapter 163. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain permits, placards, construction standards, elevation and floodproofing, variances, appeals, manufactured homes",
+    "first": 182,
+    "last": 217,
+    "sections": 36
+   },
+   {
+    "key": "170",
+    "file": "170.md",
+    "label": "Chapter 170",
+    "name": "",
+    "about": "Height restrictions, required removal, trimming or cutting, notices of violation, penalties",
+    "first": 219,
+    "last": 222,
+    "sections": 4
+   },
+   {
+    "key": "190",
+    "file": "190-noise-control.md",
+    "label": "Chapter 190. Noise control",
+    "name": "Noise control",
+    "about": "Unnecessary or excessive noise ban, enumerated noises, exceptions, penalties",
+    "first": 225,
+    "last": 228,
+    "sections": 4
+   },
+   {
+    "key": "195",
+    "file": "195-engine-brake-noise.md",
+    "label": "Chapter 195. Engine brake noise",
+    "name": "Engine brake noise",
+    "about": "Engine brake ban without mufflers, street restrictions, emergency exceptions, penalties, severability",
+    "first": 231,
+    "last": 238,
+    "sections": 8
+   },
+   {
+    "key": "208",
+    "file": "208-license-requirements.md",
+    "label": "Chapter 208. License requirements",
+    "name": "License requirements",
+    "about": "License required, applications, transfers, fees, display, prohibited acts, records, suspension, penalties",
+    "first": 240,
+    "last": 251,
+    "sections": 11
+   },
+   {
+    "key": "213",
+    "file": "213-code-adoption-and-revisions.md",
+    "label": "Chapter 213. Code adoption and revisions",
+    "name": "Code adoption and revisions",
+    "about": "Adoption of code, revisions, repealer, severability, effect on prior proceedings, effective date",
+    "first": 254,
+    "last": 259,
+    "sections": 6
+   },
+   {
+    "key": "225",
+    "file": "225-sewers-and-wastewater-1.md",
+    "label": "Chapter 225. Sewers and wastewater (part 1 of 2)",
+    "name": "Sewers and wastewater",
+    "about": "Sewer mains and connections, sewer charges, liens, discharge rules, permits, inspections",
+    "part": 1,
+    "parts": 2,
+    "first": 275,
+    "last": 320,
+    "sections": 42
+   },
+   {
+    "key": "225",
+    "file": "225-sewers-and-wastewater-2.md",
+    "label": "Chapter 225. Sewers and wastewater (part 2 of 2)",
+    "name": "Sewers and wastewater",
+    "about": "Damage protection, facility fees, connection requirements, prohibitions, inspections, sewer rates, violation notices",
+    "part": 2,
+    "parts": 2,
+    "first": 321,
+    "last": 462,
+    "sections": 107
+   },
+   {
+    "key": "238",
+    "file": "238-garbage-and-refuse.md",
+    "label": "Chapter 238. Garbage and refuse",
+    "name": "Garbage and refuse",
+    "about": "Accumulation bans, containers, storage, collection placement, licensed haulers, compost piles, penalties",
+    "first": 466,
+    "last": 476,
+    "sections": 11
+   },
+   {
+    "key": "246",
+    "file": "246-street-excavation-permits.md",
+    "label": "Chapter 246. Street excavation permits",
+    "name": "Street excavation permits",
+    "about": "Excavation permits, road cut rules, utility lines, surface restoration, paving notices, penalties",
+    "first": 480,
+    "last": 501,
+    "sections": 21
+   },
+   {
+    "key": "250",
+    "file": "250-subdivision-and-land-development-1.md",
+    "label": "Chapter 250. Subdivision and land development (part 1 of 2)",
+    "name": "Subdivision and land development",
+    "about": "Policy, authority, sketch and preliminary plans, phasing, financial security, county review",
+    "part": 1,
+    "parts": 2,
+    "first": 508,
+    "last": 541,
+    "sections": 33
+   },
+   {
+    "key": "250",
+    "file": "250-subdivision-and-land-development-2.md",
+    "label": "Chapter 250. Subdivision and land development (part 2 of 2)",
+    "name": "Subdivision and land development",
+    "about": "Final plans, lots, stormwater, water systems, trees, monuments, curbs and sidewalks, streetlights",
+    "part": 2,
+    "parts": 2,
+    "first": 542,
+    "last": 593,
+    "sections": 52
+   },
+   {
+    "key": "257",
+    "file": "257-local-taxes.md",
+    "label": "Chapter 257. Local taxes",
+    "name": "Local taxes",
+    "about": "Tax imposition, excluded transactions, statements of value, liens, self-employed taxpayers, penalties",
+    "first": 596,
+    "last": 654,
+    "sections": 55
+   },
+   {
+    "key": "268",
+    "file": "268-prohibited-storage.md",
+    "label": "Chapter 268. Prohibited storage",
+    "name": "Prohibited storage",
+    "about": "Prohibited storage, exceptions, premises investigations, removal notices, penalties",
+    "first": 656,
+    "last": 663,
+    "sections": 8
+   },
+   {
+    "key": "272",
+    "file": "272-traffic-and-parking.md",
+    "label": "Chapter 272. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking limits, speed limits, stop intersections, reserved spaces, placards, towing costs, penalties",
+    "first": 667,
+    "last": 690,
+    "sections": 19
+   },
+   {
+    "key": "280",
+    "file": "280-well-drilling.md",
+    "label": "Chapter 280. Well drilling",
+    "name": "Well drilling",
+    "about": "Well driller licensing, drilling notices, completion reports, conflicting ordinances, pending cases",
+    "first": 694,
+    "last": 702,
+    "sections": 9
+   },
+   {
+    "key": "285",
+    "file": "285-zoning-1.md",
+    "label": "Chapter 285. Zoning (part 1 of 3)",
+    "name": "Zoning",
+    "about": "Permits, zoning officer, hearing board powers, appeals, special exceptions, conditional uses",
+    "part": 1,
+    "parts": 3,
+    "first": 707,
+    "last": 733,
+    "sections": 27
+   },
+   {
+    "key": "285",
+    "file": "285-zoning-2.md",
+    "label": "Chapter 285. Zoning (part 2 of 3)",
+    "name": "Zoning",
+    "about": "Districts, zoning map, use rules, wetlands, steep slopes, noise, odors, lighting, parking",
+    "part": 2,
+    "parts": 3,
+    "first": 734,
+    "last": 756,
+    "sections": 23
+   },
+   {
+    "key": "285",
+    "file": "285-zoning-3.md",
+    "label": "Chapter 285. Zoning (part 3 of 3)",
+    "name": "Zoning",
+    "about": "Sign rules, landscaping, nonconforming uses, dumpsters, utility service standards, landlord restrictions",
+    "part": 3,
+    "parts": 3,
+    "first": 757,
+    "last": 808,
+    "sections": 49
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "On lots under 20,000 square feet, no more than two pigeons, chickens, roosters, ducks, geese or similar fowl. Over 500 pounds of fowl means livestock rules apply.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs walked in the Borough must be leashed or otherwise restrained, and waste removed immediately. Up to five dogs and cats over six months old per dwelling.",
+    "sections": [
+     99,
+     747
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "§ 94-7",
+      "file": "094-dog-keeping-rules.md"
+     },
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "In residential districts, dangerous animals kept outdoors must be in a fully enclosed cage or fence, or leashed under the owner's control.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, front-yard fences must be open style and no taller than four feet. Other fences may reach 6.5 feet. No barbed wire around homes.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches are a nuisance on any property in the Borough. Edible plants and those planted for useful or ornamental purposes are exempt.",
+    "sections": [
+     219
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 170-1",
+      "file": "170.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "A radio or similar device plainly audible 50 feet away, 10 p.m. to 7 a.m., is evidence of a violation. Dog barking over 30 consecutive minutes is illegal.",
+    "sections": [
+     226,
+     98
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 190-2",
+      "file": "190-noise-control.md"
+     },
+     {
+      "n": 98,
+      "name": "§ 94-6",
+      "file": "094-dog-keeping-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be used between 10 p.m. and 9 a.m. Exceptions: Borough-permitted exhibits, New Year's Eve until 12:10 a.m., and the Fourth of July until 11 p.m.",
+    "sections": [
+     226,
+     227
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 190-2",
+      "file": "190-noise-control.md"
+     },
+     {
+      "n": 227,
+      "name": "§ 190-3",
+      "file": "190-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning only Tuesday, Thursday or Saturday, 7 a.m. to 5 p.m. standard time, attended, in a covered barrel or enclosure, 10 feet from buildings. Garbage, rubber and furniture banned.",
+    "sections": [
+     118
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "§ 115-2",
+      "file": "115-fires-and-smoke.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers go out after 6 p.m. the day before collection and must come in by 8 p.m. on collection day. Between collections they must be kept unseen from streets.",
+    "sections": [
+     471
+    ],
+    "cites": [
+     {
+      "n": 471,
+      "name": "§ 238-6",
+      "file": "238-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked vehicles (partly dismantled, unused or wrecked, even if licensed) stored unsheltered as a hazard are a public nuisance. Outdoor junk over 200 square feet is barred on residential lots.",
+    "sections": [
+     657,
+     747
+    ],
+    "cites": [
+     {
+      "n": 657,
+      "name": "§ 268-2",
+      "file": "268-prohibited-storage.md"
+     },
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs and boats 26 feet or longer may not sit in a residential front yard over three days in any seven.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, with limits: indoors only, using up to 25% of the dwelling's floor area, one nonresident employee, no outdoor storage or display, and no exterior change that loses its residential look.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage, yard or porch sales are limited to two days in any 90-day period, and may not routinely sell new, unused merchandise. Sign rules apply.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings may be up to 25 feet tall unless they meet principal-building setbacks. They must meet yard setbacks and may not sit in a front yard.",
+    "sections": [
+     741,
+     747
+    ],
+    "cites": [
+     {
+      "n": 741,
+      "name": "§ 285-31",
+      "file": "285-zoning-2.md"
+     },
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools 24 inches or deeper need a fence at least 4.5 feet high. Not in front yards; water and decks stay 10 feet from side and rear lines.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. A building permit is required before any construction or development in the Borough. Zoning permits also apply to some activities.",
+    "sections": [
+     188,
+     714
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 163-7",
+      "file": "163-floodplain-management.md"
+     },
+     {
+      "n": 714,
+      "name": "§ 285-8",
+      "file": "285-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers need a license, issued after an application and fee. Carry it while peddling and show it to police and Borough officials on request.",
+    "sections": [
+     246,
+     247
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "§ 208-6",
+      "file": "208-license-requirements.md"
+     },
+     {
+      "n": 247,
+      "name": "§ 208-7",
+      "file": "208-license-requirements.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "RVs may not be used as a residence outside an approved campground for more than 14 days in any 30-day period. This applies to recreational vehicles only.",
+    "sections": [
+     747
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 285-36",
+      "file": "285-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "When reported to Council, the Borough Engineer investigates unsafe structures and reports in writing to police on what must be repaired or removed. Unsafe includes fire hazards.",
+    "sections": [
+     109,
+     110
+    ],
+    "cites": [
+     {
+      "n": 109,
+      "name": "§ 111-2",
+      "file": "111.md"
+     },
+     {
+      "n": 110,
+      "name": "§ 111-3",
+      "file": "111.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "curfew",
+   "smoking",
+   "penalties"
+  ],
+  "missing": [
+   "Pennsylvania Municipalities Planning Code, zoning enforcement and penalties: adopted by § 285-11.",
+   "Uniform Construction Code (34 Pa. Code, Chapters 401 to 405), the building code: adopted by § 125-2."
+  ],
+  "topics": {
+   "pets-and-animals": 9,
+   "yards-and-weeds": 10,
+   "fences": 2,
+   "noise": 10,
+   "trash-and-burning": 17,
+   "parking-and-vehicles": 26,
+   "traffic": 18,
+   "streets-and-sidewalks": 45,
+   "building-and-permits": 63,
+   "zoning": 145,
+   "housing-and-rentals": 18,
+   "nuisances": 26,
+   "home-business": 1,
+   "business-licenses": 27,
+   "fire-and-fireworks": 6,
+   "signs": 12,
+   "utilities": 122,
+   "taxes-and-fees": 111,
+   "parks-and-public-property": 6,
+   "public-offenses": 16,
+   "health": 20,
+   "emergencies": 47,
+   "enforcement": 90,
+   "government": 150
+  }
+ }
+}

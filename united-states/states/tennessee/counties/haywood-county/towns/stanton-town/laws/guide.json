@@ -1,0 +1,289 @@
+{
+ "us-tn-stanton-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 29,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Regular meetings, order of business, rules of order, adopting ordinances",
+    "first": 3,
+    "last": 40,
+    "sections": 26
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-connections.md",
+    "label": "Chapter 13. Sewer connections",
+    "name": "Sewer connections",
+    "about": "Definitions, required sewer connections, supplementary sewer regulations",
+    "first": 41,
+    "last": 43,
+    "sections": 3
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may not run at large. Within 1,000 feet of a home, business or public street, keeping them needs a health officer permit. Food, water and shelter must be adequate.",
+    "sections": [
+     13
+    ],
+    "cites": [
+     {
+      "n": 13,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Any business or trade in town needs a current privilege license from the recorder, issued after the privilege tax is paid. The tax follows state rates.",
+    "sections": [
+     18
+    ],
+    "cites": [
+     {
+      "n": 18,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use covered, rodent-proof containers of 20 to 32 gallons, under 75 pounds loaded. Put them out at the curb or alley on the scheduled day, move them back after emptying.",
+    "sections": [
+     24
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds and grass must be cut periodically. After a city recorder or police chief orders a cut, it is unlawful to ignore it once growth passes one foot.",
+    "sections": [
+     23
+    ],
+    "cites": [
+     {
+      "n": 23,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is banned. Examples include loud radios, shouting in streets (especially 11 p.m. to 7 a.m.), and pets whose noise disturbs neighbors.",
+    "sections": [
+     35
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "Enumerated",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be out between 11 p.m. and 5 a.m. unless going to or from a lawful activity, on a legitimate errand, or with a parent or adult.",
+    "sections": [
+     35
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "Enumerated",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Any vehicle on a street must have its right wheels within 18 inches of the curb, and stay no more than 72 consecutive hours without police chief approval.",
+    "sections": [
+     31
+    ],
+    "cites": [
+     {
+      "n": 31,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Shooting fireworks is banned on public streets, sidewalks, public property and church or cemetery grounds. The fire chief may permit supervised public displays.",
+    "sections": [
+     20
+    ],
+    "cites": [
+     {
+      "n": 20,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property next to a sidewalk must keep it clean. Right after snow or sleet, they must clear away all accumulated snow and ice from the abutting sidewalk.",
+    "sections": [
+     38
+    ],
+    "cites": [
+     {
+      "n": 38,
+      "name": "Miscellaneous",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Town charges go to city court before the city judge. Any Tennessee state misdemeanor committed inside town limits is also a town violation.",
+    "sections": [
+     7,
+     34
+    ],
+    "cites": [
+     {
+      "n": 7,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 34,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves and brush are refuse, disposable only at town-designated sites. Dense smoke endangering health or property is banned. The text does not name burning.",
+    "sections": [
+     24,
+     23
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 23,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned vehicles, as state law defines them, are impounded and disposed of by police. Cars left on a street are limited to 72 hours without chief approval.",
+    "sections": [
+     32,
+     31
+    ],
+    "cites": [
+     {
+      "n": 32,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 31,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, canvassers and solicitors must leave private premises promptly when asked. Business licensing is in 6-202; the text does not say whether door sales count.",
+    "sections": [
+     35,
+     18
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "Enumerated",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 18,
+      "name": "Section",
+      "file": "00-front-matter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "golf-carts",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Tennessee motor vehicle title, registration and operator licensing law, adopted by reference: § 9-125",
+   "Tennessee food, drug and cosmetic laws, adopted by reference: § 8-102"
+  ],
+  "topics": {
+   "pets-and-animals": 1,
+   "yards-and-weeds": 1,
+   "trash-and-burning": 1,
+   "parking-and-vehicles": 1,
+   "traffic": 6,
+   "streets-and-sidewalks": 1,
+   "nuisances": 1,
+   "business-licenses": 1,
+   "alcohol-and-tobacco": 2,
+   "fire-and-fireworks": 2,
+   "utilities": 5,
+   "taxes-and-fees": 3,
+   "public-offenses": 5,
+   "health": 5,
+   "enforcement": 3,
+   "government": 6
+  }
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "us-tn-bolivar/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 103,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adoption procedures set by city charter",
+    "first": 3,
+    "last": 18,
+    "sections": 12
+   },
+   {
+    "key": "4",
+    "file": "04-employee-leave-and-benefits.md",
+    "label": "Chapter 4. Employee leave and benefits",
+    "name": "Employee leave and benefits",
+    "about": "Annual and sick leave, holidays, leave records, hepatitis B and HIV post-exposure management",
+    "first": 19,
+    "last": 41,
+    "sections": 19
+   },
+   {
+    "key": "8",
+    "file": "08-beer-permits-and-board.md",
+    "label": "Chapter 8. Beer permits and board",
+    "name": "Beer permits and board",
+    "about": "Beer permit investigations, violation reports, beer board records, permit requirements",
+    "first": 42,
+    "last": 55,
+    "sections": 13
+   },
+   {
+    "key": "9",
+    "file": "09-towing-companies.md",
+    "label": "Chapter 9. Towing companies",
+    "name": "Towing companies",
+    "about": "Towing company places of business, storage facilities, hold orders",
+    "first": 56,
+    "last": 82,
+    "sections": 22
+   },
+   {
+    "key": "14",
+    "file": "14-traffic-signs-and-sewers-1.md",
+    "label": "Chapter 14. Traffic signs and sewers (part 1 of 3)",
+    "name": "Traffic signs and sewers",
+    "about": "Statutory authority, findings of fact, purpose and objectives",
+    "part": 1,
+    "parts": 3,
+    "first": 84,
+    "last": 99,
+    "sections": 14
+   },
+   {
+    "key": "14",
+    "file": "14-traffic-signs-and-sewers-2.md",
+    "label": "Chapter 14. Traffic signs and sewers (part 2 of 3)",
+    "name": "Traffic signs and sewers",
+    "about": "Traffic-control devices, traffic signals, obedience to signals, signals away from intersections",
+    "part": 2,
+    "parts": 3,
+    "first": 100,
+    "last": 110,
+    "sections": 9
+   },
+   {
+    "key": "14",
+    "file": "14-traffic-signs-and-sewers-3.md",
+    "label": "Chapter 14. Traffic signs and sewers (part 3 of 3)",
+    "name": "Traffic signs and sewers",
+    "about": "Unsanitary waste, untreated sewage discharges, septic tanks, required sewer connections, private disposal",
+    "part": 3,
+    "parts": 3,
+    "first": 112,
+    "last": 116,
+    "sections": 5
+   },
+   {
+    "key": "18",
+    "file": "18-grease-interceptors.md",
+    "label": "Chapter 18. Grease interceptors",
+    "name": "Grease interceptors",
+    "about": "Grease interceptor sizing for restaurants and commercial kitchens, interceptor maintenance",
+    "first": 117,
+    "last": 127,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage goes in covered containers meeting the chapter's specifications. Leaves, brush and packing go in containers or are bundled to 36 inches and 75 pounds.",
+    "sections": [
+     110
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "Section",
+      "file": "14-traffic-signs-and-sewers-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners may not let grass or weeds grow to endanger health, safety or welfare. After notice, they get 10 days, excluding weekends and holidays, and may request a hearing.",
+    "sections": [
+     74
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "Section",
+      "file": "09-towing-companies.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperative, wrecked, junked or rusted vehicles may not sit on any property over 72 hours. Exempt: vehicles enclosed in a building, licensed business vehicles, drag-strip cars, antiques.",
+    "sections": [
+     76
+    ],
+    "cites": [
+     {
+      "n": 76,
+      "name": "Section",
+      "file": "09-towing-companies.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Personal property sales need a $1 city permit, lasting up to three consecutive days. Six per household yearly. Charities and sales of up to three advertised items are exempt.",
+    "sections": [
+     49
+    ],
+    "cites": [
+     {
+      "n": 49,
+      "name": "Section",
+      "file": "08-beer-permits-and-board.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be set off only 7:00 a.m. to 10:00 p.m., except New Year's Eve, until 1:00 a.m. Only at your business or residence, within your property lines.",
+    "sections": [
+     38
+    ],
+    "cites": [
+     {
+      "n": 38,
+      "name": "Section",
+      "file": "04-employee-leave-and-benefits.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In flood Zone A, building, altering, moving or demolishing any structure, or grading, filling or excavating, needs a separate permit first. Mobile homes need one too.",
+    "sections": [
+     126
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "Section",
+      "file": "18-grease-interceptors.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Inside flood Zone A, a shed or garage needs a separate permit before it is built, moved or altered. Sheds are excluded from the permit address-number rule.",
+    "sections": [
+     126,
+     108
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "Section",
+      "file": "18-grease-interceptors.md"
+     },
+     {
+      "n": 108,
+      "name": "Section",
+      "file": "14-traffic-signs-and-sewers-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "The shown rules cover only overnight parking: no vehicle may park on a street over 30 minutes between 2:00 and 5:00 a.m., except in an emergency.",
+    "sections": [
+     101
+    ],
+    "cites": [
+     {
+      "n": 101,
+      "name": "Section",
+      "file": "14-traffic-signs-and-sewers-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats need rabies shots and may not run at large. Loose dogs may be seized; owners pay $10, $25, $50 for repeats.",
+    "sections": [
+     60
+    ],
+    "cites": [
+     {
+      "n": 60,
+      "name": "Section",
+      "file": "09-towing-companies.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious: unprovoked attack off the owner's property causing death or serious injury. Potentially vicious: unprovoked bite causing injury off property, or two aggressive chases or menaces.",
+    "sections": [
+     61
+    ],
+    "cites": [
+     {
+      "n": 61,
+      "name": "Section",
+      "file": "09-towing-companies.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may not roam streets, alleys or unenclosed lots, and fowl may not be kept in a way that becomes a nuisance.",
+    "sections": [
+     59
+    ],
+    "cites": [
+     {
+      "n": 59,
+      "name": "Section",
+      "file": "09-towing-companies.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Harboring a dog whose loud or frequent habitual barking, yelping or howling becomes a neighbor's nuisance is unlawful. The shown sections cover only dog noise.",
+    "sections": [
+     60
+    ],
+    "cites": [
+     {
+      "n": 60,
+      "name": "Section",
+      "file": "09-towing-companies.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Anyone soliciting sales of goods or services in the city, including peddlers, needs a city permit. Exempt: wholesale sales to dealers, newsboys, and regular merchant deliveries.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "Section",
+      "file": "08-beer-permits-and-board.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "The city adopts the state Child Curfew Act of 1995 by reference. Its curfew hours aren't printed in this code; the text is kept at the city administrator's office.",
+    "sections": [
+     63
+    ],
+    "cites": [
+     {
+      "n": 63,
+      "name": "Section",
+      "file": "09-towing-companies.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The city administrator can order owners of unfit dwellings or vacant buildings to comply. If they don't, the city may condemn or demolish and place a lien on the property.",
+    "sections": [
+     75
+    ],
+    "cites": [
+     {
+      "n": 75,
+      "name": "Section",
+      "file": "09-towing-companies.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations are civil offenses; fine means a civil penalty. Each day a violation continues is a separate offense. Fireworks violations carry up to $50.",
+    "sections": [
+     127,
+     38
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "Section",
+      "file": "18-grease-interceptors.md"
+     },
+     {
+      "n": 38,
+      "name": "Section",
+      "file": "04-employee-leave-and-benefits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "snow",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The residential building code: the code adopts it by reference (§ 12-501), so its construction rules aren't here.",
+   "The zoning ordinances, which fireworks storage must follow: the code points to them (§ 7-401), so districts and setbacks aren't here.",
+   "The Child Curfew Act of 1995, which sets the curfew hours: the code adopts it by reference (§ 11-102), and its text is kept at the city administrator's office."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "trash-and-burning": 1,
+   "parking-and-vehicles": 7,
+   "traffic": 16,
+   "streets-and-sidewalks": 6,
+   "building-and-permits": 13,
+   "zoning": 10,
+   "housing-and-rentals": 3,
+   "nuisances": 4,
+   "home-business": 1,
+   "business-licenses": 13,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 5,
+   "signs": 1,
+   "utilities": 15,
+   "taxes-and-fees": 4,
+   "parks-and-public-property": 1,
+   "public-offenses": 6,
+   "health": 9,
+   "emergencies": 4,
+   "enforcement": 7,
+   "government": 32
+  }
+ }
+}

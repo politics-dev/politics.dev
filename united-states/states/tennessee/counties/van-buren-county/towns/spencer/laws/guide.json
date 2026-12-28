@@ -1,0 +1,218 @@
+{
+ "us-tn-spencer/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 51,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Enacting clause and board of mayor and aldermen",
+    "first": 3,
+    "last": 5,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-administrator.md",
+    "label": "Chapter 1. City administrator",
+    "name": "City administrator",
+    "about": "City administrator duties, public records custody and protection",
+    "first": 7,
+    "last": 10,
+    "sections": 3
+   },
+   {
+    "key": "2",
+    "file": "02-recreation-board.md",
+    "label": "Chapter 2. Recreation board",
+    "name": "Recreation board",
+    "about": "Recreation board creation, office location, officers",
+    "first": 13,
+    "last": 27,
+    "sections": 9
+   },
+   {
+    "key": "8",
+    "file": "08-beer-permits-and-conduct.md",
+    "label": "Chapter 8. Beer permits and conduct",
+    "name": "Beer permits and conduct",
+    "about": "Permit issuance and retention, confiscating unlicensed beer, disorderly conduct",
+    "first": 28,
+    "last": 63,
+    "sections": 27
+   },
+   {
+    "key": "18",
+    "file": "18-cross-connection-control.md",
+    "label": "Chapter 18. Cross-connection control",
+    "name": "Cross-connection control",
+    "about": "Cross-connection purpose, risky equipment, record keeping duration, limitations",
+    "first": 67,
+    "last": 74,
+    "sections": 6
+   },
+   {
+    "key": "20",
+    "file": "20-civil-defense.md",
+    "label": "Chapter 20. Civil defense",
+    "name": "Civil defense",
+    "about": "Civil defense director duties, corps creation, liability protection",
+    "first": 75,
+    "last": 78,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Wrecked, junked, or abandoned vehicles may not sit on public or private property over 15 days unless tied to a lawful licensed business.",
+    "sections": [
+     51
+    ],
+    "cites": [
+     {
+      "n": 51,
+      "name": "Section",
+      "file": "08-beer-permits-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners, tenants, or occupants who let grass or weeds overgrow a property can be acted against by the city as a nuisance.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "Section",
+      "file": "08-beer-permits-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The board of mayor and aldermen can order owners of unfit structures to repair, or remove or demolish them, and the city can place a lien for its costs.",
+    "sections": [
+     49
+    ],
+    "cites": [
+     {
+      "n": 49,
+      "name": "Section",
+      "file": "08-beer-permits-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Each day a code violation continues is a separate civil offense. Traffic fines follow the municipal court schedule: running a stop sign totals $150 with costs.",
+    "sections": [
+     16,
+     78
+    ],
+    "cites": [
+     {
+      "n": 16,
+      "name": "Section",
+      "file": "02-recreation-board.md"
+     },
+     {
+      "n": 78,
+      "name": "Section",
+      "file": "20-civil-defense.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Any vehicle may not park within 15 feet of a fire hydrant or on the courthouse square from 10 p.m. to 5 a.m. Only these general limits are shown here.",
+    "sections": [
+     58
+    ],
+    "cites": [
+     {
+      "n": 58,
+      "name": "Section",
+      "file": "08-beer-permits-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Dense smoke, soot, cinders, fumes or gases that endanger public health, comfort or safety, or cause damage to property, are unlawful. Burning leaves or trash is not addressed directly.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "Section",
+      "file": "08-beer-permits-and-conduct.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "noise",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "The fire code: the code adopts it by reference (§ 7-101).",
+   "The residential building code: the code adopts it by reference (§ 12-301).",
+   "The mechanical code: the code adopts it by reference (§ 12-501).",
+   "The fuel gas code: the code adopts it by reference (§ 12-601).",
+   "The state traffic rules of the road: the code adopts them by reference (§ 15-401)."
+  ],
+  "topics": {
+   "parking-and-vehicles": 2,
+   "traffic": 6,
+   "streets-and-sidewalks": 1,
+   "building-and-permits": 7,
+   "zoning": 3,
+   "housing-and-rentals": 2,
+   "nuisances": 4,
+   "business-licenses": 6,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 2,
+   "utilities": 8,
+   "taxes-and-fees": 1,
+   "parks-and-public-property": 5,
+   "public-offenses": 4,
+   "health": 3,
+   "emergencies": 4,
+   "enforcement": 2,
+   "government": 16
+  }
+ }
+}

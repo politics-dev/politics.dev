@@ -1,0 +1,579 @@
+{
+ "us-pa-waynesburg-borough/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 635,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How section numbers work, Ordinance no. 2 of 2021",
+    "first": 5,
+    "last": 11,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, amendments, penalties for violations, severability, repealed ordinances",
+    "first": 22,
+    "last": 32,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-borough-offices-and-officers.md",
+    "label": "Chapter 2. Borough offices and officers",
+    "name": "Borough offices and officers",
+    "about": "Engineer, solicitor, tax collector, manager, police department, open records, insurance proceeds",
+    "first": 37,
+    "last": 92,
+    "sections": 37
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-pets.md",
+    "label": "Chapter 4. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Noise, animal waste, pigeons, keeping animals, dogs at large, impounding, dog warden",
+    "first": 97,
+    "last": 112,
+    "sections": 15
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-property-repairs.md",
+    "label": "Chapter 6. Building and property repairs",
+    "name": "Building and property repairs",
+    "about": "Construction code, address numbers, appeals board, property disrepair, repair or removal, penalties",
+    "first": 120,
+    "last": 139,
+    "sections": 19
+   },
+   {
+    "key": "8",
+    "file": "08-burial-locations.md",
+    "label": "Chapter 8. Burial locations",
+    "name": "Burial locations",
+    "about": "Restrictions on where people may be buried",
+    "first": 142,
+    "last": 142,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-alarm-systems.md",
+    "label": "Chapter 10. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Alarm definitions, external alarm systems, responsibility for alarms",
+    "first": 148,
+    "last": 150,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-waste-collection-and-licensing.md",
+    "label": "Chapter 12. Waste collection and licensing",
+    "name": "Waste collection and licensing",
+    "about": "Waste storage, collection and transport standards, collection charges, hauler licenses, penalties",
+    "first": 156,
+    "last": 174,
+    "sections": 18
+   },
+   {
+    "key": "14",
+    "file": "14-outdoor-burning.md",
+    "label": "Chapter 14. Outdoor burning",
+    "name": "Outdoor burning",
+    "about": "Outdoor fuel appliances, burning rules, fire company authorization, fireplaces, rally fires, penalties",
+    "first": 179,
+    "last": 193,
+    "sections": 14
+   },
+   {
+    "key": "16",
+    "file": "16-floodplain-management.md",
+    "label": "Chapter 16. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain definitions, permits, appeals, construction standards, subdivisions, manufactured homes, variances",
+    "first": 202,
+    "last": 241,
+    "sections": 38
+   },
+   {
+    "key": "18",
+    "file": "18-peddling-and-local-taxes.md",
+    "label": "Chapter 18. Peddling and local taxes",
+    "name": "Peddling and local taxes",
+    "about": "Peddling and soliciting hours, tax collection, tax rates, exemptions, returns, effective dates",
+    "first": 257,
+    "last": 312,
+    "sections": 55
+   },
+   {
+    "key": "20",
+    "file": "20-snow-grass-and-nuisances.md",
+    "label": "Chapter 20. Snow, grass and nuisances",
+    "name": "Snow, grass and nuisances",
+    "about": "Snow and ice removal, grass height, vegetation, stored materials, vehicle dealers, penalties",
+    "first": 317,
+    "last": 329,
+    "sections": 12
+   },
+   {
+    "key": "22",
+    "file": "22-public-order.md",
+    "label": "Chapter 22. Public order",
+    "name": "Public order",
+    "about": "Littering, public property damage, disorderly conduct, public drinking, firearms, bows",
+    "first": 335,
+    "last": 341,
+    "sections": 7
+   },
+   {
+    "key": "24",
+    "file": "24-pension-plan.md",
+    "label": "Chapter 24. Pension plan",
+    "name": "Pension plan",
+    "about": "Benefits, retirement, survivor benefits, cost-of-living adjustments, overpayments, plan termination",
+    "first": 345,
+    "last": 452,
+    "sections": 87
+   },
+   {
+    "key": "26",
+    "file": "26-sidewalks.md",
+    "label": "Chapter 26. Sidewalks",
+    "name": "Sidewalks",
+    "about": "Vending machines, sidewalk permits, widths, temporary sidewalks, tree planting, owner repairs",
+    "first": 461,
+    "last": 498,
+    "sections": 37
+   },
+   {
+    "key": "28",
+    "file": "28-traffic-and-parking.md",
+    "label": "Chapter 28. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parades, signals, U-turns, stop signs, no-parking zones, parking permits, fees",
+    "first": 518,
+    "last": 588,
+    "sections": 65
+   },
+   {
+    "key": "30",
+    "file": "30-sewers-and-wastewater.md",
+    "label": "Chapter 30. Sewers and wastewater",
+    "name": "Sewers and wastewater",
+    "about": "Sewer connections, connection costs, pretreatment standards, service charges, unpaid bill penalties, inspections",
+    "first": 601,
+    "last": 661,
+    "sections": 57
+   },
+   {
+    "key": "b1",
+    "file": "b01-zoning.md",
+    "label": "Chapter 1 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Zoning purposes, short title, development objectives, comprehensive plan link, validity",
+    "first": 673,
+    "last": 682,
+    "sections": 10
+   },
+   {
+    "key": "b2",
+    "file": "b02-zoning-definitions.md",
+    "label": "Chapter 2 (second numbering). Zoning definitions",
+    "name": "Zoning definitions",
+    "about": "Rules of interpretation and definitions of zoning terms",
+    "first": 683,
+    "last": 684,
+    "sections": 2
+   },
+   {
+    "key": "b3",
+    "file": "b03-zoning-districts.md",
+    "label": "Chapter 3 (second numbering). Zoning districts",
+    "name": "Zoning districts",
+    "about": "Residential, university and downtown parking districts, lot and height rules",
+    "first": 685,
+    "last": 704,
+    "sections": 20
+   },
+   {
+    "key": "b4",
+    "file": "b04-special-exceptions.md",
+    "label": "Chapter 4 (second numbering). Special exceptions",
+    "name": "Special exceptions",
+    "about": "Special exceptions for car washes, day cares, home occupations, salvage yards, restaurants",
+    "first": 705,
+    "last": 758,
+    "sections": 54
+   },
+   {
+    "key": "b5",
+    "file": "b05-general-zoning-rules.md",
+    "label": "Chapter 5 (second numbering). General zoning rules",
+    "name": "General zoning rules",
+    "about": "Accessory uses, fences, screening, signs, parking, loading, temporary structures, outdoor storage",
+    "first": 759,
+    "last": 775,
+    "sections": 17
+   },
+   {
+    "key": "b6",
+    "file": "b06-performance-standards.md",
+    "label": "Chapter 6 (second numbering). Performance standards",
+    "name": "Performance standards",
+    "about": "Fire hazards, smoke, dust, fumes, stormwater and erosion plans, plan review",
+    "first": 776,
+    "last": 785,
+    "sections": 10
+   },
+   {
+    "key": "b8",
+    "file": "b08-nonconforming-uses.md",
+    "label": "Chapter 8 (second numbering). Nonconforming uses",
+    "name": "Nonconforming uses",
+    "about": "Continuing nonconforming uses, abandonment, manufactured homes, nonconforming lots, landmarks",
+    "first": 787,
+    "last": 803,
+    "sections": 17
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-permits-and-appeals.md",
+    "label": "Chapter 9 (second numbering). Zoning permits and appeals",
+    "name": "Zoning permits and appeals",
+    "about": "Zoning officer, permits and certificates, fees, zoning board, variances, appeals, amendments, enforcement",
+    "first": 804,
+    "last": 830,
+    "sections": 27
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Sec. 4-26 makes it unlawful to keep any domestic or wild fowl, pig, hog, swine or large animal anywhere in the borough.",
+    "sections": [
+     102,
+     100
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "§ 4-26",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 100,
+      "name": "§ 4-25",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Sec. 4-49 bars dogs running loose on streets, alleys, public grounds or others' property unless under the owner's immediate control. These sections do not set out dog licensing.",
+    "sections": [
+     108,
+     109
+    ],
+    "cites": [
+     {
+      "n": 108,
+      "name": "§ 4-49",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 109,
+      "name": "§ 4-50",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front-yard fences max 4 feet; side and rear yards 8 feet; 12 feet in M-1 districts. Get a zoning certificate first. No fences in public rights-of-way.",
+    "sections": [
+     764
+    ],
+    "cites": [
+     {
+      "n": 764,
+      "name": "§ 5-504",
+      "file": "b05-general-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds on any property in the borough may not grow over six inches, unless edible or planted for a useful or ornamental purpose.",
+    "sections": [
+     319
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 20-21",
+      "file": "20-snow-grass-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear snow and ice from adjoining sidewalks within 24 hours after snow stops. If not, borough may clear it and charge cost plus 10%.",
+    "sections": [
+     317
+    ],
+    "cites": [
+     {
+      "n": 317,
+      "name": "§ 20-1",
+      "file": "20-snow-grass-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves, brush, trash or other debris is banned anywhere in the borough. Indoor fireplaces may heat or serve a barbecue, but not burn trash.",
+    "sections": [
+     187,
+     189
+    ],
+    "cites": [
+     {
+      "n": 187,
+      "name": "§ 14-59",
+      "file": "14-outdoor-burning.md"
+     },
+     {
+      "n": 189,
+      "name": "§ 14-61",
+      "file": "14-outdoor-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Pets or other animals may not make noise disturbing anyone for 10 continuous minutes, or intermittently for half an hour or more.",
+    "sections": [
+     97
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "§ 4-1",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages are permitted by right in R-1, R-2 and R-3 districts (App. 1 use table). A zoning certificate is still needed.",
+    "sections": [
+     830,
+     805
+    ],
+    "cites": [
+     {
+      "n": 830,
+      "name": "§ 9-910",
+      "file": "b09-zoning-permits-and-appeals.md"
+     },
+     {
+      "n": 805,
+      "name": "§ 9-902",
+      "file": "b09-zoning-permits-and-appeals.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Zoning certificate needed before building, altering, enlarging, moving or changing a structure's or land's use. Building permits are under the building code.",
+    "sections": [
+     805,
+     121
+    ],
+    "cites": [
+     {
+      "n": 805,
+      "name": "§ 9-902",
+      "file": "b09-zoning-permits-and-appeals.md"
+     },
+     {
+      "n": 121,
+      "name": "§ 6-20",
+      "file": "06-building-and-property-repairs.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a zoning certificate. No on-site retail sales, at most half the home's floor area, no outdoor display or storage, and at most two workers, one living there.",
+    "sections": [
+     726
+    ],
+    "cites": [
+     {
+      "n": 726,
+      "name": "§ 404.20",
+      "file": "b04-special-exceptions.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Store waste only as the waste rules allow. Scavenging waste set out for collection needs borough approval, and collecting or hauling waste from any property needs a county license.",
+    "sections": [
+     158,
+     157
+    ],
+    "cites": [
+     {
+      "n": 158,
+      "name": "§ 12-21",
+      "file": "12-waste-collection-and-licensing.md"
+     },
+     {
+      "n": 157,
+      "name": "§ 12-20",
+      "file": "12-waste-collection-and-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings that are unsafe, a fire hazard, poorly maintained, or vacant and blighting nearby property are public nuisances the building inspector may examine.",
+    "sections": [
+     131,
+     133
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 6-102",
+      "file": "06-building-and-property-repairs.md"
+     },
+     {
+      "n": 133,
+      "name": "§ 6-104",
+      "file": "06-building-and-property-repairs.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers may not enter a home uninvited to sell between 8 p.m. and 8 a.m. Farm produce sellers and nonprofits are exempt.",
+    "sections": [
+     257
+    ],
+    "cites": [
+     {
+      "n": 257,
+      "name": "§ 18-1",
+      "file": "18-peddling-and-local-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using or possessing fireworks in a borough park is banned unless council authorizes it.",
+    "sections": [
+     494
+    ],
+    "cites": [
+     {
+      "n": 494,
+      "name": "§ 26-101",
+      "file": "26-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section says otherwise, a violation is a $600 civil penalty or, if criminal, a $1,000 fine. Each day of a continuing violation is a separate offense.",
+    "sections": [
+     28,
+     11
+    ],
+    "cites": [
+     {
+      "n": 28,
+      "name": "§ 1-7",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 11,
+      "name": "Ordinance no. 2 of 2021",
+      "file": "00-front-matter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Building code: the Uniform Construction Code (34 Pa. Code chs. 401-405) is adopted by reference in Sec. 6-20, so building permit standards are not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 18,
+   "yards-and-weeds": 5,
+   "fences": 3,
+   "noise": 4,
+   "trash-and-burning": 23,
+   "parking-and-vehicles": 50,
+   "traffic": 29,
+   "streets-and-sidewalks": 39,
+   "building-and-permits": 36,
+   "zoning": 147,
+   "housing-and-rentals": 23,
+   "nuisances": 21,
+   "home-business": 1,
+   "business-licenses": 21,
+   "alcohol-and-tobacco": 4,
+   "fire-and-fireworks": 14,
+   "signs": 3,
+   "utilities": 62,
+   "taxes-and-fees": 72,
+   "parks-and-public-property": 7,
+   "public-offenses": 11,
+   "health": 4,
+   "emergencies": 42,
+   "enforcement": 71,
+   "government": 165
+  }
+ }
+}

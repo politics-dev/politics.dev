@@ -1,0 +1,563 @@
+{
+ "us-sc-edgefield-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 723,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, new county code, repealed ordinances, penalties, amendments",
+    "first": 20,
+    "last": 20,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Definitions, construction rules, severability, repealed ordinances, general penalty",
+    "first": 32,
+    "last": 55,
+    "sections": 24
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-purchasing-1.md",
+    "label": "Chapter 2. County government and purchasing (part 1 of 2)",
+    "name": "County government and purchasing",
+    "about": "Council structure, officers, meeting rules, budget, audit, committees",
+    "part": 1,
+    "parts": 2,
+    "first": 83,
+    "last": 164,
+    "sections": 76
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-purchasing-2.md",
+    "label": "Chapter 2. County government and purchasing (part 2 of 2)",
+    "name": "County government and purchasing",
+    "about": "Bids, proposals, sole source buys, identity theft program, supply management",
+    "part": 2,
+    "parts": 2,
+    "first": 165,
+    "last": 249,
+    "sections": 79
+   },
+   {
+    "key": "4",
+    "file": "04-bar-and-drinking-hours.md",
+    "label": "Chapter 4. Bar and drinking hours",
+    "name": "Bar and drinking hours",
+    "about": "Hours of operation for bars, penalty",
+    "first": 252,
+    "last": 254,
+    "sections": 3
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal registration, dangerous dogs, animals at large, dog abuse, penalties",
+    "first": 260,
+    "last": 292,
+    "sections": 33
+   },
+   {
+    "key": "8",
+    "file": "08-building-code-and-permits.md",
+    "label": "Chapter 8. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building permits, valuation fees, inspections, unsafe building orders, demolition",
+    "first": 310,
+    "last": 414,
+    "sections": 98
+   },
+   {
+    "key": "10",
+    "file": "10-courts-jurors-and-probate.md",
+    "label": "Chapter 10. Courts, jurors and probate",
+    "name": "Courts, jurors and probate",
+    "about": "Ordinance summons, juror pay, clerk of courts, probate research costs",
+    "first": 418,
+    "last": 424,
+    "sections": 5
+   },
+   {
+    "key": "12",
+    "file": "12-election-assistance-notice.md",
+    "label": "Chapter 12. Election assistance notice",
+    "name": "Election assistance notice",
+    "about": "90-day written notice before elections needing county help",
+    "first": 428,
+    "last": 428,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-emergency-management.md",
+    "label": "Chapter 14. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency director, forces, county council authority, liability, interference",
+    "first": 432,
+    "last": 439,
+    "sections": 8
+   },
+   {
+    "key": "16",
+    "file": "16-emergency-911-system.md",
+    "label": "Chapter 16. Emergency 911 system",
+    "name": "Emergency 911 system",
+    "about": "911 system specs, fee collection, road addressing, ambulance franchises, penalties",
+    "first": 451,
+    "last": 489,
+    "sections": 36
+   },
+   {
+    "key": "18",
+    "file": "18-flood-damage-prevention.md",
+    "label": "Chapter 18. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodway designations, development permits, subdivision standards, variances, appeals",
+    "first": 504,
+    "last": 584,
+    "sections": 80
+   },
+   {
+    "key": "20",
+    "file": "20-employee-grievance-procedure.md",
+    "label": "Chapter 20. Employee grievance procedure",
+    "name": "Employee grievance procedure",
+    "about": "Grievance procedure, administrator role, county council role, policy",
+    "first": 588,
+    "last": 591,
+    "sections": 4
+   },
+   {
+    "key": "22",
+    "file": "22-fire-protection.md",
+    "label": "Chapter 22. Fire protection",
+    "name": "Fire protection",
+    "about": "Fire service plan, volunteer fire funding, false burglar alarm charges",
+    "first": 594,
+    "last": 599,
+    "sections": 6
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-1.md",
+    "label": "Chapter 24. Zoning and land use (part 1 of 3)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, signs, landscaping, flood and airport zones",
+    "part": 1,
+    "parts": 3,
+    "first": 620,
+    "last": 654,
+    "sections": 32
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-2.md",
+    "label": "Chapter 24. Zoning and land use (part 2 of 3)",
+    "name": "Zoning and land use",
+    "about": "Specific uses, bufferyards, parking, roads, easements, lots",
+    "part": 2,
+    "parts": 3,
+    "first": 655,
+    "last": 706,
+    "sections": 50
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-3.md",
+    "label": "Chapter 24. Zoning and land use (part 3 of 3)",
+    "name": "Zoning and land use",
+    "about": "Subdivision plats, blocks, sewer, driveway access, enforcement, zoning appeals",
+    "part": 3,
+    "parts": 3,
+    "first": 707,
+    "last": 774,
+    "sections": 65
+   },
+   {
+    "key": "26",
+    "file": "26-public-library.md",
+    "label": "Chapter 26. Public library",
+    "name": "Public library",
+    "about": "Library board, content and operation, state law, funding, asset ownership",
+    "first": 778,
+    "last": 784,
+    "sections": 7
+   },
+   {
+    "key": "28",
+    "file": "28-business-and-peddler-licenses.md",
+    "label": "Chapter 28. Business and peddler licenses",
+    "name": "Business and peddler licenses",
+    "about": "Building services, peddling, rolling store, fortunetelling licenses, penalties",
+    "first": 788,
+    "last": 799,
+    "sections": 12
+   },
+   {
+    "key": "30",
+    "file": "30-manufactured-and-mobile-homes.md",
+    "label": "Chapter 30. Manufactured and mobile homes",
+    "name": "Manufactured and mobile homes",
+    "about": "Installation standards, licenses, moving permits, parks, travel trailers",
+    "first": 803,
+    "last": 828,
+    "sections": 26
+   },
+   {
+    "key": "32",
+    "file": "32-noise-and-nuisances.md",
+    "label": "Chapter 32. Noise and nuisances",
+    "name": "Noise and nuisances",
+    "about": "Noise rules, nuisance complaints, voluntary abatement, county liens, court action",
+    "first": 831,
+    "last": 843,
+    "sections": 13
+   },
+   {
+    "key": "34",
+    "file": "34-county-parks-rules.md",
+    "label": "Chapter 34. County parks rules",
+    "name": "County parks rules",
+    "about": "Alcohol, tobacco, pets, weapons, parking, and park hours",
+    "first": 847,
+    "last": 855,
+    "sections": 8
+   },
+   {
+    "key": "40",
+    "file": "40-sheriffs-department-fees.md",
+    "label": "Chapter 40. Sheriff's department fees",
+    "name": "Sheriff's department fees",
+    "about": "Fees and commissions charged by the county sheriff",
+    "first": 862,
+    "last": 862,
+    "sections": 1
+   },
+   {
+    "key": "42",
+    "file": "42-garbage-and-solid-waste.md",
+    "label": "Chapter 42. Garbage and solid waste",
+    "name": "Garbage and solid waste",
+    "about": "Trash containers, private haulers, tipping fees, landfill, litter control, penalties",
+    "first": 866,
+    "last": 879,
+    "sections": 14
+   },
+   {
+    "key": "44",
+    "file": "44-road-signs-and-addresses.md",
+    "label": "Chapter 44. Road signs and addresses",
+    "name": "Road signs and addresses",
+    "about": "Crime watch signs, road maintenance fee, road naming, address posting",
+    "first": 883,
+    "last": 899,
+    "sections": 16
+   },
+   {
+    "key": "46",
+    "file": "46-property-tax.md",
+    "label": "Chapter 46. Property tax",
+    "name": "Property tax",
+    "about": "Tax collector, commission terms, rehabilitation tax assessments, magistrate",
+    "first": 905,
+    "last": 941,
+    "sections": 25
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs off the owner's property must be leashed or otherwise restrained under the owner's control. Hunting, obedience, or show training under direct control is exempt.",
+    "sections": [
+     279
+    ],
+    "cites": [
+     {
+      "n": 279,
+      "name": "§ 6-30",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "These sections don't set a permit or flock limit. In a residential area, keeping chickens so they spread disease, smell, or attract pests is a nuisance.",
+    "sections": [
+     834
+    ],
+    "cites": [
+     {
+      "n": 834,
+      "name": "§ 32-3",
+      "file": "32-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A partly dismantled, wrecked, junked, or nonoperating motor vehicle may not stay on the property longer than ten days. An exception applies, but the excerpt cuts it off.",
+    "sections": [
+     834
+    ],
+    "cites": [
+     {
+      "n": 834,
+      "name": "§ 32-3",
+      "file": "32-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise that disturbs nearby people is a nuisance. Between 9 p.m. and 7 a.m., operating a pile driver, power shovel, or pneumatic hammer counts as a violation.",
+    "sections": [
+     835
+    ],
+    "cites": [
+     {
+      "n": 835,
+      "name": "Nuisances",
+      "file": "32-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is barred in unincorporated areas except as listed. Leaves and yard trimmings from a home may be burned on site if 75 feet from structures, roads, and property lines, and attended.",
+    "sections": [
+     836
+    ],
+    "cites": [
+     {
+      "n": 836,
+      "name": "Nuisances",
+      "file": "32-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Large retail projects: fences up to eight feet, except around outdoor sales areas (15 feet max). No chain link.",
+    "sections": [
+     630
+    ],
+    "cites": [
+     {
+      "n": 630,
+      "name": "h. Off-street loading space",
+      "file": "24-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before grading, changing a building's use, installing a regulated sign, or starting a temporary use. Most accessory items, like dog houses and fences, don't need one.",
+    "sections": [
+     754,
+     752
+    ],
+    "cites": [
+     {
+      "n": 754,
+      "name": "§ 24-256",
+      "file": "24-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 752,
+      "name": "§ 24-254",
+      "file": "24-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "An accessory building can't be a manufactured home. In a required setback area, it can be no taller than 12 feet. Within the buildable area, district height limits apply.",
+    "sections": [
+     732
+    ],
+    "cites": [
+     {
+      "n": 732,
+      "name": "§ 24-206",
+      "file": "24-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In RD zones, home businesses must stay inside, use up to 25% of floor area (400 sq ft max), show one 12 sq ft sign, and have at most two outside workers.",
+    "sections": [
+     651
+    ],
+    "cites": [
+     {
+      "n": 651,
+      "name": "§ 24-72",
+      "file": "24-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors subject to registration need a clerk of court license: $50 residents and $100 nonresidents, or $25 and $50 after July 1. Valid through December 31.",
+    "sections": [
+     789,
+     795
+    ],
+    "cites": [
+     {
+      "n": 789,
+      "name": "§ 28-2",
+      "file": "28-business-and-peddler-licenses.md"
+     },
+     {
+      "n": 795,
+      "name": "§ 28-7",
+      "file": "28-business-and-peddler-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put all waste inside the county container, not on the ground beside it. Mattresses, tires, appliances, and building materials go to the county landfill instead.",
+    "sections": [
+     866
+    ],
+    "cites": [
+     {
+      "n": 866,
+      "name": "§ 42-1",
+      "file": "42-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant buildings not secured against entry count as unsafe and may be taken down or made safe. If repair isn't reasonably priced, the owner must remove or demolish it.",
+    "sections": [
+     397,
+     405
+    ],
+    "cites": [
+     {
+      "n": 397,
+      "name": "§ 8-150",
+      "file": "08-building-code-and-permits.md"
+     },
+     {
+      "n": 405,
+      "name": "§ 8-163",
+      "file": "08-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations can bring fines or jail up to state limits. Building code violations carry a civil fine up to $200, then up to $2,000 if not fixed within seven days.",
+    "sections": [
+     55,
+     393
+    ],
+    "cites": [
+     {
+      "n": 55,
+      "name": "§ 1-23",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 393,
+      "name": "§ 8-132",
+      "file": "08-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "At county-owned or leased recreation facilities, tobacco use is banned within 25 feet of playing areas, bleachers, concession stands, and restrooms.",
+    "sections": [
+     848
+    ],
+    "cites": [
+     {
+      "n": 848,
+      "name": "§ 34-2",
+      "file": "34-county-parks-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "grass-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "International Building Code, whose sign provisions the planned development rules adopt by reference (§ 24-29).",
+   "Building codes adopted by reference in chapter 8 (§ 8-120 refers to them).",
+   "FEMA flood insurance study dated September 14, 2018 and its maps, which set the flood-hazard areas (§ 18-134)."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 7,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 17,
+   "parking-and-vehicles": 16,
+   "traffic": 7,
+   "streets-and-sidewalks": 39,
+   "building-and-permits": 139,
+   "zoning": 142,
+   "housing-and-rentals": 45,
+   "nuisances": 35,
+   "home-business": 5,
+   "business-licenses": 43,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 8,
+   "signs": 5,
+   "utilities": 46,
+   "taxes-and-fees": 63,
+   "parks-and-public-property": 31,
+   "public-offenses": 10,
+   "health": 35,
+   "emergencies": 69,
+   "enforcement": 80,
+   "government": 277
+  }
+ }
+}

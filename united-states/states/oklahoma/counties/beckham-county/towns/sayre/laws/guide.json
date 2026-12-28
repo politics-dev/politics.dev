@@ -1,0 +1,555 @@
+{
+ "us-ok-sayre/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 629,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, supplements and later ordinances",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-and-finances.md",
+    "label": "Title 1. City government and finances",
+    "name": "City government and finances",
+    "about": "Code amendments, council meetings, council pay, bonds, competitive bidding, city attorney, pensions",
+    "first": 5,
+    "last": 54,
+    "sections": 42
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-taxes.md",
+    "label": "Title 3. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "License rules, weights and measures, low-point beer, telephone tax, tax returns, delinquent taxes",
+    "first": 56,
+    "last": 141,
+    "sections": 81
+   },
+   {
+    "key": "4",
+    "file": "04-sanitation-and-fire-rules.md",
+    "label": "Title 4. Sanitation and fire rules",
+    "name": "Sanitation and fire rules",
+    "about": "Fire code, flammable liquids, garbage rates, city dump, open burning, nuisance abatement",
+    "first": 145,
+    "last": 202,
+    "sections": 56
+   },
+   {
+    "key": "5",
+    "file": "05-police-and-public-order-1.md",
+    "label": "Title 5. Police and public order (part 1 of 2)",
+    "name": "Police and public order",
+    "about": "Police department, traffic violations bureau, release conditions, animal licenses, impounding, trespass",
+    "part": 1,
+    "parts": 2,
+    "first": 205,
+    "last": 259,
+    "sections": 50
+   },
+   {
+    "key": "5",
+    "file": "05-police-and-public-order-2.md",
+    "label": "Title 5. Police and public order (part 2 of 2)",
+    "name": "Police and public order",
+    "about": "Disturbing the peace, fireworks, weapons, noise, alcohol, drugs, vagrancy, gambling, truancy",
+    "part": 2,
+    "parts": 2,
+    "first": 261,
+    "last": 293,
+    "sections": 32
+   },
+   {
+    "key": "6",
+    "file": "06-traffic-code-1.md",
+    "label": "Title 6. Traffic code (part 1 of 2)",
+    "name": "Traffic code",
+    "about": "Impounding vehicles, traffic hazards, citations, overtaking rules, school buses, speed contests",
+    "part": 1,
+    "parts": 2,
+    "first": 296,
+    "last": 378,
+    "sections": 83
+   },
+   {
+    "key": "6",
+    "file": "06-traffic-code-2.md",
+    "label": "Title 6. Traffic code (part 2 of 2)",
+    "name": "Traffic code",
+    "about": "Traffic signals and signs, pedestrian rules, truck parking, turn signals, soliciting rides",
+    "part": 2,
+    "parts": 2,
+    "first": 379,
+    "last": 425,
+    "sections": 44
+   },
+   {
+    "key": "7",
+    "file": "07-public-works-and-cemetery.md",
+    "label": "Title 7. Public works and cemetery",
+    "name": "Public works and cemetery",
+    "about": "Drainage obstructions, trash, vehicle washing, cemetery lots, interment permits, library",
+    "first": 427,
+    "last": 456,
+    "sections": 29
+   },
+   {
+    "key": "8",
+    "file": "08-sewer-system.md",
+    "label": "Title 8. Sewer system",
+    "name": "Sewer system",
+    "about": "Required sewer use, private systems, grease interceptors, industrial waste, sewer rates, penalty",
+    "first": 457,
+    "last": 471,
+    "sections": 15
+   },
+   {
+    "key": "9",
+    "file": "09-building-codes-1.md",
+    "label": "Title 9. Building codes (part 1 of 2)",
+    "name": "Building codes",
+    "about": "Building official, plumbing and electrical codes, fuel gas, energy code, rig rules",
+    "part": 1,
+    "parts": 2,
+    "first": 474,
+    "last": 547,
+    "sections": 65
+   },
+   {
+    "key": "9",
+    "file": "09-building-codes-2.md",
+    "label": "Title 9. Building codes (part 2 of 2)",
+    "name": "Building codes",
+    "about": "Wireless facility permits, collocation, tower standards, alternative structures",
+    "part": 2,
+    "parts": 2,
+    "first": 548,
+    "last": 558,
+    "sections": 10
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-subdivisions-1.md",
+    "label": "Title 10. Zoning and subdivisions (part 1 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Zoning map, amendments, permitted uses, yard and height rules, highway commercial district",
+    "part": 1,
+    "parts": 3,
+    "first": 559,
+    "last": 611,
+    "sections": 49
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-subdivisions-2.md",
+    "label": "Title 10. Zoning and subdivisions (part 2 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Flood rules, area limits, parking, mobile homes, RVs, fences, animals, trailer parks",
+    "part": 2,
+    "parts": 3,
+    "first": 612,
+    "last": 644,
+    "sections": 30
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-subdivisions-3.md",
+    "label": "Title 10. Zoning and subdivisions (part 3 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Variances, final plats, street and sewer standards, mobile home parks, occupant registers",
+    "part": 3,
+    "parts": 3,
+    "first": 646,
+    "last": 689,
+    "sections": 41
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens and other fowl need a city permit to be kept within city limits. Permits renew yearly, with a council-set fee. Swine are generally barred.",
+    "sections": [
+     229
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "§ 5-3A-4",
+      "file": "05-police-and-public-order-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. A building permit from the building official is required before you build, enlarge, alter or move any building or structure.",
+    "sections": [
+     478
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "§ 9-1-5",
+      "file": "09-building-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Owners of dogs and cats over six months old pay a yearly city tax, due before May 1, with the rate set by council. Service dogs are exempt.",
+    "sections": [
+     231
+    ],
+    "cites": [
+     {
+      "n": 231,
+      "name": "Article c. licensing and tags",
+      "file": "05-police-and-public-order-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 12 inches tall count as a nuisance weed. Healthy trees, shrubs and tended garden food are exempt. After 10 days' notice, the city may cut them and charge the owner.",
+    "sections": [
+     173,
+     176
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 4-5B-1",
+      "file": "04-sanitation-and-fire-rules.md"
+     },
+     {
+      "n": 176,
+      "name": "§ 4-5B-4",
+      "file": "04-sanitation-and-fire-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, a fence or wall in front of the front building line may be 3 feet tall; other fences may be 7 feet. Barbed and electric fences are limited to larger farms with livestock.",
+    "sections": [
+     630,
+     558
+    ],
+    "cites": [
+     {
+      "n": 630,
+      "name": "Chapter 12",
+      "file": "10-zoning-and-subdivisions-2.md"
+     },
+     {
+      "n": 558,
+      "name": "A. Building Permit I",
+      "file": "09-building-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Running a vehicle, device or loudspeaker so it emits loud music, noise or words that disturbs the peace is unlawful. Church bells and chimes are exempt.",
+    "sections": [
+     269,
+     261
+    ],
+    "cites": [
+     {
+      "n": 269,
+      "name": "§ 5-4C-9",
+      "file": "05-police-and-public-order-2.md"
+     },
+     {
+      "n": 261,
+      "name": "§ 5-4C-1",
+      "file": "05-police-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, leaves, brush or debris within city limits is banned unless a permit is issued. Applications go to the city clerk, then the fire chief and state health department review them.",
+    "sections": [
+     181
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "§ 4-5B-9",
+      "file": "04-sanitation-and-fire-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be bought, sold, possessed or set off in city limits only on July 4, from 8 a.m. to midnight. Public displays and sale stands need permits.",
+    "sections": [
+     264
+    ],
+    "cites": [
+     {
+      "n": 264,
+      "name": "§ 5-4C-4",
+      "file": "05-police-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "An RV used as a home needs a trailer court or RV park. A $10, 14-day permit allows parking beside a home. Storing one on private land is allowed if utilities stay unconnected.",
+    "sections": [
+     631
+    ],
+    "cites": [
+     {
+      "n": 631,
+      "name": "§ 10-12-4",
+      "file": "10-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "The police chief may remove junked vehicles declared a nuisance and have them scrapped.",
+    "sections": [
+     199
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "§ 4-7-6",
+      "file": "04-sanitation-and-fire-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Places where smoking is banned must post a smoke-free sign, at least 4 by 2 inches, at each entrance. Some spaces are exempt, such as up to 25% of hotel guestrooms.",
+    "sections": [
+     292,
+     291
+    ],
+    "cites": [
+     {
+      "n": 292,
+      "name": "§ 5-4G-3",
+      "file": "05-police-and-public-order-2.md"
+     },
+     {
+      "n": 291,
+      "name": "§ 5-4G-2",
+      "file": "05-police-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places during curfew hours unless with a parent, on an errand, or working. Parents and businesses share responsibility.",
+    "sections": [
+     280
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 5-4D-10",
+      "file": "05-police-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight lodging, including sleeping in a vehicle or tent, is banned on public land and rights of way from 11 p.m. to 7 a.m. Designated park areas allow camping with a police permit.",
+    "sections": [
+     259
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 5-4B-17",
+      "file": "05-police-and-public-order-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Wet garbage needs a watertight container the council approves, set at the alley line. Leaving refuse on streets, alleys or other property for pickup is unlawful. Bulk tree trimmings cost extra.",
+    "sections": [
+     167,
+     161
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "§ 4-5A-7",
+      "file": "04-sanitation-and-fire-rules.md"
+     },
+     {
+      "n": 161,
+      "name": "Chapter 5",
+      "file": "04-sanitation-and-fire-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the city's general ordinances is punishable by fine or jail. Each day a zoning violation continues counts as a separate offense.",
+    "sections": [
+     241,
+     650
+    ],
+    "cites": [
+     {
+      "n": 241,
+      "name": "Article a. generally",
+      "file": "05-police-and-public-order-1.md"
+     },
+     {
+      "n": 650,
+      "name": "§ 10-14B-5",
+      "file": "10-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Anyone in a business with a city license tax must pay it and hold a city license, issued by the city clerk. Annual licenses expire April 30, and must be shown on request.",
+    "sections": [
+     57,
+     58
+    ],
+    "cites": [
+     {
+      "n": 57,
+      "name": "§ 3-1-2",
+      "file": "03-business-licenses-and-taxes.md"
+     },
+     {
+      "n": 58,
+      "name": "§ 3-1-3",
+      "file": "03-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In an R-1 single-family district, a home occupation is allowed only on review by the planning commission.",
+    "sections": [
+     589
+    ],
+    "cites": [
+     {
+      "n": 589,
+      "name": "§ 10-7A-3",
+      "file": "10-zoning-and-subdivisions-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-1 districts, an accessory building needs a 5-foot side yard, or 3 feet if it sits more than 90 feet back. It must match the design of the main building.",
+    "sections": [
+     590,
+     632
+    ],
+    "cites": [
+     {
+      "n": 590,
+      "name": "§ 10-7A-4",
+      "file": "10-zoning-and-subdivisions-1.md"
+     },
+     {
+      "n": 632,
+      "name": "§ 10-12-5",
+      "file": "10-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious animal is one that bit or tried to bite without undue provocation, or acts as if it intends to attack.",
+    "sections": [
+     226
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 5-3A-1",
+      "file": "05-police-and-public-order-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The zoning map and district rules: adopted by reference in § 10-2-6, so districts and setbacks beyond these sections are not here.",
+   "The international energy conservation code (2000 edition): adopted in § 9-9-1.",
+   "The flood insurance rate maps and flood boundaries: adopted in § 10-10-11."
+  ],
+  "topics": {
+   "pets-and-animals": 18,
+   "yards-and-weeds": 12,
+   "fences": 4,
+   "noise": 1,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 49,
+   "traffic": 113,
+   "streets-and-sidewalks": 49,
+   "building-and-permits": 71,
+   "zoning": 99,
+   "housing-and-rentals": 34,
+   "nuisances": 24,
+   "home-business": 1,
+   "business-licenses": 37,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 26,
+   "signs": 4,
+   "utilities": 54,
+   "taxes-and-fees": 65,
+   "parks-and-public-property": 16,
+   "public-offenses": 47,
+   "health": 19,
+   "emergencies": 15,
+   "enforcement": 70,
+   "government": 76
+  }
+ }
+}

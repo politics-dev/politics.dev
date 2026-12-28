@@ -1,0 +1,188 @@
+{
+ "us-tn-hartsville-trousdale-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 45,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Consolidation, territory, and government powers",
+    "first": 17,
+    "last": 17,
+    "sections": 1
+   },
+   {
+    "key": "2",
+    "file": "02-county-commission.md",
+    "label": "Chapter 2. County commission",
+    "name": "County commission",
+    "about": "Commission powers, terms, qualifications, compensation, presiding officer",
+    "first": 18,
+    "last": 20,
+    "sections": 3
+   },
+   {
+    "key": "3",
+    "file": "03-mayor.md",
+    "label": "Chapter 3. Mayor",
+    "name": "Mayor",
+    "about": "Mayor's powers, term, qualifications, compensation",
+    "first": 21,
+    "last": 22,
+    "sections": 2
+   },
+   {
+    "key": "4",
+    "file": "04-government-organization.md",
+    "label": "Chapter 4. Government organization",
+    "name": "Government organization",
+    "about": "Administrative plan, directors, allocation of duties, boards, dissolution",
+    "first": 23,
+    "last": 27,
+    "sections": 5
+   },
+   {
+    "key": "5",
+    "file": "05-county-offices.md",
+    "label": "Chapter 5. County offices",
+    "name": "County offices",
+    "about": "County clerk, sheriff, trustee, and authorities",
+    "first": 28,
+    "last": 32,
+    "sections": 5
+   },
+   {
+    "key": "7",
+    "file": "07-service-districts.md",
+    "label": "Chapter 7. Service districts",
+    "name": "Service districts",
+    "about": "General and urban services districts, service allocation",
+    "first": 33,
+    "last": 36,
+    "sections": 4
+   },
+   {
+    "key": "8",
+    "file": "08-school-board.md",
+    "label": "Chapter 8. School board",
+    "name": "School board",
+    "about": "School board establishment, terms, qualifications, compensation, officers",
+    "first": 37,
+    "last": 39,
+    "sections": 3
+   },
+   {
+    "key": "9",
+    "file": "09-budgets.md",
+    "label": "Chapter 9. Budgets",
+    "name": "Budgets",
+    "about": "Budget authority, fiscal year, budget proposals, operating and capital budgets",
+    "first": 40,
+    "last": 44,
+    "sections": 5
+   },
+   {
+    "key": "10",
+    "file": "10-borrowing-and-bonds.md",
+    "label": "Chapter 10. Borrowing and bonds",
+    "name": "Borrowing and bonds",
+    "about": "Debt authority, long-term debt approval, bond issuance procedures",
+    "first": 45,
+    "last": 47,
+    "sections": 3
+   },
+   {
+    "key": "11",
+    "file": "11-courts.md",
+    "label": "Chapter 11. Courts",
+    "name": "Courts",
+    "about": "General sessions court, juvenile court, chancery and circuit courts, clerk",
+    "first": 48,
+    "last": 51,
+    "sections": 4
+   },
+   {
+    "key": "12",
+    "file": "12-retirement-and-pensions.md",
+    "label": "Chapter 12. Retirement and pensions",
+    "name": "Retirement and pensions",
+    "about": "Existing pension systems, retirement plans, civil service system",
+    "first": 52,
+    "last": 54,
+    "sections": 3
+   },
+   {
+    "key": "13",
+    "file": "13-elections.md",
+    "label": "Chapter 13. Elections",
+    "name": "Elections",
+    "about": "Election commission, voter qualifications, ballot rules, charter amendments",
+    "first": 55,
+    "last": 61,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of the county's penal ordinances are heard by the Hartsville/Trousdale County Court of General Sessions, which covers the whole General Services District. The charter sets no fines.",
+    "sections": [
+     48,
+     35
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "§ 11.01",
+      "file": "11-courts.md"
+     },
+     {
+      "n": 35,
+      "name": "§ 7.03",
+      "file": "07-service-districts.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "zoning": 1,
+   "taxes-and-fees": 5,
+   "enforcement": 4,
+   "government": 42
+  }
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "us-tn-newport/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 127,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adoption procedures under the city charter",
+    "first": 8,
+    "last": 14,
+    "sections": 6
+   },
+   {
+    "key": "1",
+    "file": "01-ethics-complaints.md",
+    "label": "Chapter 1. Ethics complaints",
+    "name": "Ethics complaints",
+    "about": "Ethics officer, advisory opinions, violations",
+    "first": 15,
+    "last": 22,
+    "sections": 5
+   },
+   {
+    "key": "4",
+    "file": "04-1.md",
+    "label": "Chapter 4 (part 1 of 3)",
+    "name": "",
+    "about": "Meal and travel reimbursement, parking, chapters 2 and 3",
+    "part": 1,
+    "parts": 3,
+    "first": 23,
+    "last": 50,
+    "sections": 23
+   },
+   {
+    "key": "4",
+    "file": "04-2.md",
+    "label": "Chapter 4 (part 2 of 3)",
+    "name": "",
+    "about": "Sexually oriented business licenses, fees, inspections, suspension, revocation, locations",
+    "part": 2,
+    "parts": 3,
+    "first": 51,
+    "last": 62,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "04-3.md",
+    "label": "Chapter 4 (part 3 of 3)",
+    "name": "",
+    "about": "Disorderly houses, prostitution, lewdness, indecent exposure, window peeping, profanity",
+    "part": 3,
+    "parts": 3,
+    "first": 63,
+    "last": 91,
+    "sections": 25
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-citations-and-impounds.md",
+    "label": "Chapter 15. Traffic citations and impounds",
+    "name": "Traffic citations and impounds",
+    "about": "Traffic citation records, stop and yield rules, bus and taxi stands, impounding vehicles",
+    "first": 92,
+    "last": 115,
+    "sections": 21
+   },
+   {
+    "key": "18",
+    "file": "18-1.md",
+    "label": "Chapter 18 (part 1 of 3)",
+    "name": "",
+    "about": "Definitions, commercial pretreatment, protective devices, correcting violations",
+    "part": 1,
+    "parts": 3,
+    "first": 116,
+    "last": 124,
+    "sections": 7
+   },
+   {
+    "key": "18",
+    "file": "18-2.md",
+    "label": "Chapter 18 (part 2 of 3)",
+    "name": "",
+    "about": "Automatic dialer alarms, alarm permits, false alarm fines",
+    "part": 2,
+    "parts": 3,
+    "first": 125,
+    "last": 144,
+    "sections": 5
+   },
+   {
+    "key": "18",
+    "file": "18-3.md",
+    "label": "Chapter 18 (part 3 of 3)",
+    "name": "",
+    "about": "Roof signs, yard and height rules, permit expiration, zoning appeals, zone changes",
+    "part": 3,
+    "parts": 3,
+    "first": 146,
+    "last": 170,
+    "sections": 25
+   }
+  ],
+  "answers": [
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 18: no being on streets or public places after midnight unless with a parent, guardian or custodian, or in the armed forces. Under 15: the cutoff is 10 p.m..",
+    "sections": [
+     62
+    ],
+    "cites": [
+     {
+      "n": 62,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Creating unreasonably loud, disturbing or unnecessary noise is unlawful. City vehicles, night road work, and noncommercial amplifiers with a recorder's permit are exempt.",
+    "sections": [
+     58
+    ],
+    "cites": [
+     {
+      "n": 58,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Selling goods or taking orders door to door needs a city permit and a $500 bond. Peddlers may not work after dark or on Sundays.",
+    "sections": [
+     46,
+     47
+    ],
+    "cites": [
+     {
+      "n": 46,
+      "name": "Section",
+      "file": "04-1.md"
+     },
+     {
+      "n": 47,
+      "name": "Section",
+      "file": "04-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car over four years old, left unattended on public property 30 days, is abandoned. So is one left illegally on public or private property 48 hours.",
+    "sections": [
+     80
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "Section",
+      "file": "04-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "The Standard Swimming Pool Code, 1997 edition, governs pool design, construction, installation, alteration and repair, public or private. A copy is kept in the recorder's office.",
+    "sections": [
+     73
+    ],
+    "cites": [
+     {
+      "n": 73,
+      "name": "Section",
+      "file": "04-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Lots under 7,500 sq ft with no garage or carport may add one in a side or rear yard with planning director approval, 5 feet from property lines unless consent is obtained (803).",
+    "sections": [
+     151
+    ],
+    "cites": [
+     {
+      "n": 151,
+      "name": "Section",
+      "file": "18-3.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The public official may order an unfit building repaired or removed (12-805 to 12-807). An owner can sue in chancery court within 60 days of the order to block it.",
+    "sections": [
+     74
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "Section",
+      "file": "04-3.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens and other domestic fowl may not run loose in any street, alley or unenclosed lot in Newport. The sections shown do not say whether keeping them is allowed.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "Section",
+      "file": "04-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Refuse must be drained of all free liquids before it goes into a container.",
+    "sections": [
+     113
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "Section",
+      "file": "15-traffic-citations-and-impounds.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of the municipal code are civil offenses, with a civil penalty of up to $50 plus costs for each violation. Each day a violation continues is a separate offense.",
+    "sections": [
+     170
+    ],
+    "cites": [
+     {
+      "n": 170,
+      "name": "Instructions for the applicant",
+      "file": "18-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Building code: sets the permit and construction rules, adopted by reference in § 12-101.",
+   "Fire-safety code: fire rules, adopted by reference in § 12-301."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "trash-and-burning": 3,
+   "parking-and-vehicles": 6,
+   "traffic": 22,
+   "streets-and-sidewalks": 4,
+   "building-and-permits": 14,
+   "zoning": 28,
+   "housing-and-rentals": 4,
+   "nuisances": 4,
+   "business-licenses": 10,
+   "alcohol-and-tobacco": 4,
+   "fire-and-fireworks": 4,
+   "signs": 1,
+   "utilities": 9,
+   "taxes-and-fees": 2,
+   "parks-and-public-property": 3,
+   "public-offenses": 16,
+   "health": 3,
+   "emergencies": 1,
+   "enforcement": 8,
+   "government": 23
+  }
+ }
+}

@@ -1,0 +1,647 @@
+{
+ "us-tn-morristown/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 671,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter, elections, city boundaries, utility extensions, civil service, tax collection",
+    "first": 17,
+    "last": 111,
+    "sections": 67
+   },
+   {
+    "key": "1",
+    "file": "01-city-council-and-administration.md",
+    "label": "Chapter 1. City council and administration",
+    "name": "City council and administration",
+    "about": "Ward boundaries, council meetings, ordinance readings, budget, city administrator, records",
+    "first": 126,
+    "last": 160,
+    "sections": 29
+   },
+   {
+    "key": "2",
+    "file": "02-recreation-board.md",
+    "label": "Chapter 2. Recreation board",
+    "name": "Recreation board",
+    "about": "Recreation board membership, terms, meetings, recreation needs study, properties, appeals",
+    "first": 167,
+    "last": 179,
+    "sections": 12
+   },
+   {
+    "key": "3",
+    "file": "03-city-court.md",
+    "label": "Chapter 3. City court",
+    "name": "City court",
+    "about": "Contempt, summonses, court costs, fines, collection agencies, electronic citations, judge terms",
+    "first": 183,
+    "last": 198,
+    "sections": 13
+   },
+   {
+    "key": "4",
+    "file": "04-personnel-and-travel-policy.md",
+    "label": "Chapter 4. Personnel and travel policy",
+    "name": "Personnel and travel policy",
+    "about": "Personnel policies, travel and expense rules",
+    "first": 201,
+    "last": 202,
+    "sections": 2
+   },
+   {
+    "key": "5",
+    "file": "05-taxes-budget-and-purchasing.md",
+    "label": "Chapter 5. Taxes, budget, and purchasing",
+    "name": "Taxes, budget, and purchasing",
+    "about": "Property and business taxes, delinquent taxes, purchasing agent, competitive bidding, sales tax",
+    "first": 206,
+    "last": 228,
+    "sections": 23
+   },
+   {
+    "key": "6",
+    "file": "06-police-department.md",
+    "label": "Chapter 6. Police department",
+    "name": "Police department",
+    "about": "Police duties, uniforms, impersonation, records, officer qualifications",
+    "first": 232,
+    "last": 246,
+    "sections": 14
+   },
+   {
+    "key": "7",
+    "file": "07-fire-and-ambulance-rules.md",
+    "label": "Chapter 7. Fire and ambulance rules",
+    "name": "Fire and ambulance rules",
+    "about": "Fire prevention inspections, fireworks, detectors, ambulance franchise, service standards",
+    "first": 253,
+    "last": 273,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-alcohol-sales-and-beer-permits.md",
+    "label": "Chapter 8. Alcohol sales and beer permits",
+    "name": "Alcohol sales and beer permits",
+    "about": "Beer board, beer permits, store locations, privilege tax, responsible vendor act, signage",
+    "first": 277,
+    "last": 323,
+    "sections": 46
+   },
+   {
+    "key": "9",
+    "file": "09-farmers-market-and-vendors.md",
+    "label": "Chapter 9. Farmers market and vendors",
+    "name": "Farmers market and vendors",
+    "about": "Farmers market vendor permits, fees, solicitation rules, appeals, operating requirements",
+    "first": 339,
+    "last": 423,
+    "sections": 77
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Running at large, dangerous animals, rabies vaccination, wild animals, animal waste",
+    "first": 426,
+    "last": 439,
+    "sections": 14
+   },
+   {
+    "key": "11",
+    "file": "11-noise-and-public-peace.md",
+    "label": "Chapter 11. Noise and public peace",
+    "name": "Noise and public peace",
+    "about": "Firearm discharge, noise limits, disorderly conduct, air rifles, trespassing on posted land",
+    "first": 443,
+    "last": 456,
+    "sections": 8
+   },
+   {
+    "key": "12",
+    "file": "12-fire-building-and-electrical-codes.md",
+    "label": "Chapter 12. Fire, building and electrical codes",
+    "name": "Fire, building and electrical codes",
+    "about": "Fire and building codes, electrical licenses and inspections, permit fees, appeals",
+    "first": 466,
+    "last": 514,
+    "sections": 49
+   },
+   {
+    "key": "13",
+    "file": "13-nuisances-weeds-and-trees.md",
+    "label": "Chapter 13. Nuisances, weeds and trees",
+    "name": "Nuisances, weeds and trees",
+    "about": "Health nuisances, weeds, unfit structures, demolition orders, tree planting and removal",
+    "first": 518,
+    "last": 551,
+    "sections": 33
+   },
+   {
+    "key": "14",
+    "file": "14-flood-hazard-rules.md",
+    "label": "Chapter 14. Flood hazard rules",
+    "name": "Flood hazard rules",
+    "about": "Floodplain development permits, flood standards, enclosures, shallow flooding, board of appeals",
+    "first": 561,
+    "last": 598,
+    "sections": 36
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking.md",
+    "label": "Chapter 15. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic rules, speed limit, parking meters, parking restrictions, accident reports",
+    "first": 617,
+    "last": 714,
+    "sections": 98
+   },
+   {
+    "key": "16",
+    "file": "16-streets-sidewalks-and-house-numbers.md",
+    "label": "Chapter 16. Streets, sidewalks and house numbers",
+    "name": "Streets, sidewalks and house numbers",
+    "about": "Obstructions, sidewalk snow and ice, street cuts permits, house numbers, street signs",
+    "first": 718,
+    "last": 760,
+    "sections": 42
+   },
+   {
+    "key": "17",
+    "file": "17-garbage-and-refuse-collection.md",
+    "label": "Chapter 17. Garbage and refuse collection",
+    "name": "Garbage and refuse collection",
+    "about": "Refuse containers, bulk waste, collection permits, pickup intervals, collection fees",
+    "first": 762,
+    "last": 774,
+    "sections": 13
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-water-and-stormwater-1.md",
+    "label": "Chapter 18. Sewer, water and stormwater (part 1 of 3)",
+    "name": "Sewer, water and stormwater",
+    "about": "Septic systems, sewage disposal, cross-connections, backflow devices, water service denial",
+    "part": 1,
+    "parts": 3,
+    "first": 782,
+    "last": 821,
+    "sections": 39
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-water-and-stormwater-2.md",
+    "label": "Chapter 18. Sewer, water and stormwater (part 2 of 3)",
+    "name": "Sewer, water and stormwater",
+    "about": "Land disturbance permits, erosion control, stormwater plans, illicit discharges, violations",
+    "part": 2,
+    "parts": 3,
+    "first": 822,
+    "last": 844,
+    "sections": 23
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-water-and-stormwater-3.md",
+    "label": "Chapter 18. Sewer, water and stormwater (part 3 of 3)",
+    "name": "Sewer, water and stormwater",
+    "about": "Stormwater fees, appeals board, violation penalties, existing problem locations",
+    "part": 3,
+    "parts": 3,
+    "first": 845,
+    "last": 852,
+    "sections": 8
+   },
+   {
+    "key": "19",
+    "file": "19-gas-service.md",
+    "label": "Chapter 19. Gas service",
+    "name": "Gas service",
+    "about": "Gas service providers and franchise agreements",
+    "first": 858,
+    "last": 858,
+    "sections": 1
+   },
+   {
+    "key": "20",
+    "file": "20-city-parks.md",
+    "label": "Chapter 20. City parks",
+    "name": "City parks",
+    "about": "City park rules, park licenses and permits, penalties",
+    "first": 860,
+    "last": 1033,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six hens, with a city permit, on lots with one single-family home. Hens only, and no selling eggs. Fenced enclosure required.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 10-108",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Refuse goes in the city container at the curb before 7:30 a.m. on pickup day. Bulky items go out the day before, and by 7 a.m..",
+    "sections": [
+     771,
+     767
+    ],
+    "cites": [
+     {
+      "n": 771,
+      "name": "§ 17-110",
+      "file": "17-garbage-and-refuse-collection.md"
+     },
+     {
+      "n": 767,
+      "name": "§ 17-106",
+      "file": "17-garbage-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "An owner may not let an animal run at large, meaning off the owner's property and not under a competent person's control.",
+    "sections": [
+     427,
+     426
+    ],
+    "cites": [
+     {
+      "n": 427,
+      "name": "§ 10-102",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 426,
+      "name": "§ 10-101",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous animals include ones that severely injured someone unprovoked or were trained to fight. Owners must confine them and muzzle them off property.",
+    "sections": [
+     426,
+     431
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 10-101",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 431,
+      "name": "§ 10-106",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or uncultivated plants over 12 inches tall are a public nuisance on any property in the city. Gardens and ornamental plants are excluded.",
+    "sections": [
+     521,
+     522
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 13-104",
+      "file": "13-nuisances-weeds-and-trees.md"
+     },
+     {
+      "n": 522,
+      "name": "§ 13-105",
+      "file": "13-nuisances-weeds-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Wrecked or inoperable vehicles may not be parked on streets, city lots or rights-of-way. More than five inoperable vehicles exposed to weather counts as an automobile graveyard.",
+    "sections": [
+     733,
+     526
+    ],
+    "cites": [
+     {
+      "n": 733,
+      "name": "§ 16-116",
+      "file": "16-streets-sidewalks-and-house-numbers.md"
+     },
+     {
+      "n": 526,
+      "name": "§ 13-109",
+      "file": "13-nuisances-weeds-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles, wide trucks and utility trailers may not park on streets in a way that creates a safety hazard or blocks traffic. No parking on sidewalks or in front of driveways.",
+    "sections": [
+     667,
+     655
+    ],
+    "cites": [
+     {
+      "n": 667,
+      "name": "§ 15-815",
+      "file": "15-traffic-and-parking.md"
+     },
+     {
+      "n": 655,
+      "name": "§ 15-803",
+      "file": "15-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property next to a sidewalk must keep it clean and, right after any snow or sleet, clear away the snow or ice.",
+    "sections": [
+     726
+    ],
+    "cites": [
+     {
+      "n": 726,
+      "name": "§ 16-109",
+      "file": "16-streets-sidewalks-and-house-numbers.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited, such as loud radios or horns that disturb people in homes or hospitals.",
+    "sections": [
+     448
+    ],
+    "cites": [
+     {
+      "n": 448,
+      "name": "§ 11-202",
+      "file": "11-noise-and-public-peace.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Sheds, storage buildings and house trailers need a building official's permit. Demolishing a structure over 100 square feet needs a demolition permit.",
+    "sections": [
+     525,
+     503
+    ],
+    "cites": [
+     {
+      "n": 525,
+      "name": "§ 13-108",
+      "file": "13-nuisances-weeds-and-trees.md"
+     },
+     {
+      "n": 503,
+      "name": "§ 12-801",
+      "file": "12-fire-building-and-electrical-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds, storage buildings and other detached accessory structures must meet plumbing, electrical and building rules, follow zoning, and have a building official's permit.",
+    "sections": [
+     525
+    ],
+    "cites": [
+     {
+      "n": 525,
+      "name": "§ 13-108",
+      "file": "13-nuisances-weeds-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Sale items may be shown inside the home, in a garage or carport, or in any yard, but never in the public right-of-way.",
+    "sections": [
+     405
+    ],
+    "cites": [
+     {
+      "n": 405,
+      "name": "§ 9-1509",
+      "file": "09-farmers-market-and-vendors.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Canvassers, solicitors and peddlers apply for a permit with the city recorder, with a sworn application and a $5.00 investigation fee.",
+    "sections": [
+     346,
+     348
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 9-301",
+      "file": "09-farmers-market-and-vendors.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 9-303",
+      "file": "09-farmers-market-and-vendors.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping in city parks needs the parks director's written approval. Vehicles used as sleeping quarters may not be parked on public streets or city lots.",
+    "sections": [
+     861,
+     733
+    ],
+    "cites": [
+     {
+      "n": 861,
+      "name": "§ 20-102",
+      "file": "20-city-parks.md"
+     },
+     {
+      "n": 733,
+      "name": "§ 16-116",
+      "file": "16-streets-sidewalks-and-house-numbers.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Possessing, storing, selling or giving away fireworks is unlawful in the city, except public displays under a state fire marshal permit. Parks bar them except approved community displays.",
+    "sections": [
+     259,
+     861
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 7-501",
+      "file": "07-fire-and-ambulance-rules.md"
+     },
+     {
+      "n": 861,
+      "name": "§ 20-102",
+      "file": "20-city-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco and vapor products may not be used on the grounds of city-owned or operated parks, playgrounds, greenways and public property.",
+    "sections": [
+     861
+    ],
+    "cites": [
+     {
+      "n": 861,
+      "name": "§ 20-102",
+      "file": "20-city-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The council finds some structures unfit for human occupation due to decay, fire hazard or unsanitary conditions. The city administrator acts as the public officer.",
+    "sections": [
+     532,
+     533
+    ],
+    "cites": [
+     {
+      "n": 532,
+      "name": "§ 13-201",
+      "file": "13-nuisances-weeds-and-trees.md"
+     },
+     {
+      "n": 533,
+      "name": "§ 13-202",
+      "file": "13-nuisances-weeds-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Ordinance violations are fined $50 each unless state law says otherwise. Trash rule violations can also bring a civil penalty up to $50 a day.",
+    "sections": [
+     191,
+     774
+    ],
+    "cites": [
+     {
+      "n": 191,
+      "name": "§ 3-110",
+      "file": "03-city-court.md"
+     },
+     {
+      "n": 774,
+      "name": "§ 17-113",
+      "file": "17-garbage-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In city parks, a fire may be made only in a picnic grill or similar enclosure, unless the parks director gives written permission.",
+    "sections": [
+     861
+    ],
+    "cites": [
+     {
+      "n": 861,
+      "name": "§ 20-102",
+      "file": "20-city-parks.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "curfew"
+  ],
+  "missing": [
+   "International Property Maintenance Code, 2012 edition, for property upkeep such as grass and weeds: adopted in § 13-104.",
+   "Electrical code: adopted in § 12-401.",
+   "Zoning ordinance, with districts and setbacks: sheds and trailers must conform to it under § 13-108.",
+   "FEMA flood insurance maps (FIRM) for flood areas: adopted in § 14-307."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 14,
+   "noise": 5,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 39,
+   "traffic": 62,
+   "streets-and-sidewalks": 58,
+   "building-and-permits": 95,
+   "zoning": 24,
+   "housing-and-rentals": 8,
+   "nuisances": 28,
+   "home-business": 18,
+   "business-licenses": 89,
+   "alcohol-and-tobacco": 45,
+   "fire-and-fireworks": 21,
+   "signs": 4,
+   "utilities": 93,
+   "taxes-and-fees": 51,
+   "parks-and-public-property": 25,
+   "public-offenses": 18,
+   "health": 32,
+   "emergencies": 34,
+   "enforcement": 116,
+   "government": 155
+  }
+ }
+}

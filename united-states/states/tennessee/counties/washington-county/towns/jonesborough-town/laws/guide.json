@@ -1,0 +1,455 @@
+{
+ "us-tn-jonesborough-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 124,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Administration notes, regular meeting times, cross references",
+    "first": 19,
+    "last": 24,
+    "sections": 6
+   },
+   {
+    "key": "1",
+    "file": "01-1.md",
+    "label": "Chapter 1 (part 1 of 2)",
+    "name": "",
+    "about": "Gratuities, use of information, town time and facilities, use of position",
+    "part": 1,
+    "parts": 2,
+    "first": 25,
+    "last": 40,
+    "sections": 16
+   },
+   {
+    "key": "1",
+    "file": "01-2.md",
+    "label": "Chapter 1 (part 2 of 2)",
+    "name": "",
+    "about": "Accident reporting procedures, notice to all employees",
+    "part": 2,
+    "parts": 2,
+    "first": 41,
+    "last": 54,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-flood-rules-1.md",
+    "label": "Chapter 2. Zoning and flood rules (part 1 of 8)",
+    "name": "Zoning and flood rules",
+    "about": "Off-premises beer permits, on-premises permits, catering permits",
+    "part": 1,
+    "parts": 8,
+    "first": 55,
+    "last": 72,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-flood-rules-2.md",
+    "label": "Chapter 2. Zoning and flood rules (part 2 of 8)",
+    "name": "Zoning and flood rules",
+    "about": "Wholesale beer tax, taxicab franchises, licenses, vehicle inspections",
+    "part": 2,
+    "parts": 8,
+    "first": 73,
+    "last": 91,
+    "sections": 16
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-flood-rules-3.md",
+    "label": "Chapter 2. Zoning and flood rules (part 3 of 8)",
+    "name": "Zoning and flood rules",
+    "about": "Sewer sanitary disposal, septic tanks, outdoor toilets, sewer connections",
+    "part": 3,
+    "parts": 8,
+    "first": 92,
+    "last": 100,
+    "sections": 8
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-flood-rules-4.md",
+    "label": "Chapter 2. Zoning and flood rules (part 4 of 8)",
+    "name": "Zoning and flood rules",
+    "about": "Planning commission organization under state law",
+    "part": 4,
+    "parts": 8,
+    "first": 101,
+    "last": 115,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-flood-rules-5.md",
+    "label": "Chapter 2. Zoning and flood rules (part 5 of 8)",
+    "name": "Zoning and flood rules",
+    "about": "Statutory authorization and statement of purpose",
+    "part": 5,
+    "parts": 8,
+    "first": 116,
+    "last": 122,
+    "sections": 6
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-flood-rules-6.md",
+    "label": "Chapter 2. Zoning and flood rules (part 6 of 8)",
+    "name": "Zoning and flood rules",
+    "about": "Flood and erosion hazard limits, flood protection standards",
+    "part": 6,
+    "parts": 8,
+    "first": 123,
+    "last": 123,
+    "sections": 1
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-flood-rules-7.md",
+    "label": "Chapter 2. Zoning and flood rules (part 7 of 8)",
+    "name": "Zoning and flood rules",
+    "about": "Zoning definitions, districts, nonconforming uses, parking, vision clearance",
+    "part": 7,
+    "parts": 8,
+    "first": 124,
+    "last": 124,
+    "sections": 1
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-flood-rules-8.md",
+    "label": "Chapter 2. Zoning and flood rules (part 8 of 8)",
+    "name": "Zoning and flood rules",
+    "about": "Option tables, class 3 standards, intent, applicability and requirements",
+    "part": 8,
+    "parts": 8,
+    "first": 125,
+    "last": 132,
+    "sections": 8
+   },
+   {
+    "key": "11",
+    "file": "11-1.md",
+    "label": "Chapter 11 (part 1 of 6)",
+    "name": "",
+    "about": "Landscaping bonds, occupancy holds, planting timing, landscape plans",
+    "part": 1,
+    "parts": 6,
+    "first": 133,
+    "last": 142,
+    "sections": 10
+   },
+   {
+    "key": "11",
+    "file": "11-2.md",
+    "label": "Chapter 11 (part 2 of 6)",
+    "name": "",
+    "about": "Demolition by neglect, maintenance standards, citations, enforcement hearings",
+    "part": 2,
+    "parts": 6,
+    "first": 143,
+    "last": 149,
+    "sections": 6
+   },
+   {
+    "key": "11",
+    "file": "11-3.md",
+    "label": "Chapter 11 (part 3 of 6)",
+    "name": "",
+    "about": "Special events permits, insurance, board approval, concession booths, sales tax",
+    "part": 3,
+    "parts": 6,
+    "first": 150,
+    "last": 152,
+    "sections": 3
+   },
+   {
+    "key": "11",
+    "file": "11-4.md",
+    "label": "Chapter 11 (part 4 of 6)",
+    "name": "",
+    "about": "Water and sewer applications, connections, service charges, main extensions",
+    "part": 4,
+    "parts": 6,
+    "first": 154,
+    "last": 154,
+    "sections": 1
+   },
+   {
+    "key": "11",
+    "file": "11-5.md",
+    "label": "Chapter 11 (part 5 of 6)",
+    "name": "",
+    "about": "Industrial wastewater discharge limits, pretreatment standards, local sewer limits",
+    "part": 5,
+    "parts": 6,
+    "first": 155,
+    "last": 155,
+    "sections": 1
+   },
+   {
+    "key": "11",
+    "file": "11-6.md",
+    "label": "Chapter 11 (part 6 of 6)",
+    "name": "",
+    "about": "Cable television franchise terms and rights of the town",
+    "part": 6,
+    "parts": 6,
+    "first": 156,
+    "last": 159,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage in town-provided totes must weigh 75 pounds or less and be drained of free liquids. Containers must be kept clean. Dumping in town bulk containers without the owner's permission is banned.",
+    "sections": [
+     91
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "Section",
+      "file": "02-zoning-and-flood-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may not run loose. Under two acres: up to 12 hens and no roosters. Coops need a building inspector permit. Roosters need two or more acres in an R-1 zone.",
+    "sections": [
+     59
+    ],
+    "cites": [
+     {
+      "n": 59,
+      "name": "Section",
+      "file": "02-zoning-and-flood-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dog and cat registration is voluntary: proof of vaccination and a one-time $1.00 fee. Off the owner's property, dogs must be leashed or in a vehicle.",
+    "sections": [
+     61
+    ],
+    "cites": [
+     {
+      "n": 61,
+      "name": "Section",
+      "file": "02-zoning-and-flood-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds must be cut before they pass one foot (1') tall, including the strip between your lot and the street. Some agricultural hay fields and protected natural areas are exempt.",
+    "sections": [
+     90
+    ],
+    "cites": [
+     {
+      "n": 90,
+      "name": "Section",
+      "file": "02-zoning-and-flood-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing wrecked, junked or inoperable vehicles on private property is a public nuisance unless the code permits it. Owners get a notice to remove; not removing is a misdemeanor.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "Section",
+      "file": "02-zoning-and-flood-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that disturbs the peace is unlawful. Whether it violates the rule turns on volume, time of day, nearness to homes where people sleep, duration, and whether it is commercial.",
+    "sections": [
+     111
+    ],
+    "cites": [
+     {
+      "n": 111,
+      "name": "Section",
+      "file": "02-zoning-and-flood-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open, outdoor and refuse burning is prohibited. Burning of leaves, brush or clean wood depends on exemptions. Land-clearing burns and outdoor wood furnaces need a permit, applied for 48 hours ahead.",
+    "sections": [
+     88
+    ],
+    "cites": [
+     {
+      "n": 88,
+      "name": "Section",
+      "file": "02-zoning-and-flood-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes: minors under 18 may not be on public streets or places from 10:00 p.m. to 6:00 a.m. unless accompanied by, or permitted by, a parent or guardian.",
+    "sections": [
+     110
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "Section",
+      "file": "02-zoning-and-flood-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed if incidental to the home: residents plus one outside worker, up to a third of the building (500 sq ft max), a non-lit sign up to 200 square inches, and no noise or odor.",
+    "sections": [
+     141
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "Section",
+      "file": "11-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A Board of Dwelling Standards and Review can order an owner of an unfit building to repair or vacate it, or to remove or demolish it when repair is not reasonable.",
+    "sections": [
+     94
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "Section",
+      "file": "02-zoning-and-flood-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I live in an RV or camper on my lot?",
+    "a": "Uncertified mobile homes, recreational vehicles and campers may not be placed on a lot for long or short term occupancy. Certified mobile homes have separate conditions.",
+    "sections": [
+     140
+    ],
+    "cites": [
+     {
+      "n": 140,
+      "name": "Section",
+      "file": "11-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Cases go to municipal court, which imposes fines and costs. Court costs are $50 for non-traffic violations and $25 for traffic violations. Traffic fines follow a set schedule.",
+    "sections": [
+     32
+    ],
+    "cites": [
+     {
+      "n": 32,
+      "name": "Section",
+      "file": "01-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Can I buy or sell fireworks in town?",
+    "a": "Selling, offering, stocking or giving away fireworks, firecrackers or toy cannons within town limits is unlawful.",
+    "sections": [
+     87
+    ],
+    "cites": [
+     {
+      "n": 87,
+      "name": "Chapter 4",
+      "file": "02-zoning-and-flood-rules-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "The National Fire Code, which the town adopts by reference (§ 7-201)."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "yards-and-weeds": 9,
+   "fences": 2,
+   "noise": 1,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 5,
+   "traffic": 10,
+   "streets-and-sidewalks": 7,
+   "building-and-permits": 8,
+   "zoning": 26,
+   "housing-and-rentals": 5,
+   "nuisances": 7,
+   "home-business": 1,
+   "business-licenses": 12,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 4,
+   "signs": 1,
+   "utilities": 13,
+   "taxes-and-fees": 5,
+   "parks-and-public-property": 4,
+   "public-offenses": 7,
+   "health": 6,
+   "emergencies": 7,
+   "enforcement": 7,
+   "government": 41
+  }
+ }
+}

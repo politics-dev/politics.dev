@@ -1,0 +1,563 @@
+{
+ "us-sc-union-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 527,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, county code, amendments, effective date",
+    "first": 30,
+    "last": 30,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code designation, definitions, catchlines, repealed ordinances, severability, penalties",
+    "first": 41,
+    "last": 51,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-boards.md",
+    "label": "Chapter 2. County government and boards",
+    "name": "County government and boards",
+    "about": "Marriage license fee, grievance steps, board members and duties, deferred compensation, insurance",
+    "first": 75,
+    "last": 155,
+    "sections": 79
+   },
+   {
+    "key": "4",
+    "file": "04-circuses-and-carnivals.md",
+    "label": "Chapter 4. Circuses and carnivals",
+    "name": "Circuses and carnivals",
+    "about": "Circus and carnival rules for charitable sponsors",
+    "first": 158,
+    "last": 158,
+    "sections": 1
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control.md",
+    "label": "Chapter 5. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous and exotic animals, rabies, nuisance animals, impoundment, pet sales, penalties",
+    "first": 161,
+    "last": 177,
+    "sections": 16
+   },
+   {
+    "key": "6",
+    "file": "06-airport-zoning.md",
+    "label": "Chapter 6. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Troy Shelton Field airport zones, height limits, use restrictions, noise easements, permits",
+    "first": 179,
+    "last": 198,
+    "sections": 19
+   },
+   {
+    "key": "7",
+    "file": "07-building-codes-and-permits-1.md",
+    "label": "Chapter 7. Building codes and permits (part 1 of 2)",
+    "name": "Building codes and permits",
+    "about": "Building permit fees, contractor licensing, international codes, inspections, insect screens",
+    "part": 1,
+    "parts": 2,
+    "first": 203,
+    "last": 242,
+    "sections": 39
+   },
+   {
+    "key": "7",
+    "file": "07-building-codes-and-permits-2.md",
+    "label": "Chapter 7. Building codes and permits (part 2 of 2)",
+    "name": "Building codes and permits",
+    "about": "Unsafe electrical systems, penalties, appeals, vehicle removal, property abatement",
+    "part": 2,
+    "parts": 2,
+    "first": 243,
+    "last": 281,
+    "sections": 29
+   },
+   {
+    "key": "8",
+    "file": "08-jury-and-courthouse.md",
+    "label": "Chapter 8. Jury and courthouse",
+    "name": "Jury and courthouse",
+    "about": "Jury box and jury list method, courthouse complex, courthouse security rules",
+    "first": 282,
+    "last": 283,
+    "sections": 2
+   },
+   {
+    "key": "9",
+    "file": "09-flood-damage-prevention.md",
+    "label": "Chapter 9. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Pit gravel sales, floodplain permits, flood standards, V-zones, floodways, appeals",
+    "first": 285,
+    "last": 321,
+    "sections": 35
+   },
+   {
+    "key": "11",
+    "file": "11-emergency-management.md",
+    "label": "Chapter 11. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency coordinator, emergency forces, volunteers, disaster declarations, liability",
+    "first": 323,
+    "last": 335,
+    "sections": 13
+   },
+   {
+    "key": "12",
+    "file": "12-taxes-and-purchasing-1.md",
+    "label": "Chapter 12. Taxes and purchasing (part 1 of 2)",
+    "name": "Taxes and purchasing",
+    "about": "Sales tax, tax collection, delinquent property, purchasing rules, ethics, competitive bidding",
+    "part": 1,
+    "parts": 2,
+    "first": 346,
+    "last": 375,
+    "sections": 28
+   },
+   {
+    "key": "12",
+    "file": "12-taxes-and-purchasing-2.md",
+    "label": "Chapter 12. Taxes and purchasing (part 2 of 2)",
+    "name": "Taxes and purchasing",
+    "about": "Purchasing limits, sole source buys, construction contracts, E-911 billing, hospitality taxes",
+    "part": 2,
+    "parts": 2,
+    "first": 376,
+    "last": 407,
+    "sections": 32
+   },
+   {
+    "key": "13",
+    "file": "13-fire-districts.md",
+    "label": "Chapter 13. Fire districts",
+    "name": "Fire districts",
+    "about": "Fire district property tax assessment procedure",
+    "first": 410,
+    "last": 411,
+    "sections": 2
+   },
+   {
+    "key": "14",
+    "file": "14-solid-waste-and-litter.md",
+    "label": "Chapter 14. Solid waste and litter",
+    "name": "Solid waste and litter",
+    "about": "Landfill fees, hours, refuse placement, scavenging, loose litter liability, litter control officer",
+    "first": 414,
+    "last": 432,
+    "sections": 18
+   },
+   {
+    "key": "15",
+    "file": "15-hospital-district.md",
+    "label": "Chapter 15. Hospital district",
+    "name": "Hospital district",
+    "about": "Parcel conveyance to Union Hospital District, board of trustees appointment",
+    "first": 433,
+    "last": 434,
+    "sections": 2
+   },
+   {
+    "key": "16",
+    "file": "16-fair-housing.md",
+    "label": "Chapter 16. Fair housing",
+    "name": "Fair housing",
+    "about": "Rejecting housing discrimination based on race, religion, color, sex, national origin",
+    "first": 435,
+    "last": 435,
+    "sections": 1
+   },
+   {
+    "key": "17",
+    "file": "17-crime-watch-and-prison-farm.md",
+    "label": "Chapter 17. Crime watch and prison farm",
+    "name": "Crime watch and prison farm",
+    "about": "Crime watch signs, prison farm work, home detention, county officers, park rules",
+    "first": 440,
+    "last": 449,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-county-library.md",
+    "label": "Chapter 18. County library",
+    "name": "County library",
+    "about": "Library system, state law, employees, funding, membership, board powers",
+    "first": 455,
+    "last": 462,
+    "sections": 8
+   },
+   {
+    "key": "21",
+    "file": "21-parking-and-vehicle-races.md",
+    "label": "Chapter 21. Parking and vehicle races",
+    "name": "Parking and vehicle races",
+    "about": "No-parking area declarations, handicapped parking, motor vehicle races, speed contests",
+    "first": 465,
+    "last": 467,
+    "sections": 3
+   },
+   {
+    "key": "23",
+    "file": "23-public-conduct-and-fire-rules.md",
+    "label": "Chapter 23. Public conduct and fire rules",
+    "name": "Public conduct and fire rules",
+    "about": "Disorderly conduct, alcohol and nudity on county property, alarm registration, open fires",
+    "first": 470,
+    "last": 503,
+    "sections": 33
+   },
+   {
+    "key": "25",
+    "file": "25-regional-planning-council.md",
+    "label": "Chapter 25. Regional planning council",
+    "name": "Regional planning council",
+    "about": "County membership in Catawba Regional Planning Council of Governments, 1972 agreement",
+    "first": 505,
+    "last": 505,
+    "sections": 1
+   },
+   {
+    "key": "27",
+    "file": "27-county-roads-and-road-names.md",
+    "label": "Chapter 27. County roads and road names",
+    "name": "County roads and road names",
+    "about": "Public road definition, road standards, road acceptance, abandonment, road numbering",
+    "first": 508,
+    "last": 524,
+    "sections": 17
+   },
+   {
+    "key": "29",
+    "file": "29-towing-rotation-lists.md",
+    "label": "Chapter 29. Towing rotation lists",
+    "name": "Towing rotation lists",
+    "about": "Wrecker rotation lists, vehicle equipment and insurance, towing charges, solicitation rules",
+    "first": 528,
+    "last": 534,
+    "sections": 7
+   },
+   {
+    "key": "30",
+    "file": "30-cable-television-franchise-1.md",
+    "label": "Chapter 30. Cable television franchise (part 1 of 2)",
+    "name": "Cable television franchise",
+    "about": "Cable system licenses, safety rules, nondiscrimination, service discontinuance, records",
+    "part": 1,
+    "parts": 2,
+    "first": 538,
+    "last": 578,
+    "sections": 40
+   },
+   {
+    "key": "30",
+    "file": "30-cable-television-franchise-2.md",
+    "label": "Chapter 30. Cable television franchise (part 2 of 2)",
+    "name": "Cable television franchise",
+    "about": "Franchise fees, construction and maintenance, indemnification, transfers, revocation, notices",
+    "part": 2,
+    "parts": 2,
+    "first": 579,
+    "last": 659,
+    "sections": 80
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds and plant growth over 18 inches are not allowed on any premises; noxious weeds are banned. Farm activity and cultivated flowers and gardens are excluded.",
+    "sections": [
+     215
+    ],
+    "cites": [
+     {
+      "n": 215,
+      "name": "§ 108.4",
+      "file": "07-building-codes-and-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Household garbage goes in the landfill's dumpsters, open 24 hours a day. Vehicles larger than a three-quarter-ton pickup may not use that area free of charge.",
+    "sections": [
+     416,
+     415
+    ],
+    "cites": [
+     {
+      "n": 416,
+      "name": "§ 14-23",
+      "file": "14-solid-waste-and-litter.md"
+     },
+     {
+      "n": 415,
+      "name": "§ 14-22",
+      "file": "14-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard debris only: leaves, grass, prunings from your property, must be at least 75 feet from homes, outbuildings and property lines, with no fuel added from sunset to sunrise.",
+    "sections": [
+     495,
+     491
+    ],
+    "cites": [
+     {
+      "n": 495,
+      "name": "§ 23.74",
+      "file": "23-public-conduct-and-fire-rules.md"
+     },
+     {
+      "n": 491,
+      "name": "§ 23.70",
+      "file": "23-public-conduct-and-fire-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permit needed before erecting any building, structure or addition. Projects from $1,001 to $50,000 pay $25 for the first $1,000 plus $5 per thousand. Starting work first doubles fees.",
+    "sections": [
+     204,
+     254
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 7-2",
+      "file": "07-building-codes-and-permits-1.md"
+     },
+     {
+      "n": 254,
+      "name": "(1) Building permit fees",
+      "file": "07-building-codes-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk and parts must sit inside a building or a 6-foot screening fence, in unincorporated areas. Derelict cars may not be stored on private land unless customary to its use.",
+    "sections": [
+     274,
+     276
+    ],
+    "cites": [
+     {
+      "n": 274,
+      "name": "§ 7-71",
+      "file": "07-building-codes-and-permits-2.md"
+     },
+     {
+      "n": 276,
+      "name": "§ 7-73",
+      "file": "07-building-codes-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Only inoperable, wrecked, rusted or derelict vehicles are limited: 48 hours on unincorporated public streets, 7 days on private land.",
+    "sections": [
+     276,
+     277
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 7-73",
+      "file": "07-building-codes-and-permits-2.md"
+     },
+     {
+      "n": 277,
+      "name": "§ 7-74",
+      "file": "07-building-codes-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous animals are defined by behavior or species, not by breed. Owners may not leave one unconfined; its pen needs 6-foot sides, a top, and at least 10 by 10 feet.",
+    "sections": [
+     162,
+     165
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "§ 5-1",
+      "file": "05-animal-control.md"
+     },
+     {
+      "n": 165,
+      "name": "§ 5-4",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Only in coastal high-hazard (V) flood zones: pools may be at grade or elevated if they won't obstruct, and must be structurally independent of the building.",
+    "sections": [
+     310
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "§ 9-66",
+      "file": "09-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Near the county airport, new homes in the noise zone meet sound limits or sign a noise easement. Pet barking that seriously annoys neighbors is a nuisance.",
+    "sections": [
+     196,
+     198,
+     169
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 6-53",
+      "file": "06-airport-zoning.md"
+     },
+     {
+      "n": 198,
+      "name": "§ 6-55",
+      "file": "06-airport-zoning.md"
+     },
+     {
+      "n": 169,
+      "name": "§ 5-8",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Accommodations tax definitions: rooms rented to transients in a residence count; stays of 30 continuous days or more do not. They set tax terms only.",
+    "sections": [
+     396
+    ],
+    "cites": [
+     {
+      "n": 396,
+      "name": "§ 12-203",
+      "file": "12-taxes-and-purchasing-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Electrical systems left abandoned or unsafe are a public nuisance that must be repaired, rehabilitated, demolished or removed. Covers electrical systems only.",
+    "sections": [
+     243
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 84.1.1",
+      "file": "07-building-codes-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations without a set penalty carry magistrate court maximums; each day counts as a separate offense. Burning violations carry at least a $100 fine for a first offense.",
+    "sections": [
+     51,
+     492
+    ],
+    "cites": [
+     {
+      "n": 51,
+      "name": "§ 1-10",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 492,
+      "name": "§ 23.71",
+      "file": "23-public-conduct-and-fire-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The building, residential and electrical codes that set permit and construction rules, adopted by reference (§ 7-6).",
+   "The FEMA flood insurance study and maps that set flood zones, adopted by reference (§ 9-24)."
+  ],
+  "topics": {
+   "pets-and-animals": 16,
+   "noise": 5,
+   "trash-and-burning": 32,
+   "parking-and-vehicles": 16,
+   "traffic": 3,
+   "streets-and-sidewalks": 25,
+   "building-and-permits": 65,
+   "zoning": 24,
+   "housing-and-rentals": 6,
+   "nuisances": 18,
+   "business-licenses": 104,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 4,
+   "signs": 2,
+   "utilities": 51,
+   "taxes-and-fees": 55,
+   "parks-and-public-property": 24,
+   "public-offenses": 23,
+   "health": 27,
+   "emergencies": 55,
+   "enforcement": 69,
+   "government": 182
+  }
+ }
+}

@@ -1,0 +1,665 @@
+{
+ "us-pa-cranberry-township/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 725,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-township-officers-and-boards.md",
+    "label": "Chapter 1. Township officers and boards",
+    "name": "Township officers and boards",
+    "about": "Officer bonds, budget and finance, purchases, boards, police council and force, removal appeals",
+    "first": 10,
+    "last": 57,
+    "sections": 45
+   },
+   {
+    "key": "2",
+    "file": "02-animals-and-pets.md",
+    "label": "Chapter 2. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog and cat restrictions, other animal restrictions, enforcement, violations and penalties, definitions",
+    "first": 59,
+    "last": 63,
+    "sections": 5
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-property-standards.md",
+    "label": "Chapter 5. Building and property standards",
+    "name": "Building and property standards",
+    "about": "Construction code, sidewalks and trails, junk vehicles, fences and walls, handrails, fire protection",
+    "first": 67,
+    "last": 116,
+    "sections": 43
+   },
+   {
+    "key": "6",
+    "file": "06-rifle-ranges.md",
+    "label": "Chapter 6. Rifle ranges",
+    "name": "Rifle ranges",
+    "about": "Rifle range rules, exceptions, violations and penalties",
+    "first": 117,
+    "last": 122,
+    "sections": 5
+   },
+   {
+    "key": "7",
+    "file": "07-volunteer-fire-company.md",
+    "label": "Chapter 7. Volunteer fire company",
+    "name": "Volunteer fire company",
+    "about": "Official recognition, authorized services, facilities and equipment, general restrictions, required precautions, penalties",
+    "first": 123,
+    "last": 133,
+    "sections": 11
+   },
+   {
+    "key": "8",
+    "file": "08-floodplain-management.md",
+    "label": "Chapter 8. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain administrator, permits, identified areas, elevation, floodproofing, subdivisions, recreational vehicles, variances",
+    "first": 135,
+    "last": 178,
+    "sections": 40
+   },
+   {
+    "key": "12",
+    "file": "12-transportation-impact-fees.md",
+    "label": "Chapter 12. Transportation impact fees",
+    "name": "Transportation impact fees",
+    "about": "Impact fee calculation, transportation service areas, special studies, payment method, credits, refunds",
+    "first": 179,
+    "last": 193,
+    "sections": 15
+   },
+   {
+    "key": "13",
+    "file": "13-adult-businesses-and-solicitation.md",
+    "label": "Chapter 13. Adult businesses and solicitation",
+    "name": "Adult businesses and solicitation",
+    "about": "Adult business licenses, minors ban, hours, do-not-knock rules, operational standards, penalties",
+    "first": 196,
+    "last": 231,
+    "sections": 32
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking.md",
+    "label": "Chapter 15. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Vehicle code adoption, parking limits, fire lanes, bridge parking, snow removal, penalties",
+    "first": 232,
+    "last": 246,
+    "sections": 14
+   },
+   {
+    "key": "17",
+    "file": "17-stormwater-and-public-improvements-1.md",
+    "label": "Chapter 17. Stormwater and public improvements (part 1 of 6)",
+    "name": "Stormwater and public improvements",
+    "about": "Public and private improvement rules, utility work, stop-work orders, mediation, penalties",
+    "part": 1,
+    "parts": 6,
+    "first": 249,
+    "last": 282,
+    "sections": 34
+   },
+   {
+    "key": "17",
+    "file": "17-stormwater-and-public-improvements-2.md",
+    "label": "Chapter 17. Stormwater and public improvements (part 2 of 6)",
+    "name": "Stormwater and public improvements",
+    "about": "Definitions and stormwater management standards for development",
+    "part": 2,
+    "parts": 6,
+    "first": 284,
+    "last": 286,
+    "sections": 2
+   },
+   {
+    "key": "17",
+    "file": "17-stormwater-and-public-improvements-3.md",
+    "label": "Chapter 17. Stormwater and public improvements (part 3 of 6)",
+    "name": "Stormwater and public improvements",
+    "about": "Record drawings, completion certificates, financial guarantees for improvements",
+    "part": 3,
+    "parts": 6,
+    "first": 287,
+    "last": 288,
+    "sections": 2
+   },
+   {
+    "key": "17",
+    "file": "17-stormwater-and-public-improvements-4.md",
+    "label": "Chapter 17. Stormwater and public improvements (part 4 of 6)",
+    "name": "Stormwater and public improvements",
+    "about": "Suspension and revocation of stormwater permits and approvals",
+    "part": 4,
+    "parts": 6,
+    "first": 289,
+    "last": 289,
+    "sections": 1
+   },
+   {
+    "key": "17",
+    "file": "17-stormwater-and-public-improvements-5.md",
+    "label": "Chapter 17. Stormwater and public improvements (part 5 of 6)",
+    "name": "Stormwater and public improvements",
+    "about": "Street classifications, street construction, public and private improvement standards",
+    "part": 5,
+    "parts": 6,
+    "first": 290,
+    "last": 290,
+    "sections": 1
+   },
+   {
+    "key": "17",
+    "file": "17-stormwater-and-public-improvements-6.md",
+    "label": "Chapter 17. Stormwater and public improvements (part 6 of 6)",
+    "name": "Stormwater and public improvements",
+    "about": "Pedestrian paths, driveways, parking, landscaping, grading permits, drainage",
+    "part": 6,
+    "parts": 6,
+    "first": 291,
+    "last": 319,
+    "sections": 28
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-service-1.md",
+    "label": "Chapter 18. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water meters, service lines, bills, payment rules, meter tests, turn-offs",
+    "part": 1,
+    "parts": 2,
+    "first": 322,
+    "last": 412,
+    "sections": 91
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-service-2.md",
+    "label": "Chapter 18. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Shutoffs for unpaid sewer bills, fire sprinklers, sewer connections, cesspools, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 413,
+    "last": 457,
+    "sections": 44
+   },
+   {
+    "key": "19",
+    "file": "19-industrial-wastewater-discharge.md",
+    "label": "Chapter 19. Industrial wastewater discharge",
+    "name": "Industrial wastewater discharge",
+    "about": "Prohibited discharges, local limits, discharge permits, reports, inspections, enforcement, appeals",
+    "first": 461,
+    "last": 517,
+    "sections": 56
+   },
+   {
+    "key": "20",
+    "file": "20-trash-and-recycling.md",
+    "label": "Chapter 20. Trash and recycling",
+    "name": "Trash and recycling",
+    "about": "Trash and recycling collection, bulk and construction waste, dumping, litter, penalties",
+    "first": 519,
+    "last": 548,
+    "sections": 28
+   },
+   {
+    "key": "21",
+    "file": "21-street-trees.md",
+    "label": "Chapter 21. Street trees",
+    "name": "Street trees",
+    "about": "Street tree maintenance, trimming, removal of dead trees, tree protection, penalties",
+    "first": 549,
+    "last": 556,
+    "sections": 8
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-and-land-development-1.md",
+    "label": "Chapter 22. Subdivision and land development (part 1 of 2)",
+    "name": "Subdivision and land development",
+    "about": "Plan approval, fees, improvement security, acceptance of improvements, required improvements",
+    "part": 1,
+    "parts": 2,
+    "first": 561,
+    "last": 586,
+    "sections": 24
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-and-land-development-2.md",
+    "label": "Chapter 22. Subdivision and land development (part 2 of 2)",
+    "name": "Subdivision and land development",
+    "about": "Recreation open space, lots, street names, easements, landscaping, hydrants, stormwater",
+    "part": 2,
+    "parts": 2,
+    "first": 587,
+    "last": 619,
+    "sections": 31
+   },
+   {
+    "key": "24",
+    "file": "24-local-taxes.md",
+    "label": "Chapter 24. Local taxes",
+    "name": "Local taxes",
+    "about": "Mercantile and realty transfer taxes, collection at source, tax credit claims",
+    "first": 625,
+    "last": 691,
+    "sections": 62
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-and-land-use-1.md",
+    "label": "Chapter 27. Zoning and land use (part 1 of 7)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, zoning map, general rules, word usage",
+    "part": 1,
+    "parts": 7,
+    "first": 692,
+    "last": 708,
+    "sections": 16
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-and-land-use-2.md",
+    "label": "Chapter 27. Zoning and land use (part 2 of 7)",
+    "name": "Zoning and land use",
+    "about": "Overlay districts, steep slopes, noise, glare, solar, wind, wireless facilities",
+    "part": 2,
+    "parts": 7,
+    "first": 709,
+    "last": 734,
+    "sections": 25
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-and-land-use-3.md",
+    "label": "Chapter 27. Zoning and land use (part 3 of 7)",
+    "name": "Zoning and land use",
+    "about": "Use categories, mixed residential and light industrial districts, overlay maps",
+    "part": 3,
+    "parts": 7,
+    "first": 735,
+    "last": 744,
+    "sections": 10
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-and-land-use-4.md",
+    "label": "Chapter 27. Zoning and land use (part 4 of 7)",
+    "name": "Zoning and land use",
+    "about": "Planned neighborhood, streetscape and airport hazard overlay districts",
+    "part": 4,
+    "parts": 7,
+    "first": 745,
+    "last": 748,
+    "sections": 4
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-and-land-use-5.md",
+    "label": "Chapter 27. Zoning and land use (part 5 of 7)",
+    "name": "Zoning and land use",
+    "about": "Sign rules, permits, conditional uses, vehicle repair, general requirements",
+    "part": 5,
+    "parts": 7,
+    "first": 749,
+    "last": 762,
+    "sections": 13
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-and-land-use-6.md",
+    "label": "Chapter 27. Zoning and land use (part 6 of 7)",
+    "name": "Zoning and land use",
+    "about": "Continuing care facilities, composting facilities, licensing",
+    "part": 6,
+    "parts": 7,
+    "first": 763,
+    "last": 764,
+    "sections": 2
+   },
+   {
+    "key": "27",
+    "file": "27-zoning-and-land-use-7.md",
+    "label": "Chapter 27. Zoning and land use (part 7 of 7)",
+    "name": "Zoning and land use",
+    "about": "Special exceptions, nonconforming uses, zoning hearing board, appeals, fees",
+    "part": 7,
+    "parts": 7,
+    "first": 767,
+    "last": 802,
+    "sections": 33
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential trash goes in closed carts or bags for the Township hauler, set curbside within eight feet of the curb, not blocking the street.",
+    "sections": [
+     526
+    ],
+    "cites": [
+     {
+      "n": 526,
+      "name": "§ 20-202",
+      "file": "20-trash-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off their owner's property, dogs and cats need a leash, lead, cord, chain or cage, unless hunting or in training.",
+    "sections": [
+     59
+    ],
+    "cites": [
+     {
+      "n": 59,
+      "name": "§ 2-101",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Animal noise that unreasonably disturbs others, lasting 10 minutes continuous or 30 minutes intermittent, is a nuisance. Dogs and cats may not bark to disturb others.",
+    "sections": [
+     60,
+     59
+    ],
+    "cites": [
+     {
+      "n": 60,
+      "name": "§ 2-102",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 59,
+      "name": "§ 2-101",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In a front yard setback, fences cannot exceed six feet, and solid ones are limited to three feet. Residential fences over three feet there need a permit.",
+    "sections": [
+     98,
+     101,
+     100
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "§ 5-309",
+      "file": "05-building-and-property-standards.md"
+     },
+     {
+      "n": 101,
+      "name": "§ 310.2.6",
+      "file": "05-building-and-property-standards.md"
+     },
+     {
+      "n": 100,
+      "name": "§ 310.2.3",
+      "file": "05-building-and-property-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked cars (inoperable, lacking a current inspection or registration sticker) may not be stored outside if they pose a threat, like broken glass or flat tires. Business exceptions apply.",
+    "sections": [
+     92
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "§ 5-304",
+      "file": "05-building-and-property-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Recreational fires: dry tree wood, not trash, up to 3 feet wide and 2 feet high, 25 feet from structures or property lines, none midnight to 9 a.m.",
+    "sections": [
+     131,
+     129
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 7-303",
+      "file": "07-volunteer-fire-company.md"
+     },
+     {
+      "n": 129,
+      "name": "§ 7-301",
+      "file": "07-volunteer-fire-company.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 17 may not be on streets or in public places from 10 p.m. to 6 a.m. without parent or guardian. Work, school and youth activities are excepted.",
+    "sections": [
+     120
+    ],
+    "cites": [
+     {
+      "n": 120,
+      "name": "Part 2",
+      "file": "06-rifle-ranges.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Sidewalk snow and ice must be cleared within 48 hours after snow or ice ends, and not pushed into streets.",
+    "sections": [
+     89,
+     242
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "§ 302.3.9",
+      "file": "05-building-and-property-standards.md"
+     },
+     {
+      "n": 242,
+      "name": "§ 15-307",
+      "file": "15-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Roosters may not be housed on residential properties. The shown text does not cover hens.",
+    "sections": [
+     60
+    ],
+    "cites": [
+     {
+      "n": 60,
+      "name": "§ 2-102",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Health, safety, noise and property violations: fine up to $1,000 plus costs and up to 90 days' imprisonment, each day counts as a separate offense. Parking notices: $25.",
+    "sections": [
+     20,
+     243
+    ],
+    "cites": [
+     {
+      "n": 20,
+      "name": "§ 1-111",
+      "file": "01-township-officers-and-boards.md"
+     },
+     {
+      "n": 243,
+      "name": "§ 15-308",
+      "file": "15-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A no-impact home business is a secondary use that brings no extra customer, client, patient or delivery traffic. Its remaining requirements are cut off in the shown text.",
+    "sections": [
+     702
+    ],
+    "cites": [
+     {
+      "n": 702,
+      "name": "§ 27-202",
+      "file": "27-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Bed-and-breakfast inns are owner-occupied single-family homes with no more than five guest bedrooms, offering paid lodging, long or short term.",
+    "sections": [
+     695
+    ],
+    "cites": [
+     {
+      "n": 695,
+      "name": "§ 27-202",
+      "file": "27-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Solar and wind systems need zoning approval and a building permit. Floodplain work needs a development permit.",
+    "sections": [
+     732,
+     733,
+     145
+    ],
+    "cites": [
+     {
+      "n": 732,
+      "name": "§ 27-325",
+      "file": "27-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 733,
+      "name": "§ 27-326",
+      "file": "27-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 145,
+      "name": "§ 8-304",
+      "file": "08-floodplain-management.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be possessed, set off, or launched in any Township park or recreation area. The shown rules cover parks only, not other places.",
+    "sections": [
+     246
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "Applicability; rules and regulations",
+      "file": "15-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Motor vehicles, including ATVs, may not be operated on private land without consent, or on Township property not designated for them.",
+    "sections": [
+     233
+    ],
+    "cites": [
+     {
+      "n": 233,
+      "name": "§ 15-106",
+      "file": "15-traffic-and-parking.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "grass-height",
+   "rv-parking",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Cranberry Township Zoning Map, which sets district and overlay boundaries: § 27-324.",
+   "Pennsylvania Vehicles Law, Title 75, covering traffic and parking: § 15-105.",
+   "Uniform Construction Code, the municipal building code: § 5-102.",
+   "2015 International Property Maintenance Code, covering property upkeep: § 5-201."
+  ],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 18,
+   "fences": 6,
+   "noise": 4,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 14,
+   "traffic": 14,
+   "streets-and-sidewalks": 69,
+   "building-and-permits": 123,
+   "zoning": 134,
+   "housing-and-rentals": 32,
+   "nuisances": 19,
+   "home-business": 1,
+   "business-licenses": 33,
+   "fire-and-fireworks": 17,
+   "signs": 11,
+   "utilities": 216,
+   "taxes-and-fees": 105,
+   "parks-and-public-property": 10,
+   "public-offenses": 28,
+   "health": 18,
+   "emergencies": 46,
+   "enforcement": 84,
+   "government": 110
+  }
+ }
+}

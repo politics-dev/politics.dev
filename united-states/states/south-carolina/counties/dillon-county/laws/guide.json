@@ -1,0 +1,422 @@
+{
+ "us-sc-dillon-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 314,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system used in this code",
+    "first": 5,
+    "last": 5,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, county limits, delegation of authority, supplements, general penalty",
+    "first": 18,
+    "last": 35,
+    "sections": 18
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-purchasing.md",
+    "label": "Chapter 2. County government and purchasing",
+    "name": "County government and purchasing",
+    "about": "Council officers, public hearings, minutes, appointments, purchasing and bidding, protests, board training",
+    "first": 47,
+    "last": 76,
+    "sections": 21
+   },
+   {
+    "key": "8",
+    "file": "08-animal-control.md",
+    "label": "Chapter 8. Animal control",
+    "name": "Animal control",
+    "about": "Animal control officer powers, impoundment, shelter, owner tags, livestock protection, exotic animals",
+    "first": 84,
+    "last": 95,
+    "sections": 12
+   },
+   {
+    "key": "10",
+    "file": "10-planning-board.md",
+    "label": "Chapter 10. Planning board",
+    "name": "Planning board",
+    "about": "Board creation, member terms, comprehensive plan, meeting procedures",
+    "first": 104,
+    "last": 137,
+    "sections": 31
+   },
+   {
+    "key": "12",
+    "file": "12-building-permits-and-fees.md",
+    "label": "Chapter 12. Building permits and fees",
+    "name": "Building permits and fees",
+    "about": "Permit requirements, permit fees, unfit dwellings, airport height limits, appeals",
+    "first": 148,
+    "last": 185,
+    "sections": 37
+   },
+   {
+    "key": "16",
+    "file": "16-flood-damage-prevention.md",
+    "label": "Chapter 16. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood permits, floodplain administrator, manufactured homes, coastal zones, appeals",
+    "first": 198,
+    "last": 232,
+    "sections": 35
+   },
+   {
+    "key": "18",
+    "file": "18-council-election-districts.md",
+    "label": "Chapter 18. Council election districts",
+    "name": "Council election districts",
+    "about": "Seven single-member county council districts, map on file",
+    "first": 236,
+    "last": 237,
+    "sections": 2
+   },
+   {
+    "key": "20",
+    "file": "20-emergency-911-and-road-naming.md",
+    "label": "Chapter 20. Emergency 911 and road naming",
+    "name": "Emergency 911 and road naming",
+    "about": "E 911 service fee, billing, road naming, violations, penalties",
+    "first": 243,
+    "last": 248,
+    "sections": 6
+   },
+   {
+    "key": "22",
+    "file": "22-emergency-management.md",
+    "label": "Chapter 22. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency coordinator, volunteer citizens, employee rights, civil emergencies, liability",
+    "first": 254,
+    "last": 264,
+    "sections": 11
+   },
+   {
+    "key": "24",
+    "file": "24-emergency-fire-response-fees.md",
+    "label": "Chapter 24. Emergency fire response fees",
+    "name": "Emergency fire response fees",
+    "about": "Fire response service fees, false fire alarm fees",
+    "first": 267,
+    "last": 268,
+    "sections": 2
+   },
+   {
+    "key": "26",
+    "file": "26-emergency-medical-services.md",
+    "label": "Chapter 26. Emergency medical services",
+    "name": "Emergency medical services",
+    "about": "EMS service scope, priority, fees, exempt vehicles",
+    "first": 275,
+    "last": 279,
+    "sections": 5
+   },
+   {
+    "key": "30",
+    "file": "30-public-library.md",
+    "label": "Chapter 30. Public library",
+    "name": "Public library",
+    "about": "Library board, powers, funding, property transfer, Dunbar Library",
+    "first": 285,
+    "last": 293,
+    "sections": 9
+   },
+   {
+    "key": "32",
+    "file": "32-marriage-license-fees.md",
+    "label": "Chapter 32. Marriage license fees",
+    "name": "Marriage license fees",
+    "about": "Marriage license and ceremony fees, Sunday work rules",
+    "first": 296,
+    "last": 297,
+    "sections": 2
+   },
+   {
+    "key": "34",
+    "file": "34-mobile-home-setup-and-registration.md",
+    "label": "Chapter 34. Mobile home setup and registration",
+    "name": "Mobile home setup and registration",
+    "about": "Installation standards, registration decals, moving permits, habitability, penalties",
+    "first": 304,
+    "last": 318,
+    "sections": 15
+   },
+   {
+    "key": "40",
+    "file": "40-litter-smoking-and-other-offenses.md",
+    "label": "Chapter 40. Litter, smoking and other offenses",
+    "name": "Litter, smoking and other offenses",
+    "about": "Smoking in county buildings, littering, bingo, drug paraphernalia, penalties",
+    "first": 332,
+    "last": 349,
+    "sections": 17
+   },
+   {
+    "key": "42",
+    "file": "42-alcohol-and-glass-containers.md",
+    "label": "Chapter 42. Alcohol and glass containers",
+    "name": "Alcohol and glass containers",
+    "about": "Public alcohol possession, glass containers, vendor permits, use regulations",
+    "first": 352,
+    "last": 355,
+    "sections": 4
+   },
+   {
+    "key": "44",
+    "file": "44-development-authority-and-park.md",
+    "label": "Chapter 44. Development authority and park",
+    "name": "Development authority and park",
+    "about": "Development authority, park agreements, fee in lieu of tax, revenue sharing",
+    "first": 364,
+    "last": 403,
+    "sections": 36
+   },
+   {
+    "key": "46",
+    "file": "46-roads-and-street-addresses.md",
+    "label": "Chapter 46. Roads and street addresses",
+    "name": "Roads and street addresses",
+    "about": "County road specs, road naming, address numbers, posting addresses, violations",
+    "first": 410,
+    "last": 435,
+    "sections": 26
+   },
+   {
+    "key": "48",
+    "file": "48-joint-landfill-agency.md",
+    "label": "Chapter 48. Joint landfill agency",
+    "name": "Joint landfill agency",
+    "about": "Joint landfill agency membership, enactment notice, user fees and charges",
+    "first": 439,
+    "last": 445,
+    "sections": 7
+   },
+   {
+    "key": "52",
+    "file": "52-property-tax.md",
+    "label": "Chapter 52. Property tax",
+    "name": "Property tax",
+    "about": "Tax collection, assessor, partial new-building tax, rehabilitation assessments",
+    "first": 452,
+    "last": 469,
+    "sections": 17
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In unincorporated areas, new construction or repairs to existing structures need a county building permit first. Starting without one is a misdemeanor, fined up to $200 per violation.",
+    "sections": [
+     154,
+     155
+    ],
+    "cites": [
+     {
+      "n": 154,
+      "name": "§ 12-26",
+      "file": "12-building-permits-and-fees.md"
+     },
+     {
+      "n": 155,
+      "name": "§ 12-27",
+      "file": "12-building-permits-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, disturbing or unnecessary noise is banned in unincorporated areas. Examples: car horns except as a danger signal, and radios or music that disturb neighbors.",
+    "sections": [
+     334
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "§ 40-21",
+      "file": "40-litter-smoking-and-other-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off its owner's property, a dog must be leashed, chained or under the owner's direct control, or it can be impounded after a complaint. Leash rule only.",
+    "sections": [
+     84,
+     88
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "§ 8-1",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 88,
+      "name": "§ 8-5",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous animal has a known tendency to attack people or pets without provocation, or is kept for fighting. Off its owner's property it must be muzzled and chained.",
+    "sections": [
+     84,
+     88
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "§ 8-1",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 88,
+      "name": "§ 8-5",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking or carrying a lit cigar, cigarette or pipe is banned in county-owned buildings, except those leased to others. Fine $25 to $100 per violation.",
+    "sections": [
+     332
+    ],
+    "cites": [
+     {
+      "n": 332,
+      "name": "§ 40-1",
+      "file": "40-litter-smoking-and-other-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "If a dwelling is unfit for habitation after a hearing, the county public officer may order repairs by a set date, or demolition if repair is not reasonable.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "§ 12-127",
+      "file": "12-building-permits-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In flood hazard areas, a shed or garage is an accessory structure. It should be a minimal investment, not used for living, and built to limit flood damage.",
+    "sections": [
+     208
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "§ 16-29",
+      "file": "16-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In coastal V flood zones, a pool may be below the required floor level only if at grade or elevated, not blocking floodwater, and structurally independent of the building.",
+    "sections": [
+     221
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 16-83",
+      "file": "16-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $500, up to 30 days in jail, or both. Building and technical code violations: fine up to $200, up to 30 days, or both.",
+    "sections": [
+     35
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "§ 1-10",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "trash"
+  ],
+  "missing": [
+   "The zoning ordinance of February 28, 2007, covering districts, uses and setbacks: adopted by reference (§ 44-2).",
+   "The FEMA flood insurance study and maps dated May 24, 2011, which set the flood hazard areas: adopted by reference (§ 16-22)."
+  ],
+  "topics": {
+   "pets-and-animals": 12,
+   "noise": 2,
+   "trash-and-burning": 18,
+   "traffic": 3,
+   "streets-and-sidewalks": 25,
+   "building-and-permits": 35,
+   "zoning": 44,
+   "housing-and-rentals": 21,
+   "nuisances": 10,
+   "business-licenses": 16,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 2,
+   "signs": 9,
+   "utilities": 1,
+   "taxes-and-fees": 32,
+   "parks-and-public-property": 14,
+   "public-offenses": 7,
+   "health": 17,
+   "emergencies": 56,
+   "enforcement": 32,
+   "government": 127
+  }
+ }
+}

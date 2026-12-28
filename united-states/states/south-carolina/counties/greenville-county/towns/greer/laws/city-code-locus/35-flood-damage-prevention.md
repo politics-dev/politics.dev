@@ -1,0 +1,939 @@
+---
+code: us-sc-greer/code
+place: us-sc-greer
+chapter: "Chapter 35. Flood damage prevention"
+sections: "499-535"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_180d418015dc9e141f9d191e"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 35. Flood damage prevention
+
+[United States](../../../../../../../../README.md) › [South Carolina](../../../../../../README.md) › [Greenville County, SC](../../../../README.md) › [Greer, SC](../../README.md) › [All chapters](README.md) › **Chapter 35. Flood damage prevention**
+
+Floodplain permits, administrator duties, construction standards, appeals
+
+36 sections. The law starts [below the list](#499): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 35-1 Statutory authorization](#499) | State law authorizes the council to adopt this flood damage prevention chapter. |
+| [§ 35-2 Findings of fact](#500) | Findings that flooding in special hazard areas causes loss of life and property and that obstructions raise flood heights. |
+| [§ 35-3 Statement of purpose and objectives](#501) | The flood chapter protects life and property by requiring flood-proofing and restricting dangerous floodplain uses. |
+| [§ 35-4 Lands to which this chapter applies](#502) | Covers flood hazard areas on FEMA's May 4, 2021 flood insurance study, plus unincorporated areas annexed later. |
+| [§ 35-5 Establishment of development permit](#503) | A development permit is required before any development begins in a flood hazard area. |
+| [§ 35-6 Compliance](#504) | Structures and land must fully comply with this flood chapter before they are built, extended or altered. |
+| [§ 35-7 Interpretation](#505) | The flood chapter's rules are minimums, read in favor of the council, and the stricter rule prevails when ordinances conflict. |
+| [§ 35-8 Partial invalidity and severability](#506) | If any part of the flood chapter is struck down, the rest of the chapter stays in force. |
+| [§ 35-9 Warning and disclaimer of liability](#507) | The flood chapter does not guarantee protection from floods and does not make the city liable for flood damage. |
+| [§ 35-10 Penalties for violation](#508) | Flood rule violations are misdemeanors, fined up to $500 or 30 days jailed, with each day a separate offense. |
+| [§ 35-11 Definitions](#509) | Defines accessory structure, flood-resistant material and start of construction for the flood chapter. |
+| [§ 35-31 Designation of local floodplain administrator](#510) | The building official, city engineer or their designee serves as the local floodplain administrator. |
+| [§ 35-32 Adoption of letter of map revision (LOMR)](#511) | The floodplain administrator must adopt all letters of map revision issued for the flood hazard areas. |
+| [§ 35-33 Development permit and certification requirements](#512) | Flood development permit applications must include scaled plans showing elevations, structures, fill, storage and drainage. |
+| [§ 35-34 Duties and responsibilities of the local floodplain administrator](#513) | The floodplain administrator reviews permits and checks federal and state approvals, and assesses damage at 50 percent of market value. |
+| [(18) Substantial improvement determinations](#514) | Improvements costing 50 percent of market value count as substantial, with costs added up over five years. |
+| [§ 35-35 Administrative procedures](#515) | The floodplain administrator may inspect work in progress and enter any premises at a reasonable hour with proper credentials. |
+| [§ 35-51 General standards](#516) | Development in the floodplain is barred where alternative sites exist, and new structures must be anchored against flotation and collapse. |
+| [§ 35-52 Specific standards](#517) | Homes in flood zones must have the lowest floor three feet above base flood elevation, and no basements. |
+| [(8) Accessory structures](#518) | Detached garages and accessory buildings over $3,000 in a flood zone must be floodproofed or elevated. |
+| [(9) Swimming pool utility equipment rooms](#519) | Pool equipment rooms in a flood zone may sit below base flood elevation if equipment requires, with anchored utilities. |
+| [(10) Elevators](#520) | Elevators in flood zones need a float switch or equal safety system, and below-flood equipment must use flood-resistant materials. |
+| [§ 35-53 Standards for streams without established base flood elevations and/or floodways](#521) | Where no flood elevation exists, subdivisions of 50 lots or five acres, whichever is less, need engineering analysis. |
+| [§ 35-54 Standards for streams with established base flood elevations but without floodways](#522) | Fill or building along a stream without floodway needs an engineer proving flood levels rise no more than one foot. |
+| [§ 35-55 Standards for areas of shallow flooding (AO zones)](#523) | In shallow-flood AO zones, homes must rise to the mapped depth, or three feet above grade if none is shown. |
+| [§ 35-71 Establishment of appeal board](#524) | The board of appeals hears and decides requests for variances from the flood chapter. |
+| [§ 35-72 Right to appeal](#525) | Anyone aggrieved by an appeals board decision, or any taxpayer, may appeal it to court. |
+| [§ 35-73 Historic structures](#526) | Flood variances may be granted to repair historic buildings if they keep their designation. |
+| [§ 35-74 Functionally dependent uses](#527) | Flood variances may cover a functionally dependent use when no reasonable alternative exists and it is protected. |
+| [§ 35-75 Agricultural structures](#528) | Farm buildings may get flood variances to be wet-floodproofed under FEMA Technical Bulletin 7-93 if used only for agriculture. |
+| [§ 35-76 Considerations](#529) | The appeals board weighs whether materials could be swept away, risks to life and property, and access for emergency vehicles. |
+| [§ 35-77 Findings](#530) | Variance findings must be in writing with the application, and state natural resources comments must go in the permit file. |
+| [§ 35-78 Floodways](#531) | No floodway variance may raise flood levels unless a CLOMR is obtained; a full-cost bond is required. |
+| [§ 35-79 Conditions](#532) | The appeals board may attach conditions to variances, which must be the minimum needed and cannot violate other laws. |
+| [§ 35-91 Effect on rights and liabilities under the existing regulations](#534) | Re-enacts the December 14, 2010 flood ordinance without a break, keeps accrued rights, and repeals the old version's other parts. |
+| [§ 35-92 Effect upon outstanding building permits](#535) | Building permits issued before this chapter stand, unless work has not started within 60 days after passage. |
+
+<!-- section us-sc-greer/code/499 -->
+<a name="499"></a>
+
+## Sec. 35-1. Statutory authorization.
+
+<sub>[us-sc-greer/code/499](#499)</sub>
+
+The legislature of the state has in S.C. Code 1976, tit. 5, chs. 7, 23, and 25 (arts. 5 and 7) and tit. 6, ch. 7, and amendments thereto, delegated the responsibility to local governmental units to adopt regulations designed to promote the public health, safety, and general welfare of its citizenry. Therefore, the city council does ordain the provisions in this chapter.
+
+(Code 2007, § 35-1; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/500 -->
+<a name="500"></a>
+
+## Sec. 35-2. Findings of fact.
+
+<sub>[us-sc-greer/code/500](#500)</sub>
+
+(a) The special flood hazard areas of the city are subject to periodic inundation which results in loss of life, property, health and safety hazards, disruption of commerce and governmental services, extraordinary public expenditures of flood protection and relief, and impairment of the tax base, all of which adversely affect the public health, safety, and general welfare.
+
+(b) Furthermore, these flood losses are caused by the cumulative effect of obstructions in floodplains causing increases in flood heights and velocities, and by the occupancy in flood hazard areas by uses vulnerable to floods or hazardous to other lands which are inadequately elevated, floodproofed, or otherwise unprotected from flood damages.
+
+(Code 2007, § 35-2; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/501 -->
+<a name="501"></a>
+
+## Sec. 35-3. Statement of purpose and objectives.
+
+<sub>[us-sc-greer/code/501](#501)</sub>
+
+(a) It is the purpose of this chapter to protect human life and health, minimize property damage, and encourage appropriate construction practices to minimize public and private losses due to flood conditions by requiring that uses vulnerable to floods, including facilities which serve such uses, be protected against flood damage at the time of initial construction. Uses of the floodplain which are dangerous to health, safety, and property due to water or erosion hazards, or which increase flood heights, velocities, or erosion are restricted or prohibited. These provisions attempt to control the alteration of natural floodplains, stream channels, and natural protective barriers which are involved in the accommodation of floodwaters, and control filling, grading, dredging and other development which may increase flood damage or erosion. Additionally, this chapter prevents or regulates the construction of flood barriers which will unnaturally divert floodwaters or which may increase flood hazards to other lands.
+
+(b) The objectives of this chapter are to protect human life and health, to help maintain a stable tax base by providing for the sound use and development of floodprone areas in such a manner as to minimize flood blight areas, and to ensure that potential home buyers are notified that property is in a flood area. The provisions of this chapter are intended to minimize damage to public facilities and utilities, such as water and gas mains, electric, telephone, and sewer lines, streets and bridges located in the floodplain, and prolonged business interruptions. Also, an important floodplain management objective of this chapter is to minimize expenditure of public money for costly flood control projects and rescue and relief efforts associated with flooding.
+(c) Floodplains are an important asset to the community. They perform vital natural functions such as temporary storage of floodwaters, moderation of peak flood flows, maintenance of water quality, groundwater recharge, prevention of erosion, habitat for diverse natural wildlife populations, recreational opportunities, and aesthetic quality. These functions are best served if floodplains are kept in their natural state. Wherever possible, the natural characteristics of floodplains and their associated wetlands and water bodies should be preserved and enhanced. Decisions to alter floodplains, especially floodways and stream channels, should be the result of careful planning processes that evaluate resource conditions and human needs.
+
+(Code 2007, § 35-3; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/502 -->
+<a name="502"></a>
+
+## Sec. 35-4. Lands to which this chapter applies.
+
+<sub>[us-sc-greer/code/502](#502)</sub>
+
+This chapter shall apply to all areas of special flood hazard within the jurisdiction of the city as identified by the Federal Emergency Management Agency in its City of Greer, Greenville County and Spartanburg County Flood Insurance Study, dated May 4, 2021, with accompanying maps and other supporting data, that are hereby adopted by reference and declared to be a part of this chapter. Upon annexation, any special flood hazard areas identified by the Federal Emergency Management Agency in its flood insurance study for the unincorporated areas of Greenville County and Spartanburg County, with accompanying map and other data, are adopted by reference and declared part of this chapter.
+
+(Code 2007, § 35-4; Ord. No. 18-2014, 7-22-2014; Ord. No. 8-2021, 2-23-2021)
+
+<!-- section us-sc-greer/code/503 -->
+<a name="503"></a>
+
+## Sec. 35-5. Establishment of development permit.
+
+<sub>[us-sc-greer/code/503](#503)</sub>
+
+A development permit shall be required in conformance with the provisions of this chapter prior to the commencement of any development activities.
+
+(Code 2007, § 35-5; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/504 -->
+<a name="504"></a>
+
+## Sec. 35-6. Compliance.
+
+<sub>[us-sc-greer/code/504](#504)</sub>
+
+No structure or land shall hereafter be located, extended, converted, or structurally altered without full compliance with the terms of this chapter and other applicable regulations.
+
+(Code 2007, § 35-6; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/505 -->
+<a name="505"></a>
+
+## Sec. 35-7. Interpretation.
+
+<sub>[us-sc-greer/code/505](#505)</sub>
+
+In the interpretation and application of this chapter, all provisions shall be:
+
+(1) Considered as minimum requirements;
+
+(2) Liberally construed in favor of the city council; and
+
+(3) Deemed neither to limit nor repeal any other powers granted under state law.
+
+This chapter is not intended to repeal, abrogate, or impair any existing easements, covenants, or deed restrictions. However, where this chapter and another ordinance conflict or overlap, whichever imposes the more stringent restrictions shall prevail.
+
+(Code 2007, § 35-7; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/506 -->
+<a name="506"></a>
+
+## Sec. 35-8. Partial invalidity and severability.
+
+<sub>[us-sc-greer/code/506](#506)</sub>
+
+If any part of this chapter is declared invalid, the remainder of the chapter shall not be affected and shall remain in force.
+
+(Code 2007, § 35-8; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/507 -->
+<a name="507"></a>
+
+## Sec. 35-9. Warning and disclaimer of liability.
+
+<sub>[us-sc-greer/code/507](#507)</sub>
+
+The degree of flood protection required by this chapter is considered reasonable for regulatory purposes and is based on scientific and engineering consideration. Larger floods can and will occur on rare occasions. Flood heights may be increased by man-made or natural causes. This chapter does not imply that land outside the areas of special flood hazard or uses permitted within such areas will be free from flooding or flood damages. This chapter shall not create liability on the part of the city or by any officer or employee thereof for any flood damages that result from reliance on this chapter or any administrative decision lawfully made hereunder.
+
+(Code 2007, § 35-9; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/508 -->
+<a name="508"></a>
+
+## Sec. 35-10. Penalties for violation.
+
+<sub>[us-sc-greer/code/508](#508)</sub>
+
+Violation of the provisions of this chapter or failure to comply with any of its requirements, including violation of conditions and safeguards established in connection with grants of variance or special exceptions, shall constitute a misdemeanor. Any person who violates this chapter or fails to comply with any of its requirements shall, upon conviction thereof, be fined not more than $500.00 or imprisoned for not more than 30 days, or both. Each day the violation continues shall be considered a separate offense. Nothing herein contained shall prevent the city from taking such other lawful action as is necessary to prevent or remedy any violation.
+
+(Code 2007, § 35-10; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/509 -->
+<a name="509"></a>
+
+## Sec. 35-11. Definitions.
+
+<sub>[us-sc-greer/code/509](#509)</sub>
+
+The following words, terms and phrases, when used in this chapter, shall have the meanings ascribed to them in this section, except where the context clearly indicates a different meaning:
+
+*Accessory structure (appurtenant structure)* means structures that are located on the same parcel of property as the principal structure and the use of which is incidental to the use of the principal structure. Accessory structures should constitute a minimal investment, may not be used for human habitation, and be designed to have minimal flood damage potential. Garages, carports and storage sheds are common urban accessory structures. Pole barns, hay sheds and the like qualify as accessory structures on farms, and may or may not be located on the same parcel as the farm dwelling or shop building.
+
+*Addition (to an existing building)* means an extension or increase in the floor area or height of a building or structure. Additions to existing buildings shall comply with the requirements for new construction regardless as to whether the addition is a substantial improvement or not. Where a firewall or load-bearing wall is provided between the addition and the existing building, the addition shall be considered a separate building and must comply with the standards for new construction.
+*Agricultural structure* means a structure used solely for agricultural purposes in which the use is exclusively in connection with the production, harvesting, storage, drying, or raising of agricultural commodities, including the raising of livestock. Agricultural structures are not exempt from the provisions of this chapter.
+
+*Appeal* means a request for a review of the local floodplain administrator's interpretation of any provision of this chapter.
+
+*Area of shallow flooding* means a designated AO zone on a community's flood insurance rate map (FIRM) with base flood depths of one to three feet where a clearly defined channel does not exist, where the path of flooding is unpredictable and indeterminate, and where velocity flow may be evident.
+
+*Area of special flood hazard* means the land in the floodplain within a community subject to a one percent or greater chance of being equaled or exceeded in any given year.
+
+*Base flood* means the flood having a one percent chance of being equaled or exceeded in any given year.
+
+*Basement* means any enclosed area of a building that is below grade on all sides.
+
+*Critical development* means development that is critical to the community's public health and safety, is essential to the orderly functioning of a community, store or produce highly volatile, toxic or water-reactive materials, or house occupants that may be insufficiently mobile to avoid loss of life or injury. Examples of critical development include jails, hospitals, schools, fire stations, nursing homes, wastewater treatment facilities, water plants, and gas/oil/propane storage facilities.
+
+*Development* means any man-made change to improved or unimproved real estate, including, but not limited to, buildings or other structures, mining, dredging, filling, grading, paving, excavation or drilling operations, or storage of equipment or materials.
+
+*Elevated building* means a non-basement building built to have the lowest floor elevated above the ground level by means of fill, solid foundation perimeter walls, pilings, columns, piers, or shear walls parallel to the flow of water.
+
+*Executive Order 11988 (Floodplain Management)* means the order issued by President Carter in 1977. This order requires that no federally assisted activities be conducted in or have the potential to affect identified special flood hazard areas, unless there is no practicable alternative.
+
+*Existing construction* means, for the purposes of determining rates, structures for which the start of construction commenced before September 28, 1979.
+
+*Existing manufactured home park or subdivision* means a manufactured home park or subdivision for which the construction of facilities for servicing the lots on which the manufactured homes are to be affixed (including, at a minimum, the installation of utilities, the construction of streets, and either final site grading or the pouring of concrete pads) is completed before September 28, 1979.
+
+*Expansion to an existing manufactured home park or subdivision* means the preparation of additional sites by the construction of facilities for servicing the lots on which the manufactured homes are to be affixed (including the installation of utilities, the construction of streets, and either final site grading or the pouring of concrete slabs).
+*Flood* means a general and temporary condition of partial or complete inundation of normally dry land areas from the overflow of inland or tidal waters, or the unusual and rapid accumulation of runoff of surface waters from any source.
+
+*Flood hazard boundary map (FHBM)* means an official map of a community, issued by the Federal Emergency Management Agency, where the boundaries of the areas of special flood hazard have been defined as Zone A.
+
+*Flood insurance rate map (FIRM)* means an official map of a community, on which the Federal Emergency Management Agency has delineated both the areas of special flood hazard and the risk premium zones applicable to the community.
+
+*Flood insurance study* means the official report provided by the Federal Emergency Management Agency. The report contains flood profiles, as well as the flood boundary floodway map and the water surface elevation of the base flood.
+
+*Flood-resistant material* means any building material capable of withstanding direct and prolonged contact (minimum 72 hours) with floodwaters without sustaining damage that requires more than low-cost cosmetic repair. Any material that is water soluble or is not resistant to alkali or acid in water, including normal adhesives for above-grade use, is not flood resistant. Pressure-treated lumber or naturally decay-resistant lumbers are acceptable flooring materials. Sheet-type flooring coverings that restrict evaporation from below and materials that are impervious but dimensionally unstable are not acceptable. Materials that absorb or retain water excessively after submergence are not flood resistant. Please refer to Technical Bulletin 2 Flood Damage-Resistant Materials Requirements, dated August 2008 and available from the Federal Emergency Management Agency. Class 4 and 5 materials, referenced therein, are acceptable flood-resistant materials.
+
+*Floodway* means the channel of a river or other watercourse and the adjacent land areas that must be reserved in order to discharge the base flood without cumulatively increasing the water surface elevation more than one foot.
+
+*Freeboard* means a factor of safety usually expressed in feet above a flood level for purposes of floodplain management. Freeboard tends to compensate for the many unknown factors that could contribute to flood heights greater than the height calculated for a selected size flood and floodway conditions, such as wave action, bridge openings, and the hydrological effect of urbanization of the watershed.
+
+*Functionally dependent facility* means a facility which cannot be used for its intended purpose unless it is located or carried out in close proximity to water, such as a docking or port facility necessary for the loading and unloading of cargo or passengers, shipbuilding, ship repair, or seafood processing facilities. The term "functionally dependent facility" does not include long-term storage, manufacture, sales, or service facilities.
+
+*Highest adjacent grade* means the highest natural elevation of the ground surface, prior to construction, next to the proposed walls of the structure.
+*Historic structure* means any structure that is:
+
+(1) Listed individually in the National Register of Historic Places (a listing maintained by the U.S. Department of the Interior (DOI)) or preliminarily determined by the Secretary of the Interior as meeting the requirements for individual listing on the National Register;
+
+(2) Certified or preliminarily determined by the Secretary of the Interior as contributing to the historical significance of a registered historic district or a district preliminarily determined by the Secretary of the Interior to qualify as a registered historic district;
+
+(3) Individually listed on a state inventory of historic places;
+
+(4) Individually listed on a local inventory of historic places in communities with historic preservation programs that have been certified:
+
+a. By an approved state program as determined by the Secretary of the Interior or
+
+b. Directly by the Secretary of the Interior in states without approved programs.
+
+Some structures or districts listed on the state or local inventories may not be "historic" as cited above, but have been included on the inventories because it was believed that the structures or districts have the potential for meeting the "historic" structure criteria of the DOI. In order for these structures to meet NFIP historic structure criteria, it must be demonstrated and evidenced that the state department of archives and history has individually determined that the structure or district meets DOI historic structure criteria.
+
+*Increased cost of compliance (ICC)* applies to all new and renewed flood insurance policies effective on and after June 1, 1997. The NFIP shall enable the purchase of insurance to cover the cost of compliance with land use and control measures established under section 1361. It provides coverage for the payment of a claim to help pay for the cost to comply with state or community floodplain management laws or ordinances after a flood event in which a building has been declared substantially or repetitively damaged.
+
+*Limited storage* means an area used for storage and intended to be limited to incidental items that can withstand exposure to the elements and have low flood damage potential. Such an area must be of flood-resistant or breakaway material, void of utilities except for essential lighting and cannot be temperature controlled. If the area is located below the base flood elevation in an A, AE or A1-A30 zone it must meet the requirements of section 35-51(4).
+
+*Lowest adjacent grade (LAG)* means an elevation of the lowest ground surface that touches any of the exterior walls of a building or proposed building walls.
+
+*Lowest floor* means the lowest floor of the lowest enclosed area. Any unfinished or flood-resistant enclosure, usable solely for parking of vehicles, building access, or storage in an area other than a basement area is not considered a building’s lowest floor, provided that such an enclosure is not built so as to render the structure in violation of other provisions of this chapter.
+
+*Manufactured home* means a structure, transportable in one or more sections, which is built on a permanent chassis and designed to be used with or without a permanent foundation when connected to the required utilities. The term "manufactured home" does not include a recreational vehicle.
+*Manufactured home park or subdivision* means a parcel (or contiguous parcels) of land divided into two or more manufactured home lots for rent or sale.
+
+*Mean sea level* means the National Geodetic Vertical Datum (NGVD) of 1929, North American Vertical Datum (NAVD) of 1988, or other datum, to which the base flood elevations shown on a community’s flood insurance rate maps (FIRMs) are shown.
+
+*National Geodetic Vertical Datum (NGVD) of 1929* means, as corrected in 1929, elevation reference points set by National Geodetic Survey based on mean sea level.
+
+*New construction* means a structure for which the start of construction commenced after September 28, 1979. The term "new construction" also includes any subsequent improvements to such structure.
+
+*New manufactured home park or subdivision* means a manufactured home park or subdivision for which the construction of facilities for servicing the lots on which the manufactured homes are to be affixed (including, at a minimum, the installation of utilities, the construction of streets, and either final site grading or the pouring of concrete slabs) is completed on or before September 28, 1979.
+
+*North American Vertical Datum (NAVD) of 1988* means vertical control, as corrected in 1988, used as the reference datum on flood insurance rate maps.
+
+*Recreational vehicle* means a vehicle which is:
+
+(1) Built on a single chassis;
+
+(2) 400 square feet or less when measured at the largest horizontal projection;
+
+(3) Designed to be self-propelled or permanently towable by a light-duty truck; and
+
+(4) Designed primarily not for use as a permanent dwelling, but as temporary living quarters for recreational, camping, travel, or seasonal use.
+
+*Repetitive loss* means a building covered by a contract for flood insurance that has incurred flood-related damages on two occasions during a ten-year period ending on the date of the event for which a second claim is made, in which the cost of repairing the flood damage, on the average, equaled or exceeded 25 percent of the market value of the building at the time of each such flood event.
+
+*Section 1316 of the National Flood Insurance Act of 1968* provides that no new flood insurance shall be provided for any property found by the Federal Emergency Management Agency to have been declared by a state or local authority to be in violation of state or local ordinances.
+
+*Start of construction* means the date the building permit was issued, provided the actual start of construction, repair, reconstruction, rehabilitation, addition, or improvement was within 180 days of the permit date. The term "actual start" means the first placement of permanent construction of a structure (including a manufactured home) on a site, such as the pouring of slabs or footings, installation of piles, construction of columns, or any work beyond the stage of excavation or the placement of a manufactured home on a foundation. Permanent construction does not include land preparation, such as clearing, grading, and filling; nor does it include the installation of streets and/or walkways; nor does it include excavation for footings, piers or foundations, or the erection of temporary forms; nor does it include the installation on the property of accessory buildings, such as garages or sheds not occupied as
+dwelling units or not part of the main structure. For a substantial improvement, the actual start of construction means the first alteration of any wall, ceiling, floor, or other structural part of the building, whether or not that alteration affects the external dimensions of the building.
+
+*Structure* means a walled and roofed building, a manufactured home, including a gas or liquid storage tank that is principally above ground.
+
+*Substantial damage* means damage of any origin sustained by a structure whereby the cost of restoring the structure to its before-damaged condition would equal or exceed 50 percent of the market value of the structure before the damage occurred. Such repairs may be undertaken successively and their costs counted cumulatively. See *Substantial improvement*.
+
+*Substantial improvement* means any repair, reconstruction, rehabilitation, addition, or other improvement of a structure, the cost of which equals or exceeds 50 percent of the market value of the structure before the start of construction of the improvement. The term "substantial improvement" includes structures that have incurred substantial damage, regardless of the actual repair work performed. The term "substantial improvement" does not, however, include either:
+
+(1) Project of improvement to a structure to correct existing violations of state or local health, sanitary, or safety code specifications which have been identified by the local code enforcement official and which are the minimum necessary to ensure safe living conditions (does not include Americans with Disabilities Act compliance standards);
+
+(2) Alteration of a historic structure, provided that the alteration will not preclude the structure's continued designation as a historic structure.
+
+Permits shall be cumulative for a period of five years. If the improvement project is conducted in phases, the total of all costs associated with each phase, beginning with the issuance of the first permit, shall be utilized to determine whether substantial improvement will occur.
+
+*Substantially improved existing manufactured home park or subdivision* means where the repair, reconstruction, rehabilitation or improvement of the streets, utilities and pads equals or exceeds 50 percent of the value of the streets, utilities and pads before the repair, reconstruction, or improvement commenced.
+
+*Variance* means a grant of relief from a term or terms of this chapter.
+
+*Violation* means the failure of a structure or other development to be fully compliant with these regulations.
+
+(Code 2007, § 35-11; Ord. No. 18-2014, 7-22-2014; Ord. No. 33-2017, 11-28-2017)
+
+Secs. 35-12—35-30. Reserved.
+
+<!-- section us-sc-greer/code/510 -->
+<a name="510"></a>
+
+## Sec. 35-31. Designation of local floodplain administrator.
+
+<sub>[us-sc-greer/code/510](#510)</sub>
+
+The building official, city engineer or his/her designee is hereby appointed as the local floodplain administrator to administer and implement the provisions of this chapter.
+
+(Code 2007, § 35-31; Ord. No. 18-2014, 7-22-2014; Ord. No. 33-2017, 11-28-2017)
+
+<!-- section us-sc-greer/code/511 -->
+<a name="511"></a>
+
+## Sec. 35-32. Adoption of letter of map revision (LOMR).
+
+<sub>[us-sc-greer/code/511](#511)</sub>
+
+The local floodplain administrator shall adopt all LOMRs that are issued in the areas identified in section 35-3.
+
+(Code 2007, § 35-32; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/512 -->
+<a name="512"></a>
+
+## Sec. 35-33. Development permit and certification requirements.
+
+<sub>[us-sc-greer/code/512](#512)</sub>
+
+(a) *Development permit.* Application for a development permit shall be made to the local floodplain administrator on forms furnished by him prior to any development activities. The development permit may include, but not be limited to, plans in duplicate drawn to scale showing: the nature, location, dimensions, and elevations of the area in question; existing or proposed structures; and the location of fill materials, storage areas, and drainage facilities. Specifically, the following information is required:
+
+(1) A plot plan that shows the 100-year floodplain contour or a statement that the entire lot is within the floodplain must be provided by the development permit applicant when the lot is within or appears to be within the floodplain as mapped by the Federal Emergency Management Agency or the floodplain identified pursuant to either the duties and responsibilities of the local floodplain administrator of section 35-34 or the standards for subdivision proposals and other proposed new development of section 35-52 and the standards for streams without estimated base flood elevations and/or floodways of section 35-53 the plot plan must be prepared by or under the direct supervision of a registered land surveyor or professional engineer and certified by it. The plot plan must show the floodway, if any, as identified by the Federal Emergency Management Agency or the floodway identified pursuant to either the duties or responsibilities of the local floodplain administrator of section 35-34 or the standards for subdivision proposals and other proposed new development of section 35-52 and the standards for streams without estimated base flood elevations and/or floodways of section 35-53.
+
+(2) Where base flood elevation data is provided as set forth in section 35-2, or the duties and responsibilities of the local floodplain administrator of section 35-34, the application for a development permit within the flood hazard area shall show:
+
+a. The elevation (in relation to mean sea level) of the lowest floor of all new and substantially improved structures; and
+
+b. If the structure will be floodproofed in accordance with the nonresidential construction requirements of section 35-52(2), the elevation (in relation to mean sea level) to which the structure will be floodproofed.
+
+(3) If no base flood elevation data is provided as set forth in section 35-1, or the duties and responsibilities of the local floodplain administrator of section 35-34, then the provisions in the standards for streams without estimated base flood elevations and/or floodways of section 35-53 must be met.
+
+(4) Alteration of watercourse. Where any watercourse will be altered or relocated as a result of proposed development, the application for a development permit shall include: a description of the extent of watercourse alteration or relocation; an engineering report on the effects of the
+proposed project on the flood-carrying capacity of the watercourse and the effects to properties located both upstream and downstream; and a map showing the location of the proposed watercourse alteration or relocation.
+
+(b) Certifications.
+
+(1) Floodproofing certification. When a structure is floodproofed, the applicant shall provide certification from a registered professional engineer or architect that the nonresidential floodproofed structure meets the floodproofing criteria in the nonresidential construction requirements of section 35-55(2)(b).
+
+(2) Certification during construction. A lowest floor elevation or floodproofing certification is required after the lowest floor is completed. As soon as possible after completion of the lowest floor and before any further vertical construction commences, or floodproofing by whatever construction means, whichever is applicable, it shall be the duty of the permit holder to submit to the local floodplain administrator a certification of the elevation of the lowest floor, or floodproofed elevation, whichever is applicable, as built, in relation to mean sea level. Said certification shall be prepared by or under the direct supervision of a registered land surveyor or professional engineer and certified by it. Any work done prior to submission of the certification shall be at the permit holder’s risk. The local floodplain administrator shall review the floor elevation survey data submitted. The permit holder immediately and prior to further progressive work being permitted to proceed shall correct deficiencies detected by such review. Failure to submit the survey or failure to make said corrections required hereby shall be cause to issue a stop work order for the project.
+
+(3) As-built certification. Upon completion of the development, a registered professional engineer, land surveyor or architect, in accordance with state law, shall certify according to the requirements of this subsection and subsections (b)(1) and (2) of this section that the development is built in accordance with the submitted plans and previous pre-development certifications.
+
+(Code 2007, § 35-33; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/513 -->
+<a name="513"></a>
+
+## Sec. 35-34. Duties and responsibilities of the local floodplain administrator.
+
+<sub>[us-sc-greer/code/513](#513)</sub>
+
+The duties and responsibilities of the local floodplain administrator shall include, but not be limited to:
+
+(1) Permit review. Review all development permits to ensure that the requirements of this chapter have been satisfied.
+
+(2) Requirement of federal and/or state permits. Review proposed development to ensure that all necessary permits have been received from those governmental agencies from which approval is required by Federal or State law, including section 404 of the Federal Water Pollution Control Act Amendments of 1972, 33 USC 1334.
+
+(3) Watercourse alterations.
+
+a. Notify adjacent communities and the state department of natural resources, land resources and conservation districts division, state coordinator for the National Flood Insurance Program, prior to any alteration or relocation of a watercourse, and submit evidence of such notification to the Federal Emergency Management Agency.
+b. In addition to the notifications required per subsection (3)(a) of this section, written reports of maintenance records must be maintained to show that maintenance has been provided within the altered or relocated portion of said watercourse so that the flood-carrying capacity is not diminished. This maintenance must consist of a comprehensive program of periodic inspections, and routine channel clearing and dredging, or other related functions. The assurance shall consist of a description of maintenance activities, frequency of performance, and the local official responsible for maintenance performance. Records shall be kept on file for FEMA inspection.
+
+c. If the proposed project will impact the configuration of the watercourse, floodway, or base flood elevation for which a detailed flood insurance study has been developed, the applicant shall apply for and must receive approval for a conditional letter of map revision with the Federal Emergency Management Agency prior to the start of actual construction.
+
+d. Within 60 days of completion of an alteration of a watercourse, referenced in the certification requirements of section 35-33(b)(3), the applicant shall submit as-built certification, by a registered professional engineer, to the Federal Emergency Management Agency.
+
+(4) Floodway encroachments. Prevent encroachments within floodways unless the certification and flood hazard reduction provisions of section 35-52(5) are met.
+
+(5) Adjoining floodplains. Cooperate with neighboring communities with respect to the management of adjoining floodplains and/or flood-related erosion areas in order to prevent aggravation of existing hazards.
+
+(6) Notifying adjacent communities. Notify adjacent communities prior to permitting substantial commercial developments and large subdivisions to be undertaken in areas of special flood hazard and/or flood-related erosion hazards.
+
+(7) Certification requirements.
+
+a. Obtain and review actual elevation (in relation to mean sea level) of the lowest floor of all new or substantially improved structures, in accordance with administrative procedures outlined in section 35-33(b)(2).
+
+b. Obtain the actual elevation (in relation to mean sea level) to which the new or substantially improved structures have been floodproofed, in accordance with the floodproofing certification outlined in section 35-33(a)(1).
+
+c. When floodproofing is utilized for a particular structure, obtain certifications from a registered professional engineer or architect in accordance with the nonresidential construction requirements outlined in section 35.52(2).
+
+(8) Map interpretation. Make the necessary interpretation where interpretation is needed as to the exact location of boundaries of the areas of special flood hazard (for example, where there appears to be a conflict between a mapped boundary and actual field conditions). The person contesting the location of the boundary shall be given a reasonable opportunity to appeal the interpretation as provided in this article.
+(9) *Prevailing authority.* Where a map boundary showing an area of special flood hazard and field elevations disagree, the base flood elevations for flood protection elevations (as found on an elevation profile, floodway data table, etc.) shall prevail. The correct information should be submitted to FEMA as per the map maintenance activity requirements outlined in section 35-52(7)b.
+
+(10) *Use of best available data.* When base flood elevation data or floodway data has not been provided in accordance with section 35-3, obtain, review, and reasonably utilize best available base flood elevation data and floodway data available from a federal, state, or other source, including data developed pursuant to the standards for subdivision proposals and other proposed new development outlined in section 35-52(12) in order to administer the provisions of this chapter. Data from preliminary, draft, and final flood insurance studies constitutes best available data from a federal, state, or other source. Data must be developed using hydraulic models meeting the minimum requirement of the NFIP approved model. If an appeal is pending on the study in accordance with 44 CFR 67.5 and 67.6, the data does not have to be used.
+
+(11) *Special flood hazard area/topographic boundaries conflict.* When the exact location of boundaries of the areas special flood hazards conflict with the current, natural topography information at the site the property owner may apply and be approved for a letter of map amendment (LOMA) by FEMA. The local floodplain administrator in the permit file will maintain a copy of the letter of map amendment issued from FEMA.
+
+(12) *On-site inspections.* Make on-site inspections of projects in accordance with the administrative procedures outlined in section 35-35(a).
+
+(13) *Administrative notices.* Serve notices of violations, issue stop work orders, revoke permits and take corrective actions in accordance with the administrative procedures in section 35-35.
+
+(14) *Records maintenance.* Maintain all records pertaining to the administration of this chapter and make these records available for public inspection.
+
+(15) *Annexations and detachments.* Notify the state department of natural resources, land, water and conservation division, state coordinator for the National Flood Insurance Program, within six months of any annexations or detachments that include special flood hazard areas. The community must incorporate applicable maps from surrounding jurisdictions into this chapter within 90 days of the date of the annexation.
+
+(16) *Federally funded development.* The President issued Executive Order 11988, Floodplain Management, May 1977. E.O. 11988 directs federal agencies to assert a leadership role in reducing flood losses and losses to environmental values served by floodplains. Proposed developments must go through an eight-step review process. Evidence of compliance with the executive order must be submitted as part of the permit review process.
+
+(17) *Substantial damage determination.* Perform an assessment of damage from any origin to the structure using FEMA’s residential substantial damage estimator (RSDE) software to determine if the damage equals or exceeds 50 percent of the market value of the structure before the damage occurred.
+
+<!-- section us-sc-greer/code/514 -->
+<a name="514"></a>
+
+## (18) Substantial improvement determinations.
+
+<sub>[us-sc-greer/code/514](#514)</sub>
+
+a. Perform an assessment of permit applications for improvements or repairs to be made to a building or structure equals or exceeds 50 percent of the market value of the structure before the improvement or repair is started. Cost of work counted for determining if and when substantial improvement to a structure occurs shall be cumulative for a period of five years. If the improvement project is conducted in phases the total of all cost associated with each phase, beginning with the issuance of the first permit, shall be utilized to determine whether substantial improvement will occur.
+
+b. Methods of market value determination. The market values shall be determined by one of the following methods:
+
+1. The current assessed building value as determined by the county assessor's office or the value of an appraisal performed by a licensed appraiser at the expense of the owner within the past six months;
+
+2. One or more certified appraisals from a registered professional licensed appraiser in accordance with the laws of the state. The appraisal shall indicate actual replacement value of the building or structure in its pre-improvement condition, less depreciation for functionality and obsolescence; or
+
+3. Real estate purchase contract within six months prior to the date of the application for a permit.
+
+(Code 2007, § 35-34; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/515 -->
+<a name="515"></a>
+
+## Sec. 35-35. Administrative procedures.
+
+<sub>[us-sc-greer/code/515](#515)</sub>
+
+(a) *Inspections of work in progress.* As the work pursuant to a permit progresses, the local floodplain administrator shall make as many inspections of the work as may be necessary to ensure that the work is being done according to the provisions of this chapter and the terms of the permit. In exercising this power, the administrator has a right, upon presentation of proper credentials, to enter on any premises within the territorial jurisdiction at any reasonable hour for the purposes of inspection or other enforcement action.
+
+(b) *Stop work orders.* Whenever a building or part thereof is being constructed, reconstructed, altered, or repaired in violation of this chapter, the administrator may order the work to be immediately stopped. The stop work order shall be in writing and directed to the person doing the work. The stop work order shall state the specific work to be stopped, the specific reasons for the stoppage, and the conditions under which the work may be resumed. Violation of a stop work order constitutes a misdemeanor.
+
+(c) *Revocation of permits.* The local floodplain administrator may revoke and require the return of the development permit by notifying the permit holder in writing, stating the reason for the revocation. Permits shall be revoked for any substantial departure from the approved application, plans, or specifications; for refusal or failure to comply with the requirements of state or local laws; or for false statements or misrepresentations made in securing the permit. Any permit mistakenly issued in violation of an applicable state or local law may also be revoked.
+(d) *Periodic inspections.* The local floodplain administrator and each member of his inspections department shall have a right, upon presentation of proper credentials, to enter on any premises within the territorial jurisdiction of the department at any reasonable hour for the purposes of inspection or other enforcement action.
+
+(e) *Violations to be corrected.* When the local floodplain administrator finds violations of applicable state and local laws, it shall be his duty to notify the owner or occupant of the building of the violation. The owner or occupant shall immediately remedy each of the violations of law on the property he owns.
+
+(f) *Actions in event of failure to take corrective action.* If the owner of a building or property shall fail to take prompt corrective action, the administrator shall give him written notice, by certified or registered mail to his last-known address or by personal service, that:
+
+(1) The building or property is in violation of this chapter;
+
+(2) A hearing will be held before the local floodplain administrator at a designated place and time, not later than ten days after the date of the notice, at which time the owner shall be entitled to be heard in person or by counsel and to present arguments and evidence pertaining to the matter; and
+
+(3) Following the hearing, the local floodplain administrator may issue such order to alter, vacate, or demolish the building; or to remove fill as appears appropriate.
+
+(g) *Order to take corrective action.* If, upon a hearing held pursuant to the notice prescribed in subsection (f) of this section, the administrator shall find that the building or development is in violation of this chapter, he shall make an order in writing to the owner, requiring the owner to remedy the violation within such period, not less than 60 days, the administrator may prescribe, provided that where the administrator finds that there is imminent danger to life or other property, he may order that corrective action be taken in such lesser period as may be feasible.
+
+(h) *Appeal.* Any owner who has received an order to take corrective action may appeal from the order to the local elected city council by giving notice of appeal in writing to the administrator and the clerk within ten days following issuance of the final order. In the absence of an appeal, the order of the administrator shall be final. The city council shall hear an appeal within a reasonable time and may affirm, modify and affirm, or revoke the order.
+
+(i) *Failure to comply with order.* If the owner of a building or property fails to comply with an order to take corrective action from which no appeal has been taken, or fails to comply with an order of the city council following an appeal, he shall be guilty of a misdemeanor and shall be punished in the discretion of the court.
+
+(j) *Denial of flood insurance under the NFIP.* If a structure is declared in violation of this chapter and the violation is not remedied then the local floodplain administrator shall notify the Federal Emergency Management Agency to initiate a section 1316 of the National Flood Insurance Act of 1968 action against the structure upon the finding that the violator refuses to bring the violation into compliance with this chapter. Once a violation has been remedied the local floodplain administrator shall notify FEMA of the remedy and ask that the section 1316 action be rescinded.
+(k) *Referenced documents.* The following documents are incorporated by reference and may be used by the local floodplain administrator to provide further guidance and interpretation of this chapter as found on FEMA’s website at www.fema.gov:
+
+(1) All FEMA technical bulletins;
+
+(2) All FEMA floodplain management bulletins;
+
+(3) FEMA 348 protecting building utilities from flood damage.
+
+(Code 2007, § 35-35; Ord. No. 18-2014, 7-22-2014)
+
+Secs. 35-36—35-50. Reserved.
+
+<!-- section us-sc-greer/code/516 -->
+<a name="516"></a>
+
+## Sec. 35-51. General standards.
+
+<sub>[us-sc-greer/code/516](#516)</sub>
+
+Development may not occur in the floodplain where alternative locations exist due to the inherent hazards and risks involved. Before a permit is issued, the applicant shall demonstrate that new structures cannot be located out of the floodplain and that encroachments onto the floodplain are minimized. In all areas of special flood hazard, the following provisions are required:
+
+(1) *Anchoring.* All new construction and substantial improvements shall be anchored to prevent flotation, collapse, or lateral movement of the structure;
+
+(2) *Flood-resistant materials and equipment.* All new construction and substantial improvements shall be constructed with flood-resistant materials and utility equipment resistant to flood damage, in accordance with Technical Bulletin 2, Flood Damage-Resistant Materials Requirements, dated 8/08, and available from the Federal Emergency Management Agency;
+
+(3) *Minimize flood damage.* All new construction and substantial improvements shall be constructed by methods and practices that minimize flood damages;
+
+(4) *Critical development.* Critical developments shall be elevated to the 500-year flood elevation or be elevated to the highest known historical flood elevation (where records are available), whichever is greater. If no data exists establishing the 500-year flood elevation or the highest known historical flood elevation, the applicant shall provide a hydrologic and hydraulic engineering analysis that generates 500-year flood elevation data;
+
+(5) *Utilities.* Electrical, ventilation, plumbing, heating, and air conditioning equipment (including ductwork), and other service facilities shall be designed and/or located so as to prevent water from entering or accumulating within the components during conditions of the base flood plus three feet. This requirement does not preclude the installation of outdoor faucets for showerheads, sinks, hoses, etc., as long as cutoff devices and backflow devices are installed to prevent contamination to the service components and thereby minimize any flood damages to the building;
+
+(6) *Water supply systems.* All new and replacement water supply systems shall be designed to minimize or eliminate infiltration of floodwaters into the system;
+(7) *Sanitary sewage systems.* New and replacement sanitary sewage systems shall be designed to minimize or eliminate infiltration of floodwaters into the systems and discharges from the systems into floodwaters. On-site waste disposal systems shall be located and constructed to avoid impairment to them or contamination from them during flooding;
+
+(8) *Gas or liquid storage tanks.* All gas or liquid storage tanks, either located above ground or buried, shall be anchored to prevent flotation or lateral movement resulting from hydrodynamic and hydrostatic loads;
+
+(9) *Alteration, repair, reconstruction, or improvements.* Any alteration, repair, reconstruction, or improvement to a structure that is in compliance with the provisions of this chapter, shall meet the requirements of new construction as contained in this chapter. This includes post-FIRM development and structures;
+
+(10) *Nonconforming buildings or uses.* Nonconforming buildings or uses may not be enlarged, replaced, or rebuilt unless such enlargement or reconstruction is accomplished in conformance with the provisions of this chapter. Provided, however, nothing in this chapter shall prevent the repair, reconstruction, or replacement of an existing building or structure located totally or partially within the floodway, provided that the bulk of the building or structure below base flood elevation in the floodway is not increased, and provided that such repair, reconstruction, or replacement meets all of the other requirements of this chapter;
+
+(11) *Americans with Disabilities Act (ADA).* A building must meet the specific standards for floodplain construction outlined in section 35-52, as well as any applicable ADA requirements. The ADA is not justification for issuing a variance or otherwise waiving these requirements. Also, the cost of improvements required to meet the ADA provisions shall be included in the costs of the improvements for calculating substantial improvement;
+
+(12) *Reasonably safe from flooding.* Review all permit applications to determine whether proposed building sites will be reasonably safe from flooding.
+
+(Code 2007, § 35-51; Ord. No. 18-2014, 7-22-2014; Ord. No. 33-2017, 11-28-2017)
+
+<!-- section us-sc-greer/code/517 -->
+<a name="517"></a>
+
+## Sec. 35-52. Specific standards.
+
+<sub>[us-sc-greer/code/517](#517)</sub>
+
+In all areas of special flood hazard (Zones A, AE, AH, AO, A1-30, V, and VE) where base flood elevation data has been provided, as set forth in section 35-3, or outlined in the duties and responsibilities of the local floodplain administrator section 35-34, the following provisions are required:
+
+(1) *Residential construction.* New construction and substantial improvement of any residential structure (including manufactured homes) shall have the lowest floor elevated no lower than three feet above the base flood elevation. No basements are permitted. Should solid foundation perimeter walls be used to elevate a structure, openings sufficient to facilitate the unimpeded movements of floodwaters shall be provided in accordance with the elevated buildings requirements in subsection (4) of this section.
+
+(2) *Nonresidential construction.*
+
+a. New construction and substantial improvement of any commercial, industrial, or nonresidential structure (including manufactured homes) shall have the lowest floor elevated no
+lower than three feet above the level of the base flood elevation. Should solid foundation perimeter walls be used to elevate a structure, openings sufficient to facilitate the unimpeded movements of floodwaters shall be provided in accordance with the elevated buildings requirements in subsection (4) of this section. No basements are permitted. Structures located in A zones may be floodproofed in lieu of elevation provided that all areas of the structure below the required elevation are water-tight with walls substantially impermeable to the passage of water, using structural components having the capability of resisting hydrostatic and hydrodynamic loads and the effect of buoyancy.
+
+b. A registered professional engineer or architect shall certify that the standards of this subsection are satisfied. Such certifications shall be provided to the official as set forth in the floodproofing certification requirements in subsection (2)a of this section. A variance may be considered for wet-floodproofing agricultural structures in accordance with the criteria outlined in section 35-74. Agricultural structures not meeting the criteria of section 35-74 must meet the nonresidential construction standards and all other applicable provisions of this chapter. Structures that are floodproofed are required to have an approved maintenance plan with an annual exercise. The local floodplain administrator must approve the maintenance plan and notification of the annual exercise shall be provided to it.
+
+(3) Manufactured homes.
+
+a. Manufactured homes that are placed or substantially improved on sites outside a manufactured home park or subdivision, in a new manufactured home park or subdivision, in an expansion to an existing manufactured home park or subdivision, or in an existing manufactured home park or subdivision on which a manufactured home has incurred substantial damage as the result of a flood must be elevated on a permanent foundation such that the lowest floor of the manufactured home is elevated no lower than three feet above the base flood elevation and be securely anchored to an adequately anchored foundation system to resist flotation, collapse, and lateral movement.
+
+b. Manufactured homes that are to be placed or substantially improved on sites in an existing manufactured home park or subdivision that are not subject to the provisions for residential construction in subsection (1) of this section must be elevated so that the lowest floor of the manufactured home is elevated no lower three feet than above the base flood elevation, and be securely anchored to an adequately anchored foundation to resist flotation, collapse, and lateral movement.
+
+c. Manufactured homes shall be anchored to prevent flotation, collapse, or lateral movement. For the purpose of this requirement, manufactured homes must be anchored to resist flotation, collapse, or lateral movement in accordance with the South Carolina Manufactured Housing Board Regulations (S.C. Code 1976, § 40-29-10). Additionally, when the elevation requirement would be met by an elevation of the chassis at least 36 inches or less above the grade at the sight, reinforced piers or other foundation elements of at least equivalent strength shall support the chassis. When the elevation of the chassis is above 36 inches in height an engineering certification is required.
+d. An evacuation plan must be developed for evacuation of all residents of all new, substantially improved or substantially damaged manufactured home parks or subdivisions located within floodprone areas. This plan shall be filed with and approved by the local floodplain administrator and the local emergency preparedness coordinator.
+
+(4) *Elevated buildings.* New construction and substantial improvements of elevated buildings that include fully enclosed areas that are usable solely for the parking of vehicles, building access, or limited storage in an area other than a basement, and which are subject to flooding shall be designed to preclude finished space and be designed to automatically equalize hydrostatic flood forces on exterior walls by allowing for the entry and exit of floodwaters.
+
+a. Designs for complying with this requirement must either be certified by a professional engineer or architect or meet the following minimum criteria:
+
+1. Provide a minimum of two openings on different walls having a total net area of not less than one square inch for every square foot of enclosed area subject to flooding;
+
+2. The bottom of all openings shall be no higher than one foot above the higher of the interior or exterior grade immediately under the opening;
+
+3. Only the portions of openings that are below the base flood elevation (BFE) can be counted towards the required net open area;
+
+4. Openings may be equipped with screens, louvers, valves, or other coverings or devices provided they permit the automatic flow of floodwaters in both directions;
+
+5. Fill placed around foundation walls must be graded so that the grade inside the enclosed area is equal to or higher than the adjacent grade outside the building on at least one side of the building.
+
+b. Hazardous velocities. Hydrodynamic pressure must be considered in design of any foundation system where velocity waters or the potential for debris flow exists. If flood velocities are excessive (greater than five feet per second), foundation systems other than solid foundations walls should be considered so that obstructions to damaging flood flows are minimized.
+
+c. Enclosures below lowest floor.
+
+1. Access to the enclosed area shall be the minimum necessary to allow for parking of vehicles (garage door) or limited storage of maintenance equipment used in connection with the premises (standard exterior door) or entry to the living area (stairway or elevator).
+
+2. The interior portion of such enclosed area shall not be partitioned or finished into separate rooms, except to enclose a single storage area and must be void of utilities except for essential lighting as required and cannot be temperature controlled.
+
+3. One wet location switch and/or outlet connected to a ground fault interrupt breaker may be installed below the required lowest floor elevation specified in the specific standards outlined in subsections (1)—(3) of this section.
+4. All construction materials below the required lowest floor elevation specified in the specific standards outlined in subsections (1)—(3) of this section should be of flood-resistant materials.
+
+(5) Floodways. Located within areas of special flood hazard established in section 35-3 are areas designated as floodways. The floodway is an extremely hazardous area due to the velocity of floodwaters that carry debris and potential projectiles and has erosion potential. The following provisions shall apply within such areas:
+
+a. No encroachments, including fill, new construction, substantial improvements, additions, and other developments shall be permitted unless:
+
+1. It has been demonstrated through hydrologic and hydraulic analyses performed in accordance with standard engineering practice that the proposed encroachment would not result in any increase in the flood levels during the occurrence of the base flood. Such certification and technical data shall be presented to the local floodplain administrator.
+
+2. A conditional letter of map revision (CLOMR) has been approved by FEMA. A letter of map revision must be obtained upon completion of the proposed development.
+
+b. If subsection (5)a of this section is satisfied, all new construction and substantial improvements shall comply with all applicable flood hazard reduction provisions of this article.
+
+c. No manufactured homes shall be permitted, except in an existing manufactured home park or subdivision. A replacement manufactured home may be placed on a lot in an existing manufactured home park or subdivision provided the anchoring and the elevation standards of subsection (3) of this section.
+
+d. Permissible uses within floodways may include general farming, pasture, outdoor plant nurseries, horticulture, forestry, wildlife sanctuary, game farm, and other similar agricultural, wildlife, and related uses. Also, lawns, gardens, play areas, picnic grounds, and hiking and horseback riding trails are acceptable uses, provided that they do not employ structures or fill. Substantial development of a permissible use may require a no-impact certification. The uses listed in this subsection are permissible only if and to the extent that they do not cause any increase in base flood elevations or changes to the floodway configuration.
+
+(6) Recreational vehicles.
+
+a. A recreational vehicle is ready for highway use if it:
+
+1. Is on wheels or a jacking system;
+
+2. Is attached to the site only by quick-disconnect type utilities and security devices; and
+
+3. Has no permanently attached additions.
+
+b. Recreational vehicles placed on sites shall either be:
+
+1. On site for fewer than 180 consecutive days; and
+2. Be fully licensed and ready for highway use, or meet the development permit and certification requirements of section 35-33, general standards outlined in section 35-51, and manufactured homes standards in subsections (3) and (4) of this section.
+
+(7) Map maintenance activities. The National Flood Insurance Program requires flood data to be reviewed and approved by FEMA. This ensures that flood maps, studies and other data identified in section 35-3 accurately represent flooding conditions so appropriate floodplain management criteria are based on current data, the following map maintenance activities are identified:
+
+a. Requirement to submit new technical data.
+
+1. For all development proposals that impact floodway delineations or base flood elevations, the community shall ensure that technical data reflecting such changes be submitted to FEMA as soon as practicable, but no later than six months of the date such information becomes available. These development proposals include, but are not limited to:
+
+(i) Floodway encroachments that increase or decrease base flood elevations or alter floodway boundaries;
+
+(ii) Fill sites to be used for the placement of proposed structures where the applicant desires to remove the site from the special flood hazard area;
+
+(iii) Alteration of watercourses that result in a relocation or elimination of the special flood hazard area, including the placement of culverts; and
+
+(iv) Subdivision or large scale development proposals requiring the establishment of base flood elevations in accordance with section 35-53.
+
+2. It is the responsibility of the applicant to have technical data, required in accordance with this subsection (7), prepared in a format required for a conditional letter of map revision or letter of map revision, and submitted to FEMA. Submittal and processing fees for these map revisions shall also be the responsibility of the applicant.
+
+3. The floodplain administrator shall require a conditional letter of map revision prior to the issuance of a floodplain development permit for:
+
+(i) Proposed floodway encroachments that increase the base flood elevation; and
+
+(ii) Proposed development which increases the base flood elevation by more than one foot in areas where FEMA has provided base flood elevations but no floodway.
+
+4. Floodplain development permits issued by the floodplain administrator shall be conditioned upon the applicant obtaining a letter of map revision from FEMA for any development proposal subject to this subsection (7).
+
+b. Right to submit new technical data. The floodplain administrator may request changes to any of the information shown on an effective map that does not impact floodplain or floodway delineations or base flood elevations, such as labeling or planimetric details. Such a submission shall include appropriate supporting documentation made in writing by the local jurisdiction and may be submitted at any time.
+
+<!-- section us-sc-greer/code/518 -->
+<a name="518"></a>
+
+## (8) Accessory structures.
+
+<sub>[us-sc-greer/code/518](#518)</sub>
+
+a. A detached accessory structure or garage, the cost of which is greater than $3,000.00, must comply with the requirements as outlined in FEMA’s Technical Bulletin 7-93 Wet Floodproofing Requirements or be elevated in accordance with subsections (1) and (4) of this section or dry floodproofed in accordance with subsection (2) of this section;
+
+b. When accessory structures of $3,000.00 or less are to be placed in the floodplain, the following additional criteria shall be met:
+
+1. Accessory structures shall not be used for human habitation (including work, sleeping, living, cooking or restroom areas);
+
+2. Accessory structures shall be designed to have low flood damage potential;
+
+3. Accessory structures shall be constructed and placed on the building site so as to offer the minimum resistance to the flow of floodwaters;
+
+4. Accessory structures shall be firmly anchored to prevent flotation, collapse or lateral movement of the structure;
+
+5. Service facilities such as electrical and heating equipment shall be installed in accordance with section 35-51(5); and
+
+6. Openings to relieve hydrostatic pressure during a flood shall be provided below base flood elevation in conformance with subsection (4)a of this section, and accessory structures shall be built with flood-resistant materials in accordance with Technical Bulletin 2, Flood Damage-Resistant Materials Requirements, dated August 2008, and available from the Federal Emergency Management Agency. Class 4 and 5 materials, referenced therein, are acceptable flood-resistant materials.
+
+<!-- section us-sc-greer/code/519 -->
+<a name="519"></a>
+
+## (9) Swimming pool utility equipment rooms.
+
+<sub>[us-sc-greer/code/519](#519)</sub>
+
+If the building cannot be built at or above the BFE because of functionality of the equipment, then a structure to house the utilities for the pool may be built below the BFE with the following provisions:
+
+a. Meet the requirements for accessory structures in subsection (8) of this section.
+
+b. The utilities must be anchored to prevent flotation and shall be designed to prevent water from entering or accumulating within the components during conditions of the base flood.
+
+<!-- section us-sc-greer/code/520 -->
+<a name="520"></a>
+
+## (10) Elevators.
+
+<sub>[us-sc-greer/code/520](#520)</sub>
+
+a. Installing a float switch system or another system that provides the same level of safety is necessary for all elevators where there is a potential for the elevator cab to descend below the BFE during a flood per FEMA’s Technical Bulletin 4-93 Elevator Installation for Buildings Located in Special Flood Hazard Areas.
+
+b. All equipment that may have to be installed below the BFE such as counterweight roller guides, compensation cable and pulleys, and oil buffers for traction elevators and the jack assembly for a hydraulic elevator must be constructed using flood-resistant materials where possible per FEMA’s Technical Bulletin 4-93 Elevator Installation for Buildings Located in Special Flood Hazard Areas.
+(11) Fill. An applicant shall demonstrate that fill is the only alternative to raising the building to meet the residential and nonresidential construction requirements of subsection (1) or (2) of this section and that the amount of fill used will not affect the flood storage capacity or adversely affect adjacent properties. The following provisions shall apply to all fill placed in the special flood hazard area:
+
+a. Fill may not be placed in the floodway unless it is in accordance with the requirements in subsection (5)a of this section;
+
+b. Fill may not be placed in tidal or non-tidal wetlands without the required state and federal permits;
+
+c. Fill must consist of soil and rock materials only. A registered professional geotechnical engineer may use dredged material as fill only upon certification of suitability. Landfills, rubble fills, dumps, and sanitary fills are not permitted in the floodplain;
+
+d. Fill used to support structures must comply with ASTM Standard D-698, and its suitability to support structures certified by a registered professional engineer;
+
+e. Fill slopes shall be no greater than two horizontal to one vertical. Flatter slopes may be required where velocities may result in erosion;
+
+f. The use of fill shall not increase flooding or cause drainage problems on neighboring properties; and
+
+g. Will meet the requirements of FEMA Technical Bulletin 10-01, ensuring that structures built on fill in or near special flood hazard areas are reasonably safe from flooding.
+
+(12) Standards for subdivision proposals and other proposed new development.
+
+a. All subdivision proposals and other proposed new development shall be consistent with the need to minimize flood damage and are subject to all applicable standards in these regulations;
+
+b. All subdivision proposals and other proposed new development shall have public utilities and facilities such as sewer, gas, electrical, and water systems located and constructed to minimize flood damage;
+
+c. All subdivision proposals and other proposed new development shall have adequate drainage provided to reduce exposure to flood damage; and
+
+d. The applicant shall meet the requirement to submit technical data to FEMA in subsection (7) when a hydrologic and hydraulic analysis is completed that generates base flood elevations.
+
+(Code 2007, § 35-52; Ord. No. 18-2014, 7-22-2014; Ord. No. 33-2017, 11-28-2017)
+
+<!-- section us-sc-greer/code/521 -->
+<a name="521"></a>
+
+## Sec. 35-53. Standards for streams without established base flood elevations and/or floodways.
+
+<sub>[us-sc-greer/code/521](#521)</sub>
+
+Located within the areas of special flood hazard (Zone A) established in section 35-2 are small streams where no base flood data has been provided or where no floodways have been identified. The following provisions apply within such areas:
+
+(1) In all areas of special flood hazard where base flood elevation data are not available, the applicant shall provide a hydrologic and hydraulic engineering analysis that generates base flood elevations for all subdivision proposals and other proposed new development and other proposed developments containing at least 50 lots or five acres, whichever is less.
+(2) No encroachments, including fill, new construction, substantial improvements, or new development shall be permitted within 100 feet of the stream bank unless certification with supporting technical data by a registered, professional engineer is provided demonstrating that such encroachments shall not result in any increase in flood levels during the occurrence of the base flood discharge.
+
+(3) If subsection (1) of this section is satisfied and base flood elevation data is available from other sources, all new construction and substantial improvements within such areas shall comply with all applicable flood hazard reductions provisions of this article and shall be elevated or floodproofed in accordance with elevations established in accordance with section 35-35.
+
+(4) Data from preliminary, draft, and final flood insurance studies constitutes best available data. Refer to FEMA Floodplain Management Technical Bulletin 1-98 Use of Flood Insurance Study (FIS) Data as Available Data. If an appeal is pending on the study in accordance with 44 CFR 67.5 and 67.6, the data does not have to be used.
+
+(5) When base flood elevation data is not available from a federal, state, or other source, one of the following methods may be used to determine a BFE for further information regarding the methods for determining BFEs listed below refer to FEMA’s manual Managing Floodplain Development in Approximate Zone A Areas:
+
+a. *Contour interpolation.*
+
+1. Superimpose approximate Zone A boundaries onto a topographic map and estimate a BFE.
+
+2. Add one-half of the contour interval of the topographic map that is used to the BFE.
+
+b. *Data extrapolation.* A BFE can be determined if a site is within 500 feet upstream of a reach of a stream reach for which a 100-year profile has been computed by detailed methods, and the floodplain and channel bottom slope characteristics are relatively similar to the downstream reaches. No hydraulic structures shall be present.
+
+c. *Hydrologic and hydraulic calculations.* Perform hydrologic and hydraulic calculations to determine BFEs using FEMA-approved methods and software.
+
+(Code 2007, § 35-53; Ord. No. 18-2014, 7-22-2014; Ord. No. 33-2017, 11-28-2017)
+
+<!-- section us-sc-greer/code/522 -->
+<a name="522"></a>
+
+## Sec. 35-54. Standards for streams with established base flood elevations but without floodways.
+
+<sub>[us-sc-greer/code/522](#522)</sub>
+
+Along rivers and streams where base flood elevation (BFE) data is provided but neither floodway are identified for a special flood hazard area on the FIRM or in the FIS, the following provisions apply within such areas: No encroachments, including fill, new construction, substantial improvements, or other development, shall be permitted unless certification with supporting technical data by a registered professional engineer is provided demonstrating that the cumulative effect of the proposed development, when combined with all other existing and anticipated development, will not increase the water surface elevation of the base flood more than one foot at any point within the community.
+
+(Code 2007, § 35-54; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/523 -->
+<a name="523"></a>
+
+## Sec. 35-55. Standards for areas of shallow flooding (AO zones).
+
+<sub>[us-sc-greer/code/523](#523)</sub>
+
+Located within the areas of special flood hazard established in section 35-4 are areas designated as shallow flooding. The following provisions shall apply within such areas:
+
+(1) All new construction and substantial improvements of residential structures shall have the lowest floor elevated to the depth number specified on the flood insurance rate map, in feet, above the highest adjacent grade. If no depth number is specified, the lowest floor shall be elevated at least three feet above the highest adjacent grade.
+
+(2) All new construction and substantial improvements of nonresidential structures shall:
+
+a. Have the lowest floor elevated to the depth number specified on the flood insurance rate map, in feet, above the highest adjacent grade. If no depth number is specified, the lowest floor shall be elevated at least three feet above the highest adjacent grade; or
+
+b. Be completely floodproofed together with attendant utility and sanitary facilities to or above that level so that any space below that level is water-tight with walls substantially impermeable to the passage of water and with structural components having the capability of resisting hydrostatic and hydrodynamic loads and effects of buoyancy. Certification is required as stated in section 35-33.
+
+(3) All structures on slopes must have drainage paths around them to guide water away from the structures.
+
+(Code 2007, § 35-55; Ord. No. 18-2014, 7-22-2014)
+
+Secs. 35-56—35-70. Reserved.
+
+<!-- section us-sc-greer/code/524 -->
+<a name="524"></a>
+
+## Sec. 35-71. Establishment of appeal board.
+
+<sub>[us-sc-greer/code/524](#524)</sub>
+
+The board of appeals (appeals board) as established by the city shall hear and decide requests for variances from the requirements of this chapter.
+
+(Code 2007, § 35-71; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/525 -->
+<a name="525"></a>
+
+## Sec. 35-72. Right to appeal.
+
+<sub>[us-sc-greer/code/525](#525)</sub>
+
+Any person aggrieved by the decision of the appeals board or any taxpayer may appeal such decision to the court.
+
+(Code 2007, § 35-72; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/526 -->
+<a name="526"></a>
+
+## Sec. 35-73. Historic structures.
+
+<sub>[us-sc-greer/code/526](#526)</sub>
+
+Variances may be issued for the repair of rehabilitation of historic structures upon the determination that the proposed repair or rehabilitation will not preclude the structure's continued designation as a historic structure and the variance is the minimum necessary to preserve the historic character and design of the structure.
+
+(Code 2007, § 35-73; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/527 -->
+<a name="527"></a>
+
+## Sec. 35-74. Functionally dependent uses.
+
+<sub>[us-sc-greer/code/527](#527)</sub>
+
+Variances may be issued for development necessary for the conduct of a functionally dependent use, provided the criteria of this article are met, no reasonable alternative exists, and the development is protected by methods that minimize flood damage and create no additional threat to public safety.
+(Code 2007, § 35-74)
+
+<!-- section us-sc-greer/code/528 -->
+<a name="528"></a>
+
+## Sec. 35-75. Agricultural structures.
+
+<sub>[us-sc-greer/code/528](#528)</sub>
+
+Variances may be issued to wet floodproof an agricultural structure in accordance with Technical Bulletin 7-93, Wet Floodproofing Requirements for Structures Located in Special Flood Hazard Areas in accordance with the National Flood Insurance Program, document number FIA-TB-7, dated December 1993, and available from the Federal Emergency Management Agency (FEMA). In order to minimize flood damages during the base flood and the threat to public health and safety, the structure must meet all of the conditions and considerations of section 35-78, this section, and the following standards:
+
+(1) Use of the structure must be limited to agricultural purposes as listed below:
+
+a. Pole frame buildings with open or closed sides used exclusively for the storage of farm machinery and equipment;
+
+b. Steel grain bins and steel frame corncribs;
+
+c. General-purpose barns for the temporary feeding of livestock that are open on at least one side;
+
+d. For livestock confinement buildings, poultry houses, dairy operations, and similar livestock operations, variances may not be issued for structures that were substantially damaged. New construction or substantial improvement of such structures must meet the elevation requirements of section 35-52(2).
+
+(2) The agricultural structure must be built or rebuilt, in the case of an existing building that is substantially damaged, with flood-resistant materials for the exterior and interior building components and elements below the base flood elevation.
+
+(3) The agricultural structure must be adequately anchored to prevent flotation, collapse, or lateral movement. All of the structure’s components must be capable of resisting specific flood-related forces including hydrostatic, buoyancy, hydrodynamic, and debris impact forces. Where flood velocities exceed five feet per second, fast-flowing floodwaters can exert considerable pressure on the building’s enclosure walls or foundation walls.
+
+(4) The agricultural structure must meet the venting requirement of section 35-52(4).
+
+(5) Any mechanical, electrical, or other utility equipment must be located above the base flood elevation (BFE) plus any required freeboard, so that they are contained within a water-tight, floodproofed enclosure that is capable of resisting damage during flood conditions in accordance with section 35-51(5).
+
+(6) The agricultural structure must comply with the floodway encroachment provisions of section 35-52(5).
+Major equipment, machinery, or other contents must be protected. Such protection may include protective water-tight floodproofed areas within the building, the use of equipment hoists for readily elevating contents, permanently elevating contents on pedestals or shelves above the base flood elevation, or determining that property owners can safely remove contents without risk to lives and that the contents will be located to a specified site out of the floodplain.
+
+(Code 2007, § 35-75; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/529 -->
+<a name="529"></a>
+
+## Sec. 35-76. Considerations.
+
+<sub>[us-sc-greer/code/529](#529)</sub>
+
+In passing upon such applications, the appeals board shall consider all technical evaluations, all relevant factors, all standards specified in other sections of this chapter, and:
+
+(1) The danger that materials may be swept onto other lands to the injury of others;
+
+(2) The danger to life and property due to flooding or erosion damage, and the safety of access to the property in times of flood for ordinary and emergency vehicles;
+
+(3) The susceptibility of the proposed facility and its contents to flood damage and the effect of such damage on the individual owner;
+
+(4) The importance of the services provided by the proposed facility to the community;
+
+(5) The necessity to the facility of a waterfront location, where applicable;
+
+(6) The availability of alternative locations, not subject to flooding or erosion damage, for the proposed use;
+
+(7) The compatibility of the proposed use with existing and anticipated development, and the relationship of the proposed use to the comprehensive plan and floodplain management program for that area;
+
+(8) The expected heights, velocity, duration, rate of rise, and sediment transport of the floodwaters and the effects of wave action, if applicable, expected at the site;
+
+(9) The costs of providing governmental services during and after flood conditions including maintenance and repair of public utilities and facilities such as sewer, gas, electrical and water systems, and streets and bridges; and
+
+(10) Agricultural structures must be located in wide, expansive floodplain areas, where no other alternative location for the agricultural structure exists. The applicant must demonstrate that the entire farm acreage, consisting of a contiguous parcel of land on which the structure is to be located, must be in the special flood hazard area and no other alternative locations for the structure are available.
+
+(Code 2007, § 35-76; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/530 -->
+<a name="530"></a>
+
+## Sec. 35-77. Findings.
+
+<sub>[us-sc-greer/code/530](#530)</sub>
+
+Findings listed in section 35-76 shall be submitted to the appeals board, in writing, and included in the application for a variance. Additionally, comments from the state department of natural resources, land, water and conservation division, state coordinator's office, must be taken into account and included in the permit file.
+
+(Code 2007, § 35-77; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/531 -->
+<a name="531"></a>
+
+## Sec. 35-78. Floodways.
+
+<sub>[us-sc-greer/code/531](#531)</sub>
+
+Variances shall not be issued within any designated floodway if any increase in flood levels during the base flood discharge would result unless a CLOMR is obtained prior to issuance of the variance. In order to ensure the project is built in compliance with the CLOMR for which the variance is granted, the applicant must provide a bond for 100 percent of the cost to perform the development.
+
+(Code 2007, § 35-78; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/532 -->
+<a name="532"></a>
+
+## Sec. 35-79. Conditions.
+
+<sub>[us-sc-greer/code/532](#532)</sub>
+
+Upon consideration of the factors listed in this article and the purposes of this chapter, the appeals board may attach such conditions to the granting of variances as it deems necessary to further the purposes of this chapter. The following conditions shall apply to all variances:
+
+(1) Variances may not be issued when the variance will make the structure in violation of other federal, state, or local laws, regulations, or ordinances.
+
+(2) Variances shall only be issued upon a determination that the variance is the minimum necessary, considering the flood hazard, to afford relief.
+
+(3) Variances shall only be issued upon a showing of good and sufficient cause, a determination that failure to grant the variance would result in exceptional hardship, and a determination that the granting of a variance will not result in increased flood heights, additional threats to public safety, or extraordinary public expense, create a nuisance, cause fraud on or victimization of the public, or conflict with existing local laws or ordinances.
+
+(4) Any applicant to whom a variance is granted shall be given written notice specifying the difference between the base flood elevation and the elevation to which the structure is to be built and a written statement that the cost of flood insurance will be commensurate with the increased risk resulting from the reduced lowest floor elevation. Such notification shall be maintained with a record of all variance actions.
+
+(5) The local floodplain administrator shall maintain the records of all appeal actions and report any variances to the Federal Emergency Management Agency upon request.
+
+(6) Variances shall not be issued for unpermitted development or other development that is not in compliance with the provisions of this chapter. Violations must be corrected in accordance with section 35-55.
+
+(Code 2007, § 35-79; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/534 -->
+<a name="534"></a>
+
+## Sec. 35-91. Effect on rights and liabilities under the existing regulations.
+
+<sub>[us-sc-greer/code/534](#534)</sub>
+
+This chapter in part comes forward by re-enactment of some of the provisions of the flood damage prevention ordinance enacted December 14, 2010, and it is not the intention to repeal but rather to
+re-enact and continue to enforce without interruption of such existing provisions, so that all rights and liabilities that have accrued there under are reserved and may be enforced. The enactment of the ordinance from which this chapter is derived shall not affect any action, suit or proceeding instituted or pending. All provisions of the flood damage prevention ordinance of the city enacted on December 14, 2010, as amended, which are not reenacted herein, are repealed.
+
+(Code 2007, § 35-91; Ord. No. 18-2014, 7-22-2014)
+
+<!-- section us-sc-greer/code/535 -->
+<a name="535"></a>
+
+## Sec. 35-92. Effect upon outstanding building permits.
+
+<sub>[us-sc-greer/code/535](#535)</sub>
+
+Nothing herein contained shall require any change in the plans, construction, size or designated use of any building, structure or part thereof for which a building permit has been granted by the chief building inspector or his authorized agents before the time of passage of this chapter; provided, however, that when start of construction has not occurred under such outstanding permit within a period of 60 days subsequent to passage of the ordinance from which this chapter is derived, construction or use shall be in conformity with the provisions of this chapter.
+
+(Code 2007, § 35-92)
+Chapters 36, 37
+
+**RESERVED**

@@ -1,0 +1,534 @@
+{
+ "us-tn-loudon/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 143,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adoption procedure and council introduction rules",
+    "first": 3,
+    "last": 39,
+    "sections": 18
+   },
+   {
+    "key": "5",
+    "file": "05-police-department.md",
+    "label": "Chapter 5. Police department",
+    "name": "Police department",
+    "about": "Police department definitions, duties and ordinance history notes",
+    "first": 41,
+    "last": 54,
+    "sections": 11
+   },
+   {
+    "key": "8",
+    "file": "08-1.md",
+    "label": "Chapter 8 (part 1 of 7)",
+    "name": "",
+    "about": "Beer board creation, meetings and records",
+    "part": 1,
+    "parts": 7,
+    "first": 55,
+    "last": 87,
+    "sections": 29
+   },
+   {
+    "key": "8",
+    "file": "08-2.md",
+    "label": "Chapter 8 (part 2 of 7)",
+    "name": "",
+    "about": "Plumbing and residential building code adoption, modifications, violations",
+    "part": 2,
+    "parts": 7,
+    "first": 88,
+    "last": 106,
+    "sections": 17
+   },
+   {
+    "key": "8",
+    "file": "08-3.md",
+    "label": "Chapter 8 (part 3 of 7)",
+    "name": "",
+    "about": "Property numbering map, posting house numbers, penalties",
+    "part": 3,
+    "parts": 7,
+    "first": 107,
+    "last": 120,
+    "sections": 12
+   },
+   {
+    "key": "8",
+    "file": "08-4.md",
+    "label": "Chapter 8 (part 4 of 7)",
+    "name": "",
+    "about": "Refuse storage, containers, collection, construction waste, enforcement",
+    "part": 4,
+    "parts": 7,
+    "first": 122,
+    "last": 122,
+    "sections": 1
+   },
+   {
+    "key": "8",
+    "file": "08-5.md",
+    "label": "Chapter 8 (part 5 of 7)",
+    "name": "",
+    "about": "Private wastewater disposal, sewer connections, holding tank waste",
+    "part": 5,
+    "parts": 7,
+    "first": 124,
+    "last": 124,
+    "sections": 1
+   },
+   {
+    "key": "8",
+    "file": "08-6.md",
+    "label": "Chapter 8 (part 6 of 7)",
+    "name": "",
+    "about": "Industrial pretreatment, discharge permits, reporting, enforcement response, fees",
+    "part": 6,
+    "parts": 7,
+    "first": 125,
+    "last": 126,
+    "sections": 2
+   },
+   {
+    "key": "8",
+    "file": "08-7.md",
+    "label": "Chapter 8 (part 7 of 7)",
+    "name": "",
+    "about": "Water supply planning, tiered rates, leak detection, conservation, smart meters",
+    "part": 7,
+    "parts": 7,
+    "first": 127,
+    "last": 149,
+    "sections": 18
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-rules-1.md",
+    "label": "Chapter 14. Zoning rules (part 1 of 3)",
+    "name": "Zoning rules",
+    "about": "Access control, loading spaces, neighborhood center and edge areas, mixed residential uses",
+    "part": 1,
+    "parts": 3,
+    "first": 150,
+    "last": 160,
+    "sections": 11
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-rules-2.md",
+    "label": "Chapter 14. Zoning rules (part 2 of 3)",
+    "name": "Zoning rules",
+    "about": "Stormwater control, parking and junk vehicles, neighborhood edge rules, definitions",
+    "part": 2,
+    "parts": 3,
+    "first": 161,
+    "last": 170,
+    "sections": 10
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-rules-3.md",
+    "label": "Chapter 14. Zoning rules (part 3 of 3)",
+    "name": "Zoning rules",
+    "about": "Temporary use permits, historic zone designation, certificates of appropriateness",
+    "part": 3,
+    "parts": 3,
+    "first": 171,
+    "last": 183,
+    "sections": 13
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl can't run loose in streets or unenclosed lots. Keeping them within 1,000 feet of a home, business or public street needs a city recorder permit. Pens must stay clean.",
+    "sections": [
+     73
+    ],
+    "cites": [
+     {
+      "n": 73,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog must be vaccinated against rabies, registered and wear a tag. Owners may not let dogs run at large inside the city limits.",
+    "sections": [
+     74
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog known to be vicious or dangerous must be confined or securely restrained so others are protected. Dogs running loose that can't be impounded may be destroyed by officers.",
+    "sections": [
+     74
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and tenants must periodically cut weeds and grass. If growth passes eight inches and an officer orders a cut, it must be done within five days.",
+    "sections": [
+     101
+    ],
+    "cites": [
+     {
+      "n": 101,
+      "name": "Miscellaneous",
+      "file": "08-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Pool fences must be at least five feet tall. Screening fences in planned developments may not exceed six feet unless the Director allows more.",
+    "sections": [
+     163,
+     152
+    ],
+    "cites": [
+     {
+      "n": 163,
+      "name": "Section",
+      "file": "14-zoning-rules-2.md"
+     },
+     {
+      "n": 152,
+      "name": "Section",
+      "file": "14-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is banned. Residential limits: 65 to 75 dB(A) from 7 a.m. to 10:59 p.m., and 55 to 65 dB(A) overnight, measured at the property line.",
+    "sections": [
+     81
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning, including refuse, needs a fire chief's permit. Burning tires, plastics, shingles, or construction debris is banned. Outdoor fireplaces and noncommercial cooking need no permit.",
+    "sections": [
+     51
+    ],
+    "cites": [
+     {
+      "n": 51,
+      "name": "Section",
+      "file": "05-police-department.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be stored, sold, used or exploded in the city, and making them is banned. The recorder may permit supervised public displays. Paper caps are not fireworks.",
+    "sections": [
+     50
+    ],
+    "cites": [
+     {
+      "n": 50,
+      "name": "Section",
+      "file": "05-police-department.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Trailers and portable buildings need a building official's permit before they are parked or occupied. Commercial, residential-complex and industrial projects need a site plan 30 days before the meeting.",
+    "sections": [
+     101,
+     151
+    ],
+    "cites": [
+     {
+      "n": 101,
+      "name": "Miscellaneous",
+      "file": "08-2.md"
+     },
+     {
+      "n": 151,
+      "name": "§ 14-311",
+      "file": "14-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property next to a sidewalk must keep it clean. Right after snow or sleet, they must clear all accumulated snow and ice from the abutting sidewalk.",
+    "sections": [
+     118
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "Section",
+      "file": "08-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In some zoning districts, accessory buildings stay out of front and side yards, cover at most 30% of the rear yard, and sit 5 feet from lot lines.",
+    "sections": [
+     152
+    ],
+    "cites": [
+     {
+      "n": 152,
+      "name": "Section",
+      "file": "14-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools can't protrude into required front or side yards and need a wall or fence five feet high. Private pools in R-1 and R-2 districts serve occupants and guests.",
+    "sections": [
+     163
+    ],
+    "cites": [
+     {
+      "n": 163,
+      "name": "Section",
+      "file": "14-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales may run 7 a.m. to 7 p.m., up to three consecutive days or two two-day weekends per 30 days. Goods may not be displayed in the public right-of-way.",
+    "sections": [
+     71
+    ],
+    "cites": [
+     {
+      "n": 71,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations must be run by resident family members inside the dwelling, with no outside display of stock. Signs are capped at four square feet and can't be lit.",
+    "sections": [
+     163,
+     152
+    ],
+    "cites": [
+     {
+      "n": 163,
+      "name": "Section",
+      "file": "14-zoning-rules-2.md"
+     },
+     {
+      "n": 152,
+      "name": "Section",
+      "file": "14-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rental units count as hotels for a 4% privilege tax on each stay. Operators collect it and remit it to the city by the 20th of each month.",
+    "sections": [
+     41
+    ],
+    "cites": [
+     {
+      "n": 41,
+      "name": "§ 5-601",
+      "file": "05-police-department.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, canvassers, solicitors and transient merchants need a city permit before working in city limits. Wholesalers to dealers, newsboys and bona fide charities are exempt.",
+    "sections": [
+     62
+    ],
+    "cites": [
+     {
+      "n": 62,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be out between 11 p.m. and 5 a.m. unless on a legitimate errand or with a parent, guardian or adult custodian.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "Section",
+      "file": "08-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings with listed defects, such as leaning walls, heavy deterioration, or fire damage, are dangerous. After notice, owners must repair, vacate or demolish them, and ignoring orders is a violation.",
+    "sections": [
+     95,
+     102
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "Section",
+      "file": "08-2.md"
+     },
+     {
+      "n": 102,
+      "name": "Section",
+      "file": "08-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers go at the curb or pavement edge on collection day and are removed that day. Residential containers hold 20 to 32 gallons.",
+    "sections": [
+     122
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "Refuse",
+      "file": "08-4.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a state misdemeanor within city limits is also a city offense. Ignoring an order on a dangerous building is a violation too.",
+    "sections": [
+     77,
+     95
+    ],
+    "cites": [
+     {
+      "n": 77,
+      "name": "Section",
+      "file": "08-1.md"
+     },
+     {
+      "n": 95,
+      "name": "Section",
+      "file": "08-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk vehicles on private property are restricted. A vehicle counts as junk if it can't safely run, like one with flat or missing tires or missing engine or drive parts.",
+    "sections": [
+     165
+    ],
+    "cites": [
+     {
+      "n": 165,
+      "name": "§ 14-614",
+      "file": "14-zoning-rules-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "rv-parking",
+   "golf-carts",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The building code and its residential, plumbing, mechanical, gas and accessibility codes: the code adopts them by reference (§ 12-101), so their technical rules aren't here."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 3,
+   "noise": 1,
+   "trash-and-burning": 2,
+   "parking-and-vehicles": 7,
+   "traffic": 7,
+   "streets-and-sidewalks": 5,
+   "building-and-permits": 16,
+   "zoning": 35,
+   "housing-and-rentals": 7,
+   "nuisances": 12,
+   "home-business": 1,
+   "business-licenses": 18,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 7,
+   "signs": 1,
+   "utilities": 27,
+   "taxes-and-fees": 5,
+   "parks-and-public-property": 3,
+   "public-offenses": 15,
+   "health": 4,
+   "emergencies": 8,
+   "enforcement": 6,
+   "government": 31
+  }
+ }
+}

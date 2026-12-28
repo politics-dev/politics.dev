@@ -1,0 +1,414 @@
+{
+ "us-pa-bridgewater-township/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 333,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "001-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, prior laws, amendments, severability, penalties, effective date",
+    "first": 3,
+    "last": 17,
+    "sections": 15
+   },
+   {
+    "key": "8",
+    "file": "008-municipal-authority.md",
+    "label": "Chapter 8. Municipal authority",
+    "name": "Municipal authority",
+    "about": "Intent to organize authority, articles of incorporation",
+    "first": 22,
+    "last": 23,
+    "sections": 2
+   },
+   {
+    "key": "41",
+    "file": "041-intergovernmental-agreements.md",
+    "label": "Chapter 41. Intergovernmental agreements",
+    "name": "Intergovernmental agreements",
+    "about": "Cooperation agreement, trust agreements, participation, contracts",
+    "first": 28,
+    "last": 94,
+    "sections": 51
+   },
+   {
+    "key": "98",
+    "file": "098-adult-businesses.md",
+    "label": "Chapter 98. Adult businesses",
+    "name": "Adult businesses",
+    "about": "Location limits, licenses, public nudity, minors, hours, violations",
+    "first": 97,
+    "last": 111,
+    "sections": 15
+   },
+   {
+    "key": "105",
+    "file": "105-airport-zoning.md",
+    "label": "Chapter 105. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Airport height zones, use restrictions, permits, variances, enforcement",
+    "first": 113,
+    "last": 126,
+    "sections": 14
+   },
+   {
+    "key": "123",
+    "file": "123-building-permits.md",
+    "label": "Chapter 123. Building permits",
+    "name": "Building permits",
+    "about": "Building permit issuance, municipal liability, violations, word usage",
+    "first": 130,
+    "last": 136,
+    "sections": 7
+   },
+   {
+    "key": "137",
+    "file": "137.md",
+    "label": "Chapter 137",
+    "name": "",
+    "about": "Permit requirements, application procedures, time limits, fees, violations",
+    "first": 139,
+    "last": 151,
+    "sections": 13
+   },
+   {
+    "key": "144",
+    "file": "144-building-code.md",
+    "label": "Chapter 144. Building code",
+    "name": "Building code",
+    "about": "Construction code standards, Construction Code Act, Board of Appeals, fees",
+    "first": 155,
+    "last": 173,
+    "sections": 17
+   },
+   {
+    "key": "159",
+    "file": "159-floodplain-management.md",
+    "label": "Chapter 159. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain administrator, permits, boundary disputes, elevation, recreational vehicles",
+    "first": 177,
+    "last": 213,
+    "sections": 37
+   },
+   {
+    "key": "170",
+    "file": "170-hazardous-waste.md",
+    "label": "Chapter 170. Hazardous waste",
+    "name": "Hazardous waste",
+    "about": "Hazardous waste definitions, prohibited acts, management, penalties",
+    "first": 216,
+    "last": 219,
+    "sections": 4
+   },
+   {
+    "key": "177",
+    "file": "177-payment-of-claims.md",
+    "label": "Chapter 177. Payment of claims",
+    "name": "Payment of claims",
+    "about": "Designated officer, claim payment rules, payment procedures, fees, penalties",
+    "first": 222,
+    "last": 226,
+    "sections": 5
+   },
+   {
+    "key": "184",
+    "file": "184-junkyards.md",
+    "label": "Chapter 184. Junkyards",
+    "name": "Junkyards",
+    "about": "Junkyard licenses, storage, fencing and screening, burning, existing junkyards",
+    "first": 228,
+    "last": 240,
+    "sections": 13
+   },
+   {
+    "key": "193",
+    "file": "193.md",
+    "label": "Chapter 193",
+    "name": "",
+    "about": "Unlawful acts, violations and penalties, publication",
+    "first": 244,
+    "last": 246,
+    "sections": 3
+   },
+   {
+    "key": "200",
+    "file": "200-mobile-home-parks.md",
+    "label": "Chapter 200. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Park licenses, water, sewage, electrical systems, refuse, tenant lists, nuisances",
+    "first": 248,
+    "last": 269,
+    "sections": 22
+   },
+   {
+    "key": "211",
+    "file": "211.md",
+    "label": "Chapter 211",
+    "name": "",
+    "about": "Policy adoption, responsibility for implementation, appointment of coordinator",
+    "first": 272,
+    "last": 274,
+    "sections": 3
+   },
+   {
+    "key": "219",
+    "file": "219.md",
+    "label": "Chapter 219",
+    "name": "",
+    "about": "Prohibited acts, definitions, exceptions, public nuisances, penalties",
+    "first": 276,
+    "last": 281,
+    "sections": 6
+   },
+   {
+    "key": "228",
+    "file": "228-peddlers-and-solicitors.md",
+    "label": "Chapter 228. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddler licenses, fees, hours, street parking, fixed locations, noise",
+    "first": 283,
+    "last": 298,
+    "sections": 15
+   },
+   {
+    "key": "235",
+    "file": "235.md",
+    "label": "Chapter 235",
+    "name": "",
+    "about": "Adopted standards, amendments, construal, publication, effective date",
+    "first": 300,
+    "last": 304,
+    "sections": 5
+   },
+   {
+    "key": "241",
+    "file": "241-setbacks-and-variances.md",
+    "label": "Chapter 241. Setbacks and variances",
+    "name": "Setbacks and variances",
+    "about": "Setback requirements, nonconforming uses, variances, definitions",
+    "first": 306,
+    "last": 316,
+    "sections": 8
+   },
+   {
+    "key": "247",
+    "file": "247-sewers.md",
+    "label": "Chapter 247. Sewers",
+    "name": "Sewers",
+    "about": "Sewer charges, building sewer connections, use rules, holding tanks, maintenance agreements",
+    "first": 320,
+    "last": 347,
+    "sections": 25
+   },
+   {
+    "key": "260",
+    "file": "260.md",
+    "label": "Chapter 260",
+    "name": "",
+    "about": "Restricted activities, permits, applications, fees, inspections, emergency repairs",
+    "first": 353,
+    "last": 357,
+    "sections": 5
+   },
+   {
+    "key": "275",
+    "file": "275-local-taxes.md",
+    "label": "Chapter 275. Local taxes",
+    "name": "Local taxes",
+    "about": "Earned income tax rate, residents and nonresidents, exemptions, withholding, penalties",
+    "first": 361,
+    "last": 389,
+    "sections": 24
+   },
+   {
+    "key": "290",
+    "file": "290-traffic-and-parking.md",
+    "label": "Chapter 290. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking prohibitions, weight limits, permits, road signs, speed limits, penalties",
+    "first": 393,
+    "last": 406,
+    "sections": 12
+   },
+   {
+    "key": "304",
+    "file": "304-wireless-communications-facilities.md",
+    "label": "Chapter 304. Wireless communications facilities",
+    "name": "Wireless communications facilities",
+    "about": "Permits and fees, site plans, facilities on existing structures, violations",
+    "first": 408,
+    "last": 419,
+    "sections": 12
+   }
+  ],
+  "answers": [
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door solicitors and peddlers must carry their Township license and show it on request. They may work only 9:00 a.m. to 8:00 p.m., every day.",
+    "sections": [
+     290,
+     291
+    ],
+    "cites": [
+     {
+      "n": 290,
+      "name": "§ 228-7",
+      "file": "228-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 291,
+      "name": "§ 228-8",
+      "file": "228-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "No burning whatsoever is permitted. That section sits in the junkyard chapter, and the text shown does not say whether it reaches other property.",
+    "sections": [
+     233
+    ],
+    "cites": [
+     {
+      "n": 233,
+      "name": "§ 184-6",
+      "file": "184-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits wait until any required sewage permit is issued. Floodplain permits expire unless work starts within 180 days or a written extension is granted.",
+    "sections": [
+     133,
+     190
+    ],
+    "cites": [
+     {
+      "n": 133,
+      "name": "§ 123-4",
+      "file": "123-building-permits.md"
+     },
+     {
+      "n": 190,
+      "name": "§ 159-14",
+      "file": "159-floodplain-management.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating chapter 137 or the Residential Code can bring a fine up to $1,000 plus costs, and up to 90 days if unpaid. Each day counts separately.",
+    "sections": [
+     147,
+     162
+    ],
+    "cites": [
+     {
+      "n": 147,
+      "name": "§ 137-9",
+      "file": "137.md"
+     },
+     {
+      "n": 162,
+      "name": "§ 144-8",
+      "file": "144-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Two or more unlicensed motor vehicles or trailers on one property make it a junkyard. Inoperable cars held for salvage don't get the licensed-dealer exception.",
+    "sections": [
+     228,
+     235
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 184-1",
+      "file": "184-junkyards.md"
+     },
+     {
+      "n": 235,
+      "name": "§ 184-8",
+      "file": "184-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Any vehicle may not park on the listed sides and stretches of High School Road, Post Pond Road or State Route 29.",
+    "sections": [
+     393
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 290-1",
+      "file": "290-traffic-and-parking.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "Uniform Construction Code, the Municipal Building Code (34 Pa. Code ch. 401 to 405): adopted by § 144-13.",
+   "Residential Code for One- and Two-Family Dwellings, as amended here: adopted by reference, amended by § 144-8.",
+   "International Property Maintenance Code (upkeep, heat, screens), as amended here: amended by § 235-2."
+  ],
+  "topics": {
+   "noise": 1,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 3,
+   "traffic": 12,
+   "streets-and-sidewalks": 14,
+   "building-and-permits": 42,
+   "zoning": 40,
+   "housing-and-rentals": 26,
+   "nuisances": 17,
+   "business-licenses": 41,
+   "utilities": 49,
+   "taxes-and-fees": 37,
+   "parks-and-public-property": 4,
+   "public-offenses": 9,
+   "health": 11,
+   "emergencies": 37,
+   "enforcement": 38,
+   "government": 112
+  }
+ }
+}

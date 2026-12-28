@@ -1,0 +1,71 @@
+{
+ "us-tn-celina/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 6,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter act, organization and personnel, fiscal administration, miscellaneous",
+    "first": 1,
+    "last": 6,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of the charter and city ordinances go to the city court, presided over by a city judge, who may impose fines and costs under state law.",
+    "sections": [
+     4
+    ],
+    "cites": [
+     {
+      "n": 4,
+      "name": "Organization and personnel",
+      "file": "00-front-matter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "taxes-and-fees": 1,
+   "emergencies": 1,
+   "government": 6
+  }
+ }
+}

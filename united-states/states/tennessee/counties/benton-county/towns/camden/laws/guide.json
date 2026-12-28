@@ -1,0 +1,414 @@
+{
+ "us-tn-camden/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 117,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Council meetings, call to order, order of business, general rules of order",
+    "first": 4,
+    "last": 33,
+    "sections": 24
+   },
+   {
+    "key": "7",
+    "file": "07-explosives-and-flammable-liquids.md",
+    "label": "Chapter 7. Explosives and flammable liquids",
+    "name": "Explosives and flammable liquids",
+    "about": "Storage of explosives and flammable liquids, gasoline trucks, variances, penalties",
+    "first": 34,
+    "last": 42,
+    "sections": 8
+   },
+   {
+    "key": "8",
+    "file": "08-alcohol-sales-and-consumption.md",
+    "label": "Chapter 8. Alcohol sales and consumption",
+    "name": "Alcohol sales and consumption",
+    "about": "On-premises alcohol consumption, state alcoholic beverage code adopted",
+    "first": 43,
+    "last": 53,
+    "sections": 10
+   },
+   {
+    "key": "9",
+    "file": "09-licenses-fees-and-junkyards-1.md",
+    "label": "Chapter 9. Licenses, fees and junkyards (part 1 of 2)",
+    "name": "Licenses, fees and junkyards",
+    "about": "License terms, renewal, application fees, board applications",
+    "part": 1,
+    "parts": 2,
+    "first": 54,
+    "last": 82,
+    "sections": 23
+   },
+   {
+    "key": "9",
+    "file": "09-licenses-fees-and-junkyards-2.md",
+    "label": "Chapter 9. Licenses, fees and junkyards (part 2 of 2)",
+    "name": "Licenses, fees and junkyards",
+    "about": "Junkyard rules, stored junk, mosquito breeding, yard maintenance",
+    "part": 2,
+    "parts": 2,
+    "first": 83,
+    "last": 104,
+    "sections": 17
+   },
+   {
+    "key": "18",
+    "file": "18-sewers-wastewater-and-safety-1.md",
+    "label": "Chapter 18. Sewers, wastewater and safety (part 1 of 4)",
+    "name": "Sewers, wastewater and safety",
+    "about": "Sewer outfall repairs, septic tank use, septic cleaner registration",
+    "part": 1,
+    "parts": 4,
+    "first": 105,
+    "last": 108,
+    "sections": 4
+   },
+   {
+    "key": "18",
+    "file": "18-sewers-wastewater-and-safety-2.md",
+    "label": "Chapter 18. Sewers, wastewater and safety (part 2 of 4)",
+    "name": "Sewers, wastewater and safety",
+    "about": "Public sewer use, building sewer connections, private disposal, prohibited discharges, discharge permits",
+    "part": 2,
+    "parts": 4,
+    "first": 109,
+    "last": 109,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-sewers-wastewater-and-safety-3.md",
+    "label": "Chapter 18. Sewers, wastewater and safety (part 3 of 4)",
+    "name": "Sewers, wastewater and safety",
+    "about": "Wastewater definitions, Clean Water Act terms, pretreatment program terms",
+    "part": 3,
+    "parts": 4,
+    "first": 110,
+    "last": 110,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-sewers-wastewater-and-safety-4.md",
+    "label": "Chapter 18. Sewers, wastewater and safety (part 4 of 4)",
+    "name": "Sewers, wastewater and safety",
+    "about": "Employee safety program, inspections, imminent danger, abatement orders, penalties, accident reporting",
+    "part": 4,
+    "parts": 4,
+    "first": 111,
+    "last": 146,
+    "sections": 29
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens count as livestock here, so no one may keep them on a tract under five acres inside city limits. Loud fowl can also be cited for noise.",
+    "sections": [
+     57,
+     59
+    ],
+    "cites": [
+     {
+      "n": 57,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-1.md"
+     },
+     {
+      "n": 59,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be vaccinated against rabies, registered and wear a tag. Off the owner's property, a dog must be under control by leash, cord, chain or hand.",
+    "sections": [
+     60
+    ],
+    "cites": [
+     {
+      "n": 60,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Lot owners must cut, trim or remove weeds, grass, branches and hazards. Weeds and grass are measured as one foot or taller from the ground.",
+    "sections": [
+     86
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts, mini trucks and four-wheel off-road vehicles may not run on city streets when used regularly to carry people or in place of a licensed car.",
+    "sections": [
+     91
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "No junk cars or abandoned appliances may accumulate on property you control. A car that cannot legally run on streets, or lacks current registration, counts as junk.",
+    "sections": [
+     86
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is banned. Examples include horns, and radios or sound devices played to annoy neighbors, especially 11 P.M. to 7 A.M. Loud animals are covered too.",
+    "sections": [
+     64,
+     59
+    ],
+    "cites": [
+     {
+      "n": 64,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-1.md"
+     },
+     {
+      "n": 59,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parked vehicles must sit within 18 inches of the curb. In fire limits, no more than 72 consecutive hours without police chief approval.",
+    "sections": [
+     96
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of property abutting a sidewalk must keep it clean and, right after snow or sleet, remove all snow and ice from it.",
+    "sections": [
+     99
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Each location may hold four residential garage sales a year with no permit. Non-residential sales need a city recorder permit, applied for at least three days ahead.",
+    "sections": [
+     55
+    ],
+    "cites": [
+     {
+      "n": 55,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, canvassers, solicitors and transient merchants need a city permit. Charities, religious and patriotic groups, newsboys and wholesalers are exempt. Leave a home when asked.",
+    "sections": [
+     47,
+     67
+    ],
+    "cites": [
+     {
+      "n": 47,
+      "name": "Section",
+      "file": "08-alcohol-sales-and-consumption.md"
+     },
+     {
+      "n": 67,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be out after 11:00 P.M. unless on a legitimate errand or accompanied by a parent, guardian or adult with lawful custody.",
+    "sections": [
+     68
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unfit or dangerous structures can be designated under this procedure, with orders, complaints and hearings. If owners do not comply, the city may remove or demolish and place liens for its costs (13-403 to 13-412).",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keep premises clean. Covered containers hold 20 to 32 gallons, and container plus contents may weigh no more than 30 pounds. Drain liquids and bag garbage first. Collection follows an announced schedule.",
+    "sections": [
+     102
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Only sparklers, toy pistols and caps may be sold. Firing fireworks on city streets, or in open lots near homes or businesses, needs the mayor's advance permission.",
+    "sections": [
+     39
+    ],
+    "cites": [
+     {
+      "n": 39,
+      "name": "Section",
+      "file": "07-explosives-and-flammable-liquids.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners must confine or securely restrain any dog known to be vicious or dangerous so it cannot harm people or animals. Breeds and a definition of vicious are not in the sections shown.",
+    "sections": [
+     60
+    ],
+    "cites": [
+     {
+      "n": 60,
+      "name": "Section",
+      "file": "09-licenses-fees-and-junkyards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation of the municipal code is punished by a civil penalty of up to $500 plus costs for each separate violation. Words like misdemeanor or unlawful in the code mean a civil offense.",
+    "sections": [
+     146
+    ],
+    "cites": [
+     {
+      "n": 146,
+      "name": "V. enforcement responses",
+      "file": "18-sewers-wastewater-and-safety-4.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "building-permit",
+   "sheds",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The residential building code, which governs construction and permits, is adopted by reference (§ 12-501), so its details aren't here.",
+   "The fire code is adopted through chapter 7 (§ 7-208), so its fire safety rules aren't here."
+  ],
+  "topics": {
+   "pets-and-animals": 4,
+   "yards-and-weeds": 2,
+   "noise": 2,
+   "trash-and-burning": 1,
+   "parking-and-vehicles": 2,
+   "traffic": 7,
+   "streets-and-sidewalks": 3,
+   "building-and-permits": 11,
+   "zoning": 2,
+   "housing-and-rentals": 2,
+   "nuisances": 5,
+   "home-business": 1,
+   "business-licenses": 12,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 10,
+   "signs": 1,
+   "utilities": 21,
+   "taxes-and-fees": 4,
+   "parks-and-public-property": 1,
+   "public-offenses": 9,
+   "health": 18,
+   "enforcement": 14,
+   "government": 37
+  }
+ }
+}
