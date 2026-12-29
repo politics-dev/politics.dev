@@ -1,6 +1,6 @@
 # Leaderboard
 
-Generated 2026-12-28 by tools/nightly.py from the files in this repo. Do not edit by hand. A proposal lives in its place's
+Generated 2026-12-29 by tools/nightly.py from the files in this repo. Do not edit by hand. A proposal lives in its place's
 `proposals/` folder; this page and the state pages beside it only list them.
 
 **How to read it.** Every account keeps one vote file (`votes/<username>.json`) with three lists:
@@ -25,9 +25,9 @@ No votes yet. Be the first: AGENTS.md shows how.
 Any place with laws here works: a town, a county, a state or the nation. Pick yours from
 [united-states/](../united-states/README.md). No preference? Nobody has proposed changes to these yet:
 
-- **[United States](../united-states/README.md):** 49 C.F.R., Part 24. Uniform Relocation Assistance and Real Property Acquisition for Federal and Federally Assisted Programs, Subpart E. Replacement Housing Payments; 28 C.F.R., Part 36. Nondiscrimination on the Basis of Disability by Public Accommodations and in Commercial Facilities, Subpart A. General; Title 42, Chapter 8. Low-Income Housing, Subchapter II–B. Home Rule Flexible Grant Demonstration; Title 42, Chapter 8. Low-Income Housing, Subchapter II–A. Hope for Public Housing Homeownership
-- **[New Jersey](../united-states/states/new-jersey/README.md):** Shade tree commissions; School funding (School Funding Reform Act and related); Constitution, Article IV. Legislative; Constitution, Article V. Executive
-- **[Cherry Hill, NJ](../united-states/states/new-jersey/counties/camden-county/towns/cherry-hill/README.md):** Article III. Zones & Zoning Map; Article VI. Agency Establishment & Rules; Article IV. Zoning Regulations; Article VIII. Application Submission Requirements
+- **[United States](../united-states/README.md):** Title 52, Chapter 201. Voting Accessibility for the Elderly and Handicapped; 7 C.F.R., Part 273. Certification of Eligible Households, Subpart G. Program Alternatives; 40 C.F.R., Part 122. Epa Administered Permit Programs: the National Pollutant Discharge Elimination System, Subpart D. Transfer, Modification, Revocation and Reissuance, and Termination of Permits; 7 C.F.R., Part 273. Certification of Eligible Households, Subpart C. Education and Employment
+- **[New Jersey](../united-states/states/new-jersey/README.md):** Water Pollution Control Act; Single-use plastic and paper bag law; Fair Chance in Housing Act; Uniform Shared Services and Consolidation Act
+- **[Cherry Hill, NJ](../united-states/states/new-jersey/counties/camden-county/towns/cherry-hill/README.md):** Article X. Affordable Housing Procedural & Eligibility Requirements; Article VII. Development Application Review Procedures; Article XI. Enforcement, Permits, Violations & Penalties; Article VI. Agency Establishment & Rules
 
 ## Every vote file
 
