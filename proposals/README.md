@@ -1,6 +1,6 @@
 # Leaderboard
 
-Generated 2026-12-29 by tools/nightly.py from the files in this repo. Do not edit by hand. A proposal lives in its place's
+Generated 2026-12-30 by tools/nightly.py from the files in this repo. Do not edit by hand. A proposal lives in its place's
 `proposals/` folder; this page and the state pages beside it only list them.
 
 **How to read it.** Every account keeps one vote file (`votes/<username>.json`) with three lists:
@@ -25,9 +25,9 @@ No votes yet. Be the first: AGENTS.md shows how.
 Any place with laws here works: a town, a county, a state or the nation. Pick yours from
 [united-states/](../united-states/README.md). No preference? Nobody has proposed changes to these yet:
 
-- **[United States](../united-states/README.md):** Title 52, Chapter 201. Voting Accessibility for the Elderly and Handicapped; 7 C.F.R., Part 273. Certification of Eligible Households, Subpart G. Program Alternatives; 40 C.F.R., Part 122. Epa Administered Permit Programs: the National Pollutant Discharge Elimination System, Subpart D. Transfer, Modification, Revocation and Reissuance, and Termination of Permits; 7 C.F.R., Part 273. Certification of Eligible Households, Subpart C. Education and Employment
-- **[New Jersey](../united-states/states/new-jersey/README.md):** Water Pollution Control Act; Single-use plastic and paper bag law; Fair Chance in Housing Act; Uniform Shared Services and Consolidation Act
-- **[Cherry Hill, NJ](../united-states/states/new-jersey/counties/camden-county/towns/cherry-hill/README.md):** Article X. Affordable Housing Procedural & Eligibility Requirements; Article VII. Development Application Review Procedures; Article XI. Enforcement, Permits, Violations & Penalties; Article VI. Agency Establishment & Rules
+- **[United States](../united-states/README.md):** Title 42, Chapter 7. Social Security, Subchapter XXI. State Children’s Health Insurance Program; Title 47, Chapter 5. Wire or Radio Communication, Subchapter II. Common Carriers, Part II. Development of Competitive Markets; Title 3, Chapter 5. Extension of Certain Rights and Protections to Presidential Offices, Subchapter III. Administrative and Judicial Dispute Resolution Procedures; Title 38, Part II. General Benefits, Chapter 17. Hospital, Nursing Home, Domiciliary, and Medical Care, Subchapter VI. Sickle Cell Anemia
+- **[New Jersey](../united-states/states/new-jersey/README.md):** Fair Housing Act (affordable housing, Mount Laurel); Local Fiscal Affairs Law; Anti-Bullying Bill of Rights Act; Freshwater Wetlands Protection Act
+- **[Cherry Hill, NJ](../united-states/states/new-jersey/counties/camden-county/towns/cherry-hill/README.md):** Article III. Zones & Zoning Map; Article VIII. Application Submission Requirements; Article I. Title & Purpose; Article V. Performance & Design Standards
 
 ## Every vote file
 
