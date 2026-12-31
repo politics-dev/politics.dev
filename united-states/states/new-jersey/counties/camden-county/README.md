@@ -31,6 +31,8 @@ None in this repo yet. Know where this place publishes its code? Say so in a Git
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in New Jersey: [proposals/new-jersey.md](../../../../../proposals/new-jersey.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).
 
 ## Take part

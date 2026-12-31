@@ -26,7 +26,13 @@ Town.
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Let homeowners add an in-law suite or a backyard cottage](proposals/2026-12-31-allow-in-law-suites-and-backyard-cottages.md): Proposed, +192 points vs the current law
+- [Allow homes above the shops on Cherry Hill's commercial roads](proposals/2026-12-31-homes-above-shops-on-the-highways.md): Proposed, +108 points vs the current law
+- [Town zoning inspectors need your OK, a warrant or an emergency to enter your home](proposals/2026-12-31-inspections-need-consent-or-warrant.md): Proposed, +87 points vs the current law
+- [Don't block a wheelchair ramp or an urgent safety repair over a late tax bill](proposals/2026-12-31-wheelchair-ramps-and-safety-repairs.md): Proposed, +66 points vs the current law
+- [Fix five wrong section numbers, including the one that starts the clock on an appeal](proposals/2026-12-31-fix-broken-cross-references.md): Proposed, +23 points vs the current law
+
+Every proposal in New Jersey: [proposals/new-jersey.md](../../../../../../../proposals/new-jersey.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

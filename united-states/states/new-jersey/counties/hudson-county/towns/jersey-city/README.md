@@ -237,6 +237,8 @@ We found no section on these here, which doesn't mean there's no rule: Fireworks
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in New Jersey: [proposals/new-jersey.md](../../../../../../../proposals/new-jersey.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part
