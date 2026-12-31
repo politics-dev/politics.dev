@@ -26,6 +26,8 @@ jobs:
             !/united-states/states/new-jersey/laws/statutes/*/
       - name: What a contributor may add (tools/paths.py) and the checks built on it
         run: python3 tools/test_paths.py
+      - name: The vote count and the board, for every kind of place (tools/nightly.py)
+        run: python3 tools/test_nightly.py
       - name: Red and green edits match the text they come from (tools/law_diff.py)
         run: python3 tools/test_law_diff.py
       - name: Town codes, homepages and search (tools/codebook.py, build_places.py, find.py, law.py)
