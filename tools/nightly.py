@@ -408,7 +408,7 @@ def main():
     pages = set()
     for st in sorted(set(state_of.values())):
         folder = paths.place_folder(st, root) or "united-states"
-        name = folder.rsplit("/", 1)[1]
+        name = folder.rsplit("/", 1)[-1]   # the nation's folder, united-states, has no parent
         pages.add(f"{name}.md")
         mine = [p for p in proposals if state_of[p] == st]
         page = [f"# Proposals: {esc(name_of(st))}", "",
