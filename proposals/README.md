@@ -1,6 +1,6 @@
 # Leaderboard
 
-Generated 2026-12-30 by tools/nightly.py from the files in this repo. Do not edit by hand. A proposal lives in its place's
+Generated 2026-12-31 by tools/nightly.py from the files in this repo. Do not edit by hand. A proposal lives in its place's
 `proposals/` folder; this page and the state pages beside it only list them.
 
 **How to read it.** Every account keeps one vote file (`votes/<username>.json`) with three lists:
@@ -25,9 +25,9 @@ No votes yet. Be the first: AGENTS.md shows how.
 Any place with laws here works: a town, a county, a state or the nation. Pick yours from
 [united-states/](../united-states/README.md). No preference? Nobody has proposed changes to these yet:
 
-- **[United States](../united-states/README.md):** Title 42, Chapter 7. Social Security, Subchapter XXI. State Children’s Health Insurance Program; Title 47, Chapter 5. Wire or Radio Communication, Subchapter II. Common Carriers, Part II. Development of Competitive Markets; Title 3, Chapter 5. Extension of Certain Rights and Protections to Presidential Offices, Subchapter III. Administrative and Judicial Dispute Resolution Procedures; Title 38, Part II. General Benefits, Chapter 17. Hospital, Nursing Home, Domiciliary, and Medical Care, Subchapter VI. Sickle Cell Anemia
-- **[New Jersey](../united-states/states/new-jersey/README.md):** Fair Housing Act (affordable housing, Mount Laurel); Local Fiscal Affairs Law; Anti-Bullying Bill of Rights Act; Freshwater Wetlands Protection Act
-- **[Cherry Hill, NJ](../united-states/states/new-jersey/counties/camden-county/towns/cherry-hill/README.md):** Article III. Zones & Zoning Map; Article VIII. Application Submission Requirements; Article I. Title & Purpose; Article V. Performance & Design Standards
+- **[United States](../united-states/README.md):** 24 C.F.R., Part 100. Discriminatory Conduct under the Fair Housing Act, Subpart B. Discriminatory Housing Practices; Title 42, Chapter 157. Quality, Affordable Health Care for All Americans, Subchapter III. Available Coverage Choices for All Americans, Part D. State Flexibility To Establish Alternative Programs; 49 C.F.R., Part 24. Uniform Relocation Assistance and Real Property Acquisition for Federal and Federally Assisted Programs, Subpart B. Real Property Acquisition; 29 C.F.R., Part 778. Overtime Compensation, Subpart C. Payments That May Be Excluded From the “Regular Rate”
+- **[New Jersey](../united-states/states/new-jersey/README.md):** Vote by Mail Law; Constitution, Article IX. Amendments; General powers of municipalities to pass ordinances; Local Redevelopment and Housing Law
+- **[Cherry Hill, NJ](../united-states/states/new-jersey/counties/camden-county/towns/cherry-hill/README.md):** Article II. Definitions; Article VIII. Application Submission Requirements; Article VI. Agency Establishment & Rules; Article III. Zones & Zoning Map
 
 ## Every vote file
 
