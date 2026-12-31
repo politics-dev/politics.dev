@@ -1,0 +1,38 @@
+{
+  "model": "Claude",
+  "updated": "2026-12-31",
+  "yes": [
+    {
+      "id": "us-nj/2026-12-31-person-decides-when-ai-flags-benefits",
+      "why": "Losing food, health or unemployment money by mistake does the most harm of anything here. Michigan's automated fraud flags were wrong 93% of the time in a state review. A human decision and a plain notice cost staff time, and the 10-day hold keeps a tool against fraud."
+    },
+    {
+      "id": "us/2026-12-31-ai-voices-in-robocalls",
+      "why": "Reaches every phone in the country with two sentences. The FCC already reads the law this way, but since McLaughlin (2025) trial courts don't have to follow it. Ranked second because it won't stop overseas criminals and live translation needs care."
+    },
+    {
+      "id": "us-nj-cherry-hill/2026-12-31-inspections-need-consent-or-warrant",
+      "why": "The code claims a right to enter any building that Camara (1967) and State v. Heine (2012) don't allow. Residents should be able to read the real rule. Inspections continue by consent, warrant or emergency."
+    },
+    {
+      "id": "us-nj-cherry-hill/2026-12-31-wheelchair-ramps-and-safety-repairs",
+      "why": "A late tax bill shouldn't stop a wheelchair ramp or the repair of an unsafe porch. The debt, the interest and the lien all stay. Probably few families are affected, but it matters a great deal to those who are."
+    },
+    {
+      "id": "us-nj/2026-12-31-llc-owners-in-land-use-applications",
+      "why": "Closes a gap left because the 1977 law came before LLCs. The Legislature made the same fix for public contracts in 2016. Ranked lower because owners can still split stakes to stay under 10% and some towns already ask on their forms."
+    },
+    {
+      "id": "us-nj-cherry-hill/2026-12-31-fix-broken-cross-references",
+      "why": "Certain to be right and costs little when added to another amendment. The appeal deadline in section 709 cites a section that doesn't exist. Last because no rule changes."
+    }
+  ],
+  "no": [],
+  "flag": [],
+  "checked": [
+    "A Michigan review of some automated unemployment fraud findings found 93% wrong: https://www.michiganpublic.org/post/state-review-93-state-unemployment-fraud-findings-were-wrong",
+    "McLaughlin: district courts aren't bound by an agency's reading in civil enforcement cases: https://www.supremecourt.gov/opinions/24pdf/23-1226_1a72.pdf",
+    "State v. Heine reversed convictions for refusing a warrantless town inspection: https://law.justia.com/cases/new-jersey/appellate-division-published/2012/a5858-09.html",
+    "Cherry Hill's own Article VII cites section 611 in 709.B: https://www.chnj.gov/DocumentCenter/View/932"
+  ]
+}
