@@ -130,7 +130,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Open the auxiliary fire corps to women](proposals/2027-01-01-fire-corps-open-to-all.md): Proposed, +16 points vs the current law
 
 Every proposal in Michigan: [proposals/michigan.md](../../../../../../../proposals/michigan.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

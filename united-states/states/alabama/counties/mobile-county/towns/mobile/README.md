@@ -166,7 +166,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Fix the insurance total for small cell companies](proposals/2027-01-01-small-cell-insurance-aggregate.md): Proposed, +141 points vs the current law
+- [Fix the insurance total for small cell companies](proposals/2027-01-01-small-cell-insurance-aggregate.md): Proposed, +154 points vs the current law
 
 Every proposal in Alabama: [proposals/alabama.md](../../../../../../../proposals/alabama.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -117,7 +117,7 @@ We found no section on these here, which doesn't mean there's no rule: Dangerous
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Stop sending laundromats to a repealed law](proposals/2027-01-01-laundry-rule-without-a-law.md): Proposed, +7 points vs the current law
 
 Every proposal in Pennsylvania: [proposals/pennsylvania.md](../../../../../../../proposals/pennsylvania.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

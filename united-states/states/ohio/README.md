@@ -111,6 +111,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Ohio: [proposals/ohio.md](../../../proposals/ohio.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Ohio

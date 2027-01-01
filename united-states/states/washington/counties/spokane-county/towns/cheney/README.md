@@ -120,7 +120,7 @@ We found no section on these here, which doesn't mean there's no rule: Dog licen
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Drop an old roommate limit and fix two debris numbers](proposals/2027-01-01-roommate-rule-and-debris-numbers.md): Proposed, +26 points vs the current law
 
 Every proposal in Washington: [proposals/washington.md](../../../../../../../proposals/washington.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

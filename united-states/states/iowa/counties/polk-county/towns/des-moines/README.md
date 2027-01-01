@@ -186,7 +186,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Put the stop rule on the right street in Des Moines](proposals/2027-01-01-stop-signs-on-the-right-street.md): Proposed, +56 points vs the current law
+- [Put the stop rule on the right street in Des Moines](proposals/2027-01-01-stop-signs-on-the-right-street.md): Proposed, +81 points vs the current law
 
 Every proposal in Iowa: [proposals/iowa.md](../../../../../../../proposals/iowa.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

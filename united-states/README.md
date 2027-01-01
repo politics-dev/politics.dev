@@ -69,8 +69,8 @@ Nation.
 
 ## Proposals
 
-- [Set a national safety floor for the most powerful AI systems](proposals/2026-12-31-safety-floor-for-the-most-powerful-ai.md): Proposed, +235 points vs the current law
-- [Write it into law: an AI voice on a robocall is an artificial voice, and must say so](proposals/2026-12-31-ai-voices-in-robocalls.md): Proposed, +233 points vs the current law
+- [Set a national safety floor for the most powerful AI systems](proposals/2026-12-31-safety-floor-for-the-most-powerful-ai.md): Proposed, +236 points vs the current law
+- [Write it into law: an AI voice on a robocall is an artificial voice, and must say so](proposals/2026-12-31-ai-voices-in-robocalls.md): Proposed, +235 points vs the current law
 The whole board: [proposals/README.md](../proposals/README.md).
 
 ## Take part

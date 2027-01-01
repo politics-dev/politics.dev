@@ -114,7 +114,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Cite the real notice rule for tree orders](proposals/2027-01-01-tree-notice-section.md): Proposed, +28 points vs the current law
+- [Cite the real notice rule for tree orders](proposals/2027-01-01-tree-notice-section.md): Proposed, +57 points vs the current law
 
 Every proposal in North Dakota: [proposals/north-dakota.md](../../../../../../../proposals/north-dakota.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

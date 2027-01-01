@@ -124,7 +124,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Repeal two old crimes about unmarried couples](proposals/2027-01-01-repeal-private-life-crimes.md): Proposed, +9 points vs the current law
 
 Every proposal in Virginia: [proposals/virginia.md](../../../../../../../proposals/virginia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

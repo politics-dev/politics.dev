@@ -141,7 +141,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Keep septic fields 300 feet from a lake, not three](proposals/2027-01-01-three-hundred-feet-from-the-lake.md): Proposed, +117 points vs the current law
+- [Keep septic fields 300 feet from a lake, not three](proposals/2027-01-01-three-hundred-feet-from-the-lake.md): Proposed, +133 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

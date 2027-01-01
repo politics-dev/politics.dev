@@ -159,7 +159,7 @@ We found no section on these here, which doesn't mean there's no rule: Snow on s
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Update two state law numbers in the air rifle rule](proposals/2027-01-01-air-rifle-citations.md): Proposed, +19 points vs the current law
 
 Every proposal in Illinois: [proposals/illinois.md](../../../../../../../proposals/illinois.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

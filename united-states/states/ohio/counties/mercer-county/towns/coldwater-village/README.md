@@ -184,7 +184,9 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Judge job seekers on the job, not the disability](proposals/2027-01-01-judge-the-job-not-the-disability.md): Proposed, +12 points vs the current law
+
+Every proposal in Ohio: [proposals/ohio.md](../../../../../../../proposals/ohio.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

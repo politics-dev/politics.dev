@@ -105,7 +105,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Name San Augustine County in the emergency plan rule](proposals/2027-01-01-san-augustine-not-shelby.md): Proposed, +33 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

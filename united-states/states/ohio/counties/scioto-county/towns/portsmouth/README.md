@@ -239,6 +239,8 @@ The answers, topics and chapter names here are an AI-written guide, not the law,
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Ohio: [proposals/ohio.md](../../../../../../../proposals/ohio.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

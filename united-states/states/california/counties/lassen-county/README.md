@@ -124,7 +124,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-- [Cite the right sections in an airport height rule](proposals/2027-01-01-airport-height-rules-cite-this-chapter.md): Proposed, +86 points vs the current law
+- [Cite the right sections in an airport height rule](proposals/2027-01-01-airport-height-rules-cite-this-chapter.md): Proposed, +107 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

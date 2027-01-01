@@ -127,7 +127,7 @@ We found no section on these here, which doesn't mean there's no rule: Dog licen
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Take out a sewer discount that ended in 1982](proposals/2027-01-01-expired-sewer-discount.md): Proposed, +17 points vs the current law
 
 Every proposal in Indiana: [proposals/indiana.md](../../../../../../../proposals/indiana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

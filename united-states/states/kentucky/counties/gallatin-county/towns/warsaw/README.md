@@ -141,7 +141,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Make the curfew's exceptions cover Wednesday and Thursday too](proposals/2026-12-31-curfew-exceptions-cover-every-weeknight.md): Proposed, +200 points vs the current law
+- [Make the curfew's exceptions cover Wednesday and Thursday too](proposals/2026-12-31-curfew-exceptions-cover-every-weeknight.md): Proposed, +206 points vs the current law
 
 Every proposal in Kentucky: [proposals/kentucky.md](../../../../../../../proposals/kentucky.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

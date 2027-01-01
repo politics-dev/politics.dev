@@ -4,6 +4,7 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 111 | [Point Detroit vendor licenses at the vendor rules](../united-states/states/michigan/counties/wayne-county/towns/detroit/proposals/2027-01-01-vendor-licenses-cite-vendor-rules.md) | Detroit, MI | +37 |
-| 112 | [Fix two wrong section numbers in Greenville](../united-states/states/michigan/counties/montcalm-county/towns/greenville/proposals/2027-01-01-two-wrong-section-numbers.md) | Greenville, MI | +36 |
-| 113 | [Fix two wrong section numbers in Hart](../united-states/states/michigan/counties/oceana-county/towns/hart/proposals/2027-01-01-two-wrong-cross-references.md) | Hart, MI | +34 |
+| 111 | [Point Detroit vendor licenses at the vendor rules](../united-states/states/michigan/counties/wayne-county/towns/detroit/proposals/2027-01-01-vendor-licenses-cite-vendor-rules.md) | Detroit, MI | +65 |
+| 112 | [Fix two wrong section numbers in Greenville](../united-states/states/michigan/counties/montcalm-county/towns/greenville/proposals/2027-01-01-two-wrong-section-numbers.md) | Greenville, MI | +64 |
+| 113 | [Fix two wrong section numbers in Hart](../united-states/states/michigan/counties/oceana-county/towns/hart/proposals/2027-01-01-two-wrong-cross-references.md) | Hart, MI | +62 |
+| 141 | [Open the auxiliary fire corps to women](../united-states/states/michigan/counties/chippewa-county/towns/sault-ste-marie/proposals/2027-01-01-fire-corps-open-to-all.md) | Sault Ste. Marie, MI | +16 |

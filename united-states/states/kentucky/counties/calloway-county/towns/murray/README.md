@@ -159,7 +159,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Stop the zoning code from both allowing and banning planned homes in R-2](proposals/2026-12-31-planned-developments-in-r-2.md): Proposed, +189 points vs the current law
+- [Stop the zoning code from both allowing and banning planned homes in R-2](proposals/2026-12-31-planned-developments-in-r-2.md): Proposed, +196 points vs the current law
 
 Every proposal in Kentucky: [proposals/kentucky.md](../../../../../../../proposals/kentucky.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

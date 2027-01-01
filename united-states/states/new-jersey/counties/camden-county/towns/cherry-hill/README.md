@@ -26,11 +26,11 @@ Town.
 
 ## Proposals
 
-- [Let homeowners add an in-law suite or a backyard cottage](proposals/2026-12-31-allow-in-law-suites-and-backyard-cottages.md): Proposed, +239 points vs the current law
-- [Allow homes above the shops on Cherry Hill's commercial roads](proposals/2026-12-31-homes-above-shops-on-the-highways.md): Proposed, +231 points vs the current law
-- [Town zoning inspectors need your OK, a warrant or an emergency to enter your home](proposals/2026-12-31-inspections-need-consent-or-warrant.md): Proposed, +229 points vs the current law
-- [Don't block a wheelchair ramp or an urgent safety repair over a late tax bill](proposals/2026-12-31-wheelchair-ramps-and-safety-repairs.md): Proposed, +227 points vs the current law
-- [Fix five wrong section numbers, including the one that starts the clock on an appeal](proposals/2026-12-31-fix-broken-cross-references.md): Proposed, +223 points vs the current law
+- [Let homeowners add an in-law suite or a backyard cottage](proposals/2026-12-31-allow-in-law-suites-and-backyard-cottages.md): Proposed, +240 points vs the current law
+- [Allow homes above the shops on Cherry Hill's commercial roads](proposals/2026-12-31-homes-above-shops-on-the-highways.md): Proposed, +233 points vs the current law
+- [Town zoning inspectors need your OK, a warrant or an emergency to enter your home](proposals/2026-12-31-inspections-need-consent-or-warrant.md): Proposed, +231 points vs the current law
+- [Don't block a wheelchair ramp or an urgent safety repair over a late tax bill](proposals/2026-12-31-wheelchair-ramps-and-safety-repairs.md): Proposed, +229 points vs the current law
+- [Fix five wrong section numbers, including the one that starts the clock on an appeal](proposals/2026-12-31-fix-broken-cross-references.md): Proposed, +226 points vs the current law
 
 Every proposal in New Jersey: [proposals/new-jersey.md](../../../../../../../proposals/new-jersey.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

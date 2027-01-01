@@ -118,7 +118,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-- [Put Fairplay in Park County, twice](proposals/2027-01-01-right-county-twice.md): Proposed, +71 points vs the current law
+- [Put Fairplay in Park County, twice](proposals/2027-01-01-right-county-twice.md): Proposed, +94 points vs the current law
 
 Every proposal in Colorado: [proposals/colorado.md](../../../../../../../proposals/colorado.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

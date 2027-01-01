@@ -56,8 +56,8 @@ State.
 
 - [A doctor, not an algorithm, must read your file before insurance says no](proposals/2026-12-31-a-doctor-must-read-the-file.md): Proposed, +243 points vs the current law
 - [Cover AI companion chatbots in New Jersey's kids' online safety law](proposals/2026-12-31-ai-companions-and-kids.md): Proposed, +241 points vs the current law
-- [A person, not an AI, must decide before New Jersey cuts off someone's benefits](proposals/2026-12-31-person-decides-when-ai-flags-benefits.md): Proposed, +237 points vs the current law
-- [Make LLCs name their main owners when they ask a town for a big building approval](proposals/2026-12-31-llc-owners-in-land-use-applications.md): Proposed, +225 points vs the current law
+- [A person, not an AI, must decide before New Jersey cuts off someone's benefits](proposals/2026-12-31-person-decides-when-ai-flags-benefits.md): Proposed, +238 points vs the current law
+- [Make LLCs name their main owners when they ask a town for a big building approval](proposals/2026-12-31-llc-owners-in-land-use-applications.md): Proposed, +228 points vs the current law
 
 Every proposal in New Jersey: [proposals/new-jersey.md](../../../proposals/new-jersey.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).

@@ -140,7 +140,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fix two labels on Longview land use maps](proposals/2027-01-01-two-map-labels.md): Proposed, +24 points vs the current law
 
 Every proposal in Washington: [proposals/washington.md](../../../../../../../proposals/washington.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

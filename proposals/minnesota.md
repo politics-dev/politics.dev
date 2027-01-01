@@ -4,4 +4,4 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 114 | [Call the easement rule Easements, not Basements](../united-states/states/minnesota/counties/otter-tail-county/towns/fergus-falls/proposals/2027-01-01-easements-not-basements.md) | Fergus Falls, MN | +32 |
+| 114 | [Call the easement rule Easements, not Basements](../united-states/states/minnesota/counties/otter-tail-county/towns/fergus-falls/proposals/2027-01-01-easements-not-basements.md) | Fergus Falls, MN | +61 |

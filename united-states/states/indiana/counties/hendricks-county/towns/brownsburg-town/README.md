@@ -135,7 +135,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Cite the right trash rules in the cleanup section](proposals/2027-01-01-nuisance-rule-in-chapter-93.md): Proposed, +47 points vs the current law
+- [Cite the right trash rules in the cleanup section](proposals/2027-01-01-nuisance-rule-in-chapter-93.md): Proposed, +73 points vs the current law
 
 Every proposal in Indiana: [proposals/indiana.md](../../../../../../../proposals/indiana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
