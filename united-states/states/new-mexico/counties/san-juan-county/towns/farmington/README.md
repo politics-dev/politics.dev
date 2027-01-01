@@ -139,6 +139,8 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in New Mexico: [proposals/new-mexico.md](../../../../../../../proposals/new-mexico.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

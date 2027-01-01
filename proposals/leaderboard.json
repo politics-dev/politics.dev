@@ -67,10 +67,47 @@
   "us-fl-flagler-beach/2027-01-01-square-feet-not-dollars",
   "us-ga-nashville/2027-01-01-garbage-not-garage",
   "us-ga-rome/2027-01-01-two-pension-committee-members",
+  "us-mo-el-dorado-springs/2027-01-01-formal-bids-start-at-five-thousand",
+  "us-ok-broken-arrow/2027-01-01-sixty-days-and-the-pedicab-rules",
+  "us-tx-waxahachie/2027-01-01-three-hundred-feet-from-the-lake",
+  "us-tx-amarillo/2027-01-01-landfill-fee-words-match-the-2025-rate",
+  "us-ca-orland/2027-01-01-plumbing-penalty-not-street-trees",
+  "us-wa-whatcom-county/2027-01-01-lighting-that-does-not-create-hazards",
+  "us-ca-sacramento-county/2027-01-01-who-decides-a-subdivision-appeal",
+  "us-ny-rockland-county/2027-01-01-a-three-thousand-dollar-fine",
+  "us-wv-huntington/2027-01-01-a-date-that-exists-and-the-right-court",
+  "us-ky-mount-olivet/2027-01-01-weekend-curfew-starts-at-night",
+  "us-ca-monterey-county/2027-01-01-transfer-tax-names-its-own-section",
+  "us-al-hartselle/2027-01-01-point-the-weed-rule-at-its-notice",
+  "us-il-st-charles/2027-01-01-boat-launch-fine-in-figures",
+  "us-nm-taos-town/2027-01-01-vehicle-sale-fee-the-2023-ordinance-set",
+  "us-nv-lander-county/2027-01-01-put-the-five-back-in-five-hundred",
+  "us-la-jefferson-parish/2027-01-01-a-penalty-sentence-with-words-missing",
+  "us-ny-ithaca/2027-01-01-eighty-square-feet",
+  "us-tx-leander/2027-01-01-thirty-days-in-two-licence-rules",
+  "us-tx-brenham/2027-01-01-two-hundred-fifty-dollars-a-node",
+  "us-ca-lassen-county/2027-01-01-airport-height-rules-cite-this-chapter",
+  "us-ca-dinuba/2027-01-01-the-housing-law-is-sb-330",
+  "us-al-monroeville/2027-01-01-number-the-sewer-connection-rule",
+  "us-ca-san-francisco/2027-01-01-section-2a-249-calls-itself-by-its-name",
+  "us-va-dinwiddie-county/2027-01-01-five-acres-or-more",
   "current-law"
  ],
  "unranked": [],
  "proposals": {
+  "us-al-hartselle/2027-01-01-point-the-weed-rule-at-its-notice": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 77,
+   "score": 37,
+   "lo": 37,
+   "hi": 37,
+   "above": true
+  },
   "us-al-mobile/2027-01-01-small-cell-insurance-aggregate": {
    "status": "Proposed",
    "yes": 1,
@@ -79,9 +116,22 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 55,
-   "score": 43,
-   "lo": 43,
-   "hi": 43,
+   "score": 96,
+   "lo": 96,
+   "hi": 96,
+   "above": true
+  },
+  "us-al-monroeville/2027-01-01-number-the-sewer-connection-rule": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 87,
+   "score": 9,
+   "lo": 9,
+   "hi": 9,
    "above": true
   },
   "us-al-moundville-town/2026-12-31-one-leash-rule-for-dangerous-dogs": {
@@ -92,9 +142,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 13,
-   "score": 196,
-   "lo": 196,
-   "hi": 196,
+   "score": 209,
+   "lo": 209,
+   "hi": 209,
    "above": true
   },
   "us-ar-heber-springs/2026-12-31-surplus-sale-heading-and-missing-word": {
@@ -105,9 +155,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 15,
-   "score": 189,
-   "lo": 189,
-   "hi": 189,
+   "score": 203,
+   "lo": 203,
+   "hi": 203,
    "above": true
   },
   "us-ca-calaveras-county/2026-12-31-winter-truck-limit-ends-march-31": {
@@ -118,9 +168,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 16,
-   "score": 185,
-   "lo": 185,
-   "hi": 185,
+   "score": 200,
+   "lo": 200,
+   "hi": 200,
    "above": true
   },
   "us-ca-crescent-city/2027-01-01-sewers-connect-to-the-sewer": {
@@ -131,9 +181,22 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 58,
-   "score": 31,
-   "lo": 31,
-   "hi": 31,
+   "score": 89,
+   "lo": 89,
+   "hi": 89,
+   "above": true
+  },
+  "us-ca-dinuba/2027-01-01-the-housing-law-is-sb-330": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 86,
+   "score": 12,
+   "lo": 12,
+   "hi": 12,
    "above": true
   },
   "us-ca-humboldt-county/2027-01-01-mining-review-days-and-a-section-number": {
@@ -144,9 +207,74 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 59,
-   "score": 28,
-   "lo": 28,
-   "hi": 28,
+   "score": 86,
+   "lo": 86,
+   "hi": 86,
+   "above": true
+  },
+  "us-ca-lassen-county/2027-01-01-airport-height-rules-cite-this-chapter": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 85,
+   "score": 15,
+   "lo": 15,
+   "hi": 15,
+   "above": true
+  },
+  "us-ca-monterey-county/2027-01-01-transfer-tax-names-its-own-section": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 76,
+   "score": 40,
+   "lo": 40,
+   "hi": 40,
+   "above": true
+  },
+  "us-ca-orland/2027-01-01-plumbing-penalty-not-street-trees": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 70,
+   "score": 56,
+   "lo": 56,
+   "hi": 56,
+   "above": true
+  },
+  "us-ca-sacramento-county/2027-01-01-who-decides-a-subdivision-appeal": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 72,
+   "score": 51,
+   "lo": 51,
+   "hi": 51,
+   "above": true
+  },
+  "us-ca-san-francisco/2027-01-01-section-2a-249-calls-itself-by-its-name": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 88,
+   "score": 6,
+   "lo": 6,
+   "hi": 6,
    "above": true
   },
   "us-ca-san-jose/2027-01-01-police-and-fire-health-contribution": {
@@ -157,9 +285,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 45,
-   "score": 80,
-   "lo": 80,
-   "hi": 80,
+   "score": 123,
+   "lo": 123,
+   "hi": 123,
    "above": true
   },
   "us-ca-ventura-county/2027-01-01-eaves-two-and-a-half-feet": {
@@ -170,9 +298,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 56,
-   "score": 39,
-   "lo": 39,
-   "hi": 39,
+   "score": 94,
+   "lo": 94,
+   "hi": 94,
    "above": true
   },
   "us-fl-flagler-beach/2027-01-01-square-feet-not-dollars": {
@@ -183,9 +311,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 63,
-   "score": 12,
-   "lo": 12,
-   "hi": 12,
+   "score": 75,
+   "lo": 75,
+   "hi": 75,
    "above": true
   },
   "us-fl-okaloosa-county/2026-12-31-three-cent-gas-tax-heading": {
@@ -196,9 +324,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 17,
-   "score": 181,
-   "lo": 181,
-   "hi": 181,
+   "score": 197,
+   "lo": 197,
+   "hi": 197,
    "above": true
   },
   "us-fl-orange-county/2027-01-01-eighty-percent-and-the-nr-district": {
@@ -209,9 +337,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 53,
-   "score": 50,
-   "lo": 50,
-   "hi": 50,
+   "score": 102,
+   "lo": 102,
+   "hi": 102,
    "above": true
   },
   "us-ga-ashburn/2026-12-31-one-curfew-age": {
@@ -222,9 +350,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 12,
-   "score": 200,
-   "lo": 200,
-   "hi": 200,
+   "score": 211,
+   "lo": 211,
+   "hi": 211,
    "above": true
   },
   "us-ga-augusta-richmond-county-consolidated-government-balance/2026-12-31-quote-rule-the-1997-ordinance-adopted": {
@@ -235,9 +363,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 14,
-   "score": 192,
-   "lo": 192,
-   "hi": 192,
+   "score": 206,
+   "lo": 206,
+   "hi": 206,
    "above": true
   },
   "us-ga-covington/2027-01-01-three-hundred-thousand-dollars": {
@@ -248,9 +376,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 57,
-   "score": 35,
-   "lo": 35,
-   "hi": 35,
+   "score": 91,
+   "lo": 91,
+   "hi": 91,
    "above": true
   },
   "us-ga-echols-county/2026-12-31-two-wrong-numbers": {
@@ -261,9 +389,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 18,
-   "score": 177,
-   "lo": 177,
-   "hi": 177,
+   "score": 195,
+   "lo": 195,
+   "hi": 195,
    "above": true
   },
   "us-ga-fort-oglethorpe/2027-01-01-one-hundred-feet-and-sewer-typos": {
@@ -274,9 +402,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 54,
-   "score": 47,
-   "lo": 47,
-   "hi": 47,
+   "score": 99,
+   "lo": 99,
+   "hi": 99,
    "above": true
   },
   "us-ga-jackson-county/2027-01-01-palm-reading-fee-the-state-allows": {
@@ -287,9 +415,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 42,
-   "score": 91,
-   "lo": 91,
-   "hi": 91,
+   "score": 131,
+   "lo": 131,
+   "hi": 131,
    "above": true
   },
   "us-ga-lumpkin-county/2026-12-31-four-year-terms-and-a-stray-comma": {
@@ -300,9 +428,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 27,
-   "score": 145,
-   "lo": 145,
-   "hi": 145,
+   "score": 170,
+   "lo": 170,
+   "hi": 170,
    "above": true
   },
   "us-ga-moultrie/2026-12-31-one-age-for-officials-children-and-the-right-code-name": {
@@ -313,9 +441,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 30,
-   "score": 134,
-   "lo": 134,
-   "hi": 134,
+   "score": 162,
+   "lo": 162,
+   "hi": 162,
    "above": true
   },
   "us-ga-nashville/2027-01-01-garbage-not-garage": {
@@ -326,9 +454,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 64,
-   "score": 8,
-   "lo": 8,
-   "hi": 8,
+   "score": 73,
+   "lo": 73,
+   "hi": 73,
    "above": true
   },
   "us-ga-rome/2027-01-01-two-pension-committee-members": {
@@ -339,9 +467,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 65,
-   "score": 4,
-   "lo": 4,
-   "hi": 4,
+   "score": 70,
+   "lo": 70,
+   "hi": 70,
    "above": true
   },
   "us-ga-winterville/2026-12-31-one-minimum-age-to-run-for-council": {
@@ -352,9 +480,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 26,
-   "score": 148,
-   "lo": 148,
-   "hi": 148,
+   "score": 173,
+   "lo": 173,
+   "hi": 173,
    "above": true
   },
   "us-ia-decorah/2027-01-01-three-dollars-and-ten-cents": {
@@ -365,9 +493,22 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 60,
-   "score": 24,
-   "lo": 24,
-   "hi": 24,
+   "score": 83,
+   "lo": 83,
+   "hi": 83,
+   "above": true
+  },
+  "us-il-st-charles/2027-01-01-boat-launch-fine-in-figures": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 78,
+   "score": 34,
+   "lo": 34,
+   "hi": 34,
    "above": true
   },
   "us-il-tuscola/2026-12-31-bid-heading-matches-the-20000-rule": {
@@ -378,9 +519,22 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 39,
-   "score": 102,
-   "lo": 102,
-   "hi": 102,
+   "score": 139,
+   "lo": 139,
+   "hi": 139,
+   "above": true
+  },
+  "us-ky-mount-olivet/2027-01-01-weekend-curfew-starts-at-night": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 75,
+   "score": 43,
+   "lo": 43,
+   "hi": 43,
    "above": true
   },
   "us-ky-murray/2026-12-31-planned-developments-in-r-2": {
@@ -391,9 +545,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 29,
-   "score": 137,
-   "lo": 137,
-   "hi": 137,
+   "score": 165,
+   "lo": 165,
+   "hi": 165,
    "above": true
   },
   "us-ky-shelbyville/2026-12-31-ten-inch-grass-rule-in-the-fine-table": {
@@ -404,9 +558,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 21,
-   "score": 166,
-   "lo": 166,
-   "hi": 166,
+   "score": 187,
+   "lo": 187,
+   "hi": 187,
    "above": true
   },
   "us-ky-warsaw/2026-12-31-curfew-exceptions-cover-every-weeknight": {
@@ -417,9 +571,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 23,
-   "score": 159,
-   "lo": 159,
-   "hi": 159,
+   "score": 181,
+   "lo": 181,
+   "hi": 181,
    "above": true
   },
   "us-la-iberia-parish/2026-12-31-say-how-to-bag-garbage": {
@@ -430,9 +584,22 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 32,
-   "score": 127,
-   "lo": 127,
-   "hi": 127,
+   "score": 157,
+   "lo": 157,
+   "hi": 157,
+   "above": true
+  },
+  "us-la-jefferson-parish/2027-01-01-a-penalty-sentence-with-words-missing": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 81,
+   "score": 26,
+   "lo": 26,
+   "hi": 26,
    "above": true
   },
   "us-la-st-tammany-parish/2026-12-31-animal-pens-20-feet-in-both-sentences": {
@@ -443,9 +610,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 37,
-   "score": 109,
-   "lo": 109,
-   "hi": 109,
+   "score": 144,
+   "lo": 144,
+   "hi": 144,
    "above": true
   },
   "us-ma-fitchburg/2026-12-31-one-set-of-noise-limits": {
@@ -456,9 +623,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 41,
-   "score": 94,
-   "lo": 94,
-   "hi": 94,
+   "score": 133,
+   "lo": 133,
+   "hi": 133,
    "above": true
   },
   "us-md-rockville/2026-12-31-electrical-amendments-name-the-2023-code": {
@@ -469,9 +636,22 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 34,
-   "score": 119,
-   "lo": 119,
-   "hi": 119,
+   "score": 152,
+   "lo": 152,
+   "hi": 152,
+   "above": true
+  },
+  "us-mo-el-dorado-springs/2027-01-01-formal-bids-start-at-five-thousand": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 66,
+   "score": 67,
+   "lo": 67,
+   "hi": 67,
    "above": true
   },
   "us-mo-lamar/2026-12-31-one-set-of-leaf-burning-hours": {
@@ -482,9 +662,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 25,
-   "score": 152,
-   "lo": 152,
-   "hi": 152,
+   "score": 176,
+   "lo": 176,
+   "hi": 176,
    "above": true
   },
   "us-mo-mountain-grove/2026-12-31-let-licensed-chickens-past-the-fowl-ban": {
@@ -495,9 +675,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 19,
-   "score": 174,
-   "lo": 174,
-   "hi": 174,
+   "score": 192,
+   "lo": 192,
+   "hi": 192,
    "above": true
   },
   "us-ms-batesville/2026-12-31-franchise-term-insurance-figure-and-dog-citations": {
@@ -508,9 +688,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 31,
-   "score": 130,
-   "lo": 130,
-   "hi": 130,
+   "score": 160,
+   "lo": 160,
+   "hi": 160,
    "above": true
   },
   "us-ms-kosciusko/2026-12-31-three-day-sales-and-a-midnight-curfew": {
@@ -521,9 +701,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 22,
-   "score": 163,
-   "lo": 163,
-   "hi": 163,
+   "score": 184,
+   "lo": 184,
+   "hi": 184,
    "above": true
   },
   "us-mt-circle-town/2026-12-31-six-hens-and-the-older-animal-bans": {
@@ -534,9 +714,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 20,
-   "score": 170,
-   "lo": 170,
-   "hi": 170,
+   "score": 189,
+   "lo": 189,
+   "hi": 189,
    "above": true
   },
   "us-mt-columbus-town/2026-12-31-fence-ban-follows-the-zoning-rule": {
@@ -547,9 +727,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 36,
-   "score": 112,
-   "lo": 112,
-   "hi": 112,
+   "score": 146,
+   "lo": 146,
+   "hi": 146,
    "above": true
   },
   "us-mt-deer-lodge/2026-12-31-electric-fences-in-the-as-district": {
@@ -560,9 +740,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 35,
-   "score": 116,
-   "lo": 116,
-   "hi": 116,
+   "score": 149,
+   "lo": 149,
+   "hi": 149,
    "above": true
   },
   "us-mt-livingston/2026-12-31-one-closing-time-for-the-cemetery": {
@@ -573,9 +753,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 28,
-   "score": 141,
-   "lo": 141,
-   "hi": 141,
+   "score": 168,
+   "lo": 168,
+   "hi": 168,
    "above": true
   },
   "us-nd-minot/2026-12-31-retire-the-1999-electrical-code": {
@@ -586,9 +766,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 33,
-   "score": 123,
-   "lo": 123,
-   "hi": 123,
+   "score": 154,
+   "lo": 154,
+   "hi": 154,
    "above": true
   },
   "us-ne-kearney/2026-12-31-abandoned-car-heading-says-250": {
@@ -599,9 +779,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 38,
-   "score": 105,
-   "lo": 105,
-   "hi": 105,
+   "score": 141,
+   "lo": 141,
+   "hi": 141,
    "above": true
   },
   "us-ne-randolph/2026-12-31-summer-and-school-year-curfew-hours": {
@@ -612,9 +792,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 40,
-   "score": 98,
-   "lo": 98,
-   "hi": 98,
+   "score": 136,
+   "lo": 136,
+   "hi": 136,
    "above": true
   },
   "us-nj-cherry-hill/2026-12-31-allow-in-law-suites-and-backyard-cottages": {
@@ -625,9 +805,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 3,
-   "score": 235,
-   "lo": 235,
-   "hi": 235,
+   "score": 237,
+   "lo": 237,
+   "hi": 237,
    "above": true
   },
   "us-nj-cherry-hill/2026-12-31-fix-broken-cross-references": {
@@ -638,9 +818,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 11,
-   "score": 204,
-   "lo": 204,
-   "hi": 204,
+   "score": 214,
+   "lo": 214,
+   "hi": 214,
    "above": true
   },
   "us-nj-cherry-hill/2026-12-31-homes-above-shops-on-the-highways": {
@@ -651,9 +831,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 7,
-   "score": 219,
-   "lo": 219,
-   "hi": 219,
+   "score": 225,
+   "lo": 225,
+   "hi": 225,
    "above": true
   },
   "us-nj-cherry-hill/2026-12-31-inspections-need-consent-or-warrant": {
@@ -664,9 +844,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 8,
-   "score": 215,
-   "lo": 215,
-   "hi": 215,
+   "score": 223,
+   "lo": 223,
+   "hi": 223,
    "above": true
   },
   "us-nj-cherry-hill/2026-12-31-wheelchair-ramps-and-safety-repairs": {
@@ -677,9 +857,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 9,
-   "score": 211,
-   "lo": 211,
-   "hi": 211,
+   "score": 220,
+   "lo": 220,
+   "hi": 220,
    "above": true
   },
   "us-nj/2026-12-31-a-doctor-must-read-the-file": {
@@ -703,9 +883,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 2,
-   "score": 239,
-   "lo": 239,
-   "hi": 239,
+   "score": 240,
+   "lo": 240,
+   "hi": 240,
    "above": true
   },
   "us-nj/2026-12-31-llc-owners-in-land-use-applications": {
@@ -716,9 +896,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 10,
-   "score": 207,
-   "lo": 207,
-   "hi": 207,
+   "score": 217,
+   "lo": 217,
+   "hi": 217,
    "above": true
   },
   "us-nj/2026-12-31-person-decides-when-ai-flags-benefits": {
@@ -729,9 +909,74 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 4,
-   "score": 231,
-   "lo": 231,
-   "hi": 231,
+   "score": 234,
+   "lo": 234,
+   "hi": 234,
+   "above": true
+  },
+  "us-nm-taos-town/2027-01-01-vehicle-sale-fee-the-2023-ordinance-set": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 79,
+   "score": 32,
+   "lo": 32,
+   "hi": 32,
+   "above": true
+  },
+  "us-nv-lander-county/2027-01-01-put-the-five-back-in-five-hundred": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 80,
+   "score": 29,
+   "lo": 29,
+   "hi": 29,
+   "above": true
+  },
+  "us-ny-ithaca/2027-01-01-eighty-square-feet": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 82,
+   "score": 23,
+   "lo": 23,
+   "hi": 23,
+   "above": true
+  },
+  "us-ny-rockland-county/2027-01-01-a-three-thousand-dollar-fine": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 73,
+   "score": 48,
+   "lo": 48,
+   "hi": 48,
+   "above": true
+  },
+  "us-ok-broken-arrow/2027-01-01-sixty-days-and-the-pedicab-rules": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 67,
+   "score": 64,
+   "lo": 64,
+   "hi": 64,
    "above": true
   },
   "us-ok-lawton/2026-12-31-plumbing-edition-and-a-date-that-exists": {
@@ -742,9 +987,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 24,
-   "score": 156,
-   "lo": 156,
-   "hi": 156,
+   "score": 178,
+   "lo": 178,
+   "hi": 178,
    "above": true
   },
   "us-pa-reading/2027-01-01-one-due-date-for-the-local-services-tax": {
@@ -755,9 +1000,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 44,
-   "score": 83,
-   "lo": 83,
-   "hi": 83,
+   "score": 125,
+   "lo": 125,
+   "hi": 125,
    "above": true
   },
   "us-ri-warwick/2027-01-01-one-deadline-for-junk-cars": {
@@ -768,9 +1013,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 48,
-   "score": 69,
-   "lo": 69,
-   "hi": 69,
+   "score": 115,
+   "lo": 115,
+   "hi": 115,
    "above": true
   },
   "us-sd-selby/2027-01-01-one-garbage-fee-and-one-front-yard-rule": {
@@ -781,9 +1026,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 49,
-   "score": 65,
-   "lo": 65,
-   "hi": 65,
+   "score": 112,
+   "lo": 112,
+   "hi": 112,
    "above": true
   },
   "us-tn-chattanooga/2027-01-01-let-the-2023-noise-hours-apply": {
@@ -794,9 +1039,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 46,
-   "score": 76,
-   "lo": 76,
-   "hi": 76,
+   "score": 120,
+   "lo": 120,
+   "hi": 120,
    "above": true
   },
   "us-tn-paris/2027-01-01-beer-rule-heading-says-twenty-one": {
@@ -807,6 +1052,45 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 61,
+   "score": 81,
+   "lo": 81,
+   "hi": 81,
+   "above": true
+  },
+  "us-tx-amarillo/2027-01-01-landfill-fee-words-match-the-2025-rate": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 69,
+   "score": 59,
+   "lo": 59,
+   "hi": 59,
+   "above": true
+  },
+  "us-tx-brenham/2027-01-01-two-hundred-fifty-dollars-a-node": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 84,
+   "score": 17,
+   "lo": 17,
+   "hi": 17,
+   "above": true
+  },
+  "us-tx-leander/2027-01-01-thirty-days-in-two-licence-rules": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 83,
    "score": 20,
    "lo": 20,
    "hi": 20,
@@ -820,9 +1104,35 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 62,
-   "score": 16,
-   "lo": 16,
-   "hi": 16,
+   "score": 78,
+   "lo": 78,
+   "hi": 78,
+   "above": true
+  },
+  "us-tx-waxahachie/2027-01-01-three-hundred-feet-from-the-lake": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 68,
+   "score": 62,
+   "lo": 62,
+   "hi": 62,
+   "above": true
+  },
+  "us-va-dinwiddie-county/2027-01-01-five-acres-or-more": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 89,
+   "score": 3,
+   "lo": 3,
+   "hi": 3,
    "above": true
   },
   "us-wa-aberdeen/2027-01-01-amend-the-fire-code-the-city-uses": {
@@ -833,9 +1143,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 47,
-   "score": 72,
-   "lo": 72,
-   "hi": 72,
+   "score": 118,
+   "lo": 118,
+   "hi": 118,
    "above": true
   },
   "us-wa-dayton/2027-01-01-city-hall-zip-code": {
@@ -846,9 +1156,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 51,
-   "score": 58,
-   "lo": 58,
-   "hi": 58,
+   "score": 107,
+   "lo": 107,
+   "hi": 107,
    "above": true
   },
   "us-wa-port-angeles/2027-01-01-five-drug-free-housing-projects": {
@@ -859,9 +1169,35 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 52,
+   "score": 104,
+   "lo": 104,
+   "hi": 104,
+   "above": true
+  },
+  "us-wa-whatcom-county/2027-01-01-lighting-that-does-not-create-hazards": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 71,
    "score": 54,
    "lo": 54,
    "hi": 54,
+   "above": true
+  },
+  "us-wv-huntington/2027-01-01-a-date-that-exists-and-the-right-court": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 74,
+   "score": 45,
+   "lo": 45,
+   "hi": 45,
    "above": true
   },
   "us-wv-ranson-corporation/2027-01-01-polls-close-at-seven-thirty": {
@@ -872,9 +1208,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 43,
-   "score": 87,
-   "lo": 87,
-   "hi": 87,
+   "score": 128,
+   "lo": 128,
+   "hi": 128,
    "above": true
   },
   "us-wv-weirton/2027-01-01-hotel-tax-is-six-percent": {
@@ -885,9 +1221,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 50,
-   "score": 61,
-   "lo": 61,
-   "hi": 61,
+   "score": 110,
+   "lo": 110,
+   "hi": 110,
    "above": true
   },
   "us/2026-12-31-ai-voices-in-robocalls": {
@@ -898,9 +1234,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 6,
-   "score": 223,
-   "lo": 223,
-   "hi": 223,
+   "score": 228,
+   "lo": 228,
+   "hi": 228,
    "above": true
   },
   "us/2026-12-31-safety-floor-for-the-most-powerful-ai": {
@@ -911,9 +1247,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 5,
-   "score": 227,
-   "lo": 227,
-   "hi": 227,
+   "score": 231,
+   "lo": 231,
+   "hi": 231,
    "above": true
   }
  },
@@ -988,7 +1324,31 @@
     "us-tx-lytle/2027-01-01-seven-zoning-districts",
     "us-fl-flagler-beach/2027-01-01-square-feet-not-dollars",
     "us-ga-nashville/2027-01-01-garbage-not-garage",
-    "us-ga-rome/2027-01-01-two-pension-committee-members"
+    "us-ga-rome/2027-01-01-two-pension-committee-members",
+    "us-mo-el-dorado-springs/2027-01-01-formal-bids-start-at-five-thousand",
+    "us-ok-broken-arrow/2027-01-01-sixty-days-and-the-pedicab-rules",
+    "us-tx-waxahachie/2027-01-01-three-hundred-feet-from-the-lake",
+    "us-tx-amarillo/2027-01-01-landfill-fee-words-match-the-2025-rate",
+    "us-ca-orland/2027-01-01-plumbing-penalty-not-street-trees",
+    "us-wa-whatcom-county/2027-01-01-lighting-that-does-not-create-hazards",
+    "us-ca-sacramento-county/2027-01-01-who-decides-a-subdivision-appeal",
+    "us-ny-rockland-county/2027-01-01-a-three-thousand-dollar-fine",
+    "us-wv-huntington/2027-01-01-a-date-that-exists-and-the-right-court",
+    "us-ky-mount-olivet/2027-01-01-weekend-curfew-starts-at-night",
+    "us-ca-monterey-county/2027-01-01-transfer-tax-names-its-own-section",
+    "us-al-hartselle/2027-01-01-point-the-weed-rule-at-its-notice",
+    "us-il-st-charles/2027-01-01-boat-launch-fine-in-figures",
+    "us-nm-taos-town/2027-01-01-vehicle-sale-fee-the-2023-ordinance-set",
+    "us-nv-lander-county/2027-01-01-put-the-five-back-in-five-hundred",
+    "us-la-jefferson-parish/2027-01-01-a-penalty-sentence-with-words-missing",
+    "us-ny-ithaca/2027-01-01-eighty-square-feet",
+    "us-tx-leander/2027-01-01-thirty-days-in-two-licence-rules",
+    "us-tx-brenham/2027-01-01-two-hundred-fifty-dollars-a-node",
+    "us-ca-lassen-county/2027-01-01-airport-height-rules-cite-this-chapter",
+    "us-ca-dinuba/2027-01-01-the-housing-law-is-sb-330",
+    "us-al-monroeville/2027-01-01-number-the-sewer-connection-rule",
+    "us-ca-san-francisco/2027-01-01-section-2a-249-calls-itself-by-its-name",
+    "us-va-dinwiddie-county/2027-01-01-five-acres-or-more"
    ],
    "no": [],
    "flag": [],
@@ -1057,7 +1417,31 @@
     "us-tx-lytle/2027-01-01-seven-zoning-districts": "The chapter says five zoning districts and lists seven. It is one word, and the whole zoning map rests on that sentence.",
     "us-fl-flagler-beach/2027-01-01-square-feet-not-dollars": "Lots are measured in square feet, not dollars. It is a harmless slip that costs almost nothing to correct.",
     "us-ga-nashville/2027-01-01-garbage-not-garage": "The city runs garbage service, not garages. One missing letter goes back into the list of accounts it protects.",
-    "us-ga-rome/2027-01-01-two-pension-committee-members": "\"Two (3)\" cannot be followed. Two matches the word and the list above it, as long as the plan administrator agrees."
+    "us-ga-rome/2027-01-01-two-pension-committee-members": "\"Two (3)\" cannot be followed. Two matches the word and the list above it, as long as the plan administrator agrees.",
+    "us-mo-el-dorado-springs/2027-01-01-formal-bids-start-at-five-thousand": "A stray digit turns a $5,000 bidding limit into $45,000. Residents deserve sealed bids on the purchases the heading and the words promise.",
+    "us-ok-broken-arrow/2027-01-01-sixty-days-and-the-pedicab-rules": "Nobody should face a jail term that says both 90 and 60 days. The city's own top penalty is 60, and the pedicab rule should cite the pedicab rules.",
+    "us-tx-waxahachie/2027-01-01-three-hundred-feet-from-the-lake": "Three feet between a septic field and a lake protects nothing. The figure says 300, so the words should too.",
+    "us-tx-amarillo/2027-01-01-landfill-fee-words-match-the-2025-rate": "The signed 2025 ordinance raised the landfill fee to $39.49 and left the old words behind. This one is certain.",
+    "us-ca-orland/2027-01-01-plumbing-penalty-not-street-trees": "A plumbing penalty should not send people to the street tree rules. Every sister chapter cites the right section.",
+    "us-wa-whatcom-county/2027-01-01-lighting-that-does-not-create-hazards": "As printed, the rule asks shops to create lighting hazards. Four sister sections show the missing word is \"not.\"",
+    "us-ca-sacramento-county/2027-01-01-who-decides-a-subdivision-appeal": "People need to know whose decision ends an appeal. The section names one body to hear it and another to make it final.",
+    "us-ny-rockland-county/2027-01-01-a-three-thousand-dollar-fine": "A criminal fine should be one number. \"Three $3,000\" is not one.",
+    "us-wv-huntington/2027-01-01-a-date-that-exists-and-the-right-court": "Businesses get 60 days to appeal this tax, so the rule should name the right court. June also has 30 days.",
+    "us-ky-mount-olivet/2027-01-01-weekend-curfew-starts-at-night": "As printed, teenagers are barred from the streets from 11 in the morning on weekends. The rule says night, so it should say p.m.",
+    "us-ca-monterey-county/2027-01-01-transfer-tax-names-its-own-section": "The rule on who pays the transfer tax points to the sales tax. The right section is one line above it.",
+    "us-al-hartselle/2027-01-01-point-the-weed-rule-at-its-notice": "People can be charged with a misdemeanor under this rule, so the notice it depends on should be cited correctly.",
+    "us-il-st-charles/2027-01-01-boat-launch-fine-in-figures": "The words say $750 and the figure says $250. The same sentence two sections later has both at $750.",
+    "us-nm-taos-town/2027-01-01-vehicle-sale-fee-the-2023-ordinance-set": "The code prints two fees, and the ordinance it cites sets a third. The town's own adopted schedule says $75, though the clerk should confirm it.",
+    "us-nv-lander-county/2027-01-01-put-the-five-back-in-five-hundred": "A fine \"not over hundred dollars\" has a word missing. Two other county chapters use the same sentence with five hundred. The 2025 ordinance should be checked.",
+    "us-la-jefferson-parish/2027-01-01-a-penalty-sentence-with-words-missing": "A person cannot be fined thirty days. Making it a jail term is the only reading that fits, though the missing top fine still needs the parish attorney.",
+    "us-ny-ithaca/2027-01-01-eighty-square-feet": "A minimum bedroom size should be measured in square feet, as the same sentence does for kitchens.",
+    "us-tx-leander/2027-01-01-thirty-days-in-two-licence-rules": "The publisher flagged 39 days as odd, and the renewal rule uses 30 in the same sentence. The suspension number is likely the same slip.",
+    "us-tx-brenham/2027-01-01-two-hundred-fifty-dollars-a-node": "State law and the city's own permit form say $250. The words are only out of order.",
+    "us-ca-lassen-county/2027-01-01-airport-height-rules-cite-this-chapter": "A rule that protects existing homes and trees near an airport should name the right limits. They are in the two sections above it.",
+    "us-ca-dinuba/2027-01-01-the-housing-law-is-sb-330": "Two sections say SB 330 and one says SB 333. Apartment builders should be sent to the right law.",
+    "us-al-monroeville/2027-01-01-number-the-sewer-connection-rule": "A section numbered 21-218 inside chapter 17 is hard to find and cite. The number before and after show what it should be.",
+    "us-ca-san-francisco/2027-01-01-section-2a-249-calls-itself-by-its-name": "The city's own footnote says this reference was missed in 2021. It now points to a different program.",
+    "us-va-dinwiddie-county/2027-01-01-five-acres-or-more": "\"Five acres are more\" is a harmless slip. It costs almost nothing to fix with the next zoning change."
    },
    "agree": 1.0
   }

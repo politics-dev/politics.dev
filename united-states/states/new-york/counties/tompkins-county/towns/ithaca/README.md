@@ -194,7 +194,9 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Measure a bedroom in square feet, not feet](proposals/2027-01-01-eighty-square-feet.md): Proposed, +23 points vs the current law
+
+Every proposal in New York: [proposals/new-york.md](../../../../../../../proposals/new-york.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

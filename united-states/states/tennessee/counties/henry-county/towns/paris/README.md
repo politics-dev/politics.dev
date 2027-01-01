@@ -125,7 +125,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Make the beer rule's heading say 21, like the rule](proposals/2027-01-01-beer-rule-heading-says-twenty-one.md): Proposed, +20 points vs the current law
+- [Make the beer rule's heading say 21, like the rule](proposals/2027-01-01-beer-rule-heading-says-twenty-one.md): Proposed, +81 points vs the current law
 
 Every proposal in Tennessee: [proposals/tennessee.md](../../../../../../../proposals/tennessee.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

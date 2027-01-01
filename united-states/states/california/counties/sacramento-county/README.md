@@ -165,7 +165,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Say who decides a subdivision appeal](proposals/2027-01-01-who-decides-a-subdivision-appeal.md): Proposed, +51 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

@@ -4,4 +4,4 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 60 | [Take a leftover word out of the sewer rate](../united-states/states/iowa/counties/winneshiek-county/towns/decorah/proposals/2027-01-01-three-dollars-and-ten-cents.md) | Decorah, IA | +24 |
+| 60 | [Take a leftover word out of the sewer rate](../united-states/states/iowa/counties/winneshiek-county/towns/decorah/proposals/2027-01-01-three-dollars-and-ten-cents.md) | Decorah, IA | +83 |

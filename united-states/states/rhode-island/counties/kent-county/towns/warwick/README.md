@@ -148,7 +148,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Give one deadline for moving a junk car](proposals/2027-01-01-one-deadline-for-junk-cars.md): Proposed, +69 points vs the current law
+- [Give one deadline for moving a junk car](proposals/2027-01-01-one-deadline-for-junk-cars.md): Proposed, +115 points vs the current law
 
 Every proposal in Rhode Island: [proposals/rhode-island.md](../../../../../../../proposals/rhode-island.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

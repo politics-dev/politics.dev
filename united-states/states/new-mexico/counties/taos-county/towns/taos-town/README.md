@@ -121,7 +121,9 @@ We found no section on these here, which doesn't mean there's no rule: Dog licen
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Charge the vehicle sale fee the 2023 ordinance set: $75](proposals/2027-01-01-vehicle-sale-fee-the-2023-ordinance-set.md): Proposed, +32 points vs the current law
+
+Every proposal in New Mexico: [proposals/new-mexico.md](../../../../../../../proposals/new-mexico.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

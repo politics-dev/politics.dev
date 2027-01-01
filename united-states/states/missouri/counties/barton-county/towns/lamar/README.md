@@ -124,7 +124,7 @@ We found no section on these here, which doesn't mean there's no rule: Snow on s
 
 ## Proposals
 
-- [Keep the leaf-burning hours in one place](proposals/2026-12-31-one-set-of-leaf-burning-hours.md): Proposed, +152 points vs the current law
+- [Keep the leaf-burning hours in one place](proposals/2026-12-31-one-set-of-leaf-burning-hours.md): Proposed, +176 points vs the current law
 
 Every proposal in Missouri: [proposals/missouri.md](../../../../../../../proposals/missouri.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

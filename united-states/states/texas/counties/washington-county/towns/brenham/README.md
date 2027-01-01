@@ -131,7 +131,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fix a small cell fee that reads two fifty hundred dollars](proposals/2027-01-01-two-hundred-fifty-dollars-a-node.md): Proposed, +17 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

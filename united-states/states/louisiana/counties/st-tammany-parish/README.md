@@ -158,7 +158,7 @@ We found no section on these here, which doesn't mean there's no rule: Fireworks
 
 ## Proposals
 
-- [Use one distance for animal pens: 20 feet](proposals/2026-12-31-animal-pens-20-feet-in-both-sentences.md): Proposed, +109 points vs the current law
+- [Use one distance for animal pens: 20 feet](proposals/2026-12-31-animal-pens-20-feet-in-both-sentences.md): Proposed, +144 points vs the current law
 
 Every proposal in Louisiana: [proposals/louisiana.md](../../../../../proposals/louisiana.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

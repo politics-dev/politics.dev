@@ -4,4 +4,5 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 24 | [Fix a deadline of June 31 and an outdated plumbing edition](../united-states/states/oklahoma/counties/comanche-county/towns/lawton/proposals/2026-12-31-plumbing-edition-and-a-date-that-exists.md) | Lawton, OK | +156 |
+| 24 | [Fix a deadline of June 31 and an outdated plumbing edition](../united-states/states/oklahoma/counties/comanche-county/towns/lawton/proposals/2026-12-31-plumbing-edition-and-a-date-that-exists.md) | Lawton, OK | +178 |
+| 67 | [Settle a jail term that says both 90 and 60 days](../united-states/states/oklahoma/counties/tulsa-county/towns/broken-arrow/proposals/2027-01-01-sixty-days-and-the-pedicab-rules.md) | Broken Arrow, OK | +64 |

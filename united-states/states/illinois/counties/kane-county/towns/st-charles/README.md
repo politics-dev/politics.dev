@@ -153,7 +153,7 @@ We found no section on these here, which doesn't mean there's no rule: Golf cart
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Make the top boat launch fine $750 in figures too](proposals/2027-01-01-boat-launch-fine-in-figures.md): Proposed, +34 points vs the current law
 
 Every proposal in Illinois: [proposals/illinois.md](../../../../../../../proposals/illinois.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

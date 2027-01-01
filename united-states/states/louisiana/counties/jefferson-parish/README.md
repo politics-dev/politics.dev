@@ -179,7 +179,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Repair a penalty that fines people up to thirty days](proposals/2027-01-01-a-penalty-sentence-with-words-missing.md): Proposed, +26 points vs the current law
 
 Every proposal in Louisiana: [proposals/louisiana.md](../../../../../proposals/louisiana.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

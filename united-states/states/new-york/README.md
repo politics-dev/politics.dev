@@ -88,6 +88,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in New York: [proposals/new-york.md](../../../proposals/new-york.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in New York

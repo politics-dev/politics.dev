@@ -134,7 +134,7 @@ We found no section on these here, which doesn't mean there's no rule: Fireworks
 
 ## Proposals
 
-- [Say how far animal hospitals must be from homes, and clean up the sewer rules](proposals/2027-01-01-one-hundred-feet-and-sewer-typos.md): Proposed, +47 points vs the current law
+- [Say how far animal hospitals must be from homes, and clean up the sewer rules](proposals/2027-01-01-one-hundred-feet-and-sewer-typos.md): Proposed, +99 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
