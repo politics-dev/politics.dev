@@ -4,8 +4,12 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 62 | [Say there are seven zoning districts, not five](../united-states/states/texas/counties/atascosa-county/towns/lytle/proposals/2027-01-01-seven-zoning-districts.md) | Lytle, TX | +109 |
-| 68 | [Keep septic fields 300 feet from a lake, not three](../united-states/states/texas/counties/ellis-county/towns/waxahachie/proposals/2027-01-01-three-hundred-feet-from-the-lake.md) | Waxahachie, TX | +96 |
-| 69 | [Make the landfill fee say $39.49 in words too](../united-states/states/texas/counties/randall-county/towns/amarillo/proposals/2027-01-01-landfill-fee-words-match-the-2025-rate.md) | Amarillo, TX | +94 |
-| 83 | [Say 30 days in two business license rules, not 39](../united-states/states/texas/counties/williamson-county/towns/leander/proposals/2027-01-01-thirty-days-in-two-licence-rules.md) | Leander, TX | +64 |
-| 84 | [Fix a small cell fee that reads two fifty hundred dollars](../united-states/states/texas/counties/washington-county/towns/brenham/proposals/2027-01-01-two-hundred-fifty-dollars-a-node.md) | Brenham, TX | +61 |
+| 62 | [Say there are seven zoning districts, not five](../united-states/states/texas/counties/atascosa-county/towns/lytle/proposals/2027-01-01-seven-zoning-districts.md) | Lytle, TX | +128 |
+| 68 | [Keep septic fields 300 feet from a lake, not three](../united-states/states/texas/counties/ellis-county/towns/waxahachie/proposals/2027-01-01-three-hundred-feet-from-the-lake.md) | Waxahachie, TX | +117 |
+| 69 | [Make the landfill fee say $39.49 in words too](../united-states/states/texas/counties/randall-county/towns/amarillo/proposals/2027-01-01-landfill-fee-words-match-the-2025-rate.md) | Amarillo, TX | +115 |
+| 83 | [Say 30 days in two business license rules, not 39](../united-states/states/texas/counties/williamson-county/towns/leander/proposals/2027-01-01-thirty-days-in-two-licence-rules.md) | Leander, TX | +90 |
+| 84 | [Fix a small cell fee that reads two fifty hundred dollars](../united-states/states/texas/counties/washington-county/towns/brenham/proposals/2027-01-01-two-hundred-fifty-dollars-a-node.md) | Brenham, TX | +88 |
+| 126 | [Say what the mechanical code is for](../united-states/states/texas/counties/cameron-county/towns/brownsville/proposals/2027-01-01-mechanical-code-purpose.md) | Brownsville, TX | +8 |
+| 127 | [Fix three mix-ups in the El Paso home building rules](../united-states/states/texas/counties/el-paso-county/towns/el-paso/proposals/2027-01-01-three-home-building-code-slips.md) | El Paso, TX | +6 |
+| 128 | [Say this article, not this court order, in the flood penalty](../united-states/states/texas/counties/tarrant-county/towns/grapevine/proposals/2027-01-01-flood-penalty-this-article.md) | Grapevine, TX | +4 |
+| 129 | [Number the street closing hours 36-168](../united-states/states/texas/counties/polk-county/towns/livingston-town/proposals/2027-01-01-block-party-hours-number.md) | Livingston Town, TX | +2 |

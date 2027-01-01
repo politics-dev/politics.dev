@@ -145,7 +145,7 @@ We found no section on these here, which doesn't mean there's no rule: Dog licen
 
 ## Proposals
 
-- [Point street permits at the right security rule](proposals/2027-01-01-street-cut-security.md): Proposed, +9 points vs the current law
+- [Point street permits at the right security rule](proposals/2027-01-01-street-cut-security.md): Proposed, +45 points vs the current law
 
 Every proposal in Indiana: [proposals/indiana.md](../../../../../../../proposals/indiana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

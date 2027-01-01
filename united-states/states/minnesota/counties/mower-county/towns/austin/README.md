@@ -141,6 +141,8 @@ We found no section on these here, which doesn't mean there's no rule: Sheds and
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Minnesota: [proposals/minnesota.md](../../../../../../../proposals/minnesota.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

@@ -139,7 +139,7 @@ We found no section on these here, which doesn't mean there's no rule: Garage sa
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fix a date from the year 1012 and a wrong section number](proposals/2027-01-01-a-date-and-a-section-number.md): Proposed, +26 points vs the current law
 
 Every proposal in North Dakota: [proposals/north-dakota.md](../../../../../../../proposals/north-dakota.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

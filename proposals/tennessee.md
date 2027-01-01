@@ -4,5 +4,5 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 46 | [Let the 2023 noise hours for neighborhoods apply](../united-states/states/tennessee/counties/hamilton-county/towns/chattanooga/proposals/2027-01-01-let-the-2023-noise-hours-apply.md) | Chattanooga, TN | +143 |
-| 61 | [Make the beer rule's heading say 21, like the rule](../united-states/states/tennessee/counties/henry-county/towns/paris/proposals/2027-01-01-beer-rule-heading-says-twenty-one.md) | Paris, TN | +111 |
+| 46 | [Let the 2023 noise hours for neighborhoods apply](../united-states/states/tennessee/counties/hamilton-county/towns/chattanooga/proposals/2027-01-01-let-the-2023-noise-hours-apply.md) | Chattanooga, TN | +157 |
+| 61 | [Make the beer rule's heading say 21, like the rule](../united-states/states/tennessee/counties/henry-county/towns/paris/proposals/2027-01-01-beer-rule-heading-says-twenty-one.md) | Paris, TN | +130 |

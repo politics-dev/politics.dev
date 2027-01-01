@@ -4,4 +4,4 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 80 | [Put the missing number back in a parking fine](../united-states/states/nevada/counties/lander-county/proposals/2027-01-01-put-the-five-back-in-five-hundred.md) | Lander County, NV | +70 |
+| 80 | [Put the missing number back in a parking fine](../united-states/states/nevada/counties/lander-county/proposals/2027-01-01-put-the-five-back-in-five-hundred.md) | Lander County, NV | +95 |

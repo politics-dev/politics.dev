@@ -302,7 +302,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Clean up a fine that reads three $3,000](proposals/2027-01-01-a-three-thousand-dollar-fine.md): Proposed, +85 points vs the current law
+- [Clean up a fine that reads three $3,000](proposals/2027-01-01-a-three-thousand-dollar-fine.md): Proposed, +108 points vs the current law
 
 Every proposal in New York: [proposals/new-york.md](../../../../../proposals/new-york.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

@@ -169,7 +169,7 @@ We found no section on these here, which doesn't mean there's no rule: RV, boat 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Point the weed duty at the weed rule](proposals/2027-01-01-weed-rule-section.md): Proposed, +20 points vs the current law
 
 Every proposal in New Mexico: [proposals/new-mexico.md](../../../../../../../proposals/new-mexico.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -4,7 +4,7 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 13 | [Give dangerous dogs one leash rule instead of two](../united-states/states/alabama/counties/hale-county/towns/moundville-town/proposals/2026-12-31-one-leash-rule-for-dangerous-dogs.md) | Moundville Town, AL | +215 |
-| 55 | [Fix the insurance total for small cell companies](../united-states/states/alabama/counties/mobile-county/towns/mobile/proposals/2027-01-01-small-cell-insurance-aggregate.md) | Mobile, AL | +124 |
-| 77 | [Point the weed penalty at the right notice rule](../united-states/states/alabama/counties/morgan-county/towns/hartselle/proposals/2027-01-01-point-the-weed-rule-at-its-notice.md) | Hartselle, AL | +77 |
-| 87 | [Give the sewer hookup rule its right number](../united-states/states/alabama/counties/monroe-county/towns/monroeville/proposals/2027-01-01-number-the-sewer-connection-rule.md) | Monroeville, AL | +55 |
+| 13 | [Give dangerous dogs one leash rule instead of two](../united-states/states/alabama/counties/hale-county/towns/moundville-town/proposals/2026-12-31-one-leash-rule-for-dangerous-dogs.md) | Moundville Town, AL | +219 |
+| 55 | [Fix the insurance total for small cell companies](../united-states/states/alabama/counties/mobile-county/towns/mobile/proposals/2027-01-01-small-cell-insurance-aggregate.md) | Mobile, AL | +141 |
+| 77 | [Point the weed penalty at the right notice rule](../united-states/states/alabama/counties/morgan-county/towns/hartselle/proposals/2027-01-01-point-the-weed-rule-at-its-notice.md) | Hartselle, AL | +101 |
+| 87 | [Give the sewer hookup rule its right number](../united-states/states/alabama/counties/monroe-county/towns/monroeville/proposals/2027-01-01-number-the-sewer-connection-rule.md) | Monroeville, AL | +82 |

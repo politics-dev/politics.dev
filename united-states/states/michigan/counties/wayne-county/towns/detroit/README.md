@@ -248,7 +248,9 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Point Detroit vendor licenses at the vendor rules](proposals/2027-01-01-vendor-licenses-cite-vendor-rules.md): Proposed, +37 points vs the current law
+
+Every proposal in Michigan: [proposals/michigan.md](../../../../../../../proposals/michigan.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

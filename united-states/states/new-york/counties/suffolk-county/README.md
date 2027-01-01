@@ -575,7 +575,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Make the gas waste penalty cite the ban](proposals/2027-01-01-gas-waste-penalty-section.md): Proposed, +16 points vs the current law
 
 Every proposal in New York: [proposals/new-york.md](../../../../../proposals/new-york.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

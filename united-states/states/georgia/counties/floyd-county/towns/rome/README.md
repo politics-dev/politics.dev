@@ -146,7 +146,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-- [Settle how many council members sit on a pension committee](proposals/2027-01-01-two-pension-committee-members.md): Proposed, +102 points vs the current law
+- [Settle how many council members sit on a pension committee](proposals/2027-01-01-two-pension-committee-members.md): Proposed, +122 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

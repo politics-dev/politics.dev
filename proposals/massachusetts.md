@@ -4,4 +4,4 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 41 | [Pick one set of noise limits: 50 at night, 70 by day](../united-states/states/massachusetts/counties/worcester-county/towns/fitchburg/proposals/2026-12-31-one-set-of-noise-limits.md) | Fitchburg, MA | +154 |
+| 41 | [Pick one set of noise limits: 50 at night, 70 by day](../united-states/states/massachusetts/counties/worcester-county/towns/fitchburg/proposals/2026-12-31-one-set-of-noise-limits.md) | Fitchburg, MA | +166 |

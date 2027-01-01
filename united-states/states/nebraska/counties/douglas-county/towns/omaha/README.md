@@ -178,7 +178,7 @@ We found no section on these here, which doesn't mean there's no rule: Cars that
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Point the old propane tank exception at the right section](proposals/2027-01-01-propane-tank-exception.md): Proposed, +24 points vs the current law
 
 Every proposal in Nebraska: [proposals/nebraska.md](../../../../../../../proposals/nebraska.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

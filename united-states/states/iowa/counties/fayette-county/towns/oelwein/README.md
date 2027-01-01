@@ -131,7 +131,7 @@ We found no section on these here, which doesn't mean there's no rule: Curfew fo
 
 ## Proposals
 
-- [Point the storage ban at the list of places it covers](proposals/2027-01-01-point-storage-ban-at-the-camping-list.md): Proposed, +21 points vs the current law
+- [Point the storage ban at the list of places it covers](proposals/2027-01-01-point-storage-ban-at-the-camping-list.md): Proposed, +55 points vs the current law
 
 Every proposal in Iowa: [proposals/iowa.md](../../../../../../../proposals/iowa.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

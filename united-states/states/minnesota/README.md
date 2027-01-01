@@ -99,6 +99,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Minnesota: [proposals/minnesota.md](../../../proposals/minnesota.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Minnesota

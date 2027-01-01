@@ -169,7 +169,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-- [Spell Oceano right in its own sidewalk rule](proposals/2027-01-01-oceano-not-ocean.md): Proposed, +48 points vs the current law
+- [Spell Oceano right in its own sidewalk rule](proposals/2027-01-01-oceano-not-ocean.md): Proposed, +77 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

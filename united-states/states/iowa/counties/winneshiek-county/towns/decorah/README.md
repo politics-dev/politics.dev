@@ -122,7 +122,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Take a leftover word out of the sewer rate](proposals/2027-01-01-three-dollars-and-ten-cents.md): Proposed, +113 points vs the current law
+- [Take a leftover word out of the sewer rate](proposals/2027-01-01-three-dollars-and-ten-cents.md): Proposed, +132 points vs the current law
 
 Every proposal in Iowa: [proposals/iowa.md](../../../../../../../proposals/iowa.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
