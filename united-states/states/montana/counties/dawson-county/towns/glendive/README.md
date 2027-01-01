@@ -130,7 +130,7 @@ We found no section on these here, which doesn't mean there's no rule: Golf cart
 
 ## Proposals
 
-- [Cite the right rule for no-solicitors cards](proposals/2027-01-01-no-solicitors-card-rule.md): Proposed, +59 points vs the current law
+- [Cite the right rule for no-solicitors cards](proposals/2027-01-01-no-solicitors-card-rule.md): Proposed, +93 points vs the current law
 
 Every proposal in Montana: [proposals/montana.md](../../../../../../../proposals/montana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

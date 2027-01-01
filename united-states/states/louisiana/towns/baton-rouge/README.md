@@ -134,7 +134,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Spell East Baton Rouge right in the ride-hail rules](proposals/2027-01-01-east-baton-rouge.md): Proposed, +11 points vs the current law
 
 Every proposal in Louisiana: [proposals/louisiana.md](../../../../../proposals/louisiana.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

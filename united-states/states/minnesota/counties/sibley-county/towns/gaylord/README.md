@@ -138,7 +138,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Drop a stray word from a Gaylord ordinance title](proposals/2027-01-01-adopting-a-supplement.md): Proposed, +42 points vs the current law
 
 Every proposal in Minnesota: [proposals/minnesota.md](../../../../../../../proposals/minnesota.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

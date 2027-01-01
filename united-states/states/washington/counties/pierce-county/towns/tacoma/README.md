@@ -196,7 +196,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Name the right bridge standard for fire trucks](proposals/2027-01-01-aashto-bridge-standard.md): Proposed, +32 points vs the current law
 
 Every proposal in Washington: [proposals/washington.md](../../../../../../../proposals/washington.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

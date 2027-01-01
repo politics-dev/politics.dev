@@ -123,7 +123,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-- [Number the street closing hours 36-168](proposals/2027-01-01-block-party-hours-number.md): Proposed, +36 points vs the current law
+- [Number the street closing hours 36-168](proposals/2027-01-01-block-party-hours-number.md): Proposed, +75 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

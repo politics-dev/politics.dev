@@ -181,7 +181,7 @@ We found no section on these here, which doesn't mean there's no rule: Camping o
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Say what a pool filter has to clean](proposals/2027-01-01-filter-the-whole-pool.md): Proposed, +3 points vs the current law
 
 Every proposal in Virginia: [proposals/virginia.md](../../../../../../../proposals/virginia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -148,7 +148,7 @@ We found no section on these here, which doesn't mean there's no rule: RV, boat 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Ask for 100-foot lots, not 1,000-foot lots](proposals/2027-01-01-hundred-foot-lots.md): Proposed, +27 points vs the current law
 
 Every proposal in Indiana: [proposals/indiana.md](../../../../../../../proposals/indiana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

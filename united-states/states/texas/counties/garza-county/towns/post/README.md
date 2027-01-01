@@ -113,7 +113,7 @@ We found no section on these here, which doesn't mean there's no rule: Golf cart
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fix a garage limit typed as 400](proposals/2027-01-01-garage-forty-percent.md): Proposed, +21 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

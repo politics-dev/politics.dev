@@ -160,7 +160,7 @@ We found no section on these here, which doesn't mean there's no rule: Dangerous
 
 ## Proposals
 
-- [Fix a wrong word and a wrong number in Davis](proposals/2027-01-01-two-small-slips.md): Proposed, +5 points vs the current law
+- [Fix a wrong word and a wrong number in Davis](proposals/2027-01-01-two-small-slips.md): Proposed, +51 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

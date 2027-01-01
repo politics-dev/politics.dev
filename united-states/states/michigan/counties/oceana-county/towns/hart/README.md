@@ -189,7 +189,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Fix two wrong section numbers in Hart](proposals/2027-01-01-two-wrong-cross-references.md): Proposed, +62 points vs the current law
+- [Fix two wrong section numbers in Hart](proposals/2027-01-01-two-wrong-cross-references.md): Proposed, +95 points vs the current law
 
 Every proposal in Michigan: [proposals/michigan.md](../../../../../../../proposals/michigan.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

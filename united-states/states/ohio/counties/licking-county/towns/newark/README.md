@@ -287,7 +287,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Accept fines, not fiends, and fix a ward line](proposals/2027-01-01-fines-not-fiends.md): Proposed, +39 points vs the current law
 
 Every proposal in Ohio: [proposals/ohio.md](../../../../../../../proposals/ohio.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -125,7 +125,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Point the sewer penalty at the rule with the deadline](proposals/2027-01-01-sewer-deadline-reference.md): Proposed, +17 points vs the current law
 
 Every proposal in Mississippi: [proposals/mississippi.md](../../../../../../../proposals/mississippi.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

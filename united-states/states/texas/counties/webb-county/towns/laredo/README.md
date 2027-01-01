@@ -151,7 +151,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Replace the $1.15 minimum wage from 1968](proposals/2027-01-01-minimum-wage-from-1968.md): Proposed, +10 points vs the current law
+- [Replace the $1.15 minimum wage from 1968](proposals/2027-01-01-minimum-wage-from-1968.md): Proposed, +55 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

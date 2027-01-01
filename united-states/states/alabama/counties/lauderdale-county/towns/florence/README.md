@@ -130,7 +130,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Ban loud barking, not loud parking](proposals/2027-01-01-barking-not-parking.md): Proposed, +16 points vs the current law
 
 Every proposal in Alabama: [proposals/alabama.md](../../../../../../../proposals/alabama.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

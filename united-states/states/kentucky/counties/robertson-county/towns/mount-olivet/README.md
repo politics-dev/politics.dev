@@ -119,7 +119,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-- [Start the weekend teen curfew at 11 at night, not 11 in the morning](proposals/2027-01-01-weekend-curfew-starts-at-night.md): Proposed, +122 points vs the current law
+- [Start the weekend teen curfew at 11 at night, not 11 in the morning](proposals/2027-01-01-weekend-curfew-starts-at-night.md): Proposed, +144 points vs the current law
 
 Every proposal in Kentucky: [proposals/kentucky.md](../../../../../../../proposals/kentucky.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

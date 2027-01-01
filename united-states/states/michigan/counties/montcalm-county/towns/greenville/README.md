@@ -133,7 +133,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Fix two wrong section numbers in Greenville](proposals/2027-01-01-two-wrong-section-numbers.md): Proposed, +64 points vs the current law
+- [Fix two wrong section numbers in Greenville](proposals/2027-01-01-two-wrong-section-numbers.md): Proposed, +97 points vs the current law
 
 Every proposal in Michigan: [proposals/michigan.md](../../../../../../../proposals/michigan.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

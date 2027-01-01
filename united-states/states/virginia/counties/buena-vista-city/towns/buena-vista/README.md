@@ -129,7 +129,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fix the heading on warrants for missed traffic court](proposals/2027-01-01-issuance-of-warrant.md): Proposed, +35 points vs the current law
 
 Every proposal in Virginia: [proposals/virginia.md](../../../../../../../proposals/virginia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

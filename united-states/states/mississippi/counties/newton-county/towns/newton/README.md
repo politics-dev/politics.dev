@@ -117,7 +117,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fix a typo in who the smoking rules cover](proposals/2027-01-01-for-profit.md): Proposed, +10 points vs the current law
 
 Every proposal in Mississippi: [proposals/mississippi.md](../../../../../../../proposals/mississippi.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

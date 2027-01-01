@@ -120,7 +120,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Point the plumbing penalty at the penalty rule, not street trees](proposals/2027-01-01-plumbing-penalty-not-street-trees.md): Proposed, +130 points vs the current law
+- [Point the plumbing penalty at the penalty rule, not street trees](proposals/2027-01-01-plumbing-penalty-not-street-trees.md): Proposed, +151 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -155,7 +155,7 @@ We found no section on these here, which doesn't mean there's no rule: Golf cart
 
 ## Proposals
 
-- [Say 30 days in two business license rules, not 39](proposals/2027-01-01-thirty-days-in-two-licence-rules.md): Proposed, +110 points vs the current law
+- [Say 30 days in two business license rules, not 39](proposals/2027-01-01-thirty-days-in-two-licence-rules.md): Proposed, +134 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

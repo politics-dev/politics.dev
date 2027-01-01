@@ -326,7 +326,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-- [Use a date that exists and name the right court in the business tax](proposals/2027-01-01-a-date-that-exists-and-the-right-court.md): Proposed, +124 points vs the current law
+- [Use a date that exists and name the right court in the business tax](proposals/2027-01-01-a-date-that-exists-and-the-right-court.md): Proposed, +145 points vs the current law
 
 Every proposal in West Virginia: [proposals/west-virginia.md](../../../../../../../proposals/west-virginia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

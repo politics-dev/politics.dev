@@ -141,7 +141,7 @@ We found no section on these here, which doesn't mean there's no rule: Swimming 
 
 ## Proposals
 
-- [Give the bike control rule its right number](proposals/2027-01-01-number-the-bicycle-control-rule.md): Proposed, +78 points vs the current law
+- [Give the bike control rule its right number](proposals/2027-01-01-number-the-bicycle-control-rule.md): Proposed, +108 points vs the current law
 
 Every proposal in Iowa: [proposals/iowa.md](../../../../../../../proposals/iowa.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

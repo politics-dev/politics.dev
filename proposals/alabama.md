@@ -4,7 +4,8 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 13 | [Give dangerous dogs one leash rule instead of two](../united-states/states/alabama/counties/hale-county/towns/moundville-town/proposals/2026-12-31-one-leash-rule-for-dangerous-dogs.md) | Moundville Town, AL | +222 |
-| 55 | [Fix the insurance total for small cell companies](../united-states/states/alabama/counties/mobile-county/towns/mobile/proposals/2027-01-01-small-cell-insurance-aggregate.md) | Mobile, AL | +154 |
-| 77 | [Point the weed penalty at the right notice rule](../united-states/states/alabama/counties/morgan-county/towns/hartselle/proposals/2027-01-01-point-the-weed-rule-at-its-notice.md) | Hartselle, AL | +119 |
-| 87 | [Give the sewer hookup rule its right number](../united-states/states/alabama/counties/monroe-county/towns/monroeville/proposals/2027-01-01-number-the-sewer-connection-rule.md) | Monroeville, AL | +104 |
+| 13 | [Give dangerous dogs one leash rule instead of two](../united-states/states/alabama/counties/hale-county/towns/moundville-town/proposals/2026-12-31-one-leash-rule-for-dangerous-dogs.md) | Moundville Town, AL | +226 |
+| 55 | [Fix the insurance total for small cell companies](../united-states/states/alabama/counties/mobile-county/towns/mobile/proposals/2027-01-01-small-cell-insurance-aggregate.md) | Mobile, AL | +170 |
+| 77 | [Point the weed penalty at the right notice rule](../united-states/states/alabama/counties/morgan-county/towns/hartselle/proposals/2027-01-01-point-the-weed-rule-at-its-notice.md) | Hartselle, AL | +142 |
+| 87 | [Give the sewer hookup rule its right number](../united-states/states/alabama/counties/monroe-county/towns/monroeville/proposals/2027-01-01-number-the-sewer-connection-rule.md) | Monroeville, AL | +129 |
+| 173 | [Ban loud barking, not loud parking](../united-states/states/alabama/counties/lauderdale-county/towns/florence/proposals/2027-01-01-barking-not-parking.md) | Florence, AL | +16 |

@@ -166,7 +166,7 @@ We found no section on these here, which doesn't mean there's no rule: Cars that
 
 ## Proposals
 
-- [Make the abandoned-car heading say $250, like the rule](proposals/2026-12-31-abandoned-car-heading-says-250.md): Proposed, +181 points vs the current law
+- [Make the abandoned-car heading say $250, like the rule](proposals/2026-12-31-abandoned-car-heading-says-250.md): Proposed, +192 points vs the current law
 
 Every proposal in Nebraska: [proposals/nebraska.md](../../../../../../../proposals/nebraska.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

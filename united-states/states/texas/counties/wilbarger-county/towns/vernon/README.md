@@ -134,7 +134,7 @@ We found no section on these here, which doesn't mean there's no rule: Snow on s
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Let farm stands sell what they grow](proposals/2027-01-01-grown-on-the-premises.md): Proposed, +4 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -134,7 +134,7 @@ We found no section on these here, which doesn't mean there's no rule: Fireworks
 
 ## Proposals
 
-- [Make the landfill fee say $39.49 in words too](proposals/2027-01-01-landfill-fee-words-match-the-2025-rate.md): Proposed, +132 points vs the current law
+- [Make the landfill fee say $39.49 in words too](proposals/2027-01-01-landfill-fee-words-match-the-2025-rate.md): Proposed, +152 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -158,7 +158,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Point the property transfer tax at the right section](proposals/2027-01-01-transfer-tax-names-its-own-section.md): Proposed, +121 points vs the current law
+- [Point the property transfer tax at the right section](proposals/2027-01-01-transfer-tax-names-its-own-section.md): Proposed, +143 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

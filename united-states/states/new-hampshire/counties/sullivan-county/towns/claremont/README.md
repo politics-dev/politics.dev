@@ -132,7 +132,7 @@ We found no section on these here, which doesn't mean there's no rule: Dangerous
 
 ## Proposals
 
-- [Number the cottage homes rule (3), not (1)](proposals/2027-01-01-number-the-cottage-rule.md): Proposed, +52 points vs the current law
+- [Number the cottage homes rule (3), not (1)](proposals/2027-01-01-number-the-cottage-rule.md): Proposed, +88 points vs the current law
 
 Every proposal in New Hampshire: [proposals/new-hampshire.md](../../../../../../../proposals/new-hampshire.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

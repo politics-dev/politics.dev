@@ -121,7 +121,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Number the farmers market exception 9-659](proposals/2027-01-01-farmers-market-exception-number.md): Proposed, +46 points vs the current law
+- [Number the farmers market exception 9-659](proposals/2027-01-01-farmers-market-exception-number.md): Proposed, +82 points vs the current law
 
 Every proposal in Oklahoma: [proposals/oklahoma.md](../../../../../../../proposals/oklahoma.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

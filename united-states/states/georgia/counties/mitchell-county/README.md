@@ -108,7 +108,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-- [Fix a wrong word in the county adult business findings](proposals/2027-01-01-diminution-of-property-values.md): Proposed, +2 points vs the current law
+- [Fix a wrong word in the county adult business findings](proposals/2027-01-01-diminution-of-property-values.md): Proposed, +48 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

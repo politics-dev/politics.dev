@@ -4,4 +4,4 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 119 | [Number the cottage homes rule (3), not (1)](../united-states/states/new-hampshire/counties/sullivan-county/towns/claremont/proposals/2027-01-01-number-the-cottage-rule.md) | Claremont, NH | +52 |
+| 119 | [Number the cottage homes rule (3), not (1)](../united-states/states/new-hampshire/counties/sullivan-county/towns/claremont/proposals/2027-01-01-number-the-cottage-rule.md) | Claremont, NH | +88 |

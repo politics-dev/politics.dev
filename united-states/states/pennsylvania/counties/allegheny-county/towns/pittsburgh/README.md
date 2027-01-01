@@ -428,7 +428,7 @@ We found no section on these here, which doesn't mean there's no rule: Dangerous
 
 ## Proposals
 
-- [Make the lost gun penalty cite its own rule](proposals/2027-01-01-lost-gun-penalty-section.md): Proposed, +44 points vs the current law
+- [Make the lost gun penalty cite its own rule](proposals/2027-01-01-lost-gun-penalty-section.md): Proposed, +81 points vs the current law
 
 Every proposal in Pennsylvania: [proposals/pennsylvania.md](../../../../../../../proposals/pennsylvania.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

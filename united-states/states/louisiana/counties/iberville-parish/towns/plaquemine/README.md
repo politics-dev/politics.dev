@@ -131,7 +131,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-- [Name the right historic district in the shop rules](proposals/2027-01-01-business-district-list.md): Proposed, +67 points vs the current law
+- [Name the right historic district in the shop rules](proposals/2027-01-01-business-district-list.md): Proposed, +99 points vs the current law
 
 Every proposal in Louisiana: [proposals/louisiana.md](../../../../../../../proposals/louisiana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

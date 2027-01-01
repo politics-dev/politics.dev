@@ -4,4 +4,4 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 34 | [Finish the switch to the 2023 electrical code](../united-states/states/maryland/counties/montgomery-county/towns/rockville/proposals/2026-12-31-electrical-amendments-name-the-2023-code.md) | Rockville, MD | +188 |
+| 34 | [Finish the switch to the 2023 electrical code](../united-states/states/maryland/counties/montgomery-county/towns/rockville/proposals/2026-12-31-electrical-amendments-name-the-2023-code.md) | Rockville, MD | +198 |

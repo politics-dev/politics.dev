@@ -123,7 +123,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Start formal bidding at $5,000, not $45,000](proposals/2027-01-01-formal-bids-start-at-five-thousand.md): Proposed, +137 points vs the current law
+- [Start formal bidding at $5,000, not $45,000](proposals/2027-01-01-formal-bids-start-at-five-thousand.md): Proposed, +156 points vs the current law
 
 Every proposal in Missouri: [proposals/missouri.md](../../../../../../../proposals/missouri.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -126,7 +126,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-- [Name the right housing law in the apartment rules](proposals/2027-01-01-the-housing-law-is-sb-330.md): Proposed, +105 points vs the current law
+- [Name the right housing law in the apartment rules](proposals/2027-01-01-the-housing-law-is-sb-330.md): Proposed, +130 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

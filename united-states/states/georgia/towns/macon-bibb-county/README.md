@@ -153,7 +153,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Give each water authority rule its own number](proposals/2027-01-01-two-sections-one-number.md): Proposed, +86 points vs the current law
+- [Give each water authority rule its own number](proposals/2027-01-01-two-sections-one-number.md): Proposed, +115 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

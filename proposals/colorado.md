@@ -4,5 +4,6 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 92 | [Cite the real penalty rule for noise](../united-states/states/colorado/counties/pitkin-county/towns/aspen/proposals/2027-01-01-noise-penalty-section.md) | Aspen, CO | +96 |
-| 93 | [Put Fairplay in Park County, twice](../united-states/states/colorado/counties/park-county/towns/fairplay-town/proposals/2027-01-01-right-county-twice.md) | Fairplay Town, CO | +94 |
+| 92 | [Cite the real penalty rule for noise](../united-states/states/colorado/counties/pitkin-county/towns/aspen/proposals/2027-01-01-noise-penalty-section.md) | Aspen, CO | +122 |
+| 93 | [Put Fairplay in Park County, twice](../united-states/states/colorado/counties/park-county/towns/fairplay-town/proposals/2027-01-01-right-county-twice.md) | Fairplay Town, CO | +121 |
+| 170 | [Give the city contracts rule its right number](../united-states/states/colorado/counties/routt-county/towns/steamboat-springs/proposals/2027-01-01-section-2-96.md) | Steamboat Springs, CO | +20 |

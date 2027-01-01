@@ -271,7 +271,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-- [Let eaves stick out 2½ feet, not 212](proposals/2027-01-01-eaves-two-and-a-half-feet.md): Proposed, +152 points vs the current law
+- [Let eaves stick out 2½ feet, not 212](proposals/2027-01-01-eaves-two-and-a-half-feet.md): Proposed, +169 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

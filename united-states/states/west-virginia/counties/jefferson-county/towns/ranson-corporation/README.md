@@ -127,7 +127,7 @@ We found no section on these here, which doesn't mean there's no rule: Dangerous
 
 ## Proposals
 
-- [Close the polls at 7:30 in both election rules](proposals/2027-01-01-polls-close-at-seven-thirty.md): Proposed, +173 points vs the current law
+- [Close the polls at 7:30 in both election rules](proposals/2027-01-01-polls-close-at-seven-thirty.md): Proposed, +186 points vs the current law
 
 Every proposal in West Virginia: [proposals/west-virginia.md](../../../../../../../proposals/west-virginia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
