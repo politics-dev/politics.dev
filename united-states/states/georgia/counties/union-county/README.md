@@ -113,7 +113,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Give the indoor gun range rule its right number](proposals/2027-01-01-number-the-indoor-range-rule.md): Proposed, +26 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

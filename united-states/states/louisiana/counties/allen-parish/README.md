@@ -116,7 +116,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fix the flood penalty and a precinct number](proposals/2027-01-01-flood-penalty-and-a-precinct-number.md): Proposed, +5 points vs the current law
 
 Every proposal in Louisiana: [proposals/louisiana.md](../../../../../proposals/louisiana.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

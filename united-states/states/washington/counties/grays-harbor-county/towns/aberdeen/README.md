@@ -130,7 +130,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Amend the fire code the city actually uses](proposals/2027-01-01-amend-the-fire-code-the-city-uses.md): Proposed, +118 points vs the current law
+- [Amend the fire code the city actually uses](proposals/2027-01-01-amend-the-fire-code-the-city-uses.md): Proposed, +141 points vs the current law
 
 Every proposal in Washington: [proposals/washington.md](../../../../../../../proposals/washington.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

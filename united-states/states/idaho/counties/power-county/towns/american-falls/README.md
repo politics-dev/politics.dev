@@ -109,7 +109,9 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Send factories to the parking rules, not the sign rules](proposals/2027-01-01-parking-rule-not-sign-rule.md): Proposed, +16 points vs the current law
+
+Every proposal in Idaho: [proposals/idaho.md](../../../../../../../proposals/idaho.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

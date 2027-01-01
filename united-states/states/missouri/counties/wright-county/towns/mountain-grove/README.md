@@ -120,7 +120,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Make room for licensed backyard chickens in the fowl ban](proposals/2026-12-31-let-licensed-chickens-past-the-fowl-ban.md): Proposed, +192 points vs the current law
+- [Make room for licensed backyard chickens in the fowl ban](proposals/2026-12-31-let-licensed-chickens-past-the-fowl-ban.md): Proposed, +202 points vs the current law
 
 Every proposal in Missouri: [proposals/missouri.md](../../../../../../../proposals/missouri.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

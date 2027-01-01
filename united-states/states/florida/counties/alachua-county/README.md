@@ -236,7 +236,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Keep unclaimed park fees in the park fund](proposals/2027-01-01-park-fees-stay-with-parks.md): Proposed, +39 points vs the current law
 
 Every proposal in Florida: [proposals/florida.md](../../../../../proposals/florida.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

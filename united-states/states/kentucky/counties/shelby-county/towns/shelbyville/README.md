@@ -133,7 +133,7 @@ We found no section on these here, which doesn't mean there's no rule: Dangerous
 
 ## Proposals
 
-- [Make the grass fine match the ten-inch rule](proposals/2026-12-31-ten-inch-grass-rule-in-the-fine-table.md): Proposed, +187 points vs the current law
+- [Make the grass fine match the ten-inch rule](proposals/2026-12-31-ten-inch-grass-rule-in-the-fine-table.md): Proposed, +197 points vs the current law
 
 Every proposal in Kentucky: [proposals/kentucky.md](../../../../../../../proposals/kentucky.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

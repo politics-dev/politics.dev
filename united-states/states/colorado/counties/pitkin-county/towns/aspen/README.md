@@ -183,7 +183,9 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Cite the real penalty rule for noise](proposals/2027-01-01-noise-penalty-section.md): Proposed, +44 points vs the current law
+
+Every proposal in Colorado: [proposals/colorado.md](../../../../../../../proposals/colorado.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

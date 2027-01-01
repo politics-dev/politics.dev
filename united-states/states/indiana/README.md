@@ -112,6 +112,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Indiana: [proposals/indiana.md](../../../proposals/indiana.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Indiana

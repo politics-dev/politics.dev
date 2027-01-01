@@ -4,4 +4,4 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 44 | [Give employers one due date for the local services tax](../united-states/states/pennsylvania/counties/berks-county/towns/reading/proposals/2027-01-01-one-due-date-for-the-local-services-tax.md) | Reading, PA | +125 |
+| 44 | [Give employers one due date for the local services tax](../united-states/states/pennsylvania/counties/berks-county/towns/reading/proposals/2027-01-01-one-due-date-for-the-local-services-tax.md) | Reading, PA | +147 |

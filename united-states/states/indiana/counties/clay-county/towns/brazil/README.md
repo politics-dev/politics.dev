@@ -136,7 +136,9 @@ We found no section on these here, which doesn't mean there's no rule: Fireworks
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Point the house number rules at the real plan](proposals/2027-01-01-house-number-plan.md): Proposed, +14 points vs the current law
+
+Every proposal in Indiana: [proposals/indiana.md](../../../../../../../proposals/indiana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

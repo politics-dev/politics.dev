@@ -116,7 +116,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Give the sewer hookup rule its right number](proposals/2027-01-01-number-the-sewer-connection-rule.md): Proposed, +9 points vs the current law
+- [Give the sewer hookup rule its right number](proposals/2027-01-01-number-the-sewer-connection-rule.md): Proposed, +55 points vs the current law
 
 Every proposal in Alabama: [proposals/alabama.md](../../../../../../../proposals/alabama.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

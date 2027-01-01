@@ -171,7 +171,7 @@ We found no section on these here, which doesn't mean there's no rule: RV, boat 
 
 ## Proposals
 
-- [Put back a missing percent, and name the right district](proposals/2027-01-01-eighty-percent-and-the-nr-district.md): Proposed, +102 points vs the current law
+- [Put back a missing percent, and name the right district](proposals/2027-01-01-eighty-percent-and-the-nr-district.md): Proposed, +128 points vs the current law
 
 Every proposal in Florida: [proposals/florida.md](../../../../../proposals/florida.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

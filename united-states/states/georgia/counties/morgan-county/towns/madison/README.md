@@ -127,7 +127,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fill in a blank and fix two slips in the Madison code](proposals/2027-01-01-fill-a-blank-and-fix-two-slips.md): Proposed, +28 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

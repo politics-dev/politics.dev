@@ -120,7 +120,7 @@ We found no section on these here, which doesn't mean there's no rule: Dog licen
 
 ## Proposals
 
-- [Settle whether you can run for council at 18 or 21](proposals/2026-12-31-one-minimum-age-to-run-for-council.md): Proposed, +173 points vs the current law
+- [Settle whether you can run for council at 18 or 21](proposals/2026-12-31-one-minimum-age-to-run-for-council.md): Proposed, +186 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

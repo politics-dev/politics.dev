@@ -4,7 +4,7 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 47 | [Amend the fire code the city actually uses](../united-states/states/washington/counties/grays-harbor-county/towns/aberdeen/proposals/2027-01-01-amend-the-fire-code-the-city-uses.md) | Aberdeen, WA | +118 |
-| 51 | [Fix City Hall's ZIP code](../united-states/states/washington/counties/columbia-county/towns/dayton/proposals/2027-01-01-city-hall-zip-code.md) | Dayton, WA | +107 |
-| 52 | [Count all five drug-free housing projects](../united-states/states/washington/counties/clallam-county/towns/port-angeles/proposals/2027-01-01-five-drug-free-housing-projects.md) | Port Angeles, WA | +104 |
-| 71 | [Tell shops not to create lighting hazards](../united-states/states/washington/counties/whatcom-county/proposals/2027-01-01-lighting-that-does-not-create-hazards.md) | Whatcom County, WA | +54 |
+| 47 | [Amend the fire code the city actually uses](../united-states/states/washington/counties/grays-harbor-county/towns/aberdeen/proposals/2027-01-01-amend-the-fire-code-the-city-uses.md) | Aberdeen, WA | +141 |
+| 51 | [Fix City Hall's ZIP code](../united-states/states/washington/counties/columbia-county/towns/dayton/proposals/2027-01-01-city-hall-zip-code.md) | Dayton, WA | +132 |
+| 52 | [Count all five drug-free housing projects](../united-states/states/washington/counties/clallam-county/towns/port-angeles/proposals/2027-01-01-five-drug-free-housing-projects.md) | Port Angeles, WA | +130 |
+| 71 | [Tell shops not to create lighting hazards](../united-states/states/washington/counties/whatcom-county/proposals/2027-01-01-lighting-that-does-not-create-hazards.md) | Whatcom County, WA | +90 |

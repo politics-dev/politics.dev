@@ -4,5 +4,5 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 73 | [Clean up a fine that reads three $3,000](../united-states/states/new-york/counties/rockland-county/proposals/2027-01-01-a-three-thousand-dollar-fine.md) | Rockland County, NY | +48 |
-| 82 | [Measure a bedroom in square feet, not feet](../united-states/states/new-york/counties/tompkins-county/towns/ithaca/proposals/2027-01-01-eighty-square-feet.md) | Ithaca, NY | +23 |
+| 73 | [Clean up a fine that reads three $3,000](../united-states/states/new-york/counties/rockland-county/proposals/2027-01-01-a-three-thousand-dollar-fine.md) | Rockland County, NY | +85 |
+| 82 | [Measure a bedroom in square feet, not feet](../united-states/states/new-york/counties/tompkins-county/towns/ithaca/proposals/2027-01-01-eighty-square-feet.md) | Ithaca, NY | +66 |

@@ -98,7 +98,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Fix two wrong numbers: the penalty for abandoning an animal, and a 1993 deadline](proposals/2026-12-31-two-wrong-numbers.md): Proposed, +195 points vs the current law
+- [Fix two wrong numbers: the penalty for abandoning an animal, and a 1993 deadline](proposals/2026-12-31-two-wrong-numbers.md): Proposed, +204 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

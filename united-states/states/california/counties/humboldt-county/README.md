@@ -309,7 +309,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-- [Fix a mining review deadline and a wrong section number](proposals/2027-01-01-mining-review-days-and-a-section-number.md): Proposed, +86 points vs the current law
+- [Fix a mining review deadline and a wrong section number](proposals/2027-01-01-mining-review-days-and-a-section-number.md): Proposed, +115 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

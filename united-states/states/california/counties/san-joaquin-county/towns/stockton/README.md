@@ -156,7 +156,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Make the sewer pipe appeal rule cite itself](proposals/2027-01-01-appeal-rule-should-cite-itself.md): Proposed, +46 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

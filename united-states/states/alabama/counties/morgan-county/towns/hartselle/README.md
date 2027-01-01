@@ -131,7 +131,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-- [Point the weed penalty at the right notice rule](proposals/2027-01-01-point-the-weed-rule-at-its-notice.md): Proposed, +37 points vs the current law
+- [Point the weed penalty at the right notice rule](proposals/2027-01-01-point-the-weed-rule-at-its-notice.md): Proposed, +77 points vs the current law
 
 Every proposal in Alabama: [proposals/alabama.md](../../../../../../../proposals/alabama.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

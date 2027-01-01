@@ -70,6 +70,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Idaho: [proposals/idaho.md](../../../proposals/idaho.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Idaho

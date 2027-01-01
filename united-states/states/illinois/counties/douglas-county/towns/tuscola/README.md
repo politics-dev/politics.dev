@@ -161,7 +161,7 @@ We found no section on these here, which doesn't mean there's no rule: Snow on s
 
 ## Proposals
 
-- [Make the bidding heading say $20,000, like the rule under it](proposals/2026-12-31-bid-heading-matches-the-20000-rule.md): Proposed, +139 points vs the current law
+- [Make the bidding heading say $20,000, like the rule under it](proposals/2026-12-31-bid-heading-matches-the-20000-rule.md): Proposed, +158 points vs the current law
 
 Every proposal in Illinois: [proposals/illinois.md](../../../../../../../proposals/illinois.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
