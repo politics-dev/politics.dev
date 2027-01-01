@@ -156,6 +156,8 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Georgia: [proposals/georgia.md](../../../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

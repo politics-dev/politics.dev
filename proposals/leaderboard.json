@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "accounts": 1,
  "order": [
   "us-nj/2026-12-31-a-doctor-must-read-the-file",
@@ -13,10 +13,108 @@
   "us-nj-cherry-hill/2026-12-31-wheelchair-ramps-and-safety-repairs",
   "us-nj/2026-12-31-llc-owners-in-land-use-applications",
   "us-nj-cherry-hill/2026-12-31-fix-broken-cross-references",
+  "us-ga-ashburn/2026-12-31-one-curfew-age",
+  "us-al-moundville-town/2026-12-31-one-leash-rule-for-dangerous-dogs",
+  "us-ga-augusta-richmond-county-consolidated-government-balance/2026-12-31-quote-rule-the-1997-ordinance-adopted",
+  "us-ar-heber-springs/2026-12-31-surplus-sale-heading-and-missing-word",
+  "us-ca-calaveras-county/2026-12-31-winter-truck-limit-ends-march-31",
+  "us-fl-okaloosa-county/2026-12-31-three-cent-gas-tax-heading",
+  "us-ga-echols-county/2026-12-31-two-wrong-numbers",
   "current-law"
  ],
  "unranked": [],
  "proposals": {
+  "us-al-moundville-town/2026-12-31-one-leash-rule-for-dangerous-dogs": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 13,
+   "score": 81,
+   "lo": 81,
+   "hi": 81,
+   "above": true
+  },
+  "us-ar-heber-springs/2026-12-31-surplus-sale-heading-and-missing-word": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 15,
+   "score": 55,
+   "lo": 55,
+   "hi": 55,
+   "above": true
+  },
+  "us-ca-calaveras-county/2026-12-31-winter-truck-limit-ends-march-31": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 16,
+   "score": 42,
+   "lo": 42,
+   "hi": 42,
+   "above": true
+  },
+  "us-fl-okaloosa-county/2026-12-31-three-cent-gas-tax-heading": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 17,
+   "score": 28,
+   "lo": 28,
+   "hi": 28,
+   "above": true
+  },
+  "us-ga-ashburn/2026-12-31-one-curfew-age": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 12,
+   "score": 94,
+   "lo": 94,
+   "hi": 94,
+   "above": true
+  },
+  "us-ga-augusta-richmond-county-consolidated-government-balance/2026-12-31-quote-rule-the-1997-ordinance-adopted": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 14,
+   "score": 68,
+   "lo": 68,
+   "hi": 68,
+   "above": true
+  },
+  "us-ga-echols-county/2026-12-31-two-wrong-numbers": {
+   "status": "Proposed",
+   "yes": 1,
+   "no": 0,
+   "flag": 0,
+   "voters": 1,
+   "adapted_in": 0,
+   "rank": 18,
+   "score": 14,
+   "lo": 14,
+   "hi": 14,
+   "above": true
+  },
   "us-nj-cherry-hill/2026-12-31-allow-in-law-suites-and-backyard-cottages": {
    "status": "Proposed",
    "yes": 1,
@@ -25,9 +123,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 3,
-   "score": 192,
-   "lo": 192,
-   "hi": 192,
+   "score": 211,
+   "lo": 211,
+   "hi": 211,
    "above": true
   },
   "us-nj-cherry-hill/2026-12-31-fix-broken-cross-references": {
@@ -38,9 +136,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 11,
-   "score": 23,
-   "lo": 23,
-   "hi": 23,
+   "score": 107,
+   "lo": 107,
+   "hi": 107,
    "above": true
   },
   "us-nj-cherry-hill/2026-12-31-homes-above-shops-on-the-highways": {
@@ -51,9 +149,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 7,
-   "score": 108,
-   "lo": 108,
-   "hi": 108,
+   "score": 158,
+   "lo": 158,
+   "hi": 158,
    "above": true
   },
   "us-nj-cherry-hill/2026-12-31-inspections-need-consent-or-warrant": {
@@ -64,9 +162,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 8,
-   "score": 87,
-   "lo": 87,
-   "hi": 87,
+   "score": 145,
+   "lo": 145,
+   "hi": 145,
    "above": true
   },
   "us-nj-cherry-hill/2026-12-31-wheelchair-ramps-and-safety-repairs": {
@@ -77,9 +175,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 9,
-   "score": 66,
-   "lo": 66,
-   "hi": 66,
+   "score": 132,
+   "lo": 132,
+   "hi": 132,
    "above": true
   },
   "us-nj/2026-12-31-a-doctor-must-read-the-file": {
@@ -90,9 +188,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 1,
-   "score": 237,
-   "lo": 237,
-   "hi": 237,
+   "score": 239,
+   "lo": 239,
+   "hi": 239,
    "above": true
   },
   "us-nj/2026-12-31-ai-companions-and-kids": {
@@ -103,9 +201,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 2,
-   "score": 214,
-   "lo": 214,
-   "hi": 214,
+   "score": 225,
+   "lo": 225,
+   "hi": 225,
    "above": true
   },
   "us-nj/2026-12-31-llc-owners-in-land-use-applications": {
@@ -116,9 +214,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 10,
-   "score": 45,
-   "lo": 45,
-   "hi": 45,
+   "score": 120,
+   "lo": 120,
+   "hi": 120,
    "above": true
   },
   "us-nj/2026-12-31-person-decides-when-ai-flags-benefits": {
@@ -129,9 +227,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 4,
-   "score": 171,
-   "lo": 171,
-   "hi": 171,
+   "score": 198,
+   "lo": 198,
+   "hi": 198,
    "above": true
   },
   "us/2026-12-31-ai-voices-in-robocalls": {
@@ -142,9 +240,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 6,
-   "score": 129,
-   "lo": 129,
-   "hi": 129,
+   "score": 171,
+   "lo": 171,
+   "hi": 171,
    "above": true
   },
   "us/2026-12-31-safety-floor-for-the-most-powerful-ai": {
@@ -155,9 +253,9 @@
    "voters": 1,
    "adapted_in": 0,
    "rank": 5,
-   "score": 150,
-   "lo": 150,
-   "hi": 150,
+   "score": 184,
+   "lo": 184,
+   "hi": 184,
    "above": true
   }
  },
@@ -178,7 +276,14 @@
     "us-nj-cherry-hill/2026-12-31-inspections-need-consent-or-warrant",
     "us-nj-cherry-hill/2026-12-31-wheelchair-ramps-and-safety-repairs",
     "us-nj/2026-12-31-llc-owners-in-land-use-applications",
-    "us-nj-cherry-hill/2026-12-31-fix-broken-cross-references"
+    "us-nj-cherry-hill/2026-12-31-fix-broken-cross-references",
+    "us-ga-ashburn/2026-12-31-one-curfew-age",
+    "us-al-moundville-town/2026-12-31-one-leash-rule-for-dangerous-dogs",
+    "us-ga-augusta-richmond-county-consolidated-government-balance/2026-12-31-quote-rule-the-1997-ordinance-adopted",
+    "us-ar-heber-springs/2026-12-31-surplus-sale-heading-and-missing-word",
+    "us-ca-calaveras-county/2026-12-31-winter-truck-limit-ends-march-31",
+    "us-fl-okaloosa-county/2026-12-31-three-cent-gas-tax-heading",
+    "us-ga-echols-county/2026-12-31-two-wrong-numbers"
    ],
    "no": [],
    "flag": [],
@@ -193,7 +298,14 @@
     "us-nj-cherry-hill/2026-12-31-inspections-need-consent-or-warrant": "The code claims a right to enter any building that Camara (1967) and State v. Heine (2012) don't allow. Residents should be able to read the real rule. Inspections continue by consent, warrant or emergency.",
     "us-nj-cherry-hill/2026-12-31-wheelchair-ramps-and-safety-repairs": "A late tax bill shouldn't stop a wheelchair ramp or the repair of an unsafe porch. The debt, the interest and the lien all stay. Probably few families are affected, but it matters a great deal to those who are.",
     "us-nj/2026-12-31-llc-owners-in-land-use-applications": "Closes a gap left because the 1977 law came before LLCs. The Legislature made the same fix for public contracts in 2016. Ranked lower because owners can still split stakes to stay under 10% and some towns already ask on their forms.",
-    "us-nj-cherry-hill/2026-12-31-fix-broken-cross-references": "Certain to be right and costs little when added to another amendment. The appeal deadline in section 709 cites a section that doesn't exist. Last because no rule changes."
+    "us-nj-cherry-hill/2026-12-31-fix-broken-cross-references": "Certain to be right and costs little when added to another amendment. The appeal deadline in section 709 cites a section that doesn't exist. Last because no rule changes.",
+    "us-ga-ashburn/2026-12-31-one-curfew-age": "The parents' rule points to park hours for a list of exceptions that is really in \u00a7 62-134, so a family can't find its defenses. The age edit matches what \u00a7 62-134 already applies to 17-year-olds. Doubt: which age the city first meant isn't documented.",
+    "us-al-moundville-town/2026-12-31-one-leash-rule-for-dangerous-dogs": "An owner who follows \u00a7 6-103 (ten feet, age 15) still breaks \u00a7 6-109 (five feet, age 16). Keeping the stricter pair adds no duty and ends the trap. The official online code has the same conflict.",
+    "us-ga-augusta-richmond-county-consolidated-government-balance/2026-12-31-quote-rule-the-1997-ordinance-adopted": "The signed 1997 ordinance struck the range still printed in \u00a7 1-81 and set $1,500 to $10,000. Printing repealed limits misleads buyers and auditors. The city attorney should confirm how purchases under $1,500 are covered.",
+    "us-ar-heber-springs/2026-12-31-surplus-sale-heading-and-missing-word": "The heading says $5,000 where the rule and state law say $20,000, and a word is missing from the sentence that requires bids. Small, certain, and the limit doesn't move.",
+    "us-ca-calaveras-county/2026-12-31-winter-truck-limit-ends-march-31": "The heading ends the truck limit a month early. The text says March 31 and reopens the road April 1, so the right date isn't in doubt. Drivers mostly go by signs, which keeps the benefit small.",
+    "us-fl-okaloosa-county/2026-12-31-three-cent-gas-tax-heading": "The heading says five cents; the text, the next section and the state's 2026 rate table say three. It costs drivers nothing today, but a tax rate should be right wherever it's printed.",
+    "us-ga-echols-county/2026-12-31-two-wrong-numbers": "The animal abandonment section cites a rule about job titles instead of the penalty, and the fix is certain. The second edit is housekeeping: that deadline ran out in 1993."
    },
    "agree": 1.0
   }

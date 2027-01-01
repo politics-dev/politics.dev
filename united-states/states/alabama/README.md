@@ -74,6 +74,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Alabama: [proposals/alabama.md](../../../proposals/alabama.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Alabama

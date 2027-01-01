@@ -132,7 +132,9 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Call the three-cent gas tax a three-cent gas tax](proposals/2026-12-31-three-cent-gas-tax-heading.md): Proposed, +28 points vs the current law
+
+Every proposal in Florida: [proposals/florida.md](../../../../../proposals/florida.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).
 
 ## Take part
