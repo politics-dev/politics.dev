@@ -82,6 +82,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Nebraska: [proposals/nebraska.md](../../../proposals/nebraska.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Nebraska

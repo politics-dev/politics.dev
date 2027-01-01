@@ -106,6 +106,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Missouri: [proposals/missouri.md](../../../proposals/missouri.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Missouri

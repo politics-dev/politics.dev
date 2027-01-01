@@ -131,6 +131,8 @@ We found no section on these here, which doesn't mean there's no rule: RV, boat 
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Missouri: [proposals/missouri.md](../../../../../../../proposals/missouri.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

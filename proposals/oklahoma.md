@@ -1,0 +1,7 @@
+# Proposals: Oklahoma
+
+Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [README.md](README.md); the place's own page is [united-states/states/oklahoma/README.md](../united-states/states/oklahoma/README.md).
+
+| # | Proposal | Place | Points vs current law |
+| --- | --- | --- | --- |
+| 24 | [Fix a deadline of June 31 and an outdated plumbing edition](../united-states/states/oklahoma/counties/comanche-county/towns/lawton/proposals/2026-12-31-plumbing-edition-and-a-date-that-exists.md) | Lawton, OK | +107 |

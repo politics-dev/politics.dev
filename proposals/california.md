@@ -4,4 +4,4 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 16 | [Fix the heading that ends Swiss Ranch Road's winter truck limit a month early](../united-states/states/california/counties/calaveras-county/proposals/2026-12-31-winter-truck-limit-ends-march-31.md) | Calaveras County, CA | +42 |
+| 16 | [Fix the heading that ends Swiss Ranch Road's winter truck limit a month early](../united-states/states/california/counties/calaveras-county/proposals/2026-12-31-winter-truck-limit-ends-march-31.md) | Calaveras County, CA | +152 |

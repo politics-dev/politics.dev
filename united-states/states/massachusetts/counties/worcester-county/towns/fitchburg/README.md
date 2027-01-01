@@ -150,7 +150,9 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Pick one set of noise limits: 50 at night, 70 by day](proposals/2026-12-31-one-set-of-noise-limits.md): Proposed, +6 points vs the current law
+
+Every proposal in Massachusetts: [proposals/massachusetts.md](../../../../../../../proposals/massachusetts.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

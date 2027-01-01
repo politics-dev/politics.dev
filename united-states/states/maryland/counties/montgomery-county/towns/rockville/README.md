@@ -134,7 +134,9 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Finish the switch to the 2023 electrical code](proposals/2026-12-31-electrical-amendments-name-the-2023-code.md): Proposed, +49 points vs the current law
+
+Every proposal in Maryland: [proposals/maryland.md](../../../../../../../proposals/maryland.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

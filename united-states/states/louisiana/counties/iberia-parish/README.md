@@ -123,7 +123,9 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Tell residents plainly whether garbage goes in bags](proposals/2026-12-31-say-how-to-bag-garbage.md): Proposed, +61 points vs the current law
+
+Every proposal in Louisiana: [proposals/louisiana.md](../../../../../proposals/louisiana.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).
 
 ## Take part

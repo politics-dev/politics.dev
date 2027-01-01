@@ -141,7 +141,9 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Make the curfew's exceptions cover Wednesday and Thursday too](proposals/2026-12-31-curfew-exceptions-cover-every-weeknight.md): Proposed, +112 points vs the current law
+
+Every proposal in Kentucky: [proposals/kentucky.md](../../../../../../../proposals/kentucky.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

@@ -153,7 +153,9 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fix a deadline of June 31 and an outdated plumbing edition](proposals/2026-12-31-plumbing-edition-and-a-date-that-exists.md): Proposed, +107 points vs the current law
+
+Every proposal in Oklahoma: [proposals/oklahoma.md](../../../../../../../proposals/oklahoma.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

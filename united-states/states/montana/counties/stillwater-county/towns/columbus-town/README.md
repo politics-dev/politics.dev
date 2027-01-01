@@ -113,7 +113,9 @@ We found no section on these here, which doesn't mean there's no rule: Golf cart
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Let the fence ban follow the zoning rule on ranch land](proposals/2026-12-31-fence-ban-follows-the-zoning-rule.md): Proposed, +37 points vs the current law
+
+Every proposal in Montana: [proposals/montana.md](../../../../../../../proposals/montana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

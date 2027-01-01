@@ -132,7 +132,9 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Retire the 1999 electrical code from the rulebook](proposals/2026-12-31-retire-the-1999-electrical-code.md): Proposed, +55 points vs the current law
+
+Every proposal in North Dakota: [proposals/north-dakota.md](../../../../../../../proposals/north-dakota.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

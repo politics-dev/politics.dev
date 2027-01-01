@@ -116,7 +116,9 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Fix a 25-year term, a $1 million figure and two wrong section numbers](proposals/2026-12-31-franchise-term-insurance-figure-and-dog-citations.md): Proposed, +67 points vs the current law
+
+Every proposal in Mississippi: [proposals/mississippi.md](../../../../../../../proposals/mississippi.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

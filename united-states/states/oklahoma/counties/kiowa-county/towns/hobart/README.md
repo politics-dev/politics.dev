@@ -150,6 +150,8 @@ We found no section on these here, which doesn't mean there's no rule: Home busi
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Oklahoma: [proposals/oklahoma.md](../../../../../../../proposals/oklahoma.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

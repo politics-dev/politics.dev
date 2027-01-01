@@ -136,6 +136,8 @@ We found no section on these here, which doesn't mean there's no rule: Snow on s
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Louisiana: [proposals/louisiana.md](../../../../../proposals/louisiana.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).
 
 ## Take part

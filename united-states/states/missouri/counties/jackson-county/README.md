@@ -30,6 +30,8 @@ None in this repo yet. Know where this place publishes its code? Say so in a Git
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Missouri: [proposals/missouri.md](../../../../../proposals/missouri.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).
 
 ## Take part

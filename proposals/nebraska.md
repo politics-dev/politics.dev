@@ -1,0 +1,8 @@
+# Proposals: Nebraska
+
+Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [README.md](README.md); the place's own page is [united-states/states/nebraska/README.md](../united-states/states/nebraska/README.md).
+
+| # | Proposal | Place | Points vs current law |
+| --- | --- | --- | --- |
+| 38 | [Make the abandoned-car heading say $250, like the rule](../united-states/states/nebraska/counties/buffalo-county/towns/kearney/proposals/2026-12-31-abandoned-car-heading-says-250.md) | Kearney, NE | +25 |
+| 40 | [Put the full stop in the right place in the curfew](../united-states/states/nebraska/counties/cedar-county/towns/randolph/proposals/2026-12-31-summer-and-school-year-curfew-hours.md) | Randolph, NE | +13 |
