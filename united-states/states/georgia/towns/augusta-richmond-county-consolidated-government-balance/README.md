@@ -153,7 +153,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Print the purchasing limits Augusta adopted in 1997, and drop the ones it struck](proposals/2026-12-31-quote-rule-the-1997-ordinance-adopted.md): Proposed, +164 points vs the current law
+- [Print the purchasing limits Augusta adopted in 1997, and drop the ones it struck](proposals/2026-12-31-quote-rule-the-1997-ordinance-adopted.md): Proposed, +192 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

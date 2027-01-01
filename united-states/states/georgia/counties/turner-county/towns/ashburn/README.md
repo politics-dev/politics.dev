@@ -135,7 +135,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Give the teen curfew one age, and point parents to the right section](proposals/2026-12-31-one-curfew-age.md): Proposed, +175 points vs the current law
+- [Give the teen curfew one age, and point parents to the right section](proposals/2026-12-31-one-curfew-age.md): Proposed, +200 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

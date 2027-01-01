@@ -124,6 +124,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Tennessee: [proposals/tennessee.md](../../../proposals/tennessee.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Tennessee

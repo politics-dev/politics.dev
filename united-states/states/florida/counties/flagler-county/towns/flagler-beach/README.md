@@ -135,7 +135,7 @@ We found no section on these here, which doesn't mean there's no rule: Snow on s
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Measure lots in square feet, not dollars](proposals/2027-01-01-square-feet-not-dollars.md): Proposed, +12 points vs the current law
 
 Every proposal in Florida: [proposals/florida.md](../../../../../../../proposals/florida.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

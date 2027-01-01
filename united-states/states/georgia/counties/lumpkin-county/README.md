@@ -135,7 +135,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Give the development authority one term length, and fix a price typed as $50,00](proposals/2026-12-31-four-year-terms-and-a-stray-comma.md): Proposed, +90 points vs the current law
+- [Give the development authority one term length, and fix a price typed as $50,00](proposals/2026-12-31-four-year-terms-and-a-stray-comma.md): Proposed, +145 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

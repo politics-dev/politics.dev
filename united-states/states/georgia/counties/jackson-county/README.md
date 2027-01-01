@@ -127,7 +127,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Bring a $1,000,000 palm-reading fee down to what state law allows](proposals/2027-01-01-palm-reading-fee-the-state-allows.md): Proposed, +91 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

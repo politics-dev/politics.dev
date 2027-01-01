@@ -94,6 +94,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Pennsylvania: [proposals/pennsylvania.md](../../../proposals/pennsylvania.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Pennsylvania

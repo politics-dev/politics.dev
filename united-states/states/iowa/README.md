@@ -97,6 +97,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Iowa: [proposals/iowa.md](../../../proposals/iowa.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Iowa

@@ -204,7 +204,9 @@ We found no section on these here, which doesn't mean there's no rule: Golf cart
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Give employers one due date for the local services tax](proposals/2027-01-01-one-due-date-for-the-local-services-tax.md): Proposed, +83 points vs the current law
+
+Every proposal in Pennsylvania: [proposals/pennsylvania.md](../../../../../../../proposals/pennsylvania.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

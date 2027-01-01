@@ -67,6 +67,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in West Virginia: [proposals/west-virginia.md](../../../proposals/west-virginia.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in West Virginia

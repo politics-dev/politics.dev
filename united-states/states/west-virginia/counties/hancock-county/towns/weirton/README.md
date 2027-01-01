@@ -227,7 +227,9 @@ We found no section on these here, which doesn't mean there's no rule: Sheds and
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Use the 6% hotel tax rate in both places](proposals/2027-01-01-hotel-tax-is-six-percent.md): Proposed, +61 points vs the current law
+
+Every proposal in West Virginia: [proposals/west-virginia.md](../../../../../../../proposals/west-virginia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

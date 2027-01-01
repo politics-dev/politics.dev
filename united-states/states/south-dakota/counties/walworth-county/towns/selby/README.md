@@ -108,7 +108,9 @@ We found no section on these here, which doesn't mean there's no rule: Golf cart
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Give one garbage fee and one front yard rule](proposals/2027-01-01-one-garbage-fee-and-one-front-yard-rule.md): Proposed, +65 points vs the current law
+
+Every proposal in South Dakota: [proposals/south-dakota.md](../../../../../../../proposals/south-dakota.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

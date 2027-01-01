@@ -60,6 +60,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in South Dakota: [proposals/south-dakota.md](../../../proposals/south-dakota.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in South Dakota

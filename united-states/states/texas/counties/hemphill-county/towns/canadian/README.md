@@ -115,6 +115,8 @@ We found no section on these here, which doesn't mean there's no rule: Loud nois
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

@@ -118,7 +118,9 @@ We found no section on these here, which doesn't mean there's no rule: Dog licen
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Say there are seven zoning districts, not five](proposals/2027-01-01-seven-zoning-districts.md): Proposed, +16 points vs the current law
+
+Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
 
 ## Take part

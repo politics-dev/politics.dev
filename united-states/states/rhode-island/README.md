@@ -36,6 +36,8 @@ State.
 ## Proposals
 
 None yet. Be the first: see Take part below.
+
+Every proposal in Rhode Island: [proposals/rhode-island.md](../../../proposals/rhode-island.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).
 
 ## Other places in Rhode Island

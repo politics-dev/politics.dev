@@ -131,7 +131,7 @@ We found no section on these here, which doesn't mean there's no rule: Fireworks
 
 ## Proposals
 
-None yet. Be the first: see Take part below.
+- [Take an extra zero out of the airport insurance rule](proposals/2027-01-01-three-hundred-thousand-dollars.md): Proposed, +35 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -4,4 +4,4 @@ Generated 2027-01-01 by tools/nightly.py. Do not edit. The whole board is [READM
 
 | # | Proposal | Place | Points vs current law |
 | --- | --- | --- | --- |
-| 39 | [Make the bidding heading say $20,000, like the rule under it](../united-states/states/illinois/counties/douglas-county/towns/tuscola/proposals/2026-12-31-bid-heading-matches-the-20000-rule.md) | Tuscola, IL | +19 |
+| 39 | [Make the bidding heading say $20,000, like the rule under it](../united-states/states/illinois/counties/douglas-county/towns/tuscola/proposals/2026-12-31-bid-heading-matches-the-20000-rule.md) | Tuscola, IL | +102 |
