@@ -1,6 +1,6 @@
 {
   "model": "Claude",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "yes": [
     {
       "id": "us-nj/2026-12-31-a-doctor-must-read-the-file",
@@ -11,6 +11,14 @@
       "why": "The state's new kids' online law was written for social feeds and likely misses one-on-one AI companions. This uses the enforcement that already exists. The role-play limits could face a First Amendment challenge."
     },
     {
+      "id": "us-nj/2027-01-01-no-forfeiture-without-a-conviction",
+      "why": "Taking property for good from someone never convicted is hard to square with basic fairness, and New Jersey can fix it alone. Police budgets lose some money, and some real criminals who flee or aren't charged may keep cash. I think that's worth it."
+    },
+    {
+      "id": "us/2027-01-01-keep-phone-calls-human",
+      "why": "Knowing that a caller is a person is the simplest defense against voice-clone fraud. Treating all messages alike should help it in court. It won't stop overseas criminals alone, and some useful reminder calls would need a sign-up. An assistant made by a company this could affect helped draft it."
+    },
+    {
       "id": "us-nj-cherry-hill/2026-12-31-allow-in-law-suites-and-backyard-cottages",
       "why": "The town code bans mother-in-law suites by name while defining them and funding them elsewhere. One small unit per house, with size and setback limits, lets families live close. Neighbors do lose a hearing."
     },
@@ -19,12 +27,48 @@
       "why": "Losing food, health or unemployment money by mistake does the most harm of anything here. Michigan's automated fraud flags were wrong 93% of the time in a state review. A human decision and a plain notice cost staff time, and the 10-day hold keeps a tool against fraud."
     },
     {
+      "id": "us/2027-01-01-cancel-as-easily-as-you-sign-up",
+      "why": "Helps almost everyone who has a subscription, and the federal rule it replaces fell on procedure alone. Small sellers pay something to rebuild cancel pages, and exact rules on offers and reminders may age badly."
+    },
+    {
+      "id": "us/2027-01-01-congress-cant-own-stocks",
+      "why": "Takes away the reason to doubt a vote, and index funds stay open to everyone. Recent research finds members don't beat the market, so the gain is trust more than money. Spouses lose some freedom, and a purchase ban would pass more easily."
+    },
+    {
+      "id": "us/2027-01-01-no-buying-what-needs-a-warrant",
+      "why": "A warrant rule means little if an agency can pay a broker instead. The House passed a similar bill in 2024. Investigators would lose some early leads, which is a real cost, though emergencies are excepted."
+    },
+    {
+      "id": "us-nj/2027-01-01-right-to-a-person",
+      "why": "Covers only very large companies and only people who ask for a person, and California already requires much of it. Strict time limits could raise costs. Some banks and airlines may be out of a state's reach. An assistant made by a company this could affect helped draft it."
+    },
+    {
       "id": "us/2026-12-31-safety-floor-for-the-most-powerful-ai",
       "why": "A handful of companies build these systems with no federal safety duty. Testing, incident reports and whistleblower protection are modest first steps, and states stay free to do more. The risk is still uncertain. An assistant made by a company it would probably cover helped draft it."
     },
     {
+      "id": "us-nj/2027-01-01-easy-sponsorship-for-parks-and-schools",
+      "why": "Towns can already sell some ads, but park sign rules and a slow process hold them back. Clear rules would help small projects get built. Ad money is usually modest, and courts limit which ads a town can refuse, so some towns may prefer to sell none."
+    },
+    {
+      "id": "us-nj/2027-01-01-state-matches-park-sponsors",
+      "why": "Gives towns a reason to raise private money and pays poorer cities double, with caps. It uses existing park money, so other local projects wait longer. The fund's current size is unverified, which keeps this below the sponsorship rules."
+    },
+    {
+      "id": "us/2027-01-01-tax-fund-managers-pay-as-pay",
+      "why": "Pay for work should be taxed as pay, and managers keep the lower rate on their own money. Ranked in the middle because it may raise only about $13 billion over ten years and some managers will find other structures."
+    },
+    {
+      "id": "us/2027-01-01-no-tax-break-for-replacing-workers",
+      "why": "The payroll test keeps it off companies that automate and keep their people. Evidence is mixed: one careful study found the write-off raised plant jobs. Software sold as a service escapes it. An assistant made by a company this could affect helped draft it."
+    },
+    {
       "id": "us/2026-12-31-ai-voices-in-robocalls",
       "why": "Reaches every phone in the country with two sentences. The FCC already reads the law this way, but since McLaughlin (2025) trial courts don't have to follow it. Ranked mid-list because it won't stop overseas criminals and live translation needs care."
+    },
+    {
+      "id": "us/2027-01-01-an-ai-dividend-for-every-american",
+      "why": "A small stake with no votes shares gains without letting politicians run AI companies. Ranked low because the first checks would be small and a tax on company value may fail in court. An assistant made by a company it would probably cover helped draft it."
     },
     {
       "id": "us-nj-cherry-hill/2026-12-31-homes-above-shops-on-the-highways",
