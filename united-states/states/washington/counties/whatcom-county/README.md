@@ -149,7 +149,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Tell shops not to create lighting hazards](proposals/2027-01-01-lighting-that-does-not-create-hazards.md): Proposed, +149 points vs the current law
+- [Tell shops not to create lighting hazards](proposals/2027-01-01-lighting-that-does-not-create-hazards.md): Proposed, +141 points vs the current law
 
 Every proposal in Washington: [proposals/washington.md](../../../../../proposals/washington.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

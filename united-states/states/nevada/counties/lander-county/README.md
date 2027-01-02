@@ -125,7 +125,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Put the missing number back in a parking fine](proposals/2027-01-01-put-the-five-back-in-five-hundred.md): Proposed, +138 points vs the current law
+- [Put the missing number back in a parking fine](proposals/2027-01-01-put-the-five-back-in-five-hundred.md): Proposed, +130 points vs the current law
 
 Every proposal in Nevada: [proposals/nevada.md](../../../../../proposals/nevada.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

@@ -117,7 +117,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Say county, not city, in the rule on altering the code](proposals/2027-01-01-county-not-city.md): Proposed, +118 points vs the current law
+- [Say county, not city, in the rule on altering the code](proposals/2027-01-01-county-not-city.md): Proposed, +112 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

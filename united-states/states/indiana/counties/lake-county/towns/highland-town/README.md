@@ -129,7 +129,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Fix a wrong word in the heading on federal purchasing](proposals/2027-01-01-solicitation-heading.md): Proposed, +47 points vs the current law
+- [Fix a wrong word in the heading on federal purchasing](proposals/2027-01-01-solicitation-heading.md): Proposed, +44 points vs the current law
 
 Every proposal in Indiana: [proposals/indiana.md](../../../../../../../proposals/indiana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

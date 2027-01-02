@@ -126,7 +126,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Stop banning homes for people with disabilities in two districts](proposals/2027-01-01-homes-for-people-with-disabilities.md): Proposed, +58 points vs the current law
+- [Stop banning homes for people with disabilities in two districts](proposals/2027-01-01-homes-for-people-with-disabilities.md): Proposed, +54 points vs the current law
 
 Every proposal in Mississippi: [proposals/mississippi.md](../../../../../../../proposals/mississippi.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

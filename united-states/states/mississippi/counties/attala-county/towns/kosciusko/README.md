@@ -117,7 +117,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Fix a curfew that starts at lunchtime, and one length for yard sale permits](proposals/2026-12-31-three-day-sales-and-a-midnight-curfew.md): Proposed, +214 points vs the current law
+- [Fix a curfew that starts at lunchtime, and one length for yard sale permits](proposals/2026-12-31-three-day-sales-and-a-midnight-curfew.md): Proposed, +201 points vs the current law
 
 Every proposal in Mississippi: [proposals/mississippi.md](../../../../../../../proposals/mississippi.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

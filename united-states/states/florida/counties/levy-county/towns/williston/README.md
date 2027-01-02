@@ -134,7 +134,7 @@ We found no section on these here, which doesn't mean there's no rule: Fireworks
 
 ## Proposals
 
-- [Fill in a blank date in the building design rules](proposals/2027-01-01-fill-in-the-date.md): Proposed, +63 points vs the current law
+- [Fill in a blank date in the building design rules](proposals/2027-01-01-fill-in-the-date.md): Proposed, +59 points vs the current law
 
 Every proposal in Florida: [proposals/florida.md](../../../../../../../proposals/florida.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

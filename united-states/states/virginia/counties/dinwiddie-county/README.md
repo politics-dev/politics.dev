@@ -128,7 +128,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Say five acres or more, not five acres are more](proposals/2027-01-01-five-acres-or-more.md): Proposed, +126 points vs the current law
+- [Say five acres or more, not five acres are more](proposals/2027-01-01-five-acres-or-more.md): Proposed, +119 points vs the current law
 
 Every proposal in Virginia: [proposals/virginia.md](../../../../../proposals/virginia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

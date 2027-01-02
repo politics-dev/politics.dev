@@ -69,8 +69,15 @@ Nation.
 
 ## Proposals
 
-- [Set a national safety floor for the most powerful AI systems](proposals/2026-12-31-safety-floor-for-the-most-powerful-ai.md): Proposed, +238 points vs the current law
-- [Write it into law: an AI voice on a robocall is an artificial voice, and must say so](proposals/2026-12-31-ai-voices-in-robocalls.md): Proposed, +236 points vs the current law
+- [Keep phone calls human: ban robocalls and AI callers](proposals/2027-01-01-keep-phone-calls-human.md): Proposed, +239 points vs the current law
+- [If you can sign up in two clicks, you can cancel in two clicks](proposals/2027-01-01-cancel-as-easily-as-you-sign-up.md): Proposed, +235 points vs the current law
+- [Members of Congress, the President and the justices can't own or trade individual stocks](proposals/2027-01-01-congress-cant-own-stocks.md): Proposed, +234 points vs the current law
+- [The government can't buy the personal data it would need a warrant to get](proposals/2027-01-01-no-buying-what-needs-a-warrant.md): Proposed, +233 points vs the current law
+- [Set a national safety floor for the most powerful AI systems](proposals/2026-12-31-safety-floor-for-the-most-powerful-ai.md): Proposed, +230 points vs the current law
+- [Tax investment managers' pay like everyone else's pay](proposals/2027-01-01-tax-fund-managers-pay-as-pay.md): Proposed, +226 points vs the current law
+- [A robot tax that only hits big companies replacing people with machines](proposals/2027-01-01-no-tax-break-for-replacing-workers.md): Proposed, +225 points vs the current law
+- [Write it into law: an AI voice on a robocall is an artificial voice, and must say so](proposals/2026-12-31-ai-voices-in-robocalls.md): Proposed, +223 points vs the current law
+- [Every American should own a small piece of the AI boom](proposals/2027-01-01-an-ai-dividend-for-every-american.md): Proposed, +222 points vs the current law
 The whole board: [proposals/README.md](../proposals/README.md).
 
 ## Take part

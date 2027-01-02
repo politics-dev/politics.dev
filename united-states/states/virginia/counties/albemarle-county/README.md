@@ -133,7 +133,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Number the data center rules i, ii, iii](proposals/2027-01-01-data-center-list-numbers.md): Proposed, +71 points vs the current law
+- [Number the data center rules i, ii, iii](proposals/2027-01-01-data-center-list-numbers.md): Proposed, +67 points vs the current law
 
 Every proposal in Virginia: [proposals/virginia.md](../../../../../proposals/virginia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

@@ -190,7 +190,7 @@ We found no section on these here, which doesn't mean there's no rule: Dangerous
 
 ## Proposals
 
-- [Fix three mix-ups in the El Paso home building rules](proposals/2027-01-01-three-home-building-code-slips.md): Proposed, +77 points vs the current law
+- [Fix three mix-ups in the El Paso home building rules](proposals/2027-01-01-three-home-building-code-slips.md): Proposed, +73 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

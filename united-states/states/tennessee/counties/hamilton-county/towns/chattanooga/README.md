@@ -171,7 +171,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-- [Let the 2023 noise hours for neighborhoods apply](proposals/2027-01-01-let-the-2023-noise-hours-apply.md): Proposed, +182 points vs the current law
+- [Let the 2023 noise hours for neighborhoods apply](proposals/2027-01-01-let-the-2023-noise-hours-apply.md): Proposed, +172 points vs the current law
 
 Every proposal in Tennessee: [proposals/tennessee.md](../../../../../../../proposals/tennessee.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

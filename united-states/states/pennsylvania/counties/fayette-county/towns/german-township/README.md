@@ -103,7 +103,7 @@ We found no section on these here, which doesn't mean there's no rule: Dangerous
 
 ## Proposals
 
-- [Name the Ronco fire department right](proposals/2027-01-01-ronco-fire-department.md): Proposed, +9 points vs the current law
+- [Name the Ronco fire department right](proposals/2027-01-01-ronco-fire-department.md): Proposed, +8 points vs the current law
 
 Every proposal in Pennsylvania: [proposals/pennsylvania.md](../../../../../../../proposals/pennsylvania.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

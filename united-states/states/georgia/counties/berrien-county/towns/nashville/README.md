@@ -154,7 +154,7 @@ We found no section on these here, which doesn't mean there's no rule: Golf cart
 
 ## Proposals
 
-- [Protect garbage accounts, not garage accounts](proposals/2027-01-01-garbage-not-garage.md): Proposed, +158 points vs the current law
+- [Protect garbage accounts, not garage accounts](proposals/2027-01-01-garbage-not-garage.md): Proposed, +150 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

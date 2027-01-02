@@ -132,7 +132,7 @@ We found no section on these here, which doesn't mean there's no rule: Fireworks
 
 ## Proposals
 
-- [Test sewage over 24 hours, not 140](proposals/2027-01-01-twenty-four-hour-samples.md): Proposed, +23 points vs the current law
+- [Test sewage over 24 hours, not 140](proposals/2027-01-01-twenty-four-hour-samples.md): Proposed, +21 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

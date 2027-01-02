@@ -137,7 +137,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Say what the gas fee is a percent of](proposals/2027-01-01-retail-sales.md): Proposed, +13 points vs the current law
+- [Say what the gas fee is a percent of](proposals/2027-01-01-retail-sales.md): Proposed, +12 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -128,7 +128,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Point a phone company fee rule at the right section](proposals/2027-01-01-application-fee-reference.md): Proposed, +18 points vs the current law
+- [Point a phone company fee rule at the right section](proposals/2027-01-01-application-fee-reference.md): Proposed, +17 points vs the current law
 
 Every proposal in Michigan: [proposals/michigan.md](../../../../../../../proposals/michigan.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

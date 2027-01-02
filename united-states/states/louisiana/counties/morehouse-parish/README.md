@@ -116,7 +116,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Write the sewer fine deadline as the 91st day](proposals/2027-01-01-ninety-first-day.md): Proposed, +46 points vs the current law
+- [Write the sewer fine deadline as the 91st day](proposals/2027-01-01-ninety-first-day.md): Proposed, +43 points vs the current law
 
 Every proposal in Louisiana: [proposals/louisiana.md](../../../../../proposals/louisiana.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

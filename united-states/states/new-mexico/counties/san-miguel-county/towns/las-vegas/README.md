@@ -162,7 +162,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Say this chapter, not this court order, in the flood penalty](proposals/2027-01-01-flood-penalty-this-chapter.md): Proposed, +85 points vs the current law
+- [Say this chapter, not this court order, in the flood penalty](proposals/2027-01-01-flood-penalty-this-chapter.md): Proposed, +80 points vs the current law
 
 Every proposal in New Mexico: [proposals/new-mexico.md](../../../../../../../proposals/new-mexico.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

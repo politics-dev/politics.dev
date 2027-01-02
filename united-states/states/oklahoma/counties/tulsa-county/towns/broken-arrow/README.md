@@ -152,7 +152,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Settle a jail term that says both 90 and 60 days](proposals/2027-01-01-sixty-days-and-the-pedicab-rules.md): Proposed, +154 points vs the current law
+- [Settle a jail term that says both 90 and 60 days](proposals/2027-01-01-sixty-days-and-the-pedicab-rules.md): Proposed, +146 points vs the current law
 
 Every proposal in Oklahoma: [proposals/oklahoma.md](../../../../../../../proposals/oklahoma.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

@@ -125,7 +125,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Give the city contracts rule its right number](proposals/2027-01-01-section-2-96.md): Proposed, +20 points vs the current law
+- [Give the city contracts rule its right number](proposals/2027-01-01-section-2-96.md): Proposed, +19 points vs the current law
 
 Every proposal in Colorado: [proposals/colorado.md](../../../../../../../proposals/colorado.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

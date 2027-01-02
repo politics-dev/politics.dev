@@ -56,8 +56,12 @@ State.
 
 - [A doctor, not an algorithm, must read your file before insurance says no](proposals/2026-12-31-a-doctor-must-read-the-file.md): Proposed, +243 points vs the current law
 - [Cover AI companion chatbots in New Jersey's kids' online safety law](proposals/2026-12-31-ai-companions-and-kids.md): Proposed, +242 points vs the current law
-- [A person, not an AI, must decide before New Jersey cuts off someone's benefits](proposals/2026-12-31-person-decides-when-ai-flags-benefits.md): Proposed, +239 points vs the current law
-- [Make LLCs name their main owners when they ask a town for a big building approval](proposals/2026-12-31-llc-owners-in-land-use-applications.md): Proposed, +231 points vs the current law
+- [Police can't keep your cash unless you're convicted of a crime](proposals/2027-01-01-no-forfeiture-without-a-conviction.md): Proposed, +241 points vs the current law
+- [A person, not an AI, must decide before New Jersey cuts off someone's benefits](proposals/2026-12-31-person-decides-when-ai-flags-benefits.md): Proposed, +237 points vs the current law
+- [You can always reach a person: no more endless phone menus and chatbots](proposals/2027-01-01-right-to-a-person.md): Proposed, +231 points vs the current law
+- [Let towns and schools sell sponsorships easily, and put the money into parks and fields](proposals/2027-01-01-easy-sponsorship-for-parks-and-schools.md): Proposed, +229 points vs the current law
+- [Match every sponsor dollar a town raises for its parks, with more help for poorer towns](proposals/2027-01-01-state-matches-park-sponsors.md): Proposed, +227 points vs the current law
+- [Make LLCs name their main owners when they ask a town for a big building approval](proposals/2026-12-31-llc-owners-in-land-use-applications.md): Proposed, +217 points vs the current law
 
 Every proposal in New Jersey: [proposals/new-jersey.md](../../../proposals/new-jersey.md).
 The whole board: [proposals/README.md](../../../proposals/README.md).

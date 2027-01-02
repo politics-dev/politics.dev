@@ -111,7 +111,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Make the R-2 size cap talk about R-2](proposals/2027-01-01-r-2-size-cap.md): Proposed, +68 points vs the current law
+- [Make the R-2 size cap talk about R-2](proposals/2027-01-01-r-2-size-cap.md): Proposed, +64 points vs the current law
 
 Every proposal in Virginia: [proposals/virginia.md](../../../../../proposals/virginia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

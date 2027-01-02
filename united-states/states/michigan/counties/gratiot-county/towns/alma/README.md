@@ -139,7 +139,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Spell Trail right in the golf cart rule](proposals/2027-01-01-heartland-trail.md): Proposed, +44 points vs the current law
+- [Spell Trail right in the golf cart rule](proposals/2027-01-01-heartland-trail.md): Proposed, +42 points vs the current law
 
 Every proposal in Michigan: [proposals/michigan.md](../../../../../../../proposals/michigan.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

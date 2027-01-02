@@ -131,7 +131,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-- [Spell park trailer right in the flood rules](proposals/2027-01-01-park-trailer.md): Proposed, +14 points vs the current law
+- [Spell park trailer right in the flood rules](proposals/2027-01-01-park-trailer.md): Proposed, +13 points vs the current law
 
 Every proposal in Florida: [proposals/florida.md](../../../../../../../proposals/florida.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

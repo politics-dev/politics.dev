@@ -146,7 +146,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Put a missing word back in the parking ticket rule](proposals/2027-01-01-time-during-which.md): Proposed, +38 points vs the current law
+- [Put a missing word back in the parking ticket rule](proposals/2027-01-01-time-during-which.md): Proposed, +36 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

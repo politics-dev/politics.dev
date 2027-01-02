@@ -144,7 +144,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Say airport fees are spent, not "expanded"](proposals/2027-01-01-expended-not-expanded.md): Proposed, +36 points vs the current law
+- [Say airport fees are spent, not "expanded"](proposals/2027-01-01-expended-not-expanded.md): Proposed, +34 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

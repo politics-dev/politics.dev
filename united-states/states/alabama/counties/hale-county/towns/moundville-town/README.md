@@ -129,7 +129,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Give dangerous dogs one leash rule instead of two](proposals/2026-12-31-one-leash-rule-for-dangerous-dogs.md): Proposed, +226 points vs the current law
+- [Give dangerous dogs one leash rule instead of two](proposals/2026-12-31-one-leash-rule-for-dangerous-dogs.md): Proposed, +213 points vs the current law
 
 Every proposal in Alabama: [proposals/alabama.md](../../../../../../../proposals/alabama.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

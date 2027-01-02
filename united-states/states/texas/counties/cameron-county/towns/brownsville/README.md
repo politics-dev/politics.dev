@@ -149,7 +149,7 @@ We found no section on these here, which doesn't mean there's no rule: Burning l
 
 ## Proposals
 
-- [Say what the mechanical code is for](proposals/2027-01-01-mechanical-code-purpose.md): Proposed, +79 points vs the current law
+- [Say what the mechanical code is for](proposals/2027-01-01-mechanical-code-purpose.md): Proposed, +74 points vs the current law
 
 Every proposal in Texas: [proposals/texas.md](../../../../../../../proposals/texas.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

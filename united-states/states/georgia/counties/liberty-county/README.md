@@ -124,7 +124,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Point the address rules at chapter 8](proposals/2027-01-01-address-rules-in-chapter-8.md): Proposed, +116 points vs the current law
+- [Point the address rules at chapter 8](proposals/2027-01-01-address-rules-in-chapter-8.md): Proposed, +110 points vs the current law
 
 Every proposal in Georgia: [proposals/georgia.md](../../../../../proposals/georgia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

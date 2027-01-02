@@ -258,7 +258,7 @@ We found no section on these here, which doesn't mean there's no rule: Dog licen
 
 ## Proposals
 
-- [Say director, not direction, for the traffic department](proposals/2027-01-01-director-not-direction.md): Proposed, +50 points vs the current law
+- [Say director, not direction, for the traffic department](proposals/2027-01-01-director-not-direction.md): Proposed, +47 points vs the current law
 
 Every proposal in Florida: [proposals/florida.md](../../../../../proposals/florida.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

@@ -289,7 +289,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Let Section 2A.249 call itself by its own number](proposals/2027-01-01-section-2a-249-calls-itself-by-its-name.md): Proposed, +127 points vs the current law
+- [Let Section 2A.249 call itself by its own number](proposals/2027-01-01-section-2a-249-calls-itself-by-its-name.md): Proposed, +120 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

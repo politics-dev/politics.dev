@@ -131,7 +131,7 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-- [Say closer, not closed, in a setback rule](proposals/2027-01-01-closer-not-closed.md): Proposed, +34 points vs the current law
+- [Say closer, not closed, in a setback rule](proposals/2027-01-01-closer-not-closed.md): Proposed, +32 points vs the current law
 
 Every proposal in Virginia: [proposals/virginia.md](../../../../../proposals/virginia.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

@@ -153,7 +153,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Fix a deadline of June 31 and an outdated plumbing edition](proposals/2026-12-31-plumbing-edition-and-a-date-that-exists.md): Proposed, +211 points vs the current law
+- [Fix a deadline of June 31 and an outdated plumbing edition](proposals/2026-12-31-plumbing-edition-and-a-date-that-exists.md): Proposed, +199 points vs the current law
 
 Every proposal in Oklahoma: [proposals/oklahoma.md](../../../../../../../proposals/oklahoma.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

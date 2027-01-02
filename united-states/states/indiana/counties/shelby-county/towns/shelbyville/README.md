@@ -149,7 +149,7 @@ We found no section on these here, which doesn't mean there's no rule: Fence hei
 
 ## Proposals
 
-- [Fix the pointer to the rules on city business spending](proposals/2027-01-01-city-business-expenses.md): Proposed, +102 points vs the current law
+- [Fix the pointer to the rules on city business spending](proposals/2027-01-01-city-business-expenses.md): Proposed, +96 points vs the current law
 
 Every proposal in Indiana: [proposals/indiana.md](../../../../../../../proposals/indiana.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

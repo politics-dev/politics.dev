@@ -132,8 +132,8 @@ We found no section on these here, which doesn't mean there's no rule: Grass and
 
 ## Proposals
 
-- [Call the three-cent gas tax a three-cent gas tax](proposals/2026-12-31-three-cent-gas-tax-heading.md): Proposed, +221 points vs the current law
-- [Fix a garbled dollar limit on land purchases](proposals/2027-01-01-land-purchase-limit.md): Proposed, +29 points vs the current law
+- [Call the three-cent gas tax a three-cent gas tax](proposals/2026-12-31-three-cent-gas-tax-heading.md): Proposed, +208 points vs the current law
+- [Fix a garbled dollar limit on land purchases](proposals/2027-01-01-land-purchase-limit.md): Proposed, +28 points vs the current law
 
 Every proposal in Florida: [proposals/florida.md](../../../../../proposals/florida.md).
 The whole board: [proposals/README.md](../../../../../proposals/README.md).

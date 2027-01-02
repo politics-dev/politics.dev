@@ -136,7 +136,7 @@ We found no section on these here, which doesn't mean there's no rule: Cars that
 
 ## Proposals
 
-- [Put the full stop in the right place in the curfew](proposals/2026-12-31-summer-and-school-year-curfew-hours.md): Proposed, +190 points vs the current law
+- [Put the full stop in the right place in the curfew](proposals/2026-12-31-summer-and-school-year-curfew-hours.md): Proposed, +179 points vs the current law
 
 Every proposal in Nebraska: [proposals/nebraska.md](../../../../../../../proposals/nebraska.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

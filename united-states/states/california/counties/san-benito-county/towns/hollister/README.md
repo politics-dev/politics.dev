@@ -142,7 +142,7 @@ We found no section on these here, which doesn't mean there's no rule: Golf cart
 
 ## Proposals
 
-- [Clean up the card table fee](proposals/2027-01-01-card-table-fee.md): Proposed, +31 points vs the current law
+- [Clean up the card table fee](proposals/2027-01-01-card-table-fee.md): Proposed, +29 points vs the current law
 
 Every proposal in California: [proposals/california.md](../../../../../../../proposals/california.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).

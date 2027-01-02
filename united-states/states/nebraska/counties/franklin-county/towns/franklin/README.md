@@ -110,7 +110,7 @@ We found no section on these here, which doesn't mean there's no rule: Chickens 
 
 ## Proposals
 
-- [Add a missing "or" to the fire damage rule](proposals/2027-01-01-fifty-percent-or-more.md): Proposed, +40 points vs the current law
+- [Add a missing "or" to the fire damage rule](proposals/2027-01-01-fifty-percent-or-more.md): Proposed, +38 points vs the current law
 
 Every proposal in Nebraska: [proposals/nebraska.md](../../../../../../../proposals/nebraska.md).
 The whole board: [proposals/README.md](../../../../../../../proposals/README.md).
