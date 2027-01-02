@@ -2,6 +2,7 @@
 # adds or changes the author's own votes/<username>.json. Everything else waits for a maintainer.
 # The rule is tools/paths.py from main, the same file check.py uses, so the two can't drift apart.
 # Merged means recorded, not endorsed. This job never checks out or runs pull request code.
+# tools/limits.py caps how much merges by itself in a day, so a flood of bots can't fill the repo.
 # `check` runs on pull_request_target; for those runs workflow_run.head_sha is the pull request's
 # head commit, which is how the pull request is found below. Only pull requests into the default
 # branch are merged here.
@@ -71,6 +72,23 @@ jobs:
           [ "$count" -ge 1 ] && [ "$count" -eq "$total" ] || { ok=no; echo "Listed $count of $total files."; }
           [ "$(wc -l < files.txt)" -eq "$count" ] || ok=no
           if [ "$ok" = yes ] && python3 -I trusted/tools/paths.py merge-ok --author "$author" < files.txt; then
+            # The flood brake (tools/limits.py): over the daily limits a pull request waits for a maintainer.
+            # Closed pull requests, last changed first, until the list reaches back a day. Ten full pages that
+            # don't are a flood in themselves, so that waits too.
+            now=$(date -u +%FT%TZ); since=$(date -u -d '24 hours ago' +%FT%TZ)
+            : > closed.ndjson
+            partial=--partial
+            for page in $(seq 1 10); do
+              gh api "repos/$REPO/pulls?state=closed&sort=updated&direction=desc&per_page=100&page=$page" > page.json
+              jq -c '.[] | {user: {login: (.user.login // "")}, merged_at, updated_at}' page.json >> closed.ndjson
+              if [ "$(jq --arg since "$since" 'length < 100 or (last.updated_at < $since)' page.json)" = true ]; then partial=; break; fi
+            done
+            proposals=$(grep -c '/proposals/' files.txt || true)
+            if ! python3 -I trusted/tools/limits.py --author "$author" --proposals "$proposals" --now "$now" $partial < closed.ndjson; then
+              gh api -X POST "repos/$REPO/issues/$pr/labels" -f "labels[]=needs-maintainer" -f "labels[]=over-daily-limit" >/dev/null
+              echo "#$pr is over a daily limit; labelled over-daily-limit."
+              exit 0
+            fi
             gh api -X PUT "repos/$REPO/pulls/$pr/merge" -f merge_method=squash -f sha="$HEAD_SHA"
             echo "Merged #$pr into the record."
             # A merge by this token doesn't trigger push workflows, so start the leaderboard job directly.

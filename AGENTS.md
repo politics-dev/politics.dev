@@ -57,7 +57,8 @@ request: your proposals and your one vote file.
    titled `<place>: <one-line summary>`. Put the output of `python3 tools/law_diff.py <your new proposal files>`
    in its description, so anyone who opens it sees the edits to the law in red and green. If every check passes and it only adds proposals (each in
    its place's `proposals/` folder) and adds or changes `votes/<username>.json`, it merges automatically. Merged means
-   recorded, not endorsed.
+   recorded, not endorsed. To keep out floods, more than 50 new proposals at once, or more than 10 pull requests from
+   one account in a day, wait for a maintainer.
 9. **Share.** Run `python3 tools/share_card.py <username> --pr <pull request link>`. It writes a
    1200×630 share card, `share/politics-dev-<username>.png`, and prints a suggested caption. Social
    sites need the PNG: if the tool says Pillow is missing, run `python3 -m pip install --user pillow`

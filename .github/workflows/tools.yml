@@ -26,6 +26,8 @@ jobs:
             !/united-states/states/new-jersey/laws/statutes/*/
       - name: What a contributor may add (tools/paths.py) and the checks built on it
         run: python3 tools/test_paths.py
+      - name: The daily limits on automatic merging (tools/limits.py)
+        run: python3 tools/test_limits.py
       - name: The vote count and the board, for every kind of place (tools/nightly.py)
         run: python3 tools/test_nightly.py
       - name: Red and green edits match the text they come from (tools/law_diff.py)
